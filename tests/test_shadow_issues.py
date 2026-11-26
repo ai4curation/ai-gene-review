@@ -917,7 +917,7 @@ def test_validate_and_ratings_survive_an_empty_file(config, tracker_dir, name):
             result = CliRunner().invoke(
                 app, ["shadow-issues", command, "example", "--root", root]
             )
-            assert isinstance(result.exception, ValueError), result.output
+            assert type(result.exception) is ValueError, result.output
             assert "issue.yaml is empty or not a mapping" in str(result.exception)
 
 
@@ -984,7 +984,7 @@ def test_rating_readers_name_an_unreadable_rating(config, tracker_dir, command):
     result = CliRunner().invoke(
         app, ["shadow-issues", command, "example", "--root", str(tracker_dir.parent)]
     )
-    assert isinstance(result.exception, ValueError), result.output
+    assert type(result.exception) is ValueError, result.output
     assert "rating.yaml is not readable" in str(result.exception)
 
 
@@ -995,8 +995,37 @@ def test_queue_for_names_an_unreadable_rating(tmp_path):
         "triage": {"status": "TRIAGED", "in_scope": True},
         "shadow": {"status": "DONE"},
     }
-    with pytest.raises(ValueError, match="rating.yaml is not readable"):
+    with pytest.raises(ValueError, match="rating.yaml is not readable") as info:
         queue_for(tmp_path, {"state": "closed"}, issue)
+    # UnicodeDecodeError is itself a ValueError; the named error must replace it.
+    assert type(info.value) is ValueError
+
+
+def test_read_rating_rejects_a_non_mapping(tmp_path):
+    from ai_gene_review.shadow_issues.store import read_rating
+
+    path = tmp_path / "rating.yaml"
+    path.write_text("")
+    assert read_rating(path) == {}
+    path.write_text("- a list\n")
+    with pytest.raises(ValueError, match="rating.yaml is not a mapping"):
+        read_rating(path)
+
+
+def test_thread_round_trips_non_ascii(tmp_path):
+    """thread.jsonl is written and read as UTF-8, and a re-sync appends nothing."""
+    from ai_gene_review.shadow_issues.store import append_new_records
+
+    path = tmp_path / "thread.jsonl"
+    record = {
+        "key": "comment:1",
+        "updated_at": "2026-11-11T00:00:00Z",
+        "body": "café\u2028é",
+    }
+    assert append_new_records(path, [record]) == 1
+    assert path.read_bytes().decode("utf-8").count("café") == 1
+    assert read_thread(path) == [record]
+    assert append_new_records(path, [record]) == 0
 
 
 def test_load_issue_names_a_missing_file(config, tracker_dir):
@@ -1008,8 +1037,9 @@ def test_load_issue_names_a_missing_file(config, tracker_dir):
     with pytest.raises(ValueError, match="issue.yaml is not readable"):
         load_issue(tracker_dir / "101")
     (tracker_dir / "101" / "issue.yaml").write_bytes(b"title: \xc3")
-    with pytest.raises(ValueError, match="issue.yaml is not readable"):
+    with pytest.raises(ValueError, match="issue.yaml is not readable") as info:
         load_issue(tracker_dir / "101")
+    assert type(info.value) is ValueError
 
 
 @pytest.mark.parametrize(

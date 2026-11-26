@@ -45,7 +45,9 @@ class TrackerConfig:
     @classmethod
     def load(cls, tracker_dir: Path) -> "TrackerConfig":
         """Read ``tracker.yaml`` from a tracker folder."""
-        data = yaml.safe_load((tracker_dir / "tracker.yaml").read_text())
+        data = yaml.safe_load(
+            (tracker_dir / "tracker.yaml").read_text(encoding="utf-8")
+        )
         return cls(
             key=tracker_dir.name,
             repo=data["repo"],
@@ -231,7 +233,11 @@ def read_thread(path: Path) -> list[dict[str, Any]]:
         return []
     # Split on "\n" only: str.splitlines() also splits on U+2028 and friends, which
     # json.dumps(ensure_ascii=False) leaves unescaped inside comment bodies.
-    return [json.loads(line) for line in path.read_text().split("\n") if line.strip()]
+    return [
+        json.loads(line)
+        for line in path.read_text(encoding="utf-8").split("\n")
+        if line.strip()
+    ]
 
 
 _ISSUE_CONTENT = ("title", "state", "state_reason", "labels", "body")
@@ -263,7 +269,7 @@ def append_new_records(path: Path, records: Iterable[dict[str, Any]]) -> int:
     seen = {(r["key"], r["updated_at"]) for r in read_thread(path)}
     new = [r for r in records if (r["key"], r["updated_at"]) not in seen]
     if new:
-        with path.open("a") as handle:
+        with path.open("a", encoding="utf-8") as handle:
             for record in new:
                 handle.write(
                     json.dumps(record, ensure_ascii=False, sort_keys=True) + "\n"
@@ -342,7 +348,8 @@ def stub_issue(config: TrackerConfig, issue: dict[str, Any]) -> dict[str, Any]:
 
 def write_yaml(path: Path, data: dict[str, Any]) -> None:
     path.write_text(
-        yaml.safe_dump(data, sort_keys=False, allow_unicode=True, width=100)
+        yaml.safe_dump(data, sort_keys=False, allow_unicode=True, width=100),
+        encoding="utf-8",
     )
 
 
@@ -399,7 +406,10 @@ def read_yaml(path: Path) -> Any:
 
 def read_rating(path: Path) -> dict[str, Any]:
     """A rating file; an empty one (a rater part-way through) reads as {}."""
-    return read_yaml(path) or {}
+    data = read_yaml(path) or {}
+    if not isinstance(data, dict):
+        raise ValueError(f"{path} is not a mapping; run validate")
+    return data
 
 
 def load_issue(folder: Path) -> tuple[dict[str, Any], dict[str, Any]]:

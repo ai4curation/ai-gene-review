@@ -133,7 +133,7 @@ def main(argv: list[str]) -> int:
     commit_msg = "--commit-msg" in argv
     found = False
     for name in (a for a in argv if a != "--commit-msg"):
-        text = Path(name).read_text()
+        text = Path(name).read_text(encoding="utf-8")
         if commit_msg:
             text = strip_git_comments(text)
         for hazard in find_notification_hazards(text):

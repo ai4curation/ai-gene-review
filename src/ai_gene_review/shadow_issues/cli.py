@@ -325,7 +325,7 @@ def read_paint_slice(
     to drop; so is a slice without the columns paint-diff reads.
     """
     rows: dict[tuple[str, str, str, str], dict[str, str]] = {}
-    with path.open(newline="") as fh:
+    with path.open(newline="", encoding="utf-8") as fh:
         reader = csv.DictReader(fh, delimiter="\t")
         columns = list(reader.fieldnames or [])
         missing = [c for c in PAINT_SLICE_REQUIRED if c not in columns]
@@ -646,7 +646,7 @@ def check_text_cmd(
 ) -> None:
     """Fail if text would notify upstream (issue URLs, org/repo#N, @mentions other than cmungall)."""
     sources = (
-        [(str(f), f.read_text()) for f in files]
+        [(str(f), f.read_text(encoding="utf-8")) for f in files]
         if files
         else [("<stdin>", sys.stdin.read())]
     )

@@ -86,7 +86,7 @@ def read_cursor(tracker_dir: Path) -> str | None:
     state = tracker_dir / "sync-state.yaml"
     if not state.exists():
         return None
-    return yaml.safe_load(state.read_text())["last_updated_at"]
+    return yaml.safe_load(state.read_text(encoding="utf-8"))["last_updated_at"]
 
 
 def sync_tracker(
