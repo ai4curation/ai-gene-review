@@ -50,6 +50,7 @@ from ai_gene_review.validation.ec_class_consistency import (
 from ai_gene_review.validation.protein_binding_policy import (
     check_protein_binding_policy,
 )
+from ai_gene_review.validation.cytoplasm_policy import check_cytoplasm_policy
 from ai_gene_review.validation.validation_report import (
     ValidationReport,
     ValidationSeverity,
@@ -64,6 +65,10 @@ from ai_gene_review.validation.uniprot_quote_source import (
     validate_uniprot_quote_sources,
 )
 from ai_gene_review.validation.goa_support import validate_goa_support
+from ai_gene_review.validation.obsolete_authored_terms import (
+    build_label_lookup,
+    check_obsolete_authored_terms,
+)
 from ai_gene_review.validation.source_statement_defects import validate_statement_defects
 from ai_gene_review.mod_providers import is_mod_description_file
 from ai_gene_review.taxon import is_ncbitaxon_curie
@@ -509,8 +514,25 @@ def check_best_practices_rules(
     validate_alternative_records(data, report)
     validate_gene_model_issues(data, report)
     check_protein_binding_policy(data, report)
+    # Eukaryotic GO:0005737 is never a core location (projects/CYTOPLASM.md). The
+    # domain comes from the UniProt record beside the review; with the ontology, the
+    # advice names any asserted location that makes the row TOO_GENERAL.
+    check_cytoplasm_policy(
+        data,
+        report,
+        Path(yaml_file) if yaml_file is not None else None,
+        ancestors=go_ancestors() if check_ontology else None,
+    )
     check_nd_policy(data, report, yaml_file)
     check_ontology_change_policy(data, report)
+    # Author-supplied GO ids are checked for obsoletion here because neither the
+    # (deliberately absent) existing-annotation id check nor the core_functions
+    # dynamic enums reach it: an obsoleted term is still branch-reachable.
+    check_obsolete_authored_terms(
+        data,
+        report,
+        build_label_lookup(get_project_root(), use_ontology=check_ontology),
+    )
     check_decomposition(
         data,
         report,
