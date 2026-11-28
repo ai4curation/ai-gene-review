@@ -67,5 +67,5 @@ Stage rows and the GO:0000323 row checked under rule 11 (no GO:0005768 root row 
   stands on UVRAG's lysosome lines, which are KEEP_AS_NON_CORE. Late endosome and autophagosome are
   not lytic vacuoles, so they could not be MODIFY replacements. WRONG_QUALIFIER CHECK (GO_CENTRAL).
   The MODIFY-without-propagation_review warning is gone.
-- Not changed: the GO:0031410 cytoplasmic vesicle MODIFY row still lists early endosome among its
-  replacements (now a non-core claim); validation does not warn, left for the coordinator.
+- GO:0031410 cytoplasmic vesicle MODIFY row: action unchanged; the coordinator dropped early endosome
+  from its replacements in this batch, since the early endosome rows are now non-core.
