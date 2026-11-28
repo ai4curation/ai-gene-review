@@ -589,5 +589,24 @@ According to PubMed:
   Agrees with the held-out review position (knowledge gap, no annotation). The report does not
   contain the local RESULTS.md. Its taurine-depletion alternative for the vigabatrin result is a
   lead only; not verified here.
-- `cys321-interchain-disulfide` and the gene-level OpenScientist deep research: still running at
-  the time of this entry.
+- `ABAT-hypotheses/cys321-interchain-disulfide/openscientist.md`: completed. Refutes the
+  interchain disulfide: Cys321 SG-SG 38.04 +/- 0.19 A across 14 dimers in 7 pig structures (37.6 A
+  in my 1OHV measurement), Cys321 buried, cysteine at 321 only in mammals; the [2Fe-2S] cluster on
+  Cys163/Cys166 of both subunits is the inter-subunit bridge. It also notes that GO:0051537 is
+  missing from GABA-AT orthologs, in line with the NEW row proposed here. The report does not
+  contain the local RESULTS.md. Its suggestion that 2-mercaptoethanol disassembles the cluster
+  (explaining the dissociable 100 kDa species) is a hypothesis.
+- Gene-level `just deep-research-openscientist human ABAT`: launched twice; the first run died
+  with the session interruption and the second ended without writing a report (no error in the
+  log, process gone after a session restart). No `ABAT-deep-research-openscientist.md` exists.
+
+## Additional checks (2026-11-28, prompted by the dismech curation session; both re-run here)
+
+- Genomics England PanelApp (`/api/v1/genes/ABAT/`): ABAT is green (confidence 3) for
+  "Mitochondrial DNA depletion syndrome" on panels 533, 539 and 112, each citing only
+  PMID:25738457. The mtDNA role is therefore in diagnostic use without independent replication.
+- IMPC (`genotype-phenotype` core, marker_symbol:Abat): homozygotes show "preweaning lethality,
+  complete penetrance" (Viability Primary Screen, 3 records); heterozygotes "decreased erythrocyte
+  cell number". This corrects my earlier statement that no germline knockout data exist. A
+  high-throughput lethality call shows the gene is required, not what it does, so it supports no
+  molecular-function or process annotation by itself.
