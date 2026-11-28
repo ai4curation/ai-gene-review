@@ -46,7 +46,8 @@ protein or test egress timing under in-vivo immune and physiological pressures.
 ## Orthologs and PANTHER/PAINT
 
 Tarr et al. identified clear Plasmodium orthologs by synteny, including
-`PVX_097930` in P. vivax Sal-1 and `PBANCA_1107000` in P. berghei ANKA. UniProt
+`PVX_097930` in P. vivax Sal-1 and `PBANCA_1107000` in P. berghei ANKA; the
+P. berghei locus appears in UniProt and PlasmoDB as `PBANKA_1107000`. UniProt
 currently groups 21 Plasmodium proteins under Pfam `PF30120` and InterPro
 `IPR062603`, including `A5KB02` for `PVX_097930` and `A0A509ALQ2` for
 `PBANKA_1107000`. No P. vivax or P. berghei experiment was done in PMID:31942933,
