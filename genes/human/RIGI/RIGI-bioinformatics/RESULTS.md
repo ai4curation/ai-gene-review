@@ -1,12 +1,13 @@
 # RIG-I (RIGI, UniProt O95786) variant placement and structural analysis
 
-All measurements below are computed by the scripts in this folder from public data (UniProt, PDBe/RCSB, AlphaFold DB, ClinVar, gnomAD v4): no result is written into the text or the code by hand. Two things are inputs rather than results, and both are hand-written: the variant list in `variants.yaml` (identity and literature source only) and the panel of PDB entries named in `02_structure_inventory.py` and `03_variant_placement.py`, chosen from the PDBe SIFTS listing. Rerun with
+All measurements below are computed by the scripts in this folder from public data (UniProt, PDBe/RCSB, AlphaFold DB, ClinVar, gnomAD v4): no result is written into the text or the code by hand. Two things are inputs rather than results, and both are hand-written: the variant list in `variants.yaml` (identity and literature source only) and the panels of PDB entries named in `02_structure_inventory.py`, `03_variant_placement.py` and `05_hel2i_allele_split.py`, chosen from the PDBe SIFTS listing, together with the four residue positions that `05_hel2i_allele_split.py` tests. Rerun with
 
 ```
 uv run python 01_fetch_data.py
 uv run python 02_structure_inventory.py
 uv run python 03_variant_placement.py
 uv run python 04_helicase_closure_and_af.py
+uv run python 05_hel2i_allele_split.py
 ```
 
 (run from this folder; `data/` is git-ignored and recreated by `01_fetch_data.py`; `variants.yaml` is the only hand-written input and holds variant names and their sources). Data retrieved 2026-11-26.
@@ -64,7 +65,7 @@ PDB 5E3H is human RIG-I (residues 232-925) with double-stranded RNA and ADP-BeF3
 | Gln517 | 4.44 | 3.55 | 7.53 (6.66-10.94) | the only one of the three that reaches CARD2, and the weakest member of that interface; not an RNA contact |
 | Asp550 | 8.31 | 3.99 | 6.61 (5.85-14.84) | touches neither CARD2 nor RNA; packs against the linker and inside the Hel2i fold, so its effect must be indirect |
 
-- So the earlier summary of this folder, that one Hel2i surface is "used twice" and that substitutions in it both release the CARDs and degrade RNA proofreading, was too coarse: it is true of the surface as a whole and false of each allele taken singly. E510V removes an RNA contact, Q517H perturbs the gate at its weakest point, and D550A/D550Y act from inside the fold. An independent OpenScientist run on the same deposited coordinates reached the same split and the same three CARD2 distances to two decimal places (`../RIGI-hypotheses/hel2i-gate-sms2-variants/openscientist.md`); it was given no access to this folder.
+- So the earlier summary of this folder, that one Hel2i surface is "used twice" and that substitutions in it both release the CARDs and degrade RNA proofreading, was too coarse: it is true of the surface as a whole and false of each allele taken singly. E510V removes an RNA contact, Q517H perturbs the gate at its weakest point, and D550A/D550Y act from inside the fold. An independent OpenScientist run on the same deposited coordinates reached the same split and the same three CARD2 distances to two decimal places (`../RIGI-hypotheses/hel2i-gate-sms2-variants/openscientist.md`); it was given no access to this folder, which its own report records. The agreement is claimed for the split and those three distances and for nothing wider. The RNA medians differ (3.10 against 2.55 A for Glu510, 7.53 against 7.20 for Gln517, 6.61 against 6.39 for Asp550) because this script measures twelve ligand-bound chains and the run measured thirty-one across eleven entries, and the Arg109 anchor count differs slightly, 50 atom pairs here against 51 there. The cause of that last difference is not established: correcting a half-open range in this script's Hel2i enumeration left every output byte-identical, so it was not the explanation.
 - The strongest candidate for an allele that directly breaks the autoinhibitory interface is therefore **R109C**, on the CARD2 side, not any of the Hel2i substitutions. That cuts against its weak population and ClinVar standing (14 alleles in gnomAD v4, a variant of uncertain significance), and the tension is left standing rather than resolved here.
 - What the published biophysics supports is the gate itself, and at the level of the surface rather than the residue: hydrogen-deuterium exchange and single-molecule work on E510V and Q517H report a loosened latch-gate engagement in apo RIG-I (PMID:35580046). Nothing here was tested experimentally; these are measurements on static structures.
 

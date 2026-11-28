@@ -38,7 +38,8 @@ def main():
         mp, ident, _ = vp.map_to_human(dseq)
         h2d = {h: nums[i - 1] for h, (i, _) in mp.items()}
         # atom-pair counts per CARD-side residue against Hel2i, to rank the interface anchors
-        hel2i = [res[h2d[h]][1] for h in range(*REG["Hel2i_region"]) if h in h2d]
+        s2, e2 = REG["Hel2i_region"]
+        hel2i = [res[h2d[h]][1] for h in range(s2, e2 + 1) if h in h2d]
         hel_atoms = [a for r in hel2i for a in r if a.element != "H"]
         ns = NeighborSearch(hel_atoms)
         for h in list(range(1, 173)):
