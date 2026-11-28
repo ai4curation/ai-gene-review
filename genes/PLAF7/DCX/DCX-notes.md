@@ -40,7 +40,17 @@ growth, schizont progression, microneme secretion and invasion, but the current
 review keeps those as downstream phenotypes. The most direct mechanism is
 tubulin binding and support of microtubule assembly. No experiment identifies a
 signal-transduction pathway, so the InterPro doublecortin-domain import should
-be removed.
+be removed. That is deliberate divergence from the existing human `DCX` review,
+where the same InterPro doublecortin-domain mapping is kept as non-core because
+vertebrate DCX has separate RAC1-dependent signaling evidence.
+
+The PMID:33633135 polymerization assay used refolded recombinant
+E. coli-expressed Plasmodium alpha-tubulin-I and beta-tubulin and measured
+turbidity at 340 nm. The assay is enough, together with the miR-197 parasite
+staining phenotype, to support microtubule stabilizing activity and positive
+regulation of microtubule polymerization, but the structural identity of the
+polymerization products and the endogenous effector site need higher-resolution
+follow-up.
 
 ## Orthologs and PANTHER/PAINT
 
