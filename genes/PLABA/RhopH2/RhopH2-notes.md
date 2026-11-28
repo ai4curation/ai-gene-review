@@ -30,8 +30,16 @@ Schureck et al. and Ho et al. solved cryo-EM structures of soluble
 P. falciparum RhopH and found a 1:1:1 CLAG3/RhopH2/RhopH3 complex in which
 CLAG3 bridges RhopH2 and RhopH3 [PMID:33393463, PMID:34446549]. These
 structures support the P. berghei RhopH2 ortholog as a likely structural subunit
-that contributes to channel activity, while leaving the P. berghei complex and
-the membrane-integral PSAC state to be tested directly.
+when combined with Ito et al.'s P. falciparum RhopH2 knockdown, which
+co-depleted CLAG3 and blocked intact RhopH transfer to the next erythrocyte
+[PMID:28221136]. The P. berghei complex and the membrane-integral PSAC state
+remain to be tested directly.
+
+The P. berghei UniProt entry repeats the P. falciparum invasion-capacity
+statement from Counihan et al., but that paper's direct P. berghei disruption
+phenotype is growth and schizont maturation, not merozoite invasion. No
+merozoite-invasion process should be inferred from the P. berghei record without
+species-specific invasion evidence.
 
 ## Orthologs and PANTHER/PAINT
 

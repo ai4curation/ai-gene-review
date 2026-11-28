@@ -29,7 +29,9 @@ configured. No provider-authored deep-research file was created.
   purified native RhopH from parasite lysate and likewise found CLAG3.1 between
   RhopH2 and RhopH3, with RhopH2 contacting CLAG3.1 through residues 385-830
   [PMID:34446549]. These structures support RhopH2 as a structural subunit of a
-  complex that contributes to PSAC channel activity; they do not resolve the
+  complex that contributes to PSAC channel activity when combined with Ito et
+  al.'s RhopH2 knockdown, which co-depleted CLAG3 and blocked intact RhopH
+  transfer to the next erythrocyte [PMID:28221136]. They do not resolve the
   membrane-integral state. RhopH2's predicted 739-759 transmembrane helix should
   also be treated cautiously because Counihan et al. found carbonate/urea
   extraction consistent with predominantly peripheral membrane association in
