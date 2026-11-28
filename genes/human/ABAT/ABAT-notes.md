@@ -106,7 +106,7 @@ OpenScientist hypothesis jobs were launched (see the end of this file for their 
    measured in that family. The adult-survival phenotype should not be attributed to ABAT
    deficiency on present evidence.
 5. **The mtDNA / nucleoside-salvage role is not established.** No direct assay; one laboratory;
-   patient fibroblast mtDNA 55-82% of control (not in the diagnostic depletion range). Recorded as
+   patient fibroblast mtDNA 44-82% of control (not in the diagnostic depletion range). Recorded as
    a knowledge gap, not as an annotation. GOA does not carry it either.
 6. **Numbering.** Pig structures use mature numbering (human = pig + 28). The exon 4 deletion is
    c.199_316del, p.Asn67Valfs*8; "c.199-231del" in the text of PMID:27903293 is a slip.
@@ -522,7 +522,7 @@ Verbatim support is in section 2-J. Summary of what was and was not shown:
 
 **Do patients show mtDNA depletion clinically?**
 - Muscle: only one patient (S1, L211F) has muscle data, and it is respiratory-chain enzymology, not mtDNA quantification.
-- Fibroblasts: three patients (L211F sibs; P152S/G465R) show 55–82% of control, i.e. mild reduction, not in the diagnostic range for depletion; clear only in quiescent culture.
+- Fibroblasts: three patients (L211F sibs; P152S/G465R) show 44–82% of control (44% and 55% for the L211F sibs in low serum, 65% for P152S/G465R), i.e. mild reduction, not in the diagnostic range for depletion; clear only in quiescent culture.
 - No other clinical report in the cache (Tsuji, Louro, Nagappa, Koenig, Hegde, Kennedy, Alammary) reports muscle biopsy, mtDNA copy number, lactic acidosis or other mitochondrial-disease markers; Alammary reports an MRS lactate peak that the authors attribute to respiratory acidosis. Koenig 2017 reportedly does not discuss mtDNA depletion **[web summary]**.
 - Conclusion for curation: "mtDNA depletion syndrome" for ABAT rests on one family plus cell models from one laboratory. The GABA-catabolic defect is established by enzyme assay, metabolites and MRS in multiple families.
 
