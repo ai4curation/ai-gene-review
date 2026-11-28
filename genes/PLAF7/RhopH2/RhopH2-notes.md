@@ -22,13 +22,33 @@ configured. No provider-authored deep-research file was created.
   RhopH2 and RhopH3 are first deposited into the nascent parasitophorous vacuole
   and exported later to assemble with Clag3 at the host cell membrane
   [PMID:35393572].
+- **RhopH complex structure.** Two 2021 cryo-EM studies resolved the soluble
+  CLAG3/RhopH2/RhopH3 complex that traffics before host-membrane insertion.
+  Schureck et al. purified a stable soluble 1:1:1 complex and solved a 2.9 A
+  structure in which CLAG3 bridges RhopH2 and RhopH3 [PMID:33393463]. Ho et al.
+  purified native RhopH from parasite lysate and likewise found CLAG3.1 between
+  RhopH2 and RhopH3, with RhopH2 contacting CLAG3.1 through residues 385-830
+  [PMID:34446549]. These structures support RhopH2 as a structural subunit of a
+  complex that contributes to PSAC channel activity; they do not resolve the
+  membrane-integral state. RhopH2's predicted 739-759 transmembrane helix should
+  also be treated cautiously because Counihan et al. found carbonate/urea
+  extraction consistent with predominantly peripheral membrane association in
+  ring-stage parasites [PMID:28252383].
 - **Nutrient uptake.** RhopH2 knockdown reduced sorbitol- and alanine-mediated
   lysis of infected erythrocytes, which is a readout for uptake through the
   parasite-induced new permeability pathways, and depleted essential
   vitamins/cofactors and pyrimidine-biosynthesis intermediates [PMID:28252383].
   RhopH2 is therefore needed for the host-membrane nutrient pathway, but the
   pore-forming subunit and RhopH2-specific molecular activity remain unresolved;
-  no channel activity should be asserted directly on RhopH2.
+  no unqualified channel activity should be asserted on RhopH2.
+- **Declined invasion annotation.** Although UniProt summarizes RhopH2 as
+  required for maintaining merozoite invasion capacity, Counihan et al. reported
+  that first-cycle RhopH2 knockdown did not impair transition into cycle two,
+  and interpreted the later reduced invasion rate as an indirect consequence of
+  merozoite clumping after the nutrient-uptake defect [PMID:28252383].
+  Pasternak et al. likewise noted that RhopH3, but not RhopH2 or Clag3, had been
+  implicated directly in invasion [PMID:35393572]. We therefore do not propose a
+  merozoite-invasion biological-process annotation for RhopH2.
 
 ## Orthologs and PANTHER/PAINT
 

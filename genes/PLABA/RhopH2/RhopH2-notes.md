@@ -26,6 +26,13 @@ orthology-backed inferences from P. falciparum, with the P. berghei inducible
 knockdown as species-specific support that the blood-stage requirement is
 conserved.
 
+Schureck et al. and Ho et al. solved cryo-EM structures of soluble
+P. falciparum RhopH and found a 1:1:1 CLAG3/RhopH2/RhopH3 complex in which
+CLAG3 bridges RhopH2 and RhopH3 [PMID:33393463, PMID:34446549]. These
+structures support the P. berghei RhopH2 ortholog as a likely structural subunit
+that contributes to channel activity, while leaving the P. berghei complex and
+the membrane-integral PSAC state to be tested directly.
+
 ## Orthologs and PANTHER/PAINT
 
 `A0A509AKZ5` (`PBANKA_0830200`) has no Pfam, InterPro, or PANTHER
