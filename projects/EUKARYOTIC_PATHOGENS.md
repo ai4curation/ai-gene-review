@@ -251,6 +251,10 @@ pattern for cross-species family work and avoid duplicating that status page.
 host-interface proteins should be treated as classification or family-coverage
 gaps, not as missed IBA propagation.
 
+When this subproject starts, prioritize potential antifungal drug targets,
+including *Candida auris* FKS1, the echinocandin target, alongside
+host-interface families with PANTHER classification gaps.
+
 First concrete batches:
 
 - *A. fumigatus*: RodA/RodB/RodC hydrophobins, asp-hemolysin, pptB, cwhA, fumR,
