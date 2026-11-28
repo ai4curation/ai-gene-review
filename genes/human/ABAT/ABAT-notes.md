@@ -120,6 +120,9 @@ OpenScientist hypothesis jobs were launched (see the end of this file for their 
    (source defect recorded). (d) UniProt marks PLP-binding residues 164-165 as "in other chain";
    relative to the Schiff-base Lys357 they are in the same subunit and 380-381 come from the
    partner (source defect recorded, CHECK).
+9. Phe480Cys (c.1439T>G), homozygous in one family of a consanguineous-family cohort
+   [PMID:39281811 "ABAT (c.1439 T > G; p.Phe480Cys)"], added to the variant inputs: fully buried
+   (accessibility 0.01), no GABA or enzyme confirmation, so of uncertain significance.
 7. A T-cell-specific Abat deletion exists in mouse (PMID:36192601; the paper behind the mouse
    GO-CAM IMP rows): GABA is diverted into the TCA cycle through ABAT in TH17 cells. No germline
    knockout phenotype paper was found.

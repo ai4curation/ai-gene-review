@@ -45,10 +45,11 @@ Human numbering is the UniProtKB:P80404 precursor (500 residues) throughout.
 | Arg377Trp | dimer interface | 10.9 | 2.9 | 0.29 / 0.04 | 6 | 0.928 | Contacts Asp237 of the partner subunit (inter-subunit salt bridge) |
 | Gly465Arg, Gly465Asp | small domain, C-terminal segment | 12.9 | 8.0 | 0.02 / 0.02 | 7 | 0.970, 0.966 | Buried glycine; a charged side chain cannot be accommodated |
 | Leu478Pro | small domain, C-terminal segment | 14.9 | 12.0 | 0.02 / 0.02 | 10 | 0.970 | Buried invariant leucine replaced by proline |
+| Phe480Cys (c.1439T>G) | small domain, C-terminal segment | 18.4 | 13.8 | 0.01 / 0.01 | 7 | 0.846 | Fully buried aromatic; reported homozygous in one family (PMID:39281811) without GABA or enzyme confirmation |
 
 - Every reference residue above matches the canonical sequence, and each printed cDNA change gives the printed protein change on the MANE CDS (checked for c.888G>T, c.1129C>T and c.316G>A as well).
 - Asp237Asn (ClinVar likely pathogenic) is the other half of the Arg377 contact: Asp237 goes from 0.72 accessible in the monomer to 0.00 in the dimer and touches Arg377 of the partner subunit. Arg377Trp and Asp237Asn therefore hit the same inter-subunit salt bridge from opposite sides.
-- Class comparison: the 12 positions with patient or ClinVar pathogenic/likely pathogenic missense variants have median accessibility 0.03 (7 of 12 below 0.1), against 0.26 for the 11 positions with homozygous missense variants in gnomAD and 0.19 for all 379 gnomAD missense positions.
+- Class comparison: the 13 positions with patient or ClinVar pathogenic/likely pathogenic missense variants have median accessibility 0.02 (8 of 13 below 0.1), against 0.26 for the 11 positions with homozygous missense variants in gnomAD and 0.19 for all 379 gnomAD missense positions.
 - Three mechanistic classes follow from position: active-site (Arg220Lys, Gln296His), dimer-interface (Arg377Trp, Asp237Asn; Arg220 is both) and buried fold positions (Pro152, Leu211, Phe213, Gly331, Gly465, Leu478). Arg92Gln fits none of them.
 
 ## 4. Truncating and splice variants
