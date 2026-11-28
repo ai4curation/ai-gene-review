@@ -46,6 +46,18 @@ termination. The family also contains archaeal aRF1 proteins, so the
 cytoplasmic eukaryotic process is not family-root biology, but the current PAINT
 placements do not propagate it into the archaeal leaves.
 
+ETF1 also performs the stop-codon recognition and peptide-release step at
+premature termination codons during nonsense-mediated decay. PMID:19417104
+places eRF1 and eRF3 in the SURF complex and states that accumulated
+ribosome:UPF1:eRF1:eRF3:EJC complexes physically bridge the ribosome and EJC
+through eRF1, eRF3 and UPF1 [PMID:19417104 "SMG-1 and Upf1 transiently form a
+surveillance complex termed \"SURF\" that includes eRF1 and eRF3 on
+post-spliced mRNAs during recognition of PTC"]. That makes ETF1 a direct
+participant in NMD recognition, not merely the substrate or output of the
+pathway. As a comparator check, local UPF1, UPF2 and UPF3B reviews carry
+GO:0000184, and a read-only QuickGO query on 2026-11-28 found a human GSPT1
+GO:0000184 TAS row while GSPT2 returned no GO:0000184 rows.
+
 Some GOA rows reflect ETF1 as a substrate or execution factor rather than as the
 writer/regulator. The protein methylation row from PMID:18539146 overstates
 ETF1's role: N6AMT1/TRMT112 methylates human eRF1 rather than eRF1 catalyzing
@@ -64,3 +76,19 @@ post-termination ribosome disassembly. GSPT1 has no local human gene review yet,
 but ABCE1 already has a review accepting NTPase/ATPase-driven ribosome
 disassembly on cytosolic ribosomes [PMID:20122402 "ABCE1 dissociates post-TCs
 into free 60S subunits and mRNA- and tRNA-bound 40S subunits"].
+
+The second ETF1 production GO-CAM, `gomodel:63d320cd00001733`, covers RNF14- and
+RNF25-dependent K6 ubiquitination and degradation of stalled eRF1. That model
+uses ETF1's normal `GO:0003747` release-factor activity and is consistent with
+the RNF14/RNF25 row in this review, but it was left unreviewed because the
+family PR focuses on the conserved release-factor mechanism and ETF1 is the
+quality-control substrate rather than the E3 ligase in the stalled-ribosome
+model.
+
+The Shiftless/-1PRF evidence also uses ETF1 as the eRF1 effector recruited to
+prematurely terminate -1PRF products [PMID:30682371 "Downregulation of
+translation release factor eRF3 or eRF1 reduced SFL-mediated premature
+translation termination"]. GO:0006449 makes ETF1 sound like the upstream
+regulator, so the existing rows are over-annotated; a future focused review
+should ask whether a direct term exists for eRF1-mediated premature termination
+during Shiftless inhibition of programmed frameshifting.
