@@ -49,3 +49,34 @@ The YAML `description` field was revised to keep it as a standalone biological s
 - Out of scope but on the same evidence: the late endosome IDA and early endosome IDA rows
   (PMID:19270696) and the endosome IEA rows rest on the same GFP-Rubicon data; left unchanged for
   the endosome series.
+
+## 2026-11-24 ORGANELLES endosome batch 2
+
+Stage rows checked under rule 11 (no GO:0005768 root row exists for RUBCN).
+
+- Rows: GO:0005769 early endosome (IBA, IEA, EXP PMID:20974968, IDA PMID:19270696) and
+  GO:0005770 late endosome (IBA, IEA, IDA PMID:19270696). All were ACCEPT; all are now
+  KEEP_AS_NON_CORE.
+- Sources: the PAINT IBD at PTN002915566 (PTHR45971) for both stages is seeded only by
+  UniProtKB:Q92622, so the IBAs stand on RUBCN's own data. The IEA rows map UniProt items tagged
+  ECO:0000269 to PMID:19270696 (late, early) and PMID:20974968 (early).
+- Readability: PMID:19270696 is abstract-only and has no PMC copy; its abstract says only
+  [PMID:19270696 "GFP-Rubicon was localized at the endosome/lysosome"]. PMID:20974968 is
+  abstract-only; PMC2984168 (DOI 10.1073/pnas.1010554107) returned no full text from the PMC
+  API, Europe PMC returned a server error and the PMC web page returned a captcha, so nothing was
+  read beyond the abstract, which states no localisation.
+- Readable line, perturbed: overexpressed Rubicon-EGFP in PMID:19270693 (full text cached) is
+  [PMID:19270693 "occasionally labeled with the early endosomal marker EEA1"], mostly Lamp1-positive,
+  partly LBPA-positive, and on enlarged vacuoles the overexpression produces. Rule 11 excludes
+  this line. PMID:20943950 (full text cached) shows Rab7 binding via the RH domain but no
+  marker-resolved Rubicon localisation; PMID:32632011 is structural.
+- Call: curator deference (rule 9) keeps both stages, as non-core; UniProt records the early pool
+  as minor. Rab7 binding is a mechanism of recruitment, not a location line. Both stages were
+  removed from core_functions.locations; the endosome root is entailed by the kept stage rows, so
+  no root location or NEW row was added. WRONG_QUALIFIER CHECKs (GO_CENTRAL) on both IBA rows.
+- Not changed: the lysosome rows (lysosome batch 2). Their reason still says the late endosome
+  stays in core_functions.locations, which this batch changed; left untouched as instructed and
+  reported to the coordinator.
+- Close alternatives: ACCEPT for the late endosome if endogenous Rubicon is shown on RAB7- or
+  LBPA-positive late endosomes; MARK_AS_OVER_ANNOTATED for either stage if the unread figures
+  show only overexpressed protein.
