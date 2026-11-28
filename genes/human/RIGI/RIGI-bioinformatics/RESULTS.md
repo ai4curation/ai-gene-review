@@ -1,6 +1,6 @@
 # RIG-I (RIGI, UniProt O95786) variant placement and structural analysis
 
-All numbers below are produced by the scripts in this folder from public data (UniProt, PDBe/RCSB, AlphaFold DB, ClinVar, gnomAD v4). Nothing is hardcoded; rerun with
+All measurements below are computed by the scripts in this folder from public data (UniProt, PDBe/RCSB, AlphaFold DB, ClinVar, gnomAD v4): no result is written into the text or the code by hand. Two things are inputs rather than results, and both are hand-written: the variant list in `variants.yaml` (identity and literature source only) and the panel of PDB entries named in `02_structure_inventory.py` and `03_variant_placement.py`, chosen from the PDBe SIFTS listing. Rerun with
 
 ```
 uv run python 01_fetch_data.py
