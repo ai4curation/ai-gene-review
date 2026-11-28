@@ -41,7 +41,6 @@ PARALOGS = {  # human Kir family members + bacterial reference
     "KCNJ2_Kir2.1": "P63252", "KCNJ11_Kir6.2": "Q14654", "KCNJ1_Kir1.1": "P48048",
     "KCNJ10_Kir4.1": "P78508",
 }
-ORTHOLOGS = {"mouse": "P48542", "rat": "P48550", "chicken_GIRK2?": None}
 STRUCTURES = {
     # id: description. All are mouse GIRK2 (Kcnj6) constructs.
     "3SYA": "mouse GIRK2 + PIP2 (X-ray, 3.0 A), Whorton & MacKinnon 2011",

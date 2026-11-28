@@ -65,7 +65,9 @@ disordered tail 390-423 (mean 57.8), which carries the PDZ-binding motif, are lo
 ClinVar holds 152 small variants named on NM_002240 (230 records for the gene including large
 copy-number variants). Only four are pathogenic or likely pathogenic, and they are exactly the
 literature variants: p.Thr152del (Pathogenic), p.Gly154Ser, p.Gly154Arg and p.Leu171Arg (Likely
-pathogenic). p.Gly154Cys has no pathogenic classification in this set. All four lie in the filter or
+pathogenic). p.Gly154Cys has no pathogenic classification in this set. Three further missense variants carry
+conflicting classifications of pathogenicity (p.Asp15Asn, p.Pro276Leu, p.Leu404Pro); all three are in
+the cytoplasmic domains, none in the pore. All four lie in the filter or
 M2. The 70 missense variants of uncertain significance are spread over the cytoplasmic and
 extracellular regions (19 N-terminal, 32 C-terminal, 13 extracellular loops, 5 transmembrane, 1 in
 the filter: p.Thr152Ile). All nine truncating variants (nonsense or frameshift) are classified as of

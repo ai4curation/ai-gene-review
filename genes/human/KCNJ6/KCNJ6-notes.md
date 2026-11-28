@@ -101,7 +101,10 @@
 - Golgi (HDA): kept as non-core; the cited screen itself emphasises plasma membrane.
 - Curation gap, not a knowledge gap: human KCNJ6 lacks synaptic location rows that the mouse
   ortholog carries by IDA (presynaptic membrane, parallel fibre to Purkinje cell synapse); not added
-  here because no human data were found.
+  here. This is held to a stricter bar than the two ISS rows that were added: those name a specific
+  source (mouse Kcnj6, P48542, knockout and crystal structure), whereas the postsynaptic immuno-EM
+  (PMID:9920664) does not state its species in the cached abstract, so no source entity can be named
+  for an ISS location row without reading the full text.
 - UniProt note: the SUBUNIT text has a typo ("KCNJ5/GRIK4" for GIRK4). Recorded here only; it does
   not affect any annotation.
 
@@ -117,3 +120,14 @@
   was interrupted and left no output; the hypothesis jobs were relaunched on 2026-11-28.
 - GO-CAM reviews written for the two mouse models that contain Kcnj6
   (gomodel:62f58d8800006739 and gomodel:62f58d8800007392).
+
+### 2026-11-28 review round 1 (automated reviewer on the PR)
+
+- Golgi (HDA, PMID:16780588): changed KEEP_AS_NON_CORE to UNDECIDED. The paper's narrative says
+  KCNJ6 "localized at the PM only"; the table the row rests on is not in the cache.
+- DRD2 co-IP row: changed REMOVE to MODIFY with D2 dopamine receptor binding (GO:0031749, checked in
+  QuickGO). The earlier reason wrongly said no more specific term existed. The three Kir3-subunit
+  co-IP rows stay REMOVE.
+- NEW ISS rows now carry `supporting_entities: UniProtKB:P48542`; the G beta-gamma binding row also
+  quotes the UniProt by-similarity SUBUNIT statement.
+- RESULTS.md now mentions the three ClinVar variants with conflicting classifications.
