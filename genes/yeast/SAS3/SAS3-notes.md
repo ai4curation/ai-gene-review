@@ -53,3 +53,48 @@
   actual 38 rows.
 - Corrected the audit summary's final row/action totals after the new
   `GO:0036408` row: `final_rows: 45` and `final_actions.NEW: 1`.
+
+## 2026-10-10 refresh
+
+- Re-fetched `yeast/SAS3`, bringing the review to the current 36 GOA rows and
+  adding six current rows for IntAct protein interactions, experimentally
+  supported UniProt protein-lysine-acetyltransferase activity, and ComplexPortal
+  NuA3a membership.
+- Dropped eight stale rows from the older GOA snapshot: obsolete keyword-derived
+  GO_REF:0000043 parent rows and two interaction rows no longer present in GOA.
+- Removed the three newly seeded generic `GO:0005515 protein binding` rows and
+  accepted the new experimental `GO:0061733 protein-lysine-acetyltransferase
+  activity` and `GO:1990467 NuA3a histone acetyltransferase complex` rows.
+- Added a conservative `NEW` row for `GO:0036408 histone H3K14
+  acetyltransferase activity`, which already exists as a GO molecular-function
+  term and is directly supported by NuA3 H3-tail substrate positioning in
+  PMID:41318527.
+- Kept the standing PAINT decisions: the broad `PANTHER:PTN004172926`
+  MYST-family rows are safe for Sas3/NuA3, and fungal `PANTHER:PTN008308138`
+  correctly places NuA3a complex membership on the Sas3 branch.
+- Addressed PR review by replacing the uncached Taverna full-text NuA3 composition
+  quote with cached primary text, adding Takechi and Nakayama zinc-finger evidence
+  to the zinc-binding row, and making the core function the residue-specific
+  H3K14 acetyltransferase activity rather than its generic HAT parent.
+
+## 2026-11-29 reconciliation of the two independent SAS3 passes
+
+- The two entries above record two passes that ran independently: this branch's
+  IBA-campaign pass (2026-10-01) and the fungal-MYST re-review that landed on
+  `main` (2026-10-10, #4608, with the REMOVE re-review in #6551). They converged
+  on the same conclusions, including the `NEW` row for
+  `GO:0036408 histone H3K14 acetyltransferase activity` and that term as the core
+  molecular function.
+- Merging `main` into this branch kept `main`'s curation wherever the two differed:
+  the `source_defects` WRONG_GENE_PRODUCT request repointing the PMID:11731479
+  mutant-phenotype rows to SAS2, the `locations` and `in_complex` fields on the core
+  function, the `GO_REF:0000033` `reference_review`, the PMID:10600516 zinc-finger
+  quote on the zinc-binding row, and the primary-text quotes that replaced
+  citation-line text on the NuA3a/NuA3b rows.
+- The one point on which the passes disagreed is the eight source assertions no
+  longer in current GOA. The 2026-10-10 pass dropped them; this branch keeps them
+  with `retired: true`, which is what the IBA campaign's
+  `verify_sources.py` source-preservation check requires of a gene it records as
+  reviewed, and `retired: true` remains the convention in use across the corpus.
+  They are the six `GO_REF:0000043` keyword rows and the two IntAct rows from
+  PMID:16554755 and PMID:21179020; the review therefore carries 45 rows.
