@@ -71,8 +71,19 @@
   - L171R (mouse L173R): constitutive non-selective current, Ca2+ entry, no G protein activation;
     heteromers silent [PMID:29852244 "Expression of a tandem dimer containing GIRK1 and
     GIRK2(p.Leu171Arg) did not lead to any currents, suggesting heterotetramers are not functional"].
-  - No functional data exist for human p.Thr152del or p.Gly154Arg; their mechanism is inferred from
-    position (see bioinformatics results).
+  - human G154S: [PMID:35411015 "We observe mutation-induced loss of selectivity, changes in ion
+    occupancy and altered filter geometry"; "We further present a functional characterization of
+    the human GIRK2G154S mutant validating our computational findings"].
+  - T152del: assayed as mouse Kir3.2 T154del among the selectivity-loss mutants [PMID:34881429
+    "Kir3.2 G156S permeates Li+ better than Rb+ , while T154del or L173R of Kir3.2 and T158A of
+    Kir3.4 permeate Rb+ better than Li+"]. That paper also reports a second, blocker-resistant
+    Li+-permeable route specific to G156S.
+  - No functional data were found for p.Gly154Arg; its mechanism is inferred from position (see
+    bioinformatics results).
+  - Heteromers: whether mutant subunits silence GIRK1-containing channels or are rescued by them
+    depends on the study and stoichiometry (weaver rescued by GIRK1, PMID:10493734; tandem
+    GIRK1-GIRK2 L171R silent, PMID:29852244). Treated here as a second consequence alongside the
+    cation leak, not as the primary mechanism.
 - Structural placement and ClinVar/gnomAD analysis: `KCNJ6-bioinformatics/RESULTS.md`.
 - Open: why lipodystrophy? GIRK2 in AgRP neurons restrains adiposity in mice [PMID:37594983], which
   makes a neuroendocrine route plausible, but neither route has been tested for the human variants.
@@ -93,3 +104,16 @@
   here because no human data were found.
 - UniProt note: the SUBUNIT text has a typo ("KCNJ5/GRIK4" for GIRK4). Recorded here only; it does
   not affect any annotation.
+
+### 2026-11-28 addendum
+
+- A companion session curating the dismech Keppen-Lubinsky entry sent its own variant-on-structure
+  results. They agree with `KCNJ6-bioinformatics/RESULTS.md` (mouse = human + 2; T152 and G154 in
+  the filter; L171 on M2, about 14.4 A from the axis, packing against the neighbouring pore helix
+  and Y155) and with the gain-of-aberrant-function call. It cited PMID:35411015 and PMID:34881429,
+  which were then checked in PubMed and added above; an earlier statement here that no functional
+  data existed for T152del was wrong and has been corrected.
+- The first OpenScientist runs (deep research and two hypothesis jobs) were lost when the session
+  was interrupted and left no output; the hypothesis jobs were relaunched on 2026-11-28.
+- GO-CAM reviews written for the two mouse models that contain Kcnj6
+  (gomodel:62f58d8800006739 and gomodel:62f58d8800007392).

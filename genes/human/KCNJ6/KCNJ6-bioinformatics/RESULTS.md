@@ -95,4 +95,7 @@ Within the filter (150-157) only I153T (2 alleles), G154C (1) and Y157H (1) occu
 3. The single gnomAD allele of p.Gly154Cys agrees with the mild phenotype reported for that variant
    and argues against treating all substitutions at G154 as equivalent.
 4. Not computed here: effects on surface expression or heteromer assembly, and any energetic
-   prediction of filter stability. No functional data exist for human p.Thr152del or p.Gly154Arg.
+   prediction of filter stability. Functional data exist for G154S (mouse weaver and the human
+   channel, PMID:35411015), G154C (PMID:43080660), L171R (as mouse L173R, PMID:29852244) and the
+   deletion (as mouse T154del, PMID:34881429). No functional data were found for p.Gly154Arg; its
+   mechanism is inferred from its position.
