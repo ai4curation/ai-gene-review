@@ -577,3 +577,17 @@ According to PubMed:
 - Koenig 2017 (PMID:28411234) web summary of PMC5444310. [DOI](https://doi.org/10.1212/WNL.0000000000003936)
 - Cancer/other ABAT papers returned by searches and judged not relevant to the Mendelian disease or mechanism: 30662552, 35847853, 39972344, 33404980, 32804142 (titles/abstracts only).
 - Hits not opened (title lists only): 17690069, 15021235, 14984687, 7957393, 8412016, 2079831, 23842532 (older reviews/reports returned by the "GABA-transaminase deficiency" search), and results 26–62 of the Abat knockout search.
+
+
+## OpenScientist jobs (status 2026-11-28)
+
+- `ABAT-hypotheses/mtdna-nucleoside-salvage-role/openscientist.md`: completed. Verdict: direct
+  dNDP-to-dNTP conversion by ABAT refuted (no kinase fold or nucleotide-binding motif; local
+  alignments to mitochondrial nucleotide kinases score within a shuffled-sequence null), mtDNA
+  phenotype weakly supported and singly sourced (138 citing papers screened, none replicates the
+  biochemistry), GABA-independent mitochondrial role partially supported by gain of function only.
+  Agrees with the held-out review position (knowledge gap, no annotation). The report does not
+  contain the local RESULTS.md. Its taurine-depletion alternative for the vigabatrin result is a
+  lead only; not verified here.
+- `cys321-interchain-disulfide` and the gene-level OpenScientist deep research: still running at
+  the time of this entry.
