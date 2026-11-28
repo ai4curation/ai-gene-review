@@ -48,17 +48,24 @@ record.
   burden GWAS found `FKS1` as the major resistance driver and a 22,000-genome FKS1/FKS2
   survey found recurrent hotspot mutations in FKS1 but not FKS2 [PMID:42922472,
   "mutations in the β-1,3-glucan synthase gene FKS1 as the most significant driver"].
+- Two S. cerevisiae cryo-EM studies provide conserved structural context for fungal
+  FKS enzymes: the active site sits at the membrane-cytoplasm interface with a
+  transmembrane glucan path, and Rho1 binds FKS1 as the regulatory GTPase subunit of
+  the synthase holoenzyme [PMID:36949198, "glucan translocation path spanning the membrane
+  bilayer"; PMID:40021629, "GS holoenzyme comprises the glycosyltransferase FKS1"].
 
 ## Review decisions
 
 - Keep the exact beta-1,3-glucan synthase molecular function, the plasma membrane
-  location, the beta-1,3-glucan synthase complex component row, and the
-  `(1->3)-beta-D-glucan biosynthetic process` row.
+  location, and the beta-1,3-glucan synthase complex component row.
 - Mark generic `membrane` as too general because plasma membrane is retained.
 - Modify generic `glucosyltransferase activity` to the exact beta-1,3-glucan
   synthase term.
-- Modify the broad fungal-type cell-wall polysaccharide biosynthesis row to the
-  beta-1,3-glucan branch.
+- Modify the broad `(1->3)-beta-D-glucan biosynthetic process` and fungal-type
+  cell-wall polysaccharide biosynthesis rows to `GO:0071970`, the fungal cell-wall
+  beta-1,3-glucan branch used by the existing
+  `modules/fungal_beta_1_3_glucan_synthesis.yaml` module for this PANTHER
+  subfamily.
 - Do not add a GO drug-resistance annotation. `FKS1` hotspot alleles explain
   echinocandin MIC elevation, but the wild-type gene's evolved function is cell-wall
   glucan synthesis; the drug phenotype is evidence that the assayed enzyme is the
