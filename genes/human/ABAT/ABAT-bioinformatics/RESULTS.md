@@ -25,6 +25,7 @@ Human numbering is the UniProtKB:P80404 precursor (500 residues) throughout.
 ## 2. Cofactor sites and the dimer
 
 - Lys357 is 1.41 A from PLP (the Schiff-base lysine). Residues within 4 A of PLP: Cys163, Gly164, Ser165, Asn168, Phe217, His218, Gly219, Glu293, Asp326, Val328, Gln329, Lys357, Asn380, Thr381.
+- Each PLP is held by both subunits. Relative to the subunit whose Lys357 forms the Schiff base, Gly164 (3.08 A) and Ser165 (2.76 A) come from the same subunit, and Asn380 (3.67 A) and Thr381 (2.61 A) come from the partner subunit. The UniProt record states the opposite (164-165 "in other chain", 381 same chain). The OAT control shows the same arrangement (Thr322 from the partner subunit).
 - Residues contacting the vigabatrin adduct in 1OHW (substrate pocket): Ile100, Phe217, Arg220, Glu298, Gln329, Lys357, Phe379, Asn380, Thr381.
 - The [2Fe-2S] cluster is ligated by Cys163 and Cys166 of both subunits (S-Fe 2.2-2.3 A) and sits on the dimer axis. Cys163 is also within 4 A of PLP.
 - Cys321 cannot form an interchain disulfide in the native dimer: the Cys321 SG atoms of the two subunits are 37.6 A apart, Cys321 is buried (relative accessibility 0.02) and its nearest partner-subunit atom is 13.5 A away. Its neighbours are Val287, Ala288, His319, Ser316, Phe323 and Asp351, in the hydrophobic core of the major domain.
@@ -35,7 +36,7 @@ Human numbering is the UniProtKB:P80404 precursor (500 residues) throughout.
 | Variant | Location | dPLP (A) | d partner (A) | RSA monomer / dimer | Identical in 10 homologs | AlphaMissense | Structural reading |
 |---|---|---|---|---|---|---|---|
 | Arg92Gln | small domain, N-terminal segment | 24.6 | 11.3 | 0.19 / 0.19 | 4 | 0.198 (likely benign) | Partly exposed, far from both active site and interface; no structural explanation |
-| Gly106Ser | small domain | 17.5 | 4.5 | 0.08 / 0.03 | 10 | not listed here | Buried invariant glycine next to Thr477 and Pro104 |
+| Gly106Ser (c.316G>A) | small domain | 17.5 | 4.5 | 0.08 / 0.03 | 10 | not listed here | Buried invariant glycine, but c.316 is the last base of coding exon 4, so the primary effect is expected on the splice donor (see section 4) |
 | Pro152Ser | major domain | 14.9 | 10.7 | 0.04 / 0.04 | 7 | 0.766 | Buried proline; fold defect |
 | Leu211Phe | major domain core | 12.5 | 8.6 | 0.00 / 0.00 | 7 | 0.739 | Fully buried; contacts Val273, Val287, Ile290, Ile291 (same core as Cys321) |
 | Phe213Cys | major domain core | 10.7 | 7.1 | 0.01 / 0.01 | 8 | 0.922 | Fully buried aromatic; contacts Gln296 |
@@ -48,13 +49,14 @@ Human numbering is the UniProtKB:P80404 precursor (500 residues) throughout.
 - Every reference residue above matches the canonical sequence, and each printed cDNA change gives the printed protein change on the MANE CDS (checked for c.888G>T, c.1129C>T and c.316G>A as well).
 - Asp237Asn (ClinVar likely pathogenic) is the other half of the Arg377 contact: Asp237 goes from 0.72 accessible in the monomer to 0.00 in the dimer and touches Arg377 of the partner subunit. Arg377Trp and Asp237Asn therefore hit the same inter-subunit salt bridge from opposite sides.
 - Class comparison: the 12 positions with patient or ClinVar pathogenic/likely pathogenic missense variants have median accessibility 0.03 (7 of 12 below 0.1), against 0.26 for the 11 positions with homozygous missense variants in gnomAD and 0.19 for all 379 gnomAD missense positions.
-- Three mechanistic classes follow from position: active-site (Arg220Lys, Gln296His), dimer-interface (Arg377Trp, Asp237Asn; Arg220 is both) and buried fold positions (Gly106, Pro152, Leu211, Phe213, Gly331, Gly465, Leu478). Arg92Gln fits none of them.
+- Three mechanistic classes follow from position: active-site (Arg220Lys, Gln296His), dimer-interface (Arg377Trp, Asp237Asn; Arg220 is both) and buried fold positions (Pro152, Leu211, Phe213, Gly331, Gly465, Leu478). Arg92Gln fits none of them.
 
 ## 4. Truncating and splice variants
 
 - c.1278C>A gives a stop at codon 426 in coding exon 14 of 15, 103 nt upstream of the last exon-exon junction (CDS position 1381): nonsense-mediated decay is predicted by the 50-nt rule. If any protein were made it would lack residues 426-500, including Gly465 and Leu478.
 - The exon-level deletion written c.199-?_316+?del removes coding exon 4 exactly (CDS 199-316, 118 nt), shifts the frame and stops at codon 74, which is p.Asn67Valfs*8. A 33-nt deletion "c.199-231del" would be in frame and is not this allele.
 - c.168+1G>A is the donor site of coding exon 2 (junction after CDS position 168).
+- c.316G>A (published as p.Gly106Ser) changes the last nucleotide of coding exon 4 (CDS 199-316), the same exon that is removed by the exon-level deletion. It belongs with the splice alleles; no RNA study was reported.
 - ClinVar lists 28 pathogenic or likely pathogenic nonsense, frameshift and canonical splice variants, with premature stops from codon 8 to codon 433, and 14 deletions or copy-number losses that remove exons or the whole gene; they do not cluster in one region.
 
 ## 5. The "Arg497His" allele maps to a synonymous change on the canonical protein
@@ -62,7 +64,7 @@ Human numbering is the UniProtKB:P80404 precursor (500 residues) throughout.
 - The canonical sequence has alanine, not arginine, at position 497.
 - The coordinate printed in PMID:30644311 (chr16:8875215 G>A) has reference base G in GRCh37 and lies in ABAT. On the MANE Select transcript ENST00000268251 (the P80404 sequence) it is c.1431G>A, p.Thr477=, a synonymous change 50 nt into the last coding exon. It is p.Arg497His only on the non-canonical transcript ENST00000569156.
 - In GRCh38 the same coordinate is outside ABAT.
-- ClinVar holds NM_020686.6(ABAT):c.1431G>A (p.Thr477=) with conflicting classifications. The variant is absent from the gnomAD v4 call set retrieved here.
+- ClinVar holds NM_020686.6(ABAT):c.1431G>A (p.Thr477=) with conflicting classifications. gnomAD v4 lists the change under the non-canonical transcript as p.Arg497His with allele count 158 and no homozygotes, which is more than the summed allele count of all 78 high-confidence loss-of-function variants (134).
 
 ## 6. Population constraint
 

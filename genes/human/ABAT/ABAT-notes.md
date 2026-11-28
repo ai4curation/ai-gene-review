@@ -97,7 +97,7 @@ OpenScientist hypothesis jobs were launched (see the end of this file for their 
 2. **Three structural classes of missense variant** (pig GABA-AT 1OHV projected on human
    numbering): active site (Arg220Lys, Gln296His), dimer interface (Arg377Trp, and ClinVar
    Asp237Asn on the other side of the same inter-subunit salt bridge) and buried fold positions
-   (Gly106Ser, Pro152Ser, Leu211Phe, Phe213Cys, Gly465Arg/Asp, Leu478Pro). Arg92Gln fits none.
+   (Pro152Ser, Leu211Phe, Phe213Cys, Gly465Arg/Asp, Leu478Pro). Arg92Gln fits none.
 3. **Cys321 does not form an interchain disulfide** in the dimer structure (SG-SG 37.6 A, buried).
    The subunits are bridged by a [2Fe-2S] cluster on Cys163/Cys166. Recorded as a UniProt source
    defect (PROBABLE, CHECK) on the GO:0032144 row; the homodimer annotation itself is accepted.
@@ -110,6 +110,16 @@ OpenScientist hypothesis jobs were launched (see the end of this file for their 
    a knowledge gap, not as an annotation. GOA does not carry it either.
 6. **Numbering.** Pig structures use mature numbering (human = pig + 28). The exon 4 deletion is
    c.199_316del, p.Asn67Valfs*8; "c.199-231del" in the text of PMID:27903293 is a slip.
+8. **Corrections after cross-checking with the dismech curation session (2026-11-28).**
+   (a) Gly106Ser (c.316G>A, PMID:33768830) changes the last base of coding exon 4 and the paper
+   itself says it "alters the wildtype splice donor"; it is classed with the splice alleles, not as
+   a fold missense. (b) The c.1431G>A change is in gnomAD v4 (allele count 158, no homozygotes),
+   listed under the non-canonical transcript as p.Arg497His; my first pass wrongly reported it
+   absent because the lookup was restricted to the MANE transcript. (c) UniProt VAR_008883 says
+   Arg220Lys gives a "25% reduction"; the paper says Vmax was reduced to 25% of wild type
+   (source defect recorded). (d) UniProt marks PLP-binding residues 164-165 as "in other chain";
+   relative to the Schiff-base Lys357 they are in the same subunit and 380-381 come from the
+   partner (source defect recorded, CHECK).
 7. A T-cell-specific Abat deletion exists in mouse (PMID:36192601; the paper behind the mouse
    GO-CAM IMP rows): GABA is diverted into the TCA cycle through ABAT in TH17 cells. No germline
    knockout phenotype paper was found.

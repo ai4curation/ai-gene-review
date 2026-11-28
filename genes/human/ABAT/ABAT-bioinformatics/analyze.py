@@ -145,6 +145,24 @@ def structure_metrics(cfg, human, pig):
             if d < 3.0:
                 lig.append(f"{c.id}:{seq1(r.get_resname())}{r.id[1]}(pdb)={author2human.get(r.id[1])}(human) {d:.2f}A")
     meta["cluster_ligand_residues"] = sorted(set(lig))
+    # which subunit supplies each PLP contact, relative to the subunit whose lysine forms the Schiff base
+    plp_site = {}
+    for plp in cof:
+        dl = {c.id: min((float(np.linalg.norm(a.coord - b.coord)), r.id[1]) for r in c if r.id[0] == " " and r.get_resname() == "LYS" for a in r for b in plp) for c in (ref, partner)}
+        owner = min(dl, key=lambda k: dl[k][0])
+        if owner != ref.id:
+            continue
+        for c in (ref, partner):
+            near = []
+            for r in c:
+                if r.id[0] != " ":
+                    continue
+                d = min(float(np.linalg.norm(a.coord - b.coord)) for a in r for b in plp)
+                if d < 4.0:
+                    near.append(f"{seq1(r.get_resname())}{author2human.get(r.id[1], '?')}:{d:.2f}")
+            plp_site["same_subunit_as_schiff_base_lysine" if c.id == owner else "partner_subunit"] = near
+        plp_site["schiff_base_lysine_human_pos"] = author2human.get(dl[owner][1])
+    meta["plp_contacts_within_4A_by_subunit"] = plp_site
     return rows, meta, author2human
 
 
@@ -397,6 +415,19 @@ def main(cfg_path):
         return dict(n_positions=len(pos), positions=pos, median_dist_PLP=med("dist_PLP"), median_dist_partner_chain=med("dist_partner_chain"),
                     median_rsa_monomer=med("rsa_monomer"), n_buried_rsa_lt_0_1=int(sum(r["rsa_monomer"] < 0.1 for r in vals)),
                     n_within_8A_of_PLP_or_partner=int(sum((r["dist_PLP"] or 99) < 8 or (r["dist_partner_chain"] or 99) < 4 for r in vals)))
+    gv = Path("genomic_variants.yaml")
+    if gv.is_file():
+        hits = []
+        for v in yaml.safe_load(gv.read_text()) or []:
+            if not v.get("pos_grch38"):
+                continue
+            vid = f"{v['chrom']}-{v['pos_grch38']}-{v['ref']}-{v['alt']}"
+            for x in g["variants"]:
+                if x["variant_id"] == vid:
+                    hits.append(dict(label=v["label"], variant_id=vid, gnomad_transcript=x["transcript_id"], hgvsc=x["hgvsc"], hgvsp=x["hgvsp"],
+                                     allele_count=sum((x[k] or {}).get("ac", 0) for k in ("exome", "genome")),
+                                     homozygotes=sum((x[k] or {}).get("homozygote_count", 0) for k in ("exome", "genome"))))
+        summary["gnomad_at_coordinate_only_variants"] = hits
     summary["missense_class_comparison"] = dict(
         patient_or_clinvar_PLP=_cls(lambda v: v["source"] == "literature" or (v["source"] == "clinvar" and "athogenic" in v["classification"] and "Conflicting" not in v["classification"] and "missense" in v["extra"])),
         gnomad_homozygous=_cls(lambda v: v["source"] == "gnomad_v4" and v["classification"] == "missense_variant" and _num(r"hom=(\d+)", v["extra"]) > 0),
