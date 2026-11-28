@@ -98,7 +98,8 @@
   `potassium ion transmembrane transport`, as for KCNJ11; family-level argument in
   `interpro/panther/PTHR11767/PTHR11767-review.yaml`.
 - `voltage-gated potassium channel complex`: MODIFY to `inward rectifier potassium channel complex`.
-- Golgi (HDA): kept as non-core; the cited screen itself emphasises plasma membrane.
+- Golgi (HDA): first kept as non-core, then changed to UNDECIDED in review round 1 (see below); the
+  cited screen itself emphasises plasma membrane.
 - Curation gap, not a knowledge gap: human KCNJ6 lacks synaptic location rows that the mouse
   ortholog carries by IDA (presynaptic membrane, parallel fibre to Purkinje cell synapse); not added
   here. This is held to a stricter bar than the two ISS rows that were added: those name a specific
