@@ -132,3 +132,33 @@
 - NEW ISS rows now carry `supporting_entities: UniProtKB:P48542`; the G beta-gamma binding row also
   quotes the UniProt by-similarity SUBUNIT statement.
 - RESULTS.md now mentions the three ClinVar variants with conflicting classifications.
+
+### 2026-11-28 OpenScientist hypothesis report (gain of function)
+
+Report: `KCNJ6-hypotheses/core-function-keppen-lubinsky-syndrome-variants-of-human-kcnj6-girk2-in-the-selectivity-filter-p/openscientist.md`
+(third launch; the first two died without output). The local bioinformatics results were not given
+to it and the report does not quote them. It is an independent reading of largely the same public
+evidence, not independent evidence.
+
+- Verdict: "partially supported, and supported on its main clause" (toxic gain of function, not
+  haploinsufficiency). It reproduces the +2 offset, L171 on M2 away from the pore, and the ClinVar
+  pattern, and proposes the same two term changes made in this review (GO:0008076 to GO:1902937;
+  GO:1990573 to a non-directional or export term).
+- Adopted after checking the papers: Ca2+ permeability is not a general property of the variant
+  channels. Weaver GIRK2 is Ca2+-impermeable in mammalian cells [PMID:10794678 "when recombinant
+  GIRK2wv is expressed in mammalian cells it is impermeable to Ca(2+)"], and in weaver dopamine
+  neurons Ca2+ enters indirectly [PMID:15240766 "they mediate membrane depolarization and an
+  indirect Ca2+ influx through VGCC rather than via wvGIRK2 channels"]. Direct Ca2+ permeability is
+  reported for L171R only [PMID:29852244], and for weaver in oocytes [PMID:8986828]. The review
+  description was narrowed accordingly.
+- Lead, not verified here: GTEx v8 median expression of KCNJ6 is reported as 0.025 TPM in
+  subcutaneous adipose against about 8 TPM in cerebellum, which would favour a neurally relayed
+  origin of the lipodystrophy over an adipose cell-autonomous one. The numbers were not re-derived
+  locally, so the knowledge gap is left as written.
+- Lead, not verified here: 15 pathogenic copy-number losses containing KCNJ6 with no
+  Keppen-Lubinsky diagnosis, cited against haploinsufficiency.
+- Lead for GO: the report says the definition of GO:0015467 attributes rectification to pore block
+  "by a G protein"; not checked against the ontology here.
+- Disagreement: the report states that T152del and G154S have no functional assay. PMID:35411015
+  (human G154S) and PMID:34881429 (mouse T154del) do assay them; the report did not find these.
+- The second hypothesis job (adipose cell-autonomy) had not returned when this was written.
