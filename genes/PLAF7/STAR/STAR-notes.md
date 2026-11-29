@@ -46,8 +46,13 @@ validation rather than a source for a new GO term.
 - `GO:0008525 phosphatidylcholine intramembrane carrier activity` is now the
   wrong term shape for soluble PFA0210c. The original 2013 GOA row appears to
   capture tested PC transfer before the current intramembrane-carrier label. The
-  evidence should be represented as soluble `GO:0120014 phospholipid transfer
-  activity` unless GO adds a PC-specific child for soluble transfer.
+  evidence should be represented as soluble `GO:0120019 phosphatidylcholine
+  transfer activity`, which QuickGO confirmed is live on 2026-11-29.
+- The same substrate assay directly supports existing
+  `GO:1904121 phosphatidylethanolamine transfer activity` for PE. Sphingomyelin
+  is still represented only by the broader existing
+  `GO:0120016 sphingolipid transfer activity`; GO still lacks a
+  sphingomyelin-specific transfer term.
 - The ontology-derived `GO:0034204 lipid translocation` row inherits the same
   problem: PFA0210c moves phospholipids between membranes, not across a single
   bilayer. I corrected this to `GO:0120010 intermembrane phospholipid transfer`.
