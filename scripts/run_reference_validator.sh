@@ -5,9 +5,10 @@
 # Data files are validated as they are; nothing is rewritten. A supported_by
 # quote flagged full_text_unavailable: true is still checked: reference_cli
 # grades it against the cache (ai_gene_review.validation.full_text_flag), so a
-# miss on an abstract-only record is a warning and a flag on a record that
-# holds full text is an error (issue #3125). The quote used to be deleted from
-# a temporary copy before validation, so it was never checked at all.
+# miss on an abstract-only record is a warning, a verified quote whose record
+# holds full text warns that the flag is stale, and a quote missing from a
+# record that holds full text is an error (issue #3125). The quote used to be
+# deleted from a temporary copy before validation, so it was never checked.
 #
 # Accepts one OR many data files, passed in a single `validate data F1 F2 ...`
 # call. The validator builds/parses the schema once, which is dramatically

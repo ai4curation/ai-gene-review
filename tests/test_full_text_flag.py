@@ -240,3 +240,24 @@ def test_wrapper_checks_flagged_quotes_without_rewriting(
     # validated in place: no stripped temporary copy was written beside it
     assert review.read_bytes() == before
     assert sorted(p.name for p in review.parent.iterdir()) == ["review.yaml"]
+
+
+def test_scan_paths_equal_plugin_paths(pubs, grading):
+    """The allowlist is keyed on the path ``scan`` records, so it must be the plugin's path."""
+    from ai_gene_review.validation.full_text_flag import iter_flagged
+
+    doc = _review(FULL, INVENTED, True)
+    flagged = {"reference_id": FULL, "supporting_text": INVENTED, "full_text_unavailable": True}
+    doc["existing_annotations"][0]["review"]["supported_by"].insert(0, {
+        "reference_id": ABSTRACT, "supporting_text": IN_ABSTRACT})
+    doc["core_functions"] = [{"description": "d", "supported_by": [dict(flagged)]}]
+    config = ReferenceValidationConfig(cache_dir=pubs, fetch_full_text=False, trust_cached_entries=True)
+    validator = Validator(schema=str(SCHEMA), validation_plugins=[ReferenceValidationPlugin(config=config)])
+    plugin_paths = {
+        r.instantiates.removesuffix(".supporting_text")
+        for r in validator.validate(doc, target_class="GeneReview").results
+        if r.severity.value == "ERROR"
+    }
+    scan_paths = {p for p, _ in iter_flagged(doc)}
+    assert scan_paths == {"existing_annotations[0].review.supported_by[1]", "core_functions[0].supported_by[0]"}
+    assert plugin_paths == scan_paths
