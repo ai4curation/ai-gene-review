@@ -161,4 +161,25 @@ evidence, not independent evidence.
   "by a G protein"; not checked against the ontology here.
 - Disagreement: the report states that T152del and G154S have no functional assay. PMID:35411015
   (human G154S) and PMID:34881429 (mouse T154del) do assay them; the report did not find these.
-- The second hypothesis job (adipose cell-autonomy) had not returned when this was written.
+
+### 2026-11-29 OpenScientist hypothesis report (adipose cell-autonomy)
+
+Report: `KCNJ6-hypotheses/core-function-kcnj6-girk2-is-expressed-and-functional-in-human-adipocytes-or-adipocyte-precursor/openscientist.md`.
+The local bioinformatics results were not given to it and are not quoted in it.
+
+- Verdict: "refuted". The hypothesis that Keppen-Lubinsky lipodystrophy arises cell-autonomously in
+  adipose tissue is not supported.
+- Leads, none re-derived locally:
+  - KCNJ6 detected in 0.255% of adipocytes (185 of 72,582) in a human adipose single-cell census,
+    against 12.58% of neuron-associated cells in the same tissue; bulk GTEx 0.025 TPM in subcutaneous
+    adipose against 7.46 TPM in cerebellum.
+  - IMPC Kcnj6 null homozygotes: no significant adipose or body-composition call (fat mass p=0.815),
+    with behavioural calls dominating.
+- Own reading: the expression argument is the relevant one. A toxic cation leak can only harm cells
+  that express the channel, so near-absent adipocyte expression argues for a neurally relayed
+  origin (hypothalamic or autonomic), in line with GIRK2 in AgRP neurons controlling adiposity in
+  mice [PMID:37594983]. The IMPC null result is weak evidence either way, because the disease
+  alleles are gain of function and the null is not a model of them.
+- Effect on the review: none yet. The knowledge gap (mechanism of the lipodystrophy) stands: the
+  report narrows where to look but no experiment shows the route. If the expression figures are
+  verified, the second suggested experiment should be reworded to test the neural route first.
