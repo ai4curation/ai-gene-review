@@ -30,14 +30,16 @@
   through actin binding, so cytoskeletal motor activity and myosin complex are
   removed as InterPro2GO overextensions.
 - CHS5 and A. nidulans CsmA/G5EB74 are both PTHR22914:SF45 class V-myo chitin
-  synthases. This makes the CsmA septum and cell-tip transfers much stronger
-  for CHS5 than for the SF13 CHS4 review: the annotation is still
-  orthology-based, not a direct C. neoformans localization assay, but it is
-  appropriately subfamily-scoped.
+  synthases. This makes the CsmA septum transfer much stronger for CHS5 than
+  for the SF13 CHS4 review: the annotation is still orthology-based, not a
+  direct C. neoformans localization assay, but it is appropriately
+  subfamily-scoped. The transferred `cell tip` term is kept only as a non-core
+  hyphal-state inference because vegetative C. neoformans grows as a budding
+  yeast rather than as a cylindrical hypha.
 - Rodrigues et al. reused the Banks individual `chs1-8` deletion strains to
   assay capsule, extracellular vesicle, and chitinase phenotypes
-  [PMID:32743128, "Other mutants with no apparent cell wall alterations (chs4Delta and
-  chs5Delta) produced high values of extracellular vesicle detection"]. These
+  [PMID:32743128, "Other mutants with no apparent cell wall alterations (chs4Δ and
+  chs5Δ) produced high values of extracellular vesicle detection"]. These
   phenotypes support a cell-wall/capsule consequence of CHS5 loss but are too
   downstream for a new vesicle or capsule GO term.
 - Pianalto et al. measured wall-biosynthetic transcription after caspofungin and
