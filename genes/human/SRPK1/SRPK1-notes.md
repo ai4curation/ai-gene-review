@@ -23,10 +23,9 @@
   virus core protein [PMID:11509566; PMID:12134018; PMID:12565829; PMID:14555757].
 - Reactome models SRPK1/2 in cytosolic phosphorylation of SARS-CoV-2 nucleoprotein. That
   supports the specific cytosol and viral genome replication branch but is peripheral to
-  the host SRPK core; the Reactome ContentService record for `R-HSA-9729330` places the
-  event in the GO compartment `"displayName":"cytosol","accession":"0005829"`.
-- The HPA subcellular page for `ENSG00000096063-SRPK1` states "Mainly localized to the
-  nucleoplasm and cytosol", supporting the HPA `GO:0005829` row.
+  the host SRPK core.
+- The HPA `ENSG00000096063-SRPK1` subcellular page supports the HPA cytosol row; the
+  review records this as a dedicated `HPA:ENSG00000096063` reference.
 - GOA cites `PMID:12417631` on negative regulation of viral genome replication, but that
   paper is an apoptosis/autoantigen study and has no viral-genome content. The closest
   SRPK1/SRPK2 hepatitis B virus candidate evidence is `PMID:16122776`, whose cached

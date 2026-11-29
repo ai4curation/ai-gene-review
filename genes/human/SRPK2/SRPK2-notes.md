@@ -24,10 +24,10 @@
 - The chromatin/R-loop rows from the 2017 SRPK2 paper are retained as a specialized
   non-core branch. They do not make chromatin a core location for the synthesized
   RS-domain kinase function.
-- The HPA subcellular page for `ENSG00000135250-SRPK2` states "Mainly localized to the
-  nucleoplasm and cytosol", supporting the HPA `GO:0005829` row; the Reactome
-  ContentService record for `R-HSA-9729330` places the viral nucleoprotein-phosphorylation
-  event in the GO compartment `"displayName":"cytosol","accession":"0005829"`.
+- The HPA `ENSG00000135250-SRPK2` subcellular page supports the HPA cytosol row; the
+  review records this as a dedicated `HPA:ENSG00000135250` reference.
+- Reactome models the SRPK1/2 viral nucleoprotein-phosphorylation event in the cytosol;
+  this is peripheral to the core SRPK2 spliceosomal functions.
 - As for SRPK1, the `PMID:12417631` negative viral genome replication rows appear to
   intend the hepatitis B virus SRPK paper `PMID:16122776`; the former paper has no
   viral-genome content, while the latter is abstract-only but names SRPK1/SRPK2 in
