@@ -91,7 +91,13 @@ CATEGORY_PATTERNS = {
         r"\bmitophagy\b",
         r"\bpexophagy\b",
     ),
-    "camp_pka": (r"\bcamp/?pka\b", r"\bpka signal"),
+    "camp_pka": (
+        r"\badenylate cyclase\b",
+        r"\bcamp/?pka\b",
+        r"\bchemotaxis to camp\b",
+        r"\bcyclic amp\b",
+        r"\bpka signal",
+    ),
     "cell_junction": (
         r"\badherens junction\b",
         r"\bcell junction\b",
@@ -338,16 +344,17 @@ BUCKET_ORDER = [
     "role_mf_but_no_likely_downstream_bp",
     "only_other_bp",
     "no_other_bp",
+    "superseded_too_general",
     "not_retained",
     "undecided",
     "new_target_proposal",
 ]
 COVERING_EVIDENCE_ORDER = [
-    "core_function",
     "experimental",
     "other",
     "IBA",
     "IEA",
+    "core_function",
 ]
 
 
@@ -378,7 +385,9 @@ def read_tsv(path: Path) -> list[dict[str, str]]:
 
 def read_ids(path: Path) -> set[str]:
     with path.open(newline="") as handle:
-        return {row[0] for row in csv.reader(handle) if row}
+        reader = csv.reader(handle)
+        next(reader, None)
+        return {row[0] for row in reader if row}
 
 
 def write_tsv(
@@ -449,8 +458,6 @@ def assert_value_loss_family_maps_complete() -> None:
 
 
 def sign_compatible(target_sign: str, role: str, process: ProcessTerm) -> bool:
-    if role in {"gap", "gdi"}:
-        return True
     if SIGN_INVERTIBLE_CATEGORIES.intersection(process.categories):
         return True
 
@@ -564,6 +571,8 @@ def collect_process_terms(
 ) -> list[ProcessTerm]:
     process_terms: dict[str, ProcessTerm] = {}
     for ann in review.get("existing_annotations") or []:
+        if ann.get("negated"):
+            continue
         action = review_action(ann)
         if action not in KEPT_ACTIONS:
             continue
@@ -646,10 +655,7 @@ def row_bucket(
     if action == "PENDING":
         raise ValueError("PENDING is not a reviewed action")
     if action == "TOO_GENERAL":
-        raise ValueError(
-            "TOO_GENERAL target rows are true but intentionally superseded by "
-            "more-specific BP rows"
-        )
+        return "superseded_too_general"
     if outside_replacements:
         return "explicit_downstream_replacement"
     if likely_terms:
@@ -950,6 +956,10 @@ def bucket_description(bucket: str) -> str:
             "the GTPase/GEF/GAP/GDI/effector MF is present, but no likely "
             "downstream BP is"
         ),
+        "superseded_too_general": (
+            "`TOO_GENERAL` in the local review, meaning a more-specific BP "
+            "row already supersedes this target row"
+        ),
         "target_branch_refinement": (
             "`MODIFY` only to a different target-branch term, so the local "
             "review still needs a downstream-process equivalent"
@@ -1034,6 +1044,8 @@ def family_mapping_rows(rows: list[dict[str, str]]) -> list[list[object]]:
                 family,
                 STATIC_MAPPING_BY_FAMILY[family],
                 rows_by_family[family],
+                f"{len(EXPECTED_CATEGORIES_BY_FAMILY[family])}/"
+                f"{len(PROCESS_CATEGORY_LABELS)}",
                 format_categories(observed) if observed else "",
                 "; ".join(examples[:3]),
             ]
@@ -1046,7 +1058,7 @@ def write_summary(rows: list[dict[str, str]]) -> None:
     retained = [
         row
         for row in existing
-        if row["action"] not in NON_RETAINED_ACTIONS | {"UNDECIDED"}
+        if row["action"] not in NON_RETAINED_ACTIONS | {"TOO_GENERAL", "UNDECIDED"}
     ]
     explicit = [
         row
@@ -1112,6 +1124,15 @@ def write_summary(rows: list[dict[str, str]]) -> None:
         ],
     )
 
+    lines += [
+        "",
+        "`NEW`, non-retained, `UNDECIDED`, and `TOO_GENERAL` actions leave the "
+        "cascade first. Remaining retained rows are assigned to the first "
+        "matching evidence bucket in this order: outside-branch replacement, "
+        "likely downstream BP, target-branch `MODIFY`, no other BP, "
+        "role-MF-only, then only other BP.",
+    ]
+
     covering_columns = covering_evidence_columns(likely)
     if covering_columns:
         covering_rows = covering_evidence_table_rows(likely, covering_columns)
@@ -1141,6 +1162,7 @@ def write_summary(rows: list[dict[str, str]]) -> None:
             "Family",
             "Candidate replacement area",
             "Rows",
+            "Admitted categories",
             "Observed local categories",
             "Observed examples",
         ],

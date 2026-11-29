@@ -151,10 +151,22 @@ YAML reviews and records replacement terms for every `MODIFY` action. It found
 are `MODIFY`, 19 are `MARK_AS_OVER_ANNOTATED`, 3 are `REMOVE`, and 5 are
 `UNDECIDED`; the same reviews also propose 18 `NEW` target-branch rows. The
 62 `MODIFY` rows contain 65 proposed replacement terms, with 9 replacement
-terms on 8 rows leaving the current small-GTPase target branch. This measures
-only replacements proposed directly on target-branch `MODIFY` rows; downstream
-process annotations elsewhere on the same reviews remain a separate
-value-loss question.
+terms on 8 rows leaving the current small-GTPase target branch.
+
+### Local Same-Gene Value-Loss Triage
+
+[Generated same-gene value-loss analysis](SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION/local_value_loss_analysis.md)
+is regenerated after the inventory and review-action passes by:
+
+```bash
+PYTHONDONTWRITEBYTECODE=1 .venv/bin/python \
+  projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION/value_loss.py
+```
+
+This pass compares each target-branch row with reviewed non-target BP rows,
+outside-branch `MODIFY` replacements, and core-function process terms on the
+same gene to triage where the target term carries process information not
+already captured elsewhere in the same review.
 
 ## Candidate Policy Options
 
