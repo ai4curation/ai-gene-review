@@ -15,5 +15,7 @@ PTHR45689 PAINT places HCN channel complex membership and the common Na+/K+ chan
 ## Curation decisions
 
 - HCN3 keeps the sodium and potassium channel rows because it conducts both ions.
-- The two `GO:0071320` cellular response to cAMP rows are removed: their original Stieber et al. reference is the paper that established the absence of intracellular cAMP modulation.
+- The positive ComplexPortal `GO:0071320` cellular response to cAMP row is removed, but the negated
+  UniProt `GO:0071320` row is accepted: Stieber et al. established the absence of intracellular
+  cAMP modulation in human HCN3.
 - The HCN3 `GO:0098855` IPI row is retained on the basis of the 2024 full-length human HCN3 tetramer structure; the older cross-species SHANK3 interaction supports an HCN neuronal scaffold but is not needed to prove HCN3 complex membership.
