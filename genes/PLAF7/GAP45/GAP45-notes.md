@@ -45,10 +45,10 @@ PubMed records.
   show that the Plasmodium glideosome contains GAP40 and ELC as well as GAP45,
   GAP50, MTIP and MyoA [PMID:28893907, "the complex included GAP40, an
   additional myosin light chain designated essential light chain (ELC)"].
-- Andenmatten et al. 2018 conditionally excised P. falciparum GAP45 with DiCre
-  and found that MyoA and MTIP levels were strongly reduced, intracellular
-  merozoite IMC morphology was still normal by TEM, egress proceeded, and
-  released merozoites bound erythrocytes but did not deform or invade them
+- Perrin et al. 2018 conditionally excised P. falciparum GAP45 with DiCre and
+  found that MyoA and MTIP levels were strongly reduced, intracellular merozoite
+  IMC morphology was still normal by TEM, egress proceeded, and released
+  merozoites bound erythrocytes but did not deform or invade them
   [PMID:29970464, "Our results confirm the essential nature of GAP45 for
   invasion"].
 
