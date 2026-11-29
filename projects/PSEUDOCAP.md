@@ -44,11 +44,10 @@ Tier 2, the 289 proteins whose node terms have other seeds as well, is now
 reviewed too, and complete as of 2026-11-29: 289 of 289 genes, 342 seedings and
 43,061 leaf IBAs. There most seeds hold and most nodes stand on their other
 seeds, but the reviews still record 156 PseudoCAP defects and 41 for PAINT,
-including eleven seed rows that
-describe a different gene or organism and a pair of choline transporters whose
-annotations are swapped. Across all PAO1 reviews the reports now hold 308
-PseudoCAP, 120 PAINT/GO Central, 30 UniProt, 9 InterPro, 2 GOA at EBI and 1
-CACAO -- 470 in all, counted 2026-11-27 from
+including eleven seed rows that describe a different gene or organism and a pair
+of choline transporters whose annotations are swapped. Across all PAO1 reviews
+the reports now hold 308 PseudoCAP, 120 PAINT/GO Central, 30 UniProt, 9
+InterPro, 2 GOA at EBI and 1 CACAO -- 470 in all, counted 2026-11-27 from
 [`export_pseae_defects.py`](PSEUDOCAP/export_pseae_defects.py).
 
 ## Why start with IBA seeds
@@ -674,17 +673,16 @@ which is the argument for grouping by shared claim rather than reviewing gene by
 gene.
 
 Every one of the 22 groups is now fully reviewed: each member is among the 142
-selected genes, carries a `review_folder`, and has its review on disk, so the script
-reports no incomplete group. The clause that used to stand here, that none of the
-five review-less `genes/PSEAE` folders was a group member, is now moot: every one of
-the 520 `genes/PSEAE` folders carries a review (checked 2026-11-29 against
-`main`). They are still worth re-reading as groups, because a shared claim
-reviewed gene by gene is where parallel batches drifted apart in tier 2. The
-widest spans are `GO:0004129` across the eight cbb3 subunits and `GO:0015385`
-from PMID:16030218
-across PA1054-PA1059; `GO:0016987` from PMID:18086184 reaches five genes, and
-`GO:0015562` on opmQ/pvdR/pvdT is only three but carries three separate
-references for the same term.
+selected genes, carries a `review_folder`, and has its review on disk, so the
+script reports no incomplete group. The clause that used to stand here, that
+none of the five review-less `genes/PSEAE` folders was a group member, is now
+moot: every one of the 520 `genes/PSEAE` folders carries a review (checked
+2026-11-29 against `main`). They are still worth re-reading as groups, because a
+shared claim reviewed gene by gene is where parallel batches drifted apart in
+tier 2. The widest spans are `GO:0004129` across the eight cbb3 subunits and
+`GO:0015385` from PMID:16030218 across PA1054-PA1059; `GO:0016987` from
+PMID:18086184 reaches five genes, and `GO:0015562` on opmQ/pvdR/pvdT is only
+three but carries three separate references for the same term.
 
 The `GO:0016987` group is now reviewed and is the sharpest vindication of reading
 shared claims as groups, because an earlier version of this page described it as
