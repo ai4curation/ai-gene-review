@@ -1,0 +1,23 @@
+# IDH1 review notes
+
+## 2026-11-29 family review
+
+- Deep research was unavailable in this worktree because the provider list only exposed `claude_code`;
+  the review therefore used the cached UniProt and GOA records, the PTHR11822 family review, fetched
+  GOA publications, and cached Reactome events.
+- IDH1 is the human cytosolic/peroxisomal NADP-dependent isocitrate dehydrogenase. Geisbrecht and
+  Gould identified human PICD/IDH1 from the yeast peroxisomal IDP3 homolog, showed bacterially
+  expressed protein catalyzed NADP-dependent oxidation of isocitrate to 2-oxoglutarate, and found the
+  protein in human and rat liver cytoplasm and peroxisomes
+  [PMID:10521434, "Kinetic studies on bacterially expressed PICD demonstrated that this enzyme
+  catalyzed the oxidative decarboxylation of isocitrate to 2-oxoglutarate"; "we found PICD in both
+  peroxisomes and cytoplasm of human and rat liver cells"].
+- Reactome curates separate cytosolic and peroxisomal IDH1 reactions that both use isocitrate and NADP+
+  to form 2-oxoglutarate, CO2 and NADPH [Reactome:R-HSA-389540, "Cytosolic IDH1 (isocitrate
+  dehydrogenase 1) homodimer catalyzes the reaction"; Reactome:R-HSA-389550, "Peroxisomal IDH1
+  (isocitrate dehydrogenase 1) homodimer catalyzes the reaction"].
+- The PTHR11822 family review is correct that PTN008982454 over-propagates the bacterial TCA-cycle
+  role of NADP-ICD. Reactome explicitly notes that cytosolic IDH1 does not seem to be part of a
+  cytosolic TCA cycle, so the human IDH1 `GO:0006099` IBA is removed while `GO:0004450`,
+  `GO:0006102`, and `GO:0006739` are kept [Reactome:R-HSA-389540, "IDH1 doesn't seem to be part of a
+  hypothetical cytosolic TCA cycle"].
