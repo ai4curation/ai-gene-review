@@ -13,3 +13,6 @@
 - The InterPro2GO single-strand-break repair, damaged-DNA-binding, and nuclear
   localization rows are not supported by any XNDC1N-specific biochemical or
   cell-biological evidence found during this manual review.
+- A 2026-11-29 lookup of the Human Protein Atlas XNDC1N subcellular page
+  found "Nucleoli (enhanced)" as the main location and "Mitotic chromosome
+  (approved)" as an additional location.
