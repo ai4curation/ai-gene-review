@@ -13,7 +13,7 @@ and counts, for the duck interface, how many atom pairs each CARD-side residue m
 so the dominant anchor of the interface can be named rather than guessed.
 Output: results/hel2i_allele_split.tsv, results/duck_card_anchor_ranking.tsv
 """
-import csv, collections
+import csv, collections, sys
 import numpy as np
 from Bio.PDB import NeighborSearch
 from Bio.SeqUtils import seq1
@@ -95,6 +95,19 @@ def main():
     for r in rows:
         print(r)
     print("top interface anchors:", anchors.most_common(5))
+    return 0
+
+def main_and_check():
+    """Regenerate the tables, then assert RESULTS.md still quotes them correctly.
+
+    Chained here so that anyone who reruns this script gets the consistency check for free:
+    the figures in RESULTS.md and the TSVs they summarise can only drift if someone edits one
+    side and runs nothing.
+    """
+    main()
+    check = importlib.import_module("06_check_results_table")
+    print("--- checking RESULTS.md against the regenerated tables")
+    return check.main()
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main_and_check())
