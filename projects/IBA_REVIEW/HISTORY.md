@@ -337,8 +337,9 @@ script. Every applied row now carries a digest of the review row its record vouc
 and a test fails when the verdict, the reason or the tree quote of such a row is no
 longer what was recorded. The same test compares the text each record says was applied
 with the row's reason, word for word, and passes a difference only where a `correction`
-says how the row was changed by hand: 558 rows hold their text and 14 carry a
-correction. A row kept under main's text records what main changed and
+says how the row was changed by hand: 558 of the 572 rows then applied held their text
+and the other 14 were excused by a correction (24 applied rows carried one in all). A row
+kept under main's text records what main changed and
 what a reading of main's text found, as a row given up does. And the merge-time checks
 that had lived in scratch files are commands: `changed-on-main`, `vouch` and `check`.
 
@@ -352,6 +353,23 @@ names holds all thirteen SF119 leaves and no seed, as the sentences say; both se
 went back word for word and `vouch` recorded the reading. That is 14 rows kept under a
 change of main's, still 572 applied. Five more genes and three more families from main
 got an extract or a listing (1,486 and 406).
+
+**Thirteenth merge with main, by another agent (2026-11-29).** The pull request had been
+green and approved for two days when main conflicted with it again, in three family
+reviews, human PFKM and the quote baseline. The agent that tends stuck pull requests
+merged main, 176 commits, and resolved the five files by hand. It kept main's text and
+put the branch's tree material after it. For two rows that was the rule: PTHR11384 and
+PTHR43206 hold main's text and the verified sentence word for word. In PTHR11822 main had
+split two assessments in two and given the third another verdict, and the agent wrote
+new sentences of its own to fit; in PFKM it also put back a quote main had removed. No
+record said any of it. `check` named all five rows the same evening, and
+`changed-on-main` listed the six main had changed. Main's texts were read against the
+release tree: every node they name is what they say it is. PTHR11822 is main's review
+again, whole, and its three rows are given up; PFKM has main's row with the verified
+sentence and its two extract quotes, and not the quote main removed. That is 569 rows
+applied, 57 given up over the merges and 16 kept under a change of main's. The extracts
+of PFKM and yeast LPL1 were made again from the GOA files main had refetched, and 76
+more genes and 17 more families from main got an extract or a listing (1,562 and 423).
 
 - **Two re-reads of the same rows ran at once without knowing of each other.** Both were
   about the tree, both edited the reason of a `REMOVE` row, and sixteen rows had to be
@@ -385,6 +403,12 @@ got an extract or a listing (1,486 and 406).
   and scratch files, where the agent that made the tenth merge could not find it. A
   rule that only one session knows is not the repository's rule. It is in the README
   and in the script's commands now.
+- **A rule in a README does not reach an agent that does not read it.** The thirteenth
+  merge was made after the rule and the commands existed, by an agent that used neither.
+  What caught it was the check, run by the session that owns the re-read when the merge
+  woke it. CI could not have: it does not run the test suite on a pull request of more
+  than 3,000 files. A merge by someone else is therefore read again as a matter of
+  course, with `check` and `changed-on-main`, before anything is said about it.
 
 ---
 

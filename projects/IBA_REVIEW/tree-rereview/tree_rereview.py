@@ -1421,9 +1421,11 @@ re-read starts from its list and names its own branch here.
 def branch_under_test(checked_out: str, environ: Mapping[str, str]) -> str:
     """The branch a checkout stands for, or ``""`` when it stands for none.
 
-    A checkout of a named branch stands for that branch. CI tests a pull request on a
-    detached checkout of its merge commit, and names the pull request's head branch in
-    ``GITHUB_HEAD_REF``; a merge-queue run names none.
+    A checkout of a named branch stands for that branch, whatever event the workflow
+    ran on: a push to main checks out main, and a merge-queue run checks out the queue's
+    own branch (``gh-readonly-queue/<base>/pr-<n>-<sha>``). CI tests a pull request on a
+    detached checkout of its merge commit and names the pull request's head branch in
+    ``GITHUB_HEAD_REF``. A detached checkout with no pull request named stands for none.
 
     >>> branch_under_test("claude/some-branch", {})
     'claude/some-branch'
@@ -1431,6 +1433,8 @@ def branch_under_test(checked_out: str, environ: Mapping[str, str]) -> str:
     'claude/some-branch'
     >>> branch_under_test("main", {"GITHUB_HEAD_REF": "claude/some-branch"})
     'main'
+    >>> branch_under_test("gh-readonly-queue/main/pr-1-0a1b2c", {})
+    'gh-readonly-queue/main/pr-1-0a1b2c'
     >>> branch_under_test("HEAD", {})
     ''
     """

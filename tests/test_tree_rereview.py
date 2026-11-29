@@ -588,7 +588,9 @@ def test_every_applied_row_is_still_the_row_its_record_vouches_for() -> None:
         ("main", {"GITHUB_HEAD_REF": "claude/some-branch"}, "main"),
         # CI checks out a pull request's merge commit on a detached HEAD: the pull request's head is under test
         ("HEAD", {"GITHUB_HEAD_REF": "claude/some-branch"}, "claude/some-branch"),
-        # a merge-queue run, or a checkout git cannot name, stands for no branch
+        # a merge-queue run checks out the queue's own branch, which is not the re-read's
+        ("gh-readonly-queue/main/pr-6264-0a1b2c3d", {"GITHUB_HEAD_REF": ""}, "gh-readonly-queue/main/pr-6264-0a1b2c3d"),
+        # a detached checkout with no pull request named, or one git cannot name, stands for no branch
         ("HEAD", {"GITHUB_HEAD_REF": ""}, ""),
         ("HEAD", {}, ""),
         ("", {}, ""),
@@ -601,8 +603,9 @@ def test_the_branch_under_test_is_the_checkout_or_the_pull_requests_head(checked
 def test_the_check_binds_only_on_the_branch_the_re_read_is_in_flight_on() -> None:
     assert tr.in_flight(tr.IN_FLIGHT_ON, {})
     assert tr.in_flight("HEAD", {"GITHUB_HEAD_REF": tr.IN_FLIGHT_ON})
-    # main, another pull request, the merge queue
+    # main, another pull request, and the merge queue, for the re-read's own pull request too
     assert not tr.in_flight("main", {})
+    assert not tr.in_flight("gh-readonly-queue/main/pr-6264-0a1b2c3d", {})
     assert not tr.in_flight("HEAD", {"GITHUB_HEAD_REF": "claude/another-review"})
     assert not tr.in_flight("HEAD", {})
 

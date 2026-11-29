@@ -28,23 +28,23 @@ are read against the family's node listing (`<PTHR>-tree-nodes.yaml`) in the sam
 with two additions from the release tree: where each seed sits, and how many leaves of
 each subfamily the review names as affected lie below the node.
 
-## Status (2026-11-27)
+## Status (2026-11-29)
 
 | | Batches | Rows read | Applied | Left for adjudication |
 |---|---:|---:|---:|---:|
 | Gene reviews, candidate genes (`g001` to `g012`) | 12 of 73 | 278 | 216 | 60, and 2 not read |
 | Gene reviews, pilot of the corrected rules (`g013`, `g014`) | 2 of 73 | 47 | 41 | 6 |
 | Gene reviews, the rest (`g015` to `g073`) | 0 of 59 | 0 | | |
-| Family reviews (`f001` to `f018`) | 18 of 18 | 386 | 315, three of them by hand | 71 |
+| Family reviews (`f001` to `f018`) | 18 of 18 | 386 | 312, three of them by hand | 74 |
 
 `tree_rereview.py status` prints the current counts. Results and what they show are in
 [tree-evidence.md](../tree-evidence.md#the-re-read). What is left for a curator is in
 [`needs-curator.yaml`](needs-curator.yaml).
 
-The 59 unread gene batches hold 1,350 rows in 919 genes that are still overruled. Since
-the plans were made, reviews merged on main have added 452 overruled IBA rows in 298
-genes and 367 disputed node assessments: 347 in 187 families the plan does not cover, and
-20 new ones in 12 families it had read (as of the twelfth merge, 2026-11-27). Those have
+The 59 unread gene batches hold 1,349 rows in 918 genes that are still overruled. Since
+the plans were made, reviews merged on main have added 575 overruled IBA rows in 374
+genes and 411 disputed node assessments: 391 in 204 families the plan does not cover, and
+20 new ones in 12 families it had read (as of the thirteenth merge, 2026-11-29). Those have
 extracts and listings, and are not in either plan; `plan` makes a plan once and does not
 extend it, so they need batches of their own.
 
@@ -141,13 +141,15 @@ is left for a curator, with the reason in the run record:
     text, it goes back under main's text word for word, with its quotes, through the
     script's editor. The row stays `applied`. Its record says what main changed
     (`changed_on_main`) and what the reading found (`main_text_read`); `vouch` writes
-    both and renews the row's digest (below). 14 rows today.
+    both and renews the row's digest (below). 16 rows today.
   - **Given up.** Where main's text now says the same itself, or the sentence no longer
-    describes the row, the row stays main's. The work list marks it `needs_new_reading`
-    (58 today): its `action`, `tree_reading` and `note` describe the review as it was
+    describes the row, the row stays main's. So does a row main has split into two
+    assessments or given another verdict: the script's edit has to reach exactly one
+    row, and a reading was of one verdict. The work list marks it `needs_new_reading`
+    (61 today): its `action`, `tree_reading` and `note` describe the review as it was
     read and may no longer describe the committed one. A row that was already waiting
     for a curator when main rewrote it gets the same mark: its record keeps why it was
-    left (`outcome_detail`) and says what main changed. Five of the 58 are of this kind.
+    left (`outcome_detail`) and says what main changed. Five of the 61 are of this kind.
   - **A sentence is never reworded at a merge.** New wording is a new reading. It is
     made by hand, checked against the tree file and recorded in `correction`.
 
@@ -172,7 +174,9 @@ is left for a curator, with the reason in the run record:
   2026-11-23, and that row was the only one to be corrected. The tenth merge, which
   another agent made, kept the sentences of five rows under main's rewritten text and
   reworded one of them (PTHR43206) with no record of it. Kept rows have been recorded
-  since then, and that rewording is recorded as a correction.
+  since then, and that rewording is recorded as a correction. The thirteenth merge, by
+  the same agent, wrote new sentences into three PTHR11822 rows that main had split or
+  given another verdict; `check` named them, and they are main's rows again.
 - **Every applied row is vouched for.** The record of an applied row carries a digest of
   the review row as the edit left it (`row_digest`): the verdict, the reason and the
   other fields a reading depends on (the summary, failure modes and source notes of a
@@ -186,19 +190,29 @@ is left for a curator, with the reason in the run record:
   anyone, that changes such a row makes `check` name the row until it has been read
   again and vouched for. The digest says that the row has not changed since it was
   vouched for; the comparison of texts says that what was vouched for is what was read.
-  Of the 572 applied rows, 558 hold their recorded text and 14 carry a `correction`
-  (2026-11-27, when the digests were first written).
+  Of the 569 applied rows, 555 hold their recorded text word for word and the other
+  14 are excused by a `correction`. 23 applied rows carry a correction in all;
+  9 of them hold their recorded text as well.
 - **The test suite holds that only while the re-read is in flight.** The script names
   the branch on which the re-read is merged with main until it lands (`IN_FLIGHT_ON`).
   While that branch is checked out, or is the head of the pull request CI is testing,
   the test over the committed records fails on any row `check` names: merges with main
-  are what alters such rows, and a failing test is how a merge by another agent is
-  seen. Everywhere else the test is skipped and says why. Once the re-read has landed,
+  are what alters such rows. On any other branch the test is skipped and says why, and
+  the merge queue's own branch is such a branch. Once the re-read has landed,
   later edits of these reviews are main's ordinary work. Main changes rows the re-read
   edited several times a week, and a test that failed on each would stop, in the merge
   queue, every pull request that touches one of them. `check` still lists the rows
   that have changed since they were vouched for, and a later round of the re-read
   starts from that list and names its own branch.
+- **At a merge the guard is `check`, run by hand.** CI runs the test suite on a pull
+  request only when its path filter sees a change to source, and the filter sees at
+  most the first 3,000 files GitHub lists for a pull request. The re-read's pull request
+  changes more than that, and its files under `projects/`, `src/` and `tests/` come
+  after them, so CI has not run the suite on it. Whoever merges main into the branch
+  runs `changed-on-main` and `check` before pushing (see Reproduce). The merge queue
+  is the last time main's tip is combined with the branch, and its run skips the test,
+  so the same two commands are run against main's tip right before the pull request is
+  put in the queue.
 - **Quoting around an adverse fact.** A reading must quote more than the sentence that
   names the term, and must quote every sentence that stands against the verdict: that the
   gene is itself a seed, that it is inside the clade the seeds span, that seeds share its
@@ -293,7 +307,9 @@ uv run python projects/IBA_REVIEW/tree-rereview/tree_rereview.py worklist
 
 Every row `changed-on-main` lists is read against its tree file, and is then kept or
 given up as described under "What the script will not do". `check` then reports no
-applied row with a problem, and `worklist` reports `main_text_unread: 0`. A gene whose
+applied row with a problem, and `worklist` reports `main_text_unread: 0`. The same is
+done against main's tip right before the pull request is put in the merge queue, where
+no test holds it. A gene whose
 GOA file main changed has its extract made again, and a family whose PAINT slice main
 changed its listing, before the quotes of their rows are trusted.
 
