@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Triage same-gene value loss for small-GTPase BP annotations.
 
-The preceding local pass records review actions for every structured
-``GO:0007264``-branch annotation in this checkout. This script asks a narrower
-question for each row: if the target-branch BP row vanished, is there a
-reviewed non-target BP term, a proposed outside-branch replacement, or a core
-function process on the same gene that already captures the likely downstream
-biology?
+``inventory.py`` writes the target terms and local review-action inventory, and
+``review_existing_annotations.py`` records the reviewed ``GO:0007264``-branch
+annotations in this checkout. This script asks a narrower question for each row:
+if the target-branch BP row vanished, is there a reviewed non-target BP term, a
+proposed outside-branch replacement, or a core-function process on the same gene
+that already captures the likely downstream biology?
 
 Run from the repository root:
 
@@ -65,23 +65,33 @@ CATEGORY_PATTERNS = {
         r"\bcell polarity\b",
         r"\bcell projection\b",
         r"\bchemotaxis\b",
-        r"\bdendrit",
         r"\bfilopod",
         r"\blamellipod",
-        r"\bmorphogenesis\b",
         r"\bneuron projection\b",
         r"\bpseudopod",
         r"\bruffle\b",
         r"\bbleb assembly\b",
     ),
-    "autophagy": (r"\bautophag",),
+    "autophagy": (
+        r"\baggrephagy\b",
+        r"\bautophag",
+        r"\bmacroautophagy\b",
+        r"\bmitophagy\b",
+        r"\bpexophagy\b",
+    ),
     "camp_pka": (r"\bcamp/?pka\b", r"\bpka signal"),
     "integrin_adhesion": (
         r"\bintegrin\b",
         r"\bcell-matrix adhesion\b",
         r"\bcell-substrate adhesion\b",
     ),
-    "mapk": (r"\bmapk\b", r"\berk1 and erk2\b", r"\bjnk cascade\b"),
+    "mapk": (
+        r"\bmapk\b",
+        r"\bmap kinase\b",
+        r"\berk1 and erk2\b",
+        r"\bjnk cascade\b",
+        r"\bp38mapk\b",
+    ),
     "nucleocytoplasmic_transport": (
         r"\bnuclear export\b",
         r"\bnuclear import\b",
@@ -95,9 +105,15 @@ CATEGORY_PATTERNS = {
         r"\bcytokinesis\b",
         r"\bmitotic exit\b",
         r"\bseptation\b",
+        r"\bdivision septum\b",
         r"\bspindle pole body\b",
     ),
-    "tor": (r"\bamino acid starvation\b", r"\bmtor\b", r"\btorc1\b"),
+    "tor": (
+        r"\bamino acid starvation\b",
+        r"\bmtor\b",
+        r"\btor signaling\b",
+        r"\btorc[12]\b",
+    ),
     "vesicle_traffic": (
         r"\bendocyt",
         r"\bendosom",
@@ -105,7 +121,6 @@ CATEGORY_PATTERNS = {
         r"\bgolgi\b",
         r"\blysosom",
         r"\bphagocyt",
-        r"\bsecretion\b",
         r"\bsecretory\b",
         r"\bvesicle",
     ),
@@ -124,7 +139,15 @@ EXPECTED_CATEGORIES_BY_FAMILY = {
     "Ral": {"actin_cytoskeleton", "vesicle_traffic"},
     "Ran": {"nucleocytoplasmic_transport"},
     "Rap": {"actin_cytoskeleton", "integrin_adhesion", "mapk"},
-    "Ras": {"camp_pka", "mapk", "tor"},
+    "Ras": {
+        "actin_cytoskeleton",
+        "autophagy",
+        "camp_pka",
+        "integrin_adhesion",
+        "mapk",
+        "tor",
+        "vesicle_traffic",
+    },
     "Rho": {
         "actin_cytoskeleton",
         "septation_cytokinesis",
@@ -138,14 +161,22 @@ EXPECTED_CATEGORIES_BY_FAMILY["small_GTPase"] = set().union(
 
 STATIC_MAPPING_BY_FAMILY = {
     "ARF": "vesicle-mediated transport, Golgi traffic, secretion, or endocytosis",
-    "Cdc42": "actin cytoskeleton organization, polarity, morphogenesis, or autophagy",
+    "Cdc42": (
+        "actin cytoskeleton organization, polarity, autophagy, "
+        "cytokinesis, or vesicle traffic"
+    ),
     "Rab": "vesicle-mediated transport, organelle localization, or autophagy",
     "Rac": "actin cytoskeleton organization, migration, or phagocytosis",
     "Ral": "vesicle trafficking, exocytosis, or cytoskeleton organization",
     "Ran": "nucleocytoplasmic transport",
     "Rap": "integrin/adhesion signaling or MAPK-linked output",
-    "Ras": "MAPK/ERK, TORC1/nutrient, or cAMP/PKA signaling",
-    "Rho": "actin cytoskeleton organization, polarity, morphogenesis, or cytokinesis",
+    "Ras": (
+        "MAPK/ERK, TOR/nutrient, cAMP/PKA, autophagy, polarity/adhesion, "
+        "or vesicle-traffic output"
+    ),
+    "Rho": (
+        "actin cytoskeleton organization, polarity, cytokinesis, or vesicle traffic"
+    ),
     "septation": "septation-initiation-network control of cytokinesis",
     "small_GTPase": "the specific Ras/Rab/Rho/Rac/Ran/Rap/Ral/ARF downstream process",
 }
@@ -210,6 +241,9 @@ EXAMPLE_FIELDS = [
     "likely_downstream_labels",
     "path",
 ]
+
+EXAMPLES_PER_BUCKET = 8
+HIGH_VALUE_TABLE_ROWS = 12
 
 BUCKET_ORDER = [
     "explicit_downstream_replacement",
@@ -305,6 +339,29 @@ def replacement_looks_like_process(term_label: str) -> bool:
             "transport",
         )
     )
+
+
+def assert_value_loss_family_maps_complete() -> None:
+    families = set(FAMILY_ORDER) - {"outside_target"}
+    for name, mapping in (
+        ("EXPECTED_CATEGORIES_BY_FAMILY", EXPECTED_CATEGORIES_BY_FAMILY),
+        ("STATIC_MAPPING_BY_FAMILY", STATIC_MAPPING_BY_FAMILY),
+    ):
+        missing = sorted(families - set(mapping))
+        stale = sorted(set(mapping) - families)
+        if missing or stale:
+            raise ValueError(
+                f"{name} and FAMILY_ORDER disagree: missing={missing}; stale={stale}"
+            )
+
+
+def sign_compatible(target_sign: str, process_label: str) -> bool:
+    process_sign = term_sign(process_label)
+    if target_sign == "positive" and process_sign == "negative":
+        return False
+    if target_sign == "negative" and process_sign == "positive":
+        return False
+    return True
 
 
 def load_review(path: Path) -> dict[str, object]:
@@ -507,7 +564,7 @@ def outside_replacements(
     return [
         (term_id, label)
         for term_id, label in zip(ids, labels, strict=True)
-        if term_id not in target_terms
+        if term_id not in target_terms and replacement_looks_like_process(label)
     ]
 
 
@@ -516,7 +573,13 @@ def relevant_process_terms(
     process_terms: list[ProcessTerm],
 ) -> list[ProcessTerm]:
     expected = EXPECTED_CATEGORIES_BY_FAMILY[row["term_family"]]
-    return [term for term in process_terms if expected.intersection(term.categories)]
+    target_sign = row["term_sign"] or term_sign(row["term_label"])
+    return [
+        term
+        for term in process_terms
+        if expected.intersection(term.categories)
+        and sign_compatible(target_sign, term.term_label)
+    ]
 
 
 def process_term_rows(
@@ -694,7 +757,7 @@ def example_rows(rows: list[dict[str, str]]) -> list[dict[str, str]]:
         ),
     ):
         bucket = row["value_loss_bucket"]
-        if bucket_counts[bucket] >= 8:
+        if bucket_counts[bucket] >= EXAMPLES_PER_BUCKET:
             continue
         key = (
             bucket,
@@ -904,7 +967,7 @@ def write_summary(rows: list[dict[str, str]]) -> None:
     high_value_counts = Counter(
         (row["term_family"], row["role"], row["value_loss_bucket"])
         for row in high_value
-    ).most_common(12)
+    ).most_common(HIGH_VALUE_TABLE_ROWS)
     lines += [
         "",
         "## Rows Most Likely To Lose Information",
@@ -917,8 +980,15 @@ def write_summary(rows: list[dict[str, str]]) -> None:
             for (family, role, bucket), count in high_value_counts
         ],
     )
+    high_value_shown = sum(count for _, count in high_value_counts)
 
     lines += [
+        "",
+        f"The grouped table is capped at the top {HIGH_VALUE_TABLE_ROWS} "
+        f"family/role/bucket groups, covering {high_value_shown} of "
+        f"{len(high_value)} rows in these buckets. "
+        f"`local_value_loss_examples.tsv` is capped at "
+        f"{EXAMPLES_PER_BUCKET} deduplicated examples per bucket.",
         "",
         "The highest-value buckets are rows where the only reviewed same-gene "
         "replacement is still another target-branch term, or where the same "
@@ -928,6 +998,17 @@ def write_summary(rows: list[dict[str, str]]) -> None:
         "turn a process-level switch statement into only a molecular-function "
         "statement.",
     ]
+    no_other_bp_rows = [
+        row for row in retained if row["value_loss_bucket"] == "no_other_bp"
+    ]
+    if no_non_target_bp and not no_other_bp_rows:
+        lines += [
+            "",
+            f"The {len(no_non_target_bp)} retained rows with no kept/proposed "
+            "non-target BP are still `MODIFY` rows with a target-branch "
+            "replacement, so they fall under `target_branch_refinement` "
+            "rather than `no_other_bp`.",
+        ]
 
     (OUT / "local_value_loss_analysis.md").write_text("\n".join(lines) + "\n")
 
@@ -966,6 +1047,7 @@ def main() -> None:
         row["term_id"]: row["term_label"] for row in read_tsv(OUT / "target_terms.tsv")
     }
     assert_family_map_matches_target_terms(target_terms)
+    assert_value_loss_family_maps_complete()
 
     reviewed_rows = read_tsv(OUT / "local_reviewed_target_rows.tsv")
     inventory_rows = read_tsv(OUT / "local_review_actions.tsv")
