@@ -154,7 +154,7 @@ supports the closed-loop initiation function rather than adding a new one.
 
 ## Ontology gap: PAM2 motif binding
 
-Ninety-seven of the 167 GOA rows are bare `GO:0005515 protein binding`, and a large
+Ninety-nine of the 169 GOA rows are bare `GO:0005515 protein binding`, and a large
 share of them are the same molecular event: a PAM2 motif docking into the MLLE/PABC
 pocket. GO already has region- and motif-level binding terms (`GO:0070064` proline-rich
 region binding, `GO:0031369` translation initiation factor binding), so a `PAM2 motif
@@ -174,7 +174,14 @@ PAM2w). This is recorded in `proposed_new_terms`.
   (a poly(A) oligomer) as the interacting entity, so it is MODIFYed to `poly(A) binding`.
   The companion `mRNA binding` EXP row from the same paper is kept: `poly(A) binding`
   sits under single-stranded RNA binding, not under mRNA binding, so that would be a
-  lateral move rather than a refinement.
+  lateral move rather than a refinement. The other four `RNA binding` rows stay as
+  annotated, because oligo(dT) capture and RNase-sensitive co-precipitation establish RNA
+  engagement without naming the sequence. That divergence raises the generic
+  `inconsistent_review_actions` best-practices warning (ACCEPT ×4 + MODIFY ×1 on one
+  term) and is accepted: `MODIFY` requires the row's own evidence to support the deeper
+  term, so it is a per-row judgement, and no rule in `action_consistency.yaml` pairs
+  ACCEPT with MODIFY. The pattern occurs in roughly one review in a hundred in the corpus
+  (e.g. `genes/human/SDHA` on `GO:0008177`).
 - `GO:0008266 poly(U) RNA binding` is kept as non-core. It is directly measured —
   "PABP1 and Sam68, bound with similar efficiency to both polyU and polyA RNAs"
   [PMID:21984414] — but on beads from nuclear extract, and it sits against the
@@ -182,8 +189,46 @@ PAM2w). This is recorded in `proposed_new_terms`.
 - A new `mRNA 5'-UTR binding` row is proposed: PABP binds the adenine-rich
   autoregulatory sequence in the 5' UTR of its own mRNA with a measured dissociation
   constant of 2.3 nM [PMID:17212783]. This is the autoregulatory arm of the gene and
-  nothing in GOA captures it.
+  nothing in GOA captures it. The Kd paper is abstract-only, so the row also cites the
+  full-text companion study of the same element, which UniProt cites under SUBUNIT for
+  the ARC complex: "The results show that PABP binds to the ARS-agarose beads
+  efficiently and this binding was resistant to 0.5 M NaCl treatment" and "the ARS
+  region specifically interacts with at least three core polypeptides, IMP1, PABP and
+  UNR, to form a multi subunit autoregulatory ribonucleoprotein complex (ARC)"
+  [PMID:16356927].
+- The eRF3 rows are removed rather than refined because GO has no release-factor
+  counterpart to `GO:0031369`/`GO:0061770`. An OLS search of GO for a release-factor
+  binding term returns only `GO:0016150 translation release factor activity, codon
+  nonspecific`, which is the release factor's own activity. The proposed `PAM2 motif
+  binding` term is what would make those rows informative, since the contact is made by
+  eRF3's PAM2 motif.
 - `membrane` (NK-cell membrane proteome) and `extracellular exosome` (urinary exosome
   proteome) are marked over-annotated: no transmembrane segment or lipid anchor exists
   in the record, and a 4 µM cytosolic protein in a crude fraction is the expected
   background.
+- Two of the 169 rows are exact duplicates that differ only in `ASSIGNED BY`: the
+  `GO:0005515` IPI rows for PMID:11997512/`UniProtKB:Q9H074` and
+  PMID:15663938/`UniProtKB:Q99700` are each present from both IntAct and UniProt. They
+  are adjudicated once each, so the review has 167 adjudicated rows against 169 file
+  rows; the collapse is deliberate rather than a gap.
+
+## Declined: the m6A arm of the UniProt FUNCTION line
+
+UniProt's FUNCTION line states that PABPC1 "Binds to N6-methyladenosine
+(m6A)-containing mRNAs and contributes to MYC stability by binding to m6A-containing
+MYC mRNAs", citing [PMID:32245947]. No GOA row corresponds to it, and no annotation is
+proposed from it here. The paper's model places m6A recognition in IGF2BP1 — its title
+is "An oncopeptide regulates m(6)A recognition by the m(6)A reader IGF2BP1 and
+tumorigenesis" — and PABPC1 appears as one of three RNA stabilizers recruited to the
+methylated transcript: "RBRP strengthens the recruitment of the RNA stabilizers HuR,
+MATR3, and PABPC1 to m6A-c-Myc CRD RNAs, to promote the stability of c-Myc mRNA", with
+the IGF2BP1 contact itself "RNA-independent" [PMID:32245947]. So `GO:1990247` would
+transfer a reader activity from the complex to an accessory subunit, which the
+participation test in CLAUDE.md rules out, and the stability effect runs through the
+c-Myc **coding-region determinant** — the same kind of element as the c-fos mCRD — so
+the paper corroborates the CRD-mediated stabilization already annotated from
+[PMID:11051545] rather than adding a function. The gap between the wording and the
+paper is recorded as a `WRONG_STATEMENT`/`SUSPECTED`/`CHECK` source defect on the
+UniProt flat-file reference, at the same tier as the pre-mRNA splicing clause, since
+the recruitment panels sit in a supplementary figure the cached full text does not
+reproduce.
