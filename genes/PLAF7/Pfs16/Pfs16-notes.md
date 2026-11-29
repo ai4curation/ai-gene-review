@@ -71,6 +71,11 @@ full-text Pfs16 mosquito-midgut papers.
   shed PVM remains, but they presented that route as plausible based on the
   known PVM-whorl biology and a summary model rather than by directly following
   endogenous Pfs16 from gamete egress through the peritrophic matrix.
+- Because Pfs16 binding to the epithelial cell surface has so far been shown
+  with recombinant protein rather than endogenous Pfs16-bearing PVM material,
+  this review adds `GO:0052170 symbiont-mediated suppression of host innate
+  immune response` but stops short of `GO:0044650 adhesion of symbiont to host
+  cell`.
 
 ## P. berghei ortholog
 
