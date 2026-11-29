@@ -8,8 +8,8 @@ is the strongest direct support for chromatin localization,
 promoter-specific chromatin binding, transcriptional repression and negative
 regulation of G1/S entry by RBL2.
 
-RBL2/p130 and RBL1/p107 were both detected at the NANOS1 promoter: "ChIP
-experiments using antibodies targeting the dREAM complex components, E2F4, p107,
+RBL2/p130 and RBL1/p107 were both detected at the NANOS1 promoter: "experiments
+using antibodies targeting the dREAM complex components, E2F4, p107,
 and p130, confirmed that all three proteins bind directly to the promoter of
 NANOS1 (NOS1) in human fibroblasts" [PMID:25100735]. That result supports
 promoter-specific chromatin binding by the RBL2-containing complex, while the
