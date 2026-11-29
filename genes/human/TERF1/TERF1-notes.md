@@ -12,12 +12,18 @@
   deep-research file.
 - The core function is TERF1 homodimer binding to duplex TTAGGG repeat arrays
   through its TRFH and Myb/SANT domains within shelterin; this anchors the
-  TERF1-TINF2-ACD-POT1 arm of shelterin and contributes cis negative feedback
-  on telomerase access to chromosome ends.
-- The Reactome-derived nucleoplasm TAS rows were left `UNDECIDED`: the cached
-  Reactome event files have telomere-related titles but not enough local
-  participant and compartment detail to confirm that TERF1 should be curated
-  to the soluble nucleoplasm rather than chromosome, telomeric repeat region.
+  TERF1-TINF2-ACD-POT1 arm of shelterin, contributes cis negative feedback on
+  telomerase access to chromosome ends, and supports efficient semiconservative
+  replication through telomeric repeat tracts.
+- Sfeir et al. (`PMID:19596237`) showed by conditional mouse Trf1 deletion and
+  single-molecule analysis that TRF1 promotes efficient TTAGGG-repeat replication
+  and prevents fork stalling, while Martinez et al. (`PMID:19679647`) independently
+  found TRF1-deleted mouse cells accumulate telomere damage and multitelomeric
+  signals associated with fragile-site breakage.
+- The Reactome-derived nucleoplasm TAS rows were kept as `KEEP_AS_NON_CORE` based
+  on direct GNL3L/TRF1 evidence for a soluble nucleoplasmic TRF1 pool. The
+  telomeric repeat region remains TERF1's core site; the broad nucleoplasm rows
+  now simply record the pre-telomeric or exchangeable nucleoplasmic pool.
 - TERF1 has 115 bare `GO:0005515` protein-binding rows. They were kept as
   distinct row reviews with their original `WITH/FROM` partners, and row-level
   reasons remove the generic protein-binding term rather than collapsing the
