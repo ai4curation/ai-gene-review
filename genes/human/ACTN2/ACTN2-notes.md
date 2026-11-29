@@ -208,3 +208,38 @@ affirm binding, while the latter proposes the crosslinking mechanism. This
 documented distinction does not assert different isoform behavior or a PAINT
 node error. That advisory, the generic-binding policy warnings and unresolved
 evidence keep the review at DRAFT.
+
+
+## 2026-11-29 UTC: separate crosslinking assertion after second review
+
+This supersedes the preceding MODIFY rationale. The Ensembl projection supports
+the correct actin-filament-binding claim, whereas GO:7770064 is a distinct
+adaptor activity rather than a descendant of that binding term. The human
+structural paper is independent support for crosslinking, not a reason to
+replace the projected claim. Both native actin-filament-binding annotations
+therefore remain ACCEPT, and crosslinking is proposed as one NEW annotation.
+
+The NEW annotation uses IC and PMID:25433700. Its FROM premise, GO:0042802
+identical protein binding, is already experimentally annotated from that same
+paper. The paper also supplies the ACTN2 dimer architecture, measured F-actin
+binding and explicit model of one dimer bridging two filaments. Dimerization
+alone does not entail crosslinking, and sedimentation measures binding rather
+than crosslinks; the activity is a curator inference from the combined
+structural evidence. No extra experimental annotation or multi-source method
+reference is invented. Live QuickGO checks found no ancestor/descendant overlap
+between this adaptor term and the 18 existing molecular-function terms.
+
+The ZASP annotation still documents the experimentally mapped PDZ interaction.
+A ZASP-specific cytoskeletal-binding replacement has not been established;
+relabeling the tested PDZ interaction as LIM-domain binding would be wrong.
+
+All 208 native contexts remain represented, alongside one NEW context (209
+review entries total). Current decisions are 35 ACCEPT, 142 KEEP_AS_NON_CORE,
+22 UNDECIDED, eight TOO_GENERAL, one REMOVE and one NEW. The 209 raw GOA
+assertions are unchanged; the new review-entry count is not a claim that the
+duplicate source assertions were separately seeded. The previous
+ACCEPT/MODIFY split is removed, and all 42 quotations remain in place.
+Second-review validation passed for the gene and new history record. All 42
+quotations verified, with no failed, missing or unchecked source. The prior
+ACCEPT/MODIFY action-consistency warning is resolved. The review remains DRAFT
+with the documented generic-binding policy warnings and 22 unresolved contexts.
