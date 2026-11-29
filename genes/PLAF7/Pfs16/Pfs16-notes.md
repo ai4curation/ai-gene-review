@@ -23,9 +23,9 @@ full-text Pfs16 mosquito-midgut papers.
   to locate Pfs16 to the parasitophorous vacuole membrane."].
 - Baker et al. independently saw Pfs16 in the outer membrane region of
   gametocytes, specifically on the PVM, and also in PVM whorls and membranes
-  around cytosomes/food vacuoles [PMID:8159458, "It was detected in the outer
-  membrane region of gametocytes and more specifically on the parasitophorous
-  vacuole membrane (pvm)"].
+  around cytosomes/food vacuoles [PMID:8159458, "The antigen was present too on
+  the membrane surrounding cytosomes and the resulting food vacuoles in the
+  parasite cytoplasm."].
 - Lanfrancotti et al. showed that Pfs16 and Pfpeg3/mdv1 co-localize in the PVM
   of stage II gametocytes and in PVM-derived circular-cleft whorls and
   gametocyte food-vacuole membranes [PMID:17367781, "Pfs16 and Pfpeg3/mdv1
