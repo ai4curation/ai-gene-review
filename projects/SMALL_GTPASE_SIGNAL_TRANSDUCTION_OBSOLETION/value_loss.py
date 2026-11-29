@@ -295,6 +295,10 @@ VALUE_LOSS_ROW_FIELDS = [
     "likely_downstream_categories",
     "likely_downstream_term_ids",
     "likely_downstream_labels",
+    "opposite_sign_downstream_bp_count",
+    "opposite_sign_downstream_categories",
+    "opposite_sign_downstream_term_ids",
+    "opposite_sign_downstream_labels",
     "path",
 ]
 
@@ -340,6 +344,7 @@ SIGN_INVERTIBLE_CATEGORIES = {"autophagy", "tor"}
 BUCKET_ORDER = [
     "explicit_downstream_replacement",
     "likely_downstream_present",
+    "opposite_sign_downstream_present",
     "target_branch_refinement",
     "role_mf_but_no_likely_downstream_bp",
     "only_other_bp",
@@ -351,8 +356,8 @@ BUCKET_ORDER = [
 ]
 COVERING_EVIDENCE_ORDER = [
     "experimental",
-    "other",
     "IBA",
+    "other",
     "IEA",
     "core_function",
 ]
@@ -457,7 +462,7 @@ def assert_value_loss_family_maps_complete() -> None:
             )
 
 
-def sign_compatible(target_sign: str, role: str, process: ProcessTerm) -> bool:
+def sign_compatible(target_sign: str, process: ProcessTerm) -> bool:
     if SIGN_INVERTIBLE_CATEGORIES.intersection(process.categories):
         return True
 
@@ -643,6 +648,7 @@ def row_bucket(
     row: dict[str, str],
     outside_replacements: list[tuple[str, str]],
     likely_terms: list[ProcessTerm],
+    opposite_sign_terms: list[ProcessTerm],
     process_terms: list[ProcessTerm],
 ) -> str:
     action = row["action"]
@@ -655,11 +661,15 @@ def row_bucket(
     if action == "PENDING":
         raise ValueError("PENDING is not a reviewed action")
     if action == "TOO_GENERAL":
+        # The superseding row carries the useful BP; inspect its bucket if it
+        # also stays in the target branch.
         return "superseded_too_general"
     if outside_replacements:
         return "explicit_downstream_replacement"
     if likely_terms:
         return "likely_downstream_present"
+    if opposite_sign_terms:
+        return "opposite_sign_downstream_present"
     if action == "MODIFY":
         return "target_branch_refinement"
     if not process_terms:
@@ -685,18 +695,28 @@ def outside_replacements(
     ]
 
 
-def relevant_process_terms(
+def category_matching_process_terms(
     row: dict[str, str],
     process_terms: list[ProcessTerm],
 ) -> list[ProcessTerm]:
     expected = EXPECTED_CATEGORIES_BY_FAMILY[row["term_family"]]
+    return [term for term in process_terms if expected.intersection(term.categories)]
+
+
+def relevant_process_terms(
+    row: dict[str, str],
+    category_terms: list[ProcessTerm],
+) -> list[ProcessTerm]:
     target_sign = row["term_sign"] or term_sign(row["term_label"])
-    return [
-        term
-        for term in process_terms
-        if expected.intersection(term.categories)
-        and sign_compatible(target_sign, row["role"], term)
-    ]
+    return [term for term in category_terms if sign_compatible(target_sign, term)]
+
+
+def opposite_sign_process_terms(
+    row: dict[str, str],
+    category_terms: list[ProcessTerm],
+) -> list[ProcessTerm]:
+    likely = set(relevant_process_terms(row, category_terms))
+    return [term for term in category_terms if term not in likely]
 
 
 def covering_evidence_order(bucket: str) -> int:
@@ -709,7 +729,7 @@ def covering_evidence_order(bucket: str) -> int:
 def strongest_covering_evidence_bucket(terms: list[ProcessTerm]) -> str:
     buckets = sorted(
         {term.evidence_bucket for term in terms},
-        key=covering_evidence_order,
+        key=lambda bucket: (covering_evidence_order(bucket), bucket),
     )
     return buckets[0] if buckets else ""
 
@@ -773,7 +793,9 @@ def collect_value_loss_rows(
     value_rows: list[dict[str, str]] = []
     for row in reviewed_rows:
         process_terms = process_terms_by_path[row["path"]]
-        likely_terms = relevant_process_terms(row, process_terms)
+        category_terms = category_matching_process_terms(row, process_terms)
+        likely_terms = relevant_process_terms(row, category_terms)
+        opposite_sign_terms = opposite_sign_process_terms(row, category_terms)
         categories = sorted(
             {
                 category
@@ -783,13 +805,24 @@ def collect_value_loss_rows(
             },
             key=category_order,
         )
+        opposite_sign_categories = sorted(
+            {
+                category
+                for term in opposite_sign_terms
+                for category in term.categories
+                if category in EXPECTED_CATEGORIES_BY_FAMILY[row["term_family"]]
+            },
+            key=category_order,
+        )
         replacements = outside_replacements(row, target_ids, bp_terms)
         core_terms = [term for term in likely_terms if term.source == "core_function"]
         covering_evidence_buckets = sorted(
             {term.evidence_bucket for term in likely_terms},
-            key=covering_evidence_order,
+            key=lambda bucket: (covering_evidence_order(bucket), bucket),
         )
-        bucket = row_bucket(row, replacements, likely_terms, process_terms)
+        bucket = row_bucket(
+            row, replacements, likely_terms, opposite_sign_terms, process_terms
+        )
 
         value_rows.append(
             {
@@ -830,6 +863,16 @@ def collect_value_loss_rows(
                 ),
                 "likely_downstream_labels": unique_join(
                     term.term_label for term in likely_terms
+                ),
+                "opposite_sign_downstream_bp_count": str(len(opposite_sign_terms)),
+                "opposite_sign_downstream_categories": unique_join(
+                    opposite_sign_categories
+                ),
+                "opposite_sign_downstream_term_ids": unique_join(
+                    term.term_id for term in opposite_sign_terms
+                ),
+                "opposite_sign_downstream_labels": unique_join(
+                    term.term_label for term in opposite_sign_terms
                 ),
                 "path": row["path"],
             }
@@ -952,6 +995,10 @@ def bucket_description(bucket: str) -> str:
             "non-target BP exists, but only outside the expected downstream "
             "areas and without a role MF row"
         ),
+        "opposite_sign_downstream_present": (
+            "a same-gene BP matches the expected downstream area, but its "
+            "positive/negative sign is opposite the target row"
+        ),
         "role_mf_but_no_likely_downstream_bp": (
             "the GTPase/GEF/GAP/GDI/effector MF is present, but no likely "
             "downstream BP is"
@@ -1053,6 +1100,27 @@ def family_mapping_rows(rows: list[dict[str, str]]) -> list[list[object]]:
     return table_rows
 
 
+def broad_gate_sentence(
+    rows: list[dict[str, str]], likely: list[dict[str, str]]
+) -> str:
+    pieces = []
+    for family in ("small_GTPase", "Ras"):
+        family_rows = [row for row in rows if row["term_family"] == family]
+        likely_rows = [row for row in likely if row["term_family"] == family]
+        pieces.append(
+            f"{family} {len(likely_rows)}/{len(family_rows)} "
+            f"({len(EXPECTED_CATEGORIES_BY_FAMILY[family])}/"
+            f"{len(PROCESS_CATEGORY_LABELS)} admitted categories)"
+        )
+    return (
+        "The broadest gates contribute "
+        + "; ".join(pieces)
+        + ". The root `small_GTPase` gate is the union of every family gate, "
+        "so it rejects generic BPs but does not discriminate among small-GTPase "
+        "families."
+    )
+
+
 def write_summary(rows: list[dict[str, str]]) -> None:
     existing = [row for row in rows if row["action"] != "NEW"]
     retained = [
@@ -1076,6 +1144,7 @@ def write_summary(rows: list[dict[str, str]]) -> None:
         if row["value_loss_bucket"]
         in {
             "no_other_bp",
+            "opposite_sign_downstream_present",
             "only_other_bp",
             "role_mf_but_no_likely_downstream_bp",
             "target_branch_refinement",
@@ -1108,6 +1177,14 @@ def write_summary(rows: list[dict[str, str]]) -> None:
         f"- retained rows with no kept/proposed non-target BP on the same reviewed gene: "
         f"{len(no_non_target_bp)}",
         "",
+        broad_gate_sentence(existing, likely),
+        "",
+        "`kept_non_target_bp_count` counts reviewed kept or proposed non-target "
+        "BP rows in the structured YAML. It is not directly comparable to "
+        "`has_non_target_bp` from `local_review_actions.tsv`, which was "
+        "calculated from raw cached GOA before local review actions and "
+        "`MODIFY` replacements were applied.",
+        "",
         "## Value-Loss Buckets",
         "",
     ]
@@ -1129,8 +1206,8 @@ def write_summary(rows: list[dict[str, str]]) -> None:
         "`NEW`, non-retained, `UNDECIDED`, and `TOO_GENERAL` actions leave the "
         "cascade first. Remaining retained rows are assigned to the first "
         "matching evidence bucket in this order: outside-branch replacement, "
-        "likely downstream BP, target-branch `MODIFY`, no other BP, "
-        "role-MF-only, then only other BP.",
+        "sign-compatible likely downstream BP, opposite-sign downstream BP, "
+        "target-branch `MODIFY`, no other BP, role-MF-only, then only other BP.",
     ]
 
     covering_columns = covering_evidence_columns(likely)
@@ -1208,12 +1285,17 @@ def write_summary(rows: list[dict[str, str]]) -> None:
         "",
         "The highest-value buckets are rows where the only reviewed same-gene "
         "replacement is still another target-branch term, or where the same "
-        "gene has a role MF such as GEF/GAP activity but no likely actin, "
-        "cell-junction, immune/platelet, vesicle-traffic, "
+        "gene has a role MF such as GEF/GAP activity but no sign-compatible "
+        "actin, cell-junction, immune/platelet, vesicle-traffic, "
         "nucleocytoplasmic-transport, TOR, MAPK, or cAMP/PKA process term. "
-        "Removing these rows without a downstream mapping would "
-        "turn a process-level switch statement into only a molecular-function "
+        "Rows with only opposite-sign matches are broken out separately. "
+        "Removing these rows without a downstream mapping would turn a "
+        "process-level switch statement into only a molecular-function "
         "statement.",
+        "",
+        "Role groupings inherit the provisional calls from the local inventory "
+        "pass; they are useful for prioritizing examples but should be audited "
+        "before treating any single row as a policy exemplar.",
         "",
         "Opposite-sign downstream labels are excluded except for TOR and "
         "autophagy, where the biological sign commonly inverts across the "
