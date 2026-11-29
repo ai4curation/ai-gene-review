@@ -12,6 +12,8 @@ RXRalpha is required for NR4A1/Nur77 nuclear export and mitochondrial targeting 
 
 PMID:37001519 identified NR4A1/Nur77 as a cytoplasmic LPS-binding protein; Nur77 bound LPS directly through its C-terminal domain, associated with NLRP3 in a manner requiring LPS and mitochondrial DNA, and activated the non-canonical NLRP3 inflammasome downstream of caspase-11. [PMID:37001519]
 
+Human Protein Atlas subcellular page for ENSG00000123358/NR4A1 was manually checked on 2026-11-29 and reported that NR4A1 is "Mainly localized to the nucleoplasm".
+
 PMID:22427340 supports a vasoprotective regulatory role for NR4A1 but does so through the ISG12-mediated nuclear export and inactivation of NR4A nuclear receptors, so it was not used here as evidence for a core protein-binding annotation. [PMID:22427340]
 
 The PMID:18059339 abstract describes EGR3 as the VEGF-induced angiogenesis mediator and does not mention NR4A1/Nur77; because the cached publication is abstract-only, rows citing it are left undecided rather than removed. [PMID:18059339]
