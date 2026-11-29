@@ -3,6 +3,7 @@
 Deep research was not run separately for this compact side of PTHR10063; review decisions use the RALGAPA2 GOA rows, the UniProt record, the Panther family slice, and the primary literature fetched with the family.
 
 - PMID:19520869 identified the RalGAP1 and RalGAP2 heterodimers, each with a catalytic alpha subunit and a common beta subunit, and established RalA as the biochemical substrate. RALGAPA2 therefore has the same core Ral GAP activity as RALGAPA1 by family-level inference and orthology.
+- The Ral-specific PANTHER process row was kept as a non-core pathway statement rather than a node-level propagation defect; RALGAPA2's core function still records the inferred regulatory RalGAP process.
 - PMID:16490346 reports human AS250/RALGAPA2 as an adipocyte Akt substrate in a KIAA1219/RALGAPB-containing complex, supporting a cytoplasmic RalGAP-like complex but not a detectable effect on the insulin outputs tested in that paper.
 - The nucleus IEA is not retained for RALGAPA2 because the human UniProt entry records only cytoplasm and the nucleus row comes from a generic domain-based inference.
 - The tear-fluid proteomics extracellular-region row is treated as over-annotated. The assay detects proteins in pooled tears from breast-cancer patients and controls and does not establish an extracellular RALGAPA2 function.
