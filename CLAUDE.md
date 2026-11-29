@@ -910,7 +910,13 @@ apply to every UniProt quote, whatever it supports.
 
 Validation warns on all three (`uniprot_quote_unvetted_prediction`,
 `uniprot_quote_restating_field`, `uniprot_quote_existence_as_support`;
-`src/ai_gene_review/validation/uniprot_quote_source.py`).
+`src/ai_gene_review/validation/uniprot_quote_source.py`). A quote whose every
+matched line is a `DR   GO;` cross-reference (including `IEA:UniProtKB-SubCell`
+lines) is an **error** (`uniprot_quote_dr_go_only`), in gene reviews and in
+`just validate-quotes`: quote the `CC SUBCELLULAR LOCATION` or `FUNCTION` text
+behind it instead. Only `DR   InterPro`/`DR   PANTHER` lines, cited for an
+ACCEPT or NEW row or a core function, warn (`uniprot_quote_dr_family_only`);
+they remain fair support for family membership.
 
 **Record which section a UniProt quote comes from.** A UniProt quote's
 `supporting_text` item carries `record_section`, the section(s) of the record

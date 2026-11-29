@@ -422,7 +422,7 @@ def validate_gene_review(
         # validation is off (validate-all's best-practices pass): the external
         # validator skips file: and Reactome: quotes entirely.
         validate_local_source_quotes(data, report, yaml_file_path)
-        validate_uniprot_quote_sources(data, report)
+        validate_uniprot_quote_sources(data, report, yaml_file=yaml_file_path)
         validate_record_sections(data, report)
         validate_goa_support(data, report, yaml_file_path)
         validate_statement_defects(data, report)
