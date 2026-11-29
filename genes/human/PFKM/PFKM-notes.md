@@ -74,7 +74,9 @@ UniProtKB: P08237. HGNC:8877. Muscle isoform of 6-phosphofructokinase (PFK-1), E
     fructose-6-phosphate binding term;
   - the PTN000344223 membrane IBA is `MARK_AS_OVER_ANNOTATED` with a propagation review;
   - the core function was reduced to the catalytic PFK-1 activity in the cytosolic PFK
-    tetramer, dropping the previous standalone regulation-of-glycolysis `NEW` row.
+    tetramer, because PFKM is the allosterically regulated glycolytic enzyme rather
+    than the executor of a separate upstream `GO:0006110` regulation-of-glycolysis
+    process. Effector and O-GlcNAc regulation are retained in the biological summary.
 - The old review used `file:human/PFKM/PFKM-uniprot.txt` references; the refreshed review
   quotes `file:genes/human/PFKM/PFKM-uniprot.txt` instead so quote validation can resolve
   the local UniProt cache.
