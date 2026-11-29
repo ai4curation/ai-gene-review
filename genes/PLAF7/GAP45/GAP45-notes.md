@@ -64,7 +64,8 @@ PubMed records.
 - `GO:0019898 extrinsic component of membrane` is accepted because it captures
   the peripheral, lipid-anchored and protein-tethered nature of GAP45 at the
   IMC/plasma-membrane interface.
-- The `GO:0033644 host cell membrane` row is removed. GAP45 reaches the
+- The `GO:0033644 host cell membrane` row is marked as over-annotated pending a
+  GeneDB curator check of the Baum 2006 full text. GAP45 reaches the
   merozoite-erythrocyte interface during invasion, but it remains on the
   parasite side of the glideosome rather than becoming a host erythrocyte
   membrane protein.
