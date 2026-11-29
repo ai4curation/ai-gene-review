@@ -20,3 +20,8 @@
   NADP-IDH branch and are removed. The bacterially seeded PTHR11822 TCA-cycle IBA is marked
   over-annotated because human IDH2 is mitochondrial and biochemically competent, but IDH3 is the
   canonical NAD-dependent human TCA-cycle enzyme.
+- QuickGO was checked for mouse Idh2 (UniProtKB:P54071) compartment rows on 2026-11-29. GO:0005777
+  peroxisome has an MGI IDA row from PMID:18275837 and a UniProt IEA row from
+  GO_REF:0000117/ARBA:ARBA00028589; GO:0005829 cytosol has an MGI IDA row from PMID:18275837. These
+  rows make the Ensembl human IDH2 peroxisome and cytosol transfers a source-side extramitochondrial
+  compartment problem rather than a wrong-ortholog problem.
