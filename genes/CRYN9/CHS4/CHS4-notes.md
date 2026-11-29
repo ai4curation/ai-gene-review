@@ -17,12 +17,19 @@
   greater than 81% of CHS2, greater than 99% of CHS3, greater than 97% of
   CHS4"]. The PMID cache is abstract-only because the fetcher hit a
   publisher-restricted PMC path; the ASM PDF was consulted for the
-  CHS4-specific result that `chs4` and `chs5` strains had about half as much
-  chitin as wild type.
+  CHS4-specific Fig. 8 result on page 1910 that `chs4` and `chs5` strains had
+  about half as much chitin as wild type.
 - Banks et al. classify C. neoformans Chs4 and Chs5 as the two class-V chitin
   synthases after phylogenetic analysis of the conserved catalytic domain.
   Chs4 lacks the myosin-motor extension present in Chs5, but retains the
   multipass chitin synthase domain architecture expected for a membrane enzyme.
+- PTHR22914 PAINT has no IBA row on the `PTN001115648` TreeGrafter node that
+  GOA reports for CHS4, and it has no row for J9VF17 itself. The snapshot does
+  carry septum and fungal-type wall organization on the class-V-seeded
+  `PTN001115636` node, seeded partly by A. nidulans CsmA; that node is not
+  assessed in the merged family review, so the CRYN9 review treats the wall
+  process as supported by direct CHS4 phenotypes but leaves the septum
+  compartment over-annotated pending CHS4-specific localization.
 - Rodrigues et al. reused the Banks individual `chs1-8` deletion strains to
   assay capsule, extracellular vesicle, and chitinase phenotypes
   [PMID:32743128, "differed from wild type cells in at least four phenotypic
