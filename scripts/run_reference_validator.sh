@@ -12,8 +12,8 @@
 # Accepts one OR many data files, passed in a single `validate data F1 F2 ...`
 # call. The validator builds/parses the schema once, which is dramatically
 # faster than one process per file.
-# Requires linkml-reference-validator >= 0.3.0
-# (multi-file `validate data`).
+# Requires linkml-reference-validator >= 0.3.0 (multi-file `validate data`);
+# pyproject.toml pins the version actually used.
 #
 # Usage: scripts/run_reference_validator.sh validate data F1 [F2 ...] --schema S --target-class C --config CFG
 

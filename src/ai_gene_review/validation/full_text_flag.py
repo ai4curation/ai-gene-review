@@ -3,15 +3,18 @@
 ``scripts/run_reference_validator.sh`` used to delete ``supporting_text`` from every
 ``supported_by`` entry flagged ``full_text_unavailable: true`` before the reference
 validator ran, so a flagged quote was never checked at any severity, whatever the cache
-held (issue #3125). The flag is now a severity selector, checked against the cache:
+held (issue #3125). The quote is now always checked, and the flag only selects how a
+result is reported:
 
-* The quote is always checked against the cached publication.
-* A flagged quote that is not found, on a reference whose cached record is
-  abstract-only, has no body, or is not cached at all, is a **warning**: the author
-  declared that the quote may come from text the repository does not hold.
-* A flag on a reference whose cached record holds full text is an **error**, whether
-  or not the quote matches: the claim the flag makes is false, and a mismatching
-  quote there is simply wrong, so it stays an error too.
+* Found, cache holds no full text: clean. The flag is accurate.
+* Not found, cache is abstract-only, has no body, or is not cached: a **warning**. The
+  author declared that the quote may come from text the repository does not hold.
+* Found, cache holds full text: a **warning** that the flag is stale and should be
+  removed. The quote is verified, so nothing is wrong with the evidence. This is the
+  case the weekly cache warmer (``scripts/warm_reference_cache.py``) creates whenever it
+  upgrades an abstract to full text, so it must not block unrelated changes.
+* Not found, cache holds full text: an **error**. The text the flag said was missing is
+  there, and the quote is not in it.
 
 Only ``supported_by`` entries carry this meaning, as before; ``references[].findings``
 quotes are graded by ``validator.validate_reference_finding_supporting_text``, which
@@ -24,8 +27,8 @@ matcher; ``reference_cli`` installs both. Errors that existed when the check was
 introduced are listed in ``conf/full_text_flag_allowlist.yaml`` and reported as
 warnings. The list only shrinks::
 
-    uv run python -m ai_gene_review.validation.full_text_flag scan     # counts only
-    uv run python -m ai_gene_review.validation.full_text_flag prune    # drop fixed entries
+    just full-text-flag-allowlist scan     # counts, and any unlisted error
+    just full-text-flag-allowlist prune    # drop fixed entries
 """
 
 from __future__ import annotations
@@ -49,7 +52,6 @@ from ai_gene_review.validation.supporting_text import (
 
 FLAG = "full_text_unavailable"
 ALLOWLIST_PATH = PROJECT_ROOT / "conf" / "full_text_flag_allowlist.yaml"
-CHECK_TYPE = "full_text_flag_contradicted"
 
 #: The path of a ``supported_by`` list item, as the reference validator writes it.
 _SUPPORTED_BY_ITEM = re.compile(r"(?:^|\.)supported_by\[\d+\]$")
@@ -65,14 +67,14 @@ class Grade(str, Enum):
     VERIFIED = "verified"
     #: Not found, but the cache holds no full text: a warning.
     UNVERIFIABLE = "unverifiable"
-    #: The flag is set but the cache holds full text; the quote matches.
-    FLAG_CONTRADICTED = "flag_contradicted"
-    #: The flag is set, the cache holds full text, and the quote is not in it.
+    #: Found, but the cache holds full text: a warning that the flag is stale.
+    STALE_FLAG = "stale_flag"
+    #: Not found, and the cache holds full text: an error.
     WRONG_QUOTE = "wrong_quote"
 
 
 #: Grades that are errors unless allowlisted.
-ERROR_GRADES = frozenset({Grade.FLAG_CONTRADICTED, Grade.WRONG_QUOTE})
+ERROR_GRADES = frozenset({Grade.WRONG_QUOTE})
 
 
 def is_flagged_literature_quote(instance: Any, path: str) -> bool:
@@ -113,10 +115,10 @@ def grade(found: bool, full_text: bool) -> Grade:
     >>> grade(True, False), grade(False, False)
     (<Grade.VERIFIED: 'verified'>, <Grade.UNVERIFIABLE: 'unverifiable'>)
     >>> grade(True, True), grade(False, True)
-    (<Grade.FLAG_CONTRADICTED: 'flag_contradicted'>, <Grade.WRONG_QUOTE: 'wrong_quote'>)
+    (<Grade.STALE_FLAG: 'stale_flag'>, <Grade.WRONG_QUOTE: 'wrong_quote'>)
     """
     if full_text:
-        return Grade.WRONG_QUOTE if not found else Grade.FLAG_CONTRADICTED
+        return Grade.STALE_FLAG if found else Grade.WRONG_QUOTE
     return Grade.VERIFIED if found else Grade.UNVERIFIABLE
 
 
@@ -135,9 +137,16 @@ def quote_missing(result: Any) -> bool:
     return match is not None and not match.found
 
 
+#: An allowlist key: the quote's path in its document, its grade, and
+#: ``quote_digest(reference_id, quote)``. The reference validator plugin sees no
+#: file name, so the path stands in for it: a listed quote copied to another
+#: place is not excused, and neither is a listed quote whose grade changes.
+AllowKey = Tuple[str, str, str]
+
+
 @lru_cache(maxsize=4)
-def load_allowlist(path: Path = ALLOWLIST_PATH) -> frozenset[str]:
-    """Digests (``quote_digest(reference_id, quote)``) of allowlisted flagged quotes.
+def load_allowlist(path: Path = ALLOWLIST_PATH) -> frozenset[AllowKey]:
+    """The ``(path, grade, digest)`` keys of allowlisted flagged quotes.
 
     >>> load_allowlist(Path("/nonexistent.yaml"))
     frozenset()
@@ -145,20 +154,23 @@ def load_allowlist(path: Path = ALLOWLIST_PATH) -> frozenset[str]:
     if not path.exists():
         return frozenset()
     loaded = yaml.safe_load(path.read_text()) or {}
-    return frozenset(str(e["digest"]) for e in loaded.get("entries") or [])
+    return frozenset(
+        (str(e["path"]), str(e["grade"]), str(e["digest"])) for e in loaded.get("entries") or []
+    )
 
 
-def _flag_message(reference_id: str) -> str:
+def _stale_flag_message(reference_id: str) -> str:
     return (
-        f"{FLAG}: true, but the cached record for {reference_id} holds full text, so the "
-        "quote can be checked and the flag must be removed"
+        f"{FLAG}: true, but the cached record for {reference_id} holds full text and the "
+        f"quote is in it; remove the {FLAG} flag"
     )
 
 
 def install_full_text_flag_grading(allowlist_path: Optional[Path] = None) -> None:
     """Re-grade the reference validator plugin's results for flagged ``supported_by`` quotes.
 
-    Idempotent. *allowlist_path* defaults to ``ALLOWLIST_PATH``, read at call time.
+    *allowlist_path* defaults to ``ALLOWLIST_PATH``. Installing again replaces the
+    previous installation, so the latest allowlist always applies.
     """
     from linkml.validator.report import Severity
     from linkml.validator.report import ValidationResult as LinkMLValidationResult
@@ -166,42 +178,49 @@ def install_full_text_flag_grading(allowlist_path: Optional[Path] = None) -> Non
         ReferenceValidationPlugin,
     )
 
-    if getattr(ReferenceValidationPlugin, _MARKER, False):
-        return
+    uninstall_full_text_flag_grading()
     original = ReferenceValidationPlugin._validate_instance
-    allowlist = load_allowlist(ALLOWLIST_PATH if allowlist_path is None else allowlist_path)
+    listed_in = ALLOWLIST_PATH if allowlist_path is None else allowlist_path
+    allowlist = load_allowlist(listed_in)
+    note = f" (known, listed in {baseline_key(listed_in) or listed_in})"
 
     def _validate_instance(self, instance, class_name, path):  # type: ignore[no-untyped-def]
-        results = original(self, instance, class_name, path)
         if not is_flagged_literature_quote(instance, path):
-            yield from results
+            yield from original(self, instance, class_name, path)
             return
+        results = list(original(self, instance, class_name, path))
         reference_id = instance["reference_id"].strip()
         quote = instance["supporting_text"]
         excerpt_path = f"{path}.supporting_text" if path else "supporting_text"
         full_text = cache_holds_full_text(reference_id, self.cache_dir)
-        listed = quote_digest(reference_id, quote) in allowlist
-        note = f" (known, listed in {ALLOWLIST_PATH.relative_to(PROJECT_ROOT)})"
+        failed = any(r.instantiates == excerpt_path and r.severity == Severity.ERROR for r in results)
+        # Re-check only when a grade depends on it. It runs after the plugin's own
+        # check, so the record is already loaded; an unfetchable reference is a
+        # warning (unknown_prefix_severity) and is never re-checked here.
+        check = (
+            self.validator.validate(quote, reference_id, path=excerpt_path)
+            if failed or full_text else None
+        )
+        missing = check is not None and quote_missing(check)
+        listed = (path, Grade.WRONG_QUOTE.value, quote_digest(reference_id, quote)) in allowlist
         for result in results:
-            if result.instantiates == excerpt_path and result.severity == Severity.ERROR:
-                if not full_text and quote_missing(
-                    self.validator.validate(quote, reference_id, path=excerpt_path)
-                ):
+            if result.instantiates == excerpt_path and result.severity == Severity.ERROR and missing:
+                if not full_text:
                     result = result.model_copy(update={
                         "severity": Severity.WARN,
                         "message": f"{result.message} ({FLAG}: the cached record holds no "
                         "full text, so the quote cannot be checked)",
                     })
-                elif full_text and listed:
+                elif listed:
                     result = result.model_copy(
                         update={"severity": Severity.WARN, "message": result.message + note}
                     )
             yield result
-        if full_text:
+        if full_text and check is not None and check.is_valid:
             yield LinkMLValidationResult(
                 type="reference_validation",
-                severity=Severity.WARN if listed else Severity.ERROR,
-                message=_flag_message(reference_id) + (note if listed else ""),
+                severity=Severity.WARN,
+                message=_stale_flag_message(reference_id),
                 instance={"supporting_text": quote, "reference_id": reference_id},
                 instantiates=excerpt_path,
                 context=[excerpt_path],
@@ -242,9 +261,9 @@ class FlaggedQuote:
     grade: Grade
 
     @property
-    def digest(self) -> str:
+    def key(self) -> AllowKey:
         """The allowlist key."""
-        return quote_digest(self.reference_id, self.quote)
+        return (self.path, self.grade.value, quote_digest(self.reference_id, self.quote))
 
 
 def iter_flagged(data: Any, path: str = "") -> Iterator[Tuple[str, dict]]:
@@ -267,7 +286,11 @@ def iter_flagged(data: Any, path: str = "") -> Iterator[Tuple[str, dict]]:
 
 
 def scan_files(files: List[Path], publications_dir: Path = PROJECT_ROOT / "publications") -> List[FlaggedQuote]:
-    """Grade every flagged ``supported_by`` quote in *files* against the cache."""
+    """Grade every flagged ``supported_by`` quote in *files* against the cache.
+
+    A quote that fails for a reason the flag does not cover (blank, editorial-only,
+    a title mismatch) is left out: the plugin reports it as an ordinary error.
+    """
     validator, publications_dir = build_supporting_text_validator(publications_dir)
     if validator is None:
         raise RuntimeError("linkml_reference_validator is not installed")
@@ -281,7 +304,7 @@ def scan_files(files: List[Path], publications_dir: Path = PROJECT_ROOT / "publi
             result = validator.validate(quote, reference_id)
             missing = quote_missing(result)
             if not result.is_valid and not missing:
-                continue  # an empty quote or title mismatch: the flag plays no part
+                continue
             found.append(FlaggedQuote(
                 key, path, reference_id, quote,
                 grade(not missing, cache_holds_full_text(reference_id, publications_dir)),
@@ -298,14 +321,13 @@ def default_files(project_root: Path = PROJECT_ROOT) -> List[Path]:
 
 ALLOWLIST_HEADER = """\
 # supported_by quotes flagged full_text_unavailable whose cached record holds
-# full text (issue #3125). Generated by ai_gene_review.validation.full_text_flag;
-# do not add entries by hand. A listed quote is reported as a WARNING; any other
-# flag on a full-text record is an ERROR. Each entry is one of:
-#   flag_contradicted: the quote is in the full text; remove the flag.
-#   wrong_quote:       the quote is not in the full text; re-quote it verbatim, or
-#                      move it to supporting_text_fulltext, then remove the flag.
-# Fix an entry, then shrink this file with:
-#   uv run python -m ai_gene_review.validation.full_text_flag prune
+# full text but does not contain the quote (issue #3125). Generated by
+# ai_gene_review.validation.full_text_flag; do not add entries by hand. A listed
+# quote (matched on its path, grade and quote digest) is reported as a WARNING;
+# any other such quote is an ERROR. Re-quote it verbatim from the full text, or
+# move it to supporting_text_fulltext, remove the flag, then shrink this file:
+#   just full-text-flag-allowlist prune
+# The file name is recorded for readers; matching does not use it.
 """
 
 
@@ -313,7 +335,7 @@ def write_allowlist(quotes: List[FlaggedQuote], path: Path) -> None:
     """Write the error-graded *quotes* as the allowlist at *path*."""
     entries = [
         {"file": q.file, "path": q.path, "reference_id": q.reference_id, "grade": q.grade.value,
-         "digest": q.digest}
+         "digest": q.key[2]}
         for q in sorted(quotes, key=lambda q: (q.file, q.path))
         if q.grade in ERROR_GRADES
     ]
@@ -326,16 +348,20 @@ app = typer.Typer(help=__doc__.splitlines()[0])
 
 @app.command()
 def scan(files: List[Path] = typer.Argument(None, help="Files to scan (default: gene and family reviews)")) -> None:
-    """Count flagged quotes by grade, and list the errors not in the allowlist."""
+    """Count flagged quotes by grade; list errors not in the allowlist and stale entries."""
     quotes = scan_files(files or default_files())
     allowlist = load_allowlist(ALLOWLIST_PATH)
     counts: dict = {}
     for q in quotes:
         counts[q.grade.value] = counts.get(q.grade.value, 0) + 1
-    unlisted = [q for q in quotes if q.grade in ERROR_GRADES and q.digest not in allowlist]
+    unlisted = [q for q in quotes if q.grade in ERROR_GRADES and q.key not in allowlist]
     for q in unlisted:
         typer.echo(f"ERROR {q.file}: {q.path} [{q.reference_id}] {q.grade.value}")
-    typer.echo(f"Flagged quotes: {counts}; errors not allowlisted: {len(unlisted)}")
+    stale = len(allowlist - {q.key for q in quotes}) if not files else 0
+    typer.echo(
+        f"Flagged quotes: {counts}; errors not allowlisted: {len(unlisted)}; "
+        f"allowlist entries that now pass: {stale}"
+    )
     raise typer.Exit(1 if unlisted else 0)
 
 
@@ -353,7 +379,7 @@ def init() -> None:
 def prune() -> None:
     """Drop allowlist entries that no longer fail (never adds one)."""
     before = load_allowlist(ALLOWLIST_PATH)
-    still = [q for q in scan_files(default_files()) if q.digest in before]
+    still = [q for q in scan_files(default_files()) if q.key in before]
     write_allowlist(still, ALLOWLIST_PATH)
     typer.echo(f"Dropped {len(before) - len(load_allowlist(ALLOWLIST_PATH))} entries that now pass")
 
