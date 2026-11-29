@@ -73,10 +73,15 @@ same-length same-composition permutation control".
 ## What was done
 
 1. **Exact target set.** The CAFA3 supplementary archive (figshare 8135393 v3)
-   was fetched, and the files that could be compared with the SHA-256 values in
-   RawSci-Bench's card match. These are the benchmark README, the leaf-only MFO
-   ground truth, the type-1 and type-2 MFO lists, the archive README, and
-   `go_cafa3.obo` from CAFA3's assessment tool. RawSci-Bench publishes only anonymous unit ids
+   was fetched and compared with the SHA-256 values in RawSci-Bench's card by
+   `cafa3_targets.py verify-card`. All 7 files with a counterpart match: the
+   benchmark README, the leaf-only MFO ground truth, the type-1 and type-2 MFO
+   lists, the archive README, the MFO F-max results sheet, and `go_cafa3.obo`
+   from CAFA3's assessment tool. The other 25 card files are RawSci-Bench's
+   own derived files or scorer code, and were not compared. The comparison is
+   recorded under `card_comparison` in `data/cafa3-mfo-nk-sources.yaml`.
+   `go_cafa3.obo`, which every F-max here propagates through, is fetched from a
+   mutable branch, so the scripts refuse it unless its hash matches the card's. RawSci-Bench publishes only anonymous unit ids
    (u001 to u040). Its draw was reproduced with its own rule,
    `random.Random(20261123).sample` over the sorted CAFA3 target ids, and
    confirmed: rebuilding its prompts from that draw gives the published
@@ -317,7 +322,8 @@ builds itself. Where it fell short:
 
 - `CAFA3_LEAKAGE/scripts/cafa3_targets.py`: extract the 454 targets and ground truth from
   the figshare archive, with checksums; map them to UniProtKB (`main`, then
-  `resolve` against the 2017-11 GOA file).
+  `resolve` against the 2017-11 GOA file); compare the sources with
+  RawSci-Bench's card (`verify-card`).
 - `CAFA3_LEAKAGE/scripts/stream_goa.sh`: fetch an archived `goa_uniprot_all` release with
   parallel range requests and keep the target taxa and all experimental rows.
 - `CAFA3_LEAKAGE/scripts/cafa3_benchmark.py`: `build` and `check` the benchmark.
@@ -331,7 +337,7 @@ builds itself. Where it fell short:
   summary, and RawSci-Bench's card, checks and scores (MIT, with provenance).
 
 Archived GOA files, peptalk logs and raw probe outputs live in `.cache/benchmark/cafa3/`,
-which is git-ignored (229 MB). To rerun: `cafa3_targets.py main` and `resolve`,
+which is git-ignored (229 MB). To rerun: `cafa3_targets.py main`, `resolve` and `verify-card`,
 `stream_goa.sh 163` and `172`, `cafa3_benchmark.py build` and `check`,
 `cafa3_studied.py`, then `cafa3_analysis.py sample`, `baselines`, `unisave` and
 `summary`, and the probe commands in `cafa3_probes.py`'s docstring.

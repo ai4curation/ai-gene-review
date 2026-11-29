@@ -15,6 +15,9 @@ Usage::
         .cache/benchmark/cafa3/supplementary_data.tar.gz projects/CAFA3_LEAKAGE/data
     uv run python projects/CAFA3_LEAKAGE/scripts/cafa3_targets.py resolve \
         projects/CAFA3_LEAKAGE/data .cache/benchmark/cafa3/goa_uniprot_all.172.filtered.gaf.gz
+    uv run python projects/CAFA3_LEAKAGE/scripts/cafa3_targets.py verify-card \
+        .cache/benchmark/cafa3/supplementary_data.tar.gz projects/CAFA3_LEAKAGE/data/rawsci-bench/card.json \
+        .cache/benchmark/cafa3/go_cafa3.obo projects/CAFA3_LEAKAGE/data
 """
 
 from __future__ import annotations
@@ -247,6 +250,58 @@ def uniparc_any(sequence: str) -> list[str]:
             if acc and "-" not in acc
         }
     )
+
+
+#: RawSci-Bench card path -> member of the figshare archive (outer tarball or benchmark tar).
+CARD_FILES = {
+    "source/00README.txt": ("bench", README),
+    "source/leafonly_MFO.txt": ("bench", TRUTH),
+    "source/mfo_all_type1.txt": ("bench", LIST),
+    "source/mfo_all_type2.txt": ("bench", "benchmark20171115/lists/mfo_all_type2.txt"),
+    "source/archive-license.txt": ("outer", "supplementary_data/00README.txt"),
+    "source/mfo_all_type1_mode1_all_fmax_sheet.csv": (
+        "outer",
+        "supplementary_data/cafa3/sheets/mfo_all_type1_mode1_all_fmax_sheet.csv",
+    ),
+}
+
+
+@app.command()
+def verify_card(archive: Path, card: Path, obo: Path, out: Path) -> None:
+    """Compare the archive files (and go_cafa3.obo) with the SHA-256 values in RawSci-Bench's card.
+
+    Records every comparison in ``cafa3-mfo-nk-sources.yaml`` under ``card_comparison``
+    and fails if any differs. Card files derived by RawSci-Bench (the target FASTA,
+    ancestors, naive predictions, scorer code) have no archive counterpart and are
+    listed as not compared.
+    """
+    import json
+
+    pinned = {f["path"]: f["sha256"] for f in json.loads(card.read_text())["source"]["files"]}
+    outer = tarfile.open(archive)
+    bench = tarfile.open(fileobj=io.BytesIO(member(outer, "supplementary_data/cafa3/benchmark20171115.tar")))
+    compared = {}
+    for card_path, (where, name) in CARD_FILES.items():
+        digest = sha256_bytes(member(outer if where == "outer" else bench, name))
+        compared[card_path] = {"archive_member": name, "sha256": digest, "matches_card": digest == pinned[card_path]}
+    obo_digest = sha256_bytes(obo.read_bytes())
+    compared["source/upstream/precrec/go_cafa3.obo"] = {
+        "archive_member": f"CAFA_assessment_tool precrec/go_cafa3.obo ({obo.name})",
+        "sha256": obo_digest,
+        "matches_card": obo_digest == pinned["source/upstream/precrec/go_cafa3.obo"],
+    }
+    path = out / "cafa3-mfo-nk-sources.yaml"
+    sources = yaml.safe_load(path.read_text())
+    sources["card_comparison"] = {
+        "card": "projects/CAFA3_LEAKAGE/data/rawsci-bench/card.json",
+        "compared": compared,
+        "not_compared": sorted(set(pinned) - set(compared)),
+    }
+    path.write_text(yaml.safe_dump(sources, sort_keys=False))
+    bad = [k for k, v in compared.items() if not v["matches_card"]]
+    if bad:
+        raise typer.Exit(f"differ from the card: {bad}")
+    typer.echo(f"{len(compared)} files match the card; {len(pinned) - len(compared)} not compared")
 
 
 @app.command()

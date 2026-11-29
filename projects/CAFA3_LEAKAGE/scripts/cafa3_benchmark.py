@@ -80,8 +80,17 @@ def ontology_path() -> Path:
     return fetch(ONTOLOGY_URL, CACHE / "go-release" / ONTOLOGY_RELEASE / "go-basic.obo")
 
 
+#: SHA-256 of go_cafa3.obo as pinned in RawSci-Bench's card (source/upstream/precrec/go_cafa3.obo).
+CAFA_OBO_SHA256 = "aafba59201c3bee0105d689dc5f1bf98a6ddbf386c341c3a7cf00ec2b6fdde3d"
+
+
 def cafa_obo_path() -> Path:
-    return fetch(CAFA_OBO_URL, CAFA_CACHE / "go_cafa3.obo")
+    """CAFA3's ontology (2016-05-31), fetched from a mutable branch, so checked against the card's hash."""
+    path = fetch(CAFA_OBO_URL, CAFA_CACHE / "go_cafa3.obo")
+    digest = sha256(path)
+    if digest != CAFA_OBO_SHA256:
+        raise ValueError(f"{path} has sha256 {digest}, not the card's {CAFA_OBO_SHA256}")
+    return path
 
 
 def gaf_header_date(path: Path) -> str:
