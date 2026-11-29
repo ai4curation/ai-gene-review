@@ -132,6 +132,41 @@ The margin is stripped from the *remainder*, after the gap has already decided
 `MID_WORD` versus `TOKEN_BOUNDARY`, so the kind is unaffected: the line break
 before the margin is still what marks the cut as mid-word.
 
+## A continuation that opens on a bracket
+
+`_TOKEN` requires a word character first, so a remainder beginning `(` or `[`
+matched nothing and the finding was discarded — silently, and for the cases where
+the loss is worst, because what a bracket opens is a chemical name rather than
+punctuation to step over:
+
+```
+CC   -!- PATHWAY: Purine metabolism; IMP biosynthesis via de novo pathway; N(1)-
+CC       (5-phospho-D-ribosyl)glycinamide from 5-phospho-alpha-D-ribose 1-
+```
+
+Cut at `N(1)-`, the quote loses the identity of GAR; cut at `ribose 1-`, two lines
+later, it loses the identity of PRPP. `2 Fe(III)-` loses `[cytochrome c]`, so a
+peroxidase's protein-bound heme substrate reads as free ferric iron.
+
+`_delimited_token` handles these. It runs to the **matching** closer, counting
+nesting rather than assuming there is none, then takes any tail that belongs to the
+same name — including one that starts on a hyphen, since the closer is usually
+mid-name (`(S)-isomers`). The span is deliberately not whitespace-delimited: a
+closer may enclose a space, and stopping early would offer `[cytochrome` and read
+as the free metal, which is the error the cut makes in the first place. An
+unbalanced opener falls back to the whitespace-delimited token, because a
+completion running to the end of the record would be worse than a short one.
+
+Like the margin fix, this changes only the completion, never the kind: the gap has
+already decided `MID_WORD` versus `TOKEN_BOUNDARY` before the remainder is read.
+
+This case interacts with the margin fix in a way worth knowing. Measured by a
+per-finding diff across the corpus, the margin fix removed 72 findings and added
+none — because the margin it stopped offering as a completion was masking a
+remainder that began with a bracket. So that fix traded 72 misleading reports for
+72 silent omissions, and these two together are what turn them into 72 correct
+ones.
+
 ## Fixing one
 
 `Truncation.completed` extends the quote by a single token, which is enough to

@@ -101,6 +101,17 @@ _GAP = r"\s+"
 #: Mirrors ``local_source_text._UNIPROT_LINE_CODE``.
 _LINE_CODE_MARGIN = re.compile(r"^[A-Z]{2} {3,}")
 
+#: Opening delimiters a chemical name may begin with, and their closers. A ChEBI name
+#: routinely starts on one -- ``(5-phospho-D-ribosyl)glycinamide``, ``[cytochrome c]``
+#: -- so a continuation beginning here is a name, not punctuation to step over.
+_DELIMITERS = {"(": ")", "[": "]", "{": "}"}
+
+#: What may follow the closing delimiter and still belong to the same name. Like
+#: ``_TOKEN`` but allowing the leading hyphen, because the closer is often mid-name
+#: on a hyphen: ``(S)-isomers``, ``(3R)-hydroxyacyl``.
+_DELIMITED_TAIL = re.compile(r"-?[^\W_][\w]*(?:-[^\W_][\w]*)*")
+
+
 #: Conjunctions that can coordinate a suspended hyphen ("CTP- and Mg2+-dependent").
 #: Necessary but not sufficient: see ``_is_suspension``.
 _SUSPENDING = frozenset({"and", "or", "nor"})
@@ -212,6 +223,61 @@ class Truncation:
         return f"{self.quote}{joiner}{self.continuation}"
 
 
+def _delimited_token(text: str) -> str | None:
+    """The whole delimited name at the start of *text*, or ``None``.
+
+    ``_TOKEN`` needs a word character first, so it cannot see a continuation that
+    opens on a bracket. Those are not punctuation to be skipped: they carry the part
+    of the metabolite name the cut removed. The span runs to the matching closer,
+    counting nesting, plus any word characters that follow it, because the closer is
+    usually mid-name:
+
+        >>> _delimited_token("(5-phospho-D-ribosyl)glycinamide from PRPP")
+        '(5-phospho-D-ribosyl)glycinamide'
+
+    A closer may enclose a space, so the span is not whitespace-delimited:
+
+        >>> _delimited_token("[cytochrome c] + 2 H2O")
+        '[cytochrome c]'
+
+    The closer is often mid-name on a hyphen, so the tail may start with one:
+
+        >>> _delimited_token("(S)-isomers of the substrate")
+        '(S)-isomers'
+
+    Nesting is counted rather than assumed absent:
+
+        >>> _delimited_token("(N(1)-methyl)adenine and more")
+        '(N(1)-methyl)adenine'
+
+    An unbalanced opener falls back to the whitespace-delimited token, because a
+    completion running to the end of the record would be worse than a short one:
+
+        >>> _delimited_token("(unclosed and then more text")
+        '(unclosed'
+
+    Text that does not open on a delimiter is not this function's business:
+
+        >>> _delimited_token("glycinamide") is None
+        True
+    """
+    if not text or text[0] not in _DELIMITERS:
+        return None
+    opener = text[0]
+    closer = _DELIMITERS[opener]
+    depth = 0
+    for i, ch in enumerate(text):
+        if ch == opener:
+            depth += 1
+        elif ch == closer:
+            depth -= 1
+            if depth == 0:
+                tail = _DELIMITED_TAIL.match(text[i + 1 :])
+                return text[: i + 1] + (tail.group(0) if tail else "")
+    # Unbalanced: give back the whitespace-delimited token rather than the remainder.
+    return text.split()[0] if text.split() else None
+
+
 def find_truncation(quote_text: str, source_text: str) -> Truncation | None:
     """Return the completion of *quote_text* in *source_text*, or ``None``.
 
@@ -258,9 +324,16 @@ def find_truncation(quote_text: str, source_text: str) -> Truncation | None:
     stripped = _LINE_CODE_MARGIN.sub("", rest.lstrip())
     token = _TOKEN.match(stripped)
     if token is None:
-        return None
-    continuation = token.group(0)
-    if _is_suspension(continuation, stripped[token.end() :]):
+        # A continuation opening on a bracket is a chemical name, not punctuation to
+        # skip: dropping the finding loses exactly the moiety the cut removed.
+        continuation = _delimited_token(stripped)
+        if continuation is None:
+            return None
+        consumed = len(continuation)
+    else:
+        continuation = token.group(0)
+        consumed = token.end()
+    if _is_suspension(continuation, stripped[consumed:]):
         # A suspended hyphen: real punctuation, so the quote ends on a whole token
         # however the source wraps there.
         kind = CutKind.TOKEN_BOUNDARY

@@ -297,6 +297,64 @@ def test_suspended_hyphen_still_recognised_when_the_coordinate_is_hyphenated() -
         assert cut.continuation == follower
 
 
+def test_a_continuation_opening_with_a_paren_is_reported() -> None:
+    """A cut whose remainder starts with punctuation is still a cut.
+
+    ``_TOKEN`` requires a word character first, so ``N(1)-`` followed by
+    ``(5-phospho-D-ribosyl)glycinamide`` used to return ``None`` and the finding was
+    dropped entirely -- silently, and for the cases that matter most: the lost text is
+    the sugar moiety that gives the metabolite its identity. This is the real ADE57
+    PATHWAY line.
+    """
+    source = (
+        "CC   -!- PATHWAY: Purine metabolism; IMP biosynthesis via de novo pathway; N(1)-\n"
+        "CC       (5-phospho-D-ribosyl)glycinamide from 5-phospho-alpha-D-ribose 1-"
+    )
+    cut = find_truncation("de novo pathway; N(1)-", source)
+    assert cut is not None
+    assert cut.continuation == "(5-phospho-D-ribosyl)glycinamide"
+    assert cut.kind is CutKind.MID_WORD
+
+
+def test_a_bracketed_continuation_containing_a_space_is_reported_whole() -> None:
+    """The completion runs to the closing bracket, not to the next space.
+
+    ``Fe(III)-`` completes to ``[cytochrome c]``, a protein-bound cofactor whose
+    brackets enclose a space. Stopping at whitespace would offer ``[cytochrome`` and
+    read as free ferric iron, which is the error the cut makes in the first place.
+    """
+    source = (
+        "CC       Reaction=2 Fe(II)-[cytochrome c] + H2O2 + 2 H(+) = 2 Fe(III)-\n"
+        "CC         [cytochrome c] + 2 H2O; Xref=Rhea:RHEA:16653"
+    )
+    cut = find_truncation("= 2 Fe(III)-", source)
+    assert cut is not None
+    assert cut.continuation == "[cytochrome c]"
+    assert cut.kind is CutKind.MID_WORD
+
+
+def test_a_space_before_a_punctuation_continuation_is_still_a_token_boundary() -> None:
+    """The gap decides the kind; punctuation handling must not change that."""
+    cut = find_truncation("both (R)-", "from both (R)- (S)-isomers of the substrate")
+    assert cut is not None
+    assert cut.kind is CutKind.TOKEN_BOUNDARY
+    assert cut.continuation == "(S)-isomers"
+
+
+def test_an_unclosed_delimiter_does_not_swallow_the_rest_of_the_record() -> None:
+    """An unbalanced bracket falls back to the whitespace-delimited token.
+
+    Flat files are not guaranteed well-formed, and a completion that ran to the end of
+    the file would be worse than none.
+    """
+    cut = find_truncation(
+        "the labelled compound-",
+        "the labelled compound-\n  (unclosed and then more text",
+    )
+    assert cut is not None
+    assert cut.continuation == "(unclosed"
+
+
 def test_audit_scope_includes_gene_reviews(tmp_path) -> None:
     """Gene reviews are in this audit's scope even though they are not in quote_check's.
 
