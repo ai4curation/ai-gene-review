@@ -19,6 +19,9 @@ GOA/UniProt records, the cached RECQL4 primary papers, and the PTHR13710 PAINT c
 - Cytoplasmic RECQL4 rows were kept non-core where the cited human UBR paper or UniProt transit through
   extranuclear pools supported them, but they were not used to place the core DNA-unwinding and telomere functions
   outside the nucleus.
+- PMID:28653661 summarizes the reported N-terminal mitochondrial localization sequence and describes RECQL4 as
+  present in mitochondria as well as cytosol and nucleus; no mitochondrion GOA row is present here, so the review
+  records the extranuclear pool as a question rather than adding a new component assertion.
 - Protein-binding screen rows against shelterin and UBR partners were not collapsed into one action: each GOA row
   was reviewed separately, preserving its WITH/FROM entity, and removed only because the bare binding term is
   uninformative under the project policy.
