@@ -110,3 +110,25 @@ finding that these proteins are retained in the cell as detergent-insoluble mate
    cohort carrier, not in a deficiency patient.
 4. The low activity reported for C198Y is not explained by conservation, burial or AlphaMissense.
 5. Population constraint and carrier arithmetic fit a rare, recessive, loss-of-function condition.
+
+## 7. Follow-up on C198Y (added after the OpenScientist run)
+
+An OpenScientist hypothesis job (`../PNLIP-hypotheses/c198y-secreted-low-activity/openscientist.md`) was
+asked whether Tyr198 blocks the acyl groove in the human sequence context. It was not given this file. Its
+report refutes that mechanism and corrects the premise; the corrections were checked against the full text
+of PMID:30789418 and hold.
+
+- The loss of activity is substrate specific. PMID:30789418 states that C198Y and D264Y "readily hydrolyzed
+  tributyrin and trioctanoin but showed diminished activity against triolein". The single activity figure in
+  `literature_variants.yaml` (from Table 2 of PMID:40840699) is the triolein value.
+- C198Y was seen once, in a control, and is absent from gnomAD v4 (allele count 0 in `variant_table.tsv`).
+- Geometry: the report measures position 198 at 7.81 A from the bound inhibitor in 1LPB, the same value as
+  `dist_inhibitor_open` in `variant_table.tsv`, with the side chain pointing to solvent. That is too far for a
+  steric block of the acyl chain.
+- What remains is an untested idea: an extra exposed aromatic side chain on the face that adsorbs to the
+  lipid interface could change behaviour on long-chain emulsions only. For D264Y the same substrate pattern
+  fits its position on the lid-colipase interface (section 4).
+
+Conclusion 4 in section 6 therefore stands in a narrower form: the triolein-specific defect of C198Y is not
+explained by conservation, burial, AlphaMissense or distance to the acyl groove. Neither variant is a
+deficiency allele, and nothing here changes the recessive loss-of-function reading of the disease alleles.

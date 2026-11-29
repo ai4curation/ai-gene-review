@@ -118,3 +118,19 @@
 - C198Y (secreted, about 10% activity, yet Tyr is native in rodents): OpenScientist job, see below.
 - Pancreatic outcome in patients with misfolding alleles.
 - Which lipases compensate in the knockout mouse but not in patients.
+
+## 2026-11-29 OpenScientist result (C198Y)
+
+- Job completed: `PNLIP-hypotheses/c198y-secreted-low-activity/openscientist.md` (verdict: mechanism refuted,
+  observation partially supported). The first launch on 2026-11-26 was lost when the session stopped; this is
+  the relaunch.
+- Premise correction, verified in the full text [PMID:30789418 "readily hydrolyzed tributyrin and trioctanoin
+  but showed diminished activity against triolein"]: the low activity of C198Y and D264Y is specific to
+  triolein.
+- Cohort context [PMID:30789418 "Considering the three variants with low activity, all three were found once
+  in French controls, indicating that loss of PNLIP activity does not alter pancreatitis risk."].
+- The report was not given the local bioinformatics results. Its distance for position 198 to the bound
+  inhibitor (7.81 A) matches the local table. It also independently questions the five IBA rows from
+  PTN000906454; that is a second reading of the same public data, not additional evidence.
+- No annotation depends on this variant. The suggested question and experiment in the review were reworded
+  to the substrate-specific form.
