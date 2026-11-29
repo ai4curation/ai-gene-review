@@ -21,3 +21,12 @@
   cytosolic TCA cycle, so the human IDH1 `GO:0006099` IBA is removed while `GO:0004450`,
   `GO:0006102`, and `GO:0006739` are kept [Reactome:R-HSA-389540, "IDH1 doesn't seem to be part of a
   hypothetical cytosolic TCA cycle"].
+- QuickGO was checked for mouse Idh1 (UniProtKB:O88844) compartment rows on 2026-11-29. GO:0005739
+  mitochondrion has an MGI IDA row from PMID:18275837 and an MGI HDA row from PMID:18614015;
+  GO:0005782 peroxisomal matrix has an MGI IDA row from PMID:18275837; GO:0005829 cytosol has MGI
+  IDA rows from PMID:14327193, PMID:18275837, and PMID:12031902. PMID:18275837 is an abstract-only
+  mouse IDP2 compartment paper, `Dual compartmental localization and function of mammalian
+  NADP+-specific isocitrate dehydrogenase in yeast`; it reports that mouse IDP2 partitions between
+  cytosolic and peroxisomal compartments when expressed in yeast and can compensate for yeast Idp2
+  and Idp3 loss. This mixed source is not a wrong ortholog, but its compartment rows should not
+  overrule the reviewed human IDH1 cytosolic/peroxisomal record.
