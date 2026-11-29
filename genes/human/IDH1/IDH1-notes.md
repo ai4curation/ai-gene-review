@@ -30,3 +30,11 @@
   between cytosolic and peroxisomal compartments when expressed in yeast and can compensate for yeast
   Idp2 and Idp3 loss. This mixed source is not a wrong ortholog, but its compartment rows should not
   overrule the reviewed human IDH1 cytosolic/peroxisomal record.
+- Wild-type IDH1 R-2-hydroxyglutarate production was adjudicated under the promiscuous-activity
+  policy. PMID:28263965 supports low D-2HG production by transfected wild-type IDH1 and by recombinant
+  human IDH1 in phosphate buffer, but the output is about 50-100 fold lower than oncogenic IDH1 R132H;
+  PMID:19935646 instead explicitly found no 2-oxoglutarate reduction by purified wild-type IDH1 under
+  its assay conditions. I therefore treated the curated second Rhea reaction on UniProt O75874 as real
+  but MARK_AS_OVER_ANNOTATED-tier, not a physiological secondary activity warranting a new
+  `(R)-2-hydroxyglutarate dehydrogenase activity` GO annotation, and recorded a source defect against
+  UniProt's PMID:19935646 evidence on that reaction.

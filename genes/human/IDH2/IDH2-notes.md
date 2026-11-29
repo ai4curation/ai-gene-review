@@ -25,3 +25,9 @@
   GO_REF:0000117/ARBA:ARBA00028589; GO:0005829 cytosol has an MGI IDA row from PMID:18275837. These
   mouse compartment rows should not transfer to human mitochondrial IDH2 rather than being treated
   as a wrong-ortholog problem.
+- Wild-type IDH2 R-2-hydroxyglutarate production was adjudicated under the promiscuous-activity
+  policy. PMID:28263965 supports low D-2HG production from transfected wild-type IDH2 that rises with
+  cell-permeable 2-oxoglutarate, but the output was far below oncogenic IDH1 R132H and the paper did
+  not purify IDH2. I therefore treated UniProt P48735's curated second Rhea reaction as
+  MARK_AS_OVER_ANNOTATED-tier rather than a physiological secondary activity warranting a new
+  `(R)-2-hydroxyglutarate dehydrogenase activity` GO annotation.
