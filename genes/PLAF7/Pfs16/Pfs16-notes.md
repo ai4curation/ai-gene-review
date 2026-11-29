@@ -104,6 +104,24 @@ gametocyte PVM localization and mosquito-stage oocyst biology; only the
 P. falciparum experiments currently support `GO:0052170 symbiont-mediated
 suppression of host innate immune response`.
 
+`UniProtKB:P17503` is the reviewed Pfs16 entry for the P. falciparum NF54
+isolate. Its live UniProtKB record directly cites `PMID:34262880` for
+mosquito-midgut binding and transmission-blocking biology, but its GO
+cross-references stop at `GO:0020005 symbiont-containing vacuole membrane` and
+`GO:0005773 vacuole`, so the caspase-linked `GO:0052170` proposal here is not a
+duplicate of a sibling isolate annotation.
+
+The `food vacuole membrane` proposed term intentionally keeps a broader
+definition than the current `projects/PROTISTS.md` canonical wording. The
+earlier canonical draft names the acidic intraerythrocytic digestive
+compartment where host hemoglobin is degraded, whereas Pfs16 marks gametocyte
+food-vacuole membranes formed from cytosomes. That still needs one consolidated
+Plasmodium request, but the definition should cover both digestive and
+gametocyte food vacuoles. Unlike the dropped MSP1 proposal, Pfs16 has direct
+immuno-EM evidence from two localization studies for a food-vacuole membrane
+pool, so it remains useful as an ontology-gap witness even though the pool is
+not the main site of the mosquito immune-suppression function.
+
 As noted in the zero-IBA diagnostic, adding the P. berghei member to PANTHER
 will not itself export a terminal IBA to the PLABA reference proteome until the
 GO/PANTHER reference-proteome export gap for this Plasmodium taxon is fixed.
