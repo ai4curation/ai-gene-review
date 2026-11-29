@@ -76,7 +76,8 @@ finding that these proteins are retained in the cell as detergent-insoluble mate
 - **Protease-sensitive (P245A, I265R, F300L, S304F, F314L, A433T).** These are secreted and mostly
   active. F300, S304 and F314 sit around the Cys302-Cys313 and Cys316-Cys321 disulfide pair; I265 is a lid
   residue that is 3.1 A from colipase in the open form and becomes solvent exposed on opening.
-- **Secreted but nearly inactive (H92N, C198Y, D264Y; 10% activity or less with 75% secretion or more).**
+- **Secreted but nearly inactive on triolein (H92N, C198Y, D264Y; 10% activity or less with 75% secretion or more).**
+  The activity figures are triolein values; C198Y and D264Y hydrolyse tributyrin and trioctanoin readily (see section 7).
   H92 is buried, 5.6 A from the triad, contacts His168 and Gly171 on either side of the nucleophile and
   hydrogen-bonds Trp123. D264 is a lid residue that makes a salt bridge to Arg273 in the closed form and is
   3.7 A from colipase in the open form, so D264Y is the one reported variant that maps onto the
