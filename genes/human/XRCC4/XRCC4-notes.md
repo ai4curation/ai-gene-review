@@ -26,3 +26,8 @@
 - A 2026-11-29 Human Protein Atlas spot check of the XRCC4 subcellular page
   found "Localized to the Nucleoplasm (enhanced)" for the HPA immunofluorescence
   source.
+- A 2026-11-29 PMC full-text check of PMID:23178593 found that the authors'
+  full-length APLF yeast two-hybrid screen recovered clones encoding "XRCC1 and
+  XRCC4, both of which interact with the amino-terminal FHA domain of APLF",
+  supporting FHA-domain binding for the APLF/XRCC4 contact asserted by that
+  paper.
