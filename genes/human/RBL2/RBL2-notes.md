@@ -21,12 +21,12 @@ DGKzeta binds p107 and p130 and pRB/p107/p130 stimulate DGKzeta activity in vitr
 GO:0090218 positive regulation of lipid kinase activity. This is retained as a
 secondary regulatory branch rather than as the central DREAM/E2F function.
 
-The current Human Protein Atlas RBL2 subcellular page reports "Localized to the
-Nucleoplasm (supported), Nucleoli rim (supported), Mitotic chromosome (approved)"
-with antibody HPA019703 on 2026-11-29. The nucleoplasm row matches p130's
-promoter-chromatin function; the nucleolus row is kept as non-core because the
-GOA row comes directly from the HPA screen and the localization is not the main
-site of RBL2 action.
+The current Human Protein Atlas RBL2 subcellular page reported supported
+nucleoplasm and nucleoli-rim localization plus approved mitotic-chromosome
+localization with antibody HPA019703 when inspected on 2026-11-29. The
+nucleoplasm row matches p130's promoter-chromatin function; the nucleolus row is
+kept as non-core because the GOA row comes directly from the HPA screen and the
+localization is not the main site of RBL2 action.
 
 Bare GO:0005515 protein-binding rows were removed uniformly, including viral,
 phosphatase, PML/TBX2, LIN54 and E4F1 interactions, because the term itself is

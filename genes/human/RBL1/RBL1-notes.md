@@ -24,9 +24,9 @@ The CAFA nucleoplasm row points to PMID:8245034. The cached paper is abstract-on
 and describes purified HPV16 E7 binding retinoblastoma protein and dissociating
 E2F in vitro; the visible title and abstract do not mention RBL1/p107 or a
 nucleoplasmic localization assay. The RBL1 nucleoplasm term is retained on the
-strength of the current Human Protein Atlas RBL1 page, which reports "Localized
-to the Nucleoplasm (enhanced)" with antibodies HPA054962 and HPA056525 on
-2026-11-29, but the CAFA source reference should be checked.
+strength of the current Human Protein Atlas RBL1 page, which reported enhanced
+nucleoplasm localization with antibodies HPA054962 and HPA056525 when inspected
+on 2026-11-29, but the CAFA source reference should be checked.
 
 Bare GO:0005515 protein-binding rows were removed uniformly. The interaction
 partners are informative in the GOA WITH/FROM field and often biologically real,
