@@ -287,14 +287,18 @@ VALUE_LOSS_ROW_FIELDS = [
     "outside_replacement_count",
     "outside_replacement_ids",
     "outside_replacement_labels",
+    "kept_non_target_bp_source_count",
     "kept_non_target_bp_count",
+    "likely_downstream_bp_source_count",
     "likely_downstream_bp_count",
+    "core_downstream_bp_source_count",
     "core_downstream_bp_count",
     "strongest_likely_downstream_evidence_bucket",
     "likely_downstream_evidence_buckets",
     "likely_downstream_categories",
     "likely_downstream_term_ids",
     "likely_downstream_labels",
+    "opposite_sign_downstream_bp_source_count",
     "opposite_sign_downstream_bp_count",
     "opposite_sign_downstream_categories",
     "opposite_sign_downstream_term_ids",
@@ -334,6 +338,7 @@ EXAMPLE_FIELDS = [
     "action",
     "outside_replacement_labels",
     "likely_downstream_labels",
+    "opposite_sign_downstream_labels",
     "path",
 ]
 
@@ -462,8 +467,10 @@ def assert_value_loss_family_maps_complete() -> None:
             )
 
 
-def sign_compatible(target_sign: str, process: ProcessTerm) -> bool:
-    if SIGN_INVERTIBLE_CATEGORIES.intersection(process.categories):
+def sign_compatible(
+    target_sign: str, process: ProcessTerm, admitted_categories: set[str]
+) -> bool:
+    if SIGN_INVERTIBLE_CATEGORIES.intersection(admitted_categories):
         return True
 
     process_label = process.term_label
@@ -703,12 +710,22 @@ def category_matching_process_terms(
     return [term for term in process_terms if expected.intersection(term.categories)]
 
 
+def admitted_categories(row: dict[str, str], process: ProcessTerm) -> set[str]:
+    return set(process.categories).intersection(
+        EXPECTED_CATEGORIES_BY_FAMILY[row["term_family"]]
+    )
+
+
 def relevant_process_terms(
     row: dict[str, str],
     category_terms: list[ProcessTerm],
 ) -> list[ProcessTerm]:
     target_sign = row["term_sign"] or term_sign(row["term_label"])
-    return [term for term in category_terms if sign_compatible(target_sign, term)]
+    return [
+        term
+        for term in category_terms
+        if sign_compatible(target_sign, term, admitted_categories(row, term))
+    ]
 
 
 def opposite_sign_process_terms(
@@ -726,12 +743,20 @@ def covering_evidence_order(bucket: str) -> int:
         return len(COVERING_EVIDENCE_ORDER)
 
 
-def strongest_covering_evidence_bucket(terms: list[ProcessTerm]) -> str:
-    buckets = sorted(
-        {term.evidence_bucket for term in terms},
+def ordered_evidence_buckets(buckets: Iterable[str]) -> list[str]:
+    return sorted(
+        set(buckets),
         key=lambda bucket: (covering_evidence_order(bucket), bucket),
     )
+
+
+def strongest_covering_evidence_bucket(terms: list[ProcessTerm]) -> str:
+    buckets = ordered_evidence_buckets(term.evidence_bucket for term in terms)
     return buckets[0] if buckets else ""
+
+
+def distinct_term_count(terms: Iterable[ProcessTerm]) -> int:
+    return len({term.term_id for term in terms})
 
 
 def process_term_rows(
@@ -816,9 +841,8 @@ def collect_value_loss_rows(
         )
         replacements = outside_replacements(row, target_ids, bp_terms)
         core_terms = [term for term in likely_terms if term.source == "core_function"]
-        covering_evidence_buckets = sorted(
-            {term.evidence_bucket for term in likely_terms},
-            key=lambda bucket: (covering_evidence_order(bucket), bucket),
+        covering_evidence_buckets = ordered_evidence_buckets(
+            term.evidence_bucket for term in likely_terms
         )
         bucket = row_bucket(
             row, replacements, likely_terms, opposite_sign_terms, process_terms
@@ -848,9 +872,12 @@ def collect_value_loss_rows(
                 "outside_replacement_labels": "|".join(
                     replacement[1] for replacement in replacements
                 ),
-                "kept_non_target_bp_count": str(len(process_terms)),
-                "likely_downstream_bp_count": str(len(likely_terms)),
-                "core_downstream_bp_count": str(len(core_terms)),
+                "kept_non_target_bp_source_count": str(len(process_terms)),
+                "kept_non_target_bp_count": str(distinct_term_count(process_terms)),
+                "likely_downstream_bp_source_count": str(len(likely_terms)),
+                "likely_downstream_bp_count": str(distinct_term_count(likely_terms)),
+                "core_downstream_bp_source_count": str(len(core_terms)),
+                "core_downstream_bp_count": str(distinct_term_count(core_terms)),
                 "strongest_likely_downstream_evidence_bucket": (
                     strongest_covering_evidence_bucket(likely_terms)
                 ),
@@ -864,7 +891,12 @@ def collect_value_loss_rows(
                 "likely_downstream_labels": unique_join(
                     term.term_label for term in likely_terms
                 ),
-                "opposite_sign_downstream_bp_count": str(len(opposite_sign_terms)),
+                "opposite_sign_downstream_bp_source_count": str(
+                    len(opposite_sign_terms)
+                ),
+                "opposite_sign_downstream_bp_count": str(
+                    distinct_term_count(opposite_sign_terms)
+                ),
                 "opposite_sign_downstream_categories": unique_join(
                     opposite_sign_categories
                 ),
@@ -996,12 +1028,12 @@ def bucket_description(bucket: str) -> str:
             "areas and without a role MF row"
         ),
         "opposite_sign_downstream_present": (
-            "a same-gene BP matches the expected downstream area, but its "
-            "positive/negative sign is opposite the target row"
+            "after no sign-compatible match is found, a same-gene BP matches "
+            "the expected downstream area with the opposite sign"
         ),
         "role_mf_but_no_likely_downstream_bp": (
-            "the GTPase/GEF/GAP/GDI/effector MF is present, but no likely "
-            "downstream BP is"
+            "after higher-priority buckets and no-other-BP rows, a role MF is "
+            "present but no likely downstream BP is"
         ),
         "superseded_too_general": (
             "`TOO_GENERAL` in the local review, meaning a more-specific BP "
@@ -1022,7 +1054,7 @@ def format_categories(categories: Iterable[str]) -> str:
 def covering_evidence_table_rows(
     rows: list[dict[str, str]], covering_buckets: list[str]
 ) -> list[list[object]]:
-    target_buckets = ["experimental", "other", "IBA", "IEA"]
+    target_buckets = ordered_evidence_buckets(row["evidence_bucket"] for row in rows)
     counts = Counter(
         (
             row["evidence_bucket"],
@@ -1042,12 +1074,28 @@ def covering_evidence_table_rows(
 
 
 def covering_evidence_columns(rows: list[dict[str, str]]) -> list[str]:
+    return ordered_evidence_buckets(
+        row["strongest_likely_downstream_evidence_bucket"]
+        for row in rows
+        if row["strongest_likely_downstream_evidence_bucket"]
+    )
+
+
+def distinct_coverage_bucket(row: dict[str, str]) -> str:
+    count = int(row["likely_downstream_bp_count"])
+    if count == 1:
+        return "1"
+    if count <= 3:
+        return "2-3"
+    return "4+"
+
+
+def distinct_coverage_table_rows(rows: list[dict[str, str]]) -> list[list[object]]:
+    counts = Counter(distinct_coverage_bucket(row) for row in rows)
     return [
-        bucket
-        for bucket in COVERING_EVIDENCE_ORDER
-        if any(
-            row["strongest_likely_downstream_evidence_bucket"] == bucket for row in rows
-        )
+        [bucket, counts[bucket], share(counts[bucket], len(rows))]
+        for bucket in ("1", "2-3", "4+")
+        if counts[bucket]
     ]
 
 
@@ -1179,8 +1227,10 @@ def write_summary(rows: list[dict[str, str]]) -> None:
         "",
         broad_gate_sentence(existing, likely),
         "",
-        "`kept_non_target_bp_count` counts reviewed kept or proposed non-target "
-        "BP rows in the structured YAML. It is not directly comparable to "
+        "`*_bp_source_count` columns count distinct source tuples from reviewed "
+        "annotations, `MODIFY` replacements, and `core_functions`. "
+        "`*_bp_count` columns deduplicate those sources by GO term ID. "
+        "`kept_non_target_bp_count` is not directly comparable to "
         "`has_non_target_bp` from `local_review_actions.tsv`, which was "
         "calculated from raw cached GOA before local review actions and "
         "`MODIFY` replacements were applied.",
@@ -1221,12 +1271,31 @@ def write_summary(rows: list[dict[str, str]]) -> None:
             "it does not require the covering downstream row to have the same "
             "evidence strength or to be a core-function row. This table splits "
             "those rows by target-row evidence bucket and the strongest covering "
-            "evidence on the same gene.",
+            "evidence on the same gene. The evidence order is experimental, "
+            "IBA, other, IEA, then core function; `other` is a residual bucket "
+            "for non-experimental, non-IBA, non-IEA evidence such as ISO, ISS, "
+            "IC, TAS, and NAS.",
             "",
         ]
         lines += markdown_table(
             ["Target evidence"] + covering_columns,
             covering_rows,
+        )
+
+    distinct_coverage_rows = distinct_coverage_table_rows(likely)
+    if distinct_coverage_rows:
+        lines += [
+            "",
+            "## Likely Downstream Coverage by Distinct Terms",
+            "",
+            "This table deduplicates the covering same-gene sources by GO term "
+            "ID, separating rows that rest on a single distinct downstream term "
+            "from rows with two or more distinct candidate replacements.",
+            "",
+        ]
+        lines += markdown_table(
+            ["Distinct likely downstream terms", "Rows", "Share"],
+            distinct_coverage_rows,
         )
 
     lines += [
