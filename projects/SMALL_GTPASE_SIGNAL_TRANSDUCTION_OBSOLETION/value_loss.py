@@ -51,12 +51,15 @@ PROCESS_CATEGORY_LABELS = {
     "hematopoietic_activation": "hematopoietic immune/platelet activation",
     "integrin_adhesion": "integrin/adhesion",
     "mapk": "MAPK/ERK/JNK signaling",
-    "proliferation_cell_fate": "cell proliferation/fate",
     "nucleocytoplasmic_transport": "nucleocytoplasmic transport",
-    "receptor_pathway": "receptor signaling pathway",
     "septation_cytokinesis": "septation/cytokinesis",
     "tor": "TOR/nutrient signaling",
     "vesicle_traffic": "vesicle/organelle traffic",
+}
+
+COARSE_CONTEXT_CATEGORY_LABELS = {
+    "proliferation_cell_fate": "generic cell proliferation/fate outcome",
+    "receptor_pathway": "receptor pathway containing Ras",
 }
 
 CATEGORY_PATTERNS = {
@@ -123,29 +126,12 @@ CATEGORY_PATTERNS = {
         r"\bjnk cascade\b",
         r"\bp38mapk\b",
     ),
-    "proliferation_cell_fate": (
-        r"\bcell fate\b",
-        r"\bcell population proliferation\b",
-        r"\bvulval development\b",
-    ),
     "nucleocytoplasmic_transport": (
         r"\bnuclear export\b",
         r"\bnuclear import\b",
         r"\bnucleocytoplasmic transport\b",
         r"\bprotein import into nucleus\b",
         r"\brna export from nucleus\b",
-    ),
-    "receptor_pathway": (
-        r"\bb cell receptor signaling pathway\b",
-        r"\bepidermal growth factor receptor signaling pathway\b",
-        r"\bfc-epsilon receptor signaling pathway\b",
-        r"\bfibroblast growth factor receptor signaling pathway\b",
-        r"\binsulin receptor signaling pathway\b",
-        r"\binsulin-like growth factor receptor signaling pathway\b",
-        r"\bneurotrophin trk receptor signaling pathway\b",
-        r"\bsevenless signaling pathway\b",
-        r"\bt cell receptor signaling pathway\b",
-        r"\btorso signaling pathway\b",
     ),
     "septation_cytokinesis": (
         r"\bmitotic cell division\b",
@@ -171,6 +157,26 @@ CATEGORY_PATTERNS = {
         r"\bphagocyt",
         r"\bsecretory granule\b",
         r"\bvesicle",
+    ),
+}
+
+COARSE_CONTEXT_PATTERNS = {
+    "proliferation_cell_fate": (
+        r"\bcell fate\b",
+        r"\bcell population proliferation\b",
+        r"\bvulval development\b",
+    ),
+    "receptor_pathway": (
+        r"\bb cell receptor signaling pathway\b",
+        r"\bepidermal growth factor receptor signaling pathway\b",
+        r"\bfc-epsilon receptor signaling pathway\b",
+        r"\bfibroblast growth factor receptor signaling pathway\b",
+        r"\binsulin receptor signaling pathway\b",
+        r"\binsulin-like growth factor receptor signaling pathway\b",
+        r"\bneurotrophin trk receptor signaling pathway\b",
+        r"\bsevenless signaling pathway\b",
+        r"\bt cell receptor signaling pathway\b",
+        r"\btorso signaling pathway\b",
     ),
 }
 
@@ -216,8 +222,6 @@ EXPECTED_CATEGORIES_BY_FAMILY = {
         "hematopoietic_activation",
         "integrin_adhesion",
         "mapk",
-        "proliferation_cell_fate",
-        "receptor_pathway",
         "tor",
         "vesicle_traffic",
     },
@@ -257,8 +261,7 @@ STATIC_MAPPING_BY_FAMILY = {
     ),
     "Ras": (
         "MAPK/ERK, TOR/nutrient, cAMP/PKA, autophagy, polarity/adhesion, "
-        "junction remodeling, immune/platelet activation, receptor signaling, "
-        "proliferation/fate, or vesicle-traffic output"
+        "junction remodeling, immune/platelet activation, or vesicle-traffic output"
     ),
     "Rho": (
         "actin cytoskeleton organization, polarity, adhesion/junction remodeling, "
@@ -298,6 +301,12 @@ VALUE_LOSS_ROW_FIELDS = [
     "likely_downstream_categories",
     "likely_downstream_term_ids",
     "likely_downstream_labels",
+    "likely_downstream_sources",
+    "coarse_context_bp_source_count",
+    "coarse_context_bp_count",
+    "coarse_context_categories",
+    "coarse_context_term_ids",
+    "coarse_context_labels",
     "opposite_sign_downstream_bp_source_count",
     "opposite_sign_downstream_bp_count",
     "opposite_sign_downstream_categories",
@@ -317,6 +326,7 @@ PROCESS_TERM_FIELDS = [
     "evidence_bucket",
     "qualifier",
     "categories",
+    "coarse_context_categories",
     "path",
 ]
 
@@ -338,13 +348,14 @@ EXAMPLE_FIELDS = [
     "action",
     "outside_replacement_labels",
     "likely_downstream_labels",
+    "coarse_context_labels",
     "opposite_sign_downstream_labels",
     "path",
 ]
 
 EXAMPLES_PER_BUCKET = 8
 HIGH_VALUE_TABLE_ROWS = 12
-SIGN_INVERTIBLE_CATEGORIES = {"autophagy", "tor"}
+SIGN_INVERTIBLE_CATEGORIES = {"autophagy"}
 
 BUCKET_ORDER = [
     "explicit_downstream_replacement",
@@ -382,9 +393,18 @@ class ProcessTerm:
         return categorize_process(self.term_label)
 
     @property
+    def coarse_context_categories(self) -> tuple[str, ...]:
+        return categorize_coarse_context(self.term_label)
+
+    @property
     def evidence_bucket(self) -> str:
-        return (
-            evidence_bucket(self.evidence_type) if self.evidence_type else self.source
+        if self.evidence_type:
+            return evidence_bucket(self.evidence_type)
+        if self.source == "core_function":
+            return "core_function"
+        raise ValueError(
+            f"{self.source} term {self.term_id} {self.term_label!r} "
+            "has no evidence_type"
         )
 
 
@@ -435,8 +455,21 @@ def categories_for_text(text: str) -> tuple[str, ...]:
     )
 
 
+def coarse_context_categories_for_text(text: str) -> tuple[str, ...]:
+    text = text.lower()
+    return tuple(
+        category
+        for category, patterns in COARSE_CONTEXT_PATTERNS.items()
+        if any(re.search(pattern, text) for pattern in patterns)
+    )
+
+
 def categorize_process(label: str) -> tuple[str, ...]:
     return categories_for_text(label)
+
+
+def categorize_coarse_context(label: str) -> tuple[str, ...]:
+    return coarse_context_categories_for_text(label)
 
 
 def is_bp_annotation(ann: dict[str, object]) -> bool:
@@ -716,6 +749,15 @@ def admitted_categories(row: dict[str, str], process: ProcessTerm) -> set[str]:
     )
 
 
+def coarse_context_process_terms(
+    row: dict[str, str],
+    process_terms: list[ProcessTerm],
+) -> list[ProcessTerm]:
+    if row["term_family"] not in {"Ras", "small_GTPase"}:
+        return []
+    return [term for term in process_terms if term.coarse_context_categories]
+
+
 def relevant_process_terms(
     row: dict[str, str],
     category_terms: list[ProcessTerm],
@@ -779,6 +821,9 @@ def process_term_rows(
                     "evidence_bucket": term.evidence_bucket,
                     "qualifier": term.qualifier,
                     "categories": unique_join(term.categories),
+                    "coarse_context_categories": unique_join(
+                        term.coarse_context_categories
+                    ),
                     "path": path,
                 }
             )
@@ -821,6 +866,7 @@ def collect_value_loss_rows(
         category_terms = category_matching_process_terms(row, process_terms)
         likely_terms = relevant_process_terms(row, category_terms)
         opposite_sign_terms = opposite_sign_process_terms(row, category_terms)
+        coarse_context_terms = coarse_context_process_terms(row, process_terms)
         categories = sorted(
             {
                 category
@@ -838,6 +884,14 @@ def collect_value_loss_rows(
                 if category in EXPECTED_CATEGORIES_BY_FAMILY[row["term_family"]]
             },
             key=category_order,
+        )
+        coarse_context_categories = sorted(
+            {
+                category
+                for term in coarse_context_terms
+                for category in term.coarse_context_categories
+            },
+            key=coarse_context_category_order,
         )
         replacements = outside_replacements(row, target_ids, bp_terms)
         core_terms = [term for term in likely_terms if term.source == "core_function"]
@@ -891,6 +945,20 @@ def collect_value_loss_rows(
                 "likely_downstream_labels": unique_join(
                     term.term_label for term in likely_terms
                 ),
+                "likely_downstream_sources": unique_join(
+                    term.source for term in likely_terms
+                ),
+                "coarse_context_bp_source_count": str(len(coarse_context_terms)),
+                "coarse_context_bp_count": str(
+                    distinct_term_count(coarse_context_terms)
+                ),
+                "coarse_context_categories": unique_join(coarse_context_categories),
+                "coarse_context_term_ids": unique_join(
+                    term.term_id for term in coarse_context_terms
+                ),
+                "coarse_context_labels": unique_join(
+                    term.term_label for term in coarse_context_terms
+                ),
                 "opposite_sign_downstream_bp_source_count": str(
                     len(opposite_sign_terms)
                 ),
@@ -915,6 +983,10 @@ def collect_value_loss_rows(
 
 def category_order(category: str) -> int:
     return list(PROCESS_CATEGORY_LABELS).index(category)
+
+
+def coarse_context_category_order(category: str) -> int:
+    return list(COARSE_CONTEXT_CATEGORY_LABELS).index(category)
 
 
 def ordered_bucket_rows(rows: list[dict[str, str]]) -> list[dict[str, str]]:
@@ -1040,8 +1112,8 @@ def bucket_description(bucket: str) -> str:
             "row already supersedes this target row"
         ),
         "target_branch_refinement": (
-            "`MODIFY` only to a different target-branch term, so the local "
-            "review still needs a downstream-process equivalent"
+            "after no outside replacement or likely downstream BP is found, "
+            "`MODIFY` only to a different target-branch term"
         ),
         "undecided": "`UNDECIDED` in the local review",
     }[bucket]
@@ -1099,6 +1171,41 @@ def distinct_coverage_table_rows(rows: list[dict[str, str]]) -> list[list[object
     ]
 
 
+def likely_action_table_rows(rows: list[dict[str, str]]) -> list[list[object]]:
+    def action_bucket(row: dict[str, str]) -> str:
+        if row["action"] == "MODIFY":
+            return "in-branch MODIFY"
+        return row["action"]
+
+    order = ["ACCEPT", "KEEP_AS_NON_CORE", "in-branch MODIFY"]
+    counts = Counter(action_bucket(row) for row in rows)
+    return [
+        [action, counts[action], share(counts[action], len(rows))]
+        for action in order
+        if counts[action]
+    ]
+
+
+def likely_source_table_rows(rows: list[dict[str, str]]) -> list[list[object]]:
+    counts = Counter(
+        (
+            "includes retained existing BP annotation"
+            if "reviewed_annotation" in row["likely_downstream_sources"].split("|")
+            else "proposed replacement or core function only"
+        )
+        for row in rows
+    )
+    order = [
+        "includes retained existing BP annotation",
+        "proposed replacement or core function only",
+    ]
+    return [
+        [source, counts[source], share(counts[source], len(rows))]
+        for source in order
+        if counts[source]
+    ]
+
+
 def family_mapping_rows(rows: list[dict[str, str]]) -> list[list[object]]:
     family_index = {family: index for index, family in enumerate(FAMILY_ORDER)}
     labels_by_family_category: dict[tuple[str, str], Counter[str]] = defaultdict(
@@ -1148,6 +1255,22 @@ def family_mapping_rows(rows: list[dict[str, str]]) -> list[list[object]]:
     return table_rows
 
 
+def unexercised_family_sentence(rows: list[dict[str, str]]) -> str:
+    observed = {row["term_family"] for row in rows}
+    unexercised = [
+        family
+        for family in FAMILY_ORDER
+        if family != "outside_target" and family not in observed
+    ]
+    if not unexercised:
+        return ""
+    return (
+        "No local reviewed target rows exercise the "
+        + ", ".join(unexercised)
+        + " gates in this branch."
+    )
+
+
 def broad_gate_sentence(
     rows: list[dict[str, str]], likely: list[dict[str, str]]
 ) -> str:
@@ -1167,6 +1290,27 @@ def broad_gate_sentence(
         "so it rejects generic BPs but does not discriminate among small-GTPase "
         "families."
     )
+
+
+def high_value_group_rows(rows: list[dict[str, str]]) -> list[list[object]]:
+    family_index = {family: index for index, family in enumerate(FAMILY_ORDER)}
+    role_index = {role: index for index, role in enumerate(ROLE_ORDER)}
+    bucket_index = {bucket: index for index, bucket in enumerate(BUCKET_ORDER)}
+    counts = Counter(
+        (row["term_family"], row["role"], row["value_loss_bucket"]) for row in rows
+    )
+    return [
+        [family, role, bucket, count]
+        for (family, role, bucket), count in sorted(
+            counts.items(),
+            key=lambda item: (
+                -item[1],
+                family_index.get(item[0][0], 999),
+                role_index.get(item[0][1], 999),
+                bucket_index.get(item[0][2], 999),
+            ),
+        )[:HIGH_VALUE_TABLE_ROWS]
+    ]
 
 
 def write_summary(rows: list[dict[str, str]]) -> None:
@@ -1201,6 +1345,12 @@ def write_summary(rows: list[dict[str, str]]) -> None:
     no_non_target_bp = [
         row for row in retained if int(row["kept_non_target_bp_count"]) == 0
     ]
+    coarse_context_only = [
+        row
+        for row in retained
+        if int(row["coarse_context_bp_count"])
+        and int(row["likely_downstream_bp_count"]) == 0
+    ]
 
     bucket_rows = ordered_bucket_rows(existing)
     family_rows = family_mapping_rows(existing)
@@ -1234,6 +1384,11 @@ def write_summary(rows: list[dict[str, str]]) -> None:
         "`has_non_target_bp` from `local_review_actions.tsv`, which was "
         "calculated from raw cached GOA before local review actions and "
         "`MODIFY` replacements were applied.",
+        "",
+        "Ras receptor-pathway terms and generic cell proliferation/fate terms "
+        "are written to `coarse_context_*` columns, but they are not counted "
+        "as likely downstream coverage: receptor pathways contain the Ras "
+        "activation step, and proliferation/fate labels are coarser outcomes.",
         "",
         "## Value-Loss Buckets",
         "",
@@ -1298,6 +1453,74 @@ def write_summary(rows: list[dict[str, str]]) -> None:
             distinct_coverage_rows,
         )
 
+    likely_action_rows = likely_action_table_rows(likely)
+    if likely_action_rows:
+        lines += [
+            "",
+            "## Likely Downstream Rows by Target Action",
+            "",
+            "`target_branch_refinement` contains only in-branch `MODIFY` rows "
+            "that lack a higher-priority same-gene match. This table shows "
+            "the action composition of rows already assigned to "
+            "`likely_downstream_present`.",
+            "",
+        ]
+        lines += markdown_table(
+            ["Target action", "Rows", "Share"],
+            likely_action_rows,
+        )
+
+    likely_source_rows = likely_source_table_rows(likely)
+    if likely_source_rows:
+        lines += [
+            "",
+            "## Likely Downstream Rows by Covering Source",
+            "",
+            "`reviewed_annotation` sources are retained existing GOA rows; "
+            "`modify_replacement` and `core_function` sources are local "
+            "review statements rather than current GOA annotations.",
+            "",
+        ]
+        lines += markdown_table(
+            ["Covering source stratum", "Rows", "Share"],
+            likely_source_rows,
+        )
+
+    if coarse_context_only:
+        lines += [
+            "",
+            "## Coarse Ras Context Without Mechanistic Coverage",
+            "",
+            "These retained rows have same-gene receptor-pathway or generic "
+            "proliferation/fate BPs, but no sign-compatible downstream BP. "
+            "The coarse terms are useful review context, not replacements for "
+            "a target-branch Ras activation step.",
+            "",
+        ]
+        lines += markdown_table(
+            ["Organism", "Gene", "Family", "Role", "Bucket", "Coarse context terms"],
+            [
+                [
+                    row["organism"],
+                    row["gene"],
+                    row["term_family"],
+                    row["role"],
+                    row["value_loss_bucket"],
+                    row["coarse_context_labels"],
+                ]
+                for row in sorted(
+                    coarse_context_only,
+                    key=lambda row: (
+                        row["organism"],
+                        row["gene"],
+                        row["term_family"],
+                        row["role"],
+                        row["term_label"],
+                    ),
+                )
+            ],
+        )
+
     lines += [
         "",
         "## Candidate Family Mappings",
@@ -1314,6 +1537,9 @@ def write_summary(rows: list[dict[str, str]]) -> None:
         ],
         family_rows,
     )
+    unexercised_sentence = unexercised_family_sentence(existing)
+    if unexercised_sentence:
+        lines += ["", unexercised_sentence]
 
     high_value = [
         row
@@ -1326,10 +1552,7 @@ def write_summary(rows: list[dict[str, str]]) -> None:
             "target_branch_refinement",
         }
     ]
-    high_value_counts = Counter(
-        (row["term_family"], row["role"], row["value_loss_bucket"])
-        for row in high_value
-    ).most_common(HIGH_VALUE_TABLE_ROWS)
+    high_value_rows = high_value_group_rows(high_value)
     lines += [
         "",
         "## Rows Most Likely To Lose Information",
@@ -1337,12 +1560,9 @@ def write_summary(rows: list[dict[str, str]]) -> None:
     ]
     lines += markdown_table(
         ["Family", "Role", "Bucket", "Rows"],
-        [
-            [family, role, bucket, count]
-            for (family, role, bucket), count in high_value_counts
-        ],
+        high_value_rows,
     )
-    high_value_shown = sum(count for _, count in high_value_counts)
+    high_value_shown = sum(row[3] for row in high_value_rows)
 
     lines += [
         "",
@@ -1352,23 +1572,23 @@ def write_summary(rows: list[dict[str, str]]) -> None:
         f"`local_value_loss_examples.tsv` is capped at "
         f"{EXAMPLES_PER_BUCKET} deduplicated examples per bucket.",
         "",
-        "The highest-value buckets are rows where the only reviewed same-gene "
-        "replacement is still another target-branch term, or where the same "
-        "gene has a role MF such as GEF/GAP activity but no sign-compatible "
-        "actin, cell-junction, immune/platelet, vesicle-traffic, "
-        "nucleocytoplasmic-transport, TOR, MAPK, or cAMP/PKA process term. "
-        "Rows with only opposite-sign matches are broken out separately. "
-        "Removing these rows without a downstream mapping would turn a "
-        "process-level switch statement into only a molecular-function "
-        "statement.",
+        "The highest-value buckets are retained rows that reach "
+        "`target_branch_refinement`, `no_other_bp`, "
+        "`role_mf_but_no_likely_downstream_bp`, or `only_other_bp` after the "
+        "higher-priority outside-replacement and likely-downstream checks "
+        "fail. Rows with only opposite-sign matches are broken out "
+        "separately. Removing these rows without a downstream mapping would "
+        "turn a process-level switch statement into only a "
+        "molecular-function statement.",
         "",
         "Role groupings inherit the provisional calls from the local inventory "
         "pass; they are useful for prioritizing examples but should be audited "
         "before treating any single row as a policy exemplar.",
         "",
-        "Opposite-sign downstream labels are excluded except for TOR and "
-        "autophagy, where the biological sign commonly inverts across the "
-        "pathway step from an upstream small GTPase to the downstream process.",
+        "Autophagy is allowed to invert sign because active TORC1 suppresses "
+        "autophagy. Other same-gene matches with the opposite sign are "
+        "reported under `opposite_sign_downstream_present` instead of being "
+        "counted as sign-compatible likely downstream terms.",
     ]
     no_other_bp_rows = [
         row for row in retained if row["value_loss_bucket"] == "no_other_bp"
