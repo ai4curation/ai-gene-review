@@ -383,6 +383,8 @@ TP53_CC_SUBCELL = "Nucleus. Cytoplasm. Note=Predominantly nuclear but localizes 
         (TP53, "C:mitochondrial matrix; IEA:UniProtKB-SubCell ... IPR011615; p53_DNA-bd", DR_FAMILY_CHECK),
         # other cross-references (Pfam) are not flagged
         (TP53, "PF07710; P53_tetramer", None),
+        # nor is a GO line quoted beside one: the Pfam line is classification evidence
+        (TP53, "C:mitochondrial matrix; IEA:UniProtKB-SubCell ... PF07710; P53_tetramer", None),
         # curated free text, and a GO line quoted beside it, are not flagged
         (TP53, TP53_CC_SUBCELL, None),
         (TP53, f"{TP53_CC_SUBCELL} ... C:endoplasmic reticulum; IEA:UniProtKB-SubCell", None),

@@ -32,8 +32,9 @@ are warnings except ``uniprot_quote_dr_go_only``, which is an error:
 ``uniprot_quote_dr_go_only``
     Every matched line is a ``DR   GO;`` cross-reference: the record's own GO
     annotation (often ``IEA:UniProtKB-SubCell`` or ``IEA:InterPro``) cited as
-    evidence for itself (issue #6970). It replaces the two warnings below that
-    such a quote would also raise.
+    evidence for itself (issue #6970). It replaces the warnings below that such
+    a quote would also raise (the label warning, and for an ``IEA:`` line the
+    unvetted-prediction warning).
 ``uniprot_quote_dr_family_only``
     Every matched line is a ``DR   InterPro`` or ``DR   PANTHER`` cross-reference
     (``DR   GO;`` lines may be among them), cited for an ACCEPT or NEW row or a
@@ -80,7 +81,7 @@ import re
 from dataclasses import dataclass
 from functools import lru_cache
 from pathlib import Path
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Any, Dict, FrozenSet, List, Optional, Tuple
 
 import yaml
 
@@ -655,8 +656,16 @@ def classify_quote(quote: str, path: Path) -> Optional[Tuple[bool, bool, bool, L
     A flag holds only if it holds for every occurrence of every part.
     """
     resolved = _resolve(quote, *_index(path))
-    if resolved is None:
-        return None
+    return None if resolved is None else _classify(resolved)
+
+
+#: Where each part of a located quote occurs: for each part, for each
+#: occurrence, the statements that occurrence spans (see ``_resolve``).
+Resolved = List[List[List[Statement]]]
+
+
+def _classify(resolved: Resolved) -> Tuple[bool, bool, bool, List[Statement]]:
+    """``classify_quote`` for a quote already located by ``_resolve``."""
     unvetted = restating = existence = True
     first: List[Statement] = []
     for occ in resolved:
@@ -667,7 +676,7 @@ def classify_quote(quote: str, path: Path) -> Optional[Tuple[bool, bool, bool, L
     return unvetted, restating, existence, first
 
 
-def cross_reference_databases(resolved: List[List[List[Statement]]]) -> Optional[frozenset]:
+def cross_reference_databases(resolved: Resolved) -> Optional[FrozenSet[str]]:
     """The databases of a located quote whose every occurrence spans only ``DR`` lines.
 
     None when any occurrence of any part touches another kind of statement.
@@ -704,8 +713,15 @@ def cross_reference_check(quote: str, path: Path) -> Optional[str]:
     True
     """
     resolved = _resolve(quote, *_index(path))
-    if resolved is None:
-        return None
+    return None if resolved is None else _cross_reference_kind(resolved)
+
+
+def _cross_reference_kind(resolved: Resolved) -> Optional[str]:
+    """``cross_reference_check`` for a quote already located by ``_resolve``.
+
+    A quote that mixes GO lines with another database's lines (``DR   Pfam``)
+    matches neither check: the other line is classification evidence.
+    """
     databases = cross_reference_databases(resolved)
     if not databases:
         return None
@@ -724,7 +740,7 @@ class QuoteFinding:
     reference_id: str
     check_type: str
     statements: Tuple[Statement, ...]
-    quote: str = ""
+    quote: str
 
 
 _ELEMENT = re.compile(r"^(existing_annotations|core_functions)\[(\d+)\]")
@@ -777,14 +793,14 @@ def quote_source_findings(data: Any, project_root: Path = PROJECT_ROOT) -> List[
         source = resolve_local_source(reference_id, project_root)
         if source is None or not is_uniprot_source(source):
             continue
-        result = classify_quote(quote, source)
-        if result is None:
+        resolved = _resolve(quote, *_index(source))
+        if resolved is None:
             continue
-        unvetted, restating, existence, statements = result
-        cross_reference = cross_reference_check(quote, source)
+        unvetted, restating, existence, statements = _classify(resolved)
+        cross_reference = _cross_reference_kind(resolved)
         if cross_reference == DR_GO_CHECK:
-            # A GO line's electronic source and label are what DR_GO_CHECK
-            # reports, so it replaces the two warnings it implies.
+            # A GO line's label (and, for an IEA line, its electronic source)
+            # is what DR_GO_CHECK reports, so it replaces those warnings.
             findings.append(QuoteFinding(path, reference_id, DR_GO_CHECK, tuple(statements), quote))
             continue
         if cross_reference == DR_FAMILY_CHECK and _accepts(data, path):
@@ -819,7 +835,9 @@ CROSS_REFERENCE_MESSAGES = {
         "Supporting text quotes only UniProt 'DR   GO;' cross-reference lines, which restate "
         "the record's GO annotations rather than giving evidence for them",
         "Quote the statement behind the annotation instead: the CC comment (FUNCTION, "
-        "SUBCELLULAR LOCATION, ...), a feature, the publication, or your own analysis",
+        "SUBCELLULAR LOCATION, ...), a feature, the publication, or your own analysis. An "
+        "argument from the line's evidence code (e.g. that UniProt's only GO line for the "
+        "term is IEA) belongs in review.reason, not in supporting_text",
     ),
     DR_FAMILY_CHECK: (
         "Supporting text quotes only UniProt 'DR   InterPro'/'DR   PANTHER' cross-reference "

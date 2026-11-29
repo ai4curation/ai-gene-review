@@ -13,15 +13,15 @@ Usage:
     uv run python scripts/local_quote_baseline.py --prune    # drop entries that now pass
     uv run python scripts/local_quote_baseline.py --report reports/local-quote-failures.yaml
     uv run python scripts/local_quote_baseline.py --write    # rebuild from scratch
-    uv run python scripts/local_quote_baseline.py --seed-dr-go  # add DR GO failures once
 
 ``--prune`` only ever removes entries. ``--write`` lists every current failure,
 including new ones, so use it only to (re)initialise the baseline, never to
 make a new failure pass. If a regenerated source (``just fetch-gene``, a re-run
 deep-research file) breaks quotes that used to pass, re-quote the new source;
 if a review file is renamed, move its key in the baseline unchanged.
-``--seed-dr-go`` adds the current ``dr_go_only`` failures and nothing else; it
-was run once when that check was introduced.
+The ``dr_go_only`` entries were added once, when that check was introduced; the
+baseline is flat, so such an entry also covers a later verbatim failure of the
+same quote. Delete or re-quote those quotes rather than relying on the entry.
 """
 
 from __future__ import annotations
@@ -55,6 +55,8 @@ HEADER = """\
 # Each entry is quote_digest(reference_id, supporting_text) for a quote in that
 # review that was not found in its local source when the check was introduced,
 # or that quoted only UniProt DR GO lines when that check was added (#6970).
+# Entries carry no outcome, so a DR GO entry also covers a later verbatim
+# failure of the same quote: delete or re-quote such quotes, do not rely on it.
 # Validation reports a listed quote as a WARNING and any other failing quote as
 # an ERROR. After fixing quotes, shrink this file with:
 #   just local-quote-baseline --prune
@@ -84,9 +86,6 @@ def main() -> None:
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--prune", action="store_true", help="drop entries that now pass")
     mode.add_argument("--write", action="store_true", help="rebuild the baseline from all current failures")
-    mode.add_argument(
-        "--seed-dr-go", action="store_true", help="add the current dr_go_only failures and nothing else"
-    )
     parser.add_argument("--report", type=Path, help="write every current failure to this YAML file")
     parser.add_argument("--jobs", type=int, default=None, help="worker processes")
     args = parser.parse_args()
@@ -130,12 +129,6 @@ def main() -> None:
 
     if args.write:
         new = current
-    elif args.seed_dr_go:
-        new = {k: set(d) for k, d in baseline.items()}
-        for key, fails in results.items():
-            for _, ref, quote, reason in fails:
-                if reason == "dr_go_only":
-                    new.setdefault(key, set()).add(quote_digest(ref, quote))
     elif args.prune:
         new = {k: d & current.get(k, set()) for k, d in baseline.items()}
         new = {k: d for k, d in new.items() if d}
