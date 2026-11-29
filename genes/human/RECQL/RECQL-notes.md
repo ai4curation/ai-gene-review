@@ -23,3 +23,6 @@ GOA/UniProt records, the cached RECQL primary papers, and the PTHR13710 PAINT co
 - The PANTHER cytoplasm inheritance was removed. The human RECQL1 record and direct sources put the reviewed
   protein in the nucleus, so the row looked like cross-subfamily transfer from other RecQ paralogs rather than
   a supported RECQL1 cytoplasmic pool.
+- The RECQL DNA/DNA annealing row was retained on direct RECQL1 evidence, but its source PMID:19177149 is a
+  RECQL4 biochemical paper. The row now records a `WRONG_REFERENCE` source defect asking GO Central to check
+  PMID:19151156 or PMID:35025765 as candidate RECQL1 supporting references.

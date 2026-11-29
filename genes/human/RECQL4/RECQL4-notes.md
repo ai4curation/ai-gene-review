@@ -10,8 +10,8 @@ GOA/UniProt records, the cached RECQL4 primary papers, and the PTHR13710 PAINT c
   PMID:19177149 directly established RECQL4 DNA helicase and annealing activities, and the later structure paper
   confirmed ATP-dependent unwinding of 3-prime-overhang DNA by the helicase core [PMID:28653661, "RecQ4 exerts a
   helicase mechanism"].
-- The older NOT row for 3-prime-to-5-prime DNA helicase activity was left `UNDECIDED`: PMID:19177149 demonstrated
-  helicase activity without assigning polarity, while PMID:28653661 and UniProt now support the positive
+- The older NOT row for 3-prime-to-5-prime DNA helicase activity was removed: PMID:19177149 demonstrated
+  helicase activity without assigning polarity, and PMID:28653661 plus UniProt now support the positive
   3-prime-to-5-prime term.
 - RECQL4's telomeric function is directly supported by the telomere-maintenance paper, which reports that RECQL4
   localizes to telomeres and resolves telomeric D-loop substrates with help from shelterin proteins [PMID:22039056,
