@@ -10,4 +10,4 @@ The NAS 3'-5' exonuclease row follows immunoprecipitated human exosome activity 
 
 The AID and class-switch rows were kept as non-core. Basu et al. show that the RNA exosome associates with AID in activated B cells and that recombinant RNA exosome core can promote AID-dependent DNA deamination in vitro [PMID:21255825, "both the cellular RNA exosome complex and a recombinant RNA exosome core complex impart robust AID- and transcription-dependent DNA deamination of both strands of transcribed SHM substrates in vitro"], but immunoglobulin diversification is a specialized nuclear use of the core rather than its constitutive role.
 
-PAINT PTHR21321 has no IRD/IKR on the EXOSC3 lineage. The CUT/PROMPT IBD is seeded by EXOSC3 itself and is accepted; the exact yeast TRAMP-dependent tRNA surveillance term remains unresolved for the human cap ring.
+PAINT PTHR21321 has no IRD/IKR on the EXOSC3 lineage. The CUT/PROMPT IBD is seeded by EXOSC3 itself and is accepted; the exact yeast TRAMP-dependent tRNA surveillance term is over-propagated to the human cap ring and needs narrowing to an as-yet-uncached fungal node.
