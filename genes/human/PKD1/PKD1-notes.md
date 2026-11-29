@@ -17,3 +17,9 @@ The in utero embryonic development, kidney development, embryonic placenta devel
 The detection of mechanical stimulus row is retained only as non-core inherited context. PKD1 is implicated in ciliary polycystin complexes and physical-stimulus biology, but this review did not find direct pressure-clamp, reconstitution, or heterologous-system evidence that PKD1 itself forms a mechanically gated pore.
 
 Bare GO:0005515 protein-binding rows were removed under the repository protein-binding policy. Specific binding terms that identify PKD1's known C-tail or C-terminal-channel partners were kept as non-core when the evidence named the partner class.
+
+## AI review follow-up: ciliary mechanosensation
+
+The inherited GO:0050982 detection of mechanical stimulus row was left UNDECIDED rather than kept. Nauli et al. 2003 found that kidney epithelial cells from mice lacking functional PC1 formed cilia but lost Ca2+ influx in response to physiological fluid flow [PMID:12514735, "Cells isolated from transgenic mice that lack functional PC1 formed cilia but did not increase Ca(2+) influx in response to physiological fluid flow."]. Delling et al. 2016 later used Arl13b-mCherry-GECO1.2 to measure Ca2+ inside primary cilia and reported no cilia-specific Ca2+ influx under physiological or highly supraphysiological flow [PMID:27007841, "Cilia-specific Ca(2+) influxes were not observed in physiological or even highly supraphysiological levels of fluid flow."]. Together, the accessible literature does not establish detection of mechanical stimulus for human PKD1.
+
+OpenScientist could not be run for the PKD1/GO:0050982 function hypothesis because the provider is unavailable in this environment: `OPENSCIENTIST_API_KEY` is not configured.
