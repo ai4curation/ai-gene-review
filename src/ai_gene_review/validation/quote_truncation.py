@@ -101,6 +101,14 @@ _GAP = r"\s+"
 #: Mirrors ``local_source_text._UNIPROT_LINE_CODE``.
 _LINE_CODE_MARGIN = re.compile(r"^[A-Z]{2} {3,}")
 
+#: Math minuses, which are not dashes. ``_fold`` normalises dashes so a re-typed
+#: quote still matches its source, which also makes a trailing charge sign look like a
+#: wrap hyphen -- ``HCO3-``, ``O 2 -``, ``Psen1-/-``. A wrap hyphen in a flat file or a
+#: cached paper is always ASCII, and Unicode already separates the two: these are
+#: category ``Sm``, where the dash punctuation U+2010 and friends are ``Pd``.
+_CHARGE_SIGNS = frozenset({"\u2212", "\u207b"})
+
+
 #: Opening delimiters a chemical name may begin with, and their closers. A ChEBI name
 #: routinely starts on one -- ``(5-phospho-D-ribosyl)glycinamide``, ``[cytochrome c]``
 #: -- so a continuation beginning here is a name, not punctuation to step over.
@@ -296,6 +304,11 @@ def find_truncation(quote_text: str, source_text: str) -> Truncation | None:
     """
     quote = quote_text.strip()
     if not _fold(quote).endswith("-"):
+        return None
+    if quote[-1] in _CHARGE_SIGNS:
+        # A charge or a genotype superscript, not a word a wrap broke in half. What
+        # follows such a quote is apparatus -- a citation, a measurement, a reference
+        # marker -- so completing it would assert a defect that is not there.
         return None
 
     tokens = _fold(quote).split()

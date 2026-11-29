@@ -297,6 +297,46 @@ def test_suspended_hyphen_still_recognised_when_the_coordinate_is_hyphenated() -
         assert cut.continuation == follower
 
 
+def test_a_trailing_minus_sign_is_a_charge_not_a_cut() -> None:
+    """A quote ending in U+2212 is complete: the sign is chemistry, not a wrap.
+
+    ``_fold`` normalises dashes so a quote re-typed with one still matches its source,
+    which also makes a trailing charge sign look like a line-wrap hyphen. A wrap
+    hyphen in a flat file or a cached paper is always ASCII; U+2212 MINUS SIGN and
+    U+207B SUPERSCRIPT MINUS are math symbols (category ``Sm``) carrying a charge or a
+    genotype, where the dash punctuation U+2010 and friends are category ``Pd``.
+
+    These are the real corpus cases, and in each the text that follows is apparatus
+    rather than the rest of a name: a citation, a measurement, a reference marker.
+    """
+    for quote, source in [
+        (
+            "permeable to HCO3\u2212",
+            "shown to be permeable to HCO3\u2212 (Qu and Hartzell, 2008)",
+        ),
+        (
+            "higher level of O 2 \u2212",
+            "generated a slightly higher level of O 2 \u2212 (0.50 nmol/min)",
+        ),
+        (
+            "Psen1\u2212/\u2212;Psen2\u2212/\u2212",
+            "activity, Rbpj\u2212/\u2212 and Psen1\u2212/\u2212;Psen2\u2212/\u2212 [39]",
+        ),
+    ]:
+        assert find_truncation(quote, source) is None, quote
+
+
+def test_a_retyped_unicode_hyphen_is_still_a_cut() -> None:
+    """The charge rule must not swallow the dash-punctuation case.
+
+    U+2010 HYPHEN is what a re-typed wrap hyphen looks like, and that quote is
+    genuinely truncated -- so only the math minuses are excluded.
+    """
+    cut = find_truncation("the light\u2010", "the light-induced step was measured")
+    assert cut is not None
+    assert cut.continuation == "induced"
+
+
 def test_a_continuation_opening_with_a_paren_is_reported() -> None:
     """A cut whose remainder starts with punctuation is still a cut.
 
