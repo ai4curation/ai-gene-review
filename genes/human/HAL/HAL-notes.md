@@ -162,11 +162,13 @@ inventing provenance.
 - `suggested_questions[3]` asks which step of the nutrient response actually
   involves HAL. That question is now left genuinely open instead of being
   contradicted by `review.reason`, which previously answered it as settled.
-- Separately, the GO:0003824 and GO:0004397 rows both cited
-  `RecName: Full=Histidine ammonia-lyase;` as `supported_by`. A UniProt protein
-  name restates an annotation rather than evidencing it, and validation warned on
-  both. They now cite evidence that matches each row's own argument: the
-  IPR008948 L-Aspartase-like superfamily signature for the root catalytic term
-  (which is what its reason already argued from), and the CATALYTIC ACTIVITY
-  reaction for the specific lyase activity. `just validate human HAL` is now clean
-  with no warnings, down from two.
+- The GO:0003824 and GO:0004397 rows still cite
+  `RecName: Full=Histidine ammonia-lyase;` as `supported_by`, which `just validate`
+  warns about: a UniProt protein name restates an annotation rather than
+  evidencing it. Deliberately **not** fixed on this branch. `main` has already
+  re-curated exactly these rows in #5819, swapping in the same CATALYTIC ACTIVITY
+  reaction quote with `record_section` backfilled by the tool (#5481), and moving
+  both to `MODIFY` with `proposed_replacement_terms: [GO:0004397]` per the
+  correct-but-general rule. Touching them here would duplicate that work in a
+  worse form and put this branch in conflict with it, so `main`'s version should
+  win at merge.
