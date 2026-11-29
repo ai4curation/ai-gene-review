@@ -4,7 +4,7 @@
 
 CCN2 is the next Batch E matricellular target after the DCN and TGFB1 reviews.
 This review keeps the PR restricted to the new `genes/human/CCN2` files plus its
-history record; publication and Reactome caches were used locally only.
+per-PMID publication caches and history record.
 
 ## Evidence decisions
 
@@ -16,21 +16,44 @@ history record; publication and Reactome caches were used locally only.
   over-interpreted as a direct integrin-binding assay.
 - The FN1 protein-binding row from PMID:16457822 is modified to `GO:0001968`
   fibronectin binding. The ESR1 and ESR2 rows from PMID:21629692 are modified to
-  `GO:0016922` nuclear receptor binding because the paper reports CCN2
-  interaction with the ER DNA-binding domain. The TSKU row from PMID:30232710 is
-  removed under the generic protein-binding policy because no Tsukushi-specific
-  binding term exists.
-- The PMID:9927660 fibulin-1C row is a source-record defect: the paper's title
-  and abstract are about NOVH/CCN3 binding fibulin 1C, not CCN2.
+  `GO:0030331` nuclear estrogen receptor binding because the paper reports CCN2
+  interaction with the ER DNA-binding domain. The paper also shows that secreted
+  CTGF, rather than a nonsecreted signal-peptide mutant, represses ER
+  transcriptional activity, so the activity is kept as a secreted
+  CCN2-to-estrogen-receptor signaling effect rather than evidence for
+  plasma-membrane residence. The TSKU row from PMID:30232710 is removed under
+  the generic protein-binding policy because no Tsukushi-specific binding term
+  exists.
+- The PMID:9927660 fibulin-1C row is suspicious because the paper's title and
+  abstract are about NOVH/CCN3 binding fibulin 1C, not CCN2. Under the
+  wrong-gene maintainer ruling, that is still only a `PROBABLE` source query
+  because the local cache is abstract-only and cannot exclude a full-text CCN2
+  comparison panel.
+- The low-affinity IGF-binding row is marked over-annotated. PMID:9371786 shows
+  recombinant CTGF/CCN2 can bind IGF-I and IGF-II in vitro, but its title and
+  abstract place CCN2 among low-affinity IGFBP-related proteins and the review
+  found no evidence that an IGF-dependent activity is a physiological CCN2 core
+  function.
 - The PMID:23825719 `GO:0140149` IDA row cites a CCN1/Cyr61 review. The paper
   contains only CCN2 family background, so the narrow interstitial-matrix
   component row was marked over-annotated and paired with a probable
   wrong-reference source defect.
 - PMID:20008146 is abstract-only in the local cache even though the open full
-  text is available elsewhere. Per issue #2055, the ERK/JNK/stress-fiber rows
-  were not quoted from unseen Results text and were left undecided where the
-  abstract alone does not show the positive-regulation or stress-fiber endpoint.
+  text is available elsewhere. Full-text reading confirmed that the paper
+  assayed CTGF-stimulated ERK1/2 and JNK phosphorylation and JNK/MEK inhibitor
+  effects on CTGF-induced alpha2AP expression. The ERK and JNK rows are
+  therefore retained as non-core; the stress-fiber row remains undecided because
+  the cache has no stress-fiber quote and issue #2055 disallows quoting uncached
+  Results text.
 - The old PMID:10809757 TAS rows are also abstract-only. The extracellular
   matrix row is correct from other CCN2 evidence, but the plasma membrane,
   epidermis development, and response to wounding rows were not treated as
   verified by that abstract.
+- CCN2 fits Batch E as a YAP/TAZ- and TGF-beta-linked transcriptional output and
+  matricellular amplifier, not as a primary mechanotransduction sensor. The
+  full-text PMID:20008146 fibrosis paper supports a CTGF -> alpha2AP -> ERK/JNK
+  dermal-fibrosis axis with alpha2AP feeding back into TGF-beta expression.
+  Reactome also places CCN2 as a YAP1/WWTR1 transcriptional target, consistent
+  with the mechanobiology project's Hippo/YAP/TAZ output branch. Those axes are
+  downstream outputs of mechanosensing rather than evidence for adding
+  `detection of mechanical stimulus` to CCN2 itself.
