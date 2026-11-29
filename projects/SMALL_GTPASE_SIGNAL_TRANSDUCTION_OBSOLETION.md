@@ -4,7 +4,7 @@ maturity: SCOPING
 tags: [OBSOLETION]
 species: []
 genes: []
-index_group: GO
+index_group: GO_TRACKER_BACKLOG
 ---
 
 # Small-GTPase Signal Transduction BP - Obsoletion & Rework
