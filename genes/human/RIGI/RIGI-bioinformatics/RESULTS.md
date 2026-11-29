@@ -8,7 +8,7 @@ uv run python 02_structure_inventory.py
 uv run python 03_variant_placement.py
 uv run python 04_helicase_closure_and_af.py
 uv run python 05_hel2i_allele_split.py
-uv run python 06_check_results_table.py   # asserts the table below matches the TSV
+python3 06_check_results_table.py         # asserts the table below matches the TSV; stdlib only, nothing to install
 ```
 
 (run from this folder; `data/` is git-ignored and recreated by `01_fetch_data.py`. `variants.yaml` holds variant names and their literature sources only, and the hand-written inputs are the ones listed above; `05_hel2i_allele_split.py` runs `06_check_results_table.py` itself at the end, so regenerating the tables also re-checks the figures quoted below against them). Data retrieved 2026-11-26.
