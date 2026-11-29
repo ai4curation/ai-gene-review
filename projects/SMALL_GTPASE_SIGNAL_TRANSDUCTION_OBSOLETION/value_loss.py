@@ -373,6 +373,7 @@ SINGLE_TERM_LIKELY_FIELDS = [
     "gene",
     "term_family",
     "role",
+    "has_role_mf",
     "term_label",
     "evidence_bucket",
     "evidence_type",
@@ -1260,6 +1261,10 @@ def format_categories(categories: Iterable[str]) -> str:
     return "; ".join(PROCESS_CATEGORY_LABELS[category] for category in categories)
 
 
+def yn(value: str) -> str:
+    return "yes" if value == "true" else "no"
+
+
 def covering_evidence_table_rows(
     rows: list[dict[str, str]], covering_buckets: list[str]
 ) -> list[list[object]]:
@@ -1305,6 +1310,22 @@ def distinct_coverage_table_rows(rows: list[dict[str, str]]) -> list[list[object
         [bucket, counts[bucket], share(counts[bucket], len(rows))]
         for bucket in ("1", "2-3", "4+")
         if counts[bucket]
+    ]
+
+
+def role_mf_distinct_coverage_table_rows(
+    rows: list[dict[str, str]],
+) -> list[list[object]]:
+    buckets = ("1", "2-3", "4+")
+    counts = Counter(
+        (row["has_role_mf"], distinct_coverage_bucket(row)) for row in rows
+    )
+    return [
+        [label]
+        + [counts[(has_role_mf, bucket)] for bucket in buckets]
+        + [sum(counts[(has_role_mf, bucket)] for bucket in buckets)]
+        for has_role_mf, label in (("true", "yes"), ("false", "no"))
+        if any(counts[(has_role_mf, bucket)] for bucket in buckets)
     ]
 
 
@@ -1608,6 +1629,16 @@ def write_summary(rows: list[dict[str, str]]) -> None:
             ["Distinct likely downstream terms", "Rows", "Share"],
             distinct_coverage_rows,
         )
+        role_mf_distinct_coverage_rows = role_mf_distinct_coverage_table_rows(likely)
+        lines += [
+            "",
+            "Split by whether the target gene already carries a GTPase role MF:",
+            "",
+        ]
+        lines += markdown_table(
+            ["Role MF present", "1 term", "2-3 terms", "4+ terms", "Total"],
+            role_mf_distinct_coverage_rows,
+        )
 
     if single_likely:
         lines += [
@@ -1626,6 +1657,7 @@ def write_summary(rows: list[dict[str, str]]) -> None:
                 "Gene",
                 "Family",
                 "Role",
+                "Role MF",
                 "Target term",
                 "Target evidence",
                 "Target reference",
@@ -1639,6 +1671,7 @@ def write_summary(rows: list[dict[str, str]]) -> None:
                     row["gene"],
                     row["term_family"],
                     row["role"],
+                    yn(row["has_role_mf"]),
                     row["term_label"],
                     row["evidence_type"],
                     row["original_reference_id"],
@@ -1698,13 +1731,26 @@ def write_summary(rows: list[dict[str, str]]) -> None:
             "",
         ]
         lines += markdown_table(
-            ["Organism", "Gene", "Family", "Role", "Bucket", "Coarse context terms"],
+            [
+                "Organism",
+                "Gene",
+                "Family",
+                "Role",
+                "Target term",
+                "Target evidence",
+                "Target reference",
+                "Bucket",
+                "Coarse context terms",
+            ],
             [
                 [
                     row["organism"],
                     row["gene"],
                     row["term_family"],
                     row["role"],
+                    row["term_label"],
+                    row["evidence_type"],
+                    row["original_reference_id"],
                     row["value_loss_bucket"],
                     row["coarse_context_labels"],
                 ]
@@ -1746,6 +1792,7 @@ def write_summary(rows: list[dict[str, str]]) -> None:
     ]
     high_value_evidence_rows = evidence_count_rows(high_value)
     high_value_rows = high_value_group_rows(high_value)
+    high_value_role_mf = Counter(row["has_role_mf"] for row in high_value)
     lines += [
         "",
         "## Rows Most Likely To Lose Information",
@@ -1774,10 +1821,12 @@ def write_summary(rows: list[dict[str, str]]) -> None:
         "`opposite_sign_downstream_present`, `target_branch_refinement`, "
         "`no_other_bp`, `role_mf_but_no_likely_downstream_bp`, or "
         "`only_other_bp` after the higher-priority outside-replacement and "
-        "sign-compatible likely-downstream checks fail. Removing these rows "
-        "without a downstream mapping would turn a process-level switch "
-        "statement into only a "
-        "molecular-function statement.",
+        "sign-compatible likely-downstream checks fail. Removing the "
+        f"{high_value_role_mf['true']} rows that already have a same-gene "
+        "role MF without a downstream mapping would turn a process-level "
+        "switch statement into only a molecular-function statement; removing "
+        f"the other {high_value_role_mf['false']} rows would lose the local "
+        "GTPase-switch statement entirely.",
         "",
         "Role groupings inherit the provisional calls from the local inventory "
         "pass; they are useful for prioritizing examples but should be audited "
