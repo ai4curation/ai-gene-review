@@ -38,5 +38,5 @@ quinone-channel biology rather than primary A. fumigatus AFUA_2G11010 evidence.
 I did not find a direct endogenous localization paper for A. fumigatus PyrE.
 The mitochondrial-inner-membrane call is therefore inherited from the eukaryotic
 class 2 PAINT node and strengthened by the local sequence: Q4X169 residues
-72-90 form an uninterrupted hydrophobic N-terminal segment immediately before
+72-88 form an uninterrupted hydrophobic N-terminal segment immediately before
 the soluble 89-531 construct used for recombinant DHODH assays.

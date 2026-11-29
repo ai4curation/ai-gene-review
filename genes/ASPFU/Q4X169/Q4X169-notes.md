@@ -46,11 +46,12 @@ I118-G119-V120-E121-A122-L123.
 My initial sparse-checkout search for `DHODH`, `dihydroorotate`, `PyrE`, `pyrE`,
 `AFUA_2G11010`, `Afu2g11010`, `Q4X169`, `olorofim`, and `F901318` did not see
 the existing human `DHODH`, Schizosaccharomyces pombe `ura3`, Saccharomyces
-cerevisiae `URA1`, and Pseudomonas aeruginosa `pyrD` reviews, which all cover
-overlapping DHODH-family terms; the Q4X169 review now agrees with the three
-DHODH ortholog reviews by accepting GO:0006207 and refining the generic class-2
-activity to GO:0106430. PubMed queries for `Aspergillus fumigatus DHODH`,
-`olorofim dihydroorotate dehydrogenase`, and `F901318 dihydroorotate
+cerevisiae `URA1`, and Pseudomonas putida `pyrD` reviews, which all cover
+overlapping DHODH-family terms; the Q4X169 review now follows these precedents
+for GO:0006207 and uses MODIFY rather than TOO_GENERAL on class-level activity
+rows only where each row's own PANTHER or InterPro evidence supports the
+quinone-dependent class-2 reaction. PubMed queries for `Aspergillus fumigatus
+DHODH`, `olorofim dihydroorotate dehydrogenase`, and `F901318 dihydroorotate
 dehydrogenase` found the primary mechanism and resistance papers cited above
 plus broader susceptibility papers. I did not find a direct endogenous
 subcellular-localization paper for A. fumigatus PyrE, so the
