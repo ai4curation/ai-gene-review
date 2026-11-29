@@ -359,6 +359,8 @@ SINGLE_TERM_LIKELY_FIELDS = [
     "role",
     "term_label",
     "evidence_bucket",
+    "evidence_type",
+    "original_reference_id",
     "action",
     "likely_downstream_labels",
     "likely_downstream_evidence_buckets",
@@ -369,7 +371,6 @@ SINGLE_TERM_LIKELY_FIELDS = [
 
 EXAMPLES_PER_BUCKET = 8
 HIGH_VALUE_TABLE_ROWS = 12
-SIGN_INVERTIBLE_CATEGORIES = {"autophagy"}
 CATEGORY_EXCLUSION_PATTERNS = {
     "camp_pka": (r"\breceptor signaling pathway\b",),
 }
@@ -394,6 +395,13 @@ COVERING_EVIDENCE_ORDER = [
     "IEA",
     "core_function",
 ]
+LIKELY_UNIQUE_BUCKETS = {
+    "opposite_sign_downstream_present",
+    "target_branch_refinement",
+    "role_mf_but_no_likely_downstream_bp",
+    "only_other_bp",
+    "no_other_bp",
+}
 
 
 @dataclass(frozen=True)
@@ -465,6 +473,8 @@ def review_action(ann: dict[str, object]) -> str:
 
 def categories_for_text(text: str) -> tuple[str, ...]:
     text = text.lower()
+    if coarse_context_categories_for_text(text):
+        return ()
     return tuple(
         category
         for category, patterns in CATEGORY_PATTERNS.items()
@@ -524,9 +534,6 @@ def assert_value_loss_family_maps_complete() -> None:
 def sign_compatible(
     target_sign: str, process: ProcessTerm, admitted_categories: set[str]
 ) -> bool:
-    if SIGN_INVERTIBLE_CATEGORIES.intersection(admitted_categories):
-        return True
-
     process_label = process.term_label
     process_sign = term_sign(process_label)
     if target_sign == "positive" and process_sign == "negative":
@@ -1356,20 +1363,38 @@ def high_value_group_rows(rows: list[dict[str, str]]) -> list[list[object]]:
     family_index = {family: index for index, family in enumerate(FAMILY_ORDER)}
     role_index = {role: index for index, role in enumerate(ROLE_ORDER)}
     bucket_index = {bucket: index for index, bucket in enumerate(BUCKET_ORDER)}
+    evidence_index = {
+        bucket: index for index, bucket in enumerate(COVERING_EVIDENCE_ORDER)
+    }
     counts = Counter(
-        (row["term_family"], row["role"], row["value_loss_bucket"]) for row in rows
+        (
+            row["term_family"],
+            row["role"],
+            row["value_loss_bucket"],
+            row["evidence_bucket"],
+        )
+        for row in rows
     )
     return [
-        [family, role, bucket, count]
-        for (family, role, bucket), count in sorted(
+        [family, role, bucket, evidence, count]
+        for (family, role, bucket, evidence), count in sorted(
             counts.items(),
             key=lambda item: (
                 -item[1],
                 family_index.get(item[0][0], 999),
                 role_index.get(item[0][1], 999),
                 bucket_index.get(item[0][2], 999),
+                evidence_index.get(item[0][3], 999),
             ),
         )[:HIGH_VALUE_TABLE_ROWS]
+    ]
+
+
+def evidence_count_rows(rows: list[dict[str, str]]) -> list[list[object]]:
+    counts = Counter(row["evidence_bucket"] for row in rows)
+    return [
+        [bucket, counts[bucket], share(counts[bucket], len(rows))]
+        for bucket in ordered_evidence_buckets(counts)
     ]
 
 
@@ -1391,16 +1416,7 @@ def write_summary(rows: list[dict[str, str]]) -> None:
         if row["value_loss_bucket"] == "likely_downstream_present"
     ]
     target_only = [
-        row
-        for row in existing
-        if row["value_loss_bucket"]
-        in {
-            "no_other_bp",
-            "opposite_sign_downstream_present",
-            "only_other_bp",
-            "role_mf_but_no_likely_downstream_bp",
-            "target_branch_refinement",
-        }
+        row for row in existing if row["value_loss_bucket"] in LIKELY_UNIQUE_BUCKETS
     ]
     no_non_target_bp = [
         row for row in retained if int(row["kept_non_target_bp_count"]) == 0
@@ -1541,7 +1557,10 @@ def write_summary(rows: list[dict[str, str]]) -> None:
                 "Family",
                 "Role",
                 "Target term",
+                "Target evidence",
+                "Target reference",
                 "Downstream term",
+                "Covering sources",
                 "Coarse context terms",
             ],
             [
@@ -1551,7 +1570,10 @@ def write_summary(rows: list[dict[str, str]]) -> None:
                     row["term_family"],
                     row["role"],
                     row["term_label"],
+                    row["evidence_type"],
+                    row["original_reference_id"],
                     row["likely_downstream_labels"],
+                    row["likely_downstream_sources"],
                     row["coarse_context_labels"],
                 ]
                 for row in single_likely
@@ -1649,16 +1671,9 @@ def write_summary(rows: list[dict[str, str]]) -> None:
         lines += ["", unexercised_sentence]
 
     high_value = [
-        row
-        for row in rows
-        if row["value_loss_bucket"]
-        in {
-            "no_other_bp",
-            "only_other_bp",
-            "role_mf_but_no_likely_downstream_bp",
-            "target_branch_refinement",
-        }
+        row for row in rows if row["value_loss_bucket"] in LIKELY_UNIQUE_BUCKETS
     ]
+    high_value_evidence_rows = evidence_count_rows(high_value)
     high_value_rows = high_value_group_rows(high_value)
     lines += [
         "",
@@ -1666,10 +1681,15 @@ def write_summary(rows: list[dict[str, str]]) -> None:
         "",
     ]
     lines += markdown_table(
-        ["Family", "Role", "Bucket", "Rows"],
+        ["Target evidence", "Rows", "Share"],
+        high_value_evidence_rows,
+    )
+    lines += ["", "Grouped by family, role, bucket, and target-row evidence:", ""]
+    lines += markdown_table(
+        ["Family", "Role", "Bucket", "Target evidence", "Rows"],
         high_value_rows,
     )
-    high_value_shown = sum(row[3] for row in high_value_rows)
+    high_value_shown = sum(row[4] for row in high_value_rows)
 
     lines += [
         "",
@@ -1680,23 +1700,24 @@ def write_summary(rows: list[dict[str, str]]) -> None:
         f"{EXAMPLES_PER_BUCKET} deduplicated examples per bucket.",
         "",
         "The highest-value buckets are retained rows that reach "
-        "`target_branch_refinement`, `no_other_bp`, "
-        "`role_mf_but_no_likely_downstream_bp`, or `only_other_bp` after the "
-        "higher-priority outside-replacement and likely-downstream checks "
-        "fail. Rows with only opposite-sign matches are broken out "
-        "separately. Removing these rows without a downstream mapping would "
-        "turn a process-level switch statement into only a "
+        "`opposite_sign_downstream_present`, `target_branch_refinement`, "
+        "`no_other_bp`, `role_mf_but_no_likely_downstream_bp`, or "
+        "`only_other_bp` after the higher-priority outside-replacement and "
+        "sign-compatible likely-downstream checks fail. Removing these rows "
+        "without a downstream mapping would turn a process-level switch "
+        "statement into only a "
         "molecular-function statement.",
         "",
         "Role groupings inherit the provisional calls from the local inventory "
         "pass; they are useful for prioritizing examples but should be audited "
         "before treating any single row as a policy exemplar.",
         "",
-        "Autophagy is allowed to invert sign only for families whose gates still "
-        "admit autophagy, because active TORC1 suppresses autophagy. Other "
-        "same-gene matches with the opposite sign are reported under "
-        "`opposite_sign_downstream_present` instead of being counted as "
-        "sign-compatible likely downstream terms.",
+        "`opposite_sign_downstream_present` is a triage flag rather than proof "
+        "that the target and candidate downstream rows contradict each other: "
+        "opposite signs only oppose each other when they regulate the same "
+        "process. Same-gene matches with a different sign are kept out of "
+        "the sign-compatible likely-downstream bucket so a curator can inspect "
+        "them explicitly.",
     ]
     no_other_bp_rows = [
         row for row in retained if row["value_loss_bucket"] == "no_other_bp"
