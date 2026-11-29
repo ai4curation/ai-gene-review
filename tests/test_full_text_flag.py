@@ -74,7 +74,7 @@ def grading(tmp_path: Path):
 
 
 def _review(reference_id: str, quote: str, flagged: bool) -> dict:
-    entry = {"reference_id": reference_id, "supporting_text": quote}
+    entry: dict[str, object] = {"reference_id": reference_id, "supporting_text": quote}
     if flagged:
         entry["full_text_unavailable"] = True
     return {
