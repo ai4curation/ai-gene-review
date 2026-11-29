@@ -15,10 +15,16 @@ them. Comparison is numeric, not textual, so that 2.4 in a TSV matches 2.40 in t
 
 What it still does not check: the free prose of the reading column, and the numbers in
 sections 1, 2, 4 and 5. Exit code 1 on any mismatch, and also if a block it expects to find
-has stopped matching, so that reformatting cannot silently turn the check into a no-op.
+has stopped matching, so that reformatting cannot silently turn the check into a no-op: every
+block is protected, and the total number of checks performed is asserted against EXPECTED.
 """
-import csv, re, sys
-from rigi_common import HERE, RES
+import csv, pathlib, re, sys
+
+# Deliberately not importing rigi_common: that pulls in requests and Bio.PDB to supply two
+# paths, and this check should run under a bare interpreter for a reviewer without the
+# project environment. It reads only the two derived TSVs and RESULTS.md.
+HERE = pathlib.Path(__file__).resolve().parent
+RES = HERE / "results"
 
 LABELS = {"Arg109 (CARD2)": "109", "Glu510": "510", "Gln517": "517", "Asp550": "550"}
 # | <label> | <card2 A> / <card2 B> ... | <linker A> / <linker B> | <rna> | <reading> |
@@ -28,6 +34,9 @@ RNA = re.compile(r"([\d.]+) \(([\d.]+)-([\d.]+)\)")
 ANCHOR_IN_TABLE = re.compile(
     r"([\d]+) atom pairs within 4\.5 A of Hel2i at ([\d.]+) A in chain A and ([\d]+) at ([\d.]+) A in chain B")
 ANCHOR_IN_PROSE = re.compile(r"([\d]+) atom pairs at ([\d.]+) A here against [\d]+ at ([\d.]+) A there")
+# 16 CARD2/linker + 9 RNA + 4 in-table anchor + 3 in-prose anchor. Asserted at the end so that
+# a block whose wording stops matching cannot quietly reduce the coverage.
+EXPECTED = 32
 
 def rows_by(path, key):
     return {key(r): r for r in csv.DictReader(open(path), delimiter="\t")}
@@ -63,6 +72,10 @@ def main():
         elif a["rna_min_dist_median_A"]:
             bad.append(f"{label}: RESULTS.md quotes no RNA distance but the TSV has {a['rna_min_dist_median_A']}")
         anc = ANCHOR_IN_TABLE.search(m.group(7))
+        if label.startswith("Arg109") and not anc:
+            print(f"ERROR: {label} carries the anchor figures but its wording no longer matches; "
+                  "4 checks would have been skipped silently")
+            return 1
         if anc:
             ka, kb = anchor[(pos, "A", "CARD2")], anchor[(pos, "B", "CARD2")]
             cmp(f"{label} anchor pairs chain A", anc.group(1), ka["atom_pairs_within_4.5A_of_Hel2i"])
@@ -81,8 +94,14 @@ def main():
     ka, kb = anchor[("109", "A", "CARD2")], anchor[("109", "B", "CARD2")]
     cmp("prose anchor pairs (chain A)", prose.group(1), ka["atom_pairs_within_4.5A_of_Hel2i"])
     cmp("prose anchor min (chain A)", prose.group(2), ka["min_dist_to_Hel2i_A"])
-    cmp("prose anchor min (chain B, the run's value)", prose.group(3), kb["min_dist_to_Hel2i_A"])
+    # The prose attributes this figure to the OpenScientist run and asserts it equals chain B's
+    # value exactly. So a mismatch here means that asserted coincidence has stopped holding, and
+    # the fix is to retract the "exactly" claim -- not to edit the number to match this folder.
+    cmp("prose anchor min (attributed to the run, asserted equal to chain B)", prose.group(3), kb["min_dist_to_Hel2i_A"])
 
+    if len(checks) != EXPECTED:
+        print(f"ERROR: performed {len(checks)} checks, expected {EXPECTED}; a block has gone missing")
+        return 1
     for line in bad:
         print("MISMATCH", line)
     print(f"{len(checks)} figures checked against results/hel2i_allele_split.tsv and "
