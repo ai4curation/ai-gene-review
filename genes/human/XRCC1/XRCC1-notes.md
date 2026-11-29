@@ -24,6 +24,13 @@
   with the XRCC1 scaffold literature and appear to be electronic
   over-propagations from a mouse Xrcc1 source row rather than experimentally
   supported human XRCC1 roles.
+- The Human Protein Atlas XRCC1 subcellular page reports "Localized to the
+  Nucleoplasm (enhanced)" for antibody HPA029658 immunofluorescence.
+- A 2026-11-29 spot check of Reactome ContentService `data/query` responses
+  verified that R-HSA-110376, R-HSA-110380, R-HSA-5649705, R-HSA-5649723,
+  R-HSA-5649724, R-HSA-5649726, R-HSA-5649734, R-HSA-5687673,
+  R-HSA-5687675, R-HSA-5690997, R-HSA-6782227, R-HSA-73931, and
+  R-HSA-73932 each have `compartment.displayName = nucleoplasm`.
 - XNDC1N carries only the N-terminal XRCC1-like domain, lacks XRCC1's central
   and C-terminal BRCT domains and CK2-phosphorylated FHA docking region, and
   has no curated UniProt function. Its InterPro2GO repair rows were therefore
