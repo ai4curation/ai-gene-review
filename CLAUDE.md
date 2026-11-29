@@ -919,6 +919,16 @@ reference has not been manually adjudicated. **Verify, don't trust**: confirm a 
 anchor a claim to a checkable fact such as the GOA evidence code) before marking it `VERIFIED` — an
 LLM-generated deep-research summary asserting a citation is not sufficient.
 
+**`full_text_unavailable` on a `supported_by` entry selects a severity; it never skips the
+check.** The quote is always checked against `publications/`. If it is not found and the
+cached record is abstract-only (or has no body), that is a warning. If the cached record holds
+full text, the flag is stale. A quote found there gets a warning to remove the flag (cache
+refreshes create this case). A quote not found there is an error: quote the full text
+verbatim. A quote read from a PDF that cannot be cached belongs in `supporting_text_fulltext`.
+Errors that predate this rule are listed in `conf/full_text_flag_allowlist.yaml`, which only
+shrinks (`just full-text-flag-allowlist prune`;
+`src/ai_gene_review/validation/full_text_flag.py`).
+
 **Deleted duplicate PMIDs and conflicting findings:** Keep GOA's
 `original_reference_id`. Record a verified canonical identifier in
 `reference_review.replacement` with `reference_id`, `reason`, and verification

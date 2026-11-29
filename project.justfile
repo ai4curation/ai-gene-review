@@ -1554,6 +1554,14 @@ quote-truncation-audit *args:
 validate-incoming-quotes *args:
     uv run python -m ai_gene_review.validation.incoming_quote_dependencies {{args}}
 
+# Example: just full-text-flag-allowlist scan
+#          just full-text-flag-allowlist prune
+# Count supported_by quotes flagged full_text_unavailable by grade, and maintain
+# conf/full_text_flag_allowlist.yaml, which only shrinks (issue #3125).
+[group('QC')]
+full-text-flag-allowlist *args:
+    uv run python -m ai_gene_review.validation.full_text_flag {{args}}
+
 # Example: just local-quote-baseline --prune
 #          just local-quote-baseline --report reports/local-quote-failures.yaml
 # Measure or shrink the baseline of known non-verbatim file:/Reactome: quotes
