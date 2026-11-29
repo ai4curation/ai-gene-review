@@ -9,7 +9,7 @@ and MuvB (DREAM) that represses most if not all cell cycle gene expression durin
 quiescence" [PMID:23842645].
 
 The direct promoter-binding row is supported by the NANOS1 promoter study:
-"ChIP experiments using antibodies targeting the dREAM complex components, E2F4,
+"experiments using antibodies targeting the dREAM complex components, E2F4,
 p107, and p130, confirmed that all three proteins bind directly to the promoter of
 NANOS1 (NOS1) in human fibroblasts" [PMID:25100735]. This supports
 promoter-specific chromatin binding through a p107-containing complex, not
