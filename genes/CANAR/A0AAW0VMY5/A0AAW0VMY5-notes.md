@@ -9,10 +9,11 @@ not yet assign a curated gene symbol to the entry and lists only ORF
 A0AAW0VMY5 is the C. auris UniProt entry that the fetched GOA and UniProt
 record place in PANTHER subfamily `PTHR23502:SF23`, FLUCONAZOLE RESISTANCE
 PROTEIN 1. The same local PANTHER member table places C. albicans `MDR1` and
-S. cerevisiae `FLR1` in `PTHR23502:SF23`, matching the Mdr1/Flr1 clade of MFS
-drug exporters. The review therefore treats A0AAW0VMY5 as the UniProt
-Mdr1-like counterpart and keeps the identifier caveat explicit rather than
-claiming UniProt has curated the `MDR1` symbol.
+S. cerevisiae `FLR1`, C. maltosa `CYHR`, and S. pombe `caf5` and `mfs1` in
+`PTHR23502:SF23`, matching an Mdr1/Flr1 clade of MFS drug exporters. The review
+therefore treats A0AAW0VMY5 as a UniProt Mdr1-like counterpart and keeps the
+identifier caveat explicit rather than claiming UniProt has curated the `MDR1`
+symbol.
 
 C. auris is absent from the current PAINT leaf-GAF inventory, so there are no
 GO_REF:0000033 IBA rows to review for this gene. `just paint-losses CANAR
@@ -51,20 +52,25 @@ the local UniProt record, and the local PANTHER subfamily member table.
   [PMID:30718246, "C. aurisCDR1 and MDR1 are more highly expressed among
   triazole-resistant clinical isolates of C. auris"].
 
+Toepfer et al. amplified `CauMDR1` from B11220 and the cached full text does
+not report a UniProt accession or B9J08 locus for that ORF. A0AAW0VMY5 is a
+B8441 WGS entry, so the review uses the B11220 CauMdr1 assays as Mdr1-subfamily
+context and not as direct support for `A0AAW0VMY5` rows or core functions.
+
 ## Review decisions
 
 - Keep plasma membrane based on the TreeGrafter source, the multipass MFS
-  architecture, and the surface efflux role inferred from recombinant
-  whole-cell efflux by the C. auris CauMdr1 ortholog.
+  architecture, and Mdr1/Flr1 subfamily placement.
 - Keep fluconazole transporter activity and fluconazole transport. This C.
   auris entry has no PAINT IBA row, but its PTHR23502:SF23 placement groups it
-  with C. albicans MDR1 and the cloned CauMdr1 efflux pump directly confers
-  short-tailed azole resistance.
+  with C. albicans MDR1 and S. cerevisiae FLR1.
 - Mark generic `GO:0016020` membrane as too general because the review retains
   plasma membrane.
 - Refine generic `GO:0022857` transmembrane transporter activity to
-  `GO:0015244` fluconazole transmembrane transporter activity; the row's own
-  TreeGrafter/PANTHER support already supplies that more precise descendant.
+  both `GO:0015244` fluconazole transmembrane transporter activity and
+  `GO:0042910` xenobiotic transmembrane transporter activity; the row's own
+  TreeGrafter/PANTHER support already supplies the fluconazole descendant, and
+  the Mdr1/Flr1 subfamily supports the broader xenobiotic activity.
 - Refine generic `GO:0055085` transmembrane transport to `GO:1990961`
   xenobiotic detoxification by transmembrane export across the plasma membrane,
   which this review also retains.
