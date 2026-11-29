@@ -29,13 +29,14 @@ records, and the open PMC manuscript of Zhang et al. 2008.
   merozoite surface"].
 - Boyle et al. 2014 found that GPI-anchored MSP2 and MSP4 enter newly invaded
   erythrocytes without detectable processing; MSP2 is then degraded within
-  10 min, whereas MSP4 persists for hours [PMID:24218484, "GPI-anchored
-  proteins MSP2 and MSP4 are carried into the erythrocyte without detectable
-  processing"].
-- Boyle et al. also found that anti-MSP2 antibodies were carried into invaded
-  erythrocytes for about 20 h and did not inhibit parasite development, arguing
-  against treating MSP2 itself as an experimentally established adhesin
-  [PMID:24218484, "anti-MSP2 antibodies did not inhibit invasion"].
+  10 min, whereas MSP4 persists for hours [PMID:24218484,
+  "(GPI)-anchored proteins MSP2 and MSP4 are carried into the erythrocyte
+  without detectable processing"].
+- Boyle et al. also reported that anti-MSP2 antibodies were carried into invaded
+  erythrocytes for about 20 h without necessarily blocking invasion. This is
+  compatible with UniProt's immune-evasion interpretation, so the stronger
+  evidence against asserting a concrete MSP2 adhesion process is the paper's own
+  statement that precise roles for merozoite surface proteins remain undefined.
 - Zhang et al. 2008 showed that recombinant MSP2 is mostly intrinsically
   disordered and that it associates with lipid micelles primarily through the
   conserved N-terminal region, not through the C-terminal GPI-anchored region.
@@ -45,16 +46,17 @@ records, and the open PMC manuscript of Zhang et al. 2008.
 - The plasma-membrane rows are true and were accepted. GO has no merozoite
   plasma-membrane child that would be more appropriate for this parasite-stage
   location.
-- The generic `GO:0016020 membrane` rows were refined to
-  `GO:0005886 plasma membrane`, because both the old direct evidence and the
-  InterPro MSA2-family signature point to a GPI-anchored merozoite surface
-  protein.
+- The direct generic `GO:0016020 membrane` row was refined to
+  `GO:0005886 plasma membrane`; the InterPro2GO row on the same term was
+  marked `TOO_GENERAL` because `GO:0005886` rows already make the supported
+  membrane explicit.
 - The review adds `GO:0009897 external side of plasma membrane` for the mature
   GPI-anchored surface pool.
-- `InterPro:IPR001136` maps the MSA2 family to `GO:0007155 cell adhesion`, but
-  the cited MSP2 literature leaves the protein's precise role unresolved and
-  does not identify a receptor or direct adhesion activity. The row is marked
-  over-annotated, and the review records a candidate InterPro2GO mapping defect.
+- `InterPro:IPR001136` maps the MSA2 family to `GO:0007155 cell adhesion`.
+  UniProt has a hedged attachment statement on P50498, but the accessible MSP2
+  literature here leaves the protein's precise role unresolved. The row is
+  marked over-annotated, and the review records a candidate InterPro2GO mapping
+  defect to check.
 
 ## PANTHER and PAINT follow-up
 
@@ -63,4 +65,5 @@ VEuPathDB survey. A useful upstream request would be to add a PANTHER family for
 the MSA2/MSP2 proteins or otherwise classify `InterPro:IPR001136` / Pfam
 `PF00985`; after classification, the plausible PAINT seed is external-side
 merozoite plasma-membrane localization for the GPI-anchored mature proteins. The
-current literature does not justify seeding cell adhesion from this family.
+current reviewed literature does not justify seeding cell adhesion from this
+family.
