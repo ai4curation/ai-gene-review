@@ -68,8 +68,10 @@ shuttle between the nucleus and the cytosol"].
 The GOA file contains many IntAct or AP-MS rows for bare `GO:0005515` protein
 binding. They include mechanistic regulators such as MDM2/MDMX, CABLES1, ITCH,
 YAP1, Aurora-A, RUNX2, NEDD4 and WWOX, but the bare term is still
-uninformative. The review removes each `GO:0005515` row separately while keeping
-the row-specific `supporting_entities`.
+uninformative. WWOX rows and the YAP1 WW-tandem row with mapped PPxY/WW-domain
+support are refined to `GO:0050699`; rows that only expose a broad physical
+association are removed row by row while retaining their row-specific
+`supporting_entities`.
 
 ## PANTHER
 
