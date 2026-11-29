@@ -47,6 +47,8 @@ PROCESS_CATEGORY_LABELS = {
     "actin_cytoskeleton": "actin/cytoskeleton/polarity/migration",
     "autophagy": "autophagy",
     "camp_pka": "cAMP/PKA signaling",
+    "cell_junction": "cell-cell junction/adhesion",
+    "hematopoietic_activation": "hematopoietic immune/platelet activation",
     "integrin_adhesion": "integrin/adhesion",
     "mapk": "MAPK/ERK/JNK signaling",
     "proliferation_cell_fate": "cell proliferation/fate",
@@ -70,7 +72,7 @@ CATEGORY_PATTERNS = {
         r"\baxon extension\b",
         r"\baxon guidance\b",
         r"\baxonogenesis\b",
-        r"\bdendrite morphogenesis\b",
+        r"\bdendrite (?:development|extension|morphogenesis)\b",
         r"\bfilopod",
         r"\bgrowth cone\b",
         r"\blamellipod",
@@ -90,6 +92,18 @@ CATEGORY_PATTERNS = {
         r"\bpexophagy\b",
     ),
     "camp_pka": (r"\bcamp/?pka\b", r"\bpka signal"),
+    "cell_junction": (
+        r"\badherens junction\b",
+        r"\bcell junction\b",
+        r"\bcell-cell adhesion\b",
+        r"\bcell-cell junction\b",
+    ),
+    "hematopoietic_activation": (
+        r"\bactivated t cell proliferation\b",
+        r"\bnatural killer cell activation\b",
+        r"\bnatural killer cell mediated cytotoxicity\b",
+        r"\bplatelet activation\b",
+    ),
     "integrin_adhesion": (
         r"\bintegrin\b",
         r"\bcell-matrix adhesion\b",
@@ -128,7 +142,7 @@ CATEGORY_PATTERNS = {
         r"\btorso signaling pathway\b",
     ),
     "septation_cytokinesis": (
-        r"\bcell division\b",
+        r"\bmitotic cell division\b",
         r"\bcontractile ring\b",
         r"\bcytokinesis\b",
         r"\bmitotic exit\b",
@@ -159,6 +173,7 @@ EXPECTED_CATEGORIES_BY_FAMILY = {
     "Cdc42": {
         "actin_cytoskeleton",
         "autophagy",
+        "cell_junction",
         "integrin_adhesion",
         "mapk",
         "septation_cytokinesis",
@@ -168,6 +183,8 @@ EXPECTED_CATEGORIES_BY_FAMILY = {
     "Rab": {"autophagy", "vesicle_traffic"},
     "Rac": {
         "actin_cytoskeleton",
+        "cell_junction",
+        "hematopoietic_activation",
         "integrin_adhesion",
         "mapk",
         "septation_cytokinesis",
@@ -179,6 +196,8 @@ EXPECTED_CATEGORIES_BY_FAMILY = {
     "Rap": {
         "actin_cytoskeleton",
         "autophagy",
+        "cell_junction",
+        "hematopoietic_activation",
         "integrin_adhesion",
         "mapk",
         "vesicle_traffic",
@@ -187,6 +206,8 @@ EXPECTED_CATEGORIES_BY_FAMILY = {
         "actin_cytoskeleton",
         "autophagy",
         "camp_pka",
+        "cell_junction",
+        "hematopoietic_activation",
         "integrin_adhesion",
         "mapk",
         "proliferation_cell_fate",
@@ -196,6 +217,7 @@ EXPECTED_CATEGORIES_BY_FAMILY = {
     },
     "Rho": {
         "actin_cytoskeleton",
+        "cell_junction",
         "integrin_adhesion",
         "mapk",
         "septation_cytokinesis",
@@ -212,25 +234,29 @@ STATIC_MAPPING_BY_FAMILY = {
     "ARF": "vesicle-mediated transport, Golgi traffic, secretion, or endocytosis",
     "Cdc42": (
         "actin cytoskeleton organization, polarity, autophagy, "
-        "adhesion, MAPK/TOR output, cytokinesis, or vesicle traffic"
+        "adhesion/junction remodeling, MAPK/TOR output, cytokinesis, "
+        "or vesicle traffic"
     ),
     "Rab": "vesicle-mediated transport, organelle localization, or autophagy",
     "Rac": (
-        "actin cytoskeleton organization, migration, adhesion, "
-        "MAPK/TOR output, or phagocytosis"
+        "actin cytoskeleton organization, migration, adhesion/junction "
+        "remodeling, immune-effector activation, MAPK/TOR output, "
+        "or phagocytosis"
     ),
     "Ral": "vesicle trafficking, exocytosis, or cytoskeleton organization",
     "Ran": "nucleocytoplasmic transport",
     "Rap": (
-        "integrin/adhesion signaling, MAPK-linked output, autophagy, or vesicle traffic"
+        "integrin or cell-cell adhesion signaling, immune/platelet activation, "
+        "MAPK-linked output, autophagy, or vesicle traffic"
     ),
     "Ras": (
         "MAPK/ERK, TOR/nutrient, cAMP/PKA, autophagy, polarity/adhesion, "
-        "receptor signaling, proliferation/fate, or vesicle-traffic output"
+        "junction remodeling, immune/platelet activation, receptor signaling, "
+        "proliferation/fate, or vesicle-traffic output"
     ),
     "Rho": (
-        "actin cytoskeleton organization, polarity, adhesion, MAPK/TOR output, "
-        "cytokinesis, or vesicle traffic"
+        "actin cytoskeleton organization, polarity, adhesion/junction remodeling, "
+        "MAPK/TOR output, cytokinesis, or vesicle traffic"
     ),
     "septation": "septation-initiation-network control of cytokinesis",
     "small_GTPase": "the specific Ras/Rab/Rho/Rac/Ran/Rap/Ral/ARF downstream process",
@@ -258,6 +284,8 @@ VALUE_LOSS_ROW_FIELDS = [
     "kept_non_target_bp_count",
     "likely_downstream_bp_count",
     "core_downstream_bp_count",
+    "strongest_likely_downstream_evidence_bucket",
+    "likely_downstream_evidence_buckets",
     "likely_downstream_categories",
     "likely_downstream_term_ids",
     "likely_downstream_labels",
@@ -271,6 +299,8 @@ PROCESS_TERM_FIELDS = [
     "term_label",
     "source",
     "review_action",
+    "evidence_type",
+    "evidence_bucket",
     "qualifier",
     "categories",
     "path",
@@ -312,6 +342,13 @@ BUCKET_ORDER = [
     "undecided",
     "new_target_proposal",
 ]
+COVERING_EVIDENCE_ORDER = [
+    "core_function",
+    "experimental",
+    "other",
+    "IBA",
+    "IEA",
+]
 
 
 @dataclass(frozen=True)
@@ -321,10 +358,17 @@ class ProcessTerm:
     source: str
     review_action: str
     qualifier: str
+    evidence_type: str
 
     @property
     def categories(self) -> tuple[str, ...]:
         return categorize_process(self.term_label)
+
+    @property
+    def evidence_bucket(self) -> str:
+        return (
+            evidence_bucket(self.evidence_type) if self.evidence_type else self.source
+        )
 
 
 def read_tsv(path: Path) -> list[dict[str, str]]:
@@ -381,31 +425,12 @@ def is_bp_annotation(ann: dict[str, object]) -> bool:
     return qualifier.startswith(BP_QUALIFIER_PREFIXES)
 
 
-def replacement_looks_like_process(term_label: str) -> bool:
-    if categorize_process(term_label):
-        return True
-    label = term_label.lower()
-    return any(
-        token in label
-        for token in (
-            "cascade",
-            "development",
-            "differentiation",
-            "localization",
-            "organization",
-            "process",
-            "regulation",
-            "response",
-            "signaling",
-            "transport",
-        )
-    )
-
-
 def load_bp_term_ids() -> set[str]:
     paths = sorted((REPO / "cache/enums").glob("gobiologicalprocessenum_*.csv"))
-    if not paths:
-        raise ValueError("No cached gobiologicalprocessenum_*.csv found")
+    if len(paths) != 1:
+        raise ValueError(
+            f"Expected one cached gobiologicalprocessenum_*.csv, found {len(paths)}"
+        )
     return read_ids(paths[0])
 
 
@@ -423,7 +448,9 @@ def assert_value_loss_family_maps_complete() -> None:
             )
 
 
-def sign_compatible(target_sign: str, process: ProcessTerm) -> bool:
+def sign_compatible(target_sign: str, role: str, process: ProcessTerm) -> bool:
+    if role in {"gap", "gdi"}:
+        return True
     if SIGN_INVERTIBLE_CATEGORIES.intersection(process.categories):
         return True
 
@@ -516,8 +543,9 @@ def add_process_term(
     source: str,
     action: str,
     qualifier: str = "",
+    evidence_type: str = "",
 ) -> None:
-    key = "\t".join((term_id, source, action, qualifier))
+    key = "\t".join((term_id, source, action, qualifier, evidence_type))
     process_terms.setdefault(
         key,
         ProcessTerm(
@@ -526,6 +554,7 @@ def add_process_term(
             source=source,
             review_action=action,
             qualifier=qualifier,
+            evidence_type=evidence_type,
         ),
     )
 
@@ -550,6 +579,7 @@ def collect_process_terms(
                 "reviewed_annotation",
                 action,
                 qualifier,
+                str(ann.get("evidence_type") or ""),
             )
 
         review_block = ann.get("review") or {}
@@ -562,7 +592,6 @@ def collect_process_terms(
                 replacement_id
                 and replacement_id in bp_terms
                 and replacement_id not in target_terms
-                and replacement_looks_like_process(replacement_label)
             ):
                 add_process_term(
                     process_terms,
@@ -570,6 +599,7 @@ def collect_process_terms(
                     replacement_label,
                     "modify_replacement",
                     action,
+                    evidence_type=str(ann.get("evidence_type") or ""),
                 )
 
     for core in review.get("core_functions") or []:
@@ -590,6 +620,7 @@ def collect_process_terms(
             term.source,
             term.term_id,
             term.review_action,
+            term.evidence_type,
             term.qualifier,
         ),
     )
@@ -612,8 +643,13 @@ def row_bucket(
         return "not_retained"
     if action == "UNDECIDED":
         return "undecided"
-    if action in {"PENDING", "TOO_GENERAL"}:
-        raise ValueError(f"{action} is not a resolved retained action")
+    if action == "PENDING":
+        raise ValueError("PENDING is not a reviewed action")
+    if action == "TOO_GENERAL":
+        raise ValueError(
+            "TOO_GENERAL target rows are true but intentionally superseded by "
+            "more-specific BP rows"
+        )
     if outside_replacements:
         return "explicit_downstream_replacement"
     if likely_terms:
@@ -639,9 +675,7 @@ def outside_replacements(
     return [
         (term_id, label)
         for term_id, label in zip(ids, labels, strict=True)
-        if term_id in bp_terms
-        and term_id not in target_terms
-        and replacement_looks_like_process(label)
+        if term_id in bp_terms and term_id not in target_terms
     ]
 
 
@@ -654,8 +688,24 @@ def relevant_process_terms(
     return [
         term
         for term in process_terms
-        if expected.intersection(term.categories) and sign_compatible(target_sign, term)
+        if expected.intersection(term.categories)
+        and sign_compatible(target_sign, row["role"], term)
     ]
+
+
+def covering_evidence_order(bucket: str) -> int:
+    try:
+        return COVERING_EVIDENCE_ORDER.index(bucket)
+    except ValueError:
+        return len(COVERING_EVIDENCE_ORDER)
+
+
+def strongest_covering_evidence_bucket(terms: list[ProcessTerm]) -> str:
+    buckets = sorted(
+        {term.evidence_bucket for term in terms},
+        key=covering_evidence_order,
+    )
+    return buckets[0] if buckets else ""
 
 
 def process_term_rows(
@@ -674,6 +724,8 @@ def process_term_rows(
                     "term_label": term.term_label,
                     "source": term.source,
                     "review_action": term.review_action,
+                    "evidence_type": term.evidence_type,
+                    "evidence_bucket": term.evidence_bucket,
                     "qualifier": term.qualifier,
                     "categories": unique_join(term.categories),
                     "path": path,
@@ -727,6 +779,10 @@ def collect_value_loss_rows(
         )
         replacements = outside_replacements(row, target_ids, bp_terms)
         core_terms = [term for term in likely_terms if term.source == "core_function"]
+        covering_evidence_buckets = sorted(
+            {term.evidence_bucket for term in likely_terms},
+            key=covering_evidence_order,
+        )
         bucket = row_bucket(row, replacements, likely_terms, process_terms)
 
         value_rows.append(
@@ -756,6 +812,12 @@ def collect_value_loss_rows(
                 "kept_non_target_bp_count": str(len(process_terms)),
                 "likely_downstream_bp_count": str(len(likely_terms)),
                 "core_downstream_bp_count": str(len(core_terms)),
+                "strongest_likely_downstream_evidence_bucket": (
+                    strongest_covering_evidence_bucket(likely_terms)
+                ),
+                "likely_downstream_evidence_buckets": unique_join(
+                    covering_evidence_buckets
+                ),
                 "likely_downstream_categories": unique_join(categories),
                 "likely_downstream_term_ids": unique_join(
                     term.term_id for term in likely_terms
@@ -900,6 +962,38 @@ def format_categories(categories: Iterable[str]) -> str:
     return "; ".join(PROCESS_CATEGORY_LABELS[category] for category in categories)
 
 
+def covering_evidence_table_rows(
+    rows: list[dict[str, str]], covering_buckets: list[str]
+) -> list[list[object]]:
+    target_buckets = ["experimental", "other", "IBA", "IEA"]
+    counts = Counter(
+        (
+            row["evidence_bucket"],
+            row["strongest_likely_downstream_evidence_bucket"],
+        )
+        for row in rows
+    )
+    return [
+        [target_bucket]
+        + [
+            counts[(target_bucket, covering_bucket)]
+            for covering_bucket in covering_buckets
+        ]
+        for target_bucket in target_buckets
+        if any(counts[(target_bucket, bucket)] for bucket in covering_buckets)
+    ]
+
+
+def covering_evidence_columns(rows: list[dict[str, str]]) -> list[str]:
+    return [
+        bucket
+        for bucket in COVERING_EVIDENCE_ORDER
+        if any(
+            row["strongest_likely_downstream_evidence_bucket"] == bucket for row in rows
+        )
+    ]
+
+
 def family_mapping_rows(rows: list[dict[str, str]]) -> list[list[object]]:
     family_index = {family: index for index, family in enumerate(FAMILY_ORDER)}
     labels_by_family_category: dict[tuple[str, str], Counter[str]] = defaultdict(
@@ -988,7 +1082,9 @@ def write_summary(rows: list[dict[str, str]]) -> None:
         "Generated by `value_loss.py` from local reviewed GO:0007264-branch "
         "rows. The downstream-process categories are label heuristics used "
         "for triage; a matching process on the same gene is evidence that "
-        "the target row may be redundant, not proof that it is.",
+        "the target row may be redundant, not proof that it is. Conversely, "
+        "absence of a category match is a lead to inspect, not proof that the "
+        "target row is unique.",
         "",
         "## Snapshot",
         "",
@@ -1015,6 +1111,25 @@ def write_summary(rows: list[dict[str, str]]) -> None:
             for row in bucket_rows
         ],
     )
+
+    covering_columns = covering_evidence_columns(likely)
+    if covering_columns:
+        covering_rows = covering_evidence_table_rows(likely, covering_columns)
+        lines += [
+            "",
+            "## Likely Downstream Coverage by Evidence",
+            "",
+            "The `likely_downstream_present` bucket uses same-gene coverage only; "
+            "it does not require the covering downstream row to have the same "
+            "evidence strength or to be a core-function row. This table splits "
+            "those rows by target-row evidence bucket and the strongest covering "
+            "evidence on the same gene.",
+            "",
+        ]
+        lines += markdown_table(
+            ["Target evidence"] + covering_columns,
+            covering_rows,
+        )
 
     lines += [
         "",
@@ -1072,8 +1187,9 @@ def write_summary(rows: list[dict[str, str]]) -> None:
         "The highest-value buckets are rows where the only reviewed same-gene "
         "replacement is still another target-branch term, or where the same "
         "gene has a role MF such as GEF/GAP activity but no likely actin, "
-        "vesicle-traffic, nucleocytoplasmic-transport, TOR, MAPK, or cAMP/PKA "
-        "process term. Removing these rows without a downstream mapping would "
+        "cell-junction, immune/platelet, vesicle-traffic, "
+        "nucleocytoplasmic-transport, TOR, MAPK, or cAMP/PKA process term. "
+        "Removing these rows without a downstream mapping would "
         "turn a process-level switch statement into only a molecular-function "
         "statement.",
         "",
@@ -1084,13 +1200,14 @@ def write_summary(rows: list[dict[str, str]]) -> None:
     no_other_bp_rows = [
         row for row in retained if row["value_loss_bucket"] == "no_other_bp"
     ]
-    if no_non_target_bp and not no_other_bp_rows:
+    target_branch_without_non_target = len(no_non_target_bp) - len(no_other_bp_rows)
+    if target_branch_without_non_target:
         lines += [
             "",
-            f"The {len(no_non_target_bp)} retained rows with no kept/proposed "
-            "non-target BP are still `MODIFY` rows with a target-branch "
-            "replacement, so they fall under `target_branch_refinement` "
-            "rather than `no_other_bp`.",
+            f"{target_branch_without_non_target} of the {len(no_non_target_bp)} "
+            "retained rows with no kept/proposed non-target BP are `MODIFY` "
+            "rows with a target-branch replacement, so they fall under "
+            "`target_branch_refinement` rather than `no_other_bp`.",
         ]
 
     (OUT / "local_value_loss_analysis.md").write_text("\n".join(lines) + "\n")
