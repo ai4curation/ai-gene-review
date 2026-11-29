@@ -31,5 +31,5 @@ site of RBL2 action.
 Bare GO:0005515 protein-binding rows were removed uniformly, including viral,
 phosphatase, PML/TBX2, LIN54 and E4F1 interactions, because the term itself is
 the generic protein-binding root. The PMID:10869426 visible abstract explicitly
-distinguishes pRB from p107/p130 for p120E4F binding, but no wrong-gene source
-defect is needed for a GO:0005515 row that is already removed by policy.
+distinguishes pRB from p107/p130 for p120E4F binding, so the E4F1 row is also
+flagged as a wrong-gene source defect against GO_Central.
