@@ -32,8 +32,8 @@ remain non-core in this review.
 
 The mechanobiology-specific step is force-dependent activation of the latent
 complex. The cell-surface GARP paper showed [PMID:22278742, ABSTRACT,
-"Integrin alpha(V)beta(6) and to a lesser extent alpha(V)beta(8) are able to
-activate TGFbeta from the GARP-proTGFbeta1 complex."] UniProt's curated DOMAIN
+"Integrin α(V)β(6) and to a lesser extent α(V)β(8) are able to activate
+TGFβ from the GARP-proTGFβ1 complex."] UniProt's curated DOMAIN
 text summarizes the mechanical requirement for latent-complex opening:
 [file:human/TGFB1/TGFB1-uniprot.txt, CC:DOMAIN, "Activation by integrin requires
 force application by the actin cytoskeleton, which is resisted by the 'milieu
@@ -45,5 +45,5 @@ held by LTBP/GARP/NRROS plus alphaV integrins -> release of active TGF-beta-1 ->
 TGF-beta receptor and SMAD signaling -> fibroblast activation, matrix gene
 expression, and ECM deposition. The force-transducing receptors and tethers do
 the mechanical activation; TGFB1 supplies the latent ligand and active cytokine.
-The existing `GO:0050896` cellular response to mechanical stimulus row therefore
+The existing `GO:0071260` cellular response to mechanical stimulus row therefore
 stays non-core, and no direct `detection of mechanical stimulus` term is added.
