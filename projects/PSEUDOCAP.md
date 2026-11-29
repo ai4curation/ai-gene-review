@@ -43,8 +43,8 @@ below), written up in [`PSEUDOCAP/defects/`](PSEUDOCAP/defects/PSEUDOCAP.md).
 Tier 2, the 289 proteins whose node terms have other seeds as well, is now
 reviewed too, and complete as of 2026-11-29: 289 of 289 genes, 342 seedings and
 43,061 leaf IBAs. There most seeds hold and most nodes stand on their other
-seeds, but the reviews still
-record 156 PseudoCAP defects and 41 for PAINT, including eleven seed rows that
+seeds, but the reviews still record 156 PseudoCAP defects and 41 for PAINT,
+including eleven seed rows that
 describe a different gene or organism and a pair of choline transporters whose
 annotations are swapped. Across all PAO1 reviews the reports now hold 308
 PseudoCAP, 120 PAINT/GO Central, 30 UniProt, 9 InterPro, 2 GOA at EBI and 1
@@ -603,7 +603,7 @@ rpoS's RNA polymerase activity).
   start sites that truncate a DNA-binding domain, a signal peptide, or the 18
   residues an active BetT1 needs.
 
-### Completed since (tier 2)
+### The last three tier-2 genes, and the algC audit
 
 This section listed PA0681 (HxcT), PA0685 (HxcQ) and xqhA as fetched but
 unreviewed, their draft having been stopped by a safety classifier. All three now
@@ -626,9 +626,12 @@ AlgC's phosphomannomutase activity is directly assayed on the purified enzyme in
 PMID:8050998 (Km for mannose 1-phosphate 17 uM, kcat 1350 min-1, Mg2+ required for
 maximal activity), so the row's assertion holds whatever that one paper measured.
 What the audit raised is the narrower question of whether PMID:22513190 supports an
-IMP code for that term, and the review neither files nor refuses a
-`WRONG_EVIDENCE_CODE` on it. That question is open, and it is about the code rather
-than the activity.
+IMP code for that term, and the review does not leave that untouched: its `reason`
+makes the audit's own observation, that "the paper does not itself assay enzyme
+activity, so the IMP is weaker than the IDA evidence", and then defers rather than
+filing a `WRONG_EVIDENCE_CODE`. So this is a reasoned deferral, not a gap -- the
+code question is recorded as not worth a defect, without a verdict on the code
+itself, and it is about the code rather than the activity.
 
 
 ## Tier 3: experimental rows that are not seeds
@@ -677,8 +680,8 @@ five review-less `genes/PSEAE` folders was a group member, is now moot: every on
 the 520 `genes/PSEAE` folders carries a review (checked 2026-11-29 against
 `main`). They are still worth re-reading as groups, because a shared claim
 reviewed gene by gene is where parallel batches drifted apart in tier 2. The
-widest spans are
-`GO:0004129` across the eight cbb3 subunits and `GO:0015385` from PMID:16030218
+widest spans are `GO:0004129` across the eight cbb3 subunits and `GO:0015385`
+from PMID:16030218
 across PA1054-PA1059; `GO:0016987` from PMID:18086184 reaches five genes, and
 `GO:0015562` on opmQ/pvdR/pvdT is only three but carries three separate
 references for the same term.
