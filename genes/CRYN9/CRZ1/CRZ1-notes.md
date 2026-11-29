@@ -7,8 +7,8 @@
   phenotype.
 - No provider `CRZ1-deep-research-*.md` file was present. This review used the
   fetched GOA/UniProt files plus the cached primary references seeded from GOA;
-  the only manual upstream concern recorded is the UniProt nucleus row citing
-  Pianalto et al. 2019.
+  no PAINT IBA row is available for C. neoformans H99 CRZ1, so the review rests
+  on primary papers, UniProt, TreeGrafter and ARBA evidence.
 - Lev et al. treated CNAG_00156 as a bona fide CRZ1 ortholog and showed by yeast
   two-hybrid that C. neoformans Cna1 and Crz1 interact
   [PMID:23251520, "demonstrating direct interaction between C. neoformans Cna1
@@ -54,10 +54,8 @@
   factors related to transmigration"]. This was enough to keep UniProt's host
   traversal row as non-core, but not enough to treat blood-brain-barrier
   traversal as CRZ1's core function.
-- The Pianalto et al. caspofungin-tolerance paper was already cached on `main`
-  and has full text. It discusses CRZ1 as the known calcineurin-regulated
-  transcription factor in C. neoformans, but the localization experiment
-  created in that paper assayed the beta-1,3-glucan-synthase components Fks1
-  and Rho1 rather than CRZ1 [PMID:31266771, "the Fks1 catalytic subunit and the
-  Rho1 regulatory subunit"]. The term in UniProt's EXP nucleus row is correct,
-  but that row should be checked for a reference mismatch.
+- Pianalto et al. directly assayed CRZ1 under caspofungin stress in the cached
+  full text: Crz1-mCherry was cytosolic without drug and localized to the
+  nucleus after 45 min in 15 ug/ml caspofungin. The paper later assayed Fks1
+  and Rho1 localization in a separate experiment, but UniProt's EXP nucleus row
+  citing PMID:31266771 is correctly referenced.
