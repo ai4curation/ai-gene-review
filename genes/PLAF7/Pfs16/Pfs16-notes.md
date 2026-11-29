@@ -45,12 +45,16 @@ full-text Pfs16 mosquito-midgut papers.
   compartment, reduced gametocyte production, and gave a preliminary male
   exflagellation defect [PMID:14698439, "Preliminary observation also suggested
   impaired ability of male gametocytes to exflagellate in vitro."].
-- The exflagellation phenotype is real enough to record as an open lead but too
-  indirect for `GO:0048232 male gamete generation`: the knockout acts before
-  most parasites become gametocytes, and the small number of gametocytes that
-  did form were described as normal by the abstract [PMID:14698439,
-  "although the small number of gametocytes produced appeared to be normal by
-  molecular and phenotypic evidences."].
+- UniProt curates Pfs16 as involved in male gametogenesis and required for
+  exflagellation, but the exflagellation phenotype is real enough to record as
+  an open lead rather than enough to keep `GO:0048232 male gamete generation`:
+  the quantified phenotype was reduced gametocyte production across both sexes,
+  the few gametocytes that did form were described as normal by the abstract,
+  the 16ko clones retained a truncated Pfs16-reactive protein, and the authors
+  concluded that Pfs16 may be required for optimal sexual-stage output rather
+  than being essential for sexual development [PMID:14698439, "Pfs16 does not
+  appear to be essential for sexual development, instead may be required for
+  optimal production of sexual parasites."].
 - Niu et al. found recombinant Pfs16 in a screen for sexual-stage P. falciparum
   proteins that bind the blood-fed mosquito midgut and showed that anti-Pfs16
   polyclonal antibody inhibits P. falciparum transmission to A. gambiae
@@ -63,6 +67,10 @@ full-text Pfs16 mosquito-midgut papers.
   blood-fed mosquitoes and reduces oocyst burden [PMID:37196765, "Further
   analysis revealed that Pfs16 reduced the activity of mosquito midgut caspase
   3/7, a key enzyme in the mosquito Jun-N-terminal kinase immune pathway."].
+- Ramelow et al. proposed that Pfs16 reaches the mosquito midgut epithelium in
+  shed PVM remains, but they presented that route as plausible based on the
+  known PVM-whorl biology and a summary model rather than by directly following
+  endogenous Pfs16 from gamete egress through the peritrophic matrix.
 
 ## P. berghei ortholog
 
