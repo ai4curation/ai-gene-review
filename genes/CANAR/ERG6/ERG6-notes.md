@@ -14,6 +14,16 @@
   retained the ERG6YY98V* indel but acquired a second frameshift at codon 98,
   yielding a full-length ERG6RYY97LVS transcript and restored amphotericin B
   susceptibility.
+- The ERG6YY98V* sterol profile is diagnostic for loss of sterol
+  24-C-methyltransferase activity, not just a generic late ergosterol-pathway
+  block: Rybak et al. reported loss of ergosta-type sterols and accumulation of
+  unmethylated cholesta-type sterols, with cholesta-5,7,24-trienol as the most
+  abundant sterol in the ERG6YY98V* samples.
+- Orthologous S. cerevisiae Erg6 evidence supports both ER and lipid-droplet
+  localization. The C. auris review keeps the propagated ER row and demotes the
+  lipid-droplet row to non-core because late ergosterol-pathway enzymes are
+  expected to act at the ER, but no native C. auris experiment has resolved the
+  Erg6 catalytic pool between those compartments.
 - Targeted searches of the cached C. auris ERG6 paper found no direct C. auris
   Erg6 localization or self-association assay. Queries covered ERG6-GFP, Erg6
   localization, lipid droplet, endoplasmic reticulum, fractionation,
