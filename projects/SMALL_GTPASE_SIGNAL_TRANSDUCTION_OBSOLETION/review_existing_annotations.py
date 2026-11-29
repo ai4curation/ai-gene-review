@@ -407,7 +407,7 @@ def action_matrix(
 
 
 def replacement_summary_rows(
-    replacement_rows: list[dict[str, str]]
+    replacement_rows: list[dict[str, str]],
 ) -> list[list[object]]:
     counts = Counter(
         (
@@ -425,7 +425,7 @@ def replacement_summary_rows(
 
 
 def outside_replacement_rows(
-    replacement_rows: list[dict[str, str]]
+    replacement_rows: list[dict[str, str]],
 ) -> list[list[object]]:
     counts = Counter(
         (
@@ -592,13 +592,12 @@ def write_summary_md(
         ],
     )
 
-    (OUT / "local_value_loss_summary.md").write_text("\n".join(lines) + "\n")
+    (OUT / "local_review_summary.md").write_text("\n".join(lines) + "\n")
 
 
 def main() -> None:
     target_terms = {
-        row["term_id"]: row["term_label"]
-        for row in read_tsv(OUT / "target_terms.tsv")
+        row["term_id"]: row["term_label"] for row in read_tsv(OUT / "target_terms.tsv")
     }
     assert_family_map_matches_target_terms(target_terms)
     local_rows = read_tsv(OUT / "local_review_actions.tsv")
@@ -618,8 +617,7 @@ def main() -> None:
         OUT / "local_review_counts_by_family_role_action.tsv",
         ordered_counter_rows(
             Counter(
-                (row["term_family"], row["role"], row["action"])
-                for row in detail_rows
+                (row["term_family"], row["role"], row["action"]) for row in detail_rows
             ),
             len(detail_rows),
         ),
