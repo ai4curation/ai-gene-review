@@ -8,6 +8,7 @@ uv run python 02_structure_inventory.py
 uv run python 03_variant_placement.py
 uv run python 04_helicase_closure_and_af.py
 uv run python 05_hel2i_allele_split.py
+uv run python 06_check_results_table.py   # asserts the table below matches the TSV
 ```
 
 (run from this folder; `data/` is git-ignored and recreated by `01_fetch_data.py`; `variants.yaml` is the only hand-written input and holds variant names and their sources). Data retrieved 2026-11-26.
@@ -60,7 +61,7 @@ PDB 5E3H is human RIG-I (residues 232-925) with double-stranded RNA and ADP-BeF3
 
 | Position | min to CARD2 (4A2W, chain A / chain B) | min to CARD-helicase linker (A / B) | median min to RNA | reading |
 |---|---|---|---|---|
-| Arg109 (CARD2) | 4.97 / 4.86 (within CARD2) | 7.42 / 7.31 | not in these structures | the dominant CARD2-side anchor: 50 atom pairs within 4.5 A of Hel2i at 2.43 A in chain A and 52 at 2.40 A in chain B, in both copies more than three times the next residue (`results/duck_card_anchor_ranking.tsv`) |
+| Arg109 (CARD2) | 4.97 / 4.93 (within CARD2) | 7.42 / 7.41 | not in these structures | the dominant CARD2-side anchor: 50 atom pairs within 4.5 A of Hel2i at 2.43 A in chain A and 52 at 2.40 A in chain B, in both copies more than three times the next residue (`results/duck_card_anchor_ranking.tsv`) |
 | Glu510 | 10.17 / 10.19 | 2.97 / 3.07 | 3.10 (2.26-8.61) | a direct RNA reader; too far from CARD2 to act on the interface itself |
 | Gln517 | 4.44 / 4.36 | 3.55 / 3.24 | 7.53 (6.66-10.94) | the only one of the three that reaches CARD2, and the weakest member of that interface; not an RNA contact |
 | Asp550 | 8.31 / 8.36 | 3.99 / 3.95 | 6.61 (5.85-14.84) | touches neither CARD2 nor RNA; packs against the linker and inside the Hel2i fold, so its effect must be indirect |
