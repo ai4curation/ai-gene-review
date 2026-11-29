@@ -35,12 +35,24 @@ mutations in PyrE at locus G119 was proven by both olorofim inhibition assay of
 mutant recombinant DHODH and by introducing the PyrE G119C mutation directly in
 A. fumigatus."].
 
-I searched the local repository for `DHODH`, `dihydroorotate`, `PyrE`, `pyrE`,
-`AFUA_2G11010`, `Afu2g11010`, `Q4X169`, `olorofim`, and `F901318` before
-starting and found no existing fungal DHODH gene review. PubMed queries for
-`Aspergillus fumigatus DHODH`, `olorofim dihydroorotate dehydrogenase`, and
-`F901318 dihydroorotate dehydrogenase` found the primary mechanism and
-resistance papers cited above plus broader susceptibility papers. I did not find
-a direct endogenous subcellular-localization paper for A. fumigatus PyrE, so the
+The Buil PyrE numbering aligns with Q4X169 at residue level: Q4X169 residues
+111-120 are `DAEEAHHIGV`, placing H116 and G119 in the same local context as
+the H116 outlier and G119 hotspot in the Buil study. The Buil mutagenesis primer
+altered the wild-type `GGT` in `CGCATCATATTxyzGTGGAAGCTCT` [PMID:35109772 "The
+sequence of xyz (GGT in wild type) was: GTT for G119V; GCT for G119A; AGT for
+G119S; TGT for G119C."], and `ATT-GGT-GTG-GAA-GCT-CT` translates across Q4X169
+I118-G119-V120-E121-A122-L123.
+
+My initial sparse-checkout search for `DHODH`, `dihydroorotate`, `PyrE`, `pyrE`,
+`AFUA_2G11010`, `Afu2g11010`, `Q4X169`, `olorofim`, and `F901318` did not see
+the existing human `DHODH`, Schizosaccharomyces pombe `ura3`, Saccharomyces
+cerevisiae `URA1`, and Pseudomonas aeruginosa `pyrD` reviews, which all cover
+overlapping DHODH-family terms; the Q4X169 review now agrees with the three
+DHODH ortholog reviews by accepting GO:0006207 and refining the generic class-2
+activity to GO:0106430. PubMed queries for `Aspergillus fumigatus DHODH`,
+`olorofim dihydroorotate dehydrogenase`, and `F901318 dihydroorotate
+dehydrogenase` found the primary mechanism and resistance papers cited above
+plus broader susceptibility papers. I did not find a direct endogenous
+subcellular-localization paper for A. fumigatus PyrE, so the
 mitochondrial-inner-membrane placement rests on PAINT's eukaryotic class 2 DHODH
 node and class 2 DHODH biology.
