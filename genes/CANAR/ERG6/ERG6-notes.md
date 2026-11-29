@@ -10,6 +10,10 @@
   Cas9 allelic exchange showed that introducing the frameshift increased
   amphotericin B resistance, while restoring the wild-type B8441 ERG6 sequence
   restored amphotericin B susceptibility.
+- The same clinical series included an intragenic suppressor: Isolate 4
+  retained the ERG6YY98V* indel but acquired a second frameshift at codon 98,
+  yielding a full-length ERG6RYY97LVS transcript and restored amphotericin B
+  susceptibility.
 - Targeted searches of the cached C. auris ERG6 paper found no direct C. auris
   Erg6 localization or self-association assay. Queries covered ERG6-GFP, Erg6
   localization, lipid droplet, endoplasmic reticulum, fractionation,
