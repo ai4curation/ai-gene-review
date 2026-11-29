@@ -1,6 +1,9 @@
 #!/usr/bin/env python
 """Per-allele test of the Hel2i mechanism: does each position touch CARD2, the linker, or the RNA?
 
+Both copies of RIG-I in the duck asymmetric unit (4A2W chains A and B) are measured separately, because
+the interface geometry differs slightly between them and a single copy would hide that.
+
 The earlier scripts reported contacts within a 4.5 A cutoff, which cannot distinguish "just outside
 the cutoff" from "far away". This one measures the actual minimum heavy-atom distances for the
 Hel2i disease positions (510, 517, 550) and the CARD2 position 109, to:
@@ -42,15 +45,15 @@ def main():
         hel2i = [res[h2d[h]][1] for h in range(s2, e2 + 1) if h in h2d]
         hel_atoms = [a for r in hel2i for a in r if a.element != "H"]
         ns = NeighborSearch(hel_atoms)
-        for h in list(range(1, 173)):
+        for h in list(range(1, REG["CARD2"][1] + 1)):
             if h not in h2d:
                 continue
             r = res[h2d[h]][1]
             n = sum(len(ns.search(a.coord, 4.5)) for a in r if a.element != "H")
             if n:
-                anchors[(h, seq[h - 1])] += n
+                anchors[(ch.id, h, seq[h - 1])] += n
                 d = mind(r, hel_atoms)
-                pairs_min[h] = min(pairs_min.get(h, 99), d)
+                pairs_min[(ch.id, h)] = min(pairs_min.get((ch.id, h), 99), d)
         for p in POS:
             if p not in h2d:
                 continue
@@ -63,7 +66,6 @@ def main():
                 atoms = [a for rr in part for a in rr if a.element != "H"]
                 row[f"min_dist_{name}_A"] = round(mind(r, atoms), 2) if atoms else ""
             rows.append(row)
-        break  # chain A is enough; both chains are the same protein
     # RNA distances across the ligand panel
     rna_d = collections.defaultdict(list)
     for pid in LIG:
@@ -87,9 +89,9 @@ def main():
         w = csv.DictWriter(f, list(rows[0]), delimiter="\t"); w.writeheader(); w.writerows(rows)
     with open(RES / "duck_card_anchor_ranking.tsv", "w", newline="") as f:
         w = csv.writer(f, delimiter="\t")
-        w.writerow(["human_position", "human_aa", "region", "atom_pairs_within_4.5A_of_Hel2i", "min_dist_to_Hel2i_A"])
-        for (h, aa), n in anchors.most_common():
-            w.writerow([h, aa, vp.region_of(h), n, round(pairs_min[h], 2)])
+        w.writerow(["chain_4A2W", "human_position", "human_aa", "region", "atom_pairs_within_4.5A_of_Hel2i", "min_dist_to_Hel2i_A"])
+        for (c, h, aa), n in anchors.most_common():
+            w.writerow([c, h, aa, vp.region_of(h), n, round(pairs_min[(c, h)], 2)])
     for r in rows:
         print(r)
     print("top interface anchors:", anchors.most_common(5))
