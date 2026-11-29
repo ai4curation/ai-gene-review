@@ -22,9 +22,10 @@ but in this case there is not even a PANTHER family on the UniProt record from w
 - The two negated `GO:0004308 exo-alpha-sialidase activity` rows are accepted. CyRPA has a six-bladed
   beta-propeller fold with distant similarity to sialidases, but both structure papers found that the
   catalytic features are missing and the recombinant protein lacks measurable sialidase activity.
-- The eight `GO:0005515 protein binding` rows are all removed as uninformative. The partner contacts are
-  real; they are the evidence that CyRPA bridges RH5 and Ripr, assembles the RH5-CyRPA-Ripr invasion
-  complex, and performs `GO:0140378 protein complex scaffold activity`.
+- Three co-immunoprecipitation or colocalisation-only `GO:0005515 protein binding` rows are removed as
+  uninformative. The five direct RH5/Ripr contact rows are modified to `GO:0140378 protein complex scaffold
+  activity`, because those papers show that CyRPA bridges RH5 and Ripr to assemble the RH5-CyRPA-Ripr
+  invasion complex.
 - The root `GO:0032991 protein-containing complex` row is modified to an NTR for `RH5-CyRPA-Ripr invasion
   complex`, reusing the term already proposed by the PLAF7 RH5 review.
 - All `GO:0044409 symbiont entry into host` rows are modified to `GO:0085017 entry into host cell by a
