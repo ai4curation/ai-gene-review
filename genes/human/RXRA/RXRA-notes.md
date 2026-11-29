@@ -8,6 +8,7 @@
 
 ## RXR family mechanism
 
+- The in-repo PTHR24083 family review identifies RXRA/RXRB/RXRG as the NR2B retinoid X receptor subgroup within the broader NR2 nuclear receptor PANTHER family.
 - UniProt annotates RXRA as a retinoic-acid receptor transcription factor: the RXRA record says that RXRA forms homo- or heterodimers with RARs, binds target response elements in response to all-trans or 9-cis retinoic acid, and that the high-affinity RXR ligand is 9-cis retinoic acid.
 - The PTHR24083 PAINT cache assigns PTN000638895 to the conserved nuclear-hormone-receptor functions GO:0005634, GO:0000978, GO:0004879, GO:0006357, and GO:0030154, and assigns the RXR/RAR child node PTN002786703 to GO:0090575, GO:0007399, GO:0045944, and GO:0048384.
 - UniProt places RXRA in the nucleus and cytoplasm, and notes that interaction with NR4A1 can translocate RXRA to mitochondria.

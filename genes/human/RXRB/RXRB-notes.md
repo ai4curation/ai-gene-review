@@ -8,6 +8,7 @@
 
 ## RXR family mechanism
 
+- The in-repo PTHR24083 family review identifies RXRA/RXRB/RXRG as the NR2B retinoid X receptor subgroup within the broader NR2 nuclear receptor PANTHER family.
 - UniProt annotates RXRB as a retinoic-acid receptor; the RXRB record says that retinoic-acid receptors bind as heterodimers to target response elements in response to all-trans or 9-cis retinoic acid and that RAR/RXR heterodimers bind to retinoic acid response elements.
 - The PTHR24083 PAINT cache assigns PTN000638895 to the conserved nuclear-hormone-receptor functions GO:0005634, GO:0000978, GO:0004879, GO:0006357, and GO:0030154, and assigns the RXR/RAR child node PTN002786703 to GO:0090575, GO:0007399, GO:0045944, and GO:0048384.
 - UniProt places RXRB in the nucleus and cytoplasm.
