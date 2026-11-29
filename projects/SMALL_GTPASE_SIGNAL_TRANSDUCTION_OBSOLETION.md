@@ -68,18 +68,27 @@ directory and commits only compact derived tables under
   assigned to each target row in this repo.
 - Local `interpro/panther/*/*-entries.csv` files supply PANTHER family and
   subfamily labels for role fallback.
+- `role_overrides.yaml` is reserved for hand-reviewed accession or symbol role
+  calls that cannot be recovered from a local MF row, a cached PANTHER label,
+  or an obvious symbol.
 
-Global role calls are intentionally conservative in this first inventory. The
-script classifies by local same-gene MF rows where the gene is reviewed here,
-by locally cached PANTHER labels, by a small set of scaffold symbols, and by
-obvious GTPase/GEF/GAP/GDI symbol prefixes; rows that cannot be safely
-classified stay in `other`.
+Global role calls are provisional. The script classifies by local same-gene MF
+rows where the gene is reviewed here, by locally cached PANTHER labels, by
+`role_overrides.yaml`, and then by obvious GTPase/GEF/GAP/GDI/scaffold/effector
+symbol patterns. Rows that cannot be safely classified stay in `other`, and
+`effector` is currently only the residual `small GTPase binding` signal once a
+gene has not already been classified as a GEF, GAP, GDI, GTPase, or scaffold.
+The `quickgo_role_examples.tsv` sample should be audited before using the role
+axis for a policy decision.
 
 ### Current Footprint
 
-Run `inventory.py` for the current dated counts. The first pass found 33 exact
-target terms and hundreds of thousands of direct QuickGO rows, with the
-largest loads on the generic terms:
+The 2026-11-29 inventory found 485,615 direct, exact QuickGO rows to 33 target
+terms after excluding `NOT`-qualified rows. The branch is almost entirely
+mapping-driven: 477,178 rows (98.26%) are IEA, 6,031 (1.24%) are IBA, 932
+(0.19%) use experimental evidence codes, and 1,474 (0.30%) use other
+non-experimental codes such as TAS, ISO, or ISS. The largest direct term loads
+are:
 
 - `GO:0007264 small GTPase-mediated signal transduction`
 - `GO:0007265 Ras protein signal transduction`
@@ -87,10 +96,16 @@ largest loads on the generic terms:
 - `GO:0051056 regulation of small GTPase mediated signal transduction`
 - `GO:0032012 regulation of ARF protein signal transduction`
 
-The local cached GOA sample was much smaller but already broad enough to show
-reviewed precedent: roughly 410 exact rows across roughly 200 gene directories
-before the script joins review decisions and `NEW` proposals from the YAML
-files.
+The clearest per-term anomaly is `GO:0032012 regulation of ARF protein signal
+transduction`: it has 49,393 direct rows, whereas `GO:0032011 ARF protein
+signal transduction`, the process it regulates, has only 17. The top source is
+`InterPro`/`GO_REF:0000002` with 39,988 rows, followed by `UniProt`
+`GO_REF:0000120` with 5,415 rows.
+
+The local cached GOA sample is much smaller: 410 exact rows across 198 gene
+directories. The reviewed YAML footprint has 404 existing rows plus 18 `NEW`
+proposals across 210 gene directories, because a few rows have drifted between
+the last fetch and the current review state.
 
 ## Value-Loss Questions
 
@@ -105,11 +120,12 @@ lost if the row vanished:
 | Ras/Ral/Rap/Rheb/Rag | named kinase/TOR/integrin cascades where known | RS-2 suggests the GEF belongs in the pathway it activates | TSC2/RALGAPA1 is the key open pattern for GAPs | many rows may be ordinary downstream kinase or scaffold activities rather than a GTPase pathway |
 | Septation initiation signaling | spindle pole body/septation initiation network process | check Schizosaccharomyces-specific switch terms | check whether GAP rows carry process information beyond SIN regulation | likely model as the mitotic exit/septation network rather than a GTPase family pathway |
 
-The probable value-loss cases to pull out of the inventory are:
+The next value-loss pass needs to pull out:
 
-- genes whose only BP annotation is a small-GTPase term;
-- experimental rows assigned directly to a family term with no more specific
-  process row on the same gene;
+- genes whose only BP annotation in a same-source snapshot is a small-GTPase
+  term;
+- the 932 experimental rows assigned directly to a family term, especially
+  rows with no more specific process on the same gene;
 - GAP/GDI rows that have the small-GTPase cycle process but no downstream
   process annotation;
 - Reactome TAS rows where the event identifies a more specific process than
@@ -157,20 +173,21 @@ only experimental support says "this GEF/GAP acts on this GTPase".
 ## Draft Comment For go-ontology#20864
 
 > We have started a repo-side impact inventory for `GO:0007264` and the
-> family/regulation terms. The first exact QuickGO counts show that the branch
-> is dominated by direct annotations to the generic parent and to Ras/Rho/ARF
-> regulation terms, while the local AI Gene Review corpus already contains
-> reviewed examples across GTPases, GEFs, GAPs, and effectors. The rows most
-> likely to lose information are not the GTPases themselves - they often have
-> `GTPase activity` plus a downstream process - but GAP/GDI and
-> effector/scaffold rows whose only BP is a family-level "protein signal
-> transduction" term. We are separating the cases where a specific downstream
-> process is already present from cases where the term is acting as a
-> placeholder for "this protein is in the Rab/Rho/Ras switch". A simple blanket
-> mapping of GAPs to negative regulation appears risky for vesicle-trafficking
-> switches, because hydrolysis can be part of completing or recycling a route
-> rather than opposing it. We will post the table of term x role counts and
-> value-loss examples when the inventory is stable.
+> family/regulation terms. The first exact QuickGO counts found 485,615 direct
+> rows across 33 target terms after excluding `NOT` rows; 477,178 of those
+> (98.26%) are IEA, while 932 (0.19%) are experimental. The largest direct
+> source groups are InterPro2GO, TreeGrafter, and UniProt mappings, so most of
+> the impact is mapping maintenance rather than curator-authored experimental
+> row triage. One striking asymmetry is ARF: `GO:0032012 regulation of ARF
+> protein signal transduction` has 49,393 direct rows, while
+> `GO:0032011 ARF protein signal transduction` has only 17. We are now
+> separating the cases where a specific downstream process is already present
+> from cases where the term is acting as a placeholder for "this protein is in
+> the Rab/Rho/Ras switch". A simple blanket mapping of GAPs to negative
+> regulation appears risky for vesicle-trafficking switches, because hydrolysis
+> can be part of completing or recycling a route rather than opposing it. We
+> will post term-by-source counts and value-loss examples when the inventory is
+> stable.
 
 ## Open Questions
 

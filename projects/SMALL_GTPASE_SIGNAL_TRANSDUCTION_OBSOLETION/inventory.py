@@ -58,6 +58,7 @@ DOWNLOAD_FIELDS = [
 ]
 
 GOA_FIELDS = [
+    "GENE PRODUCT DB",
     "GENE PRODUCT ID",
     "SYMBOL",
     "QUALIFIER",
@@ -82,6 +83,35 @@ TARGET_TERM_FIELDS = [
 
 COUNT_FIELDS = ["key", "count", "share"]
 TERM_COUNT_FIELDS = ["term_id", "term_label", "target_set", "count", "share"]
+ASSIGNED_BY_EVIDENCE_FIELDS = [
+    "assigned_by",
+    "evidence_code",
+    "evidence_bucket",
+    "count",
+    "share",
+]
+MAPPING_SOURCE_FIELDS = [
+    "term_id",
+    "term_label",
+    "reference",
+    "assigned_by",
+    "evidence_code",
+    "count",
+    "share",
+]
+TERM_TAXON_FIELDS = ["term_id", "term_label", "taxon_id", "count", "share"]
+ROLE_EXAMPLE_FIELDS = [
+    "role",
+    "role_source",
+    "gene_product_id",
+    "symbol",
+    "term_id",
+    "term_label",
+    "evidence_code",
+    "assigned_by",
+    "reference",
+    "taxon_id",
+]
 LOCAL_REVIEW_FIELDS = [
     "organism",
     "gene",
@@ -100,6 +130,19 @@ LOCAL_REVIEW_FIELDS = [
 
 
 ROLE_PRIORITY = ["gtpase", "gef", "gap", "gdi", "effector", "scaffold", "other"]
+EXPERIMENTAL_EVIDENCE_CODES = {
+    "EXP",
+    "IDA",
+    "IPI",
+    "IMP",
+    "IGI",
+    "IEP",
+    "HTP",
+    "HDA",
+    "HMP",
+    "HGI",
+    "HEP",
+}
 MF_ROLE_ROOTS = {
     "gtpase": ("GO:0003924", "GO:0003925"),
     "gef": ("GO:0005085",),
@@ -128,6 +171,9 @@ SCAFFOLD_SYMBOLS = {
     "SHC2",
     "SHC3",
     "SHC4",
+    "DEPDC5",
+    "NPRL2",
+    "NPRL3",
 }
 
 
@@ -157,7 +203,7 @@ def term_descendants(root: str) -> set[str]:
     )
     results = data.get("results") or []
     if not results:
-        return {root}
+        raise RuntimeError(f"QuickGO returned no ontology results for {root}")
     return set(results[0].get("descendants") or []) | {root}
 
 
@@ -204,10 +250,26 @@ def cache_path(term_id: str) -> Path:
     return CACHE / "quickgo" / f"{term_id.replace(':', '_')}.tsv"
 
 
+def cache_meta_path(term_id: str) -> Path:
+    return cache_path(term_id).with_suffix(".json")
+
+
+def quickgo_hit_count(term_id: str) -> int:
+    data = quickgo_json(
+        "annotation/search",
+        {"goId": term_id, "goUsage": "exact", "limit": "1"},
+    )
+    if "numberOfHits" not in data:
+        raise RuntimeError(f"QuickGO annotation count for {term_id} had no numberOfHits")
+    return int(data["numberOfHits"])
+
+
 def fetch_exact_rows(term_id: str) -> list[dict[str, str]]:
     path = cache_path(term_id)
+    meta_path = cache_meta_path(term_id)
     path.parent.mkdir(parents=True, exist_ok=True)
-    if not path.exists():
+    if not path.exists() or not meta_path.exists():
+        number_of_hits = quickgo_hit_count(term_id)
         params: list[tuple[str, str]] = [
             ("goId", term_id),
             ("goUsage", "exact"),
@@ -223,28 +285,73 @@ def fetch_exact_rows(term_id: str) -> list[dict[str, str]]:
         )
         with urllib.request.urlopen(req, timeout=600) as resp:
             path.write_bytes(resp.read())
+        meta_path.write_text(
+            json.dumps(
+                {
+                    "fetched_at": datetime.now(UTC).replace(microsecond=0).isoformat(),
+                    "number_of_hits": number_of_hits,
+                    "term_id": term_id,
+                },
+                indent=2,
+                sort_keys=True,
+            )
+            + "\n"
+        )
         time.sleep(0.25)
 
     with path.open(newline="") as fh:
-        return [normalize_goa_row(row) for row in csv.DictReader(fh, delimiter="\t")]
+        rows = [normalize_goa_row(row) for row in csv.DictReader(fh, delimiter="\t")]
+
+    meta = json.loads(meta_path.read_text())
+    if len(rows) != int(meta["number_of_hits"]):
+        raise RuntimeError(
+            f"QuickGO cache for {term_id} has {len(rows)} rows but "
+            f"QuickGO reported {meta['number_of_hits']}; delete {path} and rerun"
+        )
+    return [row for row in rows if not is_negated(row)]
+
+
+def evidence_bucket(code: str) -> str:
+    if code in {"IBA", "IEA"}:
+        return code
+    if code in EXPERIMENTAL_EVIDENCE_CODES:
+        return "experimental"
+    return "other"
+
+
+def is_negated(row: dict[str, str]) -> bool:
+    return "NOT" in {part.strip() for part in row.get("QUALIFIER", "").split("|")}
+
+
+def canonical_accession(db: str, accession: str) -> str:
+    accession = accession.strip()
+    db = db.strip()
+    if not accession:
+        return ""
+    if ":" in accession:
+        return accession
+    if db:
+        return f"{db}:{accession}"
+    return accession
 
 
 def normalize_goa_row(row: dict[str, str]) -> dict[str, str]:
     """Normalize QuickGO TSV rows and local GOA rows to the local header set."""
     aliases = {
-        "GENE PRODUCT ID": ("GENE PRODUCT ID", "GENE PRODUCT ID"),
-        "SYMBOL": ("SYMBOL", "SYMBOL"),
-        "QUALIFIER": ("QUALIFIER", "QUALIFIER"),
-        "GO TERM": ("GO TERM", "GO TERM"),
-        "GO NAME": ("GO NAME", "GO NAME"),
-        "GO ASPECT": ("GO ASPECT", "GO ASPECT"),
-        "ECO ID": ("ECO ID", "ECO ID"),
-        "GO EVIDENCE CODE": ("GO EVIDENCE CODE", "GO EVIDENCE CODE"),
-        "REFERENCE": ("REFERENCE", "REFERENCE"),
-        "WITH/FROM": ("WITH/FROM", "WITH/FROM"),
-        "TAXON ID": ("TAXON ID", "TAXON ID"),
-        "ASSIGNED BY": ("ASSIGNED BY", "ASSIGNED BY"),
-        "DATE": ("DATE", "DATE"),
+        "GENE PRODUCT DB": ("GENE PRODUCT DB", "geneProductDb"),
+        "GENE PRODUCT ID": ("GENE PRODUCT ID", "geneProductId"),
+        "SYMBOL": ("SYMBOL", "symbol"),
+        "QUALIFIER": ("QUALIFIER", "qualifier"),
+        "GO TERM": ("GO TERM", "goId"),
+        "GO NAME": ("GO NAME", "goName"),
+        "GO ASPECT": ("GO ASPECT", "goAspect"),
+        "ECO ID": ("ECO ID", "evidenceCode"),
+        "GO EVIDENCE CODE": ("GO EVIDENCE CODE", "goEvidence"),
+        "REFERENCE": ("REFERENCE", "reference"),
+        "WITH/FROM": ("WITH/FROM", "withFrom"),
+        "TAXON ID": ("TAXON ID", "taxonId"),
+        "ASSIGNED BY": ("ASSIGNED BY", "assignedBy"),
+        "DATE": ("DATE", "date"),
     }
     out = {field: "" for field in GOA_FIELDS}
     for field, keys in aliases.items():
@@ -252,24 +359,27 @@ def normalize_goa_row(row: dict[str, str]) -> dict[str, str]:
             if key in row:
                 out[field] = row.get(key) or ""
                 break
+    out["GENE PRODUCT ID"] = canonical_accession(
+        out["GENE PRODUCT DB"], out["GENE PRODUCT ID"]
+    )
     return out
 
 
 def read_role_overrides() -> dict[str, RoleCall]:
-    path = OUT / "role_overrides.tsv"
+    path = OUT / "role_overrides.yaml"
     overrides: dict[str, RoleCall] = {}
     if not path.exists():
         return overrides
-    with path.open(newline="") as fh:
-        for row in csv.DictReader(fh, delimiter="\t"):
-            role = (row.get("role") or "").strip()
-            if role not in ROLE_PRIORITY:
-                continue
-            call = RoleCall(role, "role_overrides.tsv")
-            for key in ("gene_product_id", "symbol"):
-                value = (row.get(key) or "").strip()
-                if value:
-                    overrides[value.upper()] = call
+    data = yaml.safe_load(path.read_text()) or {}
+    for row in data.get("overrides") or []:
+        role = (row.get("role") or "").strip()
+        if role not in ROLE_PRIORITY:
+            continue
+        call = RoleCall(role, "role_overrides.yaml")
+        for key in ("gene_product_id", "symbol"):
+            value = (row.get(key) or "").strip()
+            if value:
+                overrides[value.upper()] = call
     return overrides
 
 
@@ -299,13 +409,16 @@ def read_panther_roles() -> dict[str, RoleCall]:
 
 def role_from_text(text: str) -> str:
     text = text.upper()
-    if "GDP-DISSOCIATION" in text or re.search(r"\bGDI\b", text):
+    if (
+        "GDP-DISSOCIATION" in text
+        or re.search(r"\b(RABGDI|GDI)[A-Z0-9_-]*\b", text)
+    ):
         return "gdi"
     if (
         "GUANINE NUCLEOTIDE EXCHANGE" in text
         or re.search(r"\bGEF\b", text)
         or re.search(
-            r"\b(ARHGEF|CYTH|DENND|DOCK|ECT2|FGD|PREX|RALGPS|RAPGEF|RASGRF|RASGRP|SOS|TIAM|VAV)[A-Z0-9_-]*\b",
+            r"\b(ARFGEF|ARHGEF|CYTH|DENND|DOCK|ECT2|FGD|PREX|RABGEF|RALGDS|RALGPS|RAPGEF|RASGEF|RASGRF|RASGRP|SEC7|SOS|TIAM|VAV)[A-Z0-9_-]*\b",
             text,
         )
     ):
@@ -314,15 +427,20 @@ def role_from_text(text: str) -> str:
         "GTPASE-ACTIVATING" in text
         or "GTPASE ACTIVATING" in text
         or re.search(
-            r"\b(ARFGAP|ARHGAP|RALGAP|RASA|RASAL|RGS|TBC|TBC1D)[A-Z0-9_-]*\b",
+            r"\b(ARFGAP|ARHGAP|GYP|BUD2|RABGAP|RALGAP|RANGAP|RASA|RASAL|RGA|RHOGAP|SRGAP|TBC|TBC1D)[A-Z0-9_-]*\b",
             text,
         )
     ):
         return "gap"
-    if any(symbol in text for symbol in SCAFFOLD_SYMBOLS) or "SCAFFOLD" in text:
+    if (
+        any(symbol in text for symbol in SCAFFOLD_SYMBOLS)
+        or re.search(r"\b(RASSF|IQGAP|KSR)[A-Z0-9_-]*\b", text)
+    ):
         return "scaffold"
+    if re.search(r"\b(RALBP|ROCK)[A-Z0-9_-]*\b", text):
+        return "effector"
     if re.search(
-        r"\b(RAB|RHO|RAC|RAS|RAN|RAL|RAP|ARF|ARL|CDC42|RHEB|RRAG)[A-Z0-9_-]*\b",
+        r"\b([A-Z]{0,3})?(ARF|ARL|CDC42|RAB|RAC|RAL|RAN|RAP|RAS|RHEB|RHO|ROP|RRAG|SEC4|YPT)[A-Z0-9_-]*\b",
         text,
     ):
         return "gtpase"
@@ -355,6 +473,8 @@ def local_goa_rows(target_terms: set[str]) -> tuple[list[dict[str, str]], dict[s
             for row in csv.DictReader(fh, delimiter="\t"):
                 row = normalize_goa_row(row)
                 accession = row["GENE PRODUCT ID"].upper()
+                if is_negated(row):
+                    continue
                 term_id = row["GO TERM"]
                 aspect = row["GO ASPECT"]
                 if term_id in target_terms:
@@ -418,7 +538,7 @@ def load_local_review_rows(
     rows: list[dict[str, str]] = []
     for path in possible_review_paths(target_terms):
         data = yaml.safe_load(path.read_text()) or {}
-        accession = f"UniProtKB:{data.get('id', '')}".upper()
+        accession = canonical_accession("UniProtKB", str(data.get("id", ""))).upper()
         for ann in data.get("existing_annotations") or []:
             term = ann.get("term") or {}
             term_id = term.get("id") or ""
@@ -457,7 +577,9 @@ def count(rows: Iterable[dict[str, str]], key: str) -> Counter[str]:
 def write_tsv(path: Path, rows: Iterable[dict[str, object]], fieldnames: list[str]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", newline="") as fh:
-        writer = csv.DictWriter(fh, fieldnames=fieldnames, delimiter="\t")
+        writer = csv.DictWriter(
+            fh, fieldnames=fieldnames, delimiter="\t", lineterminator="\n"
+        )
         writer.writeheader()
         for row in rows:
             writer.writerow(row)
@@ -489,6 +611,85 @@ def term_counter_rows(
     ]
 
 
+def assigned_by_evidence_rows(
+    rows: Iterable[dict[str, str]], total: int
+) -> list[dict[str, str]]:
+    counter = Counter(
+        (row.get("ASSIGNED BY", ""), row.get("GO EVIDENCE CODE", "")) for row in rows
+    )
+    return [
+        {
+            "assigned_by": assigned_by,
+            "evidence_code": evidence,
+            "evidence_bucket": evidence_bucket(evidence),
+            "count": str(count),
+            "share": f"{100 * count / total:.2f}" if total else "0.00",
+        }
+        for (assigned_by, evidence), count in counter.most_common()
+    ]
+
+
+def mapping_source_rows(
+    counter: Counter[tuple[str, str, str, str]],
+    terms: dict[str, dict[str, str]],
+    total: int,
+) -> list[dict[str, str]]:
+    return [
+        {
+            "term_id": term_id,
+            "term_label": terms.get(term_id, {}).get("term_label", ""),
+            "reference": reference,
+            "assigned_by": assigned_by,
+            "evidence_code": evidence,
+            "count": str(count),
+            "share": f"{100 * count / total:.2f}" if total else "0.00",
+        }
+        for (term_id, reference, assigned_by, evidence), count in counter.most_common()
+    ]
+
+
+def term_taxon_rows(
+    counter: Counter[tuple[str, str]], terms: dict[str, dict[str, str]], total: int
+) -> list[dict[str, str]]:
+    return [
+        {
+            "term_id": term_id,
+            "term_label": terms.get(term_id, {}).get("term_label", ""),
+            "taxon_id": taxon_id,
+            "count": str(count),
+            "share": f"{100 * count / total:.2f}" if total else "0.00",
+        }
+        for (term_id, taxon_id), count in counter.most_common()
+    ]
+
+
+def role_example_rows(
+    rows: Iterable[dict[str, str]], max_per_role: int = 12
+) -> list[dict[str, str]]:
+    counts: Counter[str] = Counter()
+    examples: list[dict[str, str]] = []
+    for row in rows:
+        role = row["_role"]
+        if counts[role] >= max_per_role:
+            continue
+        counts[role] += 1
+        examples.append(
+            {
+                "role": role,
+                "role_source": row["_role_source"],
+                "gene_product_id": row["GENE PRODUCT ID"],
+                "symbol": row["SYMBOL"],
+                "term_id": row["GO TERM"],
+                "term_label": row["GO NAME"],
+                "evidence_code": row["GO EVIDENCE CODE"],
+                "assigned_by": row["ASSIGNED BY"],
+                "reference": row["REFERENCE"],
+                "taxon_id": row["TAXON ID"],
+            }
+        )
+    return examples
+
+
 def write_summary_md(
     summary: dict[str, object],
     terms: dict[str, dict[str, str]],
@@ -498,6 +699,10 @@ def write_summary_md(
 ) -> None:
     quick_terms = count(quickgo_rows, "GO TERM")
     quick_roles = count(quickgo_rows, "_role")
+    quick_evidence_buckets = Counter(
+        evidence_bucket(row["GO EVIDENCE CODE"]) for row in quickgo_rows
+    )
+    quick_role_sources = count(quickgo_rows, "_role_source")
     review_actions = count(review_rows, "action")
 
     lines = [
@@ -519,7 +724,8 @@ def write_summary_md(
         "|---|---|---:|",
     ]
     for term_id, n in quick_terms.most_common(12):
-        lines.append(f"| {term_id} | {terms.get(term_id, {}).get('term_label', '')} | {n} |")
+        label = terms.get(term_id, {}).get("term_label", "")
+        lines.append(f"| {term_id} | `{label}` | {n} |")
 
     lines += [
         "",
@@ -530,6 +736,26 @@ def write_summary_md(
     ]
     for role, n in quick_roles.most_common():
         lines.append(f"| {role} | {n} |")
+
+    lines += [
+        "",
+        "## QuickGO Evidence Buckets",
+        "",
+        "| Bucket | Rows |",
+        "|---|---:|",
+    ]
+    for bucket, n in quick_evidence_buckets.most_common():
+        lines.append(f"| {bucket} | {n} |")
+
+    lines += [
+        "",
+        "## QuickGO Role Sources",
+        "",
+        "| Source | Rows |",
+        "|---|---:|",
+    ]
+    for source, n in quick_role_sources.most_common():
+        lines.append(f"| {source} | {n} |")
 
     lines += [
         "",
@@ -550,7 +776,8 @@ def write_summary_md(
         "|---|---|---:|",
     ]
     for term_id, n in local_terms.most_common(12):
-        lines.append(f"| {term_id} | {terms.get(term_id, {}).get('term_label', '')} | {n} |")
+        label = terms.get(term_id, {}).get("term_label", "")
+        lines.append(f"| {term_id} | `{label}` | {n} |")
 
     (OUT / "summary.md").write_text("\n".join(lines) + "\n")
 
@@ -561,6 +788,10 @@ def main() -> None:
     quickgo_rows = [row for term in sorted(target_terms) for row in fetch_exact_rows(term)]
 
     local_rows, local_mf_roles, non_target_bp = local_goa_rows(target_terms)
+    if not local_mf_roles:
+        raise RuntimeError("local MF role join produced no roles")
+    if not non_target_bp:
+        raise RuntimeError("local non-target BP join produced no accessions")
     panther_roles = read_panther_roles()
     overrides = read_role_overrides()
 
@@ -593,6 +824,20 @@ def main() -> None:
             {(row["organism"], row["gene"]) for row in review_rows}
         ),
         "quickgo_rows_by_role": dict(count(quickgo_rows, "_role").most_common()),
+        "quickgo_rows_by_role_source": dict(
+            count(quickgo_rows, "_role_source").most_common()
+        ),
+        "quickgo_rows_by_evidence_bucket": dict(
+            Counter(
+                evidence_bucket(row["GO EVIDENCE CODE"]) for row in quickgo_rows
+            ).most_common()
+        ),
+        "local_review_new_rows": sum(
+            1 for row in review_rows if row["action"] == "NEW"
+        ),
+        "local_review_existing_rows": sum(
+            1 for row in review_rows if row["action"] != "NEW"
+        ),
         "local_review_rows_by_action": dict(count(review_rows, "action").most_common()),
     }
 
@@ -608,6 +853,19 @@ def main() -> None:
         COUNT_FIELDS,
     )
     write_tsv(
+        OUT / "quickgo_counts_by_evidence_bucket.tsv",
+        counter_rows(
+            Counter(evidence_bucket(row["GO EVIDENCE CODE"]) for row in quickgo_rows),
+            len(quickgo_rows),
+        ),
+        COUNT_FIELDS,
+    )
+    write_tsv(
+        OUT / "quickgo_counts_by_assigned_by_evidence.tsv",
+        assigned_by_evidence_rows(quickgo_rows, len(quickgo_rows)),
+        ASSIGNED_BY_EVIDENCE_FIELDS,
+    )
+    write_tsv(
         OUT / "quickgo_counts_by_assigned_by.tsv",
         counter_rows(count(quickgo_rows, "ASSIGNED BY"), len(quickgo_rows)),
         COUNT_FIELDS,
@@ -618,6 +876,32 @@ def main() -> None:
         COUNT_FIELDS,
     )
     write_tsv(
+        OUT / "quickgo_counts_by_term_taxon.tsv",
+        term_taxon_rows(
+            Counter((row["GO TERM"], row["TAXON ID"]) for row in quickgo_rows),
+            terms,
+            len(quickgo_rows),
+        ),
+        TERM_TAXON_FIELDS,
+    )
+    write_tsv(
+        OUT / "mapping_sources.tsv",
+        mapping_source_rows(
+            Counter(
+                (
+                    row["GO TERM"],
+                    row["REFERENCE"],
+                    row["ASSIGNED BY"],
+                    row["GO EVIDENCE CODE"],
+                )
+                for row in quickgo_rows
+            ),
+            terms,
+            len(quickgo_rows),
+        ),
+        MAPPING_SOURCE_FIELDS,
+    )
+    write_tsv(
         OUT / "quickgo_counts_by_role.tsv",
         counter_rows(count(quickgo_rows, "_role"), len(quickgo_rows)),
         COUNT_FIELDS,
@@ -626,6 +910,11 @@ def main() -> None:
         OUT / "local_review_actions.tsv",
         review_rows,
         LOCAL_REVIEW_FIELDS,
+    )
+    write_tsv(
+        OUT / "quickgo_role_examples.tsv",
+        role_example_rows(quickgo_rows),
+        ROLE_EXAMPLE_FIELDS,
     )
     write_tsv(
         OUT / "local_review_action_summary.tsv",
