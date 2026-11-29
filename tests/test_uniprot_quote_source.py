@@ -21,6 +21,9 @@ from ai_gene_review.validation.uniprot_quote_source import (
     _part_variants,
     EXISTENCE_CHECK,
     classify_quote,
+    cross_reference_check,
+    DR_FAMILY_CHECK,
+    DR_GO_CHECK,
     FIELD_CHECK,
     PROJECT_ROOT,
     locate_quote,
@@ -353,3 +356,101 @@ def test_bracketed_name_quote_is_reported_with_its_section():
     data = _review([{"reference_id": SDH2, "supporting_text":
                      "RecName: Full=Succinate dehydrogenase [ubiquinone] iron-sulfur subunit, mitochondrial"}])
     assert FIELD_CHECK in [f.check_type for f in quote_source_findings(data)]
+
+
+# --- Cross-reference-only quotes (issue #6970) ---
+
+#: The shape of the #6921 defect: a subcellular-location claim supported by a
+#: GO line that UniProt derived from its own SUBCELLULAR LOCATION comment.
+TP53_DR_GO_SUBCELL = "GO:0005783; C:endoplasmic reticulum; IEA:UniProtKB-SubCell"
+TP53_CC_SUBCELL = "Nucleus. Cytoplasm. Note=Predominantly nuclear but localizes to the cytoplasm"
+
+
+@pytest.mark.parametrize(
+    "reference_id,quote,check",
+    [
+        # every matched line is a DR GO line: an error
+        (TP53, TP53_DR_GO_SUBCELL, DR_GO_CHECK),
+        (TP53, "DR   GO; GO:0005783; C:endoplasmic reticulum; IEA:UniProtKB-SubCell.", DR_GO_CHECK),
+        (SERA_METEA, "GO:0009070; P:serine family amino acid biosynthetic process", DR_GO_CHECK),
+        # two DR GO lines joined by an ellipsis are still only GO lines
+        (TP53, "C:endoplasmic reticulum; IEA:UniProtKB-SubCell ... C:mitochondrial matrix; IEA:UniProtKB-SubCell",
+         DR_GO_CHECK),
+        # family cross-references alone: a warning
+        (TP53, "InterPro; IPR011615; p53_DNA-bd.", DR_FAMILY_CHECK),
+        (TP53, "PANTHER; PTHR11447; CELLULAR TUMOR ANTIGEN P53", DR_FAMILY_CHECK),
+        # a GO line beside a family line is still only labels: the family warning
+        (TP53, "C:mitochondrial matrix; IEA:UniProtKB-SubCell ... IPR011615; p53_DNA-bd", DR_FAMILY_CHECK),
+        # other cross-references (Pfam) are not flagged
+        (TP53, "PF07710; P53_tetramer", None),
+        # curated free text, and a GO line quoted beside it, are not flagged
+        (TP53, TP53_CC_SUBCELL, None),
+        (TP53, f"{TP53_CC_SUBCELL} ... C:endoplasmic reticulum; IEA:UniProtKB-SubCell", None),
+        # a quote that cannot be located is left to the verbatim check
+        (TP53, "a sentence that is in no UniProt record", None),
+    ],
+)
+def test_cross_reference_check(reference_id, quote, check):
+    assert cross_reference_check(quote, _path(reference_id)) == check
+
+
+def test_dr_go_quote_is_one_error_not_three_warnings(tmp_path):
+    """A DR GO quote raises the dedicated error instead of the label and electronic-GO warnings."""
+    data = _review([
+        {"reference_id": TP53, "supporting_text": TP53_DR_GO_SUBCELL},
+        {"reference_id": TP53, "supporting_text": "InterPro; IPR011615; p53_DNA-bd."},
+        {"reference_id": TP53, "supporting_text": TP53_CC_SUBCELL},
+    ])
+    assert [(f.path, f.check_type) for f in quote_source_findings(data)] == [
+        ("core_functions[0].supported_by[0].supporting_text", DR_GO_CHECK),
+        ("core_functions[0].supported_by[1].supporting_text", DR_FAMILY_CHECK),
+    ]
+    path = tmp_path / "TEST-ai-review.yaml"
+    path.write_text(yaml.safe_dump(data, sort_keys=False))
+    report = validate_gene_review(path, check_best_practices=True, check_goa=False, check_supporting_text=False)
+    severities = {
+        i.check_type: i.severity for i in report.issues if i.check_type in (DR_GO_CHECK, DR_FAMILY_CHECK)
+    }
+    assert severities == {
+        DR_GO_CHECK: ValidationSeverity.ERROR.value,
+        DR_FAMILY_CHECK: ValidationSeverity.WARNING.value,
+    }
+    assert not report.is_valid
+
+
+@pytest.mark.parametrize("action,flagged", [
+    ("ACCEPT", True),
+    ("NEW", True),
+    # membership-level support for a demoted row is what family lines are for
+    ("KEEP_AS_NON_CORE", False),
+    ("MARK_AS_OVER_ANNOTATED", False),
+])
+def test_family_cross_reference_warns_only_for_function_claims(action, flagged):
+    data = _review([])
+    data["existing_annotations"] = [{
+        "term": {"id": "GO:0003700", "label": "DNA-binding transcription factor activity"},
+        "evidence_type": "IEA",
+        "review": {"action": action, "supported_by": [
+            {"reference_id": TP53, "supporting_text": "PANTHER; PTHR11447; CELLULAR TUMOR ANTIGEN P53"}]},
+    }]
+    assert (DR_FAMILY_CHECK in [f.check_type for f in quote_source_findings(data)]) is flagged
+
+
+def test_dr_go_quote_is_an_error_whatever_it_supports():
+    data = _review([])
+    data["references"] = [{"id": TP53, "title": "x", "findings": [
+        {"statement": "x", "supporting_text": TP53_DR_GO_SUBCELL}]}]
+    assert [f.check_type for f in quote_source_findings(data)] == [DR_GO_CHECK]
+
+
+def test_baselined_dr_go_quote_is_a_warning():
+    """DR GO quotes that predate the check are listed in the local-quote baseline and only warn.
+
+    If CASP5's DR GO quotes are fixed and pruned, pin another listed review.
+    """
+    review = PROJECT_ROOT / "genes" / "POPTR" / "CASP5" / "CASP5-ai-review.yaml"
+    report = validate_gene_review(review, check_goa=False, check_supporting_text=False)
+    issues = [i for i in report.issues if i.check_type == DR_GO_CHECK]
+    assert issues, f"{review} no longer quotes a DR GO line; pin another baselined review"
+    assert {i.severity for i in issues} == {ValidationSeverity.WARNING.value}
+    assert all("known failure" in i.message for i in issues)
