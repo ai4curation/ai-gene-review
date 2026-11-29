@@ -1,0 +1,1005 @@
+#!/usr/bin/env python3
+"""Triage same-gene value loss for small-GTPase BP annotations.
+
+The preceding local pass records review actions for every structured
+``GO:0007264``-branch annotation in this checkout. This script asks a narrower
+question for each row: if the target-branch BP row vanished, is there a
+reviewed non-target BP term, a proposed outside-branch replacement, or a core
+function process on the same gene that already captures the likely downstream
+biology?
+
+Run from the repository root:
+
+    PYTHONDONTWRITEBYTECODE=1 .venv/bin/python \
+      projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION/value_loss.py
+"""
+
+from __future__ import annotations
+
+import csv
+import json
+import re
+from collections import Counter, defaultdict
+from dataclasses import dataclass
+from pathlib import Path
+from typing import Iterable
+
+import yaml
+from review_existing_annotations import (
+    FAMILY_ORDER,
+    ROLE_ORDER,
+    assert_family_map_matches_target_terms,
+    evidence_bucket,
+    term_sign,
+)
+
+
+REPO = Path(__file__).resolve().parents[2]
+OUT = Path(__file__).resolve().parent
+
+YAML_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+
+BP_QUALIFIER_PREFIXES = ("involved_in", "acts_upstream")
+KEPT_ACTIONS = {"ACCEPT", "KEEP_AS_NON_CORE", "MODIFY", "NEW"}
+NON_RETAINED_ACTIONS = {"MARK_AS_OVER_ANNOTATED", "REMOVE"}
+
+PROCESS_CATEGORY_LABELS = {
+    "actin_cytoskeleton": "actin/cytoskeleton/polarity/migration",
+    "autophagy": "autophagy",
+    "camp_pka": "cAMP/PKA signaling",
+    "integrin_adhesion": "integrin/adhesion",
+    "mapk": "MAPK/ERK/JNK signaling",
+    "nucleocytoplasmic_transport": "nucleocytoplasmic transport",
+    "septation_cytokinesis": "septation/cytokinesis",
+    "tor": "TORC1/nutrient signaling",
+    "vesicle_traffic": "vesicle/organelle traffic",
+}
+
+CATEGORY_PATTERNS = {
+    "actin_cytoskeleton": (
+        r"\bactin\b",
+        r"\bcytoskeleton\b",
+        r"\bcell migration\b",
+        r"\bcell motility\b",
+        r"\bcell morphogenesis\b",
+        r"\bcell polarity\b",
+        r"\bcell projection\b",
+        r"\bchemotaxis\b",
+        r"\bdendrit",
+        r"\bfilopod",
+        r"\blamellipod",
+        r"\bmorphogenesis\b",
+        r"\bneuron projection\b",
+        r"\bpseudopod",
+        r"\bruffle\b",
+        r"\bbleb assembly\b",
+    ),
+    "autophagy": (r"\bautophag",),
+    "camp_pka": (r"\bcamp/?pka\b", r"\bpka signal"),
+    "integrin_adhesion": (
+        r"\bintegrin\b",
+        r"\bcell-matrix adhesion\b",
+        r"\bcell-substrate adhesion\b",
+    ),
+    "mapk": (r"\bmapk\b", r"\berk1 and erk2\b", r"\bjnk cascade\b"),
+    "nucleocytoplasmic_transport": (
+        r"\bnuclear export\b",
+        r"\bnuclear import\b",
+        r"\bnucleocytoplasmic transport\b",
+        r"\bprotein import into nucleus\b",
+        r"\brna export from nucleus\b",
+    ),
+    "septation_cytokinesis": (
+        r"\bcell division\b",
+        r"\bcontractile ring\b",
+        r"\bcytokinesis\b",
+        r"\bmitotic exit\b",
+        r"\bseptation\b",
+        r"\bspindle pole body\b",
+    ),
+    "tor": (r"\bamino acid starvation\b", r"\bmtor\b", r"\btorc1\b"),
+    "vesicle_traffic": (
+        r"\bendocyt",
+        r"\bendosom",
+        r"\bexocyt",
+        r"\bgolgi\b",
+        r"\blysosom",
+        r"\bphagocyt",
+        r"\bsecretion\b",
+        r"\bsecretory\b",
+        r"\bvesicle",
+    ),
+}
+
+EXPECTED_CATEGORIES_BY_FAMILY = {
+    "ARF": {"vesicle_traffic"},
+    "Cdc42": {
+        "actin_cytoskeleton",
+        "autophagy",
+        "septation_cytokinesis",
+        "vesicle_traffic",
+    },
+    "Rab": {"autophagy", "vesicle_traffic"},
+    "Rac": {"actin_cytoskeleton", "septation_cytokinesis", "vesicle_traffic"},
+    "Ral": {"actin_cytoskeleton", "vesicle_traffic"},
+    "Ran": {"nucleocytoplasmic_transport"},
+    "Rap": {"actin_cytoskeleton", "integrin_adhesion", "mapk"},
+    "Ras": {"camp_pka", "mapk", "tor"},
+    "Rho": {
+        "actin_cytoskeleton",
+        "septation_cytokinesis",
+        "vesicle_traffic",
+    },
+    "septation": {"septation_cytokinesis"},
+}
+EXPECTED_CATEGORIES_BY_FAMILY["small_GTPase"] = set().union(
+    *EXPECTED_CATEGORIES_BY_FAMILY.values()
+)
+
+STATIC_MAPPING_BY_FAMILY = {
+    "ARF": "vesicle-mediated transport, Golgi traffic, secretion, or endocytosis",
+    "Cdc42": "actin cytoskeleton organization, polarity, morphogenesis, or autophagy",
+    "Rab": "vesicle-mediated transport, organelle localization, or autophagy",
+    "Rac": "actin cytoskeleton organization, migration, or phagocytosis",
+    "Ral": "vesicle trafficking, exocytosis, or cytoskeleton organization",
+    "Ran": "nucleocytoplasmic transport",
+    "Rap": "integrin/adhesion signaling or MAPK-linked output",
+    "Ras": "MAPK/ERK, TORC1/nutrient, or cAMP/PKA signaling",
+    "Rho": "actin cytoskeleton organization, polarity, morphogenesis, or cytokinesis",
+    "septation": "septation-initiation-network control of cytokinesis",
+    "small_GTPase": "the specific Ras/Rab/Rho/Rac/Ran/Rap/Ral/ARF downstream process",
+}
+
+VALUE_LOSS_ROW_FIELDS = [
+    "organism",
+    "gene",
+    "accession",
+    "role",
+    "role_source",
+    "has_role_mf",
+    "term_id",
+    "term_label",
+    "term_family",
+    "term_sign",
+    "evidence_type",
+    "evidence_bucket",
+    "original_reference_id",
+    "action",
+    "value_loss_bucket",
+    "outside_replacement_count",
+    "outside_replacement_ids",
+    "outside_replacement_labels",
+    "kept_non_target_bp_count",
+    "likely_downstream_bp_count",
+    "core_downstream_bp_count",
+    "likely_downstream_categories",
+    "likely_downstream_term_ids",
+    "likely_downstream_labels",
+    "path",
+]
+
+PROCESS_TERM_FIELDS = [
+    "organism",
+    "gene",
+    "term_id",
+    "term_label",
+    "source",
+    "review_action",
+    "qualifier",
+    "categories",
+    "path",
+]
+
+BUCKET_COUNT_FIELDS = ["value_loss_bucket", "count", "share"]
+FAMILY_ROLE_BUCKET_FIELDS = [
+    "term_family",
+    "role",
+    "value_loss_bucket",
+    "count",
+    "share",
+]
+EXAMPLE_FIELDS = [
+    "value_loss_bucket",
+    "organism",
+    "gene",
+    "role",
+    "term_family",
+    "term_label",
+    "action",
+    "outside_replacement_labels",
+    "likely_downstream_labels",
+    "path",
+]
+
+BUCKET_ORDER = [
+    "explicit_downstream_replacement",
+    "likely_downstream_present",
+    "target_branch_refinement",
+    "role_mf_but_no_likely_downstream_bp",
+    "only_other_bp",
+    "no_other_bp",
+    "not_retained",
+    "undecided",
+    "new_target_proposal",
+]
+
+
+@dataclass(frozen=True)
+class ProcessTerm:
+    term_id: str
+    term_label: str
+    source: str
+    review_action: str
+    qualifier: str
+
+    @property
+    def categories(self) -> tuple[str, ...]:
+        return categorize_process(self.term_label)
+
+
+def read_tsv(path: Path) -> list[dict[str, str]]:
+    with path.open(newline="") as handle:
+        return list(csv.DictReader(handle, delimiter="\t"))
+
+
+def write_tsv(
+    path: Path, rows: Iterable[dict[str, object]], fieldnames: list[str]
+) -> None:
+    with path.open("w", newline="") as handle:
+        writer = csv.DictWriter(
+            handle, fieldnames=fieldnames, delimiter="\t", lineterminator="\n"
+        )
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+def unique_join(values: Iterable[str]) -> str:
+    seen: set[str] = set()
+    out: list[str] = []
+    for value in values:
+        if value and value not in seen:
+            seen.add(value)
+            out.append(value)
+    return "|".join(out)
+
+
+def review_action(ann: dict[str, object]) -> str:
+    review = ann.get("review") or {}
+    return str(review.get("action") or "PENDING")
+
+
+def categories_for_text(text: str) -> tuple[str, ...]:
+    text = text.lower()
+    return tuple(
+        category
+        for category, patterns in CATEGORY_PATTERNS.items()
+        if any(re.search(pattern, text) for pattern in patterns)
+    )
+
+
+def categorize_process(label: str) -> tuple[str, ...]:
+    return categories_for_text(label)
+
+
+def is_bp_annotation(ann: dict[str, object]) -> bool:
+    qualifier = str(ann.get("qualifier") or "")
+    return qualifier.startswith(BP_QUALIFIER_PREFIXES)
+
+
+def replacement_looks_like_process(term_label: str) -> bool:
+    if categorize_process(term_label):
+        return True
+    label = term_label.lower()
+    return any(
+        token in label
+        for token in (
+            "cascade",
+            "development",
+            "differentiation",
+            "localization",
+            "organization",
+            "process",
+            "regulation",
+            "response",
+            "signaling",
+            "transport",
+        )
+    )
+
+
+def load_review(path: Path) -> dict[str, object]:
+    return yaml.load(path.read_text(), Loader=YAML_LOADER) or {}
+
+
+def target_annotations(
+    review: dict[str, object], target_terms: set[str]
+) -> list[dict[str, object]]:
+    return [
+        ann
+        for ann in review.get("existing_annotations") or []
+        if (ann.get("term") or {}).get("id") in target_terms
+    ]
+
+
+def assert_same_annotation(
+    tsv_row: dict[str, str],
+    ann: dict[str, object],
+    path: str,
+    index: int,
+) -> None:
+    term = ann.get("term") or {}
+    expected = {
+        "term_id": term.get("id") or "",
+        "evidence_type": ann.get("evidence_type") or "",
+        "original_reference_id": ann.get("original_reference_id") or "",
+        "action": review_action(ann),
+    }
+    actual = {key: tsv_row[key] for key in expected}
+    if actual != expected:
+        raise ValueError(
+            f"{path} target annotation {index} does not match "
+            f"local_reviewed_target_rows.tsv: {actual} != {expected}"
+        )
+
+
+def merge_role_mf_flags(
+    reviewed_rows: list[dict[str, str]], inventory_rows: list[dict[str, str]]
+) -> list[dict[str, str]]:
+    reviewed_by_path: dict[str, list[dict[str, str]]] = defaultdict(list)
+    inventory_by_path: dict[str, list[dict[str, str]]] = defaultdict(list)
+    for row in reviewed_rows:
+        reviewed_by_path[row["path"]].append(row)
+    for row in inventory_rows:
+        inventory_by_path[row["path"]].append(row)
+
+    merged: list[dict[str, str]] = []
+    for path, path_rows in reviewed_by_path.items():
+        flag_rows = inventory_by_path[path]
+        if len(path_rows) != len(flag_rows):
+            raise ValueError(
+                f"{path} has {len(path_rows)} reviewed rows but "
+                f"{len(flag_rows)} inventory rows"
+            )
+        for index, (reviewed, inventory) in enumerate(
+            zip(path_rows, flag_rows, strict=True), start=1
+        ):
+            for key in (
+                "term_id",
+                "evidence_type",
+                "original_reference_id",
+                "action",
+            ):
+                if reviewed[key] != inventory[key]:
+                    raise ValueError(
+                        f"{path} row {index} differs in {key}: "
+                        f"{reviewed[key]} != {inventory[key]}"
+                    )
+            merged_row = dict(reviewed)
+            merged_row["has_role_mf"] = inventory["has_role_mf"]
+            merged.append(merged_row)
+    return merged
+
+
+def add_process_term(
+    process_terms: dict[str, ProcessTerm],
+    term_id: str,
+    term_label: str,
+    source: str,
+    action: str,
+    qualifier: str = "",
+) -> None:
+    key = "\t".join((term_id, source, action, qualifier))
+    process_terms.setdefault(
+        key,
+        ProcessTerm(
+            term_id=term_id,
+            term_label=term_label,
+            source=source,
+            review_action=action,
+            qualifier=qualifier,
+        ),
+    )
+
+
+def collect_process_terms(
+    review: dict[str, object], target_terms: set[str]
+) -> list[ProcessTerm]:
+    process_terms: dict[str, ProcessTerm] = {}
+    for ann in review.get("existing_annotations") or []:
+        action = review_action(ann)
+        if action not in KEPT_ACTIONS:
+            continue
+        term = ann.get("term") or {}
+        term_id = str(term.get("id") or "")
+        term_label = str(term.get("label") or "")
+        qualifier = str(ann.get("qualifier") or "")
+        if is_bp_annotation(ann) and term_id not in target_terms:
+            add_process_term(
+                process_terms,
+                term_id,
+                term_label,
+                "reviewed_annotation",
+                action,
+                qualifier,
+            )
+
+        review_block = ann.get("review") or {}
+        if action != "MODIFY" or not is_bp_annotation(ann):
+            continue
+        for replacement in review_block.get("proposed_replacement_terms") or []:
+            replacement_id = str(replacement.get("id") or "")
+            replacement_label = str(replacement.get("label") or "")
+            if (
+                replacement_id
+                and replacement_id not in target_terms
+                and replacement_looks_like_process(replacement_label)
+            ):
+                add_process_term(
+                    process_terms,
+                    replacement_id,
+                    replacement_label,
+                    "modify_replacement",
+                    action,
+                )
+
+    for core in review.get("core_functions") or []:
+        for term in core.get("directly_involved_in") or []:
+            term_id = str(term.get("id") or "")
+            if term_id and term_id not in target_terms:
+                add_process_term(
+                    process_terms,
+                    term_id,
+                    str(term.get("label") or ""),
+                    "core_function",
+                    "ACCEPT",
+                )
+
+    return sorted(
+        process_terms.values(),
+        key=lambda term: (
+            term.source,
+            term.term_id,
+            term.review_action,
+            term.qualifier,
+        ),
+    )
+
+
+def share(count: int, total: int) -> str:
+    return f"{100 * count / total:.2f}" if total else "0.00"
+
+
+def row_bucket(
+    row: dict[str, str],
+    outside_replacements: list[tuple[str, str]],
+    likely_terms: list[ProcessTerm],
+    process_terms: list[ProcessTerm],
+) -> str:
+    action = row["action"]
+    if action == "NEW":
+        return "new_target_proposal"
+    if action in NON_RETAINED_ACTIONS:
+        return "not_retained"
+    if action == "UNDECIDED":
+        return "undecided"
+    if outside_replacements:
+        return "explicit_downstream_replacement"
+    if likely_terms:
+        return "likely_downstream_present"
+    if action == "MODIFY":
+        return "target_branch_refinement"
+    if not process_terms:
+        return "no_other_bp"
+    if row["has_role_mf"] == "true":
+        return "role_mf_but_no_likely_downstream_bp"
+    return "only_other_bp"
+
+
+def outside_replacements(
+    row: dict[str, str], target_terms: set[str]
+) -> list[tuple[str, str]]:
+    ids = row["replacement_term_ids"].split("|") if row["replacement_term_ids"] else []
+    labels = (
+        row["replacement_term_labels"].split("|")
+        if row["replacement_term_labels"]
+        else []
+    )
+    return [
+        (term_id, label)
+        for term_id, label in zip(ids, labels, strict=True)
+        if term_id not in target_terms
+    ]
+
+
+def relevant_process_terms(
+    row: dict[str, str],
+    process_terms: list[ProcessTerm],
+) -> list[ProcessTerm]:
+    expected = EXPECTED_CATEGORIES_BY_FAMILY[row["term_family"]]
+    return [term for term in process_terms if expected.intersection(term.categories)]
+
+
+def process_term_rows(
+    rows_by_path: dict[str, list[dict[str, str]]],
+    terms_by_path: dict[str, list[ProcessTerm]],
+) -> list[dict[str, str]]:
+    out: list[dict[str, str]] = []
+    for path, terms in terms_by_path.items():
+        first_row = rows_by_path[path][0]
+        for term in terms:
+            out.append(
+                {
+                    "organism": first_row["organism"],
+                    "gene": first_row["gene"],
+                    "term_id": term.term_id,
+                    "term_label": term.term_label,
+                    "source": term.source,
+                    "review_action": term.review_action,
+                    "qualifier": term.qualifier,
+                    "categories": unique_join(term.categories),
+                    "path": path,
+                }
+            )
+    return out
+
+
+def collect_value_loss_rows(
+    target_terms: dict[str, str],
+    reviewed_rows: list[dict[str, str]],
+) -> tuple[list[dict[str, str]], list[dict[str, str]]]:
+    target_ids = set(target_terms)
+    rows_by_path: dict[str, list[dict[str, str]]] = defaultdict(list)
+    reviews_by_path: dict[str, dict[str, object]] = {}
+    process_terms_by_path: dict[str, list[ProcessTerm]] = {}
+
+    for row in reviewed_rows:
+        rows_by_path[row["path"]].append(row)
+
+    for rel_path, rows in rows_by_path.items():
+        review = load_review(REPO / rel_path)
+        reviews_by_path[rel_path] = review
+        annotations = target_annotations(review, target_ids)
+        if len(annotations) != len(rows):
+            raise ValueError(
+                f"{rel_path} has {len(annotations)} target annotations but "
+                f"local_reviewed_target_rows.tsv has {len(rows)} rows"
+            )
+        for index, (row, ann) in enumerate(
+            zip(rows, annotations, strict=True), start=1
+        ):
+            assert_same_annotation(row, ann, rel_path, index)
+        process_terms_by_path[rel_path] = collect_process_terms(review, target_ids)
+
+    value_rows: list[dict[str, str]] = []
+    for row in reviewed_rows:
+        process_terms = process_terms_by_path[row["path"]]
+        likely_terms = relevant_process_terms(row, process_terms)
+        categories = sorted(
+            {
+                category
+                for term in likely_terms
+                for category in term.categories
+                if category in EXPECTED_CATEGORIES_BY_FAMILY[row["term_family"]]
+            },
+            key=category_order,
+        )
+        replacements = outside_replacements(row, target_ids)
+        core_terms = [term for term in likely_terms if term.source == "core_function"]
+        bucket = row_bucket(row, replacements, likely_terms, process_terms)
+
+        value_rows.append(
+            {
+                "organism": row["organism"],
+                "gene": row["gene"],
+                "accession": row["accession"],
+                "role": row["role"],
+                "role_source": row["role_source"],
+                "has_role_mf": row["has_role_mf"],
+                "term_id": row["term_id"],
+                "term_label": row["term_label"],
+                "term_family": row["term_family"],
+                "term_sign": term_sign(row["term_label"]),
+                "evidence_type": row["evidence_type"],
+                "evidence_bucket": evidence_bucket(row["evidence_type"]),
+                "original_reference_id": row["original_reference_id"],
+                "action": row["action"],
+                "value_loss_bucket": bucket,
+                "outside_replacement_count": str(len(replacements)),
+                "outside_replacement_ids": "|".join(
+                    replacement[0] for replacement in replacements
+                ),
+                "outside_replacement_labels": "|".join(
+                    replacement[1] for replacement in replacements
+                ),
+                "kept_non_target_bp_count": str(len(process_terms)),
+                "likely_downstream_bp_count": str(len(likely_terms)),
+                "core_downstream_bp_count": str(len(core_terms)),
+                "likely_downstream_categories": unique_join(categories),
+                "likely_downstream_term_ids": unique_join(
+                    term.term_id for term in likely_terms
+                ),
+                "likely_downstream_labels": unique_join(
+                    term.term_label for term in likely_terms
+                ),
+                "path": row["path"],
+            }
+        )
+
+    return value_rows, process_term_rows(rows_by_path, process_terms_by_path)
+
+
+def category_order(category: str) -> int:
+    return list(PROCESS_CATEGORY_LABELS).index(category)
+
+
+def ordered_bucket_rows(rows: list[dict[str, str]]) -> list[dict[str, str]]:
+    total = len(rows)
+    counts = Counter(row["value_loss_bucket"] for row in rows)
+    return [
+        {
+            "value_loss_bucket": bucket,
+            "count": str(counts[bucket]),
+            "share": share(counts[bucket], total),
+        }
+        for bucket in BUCKET_ORDER
+        if counts[bucket]
+    ]
+
+
+def family_role_bucket_rows(rows: list[dict[str, str]]) -> list[dict[str, str]]:
+    family_index = {family: index for index, family in enumerate(FAMILY_ORDER)}
+    role_index = {role: index for index, role in enumerate(ROLE_ORDER)}
+    bucket_index = {bucket: index for index, bucket in enumerate(BUCKET_ORDER)}
+    total = len(rows)
+    counts = Counter(
+        (row["term_family"], row["role"], row["value_loss_bucket"]) for row in rows
+    )
+    out = []
+    for family, role, bucket in sorted(
+        counts,
+        key=lambda key: (
+            family_index.get(key[0], 999),
+            role_index.get(key[1], 999),
+            bucket_index.get(key[2], 999),
+        ),
+    ):
+        count = counts[(family, role, bucket)]
+        out.append(
+            {
+                "term_family": family,
+                "role": role,
+                "value_loss_bucket": bucket,
+                "count": str(count),
+                "share": share(count, total),
+            }
+        )
+    return out
+
+
+def example_rows(rows: list[dict[str, str]]) -> list[dict[str, str]]:
+    bucket_index = {bucket: index for index, bucket in enumerate(BUCKET_ORDER)}
+    bucket_counts: Counter[str] = Counter()
+    examples: list[dict[str, str]] = []
+    seen: set[tuple[str, str, str, str, str, str]] = set()
+    for row in sorted(
+        rows,
+        key=lambda row: (
+            bucket_index[row["value_loss_bucket"]],
+            row["organism"],
+            row["gene"],
+            row["term_family"],
+            row["role"],
+            row["term_label"],
+            row["evidence_type"],
+        ),
+    ):
+        bucket = row["value_loss_bucket"]
+        if bucket_counts[bucket] >= 8:
+            continue
+        key = (
+            bucket,
+            row["organism"],
+            row["gene"],
+            row["role"],
+            row["term_family"],
+            row["term_label"],
+        )
+        if key in seen:
+            continue
+        seen.add(key)
+        bucket_counts[bucket] += 1
+        examples.append({field: row[field] for field in EXAMPLE_FIELDS})
+    return examples
+
+
+def md_escape(value: object) -> str:
+    return str(value).replace("|", "\\|")
+
+
+def markdown_table(headers: list[str], rows: Iterable[Iterable[object]]) -> list[str]:
+    lines = [
+        "| " + " | ".join(headers) + " |",
+        "|" + "|".join("---" for _ in headers) + "|",
+    ]
+    for row in rows:
+        lines.append("| " + " | ".join(md_escape(cell) for cell in row) + " |")
+    return lines
+
+
+def bucket_description(bucket: str) -> str:
+    return {
+        "explicit_downstream_replacement": (
+            "the target row already has a proposed outside-branch replacement"
+        ),
+        "likely_downstream_present": (
+            "a kept non-target BP/core process on the same gene matches the "
+            "target family's expected downstream area"
+        ),
+        "new_target_proposal": "new target-branch proposal, not a current GOA row",
+        "no_other_bp": "no kept or proposed non-target BP was found on the same review",
+        "not_retained": "`MARK_AS_OVER_ANNOTATED` or `REMOVE` in the local review",
+        "only_other_bp": (
+            "non-target BP exists, but only outside the expected downstream "
+            "areas and without a role MF row"
+        ),
+        "role_mf_but_no_likely_downstream_bp": (
+            "the GTPase/GEF/GAP/GDI/effector MF is present, but no likely "
+            "downstream BP is"
+        ),
+        "target_branch_refinement": (
+            "`MODIFY` only to a different target-branch term, so the local "
+            "review still needs a downstream-process equivalent"
+        ),
+        "undecided": "`UNDECIDED` in the local review",
+    }[bucket]
+
+
+def format_categories(categories: Iterable[str]) -> str:
+    return "; ".join(PROCESS_CATEGORY_LABELS[category] for category in categories)
+
+
+def family_mapping_rows(rows: list[dict[str, str]]) -> list[list[object]]:
+    family_index = {family: index for index, family in enumerate(FAMILY_ORDER)}
+    labels_by_family_category: dict[tuple[str, str], Counter[str]] = defaultdict(
+        Counter
+    )
+    rows_by_family = Counter(row["term_family"] for row in rows)
+
+    for row in rows:
+        family = row["term_family"]
+        for category in row["likely_downstream_categories"].split("|"):
+            if not category:
+                continue
+            for label in row["likely_downstream_labels"].split("|"):
+                if category in categorize_process(label):
+                    labels_by_family_category[(family, category)][label] += 1
+
+    table_rows: list[list[object]] = []
+    for family in sorted(rows_by_family, key=lambda family: family_index[family]):
+        observed = sorted(
+            {
+                category
+                for row in rows
+                if row["term_family"] == family
+                for category in row["likely_downstream_categories"].split("|")
+                if category
+            },
+            key=category_order,
+        )
+        examples = []
+        for category in observed:
+            labels = labels_by_family_category[(family, category)]
+            if labels:
+                examples.append(
+                    f"{PROCESS_CATEGORY_LABELS[category]}: {labels.most_common(1)[0][0]}"
+                )
+        table_rows.append(
+            [
+                family,
+                STATIC_MAPPING_BY_FAMILY[family],
+                rows_by_family[family],
+                format_categories(observed) if observed else "",
+                "; ".join(examples[:3]),
+            ]
+        )
+    return table_rows
+
+
+def write_summary(rows: list[dict[str, str]]) -> None:
+    existing = [row for row in rows if row["action"] != "NEW"]
+    retained = [
+        row
+        for row in existing
+        if row["action"] not in NON_RETAINED_ACTIONS | {"UNDECIDED"}
+    ]
+    explicit = [
+        row
+        for row in existing
+        if row["value_loss_bucket"] == "explicit_downstream_replacement"
+    ]
+    likely = [
+        row
+        for row in existing
+        if row["value_loss_bucket"] == "likely_downstream_present"
+    ]
+    target_only = [
+        row
+        for row in existing
+        if row["value_loss_bucket"]
+        in {
+            "no_other_bp",
+            "only_other_bp",
+            "role_mf_but_no_likely_downstream_bp",
+            "target_branch_refinement",
+        }
+    ]
+    no_non_target_bp = [
+        row for row in retained if int(row["kept_non_target_bp_count"]) == 0
+    ]
+
+    bucket_rows = ordered_bucket_rows(existing)
+    family_rows = family_mapping_rows(existing)
+
+    lines = [
+        "# Same-Gene Value-Loss Triage",
+        "",
+        "Generated by `value_loss.py` from local reviewed GO:0007264-branch "
+        "rows. The downstream-process categories are label heuristics used "
+        "for triage; a matching process on the same gene is evidence that "
+        "the target row may be redundant, not proof that it is.",
+        "",
+        "## Snapshot",
+        "",
+        f"- existing target rows triaged: {len(existing)}",
+        f"- retained target rows: {len(retained)}",
+        f"- rows with explicit outside-branch replacements: {len(explicit)}",
+        f"- rows with a likely downstream BP already on the same gene: {len(likely)}",
+        f"- retained rows still carrying likely unique target-branch BP information: {len(target_only)}",
+        f"- retained rows with no kept/proposed non-target BP on the same reviewed gene: "
+        f"{len(no_non_target_bp)}",
+        "",
+        "## Value-Loss Buckets",
+        "",
+    ]
+    lines += markdown_table(
+        ["Bucket", "Rows", "Share", "Meaning"],
+        [
+            [
+                row["value_loss_bucket"],
+                row["count"],
+                row["share"],
+                bucket_description(row["value_loss_bucket"]),
+            ]
+            for row in bucket_rows
+        ],
+    )
+
+    lines += [
+        "",
+        "## Candidate Family Mappings",
+        "",
+    ]
+    lines += markdown_table(
+        [
+            "Family",
+            "Candidate replacement area",
+            "Rows",
+            "Observed local categories",
+            "Observed examples",
+        ],
+        family_rows,
+    )
+
+    high_value = [
+        row
+        for row in rows
+        if row["value_loss_bucket"]
+        in {
+            "no_other_bp",
+            "only_other_bp",
+            "role_mf_but_no_likely_downstream_bp",
+            "target_branch_refinement",
+        }
+    ]
+    high_value_counts = Counter(
+        (row["term_family"], row["role"], row["value_loss_bucket"])
+        for row in high_value
+    ).most_common(12)
+    lines += [
+        "",
+        "## Rows Most Likely To Lose Information",
+        "",
+    ]
+    lines += markdown_table(
+        ["Family", "Role", "Bucket", "Rows"],
+        [
+            [family, role, bucket, count]
+            for (family, role, bucket), count in high_value_counts
+        ],
+    )
+
+    lines += [
+        "",
+        "The highest-value buckets are rows where the only reviewed same-gene "
+        "replacement is still another target-branch term, or where the same "
+        "gene has a role MF such as GEF/GAP activity but no likely actin, "
+        "vesicle-traffic, nucleocytoplasmic-transport, TORC1, MAPK, or cAMP/PKA "
+        "process term. Removing these rows without a downstream mapping would "
+        "turn a process-level switch statement into only a molecular-function "
+        "statement.",
+    ]
+
+    (OUT / "local_value_loss_analysis.md").write_text("\n".join(lines) + "\n")
+
+
+def write_summary_json(rows: list[dict[str, str]]) -> None:
+    existing = [row for row in rows if row["action"] != "NEW"]
+    summary = {
+        "reviewed_target_rows": len(rows),
+        "existing_target_rows": len(existing),
+        "value_loss_buckets_existing": dict(
+            Counter(row["value_loss_bucket"] for row in existing).most_common()
+        ),
+        "value_loss_buckets_all": dict(
+            Counter(row["value_loss_bucket"] for row in rows).most_common()
+        ),
+        "existing_rows_by_family_role_bucket": {
+            "|".join(key): count
+            for key, count in Counter(
+                (
+                    row["term_family"],
+                    row["role"],
+                    row["value_loss_bucket"],
+                )
+                for row in existing
+            ).most_common()
+        },
+    }
+    (OUT / "local_value_loss_analysis.json").write_text(
+        json.dumps(summary, indent=2, sort_keys=True) + "\n"
+    )
+    print(json.dumps(summary, indent=2, sort_keys=True))
+
+
+def main() -> None:
+    target_terms = {
+        row["term_id"]: row["term_label"] for row in read_tsv(OUT / "target_terms.tsv")
+    }
+    assert_family_map_matches_target_terms(target_terms)
+
+    reviewed_rows = read_tsv(OUT / "local_reviewed_target_rows.tsv")
+    inventory_rows = read_tsv(OUT / "local_review_actions.tsv")
+    rows_with_flags = merge_role_mf_flags(reviewed_rows, inventory_rows)
+
+    value_rows, process_rows = collect_value_loss_rows(target_terms, rows_with_flags)
+    write_tsv(
+        OUT / "local_value_loss_rows.tsv",
+        value_rows,
+        VALUE_LOSS_ROW_FIELDS,
+    )
+    write_tsv(
+        OUT / "local_same_gene_bp_terms.tsv",
+        process_rows,
+        PROCESS_TERM_FIELDS,
+    )
+    write_tsv(
+        OUT / "local_value_loss_counts_by_bucket.tsv",
+        ordered_bucket_rows([row for row in value_rows if row["action"] != "NEW"]),
+        BUCKET_COUNT_FIELDS,
+    )
+    write_tsv(
+        OUT / "local_value_loss_counts_by_family_role_bucket.tsv",
+        family_role_bucket_rows([row for row in value_rows if row["action"] != "NEW"]),
+        FAMILY_ROLE_BUCKET_FIELDS,
+    )
+    write_tsv(
+        OUT / "local_value_loss_examples.tsv",
+        example_rows(value_rows),
+        EXAMPLE_FIELDS,
+    )
+    write_summary(value_rows)
+    write_summary_json(value_rows)
+
+
+if __name__ == "__main__":
+    main()
