@@ -37,6 +37,8 @@ uv run python modules/bacterial_mnma_trna_thiolation-analysis/tree_check.py --re
 
 A full run needs the cached trees under `.cache/panther_trees/19.0/` or access to the
 PANTHER treeinfo service. `--restamp` refreshes only the release header and PAINT lines of
-the existing output and leaves the tree lines as they are. The 2026-11-28 header was added
-with `--restamp`, because the service was not reachable from that session; the tree lines
-are those of the original release-19.0 run.
+the existing output and leaves the tree lines as they are. It refuses to run unless every
+family has a cached release-19.0 tree; `--restamp --force` skips that check. The 2026-11-28 header was added
+with `--restamp` (before the cache check existed), because the service was not reachable
+from that session. The tree lines are those of the original run: `load_family` only returns
+trees served for the pinned release, so that run was release 19.0.

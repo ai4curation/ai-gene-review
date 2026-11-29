@@ -16,7 +16,8 @@ release-specific. Each family gets a leaf inventory and a list of every internal
 with the leaves it covers, so a narrower clade (for example a target for a moved IBD)
 can be cited from this output. A family with no PAINT table says so explicitly.
 ``--restamp`` rewrites only the release header and PAINT lines of an existing output,
-for when the PANTHER service cannot be reached.
+for when the PANTHER service cannot be reached. It refuses unless every family has a cached
+tree for the pinned release; ``--restamp --force`` skips that check after a manual one.
 """
 
 from __future__ import annotations
@@ -100,6 +101,12 @@ def restamp() -> list[str]:
             and not x.startswith("  PAINT snapshot date(s) for ")
             and not x.startswith("  no PAINT rows for ")]
     families = [x.split()[1].rstrip(":") for x in body if x.startswith("== ")]
+    cache = REPO / ".cache" / "panther_trees" / PANTHER_RELEASE
+    missing = [f for f in families if not (cache / f"{f}.json.gz").exists()]
+    if missing and "--force" not in sys.argv:
+        raise SystemExit(
+            f"--restamp: no release-{PANTHER_RELEASE} cached tree for {', '.join(missing)} under {cache}; "
+            "the release of the existing tree lines cannot be confirmed (pass --force only after checking it)")
     lines = [header(families)]
     for x in body:
         lines.append(x)
