@@ -28,5 +28,7 @@
   no PAINT tree.
 - The review records a suggested PANTHER family question for Plasmodium
   GBP-repeat proteins because they now have direct 3D7 evidence for host plasma
-  membrane exposure and LFA-1/integrin binding, plus older same-locus evidence
-  for host glycophorin binding in FCR-3/FC27 GBP130.
+  membrane exposure and LFA-1/integrin host receptor binding, plus older
+  same-locus evidence for host glycophorin binding in FCR-3/FC27 GBP130. I left
+  3D7 glycophorin/carbohydrate binding and invasion as an explicit question
+  because the direct glycophorin-binding literature used the older P02895 donor.
