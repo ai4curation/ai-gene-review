@@ -125,7 +125,7 @@ def claims(max_targets: int = 4) -> None:
         decoys = [d["term"] for d in item.get("decoys") or []]
         for role, terms in (("TARGET", targets), ("DECOY", decoys)):
             for term in terms:
-                rows.append(f"{probe}\task-function\t{term['id']}\t{term['label']}")
+                rows.append("\t".join([probe, "ask-function", term["id"], term["label"]]))
                 key.append({"probe": probe, "item_id": cafa_id, "term": term["id"], "role": role})
     (PROBES / "claims.tsv").write_text("\n".join(rows) + "\n")
     (DATA / "probe-key.yaml").write_text(

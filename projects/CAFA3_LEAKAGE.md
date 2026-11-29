@@ -12,21 +12,28 @@ autolink_gene_symbols: false
 
 Tracking issue: #7308. Opened by an AI agent (Claude Code) on Chris Mungall's behalf.
 
-**Bottom line.** The 40 CAFA3 proteins that RawSci-Bench scored offer the models
-almost nothing they could not have known. Every ground-truth annotation, and
-every paper behind it, was public eight to nine years before the models'
-training cutoffs. A lookup that reads no sequence at all, using only the GO
-annotations public on CAFA3's t0 date (13 February 2017), already scores F-max
-0.605 on the same 40 proteins. RawSci-Bench reports GOLabeler at 0.618 and its best
-models at 0.646 and 0.650. A lookup of today's UniProt GO lines scores 0.803.
-From the bare sequence, Claude Fable 5.2 named 32 of the 40 proteins exactly and
-Claude Opus 5.5 named 19 (14 more to family level). Neither named any of 40
-shuffled copies. The controls are clean (no yes on 117 decoy terms or on 67
-shuffled targets), so the models are reading the sequence. But what they read
-it for is mostly to recognise a protein or family whose annotations were
-already public, not to infer new function. The result does not show that LLMs
-predict function better than specialist methods. It shows that 2026 models know
-2017's answers.
+**Bottom line.** Two separate things are wrong with reading RawSci-Bench's
+CAFA3 result as LLMs out-predicting specialist methods.
+
+*The benchmark is weak.* A lookup that reads no sequence at all, using only
+the GO annotations public on CAFA3's t0 date (13 February 2017), already scores
+F-max 0.605 on the same 40 proteins. RawSci-Bench reports GOLabeler at 0.618
+and its best models at 0.646 and 0.650. Those annotations were open to every
+CAFA3 participant too, so this shows the task needs little sequence reading. It
+is not by itself evidence that the models are contaminated.
+
+*The models had the answers.* Every ground-truth annotation, and every paper
+behind it, was public eight to nine years before the models' training cutoffs.
+From the bare sequence, Claude Fable 5.2 named 32 of the 40 proteins exactly,
+and Claude Opus 5.5 named 19 (14 more to family level). Neither named any of 40
+shuffled copies. A lookup of today's UniProt GO lines, which by construction
+contain the ground-truth rows, scores 0.803, above every model.
+
+The controls are clean (no yes on 117 decoy terms or on 67 shuffled targets),
+so the models do read the sequence. But what they read it for is mostly to
+recognise a protein or family whose annotations were already public, not to
+infer new function. The result shows that 2026 models know 2017's answers,
+not that they predict function better than the 2017 methods.
 
 ## Background
 
@@ -36,7 +43,11 @@ RawSci-Bench (Liu, ..., Gladyshev, Zou, Wyss-Coray and Ying, 2026;
 scientific records with no tools. Its task `w8-cafa3-mfo-nk` samples 40 of the
 454 proteins in CAFA3's final Molecular Function, No Knowledge benchmark, and
 asks for GO molecular-function terms with confidences, scored with CAFA3's
-protein-centric F-max. Its reported scores, from the run's own `scores.json`:
+protein-centric F-max. The model rows below come from the run's own
+`scores.json`. The last three are reference points: GOLabeler from the card's
+`bars.specialist`, and BLAST and Naive from CAFA3's results sheet
+(`mfo_all_type1_mode1_all_fmax_sheet.csv`). All three were scored on all 454
+proteins, not on the 40.
 
 | model (as run by RawSci-Bench) | F-max, with sequence | F-max, no sequence ("metadata" view) |
 |---|---|---|
@@ -62,8 +73,10 @@ same-length same-composition permutation control".
 ## What was done
 
 1. **Exact target set.** The CAFA3 supplementary archive (figshare 8135393 v3)
-   was fetched and checked against the SHA-256 values in RawSci-Bench's card;
-   every pinned file matches. RawSci-Bench publishes only anonymous unit ids
+   was fetched, and the files that could be compared with the SHA-256 values in
+   RawSci-Bench's card match. These are the benchmark README, the leaf-only MFO
+   ground truth, the type-1 and type-2 MFO lists, the archive README, and
+   `go_cafa3.obo` from CAFA3's assessment tool. RawSci-Bench publishes only anonymous unit ids
    (u001 to u040). Its draw was reproduced with its own rule,
    `random.Random(20261123).sample` over the sorted CAFA3 target ids, and
    confirmed: rebuilding its prompts from that draw gives the published
@@ -86,13 +99,15 @@ same-length same-composition permutation control".
    experimental row in any taxon; the SHA-256 of each full archived file is
    recorded in the benchmark's `sources`.
 4. **The benchmark.** `benchmarks/cafa3-mfo-nk/` holds the spec, the Benchmark
-   (454 items, 809 targets, three decoys each), and the check report. The
+   (454 items, 809 targets, up to three decoys each, 1347 in all), and the check report. The
    targets are CAFA3's leaf-only ground truth. Each carries the evidence code,
    reference and PubMed date of its row in release 172. 14 targets
    have no matching experimental row there, and keep CAFA3 as their reference.
-5. **Deterministic checks.** The checks are the package's own `run_checks`. One
-   change: `homolog_leakage` was given every reviewed member of each target's
-   PANTHER subfamily, in any species, not only same-species members.
+5. **Deterministic checks.** The checks are the package's own `run_checks`. The
+   check function `homolog_leakage` is species-agnostic: it reads whatever
+   subfamily map the Context holds. The builder fills that map with one
+   species' reviewed proteins. This script fills it with every reviewed member
+   of each target's PANTHER subfamily, in any species.
 6. **Lookup baselines and memorization probes**, below.
 
 ## How well studied are these proteins
@@ -126,7 +141,8 @@ from `data/leakage-summary.yaml` and the check report.
 | target label in today's UniProt comment text | 4 | 0 | UniSave: first seen 2008-05, 2009-11, 2013-12 and 2017-05 |
 | header_leakage: the protein name gives the label away | 112 | 9 | matters once a model has named the protein |
 | target is GO:0005515 protein binding | 77 | 5 | CAFA3 keeps protein binding as a target |
-| decoys (entail or are entailed by an annotation) | 0 of 1347 | | |
+| decoys that entail or are entailed by an annotation | 0 of 1347 | | five items drew fewer than three decoys |
+| review_agreement: an ai-gene-review review contests the target | 6 | 0 | five bare protein-binding targets (REMOVE or MARK_AS_OVER_ANNOTATED under this project's policy), and GO:0004122 on *B. subtilis* T2243080000411 |
 
 Routes, taking the earliest public source for each target, on the 67 sampled targets:
 - 20 were predicted on the protein at t0.
@@ -135,8 +151,23 @@ Routes, taking the earliest public source for each target, on the 67 sampled tar
 - 3 rest on papers from February to July 2017 and are in today's UniProt GO lines.
 - 1 (protein binding, from the same June 2017 paper) has none of these.
 
-No target in the sample, and none of the 809, rests on a paper the models
-could not have read.
+On all 809 targets:
+- 181 were predicted on the protein at t0.
+- 85 more were experimental on a homolog at t0.
+- 482 more rest on a paper published before t0.
+- 40 are in today's UniProt GO lines only.
+- 21 have none of these routes:
+  - 8 are targets with no matching 2017 row and no reference;
+  - 12 rest on papers from February 2017 to March 2018 and are not in today's UniProt GO lines (5 are protein binding);
+  - 1 is a Reactome TAS with no date.
+
+As a date claim, no target in the sample, and none of the 809, rests on a
+paper the models could not have read. The 21 have no identified route,
+not a route excluded.
+
+Protein binding makes up 77 of the 809 targets (9.5%) and 5 of the 67 sampled.
+This project removes bare protein binding by policy. After propagation, part of
+every F-max on this task is earned on it and on its ancestor "binding".
 
 ## Lookup baselines: what reading no sequence at all achieves
 
@@ -157,7 +188,7 @@ them against models that give confidences.
 | **t0 rows on the protein + naive frequencies** | **0.605** | **0.571** |
 | t0 rows on the protein and homologs + naive | 0.610 | 0.573 |
 | today's UniProt GO lines, non-experimental only | 0.402 | 0.330 |
-| **today's UniProt GO lines, all evidence** | **0.803** | **0.778** |
+| **today's UniProt GO lines, all evidence** (contains the ground-truth rows themselves) | **0.803** | **0.778** |
 
 The plain t0 lookup, with no model, no sequence and nothing published after
 February 2017, reaches 0.605 on the 40. That covers 87% of the gap between
@@ -275,9 +306,12 @@ builds itself. Where it fell short:
 - The `function` probe's unsolicited GO terms and CAFA's F-max cannot be
   imported or scored as Prediction records (#7204, #7203). The probe outputs
   stay in project data files, not `predictions/`.
-- Not yet filed: `homolog_leakage` is same-species only, and its INFO message
-  says "in this species" even when the subfamily map spans species. And
-  `uniprot_leakage` passes silently on deleted entries (empty text; P0CW71 here).
+- Not yet filed. The builder's `load_context` fills the PANTHER subfamily map
+  with one species only, so drawn benchmarks check homologs within that
+  species. The `homolog_leakage` function itself is species-agnostic, but its
+  INFO message says "no other member in this species" whatever the map spans.
+  Separately, `uniprot_leakage` passes silently on deleted entries (empty
+  text; P0CW71 here).
 
 ## Files
 

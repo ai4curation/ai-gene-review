@@ -74,9 +74,9 @@ def gene2pubmed(gene_ids: list[str]) -> dict[str, int]:
     counts: dict[str, int] = {}
     for start in range(0, len(gene_ids), 40):
         chunk = gene_ids[start : start + 40]
-        params = [("dbfrom", "gene"), ("db", "pubmed"), ("linkname", "gene_pubmed"), ("retmode", "json")]
-        params += [("id", g) for g in chunk]
-        text = cached_get(ELINK, dict(params) | {"id": chunk}, f"elink-{start}-{chunk[0]}.json")
+        # A list value makes requests repeat id=, one per gene, as elink needs for per-id linksets.
+        params = {"dbfrom": "gene", "db": "pubmed", "linkname": "gene_pubmed", "retmode": "json", "id": chunk}
+        text = cached_get(ELINK, params, f"elink-{start}-{chunk[0]}.json")
         data = yaml.safe_load(text)
         for linkset in data["linksets"]:
             gid = str(linkset["ids"][0])
