@@ -58,7 +58,7 @@ PROCESS_CATEGORY_LABELS = {
 }
 
 COARSE_CONTEXT_CATEGORY_LABELS = {
-    "proliferation_cell_fate": "generic cell proliferation/fate outcome",
+    "proliferation_cell_fate": "cell proliferation/differentiation/fate outcome",
     "receptor_pathway": "receptor pathway containing Ras",
 }
 
@@ -141,7 +141,6 @@ CATEGORY_PATTERNS = {
         r"\bmitotic exit\b",
         r"\bseptation\b",
         r"\bdivision septum\b",
-        r"\bspindle pole body\b",
     ),
     "tor": (
         r"\bamino acid starvation\b",
@@ -165,6 +164,8 @@ COARSE_CONTEXT_PATTERNS = {
     "proliferation_cell_fate": (
         r"\bcell fate\b",
         r"\bcell population proliferation\b",
+        r"\bdifferentiation\b",
+        r"\bproliferation\b",
         r"\bvulval development\b",
     ),
     "receptor_pathway": (
@@ -351,9 +352,27 @@ EXAMPLE_FIELDS = [
     "path",
 ]
 
+SINGLE_TERM_LIKELY_FIELDS = [
+    "organism",
+    "gene",
+    "term_family",
+    "role",
+    "term_label",
+    "evidence_bucket",
+    "action",
+    "likely_downstream_labels",
+    "likely_downstream_evidence_buckets",
+    "likely_downstream_sources",
+    "coarse_context_labels",
+    "path",
+]
+
 EXAMPLES_PER_BUCKET = 8
 HIGH_VALUE_TABLE_ROWS = 12
 SIGN_INVERTIBLE_CATEGORIES = {"autophagy"}
+CATEGORY_EXCLUSION_PATTERNS = {
+    "camp_pka": (r"\breceptor signaling pathway\b",),
+}
 
 BUCKET_ORDER = [
     "explicit_downstream_replacement",
@@ -450,6 +469,10 @@ def categories_for_text(text: str) -> tuple[str, ...]:
         category
         for category, patterns in CATEGORY_PATTERNS.items()
         if any(re.search(pattern, text) for pattern in patterns)
+        and not any(
+            re.search(exclusion, text)
+            for exclusion in CATEGORY_EXCLUSION_PATTERNS.get(category, ())
+        )
     )
 
 
@@ -1085,6 +1108,27 @@ def example_rows(rows: list[dict[str, str]]) -> list[dict[str, str]]:
     return examples
 
 
+def single_term_likely_rows(rows: list[dict[str, str]]) -> list[dict[str, str]]:
+    return [
+        {field: row[field] for field in SINGLE_TERM_LIKELY_FIELDS}
+        for row in sorted(
+            rows,
+            key=lambda row: (
+                row["organism"],
+                row["gene"],
+                row["term_family"],
+                row["role"],
+                row["term_label"],
+                row["evidence_type"],
+                row["original_reference_id"],
+            ),
+        )
+        if row["action"] != "NEW"
+        and row["value_loss_bucket"] == "likely_downstream_present"
+        and row["likely_downstream_bp_count"] == "1"
+    ]
+
+
 def md_escape(value: object) -> str:
     return str(value).replace("|", "\\|")
 
@@ -1367,6 +1411,7 @@ def write_summary(rows: list[dict[str, str]]) -> None:
         if int(row["coarse_context_bp_count"])
         and int(row["likely_downstream_bp_count"]) == 0
     ]
+    single_likely = single_term_likely_rows(rows)
 
     bucket_rows = ordered_bucket_rows(existing)
     family_rows = family_mapping_rows(existing)
@@ -1409,9 +1454,11 @@ def write_summary(rows: list[dict[str, str]]) -> None:
         "is a local proposal rather than existing BP coverage.",
         "",
         "Ras receptor-pathway terms and generic cell proliferation/fate terms "
-        "are written to `coarse_context_*` columns, but they are not counted "
-        "as likely downstream coverage: receptor pathways contain the Ras "
-        "activation step, and proliferation/fate labels are coarser outcomes.",
+        "are written to `coarse_context_*` columns only for Ras and "
+        "small_GTPase target rows, but they are not counted as likely "
+        "downstream coverage: receptor pathways contain the Ras activation "
+        "step, and proliferation/differentiation/fate labels are coarser "
+        "outcomes.",
         "",
         "## Value-Loss Buckets",
         "",
@@ -1474,6 +1521,41 @@ def write_summary(rows: list[dict[str, str]]) -> None:
         lines += markdown_table(
             ["Distinct likely downstream terms", "Rows", "Share"],
             distinct_coverage_rows,
+        )
+
+    if single_likely:
+        lines += [
+            "",
+            "## Single-Term Likely Downstream Matches",
+            "",
+            "These rows have exactly one distinct likely downstream same-gene "
+            "BP term. They are the `likely_downstream_present` stratum most "
+            "sensitive to an incidental category match, so each row is "
+            "listed explicitly for audit.",
+            "",
+        ]
+        lines += markdown_table(
+            [
+                "Organism",
+                "Gene",
+                "Family",
+                "Role",
+                "Target term",
+                "Downstream term",
+                "Coarse context terms",
+            ],
+            [
+                [
+                    row["organism"],
+                    row["gene"],
+                    row["term_family"],
+                    row["role"],
+                    row["term_label"],
+                    row["likely_downstream_labels"],
+                    row["coarse_context_labels"],
+                ]
+                for row in single_likely
+            ],
         )
 
     likely_action_rows = likely_action_table_rows(likely)
@@ -1697,6 +1779,11 @@ def main() -> None:
         OUT / "local_value_loss_examples.tsv",
         example_rows(value_rows),
         EXAMPLE_FIELDS,
+    )
+    write_tsv(
+        OUT / "local_value_loss_single_term_likely.tsv",
+        single_term_likely_rows(value_rows),
+        SINGLE_TERM_LIKELY_FIELDS,
     )
     write_summary(value_rows)
     write_summary_json(value_rows)

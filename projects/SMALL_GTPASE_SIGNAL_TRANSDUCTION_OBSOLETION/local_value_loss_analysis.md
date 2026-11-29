@@ -17,7 +17,7 @@ The broadest gates contribute small_GTPase 75/95 (11/11 admitted categories); Ra
 
 Non-target `NEW` proposals are written to `local_same_gene_bp_terms.tsv` for auditability but excluded from likely downstream and coarse-context matching. A `core_function` process is excluded too when it has the same GO ID as a `NEW` proposal on the same gene, because that process is a local proposal rather than existing BP coverage.
 
-Ras receptor-pathway terms and generic cell proliferation/fate terms are written to `coarse_context_*` columns, but they are not counted as likely downstream coverage: receptor pathways contain the Ras activation step, and proliferation/fate labels are coarser outcomes.
+Ras receptor-pathway terms and generic cell proliferation/fate terms are written to `coarse_context_*` columns only for Ras and small_GTPase target rows, but they are not counted as likely downstream coverage: receptor pathways contain the Ras activation step, and proliferation/differentiation/fate labels are coarser outcomes.
 
 ## Value-Loss Buckets
 
@@ -52,9 +52,97 @@ This table deduplicates the covering same-gene sources by GO term ID, separating
 
 | Distinct likely downstream terms | Rows | Share |
 |---|---|---|
-| 1 | 80 | 25.32 |
-| 2-3 | 94 | 29.75 |
-| 4+ | 142 | 44.94 |
+| 1 | 81 | 25.63 |
+| 2-3 | 96 | 30.38 |
+| 4+ | 139 | 43.99 |
+
+## Single-Term Likely Downstream Matches
+
+These rows have exactly one distinct likely downstream same-gene BP term. They are the `likely_downstream_present` stratum most sensitive to an incidental category match, so each row is listed explicitly for audit.
+
+| Organism | Gene | Family | Role | Target term | Downstream term | Coarse context terms |
+|---|---|---|---|---|---|---|
+| DROME | Sos | Rac | gef | positive regulation of Rac protein signal transduction | epithelial cell migration, open tracheal system |  |
+| DROME | Sos | Ras | gef | Ras protein signal transduction | epithelial cell migration, open tracheal system | epidermal growth factor receptor signaling pathway\|torso signaling pathway\|sevenless signaling pathway\|R7 cell fate commitment\|fibroblast growth factor receptor signaling pathway\|photoreceptor cell fate determination |
+| DROME | Sos | Ras | gef | positive regulation of Ras protein signal transduction | epithelial cell migration, open tracheal system | epidermal growth factor receptor signaling pathway\|torso signaling pathway\|sevenless signaling pathway\|R7 cell fate commitment\|fibroblast growth factor receptor signaling pathway\|photoreceptor cell fate determination |
+| DROME | Sos | Ras | gef | positive regulation of Ras protein signal transduction | epithelial cell migration, open tracheal system | epidermal growth factor receptor signaling pathway\|torso signaling pathway\|sevenless signaling pathway\|R7 cell fate commitment\|fibroblast growth factor receptor signaling pathway\|photoreceptor cell fate determination |
+| DROME | Sos | small_GTPase | gef | small GTPase-mediated signal transduction | epithelial cell migration, open tracheal system | epidermal growth factor receptor signaling pathway\|torso signaling pathway\|sevenless signaling pathway\|R7 cell fate commitment\|fibroblast growth factor receptor signaling pathway\|photoreceptor cell fate determination |
+| EQUAS | EPS8L2 | Rho | other | Rho protein signal transduction | positive regulation of ruffle assembly |  |
+| EQUAS | EPS8L2 | Rho | other | regulation of Rho protein signal transduction | positive regulation of ruffle assembly |  |
+| EQUAS | RASGEF1A | Ras | gef | Ras protein signal transduction | cell migration |  |
+| EQUAS | RASGEF1A | Ras | gef | positive regulation of Ras protein signal transduction | cell migration |  |
+| EQUAS | RASGEF1A | small_GTPase | gef | small GTPase-mediated signal transduction | cell migration |  |
+| HORSE | EPS8L2 | Rho | gef | Rho protein signal transduction | positive regulation of ruffle assembly |  |
+| HORSE | EPS8L2 | Rho | gef | Rho protein signal transduction | positive regulation of ruffle assembly |  |
+| HORSE | EPS8L2 | Rho | gef | regulation of Rho protein signal transduction | positive regulation of ruffle assembly |  |
+| HORSE | EPS8L2 | Rho | gef | regulation of Rho protein signal transduction | positive regulation of ruffle assembly |  |
+| HORSE | RASGEF1A | Ras | gef | Ras protein signal transduction | cell migration |  |
+| HORSE | RASGEF1A | Ras | gef | positive regulation of Ras protein signal transduction | cell migration |  |
+| HORSE | RASGEF1A | small_GTPase | gef | small GTPase-mediated signal transduction | cell migration |  |
+| SCHPO | cdc7 | septation | other | septation initiation signaling | positive regulation of mitotic division septum assembly |  |
+| SCHPO | cdc7 | septation | other | septation initiation signaling | positive regulation of mitotic division septum assembly |  |
+| SCHPO | cdc7 | septation | other | septation initiation signaling | positive regulation of mitotic division septum assembly |  |
+| SCHPO | spg1 | septation | gtpase | septation initiation signaling | positive regulation of mitotic division septum assembly |  |
+| human | ABRA | Rho | gtpase | positive regulation of Rho protein signal transduction | actin cytoskeleton organization |  |
+| human | ABRA | Rho | gtpase | positive regulation of Rho protein signal transduction | actin cytoskeleton organization |  |
+| human | ABRA | Rho | gtpase | positive regulation of Rho protein signal transduction | actin cytoskeleton organization |  |
+| human | AKAP13 | Rho | gef | positive regulation of Rho protein signal transduction | positive regulation of MAPK cascade |  |
+| human | AKAP13 | Rho | gef | positive regulation of Rho protein signal transduction | positive regulation of MAPK cascade |  |
+| human | AKAP13 | Rho | gef | positive regulation of Rho protein signal transduction | positive regulation of MAPK cascade |  |
+| human | AKAP13 | small_GTPase | gef | regulation of small GTPase mediated signal transduction | positive regulation of MAPK cascade | cardiac muscle cell differentiation |
+| human | AKAP13 | small_GTPase | gef | small GTPase-mediated signal transduction | positive regulation of MAPK cascade | cardiac muscle cell differentiation |
+| human | ARHGDIB | Rho | gtpase | Rho protein signal transduction | negative regulation of trophoblast cell migration |  |
+| human | ARHGDIB | Rho | gtpase | Rho protein signal transduction | negative regulation of trophoblast cell migration |  |
+| human | ARHGDIB | Rho | gtpase | regulation of Rho protein signal transduction | negative regulation of trophoblast cell migration |  |
+| human | ARHGDIB | Rho | gtpase | regulation of Rho protein signal transduction | negative regulation of trophoblast cell migration |  |
+| human | ARHGEF15 | Rho | gef | positive regulation of Rho protein signal transduction | regulation of actin cytoskeleton organization |  |
+| human | ARHGEF15 | small_GTPase | gef | regulation of small GTPase mediated signal transduction | regulation of actin cytoskeleton organization |  |
+| human | ARHGEF9 | small_GTPase | gef | regulation of small GTPase mediated signal transduction | regulation of postsynaptic specialization assembly |  |
+| human | ARHGEF9 | small_GTPase | gef | regulation of small GTPase mediated signal transduction | regulation of postsynaptic specialization assembly |  |
+| human | CHM | small_GTPase | gdi | small GTPase-mediated signal transduction | vesicle-mediated transport |  |
+| human | DOCK11 | Rho | gef | regulation of Rho protein signal transduction | positive regulation of filopodium assembly |  |
+| human | DOCK11 | small_GTPase | gef | small GTPase-mediated signal transduction | positive regulation of filopodium assembly | marginal zone B cell differentiation |
+| human | EPS8L2 | Rho | gef | Rho protein signal transduction | positive regulation of ruffle assembly |  |
+| human | EPS8L2 | Rho | gef | Rho protein signal transduction | positive regulation of ruffle assembly |  |
+| human | EPS8L2 | Rho | gef | Rho protein signal transduction | positive regulation of ruffle assembly |  |
+| human | EPS8L2 | Rho | gef | regulation of Rho protein signal transduction | positive regulation of ruffle assembly |  |
+| human | EPS8L2 | Rho | gef | regulation of Rho protein signal transduction | positive regulation of ruffle assembly |  |
+| human | EPS8L2 | Rho | gef | regulation of Rho protein signal transduction | positive regulation of ruffle assembly |  |
+| human | GDI1 | Rab | gdi | Rab protein signal transduction | vesicle-mediated transport |  |
+| human | LRP4 | Rac | other | positive regulation of Rac protein signal transduction | dendrite morphogenesis |  |
+| human | NRAS | Ras | gtpase | Ras protein signal transduction | MAPK cascade | positive regulation of endothelial cell proliferation\|positive regulation of cell population proliferation |
+| human | NRAS | Ras | gtpase | Ras protein signal transduction | MAPK cascade | positive regulation of endothelial cell proliferation\|positive regulation of cell population proliferation |
+| human | NRAS | Ras | gtpase | positive regulation of Ras protein signal transduction | MAPK cascade | positive regulation of endothelial cell proliferation\|positive regulation of cell population proliferation |
+| human | RAB9A | Rab | gtpase | Rab protein signal transduction | retrograde transport, endosome to Golgi |  |
+| human | RAB9B | Rab | gtpase | Rab protein signal transduction | retrograde transport, endosome to Golgi |  |
+| human | RASAL3 | Ras | gap | negative regulation of Ras protein signal transduction | negative regulation of activated T cell proliferation | negative regulation of activated T cell proliferation |
+| human | RASGEF1A | Ras | gef | Ras protein signal transduction | cell migration |  |
+| human | RASGEF1A | Ras | gef | positive regulation of Ras protein signal transduction | cell migration |  |
+| human | RASGEF1A | small_GTPase | gef | small GTPase-mediated signal transduction | cell migration |  |
+| human | SOS1 | Rac | gef | positive regulation of Rac protein signal transduction | axon guidance |  |
+| human | SOS1 | Ras | gef | Ras protein signal transduction | axon guidance | epidermal growth factor receptor signaling pathway\|insulin receptor signaling pathway\|Fc-epsilon receptor signaling pathway\|insulin-like growth factor receptor signaling pathway\|neurotrophin TRK receptor signaling pathway\|B cell receptor signaling pathway |
+| human | SOS1 | Ras | gef | Ras protein signal transduction | axon guidance | epidermal growth factor receptor signaling pathway\|insulin receptor signaling pathway\|Fc-epsilon receptor signaling pathway\|insulin-like growth factor receptor signaling pathway\|neurotrophin TRK receptor signaling pathway\|B cell receptor signaling pathway |
+| human | SOS1 | Ras | gef | Ras protein signal transduction | axon guidance | epidermal growth factor receptor signaling pathway\|insulin receptor signaling pathway\|Fc-epsilon receptor signaling pathway\|insulin-like growth factor receptor signaling pathway\|neurotrophin TRK receptor signaling pathway\|B cell receptor signaling pathway |
+| human | SOS1 | Ras | gef | Ras protein signal transduction | axon guidance | epidermal growth factor receptor signaling pathway\|insulin receptor signaling pathway\|Fc-epsilon receptor signaling pathway\|insulin-like growth factor receptor signaling pathway\|neurotrophin TRK receptor signaling pathway\|B cell receptor signaling pathway |
+| human | SOS1 | Ras | gef | Ras protein signal transduction | axon guidance | epidermal growth factor receptor signaling pathway\|insulin receptor signaling pathway\|Fc-epsilon receptor signaling pathway\|insulin-like growth factor receptor signaling pathway\|neurotrophin TRK receptor signaling pathway\|B cell receptor signaling pathway |
+| human | SOS1 | small_GTPase | gef | positive regulation of small GTPase mediated signal transduction | axon guidance | epidermal growth factor receptor signaling pathway\|insulin receptor signaling pathway\|Fc-epsilon receptor signaling pathway\|insulin-like growth factor receptor signaling pathway\|neurotrophin TRK receptor signaling pathway\|B cell receptor signaling pathway |
+| human | SOS1 | small_GTPase | gef | small GTPase-mediated signal transduction | axon guidance | epidermal growth factor receptor signaling pathway\|insulin receptor signaling pathway\|Fc-epsilon receptor signaling pathway\|insulin-like growth factor receptor signaling pathway\|neurotrophin TRK receptor signaling pathway\|B cell receptor signaling pathway |
+| human | SPRY1 | Ras | other | negative regulation of Ras protein signal transduction | negative regulation of ERK1 and ERK2 cascade | negative regulation of fibroblast growth factor receptor signaling pathway\|negative regulation of lens fiber cell differentiation |
+| human | SPRY4 | Ras | other | negative regulation of Ras protein signal transduction | negative regulation of ERK1 and ERK2 cascade | negative regulation of fibroblast growth factor receptor signaling pathway\|negative regulation of epidermal growth factor receptor signaling pathway |
+| human | USP8 | Ras | other | Ras protein signal transduction | endosome organization |  |
+| mouse | Epo | Ras | other | positive regulation of Ras protein signal transduction | positive regulation of ERK1 and ERK2 cascade | erythrocyte differentiation\|positive regulation of cell population proliferation |
+| mouse | Epo | Ras | other | positive regulation of Ras protein signal transduction | positive regulation of ERK1 and ERK2 cascade | erythrocyte differentiation\|positive regulation of cell population proliferation |
+| rat | Arrb1 | Rho | gap | positive regulation of Rho protein signal transduction | positive regulation of ERK1 and ERK2 cascade |  |
+| worm | agef-1 | ARF | gef | regulation of ARF protein signal transduction | Golgi to plasma membrane transport |  |
+| worm | cyk-4 | Rho | gap | Rho protein signal transduction | mitotic cytokinesis |  |
+| worm | mek-2 | Ras | other | Ras protein signal transduction | MAPK cascade | vulval development |
+| worm | mpk-1 | Ras | other | Ras protein signal transduction | MAPK cascade | vulval development |
+| worm | rheb-1 | small_GTPase | gtpase | small GTPase-mediated signal transduction | positive regulation of TORC1 signaling |  |
+| worm | rhgf-2 | Rho | gef | Rho protein signal transduction | cell morphogenesis |  |
+| worm | sos-1 | Ras | gef | Ras protein signal transduction | cell migration | epidermal growth factor receptor signaling pathway\|positive regulation of vulval development |
+| worm | sos-1 | small_GTPase | gef | small GTPase-mediated signal transduction | cell migration | epidermal growth factor receptor signaling pathway\|positive regulation of vulval development |
+| yeast | CDC5 | Rho | other | positive regulation of Rho protein signal transduction | positive regulation of protein localization to cell division site involved in mitotic actomyosin contractile ring assembly |  |
+| yeast | RAS2 | Ras | gtpase | Ras protein signal transduction | establishment or maintenance of cell polarity |  |
 
 ## Likely Downstream Rows by Target Action
 
@@ -83,18 +171,20 @@ These retained rows have same-gene receptor-pathway or generic proliferation/fat
 |---|---|---|---|---|---|
 | human | CDK2 | Ras | other | only_other_bp | positive regulation of cell population proliferation |
 | human | DHCR24 | Ras | other | only_other_bp | negative regulation of cell population proliferation |
+| human | MFN2 | Ras | gtpase | role_mf_but_no_likely_downstream_bp | negative regulation of smooth muscle cell proliferation\|positive regulation of vascular associated smooth muscle cell proliferation |
+| human | RASAL1 | Ras | gap | opposite_sign_downstream_present | cell differentiation |
 | human | SOS2 | Ras | gef | role_mf_but_no_likely_downstream_bp | insulin receptor signaling pathway |
 | human | SOS2 | small_GTPase | gef | role_mf_but_no_likely_downstream_bp | insulin receptor signaling pathway |
-| human | TP53 | Ras | other | only_other_bp | negative regulation of cell population proliferation\|regulation of cell population proliferation |
-| mouse | Dnaja3 | small_GTPase | other | only_other_bp | negative regulation of cell population proliferation\|regulation of cell population proliferation |
-| rat | Tp53 | Ras | other | only_other_bp | negative regulation of cell population proliferation\|regulation of cell population proliferation |
+| human | TP53 | Ras | other | only_other_bp | hematopoietic progenitor cell differentiation\|T cell proliferation involved in immune response\|neuroblast proliferation\|negative regulation of neuroblast proliferation\|negative regulation of cell population proliferation\|glial cell proliferation\|T cell differentiation in thymus\|regulation of cell population proliferation\|fibroblast proliferation\|negative regulation of fibroblast proliferation\|hematopoietic stem cell differentiation\|negative regulation of glial cell proliferation\|stem cell proliferation\|negative regulation of stem cell proliferation |
+| mouse | Dnaja3 | small_GTPase | other | only_other_bp | negative regulation of cell population proliferation\|T cell differentiation in thymus\|positive regulation of T cell proliferation\|regulation of cell population proliferation |
+| rat | Tp53 | Ras | other | only_other_bp | hematopoietic progenitor cell differentiation\|negative regulation of neuroblast proliferation\|negative regulation of cell population proliferation\|regulation of cell population proliferation\|fibroblast proliferation\|negative regulation of fibroblast proliferation\|negative regulation of smooth muscle cell proliferation\|hematopoietic stem cell differentiation |
 | worm | let-60 | Ras | gtpase | role_mf_but_no_likely_downstream_bp | epidermal growth factor receptor signaling pathway\|positive regulation of cell population proliferation\|positive regulation of vulval development\|regulation of vulval development\|regulation of cell fate specification\|vulval cell fate specification |
 
 ## Candidate Family Mappings
 
 | Family | Candidate replacement area | Rows | Admitted categories | Observed local categories | Observed examples |
 |---|---|---|---|---|---|
-| small_GTPase | the specific Ras/Rab/Rho/Rac/Ran/Rap/Ral/ARF downstream process | 95 | 11/11 | actin/cytoskeleton/polarity/migration; autophagy; cAMP/PKA signaling; cell-cell junction/adhesion; hematopoietic immune/platelet activation; integrin/adhesion; MAPK/ERK/JNK signaling; septation/cytokinesis; TOR/nutrient signaling; vesicle/organelle traffic | actin/cytoskeleton/polarity/migration: cell migration; autophagy: macroautophagy; cAMP/PKA signaling: adenylate cyclase-modulating G protein-coupled receptor signaling pathway |
+| small_GTPase | the specific Ras/Rab/Rho/Rac/Ran/Rap/Ral/ARF downstream process | 95 | 11/11 | actin/cytoskeleton/polarity/migration; autophagy; cAMP/PKA signaling; cell-cell junction/adhesion; hematopoietic immune/platelet activation; integrin/adhesion; MAPK/ERK/JNK signaling; septation/cytokinesis; TOR/nutrient signaling; vesicle/organelle traffic | actin/cytoskeleton/polarity/migration: cell migration; autophagy: macroautophagy; cAMP/PKA signaling: chemotaxis to cAMP |
 | Ras | MAPK/ERK, TOR/nutrient, cAMP/PKA, polarity/adhesion, junction remodeling, immune/platelet activation, or vesicle-traffic output | 137 | 8/11 | actin/cytoskeleton/polarity/migration; cAMP/PKA signaling; cell-cell junction/adhesion; hematopoietic immune/platelet activation; integrin/adhesion; MAPK/ERK/JNK signaling; TOR/nutrient signaling; vesicle/organelle traffic | actin/cytoskeleton/polarity/migration: actin cytoskeleton organization; cAMP/PKA signaling: positive regulation of adenylate cyclase activity; cell-cell junction/adhesion: cell-cell junction assembly |
 | Rho | actin cytoskeleton organization, polarity, adhesion/junction remodeling, MAPK/TOR output, cytokinesis, or vesicle traffic | 96 | 7/11 | actin/cytoskeleton/polarity/migration; cell-cell junction/adhesion; integrin/adhesion; MAPK/ERK/JNK signaling; septation/cytokinesis; TOR/nutrient signaling; vesicle/organelle traffic | actin/cytoskeleton/polarity/migration: actin cytoskeleton organization; cell-cell junction/adhesion: cell junction assembly; integrin/adhesion: regulation of focal adhesion assembly |
 | Rac | actin cytoskeleton organization, migration, adhesion/junction remodeling, immune-effector activation, MAPK/TOR output, or phagocytosis | 35 | 8/11 | actin/cytoskeleton/polarity/migration; cell-cell junction/adhesion; hematopoietic immune/platelet activation; integrin/adhesion; MAPK/ERK/JNK signaling; TOR/nutrient signaling; vesicle/organelle traffic | actin/cytoskeleton/polarity/migration: actin cytoskeleton organization; cell-cell junction/adhesion: regulation of cell-cell adhesion; hematopoietic immune/platelet activation: platelet activation |
