@@ -7,13 +7,7 @@ summary: >-
   upstream of APC/C-Cdc20 activation: USP44 opposes CDC20 ubiquitination and
   stabilizes the APC-inhibitory Mad2-CDC20 complex, whereas UBE2C and the
   APC2-APC11 catalytic module promote CDC20 ubiquitination and the transition
-  to active APC/C-Cdc20. The reusable APC/C-Cdc20 tier is already represented
-  in modules/metaphase_anaphase_transition_and_mitotic_exit.yaml and summarized
-  in modules/cell_cycle_progression.yaml. The GO-CAM source needs two repairs:
-  CDC20's occurs_in slot contains a biological-process term, and UBE2C is
-  incorrectly nested as a component of the anaphase-promoting complex even
-  though the local UBE2C review treats APC/C membership as over-annotation for
-  a transient E2 enzyme.
+  to active APC/C-Cdc20.
 activity_reviews:
 - activity_id: gomodel:6348a65d00002236/6348a65d00002251
   gene_product: UniProtKB:O00762
@@ -40,19 +34,38 @@ activity_reviews:
     resource: GO_CAM
     record: gomodel:6348a65d00002236/6348a65d00002251
     slot: enabled_by.part_of
-    requested_change: DELETE_VALUE
+    requested_change: CHECK
     asserted_value: GO:0005680
-    confidence: CONFIRMED
+    confidence: PROBABLE
     explanation: >-
       The UBE2C activity is nested under GO:0005680 anaphase-promoting complex.
-      UBE2C is a transient ubiquitin-conjugating E2 that acts with APC/C, but it
-      is not a stable APC/C subunit. The local UBE2C review marks the same
-      GO:0005680 rows as over-annotated and keeps GO:0061631 ubiquitin
-      conjugating enzyme activity as its core MF.
+      UBE2C is likely a transient ubiquitin-conjugating E2 that acts with APC/C
+      rather than a stable APC/C subunit: the local UBE2C review marks the same
+      GO:0005680 row as over-annotated from the direct APC/C E2 literature.
+      PMID:16413484, the source evidence for the complex membership, is only
+      abstract-level in the local cache, so the row should be checked against
+      the full text before deletion.
     supported_by:
     - reference_id: PMID:19822757
       supporting_text: >-
         UbcH10 and Ube2S constitute a physiological E2-module for APC/C
+  - defect_type: WRONG_REFERENCE
+    resource: GO_CAM
+    record: gomodel:6348a65d00002236/6348a65d00002251
+    slot: enabled_by / part_of / causal_associations
+    requested_change: CHECK
+    asserted_value: PMID:12629039
+    confidence: SUSPECTED
+    explanation: >-
+      The GO-CAM uses PMID:12629039 as its evidence for enabling O00762,
+      for placing the activity in positive regulation of mitotic
+      metaphase/anaphase transition and for the positive UBE2C-to-CDC20 causal
+      edge. PMID:12629039 is a RAG1 V(D)J recombination paper, and the local
+      cache is abstract-only and does not expose a UbcH10 or APC/C assay. The
+      intended evidence for these three assertions should be checked.
+    supported_by:
+    - reference_id: PMID:12629039
+      supporting_text: The RAG1 N-terminal domain is an E3 ubiquitin ligase.
   notes: >-
     The molecular function itself matches UBE2C's reviewed core
     ubiquitin-conjugating enzyme activity and its APC/C-dependent substrate
@@ -70,6 +83,7 @@ activity_reviews:
   verdict: UNCERTAIN
   qc_flags:
   - MISSING_EVIDENCE
+  - UNRESOLVED_COMPARTMENT
   consistency: NO_GENE_REVIEW
   supporting_text: >-
     USP44 deubiquitinates the APC coactivator Cdc20 both in vitro and in vivo
@@ -80,25 +94,38 @@ activity_reviews:
       ubiquitination to stabilize the Mad2-CDC20 checkpoint complex.
     supporting_text: >-
       USP44 deubiquitinates the APC coactivator Cdc20 both in vitro and in vivo
+  source_defects:
+  - defect_type: DUPLICATE_ASSERTION
+    resource: GO_CAM
+    record: gomodel:6348a65d00002236/6348a65d00002238
+    slot: causal_associations
+    requested_change: DELETE_ROW
+    asserted_value: >-
+      empty RO:0002630 negatively regulates
+      gomodel:6348a65d00002236/6348a65d00002247
+    confidence: CONFIRMED
+    explanation: >-
+      The USP44 activity has two negative causal edges to the same CDC20
+      activity. One edge is supported by PMID:17443180, while the other carries
+      no evidence and differs only by the empty evidence list. Keep the
+      PMID:17443180-supported edge and delete the unevidenced duplicate edge.
   notes: >-
     USP44 does not yet have a local human gene review, so the model's
     deubiquitinase activity and mitotic-spindle location cannot be compared
     against local core functions. The USP44 deubiquitinase role in spindle
     checkpoint maintenance is well aligned to the cited Stegmeier et al.
-    abstract. gocam-lint reports MISSING_EVIDENCE on one of the two duplicate
-    negative causal edges from USP44 to the CDC20 activity; the second copy is
-    supported by PMID:17443180 and captures the same sign and target, so the
-    unevidenced edge should be collapsed into the evidenced edge upstream.
+    abstract. The has_input association to the CDC20 molecule node correctly
+    represents CDC20 as USP44's deubiquitination substrate; it is not a
+    duplicate of the separate CDC20 molecular-function annoton.
 - activity_id: gomodel:6348a65d00002236/6348a65d00002247
   gene_product: UniProtKB:Q12834
   molecular_function: GO:0010997
   biological_process: GO:0045842
   cellular_component: GO:0007094
-  verdict: UNCERTAIN
+  verdict: WRONG
   qc_flags:
-  - GENERIC_MF
   - MISSING_EVIDENCE
-  consistency: MORE_GENERAL
+  consistency: CONSISTENT
   gene_review: file:human/CDC20/CDC20-ai-review.yaml
   supporting_text: >-
     Coactivators recognize substrate degrons, and enhance the affinity of the
@@ -125,27 +152,41 @@ activity_reviews:
     resource: GO_CAM
     record: gomodel:6348a65d00002236/6348a65d00002247
     slot: occurs_in
-    requested_change: CHECK
+    requested_change: DELETE_VALUE
     asserted_value: GO:0007094
     confidence: CONFIRMED
     explanation: >-
       The model puts GO:0007094 mitotic spindle assembly checkpoint signaling
       in the activity's occurs_in slot. GO:0007094 is a biological-process term,
-      not a cellular-component term, and should either be moved to part_of on a
-      checkpoint-specific CDC20 activity or replaced by a real compartment such
-      as cytosol or kinetochore.
+      not a cellular-component term, so it should be deleted from occurs_in.
+      If the model keeps the same CDC20 node for both checkpoint capture and
+      APC/C-Cdc20 activation, the process can remain on part_of or be separated
+      onto a checkpoint-specific CDC20 activity.
+  - defect_type: OTHER
+    resource: GO_CAM
+    record: gomodel:6348a65d00002236/6348a65d00002247
+    slot: causal_associations.evidence
+    requested_change: ADD
+    asserted_value: >-
+      RO:0002304 positively regulates
+      gomodel:6348a65d00002236/6348a65d00002260
+    corrected_value: supporting evidence
+    confidence: CONFIRMED
+    explanation: >-
+      The CDC20 activity has a positive causal edge to the ANAPC11 APC/C
+      catalytic activity, but that causal association has an empty evidence
+      list in the cached GO-CAM. Add direct evidence for the edge or delete it.
   notes: >-
     The model's CDC20 node compresses two roles represented separately in the
     CDC20 gene review: active APC/C binding and coactivation in the
     metaphase/anaphase transition, and checkpoint-mediated capture of CDC20 by
     the mitotic checkpoint complex. GO:0010997 anaphase-promoting complex
-    binding is a real CDC20 core function, but it is generic relative to the
-    GO:1990757 ubiquitin ligase activator activity that better describes the
-    positive CDC20-to-APC/C catalytic edge. gocam-lint reports that this
+    binding is the CDC20 molecular function the local gene review accepts for
+    this same GO-CAM, so the activity is consistent with the review, while
+    GO:1990757 ubiquitin ligase activator activity would make the
+    CDC20-to-APC/C catalytic edge more explicit. gocam-lint reports that this
     positive CDC20-to-ANAPC11 edge lacks direct evidence. The model also writes
-    GO:0007094, a biological process, into occurs_in; the right repair depends
-    on whether the source keeps one CDC20 node or splits checkpoint capture from
-    active APC/C-Cdc20 coactivation.
+    GO:0007094, a biological process, into occurs_in.
 - activity_id: gomodel:6348a65d00002236/6348a65d00002260
   gene_product: UniProtKB:Q9NYG5
   molecular_function: GO:0004842
@@ -188,6 +229,8 @@ references:
   title: >-
     Identification of a physiological E2 module for the human
     anaphase-promoting complex.
+- id: PMID:12629039
+  title: The RAG1 N-terminal domain is an E3 ubiquitin ligase.
 - id: PMID:27120157
   title: Molecular mechanism of APC/C activation by mitotic phosphorylation.
 - id: PMID:11535616
@@ -210,4 +253,9 @@ notes: >-
   modules unchanged because this model's additional USP44 deubiquitination
   branch regulates MCC persistence upstream of APC/C-Cdc20 activation rather
   than exposing a missing reusable step in the generic eukaryotic
-  APC/C-Cdc20, SAC or securin/separase/cohesin tiers.
+  APC/C-Cdc20, SAC or securin/separase/cohesin tiers. The GO-CAM source should
+  delete GO:0007094 from the CDC20 occurs_in slot, add evidence to the
+  CDC20-to-ANAPC11 causal edge, delete the empty duplicate USP44-to-CDC20 edge,
+  check whether UBE2C should be part_of APC/C, and check whether the
+  PMID:12629039 evidence on the UBE2C activity, process and causal edge was
+  mis-keyed.
