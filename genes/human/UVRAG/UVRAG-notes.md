@@ -46,3 +46,26 @@ Falcon deep research was started for UVRAG on 2026-06-02. The run timed out afte
 ### Review follow-up (2026-11-22)
 
 - The GO:0000323 lytic vacuole MODIFY row now carries a re-reading note: the lysosome replacement is retained as a non-core location only; action left for the vacuole series.
+
+## 2026-11-24 ORGANELLES endosome batch 2
+
+Stage rows and the GO:0000323 row checked under rule 11 (no GO:0005768 root row exists).
+
+- GO:0005770 late endosome (IEA, IDA PMID:19270696): stay ACCEPT (core). The curated line behind
+  the UniProt item names a late stage marker in its abstract:
+  [PMID:18843052 "UVRAG primarily associates with Rab9-positive endosomes"]. PMC2592660 returned no
+  full text from the PMC API, so endogenous versus tagged protein is unchecked. The activity is
+  placed at this stage by PMID:18552835 (class C Vps complex, Rab7 activity and autophagosome
+  fusion with late endosomes/lysosomes) and PMID:24550300 (fusogenic SNARE assembly).
+- GO:0005769 early endosome (IEA, EXP PMID:18552835, IDA PMID:19270696): ACCEPT to
+  KEEP_AS_NON_CORE. All three papers are abstract-only (PMC2878716 also returned no text); none
+  names an early endosome marker, PMID:19270696's abstract is about GFP-Rubicon, and UniProt
+  notes colocalisation with early endosomes is only partial (PMID:24056303). Kept on deference as
+  a minor pool; removed from the first core function's locations.
+- GO:0000323 lytic vacuole IBA: MODIFY to KEEP_AS_NON_CORE, replacements removed. The PAINT IBD at
+  PTN000389174 (PTHR15157) is seeded only by Q9P2Y5; lysosome is_a lytic vacuole (OAK), so the row
+  stands on UVRAG's lysosome lines, which are KEEP_AS_NON_CORE. Late endosome and autophagosome are
+  not lytic vacuoles, so they could not be MODIFY replacements. WRONG_QUALIFIER CHECK (GO_CENTRAL).
+  The MODIFY-without-propagation_review warning is gone.
+- Not changed: the GO:0031410 cytoplasmic vesicle MODIFY row still lists early endosome among its
+  replacements (now a non-core claim); validation does not warn, left for the coordinator.
