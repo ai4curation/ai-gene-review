@@ -49,9 +49,11 @@ PROCESS_CATEGORY_LABELS = {
     "camp_pka": "cAMP/PKA signaling",
     "integrin_adhesion": "integrin/adhesion",
     "mapk": "MAPK/ERK/JNK signaling",
+    "proliferation_cell_fate": "cell proliferation/fate",
     "nucleocytoplasmic_transport": "nucleocytoplasmic transport",
+    "receptor_pathway": "receptor signaling pathway",
     "septation_cytokinesis": "septation/cytokinesis",
-    "tor": "TORC1/nutrient signaling",
+    "tor": "TOR/nutrient signaling",
     "vesicle_traffic": "vesicle/organelle traffic",
 }
 
@@ -65,9 +67,17 @@ CATEGORY_PATTERNS = {
         r"\bcell polarity\b",
         r"\bcell projection\b",
         r"\bchemotaxis\b",
+        r"\baxon extension\b",
+        r"\baxon guidance\b",
+        r"\baxonogenesis\b",
+        r"\bdendrite morphogenesis\b",
         r"\bfilopod",
+        r"\bgrowth cone\b",
         r"\blamellipod",
+        r"\bneuron migration\b",
         r"\bneuron projection\b",
+        r"\bneurite\b",
+        r"\bpostsynaptic specialization assembly\b",
         r"\bpseudopod",
         r"\bruffle\b",
         r"\bbleb assembly\b",
@@ -84,6 +94,7 @@ CATEGORY_PATTERNS = {
         r"\bintegrin\b",
         r"\bcell-matrix adhesion\b",
         r"\bcell-substrate adhesion\b",
+        r"\bfocal adhesion\b",
     ),
     "mapk": (
         r"\bmapk\b",
@@ -92,12 +103,29 @@ CATEGORY_PATTERNS = {
         r"\bjnk cascade\b",
         r"\bp38mapk\b",
     ),
+    "proliferation_cell_fate": (
+        r"\bcell fate\b",
+        r"\bcell population proliferation\b",
+        r"\bvulval development\b",
+    ),
     "nucleocytoplasmic_transport": (
         r"\bnuclear export\b",
         r"\bnuclear import\b",
         r"\bnucleocytoplasmic transport\b",
         r"\bprotein import into nucleus\b",
         r"\brna export from nucleus\b",
+    ),
+    "receptor_pathway": (
+        r"\bb cell receptor signaling pathway\b",
+        r"\bepidermal growth factor receptor signaling pathway\b",
+        r"\bfc-epsilon receptor signaling pathway\b",
+        r"\bfibroblast growth factor receptor signaling pathway\b",
+        r"\binsulin receptor signaling pathway\b",
+        r"\binsulin-like growth factor receptor signaling pathway\b",
+        r"\bneurotrophin trk receptor signaling pathway\b",
+        r"\bsevenless signaling pathway\b",
+        r"\bt cell receptor signaling pathway\b",
+        r"\btorso signaling pathway\b",
     ),
     "septation_cytokinesis": (
         r"\bcell division\b",
@@ -119,9 +147,9 @@ CATEGORY_PATTERNS = {
         r"\bendosom",
         r"\bexocyt",
         r"\bgolgi\b",
-        r"\blysosom",
+        r"\blysosom(?:e|al) (?:localization|organization|transport)\b",
         r"\bphagocyt",
-        r"\bsecretory\b",
+        r"\bsecretory granule\b",
         r"\bvesicle",
     ),
 }
@@ -131,26 +159,47 @@ EXPECTED_CATEGORIES_BY_FAMILY = {
     "Cdc42": {
         "actin_cytoskeleton",
         "autophagy",
+        "integrin_adhesion",
+        "mapk",
         "septation_cytokinesis",
+        "tor",
         "vesicle_traffic",
     },
     "Rab": {"autophagy", "vesicle_traffic"},
-    "Rac": {"actin_cytoskeleton", "septation_cytokinesis", "vesicle_traffic"},
+    "Rac": {
+        "actin_cytoskeleton",
+        "integrin_adhesion",
+        "mapk",
+        "septation_cytokinesis",
+        "tor",
+        "vesicle_traffic",
+    },
     "Ral": {"actin_cytoskeleton", "vesicle_traffic"},
     "Ran": {"nucleocytoplasmic_transport"},
-    "Rap": {"actin_cytoskeleton", "integrin_adhesion", "mapk"},
+    "Rap": {
+        "actin_cytoskeleton",
+        "autophagy",
+        "integrin_adhesion",
+        "mapk",
+        "vesicle_traffic",
+    },
     "Ras": {
         "actin_cytoskeleton",
         "autophagy",
         "camp_pka",
         "integrin_adhesion",
         "mapk",
+        "proliferation_cell_fate",
+        "receptor_pathway",
         "tor",
         "vesicle_traffic",
     },
     "Rho": {
         "actin_cytoskeleton",
+        "integrin_adhesion",
+        "mapk",
         "septation_cytokinesis",
+        "tor",
         "vesicle_traffic",
     },
     "septation": {"septation_cytokinesis"},
@@ -163,19 +212,25 @@ STATIC_MAPPING_BY_FAMILY = {
     "ARF": "vesicle-mediated transport, Golgi traffic, secretion, or endocytosis",
     "Cdc42": (
         "actin cytoskeleton organization, polarity, autophagy, "
-        "cytokinesis, or vesicle traffic"
+        "adhesion, MAPK/TOR output, cytokinesis, or vesicle traffic"
     ),
     "Rab": "vesicle-mediated transport, organelle localization, or autophagy",
-    "Rac": "actin cytoskeleton organization, migration, or phagocytosis",
+    "Rac": (
+        "actin cytoskeleton organization, migration, adhesion, "
+        "MAPK/TOR output, or phagocytosis"
+    ),
     "Ral": "vesicle trafficking, exocytosis, or cytoskeleton organization",
     "Ran": "nucleocytoplasmic transport",
-    "Rap": "integrin/adhesion signaling or MAPK-linked output",
+    "Rap": (
+        "integrin/adhesion signaling, MAPK-linked output, autophagy, or vesicle traffic"
+    ),
     "Ras": (
         "MAPK/ERK, TOR/nutrient, cAMP/PKA, autophagy, polarity/adhesion, "
-        "or vesicle-traffic output"
+        "receptor signaling, proliferation/fate, or vesicle-traffic output"
     ),
     "Rho": (
-        "actin cytoskeleton organization, polarity, cytokinesis, or vesicle traffic"
+        "actin cytoskeleton organization, polarity, adhesion, MAPK/TOR output, "
+        "cytokinesis, or vesicle traffic"
     ),
     "septation": "septation-initiation-network control of cytokinesis",
     "small_GTPase": "the specific Ras/Rab/Rho/Rac/Ran/Rap/Ral/ARF downstream process",
@@ -244,6 +299,7 @@ EXAMPLE_FIELDS = [
 
 EXAMPLES_PER_BUCKET = 8
 HIGH_VALUE_TABLE_ROWS = 12
+SIGN_INVERTIBLE_CATEGORIES = {"autophagy", "tor"}
 
 BUCKET_ORDER = [
     "explicit_downstream_replacement",
@@ -274,6 +330,11 @@ class ProcessTerm:
 def read_tsv(path: Path) -> list[dict[str, str]]:
     with path.open(newline="") as handle:
         return list(csv.DictReader(handle, delimiter="\t"))
+
+
+def read_ids(path: Path) -> set[str]:
+    with path.open(newline="") as handle:
+        return {row[0] for row in csv.reader(handle) if row}
 
 
 def write_tsv(
@@ -341,6 +402,13 @@ def replacement_looks_like_process(term_label: str) -> bool:
     )
 
 
+def load_bp_term_ids() -> set[str]:
+    paths = sorted((REPO / "cache/enums").glob("gobiologicalprocessenum_*.csv"))
+    if not paths:
+        raise ValueError("No cached gobiologicalprocessenum_*.csv found")
+    return read_ids(paths[0])
+
+
 def assert_value_loss_family_maps_complete() -> None:
     families = set(FAMILY_ORDER) - {"outside_target"}
     for name, mapping in (
@@ -355,7 +423,11 @@ def assert_value_loss_family_maps_complete() -> None:
             )
 
 
-def sign_compatible(target_sign: str, process_label: str) -> bool:
+def sign_compatible(target_sign: str, process: ProcessTerm) -> bool:
+    if SIGN_INVERTIBLE_CATEGORIES.intersection(process.categories):
+        return True
+
+    process_label = process.term_label
     process_sign = term_sign(process_label)
     if target_sign == "positive" and process_sign == "negative":
         return False
@@ -459,7 +531,7 @@ def add_process_term(
 
 
 def collect_process_terms(
-    review: dict[str, object], target_terms: set[str]
+    review: dict[str, object], target_terms: set[str], bp_terms: set[str]
 ) -> list[ProcessTerm]:
     process_terms: dict[str, ProcessTerm] = {}
     for ann in review.get("existing_annotations") or []:
@@ -470,7 +542,7 @@ def collect_process_terms(
         term_id = str(term.get("id") or "")
         term_label = str(term.get("label") or "")
         qualifier = str(ann.get("qualifier") or "")
-        if is_bp_annotation(ann) and term_id not in target_terms:
+        if is_bp_annotation(ann) and term_id not in target_terms and action != "MODIFY":
             add_process_term(
                 process_terms,
                 term_id,
@@ -488,6 +560,7 @@ def collect_process_terms(
             replacement_label = str(replacement.get("label") or "")
             if (
                 replacement_id
+                and replacement_id in bp_terms
                 and replacement_id not in target_terms
                 and replacement_looks_like_process(replacement_label)
             ):
@@ -508,7 +581,7 @@ def collect_process_terms(
                     term_id,
                     str(term.get("label") or ""),
                     "core_function",
-                    "ACCEPT",
+                    "",
                 )
 
     return sorted(
@@ -539,6 +612,8 @@ def row_bucket(
         return "not_retained"
     if action == "UNDECIDED":
         return "undecided"
+    if action in {"PENDING", "TOO_GENERAL"}:
+        raise ValueError(f"{action} is not a resolved retained action")
     if outside_replacements:
         return "explicit_downstream_replacement"
     if likely_terms:
@@ -553,7 +628,7 @@ def row_bucket(
 
 
 def outside_replacements(
-    row: dict[str, str], target_terms: set[str]
+    row: dict[str, str], target_terms: set[str], bp_terms: set[str]
 ) -> list[tuple[str, str]]:
     ids = row["replacement_term_ids"].split("|") if row["replacement_term_ids"] else []
     labels = (
@@ -564,7 +639,9 @@ def outside_replacements(
     return [
         (term_id, label)
         for term_id, label in zip(ids, labels, strict=True)
-        if term_id not in target_terms and replacement_looks_like_process(label)
+        if term_id in bp_terms
+        and term_id not in target_terms
+        and replacement_looks_like_process(label)
     ]
 
 
@@ -577,8 +654,7 @@ def relevant_process_terms(
     return [
         term
         for term in process_terms
-        if expected.intersection(term.categories)
-        and sign_compatible(target_sign, term.term_label)
+        if expected.intersection(term.categories) and sign_compatible(target_sign, term)
     ]
 
 
@@ -611,6 +687,7 @@ def collect_value_loss_rows(
     reviewed_rows: list[dict[str, str]],
 ) -> tuple[list[dict[str, str]], list[dict[str, str]]]:
     target_ids = set(target_terms)
+    bp_terms = load_bp_term_ids()
     rows_by_path: dict[str, list[dict[str, str]]] = defaultdict(list)
     reviews_by_path: dict[str, dict[str, object]] = {}
     process_terms_by_path: dict[str, list[ProcessTerm]] = {}
@@ -631,7 +708,9 @@ def collect_value_loss_rows(
             zip(rows, annotations, strict=True), start=1
         ):
             assert_same_annotation(row, ann, rel_path, index)
-        process_terms_by_path[rel_path] = collect_process_terms(review, target_ids)
+        process_terms_by_path[rel_path] = collect_process_terms(
+            review, target_ids, bp_terms
+        )
 
     value_rows: list[dict[str, str]] = []
     for row in reviewed_rows:
@@ -646,7 +725,7 @@ def collect_value_loss_rows(
             },
             key=category_order,
         )
-        replacements = outside_replacements(row, target_ids)
+        replacements = outside_replacements(row, target_ids, bp_terms)
         core_terms = [term for term in likely_terms if term.source == "core_function"]
         bucket = row_bucket(row, replacements, likely_terms, process_terms)
 
@@ -993,10 +1072,14 @@ def write_summary(rows: list[dict[str, str]]) -> None:
         "The highest-value buckets are rows where the only reviewed same-gene "
         "replacement is still another target-branch term, or where the same "
         "gene has a role MF such as GEF/GAP activity but no likely actin, "
-        "vesicle-traffic, nucleocytoplasmic-transport, TORC1, MAPK, or cAMP/PKA "
+        "vesicle-traffic, nucleocytoplasmic-transport, TOR, MAPK, or cAMP/PKA "
         "process term. Removing these rows without a downstream mapping would "
         "turn a process-level switch statement into only a molecular-function "
         "statement.",
+        "",
+        "Opposite-sign downstream labels are excluded except for TOR and "
+        "autophagy, where the biological sign commonly inverts across the "
+        "pathway step from an upstream small GTPase to the downstream process.",
     ]
     no_other_bp_rows = [
         row for row in retained if row["value_loss_bucket"] == "no_other_bp"
