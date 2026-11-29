@@ -58,6 +58,7 @@ PROCESS_CATEGORY_LABELS = {
 }
 
 COARSE_CONTEXT_CATEGORY_LABELS = {
+    "migration_axon_guidance": "migration/motility/axon-guidance outcome",
     "proliferation_cell_fate": "cell proliferation/differentiation/fate outcome",
     "receptor_pathway": "receptor pathway containing Ras",
 }
@@ -96,7 +97,9 @@ CATEGORY_PATTERNS = {
     ),
     "camp_pka": (
         r"\badenylate cyclase\b",
+        r"\bcamp signaling\b",
         r"\bcamp/?pka\b",
+        r"\bcamp-mediated signaling\b",
         r"\bchemotaxis to camp\b",
         r"\bcyclic amp\b",
         r"\bpka signal",
@@ -179,6 +182,19 @@ COARSE_CONTEXT_PATTERNS = {
         r"\bsevenless signaling pathway\b",
         r"\bt cell receptor signaling pathway\b",
         r"\btorso signaling pathway\b",
+    ),
+}
+
+RAS_COARSE_CONTEXT_PATTERNS = {
+    "migration_axon_guidance": (
+        r"\baxon extension\b",
+        r"\baxon guidance\b",
+        r"\baxonogenesis\b",
+        r"\bcell migration\b",
+        r"\bcell morphogenesis\b",
+        r"\bcell motility\b",
+        r"\bneuron migration\b",
+        r"\bneuron projection\b",
     ),
 }
 
@@ -422,6 +438,10 @@ class ProcessTerm:
         return categorize_coarse_context(self.term_label)
 
     @property
+    def ras_coarse_context_categories(self) -> tuple[str, ...]:
+        return categorize_ras_coarse_context(self.term_label)
+
+    @property
     def evidence_bucket(self) -> str:
         if self.evidence_type:
             return evidence_bucket(self.evidence_type)
@@ -495,12 +515,25 @@ def coarse_context_categories_for_text(text: str) -> tuple[str, ...]:
     )
 
 
+def ras_coarse_context_categories_for_text(text: str) -> tuple[str, ...]:
+    text = text.lower()
+    return tuple(
+        category
+        for category, patterns in RAS_COARSE_CONTEXT_PATTERNS.items()
+        if any(re.search(pattern, text) for pattern in patterns)
+    )
+
+
 def categorize_process(label: str) -> tuple[str, ...]:
     return categories_for_text(label)
 
 
 def categorize_coarse_context(label: str) -> tuple[str, ...]:
     return coarse_context_categories_for_text(label)
+
+
+def categorize_ras_coarse_context(label: str) -> tuple[str, ...]:
+    return ras_coarse_context_categories_for_text(label)
 
 
 def is_bp_annotation(ann: dict[str, object]) -> bool:
@@ -531,9 +564,7 @@ def assert_value_loss_family_maps_complete() -> None:
             )
 
 
-def sign_compatible(
-    target_sign: str, process: ProcessTerm, admitted_categories: set[str]
-) -> bool:
+def sign_compatible(target_sign: str, process: ProcessTerm) -> bool:
     process_label = process.term_label
     process_sign = term_sign(process_label)
     if target_sign == "positive" and process_sign == "negative":
@@ -764,27 +795,62 @@ def outside_replacements(
     ]
 
 
+def ras_coarse_context_applies(
+    row: dict[str, str],
+    path_target_families: set[str],
+) -> bool:
+    return row["term_family"] == "Ras" or (
+        row["term_family"] == "small_GTPase" and "Ras" in path_target_families
+    )
+
+
+def coarse_context_categories_for_row(
+    process: ProcessTerm,
+    demote_ras_cell_behavior: bool,
+) -> tuple[str, ...]:
+    categories = list(process.coarse_context_categories)
+    if demote_ras_cell_behavior:
+        categories.extend(process.ras_coarse_context_categories)
+    return tuple(dict.fromkeys(categories))
+
+
+def admitted_categories(
+    row: dict[str, str],
+    process: ProcessTerm,
+    demote_ras_cell_behavior: bool,
+) -> set[str]:
+    categories = set(process.categories).intersection(
+        EXPECTED_CATEGORIES_BY_FAMILY[row["term_family"]]
+    )
+    if demote_ras_cell_behavior and process.ras_coarse_context_categories:
+        categories.discard("actin_cytoskeleton")
+    return categories
+
+
 def category_matching_process_terms(
     row: dict[str, str],
     process_terms: list[ProcessTerm],
+    demote_ras_cell_behavior: bool,
 ) -> list[ProcessTerm]:
-    expected = EXPECTED_CATEGORIES_BY_FAMILY[row["term_family"]]
-    return [term for term in process_terms if expected.intersection(term.categories)]
-
-
-def admitted_categories(row: dict[str, str], process: ProcessTerm) -> set[str]:
-    return set(process.categories).intersection(
-        EXPECTED_CATEGORIES_BY_FAMILY[row["term_family"]]
-    )
+    return [
+        term
+        for term in process_terms
+        if admitted_categories(row, term, demote_ras_cell_behavior)
+    ]
 
 
 def coarse_context_process_terms(
     row: dict[str, str],
     process_terms: list[ProcessTerm],
+    demote_ras_cell_behavior: bool,
 ) -> list[ProcessTerm]:
     if row["term_family"] not in {"Ras", "small_GTPase"}:
         return []
-    return [term for term in process_terms if term.coarse_context_categories]
+    return [
+        term
+        for term in process_terms
+        if coarse_context_categories_for_row(term, demote_ras_cell_behavior)
+    ]
 
 
 def current_coverage_process_terms(
@@ -808,11 +874,7 @@ def relevant_process_terms(
     category_terms: list[ProcessTerm],
 ) -> list[ProcessTerm]:
     target_sign = row["term_sign"] or term_sign(row["term_label"])
-    return [
-        term
-        for term in category_terms
-        if sign_compatible(target_sign, term, admitted_categories(row, term))
-    ]
+    return [term for term in category_terms if sign_compatible(target_sign, term)]
 
 
 def opposite_sign_process_terms(
@@ -909,16 +971,23 @@ def collect_value_loss_rows(
     for row in reviewed_rows:
         process_terms = process_terms_by_path[row["path"]]
         coverage_terms = current_coverage_process_terms(process_terms)
-        category_terms = category_matching_process_terms(row, coverage_terms)
+        path_target_families = {
+            target_row["term_family"] for target_row in rows_by_path[row["path"]]
+        }
+        demote_ras_cell_behavior = ras_coarse_context_applies(row, path_target_families)
+        category_terms = category_matching_process_terms(
+            row, coverage_terms, demote_ras_cell_behavior
+        )
         likely_terms = relevant_process_terms(row, category_terms)
         opposite_sign_terms = opposite_sign_process_terms(row, category_terms)
-        coarse_context_terms = coarse_context_process_terms(row, coverage_terms)
+        coarse_context_terms = coarse_context_process_terms(
+            row, coverage_terms, demote_ras_cell_behavior
+        )
         categories = sorted(
             {
                 category
                 for term in likely_terms
-                for category in term.categories
-                if category in EXPECTED_CATEGORIES_BY_FAMILY[row["term_family"]]
+                for category in admitted_categories(row, term, demote_ras_cell_behavior)
             },
             key=category_order,
         )
@@ -926,8 +995,7 @@ def collect_value_loss_rows(
             {
                 category
                 for term in opposite_sign_terms
-                for category in term.categories
-                if category in EXPECTED_CATEGORIES_BY_FAMILY[row["term_family"]]
+                for category in admitted_categories(row, term, demote_ras_cell_behavior)
             },
             key=category_order,
         )
@@ -935,7 +1003,9 @@ def collect_value_loss_rows(
             {
                 category
                 for term in coarse_context_terms
-                for category in term.coarse_context_categories
+                for category in coarse_context_categories_for_row(
+                    term, demote_ras_cell_behavior
+                )
             },
             key=coarse_context_category_order,
         )
@@ -1469,12 +1539,12 @@ def write_summary(rows: list[dict[str, str]]) -> None:
         "same GO ID as a `NEW` proposal on the same gene, because that process "
         "is a local proposal rather than existing BP coverage.",
         "",
-        "Ras receptor-pathway terms and generic cell proliferation/fate terms "
-        "are written to `coarse_context_*` columns only for Ras and "
-        "small_GTPase target rows, but they are not counted as likely "
+        "Ras receptor-pathway terms, generic cell proliferation/fate terms, "
+        "and migration/motility/axon-guidance labels on Ras-like target rows "
+        "are written to `coarse_context_*`, but they are not counted as likely "
         "downstream coverage: receptor pathways contain the Ras activation "
-        "step, and proliferation/differentiation/fate labels are coarser "
-        "outcomes.",
+        "step, while proliferation/differentiation/fate and cell-behavior "
+        "labels are coarser outcomes.",
         "",
         "## Value-Loss Buckets",
         "",
@@ -1620,8 +1690,9 @@ def write_summary(rows: list[dict[str, str]]) -> None:
             "",
             "## Coarse Ras Context Without Mechanistic Coverage",
             "",
-            "These retained rows have same-gene receptor-pathway or generic "
-            "proliferation/fate BPs, but no sign-compatible downstream BP. "
+            "These retained rows have same-gene receptor-pathway, generic "
+            "proliferation/fate, or Ras-side migration/motility/axon-guidance "
+            "BPs, but no sign-compatible downstream BP. "
             "The coarse terms are useful review context, not replacements for "
             "a target-branch Ras activation step.",
             "",
