@@ -134,6 +134,7 @@ CATEGORY_PATTERNS = {
         r"\brna export from nucleus\b",
     ),
     "septation_cytokinesis": (
+        r"\bcell septum\b",
         r"\bmitotic cell division\b",
         r"\bcontractile ring\b",
         r"\bcytokinesis\b",
@@ -184,7 +185,6 @@ EXPECTED_CATEGORIES_BY_FAMILY = {
     "ARF": {"vesicle_traffic"},
     "Cdc42": {
         "actin_cytoskeleton",
-        "autophagy",
         "cell_junction",
         "integrin_adhesion",
         "mapk",
@@ -207,7 +207,6 @@ EXPECTED_CATEGORIES_BY_FAMILY = {
     "Ran": {"nucleocytoplasmic_transport"},
     "Rap": {
         "actin_cytoskeleton",
-        "autophagy",
         "cell_junction",
         "hematopoietic_activation",
         "integrin_adhesion",
@@ -216,7 +215,6 @@ EXPECTED_CATEGORIES_BY_FAMILY = {
     },
     "Ras": {
         "actin_cytoskeleton",
-        "autophagy",
         "camp_pka",
         "cell_junction",
         "hematopoietic_activation",
@@ -243,8 +241,8 @@ EXPECTED_CATEGORIES_BY_FAMILY["small_GTPase"] = set().union(
 STATIC_MAPPING_BY_FAMILY = {
     "ARF": "vesicle-mediated transport, Golgi traffic, secretion, or endocytosis",
     "Cdc42": (
-        "actin cytoskeleton organization, polarity, autophagy, "
-        "adhesion/junction remodeling, MAPK/TOR output, cytokinesis, "
+        "actin cytoskeleton organization, polarity, adhesion/junction "
+        "remodeling, MAPK/TOR output, cytokinesis, "
         "or vesicle traffic"
     ),
     "Rab": "vesicle-mediated transport, organelle localization, or autophagy",
@@ -257,11 +255,11 @@ STATIC_MAPPING_BY_FAMILY = {
     "Ran": "nucleocytoplasmic transport",
     "Rap": (
         "integrin or cell-cell adhesion signaling, immune/platelet activation, "
-        "MAPK-linked output, autophagy, or vesicle traffic"
+        "MAPK-linked output, or vesicle traffic"
     ),
     "Ras": (
-        "MAPK/ERK, TOR/nutrient, cAMP/PKA, autophagy, polarity/adhesion, "
-        "junction remodeling, immune/platelet activation, or vesicle-traffic output"
+        "MAPK/ERK, TOR/nutrient, cAMP/PKA, polarity/adhesion, junction "
+        "remodeling, immune/platelet activation, or vesicle-traffic output"
     ),
     "Rho": (
         "actin cytoskeleton organization, polarity, adhesion/junction remodeling, "
@@ -626,11 +624,12 @@ def collect_process_terms(
         term_label = str(term.get("label") or "")
         qualifier = str(ann.get("qualifier") or "")
         if is_bp_annotation(ann) and term_id not in target_terms and action != "MODIFY":
+            source = "new_proposal" if action == "NEW" else "reviewed_annotation"
             add_process_term(
                 process_terms,
                 term_id,
                 term_label,
-                "reviewed_annotation",
+                source,
                 action,
                 qualifier,
                 str(ann.get("evidence_type") or ""),
@@ -758,6 +757,22 @@ def coarse_context_process_terms(
     return [term for term in process_terms if term.coarse_context_categories]
 
 
+def current_coverage_process_terms(
+    process_terms: list[ProcessTerm],
+) -> list[ProcessTerm]:
+    new_proposal_term_ids = {
+        term.term_id for term in process_terms if term.source == "new_proposal"
+    }
+    return [
+        term
+        for term in process_terms
+        if term.source != "new_proposal"
+        and not (
+            term.source == "core_function" and term.term_id in new_proposal_term_ids
+        )
+    ]
+
+
 def relevant_process_terms(
     row: dict[str, str],
     category_terms: list[ProcessTerm],
@@ -863,10 +878,11 @@ def collect_value_loss_rows(
     value_rows: list[dict[str, str]] = []
     for row in reviewed_rows:
         process_terms = process_terms_by_path[row["path"]]
-        category_terms = category_matching_process_terms(row, process_terms)
+        coverage_terms = current_coverage_process_terms(process_terms)
+        category_terms = category_matching_process_terms(row, coverage_terms)
         likely_terms = relevant_process_terms(row, category_terms)
         opposite_sign_terms = opposite_sign_process_terms(row, category_terms)
-        coarse_context_terms = coarse_context_process_terms(row, process_terms)
+        coarse_context_terms = coarse_context_process_terms(row, coverage_terms)
         categories = sorted(
             {
                 category
@@ -1378,12 +1394,19 @@ def write_summary(rows: list[dict[str, str]]) -> None:
         broad_gate_sentence(existing, likely),
         "",
         "`*_bp_source_count` columns count distinct source tuples from reviewed "
-        "annotations, `MODIFY` replacements, and `core_functions`. "
+        "annotations, `NEW` proposals, `MODIFY` replacements, and "
+        "`core_functions`. "
         "`*_bp_count` columns deduplicate those sources by GO term ID. "
         "`kept_non_target_bp_count` is not directly comparable to "
         "`has_non_target_bp` from `local_review_actions.tsv`, which was "
         "calculated from raw cached GOA before local review actions and "
         "`MODIFY` replacements were applied.",
+        "",
+        "Non-target `NEW` proposals are written to `local_same_gene_bp_terms.tsv` "
+        "for auditability but excluded from likely downstream and coarse-context "
+        "matching. A `core_function` process is excluded too when it has the "
+        "same GO ID as a `NEW` proposal on the same gene, because that process "
+        "is a local proposal rather than existing BP coverage.",
         "",
         "Ras receptor-pathway terms and generic cell proliferation/fate terms "
         "are written to `coarse_context_*` columns, but they are not counted "
@@ -1478,7 +1501,9 @@ def write_summary(rows: list[dict[str, str]]) -> None:
             "",
             "`reviewed_annotation` sources are retained existing GOA rows; "
             "`modify_replacement` and `core_function` sources are local "
-            "review statements rather than current GOA annotations.",
+            "review statements rather than current GOA annotations. "
+            "`new_proposal` sources are audit-only and are excluded from this "
+            "coverage bucket.",
             "",
         ]
         lines += markdown_table(
@@ -1585,10 +1610,11 @@ def write_summary(rows: list[dict[str, str]]) -> None:
         "pass; they are useful for prioritizing examples but should be audited "
         "before treating any single row as a policy exemplar.",
         "",
-        "Autophagy is allowed to invert sign because active TORC1 suppresses "
-        "autophagy. Other same-gene matches with the opposite sign are "
-        "reported under `opposite_sign_downstream_present` instead of being "
-        "counted as sign-compatible likely downstream terms.",
+        "Autophagy is allowed to invert sign only for families whose gates still "
+        "admit autophagy, because active TORC1 suppresses autophagy. Other "
+        "same-gene matches with the opposite sign are reported under "
+        "`opposite_sign_downstream_present` instead of being counted as "
+        "sign-compatible likely downstream terms.",
     ]
     no_other_bp_rows = [
         row for row in retained if row["value_loss_bucket"] == "no_other_bp"
