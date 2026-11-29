@@ -23,6 +23,7 @@ import tempfile
 import time
 from datetime import datetime, timezone
 from pathlib import Path
+from typing import Any
 
 import yaml
 
@@ -192,6 +193,33 @@ def read_rows(path: Path) -> tuple[list[str], dict[str, dict[str, str]]]:
     return header, result
 
 
+def generated_csv_files(fresh: Path) -> list[Path]:
+    """Accept only LTV CSVs and paired enum markers, ignoring transient locks.
+
+    Inspect every non-lock file so new output formats cannot silently disappear
+    from a refresh. In particular, the repository's TSV cache is not LTV output.
+    """
+    names = inventory(fresh)
+    csv_files = []
+    for name in names:
+        relative = Path(name)
+        if len(relative.parts) == 2:
+            if relative.parts[0] == "enums":
+                if relative.suffix == ".csv":
+                    csv_files.append(fresh / relative)
+                    continue
+                if (
+                    name.endswith(".csv.complete")
+                    and name.removesuffix(".complete") in names
+                ):
+                    continue
+            elif relative.name == "terms.csv":
+                csv_files.append(fresh / relative)
+                continue
+        raise ValueError(f"Unexpected LTV output: {relative}")
+    return csv_files
+
+
 def make_candidate(retained: Path, fresh: Path, candidate: Path) -> dict:
     """Overlay revalidated entries, retaining unrelated data and stable timestamps.
 
@@ -199,6 +227,7 @@ def make_candidate(retained: Path, fresh: Path, candidate: Path) -> dict:
     Fresh completion markers are retained only with their matching enum CSV.
     The caller must reject incomplete closures and unapproved membership losses.
     """
+    generated = generated_csv_files(fresh)
     shutil.copytree(retained, candidate, ignore=shutil.ignore_patterns("*.lock"))
     changes: dict = {
         "labels_added": [],
@@ -208,12 +237,10 @@ def make_candidate(retained: Path, fresh: Path, candidate: Path) -> dict:
         "enums": [],
         "incomplete_enums": [],
     }
-    for source in sorted(fresh.rglob("*.csv")):
+    for source in generated:
         if check_file(source):
             raise ValueError(f"Invalid generated cache ordering: {source}")
         relative = source.relative_to(fresh)
-        if not (relative.parts[0] == "enums" or source.name == "terms.csv"):
-            raise ValueError(f"Unexpected LTV output: {relative}")
         target = candidate / relative
         header, new = read_rows(source)
         old_header, old = read_rows(target) if target.exists() else (header, {})
@@ -299,10 +326,67 @@ def apply_candidate(candidate: Path, retained: Path, expected: dict[str, str]) -
         shutil.rmtree(stage)
 
 
+def summary_examples(value: Any) -> Any:
+    """Copy bounded examples without modifying the full diagnostic report."""
+    if isinstance(value, list):
+        examples = [summary_examples(item) for item in value[:10]]
+        if len(value) > 10:
+            return {
+                "examples": examples,
+                "omitted": len(value) - 10,
+                "full_details": "report.yaml",
+            }
+        return examples
+    if isinstance(value, dict):
+        return {key: summary_examples(item) for key, item in value.items()}
+    if isinstance(value, str) and len(value) > 512:
+        return value[:512] + "… [text omitted; see report.yaml]"
+    return value
+
+
+def summary_yaml(value: Any) -> str:
+    """Bound each of the five summary blocks to 6 KB, including Unicode text.
+
+    A field-length cap alone cannot bound arbitrary dictionaries or nested
+    findings. This final byte cap leaves ample room below GitHub's body limit
+    for counts, headings and the workflow URL. The report itself is lossless.
+    """
+    content = yaml.safe_dump(
+        summary_examples(value), sort_keys=False, allow_unicode=True
+    ).rstrip()
+    encoded = content.encode("utf-8")
+    if len(encoded) > 6000:
+        content = encoded[:6000].decode("utf-8", errors="ignore").rsplit("\n", 1)[0]
+        content += "\n# Additional text omitted; see report.yaml."
+    return f"```yaml\n{content}\n```"
+
+
 def write_report(report: dict, output_dir: Path) -> None:
     """Atomically checkpoint diagnostics and a durable, reviewable PR summary."""
     changes = report.get("changes", {})
     advisory = len(report.get("online", {}).get("advisory_label_mismatches", []))
+    blocking = []
+    for phase in ("online", "offline"):
+        result = report.get(phase, {})
+        mismatches = result.get("blocking_label_mismatches", [])
+        errors = [
+            finding
+            for finding in result.get("other_findings", [])
+            if finding["severity"] == "ERROR"
+        ]
+        blocking.extend(
+            [
+                f"{phase}: blocking label mismatches: **{len(mismatches)}**; validation errors: **{len(errors)}**.",
+                "",
+                summary_yaml(
+                    {
+                        "blocking_label_mismatches": mismatches,
+                        "validation_errors": errors,
+                    }
+                ),
+                "",
+            ]
+        )
     summary = [
         "Refresh ontology term caches",
         "",
@@ -319,23 +403,21 @@ def write_report(report: dict, output_dir: Path) -> None:
         f"Advisory label mismatches: **{advisory}** (online pass; offline repeats are not double-counted).",
         "Candidate counts describe only generated files; an incomplete run does not certify a refresh.",
         "",
-        "```yaml",
-        yaml.safe_dump(changes, sort_keys=False, allow_unicode=True).rstrip(),
-        "```",
+        summary_yaml(changes),
+        "",
+        "## Blocking findings",
+        "",
+        "Counts are per phase; an offline replay can repeat an online finding.",
+        "",
+        *blocking,
         "",
         "## Failures",
         "",
-        yaml.safe_dump(
-            report["failures"], sort_keys=False, allow_unicode=True
-        ).rstrip(),
+        summary_yaml(report["failures"]),
         "",
         "## Provenance",
         "",
-        "```yaml",
-        yaml.safe_dump(
-            report["provenance"], sort_keys=False, allow_unicode=True
-        ).rstrip(),
-        "```",
+        summary_yaml(report["provenance"]),
         "",
         "Only complete fresh enum closures may be applied; unrelated entries are retained, not claimed refreshed.",
         "Curated records and provider research are unchanged. Refs #5731.",

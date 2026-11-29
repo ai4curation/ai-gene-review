@@ -35,6 +35,10 @@ By default **any membership removal blocks application**. Inspect the per-enum
 before/after counts and ontology changes, then explicitly authorize a bounded
 number with `--max-enum-removals N` if justified. This is a removal budget, not
 permission to use incomplete closures or ignore validation failures.
+The allowance is an aggregate across refreshed enums: inspect each enum's removed
+count before choosing it. The first production run needs human inspection: it may
+add completion markers to existing closures, and obsolete memberships will block
+the default zero-removal run until the losses are understood.
 
 LTV keys enum files by their definition. Identical `GOTermEnum` definitions in
 family and mapping schemas share a cache file; refreshing that full closure also
@@ -60,6 +64,14 @@ logs expire. Use a fresh output directory for each attempt; existing evidence is
 never overwritten. Interrupted cache swaps keep a recovery directory outside any
 automatically deleted temporary context.
 
+The summary keeps exact counts and bounded examples, including blocking label
+mismatches and ERROR findings for each validation phase. Long lists and messages
+are abbreviated to keep maintenance PR bodies within GitHub's size limit. The
+workflow also publishes this summary on failed runs, so the blocking examples
+can be read on the run page without downloading the artifact. The
+artifact's `report.yaml` retains the complete data; preserve it separately if the
+full details are needed beyond artifact retention.
+
 The scheduled job deliberately does not restore OAK SQLite databases, so the
 available builds are resolved afresh. Locally, an existing OAK database **is**
 reused: refreshing LTV's CSV files does not update that database. The report records
@@ -68,9 +80,13 @@ tool versions and retrieval times. OLS remains a live, unpinned source, not an
 asserted immutable release. Cache PR commit messages retain this provenance;
 detailed reports/logs are workflow artifacts retained for 14 days.
 
-This command owns LTV's label/membership caches, not `cache/ontologies/go.tsv`:
-that separate label cache remains managed by `just update-cache go` and
-`just fix-labels`. Relative CLI paths are resolved from the repository root,
+This command owns LTV's CSV label/membership caches and enum completion markers,
+not `cache/ontologies/go.tsv`. Unexpected staging files are rejected rather than
+silently ignored. From the repository root, build the separate TSV label cache
+with `uv run python -m ai_gene_review.tools.build_ontology_cache --ontology go`.
+The consumer `uv run python -m ai_gene_review.tools.fix_labels --dry-run` previews
+curated YAML label changes using that TSV; it does not refresh either cache.
+Relative refresh CLI paths are resolved from the repository root,
 including when invoked from a subdirectory.
 
 The workflow leaves curated records and provider research untouched. If ontology

@@ -6,7 +6,11 @@ import pytest
 import yaml
 
 from ai_gene_review.tools.ontology_cache_coverage import DocumentKind
-from ai_gene_review.tools.ontology_cache_refresh import refresh
+from ai_gene_review.tools.ontology_cache_refresh import (
+    make_candidate,
+    refresh,
+    write_report,
+)
 
 
 @pytest.fixture
@@ -97,6 +101,12 @@ def test_refresh_rechecks_stale_labels_and_verifies_membership(corpus):
     candidate = corpus["output_dir"] / "candidate-cache"
     assert "stale label" not in (candidate / "test/terms.csv").read_text()
     assert len(list(candidate.rglob("*.complete"))) == 1
+    fresh_files = [
+        p for p in (corpus["output_dir"] / "fresh-cache").rglob("*") if p.is_file()
+    ]
+    assert {p.suffix for p in fresh_files} <= {".csv", ".complete", ".lock"}
+    assert any(p.name == "terms.csv" for p in fresh_files)
+    assert not any(p.suffix == ".tsv" for p in fresh_files)
 
 
 def test_apply_preserves_unrelated_files_and_avoids_timestamp_only_churn(corpus):
@@ -290,3 +300,96 @@ assert r['ready'], r['failures']
     assert "caf\u00e9" in (corpus["output_dir"] / "summary.md").read_text(
         encoding="utf-8"
     )
+
+
+@pytest.mark.parametrize(
+    "unexpected", ["ontologies/go.tsv", "unknown.json", "enums/orphan.csv.complete"]
+)
+def test_candidate_rejects_unrecognized_staging_files(corpus, unexpected):
+    """Unknown suffixes and orphan markers must not disappear in a CSV-only glob."""
+    fresh = corpus["root"] / "fresh"
+    unexpected_file = fresh / unexpected
+    unexpected_file.parent.mkdir(parents=True)
+    unexpected_file.write_text("unexpected\n", encoding="utf-8")
+    before = snapshot(corpus["cache_dir"])
+    with pytest.raises(ValueError, match="Unexpected LTV output"):
+        make_candidate(corpus["cache_dir"], fresh, corpus["root"] / "candidate")
+    assert snapshot(corpus["cache_dir"]) == before
+
+
+@pytest.fixture
+def diagnostic_report():
+    """Representative serialized report, for testing the real summary writer."""
+    return {
+        "ready": False,
+        "applied": False,
+        "status": "finished",
+        "changed_files": [],
+        "failures": [{"reason": "contains blocking findings"}],
+        "progress": {
+            "batches_completed": 2,
+            "batches_planned": 2,
+            "elapsed_seconds": 5.0,
+        },
+        "provenance": {"input_files": 200, "input_sha256": "a" * 64},
+        "changes": {"labels_added": [], "labels_changed": [], "enums": []},
+    }
+
+
+def test_large_summary_is_bounded_without_truncating_report(
+    tmp_path, diagnostic_report
+):
+    """Large relabel events and long Unicode messages must fit a GitHub PR body."""
+    changes = diagnostic_report["changes"]
+    changes["labels_added"] = [f"TEST:{i}" for i in range(2000)]
+    changes["labels_changed"] = [
+        {"curie": f"TEST:{i}", "before": "old label", "after": "new label " + "é" * 600}
+        for i in range(2000)
+    ]
+    diagnostic_report["failures"] *= 2000
+    diagnostic_report["provenance"]["source_note"] = "長" * 70000
+    write_report(diagnostic_report, tmp_path)
+    summary = (tmp_path / "summary.md").read_text(encoding="utf-8")
+    assert len(summary.encode("utf-8")) < 60000  # reserve space for the workflow link
+    assert "labels changed: 2000" in summary
+    assert "old label" in summary and "new label" in summary
+    assert "omitted" in summary and "report.yaml" in summary
+    assert (
+        yaml.safe_load((tmp_path / "report.yaml").read_text(encoding="utf-8"))
+        == diagnostic_report
+    )
+
+
+def test_summary_explains_blocking_findings_in_both_phases(tmp_path, diagnostic_report):
+    """Preserve actionable file/term examples and phase-specific counts."""
+    for phase in ("online", "offline"):
+        diagnostic_report[phase] = {
+            "blocking_label_mismatches": [
+                {
+                    "file": f"{phase}-gene.yaml",
+                    "message": "NCBITaxon:9606 label changed",
+                }
+            ],
+            "other_findings": [
+                {
+                    "file": f"{phase}-gene.yaml",
+                    "severity": "ERROR",
+                    "message": "TEST:1 not in dynamic enum",
+                },
+                {
+                    "file": "warning.yaml",
+                    "severity": "WARNING",
+                    "message": "nonblocking warning",
+                },
+            ],
+        }
+    write_report(diagnostic_report, tmp_path)
+    summary = (tmp_path / "summary.md").read_text(encoding="utf-8")
+    for phase in ("online", "offline"):
+        assert (
+            f"{phase}: blocking label mismatches: **1**; validation errors: **1**"
+            in summary
+        )
+        assert f"{phase}-gene.yaml" in summary
+    assert "NCBITaxon:9606 label changed" in summary
+    assert "TEST:1 not in dynamic enum" in summary

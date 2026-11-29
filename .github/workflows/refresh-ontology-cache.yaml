@@ -3,8 +3,8 @@ name: Refresh ontology cache
 
 # Online maintenance is separate from PR/merge-queue validation. This job does
 # not change CI's validation policy or silently accept unresolved cache misses.
+# Enable a monthly schedule only after a successful full-corpus preview.
 on:  # yamllint disable-line rule:truthy
-  # Enable a monthly schedule only after a successful full-corpus preview.
   workflow_dispatch:
     inputs:
       max_enum_removals:
@@ -56,6 +56,15 @@ jobs:
 
       - name: Check cache ordering
         run: uv run python -m ai_gene_review.tools.cache_lint
+
+      - name: Publish refresh summary
+        if: always()
+        shell: bash
+        run: |
+          SUMMARY=reports/ontology-cache-refresh/summary.md
+          if [ -f "$SUMMARY" ]; then
+            cat "$SUMMARY" >> "$GITHUB_STEP_SUMMARY"
+          fi
 
       - name: Upload report and validator logs
         if: always()
@@ -112,7 +121,9 @@ jobs:
           printf '\nWorkflow evidence: %s/%s/actions/runs/%s\n' "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID" >> "$BODY"
           # Source hashes and refresh scope survive artifact expiry in the commit.
           git add cache/
-          git commit -F "$BODY"
+          git commit --cleanup=whitespace -F "$BODY"
+          # This branch contains regenerated cache output. Make human changes on
+          # a separate branch; the lease only guards changes after the fetch.
           git push --force-with-lease origin "$BRANCH"
           EXISTING=$(gh pr list --repo "$GITHUB_REPOSITORY" --head "$BRANCH" --base "$BASE_BRANCH" --state open --json number --jq '.[0].number // empty')
           if [ -n "$EXISTING" ]; then
