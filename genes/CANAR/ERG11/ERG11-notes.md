@@ -38,8 +38,10 @@ UniProt record.
   efflux pumps; the C. auris enzymes complemented deletion of S. cerevisiae
   ERG11, the mutant alleles reduced fluconazole/voriconazole susceptibility,
   and purified CauErg11 preparations supported azole type-II binding
-  measurements [PMID:36836283, "Constitutive functional overexpression of
-  wild-type C. auris Erg11"].
+  measurements. The authors described CauErg11 as an essential contributor to
+  sterol biosynthesis [PMID:36836283, "CauERG11-6×His and its Y132F and K143R
+  mutants complemented deletion of the native S. cerevisiae ERG11"; "an
+  essential contributor to sterol biosynthesis"].
 - The exact CYP51 molecular function is supported directly for Candida orthologs:
   purified C. albicans CaCYP51 bound lanosterol and eburicol in substrate-binding
   assays [PMID:20625155, "bound the CYP51 substrates lanosterol and eburicol"],
@@ -51,14 +53,24 @@ UniProt record.
 
 - Accept the EC-derived `GO:0008398` sterol 14-demethylase row and the ARBA
   `GO:0006696` ergosterol biosynthetic process row. C. auris has no PAINT IBA
-  for ERG11, but the exact activity is supported by UniProt EC/Rhea prediction,
-  C. auris azole-target assays, and close-Candida ortholog evidence.
+  for ERG11, but the exact activity is supported by a CYP51-specific InterPro
+  hit on the C. auris protein, UniProt EC/Rhea prediction, C. auris ERG11
+  complementation of S. cerevisiae ERG11 deletion, and close-Candida ortholog
+  evidence.
 - Modify generic InterPro `monooxygenase activity` and paired-donor
   `oxidoreductase activity` rows to the exact sterol 14-demethylase activity.
-- Keep heme binding as a core cofactor annotation and iron ion binding as a true
-  but less informative cofactor statement.
+  Their GOA WITH/FROM evidence uses generic P450 signatures, but the C. auris
+  UniProt record also carries the CYP51-specific `IPR050529` hit and recombinant
+  CauErg11 complements an ERG11 deletion.
+- Keep heme binding and iron ion binding as true but less-informative cofactor
+  statements: the heme iron enables the CYP51 reaction, but the core molecular
+  function is sterol 14-demethylase activity.
 - Keep the current generic `membrane` row because C. auris Erg11 has a predicted
   N-terminal transmembrane helix and UniProt maps the entry to membrane. Do not
   assert ER membrane yet: fungal ERG11 orthologs support that expectation, but
   the C. auris GOA row's own evidence is only the generic UniProt membrane
   prediction and direct native ER localization remains to be shown.
+- Do not propose a `response to drug`-type biological-process term from the azole
+  resistance literature. Erg11 is the azole target, and its Y132F/K143R
+  substitutions show target engagement and altered drug susceptibility rather than
+  a normal Erg11 role in executing a drug-response process.
