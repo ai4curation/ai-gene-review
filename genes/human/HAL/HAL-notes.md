@@ -103,12 +103,14 @@ except the two generic protein-binding rows:
   so there is no evidence-backed replacement MF. Reasons state explicitly that
   removal does not assert the interaction is false.
 - **`inference_support` for the four propagated rows.** GO:0031670 now carries a
-  `propagation_review` (`root_cause: TERM_SCOPING_PROBLEM`,
-  `failure_modes: [ROLE_CONFLATION]`) naming the real source,
+  `propagation_review` (`root_cause: PROPAGATION_BAD`,
+  `failure_modes: [CONTEXT_OR_TISSUE_MISMATCH]`) naming the real source,
   **UniProtKB:P21213** (rat Hal, `ensembl:ENSRNOP00000006971`, from the GOA
-  WITH/FROM column). The orthology is correct; the term is not — dietary
-  modulation of hepatic histidase abundance makes HAL the *output* of a nutrient
-  response, not a participant in one.
+  WITH/FROM column). The orthology is correct; what does not carry across is the
+  context — the nutrient responsiveness on record for the rat enzyme is dietary
+  modulation of hepatic histidase, and no comparable regulation of human HAL has
+  been shown. See the 2026-11-29 entry below for why this replaced an earlier
+  term-scoping framing.
 - **`findings` added to all 8 bare references**, with verbatim `supporting_text`
   for the two interactome papers and both Reactome entries.
   [PMID:33961781 "Through affinity-purification mass spectrometry, we have created two proteome-scale, cell-line-specific interaction networks."]
@@ -134,3 +136,37 @@ warnings are gone). Two gap classes remain and are intentional: the four GO_REF
 Reactome TAS, and no primary paper in this review measures HAL's subcellular
 fractionation, so there is no PMID quote to attach. Padding either would mean
 inventing provenance.
+
+## 2026-11-29 GO:0031670 reframed as a propagation problem
+
+- The PR review's remaining blocking item was that the GO:0031670 row mixed two
+  different arguments. It is now a propagation argument only:
+  `root_cause: PROPAGATION_BAD`, `failure_modes: [CONTEXT_OR_TISSUE_MISMATCH]`,
+  with `source_status: SUPPORTS_SOURCE_BUT_NOT_TARGET` and
+  `action: MARK_AS_OVER_ANNOTATED` unchanged.
+- The earlier term argument — that being regulated by a nutrient is not
+  responding to one, so no step of the process is performed by HAL — has been
+  dropped. It is defensible but is not GO convention: the definition of
+  `GO:0031670 cellular response to nutrient` includes enzyme production among
+  qualifying changes, and GO accepts response-to-X annotations grounded in
+  expression change (the IEP pattern). Resting the row on that claim made
+  SOURCE_BAD/REMOVE the implied destination, which the evidence does not carry.
+- The dietary-modulation claim is now written as the inference it is. The GOA row
+  cites no primary reference: its WITH/FROM is only
+  `UniProtKB:P21213|ensembl:ENSRNOP00000006971` under GO_REF:0000107, so the basis
+  of the rat annotation is not stated on the row (checked in
+  `HAL-goa.tsv`).
+- The row's `supported_by` quote was the UniProt PATHWAY line, which says nothing
+  about nutrient response; it is now the CATALYTIC ACTIVITY reaction
+  (`HAL-uniprot.txt:142-145`).
+- `suggested_questions[3]` asks which step of the nutrient response actually
+  involves HAL. That question is now left genuinely open instead of being
+  contradicted by `review.reason`, which previously answered it as settled.
+- Separately, the GO:0003824 and GO:0004397 rows both cited
+  `RecName: Full=Histidine ammonia-lyase;` as `supported_by`. A UniProt protein
+  name restates an annotation rather than evidencing it, and validation warned on
+  both. They now cite evidence that matches each row's own argument: the
+  IPR008948 L-Aspartase-like superfamily signature for the root catalytic term
+  (which is what its reason already argued from), and the CATALYTIC ACTIVITY
+  reaction for the specific lyase activity. `just validate human HAL` is now clean
+  with no warnings, down from two.
