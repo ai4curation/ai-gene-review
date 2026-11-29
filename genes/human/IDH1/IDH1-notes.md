@@ -25,8 +25,8 @@
   mitochondrion has an MGI IDA row from PMID:18275837 and an MGI HDA row from PMID:18614015;
   GO:0005782 peroxisomal matrix has an MGI IDA row from PMID:18275837; GO:0005829 cytosol has MGI
   IDA rows from PMID:14327193, PMID:18275837, and PMID:12031902. PMID:18275837 is an abstract-only
-  mouse IDP2 compartment paper, `Dual compartmental localization and function of mammalian
-  NADP+-specific isocitrate dehydrogenase in yeast`; it reports that mouse IDP2 partitions between
-  cytosolic and peroxisomal compartments when expressed in yeast and can compensate for yeast Idp2
-  and Idp3 loss. This mixed source is not a wrong ortholog, but its compartment rows should not
+  mouse IDP2/Idh1 compartment paper, `Dual compartmental localization and function of mammalian
+  NADP+-specific isocitrate dehydrogenase in yeast`; it reports that mouse IDP2/Idh1 partitions
+  between cytosolic and peroxisomal compartments when expressed in yeast and can compensate for yeast
+  Idp2 and Idp3 loss. This mixed source is not a wrong ortholog, but its compartment rows should not
   overrule the reviewed human IDH1 cytosolic/peroxisomal record.
