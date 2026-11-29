@@ -16,9 +16,9 @@ GOA/UniProt literature directly.
   TrkB-d5:NT-4/5 and TrkA-d5:NGF complexes confirm a consistent pattern of
   recognition in Trk receptor:neurotrophin complex formation"].
 - TrkB is a plasma-membrane receptor and, by orthology to rodent TrkB, also
-  traffics through endosomal and postsynaptic compartments. Those localizations
-  were retained as non-core because they are spatial contexts for the receptor
-  rather than separable molecular functions.
+  traffics through endosomal and postsynaptic compartments. The endosome rows
+  were retained as core trafficking contexts for active receptor signaling,
+  while postsynaptic-density rows were kept as peripheral localization contexts.
 - The PMID:26094765 gamma-secretase-associated-protein rows are peripheral.
   NTRK2 appeared as a hit in a screen affecting amyloid-beta production, but the
   cached abstract does not establish BACE1 or PSEN1 binding as an evolved TrkB
