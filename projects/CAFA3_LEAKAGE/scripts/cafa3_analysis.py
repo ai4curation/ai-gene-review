@@ -49,6 +49,8 @@ from cafa3_benchmark import (  # noqa: E402
     DATA,
     GOA_163,
     GOA_T0,
+    GOA_T1,
+    gaf_header_date,
     ontology_path,
     cafa_obo_path,
     iter_rows,
@@ -562,9 +564,14 @@ def mod_index() -> dict[str, set[tuple[str, str, str, str]]]:
     return out
 
 
-def mod_control(index: dict[str, set], n: int = 500) -> dict[str, float]:
-    """Positive control: share of release-163 CAFA-code rows dated before 2017 found by the matcher."""
-    rows: dict[str, list[list[str]]] = defaultdict(list)
+def mod_control(index: dict[str, set], n: int = 200) -> dict[str, dict[str, float | int]]:
+    """Positive control: share of release-163 CAFA-code rows dated before 2017 that the matcher finds.
+
+    Reported per taxon and assigning source (MOD files carry neither UniProt's nor
+    every group's rows), so a negative can be read against the control for its own
+    source. A stratum with no rows reports n=0 and no rate.
+    """
+    rows: dict[tuple[str, str], list[list[str]]] = defaultdict(list)
     with gzip.open(GOA_163, "rt") as handle:
         for line in handle:
             if line.startswith("!"):
@@ -572,13 +579,21 @@ def mod_control(index: dict[str, set], n: int = 500) -> dict[str, float]:
             f = line.split("\t")
             taxon = f[12].split("|")[0].removeprefix("taxon:")
             if taxon in index and f[6] in CAFA_EVIDENCE and f[13] < "20170101":
-                rows[taxon].append(f)
+                rows[(taxon, f[14])].append(f)
     rng = random.Random(SEED)
-    out = {}
-    for taxon, found in index.items():
-        picked = rng.sample(rows[taxon], min(n, len(rows[taxon])))
-        out[MOD_GAFS[taxon]] = round(sum(bool(mod_keys(f) & found) for f in picked) / len(picked), 3)
+    out: dict[str, dict[str, float | int]] = {}
+    for (taxon, source), found_rows in sorted(rows.items()):
+        picked = rng.sample(found_rows, min(n, len(found_rows)))
+        hits = sum(bool(mod_keys(f) & index[taxon]) for f in picked)
+        out[f"{MOD_GAFS[taxon]}/{source}"] = {"n": len(picked), "found": round(hits / len(picked), 3) if picked else None}
     return out
+
+
+def ftp_listing(url: str) -> str:
+    """Last-Modified header of an archived file, captured at run time."""
+    response = requests.head(url, timeout=60)
+    response.raise_for_status()
+    return response.headers.get("Last-Modified", "unknown")
 
 
 @app.command("t0-snapshot")
@@ -602,6 +617,7 @@ def t0_snapshot(baseline: Path = GOA_T0) -> None:
 
     key = lambda a: (a.protein, a.term, a.reference, a.evidence, a.qualifier, a.negated, a.assigned_by)  # noqa: E731
     in162 = {key(a) for a in experimental(baseline)}
+    in172 = {key(a) for a in experimental(GOA_T1)}
     mods = mod_index()
     raw163: dict[tuple, list[str]] = {}
     with gzip.open(GOA_163, "rt") as handle:
@@ -628,6 +644,7 @@ def t0_snapshot(baseline: Path = GOA_T0) -> None:
                 "gaf_date": stamped,
                 "negated": a.negated,
                 "in_release_162": key(a) in in162,
+                "in_release_172": key(a) in in172,
                 "in_go_release_mod_file": (
                     bool(mod_keys(raw163[key(a)]) & mods[acc[a.protein]["taxon"]])
                     if acc[a.protein]["taxon"] in mods
@@ -672,6 +689,7 @@ def t0_snapshot(baseline: Path = GOA_T0) -> None:
         ),
     }
     cafa_rows = [r for r in out_rows if r["evidence"] in CAFA_EVIDENCE and not r["in_release_162"]]
+    other["CAFA-code rows first in 163 that are unchanged in 172 (t1)"] = sum(r["in_release_172"] for r in cafa_rows)
     in_mod = [r for r in cafa_rows if r["in_go_release_mod_file"]]
     other["CAFA-code rows absent from 162 but in a GO 2017-02-01 MOD file"] = {
         "rows": len(in_mod),
@@ -685,8 +703,17 @@ def t0_snapshot(baseline: Path = GOA_T0) -> None:
     record = {
         "go_release_mod_files": {"release": GO_RELEASE_BEFORE_T0, "files": sorted(MOD_GAFS.values())},
         "releases": {
-            "162": {"path": str(baseline.name), "generated": RELEASE_162_GENERATED, "public_on_t0": True},
-            "163": {"path": str(GOA_163.name), "generated": "2017-02-13 16:27", "ftp_last_modified": "2017-02-14 13:42"},
+            "162": {
+                "path": str(baseline.name),
+                "generated": gaf_header_date(baseline),
+                "ftp_last_modified": ftp_listing(GOA_T0.with_name(GOA_T0.name + ".url").read_text().strip()),
+            },
+            "163": {
+                "path": str(GOA_163.name),
+                "generated": gaf_header_date(GOA_163),
+                "ftp_last_modified": ftp_listing(GOA_163.with_name(GOA_163.name + ".url").read_text().strip()),
+            },
+            "172": {"path": str(GOA_T1.name), "generated": gaf_header_date(GOA_T1)},
         },
         "experimental_rows_on_targets": {"release_162": len(in162), "release_163": len(rows163)},
         "breakdown_by_cause": breakdown,

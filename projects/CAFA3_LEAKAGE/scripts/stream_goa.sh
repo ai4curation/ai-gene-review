@@ -6,8 +6,11 @@
 # The downloaded parts are deleted once the filtered, gzipped GAF is written.
 # With a third argument, a file of UniProtKB accessions (one per line), keep only the
 # rows on those accessions instead (a gawk hash lookup on column 2; much faster).
+# That mode drops homologs' and other taxa's experimental rows, so never use its output
+# as a benchmark baseline or current file (cafa3_benchmark.py records the full filter).
 # Usage: stream_goa.sh <release-number> <out.gaf.gz> [accessions.txt]
 set -euo pipefail
+command -v gawk >/dev/null || { echo "stream_goa.sh needs gawk" >&2; exit 1; }
 # Portable file size and SHA-256 (BSD/macOS and GNU/Linux).
 filesize() { stat -c %s "$1" 2>/dev/null || stat -f %z "$1"; }
 export -f filesize

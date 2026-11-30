@@ -5,32 +5,32 @@ Generated 2026-11-29.
 | check | pass | info | warn | fail |
 |---|---|---|---|---|
 | schema | 1 | 0 | 0 | 0 |
-| novelty | 808 | 0 | 0 | 1 |
-| present_in_current | 795 | 1 | 0 | 13 |
-| date_window | 534 | 0 | 261 | 0 |
-| prior_prediction | 627 | 0 | 182 | 0 |
-| homolog_leakage | 491 | 197 | 121 | 0 |
-| near_duplicate | 2 | 806 | 1 | 0 |
-| uniprot_leakage | 975 | 639 | 4 | 0 |
-| reference_recency | 0 | 3392 | 3080 | 0 |
-| header_leakage | 694 | 0 | 112 | 0 |
+| novelty | 775 | 0 | 0 | 1 |
+| present_in_current | 762 | 1 | 0 | 13 |
+| date_window | 534 | 0 | 228 | 0 |
+| prior_prediction | 595 | 0 | 181 | 0 |
+| homolog_leakage | 460 | 197 | 119 | 0 |
+| near_duplicate | 2 | 773 | 1 | 0 |
+| uniprot_leakage | 942 | 606 | 4 | 0 |
+| reference_recency | 0 | 3260 | 2948 | 0 |
+| header_leakage | 669 | 0 | 104 | 0 |
 | decoy | 1347 | 0 | 0 | 0 |
 | review_agreement | 22 | 8 | 6 | 0 |
 | balance | 1 | 0 | 0 | 0 |
 
 ## Stats
 
-454 items, 809 targets; targets per item 1/1.0/32 (min/median/max); mean IC 8.409 bits; top reference share 0.04.
+454 items, 776 targets; targets per item 1/1.0/8 (min/median/max); mean IC 8.303 bits; top reference share 0.018.
 
 | dimension | value | count |
 |---|---|---|
-| aspect | F | 809 |
+| aspect | F | 776 |
 | assigned_by | BHF-UCL | 1 |
 | assigned_by | CAFA | 73 |
 | assigned_by | CGD | 8 |
 | assigned_by | CollecTF | 36 |
 | assigned_by | EcoCyc | 33 |
-| assigned_by | FlyBase | 59 |
+| assigned_by | FlyBase | 26 |
 | assigned_by | GO_Central | 1 |
 | assigned_by | IntAct | 61 |
 | assigned_by | MGI | 16 |
@@ -46,11 +46,11 @@ Generated 2026-11-29.
 | assigned_by | UniProt | 315 |
 | assigned_by | ZFIN | 10 |
 | assigned_by | dictyBase | 13 |
-| difficulty | EASY | 235 |
-| difficulty | HARD | 574 |
+| difficulty | EASY | 233 |
+| difficulty | HARD | 543 |
 | evidence_code | EXP | 19 |
 | evidence_code | IC | 7 |
-| evidence_code | IDA | 437 |
+| evidence_code | IDA | 404 |
 | evidence_code | IGI | 3 |
 | evidence_code | IMP | 95 |
 | evidence_code | IPI | 201 |
@@ -58,18 +58,18 @@ Generated 2026-11-29.
 | evidence_code | UNKNOWN | 14 |
 | feature | NONE | 454 |
 | knowledge_category | LIMITED_KNOWLEDGE | 6 |
-| knowledge_category | NO_KNOWLEDGE | 800 |
+| knowledge_category | NO_KNOWLEDGE | 767 |
 | knowledge_category | PARTIAL_KNOWLEDGE | 3 |
-| negated | False | 809 |
-| source | GOA_RELEASE | 809 |
+| negated | False | 776 |
+| source | GOA_RELEASE | 776 |
 | split | TEST | 454 |
-| top_reference | PMID:27702987 | 32 |
 | top_reference | CAFA3:benchmark20171115/groundtruth/leafonly_MFO.txt | 14 |
 | top_reference | PMID:22547800 | 9 |
 | top_reference | PMID:9109385 | 8 |
 | top_reference | PMID:27729395 | 8 |
+| top_reference | PMID:27059013 | 8 |
 
-## Warnings and failures (3781)
+## Warnings and failures (3605)
 
 | check | status | item | term | message |
 |---|---|---|---|---|
@@ -1801,83 +1801,6 @@ Generated 2026-11-29.
 | reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T72270002492 | GO:0036435 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| date_window | WARN | T72270002492 | GO:0036435 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| date_window | WARN | T72270002492 | GO:0036435 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| date_window | WARN | T72270002492 | GO:0036435 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| date_window | WARN | T72270002492 | GO:0036435 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| date_window | WARN | T72270002492 | GO:0036435 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| date_window | WARN | T72270002492 | GO:0036435 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| date_window | WARN | T72270002492 | GO:0036435 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| date_window | WARN | T72270002492 | GO:0061630 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| header_leakage | WARN | T72270002492 | GO:0061630 | protein name 'Linear ubiquitin E3 ligase, isoform D' shares ['ligase', 'ubiquitin'] with the target label (FULL-header conditions) |
-| date_window | WARN | T72270002492 | GO:0061630 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| header_leakage | WARN | T72270002492 | GO:0061630 | protein name 'Linear ubiquitin E3 ligase, isoform D' shares ['ligase', 'ubiquitin'] with the target label (FULL-header conditions) |
-| date_window | WARN | T72270002492 | GO:0061630 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| header_leakage | WARN | T72270002492 | GO:0061630 | protein name 'Linear ubiquitin E3 ligase, isoform D' shares ['ligase', 'ubiquitin'] with the target label (FULL-header conditions) |
-| date_window | WARN | T72270002492 | GO:0061630 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| header_leakage | WARN | T72270002492 | GO:0061630 | protein name 'Linear ubiquitin E3 ligase, isoform D' shares ['ligase', 'ubiquitin'] with the target label (FULL-header conditions) |
-| date_window | WARN | T72270002492 | GO:0061630 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| header_leakage | WARN | T72270002492 | GO:0061630 | protein name 'Linear ubiquitin E3 ligase, isoform D' shares ['ligase', 'ubiquitin'] with the target label (FULL-header conditions) |
-| date_window | WARN | T72270002492 | GO:0061630 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| header_leakage | WARN | T72270002492 | GO:0061630 | protein name 'Linear ubiquitin E3 ligase, isoform D' shares ['ligase', 'ubiquitin'] with the target label (FULL-header conditions) |
-| date_window | WARN | T72270002492 | GO:0061630 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| header_leakage | WARN | T72270002492 | GO:0061630 | protein name 'Linear ubiquitin E3 ligase, isoform D' shares ['ligase', 'ubiquitin'] with the target label (FULL-header conditions) |
 | date_window | WARN | T72270002492 | GO:0061630 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
@@ -1889,76 +1812,6 @@ Generated 2026-11-29.
 | reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T72270002492 | GO:0070530 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| date_window | WARN | T72270002492 | GO:0070530 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| date_window | WARN | T72270002492 | GO:0070530 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| date_window | WARN | T72270002492 | GO:0070530 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| date_window | WARN | T72270002492 | GO:0070530 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| date_window | WARN | T72270002492 | GO:0070530 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| date_window | WARN | T72270002492 | GO:0070530 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| date_window | WARN | T72270002492 | GO:0070530 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| date_window | WARN | T72270002492 | GO:1990450 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| date_window | WARN | T72270002492 | GO:1990450 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| date_window | WARN | T72270002492 | GO:1990450 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| date_window | WARN | T72270002492 | GO:1990450 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| date_window | WARN | T72270002492 | GO:1990450 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| date_window | WARN | T72270002492 | GO:1990450 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| date_window | WARN | T72270002492 | GO:1990450 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
 | date_window | WARN | T72270002492 | GO:1990450 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
@@ -2038,21 +1891,6 @@ Generated 2026-11-29.
 | reference_recency | WARN | T72270005860 | GO:0003729 | rawsci:gpt-6.2-sol: PMID:27919081 published 2016-12-08, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270005860 | GO:0003729 | rawsci:gemini-4-neon: PMID:27919081 published 2016-12-08, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T72270005860 | GO:0003729 | peptalk:claude-opus-5-5: PMID:27919081 published 2016-12-08, before model cutoff 2026-06-01 |
-| date_window | WARN | T72270005860 | GO:0003729 | GAF date 20170119 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270005860 | GO:0003729 | rawsci:claude-opus-5-5: PMID:27919081 published 2016-12-08, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270005860 | GO:0003729 | rawsci:gpt-6.2-sol: PMID:27919081 published 2016-12-08, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270005860 | GO:0003729 | rawsci:gemini-4-neon: PMID:27919081 published 2016-12-08, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270005860 | GO:0003729 | peptalk:claude-opus-5-5: PMID:27919081 published 2016-12-08, before model cutoff 2026-06-01 |
-| date_window | WARN | T72270005860 | GO:0003729 | GAF date 20170119 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270005860 | GO:0003729 | rawsci:claude-opus-5-5: PMID:27919081 published 2016-12-08, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270005860 | GO:0003729 | rawsci:gpt-6.2-sol: PMID:27919081 published 2016-12-08, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270005860 | GO:0003729 | rawsci:gemini-4-neon: PMID:27919081 published 2016-12-08, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270005860 | GO:0003729 | peptalk:claude-opus-5-5: PMID:27919081 published 2016-12-08, before model cutoff 2026-06-01 |
-| date_window | WARN | T72270005860 | GO:0003729 | GAF date 20170119 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| reference_recency | WARN | T72270005860 | GO:0003729 | rawsci:claude-opus-5-5: PMID:27919081 published 2016-12-08, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270005860 | GO:0003729 | rawsci:gpt-6.2-sol: PMID:27919081 published 2016-12-08, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270005860 | GO:0003729 | rawsci:gemini-4-neon: PMID:27919081 published 2016-12-08, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270005860 | GO:0003729 | peptalk:claude-opus-5-5: PMID:27919081 published 2016-12-08, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270005860 | GO:0036002 | rawsci:claude-opus-5-5: PMID:28675155 published 2017-07-04, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270005860 | GO:0036002 | rawsci:gpt-6.2-sol: PMID:28675155 published 2017-07-04, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270005860 | GO:0036002 | rawsci:gemini-4-neon: PMID:28675155 published 2017-07-04, before model cutoff 2026-03-01 |
@@ -2068,12 +1906,6 @@ Generated 2026-11-29.
 | reference_recency | WARN | T72270005970 | GO:0004521 | rawsci:gemini-4-neon: PMID:28139767 published 2017-01-31, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T72270005970 | GO:0004521 | peptalk:claude-opus-5-5: PMID:28139767 published 2017-01-31, before model cutoff 2026-06-01 |
 | header_leakage | WARN | T72270005970 | GO:0004521 | protein name 'Endoribonuclease Arlr' shares ['endoribonuclease'] with the target label (FULL-header conditions) |
-| date_window | WARN | T72270007486 | GO:0070182 | GAF date 20170112 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270007486 | GO:0070182 | known on 2 PTHR11352:SF0 homolog(s) at baseline |
-| reference_recency | WARN | T72270007486 | GO:0070182 | rawsci:claude-opus-5-5: PMID:17087725 published 2006-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270007486 | GO:0070182 | rawsci:gpt-6.2-sol: PMID:17087725 published 2006-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270007486 | GO:0070182 | rawsci:gemini-4-neon: PMID:17087725 published 2006-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270007486 | GO:0070182 | peptalk:claude-opus-5-5: PMID:17087725 published 2006-11-01, before model cutoff 2026-06-01 |
 | date_window | WARN | T72270007486 | GO:0070182 | GAF date 20170112 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | homolog_leakage | WARN | T72270007486 | GO:0070182 | known on 2 PTHR11352:SF0 homolog(s) at baseline |
 | reference_recency | WARN | T72270007486 | GO:0070182 | rawsci:claude-opus-5-5: PMID:17087725 published 2006-11-01, before model cutoff 2026-06-01 |
@@ -2128,14 +1960,6 @@ Generated 2026-11-29.
 | reference_recency | WARN | T72270012322 | GO:0031490 | rawsci:gpt-6.2-sol: PMID:28366641 published 2017-04-06, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270012322 | GO:0031490 | rawsci:gemini-4-neon: PMID:28366641 published 2017-04-06, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T72270012322 | GO:0031490 | peptalk:claude-opus-5-5: PMID:28366641 published 2017-04-06, before model cutoff 2026-06-01 |
-| date_window | WARN | T72270013475 | GO:0000175 | GAF date 20161208 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| prior_prediction | WARN | T72270013475 | GO:0000175 | predicted before cutoff by IBA |
-| homolog_leakage | WARN | T72270013475 | GO:0000175 | known on 3 PTHR23355:SF9 homolog(s) at baseline |
-| reference_recency | WARN | T72270013475 | GO:0000175 | rawsci:claude-opus-5-5: PMID:27729457 published 2016-11-15, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270013475 | GO:0000175 | rawsci:gpt-6.2-sol: PMID:27729457 published 2016-11-15, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270013475 | GO:0000175 | rawsci:gemini-4-neon: PMID:27729457 published 2016-11-15, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270013475 | GO:0000175 | peptalk:claude-opus-5-5: PMID:27729457 published 2016-11-15, before model cutoff 2026-06-01 |
-| header_leakage | WARN | T72270013475 | GO:0000175 | protein name 'Dis3 like 3'-5' exoribonuclease 2, isoform C' shares ['3', '5', 'exoribonuclease'] with the target label (FULL-header conditions) |
 | date_window | WARN | T72270013475 | GO:0000175 | GAF date 20161208 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T72270013475 | GO:0000175 | predicted before cutoff by IBA |
 | homolog_leakage | WARN | T72270013475 | GO:0000175 | known on 3 PTHR23355:SF9 homolog(s) at baseline |
