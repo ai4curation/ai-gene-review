@@ -1097,3 +1097,28 @@ def test_default_stratify_by_paths_are_valid() -> None:
 def test_measures_share_no_nodes(ctx: Context, tmp_path: Path) -> None:
     """A measured benchmark dumps without YAML anchors (no dict is shared between blocks)."""
     assert "&id" not in yaml.safe_dump(toy_benchmark(ctx, tmp_path))
+
+
+def test_filtered_build_scans_sources_for_derived_counts(
+    ctx: Context, tmp_path: Path, monkeypatch
+) -> None:
+    """A filter on a count derived from text must fetch UniProt text while scanning."""
+    import aigr_benchmark.build as build
+    import aigr_benchmark.knowledge as knowledge_module
+
+    monkeypatch.setattr(build, "uniprot_records", lambda accessions, cache: {})
+    monkeypatch.setattr(build, "pubmed_dates", lambda pmids, cache: {})
+    monkeypatch.setattr(knowledge_module, "papers", lambda items, cache: ({}, {}, {}))
+    # every entry carries a DR GO line for every term, so every target is "in current GO lines"
+    monkeypatch.setattr(
+        knowledge_module,
+        "uniprot_entry",
+        lambda accession, cache: "".join(f"DR   GO; {t};\n" for t in ("GO:0106310", "GO:0004713", "GO:0004672")),
+    )
+    filters = [
+        {"measure": "item.prior_knowledge.n_targets_in_current_go_lines", "operator": "EQUALS", "value": "0"}
+    ]
+    spec = {**SPEC, "decoys_per_item": 0, "target_filters": filters}
+    assert knowledge.needs_block([f["measure"] for f in filters], "text")
+    benchmark = build.build_goa(spec, ctx, [], tmp_path, tmp_path)
+    assert benchmark["items"] == []

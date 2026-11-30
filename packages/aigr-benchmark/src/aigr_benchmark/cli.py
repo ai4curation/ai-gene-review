@@ -113,7 +113,8 @@ def measure_cmd(
         typer.Option(
             "--probes",
             help="ExposureProbe files (.jsonl or ProbeSet .yaml; repeatable). "
-            "Default: every <benchmark folder>/probes/*.jsonl.",
+            "Default: every <benchmark folder>/probes/*.jsonl and *.yaml; with none, "
+            "recorded exposure is kept.",
         ),
     ] = None,
     no_probes: Annotated[
@@ -133,11 +134,15 @@ def measure_cmd(
     """
     if no_probes and probes:
         raise typer.BadParameter("give --probes or --no-probes, not both")
-    paths = [] if no_probes else probes or sorted((benchmark_file.parent / "probes").glob("*.jsonl"))
+    folder = benchmark_file.parent / "probes"
+    found = sorted(folder.glob("*.jsonl")) + sorted(folder.glob("*.yaml"))
+    paths = [] if no_probes else probes or found
     benchmark = load_yaml(benchmark_file)
     check_spec_paths(benchmark["spec"])
     ctx, _ = load_context(benchmark["spec"], cache)
-    measure_items(ctx, benchmark["spec"], benchmark["items"], literature, uniprot, read_probes(paths))
+    # No probe files and no --no-probes: keep whatever exposure is recorded.
+    records = read_probes(paths) if paths or no_probes else None
+    measure_items(ctx, benchmark["spec"], benchmark["items"], literature, uniprot, records)
     typer.echo(f"read {len(paths)} probe file(s){': ' if paths else ''}{', '.join(map(str, paths))}")
     benchmark["sources"] = merge_sources(benchmark.get("sources") or [], measure_sources(ctx))
     require_valid(benchmark, "Benchmark", benchmark_file)

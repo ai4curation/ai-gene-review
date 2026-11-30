@@ -492,6 +492,24 @@ def exposure_records(probes: Iterable[dict]) -> dict[str, list[dict]]:
     return dict(out)
 
 
+#: Measure blocks that need network sources, and the item counts derived from them.
+NETWORK_BLOCKS = {
+    "literature": (".literature.", "n_targets_reference_before_baseline"),
+    "text": (".text.", "n_targets_in_current_go_lines"),
+}
+
+
+def needs_block(paths: Iterable[str], block: str) -> bool:
+    """Does any measure path read a network-sourced block, directly or through a derived count?
+
+    >>> needs_block(["item.prior_knowledge.n_targets_reference_before_baseline"], "literature")
+    True
+    >>> needs_block(["target.prior_knowledge.homolog.level"], "text")
+    False
+    """
+    return any(marker in path for path in paths for marker in NETWORK_BLOCKS[block])
+
+
 def summarise_item(item: dict) -> None:
     """Counts of the item's targets by route, into item.prior_knowledge."""
     pk = item.setdefault("prior_knowledge", {})
@@ -610,6 +628,8 @@ def _ref(prop: dict) -> tuple[str | None, bool]:
     """(class referenced by a property, whether it is a list), from its JSON Schema."""
     options = prop.get("anyOf", [prop])
     for option in options:
+        if isinstance(option.get("additionalProperties"), dict):
+            raise ValueError("measure paths cannot enter an inlined dictionary")
         target = option.get("items", option)
         if "$ref" in target:
             return target["$ref"].rsplit("/", 1)[1], option.get("type") == "array" or "items" in option
@@ -617,16 +637,16 @@ def _ref(prop: dict) -> tuple[str | None, bool]:
 
 
 @functools.cache
-def path_shape(path: str) -> tuple[bool, bool]:
-    """Check a measure path against the schema: (passes a per-predictor list, ends at a scalar).
+def path_shape(path: str) -> bool:
+    """Check a measure path against the schema; True when it passes a per-predictor list.
 
     Raises ValueError for a path that names no slot, so a typo in a spec's
     filters or strata fails instead of matching nothing.
 
     >>> path_shape("target.prior_knowledge.literature.cutoffs.before_cutoff")
-    (True, True)
+    True
     >>> path_shape("target.difficulty")
-    (False, True)
+    False
     >>> path_shape("target.prior_knowledge.homolog.levle")
     Traceback (most recent call last):
     ...
@@ -653,7 +673,7 @@ def path_shape(path: str) -> tuple[bool, bool]:
             keyed = True
     if cls is not None:
         raise ValueError(f"measure path {path!r} ends at a {cls}; name one of its slots")
-    return keyed, True
+    return keyed
 
 
 def per_predictor(path: str) -> bool:
@@ -662,7 +682,7 @@ def per_predictor(path: str) -> bool:
     >>> per_predictor("target.prior_knowledge.literature.cutoffs.before_cutoff"), per_predictor("target.difficulty")
     (True, False)
     """
-    return path_shape(path)[0]
+    return path_shape(path)
 
 
 def check_spec_paths(spec: dict) -> None:

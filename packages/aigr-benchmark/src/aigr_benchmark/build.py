@@ -31,6 +31,7 @@ from aigr_benchmark.knowledge import (
     check_spec_paths,
     in_stratum,
     measure_items,
+    needs_block,
     summarise_item,
 )
 from aigr_benchmark.sources import (
@@ -640,8 +641,8 @@ def build_goa_filtered(
     check_spec_paths(spec)
     filters = [c["measure"] for c in spec.get("target_filters") or []]
     # Fetch papers and UniProt text while scanning only when a filter reads them.
-    scan_literature = any(".literature." in m for m in filters)
-    scan_uniprot = any(".text." in m for m in filters)
+    scan_literature = needs_block(filters, "literature")
+    scan_uniprot = needs_block(filters, "text")
     accepted: dict[str, dict] = {}
 
     def fill(pool: list[str], rows: dict[str, list[Annotation]], count: int) -> None:
@@ -682,8 +683,17 @@ def build_goa_filtered(
         )
     fill(sorted(candidates), candidates, spec["size"] - len(accepted))
     items = [accepted[p] for p in sorted(accepted)]
-    # finish remeasures with every route; the accepted targets' filtered measures do not change.
-    return finish(spec, ctx, sources, items, cache, rng)
+    benchmark = finish(spec, ctx, sources, items, cache, rng)
+    # finish remeasures every route; a target that no longer passes means the scan
+    # skipped a source a filter reads, so the draw would be wrong.
+    for item in benchmark["items"]:
+        failing = [t["term"]["id"] for t in item["target_annotations"] if not passes_filters(spec, item, t)]
+        if failing:
+            raise ValueError(
+                f"{item['id']}: targets {failing} passed target_filters on the scan's measures "
+                "but fail them on the full measures"
+            )
+    return benchmark
 
 
 def review_targets(ctx: Context, spec: dict, review: dict, path: Path) -> list[dict]:
