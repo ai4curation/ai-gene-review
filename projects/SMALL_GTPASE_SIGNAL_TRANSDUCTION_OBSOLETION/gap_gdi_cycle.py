@@ -86,11 +86,23 @@ FAMILY_ROLE_FIELDS = [
 ]
 
 SIGN_ORDER = ["negative", "regulation", "base", "positive"]
+GAP_GDI_COVERED_BUCKETS = COVERED_BUCKETS | {"opposite_sign_downstream_present"}
+GAP_GDI_LIKELY_UNIQUE_BUCKETS = LIKELY_UNIQUE_BUCKETS - {
+    "opposite_sign_downstream_present"
+}
+
+FAMILY_RANK = {family: index for index, family in enumerate(FAMILY_ORDER)}
+ROLE_RANK = {role: index for index, role in enumerate(ROLE_ORDER)}
+BUCKET_RANK = {bucket: index for index, bucket in enumerate(BUCKET_ORDER)}
 
 
 def read_tsv(path: Path) -> list[dict[str, str]]:
     with path.open(newline="") as handle:
-        return list(csv.DictReader(handle, delimiter="\t"))
+        reader = csv.DictReader(handle, delimiter="\t")
+        missing = sorted(set(ROW_FIELDS) - set(reader.fieldnames or []))
+        if missing:
+            raise ValueError(f"{path} is missing required fields: {missing}")
+        return list(reader)
 
 
 def write_tsv(
@@ -118,13 +130,10 @@ def format_count_map(counter: Counter[str], order: Iterable[str] = ()) -> str:
 
 
 def row_sort_key(row: dict[str, str]) -> tuple[object, ...]:
-    family_rank = {family: index for index, family in enumerate(FAMILY_ORDER)}
-    role_rank = {role: index for index, role in enumerate(ROLE_ORDER)}
-    bucket_rank = {bucket: index for index, bucket in enumerate(BUCKET_ORDER)}
     return (
-        family_rank.get(row["term_family"], len(family_rank)),
-        role_rank.get(row["role"], len(role_rank)),
-        bucket_rank.get(row["value_loss_bucket"], len(bucket_rank)),
+        FAMILY_RANK.get(row["term_family"], len(FAMILY_RANK)),
+        ROLE_RANK.get(row["role"], len(ROLE_RANK)),
+        BUCKET_RANK.get(row["value_loss_bucket"], len(BUCKET_RANK)),
         row["organism"],
         row["gene"],
         row["term_id"],
@@ -187,10 +196,10 @@ def family_role_count_rows(rows: list[dict[str, str]]) -> list[dict[str, object]
                     "role": role,
                     "rows": len(family_role_rows),
                     "covered_rows": count_rows(
-                        family_role_rows, buckets=COVERED_BUCKETS
+                        family_role_rows, buckets=GAP_GDI_COVERED_BUCKETS
                     ),
                     "likely_unique_rows": count_rows(
-                        family_role_rows, buckets=LIKELY_UNIQUE_BUCKETS
+                        family_role_rows, buckets=GAP_GDI_LIKELY_UNIQUE_BUCKETS
                     ),
                     "no_other_bp_rows": count_rows(
                         family_role_rows, buckets={"no_other_bp"}
@@ -221,7 +230,22 @@ def markdown_table(headers: list[str], rows: Iterable[Iterable[object]]) -> str:
 
 
 def row_gene(row: dict[str, str]) -> str:
-    return f"{row['organism']} `{row['gene']}`"
+    return f"{row['organism']} {row['gene']}"
+
+
+def row_genes(rows: list[dict[str, str]]) -> list[str]:
+    return sorted({row_gene(row) for row in rows})
+
+
+def format_list(values: Iterable[str]) -> str:
+    items = list(values)
+    if not items:
+        return "none"
+    if len(items) == 1:
+        return items[0]
+    if len(items) == 2:
+        return " and ".join(items)
+    return ", ".join(items[:-1]) + f", and {items[-1]}"
 
 
 def same_gene_bp_lead(row: dict[str, str]) -> str:
@@ -238,7 +262,7 @@ def same_gene_bp_lead(row: dict[str, str]) -> str:
 
 def make_summary(rows: list[dict[str, str]]) -> dict[str, object]:
     likely_unique_rows = [
-        row for row in rows if row["value_loss_bucket"] in LIKELY_UNIQUE_BUCKETS
+        row for row in rows if row["value_loss_bucket"] in GAP_GDI_LIKELY_UNIQUE_BUCKETS
     ]
     gdi_rows = [row for row in rows if row["role"] == "gdi"]
     arf_gap_rows = [
@@ -248,14 +272,19 @@ def make_summary(rows: list[dict[str, str]]) -> dict[str, object]:
     return {
         "source_files": ["local_value_loss_rows.tsv"],
         "retained_gap_gdi_rows": len(rows),
-        "covered_rows": count_rows(rows, buckets=COVERED_BUCKETS),
+        "covered_rows": count_rows(rows, buckets=GAP_GDI_COVERED_BUCKETS),
+        "sign_flipped_downstream_rows": count_rows(
+            rows, buckets={"opposite_sign_downstream_present"}
+        ),
         "likely_unique_rows": len(likely_unique_rows),
         "no_other_bp_rows": count_rows(rows, buckets={"no_other_bp"}),
         "gdi_rows": len(gdi_rows),
+        "gdi_genes": row_genes(gdi_rows),
         "gdi_rows_by_family": ordered_counts(
             Counter(row["term_family"] for row in gdi_rows), FAMILY_ORDER
         ),
         "arf_gap_rows": len(arf_gap_rows),
+        "arf_gap_genes": row_genes(arf_gap_rows),
         "positive_signed_rows": [row_summary(row) for row in positive_rows],
         "current_signs": ordered_counts(
             Counter(row["term_sign"] for row in rows), SIGN_ORDER
@@ -285,10 +314,12 @@ def render_markdown(summary: dict[str, object]) -> str:
         (
             f"The slice contains {summary['retained_gap_gdi_rows']} rows. "
             f"{summary['covered_rows']} already have an explicit "
-            "outside-branch replacement or a sign-compatible likely same-gene "
-            f"downstream BP row, leaving {summary['likely_unique_rows']} rows "
-            "whose small-GTPase cycle annotation currently carries likely "
-            "unique process information in the same-gene pass. "
+            "outside-branch replacement, a sign-compatible likely same-gene "
+            "downstream BP row, or a sign-flipped likely downstream row in "
+            "which GAP/GDI switch inactivation plausibly explains the "
+            f"downstream sign. That leaves {summary['likely_unique_rows']} "
+            "rows whose small-GTPase cycle annotation currently carries "
+            "likely unique process information in the same-gene pass. "
             f"{summary['no_other_bp_rows']} of those have no kept or proposed "
             "non-target BP term on the same gene."
         ),
@@ -347,12 +378,15 @@ def render_markdown(summary: dict[str, object]) -> str:
             ],
         ),
         "",
-        "All "
-        f"{summary['gdi_rows']} retained GDI rows in this projection are "
-        "Rab-cycle rows, and both ARF GAP rows are already in the covered "
-        "bucket set. GDP extraction or GTP hydrolysis in trafficking can "
-        "complete or recycle a route rather than simply oppose it, so "
-        "negative-regulation rewrites need row-level target-process checks.",
+        f"The {summary['gdi_rows']} retained GDI rows are on "
+        f"{format_list(summary['gdi_genes'])}. Those rows split by target "
+        "family as "
+        f"{format_count_map(Counter(summary['gdi_rows_by_family']))}. "
+        f"The {summary['arf_gap_rows']} retained ARF GAP rows are on "
+        f"{format_list(summary['arf_gap_genes'])}. GDP extraction or GTP "
+        "hydrolysis in trafficking can complete or recycle a route rather "
+        "than simply oppose it, so negative-regulation rewrites need "
+        "row-level target-process checks.",
         "",
         "## Likely Unique GAP Rows",
         "",
@@ -374,11 +408,12 @@ def render_markdown(summary: dict[str, object]) -> str:
         "",
         (
             "These rows are inspection leads, not proof that the family-level "
-            "term is irreducible. For example, the two "
-            "`opposite_sign_downstream_present` rows already have a same-gene "
-            "downstream candidate, but only with the opposite sign, so deleting "
-            "the small-GTPase row would lose the inhibitory assertion unless a "
-            "negative downstream-process row is added."
+            "term is irreducible. The "
+            f"{summary['sign_flipped_downstream_rows']} "
+            "`opposite_sign_downstream_present` rows from the generic "
+            "value-loss classifier are counted as covered here: for GAP/GDI "
+            "terminators, inactivating a GTPase can be the mechanism that "
+            "drives a downstream process with the flipped sign."
         ),
         "",
     ]
@@ -387,10 +422,8 @@ def render_markdown(summary: dict[str, object]) -> str:
 
 def main() -> None:
     rows = retained_gap_gdi_rows(read_tsv(OUT / "local_value_loss_rows.tsv"))
-    likely_unique_rows = [
-        row for row in rows if row["value_loss_bucket"] in LIKELY_UNIQUE_BUCKETS
-    ]
     summary = make_summary(rows)
+    likely_unique_rows = summary["likely_unique_row_summaries"]
 
     write_tsv(
         OUT / "gap_gdi_cycle_rows.tsv",
@@ -399,7 +432,7 @@ def main() -> None:
     )
     write_tsv(
         OUT / "gap_gdi_cycle_likely_unique.tsv",
-        [row_summary(row) for row in likely_unique_rows],
+        likely_unique_rows,
         ROW_FIELDS,
     )
     write_tsv(
