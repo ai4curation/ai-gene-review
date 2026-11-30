@@ -45,10 +45,10 @@ role in N-terminal protein acetylation (see over-annotation note below).
   interaction with YWHAZ considerably increases affinity for arylalkylamines and
   acetyl-CoA and protects the enzyme from dephosphorylation and proteasomal
   degradation." [file:human/AANAT/AANAT-uniprot.txt] (By similarity, ECO:0000250)
-- 14-3-3 binding switch established by Ganguly et al. 2001
-  [PMID:11427721, cited in UniProt RN[5]; MUTAGEN Thr-31 T->A: "Loss of activation
-  by cAMP." file:human/AANAT/AANAT-uniprot.txt]. Note: PMID:11427721 is not in the
-  publications cache; used only via UniProt-quoted evidence.
+- 14-3-3 binding switch established by Ganguly et al. 2001 [PMID:11427721,
+  abstract: "Results presented here describe a regulatory/binding sequence in AANAT
+  that encodes a cAMP-operated binding switch"]; also cited in UniProt RN[5] for
+  MUTAGEN Thr-31 T->A: "Loss of activation by cAMP."
 
 ## cAMP activation of intracellular AANAT (PMID:11313340)
 
@@ -87,9 +87,10 @@ subcellular-location experimental evidence.
   [PMID:12736803; UniProt VARIANT 129 A->T, VAR_055086]. Supports involvement in
   circadian rhythm (IMP GO:0007623).
 - IBA (PAN-GO) supports circadian rhythm and photoperiodism from the AANAT
-  ortholog family. Photoperiodism, response to light stimulus are well-established
-  for the AANAT family (pineal light gating) but in human are IBA/IEA-level; kept
-  as non-core.
+  ortholog family. Photoperiodism and response to light stimulus are retained as
+  non-core context: Lewy et al. established acute suppression of nocturnal melatonin
+  secretion by bright light in humans [PMID:7434030 abstract], while UniProt records
+  AANAT as controlling night/day melatonin production in the pineal gland.
 
 ## Interactions (large-scale binary screens)
 
@@ -101,8 +102,8 @@ EIF4E3 (Q8N5X7-2):
   but AANAT-specific partners only in supplementary data.
 - PMID:25910212 (Sahni et al., interaction perturbations in genetic disorders).
 - PMID:32296183 (Luck et al., HuRI reference interactome).
-These do not identify a specific molecular function; kept as non-core
-(MARK_AS_OVER_ANNOTATED for bare protein binding per policy). The biologically
+These do not identify a specific molecular function; removed under the bare
+protein-binding policy. The biologically
 meaningful interaction is with 14-3-3 (YWHAB/E/G/Z), captured separately by the
 14-3-3 protein binding annotation (GO:0071889).
 
@@ -112,9 +113,9 @@ meaningful interaction is with 14-3-3 (YWHAB/E/G/Z), captured separately by the
   AANAT acetylates the primary amine of small-molecule arylalkylamines (serotonin),
   NOT the alpha-amino group of protein N-termini. The cited paper is about
   intracellular activation of serotonin N-acetyltransferase activity, not
-  N-terminal protein acetylation. This is an over-annotation (likely a
-  misclassification of "N-acetylation" activity). It is an experimental (IDA)
-  annotation, so per policy MARK_AS_OVER_ANNOTATED (not REMOVE).
+  N-terminal protein acetylation. This is a wrong-term misclassification of
+  "N-acetylation" activity; the review removes it and records a PROBABLE UniProt
+  source defect.
 - **GO:0004060 arylamine N-acetyltransferase activity (IEA:Ensembl, in UniProt DR
   but not in the current goa.tsv)**: this is a different NAT (NAT1/NAT2-type,
   aromatic amine acetylation) and would be a wrong-branch over-annotation; it is
@@ -122,8 +123,10 @@ meaningful interaction is with 14-3-3 (YWHAB/E/G/Z), captured separately by the
 - The Ensembl orthology-transfer (GO_REF:0000107) BP terms — response to zinc/
   copper/calcium ion, insulin, cytokine, prostaglandin E, corticosterone, cAMP,
   peptide — are transferred from rat AANAT (Q64666). These describe stimuli that
-  modulate pineal AANAT in rodent physiology; they are peripheral to the human
-  gene's core function and are kept as non-core.
+  modulate pineal AANAT in rodent physiology; cAMP is retained as too general
+  beside the direct cellular response to cAMP row, while the zinc, copper, calcium,
+  insulin, cytokine, prostaglandin E, corticosterone and peptide rows are marked
+  over-annotated as rat pharmacology over-propagation.
 
 ## Core function summary (for core_functions)
 
@@ -139,3 +142,18 @@ meaningful interaction is with 14-3-3 (YWHAB/E/G/Z), captured separately by the
 regulatory interaction (stabilization/activation) but is regulatory, not the
 catalytic core; noted but not listed as a core MF, and bare "protein binding"
 is excluded from core functions.
+
+## 2026-11-30 AI re-review follow-up
+
+- Restored cytosol as the specific supported cellular component: HPA reports a
+  supported cytosol main location, and the Reactome cytosol row is concordant
+  with that independent IDA call plus UniProt's cytoplasmic placement.
+- Reconciled the rat-transferred stimulus block: response to light stimulus and
+  photoperiodism now have positive support from human light suppression and PAINT;
+  the pharmacological response-to-zinc/copper/calcium/insulin/cytokine/
+  prostaglandin/corticosterone/peptide terms are marked over-annotated.
+- Added the cached Ganguly et al. 14-3-3 switch paper (PMID:11427721) to the
+  14-3-3 protein-binding row and to the publication checklist.
+- Kept the GO:0006474 row as REMOVE, but grounded the wrong-term defect in
+  UniProt's PMID:11313340-backed kinetic parameters and acetyl-CoA/substrate
+  features as well as the abstract's melatonin-pathway statement.
