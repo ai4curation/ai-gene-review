@@ -600,9 +600,7 @@ def render_markdown(summary: dict[str, object]) -> str:
     global_terms_by_id = {row["term_id"]: row for row in summary["global_rows_by_term"]}
     family_rows_by_name = {row["family"]: row for row in family_rows}
     other_role = next(row for row in role_rows if row["role"] == "other")
-    local_gef_role = next(row for row in role_rows if row["role"] == "gef")
     global_other_role = next(row for row in global_role_rows if row["role"] == "other")
-    global_gef_role = next(row for row in global_role_rows if row["role"] == "gef")
     global_iea = next(
         row for row in global_evidence_rows if row["evidence_bucket"] == "IEA"
     )
@@ -797,12 +795,12 @@ def render_markdown(summary: dict[str, object]) -> str:
         ),
         "",
         (
-            "The global role projection and the local reviewed sample have "
-            f"different composition: `other` is {global_other_role['share']}% "
-            f"globally versus {other_role['current_share']}% locally, and "
-            f"`gef` is {global_gef_role['share']}% globally versus "
-            f"{local_gef_role['current_share']}% locally. The local family "
-            f"set also has {family_rows_by_name['Ran']['current_rows']} Ran rows, "
+            "The global role projection is a coarse footprint that includes "
+            "symbol-pattern fallback, so do not compare its percentages directly "
+            "to the local MF/PANTHER-reviewed role calls; globally, "
+            f"{global_other_role['count']:,} rows ({global_other_role['share']}%) "
+            "are still role-`other`. The local family set also has "
+            f"{family_rows_by_name['Ran']['current_rows']} Ran rows, "
             f"{family_rows_by_name['Ral']['current_rows']} Ral rows, and "
             f"{family_rows_by_name['ARF']['current_rows']} ARF rows; "
             f"`GO:0032012` alone contributes {arf_regulation_term['count']:,} "

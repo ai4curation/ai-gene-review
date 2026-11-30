@@ -44,7 +44,7 @@ The value-loss buckets are heuristic triage strata: a same-gene downstream BP ma
 | scaffold | 2,024 | 0.42% |
 | other | 364,206 | 75.00% |
 
-The global role projection and the local reviewed sample have different composition: `other` is 75.00% globally versus 29.46% locally, and `gef` is 14.06% globally versus 30.20% locally. The local family set also has 0 Ran rows, 0 Ral rows, and 10 ARF rows; `GO:0032012` alone contributes 49,393 exact global rows.
+The global role projection is a coarse footprint that includes symbol-pattern fallback, so do not compare its percentages directly to the local MF/PANTHER-reviewed role calls; globally, 364,206 rows (75.00%) are still role-`other`. The local family set also has 0 Ran rows, 0 Ral rows, and 10 ARF rows; `GO:0032012` alone contributes 49,393 exact global rows.
 
 ## Consequences By Role
 
