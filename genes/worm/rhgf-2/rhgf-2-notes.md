@@ -26,3 +26,10 @@
   - Axon: KEEP_AS_NON_CORE. Neuron projection: MODIFY to axon. Cell body: MODIFY to neuronal cell body.
 - No NEW annotations. Cytokinesis or cleavage furrow ingression (Chan 2015) is a phenotype only, and the
   abstract-only source cannot support a NEW term under the strict NEW bar.
+
+## 2026-11-30: re-review of REMOVE actions
+
+- GO:0045944 positive regulation of transcription by RNA polymerase II (IDA) is now MARK_AS_OVER_ANNOTATED. The
+  reporter result is real and the term over-reads it, the same judgement as on the locomotion and neuron
+  projection rows of this paper [PMID:22363657 "we examined the ability of transiently expressed rhgf-2 to
+  activate RhoA by monitoring SRE activation"].
