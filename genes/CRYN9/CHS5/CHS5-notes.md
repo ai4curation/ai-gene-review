@@ -38,16 +38,14 @@
   yeast rather than as a cylindrical hypha.
 - Rodrigues et al. reused the Banks individual `chs1-8` deletion strains to
   assay capsule, extracellular vesicle, and chitinase phenotypes
-  [PMID:32743128, "Other mutants with no apparent cell wall alterations (chs4Δ and
-  chs5Δ) produced high values of extracellular vesicle detection"]. These
-  phenotypes support a cell-wall/capsule consequence of CHS5 loss but are too
-  downstream for a new vesicle or capsule GO term.
-- The UniProt `CC:DISRUPTION PHENOTYPE` capsule sentence correctly captures
-  lower fiber density and abnormal fiber distribution in `chs5Δ`, but its
-  decreased-diameter clause appears to conflate CHS5 with the `chs3Δ`
-  polysaccharide-diameter reduction. Rodrigues et al. summarize polysaccharide
-  diameter for the eight mutants as `Increased`, `Increased`, `Reduced`,
-  `Increased`, `Increased`, `Increased`, `Similar`, `Increased`, respectively.
+  [PMID:32743128, "Strains chs4Δ and chs5Δ produced significantly more vesicles
+  than WT cells"]. They measured capsule size by India ink and ImageJ separately
+  from GXM polysaccharide diameter by dynamic light scattering: all eight
+  `chsΔ` mutants, including `chs5Δ`, had significantly smaller capsules in
+  Fig. 3A, while soluble GXM polysaccharide diameter was increased in `chs5Δ`
+  and reduced only in `chs3Δ` in Table 1 / Fig. 3B. These phenotypes support a
+  cell-wall/capsule consequence of CHS5 loss but are too downstream for a new
+  vesicle or capsule GO term.
 - Pianalto et al. measured wall-biosynthetic transcription after caspofungin and
   found that CHS5 was one of the genes repressed rather than induced by the drug
   [PMID:31266771, "CHS5, CHS6, CDA2, and CDA3 all displayed decreased
