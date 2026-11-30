@@ -28,8 +28,11 @@ nucleoplasm row matches p130's promoter-chromatin function; the nucleolus row is
 kept as non-core because the GOA row comes directly from the HPA screen and the
 localization is not the main site of RBL2 action.
 
-Bare GO:0005515 protein-binding rows were removed uniformly, including viral,
-phosphatase, PML/TBX2, LIN54 and E4F1 interactions, because the term itself is
-the generic protein-binding root. The PMID:10869426 visible abstract explicitly
+Bare GO:0005515 protein-binding rows were removed unless the row's evidence
+supported a more informative binding activity: E2F4 rows are refined to RNA
+polymerase II-specific DNA-binding transcription factor binding and the PP2A/C
+row is refined to protein phosphatase 2A binding. The remaining viral, LIN54
+and E4F1 interactions are still removed because the term itself is the generic
+protein-binding root. The PMID:10869426 visible abstract explicitly
 distinguishes pRB from p107/p130 for p120E4F binding, so the E4F1 row is also
 flagged as a wrong-gene source defect against GO_Central.
