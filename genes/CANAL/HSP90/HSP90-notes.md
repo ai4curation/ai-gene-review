@@ -22,7 +22,7 @@
 
 ## Curation decisions
 
-- Accepted the conserved cytosolic ATP-dependent protein-folding chaperone and `protein stabilization` rows, while keeping ATP binding and ATP hydrolysis as non-core facets of that chaperone cycle.
+- Accepted the conserved cytosolic ATP-dependent protein-folding chaperone, ATP hydrolysis, and `protein stabilization` rows, while keeping ATP binding as a non-core cofactor feature of that chaperone cycle.
 - Kept supported `cellular response to xenobiotic stimulus` rows as non-core: the phenotype is central to Hsp90's drug-target appeal, but it is mediated by chaperone-dependent client signaling.
 - Kept surface, plasma-membrane, membrane, mitochondrial, and extracellular-vesicle locations as non-core where the local evidence supports only peripheral or stress-conditioned pools.
 - Treated all `cytoplasm` rows as too general because this is a eukaryotic review with a better `cytosol` location.
