@@ -2,7 +2,9 @@
 
 The targets are CAFA3's own final ground truth (leaf-only MFO terms of the 454
 no-knowledge proteins). The baseline is the UniProt-GOA release CAFA3 used as
-t0 (goa_uniprot_all release 163, February 2017); the "current" release is the
+t0: goa_uniprot_all release 162 (generated 2017-01-16), the newest release on
+the EBI FTP site on CAFA3's t0 of 2017-02-13 (release 163 was generated late
+on 2017-02-13 and posted on 2017-02-14). The "current" release is the
 one closest to CAFA3's t1 (release 172, November 2017). The aigr-benchmark
 builder cannot draw this (one taxon per spec, GO-release GAFs only, no imported
 target source: issues #7197, #7198, #7209), so this script assembles the
@@ -56,7 +58,9 @@ BENCH_ID = "cafa3-mfo-nk"
 BENCH = ROOT / "benchmarks" / BENCH_ID
 CACHE = ROOT / ".cache/benchmark"
 CAFA_CACHE = CACHE / "cafa3"
-GOA_T0 = CAFA_CACHE / "goa_uniprot_all.163.filtered.gaf.gz"
+GOA_T0 = CAFA_CACHE / "goa_uniprot_all.162.filtered.gaf.gz"
+#: The release generated on t0 itself; not CAFA3's snapshot (see cafa3_analysis.py t0-snapshot).
+GOA_163 = CAFA_CACHE / "goa_uniprot_all.163.filtered.gaf.gz"
 GOA_T1 = CAFA_CACHE / "goa_uniprot_all.172.filtered.gaf.gz"
 ONTOLOGY_RELEASE = "2017-12-01"
 ONTOLOGY_URL = f"https://release.geneontology.org/{ONTOLOGY_RELEASE}/ontology/go-basic.obo"
@@ -198,7 +202,7 @@ def make_context(proteins: list[dict[str, Any]]) -> tuple[Context, list[dict[str
         {
             "name": "baseline_gaf",
             "url": (GOA_T0.with_name(GOA_T0.name + ".url")).read_text().strip(),
-            "release": f"UniProt-GOA 163 ({gaf_header_date(GOA_T0)})",
+            "release": f"UniProt-GOA 162 ({gaf_header_date(GOA_T0)})",
             "sha256": (GOA_T0.with_name(GOA_T0.name + ".source.sha256")).read_text().strip(),
             "query": "rows on the CAFA3 target taxa, plus experimental rows of every taxon "
             "(projects/CAFA3_LEAKAGE/scripts/stream_goa.sh); sha256 is of the full archived file",
