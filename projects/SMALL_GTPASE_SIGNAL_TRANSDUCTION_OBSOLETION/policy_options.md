@@ -8,7 +8,7 @@ The value-loss buckets are heuristic triage strata: a same-gene downstream BP ma
 
 - Existing local reviewed target rows: 404 of 422 local target-branch rows
 - `NEW` target-branch proposals: 18
-- Retained existing rows: 377
+- Bucket-retained existing rows: 377 (rows that are not `not_retained`, `undecided`, or `NEW`; this includes 62 `MODIFY` rows, 8 with explicit outside-branch replacements)
 - Existing rows already covered by an outside-branch replacement or a likely same-gene downstream BP: 300
 - Retained existing rows still carrying likely unique target-branch process information: 77
 - Likely-downstream rows with exactly one distinct same-gene candidate term: 64 of 292
@@ -58,11 +58,11 @@ The global role projection and the local reviewed sample have different composit
 | scaffold | 6 | 5 | 5 | 0 | 0 | 1 | 0 |
 | other | 119 | 103 | 83 | 20 | 0 | 13 | 3 |
 
-Role calls are provisional. The `other` row is the unclassified residual and currently contains 119 of 404 existing rows. The `gap` role is inferred from same-gene GAP MF/PANTHER evidence and does not by itself show that the GAP acts on the target row's Ras/Rac/Rho/Rab/ARF family; audit the role-family agreement before using the role axis for sign-preserving policy rewrites.
+Role calls are provisional. The `other` row is the unclassified residual and currently contains 119 of 404 existing rows. GEF/GAP/GDI roles are inferred from same-gene MF/PANTHER evidence and do not by themselves show that the regulator acts on the target row's Ras/Rac/Rho/Rab/ARF family. Role priority can also route a regulator to the wrong class: human ARHGDIB/RhoGDI2 has 4 retained Rho-family rows under `gtpase`, not under `gdi`. Audit role-family agreement before using the role axis for policy rewrites.
 
 ## Option A - GEFs Stay, GAPs/GDIs Become Negative Regulation
 
-This keeps 119 retained GEF rows in the family switch pathway and puts 56 retained GAP/GDI rows in scope for a possible terminator rule. Those GAP/GDI rows are a manual triage set, not a mechanically safe negative-regulation mapping.
+This puts 119 bucket-retained GEF rows in scope for staying in a family switch pathway and puts 56 retained GAP/GDI rows in scope for a possible terminator rule. Those GAP/GDI rows are a manual triage set, not a mechanically safe negative-regulation mapping. Of the GEF rows, 45 are `MODIFY` rows (39 with likely downstream BPs and 6 modifying to another target-branch term).
 
 | Family | Role | Rows | Covered | Likely unique | Current signs |
 | --- | --- | --- | --- | --- | --- |
@@ -103,7 +103,7 @@ This option also leaves 202 retained rows outside the GEF/GAP/GDI split for a se
 
 ## Option B - Keep Involved-In For All Switch Components
 
-This preserves all 377 retained existing rows and permits the 18 current `NEW` target-branch proposals. It also preserves 300 rows that already have an outside replacement or likely downstream same-gene candidate, so a large share of the branch would need redundancy review if the current family terms stay available.
+This leaves the branch available for all 377 bucket-retained existing rows and permits the 18 current `NEW` target-branch proposals. That bucket-retained set includes 62 `MODIFY` rows, 8 of them with explicit outside-branch replacements. It also leaves 300 rows that already have an outside replacement or likely downstream same-gene candidate, so a large share of the branch would need redundancy review if the current family terms stay available.
 
 ## Option C - Drop The Branch And Annotate Specific Outputs
 
@@ -205,11 +205,13 @@ Up to 3 rows are shown per likely-unique bucket, deduped by gene inside each buc
 > global composition.
 >
 > A GEF-in-pathway/GAP-as-terminator rule would keep
-> 119 retained GEF rows in family switch terms and
+> 119 bucket-retained GEF rows in family switch terms and
 > touch 56 retained GAP/GDI rows. That
 > GAP/GDI figure is a triage maximum rather than a direct sign rewrite:
 > Rab/ARF trafficking-cycle rows can complete or recycle a route rather than
-> oppose it, and the same-gene GAP role call is family-agnostic. For GAPs/GDIs,
+> oppose it, the same-gene GEF/GAP/GDI role calls are family-agnostic, and
+> role priority currently routes ARHGDIB/RhoGDI2 to `gtpase` rather than to
+> this stratum. For GAPs/GDIs,
 > 45 of those rows already have an explicit or
 > likely same-gene downstream BP candidate, while
 > 11 are in the likely-unique buckets,

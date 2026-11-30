@@ -432,6 +432,25 @@ def make_summary() -> dict[str, object]:
                 gap_gdi_rows,
                 buckets={"no_other_bp"},
             ),
+            "gef_retained_modify_rows": sum(
+                1
+                for row in retained_rows
+                if row["role"] == "gef" and row["action"] == "MODIFY"
+            ),
+            "gef_retained_modify_likely_downstream_rows": sum(
+                1
+                for row in retained_rows
+                if row["role"] == "gef"
+                and row["action"] == "MODIFY"
+                and row["value_loss_bucket"] == "likely_downstream_present"
+            ),
+            "gef_retained_modify_target_refinement_rows": sum(
+                1
+                for row in retained_rows
+                if row["role"] == "gef"
+                and row["action"] == "MODIFY"
+                and row["value_loss_bucket"] == "target_branch_refinement"
+            ),
             "gdi_retained_rows": len(gdi_rows),
             "arf_gap_retained_rows": len(arf_gap_rows),
             "non_gef_terminator_retained_rows": sum(
@@ -451,6 +470,15 @@ def make_summary() -> dict[str, object]:
         },
         "B": {
             "retained_existing_rows": len(retained_rows),
+            "retained_modify_rows": sum(
+                1 for row in retained_rows if row["action"] == "MODIFY"
+            ),
+            "retained_explicit_downstream_modify_rows": sum(
+                1
+                for row in retained_rows
+                if row["action"] == "MODIFY"
+                and row["value_loss_bucket"] == "explicit_downstream_replacement"
+            ),
             "already_covered_or_replaced_rows": len(covered_rows),
             "likely_unique_rows": len(high_value_rows),
             "not_retained_rows": count_rows(
@@ -648,11 +676,13 @@ def render_markdown(summary: dict[str, object]) -> str:
 > global composition.
 >
 > A GEF-in-pathway/GAP-as-terminator rule would keep
-> {option_a["gef_retained_rows"]} retained GEF rows in family switch terms and
+> {option_a["gef_retained_rows"]} bucket-retained GEF rows in family switch terms and
 > touch {option_a["gap_gdi_retained_rows"]} retained GAP/GDI rows. That
 > GAP/GDI figure is a triage maximum rather than a direct sign rewrite:
 > Rab/ARF trafficking-cycle rows can complete or recycle a route rather than
-> oppose it, and the same-gene GAP role call is family-agnostic. For GAPs/GDIs,
+> oppose it, the same-gene GEF/GAP/GDI role calls are family-agnostic, and
+> role priority currently routes ARHGDIB/RhoGDI2 to `gtpase` rather than to
+> this stratum. For GAPs/GDIs,
 > {option_a["gap_gdi_covered_rows"]} of those rows already have an explicit or
 > likely same-gene downstream BP candidate, while
 > {option_a["gap_gdi_likely_unique_rows"]} are in the likely-unique buckets,
@@ -707,7 +737,13 @@ def render_markdown(summary: dict[str, object]) -> str:
             f"of {local['reviewed_target_rows']} local target-branch rows"
         ),
         f"- `NEW` target-branch proposals: {local['new_target_proposals']}",
-        f"- Retained existing rows: {local['retained_existing_rows']}",
+        (
+            f"- Bucket-retained existing rows: {local['retained_existing_rows']} "
+            "(rows that are not `not_retained`, `undecided`, or `NEW`; this "
+            f"includes {option_b['retained_modify_rows']} `MODIFY` rows, "
+            f"{option_b['retained_explicit_downstream_modify_rows']} with "
+            "explicit outside-branch replacements)"
+        ),
         (
             "- Existing rows already covered by an outside-branch replacement or "
             f"a likely same-gene downstream BP: {local['already_covered_or_replaced_rows']}"
@@ -804,21 +840,28 @@ def render_markdown(summary: dict[str, object]) -> str:
         (
             f"Role calls are provisional. The `other` row is the unclassified "
             f"residual and currently contains {other_role['current_rows']} of "
-            f"{local['existing_target_rows']} existing rows. The `gap` role is "
-            "inferred from same-gene GAP MF/PANTHER evidence and does not by "
-            "itself show that the GAP acts on the target row's Ras/Rac/Rho/Rab/"
-            "ARF family; audit the role-family agreement before using the role "
-            "axis for sign-preserving policy rewrites."
+            f"{local['existing_target_rows']} existing rows. GEF/GAP/GDI roles "
+            "are inferred from same-gene MF/PANTHER evidence and do not by "
+            "themselves show that the regulator acts on the target row's Ras/"
+            "Rac/Rho/Rab/ARF family. Role priority can also route a regulator "
+            "to the wrong class: human ARHGDIB/RhoGDI2 has 4 retained Rho-family "
+            "rows under `gtpase`, not under `gdi`. Audit role-family agreement "
+            "before using the role axis for policy rewrites."
         ),
         "",
         "## Option A - GEFs Stay, GAPs/GDIs Become Negative Regulation",
         "",
         (
-            f"This keeps {option_a['gef_retained_rows']} retained GEF rows in the "
-            "family switch pathway and puts "
+            f"This puts {option_a['gef_retained_rows']} bucket-retained GEF rows "
+            "in scope for staying in a family switch pathway and puts "
             f"{option_a['gap_gdi_retained_rows']} retained GAP/GDI rows in scope "
             "for a possible terminator rule. Those GAP/GDI rows are a manual "
-            "triage set, not a mechanically safe negative-regulation mapping."
+            "triage set, not a mechanically safe negative-regulation mapping. "
+            f"Of the GEF rows, {option_a['gef_retained_modify_rows']} are "
+            f"`MODIFY` rows ({option_a['gef_retained_modify_likely_downstream_rows']} "
+            "with likely downstream BPs and "
+            f"{option_a['gef_retained_modify_target_refinement_rows']} modifying "
+            "to another target-branch term)."
         ),
         "",
         md_table(
@@ -920,10 +963,14 @@ def render_markdown(summary: dict[str, object]) -> str:
         "## Option B - Keep Involved-In For All Switch Components",
         "",
         (
-            f"This preserves all {option_b['retained_existing_rows']} retained "
-            "existing rows and permits the "
+            f"This leaves the branch available for all "
+            f"{option_b['retained_existing_rows']} bucket-retained existing rows "
+            "and permits the "
             f"{option_b['new_target_proposals']} current `NEW` target-branch proposals. "
-            f"It also preserves {option_b['already_covered_or_replaced_rows']} rows "
+            f"That bucket-retained set includes {option_b['retained_modify_rows']} "
+            f"`MODIFY` rows, {option_b['retained_explicit_downstream_modify_rows']} "
+            "of them with explicit outside-branch replacements. It also leaves "
+            f"{option_b['already_covered_or_replaced_rows']} rows "
             "that already have an outside replacement or likely downstream "
             "same-gene candidate, so a large share of the branch would need "
             "redundancy review if the current family terms stay available."
