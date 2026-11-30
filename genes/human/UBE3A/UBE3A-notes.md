@@ -23,4 +23,9 @@ cached GOA rows, the UniProt record, and row-owned primary papers.
   WBP2 effect on progesterone receptor activity. The direct coactivator claim
   is kept as non-core; the broader response-to-progesterone row overstates the
   assay.
-
+- Orthologous localization transfers: a QuickGO lookup of mouse O08759 on
+  2026-11-30 showed that Mouse Ube3a carries a direct MGI GO:0005829 cytosol
+  row from PMID:9182527. Mouse Ube3a carries direct SynGO GO:0008021 synaptic
+  vesicle and GO:0099524 postsynaptic cytosol rows from PMID:27339004. Mouse
+  Ube3a carries direct SynGO GO:0098978 glutamatergic synapse rows from
+  PMID:26166566.

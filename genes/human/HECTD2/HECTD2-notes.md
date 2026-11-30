@@ -15,7 +15,8 @@ cached GOA rows, the UniProt record, and row-owned primary papers.
 - Primary-paper support: PMID:28584101 is abstract-only in the cache but reports
   BoNT/A light chain as binding to, and being a substrate for, HECTD2.
 - Reactome rows: generic Reactome ubiquitination events support HECTD2 as an E3
-  in ubiquitination reactions but do not provide HECTD2-specific cytosol or
-  polyubiquitination evidence, so the more specific over-propagated rows were
-  marked as over-annotations rather than accepted.
-
+  in ubiquitination and polyubiquitination reactions. HECTD2 is a soluble HECT
+  E3 that Reactome curates into cytosolic HECT ubiquitination events; the cached
+  Reactome records omit the compartment field, so their cytosol TAS rows were
+  kept as non-core Reactome synthesis rather than primary HECTD2 localization
+  evidence.

@@ -14,7 +14,6 @@ cached GOA rows, the UniProt record, and row-owned primary papers.
   (PMID:24811749), IRF3 and IRF7 (PMID:21167755), and VPS34
   (PMID:33637724). These papers support the molecular ubiquitination rows
   without turning every substrate-specific phenotype into a new core process.
-- Protein binding: the UBE2D1 IPI row was refined to ubiquitin conjugating
-  enzyme binding based on the UniProt SUBUNIT synthesis, while unrelated CAND2
-  and GOLGA2 bare-binding rows were removed.
-
+- Protein binding: the PMID:11278995 IPI row with PSMD2/S2-Rpn1 was refined to
+  proteasome binding, while unrelated CAND2 and GOLGA2 bare-binding rows were
+  removed.
