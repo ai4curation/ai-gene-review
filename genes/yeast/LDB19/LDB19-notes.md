@@ -18,10 +18,10 @@
 
 ## Key Annotation Review Decisions
 - **`ACCEPT`**:
-  - `GO:0005886` (`plasma membrane`), `GO:0005829` (`cytosol`), `GO:0005794` (`Golgi apparatus` — **protected root organelle term per `ORGANELLES.md`: NEVER `TOO_GENERAL` or `MODIFY` even alongside `GO:0000138`!**), `GO:0000138` (`Golgi trans cisterna`).
-  - `GO:0030674` (`protein-macromolecule adaptor activity`), `GO:0031625` (`ubiquitin protein ligase binding`), `GO:0070086` (`ubiquitin-dependent endocytosis`).
+  - `GO:0005886` (`plasma membrane`), `GO:0005829` (`cytosol`), `GO:0005794` (`Golgi apparatus` — **protected root organelle term per `ORGANELLES.md`: NEVER `TOO_GENERAL` or `MODIFY` even alongside `GO:0000138`!**), `GO:0000138` (`Golgi trans cisterna`). Note that `publications/PMID_18976803.md` and `publications/PMID_22118465.md` are abstract-only caches (`full_text_available: false`) whose abstracts omit Golgi/TGN compartment names, so Golgi/cytoplasm/cytosol rows are backed by `LDB19-uniprot.txt` (`CC:SUBCELLULAR LOCATION`), `LDB19-deep-research-sgd.md`, and `PMID:24820415`; `core_functions[0].locations` lists only `GO:0005886` (`plasma membrane`) and `GO:0005829` (`cytosol`), with Npr1-controlled Golgi/TGN sequestration described in prose.
+  - `GO:1990756` (`ubiquitin-like ligase-substrate adaptor activity`), `GO:0031625` (`ubiquitin protein ligase binding`), `GO:0070086` (`ubiquitin-dependent endocytosis`).
 - **`MODIFY`**:
-  - Both `GO:0005515` (`protein binding` IPI with `Rsp5` `UniProtKB:P39940`, `PMID:18719252` and `PMID:18976803`) -> `GO:0031625` (`ubiquitin protein ligase binding`).
+  - `GO:0005515` (`protein binding` IPI with `Rsp5` `UniProtKB:P39940`, `PMID:18976803`) -> `GO:0031625` (`ubiquitin protein ligase binding`), and `GO:0060090` (`molecular adaptor activity` IBA) -> `GO:1990756` (`ubiquitin-like ligase-substrate adaptor activity`); HTP Y2H `GO:0005515` (`PMID:18719252`) is **`REMOVE`** per `protein_binding_policy`.
 - **`KEEP_AS_NON_CORE`**:
   - `GO:0002092` (`positive regulation of receptor internalization`, `PMID:24820415` `Ste2` basal internalization), `GO:0071230` (`cellular response to amino acid stimulus`, `PMID:18976803`), `GO:0033554` (`cellular response to stress`, `PMID:18976803`).
 - **`TOO_GENERAL`**:
