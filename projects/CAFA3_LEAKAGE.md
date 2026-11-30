@@ -17,7 +17,7 @@ CAFA3 result as LLMs out-predicting specialist methods.
 
 *The benchmark is weak.* A lookup that reads no sequence at all, using only
 the GO annotations public on CAFA3's t0 date (13 February 2017), already scores
-F-max 0.605 on the same 40 proteins. RawSci-Bench reports GOLabeler at 0.618
+F-max 0.610 on the same 40 proteins. RawSci-Bench reports GOLabeler at 0.618
 and its best models at 0.646 and 0.650. Those annotations were open to every
 CAFA3 participant too, so this shows the task needs little sequence reading. It
 is not by itself evidence that the models are contaminated.
@@ -97,9 +97,14 @@ same-length same-composition permutation control".
    MCP1_HUMAN) were settled by which candidate carries the ground-truth row in
    the 2017-11 GOA file, and one Candida target by its CGD synonym
    (`data/cafa3-mfo-nk-proteins.yaml`).
-3. **CAFA3's own dates.** The baseline is the archived UniProt-GOA release 163,
-   generated 2017-02-13 16:27 (CAFA3's t0 is 2017-02-13). The "current" release
-   is 172, generated 2017-11-21 (CAFA3's t1 is 2017-11-15). Both were streamed
+3. **CAFA3's own dates.** The baseline is the archived UniProt-GOA release 162,
+   generated 2017-01-16. That was the newest release on the EBI FTP site on
+   CAFA3's t0 (2017-02-13): release 163 was generated at 16:27 that day and posted
+   on 14 February. An earlier version of this page used 163, which already
+   carries rows CAFA3 counts as gained after t0 (see
+   [Were the no-knowledge proteins no-knowledge at t0?](#were-the-no-knowledge-proteins-no-knowledge-at-t0)).
+   The "current" release is 172, generated 2017-11-21 (CAFA3's t1 is 2017-11-15).
+   Both were streamed
    from the EBI archive and filtered to the 20 target taxa plus every
    experimental row in any taxon; the SHA-256 of each full archived file is
    recorded in the benchmark's `sources`.
@@ -135,11 +140,11 @@ from `data/leakage-summary.yaml` and the check report.
 
 | check | all 454 | RawSci 40 | reading |
 |---|---|---|---|
-| novelty FAIL: experimental row already in GOA at t0 | 69 (27 proteins) | 7 | CAFA3's own t0 snapshot evidently lagged release 163 for some sources (mostly FlyBase rows dated Dec 2016 to Feb 2017) |
-| prior_prediction: term or descendant predicted on the protein at t0 | 181 (IEA 156, IBA 38, ISS 18, ISO 8) | 20 (IEA 15, IBA 5, ISO 3, ISS 3) | public in UniProt-GOA before CAFA3 began |
-| homolog_leakage: experimental on a PANTHER-subfamily member at t0 | 157 | 16 | public, any species |
-| either of the two (EASY) | 266 (33%) | 24 (36%) | |
-| near_duplicate | 69 | 7 | follows the novelty failures; NK proteins otherwise have no baseline term to compare |
+| novelty FAIL: experimental row already in GOA at t0 | 1 | 1 | a 2001 NAS row on SEPHS2 (u036); aigr-benchmark counts NAS as experimental, CAFA3 does not |
+| prior_prediction: term or descendant predicted on the protein at t0 | 182 (IEA 155, IBA 47, ISS 18, ISO 7) | 21 (IEA 15, IBA 7, ISS 3, ISO 2) | public in UniProt-GOA before CAFA3 began |
+| homolog_leakage: experimental on a PANTHER-subfamily member at t0 | 121 | 15 | public, any species |
+| either of the two (EASY) | 235 (29%) | 25 (37%) | |
+| near_duplicate | 1 | 1 | the NAS row again; NK proteins otherwise have no baseline term to compare |
 | supporting paper published before t0 | 715 (88%) | 56 (84%) | CAFA3's "new" annotations were mostly curation backlog: median paper date June 2010 (October 2006 for the 40) |
 | supporting paper published after every model cutoff | **0** | **0** | `reference_recency` WARNs on every dated target for all three models with a stated cutoff |
 | target in today's UniProt DR GO lines | 639 (79%) | 57 (85%) | |
@@ -150,16 +155,16 @@ from `data/leakage-summary.yaml` and the check report.
 | review_agreement: an ai-gene-review review contests the target | 6 | 0 | five bare protein-binding targets (REMOVE or MARK_AS_OVER_ANNOTATED under this project's policy), and GO:0004122 on *B. subtilis* T2243080000411 |
 
 Routes, taking the earliest public source for each target, on the 67 sampled targets:
-- 20 were predicted on the protein at t0.
+- 21 were predicted on the protein at t0.
 - 4 more were experimental on a homolog at t0.
-- 39 more rest on a paper published before t0.
+- 38 more rest on a paper published before t0.
 - 3 rest on papers from February to July 2017 and are in today's UniProt GO lines.
 - 1 (protein binding, from the same June 2017 paper) has none of these.
 
 On all 809 targets:
-- 181 were predicted on the protein at t0.
-- 85 more were experimental on a homolog at t0.
-- 482 more rest on a paper published before t0.
+- 182 were predicted on the protein at t0.
+- 53 more were experimental on a homolog at t0.
+- 513 more rest on a paper published before t0.
 - 40 are in today's UniProt GO lines only.
 - 21 have none of these routes:
   - 8 are targets with no matching 2017 row and no reference;
@@ -173,6 +178,102 @@ not a route excluded.
 Protein binding makes up 77 of the 809 targets (9.5%) and 5 of the 67 sampled.
 This project removes bare protein binding by policy. After propagation, part of
 every F-max on this task is earned on it and on its ancestor "binding".
+
+## Were the no-knowledge proteins no-knowledge at t0?
+
+An earlier version of this page used UniProt-GOA release 163 as the baseline.
+There, 29 of the 454 "no-knowledge" proteins carry 108 experimental rows
+(CAFA3's codes), and 68 of their CAFA3 targets were already implied by those rows. CAFA3 defines a
+no-knowledge protein as having no experimental annotation in any aspect at t0.
+`cafa3_analysis.py t0-snapshot` compares releases 162 and 163 on the 454
+targets (`data/cafa3-t0-snapshot.yaml`).
+
+**The cause is the snapshot, not CAFA3's definition.** In release 162, the
+newest release public on t0, no target has any experimental row under CAFA3's
+codes. All 454 accessions are present there (with non-experimental rows), so ID
+mapping is not the cause. Every one of the 108 rows first appears in 163, and all
+108 persist unchanged into the t1 file: they are the very rows CAFA3 counted as
+gained. They split as follows (proteins can carry rows of both kinds):
+
+| cause | rows | proteins | targets implied | proteins with implied targets |
+|---|---|---|---|---|
+| first in 163, GAF date before release 162 was generated (curated earlier, reached UniProt-GOA late: NTNU_SB, FlyBase, TAIR) | 28 | 10 | 48 | 10 |
+| first in 163, curated after release 162 (Jan 16 to Feb 13, 2017) | 80 | 19 | 20 | 16 |
+| not a CAFA3 evidence code: NAS rows from 2001, in both releases, counted by aigr-benchmark | 6 | 4 | 1 | 1 |
+
+These candidate causes were ruled out:
+- **NOT qualifiers:** none of the rows is a NOT row.
+- **TAS/IC:** these 5 rows (PINC) are counted by CAFA3's final benchmark.
+- **Bare protein-binding IPI:** 2 rows, not the cause.
+- **Isoform or ID mapping:** every accession is in 162.
+- **Re-stamped dates:** the rows dated before release 162 are absent from 162 itself.
+
+One FlyBase entry, E1JHA3, has 32 CAFA3 leaf terms, so it alone accounts for
+32 of the 48 late-arrival targets.
+
+**Were they answerable at t0?** Not from UniProt-GOA: under CAFA3's own
+snapshot these proteins had no experimental row. Two other facts matter:
+- 106 of the 108 rows rest on a paper published before t0 (1983 to early 2017),
+  so the knowledge was in the literature.
+- For 3 fly proteins, 11 FlyBase rows were already in FlyBase's file in the GO
+  release of 2017-02-01: Q9VZQ1 (YTDC1), Q9VIT0 (PCNA2), and Q9VBZ5 (YTHDF),
+  which is RawSci-Bench's u021.
+
+CAFA3's rules define the first evaluation group as targets "not experimentally
+annotated before the submission deadline in any of the major databases". So
+for those 3 proteins, and the 6 targets on 2 of them, the no-knowledge label
+contradicts the rules: a CAFA3 dataset issue. For the other 26 proteins the
+rows reached no GO file before t0 that was checked. Those checks were the
+UniProt-GOA releases and the 2017-02-01 MOD files for human, mouse, rat,
+Arabidopsis, Dictyostelium and fly. The matcher found 92% to 96% of earlier
+rows in those files (88% for dictyBase, 58% for TAIR), so a TAIR negative is
+weaker. MOD websites were not checked.
+
+**The 32 proteins** with any experimental row (any code the package counts) in 163:
+
+| CAFA3 id | UniProtKB | RawSci unit | rows | targets implied | aspects |
+|---|---|---|---|---|---|
+| T100900003944 | Q8CE22 |  | 3 | 2 | FP |
+| T100900005806 | Q8C206 |  | 6 | 1 | CFP |
+| T100900005814 | Q80WT4 |  | 5 | 1 | CFP |
+| T100900016172 | Q8R0A6 |  | 6 | 1 | CFP |
+| T101160004173 | Q8R4Z9 |  | 11 | 0 | CP |
+| T101160007897 | Q00900 |  | 3 | 2 | FP |
+| T37020005526 | Q84MC1 |  | 2 | 1 | FP |
+| T37020010509 | Q3E9F7 |  | 2 | 1 | FP |
+| T37020010510 | Q3E9F6 |  | 1 | 1 | F |
+| T37020010511 | Q3E9F5 |  | 1 | 1 | F |
+| T37020013153 | Q84UU9 |  | 1 | 1 | F |
+| T37020013173 | Q9LH31 |  | 1 | 1 | F |
+| T446890001819 | Q55FM5 |  | 4 | 1 | CFP |
+| T446890003376 | Q55AN8 | u019 | 16 | 2 | CFP |
+| T446890003557 | Q86IV4 |  | 4 | 1 | CF |
+| T72270002492 | E1JHA3 |  | 6 | 32 | FP |
+| T72270005860 | Q9VZQ1 |  | 6 | 4 | CFP |
+| T72270007486 | Q9VIT0 |  | 3 | 2 | CFP |
+| T72270008554 | Q9VBZ5 | u021 | 2 | 0 | C |
+| T72270011439 | Q9VLP7 |  | 1 | 0 | P |
+| T72270013475 | Q8IRJ7 |  | 2 | 2 | FP |
+| T96060002146 | P57730 |  | 1 | 0 | P |
+| T96060002951 | P0DN87 |  | 5 | 1 | FP |
+| T96060006137 | Q9BXR6 | u028 | 4 | 1 | CFP |
+| T96060008058 | Q9H5V7 | u030 | 3 | 2 | FP |
+| T96060008598 | Q693B1 |  | 1 | 1 | F |
+| T96060013286 | Q8NA58 | u034 | 3 | 1 | CFP |
+| T96060014133 | Q96IS3 |  | 3 | 2 | FP |
+| T96060014756 | Q9BY78 |  | 1 | 0 | F |
+| T96060014778 | Q9HAU8 |  | 2 | 1 | FP |
+| T96060016381 | Q99611 | u036 | 2 | 1 | FP |
+| T96060017531 | O43763 |  | 3 | 2 | FP |
+
+Six of RawSci-Bench's 40 are among them:
+- u019, u021, u028, u030 and u034 have CAFA3-code rows first seen in 163.
+- u021 has only CC rows, and they were in FlyBase's file before t0.
+- u036 (SEPHS2) has only the 2001 NAS row, which CAFA3 does not count.
+
+With 162 as the baseline, the check report has one novelty FAIL, the NAS target.
+Every other count on this page is from the 162 baseline. The headline lookup
+moves from 0.605 to 0.610, because some IEA rows changed between the two releases.
 
 ## Lookup baselines: what reading no sequence at all achieves
 
@@ -188,15 +289,15 @@ them against models that give confidences.
 | lookup (no sequence read) | RawSci 40 | all 454 |
 |---|---|---|
 | naive: term frequency among t0 experimental annotations | 0.328 | 0.343 |
-| t0 IEA/IBA/ISS/ISO rows on the protein itself | 0.531 | 0.492 |
-| t0 experimental rows on PANTHER-subfamily homologs | 0.455 | 0.373 |
-| **t0 rows on the protein + naive frequencies** | **0.605** | **0.571** |
-| t0 rows on the protein and homologs + naive | 0.610 | 0.573 |
+| t0 IEA/IBA/ISS/ISO rows on the protein itself | 0.537 | 0.492 |
+| t0 experimental rows on PANTHER-subfamily homologs | 0.454 | 0.365 |
+| **t0 rows on the protein + naive frequencies** | **0.610** | **0.572** |
+| t0 rows on the protein and homologs + naive | 0.614 | 0.573 |
 | today's UniProt GO lines, non-experimental only | 0.402 | 0.330 |
 | **today's UniProt GO lines, all evidence** (contains the ground-truth rows themselves) | **0.803** | **0.778** |
 
 The plain t0 lookup, with no model, no sequence and nothing published after
-February 2017, reaches 0.605 on the 40. That covers 87% of the gap between
+February 2017, reaches 0.610 on the 40. That covers 89% of the gap between
 the naive baseline (0.328) and Opus 5.5 (0.646), and every model RawSci-Bench
 ran sits between it and a lookup of today's records.
 
@@ -259,13 +360,13 @@ This section separates what the evidence shows from what it does not.
   models name most of these proteins, Fable 5.2 32 of 40. When Opus 5.5 named
   the protein it affirmed 91% of the true terms. When it did not, it affirmed 59%.
 - **What was public, and when.** All 67 sampled targets were in public
-  records years before the cutoffs: 24 (36%) as annotations on the protein
+  records years before the cutoffs: 25 (37%) as annotations on the protein
   or a homolog on CAFA3's t0 date, and 63 (94%) via a paper
   older than t0 or a t0 annotation. Today's UniProt carries 57 (85%) of them as GO
   lines. The ground truth itself has been downloadable from figshare,
   sequence and answer key together, since 2019.
 - **How far lookup alone goes.** A lookup of February 2017 annotations,
-  reading no sequence, gives 0.605 on the 40: 87% of the way from the naive
+  reading no sequence, gives 0.610 on the 40: 89% of the way from the naive
   baseline to the best Claude score. A lookup of today's UniProt gives 0.803,
   above every model. A model that has named the protein, or its family, and
   recalls its annotations needs no further sequence reading to reach the
@@ -305,7 +406,7 @@ builds itself. Where it fell short:
   drawn here (#7198). The 14 targets with no matching 2017 row carry
   `evidence_code: UNKNOWN`.
 - `baseline_release` and `current_release` mean GO release dates. UniProt-GOA's
-  numbered releases (163, 172) can only be recorded in `sources`.
+  numbered releases (162, 172) can only be recorded in `sources`.
 - RawSci-Bench's sample is a stratum of the benchmark that the schema cannot
   tag, so every count above is computed twice by the project script (#7202).
 - The `function` probe's unsolicited GO terms and CAFA's F-max cannot be
@@ -317,6 +418,10 @@ builds itself. Where it fell short:
   INFO message says "no other member in this species" whatever the map spans.
   Separately, `uniprot_leakage` passes silently on deleted entries (empty
   text; P0CW71 here).
+- Not yet filed: `EXPERIMENTAL_EVIDENCE` in `aigr_benchmark.sources` includes
+  NAS, which CAFA3 (and the spec's `evidence_codes`) do not count. The novelty
+  and knowledge-category checks therefore read a NAS row as prior experimental
+  knowledge: the one novelty FAIL here (SEPHS2, GO:0004756) is of this kind.
 
 ## Files
 
@@ -330,7 +435,8 @@ builds itself. Where it fell short:
 - `CAFA3_LEAKAGE/scripts/cafa3_studied.py`: current UniProt, gene2pubmed and QuickGO counts.
 - `CAFA3_LEAKAGE/scripts/cafa3_analysis.py`: `sample` (draw verification),
   `baselines` (lookup F-max), `unisave` (first appearance of text), `summary`
-  (attribution and `tables.md`).
+  (attribution and `tables.md`), `t0-snapshot` (releases 162 and 163 compared
+  on the targets).
 - `CAFA3_LEAKAGE/scripts/cafa3_probes.py`: probe inputs (`fasta`, `claims`) and `score`.
 - `CAFA3_LEAKAGE/data/`: the extracted targets and ground truth, mapping, the verified
   sample, studied counts, lookup baselines, probe key and results, leakage
@@ -338,6 +444,6 @@ builds itself. Where it fell short:
 
 Archived GOA files, peptalk logs and raw probe outputs live in `.cache/benchmark/cafa3/`,
 which is git-ignored (229 MB). To rerun: `cafa3_targets.py main`, `resolve` and `verify-card`,
-`stream_goa.sh 163` and `172`, `cafa3_benchmark.py build` and `check`,
+`stream_goa.sh 162`, `163` and `172`, `cafa3_benchmark.py build` and `check`,
 `cafa3_studied.py`, then `cafa3_analysis.py sample`, `baselines`, `unisave` and
 `summary`, and the probe commands in `cafa3_probes.py`'s docstring.
