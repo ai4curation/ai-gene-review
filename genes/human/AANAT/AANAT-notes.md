@@ -87,10 +87,11 @@ subcellular-location experimental evidence.
   [PMID:12736803; UniProt VARIANT 129 A->T, VAR_055086]. Supports involvement in
   circadian rhythm (IMP GO:0007623).
 - IBA (PAN-GO) supports circadian rhythm and photoperiodism from the AANAT
-  ortholog family. Photoperiodism and response to light stimulus are retained as
-  non-core context: Lewy et al. established acute suppression of nocturnal melatonin
-  secretion by bright light in humans [PMID:7434030 abstract], while UniProt records
-  AANAT as controlling night/day melatonin production in the pineal gland.
+  ortholog family. Response to light stimulus is retained as non-core context:
+  Lewy et al. established acute suppression of nocturnal melatonin secretion by
+  bright light in humans [PMID:7434030 abstract]. Photoperiodism is retained on
+  the PAINT inference rather than the Lewy acute-light assay, which does not
+  measure a day-length response.
 
 ## Interactions (large-scale binary screens)
 
@@ -126,7 +127,9 @@ meaningful interaction is with 14-3-3 (YWHAB/E/G/Z), captured separately by the
   modulate pineal AANAT in rodent physiology; cAMP is retained as too general
   beside the direct cellular response to cAMP row, while the zinc, copper, calcium,
   insulin, cytokine, prostaglandin E, corticosterone and peptide rows are marked
-  over-annotated as rat pharmacology over-propagation.
+  over-annotated because the transferred stimulus terms act upstream of AANAT
+  activity in rat pineal cells; the enzyme is the assay readout rather than the
+  gene product directly carrying out those responses.
 
 ## Core function summary (for core_functions)
 
@@ -157,3 +160,11 @@ is excluded from core functions.
 - Kept the GO:0006474 row as REMOVE, but grounded the wrong-term defect in
   UniProt's PMID:11313340-backed kinetic parameters and acetyl-CoA/substrate
   features as well as the abstract's melatonin-pathway statement.
+- Promoted the HPA cytosol IDA row to ACCEPT so `core_functions.locations` is
+  backed by an accepted cellular-component row.
+- Added the root PTHR10908 acetyltransferase PAINT node to the family review,
+  recorded the cytoplasm granularity issue, and added yeast PAA1 as an SF0
+  representative member.
+- Recorded two queryable residual gaps: the HPA perinuclear signal and whether
+  human AANAT has a day-length photoperiodism role separable from acute light
+  suppression of melatonin output.
