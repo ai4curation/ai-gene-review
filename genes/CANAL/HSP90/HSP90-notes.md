@@ -18,7 +18,7 @@
 - Dai et al. found that genetic or pharmacological Hsp90 compromise reduces stress-induced apoptosis, which supports positive rather than generic regulation of apoptotic process [PMID:23028789].
 - The `PMID:22365851` xenobiotic-response row could not be checked from the local abstract-only cache: Shapiro et al. used pharmacological Hsp90 inhibition, but the abstract establishes only a filamentation response to Hsp90 compromise and does not name a xenobiotic.
 - Zhang et al. found that at host CO2 concentrations, Ptc2 forms condensates that recruit and dephosphorylate Hsp90 at S376, reducing Cna1 abundance and increasing caspofungin susceptibility; in vivo passage with caspofungin could evolve a CO2-dependent resistant phenotype without coding changes in `FKS1`, `PTC2`, or `HSP90` [PMID:39908105].
-- The `GO:0140453` protein aggregate center row is an Ensembl Compara transfer from the S. pombe Hsp90 ortholog SPAC926.04c; the Candida Hsp90 papers checked for this review do not establish a C. albicans protein aggregate center pool.
+- The `GO:0140453` protein aggregate center row is an Ensembl Compara transfer from the *S. pombe* cytosolic Hsp90 ortholog SPAC926.04c. This review left the row undecided because the transfer is plausible, but the *C. albicans* papers checked locally do not directly test a protein-aggregate-center pool.
 
 ## Curation decisions
 
@@ -26,6 +26,6 @@
 - Kept supported `cellular response to xenobiotic stimulus` rows as non-core: the phenotype is central to Hsp90's drug-target appeal, but it is mediated by chaperone-dependent client signaling.
 - Kept surface, plasma-membrane, membrane, mitochondrial, and extracellular-vesicle locations as non-core where the local evidence supports only peripheral or stress-conditioned pools.
 - Treated all `cytoplasm` rows as too general because this is a eukaryotic review with a better `cytosol` location.
-- Modified generic positive filamentation rows to `GO:1900429` and the generic apoptosis row to `GO:0043065`.
+- Modified generic positive filamentation rows to `GO:1900429`, which HSP90 already carries for the same population-level Hsp90-compromise filamentation phenotype, and the generic apoptosis row to `GO:0043065`.
 - Removed `GO:0030518` because the cited paper used *Candida* Hsp90 in a heterologous *S. cerevisiae* steroid-receptor assay.
-- Marked the perinuclear and protein-aggregate-center electronic locations as over-annotated for *C. albicans*.
+- Marked the perinuclear electronic location as over-annotated and left the protein-aggregate-center transfer undecided for *C. albicans*.
