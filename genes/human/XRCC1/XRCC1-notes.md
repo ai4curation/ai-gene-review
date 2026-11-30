@@ -26,6 +26,8 @@
   supported human XRCC1 roles.
 - The Human Protein Atlas XRCC1 subcellular page reports "Localized to the
   Nucleoplasm (enhanced)" for antibody HPA029658 immunofluorescence.
+- A 2026-11-30 lookup resolved `MGC5306` to HGNC:28759 / TAF1D and NCBI Gene
+  79101, not to XRCC1 or the family member XNDC1N.
 - A 2026-11-29 spot check of Reactome ContentService `data/query` responses
   verified that R-HSA-110376, R-HSA-110380, R-HSA-5649705, R-HSA-5649723,
   R-HSA-5649724, R-HSA-5649726, R-HSA-5649734, R-HSA-5687673,
