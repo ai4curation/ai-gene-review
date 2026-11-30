@@ -17,8 +17,11 @@ GO:0004298 rows are accepted, the generic hydrolase row is too broad, and the
 root PTHR10188 cytoplasm IBA is too general once cytosol is asserted.
 
 The PMID:16216576 cache is abstract-only. It validates that the cited paper is a
-human TASP1 structure paper, but the exact IntAct identical-protein-binding row
-is not stated in the abstract, so that row remains UNDECIDED.
+human TASP1 structure paper, but the exact identical-protein-binding contact is
+better supported by the curated UniProt IntAct self-interaction line. Because
+PMID:22829979 found that inactive TASP1 mutants did not act as dominant
+negatives, the identical-protein-binding row is retained as non-core assembly
+rather than a required part of the core KMT2A-processing activity.
 
 No multi-part module or GO-CAM review was added. TASP1 has a focused Reactome
 KMT2A cleavage event, but the family review only needs to distinguish the

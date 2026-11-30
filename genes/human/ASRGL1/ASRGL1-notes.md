@@ -8,12 +8,13 @@ l-asparaginase and β-aspartyl peptidase activities"]. The same substrate panel
 distinguishes ASRGL1 from the AGA branch because it did not hydrolyze
 GlcNAc-L-Asn [PMID:19839645, "fails to hydrolyze either l-Gln or GlcNAc-l-Asn"].
 
-The beta-aspartyl-peptidase chemistry is the best-supported core activity, but
-the enzyme also hydrolyzes L-asparagine; I kept the MF rows for both and kept
-L-asparagine catabolism as non-core because the physiologic ASRGL1 substrate is
-still unresolved. Reactome's aspartame event localizes ASRGL1 to the cytosol
-[Reactome:R-HSA-5696365, "ASRGL1, localized to the cytosol"], which makes the
-GO:0005737 cytoplasm rows true but too general.
+The beta-aspartyl-peptidase chemistry is the best-supported core activity. The
+enzyme also hydrolyzes L-asparagine, but UniProt curates weaker L-asparagine
+kinetics than beta-linked Asp ester/dipeptide kinetics [file:genes/human/ASRGL1/ASRGL1-uniprot.txt,
+"KM=3.4 mM for L-asparagine (L-Asn)"], so I kept both L-asparaginase and
+L-asparagine catabolism as non-core. Reactome's aspartame event localizes ASRGL1
+to the cytosol [Reactome:R-HSA-5696365, "ASRGL1, localized to the cytosol"],
+which makes the GO:0005737 cytoplasm rows true but too general.
 
 The retinal inner-segment rows transfer a mouse Asrgl1 localization. The cached
 PMID:27106100 abstract supports photoreceptor relevance and disease, but not
