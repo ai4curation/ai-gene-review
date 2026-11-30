@@ -13,6 +13,6 @@ PTHR47735 PAINT places KCNQ3 with KCNQ4/KCNQ5 under a Kv7 subfamily node for vol
 ## Curation decisions
 
 - The voltage-gated potassium-channel activity, channel-complex, plasma-membrane, calmodulin-binding, and potassium-transport rows are retained.
-- Broad parent terms such as monoatomic ion channel activity, voltage-gated cation channel activity, potassium channel activity, and membrane are marked too general.
-- The node of Ranvier and axon initial segment rows are kept as non-core localizations supported by the conserved ankyrin-G targeting motif.
+- Broad parents such as monoatomic ion channel activity, voltage-gated cation channel activity, and membrane are marked too general; potassium channel activity is accepted under the November 2026 specificity ruling.
+- Node-of-Ranvier localization remains non-core, while axon-initial-segment localization is accepted as a core neuronal site for KCNQ2/KCNQ3 M-current channels supported by the conserved ankyrin-G targeting motif.
 - The chemical-synaptic-transmission and synapse rows are downgraded because the cached evidence supports KCNQ3 control of neuronal excitability, not a direct KCNQ3 step in synaptic transmission.

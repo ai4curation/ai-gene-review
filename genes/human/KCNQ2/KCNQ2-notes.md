@@ -14,5 +14,5 @@ PTHR47735 PAINT transfers the conserved Kv7 voltage-gated K+ channel assertions 
 
 - Core molecular-function and transport rows for voltage-gated potassium conductance are accepted, with generic parent rows marked too general.
 - Plasma membrane and voltage-gated potassium-channel-complex rows are retained because they describe where the M-channel pore acts and what it assembles into.
-- Ankyrin binding, node of Ranvier, and axon-initial-segment localizations are kept as non-core specialized neuronal targeting statements.
+- Ankyrin binding and node-of-Ranvier localization are kept as non-core specialized neuronal targeting statements, while axon-initial-segment localization is accepted as a core neuronal site for KCNQ2/KCNQ3 M-current channels.
 - The chemical-synaptic-transmission and nervous-system-development TAS rows from the original epilepsy gene-discovery paper are overannotations: KCNQ2 variants cause neuronal disease because of channel dysfunction, but that positional-cloning paper did not show KCNQ2 directly executing either process.

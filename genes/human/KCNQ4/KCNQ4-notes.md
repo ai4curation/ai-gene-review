@@ -13,6 +13,6 @@ PTHR47735 PAINT places KCNQ4 under the same KCNQ3/KCNQ5 Kv7 node for voltage-gat
 ## Curation decisions
 
 - Voltage-gated potassium-channel activity, potassium transmembrane transport, and voltage-gated potassium-channel-complex membership are accepted as KCNQ4 core function.
-- Generic ion-channel, potassium-channel, K+ transport, and membrane parents are marked too general next to those more precise rows.
+- Generic monoatomic ion-channel and membrane parents are marked too general next to those more precise rows; potassium channel activity and potassium ion transport are accepted under the November 2026 specificity ruling.
 - Basal plasma membrane is kept as the more precise hair-cell location, while the broad Reactome/ARBA plasma-membrane rows are accepted at their own granularity.
 - The negative-regulation-of-dopaminergic-synaptic-transmission electronic transfer is treated as a phenotype-level or neuronal-context overannotation; the reviewed KCNQ4 function is a K+ pore, not a direct presynaptic dopaminergic regulator.
