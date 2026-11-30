@@ -15,8 +15,10 @@
 - A PubMed search for `GBP130`, `PF10_0159` and `PF3D7_1016300` found a 2026
   3D7 paper, PMID:42206825, showing PfGBP130 at the infected red-cell surface
   and identifying LFA-1 as a host integrin receptor. That paper is full text in
-  the cache and drives the new `integrin binding` and `host cell plasma
-  membrane` rows.
+  the cache and drives the new `integrin binding`, `host cell surface receptor
+  binding`, `symbiont-mediated activation of host signal transduction pathway
+  via agonism of host cell surface receptor` and `host cell plasma membrane`
+  rows.
 
 ## PANTHER and PAINT
 
@@ -28,7 +30,8 @@
   no PAINT tree.
 - The review records a suggested PANTHER family question for Plasmodium
   GBP-repeat proteins because they now have direct 3D7 evidence for host plasma
-  membrane exposure and LFA-1/integrin host receptor binding, plus older
-  same-locus evidence for host glycophorin binding in FCR-3/FC27 GBP130. I left
-  3D7 glycophorin/carbohydrate binding and invasion as an explicit question
-  because the direct glycophorin-binding literature used the older P02895 donor.
+  membrane exposure, LFA-1/integrin host receptor binding, and LFA-1-dependent
+  host signalling agonism, plus older same-locus evidence for host glycophorin
+  binding in FCR-3/FC27 GBP130. I left 3D7 glycophorin/carbohydrate binding and
+  invasion as an explicit question because the direct glycophorin-binding
+  literature used the older P02895 donor.
