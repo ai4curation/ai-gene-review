@@ -33,6 +33,7 @@ from inventory import (
     read_role_overrides,
     write_tsv,
 )
+from value_loss import LIKELY_UNIQUE_BUCKETS
 
 
 REPO = Path(__file__).resolve().parents[2]
@@ -42,16 +43,20 @@ EVENT_NOTES = {
     "Reactome:R-HSA-9012999": {
         "event_kind": "RHO-cycle catalogue",
         "candidate_mapping": (
-            "Split by Rho/Rac/Cdc42 substrate and, where direct evidence permits, "
-            "by actin cytoskeleton, polarity, adhesion, cytokinesis, or vesicle "
-            "traffic output."
+            "Split regulator rows by Rho/Rac/Cdc42 substrate and, where direct "
+            "evidence permits, by actin cytoskeleton, polarity, adhesion, "
+            "cytokinesis, or vesicle traffic output. Check whether GTPase "
+            "participant rows should project to GO:0007266 Rho protein signal "
+            "transduction instead of GO:0051056."
         ),
         "curation_note": (
             "Catalogue-level RHO family cycle that groups GTPases, GEFs, GAPs, "
             "GDIs, and effectors into sets. Its summary says downstream effector "
             "signaling is shown in more detail in Reactome's RHO GTPase Effectors "
-            "pathway, so the mapped GO:0051056 rows do not identify one named "
-            "downstream process."
+            "pathway, so most mapped GO:0051056 rows do not identify one named "
+            "downstream process. The GTPase participants need a separate CHECK "
+            "because the transducers themselves fit GO:0007266 rather than a "
+            "regulation parent."
         ),
     },
     "Reactome:R-HSA-1169092": {
@@ -66,14 +71,6 @@ EVENT_NOTES = {
             "names the upstream B-cell context."
         ),
     },
-}
-
-LIKELY_UNIQUE_BUCKETS = {
-    "opposite_sign_downstream_present",
-    "target_branch_refinement",
-    "role_mf_but_no_likely_downstream_bp",
-    "only_other_bp",
-    "no_other_bp",
 }
 
 ROW_FIELDS = [
@@ -328,6 +325,7 @@ def write_markdown(
     path: Path,
     summary: dict[str, object],
     events: list[dict[str, str]],
+    rows: list[dict[str, str]],
 ) -> None:
     events_by_reference = {row["reference"]: row for row in events}
     rho_event = events_by_reference.get("Reactome:R-HSA-9012999", {})
@@ -336,6 +334,11 @@ def write_markdown(
     taxa = summary["taxa"]
     not_retained = bucket_counts.get("not_retained", 0)
     taxon_phrase = "human-only" if set(taxa) == {"9606"} else f"{len(taxa)}-taxon"
+    rho_gtpases = sorted(
+        row["symbol"]
+        for row in rows
+        if row["reference"] == "Reactome:R-HSA-9012999" and row["role"] == "gtpase"
+    )
 
     lines = [
         "# Reactome TAS Projection Audit",
@@ -386,6 +389,20 @@ def write_markdown(
         "the current GO projection a broad cycle-membership assertion rather "
         "than a remapping lead to one named actin, adhesion, polarity, "
         "cytokinesis, or trafficking process.",
+    ]
+    if rho_gtpases:
+        lines += [
+            "",
+            f"{len(rho_gtpases)} RHO-cycle rows are actual RHO-family GTPases "
+            f"({', '.join(f'`{symbol}`' for symbol in rho_gtpases)}). For these "
+            "participants, `GO:0051056` names regulation of the switch; "
+            "`GO:0007266` `Rho protein signal transduction` is the branch term "
+            "that names the transducer itself. None of those GTPase rows is "
+            "reviewed locally, so this is a Reactome-side CHECK lead rather than "
+            "a settled local review decision.",
+        ]
+
+    lines += [
         "",
         "`Reactome:R-HSA-1169092` contributes only "
         f"{ras_event.get('rows', '0')} rows, both RASGRP-family GEFs annotated "
@@ -475,7 +492,7 @@ def main() -> None:
     (OUT / "reactome_tas_summary.json").write_text(
         json.dumps(summary, indent=2, sort_keys=True) + "\n"
     )
-    write_markdown(OUT / "reactome_tas.md", summary, events)
+    write_markdown(OUT / "reactome_tas.md", summary, events, rows)
 
     print(json.dumps(summary, indent=2, sort_keys=True))
 
