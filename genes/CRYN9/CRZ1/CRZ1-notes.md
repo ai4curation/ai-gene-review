@@ -12,9 +12,10 @@
 - Lev et al. treated CNAG_00156 as a bona fide CRZ1 ortholog and showed by yeast
   two-hybrid that C. neoformans Cna1 and Crz1 interact
   [PMID:23251520, "demonstrating direct interaction between C. neoformans Cna1
-  and Crz1"]. The bare `GO:0005515` row should still be removed under the
-  project protein-binding policy; the interaction is contextual support for
-  calcineurin-mediated signaling instead.
+  and Crz1"]. Because Cna1 is the calcineurin catalytic phosphatase subunit and
+  later work shows CRZ1 is a calcineurin substrate whose PMICIQ docking motif is
+  needed for thermal-stress nuclear import, the bare `GO:0005515` row can be
+  refined to `GO:0019903` protein phosphatase binding.
 - CRZ1-GFP localization in Lev et al. supports both a stress-induced nuclear
   pool and an unstressed cytosolic pool: cells at early exponential phase and
   room temperature showed Crz1-GFP distributed "between cytosol and nuclei",
