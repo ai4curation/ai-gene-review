@@ -1,6 +1,6 @@
 # XRCC4 notes
 
-- 2026-11-29 setup: `just fetch-gene human XRCC4` seeded 142 GOA rows and
+- 2026-11-29 setup: `just fetch-gene human XRCC4` seeded 146 GOA rows and
   fetched `PTHR28559`, the PANTHER "DNA REPAIR PROTEIN XRCC4" family. Reviewed
   InterPro members show a single human Swiss-Prot entry, Q13426 / XRCC4.
 - `just fetch-panther-paint PTHR28559` fetched 5 PAINT node rows. `just
@@ -12,6 +12,9 @@
   LIG4-XRCC4 complex: it stabilizes LIG4, stimulates the final ligation step,
   bridges the ligase to Ku-bound DNA ends and XLF/NHEJ1, and recruits PNKP,
   APTX, and APLF through its phosphorylated C-terminal tail.
+- PMID:10202163 showed that full-length Xrcc4 binds nicked and broken DNA and
+  used that assay to resolve the legacy NOT DNA-binding interpretation of
+  PMID:9259561.
 - The GOA file carries many bare `GO:0005515` rows from interactome screens.
   Keep each row separate, but only the LIG4, PNKP, APTX/APLF, NHEJ1, and XRCC4
   self-interaction receipts have enough XRCC4-specific mechanistic support to
