@@ -15,7 +15,9 @@
   and Crz1"]. Because Cna1 is the calcineurin catalytic phosphatase subunit and
   later work shows CRZ1 is a calcineurin substrate whose PMICIQ docking motif is
   needed for thermal-stress nuclear import, the bare `GO:0005515` row can be
-  refined to `GO:0019903` protein phosphatase binding.
+  refined to `GO:0030346` protein phosphatase 2B binding. Cna1 is the catalytic
+  subunit of calcineurin, which is protein phosphatase 2B, so the direct Cna1
+  interaction identifies the calcineurin-specific child of `GO:0019903`.
 - CRZ1-GFP localization in Lev et al. supports both a stress-induced nuclear
   pool and an unstressed cytosolic pool: cells at early exponential phase and
   room temperature showed Crz1-GFP distributed "between cytosol and nuclei",
@@ -34,7 +36,20 @@
   strains to identify calcineurin-CRZ1 activated genes, found CDRE-like motifs
   in their promoters, and used ChIP-PCR to show increased CRZ1 occupancy during
   thermal stress [PMID:28376087, "Crz1 binding to target gene promoters is
-  increased upon thermal stress in a calcineurin-dependent fashion"].
+  increased upon thermal stress in a calcineurin-dependent fashion"]. The
+  paper's Discussion also records that Lev et al. previously changed the PNIVTQ
+  and PMICIQ candidates without observing a nuclear-targeting defect
+  [PMID:28376087, "mutagenized the latter two motifs to PNIddQ and PMIddQ
+  respectively"]. This review treats Chow et al.'s PMICIQ-deletion assay as the
+  positive docking-motif evidence and Lev et al.'s Cna1 two-hybrid assay as the
+  direct phosphatase-binding evidence.
+- No `GO:0034605` cellular response to heat row was proposed. CRZ1 is clearly
+  temperature regulated and contributes to calcineurin-dependent transcription
+  under thermal stress, but the direct GO claims are already captured as
+  calcineurin-mediated signaling, nuclear import, promoter binding and
+  transcriptional activation; the remaining 37/39 degrees Celsius growth
+  phenotypes are broad outputs with calcineurin-dependent, CRZ1-independent
+  branches still unresolved.
 - Adler et al. was abstract-only in the local cache; the abstract reports that
   CNAG_00156, then named SP1, showed "Pkc1-dependent phosphorylation, nuclear
   localization" during starvation [PMID:21487010]. Later work supports the
