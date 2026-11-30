@@ -51,6 +51,6 @@
   in the Brand et al. serum/surface setting, but leave the narrower Sanglard
   starvation, biotic-stimulus, and population-level rows undecided because the
   cached abstract does not expose the underlying full-text assays.
-- Remove the ARBA mating/pheromone IEAs: the Candida CMP1 evidence reviewed
-  here supports stress, wall, apoptotic, and drug-tolerance outputs, not a
-  mating-cell-fusion pathway.
+- Mark the ARBA mating/pheromone IEAs as over-annotated: the Candida CMP1
+  evidence reviewed here supports stress, wall, apoptotic, and drug-tolerance
+  outputs, while direct CMP1 mating or pheromone assays are absent locally.
