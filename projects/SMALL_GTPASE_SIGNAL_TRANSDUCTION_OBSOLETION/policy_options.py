@@ -35,12 +35,27 @@ RETAINED_BUCKETS = {
     "likely_downstream_present",
     *LIKELY_UNIQUE_BUCKETS,
 }
+SUPERSEDED_BUCKETS = {"superseded_too_general"}
+TERMINAL_BUCKETS = {"not_retained", "undecided", "new_target_proposal"}
+ACCOUNTED_BUCKETS = RETAINED_BUCKETS | SUPERSEDED_BUCKETS | TERMINAL_BUCKETS
 COVERED_BUCKETS = {
     "explicit_downstream_replacement",
     "likely_downstream_present",
 }
 TERMINATOR_ROLES = {"gap", "gdi"}
 EXAMPLES_PER_LIKELY_UNIQUE_BUCKET = 3
+ROW_SUMMARY_FIELDS = [
+    "organism",
+    "gene",
+    "term_family",
+    "term_label",
+    "term_sign",
+    "evidence_type",
+    "value_loss_bucket",
+    "role",
+    "role_source",
+    "path",
+]
 
 
 def read_tsv(path: Path) -> list[dict[str, str]]:
@@ -117,6 +132,10 @@ def rows_by_family(existing_rows: list[dict[str, str]]) -> list[dict[str, object
                     buckets=COVERED_BUCKETS,
                 ),
                 "likely_unique_rows": high_value,
+                "superseded_rows": count_rows(
+                    family_rows,
+                    buckets=SUPERSEDED_BUCKETS,
+                ),
                 "not_retained_rows": count_rows(
                     family_rows,
                     buckets={"not_retained"},
@@ -140,11 +159,16 @@ def rows_by_role(existing_rows: list[dict[str, str]]) -> list[dict[str, object]]
             {
                 "role": role,
                 "current_rows": len(role_rows),
+                "current_share": pct(len(role_rows), len(existing_rows)),
                 "retained_rows": count_rows(role_rows, buckets=RETAINED_BUCKETS),
                 "covered_rows": count_rows(role_rows, buckets=COVERED_BUCKETS),
                 "likely_unique_rows": count_rows(
                     role_rows,
                     buckets=LIKELY_UNIQUE_BUCKETS,
+                ),
+                "superseded_rows": count_rows(
+                    role_rows,
+                    buckets=SUPERSEDED_BUCKETS,
                 ),
                 "not_retained_rows": count_rows(
                     role_rows,
@@ -206,10 +230,30 @@ def high_value_examples() -> list[dict[str, str]]:
 
     out: list[dict[str, str]] = []
     for bucket in BUCKET_ORDER:
-        out.extend(
-            examples_by_bucket.get(bucket, [])[:EXAMPLES_PER_LIKELY_UNIQUE_BUCKET]
-        )
+        seen_genes: set[tuple[str, str]] = set()
+        for row in examples_by_bucket.get(bucket, []):
+            gene_key = (row["organism"], row["gene"])
+            if gene_key in seen_genes:
+                continue
+            out.append(row)
+            seen_genes.add(gene_key)
+            if len(seen_genes) == EXAMPLES_PER_LIKELY_UNIQUE_BUCKET:
+                break
     return out
+
+
+def quickgo_evidence_counts() -> tuple[int, list[dict[str, object]]]:
+    rows = read_tsv(OUT / "quickgo_counts_by_evidence_bucket.tsv")
+    counts = [(row["key"], int(row["count"])) for row in rows]
+    total = sum(count for _, count in counts)
+    return total, [
+        {
+            "evidence_bucket": bucket,
+            "count": count,
+            "share": pct(count, total),
+        }
+        for bucket, count in counts
+    ]
 
 
 def quickgo_role_counts() -> tuple[int, list[dict[str, object]]]:
@@ -236,6 +280,67 @@ def quickgo_role_counts() -> tuple[int, list[dict[str, object]]]:
     return total, out
 
 
+def quickgo_term_counts() -> tuple[int, list[dict[str, object]]]:
+    out: list[dict[str, object]] = []
+    for row in read_tsv(OUT / "quickgo_counts_by_term.tsv"):
+        count = int(row["count"])
+        out.append(
+            {
+                "term_id": row["term_id"],
+                "term_label": row["term_label"],
+                "target_set": row["target_set"],
+                "count": count,
+                "share": row["share"],
+            }
+        )
+    return sum(int(row["count"]) for row in out), out
+
+
+def row_summaries(rows: list[dict[str, str]]) -> list[dict[str, str]]:
+    return [{field: row[field] for field in ROW_SUMMARY_FIELDS} for row in rows]
+
+
+def rows_by_family_role(rows: list[dict[str, str]]) -> list[dict[str, object]]:
+    counter: Counter[tuple[str, str]] = Counter(
+        (row["term_family"], row["role"]) for row in rows
+    )
+    family_rank = {family: index for index, family in enumerate(FAMILY_ORDER)}
+    role_rank = {role: index for index, role in enumerate(ROLE_ORDER)}
+
+    out: list[dict[str, object]] = []
+    for family, role in sorted(
+        counter,
+        key=lambda key: (
+            family_rank.get(key[0], len(family_rank)),
+            role_rank.get(key[1], len(role_rank)),
+        ),
+    ):
+        family_role_rows = [
+            row for row in rows if row["term_family"] == family and row["role"] == role
+        ]
+        out.append(
+            {
+                "family": family,
+                "role": role,
+                "count": counter[(family, role)],
+                "covered_rows": count_rows(
+                    family_role_rows,
+                    buckets=COVERED_BUCKETS,
+                ),
+                "likely_unique_rows": count_rows(
+                    family_role_rows,
+                    buckets=LIKELY_UNIQUE_BUCKETS,
+                ),
+                "current_signs": dict(
+                    sorted(
+                        Counter(row["term_sign"] for row in family_role_rows).items()
+                    )
+                ),
+            }
+        )
+    return out
+
+
 def make_summary() -> dict[str, object]:
     inventory_summary = json.loads((OUT / "summary.json").read_text())
     local_review_summary = json.loads((OUT / "local_review_summary.json").read_text())
@@ -260,13 +365,40 @@ def make_summary() -> dict[str, object]:
         row for row in existing_rows if row["value_loss_bucket"] in COVERED_BUCKETS
     ]
     gap_gdi_rows = [row for row in retained_rows if row["role"] in TERMINATOR_ROLES]
+    gdi_rows = [row for row in gap_gdi_rows if row["role"] == "gdi"]
+    arf_gap_rows = [
+        row
+        for row in gap_gdi_rows
+        if row["role"] == "gap" and row["term_family"] == "ARF"
+    ]
 
+    unaccounted_buckets = {
+        row["value_loss_bucket"] for row in all_rows
+    } - ACCOUNTED_BUCKETS
+    if unaccounted_buckets:
+        raise ValueError(
+            "Observed value-loss buckets are missing from policy bucket sets: "
+            f"{sorted(unaccounted_buckets)}"
+        )
+
+    quickgo_total_by_evidence, global_evidence_rows = quickgo_evidence_counts()
     quickgo_total_by_role, global_role_rows = quickgo_role_counts()
+    quickgo_total_by_term, global_term_rows = quickgo_term_counts()
     quickgo_total = int(inventory_summary["quickgo_rows"])
+    if quickgo_total_by_evidence != quickgo_total:
+        raise ValueError(
+            "quickgo_counts_by_evidence_bucket.tsv disagrees with summary.json: "
+            f"{quickgo_total_by_evidence} != {quickgo_total}"
+        )
     if quickgo_total_by_role != quickgo_total:
         raise ValueError(
             "quickgo_counts_by_role.tsv disagrees with summary.json: "
             f"{quickgo_total_by_role} != {quickgo_total}"
+        )
+    if quickgo_total_by_term != quickgo_total:
+        raise ValueError(
+            "quickgo_counts_by_term.tsv disagrees with summary.json: "
+            f"{quickgo_total_by_term} != {quickgo_total}"
         )
     if len(target_terms) != int(inventory_summary["target_terms"]):
         raise ValueError(
@@ -300,26 +432,19 @@ def make_summary() -> dict[str, object]:
                 gap_gdi_rows,
                 buckets={"no_other_bp"},
             ),
+            "gdi_retained_rows": len(gdi_rows),
+            "arf_gap_retained_rows": len(arf_gap_rows),
             "non_gef_terminator_retained_rows": sum(
                 1
                 for row in retained_rows
                 if row["role"] not in TERMINATOR_ROLES | {"gef"}
             ),
-            "positive_gap_gdi_rows": [
-                {
-                    "organism": row["organism"],
-                    "gene": row["gene"],
-                    "term_family": row["term_family"],
-                    "term_label": row["term_label"],
-                    "evidence_type": row["evidence_type"],
-                    "value_loss_bucket": row["value_loss_bucket"],
-                    "role": row["role"],
-                    "role_source": row["role_source"],
-                    "path": row["path"],
-                }
-                for row in gap_gdi_rows
-                if row["term_sign"] == "positive"
-            ],
+            "positive_gap_gdi_rows": row_summaries(
+                [row for row in gap_gdi_rows if row["term_sign"] == "positive"]
+            ),
+            "retained_gdi_rows": row_summaries(gdi_rows),
+            "retained_arf_gap_rows": row_summaries(arf_gap_rows),
+            "gap_gdi_rows_by_family_role": rows_by_family_role(gap_gdi_rows),
             "gap_gdi_rows_by_current_sign": dict(
                 sorted(Counter(row["term_sign"] for row in gap_gdi_rows).items())
             ),
@@ -359,14 +484,18 @@ def make_summary() -> dict[str, object]:
             "summary.json",
             "local_review_summary.json",
             "target_terms.tsv",
+            "quickgo_counts_by_evidence_bucket.tsv",
             "local_value_loss_rows.tsv",
             "local_value_loss_examples.tsv",
             "local_value_loss_single_term_likely.tsv",
             "quickgo_counts_by_role.tsv",
+            "quickgo_counts_by_term.tsv",
         ],
         "global_exact_rows": quickgo_total,
         "target_term_count": len(target_terms),
+        "global_rows_by_evidence_bucket": global_evidence_rows,
         "global_rows_by_role": global_role_rows,
+        "global_rows_by_term": global_term_rows,
         "local_review_actions": local_review_summary["existing_rows_by_action"],
         "local_rows": {
             "reviewed_target_rows": len(all_rows),
@@ -403,6 +532,27 @@ def md_table(headers: list[str], rows: Iterable[Iterable[object]]) -> str:
     return "\n".join(out)
 
 
+def format_count_map(counts: dict[str, int]) -> str:
+    return ", ".join(f"{key}: {count}" for key, count in counts.items()) or "none"
+
+
+def format_gene_list(rows: list[dict[str, str]]) -> str:
+    return ", ".join(
+        f"{organism} `{gene}`"
+        for organism, gene in sorted({(row["organism"], row["gene"]) for row in rows})
+    )
+
+
+def join_phrases(phrases: list[str]) -> str:
+    if not phrases:
+        return ""
+    if len(phrases) == 1:
+        return phrases[0]
+    if len(phrases) == 2:
+        return " and ".join(phrases)
+    return ", ".join(phrases[:-1]) + f", and {phrases[-1]}"
+
+
 def render_markdown(summary: dict[str, object]) -> str:
     local = summary["local_rows"]
     options = summary["option_counts"]
@@ -417,7 +567,57 @@ def render_markdown(summary: dict[str, object]) -> str:
     option_c = options["C"]
     gap_gdi_signs = option_a["gap_gdi_rows_by_current_sign"]
     positive_gap_gdi_rows = option_a["positive_gap_gdi_rows"]
+    global_evidence_rows = summary["global_rows_by_evidence_bucket"]
+    global_role_rows = summary["global_rows_by_role"]
+    global_terms_by_id = {row["term_id"]: row for row in summary["global_rows_by_term"]}
+    family_rows_by_name = {row["family"]: row for row in family_rows}
     other_role = next(row for row in role_rows if row["role"] == "other")
+    local_gef_role = next(row for row in role_rows if row["role"] == "gef")
+    global_other_role = next(row for row in global_role_rows if row["role"] == "other")
+    global_gef_role = next(row for row in global_role_rows if row["role"] == "gef")
+    global_iea = next(
+        row for row in global_evidence_rows if row["evidence_bucket"] == "IEA"
+    )
+    global_experimental = next(
+        row for row in global_evidence_rows if row["evidence_bucket"] == "experimental"
+    )
+    arf_regulation_term = global_terms_by_id["GO:0032012"]
+
+    traffic_caution_parts = []
+    if option_a["gdi_retained_rows"]:
+        traffic_caution_parts.append(
+            f"{option_a['gdi_retained_rows']} retained GDI rows "
+            f"({format_gene_list(option_a['retained_gdi_rows'])})"
+        )
+    if option_a["arf_gap_retained_rows"]:
+        traffic_caution_parts.append(
+            f"{option_a['arf_gap_retained_rows']} retained ARF GAP rows "
+            f"({format_gene_list(option_a['retained_arf_gap_rows'])})"
+        )
+    traffic_caution = join_phrases(traffic_caution_parts)
+
+    if positive_gap_gdi_rows:
+        positive_gap_gdi_sentence = " ".join(
+            [
+                (
+                    "The"
+                    if len(positive_gap_gdi_rows) == 1
+                    else f"The {len(positive_gap_gdi_rows)}"
+                ),
+                "positive-signed retained GAP/GDI",
+                plural(len(positive_gap_gdi_rows), "row"),
+                f"({format_gene_list(positive_gap_gdi_rows)})",
+                "needs" if len(positive_gap_gdi_rows) == 1 else "need",
+                (
+                    "manual inspection because a GAP role call does not "
+                    "naturally fit a positive target term."
+                ),
+            ]
+        )
+    else:
+        positive_gap_gdi_sentence = (
+            "No positive-signed retained GAP/GDI target rows are present."
+        )
 
     comment = f"""\
 > We have now run a local same-gene value-loss pass for the exact
@@ -440,11 +640,19 @@ def render_markdown(summary: dict[str, object]) -> str:
 > {option_c["undecided_rows"]} rows are still `UNDECIDED`;
 > {option_c["not_retained_rows"]} target rows were already judged
 > over-annotated or removable in local review.
+> The global footprint is {global_iea["count"]:,}
+> ({global_iea["share"]}%) IEA and {global_experimental["count"]:,}
+> ({global_experimental["share"]}%) experimental, with
+> {global_other_role["count"]:,} rows ({global_other_role["share"]}%) still
+> role-`other`, so the local role splits below should not be read as the
+> global composition.
 >
 > A GEF-in-pathway/GAP-as-terminator rule would keep
 > {option_a["gef_retained_rows"]} retained GEF rows in family switch terms and
-> reinterpret {option_a["gap_gdi_retained_rows"]} retained GAP/GDI rows as
-> negative regulation of the relevant output. For GAPs/GDIs,
+> touch {option_a["gap_gdi_retained_rows"]} retained GAP/GDI rows. That
+> GAP/GDI figure is a triage maximum rather than a direct sign rewrite:
+> Rab/ARF trafficking-cycle rows can complete or recycle a route rather than
+> oppose it, and the same-gene GAP role call is family-agnostic. For GAPs/GDIs,
 > {option_a["gap_gdi_covered_rows"]} of those rows already have an explicit or
 > likely same-gene downstream BP candidate, while
 > {option_a["gap_gdi_likely_unique_rows"]} are in the likely-unique buckets,
@@ -454,11 +662,15 @@ def render_markdown(summary: dict[str, object]) -> str:
 > {gap_gdi_signs.get("regulation", 0)} unsigned-regulation,
 > {gap_gdi_signs.get("base", 0)} base, and
 > {gap_gdi_signs.get("positive", 0)} {plural(gap_gdi_signs.get("positive", 0), "positive row")}.
-> The positive retained row is rat
-> `Arrb1`, which needs manual inspection because a GAP role call does not
-> naturally fit a positive Rho-family target term. These role calls are
+> {positive_gap_gdi_sentence}
+> These role calls are
 > provisional: {other_role["current_rows"]} of the {local["existing_target_rows"]}
-> local existing rows are still `other`, the unclassified residual. The broad
+> local existing rows are still `other`, the unclassified residual, and
+> {family_rows_by_name["Ran"]["current_rows"]} Ran,
+> {family_rows_by_name["Ral"]["current_rows"]} Ral, and
+> {family_rows_by_name["ARF"]["current_rows"]} ARF local rows were reviewed
+> even though `GO:0032012` alone contributes {arf_regulation_term["count"]:,}
+> exact global rows. The broad
 > alternative is to retain/document the current branch for all switch
 > components; that preserves {option_b["retained_existing_rows"]} retained
 > local rows but also keeps {option_b["already_covered_or_replaced_rows"]} rows
@@ -491,8 +703,8 @@ def render_markdown(summary: dict[str, object]) -> str:
         ),
         "",
         (
-            f"- Existing reviewed target rows: {local['existing_target_rows']} "
-            f"of {local['reviewed_target_rows']} total target-branch rows"
+            f"- Existing local reviewed target rows: {local['existing_target_rows']} "
+            f"of {local['reviewed_target_rows']} local target-branch rows"
         ),
         f"- `NEW` target-branch proposals: {local['new_target_proposals']}",
         f"- Retained existing rows: {local['retained_existing_rows']}",
@@ -522,6 +734,45 @@ def render_markdown(summary: dict[str, object]) -> str:
             ),
         ),
         "",
+        "## Global Count Composition",
+        "",
+        md_table(
+            ["Evidence bucket", "Global rows", "Share"],
+            (
+                [
+                    row["evidence_bucket"],
+                    f"{row['count']:,}",
+                    f"{row['share']}%",
+                ]
+                for row in global_evidence_rows
+            ),
+        ),
+        "",
+        md_table(
+            ["Role", "Global rows", "Global share"],
+            (
+                [
+                    row["role"],
+                    f"{row['count']:,}",
+                    f"{row['share']}%",
+                ]
+                for row in global_role_rows
+            ),
+        ),
+        "",
+        (
+            "The global role projection and the local reviewed sample have "
+            f"different composition: `other` is {global_other_role['share']}% "
+            f"globally versus {other_role['current_share']}% locally, and "
+            f"`gef` is {global_gef_role['share']}% globally versus "
+            f"{local_gef_role['current_share']}% locally. The local family "
+            f"set also has {family_rows_by_name['Ran']['current_rows']} Ran rows, "
+            f"{family_rows_by_name['Ral']['current_rows']} Ral rows, and "
+            f"{family_rows_by_name['ARF']['current_rows']} ARF rows; "
+            f"`GO:0032012` alone contributes {arf_regulation_term['count']:,} "
+            "exact global rows."
+        ),
+        "",
         "## Consequences By Role",
         "",
         md_table(
@@ -531,6 +782,7 @@ def render_markdown(summary: dict[str, object]) -> str:
                 "Retained",
                 "Covered",
                 "Likely unique",
+                "Superseded",
                 "Not retained",
                 "Undecided",
             ],
@@ -541,6 +793,7 @@ def render_markdown(summary: dict[str, object]) -> str:
                     row["retained_rows"],
                     row["covered_rows"],
                     row["likely_unique_rows"],
+                    row["superseded_rows"],
                     row["not_retained_rows"],
                     row["undecided_rows"],
                 ]
@@ -551,17 +804,44 @@ def render_markdown(summary: dict[str, object]) -> str:
         (
             f"Role calls are provisional. The `other` row is the unclassified "
             f"residual and currently contains {other_role['current_rows']} of "
-            f"{local['existing_target_rows']} existing rows; audit the role axis "
-            "before using it for a policy decision."
+            f"{local['existing_target_rows']} existing rows. The `gap` role is "
+            "inferred from same-gene GAP MF/PANTHER evidence and does not by "
+            "itself show that the GAP acts on the target row's Ras/Rac/Rho/Rab/"
+            "ARF family; audit the role-family agreement before using the role "
+            "axis for sign-preserving policy rewrites."
         ),
         "",
         "## Option A - GEFs Stay, GAPs/GDIs Become Negative Regulation",
         "",
         (
             f"This keeps {option_a['gef_retained_rows']} retained GEF rows in the "
-            "family switch pathway while redirecting "
-            f"{option_a['gap_gdi_retained_rows']} retained GAP/GDI rows to negative "
-            "regulation of the specific output."
+            "family switch pathway and puts "
+            f"{option_a['gap_gdi_retained_rows']} retained GAP/GDI rows in scope "
+            "for a possible terminator rule. Those GAP/GDI rows are a manual "
+            "triage set, not a mechanically safe negative-regulation mapping."
+        ),
+        "",
+        md_table(
+            ["Family", "Role", "Rows", "Covered", "Likely unique", "Current signs"],
+            (
+                [
+                    row["family"],
+                    row["role"],
+                    row["count"],
+                    row["covered_rows"],
+                    row["likely_unique_rows"],
+                    format_count_map(row["current_signs"]),
+                ]
+                for row in option_a["gap_gdi_rows_by_family_role"]
+            ),
+        ),
+        "",
+        (
+            f"Rab/ARF trafficking-cycle rows in this stratum include "
+            f"{traffic_caution}. GDP extraction or GTP hydrolysis in trafficking "
+            "can complete or recycle a route rather than oppose the route, so "
+            "these rows need target-process inspection before any negative-"
+            "regulation rewrite."
         ),
         "",
         md_table(
@@ -593,27 +873,42 @@ def render_markdown(summary: dict[str, object]) -> str:
         "",
         (
             f"The {gap_gdi_signs.get('negative', 0)} already-negative rows would "
-            "need output-term substitution, the "
+            "need output-term substitution after role-family audit, the "
             f"{gap_gdi_signs.get('regulation', 0)} unsigned-regulation rows "
             f"and {gap_gdi_signs.get('base', 0)} base rows would need a sign "
-            f"choice, and {gap_gdi_signs.get('positive', 0)} "
-            f"{plural(gap_gdi_signs.get('positive', 0), 'positive row')} "
-            "needs manual inspection:"
+            f"choice, and {gap_gdi_signs.get('positive', 0)} positive "
+            f"{plural(gap_gdi_signs.get('positive', 0), 'row')} "
+            f"{'also needs' if gap_gdi_signs.get('positive', 0) == 1 else 'also need'} "
+            "manual inspection."
         ),
-        "",
-        md_table(
-            ["Organism", "Gene", "Family", "Target term", "Evidence", "Role source"],
-            (
-                [
-                    row["organism"],
-                    row["gene"],
-                    row["term_family"],
-                    row["term_label"],
-                    row["evidence_type"],
-                    row["role_source"],
-                ]
-                for row in positive_gap_gdi_rows
-            ),
+        positive_gap_gdi_sentence,
+        *(
+            [
+                "",
+                md_table(
+                    [
+                        "Organism",
+                        "Gene",
+                        "Family",
+                        "Target term",
+                        "Evidence",
+                        "Role source",
+                    ],
+                    (
+                        [
+                            row["organism"],
+                            row["gene"],
+                            row["term_family"],
+                            row["term_label"],
+                            row["evidence_type"],
+                            row["role_source"],
+                        ]
+                        for row in positive_gap_gdi_rows
+                    ),
+                ),
+            ]
+            if positive_gap_gdi_rows
+            else []
         ),
         "",
         (
@@ -642,8 +937,11 @@ def render_markdown(summary: dict[str, object]) -> str:
             f"{option_c['likely_downstream_present']} rows with likely same-gene "
             "downstream candidates. It still needs manual curation for "
             f"{option_c['likely_unique_rows']} retained rows in the likely-unique "
-            "buckets and a decision on "
-            f"{option_c['new_target_proposals']} `NEW` target-branch proposals."
+            "buckets, a decision on "
+            f"{option_c['new_target_proposals']} `NEW` target-branch proposals, "
+            f"and resolution of {option_c['undecided_rows']} `UNDECIDED` rows; "
+            f"{option_c['not_retained_rows']} rows were already locally judged "
+            "over-annotated or removable."
         ),
         "",
         "## Candidate Family Mappings",
@@ -654,6 +952,9 @@ def render_markdown(summary: dict[str, object]) -> str:
                 "Current",
                 "Covered",
                 "Likely unique",
+                "Superseded",
+                "Not retained",
+                "Undecided",
                 "Candidate replacement area",
             ],
             (
@@ -662,6 +963,9 @@ def render_markdown(summary: dict[str, object]) -> str:
                     row["current_rows"],
                     row["covered_rows"],
                     row["likely_unique_rows"],
+                    row["superseded_rows"],
+                    row["not_retained_rows"],
+                    row["undecided_rows"],
                     row["candidate_replacement_area"],
                 ]
                 for row in family_rows
@@ -687,8 +991,8 @@ def render_markdown(summary: dict[str, object]) -> str:
         "",
         (
             f"Up to {EXAMPLES_PER_LIKELY_UNIQUE_BUCKET} rows are shown per "
-            "likely-unique bucket so the largest bucket does not hide the smaller "
-            "ones."
+            "likely-unique bucket, deduped by gene inside each bucket, so the "
+            "largest bucket does not hide the smaller ones."
         ),
         "",
         md_table(
