@@ -42,6 +42,12 @@
   chs5Δ) produced high values of extracellular vesicle detection"]. These
   phenotypes support a cell-wall/capsule consequence of CHS5 loss but are too
   downstream for a new vesicle or capsule GO term.
+- The UniProt `CC:DISRUPTION PHENOTYPE` capsule sentence correctly captures
+  lower fiber density and abnormal fiber distribution in `chs5Δ`, but its
+  decreased-diameter clause appears to conflate CHS5 with the `chs3Δ`
+  polysaccharide-diameter reduction. Rodrigues et al. summarize polysaccharide
+  diameter for the eight mutants as `Increased`, `Increased`, `Reduced`,
+  `Increased`, `Increased`, `Increased`, `Similar`, `Increased`, respectively.
 - Pianalto et al. measured wall-biosynthetic transcription after caspofungin and
   found that CHS5 was one of the genes repressed rather than induced by the drug
   [PMID:31266771, "CHS5, CHS6, CDA2, and CDA3 all displayed decreased
