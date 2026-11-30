@@ -5,7 +5,7 @@ UniProt: P46597 (ASMT_HUMAN). HGNC:750. Gene on the pseudoautosomal region 1
 
 ## Core biology
 
-ASMT (historically hydroxyindole O-methyltransferase, HIOMT) is a cytosolic,
+ASMT (historically hydroxyindole O-methyltransferase, HIOMT) is a soluble
 S-adenosyl-L-methionine (SAM)-dependent O-methyltransferase that catalyzes the
 **last step of melatonin biosynthesis**: O-methylation of N-acetylserotonin to
 melatonin.
@@ -111,8 +111,8 @@ Over-annotations / non-core:
   catalytic; GO:0042802 is TOO_GENERAL and GO:0042803 is KEEP_AS_NON_CORE.
 - GO:0046219 indolalkylamine biosynthetic process (TAS Reactome): correct
   pathway context for melatonin synthesis; KEEP_AS_NON_CORE rather than
-  TOO_GENERAL because GO does not currently make melatonin biosynthesis a
-  descendant of this term.
+  TOO_GENERAL because GO places melatonin biosynthesis under hormone biosynthesis,
+  not under indolalkylamine biosynthesis.
 - GO:0032259 methylation (IBA): high-level BP parent; KEEP_AS_NON_CORE.
 - GO:0006412 translation (TAS PMID:8397829): almost certainly a legacy PINC/ProtInc
   mis-annotation — the 1993 paper is about cloning HIOMT cDNA (which discusses a
@@ -133,6 +133,16 @@ Over-annotations / non-core:
 - Reconciled broad parent actions in the review: GO:0042802 is now TOO_GENERAL
   beside the kept homodimerization row, and GO:0046219 is kept as non-core
   because GO does not formally connect it to melatonin biosynthesis.
+- Added `functional_isoforms` entries for catalytically active isoform 1 and
+  inactive isoforms 2/3, and tagged the four PMID:22775292 experimental rows as
+  isoform 1 evidence.
+- Kept the Reactome cytosol row UNDECIDED but recorded the unresolved ASMT
+  compartment as a structured knowledge gap. The serotonin/melatonin module keeps
+  pathway-level cytosol from the directly supported TPH/DDC/AANAT steps and omits
+  an ASMT-specific location until an ASMT participant-level receipt is available.
+- No provider `ASMT-deep-research-*.md` artifact exists for this folder; this
+  review is based on UniProt, GOA, Reactome, the cached PMIDs, PAINT, and manual
+  notes, with the unresolved localization literature recorded as a follow-up gap.
 
 Note on GO:0006629 lipid metabolic process (IEA UniProtKB-KW, from the "Lipid
 metabolism" keyword) appears in the UniProt DR GO block but is NOT in the seeded
