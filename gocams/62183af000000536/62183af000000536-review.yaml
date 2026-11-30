@@ -42,6 +42,23 @@ activity_reviews:
     exactly the upstream regulatory placement used here. This activity is graded
     UNCERTAIN only because the source model leaves occurs_in blank; the cited
     DNA-break mechanism is nuclear.
+  source_defects:
+  - defect_type: MISSING_STATEMENT
+    resource: GO_CAM
+    record: gomodel:62183af000000536/62183af000000578
+    slot: occurs_in
+    requested_change: ADD
+    asserted_value: gomodel:62183af000000536/62183af000000578
+    corrected_value: GO:0005654
+    corrected_label: nucleoplasm
+    confidence: PROBABLE
+    explanation: >-
+      The SIRT1 NAD-dependent protein lysine deacetylase activity has no
+      occurs_in value. The completed local SIRT1 review ACCEPTs
+      GO:0005654 nucleoplasm on direct-assay evidence, and the cited SIRT1/SIRT6
+      double-strand-break mechanism occurs in a nuclear DNA-damage-response
+      branch. Please add nuclear context, most likely nucleoplasm or nucleus, to
+      this activity.
 - activity_id: gomodel:62183af000000536/62183af000000547
   gene_product: UniProtKB:Q8N6T7
   molecular_function: GO:0140612
@@ -49,6 +66,7 @@ activity_reviews:
   cellular_component: GO:0035861
   verdict: OK
   qc_flags:
+  - DIRECT_VS_INDIRECT_CAUSAL
   - UNRESOLVED_COMPARTMENT
   consistency: CONSISTENT
   gene_review: file:human/SIRT6/SIRT6-ai-review.yaml
@@ -78,8 +96,26 @@ activity_reviews:
     supportable local progression from SIRT6 break sensing to SIRT6-catalyzed
     chromatin deacetylation at the break. GO:0035861 site of double-strand
     break correctly names the damage focus but does not resolve to an explicit
-    nuclear chromosome compartment, so the review records
-    UNRESOLVED_COMPARTMENT.
+    nuclear chromosome compartment; the local SIRT6 review uses the same
+    location on the DNA-damage-sensor core function, so the review records this
+    as a GO-CAM spatial-reasoning gap rather than as a conflict with local SIRT6
+    curation.
+  source_defects:
+  - defect_type: WRONG_CAUSAL_RELATION
+    resource: GO_CAM
+    record: gomodel:62183af000000536/62183af000000547
+    slot: causal_associations
+    requested_change: CHECK
+    asserted_value: RO:0002629
+    confidence: PROBABLE
+    explanation: >-
+      The GO-CAM asserts that SIRT6 DNA damage sensor activity directly
+      positively regulates the same SIRT6 molecule's histone H3K56 deacetylase
+      activity. The SIRT6 sensor and deacetylase activities are two facets of a
+      recruited SIRT6 molecule at a break site, not evidence that one SIRT6
+      activity regulates the rate or magnitude of another. Please check whether
+      this edge should be deleted or remodelled as a non-regulatory ordering
+      relation.
 - activity_id: gomodel:62183af000000536/62183af000000557
   gene_product: UniProtKB:Q8N6T7
   molecular_function: GO:0140765
@@ -108,7 +144,9 @@ activity_reviews:
     H3K56 deacetylase activity, NAD-dependent and accepts GO:2000781 positive
     regulation of double-strand break repair from this same PMID:23911928
     evidence. As above, GO:0035861 correctly conveys the damage-site context
-    but leaves the explicit nuclear compartment unresolved.
+    but leaves the explicit nuclear compartment unresolved; the same
+    site-of-double-strand-break term is also the SIRT6 gene review's location
+    for the DNA-damage-sensor core function.
 - activity_id: gomodel:62183af000000536/62183af000000537
   gene_product: UniProtKB:Q8N6T7
   molecular_function: GO:0003684
@@ -118,7 +156,7 @@ activity_reviews:
   qc_flags:
   - BINDING_AS_FUNCTION
   - UNRESOLVED_COMPARTMENT
-  consistency: CONSISTENT
+  consistency: RELATED
   gene_review: file:human/SIRT6/SIRT6-ai-review.yaml
   supporting_text: polymerized SIRT6 deacetylase recognizes DSBs
   evidence:
@@ -136,13 +174,30 @@ activity_reviews:
       independently of DDR signaling
   notes: >-
     SIRT6 damaged-DNA binding itself is real: the local SIRT6 review ACCEPTs
-    GO:0003684 from both PMID:31995034 and PMID:32538779. In this GO-CAM,
-    however, it is a bare binding node that directly positively regulates the
-    more complete SIRT6 GO:0140612 DNA damage sensor activity, whose definition
-    already includes direct binding of a DNA lesion followed by initiation of
-    the cellular response. That makes the split defensible but redundant rather
-    than wrong. GO:0035861 carries the same unresolved nuclear-site issue as
-    the other SIRT6 activities.
+    GO:0003684 from both PMID:31995034 and PMID:32538779, although it is not one
+    of that review's SIRT6 core functions. In this GO-CAM, it is a bare binding
+    node that directly positively regulates the more complete SIRT6 GO:0140612
+    DNA damage sensor activity, whose definition already includes DNA-lesion
+    recognition followed by initiation of the cellular response. That makes the
+    split redundant, and GO:0035861 carries the same unresolved nuclear-site
+    issue as the other SIRT6 activities.
+  source_defects:
+  - defect_type: WRONG_CAUSAL_RELATION
+    resource: GO_CAM
+    record: gomodel:62183af000000536/62183af000000537
+    slot: causal_associations
+    requested_change: DELETE_VALUE
+    asserted_value: >-
+      RO:0002629 directly positively regulates
+      gomodel:62183af000000536/62183af000000547
+    confidence: CONFIRMED
+    explanation: >-
+      The damaged-DNA-binding subactivity is redundant with the downstream
+      GO:0140612 DNA damage sensor activity: GO:0140612 already captures SIRT6
+      recognition of the DNA lesion followed by response initiation. A separate
+      GO:0003684 activity directly regulating the same SIRT6 molecule's
+      DNA-damage-sensor activity should be deleted or collapsed into the sensor
+      node.
 references:
 - id: PMID:23911928
   title: >-
@@ -162,14 +217,13 @@ notes: >-
   activity are upstream DNA-break-response context rather than additional
   histone deacetylation-module annotons, so no module edit is needed.
 
-  Checks run and dismissed: `just gocam-lint` reported edge_evidence_copied on
-  the SIRT1-to-SIRT6-damaged-DNA-binding and SIRT6-damaged-DNA-binding-to-SIRT6
-  sensor edges, plus same_gene_chain for the three SIRT6 activities. The edge
-  receipts are copied from their upstream activities but name the same papers
-  that directly establish the local mechanism, so the evidence is adequate for
-  this small model. The three-node SIRT6 chain is redundant, but its direction
-  follows the cited order from damaged-DNA binding, to damage sensing, to local
-  chromatin deacetylation. `just gocam-compartments` reported GO:0035861 site
-  of double-strand break as an unresolved compartment on all three SIRT6
+  Checks run and recorded: `just gocam-lint` reported edge_evidence_copied on
+  all three RO:0002629 edges, from SIRT1 to SIRT6 damaged-DNA binding, from
+  SIRT6 damaged-DNA binding to SIRT6 DNA damage sensor activity, and from SIRT6
+  DNA damage sensor activity to SIRT6 H3K56 deacetylase activity. The
+  SIRT1-to-SIRT6 edge is mechanistically supported by the SIRT1/SIRT6 paper;
+  the two SIRT6-to-SIRT6 regulatory edges are recorded above as same-gene
+  modelling defects. `just gocam-compartments` reported GO:0035861 site of
+  double-strand break as an unresolved compartment on all three SIRT6
   activities; that is kept as UNRESOLVED_COMPARTMENT because GO:0000228 nuclear
   chromosome would make the nuclear context explicit.
