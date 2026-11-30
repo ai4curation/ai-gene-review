@@ -22,23 +22,23 @@ from typing import Any
 import yaml
 
 from aigr_benchmark.checks import (
-    DIFFICULTY_ORDER,
     Context,
-    difficulty,
     find_review,
-    grading_results,
-    knowledge_category,
     novelty,
     review_actions,
 )
+from aigr_benchmark.knowledge import in_stratum, measure_items, summarise_item
 from aigr_benchmark.sources import (
     ASPECT_ROOTS,
     CAFA_EVIDENCE,
     DEFAULT_CACHE,
+    HOMOLOG_SOURCES,
     Annotation,
+    HomologIndex,
     InformationContent,
     Ontology,
     by_protein,
+    homolog_source,
     fetch_release,
     iter_positive,
     panther_subfamilies,
@@ -94,6 +94,7 @@ def load_context(spec: dict, cache: Path = DEFAULT_CACHE) -> tuple[Context, list
         cache,
         f"panther-{taxon_id}",
     )
+    homolog_taxa = spec.get("homolog_taxa") or [{"id": t} for t in HOMOLOG_SOURCES]
     ctx = Context(
         ontology=ontology,
         baseline=baseline,
@@ -104,6 +105,12 @@ def load_context(spec: dict, cache: Path = DEFAULT_CACHE) -> tuple[Context, list
         cutoff=str(spec["cutoff_date"]),
         excluded_terms=frozenset(spec.get("excluded_terms") or DEFAULT_EXCLUDED_TERMS),
         cache=cache,
+        homologs=HomologIndex(
+            release=spec["baseline_release"],
+            cache=cache,
+            taxon=spec["taxon"]["id"],
+            species=[homolog_source(t) for t in homolog_taxa],
+        ),
     )
     sources = [
         snapshot(
@@ -226,15 +233,6 @@ def collapse_rows(
     return targets
 
 
-def grade(ctx: Context, protein: str, target: dict) -> None:
-    """Set knowledge_category and difficulty on a target in place."""
-    target["knowledge_category"] = knowledge_category(ctx, protein, target["aspect"])
-    if not target.get("negated"):
-        target["difficulty"] = difficulty(
-            grading_results(ctx, protein, target["term"]["id"])
-        )
-
-
 def attach_review(genes_dir: Path, item: dict) -> None:
     """Record the ai-gene-review action on each target, when the gene has a review."""
     review = find_review(
@@ -260,9 +258,7 @@ def make_item(
     rng: random.Random,
     genes_dir: Path,
 ) -> dict[str, Any]:
-    """Assemble and grade one BenchmarkItem."""
-    for target in targets:
-        grade(ctx, protein, target)
+    """Assemble one BenchmarkItem (measured and graded later, by ``finish``)."""
     item: dict[str, Any] = {
         "id": f"{spec['id']}-{protein.split(':', 1)[1]}",
         "protein": protein,
@@ -275,9 +271,6 @@ def make_item(
     if features:
         item["features"] = features
     item = {k: v for k, v in item.items() if v not in ("", None)}
-    graded = [t["difficulty"] for t in targets if "difficulty" in t]
-    if graded:
-        item["difficulty"] = max(graded, key=DIFFICULTY_ORDER.__getitem__)
     attach_review(genes_dir, item)
     return item
 
@@ -468,9 +461,10 @@ def finish(
     cache: Path,
     rng: random.Random,
 ) -> dict[str, Any]:
-    """Pin sequences and reference dates, draw decoys, and wrap the items in a Benchmark."""
+    """Pin sequences and reference dates, measure prior knowledge, draw decoys, wrap in a Benchmark."""
     add_sequences(items, cache)
     add_reference_dates(items, cache)
+    measure_items(ctx, spec, items)
     add_decoys(ctx, spec, items, rng)
     sources = sources + [
         {
@@ -484,7 +478,57 @@ def finish(
             "query": "sortpubdate of each PMID target reference",
         },
     ]
+    sources = merge_sources(sources, measure_sources(ctx))
     return benchmark_shell(spec, sources, items)
+
+
+def measure_sources(ctx: Context) -> list[dict]:
+    """SourceSnapshots for what the prior-knowledge measures read."""
+    out = ctx.homologs.snapshots() if ctx.homologs else []
+    return out + [
+        {
+            "name": "gene2pubmed",
+            "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/elink.fcgi",
+            "query": "linkname gene_pubmed for each item's NCBI Gene ids (UniProt xref_geneid); "
+            "PubMed sortpubdate of each linked PMID",
+        },
+        {
+            "name": "unisave",
+            "url": "https://rest.uniprot.org/unisave",
+            "query": "entry versions of items whose current comments carry a target label",
+        },
+    ]
+
+
+def merge_sources(sources: list[dict], extra: list[dict]) -> list[dict]:
+    """Sources with ``extra`` added, replacing any of the same name.
+
+    >>> merge_sources([{"name": "a", "url": "1"}], [{"name": "a", "url": "2"}, {"name": "b", "url": "3"}])
+    [{'name': 'a', 'url': '2'}, {'name': 'b', 'url': '3'}]
+    """
+    replaced = {s["name"]: s for s in extra}
+    out = [replaced.pop(s["name"], s) for s in sources]
+    return out + list(replaced.values())
+
+
+def passes_filters(spec: dict, item: dict, target: dict) -> bool:
+    """Does a target meet every spec target_filter?"""
+    filters = spec.get("target_filters") or []
+    return not filters or in_stratum({"conditions": filters}, target, item)
+
+
+def filter_items(spec: dict, items: list[dict]) -> list[dict]:
+    """Items with only the targets that pass the spec's filters; items left with none dropped."""
+    kept = []
+    for item in items:
+        targets = [t for t in item["target_annotations"] if passes_filters(spec, item, t)]
+        if targets:
+            new = {**item, "target_annotations": targets}
+            if "prior_knowledge" in item:
+                new["prior_knowledge"] = dict(item["prior_knowledge"])
+                summarise_item(new)
+            kept.append(new)
+    return kept
 
 
 def benchmark_shell(
@@ -517,6 +561,11 @@ def build_goa(
     def features_of(protein: str) -> list[dict]:
         return [feature_record(q) for q in quotas if protein in members[q["feature"]]]
 
+    if spec.get("target_filters"):
+        return build_goa_filtered(
+            spec, ctx, sources + feature_sources, cache, genes_dir, rng,
+            all_candidates, candidates, members, features_of,
+        )
     chosen: dict[str, list[dict]] = {}
     rows_of: dict[str, list[Annotation]] = {}
     for quota in quotas:
@@ -560,6 +609,72 @@ def build_goa(
             )
         )
     return finish(spec, ctx, sources + feature_sources, items, cache, rng)
+
+
+FILTER_CHUNK = 25
+
+
+def build_goa_filtered(
+    spec: dict,
+    ctx: Context,
+    sources: list[dict],
+    cache: Path,
+    genes_dir: Path,
+    rng: random.Random,
+    all_candidates: dict[str, list[Annotation]],
+    candidates: dict[str, list[Annotation]],
+    members: dict[str, list[str]],
+    features_of: Any,
+) -> dict[str, Any]:
+    """Draw a GOA_TIME_SPLIT benchmark whose targets meet the spec's target_filters.
+
+    Candidates are shuffled with the seeded generator and measured
+    ``FILTER_CHUNK`` at a time; targets failing a filter are dropped, and items
+    are accepted in order until each quota and the size are met.
+    """
+    accepted: dict[str, dict] = {}
+
+    def fill(pool: list[str], rows: dict[str, list[Annotation]], count: int) -> None:
+        order = [p for p in pool if p in rows and p not in accepted]
+        rng.shuffle(order)
+        taken = 0
+        for start in range(0, len(order), FILTER_CHUNK):
+            if taken >= count:
+                return
+            chunk = order[start : start + FILTER_CHUNK]
+            dates = pubmed_dates(
+                [p for protein in chunk for a in rows[protein] if (p := pmid(a.reference))],
+                cache,
+            )
+            items = [
+                make_item(
+                    ctx, spec, protein, rows[protein][0].symbol, rows[protein][0].name,
+                    collapse_rows(ctx, rows[protein], dates), features_of(protein), rng, genes_dir,
+                )
+                for protein in chunk
+            ]
+            add_reference_dates(items, cache)
+            measure_items(ctx, spec, items)
+            for item in filter_items(spec, items):
+                if taken < count:
+                    accepted[item["protein"]] = item
+                    taken += 1
+
+    for quota in spec.get("features") or []:
+        fill(
+            members[quota["feature"]],
+            date_filtered(
+                all_candidates,
+                quota.get("min_reference_date", spec.get("min_reference_date")),
+                cache,
+            ),
+            quota["count"],
+        )
+    fill(sorted(candidates), candidates, spec["size"] - len(accepted))
+    items = [accepted[p] for p in sorted(accepted)]
+    benchmark = finish(spec, ctx, sources, items, cache, rng)
+    benchmark["items"] = filter_items(spec, benchmark["items"])
+    return benchmark
 
 
 def review_targets(ctx: Context, spec: dict, review: dict, path: Path) -> list[dict]:
@@ -638,6 +753,10 @@ def build_from_reviews(
                 )
             )
     items = items[: spec["size"]]
+    if spec.get("target_filters"):
+        add_reference_dates(items, cache)
+        measure_items(ctx, spec, items)
+        items = filter_items(spec, items)
     sources = sources + [
         {
             "name": "aigr_reviews",

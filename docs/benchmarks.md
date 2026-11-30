@@ -82,6 +82,12 @@ just benchmark-score  benchmarks/<id>/<id>.yaml -p benchmarks/<id>/predictions/b
 just validate-benchmarks
 ```
 
+`build` measures every target's prior knowledge (below). To remeasure a
+committed benchmark without redrawing it, for example after adding identity
+probes, run `just benchmark-measure benchmarks/<id>/<id>.yaml [--probes FILE ...]`
+and then `benchmark-check` and `benchmark-score` again. Targets, decoys and
+splits are untouched, so predictions and overall scores stay valid.
+
 GO release files and UniProt responses are cached in `.cache/benchmark/`
 (git-ignored). `run-inputs/` and `runs/` (native predictor outputs) are
 git-ignored too. Commit the converted predictions under
@@ -123,7 +129,7 @@ is too rare to fill from the main window.
 
 Both modes pin each item's UniProt sequence and sequence version, record
 PubMed publication dates, attach the review action when the gene has a review,
-grade every target, and draw decoys.
+measure and grade every target (see Prior-knowledge measures), and draw decoys.
 
 ## Deterministic checks
 
@@ -137,7 +143,7 @@ review-derived benchmark is held to the same tests as a drawn one.
 | `present_in_current` | the row is in the current release (FAIL for GOA targets) |
 | `date_window` | the GAF date is on or after the cutoff (WARN only; see below) |
 | `prior_prediction` | the term or a descendant was predicted on the protein at baseline (IBA/PAN-GO, IEA, ISS, ...) |
-| `homolog_leakage` | the term or a descendant was experimentally annotated at baseline on a protein in the same PANTHER subfamily (INFO when the subfamily has no other member in the species: not checked) |
+| `homolog_leakage` | the `homolog` measure: the term or a descendant was experimentally annotated at baseline on a same-subfamily PANTHER homolog in any species read (WARN), only elsewhere in the family (INFO), on no member checked (PASS), or nothing could be checked (INFO) |
 | `near_duplicate` | the closest baseline experimental term in the same aspect has Lin similarity at or above the threshold (IC from baseline annotation frequencies; INFO when there is no baseline term to compare) |
 | `uniprot_leakage` | the current UniProt entry carries the target in a DR GO line (INFO) or its label in comment text (WARN) |
 | `header_leakage` | the protein name shown in FULL conditions shares most of the target label's words |
@@ -146,14 +152,110 @@ review-derived benchmark is held to the same tests as a drawn one.
 | `feature_label` | a query-derived feature (pseudoenzyme) is supported by the UniProt protein name, not only by comment text |
 | `review_agreement` | an ai-gene-review review of the gene keeps (PASS) or contests (WARN) the target |
 | `balance` | requested size, aspects and feature quotas met; no single reference supplies more than 25% of targets or targets to more than 10% of items |
-| `difficulty` | a recorded difficulty agrees with the grading checks |
+| `difficulty` | a recorded difficulty agrees with the grade the measures give now |
+| `prior_knowledge` | the recorded experimental, predicted and homolog measures match the ones recomputed from the sources |
 
-Difficulty follows from three of these checks. A target is EASY if
-`prior_prediction` or `homolog_leakage` fires, MEDIUM if `near_duplicate`
-fires, and HARD otherwise. An item takes the hardest grade among its targets.
-The knowledge category follows CAFA, judged on baseline experimental rows
-outside the excluded terms: `NO_KNOWLEDGE`, `LIMITED_KNOWLEDGE` (experimental
-annotation only in another aspect) and `PARTIAL_KNOWLEDGE`.
+## Prior-knowledge measures
+
+CAFA labels each protein `NO_KNOWLEDGE`, `LIMITED_KNOWLEDGE` or
+`PARTIAL_KNOWLEDGE` from its own experimental annotations at t0, and nothing
+else. The CAFA3 leakage analysis
+([projects/CAFA3_LEAKAGE](../projects/CAFA3_LEAKAGE.md)) shows what that label
+misses: its "no-knowledge" proteins often had predictions, homolog
+annotations, UniProt text and pre-cutoff papers, and models could name them
+from sequence. So every target carries one measurement per route to its
+answer, in `prior_knowledge` (class `TargetPriorKnowledge`), and every item
+the protein-level ones (`ItemPriorKnowledge`). They are computed by
+`aigr_benchmark/knowledge.py`.
+
+| measure | what it records | source |
+|---|---|---|
+| `experimental` | distinct baseline experimental terms of the protein in the target's aspect and in the others (excluded terms left out); the closest same-aspect term, its Lin similarity and its relation to the target | baseline GAF |
+| `predicted` | for IBA/PAN-GO (`iba`), IEA (`iea`) and ISS, ISO and other non-experimental codes (`iss`), the baseline row on the protein closest to the target: `EXACT`, `DESCENDANT`, `ANCESTOR` (a proper ancestor other than a root or excluded term), `SIMILAR` (Lin at or above `near_duplicate_threshold`) or `NONE`; and the `best` of the three | baseline GAF |
+| `homolog` | experimental knowledge of the term or a descendant on other reviewed members of the protein's PANTHER family at baseline, in every species read: `SUBFAMILY`, `FAMILY`, `NONE` or `NOT_CHECKED`, with member counts and the closest homolog (same subfamily first, then the exact term, then the protein's own species; tree closeness, not sequence identity) | UniProt PANTHER cross-references; baseline GAFs of the benchmark taxon and the `homolog_taxa` |
+| `literature` | the target reference's date against the baseline and each declared predictor's `model_training_cutoff`; per item, the number of papers about the protein published on or before the baseline and each cutoff | PubMed dates; NCBI gene2pubmed through UniProt's GeneID cross-references |
+| `text` | whether a current UniProt DR GO line carries the target, whether its label is in the current comment text, and, for labels that are, the first UniSave version with it and whether that predates the baseline | current UniProt entry; UniSave |
+| `exposure` (per item, optional) | whether a model named the protein from its sequence alone: `EXACT` (name or gene symbol), `FAMILY` (a shared name token) or `NONE`, on the native and the shuffled sequence | `ExposureProbe` records imported from probe runs |
+
+Homologs are read in the benchmark species and, by default, in the reference
+species of `sources.HOMOLOG_SOURCES` (mouse, rat, zebrafish, fly, worm, budding
+and fission yeast, *Dictyostelium*, *Arabidopsis*, *E. coli*). A spec can list
+its own `homolog_taxa`. Releases from 2026 key every species GAF by UniProtKB.
+Earlier releases key model organism files by the database's own ids, which are
+mapped through UniProt cross-references; worm and *E. coli* have no such
+mapping, so they are read only from 2026-layout releases. `n_species_checked`
+records how many species were read.
+
+### Difficulty
+
+Difficulty is derived from the measures, and `difficulty_basis` lists the
+rules that fired (`knowledge.grade_difficulty`):
+
+| grade | rule | measure |
+|---|---|---|
+| EASY | E1 the term or a descendant was predicted on the protein | `predicted.best.relation` is `EXACT` or `DESCENDANT` |
+| EASY | E2 a same-subfamily homolog had the term or a descendant experimentally | `homolog.level` is `SUBFAMILY` |
+| MEDIUM | M1 the protein's closest experimental term is a near-duplicate | `experimental.closest_similarity` at or above the threshold |
+| MEDIUM | M2 a predicted ancestor or similar term is a near-duplicate | `predicted.best` is `ANCESTOR` or `SIMILAR` with similarity at or above the threshold |
+| MEDIUM | M3 a homolog elsewhere in the family had the term | `homolog.level` is `FAMILY` |
+| HARD | none of these | |
+
+An item takes the hardest grade among its targets. NOT targets are not graded.
+Literature, text and exposure do not grade difficulty: they depend on the
+predictor (its training cutoff, whether it uses tools, what it can recall), so
+they are strata instead.
+
+### The legacy CAFA label
+
+`cafa_knowledge_category` is kept for comparison with CAFA and is computed from
+the `experimental` measure only: `NO_KNOWLEDGE` with no experimental term in
+any aspect, `LIMITED_KNOWLEDGE` with terms only in other aspects, and
+`PARTIAL_KNOWLEDGE` otherwise. It ignores every other route, so a
+`NO_KNOWLEDGE` target can be well known. Stratify on the measures instead.
+
+### Strata and filters
+
+A `StratumCondition` tests one measure by its dotted path from the target
+(`target.prior_knowledge.predicted.iba.relation`, `target.difficulty`) or its
+item (`item.prior_knowledge.n_experimental_terms`), with an operator (`EQUALS`,
+`NOT_EQUALS`, `IN`, `NOT_IN`, `LESS_THAN`, `AT_MOST`, `AT_LEAST`,
+`GREATER_THAN`, `PRESENT`, `ABSENT`) and a value or values. A path through a
+per-predictor list (`literature.cutoffs`, `exposure`) reads the record of the
+condition's `predictor`, or, in a score report, of the predictor being scored.
+A predictor with no record (no stated cutoff, no probe) gives no value, so
+the condition is false.
+
+- `target_filters` in the spec restricts the draw: candidates are measured in
+  seeded random order and accepted until the size and quotas are met, keeping
+  only targets that pass every filter.
+- `strata` names subsets. The example specs define
+  `no-experimental-iba-or-close-homolog` and `unread-by-predictor` (the same,
+  plus no paper about the protein before the scored predictor's cutoff).
+- `stratify_by` lists measure paths whose every value becomes a stratum.
+  The default (`knowledge.DEFAULT_STRATIFY_BY`) covers difficulty, the legacy
+  label, the best and the IBA prediction relation, the homolog level, the
+  reference against baseline and cutoff, the two text measures and exposure.
+
+The check report counts targets per stratum ("Prior-knowledge strata"). The
+score report adds `stratum_scores`: verdict counts on targets, NOT targets and
+shuffled targets per stratum value, condition and predictor, and the Markdown
+shows the positive-target rows with a yes rate.
+
+### Exposure probes
+
+Run an identity probe outside the package, for example `peptalk annotate
+<fasta> --task function --context blind --shuffle-control -m <model>`, then
+convert it and remeasure:
+
+```bash
+just benchmark-import benchmarks/<id>/<id>.yaml runs/function.jsonl --from peptalk-function \
+    -o benchmarks/<id>/probes/identity-peptalk-<model>.jsonl [--id-map key.yaml]
+just benchmark-measure benchmarks/<id>/<id>.yaml --probes benchmarks/<id>/probes/identity-peptalk-<model>.jsonl
+```
+
+`--id-map` maps opaque probe sequence ids to item ids (a top-level `probes`
+mapping), for probes that hid the FASTA ids. Commit the converted probe files
+under `probes/`; `just validate-benchmarks` checks them as `ProbeSet`.
 
 ## Agentic parts
 
@@ -217,10 +319,22 @@ annotation only in another aspect) and `PARTIAL_KNOWLEDGE`.
 
 ## Limits
 
-- The homolog check uses same-species PANTHER subfamilies only, and most human
-  subfamilies have one human member, so it seldom applies: in the example it
-  checked 3 of 51 targets and reports the rest as INFO. Cross-species ortholog
-  knowledge enters through IBA, ISS and ISO rows (`prior_prediction`).
+- The homolog measure reads reviewed UniProt members only, in the species
+  read (11 by default, 9 in releases before the 2026 layout), with today's
+  PANTHER assignments. Unreviewed homologs and other species are not checked.
+  Before it read other species, the check covered 3 of the example's 51
+  targets; it now covers 44, and 7 targets changed grade (4 HARD to EASY on
+  a yeast or fission yeast subfamily homolog, 3 HARD to MEDIUM on a family
+  homolog).
+- Papers about a protein are NCBI's gene2pubmed links today, dated by PubMed
+  record date. A paper about the protein that NCBI does not link is missed.
+- The baseline-era text measure needs UniSave and is computed only for labels
+  in today's comments, assuming that text, once added, stays. A label that was
+  in the comments at baseline and has since been removed is missed. DR GO
+  lines are read from the current entry only.
+- Identity recall matches the answer against today's UniProt name and gene
+  symbol. "Fructokinase" for "Probable fructokinase-5" is `FAMILY`, not
+  `EXACT`, so `EXACT` undercounts.
 - Decoy aspects cycle through the item's sorted target aspects, so an item
   whose targets are mostly one aspect draws its decoys from that aspect.
 - PANTHER subfamilies, UniProt entries, sequences and feature queries come from

@@ -513,3 +513,353 @@ def pubmed_dates(pmids: Iterable[str], cache: Path) -> dict[str, str]:
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(known, indent=0, sort_keys=True))
     return {pmid: d for pmid in pmids if (d := known.get(pmid))}
+
+
+#: Non-experimental evidence codes from PAINT (PAN-GO) phylogenetic inference.
+PHYLOGENETIC_EVIDENCE = frozenset({"IBA", "IBD", "IRD", "IKR"})
+
+
+@dataclass(frozen=True)
+class HomologSource:
+    """Where one species' baseline annotations come from, for the homolog measure.
+
+    GO releases from 2026 key every species file by UniProtKB
+    (``annotations/gaf/<CODE>-uniprot.gaf.gz``). Earlier releases key model
+    organism files by the database's own gene ids (``mgi.gaf.gz``), which
+    are mapped to UniProtKB through the UniProt cross-reference named by
+    ``uniprot_xref``. A species without a mapping is checked only in releases
+    with the UniProtKB-keyed layout.
+    """
+
+    taxon: str
+    code: str
+    legacy_stem: str | None = None
+    legacy_db: str | None = None
+    uniprot_xref: str | None = None
+
+    def native_id(self, xref: str) -> str:
+        """GAF protein key (``db:id``) for a UniProt cross-reference value of this species.
+
+        >>> HOMOLOG_SOURCES["NCBITaxon:10090"].native_id("MGI:87986")
+        'MGI:MGI:87986'
+        """
+        return f"{self.legacy_db}:{xref}"
+
+
+#: Reference species read for homologs unless a spec lists its own homolog_taxa.
+HOMOLOG_SOURCES = {
+    s.taxon: s
+    for s in (
+        HomologSource("NCBITaxon:9606", "HUMAN", "goa_human", "UniProtKB", None),
+        HomologSource("NCBITaxon:10090", "MOUSE", "mgi", "MGI", "xref_mgi"),
+        HomologSource("NCBITaxon:10116", "RAT", "rgd", "RGD", "xref_rgd"),
+        HomologSource("NCBITaxon:7955", "DANRE", "zfin", "ZFIN", "xref_zfin"),
+        HomologSource("NCBITaxon:7227", "DROME", "fb", "FB", "xref_flybase"),
+        HomologSource("NCBITaxon:6239", "CAEEL"),
+        HomologSource("NCBITaxon:559292", "YEAST", "sgd", "SGD", "xref_sgd"),
+        HomologSource("NCBITaxon:284812", "SCHPO", "pombase", "PomBase", "xref_pombase"),
+        HomologSource("NCBITaxon:44689", "DICDI", "dictybase", "dictyBase", "xref_dictybase"),
+        HomologSource("NCBITaxon:3702", "ARATH", "tair", "AGI_LocusCode", "xref_araport"),
+        HomologSource("NCBITaxon:83333", "ECOLI"),
+    )
+}
+
+
+def homolog_source(taxon: dict) -> HomologSource:
+    """The HomologSource for a spec Taxon (known species, or a UniProtKB-keyed code).
+
+    >>> homolog_source({"id": "NCBITaxon:10090"}).legacy_stem
+    'mgi'
+    >>> homolog_source({"id": "NCBITaxon:9031", "gaf_code": "CHICK"}).code
+    'CHICK'
+    """
+    known = HOMOLOG_SOURCES.get(taxon["id"])
+    if known:
+        return known
+    if not taxon.get("gaf_code"):
+        raise ValueError(f"homolog taxon {taxon['id']} needs a gaf_code")
+    return HomologSource(taxon["id"], taxon["gaf_code"].upper())
+
+
+def fetch_species_gaf(
+    release: str, source: HomologSource, cache: Path
+) -> tuple[Path, str, bool] | None:
+    """Fetch a species GAF from a GO release: (path, url, keyed by UniProtKB), or None.
+
+    Tries the UniProtKB-keyed layout first, then the legacy model organism
+    file when the species has a UniProt mapping for it.
+    """
+    folder = release_dir(cache, release)
+    candidates = [
+        (f"{GO_RELEASE_BASE}/{release}/annotations/gaf/{source.code}-uniprot.gaf.gz", True)
+    ]
+    if source.legacy_stem and (source.uniprot_xref or source.legacy_db == "UniProtKB"):
+        candidates.append(
+            (f"{GO_RELEASE_BASE}/{release}/annotations/{source.legacy_stem}.gaf.gz", source.legacy_db == "UniProtKB")
+        )
+    for url, uniprot_keyed in candidates:
+        name = url.rsplit("/", 1)[1]
+        path = folder / "species" / name
+        missing = folder / "species" / f"{name}.missing"
+        if path.exists():
+            return path, url, uniprot_keyed
+        if missing.exists():
+            continue
+        if _download(url, path):
+            return path, url, uniprot_keyed
+        missing.parent.mkdir(parents=True, exist_ok=True)
+        missing.write_text(url)
+    return None
+
+
+def read_experimental(path: Path) -> dict[str, list[Annotation]]:
+    """Positive experimental rows of a GAF, by protein key (``db:id``)."""
+    opener = gzip.open if path.suffix == ".gz" else open
+    out: dict[str, list[Annotation]] = defaultdict(list)
+    with opener(path, "rt") as handle:
+        for line in handle:
+            if line.startswith("!") or not line.strip():
+                continue
+            f = line.split("\t", 7)
+            if f[6] in EXPERIMENTAL_EVIDENCE and "NOT" not in f[3].split("|"):
+                a = Annotation.from_gaf_line(line)
+                out[a.protein].append(a)
+    return dict(out)
+
+
+@dataclass(frozen=True)
+class Member:
+    """A reviewed member of a PANTHER family: accession, taxon, PANTHER assignment, xrefs."""
+
+    protein: str
+    taxon: str
+    panther: str
+    xrefs: tuple[tuple[str, str], ...] = ()
+
+    @property
+    def family(self) -> str:
+        return self.panther.split(":")[0]
+
+
+def panther_assignment(value: str) -> str | None:
+    """Subfamily if UniProt gives one, else the family, from a PANTHER column.
+
+    >>> panther_assignment("PTHR1:SF2;PTHR1;"), panther_assignment("PTHR3;"), panther_assignment("")
+    ('PTHR1:SF2', 'PTHR3', None)
+    """
+    ids = [p for p in value.split(";") if p]
+    return next((p for p in ids if ":SF" in p), ids[0] if ids else None)
+
+
+#: UniProt TSV column header of each cross-reference field used for homologs.
+XREF_COLUMNS = {
+    "xref_mgi": "MGI",
+    "xref_rgd": "RGD",
+    "xref_zfin": "ZFIN",
+    "xref_flybase": "FlyBase",
+    "xref_sgd": "SGD",
+    "xref_pombase": "PomBase",
+    "xref_dictybase": "dictyBase",
+    "xref_araport": "Araport",
+}
+
+
+def family_members(family: str, cache: Path) -> tuple[list[Member], str]:
+    """Reviewed UniProtKB members of a PANTHER family in every species, and the UniProt release."""
+    fields = "accession,organism_id,xref_panther," + ",".join(XREF_COLUMNS)
+    rows, release = uniprot_stream(
+        f"xref:panther-{family} AND reviewed:true", fields, cache, f"panther-family-{family}"
+    )
+    members = []
+    for row in rows:
+        assignment = panther_assignment(row.get("PANTHER", ""))
+        if not assignment or assignment.split(":")[0] != family:
+            continue
+        xrefs = tuple(
+            (field, value)
+            for field, column in XREF_COLUMNS.items()
+            for value in row.get(column, "").split(";")
+            if value.strip()
+        )
+        members.append(
+            Member(f"UniProtKB:{row['Entry']}", f"NCBITaxon:{row['Organism (ID)']}", assignment, xrefs)
+        )
+    return members, release
+
+
+def gene_ids(accessions: Iterable[str], cache: Path) -> dict[str, list[str]]:
+    """NCBI Gene ids per UniProtKB accession (UniProt GeneID cross-references)."""
+    wanted = sorted(set(accessions))
+    out: dict[str, list[str]] = {}
+    for start in range(0, len(wanted), 100):
+        chunk = wanted[start : start + 100]
+        rows, _ = uniprot_stream(
+            " OR ".join(f"accession:{a}" for a in chunk),
+            "accession,xref_geneid",
+            cache,
+            f"geneid-{chunk[0]}",
+        )
+        for row in rows:
+            out[row["Entry"]] = [g for g in row.get("GeneID", "").split(";") if g.strip()]
+    return out
+
+
+def gene2pubmed(ids: Iterable[str], cache: Path) -> dict[str, list[str]]:
+    """PMIDs NCBI links to each Gene id (E-utilities elink gene_pubmed), cached per gene."""
+    import json
+
+    folder = cache / "ncbi" / "gene2pubmed"
+    folder.mkdir(parents=True, exist_ok=True)
+    wanted = sorted(set(ids))
+    missing = [g for g in wanted if not (folder / f"{g}.json").exists()]
+    for start in range(0, len(missing), 40):
+        chunk = missing[start : start + 40]
+        response = requests.get(
+            "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/elink.fcgi",
+            # Repeating id= makes elink return one linkset per gene.
+            params=[
+                ("dbfrom", "gene"),
+                ("db", "pubmed"),
+                ("linkname", "gene_pubmed"),
+                ("retmode", "json"),
+                ("tool", "aigr-benchmark"),
+            ]
+            + [("id", gene) for gene in chunk],
+            timeout=300,
+        )
+        response.raise_for_status()
+        found: dict[str, list[str]] = {g: [] for g in chunk}
+        for linkset in response.json().get("linksets", []):
+            gene = str(linkset["ids"][0])
+            for db in linkset.get("linksetdbs", []):
+                found[gene] = sorted(str(p) for p in db.get("links", []))
+        for gene, pmids in found.items():
+            (folder / f"{gene}.json").write_text(json.dumps(pmids))
+    return {g: json.loads((folder / f"{g}.json").read_text()) for g in wanted}
+
+
+UNISAVE = "https://rest.uniprot.org/unisave"
+
+
+def unisave_versions(accession: str, cache: Path) -> list[dict]:
+    """UniSave entry versions of an accession, oldest first, cached."""
+    import json
+
+    path = cache / "uniprot" / "unisave" / f"{accession}.json"
+    if not path.exists():
+        response = requests.get(f"{UNISAVE}/{accession}", params={"format": "json"}, timeout=120)
+        response.raise_for_status()
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(response.text)
+    return sorted(json.loads(path.read_text())["results"], key=lambda r: r["entryVersion"])
+
+
+def unisave_text(accession: str, version: int, cache: Path) -> str:
+    """Flat-file text of one UniSave entry version, cached."""
+    path = cache / "uniprot" / "unisave" / f"{accession}.{version}.txt"
+    if not path.exists():
+        import time
+
+        for attempt in range(5):
+            response = requests.get(
+                f"{UNISAVE}/{accession}", params={"format": "txt", "versions": str(version)}, timeout=120
+            )
+            if response.status_code not in (429, 500, 502, 503):
+                break
+            time.sleep(2**attempt)
+        response.raise_for_status()
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(response.text)
+    return path.read_text()
+
+
+def unisave_release_date(text: str) -> str:
+    """ISO date of a UniSave release date (``24-Nov-2009``).
+
+    >>> unisave_release_date("24-Nov-2009")
+    '2009-11-24'
+    """
+    from datetime import datetime
+
+    return datetime.strptime(text, "%d-%b-%Y").date().isoformat()
+
+
+@dataclass
+class HomologIndex:
+    """Reviewed PANTHER family members in every species, and the baseline rows of the species read.
+
+    The benchmark species' own rows come from the Context baseline; other
+    species are read from the same GO release, once, on first use. Members of
+    a species that could not be read are left out, and ``covered`` says which
+    species were read.
+    """
+
+    release: str
+    cache: Path
+    taxon: str
+    species: list[HomologSource]
+    families: dict[str, list[Member]] = field(default_factory=dict)
+    uniprot_release: str = ""
+    loaded: dict[str, tuple[HomologSource, Path, str, bool]] = field(default_factory=dict)
+    _rows: dict[str, dict[str, list[Annotation]]] = field(default_factory=dict, repr=False)
+    _species_read: bool = False
+
+    def prepare(self, families: Iterable[str]) -> None:
+        """Fetch members of these families, and read every configured species' GAF once."""
+        for family in sorted(set(families) - set(self.families)):
+            self.families[family], self.uniprot_release = family_members(family, self.cache)
+        if self._species_read:
+            return
+        self._species_read = True
+        for source in self.species:
+            if source.taxon == self.taxon:
+                continue
+            fetched = fetch_species_gaf(self.release, source, self.cache)
+            if fetched is None:
+                continue
+            path, url, uniprot_keyed = fetched
+            self.loaded[source.taxon] = (source, path, url, uniprot_keyed)
+            self._rows[source.taxon] = read_experimental(path)
+
+    @property
+    def covered(self) -> frozenset[str]:
+        """Taxa whose baseline rows are read (the benchmark taxon included)."""
+        return frozenset(self.loaded) | {self.taxon}
+
+    def members(self, family: str) -> list[Member]:
+        """Members of a family in covered taxa."""
+        covered = self.covered
+        return [m for m in self.families.get(family, []) if m.taxon in covered]
+
+    def rows(self, member: Member) -> list[Annotation]:
+        """Baseline experimental rows of a member of a non-benchmark species."""
+        if member.taxon not in self.loaded:
+            return []
+        source, _, _, uniprot_keyed = self.loaded[member.taxon]
+        rows = self._rows[member.taxon]
+        if uniprot_keyed:
+            return rows.get(member.protein, [])
+        return [
+            a
+            for xref_field, value in member.xrefs
+            if xref_field == source.uniprot_xref
+            for a in rows.get(source.native_id(value), [])
+        ]
+
+    def snapshots(self) -> list[dict]:
+        """SourceSnapshot records for the species GAFs read and the family queries."""
+        out = [
+            snapshot(f"homolog_gaf_{source.code}", url, path, self.release)
+            for source, path, url, _ in (self.loaded[t] for t in sorted(self.loaded))
+        ]
+        if self.families:
+            out.append(
+                {
+                    "name": "panther_family_members",
+                    "url": "https://rest.uniprot.org/uniprotkb/stream",
+                    "release": self.uniprot_release,
+                    "query": f"xref:panther-<family> AND reviewed:true for {len(self.families)} families "
+                    "(accession, organism, PANTHER and model organism cross-references)",
+                }
+            )
+        return out

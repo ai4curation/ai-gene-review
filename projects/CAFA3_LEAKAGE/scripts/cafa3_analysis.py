@@ -240,8 +240,10 @@ def baselines() -> None:
         }
         homolog_terms = {
             a.term
-            for member in ctx.members(protein)
-            for a in ctx.baseline.get(member, [])
+            for member in ctx.family_members(protein)
+            if member.protein != protein and member.panther == ctx.panther_of(protein)
+            and ":SF" in member.panther
+            for a in ctx.baseline.get(member.protein, [])
             if a.experimental and not a.negated and a.aspect == "F"
         }
         predictors["t0_experimental_on_panther_homologs"][protein] = {t: 1.0 for t in homolog_terms}
