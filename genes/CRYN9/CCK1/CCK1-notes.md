@@ -27,6 +27,19 @@ mating, had altered Mpk1 and Hog1 phosphorylation, and were attenuated in a
 murine infection model [PMID:21926330, "Cck1 regulates the phosphorylation of
 both Mpk1 and Hog1"].
 
+The Mpk1/Hog1 phospho-blots justify adding `GO:0043408 regulation of MAPK
+cascade`, but the review still stops the catalytic/process chain at generic
+protein phosphorylation because the direct physiological Cck1 substrates that
+connect the membrane kinase to the Mpk1, Hog1, Fbp1, and mating outputs remain
+unknown.
+
+Two sequence-level observations support and delimit the plasma-membrane call.
+First, CCK1 ends in `NGFIRFITCG CFR`, placing Cys479/Cys481 where Yck1/Yck2 use
+a C-terminal palmitoylation motif for membrane attachment. Second, UniProt's
+`DR GO; GO:0000324; C:fungal-type vacuole; IEA:UniProtKB-ARBA` line is not in
+GOA and is likely a Yck3-like paralog over-propagation rather than a supported
+location for this Yck1/Yck2-like family member.
+
 ## GOA decisions
 
 - `GO:0004672 protein kinase activity`: modified to `GO:0004674 protein
@@ -37,6 +50,8 @@ both Mpk1 and Hog1"].
   2.7.11.1 mapping and the UniProt serine/threonine Rhea reactions.
 - `GO:0106310 protein serine kinase activity`: accepted from the Wang et al.
   experimental assignment and the curated L-seryl-protein reaction.
+- `GO:0043408 regulation of MAPK cascade`: proposed from Wang et al.'s Mpk1 and
+  Hog1 phosphorylation phenotypes.
 - `GO:0005524 ATP binding`: kept as non-core because the kinase domain has a
   predicted ATP-binding pocket, but ATP binding is an auxiliary property of the
   catalytic kinase domain.
