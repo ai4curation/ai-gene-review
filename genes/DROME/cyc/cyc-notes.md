@@ -31,6 +31,6 @@
 - **GOA Row-Level Decisions**:
   - `ACCEPT`: `GO:0000977`, `GO:0000978`, `GO:0000981`, `GO:0005634`, `GO:0005654` (12 Reactome `Circadian Clock` steps), `GO:0005667`, `GO:0006357`, `GO:0007623` (except `PMID:15312644` preview of mammalian Rora/Bmal1 — check consistent `ACCEPT` on `GO:0007623` since `cyc` genuinely is a core circadian rhythm factor!), `GO:0032922`, `GO:0045944`, `GO:0046982`.
   - `NEW`: `GO:0070888` (`E-box binding`, `IDA`, `PMID:10409723` & `PMID:16543224`).
-  - `MODIFY`: all 3 `GO:0005515` `IPI` rows (`PMID:9616122`, `PMID:19376119`, `PMID:30995488`, all `with=UniProtKB:O61735` `Clk`) -> `GO:0046982`.
+  - `MODIFY`: targeted `GO:0005515` `IPI` rows (`PMID:9616122`, `PMID:19376119`, both `with=UniProtKB:O61735` `Clk`) -> `GO:0046982`, while the high-throughput *Drosophila* TF-TF binary Y2H interactome screen row (`PMID:30995488`, `with=UniProtKB:O61735` `Clk`) is `REMOVE` per the uniform Batch 15 `GO:0005515` criterion.
   - `TOO_GENERAL`: `GO:0003677`, `GO:0003700`, `GO:0006355`, `GO:0007622` (subsumed by `GO:0008062` & `GO:0045475`), `GO:0045893`, `GO:0046983`.
   - `KEEP_AS_NON_CORE`: `GO:0005737` (`cytoplasm`, supported by `PMID:19376119`), `GO:0008062` (`eclosion rhythm`), `GO:0045475` (`locomotor rhythm`), `GO:0045187` (`regulation of circadian sleep/wake cycle, sleep`), `GO:0003053` (`circadian regulation of heart rate`), `GO:0042594` (`response to starvation`), `GO:0048148` (`behavioral response to cocaine`).

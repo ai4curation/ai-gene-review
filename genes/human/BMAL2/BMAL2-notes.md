@@ -3,7 +3,7 @@
 ## 1. Protein Identity & Domain Architecture
 - **Gene / Accession**: `BMAL2` (`HGNC:18984`; formerly `ARNTL2`, aliases `MOP9`, `CLIF`, `BHLHE6`, `PASD9`), `UniProtKB:Q8WYA1` (canonical isoform 1 `BMAL2a`, 636 aa, sequence version 2).
 - **Domain architecture (`Q8WYA1` `SQ`)**:
-  - Nuclear localization signal (`49–54`), bHLH domain (`107–160`; conserved E-box-contacting basic motif `His112`, `Glu116`, `Arg120`), PAS-A (`178–250`), PAS-B (`357–427`), PAC (`432–475`, NMR structure PDB `2KDK`), and C-terminal transactivation region (`556–636`).
+  - Nuclear localization signal (`49–54`), bHLH domain (`107–160`; conserved E-box-contacting basic triad `His112`, `Glu116`, `Arg120`, with `Thr115` at the position homologous to `BMAL1` `Ile80`), PAS-A (`178–250`), PAS-B (`357–427`), PAC (`432–475`, NMR structure PDB `2KDK`), and C-terminal transactivation region (`556–636`).
   - Alternative N-terminal splice variants (`BMAL2a–i` / `CLIF` / `MOP9`) tune transactivation amplitude across vascular endothelial, brain (SCN, thalamus, hypothalamus, amygdala), and epithelial tissues (`PMID:10864977`, `PMID:10964693`, `PMID:11018023`, `PMID:12055078`).
 
 ## 2. Core Function & Key Annotation Decisions
