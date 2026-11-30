@@ -5,7 +5,7 @@
 - **PANTHER Subfamily**: `PANTHER:PTHR11792:SF17` (*KURTZ ARRESTIN*, node `PTN001370108`), orthologous to *Drosophila* `krz` (`Q9V393`) and sister to vertebrate non-visual beta-arrestins `ARRB1`/`ARRB2`.
 - **Sequence & Conserved Motifs (`P51485` `sv=2`, 435 aa)**:
   - Intact polar-core phosphate-sensor network: `Asp30`, `Arg181`, `Asp304`, `Asp311` (verified against `arr-1-uniprot.txt` `SQ`).
-  - Intact C-terminal endocytic adaptor motifs (`aa 369-435`): clathrin-box motif (`390-LIQLH-394`, UniProt `FT MOTIF 390..394`) and canonical alpha-helical AP-2 beta2-adaptin (`apb-1`) binding motif (`404-DDDLIFEDFAR-414`, with `Phe407`, `Asp409`, `Phe410`, `Arg412`, `Arg414` matching `[DE](n)X(1-2)FXX[FL]XXXR`; UniProt `FT MOTIF 404..414`).
+  - Intact C-terminal endocytic adaptor motifs (`aa 369-435`): clathrin-box motif (`390-LIQLH-394`, UniProt `FT MOTIF 390..394`) and canonical alpha-helical AP-2 beta2-adaptin (`apb-1`) binding motif (`402-DDDLIFEDFARMR-414`, spanning `402-DDDLIFEDFAR-412` through `Arg414`, with `404-DLIFEDFARMR-414` matching UniProt `FT MOTIF 404..414` and `Phe407`, `Asp409`, `Phe410`, `Arg412`, `Arg414` matching `[DE](n)X(1-2)FXX[FL]XXXR`).
   - Extreme C-terminal PDZ-binding motif (`432-PSLL-435`; `Leu435Ala` or deletion of `432-435` abolishes `MPZ-1` binding and extends lifespan in `PMID:20207731`).
 
 ## Experimental Literature Synthesis
