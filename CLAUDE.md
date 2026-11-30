@@ -6,6 +6,12 @@ This project is for managing AI reviews of gene annotations. The overall goal is
 review existing GO annotations using strict defined criteria, and to summarize the resulting
 high quality annotations.
 
+## Schema authoring
+
+Always author schemas in LinkML, including project-local pilot and sidecar formats.
+Do not author JSON Schema schemas. Define reusable classes so both complete records
+and individual snippets can be validated with LinkML tooling.
+
 ## Local parallel work and storage
 
 - Keep at most six unfinished workstreams, including the coordinator. An idle
@@ -47,6 +53,31 @@ high quality annotations.
 - Report measured campaign storage and unfinished workstreams before starting a
   new batch. File allocation and APFS physical free-space changes are different
   measurements; do not claim one proves the other.
+
+## Parallel PRs: avoid shared files
+
+Content PRs should touch only their owned slice: the gene folders, history
+records, publications, modules, GO-CAM reviews, rules, or family reviews that the
+PR is explicitly delivering. Branch each content PR from current `main`; do not
+stack it on another unmerged content branch.
+
+- Update top-level `projects/*.md` status pages in a separate status PR after
+  the content they summarize has merged. Until then, record progress in gene
+  notes, module notes, or append-only history records.
+- Do not commit rendered `pages/**` HTML from content PRs. The
+  `generate-pages` workflow renders `pages/` from `main` with `just render-all`
+  and `just render-projects`, then publishes those outputs. Older rendered
+  `pages/` copies are still tracked while they are untracked in batches; do not
+  stage re-rendered versions of them.
+- Regenerate single-file shared caches, including committed `cache/**/terms.csv`
+  files and `interpro/panther/panther.obo`, in dedicated refresh PRs. If a merge
+  leaves a cache unsorted or duplicated, run the repair command such as
+  `just fix-caches` before staging the cache.
+- If you edit a local file other records may quote, such as a gene review, a
+  family review under `interpro/panther/`, or a bioinformatics `RESULTS.md`,
+  run `just validate-quotes` and fix any incoming `supporting_text` quotes in
+  the same PR. Prefer a primary publication, PAINT node, or stable database
+  record over quoting mutable review prose when it supports the same claim.
 
 ## Repository layout
 
@@ -182,9 +213,16 @@ A deep research file should already be present in the gene folder, e.g. `genes/S
 just deep-research SPECIES GENE --provider perplexity
 ```
 
+The Falcon (FutureHouse/Edison) stack is not in the default install. Run `uv sync --extra edison` once before the recipes that run Falcon through the repo environment: `deep-research-interpro-family` (its default provider is falcon), `rules-deep-research-falcon`, `term-deep-research-falcon`, `family-deep-research-falcon`, `gene-hypothesis-research` with falcon, and `fetch-research-artifacts`. The uvx-based `deep-research-falcon` and `module-*-deep-research-falcon` recipes are unaffected. `uv run` keeps the extra, but an exact sync (plain `uv sync`, or `just install`, which runs `uv sync --group dev`) removes it, so afterwards re-run `uv sync --group dev --extra edison`.
+
 This will create a file like `GENE-deep-research-perplexity.md`. You can also make your own notes in `genes/SPECIES/GENE/GENE-notes.md`.
 
 NEVER write your own content and name it `-deep-research-{provider}.md`. If deep research fails, document in `-notes.md` or `-deep-research-manual.md` instead.
+
+Preserve existing provider research and its artifacts verbatim. Do not manually edit
+them or rerun generation over them as part of routine curation. Generate missing
+research only; refresh existing output only when explicitly requested. Record
+corrections and disagreements in notes, `reference_review`, or `source_defects`.
 
 For worm, fly and yeast genes, also run `just mod-description-deep-research SPECIES GENE`. It writes the model organism database's hand-written gene description verbatim as `GENE-deep-research-<mod>.md` (`wormbase`, `flybase`, `sgd`). Other organisms are skipped: MGI's note summarises mutant phenotypes, and RGD, ZFIN and Xenbase have no hand-written text (see `projects/MOD_DESCRIPTIONS.md`). This is provider content, like an Affinage file, not your own. Treat it as an uncited, often out-of-date source: check its claims, record your verdict in that reference's `reference_review`, and record errors in its text as `source_defects` (see `docs/source_defects.md`).
 
@@ -279,7 +317,12 @@ in the corpus.
 **Decomposing precomposed "X involved in Y" terms.** When you MODIFY such a term to its genus X, say where Y
 went in `review.decomposed_into`: `gocam_associations` or `module_associations` (Y is a mechanism with a
 model), `in_core_functions` (Y is central to the gene), or `context_dropped: true` (Y is peripheral context or
-was itself the over-annotation). Do not encode Y as an annotation extension (X plus `part_of(Y)` restates the
+was itself the over-annotation). The replacement must be a claim you would `ACCEPT`: when the claim is
+non-core, keep the row `KEEP_AS_NON_CORE` on the precomposed term, or `MARK_AS_OVER_ANNOTATED` if GO has
+obsoleted it (a request to keep a retired class is not one GO can act on), and do not MODIFY it (the
+`decomposition_replacement_not_acceptable` check warns when the replacement sits on another row as non-core,
+over-annotated, too general or removed). Ordinary refinements of a general
+term are not decompositions and keep their own rule above. Do not encode Y as an annotation extension (X plus `part_of(Y)` restates the
 retired class), and do not split the term into two unrelated annotations. Modules model reusable mechanisms,
 not tissue or developmental contexts: do not create a module per Y. GO's `consider` is curator advice: check each half against the evidence before using it. Its
 `replaced_by` is an automated mapping, so if it is wrong for your gene, record the correct term and flag the
@@ -358,6 +401,29 @@ are not covered yet. For these five terms the policy is an exception to the
   term, `GO:0098554` for the ER, which is the more
   specific child of `GO:0005789`; brief or regulated recruitment stays at the root. See rule 7 in
   `projects/ORGANELLES.md`.
+
+### Cytoplasm: never a core location in a eukaryote
+
+`GO:0005737` cytoplasm includes every organelle, so in a eukaryote it says little more
+than "not nuclear, not extracellular". The policy is `projects/CYTOPLASM.md`:
+
+- **Eukaryotes.** Never `ACCEPT` a cytoplasm row or name cytoplasm in
+  `core_functions.locations`. A row is `TOO_GENERAL` when the review asserts a location GO
+  places under cytoplasm (cytosol, an organelle, a granule; not cytoskeleton, microtubule,
+  centrosome or ribosome). It is `MODIFY` only when the row's own evidence resolves the
+  location: diffuse staining or a high-speed supernatant is cytosol, while a
+  nuclear/cytoplasmic fractionation is not. Otherwise it is `KEEP_AS_NON_CORE`. A
+  propagated row (IBA, IEA, ISS, ISO, ...) stops at cytoplasm by construction, so it is
+  never `MODIFY`. Add the specific location as a `NEW` row on evidence of its own; never
+  propose a `NEW` cytoplasm row, or `MODIFY` another location to cytoplasm (correct a
+  wrong location laterally, to the term that is right).
+- **Prokaryotes.** Cytoplasm is the main localisation contrast and is informative: normal
+  rules, and never `TOO_GENERAL`.
+
+`just validate` warns (`cytoplasm_policy`, `src/ai_gene_review/validation/cytoplasm_policy.py`)
+on the eukaryotic `ACCEPT`, `NEW`, `MODIFY`-to-cytoplasm and core-location cases;
+`just cytoplasm-audit` lists every row the policy would change. Reviews merged before the
+policy are not retroactively defective.
 
 ### Do not overrule curators from incomplete evidence
 
@@ -573,6 +639,9 @@ action fits the verdict and that the target sits correctly in the family's PANTH
 (below the node for TOO_DEEP, NEEDS_PRUNING and LOSS_TOO_BROAD). PAINT prunes per
 annotation: a loss of a general term does not block a more specific term asserted at an
 ancestral node, so request each change separately.
+`just export-paint-change-requests` turns these rows into one Markdown change request per
+family in `reports/paint-change-requests/` (generated and git-ignored; do not commit), and
+fails if a family asks for incompatible changes to one PAINT row.
 
 ### Term-id validation: GOA ids are trusted, your `core_functions` ids are checked
 
@@ -591,6 +660,23 @@ Validation deliberately treats the two sources of GO term ids differently:
 
 Rule of thumb: machine-sourced ids are trusted (other deterministic steps guarantee they
 are real GOA terms); author-supplied ids are checked hard.
+
+**Neither check catches an obsolete id you wrote**, because the dynamic enums test branch
+*reachability* and a retired term is still reachable. `just validate` therefore warns
+(`obsolete_authored_term`,
+`src/ai_gene_review/validation/obsolete_authored_terms.py`) on every author-supplied GO
+id — a `NEW` row's term and its extensions, `core_functions`,
+`proposed_replacement_terms`, a `proposed_parent`, an isoform's
+`isoform_specific_terms` — that an offline signal marks obsolete; `just obsolete-term-audit`
+lists them. Detection combines the GO sqlite snapshot's `obsolete ` label prefix with the
+same prefix in the corpus' own `GENE-goa.tsv` files, which are refetched per gene and so
+catch obsoletions the snapshot has not picked up (this is how `GO:0098734` was found while
+CPT1C's own GOA file still carried the live label). **A hit is informative; a clean result
+proves nothing** — the two signals together caught four of eight known cases, and a
+*merged* id, which QuickGO resolves silently to a different term, is invisible to both. So
+check a replacement term against a live service when it matters, and do not read silence
+as confirmation. Do not repoint to GO's `replaced_by` without checking it against the gene:
+the mapping is automated and has been wrong here (see `genes/human/FYB1`).
 
 When a core activity has **no GO term yet** (e.g. in-situ holdases after GO:0051082 was
 obsoleted without a replacement), do not put an obsolete or ill-fitting id in
@@ -713,7 +799,9 @@ points to the wrong paper).
 The reference validator already catches the *mechanical* citation failures automatically: it
 verifies each cited reference's `title` matches the fetched record (a transposed/wrong PMID whose
 title no longer matches fails) and that every `supporting_text` is a **verbatim substring** of the
-cached publication (a quote from the wrong paper, or a paraphrased/invented quote, fails).
+cached publication (a quote from the wrong paper, or a paraphrased/invented quote, fails);
+for `PMID:` and `DOI:` sources the paper's cached title also counts, as a separate text a quote
+cannot run into the body from (`src/ai_gene_review/validation/title_matching.py`).
 A `supporting_text` value must contain actual verbatim source text. Editorial square
 brackets may clarify part of a real quotation; an empty string or a value consisting
 only of editorial commentary is not a quotation. Omit this optional field when no
@@ -783,7 +871,13 @@ apply to every UniProt quote, whatever it supports.
 
 Validation warns on all three (`uniprot_quote_unvetted_prediction`,
 `uniprot_quote_restating_field`, `uniprot_quote_existence_as_support`;
-`src/ai_gene_review/validation/uniprot_quote_source.py`).
+`src/ai_gene_review/validation/uniprot_quote_source.py`). A quote whose every
+matched line is a `DR   GO;` cross-reference (including `IEA:UniProtKB-SubCell`
+lines) is an **error** (`uniprot_quote_dr_go_only`), in gene reviews and in
+`just validate-quotes`: quote the `CC SUBCELLULAR LOCATION` or `FUNCTION` text
+behind it instead. Only `DR   InterPro`/`DR   PANTHER` lines, cited for an
+ACCEPT or NEW row or a core function, warn (`uniprot_quote_dr_family_only`);
+they remain fair support for family membership.
 
 **Record which section a UniProt quote comes from.** A UniProt quote's
 `supporting_text` item carries `record_section`, the section(s) of the record
@@ -824,6 +918,16 @@ This complements (does not replace) the existing `is_invalid` (retracted/replace
 reference has not been manually adjudicated. **Verify, don't trust**: confirm a PMID against PubMed (or
 anchor a claim to a checkable fact such as the GOA evidence code) before marking it `VERIFIED` — an
 LLM-generated deep-research summary asserting a citation is not sufficient.
+
+**`full_text_unavailable` on a `supported_by` entry selects a severity; it never skips the
+check.** The quote is always checked against `publications/`. If it is not found and the
+cached record is abstract-only (or has no body), that is a warning. If the cached record holds
+full text, the flag is stale. A quote found there gets a warning to remove the flag (cache
+refreshes create this case). A quote not found there is an error: quote the full text
+verbatim. A quote read from a PDF that cannot be cached belongs in `supporting_text_fulltext`.
+Errors that predate this rule are listed in `conf/full_text_flag_allowlist.yaml`, which only
+shrinks (`just full-text-flag-allowlist prune`;
+`src/ai_gene_review/validation/full_text_flag.py`).
 
 **Deleted duplicate PMIDs and conflicting findings:** Keep GOA's
 `original_reference_id`. Record a verified canonical identifier in

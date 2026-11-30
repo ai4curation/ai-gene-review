@@ -66,3 +66,30 @@ to REMOVE, and the SynGO query became a confirmed wrong-gene-product source defe
 - The SynGO source defects now request REPOINT to GRIN2A (UniProtKB:Q12879) rather than CHECK, since the full text was read.
 - PDZ-scaffold IPI rows from PMID:11937501 are MODIFY to GO:0030165 PDZ domain binding; CaMKII alpha rows (PMID:19453375, PMID:28130356) are MODIFY to GO:0019901 protein kinase binding. A third core function records the C-tail scaffolding role.
 - Location rows now quote the UniProt SUBCELLULAR LOCATION lines rather than the complex-membership sentence.
+
+## 2026-11-21 ORGANELLES peroxisome/lysosome batch 1
+
+- Lysosome (GO:0005764) IEA (SL-0158) and ISS rows both rest on mouse Q01097's curated Lysosome item
+  from PMID:31424425 (TMEM25/NR2B). Full text read via PMC6715386 (DOI 10.1172/JCI122599; PMC HTML,
+  not cached; no quotes taken from it). NR2B lysosome evidence there: overexpressed SEP-NR2B with
+  mCherry-TMEM25 colocalising with LAMP2 in HEK293 cells (Supplemental Figure 4C), presented as the
+  late endosome/lysosome compartment "where NR2B is degraded"; CHX-chase degradation assays.
+  Degradative cargo, not residence: both rows changed KEEP_AS_NON_CORE -> MARK_AS_OVER_ANNOTATED,
+  with a CHECK source defect against UniProt on the mouse item. This supersedes the earlier note that
+  the lysosome rows are KEEP_AS_NON_CORE. Late endosome rows (same donor) left for the endosome series.
+
+## 2026-11-24 ORGANELLES endosome batch 2
+
+- Late endosome (GO:0005770) IEA (SL-0152) and ISS rows rest on mouse Q01097's Late endosome item,
+  tagged ECO:0000269 to PMID:31424425, the same donor as the lysosome rows. Full text re-read in the
+  JCI HTML (DOI 10.1172/JCI122599; PMC6715386 was not reachable this time; not cached, no quotes
+  taken). NR2B compartment evidence: overexpressed mCherry-TMEM25 and SEP-NR2B with LAMP2 in HEK293
+  (Supplemental Figure 4C) and TMEM25/NR2B colocalisation in hippocampal neurons with no organelle
+  marker on NR2B (Supplemental Figure 4A); EEA1 and LAMP2 were applied to TMEM25 only. LAMP2 does not
+  resolve late endosome, the host is foreign and the protein overexpressed, and the authors frame the
+  compartment as where NR2B is degraded.
+- Both rows KEEP_AS_NON_CORE -> MARK_AS_OVER_ANNOTATED; a CHECK source defect on the Q01097 Late
+  endosome item was added on the ISS row. MODIFY to GO:0005768 was not taken: these are GRIN2B's only
+  endosome rows and the donor shows no unperturbed endosome pool. Leads for a future readable
+  endosome line (abstracts only, not cited in the review): PMID:15306643 and PMID:20427279 trace NR2B
+  postendocytic sorting with tail chimeras or motif mutants, which would not count as they stand.
