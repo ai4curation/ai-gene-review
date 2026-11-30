@@ -19,10 +19,16 @@
   `cellular bud neck` row because functional Chs1-YFP was observed at the
   yeast septum; kept the hyphal septum inference in suggested experiments
   because Chs1-YFP was not detectable in hyphae.
+- The early Au-Young/Robbins and Sudoh papers reported shorter 776-aa and
+  775-aa ORFs, whereas Q5A594 is 1026 aa and Lenardon et al. detected
+  Chs1-YFP at the predicted 116 kDa size for the current model. The older
+  papers still support the CHS1 locus and enzyme activity, but not the modern
+  entry's full sequence boundary.
 - Marked both `membrane` rows as too general now that the review keeps plasma
   membrane and cell septum, modified the InterPro2GO `hexosyltransferase
   activity` row to `chitin synthase activity`, and marked the EnsemblFungi
   actomyosin-ring contraction transfer as over-annotated for Candida because
   the C. albicans evidence stops at septal chitin synthesis.
-- Proposed `GO:0031671 primary cell septum biogenesis` as a new descendant of
-  the existing chitin-biosynthesis rows to capture CHS1's essential septal role.
+- Proposed `GO:0031671 primary cell septum biogenesis` to capture the structure
+  CHS1 builds, complementary to `GO:0006031` chitin biosynthetic process, which
+  captures the polymer it makes.
