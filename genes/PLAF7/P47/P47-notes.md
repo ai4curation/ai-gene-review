@@ -12,6 +12,15 @@ Deep-research status:
 - `just mod-description-deep-research PLAF7 P47` skipped PLAF7 because no MOD
   description provider is configured for this organism.
 
+Full-text refresh status:
+
+- `just fetch-gene PLAF7 P47` on 2026-11-30 found the P47 UniProt and GOA
+  caches up to date.
+- Force-refresh attempts for `PMID:25552553` and `PMID:31969456` reached PMC
+  XML records that restrict full-text download, then hit HTTP 403 on the PMC
+  HTML fallback for `PMC4321252` and `PMC7007573`; both local caches remain
+  abstract-only.
+
 ## Evidence summary
 
 - P47 was initially characterized as a Pfs48/45 paralog that is female-specific
@@ -43,8 +52,10 @@ Deep-research status:
   supports direct receptor binding: recombinant P47 was used to identify the
   Anopheles P47Rec midgut receptor, and P47Rec binds P47 with 17-32 nM affinity.
   The paper localizes P47Rec to the submicrovillar region rather than a
-  surface-exposed receptor, so `GO:0046789` is too specific; the review instead
-  records `host receptor binding` as a proposed molecular-function term.
+  surface-exposed receptor, so the local evidence does not establish when or
+  where a GPI-anchored parasite surface ligand engages this host receptor and
+  `GO:0046789` is too specific; the review instead records
+  `host receptor binding` as a proposed molecular-function term.
 
 ## Curation decisions
 
