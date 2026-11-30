@@ -31,7 +31,8 @@ on 2026-11-29, but the CAFA source reference should be checked.
 Bare GO:0005515 protein-binding rows were removed unless the row's evidence
 supported a more informative binding activity: E2F4/DP1 rows are refined to
 RNA polymerase II-specific DNA-binding transcription factor binding and PP2A
-rows are refined to protein phosphatase 2A binding. The remaining interaction
+B55alpha rows, including the PMID:38123684 p107/B55 NMR row, are refined to
+protein phosphatase 2A binding. The remaining interaction
 partners are informative in GOA WITH/FROM and often biologically real, but
 GO:0005515 itself is the generic protein-binding root covered by the
 protein-binding policy.
