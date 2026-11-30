@@ -23,6 +23,10 @@ Deep-research status:
   reported staining of intact infected erythrocytes by anti-CBP antibodies, and
   showed that CBP2-loop peptide binds CX3CL1 and inhibits infected-erythrocyte
   adhesion to immobilized CX3CL1.
+- Sleebs et al. 2014 has full text in the local cache. It epitope-tagged the
+  then-uncharacterized Hyp8/GEXP07 protein and independently placed it at
+  SBP1-containing Maurer's clefts before the later CBP2 surface-localization
+  report.
 - Saxena et al. 2019 is abstract-only in the local cache. Its abstract reports
   in-vitro ATP, nucleic-acid, and PfSBP1 binding by the recombinant
   cytoplasmic domain of CBP2.
@@ -42,12 +46,14 @@ Deep-research status:
 - Mark both `GO:0020002` host cell plasma membrane rows as over-annotated:
   the 2016 surface-antibody data suggest some cell-surface exposure, but the
   2020 full-length GEXP07-GFP paper did not detect a red-cell-membrane pool.
-- Modify the CX3CL1 `GO:0005515` row to `GO:0019955` cytokine binding and
+- Modify the CX3CL1 `GO:0005515` row to `GO:0019960` C-X3-C chemokine binding and
   remove the SBP1 and MAHRP1 bare protein-binding rows under the generic
   protein-binding policy.
-- Keep ATP and nucleic-acid binding as non-core in-vitro activities of the
-  recombinant cytoplasmic domain until they are connected to the MAHRP1/GEXP10
-  PfEMP1-loading hub in parasites.
+- Keep ATP binding as a non-core in-vitro activity of the recombinant
+  cytoplasmic domain until it is connected to the MAHRP1/GEXP10 PfEMP1-loading
+  hub in parasites. Mark nucleic-acid binding as over-annotated because the
+  activity is also in vitro and its cytoplasmic-domain location in an enucleate
+  host erythrocyte makes it less plausible as a genuine secondary activity.
 - Modify the two generic process rows to proposed terms for PfEMP1 delivery to
   the host cell plasma membrane and Maurer's-cleft organization.
 
