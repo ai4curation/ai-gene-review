@@ -17,4 +17,4 @@ Deep research could not be generated in this checkout: `just deep-research-falco
 
 - Core molecular activity: SMARCB1 is a noncatalytic SWI/SNF-family subunit that contributes to ATP-dependent chromatin remodeling through cBAF, pBAF, esBAF and neural BAF assemblies; its conserved C terminus contacts the nucleosome acidic patch and its N-terminal winged-helix domain binds DNA.
 - Core complex and location: SMARCB1 acts in nuclear chromatin as a stable BAF-family chromatin-remodeling subunit. Nucleolus/Pol I, viral-integrase/Tat and pathway-specific transcriptional effects are kept as non-core.
-- Propagation pruning: the fungal RSC-type complex term does not apply to human SMARCB1/PBAF despite the older phrase "human Rsc"; more specific human BAF-family complex rows capture the true human complexes.
+- Propagation pruning: the fungal Sfh1 PAINT IBD row for RSC-type complex membership should not propagate to human SMARCB1, but the ComplexPortal NAS row for the mammalian PBAF/RSC-type complex is valid because GO:0016586 covers human PBAF as well as fungal RSC.
