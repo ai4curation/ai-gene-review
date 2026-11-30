@@ -116,9 +116,15 @@ glutathione transferase is unresolved.
 - `just fetch-gene yeast GTT3 --force` still found the same five GOA rows: one
   `GO:0016020` IBA, one UniProt-SubCell nuclear-membrane IEA, one SGD
   nuclear-periphery HDA, and the two explicit ND annotations for MF and BP. The
-  only deterministic source changes were a refreshed UniProt date, a refreshed
-  UniProt-SubCell annotation date, and supporting-entity backfill on the IBA and
-  UniProt-SubCell rows.
+  deterministic source changes were a refreshed UniProt date, a refreshed
+  UniProt-SubCell annotation date, supporting-entity backfill on the IBA and
+  UniProt-SubCell rows, and — the substantive one — three new domain
+  cross-references on P39996: `IPR060437`/`PF27945` (GTT3_N) and
+  `IPR063760`/`PF30540` (GTT3_C), alongside the pre-existing `IPR038872`
+  (Put_GTT3). None of the three is a thioredoxin-fold glutathione-S-transferase
+  signature, and the record still matches no GST-family Pfam or InterPro entry,
+  so the refresh strengthens rather than weakens the case for keeping the
+  molecular-function ND. It added no molecular-function assertion.
 - The current cached PAINT export for PTHR41807 contains one IBD row:
   `PANTHER:PTN002223105` transfers `GO:0016020 membrane` from
   `CGD:CAL0000194149`. This is a safe transfer to Gtt3's two-transmembrane-helix
