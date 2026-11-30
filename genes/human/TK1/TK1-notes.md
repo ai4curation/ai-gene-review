@@ -31,10 +31,12 @@ supports keeping homotetramerization as a non-core regulatory/assembly process.
 
 The five thymidine kinase activity rows all describe the core molecular function and
 are accepted. The PANTHER dTMP salvage IBA from PTN000154158 is also accepted because
-it names the direct process made by the TK1 reaction. The generic `thymidine metabolic
-process` row is true but too general beside dTMP salvage. The `thymidine biosynthetic
-process` row has the direction backwards and is modified to dTMP salvage because TK1
-consumes free thymidine to make dTMP.
+it names the direct process made by the TK1 reaction. The generic `nucleobase-containing
+compound metabolic process` row is true but too general beside dTMP salvage. The
+`thymidine metabolic process` row is accepted because it directly names metabolism of
+TK1's nucleoside substrate. The `thymidine biosynthetic process` row has the direction
+backwards and is modified to dTMP salvage because TK1 consumes free thymidine to make
+dTMP.
 
 The Reactome cytosol row is accepted; the UniProt cytoplasm mapping is true but too
 general, and the GO_REF:0000108 nucleus inference is removed because it is generated
