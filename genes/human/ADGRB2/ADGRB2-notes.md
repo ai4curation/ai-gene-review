@@ -1,0 +1,13 @@
+# ADGRB2 notes
+
+## 2026-11-30 manual family review
+
+ADGRB2 was selected from the A-F human unreviewed lane as the only human Swiss-Prot member of PANTHER:PTHR10239 lacking a gene review. The cached PANTHER inventory contains three human members: ADGRB2 in `PTHR10239:SF32`, ISM1 in `SF30`, and ISM2 in `SF28`. ISM1 and ISM2 already had reviews on `origin/main`, so this PR cross-checks them through a new `interpro/panther/PTHR10239/PTHR10239-review.yaml` without editing their legacy reviews.
+
+Deep-research automation was not available in this checkout. `just deep-research-falcon human ADGRB2 --fallback perplexity-lite` exposed only a `claude_code` provider, and `just deep-research-claude-code human ADGRB2` failed with a Claude login error. I therefore reviewed the cached UniProt, GOA, PANTHER/PAINT slice, and primary publication caches manually rather than creating a fake provider file.
+
+`PMID:28891236` is the key full-text human ADGRB2 paper: it shows that cleavage-mimetic BAI2/ADGRB2 is a plasma-membrane adhesion GPCR whose C-terminal fragment signals through heterotrimeric G proteins, co-immunoprecipitates with Gαz, activates NFAT luciferase through Gβγ and calcium influx, and interacts with endophilin A1/SH3GL2. `PMID:20367554` is abstract-only but supports the earlier observation that BAI2 is proteolytically processed and that its C-terminal GPS fragment can activate NFAT signaling. `PMID:15203201` is abstract-only and was used only for the historical adhesion-GPCR repertoire claim. `PMID:25326458` is full text but does not name ADGRB2 in the cached article body; UniProt appears to have curated its secreted/CSF glycopeptide claim from a supplemental table not present in the cache, so extracellular region is kept as non-core and cross-supported by the UniProt curated SUBCELLULAR LOCATION line.
+
+The PANTHER family is heterogeneous. PTN000244280 correctly carries GPCR activity and GPCR signaling for the ADGR adhesion-GPCR branch. PTN002279899 correctly carries plasma membrane for the same broad adhesion-GPCR branch. PTN002567014 is an ISM1-specific anti-angiogenesis IBD and should not be projected to ADGRB2 from the old BAI/angiogenesis-inhibitor name. PTN002634687 is an ADGRB2-branch peripheral nervous system development IBD seeded by mouse Adgrb2; the human review keeps it as non-core because the cached ADGRB2 literature establishes receptor signaling, not a defined human PNS developmental mechanism.
+
+The family does not form a single module with at least two substantive mechanistic parts. ADGRB2 is an orphan receptor with an unknown native ligand, whereas ISM1 and ISM2 are secreted proteins with different cell-surface partners and no shared GO-CAM process in `gocams/index.tsv`.
