@@ -27,6 +27,8 @@ The value-loss buckets are heuristic triage strata: a same-gene downstream BP ma
 
 ## Global Count Composition
 
+Global exact QuickGO rows were downloaded at 2026-11-29T06:18:18+00:00.
+
 | Evidence bucket | Global rows | Share |
 | --- | --- | --- |
 | IEA | 477,178 | 98.26% |
@@ -74,7 +76,7 @@ This puts 119 bucket-retained GEF rows in scope for staying in a family switch p
 | ARF | gap | 2 | 2 | 0 | regulation: 2 |
 | Rab | gdi | 1 | 1 | 0 | base: 1 |
 
-Rab/ARF trafficking-cycle rows in this stratum include 3 retained GDI rows (human `CHM`, human `GDI1`) and 2 retained ARF GAP rows (DROME `Git`). GDP extraction or GTP hydrolysis in trafficking can complete or recycle a route rather than oppose the route, so these rows need target-process inspection before any negative-regulation rewrite.
+Rab/ARF trafficking-cycle rows in this stratum include 3 retained GDI rows on Rab-cycle genes (human `CHM`, human `GDI1`; target-family split Rab: 1, small_GTPase: 2) and 2 retained ARF GAP rows (DROME `Git`). All GDI rows in the stratum today are therefore Rab-cycle rows. GDP extraction or GTP hydrolysis in trafficking can complete or recycle a route rather than oppose the route, so these rows need target-process inspection before any negative-regulation rewrite. The RhoGDI case, human ARHGDIB/RhoGDI2, is outside this stratum only because role priority routes it to `gtpase`; RhoGDI sequestration opposes Rho signaling, making negative regulation the right sign.
 
 | GAP/GDI stratum | Rows |
 | --- | --- |
@@ -179,8 +181,9 @@ Up to 3 rows are shown per likely-unique bucket, deduped by gene inside each buc
 
 > We have now run a local same-gene value-loss pass for the exact
 > `GO:0007264` target set and the `GO:0051056` regulation descendants. The
-> global direct QuickGO footprint was 485,615 exact
-> non-NOT rows across 33 target terms; the
+> global direct QuickGO footprint downloaded at 2026-11-29T06:18:18+00:00
+> was 485,615 exact non-NOT rows across
+> 33 target terms; the
 > repo-side reviewed sample now has
 > 404 existing target rows plus
 > 18 `NEW` target-branch proposals. In that sample,
@@ -209,9 +212,14 @@ Up to 3 rows are shown per likely-unique bucket, deduped by gene inside each buc
 > touch 56 retained GAP/GDI rows. That
 > GAP/GDI figure is a triage maximum rather than a direct sign rewrite:
 > Rab/ARF trafficking-cycle rows can complete or recycle a route rather than
-> oppose it, the same-gene GEF/GAP/GDI role calls are family-agnostic, and
-> role priority currently routes ARHGDIB/RhoGDI2 to `gtpase` rather than to
-> this stratum. For GAPs/GDIs,
+> oppose it, all 3 retained GDI rows in this
+> stratum are Rab-cycle rows (human `CHM`, human `GDI1`;
+> target-family split:
+> Rab: 1, small_GTPase: 2), and the
+> same-gene GEF/GAP/GDI role calls are family-agnostic. The RhoGDI case,
+> human ARHGDIB/RhoGDI2, is outside this stratum only because role priority
+> routes it to `gtpase`; RhoGDI sequestration opposes Rho signaling, so
+> negative regulation of Rho signaling is the right sign. For GAPs/GDIs,
 > 45 of those rows already have an explicit or
 > likely same-gene downstream BP candidate, while
 > 11 are in the likely-unique buckets,

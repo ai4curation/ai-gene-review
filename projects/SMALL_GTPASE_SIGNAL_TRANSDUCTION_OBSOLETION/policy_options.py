@@ -452,6 +452,9 @@ def make_summary() -> dict[str, object]:
                 and row["value_loss_bucket"] == "target_branch_refinement"
             ),
             "gdi_retained_rows": len(gdi_rows),
+            "gdi_retained_rows_by_family": dict(
+                sorted(Counter(row["term_family"] for row in gdi_rows).items())
+            ),
             "arf_gap_retained_rows": len(arf_gap_rows),
             "non_gef_terminator_retained_rows": sum(
                 1
@@ -520,6 +523,7 @@ def make_summary() -> dict[str, object]:
             "quickgo_counts_by_term.tsv",
         ],
         "global_exact_rows": quickgo_total,
+        "global_downloaded_at": inventory_summary["downloaded_at"],
         "target_term_count": len(target_terms),
         "global_rows_by_evidence_bucket": global_evidence_rows,
         "global_rows_by_role": global_role_rows,
@@ -612,8 +616,10 @@ def render_markdown(summary: dict[str, object]) -> str:
     traffic_caution_parts = []
     if option_a["gdi_retained_rows"]:
         traffic_caution_parts.append(
-            f"{option_a['gdi_retained_rows']} retained GDI rows "
-            f"({format_gene_list(option_a['retained_gdi_rows'])})"
+            f"{option_a['gdi_retained_rows']} retained GDI rows on Rab-cycle "
+            f"genes ({format_gene_list(option_a['retained_gdi_rows'])}; "
+            "target-family split "
+            f"{format_count_map(option_a['gdi_retained_rows_by_family'])})"
         )
     if option_a["arf_gap_retained_rows"]:
         traffic_caution_parts.append(
@@ -648,8 +654,9 @@ def render_markdown(summary: dict[str, object]) -> str:
     comment = f"""\
 > We have now run a local same-gene value-loss pass for the exact
 > `GO:0007264` target set and the `GO:0051056` regulation descendants. The
-> global direct QuickGO footprint was {summary["global_exact_rows"]:,} exact
-> non-NOT rows across {summary["target_term_count"]} target terms; the
+> global direct QuickGO footprint downloaded at {summary["global_downloaded_at"]}
+> was {summary["global_exact_rows"]:,} exact non-NOT rows across
+> {summary["target_term_count"]} target terms; the
 > repo-side reviewed sample now has
 > {local["existing_target_rows"]} existing target rows plus
 > {local["new_target_proposals"]} `NEW` target-branch proposals. In that sample,
@@ -678,9 +685,14 @@ def render_markdown(summary: dict[str, object]) -> str:
 > touch {option_a["gap_gdi_retained_rows"]} retained GAP/GDI rows. That
 > GAP/GDI figure is a triage maximum rather than a direct sign rewrite:
 > Rab/ARF trafficking-cycle rows can complete or recycle a route rather than
-> oppose it, the same-gene GEF/GAP/GDI role calls are family-agnostic, and
-> role priority currently routes ARHGDIB/RhoGDI2 to `gtpase` rather than to
-> this stratum. For GAPs/GDIs,
+> oppose it, all {option_a["gdi_retained_rows"]} retained GDI rows in this
+> stratum are Rab-cycle rows ({format_gene_list(option_a["retained_gdi_rows"])};
+> target-family split:
+> {format_count_map(option_a["gdi_retained_rows_by_family"])}), and the
+> same-gene GEF/GAP/GDI role calls are family-agnostic. The RhoGDI case,
+> human ARHGDIB/RhoGDI2, is outside this stratum only because role priority
+> routes it to `gtpase`; RhoGDI sequestration opposes Rho signaling, so
+> negative regulation of Rho signaling is the right sign. For GAPs/GDIs,
 > {option_a["gap_gdi_covered_rows"]} of those rows already have an explicit or
 > likely same-gene downstream BP candidate, while
 > {option_a["gap_gdi_likely_unique_rows"]} are in the likely-unique buckets,
@@ -769,6 +781,11 @@ def render_markdown(summary: dict[str, object]) -> str:
         ),
         "",
         "## Global Count Composition",
+        "",
+        (
+            f"Global exact QuickGO rows were downloaded at "
+            f"{summary['global_downloaded_at']}."
+        ),
         "",
         md_table(
             ["Evidence bucket", "Global rows", "Share"],
@@ -879,10 +896,14 @@ def render_markdown(summary: dict[str, object]) -> str:
         "",
         (
             f"Rab/ARF trafficking-cycle rows in this stratum include "
-            f"{traffic_caution}. GDP extraction or GTP hydrolysis in trafficking "
-            "can complete or recycle a route rather than oppose the route, so "
-            "these rows need target-process inspection before any negative-"
-            "regulation rewrite."
+            f"{traffic_caution}. All GDI rows in the stratum today are "
+            "therefore Rab-cycle rows. GDP extraction or GTP hydrolysis in "
+            "trafficking can complete or recycle a route rather than oppose "
+            "the route, so these rows need target-process inspection before "
+            "any negative-regulation rewrite. The RhoGDI case, human "
+            "ARHGDIB/RhoGDI2, is outside this stratum only because role "
+            "priority routes it to `gtpase`; RhoGDI sequestration opposes "
+            "Rho signaling, making negative regulation the right sign."
         ),
         "",
         md_table(
