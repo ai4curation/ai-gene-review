@@ -19,7 +19,7 @@ from aigr_benchmark.build import (
 from aigr_benchmark.checks import report_markdown, run_checks, validate_schema
 from aigr_benchmark.importers import peptalk as peptalk_importer
 from aigr_benchmark.importers import probes as probes_importer
-from aigr_benchmark.knowledge import measure_items
+from aigr_benchmark.knowledge import check_spec_paths, measure_items
 from aigr_benchmark.importers import reviews as reviews_importer
 from aigr_benchmark.predictions import (
     Verdicts,
@@ -110,8 +110,15 @@ def measure_cmd(
     benchmark_file: Annotated[Path, typer.Argument(help="Benchmark YAML, rewritten in place.")],
     probes: Annotated[
         Optional[list[Path]],
-        typer.Option("--probes", help="ExposureProbe files (.jsonl or ProbeSet .yaml; repeatable)."),
+        typer.Option(
+            "--probes",
+            help="ExposureProbe files (.jsonl or ProbeSet .yaml; repeatable). "
+            "Default: every <benchmark folder>/probes/*.jsonl.",
+        ),
     ] = None,
+    no_probes: Annotated[
+        bool, typer.Option("--no-probes", help="Read no probe files and clear recorded exposure.")
+    ] = False,
     literature: Annotated[
         bool, typer.Option(help="Count papers about each protein (NCBI gene2pubmed, PubMed dates).")
     ] = True,
@@ -124,11 +131,14 @@ def measure_cmd(
 
     Targets, decoys and splits are not redrawn, so predictions and scores stay valid.
     """
+    if no_probes and probes:
+        raise typer.BadParameter("give --probes or --no-probes, not both")
+    paths = [] if no_probes else probes or sorted((benchmark_file.parent / "probes").glob("*.jsonl"))
     benchmark = load_yaml(benchmark_file)
+    check_spec_paths(benchmark["spec"])
     ctx, _ = load_context(benchmark["spec"], cache)
-    measure_items(
-        ctx, benchmark["spec"], benchmark["items"], literature, uniprot, read_probes(probes or [])
-    )
+    measure_items(ctx, benchmark["spec"], benchmark["items"], literature, uniprot, read_probes(paths))
+    typer.echo(f"read {len(paths)} probe file(s){': ' if paths else ''}{', '.join(map(str, paths))}")
     benchmark["sources"] = merge_sources(benchmark.get("sources") or [], measure_sources(ctx))
     require_valid(benchmark, "Benchmark", benchmark_file)
     dump_yaml(benchmark, benchmark_file)

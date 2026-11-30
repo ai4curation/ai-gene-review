@@ -728,11 +728,16 @@ def gene2pubmed(ids: Iterable[str], cache: Path) -> dict[str, list[str]]:
             timeout=300,
         )
         response.raise_for_status()
-        found: dict[str, list[str]] = {g: [] for g in chunk}
+        found: dict[str, list[str]] = {}
         for linkset in response.json().get("linksets", []):
             gene = str(linkset["ids"][0])
-            for db in linkset.get("linksetdbs", []):
-                found[gene] = sorted(str(p) for p in db.get("links", []))
+            found[gene] = sorted(
+                str(p) for db in linkset.get("linksetdbs", []) for p in db.get("links", [])
+            )
+        absent = sorted(set(chunk) - set(found))
+        if absent:
+            # Caching these as "no papers" would make a partial response permanent.
+            raise ValueError(f"elink returned no linkset for Gene ids {absent}")
         for gene, pmids in found.items():
             (folder / f"{gene}.json").write_text(json.dumps(pmids))
     return {g: json.loads((folder / f"{g}.json").read_text()) for g in wanted}

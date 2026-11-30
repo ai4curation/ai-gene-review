@@ -45,7 +45,12 @@ The class is `BenchmarkSpec` in `packages/aigr-benchmark/src/aigr_benchmark/sche
   - {measure: target.prior_knowledge.predicted.iba.relation, operator: EQUALS, value: NONE}
   - {measure: target.prior_knowledge.homolog.level, operator: NOT_IN, values: [SUBFAMILY]}
   - {measure: item.prior_knowledge.literature.cutoffs.n_papers_before_cutoff, operator: EQUALS, value: '0', predictor: <name>}
+  - {measure: item.prior_knowledge.literature.n_papers_undated, operator: EQUALS, value: '0'}
   ```
+
+  Keep the undated condition beside any "no paper before the cutoff"
+  condition: an undated paper is not counted before the cutoff. Measure paths
+  are checked against the schema, so a misspelt path stops the build.
 
   A filter on a per-predictor measure must name the `predictor`, and that
   predictor needs a `model_training_cutoff`. Filters can empty a draw: report

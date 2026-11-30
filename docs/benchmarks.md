@@ -84,8 +84,10 @@ just validate-benchmarks
 
 `build` measures every target's prior knowledge (below). To remeasure a
 committed benchmark without redrawing it, for example after adding identity
-probes, run `just benchmark-measure benchmarks/<id>/<id>.yaml [--probes FILE ...]`
-and then `benchmark-check` and `benchmark-score` again. Targets, decoys and
+probes, run `just benchmark-measure benchmarks/<id>/<id>.yaml` and then
+`benchmark-check` and `benchmark-score` again. `measure` reads every
+`probes/*.jsonl` beside the benchmark unless `--probes` names other files;
+`--no-probes` clears the recorded exposure. Targets, decoys and
 splits are untouched, so predictions and overall scores stay valid.
 
 GO release files and UniProt responses are cached in `.cache/benchmark/`
@@ -223,7 +225,11 @@ item (`item.prior_knowledge.n_experimental_terms`), with an operator (`EQUALS`,
 per-predictor list (`literature.cutoffs`, `exposure`) reads the record of the
 condition's `predictor`, or, in a score report, of the predictor being scored.
 A predictor with no record (no stated cutoff, no probe) gives no value, so
-the condition is false.
+the condition is false. Every path in `stratify_by`, `strata` and
+`target_filters` is checked against the schema when the spec is used, so a
+misspelt path is an error rather than a stratum of unknowns. An undated paper
+is not counted before any cutoff, so pair a `n_papers_before_cutoff` condition
+with `literature.n_papers_undated` equal to 0, as the example strata do.
 
 - `target_filters` in the spec restricts the draw: candidates are measured in
   seeded random order and accepted until the size and quotas are met, keeping
@@ -250,7 +256,7 @@ convert it and remeasure:
 ```bash
 just benchmark-import benchmarks/<id>/<id>.yaml runs/function.jsonl --from peptalk-function \
     -o benchmarks/<id>/probes/identity-peptalk-<model>.jsonl [--id-map key.yaml]
-just benchmark-measure benchmarks/<id>/<id>.yaml --probes benchmarks/<id>/probes/identity-peptalk-<model>.jsonl
+just benchmark-measure benchmarks/<id>/<id>.yaml    # reads benchmarks/<id>/probes/*.jsonl
 ```
 
 `--id-map` maps opaque probe sequence ids to item ids (a top-level `probes`
@@ -332,6 +338,13 @@ under `probes/`; `just validate-benchmarks` checks them as `ProbeSet`.
   in today's comments, assuming that text, once added, stays. A label that was
   in the comments at baseline and has since been removed is missed. DR GO
   lines are read from the current entry only.
+- E2 (subfamily homolog) needs a PANTHER subfamily on the protein's UniProt
+  entry. A protein that UniProt assigns only to a family can reach M3 at most.
+- Exposure is per predictor name. A probe run through peptalk records
+  `peptalk:<model>`, so it does not stratify another predictor that wraps the
+  same model (cafa3-mfo-nk's `rawsci:*` predictors). That is deliberate: recall
+  depends on the prompt and harness as well as the model. Probe the predictor
+  as it is run to stratify its scores by exposure.
 - Identity recall matches the answer against today's UniProt name and gene
   symbol. "Fructokinase" for "Probable fructokinase-5" is `FAMILY`, not
   `EXACT`, so `EXACT` undercounts.

@@ -30,6 +30,9 @@ these, by the rules in :func:`grade_difficulty` and
 
 from __future__ import annotations
 
+import copy
+import functools
+import json
 import re
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -181,7 +184,7 @@ def predicted(ctx: Context, protein: str, target: str) -> dict[str, Any]:
     ranked = sorted(
         matches, key=lambda m: (-RELATION_RANK[m["relation"]], -m.get("similarity", 0.0))
     )
-    out["best"] = dict(ranked[0])
+    out["best"] = copy.deepcopy(ranked[0])  # no shared nodes, so no YAML aliases
     return out
 
 
@@ -518,16 +521,17 @@ def measure_items(
     items: list[dict],
     literature: bool = True,
     uniprot: bool = True,
-    probes: Iterable[dict] = (),
+    probes: Iterable[dict] | None = None,
 ) -> None:
     """Measure prior knowledge on every target and item, in place.
 
     ``literature`` fetches gene2pubmed links and PubMed dates; ``uniprot``
     reads the current UniProt entry (and UniSave, for labels found in its
-    comments). Both use the context's cache.
+    comments). Both use the context's cache. ``probes`` replaces each item's
+    exposure records; when it is None, recorded exposure is kept.
     """
     ctx.prepare_homologs([i["protein"] for i in items])
-    exposure = exposure_records(probes)
+    exposure = None if probes is None else exposure_records(probes)
     if literature:
         genes, pmids, dates = papers(items, ctx.cache)
     for item in items:
@@ -545,8 +549,13 @@ def measure_items(
             pk["literature"] = item_literature(
                 pmids.get(accession, []), dates, genes.get(accession, []), spec
             )
-        if exposure.get(item["id"]):
-            pk["exposure"] = exposure[item["id"]]
+        kept = (
+            (item.get("prior_knowledge") or {}).get("exposure")
+            if exposure is None
+            else exposure.get(item["id"])
+        )
+        if kept:
+            pk["exposure"] = kept
         item["prior_knowledge"] = pk
         summarise_item(item)
 
@@ -587,13 +596,82 @@ def resolve(path: str, target: dict, item: dict, predictor: str | None = None) -
     return value
 
 
+JSON_SCHEMA = Path(__file__).resolve().parent / "schema" / "benchmark.schema.json"
+ROOT_CLASSES = {"target": "TargetAnnotation", "item": "BenchmarkItem"}
+
+
+@functools.cache
+def schema_defs() -> dict[str, Any]:
+    """Class definitions of the bundled JSON Schema."""
+    return json.loads(JSON_SCHEMA.read_text())["$defs"]
+
+
+def _ref(prop: dict) -> tuple[str | None, bool]:
+    """(class referenced by a property, whether it is a list), from its JSON Schema."""
+    options = prop.get("anyOf", [prop])
+    for option in options:
+        target = option.get("items", option)
+        if "$ref" in target:
+            return target["$ref"].rsplit("/", 1)[1], option.get("type") == "array" or "items" in option
+    return None, False
+
+
+@functools.cache
+def path_shape(path: str) -> tuple[bool, bool]:
+    """Check a measure path against the schema: (passes a per-predictor list, ends at a scalar).
+
+    Raises ValueError for a path that names no slot, so a typo in a spec's
+    filters or strata fails instead of matching nothing.
+
+    >>> path_shape("target.prior_knowledge.literature.cutoffs.before_cutoff")
+    (True, True)
+    >>> path_shape("target.difficulty")
+    (False, True)
+    >>> path_shape("target.prior_knowledge.homolog.levle")
+    Traceback (most recent call last):
+    ...
+    ValueError: measure path 'target.prior_knowledge.homolog.levle': HomologKnowledge has no slot 'levle'
+    """
+    root, *parts = path.split(".")
+    if root not in ROOT_CLASSES or not parts:
+        raise ValueError(f"measure path {path!r} must start with target. or item. and name a slot")
+    defs = schema_defs()
+    cls: str | None = ROOT_CLASSES[root]
+    keyed = False
+    for part in parts:
+        if cls is None:
+            raise ValueError(f"measure path {path!r}: {part!r} is below a scalar")
+        props = defs[cls].get("properties", {})
+        if part not in props:
+            raise ValueError(f"measure path {path!r}: {cls} has no slot {part!r}")
+        cls, is_list = _ref(props[part])
+        if cls and "properties" not in defs[cls]:
+            cls = None  # an enum: a scalar value
+        if cls and is_list:
+            if "predictor" not in defs[cls].get("properties", {}):
+                raise ValueError(f"measure path {path!r}: {part!r} is a list not keyed by predictor")
+            keyed = True
+    if cls is not None:
+        raise ValueError(f"measure path {path!r} ends at a {cls}; name one of its slots")
+    return keyed, True
+
+
 def per_predictor(path: str) -> bool:
     """Does a measure path pass through a per-predictor list?
 
     >>> per_predictor("target.prior_knowledge.literature.cutoffs.before_cutoff"), per_predictor("target.difficulty")
     (True, False)
     """
-    return ".cutoffs." in path or ".exposure." in path
+    return path_shape(path)[0]
+
+
+def check_spec_paths(spec: dict) -> None:
+    """Raise ValueError if any stratify_by, strata or target_filters path names no slot."""
+    paths = list(stratify_by(spec))
+    paths += [c["measure"] for s in spec.get("strata") or [] for c in s["conditions"]]
+    paths += [c["measure"] for c in spec.get("target_filters") or []]
+    for path in paths:
+        path_shape(path)
 
 
 def as_text(value: Any) -> str:
@@ -679,6 +757,7 @@ def stratum_counts(benchmark: dict) -> list[dict]:
     as ``path[predictor]``.
     """
     spec = benchmark["spec"]
+    check_spec_paths(spec)
     pairs = [(item, t) for item in benchmark["items"] for t in item["target_annotations"]]
     rows = []
     for path in stratify_by(spec):

@@ -27,7 +27,12 @@ from aigr_benchmark.checks import (
     novelty,
     review_actions,
 )
-from aigr_benchmark.knowledge import in_stratum, measure_items, summarise_item
+from aigr_benchmark.knowledge import (
+    check_spec_paths,
+    in_stratum,
+    measure_items,
+    summarise_item,
+)
 from aigr_benchmark.sources import (
     ASPECT_ROOTS,
     CAFA_EVIDENCE,
@@ -632,6 +637,11 @@ def build_goa_filtered(
     ``FILTER_CHUNK`` at a time; targets failing a filter are dropped, and items
     are accepted in order until each quota and the size are met.
     """
+    check_spec_paths(spec)
+    filters = [c["measure"] for c in spec.get("target_filters") or []]
+    # Fetch papers and UniProt text while scanning only when a filter reads them.
+    scan_literature = any(".literature." in m for m in filters)
+    scan_uniprot = any(".text." in m for m in filters)
     accepted: dict[str, dict] = {}
 
     def fill(pool: list[str], rows: dict[str, list[Annotation]], count: int) -> None:
@@ -654,7 +664,7 @@ def build_goa_filtered(
                 for protein in chunk
             ]
             add_reference_dates(items, cache)
-            measure_items(ctx, spec, items)
+            measure_items(ctx, spec, items, scan_literature, scan_uniprot)
             for item in filter_items(spec, items):
                 if taken < count:
                     accepted[item["protein"]] = item
@@ -672,9 +682,8 @@ def build_goa_filtered(
         )
     fill(sorted(candidates), candidates, spec["size"] - len(accepted))
     items = [accepted[p] for p in sorted(accepted)]
-    benchmark = finish(spec, ctx, sources, items, cache, rng)
-    benchmark["items"] = filter_items(spec, benchmark["items"])
-    return benchmark
+    # finish remeasures with every route; the accepted targets' filtered measures do not change.
+    return finish(spec, ctx, sources, items, cache, rng)
 
 
 def review_targets(ctx: Context, spec: dict, review: dict, path: Path) -> list[dict]:
@@ -754,6 +763,7 @@ def build_from_reviews(
             )
     items = items[: spec["size"]]
     if spec.get("target_filters"):
+        check_spec_paths(spec)
         add_reference_dates(items, cache)
         measure_items(ctx, spec, items)
         items = filter_items(spec, items)

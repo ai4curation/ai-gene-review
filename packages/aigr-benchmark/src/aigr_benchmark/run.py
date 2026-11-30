@@ -26,7 +26,13 @@ from typing import Any
 import yaml
 
 from aigr_benchmark.checks import Context
-from aigr_benchmark.knowledge import as_text, in_stratum, resolve, stratify_by
+from aigr_benchmark.knowledge import (
+    as_text,
+    check_spec_paths,
+    in_stratum,
+    resolve,
+    stratify_by,
+)
 from aigr_benchmark.predictions import (
     SHUFFLED,
     Verdicts,
@@ -204,6 +210,7 @@ def stratum_scores(benchmark: dict, verdicts: Verdicts) -> list[dict]:
     cutoff, exposure) are read for the predictor being scored, so a target can
     sit in different strata for different predictors.
     """
+    check_spec_paths(benchmark["spec"])
     tallies: dict[tuple[str, str, str, str, str], Counter] = {}
     for condition, predictor in sorted({(c, p) for c, p, _, _ in verdicts}):
         shuffled_asked = any(

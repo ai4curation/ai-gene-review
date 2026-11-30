@@ -1057,3 +1057,43 @@ def test_build_with_target_filters(ctx: Context, tmp_path: Path, monkeypatch) ->
     assert proteins == ["UniProtKB:P1", "UniProtKB:P5"]
     assert all(i["prior_knowledge"]["n_targets"] == len(i["target_annotations"]) for i in benchmark["items"])
     assert validate_schema(benchmark, "Benchmark") == []
+
+
+def test_remeasure_keeps_exposure_unless_probes_are_given(ctx: Context, tmp_path: Path) -> None:
+    benchmark = toy_benchmark(ctx, tmp_path)
+    item = benchmark["items"][0]
+    record = {"item_id": item["id"], "predictor": "p", "condition": "blind", "identity_recall": "EXACT"}
+    knowledge.measure_items(ctx, SPEC, benchmark["items"], False, False, probes=[record])
+    assert item["prior_knowledge"]["exposure"][0]["identity_recall"] == "EXACT"
+    knowledge.measure_items(ctx, SPEC, benchmark["items"], False, False)
+    assert item["prior_knowledge"]["exposure"][0]["identity_recall"] == "EXACT"
+    knowledge.measure_items(ctx, SPEC, benchmark["items"], False, False, probes=[])
+    assert "exposure" not in item["prior_knowledge"]
+
+
+@pytest.mark.parametrize(
+    "path,message",
+    [
+        ("target.prior_knowledge.homolog.levle", "has no slot 'levle'"),
+        ("target.prior_knowledge.homolog", "ends at a HomologKnowledge"),
+        ("target.difficulty.x", "below a scalar"),
+        ("target.target_annotations", "has no slot"),
+        ("item.target_annotations.difficulty", "not keyed by predictor"),
+        ("protein.difficulty", "must start with"),
+    ],
+)
+def test_measure_paths_are_checked_against_the_schema(path: str, message: str) -> None:
+    with pytest.raises(ValueError, match=message):
+        knowledge.path_shape(path)
+    with pytest.raises(ValueError, match=message):
+        knowledge.check_spec_paths({**SPEC, "target_filters": [{"measure": path, "operator": "ABSENT"}]})
+
+
+def test_default_stratify_by_paths_are_valid() -> None:
+    knowledge.check_spec_paths(SPEC)
+    assert knowledge.per_predictor("item.prior_knowledge.exposure.identity_recall")
+
+
+def test_measures_share_no_nodes(ctx: Context, tmp_path: Path) -> None:
+    """A measured benchmark dumps without YAML anchors (no dict is shared between blocks)."""
+    assert "&id" not in yaml.safe_dump(toy_benchmark(ctx, tmp_path))
