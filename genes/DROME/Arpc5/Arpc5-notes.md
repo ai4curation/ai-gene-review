@@ -23,5 +23,6 @@
 
 ## 4. Harmonization of Annotation Decisions
 - **Accepted Core Terms**: `GO:0005200` (`structural constituent of cytoskeleton`, ISS [PMID:11854308]), `GO:0005885` (`Arp2/3 protein complex`, IBA/IEA/ISS/NAS), `GO:0034314` (`Arp2/3 complex-mediated actin nucleation`, IBA/IEA/ISS/NAS), `GO:0030027` (`lamellipodium`, IDA [PMID:17331727]), `GO:0015629` (`actin cytoskeleton`, IEA/NAS), plus `NEW` `GO:0051015` (`actin filament binding`, `contributes_to`, IDA [PMID:17331727]).
-- **Kept as Non-Core**: `GO:0030674` (`protein-macromolecule adaptor activity`, IBA), `GO:0030863` (`cortical cytoskeleton`, IBA), `GO:0016477` (`cell migration`, IBA), `GO:0030833` (`regulation of actin filament polymerization`, IEA & IMP [PMID:25308079]), and `GO:0005856` (`cytoskeleton`, IEA).
+- **Kept as Non-Core**: `GO:0030674` (`protein-macromolecule adaptor activity`, IBA), `GO:0030863` (`cortical cytoskeleton`, IBA), `GO:0016477` (`cell migration`, IBA), and `GO:0030833` (`regulation of actin filament polymerization`, IEA & IMP [PMID:25308079]).
+- **Marked `TOO_GENERAL`**: `GO:0005856` (`cytoskeleton`, IEA, entailed by accepted `GO:0015629` `actin cytoskeleton` and `GO:0030027` `lamellipodium`).
 - **Removed under Protein-Binding Policy**: All 3 `GO:0005515` (`protein binding`, IPI) rows with `Arpc4` (`UniProtKB:Q9VMH2`) across [PMID:14605208, PMID:19079254, PMID:38944040] are removed as uninformative bare protein binding because intra-complex contact with the `Arpc4` hub is captured by `GO:0005885`.
