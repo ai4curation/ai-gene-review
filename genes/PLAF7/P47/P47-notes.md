@@ -42,6 +42,9 @@ Deep-research status:
 - Molina-Cruz et al. 2020 is abstract-only in the local cache. Its abstract
   supports direct receptor binding: recombinant P47 was used to identify the
   Anopheles P47Rec midgut receptor, and P47Rec binds P47 with 17-32 nM affinity.
+  The paper localizes P47Rec to the submicrovillar region rather than a
+  surface-exposed receptor, so `GO:0046789` is too specific; the review instead
+  records `host receptor binding` as a proposed molecular-function term.
 
 ## Curation decisions
 
@@ -58,8 +61,11 @@ Deep-research status:
 - Modify broad `GO:0044068` to `GO:0033668`. P47's direct cellular perturbation
   in the 2015 PNAS abstract is suppression of host JNK/caspase-dependent
   apoptosis, not an arbitrary host cellular process.
-- Add `GO:0046789` because the 2020 P47Rec abstract reports direct high-affinity
-  binding between recombinant P47 and the Anopheles midgut receptor.
+- Add a proposed `host receptor binding` molecular-function term because the
+  2020 P47Rec abstract and UniProt `CC:SUBUNIT` record support direct binding
+  between P47 and the Anopheles midgut receptor, but the existing
+  `GO:0046789` term requires a host cell surface receptor and P47Rec is
+  submicrovillar.
 - Add `GO:0009897` as an inferred mature-protein location from direct surface
   display plus the UniProt-curated GPI-anchor signal.
 
@@ -69,5 +75,5 @@ P47 lacks a PANTHER family despite being a reviewed 6-cysteine surface protein
 with direct experimental GO evidence and a mosquito receptor-mediated immune
 evasion pathway. A candidate upstream request should classify P47 orthologs in a
 Plasmodium 6-cys branch and ask whether surface localization, P47Rec binding,
-and symbiont-mediated suppression of vector innate immunity are safe to seed at
-the P. falciparum or Plasmodium-restricted node.
+host receptor binding, and symbiont-mediated suppression of vector innate
+immunity are safe to seed at the P. falciparum or Plasmodium-restricted node.
