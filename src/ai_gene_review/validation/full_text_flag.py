@@ -184,11 +184,13 @@ def install_full_text_flag_grading(allowlist_path: Optional[Path] = None) -> Non
     allowlist = load_allowlist(listed_in)
     note = f" (known, listed in {baseline_key(listed_in) or listed_in})"
 
-    def _validate_instance(self, instance, class_name, path):  # type: ignore[no-untyped-def]
+    # The plugin recurses through ``_validate_instance`` with extra positional
+    # arguments (inherited references and title, since 0.9); pass them through.
+    def _validate_instance(self, instance, class_name, path, *args, **kwargs):  # type: ignore[no-untyped-def]
         if not is_flagged_literature_quote(instance, path):
-            yield from original(self, instance, class_name, path)
+            yield from original(self, instance, class_name, path, *args, **kwargs)
             return
-        results = list(original(self, instance, class_name, path))
+        results = list(original(self, instance, class_name, path, *args, **kwargs))
         reference_id = instance["reference_id"].strip()
         quote = instance["supporting_text"]
         excerpt_path = f"{path}.supporting_text" if path else "supporting_text"

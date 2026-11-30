@@ -1593,6 +1593,16 @@ validate-incoming-quotes *args:
 full-text-flag-allowlist *args:
     uv run python -m ai_gene_review.validation.full_text_flag {{args}}
 
+# Copy signed excerpts (pre-verified quotes of full texts the repo may not
+# redistribute) for every reference a gene review cites from a local checkout of
+# the private store into signed_excerpts/ (signed_excerpts_dir in
+# conf/reference_validator_config.yaml). Add --check to only report drift.
+# Example: just sync-signed-excerpts ../go-claimstore/signed_excerpts
+#          just sync-signed-excerpts ../go-claimstore/signed_excerpts --check
+[group('QC')]
+sync-signed-excerpts source *args:
+    uv run linkml-reference-validator excerpts sync --source {{source}} --signed-excerpts-dir signed_excerpts --referenced-in 'genes/**/*-ai-review.yaml' --config {{ref_validator_config}} {{args}}
+
 # Example: just local-quote-baseline --prune
 #          just local-quote-baseline --report reports/local-quote-failures.yaml
 # Measure or shrink the baseline of known non-verbatim file:/Reactome: quotes

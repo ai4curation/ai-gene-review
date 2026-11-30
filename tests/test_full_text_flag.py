@@ -90,10 +90,11 @@ def _review(reference_id: str, quote: str, flagged: bool) -> dict:
     }
 
 
-def _results(doc: dict, pubs: Path) -> list:
+def _results(doc: dict, pubs: Path, signed_excerpts_dir: Path | None = None) -> list:
     """(severity, message) for each plugin result at the fixture's quote."""
     config = ReferenceValidationConfig(
-        cache_dir=pubs, fetch_full_text=False, trust_cached_entries=True
+        cache_dir=pubs, fetch_full_text=False, trust_cached_entries=True,
+        signed_excerpts_dir=signed_excerpts_dir,
     )
     validator = Validator(schema=str(SCHEMA), validation_plugins=[ReferenceValidationPlugin(config=config)])
     report = validator.validate(doc, target_class="GeneReview")
@@ -127,6 +128,46 @@ def test_stale_flag_warning_says_to_remove_it(pubs, grading):
     messages = [m for _, m in _results(_review(FULL, IN_FULL_TEXT, True), pubs)]
     assert len(messages) == 1
     assert "holds full text" in messages[0] and "remove the full_text_unavailable flag" in messages[0]
+
+
+#: A passage of PMID:1's full text that the repository may not redistribute: it is
+#: absent from the abstract-only cache and recorded only as a signed excerpt.
+IN_SIGNED_EXCERPT = "Only the full text says the protein forms nuclear speckles."
+
+
+@pytest.fixture
+def signed(tmp_path: Path) -> Path:
+    """A signed-excerpts directory holding one excerpt of PMID:1's full text."""
+    d = tmp_path / "signed_excerpts"
+    d.mkdir()
+    (d / "PMID_1.yaml").write_text(yaml.safe_dump({
+        "reference_id": ABSTRACT,
+        "title": "Abstract paper",
+        "excerpts": [{"text": IN_SIGNED_EXCERPT}],
+    }))
+    return d
+
+
+@pytest.mark.parametrize("flagged", [True, False])
+def test_signed_excerpt_match_is_verified(pubs, grading, signed, flagged):
+    """A quote found only in a signed excerpt verifies, flagged or not: no warning, no error."""
+    assert _results(_review(ABSTRACT, IN_SIGNED_EXCERPT, flagged), pubs, signed) == []
+
+
+def test_signed_excerpt_does_not_excuse_an_invented_quote(pubs, grading, signed):
+    assert [s for s, _ in _results(_review(ABSTRACT, INVENTED, False), pubs, signed)] == ["ERROR"]
+
+
+def test_repo_signed_excerpt_grades_verified():
+    """The repo config's ``signed_excerpts_dir`` reaches the scan: HdeB's flagged quotes of
+    abstract-only PMID:17085547 are in ``signed_excerpts/PMID_17085547.yaml`` only."""
+    build_supporting_text_validator.cache_clear()
+    quotes = [
+        q for q in scan_files([PROJECT_ROOT / "genes/ECOLI/HdeB/HdeB-ai-review.yaml"])
+        if q.reference_id == "PMID:17085547"
+    ]
+    build_supporting_text_validator.cache_clear()
+    assert quotes and {q.grade for q in quotes} == {Grade.VERIFIED}
 
 
 QUOTE_PATH = "existing_annotations[0].review.supported_by[0]"
