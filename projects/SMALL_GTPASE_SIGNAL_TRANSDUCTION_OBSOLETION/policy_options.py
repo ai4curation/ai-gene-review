@@ -58,6 +58,28 @@ ROW_SUMMARY_FIELDS = [
 ]
 
 
+def value_row_key(row: dict[str, str]) -> tuple[str, str, str, str, str, str]:
+    return (
+        row["organism"],
+        row["gene"],
+        row["accession"],
+        row["evidence_type"],
+        row["original_reference_id"],
+        row["term_id"],
+    )
+
+
+def replacement_row_key(row: dict[str, str]) -> tuple[str, str, str, str, str, str]:
+    return (
+        row["organism"],
+        row["gene"],
+        row["accession"],
+        row["evidence_type"],
+        row["original_reference_id"],
+        row["current_term_id"],
+    )
+
+
 def read_tsv(path: Path) -> list[dict[str, str]]:
     with path.open(newline="") as handle:
         return list(csv.DictReader(handle, delimiter="\t"))
@@ -346,6 +368,7 @@ def make_summary() -> dict[str, object]:
     local_review_summary = json.loads((OUT / "local_review_summary.json").read_text())
     target_terms = read_tsv(OUT / "target_terms.tsv")
     all_rows = read_tsv(OUT / "local_value_loss_rows.tsv")
+    modify_replacements = read_tsv(OUT / "local_modify_replacements.tsv")
     single_term_likely_rows = read_tsv(OUT / "local_value_loss_single_term_likely.tsv")
     existing_rows = [
         row for row in all_rows if row["value_loss_bucket"] != "new_target_proposal"
@@ -366,6 +389,38 @@ def make_summary() -> dict[str, object]:
     ]
     gap_gdi_rows = [row for row in retained_rows if row["role"] in TERMINATOR_ROLES]
     gdi_rows = [row for row in gap_gdi_rows if row["role"] == "gdi"]
+    gef_modify_rows = [
+        row
+        for row in retained_rows
+        if row["role"] == "gef" and row["action"] == "MODIFY"
+    ]
+    replacement_rows_by_key: dict[
+        tuple[str, str, str, str, str, str], list[dict[str, str]]
+    ] = {}
+    for row in modify_replacements:
+        replacement_rows_by_key.setdefault(replacement_row_key(row), []).append(row)
+    gef_modify_replacement_rows = [
+        replacement
+        for row in gef_modify_rows
+        for replacement in replacement_rows_by_key.get(value_row_key(row), [])
+    ]
+    gef_modify_rows_without_replacements = [
+        row
+        for row in gef_modify_rows
+        if value_row_key(row) not in replacement_rows_by_key
+    ]
+    if gef_modify_rows_without_replacements:
+        raise ValueError(
+            "GEF MODIFY rows are missing from local_modify_replacements.tsv: "
+            f"{[value_row_key(row) for row in gef_modify_rows_without_replacements]}"
+        )
+    arhgdib_retained_rho_rows = [
+        row
+        for row in retained_rows
+        if row["organism"] == "human"
+        and row["gene"] == "ARHGDIB"
+        and row["term_family"] == "Rho"
+    ]
     arf_gap_rows = [
         row
         for row in gap_gdi_rows
@@ -432,24 +487,30 @@ def make_summary() -> dict[str, object]:
                 gap_gdi_rows,
                 buckets={"no_other_bp"},
             ),
-            "gef_retained_modify_rows": sum(
+            "gef_retained_modify_rows": sum(1 for row in gef_modify_rows),
+            "gef_retained_modify_likely_downstream_bucket_rows": sum(
                 1
-                for row in retained_rows
-                if row["role"] == "gef" and row["action"] == "MODIFY"
+                for row in gef_modify_rows
+                if row["value_loss_bucket"] == "likely_downstream_present"
             ),
-            "gef_retained_modify_likely_downstream_rows": sum(
+            "gef_retained_modify_target_refinement_bucket_rows": sum(
                 1
-                for row in retained_rows
-                if row["role"] == "gef"
-                and row["action"] == "MODIFY"
-                and row["value_loss_bucket"] == "likely_downstream_present"
+                for row in gef_modify_rows
+                if row["value_loss_bucket"] == "target_branch_refinement"
             ),
-            "gef_retained_modify_target_refinement_rows": sum(
+            "gef_retained_modify_in_branch_replacements": sum(
                 1
-                for row in retained_rows
-                if row["role"] == "gef"
-                and row["action"] == "MODIFY"
-                and row["value_loss_bucket"] == "target_branch_refinement"
+                for row in gef_modify_replacement_rows
+                if row["replacement_in_target_branch"] == "true"
+            ),
+            "gef_retained_modify_outside_branch_replacements": sum(
+                1
+                for row in gef_modify_replacement_rows
+                if row["replacement_in_target_branch"] != "true"
+            ),
+            "arhgdib_retained_rho_rows": len(arhgdib_retained_rho_rows),
+            "arhgdib_retained_rho_row_details": row_summaries(
+                arhgdib_retained_rho_rows
             ),
             "gdi_retained_rows": len(gdi_rows),
             "gdi_retained_rows_by_family": dict(
@@ -516,6 +577,7 @@ def make_summary() -> dict[str, object]:
             "local_review_summary.json",
             "target_terms.tsv",
             "quickgo_counts_by_evidence_bucket.tsv",
+            "local_modify_replacements.tsv",
             "local_value_loss_rows.tsv",
             "local_value_loss_examples.tsv",
             "local_value_loss_single_term_likely.tsv",
@@ -612,6 +674,7 @@ def render_markdown(summary: dict[str, object]) -> str:
         row for row in global_evidence_rows if row["evidence_bucket"] == "experimental"
     )
     arf_regulation_term = global_terms_by_id["GO:0032012"]
+    positive_gap_gdi_count = gap_gdi_signs.get("positive", 0)
 
     traffic_caution_parts = []
     if option_a["gdi_retained_rows"]:
@@ -639,10 +702,12 @@ def render_markdown(summary: dict[str, object]) -> str:
                 "positive-signed retained GAP/GDI",
                 plural(len(positive_gap_gdi_rows), "row"),
                 f"({format_gene_list(positive_gap_gdi_rows)})",
-                "needs" if len(positive_gap_gdi_rows) == 1 else "need",
+                "inherits" if len(positive_gap_gdi_rows) == 1 else "inherit",
                 (
-                    "manual inspection because a GAP role call does not "
-                    "naturally fit a positive target term."
+                    "a GAP role call from an MF source its own review already "
+                    "rejects: its `GO:0005096` row is `MARK_AS_OVER_ANNOTATED` "
+                    "because the evidence shows RhoA activation, not GAP "
+                    "activity."
                 ),
             ]
         )
@@ -682,17 +747,26 @@ def render_markdown(summary: dict[str, object]) -> str:
 >
 > A GEF-in-pathway/GAP-as-terminator rule would keep
 > {option_a["gef_retained_rows"]} bucket-retained GEF rows in family switch terms and
-> touch {option_a["gap_gdi_retained_rows"]} retained GAP/GDI rows. That
-> GAP/GDI figure is a triage maximum rather than a direct sign rewrite:
+> touch {option_a["gap_gdi_retained_rows"]} retained GAP/GDI rows. All
+> {option_a["gef_retained_modify_rows"]} bucket-retained GEF `MODIFY` rows
+> have {option_a["gef_retained_modify_in_branch_replacements"]} in-branch
+> proposed replacement rows and
+> {option_a["gef_retained_modify_outside_branch_replacements"]} outside-branch
+> proposed replacement rows; the {option_a["gef_retained_modify_likely_downstream_bucket_rows"]}/{option_a["gef_retained_modify_target_refinement_bucket_rows"]}
+> split is the value-loss bucket order, not an outside-branch/in-branch split.
+> That GAP/GDI figure is a triage maximum rather than a direct sign rewrite:
 > Rab/ARF trafficking-cycle rows can complete or recycle a route rather than
 > oppose it, all {option_a["gdi_retained_rows"]} retained GDI rows in this
 > stratum are Rab-cycle rows ({format_gene_list(option_a["retained_gdi_rows"])};
 > target-family split:
 > {format_count_map(option_a["gdi_retained_rows_by_family"])}), and the
-> same-gene GEF/GAP/GDI role calls are family-agnostic. The RhoGDI case,
-> human ARHGDIB/RhoGDI2, is outside this stratum only because role priority
-> routes it to `gtpase`; RhoGDI sequestration opposes Rho signaling, so
-> negative regulation of Rho signaling is the right sign. For GAPs/GDIs,
+> local role axis is projected from unreviewed `*-goa.tsv` MF rows, with
+> PANTHER/symbol fallbacks, and does not honor local MF review actions. The
+> RhoGDI case, human ARHGDIB/RhoGDI2, is outside this stratum because a
+> `GO:0003924` MF row that its review already `MODIFY`s to `GO:0005094`
+> places {option_a["arhgdib_retained_rho_rows"]} retained Rho rows under
+> `gtpase`; RhoGDI sequestration opposes Rho signaling, so negative
+> regulation of Rho signaling is the right sign. For GAPs/GDIs,
 > {option_a["gap_gdi_covered_rows"]} of those rows already have an explicit or
 > likely same-gene downstream BP candidate, while
 > {option_a["gap_gdi_likely_unique_rows"]} are in the likely-unique buckets,
@@ -701,7 +775,7 @@ def render_markdown(summary: dict[str, object]) -> str:
 > GAP/GDI rows split into {gap_gdi_signs.get("negative", 0)} negative,
 > {gap_gdi_signs.get("regulation", 0)} unsigned-regulation,
 > {gap_gdi_signs.get("base", 0)} base, and
-> {gap_gdi_signs.get("positive", 0)} {plural(gap_gdi_signs.get("positive", 0), "positive row")}.
+> {positive_gap_gdi_count} {plural(positive_gap_gdi_count, "positive row")}.
 > {positive_gap_gdi_sentence}
 > These role calls are
 > provisional: {other_role["current_rows"]} of the {local["existing_target_rows"]}
@@ -749,8 +823,9 @@ def render_markdown(summary: dict[str, object]) -> str:
         f"- `NEW` target-branch proposals: {local['new_target_proposals']}",
         (
             f"- Bucket-retained existing rows: {local['retained_existing_rows']} "
-            "(rows that are not `not_retained`, `undecided`, or `NEW`; this "
-            f"includes {option_b['retained_modify_rows']} `MODIFY` rows, "
+            "(rows that are not `superseded_too_general`, `not_retained`, "
+            f"`undecided`, or `NEW`; this includes "
+            f"{option_b['retained_modify_rows']} `MODIFY` rows, "
             f"{option_b['retained_explicit_downstream_modify_rows']} with "
             "explicit outside-branch replacements)"
         ),
@@ -855,13 +930,17 @@ def render_markdown(summary: dict[str, object]) -> str:
         (
             f"Role calls are provisional. The `other` row is the unclassified "
             f"residual and currently contains {other_role['current_rows']} of "
-            f"{local['existing_target_rows']} existing rows. GEF/GAP/GDI roles "
-            "are inferred from same-gene MF/PANTHER evidence and do not by "
-            "themselves show that the regulator acts on the target row's Ras/"
-            "Rac/Rho/Rab/ARF family. Role priority can also route a regulator "
-            "to the wrong class: human ARHGDIB/RhoGDI2 has 4 retained Rho-family "
-            "rows under `gtpase`, not under `gdi`. Audit role-family agreement "
-            "before using the role axis for policy rewrites."
+            f"{local['existing_target_rows']} existing rows. Local roles are "
+            "projected from unreviewed `*-goa.tsv` MF rows, with PANTHER/"
+            "symbol fallbacks, so they do not honor local MF review actions "
+            "and do not by themselves show that the regulator acts on the "
+            "target row's Ras/Rac/Rho/Rab/ARF family. For example, human "
+            "ARHGDIB/RhoGDI2 has "
+            f"{option_a['arhgdib_retained_rho_rows']} retained Rho-family rows "
+            "under `gtpase`, not under `gdi`, because a `GO:0003924` MF row "
+            "that the review already `MODIFY`s to `GO:0005094` drives the "
+            "raw role projection. Audit role-family agreement before using "
+            "the role axis for policy rewrites."
         ),
         "",
         "## Option A - GEFs Stay, GAPs/GDIs Become Negative Regulation",
@@ -873,10 +952,16 @@ def render_markdown(summary: dict[str, object]) -> str:
             "for a possible terminator rule. Those GAP/GDI rows are a manual "
             "triage set, not a mechanically safe negative-regulation mapping. "
             f"Of the GEF rows, {option_a['gef_retained_modify_rows']} are "
-            f"`MODIFY` rows ({option_a['gef_retained_modify_likely_downstream_rows']} "
-            "with likely downstream BPs and "
-            f"{option_a['gef_retained_modify_target_refinement_rows']} modifying "
-            "to another target-branch term)."
+            "`MODIFY` rows and their proposed replacements are "
+            f"{option_a['gef_retained_modify_in_branch_replacements']} "
+            "in-branch and "
+            f"{option_a['gef_retained_modify_outside_branch_replacements']} "
+            "outside-branch replacement rows; "
+            f"{option_a['gef_retained_modify_likely_downstream_bucket_rows']} "
+            "landed in `likely_downstream_present` before "
+            f"{option_a['gef_retained_modify_target_refinement_bucket_rows']} "
+            "landed in `target_branch_refinement` because the value-loss "
+            "cascade checks likely downstream coverage first."
         ),
         "",
         md_table(
@@ -901,9 +986,11 @@ def render_markdown(summary: dict[str, object]) -> str:
             "trafficking can complete or recycle a route rather than oppose "
             "the route, so these rows need target-process inspection before "
             "any negative-regulation rewrite. The RhoGDI case, human "
-            "ARHGDIB/RhoGDI2, is outside this stratum only because role "
-            "priority routes it to `gtpase`; RhoGDI sequestration opposes "
-            "Rho signaling, making negative regulation the right sign."
+            "ARHGDIB/RhoGDI2, is outside this stratum because a rejected "
+            "`GO:0003924` MF row places "
+            f"{option_a['arhgdib_retained_rho_rows']} retained Rho-family rows "
+            "under `gtpase`; RhoGDI sequestration opposes Rho signaling, "
+            "making negative regulation the right sign."
         ),
         "",
         md_table(
@@ -938,10 +1025,10 @@ def render_markdown(summary: dict[str, object]) -> str:
             "need output-term substitution after role-family audit, the "
             f"{gap_gdi_signs.get('regulation', 0)} unsigned-regulation rows "
             f"and {gap_gdi_signs.get('base', 0)} base rows would need a sign "
-            f"choice, and {gap_gdi_signs.get('positive', 0)} positive "
-            f"{plural(gap_gdi_signs.get('positive', 0), 'row')} "
-            f"{'also needs' if gap_gdi_signs.get('positive', 0) == 1 else 'also need'} "
-            "manual inspection."
+            f"choice, and {positive_gap_gdi_count} positive "
+            f"{plural(positive_gap_gdi_count, 'row')} "
+            f"{'inherits' if positive_gap_gdi_count == 1 else 'inherit'} a "
+            "rejected GAP role-source MF annotation."
         ),
         positive_gap_gdi_sentence,
         *(

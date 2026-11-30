@@ -8,7 +8,7 @@ The value-loss buckets are heuristic triage strata: a same-gene downstream BP ma
 
 - Existing local reviewed target rows: 404 of 422 local target-branch rows
 - `NEW` target-branch proposals: 18
-- Bucket-retained existing rows: 377 (rows that are not `not_retained`, `undecided`, or `NEW`; this includes 62 `MODIFY` rows, 8 with explicit outside-branch replacements)
+- Bucket-retained existing rows: 377 (rows that are not `superseded_too_general`, `not_retained`, `undecided`, or `NEW`; this includes 62 `MODIFY` rows, 8 with explicit outside-branch replacements)
 - Existing rows already covered by an outside-branch replacement or a likely same-gene downstream BP: 300
 - Retained existing rows still carrying likely unique target-branch process information: 77
 - Likely-downstream rows with exactly one distinct same-gene candidate term: 64 of 292
@@ -60,11 +60,11 @@ The global role projection is a coarse footprint that includes symbol-pattern fa
 | scaffold | 6 | 5 | 5 | 0 | 0 | 1 | 0 |
 | other | 119 | 103 | 83 | 20 | 0 | 13 | 3 |
 
-Role calls are provisional. The `other` row is the unclassified residual and currently contains 119 of 404 existing rows. GEF/GAP/GDI roles are inferred from same-gene MF/PANTHER evidence and do not by themselves show that the regulator acts on the target row's Ras/Rac/Rho/Rab/ARF family. Role priority can also route a regulator to the wrong class: human ARHGDIB/RhoGDI2 has 4 retained Rho-family rows under `gtpase`, not under `gdi`. Audit role-family agreement before using the role axis for policy rewrites.
+Role calls are provisional. The `other` row is the unclassified residual and currently contains 119 of 404 existing rows. Local roles are projected from unreviewed `*-goa.tsv` MF rows, with PANTHER/symbol fallbacks, so they do not honor local MF review actions and do not by themselves show that the regulator acts on the target row's Ras/Rac/Rho/Rab/ARF family. For example, human ARHGDIB/RhoGDI2 has 4 retained Rho-family rows under `gtpase`, not under `gdi`, because a `GO:0003924` MF row that the review already `MODIFY`s to `GO:0005094` drives the raw role projection. Audit role-family agreement before using the role axis for policy rewrites.
 
 ## Option A - GEFs Stay, GAPs/GDIs Become Negative Regulation
 
-This puts 119 bucket-retained GEF rows in scope for staying in a family switch pathway and puts 56 retained GAP/GDI rows in scope for a possible terminator rule. Those GAP/GDI rows are a manual triage set, not a mechanically safe negative-regulation mapping. Of the GEF rows, 45 are `MODIFY` rows (39 with likely downstream BPs and 6 modifying to another target-branch term).
+This puts 119 bucket-retained GEF rows in scope for staying in a family switch pathway and puts 56 retained GAP/GDI rows in scope for a possible terminator rule. Those GAP/GDI rows are a manual triage set, not a mechanically safe negative-regulation mapping. Of the GEF rows, 45 are `MODIFY` rows and their proposed replacements are 45 in-branch and 0 outside-branch replacement rows; 39 landed in `likely_downstream_present` before 6 landed in `target_branch_refinement` because the value-loss cascade checks likely downstream coverage first.
 
 | Family | Role | Rows | Covered | Likely unique | Current signs |
 | --- | --- | --- | --- | --- | --- |
@@ -76,7 +76,7 @@ This puts 119 bucket-retained GEF rows in scope for staying in a family switch p
 | ARF | gap | 2 | 2 | 0 | regulation: 2 |
 | Rab | gdi | 1 | 1 | 0 | base: 1 |
 
-Rab/ARF trafficking-cycle rows in this stratum include 3 retained GDI rows on Rab-cycle genes (human `CHM`, human `GDI1`; target-family split Rab: 1, small_GTPase: 2) and 2 retained ARF GAP rows (DROME `Git`). All GDI rows in the stratum today are therefore Rab-cycle rows. GDP extraction or GTP hydrolysis in trafficking can complete or recycle a route rather than oppose the route, so these rows need target-process inspection before any negative-regulation rewrite. The RhoGDI case, human ARHGDIB/RhoGDI2, is outside this stratum only because role priority routes it to `gtpase`; RhoGDI sequestration opposes Rho signaling, making negative regulation the right sign.
+Rab/ARF trafficking-cycle rows in this stratum include 3 retained GDI rows on Rab-cycle genes (human `CHM`, human `GDI1`; target-family split Rab: 1, small_GTPase: 2) and 2 retained ARF GAP rows (DROME `Git`). All GDI rows in the stratum today are therefore Rab-cycle rows. GDP extraction or GTP hydrolysis in trafficking can complete or recycle a route rather than oppose the route, so these rows need target-process inspection before any negative-regulation rewrite. The RhoGDI case, human ARHGDIB/RhoGDI2, is outside this stratum because a rejected `GO:0003924` MF row places 4 retained Rho-family rows under `gtpase`; RhoGDI sequestration opposes Rho signaling, making negative regulation the right sign.
 
 | GAP/GDI stratum | Rows |
 | --- | --- |
@@ -94,8 +94,8 @@ Current signs among the retained GAP/GDI target rows:
 | positive | 1 |
 | regulation | 15 |
 
-The 22 already-negative rows would need output-term substitution after role-family audit, the 15 unsigned-regulation rows and 18 base rows would need a sign choice, and 1 positive row also needs manual inspection.
-The positive-signed retained GAP/GDI row (rat `Arrb1`) needs manual inspection because a GAP role call does not naturally fit a positive target term.
+The 22 already-negative rows would need output-term substitution after role-family audit, the 15 unsigned-regulation rows and 18 base rows would need a sign choice, and 1 positive row inherits a rejected GAP role-source MF annotation.
+The positive-signed retained GAP/GDI row (rat `Arrb1`) inherits a GAP role call from an MF source its own review already rejects: its `GO:0005096` row is `MARK_AS_OVER_ANNOTATED` because the evidence shows RhoA activation, not GAP activity.
 
 | Organism | Gene | Family | Target term | Evidence | Role source |
 | --- | --- | --- | --- | --- | --- |
@@ -209,17 +209,26 @@ Up to 3 rows are shown per likely-unique bucket, deduped by gene inside each buc
 >
 > A GEF-in-pathway/GAP-as-terminator rule would keep
 > 119 bucket-retained GEF rows in family switch terms and
-> touch 56 retained GAP/GDI rows. That
-> GAP/GDI figure is a triage maximum rather than a direct sign rewrite:
+> touch 56 retained GAP/GDI rows. All
+> 45 bucket-retained GEF `MODIFY` rows
+> have 45 in-branch
+> proposed replacement rows and
+> 0 outside-branch
+> proposed replacement rows; the 39/6
+> split is the value-loss bucket order, not an outside-branch/in-branch split.
+> That GAP/GDI figure is a triage maximum rather than a direct sign rewrite:
 > Rab/ARF trafficking-cycle rows can complete or recycle a route rather than
 > oppose it, all 3 retained GDI rows in this
 > stratum are Rab-cycle rows (human `CHM`, human `GDI1`;
 > target-family split:
 > Rab: 1, small_GTPase: 2), and the
-> same-gene GEF/GAP/GDI role calls are family-agnostic. The RhoGDI case,
-> human ARHGDIB/RhoGDI2, is outside this stratum only because role priority
-> routes it to `gtpase`; RhoGDI sequestration opposes Rho signaling, so
-> negative regulation of Rho signaling is the right sign. For GAPs/GDIs,
+> local role axis is projected from unreviewed `*-goa.tsv` MF rows, with
+> PANTHER/symbol fallbacks, and does not honor local MF review actions. The
+> RhoGDI case, human ARHGDIB/RhoGDI2, is outside this stratum because a
+> `GO:0003924` MF row that its review already `MODIFY`s to `GO:0005094`
+> places 4 retained Rho rows under
+> `gtpase`; RhoGDI sequestration opposes Rho signaling, so negative
+> regulation of Rho signaling is the right sign. For GAPs/GDIs,
 > 45 of those rows already have an explicit or
 > likely same-gene downstream BP candidate, while
 > 11 are in the likely-unique buckets,
@@ -229,7 +238,7 @@ Up to 3 rows are shown per likely-unique bucket, deduped by gene inside each buc
 > 15 unsigned-regulation,
 > 18 base, and
 > 1 positive row.
-> The positive-signed retained GAP/GDI row (rat `Arrb1`) needs manual inspection because a GAP role call does not naturally fit a positive target term.
+> The positive-signed retained GAP/GDI row (rat `Arrb1`) inherits a GAP role call from an MF source its own review already rejects: its `GO:0005096` row is `MARK_AS_OVER_ANNOTATED` because the evidence shows RhoA activation, not GAP activity.
 > These role calls are
 > provisional: 119 of the 404
 > local existing rows are still `other`, the unclassified residual, and
