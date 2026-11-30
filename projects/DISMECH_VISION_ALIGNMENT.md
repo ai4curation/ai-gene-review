@@ -136,17 +136,17 @@ carry the gene on a mechanism node with a molecular function that agrees with th
 | Gene | Entries | Review | Core molecular function | Family (review) | Modules | GO-CAMs reviewed / all | Reviewed orthologues |
 |---|---|---|---|---|---|---|---|
 | ABCA4 | 1 | DRAFT | GO:0140347 N-retinylidene-phosphatidylethanolamine flippase activity; GO:0090555 phosphatidylethanolamine flippase activity | PTHR19229 (none) | - | - | - |
-| ABCB6 | 1 | COMPLETE | GO:0015439 ABC-type heme transporter activity; GO:0140359 ABC-type transporter activity | PTHR24221 (COMPLETE) | - | - | DROME Hmt-1 (DRAFT) |
+| ABCB6 | 1 | COMPLETE | GO:0015439 ABC-type heme transporter activity; GO:0140359 ABC-type transporter activity | PTHR24221 (COMPLETE) | - | - | DROME/Hmt-1 (DRAFT) |
 | ADAM9 | 1 | - | - | PTHR11905 (none) | - | - | - |
 | AIPL1 | 1 | DRAFT | GO:0051879 Hsp90 protein binding; GO:0001918 farnesylated protein binding | PTHR11242 (none) | - | - | - |
-| ALDH1A3 | 2 | - | - | PTHR11699 (COMPLETE) | retinoic_acid_metabolism | - | yeast ALD6 (COMPLETE), yeast ALD4 (COMPLETE), yeast ALD5 (COMPLETE) |
-| ANGPT1 | 1 | - | - | PTHR47221 (none) | - | 0 / 1 | DROME CG10359 (COMPLETE) |
+| ALDH1A3 | 2 | - | - | PTHR11699 (COMPLETE) | retinoic_acid_metabolism | - | yeast/ALD6 (COMPLETE), yeast/ALD4 (COMPLETE), yeast/ALD5 (COMPLETE) |
+| ANGPT1 | 1 | - | - | PTHR47221 (none) | - | 0 / 1 | DROME/CG10359 (COMPLETE) |
 | ARL2BP | 1 | COMPLETE | GO:0030695 GTPase regulator activity; GO:0140297 DNA-binding transcription factor binding | PTHR15487 (none) | - | - | - |
 | ARL6 | 1 | COMPLETE | GO:0005525 GTP binding; GO:0003924 GTPase activity | PTHR11711 (COMPLETE) | bbsome | - | - |
-| ATF6 | 2 | COMPLETE | GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific | PTHR46164 (none) | er_unfolded_protein_response | - | worm atf-6 (COMPLETE) |
-| BBS1 | 1 | COMPLETE | GO:0031267 small GTPase binding; GO:0005102 signaling receptor binding | PTHR20870 (none) | bbsome | - | worm bbs-1 (COMPLETE) |
-| BBS2 | 1 | COMPLETE | GO:0140378 protein complex scaffold activity | PTHR32465 (none) | bbsome | - | worm bbs-2 (COMPLETE) |
-| BBS9 | 1 | COMPLETE | GO:0140378 protein complex scaffold activity | PTHR20991 (none) | bbsome | - | worm bbs-9 (COMPLETE) |
+| ATF6 | 2 | COMPLETE | GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific | PTHR46164 (none) | er_unfolded_protein_response | - | worm/atf-6 (COMPLETE) |
+| BBS1 | 1 | COMPLETE | GO:0031267 small GTPase binding; GO:0005102 signaling receptor binding | PTHR20870 (none) | bbsome | - | worm/bbs-1 (COMPLETE) |
+| BBS2 | 1 | COMPLETE | GO:0140378 protein complex scaffold activity | PTHR32465 (none) | bbsome | - | worm/bbs-2 (COMPLETE) |
+| BBS9 | 1 | COMPLETE | GO:0140378 protein complex scaffold activity | PTHR20991 (none) | bbsome | - | worm/bbs-9 (COMPLETE) |
 | BEST1 | 3 | COMPLETE | GO:0005229 intracellularly calcium-gated chloride channel activity; GO:0160133 bicarbonate channel activity | PTHR10736 (none) | - | 0 / 1 | - |
 | BFSP1 | 1 | - | - | PTHR14069 (none) | - | - | - |
 | BFSP2 | 1 | - | - | PTHR23239 (none) | - | - | - |
@@ -160,37 +160,37 @@ carry the gene on a mechanism node with a molecular function that agrees with th
 | CHM | 1 | DRAFT | GO:0140318 protein transporter activity; GO:0004663 Rab geranylgeranyltransferase activity (contributes) | PTHR11787 (none) | - | - | - |
 | CHMP4B | 1 | COMPLETE | GO:0180020 membrane bending activity | PTHR22761 (none) | escrt_iii_intralumenal_vesicle_formation | - | - |
 | CHST6 | 1 | COMPLETE | GO:0001517 N-acetylglucosamine 6-O-sulfotransferase activity | PTHR10704 (none) | - | - | - |
-| CNGA1 | 1 | COMPLETE | GO:0005223 intracellularly cGMP-activated cation channel activity (contributes) | PTHR45638 (none) | visual_phototransduction | - | worm tax-4 (COMPLETE) |
-| CNGA3 | 3 | DRAFT | GO:0005223 intracellularly cGMP-activated cation channel activity (contributes) | PTHR45638 (none) | visual_phototransduction | - | worm tax-4 (COMPLETE) |
-| CNGB1 | 1 | DRAFT | GO:0005221 intracellularly cyclic nucleotide-activated monoatomic cation channel activity (contributes); GO:0004857 enzyme inhibitor activity | PTHR45638 (none) | visual_phototransduction | - | worm tax-2 (COMPLETE) |
-| CNGB3 | 3 | COMPLETE | GO:0005223 intracellularly cGMP-activated cation channel activity (contributes) | PTHR45638 (none) | visual_phototransduction | - | worm tax-2 (COMPLETE) |
+| CNGA1 | 1 | COMPLETE | GO:0005223 intracellularly cGMP-activated cation channel activity (contributes) | PTHR45638 (none) | visual_phototransduction | - | worm/tax-4 (COMPLETE) |
+| CNGA3 | 3 | DRAFT | GO:0005223 intracellularly cGMP-activated cation channel activity (contributes) | PTHR45638 (none) | visual_phototransduction | - | worm/tax-4 (COMPLETE) |
+| CNGB1 | 1 | DRAFT | GO:0005221 intracellularly cyclic nucleotide-activated monoatomic cation channel activity (contributes); GO:0004857 enzyme inhibitor activity | PTHR45638 (none) | visual_phototransduction | - | worm/tax-2 (COMPLETE) |
+| CNGB3 | 3 | COMPLETE | GO:0005223 intracellularly cGMP-activated cation channel activity (contributes) | PTHR45638 (none) | visual_phototransduction | - | worm/tax-2 (COMPLETE) |
 | COL2A1 | 1 | DRAFT | GO:0030020 extracellular matrix structural constituent conferring tensile strength | PTHR24023 (COMPLETE) | collagen_ddr_signaling | 0 / 1 | - |
 | COL4A1 | 1 | COMPLETE | GO:0030020 extracellular matrix structural constituent conferring tensile strength; GO:0005178 integrin binding | PTHR24023 (COMPLETE) | collagen_ddr_signaling | - | - |
 | CRB1 | 1 | DRAFT | GO:0030165 PDZ domain binding | PTHR12916 (none) | - | - | - |
 | CRX | 1 | DRAFT | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific | PTHR45793 (none) | - | - | - |
-| CRYAA | 1 | COMPLETE | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | PTHR45640 (none) | - | - | BOVIN CRYAA (IN_PROGRESS), DANRE cryaa (COMPLETE), worm hsp-12.3 (IN_PROGRESS), worm hsp-12.6 (IN_PROGRESS), worm hsp-16.1 (DRAFT), worm hsp-16.2 (COMPLETE), worm hsp-16.41 (DRAFT), worm hsp-16.48 (DRAFT), DROME Hsp26 (DRAFT), DROME Hsp27 (DRAFT), DROME Hsp22 (DRAFT), DROME Hsp23 (DRAFT) |
+| CRYAA | 1 | COMPLETE | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | PTHR45640 (none) | - | - | BOVIN/CRYAA (IN_PROGRESS), DANRE/cryaa (COMPLETE), worm/hsp-12.3 (IN_PROGRESS), worm/hsp-12.6 (IN_PROGRESS), worm/hsp-16.1 (DRAFT), worm/hsp-16.2 (COMPLETE), worm/hsp-16.41 (DRAFT), worm/hsp-16.48 (DRAFT), DROME/Hsp26 (DRAFT), DROME/Hsp27 (DRAFT), DROME/Hsp22 (DRAFT), DROME/Hsp23 (DRAFT) |
 | CRYBB2 | 1 | - | - | PTHR11818 (none) | - | - | - |
 | CRYGB | 1 | - | - | PTHR11818 (none) | - | - | - |
 | CRYGC | 1 | - | - | PTHR11818 (none) | - | - | - |
 | CRYGD | 1 | - | - | PTHR11818 (none) | - | - | - |
-| CTNNB1 | 1 | DRAFT | GO:0003713 transcription coactivator activity; GO:0045296 cadherin binding; GO:0045294 alpha-catenin binding | PTHR45976 (none) | wnt_signaling | 0 / 1 | mouse Ctnnb1 (COMPLETE), rat Ctnnb1 (DRAFT) |
+| CTNNB1 | 1 | DRAFT | GO:0003713 transcription coactivator activity; GO:0045296 cadherin binding; GO:0045294 alpha-catenin binding | PTHR45976 (none) | wnt_signaling | 0 / 1 | mouse/Ctnnb1 (COMPLETE), rat/Ctnnb1 (DRAFT) |
 | CYP1B1 | 2 | COMPLETE | GO:0008395 steroid hydroxylase activity; GO:0016712 oxidoreductase activity, acting on paired donors, with incorporation or reduction of molecular oxygen, reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen | PTHR24289 (none) | - | - | - |
 | CYP4V2 | 1 | DRAFT | GO:0102033 long-chain fatty acid omega-hydroxylase activity; GO:0140981 medium-chain fatty acid omega-hydroxylase activity; GO:0120319 long-chain fatty acid omega-1 hydroxylase activity | PTHR24291 (none) | - | - | - |
 | DCN | 1 | COMPLETE | GO:0005518 collagen binding; GO:0050431 transforming growth factor beta binding; GO:0001968 fibronectin binding | PTHR45712 (none) | - | - | - |
 | DHDDS | 1 | DRAFT | GO:0045547 ditrans,polycis-polyprenyl diphosphate synthase [(2E,6E)-farnesyl diphosphate specific] activity | PTHR10291 (COMPLETE) | dolichyl_phosphate_biosynthesis | 0 / 1 | - |
 | DNAJC30 | 2 | DRAFT | GO:0140260 mitochondrial proton-transporting ATP synthase complex binding | PTHR44873 (none) | - | - | - |
 | DNMBP | 1 | - | - | PTHR22834 (none) | - | - | - |
-| EFEMP1 | 1 | DRAFT | GO:0005201 extracellular matrix structural constituent; GO:0005154 epidermal growth factor receptor binding | PTHR24050 (none) | - | - | worm mup-4 (COMPLETE) |
+| EFEMP1 | 1 | DRAFT | GO:0005201 extracellular matrix structural constituent; GO:0005154 epidermal growth factor receptor binding | PTHR24050 (none) | - | - | worm/mup-4 (COMPLETE) |
 | ELOVL4 | 1 | DRAFT | GO:0009922 fatty acid elongase activity | PTHR11157 (COMPLETE) | fatty_acid_elongation_cycle | - | - |
-| EYS | 1 | COMPLETE | GO:0005201 extracellular matrix structural constituent | PTHR12916 (none) | - | - | worm glp-1 (COMPLETE) |
-| FBN1 | 1 | DRAFT | GO:0005201 extracellular matrix structural constituent; GO:0042802 identical protein binding; GO:0005509 calcium ion binding; GO:0005178 integrin binding; GO:0005179 hormone activity | PTHR47333 (none) | - | - | worm mup-4 (COMPLETE) |
-| FBN2 | 1 | DRAFT | GO:0005201 extracellular matrix structural constituent; GO:0005509 calcium ion binding; GO:0005179 hormone activity | PTHR47333 (none) | - | - | worm mup-4 (COMPLETE) |
+| EYS | 1 | COMPLETE | GO:0005201 extracellular matrix structural constituent | PTHR12916 (none) | - | - | worm/glp-1 (COMPLETE) |
+| FBN1 | 1 | DRAFT | GO:0005201 extracellular matrix structural constituent; GO:0042802 identical protein binding; GO:0005509 calcium ion binding; GO:0005178 integrin binding; GO:0005179 hormone activity | PTHR47333 (none) | - | - | worm/mup-4 (COMPLETE) |
+| FBN2 | 1 | DRAFT | GO:0005201 extracellular matrix structural constituent; GO:0005509 calcium ion binding; GO:0005179 hormone activity | PTHR47333 (none) | - | - | worm/mup-4 (COMPLETE) |
 | FLVCR1 | 1 | DRAFT | GO:0015220 choline transmembrane transporter activity; GO:0034228 ethanolamine transmembrane transporter activity | PTHR10924 (none) | - | 0 / 2 | - |
 | FOXC1 | 1 | DRAFT | GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific; GO:0061629 RNA polymerase II-specific DNA-binding transcription factor binding | PTHR11829 (none) | - | - | - |
 | FOXE3 | 3 | COMPLETE | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific | PTHR11829 (none) | - | - | - |
-| FTL | 1 | DRAFT | GO:0008199 ferric iron binding; GO:0005198 structural molecule activity; GO:0008198 ferrous iron binding | PTHR11431 (none) | - | - | DROME Fer3HCH (COMPLETE) |
+| FTL | 1 | DRAFT | GO:0008199 ferric iron binding; GO:0005198 structural molecule activity; GO:0008198 ferrous iron binding | PTHR11431 (none) | - | - | DROME/Fer3HCH (COMPLETE) |
 | FZD4 | 1 | DRAFT | GO:0042813 Wnt receptor activity; GO:0004896 cytokine receptor activity | PTHR11309 (NEEDS_REVIEW) | - | - | - |
-| FZD5 | 1 | - | - | PTHR11309 (NEEDS_REVIEW) | - | - | DROME fz2 (COMPLETE) |
+| FZD5 | 1 | - | - | PTHR11309 (NEEDS_REVIEW) | - | - | DROME/fz2 (COMPLETE) |
 | GCNT2 | 1 | - | - | PTHR19297 (none) | - | - | - |
 | GDF3 | 1 | - | - | PTHR11848 (none) | - | - | - |
 | GDF6 | 1 | - | - | PTHR11848 (none) | - | - | - |
@@ -204,16 +204,16 @@ carry the gene on a mechanism node with a molecular function that agrees with th
 | GRM6 | 1 | COMPLETE | GO:0098988 G protein-coupled glutamate receptor activity | PTHR24060 (COMPLETE) | - | - | - |
 | GUCA1A | 3 | DRAFT | GO:0030249 guanylate cyclase regulator activity | PTHR23055 (none) | visual_phototransduction | - | - |
 | GUCY2D | 4 | DRAFT | GO:0004383 guanylate cyclase activity | PTHR11920 (none) | visual_phototransduction | - | - |
-| HSF4 | 1 | - | - | PTHR10015 (none) | - | - | worm hsf-1 (COMPLETE), yeast HSF1 (COMPLETE) |
-| IDH3B | 1 | COMPLETE | GO:0005198 structural molecule activity | PTHR11835 (COMPLETE) | - | - | yeast IDH1 (DRAFT), SCHPO idh1 (DRAFT) |
-| IHH | 1 | - | - | PTHR11889 (NEEDS_REVIEW) | hedgehog_signaling | - | DROME hh (DRAFT) |
-| IMPDH1 | 1 | INITIALIZED | GO:0003938 IMP dehydrogenase activity | PTHR11911 (COMPLETE) | purine_nucleotide_interconversion | - | yeast IMD2 (COMPLETE), yeast IMD4 (COMPLETE), yeast IMD3 (COMPLETE) |
+| HSF4 | 1 | - | - | PTHR10015 (none) | - | - | worm/hsf-1 (COMPLETE), yeast/HSF1 (COMPLETE) |
+| IDH3B | 1 | COMPLETE | GO:0005198 structural molecule activity | PTHR11835 (COMPLETE) | - | - | yeast/IDH1 (DRAFT), SCHPO/idh1 (DRAFT) |
+| IHH | 1 | - | - | PTHR11889 (NEEDS_REVIEW) | hedgehog_signaling | - | DROME/hh (DRAFT) |
+| IMPDH1 | 1 | INITIALIZED | GO:0003938 IMP dehydrogenase activity | PTHR11911 (COMPLETE) | purine_nucleotide_interconversion | - | yeast/IMD2 (COMPLETE), yeast/IMD4 (COMPLETE), yeast/IMD3 (COMPLETE) |
 | IMPG1 | 2 | - | - | PTHR12199 (none) | - | - | - |
 | IMPG2 | 1 | - | - | PTHR12199 (none) | - | - | - |
 | IRX1 | 1 | - | - | PTHR11211 (none) | - | - | - |
 | KCNJ13 | 1 | - | - | PTHR11767 (none) | - | 0 / 1 | - |
 | KCNV2 | 1 | COMPLETE | GO:0005249 voltage-gated potassium channel activity (contributes) | PTHR11537 (none) | - | - | - |
-| KIF11 | 1 | - | - | PTHR47970 (none) | - | 0 / 1 | SCHPO cut7 (DRAFT) |
+| KIF11 | 1 | - | - | PTHR47970 (none) | - | 0 / 1 | SCHPO/cut7 (DRAFT) |
 | KIZ | 1 | - | - | PTHR16299 (none) | - | - | - |
 | LCA5 | 1 | - | - | PTHR16650 (none) | - | - | - |
 | LRIT3 | 1 | COMPLETE | - | PTHR45842 (none) | - | - | - |
@@ -221,8 +221,8 @@ carry the gene on a mechanism node with a molecular function that agrees with th
 | LTBP2 | 1 | - | - | PTHR24034 (none) | - | - | - |
 | MAB21L2 | 2 | - | - | PTHR10656 (none) | - | - | - |
 | MAF | 1 | - | - | PTHR10129 (none) | efferocytosis_induced_macrophage_proliferation | - | - |
-| MAK | 1 | DRAFT | GO:0004674 protein serine/threonine kinase activity | PTHR24055 (COMPLETE) | primary_cilium_life_cycle | - | worm dyf-5 (DRAFT) |
-| MCAT | 1 | - | - | PTHR47170 (none) | - | - | yeast MCT1 (COMPLETE), SCHPO mct1 (DRAFT) |
+| MAK | 1 | DRAFT | GO:0004674 protein serine/threonine kinase activity | PTHR24055 (COMPLETE) | primary_cilium_life_cycle | - | worm/dyf-5 (DRAFT) |
+| MCAT | 1 | - | - | PTHR47170 (none) | - | - | yeast/MCT1 (COMPLETE), SCHPO/mct1 (DRAFT) |
 | MERTK | 1 | - | - | PTHR24416 (IN_PROGRESS) | efferocytosis_induced_anti_inflammatory_programme, efferocytosis_induced_macrophage_proliferation, phagocytic_engulfment | - | - |
 | MFRP | 1 | - | - | PTHR24251 (COMPLETE) | - | - | - |
 | MIEF1 | 1 | - | - | PTHR16451 (none) | - | - | - |
@@ -235,11 +235,11 @@ carry the gene on a mechanism node with a molecular function that agrees with th
 | MYRF | 1 | - | - | PTHR13029 (none) | - | - | - |
 | NDP | 2 | - | - | PTHR28611 (none) | - | - | - |
 | NHS | 1 | - | - | PTHR23039 (none) | - | - | - |
-| NMNAT1 | 1 | INITIALIZED | GO:0000309 nicotinamide-nucleotide adenylyltransferase activity; GO:0004515 nicotinate-nucleotide adenylyltransferase activity | PTHR12039 (COMPLETE) | nad_biosynthesis_salvage | 0 / 1 | DROME Nmnat (DRAFT), yeast NMA2 (COMPLETE), yeast NMA1 (COMPLETE), SCHPO SPAC806.06c (DRAFT) |
+| NMNAT1 | 1 | INITIALIZED | GO:0000309 nicotinamide-nucleotide adenylyltransferase activity; GO:0004515 nicotinate-nucleotide adenylyltransferase activity | PTHR12039 (COMPLETE) | nad_biosynthesis_salvage | 0 / 1 | DROME/Nmnat (DRAFT), yeast/NMA2 (COMPLETE), yeast/NMA1 (COMPLETE), SCHPO/SPAC806.06c (DRAFT) |
 | NR2E3 | 1 | - | - | PTHR24083 (none) | - | - | - |
 | NYX | 1 | COMPLETE | - | PTHR24369 (none) | - | - | - |
-| OAT | 1 | COMPLETE | GO:0004587 L-ornithine transaminase activity | PTHR11986 (COMPLETE) | arginine_catabolism_arginase_pathway, proline_metabolism | - | yeast CAR2 (COMPLETE), SCHPO car2 (COMPLETE) |
-| OPA1 | 1 | COMPLETE | GO:0140523 GTPase-dependent fusogenic activity; GO:0180020 membrane bending activity | PTHR11566 (none) | mitochondrial_dynamics | - | DANRE opa1 (COMPLETE), worm eat-3 (IN_PROGRESS), yeast DNM1 (COMPLETE) |
+| OAT | 1 | COMPLETE | GO:0004587 L-ornithine transaminase activity | PTHR11986 (COMPLETE) | arginine_catabolism_arginase_pathway, proline_metabolism | - | yeast/CAR2 (COMPLETE), SCHPO/car2 (COMPLETE) |
+| OPA1 | 1 | COMPLETE | GO:0140523 GTPase-dependent fusogenic activity; GO:0180020 membrane bending activity | PTHR11566 (none) | mitochondrial_dynamics | - | DANRE/opa1 (COMPLETE), worm/eat-3 (IN_PROGRESS), yeast/DNM1 (COMPLETE) |
 | OPA3 | 1 | - | - | PTHR12499 (none) | - | - | - |
 | OPN1LW | 2 | COMPLETE | GO:0008020 G protein-coupled photoreceptor activity; GO:0005502 11-cis retinal binding | PTHR24240 (COMPLETE) | visual_phototransduction | 1 / 1 | - |
 | OPN1MW | 1 | COMPLETE | GO:0008020 G protein-coupled photoreceptor activity; GO:0005502 11-cis retinal binding | PTHR24240 (COMPLETE) | visual_phototransduction | 1 / 1 | - |
@@ -247,7 +247,7 @@ carry the gene on a mechanism node with a molecular function that agrees with th
 | OPTN | 1 | COMPLETE | GO:0030674 protein-macromolecule adaptor activity; GO:0070530 K63-linked polyubiquitin modification-dependent protein binding | PTHR31553 (none) | mitophagy | - | - |
 | OTX2 | 2 | DRAFT | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific; GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific | PTHR45793 (none) | body_axis_specification, neural_ectoderm_anteroposterior_specification | - | - |
 | OVOL2 | 1 | - | - | PTHR10032 (none) | - | 0 / 1 | - |
-| PAX6 | 4 | COMPLETE | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific; GO:0000978 RNA polymerase II cis-regulatory region sequence-specific DNA binding; GO:0001221 transcription coregulator binding | PTHR45636 (none) | retinal_determination_network | - | mouse Pax6 (COMPLETE), DANRE pax6a (COMPLETE), DROME ey (COMPLETE) |
+| PAX6 | 4 | COMPLETE | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific; GO:0000978 RNA polymerase II cis-regulatory region sequence-specific DNA binding; GO:0001221 transcription coregulator binding | PTHR45636 (none) | retinal_determination_network | - | mouse/Pax6 (COMPLETE), DANRE/pax6a (COMPLETE), DROME/ey (COMPLETE) |
 | PDE6A | 1 | COMPLETE | GO:0047555 3',5'-cyclic-GMP phosphodiesterase activity | PTHR11347 (COMPLETE) | visual_phototransduction | - | - |
 | PDE6B | 1 | COMPLETE | GO:0047555 3',5'-cyclic-GMP phosphodiesterase activity | PTHR11347 (COMPLETE) | visual_phototransduction | - | - |
 | PDE6C | 3 | COMPLETE | GO:0047555 3',5'-cyclic-GMP phosphodiesterase activity | PTHR11347 (COMPLETE) | visual_phototransduction | 5 / 5 | - |
@@ -257,7 +257,7 @@ carry the gene on a mechanism node with a molecular function that agrees with th
 | PITX2 | 1 | - | - | PTHR45882 (none) | - | - | - |
 | POC1B | 1 | - | - | PTHR44019 (none) | - | - | - |
 | PRDM13 | 1 | - | - | PTHR16515 (COMPLETE) | - | - | - |
-| PROM1 | 1 | - | - | PTHR22730 (none) | - | - | DANRE prom1a (COMPLETE) |
+| PROM1 | 1 | - | - | PTHR22730 (none) | - | - | DANRE/prom1a (COMPLETE) |
 | PRPF31 | 1 | - | - | PTHR13904 (none) | - | - | - |
 | PRPF8 | 1 | - | - | PTHR11140 (none) | - | - | - |
 | PRPH2 | 2 | - | - | PTHR19282 (none) | - | - | - |
@@ -278,17 +278,17 @@ carry the gene on a mechanism node with a molecular function that agrees with th
 | RNU6-9 | 1 | - | - | - | - | - | - |
 | RP1 | 1 | - | - | PTHR23005 (none) | - | - | - |
 | RP2 | 1 | DRAFT | GO:0005096 GTPase activator activity | PTHR15440 (none) | primary_cilium_life_cycle | - | - |
-| RPE65 | 1 | INITIALIZED | GO:0052885 all-trans-retinyl-ester hydrolase, 11-cis retinol forming activity; GO:0052884 all-trans-retinyl-palmitate hydrolase, 11-cis retinol forming activity; GO:0005506 iron ion binding; GO:0016853 isomerase activity | PTHR10543 (none) | retinoid_visual_cycle | - | DANRE rpe65a (COMPLETE) |
+| RPE65 | 1 | INITIALIZED | GO:0052885 all-trans-retinyl-ester hydrolase, 11-cis retinol forming activity; GO:0052884 all-trans-retinyl-palmitate hydrolase, 11-cis retinol forming activity; GO:0005506 iron ion binding; GO:0016853 isomerase activity | PTHR10543 (none) | retinoid_visual_cycle | - | DANRE/rpe65a (COMPLETE) |
 | RPGR | 2 | - | - | PTHR22872 (COMPLETE) | - | - | - |
 | RS1 | 1 | - | - | PTHR46806 (none) | - | - | - |
-| SAG | 1 | COMPLETE | GO:0030547 signaling receptor inhibitor activity | PTHR11792 (COMPLETE) | visual_phototransduction | - | DROME krz (DRAFT) |
+| SAG | 1 | COMPLETE | GO:0030547 signaling receptor inhibitor activity | PTHR11792 (COMPLETE) | visual_phototransduction | - | DROME/krz (DRAFT) |
 | SAMD7 | 1 | - | - | PTHR12247 (none) | - | - | - |
 | SEMA4A | 1 | - | - | PTHR11036 (none) | - | - | - |
 | SLC24A1 | 1 | COMPLETE | GO:0008273 calcium, potassium:sodium antiporter activity | PTHR10846 (COMPLETE) | visual_phototransduction | - | - |
 | SLC39A5 | 1 | - | - | PTHR12191 (none) | - | - | - |
 | SNRNP200 | 1 | - | - | PTHR47961 (none) | - | - | - |
-| SOX2 | 2 | COMPLETE | GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific | PTHR10270 (none) | germ_layer_specification, maternal_to_zygotic_transition, neural_ectoderm_anteroposterior_specification | - | mouse Sox2 (COMPLETE) |
-| SSBP1 | 1 | - | - | PTHR10302 (none) | - | - | DROME mtSSB (COMPLETE) |
+| SOX2 | 2 | COMPLETE | GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific | PTHR10270 (none) | germ_layer_specification, maternal_to_zygotic_transition, neural_ectoderm_anteroposterior_specification | - | mouse/Sox2 (COMPLETE) |
+| SSBP1 | 1 | - | - | PTHR10302 (none) | - | - | DROME/mtSSB (COMPLETE) |
 | TEK | 1 | - | - | PTHR24416 (IN_PROGRESS) | - | 0 / 5 | - |
 | TENM3 | 1 | - | - | PTHR11219 (none) | - | - | - |
 | TGFBI | 2 | - | - | PTHR10900 (none) | - | - | - |
@@ -296,9 +296,9 @@ carry the gene on a mechanism node with a molecular function that agrees with th
 | TMEM126A | 1 | - | - | PTHR16296 (none) | - | - | - |
 | TMEM98 | 1 | - | - | PTHR32510 (none) | - | - | - |
 | TOPORS | 1 | - | - | PTHR46077 (none) | - | - | - |
-| TRPM1 | 1 | COMPLETE | GO:0005261 monoatomic cation channel activity | PTHR13800 (COMPLETE) | - | - | worm gtl-2 (COMPLETE), worm gtl-1 (COMPLETE), worm gon-2 (COMPLETE) |
+| TRPM1 | 1 | COMPLETE | GO:0005261 monoatomic cation channel activity | PTHR13800 (COMPLETE) | - | - | worm/gtl-2 (COMPLETE), worm/gtl-1 (COMPLETE), worm/gon-2 (COMPLETE) |
 | TSPAN12 | 1 | - | - | PTHR19282 (none) | - | - | - |
-| TTC8 | 1 | COMPLETE | - | PTHR44177 (none) | bbsome | - | worm bbs-8 (COMPLETE) |
+| TTC8 | 1 | COMPLETE | - | PTHR44177 (none) | bbsome | - | worm/bbs-8 (COMPLETE) |
 | TTLL5 | 2 | - | - | PTHR12241 (none) | - | - | - |
 | TULP1 | 1 | - | - | PTHR16517 (none) | - | - | - |
 | UBIAD1 | 2 | - | - | PTHR13929 (none) | - | - | - |
@@ -317,72 +317,72 @@ Reviewed orthologues, with the core molecular function on each side. "Same term"
 
 | Gene | Core molecular function | Orthologue | Orthologue core molecular function | Same term |
 |---|---|---|---|---|
-| ABCB6 | GO:0015439 ABC-type heme transporter activity; GO:0140359 ABC-type transporter activity | DROME Hmt-1 (DRAFT, least diverged) | GO:0140359 ABC-type transporter activity; GO:0015439 ABC-type heme transporter activity | yes |
-| ALDH1A3 | - | yeast ALD6 (COMPLETE, other) | GO:0140088 acetaldehyde dehydrogenase (NADP+) activity | - |
-| ALDH1A3 | - | yeast ALD4 (COMPLETE, other) | GO:0004030 aldehyde dehydrogenase [NAD(P)+] activity; GO:0140088 acetaldehyde dehydrogenase (NADP+) activity | - |
-| ALDH1A3 | - | yeast ALD5 (COMPLETE, other) | GO:0004030 aldehyde dehydrogenase [NAD(P)+] activity | - |
-| ANGPT1 | - | DROME CG10359 (COMPLETE, other) | - | - |
-| ATF6 | GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific | worm atf-6 (COMPLETE, other) | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific | no |
-| BBS1 | GO:0031267 small GTPase binding; GO:0005102 signaling receptor binding | worm bbs-1 (COMPLETE, least diverged) | GO:0005198 structural molecule activity | no |
-| BBS2 | GO:0140378 protein complex scaffold activity | worm bbs-2 (COMPLETE, least diverged) | GO:0005198 structural molecule activity | no |
-| BBS9 | GO:0140378 protein complex scaffold activity | worm bbs-9 (COMPLETE, least diverged) | GO:0030674 protein-macromolecule adaptor activity | no |
-| CNGA1 | GO:0005223 intracellularly cGMP-activated cation channel activity (contributes) | worm tax-4 (COMPLETE, other) | GO:0005223 intracellularly cGMP-activated cation channel activity; GO:0030553 cGMP binding | yes |
-| CNGA3 | GO:0005223 intracellularly cGMP-activated cation channel activity (contributes) | worm tax-4 (COMPLETE, other) | GO:0005223 intracellularly cGMP-activated cation channel activity; GO:0030553 cGMP binding | yes |
-| CNGB1 | GO:0005221 intracellularly cyclic nucleotide-activated monoatomic cation channel activity (contributes); GO:0004857 enzyme inhibitor activity | worm tax-2 (COMPLETE, other) | GO:0005216 monoatomic ion channel activity; GO:0005223 intracellularly cGMP-activated cation channel activity (contributes) | no |
-| CNGB3 | GO:0005223 intracellularly cGMP-activated cation channel activity (contributes) | worm tax-2 (COMPLETE, least diverged) | GO:0005216 monoatomic ion channel activity; GO:0005223 intracellularly cGMP-activated cation channel activity (contributes) | yes |
-| CRYAA | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | BOVIN CRYAA (IN_PROGRESS, least diverged) | GO:0044183 protein folding chaperone; GO:0005212 structural constituent of eye lens | yes |
-| CRYAA | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | DANRE cryaa (COMPLETE, least diverged) | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | yes |
-| CRYAA | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | worm hsp-12.3 (IN_PROGRESS, other) | GO:0031072 heat shock protein binding | no |
-| CRYAA | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | worm hsp-12.6 (IN_PROGRESS, other) | GO:0042802 identical protein binding | no |
-| CRYAA | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | worm hsp-16.1 (DRAFT, other) | proposed: holdase chaperone activity | - |
-| CRYAA | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | worm hsp-16.2 (COMPLETE, other) | proposed: holdase chaperone activity | - |
-| CRYAA | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | worm hsp-16.41 (DRAFT, other) | proposed: holdase chaperone activity | - |
-| CRYAA | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | worm hsp-16.48 (DRAFT, other) | proposed: holdase chaperone activity | - |
-| CRYAA | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | DROME Hsp26 (DRAFT, other) | proposed: holdase chaperone activity | - |
-| CRYAA | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | DROME Hsp27 (DRAFT, other) | proposed: holdase chaperone activity | - |
-| CRYAA | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | DROME Hsp22 (DRAFT, other) | GO:0140309 unfolded protein holdase activity | no |
-| CRYAA | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | DROME Hsp23 (DRAFT, other) | GO:0140309 unfolded protein holdase activity | no |
-| CTNNB1 | GO:0003713 transcription coactivator activity; GO:0045296 cadherin binding; GO:0045294 alpha-catenin binding | mouse Ctnnb1 (COMPLETE, least diverged) | GO:0045296 cadherin binding; GO:0003713 transcription coactivator activity | yes |
-| CTNNB1 | GO:0003713 transcription coactivator activity; GO:0045296 cadherin binding; GO:0045294 alpha-catenin binding | rat Ctnnb1 (DRAFT, least diverged) | GO:0045296 cadherin binding; GO:0045294 alpha-catenin binding; GO:0003713 transcription coactivator activity | yes |
-| EFEMP1 | GO:0005201 extracellular matrix structural constituent; GO:0005154 epidermal growth factor receptor binding | worm mup-4 (COMPLETE, other) | GO:0098631 cell adhesion mediator activity; GO:0140311 protein sequestering activity | no |
-| EYS | GO:0005201 extracellular matrix structural constituent | worm glp-1 (COMPLETE, least diverged) | GO:0004888 transmembrane signaling receptor activity; GO:0003713 transcription coactivator activity | no |
-| FBN1 | GO:0005201 extracellular matrix structural constituent; GO:0042802 identical protein binding; GO:0005509 calcium ion binding; GO:0005178 integrin binding; GO:0005179 hormone activity | worm mup-4 (COMPLETE, other) | GO:0098631 cell adhesion mediator activity; GO:0140311 protein sequestering activity | no |
-| FBN2 | GO:0005201 extracellular matrix structural constituent; GO:0005509 calcium ion binding; GO:0005179 hormone activity | worm mup-4 (COMPLETE, other) | GO:0098631 cell adhesion mediator activity; GO:0140311 protein sequestering activity | no |
-| FTL | GO:0008199 ferric iron binding; GO:0005198 structural molecule activity; GO:0008198 ferrous iron binding | DROME Fer3HCH (COMPLETE, other) | GO:0004322 ferroxidase activity; GO:0140315 iron ion sequestering activity | no |
-| FZD5 | - | DROME fz2 (COMPLETE, least diverged) | GO:0042813 Wnt receptor activity | - |
-| HSF4 | - | worm hsf-1 (COMPLETE, other) | GO:0003700 DNA-binding transcription factor activity; GO:0043565 sequence-specific DNA binding; GO:0042802 identical protein binding | - |
-| HSF4 | - | yeast HSF1 (COMPLETE, other) | GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific | - |
-| IDH3B | GO:0005198 structural molecule activity | yeast IDH1 (DRAFT, least diverged) | GO:0004449 isocitrate dehydrogenase (NAD+) activity (contributes) | no |
-| IDH3B | GO:0005198 structural molecule activity | SCHPO idh1 (DRAFT, least diverged) | GO:0004449 isocitrate dehydrogenase (NAD+) activity (contributes) | no |
-| IHH | - | DROME hh (DRAFT, other) | GO:0005113 patched binding; GO:0016015 morphogen activity; GO:0140853 cholesterol-protein transferase activity | - |
-| IMPDH1 | GO:0003938 IMP dehydrogenase activity | yeast IMD2 (COMPLETE, other) | GO:0003938 IMP dehydrogenase activity | yes |
-| IMPDH1 | GO:0003938 IMP dehydrogenase activity | yeast IMD4 (COMPLETE, other) | GO:0003938 IMP dehydrogenase activity | yes |
-| IMPDH1 | GO:0003938 IMP dehydrogenase activity | yeast IMD3 (COMPLETE, other) | GO:0003938 IMP dehydrogenase activity | yes |
-| KIF11 | - | SCHPO cut7 (DRAFT, least diverged) | GO:0008574 plus-end-directed microtubule motor activity; GO:0008017 microtubule binding | - |
-| MAK | GO:0004674 protein serine/threonine kinase activity | worm dyf-5 (DRAFT, other) | GO:0004674 protein serine/threonine kinase activity | yes |
-| MCAT | - | yeast MCT1 (COMPLETE, least diverged) | GO:0004314 [acyl-carrier-protein] S-malonyltransferase activity | - |
-| MCAT | - | SCHPO mct1 (DRAFT, least diverged) | GO:0004314 [acyl-carrier-protein] S-malonyltransferase activity | - |
-| NMNAT1 | GO:0000309 nicotinamide-nucleotide adenylyltransferase activity; GO:0004515 nicotinate-nucleotide adenylyltransferase activity | DROME Nmnat (DRAFT, other) | GO:0000309 nicotinamide-nucleotide adenylyltransferase activity; GO:0004515 nicotinate-nucleotide adenylyltransferase activity; GO:0051787 misfolded protein binding | yes |
-| NMNAT1 | GO:0000309 nicotinamide-nucleotide adenylyltransferase activity; GO:0004515 nicotinate-nucleotide adenylyltransferase activity | yeast NMA2 (COMPLETE, other) | GO:0000309 nicotinamide-nucleotide adenylyltransferase activity; GO:0004515 nicotinate-nucleotide adenylyltransferase activity | yes |
-| NMNAT1 | GO:0000309 nicotinamide-nucleotide adenylyltransferase activity; GO:0004515 nicotinate-nucleotide adenylyltransferase activity | yeast NMA1 (COMPLETE, other) | GO:0000309 nicotinamide-nucleotide adenylyltransferase activity; GO:0004515 nicotinate-nucleotide adenylyltransferase activity | yes |
-| NMNAT1 | GO:0000309 nicotinamide-nucleotide adenylyltransferase activity; GO:0004515 nicotinate-nucleotide adenylyltransferase activity | SCHPO SPAC806.06c (DRAFT, other) | GO:0000309 nicotinamide-nucleotide adenylyltransferase activity; GO:0004515 nicotinate-nucleotide adenylyltransferase activity | yes |
-| OAT | GO:0004587 L-ornithine transaminase activity | yeast CAR2 (COMPLETE, least diverged) | GO:0004587 L-ornithine transaminase activity | yes |
-| OAT | GO:0004587 L-ornithine transaminase activity | SCHPO car2 (COMPLETE, least diverged) | GO:0004587 L-ornithine transaminase activity | yes |
-| OPA1 | GO:0140523 GTPase-dependent fusogenic activity; GO:0180020 membrane bending activity | DANRE opa1 (COMPLETE, least diverged) | GO:0140523 GTPase-dependent fusogenic activity | yes |
-| OPA1 | GO:0140523 GTPase-dependent fusogenic activity; GO:0180020 membrane bending activity | worm eat-3 (IN_PROGRESS, least diverged) | GO:0003924 GTPase activity | no |
-| OPA1 | GO:0140523 GTPase-dependent fusogenic activity; GO:0180020 membrane bending activity | yeast DNM1 (COMPLETE, other) | GO:0003924 GTPase activity | no |
-| PAX6 | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific; GO:0000978 RNA polymerase II cis-regulatory region sequence-specific DNA binding; GO:0001221 transcription coregulator binding | mouse Pax6 (COMPLETE, least diverged) | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific; GO:0001227 DNA-binding transcription repressor activity, RNA polymerase II-specific; GO:0001221 transcription coregulator binding | yes |
-| PAX6 | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific; GO:0000978 RNA polymerase II cis-regulatory region sequence-specific DNA binding; GO:0001221 transcription coregulator binding | DANRE pax6a (COMPLETE, least diverged) | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific | yes |
-| PAX6 | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific; GO:0000978 RNA polymerase II cis-regulatory region sequence-specific DNA binding; GO:0001221 transcription coregulator binding | DROME ey (COMPLETE, other) | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific; GO:0000978 RNA polymerase II cis-regulatory region sequence-specific DNA binding | yes |
-| PROM1 | - | DANRE prom1a (COMPLETE, least diverged) | - | - |
-| RPE65 | GO:0052885 all-trans-retinyl-ester hydrolase, 11-cis retinol forming activity; GO:0052884 all-trans-retinyl-palmitate hydrolase, 11-cis retinol forming activity; GO:0005506 iron ion binding; GO:0016853 isomerase activity | DANRE rpe65a (COMPLETE, least diverged) | GO:0052885 all-trans-retinyl-ester hydrolase, 11-cis retinol forming activity | yes |
-| SAG | GO:0030547 signaling receptor inhibitor activity | DROME krz (DRAFT, other) | GO:0001664 G protein-coupled receptor binding; GO:0051019 mitogen-activated protein kinase binding | no |
-| SOX2 | GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific | mouse Sox2 (COMPLETE, least diverged) | GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific | yes |
-| SSBP1 | - | DROME mtSSB (COMPLETE, least diverged) | GO:0003697 single-stranded DNA binding | - |
-| TRPM1 | GO:0005261 monoatomic cation channel activity | worm gtl-2 (COMPLETE, other) | GO:0005261 monoatomic cation channel activity | yes |
-| TRPM1 | GO:0005261 monoatomic cation channel activity | worm gtl-1 (COMPLETE, other) | GO:0005262 calcium channel activity | no |
-| TRPM1 | GO:0005261 monoatomic cation channel activity | worm gon-2 (COMPLETE, other) | GO:0005262 calcium channel activity | no |
-| TTC8 | - | worm bbs-8 (COMPLETE, least diverged) | GO:0060090 molecular adaptor activity | - |
+| ABCB6 | GO:0015439 ABC-type heme transporter activity; GO:0140359 ABC-type transporter activity | DROME/Hmt-1 (DRAFT, least diverged) | GO:0140359 ABC-type transporter activity; GO:0015439 ABC-type heme transporter activity | yes |
+| ALDH1A3 | - | yeast/ALD6 (COMPLETE, other) | GO:0140088 acetaldehyde dehydrogenase (NADP+) activity | - |
+| ALDH1A3 | - | yeast/ALD4 (COMPLETE, other) | GO:0004030 aldehyde dehydrogenase [NAD(P)+] activity; GO:0140088 acetaldehyde dehydrogenase (NADP+) activity | - |
+| ALDH1A3 | - | yeast/ALD5 (COMPLETE, other) | GO:0004030 aldehyde dehydrogenase [NAD(P)+] activity | - |
+| ANGPT1 | - | DROME/CG10359 (COMPLETE, other) | - | - |
+| ATF6 | GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific | worm/atf-6 (COMPLETE, other) | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific | no |
+| BBS1 | GO:0031267 small GTPase binding; GO:0005102 signaling receptor binding | worm/bbs-1 (COMPLETE, least diverged) | GO:0005198 structural molecule activity | no |
+| BBS2 | GO:0140378 protein complex scaffold activity | worm/bbs-2 (COMPLETE, least diverged) | GO:0005198 structural molecule activity | no |
+| BBS9 | GO:0140378 protein complex scaffold activity | worm/bbs-9 (COMPLETE, least diverged) | GO:0030674 protein-macromolecule adaptor activity | no |
+| CNGA1 | GO:0005223 intracellularly cGMP-activated cation channel activity (contributes) | worm/tax-4 (COMPLETE, other) | GO:0005223 intracellularly cGMP-activated cation channel activity; GO:0030553 cGMP binding | yes |
+| CNGA3 | GO:0005223 intracellularly cGMP-activated cation channel activity (contributes) | worm/tax-4 (COMPLETE, other) | GO:0005223 intracellularly cGMP-activated cation channel activity; GO:0030553 cGMP binding | yes |
+| CNGB1 | GO:0005221 intracellularly cyclic nucleotide-activated monoatomic cation channel activity (contributes); GO:0004857 enzyme inhibitor activity | worm/tax-2 (COMPLETE, other) | GO:0005216 monoatomic ion channel activity; GO:0005223 intracellularly cGMP-activated cation channel activity (contributes) | no |
+| CNGB3 | GO:0005223 intracellularly cGMP-activated cation channel activity (contributes) | worm/tax-2 (COMPLETE, least diverged) | GO:0005216 monoatomic ion channel activity; GO:0005223 intracellularly cGMP-activated cation channel activity (contributes) | yes |
+| CRYAA | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | BOVIN/CRYAA (IN_PROGRESS, least diverged) | GO:0044183 protein folding chaperone; GO:0005212 structural constituent of eye lens | yes |
+| CRYAA | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | DANRE/cryaa (COMPLETE, least diverged) | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | yes |
+| CRYAA | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | worm/hsp-12.3 (IN_PROGRESS, other) | GO:0031072 heat shock protein binding | no |
+| CRYAA | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | worm/hsp-12.6 (IN_PROGRESS, other) | GO:0042802 identical protein binding | no |
+| CRYAA | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | worm/hsp-16.1 (DRAFT, other) | proposed: holdase chaperone activity | - |
+| CRYAA | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | worm/hsp-16.2 (COMPLETE, other) | proposed: holdase chaperone activity | - |
+| CRYAA | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | worm/hsp-16.41 (DRAFT, other) | proposed: holdase chaperone activity | - |
+| CRYAA | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | worm/hsp-16.48 (DRAFT, other) | proposed: holdase chaperone activity | - |
+| CRYAA | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | DROME/Hsp26 (DRAFT, other) | proposed: holdase chaperone activity | - |
+| CRYAA | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | DROME/Hsp27 (DRAFT, other) | proposed: holdase chaperone activity | - |
+| CRYAA | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | DROME/Hsp22 (DRAFT, other) | GO:0140309 unfolded protein holdase activity | no |
+| CRYAA | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | DROME/Hsp23 (DRAFT, other) | GO:0140309 unfolded protein holdase activity | no |
+| CTNNB1 | GO:0003713 transcription coactivator activity; GO:0045296 cadherin binding; GO:0045294 alpha-catenin binding | mouse/Ctnnb1 (COMPLETE, least diverged) | GO:0045296 cadherin binding; GO:0003713 transcription coactivator activity | yes |
+| CTNNB1 | GO:0003713 transcription coactivator activity; GO:0045296 cadherin binding; GO:0045294 alpha-catenin binding | rat/Ctnnb1 (DRAFT, least diverged) | GO:0045296 cadherin binding; GO:0045294 alpha-catenin binding; GO:0003713 transcription coactivator activity | yes |
+| EFEMP1 | GO:0005201 extracellular matrix structural constituent; GO:0005154 epidermal growth factor receptor binding | worm/mup-4 (COMPLETE, other) | GO:0098631 cell adhesion mediator activity; GO:0140311 protein sequestering activity | no |
+| EYS | GO:0005201 extracellular matrix structural constituent | worm/glp-1 (COMPLETE, least diverged) | GO:0004888 transmembrane signaling receptor activity; GO:0003713 transcription coactivator activity | no |
+| FBN1 | GO:0005201 extracellular matrix structural constituent; GO:0042802 identical protein binding; GO:0005509 calcium ion binding; GO:0005178 integrin binding; GO:0005179 hormone activity | worm/mup-4 (COMPLETE, other) | GO:0098631 cell adhesion mediator activity; GO:0140311 protein sequestering activity | no |
+| FBN2 | GO:0005201 extracellular matrix structural constituent; GO:0005509 calcium ion binding; GO:0005179 hormone activity | worm/mup-4 (COMPLETE, other) | GO:0098631 cell adhesion mediator activity; GO:0140311 protein sequestering activity | no |
+| FTL | GO:0008199 ferric iron binding; GO:0005198 structural molecule activity; GO:0008198 ferrous iron binding | DROME/Fer3HCH (COMPLETE, other) | GO:0004322 ferroxidase activity; GO:0140315 iron ion sequestering activity | no |
+| FZD5 | - | DROME/fz2 (COMPLETE, least diverged) | GO:0042813 Wnt receptor activity | - |
+| HSF4 | - | worm/hsf-1 (COMPLETE, other) | GO:0003700 DNA-binding transcription factor activity; GO:0043565 sequence-specific DNA binding; GO:0042802 identical protein binding | - |
+| HSF4 | - | yeast/HSF1 (COMPLETE, other) | GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific | - |
+| IDH3B | GO:0005198 structural molecule activity | yeast/IDH1 (DRAFT, least diverged) | GO:0004449 isocitrate dehydrogenase (NAD+) activity (contributes) | no |
+| IDH3B | GO:0005198 structural molecule activity | SCHPO/idh1 (DRAFT, least diverged) | GO:0004449 isocitrate dehydrogenase (NAD+) activity (contributes) | no |
+| IHH | - | DROME/hh (DRAFT, other) | GO:0005113 patched binding; GO:0016015 morphogen activity; GO:0140853 cholesterol-protein transferase activity | - |
+| IMPDH1 | GO:0003938 IMP dehydrogenase activity | yeast/IMD2 (COMPLETE, other) | GO:0003938 IMP dehydrogenase activity | yes |
+| IMPDH1 | GO:0003938 IMP dehydrogenase activity | yeast/IMD4 (COMPLETE, other) | GO:0003938 IMP dehydrogenase activity | yes |
+| IMPDH1 | GO:0003938 IMP dehydrogenase activity | yeast/IMD3 (COMPLETE, other) | GO:0003938 IMP dehydrogenase activity | yes |
+| KIF11 | - | SCHPO/cut7 (DRAFT, least diverged) | GO:0008574 plus-end-directed microtubule motor activity; GO:0008017 microtubule binding | - |
+| MAK | GO:0004674 protein serine/threonine kinase activity | worm/dyf-5 (DRAFT, other) | GO:0004674 protein serine/threonine kinase activity | yes |
+| MCAT | - | yeast/MCT1 (COMPLETE, least diverged) | GO:0004314 [acyl-carrier-protein] S-malonyltransferase activity | - |
+| MCAT | - | SCHPO/mct1 (DRAFT, least diverged) | GO:0004314 [acyl-carrier-protein] S-malonyltransferase activity | - |
+| NMNAT1 | GO:0000309 nicotinamide-nucleotide adenylyltransferase activity; GO:0004515 nicotinate-nucleotide adenylyltransferase activity | DROME/Nmnat (DRAFT, other) | GO:0000309 nicotinamide-nucleotide adenylyltransferase activity; GO:0004515 nicotinate-nucleotide adenylyltransferase activity; GO:0051787 misfolded protein binding | yes |
+| NMNAT1 | GO:0000309 nicotinamide-nucleotide adenylyltransferase activity; GO:0004515 nicotinate-nucleotide adenylyltransferase activity | yeast/NMA2 (COMPLETE, other) | GO:0000309 nicotinamide-nucleotide adenylyltransferase activity; GO:0004515 nicotinate-nucleotide adenylyltransferase activity | yes |
+| NMNAT1 | GO:0000309 nicotinamide-nucleotide adenylyltransferase activity; GO:0004515 nicotinate-nucleotide adenylyltransferase activity | yeast/NMA1 (COMPLETE, other) | GO:0000309 nicotinamide-nucleotide adenylyltransferase activity; GO:0004515 nicotinate-nucleotide adenylyltransferase activity | yes |
+| NMNAT1 | GO:0000309 nicotinamide-nucleotide adenylyltransferase activity; GO:0004515 nicotinate-nucleotide adenylyltransferase activity | SCHPO/SPAC806.06c (DRAFT, other) | GO:0000309 nicotinamide-nucleotide adenylyltransferase activity; GO:0004515 nicotinate-nucleotide adenylyltransferase activity | yes |
+| OAT | GO:0004587 L-ornithine transaminase activity | yeast/CAR2 (COMPLETE, least diverged) | GO:0004587 L-ornithine transaminase activity | yes |
+| OAT | GO:0004587 L-ornithine transaminase activity | SCHPO/car2 (COMPLETE, least diverged) | GO:0004587 L-ornithine transaminase activity | yes |
+| OPA1 | GO:0140523 GTPase-dependent fusogenic activity; GO:0180020 membrane bending activity | DANRE/opa1 (COMPLETE, least diverged) | GO:0140523 GTPase-dependent fusogenic activity | yes |
+| OPA1 | GO:0140523 GTPase-dependent fusogenic activity; GO:0180020 membrane bending activity | worm/eat-3 (IN_PROGRESS, least diverged) | GO:0003924 GTPase activity | no |
+| OPA1 | GO:0140523 GTPase-dependent fusogenic activity; GO:0180020 membrane bending activity | yeast/DNM1 (COMPLETE, other) | GO:0003924 GTPase activity | no |
+| PAX6 | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific; GO:0000978 RNA polymerase II cis-regulatory region sequence-specific DNA binding; GO:0001221 transcription coregulator binding | mouse/Pax6 (COMPLETE, least diverged) | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific; GO:0001227 DNA-binding transcription repressor activity, RNA polymerase II-specific; GO:0001221 transcription coregulator binding | yes |
+| PAX6 | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific; GO:0000978 RNA polymerase II cis-regulatory region sequence-specific DNA binding; GO:0001221 transcription coregulator binding | DANRE/pax6a (COMPLETE, least diverged) | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific | yes |
+| PAX6 | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific; GO:0000978 RNA polymerase II cis-regulatory region sequence-specific DNA binding; GO:0001221 transcription coregulator binding | DROME/ey (COMPLETE, other) | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific; GO:0000978 RNA polymerase II cis-regulatory region sequence-specific DNA binding | yes |
+| PROM1 | - | DANRE/prom1a (COMPLETE, least diverged) | - | - |
+| RPE65 | GO:0052885 all-trans-retinyl-ester hydrolase, 11-cis retinol forming activity; GO:0052884 all-trans-retinyl-palmitate hydrolase, 11-cis retinol forming activity; GO:0005506 iron ion binding; GO:0016853 isomerase activity | DANRE/rpe65a (COMPLETE, least diverged) | GO:0052885 all-trans-retinyl-ester hydrolase, 11-cis retinol forming activity | yes |
+| SAG | GO:0030547 signaling receptor inhibitor activity | DROME/krz (DRAFT, other) | GO:0001664 G protein-coupled receptor binding; GO:0051019 mitogen-activated protein kinase binding | no |
+| SOX2 | GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific | mouse/Sox2 (COMPLETE, least diverged) | GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific | yes |
+| SSBP1 | - | DROME/mtSSB (COMPLETE, least diverged) | GO:0003697 single-stranded DNA binding | - |
+| TRPM1 | GO:0005261 monoatomic cation channel activity | worm/gtl-2 (COMPLETE, other) | GO:0005261 monoatomic cation channel activity | yes |
+| TRPM1 | GO:0005261 monoatomic cation channel activity | worm/gtl-1 (COMPLETE, other) | GO:0005262 calcium channel activity | no |
+| TRPM1 | GO:0005261 monoatomic cation channel activity | worm/gon-2 (COMPLETE, other) | GO:0005262 calcium channel activity | no |
+| TTC8 | - | worm/bbs-8 (COMPLETE, least diverged) | GO:0060090 molecular adaptor activity | - |
 
 Proteins that most human rows were transferred from, for genes with a review (rows, and whether the donor is reviewed):
 

@@ -68,7 +68,7 @@ def gene_block(state):
         famtxt = f"{fam['id']} ({fam['review'] or 'none'})" if fam else "-"
         mods = ", ".join(m["module"] for m in r["modules"]) or "-"
         gc = f"{sum(1 for g in r['gocams'] if g['reviewed'])} / {len(r['gocams'])}" if r["gocams"] else "-"
-        orth = ", ".join(f"{o['organism']} {o['gene']} ({o['status']})" for o in r["reviewed_orthologs"]) or "-"
+        orth = ", ".join(f"{o['organism']}/{o['gene']} ({o['status']})" for o in r["reviewed_orthologs"]) or "-"
         out.append(f"| {sym} | {len(r['entries'])} | {status} | {core} | {famtxt} | {mods} | {gc} | {orth} |")
     return "\n".join(out)
 
@@ -94,7 +94,7 @@ def ortholog_block(state):
             theirs = {c["id"] for c in o["core_molecular_functions"] if c.get("id")}
             same = "yes" if mine & theirs else ("-" if not mine or not theirs else "no")
             out.append(f"| {sym} | {fmt_core((r['review'] or {}).get('core_molecular_functions', []))} | "
-                       f"{o['organism']} {o['gene']} ({o['status']}, {'least diverged' if o['type'] == 'LDO' else 'other'}) | "
+                       f"{o['organism']}/{o['gene']} ({o['status']}, {'least diverged' if o['type'] == 'LDO' else 'other'}) | "
                        f"{fmt_core(o['core_molecular_functions'])} | {same} |")
     out += ["", "Proteins that most human rows were transferred from, for genes with a review (rows, and whether the donor is reviewed):", ""]
     for sym, r in state["genes"].items():
