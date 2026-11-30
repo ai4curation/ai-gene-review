@@ -14,7 +14,7 @@ PTHR47735 PAINT places the conserved voltage-gated potassium-channel complex, po
 
 ## Curation decisions
 
-- Generic ion channel, ion transport, potassium transport, and membrane rows are treated as true parent terms that add no information beyond the accepted KCNQ1 voltage-gated potassium-channel and plasma-membrane rows.
+- Generic ion channel and membrane rows are treated as true parent terms that add no information beyond the accepted KCNQ1 voltage-gated potassium-channel and plasma-membrane rows.
 - Bare `GO:0005515` protein-binding rows are removed under the project policy; removal does not deny the physical interaction, only the uninformative GO term.
 - KCNQ1-to-KCNE and KCNQ1-to-KCNQ5 binding rows are kept as non-core because they capture accessory-subunit assembly, while rows that make KCNQ1 directly bind PKA or PP1 are overannotations of the AKAP9-scaffolded signaling complex.
-- The imported-K+ row is changed to direction-neutral potassium ion transmembrane transport. The KCNQ1 pore conducts K+ down the electrochemical gradient, and a fixed import direction is not supported for this voltage-gated channel.
+- The imported-K+ row is removed as a directional over-propagation from the GO_REF:0000107 mouse projection. The KCNQ1 pore is supported as an outward, depolarization-activated K+ channel in the evidence that supports its export rows.
