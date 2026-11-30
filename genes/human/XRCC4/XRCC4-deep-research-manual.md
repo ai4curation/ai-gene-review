@@ -90,6 +90,7 @@ The newest row on `GO:0003677 DNA binding` rests on 2024 work on intrinsically
 disordered regions of XRCC4 and XLF. That paper reported that the XRCC4
 C-terminal region can make transient DNA contacts, but also states that "the
 CTR of XRCC4 does not contribute notably to the DNA-binding capacity of the
-full-length protein" [PMID:38898102]. The 2024 row should therefore be kept
-because full-length XRCC4 binds DNA, but not treated as proof that the
-C-terminal transient contacts are the main full-length DNA-binding mode.
+full-length protein" [PMID:38898102]. PMID:10202163 separately showed that
+"Xrcc4 binds DNA, and prefers DNA with nicks or broken ends." The 2024 row should
+therefore be kept because full-length XRCC4 binds DNA, but not treated as proof
+that the C-terminal transient contacts are the main full-length DNA-binding mode.
