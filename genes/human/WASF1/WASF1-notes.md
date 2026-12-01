@@ -1,0 +1,9 @@
+# WASF1 manual notes
+
+Deep-research services were unavailable for this review, so the review decisions were made from fetched UniProt, GOA, PAINT and cached primary-publication records.
+
+WASF1/WAVE1 is the WAVE paralog seeded in the original human WAVE work. The 1998 WAVE1 papers show that WAVE acts downstream of Rac to regulate the actin cytoskeleton required for membrane ruffling [PMID:9843499, "WAVE plays a critical role downstream of Rac in regulating the actin cytoskeleton required for membrane ruffling"] and that Scar1/WAVE1 binds the Arp2/3 complex through its carboxyl terminus [PMID:9889097, "both WASP and Scar1 interact with the p21 subunit of the Arp2/3 complex through their carboxyl termini"]. Chen et al. then solved the heteropentameric human WRC with WAVE1 and showed how the VCA region is sequestered in the complex before activation [PMID:21107423].
+
+The conserved rows for SCAR-complex membership, Arp2/3-complex binding, Arp2/3-mediated actin nucleation, actin binding, actin filament polymerization, Rac-linked actin remodeling and lamellipodium localization are therefore core. The generic protein-binding rows are removed as uninformative, the small-GTPase-binding row is treated as a WRC-to-WASF1 over-assignment because Rac contacts CYFIP/Sra1 rather than the WAVE1 chain, and the PKA/AKAP paper is left undecided where its abstract does not expose the actual WASF peptide table.
+
+WAVE1 is brain enriched and the human WASF1 disease paper links truncating variants that disrupt the actin-binding WCA domain to actin-remodeling defects [PMID:29961568, "All three variants are predicted to partially or fully disrupt the C-terminal actin-binding WCA domain"]. Mouse neuronal BDNF/NTRK2 endocytic signaling is plausible enough to keep as non-core through UniProt's similarity synthesis, but the more specific postsynaptic, dendritic and mitochondria-transport transfers were not retained without cached human support for those exact terms.
