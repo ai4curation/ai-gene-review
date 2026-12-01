@@ -20,8 +20,10 @@ PMID:32591542, found by the project's Europe PMC search.
   significant reduction in the phosphorylation level in beta-catenin"]. That
   readout does not isolate PTPRU catalysis.
 
-Decision: NEW NOT GO:0004725 (IDA, PMID:32591542). The IBA, IDA, IMP and IEA
-rows for the same term are UNDECIDED, not removed, because the earlier papers'
-full texts could not be read. Beta-catenin binding and junctional localisation
+Decision: NEW NOT GO:0004725 (IDA, PMID:32591542). The IDA and IMP rows
+for the same term are UNDECIDED, because the earlier papers' full texts could
+not be read. The IBA and IEA rows are MARK_AS_OVER_ANNOTATED, with source
+defects for the PAINT node and the UniProt EC number. just paint-losses: no
+IRD/IKR found, but Q92729 is not a leaf of the cached PTHR24051 tree. Beta-catenin binding and junctional localisation
 are kept as the core function. This NOT contradicts experimental and IBA rows,
 so it should be reported to GO and PAN-GO.

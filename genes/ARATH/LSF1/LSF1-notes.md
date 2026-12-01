@@ -15,11 +15,17 @@ PMC search. Both it and PMID:20018601 were read in full text.
   catalytic Cys [PMID:31266901 "Thus, glucan binding, but not phosphatase
   activity, is required for the function of LSF1 in starch degradation."].
 - The 2010 paper behind the IMP carbohydrate phosphatase row did not measure
-  LSF1 activity and states [PMID:20018601 "Superficially, our experiments would
-  seem to rule out a significant role for LSF1 as a glucan phosphatase."].
+  LSF1 activity. Its data argue against a SEX4-like role, but the authors
+  then keep two hypotheses open [PMID:20018601 "However, both of these sorts of
+  experiments might fail to reveal a glucan phosphatase activity of LSF1, for
+  the following reasons."]: dephosphorylation of a different set of glucan
+  chains, or protein dephosphorylation. The 2019 data answer the first (no
+  glucan phosphatase activity of the BAM1-LSF1 complex; catalytic Cys
+  dispensable). The second is untested.
 
 Decision: NEW NOT GO:0019203 (IDA). The IMP and IEA carbohydrate phosphatase
-rows are REMOVE (full text of the IMP source read). The ARBA "phosphatase
+rows are REMOVE (full text of the IMP source read), with source defects for TAIR
+(IMP row) and InterPro (IPR045204 mapping, suspected). The ARBA "phosphatase
 activity" row is MARK_AS_OVER_ANNOTATED, because protein phosphatase activity
-was never tested. NEW starch binding (IMP, CBM48 W479A W514A). This NOT
+was never tested. NEW starch binding (IDA: W479A W514A abolishes starch binding in vivo). This NOT
 contradicts a TAIR IMP row and should be reported.

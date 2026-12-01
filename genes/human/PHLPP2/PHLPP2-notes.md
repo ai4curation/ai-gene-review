@@ -29,10 +29,15 @@ GOA plus PMID:40168118, found by the project's Europe PMC search
   that PHLPP evolved from an ancestral phosphatase that lost activity in the
   metazoan ancestor."].
 
-Decision: a NEW NOT row (IDA, PMID:40168118) for GO:0004722. The four positive
-rows for the same term (two EXP, one IBA, one IEA) are UNDECIDED rather than
-removed. The EXP rows faithfully reflect their papers, and the conflict between
-laboratories has not been adjudicated. This is the case to report to GO and
+Decision: a NEW NOT row (IDA, PMID:40168118) for GO:0004722. The two EXP rows for
+the same term are UNDECIDED: they faithfully reflect their papers, whose assays
+could not be fully read here. The IBA and IEA rows are MARK_AS_OVER_ANNOTATED,
+with source defects for the PAINT node (GO_CENTRAL) and the UniProt EC/Rhea
+lines, which contradict the entry's own CAUTION [file:human/PHLPP2/PHLPP2-uniprot.txt
+"Purified PHLPP2, after the removal of contaminating phosphatases, exhibits no
+detectable enzymatic activity against Akt in vitro (PubMed:40168118)."].
+just paint-losses: no IRD/IKR found, but Q6ZVD8 is not a leaf of the cached
+PTHR48051 tree. This is the case to report to GO and
 PAN-GO: the NOT contradicts EXP and IBA rows, and the IBA node
 (PTN009184913) is seeded by PHLPP1 and PHLPP2 themselves.
 

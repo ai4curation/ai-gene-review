@@ -21,4 +21,7 @@ project's Europe PMC search, and its full text was read.
 Decision: NEW NOT GO:0004674 (IDA). The IBA (PTN000686485), EC-based IEA and
 Rhea-based protein serine kinase rows are MARK_AS_OVER_ANNOTATED, not removed,
 because of the substrate caveat. HSP90 and CDC37 protein-binding rows become
-Hsp90 protein binding and protein-folding chaperone binding.
+Hsp90 protein binding and protein-folding chaperone binding. No core molecular
+function is asserted: chaperone client status is not a function of PSKH2.
+Source defects for the PAINT node and the UniProt EC number. just
+paint-losses: no IRD or IKR on this lineage.
