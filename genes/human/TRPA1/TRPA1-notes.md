@@ -7,6 +7,8 @@
 - Human reviewed members in PTHR47143: TRPA1 only. The other reviewed family entries are
   mouse/rat TRPA1, *C. elegans* trpa-1, and three Drosophila channels; this PR therefore
   reviews a singleton human family.
+- Because PTHR47143 has only one reviewed human member, this PR reviews the human TRPA1
+  GOA rows directly and does not add a separate family-review file.
 - `just paint-losses human TRPA1` reported that O75762 is not a leaf of the PTHR47143
   tree, so lineage-specific IRD/IKR losses could not be checked.
 
@@ -70,4 +72,5 @@
   Kremeyer et al. explicitly noted that Trpa1 knockout mice did not show the hearing
   phenotype expected of an essential stereociliary mechanotransduction channel, and direct
   mechanical gating of human TRPA1 remains separate from the strong chemical/cold channel
-  evidence.
+  evidence. The same mouse inner-ear model still lingers in a UniProt by-similarity
+  FUNCTION statement and is now recorded as an upstream statement to check.
