@@ -17,6 +17,7 @@ import pytest
 
 from ai_gene_review.validation.quote_truncation import (
     CutKind,
+    _delimited_token,
     audit_files,
     find_truncation,
     scan_document,
@@ -398,6 +399,32 @@ def test_a_space_before_a_punctuation_continuation_is_still_a_token_boundary() -
     assert cut is not None
     assert cut.kind is CutKind.TOKEN_BOUNDARY
     assert cut.continuation == "(S)-isomers"
+
+
+def test_a_delimited_token_never_crosses_a_line() -> None:
+    """A locally-unmatched opener must not balance against a closer further down.
+
+    Scanning the whole remainder for the matching closer makes the unbalanced-opener
+    fallback almost unreachable: in a flat file or a paper there is nearly always a
+    closer somewhere below, so the completion became that entire span -- newlines and
+    the ``CC`` margin included, which is the very defect the margin fix closed, by
+    another route. ``rest.lstrip()`` has already consumed the wrap and the margin was
+    stripped only at position 0, so a span that crosses a line embeds a margin.
+    """
+    swallowed = "(unclosed and then more text\nCC   later there is a closer) and more"
+    token = _delimited_token(swallowed)
+    assert token == "(unclosed"
+    assert "\n" not in token
+    assert "CC" not in token
+
+
+def test_an_evidence_tag_is_not_a_chemical_name() -> None:
+    """``{`` opens a UniProt evidence tag, never a metabolite.
+
+    Offering ``{ECO:0000255|HAMAP-Rule:MF_00001}`` as a completion would dress an
+    annotation artefact as the chemistry the cut removed.
+    """
+    assert _delimited_token("{ECO:0000255|HAMAP-Rule:MF_00001} rest") is None
 
 
 def test_an_unclosed_delimiter_does_not_swallow_the_rest_of_the_record() -> None:

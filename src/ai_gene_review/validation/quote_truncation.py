@@ -116,8 +116,11 @@ _CHARGE_SIGNS = frozenset({"\u2212", "\u207b"})
 
 #: Opening delimiters a chemical name may begin with, and their closers. A ChEBI name
 #: routinely starts on one -- ``(5-phospho-D-ribosyl)glycinamide``, ``[cytochrome c]``
-#: -- so a continuation beginning here is a name, not punctuation to step over.
-_DELIMITERS = {"(": ")", "[": "]", "{": "}"}
+#: -- so a continuation beginning here is a name, not punctuation to step over. ``{``
+#: is deliberately absent: in a UniProt record it opens an evidence tag, never a
+#: metabolite, and offering ``{ECO:0000255|HAMAP-Rule:MF_00001}`` as the completion
+#: would dress an annotation artefact as the chemistry the cut removed.
+_DELIMITERS = {"(": ")", "[": "]"}
 
 #: What may follow the closing delimiter and still belong to the same name. Like
 #: ``_TOKEN`` but allowing the leading hyphen, because the closer is often mid-name
@@ -263,11 +266,19 @@ def _delimited_token(text: str) -> str | None:
         >>> _delimited_token("(N(1)-methyl)adenine and more")
         '(N(1)-methyl)adenine'
 
-    An unbalanced opener falls back to the whitespace-delimited token, because a
-    completion running to the end of the record would be worse than a short one:
+    The scan covers one line. A closer further down the record is not this name's
+    closer, and a span reaching it would carry the next line's margin, so an opener
+    unbalanced *within the line* falls back to the whitespace-delimited token:
 
         >>> _delimited_token("(unclosed and then more text")
         '(unclosed'
+        >>> _delimited_token("(unclosed text\\nCC   a closer) later")
+        '(unclosed'
+
+    A brace is not a delimiter here, so an evidence tag is not offered as chemistry:
+
+        >>> _delimited_token("{ECO:0000255|HAMAP-Rule:MF_00001} rest") is None
+        True
 
     Text that does not open on a delimiter is not this function's business:
 
@@ -276,19 +287,24 @@ def _delimited_token(text: str) -> str | None:
     """
     if not text or text[0] not in _DELIMITERS:
         return None
-    opener = text[0]
+    # One line only. The caller has already consumed the wrap and stripped the margin
+    # at position 0, so a span crossing a line break would embed the next line's
+    # margin -- the defect the margin fix closed. It also makes the fallback below
+    # reachable: scanning the whole remainder nearly always finds *some* closer.
+    line = text.split("\n", 1)[0]
+    opener = line[0]
     closer = _DELIMITERS[opener]
     depth = 0
-    for i, ch in enumerate(text):
+    for i, ch in enumerate(line):
         if ch == opener:
             depth += 1
         elif ch == closer:
             depth -= 1
             if depth == 0:
-                tail = _DELIMITED_TAIL.match(text[i + 1 :])
-                return text[: i + 1] + (tail.group(0) if tail else "")
-    # Unbalanced: give back the whitespace-delimited token rather than the remainder.
-    return text.split()[0] if text.split() else None
+                tail = _DELIMITED_TAIL.match(line[i + 1 :])
+                return line[: i + 1] + (tail.group(0) if tail else "")
+    # Unbalanced within the line: the whitespace-delimited token, not the remainder.
+    return line.split()[0]
 
 
 def find_truncation(quote_text: str, source_text: str) -> Truncation | None:
