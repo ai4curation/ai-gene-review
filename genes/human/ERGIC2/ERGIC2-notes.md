@@ -1,0 +1,22 @@
+# ERGIC2 notes
+
+ERGIC2 is the human ERV41-like member of the family. PMID:24768165 directly tested ERGIC2 and reports in the
+cached abstract that WLS Golgi-to-ER recycling requires ERGIC2 and that ERGIC2 is also needed for KDEL receptor
+and toxin retrograde trafficking; this supports both the direct IMP row and the PAINT retrograde-traffic row.
+
+PMID:31142615 supports ERGIC2's complex-level role with ERGIC3: the abstract states that human ERGIC2 and
+ERGIC3 form a heteromeric complex, cycle between the ER and Golgi, and act as cargo receptors in both
+anterograde and retrograde trafficking. The GO:0061852 row is therefore retained for ERGIC2, while the sibling
+GO:1990351 transporter-complex row is removed as a stale former parent after GO:0061852 moved under cargo
+receptor complex rather than transporter complex.
+
+Local OAK check on 2026-12-01: GO:0061852 ancestors through is_a/part_of include GO:0062137 cargo receptor
+complex and not GO:1990351 transporter complex; its direct parent is GO:0062137.
+
+UniProt curates ERGIC2 at the ERGIC membrane, cis-Golgi network membrane and ER membrane, with reported cytoplasm
+and nuclear localization. The nucleus rows are kept as non-core; the HPA nucleolus signal is not supported by
+ERGIC2 trafficking biology and is marked over-annotated. The root `cytoplasm`, `membrane` and `endomembrane
+system` rows are too broad once the specific ER/ERGIC/Golgi membrane rows are retained.
+
+The EEF1A1 interaction in PMID:17980171 and the HSD17B2 interactions in PMID:28514442/PMID:33961781 remain
+bare GO:0005515 rows only. They were not promoted to new functional annotations.
