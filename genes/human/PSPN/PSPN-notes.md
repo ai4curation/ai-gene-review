@@ -23,7 +23,7 @@
 
 ## 3. Audit of `PSPN-deep-research-affinage.md`
 - **Overall quality**: `LOW_QUALITY` (`relevance: HIGH`, `correctness: LOW_QUALITY`).
-- **Strengths**: Accurately covers `GFRA4-RET` co-receptor identification (`PMID:11116144`), finger-2 specificity determinants (`PMID:10652334`), lipid-raft-independent `RET` activation (`PMID:15225646`), and cerebral ischemia neuroprotection in `Pspn-/-` mice (`PMID:12093930`).
+- **Strengths**: Accurately covers `GFRA4-RET` co-receptor identification (`PMID:11116144`), finger-2 specificity determinants, lipid-raft-independent `RET` activation (`PMID:15225646`), and cerebral ischemia neuroprotection in `Pspn-/-` mice (`PMID:12093930`).
 - **Defects recorded in `source_defects` (`resource: AFFINAGE`, `record: https://affinage.wi.mit.edu/api/gene/PSPN`)**:
   1. `MISSING_STATEMENT` on `slot: Current model`: Omits **Milbrandt et al. 1998 (`PMID:9491986`)**, the foundational Neuron paper that cloned persephin and established its selective CNS dopaminergic and motor neuron trophic activity and lack of PNS neuron support, and **Bespalov et al. 2011 (`PMID:21200028`)**, which established that PSPN uniquely lacks heparan sulfate and syndecan-3 (`SDC3`) affinity among GFLs.
   2. `WRONG_STATEMENT` on `slot: molecular_activity`: Assigns `GO:0060089` (`molecular transducer activity`) alongside `GO:0048018` (`receptor ligand activity`); PSPN is a secreted extracellular growth factor ligand (`GO:0008083`), not a transmembrane signal transducer.

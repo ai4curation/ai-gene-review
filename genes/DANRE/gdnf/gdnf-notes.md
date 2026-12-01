@@ -5,16 +5,18 @@
 - **UniProtKB**: `Q98TU0` (`GDNF_DANRE`, 235 aa, sequence version 1)
 - **Standard symbol note**: UniProt (`GN   Name=gdnf`), QuickGO (`SYMBOL=gdnf`), and PANTHER (`PTHR12173-entries.csv`) record `gdnf`, whereas ZFIN (`ZFIN:ZDB-GENE-010226-1`) designates this teleost ohnolog `gdnfa` alongside the duplicate paralog `gdnfb` (`UniProtKB:A0A8M3ARX4`, `ZFIN:ZDB-GENE-121214-200`). We preserve the `genes/DANRE/gdnf/` directory and `gene_symbol: gdnf` matching UniProt/GOA and list `gdnfa` and `zGDNF` in `aliases`.
 - **Architecture & Disulfides (`Q98TU0`, `sv: 1`)**:
-  - Signal peptide: residues 1-21; propeptide: residues 22-100; mature secreted monomer: residues 101-235.
+  - Signal peptide: residues 1-19; propeptide: residues 20-87 (preceding the conserved dibasic cleavage site within `86-RLRR-89`); mature secreted C-terminal monomer: residues 90-235 (`file:DANRE/gdnf/gdnf-uniprot.txt`).
   - Intramolecular cystine-knot disulfides (`gfl_cystine_knot`): `Cys142-Cys203`, `Cys169-Cys232`, `Cys173-Cys234` (`PDB:7AB8`, `PDB:7AML`, `PDB:8OS6`).
   - Interchain homodimer disulfide (`gfl_interchain_dimer_disulfide`): `Cys202-Cys202'`.
+- **GOA Row Count Note (`gdnf-goa.tsv` vs `existing_annotations`)**:
+  - `gdnf-goa.tsv` contains 50 data rows because two `GO:0005576 / located_in / ISS / GO_REF:0000024 / UniProtKB:P39905` rows assigned by `UniProt` are identical in every curation column and differ only by annotation date (`20070525` vs `20240313`), yielding 49 distinct `existing_annotations` entries in `gdnf-ai-review.yaml`.
 
 ## Primary Zebrafish Literature Synthesis
 
 1. **Enteric Nervous System Requirement vs Pronephric Kidney Dispensability (`PMID:11237470`)**:
-   - Shepherd et al. 2001 (*Dev. Biol.* 231:420-438) cloned zebrafish `gdnf` and showed expression in the developing gut, pronephric duct, and central nervous system:
+   - Shepherd et al. 2001 (*Dev. Biol.* 231:420-435) cloned zebrafish `gdnf` and showed expression in the developing gut, pronephric duct, and central nervous system:
      > "We also depleted GDNF protein in zebrafish embryos using morpholino antisense oligos and found that GDNF protein is critical for the development of the zebrafish ENS but appears dispensable for the development of the kidney and PMN." [PMID:11237470]
-   - Furthermore, teleost fishes are anamniotes whose definitive adult kidney is a mesonephros preceded by an embryonic pronephros; zebrafish anatomically lack an amniote metanephros and ureteric bud. Thus all five UniProt `ISS` transfers of amniote metanephric/ureteric-bud morphogenesis terms from mouse `P48540` and human `P39905` (`GO:0001656`, `GO:0001658`, `GO:0060688`, `GO:0072107`, `GO:0090190`) are clade-boundary over-propagations (`REMOVE`, `CLADE_BOUNDARY_MISSED`).
+   - Furthermore, teleost fishes are anamniotes whose definitive adult kidney is a mesonephros preceded by an embryonic pronephros; zebrafish anatomically lack an amniote metanephros and ureteric bud. Thus the four UniProt `ISS` transfers of amniote metanephric/ureteric-bud morphogenesis terms from mouse `P48540` and human `P39905` (`GO:0001656`, `GO:0001658`, `GO:0072107`, `GO:0090190`) are clade-boundary over-propagations (`REMOVE`), and the fifth `ISS` row on the general umbrella term `GO:0060688` (`regulation of morphogenesis of a branching structure`, transferred from mouse `Gdnf` `UniProtKB:P48540`) is likewise `REMOVE`d because although teleosts undergo branching morphogenesis in other organs (such as vasculature and gills), this row projects mammalian metanephric ureteric-bud branching onto zebrafish `gdnf`, which lacks a ureteric bud and has no demonstrated branching-morphogenesis role ([PMID:11237470]).
 
 2. **Receptor Activation, Midbrain Dopaminergic Survival, and False `MAP3K` Curation (`PMID:28467503`)**:
    - Saarenpaa et al. 2017 (*PLoS One* 12:e0176166) expressed and purified secreted recombinant zebrafish `GDNF` (`zGDNF`, `Q98TU0`), `zGFRalpha1`, and `zRET` in insect cells and showed that `zGDNF` binds `zGFRalpha1a` (`ZFIN:ZDB-GENE-010226-2`), activates human `RET` signaling via `zGFRalpha1` or mammalian `GFRalpha1` in `MG87RET` SRE-luciferase reporter cells, and promotes survival of cultured mouse embryonic midbrain dopaminergic neurons with potency comparable to human `GDNF`:
