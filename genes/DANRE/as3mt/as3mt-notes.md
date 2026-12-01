@@ -19,10 +19,13 @@ No external provider `-deep-research-<provider>.md` file applies to zebrafish *a
 2. **Hepatic arsenic metabolism in vivo (`PMID:29361514`)**:
    - Bambino et al. (`PMID:29361514`) showed that co-exposure of zebrafish to inorganic arsenic and ethanol downregulates hepatic *as3mt* expression and elevates hepatic inorganic arsenic accumulation, exacerbating unfolded-protein-response activation and fatty liver disease.
 
-## Summary of Annotation Decisions (5 Stub Rows)
+## Summary of Annotation Decisions (5 Stub Rows + 1 `NEW` Row)
 - **`ACCEPT` (3 rows)**:
   - `GO:0030791` `arsenite methyltransferase activity` (`IBA` `PTN001289218`, `IEA` `GO_REF:0000003` `EC:2.1.1.137`) — directly experimentally proven on `Q29R95` in `PMID:22575231` (currently uncurated into GOA as an IDA row!) and supported by `RETAINED` `residue_claims` on `Cys160`, `Cys210`, and `Cys65`.
   - `GO:0005829` `cytosol` (`IBA` `PTN001289218`) — soluble cytoplasmic enzyme lacking signal peptides or transmembrane helices, coupling to cytosolic thioredoxin/GSH systems (`PMID:22575231`).
-- **`REMOVE` (2 rows)**:
-  - `GO:0009404` `toxin metabolic process` (`IBA` `PTN001289218`) — abiotic inorganic arsenite is not an organism-produced biological toxin (`source_defect` on `GO_CENTRAL`).
+- **`MODIFY` (1 row -> `GO:0006805` `xenobiotic metabolic process`)**:
+  - `GO:0009404` `toxin metabolic process` (`IBA` `PTN001289218`) — lateral BP correction from organism-produced biological toxin metabolism (`GO:0009404`) to foreign xenobiotic biotransformation (`GO:0006805`), with `REPOINT` `source_defect` on `GO_CENTRAL`; `GO:0006805` is preferred over `GO:0071722` (`detoxification of arsenic-containing substance`) at the enzymatic/PAINT level because `MMA(III)` intermediates are more cytotoxic than inorganic `As(III)` (`PMID:29894638`).
+- **`REMOVE` (1 row)**:
   - `GO:0018872` `arsonoacetate metabolic process` (`IBA` `PTN001289218`) — zebrafish As3mt produces MMA and DMA from inorganic As(III), never arsonoacetate (`source_defect` on `GO_CENTRAL`).
+- **`NEW` (1 row)**:
+  - `GO:0032259` `methylation` (`IDA` `PMID:22575231`) — proposed alongside `GO:0006805` (`xenobiotic metabolic process`) as core biological process coverage (`core_functions[0].directly_involved_in: [GO:0006805, GO:0032259]`).

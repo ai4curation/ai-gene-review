@@ -26,10 +26,11 @@ No external provider `-deep-research-<provider>.md` file applies to mouse *As3mt
 - **`ACCEPT` (13 rows)**:
   - `GO:0030791` `arsenite methyltransferase activity` (`IBA`, `IEA`, 4 `ISO`, `ISS`) — core enzymatic activity, with `RETAINED` `residue_claims` on `Cys157`, `Cys207`, and `Cys62` on the `IBA` row.
   - `GO:0005829` `cytosol` (`IBA`, `IEA`, 2 `ISO`, `ISS`) — core compartment where canonical As3mt acts.
-  - `GO:0032259` `methylation` (`ISO` from `Q9HBK9`) — most specific valid GO biological process currently available for arsenite biomethylation.
+  - `GO:0032259` `methylation` (`ISO` from `Q9HBK9`) — retained alongside `GO:0006805` (`xenobiotic metabolic process`) as core reaction-class biological process because GO lacks a precomposed 'arsenite methylation' BP term.
 - **`KEEP_AS_NON_CORE` (3 rows)**:
   - `GO:0005739` `mitochondrion` (`HDA` `PMID:18614015`) — MitoCarta organelle proteomics detection (`projects/ORGANELLES.md`).
   - `GO:0046685` `response to arsenic-containing substance` (2 `ISO` rows from rat `Q8VHT6`) — valid whole-organism/cellular xenobiotic response context demonstrated in *As3mt* knockout mice (`PMID:19691357`), downstream of the core methylation reaction.
-- **`REMOVE` (10 rows)**:
-  - `GO:0009404` `toxin metabolic process` (`IBA`, `IEA`, 2 `ISO`, `ISS`) — ontological conflation of abiotic inorganic arsenite with organism-produced biological toxins; `source_defects` filed against `GO_CENTRAL`, `ENSEMBL`, and `UNIPROT`.
+- **`MODIFY` (5 rows -> `GO:0006805` `xenobiotic metabolic process`)**:
+  - `GO:0009404` `toxin metabolic process` (`IBA`, `IEA`, 2 `ISO`, `ISS`) — lateral BP correction from organism-produced biological toxin metabolism (`GO:0009404`) to foreign xenobiotic biotransformation (`GO:0006805`), with `REPOINT` `source_defects` on `GO_CENTRAL`, `ENSEMBL`, and `UNIPROT`. `GO:0006805` is preferred over `GO:0071722` (`detoxification of arsenic-containing substance`) for the enzymatic/propagated rows because AS3MT methylation produces trivalent `MAs(III)` and `DMAs(III)` intermediates that are more cytotoxic than `iAs(III)` (cellular bioactivation, `PMID:29894638`), while whole-animal systemic arsenic clearance/retention in *As3mt*-null mice (`PMID:19691357`) is captured by `GO:0046685` (`KEEP_AS_NON_CORE`).
+- **`REMOVE` (5 rows)**:
   - `GO:0018872` `arsonoacetate metabolic process` (`IBA`, `IEA`, 2 `ISO`, `ISS`) — wrong substrate/pathway (As3mt methylates arsenite and methylarsonite to methylarsenicals, never arsonoacetate); `source_defects` filed against `GO_CENTRAL`, `ENSEMBL`, and `UNIPROT`.
