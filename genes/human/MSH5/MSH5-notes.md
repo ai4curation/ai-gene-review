@@ -5,3 +5,9 @@
 - MSH5 should not inherit canonical mismatch-recognition terms from the MSH2/MSH3/MSH6 branch. InterPro2GO projections of `GO:0006298` mismatch repair, `GO:0030983` mismatched DNA binding, and `GO:0140664` ATP-dependent DNA damage sensor activity were therefore marked as over-propagated rather than treated as evidence for MutSgamma.
 - PMID:22401567 supports the existence of an MSH4-MSH5 DNA repair complex in mitotic cell experiments, but this is peripheral relative to the conserved meiotic MutSgamma crossover role.
 - Generic `GO:0005515` protein-binding rows were removed under the project policy.
+
+## 2026-12-01 AI review follow-up
+
+- Shareable deep research was unavailable in this checkout; the follow-up therefore used the cached GOA/UniProt records and newly cached primary papers under `publications/`.
+- Human hMSH4-hMSH5 primary biochemistry in `PMID:15304223` and `PMID:17977839` shows direct Holliday junction binding and Holliday-junction-provoked ADP-to-ATP exchange by the heterodimer, so the core meiotic MutSgamma molecular function is four-way junction DNA binding rather than generic duplex-DNA binding.
+- `PMID:10029069` establishes hMSH5 as the specific hMSH4 partner, and the hMSH4-hMSH5 activity papers therefore support the MSH5 core function as heterodimeric four-way junction DNA binding.
