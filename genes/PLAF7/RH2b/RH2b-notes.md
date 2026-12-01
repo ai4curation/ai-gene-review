@@ -43,7 +43,10 @@ upstream of the Ca2+ signal and EBA175 surface exposure, but the direct receptor
 remains unidentified. Because the cached 2016 paper is abstract-only, its claim
 that different processed fragments bind RBC receptors is recorded as broader
 than, not a replacement for, the 2011 full-text mapping of binding to the
-N-terminal fragment.
+N-terminal fragment. UniProt curates the 2016 study as showing receptor binding
+by the 250 kDa and 300 kDa processed forms, and the reference findings now
+record this as a formal dispute between the accessible 2011 mapping and the
+later 2016/UniProt fragment-specific summary.
 
 ## GO review decisions
 
@@ -55,8 +58,8 @@ N-terminal fragment.
   the parasitophorous-vacuole entry term used by the earlier RH5, RH1, CyRPA,
   and CSP PLAF7 reviews.
 - The `GO:0044650 adhesion of symbiont to host cell` row is accepted, and the
-  generic ISS `GO:0098609 cell-cell adhesion` transfer is laterally retargeted
-  to that parasite-host term.
+  generic ISS `GO:0098609 cell-cell adhesion` transfer is retargeted from the
+  broad host-neutral wording to that parasite-host term.
 - The `GO:0044647 host-symbiont bicellular tight junction` row is the exact
   parasite-host moving-junction location and is accepted. The generic
   `GO:0005923 bicellular tight junction` and `GO:0070160 tight junction` rows
