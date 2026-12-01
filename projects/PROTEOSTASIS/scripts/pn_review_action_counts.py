@@ -21,6 +21,9 @@ REVIEW_BATCHES = Path("projects/PROTEOSTASIS/review_batches.tsv")
 PROTEIN_BINDING = "GO:0005515"
 CONFIRMED = ("ACCEPT", "KEEP_AS_NON_CORE")
 CHANGED = ("MARK_AS_OVER_ANNOTATED", "MODIFY", "REMOVE")
+# Actions printed individually; anything else (a missing action, PENDING, a
+# new enum value) lands in the *_other_actions remainder, so each list closes.
+LISTED = CONFIRMED + CHANGED + ("UNDECIDED", "TOO_GENERAL")
 
 app = typer.Typer(help=__doc__)
 
@@ -75,6 +78,8 @@ def summarize(counts: Counter[tuple[str, bool]]) -> dict[str, int]:
         "binding_modified": counts[("MODIFY", True)],
         "binding_undecided": counts[("UNDECIDED", True)],
         "binding_accepted": counts[("ACCEPT", True)],
+        "binding_too_general": counts[("TOO_GENERAL", True)],
+        "binding_other_actions": total(True) - total(True, LISTED),
         "other": total(False),
         "other_confirmed": total(False, CONFIRMED),
         "other_core": counts[("ACCEPT", False)],
@@ -85,6 +90,7 @@ def summarize(counts: Counter[tuple[str, bool]]) -> dict[str, int]:
         "other_removed": counts[("REMOVE", False)],
         "other_undecided": counts[("UNDECIDED", False)],
         "other_too_general": counts[("TOO_GENERAL", False)],
+        "other_other_actions": total(False) - total(False, LISTED),
         "new": counts[("NEW", False)] + counts[("NEW", True)],
     }
 

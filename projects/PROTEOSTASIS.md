@@ -225,7 +225,7 @@ mapped.
 | J-domain containing HSP70 cochaperone | `GO:0030544` Hsp70 protein binding | DNAJB13 (radial spoke), DNAJC11 (MICOS), DNAJC14 and others with no HSP70 evidence | DNAJC11 (mitochondrial node), DNAJC27; not yet DNAJB13, DNAJC14 |
 | Peptidyl-prolyl isomerases (cytonuclear) | `GO:0003755` peptidyl-prolyl cis-trans isomerase activity | catalytically dead CWC27, AIP and AIPL1 | all three |
 | N-glycosylation system | `GO:0006487` protein N-linked glycosylation | glycan-trimming enzymes (MAN1B1, EDEM1–3) and glycan-reading lectins (CANX, CALR, LMAN1/2) | the lectins, by excluding the `Lectin chaperone` child node; not yet the trimming enzymes |
-| Cullin substrate adaptors | `GO:1990756` ubiquitin-like ligase-substrate adaptor activity | domain-only members (ABTB3, AHR, ARNT, ANKFY1) and the APC/C inhibitors FBXO5/EMI1 and FBXO43/EMI2 | none yet |
+| Cul1–Cul5 substrate receptor and adaptor nodes | `GO:1990756` ubiquitin-like ligase-substrate adaptor activity | domain-only members (ABTB3, AHR, ARNT, ANKFY1) and the APC/C inhibitors FBXO5/EMI1 and FBXO43/EMI2 | the APC/C inhibitors, by excluding the ZBR-type ZnF F-box subtype on the Cul1 receptor node; also KCTD18 (Cul3 receptor node) and ELOB, ELOC and the Skp1 type (Cullin adaptor node); not yet the domain-only members |
 | Transmembrane protein import (ER) | `GO:0044743` protein transmembrane import into intracellular organelle | all EMC subunits, which insert membrane proteins rather than import soluble ones | none yet |
 
 Exceptions are recorded per node as `excluded_subjects` in the
@@ -469,8 +469,8 @@ PN authors. Applied as a policy:
   propagations as a block list.
 - Add the exceptions in section 4.2 that the mapping files do not yet record
   (TXNDC11, TXNDC16, DNAJC10; HSPB3/7/8/9; DNAJB13, DNAJC14; the
-  mannose-trimming enzymes; the domain-only cullin adaptors and the APC/C
-  inhibitors; the EMC subunits), so that projections stop reaching inactive
+  mannose-trimming enzymes; the domain-only cullin adaptors; the EMC
+  subunits), so that projections stop reaching inactive
   and divergent members.
 - Submit the ontology proposals in section 4.4 and the workbook points in 4.5.
 - Build GO-CAM models for the ER pathway (targeting through ERAD), using the PN's

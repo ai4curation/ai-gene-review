@@ -126,7 +126,8 @@ def test_gaps_counts_only_human_models(gocam_dir: Path) -> None:
 
 
 def test_action_counts_separate_protein_binding(tmp_path: Path) -> None:
-    """Protein-binding rows and NEW proposals are kept out of the other totals."""
+    """Protein-binding rows and NEW proposals are kept out of the other totals,
+    and unlisted actions (here PENDING) land in a remainder so each list closes."""
     review = tmp_path / "GENE1-ai-review.yaml"
     annotations = [
         ("GO:0005515", "REMOVE"),
@@ -135,6 +136,8 @@ def test_action_counts_separate_protein_binding(tmp_path: Path) -> None:
         ("GO:0005737", "KEEP_AS_NON_CORE"),
         ("GO:0005739", "MARK_AS_OVER_ANNOTATED"),
         ("GO:0016887", "NEW"),
+        ("GO:0005515", "PENDING"),
+        ("GO:0008150", "PENDING"),
     ]
     review.write_text(
         yaml.safe_dump(
@@ -154,10 +157,12 @@ def test_action_counts_separate_protein_binding(tmp_path: Path) -> None:
     assert result.exit_code == 0, result.output
     figures = dict(line.split("\t") for line in result.output.strip().splitlines())
     assert figures["genes"] == "1"
-    assert figures["existing"] == "5"
-    assert figures["binding"] == "2"
+    assert figures["existing"] == "7"
+    assert figures["binding"] == "3"
     assert figures["binding_removed"] == "1"
-    assert figures["other"] == "3"
+    assert figures["other"] == "4"
     assert figures["other_confirmed"] == "2"
     assert figures["other_changed"] == "1"
     assert figures["new"] == "1"
+    assert figures["binding_other_actions"] == "1"
+    assert figures["other_other_actions"] == "1"
