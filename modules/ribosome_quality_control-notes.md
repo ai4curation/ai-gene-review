@@ -180,3 +180,73 @@ Suggestions, taken or answered:
   lists `GO:0006515` under `directly_involved_in` on *both* the `GO:0003723` RNA
   binding and the `GO:0043024` ribosomal small subunit binding core functions, so
   nothing is out of step.
+
+## 2026-12-01 — second review follow-up (PR #5752)
+
+The re-review raised one 🟡 and one 🔵. The 🟡 is not a curation error in this
+module: a second human RQC module landed on `main` while this branch was in
+flight.
+
+### The overlapping module, and the canonical choice
+
+`modules/ribosome_quality_control_and_stalled_ribosome_rescue.yaml` was added on
+2026-11-21 under `projects/RGD_PATHWAY_ONTOLOGY` (history record
+`2026-11-21T220727Z-claude-code-42d7a2`) and merged on 2026-11-24, the day before
+this branch was first refreshed. It is also `DRAFT`, `CONCRETE` and human, and
+models the same pathway. Verified by comparing the two files directly rather than
+from the review:
+
+| | This module | The RGD-seeded module |
+| --- | --- | --- |
+| Shared units | 13: ZNF598, ASCC2, ASCC3, TRIP4, PELO, HBS1L, NEMF, LTN1, TCF25, ANKZF1, VCP, GIGYF2, EIF4E2 | the same 13 |
+| Shared complex descriptors | `GO:0180022`, `GO:1990533`, `GO:1990112` | the same three |
+| Unique units | EDF1 `O60869`; ABCE1 `P61221` as a first-class annoton | UFD1 `Q92890`, NPLOC4 `Q8TAT6`; ABCE1 by `module_ref` to `translation_elongation_and_termination#abce1_recycling` |
+| Boundary set by | the RQC biology (issue #3952) | the `PW:0000101` split plan, item 4 |
+
+(The other three accessions unique to this module — `P23396`, `P46783`,
+`P60866` — are the RPS3/RPS10/RPS20 ubiquitination `targets`, not units; the
+other module reaches the same conclusion by its boundary decision (1) and models
+ribosomal proteins in `cytoplasmic_ribosome`.)
+
+Thirteen of fifteen units in common is duplication, not two complementary views,
+so the relationship is now written down in both modules' `notes` and on the
+project page, with `modules/ribosome_quality_control.yaml` named canonical for
+human RQC: its boundary is set by the biology rather than by an RGD pathway
+split, it is the module the RQC project documents, it carries the GO-CAM
+cross-check and the knowledge gaps, it models EDF1, and it keeps the two
+dissociation routes at the same granularity. The RGD-seeded module is retained as
+the pathway-coverage view that carries `PW:0001671` and `PW:0000549`, and the two
+things it does better — the VCP cofactors, and reaching ABCE1 by `module_ref`
+rather than duplicating an annoton — are what the merge should take from it.
+
+The merge itself is **not** done here. It spans two projects' slices and would
+reassign another project's PW coverage obligations, so it is a maintainer call;
+it is recorded as an open item on the project page. Each module now cross-links
+the other, so neither can be read without finding the other.
+
+### Folded in the seventh GO-CAM
+
+`gomodel:65f3ae5c00000257` (RPL26 ufmylation / 60S recycling) is cited by the RGD
+module and was not in this module's six-model cross-check. Checked at source in
+`gocams/65f3ae5c00000257/`: activity `65f3ae5c00000291` is ABCE1 `P61221` typed
+`GO:0017111` on `GO:0032790`, a fourth instance of divergence (a), and activity
+`65f3ae5c00000342` is ASCC3 `Q8N3C0` typed `GO:0016887`, which agrees with the
+ASCC3 review. It is now an `evidence` entry and divergence (a) says "all four
+models". Its own subject — UFM1 conjugation of RPL26 by UFL1 with DDRGK1 and
+CDK5RAP3, reversed by UFSP2 — is a separate stalling-linked 60S pathway outside
+this boundary and is not modelled.
+
+### uS3 in the two prose descriptions
+
+The 🔵 was correct. The top-level `description` and the `collision_sensing` node
+`description` still read "monoubiquitinates the 40S proteins eS10 and uS10,
+extending K63-linked chains on uS10", omitting uS3 even though the annoton now
+names it in its label, `targets` and `role_description`. Both now read "eS10 and
+uS3", matching the curated UniProt statement the annoton quotes
+(`ZNF598-uniprot.txt`: "mediates monoubiquitination of 40S ribosomal proteins
+RPS10/eS10 and RPS3/uS3, and 'Lys-63'-linked polyubiquitination of RPS20/uS10").
+The dropped mention of uS10 monoubiquitination is not a correction of a false
+claim — PMID:36302773 reports that "both uS10 and eS10 were monoubiquitinated in
+a ZNF598-dependent manner" as well as the uS10 polyubiquitination — it is a
+choice to keep the prose aligned with the UniProt statement and the annoton,
+where uS10 carries the K63 chain that the RQT complex reads.

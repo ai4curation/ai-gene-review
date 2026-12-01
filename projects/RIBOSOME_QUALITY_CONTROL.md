@@ -31,7 +31,11 @@ terms such as DNA replication for ASCC2/ASCC3. The pathway is now modelled in
 a concrete human module in six ordered parts, and the six production GO-CAMs in
 `gocams/` that cover parts of the pathway have been cross-checked against the
 reviews — they agree on nine molecular functions and diverge on three, all
-recorded in the module notes.
+recorded in the module notes. A second human module,
+[`modules/ribosome_quality_control_and_stalled_ribosome_rescue.yaml`](../modules/ribosome_quality_control_and_stalled_ribosome_rescue.yaml),
+was curated in parallel under
+[RGD Pathway Ontology](RGD_PATHWAY_ONTOLOGY.md) and covers the same pathway; the
+relationship between the two and the merge that should follow are set out below.
 
 ## Overview
 
@@ -128,6 +132,35 @@ named but unmodelled: it is reviewed, but both of its core functions are nuclear
 Curation decisions, the GO-CAM cross-check table and the open items are in
 [`modules/ribosome_quality_control-notes.md`](../modules/ribosome_quality_control-notes.md).
 
+### Two overlapping modules, and which one is canonical
+
+[`modules/ribosome_quality_control_and_stalled_ribosome_rescue.yaml`](../modules/ribosome_quality_control_and_stalled_ribosome_rescue.yaml)
+models the same pathway. It was added on 2026-11-21 under
+[RGD Pathway Ontology](RGD_PATHWAY_ONTOLOGY.md), from the stalled-ribosome part
+of the RGD translation pathway diagram `PW:0000101`, and merged while the module
+above was still in review; it is also `DRAFT`, `CONCRETE` and human, and shares
+thirteen participants (ZNF598, ASCC2, ASCC3, TRIP4, PELO, HBS1L, NEMF, LTN1,
+TCF25, ANKZF1, VCP, GIGYF2, EIF4E2) and the `GO:0180022`, `GO:1990533` and
+`GO:1990112` complex descriptors with it. That is duplication rather than two
+complementary views, so:
+
+- **`modules/ribosome_quality_control.yaml` is canonical for human RQC.** Its
+  boundary is set by the RQC biology rather than by an RGD pathway split, it is
+  the module this project documents, it carries the GO-CAM cross-check and the
+  knowledge gaps, it models the collision sensor EDF1 — absent from the other
+  module entirely — and it gives ABCE1 a first-class annoton so both
+  dissociation routes sit at the same granularity. Extend and cite this one.
+- **The RGD-seeded module is retained as the RGD pathway-coverage view**, which
+  is what carries `PW:0001671` and `PW:0000549` for that project. It is better in
+  two respects that the merge should take from it: it models the VCP cofactors
+  UFD1 (`Q92890`) and NPLOC4 (`Q8TAT6`), and it reaches ABCE1 by `module_ref` to
+  `translation_elongation_and_termination#abce1_recycling` instead of duplicating
+  an annoton, which fits the fact that ABCE1 is not RQC-specific.
+
+The intended end state is to fold those two into the canonical module and reduce
+the RGD-seeded one to a `module_ref`. That is a maintainer call across two
+projects' slices and is tracked as an open item below rather than done here.
+
 ## Project Status
 
 - [x] Review all 13 candidate genes listed here
@@ -142,5 +175,11 @@ Curation decisions, the GO-CAM cross-check table and the open items are in
 - [ ] Review PTRH1 so part 5 can carry the non-ubiquitinated peptidyl-tRNA
   release route beside ANKZF1 ([PMID:30244831](https://pubmed.ncbi.nlm.nih.gov/30244831/))
 - [ ] Report the three GO-CAM divergences upstream (ABCE1 `GO:0017111` vs
-  `GO:0016887`; ANKZF1 `GO:0004521` vs `GO:0004549`; and the EDF1/TCF25/VCP
-  coverage gaps)
+  `GO:0016887`, in four models including `gomodel:65f3ae5c00000257`; ANKZF1
+  `GO:0004521` vs `GO:0004549`; and the EDF1/TCF25/VCP coverage gaps)
+- [ ] Merge the two overlapping human RQC modules (see above): fold UFD1/NPLOC4
+  and the ABCE1 `module_ref` pattern from
+  `modules/ribosome_quality_control_and_stalled_ribosome_rescue.yaml` into the
+  canonical `modules/ribosome_quality_control.yaml`, then reduce the RGD-seeded
+  module to a `module_ref`. Needs a maintainer decision because it spans this
+  project's slice and [RGD Pathway Ontology](RGD_PATHWAY_ONTOLOGY.md)'s.
