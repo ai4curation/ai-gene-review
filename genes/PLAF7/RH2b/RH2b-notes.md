@@ -29,6 +29,9 @@ during invasion. The 85 kDa fragment and a 15 kDa rRh215 fragment bind
 erythrocytes, and anti-rRh215 antibodies block invasion by RH2b-expressing
 parasites but not by RH2b-disrupted parasites [PMID:21698217, "Antibodies to
 rRh215 block invasion mediated by PfRh2b but not PfRh2a in 3D7 parasites."].
+They also report that the large 285/297 kDa C-terminal fragments did not bind
+erythrocytes in those assays, and propose that the C-terminal fragment instead
+scaffolds the 85 kDa binding domain.
 
 Aniweh et al. specifically connected processed RH2b fragments to
 chymotrypsin-sensitive RBC surface receptor binding, host-symbiont
@@ -37,7 +40,10 @@ tight-junction tracking, and the Ca2+/EBA175 step of merozoite invasion
 signal necessary for EBA175 surface expression."]. The top-level description
 and core function therefore frame the signal cautiously: RH2b binding is
 upstream of the Ca2+ signal and EBA175 surface exposure, but the direct receptor
-remains unidentified.
+remains unidentified. Because the cached 2016 paper is abstract-only, its claim
+that different processed fragments bind RBC receptors is recorded as broader
+than, not a replacement for, the 2011 full-text mapping of binding to the
+N-terminal fragment.
 
 ## GO review decisions
 
@@ -49,8 +55,8 @@ remains unidentified.
   the parasitophorous-vacuole entry term used by the earlier RH5, RH1, CyRPA,
   and CSP PLAF7 reviews.
 - The `GO:0044650 adhesion of symbiont to host cell` row is accepted, and the
-  generic ISS `GO:0098609 cell-cell adhesion` transfer is refined to that
-  parasite-host term.
+  generic ISS `GO:0098609 cell-cell adhesion` transfer is laterally retargeted
+  to that parasite-host term.
 - The `GO:0044647 host-symbiont bicellular tight junction` row is the exact
   parasite-host moving-junction location and is accepted. The generic
   `GO:0005923 bicellular tight junction` and `GO:0070160 tight junction` rows
@@ -60,6 +66,10 @@ remains unidentified.
   native PfRH2-family heparin binding with an antibody that recognizes PfRH2a/b,
   but the paper used heparin as an invasion inhibitor rather than identifying it
   as the unknown RH2b erythrocyte receptor.
+- UniProt curates a YF-motif interaction between RH2b and aldolase FBPA from
+  PMID:22991428. That reference was not part of the GOA seed, so the
+  interaction is noted as an expert question rather than folded into the core
+  receptor-binding activity.
 
 ## PANTHER and PAINT
 
