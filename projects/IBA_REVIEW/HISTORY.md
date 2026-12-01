@@ -135,7 +135,6 @@ evidence**. Flagging a curated IBA as wrong is a strong claim; treat it like one
 
 ---
 
-## 2026-11-11 — High-distance & shallow-parent IBA curation batches (Batches A–E: PRs #6213, #6236, #6271, #6289, and #6482)
 ## 2026-11-21 — Every IBA removal re-judged against the PAINT tree
 
 In November 2026 every IBA row a gene review marked `REMOVE` (788 rows in 561 reviews)
@@ -199,7 +198,9 @@ asked for.
 What this pass changed in how removals are reviewed, and the patterns it added to the
 findings page (18 to 22), are on the [main page](../IBA_REVIEW.md#what-needs-action-now).
 
-## 2026-11-11 — High-distance & shallow-parent IBA curation batches (Batches A–D: PRs #6213, #6236, #6271, and #6289)
+---
+
+## 2026-11-11 — High-distance & shallow-parent IBA curation batches (Batches A–E: PRs #6213, #6236, #6271, #6289, and #6482)
 
 Continued systematic triage of candidates surfaced by
 `uv run python projects/IBA_REVIEW/single_organism_distance.py --candidates --all-regimes`
@@ -233,7 +234,7 @@ IBAs**, **4,469 rated**; **10,028 rated non-self resolved IBA rows** with known 
   - `worm/sir-2.1` (`GO:0005637 nuclear inner membrane` and `GO:0033553 rDNA heterochromatin`, `R1` Tier 4 from human `SIRT1` `UniProtKB:Q96EB6` via `PTN000872223` at `Bilateria`; `KEEP_AS_NON_CORE` $\to$ `MARK_AS_OVER_ANNOTATED` because mammalian lamin-A inner-membrane and eNoSC nucleolar rDNA silencing complex localizations are not demonstrated for *C. elegans* SIR-2.1, which acts at subtelomeric and dosage-compensated X-chromosome chromatin, `PMID:19380489`, `PMID:22393255`; plus `GO:0016740` and `GO:0010468` `MODIFY` refinements).
 - **Batch E — Legacy cross-supergroup ER-membrane over-propagation, vertebrate `TOP2A`/`TOP2B` subfunctionalization, obsolete GO replacement harmonization, and shallow `cytoplasm` / `pyrimidine` refinements ([PR #6482](https://github.com/ai4curation/ai-gene-review/pull/6482)):**
   - `human/DNAJC25` (`GO:0005789 endoplasmic reticulum membrane`, `R1` Tier 6 from *Oryza sativa* `ERDJ7` `UniProtKB:Q2QUP1` via legacy 2018 PAINT node `PTN002544518` shared between `PTHR44176` and `PTHR44653` at `Eukaryota`; `KEEP_AS_NON_CORE` $\to$ `MARK_AS_OVER_ANNOTATED` with `COMPARTMENT_OR_COMPLEX_MISMATCH` because rice donor `Q2QUP1` is a soluble ER-lumenal protein without transmembrane domains whereas human `DNAJC25` has three predicted transmembrane helices and stays at `GO:0016020 membrane` (`ACCEPT`) alongside `GO:0031072 heat shock protein binding` (`NEW` `IC`); plus `NO_FAILURE_NON_CORE` `propagation_review` on `GO:0006457 protein folding` from *S. cerevisiae* `ERJ5` `SGD:S000001937` on `PTN002544518`).
-  - `worm/atg-18` (obsolete `GO:0034045 phagophore assembly site membrane` via `PTN000132136`; `MARK_AS_OVER_ANNOTATED` $\to$ `MODIFY` to `GO:7770114 phagophore membrane` with `TERM_SCOPING_PROBLEM`, harmonizing with sibling `human/WIPI2`, plus structured `propagation_review` on retained Tier 3–5 selective-autophagy and adaptor IBAs `GO:0030674`, `GO:0000425`, `GO:0044804`, and `GO:0061723`).
+  - `worm/atg-18` (obsolete `GO:0034045 phagophore assembly site membrane` via `PTN000132136`; `MARK_AS_OVER_ANNOTATED` $\to$ `MODIFY` to `GO:7770114 phagophore membrane` with `TERM_SCOPING_PROBLEM`, harmonizing with sibling `human/WIPI2`, plus structured `propagation_review` on retained Tier 3–5 selective-autophagy and adaptor IBAs `GO:0030674`, `GO:0000425`, `GO:0044804`, and `GO:0061723`, and `ACCEPT` $\to$ `TOO_GENERAL` on `GO:0005737 cytoplasm` `IEA` and `IDA` rows per `projects/CYTOPLASM.md`).
   - `SCHPO/ura7` (`GO:0005737 cytoplasm`, `R1` Tier 5 from *Drosophila* `CTPsyn` `FB:FBgn0266452` via `PTN000167476`, plus `HDA` `PMID:16823372`, changed from `ACCEPT` $\to$ `TOO_GENERAL` because those rows' own evidence stops at `cytoplasm` while `GO:0005829 cytosol` and `GO:0097268 cytoophidium` are accepted on the review; and `GO:0019856 pyrimidine nucleobase biosynthetic process`, `R1` Tier 3 from *S. cerevisiae* `URA7` `SGD:S000000135` via `PTN000167473`, updated `MODIFY` replacement from `GO:0006221` `TOO_GENERAL` to `GO:0006241 CTP biosynthetic process` with `propagation_review`).
   - `human/GYG1` (`status: INITIALIZED` $\to$ `COMPLETE`; `GO:0005737 cytoplasm`, `R3` Tier 4 from `PomBase:SPAC5H10.12c|PomBase:SPBC4C3.08|PomBase:SPBC4C3.09|WB:WBGene00006863` via `PTN000127027`, plus `IEA` and 2 `ISS` rows, changed from `ACCEPT` $\to$ `TOO_GENERAL` with `propagation_review` alongside adding `GO:0042587 glycogen granule` as a `NEW` `IC` row and `ISS` `GO:0005634 nucleus` `propagation_review`).
   - `human/TOP2B` (`GO:0000819 sister chromatid segregation`, `R4` from single-`TOP2` invertebrate/fungal donors `FB:FBgn0284220|PomBase:SPBC1A4.03c|WB:WBGene00010785`, and `GO:0000712 resolution of meiotic recombination intermediates`, `R1` Tier 5 from *S. pombe* `top2` `PomBase:SPBC1A4.03c`, both on eukaryotic root node `PTN000018888`; `KEEP_AS_NON_CORE` $\to$ `MARK_AS_OVER_ANNOTATED` with `WRONG_ORTHOLOG_OR_PARALOG` and `FUNCTIONAL_DIVERGENCE` because pre-duplication mitotic/meiotic chromosome-segregation roles partition to vertebrate `TOP2A` `PTHR10169:SF14` whereas `TOP2B` `PTHR10169:SF36` diffuses into the cytosol during mitosis, `PMID:9049244`, and acts in interphase transcription and post-meiotic spermatid chromatin remodeling, `PMID:21228215`).
