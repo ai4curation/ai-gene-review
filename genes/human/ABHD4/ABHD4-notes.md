@@ -8,7 +8,7 @@ ABHD4 is the only unreviewed human member of PTHR42886. Human ABHD5 and ABHD8 al
 - **ABHD5 / SF34**: catalytically diverged lipid-droplet coactivator of ATGL/PNPLA2, already reviewed in `genes/human/ABHD5/ABHD5-ai-review.yaml`.
 - **ABHD8 / SF83**: separate adaptor-biased branch with no target-specific lipid substrate established, already reviewed in `genes/human/ABHD8/ABHD8-ai-review.yaml`.
 
-The provider deep-research command failed locally before writing an ABHD4 deep-research file, so the review was assembled manually from the cached UniProt record, GOA, PANTHER/PAINT receipts, Reactome records and four focused ABHD4 papers.
+The provider deep-research command failed locally before writing an ABHD4 deep-research file, and a retry found that the requested Perplexity provider was unavailable in this environment. No external subworker was spawned. The review was assembled manually from the cached UniProt record, GOA, PANTHER/PAINT receipts, Reactome records and five focused ABHD4 papers, including the full-text developmental anoikis study in PMID:32868797.
 
 ## Literature receipts
 
@@ -16,6 +16,7 @@ The provider deep-research command failed locally before writing an ABHD4 deep-r
 - PMID:25853435 has full text in the local cache. Abhd4-null mouse brain lipidomics showed decreased GP-NAEs, lyso-pNAPEs and lyso-NAPSs, and recombinant ABHD4 hydrolyzed NAPS. The paper found ABHD4 is a principal N-acylphospholipid hydrolase in brain, but also that bulk NAPE, NAE and NAS levels are buffered by other pathways.
 - PMID:18227059 is abstract-only and identifies GDE1 as the phosphodiesterase that can cleave GP-NAE intermediates downstream of Abh4.
 - PMID:22488300 is abstract-only and reports an anoikis phenotype after ABHD4 knockdown in cancer cell lines. The abstract states the phenotype was independent of the anandamide pathway, so this was not elevated into a GO biological-process annotation.
+- PMID:32868797 has full text in the local cache. The Katona group showed that Abhd4 is required for anoikis after pathological radial glia progenitor detachment in mouse embryonic brain and for prenatal alcohol exposure-induced apoptosis. This strengthens the developmental-anoikis context for ABHD4 but does not change the reviewed core molecular function from N-acylphospholipid hydrolysis.
 
 ## Family and PAINT
 
@@ -23,6 +24,6 @@ PTHR42886 is heterogeneous. The SF21 ABHD4 branch has direct one-to-one mouse su
 
 The GO:0005811 lipid droplet IBD at PTN000106002 predates the ABHD4/ABHD5 duplication and is driven by ABHD5/Pummelig evidence. ABHD4 has a HuRI interaction with PLIN3, but that is not localization evidence, and there is no direct lipid-droplet localization in the ABHD4 UniProt record or cached hydrolase papers.
 
-The GO:0006654 and GO:0042171 IBDs at PTN008676419 are broad acyltransferase/PA-biosynthesis assertions supported by human ABHD5, yeast ICT1 and plant CGI-58 branches. They over-propagate into the ABHD4 hydrolase branch. The GO:0055088 lipid-homeostasis row at the same ancestral node rests only on the distant Arabidopsis CGI-58 seed.
+PTN008676419 contains recent GO:0004620 and GO:0052689 hydrolase IBDs seeded partly by mouse Abhd4, so it is not an ABHD5/ICT1/plant-only node; those rows likely postdate the reviewed ABHD4 GOA snapshot because `just paint-losses human ABHD4` reports no loss on the ABHD4 lineage. The GO:0006654 and GO:0042171 rows at the same node are older acyltransferase/PA-biosynthesis assertions supported by human ABHD5, yeast ICT1 and plant CGI-58 branches and over-propagate into the ABHD4 hydrolase branch. The GO:0055088 lipid-homeostasis row at the same ancestral node rests only on the distant Arabidopsis CGI-58 seed.
 
 No ABHD4 GO-CAM or multi-gene module was found. `gocams/index.tsv` and the existing `triacylglycerol_lipolysis` module mention ABHD5 but not ABHD4, and ABHD4's N-acylphospholipid hydrolase role has no second human protein that forms a stable reviewable module here.
