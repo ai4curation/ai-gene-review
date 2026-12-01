@@ -11,11 +11,18 @@ one of them stayed invisible to the others (issue #6021):
 - GO-CAM reviews were schema-validated and nothing else.
 
 This module locates quotes structurally, so one walker serves every document
-kind, and sorts each quote into one of three outcomes:
+kind, and sorts each quote into one of these outcomes:
 
 - **verified**: the quote is a verbatim (normalised) substring of its source;
 - **failed**: the source does not resolve, is not cached, or does not contain the
   quote -- an error;
+- **DR GO only** (``dr_go_only``): the quote is verbatim, but from a cached
+  UniProt record and only from its ``DR   GO;`` lines, which restate the
+  record's annotations rather than support them -- an error (issue #6970),
+  found by ``uniprot_quote_source.cross_reference_check`` as in gene reviews.
+  Quotes of only ``DR   InterPro``/``DR   PANTHER`` lines are not flagged here:
+  these documents mostly cite them for family membership, which they support;
+  gene reviews warn on them where they back a function claim;
 - **unchecked**: the source is a kind nothing in the repository can read (a URL,
   a bare database id). Reported, and counted, so that output never implies these
   were verified.
@@ -33,6 +40,10 @@ any other failure is an error. The baseline only ever shrinks:
 
     just validate-quotes                     # check the default scope
     just validate-quotes --prune-baseline    # drop entries that now pass
+
+A check added later brings its own outcome, which is seeded once with the
+failures that existed when it was introduced (``--seed-outcome dr_go_only``)
+and only shrinks from then on.
 
 Gene reviews are not in the default scope: ``validator.py`` already checks their
 ``file:``/``Reactome:`` quotes (``local_source_text``) and their literature quotes.
@@ -59,6 +70,12 @@ from ai_gene_review.validation.local_source_text import (
     quote_matches,
     resolve_local_source,
 )
+from ai_gene_review.validation.uniprot_quote_source import (
+    CROSS_REFERENCE_MESSAGES,
+    DR_GO_CHECK,
+    cross_reference_check,
+    is_uniprot_source,
+)
 from ai_gene_review.validation.supporting_text import (
     LITERATURE_PREFIXES,
     build_supporting_text_validator,
@@ -68,7 +85,8 @@ from ai_gene_review.validation.supporting_text import (
 BASELINE_PATH = PROJECT_ROOT / "conf" / "quote_check_baseline.yaml"
 
 #: Document kinds checked by ``just validate-quotes``: every committed YAML that
-#: carries quotes and is not a gene review. Prediction reviews are covered by
+#: carries quotes and is not a gene review, including regulatory-evidence sidecars.
+#: Prediction reviews are covered by
 #: ``prediction_evidence`` and are listed so the census is complete.
 DEFAULT_GLOBS = (
     "modules/**/*.yaml",
@@ -78,6 +96,7 @@ DEFAULT_GLOBS = (
     "models/**/*.yaml",
     "projects/**/*.yaml",
     "genes/*/*/*-predictions-review.yaml",
+    "genes/*/*/*-regulatory-evidence.yaml",
     "issues/*/*/issue.yaml",
 )
 
@@ -96,10 +115,12 @@ class Outcome(str, Enum):
     NOT_FOUND = "not_found"
     UNRESOLVED = "unresolved"
     UNCHECKED = "unchecked"
+    #: Verbatim, but every matched line is a UniProt ``DR   GO;`` cross-reference.
+    DR_GO_ONLY = "dr_go_only"
 
 
 #: Outcomes that are errors unless baselined.
-FAILURES = frozenset({Outcome.NOT_FOUND, Outcome.UNRESOLVED})
+FAILURES = frozenset({Outcome.NOT_FOUND, Outcome.UNRESOLVED, Outcome.DR_GO_ONLY})
 
 
 @dataclass(frozen=True)
@@ -204,9 +225,12 @@ def check_quote(
         source = resolve_local_source(ref, project_root)
         if source is None:
             return QuoteResult(quote, Outcome.UNRESOLVED, f"{ref} does not resolve to a file")
-        if quote_matches(quote.text, source):
-            return QuoteResult(quote, Outcome.VERIFIED)
-        return QuoteResult(quote, Outcome.NOT_FOUND, f"not a verbatim substring of {ref}")
+        if not quote_matches(quote.text, source):
+            return QuoteResult(quote, Outcome.NOT_FOUND, f"not a verbatim substring of {ref}")
+        if is_uniprot_source(source) and cross_reference_check(quote.text, source) == DR_GO_CHECK:
+            message, suggestion = CROSS_REFERENCE_MESSAGES[DR_GO_CHECK]
+            return QuoteResult(quote, Outcome.DR_GO_ONLY, f"{message}. {suggestion}")
+        return QuoteResult(quote, Outcome.VERIFIED)
     if literature_prefix(ref) is not None:
         if validator is None:
             validator, _ = build_supporting_text_validator(project_root / "publications")
@@ -236,7 +260,11 @@ def check_quote(
 Baseline = Dict[str, Dict[str, Set[str]]]
 
 #: The outcome keys a baseline may use.
-BASELINE_OUTCOMES = (Outcome.NOT_FOUND.value, Outcome.UNRESOLVED.value)
+BASELINE_OUTCOMES = (Outcome.NOT_FOUND.value, Outcome.UNRESOLVED.value, Outcome.DR_GO_ONLY.value)
+
+#: Outcomes added after the baseline was created. Each may be seeded once, with
+#: the failures that existed when its check was introduced (``--seed-outcome``).
+NEW_CHECK_OUTCOMES = (Outcome.DR_GO_ONLY.value,)
 
 
 def load_baseline(path: Optional[Path] = None) -> Baseline:
@@ -326,7 +354,9 @@ def write_baseline(entries: Baseline, path: Optional[Path] = None) -> None:
         "# Each entry is quote_digest(reference_id, supporting_text) for a quote that\n"
         "# failed when its document kind was brought under the check (issue #6021),\n"
         "# listed under its outcome: not_found (the source exists but does not contain\n"
-        "# the quote; fixable now) or unresolved (the source is missing).\n"
+        "# the quote; fixable now), unresolved (the source is missing) or dr_go_only\n"
+        "# (the quote is only UniProt DR GO lines, seeded when that check was added in\n"
+        "# issue #6970).\n"
         "# Listed quotes are reported as WARNINGs; any other failure is an ERROR.\n"
         "# Fix a quote, then shrink this file with:\n"
         "#   just validate-quotes --prune-baseline\n"
@@ -376,7 +406,20 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         help="Create the baseline from every current failure, over the full default "
         "scope. Refuses when the baseline already exists: once created it only shrinks",
     )
+    mode.add_argument(
+        "--seed-outcome",
+        choices=NEW_CHECK_OUTCOMES,
+        help="Add the current failures of one outcome a newer check introduced, over the "
+        "full default scope. Refuses once the baseline holds any entry for it",
+    )
     args = parser.parse_args(argv)
+    if args.seed_outcome and args.files:
+        parser.error("--seed-outcome needs the full default scope; pass no files")
+    if args.seed_outcome and any(args.seed_outcome in v for v in load_baseline().values()):
+        parser.error(
+            f"{BASELINE_PATH} already lists {args.seed_outcome} failures and only shrinks; "
+            "fix failures instead"
+        )
     if args.init_baseline and args.files:
         parser.error("--init-baseline needs the full default scope; pass no files")
     if args.init_baseline and BASELINE_PATH.exists():
@@ -417,8 +460,9 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     print(
         f"Quotes: {totals['verified']} verified; "
         f"{totals['not_found']} not found in their source and "
-        f"{totals['unresolved']} with a missing source "
-        f"({blocking} blocking, {totals['not_found'] + totals['unresolved'] - blocking} baselined); "
+        f"{totals['unresolved']} with a missing source and "
+        f"{totals['dr_go_only']} citing only UniProt DR GO lines "
+        f"({blocking} blocking, {sum(totals[o.value] for o in FAILURES) - blocking} baselined); "
         f"{len(unparseable)} unparseable file{'' if len(unparseable) == 1 else 's'}; "
         f"{totals['unchecked']} unchecked (no readable source); {len(files)} files"
     )
@@ -429,6 +473,17 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
             return 1
         write_baseline(current)
         print(f"Wrote {count_entries(current)} entries to {BASELINE_PATH}")
+        return 0
+    if args.seed_outcome:
+        if unparseable:
+            print("Not seeding: fix the unparseable files first")
+            return 1
+        seeded = {k: {o: set(d) for o, d in v.items()} for k, v in baseline.items()}
+        for k, v in current.items():
+            if v.get(args.seed_outcome):
+                seeded.setdefault(k, {})[args.seed_outcome] = set(v[args.seed_outcome])
+        write_baseline(seeded)
+        print(f"Added {count_entries(seeded) - count_entries(baseline)} {args.seed_outcome} entries")
         return 0
     if args.prune_baseline:
         if unparseable:

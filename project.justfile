@@ -203,6 +203,32 @@ paint-review-coverage *args="":
 paint-losses organism gene:
     uv run python -m ai_gene_review.validation.gene_paint_losses {{organism}} {{gene}}
 
+# Download the PANTHER release trees (speciation/duplication/transfer events, branch
+# lengths), family alignments and full-length sequences into the git-ignored
+# .cache/panther_release/ (one SQLite file, about 1.3 GB; a few minutes). Needed once per
+# PANTHER release by `just phylo` and `just phylo-family`. The live PANTHER tree service
+# times out on many families; this reads the release bundle instead.
+# Example: just fetch-panther-release
+# Example: just fetch-panther-release --force
+fetch-panther-release *args="":
+    uv run python -m ai_gene_review.etl.panther_release fetch {{args}}
+
+# Write genes/<org>/<GENE>/<GENE>-phylo.yaml: for every IBA row, where the PAINT node, its
+# seeds and the gene sit in the PANTHER tree (events, steps, duplications, seed spread),
+# how the gene compares with the seeds in the family alignment, PAINT losses on the path,
+# and the family's curated residue sites read off the alignment. Derived file; a review
+# that overrules an IBA quotes the row's `summary` in supported_by.
+# Example: just phylo human CIRBP
+phylo organism gene:
+    uv run python -m ai_gene_review.etl.gene_phylo {{organism}} {{gene}}
+
+# Write interpro/panther/<PTHR>/<PTHR>-tree-nodes.yaml: for every node of the family's
+# PAINT slice, what it covers in the tree and whether its seeds bracket it or all sit in
+# one branch below it. A node assessment that disputes a placement quotes its `summary`.
+# Example: just phylo-family PTHR11801
+phylo-family family:
+    uv run python -m ai_gene_review.etl.gene_phylo --family {{family}}
+
 # Copy PAINT facts into family-review node_assessments: `evidence` (IBD/IRD/IKR),
 # `negated: true` on losses, and a loss's blocked IBD node as `seeds`. Never sets a
 # verdict or overwrites a curated field; lists losses still judged with a gain verdict.
@@ -382,6 +408,23 @@ descriptions-status organism *args="":
 litscan-module-member *args="":
     uv run ai-gene-review litscan module-member {{args}}
 
+# LitScan gene-gap: rank recent papers by the function-knowledge gap they could
+# close (dark genes, unknown-function families, refuted annotations). Writes a
+# packet + ready-to-file issue bodies to reports/litscan/gene-gap/; never touches
+# GitHub. Scoring rules: conf/litscan/gene_gap.yaml. See docs/litscan_gene_gap.md.
+#   just litscan-gene-gap --days 30
+#   just litscan-gene-gap --date-from 2026-10-27 --date-to 2026-11-26 --include-preprints
+litscan-gene-gap *args="":
+    uv run ai-gene-review litscan gene-gap {{args}}
+
+# Re-apply conf/litscan/gene_gap.yaml to an existing packet, offline (calibration).
+litscan-rescore-gene-gap packet *args="":
+    uv run ai-gene-review litscan rescore-gene-gap {{packet}} {{args}}
+
+# Validate gene-gap scan configs and packets against their LinkML schema.
+litscan-validate-gene-gap *paths="conf/litscan/gene_gap.yaml":
+    uv run ai-gene-review litscan validate-gene-gap {{paths}}
+
 # Shadow issue trackers (issues/<tracker>/, see projects/GO_ANNOTATION_TRACKER.md).
 # Read-only mirror of upstream issues: never reference them by URL or org/repo#N
 # in commits or PRs, and never at-mention anyone but cmungall.
@@ -393,6 +436,75 @@ litscan-module-member *args="":
 # Fetch new and updated upstream issues into issues/<tracker>/ (read-only)
 sync-shadow-issues tracker="go-annotation" *args="":
     uv run ai-gene-review shadow-issues sync {{tracker}} {{args}}
+
+# --- Time-split annotation benchmarks (docs/benchmarks.md) ---
+#   just benchmark-build benchmarks/human-goa-2025-06/human-goa-2025-06-spec.yaml
+#   just benchmark-check benchmarks/human-goa-2025-06/human-goa-2025-06.yaml
+#   just benchmark-export benchmarks/human-goa-2025-06/human-goa-2025-06.yaml
+#   just benchmark-import benchmarks/human-goa-2025-06/human-goa-2025-06.yaml runs/blind.jsonl --from peptalk -o benchmarks/human-goa-2025-06/predictions/blind-peptalk-m.jsonl
+#   just benchmark-score benchmarks/human-goa-2025-06/human-goa-2025-06.yaml -p benchmarks/human-goa-2025-06/predictions/blind-peptalk-m.jsonl
+
+# Draw a benchmark from a BenchmarkSpec into the spec's folder
+benchmark-build spec *args="":
+    uv run ai-gene-review benchmark build {{spec}} -o $(dirname {{spec}}) {{args}}
+
+# Recompute prior-knowledge measures, legacy CAFA labels and difficulty in place (no redraw); --probes FILE adds exposure
+benchmark-measure benchmark *args="":
+    uv run ai-gene-review benchmark measure {{benchmark}} {{args}}
+
+# Run the deterministic checks; writes <id>-check-report.yaml and .md beside the benchmark
+benchmark-check benchmark *args="":
+    uv run ai-gene-review benchmark check {{benchmark}} {{args}}
+
+# Write generic run inputs: FASTA, claims (ClaimSet YAML) and baseline GOA files
+benchmark-export benchmark *args="":
+    uv run ai-gene-review benchmark export {{benchmark}} {{args}}
+
+# Convert a predictor's native output (--from peptalk|reviews) into Prediction records, or identity probes (--from peptalk-function) into ExposureProbe records
+benchmark-import benchmark *args="":
+    uv run ai-gene-review benchmark import {{benchmark}} {{args}}
+
+# Score Prediction files (JSONL or PredictionSet YAML) per condition, predictor and item
+benchmark-score benchmark *args="":
+    uv run ai-gene-review benchmark score {{benchmark}} {{args}}
+
+# Validate every committed benchmark spec, benchmark, check report, agent evaluation, score report, prediction and probe file
+validate-benchmarks:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    shopt -s nullglob
+    for spec in benchmarks/*/*-spec.yaml; do
+        dir=$(dirname "$spec"); id=$(basename "$spec" -spec.yaml)
+        uv run ai-gene-review benchmark validate "$spec" --class BenchmarkSpec
+        uv run ai-gene-review benchmark validate "$dir/$id.yaml" --class Benchmark
+        for f in "$dir/$id"-check-report.yaml; do uv run ai-gene-review benchmark validate "$f" --class CheckReport; done
+        for f in "$dir"/*-agent-evaluation.yaml; do uv run ai-gene-review benchmark validate "$f" --class AgentEvaluation; done
+        for f in "$dir"/*-scores.yaml; do uv run ai-gene-review benchmark validate "$f" --class ScoreReport; done
+        for f in "$dir"/predictions/*; do uv run ai-gene-review benchmark validate "$f" --class PredictionSet; done
+        for f in "$dir"/probes/*; do uv run ai-gene-review benchmark validate "$f" --class ProbeSet; done
+    done
+
+# Build aigr-benchmark, install the wheel alone in a fresh environment, and run its
+# tests and CLI there; fails if it imports ai-gene-review or needs LinkML at run time.
+test-aigr-benchmark-isolated:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    work="$(mktemp -d)"
+    trap 'rm -rf "$work"' EXIT
+    uv build --package aigr-benchmark --wheel --out-dir "$work/dist"
+    uv venv -q "$work/venv"
+    uv pip install -q --python "$work/venv" "$work"/dist/*.whl pytest
+    if "$work/venv/bin/python" -c "import ai_gene_review" 2>/dev/null; then
+        echo "aigr-benchmark pulled in ai-gene-review" >&2; exit 1
+    fi
+    (cd packages/aigr-benchmark && "$work/venv/bin/python" -I -m pytest -q -p no:cacheprovider -c pyproject.toml --rootdir . tests)
+    "$work/venv/bin/aigr-benchmark" validate benchmarks/human-goa-2025-06/human-goa-2025-06.yaml --class Benchmark
+
+# Regenerate the benchmark schema's JSON Schema and Pydantic model (commit both).
+# Run from the package's src/ so the recorded source_file does not depend on the checkout.
+gen-benchmark-models:
+    cd packages/aigr-benchmark/src && uv run gen-json-schema aigr_benchmark/schema/benchmark.yaml > aigr_benchmark/schema/benchmark.schema.json.tmp && mv aigr_benchmark/schema/benchmark.schema.json.tmp aigr_benchmark/schema/benchmark.schema.json
+    cd packages/aigr-benchmark/src && uv run gen-pydantic aigr_benchmark/schema/benchmark.yaml > aigr_benchmark/datamodel/benchmark_model.py.tmp && mv aigr_benchmark/datamodel/benchmark_model.py.tmp aigr_benchmark/datamodel/benchmark_model.py
 
 # List shadow issues waiting for triage, shadow work, or rating
 outstanding-shadow-issues tracker="go-annotation" *args="":
@@ -414,6 +526,15 @@ validate-shadow-issues tracker="go-annotation":
 # Check a commit message or PR body file for text that would notify upstream curators.
 check-upstream-refs +files:
     python3 src/ai_gene_review/shadow_issues/guard.py {{files}}
+
+# Optional isolated sequence read through the claude CLI (FEAT + PSEUDO prompts of
+# fable-sequence-to-function, with shuffled and catalytic/decoy controls). Bills 3-5
+# model calls to the signed-in claude account. For a clean blind control use
+# peptalk-llm (`sequence-read blind-fasta` / `import-peptalk`); the default mode is the
+# reviewing agent's own in-context read. See .claude/skills/sequence-read/SKILL.md.
+# Example: just sequence-read human PTEN --model claude-fable-5-2 --effort high
+sequence-read organism gene *args="":
+    uv run ai-gene-review sequence-read run {{organism}} {{gene}} {{args}}
 
 # Generic provider-selecting entry point documented in AGENTS.md and automation prompts.
 # Supports --provider, --alias, --fallback, --timeout, and --extra-args (which must come last).
@@ -1233,6 +1354,10 @@ validate organism gene:
     set -e
     file="genes/{{organism}}/{{gene}}/{{gene}}-ai-review.yaml"
     uv run ai-gene-review validate --verbose --terms "$file"
+    sidecar="${file%-ai-review.yaml}-regulatory-evidence.yaml"
+    if [[ -f "$sidecar" ]]; then
+        uv run --group dev python projects/P_PUTIDA/validate_regulatory_evidence.py "$sidecar"
+    fi
     echo ""
     echo "Checking PMID references in markdown files..."
     uv run python src/ai_gene_review/tools/validate_pmid_references.py "genes/{{organism}}/{{gene}}/"
@@ -1441,11 +1566,32 @@ validate-changed *files:
 validate-quotes *args:
     uv run python -m ai_gene_review.validation.quote_check {{args}}
 
+# Report supporting_text quotes that end in the middle of a word, with the token
+# from the source that completes each one (see
+# ai_gene_review.validation.quote_truncation). Such a quote still passes
+# validate-quotes -- it is a verbatim substring once whitespace is collapsed --
+# but it usually lost the term it was adduced for ("reduction of 7-cyano-7-" for
+# 7-cyano-7-deazaguanine). Reports only; repairing one edits curated prose.
+# Example: just quote-truncation-audit
+#          just quote-truncation-audit --kind mid_word
+#          just quote-truncation-audit interpro/panther/PTHR14614/PTHR14614-review.yaml
+[group('QC')]
+quote-truncation-audit *args:
+    uv run python -m ai_gene_review.validation.quote_truncation {{args}}
+
 # Validate incoming supporting_text quotes affected by changed local source files.
 # Example: just validate-incoming-quotes HEAD^ HEAD
 [group('QC')]
 validate-incoming-quotes *args:
     uv run python -m ai_gene_review.validation.incoming_quote_dependencies {{args}}
+
+# Example: just full-text-flag-allowlist scan
+#          just full-text-flag-allowlist prune
+# Count supported_by quotes flagged full_text_unavailable by grade, and maintain
+# conf/full_text_flag_allowlist.yaml, which only shrinks (issue #3125).
+[group('QC')]
+full-text-flag-allowlist *args:
+    uv run python -m ai_gene_review.validation.full_text_flag {{args}}
 
 # Example: just local-quote-baseline --prune
 #          just local-quote-baseline --report reports/local-quote-failures.yaml
@@ -1462,6 +1608,18 @@ local-quote-baseline *args:
 ec-class-audit *files:
     uv run python -m ai_gene_review.validation.ec_class_consistency {{files}}
 
+# List every GO:0005737 cytoplasm row the cytoplasm policy (projects/CYTOPLASM.md)
+# would change: eukaryotic ACCEPT/NEW rows, MODIFYs to cytoplasm and core locations
+# (also warned by `just validate`), MODIFY on propagated eukaryotic rows,
+# TOO_GENERAL rows nothing entails, and prokaryotic TOO_GENERAL rows. Prints
+# domain x action tallies and writes reports/cytoplasm-policy.tsv (git-ignored).
+# Loads the GO sqlite snapshot (downloaded on first use) for the TOO_GENERAL
+# entailment; --no-ontology skips it, e.g. offline.
+# Example: just cytoplasm-audit --no-ontology genes/human/TP53/TP53-ai-review.yaml
+[group('QC')]
+cytoplasm-audit *files:
+    uv run python -m ai_gene_review.validation.cytoplasm_policy {{files}}
+
 # List author-supplied GO ids (NEW rows and their extensions, core_functions,
 # proposed_replacement_terms, proposed_parent, isoform_specific_terms) that an
 # offline signal marks obsolete. Same rule as the
@@ -1472,6 +1630,13 @@ ec-class-audit *files:
 [group('QC')]
 obsolete-term-audit *files:
     uv run python -m ai_gene_review.validation.obsolete_authored_terms {{files}}
+
+# List processes that modules assert for a gene and that neither GOA nor the
+# gene's review carries: leads for NEW annotations, not annotations. Writes
+# reports/module-annotation-leads.tsv (git-ignored). See modules/README.md.
+[group('QC')]
+module-annotation-leads *args:
+    uv run python -m ai_gene_review.module_annotation_leads {{args}}
 
 # Validate all gene review files (schema + references + best practices).
 # Uses batch mode for schema and advisory term validation, then the CLI for
@@ -2559,10 +2724,10 @@ family-msa family_id:
 
 # ============== iModulonDB Integration ==============
 
-# Compare gene review with iModulonDB data (for bacterial transcription factors)
+# Summarize published iModulon evidence with matched gene-review context
 # Examples:
 #   just compare-imodulondb PSEPK BenR
-#   just compare-imodulondb ecoli FliA
+#   just compare-imodulondb p_putida PP_3159
 compare-imodulondb organism gene *args="":
     @echo "Comparing {{organism}}/{{gene}} with iModulonDB..."
     uv run python scripts/compare_with_imodulondb_v2.py {{organism}} {{gene}} {{args}}
