@@ -9,3 +9,7 @@ LIMK1 rows for actin cytoskeleton organization are core: LIMK1 inactivates ADF/c
 LIMK1 has solid cytoplasm and nucleus evidence. An MDA-MB-231 fractionation/imaging study tested GFP-LIMK1 targeted to the nucleus or cytoplasm and concluded that both pools can activate downstream FAK/paxillin/Src/AKT/ERK signaling and tumor-cell invasion [PMID:21682918]. Nucleus and cytoplasm should therefore be kept, but cytosol-specific Reactome rows should be checked carefully against whether the event itself places LIMK1 in cytosol rather than using "cytoplasm" loosely.
 
 Bare protein-binding rows to interactors such as PRKCA, TPPP, parkin, CUL1, HSPA8/HSP90, and high-throughput partners are not informative molecular functions and should be removed under the protein-binding policy. The exception is the BHF-UCL parkin paper, where the existing rows to ubiquitin-ligase binding and ubiquitin ligase inhibitor activity capture a more specific functional interaction and are kept as non-core [PMID:17512523].
+
+## 2026-12-01 AI review follow-up
+
+- Addressed the first AI review round by tightening action/reason consistency, rechecking exact primary-paper or curated UniProt support for rows touched in the review, and avoiding directional ciliogenesis claims where the cached PMID:25849865 abstract does not state the specific direction or localization step.

@@ -6,6 +6,10 @@ LIMK2 was cloned with LIMK1 as a second LIM-domain serine/threonine kinase and w
 
 A later mitosis paper found that LIMK2, not LIMK1 or cofilin, acts through TPPP in the RhoA-ROCK pathway to regulate astral microtubule organization; LIMK1 and LIMK2 both affect centrosome focusing [PMID:22328514]. That makes LIMK2's mitotic-spindle localization and astral-microtubule process rows specific and supported, but these are treated as non-core specializations rather than the family's core cofilin-actin function.
 
-The ciliogenesis paper identifies LIMK2 and TESK1 as actin remodeling factors in a network connecting YAP/TAZ activity with ciliary vesicle trafficking [PMID:25849865]. The paper supports the existing IMP rows for negative regulation of cilium assembly, ciliary vesicle localization, and YAP/TAZ nuclear localization, but those are downstream regulatory phenotypes of the actin-remodeling kinase axis and should not be elevated to core function terms for LIMK2.
+The cached abstract for the ciliogenesis paper identifies LIMK2 and TESK1 as actin remodeling factors in a network connecting YAP/TAZ activity with ciliary vesicle trafficking [PMID:25849865]. Because the cached text is abstract-only and does not state the exact directional vesicle, YAP/TAZ, or ciliogenesis claims, those rows should stay unresolved unless the full text is available.
 
 LIMK2 has cytoplasmic and nuclear annotations from an isoform/localization paper [PMID:8954941]. The centrosome and spindle rows should be kept only when grounded in direct LIMK2 evidence, not just a generic UniProt subcellular keyword.
+
+## 2026-12-01 AI review follow-up
+
+- Addressed the first AI review round by tightening action/reason consistency, rechecking exact primary-paper or curated UniProt support for rows touched in the review, and avoiding directional ciliogenesis claims where the cached PMID:25849865 abstract does not state the specific direction or localization step.
