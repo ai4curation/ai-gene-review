@@ -174,3 +174,65 @@ as two GO-CAM-like core functions plus a regulatory one:
    directly_involved_in = protein geranylgeranylation (GO:0018344).
 3. Microtubule-associated regulation of HDAC6: molecular_function = alpha-tubulin binding
    (GO:0043014); location cytosol (GO:0005829).
+
+## 2026-12-01 weekly compliance pass (complex/subunit annotation consistency)
+
+Revisited the review for the weekly compliance sweep, with the batch theme being
+inconsistent annotation of protein complexes and their subunits. FNTA is a good test
+case: one alpha subunit shared between two heterodimeric enzymes, so almost every
+molecular-function row on the entry is really a claim about a complex.
+
+Changes and why:
+
+- **Shared-term action consistency.** The three transferase terms (GO:0004660,
+  GO:0004661, GO:0004662) each carried ACCEPT on their experimental rows and
+  KEEP_AS_NON_CORE on their electronic ones, and the only stated reason was the
+  `enables` qualifier. A review judges the claim, not the evidence code, so the
+  electronic rows are now ACCEPT alongside the others. The qualifier concern is real and
+  is recorded once, as a `WRONG_QUALIFIER` source defect (`enables` -> `contributes_to`)
+  on the GO_REF:0000120 row, with the IDA `contributes_to` row (PMID:19228685) cited as
+  the model. This removes three action-consistency warnings without weakening the
+  qualifier point.
+- **Cytoplasm policy** (`projects/CYTOPLASM.md`). Both GO:0005737 rows were ACCEPT; the
+  review asserts cytosol (GO:0005829) from seven Reactome rows, so they are now
+  TOO_GENERAL. Neither is MODIFY: the IBA row stops at cytoplasm by construction, and the
+  TAS row's evidence is a two-hybrid screen scored cytoplasmic-versus-nuclear, which
+  cannot resolve cytosol from an organelle.
+- **Protein-binding policy.** The 24 bare GO:0005515 rows were MARK_AS_OVER_ANNOTATED,
+  which the policy excludes by name; they are now REMOVE with per-row reasons. These rows
+  are the sharpest illustration of why the term is useless for a shared subunit: the FNTB
+  and PGGT1B rows from one study are indistinguishable even though they record membership
+  in two different enzymes.
+- **GO:0004663 Rab geranylgeranyltransferase activity** (Ensembl IEA from mouse) went
+  from MARK_AS_OVER_ANNOTATED to REMOVE. The summary already said "this is incorrect",
+  and the action has to match the reason. RabGGTase is RABGGTA:RABGGTB plus REP; UniProt
+  records only FNTA:FNTB and FNTA:PGGT1B for P49354, and PMID:31209342 states that the
+  prenyltransferases are three distinct heterodimers whose alpha subunits are not
+  interchangeable.
+- **GO:0008318 protein prenyltransferase activity** (InterPro2GO) moved from
+  KEEP_AS_NON_CORE to TOO_GENERAL. The earlier note (above) reasoned that the specific
+  children are already annotated so no MODIFY is needed, which is exactly the
+  TOO_GENERAL case; KEEP_AS_NON_CORE says "peripheral but as precise as warranted", which
+  is not true of a parent term entailed by two ACCEPTed children. Not MODIFY, because a
+  family signature shared by the FTase, GGTase-I and RabGGTase alpha subunits is not
+  evidence for either child.
+- **GO:0010698 acetyltransferase activator activity** (IDA, BHF-UCL, PMID:19228685) kept
+  as MARK_AS_OVER_ANNOTATED, now with a `WRONG_TERM` source defect and a
+  `suggested_questions` entry. The term's definition is "Binds to and increases the
+  activity of an acetyltransferase"; HDAC6 is a deacetylase. Searched GO via OLS for
+  "deacetylase activator"/"hydrolase activator" molecular functions and found none - only
+  deacetylase catalytic activities and the BP term GO:0051345 - so there is nothing to
+  MODIFY to, and `requested_change: CHECK` with no `corrected_value` is the honest
+  request.
+- **core_functions[2]** no longer lists GO:0060632 in `directly_involved_in`. The row is
+  KEEP_AS_NON_CORE, and what the paper measures is HDAC6 activity, not motility; the
+  description now says so explicitly.
+- Added `reason` to every row, `supported_by` literature/Reactome quotes to the
+  experimental and TAS rows, `findings` to every cited publication and Reactome entry,
+  isoform descriptions, and `hypothesis`/`experiment_type` on the suggested experiments.
+
+Weighted compliance 40.31 -> 93.24; `just validate human FNTA` 34 warnings -> 0.
+
+The seven Reactome cytosol rows still show a `literature_support` gap because their
+support is a `Reactome:` entry rather than a PMID. That is what the evidence actually is,
+and the gap is advisory, so no PMID was invented for them.
