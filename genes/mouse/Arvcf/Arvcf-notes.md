@@ -4,7 +4,7 @@
 - **Orthology & Subfamily**: Murine ortholog of human `ARVCF` (`UniProtKB:O00192`) in `PANTHER:PTHR10372:SF5` (*SPLICING REGULATOR ARVCF*), belonging to the vertebrate p120-catenin / delta-catenin adherens-junction clade (`SF6` `CTNND1`, `SF5` `ARVCF`, `SF9` `CTNND2`, `SF8` `PKP4`).
 - **Domain Organization**:
   - N-terminal head domain with an alternatively spliced coiled-coil region (`11..46`; included in A-type isoforms `P98203-1`/`P98203-2`, omitted in B-type isoforms `P98203-4`/`P98203-5`; Waibler et al. 2001 `PMID:11719554`).
-  - Central continuous 9-armadillo-repeat superhelix (historically annotated as 10 repeats `350..827`) lacking the ~45-aa ARM5–ARM6 wedge insert of desmosomal plakophilins (`PKP1`–`PKP3`).
+  - Central 9-armadillo-repeat domain (historically annotated as 10 repeats `350..827`, sharing the p120ctn-subfamily nine-repeat plus large-insert fold, `PMID:15663951`) conserving the classical-cadherin JMD-binding groove.
   - Intrinsically disordered C-terminal domain (`777..962`) mediating spliceosomal protein interactions (by orthology to human `ARVCF`, Rappe et al. 2014 `PMID:24644279`) and terminating in the conserved class I PDZ-binding motif `959-DSWV-962` (`Trp961` at P-1 in `958-VDSWV-962`).
 - **Verified Key Positions in `P98203` (`sv: 2`)**:
   - **Asn379** (`376-VKANAAA-382`): Conserved polar ARM1 cap residue (`PANTHER:PTHR10372#arm1_classical_jmd_cap_n385`, aligned with human `CTNND1` Asn385 and human `ARVCF` Asn377) characteristic of classical adherens-junction p120/delta-catenins.

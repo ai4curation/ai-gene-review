@@ -2,7 +2,7 @@
 
 ## 1. Identity, Domain Architecture & Verified Sequence Coordinates
 - **Protein**: Catenin delta-2 (also known as Neural plakophilin-related armadillo repeat protein, NPRAP, or Neurojungin), `UniProtKB:Q9UQB3` (`sv: 3`, 1225 aa; chromosomal locus 5p15.2, Cri-du-chat critical region, `PMID:25807484`).
-- **Clade**: Member of the vertebrate **p120-catenin / delta-catenin adherens-junction and synaptic clade** of `PANTHER:PTHR10372` (`SF9` `CTNND2`), closely paralogous to `ARVCF` (`SF5`) and `PKP4`/`p0071` (`SF8`), with which it shares both the continuous nine-armadillo-repeat classical-cadherin JMD-binding superhelix and an extreme C-terminal class I PDZ-binding motif (`1222-DSWV-1225`).
+- **Clade**: Member of the vertebrate **p120-catenin / delta-catenin adherens-junction and synaptic clade** of `PANTHER:PTHR10372` (`SF9` `CTNND2`), closely paralogous to `ARVCF` (`SF5`) and `PKP4`/`p0071` (`SF8`), with which it shares both the conserved nine-armadillo-repeat classical-cadherin JMD-binding groove and an extreme C-terminal class I PDZ-binding motif (`1222-DSWV-1225`).
 - **Verified Canonical Coordinates (`Q9UQB3` `sv: 3`, 1225 aa)**:
   - **Asn569** (`566-VQSNAAA-572`): ARM1 polar JMD-cap residue homologous to `CTNND1` (`O60716`) Asn385 (`PANTHER:PTHR10372#arm1_classical_jmd_cap_n385`).
   - **Lys585** (`582-NKIKAEI-588`): ARM1 H3 electrostatic JMD-groove residue homologous to `CTNND1` (`O60716`) Lys401 (`PANTHER:PTHR10372#arm1_jmd_salt_bridge_k401`, `PMID:20371349`).
