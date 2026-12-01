@@ -197,3 +197,41 @@ the altORF survey [PMID:29083303]. Per `projects/MICROPROTEINS.md` it is a separ
 UniProt entry with its own GOA rows and would get its own folder; it is listed in
 `alternative_products` here only because `fetch-gene` reads UniProt's
 `ALTERNATIVE PRODUCTS` block. Not reviewed here.
+
+## The two PMID:30639358 rows need different upstream fixes
+
+UniProt made two human IDA rows on P35638 out of the GDF15 nutritional-stress paper,
+`GO:0140467` and `GO:0003700` (`DDIT3-goa.tsv` rows 152/155/156, all `ECO:0000314`,
+taxon 9606, `assigned_by UniProt`). Both terms are right for human CHOP, but the paper
+does not support them in the same way, so the two source defects differ.
+
+The paper's only CHOP experiment is mouse: "Wild-type MEFs were seeded onto 12-well
+plates and transfected with 30 nM control siRNA or siRNA for mouse CHOP"
+[PMID:30639358], read out as transcript levels — "knockdown of CHOP significantly
+reduced both basal and tunicamycin-induced GDF15 expression (Figures 3G and S3F)"
+[PMID:30639358]. The human lines (HeLa, HuH7, A549) carry no CHOP manipulation.
+
+- For `GO:0140467` that knockdown *is* evidence of involvement in ISR signalling, so the
+  only defect is the route by which it reaches the human entry: `IDA` -> `ISO`, the
+  `ORTHOLOG_TRANSFER_AS_EXPERIMENTAL` pattern.
+- For `GO:0003700` it is not. A case-insensitive search of the cached full text,
+  STAR Methods included, finds no chromatin immunoprecipitation, ChIP, promoter,
+  reporter, luciferase, EMSA or gel shift, so no assay in the paper demonstrates
+  DNA-binding transcription factor activity in *either* species. A knockdown that lowers
+  a target transcript reaches at most `GO:0010628` positive regulation of gene
+  expression, by IMP on the mouse entry. Re-pointing this row to `ISO` would therefore
+  leave an MF annotation resting on mouse evidence that does not reach the term, so it is
+  filed as `WRONG_TERM` asking for deletion — or for `NAS`, if UniProt took it from the
+  authors' framing sentence, "Prior work had suggested that ATF4 and CHOP, key
+  transcriptional regulators of the ISR, might be involved" [PMID:30639358]. Nothing is
+  lost either way: `GO:0003700` is carried independently by the DR5-promoter IDA row
+  [PMID:22065586] and the FUS-DDIT3 NAS row [PMID:8510758].
+
+The shared half of the pattern — a mouse experiment recorded with an experimental code on
+a human row — is still worth raising once with UniProt as a convention; the per-row fixes
+are not interchangeable.
+
+GOA also holds the `GO:0003700` row twice (2024-04-04 and 2024-02-08), filed as
+`DUPLICATE_ASSERTION`. The cause stays `UNKNOWN`: the April batch is not a re-load of the
+February one, since two of its three UniProt rows on this entry are new assertions from
+other papers (`GO:0140468` from PMID:32132706 and PMID:32132707).
