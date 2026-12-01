@@ -1,0 +1,37 @@
+# Curation Notes: Human `PKP1` (`UniProtKB:Q13835`, `PANTHER:PTHR10372:SF3`)
+
+## 1. Identity, Crystal Structure & Clade Divergence in `PANTHER:PTHR10372`
+- **Protein**: Plakophilin-1 (`UniProtKB:Q13835`, `sv: 2`, 747 aa; alternative nuclear/desmosomal splice isoforms PKP1a 726 aa and PKP1b 747 aa with a 21-aa insert in ARM3/ARM4, `PMID:9369526`).
+- **Clade**: Prototype of the **vertebrate desmosomal plakophilin clade** (`SF3` `PKP1`, `SF25` `PKP2`, `SF1` `PKP3`) within `PANTHER:PTHR10372`.
+- **Crystal Structure & Sequence-Verified Coordinates (`Q13835` `sv: 2`, 747 aa)**:
+  - Choi & Weis 2005 (`PMID:15663951`, `PDB:1XM9`) solved the crystal structure of the human `PKP1` armadillo repeat domain, proving that plakophilins contain **nine armadillo repeats interrupted between ARM5 and ARM6 by a long flexible ~45-aa wedge insert** that introduces a pronounced bend into the armadillo superhelix, sterically reshaping the concave peptide-binding groove relative to the continuous classical-cadherin JMD-binding groove of `CTNND1` (`O60716`, `PDB:3L6X`).
+  - **Ser155** (`152-ASRSEPD-158`): Phosphorylated N-terminal head-domain motif bound by `14-3-3gamma` (`YWHAG`, `PMID:29678907`), which sequesters cytoplasmic `PKP1` away from desmosomal borders to destabilize intercellular cohesion.
+  - **Ile264** (`261-YQAIGAY-267`): Hydrophobic ARM1 substitution at `PANTHER:PTHR10372#arm1_classical_jmd_cap_n385` (replacing polar Asn385 of `CTNND1` `O60716`). Together with the ARM5–ARM6 wedge insert (`PMID:15663951`), this divergence reflects loss of classical adherens-junction cadherin JMD binding: `PKP1` instead recruits desmosomal cadherins (`DSG1`, `DSG3`, `DSC1`), desmoplakin (`DSP`), and keratin intermediate filaments (`KRT5`, `KRT8`, `KRT15`, `KRT18`) primarily via its basic N-terminal head domain (`PMID:10852826`, `PMID:19136012`, `PMID:30949721`).
+  - **Lys280** (`277-ESAKQQV-283`) and **Asn356** (`353-LLWNLSS-359`): Conserved ARM1 H3 lysine and ARM3 H3 asparagine (`PANTHER:PTHR10372#arm1_jmd_salt_bridge_k401` and `#arm3_jmd_turn_cradle_n478`).
+  - **743-FTSRF-747** (`Arg746` at P-1): Lacks the `-DSWV` class I PDZ-binding motif of `ARVCF`/`CTNND2`/`PKP4`.
+
+## 2. Core Desmosomal Function, Human Disease & Non-Junctional RNA Roles
+1. **Stratified-Epithelial Desmosomal Inner Dense Plaque Scaffold**:
+   - `PKP1` is a major inner dense plaque component of stratified and complex epithelial desmosomes (`GO:0030057`), clustering desmoplakin (`DSP`) and desmosomal cadherins (`DSG1`, `DSG3`, `DSC1`) at the plasma membrane and anchoring keratin intermediate filaments to confer mechanical shear resistance (`PMID:7527055`, `PMID:9369526`, `PMID:10852826`, `PMID:11790773`, `PMID:15086548`, `PMID:19136012`, `PMID:30949721`).
+   - Biallelic loss-of-function mutations in human `PKP1` cause autosomal recessive **ectodermal dysplasia-skin fragility syndrome** (McGrath et al. 1997 `PMID:9326952`), characterized by small poorly formed epidermal desmosomes, detachment of keratin tonofilaments from the desmosomal plaque, acantholysis, palmoplantar keratoderma, and hair/nail dysplasia (`PMID:9326952`, `PMID:28507225`).
+2. **Nuclear Pool & Cytoplasmic mRNP / Cap-Dependent Translation Regulation**:
+   - Karyophilic `PKP1` constitutively localizes to the nucleoplasm (`GO:0005634`; `PMID:9369526`, `PMID:10852826`), where its head domain binds single-stranded DNA in vitro (`PMID:20613778`).
+   - Soluble cytoplasmic `PKP1` directly binds translation initiation helicase `eIF4A1` (`P60842`) to stimulate ATPase activity and cap-dependent translation initiation (`GO:1903676`, `GO:0031369`), relocating into **cytoplasmic stress granules** (`GO:0010494`) upon oxidative/arsenate stress (`PMID:20156963`, `PMID:23444369`), and binds `FXR1` (`Q06787`) in mRNPs to stabilize `DSP` and `PKP2` mRNAs (`GO:1902373`; `PMID:25225333`).
+
+## 3. Major GOA/PAINT/Reactome Miscuration Defects Resolved
+1. **Over-Propagated `GO:0005912` (`adherens junction`, `IBA` from `PANTHER:PTN000822184`) -> `REMOVE` (`PROPAGATION_BAD`)**:
+   - Paint propagated `GO:0005912` from bilaterian root `PTN000822184` across the desmosomal plakophilin clade without a clade gate. Immunofluorescence and immunoelectron microscopy establish that `PKP1` is strictly a desmosomal plaque and nuclear protein and does not assemble into adherens junctions (`PMID:9369526`, `PMID:10852826`).
+2. **Two `CONFIRMED` UniProt Miscurations of Wolf et al. 2010 (`PMID:20156963`)**:
+   - `GO:0045944` (`positive regulation of transcription by RNA polymerase II`, `IMP` `PMID:20156963`): **Miscurated!** Wolf et al. 2010 (`PMID:20156963`) assayed cap-dependent **translation** via `eIF4A1` (firefly/Renilla bicistronic translation reporters), never RNA Pol II transcription -> `MODIFY` to `GO:1903676` (`positive regulation of cap-dependent translational initiation`) + `source_defects` (`UNIPROT`, `REPOINT`, `CONFIRMED`).
+   - `GO:0097165` (`nuclear stress granule`, `IDA` `PMID:20156963`): **Miscurated!** Wolf et al. 2010 (`PMID:20156963`) demonstrated recruitment of cytoplasmic PKP1 to arsenate/H2O2-induced TIAR+/eIF4A1+/eIF4E+/eIF4G+ **cytoplasmic stress granules**, not HSF1 nuclear stress bodies -> `MODIFY` to `GO:0010494` (`cytoplasmic stress granule`) + `source_defects` (`UNIPROT`, `REPOINT`, `CONFIRMED`).
+3. **Reactome Neutrophil Granule Contaminant (`GO:0101003` `ficolin-1-rich granule membrane`, `TAS` `Reactome:R-HSA-6800426`) -> `REMOVE`**:
+   - Stratified-epidermal desmosomal plaque protein carried over with skin keratins/desmoplakin as a sample-preparation contaminant in neutrophil granule proteomics (`source_defects`: `REACTOME`, `DELETE_ROW`, `CONTAMINANT`, `CONFIRMED`).
+4. **Historical `GO:0005882` (`intermediate filament`, `TAS` `PMID:7527055`) -> `REMOVE`**:
+   - Hofmann et al. 2000 (`PMID:10852826`) proved `"PKP1a is not bound - and does not bind - to extended IFs in vivo"` and is a desmosomal plaque protein that binds IFs (`GO:0019215`), not an intermediate filament subunit.
+
+## 4. Audit of `PKP1-deep-research-affinage.md`
+- **Metadata**: `provider: affinage`, `source_url: https://affinage.wi.mit.edu/api/gene/PKP1`, `faith_pct: 100.0`, `n_discoveries: 7`, `citation_count: 7`.
+- **Defects Recorded in `references[].reference_review` and `source_defects`**:
+  1. **False `GO:0140110 transcription regulator activity` Grounding (`WRONG_STATEMENT`)**: Affinage's own cited cancer paper (`PMID:35182388`) shows that **MYC** is the transcription factor binding the `PKP1` promoter while `PKP1` binds the 5'UTR of *MYC* mRNA in the cytoplasm to enhance *MYC* translation; grounding `PKP1` itself to `GO:0140110 transcription regulator activity` inverts regulator and target!
+  2. **Omission of Both Defining Compartments (`GO:0030057` `desmosome` and `GO:0005634` `nucleus`) (`MISSING_STATEMENT`)**: Affinage's `localization` lists only `GO:0005886 plasma membrane, GO:0005829 cytosol`, omitting `GO:0030057` (`desmosome`) and even omitting `GO:0005634` (`nucleus`, which IS in `goslim_generic`!).
+  3. **Severe Retrieval Shortfall (`n_discoveries: 7`)**: Misses McGrath et al. 1997 (`PMID:9326952`, ectodermal dysplasia-skin fragility syndrome), Hatzfeld et al. 1994 (`PMID:7527055`), Schmidt et al. 1997 (`PMID:9369526`), Hofmann et al. 2000 (`PMID:10852826`), Choi & Weis 2005 (`PMID:15663951` crystal structure), Wolf et al. 2010 (`PMID:20156963` eIF4A1/stress granules), and Fischer-Keso et al. 2014 (`PMID:25225333` FXR1).
