@@ -56,9 +56,8 @@ spec:
     description: Sequence plus the full UniProt-style header (accession, name, gene).
   - name: agent-review
     context: AGENT_REVIEW
-    description: 'Combined reasoning: an ai-gene-review review of the gene seeded with
-      the baseline-release GOA file from `benchmark export`, scored on the terms its
-      kept rows and core functions entail.'
+    description: 'Combined reasoning: an ai-gene-review review of the gene seeded with the baseline-release
+      GOA file from `benchmark export`, scored on the terms its kept rows and core functions entail.'
   predictors:
   - name: peptalk:claude-fable-5-2
     model: claude-fable-5-2
@@ -73,8 +72,44 @@ spec:
     model: claude-opus-5-5
     effort: high
     model_training_cutoff: '2026-06-01'
-    description: An ai-gene-review review (review skill with sequence-read) by Opus
-      5.5.
+    description: An ai-gene-review review (review skill with sequence-read) by Opus 5.5.
+  strata:
+  - name: no-experimental-iba-or-close-homolog
+    description: 'No baseline experimental annotation of the protein in any aspect, no IBA on it related
+      to the target, and no same-subfamily homolog with the term: CAFA''s no-knowledge idea, measured
+      on more of the routes the baseline records.'
+    conditions:
+    - measure: item.prior_knowledge.n_experimental_terms
+      operator: EQUALS
+      value: '0'
+    - measure: target.prior_knowledge.predicted.iba.relation
+      operator: EQUALS
+      value: NONE
+    - measure: target.prior_knowledge.homolog.level
+      operator: NOT_IN
+      values:
+      - SUBFAMILY
+  - name: unread-by-predictor
+    description: As no-experimental-iba-or-close-homolog, and every paper about the protein was published
+      after the scored predictor's training cutoff (and none is undated, so a failed date lookup cannot
+      put a protein here). Counted in score reports only, since it depends on the predictor.
+    conditions:
+    - measure: item.prior_knowledge.n_experimental_terms
+      operator: EQUALS
+      value: '0'
+    - measure: target.prior_knowledge.predicted.iba.relation
+      operator: EQUALS
+      value: NONE
+    - measure: target.prior_knowledge.homolog.level
+      operator: NOT_IN
+      values:
+      - SUBFAMILY
+    - measure: item.prior_knowledge.literature.cutoffs.n_papers_before_cutoff
+      operator: EQUALS
+      value: '0'
+    - measure: item.prior_knowledge.literature.n_papers_undated
+      operator: EQUALS
+      value: '0'
 sources:
 - name: baseline_gaf
   url: https://release.geneontology.org/2025-06-01/annotations/goa_human.gaf.gz
@@ -106,6 +141,58 @@ sources:
 - name: pubmed_dates
   url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi
   query: sortpubdate of each PMID target reference
+- name: homolog_gaf_MOUSE
+  url: https://release.geneontology.org/2025-06-01/annotations/mgi.gaf.gz
+  release: '2025-06-01'
+  sha256: f487ea13d32b6c83fed67b782e0f03a7dd02aac784bd3ea0c9ca3c857da9afff
+  retrieved: '2026-11-29'
+- name: homolog_gaf_RAT
+  url: https://release.geneontology.org/2025-06-01/annotations/rgd.gaf.gz
+  release: '2025-06-01'
+  sha256: c61fcf7262399a9cbc3025c7676439c06d16475199bfc6bcbf588498c557a0fa
+  retrieved: '2026-11-29'
+- name: homolog_gaf_SCHPO
+  url: https://release.geneontology.org/2025-06-01/annotations/pombase.gaf.gz
+  release: '2025-06-01'
+  sha256: 615510d67a97d10f8d4aa919bbfe7c4f77c277d9d9de11bf18471f65d8bf6e10
+  retrieved: '2026-11-29'
+- name: homolog_gaf_ARATH
+  url: https://release.geneontology.org/2025-06-01/annotations/tair.gaf.gz
+  release: '2025-06-01'
+  sha256: a99274db28e57ebc9691fb2d70f8bc2e18f774984cbb19593e885158b7469d0d
+  retrieved: '2026-11-29'
+- name: homolog_gaf_DICDI
+  url: https://release.geneontology.org/2025-06-01/annotations/dictybase.gaf.gz
+  release: '2025-06-01'
+  sha256: 1bf5fa831627f7381cede8e88856631cac8aa8be3793e21e392978ed6d38d0ee
+  retrieved: '2026-11-29'
+- name: homolog_gaf_YEAST
+  url: https://release.geneontology.org/2025-06-01/annotations/sgd.gaf.gz
+  release: '2025-06-01'
+  sha256: 2d57be41dc345c39cb2730c3332e60cd859d1b712c2da61bda902ec2f5569bb7
+  retrieved: '2026-11-29'
+- name: homolog_gaf_DROME
+  url: https://release.geneontology.org/2025-06-01/annotations/fb.gaf.gz
+  release: '2025-06-01'
+  sha256: e06101ede9da1e07ac7913a182cdf1fbff3201baa1763f241de2344cfc2c94d6
+  retrieved: '2026-11-29'
+- name: homolog_gaf_DANRE
+  url: https://release.geneontology.org/2025-06-01/annotations/zfin.gaf.gz
+  release: '2025-06-01'
+  sha256: 829f393b1edf3b3a0bf961646a02decebc858a553b64d12df30742601f00629c
+  retrieved: '2026-11-29'
+- name: panther_family_members
+  url: https://rest.uniprot.org/uniprotkb/stream
+  release: '2026_04'
+  query: xref:panther-<family> AND reviewed:true for 19 families (accession, organism, PANTHER and model
+    organism cross-references)
+- name: gene2pubmed
+  url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/elink.fcgi
+  query: linkname gene_pubmed for each item's NCBI Gene ids (UniProt xref_geneid); PubMed sortpubdate
+    of each linked PMID
+- name: unisave
+  url: https://rest.uniprot.org/unisave
+  query: entry versions of items whose current comments carry a target label
 items:
 - id: human-goa-2025-06-O75096
   protein: UniProtKB:O75096
@@ -124,12 +211,47 @@ items:
     assigned_by: UniProt
     gaf_date: '20251103'
     source: GOA_RELEASE
-    knowledge_category: LIMITED_KNOWLEDGE
-    difficulty: HARD
     review_file: genes/human/LRP4/LRP4-ai-review.yaml
     review_action: KEEP_AS_NON_CORE
     reference_date: '2026-01-01'
-  difficulty: HARD
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 0
+        n_terms_other_aspects: 6
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: NONE
+        iss:
+          relation: NONE
+        best:
+          relation: NONE
+      homolog:
+        family: PTHR22722
+        subfamily: PTHR22722:SF15
+        n_subfamily_members: 10
+        n_family_members: 19
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2026-01-01'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: LIMITED_KNOWLEDGE
+    difficulty: HARD
   entry_name: LRP4_HUMAN
   sequence_version: 4
   sequence: MRRQWGALLLGALLCAHGLASSPECACGRSHFTCAVSALGECTCIPAQWQCDGDNDCGDHSDEDGCILPTCSPLDFHCDNGKCIRRSWVCDGDNDCEDDSDEQDCPPRECEEDEFPCQNGYCIRSLWHCDGDNDCGDNSDEQCDMRKCSDKEFRCSDGSCIAEHWYCDGDTDCKDGSDEENCPSAVPAPPCNLEEFQCAYGRCILDIYHCDGDDDCGDWSDESDCSSHQPCRSGEFMCDSGLCINAGWRCDGDADCDDQSDERNCTTSMCTAEQFRCHSGRCVRLSWRCDGEDDCADNSDEENCENTGSPQCALDQFLCWNGRCIGQRKLCNGVNDCGDNSDESPQQNCRPRTGEENCNVNNGGCAQKCQMVRGAVQCTCHTGYRLTEDGHTCQDVNECAEEGYCSQGCTNSEGAFQCWCETGYELRPDRRSCKALGPEPVLLFANRIDIRQVLPHRSEYTLLLNNLENAIALDFHHRRELVFWSDVTLDRILRANLNGSNVEEVVSTGLESPGGLAVDWVHDKLYWTDSGTSRIEVANLDGAHRKVLLWQNLEKPRAIALHPMEGTIYWTDWGNTPRIEASSMDGSGRRIIADTHLFWPNGLTIDYAGRRMYWVDAKHHVIERANLDGSHRKAVISQGLPHPFAITVFEDSLYWTDWHTKSINSANKFTGKNQEIIRNKLHFPMDIHTLHPQRQPAGKNRCGDNNGGCTHLCLPSGQNYTCACPTGFRKISSHACAQSLDKFLLFARRMDIRRISFDTEDLSDDVIPLADVRSAVALDWDSRDDHVYWTDVSTDTISRAKWDGTGQEVVVDTSLESPAGLAIDWVTNKLYWTDAGTDRIEVANTDGSMRTVLIWENLDRPRDIVVEPMGGYMYWTDWGASPKIERAGMDASGRQVIISSNLTWPNGLAIDYGSQRLYWADAGMKTIEFAGLDGSKRKVLIGSQLPHPFGLTLYGERIYWTDWQTKSIQSADRLTGLDRETLQENLENLMDIHVFHRRRPPVSTPCAMENGGCSHLCLRSPNPSGFSCTCPTGINLLSDGKTCSPGMNSFLIFARRIDIRMVSLDIPYFADVVVPINITMKNTIAIGVDPQEGKVYWSDSTLHRISRANLDGSQHEDIITTGLQTTDGLAVDAIGRKVYWTDTGTNRIEVGNLDGSMRKVLVWQNLDSPRAIVLYHEMGFMYWTDWGENAKLERSGMDGSDRAVLINNNLGWPNGLTVDKASSQLLWADAHTERIEAADLNGANRHTLVSPVQHPYGLTLLDSYIYWTDWQTRSIHRADKGTGSNVILVRSNLPGLMDMQAVDRAQPLGFNKCGSRNGGCSHLCLPRPSGFSCACPTGIQLKGDGKTCDPSPETYLLFSSRGSIRRISLDTSDHTDVHVPVPELNNVISLDYDSVDGKVYYTDVFLDVIRRADLNGSNMETVIGRGLKTTDGLAVDWVARNLYWTDTGRNTIEASRLDGSCRKVLINNSLDEPRAIAVFPRKGYLFWTDWGHIAKIERANLDGSERKVLINTDLGWPNGLTLDYDTRRIYWVDAHLDRIESADLNGKLRQVLVSHVSHPFALTQQDRWIYWTDWQTKSIQRVDKYSGRNKETVLANVEGLMDIIVVSPQRQTGTNACGVNNGGCTHLCFARASDFVCACPDEPDSRPCSLVPGLVPPAPRATGMSEKSPVLPNTPPTTLYSSTTRTRTSLEEVEGRCSERDARLGLCARSNDAVPAAPGEGLHISYAIGGLLSILLILVVIAALMLYRHKKSKFTDPGMGNLTYSNPSYRTSTQEVKIEAIPKPAMYNQLCYKKEGGPDHNYTKEKIKIVEGICLLSGDDAEWDDLKQLRSSRGGLLRDHVCMKTDTVSIQASSGSLDDTETEQLLQEEQSECSSVHTAATPERRGSLPDTGWKHERKLSSESQV
@@ -149,6 +271,31 @@ items:
       label: nucleosome binding
     aspect: F
     drawn_from: human-goa-2025-06-P05164
+  prior_knowledge:
+    n_experimental_terms_F: 0
+    n_experimental_terms_P: 5
+    n_experimental_terms_C: 1
+    n_experimental_terms: 6
+    literature:
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      gene_ids:
+      - '4038'
+      n_papers: 82
+      n_papers_before_baseline: 79
+      n_papers_undated: 0
+      cutoffs:
+      - predictor: peptalk:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 81
+      - predictor: ai-gene-review:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 81
+    n_targets: 1
+    n_targets_predicted: 0
+    n_targets_homolog_known: 0
+    n_targets_reference_before_baseline: 0
+    n_targets_in_current_go_lines: 1
+  difficulty: HARD
 - id: human-goa-2025-06-O95455
   protein: UniProtKB:O95455
   gene_symbol: TGDS
@@ -166,9 +313,40 @@ items:
     assigned_by: UniProt
     gaf_date: '20250826'
     source: GOA_RELEASE
-    knowledge_category: NO_KNOWLEDGE
-    difficulty: HARD
     reference_date: '2025-10-01'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 0
+        n_terms_other_aspects: 0
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: NONE
+        iss:
+          relation: NONE
+        best:
+          relation: NONE
+      homolog:
+        level: NOT_CHECKED
+      literature:
+        reference_date: '2025-10-01'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: true
+        first_text_appearance: '2026-01-28'
+        label_in_baseline_text: false
+    cafa_knowledge_category: NO_KNOWLEDGE
+    difficulty: HARD
   - term:
       id: GO:0006024
       label: glycosaminoglycan biosynthetic process
@@ -179,9 +357,38 @@ items:
     assigned_by: UniProt
     gaf_date: '20250826'
     source: GOA_RELEASE
-    knowledge_category: NO_KNOWLEDGE
-    difficulty: HARD
     reference_date: '2025-10-01'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 0
+        n_terms_other_aspects: 0
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: NONE
+        iss:
+          relation: NONE
+        best:
+          relation: NONE
+      homolog:
+        level: NOT_CHECKED
+      literature:
+        reference_date: '2025-10-01'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: NO_KNOWLEDGE
+    difficulty: HARD
   - term:
       id: GO:0008460
       label: dTDP-glucose 4,6-dehydratase activity
@@ -193,8 +400,52 @@ items:
     gaf_date: '20250826'
     source: GOA_RELEASE
     negated: true
-    knowledge_category: NO_KNOWLEDGE
     reference_date: '2025-10-01'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 0
+        n_terms_other_aspects: 0
+      predicted:
+        iba:
+          relation: EXACT
+          term:
+            id: GO:0008460
+            label: dTDP-glucose 4,6-dehydratase activity
+          evidence_code: IBA
+          similarity: 1.0
+        iea:
+          relation: EXACT
+          term:
+            id: GO:0008460
+            label: dTDP-glucose 4,6-dehydratase activity
+          evidence_code: IEA
+          similarity: 1.0
+        iss:
+          relation: NONE
+        best:
+          relation: EXACT
+          term:
+            id: GO:0008460
+            label: dTDP-glucose 4,6-dehydratase activity
+          evidence_code: IBA
+          similarity: 1.0
+      homolog:
+        level: NOT_CHECKED
+      literature:
+        reference_date: '2025-10-01'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: false
+        label_in_current_text: false
+    cafa_knowledge_category: NO_KNOWLEDGE
   - term:
       id: GO:0050377
       label: UDP-glucose 4,6-dehydratase activity
@@ -205,10 +456,48 @@ items:
     assigned_by: UniProt
     gaf_date: '20250826'
     source: GOA_RELEASE
-    knowledge_category: NO_KNOWLEDGE
-    difficulty: HARD
     reference_date: '2025-10-01'
-  difficulty: HARD
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 0
+        n_terms_other_aspects: 0
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: ANCESTOR
+          term:
+            id: GO:0016829
+            label: lyase activity
+          evidence_code: IEA
+          similarity: 0.662
+        iss:
+          relation: NONE
+        best:
+          relation: ANCESTOR
+          term:
+            id: GO:0016829
+            label: lyase activity
+          evidence_code: IEA
+          similarity: 0.662
+      homolog:
+        level: NOT_CHECKED
+      literature:
+        reference_date: '2025-10-01'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: NO_KNOWLEDGE
+    difficulty: HARD
   entry_name: TGDS_HUMAN
   sequence_version: 1
   sequence: MSAACWEEPWGLPGGFAKRVLVTGGAGFIASHMIVSLVEDYPNYMIINLDKLDYCASLKNLETISNKQNYKFIQGDICDSHFVKLLFETEKIDIVLHFAAQTHVDLSFVRAFEFTYVNVYGTHVLVSAAHEARVEKFIYVSTDEVYGGSLDKEFDESSPKQPTNPYASSKAAAECFVQSYWEQYKFPVVITRSSNVYGPHQYPEKVIPKFISLLQHNRKCCIHGSGLQTRNFLYATDVVEAFLTVLKKGKPGEIYNIGTNFEMSVVQLAKELIQLIKETNSESEMENWVDYVNDRPTNDMRYPMKSEKIHGLGWRPKVPWKEGIKKTIEWYRENFHNWKNVEKALEPFPV
@@ -228,6 +517,31 @@ items:
       label: G protein-coupled bile acid receptor activity
     aspect: F
     drawn_from: human-goa-2025-06-Q86SM8
+  prior_knowledge:
+    n_experimental_terms_F: 0
+    n_experimental_terms_P: 0
+    n_experimental_terms_C: 0
+    n_experimental_terms: 0
+    literature:
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      gene_ids:
+      - '23483'
+      n_papers: 22
+      n_papers_before_baseline: 19
+      n_papers_undated: 0
+      cutoffs:
+      - predictor: peptalk:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 22
+      - predictor: ai-gene-review:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 22
+    n_targets: 4
+    n_targets_predicted: 1
+    n_targets_homolog_known: 0
+    n_targets_reference_before_baseline: 0
+    n_targets_in_current_go_lines: 3
+  difficulty: HARD
 - id: human-goa-2025-06-P04075
   protein: UniProtKB:P04075
   gene_symbol: ALDOA
@@ -245,12 +559,45 @@ items:
     assigned_by: UniProt
     gaf_date: '20250623'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: HARD
     review_file: genes/human/ALDOA/ALDOA-ai-review.yaml
     review_action: KEEP_AS_NON_CORE
     reference_date: '2025-08-21'
-  difficulty: HARD
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 9
+        n_terms_other_aspects: 20
+        closest_term:
+          id: GO:0008360
+          label: regulation of cell shape
+        closest_similarity: 0.327
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: NONE
+        iss:
+          relation: NONE
+        best:
+          relation: NONE
+      homolog:
+        level: NOT_CHECKED
+      literature:
+        reference_date: '2025-08-21'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: HARD
   entry_name: ALDOA_HUMAN
   sequence_version: 2
   sequence: MPYQYPALTPEQKKELSDIAHRIVAPGKGILAADESTGSIAKRLQSIGTENTEENRRFYRQLLLTADDRVNPCIGGVILFHETLYQKADDGRPFPQVIKSKGGVVGIKVDKGVVPLAGTNGETTTQGLDGLSERCAQYKKDGADFAKWRCVLKIGEHTPSALAIMENANVLARYASICQQNGIVPIVEPEILPDGDHDLKRCQYVTEKVLAAVYKALSDHHIYLEGTLLKPNMVTPGHACTQKFSHEEIAMATVTALRRTVPPAVTGITFLSGGQSEEEASINLNAINKCPLLKPWALTFSYGRALQASALKAWGGKKENLKAAQEEYVKRALANSLACQGKYTPSGQAGAAASESLFVSNHAY
@@ -270,6 +617,31 @@ items:
       label: toxic metabolite repair
     aspect: P
     drawn_from: human-goa-2025-06-P53597
+  prior_knowledge:
+    n_experimental_terms_F: 8
+    n_experimental_terms_P: 9
+    n_experimental_terms_C: 12
+    n_experimental_terms: 29
+    literature:
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      gene_ids:
+      - '226'
+      n_papers: 389
+      n_papers_before_baseline: 375
+      n_papers_undated: 0
+      cutoffs:
+      - predictor: peptalk:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 389
+      - predictor: ai-gene-review:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 389
+    n_targets: 1
+    n_targets_predicted: 0
+    n_targets_homolog_known: 0
+    n_targets_reference_before_baseline: 0
+    n_targets_in_current_go_lines: 1
+  difficulty: HARD
 - id: human-goa-2025-06-P05164
   protein: UniProtKB:P05164
   gene_symbol: MPO
@@ -287,9 +659,50 @@ items:
     assigned_by: UniProt
     gaf_date: '20251022'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: HARD
     reference_date: '2025-11-01'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 5
+        n_terms_other_aspects: 12
+        closest_term:
+          id: GO:0034374
+          label: low-density lipoprotein particle remodeling
+        closest_similarity: 0.394
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: NONE
+        iss:
+          relation: NONE
+        best:
+          relation: NONE
+      homolog:
+        family: PTHR11475
+        subfamily: PTHR11475:SF108
+        n_subfamily_members: 1
+        n_family_members: 16
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2025-11-01'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: HARD
   - term:
       id: GO:0031491
       label: nucleosome binding
@@ -300,9 +713,52 @@ items:
     assigned_by: UniProt
     gaf_date: '20251022'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: MEDIUM
     reference_date: '2025-11-01'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 3
+        n_terms_other_aspects: 14
+        closest_term:
+          id: GO:0003682
+          label: chromatin binding
+        closest_similarity: 0.844
+        closest_relation: ANCESTOR
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: NONE
+        iss:
+          relation: NONE
+        best:
+          relation: NONE
+      homolog:
+        family: PTHR11475
+        subfamily: PTHR11475:SF108
+        n_subfamily_members: 1
+        n_family_members: 16
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2025-11-01'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: MEDIUM
+    difficulty_basis:
+    - M1 experimental near-duplicate GO:0003682 (Lin 0.84)
   - term:
       id: GO:0140776
       label: protein-containing complex destabilizing activity
@@ -313,10 +769,50 @@ items:
     assigned_by: UniProt
     gaf_date: '20251022'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: HARD
     reference_date: '2025-11-01'
-  difficulty: HARD
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 3
+        n_terms_other_aspects: 14
+        closest_term:
+          id: GO:0003682
+          label: chromatin binding
+        closest_similarity: 0.0
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: NONE
+        iss:
+          relation: NONE
+        best:
+          relation: NONE
+      homolog:
+        family: PTHR11475
+        subfamily: PTHR11475:SF108
+        n_subfamily_members: 1
+        n_family_members: 16
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2025-11-01'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: HARD
   entry_name: PERM_HUMAN
   sequence_version: 1
   sequence: MGVPFFSSLRCMVDLGPCWAGGLTAEMKLLLALAGLLAILATPQPSEGAAPAVLGEVDTSLVLSSMEEAKQLVDKAYKERRESIKQRLRSGSASPMELLSYFKQPVAATRTAVRAADYLHVALDLLERKLRSLWRRPFNVTDVLTPAQLNVLSKSSGCAYQDVGVTCPEQDKYRTITGMCNNRRSPTLGASNRAFVRWLPAEYEDGFSLPYGWTPGVKRNGFPVALARAVSNEIVRFPTDQLTPDQERSLMFMQWGQLLDHDLDFTPEPAARASFVTGVNCETSCVQQPPCFPLKIPPNDPRIKNQADCIPFFRSCPACPGSNITIRNQINALTSFVDASMVYGSEEPLARNLRNMSNQLGLLAVNQRFQDNGRALLPFDNLHDDPCLLTNRSARIPCFLAGDTRSSEMPELTSMHTLLLREHNRLATELKSLNPRWDGERLYQEARKIVGAMVQIITYRDYLPLVLGPTAMRKYLPTYRSYNDSVDPRIANVFTNAFRYGHTLIQPFMFRLDNRYQPMEPNPRVPLSRVFFASWRVVLEGGIDPILRGLMATPAKLNRQNQIAVDEIRERLFEQVMRIGLDLPALNMQRSRDHGLPGYNAWRRFCGLPQPETVGQLGTVLRNLKLARKLMEQYGTPNNIDIWMGGVSEPLKRKGRVGPLLACIIGTQFRKLRDGDRFWWENEGVFSMQQRQALAQISLPRIICDNTGITTVSKNNIFMSNSYPRDFVNCSTLPALNLASWREAS
@@ -336,6 +832,31 @@ items:
       label: protein-macromolecule adaptor activity
     aspect: F
     drawn_from: human-goa-2025-06-Q96C45
+  prior_knowledge:
+    n_experimental_terms_F: 3
+    n_experimental_terms_P: 5
+    n_experimental_terms_C: 9
+    n_experimental_terms: 17
+    literature:
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      gene_ids:
+      - '4353'
+      n_papers: 946
+      n_papers_before_baseline: 909
+      n_papers_undated: 0
+      cutoffs:
+      - predictor: peptalk:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 946
+      - predictor: ai-gene-review:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 946
+    n_targets: 3
+    n_targets_predicted: 0
+    n_targets_homolog_known: 0
+    n_targets_reference_before_baseline: 0
+    n_targets_in_current_go_lines: 3
+  difficulty: HARD
 - id: human-goa-2025-06-P13473
   protein: UniProtKB:P13473
   gene_symbol: LAMP2
@@ -353,12 +874,52 @@ items:
     assigned_by: UniProt
     gaf_date: '20250520'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: HARD
     review_file: genes/human/LAMP2/LAMP2-ai-review.yaml
     review_action: KEEP_AS_NON_CORE
     reference_date: '2025-09-01'
-  difficulty: HARD
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 11
+        n_terms_other_aspects: 20
+        closest_term:
+          id: GO:0031333
+          label: negative regulation of protein-containing complex assembly
+        closest_similarity: 0.08
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: NONE
+        iss:
+          relation: NONE
+        best:
+          relation: NONE
+      homolog:
+        family: PTHR11506
+        subfamily: PTHR11506:SF6
+        n_subfamily_members: 2
+        n_family_members: 14
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2025-09-01'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: HARD
   entry_name: LAMP2_HUMAN
   sequence_version: 2
   sequence: MVCFRLFPVPGSGLVLVCLVLGAVRSYALELNLTDSENATCLYAKWQMNFTVRYETTNKTYKTVTISDHGTVTYNGSICGDDQNGPKIAVQFGPGFSWIANFTKAASTYSIDSVSFSYNTGDNTTFPDAEDKGILTVDELLAIRIPLNDLFRCNSLSTLEKNDVVQHYWDVLVQAFVQNGTVSTNEFLCDKDKTSTVAPTIHTTVPSPTTTPTPKEKPEAGTYSVNNGNDTCLLATMGLQLNITQDKVASVININPNTTHSTGSCRSHTALLRLNSSTIKYLDFVFAVKNENRFYLKEVNISMYLVNGSVFSIANNNLSYWDAPLGSSYMCNKEQTVSVSGAFQINTFDLRVQPFNVTQGKYSTAQDCSADDDNFLVPIAVGAALAGVLILVLLAYFIGLKHHHAGYEQF
@@ -378,6 +939,31 @@ items:
       label: mitochondrial coenzyme A transmembrane transport
     aspect: P
     drawn_from: human-goa-2025-06-P16260
+  prior_knowledge:
+    n_experimental_terms_F: 3
+    n_experimental_terms_P: 11
+    n_experimental_terms_C: 17
+    n_experimental_terms: 31
+    literature:
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      gene_ids:
+      - '3920'
+      n_papers: 594
+      n_papers_before_baseline: 577
+      n_papers_undated: 0
+      cutoffs:
+      - predictor: peptalk:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 593
+      - predictor: ai-gene-review:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 593
+    n_targets: 1
+    n_targets_predicted: 0
+    n_targets_homolog_known: 0
+    n_targets_reference_before_baseline: 0
+    n_targets_in_current_go_lines: 1
+  difficulty: HARD
 - id: human-goa-2025-06-P16260
   protein: UniProtKB:P16260
   gene_symbol: SLC25A16
@@ -395,10 +981,60 @@ items:
     assigned_by: UniProt
     gaf_date: '20250918'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: EASY
     reference_date: '2025-09-01'
-  difficulty: EASY
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 2
+        n_terms_other_aspects: 4
+        closest_term:
+          id: GO:0006839
+          label: mitochondrial transport
+        closest_similarity: 0.247
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: EXACT
+          term:
+            id: GO:1990559
+            label: mitochondrial coenzyme A transmembrane transport
+          evidence_code: IBA
+          similarity: 1.0
+        iea:
+          relation: ANCESTOR
+          term:
+            id: GO:0055085
+            label: transmembrane transport
+          evidence_code: IEA
+          similarity: 0.485
+        iss:
+          relation: NONE
+        best:
+          relation: EXACT
+          term:
+            id: GO:1990559
+            label: mitochondrial coenzyme A transmembrane transport
+          evidence_code: IBA
+          similarity: 1.0
+      homolog:
+        level: NOT_CHECKED
+      literature:
+        reference_date: '2025-09-01'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: EASY
+    difficulty_basis:
+    - 'E1 predicted on the protein: IBA GO:1990559 (EXACT)'
   entry_name: GDC_HUMAN
   sequence_version: 3
   sequence: MAAATAAAALAAADPPPAMPQAAGAGGPTTRRDFYWLRSFLAGGIAGCCAKTTVAPLDRVKVLLQAHNHHYKHLGVFSALRAVPQKEGFLGLYKGNGAMMIRIFPYGAIQFMAFEHYKTLITTKLGISGHVHRLMAGSMAGMTAVICTYPLDMVRVRLAFQVKGEHSYTGIIHAFKTIYAKEGGFFGFYRGLMPTILGMAPYAGVSFFTFGTLKSVGLSHAPTLLGRPSSDNPNVLVLKTHVNLLCGGVAGAIAQTISYPFDVTRRRMQLGTVLPEFEKCLTMRDTMKYVYGHHGIRKGLYRGLSLNYIRCIPSQAVAFTTYELMKQFFHLN
@@ -418,6 +1054,31 @@ items:
       label: positive regulation of insulin secretion involved in cellular response to glucose stimulus
     aspect: P
     drawn_from: human-goa-2025-06-Q86SM8
+  prior_knowledge:
+    n_experimental_terms_F: 2
+    n_experimental_terms_P: 2
+    n_experimental_terms_C: 2
+    n_experimental_terms: 6
+    literature:
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      gene_ids:
+      - '8034'
+      n_papers: 33
+      n_papers_before_baseline: 32
+      n_papers_undated: 0
+      cutoffs:
+      - predictor: peptalk:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 33
+      - predictor: ai-gene-review:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 33
+    n_targets: 1
+    n_targets_predicted: 1
+    n_targets_homolog_known: 0
+    n_targets_reference_before_baseline: 0
+    n_targets_in_current_go_lines: 1
+  difficulty: EASY
 - id: human-goa-2025-06-P43405
   protein: UniProtKB:P43405
   gene_symbol: SYK
@@ -435,12 +1096,55 @@ items:
     assigned_by: UniProt
     gaf_date: '20251124'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: HARD
     review_file: genes/human/SYK/SYK-ai-review.yaml
     review_action: KEEP_AS_NON_CORE
     reference_date: '2025-11-12'
-  difficulty: HARD
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 36
+        n_terms_other_aspects: 17
+        closest_term:
+          id: GO:0002752
+          label: cell surface pattern recognition receptor signaling pathway
+        closest_similarity: 0.553
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: ANCESTOR
+          term:
+            id: GO:0050776
+            label: regulation of immune response
+          evidence_code: IEA
+          similarity: 0.509
+        iss:
+          relation: NONE
+        best:
+          relation: ANCESTOR
+          term:
+            id: GO:0050776
+            label: regulation of immune response
+          evidence_code: IEA
+          similarity: 0.509
+      homolog:
+        level: NOT_CHECKED
+      literature:
+        reference_date: '2025-11-12'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: HARD
   entry_name: KSYK_HUMAN
   sequence_version: 1
   sequence: MASSGMADSANHLPFFFGNITREEAEDYLVQGGMSDGLYLLRQSRNYLGGFALSVAHGRKAHHYTIERELNGTYAIAGGRTHASPADLCHYHSQESDGLVCLLKKPFNRPQGVQPKTGPFEDLKENLIREYVKQTWNLQGQALEQAIISQKPQLEKLIATTAHEKMPWFHGKISREESEQIVLIGSKTNGKFLIRARDNNGSYALCLLHEGKVLHYRIDKDKTGKLSIPEGKKFDTLWQLVEHYSYKADGLLRVLTVPCQKIGTQGNVNFGGRPQLPGSHPATWSAGGIISRIKSYSFPKPGHRKSSPAQGNRQESTVSFNPYEPELAPWAADKGPQREALPMDTEVYESPYADPEEIRPKEVYLDRKLLTLEDKELGSGNFGTVKKGYYQMKKVVKTVAVKILKNEANDPALKDELLAEANVMQQLDNPYIVRMIGICEAESWMLVMEMAELGPLNKYLQQNRHVKDKNIIELVHQVSMGMKYLEESNFVHRDLAARNVLLVTQHYAKISDFGLSKALRADENYYKAQTHGKWPVKWYAPECINYYKFSSKSDVWSFGVLMWEAFSYGQKPYRGMKGSEVTAMLEKGERMGCPAGCPREMYDLMNLCWTYDVENRPGFAAVELRLRNYYYDVVN
@@ -460,6 +1164,31 @@ items:
       label: toxic metabolite repair
     aspect: P
     drawn_from: human-goa-2025-06-P53597
+  prior_knowledge:
+    n_experimental_terms_F: 11
+    n_experimental_terms_P: 36
+    n_experimental_terms_C: 6
+    n_experimental_terms: 53
+    literature:
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      gene_ids:
+      - '6850'
+      n_papers: 1811
+      n_papers_before_baseline: 1787
+      n_papers_undated: 0
+      cutoffs:
+      - predictor: peptalk:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 1811
+      - predictor: ai-gene-review:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 1811
+    n_targets: 1
+    n_targets_predicted: 0
+    n_targets_homolog_known: 0
+    n_targets_reference_before_baseline: 0
+    n_targets_in_current_go_lines: 1
+  difficulty: HARD
 - id: human-goa-2025-06-P49407
   protein: UniProtKB:P49407
   gene_symbol: ARRB1
@@ -477,9 +1206,50 @@ items:
     assigned_by: UniProt
     gaf_date: '20250624'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: HARD
     reference_date: '2025-08-21'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 18
+        n_terms_other_aspects: 21
+        closest_term:
+          id: GO:0006357
+          label: regulation of transcription by RNA polymerase II
+        closest_similarity: 0.0
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: NONE
+        iss:
+          relation: NONE
+        best:
+          relation: NONE
+      homolog:
+        family: PTHR11792
+        subfamily: PTHR11792:SF22
+        n_subfamily_members: 2
+        n_family_members: 13
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2025-08-21'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: HARD
   - term:
       id: GO:0007166
       label: cell surface receptor signaling pathway
@@ -490,9 +1260,67 @@ items:
     assigned_by: UniProt
     gaf_date: '20250623'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: HARD
     reference_date: '2025-08-21'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 18
+        n_terms_other_aspects: 21
+        closest_term:
+          id: GO:0006357
+          label: regulation of transcription by RNA polymerase II
+        closest_similarity: 0.231
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: ANCESTOR
+          term:
+            id: GO:0007165
+            label: signal transduction
+          evidence_code: IEA
+          similarity: 0.789
+        iss:
+          relation: NONE
+        best:
+          relation: ANCESTOR
+          term:
+            id: GO:0007165
+            label: signal transduction
+          evidence_code: IEA
+          similarity: 0.789
+      homolog:
+        family: PTHR11792
+        subfamily: PTHR11792:SF22
+        n_subfamily_members: 2
+        n_family_members: 13
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 2
+        level: FAMILY
+        closest_homolog: UniProtKB:P10523
+        closest_homolog_taxon: NCBITaxon:9606
+        closest_homolog_term:
+          id: GO:0007166
+          label: cell surface receptor signaling pathway
+      literature:
+        reference_date: '2025-08-21'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: MEDIUM
+    difficulty_basis:
+    - M3 family homolog UniProtKB:P10523
   - term:
       id: GO:0035721
       label: intraciliary retrograde transport
@@ -503,9 +1331,50 @@ items:
     assigned_by: UniProt
     gaf_date: '20251212'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: HARD
     reference_date: '2025-10-15'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 18
+        n_terms_other_aspects: 21
+        closest_term:
+          id: GO:0043149
+          label: stress fiber assembly
+        closest_similarity: 0.304
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: NONE
+        iss:
+          relation: NONE
+        best:
+          relation: NONE
+      homolog:
+        family: PTHR11792
+        subfamily: PTHR11792:SF22
+        n_subfamily_members: 2
+        n_family_members: 13
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2025-10-15'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: HARD
   - term:
       id: GO:1903568
       label: negative regulation of protein localization to ciliary membrane
@@ -516,10 +1385,50 @@ items:
     assigned_by: UniProt
     gaf_date: '20251212'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: HARD
     reference_date: '2025-10-15'
-  difficulty: HARD
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 18
+        n_terms_other_aspects: 21
+        closest_term:
+          id: GO:0002092
+          label: positive regulation of receptor internalization
+        closest_similarity: 0.315
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: NONE
+        iss:
+          relation: NONE
+        best:
+          relation: NONE
+      homolog:
+        family: PTHR11792
+        subfamily: PTHR11792:SF22
+        n_subfamily_members: 2
+        n_family_members: 13
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2025-10-15'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: HARD
   entry_name: ARRB1_HUMAN
   sequence_version: 2
   sequence: MGDKGTRVFKKASPNGKLTVYLGKRDFVDHIDLVDPVDGVVLVDPEYLKERRVYVTLTCAFRYGREDLDVLGLTFRKDLFVANVQSFPPAPEDKKPLTRLQERLIKKLGEHAYPFTFEIPPNLPCSVTLQPGPEDTGKACGVDYEVKAFCAENLEEKIHKRNSVRLVIRKVQYAPERPGPQPTAETTRQFLMSDKPLHLEASLDKEIYYHGEPISVNVHVTNNTNKTVKKIKISVRQYADICLFNTAQYKCPVAMEEADDTVAPSSTFCKVYTLTPFLANNREKRGLALDGKLKHEDTNLASSTLLREGANREILGIIVSYKVKVKLVVSRGGLLGDLASSDVAVELPFTLMHPKPKEEPPHREVPENETPVDTNLIELDTNDDDIVFEDFARQRLKGMKDDKEEEEDGTGSPQLNNR
@@ -539,6 +1448,31 @@ items:
       label: transcription-coupled nucleotide-excision repair
     aspect: P
     drawn_from: human-goa-2025-06-P49842
+  prior_knowledge:
+    n_experimental_terms_F: 9
+    n_experimental_terms_P: 18
+    n_experimental_terms_C: 12
+    n_experimental_terms: 39
+    literature:
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      gene_ids:
+      - '408'
+      n_papers: 480
+      n_papers_before_baseline: 476
+      n_papers_undated: 0
+      cutoffs:
+      - predictor: peptalk:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 480
+      - predictor: ai-gene-review:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 480
+    n_targets: 4
+    n_targets_predicted: 0
+    n_targets_homolog_known: 1
+    n_targets_reference_before_baseline: 0
+    n_targets_in_current_go_lines: 4
+  difficulty: HARD
 - id: human-goa-2025-06-P49841
   protein: UniProtKB:P49841
   gene_symbol: GSK3B
@@ -556,11 +1490,51 @@ items:
     assigned_by: UOS_MCB
     gaf_date: '20260424'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: HARD
     review_file: genes/human/GSK3B/GSK3B-ai-review.yaml
     reference_date: '2026-04-01'
-  difficulty: HARD
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 62
+        n_terms_other_aspects: 25
+        closest_term:
+          id: GO:0046825
+          label: regulation of protein export from nucleus
+        closest_similarity: 0.452
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: NONE
+        iss:
+          relation: NONE
+        best:
+          relation: NONE
+      homolog:
+        family: PTHR24057
+        subfamily: PTHR24057:SF8
+        n_subfamily_members: 2
+        n_family_members: 25
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2026-04-01'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: false
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: HARD
   entry_name: GSK3B_HUMAN
   sequence_version: 2
   sequence: MSGRPRTTSFAESCKPVQQPSAFGSMKVSRDKDGSKVTTVVATPGQGPDRPQEVSYTDTKVIGNGSFGVVYQAKLCDSGELVAIKKVLQDKRFKNRELQIMRKLDHCNIVRLRYFFYSSGEKKDEVYLNLVLDYVPETVYRVARHYSRAKQTLPVIYVKLYMYQLFRSLAYIHSFGICHRDIKPQNLLLDPDTAVLKLCDFGSAKQLVRGEPNVSYICSRYYRAPELIFGATDYTSSIDVWSAGCVLAELLLGQPIFPGDSGVDQLVEIIKVLGTPTREQIREMNPNYTEFKFPQIKAHPWTKVFRPRTPPEAIALCSRLLEYTPTARLTPLEACAHSFFDELRDPNVKLPNGRDTPALFNFTTQELSSNPPLATILIPPHARIQAAASTPTNATAASDANTGDRGQTNNAASASASNST
@@ -580,6 +1554,31 @@ items:
       label: intraciliary retrograde transport
     aspect: P
     drawn_from: human-goa-2025-06-P49407
+  prior_knowledge:
+    n_experimental_terms_F: 16
+    n_experimental_terms_P: 62
+    n_experimental_terms_C: 9
+    n_experimental_terms: 87
+    literature:
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      gene_ids:
+      - '2932'
+      n_papers: 3761
+      n_papers_before_baseline: 3708
+      n_papers_undated: 0
+      cutoffs:
+      - predictor: peptalk:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 3760
+      - predictor: ai-gene-review:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 3760
+    n_targets: 1
+    n_targets_predicted: 0
+    n_targets_homolog_known: 0
+    n_targets_reference_before_baseline: 0
+    n_targets_in_current_go_lines: 0
+  difficulty: HARD
 - id: human-goa-2025-06-P49842
   protein: UniProtKB:P49842
   gene_symbol: WHR1
@@ -600,9 +1599,50 @@ items:
     supporting_references:
     - PMID:39353615
     - PMID:39547229
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: HARD
     reference_date: '2024-11-27'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 3
+        n_terms_other_aspects: 5
+        closest_term:
+          id: GO:0042803
+          label: protein homodimerization activity
+        closest_similarity: 0.047
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: NONE
+        iss:
+          relation: NONE
+        best:
+          relation: NONE
+      homolog:
+        family: PTHR15243
+        subfamily: PTHR15243:SF0
+        n_subfamily_members: 3
+        n_family_members: 3
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2024-11-27'
+        before_baseline: true
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: HARD
   - term:
       id: GO:0006283
       label: transcription-coupled nucleotide-excision repair
@@ -618,9 +1658,67 @@ items:
     - PMID:39547223
     - PMID:39547228
     - PMID:39547229
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: HARD
     reference_date: '2024-11-27'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 2
+        n_terms_other_aspects: 6
+        closest_term:
+          id: GO:0046579
+          label: positive regulation of Ras protein signal transduction
+        closest_similarity: 0.0
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: ANCESTOR
+          term:
+            id: GO:0006281
+            label: DNA repair
+          evidence_code: IEA
+          similarity: 0.674
+        iss:
+          relation: NONE
+        best:
+          relation: ANCESTOR
+          term:
+            id: GO:0006281
+            label: DNA repair
+          evidence_code: IEA
+          similarity: 0.674
+      homolog:
+        family: PTHR15243
+        subfamily: PTHR15243:SF0
+        n_subfamily_members: 3
+        n_family_members: 3
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 1
+        n_family_homologs_with_term: 1
+        level: SUBFAMILY
+        closest_homolog: UniProtKB:Q9P7Q6
+        closest_homolog_taxon: NCBITaxon:284812
+        closest_homolog_term:
+          id: GO:0006283
+          label: transcription-coupled nucleotide-excision repair
+      literature:
+        reference_date: '2024-11-27'
+        before_baseline: true
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: EASY
+    difficulty_basis:
+    - E2 subfamily homolog UniProtKB:Q9P7Q6
   - term:
       id: GO:0008023
       label: transcription elongation factor complex
@@ -635,9 +1733,60 @@ items:
     - PMID:39547223
     - PMID:39547228
     - PMID:39547229
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: HARD
     reference_date: '2024-12-12'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 3
+        n_terms_other_aspects: 5
+        closest_term:
+          id: GO:0005634
+          label: nucleus
+        closest_similarity: 0.287
+        closest_relation: ANCESTOR
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: ANCESTOR
+          term:
+            id: GO:0005634
+            label: nucleus
+          evidence_code: IEA
+          similarity: 0.287
+        iss:
+          relation: NONE
+        best:
+          relation: ANCESTOR
+          term:
+            id: GO:0005634
+            label: nucleus
+          evidence_code: IEA
+          similarity: 0.287
+      homolog:
+        family: PTHR15243
+        subfamily: PTHR15243:SF0
+        n_subfamily_members: 3
+        n_family_members: 3
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2024-12-12'
+        before_baseline: true
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: HARD
   - term:
       id: GO:0062058
       label: transcription factor TFIIH holo complex binding
@@ -652,15 +1801,55 @@ items:
     - PMID:39353615
     - PMID:39547228
     - PMID:39547229
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: HARD
     reference_date: '2024-11-27'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 3
+        n_terms_other_aspects: 5
+        closest_term:
+          id: GO:0003690
+          label: double-stranded DNA binding
+        closest_similarity: 0.018
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: NONE
+        iss:
+          relation: NONE
+        best:
+          relation: NONE
+      homolog:
+        family: PTHR15243
+        subfamily: PTHR15243:SF0
+        n_subfamily_members: 3
+        n_family_members: 3
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2024-11-27'
+        before_baseline: true
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: HARD
   features:
   - feature: PSEUDOENZYME
     source: 'UniProtKB query: reviewed:true AND organism_id:9606 AND (protein_name:inactive OR protein_name:pseudokinase
       OR cc_function:pseudokinase OR cc_function:"catalytically inactive")'
     literature_checked: false
-  difficulty: HARD
   entry_name: WHR1_HUMAN
   sequence_version: 3
   sequence: MSWKRHHLIPETFGVKRRRKRGPVESDPLRGEPGSARAAVSELMQLFPRGLFEDALPPIVLRSQVYSLVPDRTVADRQLKELQEQGEIRIVQLGFDLDAHGIIFTEDYRTRVLKACDGRPYAGAVQKFLASVLPACGDLSFQQDQMTQTFGFRDSEITHLVNAGVLTVRDAGSWWLAVPGAGRFIKYFVKGRQAVLSMVRKAKYRELLLSELLGRRAPVVVRLGLTYHVHDLIGAQLVDCISTTSGTLLRLPET
@@ -680,6 +1869,31 @@ items:
       label: ciliary tip
     aspect: C
     drawn_from: human-goa-2025-06-Q96C45
+  prior_knowledge:
+    n_experimental_terms_F: 3
+    n_experimental_terms_P: 2
+    n_experimental_terms_C: 3
+    n_experimental_terms: 8
+    literature:
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      gene_ids:
+      - '8859'
+      n_papers: 60
+      n_papers_before_baseline: 60
+      n_papers_undated: 0
+      cutoffs:
+      - predictor: peptalk:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 60
+      - predictor: ai-gene-review:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 60
+    n_targets: 4
+    n_targets_predicted: 0
+    n_targets_homolog_known: 1
+    n_targets_reference_before_baseline: 4
+    n_targets_in_current_go_lines: 4
+  difficulty: HARD
 - id: human-goa-2025-06-P51553
   protein: UniProtKB:P51553
   gene_symbol: IDH3G
@@ -697,10 +1911,52 @@ items:
     assigned_by: UniProt
     gaf_date: '20250617'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: HARD
     reference_date: '2025-06-01'
-  difficulty: HARD
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 4
+        n_terms_other_aspects: 4
+        closest_term:
+          id: GO:0005739
+          label: mitochondrion
+        closest_similarity: 0.001
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: NONE
+        iss:
+          relation: NONE
+        best:
+          relation: NONE
+      homolog:
+        family: PTHR11835
+        subfamily: PTHR11835:SF78
+        n_subfamily_members: 2
+        n_family_members: 24
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2025-06-01'
+        before_baseline: true
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: true
+        first_text_appearance: '2026-01-28'
+        label_in_baseline_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: HARD
   entry_name: IDH3G_HUMAN
   sequence_version: 1
   sequence: MALKVATVAGSAAKAVLGPALLCRPWEVLGAHEVPSRNIFSEQTIPPSAKYGGRHTVTMIPGDGIGPELMLHVKSVFRHACVPVDFEEVHVSSNADEEDIRNAIMAIRRNRVALKGNIETNHNLPPSHKSRNNILRTSLDLYANVIHCKSLPGVVTRHKDIDILIVRENTEGEYSSLEHESVAGVVESLKIITKAKSLRIAEYAFKLAQESGRKKVTAVHKANIMKLGDGLFLQCCREVAARYPQITFENMIVDNTTMQLVSRPQQFDVMVMPNLYGNIVNNVCAGLVGGPGLVAGANYGHVYAVFETATRNTGKSIANKNIANPTATLLASCMMLDHLKLHSYATSIRKAVLASMDNENMHTPDIGGQGTTSEAIQDVIRHIRVINGRAVEA
@@ -720,6 +1976,31 @@ items:
       label: ciliary tip
     aspect: C
     drawn_from: human-goa-2025-06-Q96C45
+  prior_knowledge:
+    n_experimental_terms_F: 2
+    n_experimental_terms_P: 2
+    n_experimental_terms_C: 4
+    n_experimental_terms: 8
+    literature:
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      gene_ids:
+      - '3421'
+      n_papers: 73
+      n_papers_before_baseline: 64
+      n_papers_undated: 0
+      cutoffs:
+      - predictor: peptalk:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 72
+      - predictor: ai-gene-review:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 72
+    n_targets: 1
+    n_targets_predicted: 0
+    n_targets_homolog_known: 0
+    n_targets_reference_before_baseline: 1
+    n_targets_in_current_go_lines: 1
+  difficulty: HARD
 - id: human-goa-2025-06-P53597
   protein: UniProtKB:P53597
   gene_symbol: SUCLG1
@@ -737,11 +2018,75 @@ items:
     assigned_by: UniProt
     gaf_date: '20251027'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: EASY
     review_file: genes/human/SUCLG1/SUCLG1-ai-review.yaml
     review_action: ACCEPT
     reference_date: '2025-06-01'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 1
+        n_terms_other_aspects: 6
+        closest_term:
+          id: GO:0003723
+          label: RNA binding
+        closest_similarity: 0.0
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: EXACT
+          term:
+            id: GO:0004776
+            label: succinate-CoA ligase (GDP-forming) activity
+          evidence_code: IBA
+          similarity: 1.0
+        iea:
+          relation: EXACT
+          term:
+            id: GO:0004776
+            label: succinate-CoA ligase (GDP-forming) activity
+          evidence_code: IEA
+          similarity: 1.0
+        iss:
+          relation: NONE
+        best:
+          relation: EXACT
+          term:
+            id: GO:0004776
+            label: succinate-CoA ligase (GDP-forming) activity
+          evidence_code: IBA
+          similarity: 1.0
+      homolog:
+        family: PTHR11117
+        subfamily: PTHR11117:SF2
+        n_subfamily_members: 7
+        n_family_members: 8
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 2
+        n_family_homologs_with_term: 2
+        level: SUBFAMILY
+        closest_homolog: UniProtKB:P13086
+        closest_homolog_taxon: NCBITaxon:10116
+        closest_homolog_term:
+          id: GO:0004776
+          label: succinate-CoA ligase (GDP-forming) activity
+      literature:
+        reference_date: '2025-06-01'
+        before_baseline: true
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: EASY
+    difficulty_basis:
+    - 'E1 predicted on the protein: IBA GO:0004776 (EXACT)'
+    - E2 subfamily homolog UniProtKB:P13086
   - term:
       id: GO:0006108
       label: malate metabolic process
@@ -752,11 +2097,52 @@ items:
     assigned_by: UniProt
     gaf_date: '20250917'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: HARD
     review_file: genes/human/SUCLG1/SUCLG1-ai-review.yaml
     review_action: KEEP_AS_NON_CORE
     reference_date: '2025-06-01'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 2
+        n_terms_other_aspects: 5
+        closest_term:
+          id: GO:1901289
+          label: succinyl-CoA catabolic process
+        closest_similarity: 0.336
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: NONE
+        iss:
+          relation: NONE
+        best:
+          relation: NONE
+      homolog:
+        family: PTHR11117
+        subfamily: PTHR11117:SF2
+        n_subfamily_members: 7
+        n_family_members: 8
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2025-06-01'
+        before_baseline: true
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: HARD
   - term:
       id: GO:0016878
       label: acid-thiol ligase activity
@@ -767,11 +2153,75 @@ items:
     assigned_by: UniProt
     gaf_date: '20250917'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: EASY
     review_file: genes/human/SUCLG1/SUCLG1-ai-review.yaml
     review_action: KEEP_AS_NON_CORE
     reference_date: '2025-06-01'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 1
+        n_terms_other_aspects: 6
+        closest_term:
+          id: GO:0003723
+          label: RNA binding
+        closest_similarity: 0.0
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: DESCENDANT
+          term:
+            id: GO:0004775
+            label: succinate-CoA ligase (ADP-forming) activity
+          evidence_code: IBA
+          similarity: 0.856
+        iea:
+          relation: DESCENDANT
+          term:
+            id: GO:0004775
+            label: succinate-CoA ligase (ADP-forming) activity
+          evidence_code: IEA
+          similarity: 0.856
+        iss:
+          relation: NONE
+        best:
+          relation: DESCENDANT
+          term:
+            id: GO:0004775
+            label: succinate-CoA ligase (ADP-forming) activity
+          evidence_code: IBA
+          similarity: 0.856
+      homolog:
+        family: PTHR11117
+        subfamily: PTHR11117:SF2
+        n_subfamily_members: 7
+        n_family_members: 8
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 4
+        n_family_homologs_with_term: 4
+        level: SUBFAMILY
+        closest_homolog: UniProtKB:P13086
+        closest_homolog_taxon: NCBITaxon:10116
+        closest_homolog_term:
+          id: GO:0004775
+          label: succinate-CoA ligase (ADP-forming) activity
+      literature:
+        reference_date: '2025-06-01'
+        before_baseline: true
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: false
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: EASY
+    difficulty_basis:
+    - 'E1 predicted on the protein: IBA GO:0004775 (DESCENDANT)'
+    - E2 subfamily homolog UniProtKB:P13086
   - term:
       id: GO:0050074
       label: malate-CoA ligase activity
@@ -782,11 +2232,62 @@ items:
     assigned_by: UniProt
     gaf_date: '20251027'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: HARD
     review_file: genes/human/SUCLG1/SUCLG1-ai-review.yaml
     review_action: KEEP_AS_NON_CORE
     reference_date: '2025-06-01'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 1
+        n_terms_other_aspects: 6
+        closest_term:
+          id: GO:0003723
+          label: RNA binding
+        closest_similarity: 0.0
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: ANCESTOR
+          term:
+            id: GO:0016874
+            label: ligase activity
+          evidence_code: IEA
+          similarity: 0.655
+        iss:
+          relation: NONE
+        best:
+          relation: ANCESTOR
+          term:
+            id: GO:0016874
+            label: ligase activity
+          evidence_code: IEA
+          similarity: 0.655
+      homolog:
+        family: PTHR11117
+        subfamily: PTHR11117:SF2
+        n_subfamily_members: 7
+        n_family_members: 8
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2025-06-01'
+        before_baseline: true
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: HARD
   - term:
       id: GO:0110052
       label: toxic metabolite repair
@@ -797,12 +2298,52 @@ items:
     assigned_by: UniProt
     gaf_date: '20250917'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: HARD
     review_file: genes/human/SUCLG1/SUCLG1-ai-review.yaml
     review_action: UNDECIDED
     reference_date: '2025-06-01'
-  difficulty: HARD
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 2
+        n_terms_other_aspects: 5
+        closest_term:
+          id: GO:0006099
+          label: tricarboxylic acid cycle
+        closest_similarity: 0.116
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: NONE
+        iss:
+          relation: NONE
+        best:
+          relation: NONE
+      homolog:
+        family: PTHR11117
+        subfamily: PTHR11117:SF2
+        n_subfamily_members: 7
+        n_family_members: 8
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2025-06-01'
+        before_baseline: true
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: HARD
   entry_name: SUCA_HUMAN
   sequence_version: 4
   sequence: MTATLAAAADIATMVSGSSGLAAARLLSRSFLLPQNGIRHCSYTASRQHLYVDKNTKIICQGFTGKQGTFHSQQALEYGTKLVGGTTPGKGGQTHLGLPVFNTVKEAKEQTGATASVIYVPPPFAAAAINEAIEAEIPLVVCITEGIPQQDMVRVKHKLLRQEKTRLIGPNCPGVINPGECKIGIMPGHIHKKGRIGIVSRSGTLTYEAVHQTTQVGLGQSLCVGIGGDPFNGTDFIDCLEIFLNDSATEGIILIGEIGGNAEENAAEFLKQHNSGPNSKPVVSFIAGLTAPPGRRMGHAGAIIAGGKGGAKEKISALQSAGVVVSMSPAQLGTTIYKEFEKRKML
@@ -822,6 +2363,31 @@ items:
       label: phosphatidylinositol-3,5-bisphosphate binding
     aspect: F
     drawn_from: human-goa-2025-06-Q86WV6
+  prior_knowledge:
+    n_experimental_terms_F: 1
+    n_experimental_terms_P: 2
+    n_experimental_terms_C: 4
+    n_experimental_terms: 7
+    literature:
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      gene_ids:
+      - '8802'
+      n_papers: 115
+      n_papers_before_baseline: 110
+      n_papers_undated: 0
+      cutoffs:
+      - predictor: peptalk:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 115
+      - predictor: ai-gene-review:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 115
+    n_targets: 5
+    n_targets_predicted: 2
+    n_targets_homolog_known: 2
+    n_targets_reference_before_baseline: 5
+    n_targets_in_current_go_lines: 4
+  difficulty: HARD
 - id: human-goa-2025-06-P98155
   protein: UniProtKB:P98155
   gene_symbol: VLDLR
@@ -839,10 +2405,50 @@ items:
     assigned_by: UniProt
     gaf_date: '20251103'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: HARD
     reference_date: '2026-01-01'
-  difficulty: HARD
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 6
+        n_terms_other_aspects: 10
+        closest_term:
+          id: GO:0048306
+          label: calcium-dependent protein binding
+        closest_similarity: 0.036
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: NONE
+        iss:
+          relation: NONE
+        best:
+          relation: NONE
+      homolog:
+        family: PTHR22722
+        subfamily: PTHR22722:SF15
+        n_subfamily_members: 10
+        n_family_members: 19
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2026-01-01'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: HARD
   entry_name: VLDLR_HUMAN
   sequence_version: 1
   sequence: MGTSALWALWLLLALCWAPRESGATGTGRKAKCEPSQFQCTNGRCITLLWKCDGDEDCVDGSDEKNCVKKTCAESDFVCNNGQCVPSRWKCDGDPDCEDGSDESPEQCHMRTCRIHEISCGAHSTQCIPVSWRCDGENDCDSGEDEENCGNITCSPDEFTCSSGRCISRNFVCNGQDDCSDGSDELDCAPPTCGAHEFQCSTSSCIPISWVCDDDADCSDQSDESLEQCGRQPVIHTKCPASEIQCGSGECIHKKWRCDGDPDCKDGSDEVNCPSRTCRPDQFECEDGSCIHGSRQCNGIRDCVDGSDEVNCKNVNQCLGPGKFKCRSGECIDISKVCNQEQDCRDWSDEPLKECHINECLVNNGGCSHICKDLVIGYECDCAAGFELIDRKTCGDIDECQNPGICSQICINLKGGYKCECSRGYQMDLATGVCKAVGKEPSLIFTNRRDIRKIGLERKEYIQLVEQLRNTVALDADIAAQKLFWADLSQKAIFSASIDDKVGRHVKMIDNVYNPAAIAVDWVYKTIYWTDAASKTISVATLDGTKRKFLFNSDLREPASIAVDPLSGFVYWSDWGEPAKIEKAGMNGFDRRPLVTADIQWPNGITLDLIKSRLYWLDSKLHMLSSVDLNGQDRRIVLKSLEFLAHPLALTIFEDRVYWIDGENEAVYGANKFTGSELATLVNNLNDAQDIIVYHELVQPSGKNWCEEDMENGGCEYLCLPAPQINDHSPKYTCSCPSGYNVEENGRDCQSTATTVTYSETKDTNTTEISATSGLVPGGINVTTAVSEVSVPPKGTSAAWAILPLLLLVMAAVGGYLMWRNWQHKNMKSMNFDNPVYLKTTEEDLSIDIGRHSASVGHTYPAISVVSTDDDLA
@@ -862,6 +2468,31 @@ items:
       label: UDP-glucose 4,6-dehydratase activity
     aspect: F
     drawn_from: human-goa-2025-06-O95455
+  prior_knowledge:
+    n_experimental_terms_F: 6
+    n_experimental_terms_P: 6
+    n_experimental_terms_C: 4
+    n_experimental_terms: 16
+    literature:
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      gene_ids:
+      - '7436'
+      n_papers: 139
+      n_papers_before_baseline: 137
+      n_papers_undated: 0
+      cutoffs:
+      - predictor: peptalk:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 139
+      - predictor: ai-gene-review:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 139
+    n_targets: 1
+    n_targets_predicted: 0
+    n_targets_homolog_known: 0
+    n_targets_reference_before_baseline: 0
+    n_targets_in_current_go_lines: 1
+  difficulty: HARD
 - id: human-goa-2025-06-Q13263
   protein: UniProtKB:Q13263
   gene_symbol: TRIM28
@@ -879,9 +2510,70 @@ items:
     assigned_by: UniProt
     gaf_date: '20251110'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: EASY
     reference_date: '2025-12-01'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 3
+        n_terms_other_aspects: 21
+        closest_term:
+          id: GO:0005634
+          label: nucleus
+        closest_similarity: 0.186
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: EXACT
+          term:
+            id: GO:0000785
+            label: chromatin
+          evidence_code: IEA
+          similarity: 1.0
+        iss:
+          relation: NONE
+        best:
+          relation: EXACT
+          term:
+            id: GO:0000785
+            label: chromatin
+          evidence_code: IEA
+          similarity: 1.0
+      homolog:
+        family: PTHR45915
+        subfamily: PTHR45915:SF8
+        n_subfamily_members: 2
+        n_family_members: 13
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 1
+        n_family_homologs_with_term: 3
+        level: SUBFAMILY
+        closest_homolog: UniProtKB:Q62318
+        closest_homolog_taxon: NCBITaxon:10090
+        closest_homolog_term:
+          id: GO:0000785
+          label: chromatin
+      literature:
+        reference_date: '2025-12-01'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: true
+        first_text_appearance: '2004-07-19'
+        label_in_baseline_text: true
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: EASY
+    difficulty_basis:
+    - 'E1 predicted on the protein: IEA GO:0000785 (EXACT)'
+    - E2 subfamily homolog UniProtKB:Q62318
   - term:
       id: GO:0043124
       label: negative regulation of canonical NF-kappaB signal transduction
@@ -892,10 +2584,50 @@ items:
     assigned_by: UniProt
     gaf_date: '20251110'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: HARD
     reference_date: '2025-06-01'
-  difficulty: HARD
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 9
+        n_terms_other_aspects: 15
+        closest_term:
+          id: GO:0045892
+          label: negative regulation of DNA-templated transcription
+        closest_similarity: 0.338
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: NONE
+        iss:
+          relation: NONE
+        best:
+          relation: NONE
+      homolog:
+        family: PTHR45915
+        subfamily: PTHR45915:SF8
+        n_subfamily_members: 2
+        n_family_members: 13
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2025-06-01'
+        before_baseline: true
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: HARD
   entry_name: TIF1B_HUMAN
   sequence_version: 5
   sequence: MAASAAAASAAAASAASGSPGPGEGSAGGEKRSTAPSAAASASASAAASSPAGGGAEALELLEHCGVCRERLRPEREPRLLPCLHSACSACLGPAAPAAANSSGDGGAAGDGTVVDCPVCKQQCFSKDIVENYFMRDSGSKAATDAQDANQCCTSCEDNAPATSYCVECSEPLCETCVEAHQRVKYTKDHTVRSTGPAKSRDGERTVYCNVHKHEPLVLFCESCDTLTCRDCQLNAHKDHQYQFLEDAVRNQRKLLASLVKRLGDKHATLQKSTKEVRSSIRQVSDVQKRVQVDVKMAILQIMKELNKRGRVLVNDAQKVTEGQQERLERQHWTMTKIQKHQEHILRFASWALESDNNTALLLSKKLIYFQLHRALKMIVDPVEPHGEMKFQWDLNAWTKSAEAFGKIVAERPGTNSTGPAPMAPPRAPGPLSKQGSGSSQPMEVQEGYGFGSGDDPYSSAEPHVSGVKRSRSGEGEVSGLMRKVPRVSLERLDLDLTADSQPPVFKVFPGSTTEDYNLIVIERGAAAAATGQPGTAPAGTPGAPPLAGMAIVKEEETEAAIGAPPTATEGPETKPVLMALAEGPGAEGPRLASPSGSTSSGLEVVAPEGTSAPGGGPGTLDDSATICRVCQKPGDLVMCNQCEFCFHLDCHLPALQDVPGEEWSCSLCHVLPDLKEEDGSLSLDGADSTGVVAKLSPANQRKCERVLLALFCHEPCRPLHQLATDSTFSLDQPGGTLDLTLIRARLQEKLSPPYSSPQEFAQDVGRMFKQFNKLTEDKADVQSIIGLQRFFETRMNEAFGDTKFSAVLVEPPPMSLPGAGLSSQELSGGPGDGP
@@ -915,6 +2647,31 @@ items:
       label: negative regulation of protein localization to ciliary membrane
     aspect: P
     drawn_from: human-goa-2025-06-P49407
+  prior_knowledge:
+    n_experimental_terms_F: 12
+    n_experimental_terms_P: 9
+    n_experimental_terms_C: 3
+    n_experimental_terms: 24
+    literature:
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      gene_ids:
+      - '10155'
+      n_papers: 780
+      n_papers_before_baseline: 742
+      n_papers_undated: 0
+      cutoffs:
+      - predictor: peptalk:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 778
+      - predictor: ai-gene-review:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 778
+    n_targets: 2
+    n_targets_predicted: 1
+    n_targets_homolog_known: 1
+    n_targets_reference_before_baseline: 1
+    n_targets_in_current_go_lines: 2
+  difficulty: HARD
 - id: human-goa-2025-06-Q15477
   protein: UniProtKB:Q15477
   gene_symbol: SKIC2
@@ -932,10 +2689,67 @@ items:
     assigned_by: UniProt
     gaf_date: '20250722'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: HARD
     reference_date: '2025-07-16'
-  difficulty: HARD
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 2
+        n_terms_other_aspects: 4
+        closest_term:
+          id: GO:0070478
+          label: nuclear-transcribed mRNA catabolic process, 3'-5' exonucleolytic nonsense-mediated decay
+        closest_similarity: 0.584
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: ANCESTOR
+          term:
+            id: GO:0006401
+            label: RNA catabolic process
+          evidence_code: IEA
+          similarity: 0.627
+        iss:
+          relation: NONE
+        best:
+          relation: ANCESTOR
+          term:
+            id: GO:0006401
+            label: RNA catabolic process
+          evidence_code: IEA
+          similarity: 0.627
+      homolog:
+        family: PTHR12131
+        subfamily: PTHR12131:SF1
+        n_subfamily_members: 12
+        n_family_members: 21
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 1
+        n_family_homologs_with_term: 1
+        level: SUBFAMILY
+        closest_homolog: UniProtKB:P35207
+        closest_homolog_taxon: NCBITaxon:559292
+        closest_homolog_term:
+          id: GO:0070481
+          label: nuclear-transcribed mRNA catabolic process, non-stop decay
+      literature:
+        reference_date: '2025-07-16'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: EASY
+    difficulty_basis:
+    - E2 subfamily homolog UniProtKB:P35207
   entry_name: SKI2_HUMAN
   sequence_version: 3
   sequence: MMETERLVLPPPDPLDLPLRAVELGCTGHWELLNLPGAPESSLPHGLPPCAPDLQQEAEQLFLSSPAWLPLHGVEHSARKWQRKTDPWSLLAVLGAPVPSDLQAQRHPTTGQILGYKEVLLENTNLSATTSLSLRRPPGPASQSLWGNPTQYPFWPGGMDEPTITDLNTREEAEEEIDFEKDLLTIPPGFKKGMDFAPKDCPTPAPGLLSLSCMLEPLDLGGGDEDENEAVGQPGGPRGDTVSASPCSAPLARASSLEDLVLKEASTAVSTPEAPEPPSQEQWAIPVDATSPVGDFYRLIPQPAFQWAFEPDVFQKQAILHLERHDSVFVAAHTSAGKTVVAEYAIALAQKHMTRTIYTSPIKALSNQKFRDFRNTFGDVGLLTGDVQLHPEASCLIMTTEILRSMLYSGSDVIRDLEWVIFDEVHYINDVERGVVWEEVLIMLPDHVSIILLSATVPNALEFADWIGRLKRRQIYVISTVTRPVPLEHYLFTGNSSKTQGELFLLLDSRGAFHTKGYYAAVEAKKERMSKHAQTFGAKQPTHQGGPAQDRGVYLSLLASLRTRAQLPVVVFTFSRGRCDEQASGLTSLDLTTSSEKSEIHLFLQRCLARLRGSDRQLPQVLHMSELLNRGLGVHHSGILPILKEIVEMLFSRGLVKVLFATETFAMGVNMPARTVVFDSMRKHDGSTFRDLLPGEYVQMAGRAGRRGLDPTGTVILLCKGRVPEMADLHRMMMGKPSQLQSQFRLTYTMILNLLRVDALRVEDMMKRSFSEFPSRKDSKAHEQALAELTKRLGALEEPDMTGQLVDLPEYYSWGEELTETQHMIQRRIMESVNGLKSLSAGRVVVVKNQEHHNALGVILQVSSNSTSRVFTTLVLCDKPLSQDPQDRGPATAEVPYPDDLVGFKLFLPEGPCDHTVVKLQPGDMAAITTKVLRVNGEKILEDFSKRQQPKFKKDPPLAAVTTAVQELLRLAQAHPAGPPTLDPVNDLQLKDMSVVEGGLRARKLEELIQGAQCVHSPRFPAQYLKLRERMQIQKEMERLRFLLSDQSLLLLPEYHQRVEVLRTLGYVDEAGTVKLAGRVACAMSSHELLLTELMFDNALSTLRPEEIAALLSGLVCQSPGDAGDQLPNTLKQGIERVRAVAKRIGEVQVACGLNQTVEEFVGELNFGLVEVVYEWARGMPFSELAGLSGTPEGLVVRCIQRLAEMCRSLRGAARLVGEPVLGAKMETAATLLRRDIVFAASLYTQ
@@ -955,6 +2769,31 @@ items:
       label: positive regulation of smoothened signaling pathway
     aspect: P
     drawn_from: human-goa-2025-06-Q96C45
+  prior_knowledge:
+    n_experimental_terms_F: 2
+    n_experimental_terms_P: 2
+    n_experimental_terms_C: 2
+    n_experimental_terms: 6
+    literature:
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      gene_ids:
+      - '6499'
+      n_papers: 132
+      n_papers_before_baseline: 128
+      n_papers_undated: 0
+      cutoffs:
+      - predictor: peptalk:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 131
+      - predictor: ai-gene-review:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 131
+    n_targets: 1
+    n_targets_predicted: 0
+    n_targets_homolog_known: 1
+    n_targets_reference_before_baseline: 0
+    n_targets_in_current_go_lines: 1
+  difficulty: EASY
 - id: human-goa-2025-06-Q68DK2
   protein: UniProtKB:Q68DK2
   gene_symbol: ZFYVE26
@@ -973,12 +2812,52 @@ items:
     gaf_date: '20260725'
     source: GOA_RELEASE
     with_from: UniProtKB:Q68DK2
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: HARD
     review_file: genes/human/ZFYVE26/ZFYVE26-ai-review.yaml
     review_action: MODIFY
     reference_date: '2025-08-01'
-  difficulty: HARD
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 2
+        n_terms_other_aspects: 10
+        closest_term:
+          id: GO:0019901
+          label: protein kinase binding
+        closest_similarity: 0.074
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: NONE
+        iss:
+          relation: NONE
+        best:
+          relation: NONE
+      homolog:
+        family: PTHR46591
+        subfamily: PTHR46591:SF1
+        n_subfamily_members: 4
+        n_family_members: 4
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2025-08-01'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: HARD
   entry_name: ZFY26_HUMAN
   sequence_version: 4
   sequence: MNHPFGKEEAASQKQLFGFFCECLRRGEWELAQACVPQLQEGQGDIPKRVEDILQALVVCPNLLRCGQDINPQRVAWVWLLVLEKWLAREKKLLPVVFRRKLEFLLLSEDLQGDIPENILEELYETLTQGAVGHVPDGNPRRESWTPRLSSEAVSVLWDLLRQSPQPAQALLELLLEEDDGTGLCHWPLQNALVDLIRKALRALQGPDSVPPGVVDAIYGALRTLRCPAEPLGVELHLLCEELLEACRTEGSPLREERLLSCLLHKASRGLLSLYGHTYAEKVTEKPPRATASGKVSPDHLDPERAMLALFSNPNPAEAWKVAYFYCLSNNKHFLEQILVTALTLLKEEDFPNLGCLLDREFRPLSCLLVLLGWTHCQSLESAKRLLQTLHRTQGPGCDELLRDACDGLWAHLEVLEWCIQQSSNPIPKRDLLYHLHGGDSHSVLYTLHHLTNLPALREEDVLKLLQKVPAKDPQQEPDAVDAPVPEHLSQCQNLTLYQGFCAMKYAIYALCVNSHQHSQCQDCKDSLSEDLASATEPANDSLSSPGAANLFSTYLARCQQYLCSIPDSLCLELLENIFSLLLITSADLHPEPHLPEDYAEDDDIEGKSPSGLRSPSESPQHIAHPERKSERGSLGVPKTLAYTMPSHVKAEPKDSYPGPHRHSFLDLKHFTSGISGFLADEFAIGAFLRLLQEQLDEISSRSPPEKPKQESQSCSGSRDGLQSRLHRLSKVVSEAQWRHKVVTSNHRSEEQPSRRYQPATRHPSLRRGRRTRRSQADGRDRGSNPSLESTSSELSTSTSEGSLSAMSGRNELHSRLHPHPQSSLIPMMFSPPESLLASCILRGNFAEAHQVLFTFNLKSSPSSGELMFMERYQEVIQELAQVEHKIENQNSDAGSSTIRRTGSGRSTLQAIGSAAAAGMVFYSISDVTDKLLNTSGDPIPMLQEDFWISTALVEPTAPLREVLEDLSPPAMAAFDLACSQCQLWKTCKQLLETAERRLNSSLERRGRRIDHVLLNADGIRGFPVVLQQISKSLNYLLMSASQTKSESVEEKGGGPPRCSITELLQMCWPSLSEDCVASHTTLSQQLDQVLQSLREALELPEPRTPPLSSLVEQAAQKAPEAEAHPVQIQTQLLQKNLGKQTPSGSRQMDYLGTFFSYCSTLAAVLLQSLSSEPDHVEVKVGNPFVLLQQSSSQLVSHLLFERQVPPERLAALLAQENLSLSVPQVIVSCCCEPLALCSSRQSQQTSSLLTRLGTLAQLHASHCLDDLPLSTPSSPRTTENPTLERKPYSSPRDSSLPALTSSALAFLKSRSKLLATVACLGASPRLKVSKPSLSWKELRGRREVPLAAEQVARECERLLEQFPLFEAFLLAAWEPLRGSLQQGQSLAVNLCGWASLSTVLLGLHSPIALDVLSEAFEESLVARDWSRALQLTEVYGRDVDDLSSIKDAVLSCAVACDKEGWQYLFPVKDASLRSRLALQFVDRWPLESCLEILAYCISDTAVQEGLKCELQRKLAELQVYQKILGLQSPPVWCDWQTLRSCCVEDPSTVMNMILEAQEYELCEEWGCLYPIPREHLISLHQKHLLHLLERRDHDKALQLLRRIPDPTMCLEVTEQSLDQHTSLATSHFLANYLTTHFYGQLTAVRHREIQALYVGSKILLTLPEQHRASYSHLSSNPLFMLEQLLMNMKVDWATVAVQTLQQLLVGQEIGFTMDEVDSLLSRYAEKALDFPYPQREKRSDSVIHLQEIVHQAADPETLPRSPSAEFSPAAPPGISSIHSPSLRERSFPPTQPSQEFVPPATPPARHQWVPDETESICMVCCREHFTMFNRRHHCRRCGRLVCSSCSTKKMVVEGCRENPARVCDQCYSYCNKDVPEEPSEKPEALDSSKNESPPYSFVVRVPKADEVEWILDLKEEENELVRSEFYYEQAPSASLCIAILNLHRDSIACGHQLIEHCCRLSKGLTNPEVDAGLLTDIMKQLLFSAKMMFVKAGQSQDLALCDSYISKVDVLNILVAAAYRHVPSLDQILQPAAVTRLRNQLLEAEYYQLGVEVSTKTGLDTTGAWHAWGMACLKAGNLTAAREKFSRCLKPPFDLNQLNHGSRLVQDVVEYLESTVRPFVSLQDDDYFATLRELEATLRTQSLSLAVIPEGKIMNNTYYQECLFYLHNYSTNLAIISFYVRHSCLREALLHLLNKESPPEVFIEGIFQPSYKSGKLHTLENLLESIDPTLESWGKYLIAACQHLQKKNYYHILYELQQFMKDQVRAAMTCIRFFSHKAKSYTELGEKLSWLLKAKDHLKIYLQETSRSSGRKKTTFFRKKMTAADVSRHMNTLQLQMEVTRFLHRCESAGTSQITTLPLPTLFGNNHMKMDVACKVMLGGKNVEDGFGIAFRVLQDFQLDAAMTYCRAARQLVEKEKYSEIQQLLKCVSESGMAAKSDGDTILLNCLEAFKRIPPQELEGLIQAIHNDDNKVRAYLICCKLRSAYLIAVKQEHSRATALVQQVQQAAKSSGDAVVQDICAQWLLTSHPRGAHGPGSRK
@@ -998,6 +2877,31 @@ items:
       label: UDP-glucose 4,6-dehydratase activity
     aspect: F
     drawn_from: human-goa-2025-06-O95455
+  prior_knowledge:
+    n_experimental_terms_F: 2
+    n_experimental_terms_P: 4
+    n_experimental_terms_C: 6
+    n_experimental_terms: 12
+    literature:
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      gene_ids:
+      - '23503'
+      n_papers: 62
+      n_papers_before_baseline: 59
+      n_papers_undated: 0
+      cutoffs:
+      - predictor: peptalk:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 61
+      - predictor: ai-gene-review:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 61
+    n_targets: 1
+    n_targets_predicted: 0
+    n_targets_homolog_known: 0
+    n_targets_reference_before_baseline: 0
+    n_targets_in_current_go_lines: 1
+  difficulty: HARD
 - id: human-goa-2025-06-Q86SM8
   protein: UniProtKB:Q86SM8
   gene_symbol: MRGPRE
@@ -1015,9 +2919,45 @@ items:
     assigned_by: UniProt
     gaf_date: '20250623'
     source: GOA_RELEASE
-    knowledge_category: NO_KNOWLEDGE
-    difficulty: HARD
     reference_date: '2025-08-21'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 0
+        n_terms_other_aspects: 0
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: NONE
+        iss:
+          relation: NONE
+        best:
+          relation: NONE
+      homolog:
+        family: PTHR11334
+        subfamily: PTHR11334:SF26
+        n_subfamily_members: 2
+        n_family_members: 44
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2025-08-21'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: NO_KNOWLEDGE
+    difficulty: HARD
   - term:
       id: GO:0005886
       label: plasma membrane
@@ -1028,9 +2968,68 @@ items:
     assigned_by: UniProt
     gaf_date: '20250624'
     source: GOA_RELEASE
-    knowledge_category: NO_KNOWLEDGE
-    difficulty: EASY
     reference_date: '2025-08-21'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 0
+        n_terms_other_aspects: 0
+      predicted:
+        iba:
+          relation: EXACT
+          term:
+            id: GO:0005886
+            label: plasma membrane
+          evidence_code: IBA
+          similarity: 1.0
+        iea:
+          relation: EXACT
+          term:
+            id: GO:0005886
+            label: plasma membrane
+          evidence_code: IEA
+          similarity: 1.0
+        iss:
+          relation: NONE
+        best:
+          relation: EXACT
+          term:
+            id: GO:0005886
+            label: plasma membrane
+          evidence_code: IBA
+          similarity: 1.0
+      homolog:
+        family: PTHR11334
+        subfamily: PTHR11334:SF26
+        n_subfamily_members: 2
+        n_family_members: 44
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 4
+        level: FAMILY
+        closest_homolog: UniProtKB:P04201
+        closest_homolog_taxon: NCBITaxon:9606
+        closest_homolog_term:
+          id: GO:0005886
+          label: plasma membrane
+      literature:
+        reference_date: '2025-08-21'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: NO_KNOWLEDGE
+    difficulty: EASY
+    difficulty_basis:
+    - 'E1 predicted on the protein: IBA GO:0005886 (EXACT)'
+    - M3 family homolog UniProtKB:P04201
   - term:
       id: GO:0007166
       label: cell surface receptor signaling pathway
@@ -1041,9 +3040,62 @@ items:
     assigned_by: UniProt
     gaf_date: '20250624'
     source: GOA_RELEASE
-    knowledge_category: NO_KNOWLEDGE
-    difficulty: HARD
     reference_date: '2025-08-21'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 0
+        n_terms_other_aspects: 0
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: ANCESTOR
+          term:
+            id: GO:0007165
+            label: signal transduction
+          evidence_code: IEA
+          similarity: 0.789
+        iss:
+          relation: NONE
+        best:
+          relation: ANCESTOR
+          term:
+            id: GO:0007165
+            label: signal transduction
+          evidence_code: IEA
+          similarity: 0.789
+      homolog:
+        family: PTHR11334
+        subfamily: PTHR11334:SF26
+        n_subfamily_members: 2
+        n_family_members: 44
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 2
+        level: FAMILY
+        closest_homolog: UniProtKB:Q96LB2
+        closest_homolog_taxon: NCBITaxon:9606
+        closest_homolog_term:
+          id: GO:0007166
+          label: cell surface receptor signaling pathway
+      literature:
+        reference_date: '2025-08-21'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: NO_KNOWLEDGE
+    difficulty: MEDIUM
+    difficulty_basis:
+    - M3 family homolog UniProtKB:Q96LB2
   - term:
       id: GO:0007189
       label: adenylate cyclase-activating G protein-coupled receptor signaling pathway
@@ -1054,9 +3106,67 @@ items:
     assigned_by: UniProt
     gaf_date: '20250623'
     source: GOA_RELEASE
-    knowledge_category: NO_KNOWLEDGE
-    difficulty: HARD
     reference_date: '2025-08-21'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 0
+        n_terms_other_aspects: 0
+      predicted:
+        iba:
+          relation: ANCESTOR
+          term:
+            id: GO:0007186
+            label: G protein-coupled receptor signaling pathway
+          evidence_code: IBA
+          similarity: 0.798
+        iea:
+          relation: ANCESTOR
+          term:
+            id: GO:0007186
+            label: G protein-coupled receptor signaling pathway
+          evidence_code: IEA
+          similarity: 0.798
+        iss:
+          relation: NONE
+        best:
+          relation: ANCESTOR
+          term:
+            id: GO:0007186
+            label: G protein-coupled receptor signaling pathway
+          evidence_code: IBA
+          similarity: 0.798
+      homolog:
+        family: PTHR11334
+        subfamily: PTHR11334:SF26
+        n_subfamily_members: 2
+        n_family_members: 44
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 2
+        level: FAMILY
+        closest_homolog: UniProtKB:P30554
+        closest_homolog_taxon: NCBITaxon:10090
+        closest_homolog_term:
+          id: GO:0007189
+          label: adenylate cyclase-activating G protein-coupled receptor signaling pathway
+      literature:
+        reference_date: '2025-08-21'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: NO_KNOWLEDGE
+    difficulty: MEDIUM
+    difficulty_basis:
+    - M3 family homolog UniProtKB:P30554
   - term:
       id: GO:0035774
       label: positive regulation of insulin secretion involved in cellular response to glucose stimulus
@@ -1067,9 +3177,45 @@ items:
     assigned_by: UniProt
     gaf_date: '20250624'
     source: GOA_RELEASE
-    knowledge_category: NO_KNOWLEDGE
-    difficulty: HARD
     reference_date: '2025-08-21'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 0
+        n_terms_other_aspects: 0
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: NONE
+        iss:
+          relation: NONE
+        best:
+          relation: NONE
+      homolog:
+        family: PTHR11334
+        subfamily: PTHR11334:SF26
+        n_subfamily_members: 2
+        n_family_members: 44
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2025-08-21'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: NO_KNOWLEDGE
+    difficulty: HARD
   - term:
       id: GO:0038182
       label: G protein-coupled bile acid receptor activity
@@ -1080,9 +3226,60 @@ items:
     assigned_by: UniProt
     gaf_date: '20250624'
     source: GOA_RELEASE
-    knowledge_category: NO_KNOWLEDGE
-    difficulty: HARD
     reference_date: '2025-08-21'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 0
+        n_terms_other_aspects: 0
+      predicted:
+        iba:
+          relation: ANCESTOR
+          term:
+            id: GO:0004930
+            label: G protein-coupled receptor activity
+          evidence_code: IBA
+          similarity: 0.611
+        iea:
+          relation: ANCESTOR
+          term:
+            id: GO:0004930
+            label: G protein-coupled receptor activity
+          evidence_code: IEA
+          similarity: 0.611
+        iss:
+          relation: NONE
+        best:
+          relation: ANCESTOR
+          term:
+            id: GO:0004930
+            label: G protein-coupled receptor activity
+          evidence_code: IBA
+          similarity: 0.611
+      homolog:
+        family: PTHR11334
+        subfamily: PTHR11334:SF26
+        n_subfamily_members: 2
+        n_family_members: 44
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2025-08-21'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: NO_KNOWLEDGE
+    difficulty: HARD
   - term:
       id: GO:0038184
       label: adenylate cyclase-activating G protein-coupled bile acid receptor signaling pathway
@@ -1093,10 +3290,60 @@ items:
     assigned_by: UniProt
     gaf_date: '20250624'
     source: GOA_RELEASE
-    knowledge_category: NO_KNOWLEDGE
-    difficulty: HARD
     reference_date: '2025-08-21'
-  difficulty: HARD
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 0
+        n_terms_other_aspects: 0
+      predicted:
+        iba:
+          relation: ANCESTOR
+          term:
+            id: GO:0007186
+            label: G protein-coupled receptor signaling pathway
+          evidence_code: IBA
+          similarity: 0.54
+        iea:
+          relation: ANCESTOR
+          term:
+            id: GO:0007186
+            label: G protein-coupled receptor signaling pathway
+          evidence_code: IEA
+          similarity: 0.54
+        iss:
+          relation: NONE
+        best:
+          relation: ANCESTOR
+          term:
+            id: GO:0007186
+            label: G protein-coupled receptor signaling pathway
+          evidence_code: IBA
+          similarity: 0.54
+      homolog:
+        family: PTHR11334
+        subfamily: PTHR11334:SF26
+        n_subfamily_members: 2
+        n_family_members: 44
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2025-08-21'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: NO_KNOWLEDGE
+    difficulty: HARD
   entry_name: MRGRE_HUMAN
   sequence_version: 3
   sequence: MMEPREAGQHVGAANGAQEDVAFNLIILSLTEGLGLGGLLGNGAVLWLLSSNVYRNPFAIYLLDVACADLIFLGCHMVAIVPDLLQGRLDFPGFVQTSLATLRFFCYIVGLSLLAAVSVEQCLAALFPAWYSCRRPRHLTTCVCALTWALCLLLHLLLSGACTQFFGEPSRHLCRTLWLVAAVLLALLCCTMCGASLMLLLRVERGPQRPPPRGFPGLILLTVLLFLFCGLPFGIYWLSRNLLWYIPHYFYHFSFLMAAVHCAAKPVVYFCLGSAQGRRLPLRLVLQRALGDEAELGAVRETSRRGLVDIAA
@@ -1116,6 +3363,31 @@ items:
       label: regulation of cholesterol transport
     aspect: P
     drawn_from: human-goa-2025-06-P49841
+  prior_knowledge:
+    n_experimental_terms_F: 0
+    n_experimental_terms_P: 0
+    n_experimental_terms_C: 0
+    n_experimental_terms: 0
+    literature:
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      gene_ids:
+      - '116534'
+      n_papers: 11
+      n_papers_before_baseline: 10
+      n_papers_undated: 0
+      cutoffs:
+      - predictor: peptalk:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 11
+      - predictor: ai-gene-review:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 11
+    n_targets: 7
+    n_targets_predicted: 1
+    n_targets_homolog_known: 3
+    n_targets_reference_before_baseline: 0
+    n_targets_in_current_go_lines: 7
+  difficulty: HARD
 - id: human-goa-2025-06-Q86WV6
   protein: UniProtKB:Q86WV6
   gene_symbol: STING1
@@ -1133,11 +3405,52 @@ items:
     assigned_by: UniProt
     gaf_date: '20260213'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: HARD
     review_file: genes/human/STING1/STING1-ai-review.yaml
     review_action: ACCEPT
     reference_date: '2026-04-01'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 10
+        n_terms_other_aspects: 36
+        closest_term:
+          id: GO:0061507
+          label: 2',3'-cyclic GMP-AMP binding
+        closest_similarity: 0.311
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: NONE
+        iss:
+          relation: NONE
+        best:
+          relation: NONE
+      homolog:
+        family: PTHR34339
+        subfamily: PTHR34339:SF1
+        n_subfamily_members: 4
+        n_family_members: 4
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2026-04-01'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: HARD
   - term:
       id: GO:0036020
       label: endolysosome membrane
@@ -1148,11 +3461,62 @@ items:
     assigned_by: UniProt
     gaf_date: '20260415'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: HARD
     review_file: genes/human/STING1/STING1-ai-review.yaml
     review_action: ACCEPT
     reference_date: '2025-11-01'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 15
+        n_terms_other_aspects: 31
+        closest_term:
+          id: GO:0005768
+          label: endosome
+        closest_similarity: 0.628
+        closest_relation: ANCESTOR
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: ANCESTOR
+          term:
+            id: GO:0031410
+            label: cytoplasmic vesicle
+          evidence_code: IEA
+          similarity: 0.501
+        iss:
+          relation: NONE
+        best:
+          relation: ANCESTOR
+          term:
+            id: GO:0031410
+            label: cytoplasmic vesicle
+          evidence_code: IEA
+          similarity: 0.501
+      homolog:
+        family: PTHR34339
+        subfamily: PTHR34339:SF1
+        n_subfamily_members: 4
+        n_family_members: 4
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2025-11-01'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: HARD
   - term:
       id: GO:0080025
       label: phosphatidylinositol-3,5-bisphosphate binding
@@ -1166,12 +3530,52 @@ items:
     supporting_references:
     - PMID:41639452
     - PMID:41639454
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: HARD
     review_file: genes/human/STING1/STING1-ai-review.yaml
     review_action: ACCEPT
     reference_date: '2026-04-01'
-  difficulty: HARD
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 10
+        n_terms_other_aspects: 36
+        closest_term:
+          id: GO:0061507
+          label: 2',3'-cyclic GMP-AMP binding
+        closest_similarity: 0.385
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: NONE
+        iss:
+          relation: NONE
+        best:
+          relation: NONE
+      homolog:
+        family: PTHR34339
+        subfamily: PTHR34339:SF1
+        n_subfamily_members: 4
+        n_family_members: 4
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2026-04-01'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: HARD
   entry_name: STING_HUMAN
   sequence_version: 1
   sequence: MPHSSLHPSIPCPRGHGAQKAALVLLSACLVTLWGLGEPPEHTLRYLVLHLASLQLGLLLNGVCSLAEELRHIHSRYRGSYWRTVRACLGCPLRRGALLLLSIYFYYSLPNAVGPPFTWMLALLGLSQALNILLGLKGLAPAEISAVCEKGNFNVAHGLAWSYYIGYLRLILPELQARIRTYNQHYNNLLRGAVSQRLYILLPLDCGVPDNLSMADPNIRFLDKLPQQTGDHAGIKDRVYSNSIYELLENGQRAGTCVLEYATPLQTLFAMSQYSQAGFSREDRLEQAKLFCRTLEDILADAPESQNNCRLIAYQEPADDSSFSLSQEVLRHLRQEEKEEVTVGSLKTSAVPSTSTMSQEPELLISGMEKPLPLRTDFS
@@ -1191,6 +3595,31 @@ items:
       label: G protein-coupled bile acid receptor activity
     aspect: F
     drawn_from: human-goa-2025-06-Q86SM8
+  prior_knowledge:
+    n_experimental_terms_F: 10
+    n_experimental_terms_P: 21
+    n_experimental_terms_C: 15
+    n_experimental_terms: 46
+    literature:
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      gene_ids:
+      - '340061'
+      n_papers: 2107
+      n_papers_before_baseline: 1679
+      n_papers_undated: 0
+      cutoffs:
+      - predictor: peptalk:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 2105
+      - predictor: ai-gene-review:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 2105
+    n_targets: 3
+    n_targets_predicted: 0
+    n_targets_homolog_known: 0
+    n_targets_reference_before_baseline: 0
+    n_targets_in_current_go_lines: 3
+  difficulty: HARD
 - id: human-goa-2025-06-Q8N7P1
   protein: UniProtKB:Q8N7P1
   gene_symbol: PLD5
@@ -1208,16 +3637,51 @@ items:
     assigned_by: UniProt
     gaf_date: '20251127'
     source: GOA_RELEASE
-    knowledge_category: NO_KNOWLEDGE
-    difficulty: HARD
     review_file: genes/human/PLD5/PLD5-ai-review.yaml
     reference_date: '2024-11-27'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 0
+        n_terms_other_aspects: 0
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: NONE
+        iss:
+          relation: NONE
+        best:
+          relation: NONE
+      homolog:
+        family: PTHR10185
+        subfamily: PTHR10185:SF9
+        n_subfamily_members: 1
+        n_family_members: 8
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2024-11-27'
+        before_baseline: true
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: NO_KNOWLEDGE
+    difficulty: HARD
   features:
   - feature: PSEUDOENZYME
     source: 'UniProtKB query: reviewed:true AND organism_id:9606 AND (protein_name:inactive OR protein_name:pseudokinase
       OR cc_function:pseudokinase OR cc_function:"catalytically inactive")'
     literature_checked: false
-  difficulty: HARD
   entry_name: PLD5_HUMAN
   sequence_version: 2
   sequence: MEIRQHEWLSASPHEGFEQMRLKSRPKEPSPSLTRVGANFYSSVKQQDYSASVWLRRKDKLEHSQQKCIVIFALVCCFAILVALIFSAVDIMGEDEDGLSEKNCQNKCRIALVENIPEGLNYSENAPFHLSLFQGWMNLLNMAKKSVDIVSSHWDLNHTHPSACQGQRLFEKLLQLTSQNIEIKLVSDVTADSKVLEALKLKGAEVTYMNMTAYNKGRLQSSFWIVDKQHVYIGSAGLDWQSLGQMKELGVIFYNCSCLVLDLQRIFALYSSLKFKSRVPQTWSKRLYGVYDNEKKLQLQLNETKSQAFVSNSPKLFCPKNRSFDIDAIYSVIDDAKQYVYIAVMDYLPISSTSTKRTYWPDLDAKIREALVLRSVRVRLLLSFWKETDPLTFNFISSLKAICTEIANCSLKVKFFDLERENACATKEQKNHTFPRLNRNKYMVTDGAAYIGNFDWVGNDFTQNAGTGLVINQADVRNNRSIIKQLKDVFERDWYSPYAKTLQPTKQPNCSSLFKLKPLSNKTATDDTGGKDPRNV
@@ -1237,6 +3701,31 @@ items:
       label: ciliary tip
     aspect: C
     drawn_from: human-goa-2025-06-Q96C45
+  prior_knowledge:
+    n_experimental_terms_F: 0
+    n_experimental_terms_P: 0
+    n_experimental_terms_C: 0
+    n_experimental_terms: 0
+    literature:
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      gene_ids:
+      - '200150'
+      n_papers: 15
+      n_papers_before_baseline: 15
+      n_papers_undated: 0
+      cutoffs:
+      - predictor: peptalk:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 15
+      - predictor: ai-gene-review:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 15
+    n_targets: 1
+    n_targets_predicted: 0
+    n_targets_homolog_known: 0
+    n_targets_reference_before_baseline: 1
+    n_targets_in_current_go_lines: 1
+  difficulty: HARD
 - id: human-goa-2025-06-Q96C45
   protein: UniProtKB:Q96C45
   gene_symbol: ULK4
@@ -1254,9 +3743,45 @@ items:
     assigned_by: UniProt
     gaf_date: '20251210'
     source: GOA_RELEASE
-    knowledge_category: LIMITED_KNOWLEDGE
-    difficulty: HARD
     reference_date: '2023-12-14'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 0
+        n_terms_other_aspects: 7
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: NONE
+        iss:
+          relation: NONE
+        best:
+          relation: NONE
+      homolog:
+        family: PTHR46240
+        subfamily: PTHR46240:SF1
+        n_subfamily_members: 2
+        n_family_members: 2
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2023-12-14'
+        before_baseline: true
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: LIMITED_KNOWLEDGE
+    difficulty: HARD
   - term:
       id: GO:0045880
       label: positive regulation of smoothened signaling pathway
@@ -1267,9 +3792,60 @@ items:
     assigned_by: UniProt
     gaf_date: '20251210'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: HARD
     reference_date: '2023-12-14'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 7
+        n_terms_other_aspects: 0
+        closest_term:
+          id: GO:0043408
+          label: regulation of MAPK cascade
+        closest_similarity: 0.339
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: ANCESTOR
+          term:
+            id: GO:0009966
+            label: regulation of signal transduction
+          evidence_code: IEA
+          similarity: 0.399
+        iss:
+          relation: NONE
+        best:
+          relation: ANCESTOR
+          term:
+            id: GO:0009966
+            label: regulation of signal transduction
+          evidence_code: IEA
+          similarity: 0.399
+      homolog:
+        family: PTHR46240
+        subfamily: PTHR46240:SF1
+        n_subfamily_members: 2
+        n_family_members: 2
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2023-12-14'
+        before_baseline: true
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: HARD
   - term:
       id: GO:0097542
       label: ciliary tip
@@ -1280,15 +3856,52 @@ items:
     assigned_by: UniProt
     gaf_date: '20251210'
     source: GOA_RELEASE
-    knowledge_category: LIMITED_KNOWLEDGE
-    difficulty: HARD
     reference_date: '2023-12-14'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 0
+        n_terms_other_aspects: 7
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: NONE
+        iss:
+          relation: NONE
+        best:
+          relation: NONE
+      homolog:
+        family: PTHR46240
+        subfamily: PTHR46240:SF1
+        n_subfamily_members: 2
+        n_family_members: 2
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2023-12-14'
+        before_baseline: true
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: true
+        first_text_appearance: '2026-06-10'
+        label_in_baseline_text: false
+    cafa_knowledge_category: LIMITED_KNOWLEDGE
+    difficulty: HARD
   features:
   - feature: PSEUDOENZYME
     source: 'UniProtKB query: reviewed:true AND organism_id:9606 AND (protein_name:inactive OR protein_name:pseudokinase
       OR cc_function:pseudokinase OR cc_function:"catalytically inactive")'
     literature_checked: false
-  difficulty: HARD
   entry_name: ULK4_HUMAN
   sequence_version: 2
   sequence: MENFILYEEIGRGSKTVVYKGRRKGTINFVAILCTDKCKRPEITNWVRLTREIKHKNIVTFHEWYETSNHLWLVVELCTGGSLKTVIAQDENLPEDVVREFGIDLISGLHHLHKLGILFCDISPRKILLEGPGTLKFSNFCLAKVEGENLEEFFALVAAEEGGGDNGENVLKKSMKSRVKGSPVYTAPEVVRGADFSISSDLWSLGCLLYEMFSGKPPFFSESISELTEKILCEDPLPPIPKDSSRPKASSDFINLLDGLLQRDPQKRLTWTRLLQHSFWKKAFAGADQESSVEDLSLSRNTMECSGPQDSKELLQNSQSRQAKGHKSGQPLGHSFRLENPTEFRPKSTLEGQLNESMFLLSSRPTPRTSTAVEVSPGEDMTHCSPQKTSPLTKITSGHLSQQDLESQMRELIYTDSDLVVTPIIDNPKIMKQPPVKFDAKILHLPTYSVDKLLFLKDQDWNDFLQQVCSQIDSTEKSMGASRAKLNLLCYLCVVAGHQEVATRLLHSPLFQLLIQHLRIAPNWDIRAKVAHVIGLLASHTAELQENTPVVEAIVLLTELIRENFRNSKLKQCLLPTLGELIYLVATQEEKKKNPRECWAVPLAAYTVLMRCLREGEERVVNHMAAKIIENVCTTFSAQSQGFITGEIGPILWYLFRHSTADSLRITAVSALCRITRHSPTAFQNVIEKVGLNSVINSLASAICKVQQYMLTLFAAMLSCGIHLQRLIQEKGFVSTIIRLLDSPSTCIRAKAFLVLLYILIYNREMLLLSCQARLVMYIERDSRKTTPGKEQQSGNEYLSKCLDLLICHIVQELPRILGDILNSLANVSGRKHPSTVQVKQLKLCLPLMPVVLHLVTSQVFRPQVVTEEFLFSYGTILSHIKSVDSGETNIDGAIGLTASEEFIKITLSAFEAIIQYPILLKDYRSTVVDYILPPLVSLVQSQNVEWRLFSLRLLSETTSLLVNQEFGDGKEKASVDSDSNLLALIRDVLLPQYEHILLEPDPVPAYALKLLVAMTEHNPTFTRLVEESKLIPLIFEVTLEHQESILGNTMQSVIALLSNLVACKDSNMELLYEQGLVSHICNLLTETATLCLDVDNKNNNEMAAPLLFSLLDILHSMLTYTSGIVRLALQAQKSGSGEDPQAAEDLLLLNRPLTDLISLLIPLLPNEDPEIFDVSSKCLSILVQLYGGENPDSLSPENVEIFAHLLTSKEDPKEQKLLLRILRRMITSNEKHLESLKNAGSLLRALERLAPGSGSFADSAVAPLALEILQAVGH
@@ -1308,6 +3921,31 @@ items:
       label: transcription factor TFIIH holo complex binding
     aspect: F
     drawn_from: human-goa-2025-06-P49842
+  prior_knowledge:
+    n_experimental_terms_F: 0
+    n_experimental_terms_P: 7
+    n_experimental_terms_C: 0
+    n_experimental_terms: 7
+    literature:
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      gene_ids:
+      - '54986'
+      n_papers: 49
+      n_papers_before_baseline: 49
+      n_papers_undated: 0
+      cutoffs:
+      - predictor: peptalk:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 49
+      - predictor: ai-gene-review:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 49
+    n_targets: 3
+    n_targets_predicted: 0
+    n_targets_homolog_known: 0
+    n_targets_reference_before_baseline: 3
+    n_targets_in_current_go_lines: 3
+  difficulty: HARD
 - id: human-goa-2025-06-Q96DZ1
   protein: UniProtKB:Q96DZ1
   gene_symbol: ERLEC1
@@ -1325,10 +3963,68 @@ items:
     assigned_by: ComplexPortal
     gaf_date: '20260109'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: HARD
     review_file: genes/human/ERLEC1/ERLEC1-ai-review.yaml
     reference_date: '2025-07-01'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 2
+        n_terms_other_aspects: 3
+        closest_term:
+          id: GO:0005788
+          label: endoplasmic reticulum lumen
+        closest_similarity: 0.395
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: ANCESTOR
+          term:
+            id: GO:0005783
+            label: endoplasmic reticulum
+          evidence_code: IEA
+          similarity: 0.462
+        iss:
+          relation: NONE
+        best:
+          relation: ANCESTOR
+          term:
+            id: GO:0005783
+            label: endoplasmic reticulum
+          evidence_code: IEA
+          similarity: 0.462
+      homolog:
+        family: PTHR15414
+        subfamily: PTHR15414:SF0
+        n_subfamily_members: 4
+        n_family_members: 7
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 1
+        n_family_homologs_with_term: 2
+        level: SUBFAMILY
+        closest_homolog: UniProtKB:Q99220
+        closest_homolog_taxon: NCBITaxon:559292
+        closest_homolog_term:
+          id: GO:0000839
+          label: Hrd1p ubiquitin ligase ERAD-L complex
+      literature:
+        reference_date: '2025-07-01'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: EASY
+    difficulty_basis:
+    - E2 subfamily homolog UniProtKB:Q99220
   - term:
       id: GO:0034099
       label: luminal surveillance complex
@@ -1339,11 +4035,73 @@ items:
     assigned_by: ComplexPortal
     gaf_date: '20260109'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: HARD
     review_file: genes/human/ERLEC1/ERLEC1-ai-review.yaml
     reference_date: '2025-07-01'
-  difficulty: HARD
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 2
+        n_terms_other_aspects: 3
+        closest_term:
+          id: GO:0005788
+          label: endoplasmic reticulum lumen
+        closest_similarity: 0.587
+        closest_relation: ANCESTOR
+      predicted:
+        iba:
+          relation: ANCESTOR
+          term:
+            id: GO:0005788
+            label: endoplasmic reticulum lumen
+          evidence_code: IBA
+          similarity: 0.587
+        iea:
+          relation: ANCESTOR
+          term:
+            id: GO:0005788
+            label: endoplasmic reticulum lumen
+          evidence_code: IEA
+          similarity: 0.587
+        iss:
+          relation: NONE
+        best:
+          relation: ANCESTOR
+          term:
+            id: GO:0005788
+            label: endoplasmic reticulum lumen
+          evidence_code: IBA
+          similarity: 0.587
+      homolog:
+        family: PTHR15414
+        subfamily: PTHR15414:SF0
+        n_subfamily_members: 4
+        n_family_members: 7
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 1
+        n_family_homologs_with_term: 1
+        level: SUBFAMILY
+        closest_homolog: UniProtKB:Q99220
+        closest_homolog_taxon: NCBITaxon:559292
+        closest_homolog_term:
+          id: GO:0034099
+          label: luminal surveillance complex
+      literature:
+        reference_date: '2025-07-01'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: EASY
+    difficulty_basis:
+    - E2 subfamily homolog UniProtKB:Q99220
   entry_name: ERLEC_HUMAN
   sequence_version: 1
   sequence: MEEGGGGVRSLVPGGPVLLVLCGLLEASGGGRALPQLSDDIPFRVNWPGTEFSLPTTGVLYKEDNYVIMTTAHKEKYKCILPLVTSGDEEEEKDYKGPNPRELLEPLFKQSSCSYRIESYWTYEVCHGKHIRQYHEEKETGQKINIHEYYLGNMLAKNLLFEKEREAEEKEKSNEIPTKNIEGQMTPYYPVGMGNGTPCSLKQNRPRSSTVMYICHPESKHEILSVAEVTTCEYEVVILTPLLCSHPKYRFRASPVNDIFCQSLPGSPFKPLTLRQLEQQEEILRVPFRRNKEEDLQSTKEERFPAIHKSIAIGSQPVLTVGTTHISKLTDDQLIKEFLSGSYCFRGGVGWWKYEFCYGKHVHQYHEDKDSGKTSVVVGTWNQEEHIEWAKKNTARAYHLQDDGTQTVRMVSHFYGNGDICDITDKPRQVTVKLKCKESDSPHAVTVYMLEPHSCQYILGVESPVICKILDTADENGLLSLPN
@@ -1363,6 +4121,31 @@ items:
       label: transcription elongation factor complex
     aspect: C
     drawn_from: human-goa-2025-06-P49842
+  prior_knowledge:
+    n_experimental_terms_F: 1
+    n_experimental_terms_P: 2
+    n_experimental_terms_C: 2
+    n_experimental_terms: 5
+    literature:
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      gene_ids:
+      - '27248'
+      n_papers: 92
+      n_papers_before_baseline: 86
+      n_papers_undated: 0
+      cutoffs:
+      - predictor: peptalk:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 91
+      - predictor: ai-gene-review:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 91
+    n_targets: 2
+    n_targets_predicted: 0
+    n_targets_homolog_known: 2
+    n_targets_reference_before_baseline: 0
+    n_targets_in_current_go_lines: 2
+  difficulty: EASY
 - id: human-goa-2025-06-Q99836
   protein: UniProtKB:Q99836
   gene_symbol: MYD88
@@ -1380,12 +4163,64 @@ items:
     assigned_by: UniProt
     gaf_date: '20251118'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: MEDIUM
     review_file: genes/human/MYD88/MYD88-ai-review.yaml
     review_action: ACCEPT
     reference_date: '2025-11-12'
-  difficulty: MEDIUM
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 25
+        n_terms_other_aspects: 13
+        closest_term:
+          id: GO:0034158
+          label: toll-like receptor 8 signaling pathway
+        closest_similarity: 0.823
+        closest_relation: SIMILAR
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: ANCESTOR
+          term:
+            id: GO:0002376
+            label: immune system process
+          evidence_code: IEA
+          similarity: 0.461
+        iss:
+          relation: NONE
+        best:
+          relation: ANCESTOR
+          term:
+            id: GO:0002376
+            label: immune system process
+          evidence_code: IEA
+          similarity: 0.461
+      homolog:
+        family: PTHR15079
+        subfamily: PTHR15079:SF12
+        n_subfamily_members: 0
+        n_family_members: 3
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2025-11-12'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: MEDIUM
+    difficulty_basis:
+    - M1 experimental near-duplicate GO:0034158 (Lin 0.82)
   entry_name: MYD88_HUMAN
   sequence_version: 1
   sequence: MAAGGPGAGSAAPVSSTSSLPLAALNMRVRRRLSLFLNVRTQVAADWTALAEEMDFEYLEIRQLETQADPTGRLLDAWQGRPGASVGRLLELLTKLGRDDVLLELGPSIEEDCQKYILKQQQEEAEKPLQVAAVDSSVPRTAELAGITTLDDPLGHMPERFDAFICYCPSDIQFVQEMIRQLEQTNYRLKLCVSDRDVLPGTCVWSIASELIEKRCRRMVVVVSDDYLQSKECDFQTKFALSLSPGAHQKRLIPIKYKAMKKEFPSILRFITVCDYTNPCTKSWFWTRLAKALSLP
@@ -1405,6 +4240,31 @@ items:
       label: positive regulation of smoothened signaling pathway
     aspect: P
     drawn_from: human-goa-2025-06-Q96C45
+  prior_knowledge:
+    n_experimental_terms_F: 5
+    n_experimental_terms_P: 25
+    n_experimental_terms_C: 8
+    n_experimental_terms: 38
+    literature:
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      gene_ids:
+      - '4615'
+      n_papers: 1727
+      n_papers_before_baseline: 1679
+      n_papers_undated: 0
+      cutoffs:
+      - predictor: peptalk:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 1727
+      - predictor: ai-gene-review:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 1727
+    n_targets: 1
+    n_targets_predicted: 0
+    n_targets_homolog_known: 0
+    n_targets_reference_before_baseline: 0
+    n_targets_in_current_go_lines: 1
+  difficulty: MEDIUM
 - id: human-goa-2025-06-Q9HBU9
   protein: UniProtKB:Q9HBU9
   gene_symbol: POPDC2
@@ -1422,10 +4282,63 @@ items:
     assigned_by: UniProt
     gaf_date: '20251111'
     source: GOA_RELEASE
-    knowledge_category: LIMITED_KNOWLEDGE
-    difficulty: EASY
     reference_date: '2025-07-03'
-  difficulty: EASY
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 0
+        n_terms_other_aspects: 2
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: NONE
+        iss:
+          relation: EXACT
+          term:
+            id: GO:0002027
+            label: regulation of heart rate
+          evidence_code: ISS
+          similarity: 1.0
+        best:
+          relation: EXACT
+          term:
+            id: GO:0002027
+            label: regulation of heart rate
+          evidence_code: ISS
+          similarity: 1.0
+      homolog:
+        family: PTHR12101
+        subfamily: PTHR12101:SF15
+        n_subfamily_members: 2
+        n_family_members: 8
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 1
+        n_family_homologs_with_term: 2
+        level: SUBFAMILY
+        closest_homolog: UniProtKB:Q9ES82
+        closest_homolog_taxon: NCBITaxon:10090
+        closest_homolog_term:
+          id: GO:0002027
+          label: regulation of heart rate
+      literature:
+        reference_date: '2025-07-03'
+        before_baseline: false
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: LIMITED_KNOWLEDGE
+    difficulty: EASY
+    difficulty_basis:
+    - 'E1 predicted on the protein: ISS GO:0002027 (EXACT)'
+    - E2 subfamily homolog UniProtKB:Q9ES82
   entry_name: POPD2_HUMAN
   sequence_version: 2
   sequence: MSANSSRVGQLLLQGSACIRWKQDVEGAVYHLANCLLLLGFMGGSGVYGCFYLFGFLSAGYLCCVLWGWFSACGLDIVLWSFLLAVVCLLQLAHLVYRLREDTLPEEFDLLYKTLCLPLQVPLQTYKEIVHCCEEQVLTLATEQTYAVEGETPINRLSLLLSGRVRVSQDGQFLHYIFPYQFMDSPEWESLQPSEEGVFQVTLTAETSCSYISWPRKSLHLLLTKERYISCLFSALLGYDISEKLYTLNDKLFAKFGLRFDIRLPSLYHVLGPTAADAGPESEKGDEEVCEPAVSPPQATPTSLQQTPPCSTPPATTNFPAPPTRARLSRPDSGILASRIPLQSYSQVISRGQAPLAPTHTPEL
@@ -1445,6 +4358,31 @@ items:
       label: mitochondrial coenzyme A transmembrane transport
     aspect: P
     drawn_from: human-goa-2025-06-P16260
+  prior_knowledge:
+    n_experimental_terms_F: 0
+    n_experimental_terms_P: 0
+    n_experimental_terms_C: 2
+    n_experimental_terms: 2
+    literature:
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      gene_ids:
+      - '64091'
+      n_papers: 19
+      n_papers_before_baseline: 18
+      n_papers_undated: 0
+      cutoffs:
+      - predictor: peptalk:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 19
+      - predictor: ai-gene-review:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 19
+    n_targets: 1
+    n_targets_predicted: 1
+    n_targets_homolog_known: 1
+    n_targets_reference_before_baseline: 0
+    n_targets_in_current_go_lines: 1
+  difficulty: EASY
 - id: human-goa-2025-06-Q9UBX7
   protein: UniProtKB:Q9UBX7
   gene_symbol: KLK11
@@ -1462,15 +4400,69 @@ items:
     assigned_by: UniProt
     gaf_date: '20240313'
     source: GOA_RELEASE
-    knowledge_category: PARTIAL_KNOWLEDGE
-    difficulty: EASY
     reference_date: '2023-01-23'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 2
+        n_terms_other_aspects: 1
+        closest_term:
+          id: GO:0070062
+          label: extracellular exosome
+        closest_similarity: 0.158
+        closest_relation: NONE
+      predicted:
+        iba:
+          relation: NONE
+        iea:
+          relation: EXACT
+          term:
+            id: GO:0005794
+            label: Golgi apparatus
+          evidence_code: IEA
+          similarity: 1.0
+        iss:
+          relation: NONE
+        best:
+          relation: EXACT
+          term:
+            id: GO:0005794
+            label: Golgi apparatus
+          evidence_code: IEA
+          similarity: 1.0
+      homolog:
+        family: PTHR24271
+        subfamily: PTHR24271:SF68
+        n_subfamily_members: 1
+        n_family_members: 89
+        n_species_checked: 9
+        n_subfamily_homologs_with_term: 0
+        n_family_homologs_with_term: 0
+        level: NONE
+      literature:
+        reference_date: '2023-01-23'
+        before_baseline: true
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+        - predictor: ai-gene-review:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: true
+        first_text_appearance: '2012-10-31'
+        label_in_baseline_text: true
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: EASY
+    difficulty_basis:
+    - 'E1 predicted on the protein: IEA GO:0005794 (EXACT)'
   features:
   - feature: PSEUDOENZYME
     source: 'UniProtKB query: reviewed:true AND organism_id:9606 AND (protein_name:inactive OR protein_name:pseudokinase
       OR cc_function:pseudokinase OR cc_function:"catalytically inactive")'
     literature_checked: false
-  difficulty: EASY
   entry_name: KLK11_HUMAN
   sequence_version: 2
   sequence: MQRLRWLRDWKSSGRGLTAAKEPGARSSPLQAMRILQLILLALATGLVGGETRIIKGFECKPHSQPWQAALFEKTRLLCGATLIAPRWLLTAAHCLKPRYIVHLGQHNLQKEEGCEQTRTATESFPHPGFNNSLPNKDHRNDIMLVKMASPVSITWAVRPLTLSSRCVTAGTSCLISGWGSTSSPQLRLPHTLRCANITIIEHQKCENAYPGNITDTMVCASVQEGGKDSCQGDSGGPLVCNQSLQGIISWGQDPCAITRKPGVYTKVCKYVDWIQETMKNN
@@ -1490,6 +4482,31 @@ items:
       label: luminal surveillance complex
     aspect: C
     drawn_from: human-goa-2025-06-Q96DZ1
+  prior_knowledge:
+    n_experimental_terms_F: 1
+    n_experimental_terms_P: 0
+    n_experimental_terms_C: 2
+    n_experimental_terms: 3
+    literature:
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      gene_ids:
+      - '11012'
+      n_papers: 60
+      n_papers_before_baseline: 60
+      n_papers_undated: 0
+      cutoffs:
+      - predictor: peptalk:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 60
+      - predictor: ai-gene-review:claude-opus-5-5
+        cutoff: '2026-06-01'
+        n_papers_before_cutoff: 60
+    n_targets: 1
+    n_targets_predicted: 1
+    n_targets_homolog_known: 0
+    n_targets_reference_before_baseline: 1
+    n_targets_in_current_go_lines: 1
+  difficulty: EASY
 description: Example time-split benchmark. Targets are experimental (CAFA evidence set) human annotations
   present in the 2026-08-05 GO release, absent with experimental evidence from the 2025-06-01 release,
   and resting on a paper published on or after 2025-06-01, so that the knowledge, not only its GO record,

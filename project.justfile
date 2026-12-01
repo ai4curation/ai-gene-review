@@ -448,6 +448,10 @@ sync-shadow-issues tracker="go-annotation" *args="":
 benchmark-build spec *args="":
     uv run ai-gene-review benchmark build {{spec}} -o $(dirname {{spec}}) {{args}}
 
+# Recompute prior-knowledge measures, legacy CAFA labels and difficulty in place (no redraw); --probes FILE adds exposure
+benchmark-measure benchmark *args="":
+    uv run ai-gene-review benchmark measure {{benchmark}} {{args}}
+
 # Run the deterministic checks; writes <id>-check-report.yaml and .md beside the benchmark
 benchmark-check benchmark *args="":
     uv run ai-gene-review benchmark check {{benchmark}} {{args}}
@@ -456,7 +460,7 @@ benchmark-check benchmark *args="":
 benchmark-export benchmark *args="":
     uv run ai-gene-review benchmark export {{benchmark}} {{args}}
 
-# Convert a predictor's native output (--from peptalk|reviews) into Prediction records
+# Convert a predictor's native output (--from peptalk|reviews) into Prediction records, or identity probes (--from peptalk-function) into ExposureProbe records
 benchmark-import benchmark *args="":
     uv run ai-gene-review benchmark import {{benchmark}} {{args}}
 
@@ -464,7 +468,7 @@ benchmark-import benchmark *args="":
 benchmark-score benchmark *args="":
     uv run ai-gene-review benchmark score {{benchmark}} {{args}}
 
-# Validate every committed benchmark spec, benchmark, check report, agent evaluation and score report
+# Validate every committed benchmark spec, benchmark, check report, agent evaluation, score report, prediction and probe file
 validate-benchmarks:
     #!/usr/bin/env bash
     set -euo pipefail
@@ -477,6 +481,7 @@ validate-benchmarks:
         for f in "$dir"/*-agent-evaluation.yaml; do uv run ai-gene-review benchmark validate "$f" --class AgentEvaluation; done
         for f in "$dir"/*-scores.yaml; do uv run ai-gene-review benchmark validate "$f" --class ScoreReport; done
         for f in "$dir"/predictions/*; do uv run ai-gene-review benchmark validate "$f" --class PredictionSet; done
+        for f in "$dir"/probes/*; do uv run ai-gene-review benchmark validate "$f" --class ProbeSet; done
     done
 
 # Build aigr-benchmark, install the wheel alone in a fresh environment, and run its
