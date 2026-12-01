@@ -504,18 +504,20 @@ plastids come later.
     - **Existing stage rows** (endosome batch 2). Rule 11's two-line bar is for rows we
       add. An existing experimental stage row holds on one line of its own: that stage's
       marker in an unperturbed setting, or a mutant measured against wild type at a named
-      marker, which implies the wild-type pool (BACE1 early endosome). A stage row whose
+      marker, which implies the wild-type pool; a readable abstract is enough for either
+      (BACE1 early endosome). A stage row whose
       evidence cannot resolve the stage (LAMP1, LAMP2 or "late endosome/lysosome" wording,
       perturbation-only data) is `MARK_AS_OVER_ANNOTATED` when the gene keeps an endosome
       claim elsewhere, and is `MODIFY` to `GO:0005768` when it is the gene's only endosome
       claim and the root holds; if the root fails on the same line it is
       `MARK_AS_OVER_ANNOTATED` too (GRIN2B; `UNDECIDED` is the alternative when the root is
-      expected but unshown). Late-endosome rows from the papers behind a lysosome row take
-      the lysosome row's action, and a multivesicular body row (is_a late endosome) follows
-      the late-endosome row (BACE1). A stage marker named in a readable abstract holds an
-      existing row on deference (UVRAG, "Rab9-positive endosomes"). A YFP fusion in a
-      native cell can corroborate an unreadable curated line but not carry it (BACE1
-      recycling endosome).
+      expected but unshown). Where the papers behind a lysosome row cannot resolve the stage,
+      late-endosome rows from those papers take the lysosome row's action, and a
+      multivesicular body row (is_a late endosome) follows the late-endosome row (BACE1); a
+      stage marker in the same papers takes precedence (UVRAG below). A stage marker named
+      in a readable abstract holds an existing row on deference (UVRAG, "Rab9-positive
+      endosomes"). A YFP fusion in a native cell can corroborate an unreadable curated
+      line but not carry it (BACE1 recycling endosome).
     - **A gene that is itself a stage marker** (RAB9A for the late endosome) cannot be
       staged by co-staining with itself. Judge the row on the papers that made it a
       marker, especially those that measure its activity on isolated stage membranes.
@@ -539,10 +541,11 @@ plastids come later.
       recruited-protein counterpart of membership plus function. Cells whose own membrane
       systems resemble endosomes (parietal-cell tubulovesicles) need care before "endocytic
       membranes" is read as the endosome (CBLIF).
-    - **`core_functions` with no root row.** Naming `GO:0005768` in `core_functions` with no
-      `GO:0005768` row warns, and a `NEW` root row would be an ancestor of kept stage rows,
+    - **`core_functions` with no root row.** Naming `GO:0005768` in `core_functions` warns
+      unless an accepted row, a `NEW` row or a `MODIFY` replacement carries it; a non-core
+      root row does not silence it. A `NEW` root row would be an ancestor of kept stage rows,
       so a gene whose stage rows are all non-core is left with no endosome location there
-      (RUBCN). Whether to add a root row in that case is open.
+      (RUBCN). Whether to name the root in that case, and how, is open.
 
 ## Survey under this policy
 
@@ -718,7 +721,8 @@ Endosome batch 2 (#7268, with review follow-ups in #7306) took two groups. The f
 the 5 genes whose early, late or recycling endosome rows rest on the same evidence as a
 lysosome row changed in the lysosome batches. The second is the 8 genes whose endosome
 rows are root-only with direct or TAS evidence, which batch 1 left out of scope. No gene
-gained a NEW row. Rows changed action on 9 genes. The brief added a rule for existing
+gained a NEW row. Rows changed action on 7 genes (ACE, BACE1, GRIN2B, IL15, RHOA, RUBCN,
+UVRAG); RAB9A gained a source-defect CHECK. The brief added a rule for existing
 stage rows, now folded into rule 11 with the other lessons.
 
 | gene | outcome | evidence |
