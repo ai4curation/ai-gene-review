@@ -28,10 +28,11 @@ on a later day returns more papers, because Europe PMC keeps indexing.
 
 ## Run of 2026-12-01
 
-The "recent" window starts on 2025-06-01. The only model training cutoff
-declared in this repository's benchmarks is 2026-06-01 (Opus 5.5), so papers
-first published on or after that date postdate it; papers from 2025-06 to
-2026-05 are recent but may have been read by that model.
+The "recent" window starts on 2025-06-01. The benchmark specs in this
+repository declare training cutoffs of 2026-03-01 (`rawsci:gemini-4-neon`) and
+2026-06-01 (several predictors, including Opus 5.5); others declare none.
+Papers first published on or after 2026-06-01 postdate every declared cutoff;
+papers from 2025-06 to 2026-05 are recent but may have been read.
 
 | Query | Recent hits (2025-06-01 to 2026-12-01) | Earlier hits (2015 to 2025-05-31) |
 |---|---|---|
@@ -59,19 +60,45 @@ earlier ones chosen by title. Categories:
 
 | Category | Meaning | Papers |
 |---|---|---|
-| A_ABSENCE_SHOWN | Activity assayed and absent, with an active family member or positive control working in the same assay | 10 |
+| A_ABSENCE_SHOWN | Activity assayed and absent, with an active family member or positive control working in the same assay | 9 |
 | A_UNVERIFIED | Absence reported, but blocked: no control or full text (6), or the UniProt accession is unresolved (4); see `blocker` | 10 |
 | B_RESIDUES_LOST_NOT_TESTED | Catalytic residues lost, or a structure incompatible with catalysis, with no assay | 10 |
-| C_REDUCED_OR_OTHER_SUBSTRATE | Reduced activity, activity on another substrate, or an inactive domain within an active protein | 5 |
-| D_LOOSE_OR_RESTATED | "Pseudo" or "inactive" used loosely, or inactivity restated from earlier work | 25 |
+| C_REDUCED_OR_OTHER_SUBSTRATE | Reduced activity, activity on another substrate, or an inactive domain within an active protein | 7 |
+| D_LOOSE_OR_RESTATED | "Pseudo" or "inactive" used loosely, or inactivity restated from earlier work | 24 |
 | E_OFF_TARGET | Engineered catalytic-dead mutants, disease variants, or unrelated uses of the phrase | 28 |
 
-Only category A_ABSENCE_SHOWN leads to a NOT annotation. Two of its ten papers
-(OTULINL, PADI6) already have NOT rows in GOA. The other eight give the NOT
-rows proposed in the gene reviews named in `triage.yaml` (`proposed_not_term`,
-`review_path`; AAGAB also gets NOT GTP binding). Three of those reviews existed
-before the search (AAGAB, TBCK, PRSS23); for TBCK and PRSS23 they had already
-removed the positive electronic rows, and the NOT row is added alongside those
-REMOVE actions. The other five reviews are new (PHLPP2, PTPRU, EEPD1, PSKH2,
-Arabidopsis LSF1). For TBCK the NOT is limited to ATP hydrolysis, the only
-negative in the paper with a positive control.
+Only category A_ABSENCE_SHOWN leads to a NOT annotation. One of its nine papers
+(OTULINL) already has NOT rows in GOA; PADI6 (category D, a structure paper
+restating earlier inactivity) does too. The other eight give the NOT rows
+proposed in gene reviews (`proposed_not_term`, `review_path`).
+`contradicted_annotations` lists the evidence codes of the live GOA rows each NOT
+contradicts:
+
+| Gene | NOT term(s) | Contradicts | Kind |
+|---|---|---|---|
+| PHLPP2 | GO:0004722 | EXP, EXP, IBA, IEA | dispute with experimental rows |
+| PTPRU | GO:0004725 | IDA, IMP, IBA, IEA | dispute with experimental rows |
+| LSF1 (Arabidopsis) | GO:0019203 | IMP, IEA | dispute with an experimental row |
+| PSKH2 | GO:0004674 | IBA, IEA, IEA | correction of propagated rows |
+| PRSS23 | GO:0004252 | IEA | correction of an electronic row |
+| EEPD1 | GO:0003906 | none | prospective |
+| AAGAB | GO:0003924, GO:0005525 | none | prospective |
+| TBCK | GO:0016887 | none | prospective (kinase and ATP-binding rows handled by REMOVE) |
+
+Three of the reviews existed before the search (AAGAB, TBCK, PRSS23; PR #7447),
+and five are new (PHLPP2, PTPRU, EEPD1, PSKH2, LSF1; PR #7448). The full texts
+read for the new reviews are cached in `publications/` by #7448; the abstract
+cache under `.cache/` holds abstracts only.
+
+## Limits
+
+- The 674 recent hits found only by the pseudokinase query, without the absence
+  screen, were not read (mostly passing full-text mentions).
+- 226 of the 239 screened earlier papers were not read. This is probably where
+  the next proposals are: the 13 earlier papers read, chosen by title as the
+  strongest, gave four of the eight NOT proposals, against four from the 61
+  recent screened papers.
+- bioRxiv was not searched.
+- `triage.yaml` records the absence claims as rationales, not verbatim quotes;
+  the quotes are in the gene reviews' NOT rows, where `just validate-quotes`
+  checks them.
