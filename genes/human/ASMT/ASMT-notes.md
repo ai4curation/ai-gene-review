@@ -92,7 +92,7 @@ findings, not a distinct core molecular function.
 Core MF: acetylserotonin O-methyltransferase activity (GO:0017096) — strong,
 multi-source, including experimental IDA (PMID:22775292).
 Core BP: melatonin biosynthetic process (GO:0030187) — IDA + IBA + IEA.
-No core CC is asserted until the Reactome ASMT compartment is independently fetched.
+No core CC is asserted while exact endogenous ASMT localization remains unresolved.
 
 Over-annotations / non-core:
 - GO:0008172 S-methyltransferase activity (TAS Reactome): WRONG BRANCH. ASMT is
@@ -139,7 +139,10 @@ Over-annotations / non-core:
 - Kept the Reactome cytosol row UNDECIDED but recorded the unresolved ASMT
   compartment as a structured knowledge gap. The serotonin/melatonin module keeps
   pathway-level cytosol from the directly supported TPH/DDC/AANAT steps and omits
-  an ASMT-specific location until an ASMT participant-level receipt is available.
+  an ASMT-specific location until direct ASMT localization evidence is available.
+- Left the UniProt/Rhea `PhysiologicalDirection=right-to-left` lead as a
+  source-defect candidate rather than a structured defect, because the Rhea
+  directional record was not independently fetched in this PR.
 - No provider `ASMT-deep-research-*.md` artifact exists for this folder; this
   review is based on UniProt, GOA, Reactome, the cached PMIDs, PAINT, and manual
   notes, with the unresolved localization literature recorded as a follow-up gap.
