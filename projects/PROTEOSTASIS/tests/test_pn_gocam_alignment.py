@@ -1,22 +1,111 @@
-"""CLI tests for the PN versus GO-CAM alignment script."""
+"""CLI tests for the PN analysis scripts, on synthetic inputs.
+
+The scripts are loaded by path because ``projects/PROTEOSTASIS/scripts`` is not
+a package. Fixtures are synthetic so the tests do not depend on the refreshable
+``gocams/`` cache or on the review corpus.
+"""
+
+from __future__ import annotations
 
 import importlib.util
 from pathlib import Path
+from types import ModuleType
 
+import pytest
+import yaml
+from openpyxl import Workbook
 from typer.testing import CliRunner
 
-SCRIPT = Path("projects/PROTEOSTASIS/scripts/pn_gocam_alignment.py")
-spec = importlib.util.spec_from_file_location("pn_gocam_alignment", SCRIPT)
-assert spec is not None and spec.loader is not None
-alignment = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(alignment)
-
+SCRIPTS = Path(__file__).resolve().parents[1] / "scripts"
+HUMAN = "NCBITaxon:9606"
 runner = CliRunner()
 
 
-def test_model_shows_causal_edges_beside_pn_placements() -> None:
-    """The mTORC1-to-ULK1 model crosses from PN pre-initiation into initiation."""
-    result = runner.invoke(alignment.app, ["model", "646ff70100002557"])
+def _load(name: str) -> ModuleType:
+    spec = importlib.util.spec_from_file_location(name, SCRIPTS / f"{name}.py")
+    assert spec is not None and spec.loader is not None
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+alignment = _load("pn_gocam_alignment")
+counts = _load("pn_review_action_counts")
+
+
+@pytest.fixture
+def workbook(tmp_path: Path) -> Path:
+    """A two-row PN workbook: an mTORC1 regulator and ULK1 in the next class."""
+    path = tmp_path / "pn.xlsx"
+    book = Workbook()
+    sheet = book.active
+    sheet.title = "DENSE"
+    sheet.append(["order", "Gene Symbol", "Branch", "Class", "Group", "UniProt ID"])
+    sheet.append(
+        [
+            1,
+            "MTOR",
+            "Autophagy-Lysosome Pathway",
+            "Pre-initiation autophagy signaling",
+            "mTORC1 pathway, direct",
+            "P42345",
+        ]
+    )
+    sheet.append(
+        [
+            2,
+            "ULK1",
+            "Autophagy-Lysosome Pathway",
+            "Autophagophore initiation and elongation",
+            "ULK1 pathway, direct",
+            "O75385",
+        ]
+    )
+    book.save(path)
+    return path
+
+
+@pytest.fixture
+def gocam_dir(tmp_path: Path) -> Path:
+    """One human model in which MTOR directly inhibits ULK1, plus a mouse row."""
+    root = tmp_path / "gocams"
+    model_dir = root / "m1"
+    model_dir.mkdir(parents=True)
+    a1, a2 = "gomodel:m1/a1", "gomodel:m1/a2"
+    (model_dir / "m1-src.yaml").write_text(
+        yaml.safe_dump(
+            {
+                "title": "mTORC1 inhibits ULK1",
+                "activities": [
+                    {
+                        "id": a1,
+                        "causal_associations": [
+                            {"predicate": "RO:0002630", "downstream_activity": a2}
+                        ],
+                    },
+                    {"id": a2},
+                ],
+            }
+        )
+    )
+    header = "activity_id\tgene_label\ttaxon\tmodel_title\tmf_label\n"
+    rows = [
+        f"{a1}\tMTOR Hsap\t{HUMAN}\tmTORC1 inhibits ULK1\tprotein kinase activity\n",
+        f"{a2}\tULK1 Hsap\t{HUMAN}\tmTORC1 inhibits ULK1\tprotein kinase activity\n",
+        "gomodel:m2/a1\tZNF598 Mmus\tNCBITaxon:10090\tMouse RQC\tligase activity\n",
+    ]
+    (root / "index.tsv").write_text(header + "".join(rows))
+    return root
+
+
+def test_model_shows_causal_edges_beside_pn_placements(
+    workbook: Path, gocam_dir: Path
+) -> None:
+    """Each activity is printed with its PN placement and its causal edges."""
+    result = runner.invoke(
+        alignment.app,
+        ["model", "m1", "--workbook", str(workbook), "--gocam-dir", str(gocam_dir)],
+    )
     assert result.exit_code == 0, result.output
     assert (
         "Pre-initiation autophagy signaling > mTORC1 pathway, direct" in result.output
@@ -28,9 +117,47 @@ def test_model_shows_causal_edges_beside_pn_placements() -> None:
     assert "--directly negatively regulates--> ULK1" in result.output
 
 
-def test_gaps_reports_covered_and_uncovered_machinery() -> None:
-    """RQC is fully modelled in human GO-CAMs; SRP targeting is not."""
-    result = runner.invoke(alignment.app, ["gaps"])
+def test_gaps_counts_only_human_models(gocam_dir: Path) -> None:
+    """A gene in a mouse model only does not count as covered."""
+    result = runner.invoke(alignment.app, ["gaps", "--gocam-dir", str(gocam_dir)])
     assert result.exit_code == 0, result.output
-    assert "Ribosome-associated quality control: 13/13" in result.output
-    assert "SRP targeting and SEC61 translocation: 0/17" in result.output
+    assert "## Ribosome-associated quality control: 0/" in result.output
+    assert "Mouse RQC" not in result.output
+
+
+def test_action_counts_separate_protein_binding(tmp_path: Path) -> None:
+    """Protein-binding rows and NEW proposals are kept out of the other totals."""
+    review = tmp_path / "GENE1-ai-review.yaml"
+    annotations = [
+        ("GO:0005515", "REMOVE"),
+        ("GO:0005515", "KEEP_AS_NON_CORE"),
+        ("GO:0003924", "ACCEPT"),
+        ("GO:0005737", "KEEP_AS_NON_CORE"),
+        ("GO:0005739", "MARK_AS_OVER_ANNOTATED"),
+        ("GO:0016887", "NEW"),
+    ]
+    review.write_text(
+        yaml.safe_dump(
+            {
+                "existing_annotations": [
+                    {"term": {"id": term}, "review": {"action": action}}
+                    for term, action in annotations
+                ]
+            }
+        )
+    )
+    batches = tmp_path / "review_batches.tsv"
+    batches.write_text(
+        f"gene_symbol\treview_yaml_path\nGENE1\t{review}\nGENE1\t{review}\n"
+    )
+    result = runner.invoke(counts.app, ["--review-batches", str(batches)])
+    assert result.exit_code == 0, result.output
+    figures = dict(line.split("\t") for line in result.output.strip().splitlines())
+    assert figures["genes"] == "1"
+    assert figures["existing"] == "5"
+    assert figures["binding"] == "2"
+    assert figures["binding_removed"] == "1"
+    assert figures["other"] == "3"
+    assert figures["other_confirmed"] == "2"
+    assert figures["other_changed"] == "1"
+    assert figures["new"] == "1"

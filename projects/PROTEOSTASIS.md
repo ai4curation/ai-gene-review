@@ -114,6 +114,11 @@ Each row carries a path through five levels:
 | Type | 676 | A more specific role, family or complex membership | `HSP70 nucleotide exchange factor` |
 | Subtype | 536 | A structural family or domain class | `BAG domain family`, `KCTD type` |
 
+The counts are distinct labels. The same label can sit under several
+parents (`Chaperone` appears in five branches, for example), so the taxonomy
+has more nodes, 2,029, than it has labels; the GO mapping below is made per
+node.
+
 A complete path reads, for example,
 `Cytonuclear proteostasis → Chaperone → HSP70 system → HSP70 nucleotide exchange factor → BAG domain family`
 for BAG1.
@@ -237,13 +242,19 @@ family function.
 
 ### 4.3 Problems found in existing GO annotations
 
-Across the 371 genes, 14,319 existing GO annotations were reviewed. About a
-fifth (2,925) were the uninformative term *protein binding*, most of them
-recommended for removal or marked as over-annotations in favour of a specific
-function. Of the remaining 11,394, most were confirmed (6,968 as core
-functions, 4,142 as valid but peripheral) and about one in ten needed change:
-613 were judged over-annotations, 450 were replaced with a more accurate term,
-and 74 were recommended for removal. 128 annotations were proposed as new. The
+Across the 371 genes, 15,319 existing GO annotations were reviewed.
+
+- 2,925 (19%) were the uninformative term *protein binding*. Of these, 999
+  were recommended for removal and 824 marked as over-annotations, in favour of
+  a specific function; 919 were kept as peripheral.
+- Of the other 12,394, 11,103 were confirmed (6,966 as core functions, 4,137
+  as valid but peripheral). About one in ten, 1,138, needed change: 614 were
+  judged over-annotations, 450 were replaced with a more accurate term, and 74
+  were recommended for removal. 140 were left undecided.
+- 128 annotations were proposed as new.
+
+These counts come from
+[pn_review_action_counts.py](PROTEOSTASIS/scripts/pn_review_action_counts.py). The
 recurring patterns:
 
 - **Adaptor annotated as enzyme.** F-box proteins in SCF ubiquitin ligases
@@ -263,16 +274,17 @@ recurring patterns:
   informative function is *autophagy cargo adaptor activity* (`GO:0160247`).
 
 Some problems trace to a specific upstream record. The first four below are
-recorded as correction requests to the responsible resource; the last is a
-citation problem flagged in the reviews:
+recorded as reports to the responsible resource, at the confidence shown: a
+confirmed case asks for the row to be fixed, a probable one asks the resource
+to check it. The last is a citation problem flagged in the reviews.
 
-| Gene | Annotation | Problem | Resource |
-|------|-----------|---------|----------|
-| VTI1A | voluntary musculoskeletal movement | The cited paper identifies a VAMP1 mutation and does not mention VTI1A | UniProt |
-| FKBP4 | mitochondrion | The cited paper appears to concern FKBP5 (FKBP51), not FKBP4 | UniProt |
-| ERLIN2 | plasma membrane | Inherited from a disease fusion protein (ERLIN2–FGFR1) rather than native ERLIN2 | Reactome |
-| COP1 | Golgi membrane | Transferred from a rat record whose evidence concerns the COPI coat, a name clash | RGD |
-| SRPRB, SERP1 | cytoplasmic microtubule | The cited paper is about the microtubule protein MTR120/KIAA1383 | (citation) |
+| Gene | Annotation | Problem | Resource | Confidence |
+|------|-----------|---------|----------|------------|
+| VTI1A | voluntary musculoskeletal movement | The cited paper identifies a VAMP1 mutation and does not mention VTI1A | UniProt | confirmed |
+| ERLIN2 | plasma membrane | Inherited from a disease fusion protein (ERLIN2–FGFR1) rather than native ERLIN2 | Reactome | confirmed |
+| FKBP4 | mitochondrion | The cited paper may concern FKBP5 (FKBP51) rather than FKBP4 | UniProt | probable |
+| COP1 | Golgi membrane | Transferred from a rat record whose evidence may concern the COPI coat, a name clash | RGD | probable |
+| SRPRB, SERP1 | cytoplasmic microtubule | The cited paper is about the microtubule protein MTR120/KIAA1383 | (citation) | |
 
 ### 4.4 Gaps in the Gene Ontology
 
@@ -409,8 +421,11 @@ The ER entries form one continuous pathway (targeting → translocation →
 signal-peptide cleavage → glycosylation → calnexin folding → ERAD), and the PN
 already lists its parts in roughly that order. It is the clearest candidate for
 new GO-CAM models, and the fly and yeast models above could serve as starting
-templates for three of the gaps. Model alignments and gap checks come from
-[pn_gocam_alignment.py](PROTEOSTASIS/scripts/pn_gocam_alignment.py).
+templates for three of the gaps. Model alignments come from
+[pn_gocam_alignment.py](PROTEOSTASIS/scripts/pn_gocam_alignment.py). Its
+`gaps` command lists which genes in each set appear in any human GO-CAM;
+whether a set's own pathway is modelled ("none" above) is a judgement made from
+the titles of those models.
 
 ## 6. Recommendation: a GO-ready companion layer for each PN release
 

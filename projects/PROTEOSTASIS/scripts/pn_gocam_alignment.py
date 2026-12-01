@@ -24,15 +24,16 @@ import csv
 from collections import defaultdict
 from pathlib import Path
 
-import openpyxl
 import typer
 import yaml
+
+from ai_gene_review.tools.report_pn_projected_annotations import load_workbook_rows
 
 WORKBOOK = Path(
     "projects/PROTEOSTASIS/references/proteostasis_network_annotation_4_3_11_2026_0417.xlsx"
 )
+WORKBOOK_SHEET = "DENSE"
 GOCAM_DIR = Path("gocams")
-GOCAM_INDEX = GOCAM_DIR / "index.tsv"
 HUMAN = "NCBITaxon:9606"
 
 RELATIONS = {
@@ -79,19 +80,34 @@ app = typer.Typer(help=__doc__, no_args_is_help=True)
 
 def pn_placements(workbook: Path = WORKBOOK) -> dict[str, list[str]]:
     """Map gene symbol to its PN 'Class > Group' placements."""
-    sheet = openpyxl.load_workbook(workbook, read_only=True)["DENSE"]
     placements: dict[str, list[str]] = defaultdict(list)
-    for row in sheet.iter_rows(min_row=2, values_only=True):
-        symbol, branch, pn_class, group = row[4], row[8], row[9], row[10]
-        if symbol and branch:
-            placements[str(symbol)].append(f"{pn_class} > {group}")
+    for row in load_workbook_rows(workbook, WORKBOOK_SHEET):
+        if row.branch:
+            placements[row.gene_symbol].append(f"{row.class_name} > {row.group}")
     return placements
 
 
-def gocam_index(index: Path = GOCAM_INDEX) -> list[dict[str, str]]:
-    """Load the GO-CAM activity index."""
-    with index.open(encoding="utf-8") as handle:
+def gocam_index(gocam_dir: Path = GOCAM_DIR) -> list[dict[str, str]]:
+    """Load the GO-CAM activity index (``<gocam_dir>/index.tsv``)."""
+    with (gocam_dir / "index.tsv").open(encoding="utf-8") as handle:
         return list(csv.DictReader(handle, delimiter="\t"))
+
+
+def human_models_by_symbol(index_rows: list[dict[str, str]]) -> dict[str, set[str]]:
+    """Map each gene symbol to the titles of the human GO-CAMs it acts in.
+
+    >>> rows = [
+    ...     {"gene_label": "ZNF598 Hsap", "taxon": HUMAN, "model_title": "RQC"},
+    ...     {"gene_label": "ZNF598 Mmus", "taxon": "NCBITaxon:10090", "model_title": "X"},
+    ... ]
+    >>> dict(human_models_by_symbol(rows))
+    {'ZNF598': {'RQC'}}
+    """
+    models: dict[str, set[str]] = defaultdict(set)
+    for row in index_rows:
+        if row["taxon"] == HUMAN:
+            models[symbol_of(row["gene_label"])].add(row["model_title"])
+    return models
 
 
 def symbol_of(gene_label: str) -> str:
@@ -104,13 +120,17 @@ def symbol_of(gene_label: str) -> str:
 
 
 @app.command()
-def model(model_ids: list[str]) -> None:
+def model(
+    model_ids: list[str],
+    workbook: Path = typer.Option(WORKBOOK, help="PN workbook (xlsx)."),
+    gocam_dir: Path = typer.Option(GOCAM_DIR, help="Cached GO-CAM directory."),
+) -> None:
     """Print activities and causal edges of GO-CAMs beside PN placements."""
-    placements = pn_placements()
-    by_activity = {row["activity_id"]: row for row in gocam_index()}
+    placements = pn_placements(workbook)
+    by_activity = {row["activity_id"]: row for row in gocam_index(gocam_dir)}
     for model_id in model_ids:
         doc = yaml.safe_load(
-            (GOCAM_DIR / model_id / f"{model_id}-src.yaml").read_text()
+            (gocam_dir / model_id / f"{model_id}-src.yaml").read_text()
         )
         print(f"### {model_id}  {doc['title']}")
         label = {
@@ -134,12 +154,15 @@ def model(model_ids: list[str]) -> None:
 
 
 @app.command()
-def gaps() -> None:
-    """List human GO-CAM coverage for each named set of PN machinery."""
-    models_by_symbol: dict[str, set[str]] = defaultdict(set)
-    for row in gocam_index():
-        if row["taxon"] == HUMAN:
-            models_by_symbol[symbol_of(row["gene_label"])].add(row["model_title"])
+def gaps(
+    gocam_dir: Path = typer.Option(GOCAM_DIR, help="Cached GO-CAM directory."),
+) -> None:
+    """List human GO-CAM coverage for each named set of PN machinery.
+
+    Genes that appear only in models about other biology still count here, so
+    whether a set's pathway is modelled is a judgement made from the titles.
+    """
+    models_by_symbol = human_models_by_symbol(gocam_index(gocam_dir))
     for name, symbols in GAP_SETS.items():
         covered = [s for s in symbols if s in models_by_symbol]
         print(f"## {name}: {len(covered)}/{len(symbols)} genes in a human GO-CAM")
