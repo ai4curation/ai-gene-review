@@ -21,9 +21,17 @@
   chitin, and Lenardon et al. show by shadow-cast TEM that chs3 cells lack the
   short chitin rodlets found through most of the wild-type cell wall.
 - Accepted the plasma-membrane IBA and IEA as synthesis rows. The direct
-  C. albicans Chs3-YFP data localize the enzyme to the inferred chitin
-  synthesis sites rather than resolving plasma membrane by itself, but PAINT's
-  class IV node and Chs3 topology support the membrane assignment.
+  C. albicans Chs3-YFP data localize the enzyme to the mother-bud neck,
+  growing bud tip and wall, hyphal tip, and hyphal septum rather than
+  resolving plasma membrane by themselves, but PAINT's class IV node and Chs3
+  topology support the membrane assignment.
+- Added new IDA cellular-component rows for the cellular bud neck, cellular bud
+  tip, hyphal tip, and cell septum because Lenardon et al. directly observed
+  endogenously expressed Chs3-YFP at those sites in yeast or hyphal cells.
+- Kept CHS3 chitin synthase activity on genetic and phylogenetic evidence. The
+  local C. albicans evidence shows CHS3-dependent short rodlets and wall
+  chitin, but Chs2p dominates measurable mixed-membrane activity and the local
+  cache does not contain a purified or immunoenriched Chs3p activity assay.
 - Modified the `hexosyltransferase activity` parent to exact `chitin synthase
   activity`, matching the CANAL/CHS1 decision for the same InterPro:IPR004835
   evidence source.
