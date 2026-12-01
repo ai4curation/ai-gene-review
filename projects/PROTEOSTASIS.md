@@ -218,16 +218,22 @@ reaches inactive, divergent or accessory proteins. The reviews usually made
 the right call for the individual gene; the fix belongs in how the node is
 mapped.
 
-| PN node | Function it suggests | Members it should not reach |
-|---------|----------------------|-----------------------------|
-| Protein disulfide isomerases | protein disulfide isomerase activity | non-catalytic ERP27 and ERP29 (both already carry a curated NOT annotation); the reductases TXNDC11, TXNDC16 and DNAJC10; the oxidases ERO1A/B |
-| Small HSPs | protein folding (foldase) activity | HSPB3, HSPB7, HSPB8, HSPB9, which hold unfolded proteins but do not refold them |
-| J-domain HSP70 co-chaperones | Hsp70 protein binding | DNAJB13 (radial spoke), DNAJC11 (MICOS), DNAJC14 and others with no HSP70 evidence |
-| PPIases (cyclophilin, FKBP) | peptidyl-prolyl isomerase activity | catalytically dead CWC27, AIP and AIPL1 |
-| N-glycosylation | protein N-linked glycosylation | glycan-trimming enzymes (MAN1B1, EDEM1–3) and glycan-reading lectins (CANX, CALR, LMAN1/2) |
-| Cullin substrate adaptors | ubiquitin-like ligase-substrate adaptor activity | domain-only members (ABTB3, AHR, ARNT, ANKFY1) and the APC/C inhibitors FBXO5/EMI1 and FBXO43/EMI2 |
-| EMC transmembrane import | protein import into ER lumen | all EMC subunits, which insert membrane proteins rather than import soluble ones |
-| Ribosome-associated QC | protein quality control for misfolded proteins | negative regulators such as OTUD3 and USP21 |
+| PN node | GO term mapped to the node | Members it should not reach | Exceptions already in the mapping |
+|---------|----------------------------|-----------------------------|-----------------------------------|
+| Protein disulfide isomerases (ER) | `GO:0003756` protein disulfide isomerase activity | non-catalytic ERP27 and ERP29 (both carry a curated NOT annotation); the reductases TXNDC11, TXNDC16 and DNAJC10; the oxidases ERO1A/B | ERP27, ERP29, ERO1A, ERO1B (and AGR3); not yet TXNDC11, TXNDC16, DNAJC10 |
+| small HSP (cytonuclear) | `GO:0044183` protein folding chaperone | HSPB3, HSPB7, HSPB8, HSPB9, which hold unfolded proteins but do not refold them | none yet |
+| J-domain containing HSP70 cochaperone | `GO:0030544` Hsp70 protein binding | DNAJB13 (radial spoke), DNAJC11 (MICOS), DNAJC14 and others with no HSP70 evidence | DNAJC11 (mitochondrial node), DNAJC27; not yet DNAJB13, DNAJC14 |
+| Peptidyl-prolyl isomerases (cytonuclear) | `GO:0003755` peptidyl-prolyl cis-trans isomerase activity | catalytically dead CWC27, AIP and AIPL1 | all three |
+| N-glycosylation system | `GO:0006487` protein N-linked glycosylation | glycan-trimming enzymes (MAN1B1, EDEM1–3) and glycan-reading lectins (CANX, CALR, LMAN1/2) | the lectins, by excluding the `Lectin chaperone` child node; not yet the trimming enzymes |
+| Cullin substrate adaptors | `GO:1990756` ubiquitin-like ligase-substrate adaptor activity | domain-only members (ABTB3, AHR, ARNT, ANKFY1) and the APC/C inhibitors FBXO5/EMI1 and FBXO43/EMI2 | none yet |
+| Transmembrane protein import (ER) | `GO:0044743` protein transmembrane import into intracellular organelle | all EMC subunits, which insert membrane proteins rather than import soluble ones | none yet |
+
+Exceptions are recorded per node as `excluded_subjects` in the
+[mapping files](#resources); 31 nodes carry them. A related case is the
+`Ribosome-associated QC` group, which would have projected `GO:0006515`
+protein quality control for misfolded or incompletely synthesized proteins
+onto negative regulators such as OTUD3 and USP21; it is now marked context
+only, so it no longer projects to genes.
 
 A PN suggestion was also sometimes *less* precise than what GO already had:
 TOMM20 already had the route-specific mitochondrial import term, HSPA8's
@@ -246,11 +252,13 @@ Across the 371 genes, 15,319 existing GO annotations were reviewed.
 
 - 2,925 (19%) were the uninformative term *protein binding*. Of these, 999
   were recommended for removal and 824 marked as over-annotations, in favour of
-  a specific function; 919 were kept as peripheral.
+  a specific function; 919 were kept as peripheral, 158 replaced with a
+  specific term, 17 left undecided and 8 accepted.
 - Of the other 12,394, 11,103 were confirmed (6,966 as core functions, 4,137
   as valid but peripheral). About one in ten, 1,138, needed change: 614 were
   judged over-annotations, 450 were replaced with a more accurate term, and 74
-  were recommended for removal. 140 were left undecided.
+  were recommended for removal. 140 were left undecided and 13 marked too
+  general.
 - 128 annotations were proposed as new.
 
 These counts come from
@@ -273,10 +281,10 @@ recurring patterns:
   OPTN each carry dozens of uninformative protein-binding annotations; the
   informative function is *autophagy cargo adaptor activity* (`GO:0160247`).
 
-Some problems trace to a specific upstream record. The first four below are
+Some problems trace to a specific upstream record. These four are
 recorded as reports to the responsible resource, at the confidence shown: a
 confirmed case asks for the row to be fixed, a probable one asks the resource
-to check it. The last is a citation problem flagged in the reviews.
+to check it.
 
 | Gene | Annotation | Problem | Resource | Confidence |
 |------|-----------|---------|----------|------------|
@@ -284,7 +292,6 @@ to check it. The last is a citation problem flagged in the reviews.
 | ERLIN2 | plasma membrane | Inherited from a disease fusion protein (ERLIN2–FGFR1) rather than native ERLIN2 | Reactome | confirmed |
 | FKBP4 | mitochondrion | The cited paper may concern FKBP5 (FKBP51) rather than FKBP4 | UniProt | probable |
 | COP1 | Golgi membrane | Transferred from a rat record whose evidence may concern the COPI coat, a name clash | RGD | probable |
-| SRPRB, SERP1 | cytoplasmic microtubule | The cited paper is about the microtubule protein MTR120/KIAA1383 | (citation) | |
 
 ### 4.4 Gaps in the Gene Ontology
 
@@ -425,7 +432,8 @@ templates for three of the gaps. Model alignments come from
 [pn_gocam_alignment.py](PROTEOSTASIS/scripts/pn_gocam_alignment.py). Its
 `gaps` command lists which genes in each set appear in any human GO-CAM;
 whether a set's own pathway is modelled ("none" above) is a judgement made from
-the titles of those models.
+the titles of those models. The fly and fission yeast models in the notes were
+found separately, by searching model titles in `gocams/index.tsv`.
 
 ## 6. Recommendation: a GO-ready companion layer for each PN release
 
@@ -459,8 +467,11 @@ PN authors. Applied as a policy:
 
 - Review the remaining candidate gene–term pairs, using the list of unusual
   propagations as a block list.
-- Encode the node exceptions in section 4.2 in the mapping files, so that
-  projections stop reaching inactive and divergent members.
+- Add the exceptions in section 4.2 that the mapping files do not yet record
+  (TXNDC11, TXNDC16, DNAJC10; HSPB3/7/8/9; DNAJB13, DNAJC14; the
+  mannose-trimming enzymes; the domain-only cullin adaptors and the APC/C
+  inhibitors; the EMC subunits), so that projections stop reaching inactive
+  and divergent members.
 - Submit the ontology proposals in section 4.4 and the workbook points in 4.5.
 - Build GO-CAM models for the ER pathway (targeting through ERAD), using the PN's
   ordered groups as an outline.
