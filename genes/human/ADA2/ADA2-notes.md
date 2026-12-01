@@ -28,8 +28,25 @@ neutrophil-degranulation parent Reactome row for the azurophil granule lumen is
 left UNDECIDED because the local R-HSA-6798751 summary only says azurophil
 granules exocytose and does not itself expose ADA2 participant evidence.
 
+PubMed fetches added two newer context papers without overwriting existing
+publication caches. PMID:24552284 is abstract-only in the cache and supports
+mentioning deficiency of ADA2: the abstract reports recessive CECR1/ADA2
+mutations in patients with early-onset strokes, systemic vasculopathy, and
+markedly reduced blood ADA2 and ADA2-specific enzyme activity. PMID:39441717 is
+also abstract-only and updates the summary beyond the pre-2011 extracellular
+model: its abstract reports lysosomal ADA2 localization, interaction with DNA,
+deoxyadenosine-to-deoxyinosine editing of DNA, and regulation of TLR9-mediated
+lysosomal immune sensing of nucleic acids. Because only the abstract is cached,
+the new lysosomal model is recorded in the description and as a curator question
+rather than as new lysosome, DNA-deaminase, or TLR9-process GO rows.
+
 At the family level, human ADA2 belongs in PTHR11409:SF39 and is a valid
 recipient for the PTHR11409 root adenosine deaminase, adenosine catabolic
 process and inosine biosynthetic process assertions. It should not inherit the
 root cytosol/hypoxanthine-loss verdict that is being moved onto the ADA2
 secreted branch in the existing PTHR11409 family review.
+
+Deep research with the Perplexity provider was attempted on 2026-12-01 but the
+provider was unavailable in this runtime; the local configuration only exposes
+an external claude_code provider, so the current-literature receipt above was
+kept in notes.
