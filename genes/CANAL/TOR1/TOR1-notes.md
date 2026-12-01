@@ -12,11 +12,11 @@
   also carries nucleus and is seeded by many ATM/ATR/DNA-PK/SMG1 proteins.
   There is no cached Candida localization evidence for nuclear Tor1.
 
-- The TOR-branch PAINT nodes support `TOR complex`, `TORC1 signaling`, and
-  `negative regulation of macroautophagy`. I accepted those except for the
-  `TORC2 signaling` transfer: `PTN000124328` carries both TORC1 and TORC2, is
-  not blocked from fungal Tor paralogs such as S. cerevisiae Tor1, and the
-  Candida TOR1 literature here explicitly centers on TORC1.
+- The TOR-branch PAINT nodes support `TOR complex`, `TORC1 signaling`,
+  `TORC2 signaling`, and `negative regulation of macroautophagy`. I accepted
+  the TORC1 and macroautophagy rows as core; I kept TORC2 as non-core because
+  fission-yeast Tor1 and metazoan mTOR are direct PAINT sources and Candida has
+  one TOR kinase, but the direct Candida experiments still center on TORC1.
 
 - Cruz et al. 2001 is abstract-only in the local cache. The abstract is still
   enough to support the drug-target biology: FKBP12 and Tor mutations confer
@@ -33,9 +33,9 @@
 - Lavoie et al. 2010 used rapamycin and a conditional Tor allele while studying
   the Tbf1/Fhl1/Ifh1 ribosomal transcription-factor circuit. CGD annotated its
   TOR1 rows to `rRNA transcription` and `positive regulation of transcription by
-  RNA polymerase II`; I marked both over-annotated because Tor1 is the upstream
-  kinase target of rapamycin, not a component of either transcriptional
-  machinery.
+  RNA polymerase II`; the paper directly supports positive regulation of Pol II
+  ribosomal-protein gene expression and rRNA output, but the rRNA row is better
+  framed as positive regulation of RNA polymerase I transcription.
 
 - The Lavoie supplement mentions `TOR2` shutoff, while current Candida
   PathoYeastract/CGD records list `TOR2` as a historical alias of the current
@@ -46,3 +46,9 @@
   repeats. I used it as support for TORC1 control of nutrient and stress
   responses, and as a warning that Candida Tor1 domain-level regulation is not a
   simple copy of mammalian mTOR.
+
+- The ARBA snRNA-pseudouridylation row is not cross-family PIKK leakage:
+  S. cerevisiae TOR1 has direct genetic evidence from Wu et al. 2016 that TORC1
+  regulates starvation-induced U2 snRNA pseudouridylation. Candida has no direct
+  snRNA pseudouridylation assay, so the row is plausible and non-core rather
+  than central to the Candida TOR1 review.
