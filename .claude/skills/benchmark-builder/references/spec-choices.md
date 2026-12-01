@@ -19,6 +19,10 @@ The class is `BenchmarkSpec` in `packages/aigr-benchmark/src/aigr_benchmark/sche
   IDA, IPI, IMP, IGI, IEP, TAS and IC.
 - **`include_negated`**: set this to true whenever pseudoenzymes are requested,
   because "NOT catalytic activity" is the interesting target.
+- **`positive_controls`**: for NOT targets on pseudoenzymes, add an active family
+  member with the same catalytic term (`protein`, `term`, `paired_with`). The
+  builder takes its evidence from a baseline experimental row and fails if there
+  is none.
 - **`max_proteins_per_reference`**: a reference that adds annotations to more
   proteins than this is treated as high-throughput, and its rows are dropped.
 - **Features**: use a `PSEUDOENZYME` quota with a UniProt query (see the

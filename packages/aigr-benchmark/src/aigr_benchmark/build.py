@@ -281,6 +281,68 @@ def make_item(
     return item
 
 
+def control_target(ctx: Context, control: dict) -> dict[str, Any]:
+    """TargetAnnotation for one positive control, from its baseline experimental rows.
+
+    The earliest-referenced baseline experimental row for the term (or a
+    descendant) is the evidence. A control without one is a spec error.
+    """
+    protein, term = control["protein"], control["term"]
+    rows = sorted(
+        (a for a in ctx.baseline_rows(protein, experimental=True) if ctx.implies(a.term, term)),
+        key=lambda a: (a.reference, a.evidence),
+    )
+    if not rows:
+        raise ValueError(
+            f"positive control {protein} {term}: no baseline experimental row for the term or a descendant"
+        )
+    a = rows[0]
+    target: dict[str, Any] = {
+        "term": {"id": term, "label": ctx.ontology.label(term)},
+        "aspect": ctx.ontology.aspect(term) or a.aspect,
+        "qualifier": a.qualifier,
+        "evidence_code": a.evidence,
+        "reference": a.reference,
+        "assigned_by": a.assigned_by,
+        "gaf_date": a.date,
+        "source": "BASELINE_CONTROL",
+        "control": True,
+    }
+    if control.get("paired_with"):
+        target["paired_with"] = control["paired_with"]
+    references = sorted({r.reference for r in rows})
+    if len(references) > 1:
+        target["supporting_references"] = references
+    return target
+
+
+def control_items(
+    ctx: Context, spec: dict, items: list[dict], genes_dir: Path, rng: random.Random
+) -> list[dict]:
+    """Items with the spec's positive controls added.
+
+    A control on a protein that already has an item becomes another target of
+    that item; otherwise it gets an item of its own. Controls are not subject
+    to target_filters or size: they are fixed by the spec.
+    """
+    out = [dict(i) for i in items]
+    by_protein = {i["protein"]: i for i in out}
+    for control in spec.get("positive_controls") or []:
+        target = control_target(ctx, control)
+        protein = control["protein"]
+        if protein in by_protein:
+            item = by_protein[protein]
+            item["target_annotations"] = [*item["target_annotations"], target]
+            continue
+        rows = ctx.baseline.get(protein) or ctx.current.get(protein) or []
+        symbol = rows[0].symbol if rows else ""
+        name = rows[0].name if rows else ""
+        item = make_item(ctx, spec, protein, symbol, name, [target], [], rng, genes_dir)
+        out.append(item)
+        by_protein[protein] = item
+    return out
+
+
 def feature_members(spec: dict, cache: Path) -> tuple[dict[str, list[str]], list[dict]]:
     """For each feature quota, the proteins its UniProt query returns; plus SourceSnapshots."""
     members: dict[str, list[str]] = {}
@@ -614,6 +676,7 @@ def build_goa(
                 genes_dir,
             )
         )
+    items = control_items(ctx, spec, items, genes_dir, rng)
     return finish(spec, ctx, sources + feature_sources, items, cache, rng)
 
 
@@ -682,12 +745,16 @@ def build_goa_filtered(
             quota["count"],
         )
     fill(sorted(candidates), candidates, spec["size"] - len(accepted))
-    items = [accepted[p] for p in sorted(accepted)]
+    items = control_items(ctx, spec, [accepted[p] for p in sorted(accepted)], genes_dir, rng)
     benchmark = finish(spec, ctx, sources, items, cache, rng)
     # finish remeasures every route; a target that no longer passes means the scan
     # skipped a source a filter reads, so the draw would be wrong.
     for item in benchmark["items"]:
-        failing = [t["term"]["id"] for t in item["target_annotations"] if not passes_filters(spec, item, t)]
+        failing = [
+            t["term"]["id"]
+            for t in item["target_annotations"]
+            if not t.get("control") and not passes_filters(spec, item, t)
+        ]
         if failing:
             raise ValueError(
                 f"{item['id']}: targets {failing} passed target_filters on the scan's measures "
@@ -777,6 +844,7 @@ def build_from_reviews(
         add_reference_dates(items, cache)
         measure_items(ctx, spec, items)
         items = filter_items(spec, items)
+    items = control_items(ctx, spec, items, genes_dir, rng)
     sources = sources + [
         {
             "name": "aigr_reviews",

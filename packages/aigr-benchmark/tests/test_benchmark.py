@@ -18,6 +18,7 @@ from typer.testing import CliRunner
 from aigr_benchmark.build import (
     add_decoys,
     collapse_rows,
+    control_items,
     goa_candidates,
     make_item,
     review_targets,
@@ -1157,3 +1158,52 @@ def test_filtered_build_raises_when_the_scan_skips_a_source(
     ]
     with pytest.raises(ValueError, match="fail them on the full measures"):
         build.build_goa({**SPEC, "decoys_per_item": 0, "target_filters": filters}, ctx, [], tmp_path, tmp_path)
+
+
+def test_positive_controls_come_from_baseline_experimental_rows(
+    ctx: Context, tmp_path: Path
+) -> None:
+    spec = {
+        **SPEC,
+        "positive_controls": [
+            {"protein": "UniProtKB:P4", "term": "GO:0106310", "paired_with": "UniProtKB:P5"},
+            {"protein": "UniProtKB:P1", "term": "GO:0004672"},
+        ],
+    }
+    items = control_items(ctx, spec, [], tmp_path, random.Random(1))
+    by_protein = {i["protein"]: i for i in items}
+    target = by_protein["UniProtKB:P4"]["target_annotations"][0]
+    assert target["control"] is True
+    assert target["paired_with"] == "UniProtKB:P5"
+    assert target["source"] == "BASELINE_CONTROL"
+    assert (target["evidence_code"], target["reference"]) == ("IDA", "PMID:1")
+    # a control on a protein that already has an item is added to that item
+    existing = make_item(ctx, SPEC, "UniProtKB:P1", "G", "", [], [], random.Random(1), tmp_path)
+    merged = control_items(ctx, spec, [existing], tmp_path, random.Random(1))
+    p1 = next(i for i in merged if i["protein"] == "UniProtKB:P1")
+    assert [t["term"]["id"] for t in p1["target_annotations"]] == ["GO:0004672"]
+    assert len(merged) == 2
+
+
+def test_positive_control_needs_baseline_experimental_evidence(
+    ctx: Context, tmp_path: Path
+) -> None:
+    spec = {**SPEC, "positive_controls": [{"protein": "UniProtKB:P3", "term": "GO:0004713"}]}
+    with pytest.raises(ValueError, match="no baseline experimental row"):
+        control_items(ctx, spec, [], tmp_path, random.Random(1))
+
+
+def test_novelty_is_info_for_positive_controls(ctx: Context, tmp_path: Path) -> None:
+    benchmark = toy_benchmark(ctx, tmp_path)
+    spec = {**SPEC, "positive_controls": [{"protein": "UniProtKB:P4", "term": "GO:0106310"}]}
+    benchmark["spec"] = spec
+    controls = control_items(ctx, spec, [], tmp_path, random.Random(1))
+    for item in controls:
+        item.update({"entry_name": "P4_HUMAN", "sequence": "MKVL", "sequence_version": 1})
+    knowledge.measure_items(ctx, spec, controls, literature=False, uniprot=False)
+    benchmark["items"] += controls
+    assert validate_schema(benchmark, "Benchmark") == []
+    report = run_checks(benchmark, ctx, tmp_path, uniprot=False)
+    statuses = {(r["check"], r.get("item_id"), r["status"]) for r in report["results"]}
+    assert ("novelty", "toy-P4", "INFO") in statuses
+    assert sum(s["failed"] for s in report["summary"]) == 0
