@@ -19,8 +19,8 @@ project's Europe PMC search, and its full text was read.
   interaction is driven by the unique PSKH2 C-terminal tail"].
 
 Decision: NEW NOT GO:0004674 (IDA). The IBA (PTN000686485), EC-based IEA and
-Rhea-based protein serine kinase rows are MARK_AS_OVER_ANNOTATED, not removed,
-because of the substrate caveat. HSP90 and CDC37 protein-binding rows become
+Rhea-based protein serine kinase rows are REMOVE (a propagated positive cannot stand beside a NOT),
+with the substrate caveat recorded on the NOT row. HSP90 and CDC37 protein-binding rows become
 Hsp90 protein binding and protein-folding chaperone binding. No core molecular
 function is asserted: chaperone client status is not a function of PSKH2.
 Source defects for the PAINT node and the UniProt EC number. just
