@@ -52,19 +52,26 @@ only orders papers for reading. Triage comes from reading the paper.
 
 ## Triage
 
-`triage.yaml` holds 89 papers: all 62 recent papers that matched the absence
-screen, 14 other recent papers and 13 earlier ones chosen by title. Categories:
+`triage.yaml` holds 88 papers: all 61 recent papers that matched the absence
+screen (62 records, as one paper was returned both as a PubMed and an AGRICOLA
+record; `search-results.tsv` keeps both rows), 14 other recent papers and 13
+earlier ones chosen by title. Categories:
 
 | Category | Meaning | Papers |
 |---|---|---|
 | A_ABSENCE_SHOWN | Activity assayed and absent, with an active family member or positive control working in the same assay | 10 |
-| A_UNVERIFIED | Absence reported, but the control, the full text or the UniProt accession could not be checked | 11 |
-| B_RESIDUES_LOST_NOT_TESTED | Catalytic residues lost, or a structure incompatible with catalysis, with no assay | 9 |
+| A_UNVERIFIED | Absence reported, but blocked: no control or full text (6), or the UniProt accession is unresolved (4); see `blocker` | 10 |
+| B_RESIDUES_LOST_NOT_TESTED | Catalytic residues lost, or a structure incompatible with catalysis, with no assay | 10 |
 | C_REDUCED_OR_OTHER_SUBSTRATE | Reduced activity, activity on another substrate, or an inactive domain within an active protein | 5 |
-| D_LOOSE_OR_RESTATED | "Pseudo" or "inactive" used loosely, or inactivity restated from earlier work | 26 |
+| D_LOOSE_OR_RESTATED | "Pseudo" or "inactive" used loosely, or inactivity restated from earlier work | 25 |
 | E_OFF_TARGET | Engineered catalytic-dead mutants, disease variants, or unrelated uses of the phrase | 28 |
 
 Only category A_ABSENCE_SHOWN leads to a NOT annotation. Two of its ten papers
-(OTULINL, PADI6) already have NOT rows in GOA. The other eight lead to the NOT
-annotations proposed in the gene reviews listed in `triage.yaml`
-(`proposed_not_term`, `review_path`).
+(OTULINL, PADI6) already have NOT rows in GOA. The other eight give the NOT
+rows proposed in the gene reviews named in `triage.yaml` (`proposed_not_term`,
+`review_path`; AAGAB also gets NOT GTP binding). Three of those reviews existed
+before the search (AAGAB, TBCK, PRSS23); for TBCK and PRSS23 they had already
+removed the positive electronic rows, and the NOT row is added alongside those
+REMOVE actions. The other five reviews are new (PHLPP2, PTPRU, EEPD1, PSKH2,
+Arabidopsis LSF1). For TBCK the NOT is limited to ATP hydrolysis, the only
+negative in the paper with a positive control.

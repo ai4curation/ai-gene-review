@@ -33,7 +33,9 @@ from ai_gene_review.litscan.europepmc import Publication, search
 from ai_gene_review.litscan.polite import PoliteClient
 
 HERE = Path(__file__).parent
-CACHE = Path(".cache/pseudoenzyme-search")
+CACHE = (
+    HERE.parents[2] / ".cache" / "pseudoenzyme-search"
+)  # repository root, wherever the script runs from
 
 ABSENCE = re.compile(
     r"\b(no detectable|undetectable|not detectable|lack(s|ed|ing)? (any )?"
