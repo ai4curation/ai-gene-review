@@ -42,9 +42,10 @@ attachment or invasion. I therefore did not accept the existing
 
 ## PANTHER and PAINT note
 
-UniProt places PF12 in `PTHR38796:SF1`, a six-cysteine surface-protein family,
-but the current GOA seed has no IBA row. The candidate PAINT request from this
-review is intentionally conservative: the P12/P41 branch can support
-merozoite-surface localization and protein heterodimerization, while a
-host-entry or receptor-binding node should wait until the direct function of
-the PF12-P41 complex is known.
+UniProt places PF12 in the six-cysteine InterPro entries `IPR010884` and
+`IPR051444` and in `PTHR38796:SF1`, but the PANTHER family is currently unnamed
+and the current GOA seed has no IBA row. The candidate PAINT request from this
+review is intentionally conservative: ask GO/PANTHER to inspect the exact
+P12/P41-containing node before placing merozoite-surface localization or
+protein heterodimerization, and leave host-entry or receptor-binding terms off
+PF12 until the direct function of the PF12-P41 complex is known.
