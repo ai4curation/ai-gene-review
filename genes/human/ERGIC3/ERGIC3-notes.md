@@ -19,4 +19,12 @@ PMID:32296183 plus smaller PMID:33961781 and PMID:40205054 sets. Every row is re
 GO:0005515 and is removed under the project protein-binding policy.
 
 As in ERGIC1 and ERGIC2, root `cytoplasm`, `endomembrane system` and `membrane` rows are too general because
-ERGIC3 is specifically placed at ER, ERGIC and Golgi membranes.
+ERGIC3 is specifically placed at ER, ERGIC and Golgi membranes. The PMID:15308636-supported UniProt
+cis-Golgi-network membrane statement is direct enough to add a new GO:0033106 row beside the retained root
+Golgi rows.
+
+Deep-research receipt, 2026-12-01: `just deep-research human ERGIC3 --provider perplexity` was retried after
+adding `templates/` to this sparse checkout, but the deep-research client reported that the requested provider
+was unavailable and only the external `claude_code` provider was configured. I therefore recorded the manual
+literature receipts for this three-gene family in the per-gene notes rather than creating provider-named
+deep-research files.

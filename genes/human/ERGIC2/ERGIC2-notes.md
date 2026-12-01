@@ -15,8 +15,16 @@ complex and not GO:1990351 transporter complex; its direct parent is GO:0062137.
 
 UniProt curates ERGIC2 at the ERGIC membrane, cis-Golgi network membrane and ER membrane, with reported cytoplasm
 and nuclear localization. The nucleus rows are kept as non-core; the HPA nucleolus signal is not supported by
-ERGIC2 trafficking biology and is marked over-annotated. The root `cytoplasm`, `membrane` and `endomembrane
-system` rows are too broad once the specific ER/ERGIC/Golgi membrane rows are retained.
+ERGIC2 trafficking biology and is marked over-annotated. The root `cytoplasm`, `membrane`, ERGIC and
+`endomembrane system` rows are too broad once the specific ER/ERGIC/Golgi membrane rows are retained. I did not
+add a new ERGIC2 cis-Golgi-network membrane row because the UniProt sub-compartment statement lacks a direct
+publication ECO tag on this entry, unlike the experimentally tagged ERGIC3 cis-Golgi-network membrane statement.
 
 The EEF1A1 interaction in PMID:17980171 and the HSD17B2 interactions in PMID:28514442/PMID:33961781 remain
 bare GO:0005515 rows only. They were not promoted to new functional annotations.
+
+Deep-research receipt, 2026-12-01: `just deep-research human ERGIC3 --provider perplexity` was retried after
+adding `templates/` to this sparse checkout, but the deep-research client reported that the requested provider
+was unavailable and only the external `claude_code` provider was configured. I therefore recorded the manual
+literature receipts for this three-gene family in the per-gene notes rather than creating provider-named
+deep-research files.

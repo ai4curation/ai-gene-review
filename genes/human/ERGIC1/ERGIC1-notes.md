@@ -18,3 +18,9 @@ ER/ERGIC/Golgi membranes. I marked the HPA row over-annotated rather than assert
 All ERGIC1 GO:0005515 rows are bare IPI protein-binding rows. The ERGIC3 interactions from PMID:15308636 and
 PMID:31142615 are biologically relevant and are discussed in the summary/core text, but the GO root protein
 binding term itself remains uninformative and is removed under the project policy.
+
+Deep-research receipt, 2026-12-01: `just deep-research human ERGIC3 --provider perplexity` was retried after
+adding `templates/` to this sparse checkout, but the deep-research client reported that the requested provider
+was unavailable and only the external `claude_code` provider was configured. I therefore recorded the manual
+literature receipts for this three-gene family in the per-gene notes rather than creating provider-named
+deep-research files.
