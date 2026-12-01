@@ -5,6 +5,7 @@ tags: [EVALUATION]
 autolink_gene_symbols: true
 species:
   - mouse
+index_group: CROSS_CUTTING
 ---
 
 # Mouse Genes Annotation Re-Review
@@ -260,9 +261,36 @@ were covered.
 - **Ccne1** — the full text of PMID:19056892: what cyclin E1 result supports
   the Wnt-pathway IDA?
 
+## Follow-up corrections
+
+- **2026-10-16, Akt1.** The re-review left two rows as KEEP_AS_NON_CORE under the
+  generic "pathway context" boilerplate. They are now MARK_AS_OVER_ANNOTATED:
+  GO:0036316 SREBP-SCAP complex retention in endoplasmic reticulum (ISO from
+  human AKT1, `acts_upstream_of_or_within`) and the ER location inferred from it
+  (IEA, GO_REF:0000108). Mouse Pck1 carried the same transferred row and has now
+  been reviewed for the first time. The provenance, a flattened GO-CAM causal chain
+  from one human cancer-cell study, is written up in the
+  [ISO project](ISO.md#akt1-and-pck1-a-go-cam-causal-chain-flattened-then-transferred).
+  The boilerplate reason hid a sign error, since AKT1 and PCK1 oppose retention.
+  Other KEEP_AS_NON_CORE rows that carry the same generic reason are worth a
+  second look.
+
+- **2026-11-14, REMOVE rows of mouse and rat.** Every `REMOVE` row in the mouse
+  and rat reviews (1,098 rows in 452 review files) was read again under the
+  rules of the human REMOVE re-review. 108 of the 469 substantive rows no
+  longer say REMOVE, and 16 source defects were recorded; the 629 bare protein
+  binding rows are unchanged. The largest group is orthology transfers that had
+  been removed although the review of the donor ortholog keeps the source row,
+  or although the donor experiment shows the claim. See
+  [Re-review of REMOVE actions in mouse and rat](MOUSE_GENES_RE_REVIEW/REMOVE_RE_REVIEW.md)
+  and the row-level record
+  [`remove_rereview_changes.yaml`](MOUSE_GENES_RE_REVIEW/remove_rereview_changes.yaml).
+
 ## Related
 
 - [Human Genes Annotation Re-Review](HUMAN_GENES_RE_REVIEW.md) — method and
   calibration.
+- [Re-review of REMOVE actions in mouse and rat](MOUSE_GENES_RE_REVIEW/REMOVE_RE_REVIEW.md)
+  — the November 2026 pass over every REMOVE row.
 - [IBA Review](IBA_REVIEW.md) — the September 2026 propagation re-review that
   already covered Bcl2 and other mouse genes in depth.
