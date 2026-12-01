@@ -21,7 +21,7 @@ Supporting material for the [InterPro Mapping Review project](../INTERPRO.md).
   suspect mappings first).
 ## Proposed interpro2go edits (SSSOM)
 
-- `interpro2go.sssom.yaml` — canonical SSSOM mapping set: the family-deep-research verdicts
+- `interpro2go.sssom.yaml` — canonical SSSOM mapping set: the per-(entry, GO term) verdicts
   expressed as proposed edits to InterPro2GO (one row per reviewed `(InterPro entry, GO term)`;
   `exactMatch` = sound, `broadMatch` = over-broad/demote, `exactMatch` + `predicate_modifier: Not`
   = remove). Source of truth.
@@ -32,6 +32,61 @@ Supporting material for the [InterPro Mapping Review project](../INTERPRO.md).
 ```bash
 just validate-interpro-mappings   # SSSOM structure + GO term/label validation
 ```
+
+## Before proposing a removal
+
+A removal row (`exactMatch` + `predicate_modifier: Not`) drops the term from every protein the
+entry matches, including the members for which it is correct. Before adding one, run two checks
+and record the result in the row's `comment` as a clause starting "Rule cover (...)". Convention
+is to put it last, but the test is containment, not position.
+
+This is the procedure for rows added from here on. It is not yet true of the whole set: as of
+2026-11-27, 17 of the 25 removal rows carry the note and **8 do not**, across six entries —
+`IPR017682` (`GO:0050660`, `GO:0051536`), `IPR017681` (`GO:0016151`, `GO:0050660`),
+`IPR017679` (`GO:0016151`), `IPR005778` (`GO:0050897`), `IPR002844` and `IPR036080` (both
+`GO:0008901`). Those eight are owed a backfill; until it is done, read the row rather than
+assuming the note is there. This list is hand-maintained and is a list of *owed* work, so its
+failure mode is naming a row that has since been backfilled. Re-derive it rather than trusting
+it: a removal row has the note when its **parsed** `comment` value contains a `Rule cover (`
+clause. Parse the YAML — do not grep the file. The comments are block scalars, so the phrase
+wraps mid-clause on at least two rows (`IPR018194` and `IPR021006`), and a line-based search for
+the literal string silently drops them. That undercount reads as a stale page rather than as a
+broken check, which is the failure this file exists to prevent.
+
+1. **Sole-source check.** List the reviewed annotations of the term whose only InterPro source is
+   this entry. Those genes lose the annotation outright. Read their review actions: if reviewers
+   accepted the term on most of them, the removal costs correct annotations and the note must say so.
+
+   ```bash
+   # genes whose only InterPro source for GO:0005524 is IPR000719
+   awk -F'\t' '$4=="GO:0005524" && $3=="IPR000719" {print $1"/"$2, $6}' \
+     projects/INTERPRO/suspect_interpro_mappings.tsv
+   ```
+
+2. **Rule-cover check.** Find what else still supplies the term to the members that should keep it:
+   - **Another InterPro entry.** Grep the current interpro2go file for the term. Site-level and
+     catalytic entries, such as the kinase ATP-binding site IPR017441, often already carry it.
+   - **A UniRule.** Search the UniProt UniRule API for the term and for the family name. HAMAP,
+     PIRSR, PIRNR and RU rules can require a site, exclude a domain with a negative condition, or
+     limit the taxon. That is how the Cu/Zn SOD rule UR000000113 excludes the copper chaperone CCS.
+     Check the EC-to-GO mapping too, because many rules assign an EC number rather than a GO term.
+
+   ```bash
+   curl -sS https://current.geneontology.org/ontology/external2go/interpro2go | grep 'GO:0005524'
+   curl -sS 'https://rest.uniprot.org/unirule/search?query=GO:0005524&size=50&format=json'
+   curl -sS https://current.geneontology.org/ontology/external2go/ec2go | grep '^EC:1.15.1.1 '
+   ```
+
+   The local cache in `rules/unirule/` is incomplete: it holds no PIRSR rules and lacks
+   UR000000113, so query the live API.
+
+Then choose the request that fits:
+
+- **Wrong for every member:** remove; add the correct term to the entry if one exists.
+- **Right for a subset that another entry or a rule already covers:** remove, and cite the covering
+  source in the note.
+- **Right for a subset that nothing covers:** remove only together with a request for the covering
+  rule or mapping. Otherwise propose narrowing (`broadMatch`) rather than removal.
 
 ## Family deep research (generated process)
 
