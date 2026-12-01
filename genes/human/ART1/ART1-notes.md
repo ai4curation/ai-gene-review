@@ -3,7 +3,7 @@
 ## Identity and Evolutionary Placement
 - **Gene / Protein**: Human `ART1` (`HGNC:723`, `UniProtKB:P52961`, sequence version `2`, 327 aa; CD296 / ARTC1).
 - **Family**: `PANTHER:PTHR10339` (`PANTHER:PTHR10339:SF19`, *GPI-LINKED NAD(P)(+)--ARGININE ADP-RIBOSYLTRANSFERASE 1*).
-- **Active-site architecture**: Canonical cholera-toxin-like `R-S-E` (`Arg179` — `Ser202` in `200-STS-202` — `Glu238-Val239-Glu240` in `EXE` ARTT loop) mono-ADP-ribosyltransferase (`EC 2.4.2.31`), synthesized with an N-terminal signal peptide (`aa 1-22`) and a C-terminal GPI-anchor propeptide (`aa 299-327`, GPI attachment at `Ser298`) [PMID:7947688, PMID:12070318, PMID:20106667, PMID:37381178].
+- **Active-site architecture**: Canonical cholera-toxin-like `R-S-E` (`Arg179` — `Ser202` in the `S-x-S` (`202-SAS-204`) motif — `Glu238-Glu239-Glu240` in the `238-EEE-240` `EXE` ARTT loop) mono-ADP-ribosyltransferase (`EC 2.4.2.31`), synthesized with an N-terminal signal peptide (`aa 1-22`) and a C-terminal GPI-anchor propeptide (`aa 296-327`, GPI attachment at `Ser295`) [PMID:7947688, PMID:12070318, PMID:20106667, PMID:37381178].
 - **Anchor role in `PTHR10339-review.yaml`**: `UniProtKB:P52961` (`sv=2`) serves as the sequence-verified residue-site anchor for the four `R-S-E` active-site positions (`Arg179`, `Ser202`, `Glu238`, `Glu240`). Simultaneous `E238G/E240G` substitution (`hARTC1-ED`) completely abolishes human `ART1` mono-ADP-ribosyltransferase activity in vitro and in human `AC16` cardiomyocytes [PMID:37381178].
 
 ## Biochemical Function, Compartments, and Physiological Substrates

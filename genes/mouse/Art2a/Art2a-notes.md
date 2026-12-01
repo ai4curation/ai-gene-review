@@ -9,7 +9,7 @@
   - **Crucial strain polymorphism (`BALB/c` vs `C57BL/6`, `PMID:9300695`, `PMID:17947697`)**:
     - `BALB/c` (and `NZW`/`DBA/2`) mice express full-length, enzymatically active GPI-anchored `ART2.1` (287 aa precursor; mature chain `21..258` GPI-anchored at `Ser258`) on T cells and IFN/LPS-activated macrophages.
     - `C57BL/6` mice harbor a natural premature nonsense polymorphism at codon 161 (`161..287` missing), producing a truncated ~21 kDa protein lacking the `R-S-EXE` catalytic core (`Ser167`, `Glu207`, `Glu209`) and C-terminal GPI anchor — making `C57BL/6` a natural `Art2a` knockout! (Because the C57BL/6 reference genome carries this stop codon, MGI historically labeled `Art2a` as a "polymorphic pseudogene" `Art2a-ps`, even though `P17981` in BALB/c and wild-derived strains is a fully functional enzyme!)
-- **Catalytic Triad (`R-S-EXE`) in `P17981` (`sv=2`)**: Complete (`Arg146`, `Ser167` in `165-SSS-167`, anterior `Glu207` and invariant catalytic `Glu209` in `207-EEE-209`).
+- **Catalytic Triad (`R-S-EXE`) in `P17981` (`sv=2`)**: Complete (`Arg146`, `Ser167` in `167-SSS-169`, anterior `Glu207` and invariant catalytic `Glu209` in `207-EEE-209`).
 
 ## Key Experimental Literature
 1. **Koch, Haag & Thiele 1990 (`PMID:2362814`)**: Initial cloning of mouse `Rt6` homolog cDNA from BALB/c spleen.
@@ -22,6 +22,6 @@
 ## Annotation Review Summary
 - `GO:0003950` (`IBA`, `GO_REF:0000033`) -> `MODIFY` to `GO:0106274` (`Art2a` is a mono-ART, not a PARP; include 4 `RETAINED` `residue_claims` on `146:R, 167:S, 207:E, 209:E` and `GO_CENTRAL` `source_defects`).
 - `GO:0016763` (`IEA`, `ARBA:ARBA00026327`) -> `MODIFY` to `GO:0106274`.
-- `GO:0016798` (`hydrolase activity, acting on glycosyl bonds`, `IDA`, `PMID:11011142`, `assigned_by: UniProt`) -> `MODIFY` to `GO:0003953` (`NAD+ nucleosidase activity`), since `PMID:11011142` directly demonstrated thiol-dependent NAD+ glycohydrolase (`EC 3.2.2.5`) activity (`UNIPROT` `WRONG_TERM` `source_defects`).
+- `GO:0016798` (`hydrolase activity, acting on glycosyl bonds`, `IDA`, `PMID:11011142`, `assigned_by: UniProt`) -> `MODIFY` to `GO:0003953` (`NAD+ nucleosidase activity`), since `PMID:11011142` directly demonstrated thiol-dependent NAD+ glycohydrolase (`EC 3.2.2.5`) activity (note `GO:0016798` is a true parent of `GO:0003953`, so no `WRONG_TERM` `source_defects` is asserted).
 - `GO:0003953` (`NAD+ nucleosidase activity`, `IEA`), `GO:0106274` (`IDA` `PMID:11011142`, `IDA` `PMID:9300695`, `IEA`), `GO:0019677` (`NAD+ catabolic process`, `IDA` `PMID:11011142`), `GO:0009897` (`external side of plasma membrane`, `IDA` `PMID:11011142`, `IDA` `PMID:9300695`), `GO:0005886` (`plasma membrane`, `IEA`) -> `ACCEPT`.
 - Note: `GO:0006471` (`protein ADP-ribosylation`) is obsolete in GO as a molecular-function restatement of `GO:0106274`, so no redundant BP catalysis term is added.
