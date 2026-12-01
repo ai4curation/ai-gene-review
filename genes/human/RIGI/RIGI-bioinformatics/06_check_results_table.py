@@ -14,8 +14,15 @@ in section 4:
 and, outside the table, the same four anchor figures where the divergence paragraph restates
 them. Comparison is numeric, not textual, so that 2.4 in a TSV matches 2.40 in the prose.
 
-What it still does not check: the free prose of the reading column, and the numbers in
-sections 1, 2, 3 and 5. Exit code 1 on any mismatch, and also if a block it expects to find
+What it checks is exactly: the per-allele table's four rows across its five numeric columns,
+the divergence paragraph's anchor figures, and the one section 4 sentence a curated file quotes
+(below). Everything else in RESULTS.md is unchecked, including the free prose of the reading
+column and every other number in sections 1-5 -- in section 4 that still means the rest of the
+ATPase geometry, the helicase-closure RMSDs, the conservation percentages and the whole
+gnomAD/ClinVar subsection. This paragraph previously named the covered region by section
+number and said "sections 1, 2, 4 and 5" were excluded; correcting the table's own section from
+3 to 4 silently dropped section 4 out of that list and so overstated the coverage. Naming the
+region directly is what keeps that from recurring. Exit code 1 on any mismatch, and also if a block it expects to find
 has stopped matching, so that reformatting cannot silently turn the check into a no-op: every
 block is protected, and the total number of checks performed is asserted against EXPECTED.
 Coverage is asserted in both directions -- a row that stops matching is caught by the per-block
@@ -47,9 +54,16 @@ ANCHOR_IN_PROSE = re.compile(r"([\d]+) atom pairs at ([\d.]+) A here against [\d
 # label alternation in ROW and the fixed EXPECTED between them cannot see.
 ALLELE_TABLE = re.compile(
     r"^\| Position \| min to CARD2[^\n]*\n\|[-| ]+\|\n((?:\|[^\n]*\n)+)", re.MULTILINE)
-# 16 CARD2/linker + 9 RNA + 4 in-table anchor + 3 in-prose anchor. Asserted at the end so that
+# Section 4's Glu373 geometry sentence. This is the ONLY RESULTS.md figure quoted into a curated
+# file (RIGI-ai-review.yaml, as a file: supporting_text), and neither existing check covered it:
+# validate-quotes pins the YAML to RESULTS.md, and the table guard pins the table to its two
+# TSVs, but nothing pinned this sentence to variant_structure_distances.tsv. So it is checked
+# here despite sitting outside the table.
+GLU373_GEOMETRY = re.compile(
+    r"sits ([\d.]+) A from the BeF3 gamma-phosphate mimic and ([\d.]+) A from the magnesium ion in 5E3H")
+# 16 CARD2/linker + 9 RNA + 4 in-table anchor + 3 in-prose anchor + 2 Glu373 geometry. Asserted at the end so that
 # a block whose wording stops matching cannot quietly reduce the coverage.
-EXPECTED = 32
+EXPECTED = 34
 
 def rows_by(path, key):
     return {key(r): r for r in csv.DictReader(open(path), delimiter="\t")}
@@ -123,6 +137,19 @@ def main():
     # the fix is to retract the "exactly" claim -- not to edit the number to match this folder.
     cmp("prose anchor min (attributed to the run, asserted equal to chain B)", prose.group(3), kb["min_dist_to_Hel2i_A"])
 
+    geom = GLU373_GEOMETRY.search(text)
+    if not geom:
+        print("ERROR: the Glu373 geometry sentence no longer matches; it is the one figure a "
+              "curated file quotes, so 2 checks would have been skipped silently")
+        return 1
+    vsd = rows_by(RES / "variant_structure_distances.tsv",
+                  lambda r: (r["variant"], r["pdb"], r["chain"]))
+    e373 = vsd[("E373A", "5E3H", "A")]
+    cmp("Glu373 distance to BeF3 (quoted into RIGI-ai-review.yaml)", geom.group(1),
+        e373["min_dist_metal_fluoride_A"])
+    cmp("Glu373 distance to Mg (quoted into RIGI-ai-review.yaml)", geom.group(2),
+        e373["min_dist_Mg_A"])
+
     # Mismatches print before the count assertion returns, so that an edit which both reformats a
     # block and drifts a figure reports the specific wrong number as well as the lost coverage.
     for line in bad:
@@ -130,8 +157,9 @@ def main():
     if len(checks) != EXPECTED:
         print(f"ERROR: performed {len(checks)} checks, expected {EXPECTED}; a block has gone missing")
         return 1
-    print(f"{len(checks)} figures checked against results/hel2i_allele_split.tsv and "
-          f"results/duck_card_anchor_ranking.tsv; {len(bad)} mismatched")
+    print(f"{len(checks)} figures checked against results/hel2i_allele_split.tsv, "
+          f"results/duck_card_anchor_ranking.tsv and results/variant_structure_distances.tsv; "
+          f"{len(bad)} mismatched")
     return 1 if bad else 0
 
 if __name__ == "__main__":
