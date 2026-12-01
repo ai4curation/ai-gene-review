@@ -165,6 +165,7 @@ is excluded from core functions.
 - Added the root PTHR10908 acetyltransferase PAINT node to the family review,
   recorded the cytoplasm granularity issue, and added yeast PAA1 as an SF0
   representative member.
-- Recorded two queryable residual gaps: the HPA perinuclear signal and whether
-  human AANAT has a day-length photoperiodism role separable from acute light
-  suppression of melatonin output.
+- Recorded two queryable residual gaps: the UniProt PMID:11313340 perinuclear
+  IDA row left undecided from abstract-only evidence, and whether human AANAT has
+  a day-length photoperiodism role separable from acute light suppression of
+  melatonin output.
