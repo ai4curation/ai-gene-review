@@ -1,13 +1,28 @@
 # IRS1 notes
 
-## Scope
-
-PTHR10614 contains three reviewed human IRS-family proteins: IRS1, IRS2 and IRS4. All three were seeded from GOA in this PR and no PAINT IRD/IKR loss is present on any of the human lineages.
-
 ## Research inputs
 
-Falcon deep research and the perplexity-lite fallback were unavailable in this environment; the deep-research client reported that only the claude_code provider was configured. The review therefore uses the cached UniProt records, PTHR10614 metadata, PAINT loss checks, Reactome records and the cached PMIDs referenced by the seeded GOA rows.
+Falcon and Perplexity deep research were unavailable in this environment, so this review was curated from the cached
+UniProt record, cached GOA rows, PTHR10614 metadata, Reactome records and primary papers already present under
+`publications/`. The PAINT SQLite release was not locally available, so transferred PTHR10614 cellular-component rows
+were judged from the row evidence and were not given an explicit tree-loss interpretation.
 
 ## Curation summary
 
-IRS1 was curated as an IRS-family receptor-proximal adaptor. Generic GO:0005515 protein-binding rows were removed under the repository policy, broad signalling rows were treated as too general, and the core function was represented as transmembrane receptor protein tyrosine kinase adaptor activity linking insulin/IGF receptor phosphorylation to PI3K/AKT signalling.
+IRS1 is the canonical insulin-receptor substrate scaffold. The retained core centers on PTB-domain recruitment to the
+phosphorylated insulin or IGF1 receptor and subsequent docking of SH2 effectors: the insulin receptor NPEY motif is
+needed for IRS1 binding [PMID:7537849, "mutational analysis of the Asn-Pro-Glu-Tyr (NPEY) motif within the
+juxtamembrane domain of the IR showed the importance of the Asn, Pro, and Tyr residues to both SHC and IR substrate 1
+(IRS-1) binding"], and insulin stimulation phosphorylates IRS1 and allows it to bind PI3K [PMID:1648180, "During
+insulin stimulation, the IRS-1 protein undergoes tyrosine phosphorylation and binds phosphatidylinositol 3-kinase"].
+
+Unlike IRS2, direct human adipocyte evidence places an IRS1 pool at the plasma membrane and caveolae [PMID:15182363,
+"Part of insulin receptor substrate 1 (IRS1), the immediate downstream signal mediator, was colocalized with the insulin
+receptor in the plasma membrane and caveolae"]. The numerous Reactome cytosol location rows were therefore downgraded
+to `UNDECIDED`: those events use cytosol as a reaction compartment but do not provide primary evidence that the active
+IRS1 pool for each reaction is specifically cytosolic rather than just cytoplasmic or receptor-proximal.
+
+Glucose-metabolic rows were kept narrow. PMID:16814735 supports IRS1 in human myoblast glucose metabolism [PMID:16814735,
+"IRS-1 and Akt2 were required for myoblast differentiation and glucose metabolism"], but the cached abstract does not
+resolve glycogen biosynthesis, D-glucose import, fatty-acid beta-oxidation or whole-organism glucose homeostasis as
+direct IRS1 processes.
