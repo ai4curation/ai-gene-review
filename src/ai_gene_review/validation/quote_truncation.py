@@ -106,6 +106,11 @@ _LINE_CODE_MARGIN = re.compile(r"^[A-Z]{2} {3,}")
 #: wrap hyphen -- ``HCO3-``, ``O 2 -``, ``Psen1-/-``. A wrap hyphen in a flat file or a
 #: cached paper is always ASCII, and Unicode already separates the two: these are
 #: category ``Sm``, where the dash punctuation U+2010 and friends are ``Pd``.
+#:
+#: Only U+2212 reaches the check today: ``_FOLD`` maps it to a hyphen, so a quote
+#: ending in one clears the candidate gate. U+207B is absent from ``_FOLD``, so such a
+#: quote never folds to a hyphen and the gate rejects it first. It is kept here so the
+#: set states the category rather than the current fold table.
 _CHARGE_SIGNS = frozenset({"\u2212", "\u207b"})
 
 
@@ -305,17 +310,21 @@ def find_truncation(quote_text: str, source_text: str) -> Truncation | None:
     quote = quote_text.strip()
     if not _fold(quote).endswith("-"):
         return None
-    if quote[-1] in _CHARGE_SIGNS:
-        # A charge or a genotype superscript, not a word a wrap broke in half. What
-        # follows such a quote is apparatus -- a citation, a measurement, a reference
-        # marker -- so completing it would assert a defect that is not there.
-        return None
 
     tokens = _fold(quote).split()
     if not tokens:
         return None
     match = re.search(_GAP.join(re.escape(t) for t in tokens), _fold(source_text))
     if match is None:
+        return None
+
+    if source_text[match.end() - 1] in _CHARGE_SIGNS:
+        # A charge or a genotype superscript in the *source*, not a word a wrap broke
+        # in half. What follows is apparatus -- a citation, a measurement, a reference
+        # marker -- so completing it would assert a defect that is not there. Keyed on
+        # the source because that is what the claim is about: a wrap hyphen in a flat
+        # file or a cached paper is always ASCII, while the quote is the one string an
+        # agent typed or copied, and PDF extraction yields U+2212 over an ASCII hyphen.
         return None
 
     # The fold is length-preserving, so this offset is valid in the original.

@@ -326,6 +326,25 @@ def test_a_trailing_minus_sign_is_a_charge_not_a_cut() -> None:
         assert find_truncation(quote, source) is None, quote
 
 
+def test_a_pdf_extracted_minus_over_an_ascii_source_is_still_a_cut() -> None:
+    """The charge rule must key on the source, not on the quote.
+
+    The justification for the rule is that a wrap hyphen in a flat file or a cached
+    paper is always ASCII -- a claim about the *source*. The quote is the one string
+    in play that an agent typed or copied, and PDF text extraction is a known producer
+    of U+2212 where the page has a hyphen. Such a quote matches its ASCII source
+    fine, because ``_fold`` maps both to ``-``, so it is a real mid-word cut; keying
+    the rule on the quote would drop it silently, which is the failure class this
+    module exists to find.
+    """
+    cut = find_truncation(
+        "the ATP-dependent trans\u2212", "the ATP-dependent trans-membrane step"
+    )
+    assert cut is not None
+    assert cut.continuation == "membrane"
+    assert cut.kind is CutKind.MID_WORD
+
+
 def test_a_retyped_unicode_hyphen_is_still_a_cut() -> None:
     """The charge rule must not swallow the dash-punctuation case.
 
