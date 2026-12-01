@@ -474,6 +474,46 @@ class SourceResourceEnum(str, Enum):
     """
     The GO Consortium's ontology editors, for a defect in a term itself - its label, definition, or placement in the graph - rather than in any annotation using it.
     """
+    SYNGO = "SYNGO"
+    """
+    SynGO expert curation of synaptic genes (assigned_by SynGO in GOA). SynGO annotates the species studied and maps the annotation to the human ortholog, so a defect can sit on the rodent row, the human row, or both.
+    """
+    AGBASE = "AGBASE"
+    """
+    AgBase curation (assigned_by AgBase in GOA).
+    """
+    HGNC_UCL = "HGNC_UCL"
+    """
+    The HGNC-UCL curation group (assigned_by HGNC-UCL in GOA). A separate group from ARUK_UCL: both are at UCL, but a report has to reach the team that made the row.
+    """
+    PARKINSONSUK_UCL = "PARKINSONSUK_UCL"
+    """
+    The ParkinsonsUK-UCL curation group (assigned_by ParkinsonsUK-UCL in GOA). As for HGNC_UCL, distinct from ARUK_UCL despite the shared institution.
+    """
+    GDB = "GDB"
+    """
+    The legacy GDB annotation set (assigned_by GDB in GOA), largely TAS rows on human entries.
+    """
+    YUBIOLAB = "YUBIOLAB"
+    """
+    YuBioLab curation (assigned_by YuBioLab in GOA).
+    """
+    MENGO = "MENGO"
+    """
+    MENGO, the microbial energy processes GO curation project (assigned_by MENGO in GOA).
+    """
+    PROSITE = "PROSITE"
+    """
+    A PROSITE pattern or its ProRule (e.g. PS00161 / PRU10119), where the rule places a protein name, EC number or feature on every match of a motif too broad to support it. The fix is to the rule's scope. Distinct from UNIPROT, which only applies the rule, and from INTERPRO, whose InterPro2GO mappings are a different mechanism; PROSITE assigns no GOA rows of its own.
+    """
+    RCSB_PDB = "RCSB_PDB"
+    """
+    RCSB PDB entry or entity metadata - a deposition's description strings rather than its sequences or coordinates.
+    """
+    AFFINAGE = "AFFINAGE"
+    """
+    An Affinage gene record (the Cheeseman Lab LLM synthesis served at affinage.wi.mit.edu and cached here as GENE-deep-research-affinage.md). The defect is in the synthesis itself - a wrong grounding, an omitted complex, a malformed citation - not in any GOA row, so `record` is the record's URL and `slot` is the field within it.
+    """
     OTHER = "OTHER"
     """
     Name the resource in the explanation.
@@ -523,6 +563,14 @@ class SourceDefectCauseEnum(str, Enum):
     PRACTICE_CHANGE = "PRACTICE_CHANGE"
     """
     A curation programme's convention changed, so a dated cohort of rows shares a defect that is not a per-row judgement (e.g. a qualifier used consistently across one campaign's output). Fixable in bulk, and the explanation should give the date range and row count.
+    """
+    ORTHOLOG_TRANSFER_AS_EXPERIMENTAL = "ORTHOLOG_TRANSFER_AS_EXPERIMENTAL"
+    """
+    An annotation made from an experiment in another species was recorded on the gene with an experimental evidence code (IDA, IMP, ...) rather than as an orthology transfer (ISO). The experiment can be sound; the row misstates how its evidence reaches this gene. Usually a resource's documented convention, so raise it once rather than per row.
+    """
+    CONTEXT_NOT_ASSAYED = "CONTEXT_NOT_ASSAYED"
+    """
+    The cited work shows the activity but not the biological context the term asserts. Typical case: a precomposed "X involved in Y" term (for example a channel activity involved in regulation of presynaptic membrane potential) annotated from a protein expressed in heterologous cells, which can support X but cannot reach Y. The correction is usually the plain activity term.
     """
     OTHER = "OTHER"
     UNKNOWN = "UNKNOWN"
@@ -1661,6 +1709,76 @@ class RuleReviewStatusEnum(str, Enum):
     """
 
 
+class RuleMeaningEnum(str, Enum):
+    """
+    Whether a rule is a sensible biological statement
+    """
+    COHERENT = "COHERENT"
+    """
+    The condition sets select one biological unit, or closely related ones, and the consequent is the most informative term true of all of them
+    """
+    TRUE_BUT_UNINFORMATIVE = "TRUE_BUT_UNINFORMATIVE"
+    """
+    The consequent is true of what the sets select, but it is an umbrella term: the units carry more specific terms (descendants of the consequent) that say what they do. The remedy is to split toward those terms.
+    """
+    HETEROGENEOUS = "HETEROGENEOUS"
+    """
+    The sets select unrelated units and the consequent fits only some of them, or fits them for unrelated reasons (e.g. a term copied from a pathway mapping onto enzymes that do different things)
+    """
+    NOT_ASSESSED = "NOT_ASSESSED"
+    """
+    Not judged, with the reason in notes
+    """
+
+
+class BiologicalUnitKindEnum(str, Enum):
+    """
+    Kinds of biological unit a condition set can select
+    """
+    FAMILY = "FAMILY"
+    """
+    A protein family or subfamily
+    """
+    COMPLEX = "COMPLEX"
+    """
+    Subunits of one complex
+    """
+    PATHWAY = "PATHWAY"
+    """
+    Enzymes or components of one pathway
+    """
+    ARCHITECTURE = "ARCHITECTURE"
+    """
+    A domain architecture shared by several families
+    """
+    OTHER = "OTHER"
+    """
+    Something else, described in notes
+    """
+
+
+class UnitTermRelationEnum(str, Enum):
+    """
+    How a unit's most informative term relates to the rule's consequent
+    """
+    SAME_AS_CONSEQUENT = "SAME_AS_CONSEQUENT"
+    """
+    The consequent is already the most informative term
+    """
+    DESCENDANT_OF_CONSEQUENT = "DESCENDANT_OF_CONSEQUENT"
+    """
+    A more specific term under the consequent
+    """
+    OUTSIDE_CONSEQUENT = "OUTSIDE_CONSEQUENT"
+    """
+    A term that is not under the consequent (the consequent does not fit this unit)
+    """
+    NONE_KNOWN = "NONE_KNOWN"
+    """
+    No curated term was found for the unit
+    """
+
+
 class RuleReviewErrorTypeEnum(str, Enum):
     """
     Kinds of reasoning error found in rule reviews
@@ -1692,6 +1810,10 @@ class RuleReviewErrorTypeEnum(str, Enum):
     UNEXAMINED_RULE = "UNEXAMINED_RULE"
     """
     A verdict was given on condition sets the review never recorded or read
+    """
+    MEANING_NOT_JUDGED = "MEANING_NOT_JUDGED"
+    """
+    The review checked that annotations were true but did not judge whether the rule is a meaningful or parsimonious biological statement
     """
     UNSUPPORTED_SOURCE = "UNSUPPORTED_SOURCE"
     """
@@ -1738,6 +1860,10 @@ class RuleActionEnum(str, Enum):
     SPLIT = "SPLIT"
     """
     Rule should be split into multiple more specific rules
+    """
+    WITHDRAWN = "WITHDRAWN"
+    """
+    UniProt no longer serves the rule (rule.withdrawn is true). This is a fact about the rule's state, not a judgement that it was wrong; use DEPRECATE for a rule that is still served and should be retired.
     """
     MERGE = "MERGE"
     """
@@ -2607,6 +2733,10 @@ class GoCamQcFlagEnum(str, Enum):
     """
     An overly generic MF term is used where a specific child term applies.
     """
+    WRONG_MF_TERM = "WRONG_MF_TERM"
+    """
+    The MF term is wrong rather than vague: the gene product does not have the asserted activity (e.g. a too-specific or lateral term), so the fix is a different term, possibly a parent. Pairs with a WRONG_TERM source defect.
+    """
     HAS_INPUT_MISUSE = "HAS_INPUT_MISUSE"
     """
     'has input' used incorrectly, e.g. a receptor's ligand or a TF's DNA instead of the substrate/target gene/downstream effector.
@@ -2618,6 +2748,10 @@ class GoCamQcFlagEnum(str, Enum):
     INCORRECT_DIRECTIONALITY = "INCORRECT_DIRECTIONALITY"
     """
     Causal edge directionality (subject -> object) appears reversed.
+    """
+    WRONG_CAUSAL_SIGN = "WRONG_CAUSAL_SIGN"
+    """
+    A causal edge has the wrong sign (positive where the evidence shows inhibition, or vice versa). Pairs with a WRONG_CAUSAL_RELATION source defect.
     """
     MISSING_LOCATION = "MISSING_LOCATION"
     """
@@ -2735,7 +2869,7 @@ class GeneReview(ConfiguredBaseModel):
                        'PredictionReview']} })
     existing_annotations: Optional[list[ExistingAnnotation]] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['GeneReview']} })
     core_functions: Optional[list[CoreFunction]] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['GeneReview']} })
-    proposed_new_terms: Optional[list[ProposedOntologyTerm]] = Field(default=None, description="""Proposed new ontology terms that should exist but don't""", json_schema_extra = { "linkml_meta": {'domain_of': ['GeneReview']} })
+    proposed_new_terms: Optional[list[ProposedOntologyTerm]] = Field(default=None, description="""Proposed new ontology terms that should exist but don't. Gene reviews and modules both carry this list. Record a new-term request here rather than only in prose (notes, reasons), so that it can be exported.""", json_schema_extra = { "linkml_meta": {'domain_of': ['GeneReview', 'ModuleReview']} })
     proposed_ontology_changes: Optional[list[ProposedOntologyChange]] = Field(default=None, description="""Proposed changes to ontology terms that already exist - obsoletion, merge, definition or label fix, reparenting, mapping removal. The counterpart of `proposed_new_terms`, which covers only creation. Use this rather than prose when a review concludes that a term itself is wrong, and keep it distinct from `source_defects`, which fix an annotation record that used the wrong term.""", json_schema_extra = { "linkml_meta": {'domain_of': ['GeneReview', 'ModuleReview']} })
     suggested_questions: Optional[list[Question]] = Field(default=None, description="""Suggested questions to ask experts about the gene. Only include if not obvious from the literature.""", json_schema_extra = { "linkml_meta": {'domain_of': ['GeneReview'], 'recommended': True} })
     suggested_experiments: Optional[list[Experiment]] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['GeneReview'], 'recommended': True} })
@@ -2786,6 +2920,7 @@ class ReferenceProteomeAssessment(ConfiguredBaseModel):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
 
     @field_validator('reference_proteomes')
@@ -2850,6 +2985,7 @@ class AlternativeRecord(ConfiguredBaseModel):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
 
     @field_validator('id')
@@ -2982,7 +3118,7 @@ class AlternativeProduct(ConfiguredBaseModel):
                        'CuratedRule',
                        'RuleReviewEntry',
                        'PredictionReview']} })
-    name: Optional[str] = Field(default=None, description="""Common name of the isoform (e.g., Bcl-xL, Bcl-xS)""", json_schema_extra = { "linkml_meta": {'domain_of': ['AlternativeProduct', 'FunctionalIsoform']} })
+    name: Optional[str] = Field(default=None, description="""Common name of the isoform (e.g., Bcl-xL, Bcl-xS)""", json_schema_extra = { "linkml_meta": {'domain_of': ['AlternativeProduct', 'FunctionalIsoform', 'BiologicalUnit']} })
     sequence_note: Optional[str] = Field(default=None, description="""Brief note about sequence differences (e.g., \"lacks exon 2\", \"shorter C-terminus\")""", json_schema_extra = { "linkml_meta": {'domain_of': ['AlternativeProduct']} })
     description: Optional[str] = Field(default=None, description="""Agent-populated description of the isoform's function. Document any isoform-specific functions, expression patterns, or biological activities that differ from other isoforms.""", json_schema_extra = { "linkml_meta": {'domain_of': ['GeneReview',
                        'AlternativeRecordEvidence',
@@ -3151,7 +3287,7 @@ class FunctionalIsoform(ConfiguredBaseModel):
                        'CuratedRule',
                        'RuleReviewEntry',
                        'PredictionReview']} })
-    name: str = Field(default=..., description="""Human-readable name for this functional class (e.g., \"+KTS isoforms\", \"ACTH/Corticotropin\", \"Bcl-xL\").""", json_schema_extra = { "linkml_meta": {'domain_of': ['AlternativeProduct', 'FunctionalIsoform']} })
+    name: str = Field(default=..., description="""Human-readable name for this functional class (e.g., \"+KTS isoforms\", \"ACTH/Corticotropin\", \"Bcl-xL\").""", json_schema_extra = { "linkml_meta": {'domain_of': ['AlternativeProduct', 'FunctionalIsoform', 'BiologicalUnit']} })
     type: FunctionalIsoformTypeEnum = Field(default=..., description="""Type of functional distinction (SPLICE_VARIANT, SPLICE_CLASS, CLEAVAGE_PRODUCT, MODIFICATION_STATE, CONFORMATIONAL_STATE).""", json_schema_extra = { "linkml_meta": {'domain_of': ['AlternativeRecordEvidence',
                        'FunctionalIsoform',
                        'FunctionalIsoformMapping',
@@ -3182,7 +3318,8 @@ class FunctionalIsoform(ConfiguredBaseModel):
     source_defects: Optional[list[SourceDefect]] = Field(default=None, description="""Defects in UniProt's (or another source's) record of this isoform, for example an isoform established in the literature that the reviewed UniProt entry does not list (defect_type MISSING_ISOFORM). See docs/source_defects.md.""", json_schema_extra = { "linkml_meta": {'domain_of': ['FunctionalIsoform',
                        'ReferenceReview',
                        'GoCamActivityReview',
-                       'Review']} })
+                       'Review',
+                       'RuleReview']} })
 
 
 class FunctionalIsoformMapping(ConfiguredBaseModel):
@@ -3301,7 +3438,7 @@ class Reference(ConfiguredBaseModel):
     findings: Optional[list[Finding]] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['Reference'], 'recommended': True} })
     is_invalid: Optional[bool] = Field(default=None, description="""Whether the reference is invalid (e.g., retracted or replaced)""", json_schema_extra = { "linkml_meta": {'domain_of': ['Reference']} })
     publication_type: Optional[PublicationTypeEnum] = Field(default=None, description="""The kind of publication or source this reference is (e.g. primary research article, review, meta-analysis, database record, AI deep-research report). For PMIDs this is normally inferred from the PubMed publication-type ('PT') metadata rather than set by hand; for non-PMID references (GO_REF, Reactome, file:) it is inferred from the identifier. Lets analyses ask, e.g., whether review articles or abstracts alone are sufficient to support a given annotation action.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Reference']} })
-    full_text_unavailable: Optional[bool] = Field(default=None, description="""Whether the full text is unavailable""", json_schema_extra = { "linkml_meta": {'domain_of': ['Reference', 'Finding', 'SupportingTextInReference']} })
+    full_text_unavailable: Optional[bool] = Field(default=None, description="""Whether the full text of the cited publication is unavailable to the repository, so a quote may come from text that is not cached. Its effect on validation depends on where it is set; see the slot_usage on SupportingTextInReference. It never excuses a references[].findings quote.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Reference', 'Finding', 'SupportingTextInReference']} })
     reference_review: Optional[ReferenceReview] = Field(default=None, description="""Manual reviewer assessment of this reference (relevance, and citation correctness / scientific soundness). Reviewer-supplied, distinct from the machine-fetched id/title.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Reference']} })
 
 
@@ -3333,7 +3470,8 @@ class ReferenceReview(ConfiguredBaseModel):
     source_defects: Optional[list[SourceDefect]] = Field(default=None, description="""Errors in the cited source's own curated text (a MOD gene description cited as its -deep-research-<mod>.md file, or a UniProt FUNCTION or other comment cited as the -uniprot.txt file), in reportable form. Use WRONG_STATEMENT, OUTDATED_STATEMENT or MISSING_STATEMENT. See docs/source_defects.md, \"Cited source text\".""", json_schema_extra = { "linkml_meta": {'domain_of': ['FunctionalIsoform',
                        'ReferenceReview',
                        'GoCamActivityReview',
-                       'Review']} })
+                       'Review',
+                       'RuleReview']} })
 
 
 class ReferenceReplacement(ConfiguredBaseModel):
@@ -3462,7 +3600,7 @@ class Finding(ConfiguredBaseModel):
                        'GoCamActivityReview'],
          'implements': ['oa:exact'],
          'recommended': True} })
-    full_text_unavailable: Optional[bool] = Field(default=None, description="""Whether the full text is unavailable""", json_schema_extra = { "linkml_meta": {'domain_of': ['Reference', 'Finding', 'SupportingTextInReference']} })
+    full_text_unavailable: Optional[bool] = Field(default=None, description="""Whether the full text of the cited publication is unavailable to the repository, so a quote may come from text that is not cached. Its effect on validation depends on where it is set; see the slot_usage on SupportingTextInReference. It never excuses a references[].findings quote.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Reference', 'Finding', 'SupportingTextInReference']} })
     reference_section_type: Optional[ManuscriptSection] = Field(default=None, description="""Type of section in the reference (e.g., 'ABSTRACT', 'METHODS', 'RESULTS', 'DISCUSSION')""", json_schema_extra = { "linkml_meta": {'domain_of': ['Finding', 'SupportingTextInReference'], 'recommended': True} })
     record_section: Optional[list[str]] = Field(default=None, description="""For a quote from a database record (currently a cached UniProt record: a flat file, `file:...-uniprot.txt`, or a UniSave snapshot, `file:...-record-evidence.yaml`), the section(s) of the record the quote comes from, as the line code followed, where the line code has one, by its topic: the comment topic for `CC` (e.g. `CC:CAUTION`, `CC:FUNCTION`, `CC:SUBCELLULAR LOCATION`), the feature key for `FT` (e.g. `FT:BINDING`), the database for `DR` (e.g. `DR:Pfam`), and `REF` for a citation block. Plain line codes are used otherwise (e.g. `DE`, `KW`). A quote whose `...`-separated parts come from different sections lists each once, in order. A quote whose text occurs in several sections (a short phrase found in both a keyword and a comment) has no established section and is left without a value. This is the database-record counterpart of `reference_section_type`, which describes manuscript sections. The value is derived from the cited file, so fill it with `just backfill-record-sections` rather than by hand; validation warns when a stated value disagrees with the cited file.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Finding', 'SupportingTextInReference']} })
     finding_review: Optional[FindingReview] = Field(default=None, description="""Manual reviewer assessment of this specific finding - in particular whether the finding remains current, is disputed, or has been overturned/superseded by later evidence. Reviewer-supplied; distinct from the statement/supporting_text that describe the finding itself.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Finding']} })
@@ -3526,7 +3664,36 @@ class SupportingTextInReference(ConfiguredBaseModel):
     """
     A supporting text in a reference.
     """
-    linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://ai4curation.io/ai-gene-review'})
+    linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://ai4curation.io/ai-gene-review',
+         'slot_usage': {'full_text_unavailable': {'description': 'Declares that the '
+                                                                 "cited publication's "
+                                                                 'full text is not '
+                                                                 'cached, so this '
+                                                                 'quote may come from '
+                                                                 'it. The quote is '
+                                                                 'still checked '
+                                                                 'against the cache: '
+                                                                 'if it is not found '
+                                                                 'and the cached '
+                                                                 'record is '
+                                                                 'abstract-only, has '
+                                                                 'no body or is not '
+                                                                 'cached, validation '
+                                                                 'warns instead of '
+                                                                 'failing. If the '
+                                                                 'cached record holds '
+                                                                 'full text the flag '
+                                                                 'is stale: a quote '
+                                                                 'found there warns '
+                                                                 'that the flag should '
+                                                                 'be removed, and a '
+                                                                 'quote not found '
+                                                                 'there is an error. A '
+                                                                 'quote read from a '
+                                                                 'PDF that cannot be '
+                                                                 'cached belongs in '
+                                                                 'supporting_text_fulltext.',
+                                                  'name': 'full_text_unavailable'}}})
 
     reference_id: str = Field(default=..., json_schema_extra = { "linkml_meta": {'domain_of': ['ReferenceReplacement', 'SupportingTextInReference'],
          'implements': ['dcterms:references']} })
@@ -3537,7 +3704,7 @@ class SupportingTextInReference(ConfiguredBaseModel):
          'implements': ['oa:exact'],
          'recommended': True} })
     supporting_text_fulltext: Optional[str] = Field(default=None, description="""Supporting text from the full-text PDF when the full text cannot be committed to the repository. This is an interim solution for cases where we have access to full text but cannot share it publicly. Unlike supporting_text, this field is not validated against cached publication text.""", json_schema_extra = { "linkml_meta": {'domain_of': ['SupportingTextInReference']} })
-    full_text_unavailable: Optional[bool] = Field(default=None, description="""Whether the full text is unavailable""", json_schema_extra = { "linkml_meta": {'domain_of': ['Reference', 'Finding', 'SupportingTextInReference']} })
+    full_text_unavailable: Optional[bool] = Field(default=None, description="""Declares that the cited publication's full text is not cached, so this quote may come from it. The quote is still checked against the cache: if it is not found and the cached record is abstract-only, has no body or is not cached, validation warns instead of failing. If the cached record holds full text the flag is stale: a quote found there warns that the flag should be removed, and a quote not found there is an error. A quote read from a PDF that cannot be cached belongs in supporting_text_fulltext.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Reference', 'Finding', 'SupportingTextInReference']} })
     reference_section_type: Optional[ManuscriptSection] = Field(default=None, description="""Type of section in the reference (e.g., 'ABSTRACT', 'METHODS', 'RESULTS', 'DISCUSSION')""", json_schema_extra = { "linkml_meta": {'domain_of': ['Finding', 'SupportingTextInReference'], 'recommended': True} })
     record_section: Optional[list[str]] = Field(default=None, description="""For a quote from a database record (currently a cached UniProt record: a flat file, `file:...-uniprot.txt`, or a UniSave snapshot, `file:...-record-evidence.yaml`), the section(s) of the record the quote comes from, as the line code followed, where the line code has one, by its topic: the comment topic for `CC` (e.g. `CC:CAUTION`, `CC:FUNCTION`, `CC:SUBCELLULAR LOCATION`), the feature key for `FT` (e.g. `FT:BINDING`), the database for `DR` (e.g. `DR:Pfam`), and `REF` for a citation block. Plain line codes are used otherwise (e.g. `DE`, `KW`). A quote whose `...`-separated parts come from different sections lists each once, in order. A quote whose text occurs in several sections (a short phrase found in both a keyword and a comment) has no established section and is left without a value. This is the database-record counterpart of `reference_section_type`, which describes manuscript sections. The value is derived from the cited file, so fill it with `just backfill-record-sections` rather than by hand; validation warns when a stated value disagrees with the cited file.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Finding', 'SupportingTextInReference']} })
 
@@ -3593,6 +3760,8 @@ class EvidenceItem(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -3653,6 +3822,7 @@ class Descriptor(ConfiguredBaseModel):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -3672,6 +3842,8 @@ class Descriptor(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -3732,6 +3904,7 @@ class ChemicalEntityDescriptor(Descriptor):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -3751,6 +3924,8 @@ class ChemicalEntityDescriptor(Descriptor):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -3811,6 +3986,7 @@ class GeneDescriptor(Descriptor):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -3830,6 +4006,8 @@ class GeneDescriptor(Descriptor):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -3890,6 +4068,7 @@ class GeneProductDescriptor(Descriptor):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -3909,6 +4088,8 @@ class GeneProductDescriptor(Descriptor):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -3972,6 +4153,7 @@ class FamilyDescriptor(Descriptor):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -3991,6 +4173,8 @@ class FamilyDescriptor(Descriptor):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -4051,6 +4235,7 @@ class AncestralNodeDescriptor(Descriptor):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -4070,6 +4255,8 @@ class AncestralNodeDescriptor(Descriptor):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -4130,6 +4317,7 @@ class DomainDescriptor(Descriptor):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -4149,6 +4337,8 @@ class DomainDescriptor(Descriptor):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -4209,6 +4399,7 @@ class CellularComponentDescriptor(Descriptor):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -4228,6 +4419,8 @@ class CellularComponentDescriptor(Descriptor):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -4248,7 +4441,7 @@ class ProteinComplexDescriptor(CellularComponentDescriptor):
     """
     linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://ai4curation.io/ai-gene-review'})
 
-    active_units: Optional[list[ComplexUnit]] = Field(default=None, description="""Active units or role-bearing components of the complex. This is used to avoid leaving functionally important complex structure as prose.""", json_schema_extra = { "linkml_meta": {'domain_of': ['ProteinComplexDescriptor']} })
+    active_units: Optional[list[ComplexUnit]] = Field(default=None, description="""Active units or role-bearing components of the complex. This is used to avoid leaving functionally important complex structure as prose. The module engine (module_logic) evaluates a complex with active units as a conjunction: the complex step holds in a context only when every listed unit holds, each through its own participant selector. List the units that must all be present, which can be a discriminating subset of the subunits; a unit that is common to unrelated complexes or is not required belongs in prose, not in this list.""", json_schema_extra = { "linkml_meta": {'domain_of': ['ProteinComplexDescriptor']} })
     preferred_term: str = Field(default=..., json_schema_extra = { "linkml_meta": {'domain_of': ['Descriptor']} })
     description: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['GeneReview',
                        'AlternativeRecordEvidence',
@@ -4289,6 +4482,7 @@ class ProteinComplexDescriptor(CellularComponentDescriptor):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -4308,6 +4502,8 @@ class ProteinComplexDescriptor(CellularComponentDescriptor):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -4376,6 +4572,7 @@ class ComplexUnit(ConfiguredBaseModel):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -4395,6 +4592,8 @@ class ComplexUnit(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -4455,6 +4654,7 @@ class CellTypeDescriptor(Descriptor):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -4474,6 +4674,8 @@ class CellTypeDescriptor(Descriptor):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -4534,6 +4736,7 @@ class AnatomicalEntityDescriptor(Descriptor):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -4553,6 +4756,8 @@ class AnatomicalEntityDescriptor(Descriptor):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -4613,6 +4818,7 @@ class DevelopmentalStageDescriptor(Descriptor):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -4632,6 +4838,8 @@ class DevelopmentalStageDescriptor(Descriptor):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -4692,6 +4900,7 @@ class TaxonDescriptor(Descriptor):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -4711,6 +4920,8 @@ class TaxonDescriptor(Descriptor):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -4778,6 +4989,7 @@ class MolecularFunctionDescriptor(Descriptor):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -4797,6 +5009,8 @@ class MolecularFunctionDescriptor(Descriptor):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -4862,6 +5076,7 @@ class BiologicalProcessDescriptor(Descriptor):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -4881,6 +5096,8 @@ class BiologicalProcessDescriptor(Descriptor):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -4941,6 +5158,7 @@ class RelationDescriptor(Descriptor):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -4960,6 +5178,8 @@ class RelationDescriptor(Descriptor):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -5038,6 +5258,7 @@ class ModuleReview(ConfiguredBaseModel):
                        'ModuleNode',
                        'Review',
                        'CoreFunction']} })
+    proposed_new_terms: Optional[list[ProposedOntologyTerm]] = Field(default=None, description="""Proposed new ontology terms that should exist but don't. Gene reviews and modules both carry this list. Record a new-term request here rather than only in prose (notes, reasons), so that it can be exported.""", json_schema_extra = { "linkml_meta": {'domain_of': ['GeneReview', 'ModuleReview']} })
     proposed_ontology_changes: Optional[list[ProposedOntologyChange]] = Field(default=None, description="""Proposed changes to ontology terms that already exist - obsoletion, merge, definition or label fix, reparenting, mapping removal. The counterpart of `proposed_new_terms`, which covers only creation. Use this rather than prose when a review concludes that a term itself is wrong, and keep it distinct from `source_defects`, which fix an annotation record that used the wrong term.""", json_schema_extra = { "linkml_meta": {'domain_of': ['GeneReview', 'ModuleReview']} })
     status: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['GeneReview',
                        'ReferenceProteomeAssessment',
@@ -5069,6 +5290,7 @@ class ModuleReview(ConfiguredBaseModel):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -5088,6 +5310,8 @@ class ModuleReview(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -5186,6 +5410,7 @@ class ExecutableModel(ConfiguredBaseModel):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -5205,6 +5430,8 @@ class ExecutableModel(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -5298,6 +5525,7 @@ class ModelScenario(ConfiguredBaseModel):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
 
 
@@ -5381,6 +5609,7 @@ class ModuleNode(ConfiguredBaseModel):
                        'RuleReview',
                        'CuratedRule',
                        'PredictionReview']} })
+    intentionally_ungrounded: Optional[bool] = Field(default=None, description="""Whether this terminal node intentionally represents a distributed or open-ended role that cannot be grounded to a single representative protein without misrepresenting the module. Set this only on leaf nodes whose abstract participant selector is part of the biological model, not a placeholder awaiting curation.""", json_schema_extra = { "linkml_meta": {'domain_of': ['ModuleNode']} })
     concepts: Optional[list[Descriptor]] = Field(default=None, description="""Optional ontology/database grounding for this module node.""", json_schema_extra = { "linkml_meta": {'domain_of': ['ModuleNode']} })
     context: Optional[ModuleContext] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['ModuleNode', 'ModuleConnection']} })
     annotons: Optional[list[ModuleAnnoton]] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['ModuleNode']} })
@@ -5409,6 +5638,7 @@ class ModuleNode(ConfiguredBaseModel):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -5428,6 +5658,8 @@ class ModuleNode(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -5478,6 +5710,8 @@ class Conformance(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -5519,6 +5753,7 @@ class ModulePart(ConfiguredBaseModel):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -5538,6 +5773,8 @@ class ModulePart(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -5606,6 +5843,7 @@ class ModuleVariantSet(ConfiguredBaseModel):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -5625,6 +5863,8 @@ class ModuleVariantSet(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -5697,6 +5937,7 @@ class ModuleAnnoton(ConfiguredBaseModel):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -5716,6 +5957,8 @@ class ModuleAnnoton(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -5783,6 +6026,7 @@ class GoCamAssociation(ConfiguredBaseModel):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -5802,6 +6046,8 @@ class GoCamAssociation(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -5844,6 +6090,8 @@ class Decomposition(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -5884,6 +6132,8 @@ class ModuleAssociation(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -5978,6 +6228,8 @@ class GoCamReview(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -6028,11 +6280,13 @@ class GoCamActivityReview(ConfiguredBaseModel):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     source_defects: Optional[list[SourceDefect]] = Field(default=None, description="""Defects in the cached GO-CAM model itself (e.g. the activity is enabled_by the wrong gene product), in reportable structured form. See docs/source_defects.md.""", json_schema_extra = { "linkml_meta": {'domain_of': ['FunctionalIsoform',
                        'ReferenceReview',
                        'GoCamActivityReview',
-                       'Review']} })
+                       'Review',
+                       'RuleReview']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
                        'ComplexUnit',
@@ -6051,6 +6305,8 @@ class GoCamActivityReview(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -6123,6 +6379,7 @@ class ParticipantSelector(ConfiguredBaseModel):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -6142,6 +6399,8 @@ class ParticipantSelector(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -6185,6 +6444,7 @@ class ModuleContext(ConfiguredBaseModel):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -6204,6 +6464,8 @@ class ModuleContext(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -6270,6 +6532,7 @@ class ModuleConnection(ConfiguredBaseModel):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     chaining_status: Optional[ChainingStatusEnum] = Field(default=None, description="""Curator adjudication of reaction continuity across this connection: whether the upstream reaction's product is the downstream reaction's substrate. This is an explicit override for the (advisory, non-blocking) automated chaining check, so a known gap can be acknowledged rather than re-reported each run. Leave unset to let the automated check report its finding.""", json_schema_extra = { "linkml_meta": {'domain_of': ['ModuleConnection']} })
     chaining_note: Optional[str] = Field(default=None, description="""Free-text explanation for the chaining_status, e.g. why a break is a genuine knowledge gap, or which GO/RHEA mapping is missing.""", json_schema_extra = { "linkml_meta": {'domain_of': ['ModuleConnection']} })
@@ -6291,6 +6554,8 @@ class ModuleConnection(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -6380,7 +6645,8 @@ class Review(ConfiguredBaseModel):
     source_defects: Optional[list[SourceDefect]] = Field(default=None, description="""Defects in the source database's record that this review has identified, recorded in structured form so they can be reported upstream (to TAIR, GOA, UniProt, GO-CAM and so on). Use it when the error lives in the source record rather than in this review, e.g. an annotation or GO-CAM activity attached to the wrong gene product (\"that gene, not this gene\") or keyed to the wrong reference. The review's own action still says what this repository does with the claim. See docs/source_defects.md.""", json_schema_extra = { "linkml_meta": {'domain_of': ['FunctionalIsoform',
                        'ReferenceReview',
                        'GoCamActivityReview',
-                       'Review']} })
+                       'Review',
+                       'RuleReview']} })
     nd_case: Optional[NoDataCaseEnum] = Field(default=None, description="""For an ND (No biological Data available) row only: why there is no data for this gene product in this aspect. It records which case of the ND taxonomy applies (projects/NO_DATA.md) and determines the expected action. An ND row that follows the evidence-code guideline (no literature on this gene product, in this species, identifies a function in that aspect) is ACCEPT; STALE and ONTOLOGY_BLOCKED are the cases where it is not. TRUE_GAP and EXISTENCE rows should be paired with a BIOLOGY knowledge gap whose dark_aspect matches the ND aspect.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Review']} })
 
 
@@ -6436,6 +6702,7 @@ class PaintLoss(ConfiguredBaseModel):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     date: Optional[str] = Field(default=None, description="""The loss row's date in PAINT IBD.gaf (YYYYMMDD).""", json_schema_extra = { "linkml_meta": {'domain_of': ['PaintLoss', 'RuleReviewCorrection']} })
     agreement: PaintLossAgreementEnum = Field(default=..., description="""Whether this review's evidence supports the loss for this gene.""", json_schema_extra = { "linkml_meta": {'domain_of': ['PaintLoss']} })
@@ -6851,7 +7118,132 @@ class RuleReview(ConfiguredBaseModel):
                        'GOSpecificityAssessment',
                        'TaxonomicScopeAssessment',
                        'PredictionAssessment']} })
+    biological_meaning: Optional[BiologicalMeaningAssessment] = Field(default=None, description="""Whether the rule is a sensible biological statement: do its condition sets pick out recognisable biological units, and is the consequent the most informative true statement about them? This is judged separately from accuracy (annotation_assessments): a rule can be true for every protein it matches and still say almost nothing.""", json_schema_extra = { "linkml_meta": {'domain_of': ['RuleReview']} })
+    biological_units: Optional[list[BiologicalUnit]] = Field(default=None, description="""The biological units (families, complexes, pathway steps) the condition sets resolve into, each with the most informative term that is true of it. This is the evidence for biological_meaning, and the plan for a SPLIT.""", json_schema_extra = { "linkml_meta": {'domain_of': ['RuleReview']} })
     corrections: Optional[list[RuleReviewCorrection]] = Field(default=None, description="""Claims an earlier version of this review made that a later check showed to be wrong, each with the evidence that refuted it. The wrong claim is removed from the review's prose and recorded here, so that review errors stay countable and can become test cases.""", json_schema_extra = { "linkml_meta": {'domain_of': ['RuleReview']} })
+    source_defects: Optional[list[SourceDefect]] = Field(default=None, description="""Defects found, while reviewing the rule, in an annotation record the review cites as a receipt (for example a curated GOA row whose reference looks mis-keyed), in reportable structured form. Set `record` to the row (subject, term, evidence code, reference). A defect of the rule itself is the review's verdict, not a source defect. See docs/source_defects.md.""", json_schema_extra = { "linkml_meta": {'domain_of': ['FunctionalIsoform',
+                       'ReferenceReview',
+                       'GoCamActivityReview',
+                       'Review',
+                       'RuleReview']} })
+
+
+class BiologicalMeaningAssessment(ConfiguredBaseModel):
+    """
+    Rule-level judgement of biological meaning, with the measurements it rests on.
+    """
+    linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://ai4curation.io/ai-gene-review'})
+
+    assessment: RuleMeaningEnum = Field(default=..., description="""The judgement""", json_schema_extra = { "linkml_meta": {'domain_of': ['BiologicalMeaningAssessment',
+                       'RuleAnnotationAssessment',
+                       'ParsimonyAssessment',
+                       'LiteratureSupportAssessment',
+                       'ConditionOverlapAssessment',
+                       'GOSpecificityAssessment',
+                       'TaxonomicScopeAssessment',
+                       'PredictionAssessment']} })
+    notes: Optional[str] = Field(default=None, description="""Reasoning, naming the units and terms in biological_units""", json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
+                       'Descriptor',
+                       'ComplexUnit',
+                       'ModuleReview',
+                       'ExecutableModel',
+                       'ModuleNode',
+                       'Conformance',
+                       'ModulePart',
+                       'ModuleVariantSet',
+                       'ModuleAnnoton',
+                       'GoCamAssociation',
+                       'Decomposition',
+                       'ModuleAssociation',
+                       'GoCamReview',
+                       'GoCamActivityReview',
+                       'ParticipantSelector',
+                       'ModuleContext',
+                       'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
+                       'RuleConditionSet',
+                       'RuleAnnotationAssessment',
+                       'CuratedRule',
+                       'CuratedRuleConditionSet',
+                       'CuratedRuleCondition',
+                       'ReplacedAnnotationSource',
+                       'CuratedRuleValidationRun',
+                       'ParsimonyAssessment',
+                       'LiteratureSupportAssessment',
+                       'ConditionOverlapAssessment',
+                       'GOSpecificityAssessment',
+                       'TaxonomicScopeAssessment']} })
+    consequent_descendant_count: Optional[int] = Field(default=None, description="""Number of is_a/part_of descendants of the consequent GO term, as a measure of how general it is (projects/ARBA_REVIEW/rule_redundancy.tsv go_descendants, or QuickGO). The project treats more than 200 as very general.""", ge=0, json_schema_extra = { "linkml_meta": {'domain_of': ['BiologicalMeaningAssessment']} })
+    sets_covered_by_more_specific_rule: Optional[int] = Field(default=None, description="""Number of this rule's condition sets that a rule asserting a more specific term also matches (rule_redundancy.tsv covered_sets). UniProt keeps only the most specific ARBA term on a protein, so a covered set emits nothing.""", ge=0, json_schema_extra = { "linkml_meta": {'domain_of': ['BiologicalMeaningAssessment']} })
+    covering_terms: Optional[list[str]] = Field(default=None, description="""GO ids of the more specific terms that cover sets of this rule""", json_schema_extra = { "linkml_meta": {'domain_of': ['BiologicalMeaningAssessment']} })
+    sets_examined_for_meaning: Optional[int] = Field(default=None, description="""How many condition sets were assigned to a biological unit. When this is less than the rule's set count, the judgement is from a sample and notes must say how the sample was taken.""", ge=0, json_schema_extra = { "linkml_meta": {'domain_of': ['BiologicalMeaningAssessment']} })
+
+
+class BiologicalUnit(ConfiguredBaseModel):
+    """
+    A recognisable biological unit that one or more condition sets select, with the most informative GO term that is true of it.
+    """
+    linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://ai4curation.io/ai-gene-review'})
+
+    name: str = Field(default=..., description="""Name of the unit (e.g. \"Dicer\", \"ESCRT-III\", \"PI synthase\")""", json_schema_extra = { "linkml_meta": {'domain_of': ['AlternativeProduct', 'FunctionalIsoform', 'BiologicalUnit']} })
+    unit_kind: Optional[BiologicalUnitKindEnum] = Field(default=None, description="""What kind of unit it is""", json_schema_extra = { "linkml_meta": {'domain_of': ['BiologicalUnit']} })
+    condition_sets: Optional[list[int]] = Field(default=None, description="""Numbers of the condition sets that select this unit""", json_schema_extra = { "linkml_meta": {'domain_of': ['BiologicalUnit', 'EmbeddedRule', 'CuratedRule']} })
+    example_proteins: Optional[list[str]] = Field(default=None, description="""UniProt accessions of members that match those sets""", json_schema_extra = { "linkml_meta": {'domain_of': ['BiologicalUnit']} })
+    most_informative_term_id: Optional[str] = Field(default=None, description="""GO id of the most informative term that curated annotation supports for this unit, in the same aspect as the rule's consequent""", json_schema_extra = { "linkml_meta": {'domain_of': ['BiologicalUnit']} })
+    most_informative_term_label: Optional[str] = Field(default=None, description="""Official label of that term (checked against the label cache)""", json_schema_extra = { "linkml_meta": {'domain_of': ['BiologicalUnit']} })
+    term_relation: Optional[UnitTermRelationEnum] = Field(default=None, description="""How that term relates to the rule's consequent""", json_schema_extra = { "linkml_meta": {'domain_of': ['BiologicalUnit']} })
+    evidence: Optional[list[str]] = Field(default=None, description="""Checkable facts: accession, GO id, evidence code and reference for the curated annotation that supports the term on a member""", json_schema_extra = { "linkml_meta": {'domain_of': ['ReferenceProteomeAssessment',
+                       'AlternativeRecord',
+                       'Descriptor',
+                       'ComplexUnit',
+                       'ModuleReview',
+                       'ExecutableModel',
+                       'ModelScenario',
+                       'ModuleNode',
+                       'ModulePart',
+                       'ModuleVariantSet',
+                       'ModuleAnnoton',
+                       'GoCamAssociation',
+                       'GoCamActivityReview',
+                       'ParticipantSelector',
+                       'ModuleContext',
+                       'ModuleConnection',
+                       'PaintLoss',
+                       'BiologicalUnit',
+                       'RuleReviewCorrection']} })
+    notes: Optional[str] = Field(default=None, description="""Anything else, e.g. why no better term exists""", json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
+                       'Descriptor',
+                       'ComplexUnit',
+                       'ModuleReview',
+                       'ExecutableModel',
+                       'ModuleNode',
+                       'Conformance',
+                       'ModulePart',
+                       'ModuleVariantSet',
+                       'ModuleAnnoton',
+                       'GoCamAssociation',
+                       'Decomposition',
+                       'ModuleAssociation',
+                       'GoCamReview',
+                       'GoCamActivityReview',
+                       'ParticipantSelector',
+                       'ModuleContext',
+                       'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
+                       'RuleConditionSet',
+                       'RuleAnnotationAssessment',
+                       'CuratedRule',
+                       'CuratedRuleConditionSet',
+                       'CuratedRuleCondition',
+                       'ReplacedAnnotationSource',
+                       'CuratedRuleValidationRun',
+                       'ParsimonyAssessment',
+                       'LiteratureSupportAssessment',
+                       'ConditionOverlapAssessment',
+                       'GOSpecificityAssessment',
+                       'TaxonomicScopeAssessment']} })
 
 
 class RuleReviewCorrection(ConfiguredBaseModel):
@@ -6881,6 +7273,7 @@ class RuleReviewCorrection(ConfiguredBaseModel):
                        'ModuleContext',
                        'ModuleConnection',
                        'PaintLoss',
+                       'BiologicalUnit',
                        'RuleReviewCorrection']} })
     supported_by: Optional[list[SupportingTextInReference]] = Field(default=None, description="""Supporting text from literature or files""", json_schema_extra = { "linkml_meta": {'domain_of': ['AlternativeRecordEvidence',
                        'GeneModelIssue',
@@ -6909,7 +7302,7 @@ class EmbeddedRule(ConfiguredBaseModel):
     linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://ai4curation.io/ai-gene-review'})
 
     rule_id: str = Field(default=..., description="""Original rule ID (e.g., ARBA00026249, UR000000070)""", json_schema_extra = { "linkml_meta": {'domain_of': ['EmbeddedRule']} })
-    condition_sets: list[RuleConditionSet] = Field(default=..., description="""List of condition sets (OR-ed together). Each condition set is a conjunction (AND) of conditions. The rule fires if ANY condition set matches.""", json_schema_extra = { "linkml_meta": {'domain_of': ['EmbeddedRule', 'CuratedRule']} })
+    condition_sets: list[RuleConditionSet] = Field(default=..., description="""List of condition sets (OR-ed together). Each condition set is a conjunction (AND) of conditions. The rule fires if ANY condition set matches.""", json_schema_extra = { "linkml_meta": {'domain_of': ['BiologicalUnit', 'EmbeddedRule', 'CuratedRule']} })
     go_annotations: Optional[list[RuleGOAnnotation]] = Field(default=None, description="""GO terms assigned by this rule""", json_schema_extra = { "linkml_meta": {'domain_of': ['EmbeddedRule', 'CuratedRule']} })
     protein_name_annotations: Optional[list[RuleProteinNameAnnotation]] = Field(default=None, description="""Protein names and EC numbers assigned by this rule (UniProt proteinDescription consequents). Naming rules produce no GO rows directly, but a wrong name or EC number can propagate into GO via EC2GO and into downstream curation.""", json_schema_extra = { "linkml_meta": {'domain_of': ['EmbeddedRule', 'CuratedRule']} })
     catalytic_activity_annotations: Optional[list[RuleCatalyticActivityAnnotation]] = Field(default=None, description="""Catalytic activity statements (Rhea reactions) assigned by this rule.""", json_schema_extra = { "linkml_meta": {'domain_of': ['EmbeddedRule', 'CuratedRule']} })
@@ -6950,6 +7343,8 @@ class RuleConditionSet(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -6962,6 +7357,11 @@ class RuleConditionSet(ConfiguredBaseModel):
                        'ConditionOverlapAssessment',
                        'GOSpecificityAssessment',
                        'TaxonomicScopeAssessment']} })
+    uniprot_query: Optional[str] = Field(default=None, description="""UniProtKB query equivalent to this condition set""", json_schema_extra = { "linkml_meta": {'domain_of': ['RuleConditionSet', 'CuratedRuleValidationRun']} })
+    uniprot_release: Optional[str] = Field(default=None, description="""UniProtKB release the counts below were taken from (e.g. 2026_04)""", json_schema_extra = { "linkml_meta": {'domain_of': ['RuleConditionSet']} })
+    matched_count: Optional[int] = Field(default=None, description="""UniProtKB entries matching the set""", ge=0, json_schema_extra = { "linkml_meta": {'domain_of': ['RuleConditionSet', 'CuratedRuleValidationRun']} })
+    reviewed_matched_count: Optional[int] = Field(default=None, description="""Reviewed (Swiss-Prot) entries matching the set""", ge=0, json_schema_extra = { "linkml_meta": {'domain_of': ['RuleConditionSet']} })
+    reviewed_supported_count: Optional[int] = Field(default=None, description="""Reviewed matches that carry the consequent, or a descendant, on evidence other than this rule (not IEA GO_REF:0000117)""", ge=0, json_schema_extra = { "linkml_meta": {'domain_of': ['RuleConditionSet']} })
     pairwise_overlap: Optional[list[PairwiseOverlap]] = Field(default=None, description="""Pairwise overlap statistics for domain conditions in this set. Only computed for InterPro, FunFam, PANTHER conditions. Provides set difference metrics (uniqueness) and Jaccard similarity.""", json_schema_extra = { "linkml_meta": {'domain_of': ['RuleConditionSet']} })
 
 
@@ -7061,7 +7461,8 @@ class RuleAnnotationAssessment(ConfiguredBaseModel):
                        'RuleAnnotationAssessment',
                        'CuratedRuleCondition',
                        'RuleReviewEntry']} })
-    assessment: RuleAnnotationAssessmentEnum = Field(default=..., description="""Whether the consequent is correct for the matched proteins""", json_schema_extra = { "linkml_meta": {'domain_of': ['RuleAnnotationAssessment',
+    assessment: RuleAnnotationAssessmentEnum = Field(default=..., description="""Whether the consequent is correct for the matched proteins""", json_schema_extra = { "linkml_meta": {'domain_of': ['BiologicalMeaningAssessment',
+                       'RuleAnnotationAssessment',
                        'ParsimonyAssessment',
                        'LiteratureSupportAssessment',
                        'ConditionOverlapAssessment',
@@ -7071,7 +7472,8 @@ class RuleAnnotationAssessment(ConfiguredBaseModel):
     matched_protein_count: Optional[int] = Field(default=None, description="""Number of proteins the rule annotates with this consequent""", ge=0, json_schema_extra = { "linkml_meta": {'domain_of': ['RuleAnnotationAssessment']} })
     incorrect_protein_count: Optional[int] = Field(default=None, description="""Number of those proteins for which the consequent is judged incorrect (state how this was determined in notes)""", ge=0, json_schema_extra = { "linkml_meta": {'domain_of': ['RuleAnnotationAssessment']} })
     correct_examples: Optional[list[str]] = Field(default=None, description="""UniProt accessions for which the consequent is correct""", json_schema_extra = { "linkml_meta": {'domain_of': ['RuleAnnotationAssessment']} })
-    incorrect_examples: Optional[list[str]] = Field(default=None, description="""UniProt accessions for which the consequent is incorrect""", json_schema_extra = { "linkml_meta": {'domain_of': ['RuleAnnotationAssessment']} })
+    incorrect_examples: Optional[list[str]] = Field(default=None, description="""UniProt accessions that carry the consequent from this rule and for which it is incorrect. A protein that only matches the conditions goes in would_match_examples.""", json_schema_extra = { "linkml_meta": {'domain_of': ['RuleAnnotationAssessment']} })
+    would_match_examples: Optional[list[str]] = Field(default=None, description="""UniProt accessions that match the rule's conditions and should not carry the consequent, but that the rule does not annotate (typically reviewed entries). They show what the rule does to unreviewed relatives; they are weaker evidence than incorrect_examples.""", json_schema_extra = { "linkml_meta": {'domain_of': ['RuleAnnotationAssessment']} })
     consequent_obsolete: Optional[bool] = Field(default=None, description="""True when the consequent itself no longer exists (an obsolete GO term). This is a ground for DEPRECATE that needs no wrongly annotated protein; the online receipt check confirms it against GO.""", json_schema_extra = { "linkml_meta": {'domain_of': ['RuleAnnotationAssessment']} })
     gene_reviews: Optional[list[str]] = Field(default=None, description="""Paths of gene reviews in this repository that document the problem (e.g., genes/METS5/Msed_1700/Msed_1700-ai-review.yaml)""", json_schema_extra = { "linkml_meta": {'domain_of': ['RuleAnnotationAssessment', 'CuratedRule']} })
     discriminating_features: Optional[list[str]] = Field(default=None, description="""Signatures that separate correct from incorrect matches and could be added as rule conditions (e.g., CDD:cd23940)""", json_schema_extra = { "linkml_meta": {'domain_of': ['RuleAnnotationAssessment']} })
@@ -7093,6 +7495,8 @@ class RuleAnnotationAssessment(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -7197,7 +7601,7 @@ class CuratedRule(ConfiguredBaseModel):
                        'RuleReview',
                        'CuratedRule',
                        'PredictionReview']} })
-    condition_sets: list[CuratedRuleConditionSet] = Field(default=..., description="""Condition sets, OR-ed together""", json_schema_extra = { "linkml_meta": {'domain_of': ['EmbeddedRule', 'CuratedRule']} })
+    condition_sets: list[CuratedRuleConditionSet] = Field(default=..., description="""Condition sets, OR-ed together""", json_schema_extra = { "linkml_meta": {'domain_of': ['BiologicalUnit', 'EmbeddedRule', 'CuratedRule']} })
     go_annotations: Optional[list[RuleGOAnnotation]] = Field(default=None, description="""GO terms the rule assigns""", json_schema_extra = { "linkml_meta": {'domain_of': ['EmbeddedRule', 'CuratedRule']} })
     protein_name_annotations: Optional[list[RuleProteinNameAnnotation]] = Field(default=None, description="""Protein names and EC numbers the rule assigns""", json_schema_extra = { "linkml_meta": {'domain_of': ['EmbeddedRule', 'CuratedRule']} })
     catalytic_activity_annotations: Optional[list[RuleCatalyticActivityAnnotation]] = Field(default=None, description="""Catalytic activities the rule assigns""", json_schema_extra = { "linkml_meta": {'domain_of': ['EmbeddedRule', 'CuratedRule']} })
@@ -7222,6 +7626,8 @@ class CuratedRule(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -7293,6 +7699,8 @@ class CuratedRuleConditionSet(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -7346,6 +7754,8 @@ class CuratedRuleCondition(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -7388,6 +7798,8 @@ class ReplacedAnnotationSource(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -7409,8 +7821,8 @@ class CuratedRuleValidationRun(ConfiguredBaseModel):
     linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://ai4curation.io/ai-gene-review'})
 
     run_date: str = Field(default=..., description="""Date of the run (YYYY-MM-DD)""", json_schema_extra = { "linkml_meta": {'domain_of': ['CuratedRuleValidationRun']} })
-    uniprot_query: Optional[str] = Field(default=None, description="""The UniProt query equivalent to the rule's sequence and taxon conditions""", json_schema_extra = { "linkml_meta": {'domain_of': ['CuratedRuleValidationRun']} })
-    matched_count: Optional[int] = Field(default=None, description="""UniProtKB entries the rule matches (module conditions not applied)""", ge=0, json_schema_extra = { "linkml_meta": {'domain_of': ['CuratedRuleValidationRun']} })
+    uniprot_query: Optional[str] = Field(default=None, description="""The UniProt query equivalent to the rule's sequence and taxon conditions""", json_schema_extra = { "linkml_meta": {'domain_of': ['RuleConditionSet', 'CuratedRuleValidationRun']} })
+    matched_count: Optional[int] = Field(default=None, description="""UniProtKB entries the rule matches (module conditions not applied)""", ge=0, json_schema_extra = { "linkml_meta": {'domain_of': ['RuleConditionSet', 'CuratedRuleValidationRun']} })
     replaced_source_count: Optional[int] = Field(default=None, description="""UniProtKB entries the replaced source covers""", ge=0, json_schema_extra = { "linkml_meta": {'domain_of': ['CuratedRuleValidationRun']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -7430,6 +7842,8 @@ class CuratedRuleValidationRun(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -7558,7 +7972,8 @@ class ParsimonyAssessment(ConfiguredBaseModel):
     """
     linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://ai4curation.io/ai-gene-review'})
 
-    assessment: ParsimonyEnum = Field(default=..., description="""Parsimony assessment value""", json_schema_extra = { "linkml_meta": {'domain_of': ['RuleAnnotationAssessment',
+    assessment: ParsimonyEnum = Field(default=..., description="""Parsimony assessment value""", json_schema_extra = { "linkml_meta": {'domain_of': ['BiologicalMeaningAssessment',
+                       'RuleAnnotationAssessment',
                        'ParsimonyAssessment',
                        'LiteratureSupportAssessment',
                        'ConditionOverlapAssessment',
@@ -7583,6 +7998,8 @@ class ParsimonyAssessment(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -7621,7 +8038,8 @@ class LiteratureSupportAssessment(ConfiguredBaseModel):
     """
     linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://ai4curation.io/ai-gene-review'})
 
-    assessment: LiteratureSupportEnum = Field(default=..., description="""Level of literature support""", json_schema_extra = { "linkml_meta": {'domain_of': ['RuleAnnotationAssessment',
+    assessment: LiteratureSupportEnum = Field(default=..., description="""Level of literature support""", json_schema_extra = { "linkml_meta": {'domain_of': ['BiologicalMeaningAssessment',
+                       'RuleAnnotationAssessment',
                        'ParsimonyAssessment',
                        'LiteratureSupportAssessment',
                        'ConditionOverlapAssessment',
@@ -7646,6 +8064,8 @@ class LiteratureSupportAssessment(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -7684,7 +8104,8 @@ class ConditionOverlapAssessment(ConfiguredBaseModel):
     """
     linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://ai4curation.io/ai-gene-review'})
 
-    assessment: OverlapEnum = Field(default=..., description="""Overlap assessment value""", json_schema_extra = { "linkml_meta": {'domain_of': ['RuleAnnotationAssessment',
+    assessment: OverlapEnum = Field(default=..., description="""Overlap assessment value""", json_schema_extra = { "linkml_meta": {'domain_of': ['BiologicalMeaningAssessment',
+                       'RuleAnnotationAssessment',
                        'ParsimonyAssessment',
                        'LiteratureSupportAssessment',
                        'ConditionOverlapAssessment',
@@ -7709,6 +8130,8 @@ class ConditionOverlapAssessment(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -7747,7 +8170,8 @@ class GOSpecificityAssessment(ConfiguredBaseModel):
     """
     linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://ai4curation.io/ai-gene-review'})
 
-    assessment: SpecificityEnum = Field(default=..., description="""Specificity assessment value""", json_schema_extra = { "linkml_meta": {'domain_of': ['RuleAnnotationAssessment',
+    assessment: SpecificityEnum = Field(default=..., description="""Specificity assessment value""", json_schema_extra = { "linkml_meta": {'domain_of': ['BiologicalMeaningAssessment',
+                       'RuleAnnotationAssessment',
                        'ParsimonyAssessment',
                        'LiteratureSupportAssessment',
                        'ConditionOverlapAssessment',
@@ -7772,6 +8196,8 @@ class GOSpecificityAssessment(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -7810,7 +8236,8 @@ class TaxonomicScopeAssessment(ConfiguredBaseModel):
     """
     linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://ai4curation.io/ai-gene-review'})
 
-    assessment: TaxonomicScopeEnum = Field(default=..., description="""Taxonomic scope assessment value""", json_schema_extra = { "linkml_meta": {'domain_of': ['RuleAnnotationAssessment',
+    assessment: TaxonomicScopeEnum = Field(default=..., description="""Taxonomic scope assessment value""", json_schema_extra = { "linkml_meta": {'domain_of': ['BiologicalMeaningAssessment',
+                       'RuleAnnotationAssessment',
                        'ParsimonyAssessment',
                        'LiteratureSupportAssessment',
                        'ConditionOverlapAssessment',
@@ -7835,6 +8262,8 @@ class TaxonomicScopeAssessment(ConfiguredBaseModel):
                        'ParticipantSelector',
                        'ModuleContext',
                        'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
                        'RuleConditionSet',
                        'RuleAnnotationAssessment',
                        'CuratedRule',
@@ -7969,7 +8398,8 @@ class PredictionAssessment(ConfiguredBaseModel):
     """
     linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://ai4curation.io/ai-gene-review'})
 
-    assessment: PredictionAssessmentEnum = Field(default=..., description="""Assessment category for this prediction""", json_schema_extra = { "linkml_meta": {'domain_of': ['RuleAnnotationAssessment',
+    assessment: PredictionAssessmentEnum = Field(default=..., description="""Assessment category for this prediction""", json_schema_extra = { "linkml_meta": {'domain_of': ['BiologicalMeaningAssessment',
+                       'RuleAnnotationAssessment',
                        'ParsimonyAssessment',
                        'LiteratureSupportAssessment',
                        'ConditionOverlapAssessment',
@@ -8076,6 +8506,8 @@ KnowledgeGap.model_rebuild()
 Experiment.model_rebuild()
 Question.model_rebuild()
 RuleReview.model_rebuild()
+BiologicalMeaningAssessment.model_rebuild()
+BiologicalUnit.model_rebuild()
 RuleReviewCorrection.model_rebuild()
 EmbeddedRule.model_rebuild()
 RuleConditionSet.model_rebuild()

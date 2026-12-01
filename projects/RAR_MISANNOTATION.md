@@ -7,6 +7,7 @@ collections: [HOMOLOGY_PROPAGATION]
 species: [ARATH, worm, DROME, mouse, human, CHICK]
 autolink_exclude: [ddl]
 genes: [At3g08840, KDTA, cec-10, npp-20, CG3226, Gprc5c, BTBD3, LPXA, LPXB, LPXK, LPXD1, LPXD2, LPXC1, LPXC2, LPXC3, LPXC4, LPXC5]
+index_group: CROSS_CUTTING
 ---
 
 # Re-examining the RAR misannotation study (Wei et al. 2020)
@@ -250,8 +251,161 @@ TPV-004, the npp-20 MODIFY, and TPV-008 with CR-0006.
 Verdicts are in [rar_rerun_triage.yaml](RAR_MISANNOTATION/data/rar_rerun_triage.yaml). They are
 first-pass: they rest on curated UniProt function text, term definitions and constraints, not on
 reading each paper. Where a verdict rests on a cached paper or UniProt record, the file quotes it
-verbatim, so `just validate-quotes` checks it. Plant-, animal- and fungus-flagged candidates (about 1,040 kingdom-level
-terms) are not triaged yet.
+verbatim, so `just validate-quotes` checks it. Plant- and animal-flagged candidates are
+screened in the next section; the fungus-flagged ones are not yet.
+
+### Plant and animal candidates (2026-11-11)
+
+All 958 kingdom-level candidates flagged in plants (604) or animals (354) have a first-pass
+verdict in
+[rar_rerun_triage_plant_animal.yaml](RAR_MISANNOTATION/data/rar_rerun_triage_plant_animal.yaml).
+They were screened in five groups, by lineage and by evidence type: plant IBA, plant inferred,
+plant experimental, animal inferred and animal experimental. A merge step checked that every
+term is covered and that every proposed replacement is a live GO term (109 ids); `quote_check`
+verifies all 39 quotes.
+
+| Verdict | Entries |
+|---|---|
+| Annotation wrong | 139 |
+| Rare but right (flag fails) | 363 |
+| Experimental, deferred to the curator | 379 |
+| Right but too general | 36 |
+| Constraint looks too narrow | 4 |
+| Uncertain | 66 |
+
+Experimental rows are not overruled on first-pass evidence. They are called wrong only when
+the term's definition or GO taxon constraint excludes the lineage, which makes the error a term
+choice. Otherwise they are deferred to the curator, who read the full text.
+
+Most flags fail. The flag measures curation density as often as error, as in the first round:
+- plant metabolic enzymes look rare because bacteria dominate the denominator;
+- conserved eukaryotic machinery looks rare in plants because plants are under-curated;
+- many animal flags are real enzymology that is rare in animals, such as the nematode
+  glyoxylate cycle, phytochelatin synthase and insect trehalose metabolism.
+
+The 139 errors fall into a few kinds:
+
+- **PAINT nodes placed above a lineage that lacks the function (IBA).** Examples:
+  - GATOR2 (SEACAT) complex terms on plant SEH1 and SEC13. Neither Arabidopsis nor
+    *Selaginella* has a member of the NPRL2, WDR24 or MIOS families.
+  - TNF signalling on COMMD proteins, and Wnt signalling on cereblon.
+  - Centrosome, polytene chromosome and myosin filament terms on plant proteins.
+  - Calcium-dependent protein binding from a node seeded only by vertebrate S100 proteins.
+  - In animals, yeast polarisome locations on fly CG6108.
+- **Family signatures and rules that over-reach (IEA).** Examples:
+  - InterPro2GO: Deltex to Notch signalling and HMMR to hyaluronic acid binding on plant
+    proteins; plant tetraspanins to auxin signalling on TSPAN13; yeast Inp1 to peroxisome
+    inheritance on worm spartin.
+  - UniRules wrong for every protein they match: any RCK_C domain to potassium channel
+    regulator activity, and a rule pooling mammalian PEMT with plant PLMT.
+  - GO's SL-0038 mapping, which sends every plasmodesmal protein to anchoring junction.
+- **Rat (RGD) rows that misread their papers, then copied to mouse by ISO.** Examples:
+  - Pon3 to phenylacetate catabolism; the paper measured phenyl acetate esterase activity.
+  - Txnrd1 to selenate reductase; the paper is about selenite.
+  - Dgat1 to poly-hydroxybutyrate biosynthesis; the paper reports raised beta-hydroxybutyrate.
+- **Term-choice slips on curated rows.** Examples:
+  - "Cytokine" for "cytokinin" (FLZ17, KNAT3, Psg18).
+  - Seed-coat "endothelium" read as vascular endothelium (MYB56).
+  - CDPK annotated as protein kinase C (CPK32).
+  - MyD88 annotated to the plant term induced systemic resistance.
+  - Older TAS/NAS rows that picked the bacterial version of an enzyme class (NNT, PRDX3,
+    NUDT2, ATP7A/B).
+- **A symbol collision.** Arabidopsis CASP3, a Casparian strip protein, carries an
+  amyloid-beta term transferred by ISS from human caspase-3.
+
+The four too-narrow constraints repeat the first round's cases: glutamate-gated calcium channel
+and plasma membrane repair (both Metazoa-only, but plant GLR3.3 and SYT1 do these), sperm
+axoneme assembly (*Selaginella*), and ionotropic glutamate receptor signalling. One verdict
+disagreed with an existing review. Mouse Acadl's carnitine catabolic process row was kept as
+non-core, but the term means breaking down carnitine itself, which mammals do not do; the
+knockout paper shows only acylcarnitine build-up from blocked beta-oxidation. The Acadl
+review now removes the row, and the two CoA-linked carnitine metabolic process rows that
+rest on the same paper.
+
+### Mapping and rule fixes (2026-11-15)
+
+Six of the triage's errors come from a mapping or rule that is wrong for a whole family or lineage,
+not from one protein. Five are now written up in the repo's formats; the sixth turned out to be a GO
+ontology problem.
+
+| Source | Problem | Record | Proposed fix |
+|---|---|---|---|
+| InterPro2GO IPR039398 (Deltex family) | Notch signaling pathway on 221 non-metazoan rows | [interpro2go.sssom.yaml](INTERPRO/interpro2go.sssom.yaml), broadMatch | Rule [CR-0008](../rules/curated/CR-0008.yaml): IPR039398 AND Metazoa |
+| InterPro2GO IPR026203 (RHAMM family) | Hyaluronic acid binding on about 300 rows in lineages without hyaluronan | interpro2go.sssom.yaml, broadMatch | Rule [CR-0009](../rules/curated/CR-0009.yaml): IPR026203 AND (Vertebrata OR Cephalochordata) |
+| InterPro2GO IPR021006 (Hda2/Hda3) | HDA1 complex on 29 plant rows, mostly MOM1 helicases | interpro2go.sssom.yaml, broadMatch | Rule [CR-0010](../rules/curated/CR-0010.yaml): IPR021006 AND Fungi |
+| UniRule UR000414538 (RCK_C) | Potassium channel regulator terms on about 10,000 DASS transporters and RimK ligases | [UR000414538 review](../rules/unirule/UR000414538/UR000414538-review.yaml), MODIFY | Negative conditions on IPR051679 and IPR004666 |
+| UniRule UR000345849 (PEMT/PLMT) | PE N-methyltransferase activity on 310 plant PLMTs | [UR000345849 review](../rules/unirule/UR000345849/UR000345849-review.yaml), MODIFY | Exclude Viridiplantae from case 2, as case 6 already does |
+| UniProt SL-0038 to GO, and GO itself | Anchoring junction on plant plasmodesmal proteins | This page | See below |
+
+Two of the triage verdicts needed correcting along the way, and the triage file now says so:
+
+- **The PEMT rule is closer to right than the triage said.** It already gives the PE methylation
+  reaction and the PEMT name only outside fungi and plants. Only its GO:0004608 case excludes fungi
+  alone.
+- **Anchoring junction on plasmodesmal proteins is mostly an ontology problem, not a mapping problem.**
+  UniProt's "Cell junction" location (SL-0038) maps to GO:0070161 anchoring junction, where GO:0030054
+  cell junction would be right, but that mapping gives only 8 plant rows. Since 2019-11-20 GO has placed
+  GO:0005911 cell-cell junction under anchoring junction, and plasmodesma and gap junction sit under cell-cell
+  junction. So every plasmodesma annotation implies anchoring junction: 43,286 plant annotations fall
+  under GO:0070161 (QuickGO, 2026-11-15). The definition of anchoring junction, a junction that
+  mechanically attaches a cell and its cytoskeleton to neighbours or matrix, fits neither plasmodesmata
+  nor gap junctions. This should go to GO as an ontology question rather than as a mapping fix.
+
+### Fungus, vertebrate and invertebrate candidates (2026-11-21)
+
+The remaining 361 candidates now have first-pass verdicts in
+[rar_rerun_triage_fungus_vertebrate.yaml](RAR_MISANNOTATION/data/rar_rerun_triage_fungus_vertebrate.yaml):
+the 81 kingdom-level terms flagged in fungi, and the 280 phylum-level terms flagged in vertebrates
+(129) or invertebrates (151). They were screened in five groups: fungi, then vertebrates and
+invertebrates each split into inferred and experimental rows. The merge checked coverage, that
+each group's summary counts match its entries, and that all 35 proposed replacements are live GO
+terms; `quote_check` verifies all 23 quotes.
+
+| Verdict | Entries |
+|---|---|
+| Annotation wrong | 64 |
+| Rare but right (flag fails) | 113 |
+| Experimental, deferred to the curator | 162 |
+| Right but too general | 15 |
+| Constraint looks too narrow | 2 |
+| Uncertain | 24 |
+
+The pattern is the one seen in plants and animals. Most flags measure curation density, and
+the errors are mostly lineage-specific biology carried across by a deep PAINT node, a mapping or
+an ortholog transfer:
+
+- **Fungi (20 wrong).** Examples:
+  - PI3K/PKB signalling on the TORC2 subunit Tsc11.
+  - Circadian regulation on photolyase.
+  - Calcium-dependent kinase activity on Nnk1, which has no EF-hand.
+  - Centriole and apical plasma membrane terms.
+  - NF-kappaB regulation from an InterPro mapping.
+  - Excinuclease ABC on UTP20.
+  - Stress fiber from an ARBA location rule.
+  - Animal developmental terms on *Candida* proteins.
+  - Midbody abscission on yeast Vps4. ComplexPortal copied it from a paper on human ESCRT.
+- **Vertebrates (12 wrong).**
+  - Drosophila structures carried by PAINT: polytene chromosome on KMT5A, and larval heart
+    development on a chicken reverse-transcriptase ORF that shares a PANTHER family with
+    Pericardin.
+  - Term slips on curated rows: hypertonic sucrose used to block endocytosis, coded as response
+    to sucrose (CALCRL); sperm DNA decondensation on spermatid TNP1; contractile ring contraction
+    on VPS4A.
+  - A probable TRIM10/TRIM15 swap from a paper on HERF1, recorded as a check.
+- **Invertebrates (32 wrong).**
+  - Vertebrate immune, blood and connective-tissue biology on fly and worm proteins: interferon,
+    T cell receptor, inflammasome, cartilage, elastic fiber, melanosome, endothelial barrier,
+    zona pellucida, keratin desmosome.
+  - Wrong components on curated rows: troponin I as tropomyosin, and the PP2A catalytic subunit
+    as a phosphatase regulator.
+  - Three IBAs where the invertebrate protein is documented to differ: fly Cep97 promotes
+    ciliogenesis, *C. elegans* makes no hyaluronan, and USP has no high-affinity retinoid ligand.
+
+Two existing reviews may need revisiting: the triage disagrees with the SEC61G review's
+KEEP_AS_NON_CORE on Ssh1 translocon complex, and with the ACER1 review's reading of response to
+alkaline pH as a pH optimum. The two questionable constraints are outflow tract morphogenesis
+(Vertebrata only, but Drosophila has a cardiac outflow tract) and cholesterol binding (as in the
+first round).
 
 ## Next steps
 
@@ -262,7 +416,7 @@ terms) are not triaged yet.
 - [x] Write the upstream requests in the repo's structured formats (2026-11-05):
   - Taxon constraints TPV-004 to TPV-007 in [proposed_taxon_constraints.yaml](TAXON_PATHWAY_VARIANCE/proposed_taxon_constraints.yaml): MBF and SBF complexes only in Fungi, S100 protein binding only in Chordata, cerebral cortex development never in Aves. The IRD on PTN000917496 is recorded with TPV-004.
   - InterPro2GO verdicts in [interpro2go.sssom.yaml](INTERPRO/interpro2go.sssom.yaml): narrow IPR037893 → S100 protein binding by taxon, narrow IPR002956 → sevenless binding to the BOSS family, and remove IPR002956 → visual perception (BOSS induces R7 fate but does not perceive light).
-  - Curated replacement rules: CR-0005 (IPR037893 AND Chordata → S100 protein binding) and CR-0006 (IPR002956 AND IPR050726 AND Diptera → sevenless binding, sevenless signaling pathway), in `rules/curated/`. CR-0006 first used Arthropoda; the boss review narrowed it to Diptera on 2026-11-07.
+  - Curated replacement rules: CR-0005 (IPR037893 AND Craniata or Tunicata → S100 protein binding) and CR-0006 (IPR002956 AND IPR050726 AND Diptera → sevenless binding, sevenless signaling pathway), in `rules/curated/`. CR-0006 first used Arthropoda; the boss review narrowed it to Diptera on 2026-11-07.
   - The COPII coat structural-constituent term is a `proposed_new_terms` entry in the npp-20 review.
   - The LPXD1 UniProt disruption-phenotype error is a `source_defects` entry in the LPXD1 review.
 - [x] Taxon constraint TPV-008 (2026-11-07): sevenless binding only in Arthropoda, matching GO's constraint on sevenless signaling pathway. It blocks 195 IPR002956 rows, all 172 vertebrate ones among them. Metazoa, which blocks only the 13 bacterial, fungal and plant rows, is recorded as the fallback in case GO reads the term as covering ROS1.
@@ -271,7 +425,12 @@ terms) are not triaged yet.
 - [x] Gene review: Drosophila boss, the positive control for curated rule CR-0006 (2026-11-07). It accepts both rule consequents on experimental evidence. It also narrowed CR-0006 from Arthropoda to Diptera, since experimental evidence for Boss acting as the Sev ligand is restricted to Drosophila, and no Sevenless-binding BOSS ectodomain has been identified outside Diptera (PMID:42043338); 135 of the 211 arthropod matches were non-dipteran.
 - [x] Review the rest of the Arabidopsis lipid A pathway ourselves (LPXA, LPXB, LPXK, LPXD1-2, LPXC1-5).
 - [x] Rerun RAR on current GOA (2026-11-11): script, candidates and a first-pass triage of the constraint breaks and prokaryote IBA nodes; see [above](#rar-rerun-on-current-goa-2026-11-11).
-- [ ] Triage the plant-, animal- and fungus-flagged RAR candidates (about 1,040 kingdom-level terms), starting with IBA nodes.
+- [x] Triage the plant- and animal-flagged RAR candidates (958 terms, 2026-11-11); see [above](#plant-and-animal-candidates-2026-11-11).
+- [x] Triage the 81 fungus-flagged RAR candidates and the 280 vertebrate-vs-invertebrate candidates (2026-11-21); see [above](#fungus-vertebrate-and-invertebrate-candidates-2026-11-21).
+- [ ] Revisit the SEC61G (Ssh1 translocon complex) and ACER1 (response to alkaline pH) rows that the fungus/vertebrate triage disputes.
+- [x] Turn the family-wide mapping errors into SSSOM rows or curated rules (2026-11-15): three InterPro2GO rows with rules CR-0008 to CR-0010, and reviews of UniRules UR000414538 and UR000345849; see [above](#mapping-and-rule-fixes-2026-11-15).
+- [ ] Raise with GO the placement of cell-cell junction under anchoring junction, which makes every plasmodesma and gap junction annotation imply anchoring junction; also ask UniProt to map SL-0038 to GO:0030054.
+- [x] Revisit the mouse Acadl review's carnitine catabolic process row: now REMOVE (2026-11-11).
 - [ ] For the 14 annotation errors that break a taxon constraint, find out why GO's constraint check did not filter them; for the 5 questionable constraints, check the cited papers and propose TPV entries.
 - [ ] Look at the TreeGrafter prokaryote annotations by PAINT node, since one deep node yields many rows.
 - [ ] Check the archived neXtProt release for how IBA rows were graded.

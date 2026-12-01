@@ -3,6 +3,7 @@ title: "dismech vision disorders aligned with ai-gene-review"
 maturity: IN_PROGRESS
 description: Per-entry check that dismech's Mendelian non-syndromic vision disorders agree with the gene reviews, PANTHER family reviews, modules and GO-CAMs held here
 species: [human]
+index_group: CROSS_CUTTING
 genes: [ABCA4, ABCB6, AIPL1, ARL2BP, ARL6, ATF6, BBS1, BBS2, BBS9, BEST1, CABP4, CACNA1F, CACNA2D4, CAPN5, CEP290, CERKL, CFAP418, CHM, CHMP4B, CHST6, CNGA1, CNGA3, CNGB1, CNGB3, COL2A1, COL4A1, CRB1, CRX, CRYAA, CTNNB1, CYP1B1, CYP4V2, DCN, DHDDS, DNAJC30, EFEMP1, ELOVL4, EYS, FBN1, FBN2, FLVCR1, FOXC1, FOXE3, FTL, FZD4, GNAT1, GNAT2, GNB3, GPR179, GRK1, GRM6, GUCA1A, GUCY2D, IDH3B, IMPDH1, KCNV2, LRIT3, LRP5, MAK, MT-ND1, MT-ND6, NMNAT1, NYX, OAT, OPA1, OPN1LW, OPN1MW, OPN1SW, OPTN, OTX2, PAX6, PDE6A, PDE6B, PDE6C, PDE6G, PDE6H, RD3, RDH12, RDH5, RHO, RLBP1, RP2, RPE65, SAG, SLC24A1, SOX2, TRPM1, TTC8, WT1]
 ---
 
