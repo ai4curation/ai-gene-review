@@ -1,9 +1,8 @@
 # CHS2 Manual Deep Research
 
-Automated Perplexity deep research was not rerun for CHS2 because the provider
-reported itself unavailable during the immediately preceding CANAL/CHS3
-worktree. This manual note records the primary evidence used to review
-C. albicans CHS2.
+Automated Perplexity deep research was attempted for CHS2 on 2026-12-01, but
+`deep-research-client` reported that only `claude_code` was available. This
+manual note records the primary evidence used to review C. albicans CHS2.
 
 ## Primary C. albicans CHS2 evidence
 
@@ -40,8 +39,10 @@ C. albicans CHS2.
   activity and `GO:0006031` chitin biosynthetic process across the broad chitin
   synthase family, with C. albicans CHS2 as a direct experimental seed.
 - PANTHER PTHR22914 node `PTN001115700` asserts `GO:0005886` plasma membrane
-  and `GO:0030428` cell septum across the fungal class I/II clade, again with
-  C. albicans CHS2 as a seed.
+  and `GO:0030428` cell septum across the fungal class I/II clade. C. albicans
+  CHS2 is a direct seed for the cell-septum assertion at that node; the
+  plasma-membrane assertion is propagated to CHS2 from other fungal class I/II
+  chitin synthases.
 - The UniProt record for CHS2 predicts six Phobius transmembrane helices in
   the C-terminal half of the 1009-amino-acid protein, consistent with the
   multipass topology expected for a processive plasma-membrane chitin synthase.

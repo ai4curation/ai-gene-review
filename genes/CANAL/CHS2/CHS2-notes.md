@@ -6,10 +6,11 @@
   activity` rows, two `plasma membrane` rows, three `chitin biosynthetic
   process` rows, one `hexosyltransferase activity` InterPro2GO parent, and two
   `cell septum` rows.
-- Automated Perplexity deep research was not rerun because the same provider
-  reported itself unavailable in the preceding CANAL/CHS3 worktree. Added
-  `CHS2-deep-research-manual.md` from primary C. albicans CHS2 evidence
-  instead.
+- Tried `just deep-research CANAL CHS2 --provider perplexity` on 2026-12-01
+  after adding `templates/` to the sparse checkout; `deep-research-client`
+  reported that `perplexity` was not an available provider in this environment.
+  Kept `CHS2-deep-research-manual.md` as a manual synthesis of the primary
+  C. albicans CHS2 evidence.
 - Reused the local PTHR22914 PAINT cache for the broad chitin-synthase
   activity and chitin-biosynthesis node `PTN001115588` and the fungal
   class I/II plasma-membrane and cell-septum node `PTN001115700`.
@@ -23,8 +24,11 @@
   Lenardon et al.
 - Accepted the plasma-membrane IBA and IEA as synthesis rows. No CHS2-specific
   experiment in the local cache directly resolved the plasma membrane, but the
-  PAINT class I/II node, multipass Phobius topology, and wall-polymerizing
-  activity are concordant.
+  PAINT class I/II node, multipass Phobius topology, Chs2-YFP signal near the
+  cell periphery, and wall-polymerizing activity are concordant.
+- Did not propose a vacuole term for the diffuse Chs2-YFP vacuolar signal in
+  Lenardon et al.; the vacuole is likely a turnover compartment for the tagged
+  allele rather than a site of wall chitin polymerization.
 - Accepted the `cell septum` IBA and IDA from Lenardon et al. by citing the
   yeast-form Chs2-YFP septal signal. The paper did not detect Chs2-YFP in
   hyphae, so the review does not claim direct hyphal septal localization.
