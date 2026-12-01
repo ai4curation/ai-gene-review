@@ -18,10 +18,10 @@ ORF names, not a stable gene symbol.
   foci inside the host erythrocyte
   [PMID:23950716, "PF14_0045-GFP showed mobile foci at the parasite periphery"].
 - The evidence for export is suggestive but weaker than for the confirmed PNEPs
-  in the same paper. PF14_0045 was the only exported candidate truncated for the
-  GFP experiment, and attempts to raise antiserum for endogenous localization
-  had not succeeded [PMID:23950716, "this was the only exported candidate
-  truncated due to size"].
+  in the same paper. The GFP experiment used only bp 1-1506 of the 2895-bp
+  PF14_0045 coding sequence, and attempts to raise antiserum for endogenous
+  localization had not succeeded
+  [PMID:23950716, "PF14_0045 (bp1-1506 of 2895)"].
 - The coiled-coil vaccine-candidate paper cited by UniProt synthesized a
   PF14_0045 peptide, but the cached main text does not map that peptide to a
   Q8IM46-specific localization or molecular activity. I therefore did not use
