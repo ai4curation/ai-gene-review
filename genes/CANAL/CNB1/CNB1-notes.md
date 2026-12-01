@@ -37,9 +37,10 @@
 
 - Accept `GO:0005509`, `GO:0005955`, `GO:0008597`, and `GO:0097720` as core
   calcineurin B molecular and complex/signaling annotations.
-- Refine `GO:0019902` phosphatase binding to `GO:0030346` protein phosphatase
-  2B binding because the PAINT node specifically identifies CNB1 as the
-  calcineurin regulatory subunit.
+- Accept `GO:0019902` phosphatase binding as the conserved interaction between
+  the regulatory Cnb1 subunit and the distinct Cmp1/calcineurin A catalytic
+  phosphatase; `GO:0030346` would describe an external partner binding
+  calcineurin and would be self-referential for CNB1.
 - Keep calcium stress, echinocandin/xenobiotic stress, and hyphal growth as
   non-core downstream phenotypes. The Brand et al. serum/surface hyphal result
   is real but narrow, and Blankenship and Heitman caution at the abstract level
