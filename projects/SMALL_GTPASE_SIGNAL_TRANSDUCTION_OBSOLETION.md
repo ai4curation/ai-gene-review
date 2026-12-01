@@ -1,6 +1,6 @@
 ---
 title: "Small-GTPase Signal Transduction BP - Obsoletion & Rework"
-maturity: SCOPING
+maturity: IN_PROGRESS
 tags: [OBSOLETION]
 species: []
 genes: []
@@ -41,7 +41,7 @@ only as the molecular function plus the biological process being switched.
 
 ## Status
 
-Updated 2026-11-30: the exact-term inventory, local review join, same-gene
+Updated 2026-12-01: the exact-term inventory, local review join, same-gene
 value-loss triage, five focused value-loss audits, and A/B/C policy option
 counts are complete. The remaining owner decision is which policy option to
 take back to GO, especially for GAP/GDI handling.
@@ -167,16 +167,19 @@ already captured elsewhere in the same review.
 The focused follow-up passes pulled out the cases named in the first triage:
 
 - [Only-BP audit](SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION/only_bp.md):
-  1 of 203 local raw GOA genes with a target-branch row had only target-branch
-  BP rows, while the reviewed same-gene table has 7 rows on 3 genes with no
-  retained or proposed non-target BP replacement or coverage.
+  1 of 203 local raw GOA snapshots with a target-branch BP row had only
+  target-branch BP rows; this later BP-only denominator is separate from the
+  198-gene inventory snapshot. The reviewed same-gene table has 7 rows on 3
+  genes with no retained or proposed non-target BP replacement or coverage.
 - [Experimental exact-term audit](SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION/experimental_summary.md):
   932 exact global QuickGO rows use experimental evidence; 122 rows are
   reviewed locally, and 15 remain likely unique after same-gene triage.
 - [GAP/GDI small-GTPase cycle audit](SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION/gap_gdi_cycle.md):
-  47 of 56 bucket-retained GAP/GDI rows are already covered by a downstream
-  BP row or outside-branch replacement, leaving 9 likely-unique rows and 5
-  rows with no kept or proposed non-target BP on the same gene.
+  47 of 56 bucket-retained GAP/GDI rows are already covered by an
+  outside-branch replacement, a sign-compatible downstream BP row, or a
+  sign-flipped downstream row in which GAP/GDI switch inactivation explains the
+  sign. Excluding those 2 sign-flipped Ras GAP rows, as in the policy-options
+  page, leaves 45 covered and 11 likely unique.
 - [Reactome TAS projection audit](SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION/reactome_tas.md):
   105 human TAS rows come from 2 Reactome events; 24 rows are reviewed
   locally, and 5 still carry likely unique switch-process information after
@@ -194,12 +197,14 @@ record consequences rather than deciding among the options:
 - Option A keeps 119 bucket-retained GEF rows in the pathway and puts
   56 GAP/GDI rows in scope for a possible negative-regulation rule; that
   GAP/GDI set needs row-level checks before any mechanical rewrite.
-- Option B leaves the branch available for all 377 bucket-retained existing
-  rows and the 18 current `NEW` target-branch proposals.
-- Option C can use explicit outside-branch replacements for 8 rows and flags
-  292 more rows with likely same-gene downstream candidates, but still needs
-  manual curation for 77 retained rows in the likely-unique buckets, a decision
-  on 18 `NEW` proposals, and resolution of 5 `UNDECIDED` rows.
+- Option B retains or documents `involved_in` for all switch components,
+  leaving the branch available for all 377 bucket-retained existing rows and
+  the 18 current `NEW` target-branch proposals.
+- Option C drops the branch and annotates specific outputs; it can use explicit
+  outside-branch replacements for 8 rows and flags 292 more rows with likely
+  same-gene downstream candidates, but still needs manual curation for 77
+  retained rows in the likely-unique buckets, a decision on 18 `NEW` proposals,
+  and resolution of 5 `UNDECIDED` rows.
 
 ## Draft Comment For go-ontology#20864
 
