@@ -492,9 +492,12 @@ def exposure_records(probes: Iterable[dict]) -> dict[str, list[dict]]:
     return dict(out)
 
 
-#: Measure blocks that need network sources, and the item counts derived from them.
+#: Path markers of measures that need network sources: the item literature
+#: block (gene2pubmed, PubMed), and the target text block (UniProt, UniSave)
+#: with the item count summarise_item derives from it. Target literature is
+#: computed offline from the target's reference date, so it needs no fetch.
 NETWORK_BLOCKS = {
-    "literature": (".literature.", "n_targets_reference_before_baseline"),
+    "literature": ("item.prior_knowledge.literature.",),
     "text": (".text.", "n_targets_in_current_go_lines"),
 }
 
@@ -502,10 +505,12 @@ NETWORK_BLOCKS = {
 def needs_block(paths: Iterable[str], block: str) -> bool:
     """Does any measure path read a network-sourced block, directly or through a derived count?
 
-    >>> needs_block(["item.prior_knowledge.n_targets_reference_before_baseline"], "literature")
+    >>> needs_block(["item.prior_knowledge.n_targets_in_current_go_lines"], "text")
     True
-    >>> needs_block(["target.prior_knowledge.homolog.level"], "text")
+    >>> needs_block(["target.prior_knowledge.literature.before_baseline"], "literature")
     False
+    >>> needs_block(["item.prior_knowledge.literature.cutoffs.n_papers_before_cutoff"], "literature")
+    True
     """
     return any(marker in path for path in paths for marker in NETWORK_BLOCKS[block])
 
@@ -545,7 +550,9 @@ def measure_items(
 
     ``literature`` fetches gene2pubmed links and PubMed dates; ``uniprot``
     reads the current UniProt entry (and UniSave, for labels found in its
-    comments). Both use the context's cache. ``probes`` replaces each item's
+    comments). Both use the context's cache. Turning either off skips the
+    fetch and keeps the recorded item literature or target text measures, so a
+    partial remeasure never deletes them. ``probes`` replaces each item's
     exposure records; when it is None, recorded exposure is kept.
     """
     ctx.prepare_homologs([i["protein"] for i in items])
@@ -556,8 +563,12 @@ def measure_items(
         protein = item["protein"]
         accession = protein.split(":", 1)[1]
         entry = uniprot_entry(accession, ctx.cache) if uniprot else None
+        recorded = item.get("prior_knowledge") or {}
         for target in item["target_annotations"]:
+            old_text = (target.get("prior_knowledge") or {}).get("text")
             measure_target(ctx, protein, target, spec, entry)
+            if not uniprot and old_text:
+                target["prior_knowledge"]["text"] = old_text
         terms = experimental_terms(ctx, protein)
         pk: dict[str, Any] = {
             f"n_experimental_terms_{aspect}": len(terms.get(aspect, ())) for aspect in "FPC"
@@ -567,8 +578,10 @@ def measure_items(
             pk["literature"] = item_literature(
                 pmids.get(accession, []), dates, genes.get(accession, []), spec
             )
+        elif recorded.get("literature"):
+            pk["literature"] = recorded["literature"]
         kept = (
-            (item.get("prior_knowledge") or {}).get("exposure")
+            recorded.get("exposure")
             if exposure is None
             else exposure.get(item["id"])
         )

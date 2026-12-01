@@ -86,8 +86,10 @@ just validate-benchmarks
 committed benchmark without redrawing it, for example after adding identity
 probes, run `just benchmark-measure benchmarks/<id>/<id>.yaml` and then
 `benchmark-check` and `benchmark-score` again. `measure` reads every
-`probes/*.jsonl` beside the benchmark unless `--probes` names other files;
-`--no-probes` clears the recorded exposure. Targets, decoys and
+`probes/*.jsonl` and `probes/*.yaml` file beside the benchmark unless `--probes`
+names other files; with none it keeps the recorded exposure, and `--no-probes`
+clears it. `--no-literature` and `--no-uniprot` skip those fetches and keep the
+recorded measures. Targets, decoys and
 splits are untouched, so predictions and overall scores stay valid.
 
 GO release files and UniProt responses are cached in `.cache/benchmark/`
@@ -256,7 +258,7 @@ convert it and remeasure:
 ```bash
 just benchmark-import benchmarks/<id>/<id>.yaml runs/function.jsonl --from peptalk-function \
     -o benchmarks/<id>/probes/identity-peptalk-<model>.jsonl [--id-map key.yaml]
-just benchmark-measure benchmarks/<id>/<id>.yaml    # reads benchmarks/<id>/probes/*.jsonl
+just benchmark-measure benchmarks/<id>/<id>.yaml    # reads benchmarks/<id>/probes/*.jsonl and *.yaml
 ```
 
 `--id-map` maps opaque probe sequence ids to item ids (a top-level `probes`

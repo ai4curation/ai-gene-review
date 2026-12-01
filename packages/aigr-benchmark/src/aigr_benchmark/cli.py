@@ -121,10 +121,18 @@ def measure_cmd(
         bool, typer.Option("--no-probes", help="Read no probe files and clear recorded exposure.")
     ] = False,
     literature: Annotated[
-        bool, typer.Option(help="Count papers about each protein (NCBI gene2pubmed, PubMed dates).")
+        bool,
+        typer.Option(
+            help="Count papers about each protein (NCBI gene2pubmed, PubMed dates); "
+            "--no-literature keeps the recorded counts."
+        ),
     ] = True,
     uniprot: Annotated[
-        bool, typer.Option(help="Read current UniProt entries and UniSave for the text measure.")
+        bool,
+        typer.Option(
+            help="Read current UniProt entries and UniSave for the text measure; "
+            "--no-uniprot keeps the recorded text measures."
+        ),
     ] = True,
     cache: CacheOpt = DEFAULT_CACHE,
 ) -> None:
@@ -143,7 +151,10 @@ def measure_cmd(
     # No probe files and no --no-probes: keep whatever exposure is recorded.
     records = read_probes(paths) if paths or no_probes else None
     measure_items(ctx, benchmark["spec"], benchmark["items"], literature, uniprot, records)
-    typer.echo(f"read {len(paths)} probe file(s){': ' if paths else ''}{', '.join(map(str, paths))}")
+    if paths:
+        typer.echo(f"read {len(paths)} probe file(s): {', '.join(map(str, paths))}")
+    else:
+        typer.echo("no probe files: exposure cleared" if no_probes else "no probe files: kept recorded exposure")
     benchmark["sources"] = merge_sources(benchmark.get("sources") or [], measure_sources(ctx))
     require_valid(benchmark, "Benchmark", benchmark_file)
     dump_yaml(benchmark, benchmark_file)

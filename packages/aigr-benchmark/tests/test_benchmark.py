@@ -1122,3 +1122,38 @@ def test_filtered_build_scans_sources_for_derived_counts(
     assert knowledge.needs_block([f["measure"] for f in filters], "text")
     benchmark = build.build_goa(spec, ctx, [], tmp_path, tmp_path)
     assert benchmark["items"] == []
+
+
+def test_partial_remeasure_keeps_literature_and_text(ctx: Context, tmp_path: Path) -> None:
+    benchmark = toy_benchmark(ctx, tmp_path)
+    item = benchmark["items"][0]
+    target = item["target_annotations"][0]
+    item["prior_knowledge"]["literature"] = {"source": "s", "n_papers": 7}
+    target["prior_knowledge"]["text"] = {"entry_available": True, "in_current_go_lines": True}
+    knowledge.measure_items(ctx, SPEC, benchmark["items"], literature=False, uniprot=False)
+    assert item["prior_knowledge"]["literature"] == {"source": "s", "n_papers": 7}
+    assert target["prior_knowledge"]["text"]["in_current_go_lines"] is True
+    assert item["prior_knowledge"]["n_targets_in_current_go_lines"] == 1
+
+
+def test_filtered_build_raises_when_the_scan_skips_a_source(
+    ctx: Context, tmp_path: Path, monkeypatch
+) -> None:
+    """The post-finish assertion catches a scan that skipped a source a filter reads."""
+    import aigr_benchmark.build as build
+    import aigr_benchmark.knowledge as knowledge_module
+
+    monkeypatch.setattr(build, "uniprot_records", lambda accessions, cache: {})
+    monkeypatch.setattr(build, "pubmed_dates", lambda pmids, cache: {})
+    monkeypatch.setattr(build, "needs_block", lambda paths, block: False)  # a gating gap
+    monkeypatch.setattr(knowledge_module, "papers", lambda items, cache: ({}, {}, {}))
+    monkeypatch.setattr(
+        knowledge_module,
+        "uniprot_entry",
+        lambda accession, cache: "".join(f"DR   GO; {t};\n" for t in ("GO:0106310", "GO:0004713", "GO:0004672")),
+    )
+    filters = [
+        {"measure": "item.prior_knowledge.n_targets_in_current_go_lines", "operator": "EQUALS", "value": "0"}
+    ]
+    with pytest.raises(ValueError, match="fail them on the full measures"):
+        build.build_goa({**SPEC, "decoys_per_item": 0, "target_filters": filters}, ctx, [], tmp_path, tmp_path)

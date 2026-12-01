@@ -49,8 +49,8 @@ protein's public annotations.
 3. Import it:
    `just benchmark-import benchmarks/<id>/<id>.yaml runs/function-<model>.jsonl --from peptalk-function -o benchmarks/<id>/probes/identity-peptalk-<model>.jsonl [--id-map key.yaml]`.
 4. Remeasure, recheck and rescore: `just benchmark-measure benchmarks/<id>/<id>.yaml`
-   reads every `probes/*.jsonl` beside the benchmark (name files with `--probes`
-   to read others), then `just benchmark-check` and `just benchmark-score` as
+   reads every `probes/*.jsonl` and `probes/*.yaml` beside the benchmark (name
+   files with `--probes` to read others), then `just benchmark-check` and `just benchmark-score` as
    before. Check that the command's "read N probe file(s)" line lists them all.
 5. Report identity recall (EXACT, FAMILY, NONE) on native and shuffled
    sequences, and the score breakdown by `item.prior_knowledge.exposure.identity_recall`.
