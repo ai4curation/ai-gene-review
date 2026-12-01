@@ -36,8 +36,11 @@ apicoplast-encoded RNA rather than DNA. I therefore kept both older apicoplast
 rows and added a conservative `GO:0140899 plastid gene expression` NEW row.
 
 I did not add a molecular-function row. PfHO binds heme and protoporphyrin IX
-weakly, but the catalytic activity is false, and the direct DNA/protein
-interaction needed for apicoplast RNA maintenance remains unresolved.
+modestly in vitro, but the catalytic activity is false, protoporphyrin IX bound
+more tightly than heme in the 2012 assays, and the 2024 heme-sensing model is
+still a hypothesis. I treated the direct DNA/protein interaction needed for
+apicoplast RNA maintenance and the physiologic relevance of tetrapyrrole
+binding as separate unresolved molecular-function gaps.
 
 ## PANTHER candidate
 
