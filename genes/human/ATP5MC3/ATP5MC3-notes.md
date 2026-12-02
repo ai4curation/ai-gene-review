@@ -28,3 +28,12 @@ All functional annotations for ATP5MC1 apply identically to ATP5MC3:
 
 Identical to ATP5MC2 - all functional annotations accepted as for ATP5MC1.
 The three paralogs provide functional redundancy with potential tissue-specific expression regulation.
+
+## UniProt c-ring stoichiometry note
+
+- UniProt P05496 (ATP5MC1) has been updated to state that the mammalian
+  mitochondrial c-ring is a homooctamer, while P48201 (ATP5MC3) still carries
+  the older generic statement that a homomeric c-ring of probably 10 subunits is
+  part of the complex rotary element. The review cites the shared, non-conflicting
+  proton-translocation and F(0)-domain membership sentences from P48201 and uses
+  mammalian structural summaries for the c8 stoichiometry.
