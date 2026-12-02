@@ -15,6 +15,12 @@ IDA row. The exact `GO:0004362` activity is retained because it is
 independently established by the Sarma structure/kinetics paper and by the
 Swiss-Prot catalytic-activity curation.
 
+The old `GO:0006979 response to oxidative stress` ISS row cites Gardner et
+al.'s chromosome sequencing paper. That paper is abstract-only in the local
+cache and covers P. falciparum chromosomes 1, 3-9 and 13, whereas
+`PF3D7_1419800` is on chromosome 14, so this looks like an unresolved blanket
+GeneDB genome-annotation citation rather than verified PfGR evidence.
+
 Kehr et al. directly studied PfGR targeting in live P. falciparum blood-stage
 parasites. They identified a 138 bp N-terminal extension, showed that the
 leader targets GFP to both the parasite cytosol and apicoplast, and then showed
@@ -29,13 +35,13 @@ ATI leads to the dual localization of GR."]. That resolves the older
 | --- | --- | --- |
 | `GO:0004362 glutathione-disulfide reductase (NADPH) activity` | `ACCEPT` | Exact NADPH-dependent GSSG-to-GSH reaction, supported by PfGR structure/kinetics and the UniProt EC/Rhea reaction. |
 | `GO:0005737 cytoplasm` | direct row `MODIFY` to `GO:0005829 cytosol`; UniProtKB-SubCell row `TOO_GENERAL` | The Kehr experiment resolves the cytoplasmic pool to cytosol; the propagated keyword row stops at cytoplasm by construction. |
-| `GO:0006979 response to oxidative stress` | `KEEP_AS_NON_CORE` | Correct antioxidant context, but less direct than GSSG reduction, glutathione metabolism and cell redox homeostasis. |
+| `GO:0006979 response to oxidative stress` | `KEEP_AS_NON_CORE` | Correct antioxidant context, but less direct than GSSG reduction, glutathione metabolism and cell redox homeostasis; the row's broad genome-annotation evidence does not support modifying it to the PAINT child `GO:0034599 cellular response to oxidative stress`. |
 | `GO:0016491 oxidoreductase activity` | `TOO_GENERAL` | Generic class-I oxidoreductase/FAD-binding signatures; the exact GR activity is accepted. |
 | `GO:0016668 oxidoreductase activity, acting on a sulfur group of donors, NAD(P) as acceptor` | `TOO_GENERAL` | Correct parent of the exact GR activity. |
 | `GO:0020011 apicoplast` | `ACCEPT` | Alternative translation initiation creates a leader-bearing apicoplast isoform. |
 | `GO:0045454 cell redox homeostasis` | `ACCEPT` | GSSG reduction maintains the high GSH:GSSG ratio. |
 | `GO:0050660 flavin adenine dinucleotide binding` | `KEEP_AS_NON_CORE` | PfGR is an FAD-dependent flavoenzyme; cofactor binding is subordinate to the exact reductase activity. |
-| `GO:0098869 cellular oxidant detoxification` | `KEEP_AS_NON_CORE` | PfGR supports the glutathione antioxidant system, but the term is a broad downstream context. |
+| `GO:0098869 cellular oxidant detoxification` | `KEEP_AS_NON_CORE` | PfGR indirectly supports the glutathione antioxidant system by regenerating GSH from GSSG, but the term is a broad downstream context rather than a direct oxidant-detoxifying activity. |
 | `GO:0006749 glutathione metabolic process` | `NEW` | GR catalyzes the GSSG-to-GSH recycling step of glutathione metabolism. |
 
 ## PANTHER and PAINT follow-up
