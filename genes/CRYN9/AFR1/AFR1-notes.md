@@ -18,10 +18,9 @@
   states that C. neoformans AFR1 cDNA expression in S. cerevisiae increased
   azole MICs, reduced intracellular tritiated fluconazole, and made
   ATP-dependent fluconazole transport detectable in post-Golgi vesicles.
-- The full text of `PMID:25630649` also localized GFP-tagged C. neoformans and
-  C. gattii Afr1/Afr2/Mdr1 proteins mostly to the S. cerevisiae cell surface;
-  that sentence is used with `full_text_unavailable` because the local PMC
-  fetcher was blocked from caching the body text.
+- UniProt curates `PMID:25630649` as experimental support for Afr1 cell-membrane
+  localization; that stable record was used rather than an uncached full-text
+  GFP-localization paraphrase.
 - `PMID:29378705` is also abstract-only locally. Its abstract is enough to show
   that AFR1 is the major efflux pump in the representative C. neoformans H99 and
   C. gattii R265 strains, because deleting AFR1 sharply reduced resistance to
@@ -36,13 +35,14 @@
 
 ## Review Decisions
 
-- Accept direct and ARBA `GO:0140394` ABC-type azole transporter activity as the
-  core molecular function, with `GO:0045117` as its logical biological-process
-  consequence.
+- Accept direct and ARBA `GO:0140394` ABC-type azole transporter activity as a
+  specific core molecular-function row, add broader xenobiotic and efflux terms
+  for the non-azole substrate range, and keep `GO:0045117` plus `GO:0006855` as
+  the azole and broad-xenobiotic process rows.
 - Accept ATP binding, ATP hydrolysis, generic ABC-type transporter activity, and
   ATPase-coupled transmembrane transporter activity as correct conserved ABC
-  pump properties, while using the exact azole transporter term as the core
-  activity.
+  pump properties, while using exact azole and broader xenobiotic transporter
+  terms to cover the core substrate range.
 - Accept plasma membrane from the Basso et al. localization and the UniProt
   SubCell/ARBA row.
 - Mark `GO:0016020` membrane and `GO:0055085` transmembrane transport as
