@@ -22,8 +22,9 @@ while the lipid-metabolic row was kept as contextual rather than core receptor-a
 
 PMID:15572028 supports a beta-cell role for IRS2, including lower apoptosis in human islets after IRS2 overexpression
 [PMID:15572028, "Overexpression of IRS2 in human islets significantly decreased apoptosis of beta-cells"]. Its insulin
-secretion statement in the cached abstract is from rat islets, so the human IRS2 `GO:0032024` rows remain `UNDECIDED`
-instead of being accepted from cross-species text alone.
+secretion statement in the cached abstract is from rat islets [PMID:15572028, "increased basal and D-glucose-stimulated
+insulin secretion"], so the human IRS2 `GO:0032024` rows are kept as non-core orthology-supported beta-cell outputs rather
+than promoted to core direct human secretion annotations.
 
 Cytosol is no longer a core location. The UniProt IRS2 cytosol statement is by similarity from mouse, and neither the
 Reactome compartments nor the HPA-derived row in the seeded annotations give primary human evidence for exact cytosol
