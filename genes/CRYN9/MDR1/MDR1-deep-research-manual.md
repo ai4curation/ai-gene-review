@@ -25,6 +25,6 @@ susceptibility beyond the afr1 mutant for fluconazole and itraconazole,
 supporting weaker additive Afr2 and Mdr1 roles in triazole efflux. The same
 abstract reports that Nile Red accumulation increased in afr1 mutants of both
 species, while rhodamine 6G accumulation increased specifically in the H99 mdr1
-mutant. This paper supports the native Mdr1 rhodamine phenotype and keeps the
-top-level MDR1 description narrower than AFR1: Mdr1 is a real ABC efflux pump,
-but not the major H99 fluconazole pump under the assayed conditions.
+mutant. This paper supports the native Mdr1 rhodamine phenotype and a narrow
+MDR1 description: Mdr1 is a real ABC efflux pump, but not the major H99
+fluconazole pump under the assayed conditions.

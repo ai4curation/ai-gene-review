@@ -4,8 +4,8 @@
 
 - Current record: UniProt `J9VF33`, FungiDB `CNAG_00796`, Cryptococcus
   neoformans H99.
-- MDR1 was reviewed after AFR1 as another Cryptococcus efflux-pump gene tied to
-  azole and rhodamine resistance.
+- MDR1 was reviewed as a Cryptococcus efflux-pump gene tied to azole and
+  rhodamine resistance.
 - The current GOA record contains no PAINT/IBA rows for CRYN9. The suspicious
   mitochondrial annotations are TreeGrafter IEAs from PTHR43394, not reviewed
   PAINT IBA assertions, and were checked against the local PAINT snapshot
@@ -37,7 +37,9 @@
   rows as the best existing molecular-function term for Mdr1's assayed
   triazole-export activity.
 - Add `GO:0008559` ABC-type xenobiotic transporter activity for the combination
-  of direct azole transport and the H99 rhodamine 6G accumulation phenotype.
+  of direct azole transport and the H99 rhodamine 6G accumulation phenotype;
+  the current GO `is_a` ancestors of `GO:0140394` ABC-type azole transporter
+  activity do not include `GO:0008559`.
 - Add `GO:1990961` xenobiotic detoxification by transmembrane export across the
   plasma membrane for the cell-surface export process, while keeping
   `GO:0045117` azole transmembrane transport from the GO-CAM logical
