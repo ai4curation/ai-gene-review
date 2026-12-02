@@ -38,8 +38,11 @@
   triazole-export activity.
 - Add `GO:0008559` ABC-type xenobiotic transporter activity for the combination
   of direct azole transport and the H99 rhodamine 6G accumulation phenotype;
-  the current GO `is_a` ancestors of `GO:0140394` ABC-type azole transporter
-  activity do not include `GO:0008559`.
+  a 2026-12-02 QuickGO
+  `GET /ontology/go/terms/GO:0140394/ancestors?relations=is_a` returned
+  `GO:0015399`, `GO:0042626`, `GO:0140394`, `GO:0022857`, `GO:0140359`,
+  `GO:0140657`, `GO:0022804`, `GO:1901474`, `GO:0005215`, and `GO:0003674`,
+  with no `GO:0008559` ancestor.
 - Add `GO:1990961` xenobiotic detoxification by transmembrane export across the
   plasma membrane for the cell-surface export process, while keeping
   `GO:0045117` azole transmembrane transport from the GO-CAM logical
@@ -50,5 +53,8 @@
   correct but too general because GOA already carries plasma membrane and azole
   transmembrane transport.
 - Remove the TreeGrafter mitochondrial inner-membrane, ABC-type oligopeptide
-  transporter, and mitochondrial oligopeptide-export rows because they follow
-  fungal Mdl1/Mdl2 peptide-export biology across a divergent PTHR43394 branch.
+  transporter, and mitochondrial oligopeptide-export rows because their fetched
+  `PTN009169619` source node is absent from the local PTHR43394 PAINT snapshot
+  and their peptide/mitochondrial claims are not supported by Mdr1's ABCB1-like
+  SF27 placement, P-glycoprotein-like 6TM CDD hits, TC 3.A.1.201 subfamily, or
+  assayed azole/rhodamine substrates.
