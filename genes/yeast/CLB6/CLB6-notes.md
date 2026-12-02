@@ -37,10 +37,17 @@ make Clb6 interesting:
   in which both early and late origins fire
   [PMID:9734354 "In clb5 clb6 mutants, the other B-type cyclins (Clb1-4p) promote an S phase during which both early and late replication origins fire."].
 - **Stability, not intrinsic activity, explains much of the asymmetry.** Clb6
-  lacks the destruction box through which APC/C destroys Clb5, carries Cdc4
-  degrons in its N terminus, and is destroyed at the G1/S border
-  [PMID:16508019 "We have examined the basis for the differential functions of Clb5 and Clb6 and determined that unlike Clb5, which is stable until mitosis, Clb6 is degraded rapidly at the G1/S border.";
-  PMID:16508019 "Clb6 lacks the destruction box motif responsible for the anaphase promoting complex-mediated destruction of Clb5 but contains putative Cdc4 degron motifs in the N terminus."].
+  carries Cdc4 degrons in its N terminus and is destroyed at the G1/S border
+  [PMID:16508019 "We have examined the basis for the differential functions of Clb5 and Clb6 and determined that unlike Clb5, which is stable until mitosis, Clb6 is degraded rapidly at the G1/S border."].
+  The same paper reported that Clb6 has no destruction box
+  [PMID:16508019 "Clb6 lacks the destruction box motif responsible for the anaphase promoting complex-mediated destruction of Clb5 but contains putative Cdc4 degron motifs in the N terminus."],
+  **and that half of the finding has since been overturned** (see the APC/C-Cdh1
+  entry below): a KEN box and a destruction box were later identified in the same
+  N-terminal region, so the two degradation routes are sequential rather than
+  exclusive - APC/C-Cdh1 in G1, SCF-Cdc4 at the G1/S border. Recorded in the
+  review as `references[PMID:16508019].findings[0].finding_review` with
+  `finding_status: OVERTURNED` and `superseded_by: [PMID:26994663]`; the SCF-Cdc4
+  degron and stability results the review relies on are unaffected.
   Hyperstabilized Clb6 expressed from its own promoter rescues the `clb5Δ` slow
   S phase
   [PMID:16508019 "Finally, hyperstabilized Clb6 expressed from the CLB6 promoter rescued the slow S-phase defect exhibited by clb5Delta cells."],
