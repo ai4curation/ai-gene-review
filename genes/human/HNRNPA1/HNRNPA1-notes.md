@@ -145,9 +145,32 @@ A1, and the `With/From` values are RBMY1C (P0DJD4) and TRA2B (P62995), which are
 proteins those papers actually pair with hnRNP G. Neither paper is cached with full text, so
 I cannot exclude that hnRNP A1 was also assayed (it is the classic 5'-splice-site modulator
 and would be a natural comparator in PMID:10749975, which reports effects on 5' splice site
-selection). Recorded as `UNDECIDED` with a `SUSPECTED` / `CHECK` source defect naming RBMX as
-a candidate, not as a correction: per repository policy a wrong-gene claim needs the full
-text or an abstract that settles it, and this is neither.
+selection). Recorded as `UNDECIDED`, with a first draft that also filed a `SUSPECTED` /
+`CHECK` source defect naming RBMX as a candidate.
+
+### Reference-level check: the mis-attribution query is withdrawn
+
+CLAUDE.md asks for the reference-level view *before* filing a wrong-gene query — how the
+resource annotated the paper as a whole — and that check retires the query here. QuickGO by
+reference (`.../annotation/search?reference=PMID:...`):
+
+- **PMID:10332027** (23 annotations, all UniProt, 2017-05-04/05): `HNRNPA1` → `GO:0019904`
+  With/From `UniProtKB:P0DJD4` (RBMY1C), and **reciprocally** `RBMY1C` → `GO:0005515`
+  With/From `UniProtKB:P09651`. The identical `GO:0019904`-with-RBMY1C row was also made for
+  `KHDRBS3`.
+- **PMID:10749975** (51 annotations): `HNRNPA1` → `GO:0019904` With/From `UniProtKB:P62995`
+  (TRA2B), and **reciprocally** `TRA2B` → `GO:0005515` With/From `UniProtKB:P09651`. The same
+  `GO:0019904`-with-RBMY1C shape recurs across `KHDRBS3`, `RBMX`, `HNRNPK` and `TRA2B`.
+
+A curator who records the interaction in *both* directions, inside a systematic set covering
+all of the paper's interactors, read hnRNP A1 in the full text. Per CLAUDE.md a reciprocal
+row is reason enough to drop an accusation, so both source defects are removed and the
+upstream question is reframed: not "is this the wrong gene" but "which domain is bound, and
+is `GO:0019904` the most informative term for what was shown".
+
+Both actions stay `UNDECIDED`. The full texts are genuinely out of reach — Hum Mol Genet
+1999 and 2000, both paywalled (checked at the publisher), cached abstract-only — so what was
+demonstrated cannot be verified, which is exactly the case the enum reserves `UNDECIDED` for.
 
 ## Not supported
 
