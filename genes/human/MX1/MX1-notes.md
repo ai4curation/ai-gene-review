@@ -17,7 +17,12 @@ subcompartment where La Crosse virus N protein accumulates, while
 PMID:11880649 and PMID:15047845 show perinuclear complexes with bunyavirus or
 nairovirus nucleocapsid proteins and block of viral genome replication.
 PMID:20428112 and PMID:25295396 support the homotypic assembly and GTPase cycle
-that make MxA a mechanochemical antiviral effector.
+that make MxA a mechanochemical antiviral effector. The apoptosis row was corrected to
+positive regulation because PMID:9389754 reports that "Forced expression of MxA in Hep3B
+cells enhances their sensitivity to mitomycin C and induces apoptosis" and the stronger
+PMID:21992152 infection/ER-stress study shows that "MxA enhances ER stress signaling in
+cells infected with influenza virus" and that "TM-induced cell death was also accelerated
+by MxA".
 
 The `GO:0031965 nuclear membrane` and HPA `GO:0005829 cytosol` rows came from
 `GO_REF:0000052`. On 2026-12-01, the Human Protein Atlas MX1 subcellular page
