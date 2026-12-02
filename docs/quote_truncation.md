@@ -84,7 +84,10 @@ than reported as unchecked.
 A third class is dropped with no record: a remainder that opens on punctuation which
 is not a chemical-name bracket. `+`, `=`, `;` and `{` all reach `find_truncation` as
 a real cut and leave as `None`, because `_TOKEN` cannot match them and
-`_delimited_token` takes only `(` and `[`. For the operators that is arguably right —
+`_delimited_token` takes only `(` and `[`. A bracket followed by whitespace joins
+them: a bare opener names nothing, so `( ` is refused too. So does a source whose
+fold changes length — see the note on `_fold` below, where reporting nothing is
+preferred to deciding on the wrong character. For the operators that is arguably right —
 `= 2 Fe(III)-` completing to `+ 2 H2O` adds an operator, not the chemistry the cut
 removed, which is a judgement about whether the clause is enough rather than a
 mechanical defect — and for `{` there is no honest completion to offer at all. But
@@ -176,6 +179,12 @@ never ends on a hyphen: a first token that is itself wrap-cut (`(5-phospho-`) of
 nothing rather than another hyphen-terminal string, which would be a repair that
 repairs nothing.
 
+That bar has one exception, and it is the same distinction the charge-sign section
+below turns on. `_fold` maps U+2212 to a hyphen too, so testing the folded form alone
+would refuse `(HCO3−` — a *charge*-terminal fallback, not a wrap-cut one. The guard
+therefore reads the raw final character and keeps the charge signs, so `(HCO3−` is
+offered and `(5-phospho-` is still refused.
+
 The bound has a cost worth stating. A bracketed name whose closer falls on the next
 line now gets the short completion argued against above — `[cytochrome` where the
 wrap splits `[cytochrome c]`. That is still strictly better than the silent drop
@@ -235,6 +244,33 @@ reporting, which `test_a_retyped_unicode_hyphen_is_still_a_cut` pins.
 
 This suppression is deliberate and silent, which is why it is written down: a reader
 who finds an unreported U+2212 cut should be able to tell a decision from a miss.
+
+## Any decision about dash flavour must read the raw character
+
+`_fold` exists to make *matching* insensitive to dash flavour: a quote re-typed with
+U+2010 still finds its ASCII-hyphen source. That is the right behaviour for matching
+and the wrong input to every decision *about* dash flavour, because folding is
+precisely what destroys the distinction such a decision needs.
+
+Three defects on this branch came from testing a folded form where the claim was
+about the raw character:
+
+- the charge rule, first written against `quote[-1]` when its own justification —
+  a wrap hyphen in a source is always ASCII — is a claim about the **source**;
+- the same rule's premise, which holds only because U+2212 *is* in `_FOLD`, so the
+  quote matched and the cut looked real;
+- the fallback's no-hyphen guard, which used `_fold` and so refused a charge-terminal
+  token as though a wrap had cut it.
+
+Each was a silent drop, which is the failure this module exists to find. The rule to
+carry forward: fold to match, read raw to decide. A fourth instance is likelier than
+it looks, because the folded form is always the one already in hand.
+
+`_fold` has a second trap in the same family. It ends in `str.lower()`, which is not
+length-preserving — U+0130 lowercases to two code points — so an offset found in the
+fold does not index the original once such a character appears before the match.
+`find_truncation` checks the two lengths and reports nothing when they differ, rather
+than deciding the charge rule on a neighbouring character.
 
 ## Fixing one
 

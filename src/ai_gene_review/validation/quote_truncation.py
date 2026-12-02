@@ -185,7 +185,12 @@ _FOLD = str.maketrans(
 
 
 def _fold(text: str) -> str:
-    """Fold *text* for matching without changing its length.
+    """Fold *text* for matching, almost always without changing its length.
+
+    The translate table is length-preserving by construction, but the trailing
+    ``str.lower()`` is not for every character -- U+0130 lowercases to two code
+    points. Callers that index the original string by an offset found in the fold must
+    check the two lengths first; ``find_truncation`` does.
 
     >>> len(_fold("don\u2019t \u2014 L\u2010aspartate")) == len("don\u2019t \u2014 L\u2010aspartate")
     True
@@ -325,7 +330,9 @@ def _delimited_token(text: str) -> str | None:
     # repair that repairs nothing, so offer none.
     fallback = line.split()[0]
     if not any(ch.isalnum() for ch in fallback):
-        # A bare opener names nothing, so there is nothing worth offering.
+        # Nothing nameable: a bare opener, and also `(+` or `([`. Conversely
+        # ``isalnum`` admits superscript digits, so `(²` passes -- both edges are
+        # vanishingly rare and the check errs towards offering nothing.
         return None
     if _fold(fallback).endswith("-") and fallback[-1] not in _CHARGE_SIGNS:
         # A wrap hyphen, so the completion would still be hyphen-terminal. The charge
@@ -356,10 +363,20 @@ def find_truncation(quote_text: str, source_text: str) -> Truncation | None:
     if not _fold(quote).endswith("-"):
         return None
 
+    folded_source = _fold(source_text)
+    if len(folded_source) != len(source_text):
+        # Every offset below indexes the ORIGINAL by a position found in the fold, so
+        # the two must line up. ``_fold`` ends in ``str.lower()``, which is not
+        # length-preserving for every character (U+0130 lowercases to two code
+        # points), and one such character before the match shifts the rest by one.
+        # The charge rule then decides on a neighbouring character, so report nothing
+        # rather than decide wrongly.
+        return None
+
     tokens = _fold(quote).split()
     if not tokens:
         return None
-    match = re.search(_GAP.join(re.escape(t) for t in tokens), _fold(source_text))
+    match = re.search(_GAP.join(re.escape(t) for t in tokens), folded_source)
     if match is None:
         return None
 

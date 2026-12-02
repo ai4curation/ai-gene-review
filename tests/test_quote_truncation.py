@@ -434,6 +434,28 @@ def test_a_completion_never_ends_on_a_hyphen() -> None:
     assert cut is None
 
 
+def test_a_source_whose_fold_changes_length_is_not_decided_on() -> None:
+    """Offsets into the folded source are only valid while the fold preserves length.
+
+    ``_fold`` ends in ``str.lower()``, which is not length-preserving for every
+    character: U+0130 LATIN CAPITAL LETTER I WITH DOT ABOVE lowercases to two code
+    points. One such character before the match shifts every later offset by one, so
+    the character read at the cut is the wrong one -- and since the charge rule
+    *decides* on that character, it would decide on a neighbour. Report nothing rather
+    than decide wrongly.
+    """
+    # 'İ' before the match: the fold grows by one, so the offset no longer lines up.
+    source = "\u0130stanbul measured the light-induced step"
+    assert find_truncation("measured the light-", source) is None
+    # The same source without it still reports.
+    assert (
+        find_truncation(
+            "measured the light-", "Istanbul measured the light-induced step"
+        )
+        is not None
+    )
+
+
 def test_the_fallback_guard_tells_a_charge_sign_from_a_wrap_hyphen() -> None:
     """The guard must not repeat the conflation this module exists to separate.
 
