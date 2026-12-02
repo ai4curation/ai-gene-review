@@ -6,3 +6,6 @@
 - The root PAINT `GO:0004674` and `GO:0005737` assertions at `PTN000684825` remain sound for PAK4, while the `PTN000685129` starvation-response assertion is a fungal/amoebozoan over-propagation.
 - PAK4-specific direct evidence supports cytoplasmic kinase signaling, integrin-linked cell migration, and the kinase-independent PAK4-RhoU scaffold that stabilizes RhoU and promotes focal adhesion turnover.
 - HPA/HDA cell-junction, adherens-junction, focal-adhesion and E-cadherin-derived rows were left `UNDECIDED` where the cached primary text or GO_REF did not expose a PAK4-specific image or table row.
+- PAK4 was identified as an activated Cdc42Hs effector that links CDC42 to PAK4-dependent actin reorganization [PMID:9822598 "Importantly, the reorganization of the actin cytoskeleton is dependent on PAK4 kinase activity and on its interaction with Cdc42Hs"].
+- PAK4 has a kinase-independent adhesion role through RhoU stabilization [PMID:26598620 "PAK4 protects RhoU from ubiquitination in a kinase-independent manner"].
+- PAK4 directly interacts with the integrin beta5 cytoplasmic domain and supports vitronectin/alpha-v-beta-5-dependent carcinoma cell motility [PMID:12356872 "PAK4 directly interacts with an integrin intracellular domain and regulates carcinoma cell motility in an integrin-specific manner"].
