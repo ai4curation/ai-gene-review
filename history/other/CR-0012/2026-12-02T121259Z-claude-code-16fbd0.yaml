@@ -1,0 +1,86 @@
+history_version: 1
+target:
+  kind: other
+  slug: CR-0012
+  path: rules/curated/CR-0012.yaml
+session:
+  id: 2026-12-02T121259Z-claude-code-16fbd0
+  timestamp: '2026-12-02T12:12:59Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+links:
+  issues: []
+  prs: []
+  urls: []
+events:
+- type: CREATE
+  outcome: changed
+  sections:
+  - condition_sets
+  - validation_runs
+  summary: 'Propose CR-0012: ASADH lysine-pathway mapping holds outside Fungi only'
+  details: |
+    Follow-up to the genes/yeast/HOM2 review, where GO:0009085 L-lysine biosynthetic process is
+    adjudicated REMOVE because InterPro:IPR012080 assigns it by interpro2go (GO_REF:0000002) and
+    aspartate-4-semialdehyde is a lysine precursor only in the diaminopimelate pathway. Fungi make
+    lysine by the alpha-aminoadipate pathway from acetyl-CoA and 2-oxoglutarate, so fungal ASADH
+    feeds homoserine and from there threonine and methionine only (PMID:23106124). Per
+    rules/curated/README.md a term that is right for some members and wrong for others, with a
+    condition that separates them, is a curated rule rather than a mapping removal.
+
+    Two corrections to the premises this started from, both found by checking rather than assuming.
+
+    First, the sibling threonine mapping. The HOM2 GOA row for GO:0009088 L-threonine biosynthetic
+    process cites GO_REF:0000120, not GO_REF:0000002, so the plan's framing of "the same InterPro
+    entry's other mapping" did not follow from that row. The live InterPro API nevertheless shows
+    GO:0009088 on IPR012080, and 26 of 26 fungal members carry it, so the framing is right for the
+    entry even though the row that suggested it came from elsewhere. Recorded because the route to
+    the conclusion was wrong even though the conclusion held.
+
+    Second, a cached test cassette (tests/cassettes/test_rule_analysis/) was the initial source for
+    the mapping sets and is stale in two ways: it shows a GO:0009086 methionine mapping on
+    IPR012080 that the live API no longer carries, and a grep of it suggested IPR005676 had no
+    mapping at all when it in fact carries GO:0050661 NADP binding. The accurate statement, and the
+    one used, is that IPR005676 carries no biosynthetic-process mapping. Both claims would have been
+    false in the rule had the live API not been queried.
+
+    The rule needs two condition sets, which was not evident from HOM2. IPR011534
+    (Aspartate-semialdehyde dehydrogenase, gamma-type) carries the same GO:0009085 mapping and is an
+    independent source of the same fungal false positive: Linnemannia gamsii A0A9P6UW04 has
+    IPR011534 without IPR012080 and still carries the term, so a rule on IPR012080 alone would have
+    left it. Found by querying the two entries separately rather than by reasoning from the one gene.
+
+    Condition choice, recorded per README (count what each keeps and what each drops). Taxon:
+    (IPR012080 OR IPR011534) NOT Fungi drops 27 members, all fungal, all carrying GO:0009085, and
+    keeps 18278. Signature: IPR012080 NOT IPR005676 drops 126, of which 100 are bacterial or
+    archaeal diaminopimelate-pathway users, so it over-drops. Taxon wins. The IPR005676 comparison
+    is also what shows the generic entry to be the sole source here: members of IPR005676 annotated
+    to GO:0009085 without IPR012080 number 0, and IPR005676 covers 1556 fungal ASADHs that
+    consequently never receive the term, which is why the defect is 27 rows and not thousands.
+
+    Scale stated against the right denominator: 8575 fungal UniProtKB entries carry GO:0009085,
+    nearly all of them the alpha-aminoadipate enzymes. This is a precision defect inside a large
+    sound set, not a systematic error, and the rule is proposed on that basis.
+
+    Left open deliberately. Some thermophilic bacteria and archaea also use a modified
+    alpha-aminoadipate pathway (PMID:23106124) and Thermaceae have 26 IPR012080 members, so the term
+    may be wrong there too; "some thermophilic bacteria and archaea" is not a clean taxon condition
+    and no per-genus evidence was checked, so the rule does not extend and the question is recorded
+    rather than answered. The two Linnemannia sequences may be assembly contamination rather than
+    fungal gamma-type ASADHs, which would make the sequences the thing to correct; that is named as
+    a candidate and was not checked against the assembly.
+
+    Header counts in projects/INTERPRO/interpro2go.sssom.yaml were recounted from the file after the
+    two rows were added, not incremented: 40 subject entries, 68 rows, 29 entries with no cached
+    metadata file, 31 entries and 43 rows failing the conjunctive provenance claim. That paragraph
+    records four earlier versions of its own figures that were written without being counted, so a
+    clause now says every figure in it is measured against the set as it stands and must be
+    recounted when rows are added.
+
+    Verification: just validate-curated-rules (12/12 rules pass), just validate-interpro-mappings
+    (SSSOM schema plus GO label validation, 68 mappings), and quote_check on the two files (3 quotes
+    verified, 0 failures). Entry names, the GO term and NCBITaxon:4751 were each confirmed against
+    the live InterPro, QuickGO and UniProt APIs rather than written from memory. Cache files that the
+    validators rewrote (cache/go/terms.csv, cache/enums/) were reverted, since shared caches are
+    refreshed in dedicated PRs.
