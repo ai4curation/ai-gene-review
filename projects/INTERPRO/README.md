@@ -111,5 +111,26 @@ uv run python projects/INTERPRO/extract_suspect_interpro_mappings.py
 ```
 
 An annotation is counted "suspect" when its review `action` is anything other than
-`ACCEPT` (MODIFY, REMOVE, MARK_AS_OVER_ANNOTATED, KEEP_AS_NON_CORE, UNDECIDED). The TSVs
-are regenerated from the current state of the reviews, so re-run after new reviews land.
+`ACCEPT` (MODIFY, REMOVE, MARK_AS_OVER_ANNOTATED, KEEP_AS_NON_CORE, TOO_GENERAL,
+UNDECIDED). `NEW` and `PENDING` are not verdicts on a mapping -- a `NEW` row carrying
+`GO_REF:0000002` is a corpus defect, and `PENDING` is an unreviewed stub -- so they are
+excluded from the corpus rather than counted as reviewed-and-endorsed; the script reports
+how many it dropped.
+
+The flag is derived from `ACCEPT` rather than from a list of suspect actions, because the
+list form silently went stale: `TOO_GENERAL` was added to the schema after it was written
+and so was recorded as an endorsement, which sank 187 entries to `n_suspect 0` in the
+ranking this worklist exists to produce.
+
+Run the script from a **full checkout**. The `cached` column tests for
+`interpro/interpro/<IPR>/`, so a sparse worktree missing that path silently reports `no`
+for every entry and the column stops telling you which deep research already exists.
+
+Per-entry counts are **upper bounds, not attributions**. A third of the GOA rows carry a
+multi-signature `WITH/FROM`, and the extractor credits the verdict to every InterPro id in
+the list, because the row does not say which signature produced the term. So an entry's
+`n_reviewed` counts the rows it *may* have produced, and a single-signature row is much
+stronger evidence about an entry than a multi-signature one.
+
+The TSVs are regenerated from the current state of the reviews, so re-run after new
+reviews land.
