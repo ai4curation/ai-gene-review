@@ -112,8 +112,9 @@ def summarize(counts: Counter[tuple[str, bool]]) -> dict[str, int]:
 def workbook_summary(workbook: Path, sheet: str = WORKBOOK_SHEET) -> dict[str, int]:
     """Summarize genes, rows and per-branch row-level evidence in the workbook.
 
-    Columns are found by header name. A domain cell of ``(none)`` counts as no
-    domain. Keys are ``genes``, ``rows``, ``cross_branch_genes``,
+    Columns are found by header name, and a missing column raises rather than
+    counting as no evidence. Rows without a gene symbol are skipped. A domain
+    cell of ``(none)`` counts as no domain. Keys are ``genes``, ``rows``, ``cross_branch_genes``,
     ``single_role_genes`` and, per branch, ``<branch>|rows``, ``|notes``,
     ``|references``, ``|signature_domains`` and ``|auxiliary_domains``.
     """
@@ -121,9 +122,12 @@ def workbook_summary(workbook: Path, sheet: str = WORKBOOK_SHEET) -> dict[str, i
         values_only=True
     )
     header = {str(name).strip(): i for i, name in enumerate(next(rows)) if name}
+    ref_columns = [c for c in header if c.startswith("REF") and c[3:].isdigit()]
+    if not ref_columns:
+        raise KeyError("no REF1..REFn reference columns in the workbook header")
 
     def cell(row: tuple, column: str) -> str:
-        value = row[header[column]] if column in header else None
+        value = row[header[column]]  # KeyError if the workbook renames a column
         return "" if value is None else str(value).strip()
 
     branches_by_gene: dict[str, set[str]] = defaultdict(set)
@@ -131,14 +135,14 @@ def workbook_summary(workbook: Path, sheet: str = WORKBOOK_SHEET) -> dict[str, i
     evidence: Counter[str] = Counter()
     for row in rows:
         gene, branch = cell(row, "Gene Symbol"), cell(row, "Branch")
-        if not gene or not branch:
+        if not gene:
             continue
         branches_by_gene[gene].add(branch)
         roles[gene] += 1
         evidence[f"{branch}|rows"] += 1
         evidence[f"{branch}|notes"] += bool(cell(row, "Notes"))
         evidence[f"{branch}|references"] += any(
-            cell(row, f"REF{i}") for i in range(1, 9)
+            cell(row, column) for column in ref_columns
         )
         evidence[f"{branch}|signature_domains"] += (
             cell(row, "Signature domains") not in NO_DOMAIN

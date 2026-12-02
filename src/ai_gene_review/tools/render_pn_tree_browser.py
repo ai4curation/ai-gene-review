@@ -1075,9 +1075,9 @@ HTML_TEMPLATE = """<!doctype html>
           </section>
           <section class="help-section">
             <h2>Evidence shown</h2>
-            <p>For leaf nodes, the right panel also shows the PN workbook's own notes and references for each
-            gene (rich for the autophagy&ndash;lysosome branch, domain-based for the ubiquitin&ndash;proteasome
-            branch, membership only elsewhere) and the gene's existing phylogenetically inferred (IBA) GO
+            <p>For leaf nodes, the right panel also shows the PN workbook's own evidence for each gene
+            (notes and references in the autophagy&ndash;lysosome branch, domains and mostly references in the
+            ubiquitin&ndash;proteasome branch, membership only elsewhere) and the gene's existing phylogenetically inferred (IBA) GO
             annotations, with links to gene reviews where they exist.</p>
           </section>
           <section class="help-section">

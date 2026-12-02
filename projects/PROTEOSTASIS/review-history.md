@@ -84,9 +84,8 @@ records are under `history/projects/PROTEOSTASIS/`.
 ## Batches
 
 Genes are reviewed in branch-themed batches selected from the projected candidate
-additions report. Per-gene metadata is tracked in
-[review_batches.tsv](review_batches.tsv); the full selection
-rationale and notable calls for each batch live in the linked selection notes.
+additions report. The full selection rationale and notable calls for each batch
+live in the linked selection notes.
 
 | Batch | PN branch / theme | Genes | Selection notes |
 |-------|-------------------|------:|-----------------|
@@ -122,7 +121,7 @@ the `actions` command of
 ## Early rereview of existing reviews against PN projections
 
 Before the branch batches, 83 genes that already had reviews were re-examined
-against their PN projections. On the `83`-gene existing-review queue, the useful distinction was not just the
+against their PN projections. On that queue, the useful distinction was not just the
 pipeline label but whether the PN-projected term was actually a better GO
 assertion than the current AIGR review. In practice,
 `more_specific_than_existing_goa` is a projection label, not a guarantee that

@@ -205,3 +205,19 @@ def test_workbook_summary_counts_evidence_per_branch(tmp_path: Path) -> None:
     assert figures["Ubiquitin Proteasome System|references"] == "1"
     assert figures["Ubiquitin Proteasome System|signature_domains"] == "1"
     assert figures["Ubiquitin Proteasome System|auxiliary_domains"] == "0"
+
+
+def test_workbook_summary_fails_on_missing_column(tmp_path: Path) -> None:
+    """A renamed or missing evidence column is an error, not zero evidence."""
+    path = tmp_path / "pn.xlsx"
+    book = Workbook()
+    sheet = book.active
+    sheet.title = "DENSE"
+    sheet.append(
+        ["Gene Symbol", "Branch", "Signature domains", "Auxiliary Domains", "REF1"]
+    )
+    sheet.append(["HSPA8", "Cytonuclear proteostasis", None, None, None])
+    book.save(path)
+    result = runner.invoke(counts.app, ["workbook", "--workbook", str(path)])
+    assert result.exit_code != 0
+    assert isinstance(result.exception, KeyError)
