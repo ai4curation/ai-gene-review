@@ -36,11 +36,12 @@ Lys304 [PMID:19736991].
 | `GO:0008937 ferredoxin-[NAD(P)H] reductase activity` | `MODIFY` to `GO:0004324` | Direct biochemical evidence resolves the broader ferredoxin reductase term to the NADPH-dependent reaction. |
 | `GO:0009055 electron transfer activity` | `MODIFY` to `GO:0004324` | The carrier term should be retargeted to the exact flavoenzyme reductase reaction. |
 | `GO:0010322 regulation of isopentenyl diphosphate biosynthetic process, methylerythritol phosphate pathway` | `MARK_AS_OVER_ANNOTATED` | FNR reduces the Fd carrier upstream of LytB/IspH rather than directly participating in the MEP pathway. |
-| `GO:0016491 oxidoreductase activity` | `TOO_GENERAL` | Broad InterPro2GO parent of the exact FNR activity. |
-| `GO:0020011 apicoplast` | `ACCEPT` | Correct location for the bipartite-targeted plastidic FNR. |
+| `GO:0016491 oxidoreductase activity` | `MODIFY` to `GO:0004324` | The IPR015701 FNR family signature supports the exact reductase activity, while InterPro2GO currently maps it only to the broad oxidoreductase parent. |
+| `GO:0020011 apicoplast` | `ACCEPT` | Correct location for the apicoplast-targeted plastidic FNR. |
 | `GO:0005515 protein binding` | `REMOVE` | The FNR-Fd interaction is part of the reductase reaction, but bare protein binding is uninformative. |
 | `GO:0042802 identical protein binding` | `MARK_AS_OVER_ANNOTATED` | The self-interaction is oxidative homodimerization in vitro, producing an inactive dimer whose physiological relevance is unconfirmed. |
 | `GO:0071949 FAD binding` | `ACCEPT` | FAD is the curated cofactor and is resolved in PfFNR structures. |
+| `GO:0050661 NADP binding` | `NEW` | Crobu et al. mutated PfFNR NADP(H)-site residues that reduce NADP(H) affinity, and UniProt curates NADP(+) binding features on the entry. |
 
 QuickGO comparator queries on 2026-12-02 returned `GO:0019288` rows for
 Arabidopsis `ISPG`/`ISPH` and Synechocystis `ispG`/`ispH`, but zero
