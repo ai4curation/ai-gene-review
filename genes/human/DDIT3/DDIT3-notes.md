@@ -224,8 +224,15 @@ reduced both basal and tunicamycin-induced GDF15 expression (Figures 3G and S3F)
   filed as `WRONG_TERM` asking for deletion — or for `NAS`, if UniProt took it from the
   authors' framing sentence, "Prior work had suggested that ATF4 and CHOP, key
   transcriptional regulators of the ISR, might be involved" [PMID:30639358]. Nothing is
-  lost either way: `GO:0003700` is carried independently by the DR5-promoter IDA row
-  [PMID:22065586] and the FUS-DDIT3 NAS row [PMID:8510758].
+  lost either way: `GO:0003700` is carried on the entry by the IDA row from the other DR5
+  paper — "we identified a potential CHOP-binding site in the 5'-flanking region of the
+  DR5 gene. Mutation of this site abrogated the enhanced reporter activity in response to
+  THG treatment" [PMID:15322075] — and by the FUS-DDIT3 NAS row [PMID:8510758]. The
+  PMID:22065586 rows are *not* `GO:0003700`: that paper gives `GO:0000978`, `GO:0001228`
+  and `GO:0045944`, and `GO:0001228` only entails the term rather than asserting it.
+  A re-point would also be redundant: `GO:0003700` is already on the entry by `ISS` from
+  `UniProtKB:P35639`, whereas `GO:0140467` has no `ISS`/`ISO` row, so there the
+  `IDA` -> `ISO` move creates the orthology annotation rather than duplicating one.
 
 The shared half of the pattern — a mouse experiment recorded with an experimental code on
 a human row — is still worth raising once with UniProt as a convention; the per-row fixes
