@@ -40,6 +40,6 @@ Mx functions.
 Most bare `GO:0005515 protein binding` rows were removed under the repository's
 generic protein-binding policy. The CCHFV nucleoprotein row was modified to
 `GO:0140311 protein sequestering activity`, the TRPC3/TRPC4/TRPC6 rows were
-modified to `GO:0044325 ion channel binding`, and MxA homotypic assembly was
-kept as `GO:0042802 identical protein binding` using the targeted MxA
-structural and GTPase papers instead of the large-scale interactome rows.
+modified to `GO:0044325 transmembrane transporter binding`, and MxA homotypic
+assembly was kept as `GO:0042802 identical protein binding` using the targeted
+MxA structural and GTPase papers instead of the large-scale interactome rows.
