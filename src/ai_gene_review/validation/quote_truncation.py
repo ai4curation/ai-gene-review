@@ -277,9 +277,17 @@ def _delimited_token(text: str) -> str | None:
 
     The fallback clears the same bar as a ``_TOKEN`` completion, which never ends on a
     hyphen, so a first token that is itself wrap-cut offers nothing rather than another
-    hyphen-terminal string:
+    hyphen-terminal string -- while a charge sign, which ``_fold`` also maps to a
+    hyphen, is not a wrap and is kept:
 
         >>> _delimited_token("(5-phospho- and more text") is None
+        True
+        >>> _delimited_token("(HCO3\u2212 and more text")
+        '(HCO3\u2212'
+
+    A bare opener names nothing:
+
+        >>> _delimited_token("( and more text") is None
         True
 
     A brace is not a delimiter here, so an evidence tag is not offered as chemistry:
@@ -316,7 +324,16 @@ def _delimited_token(text: str) -> str | None:
     # itself wrap-cut (``(5-phospho-``) would leave the completion hyphen-terminal: a
     # repair that repairs nothing, so offer none.
     fallback = line.split()[0]
-    return None if _fold(fallback).endswith("-") else fallback
+    if not any(ch.isalnum() for ch in fallback):
+        # A bare opener names nothing, so there is nothing worth offering.
+        return None
+    if _fold(fallback).endswith("-") and fallback[-1] not in _CHARGE_SIGNS:
+        # A wrap hyphen, so the completion would still be hyphen-terminal. The charge
+        # signs are excluded because ``_fold`` maps them to a hyphen too, and a charge
+        # is not a wrap -- that is the distinction the charge rule turns on, and
+        # testing the folded form alone would lose it one level down.
+        return None
+    return fallback
 
 
 def find_truncation(quote_text: str, source_text: str) -> Truncation | None:

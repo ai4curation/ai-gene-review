@@ -434,6 +434,26 @@ def test_a_completion_never_ends_on_a_hyphen() -> None:
     assert cut is None
 
 
+def test_the_fallback_guard_tells_a_charge_sign_from_a_wrap_hyphen() -> None:
+    """The guard must not repeat the conflation this module exists to separate.
+
+    Refusing a hyphen-terminal fallback is right, but the test was written against
+    ``_fold``, which maps U+2212 to a hyphen -- so a fallback ending in a *charge*
+    sign was refused as though a wrap had cut it. A charge sign is not a wrap hyphen;
+    that is the distinction the charge rule itself turns on, and it was lost one level
+    down.
+    """
+    assert _delimited_token("(HCO3\u2212 and more text") == "(HCO3\u2212"
+    # A real wrap hyphen is still refused.
+    assert _delimited_token("(5-phospho- and more text") is None
+
+
+def test_a_bare_opener_is_not_a_completion() -> None:
+    """``(`` on its own names nothing, so it is not worth offering."""
+    assert _delimited_token("( and more text") is None
+    assert _delimited_token("[ cytochrome") is None
+
+
 def test_an_evidence_tag_is_not_a_chemical_name() -> None:
     """``{`` opens a UniProt evidence tag, never a metabolite.
 
