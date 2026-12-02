@@ -182,10 +182,27 @@ comparator check before proposing a `NEW` process term.
 but GO:0006606 is the supported specific child: directed cytoplasm→nucleus
 movement is what the rescue experiments show.
 
-## Why no molecular-function term is asserted
+## Which molecular-function term is asserted, and why
 
-GO has no MF term for a subunit that confers nuclear import on its partners by
-*supplying* an NLS:
+`core_functions[0].molecular_function` is
+[`GO:0140142 nucleocytoplasmic carrier activity`](https://www.ebi.ac.uk/QuickGO/term/GO:0140142),
+verified live and non-obsolete via OLS on 2026-12-02: *"Binding to and carrying a
+cargo between the nucleus and the cytoplasm by moving along with the cargo. The
+cargo can be either a RNA or a protein."* ASW meets each clause — it binds the
+FAM98B-containing tRNA-LC through residues 56-69, and it moves into the nucleus
+**with** that cargo as a subunit of the imported particle rather than releasing
+it. The carrier/receptor distinction is the one drawn in
+`genes/human/DISP1/DISP1-evidence-guide.md`, and ASW sits on the carrier side.
+
+Comparator check (QuickGO, `goId=GO:0140142&taxonId=9606`, 277 annotations): the
+term is carried by the karyopherins (`KPNA1-7`, `IPO5`, `XPO1/4/5/6/7`, `SNUPN`)
+and — decisively for this role shape — by **`HIKESHI`**, which is one of the two
+proteins this review had itself named as occupying a comparable position (it
+carries HSP70 into the nucleus). The query returns positives, so the result is not
+a malformed-query false absence. `genes/human/NPM1/NPM1-ai-review.yaml` already
+uses `GO:0140142` for a nuclear-import-adaptor role in this repository.
+
+Terms ruled out, and why:
 
 - `GO:0061608 nuclear import signal receptor activity` requires "Combining with
   a nuclear import signal (NIS) on a cargo to be transported" — ASW does the
@@ -194,17 +211,24 @@ GO has no MF term for a subunit that confers nuclear import on its partners by
   the complex together with a second macromolecule (the import receptor).
   PMID:42754615 never tests karyopherin binding — the NLSs were mapped by
   prediction plus mutagenesis — so asserting an adaptor activity goes past the
-  data.
+  data. Note this is a question about the mechanism one level down, not an
+  obstacle to the carrier term, which does not require a named receptor.
 - `GO:0008565 protein transporter activity` is **obsolete** ("obsoleted because
-  is has been inconsistently used").
+  is has been inconsistently used"), but its live successor
+  `GO:0140318 protein transporter activity` exists (OLS-verified, 2026-12-02,
+  defined as "Directly binding to a specific protein and delivering it to a
+  specific cellular location"). It would not be wrong, but `GO:0140142` is the
+  more specific and more informative choice because it names the
+  nucleus/cytoplasm axis and the move-along-with-cargo mechanism.
 
-So the review proposes a new MF term (`nuclear localization signal-bearing
-subunit activity`) under `proposed_new_terms`, references it from
-`core_functions[0].proposed_molecular_function`, and leaves
-`molecular_function` unset, as `CLAUDE.md` prescribes for a core activity GO
-has no term for. ASW explicitly does **not** contribute to the complex's ligase
-activity (not required in vitro), so `contributes_to_molecular_function` is
-deliberately empty too.
+An earlier draft of this review argued that GO had no term for this role and
+proposed a new one (`nuclear localization signal-bearing subunit activity`). That
+premise was incorrect: the elimination never reached the carrier/transporter
+branch. The proposal has been withdrawn and `proposed_molecular_function` replaced
+by the real term.
+
+ASW explicitly does **not** contribute to the complex's ligase activity (not
+required in vitro), so `contributes_to_molecular_function` is deliberately empty.
 
 ## Open questions / what remains for issue #3089
 
