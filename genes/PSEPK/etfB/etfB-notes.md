@@ -44,7 +44,7 @@ human review does not establish. With GO:0016208 added (below), this core
 function also carries the subunit-specific `molecular_function` the schema asks
 for alongside `contributes_to_molecular_function`.
 
-### GO:0046395 carboxylic acid catabolic process — kept as MARK_AS_OVER_ANNOTATED, reason rewritten
+### GO:0046395 carboxylic acid catabolic process — MODIFY → GO:0033539
 
 The original reason said the record "does not identify the physiological donor
 dehydrogenase or a particular carboxylic-acid catabolic pathway". That is too
@@ -84,6 +84,17 @@ PP_4203 in this batch. It also gives this core function a subunit-specific
 `molecular_function`, which the schema asks for whenever
 `contributes_to_molecular_function` is used. PP_0313 has no COFACTOR line, so no
 equivalent term is proposed there; see `PP_0313-notes.md`.
+
+That GO:0045251 definition was queried directly against OLS on 2026-12-02 and is
+quoted accurately. The term's full definition reads: "A protein complex
+facilitating the electron transfer from an acyl-CoA molecule to ubiquinone via
+its flavin adenine dinucleotide (FAD) cofactor. Usually contains an alpha and a
+beta subunit and the structural cofactor adenosine monophosphate (AMP). Part of
+a system that oxidizes an acyl-CoA molecule and reduces ubiquinone and other
+acceptors in the electron transport system." The term is current, not obsolete.
+Note that the definition supports the AMP claim at family level only; the
+evidence that this polypeptide binds AMP remains the UniProt COFACTOR line
+above, which is why the row is ISS rather than IC.
 
 ## Open questions
 
