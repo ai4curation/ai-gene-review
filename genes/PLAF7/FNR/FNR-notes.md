@@ -7,12 +7,13 @@ enzyme has a predicted apicoplast transit peptide, a ferredoxin reductase
 FAD-binding domain, an FNR nucleotide-binding domain and a curated EC 1.18.1.2
 ferredoxin-NADP(+) reductase reaction in `FNR-uniprot.txt`.
 
-All four FNR publications in the local cache are abstract-only, so this review
+All five FNR publications in the local cache are abstract-only, so this review
 quotes only the abstracts and UniProt's curated Swiss-Prot comments. The 2005
 FEBS Letters paper reconstituted P. falciparum LytB/IspH activity with an
 NADPH-dependent electron-transfer system made of ferredoxin and FNR
-[PMID:16289098]. That supports direct participation in MEP-pathway isoprenoid
-precursor synthesis, not the existing `GO:0010322` regulation wording.
+[PMID:16289098]. That shows that FNR/Fd can support the MEP-pathway terminal
+reaction in vitro, but FNR is upstream of LytB/IspH rather than itself being an
+MEP pathway enzyme.
 
 The two 2007 papers support the exact reductase activity and cofactor logic:
 Kimata-Ariga et al. showed that recombinant PfFNR selectively transfers
@@ -22,7 +23,10 @@ kinetically and crystallographically and found an inactive disulfide-linked
 homodimer that can be reduced back to the active enzyme [PMID:17258767].
 Balconi et al. later compared the FNR/Fd electron-transfer system and discussed
 redox-dependent monomer/dimer interconversion as a possible apicoplast
-regulatory mechanism, still needing in vivo testing [PMID:19523113].
+regulatory mechanism, still needing in vivo testing [PMID:19523113]. Crobu et
+al. then resolved PfFNR NADP(H)-site mutants, using mature recombinant numbering
+for His286 and Lys249 where UniProt uses precursor numbering for His341 and
+Lys304 [PMID:19736991].
 
 ## Annotation decisions
 
@@ -30,13 +34,20 @@ regulatory mechanism, still needing in vivo testing [PMID:19523113].
 | --- | --- | --- |
 | `GO:0004324 ferredoxin-NADP+ reductase activity` | `ACCEPT` | Exact EC/Rhea activity for the apicoplast NADPH-to-Fd reductase. |
 | `GO:0008937 ferredoxin-[NAD(P)H] reductase activity` | `MODIFY` to `GO:0004324` | Direct biochemical evidence resolves the broader ferredoxin reductase term to the NADPH-dependent reaction. |
-| `GO:0009055 electron transfer activity` | `MODIFY` to `GO:0004324` | True, but the same paper supports the exact FNR reaction. |
-| `GO:0010322 regulation of isopentenyl diphosphate biosynthetic process, methylerythritol phosphate pathway` | `MODIFY` to `GO:0019288` | FNR provides electrons to the MEP-pathway LytB/IspH enzyme rather than regulating the pathway. |
+| `GO:0009055 electron transfer activity` | `MODIFY` to `GO:0004324` | The carrier term should be retargeted to the exact flavoenzyme reductase reaction. |
+| `GO:0010322 regulation of isopentenyl diphosphate biosynthetic process, methylerythritol phosphate pathway` | `MARK_AS_OVER_ANNOTATED` | FNR reduces the Fd carrier upstream of LytB/IspH rather than directly participating in the MEP pathway. |
 | `GO:0016491 oxidoreductase activity` | `TOO_GENERAL` | Broad InterPro2GO parent of the exact FNR activity. |
 | `GO:0020011 apicoplast` | `ACCEPT` | Correct location for the bipartite-targeted plastidic FNR. |
 | `GO:0005515 protein binding` | `REMOVE` | The FNR-Fd interaction is part of the reductase reaction, but bare protein binding is uninformative. |
-| `GO:0042802 identical protein binding` | `MODIFY` to `GO:0042803` | The self-interaction is oxidative homodimerization, producing an inactive dimer whose physiological relevance is unconfirmed. |
+| `GO:0042802 identical protein binding` | `MARK_AS_OVER_ANNOTATED` | The self-interaction is oxidative homodimerization in vitro, producing an inactive dimer whose physiological relevance is unconfirmed. |
 | `GO:0071949 FAD binding` | `ACCEPT` | FAD is the curated cofactor and is resolved in PfFNR structures. |
+
+QuickGO comparator queries on 2026-12-02 returned `GO:0019288` rows for
+Arabidopsis `ISPG`/`ISPH` and Synechocystis `ispG`/`ispH`, but zero
+`GO:0019288` rows for the tested upstream reductants and carriers: Arabidopsis
+`FD1`, `FD2`, `FNR1`, `FNR2`; and Synechocystis `PetH`, `PetF`. That supports
+treating PfFNR as an upstream redox supplier rather than a direct MEP-pathway
+participant.
 
 ## PANTHER and PAINT note
 
