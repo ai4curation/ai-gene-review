@@ -33,9 +33,10 @@ intramitochondrial OPA1 clade and leaves the rest of the superfamily's scope
 unresolved. I treated the MX1/MX2 microtubule rows as
 `MARK_AS_OVER_ANNOTATED` rather than confident errors because there is no direct
 Mx-clade evidence in the cached literature, but the current family review has
-not scoped an Mx-specific PAINT loss. Plasma membrane, synapse, presynapse and
-synaptic vesicle budding are classical-dynamin projections and were not kept as
-Mx functions.
+not scoped an Mx-specific PAINT loss. Plasma membrane was marked over-annotated
+and traced to a classical-dynamin projection. Synapse, presynapse and synaptic
+vesicle budding were removed as classical-dynamin projections not kept as Mx
+functions.
 
 Most bare `GO:0005515 protein binding` rows were removed under the repository's
 generic protein-binding policy. The CCHFV nucleoprotein row was modified to
