@@ -83,7 +83,9 @@ RES = HERE / "results"
 # "every column this script reads" was itself an unchecked prose claim -- a new comparison
 # against an unlisted column would reintroduce the bare KeyError while this comment still
 # asserted completeness. read() therefore hands out Row dicts restricted to the listed columns,
-# so an unlisted access fails against the list by name rather than silently working.
+# so an unlisted access fails against the list by name rather than silently working. The key
+# callback is applied to the restricted Row too, since applying it to the raw csv row left a
+# path around the restriction.
 SOURCES = {
     "hel2i_allele_split.tsv": {
         "producer": "05_hel2i_allele_split.py",
@@ -214,7 +216,11 @@ def read(name, key):
                   f"or the file changed shape. Regenerate with {producer}, or update SOURCES")
             return None
         cols = SOURCES[name]["columns"]
-        return {key(r): Row({c: r[c] for c in cols}, name) for r in reader}
+        # The key callback is applied to the restricted Row, NOT to the raw csv row. Applying it
+        # to the raw row left one path around the restriction: a key lambda reading an unlisted
+        # column worked silently, which is the failure Row exists to prevent.
+        rows = (Row({c: r[c] for c in cols}, name) for r in reader)
+        return {key(row): row for row in rows}
 
 
 def row(table, key, name, what):
@@ -346,6 +352,11 @@ def main():
         return 1
     sources = ", ".join(f"results/{n}" for n in SOURCES)
     print(f"{len(checks)} figures checked against {sources}; {len(bad)} mismatched")
+    if prose_failed:
+        # Without this the last line read as a pass while the exit code said otherwise, because
+        # the figures really were all checked -- it was the docstring describing them that was
+        # wrong. Say so rather than leave the reader to reconcile the two.
+        print("FAILING on the docstring problems reported above, not on the figures")
     return 1 if (bad or prose_failed) else 0
 
 
