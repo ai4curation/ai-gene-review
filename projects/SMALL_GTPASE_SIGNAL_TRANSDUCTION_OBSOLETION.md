@@ -188,6 +188,12 @@ The focused follow-up passes pulled out the cases named in the first triage:
   6,031 exact GO_Central IBA rows span 86 PAINT nodes; 65 target rows are
   reviewed locally, with 17 rows where the PAINT row may still be the only
   switch-process statement on the gene.
+- [Group practice comparison](SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION/group_practice.md):
+  current exact QuickGO rows show PomBase has kept experimental use almost
+  entirely to septation initiation signaling, whereas MGI and FlyBase still
+  curate experimental rows directly to Ras/Rho/Rac/Rab/small-GTPase family
+  terms; the PomBase GAF case study shows Ras/Rho/Rab/ARF switches represented
+  as GTPase/GEF/GAP MFs plus specific downstream BPs.
 
 ## Candidate Policy Options
 
