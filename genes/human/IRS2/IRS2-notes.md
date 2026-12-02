@@ -28,6 +28,6 @@ than promoted to core direct human secretion annotations.
 
 IRS2 is kept with core cytosol and plasma-membrane rows. The PAINT extract shows that both cytosol and plasma-membrane
 projections include a one-to-one mouse Irs2 seed; because IRS2's core adaptor activity uses a soluble IRS2 pool that
-docks activated receptors at the membrane, the review keeps both locations. The Human Protein Atlas IRS2 subcellular
-page, checked on 2026-12-02, reported antibody HPA054664 detecting IRS2 in Cytosol in HEK293 and HeLa cells, with no
-staining in U2OS cells.
+docks activated receptors at the membrane, the review keeps both locations. The cached Human Protein Atlas IRS2
+subcellular page reports a supported Cytosol main location with antibody HPA054664, matching the deposited HPA `IDA`
+cytosol row.
