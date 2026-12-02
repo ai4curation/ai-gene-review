@@ -3,9 +3,9 @@
 ## Research inputs
 
 Falcon and Perplexity deep research were unavailable in this environment, so this review was curated from the cached
-UniProt record, cached GOA rows, PTHR10614 metadata, Reactome records and primary papers already present under
-`publications/`. The PAINT SQLite release was not locally available, so transferred PTHR10614 cellular-component rows
-were judged from the row evidence and were not given an explicit tree-loss interpretation.
+UniProt record, cached GOA rows, PTHR10614 metadata, Reactome records, the local PANTHER 19.0 tree extract and
+primary papers already present under `publications/`. Transferred PTHR10614 IBA rows were checked against
+`IRS1-phylo.yaml` before deciding PAINT-derived cellular-component calls.
 
 ## Curation summary
 

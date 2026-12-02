@@ -3,9 +3,9 @@
 ## Research inputs
 
 Falcon and Perplexity deep research were unavailable in this environment, so this review was curated from the cached
-UniProt record, cached GOA rows, PTHR10614 metadata, Reactome records and primary papers already present under
-`publications/`. The PAINT SQLite release was not locally available, so transferred PTHR10614 cellular-component rows
-were judged from the row evidence and were not given an explicit tree-loss interpretation.
+UniProt record, cached GOA rows, PTHR10614 metadata, Reactome records, the local PANTHER 19.0 tree extract and
+primary papers already present under `publications/`. Transferred PTHR10614 IBA rows were checked against
+`IRS2-phylo.yaml` before deciding PAINT-derived cellular-component calls.
 
 ## Curation summary
 
@@ -26,6 +26,7 @@ secretion statement in the cached abstract is from rat islets [PMID:15572028, "i
 insulin secretion"], so the human IRS2 `GO:0032024` rows are kept as non-core orthology-supported beta-cell outputs rather
 than promoted to core direct human secretion annotations.
 
-Cytosol is no longer a core location. The UniProt IRS2 cytosol statement is by similarity from mouse, and neither the
-Reactome compartments nor the HPA-derived row in the seeded annotations give primary human evidence for exact cytosol
-localization.
+IRS2 is kept with non-core cytosol rows and a core plasma-membrane role. The PAINT extract shows that both cytosol and
+plasma-membrane projections include a one-to-one mouse Irs2 seed; because IRS2's core adaptor activity is receptor
+proximal, the review places the active core at the plasma membrane while treating cytosol as a supported but less
+mechanistically specific pool.
