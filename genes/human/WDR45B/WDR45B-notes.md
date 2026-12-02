@@ -16,3 +16,6 @@
 - The SARS-CoV-2 spike IPI row from PMID:34504087 and the remaining bare WDR45B
   protein-binding rows are removed under the GO:0005515 policy; the TSC1-TSC2
   interaction is retained under the specific GO:0062078 term.
+- PMID:32483132 directly resolved the WIPI3 beta-propeller bound to the ATG2A
+  WIR peptide, so WDR45B gets a GO:0062079 ATG2-ATG18 complex assertion and
+  carries that complex on its PI3P/phagophore core.
