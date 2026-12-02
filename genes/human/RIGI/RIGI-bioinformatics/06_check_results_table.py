@@ -50,12 +50,19 @@ per-block counts above sum to EXPECTED -- the latter being something an earlier 
 this paragraph claimed could not be pinned -- wrongly, and eighteen lines below asserting
 29 + 3 + 3. The sum is pinnable and is now pinned. Separately, read() restricts each row to the
 columns SOURCES lists, so a comparison against an unlisted column fails by name instead of
-leaving that list quietly incomplete.
+leaving that list quietly incomplete. That covers the KEY reads as well as the comparisons: the
+key callback is applied to the restricted row, not to the raw csv row. Reverting it to the raw
+row would restore the silence this closes and nothing in the script would fail, which is why it
+is recorded here and not only at the code.
 
-Two boundaries this does NOT reach. The claim assertion pins the docstring, the constant and the
+Three boundaries this does NOT reach. The claim assertion pins the docstring, the constant and the
 printed message to EACH OTHER, not to the YAML: a third quote into a curated file that carried
 derived figures would leave all three copies consistent and all three wrong, and only a human
-re-grep would notice. And what genuinely cannot be pinned here is the DECOMPOSITION of the counts:
+re-grep would notice. A DUPLICATED key in a derived file is silent: read() builds a dict, so two
+rows sharing a key collapse and the last one wins, where a row that vanishes now names itself
+through row(). No file has a duplicate key today and this is deliberately not mechanised -- it is
+worth knowing which case the helper covers, not worth another assertion. And what genuinely
+cannot be pinned here is the DECOMPOSITION of the counts:
 nothing checks that the table's share is 29 rather than 28, so these counts and the
 "16 + 9 + 4 + 3 + 3" comment at the EXPECTED definition can still drift against each other
 while both sum correctly. Classifying checks by block would close that; it is not done here.
@@ -352,10 +359,12 @@ def main():
         return 1
     sources = ", ".join(f"results/{n}" for n in SOURCES)
     print(f"{len(checks)} figures checked against {sources}; {len(bad)} mismatched")
-    if prose_failed:
-        # Without this the last line read as a pass while the exit code said otherwise, because
-        # the figures really were all checked -- it was the docstring describing them that was
-        # wrong. Say so rather than leave the reader to reconcile the two.
+    if prose_failed and not bad:
+        # Only when the docstring is the SOLE cause. Without the `not bad` the previous version
+        # printed "not on the figures" directly below a line reporting N mismatched, which
+        # contradicted it and pointed the reader away from a wrong derived figure -- the fix for
+        # one false last line introducing another. With both failing, the MISMATCH lines and the
+        # docstring errors are already above and need no summary.
         print("FAILING on the docstring problems reported above, not on the figures")
     return 1 if (bad or prose_failed) else 0
 
