@@ -180,22 +180,37 @@ _FOLD = str.maketrans(
         "\u201c": '"',
         "\u201d": '"',
         "\u00a0": " ",
+        # The one character whose ``str.lower()`` expands, so folding it here -- before
+        # ``.lower()`` runs -- is what keeps ``_fold`` length-preserving. Verified
+        # exhaustively over every code point: U+0130 is the only grower and nothing
+        # shrinks, so one entry closes the whole class.
+        "\u0130": "I",
     }
 )
 
 
 def _fold(text: str) -> str:
-    """Fold *text* for matching, almost always without changing its length.
+    """Fold *text* for matching without changing its length.
 
-    The translate table is length-preserving by construction, but the trailing
-    ``str.lower()`` is not for every character -- U+0130 lowercases to two code
-    points. Callers that index the original string by an offset found in the fold must
-    check the two lengths first; ``find_truncation`` does.
+    Length preservation is what lets an offset found in the fold index the original,
+    and it is not free: ``str.lower()`` expands U+0130 to two code points, so the
+    table maps that character first. Verified exhaustively over every code point that
+    U+0130 is the only such character and that none shrink, so the table is enough --
+    but ``find_truncation`` still checks the two lengths, as a backstop against a
+    future Python widening the set.
 
     >>> len(_fold("don\u2019t \u2014 L\u2010aspartate")) == len("don\u2019t \u2014 L\u2010aspartate")
     True
     >>> _fold("L\u2010Aspartate\u2014X")
     'l-aspartate-x'
+
+    The expansion that would otherwise break the offsets, pinned so a regression in
+    the fold table shows up here:
+
+    >>> len(_fold("\u0130stanbul")) == len("\u0130stanbul")
+    True
+    >>> _fold("\u0130stanbul")
+    'istanbul'
     """
     return text.translate(_FOLD).lower()
 
@@ -365,15 +380,17 @@ def find_truncation(quote_text: str, source_text: str) -> Truncation | None:
 
     folded_source = _fold(source_text)
     if len(folded_source) != len(source_text):
-        # Every offset below indexes the ORIGINAL by a position found in the fold, so
-        # the two must line up. ``_fold`` ends in ``str.lower()``, which is not
-        # length-preserving for every character (U+0130 lowercases to two code
-        # points), and one such character before the match shifts the rest by one.
-        # The charge rule then decides on a neighbouring character, so report nothing
-        # rather than decide wrongly.
+        # A backstop that should never fire: ``_FOLD`` maps U+0130, the only character
+        # whose ``str.lower()`` expands, so the fold is length-preserving. It is kept
+        # because every offset below indexes the ORIGINAL by a position found in the
+        # fold, and the charge rule *decides* on one of those characters rather than
+        # merely slicing at it. Equality is sufficient and not merely necessary: no
+        # code point's lowercase is shorter, so a grower cannot be cancelled out by a
+        # shrinker and equal totals force a 1:1 correspondence at every position.
         return None
 
-    tokens = _fold(quote).split()
+    folded_quote = _fold(quote)
+    tokens = folded_quote.split()
     if not tokens:
         return None
     match = re.search(_GAP.join(re.escape(t) for t in tokens), folded_source)

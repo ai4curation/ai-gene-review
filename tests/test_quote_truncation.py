@@ -18,6 +18,7 @@ import pytest
 from ai_gene_review.validation.quote_truncation import (
     CutKind,
     _delimited_token,
+    _fold,
     audit_files,
     find_truncation,
     scan_document,
@@ -434,26 +435,22 @@ def test_a_completion_never_ends_on_a_hyphen() -> None:
     assert cut is None
 
 
-def test_a_source_whose_fold_changes_length_is_not_decided_on() -> None:
-    """Offsets into the folded source are only valid while the fold preserves length.
+def test_a_source_mentioning_istanbul_still_reports_its_cuts() -> None:
+    """The fold handles the one expanding character rather than abstaining on the file.
 
-    ``_fold`` ends in ``str.lower()``, which is not length-preserving for every
-    character: U+0130 LATIN CAPITAL LETTER I WITH DOT ABOVE lowercases to two code
-    points. One such character before the match shifts every later offset by one, so
-    the character read at the cut is the wrong one -- and since the charge rule
-    *decides* on that character, it would decide on a neighbour. Report nothing rather
-    than decide wrongly.
+    ``str.lower()`` expands U+0130 LATIN CAPITAL LETTER I WITH DOT ABOVE to two code
+    points, which would shift every offset after it and leave the charge rule deciding
+    on a neighbouring character. The first fix abstained for the whole document, so one
+    Turkish surname in a reference list silently cost every finding in that file.
+    ``_FOLD`` now maps the character instead -- before ``.lower()`` runs -- so the cut
+    is reported, which is the behaviour worth having.
     """
-    # 'İ' before the match: the fold grows by one, so the offset no longer lines up.
     source = "\u0130stanbul measured the light-induced step"
-    assert find_truncation("measured the light-", source) is None
-    # The same source without it still reports.
-    assert (
-        find_truncation(
-            "measured the light-", "Istanbul measured the light-induced step"
-        )
-        is not None
-    )
+    cut = find_truncation("measured the light-", source)
+    assert cut is not None
+    assert cut.continuation == "induced"
+    # The length-guard backstop is not what carries this: the fold really is equal.
+    assert len(_fold(source)) == len(source)
 
 
 def test_the_fallback_guard_tells_a_charge_sign_from_a_wrap_hyphen() -> None:

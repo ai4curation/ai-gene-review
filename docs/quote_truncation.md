@@ -85,9 +85,7 @@ A third class is dropped with no record: a remainder that opens on punctuation w
 is not a chemical-name bracket. `+`, `=`, `;` and `{` all reach `find_truncation` as
 a real cut and leave as `None`, because `_TOKEN` cannot match them and
 `_delimited_token` takes only `(` and `[`. A bracket followed by whitespace joins
-them: a bare opener names nothing, so `( ` is refused too. So does a source whose
-fold changes length — see the note on `_fold` below, where reporting nothing is
-preferred to deciding on the wrong character. For the operators that is arguably right —
+them: a bare opener names nothing, so `( ` is refused too. For the operators that is arguably right —
 `= 2 Fe(III)-` completing to `+ 2 H2O` adds an operator, not the chemistry the cut
 removed, which is a judgement about whether the clause is enough rather than a
 mechanical defect — and for `{` there is no honest completion to offer at all. But
@@ -252,25 +250,34 @@ U+2010 still finds its ASCII-hyphen source. That is the right behaviour for matc
 and the wrong input to every decision *about* dash flavour, because folding is
 precisely what destroys the distinction such a decision needs.
 
-Three defects on this branch came from testing a folded form where the claim was
-about the raw character:
+Two defects on this branch came from testing a folded form where the claim was about
+the raw character, and the margin fix was a third in its own way:
 
 - the charge rule, first written against `quote[-1]` when its own justification —
   a wrap hyphen in a source is always ASCII — is a claim about the **source**;
-- the same rule's premise, which holds only because U+2212 *is* in `_FOLD`, so the
-  quote matched and the cut looked real;
 - the fallback's no-hyphen guard, which used `_fold` and so refused a charge-terminal
   token as though a wrap had cut it.
+
+What made the first reachable at all is the mechanism rather than a third instance:
+U+2212 *is* in `_FOLD`, so the quote matched its source and the cut looked real.
 
 Each was a silent drop, which is the failure this module exists to find. The rule to
 carry forward: fold to match, read raw to decide. A fourth instance is likelier than
 it looks, because the folded form is always the one already in hand.
 
-`_fold` has a second trap in the same family. It ends in `str.lower()`, which is not
-length-preserving — U+0130 lowercases to two code points — so an offset found in the
-fold does not index the original once such a character appears before the match.
-`find_truncation` checks the two lengths and reports nothing when they differ, rather
-than deciding the charge rule on a neighbouring character.
+`_fold` had a second trap in the same family, and it is instructive that the first
+fix for it was the wrong shape. `str.lower()` expands U+0130 to two code points, so an
+offset found in the fold stops indexing the original once such a character appears —
+and the charge rule *decides* on one of those characters rather than merely slicing at
+it. The first fix compared the two lengths and abstained for the **whole document**,
+which meant one Turkish surname in a cached reference list silently cost every finding
+in that file: a wider drop than any this branch had closed. Mapping the character in
+`_FOLD`, which is applied before `.lower()`, makes the fold length-preserving instead,
+so such a document keeps reporting its cuts. Checked exhaustively over every code
+point that U+0130 is the only character whose lowercase expands and that none shrink,
+which is also what makes equal lengths *sufficient*: with no shrinkers, a grower
+cannot be cancelled out, so equal totals force a 1:1 correspondence everywhere. The
+length check stays as a backstop against a future Python widening that set.
 
 ## Fixing one
 
