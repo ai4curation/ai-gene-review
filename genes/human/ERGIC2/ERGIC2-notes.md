@@ -7,11 +7,14 @@ and toxin retrograde trafficking; this supports both the direct IMP row and the 
 PMID:31142615 supports ERGIC2's complex-level role with ERGIC3: the abstract states that human ERGIC2 and
 ERGIC3 form a heteromeric complex, cycle between the ER and Golgi, and act as cargo receptors in both
 anterograde and retrograde trafficking. The GO:0061852 row is therefore retained for ERGIC2, while the sibling
-GO:1990351 transporter-complex row is removed as a stale former parent after GO:0061852 moved under cargo
-receptor complex rather than transporter complex.
+GO:1990351 transporter-complex row is removed because GO:1990351 is not an is_a/part_of ancestor of the
+specific cargo-receptor complex term.
 
-Local OAK check on 2026-12-01: GO:0061852 ancestors through is_a/part_of include GO:0062137 cargo receptor
-complex and not GO:1990351 transporter complex; its direct parent is GO:0062137.
+Local OAK check on 2026-12-02 using GO release 2026-07-26
+(obo:go/releases/2026-07-26/extensions/go-plus.ofn): `runoak -i sqlite:.../go.db relationships GO:0061852`
+returned GO:0061852 --rdfs:subClassOf--> GO:0062137 cargo receptor complex and GO:0061852 --RO:0002216
+capable of part of--> GO:0006890; `runoak -i sqlite:.../go.db ancestors GO:0061852 -p i,p` returned
+GO:0062137 but not GO:1990351 transporter complex.
 
 UniProt curates ERGIC2 at the ERGIC membrane, cis-Golgi network membrane and ER membrane, with reported cytoplasm
 and nuclear localization. The nucleus rows are kept as non-core; the HPA nucleolus signal is not supported by

@@ -8,10 +8,13 @@ PMID:31142615 is the central direct ERGIC3 paper. Its abstract supports three di
 ERGIC2/ERGIC3 are ERV41/ERV46 orthologs that form a heteromeric cargo-receptor complex for anterograde and
 retrograde traffic; ERGIC3 binds to itself and to ERGIC2; and SERPINA1 and haptoglobin bind specifically to
 ERGIC3 and have decreased secretion after ERGIC3 depletion. These claims support keeping GO:0061852 and the
-ComplexPortal process rows while removing the now-stale transporter-complex parent GO:1990351.
+ComplexPortal process rows while removing GO:1990351, which is not an is_a/part_of ancestor of GO:0061852.
 
-Local OAK check on 2026-12-01: GO:0061852 ancestors through is_a/part_of include GO:0062137 cargo receptor
-complex and not GO:1990351 transporter complex; its direct parent is GO:0062137.
+Local OAK check on 2026-12-02 using GO release 2026-07-26
+(obo:go/releases/2026-07-26/extensions/go-plus.ofn): `runoak -i sqlite:.../go.db relationships GO:0061852`
+returned GO:0061852 --rdfs:subClassOf--> GO:0062137 cargo receptor complex and GO:0061852 --RO:0002216
+capable of part of--> GO:0006890; `runoak -i sqlite:.../go.db ancestors GO:0061852 -p i,p` returned
+GO:0062137 but not GO:1990351 transporter complex.
 
 ERGIC3 has a large block of IntAct protein-binding rows from ER membrane proteome interactome screens, mostly
 PMID:32296183 plus smaller PMID:33961781 and PMID:40205054 sets. Every row is retained as a separate
