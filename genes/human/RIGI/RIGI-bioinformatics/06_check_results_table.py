@@ -45,9 +45,17 @@ were prose no assertion could reach. So the sources are now declared once in SOU
 to read the files and to print the summary, and check_prose() asserts that this docstring
 names each of them and names no other .tsv.
 
-It also asserts that the per-block counts above sum to EXPECTED, which an earlier version of
+It also asserts that the docstring carries GUARDED_QUOTE_CLAIM verbatim, and that the
+per-block counts above sum to EXPECTED -- the latter being something an earlier version of
 this paragraph claimed could not be pinned -- wrongly, and eighteen lines below asserting
-29 + 3 + 3. The sum is pinnable and is now pinned. What genuinely is not is the DECOMPOSITION:
+29 + 3 + 3. The sum is pinnable and is now pinned. Separately, read() restricts each row to the
+columns SOURCES lists, so a comparison against an unlisted column fails by name instead of
+leaving that list quietly incomplete.
+
+Two boundaries this does NOT reach. The claim assertion pins the docstring, the constant and the
+printed message to EACH OTHER, not to the YAML: a third quote into a curated file that carried
+derived figures would leave all three copies consistent and all three wrong, and only a human
+re-grep would notice. And what genuinely cannot be pinned here is the DECOMPOSITION of the counts:
 nothing checks that the table's share is 29 rather than 28, so these counts and the
 "16 + 9 + 4 + 3 + 3" comment at the EXPECTED definition can still drift against each other
 while both sum correctly. Classifying checks by block would close that; it is not done here.
@@ -63,15 +71,19 @@ import csv, pathlib, re, sys
 HERE = pathlib.Path(__file__).resolve().parent
 RES = HERE / "results"
 
-# Every derived file this script reads, and which script writes it. Note that 05_ chains a
-# call to this one, so a run of 05_ compares the prose against
-# variant_structure_distances.tsv
-# and conservation_by_position.tsv without regenerating them -- they come from 03_. The
-# documented rerun block runs 01-05 in order, so that is consistent as committed; read() below
-# reports a missing file and names its producer rather than raising FileNotFoundError.
+# Every derived file this script reads, and which script writes it. Note that 05_ chains a call
+# to this one, so a run of 05_ compares the prose against variant_structure_distances.tsv and
+# conservation_by_position.tsv without regenerating them -- both come from 03_. The documented
+# rerun block runs 01-05 in order, so that is consistent as committed; read() below reports a
+# missing file, and a renamed column, by name and producer rather than raising.
 # producer: the script that writes it. columns: every column this script reads from it, checked
 # against the header when the file is opened, so a rename in 03_/05_ is reported by name here
 # instead of surfacing as a bare KeyError deep in a comparison.
+#
+# "every column this script reads" was itself an unchecked prose claim -- a new comparison
+# against an unlisted column would reintroduce the bare KeyError while this comment still
+# asserted completeness. read() therefore hands out Row dicts restricted to the listed columns,
+# so an unlisted access fails against the list by name rather than silently working.
 SOURCES = {
     "hel2i_allele_split.tsv": {
         "producer": "05_hel2i_allele_split.py",
@@ -131,11 +143,12 @@ EXPECTED = 35
 
 
 def check_prose():
-    """Assert the docstring's checkable claims: its source list, and its figure counts.
+    """Assert every claim in the module docstring that can be checked against the code.
 
-    These are the claims in the docstring that can be checked against the code, and they are
-    the kind that has drifted repeatedly. Adding a TSV without documenting it, naming one the
-    script does not read, or stating per-block counts that do not sum to EXPECTED, fails here.
+    Four arms, and this list is meant to stay exhaustive: adding a TSV without documenting it,
+    naming one the script does not read, stating per-block counts that do not sum to EXPECTED,
+    or dropping GUARDED_QUOTE_CLAIM from the docstring, each fails here. Every problem found is
+    reported before returning.
     """
     doc = __doc__ or ""
     problems = []
@@ -168,6 +181,24 @@ def check_prose():
     return 1 if problems else 0
 
 
+class Row(dict):
+    """A derived row holding only the columns SOURCES lists, so the list cannot fall behind.
+
+    Accessing a column that is not listed raises with the fix named, instead of either working
+    silently (leaving `columns` incomplete and the header check partial) or failing with a bare
+    KeyError once the file changes shape.
+    """
+
+    def __init__(self, data, name):
+        super().__init__(data)
+        self._name = name
+
+    def __missing__(self, column):
+        raise KeyError(
+            f"{column!r} is not in SOURCES['{self._name}']['columns']; add it there so the "
+            f"header check covers it (or correct the column name)")
+
+
 def read(name, key):
     """Load a derived TSV keyed by `key`, reporting a missing file or renamed column by name."""
     path = RES / name
@@ -182,7 +213,8 @@ def read(name, key):
             print(f"ERROR: results/{name} has no column {', '.join(missing)}; it was renamed "
                   f"or the file changed shape. Regenerate with {producer}, or update SOURCES")
             return None
-        return {key(r): r for r in reader}
+        cols = SOURCES[name]["columns"]
+        return {key(r): Row({c: r[c] for c in cols}, name) for r in reader}
 
 
 def row(table, key, name, what):
@@ -196,8 +228,11 @@ def row(table, key, name, what):
 
 
 def main():
-    if check_prose():
-        return 1
+    # Collected, not returned on: a wrong docstring does not make the figure comparisons
+    # meaningless, since SOURCES is the code's own truth rather than something read from the
+    # prose. Failing at the end surfaces both classes from one run. This is the same ordering
+    # rule as the MISMATCH loop below, one level out.
+    prose_failed = check_prose()
     split = read("hel2i_allele_split.tsv", lambda r: (r["position"], r["chain_4A2W"]))
     anchor = read("duck_card_anchor_ranking.tsv",
                   lambda r: (r["human_position"], r["chain_4A2W"], r["region"]))
@@ -311,7 +346,7 @@ def main():
         return 1
     sources = ", ".join(f"results/{n}" for n in SOURCES)
     print(f"{len(checks)} figures checked against {sources}; {len(bad)} mismatched")
-    return 1 if bad else 0
+    return 1 if (bad or prose_failed) else 0
 
 
 if __name__ == "__main__":
