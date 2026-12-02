@@ -122,6 +122,18 @@ severe alleles the authors argue the hydroxylase step is the in vivo bottleneck,
 in vitro lyase capacity does not translate into sex-steroid output in patients. The dissociation
 is a statement about the enzyme's two catalytic steps, not about pathway flux.
 
+Second caveat, on the assay design itself: the two reactions were measured on different substrate
+classes, hydroxylase on Delta4 progesterone and lyase on Delta5 17alpha-hydroxypregnenolone
+[DOI:10.20944/preprints202610.2735.v1 "17α-hydroxylase and 17,20-lyase activities were measured with [4-14C]-progesterone and [21-3H]-17α-hydroxypregnenolone and normalized to immunoreactive CYP17A1 abundance"].
+Each residual is expressed as a percentage of wild type *within its own assay*, so the intrinsic
+rate difference between the two substrates is controlled for and the comparison largely survives.
+What it does not exclude is a variant that selectively impairs Delta4 substrate handling: such a
+variant would show residual lyase above residual hydroxylase without any dissociation between the
+two reaction types. Since this dissociation is the whole reason the preprint is cited here, the
+alternative is worth stating. It does not put separability itself at risk, which rests on
+b5-dependence (PMID:9452426, PMID:40340376) and on the isolated 17,20-lyase deficiency alleles;
+the preprint corroborates that case rather than carrying it.
+
 ### The defect is catalytic, not loss of enzyme
 
 [DOI:10.20944/preprints202610.2735.v1 "All seven variants retained substantial immunoreactive protein, but below wild type, and the set-level reduction was significant in all assays"]
