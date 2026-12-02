@@ -289,9 +289,43 @@ method that the method did not support.
 No shrinkers is also what makes equal lengths *sufficient* rather than merely
 necessary: a grower cannot be cancelled out, so equal totals force a 1:1
 correspondence everywhere. The length check stays as a backstop against a future
-Python widening that set. The entry also widens matching, symmetrically — a dotless
-`I` in a quote finds an `İ` source and an `İ` in a quote finds a plain-`I` source — in
-the same direction as the dash entries beside it.
+Python widening that set — or, likelier, against a one-to-many entry being added to
+`_FOLD`, which is edited here where CPython's data is not;
+`test_every_fold_entry_maps_one_character_to_one` is what catches that. The entry also
+widens matching, symmetrically — a dotless `I` in a quote finds an `İ` source and an
+`İ` in a quote finds a plain-`I` source — in the same direction as the dash entries
+beside it.
+
+## Verify the set a claim covers, not the edit you made
+
+The rule above is about the code. This one is about the claims made for it, and it
+produced more rounds of review on this module than the code did.
+
+Seven assertions in this module's history outran the change they described. Each time
+the edit was right and the sentence about it was wrong, and each time the sentence
+checked the thing just written rather than the set it quantified over: *"hoisted"*
+examined the local variable added and not the remaining call sites; *"two tests"*
+counted the assertions written and not the functions; *"narrowed"* checked the two
+files touched and not the four places the phrase appeared; *"verified exhaustively"*
+described a sweep that fixed one character of a pair rather than exhausting contexts.
+
+The remedy is not more care — five rounds of intending to be more careful did not
+work. It is to grep for the claim before pushing it:
+
+```bash
+grep -rn "<the phrase the claim is about>" src/ docs/
+```
+
+Scope it to `src/` and `docs/`. **Not `history/`**: retracting a phrase requires
+quoting it, so an append-only record accumulates quotations of exactly the claims it
+retracts, and the audit over `history/` reports a permanent false positive. That
+scoping error happened too — inside the sentence asserting the audit, which is the
+eighth instance and the only self-refuting one.
+
+Note that this rule and the dash-flavour rule above are counted separately and are
+not the same thing. The dash rule counts *defects in the code* (two, plus the
+mechanism that made the first reachable). This one counts *claims about changes*. A
+reader meeting both should not try to reconcile the totals.
 
 ## Fixing one
 

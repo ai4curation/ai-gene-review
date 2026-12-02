@@ -18,6 +18,7 @@ import pytest
 from ai_gene_review.validation.quote_truncation import (
     CutKind,
     _delimited_token,
+    _FOLD,
     _fold,
     audit_files,
     find_truncation,
@@ -433,6 +434,19 @@ def test_a_completion_never_ends_on_a_hyphen() -> None:
         "the product L-aspartate-", "the product L-aspartate-\n  (5-phospho- and more"
     )
     assert cut is None
+
+
+def test_every_fold_entry_maps_one_character_to_one() -> None:
+    """The table's 1-to-1 convention is what makes ``translate`` length-preserving.
+
+    This is the likelier of the two ways the offsets can break: ``_FOLD`` is edited in
+    this repository, where CPython's lowercase data is not, so an entry such as
+    ``"Ĳ": "IJ"`` is a more plausible regression than a Unicode change. The convention
+    was asserted in a comment and enforced by nothing.
+    """
+    assert all(len(value) == 1 for value in _FOLD.values()), {
+        key: value for key, value in _FOLD.items() if len(value) != 1
+    }
 
 
 def test_a_source_mentioning_istanbul_still_reports_its_cuts() -> None:

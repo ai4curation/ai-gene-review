@@ -190,6 +190,9 @@ _FOLD = str.maketrans(
         # context-sensitive rule, Final_Sigma, and both of its outputs are single code
         # points (``σ`` and ``ς``), so no context can change a length. U+0130 is then
         # the only length-changer left, which a sweep of every code point confirms.
+        # The other way the offsets break is nearer to hand: this table is edited here,
+        # so a one-to-many entry added later would do it, which is what
+        # ``test_every_fold_entry_maps_one_character_to_one`` exists to catch.
         # A second sweep inside a two-character string agrees, though it fixes the
         # leading character rather than exhausting contexts -- all pairs would be
         # ~1.2e12 strings -- so it corroborates the rule above rather than proving it.
@@ -210,12 +213,21 @@ def _fold(text: str) -> str:
     code point confirms; a second sweep inside a two-character string agrees but fixes
     the leading character rather than exhausting contexts, so it corroborates the rule
     rather than establishing it. ``find_truncation`` still checks the two lengths, as
-    a backstop against a future Python widening the set.
+    a backstop against a future Python widening the set -- or, likelier, against a
+    one-to-many entry being added to the table above.
 
     >>> len(_fold("don\u2019t \u2014 L\u2010aspartate")) == len("don\u2019t \u2014 L\u2010aspartate")
     True
     >>> _fold("L\u2010Aspartate\u2014X")
     'l-aspartate-x'
+
+    The premise the argument above rests on, pinned because nothing else exercises it:
+    Final_Sigma changes *which* sigma is produced, never how many code points it takes.
+
+    >>> "\u03a3".lower(), "\u0391\u03a3".lower()[-1]
+    ('σ', 'ς')
+    >>> len("\u03a3".lower()), len("\u0391\u03a3".lower())
+    (1, 2)
 
     The expansion that would otherwise break the offsets, pinned so a regression in
     the fold table shows up here:
