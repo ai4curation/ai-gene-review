@@ -181,9 +181,16 @@ _FOLD = str.maketrans(
         "\u201d": '"',
         "\u00a0": " ",
         # The one character whose ``str.lower()`` expands, so folding it here -- before
-        # ``.lower()`` runs -- is what keeps ``_fold`` length-preserving. Verified
-        # exhaustively over every code point: U+0130 is the only grower and nothing
-        # shrinks, so one entry closes the whole class.
+        # ``.lower()`` runs -- is what keeps ``_fold`` length-preserving. It also
+        # widens matching, like the dash entries above: a quote typed with a dotless
+        # ``I`` now finds an ``İ`` source, which is the useful direction.
+        #
+        # Verified by sweeping every code point both alone and in a two-character
+        # string: U+0130 is the only length-changer and nothing shrinks. The second
+        # form matters because ``str.lower()`` is not purely per-code-point -- the
+        # Greek capital sigma takes its final form in context, so ``"ΑΣ".lower()``
+        # ends in ``ς`` where ``"Σ".lower()`` is ``σ`` -- but both sigmas are single
+        # code points, so no context-sensitive mapping changes a length.
         "\u0130": "I",
     }
 )
@@ -375,7 +382,8 @@ def find_truncation(quote_text: str, source_text: str) -> Truncation | None:
         The :class:`Truncation`, or ``None``.
     """
     quote = quote_text.strip()
-    if not _fold(quote).endswith("-"):
+    folded_quote = _fold(quote)
+    if not folded_quote.endswith("-"):
         return None
 
     folded_source = _fold(source_text)
@@ -389,7 +397,6 @@ def find_truncation(quote_text: str, source_text: str) -> Truncation | None:
         # shrinker and equal totals force a 1:1 correspondence at every position.
         return None
 
-    folded_quote = _fold(quote)
     tokens = folded_quote.split()
     if not tokens:
         return None

@@ -273,11 +273,19 @@ it. The first fix compared the two lengths and abstained for the **whole documen
 which meant one Turkish surname in a cached reference list silently cost every finding
 in that file: a wider drop than any this branch had closed. Mapping the character in
 `_FOLD`, which is applied before `.lower()`, makes the fold length-preserving instead,
-so such a document keeps reporting its cuts. Checked exhaustively over every code
-point that U+0130 is the only character whose lowercase expands and that none shrink,
-which is also what makes equal lengths *sufficient*: with no shrinkers, a grower
-cannot be cancelled out, so equal totals force a 1:1 correspondence everywhere. The
-length check stays as a backstop against a future Python widening that set.
+so such a document keeps reporting its cuts. Checked by sweeping every code point both
+alone and inside a two-character string: U+0130 is the only length-changer and nothing
+shrinks. The two-character form is the part that makes the sweep match the claim,
+because `str.lower()` is not purely per-code-point — the Greek capital sigma takes its
+final form in context, so `"ΑΣ".lower()` ends in `ς` where `"Σ".lower()` is `σ` — and
+a loop over single characters cannot see that mapping. Both sigmas are one code point,
+so the conclusion is unchanged, but a per-character sweep alone would not have
+established it. No shrinkers is also what makes equal lengths *sufficient* rather than
+merely necessary: a grower cannot be cancelled out, so equal totals force a 1:1
+correspondence everywhere. The length check stays as a backstop against a future
+Python widening that set, and the entry widens matching as well as fixing the length —
+a dotless `I` in a quote now finds an `İ` source, in the same direction as the dash
+entries beside it.
 
 ## Fixing one
 
