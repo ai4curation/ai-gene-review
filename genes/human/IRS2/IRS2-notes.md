@@ -26,7 +26,8 @@ secretion statement in the cached abstract is from rat islets [PMID:15572028, "i
 insulin secretion"], so the human IRS2 `GO:0032024` rows are kept as non-core orthology-supported beta-cell outputs rather
 than promoted to core direct human secretion annotations.
 
-IRS2 is kept with non-core cytosol rows and a core plasma-membrane role. The PAINT extract shows that both cytosol and
-plasma-membrane projections include a one-to-one mouse Irs2 seed; because IRS2's core adaptor activity is receptor
-proximal, the review places the active core at the plasma membrane while treating cytosol as a supported but less
-mechanistically specific pool.
+IRS2 is kept with core cytosol and plasma-membrane rows. The PAINT extract shows that both cytosol and plasma-membrane
+projections include a one-to-one mouse Irs2 seed; because IRS2's core adaptor activity uses a soluble IRS2 pool that
+docks activated receptors at the membrane, the review keeps both locations. The Human Protein Atlas IRS2 subcellular
+page, checked on 2026-12-02, reported antibody HPA054664 detecting IRS2 in Cytosol in HEK293 and HeLa cells, with no
+staining in U2OS cells.

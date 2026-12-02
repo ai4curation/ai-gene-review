@@ -18,9 +18,11 @@ insulin stimulation, the IRS-1 protein undergoes tyrosine phosphorylation and bi
 
 Unlike IRS2, direct human adipocyte evidence places an IRS1 pool at the plasma membrane and caveolae [PMID:15182363,
 "Part of insulin receptor substrate 1 (IRS1), the immediate downstream signal mediator, was colocalized with the insulin
-receptor in the plasma membrane and caveolae"]. The numerous Reactome cytosol location rows were therefore downgraded
-to `UNDECIDED`: those events use cytosol as a reaction compartment but do not provide primary evidence that the active
-IRS1 pool for each reaction is specifically cytosolic rather than just cytoplasmic or receptor-proximal.
+receptor in the plasma membrane and caveolae"]. The Human Protein Atlas IRS1 subcellular page, checked on 2026-12-02,
+reported Cytosol in human MCF-7, PC-3 and U2OS cells with antibodies HPA046433 and CAB005261; it also reported
+Nucleoplasm and Plasma membrane in subsets of those assays. The Reactome cytosol location rows are therefore kept as
+non-core: cytosol is a supported IRS1 pool, while direct receptor-proximal plasma-membrane and caveolar evidence better
+captures the core location of IRS1 adaptor signaling.
 
 Glucose-metabolic rows were kept narrow. PMID:16814735 supports IRS1 in human myoblast glucose metabolism [PMID:16814735,
 "IRS-1 and Akt2 were required for myoblast differentiation and glucose metabolism"], but the cached abstract does not
