@@ -64,16 +64,41 @@ HERE = pathlib.Path(__file__).resolve().parent
 RES = HERE / "results"
 
 # Every derived file this script reads, and which script writes it. Note that 05_ chains a
-# call to this one, so a run of 05_ compares the prose against variant_structure_distances.tsv
+# call to this one, so a run of 05_ compares the prose against
+# variant_structure_distances.tsv
 # and conservation_by_position.tsv without regenerating them -- they come from 03_. The
 # documented rerun block runs 01-05 in order, so that is consistent as committed; read() below
 # reports a missing file and names its producer rather than raising FileNotFoundError.
+# producer: the script that writes it. columns: every column this script reads from it, checked
+# against the header when the file is opened, so a rename in 03_/05_ is reported by name here
+# instead of surfacing as a bare KeyError deep in a comparison.
 SOURCES = {
-    "hel2i_allele_split.tsv": "05_hel2i_allele_split.py",
-    "duck_card_anchor_ranking.tsv": "05_hel2i_allele_split.py",
-    "variant_structure_distances.tsv": "03_variant_placement.py",
-    "conservation_by_position.tsv": "03_variant_placement.py",
+    "hel2i_allele_split.tsv": {
+        "producer": "05_hel2i_allele_split.py",
+        "columns": ["position", "chain_4A2W", "min_dist_CARD2_A",
+                    "min_dist_CARD-helicase_linker_A", "rna_min_dist_median_A",
+                    "rna_min_dist_range_A"],
+    },
+    "duck_card_anchor_ranking.tsv": {
+        "producer": "05_hel2i_allele_split.py",
+        "columns": ["human_position", "chain_4A2W", "region",
+                    "atom_pairs_within_4.5A_of_Hel2i", "min_dist_to_Hel2i_A"],
+    },
+    "variant_structure_distances.tsv": {
+        "producer": "03_variant_placement.py",
+        "columns": ["variant", "pdb", "chain", "min_dist_metal_fluoride_A", "min_dist_Mg_A"],
+    },
+    "conservation_by_position.tsv": {
+        "producer": "03_variant_placement.py",
+        "columns": ["position", "frac_identical"],
+    },
 }
+
+# The claim about which RESULTS.md prose a curated file quotes, stated ONCE here and used both
+# in the message printed when that block stops matching and in the docstring assertion below.
+# It was corrected in three separate copies over two rounds and the copy in the printed message
+# was missed each time, which is what deriving it from one constant prevents.
+GUARDED_QUOTE_CLAIM = "the only quoted sentence in section 4 that carries derived figures"
 
 LABELS = {"Arg109 (CARD2)": "109", "Glu510": "510", "Gln517": "517", "Asp550": "550"}
 # | <label> | <card2 A> / <card2 B> ... | <linker A> / <linker B> | <rna> | <reading> |
@@ -90,12 +115,12 @@ ANCHOR_IN_PROSE = re.compile(r"([\d]+) atom pairs at ([\d.]+) A here against [\d
 ALLELE_TABLE = re.compile(
     r"^\| Position \| min to CARD2[^\n]*\n\|[-| ]+\|\n((?:\|[^\n]*\n)+)", re.MULTILINE)
 # Section 4's Glu373 sentence, which RIGI-ai-review.yaml quotes verbatim as a file:
-# supporting_text. It is not the only RESULTS.md prose a curated file depends on -- the
-# retraction sentence is quoted too -- but it is the only quoted prose carrying derived
-# figures, so it is the only quoted prose this guard can pin. Neither existing check covered it: validate-quotes pins the YAML to RESULTS.md and the table guard pins the
-# table to its TSVs, so this sentence sat between them. The regex spans the WHOLE quoted
-# sentence, so the guarded unit is the quoted unit: all three of its derived figures, the
-# conservation percentage included.
+# supporting_text. What makes it the one this guard can pin is GUARDED_QUOTE_CLAIM above --
+# not restated here, because restating it is how the claim came to be wrong in three places.
+# Neither existing check covered it: validate-quotes pins the YAML to RESULTS.md and the table
+# guard pins the table to its TSVs, so this sentence sat between them. The regex spans the
+# WHOLE quoted sentence, so the guarded unit is the quoted unit: all three of its derived
+# figures, the conservation percentage included.
 GLU373_SENTENCE = re.compile(
     r"It is ([\d.]+) percent conserved, and sits ([\d.]+) A from the BeF3 gamma-phosphate "
     r"mimic and ([\d.]+) A from the magnesium ion in 5E3H")
@@ -113,37 +138,51 @@ def check_prose():
     script does not read, or stating per-block counts that do not sum to EXPECTED, fails here.
     """
     doc = __doc__ or ""
+    problems = []
     undocumented = [n for n in SOURCES if n not in doc]
+    if undocumented:
+        problems.append(f"this script reads {', '.join(sorted(undocumented))}, which its "
+                        "docstring does not name")
     # `[\w.]+` needs at least one character before `.tsv`, so the bare ".tsv" in the prose
     # above is not a match and does not count as a stray name.
     stray = [n for n in set(re.findall(r"[\w.]+\.tsv", doc)) if n not in SOURCES]
+    if stray:
+        problems.append(f"the docstring names {', '.join(sorted(stray))}, which this script "
+                        "does not read")
     # The per-block counts the docstring states must sum to EXPECTED. This pins the sum only;
     # the split between blocks is unchecked, as the docstring says.
     stated = [int(n) for n in re.findall(r"-- (\d+) figures", doc)]
     if sum(stated) != EXPECTED:
-        print(f"ERROR: the docstring's per-block counts {stated} sum to {sum(stated)}, but "
-              f"EXPECTED is {EXPECTED}")
-        return 1
-    if undocumented or stray:
-        if undocumented:
-            print(f"ERROR: this script reads {', '.join(sorted(undocumented))}, which its "
-                  "docstring does not name")
-        if stray:
-            print(f"ERROR: the docstring names {', '.join(sorted(stray))}, which this script "
-                  "does not read")
-        return 1
-    return 0
+        problems.append(f"the docstring's per-block counts {stated} sum to {sum(stated)}, but "
+                        f"EXPECTED is {EXPECTED}")
+    # The docstring must carry GUARDED_QUOTE_CLAIM verbatim, so the prose and the printed
+    # message cannot say different things about which quoted sentence is guarded.
+    if GUARDED_QUOTE_CLAIM not in doc:
+        problems.append(f"the docstring does not state GUARDED_QUOTE_CLAIM verbatim "
+                        f"({GUARDED_QUOTE_CLAIM!r}), so it can disagree with the message that "
+                        "block prints")
+    # Every problem is reported before returning, so an edit that breaks two of these at once
+    # does not hide one behind the other.
+    for problem in problems:
+        print(f"ERROR: {problem}")
+    return 1 if problems else 0
 
 
 def read(name, key):
-    """Load a derived TSV into a dict keyed by `key`, or report it missing by name."""
+    """Load a derived TSV keyed by `key`, reporting a missing file or renamed column by name."""
     path = RES / name
+    producer = SOURCES[name]["producer"]
     if not path.exists():
-        print(f"ERROR: {path.relative_to(HERE)} is missing; regenerate it with "
-              f"{SOURCES[name]}")
+        print(f"ERROR: {path.relative_to(HERE)} is missing; regenerate it with {producer}")
         return None
     with open(path) as fh:
-        return {key(r): r for r in csv.DictReader(fh, delimiter="\t")}
+        reader = csv.DictReader(fh, delimiter="\t")
+        missing = [c for c in SOURCES[name]["columns"] if c not in (reader.fieldnames or [])]
+        if missing:
+            print(f"ERROR: results/{name} has no column {', '.join(missing)}; it was renamed "
+                  f"or the file changed shape. Regenerate with {producer}, or update SOURCES")
+            return None
+        return {key(r): r for r in reader}
 
 
 def row(table, key, name, what):
@@ -152,7 +191,7 @@ def row(table, key, name, what):
         return table[key]
     except KeyError:
         print(f"ERROR: {what} ({key!r}) is missing from results/{name}; the panel or ortholog "
-              f"set behind it changed. Regenerate with {SOURCES[name]}")
+              f"set behind it changed. Regenerate with {SOURCES[name]['producer']}")
         return None
 
 
@@ -243,12 +282,13 @@ def main():
     # The prose attributes this figure to the OpenScientist run and asserts it equals chain B's
     # value exactly. So a mismatch here means that asserted coincidence has stopped holding, and
     # the fix is to retract the "exactly" claim -- not to edit the number to match this folder.
-    cmp("prose anchor min (attributed to the run, asserted equal to chain B)", prose.group(3), kb["min_dist_to_Hel2i_A"])
+    cmp("prose anchor min (attributed to the run, asserted equal to chain B)",
+        prose.group(3), kb["min_dist_to_Hel2i_A"])
 
     geom = GLU373_SENTENCE.search(text)
     if not geom:
-        print("ERROR: the Glu373 sentence no longer matches; it is the one RESULTS.md sentence a "
-              "curated file quotes, so 3 checks would have been skipped silently")
+        print(f"ERROR: the Glu373 sentence no longer matches; it is {GUARDED_QUOTE_CLAIM}, so "
+              "3 checks would have been skipped silently")
         return 1
     e373 = row(vsd, ("E373A", "5E3H", "A"), "variant_structure_distances.tsv",
                "Glu373 geometry in 5E3H chain A")
