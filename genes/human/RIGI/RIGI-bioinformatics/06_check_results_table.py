@@ -55,17 +55,30 @@ key callback is applied to the restricted row, not to the raw csv row. Reverting
 row would restore the silence this closes and nothing in the script would fail, which is why it
 is recorded here and not only at the code.
 
-Three boundaries this does NOT reach. The claim assertion pins the docstring, the constant and the
-printed message to EACH OTHER, not to the YAML: a third quote into a curated file that carried
-derived figures would leave all three copies consistent and all three wrong, and only a human
-re-grep would notice. A DUPLICATED key in a derived file is silent: read() builds a dict, so two
-rows sharing a key collapse and the last one wins, where a row that vanishes now names itself
-through row(). No file has a duplicate key today and this is deliberately not mechanised -- it is
-worth knowing which case the helper covers, not worth another assertion. And what genuinely
-cannot be pinned here is the DECOMPOSITION of the counts:
-nothing checks that the table's share is 29 rather than 28, so these counts and the
-"16 + 9 + 4 + 3 + 3" comment at the EXPECTED definition can still drift against each other
-while both sum correctly. Classifying checks by block would close that; it is not done here.
+Four boundaries this does NOT reach, and the first is the one with real consequence.
+
+STALENESS of the 03_ outputs. variant_structure_distances.tsv and conservation_by_position.tsv
+are written by 03_variant_placement.py, not by 05_, which is what chains a call to this check.
+So a run of 05_ compares the prose against two artifacts its own run did not regenerate: a stale
+03_ output passes against fresh prose, and those two files hold exactly the three Glu373 figures
+that reach a curated file. Nothing is wrong as committed, because the documented rerun block runs
+01-05 in order, and this is recorded rather than mechanised on purpose: an mtime comparison is
+the obvious check and is unreliable here, since a fresh clone gives every file the checkout time
+and would either fire constantly or never. The real guard is running the block in order.
+
+The CLAIM assertion pins the docstring, the constant and the printed message to EACH OTHER, not
+to the YAML: a third quote into a curated file that carried derived figures would leave all three
+copies consistent and all three wrong, and only a human re-grep would notice.
+
+A DUPLICATED key in a derived file is silent: read() builds a dict, so two rows sharing a key
+collapse and the last one wins, where a row that vanishes now names itself through row(). No file
+has a duplicate key today, and this is deliberately not mechanised -- it is worth knowing which
+case the helper covers, not worth another assertion.
+
+The DECOMPOSITION of the counts cannot be pinned: nothing checks that the table's share is 29
+rather than 28, so these counts and the "16 + 9 + 4 + 3 + 3" comment at the EXPECTED definition
+can still drift against each other while both sum correctly. Classifying checks by block would
+close that; it is not done here.
 
 Runs under a bare interpreter: `python3 06_check_results_table.py` from this folder, with
 nothing installed.
