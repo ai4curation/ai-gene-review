@@ -13,6 +13,12 @@ interferon-induced HIV-1 restriction factor that blocks a late post-entry,
 capsid-dependent step before normal nuclear accumulation and integration of
 viral DNA.
 
+PMID:24121441 found that the K131A and T151A mutations, which inhibit GTP
+binding and hydrolysis, did not block anti-HIV-1 activity. I therefore retained
+GTPase activity as a core conserved molecular function of MX2/MxB, but did not
+make that enzymatic activity the molecular function directly carrying
+`GO:0051607 defense response to virus`.
+
 The regulation of nucleocytoplasmic transport and cell-cycle rows both come
 from PMID:15184662. I retained the cell-cycle row as non-core because MX2 RNAi
 delayed G1/S progression, but marked the nucleocytoplasmic-transport row
