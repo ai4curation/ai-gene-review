@@ -15,9 +15,13 @@ What it checks, exactly:
     (duck_card_anchor_ranking.tsv) -- 29 figures in all;
   * the same four anchor figures where the divergence paragraph outside the table restates
     them, less the one pair count that has no local counterpart -- 3 figures;
-  * the one sentence in section 4 that a curated file quotes, all three of its figures:
+  * the only quoted sentence in section 4 that carries derived figures, all three of them:
     the conservation percentage (conservation_by_position.tsv) and the two Glu373 distances
-    (variant_structure_distances.tsv) -- 3 figures.
+    (variant_structure_distances.tsv) -- 3 figures. RIGI-ai-review.yaml quotes TWO sentences
+    from this file as file: supporting_text, not one: that Glu373 sentence and the retraction
+    beginning "So the earlier summary of this folder". The retraction carries no figures, so
+    this guard has nothing to pin it to -- but it is load-bearing for just validate-quotes,
+    and rewording it will fail that check. Both sentences are quoted; only one is guarded.
 
 Everything else in RESULTS.md is unchecked: the free prose of the reading column (as
 distinct from the anchor figures inside it, which are checked), and every other number in
@@ -39,8 +43,14 @@ the table's own section from 3 to 4 dropped section 4 out of that list and so ov
 coverage. It then said the script reads "the two derived TSVs" after a third was added. Both
 were prose no assertion could reach. So the sources are now declared once in SOURCES, used
 to read the files and to print the summary, and check_prose() asserts that this docstring
-names each of them and names no other .tsv -- which is the one part of this text that can be
-pinned to the code. The coverage counts above still cannot be, and remain prose.
+names each of them and names no other .tsv.
+
+It also asserts that the per-block counts above sum to EXPECTED, which an earlier version of
+this paragraph claimed could not be pinned -- wrongly, and eighteen lines below asserting
+29 + 3 + 3. The sum is pinnable and is now pinned. What genuinely is not is the DECOMPOSITION:
+nothing checks that the table's share is 29 rather than 28, so these counts and the
+"16 + 9 + 4 + 3 + 3" comment at the EXPECTED definition can still drift against each other
+while both sum correctly. Classifying checks by block would close that; it is not done here.
 
 Runs under a bare interpreter: `python3 06_check_results_table.py` from this folder, with
 nothing installed.
@@ -80,8 +90,9 @@ ANCHOR_IN_PROSE = re.compile(r"([\d]+) atom pairs at ([\d.]+) A here against [\d
 ALLELE_TABLE = re.compile(
     r"^\| Position \| min to CARD2[^\n]*\n\|[-| ]+\|\n((?:\|[^\n]*\n)+)", re.MULTILINE)
 # Section 4's Glu373 sentence, which RIGI-ai-review.yaml quotes verbatim as a file:
-# supporting_text -- the only RESULTS.md prose a curated file depends on. Neither existing
-# check covered it: validate-quotes pins the YAML to RESULTS.md and the table guard pins the
+# supporting_text. It is not the only RESULTS.md prose a curated file depends on -- the
+# retraction sentence is quoted too -- but it is the only quoted prose carrying derived
+# figures, so it is the only quoted prose this guard can pin. Neither existing check covered it: validate-quotes pins the YAML to RESULTS.md and the table guard pins the
 # table to its TSVs, so this sentence sat between them. The regex spans the WHOLE quoted
 # sentence, so the guarded unit is the quoted unit: all three of its derived figures, the
 # conservation percentage included.
@@ -95,15 +106,24 @@ EXPECTED = 35
 
 
 def check_prose():
-    """Assert the docstring's source list matches SOURCES, in both directions.
+    """Assert the docstring's checkable claims: its source list, and its figure counts.
 
-    This is the only claim in the docstring that can be checked against the code, and it is
-    the one that has drifted twice. Adding a TSV without documenting it, or naming one the
-    script does not read, fails here.
+    These are the claims in the docstring that can be checked against the code, and they are
+    the kind that has drifted repeatedly. Adding a TSV without documenting it, naming one the
+    script does not read, or stating per-block counts that do not sum to EXPECTED, fails here.
     """
     doc = __doc__ or ""
     undocumented = [n for n in SOURCES if n not in doc]
+    # `[\w.]+` needs at least one character before `.tsv`, so the bare ".tsv" in the prose
+    # above is not a match and does not count as a stray name.
     stray = [n for n in set(re.findall(r"[\w.]+\.tsv", doc)) if n not in SOURCES]
+    # The per-block counts the docstring states must sum to EXPECTED. This pins the sum only;
+    # the split between blocks is unchecked, as the docstring says.
+    stated = [int(n) for n in re.findall(r"-- (\d+) figures", doc)]
+    if sum(stated) != EXPECTED:
+        print(f"ERROR: the docstring's per-block counts {stated} sum to {sum(stated)}, but "
+              f"EXPECTED is {EXPECTED}")
+        return 1
     if undocumented or stray:
         if undocumented:
             print(f"ERROR: this script reads {', '.join(sorted(undocumented))}, which its "
@@ -124,6 +144,16 @@ def read(name, key):
         return None
     with open(path) as fh:
         return {key(r): r for r in csv.DictReader(fh, delimiter="\t")}
+
+
+def row(table, key, name, what):
+    """Fetch one row, or report which derived row vanished and which script to rerun."""
+    try:
+        return table[key]
+    except KeyError:
+        print(f"ERROR: {what} ({key!r}) is missing from results/{name}; the panel or ortholog "
+              f"set behind it changed. Regenerate with {SOURCES[name]}")
+        return None
 
 
 def main():
@@ -160,7 +190,10 @@ def main():
     for m in ROW.finditer(text):
         label = m.group(1)
         pos = LABELS[label]
-        a, b = split[(pos, "A")], split[(pos, "B")]
+        a = row(split, (pos, "A"), "hel2i_allele_split.tsv", f"{label} chain A")
+        b = row(split, (pos, "B"), "hel2i_allele_split.tsv", f"{label} chain B")
+        if a is None or b is None:
+            return 1
         seen += 1
         cmp(f"{label} CARD2 chain A", m.group(2), a["min_dist_CARD2_A"])
         cmp(f"{label} CARD2 chain B", m.group(3), b["min_dist_CARD2_A"])
@@ -180,7 +213,12 @@ def main():
                   "4 checks would have been skipped silently")
             return 1
         if anc:
-            ka, kb = anchor[(pos, "A", "CARD2")], anchor[(pos, "B", "CARD2")]
+            ka = row(anchor, (pos, "A", "CARD2"), "duck_card_anchor_ranking.tsv",
+                     f"{label} anchor chain A")
+            kb = row(anchor, (pos, "B", "CARD2"), "duck_card_anchor_ranking.tsv",
+                     f"{label} anchor chain B")
+            if ka is None or kb is None:
+                return 1
             cmp(f"{label} anchor pairs chain A", anc.group(1), ka["atom_pairs_within_4.5A_of_Hel2i"])
             cmp(f"{label} anchor min chain A", anc.group(2), ka["min_dist_to_Hel2i_A"])
             cmp(f"{label} anchor pairs chain B", anc.group(3), kb["atom_pairs_within_4.5A_of_Hel2i"])
@@ -194,7 +232,12 @@ def main():
     if not prose:
         print("ERROR: the divergence paragraph's anchor figures no longer match the expected wording")
         return 1
-    ka, kb = anchor[("109", "A", "CARD2")], anchor[("109", "B", "CARD2")]
+    ka = row(anchor, ("109", "A", "CARD2"), "duck_card_anchor_ranking.tsv",
+             "Arg109 anchor chain A")
+    kb = row(anchor, ("109", "B", "CARD2"), "duck_card_anchor_ranking.tsv",
+             "Arg109 anchor chain B")
+    if ka is None or kb is None:
+        return 1
     cmp("prose anchor pairs (chain A)", prose.group(1), ka["atom_pairs_within_4.5A_of_Hel2i"])
     cmp("prose anchor min (chain A)", prose.group(2), ka["min_dist_to_Hel2i_A"])
     # The prose attributes this figure to the OpenScientist run and asserts it equals chain B's
@@ -207,9 +250,13 @@ def main():
         print("ERROR: the Glu373 sentence no longer matches; it is the one RESULTS.md sentence a "
               "curated file quotes, so 3 checks would have been skipped silently")
         return 1
-    e373 = vsd[("E373A", "5E3H", "A")]
+    e373 = row(vsd, ("E373A", "5E3H", "A"), "variant_structure_distances.tsv",
+               "Glu373 geometry in 5E3H chain A")
+    c373 = row(cons, "373", "conservation_by_position.tsv", "position 373 conservation")
+    if e373 is None or c373 is None:
+        return 1
     cmp("Glu373 conservation (quoted into RIGI-ai-review.yaml)", geom.group(1),
-        float(cons["373"]["frac_identical"]) * 100)
+        float(c373["frac_identical"]) * 100)
     cmp("Glu373 distance to BeF3 (quoted into RIGI-ai-review.yaml)", geom.group(2),
         e373["min_dist_metal_fluoride_A"])
     cmp("Glu373 distance to Mg (quoted into RIGI-ai-review.yaml)", geom.group(3),
