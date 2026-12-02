@@ -25,13 +25,26 @@
   that AFR1 is the major efflux pump in the representative C. neoformans H99 and
   C. gattii R265 strains, because deleting AFR1 sharply reduced resistance to
   three xenobiotics and three triazoles.
+- `PMID:12519188` is abstract-only locally and establishes the original CnAFR1
+  gene identification from a BPY22.17/BPY22 comparison, including disruption and
+  reintroduction phenotypes for fluconazole resistance.
+- `PMID:16428784` and `PMID:19220870` are abstract-only locally and show that
+  AFR1 up-regulation in BPY22-derived strains changes the mouse fluconazole
+  response, virulence, intracellular survival in macrophages, and
+  microglial-phagosome maturation. I did not add a host-interaction GO row from
+  these overexpression phenotypes because the abstracts do not identify a direct
+  transported substrate or fungal process inside phagocytes.
 
 ## Deep Research
 
 - `just deep-research CRYN9 AFR1 --provider perplexity` could not run because
   the local deep-research client only exposed `claude_code` in this workspace.
-  I recorded the focused literature check here instead of creating a manual
-  provider-named file.
+- `just deep-research-claude-code CRYN9 AFR1` then failed because the
+  `claude_code` provider was not logged in, and `just deep-research-codex CRYN9
+  AFR1` failed because the `cyberian` provider was unavailable.
+- I recorded the focused primary-literature check in
+  `AFR1-deep-research-manual.md` instead of creating a provider-named file by
+  hand.
 
 ## Review Decisions
 
