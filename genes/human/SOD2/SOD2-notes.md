@@ -30,5 +30,4 @@ The many Ensembl Compara rows copied from rat or mouse stress-response
 annotations were reviewed conservatively. When a term was a stimulus-level or
 organismal response without cached human SOD2 support, I marked it
 `MARK_AS_OVER_ANNOTATED`; when the cached abstract did not expose the specific
-claim, as for mitochondrial nucleoid and neuron apoptotic process, I left the
-row `UNDECIDED`.
+claim, as for neuron apoptotic process, I left the row `UNDECIDED`.
