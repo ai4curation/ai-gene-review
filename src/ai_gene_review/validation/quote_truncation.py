@@ -201,10 +201,14 @@ def _fold(text: str) -> str:
 
     Length preservation is what lets an offset found in the fold index the original,
     and it is not free: ``str.lower()`` expands U+0130 to two code points, so the
-    table maps that character first. Verified exhaustively over every code point that
-    U+0130 is the only such character and that none shrink, so the table is enough --
-    but ``find_truncation`` still checks the two lengths, as a backstop against a
-    future Python widening the set.
+    table maps that character first. Verified by sweeping every code point both alone
+    and inside a two-character string -- U+0130 is the only length-changer and nothing
+    shrinks -- so the table is enough. The two-character form is what makes the sweep
+    cover the claim: ``str.lower()`` is not purely per-code-point, since the Greek
+    capital sigma takes its final form in context, and a loop over single characters
+    cannot see that mapping. Both sigmas are one code point, so no context-sensitive
+    mapping changes a length. ``find_truncation`` still checks the two lengths, as a
+    backstop against a future Python widening the set.
 
     >>> len(_fold("don\u2019t \u2014 L\u2010aspartate")) == len("don\u2019t \u2014 L\u2010aspartate")
     True
