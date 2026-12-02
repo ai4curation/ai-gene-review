@@ -182,15 +182,17 @@ _FOLD = str.maketrans(
         "\u00a0": " ",
         # The one character whose ``str.lower()`` expands, so folding it here -- before
         # ``.lower()`` runs -- is what keeps ``_fold`` length-preserving. It also
-        # widens matching, like the dash entries above: a quote typed with a dotless
-        # ``I`` now finds an ``İ`` source, which is the useful direction.
+        # widens matching, like the dash entries above, and symmetrically: a quote
+        # typed with a dotless ``I`` finds an ``İ`` source and a quote carrying ``İ``
+        # finds a plain-``I`` source.
         #
-        # Verified by sweeping every code point both alone and in a two-character
-        # string: U+0130 is the only length-changer and nothing shrinks. The second
-        # form matters because ``str.lower()`` is not purely per-code-point -- the
-        # Greek capital sigma takes its final form in context, so ``"ΑΣ".lower()``
-        # ends in ``ς`` where ``"Σ".lower()`` is ``σ`` -- but both sigmas are single
-        # code points, so no context-sensitive mapping changes a length.
+        # Why one entry is enough: Unicode gives ``str.lower()`` exactly one
+        # context-sensitive rule, Final_Sigma, and both of its outputs are single code
+        # points (``σ`` and ``ς``), so no context can change a length. U+0130 is then
+        # the only length-changer left, which a sweep of every code point confirms.
+        # A second sweep inside a two-character string agrees, though it fixes the
+        # leading character rather than exhausting contexts -- all pairs would be
+        # ~1.2e12 strings -- so it corroborates the rule above rather than proving it.
         "\u0130": "I",
     }
 )
@@ -201,14 +203,14 @@ def _fold(text: str) -> str:
 
     Length preservation is what lets an offset found in the fold index the original,
     and it is not free: ``str.lower()`` expands U+0130 to two code points, so the
-    table maps that character first. Verified by sweeping every code point both alone
-    and inside a two-character string -- U+0130 is the only length-changer and nothing
-    shrinks -- so the table is enough. The two-character form is what makes the sweep
-    cover the claim: ``str.lower()`` is not purely per-code-point, since the Greek
-    capital sigma takes its final form in context, and a loop over single characters
-    cannot see that mapping. Both sigmas are one code point, so no context-sensitive
-    mapping changes a length. ``find_truncation`` still checks the two lengths, as a
-    backstop against a future Python widening the set.
+    table maps that character first, and that one entry is enough for a reason rather
+    than a sample: Unicode gives ``str.lower()`` exactly one context-sensitive rule,
+    Final_Sigma, whose two outputs are both single code points, so no context can
+    change a length. U+0130 is then the only length-changer, which a sweep of every
+    code point confirms; a second sweep inside a two-character string agrees but fixes
+    the leading character rather than exhausting contexts, so it corroborates the rule
+    rather than establishing it. ``find_truncation`` still checks the two lengths, as
+    a backstop against a future Python widening the set.
 
     >>> len(_fold("don\u2019t \u2014 L\u2010aspartate")) == len("don\u2019t \u2014 L\u2010aspartate")
     True
