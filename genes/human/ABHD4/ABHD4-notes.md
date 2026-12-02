@@ -21,7 +21,7 @@ The provider deep-research command failed locally before writing an ABHD4 deep-r
 
 ## Family and PAINT
 
-PTHR42886 is heterogeneous. The SF21 ABHD4 branch has direct one-to-one mouse support for N-acylphospholipid hydrolysis at PTN002872540. The GO:0004622 PAINT term is too specific and names phosphatidylcholine, while the tested substrates are NAPE, lyso-NAPE, plasmalogen NAPE and NAPS; GO currently has no exact N-acylphospholipid hydrolase term, so the row is generalized to GO:0004620 and a new term is proposed.
+PTHR42886 is heterogeneous. The SF21 ABHD4 branch has direct one-to-one mouse support for N-acylphospholipid hydrolysis at PTN002872540. The GO:0004622 PAINT term is too specific and names phosphatidylcholine, while the tested substrates are NAPE, lyso-NAPE, plasmalogen NAPE and NAPS; GO:0102545 covers the phospholipase-B chemistry but not the N-acylated headgroup scope, so the row is generalized to GO:0102545 and a new term is proposed below it.
 
 The GO:0005811 lipid droplet IBD at PTN000106002 predates the ABHD4/ABHD5 duplication and is driven by ABHD5/Pummelig evidence. ABHD4 has a HuRI interaction with PLIN3, but that is not localization evidence, and there is no direct lipid-droplet localization in the ABHD4 UniProt record or cached hydrolase papers.
 
