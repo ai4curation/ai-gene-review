@@ -57,8 +57,11 @@ is recorded here and not only at the code.
 
 Four boundaries this does NOT reach, and the first is the one with real consequence.
 
-STALENESS of the 03_ outputs. variant_structure_distances.tsv and conservation_by_position.tsv
-are written by 03_variant_placement.py, not by 05_, which is what chains a call to this check.
+STALENESS of the 03_ outputs. This paragraph is the authoritative statement of it; the SOURCES
+comment below points here rather than repeating it, because duplicating a claim is what produced
+the GUARDED_QUOTE_CLAIM and source-list drifts. Both variant_structure_distances.tsv and
+conservation_by_position.tsv are written by 03_variant_placement.py, not by 05_, which is what
+chains a call to this check.
 So a run of 05_ compares the prose against two artifacts its own run did not regenerate: a stale
 03_ output passes against fresh prose, and those two files hold exactly the three Glu373 figures
 that reach a curated file. Nothing is wrong as committed, because the documented rerun block runs
@@ -80,6 +83,12 @@ rather than 28, so these counts and the "16 + 9 + 4 + 3 + 3" comment at the EXPE
 can still drift against each other while both sum correctly. Classifying checks by block would
 close that; it is not done here.
 
+One consequence of the staleness paragraph naming those two files: each is now named twice in this
+docstring, so deleting a single mention no longer trips check_prose()'s undocumented-source arm.
+That arm asserts NAMING, not mention count, and naming is still true -- but its sensitivity to an
+edit in the coverage list is lower than before, which is worth knowing when testing it. A test of
+that arm must remove every mention, operating on the extracted __doc__ rather than on file text.
+
 Runs under a bare interpreter: `python3 06_check_results_table.py` from this folder, with
 nothing installed.
 """
@@ -91,11 +100,11 @@ import csv, pathlib, re, sys
 HERE = pathlib.Path(__file__).resolve().parent
 RES = HERE / "results"
 
-# Every derived file this script reads, and which script writes it. Note that 05_ chains a call
-# to this one, so a run of 05_ compares the prose against variant_structure_distances.tsv and
-# conservation_by_position.tsv without regenerating them -- both come from 03_. The documented
-# rerun block runs 01-05 in order, so that is consistent as committed; read() below reports a
-# missing file, and a renamed column, by name and producer rather than raising.
+# Every derived file this script reads, and which script writes it. The consequence of two of
+# them coming from 03_ while 05_ is what chains this check is the STALENESS boundary, stated in
+# the module docstring above and deliberately not restated here -- one authoritative copy, since
+# duplicating a claim is what produced the GUARDED_QUOTE_CLAIM and source-list drifts. read()
+# below reports a missing file, and a renamed column, by name and producer rather than raising.
 # producer: the script that writes it. columns: every column this script reads from it, checked
 # against the header when the file is opened, so a rename in 03_/05_ is reported by name here
 # instead of surfacing as a bare KeyError deep in a comparison.
