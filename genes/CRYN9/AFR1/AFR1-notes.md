@@ -36,9 +36,10 @@
 ## Review Decisions
 
 - Accept direct and ARBA `GO:0140394` ABC-type azole transporter activity as a
-  specific core molecular-function row, add broader xenobiotic and efflux terms
-  for the non-azole substrate range, and keep `GO:0045117` plus `GO:0006855` as
-  the azole and broad-xenobiotic process rows.
+  specific core molecular-function row, add `GO:0008559` ABC-type xenobiotic
+  transporter activity for the non-azole substrate range, and keep `GO:0045117`
+  plus `GO:1990961` as the azole and plasma-membrane xenobiotic export process
+  rows.
 - Accept ATP binding, ATP hydrolysis, generic ABC-type transporter activity, and
   ATPase-coupled transmembrane transporter activity as correct conserved ABC
   pump properties, while using exact azole and broader xenobiotic transporter
