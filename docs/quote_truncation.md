@@ -81,6 +81,16 @@ quote written with an explicit `...` elision is matched there part by part and i
 **not located here**, so such a quote is silently absent from this report rather
 than reported as unchecked.
 
+A third class is dropped with no record: a remainder that opens on punctuation which
+is not a chemical-name bracket. `+`, `=`, `;` and `{` all reach `find_truncation` as
+a real cut and leave as `None`, because `_TOKEN` cannot match them and
+`_delimited_token` takes only `(` and `[`. For the operators that is arguably right —
+`= 2 Fe(III)-` completing to `+ 2 H2O` adds an operator, not the chemistry the cut
+removed, which is a judgement about whether the clause is enough rather than a
+mechanical defect — and for `{` there is no honest completion to offer at all. But
+the drop is unreported either way, so the count understates by however many of these
+exist, which nothing currently measures.
+
 In particular, do not read the finding count as a measure of the problem, and be
 careful which way round the error runs.
 
@@ -151,21 +161,80 @@ peroxidase's protein-bound heme substrate reads as free ferric iron.
 `_delimited_token` handles these. It runs to the **matching** closer, counting
 nesting rather than assuming there is none, then takes any tail that belongs to the
 same name — including one that starts on a hyphen, since the closer is usually
-mid-name (`(S)-isomers`). The span is deliberately not whitespace-delimited: a
-closer may enclose a space, and stopping early would offer `[cytochrome` and read
-as the free metal, which is the error the cut makes in the first place. An
-unbalanced opener falls back to the whitespace-delimited token, because a
-completion running to the end of the record would be worse than a short one.
+mid-name (`(S)-isomers`). Within a line the span is not whitespace-delimited, because
+a closer may enclose a space and stopping at it would offer `[cytochrome`, which
+reads as the free metal — the error the cut makes in the first place.
+
+**The scan covers one line.** A closer further down the record is not this name's
+closer, and the margin is stripped at position 0 only (see the section above), so a
+span reaching across a break would carry the next line's margin — reintroducing the
+very defect that section describes. The bound is also what makes the fallback
+reachable: scanning the whole remainder nearly always finds *some* closer, so an
+opener unbalanced within its line is the real case, not a completion running to the
+end of the record. The fallback clears the same bar as a `_TOKEN` completion, which
+never ends on a hyphen: a first token that is itself wrap-cut (`(5-phospho-`) offers
+nothing rather than another hyphen-terminal string, which would be a repair that
+repairs nothing.
+
+The bound has a cost worth stating. A bracketed name whose closer falls on the next
+line now gets the short completion argued against above — `[cytochrome` where the
+wrap splits `[cytochrome c]`. That is still strictly better than the silent drop
+which preceded it, and no corpus quote currently does this, so it is recorded rather
+than fixed; scanning two lines with the margin stripped from each and joining on a
+space would satisfy both constraints if a real case appears.
+
+`{` is **not** a delimiter here. In a UniProt record it opens an evidence tag, never
+a metabolite, and offering `{ECO:0000255|HAMAP-Rule:MF_00001}` would dress an
+annotation artefact as the chemistry the cut removed. A remainder opening on one is
+dropped with no record, which puts it in the same unreported class as `+`, `=` and
+`;` — see "What it does not find".
 
 Like the margin fix, this changes only the completion, never the kind: the gap has
 already decided `MID_WORD` versus `TOKEN_BOUNDARY` before the remainder is read.
 
-This case interacts with the margin fix in a way worth knowing. Measured by a
-per-finding diff across the corpus, the margin fix removed 72 findings and added
-none — because the margin it stopped offering as a completion was masking a
-remainder that began with a bracket. So that fix traded 72 misleading reports for
-72 silent omissions, and these two together are what turn them into 72 correct
-ones.
+### What the margin fix and this one add up to
+
+Measured on one tree with only the module swapped, which is the only way these
+numbers are comparable:
+
+| code | findings | |
+|---|--:|---|
+| pre-margin-fix | 1960 | but 133 completions carried the `CC` margin |
+| margin fix only | 1887 | margins gone, 73 findings dropped |
+| both | 1960 | **set-identical** to pre-margin-fix, 0 either way |
+
+All 73 restored findings were margin-carrying before the margin fix, so the 133
+split into 60 corrected in place and 73 dropped and now recovered. The two fixes
+together restore pre-margin-fix recall exactly, with real chemistry where the
+margins were.
+
+The margin fix's own removal count is **73 on this tree and 72 on the older one** it
+was first measured against. That gap is corpus drift, not an off-by-one: it is the
+same code-versus-corpus conflation this document warns about under "Wrap artifacts",
+and it is why the table above holds the tree fixed and swaps only the module.
+
+## A quote whose source carries a charge sign
+
+A quote is **not** reported when the source character at the cut is U+2212 MINUS
+SIGN. `_fold` normalises it to a hyphen so the quote matches, which also makes a
+trailing charge sign look like a wrap — `HCO3−`, `O 2 −`, `Psen1−/−;Psen2−/−` — but
+what follows such a quote is apparatus rather than the rest of a name: a citation, a
+measurement, the reference marker `[39]`.
+
+The rule is keyed on the **source**, not the quote, and the distinction matters.
+"A wrap hyphen is always ASCII" is a claim about the source; the quote is the one
+string an agent typed or copied, and PDF extraction yields U+2212 over a page's
+ASCII hyphen. Keyed on the quote, such a genuine mid-word cut would be dropped with
+no trace — the failure this module exists to find, one layer along.
+
+Only U+2212 reaches the rule. U+207B SUPERSCRIPT MINUS is absent from `_FOLD`, so a
+quote ending in one never folds to a hyphen and the candidate gate rejects it first;
+it is named in `_CHARGE_SIGNS` so the set states the category rather than the current
+fold table. The dash punctuation — ASCII `-`, U+2010 to U+2015, U+00AD — all keep
+reporting, which `test_a_retyped_unicode_hyphen_is_still_a_cut` pins.
+
+This suppression is deliberate and silent, which is why it is written down: a reader
+who finds an unreported U+2212 cut should be able to tell a decision from a miss.
 
 ## Fixing one
 

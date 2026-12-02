@@ -418,6 +418,22 @@ def test_a_delimited_token_never_crosses_a_line() -> None:
     assert "CC" not in token
 
 
+def test_a_completion_never_ends_on_a_hyphen() -> None:
+    """The fallback must not hand back another hyphen-terminal string.
+
+    ``_TOKEN`` is built so a completion never ends on a hyphen (that is what makes a
+    completed quote complete), but the unbalanced-opener fallback took a whitespace
+    token verbatim -- so a bracketed name whose first token is itself wrap-cut gave
+    back ``(5-phospho-`` and the completed quote was still hyphen-terminal: a repair
+    that repairs nothing.
+    """
+    assert _delimited_token("(5-phospho- and more text") is None
+    cut = find_truncation(
+        "the product L-aspartate-", "the product L-aspartate-\n  (5-phospho- and more"
+    )
+    assert cut is None
+
+
 def test_an_evidence_tag_is_not_a_chemical_name() -> None:
     """``{`` opens a UniProt evidence tag, never a metabolite.
 

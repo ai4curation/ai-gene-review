@@ -275,6 +275,13 @@ def _delimited_token(text: str) -> str | None:
         >>> _delimited_token("(unclosed text\\nCC   a closer) later")
         '(unclosed'
 
+    The fallback clears the same bar as a ``_TOKEN`` completion, which never ends on a
+    hyphen, so a first token that is itself wrap-cut offers nothing rather than another
+    hyphen-terminal string:
+
+        >>> _delimited_token("(5-phospho- and more text") is None
+        True
+
     A brace is not a delimiter here, so an evidence tag is not offered as chemistry:
 
         >>> _delimited_token("{ECO:0000255|HAMAP-Rule:MF_00001} rest") is None
@@ -304,7 +311,12 @@ def _delimited_token(text: str) -> str | None:
                 tail = _DELIMITED_TAIL.match(line[i + 1 :])
                 return line[: i + 1] + (tail.group(0) if tail else "")
     # Unbalanced within the line: the whitespace-delimited token, not the remainder.
-    return line.split()[0]
+    # It has to clear the same bar as a ``_TOKEN`` completion, which never ends on a
+    # hyphen -- that is what makes a completed quote complete. A first token that is
+    # itself wrap-cut (``(5-phospho-``) would leave the completion hyphen-terminal: a
+    # repair that repairs nothing, so offer none.
+    fallback = line.split()[0]
+    return None if _fold(fallback).endswith("-") else fallback
 
 
 def find_truncation(quote_text: str, source_text: str) -> Truncation | None:
