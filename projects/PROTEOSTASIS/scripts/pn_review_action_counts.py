@@ -1,23 +1,37 @@
-"""Count review actions on existing GO annotations for the PN-reviewed genes.
+"""Counts quoted on the PROTEOSTASIS project page.
 
-Reads the gene reviews listed in ``review_batches.tsv`` and tallies the action
-on every annotation, keeping generic protein binding (GO:0005515) separate.
-These are the figures quoted in section 4.3 of ``projects/PROTEOSTASIS.md``.
-Run from the repository root::
+Two commands, both run from the repository root:
 
-    uv run python projects/PROTEOSTASIS/scripts/pn_review_action_counts.py
+``actions``
+    Tally the review action on every GO annotation of the gene reviews listed
+    in ``review_batches.tsv``, keeping generic protein binding (GO:0005515)
+    separate (section 4.3)::
+
+        uv run python projects/PROTEOSTASIS/scripts/pn_review_action_counts.py actions
+
+``workbook``
+    Summarize the PN workbook: genes, rows, cross-branch genes, and per-branch
+    row-level evidence (notes, references, domains) (section 1)::
+
+        uv run python projects/PROTEOSTASIS/scripts/pn_review_action_counts.py workbook
 """
 
 from __future__ import annotations
 
 import csv
-from collections import Counter
+from collections import Counter, defaultdict
 from pathlib import Path
 
+import openpyxl
 import typer
 import yaml
 
 REVIEW_BATCHES = Path("projects/PROTEOSTASIS/review_batches.tsv")
+WORKBOOK = Path(
+    "projects/PROTEOSTASIS/references/proteostasis_network_annotation_4_3_11_2026_0417.xlsx"
+)
+WORKBOOK_SHEET = "DENSE"
+NO_DOMAIN = {"", "(none)"}
 PROTEIN_BINDING = "GO:0005515"
 CONFIRMED = ("ACCEPT", "KEEP_AS_NON_CORE")
 CHANGED = ("MARK_AS_OVER_ANNOTATED", "MODIFY", "REMOVE")
@@ -25,7 +39,7 @@ CHANGED = ("MARK_AS_OVER_ANNOTATED", "MODIFY", "REMOVE")
 # new enum value) lands in the *_other_actions remainder, so each list closes.
 LISTED = CONFIRMED + CHANGED + ("UNDECIDED", "TOO_GENERAL")
 
-app = typer.Typer(help=__doc__)
+app = typer.Typer(help=__doc__, no_args_is_help=True)
 
 
 def review_paths(review_batches: Path) -> list[Path]:
@@ -95,8 +109,63 @@ def summarize(counts: Counter[tuple[str, bool]]) -> dict[str, int]:
     }
 
 
+def workbook_summary(workbook: Path, sheet: str = WORKBOOK_SHEET) -> dict[str, int]:
+    """Summarize genes, rows and per-branch row-level evidence in the workbook.
+
+    Columns are found by header name. A domain cell of ``(none)`` counts as no
+    domain. Keys are ``genes``, ``rows``, ``cross_branch_genes``,
+    ``single_role_genes`` and, per branch, ``<branch>|rows``, ``|notes``,
+    ``|references``, ``|signature_domains`` and ``|auxiliary_domains``.
+    """
+    rows = openpyxl.load_workbook(workbook, read_only=True)[sheet].iter_rows(
+        values_only=True
+    )
+    header = {str(name).strip(): i for i, name in enumerate(next(rows)) if name}
+
+    def cell(row: tuple, column: str) -> str:
+        value = row[header[column]] if column in header else None
+        return "" if value is None else str(value).strip()
+
+    branches_by_gene: dict[str, set[str]] = defaultdict(set)
+    roles: Counter[str] = Counter()
+    evidence: Counter[str] = Counter()
+    for row in rows:
+        gene, branch = cell(row, "Gene Symbol"), cell(row, "Branch")
+        if not gene or not branch:
+            continue
+        branches_by_gene[gene].add(branch)
+        roles[gene] += 1
+        evidence[f"{branch}|rows"] += 1
+        evidence[f"{branch}|notes"] += bool(cell(row, "Notes"))
+        evidence[f"{branch}|references"] += any(
+            cell(row, f"REF{i}") for i in range(1, 9)
+        )
+        evidence[f"{branch}|signature_domains"] += (
+            cell(row, "Signature domains") not in NO_DOMAIN
+        )
+        evidence[f"{branch}|auxiliary_domains"] += (
+            cell(row, "Auxiliary Domains") not in NO_DOMAIN
+        )
+    return {
+        "genes": len(roles),
+        "rows": sum(roles.values()),
+        "cross_branch_genes": sum(len(b) > 1 for b in branches_by_gene.values()),
+        "single_role_genes": sum(n == 1 for n in roles.values()),
+        **dict(sorted(evidence.items())),
+    }
+
+
 @app.command()
-def main(
+def workbook(
+    workbook: Path = typer.Option(WORKBOOK, help="PN workbook (xlsx)."),
+) -> None:
+    """Print the section 1 workbook figures, one per line."""
+    for key, value in workbook_summary(workbook).items():
+        print(f"{key}\t{value}")
+
+
+@app.command()
+def actions(
     review_batches: Path = typer.Option(REVIEW_BATCHES, help="Batch sidecar TSV."),
 ) -> None:
     """Print the section 4.3 figures, one per line."""

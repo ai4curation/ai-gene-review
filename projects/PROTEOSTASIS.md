@@ -125,11 +125,14 @@ for BAG1.
 
 The supporting evidence differs by branch:
 
-| Branch | Evidence in the workbook |
-|--------|--------------------------|
-| Autophagy–lysosome pathway | Free-text notes on all 1,003 rows and literature references on 1,001 |
-| Ubiquitin–proteasome system | Principal and auxiliary protein domains for each of 1,528 rows |
-| The other seven branches | Membership only: no row-level notes, references or domains |
+| Branch | Rows | Evidence in the workbook |
+|--------|-----:|--------------------------|
+| Autophagy–lysosome pathway | 1,048 | Free-text notes on 1,004 rows and literature references on 1,002 |
+| Ubiquitin–proteasome system | 1,693 | Signature domains on 1,416 rows, auxiliary domains on 994, literature references on 1,335 |
+| The other seven branches | 1,259 | Membership only: no row-level references or domains, and a note on a single row |
+
+These workbook figures come from the `workbook` command of
+[pn_review_action_counts.py](PROTEOSTASIS/scripts/pn_review_action_counts.py).
 
 ## 2. Why the PN cannot simply be loaded into GO
 
@@ -262,6 +265,7 @@ Across the 371 genes, 15,319 existing GO annotations were reviewed.
 - 128 annotations were proposed as new.
 
 These counts come from
+the `actions` command of
 [pn_review_action_counts.py](PROTEOSTASIS/scripts/pn_review_action_counts.py). The
 recurring patterns:
 
@@ -277,14 +281,17 @@ recurring patterns:
 - **Pathway bleed-through.** The ERAD ubiquitin ligases RNF5 and RNF185 carried
   "transmembrane transport" and "ER mannose trimming" from the pathways they
   act in, not from what they do.
-- **Generic "protein binding".** Autophagy receptors such as SQSTM1, NBR1 and
-  OPTN each carry dozens of uninformative protein-binding annotations; the
+- **Generic "protein binding".** Autophagy receptors carry many uninformative
+  protein-binding annotations (70 on SQSTM1, 33 on OPTN, 14 on NBR1); the
   informative function is *autophagy cargo adaptor activity* (`GO:0160247`).
 
-Some problems trace to a specific upstream record. These four are
-recorded as reports to the responsible resource, at the confidence shown: a
-confirmed case asks for the row to be fixed, a probable one asks the resource
-to check it.
+Some problems trace to a specific upstream record and are recorded as reports
+to the responsible resource. The table lists the four wrong-gene cases, at the
+confidence shown: a confirmed case asks for the row to be fixed, a probable one
+asks the resource to check it. Five more reviews report other kinds of
+upstream error, all as probable or suspected: a wrong term (GIGYF1) and a wrong
+evidence code (SRPRB) in Complex Portal, wrong qualifiers on IBA rows (RUBCN,
+UVRAG), and one other UniProt issue (GBA1).
 
 | Gene | Annotation | Problem | Resource | Confidence |
 |------|-----------|---------|----------|------------|
@@ -300,8 +307,9 @@ recorded as proposals for new terms rather than forced into a broad existing
 one:
 
 - **autophagic lysosome reformation**, the regeneration of lysosomes from
-  autolysosomes (GBA1, PIP5K1B, SPG11, ZFYVE26, SPNS1);
-- **ATG8-family protein deubiquitination** (UCHL1);
+  autolysosomes (proposed in the reviews of PIP5K1B, SPG11, ZFYVE26 and
+  AP5M1);
+- **ATG8-family protein deubiquitination** (UCHL1, USP10);
 - **lysosomal proton channel inhibitor activity** (LAMP1, acting on TMEM175);
 - **holdase chaperone activity**, binding unfolded proteins to prevent
   aggregation without refolding them (small HSPs), a function GO currently
@@ -417,10 +425,10 @@ other biology:
 | Signal peptidase (5) | none | |
 | Tail-anchored insertion by GET (7) and membrane insertion by EMC (7) | none | GET3 only in a viral MHC-I model |
 | N-glycosylation by OST (7) and the calnexin/calreticulin cycle (6) | none | CALR and PDIA3 only in MHC-I peptide loading; a fly model of ER N-glycan trimming exists |
-| ERAD: HRD1–SEL1L complex, derlins, mannose trimming (14) | none | SYVN1, AMFR and UBE2J1 only in unrelated signalling models |
+| ERAD: HRD1–SEL1L complex, derlins, mannose trimming (14) | none | SYVN1 and AMFR only in unrelated signalling models; UBE2J1 only in a model of RNF26 ubiquitinating SQSTM1 at the ER |
 | Proteasome assembly (8) | none | a fission yeast model exists |
 | CCT/TRiC chaperonin folding (8) | none | a fission yeast post-chaperonin tubulin folding model exists |
-| HSP70 and HSP90 chaperone cycles (15) | none | HSPA8 and STUB1 only as participants in chaperone-mediated autophagy or ubiquitination models |
+| HSP70 and HSP90 chaperone cycles (15) | none | HSPA8, HSPA1A, HSPBP1 and STUB1 appear, but only in chaperone-mediated autophagy, immune-signalling or ubiquitination models |
 | Mitochondrial import through TOM/TIM23 (9) | none | fly and fission yeast models exist |
 | Autophagic lysosome reformation (7) | none | GO also lacks the process term (section 4.4) |
 

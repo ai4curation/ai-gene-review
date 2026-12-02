@@ -153,7 +153,7 @@ def test_action_counts_separate_protein_binding(tmp_path: Path) -> None:
     batches.write_text(
         f"gene_symbol\treview_yaml_path\nGENE1\t{review}\nGENE1\t{review}\n"
     )
-    result = runner.invoke(counts.app, ["--review-batches", str(batches)])
+    result = runner.invoke(counts.app, ["actions", "--review-batches", str(batches)])
     assert result.exit_code == 0, result.output
     figures = dict(line.split("\t") for line in result.output.strip().splitlines())
     assert figures["genes"] == "1"
@@ -166,3 +166,42 @@ def test_action_counts_separate_protein_binding(tmp_path: Path) -> None:
     assert figures["new"] == "1"
     assert figures["binding_other_actions"] == "1"
     assert figures["other_other_actions"] == "1"
+
+
+def test_workbook_summary_counts_evidence_per_branch(tmp_path: Path) -> None:
+    """Cross-branch genes, single-role genes and per-branch evidence are counted;
+    a "(none)" domain cell is not a domain."""
+    path = tmp_path / "pn.xlsx"
+    book = Workbook()
+    sheet = book.active
+    sheet.title = "DENSE"
+    sheet.append(
+        [
+            "Gene Symbol",
+            "Branch",
+            "Signature domains",
+            "Auxiliary Domains",
+            "Notes",
+            "REF1",
+        ]
+    )
+    sheet.append(
+        ["SQSTM1", "Autophagy-Lysosome Pathway", None, None, "receptor", "PMID:1"]
+    )
+    sheet.append(
+        ["SQSTM1", "Ubiquitin Proteasome System", "IPR000270", "(none)", None, "PMID:2"]
+    )
+    sheet.append(["HSPA8", "Cytonuclear proteostasis", None, None, None, None])
+    sheet.append([None, "Cytonuclear proteostasis", None, None, None, None])
+    book.save(path)
+    result = runner.invoke(counts.app, ["workbook", "--workbook", str(path)])
+    assert result.exit_code == 0, result.output
+    figures = dict(line.split("\t") for line in result.output.strip().splitlines())
+    assert figures["genes"] == "2"
+    assert figures["rows"] == "3"
+    assert figures["cross_branch_genes"] == "1"
+    assert figures["single_role_genes"] == "1"
+    assert figures["Autophagy-Lysosome Pathway|notes"] == "1"
+    assert figures["Ubiquitin Proteasome System|references"] == "1"
+    assert figures["Ubiquitin Proteasome System|signature_domains"] == "1"
+    assert figures["Ubiquitin Proteasome System|auxiliary_domains"] == "0"
