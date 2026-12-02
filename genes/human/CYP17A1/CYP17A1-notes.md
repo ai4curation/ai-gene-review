@@ -162,3 +162,25 @@ instead.
   cytochrome b5 stimulation would predict. If this survives peer review it is relevant to how
   this review describes b5-dependence of the lyase reaction, which currently rests on
   PMID:9452426 and PMID:40340376. Not acted on while the source is a preprint.
+
+### Correction to the bullet above (2026-12-02)
+
+The bullet singles out R449H, and that framing does not survive checking. The preprint reports
+residual lyase above residual hydroxylase for **all seven** variants, so R449H is not distinguished
+from the other six on the data, and nothing here or elsewhere in the gene folder gives a reason to
+expect R449 in particular to lose cytochrome b5 stimulation selectively. The residues mapped to the
+P450c17 redox-partner interaction are K89, R347 and R358
+[PMID:11196445 "key residues involved in the interaction with redox partner proteins, including K89, R347, and R358"],
+and none of the preprint's seven variants is at one of them; R340H is the nearest at seven residues
+from R347, which is proximity rather than identity.
+
+The direction a redox-partner-impairing lesion moves the two activities is the opposite of the
+preprint's pattern, and that is peer-reviewed primary data rather than inference
+[PMID:9326943 "the mutants retained 17 alpha-hydroxylase activity but had minimal 17,20-lyase activity"]
+[PMID:9326943 "electron transfer for the 17,20-lyase reaction is selectively lost or diverted to uncoupling reactions"].
+
+So the question worth asking is about the uniform seven-variant ordering, not about R449H, and it is
+recorded that way in `suggested_questions`. Whether it can be answered at all depends on something
+the abstract does not state: whether cytochrome b5 was co-expressed in the HEK293T system. In a
+b5-poor background neither wild type nor the variants report on b5 responsiveness, and the
+measurements cannot speak to b5 selectivity in either direction.
