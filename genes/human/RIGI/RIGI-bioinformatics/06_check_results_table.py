@@ -55,17 +55,19 @@ key callback is applied to the restricted row, not to the raw csv row. Reverting
 row would restore the silence this closes and nothing in the script would fail, which is why it
 is recorded here and not only at the code.
 
-Four boundaries this does NOT reach, and the first is the one with real consequence.
+Four boundaries this does NOT reach, and the first is the one with real consequence. Each is
+named by its keyword below; the paragraph after them is a note on testing, not a fifth boundary.
 
 STALENESS of the 03_ outputs. This paragraph is the authoritative statement of it; the SOURCES
 comment below points here rather than repeating it, because duplicating a claim is what produced
-the GUARDED_QUOTE_CLAIM and source-list drifts. Which files those are, and which script writes
-each, is in SOURCES and is not repeated here either -- naming them in prose would restate the
-machine-readable producer mapping, and would also cost check_prose()'s undocumented-source arm
-its sensitivity by giving two of them a second mention in this docstring. A run of 05_ chains
-this check but regenerates only its own two outputs, so it compares the prose against the two
-03_ outputs as it finds them: a stale 03_ output passes against fresh prose, and those two files
-hold exactly the three Glu373 figures that reach a curated file. Nothing is wrong as committed,
+the GUARDED_QUOTE_CLAIM and source-list drifts. Which files those are, which script writes each,
+and how many come from where is in SOURCES and is not repeated here either -- restating the
+mapping in prose, whether as filenames or as a count, leaves a copy that can drift from the code,
+and naming the files would also cost check_prose()'s undocumented-source arm its sensitivity by
+giving them a second mention in this docstring. A run of 05_ chains this check but regenerates
+only its own outputs, so it compares the prose against the 03_ outputs as it finds them: a stale
+03_ output passes against fresh prose, and those files hold the three Glu373 figures that reach a
+curated file. Nothing is wrong as committed,
 because the documented rerun block runs 01-05 in order, and this is recorded rather than
 mechanised on purpose: an mtime comparison is the obvious check and is unreliable here, since a
 fresh clone gives every file the checkout time and would either fire constantly or never. The
@@ -100,10 +102,12 @@ import csv, pathlib, re, sys
 HERE = pathlib.Path(__file__).resolve().parent
 RES = HERE / "results"
 
-# Every derived file this script reads, and which script writes it. The consequence of two of
-# them coming from 03_ while 05_ is what chains this check is the STALENESS boundary, stated in
-# the module docstring above and deliberately not restated here -- one authoritative copy, since
-# duplicating a claim is what produced the GUARDED_QUOTE_CLAIM and source-list drifts. read()
+# Every derived file this script reads, and which script writes it. This dict is the authoritative
+# producer mapping: how many come from 03_ rather than 05_, and which, is read from here and is
+# not restated in prose anywhere. The consequence of some of them coming from 03_ while 05_ is
+# what chains this check is the STALENESS boundary, stated in the module docstring above and
+# deliberately not restated here either -- one copy and a pointer, since duplicating a claim is
+# what produced the GUARDED_QUOTE_CLAIM and source-list drifts. read()
 # below reports a missing file, and a renamed column, by name and producer rather than raising.
 # producer: the script that writes it. columns: every column this script reads from it, checked
 # against the header when the file is opened, so a rename in 03_/05_ is reported by name here
