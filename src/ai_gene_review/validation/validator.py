@@ -65,6 +65,7 @@ from ai_gene_review.validation.uniprot_quote_source import (
     validate_uniprot_quote_sources,
 )
 from ai_gene_review.validation.goa_support import validate_goa_support
+from ai_gene_review.validation.lrv_upgrade_baseline import baseline_note, baselined_cause
 from ai_gene_review.validation.tree_evidence import check_tree_evidence
 from ai_gene_review.validation.obsolete_authored_terms import (
     build_label_lookup,
@@ -258,6 +259,12 @@ def validate_reference_finding_supporting_text(
                 suggestion = (
                     "Replace the quote with an exact substring from the cached publication"
                 )
+            # A failure listed in the linkml-reference-validator 0.9 upgrade baseline
+            # is a warning for its grace period; the baseline only shrinks.
+            cause = baselined_cause(path, reference_id, supporting_text)
+            if cause is not None:
+                severity = ValidationSeverity.WARNING
+                message += baseline_note(cause)
             report.add_issue(
                 severity,
                 f"{prefix} for {reference_id}: {message}",

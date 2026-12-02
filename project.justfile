@@ -1603,6 +1603,15 @@ full-text-flag-allowlist *args:
 sync-signed-excerpts source *args:
     uv run linkml-reference-validator excerpts sync --source {{source}} --signed-excerpts-dir signed_excerpts --referenced-in 'genes/**/*-ai-review.yaml' --config {{ref_validator_config}} {{args}}
 
+# Example: just lrv-upgrade-baseline scan
+#          just lrv-upgrade-baseline prune
+# Count quotes and titles listed in conf/lrv_upgrade_baseline.yaml (the grace
+# baseline for failures linkml-reference-validator 0.9 introduced) by cause, and
+# drop entries that now pass. The file only shrinks.
+[group('QC')]
+lrv-upgrade-baseline *args:
+    uv run python -m ai_gene_review.validation.lrv_upgrade_baseline {{args}}
+
 # Example: just local-quote-baseline --prune
 #          just local-quote-baseline --report reports/local-quote-failures.yaml
 # Measure or shrink the baseline of known non-verbatim file:/Reactome: quotes
