@@ -113,7 +113,8 @@ def workbook_summary(workbook: Path, sheet: str = WORKBOOK_SHEET) -> dict[str, i
     """Summarize genes, rows and per-branch row-level evidence in the workbook.
 
     Columns are found by header name, and a missing column raises rather than
-    counting as no evidence. Rows without a gene symbol are skipped. A domain
+    counting as no evidence. Rows without a gene symbol are skipped; a gene row without a
+    Branch raises, since every count is keyed by branch. A domain
     cell of ``(none)`` counts as no domain. Keys are ``genes``, ``rows``, ``cross_branch_genes``,
     ``single_role_genes`` and, per branch, ``<branch>|rows``, ``|notes``,
     ``|references``, ``|signature_domains`` and ``|auxiliary_domains``.
@@ -137,6 +138,8 @@ def workbook_summary(workbook: Path, sheet: str = WORKBOOK_SHEET) -> dict[str, i
         gene, branch = cell(row, "Gene Symbol"), cell(row, "Branch")
         if not gene:
             continue
+        if not branch:
+            raise ValueError(f"workbook row for {gene} has no Branch")
         branches_by_gene[gene].add(branch)
         roles[gene] += 1
         evidence[f"{branch}|rows"] += 1
