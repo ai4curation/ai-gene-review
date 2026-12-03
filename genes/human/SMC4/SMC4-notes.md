@@ -6,4 +6,4 @@ SMC4 is the SMC4 ATPase shared by condensin I and condensin II. UniProt records 
 
 The Onn et al. reconstitution paper supports SMC4 as the C-terminal kleisin-interacting SMC ATPase in both condensin I and condensin II [PMID:17268547]. Reactome rows place SMC4-containing condensin I and II in regulatory phosphorylation and centromere/chromatin-targeting events, but several Reactome event files expose only pathway-level summaries rather than a participant table showing the asserted cytosol or nucleoplasm compartments; those rows were kept undecided rather than over-read.
 
-Ensembl-Compara mouse transfers to B-cell, cortex, V(D)J and generic cell-development terms were treated as over-propagated developmental consequences. They do not describe the direct chromosome-condensation activity of the human SMC4 product.
+Ensembl-Compara mouse transfers to B-cell, cortex, V(D)J and generic cell-development terms were kept as non-core developmental consequences. They do not describe the direct chromosome-condensation activity of the human SMC4 product, but the mouse sources support condensin roles in neural stem cell divisions and Ig kappa locus structure.
