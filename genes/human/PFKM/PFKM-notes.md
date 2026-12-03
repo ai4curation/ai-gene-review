@@ -56,3 +56,27 @@ UniProtKB: P08237. HGNC:8877. Muscle isoform of 6-phosphofructokinase (PFK-1), E
   (kidney-specific, IDA but not muscle enzyme core); membrane (IBA, is_active_in); nucleus + positive
   regulation of transcription by RNA pol II (moonlighting, CAFA IMP, context-specific/non-core);
   sperm principal piece (mouse-transfer IEA).
+
+## 2026-11-29 family refresh
+
+- Scope: refreshed `PFKM` together with newly reviewed human `PFKL` and `PFKP` in the
+  `PTHR13697` ATP-dependent 6-phosphofructokinase family.
+- `just paint-losses human PFKM` reported no IRD or IKR loss on the PFKM lineage.
+- The old `PFKM` YAML had collapsed source rows that now differ by `WITH/FROM`, especially
+  the 2026 IntAct PDZ-bait `GO:0005515` rows from PMID:36115835. The refreshed review
+  regenerates one `existing_annotations` entry per row in `PFKM-goa.tsv`, preserving
+  each `WITH/FROM` list.
+- Modernized the old actions:
+  - bare `GO:0005515` rows are `REMOVE`, matching the current protein-binding policy;
+  - `GO:0005737` cytoplasm is `TOO_GENERAL` beside retained cytosol rows;
+  - `GO:0008443` phosphofructokinase activity and `GO:0070061` fructose binding are
+    `MODIFY` rows with replacements to the more specific PFK-1 activity or
+    fructose-6-phosphate binding term;
+  - the PTN000344223 membrane IBA is `MARK_AS_OVER_ANNOTATED` with a propagation review;
+  - the core function was reduced to the catalytic PFK-1 activity in the cytosolic PFK
+    tetramer, because PFKM is the allosterically regulated glycolytic enzyme rather
+    than the executor of a separate upstream `GO:0006110` regulation-of-glycolysis
+    process. Effector and O-GlcNAc regulation are retained in the biological summary.
+- The old review used `file:human/PFKM/PFKM-uniprot.txt` references; the refreshed review
+  quotes `file:genes/human/PFKM/PFKM-uniprot.txt` instead so quote validation can resolve
+  the local UniProt cache.
