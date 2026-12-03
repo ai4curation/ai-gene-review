@@ -63,3 +63,13 @@
   switches the new parasitophorous-vacuole-space row to IDA, records the lack
   of a GO food-vacuole-lumen term, and adds the unresolved schizont/merozoite
   invasion hypothesis as a biology knowledge gap rather than a GO annotation.
+- The 19:18 round-6 AI review correctly identified the direct PMID:9879894
+  GO:0004177 row as the same case as the merged PLAF7 APP review's direct
+  aminopeptidase rows: the generic claim is sound, but the row's own evidence
+  supports the exact GO:0070006 metalloaminopeptidase child. The ARBA
+  GO:0004177 row remains ACCEPT because its supporting entity does not
+  establish zinc dependence. The same repair also brings the APP comparator
+  checks into the GO:0042540 and GO:0006508 reasons, clarifies the unpublished
+  personal-communication status of the DIGE/LC-MS-MS PV-lumen evidence, and
+  distinguishes first-Met endomembrane p120 products from the proposed
+  internal-Met nuclear product.
