@@ -2,6 +2,7 @@
 title: "Genome-wide validation: system-level plausibility of annotation sets"
 maturity: IN_PROGRESS
 tags: [PIPELINE, EVALUATION]
+collections: [MODELS]
 species: [ECOLI]
 last_reviewed: 2026-10-04
 autolink_gene_symbols: false
