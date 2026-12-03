@@ -52,3 +52,14 @@
   that the sibling PLAF7 APP review laterally MODIFYs the same broad process
   toward hemoglobin and peptide catabolism because it splits APP's food-vacuole
   and cytosolic roles into separate core functions.
+- The 16:00 AI review found two remaining action/reason mismatches. The repair
+  keeps the direct GO:0004177 aminopeptidase row ACCEPTed while spelling out
+  why that parent activity is still informative even though the 1998 paper also
+  supports GO:0070006, and it rewrites the nucleus rows to assert positive
+  p120-nucleus support from PMID:21659511 and UniProt while still recording the
+  stronger 2021 cytosol study as conflicting evidence. It also makes
+  GO:0006508 visible in `core_functions`, documents why the dipeptidase row is
+  part of the same active-site function rather than a second core function,
+  switches the new parasitophorous-vacuole-space row to IDA, records the lack
+  of a GO food-vacuole-lumen term, and adds the unresolved schizont/merozoite
+  invasion hypothesis as a biology knowledge gap rather than a GO annotation.
