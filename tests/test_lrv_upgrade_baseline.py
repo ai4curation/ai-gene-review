@@ -179,3 +179,35 @@ def test_committed_baseline_only_shrinks_and_has_a_deadline():
     text = BASELINE_PATH.read_text()
     assert f"Added {stored['added']}; target: empty by {stored['empty_by']}." in text
     assert yaml.safe_load(text)["entries"] == stored["entries"]
+
+
+def test_prediction_evidence_honours_the_baseline(tmp_path, monkeypatch):
+    """A listed prediction-review quote is a warning; unlisted, the same quote is an error."""
+    from ai_gene_review.validation.prediction_evidence import validate_prediction_evidence
+
+    review = PROJECT_ROOT / "genes/VIBCH/VC_1370/VC_1370-dashboard-predictions-review.yaml"
+
+    def errors() -> int:
+        report = validate_prediction_evidence(review, PROJECT_ROOT)
+        return sum(i.severity == ValidationSeverity.ERROR for i in report.issues)
+
+    assert errors() == 0
+    monkeypatch.setattr(lrv_upgrade_baseline, "BASELINE_PATH", _baseline(tmp_path))
+    assert errors() == 1
+    lrv_upgrade_baseline.load_baseline.cache_clear()
+
+
+def test_incoming_quote_check_honours_the_baseline(tmp_path, monkeypatch):
+    """A listed quote citing a changed source is marked baselined, an unlisted one is not."""
+    from ai_gene_review.validation.incoming_quote_dependencies import _baseline_marked
+    from ai_gene_review.validation.quote_check import Outcome, Quote, QuoteResult
+
+    quote = Quote(QUOTE_PATH, REF, TRUNCATED)
+    failed = QuoteResult(quote, Outcome.NOT_FOUND, "not found")
+    monkeypatch.setattr(lrv_upgrade_baseline, "BASELINE_PATH", _baseline(tmp_path))
+    assert not _baseline_marked(quote, failed, "x.yaml", {}, {}).baselined
+    listed = _baseline(tmp_path, (QUOTE_PATH, TRUNCATED, Cause.TRUNCATED_QUOTE))
+    monkeypatch.setattr(lrv_upgrade_baseline, "BASELINE_PATH", listed)
+    lrv_upgrade_baseline.load_baseline.cache_clear()
+    assert _baseline_marked(quote, failed, "x.yaml", {}, {}).baselined
+    lrv_upgrade_baseline.load_baseline.cache_clear()

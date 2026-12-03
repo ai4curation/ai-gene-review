@@ -27,6 +27,8 @@ validator plugin does not see file names. The file name is recorded for readers.
 
     just lrv-upgrade-baseline scan     # counts by cause, and entries that now pass
     just lrv-upgrade-baseline prune    # drop entries that now pass
+
+See ``docs/lrv_upgrade_baseline.md``.
 """
 
 from __future__ import annotations
