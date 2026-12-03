@@ -26,8 +26,8 @@ can be verified from the flatfile text alone. Those unsupported specific rows we
 
 The human CHP1 UniProt record cites PubMed:20720019 and summarizes a nuclear function in which CHP1 represses
 nucleolar UBF1 transcriptional activity and associates with the rDNA promoter. The PMID was not cached during
-this PR, so no new GO:0016479 row was proposed from it, but the claim is recorded in the top-level description
-and `suggested_questions` for follow-up.
+this PR, so no new GO:0016479 row was proposed from it; the claim is confined to `suggested_questions` for
+follow-up rather than stated as a settled function in the top-level description.
 
 No provider deep-research artifact was present for this review; the notes above capture the evidence checked
 while repairing the AI review.
