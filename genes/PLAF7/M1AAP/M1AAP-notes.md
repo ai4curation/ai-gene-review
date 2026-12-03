@@ -45,3 +45,10 @@
   interpretation of Azimzadeh et al.'s p120 PV-trafficking data, the primary
   paper's saponin-release result carries GO:0020004, and UniProt's CC:CAUTION is
   cited on the nucleus rows rather than on the cytoplasm granularity decision.
+- The round-4 AI review identified GO:0042540 hemoglobin catabolic process as a
+  supported pathway-level row that is neither an ancestor nor a descendant of
+  GO:0043171 or GO:0006508. The repair adds GO:0042540 as a new row and keeps
+  GO:0006508 accepted for M1AAP's direct peptide-bond hydrolysis, while noting
+  that the sibling PLAF7 APP review laterally MODIFYs the same broad process
+  toward hemoglobin and peptide catabolism because it splits APP's food-vacuole
+  and cytosolic roles into separate core functions.
