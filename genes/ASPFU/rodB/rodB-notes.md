@@ -18,6 +18,14 @@ and conidial immune inertia in the tested deletion panel [PMID:29371496, "In
 A. fumigatus, only RodA is responsible for all tested phenotypes:
 hydrophobicity, CW integrity, and phialides modifications"].
 
+Paris et al. cloned and disrupted `RODB` earlier. The abstract reports that
+`rodB` null conidia retained a wild-type-like rodlet layer and therefore that
+RodB, unlike RodA, is not required for rodlet formation; it also reports an
+altered surface in the `rodA rodB` double mutant, consistent with a minor wall
+role that is only exposed in a rodA-null background [PMID:12620846, "DeltarodB
+conidia had a rodlet layer similar to that of the wild-type conidia. Therefore,
+unlike RodAp, RodBp is not required for rodlet formation."].
+
 The review therefore accepts RodB as a conidial spore-wall hydrophobin, marks
 the automated structural-constituent prediction as over-annotated pending direct
 functional evidence, and avoids any RodA-like process annotation.

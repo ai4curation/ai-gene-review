@@ -23,6 +23,19 @@ RodA add-back reduces NET formation [PMID:20442864, "Consistently, addition of
 purified hydrophobin RodA to rodA mutant conidia reduced the NET formation
 (Figure 7B)."].
 
+Pille et al. directly connect RodA to amyloid rodlet self-association: their
+NMR-assignment abstract states that RodA forms a rodlet-morphology amyloid
+layer on the spore surface [PMID:24659460, "The RodA hydrophobin of the
+opportunistic pathogen Aspergillus fumigatus forms an amyloid layer with a
+rodlet morphology that covers the surface of fungal spores."]. Carrion et al.
+identified beta-1,3-glucan and alpha-mannose as ligands unmasked on rodA mutant
+or hydrofluoric-acid-stripped conidia; the resulting cytokine, neutrophil
+recruitment, and fungal clearance phenotypes in a corneal infection model
+depended on host Dectin-1 and Dectin-2 [PMID:23926321, "Together, these data
+indicate that the RodA hydrophobin masks Dectin-1 and Dectin-2 recognition of
+exposed fungal cell wall β-glucan and α-mannose, impairing neutrophil
+recruitment to the cornea and facilitating fungal survival."].
+
 The 2017 hydrophobin deletion panel reinforces RodA specificity. It localized
 RodA, RodB, and RodC to conidia, but only RodA accounted for the assayed rodlet,
 sporulation, conidial hydrophobicity, anionic-dye/physical-insult resistance,
