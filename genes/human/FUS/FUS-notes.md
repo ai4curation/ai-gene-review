@@ -189,3 +189,37 @@ original cloning of FUS was as the FUS-DDIT3 fusion partner
 [PMID:8510758 "Fusion of CHOP to a novel RNA-binding protein in human myxoid liposarcoma."].
 Disease mechanisms (cytoplasmic mislocalisation, inclusion formation, gain-of-toxicity in
 granule dynamics) are deliberately kept out of the annotation set.
+
+## Follow-up after PR review (2026-12-03)
+
+Two actions changed in response to the PR review on #7176; no evidence or quote changed.
+
+1. `GO:0005737 cytoplasm` (IEA, Ensembl Compara projection) moved from
+   `KEEP_AS_NON_CORE` to `TOO_GENERAL`. The original reason contradicted itself: it said
+   the review "names no location that GO places under cytoplasm" and then called the kept
+   `GO:0099523 presynaptic cytosol` / `GO:0099524 postsynaptic cytosol` rows the only
+   resolved cytoplasmic locations on the gene. Checked against the GO release validation
+   uses: both synaptic-cytosol terms have `GO:0005829 cytosol` and `GO:0005737 cytoplasm`
+   among their `is_a`/`part_of` ancestors, so rule 2 of `projects/CYTOPLASM.md` applies and
+   the action is `TOO_GENERAL`. `MODIFY` is still not available: the row is a projection,
+   so it has no evidence of its own for a resolved compartment (rule 3). After the change
+   `cytoplasm_policy` reports no finding for the row — in particular not
+   `EUK_TOO_GENERAL_UNENTAILED`, which confirms the entailment the reason now cites.
+2. `GO:0006355 regulation of DNA-templated transcription` (IDA, PMID:26124092) moved from
+   `TOO_GENERAL` to `MODIFY` → `GO:0006357 regulation of transcription by RNA polymerase II`.
+   The original reason granted both halves of the 2026-11-14 bar for `MODIFY` — a deeper
+   replacement term, and this row's own evidence for it (a coupled RNAP II
+   transcription-splicing reaction, with POLR2A as the measured contact) — and then took
+   `TOO_GENERAL` to keep the two rows for the term identical. The IEA row for the same term
+   stays `TOO_GENERAL`, since the IPR034870 TET-family signature identifies no polymerase.
+   This leaves one `inconsistent_review_actions` warning from the older same-term check,
+   which does not know that a `MODIFY` replacement satisfies the `TOO_GENERAL`
+   precondition (`docs/action_consistency.md`); 16 other merged reviews carry the same
+   `MODIFY` + `TOO_GENERAL` pairing (e.g. `genes/human/GNRHR` `GO:0016020`,
+   `genes/human/LNPEP` `GO:0004177`, `genes/worm/avr-14` `GO:0006811`). The net claim is
+   unchanged either way: `GO:0006357` is accepted on the PMID:25453086 row.
+
+`GO:0003697` as a core function was left as it stands; the review flagged it as the most
+challengeable of the five, which the `description` and knowledge gap 2 already say out loud.
+The quote count is 132 in this file (`just validate-quotes`), correcting the 131 recorded in
+the creation history record.
