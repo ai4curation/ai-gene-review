@@ -203,6 +203,32 @@ paint-review-coverage *args="":
 paint-losses organism gene:
     uv run python -m ai_gene_review.validation.gene_paint_losses {{organism}} {{gene}}
 
+# Download the PANTHER release trees (speciation/duplication/transfer events, branch
+# lengths), family alignments and full-length sequences into the git-ignored
+# .cache/panther_release/ (one SQLite file, about 1.3 GB; a few minutes). Needed once per
+# PANTHER release by `just phylo` and `just phylo-family`. The live PANTHER tree service
+# times out on many families; this reads the release bundle instead.
+# Example: just fetch-panther-release
+# Example: just fetch-panther-release --force
+fetch-panther-release *args="":
+    uv run python -m ai_gene_review.etl.panther_release fetch {{args}}
+
+# Write genes/<org>/<GENE>/<GENE>-phylo.yaml: for every IBA row, where the PAINT node, its
+# seeds and the gene sit in the PANTHER tree (events, steps, duplications, seed spread),
+# how the gene compares with the seeds in the family alignment, PAINT losses on the path,
+# and the family's curated residue sites read off the alignment. Derived file; a review
+# that overrules an IBA quotes the row's `summary` in supported_by.
+# Example: just phylo human CIRBP
+phylo organism gene:
+    uv run python -m ai_gene_review.etl.gene_phylo {{organism}} {{gene}}
+
+# Write interpro/panther/<PTHR>/<PTHR>-tree-nodes.yaml: for every node of the family's
+# PAINT slice, what it covers in the tree and whether its seeds bracket it or all sit in
+# one branch below it. A node assessment that disputes a placement quotes its `summary`.
+# Example: just phylo-family PTHR11801
+phylo-family family:
+    uv run python -m ai_gene_review.etl.gene_phylo --family {{family}}
+
 # Copy PAINT facts into family-review node_assessments: `evidence` (IBD/IRD/IKR),
 # `negated: true` on losses, and a loss's blocked IBD node as `seeds`. Never sets a
 # verdict or overwrites a curated field; lists losses still judged with a gain verdict.
@@ -391,6 +417,10 @@ litscan-module-member *args="":
 litscan-gene-gap *args="":
     uv run ai-gene-review litscan gene-gap {{args}}
 
+# Re-apply conf/litscan/gene_gap.yaml to an existing packet, offline (calibration).
+litscan-rescore-gene-gap packet *args="":
+    uv run ai-gene-review litscan rescore-gene-gap {{packet}} {{args}}
+
 # Validate gene-gap scan configs and packets against their LinkML schema.
 litscan-validate-gene-gap *paths="conf/litscan/gene_gap.yaml":
     uv run ai-gene-review litscan validate-gene-gap {{paths}}
@@ -418,6 +448,10 @@ sync-shadow-issues tracker="go-annotation" *args="":
 benchmark-build spec *args="":
     uv run ai-gene-review benchmark build {{spec}} -o $(dirname {{spec}}) {{args}}
 
+# Recompute prior-knowledge measures, legacy CAFA labels and difficulty in place (no redraw); --probes FILE adds exposure
+benchmark-measure benchmark *args="":
+    uv run ai-gene-review benchmark measure {{benchmark}} {{args}}
+
 # Run the deterministic checks; writes <id>-check-report.yaml and .md beside the benchmark
 benchmark-check benchmark *args="":
     uv run ai-gene-review benchmark check {{benchmark}} {{args}}
@@ -426,7 +460,7 @@ benchmark-check benchmark *args="":
 benchmark-export benchmark *args="":
     uv run ai-gene-review benchmark export {{benchmark}} {{args}}
 
-# Convert a predictor's native output (--from peptalk|reviews) into Prediction records
+# Convert a predictor's native output (--from peptalk|reviews) into Prediction records, or identity probes (--from peptalk-function) into ExposureProbe records
 benchmark-import benchmark *args="":
     uv run ai-gene-review benchmark import {{benchmark}} {{args}}
 
@@ -434,7 +468,7 @@ benchmark-import benchmark *args="":
 benchmark-score benchmark *args="":
     uv run ai-gene-review benchmark score {{benchmark}} {{args}}
 
-# Validate every committed benchmark spec, benchmark, check report, agent evaluation and score report
+# Validate every committed benchmark spec, benchmark, check report, agent evaluation, score report, prediction and probe file
 validate-benchmarks:
     #!/usr/bin/env bash
     set -euo pipefail
@@ -447,12 +481,30 @@ validate-benchmarks:
         for f in "$dir"/*-agent-evaluation.yaml; do uv run ai-gene-review benchmark validate "$f" --class AgentEvaluation; done
         for f in "$dir"/*-scores.yaml; do uv run ai-gene-review benchmark validate "$f" --class ScoreReport; done
         for f in "$dir"/predictions/*; do uv run ai-gene-review benchmark validate "$f" --class PredictionSet; done
+        for f in "$dir"/probes/*; do uv run ai-gene-review benchmark validate "$f" --class ProbeSet; done
     done
 
-# Regenerate the benchmark schema's JSON Schema and Pydantic model (commit both)
+# Build aigr-benchmark, install the wheel alone in a fresh environment, and run its
+# tests and CLI there; fails if it imports ai-gene-review or needs LinkML at run time.
+test-aigr-benchmark-isolated:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    work="$(mktemp -d)"
+    trap 'rm -rf "$work"' EXIT
+    uv build --package aigr-benchmark --wheel --out-dir "$work/dist"
+    uv venv -q "$work/venv"
+    uv pip install -q --python "$work/venv" "$work"/dist/*.whl pytest
+    if "$work/venv/bin/python" -c "import ai_gene_review" 2>/dev/null; then
+        echo "aigr-benchmark pulled in ai-gene-review" >&2; exit 1
+    fi
+    (cd packages/aigr-benchmark && "$work/venv/bin/python" -I -m pytest -q -p no:cacheprovider -c pyproject.toml --rootdir . tests)
+    "$work/venv/bin/aigr-benchmark" validate benchmarks/human-goa-2025-06/human-goa-2025-06.yaml --class Benchmark
+
+# Regenerate the benchmark schema's JSON Schema and Pydantic model (commit both).
+# Run from the package's src/ so the recorded source_file does not depend on the checkout.
 gen-benchmark-models:
-    uv run gen-json-schema src/ai_gene_review/schema/benchmark.yaml > assets/jsonschema/benchmark.schema.json.tmp && mv assets/jsonschema/benchmark.schema.json.tmp assets/jsonschema/benchmark.schema.json
-    uv run gen-pydantic src/ai_gene_review/schema/benchmark.yaml > src/ai_gene_review/datamodel/benchmark_model.py.tmp && mv src/ai_gene_review/datamodel/benchmark_model.py.tmp src/ai_gene_review/datamodel/benchmark_model.py
+    cd packages/aigr-benchmark/src && uv run gen-json-schema aigr_benchmark/schema/benchmark.yaml > aigr_benchmark/schema/benchmark.schema.json.tmp && mv aigr_benchmark/schema/benchmark.schema.json.tmp aigr_benchmark/schema/benchmark.schema.json
+    cd packages/aigr-benchmark/src && uv run gen-pydantic aigr_benchmark/schema/benchmark.yaml > aigr_benchmark/datamodel/benchmark_model.py.tmp && mv aigr_benchmark/datamodel/benchmark_model.py.tmp aigr_benchmark/datamodel/benchmark_model.py
 
 # List shadow issues waiting for triage, shadow work, or rating
 outstanding-shadow-issues tracker="go-annotation" *args="":
@@ -1514,11 +1566,32 @@ validate-changed *files:
 validate-quotes *args:
     uv run python -m ai_gene_review.validation.quote_check {{args}}
 
+# Report supporting_text quotes that end in the middle of a word, with the token
+# from the source that completes each one (see
+# ai_gene_review.validation.quote_truncation). Such a quote still passes
+# validate-quotes -- it is a verbatim substring once whitespace is collapsed --
+# but it usually lost the term it was adduced for ("reduction of 7-cyano-7-" for
+# 7-cyano-7-deazaguanine). Reports only; repairing one edits curated prose.
+# Example: just quote-truncation-audit
+#          just quote-truncation-audit --kind mid_word
+#          just quote-truncation-audit interpro/panther/PTHR14614/PTHR14614-review.yaml
+[group('QC')]
+quote-truncation-audit *args:
+    uv run python -m ai_gene_review.validation.quote_truncation {{args}}
+
 # Validate incoming supporting_text quotes affected by changed local source files.
 # Example: just validate-incoming-quotes HEAD^ HEAD
 [group('QC')]
 validate-incoming-quotes *args:
     uv run python -m ai_gene_review.validation.incoming_quote_dependencies {{args}}
+
+# Example: just full-text-flag-allowlist scan
+#          just full-text-flag-allowlist prune
+# Count supported_by quotes flagged full_text_unavailable by grade, and maintain
+# conf/full_text_flag_allowlist.yaml, which only shrinks (issue #3125).
+[group('QC')]
+full-text-flag-allowlist *args:
+    uv run python -m ai_gene_review.validation.full_text_flag {{args}}
 
 # Example: just local-quote-baseline --prune
 #          just local-quote-baseline --report reports/local-quote-failures.yaml

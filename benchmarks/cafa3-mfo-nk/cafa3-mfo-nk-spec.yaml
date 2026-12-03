@@ -1,0 +1,102 @@
+id: cafa3-mfo-nk
+title: CAFA3 Molecular Function, No Knowledge (RawSci-Bench w8-cafa3-mfo-nk)
+description: >-
+  CAFA3's final Molecular Function, No Knowledge benchmark (454 proteins in 20
+  taxa), imported as an aigr benchmark to test RawSci-Bench's claim that
+  general LLMs reading raw sequence beat all published methods on it. The
+  targets are CAFA3's own ground truth (benchmark20171115, leaf-only MFO terms;
+  figshare 8135393 v3), not a draw by this package. CAFA3's annotation-growth
+  period ran from t0 2017-02-13 to t1 2017-11-15; the baseline is the archived
+  UniProt-GOA release that was public on t0 (goa_uniprot_all 162, generated
+  2017-01-16; release 163 was generated on t0 and posted the next day, and it
+  already carries 108 experimental rows on 29 of the 454 proteins) and the "current"
+  release is the one closest to t1 (172), used for each target's evidence and
+  reference. The spec cannot express this exactly: it has one taxon (the
+  target set spans 20, so the taxon below is a placeholder for all of them),
+  release fields that mean GO releases, and no imported target source (see
+  issues #7197, #7198 and #7209). Excluded terms are the three roots only,
+  as in CAFA3, which keeps protein binding as a target. Every target predates
+  every model training cutoff by nine years, so this benchmark is not fair for
+  any LLM; it is built to measure how much of the signal leakage explains.
+taxon:
+  id: NCBITaxon:131567
+  label: cellular organisms (placeholder for the 20 CAFA3 target taxa)
+  gaf_code: UNIPROT
+cutoff_date: '2017-02-13'
+baseline_release: '2017-02-13'
+current_release: '2017-11-15'
+aspects: [F]
+evidence_codes: [EXP, IDA, IPI, IMP, IGI, IEP, TAS, IC]
+excluded_terms: [GO:0003674, GO:0008150, GO:0005575]
+include_negated: false
+size: 454
+dev_fraction: 0.0
+seed: 20261123
+mode: GOA_TIME_SPLIT
+near_duplicate_threshold: 0.8
+decoys_per_item: 3
+conditions:
+- name: blind
+  context: BLIND
+  shuffle_control: true
+  description: >-
+    Sequence only, as in RawSci-Bench's record view, with a shuffled-sequence
+    control (peptalk's shuffle).
+predictors:
+- name: rawsci:claude-opus-5-5
+  model: claude-opus-5-5
+  model_training_cutoff: '2026-06-01'
+  description: >-
+    RawSci-Bench run through Claude Code 2.1.331/2.1.332, F-max 0.646 on 40
+    sampled proteins. The paper states a June 2026 cutoff; the first of the
+    month is used.
+- name: rawsci:gpt-6.2-sol
+  model: gpt-6.2-sol
+  model_training_cutoff: '2026-06-01'
+  description: RawSci-Bench run through codex-cli, F-max 0.442; cutoff 1 June 2026 as stated in the paper.
+- name: rawsci:gemini-4-neon
+  model: gemini-4-neon
+  model_training_cutoff: '2026-03-01'
+  description: >-
+    RawSci-Bench run through agy, F-max 0.650. The paper states a March 2026
+    cutoff; the first of the month is used.
+- name: rawsci:claude-fable-5-2
+  model: claude-fable-5-2
+  description: RawSci-Bench, F-max 0.608. No training cutoff stated in the paper.
+- name: rawsci:gpt-6.2-astra
+  model: gpt-6.2-astra
+  description: RawSci-Bench, F-max 0.512. No training cutoff stated in the paper.
+- name: rawsci:gemini-4-hydrogen
+  model: gemini-4-hydrogen
+  description: RawSci-Bench, F-max 0.566. No training cutoff stated in the paper.
+- name: rawsci:gemini-3.8-flash
+  model: gemini-3.8-flash
+  description: RawSci-Bench, F-max 0.459. No training cutoff stated in the paper.
+- name: peptalk:claude-opus-5-5
+  model: claude-opus-5-5
+  effort: high
+  model_training_cutoff: '2026-06-01'
+  description: peptalk (direct API, blind context) memorization probes in this project.
+strata:
+- name: no-experimental-iba-or-close-homolog
+  description: >-
+    No baseline experimental annotation of the protein in any aspect, no IBA
+    on it related to the target, and no same-subfamily homolog with the term:
+    CAFA's no-knowledge idea, measured on more of the routes the baseline
+    records.
+  conditions:
+  - {measure: item.prior_knowledge.n_experimental_terms, operator: EQUALS, value: '0'}
+  - {measure: target.prior_knowledge.predicted.iba.relation, operator: EQUALS, value: NONE}
+  - {measure: target.prior_knowledge.homolog.level, operator: NOT_IN, values: [SUBFAMILY]}
+- name: unread-by-predictor
+  description: >-
+    As no-experimental-iba-or-close-homolog, and every paper about the protein
+    was published after the scored predictor's training cutoff (and none is
+    undated, so a failed date lookup cannot put a protein here). Counted in
+    score reports only, since it depends on the predictor.
+  conditions:
+  - {measure: item.prior_knowledge.n_experimental_terms, operator: EQUALS, value: '0'}
+  - {measure: target.prior_knowledge.predicted.iba.relation, operator: EQUALS, value: NONE}
+  - {measure: target.prior_knowledge.homolog.level, operator: NOT_IN, values: [SUBFAMILY]}
+  - {measure: item.prior_knowledge.literature.cutoffs.n_papers_before_cutoff, operator: EQUALS, value: '0'}
+  - {measure: item.prior_knowledge.literature.n_papers_undated, operator: EQUALS, value: '0'}
