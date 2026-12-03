@@ -679,13 +679,17 @@ validators.
   `il22_signaling`, `death_receptor_apoptotic_signaling` (upgraded), `chemokine_signaling`
   (upgraded), `c5a_signaling`, `tsh_signaling`, `bombesin_receptor_signaling`,
   `collagen_ddr_signaling`, `neurotrophin_toll_signaling`, `endothelin_receptor_signaling`,
-  `galanin_signaling`, `opioid_receptor_signaling`.
+  `galanin_signaling`, `opioid_receptor_signaling`, `ccl19_ccr7_signaling` (CCL19 and CCL21
+  routes to CCR7), `apoa1_abca1_signaling`.
 - Gene reviews: NTN1, NTN3, KITLG, kitlga, EFNB1, MIF, IL34, IL21, IL22, FASLG, CXCL8, C5, C3,
   TSHB, CGA, GRP, NMB, COL1A1, DDR1, Ddr, NT1, spz5, Toll-6, kek6, EDN1, EDN3, GAL, GALP, PENK,
-  PDYN.
+  PDYN, EDN2, PNOC, CCL19, APOA1 (#6802), CCL21, CCR7, DLL4 (#7270).
 - Family reviews: PTHR45836, PTHR11574, PTHR11304, PTHR11954, PTHR28606, PTHR14356, PTHR48488,
   PTHR11471, PTHR12015, PTHR11412, PTHR11515, PTHR11509, PTHR16866, PTHR24023, PTHR13874,
-  PTHR16839, PTHR20950, PTHR11438.
+  PTHR16839, PTHR20950, PTHR11438. PTHR11438 was re-scoped in #7270: opioid peptide activity
+  (GO:0001515) now covers only the proenkephalin and prodynorphin subfamilies, neuropeptide hormone
+  activity (GO:0005184) is family-wide, the PNOC clade gets a structured ADD_IRD request, and two
+  swapped clade-node labels (PNOC and PDYN) were corrected.
 - Report page: [report/ligand-gap-report.html](LIGANDS_IN_SIGNALING/report/ligand-gap-report.html)
   (human, fly and fission yeast snapshot). It predates the GPCR scope and the other species, so
   its counts are lower than section 3.
@@ -705,10 +709,11 @@ validators.
    and gives Ddr's core role as wrapping-glia axon ensheathment, so fly Ddr was dropped as a module
    representative; human COL1A1 now carries a receptor-ligand-activity core function for DDR
    signaling, while the other collagen reviews (COL1A2, COL2A1, COL3A1, COL4A1, COL10A1) do not yet.
-   Remaining GPCR/hormone queue: angiotensin signaling (AGT), CCL19 signaling, APOA1 signaling (plus
-   remaining ligand paralogs `EDN2`, `PNOC`, and `POMC` for the endothelin and opioid modules).
-   Several human gaps (VEGFR-1/3, FGFR, Fas, CXCL8) already have modules with the
-   ligand; they need the hole-filling run, not new modules.
+   The GPCR/hormone queue is done except `POMC` for the opioid module: EDN2 and PNOC are reviewed,
+   CCL19-CCR7 (with CCL21) and apoA-I-ABCA1 have modules, and angiotensin was already modelled
+   (`angiotensin_ii_receptor_signaling` has the AGT ligand step). Fas, CXCL8 and FGFR gaps already
+   have modules with the ligand and need the hole-filling run. VEGFR-1/3 does not:
+   `vegfr_signaling` has only VEGFA as a ligand and no PGF, VEGFC, VEGFD or FLT4 step.
 2. **Module-driven hole filling.** Replace `curated/expected_ligands.yaml` with the modules: an
    annotation oracle for `src/ai_gene_review/module_logic.py` that resolves each ligand annoton's
    family to members per species (PANTHER membership, as in
@@ -726,6 +731,12 @@ validators.
    *vascular endothelial growth factor signaling pathway*, which is part_of that response.
    Decide alongside #15477; no edit was made.
 6. Check the fly over-annotation (O) calls against data before acting on them.
+7. **Decision 4 is applied unevenly.** EDN2, CCL19, CCL21, APOA1, PNOC and DLL4 MODIFY
+   receptor-binding MF rows to the ligand activity; EDN1, EDN3 and JAG1 (reviewed earlier) still
+   ACCEPT them, and the PGF, VEGFB, VEGFC and VEGFD reviews from #7214 use VEGF-receptor binding
+   terms as their core MFs. A ligand-gap batch wrote decision-4 versions of PGF, VEGFC and VEGFD
+   with receptor-specific pathway rows and the missing `vegfr_signaling` ligand steps; they were
+   held back rather than overwrite #7214 and need a curator decision.
 
 ### How to rerun
 
