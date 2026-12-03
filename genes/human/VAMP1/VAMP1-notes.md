@@ -2,6 +2,6 @@
 
 VAMP1 is a synaptobrevin-family R-SNARE. The reviewed human UniProt record summarizes the core conserved activity as vesicle targeting and fusion, and the GOA rows center on the expected SNARE activity, SNARE complex, vesicle fusion, and synaptic-vesicle membrane location.
 
-PMID:26635000 supports the neuronal ComplexPortal rows for VAMP1 and VAMP2 as presynaptic VAMPs used in neurotransmitter release. PMID:11391393 is the main human VAMP1 primary paper in this GOA set and reports VAMP1 on mobilizable gelatinase and specific granules in neutrophils; those granulocyte rows were kept as peripheral locations rather than as the central neuronal function.
+PMID:26635000 supports the VAMP2 presynaptic SNARE row but does not name VAMP1, so VAMP1's ComplexPortal rows from that paper are held on broader VAMP-family plausibility rather than on a VAMP1-specific statement. PMID:11391393 is the main human VAMP1 primary paper in this GOA set and reports VAMP1 on mobilizable gelatinase and specific granules in neutrophils; those granulocyte rows were kept as peripheral locations rather than as the central neuronal function.
 
 The VAMP-1B isoform has a UniProt mitochondrial outer membrane annotation. I kept that electronic localization as non-core because it is isoform-specific and distinct from the principal synaptic-vesicle SNARE activity.
