@@ -1,0 +1,22 @@
+# rodB notes
+
+`rodB` encodes a class-I hydrophobin paralog of RodA. The 2018 *A. fumigatus*
+hydrophobin study placed RodA, RodB, and RodC in class I by sequence analysis
+[PMID:29371496, "Sequence analysis in silico placed RodA, RodB, and RodC in
+Class I, and, thus, as competent to form rodlet layers."].
+
+The clearest direct evidence is localization rather than a single-mutant
+phenotype. Valsecchi et al. detected RodB in the conidium cell wall by Western
+blotting, but not in hyphae from planktonic or biofilm cultures [PMID:29371496,
+"Western blots with the newly-prepared polyclonal antibody anti-RodB confirmed
+that RodB was present in the conidium cell wall (Figure S2; as shown also by
+Paris et al. [6]), but absent from hyphae of planktonic or biofilm cultures
+(data not shown)."]. The same work found that only RodA, not RodB or the other
+hydrophobins, was responsible for rodlet formation, conidial hydrophobicity,
+resistance to physical insult, resistance to anionic dyes, sporulation defects,
+and conidial immune inertia in the tested deletion panel [PMID:29371496, "In
+A. fumigatus, only RodA is responsible for all tested phenotypes:
+hydrophobicity, CW integrity, and phialides modifications"].
+
+The review therefore accepts RodB as a conidial spore-wall hydrophobin while
+avoiding any RodA-like process annotation.

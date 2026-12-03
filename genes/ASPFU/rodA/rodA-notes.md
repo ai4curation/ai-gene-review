@@ -1,0 +1,32 @@
+# rodA notes
+
+`rodA` / `hyp1` is the major *Aspergillus fumigatus* conidial hydrophobin. The
+1994 disruption paper cloned `rodA` and showed that `RodA- mutants` have
+conidia that do not disperse normally, lack the rodlet layer, and are
+hydrophilic [PMID:7927699, "RodA- mutants were generated. These mutants are
+deficient in the ability to disperse their conidia; their conidia lack the
+rodlet layer and are hydrophilic."]. An independent `HYP1` clone complemented
+the rodletless *A. nidulans* mutant, with single-copy transformants restoring a
+rodlet layer visible by freeze-fracture EM [PMID:7927700, "Transformants with a
+single copy of HYP1 expressed a rodlet layer on their conidia as observed by
+freeze-fracture electron microscopy."].
+
+Aimanianda et al. later showed that the surface rodlet layer on dormant
+*A. fumigatus* conidia is hydrophobic RodA covalently bound through GPI remnants
+to the conidial wall [PMID:19713928, "In A. fumigatus, this surface 'rodlet
+layer' is composed of hydrophobic RodA protein covalently bound to the conidial
+cell wall through glycosylphosphatidylinositol-remnants."]. The same RodA
+surface sheath is immunologically inert and hides wall ligands from host
+recognition; Bruns et al. extended this to neutrophil extracellular traps by
+showing that `rodA` mutant conidia trigger more NET formation and that purified
+RodA add-back reduces NET formation [PMID:20442864, "Consistently, addition of
+purified hydrophobin RodA to rodA mutant conidia reduced the NET formation
+(Figure 7B)."].
+
+The 2018 hydrophobin deletion panel reinforces RodA specificity. It localized
+RodA, RodB, and RodC to conidia, but only RodA accounted for the assayed rodlet,
+sporulation, conidial hydrophobicity, anionic-dye/physical-insult resistance,
+and immune-inertia phenotypes [PMID:29371496, "Only RodA, however, is
+responsible for rodlet formation, sporulation, conidial hydrophobicity,
+resistance to physical insult or anionic dyes, and immunological inertia of the
+conidia."].
