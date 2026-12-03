@@ -212,8 +212,13 @@ SUBUNIT blocks record the biology.
 
 ## Parkinson disease
 
-EIF4G1 is the PARK18 locus (MIM 614251, autosomal dominant late-onset PD;
-UniProt cites PubMed:21907011). Two GOA rows are IGI with the C. elegans VPS-35
+EIF4G1 was reported as the PARK18 locus (MIM 614251, autosomal dominant
+late-onset PD; UniProt cites PubMed:21907011), but the causal role is contested
+rather than settled, and the top-level `description` hedges it accordingly:
+the PD review cited below opens by saying "its role in the PD-related
+neurodegeneration is unclear", the association has had prominent replication
+failures, and no mechanism linking the variants to neurodegeneration has been
+established. Two GOA rows are IGI with the C. elegans VPS-35
 ortholog, from [PMID:25533483], whose abstract states the interaction was
 followed "from yeast to an animal model" and that "EIF4G1 upregulation causes
 defects associated with protein misfolding". Only the abstract is cached, so the
@@ -246,16 +251,90 @@ over-annotated rather than removed: eIF4G1 does translate on
 membrane-associated ribosomes, so the claim is not flatly false, just not a
 residency.
 
+## Ontology queries re-run on 2026-12-03 (PR review follow-up)
+
+Recording the raw output so these three facts are self-checking next time, rather
+than resting on prose.
+
+1. **`GO:0008135` is not an ancestor of `GO:0003743`.** This is the one ontology
+   fact four `ACCEPT` rows turn on, so it was re-confirmed from both directions:
+
+   ```
+   GET /QuickGO/services/ontology/go/terms/GO:0003743/ancestors?relations=is_a,part_of
+     -> GO:0019538, GO:0008150, GO:0008152, GO:0009059, GO:0009058, GO:0006413,
+        GO:0044238, GO:0009987, GO:0003674, GO:0006412, GO:0043170, GO:0003743,
+        GO:0180051, GO:0160307, GO:0010467
+     (GO:0008135 absent)
+
+   GET /QuickGO/services/ontology/go/terms/GO:0008135/descendants?relations=is_a
+     -> ['GO:0008135']   (no is_a descendants at all)
+   ```
+
+   Both terms now sit under the newer `GO:0180051 translation factor activity`
+   ("A molecular function required for translation of a mRNA into a protein
+   functioning as part of initiation, elongation or termination of translation"),
+   which is what makes them siblings. `GO:0008135` is itself a leaf, so the
+   restructuring is complete rather than partial.
+
+2. **`GO:0030674` definition**, quoted in the `GO:0060090` MODIFY `reason` and
+   verified verbatim against the live term: "An adaptor activity that brings
+   together two or more macromolecules in contact, permitting those molecules to
+   function in a coordinated way. The adaptor can bring together two proteins, or
+   a protein and another macromolecule such as a lipid or a nucleic acid."
+
+3. **`GO:0031369` has exactly three children** — `GO:0008190` eIF4E binding,
+   `GO:0031370` eIF4G binding, `GO:0071074` eIF2 binding. Searching for
+   eIF4A-, eIF3- and eIF1-binding terms returns no such class (only those three
+   plus the eIF2/eIF2B/eIF3 *complex* terms). This is why the
+   `translation initiation factor binding` row is kept rather than refined: see
+   the revision note below.
+
+## Review follow-up revisions (2026-12-03)
+
+Three changes made in response to the PR review:
+
+- **`GO:0003723` HDA row (PMID:22658674): `TOO_GENERAL` -> `MODIFY` ->
+  `GO:0003729 mRNA binding`.** Interactome capture crosslinks RBPs to RNA in
+  living cells and then recovers the poly(A) RNA, so what the atlas defines is
+  "the mRNA interactome of proliferating human HeLa cells" — this row's own
+  evidence resolves the RNA species, which is the bar CLAUDE.md sets for MODIFY.
+  The IEA (InterPro MIF4G-like signature) and TAS siblings stay `TOO_GENERAL`
+  because their evidence stops at RNA. This leaves a `MODIFY`/`TOO_GENERAL` split
+  on one term, which the legacy `inconsistent_review_actions` check warns about;
+  the split is the pattern the cytoplasm policy itself prescribes (a direct row
+  whose evidence resolves the location is MODIFY, propagated rows are not) and it
+  appears in 35 merged reviews, `GO:0005737` in ME1, ACP1, FXR1, PRDX1/2, ID2 and
+  PDE4B among them.
+- **`GO:0031369` row: `TOO_GENERAL` -> `ACCEPT`.** The original reason rested on
+  `GO:0008190` eIF4E binding entailing the row, but that covers one of four
+  partners. The eIF4A (two independent sites), eIF3c/d/e and eIF1 contacts are
+  central to this review's own core functions, no other kept row names them as
+  initiation factors (`GO:0030674` says eIF4GI joins macromolecules, not which),
+  and per query 3 above GO has no child term for any of them. So the parent is as
+  precise as the ontology allows for three quarters of what the row records, and
+  CLAUDE.md's rule for that case is to keep it — `ACCEPT`, since binding the
+  initiation factors *is* the scaffold activity. The ontology gap is raised as a
+  `suggested_questions` entry instead of acted on.
+- **PARK18 hedged in `description`, and PMID:25765080 re-scored `DISPUTED`.** The
+  standalone summary asserted the locus as settled while the review's own verdict
+  on its only source was the opposite; the paper's abstract says "its role in the
+  PD-related neurodegeneration is unclear". `DISPUTED` ("correctly cited but the
+  claim is contested") fits better than `LOW_QUALITY`: the paper is not weak, the
+  association is.
+
 ## Decisions summary
 
 - Core: eIF4F scaffold/adaptor, cap-dependent initiation, eIF4E binding, mRNA
   binding, cytosol, `part_of` eIF4F.
-- One MODIFY: `GO:0060090 molecular adaptor activity` -> `GO:0030674
-  protein-macromolecule adaptor activity`.
-- Four broad ancestors marked `TOO_GENERAL`, each entailed by a specific term
-  accepted elsewhere in the review: `RNA binding`, `translation initiation
-  factor binding`, `translation`, `positive regulation of protein metabolic
-  process`. `cytoplasm` is
+- Two MODIFYs: `GO:0060090 molecular adaptor activity` -> `GO:0030674
+  protein-macromolecule adaptor activity`, and the `GO:0003723` HDA row ->
+  `GO:0003729 mRNA binding`.
+- Broad ancestors marked `TOO_GENERAL`, each entailed by a specific term
+  accepted elsewhere in the review: `RNA binding` (the IEA and TAS rows, whose
+  evidence stops at RNA), `translation`, `positive regulation of protein
+  metabolic process`. `translation initiation factor binding` is **kept**, not
+  marked too general: GO has no child for three of its four partner contacts
+  (see the 2026-12-03 queries). `cytoplasm` is
   `TOO_GENERAL` under the project's cytoplasm policy (cytosol and stress granule
   are both asserted; none of the four rows' own evidence separates them, and the
   IF rows distinguish nuclear from cytoplasmic, which the policy says is not
