@@ -2,7 +2,7 @@
 
 Manual curation for the PTHR13999 IFITM family used the cached GOA rows, UniProt records and primary PMID caches available in this worktree; no provider deep-research file was available.
 
-IFITM3 is the endolysosomal IFITM antiviral effector. Its best-supported core function is inhibition of viral envelope fusion from early endosome, late endosome and lysosome membranes, with plasma-membrane localization kept as a real but non-core pool.
+IFITM3 is the endolysosomal IFITM antiviral effector. Its best-supported core function is inhibition of viral envelope fusion from late endosome and lysosome membranes, with plasma-membrane and early-endosome localization kept as real but non-core pools.
 
 The early family-cloning paper PMID:1906403 only establishes interferon induction of the IFITM locus from the abstract available here. It does not by itself make IFITM3 a participant in a broad immune response, so the immune-response TAS row is marked over-annotated and supported by the exact abstract sentence distinguishing 9-27/IFITM1, 1-8U/IFITM3 and 1-8D/IFITM2 induction.
 
