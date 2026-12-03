@@ -204,19 +204,21 @@ rather than maintained alongside it, so the flag and the action cannot disagree.
 ### Entries with repeated gene-level flags
 
 These counts prioritize investigation; they are not family-level verdicts. A record
-can cite several entries, so counts across entries should not be summed.
+can cite several entries, so counts across entries should not be summed. The table is
+the head of the priority worklist, ordered by flagged records; re-derive it from
+`INTERPRO/interpro_family_priorities.tsv` rather than editing these rows by hand.
 
 | InterPro entry | Annotation records | Flagged records |
 |----------------|-------------------:|----------------:|
-| IPR000719 | 112 | 50 |
-| IPR008271 | 55 | 34 |
-| IPR001128 | 44 | 26 |
-| IPR036396 | 44 | 26 |
-| IPR001424 | 20 | 16 |
-| IPR036423 | 20 | 16 |
-| IPR001046 | 27 | 15 |
-| IPR012724 | 24 | 13 |
-| IPR000276 | 21 | 12 |
+| IPR005821 | 185 | 166 |
+| IPR008271 | 232 | 157 |
+| IPR000719 | 373 | 153 |
+| IPR006201 | 177 | 151 |
+| IPR001128 | 228 | 145 |
+| IPR036396 | 228 | 145 |
+| IPR000276 | 168 | 123 |
+| IPR006202 | 133 | 115 |
+| IPR036734 | 133 | 115 |
 
 See the [complete worklist](INTERPRO/interpro_family_priorities.tsv) for action
 breakdowns, example genes, and affected GO terms.
