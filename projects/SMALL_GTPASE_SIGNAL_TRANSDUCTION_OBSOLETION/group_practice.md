@@ -13,29 +13,45 @@ Role calls use the same provisional local-MF/PANTHER/symbol cascade as the main 
 
 ## Exact Rows By Source Group
 
-| Group | Rows | EXP | IBA | IEA | Other | EXP non-SIN | Roles | Top families |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| InterPro2GO | 196,957 | 0 | 0 | 196,957 | 0 | 0 | gtpase:9785, gef:42247, gap:5606, gdi:1566, effector:106, other:137646 | small_GTPase:133513, ARF:39988, Rho:8602, Rab:8044 |
-| TreeGrafter | 194,506 | 0 | 0 | 194,506 | 0 | 0 | gtpase:5317, gef:20811, gap:13712, effector:726, other:152253 | Rho:74124, Ras:65984, small_GTPase:17683, Rab:17224 |
-| UniProt | 71,343 | 192 | 0 | 70,762 | 389 | 192 | gtpase:4139, gef:4236, gap:4486, gdi:95, effector:2760, other:55400 | small_GTPase:30522, Rho:28533, ARF:5420, Ras:3148 |
-| Ensembl | 11,648 | 0 | 0 | 11,648 | 0 | 0 | gtpase:716, gef:823, gap:286, gdi:2, other:9798 | Rho:3349, Ras:3114, Rac:2389, small_GTPase:1323 |
-| GO_Central/PAINT | 6,242 | 3 | 6,031 | 0 | 208 | 3 | gtpase:704, gef:900, gap:560, gdi:19, effector:61, other:3938 | Rho:1841, Ras:1731, small_GTPase:1448, Rac:328 |
-| EnsemblFungi | 2,757 | 0 | 0 | 2,757 | 0 | 0 | gtpase:26, other:2727 | septation:1316, Ras:768, Rho:351, small_GTPase:245 |
-| EnsemblMetazoa | 475 | 0 | 0 | 475 | 0 | 0 | gtpase:9, gef:4, other:457 | Ras:272, Rho:73, Rab:48, Rac:28 |
-| MGI | 198 | 160 | 0 | 0 | 38 | 160 | gtpase:44, gef:19, gap:37, gdi:2, effector:4, other:88 | Ras:61, Rho:59, small_GTPase:35, Rac:33 |
-| RGD | 399 | 37 | 0 | 0 | 362 | 37 | gtpase:54, gef:40, gap:23, gdi:3, effector:4, other:271 | Rho:123, Ras:91, Rac:74, small_GTPase:63 |
-| FlyBase | 281 | 122 | 0 | 0 | 159 | 122 | gtpase:81, gef:13, gap:22, other:163 | Rho:94, Ras:70, Rab:67, Rac:14 |
-| SGD | 94 | 93 | 0 | 0 | 1 | 93 | gtpase:9, gef:2, gap:2, gdi:1, other:77 | Rho:37, Ras:32, small_GTPase:15, Cdc42:8 |
-| WormBase | 85 | 47 | 0 | 0 | 38 | 47 | gtpase:3, gef:2, effector:1, other:77 | Ras:44, Rac:28, Rho:11, small_GTPase:2 |
-| ZFIN | 46 | 46 | 0 | 0 | 0 | 46 | gtpase:4, other:42 | Rho:25, small_GTPase:14, Rac:4, Ras:3 |
-| dictyBase | 61 | 58 | 0 | 0 | 3 | 58 | gtpase:14, gef:11, gap:4, gdi:2, other:30 | Ras:34, small_GTPase:10, Rac:6, Rab:4 |
-| PomBase | 52 | 51 | 0 | 0 | 1 | 1 | gtpase:1, other:51 | septation:50, Ran:2 |
-| Reactome | 105 | 0 | 0 | 0 | 105 | 0 | gtpase:3, gef:38, gap:33, effector:1, other:30 | small_GTPase:103, Ras:2 |
-| TAIR | 1 | 1 | 0 | 0 | 0 | 1 | other:1 | Rho:1 |
+| Group | Rows | EXP | Latest EXP | IBA | IEA | Other | EXP non-SIN | Roles | Top families |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| InterPro2GO | 196,957 | 0 | - | 0 | 196,957 | 0 | 0 | gtpase:9785, gef:42247, gap:5606, gdi:1566, effector:106, scaffold:1, other:137646 | small_GTPase:133513, ARF:39988, Rho:8602, Rab:8044 |
+| TreeGrafter | 194,506 | 0 | - | 0 | 194,506 | 0 | 0 | gtpase:5317, gef:20811, gap:13712, effector:726, scaffold:1687, other:152253 | Rho:74124, Ras:65984, small_GTPase:17683, Rab:17224 |
+| UniProt | 71,343 | 192 | 2025-12-15 | 0 | 70,762 | 389 | 192 | gtpase:4139, gef:4236, gap:4486, gdi:95, effector:2760, scaffold:227, other:55400 | small_GTPase:30522, Rho:28533, ARF:5420, Ras:3148 |
+| Ensembl | 11,648 | 0 | - | 0 | 11,648 | 0 | 0 | gtpase:716, gef:823, gap:286, gdi:2, scaffold:23, other:9798 | Rho:3349, Ras:3114, Rac:2389, small_GTPase:1323 |
+| GO_Central/PAINT | 6,242 | 3 | 2026-03-05 | 6,031 | 0 | 208 | 3 | gtpase:704, gef:900, gap:560, gdi:19, effector:61, scaffold:60, other:3938 | Rho:1841, Ras:1731, small_GTPase:1448, Rac:328 |
+| EnsemblFungi | 2,757 | 0 | - | 0 | 2,757 | 0 | 0 | gtpase:26, scaffold:4, other:2727 | septation:1316, Ras:768, Rho:351, small_GTPase:245 |
+| EnsemblMetazoa | 475 | 0 | - | 0 | 475 | 0 | 0 | gtpase:9, gef:4, scaffold:5, other:457 | Ras:272, Rho:73, Rab:48, Rac:28 |
+| MGI | 198 | 160 | 2023-11-15 | 0 | 0 | 38 | 160 | gtpase:44, gef:19, gap:37, gdi:2, effector:4, scaffold:4, other:88 | Ras:61, Rho:59, small_GTPase:35, Rac:33 |
+| RGD | 399 | 37 | 2024-01-04 | 0 | 0 | 362 | 37 | gtpase:54, gef:40, gap:23, gdi:3, effector:4, scaffold:4, other:271 | Rho:123, Ras:91, Rac:74, small_GTPase:63 |
+| FlyBase | 281 | 122 | 2024-06-20 | 0 | 0 | 159 | 122 | gtpase:81, gef:13, gap:22, scaffold:2, other:163 | Rho:94, Ras:70, Rab:67, Rac:14 |
+| SGD | 94 | 93 | 2021-11-16 | 0 | 0 | 1 | 93 | gtpase:9, gef:2, gap:2, gdi:1, scaffold:3, other:77 | Rho:37, Ras:32, small_GTPase:15, Cdc42:8 |
+| WormBase | 85 | 47 | 2020-11-24 | 0 | 0 | 38 | 47 | gtpase:3, gef:2, effector:1, scaffold:2, other:77 | Ras:44, Rac:28, Rho:11, small_GTPase:2 |
+| ZFIN | 46 | 46 | 2025-02-06 | 0 | 0 | 0 | 46 | gtpase:4, other:42 | Rho:25, small_GTPase:14, Rac:4, Ras:3 |
+| dictyBase | 61 | 58 | 2025-01-10 | 0 | 0 | 3 | 58 | gtpase:14, gef:11, gap:4, gdi:2, other:30 | Ras:34, small_GTPase:10, Rac:6, Rab:4 |
+| PomBase | 52 | 51 | 2026-02-24 | 0 | 0 | 1 | 1 | gtpase:1, other:51 | septation:50, Ran:2 |
+| Reactome | 105 | 0 | - | 0 | 0 | 105 | 0 | gtpase:3, gef:38, gap:33, effector:1, other:30 | small_GTPase:103, Ras:2 |
+| TAIR | 1 | 1 | 2009-02-09 | 0 | 0 | 0 | 1 | other:1 | Rho:1 |
+| BHF-UCL | 64 | 52 | 2025-02-26 | 0 | 0 | 12 | 52 | gtpase:8, gef:4, gap:1, effector:2, other:49 | Rho:15, Rac:15, Ras:14, Cdc42:14 |
+| ParkinsonsUK-UCL | 25 | 18 | 2025-04-05 | 0 | 0 | 7 | 18 | gtpase:6, gef:4, other:15 | small_GTPase:8, Ras:7, Rho:3, Rab:3 |
+| CGD | 18 | 16 | 2025-01-22 | 0 | 0 | 2 | 16 | gtpase:5, gap:3, other:10 | Ras:8, small_GTPase:7, Rho:3 |
+| ARUK-UCL | 18 | 11 | 2025-04-05 | 0 | 0 | 7 | 11 | gef:1, gap:2, effector:2, other:13 | Rho:7, Ras:5, ARF:4, Rac:1 |
+| ComplexPortal | 45 | 9 | 2026-01-09 | 0 | 0 | 36 | 9 | gtpase:6, gef:5, other:34 | Ras:23, septation:13, Rho:9 |
+| HGNC-UCL | 18 | 7 | 2025-01-19 | 0 | 0 | 11 | 7 | gtpase:2, gef:6, gap:3, other:7 | Ras:7, Rac:6, Rho:4, small_GTPase:1 |
+| AgBase | 12 | 5 | 2016-03-18 | 0 | 0 | 7 | 5 | gtpase:2, gef:2, gdi:1, effector:1, other:6 | Rho:6, small_GTPase:3, Rac:3 |
+| AspGD | 2 | 2 | 2015-01-27 | 0 | 0 | 0 | 1 | other:2 | small_GTPase:1, septation:1 |
+| CACAO | 1 | 1 | 2011-10-09 | 0 | 0 | 0 | 1 | other:1 | Ras:1 |
+| CAFA | 1 | 1 | 2016-10-25 | 0 | 0 | 0 | 1 | other:1 | Cdc42:1 |
+| EnsemblProtists | 73 | 0 | - | 0 | 73 | 0 | 0 | gtpase:14, other:59 | Ras:34, small_GTPase:14, Rab:8, Rac:7 |
+| GeneDB | 41 | 0 | - | 0 | 0 | 41 | 0 | gtpase:4, other:37 | small_GTPase:39, Ras:1, Rho:1 |
+| HGNC | 1 | 0 | - | 0 | 0 | 1 | 0 | gtpase:1 | Rho:1 |
+| PAMGO_MGG | 1 | 0 | - | 0 | 0 | 1 | 0 | other:1 | Rho:1 |
+| PHI-base | 1 | 0 | - | 0 | 0 | 1 | 0 | other:1 | ARF:1 |
+| PINC | 44 | 0 | - | 0 | 0 | 44 | 0 | gtpase:10, gef:7, gap:6, gdi:1, effector:1, scaffold:2, other:17 | small_GTPase:17, Rho:14, Ras:13 |
 
-InterPro2GO, TreeGrafter, and UniProt account for most exact rows. MGI and FlyBase are the largest manual-model-organism users with 160 and 122 current experimental rows, respectively. PomBase is the sharp contrast: 51 experimental exact rows remain, but 50 are septation initiation signaling rows and only 1 is outside the SIN/septation sub-branch.
+InterPro2GO, TreeGrafter, and UniProt account for most exact rows. MGI and FlyBase are the largest MOD source groups by current exact experimental rows, with 160 and 122 retained rows, respectively. PomBase is the sharp contrast: 51 experimental exact rows remain, but 50 are septation initiation signaling rows and only 1 is outside the SIN/septation sub-branch.
 
-## Exact Rows By MOD Species
+## Exact Rows By MOD Source And Taxon
 
 | Group | Taxon | Rows | EXP | IBA | IEA | Other |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -45,30 +61,33 @@ InterPro2GO, TreeGrafter, and UniProt account for most exact rows. MGI and FlyBa
 | RGD | Rattus norvegicus | 399 | 37 | 0 | 0 | 362 |
 | FlyBase | Drosophila melanogaster | 275 | 116 | 0 | 0 | 159 |
 | FlyBase | Homo sapiens | 5 | 5 | 0 | 0 | 0 |
-| FlyBase | 7240 | 1 | 1 | 0 | 0 | 0 |
+| FlyBase | Drosophila simulans | 1 | 1 | 0 | 0 | 0 |
 | SGD | Saccharomyces cerevisiae S288C | 94 | 93 | 0 | 0 | 1 |
 | WormBase | Caenorhabditis elegans | 85 | 47 | 0 | 0 | 38 |
 | ZFIN | Danio rerio | 46 | 46 | 0 | 0 | 0 |
 | dictyBase | Dictyostelium discoideum | 61 | 58 | 0 | 0 | 3 |
 | PomBase | Schizosaccharomyces pombe 972h- | 52 | 51 | 0 | 0 | 1 |
 | TAIR | Arabidopsis thaliana | 1 | 1 | 0 | 0 | 0 |
+| CGD | Candida albicans SC5314 | 16 | 14 | 0 | 0 | 2 |
+| CGD | Candidozyma auris | 2 | 2 | 0 | 0 | 0 |
+| AspGD | Aspergillus nidulans FGSC A4 | 2 | 2 | 0 | 0 | 0 |
 
-All nine MOD groups above still have at least one current exact experimental row to the target branch in QuickGO. PomBase is the only one of them whose remaining experimental rows are effectively confined to septation initiation signaling; SGD, MGI, RGD, ZFIN, FlyBase, WormBase, dictyBase, and TAIR still have experimental exact rows on Ras/Rho/Rac/Rab/ARF/Rap/Ral/small-GTPase family terms.
+Every MOD source in the table above has at least one current exact experimental row to the target branch in QuickGO. PomBase is the only one whose remaining experimental rows are effectively confined to septation initiation signaling; CGD, AspGD, SGD, MGI, RGD, ZFIN, FlyBase, WormBase, dictyBase, and TAIR retain experimental exact rows on Ras/Rho/Rac/Rab/ARF/Rap/Ral/small-GTPase family terms.
 
 ## PomBase Case Study
 
 Val Wood's 2021 go-ontology#20864 comment said PomBase had almost removed the family branch because in practice they either know the specific process/pathway or have only an MF statement. The current PomBase release matches that rule for the Ras, Cdc42, Rho1, Rab, and ARF examples below: the official GAF has 52 PomBase-assigned exact target rows, 50 on septation initiation signaling and 2 on Ran protein signal transduction, plus 4 GO_Central IBA target rows that PomBase distributes but did not manually assert.
 
-| Module | Gene | Role | Product | Target-branch BP | Specific BP | Cycle MF |
+| Module | Gene | Role | Product | Target-branch BP | Non-target BP | Cycle MF |
 | --- | --- | --- | --- | --- | --- | --- |
-| Ras | ras1 | gtpase | GTPase Ras1 | - | GO:0000747 conjugation with cellular fusion; GO:0030010 establishment of cell polarity; GO:0007163 establishment or maintenance of cell polarity; GO:0031139 positive regulation of conjugation with cellular fusion; GO:1902917 positive regulation of mating projection assembly; GO:0062038 positive regulation of pheromone response MAPK cascade; GO:0042307 positive regulation of protein import into nucleus; GO:0031137 regulation of conjugation with cellular fusion | GO:0005525 GTP binding; GO:0003924 GTPase activity |
+| Ras | ras1 | gtpase | GTPase Ras1 | - | GO:0000747 conjugation with cellular fusion; GO:0030010 establishment of cell polarity; GO:0007163 establishment or maintenance of cell polarity; GO:0031139 positive regulation of conjugation with cellular fusion; GO:1902917 positive regulation of mating projection assembly; GO:0062038 positive regulation of pheromone response MAPK cascade; GO:0042307 positive regulation of protein import into nucleus; GO:0031137 regulation of conjugation with cellular fusion | GO:0019003 GDP binding; GO:0005525 GTP binding; GO:0003924 GTPase activity |
 | Ras | efc25 | gef | Ras1 GEF Efc25 | - | GO:0007163 establishment or maintenance of cell polarity; GO:0023052 signaling | GO:0005085 guanyl-nucleotide exchange factor activity |
 | Ras | ste6 | gef | RasGEF Ste6 | - | GO:0000747 conjugation with cellular fusion; GO:0062038 positive regulation of pheromone response MAPK cascade | GO:0005085 guanyl-nucleotide exchange factor activity |
 | Ras | gap1 | gap | RasGAP Gap1 | - | GO:0031139 positive regulation of conjugation with cellular fusion; GO:1902917 positive regulation of mating projection assembly | GO:0005096 GTPase activator activity |
 | Cdc42 | cdc42 | gtpase | Rho family GTPase Cdc42 | - | GO:0006893 Golgi to plasma membrane transport; GO:0042815 bipolar cell growth; GO:0000755 cytogamy; GO:0032456 endosome to plasma membrane transport; GO:0030010 establishment of cell polarity; GO:0006887 exocytosis; GO:1902917 positive regulation of mating projection assembly; GO:0032951 regulation of beta-glucan biosynthetic process; ... +3 more | GO:0003925 G protein activity |
 | Cdc42 | scd1 | gef | RhoGEF for Cdc42 (Scd1) | - | GO:0072583 clathrin-dependent endocytosis; GO:0030010 establishment of cell polarity; GO:0061245 establishment or maintenance of bipolar cell polarity; GO:0051518 positive regulation of bipolar cell growth; GO:1902917 positive regulation of mating projection assembly; GO:0140281 positive regulation of mitotic division septum assembly; GO:0031137 regulation of conjugation with cellular fusion; GO:0032955 regulation of division septum assembly; ... +1 more | GO:0005085 guanyl-nucleotide exchange factor activity |
 | Cdc42 | rga4 | gap | RhoGAP Rga4 | - | GO:0061245 establishment or maintenance of bipolar cell polarity; GO:1903138 negative regulation of cell integrity MAPK cascade; GO:0061173 positive regulation of establishment of bipolar cell polarity; GO:2000784 positive regulation of establishment of cell polarity regulating cell shape; GO:0032231 regulation of actin filament bundle assembly; GO:1903338 regulation of cell wall organization or biogenesis | GO:0005096 GTPase activator activity |
-| Rho1 | rho1 | gtpase | Rho family GTPase Rho1 | - | GO:0060635 positive regulation of (1->3)-beta-D-glucan biosynthetic process; GO:1903139 positive regulation of cell integrity MAPK cascade; GO:2000370 positive regulation of clathrin-dependent endocytosis; GO:0140281 positive regulation of mitotic division septum assembly; GO:1905758 positive regulation of primary cell septum biogenesis; GO:0140748 positive regulation of regulation of ascospore wall (1->3)-beta-D-glucan biosynthetic process; GO:0032956 regulation of actin cytoskeleton organization; GO:0090334 regulation of cell wall (1->3)-beta-D-glucan biosynthetic process; ... +4 more | GO:0003925 G protein activity; GO:0003924 GTPase activity |
+| Rho1 | rho1 | gtpase | Rho family GTPase Rho1 | - | GO:0060635 positive regulation of (1->3)-beta-D-glucan biosynthetic process; GO:1903139 positive regulation of cell integrity MAPK cascade; GO:2000370 positive regulation of clathrin-dependent endocytosis; GO:0140281 positive regulation of mitotic division septum assembly; GO:1905758 positive regulation of primary cell septum biogenesis; GO:0140748 positive regulation of regulation of ascospore wall (1->3)-beta-D-glucan biosynthetic process; GO:0032956 regulation of actin cytoskeleton organization; GO:0090334 regulation of cell wall (1->3)-beta-D-glucan biosynthetic process; ... +4 more | GO:0003925 G protein activity; GO:0019003 GDP binding; GO:0003924 GTPase activity |
 | Rho1 | rgf1 | gef | RhoGEF for Rho1, Rgf1 | - | GO:0051523 cell growth mode switching, monopolar to bipolar; GO:0030866 cortical actin cytoskeleton organization; GO:0061245 establishment or maintenance of bipolar cell polarity; GO:0009272 fungal-type cell wall biogenesis; GO:1903139 positive regulation of cell integrity MAPK cascade; GO:0090334 regulation of cell wall (1->3)-beta-D-glucan biosynthetic process; GO:1903338 regulation of cell wall organization or biogenesis | GO:0005085 guanyl-nucleotide exchange factor activity |
 | Rho1 | rga5 | gap | RhoGAP Rga5 | - | GO:0090334 regulation of cell wall (1->3)-beta-D-glucan biosynthetic process | GO:0005096 GTPase activator activity |
 | SIN | spg1 | gtpase | SIN signalling GTPase Spg1 | GO:0031028 septation initiation signaling | GO:0140281 positive regulation of mitotic division septum assembly | GO:0003925 G protein activity; GO:0005525 GTP binding |
@@ -78,7 +97,9 @@ Val Wood's 2021 go-ontology#20864 comment said PomBase had almost removed the fa
 | Rab/ARF | ryh1 | gtpase | Rab family GTPase Ryh1 | - | GO:1904515 positive regulation of TORC2 signaling | GO:0005525 GTP binding; GO:0003924 GTPase activity |
 | Rab/ARF | arf1 | gtpase | Arf family GTPase Arf1 | - | GO:0006890 retrograde vesicle-mediated transport, Golgi to endoplasmic reticulum | - |
 
-The full case-study TSV lists every PomBase-assigned BP and GDP/GTP cycle MF term for all 29 selected genes. Ras1, Efc25, Ste6, Gap1, Rho1, Rgf1/2/3, the Rga GAPs, Cdc42/Scd1, and the Rab/ARF GTPases carry process terms for conjugation, invasive growth, cell polarity, actin, cell wall organization, cytokinesis, secretion, endocytosis, or vacuole traffic, not Ras/Rho/Rab/ARF protein signal transduction. PomBase still uses the septation branch for SIN components such as Spg1, Cdc16, and Byr4; their GTPase, GAP, or kinase MFs are also annotated, often with `part_of(GO:0031028)` or `part_of(GO:0031030)` extensions.
+The `Non-target BP` column is a set difference from the 33 target small-GTPase branch terms; it can include broad rows such as `GO:0023052 signaling` when PomBase keeps them beside narrower descendants.
+
+The full case-study TSV lists every PomBase-assigned BP and GDP/GTP cycle MF term for all 29 selected genes. Ras1, Efc25, Ste6, Gap1, Rho1, Rgf1/2/3, the Rga GAPs, Cdc42/Scd1, and the Rab/ARF GTPases carry process terms for conjugation, cell polarity, actin, cell wall organization, cytokinesis, secretion, endocytosis, or vacuole traffic, not Ras/Rho/Rab/ARF protein signal transduction. PomBase still uses the septation branch for SIN components such as Spg1, Cdc16, and Byr4; their GTPase or GAP MFs are also annotated, often with `part_of(GO:0031028)` or `part_of(GO:0031030)` extensions.
 
 ## Heavy-Use MOD Contrast
 
@@ -87,14 +108,14 @@ The full case-study TSV lists every PomBase-assigned BP and GDP/GTP cycle MF ter
 | MGI | 198 | 160 | small_GTPase:35; Ras:61; Rho:59; Rac:33; ARF:1; Rab:1; Ral:5; Rap:3 |
 | FlyBase | 281 | 122 | small_GTPase:12; Ras:70; Rho:94; Rac:14; Cdc42:3; ARF:11; Rab:67; Ral:3; Rap:7 |
 
-MGI keeps 160 experimental exact rows distributed across Ras, Rho, Rac, Ral, Rap, Rab, and the root small-GTPase term. FlyBase keeps 122 experimental rows across Ras, Rab, Rho, Rac, Rap, Cdc42, ARF, Ral, and the root. This is the main contrast with PomBase: these groups still curate experimental evidence directly to the generic family branch rather than replacing the rows with only the downstream process plus GTPase/GEF/GAP MF.
+MGI keeps 160 experimental exact rows distributed across Ras, Rho, Rac, Ral, Rap, Rab, and the root small-GTPase term. FlyBase keeps 122 experimental rows across Ras, Rab, Rho, Rac, Rap, Cdc42, ARF, Ral, and the root. This is the main contrast with PomBase: these groups retain experimental evidence directly to the generic family branch rather than replacing the rows with only the downstream process plus GTPase/GEF/GAP MF.
 
 ## Implications For Options A-C
 
 | Option | What this practice says |
 | --- | --- |
 | A | A GEF-in-pathway/GAP-as-negative-regulator policy would preserve a familiar branch for MGI/FlyBase-style rows, but it would not describe most PomBase Ras/Rho/Rab/ARF manual annotations, which already record the GEF or GAP MF and the downstream process instead. |
-| B | Keeping involved_in for every switch component is least disruptive for the groups that still annotate directly to Ras/Rho/Rac/Rab family terms, but it would formalize the generic rows that PomBase has deliberately avoided outside the SIN/septation exception. |
+| B | Keeping involved_in for every switch component is least disruptive for groups that retain direct annotations to Ras/Rho/Rac/Rab family terms, but it would formalize the generic rows that PomBase has deliberately avoided outside the SIN/septation exception. |
 | C | Dropping or discouraging the family branch best matches PomBase's Ras, Rho, Cdc42, Rab, and ARF practice. It still needs a septation/SIN answer, because PomBase has 50 experimental septation-branch rows today. |
 
 ## Sources

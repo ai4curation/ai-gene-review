@@ -101,6 +101,16 @@ GROUP_ORDER = [
     "PomBase",
     "Reactome",
     "TAIR",
+    "BHF-UCL",
+    "ParkinsonsUK-UCL",
+    "CGD",
+    "ARUK-UCL",
+    "ComplexPortal",
+    "HGNC-UCL",
+    "AgBase",
+    "AspGD",
+    "CACAO",
+    "CAFA",
 ]
 
 MOD_GROUPS = [
@@ -113,6 +123,8 @@ MOD_GROUPS = [
     "WormBase",
     "dictyBase",
     "TAIR",
+    "CGD",
+    "AspGD",
 ]
 
 HEAVY_EXPERIMENTAL_GROUPS = ["MGI", "FlyBase"]
@@ -123,13 +135,27 @@ TAXON_LABELS = {
     "10116": "Rattus norvegicus",
     "7955": "Danio rerio",
     "7227": "Drosophila melanogaster",
+    "7240": "Drosophila simulans",
     "6239": "Caenorhabditis elegans",
     "44689": "Dictyostelium discoideum",
     "284812": "Schizosaccharomyces pombe 972h-",
     "4896": "Schizosaccharomyces pombe",
     "559292": "Saccharomyces cerevisiae S288C",
     "3702": "Arabidopsis thaliana",
+    "227321": "Aspergillus nidulans FGSC A4",
+    "237561": "Candida albicans SC5314",
+    "498019": "Candidozyma auris",
 }
+
+CYCLE_MF_DESCENDANT_ROOTS = (
+    "GO:0003924",
+    "GO:0003925",
+    "GO:0005085",
+    "GO:0005096",
+    "GO:0005092",
+    "GO:0005094",
+)
+CYCLE_MF_EXACT_TERMS = {"GO:0005525", "GO:0019003"}
 
 POMBASE_CASE_MODULES = {
     "Ras": {
@@ -293,9 +319,11 @@ def group_rank(group: str) -> tuple[int, str]:
     return (len(GROUP_ORDER), group)
 
 
-def fetch_url(path: Path, url: str, accept: str = "*/*") -> None:
+def fetch_url(
+    path: Path, url: str, accept: str = "*/*", *, overwrite: bool = False
+) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    if path.exists():
+    if path.exists() and not overwrite:
         return
 
     req = urllib.request.Request(
@@ -313,6 +341,10 @@ def quickgo_exact_cache_path(term_id: str) -> Path:
     return CACHE / "quickgo" / f"{term_id.replace(':', '_')}.tsv"
 
 
+def quickgo_descendant_cache_path(term_id: str) -> Path:
+    return CACHE / "quickgo" / "descendants" / f"{term_id.replace(':', '_')}.json"
+
+
 def fetch_quickgo_exact_rows(term_id: str) -> tuple[str, list[dict[str, str]]]:
     path = quickgo_exact_cache_path(term_id)
     meta_path = path.with_suffix(".json")
@@ -324,7 +356,7 @@ def fetch_quickgo_exact_rows(term_id: str) -> tuple[str, list[dict[str, str]]]:
         ]
         params += [("selectedFields", field) for field in DOWNLOAD_FIELDS]
         url = f"{QUICKGO}/annotation/downloadSearch?{urllib.parse.urlencode(params)}"
-        fetch_url(path, url, "text/tsv")
+        fetch_url(path, url, "text/tsv", overwrite=True)
         fetched_at = datetime.now(UTC).replace(microsecond=0).isoformat()
         meta_path.write_text(
             json.dumps(
@@ -341,6 +373,28 @@ def fetch_quickgo_exact_rows(term_id: str) -> tuple[str, list[dict[str, str]]]:
 
     fetched_at = json.loads(meta_path.read_text())["fetched_at"]
     return fetched_at, [row for row in rows if not is_negated(row)]
+
+
+def fetch_quickgo_descendants(root: str) -> set[str]:
+    path = quickgo_descendant_cache_path(root)
+    url = (
+        f"{QUICKGO}/ontology/go/terms/"
+        f"{urllib.parse.quote(root, safe='')}/descendants?"
+        f"{urllib.parse.urlencode({'relations': 'is_a'})}"
+    )
+    fetch_url(path, url, "application/json")
+    data = json.loads(path.read_text())
+    results = data.get("results") or []
+    if not results:
+        raise RuntimeError(f"QuickGO returned no ontology results for {root}")
+    return set(results[0].get("descendants") or []) | {root}
+
+
+def fetch_cycle_mf_terms() -> set[str]:
+    terms = set(CYCLE_MF_EXACT_TERMS)
+    for root in CYCLE_MF_DESCENDANT_ROOTS:
+        terms |= fetch_quickgo_descendants(root)
+    return terms
 
 
 def fetch_quickgo_term_labels(term_ids: Iterable[str]) -> dict[str, str]:
@@ -398,10 +452,9 @@ def fetch_pombase_gaf() -> tuple[str, Path]:
         f"{POMBASE_RELEASES}/{release[8:12]}/{release}/gene_ontology/"
         "gene_ontology_annotation.gaf.tsv"
     )
-    fetch_url(path, url, "text/tab-separated-values")
-
     meta_path = path.with_suffix(".json")
-    if not meta_path.exists():
+    if not path.exists() or not meta_path.exists():
+        fetch_url(path, url, "text/tab-separated-values", overwrite=True)
         meta_path.write_text(
             json.dumps(
                 {
@@ -441,6 +494,12 @@ def read_pombase_gaf(path: Path) -> list[dict[str, str]]:
             if line.startswith("!"):
                 continue
             values = line.rstrip("\n").split("\t")
+            if len(values) > len(GAF_FIELDS):
+                raise ValueError(
+                    f"PomBase GAF row has {len(values)} columns, expected "
+                    f"{len(GAF_FIELDS)}: {line[:120]!r}"
+                )
+            values.extend([""] * (len(GAF_FIELDS) - len(values)))
             rows.append(dict(zip(GAF_FIELDS, values, strict=True)))
     return rows
 
@@ -591,6 +650,7 @@ def summarize_pombase_case_study(
     gaf_rows: list[dict[str, str]],
     gene_summaries: dict[str, dict[str, str]],
     term_labels: dict[str, str],
+    cycle_mf_terms: set[str],
 ) -> tuple[list[dict[str, object]], list[dict[str, object]]]:
     manual_rows = [
         row
@@ -614,17 +674,7 @@ def summarize_pombase_case_study(
             mf_rows = [
                 row
                 for row in rows
-                if row["aspect"] == "F"
-                and (
-                    row["term_id"]
-                    in {
-                        "GO:0003924",
-                        "GO:0003925",
-                        "GO:0005525",
-                        "GO:0005085",
-                        "GO:0005096",
-                    }
-                )
+                if row["aspect"] == "F" and row["term_id"] in cycle_mf_terms
             ]
             summary = gene_summaries.get(symbol, {})
             case_rows.append(
@@ -719,15 +769,19 @@ def md_table(headers: list[str], rows: Iterable[Iterable[object]]) -> str:
     return "\n".join(out)
 
 
+def display_date(value: object) -> str:
+    date = str(value)
+    if len(date) == 8 and date.isdigit():
+        return f"{date[:4]}-{date[4:6]}-{date[6:]}"
+    return date or "-"
+
+
 def role_summary(row: dict[str, object]) -> str:
     parts = [
         f"{role}:{row[role if role != 'other' else 'other_role']}"
-        for role in ("gtpase", "gef", "gap", "gdi", "effector")
+        for role in ROLE_PRIORITY
         if int(row[role if role != "other" else "other_role"])
     ]
-    other = int(row["other_role"])
-    if other:
-        parts.append(f"other:{other}")
     return ", ".join(parts)
 
 
@@ -745,20 +799,8 @@ def render_markdown(summary: dict[str, object]) -> str:
     pom = group_by_name["PomBase"]
     mgi = group_by_name["MGI"]
     flybase = group_by_name["FlyBase"]
-    sgd = group_by_name["SGD"]
     pombase_exact = summary["pombase_exact_gaf_counts"]
     pombase_families = summary["pombase_exact_gaf_families"]
-
-    selected_mod_rows = [
-        row
-        for row in mod_rows
-        if row["source_group"] in MOD_GROUPS
-        and (
-            row["taxon_id"]
-            in {"284812", "559292", "10090", "10116", "7955", "7227", "6239", "44689", "3702"}
-            or row["total"]
-        )
-    ]
 
     pombase_preview_rows = [
         row
@@ -810,6 +852,7 @@ def render_markdown(summary: dict[str, object]) -> str:
                 "Group",
                 "Rows",
                 "EXP",
+                "Latest EXP",
                 "IBA",
                 "IEA",
                 "Other",
@@ -822,6 +865,7 @@ def render_markdown(summary: dict[str, object]) -> str:
                     row["source_group"],
                     f"{row['total']:,}",
                     f"{row['experimental']:,}",
+                    display_date(row["latest_experimental_date"]),
                     f"{row['IBA']:,}",
                     f"{row['IEA']:,}",
                     f"{row['other']:,}",
@@ -830,21 +874,21 @@ def render_markdown(summary: dict[str, object]) -> str:
                     row["top_families"],
                 ]
                 for row in group_rows
-                if row["source_group"] in GROUP_ORDER
             ),
         ),
         "",
         "InterPro2GO, TreeGrafter, and UniProt account for most exact rows. "
-        "MGI and FlyBase are the largest manual-model-organism users with "
-        f"{mgi['experimental']} and {flybase['experimental']} current "
-        "experimental rows, respectively. PomBase is the sharp contrast: "
+        "MGI and FlyBase are the largest MOD source groups by current exact "
+        f"experimental rows, with {mgi['experimental']} and "
+        f"{flybase['experimental']} retained rows, respectively. PomBase is "
+        "the sharp contrast: "
         f"{pom['experimental']} experimental exact rows remain, but "
         f"{pom['experimental'] - pom['experimental_non_septation']} are "
         "septation initiation signaling rows and only "
         f"{pom['experimental_non_septation']} is outside the SIN/septation "
         "sub-branch.",
         "",
-        "## Exact Rows By MOD Species",
+        "## Exact Rows By MOD Source And Taxon",
         "",
         md_table(
             [
@@ -866,16 +910,16 @@ def render_markdown(summary: dict[str, object]) -> str:
                     row["IEA"],
                     row["other"],
                 ]
-                for row in selected_mod_rows
+                for row in mod_rows
             ),
         ),
         "",
-        "All nine MOD groups above still have at least one current exact "
+        "Every MOD source in the table above has at least one current exact "
         "experimental row to the target branch in QuickGO. PomBase is the only "
-        "one of them whose remaining experimental rows are effectively confined "
-        "to septation initiation signaling; SGD, MGI, RGD, ZFIN, FlyBase, "
-        "WormBase, dictyBase, and TAIR still have experimental exact rows on "
-        "Ras/Rho/Rac/Rab/ARF/Rap/Ral/small-GTPase family terms.",
+        "one whose remaining experimental rows are effectively confined to "
+        "septation initiation signaling; CGD, AspGD, SGD, MGI, RGD, ZFIN, "
+        "FlyBase, WormBase, dictyBase, and TAIR retain experimental exact rows "
+        "on Ras/Rho/Rac/Rab/ARF/Rap/Ral/small-GTPase family terms.",
         "",
         "## PomBase Case Study",
         "",
@@ -898,7 +942,7 @@ def render_markdown(summary: dict[str, object]) -> str:
                 "Role",
                 "Product",
                 "Target-branch BP",
-                "Specific BP",
+                "Non-target BP",
                 "Cycle MF",
             ],
             (
@@ -915,17 +959,22 @@ def render_markdown(summary: dict[str, object]) -> str:
             ),
         ),
         "",
+        "The `Non-target BP` column is a set difference from the 33 target "
+        "small-GTPase branch terms; it can include broad rows such as "
+        "`GO:0023052 signaling` when PomBase keeps them beside narrower "
+        "descendants.",
+        "",
         "The full case-study TSV lists every PomBase-assigned BP and GDP/GTP "
         "cycle MF term for all "
         f"{summary['pombase_case_gene_count']} selected genes. "
         "Ras1, Efc25, Ste6, Gap1, "
         "Rho1, Rgf1/2/3, the Rga GAPs, Cdc42/Scd1, and the Rab/ARF GTPases "
-        "carry process terms for conjugation, invasive growth, cell polarity, "
-        "actin, cell wall organization, cytokinesis, secretion, endocytosis, or "
-        "vacuole traffic, not Ras/Rho/Rab/ARF protein signal transduction. "
+        "carry process terms for conjugation, cell polarity, actin, cell wall "
+        "organization, cytokinesis, secretion, endocytosis, or vacuole traffic, "
+        "not Ras/Rho/Rab/ARF protein signal transduction. "
         "PomBase still uses the septation branch for SIN components such as "
-        "Spg1, Cdc16, and Byr4; their GTPase, GAP, or kinase MFs are also "
-        "annotated, often with `part_of(GO:0031028)` or "
+        "Spg1, Cdc16, and Byr4; their GTPase or GAP MFs are also annotated, "
+        "often with `part_of(GO:0031028)` or "
         "`part_of(GO:0031030)` extensions.",
         "",
         "## Heavy-Use MOD Contrast",
@@ -951,8 +1000,8 @@ def render_markdown(summary: dict[str, object]) -> str:
         "across Ras, Rho, Rac, Ral, Rap, Rab, and the root small-GTPase term. "
         f"FlyBase keeps {flybase['experimental']} experimental rows across "
         "Ras, Rab, Rho, Rac, Rap, Cdc42, ARF, Ral, and the root. This is the "
-        "main contrast with PomBase: these groups still curate experimental "
-        "evidence directly to the generic family branch rather than replacing "
+        "main contrast with PomBase: these groups retain experimental evidence "
+        "directly to the generic family branch rather than replacing "
         "the rows with only the downstream process plus GTPase/GEF/GAP MF.",
         "",
         "## Implications For Options A-C",
@@ -971,7 +1020,7 @@ def render_markdown(summary: dict[str, object]) -> str:
                 [
                     "B",
                     "Keeping involved_in for every switch component is least "
-                    "disruptive for the groups that still annotate directly to "
+                    "disruptive for groups that retain direct annotations to "
                     "Ras/Rho/Rac/Rab family terms, but it would formalize the "
                     "generic rows that PomBase has deliberately avoided outside "
                     "the SIN/septation exception.",
@@ -1038,6 +1087,7 @@ def main() -> None:
     pombase_release, pombase_gaf_path = fetch_pombase_gaf()
     pombase_gaf_rows = read_pombase_gaf(pombase_gaf_path)
     pombase_genes = fetch_pombase_gene_summaries()
+    cycle_mf_terms = fetch_cycle_mf_terms()
     pombase_case_term_ids = {
         row["term_id"]
         for row in pombase_gaf_rows
@@ -1045,7 +1095,7 @@ def main() -> None:
     }
     term_labels = target_terms | fetch_quickgo_term_labels(pombase_case_term_ids)
     pombase_case, pombase_case_terms = summarize_pombase_case_study(
-        pombase_gaf_rows, pombase_genes, term_labels
+        pombase_gaf_rows, pombase_genes, term_labels, cycle_mf_terms
     )
 
     pombase_exact_counts = Counter(
