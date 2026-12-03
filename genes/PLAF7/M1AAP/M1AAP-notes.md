@@ -32,3 +32,9 @@
   and PMID:34133730 for structure/substrate coverage, records PMID:21659511's
   food-vacuole argument before keeping those locations non-core, and avoids the
   abstract-only PMID:17895246 for claims its abstract cannot verify.
+- The round-2 AI review noted that GO:0043171 peptide catabolic process and
+  GO:0016805 dipeptidase activity were both supported by already-cited M1AAP
+  evidence but missing from the candidate rows. The repair adds those rows,
+  keeps the accepted GO:0006508 rows as true broad proteolysis parents, cites
+  Azimzadeh et al.'s membrane-fraction sentence on GO:0020005, and separates the
+  p120 parasitophorous-vacuole lumen pool as GO:0020004.
