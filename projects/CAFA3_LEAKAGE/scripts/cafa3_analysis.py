@@ -15,6 +15,8 @@ Commands:
 - ``unisave``: for targets whose label appears in current UniProt comment text,
   the first entry version (UniSave) carrying it, by binary search.
 - ``summary``: per-target leakage table and counts.
+- ``t0-snapshot``: why release 163 shows experimental rows on "no-knowledge"
+  targets: compare releases 162 and 163 row by row.
 
 Usage::
 
@@ -26,6 +28,7 @@ Usage::
 
 from __future__ import annotations
 
+import gzip
 import random
 import re
 import sys
@@ -44,7 +47,11 @@ from cafa3_benchmark import (  # noqa: E402
     BENCH_ID,
     CACHE,
     DATA,
+    GOA_163,
     GOA_T0,
+    GOA_T1,
+    gaf_header_date,
+    ontology_path,
     cafa_obo_path,
     iter_rows,
     load_proteins,
@@ -52,7 +59,7 @@ from cafa3_benchmark import (  # noqa: E402
     make_context,
 )
 
-from aigr_benchmark.sources import Ontology, uniprot_entry  # noqa: E402
+from aigr_benchmark.sources import CAFA_EVIDENCE, Annotation, EXPERIMENTAL_EVIDENCE, Ontology, pubmed_dates, uniprot_entry  # noqa: E402
 
 MF_ROOT = "GO:0003674"
 SEED = 20261123
@@ -240,8 +247,10 @@ def baselines() -> None:
         }
         homolog_terms = {
             a.term
-            for member in ctx.members(protein)
-            for a in ctx.baseline.get(member, [])
+            for member in ctx.family_members(protein)
+            if member.protein != protein and member.panther == ctx.panther_of(protein)
+            and ":SF" in member.panther
+            for a in ctx.baseline.get(member.protein, [])
             if a.experimental and not a.negated and a.aspect == "F"
         }
         predictors["t0_experimental_on_panther_homologs"][protein] = {t: 1.0 for t in homolog_terms}
@@ -521,6 +530,209 @@ def summary() -> None:
     lines += ["", "## All 454 targets by organism", "", "| organism | proteins |", "|---|---|"]
     lines += [f"| {o} | {n} |" for o, n in organisms.most_common()]
     (DATA.parent / "tables.md").write_text("\n".join(lines) + "\n")
+
+
+RELEASE_162_GENERATED = "2017-01-16"
+#: GO release on the eve of t0, and its per-MOD GAF for each target taxon with one.
+GO_RELEASE_BEFORE_T0 = "2017-02-01"
+MOD_GAFS = {"9606": "goa_human", "10090": "mgi", "10116": "rgd", "3702": "tair", "44689": "dictybase", "7227": "fb"}
+
+
+def mod_keys(f: list[str]) -> set[tuple[str, str, str, str]]:
+    """Match keys of a GAF row: (symbol or id, term, any reference id, evidence).
+
+    MOD files list their own reference ids next to the PMID, so any shared id matches.
+
+    >>> sorted(mod_keys(["MGI", "MGI:1", "Abc", "", "GO:1", "MGI:MGI:9|PMID:5", "IDA"]))[0]
+    ('MGI:1', 'GO:1', 'MGI:MGI:9', 'IDA')
+    """
+    return {(name, f[4], ref, f[6]) for name in (f[2].lower(), f[1]) for ref in f[5].split("|")}
+
+
+def mod_index() -> dict[str, set[tuple[str, str, str, str]]]:
+    """Match keys of every row in the GO release's MOD files, per taxon."""
+    from cafa3_benchmark import fetch
+
+    out = {}
+    for taxon, name in MOD_GAFS.items():
+        url = f"https://release.geneontology.org/{GO_RELEASE_BEFORE_T0}/annotations/{name}.gaf.gz"
+        path = fetch(url, CACHE / "go-release" / GO_RELEASE_BEFORE_T0 / f"{name}.gaf.gz")
+        keys: set[tuple[str, str, str, str]] = set()
+        with gzip.open(path, "rt") as handle:
+            for line in handle:
+                if not line.startswith("!"):
+                    keys |= mod_keys(line.split("\t"))
+        out[taxon] = keys
+    return out
+
+
+def mod_control(index: dict[str, set], n: int = 200) -> dict[str, dict[str, float | int]]:
+    """Positive control: share of release-163 CAFA-code rows dated before 2017 that the matcher finds.
+
+    Reported per taxon and assigning source (MOD files carry neither UniProt's nor
+    every group's rows), so a negative can be read against the control for its own
+    source. A stratum with no rows reports n=0 and no rate.
+    """
+    rows: dict[tuple[str, str], list[list[str]]] = defaultdict(list)
+    with gzip.open(GOA_163, "rt") as handle:
+        for line in handle:
+            if line.startswith("!"):
+                continue
+            f = line.split("\t")
+            taxon = f[12].split("|")[0].removeprefix("taxon:")
+            if taxon in index and f[6] in CAFA_EVIDENCE and f[13] < "20170101":
+                rows[(taxon, f[14])].append(f)
+    rng = random.Random(SEED)
+    out: dict[str, dict[str, float | int]] = {}
+    for (taxon, source), found_rows in sorted(rows.items()):
+        picked = rng.sample(found_rows, min(n, len(found_rows)))
+        hits = sum(bool(mod_keys(f) & index[taxon]) for f in picked)
+        out[f"{MOD_GAFS[taxon]}/{source}"] = {"n": len(picked), "found": round(hits / len(picked), 3) if picked else None}
+    return out
+
+
+def ftp_listing(url: str) -> str:
+    """Last-Modified header of an archived file, captured at run time."""
+    response = requests.head(url, timeout=60)
+    response.raise_for_status()
+    return response.headers.get("Last-Modified", "unknown")
+
+
+@app.command("t0-snapshot")
+def t0_snapshot(baseline: Path = GOA_T0) -> None:
+    """Experimental rows on the 454 targets in release 163 (generated on t0) vs 162 (public on t0).
+
+    Rows are those aigr-benchmark counts as experimental. A row with an evidence
+    code CAFA3 did not count (EXP, IDA, IPI, IMP, IGI, IEP, TAS, IC) is its own
+    cause. Each CAFA3-code row absent from 162 is split by its GAF date: stamped
+    before 162 was generated (curated earlier, reached UniProt-GOA late) or after.
+    The other candidate causes are counted too: NOT rows, TAS/IC rows and bare
+    protein-binding IPI rows.
+    """
+    onto = Ontology.load(ontology_path())
+    proteins = load_proteins()
+    acc = {f"UniProtKB:{p['accession']}": p for p in proteins}
+    sample = {u["cafa3_id"]: unit for unit, u in yaml.safe_load((DATA / "rawsci-sample.yaml").read_text())["units"].items()}
+
+    def experimental(path: Path) -> list[Any]:
+        return [a for a in iter_rows(path, set(acc), experimental=False) if a.evidence in EXPERIMENTAL_EVIDENCE]
+
+    key = lambda a: (a.protein, a.term, a.reference, a.evidence, a.qualifier, a.negated, a.assigned_by)  # noqa: E731
+    in162 = {key(a) for a in experimental(baseline)}
+    in172 = {key(a) for a in experimental(GOA_T1)}
+    mods = mod_index()
+    raw163: dict[tuple, list[str]] = {}
+    with gzip.open(GOA_163, "rt") as handle:
+        for line in handle:
+            f = line.rstrip("\n").split("\t")
+            if not line.startswith("!") and f"{f[0]}:{f[1]}" in acc:
+                raw163[key(Annotation.from_gaf_line(line))] = f
+    rows163 = experimental(GOA_163)
+    dates = pubmed_dates([a.reference.split(":", 1)[1] for a in rows163 if a.reference.startswith("PMID:")], CACHE)
+    gaf_iso = lambda d: f"{d[:4]}-{d[4:6]}-{d[6:]}"  # noqa: E731
+    out_rows = []
+    for a in rows163:
+        stamped = gaf_iso(a.date)
+        out_rows.append(
+            {
+                "cafa3_id": acc[a.protein]["cafa3_id"],
+                "protein": a.protein,
+                "term": a.term,
+                "aspect": a.aspect,
+                "evidence": a.evidence,
+                "reference": a.reference,
+                "reference_date": dates.get(a.reference.split(":", 1)[1]) if a.reference.startswith("PMID:") else None,
+                "assigned_by": a.assigned_by,
+                "gaf_date": stamped,
+                "negated": a.negated,
+                "in_release_162": key(a) in in162,
+                "in_release_172": key(a) in in172,
+                "in_go_release_mod_file": (
+                    bool(mod_keys(raw163[key(a)]) & mods[acc[a.protein]["taxon"]])
+                    if acc[a.protein]["taxon"] in mods
+                    else None
+                ),
+                "cause": (
+                    f"not a CAFA3 evidence code ({a.evidence}); counted by aigr-benchmark"
+                    if a.evidence not in CAFA_EVIDENCE
+                    else "in release 162"
+                    if key(a) in in162
+                    else "first in 163; GAF date before release 162 was generated (late arrival)"
+                    if stamped < RELEASE_162_GENERATED
+                    else "first in 163; curated after release 162 was generated"
+                ),
+            }
+        )
+    targets = []
+    for protein, p in acc.items():
+        mine = [r for r in out_rows if r["protein"] == protein and not r["negated"]]
+        for leaf in p["groundtruth_leaf_terms"]:
+            hits = [r for r in mine if leaf in onto.ancestors(onto.resolve(r["term"]))]
+            if hits:
+                targets.append({"cafa3_id": p["cafa3_id"], "term": leaf, "causes": sorted({r["cause"] for r in hits})})
+
+    def tally(rows: list[dict[str, Any]], tgts: list[dict[str, Any]], cause: str) -> dict[str, int]:
+        r = [x for x in rows if x["cause"] == cause]
+        t = [x for x in tgts if cause in x["causes"]]
+        return {"rows": len(r), "proteins_with_rows": len({x["cafa3_id"] for x in r}),
+                "targets_implied": len(t), "proteins_with_targets": len({x["cafa3_id"] for x in t})}
+
+    causes = sorted({r["cause"] for r in out_rows})
+    breakdown = {c: tally(out_rows, targets, c) for c in causes}
+    other = {
+        "NOT rows": sum(r["negated"] for r in out_rows),
+        "TAS or IC rows": sum(r["evidence"] in ("TAS", "IC") for r in out_rows),
+        "IPI rows to GO:0005515 protein binding": sum(r["evidence"] == "IPI" and r["term"] == "GO:0005515" for r in out_rows),
+        "rows by source": dict(Counter(r["assigned_by"] for r in out_rows).most_common()),
+        "rows by aspect": dict(Counter(r["aspect"] for r in out_rows).most_common()),
+        "rows whose paper was published before t0": sum(bool(r["reference_date"] and r["reference_date"] < T0) for r in out_rows),
+        "rows whose paper was published before release 162": sum(
+            bool(r["reference_date"] and r["reference_date"] < RELEASE_162_GENERATED) for r in out_rows
+        ),
+    }
+    cafa_rows = [r for r in out_rows if r["evidence"] in CAFA_EVIDENCE and not r["in_release_162"]]
+    other["CAFA-code rows first in 163 that are unchanged in 172 (t1)"] = sum(r["in_release_172"] for r in cafa_rows)
+    in_mod = [r for r in cafa_rows if r["in_go_release_mod_file"]]
+    other["CAFA-code rows absent from 162 but in a GO 2017-02-01 MOD file"] = {
+        "rows": len(in_mod),
+        "proteins": sorted({r["cafa3_id"] for r in in_mod}),
+        "targets_implied": sum(1 for t in targets if any(
+            r["cafa3_id"] == t["cafa3_id"] and t["term"] in onto.ancestors(onto.resolve(r["term"])) for r in in_mod)),
+        "sources": dict(Counter(r["assigned_by"] for r in in_mod)),
+        "matcher_positive_control": mod_control(mods),
+    }
+    affected = sorted({r["cafa3_id"] for r in out_rows})
+    record = {
+        "go_release_mod_files": {"release": GO_RELEASE_BEFORE_T0, "files": sorted(MOD_GAFS.values())},
+        "releases": {
+            "162": {
+                "path": str(baseline.name),
+                "generated": gaf_header_date(baseline),
+                "ftp_last_modified": ftp_listing(GOA_T0.with_name(GOA_T0.name + ".url").read_text().strip()),
+            },
+            "163": {
+                "path": str(GOA_163.name),
+                "generated": gaf_header_date(GOA_163),
+                "ftp_last_modified": ftp_listing(GOA_163.with_name(GOA_163.name + ".url").read_text().strip()),
+            },
+            "172": {"path": str(GOA_T1.name), "generated": gaf_header_date(GOA_T1)},
+        },
+        "experimental_rows_on_targets": {"release_162": len(in162), "release_163": len(rows163)},
+        "breakdown_by_cause": breakdown,
+        "other_candidate_causes": other,
+        "proteins_with_any_163_experimental_row": [
+            {"cafa3_id": c, "accession": next(r["protein"] for r in out_rows if r["cafa3_id"] == c).split(":")[1],
+             "rawsci_unit": sample.get(c), "rows": sum(r["cafa3_id"] == c for r in out_rows),
+             "targets_implied": sum(t["cafa3_id"] == c for t in targets),
+             "aspects": "".join(sorted({r["aspect"] for r in out_rows if r["cafa3_id"] == c}))}
+            for c in affected
+        ],
+        "targets": targets,
+        "rows": out_rows,
+    }
+    (DATA / "cafa3-t0-snapshot.yaml").write_text(yaml.safe_dump(record, sort_keys=False, width=120))
+    typer.echo(yaml.safe_dump({k: record[k] for k in ("experimental_rows_on_targets", "breakdown_by_cause", "other_candidate_causes")}, sort_keys=False))
+    typer.echo(f"{len(affected)} proteins; {len(targets)} targets; RawSci units: {sorted(u for c in affected if (u := sample.get(c)))}")
 
 
 if __name__ == "__main__":

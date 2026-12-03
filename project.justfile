@@ -203,6 +203,32 @@ paint-review-coverage *args="":
 paint-losses organism gene:
     uv run python -m ai_gene_review.validation.gene_paint_losses {{organism}} {{gene}}
 
+# Download the PANTHER release trees (speciation/duplication/transfer events, branch
+# lengths), family alignments and full-length sequences into the git-ignored
+# .cache/panther_release/ (one SQLite file, about 1.3 GB; a few minutes). Needed once per
+# PANTHER release by `just phylo` and `just phylo-family`. The live PANTHER tree service
+# times out on many families; this reads the release bundle instead.
+# Example: just fetch-panther-release
+# Example: just fetch-panther-release --force
+fetch-panther-release *args="":
+    uv run python -m ai_gene_review.etl.panther_release fetch {{args}}
+
+# Write genes/<org>/<GENE>/<GENE>-phylo.yaml: for every IBA row, where the PAINT node, its
+# seeds and the gene sit in the PANTHER tree (events, steps, duplications, seed spread),
+# how the gene compares with the seeds in the family alignment, PAINT losses on the path,
+# and the family's curated residue sites read off the alignment. Derived file; a review
+# that overrules an IBA quotes the row's `summary` in supported_by.
+# Example: just phylo human CIRBP
+phylo organism gene:
+    uv run python -m ai_gene_review.etl.gene_phylo {{organism}} {{gene}}
+
+# Write interpro/panther/<PTHR>/<PTHR>-tree-nodes.yaml: for every node of the family's
+# PAINT slice, what it covers in the tree and whether its seeds bracket it or all sit in
+# one branch below it. A node assessment that disputes a placement quotes its `summary`.
+# Example: just phylo-family PTHR11801
+phylo-family family:
+    uv run python -m ai_gene_review.etl.gene_phylo --family {{family}}
+
 # Copy PAINT facts into family-review node_assessments: `evidence` (IBD/IRD/IKR),
 # `negated: true` on losses, and a loss's blocked IBD node as `seeds`. Never sets a
 # verdict or overwrites a curated field; lists losses still judged with a gain verdict.
@@ -422,6 +448,10 @@ sync-shadow-issues tracker="go-annotation" *args="":
 benchmark-build spec *args="":
     uv run ai-gene-review benchmark build {{spec}} -o $(dirname {{spec}}) {{args}}
 
+# Recompute prior-knowledge measures, legacy CAFA labels and difficulty in place (no redraw); --probes FILE adds exposure
+benchmark-measure benchmark *args="":
+    uv run ai-gene-review benchmark measure {{benchmark}} {{args}}
+
 # Run the deterministic checks; writes <id>-check-report.yaml and .md beside the benchmark
 benchmark-check benchmark *args="":
     uv run ai-gene-review benchmark check {{benchmark}} {{args}}
@@ -430,7 +460,7 @@ benchmark-check benchmark *args="":
 benchmark-export benchmark *args="":
     uv run ai-gene-review benchmark export {{benchmark}} {{args}}
 
-# Convert a predictor's native output (--from peptalk|reviews) into Prediction records
+# Convert a predictor's native output (--from peptalk|reviews) into Prediction records, or identity probes (--from peptalk-function) into ExposureProbe records
 benchmark-import benchmark *args="":
     uv run ai-gene-review benchmark import {{benchmark}} {{args}}
 
@@ -438,7 +468,7 @@ benchmark-import benchmark *args="":
 benchmark-score benchmark *args="":
     uv run ai-gene-review benchmark score {{benchmark}} {{args}}
 
-# Validate every committed benchmark spec, benchmark, check report, agent evaluation and score report
+# Validate every committed benchmark spec, benchmark, check report, agent evaluation, score report, prediction and probe file
 validate-benchmarks:
     #!/usr/bin/env bash
     set -euo pipefail
@@ -451,6 +481,7 @@ validate-benchmarks:
         for f in "$dir"/*-agent-evaluation.yaml; do uv run ai-gene-review benchmark validate "$f" --class AgentEvaluation; done
         for f in "$dir"/*-scores.yaml; do uv run ai-gene-review benchmark validate "$f" --class ScoreReport; done
         for f in "$dir"/predictions/*; do uv run ai-gene-review benchmark validate "$f" --class PredictionSet; done
+        for f in "$dir"/probes/*; do uv run ai-gene-review benchmark validate "$f" --class ProbeSet; done
     done
 
 # Build aigr-benchmark, install the wheel alone in a fresh environment, and run its

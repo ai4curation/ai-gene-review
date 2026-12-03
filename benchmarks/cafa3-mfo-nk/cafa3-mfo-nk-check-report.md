@@ -1,36 +1,37 @@
 # Check report: cafa3-mfo-nk
 
-Generated 2026-11-28.
+Generated 2026-12-01.
 
 | check | pass | info | warn | fail |
 |---|---|---|---|---|
 | schema | 1 | 0 | 0 | 0 |
-| novelty | 740 | 0 | 0 | 69 |
-| present_in_current | 795 | 1 | 0 | 13 |
-| date_window | 534 | 0 | 261 | 0 |
-| prior_prediction | 628 | 0 | 181 | 0 |
-| homolog_leakage | 455 | 197 | 157 | 0 |
-| near_duplicate | 8 | 732 | 69 | 0 |
-| uniprot_leakage | 975 | 639 | 4 | 0 |
-| reference_recency | 0 | 3392 | 3080 | 0 |
-| header_leakage | 694 | 0 | 112 | 0 |
+| novelty | 775 | 0 | 0 | 1 |
+| present_in_current | 762 | 1 | 0 | 13 |
+| date_window | 534 | 0 | 228 | 0 |
+| prior_prediction | 595 | 0 | 181 | 0 |
+| homolog_leakage | 384 | 273 | 119 | 0 |
+| near_duplicate | 2 | 773 | 1 | 0 |
+| prior_knowledge | 776 | 0 | 0 | 0 |
+| uniprot_leakage | 936 | 609 | 4 | 0 |
+| reference_recency | 0 | 3260 | 2948 | 0 |
+| header_leakage | 669 | 0 | 104 | 0 |
 | decoy | 1347 | 0 | 0 | 0 |
 | review_agreement | 22 | 8 | 6 | 0 |
 | balance | 1 | 0 | 0 | 0 |
 
 ## Stats
 
-454 items, 809 targets; targets per item 1/1.0/32 (min/median/max); mean IC 8.377 bits; top reference share 0.04.
+454 items, 776 targets; targets per item 1/1.0/8 (min/median/max); mean IC 8.303 bits; top reference share 0.018.
 
 | dimension | value | count |
 |---|---|---|
-| aspect | F | 809 |
+| aspect | F | 776 |
 | assigned_by | BHF-UCL | 1 |
 | assigned_by | CAFA | 73 |
 | assigned_by | CGD | 8 |
 | assigned_by | CollecTF | 36 |
 | assigned_by | EcoCyc | 33 |
-| assigned_by | FlyBase | 59 |
+| assigned_by | FlyBase | 26 |
 | assigned_by | GO_Central | 1 |
 | assigned_by | IntAct | 61 |
 | assigned_by | MGI | 16 |
@@ -46,31 +47,83 @@ Generated 2026-11-28.
 | assigned_by | UniProt | 315 |
 | assigned_by | ZFIN | 10 |
 | assigned_by | dictyBase | 13 |
-| difficulty | EASY | 266 |
-| difficulty | HARD | 524 |
-| difficulty | MEDIUM | 19 |
+| cafa_knowledge_category | LIMITED_KNOWLEDGE | 6 |
+| cafa_knowledge_category | NO_KNOWLEDGE | 767 |
+| cafa_knowledge_category | PARTIAL_KNOWLEDGE | 3 |
+| difficulty | EASY | 233 |
+| difficulty | HARD | 361 |
+| difficulty | MEDIUM | 182 |
 | evidence_code | EXP | 19 |
 | evidence_code | IC | 7 |
-| evidence_code | IDA | 437 |
+| evidence_code | IDA | 404 |
 | evidence_code | IGI | 3 |
 | evidence_code | IMP | 95 |
 | evidence_code | IPI | 201 |
 | evidence_code | TAS | 33 |
 | evidence_code | UNKNOWN | 14 |
 | feature | NONE | 454 |
-| knowledge_category | LIMITED_KNOWLEDGE | 7 |
-| knowledge_category | NO_KNOWLEDGE | 725 |
-| knowledge_category | PARTIAL_KNOWLEDGE | 77 |
-| negated | False | 809 |
-| source | GOA_RELEASE | 809 |
+| negated | False | 776 |
+| source | GOA_RELEASE | 776 |
 | split | TEST | 454 |
-| top_reference | PMID:27702987 | 32 |
 | top_reference | CAFA3:benchmark20171115/groundtruth/leafonly_MFO.txt | 14 |
 | top_reference | PMID:22547800 | 9 |
 | top_reference | PMID:9109385 | 8 |
 | top_reference | PMID:27729395 | 8 |
+| top_reference | PMID:27059013 | 8 |
 
-## Warnings and failures (3952)
+## Prior-knowledge strata
+
+Targets per value of each prior-knowledge measure (spec `stratify_by`) and per named stratum. `[predictor]` marks a measure read for that predictor.
+
+| measure | value | targets |
+|---|---|---|
+| target.difficulty | EASY | 233 |
+| target.difficulty | HARD | 361 |
+| target.difficulty | MEDIUM | 182 |
+| target.cafa_knowledge_category | LIMITED_KNOWLEDGE | 6 |
+| target.cafa_knowledge_category | NO_KNOWLEDGE | 767 |
+| target.cafa_knowledge_category | PARTIAL_KNOWLEDGE | 3 |
+| target.prior_knowledge.predicted.best.relation | ANCESTOR | 169 |
+| target.prior_knowledge.predicted.best.relation | DESCENDANT | 23 |
+| target.prior_knowledge.predicted.best.relation | EXACT | 158 |
+| target.prior_knowledge.predicted.best.relation | NONE | 426 |
+| target.prior_knowledge.predicted.iba.relation | ANCESTOR | 36 |
+| target.prior_knowledge.predicted.iba.relation | DESCENDANT | 13 |
+| target.prior_knowledge.predicted.iba.relation | EXACT | 33 |
+| target.prior_knowledge.predicted.iba.relation | NONE | 694 |
+| target.prior_knowledge.homolog.level | FAMILY | 238 |
+| target.prior_knowledge.homolog.level | NONE | 384 |
+| target.prior_knowledge.homolog.level | NOT_CHECKED | 35 |
+| target.prior_knowledge.homolog.level | SUBFAMILY | 119 |
+| target.prior_knowledge.literature.before_baseline | false | 54 |
+| target.prior_knowledge.literature.before_baseline | true | 683 |
+| target.prior_knowledge.literature.before_baseline | unknown | 39 |
+| target.prior_knowledge.literature.cutoffs.before_cutoff[rawsci:claude-opus-5-5] | true | 737 |
+| target.prior_knowledge.literature.cutoffs.before_cutoff[rawsci:claude-opus-5-5] | unknown | 39 |
+| target.prior_knowledge.literature.cutoffs.before_cutoff[rawsci:gpt-6.2-sol] | true | 737 |
+| target.prior_knowledge.literature.cutoffs.before_cutoff[rawsci:gpt-6.2-sol] | unknown | 39 |
+| target.prior_knowledge.literature.cutoffs.before_cutoff[rawsci:gemini-4-neon] | true | 737 |
+| target.prior_knowledge.literature.cutoffs.before_cutoff[rawsci:gemini-4-neon] | unknown | 39 |
+| target.prior_knowledge.literature.cutoffs.before_cutoff[peptalk:claude-opus-5-5] | true | 737 |
+| target.prior_knowledge.literature.cutoffs.before_cutoff[peptalk:claude-opus-5-5] | unknown | 39 |
+| target.prior_knowledge.text.in_current_go_lines | false | 167 |
+| target.prior_knowledge.text.in_current_go_lines | true | 606 |
+| target.prior_knowledge.text.in_current_go_lines | unknown | 3 |
+| target.prior_knowledge.text.label_in_current_text | false | 769 |
+| target.prior_knowledge.text.label_in_current_text | true | 4 |
+| target.prior_knowledge.text.label_in_current_text | unknown | 3 |
+| item.prior_knowledge.exposure.identity_recall[peptalk:claude-fable-5-2] | EXACT | 57 |
+| item.prior_knowledge.exposure.identity_recall[peptalk:claude-fable-5-2] | FAMILY | 8 |
+| item.prior_knowledge.exposure.identity_recall[peptalk:claude-fable-5-2] | NONE | 2 |
+| item.prior_knowledge.exposure.identity_recall[peptalk:claude-fable-5-2] | unknown | 709 |
+| item.prior_knowledge.exposure.identity_recall[peptalk:claude-opus-5-5] | EXACT | 35 |
+| item.prior_knowledge.exposure.identity_recall[peptalk:claude-opus-5-5] | FAMILY | 24 |
+| item.prior_knowledge.exposure.identity_recall[peptalk:claude-opus-5-5] | NONE | 8 |
+| item.prior_knowledge.exposure.identity_recall[peptalk:claude-opus-5-5] | unknown | 709 |
+| stratum:no-experimental-iba-or-close-homolog | in | 591 |
+| stratum:no-experimental-iba-or-close-homolog | out | 185 |
+
+## Warnings and failures (3605)
 
 | check | status | item | term | message |
 |---|---|---|---|---|
@@ -95,14 +148,14 @@ Generated 2026-11-28.
 | reference_recency | WARN | T100900000167 | GO:0008474 | rawsci:gemini-4-neon: PMID:27307232 published 2016-06-15, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T100900000167 | GO:0008474 | peptalk:claude-opus-5-5: PMID:27307232 published 2016-06-15, before model cutoff 2026-06-01 |
 | prior_prediction | WARN | T100900000390 | GO:0043843 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T100900000390 | GO:0043843 | known on 1 PTHR21208:SF0 homolog(s) at baseline |
+| homolog_leakage | WARN | T100900000390 | GO:0043843 | known on 1 PTHR21208:SF0 homolog(s) (1 in the family) at baseline, all species checked |
 | reference_recency | WARN | T100900000390 | GO:0043843 | rawsci:claude-opus-5-5: PMID:26555263 published 2016-02-19, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900000390 | GO:0043843 | rawsci:gpt-6.2-sol: PMID:26555263 published 2016-02-19, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900000390 | GO:0043843 | rawsci:gemini-4-neon: PMID:26555263 published 2016-02-19, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T100900000390 | GO:0043843 | peptalk:claude-opus-5-5: PMID:26555263 published 2016-02-19, before model cutoff 2026-06-01 |
 | header_leakage | WARN | T100900000390 | GO:0043843 | protein name 'ADP-dependent glucokinase' shares ['adp', 'glucokinase'] with the target label (FULL-header conditions) |
 | prior_prediction | WARN | T100900000453 | GO:0004930 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T100900000453 | GO:0004930 | known on 1 PTHR45813:SF3 homolog(s) at baseline |
+| homolog_leakage | WARN | T100900000453 | GO:0004930 | known on 1 PTHR45813:SF3 homolog(s) (5 in the family) at baseline, all species checked |
 | reference_recency | WARN | T100900000453 | GO:0004930 | rawsci:claude-opus-5-5: PMID:27759003 published 2016-10-19, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900000453 | GO:0004930 | rawsci:gpt-6.2-sol: PMID:27759003 published 2016-10-19, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900000453 | GO:0004930 | rawsci:gemini-4-neon: PMID:27759003 published 2016-10-19, before model cutoff 2026-03-01 |
@@ -140,16 +193,12 @@ Generated 2026-11-28.
 | reference_recency | WARN | T100900003378 | GO:0090422 | rawsci:gpt-6.2-sol: PMID:24379411 published 2014-02-14, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900003378 | GO:0090422 | rawsci:gemini-4-neon: PMID:24379411 published 2014-02-14, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T100900003378 | GO:0090422 | peptalk:claude-opus-5-5: PMID:24379411 published 2014-02-14, before model cutoff 2026-06-01 |
-| novelty | FAIL | T100900003944 | GO:0000978 | already known at baseline from 1 row(s) |
 | date_window | WARN | T100900003944 | GO:0000978 | GAF date 20161004 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| near_duplicate | WARN | T100900003944 | GO:0000978 | closest baseline term GO:0000978 RNA polymerase II proximal promoter sequence-specific DNA binding (Lin 1.00) |
 | reference_recency | WARN | T100900003944 | GO:0000978 | rawsci:claude-opus-5-5: PMID:19816943 published 2010-03-15, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900003944 | GO:0000978 | rawsci:gpt-6.2-sol: PMID:19816943 published 2010-03-15, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900003944 | GO:0000978 | rawsci:gemini-4-neon: PMID:19816943 published 2010-03-15, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T100900003944 | GO:0000978 | peptalk:claude-opus-5-5: PMID:19816943 published 2010-03-15, before model cutoff 2026-06-01 |
-| novelty | FAIL | T100900003944 | GO:0001077 | already known at baseline from 1 row(s) |
 | date_window | WARN | T100900003944 | GO:0001077 | GAF date 20161004 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| near_duplicate | WARN | T100900003944 | GO:0001077 | closest baseline term GO:0001077 transcriptional activator activity, RNA polymerase II proximal promoter sequence-specific DNA binding (Lin 1.00) |
 | reference_recency | WARN | T100900003944 | GO:0001077 | rawsci:claude-opus-5-5: PMID:19816943 published 2010-03-15, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900003944 | GO:0001077 | rawsci:gpt-6.2-sol: PMID:19816943 published 2010-03-15, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900003944 | GO:0001077 | rawsci:gemini-4-neon: PMID:19816943 published 2010-03-15, before model cutoff 2026-03-01 |
@@ -158,12 +207,10 @@ Generated 2026-11-28.
 | reference_recency | WARN | T100900004021 | GO:0002020 | rawsci:gpt-6.2-sol: PMID:21817065 published 2011-08-23, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900004021 | GO:0002020 | rawsci:gemini-4-neon: PMID:21817065 published 2011-08-23, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T100900004021 | GO:0002020 | peptalk:claude-opus-5-5: PMID:21817065 published 2011-08-23, before model cutoff 2026-06-01 |
-| prior_prediction | WARN | T100900004593 | GO:0005515 | predicted before cutoff by IBA |
 | reference_recency | WARN | T100900004593 | GO:0005515 | rawsci:claude-opus-5-5: PMID:26926603 published 2016-03-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900004593 | GO:0005515 | rawsci:gpt-6.2-sol: PMID:26926603 published 2016-03-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900004593 | GO:0005515 | rawsci:gemini-4-neon: PMID:26926603 published 2016-03-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T100900004593 | GO:0005515 | peptalk:claude-opus-5-5: PMID:26926603 published 2016-03-01, before model cutoff 2026-06-01 |
-| prior_prediction | WARN | T100900004593 | GO:0051015 | predicted before cutoff by IBA |
 | reference_recency | WARN | T100900004593 | GO:0051015 | rawsci:claude-opus-5-5: PMID:26926603 published 2016-03-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900004593 | GO:0051015 | rawsci:gpt-6.2-sol: PMID:26926603 published 2016-03-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900004593 | GO:0051015 | rawsci:gemini-4-neon: PMID:26926603 published 2016-03-01, before model cutoff 2026-03-01 |
@@ -180,7 +227,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T100900004674 | GO:0030145 | peptalk:claude-opus-5-5: PMID:12562774 published 2003-04-18, before model cutoff 2026-06-01 |
 | date_window | WARN | T100900004674 | GO:0035248 | GAF date 20161026 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T100900004674 | GO:0035248 | predicted before cutoff by IEA,ISO |
-| homolog_leakage | WARN | T100900004674 | GO:0035248 | known on 1 PTHR47844:SF1 homolog(s) at baseline |
+| homolog_leakage | WARN | T100900004674 | GO:0035248 | known on 1 PTHR47844:SF1 homolog(s) (1 in the family) at baseline, all species checked |
 | reference_recency | WARN | T100900004674 | GO:0035248 | rawsci:claude-opus-5-5: PMID:12562774 published 2003-04-18, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900004674 | GO:0035248 | rawsci:gpt-6.2-sol: PMID:12562774 published 2003-04-18, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900004674 | GO:0035248 | rawsci:gemini-4-neon: PMID:12562774 published 2003-04-18, before model cutoff 2026-03-01 |
@@ -195,31 +242,27 @@ Generated 2026-11-28.
 | reference_recency | WARN | T100900005553 | GO:0004622 | rawsci:gemini-4-neon: PMID:25596343 published 2015-05-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T100900005553 | GO:0004622 | peptalk:claude-opus-5-5: PMID:25596343 published 2015-05-01, before model cutoff 2026-06-01 |
 | prior_prediction | WARN | T100900005553 | GO:0008081 | predicted before cutoff by IEA,ISS |
-| homolog_leakage | WARN | T100900005553 | GO:0008081 | known on 1 PTHR46320:SF1 homolog(s) at baseline |
+| homolog_leakage | WARN | T100900005553 | GO:0008081 | known on 1 PTHR46320:SF1 homolog(s) (1 in the family) at baseline, all species checked |
 | reference_recency | WARN | T100900005553 | GO:0008081 | rawsci:claude-opus-5-5: PMID:25596343 published 2015-05-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900005553 | GO:0008081 | rawsci:gpt-6.2-sol: PMID:25596343 published 2015-05-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900005553 | GO:0008081 | rawsci:gemini-4-neon: PMID:25596343 published 2015-05-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T100900005553 | GO:0008081 | peptalk:claude-opus-5-5: PMID:25596343 published 2015-05-01, before model cutoff 2026-06-01 |
 | prior_prediction | WARN | T100900005553 | GO:0047395 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T100900005553 | GO:0047395 | known on 1 PTHR46320:SF1 homolog(s) at baseline |
+| homolog_leakage | WARN | T100900005553 | GO:0047395 | known on 1 PTHR46320:SF1 homolog(s) (1 in the family) at baseline, all species checked |
 | reference_recency | WARN | T100900005553 | GO:0047395 | rawsci:claude-opus-5-5: PMID:25596343 published 2015-05-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900005553 | GO:0047395 | rawsci:gpt-6.2-sol: PMID:25596343 published 2015-05-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900005553 | GO:0047395 | rawsci:gemini-4-neon: PMID:25596343 published 2015-05-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T100900005553 | GO:0047395 | peptalk:claude-opus-5-5: PMID:25596343 published 2015-05-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T100900005806 | GO:0004930 | already known at baseline from 1 row(s) |
 | date_window | WARN | T100900005806 | GO:0004930 | GAF date 20170209 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T100900005806 | GO:0004930 | predicted before cutoff by IEA |
-| near_duplicate | WARN | T100900005806 | GO:0004930 | closest baseline term GO:0004930 G-protein coupled receptor activity (Lin 1.00) |
 | reference_recency | WARN | T100900005806 | GO:0004930 | rawsci:claude-opus-5-5: PMID:27142930 published 2016-05-04, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900005806 | GO:0004930 | rawsci:gpt-6.2-sol: PMID:27142930 published 2016-05-04, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900005806 | GO:0004930 | rawsci:gemini-4-neon: PMID:27142930 published 2016-05-04, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T100900005806 | GO:0004930 | peptalk:claude-opus-5-5: PMID:27142930 published 2016-05-04, before model cutoff 2026-06-01 |
 | header_leakage | WARN | T100900005806 | GO:0004930 | protein name 'G protein-coupled receptor 157' shares ['coupled', 'g', 'receptor'] with the target label (FULL-header conditions) |
-| novelty | FAIL | T100900005814 | GO:0004930 | already known at baseline from 1 row(s) |
 | date_window | WARN | T100900005814 | GO:0004930 | GAF date 20170209 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T100900005814 | GO:0004930 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T100900005814 | GO:0004930 | known on 1 PTHR22752:SF1 homolog(s) at baseline |
-| near_duplicate | WARN | T100900005814 | GO:0004930 | closest baseline term GO:0004930 G-protein coupled receptor activity (Lin 1.00) |
+| homolog_leakage | WARN | T100900005814 | GO:0004930 | known on 1 PTHR22752:SF1 homolog(s) (2 in the family) at baseline, all species checked |
 | reference_recency | WARN | T100900005814 | GO:0004930 | rawsci:claude-opus-5-5: PMID:26882873 published 2016-02-17, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900005814 | GO:0004930 | rawsci:gpt-6.2-sol: PMID:26882873 published 2016-02-17, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900005814 | GO:0004930 | rawsci:gemini-4-neon: PMID:26882873 published 2016-02-17, before model cutoff 2026-03-01 |
@@ -245,14 +288,14 @@ Generated 2026-11-28.
 | reference_recency | WARN | T100900008272 | GO:0042802 | rawsci:gemini-4-neon: PMID:17008713 published 2006-10-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T100900008272 | GO:0042802 | peptalk:claude-opus-5-5: PMID:17008713 published 2006-10-01, before model cutoff 2026-06-01 |
 | prior_prediction | WARN | T100900008300 | GO:0008474 | predicted before cutoff by IBA |
-| homolog_leakage | WARN | T100900008300 | GO:0008474 | known on 1 PTHR10655:SF13 homolog(s) at baseline |
+| homolog_leakage | WARN | T100900008300 | GO:0008474 | known on 1 PTHR10655:SF13 homolog(s) (3 in the family) at baseline, all species checked |
 | reference_recency | WARN | T100900008300 | GO:0008474 | rawsci:claude-opus-5-5: PMID:27307232 published 2016-06-15, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900008300 | GO:0008474 | rawsci:gpt-6.2-sol: PMID:27307232 published 2016-06-15, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900008300 | GO:0008474 | rawsci:gemini-4-neon: PMID:27307232 published 2016-06-15, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T100900008300 | GO:0008474 | peptalk:claude-opus-5-5: PMID:27307232 published 2016-06-15, before model cutoff 2026-06-01 |
 | date_window | WARN | T100900008531 | GO:0004222 | GAF date 20160522 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| prior_prediction | WARN | T100900008531 | GO:0004222 | predicted before cutoff by IEA,ISO |
-| homolog_leakage | WARN | T100900008531 | GO:0004222 | known on 2 PTHR13325:SF3 homolog(s) at baseline |
+| prior_prediction | WARN | T100900008531 | GO:0004222 | predicted before cutoff by IBA,IEA |
+| homolog_leakage | WARN | T100900008531 | GO:0004222 | known on 2 PTHR13325:SF3 homolog(s) (2 in the family) at baseline, all species checked |
 | reference_recency | WARN | T100900011024 | GO:0043325 | rawsci:claude-opus-5-5: PMID:11001876 published 2000-10-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900011024 | GO:0043325 | rawsci:gpt-6.2-sol: PMID:11001876 published 2000-10-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900011024 | GO:0043325 | rawsci:gemini-4-neon: PMID:11001876 published 2000-10-01, before model cutoff 2026-03-01 |
@@ -265,22 +308,24 @@ Generated 2026-11-28.
 | reference_recency | WARN | T100900011054 | GO:0017171 | rawsci:gpt-6.2-sol: PMID:16818490 published 2006-09-08, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900011054 | GO:0017171 | rawsci:gemini-4-neon: PMID:16818490 published 2006-09-08, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T100900011054 | GO:0017171 | peptalk:claude-opus-5-5: PMID:16818490 published 2006-09-08, before model cutoff 2026-06-01 |
+| prior_prediction | WARN | T100900012366 | GO:0046332 | predicted before cutoff by IBA |
 | reference_recency | WARN | T100900012366 | GO:0046332 | rawsci:claude-opus-5-5: PMID:25755279 published 2015-05-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900012366 | GO:0046332 | rawsci:gpt-6.2-sol: PMID:25755279 published 2015-05-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900012366 | GO:0046332 | rawsci:gemini-4-neon: PMID:25755279 published 2015-05-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T100900012366 | GO:0046332 | peptalk:claude-opus-5-5: PMID:25755279 published 2015-05-01, before model cutoff 2026-06-01 |
+| prior_prediction | WARN | T100900013133 | GO:0005102 | predicted before cutoff by IBA |
 | reference_recency | WARN | T100900013133 | GO:0005102 | rawsci:claude-opus-5-5: PMID:16098142 published 2005-08-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900013133 | GO:0005102 | rawsci:gpt-6.2-sol: PMID:16098142 published 2005-08-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900013133 | GO:0005102 | rawsci:gemini-4-neon: PMID:16098142 published 2005-08-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T100900013133 | GO:0005102 | peptalk:claude-opus-5-5: PMID:16098142 published 2005-08-01, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T100900013565 | GO:0003779 | known on 1 PTHR23167:SF52 homolog(s) at baseline |
+| homolog_leakage | WARN | T100900013565 | GO:0003779 | known on 1 PTHR23167:SF52 homolog(s) (8 in the family) at baseline, all species checked |
 | reference_recency | WARN | T100900013565 | GO:0003779 | rawsci:claude-opus-5-5: PMID:18678771 published 2008-08-19, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900013565 | GO:0003779 | rawsci:gpt-6.2-sol: PMID:18678771 published 2008-08-19, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900013565 | GO:0003779 | rawsci:gemini-4-neon: PMID:18678771 published 2008-08-19, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T100900013565 | GO:0003779 | peptalk:claude-opus-5-5: PMID:18678771 published 2008-08-19, before model cutoff 2026-06-01 |
 | date_window | WARN | T100900014226 | GO:0004822 | GAF date 20170119 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T100900014226 | GO:0004822 | predicted before cutoff by IBA,IEA,ISO |
-| homolog_leakage | WARN | T100900014226 | GO:0004822 | known on 3 PTHR42780:SF1 homolog(s) at baseline |
+| homolog_leakage | WARN | T100900014226 | GO:0004822 | known on 3 PTHR42780:SF1 homolog(s) (3 in the family) at baseline, all species checked |
 | reference_recency | WARN | T100900014226 | GO:0004822 | rawsci:claude-opus-5-5: PMID:12060739 published 2002-06-11, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900014226 | GO:0004822 | rawsci:gpt-6.2-sol: PMID:12060739 published 2002-06-11, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900014226 | GO:0004822 | rawsci:gemini-4-neon: PMID:12060739 published 2002-06-11, before model cutoff 2026-03-01 |
@@ -288,7 +333,7 @@ Generated 2026-11-28.
 | header_leakage | WARN | T100900014226 | GO:0004822 | protein name 'Isoleucine--tRNA ligase, cytoplasmic' shares ['isoleucine', 'ligase', 'trna'] with the target label (FULL-header conditions) |
 | date_window | WARN | T100900014230 | GO:0004823 | GAF date 20170119 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T100900014230 | GO:0004823 | predicted before cutoff by IBA,IEA |
-| homolog_leakage | WARN | T100900014230 | GO:0004823 | known on 2 PTHR45794:SF1 homolog(s) at baseline |
+| homolog_leakage | WARN | T100900014230 | GO:0004823 | known on 2 PTHR45794:SF1 homolog(s) (2 in the family) at baseline, all species checked |
 | reference_recency | WARN | T100900014230 | GO:0004823 | rawsci:claude-opus-5-5: PMID:12060739 published 2002-06-11, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900014230 | GO:0004823 | rawsci:gpt-6.2-sol: PMID:12060739 published 2002-06-11, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900014230 | GO:0004823 | rawsci:gemini-4-neon: PMID:12060739 published 2002-06-11, before model cutoff 2026-03-01 |
@@ -296,7 +341,7 @@ Generated 2026-11-28.
 | header_leakage | WARN | T100900014230 | GO:0004823 | protein name 'Leucine--tRNA ligase, cytoplasmic' shares ['leucine', 'ligase', 'trna'] with the target label (FULL-header conditions) |
 | date_window | WARN | T100900014282 | GO:0004829 | GAF date 20170119 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T100900014282 | GO:0004829 | predicted before cutoff by IBA,IEA |
-| homolog_leakage | WARN | T100900014282 | GO:0004829 | known on 1 PTHR11451:SF36 homolog(s) at baseline |
+| homolog_leakage | WARN | T100900014282 | GO:0004829 | known on 1 PTHR11451:SF36 homolog(s) (5 in the family) at baseline, all species checked |
 | reference_recency | WARN | T100900014282 | GO:0004829 | rawsci:claude-opus-5-5: PMID:12060739 published 2002-06-11, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900014282 | GO:0004829 | rawsci:gpt-6.2-sol: PMID:12060739 published 2002-06-11, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900014282 | GO:0004829 | rawsci:gemini-4-neon: PMID:12060739 published 2002-06-11, before model cutoff 2026-03-01 |
@@ -304,7 +349,7 @@ Generated 2026-11-28.
 | header_leakage | WARN | T100900014282 | GO:0004829 | protein name 'Threonine--tRNA ligase 1, cytoplasmic' shares ['ligase', 'threonine', 'trna'] with the target label (FULL-header conditions) |
 | date_window | WARN | T100900014295 | GO:0004830 | GAF date 20170119 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T100900014295 | GO:0004830 | predicted before cutoff by IBA,IEA |
-| homolog_leakage | WARN | T100900014295 | GO:0004830 | known on 2 PTHR10055:SF1 homolog(s) at baseline |
+| homolog_leakage | WARN | T100900014295 | GO:0004830 | known on 2 PTHR10055:SF1 homolog(s) (2 in the family) at baseline, all species checked |
 | reference_recency | WARN | T100900014295 | GO:0004830 | rawsci:claude-opus-5-5: PMID:12060739 published 2002-06-11, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900014295 | GO:0004830 | rawsci:gpt-6.2-sol: PMID:12060739 published 2002-06-11, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900014295 | GO:0004830 | rawsci:gemini-4-neon: PMID:12060739 published 2002-06-11, before model cutoff 2026-03-01 |
@@ -333,20 +378,18 @@ Generated 2026-11-28.
 | reference_recency | WARN | T100900015702 | GO:0000987 | peptalk:claude-opus-5-5: PMID:16260628 published 2005-11-01, before model cutoff 2026-06-01 |
 | date_window | WARN | T100900015706 | GO:0004843 | GAF date 20030131 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T100900015706 | GO:0004843 | predicted before cutoff by ISS |
-| homolog_leakage | WARN | T100900015706 | GO:0004843 | known on 5 PTHR24006:SF651 homolog(s) at baseline |
+| homolog_leakage | WARN | T100900015706 | GO:0004843 | known on 5 PTHR24006:SF651 homolog(s) (49 in the family) at baseline, all species checked |
 | reference_recency | WARN | T100900015706 | GO:0004843 | rawsci:claude-opus-5-5: PMID:8995226 published 1997-01-03, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900015706 | GO:0004843 | rawsci:gpt-6.2-sol: PMID:8995226 published 1997-01-03, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900015706 | GO:0004843 | rawsci:gemini-4-neon: PMID:8995226 published 1997-01-03, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T100900015706 | GO:0004843 | peptalk:claude-opus-5-5: PMID:8995226 published 1997-01-03, before model cutoff 2026-06-01 |
 | prior_prediction | WARN | T100900015791 | GO:0101005 | predicted before cutoff by IEA,ISO,ISS |
-| homolog_leakage | WARN | T100900015791 | GO:0101005 | known on 1 PTHR24006:SF647 homolog(s) at baseline |
+| homolog_leakage | WARN | T100900015791 | GO:0101005 | known on 1 PTHR24006:SF647 homolog(s) (54 in the family) at baseline, all species checked |
 | reference_recency | WARN | T100900015791 | GO:0101005 | rawsci:claude-opus-5-5: PMID:26811477 published 2016-02-09, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900015791 | GO:0101005 | rawsci:gpt-6.2-sol: PMID:26811477 published 2016-02-09, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900015791 | GO:0101005 | rawsci:gemini-4-neon: PMID:26811477 published 2016-02-09, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T100900015791 | GO:0101005 | peptalk:claude-opus-5-5: PMID:26811477 published 2016-02-09, before model cutoff 2026-06-01 |
-| novelty | FAIL | T100900016172 | GO:0042802 | already known at baseline from 1 row(s) |
 | date_window | WARN | T100900016172 | GO:0042802 | GAF date 20170208 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| near_duplicate | WARN | T100900016172 | GO:0042802 | closest baseline term GO:0042802 identical protein binding (Lin 1.00) |
 | reference_recency | WARN | T100900016172 | GO:0042802 | rawsci:claude-opus-5-5: PMID:28052263 published 2017-01-03, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900016172 | GO:0042802 | rawsci:gpt-6.2-sol: PMID:28052263 published 2017-01-03, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900016172 | GO:0042802 | rawsci:gemini-4-neon: PMID:28052263 published 2017-01-03, before model cutoff 2026-03-01 |
@@ -355,7 +398,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T100900016292 | GO:0005515 | rawsci:gpt-6.2-sol: PMID:24954904 published 2014-07-17, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900016292 | GO:0005515 | rawsci:gemini-4-neon: PMID:24954904 published 2014-07-17, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T100900016292 | GO:0005515 | peptalk:claude-opus-5-5: PMID:24954904 published 2014-07-17, before model cutoff 2026-06-01 |
-| prior_prediction | WARN | T100900016292 | GO:0032266 | predicted before cutoff by IEA,ISO,ISS |
+| prior_prediction | WARN | T100900016292 | GO:0032266 | predicted before cutoff by IBA,IEA,ISO,ISS |
 | reference_recency | WARN | T100900016292 | GO:0032266 | rawsci:claude-opus-5-5: PMID:24954904 published 2014-07-17, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900016292 | GO:0032266 | rawsci:gpt-6.2-sol: PMID:24954904 published 2014-07-17, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900016292 | GO:0032266 | rawsci:gemini-4-neon: PMID:24954904 published 2014-07-17, before model cutoff 2026-03-01 |
@@ -364,7 +407,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T100900016520 | GO:0005515 | rawsci:gpt-6.2-sol: PMID:26644582 published 2015-12-22, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900016520 | GO:0005515 | rawsci:gemini-4-neon: PMID:26644582 published 2015-12-22, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T100900016520 | GO:0005515 | peptalk:claude-opus-5-5: PMID:26644582 published 2015-12-22, before model cutoff 2026-06-01 |
-| prior_prediction | WARN | T100900016520 | GO:0016409 | predicted before cutoff by IEA,ISO |
+| prior_prediction | WARN | T100900016520 | GO:0016409 | predicted before cutoff by IBA,IEA,ISO |
 | reference_recency | WARN | T100900016520 | GO:0016409 | rawsci:claude-opus-5-5: PMID:26644582 published 2015-12-22, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900016520 | GO:0016409 | rawsci:gpt-6.2-sol: PMID:26644582 published 2015-12-22, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T100900016520 | GO:0016409 | rawsci:gemini-4-neon: PMID:26644582 published 2015-12-22, before model cutoff 2026-03-01 |
@@ -451,13 +494,13 @@ Generated 2026-11-28.
 | reference_recency | WARN | T101160003080 | GO:0003682 | rawsci:gpt-6.2-sol: PMID:28559304 published 2017-07-11, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T101160003080 | GO:0003682 | rawsci:gemini-4-neon: PMID:28559304 published 2017-07-11, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T101160003080 | GO:0003682 | peptalk:claude-opus-5-5: PMID:28559304 published 2017-07-11, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T101160003080 | GO:0008134 | known on 2 PTHR10625:SF14 homolog(s) at baseline |
+| homolog_leakage | WARN | T101160003080 | GO:0008134 | known on 2 PTHR10625:SF14 homolog(s) (22 in the family) at baseline, all species checked |
 | reference_recency | WARN | T101160003080 | GO:0008134 | rawsci:claude-opus-5-5: PMID:25019367 published 2014-09-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T101160003080 | GO:0008134 | rawsci:gpt-6.2-sol: PMID:25019367 published 2014-09-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T101160003080 | GO:0008134 | rawsci:gemini-4-neon: PMID:25019367 published 2014-09-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T101160003080 | GO:0008134 | peptalk:claude-opus-5-5: PMID:25019367 published 2014-09-01, before model cutoff 2026-06-01 |
 | prior_prediction | WARN | T101160003080 | GO:0019213 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T101160003080 | GO:0019213 | known on 3 PTHR10625:SF14 homolog(s) at baseline |
+| homolog_leakage | WARN | T101160003080 | GO:0019213 | known on 3 PTHR10625:SF14 homolog(s) (35 in the family) at baseline, all species checked |
 | uniprot_leakage | WARN | T101160003080 | GO:0019213 | label 'deacetylase activity' appears in UniProt comment text |
 | reference_recency | WARN | T101160003080 | GO:0019213 | rawsci:claude-opus-5-5: PMID:23868068 published 2013-01-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T101160003080 | GO:0019213 | rawsci:gpt-6.2-sol: PMID:23868068 published 2013-01-01, before model cutoff 2026-06-01 |
@@ -467,7 +510,7 @@ Generated 2026-11-28.
 | present_in_current | FAIL | T101160003911 | GO:0001540 | term not on this protein in current release |
 | date_window | WARN | T101160004171 | GO:0005515 | GAF date 20161101 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T101160004171 | GO:0005515 | predicted before cutoff by ISS |
-| homolog_leakage | WARN | T101160004171 | GO:0005515 | known on 2 PTHR16501:SF17 homolog(s) at baseline |
+| homolog_leakage | WARN | T101160004171 | GO:0005515 | known on 2 PTHR16501:SF17 homolog(s) (2 in the family) at baseline, all species checked |
 | reference_recency | WARN | T101160004171 | GO:0005515 | rawsci:claude-opus-5-5: PMID:23792689 published 2013-07-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T101160004171 | GO:0005515 | rawsci:gpt-6.2-sol: PMID:23792689 published 2013-07-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T101160004171 | GO:0005515 | rawsci:gemini-4-neon: PMID:23792689 published 2013-07-01, before model cutoff 2026-03-01 |
@@ -495,7 +538,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T101160005553 | GO:0017124 | peptalk:claude-opus-5-5: PMID:26797119 published 2016-03-18, before model cutoff 2026-06-01 |
 | date_window | WARN | T101160006340 | GO:0009000 | GAF date 20161117 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T101160006340 | GO:0009000 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T101160006340 | GO:0009000 | known on 1 PTHR11601:SF62 homolog(s) at baseline |
+| homolog_leakage | WARN | T101160006340 | GO:0009000 | known on 1 PTHR11601:SF62 homolog(s) (2 in the family) at baseline, all species checked |
 | reference_recency | WARN | T101160006340 | GO:0009000 | rawsci:claude-opus-5-5: PMID:20164179 published 2010-04-16, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T101160006340 | GO:0009000 | rawsci:gpt-6.2-sol: PMID:20164179 published 2010-04-16, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T101160006340 | GO:0009000 | rawsci:gemini-4-neon: PMID:20164179 published 2010-04-16, before model cutoff 2026-03-01 |
@@ -517,13 +560,13 @@ Generated 2026-11-28.
 | reference_recency | WARN | T101160006340 | GO:0070279 | rawsci:gemini-4-neon: PMID:20164179 published 2010-04-16, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T101160006340 | GO:0070279 | peptalk:claude-opus-5-5: PMID:20164179 published 2010-04-16, before model cutoff 2026-06-01 |
 | prior_prediction | WARN | T101160006585 | GO:0000149 | predicted before cutoff by IBA |
-| homolog_leakage | WARN | T101160006585 | GO:0000149 | known on 1 PTHR13768:SF12 homolog(s) at baseline |
+| homolog_leakage | WARN | T101160006585 | GO:0000149 | known on 1 PTHR13768:SF12 homolog(s) (4 in the family) at baseline, all species checked |
 | reference_recency | WARN | T101160006585 | GO:0000149 | rawsci:claude-opus-5-5: PMID:11931741 published 2002-03-28, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T101160006585 | GO:0000149 | rawsci:gpt-6.2-sol: PMID:11931741 published 2002-03-28, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T101160006585 | GO:0000149 | rawsci:gemini-4-neon: PMID:11931741 published 2002-03-28, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T101160006585 | GO:0000149 | peptalk:claude-opus-5-5: PMID:11931741 published 2002-03-28, before model cutoff 2026-06-01 |
 | prior_prediction | WARN | T101160006585 | GO:0019905 | predicted before cutoff by IBA |
-| homolog_leakage | WARN | T101160006585 | GO:0019905 | known on 1 PTHR13768:SF12 homolog(s) at baseline |
+| homolog_leakage | WARN | T101160006585 | GO:0019905 | known on 1 PTHR13768:SF12 homolog(s) (2 in the family) at baseline, all species checked |
 | reference_recency | WARN | T101160006585 | GO:0019905 | rawsci:claude-opus-5-5: PMID:11931741 published 2002-03-28, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T101160006585 | GO:0019905 | rawsci:gpt-6.2-sol: PMID:11931741 published 2002-03-28, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T101160006585 | GO:0019905 | rawsci:gemini-4-neon: PMID:11931741 published 2002-03-28, before model cutoff 2026-03-01 |
@@ -563,16 +606,12 @@ Generated 2026-11-28.
 | reference_recency | WARN | T101160007333 | GO:0051015 | rawsci:gpt-6.2-sol: PMID:7568216 published 1995-10-10, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T101160007333 | GO:0051015 | rawsci:gemini-4-neon: PMID:7568216 published 1995-10-10, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T101160007333 | GO:0051015 | peptalk:claude-opus-5-5: PMID:7568216 published 1995-10-10, before model cutoff 2026-06-01 |
-| novelty | FAIL | T101160007897 | GO:0000978 | already known at baseline from 1 row(s) |
 | date_window | WARN | T101160007897 | GO:0000978 | GAF date 20161206 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| near_duplicate | WARN | T101160007897 | GO:0000978 | closest baseline term GO:0000978 RNA polymerase II proximal promoter sequence-specific DNA binding (Lin 1.00) |
 | reference_recency | WARN | T101160007897 | GO:0000978 | rawsci:claude-opus-5-5: PMID:10207097 published 1999-05-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T101160007897 | GO:0000978 | rawsci:gpt-6.2-sol: PMID:10207097 published 1999-05-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T101160007897 | GO:0000978 | rawsci:gemini-4-neon: PMID:10207097 published 1999-05-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T101160007897 | GO:0000978 | peptalk:claude-opus-5-5: PMID:10207097 published 1999-05-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T101160007897 | GO:0001077 | already known at baseline from 1 row(s) |
 | date_window | WARN | T101160007897 | GO:0001077 | GAF date 20161206 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| near_duplicate | WARN | T101160007897 | GO:0001077 | closest baseline term GO:0001077 transcriptional activator activity, RNA polymerase II proximal promoter sequence-specific DNA binding (Lin 1.00) |
 | reference_recency | WARN | T101160007897 | GO:0001077 | rawsci:claude-opus-5-5: PMID:10207097 published 1999-05-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T101160007897 | GO:0001077 | rawsci:gpt-6.2-sol: PMID:10207097 published 1999-05-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T101160007897 | GO:0001077 | rawsci:gemini-4-neon: PMID:10207097 published 1999-05-01, before model cutoff 2026-03-01 |
@@ -664,8 +703,8 @@ Generated 2026-11-28.
 | reference_recency | WARN | T2243080000411 | GO:0042803 | rawsci:gemini-4-neon: PMID:18974048 published 2008-12-19, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T2243080000411 | GO:0042803 | peptalk:claude-opus-5-5: PMID:18974048 published 2008-12-19, before model cutoff 2026-06-01 |
 | present_in_current | FAIL | T2243080000511 | GO:0051499 | term not on this protein in current release |
-| prior_prediction | WARN | T2243080000511 | GO:0051499 | predicted before cutoff by IBA,IEA |
-| homolog_leakage | WARN | T2243080000511 | GO:0051499 | known on 2 PTHR10472:SF5 homolog(s) at baseline |
+| prior_prediction | WARN | T2243080000511 | GO:0051499 | predicted before cutoff by IBA |
+| homolog_leakage | WARN | T2243080000511 | GO:0051499 | known on 2 PTHR10472:SF5 homolog(s) (2 in the family) at baseline, all species checked |
 | header_leakage | WARN | T2243080000511 | GO:0051499 | protein name 'Inactive D-aminoacyl-tRNA deacylase' shares ['aminoacyl', 'd', 'deacylase', 'trna'] with the target label (FULL-header conditions) |
 | prior_prediction | WARN | T2243080000592 | GO:0009055 | predicted before cutoff by IEA |
 | reference_recency | WARN | T2243080000592 | GO:0009055 | rawsci:claude-opus-5-5: PMID:12538057 published 2003-01-01, before model cutoff 2026-06-01 |
@@ -685,7 +724,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T2243080000612 | GO:0042802 | rawsci:gpt-6.2-sol: PMID:17699634 published 2007-08-21, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2243080000612 | GO:0042802 | rawsci:gemini-4-neon: PMID:17699634 published 2007-08-21, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T2243080000612 | GO:0042802 | peptalk:claude-opus-5-5: PMID:17699634 published 2007-08-21, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T2243080000736 | GO:0005515 | known on 1 PTHR30204:SF65 homolog(s) at baseline |
+| homolog_leakage | WARN | T2243080000736 | GO:0005515 | known on 1 PTHR30204:SF65 homolog(s) (3 in the family) at baseline, all species checked |
 | reference_recency | WARN | T2243080000736 | GO:0005515 | rawsci:claude-opus-5-5: PMID:18195355 published 2008-01-22, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2243080000736 | GO:0005515 | rawsci:gpt-6.2-sol: PMID:18195355 published 2008-01-22, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2243080000736 | GO:0005515 | rawsci:gemini-4-neon: PMID:18195355 published 2008-01-22, before model cutoff 2026-03-01 |
@@ -694,7 +733,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T2243080000736 | GO:0042802 | rawsci:gpt-6.2-sol: PMID:18195355 published 2008-01-22, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2243080000736 | GO:0042802 | rawsci:gemini-4-neon: PMID:18195355 published 2008-01-22, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T2243080000736 | GO:0042802 | peptalk:claude-opus-5-5: PMID:18195355 published 2008-01-22, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T2243080000821 | GO:0042802 | known on 1 PTHR10395:SF7 homolog(s) at baseline |
+| homolog_leakage | WARN | T2243080000821 | GO:0042802 | known on 1 PTHR10395:SF7 homolog(s) (2 in the family) at baseline, all species checked |
 | reference_recency | WARN | T2243080000821 | GO:0042802 | rawsci:claude-opus-5-5: PMID:16782815 published 2006-06-27, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2243080000821 | GO:0042802 | rawsci:gpt-6.2-sol: PMID:16782815 published 2006-06-27, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2243080000821 | GO:0042802 | rawsci:gemini-4-neon: PMID:16782815 published 2006-06-27, before model cutoff 2026-03-01 |
@@ -752,30 +791,29 @@ Generated 2026-11-28.
 | reference_recency | WARN | T2243080001018 | GO:0004122 | peptalk:claude-opus-5-5: PMID:17056751 published 2007-01-01, before model cutoff 2026-06-01 |
 | header_leakage | WARN | T2243080001018 | GO:0004122 | protein name 'O-acetylserine dependent cystathionine beta-synthase' shares ['beta', 'cystathionine', 'synthase'] with the target label (FULL-header conditions) |
 | date_window | WARN | T2243080001018 | GO:0004124 | GAF date 20170124 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| prior_prediction | WARN | T2243080001018 | GO:0004124 | predicted before cutoff by IBA |
 | reference_recency | WARN | T2243080001018 | GO:0004124 | rawsci:claude-opus-5-5: PMID:17056751 published 2007-01-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2243080001018 | GO:0004124 | rawsci:gpt-6.2-sol: PMID:17056751 published 2007-01-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2243080001018 | GO:0004124 | rawsci:gemini-4-neon: PMID:17056751 published 2007-01-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T2243080001018 | GO:0004124 | peptalk:claude-opus-5-5: PMID:17056751 published 2007-01-01, before model cutoff 2026-06-01 |
 | date_window | WARN | T2243080001019 | GO:0004123 | GAF date 20170124 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T2243080001019 | GO:0004123 | predicted before cutoff by IBA,IEA |
-| homolog_leakage | WARN | T2243080001019 | GO:0004123 | known on 4 PTHR11808:SF15 homolog(s) at baseline |
+| homolog_leakage | WARN | T2243080001019 | GO:0004123 | known on 4 PTHR11808:SF15 homolog(s) (4 in the family) at baseline, all species checked |
 | reference_recency | WARN | T2243080001019 | GO:0004123 | rawsci:claude-opus-5-5: PMID:17056751 published 2007-01-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2243080001019 | GO:0004123 | rawsci:gpt-6.2-sol: PMID:17056751 published 2007-01-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2243080001019 | GO:0004123 | rawsci:gemini-4-neon: PMID:17056751 published 2007-01-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T2243080001019 | GO:0004123 | peptalk:claude-opus-5-5: PMID:17056751 published 2007-01-01, before model cutoff 2026-06-01 |
 | header_leakage | WARN | T2243080001019 | GO:0004123 | protein name 'Cystathionine gamma-lyase' shares ['cystathionine', 'gamma', 'lyase'] with the target label (FULL-header conditions) |
-| homolog_leakage | WARN | T2243080001303 | GO:0005515 | known on 4 PTHR31829:SF0 homolog(s) at baseline |
+| homolog_leakage | WARN | T2243080001303 | GO:0005515 | known on 4 PTHR31829:SF0 homolog(s) (6 in the family) at baseline, all species checked |
 | reference_recency | WARN | T2243080001303 | GO:0005515 | rawsci:claude-opus-5-5: PMID:17159152 published 2006-12-19, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2243080001303 | GO:0005515 | rawsci:gpt-6.2-sol: PMID:17159152 published 2006-12-19, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2243080001303 | GO:0005515 | rawsci:gemini-4-neon: PMID:17159152 published 2006-12-19, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T2243080001303 | GO:0005515 | peptalk:claude-opus-5-5: PMID:17159152 published 2006-12-19, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T2243080001303 | GO:0042802 | known on 2 PTHR31829:SF0 homolog(s) at baseline |
+| homolog_leakage | WARN | T2243080001303 | GO:0042802 | known on 2 PTHR31829:SF0 homolog(s) (2 in the family) at baseline, all species checked |
 | reference_recency | WARN | T2243080001303 | GO:0042802 | rawsci:claude-opus-5-5: PMID:17159152 published 2006-12-19, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2243080001303 | GO:0042802 | rawsci:gpt-6.2-sol: PMID:17159152 published 2006-12-19, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2243080001303 | GO:0042802 | rawsci:gemini-4-neon: PMID:17159152 published 2006-12-19, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T2243080001303 | GO:0042802 | peptalk:claude-opus-5-5: PMID:17159152 published 2006-12-19, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T2243080001304 | GO:0005515 | known on 2 PTHR31559:SF0 homolog(s) at baseline |
+| homolog_leakage | WARN | T2243080001304 | GO:0005515 | known on 2 PTHR31559:SF0 homolog(s) (2 in the family) at baseline, all species checked |
 | reference_recency | WARN | T2243080001304 | GO:0005515 | rawsci:claude-opus-5-5: PMID:17159152 published 2006-12-19, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2243080001304 | GO:0005515 | rawsci:gpt-6.2-sol: PMID:17159152 published 2006-12-19, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2243080001304 | GO:0005515 | rawsci:gemini-4-neon: PMID:17159152 published 2006-12-19, before model cutoff 2026-03-01 |
@@ -798,7 +836,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T2243080001309 | GO:0001217 | peptalk:claude-opus-5-5: PMID:11532148 published 2001-08-01, before model cutoff 2026-06-01 |
 | date_window | WARN | T2243080001591 | GO:0004526 | GAF date 20161024 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T2243080001591 | GO:0004526 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T2243080001591 | GO:0004526 | known on 1 PTHR33992:SF1 homolog(s) at baseline |
+| homolog_leakage | WARN | T2243080001591 | GO:0004526 | known on 1 PTHR33992:SF1 homolog(s) (1 in the family) at baseline, all species checked |
 | reference_recency | WARN | T2243080001591 | GO:0004526 | rawsci:claude-opus-5-5: PMID:11258888 published 2001-03-06, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2243080001591 | GO:0004526 | rawsci:gpt-6.2-sol: PMID:11258888 published 2001-03-06, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2243080001591 | GO:0004526 | rawsci:gemini-4-neon: PMID:11258888 published 2001-03-06, before model cutoff 2026-03-01 |
@@ -901,7 +939,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T2243080004185 | GO:0001217 | rawsci:gemini-4-neon: PMID:9811636 published 1998-11-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T2243080004185 | GO:0001217 | peptalk:claude-opus-5-5: PMID:9811636 published 1998-11-01, before model cutoff 2026-06-01 |
 | prior_prediction | WARN | T2375610002156 | GO:0003678 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T2375610002156 | GO:0003678 | known on 4 PTHR47642:SF5 homolog(s) at baseline |
+| homolog_leakage | WARN | T2375610002156 | GO:0003678 | known on 4 PTHR47642:SF5 homolog(s) (9 in the family) at baseline, all species checked |
 | reference_recency | WARN | T2375610002156 | GO:0003678 | rawsci:claude-opus-5-5: PMID:28216645 published 2017-02-20, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2375610002156 | GO:0003678 | rawsci:gpt-6.2-sol: PMID:28216645 published 2017-02-20, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2375610002156 | GO:0003678 | rawsci:gemini-4-neon: PMID:28216645 published 2017-02-20, before model cutoff 2026-03-01 |
@@ -919,7 +957,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T2375610002343 | GO:1903924 | rawsci:gpt-6.2-sol: PMID:28559186 published 2017-10-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2375610002343 | GO:1903924 | rawsci:gemini-4-neon: PMID:28559186 published 2017-10-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T2375610002343 | GO:1903924 | peptalk:claude-opus-5-5: PMID:28559186 published 2017-10-01, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T2375610002991 | GO:0003714 | known on 2 PTHR46138:SF1 homolog(s) at baseline |
+| homolog_leakage | WARN | T2375610002991 | GO:0003714 | known on 2 PTHR46138:SF1 homolog(s) (2 in the family) at baseline, all species checked |
 | reference_recency | WARN | T2375610002991 | GO:0003714 | rawsci:claude-opus-5-5: PMID:28383050 published 2017-04-06, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2375610002991 | GO:0003714 | rawsci:gpt-6.2-sol: PMID:28383050 published 2017-04-06, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2375610002991 | GO:0003714 | rawsci:gemini-4-neon: PMID:28383050 published 2017-04-06, before model cutoff 2026-03-01 |
@@ -929,13 +967,13 @@ Generated 2026-11-28.
 | reference_recency | WARN | T2375610002991 | GO:0043565 | rawsci:gemini-4-neon: PMID:28383050 published 2017-04-06, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T2375610002991 | GO:0043565 | peptalk:claude-opus-5-5: PMID:28383050 published 2017-04-06, before model cutoff 2026-06-01 |
 | present_in_current | FAIL | T2375610006689 | GO:0050295 | term not on this protein in current release |
-| homolog_leakage | WARN | T2375610006689 | GO:0050295 | known on 1 PTHR31308:SF5 homolog(s) at baseline |
+| homolog_leakage | WARN | T2375610006689 | GO:0050295 | known on 1 PTHR31308:SF5 homolog(s) (1 in the family) at baseline, all species checked |
 | prior_prediction | WARN | T2375610010480 | GO:0005525 | predicted before cutoff by IEA |
 | reference_recency | WARN | T2375610010480 | GO:0005525 | rawsci:claude-opus-5-5: PMID:28192532 published 2017-02-13, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2375610010480 | GO:0005525 | rawsci:gpt-6.2-sol: PMID:28192532 published 2017-02-13, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2375610010480 | GO:0005525 | rawsci:gemini-4-neon: PMID:28192532 published 2017-02-13, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T2375610010480 | GO:0005525 | peptalk:claude-opus-5-5: PMID:28192532 published 2017-02-13, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T2375610012109 | GO:0070577 | known on 3 PTHR22880:SF225 homolog(s) at baseline |
+| homolog_leakage | WARN | T2375610012109 | GO:0070577 | known on 3 PTHR22880:SF225 homolog(s) (8 in the family) at baseline, all species checked |
 | reference_recency | WARN | T2375610012109 | GO:0070577 | rawsci:claude-opus-5-5: PMID:28516956 published 2017-05-18, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2375610012109 | GO:0070577 | rawsci:gpt-6.2-sol: PMID:28516956 published 2017-05-18, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2375610012109 | GO:0070577 | rawsci:gemini-4-neon: PMID:28516956 published 2017-05-18, before model cutoff 2026-03-01 |
@@ -980,7 +1018,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T2432320000625 | GO:0002161 | rawsci:gemini-4-neon: PMID:15240874 published 2004-07-13, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T2432320000625 | GO:0002161 | peptalk:claude-opus-5-5: PMID:15240874 published 2004-07-13, before model cutoff 2026-06-01 |
 | prior_prediction | WARN | T2432320000625 | GO:0004829 | predicted before cutoff by IBA,IEA |
-| homolog_leakage | WARN | T2432320000625 | GO:0004829 | known on 1 PTHR11451:SF44 homolog(s) at baseline |
+| homolog_leakage | WARN | T2432320000625 | GO:0004829 | known on 1 PTHR11451:SF44 homolog(s) (5 in the family) at baseline, all species checked |
 | reference_recency | WARN | T2432320000625 | GO:0004829 | rawsci:claude-opus-5-5: PMID:15240874 published 2004-07-13, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2432320000625 | GO:0004829 | rawsci:gpt-6.2-sol: PMID:15240874 published 2004-07-13, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2432320000625 | GO:0004829 | rawsci:gemini-4-neon: PMID:15240874 published 2004-07-13, before model cutoff 2026-03-01 |
@@ -1015,7 +1053,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T2730570000007 | GO:0042802 | rawsci:gemini-4-neon: PMID:16004869 published 2005-07-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T2730570000007 | GO:0042802 | peptalk:claude-opus-5-5: PMID:16004869 published 2005-07-01, before model cutoff 2026-06-01 |
 | prior_prediction | WARN | T2730570000105 | GO:0004333 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T2730570000105 | GO:0004333 | known on 1 PTHR11444:SF22 homolog(s) at baseline |
+| homolog_leakage | WARN | T2730570000105 | GO:0004333 | known on 1 PTHR11444:SF22 homolog(s) (6 in the family) at baseline, all species checked |
 | reference_recency | WARN | T2730570000105 | GO:0004333 | rawsci:claude-opus-5-5: PMID:2124611 published 1990-08-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2730570000105 | GO:0004333 | rawsci:gpt-6.2-sol: PMID:2124611 published 1990-08-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2730570000105 | GO:0004333 | rawsci:gemini-4-neon: PMID:2124611 published 1990-08-01, before model cutoff 2026-03-01 |
@@ -1023,7 +1061,7 @@ Generated 2026-11-28.
 | header_leakage | WARN | T2730570000105 | GO:0004333 | protein name 'Fumarate hydratase class II' shares ['fumarate', 'hydratase'] with the target label (FULL-header conditions) |
 | present_in_current | FAIL | T2730570000387 | GO:0002161 | term not on this protein in current release |
 | prior_prediction | WARN | T2730570000387 | GO:0004829 | predicted before cutoff by IBA,IEA |
-| homolog_leakage | WARN | T2730570000387 | GO:0004829 | known on 1 PTHR11451:SF44 homolog(s) at baseline |
+| homolog_leakage | WARN | T2730570000387 | GO:0004829 | known on 1 PTHR11451:SF44 homolog(s) (5 in the family) at baseline, all species checked |
 | reference_recency | WARN | T2730570000387 | GO:0004829 | rawsci:claude-opus-5-5: PMID:15240874 published 2004-07-13, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2730570000387 | GO:0004829 | rawsci:gpt-6.2-sol: PMID:15240874 published 2004-07-13, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T2730570000387 | GO:0004829 | rawsci:gemini-4-neon: PMID:15240874 published 2004-07-13, before model cutoff 2026-03-01 |
@@ -1061,7 +1099,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T2848120004952 | GO:0042393 | rawsci:gemini-4-neon: PMID:27666591 published 2016-10-06, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T2848120004952 | GO:0042393 | peptalk:claude-opus-5-5: PMID:27666591 published 2016-10-06, before model cutoff 2026-06-01 |
 | prior_prediction | WARN | T37020000055 | GO:0008442 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T37020000055 | GO:0008442 | known on 1 PTHR22981:SF7 homolog(s) at baseline |
+| homolog_leakage | WARN | T37020000055 | GO:0008442 | known on 1 PTHR22981:SF7 homolog(s) (1 in the family) at baseline, all species checked |
 | reference_recency | WARN | T37020000055 | GO:0008442 | rawsci:claude-opus-5-5: PMID:28705827 published 2017-09-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020000055 | GO:0008442 | rawsci:gpt-6.2-sol: PMID:28705827 published 2017-09-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020000055 | GO:0008442 | rawsci:gemini-4-neon: PMID:28705827 published 2017-09-01, before model cutoff 2026-03-01 |
@@ -1072,13 +1110,13 @@ Generated 2026-11-28.
 | reference_recency | WARN | T37020000055 | GO:0043621 | rawsci:gemini-4-neon: PMID:28705827 published 2017-09-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T37020000055 | GO:0043621 | peptalk:claude-opus-5-5: PMID:28705827 published 2017-09-01, before model cutoff 2026-06-01 |
 | date_window | WARN | T37020000185 | GO:0010328 | GAF date 20130425 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T37020000185 | GO:0010328 | known on 1 PTHR43394:SF16 homolog(s) at baseline |
+| homolog_leakage | WARN | T37020000185 | GO:0010328 | known on 1 PTHR43394:SF16 homolog(s) (2 in the family) at baseline, all species checked |
 | reference_recency | WARN | T37020000185 | GO:0010328 | rawsci:claude-opus-5-5: PMID:23147222 published 2012-12-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020000185 | GO:0010328 | rawsci:gpt-6.2-sol: PMID:23147222 published 2012-12-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020000185 | GO:0010328 | rawsci:gemini-4-neon: PMID:23147222 published 2012-12-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T37020000185 | GO:0010328 | peptalk:claude-opus-5-5: PMID:23147222 published 2012-12-01, before model cutoff 2026-06-01 |
 | date_window | WARN | T37020000185 | GO:0010329 | GAF date 20130425 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T37020000185 | GO:0010329 | known on 1 PTHR43394:SF16 homolog(s) at baseline |
+| homolog_leakage | WARN | T37020000185 | GO:0010329 | known on 1 PTHR43394:SF16 homolog(s) (3 in the family) at baseline, all species checked |
 | reference_recency | WARN | T37020000185 | GO:0010329 | rawsci:claude-opus-5-5: PMID:23147222 published 2012-12-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020000185 | GO:0010329 | rawsci:gpt-6.2-sol: PMID:23147222 published 2012-12-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020000185 | GO:0010329 | rawsci:gemini-4-neon: PMID:23147222 published 2012-12-01, before model cutoff 2026-03-01 |
@@ -1095,7 +1133,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T37020000259 | GO:0042803 | peptalk:claude-opus-5-5: PMID:24112720 published 2013-12-01, before model cutoff 2026-06-01 |
 | date_window | WARN | T37020000296 | GO:0003989 | GAF date 20150202 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T37020000296 | GO:0003989 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T37020000296 | GO:0003989 | known on 2 PTHR45728:SF3 homolog(s) at baseline |
+| homolog_leakage | WARN | T37020000296 | GO:0003989 | known on 2 PTHR45728:SF3 homolog(s) (8 in the family) at baseline, all species checked |
 | reference_recency | WARN | T37020000296 | GO:0003989 | rawsci:claude-opus-5-5: PMID:25336520 published 2014-12-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020000296 | GO:0003989 | rawsci:gpt-6.2-sol: PMID:25336520 published 2014-12-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020000296 | GO:0003989 | rawsci:gemini-4-neon: PMID:25336520 published 2014-12-01, before model cutoff 2026-03-01 |
@@ -1157,13 +1195,13 @@ Generated 2026-11-28.
 | reference_recency | WARN | T37020001268 | GO:0008270 | rawsci:gemini-4-neon: PMID:20018591 published 2010-02-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T37020001268 | GO:0008270 | peptalk:claude-opus-5-5: PMID:20018591 published 2010-02-01, before model cutoff 2026-06-01 |
 | date_window | WARN | T37020001288 | GO:0005515 | GAF date 20080822 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T37020001288 | GO:0005515 | known on 1 PTHR48442:SF1 homolog(s) at baseline |
+| homolog_leakage | WARN | T37020001288 | GO:0005515 | known on 1 PTHR48442:SF1 homolog(s) (1 in the family) at baseline, all species checked |
 | reference_recency | WARN | T37020001288 | GO:0005515 | rawsci:claude-opus-5-5: PMID:16771839 published 2006-08-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020001288 | GO:0005515 | rawsci:gpt-6.2-sol: PMID:16771839 published 2006-08-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020001288 | GO:0005515 | rawsci:gemini-4-neon: PMID:16771839 published 2006-08-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T37020001288 | GO:0005515 | peptalk:claude-opus-5-5: PMID:16771839 published 2006-08-01, before model cutoff 2026-06-01 |
 | date_window | WARN | T37020001288 | GO:0046976 | GAF date 20100901 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T37020001288 | GO:0046976 | known on 1 PTHR48442:SF1 homolog(s) at baseline |
+| homolog_leakage | WARN | T37020001288 | GO:0046976 | known on 1 PTHR48442:SF1 homolog(s) (1 in the family) at baseline, all species checked |
 | reference_recency | WARN | T37020001288 | GO:0046976 | rawsci:claude-opus-5-5: PMID:19503079 published 2009-07-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020001288 | GO:0046976 | rawsci:gpt-6.2-sol: PMID:19503079 published 2009-07-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020001288 | GO:0046976 | rawsci:gemini-4-neon: PMID:19503079 published 2009-07-01, before model cutoff 2026-03-01 |
@@ -1216,13 +1254,13 @@ Generated 2026-11-28.
 | header_leakage | WARN | T37020003760 | GO:0051213 | protein name 'Alpha-dioxygenase 2' shares ['dioxygenase'] with the target label (FULL-header conditions) |
 | date_window | WARN | T37020003779 | GO:0003887 | GAF date 20071105 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T37020003779 | GO:0003887 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T37020003779 | GO:0003887 | known on 7 PTHR45861:SF1 homolog(s) at baseline |
+| homolog_leakage | WARN | T37020003779 | GO:0003887 | known on 7 PTHR45861:SF1 homolog(s) (7 in the family) at baseline, all species checked |
 | reference_recency | WARN | T37020003779 | GO:0003887 | rawsci:claude-opus-5-5: PMID:17873092 published 2007-09-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020003779 | GO:0003887 | rawsci:gpt-6.2-sol: PMID:17873092 published 2007-09-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020003779 | GO:0003887 | rawsci:gemini-4-neon: PMID:17873092 published 2007-09-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T37020003779 | GO:0003887 | peptalk:claude-opus-5-5: PMID:17873092 published 2007-09-01, before model cutoff 2026-06-01 |
 | header_leakage | WARN | T37020003779 | GO:0003887 | protein name 'DNA polymerase alpha catalytic subunit' shares ['dna', 'polymerase'] with the target label (FULL-header conditions) |
-| homolog_leakage | WARN | T37020004001 | GO:0003723 | known on 1 PTHR13028:SF0 homolog(s) at baseline |
+| homolog_leakage | WARN | T37020004001 | GO:0003723 | known on 1 PTHR13028:SF0 homolog(s) (1 in the family) at baseline, all species checked |
 | reference_recency | WARN | T37020004001 | GO:0003723 | rawsci:claude-opus-5-5: PMID:26163696 published 2015-10-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020004001 | GO:0003723 | rawsci:gpt-6.2-sol: PMID:26163696 published 2015-10-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020004001 | GO:0003723 | rawsci:gemini-4-neon: PMID:26163696 published 2015-10-01, before model cutoff 2026-03-01 |
@@ -1231,14 +1269,14 @@ Generated 2026-11-28.
 | reference_recency | WARN | T37020004001 | GO:0003924 | rawsci:gpt-6.2-sol: PMID:26163696 published 2015-10-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020004001 | GO:0003924 | rawsci:gemini-4-neon: PMID:26163696 published 2015-10-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T37020004001 | GO:0003924 | peptalk:claude-opus-5-5: PMID:26163696 published 2015-10-01, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T37020004001 | GO:0005515 | known on 3 PTHR13028:SF0 homolog(s) at baseline |
+| homolog_leakage | WARN | T37020004001 | GO:0005515 | known on 3 PTHR13028:SF0 homolog(s) (3 in the family) at baseline, all species checked |
 | reference_recency | WARN | T37020004001 | GO:0005515 | rawsci:claude-opus-5-5: PMID:26163696 published 2015-10-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020004001 | GO:0005515 | rawsci:gpt-6.2-sol: PMID:26163696 published 2015-10-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020004001 | GO:0005515 | rawsci:gemini-4-neon: PMID:26163696 published 2015-10-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T37020004001 | GO:0005515 | peptalk:claude-opus-5-5: PMID:26163696 published 2015-10-01, before model cutoff 2026-06-01 |
 | date_window | WARN | T37020004138 | GO:0004519 | GAF date 20090513 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T37020004138 | GO:0004519 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T37020004138 | GO:0004519 | known on 3 PTHR21077:SF5 homolog(s) at baseline |
+| homolog_leakage | WARN | T37020004138 | GO:0004519 | known on 3 PTHR21077:SF5 homolog(s) (4 in the family) at baseline, all species checked |
 | reference_recency | WARN | T37020004138 | GO:0004519 | rawsci:claude-opus-5-5: PMID:19339504 published 2009-06-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020004138 | GO:0004519 | rawsci:gpt-6.2-sol: PMID:19339504 published 2009-06-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020004138 | GO:0004519 | rawsci:gemini-4-neon: PMID:19339504 published 2009-06-01, before model cutoff 2026-03-01 |
@@ -1260,21 +1298,19 @@ Generated 2026-11-28.
 | reference_recency | WARN | T37020004901 | GO:0061630 | peptalk:claude-opus-5-5: PMID:28575660 published 2017-06-01, before model cutoff 2026-06-01 |
 | date_window | WARN | T37020005298 | GO:0000293 | GAF date 20051104 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T37020005298 | GO:0000293 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T37020005298 | GO:0000293 | known on 1 PTHR11972:SF148 homolog(s) at baseline |
+| homolog_leakage | WARN | T37020005298 | GO:0000293 | known on 1 PTHR11972:SF148 homolog(s) (7 in the family) at baseline, all species checked |
 | reference_recency | WARN | T37020005298 | GO:0000293 | rawsci:claude-opus-5-5: PMID:16006655 published 2005-09-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020005298 | GO:0000293 | rawsci:gpt-6.2-sol: PMID:16006655 published 2005-09-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020005298 | GO:0000293 | rawsci:gemini-4-neon: PMID:16006655 published 2005-09-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T37020005298 | GO:0000293 | peptalk:claude-opus-5-5: PMID:16006655 published 2005-09-01, before model cutoff 2026-06-01 |
 | date_window | WARN | T37020005500 | GO:0009975 | GAF date 20051219 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T37020005500 | GO:0009975 | known on 1 PTHR31225:SF242 homolog(s) at baseline |
+| homolog_leakage | WARN | T37020005500 | GO:0009975 | known on 1 PTHR31225:SF242 homolog(s) (3 in the family) at baseline, all species checked |
 | reference_recency | WARN | T37020005500 | GO:0009975 | rawsci:claude-opus-5-5: PMID:16297850 published 2006-04-15, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020005500 | GO:0009975 | rawsci:gpt-6.2-sol: PMID:16297850 published 2006-04-15, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020005500 | GO:0009975 | rawsci:gemini-4-neon: PMID:16297850 published 2006-04-15, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T37020005500 | GO:0009975 | peptalk:claude-opus-5-5: PMID:16297850 published 2006-04-15, before model cutoff 2026-06-01 |
-| novelty | FAIL | T37020005526 | GO:0003839 | already known at baseline from 1 row(s) |
 | date_window | WARN | T37020005526 | GO:0003839 | GAF date 20170203 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T37020005526 | GO:0003839 | predicted before cutoff by IBA,IEA |
-| near_duplicate | WARN | T37020005526 | GO:0003839 | closest baseline term GO:0003839 gamma-glutamylcyclotransferase activity (Lin 1.00) |
 | reference_recency | WARN | T37020005526 | GO:0003839 | rawsci:claude-opus-5-5: PMID:25716890 published 2015-05-15, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020005526 | GO:0003839 | rawsci:gpt-6.2-sol: PMID:25716890 published 2015-05-15, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020005526 | GO:0003839 | rawsci:gemini-4-neon: PMID:25716890 published 2015-05-15, before model cutoff 2026-03-01 |
@@ -1331,14 +1367,14 @@ Generated 2026-11-28.
 | reference_recency | WARN | T37020007101 | GO:0015183 | rawsci:gemini-4-neon: PMID:25005136 published 2014-10-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T37020007101 | GO:0015183 | peptalk:claude-opus-5-5: PMID:25005136 published 2014-10-01, before model cutoff 2026-06-01 |
 | date_window | WARN | T37020007149 | GO:0005515 | GAF date 20091029 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T37020007149 | GO:0005515 | known on 2 PTHR43718:SF2 homolog(s) at baseline |
+| homolog_leakage | WARN | T37020007149 | GO:0005515 | known on 2 PTHR43718:SF2 homolog(s) (2 in the family) at baseline, all species checked |
 | reference_recency | WARN | T37020007149 | GO:0005515 | rawsci:claude-opus-5-5: PMID:19452453 published 2009-06-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020007149 | GO:0005515 | rawsci:gpt-6.2-sol: PMID:19452453 published 2009-06-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020007149 | GO:0005515 | rawsci:gemini-4-neon: PMID:19452453 published 2009-06-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T37020007149 | GO:0005515 | peptalk:claude-opus-5-5: PMID:19452453 published 2009-06-01, before model cutoff 2026-06-01 |
 | date_window | WARN | T37020007149 | GO:0005524 | GAF date 20080930 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T37020007149 | GO:0005524 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T37020007149 | GO:0005524 | known on 1 PTHR43718:SF2 homolog(s) at baseline |
+| homolog_leakage | WARN | T37020007149 | GO:0005524 | known on 1 PTHR43718:SF2 homolog(s) (1 in the family) at baseline, all species checked |
 | reference_recency | WARN | T37020007149 | GO:0005524 | rawsci:claude-opus-5-5: PMID:17137349 published 2006-12-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020007149 | GO:0005524 | rawsci:gpt-6.2-sol: PMID:17137349 published 2006-12-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020007149 | GO:0005524 | rawsci:gemini-4-neon: PMID:17137349 published 2006-12-01, before model cutoff 2026-03-01 |
@@ -1367,7 +1403,7 @@ Generated 2026-11-28.
 | header_leakage | WARN | T37020007726 | GO:0050113 | protein name 'Inositol oxygenase 4' shares ['inositol', 'oxygenase'] with the target label (FULL-header conditions) |
 | date_window | WARN | T37020007813 | GO:0015098 | GAF date 20110912 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T37020007813 | GO:0015098 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T37020007813 | GO:0015098 | known on 1 PTHR31970:SF9 homolog(s) at baseline |
+| homolog_leakage | WARN | T37020007813 | GO:0015098 | known on 1 PTHR31970:SF9 homolog(s) (2 in the family) at baseline, all species checked |
 | reference_recency | WARN | T37020007813 | GO:0015098 | rawsci:claude-opus-5-5: PMID:21815974 published 2011-09-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020007813 | GO:0015098 | rawsci:gpt-6.2-sol: PMID:21815974 published 2011-09-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020007813 | GO:0015098 | rawsci:gemini-4-neon: PMID:21815974 published 2011-09-01, before model cutoff 2026-03-01 |
@@ -1401,8 +1437,8 @@ Generated 2026-11-28.
 | reference_recency | WARN | T37020008424 | GO:0005384 | rawsci:gemini-4-neon: PMID:28913895 published 2018-01-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T37020008424 | GO:0005384 | peptalk:claude-opus-5-5: PMID:28913895 published 2018-01-01, before model cutoff 2026-06-01 |
 | date_window | WARN | T37020008493 | GO:0003954 | GAF date 20040210 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| prior_prediction | WARN | T37020008493 | GO:0003954 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T37020008493 | GO:0003954 | known on 1 PTHR11058:SF9 homolog(s) at baseline |
+| prior_prediction | WARN | T37020008493 | GO:0003954 | predicted before cutoff by IBA,IEA |
+| homolog_leakage | WARN | T37020008493 | GO:0003954 | known on 1 PTHR11058:SF9 homolog(s) (2 in the family) at baseline, all species checked |
 | reference_recency | WARN | T37020008493 | GO:0003954 | rawsci:claude-opus-5-5: PMID:8768377 published 1996-07-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020008493 | GO:0003954 | rawsci:gpt-6.2-sol: PMID:8768377 published 1996-07-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020008493 | GO:0003954 | rawsci:gemini-4-neon: PMID:8768377 published 1996-07-01, before model cutoff 2026-03-01 |
@@ -1498,36 +1534,27 @@ Generated 2026-11-28.
 | reference_recency | WARN | T37020010453 | GO:0090448 | rawsci:gpt-6.2-sol: PMID:22864417 published 2012-08-23, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020010453 | GO:0090448 | rawsci:gemini-4-neon: PMID:22864417 published 2012-08-23, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T37020010453 | GO:0090448 | peptalk:claude-opus-5-5: PMID:22864417 published 2012-08-23, before model cutoff 2026-06-01 |
-| novelty | FAIL | T37020010509 | GO:0004842 | already known at baseline from 1 row(s) |
 | date_window | WARN | T37020010509 | GO:0004842 | GAF date 20170123 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T37020010509 | GO:0004842 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T37020010509 | GO:0004842 | known on 2 PTHR23315:SF265 homolog(s) at baseline |
-| near_duplicate | WARN | T37020010509 | GO:0004842 | closest baseline term GO:0004842 ubiquitin-protein transferase activity (Lin 1.00) |
 | reference_recency | WARN | T37020010509 | GO:0004842 | rawsci:claude-opus-5-5: PMID:28077082 published 2017-01-11, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020010509 | GO:0004842 | rawsci:gpt-6.2-sol: PMID:28077082 published 2017-01-11, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020010509 | GO:0004842 | rawsci:gemini-4-neon: PMID:28077082 published 2017-01-11, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T37020010509 | GO:0004842 | peptalk:claude-opus-5-5: PMID:28077082 published 2017-01-11, before model cutoff 2026-06-01 |
-| novelty | FAIL | T37020010510 | GO:0004842 | already known at baseline from 1 row(s) |
 | date_window | WARN | T37020010510 | GO:0004842 | GAF date 20170123 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T37020010510 | GO:0004842 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T37020010510 | GO:0004842 | known on 2 PTHR23315:SF265 homolog(s) at baseline |
-| near_duplicate | WARN | T37020010510 | GO:0004842 | closest baseline term GO:0004842 ubiquitin-protein transferase activity (Lin 1.00) |
 | reference_recency | WARN | T37020010510 | GO:0004842 | rawsci:claude-opus-5-5: PMID:28077082 published 2017-01-11, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020010510 | GO:0004842 | rawsci:gpt-6.2-sol: PMID:28077082 published 2017-01-11, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020010510 | GO:0004842 | rawsci:gemini-4-neon: PMID:28077082 published 2017-01-11, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T37020010510 | GO:0004842 | peptalk:claude-opus-5-5: PMID:28077082 published 2017-01-11, before model cutoff 2026-06-01 |
-| novelty | FAIL | T37020010511 | GO:0004842 | already known at baseline from 1 row(s) |
 | date_window | WARN | T37020010511 | GO:0004842 | GAF date 20170123 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T37020010511 | GO:0004842 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T37020010511 | GO:0004842 | known on 2 PTHR23315:SF265 homolog(s) at baseline |
-| near_duplicate | WARN | T37020010511 | GO:0004842 | closest baseline term GO:0004842 ubiquitin-protein transferase activity (Lin 1.00) |
 | reference_recency | WARN | T37020010511 | GO:0004842 | rawsci:claude-opus-5-5: PMID:28077082 published 2017-01-11, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020010511 | GO:0004842 | rawsci:gpt-6.2-sol: PMID:28077082 published 2017-01-11, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020010511 | GO:0004842 | rawsci:gemini-4-neon: PMID:28077082 published 2017-01-11, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T37020010511 | GO:0004842 | peptalk:claude-opus-5-5: PMID:28077082 published 2017-01-11, before model cutoff 2026-06-01 |
 | date_window | WARN | T37020010586 | GO:0004642 | GAF date 20080818 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T37020010586 | GO:0004642 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T37020010586 | GO:0004642 | known on 3 PTHR10099:SF1 homolog(s) at baseline |
+| homolog_leakage | WARN | T37020010586 | GO:0004642 | known on 3 PTHR10099:SF1 homolog(s) (3 in the family) at baseline, all species checked |
 | reference_recency | WARN | T37020010586 | GO:0004642 | rawsci:claude-opus-5-5: PMID:18441219 published 2008-06-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020010586 | GO:0004642 | rawsci:gpt-6.2-sol: PMID:18441219 published 2008-06-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020010586 | GO:0004642 | rawsci:gemini-4-neon: PMID:18441219 published 2008-06-01, before model cutoff 2026-03-01 |
@@ -1535,7 +1562,7 @@ Generated 2026-11-28.
 | header_leakage | WARN | T37020010586 | GO:0004642 | protein name 'Probable phosphoribosylformylglycinamidine synthase, chloroplastic/mitochondrial' shares ['phosphoribosylformylglycinamidine', 'synthase'] with the target label (FULL-header conditions) |
 | date_window | WARN | T37020010586 | GO:0005524 | GAF date 20080930 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T37020010586 | GO:0005524 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T37020010586 | GO:0005524 | known on 1 PTHR10099:SF1 homolog(s) at baseline |
+| homolog_leakage | WARN | T37020010586 | GO:0005524 | known on 1 PTHR10099:SF1 homolog(s) (1 in the family) at baseline, all species checked |
 | reference_recency | WARN | T37020010586 | GO:0005524 | rawsci:claude-opus-5-5: PMID:17137349 published 2006-12-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020010586 | GO:0005524 | rawsci:gpt-6.2-sol: PMID:17137349 published 2006-12-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020010586 | GO:0005524 | rawsci:gemini-4-neon: PMID:17137349 published 2006-12-01, before model cutoff 2026-03-01 |
@@ -1593,14 +1620,14 @@ Generated 2026-11-28.
 | reference_recency | WARN | T37020011940 | GO:0008865 | peptalk:claude-opus-5-5: PMID:28441933 published 2017-04-26, before model cutoff 2026-06-01 |
 | header_leakage | WARN | T37020011940 | GO:0008865 | protein name 'Probable fructokinase-4' shares ['fructokinase'] with the target label (FULL-header conditions) |
 | prior_prediction | WARN | T37020011941 | GO:0008865 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T37020011941 | GO:0008865 | known on 1 PTHR43085:SF6 homolog(s) at baseline |
+| homolog_leakage | WARN | T37020011941 | GO:0008865 | known on 1 PTHR43085:SF6 homolog(s) (1 in the family) at baseline, all species checked |
 | reference_recency | WARN | T37020011941 | GO:0008865 | rawsci:claude-opus-5-5: PMID:28441933 published 2017-04-26, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020011941 | GO:0008865 | rawsci:gpt-6.2-sol: PMID:28441933 published 2017-04-26, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020011941 | GO:0008865 | rawsci:gemini-4-neon: PMID:28441933 published 2017-04-26, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T37020011941 | GO:0008865 | peptalk:claude-opus-5-5: PMID:28441933 published 2017-04-26, before model cutoff 2026-06-01 |
 | header_leakage | WARN | T37020011941 | GO:0008865 | protein name 'Probable fructokinase-5' shares ['fructokinase'] with the target label (FULL-header conditions) |
 | date_window | WARN | T37020012256 | GO:0052689 | GAF date 20140718 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T37020012256 | GO:0052689 | known on 2 PTHR10655:SF17 homolog(s) at baseline |
+| homolog_leakage | WARN | T37020012256 | GO:0052689 | known on 2 PTHR10655:SF17 homolog(s) (5 in the family) at baseline, all species checked |
 | reference_recency | WARN | T37020012256 | GO:0052689 | rawsci:claude-opus-5-5: PMID:17293566 published 2007-02-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020012256 | GO:0052689 | rawsci:gpt-6.2-sol: PMID:17293566 published 2007-02-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020012256 | GO:0052689 | rawsci:gemini-4-neon: PMID:17293566 published 2007-02-01, before model cutoff 2026-03-01 |
@@ -1645,7 +1672,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T37020012872 | GO:0043565 | rawsci:gemini-4-neon: PMID:25352272 published 2014-12-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T37020012872 | GO:0043565 | peptalk:claude-opus-5-5: PMID:25352272 published 2014-12-01, before model cutoff 2026-06-01 |
 | date_window | WARN | T37020013000 | GO:0015462 | GAF date 20030903 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T37020013000 | GO:0015462 | known on 1 PTHR10721:SF1 homolog(s) at baseline |
+| homolog_leakage | WARN | T37020013000 | GO:0015462 | known on 1 PTHR10721:SF1 homolog(s) (1 in the family) at baseline, all species checked |
 | reference_recency | WARN | T37020013000 | GO:0015462 | rawsci:claude-opus-5-5: PMID:12692332 published 2003-04-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020013000 | GO:0015462 | rawsci:gpt-6.2-sol: PMID:12692332 published 2003-04-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020013000 | GO:0015462 | rawsci:gemini-4-neon: PMID:12692332 published 2003-04-01, before model cutoff 2026-03-01 |
@@ -1660,19 +1687,15 @@ Generated 2026-11-28.
 | reference_recency | WARN | T37020013090 | GO:0008565 | rawsci:gpt-6.2-sol: PMID:14756317 published 2003-09-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020013090 | GO:0008565 | rawsci:gemini-4-neon: PMID:14756317 published 2003-09-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T37020013090 | GO:0008565 | peptalk:claude-opus-5-5: PMID:14756317 published 2003-09-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T37020013153 | GO:0010333 | already known at baseline from 1 row(s) |
 | date_window | WARN | T37020013153 | GO:0010333 | GAF date 20170109 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T37020013153 | GO:0010333 | predicted before cutoff by IEA |
-| near_duplicate | WARN | T37020013153 | GO:0010333 | closest baseline term GO:0010333 terpene synthase activity (Lin 1.00) |
 | reference_recency | WARN | T37020013153 | GO:0010333 | rawsci:claude-opus-5-5: PMID:27933080 published 2016-11-25, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020013153 | GO:0010333 | rawsci:gpt-6.2-sol: PMID:27933080 published 2016-11-25, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020013153 | GO:0010333 | rawsci:gemini-4-neon: PMID:27933080 published 2016-11-25, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T37020013153 | GO:0010333 | peptalk:claude-opus-5-5: PMID:27933080 published 2016-11-25, before model cutoff 2026-06-01 |
-| novelty | FAIL | T37020013173 | GO:0010333 | already known at baseline from 1 row(s) |
 | date_window | WARN | T37020013173 | GO:0010333 | GAF date 20170109 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T37020013173 | GO:0010333 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T37020013173 | GO:0010333 | known on 7 PTHR31225:SF93 homolog(s) at baseline |
-| near_duplicate | WARN | T37020013173 | GO:0010333 | closest baseline term GO:0010333 terpene synthase activity (Lin 1.00) |
+| homolog_leakage | WARN | T37020013173 | GO:0010333 | known on 7 PTHR31225:SF93 homolog(s) (44 in the family) at baseline, all species checked |
 | reference_recency | WARN | T37020013173 | GO:0010333 | rawsci:claude-opus-5-5: PMID:27933080 published 2016-11-25, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020013173 | GO:0010333 | rawsci:gpt-6.2-sol: PMID:27933080 published 2016-11-25, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020013173 | GO:0010333 | rawsci:gemini-4-neon: PMID:27933080 published 2016-11-25, before model cutoff 2026-03-01 |
@@ -1694,7 +1717,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T37020013875 | GO:0051015 | rawsci:gpt-6.2-sol: PMID:20817848 published 2010-09-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020013875 | GO:0051015 | rawsci:gemini-4-neon: PMID:20817848 published 2010-09-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T37020013875 | GO:0051015 | peptalk:claude-opus-5-5: PMID:20817848 published 2010-09-01, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T37020013905 | GO:0005515 | known on 1 PTHR11017:SF456 homolog(s) at baseline |
+| homolog_leakage | WARN | T37020013905 | GO:0005515 | known on 1 PTHR11017:SF456 homolog(s) (8 in the family) at baseline, all species checked |
 | reference_recency | WARN | T37020013905 | GO:0005515 | rawsci:claude-opus-5-5: PMID:24744375 published 2014-04-18, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020013905 | GO:0005515 | rawsci:gpt-6.2-sol: PMID:24744375 published 2014-04-18, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020013905 | GO:0005515 | rawsci:gemini-4-neon: PMID:24744375 published 2014-04-18, before model cutoff 2026-03-01 |
@@ -1721,18 +1744,18 @@ Generated 2026-11-28.
 | reference_recency | WARN | T37020014661 | GO:0003729 | rawsci:gpt-6.2-sol: PMID:27729395 published 2016-10-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T37020014661 | GO:0003729 | rawsci:gemini-4-neon: PMID:27729395 published 2016-10-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T37020014661 | GO:0003729 | peptalk:claude-opus-5-5: PMID:27729395 published 2016-10-01, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T446890000954 | GO:0005515 | known on 2 PTHR12702:SF0 homolog(s) at baseline |
+| homolog_leakage | WARN | T446890000954 | GO:0005515 | known on 2 PTHR12702:SF0 homolog(s) (5 in the family) at baseline, all species checked |
 | reference_recency | WARN | T446890000954 | GO:0005515 | rawsci:claude-opus-5-5: PMID:22323285 published 2012-04-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T446890000954 | GO:0005515 | rawsci:gpt-6.2-sol: PMID:22323285 published 2012-04-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T446890000954 | GO:0005515 | rawsci:gemini-4-neon: PMID:22323285 published 2012-04-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T446890000954 | GO:0005515 | peptalk:claude-opus-5-5: PMID:22323285 published 2012-04-01, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T446890000954 | GO:0017137 | known on 2 PTHR12702:SF0 homolog(s) at baseline |
+| homolog_leakage | WARN | T446890000954 | GO:0017137 | known on 2 PTHR12702:SF0 homolog(s) (2 in the family) at baseline, all species checked |
 | reference_recency | WARN | T446890000954 | GO:0017137 | rawsci:claude-opus-5-5: PMID:22323285 published 2012-04-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T446890000954 | GO:0017137 | rawsci:gpt-6.2-sol: PMID:22323285 published 2012-04-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T446890000954 | GO:0017137 | rawsci:gemini-4-neon: PMID:22323285 published 2012-04-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T446890000954 | GO:0017137 | peptalk:claude-opus-5-5: PMID:22323285 published 2012-04-01, before model cutoff 2026-06-01 |
 | prior_prediction | WARN | T446890001556 | GO:0008017 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T446890001556 | GO:0008017 | known on 1 PTHR47972:SF45 homolog(s) at baseline |
+| homolog_leakage | WARN | T446890001556 | GO:0008017 | known on 1 PTHR47972:SF45 homolog(s) (8 in the family) at baseline, all species checked |
 | reference_recency | WARN | T446890001556 | GO:0008017 | rawsci:claude-opus-5-5: PMID:10854856 published 2000-06-09, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T446890001556 | GO:0008017 | rawsci:gpt-6.2-sol: PMID:10854856 published 2000-06-09, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T446890001556 | GO:0008017 | rawsci:gemini-4-neon: PMID:10854856 published 2000-06-09, before model cutoff 2026-03-01 |
@@ -1742,14 +1765,12 @@ Generated 2026-11-28.
 | reference_recency | WARN | T446890001556 | GO:0008574 | rawsci:gemini-4-neon: PMID:9693369 published 1998-08-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T446890001556 | GO:0008574 | peptalk:claude-opus-5-5: PMID:9693369 published 1998-08-01, before model cutoff 2026-06-01 |
 | prior_prediction | WARN | T446890001556 | GO:0016887 | predicted before cutoff by IBA |
-| homolog_leakage | WARN | T446890001556 | GO:0016887 | known on 6 PTHR47972:SF45 homolog(s) at baseline |
+| homolog_leakage | WARN | T446890001556 | GO:0016887 | known on 6 PTHR47972:SF45 homolog(s) (12 in the family) at baseline, all species checked |
 | reference_recency | WARN | T446890001556 | GO:0016887 | rawsci:claude-opus-5-5: PMID:10854856 published 2000-06-09, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T446890001556 | GO:0016887 | rawsci:gpt-6.2-sol: PMID:10854856 published 2000-06-09, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T446890001556 | GO:0016887 | rawsci:gemini-4-neon: PMID:10854856 published 2000-06-09, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T446890001556 | GO:0016887 | peptalk:claude-opus-5-5: PMID:10854856 published 2000-06-09, before model cutoff 2026-06-01 |
-| novelty | FAIL | T446890001819 | GO:0032403 | already known at baseline from 1 row(s) |
 | date_window | WARN | T446890001819 | GO:0032403 | GAF date 20170209 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| near_duplicate | WARN | T446890001819 | GO:0032403 | closest baseline term GO:0032403 protein complex binding (Lin 1.00) |
 | reference_recency | WARN | T446890001819 | GO:0032403 | rawsci:claude-opus-5-5: PMID:27791032 published 2016-10-25, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T446890001819 | GO:0032403 | rawsci:gpt-6.2-sol: PMID:27791032 published 2016-10-25, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T446890001819 | GO:0032403 | rawsci:gemini-4-neon: PMID:27791032 published 2016-10-25, before model cutoff 2026-03-01 |
@@ -1758,13 +1779,13 @@ Generated 2026-11-28.
 | reference_recency | WARN | T446890002155 | GO:0008526 | rawsci:gpt-6.2-sol: PMID:10769190 published 2000-05-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T446890002155 | GO:0008526 | rawsci:gemini-4-neon: PMID:10769190 published 2000-05-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T446890002155 | GO:0008526 | peptalk:claude-opus-5-5: PMID:10769190 published 2000-05-01, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T446890002156 | GO:0008526 | known on 1 PTHR10658:SF81 homolog(s) at baseline |
+| homolog_leakage | WARN | T446890002156 | GO:0008526 | known on 1 PTHR10658:SF81 homolog(s) (8 in the family) at baseline, all species checked |
 | reference_recency | WARN | T446890002156 | GO:0008526 | rawsci:claude-opus-5-5: PMID:10769190 published 2000-05-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T446890002156 | GO:0008526 | rawsci:gpt-6.2-sol: PMID:10769190 published 2000-05-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T446890002156 | GO:0008526 | rawsci:gemini-4-neon: PMID:10769190 published 2000-05-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T446890002156 | GO:0008526 | peptalk:claude-opus-5-5: PMID:10769190 published 2000-05-01, before model cutoff 2026-06-01 |
-| prior_prediction | WARN | T446890002509 | GO:0004748 | predicted before cutoff by IEA,ISS |
-| homolog_leakage | WARN | T446890002509 | GO:0004748 | known on 5 PTHR23409:SF18 homolog(s) at baseline |
+| prior_prediction | WARN | T446890002509 | GO:0004748 | predicted before cutoff by IBA,IEA,ISS |
+| homolog_leakage | WARN | T446890002509 | GO:0004748 | known on 5 PTHR23409:SF18 homolog(s) (9 in the family) at baseline, all species checked |
 | reference_recency | WARN | T446890002509 | GO:0004748 | rawsci:claude-opus-5-5: PMID:23372162 published 2013-03-22, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T446890002509 | GO:0004748 | rawsci:gpt-6.2-sol: PMID:23372162 published 2013-03-22, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T446890002509 | GO:0004748 | rawsci:gemini-4-neon: PMID:23372162 published 2013-03-22, before model cutoff 2026-03-01 |
@@ -1773,30 +1794,24 @@ Generated 2026-11-28.
 | reference_recency | WARN | T446890002650 | GO:0008526 | rawsci:gpt-6.2-sol: PMID:10769190 published 2000-05-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T446890002650 | GO:0008526 | rawsci:gemini-4-neon: PMID:10769190 published 2000-05-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T446890002650 | GO:0008526 | peptalk:claude-opus-5-5: PMID:10769190 published 2000-05-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T446890003376 | GO:0005096 | already known at baseline from 1 row(s) |
 | date_window | WARN | T446890003376 | GO:0005096 | GAF date 20170201 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T446890003376 | GO:0005096 | predicted before cutoff by IEA |
-| near_duplicate | WARN | T446890003376 | GO:0005096 | closest baseline term GO:0005096 GTPase activator activity (Lin 1.00) |
 | reference_recency | WARN | T446890003376 | GO:0005096 | rawsci:claude-opus-5-5: PMID:19284976 published 2009-04-15, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T446890003376 | GO:0005096 | rawsci:gpt-6.2-sol: PMID:19284976 published 2009-04-15, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T446890003376 | GO:0005096 | rawsci:gemini-4-neon: PMID:19284976 published 2009-04-15, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T446890003376 | GO:0005096 | peptalk:claude-opus-5-5: PMID:19284976 published 2009-04-15, before model cutoff 2026-06-01 |
-| novelty | FAIL | T446890003376 | GO:0005547 | already known at baseline from 1 row(s) |
 | date_window | WARN | T446890003376 | GO:0005547 | GAF date 20170202 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| near_duplicate | WARN | T446890003376 | GO:0005547 | closest baseline term GO:0005547 phosphatidylinositol-3,4,5-trisphosphate binding (Lin 1.00) |
 | reference_recency | WARN | T446890003376 | GO:0005547 | rawsci:claude-opus-5-5: PMID:20547830 published 2010-06-29, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T446890003376 | GO:0005547 | rawsci:gpt-6.2-sol: PMID:20547830 published 2010-06-29, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T446890003376 | GO:0005547 | rawsci:gemini-4-neon: PMID:20547830 published 2010-06-29, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T446890003376 | GO:0005547 | peptalk:claude-opus-5-5: PMID:20547830 published 2010-06-29, before model cutoff 2026-06-01 |
-| novelty | FAIL | T446890003557 | GO:0005547 | already known at baseline from 1 row(s) |
 | date_window | WARN | T446890003557 | GO:0005547 | GAF date 20170202 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| near_duplicate | WARN | T446890003557 | GO:0005547 | closest baseline term GO:0005547 phosphatidylinositol-3,4,5-trisphosphate binding (Lin 1.00) |
 | reference_recency | WARN | T446890003557 | GO:0005547 | rawsci:claude-opus-5-5: PMID:20547830 published 2010-06-29, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T446890003557 | GO:0005547 | rawsci:gpt-6.2-sol: PMID:20547830 published 2010-06-29, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T446890003557 | GO:0005547 | rawsci:gemini-4-neon: PMID:20547830 published 2010-06-29, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T446890003557 | GO:0005547 | peptalk:claude-opus-5-5: PMID:20547830 published 2010-06-29, before model cutoff 2026-06-01 |
-| prior_prediction | WARN | T5592920001529 | GO:0046316 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T5592920001529 | GO:0046316 | known on 2 PTHR43442:SF3 homolog(s) at baseline |
+| prior_prediction | WARN | T5592920001529 | GO:0046316 | predicted before cutoff by IBA,IEA |
+| homolog_leakage | WARN | T5592920001529 | GO:0046316 | known on 2 PTHR43442:SF3 homolog(s) (3 in the family) at baseline, all species checked |
 | reference_recency | WARN | T5592920001529 | GO:0046316 | rawsci:claude-opus-5-5: PMID:26279678 published 2015-08-16, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T5592920001529 | GO:0046316 | rawsci:gpt-6.2-sol: PMID:26279678 published 2015-08-16, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T5592920001529 | GO:0046316 | rawsci:gemini-4-neon: PMID:26279678 published 2015-08-16, before model cutoff 2026-03-01 |
@@ -1818,7 +1833,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T5592920005364 | GO:0019150 | peptalk:claude-opus-5-5: PMID:27909055 published 2017-01-20, before model cutoff 2026-06-01 |
 | header_leakage | WARN | T5592920005364 | GO:0019150 | protein name 'D-ribulokinase YDR109C' shares ['d', 'ribulokinase'] with the target label (FULL-header conditions) |
 | prior_prediction | WARN | T5592920005636 | GO:0016616 | predicted before cutoff by ISS |
-| homolog_leakage | WARN | T5592920005636 | GO:0016616 | known on 2 PTHR10996:SF178 homolog(s) at baseline |
+| homolog_leakage | WARN | T5592920005636 | GO:0016616 | known on 2 PTHR10996:SF178 homolog(s) (9 in the family) at baseline, all species checked |
 | reference_recency | WARN | T5592920005636 | GO:0016616 | rawsci:claude-opus-5-5: PMID:17173333 published 2007-02-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T5592920005636 | GO:0016616 | rawsci:gpt-6.2-sol: PMID:17173333 published 2007-02-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T5592920005636 | GO:0016616 | rawsci:gemini-4-neon: PMID:17173333 published 2007-02-01, before model cutoff 2026-03-01 |
@@ -1835,266 +1850,23 @@ Generated 2026-11-28.
 | reference_recency | WARN | T72270000115 | GO:0003682 | rawsci:gpt-6.2-sol: PMID:28522526 published 2017-05-19, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270000115 | GO:0003682 | rawsci:gemini-4-neon: PMID:28522526 published 2017-05-19, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T72270000115 | GO:0003682 | peptalk:claude-opus-5-5: PMID:28522526 published 2017-05-19, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270002492 | GO:0036435 | already known at baseline from 1 row(s) |
 | date_window | WARN | T72270002492 | GO:0036435 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:0036435 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:0036435 | closest baseline term GO:0036435 K48-linked polyubiquitin modification-dependent protein binding (Lin 1.00) |
 | reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T72270002492 | GO:0036435 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270002492 | GO:0036435 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270002492 | GO:0036435 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:0036435 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:0036435 | closest baseline term GO:0036435 K48-linked polyubiquitin modification-dependent protein binding (Lin 1.00) |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270002492 | GO:0036435 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270002492 | GO:0036435 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:0036435 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:0036435 | closest baseline term GO:0036435 K48-linked polyubiquitin modification-dependent protein binding (Lin 1.00) |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270002492 | GO:0036435 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270002492 | GO:0036435 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:0036435 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:0036435 | closest baseline term GO:0036435 K48-linked polyubiquitin modification-dependent protein binding (Lin 1.00) |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270002492 | GO:0036435 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270002492 | GO:0036435 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:0036435 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:0036435 | closest baseline term GO:0036435 K48-linked polyubiquitin modification-dependent protein binding (Lin 1.00) |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270002492 | GO:0036435 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270002492 | GO:0036435 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:0036435 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:0036435 | closest baseline term GO:0036435 K48-linked polyubiquitin modification-dependent protein binding (Lin 1.00) |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270002492 | GO:0036435 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270002492 | GO:0036435 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:0036435 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:0036435 | closest baseline term GO:0036435 K48-linked polyubiquitin modification-dependent protein binding (Lin 1.00) |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270002492 | GO:0036435 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270002492 | GO:0036435 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:0036435 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:0036435 | closest baseline term GO:0036435 K48-linked polyubiquitin modification-dependent protein binding (Lin 1.00) |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0036435 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270002492 | GO:0061630 | already known at baseline from 1 row(s) |
 | date_window | WARN | T72270002492 | GO:0061630 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:0061630 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:0061630 | closest baseline term GO:0061630 ubiquitin protein ligase activity (Lin 1.00) |
 | reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T72270002492 | GO:0061630 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
 | header_leakage | WARN | T72270002492 | GO:0061630 | protein name 'Linear ubiquitin E3 ligase, isoform D' shares ['ligase', 'ubiquitin'] with the target label (FULL-header conditions) |
-| novelty | FAIL | T72270002492 | GO:0061630 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270002492 | GO:0061630 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:0061630 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:0061630 | closest baseline term GO:0061630 ubiquitin protein ligase activity (Lin 1.00) |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| header_leakage | WARN | T72270002492 | GO:0061630 | protein name 'Linear ubiquitin E3 ligase, isoform D' shares ['ligase', 'ubiquitin'] with the target label (FULL-header conditions) |
-| novelty | FAIL | T72270002492 | GO:0061630 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270002492 | GO:0061630 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:0061630 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:0061630 | closest baseline term GO:0061630 ubiquitin protein ligase activity (Lin 1.00) |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| header_leakage | WARN | T72270002492 | GO:0061630 | protein name 'Linear ubiquitin E3 ligase, isoform D' shares ['ligase', 'ubiquitin'] with the target label (FULL-header conditions) |
-| novelty | FAIL | T72270002492 | GO:0061630 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270002492 | GO:0061630 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:0061630 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:0061630 | closest baseline term GO:0061630 ubiquitin protein ligase activity (Lin 1.00) |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| header_leakage | WARN | T72270002492 | GO:0061630 | protein name 'Linear ubiquitin E3 ligase, isoform D' shares ['ligase', 'ubiquitin'] with the target label (FULL-header conditions) |
-| novelty | FAIL | T72270002492 | GO:0061630 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270002492 | GO:0061630 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:0061630 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:0061630 | closest baseline term GO:0061630 ubiquitin protein ligase activity (Lin 1.00) |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| header_leakage | WARN | T72270002492 | GO:0061630 | protein name 'Linear ubiquitin E3 ligase, isoform D' shares ['ligase', 'ubiquitin'] with the target label (FULL-header conditions) |
-| novelty | FAIL | T72270002492 | GO:0061630 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270002492 | GO:0061630 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:0061630 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:0061630 | closest baseline term GO:0061630 ubiquitin protein ligase activity (Lin 1.00) |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| header_leakage | WARN | T72270002492 | GO:0061630 | protein name 'Linear ubiquitin E3 ligase, isoform D' shares ['ligase', 'ubiquitin'] with the target label (FULL-header conditions) |
-| novelty | FAIL | T72270002492 | GO:0061630 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270002492 | GO:0061630 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:0061630 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:0061630 | closest baseline term GO:0061630 ubiquitin protein ligase activity (Lin 1.00) |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| header_leakage | WARN | T72270002492 | GO:0061630 | protein name 'Linear ubiquitin E3 ligase, isoform D' shares ['ligase', 'ubiquitin'] with the target label (FULL-header conditions) |
-| novelty | FAIL | T72270002492 | GO:0061630 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270002492 | GO:0061630 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:0061630 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:0061630 | closest baseline term GO:0061630 ubiquitin protein ligase activity (Lin 1.00) |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0061630 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| header_leakage | WARN | T72270002492 | GO:0061630 | protein name 'Linear ubiquitin E3 ligase, isoform D' shares ['ligase', 'ubiquitin'] with the target label (FULL-header conditions) |
-| novelty | FAIL | T72270002492 | GO:0070530 | already known at baseline from 1 row(s) |
 | date_window | WARN | T72270002492 | GO:0070530 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:0070530 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:0070530 | closest baseline term GO:0070530 K63-linked polyubiquitin modification-dependent protein binding (Lin 1.00) |
 | reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T72270002492 | GO:0070530 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270002492 | GO:0070530 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270002492 | GO:0070530 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:0070530 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:0070530 | closest baseline term GO:0070530 K63-linked polyubiquitin modification-dependent protein binding (Lin 1.00) |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270002492 | GO:0070530 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270002492 | GO:0070530 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:0070530 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:0070530 | closest baseline term GO:0070530 K63-linked polyubiquitin modification-dependent protein binding (Lin 1.00) |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270002492 | GO:0070530 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270002492 | GO:0070530 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:0070530 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:0070530 | closest baseline term GO:0070530 K63-linked polyubiquitin modification-dependent protein binding (Lin 1.00) |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270002492 | GO:0070530 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270002492 | GO:0070530 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:0070530 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:0070530 | closest baseline term GO:0070530 K63-linked polyubiquitin modification-dependent protein binding (Lin 1.00) |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270002492 | GO:0070530 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270002492 | GO:0070530 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:0070530 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:0070530 | closest baseline term GO:0070530 K63-linked polyubiquitin modification-dependent protein binding (Lin 1.00) |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270002492 | GO:0070530 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270002492 | GO:0070530 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:0070530 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:0070530 | closest baseline term GO:0070530 K63-linked polyubiquitin modification-dependent protein binding (Lin 1.00) |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270002492 | GO:0070530 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270002492 | GO:0070530 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:0070530 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:0070530 | closest baseline term GO:0070530 K63-linked polyubiquitin modification-dependent protein binding (Lin 1.00) |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:0070530 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270002492 | GO:1990450 | already known at baseline from 1 row(s) |
 | date_window | WARN | T72270002492 | GO:1990450 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:1990450 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:1990450 | closest baseline term GO:1990450 linear polyubiquitin binding (Lin 1.00) |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270002492 | GO:1990450 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270002492 | GO:1990450 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:1990450 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:1990450 | closest baseline term GO:1990450 linear polyubiquitin binding (Lin 1.00) |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270002492 | GO:1990450 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270002492 | GO:1990450 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:1990450 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:1990450 | closest baseline term GO:1990450 linear polyubiquitin binding (Lin 1.00) |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270002492 | GO:1990450 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270002492 | GO:1990450 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:1990450 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:1990450 | closest baseline term GO:1990450 linear polyubiquitin binding (Lin 1.00) |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270002492 | GO:1990450 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270002492 | GO:1990450 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:1990450 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:1990450 | closest baseline term GO:1990450 linear polyubiquitin binding (Lin 1.00) |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270002492 | GO:1990450 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270002492 | GO:1990450 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:1990450 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:1990450 | closest baseline term GO:1990450 linear polyubiquitin binding (Lin 1.00) |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270002492 | GO:1990450 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270002492 | GO:1990450 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:1990450 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:1990450 | closest baseline term GO:1990450 linear polyubiquitin binding (Lin 1.00) |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270002492 | GO:1990450 | peptalk:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270002492 | GO:1990450 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270002492 | GO:1990450 | GAF date 20161215 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270002492 | GO:1990450 | known on 1 PTHR16004:SF2 homolog(s) at baseline |
-| near_duplicate | WARN | T72270002492 | GO:1990450 | closest baseline term GO:1990450 linear polyubiquitin binding (Lin 1.00) |
 | reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:claude-opus-5-5: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gpt-6.2-sol: PMID:27702987 published 2016-11-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270002492 | GO:1990450 | rawsci:gemini-4-neon: PMID:27702987 published 2016-11-01, before model cutoff 2026-03-01 |
@@ -2108,12 +1880,12 @@ Generated 2026-11-28.
 | reference_recency | WARN | T72270002728 | GO:0106026 | rawsci:gemini-4-neon: PMID:28362257 published 2017-03-31, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T72270002728 | GO:0106026 | peptalk:claude-opus-5-5: PMID:28362257 published 2017-03-31, before model cutoff 2026-06-01 |
 | prior_prediction | WARN | T72270002980 | GO:0003756 | predicted before cutoff by IBA,IEA |
-| homolog_leakage | WARN | T72270002980 | GO:0003756 | known on 1 PTHR12613:SF0 homolog(s) at baseline |
+| homolog_leakage | WARN | T72270002980 | GO:0003756 | known on 1 PTHR12613:SF0 homolog(s) (1 in the family) at baseline, all species checked |
 | reference_recency | WARN | T72270002980 | GO:0003756 | rawsci:claude-opus-5-5: PMID:18809725 published 2008-09-22, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270002980 | GO:0003756 | rawsci:gpt-6.2-sol: PMID:18809725 published 2008-09-22, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270002980 | GO:0003756 | rawsci:gemini-4-neon: PMID:18809725 published 2008-09-22, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T72270002980 | GO:0003756 | peptalk:claude-opus-5-5: PMID:18809725 published 2008-09-22, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T72270002984 | GO:0008239 | known on 1 PTHR11731:SF200 homolog(s) at baseline |
+| homolog_leakage | WARN | T72270002984 | GO:0008239 | known on 1 PTHR11731:SF200 homolog(s) (7 in the family) at baseline, all species checked |
 | reference_recency | WARN | T72270002984 | GO:0008239 | rawsci:claude-opus-5-5: PMID:27198182 published 2016-05-20, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270002984 | GO:0008239 | rawsci:gpt-6.2-sol: PMID:27198182 published 2016-05-20, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270002984 | GO:0008239 | rawsci:gemini-4-neon: PMID:27198182 published 2016-05-20, before model cutoff 2026-03-01 |
@@ -2144,7 +1916,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T72270004208 | GO:0004521 | rawsci:gemini-4-neon: PMID:28139767 published 2017-01-31, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T72270004208 | GO:0004521 | peptalk:claude-opus-5-5: PMID:28139767 published 2017-01-31, before model cutoff 2026-06-01 |
 | header_leakage | WARN | T72270004208 | GO:0004521 | protein name 'Uridylate-specific endoribonuclease EndoU' shares ['endoribonuclease'] with the target label (FULL-header conditions) |
-| homolog_leakage | WARN | T72270004262 | GO:0042802 | known on 5 PTHR11644:SF2 homolog(s) at baseline |
+| homolog_leakage | WARN | T72270004262 | GO:0042802 | known on 5 PTHR11644:SF2 homolog(s) (5 in the family) at baseline, all species checked |
 | reference_recency | WARN | T72270004262 | GO:0042802 | rawsci:claude-opus-5-5: PMID:14605208 published 2003-12-05, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270004262 | GO:0042802 | rawsci:gpt-6.2-sol: PMID:14605208 published 2003-12-05, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270004262 | GO:0042802 | rawsci:gemini-4-neon: PMID:14605208 published 2003-12-05, before model cutoff 2026-03-01 |
@@ -2168,30 +1940,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T72270004974 | GO:0015375 | rawsci:gpt-6.2-sol: PMID:28380364 published 2017-04-04, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270004974 | GO:0015375 | rawsci:gemini-4-neon: PMID:28380364 published 2017-04-04, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T72270004974 | GO:0015375 | peptalk:claude-opus-5-5: PMID:28380364 published 2017-04-04, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270005860 | GO:0003729 | already known at baseline from 1 row(s) |
 | date_window | WARN | T72270005860 | GO:0003729 | GAF date 20170119 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| near_duplicate | WARN | T72270005860 | GO:0003729 | closest baseline term GO:0003729 mRNA binding (Lin 1.00) |
-| reference_recency | WARN | T72270005860 | GO:0003729 | rawsci:claude-opus-5-5: PMID:27919081 published 2016-12-08, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270005860 | GO:0003729 | rawsci:gpt-6.2-sol: PMID:27919081 published 2016-12-08, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270005860 | GO:0003729 | rawsci:gemini-4-neon: PMID:27919081 published 2016-12-08, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270005860 | GO:0003729 | peptalk:claude-opus-5-5: PMID:27919081 published 2016-12-08, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270005860 | GO:0003729 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270005860 | GO:0003729 | GAF date 20170119 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| near_duplicate | WARN | T72270005860 | GO:0003729 | closest baseline term GO:0003729 mRNA binding (Lin 1.00) |
-| reference_recency | WARN | T72270005860 | GO:0003729 | rawsci:claude-opus-5-5: PMID:27919081 published 2016-12-08, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270005860 | GO:0003729 | rawsci:gpt-6.2-sol: PMID:27919081 published 2016-12-08, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270005860 | GO:0003729 | rawsci:gemini-4-neon: PMID:27919081 published 2016-12-08, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270005860 | GO:0003729 | peptalk:claude-opus-5-5: PMID:27919081 published 2016-12-08, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270005860 | GO:0003729 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270005860 | GO:0003729 | GAF date 20170119 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| near_duplicate | WARN | T72270005860 | GO:0003729 | closest baseline term GO:0003729 mRNA binding (Lin 1.00) |
-| reference_recency | WARN | T72270005860 | GO:0003729 | rawsci:claude-opus-5-5: PMID:27919081 published 2016-12-08, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270005860 | GO:0003729 | rawsci:gpt-6.2-sol: PMID:27919081 published 2016-12-08, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270005860 | GO:0003729 | rawsci:gemini-4-neon: PMID:27919081 published 2016-12-08, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270005860 | GO:0003729 | peptalk:claude-opus-5-5: PMID:27919081 published 2016-12-08, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270005860 | GO:0003729 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270005860 | GO:0003729 | GAF date 20170119 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| near_duplicate | WARN | T72270005860 | GO:0003729 | closest baseline term GO:0003729 mRNA binding (Lin 1.00) |
 | reference_recency | WARN | T72270005860 | GO:0003729 | rawsci:claude-opus-5-5: PMID:27919081 published 2016-12-08, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270005860 | GO:0003729 | rawsci:gpt-6.2-sol: PMID:27919081 published 2016-12-08, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270005860 | GO:0003729 | rawsci:gemini-4-neon: PMID:27919081 published 2016-12-08, before model cutoff 2026-03-01 |
@@ -2200,7 +1949,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T72270005860 | GO:0036002 | rawsci:gpt-6.2-sol: PMID:28675155 published 2017-07-04, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270005860 | GO:0036002 | rawsci:gemini-4-neon: PMID:28675155 published 2017-07-04, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T72270005860 | GO:0036002 | peptalk:claude-opus-5-5: PMID:28675155 published 2017-07-04, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T72270005860 | GO:1990247 | known on 2 PTHR12357:SF3 homolog(s) at baseline |
+| homolog_leakage | WARN | T72270005860 | GO:1990247 | known on 2 PTHR12357:SF3 homolog(s) (6 in the family) at baseline, all species checked |
 | reference_recency | WARN | T72270005860 | GO:1990247 | rawsci:claude-opus-5-5: PMID:28675155 published 2017-07-04, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270005860 | GO:1990247 | rawsci:gpt-6.2-sol: PMID:28675155 published 2017-07-04, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270005860 | GO:1990247 | rawsci:gemini-4-neon: PMID:28675155 published 2017-07-04, before model cutoff 2026-03-01 |
@@ -2211,18 +1960,8 @@ Generated 2026-11-28.
 | reference_recency | WARN | T72270005970 | GO:0004521 | rawsci:gemini-4-neon: PMID:28139767 published 2017-01-31, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T72270005970 | GO:0004521 | peptalk:claude-opus-5-5: PMID:28139767 published 2017-01-31, before model cutoff 2026-06-01 |
 | header_leakage | WARN | T72270005970 | GO:0004521 | protein name 'Endoribonuclease Arlr' shares ['endoribonuclease'] with the target label (FULL-header conditions) |
-| novelty | FAIL | T72270007486 | GO:0070182 | already known at baseline from 1 row(s) |
 | date_window | WARN | T72270007486 | GO:0070182 | GAF date 20170112 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270007486 | GO:0070182 | known on 2 PTHR11352:SF0 homolog(s) at baseline |
-| near_duplicate | WARN | T72270007486 | GO:0070182 | closest baseline term GO:0070182 DNA polymerase binding (Lin 1.00) |
-| reference_recency | WARN | T72270007486 | GO:0070182 | rawsci:claude-opus-5-5: PMID:17087725 published 2006-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270007486 | GO:0070182 | rawsci:gpt-6.2-sol: PMID:17087725 published 2006-11-01, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270007486 | GO:0070182 | rawsci:gemini-4-neon: PMID:17087725 published 2006-11-01, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270007486 | GO:0070182 | peptalk:claude-opus-5-5: PMID:17087725 published 2006-11-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270007486 | GO:0070182 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270007486 | GO:0070182 | GAF date 20170112 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T72270007486 | GO:0070182 | known on 2 PTHR11352:SF0 homolog(s) at baseline |
-| near_duplicate | WARN | T72270007486 | GO:0070182 | closest baseline term GO:0070182 DNA polymerase binding (Lin 1.00) |
+| homolog_leakage | WARN | T72270007486 | GO:0070182 | known on 2 PTHR11352:SF0 homolog(s) (2 in the family) at baseline, all species checked |
 | reference_recency | WARN | T72270007486 | GO:0070182 | rawsci:claude-opus-5-5: PMID:17087725 published 2006-11-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270007486 | GO:0070182 | rawsci:gpt-6.2-sol: PMID:17087725 published 2006-11-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270007486 | GO:0070182 | rawsci:gemini-4-neon: PMID:17087725 published 2006-11-01, before model cutoff 2026-03-01 |
@@ -2235,7 +1974,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T72270008554 | GO:0036002 | rawsci:gpt-6.2-sol: PMID:28675155 published 2017-07-04, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270008554 | GO:0036002 | rawsci:gemini-4-neon: PMID:28675155 published 2017-07-04, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T72270008554 | GO:0036002 | peptalk:claude-opus-5-5: PMID:28675155 published 2017-07-04, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T72270008554 | GO:1990247 | known on 1 PTHR12357:SF89 homolog(s) at baseline |
+| homolog_leakage | WARN | T72270008554 | GO:1990247 | known on 1 PTHR12357:SF89 homolog(s) (6 in the family) at baseline, all species checked |
 | reference_recency | WARN | T72270008554 | GO:1990247 | rawsci:claude-opus-5-5: PMID:28675155 published 2017-07-04, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270008554 | GO:1990247 | rawsci:gpt-6.2-sol: PMID:28675155 published 2017-07-04, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270008554 | GO:1990247 | rawsci:gemini-4-neon: PMID:28675155 published 2017-07-04, before model cutoff 2026-03-01 |
@@ -2275,21 +2014,9 @@ Generated 2026-11-28.
 | reference_recency | WARN | T72270012322 | GO:0031490 | rawsci:gpt-6.2-sol: PMID:28366641 published 2017-04-06, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270012322 | GO:0031490 | rawsci:gemini-4-neon: PMID:28366641 published 2017-04-06, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T72270012322 | GO:0031490 | peptalk:claude-opus-5-5: PMID:28366641 published 2017-04-06, before model cutoff 2026-06-01 |
-| novelty | FAIL | T72270013475 | GO:0000175 | already known at baseline from 1 row(s) |
 | date_window | WARN | T72270013475 | GO:0000175 | GAF date 20161208 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T72270013475 | GO:0000175 | predicted before cutoff by IBA |
-| homolog_leakage | WARN | T72270013475 | GO:0000175 | known on 3 PTHR23355:SF9 homolog(s) at baseline |
-| near_duplicate | WARN | T72270013475 | GO:0000175 | closest baseline term GO:0000175 3'-5'-exoribonuclease activity (Lin 1.00) |
-| reference_recency | WARN | T72270013475 | GO:0000175 | rawsci:claude-opus-5-5: PMID:27729457 published 2016-11-15, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270013475 | GO:0000175 | rawsci:gpt-6.2-sol: PMID:27729457 published 2016-11-15, before model cutoff 2026-06-01 |
-| reference_recency | WARN | T72270013475 | GO:0000175 | rawsci:gemini-4-neon: PMID:27729457 published 2016-11-15, before model cutoff 2026-03-01 |
-| reference_recency | WARN | T72270013475 | GO:0000175 | peptalk:claude-opus-5-5: PMID:27729457 published 2016-11-15, before model cutoff 2026-06-01 |
-| header_leakage | WARN | T72270013475 | GO:0000175 | protein name 'Dis3 like 3'-5' exoribonuclease 2, isoform C' shares ['3', '5', 'exoribonuclease'] with the target label (FULL-header conditions) |
-| novelty | FAIL | T72270013475 | GO:0000175 | already known at baseline from 1 row(s) |
-| date_window | WARN | T72270013475 | GO:0000175 | GAF date 20161208 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| prior_prediction | WARN | T72270013475 | GO:0000175 | predicted before cutoff by IBA |
-| homolog_leakage | WARN | T72270013475 | GO:0000175 | known on 3 PTHR23355:SF9 homolog(s) at baseline |
-| near_duplicate | WARN | T72270013475 | GO:0000175 | closest baseline term GO:0000175 3'-5'-exoribonuclease activity (Lin 1.00) |
+| homolog_leakage | WARN | T72270013475 | GO:0000175 | known on 3 PTHR23355:SF9 homolog(s) (8 in the family) at baseline, all species checked |
 | reference_recency | WARN | T72270013475 | GO:0000175 | rawsci:claude-opus-5-5: PMID:27729457 published 2016-11-15, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270013475 | GO:0000175 | rawsci:gpt-6.2-sol: PMID:27729457 published 2016-11-15, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270013475 | GO:0000175 | rawsci:gemini-4-neon: PMID:27729457 published 2016-11-15, before model cutoff 2026-03-01 |
@@ -2304,13 +2031,13 @@ Generated 2026-11-28.
 | reference_recency | WARN | T72270013625 | GO:0042802 | rawsci:gpt-6.2-sol: PMID:16603075 published 2006-04-07, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270013625 | GO:0042802 | rawsci:gemini-4-neon: PMID:16603075 published 2006-04-07, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T72270013625 | GO:0042802 | peptalk:claude-opus-5-5: PMID:16603075 published 2006-04-07, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T72270013702 | GO:0042802 | known on 1 PTHR13799:SF13 homolog(s) at baseline |
+| homolog_leakage | WARN | T72270013702 | GO:0042802 | known on 1 PTHR13799:SF13 homolog(s) (2 in the family) at baseline, all species checked |
 | reference_recency | WARN | T72270013702 | GO:0042802 | rawsci:claude-opus-5-5: PMID:14605208 published 2003-12-05, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270013702 | GO:0042802 | rawsci:gpt-6.2-sol: PMID:14605208 published 2003-12-05, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T72270013702 | GO:0042802 | rawsci:gemini-4-neon: PMID:14605208 published 2003-12-05, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T72270013702 | GO:0042802 | peptalk:claude-opus-5-5: PMID:14605208 published 2003-12-05, before model cutoff 2026-06-01 |
 | prior_prediction | WARN | T79550001022 | GO:0008146 | predicted before cutoff by IBA,IEA |
-| homolog_leakage | WARN | T79550001022 | GO:0008146 | known on 1 PTHR12812:SF3 homolog(s) at baseline |
+| homolog_leakage | WARN | T79550001022 | GO:0008146 | known on 1 PTHR12812:SF3 homolog(s) (7 in the family) at baseline, all species checked |
 | reference_recency | WARN | T79550001022 | GO:0008146 | rawsci:claude-opus-5-5: PMID:28103688 published 2017-01-20, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T79550001022 | GO:0008146 | rawsci:gpt-6.2-sol: PMID:28103688 published 2017-01-20, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T79550001022 | GO:0008146 | rawsci:gemini-4-neon: PMID:28103688 published 2017-01-20, before model cutoff 2026-03-01 |
@@ -2329,13 +2056,13 @@ Generated 2026-11-28.
 | reference_recency | WARN | T79550002031 | GO:0000287 | rawsci:gemini-4-neon: PMID:26548953 published 2015-11-19, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T79550002031 | GO:0000287 | peptalk:claude-opus-5-5: PMID:26548953 published 2015-11-19, before model cutoff 2026-06-01 |
 | prior_prediction | WARN | T79550002031 | GO:0005515 | predicted before cutoff by ISS |
-| homolog_leakage | WARN | T79550002031 | GO:0005515 | known on 2 PTHR11539:SF0 homolog(s) at baseline |
+| homolog_leakage | WARN | T79550002031 | GO:0005515 | known on 2 PTHR11539:SF0 homolog(s) (2 in the family) at baseline, all species checked |
 | reference_recency | WARN | T79550002031 | GO:0005515 | rawsci:claude-opus-5-5: PMID:26548953 published 2015-11-19, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T79550002031 | GO:0005515 | rawsci:gpt-6.2-sol: PMID:26548953 published 2015-11-19, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T79550002031 | GO:0005515 | rawsci:gemini-4-neon: PMID:26548953 published 2015-11-19, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T79550002031 | GO:0005515 | peptalk:claude-opus-5-5: PMID:26548953 published 2015-11-19, before model cutoff 2026-06-01 |
 | prior_prediction | WARN | T79550002031 | GO:0043565 | predicted before cutoff by IEA,ISS |
-| homolog_leakage | WARN | T79550002031 | GO:0043565 | known on 1 PTHR11539:SF0 homolog(s) at baseline |
+| homolog_leakage | WARN | T79550002031 | GO:0043565 | known on 1 PTHR11539:SF0 homolog(s) (1 in the family) at baseline, all species checked |
 | reference_recency | WARN | T79550002031 | GO:0043565 | rawsci:claude-opus-5-5: PMID:26548953 published 2015-11-19, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T79550002031 | GO:0043565 | rawsci:gpt-6.2-sol: PMID:26548953 published 2015-11-19, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T79550002031 | GO:0043565 | rawsci:gemini-4-neon: PMID:26548953 published 2015-11-19, before model cutoff 2026-03-01 |
@@ -2402,20 +2129,20 @@ Generated 2026-11-28.
 | header_leakage | WARN | T833330000393 | GO:0097697 | protein name 'tRNA 5-carboxymethoxyuridine methyltransferase' shares ['5', 'carboxymethoxyuridine', 'methyltransferase', 'trna'] with the target label (FULL-header conditions) |
 | date_window | WARN | T833330000769 | GO:0003857 | GAF date 20170203 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T833330000769 | GO:0003857 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T833330000769 | GO:0003857 | known on 3 PTHR43612:SF3 homolog(s) at baseline |
+| homolog_leakage | WARN | T833330000769 | GO:0003857 | known on 3 PTHR43612:SF3 homolog(s) (4 in the family) at baseline, all species checked |
 | reference_recency | WARN | T833330000769 | GO:0003857 | rawsci:claude-opus-5-5: PMID:12270828 published 2002-10-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T833330000769 | GO:0003857 | rawsci:gpt-6.2-sol: PMID:12270828 published 2002-10-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T833330000769 | GO:0003857 | rawsci:gemini-4-neon: PMID:12270828 published 2002-10-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T833330000769 | GO:0003857 | peptalk:claude-opus-5-5: PMID:12270828 published 2002-10-01, before model cutoff 2026-06-01 |
 | date_window | WARN | T833330000769 | GO:0004300 | GAF date 20170203 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T833330000769 | GO:0004300 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T833330000769 | GO:0004300 | known on 3 PTHR43612:SF3 homolog(s) at baseline |
+| homolog_leakage | WARN | T833330000769 | GO:0004300 | known on 3 PTHR43612:SF3 homolog(s) (4 in the family) at baseline, all species checked |
 | reference_recency | WARN | T833330000769 | GO:0004300 | rawsci:claude-opus-5-5: PMID:12270828 published 2002-10-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T833330000769 | GO:0004300 | rawsci:gpt-6.2-sol: PMID:12270828 published 2002-10-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T833330000769 | GO:0004300 | rawsci:gemini-4-neon: PMID:12270828 published 2002-10-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T833330000769 | GO:0004300 | peptalk:claude-opus-5-5: PMID:12270828 published 2002-10-01, before model cutoff 2026-06-01 |
 | header_leakage | WARN | T833330000769 | GO:0004300 | protein name 'Fatty acid oxidation complex subunit alpha [Includes: Enoyl-CoA hydratase/3-hydroxybutyryl-CoA epimerase' shares ['coa', 'enoyl', 'hydratase'] with the target label (FULL-header conditions) |
-| homolog_leakage | WARN | T833330000769 | GO:0005515 | known on 2 PTHR43612:SF3 homolog(s) at baseline |
+| homolog_leakage | WARN | T833330000769 | GO:0005515 | known on 2 PTHR43612:SF3 homolog(s) (3 in the family) at baseline, all species checked |
 | reference_recency | WARN | T833330000769 | GO:0005515 | rawsci:claude-opus-5-5: PMID:15690043 published 2005-02-03, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T833330000769 | GO:0005515 | rawsci:gpt-6.2-sol: PMID:15690043 published 2005-02-03, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T833330000769 | GO:0005515 | rawsci:gemini-4-neon: PMID:15690043 published 2005-02-03, before model cutoff 2026-03-01 |
@@ -2443,7 +2170,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T833330001169 | GO:0033971 | peptalk:claude-opus-5-5: PMID:16098976 published 2005-08-29, before model cutoff 2026-06-01 |
 | header_leakage | WARN | T833330001169 | GO:0033971 | protein name '5-hydroxyisourate hydrolase' shares ['hydrolase', 'hydroxyisourate'] with the target label (FULL-header conditions) |
 | date_window | WARN | T833330001169 | GO:0042802 | GAF date 20160228 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T833330001169 | GO:0042802 | known on 1 PTHR10395:SF7 homolog(s) at baseline |
+| homolog_leakage | WARN | T833330001169 | GO:0042802 | known on 1 PTHR10395:SF7 homolog(s) (2 in the family) at baseline, all species checked |
 | reference_recency | WARN | T833330001169 | GO:0042802 | rawsci:claude-opus-5-5: PMID:12542701 published 2003-02-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T833330001169 | GO:0042802 | rawsci:gpt-6.2-sol: PMID:12542701 published 2003-02-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T833330001169 | GO:0042802 | rawsci:gemini-4-neon: PMID:12542701 published 2003-02-01, before model cutoff 2026-03-01 |
@@ -2605,12 +2332,12 @@ Generated 2026-11-28.
 | reference_recency | WARN | T83550001593 | GO:0042802 | rawsci:gpt-6.2-sol: PMID:27619977 published 2016-09-13, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T83550001593 | GO:0042802 | rawsci:gemini-4-neon: PMID:27619977 published 2016-09-13, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T83550001593 | GO:0042802 | peptalk:claude-opus-5-5: PMID:27619977 published 2016-09-13, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T83550001980 | GO:0042802 | known on 1 PTHR22747:SF28 homolog(s) at baseline |
+| homolog_leakage | WARN | T83550001980 | GO:0042802 | known on 1 PTHR22747:SF28 homolog(s) (1 in the family) at baseline, all species checked |
 | reference_recency | WARN | T83550001980 | GO:0042802 | rawsci:claude-opus-5-5: PMID:15576029 published 2004-12-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T83550001980 | GO:0042802 | rawsci:gpt-6.2-sol: PMID:15576029 published 2004-12-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T83550001980 | GO:0042802 | rawsci:gemini-4-neon: PMID:15576029 published 2004-12-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T83550001980 | GO:0042802 | peptalk:claude-opus-5-5: PMID:15576029 published 2004-12-01, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T83550002035 | GO:0005515 | known on 1 PTHR22747:SF14 homolog(s) at baseline |
+| homolog_leakage | WARN | T83550002035 | GO:0005515 | known on 1 PTHR22747:SF14 homolog(s) (7 in the family) at baseline, all species checked |
 | reference_recency | WARN | T83550002035 | GO:0005515 | rawsci:claude-opus-5-5: PMID:26051712 published 2015-07-07, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T83550002035 | GO:0005515 | rawsci:gpt-6.2-sol: PMID:26051712 published 2015-07-07, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T83550002035 | GO:0005515 | rawsci:gemini-4-neon: PMID:26051712 published 2015-07-07, before model cutoff 2026-03-01 |
@@ -2621,13 +2348,13 @@ Generated 2026-11-28.
 | reference_recency | WARN | T83550002035 | GO:0031491 | rawsci:gemini-4-neon: PMID:17510054 published 2007-07-20, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T83550002035 | GO:0031491 | peptalk:claude-opus-5-5: PMID:17510054 published 2007-07-20, before model cutoff 2026-06-01 |
 | date_window | WARN | T83550002058 | GO:0003682 | GAF date 20160725 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T83550002058 | GO:0003682 | known on 2 PTHR14052:SF0 homolog(s) at baseline |
+| homolog_leakage | WARN | T83550002058 | GO:0003682 | known on 2 PTHR14052:SF0 homolog(s) (2 in the family) at baseline, all species checked |
 | reference_recency | WARN | T83550002058 | GO:0003682 | rawsci:claude-opus-5-5: PMID:11125146 published 2000-12-22, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T83550002058 | GO:0003682 | rawsci:gpt-6.2-sol: PMID:11125146 published 2000-12-22, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T83550002058 | GO:0003682 | rawsci:gemini-4-neon: PMID:11125146 published 2000-12-22, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T83550002058 | GO:0003682 | peptalk:claude-opus-5-5: PMID:11125146 published 2000-12-22, before model cutoff 2026-06-01 |
 | date_window | WARN | T83550002320 | GO:0003727 | GAF date 20161014 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T83550002320 | GO:0003727 | known on 1 PTHR11208:SF125 homolog(s) at baseline |
+| homolog_leakage | WARN | T83550002320 | GO:0003727 | known on 1 PTHR11208:SF125 homolog(s) (5 in the family) at baseline, all species checked |
 | reference_recency | WARN | T83550002320 | GO:0003727 | rawsci:claude-opus-5-5: PMID:9303534 published 1997-09-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T83550002320 | GO:0003727 | rawsci:gpt-6.2-sol: PMID:9303534 published 1997-09-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T83550002320 | GO:0003727 | rawsci:gemini-4-neon: PMID:9303534 published 1997-09-01, before model cutoff 2026-03-01 |
@@ -2644,7 +2371,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T83550002320 | GO:0042803 | peptalk:claude-opus-5-5: PMID:9303534 published 1997-09-01, before model cutoff 2026-06-01 |
 | date_window | WARN | T83550003281 | GO:0003684 | GAF date 20160909 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T83550003281 | GO:0003684 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T83550003281 | GO:0003684 | known on 2 PTHR10142:SF0 homolog(s) at baseline |
+| homolog_leakage | WARN | T83550003281 | GO:0003684 | known on 2 PTHR10142:SF0 homolog(s) (2 in the family) at baseline, all species checked |
 | reference_recency | WARN | T83550003281 | GO:0003684 | rawsci:claude-opus-5-5: PMID:11420437 published 2001-07-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T83550003281 | GO:0003684 | rawsci:gpt-6.2-sol: PMID:11420437 published 2001-07-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T83550003281 | GO:0003684 | rawsci:gemini-4-neon: PMID:11420437 published 2001-07-01, before model cutoff 2026-03-01 |
@@ -2655,12 +2382,12 @@ Generated 2026-11-28.
 | reference_recency | WARN | T83550003281 | GO:0003690 | rawsci:gemini-4-neon: PMID:11772010 published 2002-01-08, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T83550003281 | GO:0003690 | peptalk:claude-opus-5-5: PMID:11772010 published 2002-01-08, before model cutoff 2026-06-01 |
 | date_window | WARN | T83550003281 | GO:0008270 | GAF date 20160909 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| homolog_leakage | WARN | T83550003281 | GO:0008270 | known on 1 PTHR10142:SF0 homolog(s) at baseline |
+| homolog_leakage | WARN | T83550003281 | GO:0008270 | known on 1 PTHR10142:SF0 homolog(s) (1 in the family) at baseline, all species checked |
 | reference_recency | WARN | T83550003281 | GO:0008270 | rawsci:claude-opus-5-5: PMID:9920741 published 1999-01-08, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T83550003281 | GO:0008270 | rawsci:gpt-6.2-sol: PMID:9920741 published 1999-01-08, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T83550003281 | GO:0008270 | rawsci:gemini-4-neon: PMID:9920741 published 1999-01-08, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T83550003281 | GO:0008270 | peptalk:claude-opus-5-5: PMID:9920741 published 1999-01-08, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T859620000051 | GO:0042802 | known on 2 PTHR10772:SF58 homolog(s) at baseline |
+| homolog_leakage | WARN | T859620000051 | GO:0042802 | known on 2 PTHR10772:SF58 homolog(s) (2 in the family) at baseline, all species checked |
 | reference_recency | WARN | T859620000051 | GO:0042802 | rawsci:claude-opus-5-5: PMID:11196647 published 2001-01-11, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T859620000051 | GO:0042802 | rawsci:gpt-6.2-sol: PMID:11196647 published 2001-01-11, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T859620000051 | GO:0042802 | rawsci:gemini-4-neon: PMID:11196647 published 2001-01-11, before model cutoff 2026-03-01 |
@@ -2686,7 +2413,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T96060000625 | GO:0032403 | rawsci:gpt-6.2-sol: PMID:14595118 published 2004-01-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060000625 | GO:0032403 | rawsci:gemini-4-neon: PMID:14595118 published 2004-01-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060000625 | GO:0032403 | peptalk:claude-opus-5-5: PMID:14595118 published 2004-01-01, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T96060000639 | GO:0005515 | known on 1 PTHR35075:SF1 homolog(s) at baseline |
+| homolog_leakage | WARN | T96060000639 | GO:0005515 | known on 1 PTHR35075:SF1 homolog(s) (1 in the family) at baseline, all species checked |
 | reference_recency | WARN | T96060000639 | GO:0005515 | rawsci:claude-opus-5-5: PMID:12475942 published 2002-12-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060000639 | GO:0005515 | rawsci:gpt-6.2-sol: PMID:12475942 published 2002-12-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060000639 | GO:0005515 | rawsci:gemini-4-neon: PMID:12475942 published 2002-12-01, before model cutoff 2026-03-01 |
@@ -2819,7 +2546,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T96060002144 | GO:0004869 | rawsci:gpt-6.2-sol: PMID:16920334 published 2006-08-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060002144 | GO:0004869 | rawsci:gemini-4-neon: PMID:16920334 published 2006-08-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060002144 | GO:0004869 | peptalk:claude-opus-5-5: PMID:16920334 published 2006-08-01, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T96060002144 | GO:0005515 | known on 4 PTHR47901:SF3 homolog(s) at baseline |
+| homolog_leakage | WARN | T96060002144 | GO:0005515 | known on 4 PTHR47901:SF3 homolog(s) (13 in the family) at baseline, all species checked |
 | reference_recency | WARN | T96060002144 | GO:0005515 | rawsci:claude-opus-5-5: PMID:11536016 published 2001-06-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060002144 | GO:0005515 | rawsci:gpt-6.2-sol: PMID:11536016 published 2001-06-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060002144 | GO:0005515 | rawsci:gemini-4-neon: PMID:11536016 published 2001-06-01, before model cutoff 2026-03-01 |
@@ -2840,7 +2567,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T96060002144 | GO:0089720 | rawsci:gpt-6.2-sol: PMID:11536016 published 2001-06-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060002144 | GO:0089720 | rawsci:gemini-4-neon: PMID:11536016 published 2001-06-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060002144 | GO:0089720 | peptalk:claude-opus-5-5: PMID:11536016 published 2001-06-01, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T96060002145 | GO:0005515 | known on 4 PTHR47901:SF3 homolog(s) at baseline |
+| homolog_leakage | WARN | T96060002145 | GO:0005515 | known on 4 PTHR47901:SF3 homolog(s) (13 in the family) at baseline, all species checked |
 | reference_recency | WARN | T96060002145 | GO:0005515 | rawsci:claude-opus-5-5: PMID:15383541 published 2004-12-10, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060002145 | GO:0005515 | rawsci:gpt-6.2-sol: PMID:15383541 published 2004-12-10, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060002145 | GO:0005515 | rawsci:gemini-4-neon: PMID:15383541 published 2004-12-10, before model cutoff 2026-03-01 |
@@ -2853,7 +2580,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T96060002145 | GO:0089720 | rawsci:gpt-6.2-sol: PMID:15383541 published 2004-12-10, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060002145 | GO:0089720 | rawsci:gemini-4-neon: PMID:15383541 published 2004-12-10, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060002145 | GO:0089720 | peptalk:claude-opus-5-5: PMID:15383541 published 2004-12-10, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T96060002146 | GO:0005515 | known on 4 PTHR47901:SF3 homolog(s) at baseline |
+| homolog_leakage | WARN | T96060002146 | GO:0005515 | known on 4 PTHR47901:SF3 homolog(s) (13 in the family) at baseline, all species checked |
 | reference_recency | WARN | T96060002146 | GO:0005515 | rawsci:claude-opus-5-5: PMID:11536016 published 2001-06-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060002146 | GO:0005515 | rawsci:gpt-6.2-sol: PMID:11536016 published 2001-06-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060002146 | GO:0005515 | rawsci:gemini-4-neon: PMID:11536016 published 2001-06-01, before model cutoff 2026-03-01 |
@@ -2874,24 +2601,22 @@ Generated 2026-11-28.
 | reference_recency | WARN | T96060002806 | GO:0046848 | rawsci:gpt-6.2-sol: PMID:19393626 published 2009-06-19, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060002806 | GO:0046848 | rawsci:gemini-4-neon: PMID:19393626 published 2009-06-19, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060002806 | GO:0046848 | peptalk:claude-opus-5-5: PMID:19393626 published 2009-06-19, before model cutoff 2026-06-01 |
-| novelty | FAIL | T96060002951 | GO:0005179 | already known at baseline from 1 row(s) |
 | date_window | WARN | T96060002951 | GO:0005179 | GAF date 20170201 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T96060002951 | GO:0005179 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T96060002951 | GO:0005179 | known on 3 PTHR11515:SF25 homolog(s) at baseline |
-| near_duplicate | WARN | T96060002951 | GO:0005179 | closest baseline term GO:0005179 hormone activity (Lin 1.00) |
+| homolog_leakage | WARN | T96060002951 | GO:0005179 | known on 2 PTHR11515:SF25 homolog(s) (9 in the family) at baseline, all species checked |
 | reference_recency | WARN | T96060002951 | GO:0005179 | rawsci:claude-opus-5-5: PMID:6690982 published 1984-01-05, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060002951 | GO:0005179 | rawsci:gpt-6.2-sol: PMID:6690982 published 1984-01-05, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060002951 | GO:0005179 | rawsci:gemini-4-neon: PMID:6690982 published 1984-01-05, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060002951 | GO:0005179 | peptalk:claude-opus-5-5: PMID:6690982 published 1984-01-05, before model cutoff 2026-06-01 |
 | prior_prediction | WARN | T96060003191 | GO:0008427 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T96060003191 | GO:0008427 | known on 1 PTHR31007:SF3 homolog(s) at baseline |
+| homolog_leakage | WARN | T96060003191 | GO:0008427 | known on 1 PTHR31007:SF3 homolog(s) (3 in the family) at baseline, all species checked |
 | reference_recency | WARN | T96060003191 | GO:0008427 | rawsci:claude-opus-5-5: PMID:18305109 published 2008-04-25, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060003191 | GO:0008427 | rawsci:gpt-6.2-sol: PMID:18305109 published 2008-04-25, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060003191 | GO:0008427 | rawsci:gemini-4-neon: PMID:18305109 published 2008-04-25, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060003191 | GO:0008427 | peptalk:claude-opus-5-5: PMID:18305109 published 2008-04-25, before model cutoff 2026-06-01 |
 | header_leakage | WARN | T96060003191 | GO:0008427 | protein name 'Calcium/calmodulin-dependent protein kinase II inhibitor 1' shares ['calcium', 'dependent', 'inhibitor', 'kinase'] with the target label (FULL-header conditions) |
 | prior_prediction | WARN | T96060003191 | GO:0019901 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T96060003191 | GO:0019901 | known on 1 PTHR31007:SF3 homolog(s) at baseline |
+| homolog_leakage | WARN | T96060003191 | GO:0019901 | known on 1 PTHR31007:SF3 homolog(s) (2 in the family) at baseline, all species checked |
 | reference_recency | WARN | T96060003191 | GO:0019901 | rawsci:claude-opus-5-5: PMID:18305109 published 2008-04-25, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060003191 | GO:0019901 | rawsci:gpt-6.2-sol: PMID:18305109 published 2008-04-25, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060003191 | GO:0019901 | rawsci:gemini-4-neon: PMID:18305109 published 2008-04-25, before model cutoff 2026-03-01 |
@@ -2948,7 +2673,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T96060004207 | GO:1903763 | rawsci:gpt-6.2-sol: PMID:17344063 published 2007-04-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060004207 | GO:1903763 | rawsci:gemini-4-neon: PMID:17344063 published 2007-04-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060004207 | GO:1903763 | peptalk:claude-opus-5-5: PMID:17344063 published 2007-04-01, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T96060004258 | GO:0042056 | known on 1 PTHR20515:SF0 homolog(s) at baseline |
+| homolog_leakage | WARN | T96060004258 | GO:0042056 | known on 1 PTHR20515:SF0 homolog(s) (1 in the family) at baseline, all species checked |
 | reference_recency | WARN | T96060004258 | GO:0042056 | rawsci:claude-opus-5-5: PMID:11481241 published 2001-08-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060004258 | GO:0042056 | rawsci:gpt-6.2-sol: PMID:11481241 published 2001-08-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060004258 | GO:0042056 | rawsci:gemini-4-neon: PMID:11481241 published 2001-08-01, before model cutoff 2026-03-01 |
@@ -2982,7 +2707,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T96060004404 | GO:0061630 | rawsci:gemini-4-neon: PMID:27782195 published 2016-10-26, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060004404 | GO:0061630 | peptalk:claude-opus-5-5: PMID:27782195 published 2016-10-26, before model cutoff 2026-06-01 |
 | header_leakage | WARN | T96060004404 | GO:0061630 | protein name 'E3 ubiquitin-protein ligase DCST1' shares ['ligase', 'ubiquitin'] with the target label (FULL-header conditions) |
-| homolog_leakage | WARN | T96060004525 | GO:0005515 | known on 1 PTHR13374:SF3 homolog(s) at baseline |
+| homolog_leakage | WARN | T96060004525 | GO:0005515 | known on 1 PTHR13374:SF3 homolog(s) (1 in the family) at baseline, all species checked |
 | reference_recency | WARN | T96060004525 | GO:0005515 | rawsci:claude-opus-5-5: PMID:14739464 published 2004-02-27, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060004525 | GO:0005515 | rawsci:gpt-6.2-sol: PMID:14739464 published 2004-02-27, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060004525 | GO:0005515 | rawsci:gemini-4-neon: PMID:14739464 published 2004-02-27, before model cutoff 2026-03-01 |
@@ -3071,8 +2796,6 @@ Generated 2026-11-28.
 | reference_recency | WARN | T96060006134 | GO:0046982 | rawsci:gpt-6.2-sol: PMID:23487775 published 2013-03-19, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060006134 | GO:0046982 | rawsci:gemini-4-neon: PMID:23487775 published 2013-03-19, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060006134 | GO:0046982 | peptalk:claude-opus-5-5: PMID:23487775 published 2013-03-19, before model cutoff 2026-06-01 |
-| novelty | FAIL | T96060006137 | GO:0005515 | already known at baseline from 2 row(s) |
-| near_duplicate | WARN | T96060006137 | GO:0005515 | closest baseline term GO:0005515 protein binding (Lin 1.00) |
 | reference_recency | WARN | T96060006137 | GO:0005515 | rawsci:claude-opus-5-5: PMID:23487775 published 2013-03-19, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060006137 | GO:0005515 | rawsci:gpt-6.2-sol: PMID:23487775 published 2013-03-19, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060006137 | GO:0005515 | rawsci:gemini-4-neon: PMID:23487775 published 2013-03-19, before model cutoff 2026-03-01 |
@@ -3143,16 +2866,13 @@ Generated 2026-11-28.
 | reference_recency | WARN | T96060008011 | GO:0005102 | rawsci:gpt-6.2-sol: PMID:21454693 published 2011-05-27, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060008011 | GO:0005102 | rawsci:gemini-4-neon: PMID:21454693 published 2011-05-27, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060008011 | GO:0005102 | peptalk:claude-opus-5-5: PMID:21454693 published 2011-05-27, before model cutoff 2026-06-01 |
-| novelty | FAIL | T96060008058 | GO:0000977 | already known at baseline from 1 row(s) |
 | date_window | WARN | T96060008058 | GO:0000977 | GAF date 20161125 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| near_duplicate | WARN | T96060008058 | GO:0000977 | closest baseline term GO:0000977 RNA polymerase II regulatory region sequence-specific DNA binding (Lin 1.00) |
+| prior_prediction | WARN | T96060008058 | GO:0000977 | predicted before cutoff by IBA |
 | reference_recency | WARN | T96060008058 | GO:0000977 | rawsci:claude-opus-5-5: PMID:10978333 published 2000-12-08, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060008058 | GO:0000977 | rawsci:gpt-6.2-sol: PMID:10978333 published 2000-12-08, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060008058 | GO:0000977 | rawsci:gemini-4-neon: PMID:10978333 published 2000-12-08, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060008058 | GO:0000977 | peptalk:claude-opus-5-5: PMID:10978333 published 2000-12-08, before model cutoff 2026-06-01 |
-| novelty | FAIL | T96060008058 | GO:0001227 | already known at baseline from 1 row(s) |
 | date_window | WARN | T96060008058 | GO:0001227 | GAF date 20161125 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| near_duplicate | WARN | T96060008058 | GO:0001227 | closest baseline term GO:0001227 transcriptional repressor activity, RNA polymerase II transcription regulatory region sequence-specific DNA binding (Lin 1.00) |
 | reference_recency | WARN | T96060008058 | GO:0001227 | rawsci:claude-opus-5-5: PMID:10978333 published 2000-12-08, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060008058 | GO:0001227 | rawsci:gpt-6.2-sol: PMID:10978333 published 2000-12-08, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060008058 | GO:0001227 | rawsci:gemini-4-neon: PMID:10978333 published 2000-12-08, before model cutoff 2026-03-01 |
@@ -3167,7 +2887,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T96060008058 | GO:0019904 | rawsci:gpt-6.2-sol: PMID:15491138 published 2004-10-26, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060008058 | GO:0019904 | rawsci:gemini-4-neon: PMID:15491138 published 2004-10-26, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060008058 | GO:0019904 | peptalk:claude-opus-5-5: PMID:15491138 published 2004-10-26, before model cutoff 2026-06-01 |
-| prior_prediction | WARN | T96060008068 | GO:0005125 | predicted before cutoff by IEA |
+| prior_prediction | WARN | T96060008068 | GO:0005125 | predicted before cutoff by IBA,IEA |
 | reference_recency | WARN | T96060008068 | GO:0005125 | rawsci:claude-opus-5-5: PMID:12097364 published 2002-07-15, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060008068 | GO:0005125 | rawsci:gpt-6.2-sol: PMID:12097364 published 2002-07-15, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060008068 | GO:0005125 | rawsci:gemini-4-neon: PMID:12097364 published 2002-07-15, before model cutoff 2026-03-01 |
@@ -3176,7 +2896,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T96060008068 | GO:0042803 | rawsci:gpt-6.2-sol: PMID:12097364 published 2002-07-15, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060008068 | GO:0042803 | rawsci:gemini-4-neon: PMID:12097364 published 2002-07-15, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060008068 | GO:0042803 | peptalk:claude-opus-5-5: PMID:12097364 published 2002-07-15, before model cutoff 2026-06-01 |
-| prior_prediction | WARN | T96060008068 | GO:0048018 | predicted before cutoff by IEA |
+| prior_prediction | WARN | T96060008068 | GO:0048018 | predicted before cutoff by IBA,IEA |
 | reference_recency | WARN | T96060008068 | GO:0048018 | rawsci:claude-opus-5-5: PMID:12097364 published 2002-07-15, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060008068 | GO:0048018 | rawsci:gpt-6.2-sol: PMID:12097364 published 2002-07-15, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060008068 | GO:0048018 | rawsci:gemini-4-neon: PMID:12097364 published 2002-07-15, before model cutoff 2026-03-01 |
@@ -3232,8 +2952,6 @@ Generated 2026-11-28.
 | reference_recency | WARN | T96060008293 | GO:0043565 | rawsci:gpt-6.2-sol: PMID:23332764 published 2013-01-17, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060008293 | GO:0043565 | rawsci:gemini-4-neon: PMID:23332764 published 2013-01-17, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060008293 | GO:0043565 | peptalk:claude-opus-5-5: PMID:23332764 published 2013-01-17, before model cutoff 2026-06-01 |
-| novelty | FAIL | T96060008598 | GO:0042802 | already known at baseline from 1 row(s) |
-| near_duplicate | WARN | T96060008598 | GO:0042802 | closest baseline term GO:0042802 identical protein binding (Lin 1.00) |
 | reference_recency | WARN | T96060008598 | GO:0042802 | rawsci:claude-opus-5-5: PMID:27152988 published 2016-06-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060008598 | GO:0042802 | rawsci:gpt-6.2-sol: PMID:27152988 published 2016-06-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060008598 | GO:0042802 | rawsci:gemini-4-neon: PMID:27152988 published 2016-06-01, before model cutoff 2026-03-01 |
@@ -3250,7 +2968,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T96060008733 | GO:0032454 | rawsci:gpt-6.2-sol: PMID:21914792 published 2011-12-02, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060008733 | GO:0032454 | rawsci:gemini-4-neon: PMID:21914792 published 2011-12-02, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060008733 | GO:0032454 | peptalk:claude-opus-5-5: PMID:21914792 published 2011-12-02, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T96060009225 | GO:0005515 | known on 1 PTHR22792:SF71 homolog(s) at baseline |
+| homolog_leakage | WARN | T96060009225 | GO:0005515 | known on 1 PTHR22792:SF71 homolog(s) (9 in the family) at baseline, all species checked |
 | reference_recency | WARN | T96060009225 | GO:0005515 | rawsci:claude-opus-5-5: PMID:20603131 published 2010-08-27, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060009225 | GO:0005515 | rawsci:gpt-6.2-sol: PMID:20603131 published 2010-08-27, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060009225 | GO:0005515 | rawsci:gemini-4-neon: PMID:20603131 published 2010-08-27, before model cutoff 2026-03-01 |
@@ -3276,7 +2994,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T96060009474 | GO:0003785 | rawsci:gpt-6.2-sol: PMID:25250574 published 2014-11-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060009474 | GO:0003785 | rawsci:gemini-4-neon: PMID:25250574 published 2014-11-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060009474 | GO:0003785 | peptalk:claude-opus-5-5: PMID:25250574 published 2014-11-01, before model cutoff 2026-06-01 |
-| prior_prediction | WARN | T96060009474 | GO:0005523 | predicted before cutoff by IEA |
+| prior_prediction | WARN | T96060009474 | GO:0005523 | predicted before cutoff by IBA,IEA |
 | reference_recency | WARN | T96060009474 | GO:0005523 | rawsci:claude-opus-5-5: PMID:25250574 published 2014-11-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060009474 | GO:0005523 | rawsci:gpt-6.2-sol: PMID:25250574 published 2014-11-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060009474 | GO:0005523 | rawsci:gemini-4-neon: PMID:25250574 published 2014-11-01, before model cutoff 2026-03-01 |
@@ -3349,8 +3067,8 @@ Generated 2026-11-28.
 | reference_recency | WARN | T96060010045 | GO:0005292 | peptalk:claude-opus-5-5: PMID:24652292 published 2014-05-09, before model cutoff 2026-06-01 |
 | date_window | WARN | T96060010045 | GO:0015174 | GAF date 20170131 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | header_leakage | WARN | T96060010045 | GO:0015174 | protein name 'Mitochondrial basic amino acids transporter' shares ['amino', 'basic', 'transporter'] with the target label (FULL-header conditions) |
-| prior_prediction | WARN | T96060010045 | GO:0015227 | predicted before cutoff by IBA,IEA |
-| homolog_leakage | WARN | T96060010045 | GO:0015227 | known on 1 PTHR45624:SF61 homolog(s) at baseline |
+| prior_prediction | WARN | T96060010045 | GO:0015227 | predicted before cutoff by IEA |
+| homolog_leakage | WARN | T96060010045 | GO:0015227 | known on 1 PTHR45624:SF61 homolog(s) (2 in the family) at baseline, all species checked |
 | reference_recency | WARN | T96060010078 | GO:0003688 | rawsci:claude-opus-5-5: PMID:21383955 published 2011-02-17, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060010078 | GO:0003688 | rawsci:gpt-6.2-sol: PMID:21383955 published 2011-02-17, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060010078 | GO:0003688 | rawsci:gemini-4-neon: PMID:21383955 published 2011-02-17, before model cutoff 2026-03-01 |
@@ -3392,7 +3110,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T96060010311 | GO:0042826 | rawsci:gemini-4-neon: PMID:28046085 published 2017-01-03, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060010311 | GO:0042826 | peptalk:claude-opus-5-5: PMID:28046085 published 2017-01-03, before model cutoff 2026-06-01 |
 | prior_prediction | WARN | T96060010670 | GO:0003677 | predicted before cutoff by IEA,ISS |
-| homolog_leakage | WARN | T96060010670 | GO:0003677 | known on 1 PTHR15437:SF1 homolog(s) at baseline |
+| homolog_leakage | WARN | T96060010670 | GO:0003677 | known on 1 PTHR15437:SF1 homolog(s) (4 in the family) at baseline, all species checked |
 | reference_recency | WARN | T96060010670 | GO:0003677 | rawsci:claude-opus-5-5: PMID:19366608 published 2009-05-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060010670 | GO:0003677 | rawsci:gpt-6.2-sol: PMID:19366608 published 2009-05-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060010670 | GO:0003677 | rawsci:gemini-4-neon: PMID:19366608 published 2009-05-01, before model cutoff 2026-03-01 |
@@ -3412,7 +3130,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T96060010715 | GO:0005096 | rawsci:gemini-4-neon: PMID:20875796 published 2010-10-29, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060010715 | GO:0005096 | peptalk:claude-opus-5-5: PMID:20875796 published 2010-10-29, before model cutoff 2026-06-01 |
 | prior_prediction | WARN | T96060010715 | GO:0048365 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T96060010715 | GO:0048365 | known on 1 PTHR15708:SF8 homolog(s) at baseline |
+| homolog_leakage | WARN | T96060010715 | GO:0048365 | known on 1 PTHR15708:SF8 homolog(s) (1 in the family) at baseline, all species checked |
 | reference_recency | WARN | T96060010715 | GO:0048365 | rawsci:claude-opus-5-5: PMID:20875796 published 2010-10-29, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060010715 | GO:0048365 | rawsci:gpt-6.2-sol: PMID:20875796 published 2010-10-29, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060010715 | GO:0048365 | rawsci:gemini-4-neon: PMID:20875796 published 2010-10-29, before model cutoff 2026-03-01 |
@@ -3423,7 +3141,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T96060010824 | GO:0003779 | rawsci:gemini-4-neon: PMID:23568824 published 2013-05-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060010824 | GO:0003779 | peptalk:claude-opus-5-5: PMID:23568824 published 2013-05-01, before model cutoff 2026-06-01 |
 | prior_prediction | WARN | T96060010824 | GO:0016887 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T96060010824 | GO:0016887 | known on 1 PTHR13140:SF289 homolog(s) at baseline |
+| homolog_leakage | WARN | T96060010824 | GO:0016887 | known on 1 PTHR13140:SF289 homolog(s) (13 in the family) at baseline, all species checked |
 | uniprot_leakage | WARN | T96060010824 | GO:0016887 | label 'ATPase activity' appears in UniProt comment text |
 | reference_recency | WARN | T96060010824 | GO:0016887 | rawsci:claude-opus-5-5: PMID:23568824 published 2013-05-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060010824 | GO:0016887 | rawsci:gpt-6.2-sol: PMID:23568824 published 2013-05-01, before model cutoff 2026-06-01 |
@@ -3478,13 +3196,13 @@ Generated 2026-11-28.
 | reference_recency | WARN | T96060011316 | GO:0043565 | rawsci:gemini-4-neon: PMID:28473536 published 2017-05-05, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060011316 | GO:0043565 | peptalk:claude-opus-5-5: PMID:28473536 published 2017-05-05, before model cutoff 2026-06-01 |
 | prior_prediction | WARN | T96060011364 | GO:0043565 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T96060011364 | GO:0043565 | known on 1 PTHR47060:SF1 homolog(s) at baseline |
+| homolog_leakage | WARN | T96060011364 | GO:0043565 | known on 1 PTHR47060:SF1 homolog(s) (1 in the family) at baseline, all species checked |
 | reference_recency | WARN | T96060011364 | GO:0043565 | rawsci:claude-opus-5-5: PMID:27798098 published 2016-12-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060011364 | GO:0043565 | rawsci:gpt-6.2-sol: PMID:27798098 published 2016-12-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060011364 | GO:0043565 | rawsci:gemini-4-neon: PMID:27798098 published 2016-12-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060011364 | GO:0043565 | peptalk:claude-opus-5-5: PMID:27798098 published 2016-12-01, before model cutoff 2026-06-01 |
 | prior_prediction | WARN | T96060011601 | GO:0008418 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T96060011601 | GO:0008418 | known on 1 PTHR12498:SF0 homolog(s) at baseline |
+| homolog_leakage | WARN | T96060011601 | GO:0008418 | known on 1 PTHR12498:SF0 homolog(s) (1 in the family) at baseline, all species checked |
 | reference_recency | WARN | T96060011601 | GO:0008418 | rawsci:claude-opus-5-5: PMID:21375249 published 2011-04-12, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060011601 | GO:0008418 | rawsci:gpt-6.2-sol: PMID:21375249 published 2011-04-12, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060011601 | GO:0008418 | rawsci:gemini-4-neon: PMID:21375249 published 2011-04-12, before model cutoff 2026-03-01 |
@@ -3529,11 +3247,8 @@ Generated 2026-11-28.
 | reference_recency | WARN | T96060013234 | GO:0042577 | rawsci:gpt-6.2-sol: PMID:16464866 published 2006-04-07, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060013234 | GO:0042577 | rawsci:gemini-4-neon: PMID:16464866 published 2006-04-07, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060013234 | GO:0042577 | peptalk:claude-opus-5-5: PMID:16464866 published 2006-04-07, before model cutoff 2026-06-01 |
-| novelty | FAIL | T96060013286 | GO:0004535 | already known at baseline from 1 row(s) |
 | date_window | WARN | T96060013286 | GO:0004535 | GAF date 20170207 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T96060013286 | GO:0004535 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T96060013286 | GO:0004535 | known on 1 PTHR15092:SF22 homolog(s) at baseline |
-| near_duplicate | WARN | T96060013286 | GO:0004535 | closest baseline term GO:0004535 poly(A)-specific ribonuclease activity (Lin 1.00) |
 | reference_recency | WARN | T96060013286 | GO:0004535 | rawsci:claude-opus-5-5: PMID:27515512 published 2016-10-14, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060013286 | GO:0004535 | rawsci:gpt-6.2-sol: PMID:27515512 published 2016-10-14, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060013286 | GO:0004535 | rawsci:gemini-4-neon: PMID:27515512 published 2016-10-14, before model cutoff 2026-03-01 |
@@ -3585,16 +3300,12 @@ Generated 2026-11-28.
 | reference_recency | WARN | T96060014111 | GO:0042802 | rawsci:gpt-6.2-sol: PMID:17448446 published 2007-06-08, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060014111 | GO:0042802 | rawsci:gemini-4-neon: PMID:17448446 published 2007-06-08, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060014111 | GO:0042802 | peptalk:claude-opus-5-5: PMID:17448446 published 2007-06-08, before model cutoff 2026-06-01 |
-| novelty | FAIL | T96060014133 | GO:0000978 | already known at baseline from 1 row(s) |
 | date_window | WARN | T96060014133 | GO:0000978 | GAF date 20161124 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| near_duplicate | WARN | T96060014133 | GO:0000978 | closest baseline term GO:0000978 RNA polymerase II proximal promoter sequence-specific DNA binding (Lin 1.00) |
 | reference_recency | WARN | T96060014133 | GO:0000978 | rawsci:claude-opus-5-5: PMID:15028672 published 2004-05-15, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060014133 | GO:0000978 | rawsci:gpt-6.2-sol: PMID:15028672 published 2004-05-15, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060014133 | GO:0000978 | rawsci:gemini-4-neon: PMID:15028672 published 2004-05-15, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060014133 | GO:0000978 | peptalk:claude-opus-5-5: PMID:15028672 published 2004-05-15, before model cutoff 2026-06-01 |
-| novelty | FAIL | T96060014133 | GO:0001077 | already known at baseline from 1 row(s) |
 | date_window | WARN | T96060014133 | GO:0001077 | GAF date 20161124 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| near_duplicate | WARN | T96060014133 | GO:0001077 | closest baseline term GO:0001077 transcriptional activator activity, RNA polymerase II proximal promoter sequence-specific DNA binding (Lin 1.00) |
 | reference_recency | WARN | T96060014133 | GO:0001077 | rawsci:claude-opus-5-5: PMID:15028672 published 2004-05-15, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060014133 | GO:0001077 | rawsci:gpt-6.2-sol: PMID:15028672 published 2004-05-15, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060014133 | GO:0001077 | rawsci:gemini-4-neon: PMID:15028672 published 2004-05-15, before model cutoff 2026-03-01 |
@@ -3644,22 +3355,23 @@ Generated 2026-11-28.
 | reference_recency | WARN | T96060014271 | GO:0042803 | rawsci:gemini-4-neon: PMID:10557333 published 1999-11-09, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060014271 | GO:0042803 | peptalk:claude-opus-5-5: PMID:10557333 published 1999-11-09, before model cutoff 2026-06-01 |
 | prior_prediction | WARN | T96060014484 | GO:0005096 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T96060014484 | GO:0005096 | known on 1 PTHR12552:SF3 homolog(s) at baseline |
+| homolog_leakage | WARN | T96060014484 | GO:0005096 | known on 1 PTHR12552:SF3 homolog(s) (6 in the family) at baseline, all species checked |
 | reference_recency | WARN | T96060014484 | GO:0005096 | rawsci:claude-opus-5-5: PMID:24335996 published 2013-01-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060014484 | GO:0005096 | rawsci:gpt-6.2-sol: PMID:24335996 published 2013-01-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060014484 | GO:0005096 | rawsci:gemini-4-neon: PMID:24335996 published 2013-01-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060014484 | GO:0005096 | peptalk:claude-opus-5-5: PMID:24335996 published 2013-01-01, before model cutoff 2026-06-01 |
 | date_window | WARN | T96060014522 | GO:0072590 | GAF date 20161018 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T96060014522 | GO:0072590 | predicted before cutoff by IBA,IEA,ISS |
-| homolog_leakage | WARN | T96060014522 | GO:0072590 | known on 1 PTHR21621:SF1 homolog(s) at baseline |
+| homolog_leakage | WARN | T96060014522 | GO:0072590 | known on 1 PTHR21621:SF1 homolog(s) (2 in the family) at baseline, all species checked |
 | date_window | WARN | T96060014523 | GO:0072590 | GAF date 20161018 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T96060014523 | GO:0072590 | predicted before cutoff by IBA,IEA,ISS |
-| homolog_leakage | WARN | T96060014523 | GO:0072590 | known on 1 PTHR21621:SF5 homolog(s) at baseline |
+| homolog_leakage | WARN | T96060014523 | GO:0072590 | known on 1 PTHR21621:SF5 homolog(s) (2 in the family) at baseline, all species checked |
+| prior_prediction | WARN | T96060014742 | GO:0046332 | predicted before cutoff by IBA |
 | reference_recency | WARN | T96060014742 | GO:0046332 | rawsci:claude-opus-5-5: PMID:25755279 published 2015-05-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060014742 | GO:0046332 | rawsci:gpt-6.2-sol: PMID:25755279 published 2015-05-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060014742 | GO:0046332 | rawsci:gemini-4-neon: PMID:25755279 published 2015-05-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060014742 | GO:0046332 | peptalk:claude-opus-5-5: PMID:25755279 published 2015-05-01, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T96060014756 | GO:0005515 | known on 2 PTHR22696:SF1 homolog(s) at baseline |
+| homolog_leakage | WARN | T96060014756 | GO:0005515 | known on 2 PTHR22696:SF1 homolog(s) (2 in the family) at baseline, all species checked |
 | reference_recency | WARN | T96060014756 | GO:0005515 | rawsci:claude-opus-5-5: PMID:27368102 published 2016-06-30, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060014756 | GO:0005515 | rawsci:gpt-6.2-sol: PMID:27368102 published 2016-06-30, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060014756 | GO:0005515 | rawsci:gemini-4-neon: PMID:27368102 published 2016-06-30, before model cutoff 2026-03-01 |
@@ -3682,10 +3394,8 @@ Generated 2026-11-28.
 | reference_recency | WARN | T96060014777 | GO:0097621 | rawsci:gpt-6.2-sol: PMID:15841207 published 2005-05-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060014777 | GO:0097621 | rawsci:gemini-4-neon: PMID:15841207 published 2005-05-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060014777 | GO:0097621 | peptalk:claude-opus-5-5: PMID:15841207 published 2005-05-01, before model cutoff 2026-06-01 |
-| novelty | FAIL | T96060014778 | GO:0070006 | already known at baseline from 1 row(s) |
 | date_window | WARN | T96060014778 | GO:0070006 | GAF date 20170126 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T96060014778 | GO:0070006 | predicted before cutoff by IBA,IEA |
-| near_duplicate | WARN | T96060014778 | GO:0070006 | closest baseline term GO:0070006 metalloaminopeptidase activity (Lin 1.00) |
 | reference_recency | WARN | T96060014778 | GO:0070006 | rawsci:claude-opus-5-5: PMID:11017071 published 2000-10-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060014778 | GO:0070006 | rawsci:gpt-6.2-sol: PMID:11017071 published 2000-10-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060014778 | GO:0070006 | rawsci:gemini-4-neon: PMID:11017071 published 2000-10-01, before model cutoff 2026-03-01 |
@@ -3735,7 +3445,7 @@ Generated 2026-11-28.
 | novelty | FAIL | T96060016381 | GO:0004756 | already known at baseline from 1 row(s) |
 | date_window | WARN | T96060016381 | GO:0004756 | GAF date 20170126 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T96060016381 | GO:0004756 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T96060016381 | GO:0004756 | known on 1 PTHR10256:SF1 homolog(s) at baseline |
+| homolog_leakage | WARN | T96060016381 | GO:0004756 | known on 1 PTHR10256:SF1 homolog(s) (3 in the family) at baseline, all species checked |
 | near_duplicate | WARN | T96060016381 | GO:0004756 | closest baseline term GO:0004756 selenide, water dikinase activity (Lin 1.00) |
 | header_leakage | WARN | T96060016381 | GO:0004756 | protein name 'Selenide, water dikinase 2' shares ['dikinase', 'selenide', 'water'] with the target label (FULL-header conditions) |
 | reference_recency | WARN | T96060016545 | GO:0001047 | rawsci:claude-opus-5-5: PMID:18676404 published 2008-11-01, before model cutoff 2026-06-01 |
@@ -3765,17 +3475,13 @@ Generated 2026-11-28.
 | reference_recency | WARN | T96060017500 | GO:0048018 | rawsci:gpt-6.2-sol: PMID:12716968 published 2003-05-13, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060017500 | GO:0048018 | rawsci:gemini-4-neon: PMID:12716968 published 2003-05-13, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060017500 | GO:0048018 | peptalk:claude-opus-5-5: PMID:12716968 published 2003-05-13, before model cutoff 2026-06-01 |
-| novelty | FAIL | T96060017531 | GO:0001228 | already known at baseline from 1 row(s) |
 | date_window | WARN | T96060017531 | GO:0001228 | GAF date 20161125 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
-| near_duplicate | WARN | T96060017531 | GO:0001228 | closest baseline term GO:0001228 transcriptional activator activity, RNA polymerase II transcription regulatory region sequence-specific DNA binding (Lin 1.00) |
 | reference_recency | WARN | T96060017531 | GO:0001228 | rawsci:claude-opus-5-5: PMID:10869550 published 2000-06-23, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060017531 | GO:0001228 | rawsci:gpt-6.2-sol: PMID:10869550 published 2000-06-23, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060017531 | GO:0001228 | rawsci:gemini-4-neon: PMID:10869550 published 2000-06-23, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060017531 | GO:0001228 | peptalk:claude-opus-5-5: PMID:10869550 published 2000-06-23, before model cutoff 2026-06-01 |
-| novelty | FAIL | T96060017531 | GO:0043565 | already known at baseline from 1 row(s) |
 | date_window | WARN | T96060017531 | GO:0043565 | GAF date 20161125 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T96060017531 | GO:0043565 | predicted before cutoff by IEA |
-| near_duplicate | WARN | T96060017531 | GO:0043565 | closest baseline term GO:0043565 sequence-specific DNA binding (Lin 1.00) |
 | reference_recency | WARN | T96060017531 | GO:0043565 | rawsci:claude-opus-5-5: PMID:10869550 published 2000-06-23, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060017531 | GO:0043565 | rawsci:gpt-6.2-sol: PMID:10869550 published 2000-06-23, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060017531 | GO:0043565 | rawsci:gemini-4-neon: PMID:10869550 published 2000-06-23, before model cutoff 2026-03-01 |
@@ -3799,7 +3505,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T96060017706 | GO:0046982 | peptalk:claude-opus-5-5: PMID:24454821 published 2014-01-14, before model cutoff 2026-06-01 |
 | date_window | WARN | T96060017895 | GO:0016206 | GAF date 20170110 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T96060017895 | GO:0016206 | predicted before cutoff by IEA,ISS |
-| homolog_leakage | WARN | T96060017895 | GO:0016206 | known on 1 PTHR43836:SF1 homolog(s) at baseline |
+| homolog_leakage | WARN | T96060017895 | GO:0016206 | known on 1 PTHR43836:SF1 homolog(s) (5 in the family) at baseline, all species checked |
 | header_leakage | WARN | T96060017895 | GO:0016206 | protein name 'Transmembrane O-methyltransferase' shares ['methyltransferase', 'o'] with the target label (FULL-header conditions) |
 | reference_recency | WARN | T96060017967 | GO:0015631 | rawsci:claude-opus-5-5: PMID:17105200 published 2006-11-21, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060017967 | GO:0015631 | rawsci:gpt-6.2-sol: PMID:17105200 published 2006-11-21, before model cutoff 2026-06-01 |
@@ -3814,9 +3520,9 @@ Generated 2026-11-28.
 | date_window | WARN | T96060018324 | GO:0070740 | GAF date 20160330 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | date_window | WARN | T96060018328 | GO:0070735 | GAF date 20170110 before cutoff yet absent from baseline (late export or filtered from the baseline release) |
 | prior_prediction | WARN | T96060018328 | GO:0070735 | predicted before cutoff by ISS |
-| homolog_leakage | WARN | T96060018328 | GO:0070735 | known on 1 PTHR45870:SF3 homolog(s) at baseline |
+| homolog_leakage | WARN | T96060018328 | GO:0070735 | known on 1 PTHR45870:SF3 homolog(s) (12 in the family) at baseline, all species checked |
 | prior_prediction | WARN | T96060018330 | GO:0004835 | predicted before cutoff by IEA |
-| homolog_leakage | WARN | T96060018330 | GO:0004835 | known on 2 PTHR46570:SF1 homolog(s) at baseline |
+| homolog_leakage | WARN | T96060018330 | GO:0004835 | known on 2 PTHR46570:SF1 homolog(s) (2 in the family) at baseline, all species checked |
 | reference_recency | WARN | T96060018330 | GO:0004835 | rawsci:claude-opus-5-5: PMID:25908662 published 2015-05-15, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060018330 | GO:0004835 | rawsci:gpt-6.2-sol: PMID:25908662 published 2015-05-15, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060018330 | GO:0004835 | rawsci:gemini-4-neon: PMID:25908662 published 2015-05-15, before model cutoff 2026-03-01 |
@@ -3831,7 +3537,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T96060018421 | GO:0043565 | rawsci:gemini-4-neon: PMID:23332764 published 2013-01-17, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060018421 | GO:0043565 | peptalk:claude-opus-5-5: PMID:23332764 published 2013-01-17, before model cutoff 2026-06-01 |
 | present_in_current | FAIL | T96060018429 | GO:0003723 | term not on this protein in current release |
-| homolog_leakage | WARN | T96060018429 | GO:0004843 | known on 5 PTHR24006:SF651 homolog(s) at baseline |
+| homolog_leakage | WARN | T96060018429 | GO:0004843 | known on 5 PTHR24006:SF651 homolog(s) (49 in the family) at baseline, all species checked |
 | reference_recency | WARN | T96060018429 | GO:0004843 | rawsci:claude-opus-5-5: PMID:17109758 published 2006-11-16, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060018429 | GO:0004843 | rawsci:gpt-6.2-sol: PMID:17109758 published 2006-11-16, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060018429 | GO:0004843 | rawsci:gemini-4-neon: PMID:17109758 published 2006-11-16, before model cutoff 2026-03-01 |
@@ -3841,7 +3547,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T96060018443 | GO:0003723 | rawsci:gpt-6.2-sol: PMID:17109758 published 2006-11-16, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060018443 | GO:0003723 | rawsci:gemini-4-neon: PMID:17109758 published 2006-11-16, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060018443 | GO:0003723 | peptalk:claude-opus-5-5: PMID:17109758 published 2006-11-16, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T96060018443 | GO:0004843 | known on 5 PTHR24006:SF651 homolog(s) at baseline |
+| homolog_leakage | WARN | T96060018443 | GO:0004843 | known on 5 PTHR24006:SF651 homolog(s) (49 in the family) at baseline, all species checked |
 | reference_recency | WARN | T96060018443 | GO:0004843 | rawsci:claude-opus-5-5: PMID:10936051 published 2000-08-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060018443 | GO:0004843 | rawsci:gpt-6.2-sol: PMID:10936051 published 2000-08-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060018443 | GO:0004843 | rawsci:gemini-4-neon: PMID:10936051 published 2000-08-01, before model cutoff 2026-03-01 |
@@ -3872,7 +3578,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T96060018852 | GO:0042802 | rawsci:gpt-6.2-sol: PMID:26228159 published 2015-07-31, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060018852 | GO:0042802 | rawsci:gemini-4-neon: PMID:26228159 published 2015-07-31, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T96060018852 | GO:0042802 | peptalk:claude-opus-5-5: PMID:26228159 published 2015-07-31, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T96060019073 | GO:0005515 | known on 1 PTHR45938:SF7 homolog(s) at baseline |
+| homolog_leakage | WARN | T96060019073 | GO:0005515 | known on 1 PTHR45938:SF7 homolog(s) (3 in the family) at baseline, all species checked |
 | reference_recency | WARN | T96060019073 | GO:0005515 | rawsci:claude-opus-5-5: PMID:18596030 published 2008-08-29, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060019073 | GO:0005515 | rawsci:gpt-6.2-sol: PMID:18596030 published 2008-08-29, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T96060019073 | GO:0005515 | rawsci:gemini-4-neon: PMID:18596030 published 2008-08-29, before model cutoff 2026-03-01 |
@@ -3928,12 +3634,12 @@ Generated 2026-11-28.
 | reference_recency | WARN | T992870000225 | GO:0001216 | rawsci:gemini-4-neon: PMID:9068635 published 1997-03-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T992870000225 | GO:0001216 | peptalk:claude-opus-5-5: PMID:9068635 published 1997-03-01, before model cutoff 2026-06-01 |
 | review_agreement | WARN | T992870000449 | GO:0005515 | review contests the target (REMOVE) |
-| homolog_leakage | WARN | T992870000449 | GO:0005515 | known on 1 PTHR15184:SF81 homolog(s) at baseline |
+| homolog_leakage | WARN | T992870000449 | GO:0005515 | known on 1 PTHR15184:SF81 homolog(s) (12 in the family) at baseline, all species checked |
 | reference_recency | WARN | T992870000449 | GO:0005515 | rawsci:claude-opus-5-5: PMID:20421493 published 2010-05-11, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T992870000449 | GO:0005515 | rawsci:gpt-6.2-sol: PMID:20421493 published 2010-05-11, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T992870000449 | GO:0005515 | rawsci:gemini-4-neon: PMID:20421493 published 2010-05-11, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T992870000449 | GO:0005515 | peptalk:claude-opus-5-5: PMID:20421493 published 2010-05-11, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T992870000449 | GO:0042802 | known on 1 PTHR15184:SF81 homolog(s) at baseline |
+| homolog_leakage | WARN | T992870000449 | GO:0042802 | known on 1 PTHR15184:SF81 homolog(s) (1 in the family) at baseline, all species checked |
 | reference_recency | WARN | T992870000449 | GO:0042802 | rawsci:claude-opus-5-5: PMID:21278755 published 2011-03-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T992870000449 | GO:0042802 | rawsci:gpt-6.2-sol: PMID:21278755 published 2011-03-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T992870000449 | GO:0042802 | rawsci:gemini-4-neon: PMID:21278755 published 2011-03-01, before model cutoff 2026-03-01 |
@@ -3970,7 +3676,7 @@ Generated 2026-11-28.
 | reference_recency | WARN | T992870000685 | GO:0001216 | rawsci:gpt-6.2-sol: PMID:22149171 published 2012-01-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T992870000685 | GO:0001216 | rawsci:gemini-4-neon: PMID:22149171 published 2012-01-01, before model cutoff 2026-03-01 |
 | reference_recency | WARN | T992870000685 | GO:0001216 | peptalk:claude-opus-5-5: PMID:22149171 published 2012-01-01, before model cutoff 2026-06-01 |
-| homolog_leakage | WARN | T992870000828 | GO:0042802 | known on 1 PTHR43394:SF1 homolog(s) at baseline |
+| homolog_leakage | WARN | T992870000828 | GO:0042802 | known on 1 PTHR43394:SF1 homolog(s) (4 in the family) at baseline, all species checked |
 | reference_recency | WARN | T992870000828 | GO:0042802 | rawsci:claude-opus-5-5: PMID:18024585 published 2007-11-27, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T992870000828 | GO:0042802 | rawsci:gpt-6.2-sol: PMID:18024585 published 2007-11-27, before model cutoff 2026-06-01 |
 | reference_recency | WARN | T992870000828 | GO:0042802 | rawsci:gemini-4-neon: PMID:18024585 published 2007-11-27, before model cutoff 2026-03-01 |
@@ -4029,7 +3735,7 @@ Generated 2026-11-28.
 
 ## Sources
 
-- baseline_gaf: http://ftp.ebi.ac.uk/pub/databases/GO/goa/old/UNIPROT/goa_uniprot_all.gaf.163.gz (release UniProt-GOA 163 (2017-02-13 16:27), sha256 4d2d1e737eb08359573011d72f5fec8446282c41a705c903118158ac83d6a525)
+- baseline_gaf: http://ftp.ebi.ac.uk/pub/databases/GO/goa/old/UNIPROT/goa_uniprot_all.gaf.162.gz (release UniProt-GOA 162 (2017-01-16 15:33), sha256 02ffe0af8f51c1614347bbd47ecd2b7568b4996bf96e049173665f17a8e34d6c)
 - current_gaf: http://ftp.ebi.ac.uk/pub/databases/GO/goa/old/UNIPROT/goa_uniprot_all.gaf.172.gz (release UniProt-GOA 172 (2017-11-21 16:12), sha256 88d8feb87785007bc09a06fb95f194669317bc08ceae6e4a14aef069c3f41adc)
 - current_ontology: https://release.geneontology.org/2017-12-01/ontology/go-basic.obo (release 2017-12-01, sha256 0eebb1db9f477b98b895ffb502a2523ea71a3cbcb47de11c876ad811e4f1c0b8)
 - panther_subfamilies: https://rest.uniprot.org/uniprotkb/stream (release 2026_04, sha256 n/a)
@@ -4056,3 +3762,5 @@ Generated 2026-11-28.
 - cafa3:Target files/target.85962.fasta: https://figshare.com/articles/dataset/Supplementary_data/8135393/3 (release , sha256 38212771a2dfc310825fdf3c2e755f0bbe9f7f38dbefd28d4caff346ebbfc98c)
 - cafa3:Target files/target.9606.fasta: https://figshare.com/articles/dataset/Supplementary_data/8135393/3 (release , sha256 f25c3a507caca9b56a7a459a1f73456d489bbaea0fc9fde253130ddf20848696)
 - cafa3:Target files/target.99287.fasta: https://figshare.com/articles/dataset/Supplementary_data/8135393/3 (release , sha256 9c3e4cab2f78d16da3781b28bc07de2c0eb7bdcc083aecc1d515fd2e1e7a23d4)
+- gene2pubmed: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/elink.fcgi (release , sha256 n/a)
+- unisave: https://rest.uniprot.org/unisave (release , sha256 n/a)

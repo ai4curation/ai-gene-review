@@ -196,7 +196,9 @@ def main(archive: Path, out: Path) -> None:
                 "length": len(sequence),
                 "accession": accession,
                 "mapping": how,
-                "groundtruth_leaf_terms": sorted(terms.get(target, [])),
+                # CAFA3 repeats a DROME row once per FlyBase polypeptide of the gene; keep each term once.
+                "groundtruth_leaf_terms": sorted(set(terms.get(target, []))),
+                "groundtruth_duplicate_rows": len(terms.get(target, [])) - len(set(terms.get(target, []))),
             }
         )
         time.sleep(0.1)

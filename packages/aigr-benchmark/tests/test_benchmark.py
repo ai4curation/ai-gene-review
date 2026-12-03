@@ -9,6 +9,7 @@ from __future__ import annotations
 import json
 import random
 from pathlib import Path
+from typing import Any
 
 import pytest
 import yaml
@@ -21,10 +22,9 @@ from aigr_benchmark.build import (
     make_item,
     review_targets,
 )
+from aigr_benchmark import knowledge
 from aigr_benchmark.checks import (
     Context,
-    difficulty,
-    grading_results,
     homolog_leakage,
     knowledge_category,
     near_duplicate,
@@ -190,7 +190,10 @@ def test_prior_prediction_homolog_and_difficulty(ctx: Context) -> None:
     assert prior_prediction(ctx, "UniProtKB:P3", "GO:0004713")["status"] == "WARN"
     assert homolog_leakage(ctx, "UniProtKB:P5", "GO:0106310")["status"] == "WARN"
     assert homolog_leakage(ctx, "UniProtKB:P1", "GO:0106310")["status"] == "PASS"
-    assert difficulty(grading_results(ctx, "UniProtKB:P3", "GO:0004713")) == "EASY"
+    target = {"term": {"id": "GO:0004713"}, "aspect": "F"}
+    knowledge.measure_target(ctx, "UniProtKB:P3", target, SPEC)
+    assert target["difficulty"] == "EASY"
+    assert target["difficulty_basis"] == ["E1 predicted on the protein: IBA GO:0004713 (EXACT)"]
 
 
 def test_near_duplicate_uses_lin(ctx: Context) -> None:
@@ -282,6 +285,7 @@ def build_items(ctx: Context, tmp_path: Path) -> list[dict]:
             }
         )
         items.append(item)
+    knowledge.measure_items(ctx, SPEC, items, literature=False, uniprot=False)
     add_decoys(ctx, SPEC, items, rng)
     return items
 
@@ -798,3 +802,358 @@ def test_cli_entry_point_help() -> None:
     assert result.exit_code == 0
     for command in ("build", "check", "export", "import", "score", "validate"):
         assert command in result.output
+
+
+# --- prior-knowledge measures ------------------------------------------------
+
+
+@pytest.mark.parametrize(
+    "rows,target,group,relation",
+    [
+        ([("GO:0004713", "IBA")], "GO:0004713", "iba", "EXACT"),
+        ([("GO:0106310", "IEA")], "GO:0004672", "iea", "DESCENDANT"),
+        ([("GO:0004672", "ISO")], "GO:0106310", "iss", "ANCESTOR"),
+        ([("GO:0003674", "IEA")], "GO:0106310", "iea", "NONE"),  # a root is not an ancestor match
+        ([("GO:0000001", "IEA")], "GO:0004672", "iea", "DESCENDANT"),  # obsolete id resolved
+    ],
+)
+def test_predicted_relations(
+    ctx: Context, rows: list, target: str, group: str, relation: str
+) -> None:
+    ctx.baseline["UniProtKB:Q1"] = [gaf("UniProtKB:Q1", t, code) for t, code in rows]
+    measure = knowledge.predicted(ctx, "UniProtKB:Q1", target)
+    assert measure[group]["relation"] == relation
+    assert measure["best"]["relation"] == relation
+    others = {"iba", "iea", "iss"} - {group}
+    assert all(measure[g] == {"relation": "NONE"} for g in others)
+
+
+def test_experimental_measure_and_legacy_label(ctx: Context) -> None:
+    measure = knowledge.experimental(ctx, "UniProtKB:P1", "GO:0106310", "F")
+    assert measure["n_terms_same_aspect"] == 1
+    assert measure["n_terms_other_aspects"] == 0
+    assert measure["closest_term"]["id"] == "GO:0004672"
+    assert measure["closest_relation"] == "ANCESTOR"
+    assert knowledge.cafa_knowledge_category(measure) == "PARTIAL_KNOWLEDGE"
+    # P6 knows only a CC term: LIMITED for an MF target
+    p6 = knowledge.experimental(ctx, "UniProtKB:P6", "GO:0004672", "F")
+    assert (p6["n_terms_same_aspect"], p6["n_terms_other_aspects"]) == (0, 1)
+    assert "closest_term" not in p6
+
+
+def cross_species_context(ctx: Context) -> Context:
+    """P5 (human) with a mouse homolog in its subfamily and a fly one elsewhere in the family."""
+    ctx.subfamily = {
+        "UniProtKB:P5": "PTHR1:SF1",
+        "UniProtKB:M1": "PTHR1:SF1",
+        "UniProtKB:F1": "PTHR1:SF9",
+    }
+    ctx.taxa = {
+        "UniProtKB:P5": "NCBITaxon:9606",
+        "UniProtKB:M1": "NCBITaxon:10090",
+        "UniProtKB:F1": "NCBITaxon:7227",
+    }
+    ctx.baseline["UniProtKB:F1"] = [gaf("UniProtKB:F1", "GO:0106310", "IMP")]
+    ctx._families.clear()
+    return ctx
+
+
+def test_homolog_measure_reads_other_species_and_the_family(ctx: Context) -> None:
+    ctx = cross_species_context(ctx)
+    family = knowledge.homolog(ctx, "UniProtKB:P5", "GO:0106310")
+    assert family["level"] == "FAMILY"
+    assert family["closest_homolog"] == "UniProtKB:F1"
+    assert family["closest_homolog_taxon"] == "NCBITaxon:7227"
+    assert (family["n_subfamily_members"], family["n_family_members"]) == (1, 2)
+    ctx.baseline["UniProtKB:M1"] = [gaf("UniProtKB:M1", "GO:0106310", "IDA")]
+    sub = knowledge.homolog(ctx, "UniProtKB:P5", "GO:0106310")
+    assert sub["level"] == "SUBFAMILY"
+    assert sub["closest_homolog"] == "UniProtKB:M1"
+    assert sub["n_family_homologs_with_term"] == 2
+    assert homolog_leakage(ctx, "UniProtKB:P5", "GO:0106310")["status"] == "WARN"
+    assert knowledge.homolog(ctx, "UniProtKB:P5", "GO:0004713")["level"] == "NONE"
+
+
+def test_difficulty_rules_from_measures(ctx: Context) -> None:
+    ctx = cross_species_context(ctx)
+    target = {"term": {"id": "GO:0106310"}, "aspect": "F"}
+    knowledge.measure_target(ctx, "UniProtKB:P5", target, SPEC)
+    assert target["difficulty"] == "MEDIUM"
+    assert target["difficulty_basis"] == ["M3 family homolog UniProtKB:F1"]
+    assert target["cafa_knowledge_category"] == "NO_KNOWLEDGE"
+
+
+def test_homolog_index_maps_model_organism_ids(tmp_path: Path) -> None:
+    from aigr_benchmark.sources import HOMOLOG_SOURCES, HomologIndex, Member
+
+    mouse = HOMOLOG_SOURCES["NCBITaxon:10090"]
+    index = HomologIndex("2025-06-01", tmp_path, "NCBITaxon:9606", [mouse])
+    row = gaf("UniProtKB:X", "GO:0106310", "IDA")
+    mgi_row = Annotation(**{**row.__dict__, "protein": "MGI:MGI:87986"})
+    index.loaded["NCBITaxon:10090"] = (mouse, tmp_path / "mgi.gaf.gz", "u", False)
+    index._rows["NCBITaxon:10090"] = {"MGI:MGI:87986": [mgi_row]}
+    member = Member("UniProtKB:P31750", "NCBITaxon:10090", "PTHR1:SF1", (("xref_mgi", "MGI:87986"),))
+    assert index.rows(member) == [mgi_row]
+    assert index.covered == {"NCBITaxon:9606", "NCBITaxon:10090"}
+    other = Member("UniProtKB:Z", "NCBITaxon:7227", "PTHR1:SF1")
+    index.families["PTHR1"] = [member, other]
+    assert index.members("PTHR1") == [member]  # fly not read, so not counted
+
+
+def test_text_measure_and_literature(ctx: Context) -> None:
+    target = {"term": {"id": "GO:0004672", "label": "protein kinase activity"}, "reference_date": "2025-09-01"}
+    entry = "CC   -!- FUNCTION: Has protein kinase\nCC       activity.\n"
+    measure = knowledge.text(entry, target, "2025-06-01", "P1", None)
+    assert measure == {"entry_available": True, "in_current_go_lines": False, "label_in_current_text": True}
+    lit = knowledge.target_literature(target, SPEC)
+    assert lit["before_baseline"] is False
+    assert lit["cutoffs"] == [{"predictor": "peptalk:m1", "cutoff": "2025-01-01", "before_cutoff": False}]
+
+
+def test_strata_filters_and_counts(ctx: Context, tmp_path: Path) -> None:
+    benchmark = toy_benchmark(ctx, tmp_path)
+    dark: dict[str, Any] = {
+        "name": "dark",
+        "conditions": [
+            {"measure": "target.prior_knowledge.experimental.n_terms_same_aspect", "operator": "EQUALS", "value": "0"},
+            {"measure": "target.prior_knowledge.predicted.iba.relation", "operator": "EQUALS", "value": "NONE"},
+        ],
+    }
+    benchmark["spec"] = {**SPEC, "strata": [dark], "stratify_by": ["target.difficulty", "target.cafa_knowledge_category"]}
+    members = {
+        i["protein"]
+        for i in benchmark["items"]
+        for t in i["target_annotations"]
+        if knowledge.in_stratum(dark, t, i)
+    }
+    # P3 had an IBA and P1 experimental MF; P5 and P6 knew nothing themselves
+    assert members == {"UniProtKB:P5", "UniProtKB:P6"}
+    counts = {(r["dimension"], r["value"]): r["count"] for r in knowledge.stratum_counts(benchmark)}
+    assert counts[("stratum:dark", "in")] == 2
+    assert counts[("target.cafa_knowledge_category", "LIMITED_KNOWLEDGE")] == 1
+    report = run_checks(benchmark, ctx, tmp_path, uniprot=False)
+    assert validate_schema(report, "CheckReport") == []
+    from aigr_benchmark.build import filter_items
+
+    # ... but both have a same-subfamily homolog that did
+    no_close_homolog = {"measure": "target.prior_knowledge.homolog.level", "operator": "NOT_IN", "values": ["SUBFAMILY"]}
+    spec = {**SPEC, "target_filters": [*dark["conditions"], no_close_homolog]}
+    assert filter_items(spec, benchmark["items"]) == []
+    kept = filter_items({**SPEC, "target_filters": dark["conditions"]}, benchmark["items"])
+    assert [i["protein"] for i in kept] == ["UniProtKB:P5", "UniProtKB:P6"]
+
+
+def test_per_predictor_paths_need_a_predictor() -> None:
+    target = {"prior_knowledge": {"literature": {"cutoffs": [{"predictor": "m", "before_cutoff": False}]}}}
+    path = "target.prior_knowledge.literature.cutoffs.before_cutoff"
+    with pytest.raises(ValueError, match="name a predictor"):
+        knowledge.resolve(path, target, {})
+    assert knowledge.resolve(path, target, {}, "other") is None
+    cond = {"measure": path, "operator": "EQUALS", "value": "false", "predictor": "m"}
+    assert knowledge.holds(cond, target, {})
+
+
+def test_check_warns_on_stale_measures(ctx: Context, tmp_path: Path) -> None:
+    benchmark = toy_benchmark(ctx, tmp_path)
+    report = run_checks(benchmark, ctx, tmp_path, uniprot=False)
+    assert {r["status"] for r in report["results"] if r["check"] == "prior_knowledge"} == {"PASS"}
+    target = benchmark["items"][0]["target_annotations"][0]
+    target["prior_knowledge"]["predicted"]["best"] = {"relation": "EXACT"}
+    target["difficulty"] = "HARD" if target.get("difficulty") != "HARD" else "EASY"
+    report = run_checks(benchmark, ctx, tmp_path, uniprot=False)
+    flagged = {r["check"] for r in report["results"] if r["status"] == "WARN"}
+    assert {"prior_knowledge", "difficulty"} <= flagged
+
+
+def test_score_breaks_down_by_stratum(ctx: Context, tmp_path: Path) -> None:
+    benchmark = toy_benchmark(ctx, tmp_path)
+    benchmark["spec"] = {**SPEC, "stratify_by": ["target.difficulty", "target.prior_knowledge.literature.cutoffs.before_cutoff"]}
+    answers = {
+        ("blind", "peptalk:m1", i["id"], t["term"]["id"]): "yes"
+        for i in benchmark["items"]
+        for t in i["target_annotations"]
+    }
+    report = score(benchmark, answers, [])
+    assert validate_schema(report, "ScoreReport") == []
+    rows = report["stratum_scores"]
+    by_difficulty = {r["stratum_value"]: r["n_yes"] for r in rows if r["stratum"] == "target.difficulty" and r["role"] == "TARGET"}
+    targets = [t for i in benchmark["items"] for t in i["target_annotations"] if not t.get("negated")]
+    assert sum(by_difficulty.values()) == len(targets)
+    # every toy target is undated, so its cutoff comparison is unknown for the scored predictor
+    cutoff_rows = [r for r in rows if r["stratum"].endswith("before_cutoff")]
+    assert {r["stratum_value"] for r in cutoff_rows} == {"unknown"}
+    # overall scores are untouched by the breakdown
+    assert sum(r["n"] for r in report["condition_scores"] if r["role"] == "TARGET") == len(targets)
+
+
+def test_probe_import_and_exposure(ctx: Context, tmp_path: Path) -> None:
+    from aigr_benchmark.importers.probes import peptalk_function_probes
+
+    benchmark = toy_benchmark(ctx, tmp_path)
+    item = benchmark["items"][0]
+    item["protein_name"] = "Serine kinase P1"
+    records = [
+        (tmp_path / "f.jsonl", {"id": "probe-1", "task": "function", "condition": control, "model": "m1",
+                                "context": "blind", "uid": control,
+                                "answer": {"protein_name": name, "recognised": control == "real"}})
+        for control, name in (("real", "Serine kinase P1"), ("shuffled", "Uncharacterized protein"))
+    ]
+    probes = peptalk_function_probes(benchmark, records, {"probe-1": item["id"]})
+    assert validate_schema({"probes": probes}, "ProbeSet") == []
+    assert [p["identity_recall"] for p in probes] == ["EXACT", "NONE"]
+    knowledge.measure_items(ctx, SPEC, benchmark["items"], literature=False, uniprot=False, probes=probes)
+    exposure = item["prior_knowledge"]["exposure"]
+    assert exposure == [
+        {"predictor": "peptalk:m1", "model": "m1", "condition": "blind", "identity_recall": "EXACT",
+         "recognised": True, "answered_name": "Serine kinase P1", "shuffled_identity_recall": "NONE",
+         "source": "f.jsonl uid real"}
+    ]
+    assert validate_schema(benchmark, "Benchmark") == []
+    assert knowledge.resolve(
+        "item.prior_knowledge.exposure.identity_recall", item["target_annotations"][0], item, "peptalk:m1"
+    ) == "EXACT"
+
+
+def test_import_peptalk_function_cli(ctx: Context, tmp_path: Path) -> None:
+    benchmark = toy_benchmark(ctx, tmp_path)
+    bench_path = tmp_path / "toy.yaml"
+    bench_path.write_text(yaml.safe_dump(benchmark, sort_keys=False))
+    from aigr_benchmark.predictions import fasta_id
+
+    item = benchmark["items"][0]
+    record = {"id": fasta_id(item), "task": "function", "condition": "real", "model": "m1",
+              "context": "blind", "answer": {"protein_name": "nothing like it"}}
+    runs = tmp_path / "function.jsonl"
+    runs.write_text(json.dumps(record) + "\n")
+    out = tmp_path / "probes.jsonl"
+    result = CliRunner().invoke(
+        benchmark_app, ["import", str(bench_path), str(runs), "--from", "peptalk-function", "-o", str(out)]
+    )
+    assert result.exit_code == 0, result.output
+    result = CliRunner().invoke(benchmark_app, ["validate", str(out), "--class", "ProbeSet"])
+    assert result.exit_code == 0, result.output
+    assert json.loads(out.read_text().splitlines()[0])["identity_recall"] == "NONE"
+
+
+def test_build_with_target_filters(ctx: Context, tmp_path: Path, monkeypatch) -> None:
+    import aigr_benchmark.build as build
+    import aigr_benchmark.knowledge as knowledge_module
+
+    monkeypatch.setattr(build, "uniprot_records", lambda accessions, cache: {})
+    monkeypatch.setattr(build, "pubmed_dates", lambda pmids, cache: {})
+    monkeypatch.setattr(knowledge_module, "papers", lambda items, cache: ({}, {}, {}))
+    monkeypatch.setattr(knowledge_module, "uniprot_entry", lambda accession, cache: "")
+    spec = {
+        **SPEC,
+        "decoys_per_item": 0,
+        "target_filters": [
+            {"measure": "target.prior_knowledge.predicted.best.relation", "operator": "EQUALS", "value": "NONE"},
+            {"measure": "target.negated", "operator": "ABSENT"},
+        ],
+    }
+    benchmark = build.build_goa(spec, ctx, [], tmp_path, tmp_path)
+    proteins = sorted(i["protein"] for i in benchmark["items"])
+    # P3's target was predicted by IBA and P6's is a NOT target: both filtered out
+    assert proteins == ["UniProtKB:P1", "UniProtKB:P5"]
+    assert all(i["prior_knowledge"]["n_targets"] == len(i["target_annotations"]) for i in benchmark["items"])
+    assert validate_schema(benchmark, "Benchmark") == []
+
+
+def test_remeasure_keeps_exposure_unless_probes_are_given(ctx: Context, tmp_path: Path) -> None:
+    benchmark = toy_benchmark(ctx, tmp_path)
+    item = benchmark["items"][0]
+    record = {"item_id": item["id"], "predictor": "p", "condition": "blind", "identity_recall": "EXACT"}
+    knowledge.measure_items(ctx, SPEC, benchmark["items"], False, False, probes=[record])
+    assert item["prior_knowledge"]["exposure"][0]["identity_recall"] == "EXACT"
+    knowledge.measure_items(ctx, SPEC, benchmark["items"], False, False)
+    assert item["prior_knowledge"]["exposure"][0]["identity_recall"] == "EXACT"
+    knowledge.measure_items(ctx, SPEC, benchmark["items"], False, False, probes=[])
+    assert "exposure" not in item["prior_knowledge"]
+
+
+@pytest.mark.parametrize(
+    "path,message",
+    [
+        ("target.prior_knowledge.homolog.levle", "has no slot 'levle'"),
+        ("target.prior_knowledge.homolog", "ends at a HomologKnowledge"),
+        ("target.difficulty.x", "below a scalar"),
+        ("target.target_annotations", "has no slot"),
+        ("item.target_annotations.difficulty", "not keyed by predictor"),
+        ("protein.difficulty", "must start with"),
+    ],
+)
+def test_measure_paths_are_checked_against_the_schema(path: str, message: str) -> None:
+    with pytest.raises(ValueError, match=message):
+        knowledge.path_shape(path)
+    with pytest.raises(ValueError, match=message):
+        knowledge.check_spec_paths({**SPEC, "target_filters": [{"measure": path, "operator": "ABSENT"}]})
+
+
+def test_default_stratify_by_paths_are_valid() -> None:
+    knowledge.check_spec_paths(SPEC)
+    assert knowledge.per_predictor("item.prior_knowledge.exposure.identity_recall")
+
+
+def test_measures_share_no_nodes(ctx: Context, tmp_path: Path) -> None:
+    """A measured benchmark dumps without YAML anchors (no dict is shared between blocks)."""
+    assert "&id" not in yaml.safe_dump(toy_benchmark(ctx, tmp_path))
+
+
+def test_filtered_build_scans_sources_for_derived_counts(
+    ctx: Context, tmp_path: Path, monkeypatch
+) -> None:
+    """A filter on a count derived from text must fetch UniProt text while scanning."""
+    import aigr_benchmark.build as build
+    import aigr_benchmark.knowledge as knowledge_module
+
+    monkeypatch.setattr(build, "uniprot_records", lambda accessions, cache: {})
+    monkeypatch.setattr(build, "pubmed_dates", lambda pmids, cache: {})
+    monkeypatch.setattr(knowledge_module, "papers", lambda items, cache: ({}, {}, {}))
+    # every entry carries a DR GO line for every term, so every target is "in current GO lines"
+    monkeypatch.setattr(
+        knowledge_module,
+        "uniprot_entry",
+        lambda accession, cache: "".join(f"DR   GO; {t};\n" for t in ("GO:0106310", "GO:0004713", "GO:0004672")),
+    )
+    filters = [
+        {"measure": "item.prior_knowledge.n_targets_in_current_go_lines", "operator": "EQUALS", "value": "0"}
+    ]
+    spec = {**SPEC, "decoys_per_item": 0, "target_filters": filters}
+    assert knowledge.needs_block([f["measure"] for f in filters], "text")
+    benchmark = build.build_goa(spec, ctx, [], tmp_path, tmp_path)
+    assert benchmark["items"] == []
+
+
+def test_partial_remeasure_keeps_literature_and_text(ctx: Context, tmp_path: Path) -> None:
+    benchmark = toy_benchmark(ctx, tmp_path)
+    item = benchmark["items"][0]
+    target = item["target_annotations"][0]
+    item["prior_knowledge"]["literature"] = {"source": "s", "n_papers": 7}
+    target["prior_knowledge"]["text"] = {"entry_available": True, "in_current_go_lines": True}
+    knowledge.measure_items(ctx, SPEC, benchmark["items"], literature=False, uniprot=False)
+    assert item["prior_knowledge"]["literature"] == {"source": "s", "n_papers": 7}
+    assert target["prior_knowledge"]["text"]["in_current_go_lines"] is True
+    assert item["prior_knowledge"]["n_targets_in_current_go_lines"] == 1
+
+
+def test_filtered_build_raises_when_the_scan_skips_a_source(
+    ctx: Context, tmp_path: Path, monkeypatch
+) -> None:
+    """The post-finish assertion catches a scan that skipped a source a filter reads."""
+    import aigr_benchmark.build as build
+    import aigr_benchmark.knowledge as knowledge_module
+
+    monkeypatch.setattr(build, "uniprot_records", lambda accessions, cache: {})
+    monkeypatch.setattr(build, "pubmed_dates", lambda pmids, cache: {})
+    monkeypatch.setattr(build, "needs_block", lambda paths, block: False)  # a gating gap
+    monkeypatch.setattr(knowledge_module, "papers", lambda items, cache: ({}, {}, {}))
+    monkeypatch.setattr(
+        knowledge_module,
+        "uniprot_entry",
+        lambda accession, cache: "".join(f"DR   GO; {t};\n" for t in ("GO:0106310", "GO:0004713", "GO:0004672")),
+    )
+    filters = [
+        {"measure": "item.prior_knowledge.n_targets_in_current_go_lines", "operator": "EQUALS", "value": "0"}
+    ]
+    with pytest.raises(ValueError, match="fail them on the full measures"):
+        build.build_goa({**SPEC, "decoys_per_item": 0, "target_filters": filters}, ctx, [], tmp_path, tmp_path)

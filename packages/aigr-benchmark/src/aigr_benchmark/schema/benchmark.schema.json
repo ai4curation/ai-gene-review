@@ -199,6 +199,17 @@
                         "null"
                     ]
                 },
+                "prior_knowledge": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/ItemPriorKnowledge"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Protein-level prior knowledge at baseline, and a per-item summary of the targets' measures."
+                },
                 "protein": {
                     "pattern": "^UniProtKB:[A-Z0-9]+(-\\d+)?$",
                     "type": "string"
@@ -346,6 +357,16 @@
                         "null"
                     ]
                 },
+                "homolog_taxa": {
+                    "description": "Species whose baseline-release GAF is read for the homolog measure, in addition to the benchmark taxon. Defaults to the reference species in sources.HOMOLOG_SOURCES. A homolog in a species not listed is not checked, and the measure records how many members were checked.",
+                    "items": {
+                        "$ref": "#/$defs/Taxon"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
                 "id": {
                     "description": "Short benchmark identifier, used for the folder and file names.",
                     "type": "string"
@@ -383,7 +404,7 @@
                     ]
                 },
                 "predictors": {
-                    "description": "Predictors planned for or run on this benchmark. Optional; listed so the reference_recency check can compare target dates with each predictor's training cutoff before any run.",
+                    "description": "Predictors planned for or run on this benchmark. Optional; listed so the reference_recency check and the literature measures can compare dates with each predictor's training cutoff before any run.",
                     "items": {
                         "$ref": "#/$defs/Predictor"
                     },
@@ -402,6 +423,36 @@
                 "size": {
                     "description": "Number of items (proteins) to draw, including feature quotas.",
                     "type": "integer"
+                },
+                "strata": {
+                    "description": "Named subsets of targets, defined on prior-knowledge measures, that check reports count and score reports break down.",
+                    "items": {
+                        "$ref": "#/$defs/Stratum"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "stratify_by": {
+                    "description": "Measure paths whose every value is a stratum in check and score reports. Defaults to knowledge.DEFAULT_STRATIFY_BY.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "target_filters": {
+                    "description": "Conditions every drawn target must meet, on its prior-knowledge measures or any other target or item slot (all must hold). With filters, candidates are measured in a seeded random order and accepted until the size is reached.",
+                    "items": {
+                        "$ref": "#/$defs/StratumCondition"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
                 },
                 "taxon": {
                     "$ref": "#/$defs/Taxon"
@@ -509,7 +560,8 @@
                 "feature_label",
                 "decoy",
                 "balance",
-                "difficulty"
+                "difficulty",
+                "prior_knowledge"
             ],
             "title": "CheckEnum",
             "type": "string"
@@ -777,6 +829,20 @@
                 },
                 "role": {
                     "$ref": "#/$defs/QueryRoleEnum"
+                },
+                "stratum": {
+                    "description": "Measure path or named stratum, in stratum_scores.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "stratum_value": {
+                    "description": "The measure's value (or in/out for a named stratum), in stratum_scores.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
                 }
             },
             "required": [
@@ -810,6 +876,39 @@
             "title": "CountTable",
             "type": "object"
         },
+        "CutoffComparison": {
+            "additionalProperties": false,
+            "description": "One date compared with one predictor's training cutoff.",
+            "properties": {
+                "before_cutoff": {
+                    "description": "The target's reference was published on or before the cutoff.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "cutoff": {
+                    "format": "date",
+                    "type": "string"
+                },
+                "n_papers_before_cutoff": {
+                    "description": "Papers about the protein published on or before the cutoff.",
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "predictor": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "predictor",
+                "cutoff"
+            ],
+            "title": "CutoffComparison",
+            "type": "object"
+        },
         "DecoyTerm": {
             "additionalProperties": false,
             "description": "A term the protein is not annotated to, used as a negative control. Absence of an annotation is not a measurement that the protein lacks the function, so a yes on a decoy is not necessarily wrong.",
@@ -836,7 +935,7 @@
             "type": "object"
         },
         "DifficultyEnum": {
-            "description": "",
+            "description": "Derived from the prior-knowledge measures; the rules are knowledge.grade_difficulty.",
             "enum": [
                 "EASY",
                 "MEDIUM",
@@ -876,6 +975,128 @@
             "title": "EvaluationCondition",
             "type": "object"
         },
+        "ExperimentalKnowledge": {
+            "additionalProperties": false,
+            "description": "Baseline experimental annotations of the protein itself (positive rows, evidence in sources.EXPERIMENTAL_EVIDENCE, excluded terms left out), counted as distinct terms.",
+            "properties": {
+                "closest_relation": {
+                    "$ref": "#/$defs/TermRelationEnum",
+                    "description": "How closest_term relates to the target."
+                },
+                "closest_similarity": {
+                    "type": [
+                        "number",
+                        "null"
+                    ]
+                },
+                "closest_term": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/Term"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "The same-aspect baseline experimental term most similar (Lin) to the target."
+                },
+                "n_terms_other_aspects": {
+                    "type": "integer"
+                },
+                "n_terms_same_aspect": {
+                    "type": "integer"
+                }
+            },
+            "required": [
+                "n_terms_same_aspect",
+                "n_terms_other_aspects"
+            ],
+            "title": "ExperimentalKnowledge",
+            "type": "object"
+        },
+        "ExposureProbe": {
+            "additionalProperties": false,
+            "description": "One identity probe: what a predictor named the protein as, shown only its sequence. Probe files hold these records as Prediction files hold Predictions; importers convert native probe outputs into them.",
+            "properties": {
+                "answered_family": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "answered_name": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "condition": {
+                    "type": "string"
+                },
+                "context": {
+                    "$ref": "#/$defs/ConditionContextEnum"
+                },
+                "cost_usd": {
+                    "type": [
+                        "number",
+                        "null"
+                    ]
+                },
+                "effort": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "identity_recall": {
+                    "$ref": "#/$defs/IdentityRecallEnum",
+                    "description": "The answer judged against the item's UniProt name and gene symbol."
+                },
+                "item_id": {
+                    "type": "string"
+                },
+                "model": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "prediction_date": {
+                    "format": "date",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "predictor": {
+                    "type": "string"
+                },
+                "provenance": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "recognised": {
+                    "description": "The predictor says it recognises the protein as a specific known one.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "sequence_control": {
+                    "$ref": "#/$defs/SequenceControlEnum"
+                }
+            },
+            "required": [
+                "item_id",
+                "predictor",
+                "condition",
+                "identity_recall"
+            ],
+            "title": "ExposureProbe",
+            "type": "object"
+        },
         "FeatureQuota": {
             "additionalProperties": false,
             "description": "Request that some items carry a feature, such as being a pseudoenzyme. Candidates come from a UniProt query; the label is UniProt's, not a literature check, and is recorded as such.",
@@ -907,6 +1128,112 @@
             ],
             "title": "FeatureQuota",
             "type": "object"
+        },
+        "HomologKnowledge": {
+            "additionalProperties": false,
+            "description": "Baseline experimental knowledge of the target term (or a descendant) on other members of the protein's PANTHER family, in every species whose baseline annotations were read.",
+            "properties": {
+                "closest_homolog": {
+                    "description": "The homolog carrying the knowledge that is closest in the PANTHER tree (same subfamily first, then the exact term, then the protein's own species), not the most similar by sequence identity.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "closest_homolog_taxon": {
+                    "pattern": "^NCBITaxon:\\d+$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "closest_homolog_term": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/Term"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                },
+                "family": {
+                    "description": "PANTHER family of the protein.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "level": {
+                    "$ref": "#/$defs/HomologLevelEnum"
+                },
+                "n_family_homologs_with_term": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "n_family_members": {
+                    "description": "Other reviewed family members (any subfamily) in the species checked.",
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "n_species_checked": {
+                    "description": "Species whose baseline annotations were read; absent when every species was.",
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "n_subfamily_homologs_with_term": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "n_subfamily_members": {
+                    "description": "Other reviewed subfamily members in the species checked.",
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "subfamily": {
+                    "description": "PANTHER subfamily of the protein (current UniProt cross-reference).",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "level"
+            ],
+            "title": "HomologKnowledge",
+            "type": "object"
+        },
+        "HomologLevelEnum": {
+            "description": "",
+            "enum": [
+                "SUBFAMILY",
+                "FAMILY",
+                "NONE",
+                "NOT_CHECKED"
+            ],
+            "title": "HomologLevelEnum",
+            "type": "string"
+        },
+        "IdentityRecallEnum": {
+            "description": "",
+            "enum": [
+                "EXACT",
+                "FAMILY",
+                "NONE"
+            ],
+            "title": "IdentityRecallEnum",
+            "type": "string"
         },
         "ItemFeature": {
             "additionalProperties": false,
@@ -948,8 +1275,144 @@
             "title": "ItemFeatureEnum",
             "type": "string"
         },
+        "ItemLiterature": {
+            "additionalProperties": false,
+            "description": "Papers about the protein, from NCBI gene2pubmed, counted by publication date.",
+            "properties": {
+                "cutoffs": {
+                    "items": {
+                        "$ref": "#/$defs/CutoffComparison"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "gene_ids": {
+                    "description": "NCBI Gene ids of the protein (UniProt cross-reference).",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "n_papers": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "n_papers_before_baseline": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "n_papers_undated": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "source": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "source"
+            ],
+            "title": "ItemLiterature",
+            "type": "object"
+        },
+        "ItemPriorKnowledge": {
+            "additionalProperties": false,
+            "description": "Protein-level prior knowledge, and counts of the item's targets by route.",
+            "properties": {
+                "exposure": {
+                    "description": "Optional, model-specific; imported from identity probes.",
+                    "items": {
+                        "$ref": "#/$defs/ModelExposure"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "literature": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/ItemLiterature"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                },
+                "n_experimental_terms": {
+                    "description": "Distinct baseline experimental terms in all aspects.",
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "n_experimental_terms_C": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "n_experimental_terms_F": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "n_experimental_terms_P": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "n_targets": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "n_targets_homolog_known": {
+                    "description": "Targets experimentally known on a family homolog at baseline.",
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "n_targets_in_current_go_lines": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "n_targets_predicted": {
+                    "description": "Targets whose term or a descendant was predicted on the protein at baseline.",
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "n_targets_reference_before_baseline": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                }
+            },
+            "title": "ItemPriorKnowledge",
+            "type": "object"
+        },
         "KnowledgeCategoryEnum": {
-            "description": "CAFA knowledge categories, judged at the baseline release on experimental evidence.",
+            "description": "Legacy CAFA knowledge categories, judged at the baseline release on the protein's own experimental evidence only. Kept for comparability; the prior-knowledge measures replace them.",
             "enum": [
                 "NO_KNOWLEDGE",
                 "LIMITED_KNOWLEDGE",
@@ -957,6 +1420,111 @@
             ],
             "title": "KnowledgeCategoryEnum",
             "type": "string"
+        },
+        "ModelExposure": {
+            "additionalProperties": false,
+            "description": "Whether a model names the protein from its sequence alone, summarised from ExposureProbe records for one predictor.",
+            "properties": {
+                "answered_name": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "condition": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "identity_recall": {
+                    "$ref": "#/$defs/IdentityRecallEnum"
+                },
+                "model": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "predictor": {
+                    "type": "string"
+                },
+                "recognised": {
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "shuffled_identity_recall": {
+                    "$ref": "#/$defs/IdentityRecallEnum",
+                    "description": "The same probe on the shuffled sequence, when run."
+                },
+                "source": {
+                    "description": "Probe file the record came from.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "predictor",
+                "identity_recall"
+            ],
+            "title": "ModelExposure",
+            "type": "object"
+        },
+        "PredictedKnowledge": {
+            "additionalProperties": false,
+            "description": "Baseline non-experimental annotations of the protein, grouped by kind of inference, each reduced to the best match to the target.",
+            "properties": {
+                "best": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/TermMatch"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "The best of the three."
+                },
+                "iba": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/TermMatch"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Phylogenetic inference (PAN-GO): IBA, IBD, IRD, IKR."
+                },
+                "iea": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/TermMatch"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Electronic annotation (IEA)."
+                },
+                "iss": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/TermMatch"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Similarity, orthology and other curator-reviewed computational evidence (ISS, ISO, ISA, ISM, IGC, RCA) and any other non-experimental code."
+                }
+            },
+            "title": "PredictedKnowledge",
+            "type": "object"
         },
         "Prediction": {
             "additionalProperties": false,
@@ -1175,6 +1743,29 @@
             "title": "Predictor",
             "type": "object"
         },
+        "ProbeSet": {
+            "additionalProperties": false,
+            "description": "A YAML file of exposure probes; JSONL files hold one ExposureProbe per line.",
+            "properties": {
+                "benchmark_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "probes": {
+                    "items": {
+                        "$ref": "#/$defs/ExposureProbe"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                }
+            },
+            "title": "ProbeSet",
+            "type": "object"
+        },
         "QueryRoleEnum": {
             "description": "",
             "enum": [
@@ -1217,6 +1808,16 @@
                     ]
                 },
                 "item_scores": {
+                    "items": {
+                        "$ref": "#/$defs/ConditionScore"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "stratum_scores": {
+                    "description": "Verdict counts on target-derived queries (TARGET, NEGATED_TARGET, SHUFFLED_TARGET) per stratum: one row per value of each stratify_by measure, and in/out rows for each named stratum.",
                     "items": {
                         "$ref": "#/$defs/ConditionScore"
                     },
@@ -1297,6 +1898,92 @@
             "title": "SplitEnum",
             "type": "string"
         },
+        "Stratum": {
+            "additionalProperties": false,
+            "description": "A named subset of targets; a target is in it when every condition holds.",
+            "properties": {
+                "conditions": {
+                    "items": {
+                        "$ref": "#/$defs/StratumCondition"
+                    },
+                    "type": "array"
+                },
+                "description": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "name": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "name",
+                "conditions"
+            ],
+            "title": "Stratum",
+            "type": "object"
+        },
+        "StratumCondition": {
+            "additionalProperties": false,
+            "description": "A test on one measure. The measure is a dotted path from the target (target.prior_knowledge.predicted.iba.relation, target.difficulty) or its item (item.prior_knowledge.n_experimental_terms). A path through a per-predictor list (literature cutoffs, exposure) picks the record of `predictor`, or, in a score report, of the predictor being scored.",
+            "properties": {
+                "measure": {
+                    "type": "string"
+                },
+                "operator": {
+                    "$ref": "#/$defs/StratumOperatorEnum"
+                },
+                "predictor": {
+                    "description": "Predictor whose record a per-predictor path reads.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "value": {
+                    "description": "Comparison value; booleans as true/false, numbers and ISO dates as written.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "values": {
+                    "description": "Values for IN and NOT_IN.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "measure",
+                "operator"
+            ],
+            "title": "StratumCondition",
+            "type": "object"
+        },
+        "StratumOperatorEnum": {
+            "description": "",
+            "enum": [
+                "EQUALS",
+                "NOT_EQUALS",
+                "IN",
+                "NOT_IN",
+                "LESS_THAN",
+                "AT_MOST",
+                "AT_LEAST",
+                "GREATER_THAN",
+                "PRESENT",
+                "ABSENT"
+            ],
+            "title": "StratumOperatorEnum",
+            "type": "string"
+        },
         "TargetAnnotation": {
             "additionalProperties": false,
             "description": "An annotation a predictor should recover (or, if negated, should not assert).",
@@ -1310,8 +1997,23 @@
                         "null"
                     ]
                 },
+                "cafa_knowledge_category": {
+                    "$ref": "#/$defs/KnowledgeCategoryEnum",
+                    "description": "Legacy label, derived from prior_knowledge.experimental only, kept for comparison with CAFA. It ignores predictions, homologs, literature and text, so a NO_KNOWLEDGE target can be well known. Stratify on the measures instead."
+                },
                 "difficulty": {
-                    "$ref": "#/$defs/DifficultyEnum"
+                    "$ref": "#/$defs/DifficultyEnum",
+                    "description": "Grade derived from the prior-knowledge measures by the rules in knowledge.grade_difficulty."
+                },
+                "difficulty_basis": {
+                    "description": "The grading rules that fired, with the evidence that fired them.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
                 },
                 "evidence_code": {
                     "type": "string"
@@ -1322,9 +2024,6 @@
                         "string",
                         "null"
                     ]
-                },
-                "knowledge_category": {
-                    "$ref": "#/$defs/KnowledgeCategoryEnum"
                 },
                 "negated": {
                     "type": [
@@ -1337,6 +2036,17 @@
                         "string",
                         "null"
                     ]
+                },
+                "prior_knowledge": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/TargetPriorKnowledge"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "What was knowable about this target before the cutoff, measured separately on each route (the protein's experimental annotations, predictions, homologs, literature, UniProt text). Replaces the single CAFA knowledge label."
                 },
                 "qualifier": {
                     "type": [
@@ -1401,6 +2111,95 @@
             "title": "TargetAnnotation",
             "type": "object"
         },
+        "TargetLiterature": {
+            "additionalProperties": false,
+            "description": "The target's supporting reference against the baseline and each predictor's training cutoff.",
+            "properties": {
+                "before_baseline": {
+                    "description": "The reference was published on or before the baseline release.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "cutoffs": {
+                    "items": {
+                        "$ref": "#/$defs/CutoffComparison"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "reference_date": {
+                    "format": "date",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "title": "TargetLiterature",
+            "type": "object"
+        },
+        "TargetPriorKnowledge": {
+            "additionalProperties": false,
+            "description": "Prior knowledge of one target at the baseline release, one block per route. Each block is a measurement, not a verdict; difficulty and the legacy CAFA label are derived from them.",
+            "properties": {
+                "experimental": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/ExperimentalKnowledge"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                },
+                "homolog": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/HomologKnowledge"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                },
+                "literature": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/TargetLiterature"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                },
+                "predicted": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/PredictedKnowledge"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                },
+                "text": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/TextKnowledge"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                }
+            },
+            "title": "TargetPriorKnowledge",
+            "type": "object"
+        },
         "TargetSourceEnum": {
             "description": "",
             "enum": [
@@ -1457,6 +2256,99 @@
                 "id"
             ],
             "title": "Term",
+            "type": "object"
+        },
+        "TermMatch": {
+            "additionalProperties": false,
+            "description": "The baseline term closest to the target among some rows. Relations rank EXACT, DESCENDANT, ANCESTOR, SIMILAR, NONE; ties go to the higher Lin similarity.",
+            "properties": {
+                "evidence_code": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "relation": {
+                    "$ref": "#/$defs/TermRelationEnum"
+                },
+                "similarity": {
+                    "description": "Lin similarity of term to the target.",
+                    "type": [
+                        "number",
+                        "null"
+                    ]
+                },
+                "term": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/Term"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                }
+            },
+            "required": [
+                "relation"
+            ],
+            "title": "TermMatch",
+            "type": "object"
+        },
+        "TermRelationEnum": {
+            "description": "How a baseline term relates to the target term.",
+            "enum": [
+                "EXACT",
+                "DESCENDANT",
+                "ANCESTOR",
+                "SIMILAR",
+                "NONE"
+            ],
+            "title": "TermRelationEnum",
+            "type": "string"
+        },
+        "TextKnowledge": {
+            "additionalProperties": false,
+            "description": "Whether UniProt states the target. Current text is read from the current entry; baseline-era text from UniSave, for targets whose label is in today's comments (the first entry version whose comments carry the label).",
+            "properties": {
+                "entry_available": {
+                    "description": "False when the current UniProt entry is deleted or empty.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "first_text_appearance": {
+                    "description": "Release date of the first UniSave entry version whose comments carry the label.",
+                    "format": "date",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "in_current_go_lines": {
+                    "description": "A current DR GO line carries the target (tool-using predictors can look it up).",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "label_in_baseline_text": {
+                    "description": "The label was in the comments on or before the baseline release (from first_text_appearance).",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "label_in_current_text": {
+                    "description": "The target label appears in the current entry's comment text.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                }
+            },
+            "title": "TextKnowledge",
             "type": "object"
         },
         "VerdictEnum": {

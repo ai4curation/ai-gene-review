@@ -81,24 +81,27 @@ def claims(items: Iterable[dict]) -> list[dict]:
     return out
 
 
-def read_prediction_set(path: Path) -> dict:
-    """Read a generic PredictionSet or one JSON Prediction per nonblank line."""
+def read_prediction_set(path: Path, key: str = "predictions") -> dict:
+    """Read a generic PredictionSet (or, with ``key="probes"``, a ProbeSet), or one JSON record per nonblank line."""
     if path.suffix == ".jsonl":
         return {
-            "predictions": [
+            key: [
                 json.loads(line)
                 for line in path.read_text().splitlines()
                 if line.strip()
             ]
         }
     data = load_yaml(path)
-    if not isinstance(data, dict) or not isinstance(data.get("predictions"), list):
-        raise ValueError("expected a PredictionSet with a predictions list")
+    if not isinstance(data, dict) or not isinstance(data.get(key), list):
+        kind = "PredictionSet" if key == "predictions" else "ProbeSet"
+        raise ValueError(f"expected a {kind} with a {key} list")
     return data
 
 
-def write_predictions(benchmark_id: str, predictions: list[dict], path: Path) -> None:
-    """Write predictions as JSONL (``.jsonl``) or as a PredictionSet YAML file."""
+def write_predictions(
+    benchmark_id: str, predictions: list[dict], path: Path, key: str = "predictions"
+) -> None:
+    """Write records as JSONL (``.jsonl``) or as a PredictionSet (or ProbeSet) YAML file."""
     path.parent.mkdir(parents=True, exist_ok=True)
     if path.suffix == ".jsonl":
         path.write_text(
@@ -107,7 +110,7 @@ def write_predictions(benchmark_id: str, predictions: list[dict], path: Path) ->
     else:
         path.write_text(
             yaml.safe_dump(
-                {"benchmark_id": benchmark_id, "predictions": predictions},
+                {"benchmark_id": benchmark_id, key: predictions},
                 sort_keys=False,
                 allow_unicode=True,
                 width=100,

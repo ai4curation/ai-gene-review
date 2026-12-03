@@ -2,7 +2,9 @@
 
 The targets are CAFA3's own final ground truth (leaf-only MFO terms of the 454
 no-knowledge proteins). The baseline is the UniProt-GOA release CAFA3 used as
-t0 (goa_uniprot_all release 163, February 2017); the "current" release is the
+t0: goa_uniprot_all release 162 (generated 2017-01-16), the newest release on
+the EBI FTP site on CAFA3's t0 of 2017-02-13 (release 163 was generated late
+on 2017-02-13 and posted on 2017-02-14). The "current" release is the
 one closest to CAFA3's t1 (release 172, November 2017). The aigr-benchmark
 builder cannot draw this (one taxon per spec, GO-release GAFs only, no imported
 target source: issues #7197, #7198, #7209), so this script assembles the
@@ -12,7 +14,12 @@ Context built from the archived GOA files.
 Usage::
 
     uv run python projects/CAFA3_LEAKAGE/scripts/cafa3_benchmark.py build
+    uv run python projects/CAFA3_LEAKAGE/scripts/cafa3_benchmark.py measure
     uv run python projects/CAFA3_LEAKAGE/scripts/cafa3_benchmark.py check
+
+``build`` draws the items and measures them; ``measure`` recomputes the
+prior-knowledge measures of the committed benchmark in place (with the
+identity probes in ``benchmarks/cafa3-mfo-nk/probes/``), without redrawing.
 """
 
 from __future__ import annotations
@@ -33,8 +40,11 @@ from aigr_benchmark.build import (
     attach_review,
     benchmark_shell,
     collapse_rows,
-    grade,
+    measure_sources,
+    merge_sources,
 )
+from aigr_benchmark.knowledge import measure_items
+from aigr_benchmark.predictions import read_prediction_set
 from aigr_benchmark.checks import Context, report_markdown, run_checks
 from aigr_benchmark.sources import (
     EXPERIMENTAL_EVIDENCE,
@@ -46,6 +56,7 @@ from aigr_benchmark.sources import (
     pubmed_dates,
     sha256,
     uniprot_records,
+    panther_assignment,
     uniprot_stream,
 )
 
@@ -54,9 +65,12 @@ PROJECT = ROOT / "projects/CAFA3_LEAKAGE"
 DATA = PROJECT / "data"
 BENCH_ID = "cafa3-mfo-nk"
 BENCH = ROOT / "benchmarks" / BENCH_ID
+PROBES = BENCH / "probes"
 CACHE = ROOT / ".cache/benchmark"
 CAFA_CACHE = CACHE / "cafa3"
-GOA_T0 = CAFA_CACHE / "goa_uniprot_all.163.filtered.gaf.gz"
+GOA_T0 = CAFA_CACHE / "goa_uniprot_all.162.filtered.gaf.gz"
+#: The release generated on t0 itself; not CAFA3's snapshot (see cafa3_analysis.py t0-snapshot).
+GOA_163 = CAFA_CACHE / "goa_uniprot_all.163.filtered.gaf.gz"
 GOA_T1 = CAFA_CACHE / "goa_uniprot_all.172.filtered.gaf.gz"
 ONTOLOGY_RELEASE = "2017-12-01"
 ONTOLOGY_URL = f"https://release.geneontology.org/{ONTOLOGY_RELEASE}/ontology/go-basic.obo"
@@ -132,11 +146,13 @@ def load_sequences() -> dict[str, str]:
     return out
 
 
-def panther_map(accessions: list[str]) -> tuple[dict[str, str], str]:
-    """Current PANTHER subfamily of each target, and of every reviewed member of its families.
+def panther_map(accessions: list[str]) -> tuple[dict[str, str], dict[str, str], str]:
+    """Current PANTHER assignment of each target and of every reviewed member of its families, any taxon.
 
-    UniProt cannot be queried by subfamily, so each family's reviewed members
-    are fetched with their subfamily cross-reference and kept when it matches.
+    Returns protein -> subfamily (or family, when UniProt gives no subfamily),
+    protein -> taxon, and the UniProt release. The family queries are the ones
+    the leakage analysis made; members of every subfamily are kept, so the
+    homolog measure can tell a subfamily homolog from one elsewhere in the family.
     """
     rows = []
     release = "unknown"
@@ -151,12 +167,12 @@ def panther_map(accessions: list[str]) -> tuple[dict[str, str], str]:
         rows += got
     targets = {}
     for row in rows:
-        subfamilies = [p for p in row.get("PANTHER", "").split(";") if ":SF" in p]
-        if subfamilies:
-            targets[f"UniProtKB:{row['Entry']}"] = subfamilies[0]
-    wanted = set(targets.values())
+        assignment = panther_assignment(row.get("PANTHER", ""))
+        if assignment:
+            targets[f"UniProtKB:{row['Entry']}"] = assignment
     subfamily = dict(targets)
-    for family in sorted({sf.split(":")[0] for sf in wanted}):
+    taxa: dict[str, str] = {}
+    for family in sorted({a.split(":")[0] for a in targets.values()}):
         members, _ = uniprot_stream(
             f"xref:panther-{family} AND reviewed:true",
             "accession,organism_id,xref_panther",
@@ -164,10 +180,12 @@ def panther_map(accessions: list[str]) -> tuple[dict[str, str], str]:
             f"cafa3-family-{family}",
         )
         for row in members:
-            for sf in row.get("PANTHER", "").split(";"):
-                if sf in wanted:
-                    subfamily[f"UniProtKB:{row['Entry']}"] = sf
-    return subfamily, release
+            assignment = panther_assignment(row.get("PANTHER", ""))
+            if assignment and assignment.split(":")[0] == family:
+                protein = f"UniProtKB:{row['Entry']}"
+                subfamily.setdefault(protein, assignment)
+                taxa[protein] = f"NCBITaxon:{row['Organism (ID)']}"
+    return subfamily, taxa, release
 
 
 def make_context(proteins: list[dict[str, Any]]) -> tuple[Context, list[dict[str, Any]]]:
@@ -176,7 +194,7 @@ def make_context(proteins: list[dict[str, Any]]) -> tuple[Context, list[dict[str
     ontology = Ontology.load(ontology_path())
     baseline_rows = list(iter_rows(GOA_T0, targets, experimental=True))
     current = by_protein(iter_rows(GOA_T1, targets, experimental=False))
-    subfamily, uniprot_release = panther_map(sorted(t.split(":")[1] for t in targets))
+    subfamily, taxa, uniprot_release = panther_map(sorted(t.split(":")[1] for t in targets))
     keep = targets | set(subfamily)
     experimental = defaultdict(set)
     for a in baseline_rows:
@@ -193,12 +211,13 @@ def make_context(proteins: list[dict[str, Any]]) -> tuple[Context, list[dict[str
         cutoff="2017-02-13",
         excluded_terms=ROOTS,
         cache=CACHE,
+        taxa=taxa,
     )
     sources = [
         {
             "name": "baseline_gaf",
             "url": (GOA_T0.with_name(GOA_T0.name + ".url")).read_text().strip(),
-            "release": f"UniProt-GOA 163 ({gaf_header_date(GOA_T0)})",
+            "release": f"UniProt-GOA 162 ({gaf_header_date(GOA_T0)})",
             "sha256": (GOA_T0.with_name(GOA_T0.name + ".source.sha256")).read_text().strip(),
             "query": "rows on the CAFA3 target taxa, plus experimental rows of every taxon "
             "(projects/CAFA3_LEAKAGE/scripts/stream_goa.sh); sha256 is of the full archived file",
@@ -297,8 +316,6 @@ def build() -> None:
                 targets.append(found[0])
             else:
                 targets.append(cafa_only_target(ctx, leaf))
-        for target in targets:
-            grade(ctx, protein, target)
         record = records.get(p["accession"], {})
         sequence = sequences[p["cafa3_id"]]
         item: dict[str, Any] = {
@@ -317,15 +334,12 @@ def build() -> None:
         if record.get("Sequence") == sequence:
             item["sequence_version"] = int(record["Sequence version"])
         item = {k: v for k, v in item.items() if v not in ("", None)}
-        graded = [t["difficulty"] for t in targets if "difficulty" in t]
-        if graded:
-            order = {"EASY": 0, "MEDIUM": 1, "HARD": 2}
-            item["difficulty"] = max(graded, key=order.__getitem__)
         attach_review(ROOT / "genes", item)
         items.append(item)
     add_reference_dates(items, CACHE)
+    measure_items(ctx, s, items, probes=probes())
     add_decoys(ctx, s, items, rng)
-    benchmark = benchmark_shell(s, sources, items)
+    benchmark = benchmark_shell(s, merge_sources(sources, measure_sources(ctx)), items)
     BENCH.mkdir(parents=True, exist_ok=True)
     (BENCH / f"{BENCH_ID}.yaml").write_text(
         yaml.safe_dump(benchmark, sort_keys=False, width=100, allow_unicode=True)
@@ -336,6 +350,27 @@ def build() -> None:
         f"{len(items)} items, {n_targets} targets ({cafa_only} without a matching t1 row); "
         f"unmapped CAFA3 ids: {unmapped}"
     )
+
+
+def probes() -> list[dict]:
+    """ExposureProbe records committed beside the benchmark."""
+    return [
+        p
+        for path in sorted(PROBES.glob("*.jsonl"))
+        for p in read_prediction_set(path, key="probes")["probes"]
+    ]
+
+
+@app.command()
+def measure() -> None:
+    """Recompute the prior-knowledge measures of the committed benchmark in place, without redrawing."""
+    path = BENCH / f"{BENCH_ID}.yaml"
+    benchmark = yaml.safe_load(path.read_text())
+    ctx, _ = make_context(load_proteins())
+    measure_items(ctx, benchmark["spec"], benchmark["items"], probes=probes())
+    benchmark["sources"] = merge_sources(benchmark["sources"], measure_sources(ctx))
+    path.write_text(yaml.safe_dump(benchmark, sort_keys=False, width=100, allow_unicode=True))
+    typer.echo(f"measured {sum(len(i['target_annotations']) for i in benchmark['items'])} targets")
 
 
 @app.command()
