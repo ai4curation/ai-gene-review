@@ -8,9 +8,14 @@ Reviewed as the orphan human SF27 member of PTHR10462.
   records that the common 276-residue product stops at a polymorphic stop codon
   that is rarely read through to a longer protein, and warns that the displayed
   short product could be pseudogene-derived.
+- PMID:19218399 classifies GLT6D1/GT6m7 among the human GT6 pseudogene
+  sequences, while PMID:19897590 supports transcript expression in gingiva,
+  leukocytes and testis but does not identify a retained catalytic reaction.
 - No human donor, acceptor, glycan product or Golgi localization evidence was
-  found in the seeded local record, so the glycosyltransferase, carbohydrate
-  process, Golgi and vesicle rows are left `UNDECIDED`.
+  found in the seeded local record or in these two papers. The root
+  glycosyltransferase and InterPro2GO catalytic rows are marked
+  `MARK_AS_OVER_ANNOTATED`, the Golgi row remains `UNDECIDED`, and the
+  root vesicle IBA is marked over-annotated because its sole seed is rat A3galt2.
 - The generic `GO:0016020` membrane row is retained because the sequence has a
   predicted transmembrane anchor and no more precise compartment is established.
 

@@ -18,9 +18,9 @@ alpha-1,3-glycosyltransferase family.
 - The `GO:0000166` nucleotide-binding row records UDP donor binding in the
   catalytic pocket and is treated as over-annotated rather than as a separate
   binding function.
-- The PTHR10462 vesicle IBA at `PTN000049004` remains unresolved for ABO:
-  Golgi and soluble forms are clear, but the single-root vesicle assertion was
-  not confirmed in the accessible human evidence.
+- The PTHR10462 vesicle IBA at `PTN000049004` overpropagates a single rat
+  A3galt2 seed at `PTN000049140` to the family root; Golgi and soluble forms
+  are clear, but the rat vesicle assertion is not a safe human ABO annotation.
 
 No production GO-CAM in `gocams/index.tsv` names `P16442`, and the family itself
 does not form a multi-part module.

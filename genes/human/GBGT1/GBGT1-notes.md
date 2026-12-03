@@ -22,6 +22,9 @@ Reviewed as the human GBGT1/Forssman branch of PTHR10462.
 - Generic GT6-domain process and hexosyltransferase mappings remain plausible
   but unsupported for the common human protein, so they are marked
   over-annotated rather than confidently deleted.
+- The PTHR10462 vesicle IBA at `PTN000049004` overpropagates a single rat
+  A3galt2 seed at `PTN000049140`, and the GBGT1-specific phylo extract places
+  that seed as a distant SF33 paralog of human GBGT1.
 
 No production GO-CAM in `gocams/index.tsv` names `Q8N5D6`, and GBGT1 is not part
 of a reusable two-step module reviewed in this PR.
