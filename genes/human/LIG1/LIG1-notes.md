@@ -37,17 +37,17 @@ that interaction is true, but the bare `GO:0005515` protein binding row was remo
 the protein-binding policy.
 
 Reactome R-HSA-9858729 is a MITF-M-dependent transcriptional event in which LIG1 is the
-target gene. That record is useful for MITF biology, but it should not be propagated to a
-LIG1-protein nucleoplasm location row alongside the DNA repair and replication reactions
-where LIG1 itself is the molecular participant. The `GO:0005654` claim itself is still
-sound, and is directly supported by the Human Protein Atlas LIG1 subcellular page.
+target gene rather than a LIG1 protein DNA-repair reaction, but its protein output is in
+the nucleoplasm and is therefore consistent with the `GO:0005654` row. The nucleoplasm
+claim is also directly supported by the Human Protein Atlas LIG1 subcellular page and by
+Reactome repair events in which LIG1 itself seals DNA nicks.
 
 ## Remaining expert questions
 
 The most ambiguous existing rows are the repair-process umbrellas. LIG1 clearly executes
 the ligation step in long-patch BER, MMR and NER, and the telomere C-strand event is just
-lagging-strand synthesis at chromosome ends. Single-strand annealing has been left as an
-over-annotated recombination umbrella because the available Reactome text says only that a
-DNA ligase, most likely LIG1, ligates the remaining breaks after RAD52-mediated annealing.
+lagging-strand synthesis at chromosome ends. Single-strand annealing is kept as a non-core
+recombination context because the available Reactome text says that a DNA ligase, most
+likely LIG1, ligates the remaining breaks after RAD52-mediated annealing.
 An expert review could decide whether human cells require LIG1 for a specific SSA step or
 whether LIG3 can fully substitute in that context.
