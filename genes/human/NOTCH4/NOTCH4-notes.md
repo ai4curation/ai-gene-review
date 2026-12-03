@@ -11,7 +11,9 @@
   rows were kept as cytosolic regulatory observations.
 - The Notch-binding IBA originates from a near-root PTHR24044 ligand-family node.
   Most seeds are Delta/Jagged/DNER/NOTCH2NL ligand-side proteins, and the term
-  does not describe the core molecular role of a NOTCH4 receptor.
+  does not describe the core molecular role of a NOTCH4 receptor; the mouse
+  Notch4 seed in the NOTCH4 branch nevertheless supports the row as a non-core
+  receptor-receptor binding assertion.
 - Rows driven by activated NOTCH4IC in mammary or endothelial models were kept
   as non-core developmental or transcriptional consequences where the paper
   directly used Notch4. Rows that only cite broad Notch reviews or mouse

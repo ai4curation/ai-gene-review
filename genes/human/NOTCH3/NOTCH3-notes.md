@@ -16,5 +16,5 @@
   NOTCH2: the PAINT node is the heterogeneous family root, and its resolved
   seeds all lie in a Slit/LRR branch outside the NOTCH3 receptor lineage.
 - The Reactome NOTCH3-miRNA event regulates NOTCH3 mRNA abundance. It does not
-  place the mature NOTCH3 protein in that reaction, so the ER-membrane row is
-  supported instead from NOTCH receptor biosynthesis and processing.
+  establish ER residence by the mature NOTCH3 protein, and the UniProt
+  biosynthetic transit statement is not enough to retain an ER-membrane row.

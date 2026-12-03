@@ -17,5 +17,6 @@
   Its seeds are Slit/Nogo-receptor clade members, and NOTCH2 lies outside the
   branch that carries those seeds.
 - The Reactome NOTCH2-miRNA event is a target-mRNA regulation event, not direct
-  evidence that NOTCH2 protein executes a reaction there. The ER-membrane
-  location itself is retained from independent processing evidence.
+  evidence that NOTCH2 protein resides in the ER. Both ER-membrane rows are
+  marked over-annotated because the only support is biosynthetic transit through
+  the ER before furin cleavage in the trans-Golgi.
