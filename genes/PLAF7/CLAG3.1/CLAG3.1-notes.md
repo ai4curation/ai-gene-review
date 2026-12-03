@@ -15,7 +15,12 @@ cached RhopH/CLAG primary papers.
   fragments from both isoforms [PMID:29739907].
 - The GeneDB `PMID:10737759` TAS rows are CLAG9-derived. That paper disrupted
   `clag9` and tested CD36/C32 cytoadherence, so it does not support CLAG3.1
-  adhesion to microvasculature or cell-adhesion-molecule binding.
+  adhesion to microvasculature or cell-adhesion-molecule binding. A QuickGO
+  reference query on 2026-12-03 showed that GeneDB currently attaches the same
+  three 2015-03-10 TAS rows from PMID:10737759 to CLAG3.1 and CLAG3.2, while
+  CLAG9 has older, different rows from the same PMID; that pattern is more
+  consistent with over-propagation of a CLAG9 family statement than with an
+  isolated wrong-gene typo.
 - The InterPro2GO mapping from `IPR005553` to `GO:0020035` is overbroad for
   CLAG3.1. The CLAG signature spans functionally divergent RhopH1 paralogs,
   while chromosome 3 CLAG3.1 is the PSAC/nutrient-channel subunit rather than a
@@ -43,8 +48,8 @@ cached RhopH/CLAG primary papers.
 
 ## PAINT
 
-`just fetch-gene` fetched `PTHR31802`, a CLAG-family PANTHER family with no IBA
-rows on CLAG3.1. A PAINT pass could place the shared Plasmodium RhopH1/CLAG
-locations and the host-nutrient uptake role on the supported Plasmodium node,
-but it should not propagate the CLAG9 microvascular cytoadherence annotation to
-chromosome 3 CLAG paralogs.
+`just fetch-gene` fetched PANTHER family `PTHR31802`, which UniProt names `32
+KDA HEAT SHOCK PROTEIN-RELATED`, with no IBA rows on CLAG3.1. A PAINT pass
+could place the shared Plasmodium RhopH1/CLAG locations and the host-nutrient
+uptake role on the supported Plasmodium node, but it should not propagate the
+CLAG9 microvascular cytoadherence annotation to chromosome 3 CLAG paralogs.
