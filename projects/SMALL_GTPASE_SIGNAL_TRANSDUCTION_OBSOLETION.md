@@ -190,11 +190,11 @@ The focused follow-up passes pulled out the cases named in the first triage:
   switch-process statement on the gene.
 - [Group practice comparison](SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION/group_practice.md):
   current exact QuickGO rows show PomBase has kept experimental use almost
-  entirely to septation initiation signaling, whereas MGI and FlyBase retain
-  experimental rows directly to Ras/Rho/Rac/Rab/small-GTPase family
-  terms; the PomBase GAF case study shows Ras/Rho/Rab/ARF switches represented
-  as GTPase/GEF/GAP MFs plus specific downstream BPs for Ras/Rho regulators and
-  several Rab/ARF switches.
+  entirely to the SIN/septation branch, mostly on negative-regulation rows,
+  whereas MGI and FlyBase retain experimental rows to both direct signal and
+  regulation terms for Ras/Rho/Rac/Rab/small-GTPase families; the PomBase GAF
+  case study shows Ras/Rho regulators and several Rab/ARF switches represented
+  as GTPase/GEF/GAP MFs plus specific downstream BPs.
 
 ## Candidate Policy Options
 

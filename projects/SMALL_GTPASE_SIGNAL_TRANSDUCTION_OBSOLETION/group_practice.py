@@ -91,6 +91,7 @@ GROUP_ORDER = [
     "GO_Central/PAINT",
     "EnsemblFungi",
     "EnsemblMetazoa",
+    "EnsemblProtists",
     "MGI",
     "RGD",
     "FlyBase",
@@ -107,10 +108,15 @@ GROUP_ORDER = [
     "ARUK-UCL",
     "ComplexPortal",
     "HGNC-UCL",
+    "HGNC",
     "AgBase",
     "AspGD",
     "CACAO",
     "CAFA",
+    "GeneDB",
+    "PAMGO_MGG",
+    "PHI-base",
+    "PINC",
 ]
 
 MOD_GROUPS = [
@@ -156,6 +162,7 @@ CYCLE_MF_DESCENDANT_ROOTS = (
     "GO:0005094",
 )
 CYCLE_MF_EXACT_TERMS = {"GO:0005525", "GO:0019003"}
+TARGET_SET_ORDER = ["signal", "regulation"]
 
 POMBASE_CASE_MODULES = {
     "Ras": {
@@ -212,6 +219,10 @@ COUNT_FIELDS = [
     "IBA",
     "IEA",
     "other",
+    "signal",
+    "regulation",
+    "experimental_signal",
+    "experimental_regulation",
     "gtpase",
     "gef",
     "gap",
@@ -232,6 +243,10 @@ GROUP_FAMILY_FIELDS = [
     "IBA",
     "IEA",
     "other",
+    "signal",
+    "regulation",
+    "experimental_signal",
+    "experimental_regulation",
     "gtpase",
     "gef",
     "gap",
@@ -285,6 +300,17 @@ POMBASE_CASE_TERM_FIELDS = [
     "evidence_codes",
     "annotation_extensions",
     "references",
+]
+
+POMBASE_EXACT_TERM_FIELDS = [
+    "term_id",
+    "term_label",
+    "target_set",
+    "total",
+    "experimental",
+    "IBA",
+    "IEA",
+    "other",
 ]
 
 
@@ -375,26 +401,47 @@ def fetch_quickgo_exact_rows(term_id: str) -> tuple[str, list[dict[str, str]]]:
     return fetched_at, [row for row in rows if not is_negated(row)]
 
 
-def fetch_quickgo_descendants(root: str) -> set[str]:
+def fetch_quickgo_descendants(root: str) -> tuple[str, set[str]]:
     path = quickgo_descendant_cache_path(root)
+    meta_path = path.with_suffix(".meta.json")
     url = (
         f"{QUICKGO}/ontology/go/terms/"
         f"{urllib.parse.quote(root, safe='')}/descendants?"
         f"{urllib.parse.urlencode({'relations': 'is_a'})}"
     )
-    fetch_url(path, url, "application/json")
+    if not path.exists() or not meta_path.exists():
+        fetch_url(path, url, "application/json", overwrite=True)
+        meta_path.write_text(
+            json.dumps(
+                {
+                    "downloaded_at": datetime.now(UTC)
+                    .replace(microsecond=0)
+                    .isoformat(),
+                    "term_id": root,
+                    "url": url,
+                },
+                indent=2,
+                sort_keys=True,
+            )
+            + "\n"
+        )
+        time.sleep(0.05)
     data = json.loads(path.read_text())
     results = data.get("results") or []
     if not results:
         raise RuntimeError(f"QuickGO returned no ontology results for {root}")
-    return set(results[0].get("descendants") or []) | {root}
+    downloaded_at = json.loads(meta_path.read_text())["downloaded_at"]
+    return downloaded_at, set(results[0].get("descendants") or []) | {root}
 
 
-def fetch_cycle_mf_terms() -> set[str]:
+def fetch_cycle_mf_terms() -> tuple[set[str], list[str]]:
     terms = set(CYCLE_MF_EXACT_TERMS)
+    downloaded_at: list[str] = []
     for root in CYCLE_MF_DESCENDANT_ROOTS:
-        terms |= fetch_quickgo_descendants(root)
-    return terms
+        fetched_at, descendants = fetch_quickgo_descendants(root)
+        downloaded_at.append(fetched_at)
+        terms |= descendants
+    return terms, downloaded_at
 
 
 def fetch_quickgo_term_labels(term_ids: Iterable[str]) -> dict[str, str]:
@@ -472,11 +519,27 @@ def fetch_pombase_gaf() -> tuple[str, Path]:
     return release, path
 
 
-def fetch_pombase_gene_summaries() -> dict[str, dict[str, str]]:
+def fetch_pombase_gene_summaries() -> tuple[str, dict[str, dict[str, str]]]:
     path = CACHE / "pombase" / "gene_summaries.json"
-    fetch_url(path, POMBASE_GENE_SUMMARIES, "application/json")
+    meta_path = path.with_suffix(".meta.json")
+    if not path.exists() or not meta_path.exists():
+        fetch_url(path, POMBASE_GENE_SUMMARIES, "application/json", overwrite=True)
+        meta_path.write_text(
+            json.dumps(
+                {
+                    "downloaded_at": datetime.now(UTC)
+                    .replace(microsecond=0)
+                    .isoformat(),
+                    "url": POMBASE_GENE_SUMMARIES,
+                },
+                indent=2,
+                sort_keys=True,
+            )
+            + "\n"
+        )
     summaries = json.loads(path.read_text())
-    return {
+    downloaded_at = json.loads(meta_path.read_text())["downloaded_at"]
+    return downloaded_at, {
         row.get("name", ""): {
             "systematic_id": row.get("uniquename") or "",
             "uniprot": row.get("uniprot_identifier") or "",
@@ -508,6 +571,16 @@ def ordered_counts(counter: Counter[str], order: Iterable[str]) -> dict[str, int
     return {key: counter.get(key, 0) for key in order}
 
 
+def target_set_counts(
+    rows: Iterable[dict[str, str]], prefix: str = ""
+) -> dict[str, int]:
+    counts = Counter(row["_target_set"] for row in rows)
+    return {
+        f"{prefix}{target_set}": counts.get(target_set, 0)
+        for target_set in TARGET_SET_ORDER
+    }
+
+
 def summarize_group_rows(rows: list[dict[str, str]]) -> list[dict[str, object]]:
     by_group: dict[str, list[dict[str, str]]] = defaultdict(list)
     for row in rows:
@@ -535,6 +608,8 @@ def summarize_group_rows(rows: list[dict[str, str]]) -> list[dict[str, object]]:
                 "source_group": group,
                 "total": len(group_rows),
                 **ordered_counts(evidence, ["experimental", "IBA", "IEA", "other"]),
+                **target_set_counts(group_rows),
+                **target_set_counts(experimental_rows, "experimental_"),
                 **{
                     role if role != "other" else "other_role": roles.get(role, 0)
                     for role in ROLE_PRIORITY
@@ -569,16 +644,55 @@ def summarize_group_family_rows(
     ):
         evidence = Counter(row["_evidence_bucket"] for row in key_rows)
         roles = Counter(row["_role"] for row in key_rows)
+        experimental_rows = [
+            row
+            for row in key_rows
+            if row["_evidence_bucket"] == "experimental"
+        ]
         out.append(
             {
                 "source_group": group,
                 "term_family": family,
                 "total": len(key_rows),
                 **ordered_counts(evidence, ["experimental", "IBA", "IEA", "other"]),
+                **target_set_counts(key_rows),
+                **target_set_counts(experimental_rows, "experimental_"),
                 **{
                     role if role != "other" else "other_role": roles.get(role, 0)
                     for role in ROLE_PRIORITY
                 },
+            }
+        )
+    return out
+
+
+def summarize_pombase_exact_terms(
+    gaf_rows: list[dict[str, str]],
+    target_terms: dict[str, str],
+    target_sets: dict[str, str],
+) -> list[dict[str, object]]:
+    by_term: dict[str, list[dict[str, str]]] = defaultdict(list)
+    for row in gaf_rows:
+        if (
+            row["term_id"] in target_terms
+            and row["assigned_by"] == "PomBase"
+            and "NOT" not in row["qualifier"].split("|")
+        ):
+            by_term[row["term_id"]].append(row)
+
+    out: list[dict[str, object]] = []
+    for term_id in target_terms:
+        rows = by_term.get(term_id, [])
+        if not rows:
+            continue
+        evidence = Counter(evidence_bucket(row["evidence_code"]) for row in rows)
+        out.append(
+            {
+                "term_id": term_id,
+                "term_label": target_terms[term_id],
+                "target_set": target_sets[term_id],
+                "total": len(rows),
+                **ordered_counts(evidence, ["experimental", "IBA", "IEA", "other"]),
             }
         )
     return out
@@ -776,6 +890,16 @@ def display_date(value: object) -> str:
     return date or "-"
 
 
+def family_count_summary(
+    rows: Iterable[dict[str, object]], count_field: str = "total"
+) -> str:
+    return "; ".join(
+        f"{row['term_family']}:{row[count_field]}"
+        for row in rows
+        if int(row[count_field])
+    )
+
+
 def role_summary(row: dict[str, object]) -> str:
     parts = [
         f"{role}:{row[role if role != 'other' else 'other_role']}"
@@ -801,6 +925,7 @@ def render_markdown(summary: dict[str, object]) -> str:
     flybase = group_by_name["FlyBase"]
     pombase_exact = summary["pombase_exact_gaf_counts"]
     pombase_families = summary["pombase_exact_gaf_families"]
+    pombase_term_rows = summary["pombase_exact_gaf_terms"]
 
     pombase_preview_rows = [
         row
@@ -813,6 +938,7 @@ def render_markdown(summary: dict[str, object]) -> str:
             "gap1",
             "cdc42",
             "scd1",
+            "rga3",
             "rga4",
             "rga5",
             "rho1",
@@ -821,6 +947,7 @@ def render_markdown(summary: dict[str, object]) -> str:
             "cdc16",
             "byr4",
             "ypt1",
+            "ypt5",
             "ryh1",
             "arf1",
         }
@@ -837,7 +964,12 @@ def render_markdown(summary: dict[str, object]) -> str:
         f"- QuickGO exact rows downloaded: {summary['quickgo_downloaded_at_min']} to "
         f"{summary['quickgo_downloaded_at_max']}",
         f"- QuickGO exact rows after `NOT` exclusion: {summary['quickgo_exact_rows']:,}",
+        f"- QuickGO MF descendants downloaded: "
+        f"{summary['cycle_mf_descendants_downloaded_at_min']} to "
+        f"{summary['cycle_mf_descendants_downloaded_at_max']}",
         f"- PomBase GAF release: `{summary['pombase_release']}`",
+        f"- PomBase gene summaries downloaded: "
+        f"{summary['pombase_gene_summaries_downloaded_at']}",
         f"- PomBase case-study genes: {summary['pombase_case_gene_count']}",
         "",
         "Role calls use the same provisional local-MF/PANTHER/symbol cascade as "
@@ -884,7 +1016,7 @@ def render_markdown(summary: dict[str, object]) -> str:
         "the sharp contrast: "
         f"{pom['experimental']} experimental exact rows remain, but "
         f"{pom['experimental'] - pom['experimental_non_septation']} are "
-        "septation initiation signaling rows and only "
+        "SIN/septation-branch rows and only "
         f"{pom['experimental_non_septation']} is outside the SIN/septation "
         "sub-branch.",
         "",
@@ -914,12 +1046,11 @@ def render_markdown(summary: dict[str, object]) -> str:
             ),
         ),
         "",
-        "Every MOD source in the table above has at least one current exact "
-        "experimental row to the target branch in QuickGO. PomBase is the only "
-        "one whose remaining experimental rows are effectively confined to "
-        "septation initiation signaling; CGD, AspGD, SGD, MGI, RGD, ZFIN, "
-        "FlyBase, WormBase, dictyBase, and TAIR retain experimental exact rows "
-        "on Ras/Rho/Rac/Rab/ARF/Rap/Ral/small-GTPase family terms.",
+        "PomBase is the only MOD source in the table whose remaining "
+        "experimental rows are effectively confined to the "
+        "SIN/septation branch. Recency varies strongly: SGD's newest "
+        "experimental row is from 2021-11-16, WormBase's is from 2020-11-24, "
+        "AgBase's is from 2016-03-18, and TAIR's is from 2009-02-09.",
         "",
         "## PomBase Case Study",
         "",
@@ -929,11 +1060,26 @@ def render_markdown(summary: dict[str, object]) -> str:
         f"PomBase release matches that rule for the Ras, Cdc42, Rho1, Rab, "
         f"and ARF examples below: the official GAF has "
         f"{pombase_exact.get('PomBase', 0)} PomBase-assigned exact target "
-        f"rows, {pombase_families.get('septation', 0)} on septation "
-        f"initiation signaling and {pombase_families.get('Ran', 0)} on Ran "
+        f"rows, {pombase_families.get('septation', 0)} in the SIN/septation "
+        f"branch and {pombase_families.get('Ran', 0)} on Ran "
         "protein signal transduction, plus "
-        f"{pombase_exact.get('GO_Central', 0)} GO_Central IBA target rows "
+        f"{summary['pombase_exact_gaf_go_central_iba']} GO_Central IBA target rows "
         "that PomBase distributes but did not manually assert.",
+        "",
+        md_table(
+            ["PomBase target term", "Set", "EXP", "IBA", "IEA", "Other"],
+            (
+                [
+                    f"{row['term_id']} {row['term_label']}",
+                    row["target_set"],
+                    row["experimental"],
+                    row["IBA"],
+                    row["IEA"],
+                    row["other"],
+                ]
+                for row in pombase_term_rows
+            ),
+        ),
         "",
         md_table(
             [
@@ -968,10 +1114,14 @@ def render_markdown(summary: dict[str, object]) -> str:
         "cycle MF term for all "
         f"{summary['pombase_case_gene_count']} selected genes. "
         "Ras1, Efc25, Ste6, Gap1, "
-        "Rho1, Rgf1/2/3, the Rga GAPs, Cdc42/Scd1, and the Rab/ARF GTPases "
+        "Rho1, Rgf1/2/3, Rga1/4/5/6/7/8, Cdc42/Scd1, and several Rab/ARF "
+        "GTPases "
         "carry process terms for conjugation, cell polarity, actin, cell wall "
         "organization, cytokinesis, secretion, endocytosis, or vacuole traffic, "
         "not Ras/Rho/Rab/ARF protein signal transduction. "
+        "Rga3 and Ypt5 show the other half of the PomBase rule: they have "
+        "PomBase-assigned cycle MF rows but no PomBase-assigned BP row in the "
+        "current GAF. "
         "PomBase still uses the septation branch for SIN components such as "
         "Spg1, Cdc16, and Byr4; their GTPase or GAP MFs are also annotated, "
         "often with `part_of(GO:0031028)` or "
@@ -980,29 +1130,35 @@ def render_markdown(summary: dict[str, object]) -> str:
         "## Heavy-Use MOD Contrast",
         "",
         md_table(
-            ["Group", "Total exact", "Experimental", "Top family counts"],
+            [
+                "Group",
+                "Experimental",
+                "Signal EXP",
+                "Regulation EXP",
+                "Family EXP counts",
+            ],
             (
                 [
                     group,
-                    f"{group_by_name[group]['total']:,}",
                     f"{group_by_name[group]['experimental']:,}",
-                    "; ".join(
-                        f"{row['term_family']}:{row['total']}"
-                        for row in family_by_group[group]
-                        if int(row["total"])
-                    ),
+                    f"{group_by_name[group]['experimental_signal']:,}",
+                    f"{group_by_name[group]['experimental_regulation']:,}",
+                    family_count_summary(family_by_group[group], "experimental"),
                 ]
                 for group in HEAVY_EXPERIMENTAL_GROUPS
             ),
         ),
         "",
-        f"MGI keeps {mgi['experimental']} experimental exact rows distributed "
-        "across Ras, Rho, Rac, Ral, Rap, Rab, and the root small-GTPase term. "
-        f"FlyBase keeps {flybase['experimental']} experimental rows across "
-        "Ras, Rab, Rho, Rac, Rap, Cdc42, ARF, Ral, and the root. This is the "
-        "main contrast with PomBase: these groups retain experimental evidence "
-        "directly to the generic family branch rather than replacing "
-        "the rows with only the downstream process plus GTPase/GEF/GAP MF.",
+        f"MGI keeps {mgi['experimental']} experimental exact rows: "
+        f"{mgi['experimental_signal']} on direct signal terms and "
+        f"{mgi['experimental_regulation']} on regulation terms. "
+        f"FlyBase keeps {flybase['experimental']} experimental rows, with "
+        f"{flybase['experimental_signal']} direct signal rows and "
+        f"{flybase['experimental_regulation']} regulation rows. This is the "
+        "main contrast with PomBase: these groups retain many experimental "
+        "Ras/Rho/Rac/Rab-family rows in both the direct-signal and regulation "
+        "sides of the branch rather than replacing all rows with only the "
+        "downstream process plus GTPase/GEF/GAP MF.",
         "",
         "## Implications For Options A-C",
         "",
@@ -1012,18 +1168,22 @@ def render_markdown(summary: dict[str, object]) -> str:
                 [
                     "A",
                     "A GEF-in-pathway/GAP-as-negative-regulator policy would "
-                    "preserve a familiar branch for MGI/FlyBase-style rows, "
-                    "but it would not describe most PomBase Ras/Rho/Rab/ARF "
-                    "manual annotations, which already record the GEF or GAP "
-                    "MF and the downstream process instead.",
+                    "match PomBase's retained SIN GAP pattern: Cdc16/Byr4 "
+                    "keep negative regulation of septation initiation "
+                    "signaling, with GAP MF rows extended `part_of` the same "
+                    "negative-regulation process. It would not describe most "
+                    "PomBase Ras/Rho/Rab/ARF manual annotations, which already "
+                    "record the GEF or GAP MF and the downstream process "
+                    "instead.",
                 ],
                 [
                     "B",
                     "Keeping involved_in for every switch component is least "
                     "disruptive for groups that retain direct annotations to "
-                    "Ras/Rho/Rac/Rab family terms, but it would formalize the "
+                    "Ras/Rho/Rac/Rab signal terms, but it would formalize the "
                     "generic rows that PomBase has deliberately avoided outside "
-                    "the SIN/septation exception.",
+                    "the SIN/septation exception and would leave regulation "
+                    "rows to policy A's GAP/GDI question.",
                 ],
                 [
                     "C",
@@ -1056,6 +1216,7 @@ def render_markdown(summary: dict[str, object]) -> str:
 def main() -> None:
     target_rows = read_tsv(OUT / "target_terms.tsv")
     target_terms = {row["term_id"]: row["term_label"] for row in target_rows}
+    target_sets = {row["term_id"]: row["target_set"] for row in target_rows}
     if set(target_terms) != set(TARGET_FAMILY_BY_TERM):
         raise ValueError(
             "target_terms.tsv and TARGET_FAMILY_BY_TERM disagree: "
@@ -1083,11 +1244,12 @@ def main() -> None:
         row["_source_group"] = source_group(row["ASSIGNED BY"])
         row["_evidence_bucket"] = evidence_bucket(row["GO EVIDENCE CODE"])
         row["_term_family"] = TARGET_FAMILY_BY_TERM[row["GO TERM"]]
+        row["_target_set"] = target_sets[row["GO TERM"]]
 
     pombase_release, pombase_gaf_path = fetch_pombase_gaf()
     pombase_gaf_rows = read_pombase_gaf(pombase_gaf_path)
-    pombase_genes = fetch_pombase_gene_summaries()
-    cycle_mf_terms = fetch_cycle_mf_terms()
+    pombase_genes_downloaded_at, pombase_genes = fetch_pombase_gene_summaries()
+    cycle_mf_terms, cycle_mf_downloaded_at = fetch_cycle_mf_terms()
     pombase_case_term_ids = {
         row["term_id"]
         for row in pombase_gaf_rows
@@ -1111,6 +1273,17 @@ def main() -> None:
         and row["assigned_by"] == "PomBase"
         and "NOT" not in row["qualifier"].split("|")
     )
+    pombase_exact_go_central_iba = sum(
+        1
+        for row in pombase_gaf_rows
+        if row["term_id"] in target_terms
+        and row["assigned_by"] == "GO_Central"
+        and row["evidence_code"] == "IBA"
+        and "NOT" not in row["qualifier"].split("|")
+    )
+    pombase_exact_terms = summarize_pombase_exact_terms(
+        pombase_gaf_rows, target_terms, target_sets
+    )
 
     group_counts = summarize_group_rows(quickgo_rows)
     group_family_counts = summarize_group_family_rows(quickgo_rows)
@@ -1121,10 +1294,15 @@ def main() -> None:
         "generated_at": datetime.now(UTC).replace(microsecond=0).isoformat(),
         "quickgo_downloaded_at_min": min(quickgo_fetched_at),
         "quickgo_downloaded_at_max": max(quickgo_fetched_at),
+        "cycle_mf_descendants_downloaded_at_min": min(cycle_mf_downloaded_at),
+        "cycle_mf_descendants_downloaded_at_max": max(cycle_mf_downloaded_at),
+        "pombase_gene_summaries_downloaded_at": pombase_genes_downloaded_at,
         "quickgo_exact_rows": len(quickgo_rows),
         "pombase_release": pombase_release,
         "pombase_exact_gaf_counts": dict(sorted(pombase_exact_counts.items())),
         "pombase_exact_gaf_families": dict(sorted(pombase_exact_families.items())),
+        "pombase_exact_gaf_go_central_iba": pombase_exact_go_central_iba,
+        "pombase_exact_gaf_terms": pombase_exact_terms,
         "pombase_case_gene_count": len(POMBASE_CASE_GENES),
         "group_counts": group_counts,
         "group_family_counts": group_family_counts,
@@ -1162,6 +1340,11 @@ def main() -> None:
         OUT / "group_practice_pombase_case_study_terms.tsv",
         pombase_case_terms,
         POMBASE_CASE_TERM_FIELDS,
+    )
+    write_tsv(
+        OUT / "group_practice_pombase_exact_terms.tsv",
+        pombase_exact_terms,
+        POMBASE_EXACT_TERM_FIELDS,
     )
     (OUT / "group_practice_summary.json").write_text(
         json.dumps(summary, indent=2, sort_keys=True) + "\n"
