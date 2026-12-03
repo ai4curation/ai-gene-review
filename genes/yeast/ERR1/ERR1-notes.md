@@ -251,3 +251,55 @@ research; the honest `knowledge_gaps` section captures exactly what remains unkn
 - Corrected the current-GOA sidecar and notes so the ENO2 ISA row is described
   as a pre-existing GOA source split out of a legacy merged review row rather
   than as a newly added GOA row.
+
+## 2026-12-03 PR #3751 second reviewer follow-up
+
+Addresses the three blocking items of the 2026-10-24 review.
+
+- **The sequence claims are now computed, not asserted.** The pairwise
+  identities and the active-site comparison previously sat inline in the review,
+  attributed to `ERR1-uniprot.txt`, which contains only the P0CX10 sequence and
+  cannot yield a cross-sequence comparison. They are now produced by
+  `ERR1-bioinformatics/analyze_err1.py` (uv project; Biopython global alignment,
+  BLOSUM62, open -11 / extend -1; sequences fetched from the UniProt REST API)
+  and recorded in `ERR1-bioinformatics/RESULTS.md` plus `results.json`. The
+  script parses the functional positions out of the flat file rather than taking
+  them as literals, aborts if the fetched P0CX10 sequence differs from the local
+  `SQ` block, and has a `--self-test` mode that break-tests each guard.
+  The computed numbers reproduce what the review already claimed
+  [file:yeast/ERR1/ERR1-bioinformatics/RESULTS.md, "| P0CX10 vs ENO1 | P00924 |
+  437 | **68.0%** (297/437) | 68.0% (297/437) | 0 |"]: 100% identity to ERR2,
+  99.5% to ERR3 (two positions), 68.0% to ENO1 and 67.3% to ENO2, over 437
+  ungapped positions in every case. The functional-residue claim is also
+  *broader* than the review stated: UniProt annotates **12** positions on
+  P0CX10 (160, 169, 212, 247, 296, 321, 346, 373-376, 397), not eight — the
+  earlier count omitted the 373..376 substrate-binding range — and all 12 are
+  identical in ENO1, ENO2, ERR2 and ERR3. The review text now says 12.
+- **Degenerate UniProt anchors replaced.** `COFACTOR:` (a bare field label) on
+  the `GO:0000287` row is now the cofactor line itself; the `SIMILARITY: Belongs
+  to the enolase family.` anchors that were carrying claims about EC number,
+  domain architecture, catalytic residues and oligomeric state are replaced by
+  the lines that actually state each one (`CC CATALYTIC ACTIVITY` reaction,
+  `DR Pfam`, `DR EnsemblFungi`, `PE`), or dropped where the Kornblatt
+  quaternary-structure quote was already doing the work (both `GO:0000015`
+  rows). MF rows and the core function now cite the curated `CC CATALYTIC
+  ACTIVITY` reaction rather than the `DE` EC label, which only restates the
+  annotation.
+- **`dark_aspect` corrected on gap 1** from `MF_DARK` to `WHOLLY_DARK`.
+  `MF_DARK` means process and location are known and the mechanism is not;
+  ERR1 has ND root terms for *both* process and location, and its surviving
+  annotation set is entirely IBA/IEA/ISA plus those roots, which is what
+  `WHOLLY_DARK` describes. Gap 2 stays `BP_DARK`.
+- Gaps 1 and 2 now also carry the paper's own admission of ignorance
+  [PMID:23359425, "Further experiments will be required to determine whether
+  these functions are related to glycolysis or other cellular processes."], and
+  gap 3's provenance moved from the PE-3 line to the computed identity rows,
+  which is what that gap is actually about.
+- Dropped the curation-provenance sentence from the ENO2 ISA `review.summary`
+  (it is recorded above in these notes, and in the row's `reason`), and stated
+  the capacity-vs-in-vivo-presence argument explicitly in the `GO:0000015` IBA
+  `reason` so the asymmetry with the ACCEPTed MF rows is not left implicit.
+- Not changed: the `GO:0006096` label. The refreshed GOA file now says
+  `glycolysis`, but all other corpus uses say `glycolytic process`; repointing
+  one gene would make the corpus less consistent, not more, so this belongs in a
+  corpus-wide pass.
