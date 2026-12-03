@@ -10,11 +10,14 @@ Reviewed as the human GBGT1/Forssman branch of PTHR10462.
   synthesis.
 - The `PTN000049052` Forssman IBD is sound for active mammalian GBGT1 enzymes
   such as mouse and dog, but it over-propagates to canonical human `Q8N5D6`.
-  The family review requests an IRD on the human GBGT1 leaf `PTN002470896`.
+  The family review requests an IKR on the human GBGT1 leaf `PTN002470896`.
+- A 2026-12-03 PANTHER treeinfo check for PTHR10462 confirmed that
+  `PTN002470896` is the `Q8N5D6` human GBGT1 leaf and sits below
+  `PTN000049052` in the PANTHER 19.0 compact tree.
 - The PINC TAS `GO:0009247` row from PMID:10506200 asserts glycolipid
   biosynthesis from a paper whose accessible abstract reports mRNA expression
-  plus absent human FS activity. The row is removed and recorded as a probable
-  PINC source defect to check.
+  plus absent human FS activity. The row is removed and recorded as a confirmed
+  PINC source defect for deletion.
 - Generic GT6-domain process and hexosyltransferase mappings remain plausible
   but unsupported for the common human protein, so they are marked
   over-annotated rather than confidently deleted.

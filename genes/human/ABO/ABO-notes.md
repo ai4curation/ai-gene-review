@@ -12,9 +12,9 @@ alpha-1,3-glycosyltransferase family.
   UniProt, Reactome and PMID records.
 - PANTHER/PAINT confines the exact A-transferase IBD to the ABO clade at
   `PTN000049007`, below the GBGT1 duplication, so the ABO IBA is sound.
-- The `GO:0003823` antigen-binding row traces to a structure of H-antigen
+- The CAFA `GO:0003823` antigen-binding row traces to a structure of H-antigen
   acceptor substrate recognition. It conflates a glycan named "H antigen" with
-  immunological antigen binding and is removed with a UniProt source defect.
+  immunological antigen binding and is removed with a CAFA source defect.
 - The `GO:0000166` nucleotide-binding row records UDP donor binding in the
   catalytic pocket and is treated as over-annotated rather than as a separate
   binding function.
