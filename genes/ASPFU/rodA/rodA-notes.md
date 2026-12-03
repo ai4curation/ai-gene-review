@@ -31,7 +31,7 @@ rodlet morphology that covers the surface of fungal spores."]. Carrion et al.
 identified beta-1,3-glucan and alpha-mannose as ligands unmasked on rodA mutant
 or hydrofluoric-acid-stripped conidia; the resulting cytokine, neutrophil
 recruitment, and fungal clearance phenotypes in a corneal infection model
-depended on host Dectin-1 and Dectin-2 [PMID:23926321, "Together, these data
+depended on host Dectin-1 and Dectin-2 [PMID:23926321, "Taken together, these data
 indicate that the RodA hydrophobin masks Dectin-1 and Dectin-2 recognition of
 exposed fungal cell wall β-glucan and α-mannose, impairing neutrophil
 recruitment to the cornea and facilitating fungal survival."].
@@ -49,3 +49,7 @@ rodlet-layer assembly role. It does not propose broader `GO:0048315 conidium
 formation`: the reported 65% sporulation decrease was cited to an earlier study,
 the conidiation assay recovers spores by vortexing malt slants with Tween-water,
 and the same Valsecchi sentence notes that `rodA` conidia formed cell clumps.
+Cellular-component rows stop at the established corpus term `GO:0031160 spore
+wall`, rather than the more specific asexual-spore child, so the existing GOA
+rows can be compared directly with the merged hydrophobin reviews; the
+asexual-spore specificity is captured on the process row.

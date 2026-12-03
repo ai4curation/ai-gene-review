@@ -26,6 +26,6 @@ role that is only exposed in a rodA-null background [PMID:12620846, "DeltarodB
 conidia had a rodlet layer similar to that of the wild-type conidia. Therefore,
 unlike RodAp, RodBp is not required for rodlet formation."].
 
-The review therefore accepts RodB as a conidial spore-wall hydrophobin, marks
-the automated structural-constituent prediction as over-annotated pending direct
-functional evidence, and avoids any RodA-like process annotation.
+The review therefore accepts RodB as a conidial spore-wall hydrophobin, keeps
+the automated structural-constituent prediction as a non-core wall-architecture
+role, and avoids any RodA-like process annotation.
