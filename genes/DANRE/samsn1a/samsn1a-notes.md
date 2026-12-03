@@ -58,3 +58,43 @@
 
 - Only two IBA process rows on each copy. Both accepted; the B-cell row is a phylogenetic inference
   from the mouse knockout, consistent with the hematopoietic expression of both copies. No NEW rows.
+
+## 2026-12-03 (weekly compliance pass)
+
+- Lowest-scoring zebrafish review in `reports/compliance-summary.tsv` (weighted
+  compliance 53.33). The file was already valid and both annotation actions were
+  sound; every gap was missing provenance structure. No action changed and no
+  row was added.
+- Extracted 20 `findings` across the nine literature references and the local
+  bioinformatics sidecar. Four are worth flagging:
+  - **The compartment conflict is now recorded in the file, not just implied.**
+    PMID:11536050 localises HACS1 "predominantly to the cytoplasm" by
+    immunostaining and fractionation; PMID:11594764 reports the same human
+    protein (as Nash1) in the nucleus, inferred from its predicted NLS. The two
+    reports disagree, which is why this review asserts no cellular-component
+    term for samsn1a. Previously that reasoning existed nowhere in the file.
+  - **The mouse knockout is specifically *not* developmental.** Hacs1-/- mice are
+    "viable and fertile and had normal bone marrow B-cell development and normal
+    splenic T- and B-cell populations" [PMID:19923443]; only activation responses
+    and peritoneal B1a numbers change. Recorded as a finding because it is the
+    reason no developmental process term is proposed here, despite samsn1a being
+    expressed in embryonic blood and macrophages and used as a retinal
+    bipolar-cell marker. Expression in a developing tissue is not participation
+    in its development.
+  - **The family review's own caveat is now quoted**: the three SLy/SASH1 members
+    "fundamentally differ with regard to their expression and function"
+    [PMID:33710696]. That is the reason the `GO:1902531` IBA (seeded by human
+    SASH1) is kept at the general term rather than refined towards a
+    SASH1-specific process — this row's own evidence does not reach a descendant.
+  - **The retinal signal is reproducible but uninformative for function.**
+    samsn1a marks bipolar cells in two independent zebrafish scRNA-seq datasets
+    [PMID:37988404, PMID:36047082]. Recorded as expression, explicitly not used
+    to support a process annotation.
+- The catfish paper [PMID:39325796] reads the fish gene through its mouse
+  ortholog's immune role — the same inference this review makes. Recorded as
+  such, so it is not mistaken for independent support.
+- Added `reference_section_type` to every `supporting_text`, and
+  `full_text_unavailable` on quotes from the abstract-only records that carry it.
+- `just validate DANRE samsn1a` passes. Weighted compliance 53.33 -> 99.02; the
+  one remaining gap is `findings` on GO_REF:0000033, which makes no
+  gene-specific statement to extract.
