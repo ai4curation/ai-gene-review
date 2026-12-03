@@ -22,3 +22,13 @@
   combines fractionation, endogenous immunofluorescence and live-cell
   fluorogenic substrates to favor a cytosolic location for most functional
   M1AAP.
+- The round-1 AI review correctly noted that the submitted review adjudicated
+  the cytoplasm-localization controversy without quoting UniProt's explicit
+  caution, duplicated the PMID:33536500 cytosol evidence as both a TOO_GENERAL
+  cytoplasm row and a NEW cytosol row, used a vacuole-lumen row to cite the
+  p68 cytoplasm statement, and leaned on a few overly short or off-target
+  quotes. The repair makes the PMID:33536500 cytoplasm row MODIFY to
+  GO:0005829, removes the duplicate NEW row, adds PMID:19196988, PMID:21844374
+  and PMID:34133730 for structure/substrate coverage, records PMID:21659511's
+  food-vacuole argument before keeping those locations non-core, and avoids the
+  abstract-only PMID:17895246 for claims its abstract cannot verify.
