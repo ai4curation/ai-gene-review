@@ -195,3 +195,72 @@ and the vacuole over-annotation flag.
   placement comes from a review pathway figure, not from an ERG19 localization
   assay. The now-passing baseline entry was dropped. No term, action, evidence
   code or reason changed.
+
+## 2026-12-03 PR #3750 reviewer follow-up (PR Shepherd)
+
+Addresses the 🟡 of the second review, plus suggestions 7-9. No GO term,
+action, evidence code or qualifier changed; this was citation selection and
+prose.
+
+- **PMID:8626466's kinetics are the human orthologue's, and the review now says
+  so.** The cached abstract reads [PMID:8626466, "The recombinant human enzyme
+  is a homodimer of 43-kDa subunits with a specific activity of 2.4 units/mg."],
+  and of the yeast protein it says only that the homolog was cloned and
+  expressed. The reference entry now carries both statements as separate
+  findings with their own quotes, is flagged `full_text_unavailable`, and its
+  `review_notes` spell out the split. The `GO:0004163` IDA `reason` no longer
+  offers the homodimer or a specific activity as yeast evidence.
+  The `ACCEPT` stands: UniProt's curated catalytic-activity and pathway
+  statements for P32377 both carry `ECO:0000269|PubMed:8626466`
+  [file:yeast/ERG19/ERG19-uniprot.txt, "Reaction=(R)-5-diphosphomevalonate +
+  ATP = isopentenyl diphosphate + ADP + CO2 + phosphate; Xref=Rhea:RHEA:23732,
+  ChEBI:CHEBI:16526, ChEBI:CHEBI:30616, ChEBI:CHEBI:43474, ChEBI:CHEBI:57557,
+  ChEBI:CHEBI:128769, ChEBI:CHEBI:456216; EC=4.1.1.33;
+  Evidence={ECO:0000269|PubMed:8626466};"], so a curator with the full text did
+  ground the yeast activity there, which is not ours to overrule.
+  UniProt likewise credits the homodimer to PubMed:11698677, not to this paper
+  [file:yeast/ERG19/ERG19-uniprot.txt, "SUBUNIT: Homodimer.
+  {ECO:0000269|PubMed:11698677}."].
+- **The cloning sentence no longer carries ten rows.** It was supporting
+  activity, process and pathway claims that cloning and expression do not
+  establish. The UniProt record this PR refreshed is now a cited reference, and
+  each row takes the curated statement that matches its claim: the `CC
+  CATALYTIC ACTIVITY` reaction for the six `GO:0004163` rows and core function
+  1, the `CC PATHWAY` step 3/3 line for the two `GO:0019287` rows, and the `CC
+  FUNCTION` ergosterol-module clause for `GO:0006696`. All are curated
+  `ECO:0000269` statements. The quote is retained only on the `GO:0004163` IDA
+  row, whose own reference is that paper, beside the curated activity line it
+  actually rests on.
+- **Suggestion 7: the vacuole error is recorded as a source defect.** UniProt's
+  own curated FUNCTION text asserts it [file:yeast/ERG19/ERG19-uniprot.txt,
+  "The second module is carried out in the vacuole and involves the formation
+  of farnesyl diphosphate"] on author-statement evidence only
+  (`ECO:0000303|PubMed:32679672`), which is the same weak evidence class as the
+  NAS row this review marks over-annotated. That quote is now in the row's
+  `supported_by`, and a `review.source_defects` entry asks UniProt to check the
+  clause (`requested_change: CHECK`, not a removal: the clause is about the
+  whole second module, and we have assessed the localization of MVD1 only).
+- **Suggestion 8: `GO:0016831` no longer quotes a title.** The `MODIFY` to
+  `GO:0004163` now rests on the curated reaction statement plus the paper's own
+  GHMP-family conclusion [PMID:15169949, "Demonstration of the influence of
+  conserved aspartate 302 appears to represent the first documentation of the
+  functional importance of a residue in the MDD catalytic site and affords
+  insight into phosphotransferase reactions catalyzed by a variety of enzymes
+  in the galactokinase, homoserine kinase, mevalonate kinase,
+  phosphom-evalonate kinase (GHMP kinase) family."].
+- **Suggestion 9: "two-domain" corrected.** The cited paper says
+  [PMID:11698677, "Mevalonate-5-diphosphate decarboxylase (MDD) is a
+  single-domain alpha/beta protein that catalyzes the last of three sequential
+  ATP-dependent reactions which convert mevalonate to isopentenyl diphosphate"].
+  The `description` and the finding now follow the paper, and the two-domain
+  reading is attributed where it comes from: UniProt's SCOP-based `DR SUPFAM`
+  lines (SSF55060 GHMP Kinase C-terminal domain, SSF54211 Ribosomal protein S5
+  domain 2-like).
+- **Not changed, deliberately.** Suggestion 10 (`GO:0008299` as `TOO_GENERAL`
+  rather than `ACCEPT`): the reviewer called it a judgement either way, and the
+  existing product-class argument is explicit in the row, so a shepherd pass is
+  the wrong place to flip a term-level call. Suggestion 11 (folding core
+  function 2 into core function 1): restructuring `core_functions` changes what
+  the review asserts as its core claims, which again is a curator's call rather
+  than a review-follow-up fix. Both are left for the gene's next substantive
+  pass.
