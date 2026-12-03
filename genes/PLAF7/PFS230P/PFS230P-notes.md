@@ -47,8 +47,24 @@ male gametocytes, whereas fewer than 5% of activated mutant males did. The
 mosquito phenotype was severe, with more than 98% loss of oocyst development
 and no salivary-gland sporozoites in mutant-fed mosquitoes. The authors could
 not tell whether the RBC-binding defect fully explained the ookinete defect or
-whether P230p has an additional fertilization-stage role, so I did not add a
-process term for fertilization or mosquito transmission.
+whether P230p has an additional fertilization-stage role, so I added
+`GO:0044650` for the directly assayed male-gamete adhesion to uninfected host
+red cells but did not add process terms for fertilization or mosquito
+transmission.
+
+QuickGO comparator checks on 2026-12-03 returned no `GO:0044650` row on
+P. falciparum P230/PFS230 (`UniProtKB:P68874`), PFS230P (`UniProtKB:O96175`),
+P48/45 (`UniProtKB:Q8I6T1`), or P47 (`UniProtKB:Q8IDN0`). The query did return
+P47 process annotations and `GO:0044650` on the blood-stage adhesin RH2b
+(`UniProtKB:C0H5F4`), so QuickGO was able to return positive Plasmodium process
+and `GO:0044650` hits.
+
+I considered a `GO:0009897` external side of plasma membrane row but left
+PFS230P at `GO:0009986` cell surface and `GO:0005886` plasma membrane. The best
+surface-localization sentence in the 2018 paper is a fixed-gametocyte staining
+result phrased as "suggests", and P230p was only weakly detected either in or
+on activated male gametes; intact-cell surface exposure in the functional male
+gamete remains unresolved.
 
 The P. falciparum phenotype is lineage-specific. The 2018 paper generated a
 P. berghei `p230`/`p230p` double deletion and found wild-type-like
@@ -62,7 +78,7 @@ orthologs.
 UniProt places PFS230P in the six-cysteine InterPro entries `IPR010884` and
 `IPR051444` and in `PTHR38796:SF1`. Current QuickGO has no IBA row for the PLAF7
 entry, consistent with the PLAF7 export gap identified in
-`projects/EUKARYOTIC_PATHOGENS/plasmodb-iba-quickgo-diagnosis.md`.
+`projects/EUKARYOTIC_PATHOGENS/iba_zero_diagnosis.md`.
 
 The candidate PAINT request is to inspect PANTHER family `PTHR38796`, split the
 coarse six-cysteine clade enough to distinguish P. falciparum P230/P230p from
