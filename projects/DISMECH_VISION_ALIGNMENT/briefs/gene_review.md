@@ -34,10 +34,11 @@ opening every source file, and write your decisions to one file that a script me
 
 ## Read first (in this order, nothing else unless a row needs it)
 
-1. `CLAUDE.md` lines 127-546 (gene review guidelines, actions, ND, organelle terms, do
-   not overrule curators, do not add what curators declined, what an IBA asserts,
-   term-id validation) and lines 587-766 (reviewing references, curation guidelines,
-   knowledge gaps). Read these two ranges once.
+1. `CLAUDE.md`, from "Gene Review Guidelines" to the end of "Term-id validation" (the
+   actions and the ruling on `MODIFY` and `TOO_GENERAL`, ND, organelle terms, cytoplasm,
+   do not overrule curators, wrong-gene claims, do not add what curators declined, what
+   an IBA asserts), and from "Reviewing references" to the end of "A curation gap is not
+   a knowledge gap". Read these two parts once.
 2. `.claude/skills/annotation-reviewer/SKILL.md`.
 3. Your dossier (path in your task): UniProt digest, the numbered annotation rows, each
    cited reference with abstract and gene-mentioning passages, PAINT losses.
@@ -127,6 +128,15 @@ and you would defend each action; otherwise `DRAFT`, saying what is missing.
 - Phototransduction proteins carry whole-pathway and whole-organ process terms (`visual
   perception`, `phototransduction`, `response to light stimulus`) from several evidence
   codes at once. A true but broad term is never REMOVE.
+- A row is `MODIFY` to a more specific term only when that row's own source supports the
+  specific term; quote that source in `supported_by`. A propagated row (IEA, IBA, ISS,
+  ISO), or a statement whose source stops at the general term, is kept: `ACCEPT` when the
+  term is the core function stated more generally, otherwise `KEEP_AS_NON_CORE`. Use
+  `TOO_GENERAL` only for a term that is imprecise on its own (`membrane`, `signal
+  transduction`) when a specific term is kept on another row. The reason must match the
+  action: never keep a row while arguing that its term is too general. Lateral and sign
+  corrections remain `MODIFY`.
+- Cytoplasm is never `ACCEPT` and never a core location in a eukaryote (see CLAUDE.md).
 - Much of the experimental literature is on the bovine, mouse or frog protein. An ISS or
   IBA row to the human gene can be sound on that basis; say which species was assayed.
 - Reactome TAS rows for trafficking steps (Golgi membrane, vesicle membrane, ciliary
