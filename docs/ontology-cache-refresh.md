@@ -65,7 +65,9 @@ never overwritten. Interrupted cache swaps keep a recovery directory outside any
 automatically deleted temporary context.
 
 The summary keeps exact counts and bounded examples, including blocking label
-mismatches and ERROR findings for each validation phase. Long lists and messages
+mismatches and ERROR findings for each validation phase, alongside phase completion
+and checked-file counts. Phases not reached are marked `not run`, with their findings
+unmeasured rather than zero. Long lists and messages
 are abbreviated to keep maintenance PR bodies within GitHub's size limit. The
 workflow also publishes this summary on failed runs, so the blocking examples
 can be read on the run page without downloading the artifact. The

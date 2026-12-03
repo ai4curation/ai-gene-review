@@ -172,6 +172,9 @@ def test_timeout_retains_cache_and_records_failure(corpus):
     assert not report["ready"]
     assert report["failures"][0]["reason"] == "timeout"
     assert snapshot(corpus["cache_dir"]) == before
+    summary = (corpus["output_dir"] / "summary.md").read_text(encoding="utf-8")
+    assert "offline: not run" in summary
+    assert "online: incomplete; files checked: 0/1" in summary
 
 
 def test_empty_input_cannot_produce_a_successful_refresh(corpus):
@@ -346,14 +349,35 @@ def test_large_summary_is_bounded_without_truncating_report(
         {"curie": f"TEST:{i}", "before": "old label", "after": "new label " + "é" * 600}
         for i in range(2000)
     ]
-    diagnostic_report["failures"] *= 2000
+    diagnostic_report["failures"] = [{"reason": "長" * 2000} for _ in range(20)]
     diagnostic_report["provenance"]["source_note"] = "長" * 70000
+    diagnostic_report["provenance"]["local_sources"] = [
+        {"prefix": f"TEST{i}", "adapter": "長" * 2000, "sha256": "a" * 64}
+        for i in range(20)
+    ]
+    for phase in ("online", "offline"):
+        diagnostic_report[phase] = {
+            "complete": True,
+            "files_checked": 200,
+            "blocking_label_mismatches": [
+                {"file": f"{phase}-{i}.yaml", "message": "異" * 2000} for i in range(20)
+            ],
+            "other_findings": [
+                {
+                    "file": f"{phase}-{i}.yaml",
+                    "severity": "ERROR",
+                    "message": "異" * 2000,
+                }
+                for i in range(20)
+            ],
+        }
     write_report(diagnostic_report, tmp_path)
     summary = (tmp_path / "summary.md").read_text(encoding="utf-8")
     assert len(summary.encode("utf-8")) < 60000  # reserve space for the workflow link
     assert "labels changed: 2000" in summary
     assert "old label" in summary and "new label" in summary
     assert "omitted" in summary and "report.yaml" in summary
+    assert summary.count("# Additional text omitted; see report.yaml.") == 5
     assert (
         yaml.safe_load((tmp_path / "report.yaml").read_text(encoding="utf-8"))
         == diagnostic_report
@@ -393,3 +417,50 @@ def test_summary_explains_blocking_findings_in_both_phases(tmp_path, diagnostic_
         assert f"{phase}-gene.yaml" in summary
     assert "NCBITaxon:9606 label changed" in summary
     assert "TEST:1 not in dynamic enum" in summary
+
+
+@pytest.mark.parametrize("online_started", [False, True])
+def test_summary_marks_unstarted_phases_unmeasured(
+    tmp_path, diagnostic_report, online_started
+):
+    """An absent phase is not a measured zero, including the advisory total."""
+    if online_started:
+        diagnostic_report["online"] = {
+            "complete": False,
+            "files_checked": 0,
+            "blocking_label_mismatches": [],
+            "other_findings": [],
+        }
+    write_report(diagnostic_report, tmp_path)
+    summary = (tmp_path / "summary.md").read_text(encoding="utf-8")
+    assert "offline: not run" in summary
+    assert "offline: blocking label mismatches: **0**" not in summary
+    if online_started:
+        assert "online: incomplete; files checked: 0/200" in summary
+        assert "Observed findings only" in summary
+    else:
+        assert "online: not run" in summary
+        assert "Advisory label mismatches: not measured" in summary
+        assert "Advisory label mismatches: **0**" not in summary
+
+
+def test_summary_preserves_measured_zero_for_completed_phases(
+    tmp_path, diagnostic_report
+):
+    """Completed checks must still show a genuine zero rather than 'not run'."""
+    for phase in ("online", "offline"):
+        diagnostic_report[phase] = {
+            "complete": True,
+            "files_checked": 200,
+            "blocking_label_mismatches": [],
+            "other_findings": [],
+        }
+    write_report(diagnostic_report, tmp_path)
+    summary = (tmp_path / "summary.md").read_text(encoding="utf-8")
+    assert "not run" not in summary
+    for phase in ("online", "offline"):
+        assert f"{phase}: complete; files checked: 200/200" in summary
+        assert (
+            f"{phase}: blocking label mismatches: **0**; validation errors: **0**"
+            in summary
+        )

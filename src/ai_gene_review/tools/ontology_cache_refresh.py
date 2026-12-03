@@ -364,10 +364,24 @@ def summary_yaml(value: Any) -> str:
 def write_report(report: dict, output_dir: Path) -> None:
     """Atomically checkpoint diagnostics and a durable, reviewable PR summary."""
     changes = report.get("changes", {})
-    advisory = len(report.get("online", {}).get("advisory_label_mismatches", []))
+    if "online" in report:
+        advisory = len(report["online"].get("advisory_label_mismatches", []))
+        advisory_summary = f"Advisory label mismatches: **{advisory}** (online pass; offline repeats are not double-counted)."
+    else:
+        advisory_summary = (
+            "Advisory label mismatches: not measured (online phase not run)."
+        )
     blocking = []
     for phase in ("online", "offline"):
-        result = report.get(phase, {})
+        if phase not in report:
+            blocking.extend([f"{phase}: not run; findings not measured.", ""])
+            continue
+        result = report[phase]
+        checked = result.get("files_checked", 0)
+        total = report["provenance"]["input_files"]
+        status = (
+            "complete" if result.get("complete") and checked == total else "incomplete"
+        )
         mismatches = result.get("blocking_label_mismatches", [])
         errors = [
             finding
@@ -376,6 +390,8 @@ def write_report(report: dict, output_dir: Path) -> None:
         ]
         blocking.extend(
             [
+                f"{phase}: {status}; files checked: {checked}/{total}.",
+                "",
                 f"{phase}: blocking label mismatches: **{len(mismatches)}**; validation errors: **{len(errors)}**.",
                 "",
                 summary_yaml(
@@ -400,7 +416,8 @@ def write_report(report: dict, output_dir: Path) -> None:
         "",
         f"Labels added: {len(changes.get('labels_added', []))}; labels changed: {len(changes.get('labels_changed', []))}.",
         f"Memberships added: **{changes.get('enum_memberships_added', 0)}**; removed: **{changes.get('enum_memberships_removed', 0)}**.",
-        f"Advisory label mismatches: **{advisory}** (online pass; offline repeats are not double-counted).",
+        advisory_summary,
+        "Observed findings only: zero counts from an incomplete phase do not establish a clean result.",
         "Candidate counts describe only generated files; an incomplete run does not certify a refresh.",
         "",
         summary_yaml(changes),
