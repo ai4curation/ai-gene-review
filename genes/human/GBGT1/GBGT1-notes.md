@@ -16,8 +16,9 @@ Reviewed as the human GBGT1/Forssman branch of PTHR10462.
   `PTN000049052` in the PANTHER 19.0 compact tree.
 - The PINC TAS `GO:0009247` row from PMID:10506200 asserts glycolipid
   biosynthesis from a paper whose accessible abstract reports mRNA expression
-  plus absent human FS activity. The row is removed and recorded as a confirmed
-  PINC source defect for deletion.
+  plus absent human FS activity. The row is marked over-annotated rather than
+  deleted because UniProt also records a possible, unestablished alternative
+  glycosphingolipid-metabolism function.
 - Generic GT6-domain process and hexosyltransferase mappings remain plausible
   but unsupported for the common human protein, so they are marked
   over-annotated rather than confidently deleted.
