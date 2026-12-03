@@ -1,6 +1,6 @@
 # SMC1A manual review notes
 
-Perplexity-lite deep research was unavailable in this runtime, so this review is based on the seeded UniProt, GOA, PAINT, Reactome and publication caches.
+Perplexity-lite deep research was unavailable in this runtime, including on a 2026-12-03 retry, so this review is based on the seeded UniProt, GOA, PAINT, Reactome and publication caches.
 
 SMC1A is the mitotic SMC1 paralog of cohesin. UniProt summarizes it as a central cohesin subunit required for sister-chromatid cohesion after DNA replication, and its subunit section records the SMC1A-SMC3 hinge heterodimer linked by RAD21 and STAG1/STAG2 in somatic cohesin. Losada et al. 2000 purified two human 14S cohesin complexes that contain SMC1, SMC3, SCC1/RAD21 and either SA1/STAG1 or SA2/STAG2 [PMID:11076961].
 
