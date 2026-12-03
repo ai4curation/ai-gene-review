@@ -132,3 +132,69 @@
 - NEW ISS rows now carry `supporting_entities: UniProtKB:P48542`; the G beta-gamma binding row also
   quotes the UniProt by-similarity SUBUNIT statement.
 - RESULTS.md now mentions the three ClinVar variants with conflicting classifications.
+
+### 2026-11-28 OpenScientist hypothesis report (gain of function)
+
+Report: `KCNJ6-hypotheses/core-function-keppen-lubinsky-syndrome-variants-of-human-kcnj6-girk2-in-the-selectivity-filter-p/openscientist.md`
+(third launch; the first two died without output). The local bioinformatics results were not given
+to it and the report does not quote them. It is an independent reading of largely the same public
+evidence, not independent evidence.
+
+- Verdict: "partially supported, and supported on its main clause" (toxic gain of function, not
+  haploinsufficiency). It reproduces the +2 offset, L171 on M2 away from the pore, and the ClinVar
+  pattern, and proposes the same two term changes made in this review (GO:0008076 to GO:1902937;
+  GO:1990573 to a non-directional or export term).
+- Adopted after checking the papers: Ca2+ permeability is not a general property of the variant
+  channels. Weaver GIRK2 is Ca2+-impermeable in mammalian cells [PMID:10794678 "when recombinant
+  GIRK2wv is expressed in mammalian cells it is impermeable to Ca(2+)"], and in weaver dopamine
+  neurons Ca2+ enters indirectly [PMID:15240766 "they mediate membrane depolarization and an
+  indirect Ca2+ influx through VGCC rather than via wvGIRK2 channels"]. Direct Ca2+ permeability is
+  reported for L171R on heterologous expression [PMID:29852244 "lost K+ selectivity and gained
+  Ca2+ permeability"] and for weaver in oocytes [PMID:8986828 "We also show that the wvGIRK2
+  channel is permeable to Ca2+"]. The difference may follow the expression system and not the
+  variant; the L171R result has not been tested in native tissue. The review
+  description was narrowed accordingly.
+- Lead, not verified here: GTEx v8 median expression of KCNJ6 is reported as 0.025 TPM in
+  subcutaneous adipose against about 8 TPM in cerebellum, which would favour a neurally relayed
+  origin of the lipodystrophy over an adipose cell-autonomous one. The numbers were not re-derived
+  locally, so the knowledge gap is left as written.
+- Lead, not verified here: 15 pathogenic copy-number losses containing KCNJ6 with no
+  Keppen-Lubinsky diagnosis, cited against haploinsufficiency.
+- Lead for GO: the report says the definition of GO:0015467 attributes rectification to pore block
+  "by a G protein"; not checked against the ontology here.
+- Disagreement: the report states that T152del and G154S have no functional assay. PMID:35411015
+  (human G154S) and PMID:34881429 (mouse T154del) do assay them; the report did not find these.
+
+### 2026-11-29 OpenScientist hypothesis report (adipose cell-autonomy)
+
+Report: `KCNJ6-hypotheses/core-function-kcnj6-girk2-is-expressed-and-functional-in-human-adipocytes-or-adipocyte-precursor/openscientist.md`.
+The local bioinformatics results were not given to it and are not quoted in it.
+
+- Verdict: "refuted". The hypothesis that Keppen-Lubinsky lipodystrophy arises cell-autonomously in
+  adipose tissue is not supported.
+- Leads, none re-derived locally:
+  - KCNJ6 detected in 0.255% of adipocytes (185 of 72,582) in a human adipose single-cell census,
+    against 12.58% of neuron-associated cells in the same tissue; bulk GTEx 0.025 TPM in subcutaneous
+    adipose against 7.46 TPM in cerebellum.
+  - IMPC Kcnj6 null homozygotes: no significant adipose or body-composition call (fat mass p=0.815),
+    with behavioural calls dominating.
+- Own reading: the expression argument is the relevant one. A toxic cation leak can only harm cells
+  that express the channel, so near-absent adipocyte expression argues for a neurally relayed
+  origin (hypothalamic or autonomic), in line with GIRK2 in AgRP neurons controlling adiposity in
+  mice [PMID:37594983 "NPY/AgRP neuron-selective deletion of the GIRK2 subunit results in a
+  persistently increased excitability of the NPY/AgRP neurons"]. The IMPC null result is weak evidence either way, because the disease
+  alleles are gain of function and the null is not a model of them.
+- Effect on the review: none yet. The knowledge gap (mechanism of the lipodystrophy) stands: the
+  report narrows where to look but no experiment shows the route. If the expression figures are
+  verified, the second suggested experiment should be reworded to test the neural route first.
+
+### 2026-12-03 review round on the follow-up PR
+
+- Description: the Ca2+ statement now attributes the difference to the expression system (oocytes
+  versus mammalian cells and native neurons), not to the variant, and notes that the L171R
+  case was reported without lipodystrophy [PMID:29852244 "similar to the Keppen-Lubinsky
+  syndrome but without lipodystrophy"].
+- Both OpenScientist reports are now `file:` references in the review, with findings and a
+  `reference_review` (correctness UNVERIFIED, since their figures were not re-derived).
+- Not done: pruning the 1.6 MB single-cell panel among the adipose report's artifacts. Provider
+  artifacts are kept verbatim under the repository rule against hand-editing them.
