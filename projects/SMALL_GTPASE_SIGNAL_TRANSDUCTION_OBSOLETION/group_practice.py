@@ -27,9 +27,7 @@ from typing import Iterable
 
 from inventory import (
     DOWNLOAD_FIELDS,
-    EXPERIMENTAL_EVIDENCE_CODES,
     ROLE_PRIORITY,
-    RoleCall,
     classify_row,
     evidence_bucket,
     is_negated,
@@ -193,6 +191,7 @@ POMBASE_CASE_MODULES = {
         "spg1": "gtpase",
         "cdc16": "gap",
         "byr4": "gap",
+        "etd1": "activator",
     },
     "Rab/ARF": {
         "ypt1": "gtpase",
@@ -298,6 +297,7 @@ POMBASE_CASE_TERM_FIELDS = [
     "term_label",
     "assigned_by",
     "evidence_codes",
+    "with_from",
     "annotation_extensions",
     "references",
 ]
@@ -766,28 +766,33 @@ def summarize_pombase_case_study(
     term_labels: dict[str, str],
     cycle_mf_terms: set[str],
 ) -> tuple[list[dict[str, object]], list[dict[str, object]]]:
-    manual_rows = [
+    relevant_rows = [
         row
         for row in gaf_rows
         if row["symbol"] in POMBASE_CASE_GENES
-        and row["assigned_by"] == "PomBase"
         and "NOT" not in row["qualifier"].split("|")
         and row["aspect"] in {"P", "F"}
     ]
+    manual_rows = [row for row in relevant_rows if row["assigned_by"] == "PomBase"]
 
     case_rows: list[dict[str, object]] = []
     case_term_rows: list[dict[str, object]] = []
-    rows_by_symbol: dict[str, list[dict[str, str]]] = defaultdict(list)
+    manual_rows_by_symbol: dict[str, list[dict[str, str]]] = defaultdict(list)
     for row in manual_rows:
-        rows_by_symbol[row["symbol"]].append(row)
+        manual_rows_by_symbol[row["symbol"]].append(row)
+
+    relevant_rows_by_symbol: dict[str, list[dict[str, str]]] = defaultdict(list)
+    for row in relevant_rows:
+        relevant_rows_by_symbol[row["symbol"]].append(row)
 
     for module, genes_by_role in POMBASE_CASE_MODULES.items():
         for symbol, role in genes_by_role.items():
-            rows = rows_by_symbol.get(symbol, [])
-            bp_rows = [row for row in rows if row["aspect"] == "P"]
+            manual_symbol_rows = manual_rows_by_symbol.get(symbol, [])
+            relevant_symbol_rows = relevant_rows_by_symbol.get(symbol, [])
+            bp_rows = [row for row in manual_symbol_rows if row["aspect"] == "P"]
             mf_rows = [
                 row
-                for row in rows
+                for row in manual_symbol_rows
                 if row["aspect"] == "F" and row["term_id"] in cycle_mf_terms
             ]
             summary = gene_summaries.get(symbol, {})
@@ -822,10 +827,26 @@ def summarize_pombase_case_study(
                 }
             )
 
-            term_rows_by_key: dict[
-                tuple[str, str, str], list[dict[str, str]]
-            ] = defaultdict(list)
-            for row in bp_rows + mf_rows:
+            term_rows_by_key: dict[tuple[str, str, str], list[dict[str, str]]] = (
+                defaultdict(list)
+            )
+            term_rows = [
+                row
+                for row in relevant_symbol_rows
+                if (
+                    row["assigned_by"] == "PomBase"
+                    and (
+                        row["aspect"] == "P"
+                        or (row["aspect"] == "F" and row["term_id"] in cycle_mf_terms)
+                    )
+                )
+                or (
+                    row["assigned_by"] != "PomBase"
+                    and row["aspect"] == "P"
+                    and row["term_id"] in TARGET_FAMILY_BY_TERM
+                )
+            ]
+            for row in term_rows:
                 term_rows_by_key[
                     (row["aspect"], row["term_id"], row["assigned_by"])
                 ].append(row)
@@ -844,6 +865,15 @@ def summarize_pombase_case_study(
                         "assigned_by": assigned_by,
                         "evidence_codes": ";".join(
                             sorted({row["evidence_code"] for row in term_rows})
+                        ),
+                        "with_from": ";".join(
+                            sorted(
+                                {
+                                    row["with_from"]
+                                    for row in term_rows
+                                    if row["with_from"]
+                                }
+                            )
                         ),
                         "references": ";".join(
                             sorted({row["reference"] for row in term_rows})
@@ -946,6 +976,7 @@ def render_markdown(summary: dict[str, object]) -> str:
             "spg1",
             "cdc16",
             "byr4",
+            "etd1",
             "ypt1",
             "ypt5",
             "ryh1",
@@ -1110,8 +1141,8 @@ def render_markdown(summary: dict[str, object]) -> str:
         "`GO:0023052 signaling` when PomBase keeps them beside narrower "
         "descendants.",
         "",
-        "The full case-study TSV lists every PomBase-assigned BP and GDP/GTP "
-        "cycle MF term for all "
+        "The full case-study TSV lists PomBase-assigned BP and GDP/GTP "
+        "cycle MF terms, plus GO_Central target-branch BP rows, for all "
         f"{summary['pombase_case_gene_count']} selected genes. "
         "Ras1, Efc25, Ste6, Gap1, "
         "Rho1, Rgf1/2/3, Rga1/4/5/6/7/8, Cdc42/Scd1, and several Rab/ARF "
@@ -1123,9 +1154,11 @@ def render_markdown(summary: dict[str, object]) -> str:
         "PomBase-assigned cycle MF rows but no PomBase-assigned BP row in the "
         "current GAF. "
         "PomBase still uses the septation branch for SIN components such as "
-        "Spg1, Cdc16, and Byr4; their GTPase or GAP MFs are also annotated, "
-        "often with `part_of(GO:0031028)` or "
-        "`part_of(GO:0031030)` extensions.",
+        "Spg1, Cdc16, Byr4, and Etd1; their GTPase, GAP, or activator MFs "
+        "are also annotated, often with `part_of(GO:0031028)`, "
+        "`part_of(GO:0031030)`, or `part_of(GO:0031031)` extensions. The "
+        "same TSV also exposes Gap1's GO_Central IBA row on `GO:0046580` "
+        "beside its PomBase manual MF/process rows.",
         "",
         "## Heavy-Use MOD Contrast",
         "",
