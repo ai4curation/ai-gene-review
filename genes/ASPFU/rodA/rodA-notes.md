@@ -30,3 +30,9 @@ and immune-inertia phenotypes [PMID:29371496, "Only RodA, however, is
 responsible for rodlet formation, sporulation, conidial hydrophobicity,
 resistance to physical insult or anionic dyes, and immunological inertia of the
 conidia."].
+
+The review proposes `GO:0042243 asexual spore wall assembly` for RodA's direct
+rodlet-layer assembly role. It does not propose broader `GO:0048315 conidium
+formation`: the reported 65% sporulation decrease was cited to an earlier study,
+the conidiation assay recovers spores by vortexing malt slants with Tween-water,
+and the same Valsecchi sentence notes that `rodA` conidia formed cell clumps.
