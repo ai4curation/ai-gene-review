@@ -22,7 +22,7 @@ index_group: CROSS_CUTTING
 **Bottom line:** InterPro2GO (GO_REF:0000002) attaches GO terms to every protein
 that matches an InterPro entry, so a term that holds for only some members of a
 family is copied onto all of them. We harvested every InterPro2GO annotation our
-gene reviews had already judged (3,652 records on 1,706 genes, joined to 1,826
+gene reviews had already judged (20,131 records on 8,926 genes, joined to 5,041
 source entries), ranked the entries by how often reviewers flagged them, and ran
 family-level deep research on the top of that list. The result so far is a set of
 66 rows across 38 entries: 25 removals (for example ATP binding and protein
@@ -177,43 +177,48 @@ CR-0003) that couples the InterPro condition with a taxon condition.
 ## Evidence snapshot
 
 The committed [annotation table](INTERPRO/suspect_interpro_mappings.tsv) contains
-**3,652 InterPro2GO annotation records**. Its priority table covers **1,826 resolved
+**20,131 InterPro2GO annotation records**. Its priority table covers **5,041 resolved
 InterPro entries**, plus an unresolved-source group. These are stored extraction
 results, not live counts of the growing review collection.
 
 | Gene-review action | Count |
 |--------------------|------:|
-| ACCEPT | 1,870 |
-| MODIFY | 609 |
-| KEEP_AS_NON_CORE | 523 |
-| MARK_AS_OVER_ANNOTATED | 391 |
-| REMOVE | 194 |
-| NEW | 30 |
-| UNDECIDED | 15 |
-| PENDING | 20 |
+| ACCEPT | 7,864 |
+| MODIFY | 6,159 |
+| KEEP_AS_NON_CORE | 2,298 |
+| TOO_GENERAL | 1,831 |
+| MARK_AS_OVER_ANNOTATED | 1,115 |
+| REMOVE | 695 |
+| UNDECIDED | 169 |
 
-The worklist flags **1,732 records (47%)**: `MODIFY`, `KEEP_AS_NON_CORE`,
-`MARK_AS_OVER_ANNOTATED`, `REMOVE`, or `UNDECIDED`. **This is a review-priority
-measure, not an estimated mapping error rate.** It includes valid but non-core
-annotations, specificity refinements, and unresolved judgments. `NEW` and `PENDING`
-records are excluded from this flag.
+The worklist flags **12,267 records (61%)** — every action other than `ACCEPT`.
+**This is a review-priority measure, not an estimated mapping error rate.** It
+includes valid but non-core annotations, specificity refinements, terms that are
+true but uninformative, and unresolved judgments. Two changes since the earlier
+snapshot are worth reading before comparing the percentages: `TOO_GENERAL` did not
+exist when the 47% was measured and is the fourth most common action here, and the
+extraction now excludes proposed rows, so `NEW` and `PENDING` are absent from the
+table rather than present and discounted. `is_suspect` is derived from the action
+rather than maintained alongside it, so the flag and the action cannot disagree.
 
 ### Entries with repeated gene-level flags
 
 These counts prioritize investigation; they are not family-level verdicts. A record
-can cite several entries, so counts across entries should not be summed.
+can cite several entries, so counts across entries should not be summed. The table is
+the head of the priority worklist, ordered by flagged records; re-derive it from
+`INTERPRO/interpro_family_priorities.tsv` rather than editing these rows by hand.
 
 | InterPro entry | Annotation records | Flagged records |
 |----------------|-------------------:|----------------:|
-| IPR000719 | 112 | 50 |
-| IPR008271 | 55 | 34 |
-| IPR001128 | 44 | 26 |
-| IPR036396 | 44 | 26 |
-| IPR001424 | 20 | 16 |
-| IPR036423 | 20 | 16 |
-| IPR001046 | 27 | 15 |
-| IPR012724 | 24 | 13 |
-| IPR000276 | 21 | 12 |
+| IPR005821 | 185 | 166 |
+| IPR008271 | 232 | 157 |
+| IPR000719 | 373 | 153 |
+| IPR006201 | 177 | 151 |
+| IPR001128 | 228 | 145 |
+| IPR036396 | 228 | 145 |
+| IPR000276 | 168 | 123 |
+| IPR006202 | 133 | 115 |
+| IPR036734 | 133 | 115 |
 
 See the [complete worklist](INTERPRO/interpro_family_priorities.tsv) for action
 breakdowns, example genes, and affected GO terms.
