@@ -1,6 +1,6 @@
 # rodC notes
 
-`rodC` encodes a class-I hydrophobin paralog of RodA. The 2018 hydrophobin
+`rodC` encodes a class-I hydrophobin paralog of RodA. The 2017 hydrophobin
 study grouped RodC with RodA and RodB by sequence analysis [PMID:29371496,
 "Sequence analysis in silico placed RodA, RodB, and RodC in Class I, and, thus,
 as competent to form rodlet layers."].
@@ -17,5 +17,7 @@ structure, hydrophobicity, physical-resistance, and immune-inertia phenotypes
 sporulation, conidial hydrophobicity, resistance to physical insult or anionic
 dyes, and immunological inertia of the conidia."].
 
-The review therefore accepts RodC as a conidial spore-wall hydrophobin while
-not projecting RodA's morphogenesis and immune-masking roles onto it.
+The review therefore accepts RodC as a conidial spore-wall hydrophobin, marks
+the automated structural-constituent prediction as over-annotated pending direct
+functional evidence, and does not project RodA's morphogenesis or immune-masking
+roles onto it.

@@ -1,6 +1,6 @@
 # rodB notes
 
-`rodB` encodes a class-I hydrophobin paralog of RodA. The 2018 *A. fumigatus*
+`rodB` encodes a class-I hydrophobin paralog of RodA. The 2017 *A. fumigatus*
 hydrophobin study placed RodA, RodB, and RodC in class I by sequence analysis
 [PMID:29371496, "Sequence analysis in silico placed RodA, RodB, and RodC in
 Class I, and, thus, as competent to form rodlet layers."].
@@ -18,5 +18,6 @@ and conidial immune inertia in the tested deletion panel [PMID:29371496, "In
 A. fumigatus, only RodA is responsible for all tested phenotypes:
 hydrophobicity, CW integrity, and phialides modifications"].
 
-The review therefore accepts RodB as a conidial spore-wall hydrophobin while
-avoiding any RodA-like process annotation.
+The review therefore accepts RodB as a conidial spore-wall hydrophobin, marks
+the automated structural-constituent prediction as over-annotated pending direct
+functional evidence, and avoids any RodA-like process annotation.

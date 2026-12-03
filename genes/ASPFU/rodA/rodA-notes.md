@@ -23,7 +23,7 @@ RodA add-back reduces NET formation [PMID:20442864, "Consistently, addition of
 purified hydrophobin RodA to rodA mutant conidia reduced the NET formation
 (Figure 7B)."].
 
-The 2018 hydrophobin deletion panel reinforces RodA specificity. It localized
+The 2017 hydrophobin deletion panel reinforces RodA specificity. It localized
 RodA, RodB, and RodC to conidia, but only RodA accounted for the assayed rodlet,
 sporulation, conidial hydrophobicity, anionic-dye/physical-insult resistance,
 and immune-inertia phenotypes [PMID:29371496, "Only RodA, however, is
