@@ -149,7 +149,10 @@ evidence, not independent evidence.
   GIRK2wv is expressed in mammalian cells it is impermeable to Ca(2+)"], and in weaver dopamine
   neurons Ca2+ enters indirectly [PMID:15240766 "they mediate membrane depolarization and an
   indirect Ca2+ influx through VGCC rather than via wvGIRK2 channels"]. Direct Ca2+ permeability is
-  reported for L171R only [PMID:29852244], and for weaver in oocytes [PMID:8986828]. The review
+  reported for L171R on heterologous expression [PMID:29852244 "lost K+ selectivity and gained
+  Ca2+ permeability"] and for weaver in oocytes [PMID:8986828 "We also show that the wvGIRK2
+  channel is permeable to Ca2+"]. The difference may follow the expression system and not the
+  variant; the L171R result has not been tested in native tissue. The review
   description was narrowed accordingly.
 - Lead, not verified here: GTEx v8 median expression of KCNJ6 is reported as 0.025 TPM in
   subcutaneous adipose against about 8 TPM in cerebellum, which would favour a neurally relayed
@@ -178,8 +181,20 @@ The local bioinformatics results were not given to it and are not quoted in it.
 - Own reading: the expression argument is the relevant one. A toxic cation leak can only harm cells
   that express the channel, so near-absent adipocyte expression argues for a neurally relayed
   origin (hypothalamic or autonomic), in line with GIRK2 in AgRP neurons controlling adiposity in
-  mice [PMID:37594983]. The IMPC null result is weak evidence either way, because the disease
+  mice [PMID:37594983 "NPY/AgRP neuron-selective deletion of the GIRK2 subunit results in a
+  persistently increased excitability of the NPY/AgRP neurons"]. The IMPC null result is weak evidence either way, because the disease
   alleles are gain of function and the null is not a model of them.
 - Effect on the review: none yet. The knowledge gap (mechanism of the lipodystrophy) stands: the
   report narrows where to look but no experiment shows the route. If the expression figures are
   verified, the second suggested experiment should be reworded to test the neural route first.
+
+### 2026-12-03 review round on the follow-up PR
+
+- Description: the Ca2+ statement now attributes the difference to the expression system (oocytes
+  versus mammalian cells and native neurons), not to the variant, and notes that the L171R
+  case was reported without lipodystrophy [PMID:29852244 "similar to the Keppen-Lubinsky
+  syndrome but without lipodystrophy"].
+- Both OpenScientist reports are now `file:` references in the review, with findings and a
+  `reference_review` (correctness UNVERIFIED, since their figures were not re-derived).
+- Not done: pruning the 1.6 MB single-cell panel among the adipose report's artifacts. Provider
+  artifacts are kept verbatim under the repository rule against hand-editing them.
