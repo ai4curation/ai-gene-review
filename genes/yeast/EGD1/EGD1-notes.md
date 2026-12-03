@@ -52,3 +52,48 @@
   question instead of a proposed term; the signal is in UniProt and the gene
   name, but there is not enough current evidence in this review to make a new
   nuclear MF or BP assertion.
+
+## 2026-12-03 PR #3747 reviewer follow-up (second pass)
+
+- Dropped the `finding_review` on PMID:9482879. It had marked the 1998
+  targeting finding `DISPUTED`/`superseded_by: [PMID:10219998]` on the quote
+  "In vivo, however, the lack of NAC does not cause secretion of signal-less
+  invertase in yeast." That sentence is a negative result on *mis*targeting of a
+  signal-less reporter, framed against the "NAC prevents inappropriate
+  targeting" hypothesis stated in the sentence before it
+  (`publications/PMID_10219998.md:47-50`). It does not contest PMID:9482879's
+  claim of *slight defects in correct targeting* to ER and mitochondria, so the
+  two statements address different models and the paper was not disputed. The
+  curation argument that previously sat in `review_notes` now sits in the
+  `GO:0015031` row's `review.reason`, where the decision belongs.
+- Removed the "is no longer live" clause from the two retired `GO:0005515`
+  removal reasons (PMID:16554755, PMID:27107014). Per
+  `docs/goa_source_refresh.md:50-51`, retirement "records disappearance from the
+  current annotation snapshot; it is not a biological REMOVE judgment", so
+  `retired: true` and the action are orthogonal. Both reasons now rest on
+  uninformativeness of the root molecular-function term alone, which is the
+  actual ground for the removal.
+- Recoded the `NEW GO:0044183` row from `IDA` to `IMP`. PMID:26618777's assays
+  are plasmid-borne expression of individual NAC subunits in a `nacΔssbΔ`
+  deletion background scored by aggregation and by growth on L-canavanine or
+  hygromycin B — mutant-phenotype evidence, not a direct assay of chaperone
+  activity on a substrate. Dropped the ribosome-dependence quote from that row's
+  `supported_by`, since it speaks to ribosome association rather than to the
+  chaperone claim.
+- Replaced the two paraphrased `file:` quotes against
+  `EGD1-deep-research-falcon.md` with verbatim text from that file; the previous
+  string ("Falcon literature synthesis supports EGD1 as beta-NAC ...") did not
+  occur in it.
+- Re-pointed the ComplexPortal `GO:0005854` quote at subunit composition and
+  heterodimer dominance, which is what the membership row asserts; the previous
+  quote supported transient ribosome binding instead.
+
+### Why this review and `genes/yeast/EGD2` diverge on GO:0044183
+
+EGD1 carries both the `MODIFY` on the retired `GO:0051082` row *and* a separate
+`NEW GO:0044183` row; EGD2 carries the `MODIFY` alone. This is deliberate: a
+`proposed_replacement_terms` entry on a retired row never materialises as an
+annotation, because the row it replaces is no longer in the snapshot, so the
+chaperone activity would otherwise have no live molecular-function route on
+EGD1. A future re-review should not "fix" either gene toward the other without
+deciding that question for both.
