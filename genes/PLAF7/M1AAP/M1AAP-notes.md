@@ -38,3 +38,10 @@
   keeps the accepted GO:0006508 rows as true broad proteolysis parents, cites
   Azimzadeh et al.'s membrane-fraction sentence on GO:0020005, and separates the
   p120 parasitophorous-vacuole lumen pool as GO:0020004.
+- The round-3 AI review correctly pointed out that the PMID:20591164
+  membrane-fraction sentence describes membrane fractions from washed parasite
+  pellets, not direct PVM isolation. That supersedes the previous GO:0020005
+  reasoning: the PVM row is now retained only as deference to UniProt's
+  interpretation of Azimzadeh et al.'s p120 PV-trafficking data, the primary
+  paper's saponin-release result carries GO:0020004, and UniProt's CC:CAUTION is
+  cited on the nucleus rows rather than on the cytoplasm granularity decision.
