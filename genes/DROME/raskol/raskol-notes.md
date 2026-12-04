@@ -47,10 +47,10 @@ Context: raskol is the closest experimentally characterised relative of AEDAE/A0
 
 ### Decisions
 - GO:0005096 IBA: ACCEPT (core; inferred).
-- cytoplasm EXP/IEA: KEEP_AS_NON_CORE.
+- cytoplasm EXP/IEA: TOO_GENERAL where a specific cortical or plasma membrane row is asserted.
 - plasma membrane, apical plasma membrane, apical cortex: ACCEPT.
-- GO:0046580 ISS (from gap-2, same SF60): ACCEPT, flagged as inferred.
-- GO:1902531 IBA: KEEP_AS_NON_CORE because the family-root term is sound but too broad to name as Raskol's core process while its fly GTPase substrate is unknown.
+- GO:0046580 ISS (from gap-2, same SF60): UNDECIDED.
+- GO:1902531 IBA: UNDECIDED because the family-root term is too broad while Raskol's fly GTPase substrate and concrete output process remain unknown.
 - Not added: border follicle cell migration (GO:0007298) and cell-cell junction /
   adherens junction. BC migration rests on a single RNAi line without rescue, and the
   junction evidence is only light-microscopy colocalisation. Both are raised as questions
@@ -64,4 +64,4 @@ signalling.
 
 ## 2026-12-04 GTPase branch policy follow-up
 
-This row-rework batch applies cmungall's option-C small-GTPase ruling locally to `raskol`: the family-root intracellular-signaling BP row is kept non-core while the fly substrate and concrete downstream process remain unknown. GO has not obsoleted these family-level terms yet, so this records a project-local decision rather than a merged ontology change.
+This row-rework batch applies cmungall's option-C small-GTPase ruling locally to `raskol`: the Ras-family and family-root intracellular-signaling BP rows are left undecided while the fly substrate and concrete downstream process remain unknown. GO has not obsoleted these family-level terms yet, so this records a project-local decision rather than a merged ontology change.
