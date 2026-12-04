@@ -43,10 +43,19 @@ intermediate.
 - Keep `GO:0000981 DNA-binding transcription factor activity, RNA polymerase
   II-specific`. No paper in the cache maps FumR binding sites, but the fungal
   Zn2Cys6 DNA-binding domain plus loss of cluster transcription after `fumR`
-  deletion support the exact InterPro2GO molecular-function row.
+  deletion support the exact InterPro2GO molecular-function row. The same
+  InterPro2GO mapping gives only generic `GO:0006355 regulation of
+  DNA-templated transcription` on the process side; the Pol-II specificity of
+  the molecular-function mapping is why that process row is modified to
+  `GO:0006357 regulation of transcription by RNA polymerase II`.
 - Keep `GO:0005634 nucleus` from UniProtKB-SubCell. The location is predicted by
   PROSITE-ProRule, but it is the expected active compartment for a eukaryotic
   DNA-binding transcription factor.
 - Keep `GO:0008270 zinc ion binding` as non-core, because it is the structural
   cofactor of the Zn2Cys6 DNA-binding module rather than the main molecular
   activity.
+- Do not add `GO:0045944 positive regulation of transcription by RNA polymerase
+  II` in this pass. FumR is clearly a positive regulator of Pol-II-transcribed
+  biosynthetic genes, but its direct binding sites have not been mapped and the
+  more specific process rows already capture the sign on the fumagillin and
+  pseurotin A pathways.
