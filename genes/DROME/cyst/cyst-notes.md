@@ -30,3 +30,7 @@
 - **Proposed `NEW` annotations from uncurated founding paper `PMID:31409654` (full text cached)**:
   1. `GO:0005912` (`adherens junction`, `IDA`, `is_active_in`, `PMID:31409654`) — apico-lateral adherens junction belt where Cysts is recruited by Crumbs and Bazooka/Par3 to activate Rho1.
   2. `GO:0034332` (`adherens junction organization`, `IMP`, `involved_in`, `PMID:31409654`) — maternal/zygotic `cyst` loss disrupts adherens junction myosin II assembly and belt integrity, collapsing embryonic epithelia into cysts.
+
+## 2026-12-04 GTPase branch policy follow-up
+
+This row-rework batch applies cmungall's option-C small-GTPase ruling locally to `cyst`: family-level small-GTPase/Rho branch BP rows are retagged in favor of the specific adherens-junction output plus the Rho1 GEF activity. GO has not obsoleted these family-level terms yet, so this records a project-local decision rather than a merged ontology change.

@@ -74,3 +74,7 @@ no review exists in the repo (only genes/EQUAS/RASGEF1A, the donkey ortholog).
   PAINT tables); no subfamily-placement disagreement to report.
 - grep of modules/ for RASGEF1/Rap2/PTHR23113 matched only modules/t_cell_receptor_signaling.yaml,
   and only via the unrelated adaptor GRAP2; no module contains RASGEF1A or a Rap2 pathway.
+
+## 2026-12-04 GTPase branch policy follow-up
+
+This row-rework batch applies cmungall's option-C small-GTPase ruling locally to horse RASGEF1A: family-level Ras and small-GTPase BP rows are left undecided until the physiological substrate and downstream output are known. Human RASGEF1A carries equivalent branch rows from the same Ura/Yaman evidence and is intentionally deferred to a later batch, so its current branch-row actions are not a species-level disagreement. GO has not obsoleted these family-level terms yet, so this records a project-local decision rather than a merged ontology change.

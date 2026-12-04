@@ -29,3 +29,7 @@ DONKEY40 cohort review (ProtNLM2 evaluation). Unreviewed TrEMBL entry from the E
 - Changes: GO:0007265 Ras protein signal transduction ACCEPT -> KEEP_AS_NON_CORE (Ras specificity disputed); core process now GO:0007264 small GTPase-mediated signal transduction (GO:0032486 Rap and GO:0007265 Ras are siblings under it; in vivo substrate unknown, so I did not MODIFY to Rap). GEF activity ACCEPT; plasma membrane, cell migration and positive regulation of Ras signal transduction KEEP_AS_NON_CORE, with reasons rewritten and primary-paper quotes added. Description rewritten to state the substrate conflict.
 - Modules: none contain RASGEF1A (modules/erk_cascade.yaml, kit_signaling.yaml, fgfr_signaling.yaml match only via PTHR23113/SOS).
 - Next relative: human RASGEF1A Q8N9B8 (ortholog, same SF172; the experimentally characterised member). No review in repo.
+
+## 2026-12-04 GTPase branch policy follow-up
+
+This row-rework batch applies cmungall's option-C small-GTPase ruling locally to donkey RASGEF1A: family-level Ras and small-GTPase BP rows are left undecided until the physiological substrate and downstream output are known. Human RASGEF1A carries equivalent branch rows from the same Ura/Yaman evidence and is intentionally deferred to a later batch, so its current branch-row actions are not a species-level disagreement. GO has not obsoleted these family-level terms yet, so this records a project-local decision rather than a merged ontology change.

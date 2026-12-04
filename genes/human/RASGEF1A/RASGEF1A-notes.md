@@ -71,3 +71,7 @@ GO:0005085 is the most specific MF term available.
 For transfer to orthologs: only the GEF activity is experimentally established, and only
 in vitro (two human studies). The substrate (Rap2 vs H/K/N-Ras), localization and
 cellular process roles are inferred or disputed.
+
+## 2026-12-04 GTPase branch policy follow-up
+
+This row-rework batch applies cmungall's option-C small-GTPase ruling to the donkey and horse RASGEF1A orthologs. Human RASGEF1A carries equivalent family-level branch rows from the same Ura/Yaman evidence and is intentionally deferred to a later batch, so its current branch-row actions are not a species-level disagreement. GO has not obsoleted these family-level terms yet, so this records a project-local deferral rather than a merged ontology change.

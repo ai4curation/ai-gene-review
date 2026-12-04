@@ -61,3 +61,7 @@ Experimentally established in fly: localisation only (apical cortex, apical PM, 
 DE-cad contacts, cytoplasm), plus RNAi phenotypes in BC adhesion and protrusion polarity.
 Inferred, not measured in fly: GTPase activator activity and negative regulation of Ras
 signalling.
+
+## 2026-12-04 GTPase branch policy follow-up
+
+This row-rework batch applies cmungall's option-C small-GTPase ruling locally to `raskol`: the family-root Ras/signaling BP row is left undecided because the fly substrate and concrete downstream process are still unknown. GO has not obsoleted these family-level terms yet, so this records a project-local decision rather than a merged ontology change.
