@@ -41,7 +41,7 @@ of EMP1 into the host cell.
 | `GO:0030430 host cell cytoplasm` | `ACCEPT` | PTP7 is exported beyond the parasite into host erythrocyte cytoplasmic puncta. |
 | `GO:0030581 symbiont intracellular protein transport in host` | `ACCEPT` | PTP7 is required for the host-cytoplasmic leg of EMP1 transport from Maurer's clefts to the erythrocyte membrane. |
 | `GO:0031982 vesicle` | `ACCEPT` | Immunogold and co-occurrence data place PTP7 at vesicle-like structures / electron-dense vesicles. |
-| `GO:0043657 host cell` | `KEEP_AS_NON_CORE` | The same localization work exports PTP7 into the host cell but resolves the core trafficking sites to host cell cytoplasm, Maurer's clefts and vesicle-like puncta. |
+| `GO:0043657 host cell` | `TOO_GENERAL` | The same localization work resolves PTP7 to host cell cytoplasm, Maurer's clefts and vesicle-like puncta. |
 
 ## PANTHER and PAINT follow-up
 
