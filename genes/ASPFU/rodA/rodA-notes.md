@@ -49,7 +49,9 @@ rodlet-layer assembly role. It does not propose broader `GO:0048315 conidium
 formation`: the reported 65% sporulation decrease was cited to an earlier study,
 the conidiation assay recovers spores by vortexing malt slants with Tween-water,
 and the same Valsecchi sentence notes that `rodA` conidia formed cell clumps.
-Cellular-component rows stop at the established corpus term `GO:0031160 spore
-wall`, rather than the more specific asexual-spore child, so the existing GOA
-rows can be compared directly with the merged hydrophobin reviews; the
-asexual-spore specificity is captured on the process row.
+Cellular-component rows stop at `GO:0031160 spore wall`, rather than
+`GO:0097515 asexual spore wall`, because RodA deposition is not confined to the
+conidial wall: Valsecchi et al. detected RodA in conidia, biofilm, and the
+phialides of the conidial head, and their phenotype summary included RodA-only
+effects on conidial wall integrity and phialide modification. That is also why
+`GO:0009277 fungal-type cell wall` is retained beside the spore-wall rows.
