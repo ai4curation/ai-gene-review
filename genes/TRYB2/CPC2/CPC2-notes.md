@@ -8,6 +8,10 @@
 
 - The two bare `GO:0005515` protein-binding rows cite true CPC1 and TLK1 interaction data, but no specific GO molecular-function term is established for CPC2. The CPC1/CPC2/AUK1 complex row and the CPC/TLK1 chromosome-segregation and cytokinesis process rows capture the functional content better than generic binding.
 
+- Hu et al. 2014 mapped the CPC2 residues 191-200 as required for CPC1 interaction, with residues 171-190 contributing to the interaction [PMID:24224936, "Residues 191–200 in TbCPC2 are also required for interaction with TbCPC1 (Fig. 8C), but additional residues from residue 171–190 likely also contribute to the interaction with TbCPC1 as shown by the weak interactions between them and TbCPC1 (Supplemental Fig. 2B)."].
+
+- Ballmer and Akiyoshi extended the trypanosome CPC from the original AUK1-CPC1-CPC2 complex to a pentameric Aurora B/INCENP-CPC1/CPC2/KIN-A/KIN-B complex and found that CPC2's N-terminal domain is needed for kinetochore localization [PMID:38564240, "In contrast, deletion of the N-terminal domains of INCENPCPC1 or CPC2 impaired kinetochore localization (Figure 3—figure supplement 1G and I)."].
+
 - PMID:19714224 called Tb11.01.6470 `PNT2` while studying the PUF9 regulon; this is the same locus as CPC2. Its C-terminal myc localization to the mitotic spindle midzone supports the CPC2 spindle-microtubule row.
 
 - The HTP mitochondrial row is the one weak CPC2 row. The live TrypTag JSON record for `Tb927.11.14840` retrieved from `tryptag.org` on 2026-12-04 has a C-terminal call with `mitochondrion`, weak, and `spindle`, plus a separate N-terminal `cytoplasm` points call with faint and targeting-warning flags. The weak mitochondrion signal is kept as non-core rather than core because the directed CPC literature repeatedly places CPC2 in the nucleus/spindle/CPC/cytokinesis trajectory and no mitochondrial CPC2 role is known.
