@@ -77,4 +77,4 @@ no review exists in the repo (only genes/EQUAS/RASGEF1A, the donkey ortholog).
 
 ## 2026-12-04 GTPase branch policy follow-up
 
-This row-rework batch applies cmungall's option-C small-GTPase ruling locally to horse RASGEF1A: family-level Ras and small-GTPase BP rows are left undecided until the physiological substrate and downstream output are known. Human RASGEF1A carries equivalent branch rows from the same Ura/Yaman evidence and is intentionally deferred to a later batch, so its current branch-row actions are not a species-level disagreement. GO has not obsoleted these family-level terms yet, so this records a project-local decision rather than a merged ontology change.
+This row-rework batch applies cmungall's option-C small-GTPase ruling locally to horse RASGEF1A: the Ras-subfamily BP rows are left undecided until the physiological substrate and downstream output are known, while the substrate-agnostic `GO:0007264` row is kept because it remains true under either Rap2- or Ras-specific readings. GO has not obsoleted these family-level terms yet, so this records a project-local decision rather than a merged ontology change.

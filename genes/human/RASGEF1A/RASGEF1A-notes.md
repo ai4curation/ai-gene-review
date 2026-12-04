@@ -74,4 +74,4 @@ cellular process roles are inferred or disputed.
 
 ## 2026-12-04 GTPase branch policy follow-up
 
-This row-rework batch applies cmungall's option-C small-GTPase ruling to the donkey and horse RASGEF1A orthologs. Human RASGEF1A carries equivalent family-level branch rows from the same Ura/Yaman evidence and is intentionally deferred to a later batch, so its current branch-row actions are not a species-level disagreement. GO has not obsoleted these family-level terms yet, so this records a project-local deferral rather than a merged ontology change.
+This row-rework batch applies cmungall's option-C small-GTPase ruling to the donkey and horse RASGEF1A orthologs. Their Ras-subfamily branch rows remain unresolved for the same reason noted above for human RASGEF1A, while the substrate-agnostic `GO:0007264` row remains the coarse process that both Rap2 and Ras interpretations support. GO has not obsoleted these family-level terms yet, so this records a project-local deferral rather than a merged ontology change.

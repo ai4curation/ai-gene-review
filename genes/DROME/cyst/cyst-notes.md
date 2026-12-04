@@ -22,8 +22,8 @@
 
 ## 4. Audit of Existing GOA Rows (10 rows) & Conservative `NEW` Additions (2 rows)
 - **`GO:0005085` (`guanyl-nucleotide exchange factor activity`)** (`IBA`, `IDA` `PMID:36917931`, `IEA`, `ISS` from *Drosophila* paralog `FB:FBgn0023172` = `RhoGEF2`): All 4 rows `ACCEPT`. Note on the FlyBase `ISS` rows (`GO:0005085` and `GO:0035025` from `FB:FBgn0023172`): `FBgn0023172` is *Drosophila* `RhoGEF2` (`PDZ-RhoGEF` family `PTHR12858`), a paralogous Rho1-specific Dbl GEF rather than an ortholog, but both `GO:0005085` and `GO:0035025` are independently confirmed directly on `cyst` (`PMID:31409654`, `PMID:36917931`).
-- **`GO:0007264`** (`IBA`) and **`GO:0035023`** (`IBA`): Both `MODIFY` -> `GO:0035025` (`positive regulation of Rho protein signal transduction`), already present on `cyst` and directly established in vivo (`PMID:31409654`, `PMID:36917931`).
-- **`GO:0035025`** (`ISS`): `ACCEPT` (core process, directly supported on `cyst` by `PMID:31409654` and `PMID:36917931`).
+- **`GO:0007264`** (`IBA`) and **`GO:0035023`** (`IBA`): Both `MODIFY` -> `GO:0035025` (`positive regulation of Rho protein signal transduction`), which is directly established in vivo (`PMID:31409654`, `PMID:36917931`).
+- **`GO:0035025`** (`ISS`): `MODIFY` -> `GO:0034332` (`adherens junction organization`), the concrete output of Cysts Rho1 GEF activity.
 - **`GO:0005737` (`cytoplasm`, `IEA`)**: `MODIFY` -> `GO:0005938` (`cell cortex`, cytoplasmic `part_of` descendant) alongside junctional/furrow membrane-proximal compartments `GO:0005912` (`adherens junction`) and `GO:0090688` (`cleavage furrow rim`).
 - **`GO:0090688` (`cleavage furrow rim`, `IDA` `PMID:36917931`)**: `ACCEPT`.
 - **`GO:1902408` (`mitotic cytokinesis, division site positioning`, `IEP` `PMID:36917931`)**: `MARK_AS_OVER_ANNOTATED` — in `PMID:36917931`, Cysts acts during late contractile ring ingression to mediate neighbor mechanosensing and daughter-daughter membrane juxtaposition for de novo junction formation, rather than positioning the mitotic division plane prior to furrow initiation (and `IEP` is an expression/localization code inappropriate for division-site positioning).

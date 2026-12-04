@@ -6,4 +6,4 @@ Provider deep research was unavailable for this pass: Falcon required `agentapi`
 
 ## 2026-12-04 GTPase branch policy follow-up
 
-This row-rework batch applies cmungall's option-C small-GTPase ruling locally to Sos: family-level Ras/Rac BP rows are over-annotated or left undecided unless the row's own evidence identifies a specific downstream output. GO has not obsoleted these family-level terms yet, so this records a project-local decision rather than a merged ontology change.
+This row-rework batch applies cmungall's option-C small-GTPase ruling locally to Sos by restoring the directly supported Ras/Rac rows as valid current annotations while keeping the specific RTK/Robo outputs in core. GO has not obsoleted these family-level terms yet, so this records a project-local decision rather than a merged ontology change.

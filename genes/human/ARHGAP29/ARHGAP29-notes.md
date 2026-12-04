@@ -91,4 +91,4 @@ follow those actual records, while external reading is documented separately.
 
 ## 2026-12-04 GTPase branch policy follow-up
 
-This row-rework batch applies cmungall's option-C small-GTPase ruling locally to ARHGAP29: the broad Rho-cycle and negative-small-GTPase BP rows are not retained as downstream processes, while the Rho-directed GAP activity is tied to the specific endothelial-barrier output. GO has not obsoleted these family-level terms yet, so this records a project-local decision rather than a merged ontology change.
+This row-rework batch applies cmungall's option-C small-GTPase ruling locally to ARHGAP29: the Rho-directed GAP activity is now tied to the specific stress-fiber assembly output from the Rap1/RASIP1/RADIL pathway, while otherwise valid broad Rho-cycle rows are either retained or marked too general according to the current schema actions. GO has not obsoleted these family-level terms yet, so this records a project-local decision rather than a merged ontology change.

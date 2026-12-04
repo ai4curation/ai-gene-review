@@ -50,7 +50,7 @@ Context: raskol is the closest experimentally characterised relative of AEDAE/A0
 - cytoplasm EXP/IEA: KEEP_AS_NON_CORE.
 - plasma membrane, apical plasma membrane, apical cortex: ACCEPT.
 - GO:0046580 ISS (from gap-2, same SF60): ACCEPT, flagged as inferred.
-- GO:1902531 IBA: MODIFY to GO:0046580 (the general root-node term is refined to the descendant the gene already carries).
+- GO:1902531 IBA: KEEP_AS_NON_CORE because the family-root term is sound but too broad to name as Raskol's core process while its fly GTPase substrate is unknown.
 - Not added: border follicle cell migration (GO:0007298) and cell-cell junction /
   adherens junction. BC migration rests on a single RNAi line without rescue, and the
   junction evidence is only light-microscopy colocalisation. Both are raised as questions
@@ -64,4 +64,4 @@ signalling.
 
 ## 2026-12-04 GTPase branch policy follow-up
 
-This row-rework batch applies cmungall's option-C small-GTPase ruling locally to `raskol`: the family-root Ras/signaling BP row is left undecided because the fly substrate and concrete downstream process are still unknown. GO has not obsoleted these family-level terms yet, so this records a project-local decision rather than a merged ontology change.
+This row-rework batch applies cmungall's option-C small-GTPase ruling locally to `raskol`: the family-root intracellular-signaling BP row is kept non-core while the fly substrate and concrete downstream process remain unknown. GO has not obsoleted these family-level terms yet, so this records a project-local decision rather than a merged ontology change.
