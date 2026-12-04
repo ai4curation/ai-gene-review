@@ -868,6 +868,16 @@ any file that others cite. A quote whose source has no readable text (`url`, `GO
 that predate the check are in `conf/quote_check_baseline.yaml`, which only shrinks
 (`just validate-quotes --prune-baseline`).
 
+**Signed excerpts and the 0.9 upgrade baseline.** A literature quote missing
+from `publications/` also verifies on an exact match against
+`signed_excerpts/<STEM>.yaml`, which is synced from a private full-text store by
+`just sync-signed-excerpts` and never written by hand (`docs/signed_excerpts.md`).
+Quotes that linkml-reference-validator 0.9 newly rejects (whole-word matching,
+newly checked findings and titles) are listed by cause in the shrink-only
+`conf/lrv_upgrade_baseline.yaml` and only warn. Never add to it: fix the quote
+(or the welded publication), then `just lrv-upgrade-baseline prune`
+(`docs/lrv_upgrade_baseline.md`).
+
 **Never cite a GOA file as support.** `GENE-goa.tsv` lists the annotations
 under review: it says what is annotated, never why it is true, so a
 `supported_by` entry pointing at it cites an annotation as evidence for itself.
