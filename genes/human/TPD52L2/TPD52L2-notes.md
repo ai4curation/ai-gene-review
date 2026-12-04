@@ -18,6 +18,9 @@ Falcon and Perplexity-lite deep-research providers were unavailable.
 - UniProt infers TPD52L2 homo- or heteromeric D52-family assembly by similarity;
   the current cached direct human evidence does not establish TPD52L2-specific
   homodimerization.
+- The reviewed TPD52L2 record also reports that D54 interacts with MAL2, a
+  member of the MAL proteolipid family identified by two-hybrid interaction
+  with TPD52-like proteins.
 - The InterPro2GO carbohydrate-metabolic-process row comes from IPR012341, a
   broad 6-hairpin glycosidase-like superfamily match. The TPD52 literature and
   UniProt record do not support a glycosidase or carbohydrate pathway function
@@ -28,4 +31,4 @@ Falcon and Perplexity-lite deep-research providers were unavailable.
 - Keep RNA binding as non-core.
 - Keep broad cytoplasm as non-core.
 - Remove the InterPro2GO carbohydrate metabolism row.
-- Remove every bare `GO:0005515` row as uninformative.
+- Remove every seeded bare `GO:0005515` row as uninformative.

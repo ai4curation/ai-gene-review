@@ -29,5 +29,6 @@ Falcon and Perplexity-lite deep-research providers were unavailable.
   direct for the row but it is not a broadly conserved TPD52-family function.
 - Treat the G2/M row as over-annotated because the cached evidence shows
   expression timing and a mitotic-completion phenotype rather than a G2/M step.
-- Remove every bare `GO:0005515` row as uninformative while leaving each
+- Remove bare `GO:0005515` rows as uninformative unless the row's own evidence
+  supports a more specific binding term by MODIFY; leave each
   `supporting_entities` value on its own row.

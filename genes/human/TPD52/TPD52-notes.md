@@ -24,13 +24,18 @@ Falcon and Perplexity-lite deep-research providers were unavailable.
 - PMID:16112108 is abstract-only and is primarily a TPD52L1/D53 G2/M paper;
   the abstract mentions D52 overexpression causing multinucleation but does not
   state the TPD52 cytoplasm or perinuclear localization assay.
+- The reviewed TPD52 record identifies TPD52 as prostate-specific
+  androgen-responsive PrLZ and cites Wang et al. for PrLZ splice variants that
+  interact with 14-3-3 proteins.
 
 ## Curation decisions
 
 - Keep homodimerization as the clearest specific molecular function.
-- Remove every bare `GO:0005515` row as uninformative while preserving each
-  GOA row and its `supporting_entities` list.
-- Leave direct calcium binding, ER, and the D53-paper TPD52 localization rows
-  undecided because the cached records do not expose the figure-level evidence.
+- Remove bare `GO:0005515` rows as uninformative unless the row's own evidence
+  supports a more specific binding term by MODIFY.
+- Treat direct calcium binding as over-annotated because the abstract shows
+  Ca(2+)-dependent annexin VI association rather than a TPD52 calcium-binding
+  assay; leave ER and the D53-paper TPD52 localization rows undecided because
+  the cached records do not expose the figure-level evidence.
 - Treat B-cell differentiation, anatomical morphogenesis, secretion and synapse
   calls as over-annotated relative to the cached evidence.

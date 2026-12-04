@@ -23,5 +23,6 @@ Falcon and Perplexity-lite deep-research providers were unavailable.
   self-interaction is represented by a specific term rather than by bare
   protein binding.
 - Keep the inherited cytoplasm row as non-core.
-- Remove every seeded bare `GO:0005515` row as uninformative while preserving
-  each separate GOA row.
+- Remove seeded bare `GO:0005515` rows as uninformative unless the row's own
+  evidence supports a more specific binding term by MODIFY; preserve each
+  separate GOA row.
