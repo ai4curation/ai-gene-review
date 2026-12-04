@@ -11,6 +11,9 @@ papers instead.
   protein. The abstract-only Verplaetse et al. cache supports glycosome membrane
   localization, PEX5 and PEX14 binding, and an RNAi phenotype that missorts
   glycosomal matrix proteins and kills parasites.
+- Because PEX13.1's cytosolic C-terminal half binds both PEX5 and PEX14, it
+  supports an explicit `GO:0030674` protein-macromolecule adaptor activity row
+  for coupling the PTS1 receptor to the glycosomal membrane docking complex.
 - Bauer et al. found that PEX13.1 is glycosomal in glucose-rich procyclic
   medium and shifts to an ER-associated pool under low glucose; both the
   endoplasmic reticulum and endoplasmic reticulum membrane rows are therefore

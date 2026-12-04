@@ -16,9 +16,14 @@ papers instead.
   partly overlap PEX13.1.
 - PEX13.2 depletion in procyclic cells changes glycosome number, size, and
   density and preferentially disrupts PTS2 reporter import. GO:0044743 is
-  therefore too broad and should be replaced by GO:0016560.
+  therefore too broad and should be replaced by GO:0016560, while the
+  glycosome-organization phenotype is kept as non-core because it may be
+  downstream of importomer defects.
 - The bare PEX13.2-PEX13.1 protein-binding row is removed as uninformative; the
   biologically meaningful complex is the PEX13-PEX14 glycosomal importomer.
+- PEX13.2's interaction with PEX13.1 and PEX14 in parasite co-IPs supports an
+  explicit `GO:0030674` protein-macromolecule adaptor activity row for its
+  accessory role in the PEX13-PEX14 importomer.
 - UniProt places PEX13.2 in PANTHER family PTHR19332, but there is no current
   PEX13.2 IBA row. This looks like a candidate PAINT propagation gap for
   kinetoplastid PEX13.2 members.
