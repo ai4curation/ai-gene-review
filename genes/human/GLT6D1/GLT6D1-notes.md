@@ -14,8 +14,9 @@ Reviewed as the orphan human SF27 member of PTHR10462.
 - No human donor, acceptor, glycan product or Golgi localization evidence was
   found in the seeded local record or in these two papers. The root
   glycosyltransferase and InterPro2GO catalytic rows are marked
-  `MARK_AS_OVER_ANNOTATED`, the Golgi row remains `UNDECIDED`, and the
-  root vesicle IBA is marked over-annotated because its sole seed is rat A3galt2.
+  `MARK_AS_OVER_ANNOTATED`, the Golgi row is retained as non-core based on a
+  broader set of three PAINT seeds, and the root vesicle IBA is marked
+  over-annotated because its sole seed is rat A3galt2.
 - The generic `GO:0016020` membrane row is retained because the sequence has a
   predicted transmembrane anchor and no more precise compartment is established.
 
