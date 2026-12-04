@@ -66,10 +66,10 @@ subcomplex paper already used by the existing T. brucei REL1 review.
   endogenously tagged proteins, we mapped the subcellular localization of 89% of
   the T. brucei proteome, a resource we call TrypTag."]. It also has a predicted
   N-terminal mitochondrial transit peptide.
-- The TrypTag rows include both mitochondrion and kinetoplast. The kinetoplast
-  call is plausible because maxicircle transcripts and many guide RNAs come from
-  the kinetoplast DNA network, but the core REL2-containing entity is the
-  soluble mitochondrial mRNA editing complex, not the kDNA itself.
+- The live TrypTag JSON record for `Tb927.1.3030` lists one successful
+  C-terminal localization call, `mitochondrion`, and no `kinetoplast` call;
+  its N-terminal tag failed at growth. The old GeneDB/TrypTag kinetoplast row
+  therefore needs a named source before it can be kept.
 - The Zhang et al. MitoCarta SVM row and the Gazestani et al. co-fractionation
   row are accepted only as secondary, genome-scale support that agrees with
   stronger direct editosome evidence [PMID:26991453 "The TbCFHC net suggested
@@ -84,8 +84,9 @@ subcomplex paper already used by the existing T. brucei REL1 review.
 - `GO:0005524 ATP binding`: KEEP_AS_NON_CORE because ATP binding is part of the
   ligase reaction.
 - `GO:0005739 mitochondrion`: ACCEPT for the HTP, IDA, IEA, and RCA rows.
-- `GO:0020023 kinetoplast`: KEEP_AS_NON_CORE for both the TrypTag and ARBA
-  rows; plausible but not the editosome's core location.
+- `GO:0020023 kinetoplast`: UNDECIDED for both the old GeneDB/TrypTag row and
+  the ARBA row because exact row-level REL2 kinetoplast support was not
+  available and the live TrypTag JSON record reports only mitochondrion.
 - `GO:0009451 RNA modification`: TOO_GENERAL for the ARBA row because the
   specific process is mitochondrial mRNA modification but the ARBA row's own
   evidence stops at the broader term.
