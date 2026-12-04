@@ -50,6 +50,13 @@ subcomplex paper already used by the existing T. brucei REL1 review.
   [PMID:14536071 "The TbREL2 subcomplex had a different composition, contained
   the TbMP57 terminal uridylyl transferase, and appeared to be coordinated by
   the TbMP81 zinc finger protein."].
+- Gao and Simpson then found that REL1 down-regulation inhibited both insertion
+  and deletion editing and summarized prior REL2 genetics as nonessential in
+  procyclic cells [PMID:12748175 "Together with the evidence that
+  down-regulation of REL2 has no effect on cell growth or on RNA editing in vivo
+  or in vitro, these data suggest that the REL1 RNA ligase may be active in vivo
+  in both U-insertion and U-deletion editing. The in vivo biological role of REL2
+  remains obscure."].
 - A later protein-protein interaction map of ~20S editosomes is consistent with
   this architecture: the common set includes two RNA ligases and OB-fold
   subunits that connect the U-addition/removal and ligation subcomplexes
@@ -64,12 +71,17 @@ subcomplex paper already used by the existing T. brucei REL1 review.
   ligase paper and by TrypTag genome-wide fluorescent tagging
   [PMID:36804636 "Here, using fluorescence microscopy and cell lines expressing
   endogenously tagged proteins, we mapped the subcellular localization of 89% of
-  the T. brucei proteome, a resource we call TrypTag."]. It also has a predicted
+  the T. brucei proteome, a resource we call TrypTag."]. It also has a predicted
   N-terminal mitochondrial transit peptide.
 - The live TrypTag JSON record for `Tb927.1.3030` lists one successful
   C-terminal localization call, `mitochondrion`, and no `kinetoplast` call;
   its N-terminal tag failed at growth. The old GeneDB/TrypTag kinetoplast row
   therefore needs a named source before it can be kept.
+- The live TrypTag JSON records retrieved from `tryptag.org` on 2026-12-04 list
+  a C-terminal `antipodal sites` call for REL1/Tb927.9.4360 but only a
+  C-terminal `mitochondrion` call for REL2/Tb927.1.3030. REL2 therefore
+  legitimately differs from the merged REL1 review, which keeps the same old
+  GeneDB/TrypTag and ARBA kinetoplast rows as non-core.
 - The Zhang et al. MitoCarta SVM row and the Gazestani et al. co-fractionation
   row are accepted only as secondary, genome-scale support that agrees with
   stronger direct editosome evidence [PMID:26991453 "The TbCFHC net suggested
@@ -79,8 +91,9 @@ subcomplex paper already used by the existing T. brucei REL1 review.
 ## Curation decisions
 
 - `GO:0003972 RNA ligase (ATP) activity`: ACCEPT for both the Rnl2/EC IEA and
-  the direct TAS row; ATP adenylation of REL2 and REL2-subcomplex insertion
-  editing support the activity.
+  the direct TAS row; ATP adenylation of REL2, REL2-subcomplex insertion editing
+  in vitro, and later REL1/REL2 knockdown genetics support a real REL2 ligase
+  whose nonredundant in vivo role remains unresolved.
 - `GO:0005524 ATP binding`: KEEP_AS_NON_CORE because ATP binding is part of the
   ligase reaction.
 - `GO:0005739 mitochondrion`: ACCEPT for the HTP, IDA, IEA, and RCA rows.
