@@ -15,6 +15,9 @@ Falcon and Perplexity-lite deep-research providers were unavailable.
 - The family PAINT cytoplasm row is seeded by TPD52, TPD52L1, TPD52L2 and
   chicken TPD52L1. It is a reasonable broad localization but should not be
   refined from the propagated row alone.
+- UniProt infers TPD52L2 homo- or heteromeric D52-family assembly by similarity;
+  the current cached direct human evidence does not establish TPD52L2-specific
+  homodimerization.
 - The InterPro2GO carbohydrate-metabolic-process row comes from IPR012341, a
   broad 6-hairpin glycosidase-like superfamily match. The TPD52 literature and
   UniProt record do not support a glycosidase or carbohydrate pathway function
