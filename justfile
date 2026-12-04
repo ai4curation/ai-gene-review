@@ -59,8 +59,11 @@ record-cassettes:
 rerecord-cassettes:
 	uv run pytest -m integration --vcr-record=all -x -v
 
+# The BioReason sitecustomize shim runs on import and has no doctests; importing
+# it as a test module also collides with an interpreter's own `sitecustomize`
+# (Homebrew Pythons ship one), so leave it out of collection.
 doctest:
-  uv run pytest  --doctest-modules src packages/aigr-benchmark/src projects/INTERPRO/extract_suspect_interpro_mappings.py
+  uv run pytest  --doctest-modules src packages/aigr-benchmark/src projects/INTERPRO/extract_suspect_interpro_mappings.py --ignore=src/ai_gene_review/_bioreason_sitecustomize
 
 mypy:
   uv run mypy src tests packages/aigr-benchmark/src packages/aigr-benchmark/tests --exclude "src/ai_gene_review/(datamodel|tools|export)/" --exclude "packages/aigr-benchmark/src/aigr_benchmark/datamodel/"

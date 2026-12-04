@@ -5,11 +5,10 @@ from __future__ import annotations
 import sys
 from collections import Counter
 from pathlib import Path
-from typing import Optional
+from typing import Annotated, Optional
 
 import typer
 import yaml
-from typing_extensions import Annotated
 
 from ai_gene_review.shadow_issues.guard import find_notification_hazards
 from ai_gene_review.shadow_issues.store import (

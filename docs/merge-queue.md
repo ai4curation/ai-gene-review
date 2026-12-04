@@ -27,15 +27,18 @@ validation. Validation-infrastructure changes retain full gene validation.
 Repo-wide literature/ontology revalidation and upstream PAINT verification retain
 their scheduled/manual coverage. This avoids refetching all literature per merge.
 
-Validation and tests run concurrently in the `validation (3.12)` and
-`suite (3.12)` jobs, each with its own checkout. Both use the same path rules in
+Validation and tests run concurrently in the `validation (3.12)` job and the
+`suite (3.12)`, `suite (3.13)` and `suite (3.14)` jobs, each with its own
+checkout. The suite matrix covers every supported CPython, from the
+`requires-python` floor to the newest stable release; validation is
+version-independent and runs on the floor only. Both use the same path rules in
 `.github/ci-path-filters.yaml`. The test job skips dependency setup when no tests
 are selected; merge groups always run the full suite. Only the validation job
 saves ontology, PANTHER and UniProt data caches; the test job can restore them
 but cannot publish data modified by fixtures.
 
 The final `test (3.12)` job retains the existing branch-protection context and
-requires **both** jobs to succeed. It runs even if a worker fails, is cancelled,
+requires the validation job and every suite job to succeed. It runs even if a worker fails, is cancelled,
 or is skipped, and rejects all those outcomes. No branch-protection setting
 needs to change. Splitting adds a second checkout and runner, trading some
 Actions minutes for a shorter critical path; compare merge-group wall time
@@ -84,9 +87,9 @@ earn review/check approval again. Already queued PRs are left alone by the agent
    Before creating it, check for an existing `merge-queue-main` rule to avoid duplicates.
 4. Verify an approved PR enters the queue, receives `test (3.12)` on its merge-group
    SHA, and merges after success. Watch queue-build duration, ejections and Actions
-   backlog when tuning concurrency. Eight groups can use up to sixteen runners
-   for `validation (3.12)` and `suite (3.12)`. Each short-lived `test (3.12)`
-   gate starts only after both workers finish, so it does not add a third
+   backlog when tuning concurrency. Eight groups can use up to thirty-two runners
+   for `validation (3.12)` and the three `suite` jobs. Each short-lived `test (3.12)`
+   gate starts only after all workers finish, so it does not add another
    simultaneous runner per group. Superseded builds still finishing and other
    Actions workloads can consume additional runners.
    Earlier failures or queue jumps can require rebuilding later speculative groups.

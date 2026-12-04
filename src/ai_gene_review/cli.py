@@ -7,10 +7,9 @@ import subprocess
 import time
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from typing import TYPE_CHECKING, List, Optional
+from typing import TYPE_CHECKING, Annotated, List, Optional, assert_never
 
 import typer
-from typing_extensions import Annotated, assert_never
 
 if TYPE_CHECKING:
     from ai_gene_review.etl.arba_match import RuleMatch

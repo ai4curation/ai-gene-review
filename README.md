@@ -25,6 +25,10 @@ The AI Gene Review tool helps researchers and curators:
    uv sync --group dev
    ```
 
+Python 3.12, 3.13 and 3.14 are supported and tested in CI. uv uses the version
+in `.python-version` (3.13) by default; pass `--python 3.14` (or another
+supported version) to `uv sync` to choose a different one.
+
 ### Basic Usage
 
 **Fetch gene data:**

@@ -5,6 +5,7 @@ import fnmatch
 import shlex
 from pathlib import Path
 import subprocess
+import tomllib
 
 import pytest
 
@@ -40,6 +41,24 @@ def test_queue_runs_required_check_without_cancelling_other_groups():
             assert "github.event_name == 'merge_group'" in step["if"]
     paint = next(s for s in steps if s.get("name", "").startswith("Verify PAINT slices"))
     assert "merge_group" not in paint["if"]
+
+
+def test_suite_matrix_covers_requires_python_floor_to_newest():
+    """The suite tests every supported CPython, starting at the declared floor."""
+    workflow = yaml.safe_load((ROOT / ".github/workflows/main.yaml").read_text())
+    versions = workflow["jobs"]["suite"]["strategy"]["matrix"]["python-version"]
+    project = tomllib.loads((ROOT / "pyproject.toml").read_text())["project"]
+    floor = project["requires-python"].removeprefix(">=")
+    assert versions[0] == floor
+    minors = [int(v.split(".")[1]) for v in versions]
+    assert minors == list(range(minors[0], minors[-1] + 1))
+    assert "3.14" in versions
+    classified = {
+        c.rsplit(" :: ", 1)[1]
+        for c in project["classifiers"]
+        if c.startswith("Programming Language :: Python :: 3.")
+    }
+    assert classified == set(versions)
 
 
 def test_queue_template_bounds_builds_and_introduces_no_bypass_actors():
