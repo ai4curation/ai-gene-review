@@ -52,6 +52,9 @@ open-access record), so that paper stays abstract-only.
   [PMID:11312102].
 - PlGF-activated FLT1 transphosphorylates KDR: "Activation of Flt1 by PGF resulted in
   intermolecular transphosphorylation of Flk1" [PMID:12796773].
+- Ligand-dependent mitogenic signalling: in cells expressing Flt1 alone, "VEGF had essentially no
+  effect on Flt 1 expressing cells", whereas "PIGF on the other hand induced DNA synthesis but not
+  migration of the Flt 1 cells" [PMID:9467961].
 
 ### Decoy / sink role, soluble FLT1 (sFlt1)
 
@@ -101,9 +104,13 @@ open-access record), so that paper stays abstract-only.
   Comparator check (QuickGO, term id, human, descendants): 17 hits, including MMRN2 (IDA), an
   extracellular VEGFA-sequestering protein in the same "ligand sink" role. Participation test:
   sFlt1 itself performs the regulatory step (sequestering VEGF/PlGF), it is not a substrate.
-- Proliferation: FLT1 is poorly mitogenic (PMID:7929439, PMID:15952180) and acts as a negative
-  regulator in the embryo, so the IBA/TAS positive regulation of cell population proliferation
-  rows are marked over-annotated.
+- Proliferation: the IBA/TAS positive regulation of cell population proliferation rows are
+  KEEP_AS_NON_CORE (revised from an earlier over-annotation call). Proliferation through FLT1 is
+  ligand-dependent: PlGF induces DNA synthesis in Flt1 cells while VEGF does not [PMID:9467961],
+  and VEGF-activated FLT1 is poorly mitogenic [PMID:7929439, PMID:15952180]. `just phylo` places
+  FLT1 inside the clade of PAINT node PTN008404985, whose seeds include rat Flt1 as a one-to-one
+  ortholog, so the IBA is not a transfer from unrelated mitogenic RTKs [file:human/FLT1/FLT1-phylo.yaml
+  "FLT1 is inside that clade. By the tree the seeds are 1 one-to-one ortholog and 15 paralogs of FLT1."].
 - Bare protein binding: VEGFA/PGF partners -> MODIFY to GO:0038085; p85 (PIK3R1) Y2H ->
   MODIFY to GO:0036312; PTPRJ, CBL, CRKL, high-throughput rows -> REMOVE (uninformative).
 - UNDECIDED: PMID:28637396 (miR29a/ADAM12; abstract never mentions FLT1, full text not
