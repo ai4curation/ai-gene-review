@@ -11,17 +11,19 @@ rodlet layer visible by freeze-fracture EM [PMID:7927700, "Transformants with a
 single copy of HYP1 expressed a rodlet layer on their conidia as observed by
 freeze-fracture electron microscopy."].
 
-Aimanianda et al. later showed that the surface rodlet layer on dormant
-*A. fumigatus* conidia is hydrophobic RodA covalently bound through GPI remnants
-to the conidial wall [PMID:19713928, "In A. fumigatus, this surface 'rodlet
-layer' is composed of hydrophobic RodA protein covalently bound to the conidial
-cell wall through glycosylphosphatidylinositol-remnants."]. The same RodA
-surface sheath is immunologically inert and hides wall ligands from host
-recognition; Bruns et al. extended this to neutrophil extracellular traps by
-showing that `rodA` mutant conidia trigger more NET formation and that purified
-RodA add-back reduces NET formation [PMID:20442864, "Consistently, addition of
-purified hydrophobin RodA to rodA mutant conidia reduced the NET formation
-(Figure 7B)."].
+Aimanianda et al. later placed hydrophobic RodA in the surface rodlet layer of
+the conidial wall [PMID:19713928, "In A. fumigatus, this surface 'rodlet layer'
+is composed of hydrophobic RodA protein covalently bound to the conidial cell
+wall through glycosylphosphatidylinositol-remnants."]. Its proposed linkage by
+GPI remnants was superseded by the later Valsecchi et al. sequence and
+C-terminus analysis, which argued that RodA, RodB, and RodC are actually not
+GPI-anchored [PMID:29371496, "two lines of evidence indicate that the proteins
+are actually not GPI-anchored"]. The RodA surface sheath is immunologically
+inert and hides wall ligands from host recognition; Bruns et al. extended this
+to neutrophil extracellular traps by showing that `rodA` mutant conidia trigger
+more NET formation and that purified RodA add-back reduces NET formation
+[PMID:20442864, "Consistently, addition of purified hydrophobin RodA to rodA
+mutant conidia reduced the NET formation (Figure 7B)."].
 
 Pille et al. directly connect RodA to amyloid rodlet self-association: their
 NMR-assignment abstract states that RodA forms a rodlet-morphology amyloid
@@ -46,9 +48,9 @@ conidia."].
 
 The review proposes `GO:0042243 asexual spore wall assembly` for RodA's direct
 rodlet-layer assembly role. It does not propose broader `GO:0048315 conidium
-formation`: the reported 65% sporulation decrease was cited to an earlier study,
-the conidiation assay recovers spores by vortexing malt slants with Tween-water,
-and the same Valsecchi sentence notes that `rodA` conidia formed cell clumps.
+formation`: the conidiation assay recovers spores by vortexing malt slants with
+Tween-water, and the same Valsecchi sentence reporting the 65% decrease notes
+that `rodA` conidia formed cell clumps.
 Cellular-component rows stop at `GO:0031160 spore wall`, rather than
 `GO:0097515 asexual spore wall`, because RodA deposition is not confined to the
 conidial wall: Valsecchi et al. detected RodA in conidia, biofilm, and the
