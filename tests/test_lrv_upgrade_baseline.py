@@ -3,7 +3,6 @@
 The reference validator plugin runs for real against a fixture publications cache.
 """
 
-from datetime import date
 from pathlib import Path
 
 import pytest
@@ -38,7 +37,9 @@ SCHEMA = PROJECT_ROOT / "src/ai_gene_review/schema/gene_review.yaml"
 REF = "PMID:1"
 BODY = (
     "The full text says the protein binds DNA in the nucleus. "
-    "Table 1 PP3420sensor histidine kinase3.38 Regulatory"
+    "Table 1 PP3420sensor histidine kinase3.38 Regulatory. "
+    "They identified Sac132 (Table 1) and degradation of TRAP1.31,72 Next, "
+    "they compared Cas7.6f and dPld3.1 extracts at EC50=2.4."
 )
 TRUNCATED = "the protein binds DNA in the nucl"
 OTHER_TRUNCATED = "the protein bin"
@@ -149,6 +150,11 @@ def test_findings_validator_honours_the_baseline(pubs, tmp_path, monkeypatch):
     [
         ("Text part occurs only inside longer words: 'the protein binds DNA in the nucl'. A match must", Cause.TRUNCATED_QUOTE),
         ("Text part occurs only inside longer words: 'sensor histidine kinase'. A match must", Cause.WELDED_TABLE),
+        ("Text part occurs only inside longer words: 'identified Sac1'. A match must", Cause.WELDED_CITATION),
+        ("Text part occurs only inside longer words: 'degradation of TRAP1'. A match must", Cause.WELDED_CITATION),
+        ("Text part occurs only inside longer words: 'compared Cas7'. A match must", Cause.TRUNCATED_QUOTE),
+        ("Text part occurs only inside longer words: 'and dPld3'. A match must", Cause.TRUNCATED_QUOTE),
+        ("Text part occurs only inside longer words: 'at EC50=2.'. A match must", Cause.TRUNCATED_QUOTE),
         ("Text part not found as substring: 'invented'", Cause.NOT_FOUND),
         ("Title mismatch for PMID:1: expected 'x' but got 'y'", Cause.NOT_FOUND),
     ],
@@ -166,14 +172,40 @@ def test_init_refuses_an_existing_baseline(tmp_path, monkeypatch):
     assert existing.read_text() == before
 
 
+def test_deleting_the_baseline_does_not_reenable_init(tmp_path, monkeypatch):
+    path = _baseline(tmp_path)
+    path.unlink()
+    monkeypatch.setattr(lrv_upgrade_baseline, "BASELINE_PATH", path)
+    result = CliRunner().invoke(lrv_upgrade_baseline.app, ["init"])
+    assert result.exit_code == 2
+    assert not path.exists()
+
+
+def test_check_shrink_checks_keys_after_pruning(tmp_path, monkeypatch):
+    original = _baseline(tmp_path, (QUOTE_PATH, TRUNCATED, Cause.TRUNCATED_QUOTE))
+    previous = original.rename(tmp_path / "previous.yaml")
+    monkeypatch.setattr(lrv_upgrade_baseline, "BASELINE_PATH", original)
+
+    def check():
+        return CliRunner().invoke(lrv_upgrade_baseline.app, ["check-shrink", str(previous)])
+
+    _baseline(tmp_path)
+    assert check().exit_code == 0
+    _baseline(tmp_path, (QUOTE_PATH, OTHER_TRUNCATED, Cause.TRUNCATED_QUOTE))
+    result = check()
+    assert result.exit_code == 1
+    assert QUOTE_PATH in result.output
+
+
 def test_committed_baseline_only_shrinks_and_has_a_deadline():
     """The file exists, never exceeds its initial size, and names a target date."""
     assert BASELINE_PATH.exists(), "conf/lrv_upgrade_baseline.yaml should exist"
     stored = read_baseline_file()
     assert len(stored["entries"]) <= stored["initial_count"]
     assert {e["cause"] for e in stored["entries"]} <= {c.value for c in Cause}
-    added, empty_by = date.fromisoformat(stored["added"]), date.fromisoformat(stored["empty_by"])
-    assert 0 < (empty_by - added).days <= 35
+    assert stored["initial_count"] == 560
+    assert stored["added"] == "2026-12-02"
+    assert stored["empty_by"] == "2026-12-30"
     keys = [(e["path"], e["digest"]) for e in stored["entries"]]
     assert len(keys) == len(set(keys))
     text = BASELINE_PATH.read_text()
@@ -181,20 +213,26 @@ def test_committed_baseline_only_shrinks_and_has_a_deadline():
     assert yaml.safe_load(text)["entries"] == stored["entries"]
 
 
-def test_prediction_evidence_honours_the_baseline(tmp_path, monkeypatch):
-    """A listed prediction-review quote is a warning; unlisted, the same quote is an error."""
+@pytest.mark.parametrize("listed,severity", [
+    (False, ValidationSeverity.ERROR),
+    (True, ValidationSeverity.WARNING),
+])
+def test_prediction_evidence_honours_the_baseline(pubs, tmp_path, monkeypatch, listed, severity):
     from ai_gene_review.validation.prediction_evidence import validate_prediction_evidence
 
-    review = PROJECT_ROOT / "genes/VIBCH/VC_1370/VC_1370-dashboard-predictions-review.yaml"
-
-    def errors() -> int:
-        report = validate_prediction_evidence(review, PROJECT_ROOT)
-        return sum(i.severity == ValidationSeverity.ERROR for i in report.issues)
-
-    assert errors() == 0
-    monkeypatch.setattr(lrv_upgrade_baseline, "BASELINE_PATH", _baseline(tmp_path))
-    assert errors() == 1
-    lrv_upgrade_baseline.load_baseline.cache_clear()
+    review = tmp_path / "fixture-predictions-review.yaml"
+    review.write_text(yaml.safe_dump({
+        "references": [{"id": REF, "title": "Fixture paper"}],
+        "predictions": [{"review": {
+            "assessment": "COR", "confidence_score": 2,
+            "supported_by": [{"reference_id": REF, "supporting_text": TRUNCATED}],
+        }}],
+    }))
+    path = "predictions[0].review.supported_by[0]"
+    keys = [(f"{path}.supporting_text", TRUNCATED, Cause.TRUNCATED_QUOTE)] if listed else []
+    monkeypatch.setattr(lrv_upgrade_baseline, "BASELINE_PATH", _baseline(tmp_path, *keys))
+    report = validate_prediction_evidence(review, pubs.parent)
+    assert [(issue.path, issue.severity) for issue in report.issues] == [(path, severity)]
 
 
 def test_incoming_quote_check_honours_the_baseline(tmp_path, monkeypatch):

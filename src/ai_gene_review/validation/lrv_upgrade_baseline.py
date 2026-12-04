@@ -13,13 +13,13 @@ an affected file. Each entry is filed under the cause that has to be fixed:
 * ``welded_table`` (B): the quote is right, but the cached publication's table text
   runs its cells together ("PP3420sensor histidine kinase3.38"), so no quote taken
   from it can end on a word. Fix the cached publication.
-* ``not_found`` (C): the quote or title is not in the cached record at all.
+* ``not_found`` (C): the validator cannot match the quote or title in the cached record.
+* ``welded_citation`` (D): citation markers run into the quoted token. Restore the
+  separator in the cached publication.
 
-The baseline is a grace period, not an exemption. It only shrinks: ``init`` refuses
-once the file exists, ``prune`` only drops entries that now pass, nothing adds one,
-and a test checks that the file never holds more entries than its recorded
-``initial_count``. A quote that is not listed, including a new quote in a listed
-file, is an error as usual.
+The upgrade snapshot is committed. Restore it from git if it is deleted.
+``prune`` drops entries that now pass, and CI compares the remaining keys with
+the base revision. Unlisted failures are errors.
 
 An entry is keyed on the quote's path in its document and
 ``quote_digest(reference_id, text)``, as in ``full_text_flag``: the reference
@@ -35,7 +35,6 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass
-from datetime import date, timedelta
 from enum import Enum
 from functools import lru_cache
 from pathlib import Path
@@ -59,6 +58,7 @@ class Cause(str, Enum):
     TRUNCATED_QUOTE = "truncated_quote"
     WELDED_TABLE = "welded_table"
     NOT_FOUND = "not_found"
+    WELDED_CITATION = "welded_citation"
 
 
 #: ``(path, digest)`` -> cause.
@@ -201,11 +201,34 @@ def _welded(before: str, right: str) -> bool:
     )
 
 
+# In older XML extractions a citation can immediately follow a named token
+# ending in a digit ("Sac132" for Sac1, ref. 32). A period between digits
+# also survives LRV normalization ("TRAP1.31,72"). Keep decimal quantities,
+# table numbers and dotted identifiers such as Cas7.6f out of this class.
+_NAMED_TOKEN = re.compile(r"\b[A-Za-z][\w/-]*[0-9]$")
+_CITATIONS = re.compile(r"[0-9]{1,3}(?:[,–—-][0-9]{1,3})*(?=[.,;:)\s]|$)")
+
+
+def _welded_citation(part: str, suffix: str) -> bool:
+    token = part.rstrip(".")
+    if not _NAMED_TOKEN.search(token):
+        return False
+    suffix = part[len(token):] + suffix
+    if not suffix.startswith("."):
+        return _CITATIONS.match(suffix) is not None
+    # A single dotted number within a name (dPld3.1 extracts) is ambiguous.
+    # Citation lists/ranges or the start of the next sentence distinguish it.
+    marker = _CITATIONS.match(suffix, 1)
+    return bool(marker and (
+        not marker.group().isdigit() or re.match(r"\s+[A-Z]", suffix[marker.end():])
+    ))
+
+
 def classify(message: str, reference_id: str, publications_dir: Path) -> Cause:
     """File a failing quote's message under its cause.
 
-    A whole-word failure is ``welded_table`` when the failing part sits in the cached
-    text with a welded character pair at its edge, and ``truncated_quote`` otherwise.
+    Inspect the failing edges in the raw cache for joined citations and table cells.
+    Other whole-word failures are filed under ``truncated_quote``.
     Everything else (not found, title mismatch) is ``not_found``.
     """
     match = _PARTIAL_WORD.search(message)
@@ -221,6 +244,8 @@ def classify(message: str, reference_id: str, publications_dir: Path) -> Cause:
     start = lowered.find(part)
     while start != -1:
         end = start + len(part)
+        if _welded_citation(part, text[end:end + 80]):
+            return Cause.WELDED_CITATION
         after = text[end] if end < len(text) else " "
         if _welded(text[max(0, start - 3):start], text[start]) or _welded(text[max(0, end - 3):end], after):
             return Cause.WELDED_TABLE
@@ -228,7 +253,7 @@ def classify(message: str, reference_id: str, publications_dir: Path) -> Cause:
     return Cause.TRUNCATED_QUOTE
 
 
-# --- Scanning the corpus, for init, scan and prune ---
+# --- Scanning the corpus for scan and prune ---
 
 
 @dataclass(frozen=True)
@@ -334,12 +359,6 @@ def all_failures() -> List[Failure]:
     ]
 
 
-def entry(failure: Failure) -> Dict[str, str]:
-    """A baseline entry for *failure*."""
-    return {"file": failure.file, "path": failure.path, "reference_id": failure.reference_id,
-            "cause": failure.cause.value, "digest": failure.key[1]}
-
-
 def write_baseline(
     entries: List[Dict[str, str]], path: Path, added: str, empty_by: str, initial_count: int
 ) -> None:
@@ -355,7 +374,8 @@ def write_baseline(
 # Causes, by where the fix belongs:
 #   truncated_quote  (A) the review's quote starts or ends inside a word or number
 #   welded_table     (B) the cached publication's table text runs cells together
-#   not_found        (C) the quote or title is not in the cached record
+#   not_found        (C) the validator cannot match the quote or title in the cache
+#   welded_citation  (D) separate a citation marker from the quoted token in the cache
 #
 # Added {added}; target: empty by {empty_by}.
 """
@@ -375,18 +395,22 @@ app = typer.Typer(help=__doc__.splitlines()[0])
 
 
 @app.command()
-def init(
-    weeks: int = typer.Option(4, help="Weeks from today to the target date for emptying the file"),
-) -> None:
-    """Create the baseline from every current failure. Refuses once it exists."""
-    if BASELINE_PATH.exists():
-        typer.echo(f"{BASELINE_PATH} already exists and only shrinks; fix entries and prune instead")
-        raise typer.Exit(2)
-    unique = {f.key: f for f in all_failures()}
-    today = date.today()
-    write_baseline([entry(f) for f in unique.values()], BASELINE_PATH, today.isoformat(),
-                   (today + timedelta(weeks=weeks)).isoformat(), len(unique))
-    typer.echo(f"Wrote {len(unique)} entries to {BASELINE_PATH}")
+def init() -> None:
+    """The upgrade snapshot has been taken. Restore it from git if missing."""
+    typer.echo("The upgrade baseline is frozen. Restore it from git or use prune.")
+    raise typer.Exit(2)
+
+
+@app.command()
+def check_shrink(previous: Path) -> None:
+    """Reject entries that were absent in the base revision, even after a prune."""
+    if not previous.is_file() or not BASELINE_PATH.is_file():
+        raise typer.BadParameter("Both the previous and current baseline must exist")
+    added = load_baseline(BASELINE_PATH).keys() - load_baseline(previous).keys()
+    for path, digest in sorted(added):
+        typer.echo(f"New upgrade baseline entry: {path} ({digest})")
+    if added:
+        raise typer.Exit(1)
 
 
 @app.command()
