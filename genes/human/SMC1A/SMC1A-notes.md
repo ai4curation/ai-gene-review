@@ -6,6 +6,6 @@ SMC1A is the mitotic SMC1 paralog of cohesin. UniProt summarizes it as a central
 
 Human SMC1A localizes to chromatin, chromosome arms, kinetochores and centromeres in a cell-cycle-dependent way. The Gregson et al. kinetochore paper supports kinetochore and centromere rows from its abstract-only cache [PMID:12199140]. Gregson et al. 2001 supports the spindle-pole and nuclear-matrix rows, but those are not the core cohesin function [PMID:11590136].
 
-The DNA-damage/checkpoint rows rest mostly on Yazdi et al. 2002, which places SMC1 downstream of ATM/NBS1 and BRCA1 after ionizing radiation [PMID:11877377]. That is a supported signaling role of SMC1A but secondary to its core ATP-dependent cohesin role.
+The DNA-damage/checkpoint rows rest mostly on Yazdi et al. 2002, which places SMC1 downstream of ATM/NBS1 and BRCA1 after ionizing radiation [PMID:11877377]. That is represented as a secondary SMC1A core function, distinct from its primary ATP-dependent cohesin-ring role.
 
 High-throughput IntAct/BioPlex/OpenCell interaction rows for bare `GO:0005515` were left one-per-GOA-row and removed under the project protein-binding policy. Specific heterodimerization with SMC3 was kept through `GO:0046982`.
