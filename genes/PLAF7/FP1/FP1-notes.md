@@ -18,9 +18,9 @@ role and the 2002 YA29 invasion phenotype is disputed by later knockout work.
 The 2004 Eksi et al. FP1-disruption paper is the strongest in-vivo phenotype in
 the local evidence: FP1-null parasites had no overt defect in asexual growth or
 gametocytogenesis but produced far fewer oocysts after mosquito feeding. The
-abstract does not identify the substrate FP1 cleaves in this stage, so the
-mosquito-midgut phenotype is a biology gap and the existing GO:0044129
-positive-regulation row is over-annotation.
+abstract supports FP1 participation in parasite development in the mosquito
+midgut, but it does not identify the substrate FP1 cleaves in this stage or a
+positive-regulation step that FP1 executes.
 
 `just deep-research-falcon PLAF7 FP1 --fallback perplexity-lite` did not write a
 provider research file in this checkout because Falcon and Perplexity were both
@@ -38,7 +38,7 @@ only through UniProt's curated CAUTION and DISRUPTION PHENOTYPE comments.
 | `GO:0006508 proteolysis` | `ACCEPT` | True broad process for FP1's peptide-bond hydrolysis; no physiological substrate/process descendant is known. |
 | `GO:0016020 membrane` | `KEEP_AS_NON_CORE` | Predicted type-II signal anchor/precursor property; not demonstrated as the site of the mature mosquito-stage activity. |
 | `GO:0020026 apicomplexan dense granule` | `KEEP_AS_NON_CORE` | UniProt interprets merozoite apical puncta as likely dense granules, but FP1-null parasites do not have a robust asexual invasion defect. |
-| `GO:0044129 positive regulation of development of symbiont in host` | `MARK_AS_OVER_ANNOTATED` | The FP1-null mosquito oocyst phenotype is strong, but it does not identify a direct positive-regulation step. |
+| `GO:0044129 positive regulation of development of symbiont in host` | `MODIFY` | The FP1-null mosquito oocyst phenotype and UniProt's curated function statement support `GO:0044114 development of symbiont in host`, not a positive-regulation term; UniProt should also switch the evidence code from `IDA` to `IMP`. |
 
 ## PANTHER and PAINT note
 
