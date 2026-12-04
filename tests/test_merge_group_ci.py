@@ -1,6 +1,7 @@
 """Protect the required integration check and cancellation boundaries."""
 
 import os
+import re
 import fnmatch
 import shlex
 from pathlib import Path
@@ -43,16 +44,27 @@ def test_queue_runs_required_check_without_cancelling_other_groups():
     assert "merge_group" not in paint["if"]
 
 
-def test_suite_matrix_covers_requires_python_floor_to_newest():
-    """The suite tests every supported CPython, starting at the declared floor."""
+@pytest.mark.parametrize("pyproject", ["pyproject.toml", "packages/aigr-benchmark/pyproject.toml"])
+def test_suite_matrix_covers_requires_python_floor_to_newest(pyproject):
+    """The suite tests every supported CPython, starting at the declared floor.
+
+    Policy: a bare ``>=3.X`` floor with no upper cap, and CI on every minor
+    release from the floor to the newest stable CPython. A test cannot know the
+    newest release offline, so the newest version is pinned below: bump it, the
+    matrix and the classifiers together with each CPython release.
+    """
     workflow = yaml.safe_load((ROOT / ".github/workflows/main.yaml").read_text())
     versions = workflow["jobs"]["suite"]["strategy"]["matrix"]["python-version"]
-    project = tomllib.loads((ROOT / "pyproject.toml").read_text())["project"]
-    floor = project["requires-python"].removeprefix(">=")
-    assert versions[0] == floor
+    project = tomllib.loads((ROOT / pyproject).read_text())["project"]
+    spec = project["requires-python"]
+    assert re.fullmatch(r">=3\.\d+", spec), (
+        f"{pyproject}: requires-python {spec!r} should be a bare '>=3.X' floor "
+        "with no upper cap"
+    )
+    assert versions[0] == spec.removeprefix(">=")
     minors = [int(v.split(".")[1]) for v in versions]
     assert minors == list(range(minors[0], minors[-1] + 1))
-    assert "3.14" in versions
+    assert versions[-1] == "3.14"  # newest stable CPython; bump with each release
     classified = {
         c.rsplit(" :: ", 1)[1]
         for c in project["classifiers"]

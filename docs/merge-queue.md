@@ -38,8 +38,8 @@ saves ontology, PANTHER and UniProt data caches; the test job can restore them
 but cannot publish data modified by fixtures.
 
 The final `test (3.12)` job retains the existing branch-protection context and
-requires the validation job and every suite job to succeed. It runs even if a worker fails, is cancelled,
-or is skipped, and rejects all those outcomes. No branch-protection setting
+requires the validation job and every suite job to succeed. It runs even if a
+worker fails, is cancelled, or is skipped, and rejects all those outcomes. No branch-protection setting
 needs to change. Splitting adds a second checkout and runner, trading some
 Actions minutes for a shorter critical path; compare merge-group wall time
 before and after rollout rather than adding the two job durations.

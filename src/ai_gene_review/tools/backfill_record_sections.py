@@ -234,6 +234,11 @@ def _eol(line: str) -> str:
 def _loads_strictly(text: str) -> bool:
     """True when ruamel's YAML 1.2 safe loader can read *text*.
 
+    The verdict assumes ruamel's C parser (``ruamel.yaml.clib``): the pure-Python
+    fallback accepts ``[CC:CAUTION]``. ruamel-yaml pulls in clib only below a
+    Python version cap in its own metadata (``<3.15`` as of 0.18.17), so if this
+    doctest fails on a new Python, check that clib is installed there.
+
     >>> _loads_strictly('a: ["CC:CAUTION"]'), _loads_strictly("a: [CC:CAUTION]")
     (True, False)
     """
