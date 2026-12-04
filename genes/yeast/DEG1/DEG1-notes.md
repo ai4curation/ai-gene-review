@@ -76,10 +76,12 @@ DEG1/Pus3p displays **dual localization** [PMID:9430663 "Deg1p localizes both in
 - Could be involved in mRNA pseudouridylation
 
 ### Mitochondrial Activity
-While direct mitochondrial localization remains uncertain, DEG1/Pus3p clearly modifies mitochondrial tRNAs [PMID:9430663 "lacking pseudouridines at position 38 or 39 in cytoplasmic tRNAGly and in mitochondrial tRNAArg present in DEG1-disrupted yeast strain"], suggesting either:
-- Import of the protein into mitochondria
-- Modification of mitochondrial tRNAs before their import
-- A separate mitochondrial pool of the enzyme
+While direct mitochondrial localization remains uncertain, DEG1/Pus3p clearly modifies mitochondrial tRNAs [PMID:9430663 "lacking pseudouridines at position 38 or 39 in cytoplasmic tRNAGly and in mitochondrial tRNAArg present in DEG1-disrupted yeast strain"]. These hypotheses are **not** equally weighted:
+
+1. **Favoured — a small mitochondrial or mitochondria-associated Pus3 pool** (equivalently, import of the protein). The substrate actually mapped in the deg1Δ strain is mitochondrial tRNA^Arg [file:yeast/DEG1/DEG1-deep-research-falcon.md "CMCT/primer-extension mapping showed loss of **Ψ38** in cytoplasmic tRNA^Gly and **Ψ39** in mitochondrial tRNA^Arg in **deg1Δ** cells."], which is *mitochondrially encoded*. It is transcribed inside the organelle and never transits the cytosol, so only an enzyme pool reaching the matrix can explain its loss of Ψ39.
+2. **Disfavoured — modification of mitochondrial tRNAs before their import.** In *S. cerevisiae* the only tRNA appreciably imported from the cytosol is tRK1 (tRNA-Lys(CUU)); tRNA^Arg is not imported, so there is no pre-import window for the substrate that was assayed. This route cannot account for the observed phenotype and should not be presented first.
+
+The paper's own framing also favours one enzyme acting in both compartments, describing "a common origin of psi 38- and psi 39-synthesizing activity in both of these two cellular compartments" rather than two separate routes.
 
 ## Biological Processes and Phenotypes
 
@@ -222,3 +224,19 @@ DEG1/Pus3p is a critical tRNA pseudouridine synthase that modifies positions 38 
 The high evolutionary conservation from bacteria to humans, coupled with the severe phenotypes associated with its loss in both yeast and humans, underscores the fundamental importance of this enzyme in cellular biology. Recent discoveries of its role in mRNA modification suggest that DEG1/Pus3p may have broader functions in post-transcriptional gene regulation than previously appreciated.
 
 The temperature-sensitive phenotype of deg1Δ yeast and the neurological defects in humans with PUS3 mutations highlight the particular importance of pseudouridine modifications in maintaining cellular homeostasis under stress and supporting the high translational demands of metabolically active tissues like the brain.
+
+## Session journal — 2026-12-04 (PR #3744 review follow-up)
+
+Addressing the blocking items in the `ai4c-reviewer` CHANGES_REQUESTED review of PR #3744.
+
+1. **Family name corrected to TruA.** The `propagation_review` comment on the GO:0106029 IBA row said DEG1 sits on a "Pus3/TruB-family path". DEG1 is TruA: `DEG1-uniprot.txt:90` states "Belongs to the tRNA pseudouridine synthase TruA family", and the record's signatures agree (HAMAP MF_00171 TruA; InterPro IPR001406 PsdUridine_synth_TruA; NCBIfam TIGR00071 hisT_truA). TruB is the separate Pus4/Cbf5-like branch. The rest of the review already said TruA (lines 13, 700), so this was a one-word slip sitting in the field that carries the phylogenetic rationale for the transfer.
+
+2. **mRNA pseudouridylation resolved as non-core, consistently.** The two GO:1990481 rows (IBA and IMP) previously carried `ACCEPT` while their own prose called the activity "secondary", and `propagation_review.root_cause` was `NO_FAILURE_NON_CORE` — yet the activity was simultaneously listed as `core_functions[1]`. Resolved by *demotion* rather than promotion: both rows are now `KEEP_AS_NON_CORE`, and the contradictory `core_functions` entry is removed. Rationale — the evidence is a single post-diauxic Pseudo-seq dataset assigning 20 mRNAs and one ncRNA [PMID:25192136 "We also identified novel targets for Pus3 (20 mRNA, 1 ncRNA)"], against a constitutive, genetically dedicated tRNA Ψ38/39 activity that deg1Δ abolishes specifically. That is a genuine secondary activity, which is what `KEEP_AS_NON_CORE` is for, and both rows for the same term now agree.
+
+3. **Mitochondrial mechanism reordered.** See the "Mitochondrial Activity" section above — the pre-import hypothesis is now explicitly the disfavoured one, because the mapped substrate (mitochondrial tRNA^Arg) is mitochondrially encoded and never transits the cytosol. The GO:0005739 row's `summary`/`reason` and the corresponding `suggested_questions` entry were reframed to match. The row stays `KEEP_AS_NON_CORE` — the conservative decision was already right; only the framing changed.
+
+4. **Dangling proposed term grounded.** `proposed_new_terms[0]` ("mRNA pseudouridine synthase activity") had no `supported_by`; it now carries the verified PMID:25192136 snippet. The term is kept as a genuine ontology gap (GO has tRNA GO:0106029 and rRNA GO:0120159 counterparts but no mRNA one) even though the activity is non-core, so no `proposed_molecular_function` wiring is needed.
+
+5. **Two non-verbatim `file:` quotes repaired** (not flagged by the review). `supporting_text` must be a verbatim substring of its source, but two `core_functions[0]` entries were paraphrases: the falcon deep-research quote ("DEG1 disruption abolishes the synthase activity...") and the PANTHER metadata quote ("PANTHER family PTHR11142 is named PSEUDOURIDYLATE SYNTHASE and includes the tRNA pseudouridine(38/39) synthase subfamily"). Neither string occurs in its cited file, and the PANTHER one additionally asserted a subfamily claim absent from `PTHR11142-metadata.yaml`. Both now quote real text from those files, with the unsupported subfamily clause dropped. This branch predates the repo's `validate-quotes` check, which is why neither CI nor the reviewer caught them; they would fail once the branch is brought up to current `main`.
+
+Left for the author / next pass (non-blocking suggestions 4 and 7 in the review): whether GO:0003723 RNA binding should become `MODIFY` → GO:0000049 tRNA binding, and the uncited "translation fidelity / ribosome binding affinity" clauses in `core_functions[0]`. Both need a curation judgement beyond repairing the flagged contradictions, so they were deliberately not guessed at here.
