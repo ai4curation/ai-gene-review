@@ -8,9 +8,12 @@
 - `just deep-research-falcon human CIROP --fallback perplexity-lite` failed before
   writing a provider file, so these notes and the cached PMID records were used as the
   manual research receipt.
-- Human LMLN has direct UniProt EXP rows for cytoplasm and lipid droplet localization;
-  the HPA subcellular page adds cytosol immunocytochemistry support, so the broad
-  cytoplasm rows are treated as true but too general.
+- Human LMLN has direct UniProt EXP rows for cytoplasm and lipid droplet
+  localization. The HPA GO:0005829 cytosol row was revisited after a
+  hand-composed page cache was rejected; until an extractor-produced HPA page
+  cache is available, this review leaves cytosol `UNDECIDED` and keeps the
+  broad cytoplasm rows at non-core scope because no accepted cytoplasmic child
+  term entails them.
 - The 2004 human macrophage leading-edge and invadopodia-like-structure observations
   were considered for both the InterPro cell adhesion row and a possible migration
   term; they localize LMLN near migration machinery but do not show direct adhesion
