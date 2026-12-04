@@ -94,3 +94,7 @@ No `-deep-research-*.md` file exists for this gene.
 - Module: GO:0004096 catalase activity, GO:0009853 photorespiration, GO:0005777 peroxisome.
   Review agrees on MF and process; for location the more specific GO:0005782 peroxisomal matrix
   is supported (EXP) and used in core_functions.
+
+## 2026-12-04: re-review of REMOVE actions
+
+- GO:0005634 nucleus (ISM, AtSubP) is now KEEP_AS_NON_CORE, not REMOVE. The removal said that no experiment reports nuclear CAT2, but one does [PMID:35040158 "A reconstituted sfGFP signal was observed in the nuclei of the protoplasts transfected with CAT2PSI‐sfGFP11 construct"]. The authors rule out assembly with the detector in the cytosol [PMID:35040158 "Furthermore, CAT2 constructs were not able to assemble with cytosolic GFP1‐10 which argues for their autonomous import and subsequent assembly with nuclear‐targeted GFP1‐10."]. The amount and the role of nuclear catalase in uninfected plants are not known, so the location is non-core.
