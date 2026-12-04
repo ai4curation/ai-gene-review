@@ -29,9 +29,12 @@ Several older assertions no longer exist in current GOA and are now explicit
 - `GO:0051082 unfolded protein binding` IDA from SGD
 
 The stale unsplit `GO:0005515 protein binding` placeholders for `PMID:16554755`
-and `PMID:19536198` were deleted rather than retired. They were old aggregate
-IntAct rows with no exact interactor in the YAML, and the current refresh has no
-live exact CPR7 row from either PMID.
+and `PMID:19536198` are also kept as `retired: true` rows with `action: REMOVE`,
+not deleted. (An earlier draft of this review deleted them, and an earlier
+version of this note described that behaviour; both were corrected so that the
+source assertions stay visible as provenance.) They were old aggregate IntAct
+rows with no exact interactor in the YAML, and the current refresh has no live
+exact CPR7 row from either PMID.
 
 The eight live exact `GO:0005515` IPI rows were re-reviewed by partner. The five
 HSP82/HSC82 rows were changed to `MODIFY` with `GO:0051087 protein-folding
