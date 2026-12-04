@@ -49,10 +49,15 @@ PfRipr/PCRCR papers cached as PMID:36396942, PMID:37072430, PMID:38849365 and PM
 - The seven `GO:0005515` protein-binding rows all reflect true complex association or the direct
   CyRPA-Ripr interface, but they are uninformative as molecular functions. The RH5/CyRPA/PfRipr complex
   is a reproducible cellular component, so the specific information belongs in the `GO:0032991` row
-  refined to an NTR for the RH5-CyRPA-Ripr invasion complex.
+  refined to an NTR for the RH5-CyRPA-Ripr invasion complex; the separate direct wiring between
+  PTRAMP-CSS, PfRipr and CyRPA/RH5 supports a `GO:0030674 protein-macromolecule adaptor activity` row
+  for PfRipr.
 - The RH5-CyRPA-Ripr term should name the trimeric RCR subcomplex rather than the full post-2022 PCRCR
   assembly. The Scally and Triglia PCRCR papers support a second cellular-component NTR for the
   five-membered PfPTRAMP/PfCSS/PfRipr/CyRPA/PfRH5 complex.
+- The RCR NTR wording here intentionally differs from the already-merged RH5 and CyRPA reviews by
+  naming RCR as a subcomplex of post-2022 PCRCR and not the intact membrane-inserting unit; those two
+  sibling NTR definitions should be aligned in a follow-up.
 - PfRipr is not the scaffold of the invasion complex. The 2017 direct-binding work and the 2019 cryo-EM
   abstract both point to CyRPA as the bridging subunit, so the CyRPA review is the right place for
   `GO:0140378` protein complex scaffold activity.
