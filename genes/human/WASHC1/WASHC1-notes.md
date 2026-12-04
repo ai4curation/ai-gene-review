@@ -23,9 +23,14 @@ provider deep-research file.
 - PMID:24344185 directly supports the MMP14/MT1-MMP exocytic branch: WASH and exocyst are
   found on MT1-MMP-positive late endosomes, WASH knockdown reduces MT1-MMP exocytosis, and
   reduced MT1-MMP delivery explains the matrix-remodeling and invasion phenotypes. The
-  matrix-disassembly and migration GO rows are therefore over-annotations: WASH executes
-  endosomal exocytosis, not the downstream collagen cleavage or migration process.
+  matrix-disassembly GO row is therefore an over-annotation: WASH executes endosomal
+  exocytosis, not the downstream collagen cleavage.
 - PMID:23452853 and PMID:23974797 describe regulatory extensions: WASH K220 ubiquitination
   by the MAGE-L2-TRIM27/Ube2O pathway activates endosomal actin nucleation for retromer
   transport, and WASH binding to BECN1 suppresses BECN1 ubiquitination and autophagy. These
   are real but secondary to the core WASH-complex endosomal sorting function.
+- The 2025 HPV row in the WASHC1 UniProt record is not in GOA yet: UniProt says WASHC1 is a
+  "(Microbial infection) Nucleation-promoting factor that plays a major role in human
+  papillomavirus infection by facilitating branched actin-driven scission in endocytosis",
+  but PMID:41073792 is not cached here and should be reviewed before proposing a viral-entry
+  process row.
