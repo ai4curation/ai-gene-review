@@ -54,6 +54,14 @@ header-only failed fetch.
 - The ten bare GO:0005515 IPI rows were removed under the protein-binding
   policy. The three GO:0042802 self-interaction rows were kept as non-core
   because FBPase enzymes are homotetramers.
+- Curated UniProt SUBUNIT evidence supports two informative binding activities
+  behind the uninformative protein-binding rows: ALDOA/enzyme binding that
+  desensitizes muscle FBPase to AMP and Ca2+ inhibition, and alpha-actinin
+  binding that anchors the Z-disc pool.
+- PMID:33977262 reports defective mitochondrial colocalization and mitochondrial
+  dysfunction for the leukodystrophy-linked V115M-FBP2 variant in patient
+  fibroblasts. The paper justifies an open question about endogenous wild-type
+  FBP2 mitochondrial association but not a new mitochondrion row.
 
 No production GO-CAM or multi-part module was added: the only human family
 members are the FBPase isozymes FBP1 and FBP2.
