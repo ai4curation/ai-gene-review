@@ -178,10 +178,70 @@ needs.
 
 The parsimonious reading is that the HeLa nuclear-extract fraction contained a genuine
 helicase alongside abundant G3BP1, and microsequencing identified the wrong one of the two —
-microsequencing says which protein is in the band, not which carries the activity. All 12
-rows are therefore `REMOVE`, and a `source_defects` entry asks UniProt to retire the two EC
-numbers, the `ATP-dependent DNA helicase VIII` alternate name, and the helicase sentences in
-`CC FUNCTION` / `CC CATALYTIC ACTIVITY` / `CC COFACTOR`.
+microsequencing says which protein is in the band, not which carries the activity.
+
+### Why the action is `MARK_AS_OVER_ANNOTATED` and not `REMOVE`
+
+The first draft of this review used `REMOVE` on all 12 rows. Review of the PR
+([#5916](https://github.com/ai4curation/ai-gene-review/pull/5916)) pointed out that three of
+the twelve are IDA/EXP/TAS **directly on PMID:9889278**, whose full text is not in
+`publications/` (`full_text_available: false`), and that CLAUDE.md is explicit that `REMOVE`
+is *"not for second-guessing an experimental annotation whose full text you have not read"*.
+Because action must be consistent across a term, and every one of the four terms carries a
+direct row on this paper, the twelve cannot be split by evidence code.
+
+The full text was then chased and is **not obtainable from this repository**:
+
+- `just fetch-pmid 9889278 --force` reports `PMC148252: Publisher restricts full text XML
+  access, trying HTML fallback...` then `HTTP request failed - 403 Client Error: Forbidden`,
+  and re-caches the abstract only.
+- EuropePMC's REST record for EXT_ID:9889278 gives `isOpenAccess: N` with `inEPMC: Y`. The
+  article is free to *read* on the EuropePMC site but is not open access, which is why the
+  programmatic routes (PMC XML, EuropePMC `fullTextXML`, the `?pdf=render` endpoint) all
+  return 403/404. So the PR review's premise that "PMC148252 is open access" is not right —
+  free-to-read is not the same thing, and it is the reason the cache is abstract-only.
+
+So option (a) — read the paper and keep `REMOVE` — was not available, and all 12 rows are
+`MARK_AS_OVER_ANNOTATED` instead. This is the honest action rather than a weaker one: an
+unwinding activity really was measured, so the term is not plainly false; what the accessible
+evidence establishes is that *attributing* it to G3BP1 as a catalytic function is an
+over-annotation, since no recombinant G3BP1 was ever assayed, the attribution rests on the
+identity of one SDS-PAGE band, and the protein has no nucleotide-binding core at any depth of
+its family. It also sits consistently with the `source_defects` entry's
+`confidence: PROBABLE`, which the earlier blanket `REMOVE` did not.
+
+For the same reason the `source_defects` entry is now `requested_change: CHECK` rather than
+`DELETE_VALUE`: it asks UniProt to add a `CC CAUTION`, and to retire the two EC numbers, the
+`ATP-dependent DNA helicase VIII` alternate name and the helicase sentences in `CC FUNCTION` /
+`CC CATALYTIC ACTIVITY` / `CC COFACTOR` *if* curators with full-text access agree the
+attribution rests on nothing stronger than the band identity. Retiring the EC numbers is what
+would also retire the two `GO_REF:0000003` IEA rows, so the record change and the annotation
+change have to happen together.
+
+### What the PANTHER tree adds
+
+`just phylo human G3BP1` was run and [`G3BP1-phylo.yaml`](G3BP1-phylo.yaml) is now cited on
+each of the three helicase IBA rows, as `projects/IBA_REVIEW.md` requires. It confirms the
+argument above from the tree rather than from a donor count: PAINT node `PTN002581351` is a
+speciation node at Euteleostomi with 26 leaves in 20 species, G3BP1 sits 11 steps below it
+across one duplication, and **1 of 1 seed resolves — G3BP1 itself** (`self_seed: true`,
+`seeds_resolved: 1`). The node therefore propagates this gene's own 1999 annotation outwards
+and imports nothing. The adverse facts are quoted with the rest of the summary rather than
+cropped out: that G3BP1 is its own seed and is inside the clade the seed spans is the expected
+marker of experimental grounding on the target, and is *not* circularity — but it does mean
+the node has no descendant support that survives doubt about the one report. Contrast
+`PTN000074905` behind the stress-granule rows: 6 of 6 seeds resolve, spanning fly, nematode,
+fission yeast, mouse and both human paralogs, with the nearest seed at 92% identity over 367
+aligned columns.
+
+### Scope limit on the census, stated so it can be weighed
+
+The QuickGO census covers the **11 reviewed (Swiss-Prot) members** of PTHR10693, not the
+family's 10,771 PANTHER 19.0 members. An experimental helicase annotation on an unreviewed
+member would not have been seen. Experimental annotation is overwhelmingly concentrated in
+reviewed entries, and the node under challenge resolves a single reviewed seed, so the
+conclusion does not depend on the unreviewed tail — but it was not tested against it. This
+caveat is now also recorded in the `propagation_review` of each IBA row.
 
 One thing that is **not** evidence for the helicase: InterPro `IPR012677`
 "Nucleotide-bd_a/b_plait_sf" on the entry. That is the α/β-plait fold shared by RRMs; it
@@ -283,6 +343,65 @@ The 2020 mechanism is specifically about *unfolded, protein-free* RNA, so
 already carries `GO:0003729`, and adding a second RNA-binding term would be redundant
 coverage rather than new information.
 
+### `GO:0003725 double-stranded RNA binding` — proposed as a NEW row
+
+A second, genuinely distinct ligand class *is* demonstrated and GOA carries no term for it,
+so it is proposed as a `NEW` IDA row on PMID:30804210. This was raised in review of the PR:
+the first draft MODIFYed all three `GO:0003723` rows to `GO:0003729` alone, while core
+function 2 of the same review asserted dsRNA binding — an inconsistency.
+
+The evidence is direct, not inferential. Biotinylated HCV dsRNA and poly(I·C) pull down
+G3BP1 [PMID:30804210 "G3BP1 and RIG-I but not DDX41 co-precipitated with HCV-dsRNA ( left
+panel ) and poly(I·C) ( right panel ) when lysates from cells overexpressing these proteins
+were incubated with the biotin-conjugated substrates. These data indicated that G3BP1 could
+bind viral dsRNA and poly(I·C)."], and — decisively, because it removes any bridging cellular
+protein — the same pulldown works on **in vitro translated** G3BP1 in a cell-free system
+[PMID:30804210 "we repeated the pulldown assays using in vitro translated G3BP1, G F variant
+and DDX41 obtained via a cell-free system and found that indeed G3BP1 and G F variant could
+directly bind poly(I·C) and HCV-dsRNA"]. The truncation series localises it to the RG-rich
+region, not the RRM [PMID:30804210 "These data suggested that the RGG but not the RRM domain
+of G3BP1 mediated the binding of HCV-dsRNA and poly(I·C)."]. The authors draw the contrast
+themselves: host mRNA via the RRM, viral dsRNA via the RGG.
+
+`GO:0003725` is a **sibling** of `GO:0003729` under `GO:0003723`, not an ancestor or
+descendant, so this is added coverage and not the redundancy that disqualified `GO:0003727`
+above. Two different modules bind two different ligands.
+
+It is proposed as a separate row rather than as a second `proposed_replacement_terms` entry
+on the three `GO:0003723` rows, because MODIFY needs a replacement *that row's own evidence*
+supports: the two HDA rows are poly(A)/oligo(dT)-selected mRNA interactome capture, which
+cannot see a dsRNA ligand, and the IEA row is an RRM signature match, which does not imply
+any particular ligand. Folding dsRNA into those rows would attach the claim to the wrong
+assay. The IEA row's `reason` was also rewritten for this: it previously carried the HDA
+rows' text verbatim, which read as if the poly(A) assays were its own evidence; it now states
+that its own evidence is the IPR000504/IPR034374 signature and that mRNA specificity is
+cross-support from the HDA rows for the same term.
+
+## Protein-binding row summaries name the row's own partner
+
+The 71 bare `GO:0005515` rows are all `REMOVE` under the protein-binding policy, but their
+`summary` text was originally written per *paper* and copied across rows with different
+`supporting_entities`, so seven rows described an interaction they do not record (e.g. the
+`Q8WWM7`/ATXN2L row from PMID:19615732 said "recovers the USP10 interaction"; the `P11940`
+and `Q14694` rows from PMID:23279204 both said "G3BP1-G3BP2 homo- and hetero-multimerisation";
+the three PMID:24981860 rows all said "partner of a demethylase complex component"). The
+action is unaffected, but wrong partner text gets lifted into downstream prose. For the four
+affected papers the summary now gives the screen plus the row's own partner, each partner
+identity checked against UniProt rather than recalled: `Q14444` CAPRIN1, `Q14694` USP10,
+`Q8WWM7` ATXN2L, `Q99700` ATXN2, `P11940` PABPC1, `Q9UN86` G3BP2.
+
+## A label convention note (`GO:0034063` vs `GO:0062029`/`GO:0062030`)
+
+PR review flagged that this file uses `stress granule assembly` for `GO:0034063` but
+`…cytoplasmic stress granule assembly` for `GO:0062029`/`GO:0062030`, and asked for one
+convention. Checked against OLS: both are the terms' **current primary labels** —
+`GO:0062029` is still "positive regulation of cytoplasmic stress granule assembly", with
+"positive regulation of stress granule assembly" only as a synonym, while `GO:0034063`'s
+primary label did change to "stress granule assembly". So the asymmetry is in GO itself, not
+in this file, and nothing was changed. (GOA's own `G3BP1-goa.tsv` still carries the legacy
+`cytoplasmic stress granule assembly` for `GO:0034063`; the corpus is split roughly 50/50 on
+which of the two it writes, so there is no repo convention to follow either.)
+
 ## Protein binding
 
 71 of the 139 rows are bare `GO:0005515` IPI rows. Per the protein-binding policy these are
@@ -301,7 +420,9 @@ Applying the CLAUDE.md `NEW` bar:
   that VCP extracts, not a participant. VCP carries this term; G3BP1 should not.
 - `GO:0004521 RNA endonuclease activity` — single unreproduced paper, no catalytic residues;
   see above.
-- `GO:0003727 single-stranded RNA binding` — redundant with `GO:0003729`.
+- `GO:0003727 single-stranded RNA binding` — redundant with `GO:0003729`. (Contrast
+  `GO:0003725 double-stranded RNA binding`, which *is* proposed as a `NEW` row — see the
+  RNA-binding section above. It is a sibling of `GO:0003729`, not a parent or child of it.)
 - `GO:0034198 cellular response to amino acid starvation` and similar stress-response
   parents — G3BP1 responds to many stresses through one mechanism already captured by
   `GO:0034063`; enumerating stressors would be over-annotation.
