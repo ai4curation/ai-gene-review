@@ -27,3 +27,7 @@ that complex and not a part in the PKA or CK2 reactions. The cytosol location ag
 activity recorded in this review, and the same rows are accepted in the reviews of mts and Pp2A-29B. Participants
 were read from the Reactome ContentService on 2026-11-30; the cached entries R-DME-209196 and R-DME-209341 were
 refreshed so that they include their participant lists.
+
+Following the review of the pull request (2026-12-04): with cytosol accepted, the ARBA cytoplasm row is now
+TOO_GENERAL and the core location is cytosol where it was cytoplasm, as the cytoplasm policy asks
+(projects/CYTOPLASM.md).

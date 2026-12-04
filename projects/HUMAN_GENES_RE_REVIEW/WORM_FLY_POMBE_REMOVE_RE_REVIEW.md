@@ -24,8 +24,8 @@ other 418 rows, in 272 reviews, 127 are `IBA` rows that the
 only.
 The remaining 291 rows were read one at a time.
 **22 of them (8%) no longer say REMOVE**, 16 rows that stay REMOVE have a
-corrected record, and 7 errors in source records were written down as
-structured `source_defects`. 26 review files were edited. No row was changed
+corrected record, and 7 of those carry a new structured `source_defects`
+entry. 26 review files were edited. No row was changed
 to REMOVE.
 
 The row-level record is in
@@ -101,9 +101,15 @@ Reactome lists all three proteins among the participants of these events, as
 members of the KSR-scaffolded complex that also holds CK2. The rows record the
 compartment that Reactome gives each protein in that complex. The locations
 are right for the proteins, and the same rows were already accepted in the
-reviews of the other complex members (Mts, Pp2A-29B) and on the two
-`plasma membrane` rows of Raf. All eight are now `ACCEPT`. Two cached Reactome
-entries were refreshed so that they list their participants.
+reviews of the other complex members (DROME/mts, DROME/Pp2A-29B) and on the
+two `plasma membrane` rows of Raf. All eight are now `ACCEPT`. Two cached
+Reactome entries were refreshed so that they list their participants.
+
+Accepting cytosol has a consequence under the cytoplasm policy: the
+`cytoplasm` rows of DROME/Dsor1 (one) and DROME/Raf (two) are now
+`TOO_GENERAL`, and the core location of both reviews is cytosol where it was
+cytoplasm. These three rows were not REMOVE rows; the record lists them under
+`related_changes`.
 
 ### Same term on another row of the review (3)
 
@@ -178,14 +184,20 @@ SCHPO/ggt1 and SCHPO/ggt2 (plasma membrane).
 |---|---:|---|---|---|---|
 | DROME/Dcp-1 | 3 | `WRONG_GENE_PRODUCT`: the decapping protein Dcp1 recorded on the caspase Dcp-1 | UniProt | CONFIRMED | Full texts and annotation records |
 | SCHPO/mst1 | 1 | `WRONG_GENE_PRODUCT`: a budding-yeast Esa1 result recorded on the fission-yeast entry | UniProt | CONFIRMED | Abstract, cached full text and annotation records |
-| worm/unc-13 | 2 | `WRONG_GENE_PRODUCT`: a marker mutation in a compound genotype | WormBase | CONFIRMED | Every mention in the cached full text |
-| worm/unc-32 | 1 | `WRONG_GENE_PRODUCT`: a marker mutation carried with mpk-1 | WormBase | CONFIRMED | Every mention in the cached full text |
+| worm/unc-13 | 2 | `WRONG_GENE_PRODUCT`: a marker mutation in a compound genotype | UniProt | CONFIRMED | Every mention in the cached full text, and annotation records |
+| worm/unc-32 | 1 | `WRONG_GENE_PRODUCT`: a marker mutation carried with mpk-1 | UniProt | CONFIRMED | Every mention in the cached full text, and annotation records |
 
-For the two UniProt cases every annotation made from the papers was listed in
-QuickGO. The decapping protein has no row from either paper, and the
+All seven rows were made by UniProt, which is therefore the resource named
+in each defect. For each paper every annotation made from it was listed in
+QuickGO. The decapping protein has no row from either Dcp-1 paper. The
 acylation paper has rows on three human proteins (KAT5, HDAC2 and HDAC3) and
 on the fission-yeast entry, and none on the budding-yeast protein
-(yeast/ESA1).
+(yeast/ESA1). The marker-allele rows have reciprocal rows, made on the same
+day, on fog-3 and on mpk-1 with the marker gene as the interacting partner.
+
+The mst1 defect is also recorded on the row for peptide
+2-hydroxyisobutyryltransferase activity from the same paper. That row is
+marked as an over-annotation and was not a REMOVE row.
 
 ## Protein binding audit
 
@@ -206,16 +218,16 @@ Rows outside this pass that it shows to need another look:
 - worm/cdc-14: the IBA row on microtubule cytoskeleton organization is
   marked, while the mutant-phenotype row on the same term is removed on
   null-allele evidence.
-- SCHPO/mst1: the marked row from the acylation paper has the same source
-  defect as the removed one.
-- DROME/Dsor1 and DROME/Raf: with the cytosol rows accepted, the cytoplasm
-  policy makes their `cytoplasm` rows `TOO_GENERAL` and asks for cytosol as the
-  core location.
 - worm/pgl-3: the keyword rows for lyase, nuclease and endonuclease activity
-  predate the ruling on general terms.
+  predate the ruling on general terms. They should be revisited together with
+  the keyword rows of the paralog pgl-1, since the hydrolase activity rows of
+  both reviews now rest on the same argument.
 - Source-defect candidates that were not recorded: DROME/Dif and DROME/aub
   (the cited source states the opposite), DROME/hh (nucleus from a paper
   that localises the transcript) and the rule-assigned name of DROME/Ccs.
+- The three marker-allele defects carry `cause: OTHER`, because the cause
+  vocabulary has no value for a linked marker mutation read as an interacting
+  gene.
 
 A sweep for transfers of the changed rows found none that disagrees with its
 source.

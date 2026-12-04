@@ -16,6 +16,7 @@ scope:
     remove_rows_kept_with_revised_record: 16
     reviews_edited: 26
     source_defects_recorded: 7
+    source_defects_on_related_rows: 1
     remove_rows_at_end: 1113
     protein_binding_rows_without_reason: 9
     protein_binding_evidence:
@@ -98,7 +99,9 @@ description: 'changes lists every REMOVE row whose review block was edited: rows
   the directory under genes/ (worm, DROME for the fly, SCHPO for fission yeast). index is the position of the row in existing_annotations
   at base_commit; term, evidence_type and reference identify the row if the file is re-fetched. A note that names further
   indexes covers those rows as well. followups lists rows outside the scope of this pass that the pass shows to need another
-  look.'
+  look. related_changes lists rows that were not REMOVE rows and were edited because a change in this pass made it necessary
+  (the cytoplasm rows of two reviews whose cytosol rows were accepted) or because they share a source defect with a REMOVE
+  row.'
 rules:
   same-term-kept: The same term is marked or left undecided on another row of the review. Rows that share a term are judged
     alike, so the row takes the action of its sibling.
@@ -221,7 +224,7 @@ changes:
   new_action: REMOVE
   rule: source-defect-recorded
   source_defects:
-  - WRONG_GENE_PRODUCT (WORMBASE)
+  - WRONG_GENE_PRODUCT (UNIPROT)
 - organism: worm
   gene: unc-13
   index: 22
@@ -234,7 +237,7 @@ changes:
   new_action: REMOVE
   rule: source-defect-recorded
   source_defects:
-  - WRONG_GENE_PRODUCT (WORMBASE)
+  - WRONG_GENE_PRODUCT (UNIPROT)
 - organism: worm
   gene: unc-26
   index: 18
@@ -258,7 +261,7 @@ changes:
   new_action: REMOVE
   rule: source-defect-recorded
   source_defects:
-  - WRONG_GENE_PRODUCT (WORMBASE)
+  - WRONG_GENE_PRODUCT (UNIPROT)
 - organism: DROME
   gene: Ccs
   index: 0
@@ -553,6 +556,55 @@ changes:
   old_action: REMOVE
   new_action: REMOVE
   rule: remove-rereasoned
+related_changes:
+- organism: DROME
+  gene: Dsor1
+  index: 13
+  term:
+    id: GO:0005737
+    label: cytoplasm
+  evidence_type: IEA
+  reference: GO_REF:0000117
+  old_action: ACCEPT
+  new_action: TOO_GENERAL
+  note: 'Cytoplasm policy: with cytosol accepted on the Reactome rows, the cytoplasm row is too general. The core location
+    of the review was changed from cytoplasm to cytosol.'
+- organism: DROME
+  gene: Raf
+  index: 15
+  term:
+    id: GO:0005737
+    label: cytoplasm
+  evidence_type: IBA
+  reference: GO_REF:0000033
+  old_action: ACCEPT
+  new_action: TOO_GENERAL
+  note: 'Cytoplasm policy: with cytosol accepted on the Reactome rows, the cytoplasm row is too general. The core location
+    of the review was changed from cytoplasm to cytosol (plasma membrane is kept).'
+- organism: DROME
+  gene: Raf
+  index: 16
+  term:
+    id: GO:0005737
+    label: cytoplasm
+  evidence_type: ISS
+  reference: GO_REF:0000024
+  old_action: ACCEPT
+  new_action: TOO_GENERAL
+  note: Cytoplasm policy, as index 15.
+- organism: SCHPO
+  gene: mst1
+  index: 26
+  term:
+    id: GO:0106226
+    label: peptide 2-hydroxyisobutyryltransferase activity
+  evidence_type: EXP
+  reference: PMID:29192674
+  old_action: MARK_AS_OVER_ANNOTATED
+  new_action: MARK_AS_OVER_ANNOTATED
+  note: Not a REMOVE row. It comes from the same paper as index 31 and received the same source defect; its action is unchanged.
+  source_defects:
+  - WRONG_GENE_PRODUCT (UNIPROT)
 retained_with_note:
 - organism: worm
   gene: aak-2
@@ -785,14 +837,11 @@ followups:
   - 'worm/cdc-14 index 0, microtubule cytoskeleton organization (IBA, MARK_AS_OVER_ANNOTATED): the mutant-phenotype row on
     the same term (index 1) is REMOVE on null-allele evidence. The same evidence is a target-specific loss, which is a ground
     for removing the IBA under the protocol of the IBA re-review.'
-  - 'SCHPO/mst1 index 26, peptide 2-hydroxyisobutyryltransferase activity (EXP, MARK_AS_OVER_ANNOTATED): the row comes from
-    the same paper as index 31 and has the same source defect (a budding-yeast Esa1 result on the fission-yeast entry).'
   - worm/pgl-3 index 4, lyase activity (IEA, ACCEPT) is an ancestor of the accepted ribonuclease T1 activity, and indexes
     1 and 2 (nuclease and endonuclease activity, keyword IEA) are MODIFY to that term; under the ruling of 2026-11-14 keyword
-    rows of this kind are TOO_GENERAL.
-  - 'DROME/Dsor1 index 13 and DROME/Raf indexes 15 and 16, cytoplasm (ACCEPT), and the cytoplasm core locations of both reviews:
-    now that the cytosol rows are accepted, the cytoplasm policy makes the cytoplasm rows TOO_GENERAL and asks for cytosol
-    as the core location.'
+    rows of this kind are TOO_GENERAL. The hydrolase activity rows of pgl-3 and of the paralog pgl-1 now rest on the same
+    argument (a term of EC class 3 kept on an EC 4.6.1.24 enzyme because the curated reaction consumes water), so the keyword
+    rows of the two reviews should be revisited together.
   - 'worm/unc-10 index 25 (structural constituent of presynaptic active zone, IBA) and worm/unc-26 index 23 (PI(3,5)P2 5-phosphatase
     activity, ISS), both KEEP_AS_NON_CORE: the projected process rows now take their standing from these rows. If either is
     later removed or marked, its process row should follow.'
@@ -801,7 +850,8 @@ followups:
     or WRONG_TERM defect.'
   - 'DROME/hh indexes 27 and 28: nucleus from a paper that localises the transcript.'
   - 'DROME/Ccs: the unreviewed UniProt entry is named Superoxide dismutase [Cu-Zn] with EC 1.15.1.1 by an annotation rule,
-    which is the source of four removed rows.'
+    which is the source of four removed rows. A structured defect would be a statement-level defect on the UniProt record
+    and needs its own check of whether the SOD-like domain of fly Ccs is catalytically inactive.'
   - 'worm/pgl-3: UniProt cites PMID:26787882 for the catalytic activity of PGL-3. The cached text of that paper (abstract
     and discussion) names PGL-1 only; its results section is not in the cache, so whether PGL-3 was assayed could not be checked.'
   transfers_of_changed_source_rows:
@@ -815,4 +865,6 @@ followups:
   - The cached Reactome entries R-DME-209196 and R-DME-209341 were refreshed so that they list their participants, as R-DME-432535
     and R-DME-432590 already did.
   - Nine of the bare protein binding REMOVE rows have no reason field; each has a summary, and the policy is the reason.
+  - 'The three marker-allele defects carry cause OTHER: no value of the cause vocabulary fits a linked marker mutation in
+    a compound genotype that was read as an interacting gene. The pattern recurs, and a value for it would make it countable.'
   - The no-data rows removed as stale do not all quote the paper that makes them stale (Kpc1, Kpc2 and Tcs6 in the fly).
