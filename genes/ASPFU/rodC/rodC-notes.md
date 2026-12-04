@@ -17,7 +17,14 @@ structure, hydrophobicity, physical-resistance, and immune-inertia phenotypes
 sporulation, conidial hydrophobicity, resistance to physical insult or anionic
 dyes, and immunological inertia of the conidia."].
 
-The review therefore accepts RodC as a conidial spore-wall hydrophobin, marks
-the automated structural-constituent prediction as over-annotated pending direct
+The septuple `rodBCDEFGA` mutant had lower dry-air survival than either the
+`rodA` mutant or the RodA-proficient `rodBCDEFG` mutant, showing that at least
+one minor hydrophobin can affect RodA-null conidia [PMID:29371496, "The deletion
+of RODA in addition to the deletion of the other hydrophobins (ΔrodBCDEFGA)
+slightly decreased the survival in air (ku80 82% (±1.5), ΔrodA 89% (±2.5),
+ΔrodBCDEFG 88% (±2.3), and ΔrodBCDEFGA 73% (±1.9, p < 0.05)."]. Because
+Valsecchi et al. did not report a `rodA rodC` double mutant or RodC rescue, the
+review accepts RodC as a conidial spore-wall hydrophobin, marks the automated
+structural-constituent prediction as over-annotated pending RodC-specific
 functional evidence, and does not project RodA's morphogenesis or immune-masking
 roles onto it.

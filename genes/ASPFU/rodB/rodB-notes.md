@@ -26,6 +26,13 @@ role that is only exposed in a rodA-null background [PMID:12620846, "DeltarodB
 conidia had a rodlet layer similar to that of the wild-type conidia. Therefore,
 unlike RodAp, RodBp is not required for rodlet formation."].
 
+The 2003 abstract ends by suggesting that rodletless mutants are more sensitive
+to alveolar-macrophage killing, whereas Valsecchi et al. later summarized that
+work as finding that `rodB` conidia were killed similarly to the parental strain
+and `rodA` conidia had higher resistance. The RodB review therefore uses the
+wall-structure sentence from Paris et al. and the direct 2017 dendritic-cell
+comparison, but does not rely on the discrepant macrophage statement.
+
 The review therefore accepts RodB as a conidial spore-wall hydrophobin, keeps
 the automated structural-constituent prediction as a non-core wall-architecture
 role, and avoids any RodA-like process annotation.
