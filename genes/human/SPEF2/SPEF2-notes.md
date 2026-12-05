@@ -6,8 +6,10 @@ NTPase (adenylate-kinase-like) region, C-terminal EF-hand pair and SPEF2_C domai
 
 ## Status of provider deep research
 
-No provider deep-research report was available when this review was written (the queued
-OpenScientist run had not produced a file). The review was made from the cached
+This review was made without provider deep research. The OpenScientist run for this gene was
+queued by the coordinator but had not started when the review was finished, nor after a
+further wait of about 15 minutes (checked at 05:02 UTC on 2026-12-05). The review was made
+from the cached
 publications listed below, the UniProt record, QuickGO and the PANTHER tree extract
 (`SPEF2-phylo.yaml`). Abstract-only papers are marked; nothing is claimed from the unread
 parts of those papers.

@@ -107,5 +107,10 @@ Points for a mechanism cross-check:
 
 ## Provider deep research
 
-See the end of this file for whether a provider deep-research report was available
-when the review was written.
+This review was made without provider deep research. The coordinator's queued
+`just deep-research-openscientist human MOS` run had not started when the review
+was finished (no `dr_MOS.log` and no `MOS-deep-research-openscientist.md` as of
+2026-12-05 05:02 UTC, after waiting beyond the agreed interval). The review rests
+on the cached publications cited above, the UniProt record, the PANTHER tree
+extract and QuickGO lookups. If a provider report arrives later it should be
+reconciled against these notes; nothing here was taken from one.

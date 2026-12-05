@@ -180,3 +180,13 @@ No HIF-related, transcription-related or autophagy-related term is proposed.
   do with the infertility?
 - Why are mouse heterozygotes reported infertile when human carriers are fertile, and what
   is the homozygous mouse phenotype?
+
+## Provider deep research
+
+This review was made without provider deep research. The OpenScientist run for this gene was
+queued by the coordinator but had not started when the review was finished, nor after a
+further wait of about 15 minutes (checked at 05:02 UTC on 2026-12-05). The review rests on
+the cached publications cited above (most are abstract-only), the UniProt record, QuickGO
+and the PANTHER tree extract. If a report arrives, it should be read against the points
+flagged here: processing of the human protein, the primary source for the ODF2/centrosome
+interaction, and the overexpression-only basis of the HIF-1 alpha claim.

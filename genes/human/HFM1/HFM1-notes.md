@@ -110,5 +110,9 @@ what the label says.
 
 ## Provider deep research
 
-See the end of this file for whether an OpenScientist report was available when the review was
-written.
+This review was made without provider deep research. The coordinator started an OpenScientist run
+for HFM1 at 04:09 UTC on 2026-12-05; it was still running, with no
+`HFM1-deep-research-openscientist.md` in this folder, at 05:06 UTC, well after the review was
+finished and the agreed wait had passed. The review rests on the cached publications, the UniProt
+record, QuickGO and OLS lookups, the Human Protein Atlas entry and the PANTHER tree extract. If the
+report arrives later it should be read against this review; nothing here was taken from it.

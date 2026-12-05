@@ -136,3 +136,13 @@ GOA and no NEW row is proposed, because the supporting papers are abstract-only 
   CatSper-like (failed hyperactivation) or globozoospermia?
 - Why is the CatSper current reduced and not abolished in the knockout: fewer channels in
   the membrane, or altered gating of the channels that arrive?
+
+## Provider deep research
+
+This review was made without provider deep research. An OpenScientist run for this gene was
+started by the coordinator at 04:10 UTC on 2026-12-05 and was still running, with no report
+written, when the review was finished and after a further wait of about 15 minutes (checked
+at 05:02 UTC). The review rests on the cached publications cited above (the two defining
+mouse papers are abstract-only), the UniProt record and QuickGO. If the report arrives, it
+should be read against the points flagged here: the contested globozoospermia assignment,
+and the molecular function, which is inferred.

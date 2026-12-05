@@ -7,8 +7,9 @@ of a very large coiled-coil catch-all family (686 leaves) that also holds centri
 
 ## Status of provider deep research
 
-No provider deep-research report was available when this review was written (the queued
-OpenScientist run had not produced a file). The review rests on the cached publications,
+This review was made without provider deep research. The OpenScientist run for this gene was
+queued by the coordinator but had not started when the review was finished, nor after a
+further wait of about 15 minutes (checked at 05:02 UTC on 2026-12-05). The review rests on the cached publications,
 the UniProt record, QuickGO and the PANTHER tree extract (`CCDC62-phylo.yaml`).
 
 ## Two unconnected literatures

@@ -164,5 +164,12 @@ tetramer (GO:0106260 DNA-DNA tethering activity, a child of double-stranded DNA 
 ## Deep research
 
 Provider deep research (`just deep-research-openscientist human SYCP3`) was started by
-the coordinator at 04:09 UTC on 2026-12-05; see the end of this file for whether the
-report arrived before the review was finalised.
+the coordinator at 04:09 UTC on 2026-12-05. At 05:07 UTC, 58 minutes later and about
+15 minutes after everything else for this gene was finished, the run was still in
+progress and no `SYCP3-deep-research-openscientist.md` had been written (its log had not
+advanced past start-up). **This review was therefore made without provider deep
+research.** It rests on the UniProt record, the GOA-cited publications, the additional
+publications listed under "Sources read", the PANTHER tree extract and ontology and
+annotation look-ups. If the report arrives later it should be read against this review
+and any disagreement recorded here and in the reference's `reference_review`; the
+report itself must not be edited.
