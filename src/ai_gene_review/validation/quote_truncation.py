@@ -101,6 +101,33 @@ _GAP = r"\s+"
 #: Mirrors ``local_source_text._UNIPROT_LINE_CODE``.
 _LINE_CODE_MARGIN = re.compile(r"^[A-Z]{2} {3,}")
 
+#: Math minuses, which are not dashes. ``_fold`` normalises dashes so a re-typed
+#: quote still matches its source, which also makes a trailing charge sign look like a
+#: wrap hyphen -- ``HCO3-``, ``O 2 -``, ``Psen1-/-``. A wrap hyphen in a flat file or a
+#: cached paper is always ASCII, and Unicode already separates the two: these are
+#: category ``Sm``, where the dash punctuation U+2010 and friends are ``Pd``.
+#:
+#: Only U+2212 reaches the check today: ``_FOLD`` maps it to a hyphen, so a quote
+#: ending in one clears the candidate gate. U+207B is absent from ``_FOLD``, so such a
+#: quote never folds to a hyphen and the gate rejects it first. It is kept here so the
+#: set states the category rather than the current fold table.
+_CHARGE_SIGNS = frozenset({"\u2212", "\u207b"})
+
+
+#: Opening delimiters a chemical name may begin with, and their closers. A ChEBI name
+#: routinely starts on one -- ``(5-phospho-D-ribosyl)glycinamide``, ``[cytochrome c]``
+#: -- so a continuation beginning here is a name, not punctuation to step over. ``{``
+#: is deliberately absent: in a UniProt record it opens an evidence tag, never a
+#: metabolite, and offering ``{ECO:0000255|HAMAP-Rule:MF_00001}`` as the completion
+#: would dress an annotation artefact as the chemistry the cut removed.
+_DELIMITERS = {"(": ")", "[": "]"}
+
+#: What may follow the closing delimiter and still belong to the same name. Like
+#: ``_TOKEN`` but allowing the leading hyphen, because the closer is often mid-name
+#: on a hyphen: ``(S)-isomers``, ``(3R)-hydroxyacyl``.
+_DELIMITED_TAIL = re.compile(r"-?[^\W_][\w]*(?:-[^\W_][\w]*)*")
+
+
 #: Conjunctions that can coordinate a suspended hyphen ("CTP- and Mg2+-dependent").
 #: Necessary but not sufficient: see ``_is_suspension``.
 _SUSPENDING = frozenset({"and", "or", "nor"})
@@ -153,6 +180,23 @@ _FOLD = str.maketrans(
         "\u201c": '"',
         "\u201d": '"',
         "\u00a0": " ",
+        # The one character whose ``str.lower()`` expands, so folding it here -- before
+        # ``.lower()`` runs -- is what keeps ``_fold`` length-preserving. It also
+        # widens matching, like the dash entries above, and symmetrically: a quote
+        # typed with a dotless ``I`` finds an ``İ`` source and a quote carrying ``İ``
+        # finds a plain-``I`` source.
+        #
+        # Why one entry is enough: Unicode gives ``str.lower()`` exactly one
+        # context-sensitive rule, Final_Sigma, and both of its outputs are single code
+        # points (``σ`` and ``ς``), so no context can change a length. U+0130 is then
+        # the only length-changer left, which a sweep of every code point confirms.
+        # The other way the offsets break is nearer to hand: this table is edited here,
+        # so a one-to-many entry added later would do it, which is what
+        # ``test_every_fold_entry_maps_one_character_to_one`` exists to catch.
+        # A second sweep inside a two-character string agrees, though it fixes the
+        # leading character rather than exhausting contexts -- all pairs would be
+        # ~1.2e12 strings -- so it corroborates the rule above rather than proving it.
+        "\u0130": "I",
     }
 )
 
@@ -160,10 +204,38 @@ _FOLD = str.maketrans(
 def _fold(text: str) -> str:
     """Fold *text* for matching without changing its length.
 
+    Length preservation is what lets an offset found in the fold index the original,
+    and it is not free: ``str.lower()`` expands U+0130 to two code points, so the
+    table maps that character first, and that one entry is enough for a reason rather
+    than a sample: Unicode gives ``str.lower()`` exactly one context-sensitive rule,
+    Final_Sigma, whose two outputs are both single code points, so no context can
+    change a length. U+0130 is then the only length-changer, which a sweep of every
+    code point confirms; a second sweep inside a two-character string agrees but fixes
+    the leading character rather than exhausting contexts, so it corroborates the rule
+    rather than establishing it. ``find_truncation`` still checks the two lengths, as
+    a backstop against a future Python widening the set -- or, likelier, against a
+    one-to-many entry being added to the table above.
+
     >>> len(_fold("don\u2019t \u2014 L\u2010aspartate")) == len("don\u2019t \u2014 L\u2010aspartate")
     True
     >>> _fold("L\u2010Aspartate\u2014X")
     'l-aspartate-x'
+
+    The premise the argument above rests on, pinned because nothing else exercises it:
+    Final_Sigma changes *which* sigma is produced, never how many code points it takes.
+
+    >>> "\u03a3".lower(), "\u0391\u03a3".lower()[-1]
+    ('σ', 'ς')
+    >>> len("\u03a3".lower()), len("\u0391\u03a3".lower())
+    (1, 2)
+
+    The expansion that would otherwise break the offsets, pinned so a regression in
+    the fold table shows up here:
+
+    >>> len(_fold("\u0130stanbul")) == len("\u0130stanbul")
+    True
+    >>> _fold("\u0130stanbul")
+    'istanbul'
     """
     return text.translate(_FOLD).lower()
 
@@ -212,6 +284,105 @@ class Truncation:
         return f"{self.quote}{joiner}{self.continuation}"
 
 
+def _delimited_token(text: str) -> str | None:
+    """The whole delimited name at the start of *text*, or ``None``.
+
+    ``_TOKEN`` needs a word character first, so it cannot see a continuation that
+    opens on a bracket. Those are not punctuation to be skipped: they carry the part
+    of the metabolite name the cut removed. The span runs to the matching closer,
+    counting nesting, plus any word characters that follow it, because the closer is
+    usually mid-name:
+
+        >>> _delimited_token("(5-phospho-D-ribosyl)glycinamide from PRPP")
+        '(5-phospho-D-ribosyl)glycinamide'
+
+    A closer may enclose a space, so the span is not whitespace-delimited:
+
+        >>> _delimited_token("[cytochrome c] + 2 H2O")
+        '[cytochrome c]'
+
+    The closer is often mid-name on a hyphen, so the tail may start with one:
+
+        >>> _delimited_token("(S)-isomers of the substrate")
+        '(S)-isomers'
+
+    Nesting is counted rather than assumed absent:
+
+        >>> _delimited_token("(N(1)-methyl)adenine and more")
+        '(N(1)-methyl)adenine'
+
+    The scan covers one line. A closer further down the record is not this name's
+    closer, and a span reaching it would carry the next line's margin, so an opener
+    unbalanced *within the line* falls back to the whitespace-delimited token:
+
+        >>> _delimited_token("(unclosed and then more text")
+        '(unclosed'
+        >>> _delimited_token("(unclosed text\\nCC   a closer) later")
+        '(unclosed'
+
+    The fallback clears the same bar as a ``_TOKEN`` completion, which never ends on a
+    hyphen, so a first token that is itself wrap-cut offers nothing rather than another
+    hyphen-terminal string -- while a charge sign, which ``_fold`` also maps to a
+    hyphen, is not a wrap and is kept:
+
+        >>> _delimited_token("(5-phospho- and more text") is None
+        True
+        >>> _delimited_token("(HCO3\u2212 and more text")
+        '(HCO3\u2212'
+
+    A bare opener names nothing:
+
+        >>> _delimited_token("( and more text") is None
+        True
+
+    A brace is not a delimiter here, so an evidence tag is not offered as chemistry:
+
+        >>> _delimited_token("{ECO:0000255|HAMAP-Rule:MF_00001} rest") is None
+        True
+
+    Text that does not open on a delimiter is not this function's business:
+
+        >>> _delimited_token("glycinamide") is None
+        True
+    """
+    if not text or text[0] not in _DELIMITERS:
+        return None
+    # One line only. The caller has already consumed the wrap and stripped the margin
+    # at position 0, so a span crossing a line break would embed the next line's
+    # margin -- the defect the margin fix closed. It also makes the fallback below
+    # reachable: scanning the whole remainder nearly always finds *some* closer.
+    line = text.split("\n", 1)[0]
+    opener = line[0]
+    closer = _DELIMITERS[opener]
+    depth = 0
+    for i, ch in enumerate(line):
+        if ch == opener:
+            depth += 1
+        elif ch == closer:
+            depth -= 1
+            if depth == 0:
+                tail = _DELIMITED_TAIL.match(line[i + 1 :])
+                return line[: i + 1] + (tail.group(0) if tail else "")
+    # Unbalanced within the line: the whitespace-delimited token, not the remainder.
+    # It has to clear the same bar as a ``_TOKEN`` completion, which never ends on a
+    # hyphen -- that is what makes a completed quote complete. A first token that is
+    # itself wrap-cut (``(5-phospho-``) would leave the completion hyphen-terminal: a
+    # repair that repairs nothing, so offer none.
+    fallback = line.split()[0]
+    if not any(ch.isalnum() for ch in fallback):
+        # Nothing nameable: a bare opener, and also `(+` or `([`. Conversely
+        # ``isalnum`` admits superscript digits, so `(²` passes -- both edges are
+        # vanishingly rare and the check errs towards offering nothing.
+        return None
+    if _fold(fallback).endswith("-") and fallback[-1] not in _CHARGE_SIGNS:
+        # A wrap hyphen, so the completion would still be hyphen-terminal. The charge
+        # signs are excluded because ``_fold`` maps them to a hyphen too, and a charge
+        # is not a wrap -- that is the distinction the charge rule turns on, and
+        # testing the folded form alone would lose it one level down.
+        return None
+    return fallback
+
+
 def find_truncation(quote_text: str, source_text: str) -> Truncation | None:
     """Return the completion of *quote_text* in *source_text*, or ``None``.
 
@@ -229,14 +400,35 @@ def find_truncation(quote_text: str, source_text: str) -> Truncation | None:
         The :class:`Truncation`, or ``None``.
     """
     quote = quote_text.strip()
-    if not _fold(quote).endswith("-"):
+    folded_quote = _fold(quote)
+    if not folded_quote.endswith("-"):
         return None
 
-    tokens = _fold(quote).split()
+    folded_source = _fold(source_text)
+    if len(folded_source) != len(source_text):
+        # A backstop that should never fire: ``_FOLD`` maps U+0130, the only character
+        # whose ``str.lower()`` expands, so the fold is length-preserving. It is kept
+        # because every offset below indexes the ORIGINAL by a position found in the
+        # fold, and the charge rule *decides* on one of those characters rather than
+        # merely slicing at it. Equality is sufficient and not merely necessary: no
+        # code point's lowercase is shorter, so a grower cannot be cancelled out by a
+        # shrinker and equal totals force a 1:1 correspondence at every position.
+        return None
+
+    tokens = folded_quote.split()
     if not tokens:
         return None
-    match = re.search(_GAP.join(re.escape(t) for t in tokens), _fold(source_text))
+    match = re.search(_GAP.join(re.escape(t) for t in tokens), folded_source)
     if match is None:
+        return None
+
+    if source_text[match.end() - 1] in _CHARGE_SIGNS:
+        # A charge or a genotype superscript in the *source*, not a word a wrap broke
+        # in half. What follows is apparatus -- a citation, a measurement, a reference
+        # marker -- so completing it would assert a defect that is not there. Keyed on
+        # the source because that is what the claim is about: a wrap hyphen in a flat
+        # file or a cached paper is always ASCII, while the quote is the one string an
+        # agent typed or copied, and PDF extraction yields U+2212 over an ASCII hyphen.
         return None
 
     # The fold is length-preserving, so this offset is valid in the original.
@@ -258,9 +450,16 @@ def find_truncation(quote_text: str, source_text: str) -> Truncation | None:
     stripped = _LINE_CODE_MARGIN.sub("", rest.lstrip())
     token = _TOKEN.match(stripped)
     if token is None:
-        return None
-    continuation = token.group(0)
-    if _is_suspension(continuation, stripped[token.end() :]):
+        # A continuation opening on a bracket is a chemical name, not punctuation to
+        # skip: dropping the finding loses exactly the moiety the cut removed.
+        continuation = _delimited_token(stripped)
+        if continuation is None:
+            return None
+        consumed = len(continuation)
+    else:
+        continuation = token.group(0)
+        consumed = token.end()
+    if _is_suspension(continuation, stripped[consumed:]):
         # A suspended hyphen: real punctuation, so the quote ends on a whole token
         # however the source wraps there.
         kind = CutKind.TOKEN_BOUNDARY
