@@ -57,3 +57,5 @@ The GOA Reactome rows for TBP all assert `GO:0005654` nucleoplasm. On 2026-12-05
 - R-HSA-9613497: Reactome ContentService reports compartment GO:0005654 nucleoplasm for Unwinding DNA for the nascent transcript.
 
 Two rows, R-HSA-73739 and R-HSA-74986, were seeded as nucleoplasm in GOA even though the current Reactome record has `GO:0005730` nucleolus as its compartment.
+
+Current Reactome records localize two TBP-containing RNA polymerase I rDNA transcription events, R-HSA-73739 and R-HSA-74986, to GO:0005730 nucleolus. A 2026-12-05 QuickGO source check traced the four reproductive/cytoplasmic Compara rows to mouse Tbp MGI rows: QuickGO reports mouse Tbp GO:0001939 female pronucleus and GO:0001940 male pronucleus as MGI IDA rows from PMID:17641088, and GO:0045120 pronucleus as an MGI IDA row from PMID:16822332. QuickGO reports mouse Tbp GO:0005737 cytoplasm as an MGI IDA row from PMID:12665565.
