@@ -14,6 +14,6 @@
 ## Curation decisions
 
 - Accepted both existing `GO:0005576 extracellular region` rows. The IDA row from PMID:17913537 depends on a saliva proteomics table that is not visible in the abstract-only cache, but UniProt's full-text curation uses the same PMID for SGS1 secretion, and later structural work directly places native SGS1 in a soluble salivary gland extract.
-- Accepted the existing `GO:0005886 plasma membrane` IEA row. Korochkina et al. place SGS1 on the basal salivary gland surface, and UniProt maps the cell-membrane subcellular-location line to plasma membrane.
+- Kept the existing `GO:0005886 plasma membrane` IEA row as non-core. Korochkina et al. directly place SGS1 in the basal lamina, which is extracellular matrix rather than the plasma membrane; UniProt also predicts a multipass topology, but native salivary-gland and structural studies argue that mature soluble SGS1 lacks or shields the C-terminal predicted membrane region.
 - Did not add MF or BP `NEW` rows. SGS1 clearly affects *P. gallinaceum* development/invasion and Zika virus replication in the mosquito vector, but neither the Plasmodium nor the arbovirus phenotype identifies a direct SGS1 molecular activity yet.
 - Recorded a PAINT question for PTHR32305 because the reviewed UniProt entry puts SGS1 in the mosquito branch of a Type VI secretion system VgrG/RHS family with no current IBA, and the mixed bacterial/mosquito scope needs curator review before GO propagation.
