@@ -1,0 +1,33 @@
+history_version: 1
+target:
+  kind: project
+  slug: INTERPRO
+  path: projects/INTERPRO.md
+session:
+  id: 2026-12-02T225458Z-claude-code-0f5230
+  timestamp: '2026-12-02T22:54:58Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    agent_tool: claude-code
+links:
+  issues: []
+  prs: []
+  urls: []
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - data
+  - scripts
+  summary: Refresh InterPro2GO worklist; fix is_suspect and the cached column
+  details: |
+    Regenerated suspect_interpro_mappings.tsv and interpro_family_priorities.tsv, and fixed two defects review found in the first attempt.
+
+    is_suspect omitted TOO_GENERAL. SUSPECT_ACTIONS was an explicit five-action set written before TOO_GENERAL existed in the schema, while the module docstring and README both said 'anything other than ACCEPT'. 1831 TOO_GENERAL rows were therefore recorded as endorsements. Because the worklist is ranked by (n_suspect, n_reviewed), this inverted the ranking for the entries it exists to surface: 187 entries read n_suspect 0, among them IPR005810, whose 9 reviewed annotations are all TOO_GENERAL. TOO_GENERAL is the signature failure of a signature-level mapping - the term is true but uninformative - so it is the most actionable class here, not a borderline one. The flag is now derived from ACCEPT rather than from a list, which cannot go stale as the action enum grows.
+
+    NEW and PENDING are not verdicts on a mapping and are now excluded rather than counted as reviewed-and-not-suspect. That removes 23 NEW and 6 PENDING rows. The 23 NEW rows are a corpus defect worth recording on their own: a NEW row is a reviewer-proposed annotation, so it cannot have InterPro2GO provenance, yet these carry original_reference_id GO_REF:0000002 (for example genes/ACET2/P10478, GO:0030600 feruloyl esterase activity, evidence_type ISS, action NEW). The 6 PENDING rows are unreviewed stubs on genes/DESVH/Q729Q8 (4) and genes/DESVH/Q72AS3 (2), which remain to be reviewed.
+
+    The cached column had regressed to no for all 5042 entries, including the 15 that have committed interpro/interpro/<IPR>/ caches and the two (IPR000719, IPR000276) the stale file had right. cached tests a path under the repository root, and the first run was made from a sparse worktree that did not include interpro/interpro/, so the column silently reported no everywhere - the opposite of its purpose, which is to stop deep research being commissioned for an entry that already has it. Re-run from a checkout containing that path; cached=yes is 15 again. README now says to run from a full checkout and why.
+
+    Also recorded, from the refreshed data: IPR011534's 2 reviewed annotations are both MARK_AS_OVER_ANNOTATED, on genes/ECOLI/asd and genes/PSEPK/asd__Q88LE4, both for L-isoleucine biosynthetic process rather than lysine and both bacterial, so no taxon condition addresses them. IPR005024 gains a METS5/Msed_1695 REMOVE, an archaeon, which is the CR-0001 target case. And per-entry counts are upper bounds rather than attributions: a third of GOA rows carry a multi-signature WITH/FROM and the extractor credits every id in the list, so a single-signature row is much stronger evidence about an entry than a multi-signature one. README now says so.

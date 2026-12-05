@@ -203,6 +203,32 @@ paint-review-coverage *args="":
 paint-losses organism gene:
     uv run python -m ai_gene_review.validation.gene_paint_losses {{organism}} {{gene}}
 
+# Download the PANTHER release trees (speciation/duplication/transfer events, branch
+# lengths), family alignments and full-length sequences into the git-ignored
+# .cache/panther_release/ (one SQLite file, about 1.3 GB; a few minutes). Needed once per
+# PANTHER release by `just phylo` and `just phylo-family`. The live PANTHER tree service
+# times out on many families; this reads the release bundle instead.
+# Example: just fetch-panther-release
+# Example: just fetch-panther-release --force
+fetch-panther-release *args="":
+    uv run python -m ai_gene_review.etl.panther_release fetch {{args}}
+
+# Write genes/<org>/<GENE>/<GENE>-phylo.yaml: for every IBA row, where the PAINT node, its
+# seeds and the gene sit in the PANTHER tree (events, steps, duplications, seed spread),
+# how the gene compares with the seeds in the family alignment, PAINT losses on the path,
+# and the family's curated residue sites read off the alignment. Derived file; a review
+# that overrules an IBA quotes the row's `summary` in supported_by.
+# Example: just phylo human CIRBP
+phylo organism gene:
+    uv run python -m ai_gene_review.etl.gene_phylo {{organism}} {{gene}}
+
+# Write interpro/panther/<PTHR>/<PTHR>-tree-nodes.yaml: for every node of the family's
+# PAINT slice, what it covers in the tree and whether its seeds bracket it or all sit in
+# one branch below it. A node assessment that disputes a placement quotes its `summary`.
+# Example: just phylo-family PTHR11801
+phylo-family family:
+    uv run python -m ai_gene_review.etl.gene_phylo --family {{family}}
+
 # Copy PAINT facts into family-review node_assessments: `evidence` (IBD/IRD/IKR),
 # `negated: true` on losses, and a loss's blocked IBD node as `seeds`. Never sets a
 # verdict or overwrites a curated field; lists losses still judged with a gain verdict.
@@ -276,6 +302,19 @@ ensure-panther-members:
 verify-panther-paint *args="":
     uv run ai-gene-review verify-panther-paint --output-dir . {{args}}
 
+# Report whether PANTHER has moved past the pinned release or PAINT snapshot (network).
+[group('QC')]
+check-panther-release:
+    uv run ai-gene-review check-panther-release
+
+# Dry-run report of what a PANTHER release bump would change: cited ids gone or
+# renamed, member-based id proposals for every anchor, and panther.obo quotes the
+# rebuilt artifact would break. Edits nothing.
+# Example: just panther-release-diff 20.0
+[group('QC')]
+panther-release-diff target_release *args="":
+    uv run ai-gene-review panther-release-diff {{target_release}} --output-dir . {{args}}
+
 # Fetch and cache a single GO-CAM model to gocams/<id>/<id>-src.yaml
 # Example: just fetch-gocam gomodel:568b0f9600000284
 fetch-gocam model_id *args="":
@@ -297,12 +336,49 @@ gocam-index *args="":
 export-source-defects *args="":
     uv run python -m ai_gene_review.tools.export_source_defects {{args}}
 
+# Writes reports/paint-change-requests.tsv and reports/paint-change-requests/<PTHR>.md
+# from node_assessments[].proposed_action; exits 1 on conflicting requests for one
+# PAINT row. See the IBA section of CLAUDE.md.
+# Collect PAINT change requests from family reviews, one report per family.
+export-paint-change-requests *args="":
+    uv run python -m ai_gene_review.tools.export_paint_change_requests {{args}}
+
+# Collect proposed ontology changes (top-level proposed_ontology_changes on gene
+# and module reviews, and in project-page frontmatter) into
+# reports/ontology-changes.tsv plus one Markdown report
+# per ontology in reports/ontology-changes/. These are changes an ONTOLOGY should
+# make to a term that already exists (obsoletion, merge, definition fix,
+# reparenting, mapping removal), modelled on KGCL; the source-defect exporter
+# above covers defects in annotation records instead. See docs/ontology_changes.md.
+export-ontology-changes *args="":
+    uv run python -m ai_gene_review.tools.export_ontology_changes {{args}}
+
+# Rank literature-based GOA rows whose cited PMID is cited in UniProt by another
+# reviewed entry but not by the annotated one (possible wrong-gene annotations).
+# Leads, not verdicts. Writes reports/wrong-gene-leads/leads.tsv (git-ignored).
+# See projects/WRONG_GENE_LEADS.md
+wrong-gene-leads *args="":
+    uv run python -m ai_gene_review.tools.wrong_gene_leads {{args}}
+
 # Evaluate function requirement (NOT) rules: `acceptance` tests them against
 # experimental GOA (QuickGO + UniProt); `sweep` flags local GOA rows.
 # Writes reports/function-requirements/ (git-ignored; regenerate, never commit).
 # See projects/FUNCTION_REQUIREMENT_RULES.md
 function-requirements command *args="":
     uv run python -m ai_gene_review.tools.function_requirements {{command}} {{args}}
+
+# Report structural anomalies in cached GO-CAM models (see docs/gocam_lint.md)
+# Example: just gocam-lint 59cc772c00000000
+# Example: just gocam-lint --min-severity WARNING -o reports/gocam-lint.tsv
+gocam-lint *args="":
+    uv run ai-gene-review gocam-lint {{args}}
+
+# Check GO-CAM activity locations against the disjoint compartment model
+# (unresolved occurs_in terms; causal edges between non-adjacent compartments)
+# Example: just gocam-compartments 59cc772c00000000
+# Example: just gocam-compartments -o reports/gocam-compartments.yaml
+gocam-compartments *args="":
+    uv run ai-gene-review gocam-compartments {{args}}
 
 # Seed a GoCamReview stub at gocams/<id>/<id>-review.yaml (model must be cached)
 # Example: just seed-gocam-review 568b0f9600000284
@@ -313,6 +389,7 @@ seed-gocam-review model_id *args="":
 # Example: just validate-gocam-review gocams/568b0f9600000284/568b0f9600000284-review.yaml
 validate-gocam-review file:
     uv run linkml-validate -s src/ai_gene_review/schema/gene_review.yaml -C GoCamReview {{file}}
+    uv run python -m ai_gene_review.validation.quote_check {{file}}
 
 # Report review status of gene description files
 # Example: just descriptions-status yeast
@@ -330,6 +407,134 @@ descriptions-status organism *args="":
 #   just litscan-module-member --date-from 2026-01-01 --date-to 2026-06-19
 litscan-module-member *args="":
     uv run ai-gene-review litscan module-member {{args}}
+
+# LitScan gene-gap: rank recent papers by the function-knowledge gap they could
+# close (dark genes, unknown-function families, refuted annotations). Writes a
+# packet + ready-to-file issue bodies to reports/litscan/gene-gap/; never touches
+# GitHub. Scoring rules: conf/litscan/gene_gap.yaml. See docs/litscan_gene_gap.md.
+#   just litscan-gene-gap --days 30
+#   just litscan-gene-gap --date-from 2026-10-27 --date-to 2026-11-26 --include-preprints
+litscan-gene-gap *args="":
+    uv run ai-gene-review litscan gene-gap {{args}}
+
+# Re-apply conf/litscan/gene_gap.yaml to an existing packet, offline (calibration).
+litscan-rescore-gene-gap packet *args="":
+    uv run ai-gene-review litscan rescore-gene-gap {{packet}} {{args}}
+
+# Validate gene-gap scan configs and packets against their LinkML schema.
+litscan-validate-gene-gap *paths="conf/litscan/gene_gap.yaml":
+    uv run ai-gene-review litscan validate-gene-gap {{paths}}
+
+# Shadow issue trackers (issues/<tracker>/, see projects/GO_ANNOTATION_TRACKER.md).
+# Read-only mirror of upstream issues: never reference them by URL or org/repo#N
+# in commits or PRs, and never at-mention anyone but cmungall.
+#   just sync-shadow-issues                 # fetch new/updated go-annotation issues
+#   just outstanding-shadow-issues          # what needs triage, shadow work, or rating
+#   just outstanding-shadow-issues go-annotation --queue needs_shadow --study PROSPECTIVE
+#   just show-shadow-issue 6606 --as-of 2026-10-20T00:00:00Z
+
+# Fetch new and updated upstream issues into issues/<tracker>/ (read-only)
+sync-shadow-issues tracker="go-annotation" *args="":
+    uv run ai-gene-review shadow-issues sync {{tracker}} {{args}}
+
+# --- Time-split annotation benchmarks (docs/benchmarks.md) ---
+#   just benchmark-build benchmarks/human-goa-2025-06/human-goa-2025-06-spec.yaml
+#   just benchmark-check benchmarks/human-goa-2025-06/human-goa-2025-06.yaml
+#   just benchmark-export benchmarks/human-goa-2025-06/human-goa-2025-06.yaml
+#   just benchmark-import benchmarks/human-goa-2025-06/human-goa-2025-06.yaml runs/blind.jsonl --from peptalk -o benchmarks/human-goa-2025-06/predictions/blind-peptalk-m.jsonl
+#   just benchmark-score benchmarks/human-goa-2025-06/human-goa-2025-06.yaml -p benchmarks/human-goa-2025-06/predictions/blind-peptalk-m.jsonl
+
+# Draw a benchmark from a BenchmarkSpec into the spec's folder
+benchmark-build spec *args="":
+    uv run ai-gene-review benchmark build {{spec}} -o $(dirname {{spec}}) {{args}}
+
+# Recompute prior-knowledge measures, legacy CAFA labels and difficulty in place (no redraw); --probes FILE adds exposure
+benchmark-measure benchmark *args="":
+    uv run ai-gene-review benchmark measure {{benchmark}} {{args}}
+
+# Run the deterministic checks; writes <id>-check-report.yaml and .md beside the benchmark
+benchmark-check benchmark *args="":
+    uv run ai-gene-review benchmark check {{benchmark}} {{args}}
+
+# Write generic run inputs: FASTA, claims (ClaimSet YAML) and baseline GOA files
+benchmark-export benchmark *args="":
+    uv run ai-gene-review benchmark export {{benchmark}} {{args}}
+
+# Convert a predictor's native output (--from peptalk|reviews) into Prediction records, or identity probes (--from peptalk-function) into ExposureProbe records
+benchmark-import benchmark *args="":
+    uv run ai-gene-review benchmark import {{benchmark}} {{args}}
+
+# Score Prediction files (JSONL or PredictionSet YAML) per condition, predictor and item
+benchmark-score benchmark *args="":
+    uv run ai-gene-review benchmark score {{benchmark}} {{args}}
+
+# Validate every committed benchmark spec, benchmark, check report, agent evaluation, score report, prediction and probe file
+validate-benchmarks:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    shopt -s nullglob
+    for spec in benchmarks/*/*-spec.yaml; do
+        dir=$(dirname "$spec"); id=$(basename "$spec" -spec.yaml)
+        uv run ai-gene-review benchmark validate "$spec" --class BenchmarkSpec
+        uv run ai-gene-review benchmark validate "$dir/$id.yaml" --class Benchmark
+        for f in "$dir/$id"-check-report.yaml; do uv run ai-gene-review benchmark validate "$f" --class CheckReport; done
+        for f in "$dir"/*-agent-evaluation.yaml; do uv run ai-gene-review benchmark validate "$f" --class AgentEvaluation; done
+        for f in "$dir"/*-scores.yaml; do uv run ai-gene-review benchmark validate "$f" --class ScoreReport; done
+        for f in "$dir"/predictions/*; do uv run ai-gene-review benchmark validate "$f" --class PredictionSet; done
+        for f in "$dir"/probes/*; do uv run ai-gene-review benchmark validate "$f" --class ProbeSet; done
+    done
+
+# Build aigr-benchmark, install the wheel alone in a fresh environment, and run its
+# tests and CLI there; fails if it imports ai-gene-review or needs LinkML at run time.
+test-aigr-benchmark-isolated:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    work="$(mktemp -d)"
+    trap 'rm -rf "$work"' EXIT
+    uv build --package aigr-benchmark --wheel --out-dir "$work/dist"
+    uv venv -q "$work/venv"
+    uv pip install -q --python "$work/venv" "$work"/dist/*.whl pytest
+    if "$work/venv/bin/python" -c "import ai_gene_review" 2>/dev/null; then
+        echo "aigr-benchmark pulled in ai-gene-review" >&2; exit 1
+    fi
+    (cd packages/aigr-benchmark && "$work/venv/bin/python" -I -m pytest -q -p no:cacheprovider -c pyproject.toml --rootdir . tests)
+    "$work/venv/bin/aigr-benchmark" validate benchmarks/human-goa-2025-06/human-goa-2025-06.yaml --class Benchmark
+
+# Regenerate the benchmark schema's JSON Schema and Pydantic model (commit both).
+# Run from the package's src/ so the recorded source_file does not depend on the checkout.
+gen-benchmark-models:
+    cd packages/aigr-benchmark/src && uv run gen-json-schema aigr_benchmark/schema/benchmark.yaml > aigr_benchmark/schema/benchmark.schema.json.tmp && mv aigr_benchmark/schema/benchmark.schema.json.tmp aigr_benchmark/schema/benchmark.schema.json
+    cd packages/aigr-benchmark/src && uv run gen-pydantic aigr_benchmark/schema/benchmark.yaml > aigr_benchmark/datamodel/benchmark_model.py.tmp && mv aigr_benchmark/datamodel/benchmark_model.py.tmp aigr_benchmark/datamodel/benchmark_model.py
+
+# List shadow issues waiting for triage, shadow work, or rating
+outstanding-shadow-issues tracker="go-annotation" *args="":
+    uv run ai-gene-review shadow-issues outstanding {{tracker}} {{args}}
+
+# Print an issue thread, optionally cut at --as-of or --opening-only for blinded work
+show-shadow-issue number *args="":
+    uv run ai-gene-review shadow-issues show {{number}} {{args}}
+
+# Print the table of all shadow-issue ratings, generated from rating.yaml files
+shadow-ratings tracker="go-annotation":
+    uv run ai-gene-review shadow-issues ratings {{tracker}}
+
+# Validate issue.yaml and rating.yaml files against the shadow_issue schema
+[group('QC')]
+validate-shadow-issues tracker="go-annotation":
+    uv run ai-gene-review shadow-issues validate {{tracker}}
+
+# Check a commit message or PR body file for text that would notify upstream curators.
+check-upstream-refs +files:
+    python3 src/ai_gene_review/shadow_issues/guard.py {{files}}
+
+# Optional isolated sequence read through the claude CLI (FEAT + PSEUDO prompts of
+# fable-sequence-to-function, with shuffled and catalytic/decoy controls). Bills 3-5
+# model calls to the signed-in claude account. For a clean blind control use
+# peptalk-llm (`sequence-read blind-fasta` / `import-peptalk`); the default mode is the
+# reviewing agent's own in-context read. See .claude/skills/sequence-read/SKILL.md.
+# Example: just sequence-read human PTEN --model claude-fable-5-2 --effort high
+sequence-read organism gene *args="":
+    uv run ai-gene-review sequence-read run {{organism}} {{gene}} {{args}}
 
 # Generic provider-selecting entry point documented in AGENTS.md and automation prompts.
 # Supports --provider, --alias, --fallback, --timeout, and --extra-args (which must come last).
@@ -1059,10 +1264,20 @@ validate-prediction-terms +files:
     #!/usr/bin/env bash
     set -uo pipefail
     uv run linkml-validate --schema {{schema_path}} --target-class PredictionReview {{files}} || exit 1
-    out=$(uv run linkml-term-validator validate-data {{files}} -s {{schema_path}} -t PredictionReview --labels -c {{oak_config}} 2>&1)
+    # scripts/term_validate.sh normalizes a transient ontology-service outage
+    # (exit 97 skip, or exit 96 under TERM_VALIDATION_STRICT) so an EBI blip cannot
+    # jam the merge queue; every other case passes through unchanged, so the grep
+    # below still classifies ❌ ERROR / NCBITaxon mismatch (blocking) vs advisory
+    # ⚠️ WARN (validate-data exits 1 for both). See the script header.
+    out=$(scripts/term_validate.sh validate-data {{files}} -s {{schema_path}} -t PredictionReview --labels -c {{oak_config}} 2>&1)
     rc=$?
     echo "$out"
-    if [ $rc -ne 0 ] && echo "$out" | grep -qE "❌[[:space:]]*ERROR|Traceback|Unable to validate|Label mismatch for '?NCBITaxon:"; then
+    if [ "$rc" -eq 97 ]; then
+        echo "::warning::Ontology service unavailable; prediction term validation skipped (not a data error)."
+    elif [ "$rc" -eq 96 ]; then
+        echo "✗ Ontology service unavailable during strict term validation (full pass blocks)"
+        exit 1
+    elif [ $rc -ne 0 ] && echo "$out" | grep -qE "❌[[:space:]]*ERROR|Traceback|Label mismatch for '?NCBITaxon:"; then
         exit 1
     fi
     uv run validate-goa-support {{files}}
@@ -1121,13 +1336,14 @@ validate-modules: ensure-panther-members
     echo "Schema-validating ${#files[@]} modules (batch)..."
     uv run linkml-validate --schema {{schema_path}} --target-class ModuleReview "${files[@]}" || rc=1
     echo "Validating module term labels, reference titles, and supporting_text..."
-    # module_validator also verifies every literature reference (PMID/DOI):
-    #  - each title (references list or EvidenceItem) must match the cited
-    #    publication title (catches wrong PMIDs and stale/abbreviated titles);
-    #  - each supporting_text quote must be a verbatim (normalized) substring of
-    #    the cached publications/PMID_*.md.
-    # Both use linkml-reference-validator's own matcher. Mismatches are errors;
-    # unfetchable/uncached references are advisory warnings.
+    # module_validator also verifies references and quotes:
+    #  - each literature title (references list or EvidenceItem) must match the
+    #    cited publication title (catches wrong PMIDs and stale/abbreviated titles);
+    #  - each supporting_text quote, in any slot (source_id, reference_id,
+    #    findings), must be a verbatim (normalized) substring of its source:
+    #    publications/ for PMID/DOI, the file on disk for file:/Reactome: (#6021).
+    # Quote failures are errors unless listed in conf/quote_check_baseline.yaml;
+    # quotes citing a source with no readable text are summarised as a warning.
     uv run python -m ai_gene_review.validation.module_validator "${files[@]}" || rc=1
     exit "$rc"
 
@@ -1138,6 +1354,10 @@ validate organism gene:
     set -e
     file="genes/{{organism}}/{{gene}}/{{gene}}-ai-review.yaml"
     uv run ai-gene-review validate --verbose --terms "$file"
+    sidecar="${file%-ai-review.yaml}-regulatory-evidence.yaml"
+    if [[ -f "$sidecar" ]]; then
+        uv run --group dev python projects/P_PUTIDA/validate_regulatory_evidence.py "$sidecar"
+    fi
     echo ""
     echo "Checking PMID references in markdown files..."
     uv run python src/ai_gene_review/tools/validate_pmid_references.py "genes/{{organism}}/{{gene}}/"
@@ -1150,7 +1370,17 @@ validate organism gene:
 test-examples:
     #!/usr/bin/env bash
     set -euo pipefail
-    pass=0; fail=0; errors=()
+    pass=0; fail=0; skipped=0; errors=()
+    # Route the term-validator stages through scripts/term_validate.sh so a
+    # transient ontology-service outage does not mark a valid example as failed
+    # or (worse) score an invalid example as "correctly rejected" when nothing
+    # was actually checked. Exit 97 = outage skip (non-strict), exit 96 = outage
+    # under TERM_VALIDATION_STRICT (the weekly/manual pass blocks). No per-file
+    # retries (the first outage short-circuits the rest via svc_state) so a
+    # sustained outage cannot stall this per-file loop. Set -e is active, so the
+    # helper's status is captured with `|| trc=$?`.
+    export TERM_VALIDATE_RETRIES=0
+    svc_state=""   # "" | skip | fail, once the service is seen to be down
 
     echo "=== Valid examples (must pass) ==="
     for f in tests/data/valid/*.yaml; do
@@ -1158,7 +1388,22 @@ test-examples:
         ok=true
         uv run linkml-validate --schema {{schema_path}} --target-class GeneReview "$f" > /dev/null 2>&1 || ok=false
         if $ok; then
-            uv run linkml-term-validator validate-data "$f" -s {{schema_path}} -t GeneReview --labels -c {{oak_config}} > /dev/null 2>&1 || ok=false
+            if [ "$svc_state" = skip ]; then
+                echo "  ⊘ $name (term check skipped: ontology service unavailable)"; skipped=$((skipped + 1)); continue
+            elif [ "$svc_state" = fail ]; then
+                echo "  ✗ $name (ontology service unavailable, strict)"; errors+=("VALID $name: service unavailable (strict)"); fail=$((fail + 1)); continue
+            fi
+            trc=0
+            scripts/term_validate.sh validate-data "$f" -s {{schema_path}} -t GeneReview --labels -c {{oak_config}} > /dev/null 2>&1 || trc=$?
+            if [ "$trc" -eq 97 ]; then
+                svc_state=skip
+                echo "  ⊘ $name (term check skipped: ontology service unavailable)"; skipped=$((skipped + 1)); continue
+            elif [ "$trc" -eq 96 ]; then
+                svc_state=fail
+                echo "  ✗ $name (ontology service unavailable, strict)"; errors+=("VALID $name: service unavailable (strict)"); fail=$((fail + 1)); continue
+            elif [ "$trc" -ne 0 ]; then
+                ok=false
+            fi
         fi
         if $ok; then
             echo "  ✓ $name"
@@ -1178,8 +1423,25 @@ test-examples:
         if ! uv run linkml-validate --schema {{schema_path}} --target-class GeneReview "$f" > /dev/null 2>&1; then
             echo "  ✓ $name (correctly rejected by schema)"
             pass=$((pass + 1))
-        # If schema passes, try term validation
-        elif ! uv run linkml-term-validator validate-data "$f" -s {{schema_path}} -t GeneReview --labels -c {{oak_config}} > /dev/null 2>&1; then
+            continue
+        fi
+        # Schema passed, so the term validator must be the one to reject it. A
+        # service outage cannot confirm that, so never score such a file as
+        # "correctly rejected": skip it (non-strict) or fail (strict).
+        if [ "$svc_state" = skip ]; then
+            echo "  ⊘ $name (term check skipped: ontology service unavailable)"; skipped=$((skipped + 1)); continue
+        elif [ "$svc_state" = fail ]; then
+            echo "  ✗ $name (ontology service unavailable, strict)"; errors+=("INVALID $name: service unavailable (strict)"); fail=$((fail + 1)); continue
+        fi
+        trc=0
+        scripts/term_validate.sh validate-data "$f" -s {{schema_path}} -t GeneReview --labels -c {{oak_config}} > /dev/null 2>&1 || trc=$?
+        if [ "$trc" -eq 97 ]; then
+            svc_state=skip
+            echo "  ⊘ $name (term check skipped: ontology service unavailable)"; skipped=$((skipped + 1))
+        elif [ "$trc" -eq 96 ]; then
+            svc_state=fail
+            echo "  ✗ $name (ontology service unavailable, strict)"; errors+=("INVALID $name: service unavailable (strict)"); fail=$((fail + 1))
+        elif [ "$trc" -ne 0 ]; then
             echo "  ✓ $name (correctly rejected by term validator)"
             pass=$((pass + 1))
         else
@@ -1190,7 +1452,10 @@ test-examples:
     done
 
     echo ""
-    echo "Results: $pass passed, $fail failed"
+    echo "Results: $pass passed, $fail failed, $skipped skipped"
+    if [ "$skipped" -gt 0 ]; then
+        echo "::warning::$skipped example(s) had term validation skipped (ontology service unavailable)."
+    fi
     if [ $fail -gt 0 ]; then
         echo "Failures:"
         for e in "${errors[@]}"; do echo "  - $e"; done
@@ -1290,12 +1555,115 @@ validate-changed *files:
 
 # conf/local_quote_baseline.yaml lists known non-verbatim file:/Reactome: quotes
 # (reported as warnings; any other failing quote is an error).
+# Check every supporting_text quote outside gene reviews against its source
+# (modules, family reviews, GO-CAM reviews, rules, projects; see
+# ai_gene_review.validation.quote_check). Failures block unless listed in
+# conf/quote_check_baseline.yaml, which only shrinks. Pass files to narrow it.
+# Example: just validate-quotes
+#          just validate-quotes modules/notch_signaling.yaml --show-unchecked
+#          just validate-quotes --prune-baseline
+[group('QC')]
+validate-quotes *args:
+    uv run python -m ai_gene_review.validation.quote_check {{args}}
+
+# Report supporting_text quotes that end in the middle of a word, with the token
+# from the source that completes each one (see
+# ai_gene_review.validation.quote_truncation). Such a quote still passes
+# validate-quotes -- it is a verbatim substring once whitespace is collapsed --
+# but it usually lost the term it was adduced for ("reduction of 7-cyano-7-" for
+# 7-cyano-7-deazaguanine). Reports only; repairing one edits curated prose.
+# Example: just quote-truncation-audit
+#          just quote-truncation-audit --kind mid_word
+#          just quote-truncation-audit interpro/panther/PTHR14614/PTHR14614-review.yaml
+[group('QC')]
+quote-truncation-audit *args:
+    uv run python -m ai_gene_review.validation.quote_truncation {{args}}
+
+# Validate incoming supporting_text quotes affected by changed local source files.
+# Example: just validate-incoming-quotes HEAD^ HEAD
+[group('QC')]
+validate-incoming-quotes *args:
+    uv run python -m ai_gene_review.validation.incoming_quote_dependencies {{args}}
+
+# Example: just full-text-flag-allowlist scan
+#          just full-text-flag-allowlist prune
+# Count supported_by quotes flagged full_text_unavailable by grade, and maintain
+# conf/full_text_flag_allowlist.yaml, which only shrinks (issue #3125).
+[group('QC')]
+full-text-flag-allowlist *args:
+    uv run python -m ai_gene_review.validation.full_text_flag {{args}}
+
+# Copy signed excerpts (pre-verified quotes of full texts the repo may not
+# redistribute) for every reference cited by any quote-carrying file (gene
+# reviews and the kinds just validate-quotes checks) from a local checkout of
+# the private store into signed_excerpts/ (signed_excerpts_dir in
+# conf/reference_validator_config.yaml). Add --check to only report drift.
+# See docs/signed_excerpts.md for what a bundle attests.
+# Example: just sync-signed-excerpts ../go-claimstore/signed_excerpts
+#          just sync-signed-excerpts ../go-claimstore/signed_excerpts --check
+[group('QC')]
+sync-signed-excerpts source *args:
+    uv run linkml-reference-validator excerpts sync --source {{source}} --signed-excerpts-dir signed_excerpts \
+        --referenced-in 'genes/**/*-ai-review.yaml' --referenced-in 'genes/**/*-predictions-review.yaml' \
+        --referenced-in 'genes/**/*-regulatory-evidence.yaml' --referenced-in 'modules/**/*.yaml' \
+        --referenced-in 'interpro/**/*-review.yaml' --referenced-in 'gocams/**/*-review.yaml' \
+        --referenced-in 'rules/**/*.yaml' --referenced-in 'models/**/*.yaml' \
+        --referenced-in 'projects/**/*.yaml' --referenced-in 'issues/**/issue.yaml' \
+        --config {{ref_validator_config}} {{args}}
+
+# Example: just lrv-upgrade-baseline scan
+#          just lrv-upgrade-baseline prune
+# Count quotes and titles listed in conf/lrv_upgrade_baseline.yaml (the grace
+# baseline for failures linkml-reference-validator 0.9 introduced) by cause, and
+# drop entries that now pass. The file only shrinks.
+[group('QC')]
+lrv-upgrade-baseline *args:
+    uv run python -m ai_gene_review.validation.lrv_upgrade_baseline {{args}}
+
 # Example: just local-quote-baseline --prune
 #          just local-quote-baseline --report reports/local-quote-failures.yaml
 # Measure or shrink the baseline of known non-verbatim file:/Reactome: quotes
 [group('QC')]
 local-quote-baseline *args:
     uv run python scripts/local_quote_baseline.py {{args}}
+
+# List kept MF terms whose GO EC class contradicts the protein's UniProt EC
+# (e.g. a "synthase" term on a "synthetase"). Same rule as the ec_class_conflict
+# warning in `just validate`; writes reports/ec-class-conflicts.tsv (git-ignored).
+# Example: just ec-class-audit genes/PSEPK/PP_2213/PP_2213-ai-review.yaml
+[group('QC')]
+ec-class-audit *files:
+    uv run python -m ai_gene_review.validation.ec_class_consistency {{files}}
+
+# List every GO:0005737 cytoplasm row the cytoplasm policy (projects/CYTOPLASM.md)
+# would change: eukaryotic ACCEPT/NEW rows, MODIFYs to cytoplasm and core locations
+# (also warned by `just validate`), MODIFY on propagated eukaryotic rows,
+# TOO_GENERAL rows nothing entails, and prokaryotic TOO_GENERAL rows. Prints
+# domain x action tallies and writes reports/cytoplasm-policy.tsv (git-ignored).
+# Loads the GO sqlite snapshot (downloaded on first use) for the TOO_GENERAL
+# entailment; --no-ontology skips it, e.g. offline.
+# Example: just cytoplasm-audit --no-ontology genes/human/TP53/TP53-ai-review.yaml
+[group('QC')]
+cytoplasm-audit *files:
+    uv run python -m ai_gene_review.validation.cytoplasm_policy {{files}}
+
+# List author-supplied GO ids (NEW rows and their extensions, core_functions,
+# proposed_replacement_terms, proposed_parent, isoform_specific_terms) that an
+# offline signal marks obsolete. Same rule as the
+# obsolete_authored_term warning in `just validate`. The signals are incomplete --
+# a hit is informative, a clean result does not prove the ids are live -- so this
+# exits 0 by default; pass --strict to fail, --no-ontology to skip the GO snapshot.
+# Example: just obsolete-term-audit genes/human/CPT1C/CPT1C-ai-review.yaml
+[group('QC')]
+obsolete-term-audit *files:
+    uv run python -m ai_gene_review.validation.obsolete_authored_terms {{files}}
+
+# List processes that modules assert for a gene and that neither GOA nor the
+# gene's review carries: leads for NEW annotations, not annotations. Writes
+# reports/module-annotation-leads.tsv (git-ignored). See modules/README.md.
+[group('QC')]
+module-annotation-leads *args:
+    uv run python -m ai_gene_review.module_annotation_leads {{args}}
 
 # Validate all gene review files (schema + references + best practices).
 # Uses batch mode for schema and advisory term validation, then the CLI for
@@ -1312,10 +1680,21 @@ validate-all:
     # warnings (⚠️ WARN) are advisory because GOA/release label lag is expected and
     # bidirectional. NCBITaxon label mismatches on the bound taxon slot are fatal:
     # NCBITaxon labels have no such lag. Use just validate-terms for a fully strict check.
-    term_out="$(uv run linkml-term-validator validate-data genes/*/*/*-ai-review.yaml -s {{schema_path}} -t GeneReview --labels -c {{oak_config}} 2>&1)" || true
+    # scripts/term_validate.sh normalizes a transient ontology-service outage so
+    # an EBI blip cannot jam the merge queue (exit 97 = skip), while the weekly /
+    # manual full pass runs with TERM_VALIDATION_STRICT set so an outage blocks
+    # (exit 96) and the unverified terms are caught once the service is back. All
+    # other cases pass through, so the grep still classifies ❌ ERROR / NCBITaxon
+    # mismatch (blocking) vs advisory ⚠️ WARN. See the script header.
+    term_out="$(scripts/term_validate.sh validate-data genes/*/*/*-ai-review.yaml -s {{schema_path}} -t GeneReview --labels -c {{oak_config}} 2>&1)"
+    term_rc=$?
     printf '%s\n' "$term_out"
-    # "Unable to validate" is LTV's ontology-service-unavailable message: every check was skipped.
-    if printf '%s\n' "$term_out" | grep -qE "❌[[:space:]]*ERROR|Traceback|Unable to validate"; then
+    if [ "$term_rc" -eq 97 ]; then
+        echo "::warning::Ontology service unavailable; term validation skipped (not a data error)."
+    elif [ "$term_rc" -eq 96 ]; then
+        echo "✗ Ontology service unavailable during strict term validation (full pass blocks)"
+        exit_code=1
+    elif printf '%s\n' "$term_out" | grep -qE "❌[[:space:]]*ERROR|Traceback"; then
         echo "✗ Term validation found errors (see above)"
         exit_code=1
     elif printf '%s\n' "$term_out" | grep -qE "Label mismatch for '?NCBITaxon:"; then
@@ -1658,7 +2037,7 @@ stage-pages:
     uv run python -m ai_gene_review.tools.stage_pages --manifest _site-manifest.json
 
 # Build the complete disposable publication tree without Git blob limits.
-build-pages: render-all render-projects render-prediction-eval render-bioreason-eval render-modules render-dashboard (deploy-browser "pages") (deploy-predictions-browser "pages") (deploy-propagation-browser "pages") stage-pages
+build-pages: render-all render-projects render-prediction-eval render-bioreason-eval render-modules render-gocams render-hubs render-dashboard (deploy-browser "pages") (deploy-predictions-browser "pages") (deploy-propagation-browser "pages") stage-pages
 
 # Render prediction evaluation table from *-predictions-review.yaml files
 render-prediction-eval pattern='genes/*/*/*-protnlm-predictions-review.yaml' output='pages/projects/PROTNLM_EVALUATION/protnlm-eval.html' title='ProtNLM Prediction Evaluation':
@@ -1761,6 +2140,14 @@ render-project project:
 # Render module YAML files to HTML with an inline tree browser
 render-modules:
     uv run ai-gene-review render-modules --all
+
+# Render GO-CAM reviews (gocams/*/*-review.yaml) to pages/gocams/ with an index
+render-gocams:
+    uv run ai-gene-review render-gocams
+
+# Render the feedback-to-resources (pages/feedback/) and rules (pages/rules/) landing pages
+render-hubs:
+    uv run ai-gene-review render-hubs
 
 # Regenerate the gene review status dashboard (pages/dashboard.html)
 render-dashboard:
@@ -1888,6 +2275,13 @@ export-annotations output_file="exports/exported_annotations.csv":
 export-annotations-tsv output_file="exports/exported_annotations.tsv":
     @mkdir -p exports
     uv run python -c "from ai_gene_review.export import TabularExporter; from pathlib import Path; exporter = TabularExporter(); files = list(Path('genes').glob('**/*-ai-review.yaml')); print(f'Found {len(files)} files'); exporter.export_to_tsv(files, '{{output_file}}'); print(f'Exported to {{output_file}}')"
+
+# Export reviews as a GOA change set (one row per reviewed annotation + NEW rows),
+# consumed by the genesets enrichment eval (evals/aigr_changeset in monarch-initiative/genesets)
+export-goa-changeset organism="human" output_file="":
+    @mkdir -p exports
+    uv run python scripts/export_goa_changeset.py --organism {{organism}} \
+        -o {{ if output_file == "" { "exports/goa_changeset_" + organism + ".tsv" } else { output_file } }}
 
 # Export existing_annotations to JSON format (for linkml-browser)
 export-annotations-json output_file="exports/exported_annotations.json":
@@ -2357,10 +2751,10 @@ family-msa family_id:
 
 # ============== iModulonDB Integration ==============
 
-# Compare gene review with iModulonDB data (for bacterial transcription factors)
+# Summarize published iModulon evidence with matched gene-review context
 # Examples:
 #   just compare-imodulondb PSEPK BenR
-#   just compare-imodulondb ecoli FliA
+#   just compare-imodulondb p_putida PP_3159
 compare-imodulondb organism gene *args="":
     @echo "Comparing {{organism}}/{{gene}} with iModulonDB..."
     uv run python scripts/compare_with_imodulondb_v2.py {{organism}} {{gene}} {{args}}
@@ -2413,6 +2807,17 @@ init-rule-review rule_id *args:
 #   just arba-sync --limit 10          # Test with small batch
 arba-sync *args="":
     uv run ai-gene-review arba-sync {{args}}
+
+# Check whether ARBA rules fire on a protein (current UniProt data, rules fetched fresh)
+# Example: just arba-check Q88KS6 ARBA00086692 ARBA00028620
+arba-check accession *rule_ids:
+    uv run ai-gene-review arba-check {{accession}} {{rule_ids}}
+
+# Check each ARBA row (GO_REF:0000117) of a gene's GOA file against the rule it cites.
+# Rows whose rule was edited after the GOA load are RULE_EDITED_SINCE_LOAD, not MISMATCH.
+# Example: just arba-check-gene PSEPK PP_2213
+arba-check-gene organism gene *args:
+    uv run ai-gene-review arba-check-goa genes/{{organism}}/{{gene}}/{{gene}}-goa.tsv {{args}}
 
 # Sync UniRules with GO annotations from UniProt (stores in rules/unirule/)
 # By default only syncs rules that have GO term annotations
@@ -2836,14 +3241,31 @@ validate-families: ensure-panther-members
     uv run linkml-validate --schema src/ai_gene_review/schema/family_review.yaml \
         --target-class FamilyReview "${files[@]}" || rc=1
     echo "Validating GO term ids and labels (batch)..."
-    uv run linkml-term-validator validate-data "${files[@]}" \
+    # Via scripts/term_validate.sh so a transient ontology-service outage does
+    # not block (exit 97 skip); the weekly/manual pass runs TERM_VALIDATION_STRICT
+    # and an outage blocks (exit 96). Any real validator error (exit 1) still sets
+    # rc=1. An EBI blip here otherwise jams the merge queue (runs every merge_group).
+    scripts/term_validate.sh validate-data "${files[@]}" \
         -s src/ai_gene_review/schema/family_review.yaml \
-        -t FamilyReview --labels -c conf/oak_config.yaml || rc=1
+        -t FamilyReview --labels -c conf/oak_config.yaml
+    trc=$?
+    if [ "$trc" -eq 97 ]; then
+        echo "::warning::Ontology service unavailable; family term validation skipped (not a data error)."
+    elif [ "$trc" -eq 96 ]; then
+        echo "✗ Ontology service unavailable during strict family term validation (full pass blocks)"
+        rc=1
+    elif [ "$trc" -ne 0 ]; then
+        rc=1
+    fi
     echo "Validating supporting_text quotes against cached publications..."
     # One multi-file call (schema parsed once); same wrapper and config as gene reviews.
     scripts/run_reference_validator.sh validate data "${files[@]}" \
         --schema src/ai_gene_review/schema/family_review.yaml \
         --target-class FamilyReview --config conf/reference_validator_config.yaml || rc=1
+    echo "Validating file:/Reactome: supporting_text quotes against their local sources..."
+    # The reference validator above skips file: and Reactome: (skip_prefixes), so
+    # without this step the families' ~6,000 file: quotes were never read (#6021).
+    uv run python -m ai_gene_review.validation.quote_check "${files[@]}" || rc=1
     echo "Validating curated residue sites against UniProt sequences..."
     uv run python -m ai_gene_review.validation.family_residue_validator || rc=1
     echo "Cross-checking family reviews against the gene corpus..."

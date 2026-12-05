@@ -71,3 +71,7 @@ GO:0005085 is the most specific MF term available.
 For transfer to orthologs: only the GEF activity is experimentally established, and only
 in vitro (two human studies). The substrate (Rap2 vs H/K/N-Ras), localization and
 cellular process roles are inferred or disputed.
+
+## 2026-12-04 GTPase branch policy follow-up
+
+This row-rework batch applies cmungall's option-C small-GTPase ruling to the donkey and horse RASGEF1A orthologs. Their Ras-subfamily BP rows and substrate-agnostic small-GTPase BP rows remain unresolved until the physiological substrate and concrete downstream process are known. That differs from the current human review, which still accepts `GO:0007264` as the cautious core process compatible with either Rap2 or H/K/N-Ras substrates; harmonizing the human slice is out of scope for this ortholog PR. GO has not obsoleted these family-level terms yet, so this records a project-local deferral rather than a merged ontology change.
