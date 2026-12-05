@@ -21,15 +21,17 @@ this enrichment for the NLS mutant (Fig. 4g, h). Without localization to the
 nucleus or nuclear region, HrmA is unable to facilitate HAC induction as shown
 by the cluster gene cgnA (Afu5g14910) (Fig. 4i)."].
 
-The only proposed new GO row is the broad process term `GO:0006357 regulation
-of transcription by RNA polymerase II`. HrmA overexpression increased HAC
-transcripts in trans, deleting `hrmA` from EVOL20 decreased three HAC
-transcripts, and the NLS mutant failed to induce `cgnA`. These data support a
-nuclear transcription-regulatory role, but not a direct molecular function
-term such as DNA binding, RNA binding, or transcription regulator activity:
-the paper notes that the RRM-like phenylalanines are required for H-MORPH
-despite nuclear localization and that "Further studies are needed to determine
-the molecular function of hrmA in fungi." [PMID:31548684].
+The only proposed new GO row is the process term `GO:0045944 positive
+regulation of transcription by RNA polymerase II`. HrmA overexpression
+increased HAC transcripts in trans, deleting `hrmA` from EVOL20 decreased
+three HAC transcripts, and the NLS mutant failed to induce `cgnA`, so the
+transcriptional effect is positive. These data support a nuclear
+transcription-regulatory role, but not a direct molecular function term such
+as DNA binding, RNA binding, or transcription regulator activity: the paper
+notes that the RRM-like phenylalanines are required for H-MORPH despite
+nuclear localization and that "Further studies are needed to determine the
+molecular function of hrmA in fungi." [PMID:31548684]. I recorded the direct
+HrmA molecular activity as a `BIOLOGY` / `MF_DARK` knowledge gap.
 
 Do not add cell-surface, cell-wall, biofilm, inflammatory-response, or
 virulence process terms to HrmA. The HAC and `cgnA` phenotypes show the
