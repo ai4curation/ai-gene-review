@@ -18,8 +18,8 @@ provider deep-research file.
   each copy hard to determine from locus identity alone. That makes the WASH2P review more
   conservative about peripheral UniProt-SubCell transfers such as autophagosome and centriole,
   but it does not by itself overturn the PTHR23331 WASH-complex IBAs.
-- The two abstract-only WASH-complex papers in the local cache, PMID:19922875 and PMID:20498093,
-  support the existence and Arp2/3-actin-nucleating activity of the WASH core complex at the
-  abstract level; WASH2P rows that go beyond core WASH complex membership and endosomal
-  sorting are therefore kept non-core or marked as too broad rather than upgraded to new
-  WASH2P-specific experimental assertions.
+- PMID:19922875 supports WASH-complex membership at the abstract level, while PMID:20498093
+  shows that recombinant WASH is Arp2/3-active but that the reconstituted WASH core assembly
+  is inhibited. WASH2P rows that go beyond conserved WASH-complex membership, endosomal sorting,
+  and the VCA/WH2 molecular arm are therefore kept non-core or marked as too broad rather than
+  upgraded to WASH2P-specific experimental assertions.
