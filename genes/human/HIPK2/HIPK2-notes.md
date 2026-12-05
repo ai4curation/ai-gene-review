@@ -18,10 +18,13 @@ are not automatically valid for HIPK2.
 Reviewed annotations: HIPK2 was curated as the nuclear/PML-body HIPK paralog
 with strong direct support for protein serine/threonine kinase activity,
 SMAD/c-Ski corepressor function, p53- and RUNX1/p300-associated coactivator
-activity, p53 DNA-damage signaling, DAZAP2 phosphorylation and MECP2/ZBTB4/
-RUNX1 phosphorylation. Nuclear body rows were refined to PML body where the
-paper supported that child term; nucleoplasm rows were left undecided because
-the cached Reactome and HPA records did not themselves state the exact
-compartment. The positive-angiogenesis row from PMID:19046997 was redirected to
-negative regulation of angiogenesis because HIPK2 knockdown increases HIF1A and
-VEGF output.
+activity, p53 DNA-damage signaling, DAZAP2 phosphorylation and
+MECP2/ZBTB4/RUNX1 phosphorylation. The broad PAINT tyrosine-kinase transfer was
+treated as over-annotation even after accounting for by-similarity Tyr-361
+autophosphorylation, because that regulatory cis PTM does not establish a
+trans protein-tyrosine kinase activity toward substrates. Nuclear body rows
+were refined to PML body where the paper supported that child term; nucleoplasm
+rows were left undecided because the cached Reactome and HPA records did not
+themselves state the exact compartment. The positive-angiogenesis row from
+PMID:19046997 was redirected to negative regulation of angiogenesis because
+HIPK2 knockdown increases HIF1A and VEGF output.
