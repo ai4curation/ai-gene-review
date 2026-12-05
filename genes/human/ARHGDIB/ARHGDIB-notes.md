@@ -89,3 +89,13 @@ abstract is cached).
 
 - Physiological target selectivity of RhoGDI2 among RAC2/RAC1/RHOA/CDC42 in leukocytes.
 - Role of Src-mediated tyrosine phosphorylation and caspase cleavage in GDI function.
+
+## 2026-12-05 small-GTPase BP rework
+
+The generic Rho BP rows were deliberately not remapped to `GO:0035024`. The
+`GO:0007266` IBA/IEA rows duplicate the switch-cycle claim already captured by
+Rho GDP-dissociation inhibitor activity, PMID:7512369 supports GDI activity
+against CDC42 and Rac1 rather than a concrete downstream process, and
+PMID:8262133 reports a broad over-expression morphology rather than a normal
+ARHGDIB output. The only concrete BP retained from the same switch biology is
+the PMID:24554735 trophoblast cell-migration row.
