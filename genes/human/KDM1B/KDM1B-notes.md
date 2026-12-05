@@ -15,3 +15,10 @@ PAINT note: `PTHR10742-paint.tsv` places only the broad oxidoreductase IBD at a
 node that reaches KDM1B. The exact KDM1B H3K4me1/2 demethylase annotation is
 supported by direct biochemical and structural papers rather than a KDM1B-specific
 PAINT IBD.
+
+Compartment checks for nucleoplasm rows:
+- Human Protein Atlas KDM1B subcellular main location: Nucleoplasm.
+- Reactome R-HSA-3214912 compartment: nucleoplasm.
+- Reactome R-HSA-5661123 compartment: nucleoplasm.
+- Reactome R-HSA-5690790 compartment: nucleoplasm.
+- Reactome R-HSA-9024386 compartment: nucleoplasm.
