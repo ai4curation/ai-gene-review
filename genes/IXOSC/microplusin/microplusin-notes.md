@@ -39,12 +39,24 @@
 - PMID:22092765 showed that R. microplus microplusin is fungistatic toward
   Cryptococcus neoformans and that copper supplementation abrogates the
   inhibition, supporting the fungal-defense ISS row.
+- The UniProt similarity summary also says microplusin has bacteriostatic
+  activity against Gram-positive but not Gram-negative bacteria and fungistatic
+  activity against some but not all fungi. The review therefore does not add a
+  Gram-negative defense row or generalize the fungal row beyond the existing
+  `defense response to fungus`.
 - `GO:0016531` copper chaperone activity names copper delivery to a target
   protein, but the R. microplus evidence shows extracellular copper
-  sequestration. The B7PCF6 ISS row was therefore removed as a source-side term
-  scoping error; the sibling `metal chelating activity` row captures the
-  supported molecular function.
+  sequestration. A 2026-12-05 QuickGO lookup found that the R. microplus
+  Q86LE5 UniProt copper-chaperone row is an IDA row from PMID:14642886, the
+  isolation and cDNA-cloning paper rather than the later copper-binding study.
+  The B7PCF6 ISS row was therefore changed to `MODIFY` with `copper ion
+  binding` as the supported lateral replacement and a UniProt `WRONG_TERM`
+  source defect.
 - `microplusin-goa.tsv` carries the UniProt ISS extracellular-region assertion
   twice with different assignment dates. The review intentionally keeps two
   `GO:0005576`/ISS rows so the YAML has one `existing_annotations` entry per
-  GOA row.
+  GOA row and records the extra upstream assertion as a UniProt
+  `DUPLICATE_ASSERTION` source defect.
+- B7PCF6 is a reviewed PE 3 entry: every functional annotation on this Ixodes
+  peptide is inferred from the R. microplus family member, so direct metal
+  binding and antimicrobial rescue assays remain an I. scapularis biology gap.
