@@ -2,6 +2,7 @@
 title: "Metabolic Model Analysis Project"
 maturity: MATURE
 tags: [PIPELINE, FLAGSHIP, EVALUATION]
+collections: [MODELS]
 species: [METEA, ECOLI, human]
 genes: [ecm, sucB, mdcD, gcvP, rbsD, glgX, HADHB, CPT1C]
 manifest:
