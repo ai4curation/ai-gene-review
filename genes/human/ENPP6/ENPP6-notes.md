@@ -1,0 +1,4 @@
+2026-12-05
+
+- ENPP6 is handled as a choline-specific glycerophosphodiester phosphodiesterase: the original biochemical paper measured LPC hydrolysis to monoacylglycerol and phosphorylcholine and efficient glycerophosphorylcholine/sphingosylphosphorylcholine hydrolysis [PMID:15788404, "NPP6 hydrolyzed LPC to form monoacylglycerol and phosphorylcholine but not lysophosphatidic acid"]. The generic GO:0008889 rows are true but too broad beside the accepted GO:0047390 rows.
+- Reactome's ENPP6 LPC reaction supports plasma membrane activity [Reactome:R-HSA-6814797, "associated with the plasma membrane catalyzes the hydrolysis of lysophosphatidylcholine to ChoP (phosphocholine) and MAG (monoacylglycerol)"], while the UniProt subcellular-location text records the GPI-anchored membrane location from PMID:15788404. The extracellular-region row is kept only as a non-core location because a small soluble pool is possible.
