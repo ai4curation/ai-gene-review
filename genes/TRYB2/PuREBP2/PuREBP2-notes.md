@@ -32,9 +32,12 @@
 
 ## Annotation decisions
 
-- Accept `GO:0003729` mRNA binding. Rico-Jimenez et al. first purified PuREBP2
-  on a PuRE RNA affinity bait and then showed RNA association in vivo by both
-  OOPS and RIP-qPCR.
+- Modify `GO:0003729` mRNA binding to `GO:0003730` mRNA 3'-UTR
+  binding. Rico-Jimenez et al. first purified PuREBP2 on a PuRE RNA affinity
+  bait from the NT8 3-prime UTR and then showed RNA association in vivo by both
+  OOPS and RIP-qPCR. PuREBP1 may make part of the element contact, but the
+  locus-specific UniProt FUNCTION curates Q57ZK6 as binding the PuRE 3-prime
+  UTR stem-loop.
 - Keep `GO:0005737` cytoplasm as non-core. The TrypTag HTP row is supported by
   a successful N-terminal line and a successful C-terminal line, but the term is
   too broad to be a core eukaryotic location and the live record does not
@@ -47,6 +50,13 @@
   and the 2016 ORFeome tethering study independently recovered Tb927.3.3060
   among factors whose artificial recruitment to a reporter 3-prime UTR
   decreased reporter expression.
+- Add `GO:0010629` negative regulation of gene expression for the same two
+  tethering rows. The post-transcriptional term captures the mechanism while
+  the sibling negative-regulation term captures the reporter-expression
+  direction.
+- No existing GO complex term cleanly names the PuREBP1/PuREBP2 complex, whose
+  stoichiometry and RNA-contact geometry are still unresolved, so this review
+  records no `in_complex` term and proposes no new complex term.
 
 ## PANTHER
 

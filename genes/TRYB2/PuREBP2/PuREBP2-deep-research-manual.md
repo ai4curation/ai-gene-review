@@ -4,10 +4,10 @@ Automated Falcon/Perplexity deep research was unavailable in this environment,
 so this file records manual synthesis from the cached primary papers, UniProt,
 the 2014 PLoS supplementary workbook, and the live TrypTag record.
 
-PuREBP2 is Tb927.3.3060, a 304-residue kinetoplastid RNA-binding protein that
-Rico-Jimenez et al. purified from *T. brucei* extracts with a wild-type
-purine-responsive regulatory element RNA bait but not with a mutant inactive
-PuRE. Mass spectrometry identified the two specific bait proteins as
+PuREBP2 is Tb927.3.3060, a 304-residue Trypanosoma-restricted RNA-binding
+protein that Rico-Jimenez et al. purified from *T. brucei* extracts with a
+wild-type purine-responsive regulatory element RNA bait but not with a mutant
+inactive PuRE. Mass spectrometry identified the two specific bait proteins as
 Tb927.4.4550 and Tb927.3.3060, which the authors named PuREBP1 and PuREBP2.
 
 The 2021 study established that PuREBP2 acts with PuREBP1 in stable messenger
