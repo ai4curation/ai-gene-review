@@ -41,9 +41,11 @@ gut bacteria [PMID:36548771, "Both ece1 mutant strains"], [PMID:37819761,
 [PMID:38448595, "promotes the establishment of colonization"].
 
 The 2015 live-cell shaving and 2021 hyphal-secretome rows appear to come from
-proteomics tables not exposed in the cached full text. I kept those rows, with
-the 2015 hyphal-cell-wall row marked non-core, because CGD curated them from
-the primary papers and the claims are plausible for a secreted hyphal precursor.
+proteomics tables not exposed in the cached full text. I accepted the
+extracellular-region rows but left the 2015 hyphal-cell-wall row undecided
+because CGD curated it from a primary paper whose cached text lacks the
+supplemental ECE1 peptide table; the claim remains plausible for a secreted
+hyphal precursor.
 
 The IntAct `GO:0005515` row from Zhang et al. is an otherwise reasonable
 interaction record: the paper screened all eight Ece1 peptides against a human
@@ -51,3 +53,10 @@ ORFeome and validated CCNH/cyclin H interactions for Ece1-II, candidalysin,
 Ece1-IV and Ece1-V. It should still be removed because bare protein binding is
 uninformative in GO review unless a narrower molecular function can be curated
 [PMID:38413612, "a high-throughput enhanced yeast two-hybrid (HT-eY2H) screen"].
+
+UniProt also records precursor-level biofilm stimulation from Nobile et al.
+PMID:16839200 and candidalysin polymerization into membrane pores from
+PMID:36173096. I did not add a biofilm GO term without reading the primary
+biofilm paper, and left `GO:0140911` pore-forming activity as a suggested
+question because the current CGD row already captures candidalysin as a membrane
+destabilizing toxin.
