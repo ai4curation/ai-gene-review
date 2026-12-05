@@ -19,12 +19,18 @@
   purine nucleosides.
 - `GO:0005509` calcium ion binding is accepted because the crystal structure
   found Ca(2+) in the active site.
+- `GO:0006218` uridine catabolic process is proposed because NSNH hydrolyses
+  uridine to uracil and D-ribose, with uridine the second-best natural substrate
+  in the published kinetic comparison.
 - `GO:0016799`, hydrolase activity hydrolyzing N-glycosyl compounds, is true
   but too general beside the accepted nucleosidase descendants.
 - `GO:0043101`, obsolete purine-containing compound salvage, is modified to
   `GO:0006152` purine nucleoside catabolic process. QuickGO marks GO:0043101
-  obsolete; NSNH directly cleaves inosine, which is the catabolic reaction that
-  supplies hypoxanthine for salvage.
+  obsolete and does not return a live replacement or consider target; QuickGO
+  also marks `GO:0006166` purine ribonucleoside salvage obsolete. The live
+  purine nucleotide/ribonucleotide salvage terms describe later nucleotide
+  production rather than NSNH's direct reaction, so the direct inosine hydrolysis
+  step is best captured as catabolism to hypoxanthine and ribose.
 
 ## PANTHER and PAINT
 
