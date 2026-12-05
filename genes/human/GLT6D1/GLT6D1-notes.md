@@ -8,15 +8,20 @@ Reviewed as the orphan human SF27 member of PTHR10462.
   records that the common 276-residue product stops at a polymorphic stop codon
   that is rarely read through to a longer protein, and warns that the displayed
   short product could be pseudogene-derived.
+- The projected substrate-binding span is AAN at positions 173..175, whereas
+  the matching ABO GT-A metal-coordinating motif is DVD; the common short
+  product therefore lacks both aspartates of the donor-binding DXD span.
 - PMID:19218399 classifies GLT6D1/GT6m7 among the human GT6 pseudogene
   sequences, while PMID:19897590 supports transcript expression in gingiva,
   leukocytes and testis but does not identify a retained catalytic reaction.
 - No human donor, acceptor, glycan product or Golgi localization evidence was
   found in the seeded local record or in these two papers. The root
-  glycosyltransferase and InterPro2GO catalytic rows are marked
+  glycosyltransferase IBA should be pruned at the GLT6D1 leaf because of the
+  DXD-to-AAN loss, the InterPro2GO catalytic rows are marked
   `MARK_AS_OVER_ANNOTATED`, the Golgi row is retained as non-core based on a
-  broader set of three PAINT seeds, and the root vesicle IBA is marked
-  over-annotated because its sole seed is rat A3galt2.
+  broader set of three PAINT seeds with a qualifier-scope source defect, and
+  the root vesicle IBA is marked over-annotated because its sole seed is rat
+  A3galt2.
 - The generic `GO:0016020` membrane row is retained because the sequence has a
   predicted transmembrane anchor and no more precise compartment is established.
 
