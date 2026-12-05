@@ -35,7 +35,8 @@ Examples so far:
 
 - The metabolic model analysis found GO and UniProt wrong for *mdcD* (a
   decarboxylase annotated as a carboxylase) and for HADHB, and the models wrong
-  for *rbsD*, *glgX* and CPT1C. A flux-balance run showed that correcting
+  for *rbsD*, *glgX*, CPT1C and HADHB (mapped only to histidase in Recon3D).
+  HADHB is the clearest two-sided case: each side corrected the other. A flux-balance run showed that correcting
   *rbsD* turns a no-effect knockout on ribose into a lethal one.
 - In the whole-cell model of *Mycoplasma genitalium*, the model's name *pdp*
   (pyrimidine-nucleoside phosphorylase) for MG051 fits the evidence better than
