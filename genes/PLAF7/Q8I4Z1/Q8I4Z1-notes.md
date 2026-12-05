@@ -22,9 +22,9 @@ Toxoplasma DOC2.1 was defective in microneme secretion and chiefly impaired
 invasion:
 [PMID:22246776, "A conditional allele of the orthologous gene engineered into Plasmodium falciparum was also defective in microneme secretion"]
 [PMID:22246776, "However, the major effect was on invasion, suggesting that microneme secretion is dispensable for Plasmodium egress"].
-That supports a `GO:0045055 regulated exocytosis` row and refining the existing
-broad `GO:0044409 symbiont entry into host` row to `GO:0085017 entry into host
-cell by a symbiont-containing vacuole`.
+That supports a `GO:0017156 calcium-ion regulated exocytosis` row and refining
+the existing broad `GO:0044409 symbiont entry into host` row to `GO:0085017
+entry into host cell by a symbiont-containing vacuole`.
 
 Jean et al. 2014 (`PMID:24992295`) is also abstract-only. Its abstract supports
 the existing calcium-dependent phospholipid binding row:
@@ -41,11 +41,11 @@ than second-guessing the full-text GeneDB curation from a short abstract.
 | Term | Decision | Notes |
 | --- | --- | --- |
 | `GO:0005544 calcium-dependent phospholipid binding` | `ACCEPT` | The 2014 abstract directly states that PfDOC2 is a calcium lipid-binding protein. |
-| `GO:0016020 membrane` | `ACCEPT` | UniProt's peripheral-membrane statement maps faithfully to this generic membrane term and agrees with the 2014 abstract. |
+| `GO:0016020 membrane` | `KEEP_AS_NON_CORE` | UniProt's peripheral-membrane statement maps faithfully to this generic membrane term and agrees with the 2014 abstract, but it does not resolve the parasite membrane compartment that is core for PfDOC2-mediated microneme secretion. |
 | `GO:0020002 host cell plasma membrane` | `UNDECIDED` | The local 2014 cache is abstract-only and does not show the host-cell localization data. |
 | `GO:0031410 cytoplasmic vesicle` | `UNDECIDED` | The local 2014 cache is abstract-only; UniProt notes punctate vesicle-like localization from the 2012 work but that is not the direct GeneDB row. |
 | `GO:0044409 symbiont entry into host` | `MODIFY` to `GO:0085017` | The P. falciparum conditional allele primarily impaired merozoite invasion of erythrocytes, the vacuole-forming host-cell entry event. |
-| `GO:0045055 regulated exocytosis` | `NEW` | The P. falciparum conditional allele was defective in microneme secretion. |
+| `GO:0017156 calcium-ion regulated exocytosis` | `NEW` | The P. falciparum conditional allele was defective in calcium-dependent microneme secretion. |
 
 ## PANTHER and PAINT note
 
