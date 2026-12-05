@@ -10,8 +10,8 @@ Falcon and Perplexity-lite deep-research providers were unavailable.
 - PMID:12963375 is abstract-only but directly states that a hD53 isoform
   carrying a 14-3-3 binding motif bound 14-3-3 beta and zeta in yeast
   two-hybrid assays and that endogenous 14-3-3 co-immunoprecipitated with
-  hD53. This supports the row's interaction but the GO term is still the bare
-  protein-binding term.
+  hD53. This supports modifying the bare protein-binding rows to the specific
+  `GO:0071889` 14-3-3 protein-binding term.
 - PMID:14761963 is abstract-only and reports that hD53L1 physically interacts
   with the ASK1 C-terminal regulatory domain, promotes ASK1-induced apoptotic
   activity through caspase signaling, and activates JNK-mediated

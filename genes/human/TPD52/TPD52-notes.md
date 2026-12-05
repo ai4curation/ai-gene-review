@@ -37,5 +37,6 @@ Falcon and Perplexity-lite deep-research providers were unavailable.
   Ca(2+)-dependent annexin VI association rather than a TPD52 calcium-binding
   assay; leave ER and the D53-paper TPD52 localization rows undecided because
   the cached records do not expose the figure-level evidence.
-- Treat B-cell differentiation, anatomical morphogenesis, secretion and synapse
-  calls as over-annotated relative to the cached evidence.
+- Treat B-cell differentiation, anatomical morphogenesis, and secretion calls
+  as over-annotated relative to the cached evidence; the mouse synapse projection
+  is plausible but non-core.
