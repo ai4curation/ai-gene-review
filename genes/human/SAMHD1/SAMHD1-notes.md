@@ -79,9 +79,17 @@ lupus 2, interferonopathies rather than immunodeficiencies.
   is regulated by T592 phosphorylation"].
 - **Curation gap:** no SAMHD1 entry in any species carries a transposable-element term, while
   same-role human L1 restriction factors do (APOBEC3A `GO:0010526` IDA PMID:16527742 and
-  PMID:21123384; MOV10 `GO:0010526` IDA PMID:23093941; APOBEC3F/3H by IDA/IMP). The
-  comparator query returns 130 human annotations to `GO:0010526`, so the absence on SAMHD1 is
-  a real gap and not an artefact of a query that cannot return positives.
+  PMID:21123384; MOV10 `GO:0010526` IDA PMID:23093941; APOBEC3B/3C/3F/3G IDA on the same
+  APOBEC3A paper; APOBEC3H by its own IDA and IMP). The comparator query was run against the
+  term id, not by filtering on term names, and returns 130 human annotations to `GO:0010526`
+  with no SAMHD1 among them, so the absence is a real gap and not an artefact of a query that
+  cannot return positives. All three comparator papers are now cached under `publications/`
+  and listed in the review's `references`, so the check can be repeated (re-checked in QuickGO
+  on 2026-12-05).
+- Because an HD active-site mutant keeps substantial anti-L1 activity, the review models L1
+  restriction as its own core function rather than as a consequence of the dNTPase arm, and
+  asserts no molecular function for it: the activity through which SAMHD1 acts on the L1
+  ribonucleoprotein is the open question recorded in `knowledge_gaps`.
 
 ## Replication-fork and double-strand-break function (dNTPase-independent)
 
