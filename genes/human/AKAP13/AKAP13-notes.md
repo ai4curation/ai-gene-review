@@ -33,6 +33,6 @@
 The Rho-family BP rows now move to concrete outputs: the founding 2001 RhoA-GEF
 evidence maps to positive regulation of stress fiber assembly, and the 2011
 alpha1b-adrenergic cardiomyocyte row maps to positive regulation of MAPK
-cascade. The Reactome RHO-cycle TAS row is over-annotated rather than remapped
+cascade. The Reactome RHO-cycle TAS row is kept as non-core rather than remapped
 because Reactome names AKAP13 as a RHOA GEF, not as a participant in one
 specific downstream BP.
