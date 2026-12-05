@@ -30,11 +30,10 @@
 
 ## Annotation decisions
 
-- Modify the electronic `GO:0005856` cytoskeleton row to
-  `GO:0015630` microtubule cytoskeleton. The UniProt SubCell source is grounded
-  in the same 2000 direct localization paper as the existing microtubule
-  cytoskeleton row and the UniProt note already resolves the broad cytoskeleton
-  call to microtubule association.
+- Accept the electronic `GO:0005856` cytoskeleton row at the parent term. The
+  UniProt SubCell source supports a cytoskeletal location but does not by itself
+  justify replacement with `GO:0015630`, and the 2026 *T. brucei* paper supports
+  a broader KMP11-family cytoskeletal distribution beyond only microtubules.
 - Leave the IDA `GO:0007010` cytoskeleton organization row undecided. The
   abstract supports cytoskeletal localization and vinblastine-correlated
   translational regulation, but it is not enough to verify the biological
