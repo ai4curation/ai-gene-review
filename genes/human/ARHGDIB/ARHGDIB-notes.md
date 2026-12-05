@@ -97,9 +97,10 @@ The generic Rho BP rows were deliberately not remapped to `GO:0035024`. The
 Rho GDP-dissociation inhibitor activity, PMID:7512369 supports GDI activity
 against CDC42 and Rac1 rather than a concrete downstream process, and
 PMID:8262133 reports a broad over-expression morphology rather than a normal
-ARHGDIB output. The direct PMID:7512369 row is retained as a non-core
-switch-regulation statement because no outside-branch replacement fits; the
-Rho/Rac-regulatory BP claim from PAINT, InterPro and keratinocyte
-over-expression is otherwise dropped with no replacement. The only concrete BP
+ARHGDIB output. The direct PMID:7512369 and PMID:8262133 `GO:0035023` rows are
+retained as non-core switch-regulation statements because no outside-branch
+replacement fits; the excess-GDI keratinocyte row is not refined to `GO:0051497`
+negative regulation of stress fiber assembly. The Rho/Rac-regulatory BP claim
+from PAINT and InterPro is dropped with no replacement. The only concrete BP
 retained from the same switch biology is the PMID:24554735 trophoblast
 cell-migration row.
