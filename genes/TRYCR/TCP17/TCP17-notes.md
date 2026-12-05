@@ -35,10 +35,14 @@ full-text cache or later TCP17-specific papers establishing an activity.
   however, cytoplasm is never a core location, and the abstract-only paper is
   not enough to add or modify the row to a cytosol, Golgi, vacuole, or external
   plasma-membrane term.
-- No molecular-function or biological-process `NEW` row was added. The
-  PANTHER subfamily name includes "ENDORIBONUCLEASE L-PSP_CHORISMATE
-  MUTASE-LIKE", but that name is a broad family label rather than TCP17
-  evidence.
+- No molecular-function or biological-process `NEW` row was added. TCP17 has
+  `PTHR43760:SF1`, Pfam `PF14588`, CDD `cd02199`, and InterPro `IPR013813`
+  plus fold-level `IPR035959` signatures. That is a different signature set
+  from the curated *E. coli* RidA deaminase, which carries `PTHR11803:SF39`,
+  Pfam `PF01042`, CDD `cd00448`, InterPro `IPR006056`, InterPro `IPR006175`,
+  and a UniProt BINDING/SITE feature pair at positions 105 and 120. The
+  RidA-like reactive-imine deaminase activity therefore remains only a
+  testable hypothesis for TCP17.
 
 ## PANTHER and PAINT
 
