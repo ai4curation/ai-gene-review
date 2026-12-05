@@ -987,7 +987,18 @@ def run_checks(
         for target in item["target_annotations"]:
             term = target["term"]["id"]
             negated = bool(target.get("negated"))
-            results.append(novelty(ctx, protein, term, negated, item_id))
+            if target.get("control"):
+                results.append(
+                    result(
+                        "novelty",
+                        "INFO",
+                        "positive control: known at baseline by design (spec positive_controls)",
+                        item_id,
+                        term,
+                    )
+                )
+            else:
+                results.append(novelty(ctx, protein, term, negated, item_id))
             results.append(present_in_current(ctx, protein, target, item_id))
             results += [
                 r

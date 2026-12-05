@@ -131,6 +131,15 @@ is too rare to fill from the main window.
   candidate genes with the normal review workflow, then builds from those
   reviews.
 
+Either mode can add `positive_controls`: fixed protein and term pairs, each
+with a baseline experimental row for the term or a descendant, which become
+targets with `control: true` and `source: BASELINE_CONTROL`. They are known at
+baseline by design, so the novelty check reports them as INFO, and they are not
+subject to `target_filters` or `size`. Pair each NOT target on a pseudoenzyme
+with an active family member (`paired_with`), so that a predictor that answers
+no to every catalytic claim scores badly on the controls, while one that copies
+the family activity scores badly on the NOT targets.
+
 Both modes pin each item's UniProt sequence and sequence version, record
 PubMed publication dates, attach the review action when the gene has a review,
 measure and grade every target (see Prior-knowledge measures), and draw decoys.
