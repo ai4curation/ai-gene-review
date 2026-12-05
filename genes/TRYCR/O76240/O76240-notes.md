@@ -43,17 +43,22 @@ states that route. `GO:0006597 spermine biosynthetic process` was left as
 `MARK_AS_OVER_ANNOTATED`: the catalytic reaction could supply a downstream
 spermine branch if one is active, but these T. cruzi papers demonstrate the
 AdoMetDC -> dcAdoMet -> spermidine route and do not show conversion to
-spermine. The PTHR11570 family review likewise has a term-level scope for
-spermidine biosynthesis and omits spermine from the scoped term list.
+spermine. The PTHR11570 family review marks the Eukaryota-level spermine
+biosynthesis IBD as SOUND, but that assessment is lineage-general and supported
+by Spe4 in budding yeast rather than a trypanosomatid spermine synthase.
 
 ## PAINT
 
 O76240 is in PTHR11570:SF0, while the catalytically inactive trypanosomatid
 prozyme paralog is PTHR11570:SF2. The PAINT file has Eukaryota-level IBD rows
 for GO:0004014, GO:0005829, GO:0006597 and GO:0008295 at PTN000170807, and an
-IKR loss of GO:0004014 at PTN000902589, presumably on or near the prozyme
-branch. `just paint-losses TRYCR O76240` reported that O76240 is not a leaf of
-the tree, so it could not check the reviewed species-level accession against the
-lineage. The PANTHER membership table does include O76240 in catalytic SF0, and
-if T. cruzi gets terminal PAINT IBA export, this protein should receive at least
-GO:0004014, GO:0008295 and GO:0005829 from the PTHR11570 PAINT nodes.
+IKR loss of GO:0004014 at PTN000902589. Direct PANTHER 19 tree lookup resolved
+that PTN000902589 is the Trypanosomatidae SF2 prozyme node and PTN000902591 is
+the sibling Trypanosomatidae SF0 catalytic node used as O76240's GOA
+TreeGrafter graft; both sit below PTN000170868, so the GO:0004014 loss is not
+on the catalytic path. `just paint-losses TRYCR O76240` reported that O76240 is
+not a leaf of the tree, so it could not check the reviewed species-level
+accession against the lineage. The PANTHER membership table does include O76240
+in catalytic SF0, and if T. cruzi gets terminal PAINT IBA export, this protein
+should receive at least GO:0004014, GO:0008295 and GO:0005829 from the
+PTHR11570 PAINT nodes.
