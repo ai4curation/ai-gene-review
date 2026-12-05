@@ -21,7 +21,14 @@
 - Q8MVA6 has no PANTHER family cross-reference in UniProt, and `just fetch-gene`
   therefore reported "No PANTHER family found in UniProt data". There is no
   PAINT request to make for this short tick-specific peptide.
+- The peptide identity assignment in PMID:19852941 rests on 12 assigned
+  residues from a 19-residue N-terminal Edman read, with seven positions left
+  ambiguous. The paper's discussion calls ISAMP a presumed linear antimicrobial
+  peptide with no cysteine residues, but Q8MVA6 residues 24-69 include six
+  cysteines; position 16 of the Edman read corresponds to C39 and was one of the
+  ambiguous positions.
 - The local GO cache has antibacterial and antimicrobial peptide process terms
-  but no specific molecular-function term for a secreted antimicrobial peptide,
-  so this review keeps the existing `defense response to bacterium` BP row and
-  does not force a molecular-function annotation.
+  but no specific molecular-function term for a secreted antimicrobial peptide.
+  This review refines the existing `defense response to bacterium` BP row to the
+  two Gram-specific child processes and does not force a molecular-function
+  annotation.
