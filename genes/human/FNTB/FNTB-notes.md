@@ -114,3 +114,61 @@ core FNTB function.
 - MF: GO:0008270 zinc ion binding (catalytic Zn2+ coordinated by beta subunit)
 - BP: GO:0018343 protein farnesylation
 - CC/in_complex: GO:0005965 protein farnesyltransferase complex; located_in cytosol GO:0005829
+
+## 2026-12-01 weekly compliance pass (complex/subunit annotation consistency)
+
+Revisited alongside FNTA for the weekly compliance sweep, whose theme was inconsistent
+annotation of protein complexes and their subunits. FNTB is the complementary case to
+FNTA: where FNTA is one alpha subunit shared between two enzymes, FNTB is the subunit
+that *defines* which enzyme the heterodimer is, since the residues selecting farnesyl
+over geranylgeranyl diphosphate (Trp102, Tyr365) and all three catalytic zinc ligands
+(His297, Asp299, His362) are in it.
+
+Changes and why:
+
+- **Protein-binding policy.** The 9 bare `GO:0005515` rows were `MARK_AS_OVER_ANNOTATED`,
+  which the policy excludes by name; they are now `REMOVE` with per-row reasons. Seven of
+  them are the obligate FNTA partner from seven different papers. Note that GOA actually
+  carries 19 `GO:0005515` rows for FNTB (nine from PMID:32296183 and two from
+  PMID:32814053); this review collapses each study to one row, which validation accepts,
+  and the summaries now say so explicitly rather than leaving the discrepancy implicit.
+- **`GO:0004659` prenyltransferase activity** (ARBA, `GO_REF:0000117`): `MODIFY` →
+  `TOO_GENERAL`. A MODIFY needs the row's own evidence for the deeper term, and an ARBA
+  association rule has none: CLAUDE.md lists ARBA output as an unvetted prediction that
+  cannot support a specific function.
+- **`GO:0003824` and `GO:0008318` keep `MODIFY`**, and the reasons now say why the two
+  InterPro rows are treated differently from the ARBA one: FNTB matches IPR026872, which
+  is InterPro's entry for the farnesyltransferase beta subunit itself, so the signature
+  behind those rows does reach `GO:0004660` and the InterPro2GO mapping is what stops
+  short. That is a mapping request GO/InterPro can act on, which is what MODIFY is for.
+- **`GO:0004660` IEA (`GO_REF:0000120`) keeps `ACCEPT`**, and the `enables` qualifier
+  concern is now recorded as a `WRONG_QUALIFIER` source defect (`enables` →
+  `contributes_to`) rather than left in prose. The evidence that FNTB cannot act alone is
+  PMID:8494894: neither isolated subunit binds isoprenoid, although the FPP analogue
+  cross-links specifically to the beta subunit of the holoenzyme.
+- **`GO:0010698` acetyltransferase activator activity** (IDA, BHF-UCL, PMID:19228685):
+  `KEEP_AS_NON_CORE` → `MARK_AS_OVER_ANNOTATED`, with a `WRONG_TERM` source defect. The
+  term is defined as binding and increasing the activity of an *acetyltransferase*;
+  HDAC6 is a deacetylase, so read as defined the claim is false, and a non-core action
+  (true but peripheral) is the wrong instrument. Searched GO via OLS for a
+  deacetylase-activator or hydrolase-activator molecular function and found none, so
+  there is nothing to MODIFY to; `requested_change: CHECK` with no `corrected_value`. The
+  same row and the same defect exist on FNTA.
+- **Added a question about one-subunit interactions.** PMID:19228685 attributes the
+  microtubule contact to the alpha subunit, yet the microtubule-complex, enzyme-binding
+  and HDAC6-regulation rows were made on both subunits. The reasons on those rows now say
+  that FNTB is in the microtubule-associated complex through its partner rather than
+  through a contact of its own, which is why they stay non-core.
+- Added `reason` to all 37 rows, publication quotes to the experimental and TAS rows,
+  `findings` to every cited publication and Reactome entry, isoform descriptions
+  (isoform 2 loses residues 1-48 but retains every catalytic residue, so it is not a
+  predicted null; nothing is known about its expression), and three
+  `suggested_experiments` with hypotheses.
+
+Weighted compliance 44.13 -> 92.91; `just validate human FNTB` 11 warnings -> 0.
+
+Remaining advisory gaps are the four Reactome cytosol rows and the zinc-binding IDA row,
+whose support is a `Reactome:` entry and a curated UniProt COFACTOR statement
+respectively rather than a PMID quote. PMID:16893176's abstract does not mention zinc, so
+no quote was manufactured for that row; the UniProt COFACTOR note citing six publications
+is the real evidence.
