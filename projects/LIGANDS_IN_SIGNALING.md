@@ -709,8 +709,8 @@ validators.
    the Roundabout-binding IBA from the Slit PAINT node. The fly Ddr review predicts a pseudokinase
    and gives Ddr's core role as wrapping-glia axon ensheathment, so fly Ddr was dropped as a module
    representative. COL1A1, COL2A1 and COL3A1 now carry a receptor-ligand-activity core function
-   for DDR signaling, and COL1A2 (which lacks the GVMGFO motif) carries `contributes_to` it as a
-   chain of the collagen I helix (#7542); COL4A1 and COL10A1 do not yet. DLL4 is a representative
+   for DDR signaling, and COL1A2 carries `contributes_to` it as a chain of the collagen I helix
+   (the alpha-2(I) chain never forms a trimer on its own) (#7542); COL4A1 and COL10A1 do not yet. DLL4 is a representative
    of the `notch_signaling` Delta ligand step, placed in `PTHR24044:SF320` by a reasoned row in
    `panther-members-overrides.tsv` (UniProt's PTHR24049 cross-reference is an HMM best hit); DLL1
    has the same split.
@@ -740,9 +740,11 @@ validators.
 6. Check the fly over-annotation (O) calls against data before acting on them.
 7. **Decision 4 is applied unevenly.** EDN2, CCL19, CCL21, APOA1, PNOC, DLL4 and now JAG1
    (#7542) MODIFY receptor-binding MF rows to the ligand activity; EDN1 and EDN3 (reviewed
-   earlier) still ACCEPT them. The VEGF family is next: VEGFA and the PGF, VEGFB, VEGFC and VEGFD
-   reviews from #7214 use VEGF-receptor binding terms as their core MFs and mark *receptor ligand
-   activity* `TOO_GENERAL`. **Decided (curator delegated the choice, 2026-12-05):** reconcile the
+   earlier) still ACCEPT them. The VEGF family is next. All five VEGF-family reviews (VEGFA, and
+   PGF, VEGFB, VEGFC and VEGFD from #7214) use VEGF-receptor binding terms as their core MFs. The
+   four #7214 reviews also mark *receptor ligand activity* `TOO_GENERAL`. VEGFA instead ACCEPTs that
+   term on two rows as its core molecular function but leaves it out of `core_functions`, so for
+   VEGFA the fix is to move the accepted ligand term into `core_functions`. **Decided (curator delegated the choice, 2026-12-05):** reconcile the
    merged #7214 reviews in place rather than replace them. The held-back ligand-gap versions of
    PGF, VEGFC and VEGFD are dropped as duplicates; only their `vegfr_signaling` ligand steps
    (PGF on VEGFR-1, VEGF-C and VEGF-D on VEGFR-3) are carried into the reconciliation batch.
