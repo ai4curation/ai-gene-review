@@ -10,8 +10,16 @@ the PTHR12381 PAINT/phylogenetic reports, and cached HNRNPUL1 papers.
 HNRNPUL1/E1B-AP5 has direct support as a nuclear RNA-binding member of the
 HNRNP U-like family: the first characterization says that "The E1B-AP5 gene
 encodes a novel nuclear RNA-binding protein" related to hnRNP-U/SAF-A
-[PMID:9733834]. I treated nuclear RNA binding and broad RNA processing as its
-core curated claim.
+[PMID:9733834]. I treated nuclear RNA binding and direct MRN/BLM-linked
+double-strand-break repair support as its core curated claims.
+
+Polo et al. identified HNRNPUL1 and HNRNPUL2 as MRE11-RAD50-NBS1 binding
+partners and reported that "hnRNPUL1 and -2 stimulate DNA-end resection and
+promote ATR-dependent signaling and DSB repair by homologous recombination"
+[PMID:22365830]. The paper places the HNRNPUL proteins downstream of MRN and
+CtIP and argues that they promote BLM recruitment to DNA breaks, so I added a
+new homologous-recombination repair row to both HNRNPUL reviews rather than
+leaving HNRNPUL1 as RNA-only.
 
 The same paper connected E1B-AP5 to adenovirus mRNA export as a viral context,
 so the response-to-virus row is true but non-core. PRMT2 binding/methylation and
