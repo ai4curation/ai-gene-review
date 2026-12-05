@@ -1,0 +1,28 @@
+# HNRNPUL1 review notes
+
+## 2026-12-05 manual review
+
+Automated deep research was not available in this checkout: the attempted
+`perplexity` provider was unavailable and only `claude_code` was exposed. I
+therefore assembled the review manually from the fetched UniProt and GOA records,
+the PTHR12381 PAINT/phylogenetic reports, and cached HNRNPUL1 papers.
+
+HNRNPUL1/E1B-AP5 has direct support as a nuclear RNA-binding member of the
+HNRNP U-like family: the first characterization says that "The E1B-AP5 gene
+encodes a novel nuclear RNA-binding protein" related to hnRNP-U/SAF-A
+[PMID:9733834]. I treated nuclear RNA binding and broad RNA processing as its
+core curated claim.
+
+The same paper connected E1B-AP5 to adenovirus mRNA export as a viral context,
+so the response-to-virus row is true but non-core. PRMT2 binding/methylation and
+BRD7 transcriptional regulation were also retained only as supported secondary
+contexts: the PRMT2 paper reports that "HRMT1L1 is responsible for specific
+E1B-AP5 methylation in vivo" [PMID:11513728], and the BRD7 paper concludes that
+"complex formation between BRD7 and E1B-AP5 links chromatin events" to
+transcriptional regulation [PMID:12489984].
+
+`just paint-losses human HNRNPUL1` reported no IRD or IKR loss on the HNRNPUL1
+lineage. I accepted the PTHR12381 PAINT RNA-binding and splicing rows because
+the resolved splicing seed lies on the HNRNPUL1 side of the family tree; in
+contrast, I removed the many bare `GO:0005515` interaction rows because protein
+binding alone is an uninformative molecular-function annotation.
