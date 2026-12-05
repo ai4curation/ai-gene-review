@@ -27,3 +27,12 @@
   1. **Coarse `goslim_generic` `molecular_activity` grounding omits all three specific molecular functions**: Emits only `GO:0060090 molecular adaptor activity, GO:0098772 molecular function regulator activity`, failing to capture `GO:0005085` (`guanyl-nucleotide exchange factor activity`), `GO:0051018` (`protein kinase A binding`), or `GO:0005078` (`MAP-kinase scaffold activity`).
   2. **Misses PH-domain positive-feedback RhoA-GTP binding (`PMID:23493395`, `PMID:24993829`, `PMID:29876405` PDB `6BCA`)**: By relying solely on `PMID:25186459` (`with the PH domain dispensable for nucleotide exchange`), Affinage misses the 2.0 Å `PDB:6BCA` crystal structure and biochemical proof that the AKAP-Lbc PH domain binds activated `RhoA-GTP` to drive positive feedback.
   3. **Historical/mechanistic recall gaps**: Omits founding Ht31 cloning/NMR papers (`PMID:1618839`, `PMID:11285229`), founding Lbc oncogene & RhoA specificity papers (`PMID:8290273`, `PMID:8910315`, `PMID:9891067`), Brx characterization (`PMID:9627117`), and IKKbeta/NF-kappaB cardiomyocyte scaffolding (`PMID:23090968`), and lists `Akap13`-null embryonic lethality (`PMID:20139090`) alongside viable `ΔGEF`/`ΔPKD` gene-trap mice (`PMID:23658642`) without explaining the allele-architecture discrepancy.
+
+## 2026-12-05 small-GTPase BP rework
+
+The Rho-family BP rows now move to concrete outputs: the founding 2001 RhoA-GEF
+evidence maps to positive regulation of stress fiber assembly, and the 2011
+alpha1b-adrenergic cardiomyocyte row maps to positive regulation of MAPK
+cascade. The Reactome RHO-cycle TAS row is over-annotated rather than remapped
+because Reactome names AKAP13 as a RHOA GEF, not as a participant in one
+specific downstream BP.
