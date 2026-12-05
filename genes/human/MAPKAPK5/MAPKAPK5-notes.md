@@ -14,23 +14,4 @@ The PTHR24349 PAINT rows for `GO:0004683`, `GO:0005516`, and `GO:0009931` are fa
 
 ## Reactome event compartments
 
-Queried the Reactome ContentService detail endpoint `https://reactome.org/ContentService/data/query/<stable_id>` on 2026-12-05 for the event compartments behind the MAPKAPK5 TAS rows:
-
-- Reactome R-HSA-3238999 compartment: nucleoplasm.
-- Reactome R-HSA-3239014 compartment: nucleoplasm.
-- Reactome R-HSA-3239019 compartment: nucleoplasm.
-- Reactome R-HSA-5687088 compartment: nucleoplasm.
-- Reactome R-HSA-5687091 compartment: nucleoplasm.
-- Reactome R-HSA-5687094 compartment: nucleoplasm.
-- Reactome R-HSA-5687101 compartment: cytosol.
-- Reactome R-HSA-5687115 compartment: nucleoplasm.
-- Reactome R-HSA-5687120 compartment: nucleoplasm.
-- Reactome R-HSA-5687121 compartment: cytosol.
-- Reactome R-HSA-5687123 compartment: nucleoplasm.
-- Reactome R-HSA-5690245 compartment: cytosol.
-- Reactome R-HSA-5690250 compartment: cytosol.
-- Reactome R-HSA-5692768 compartment: cytosol.
-- Reactome R-HSA-5692770 compartment: cytosol.
-- Reactome R-HSA-5692775 compartment: cytosol.
-- Reactome R-HSA-5692779 compartment: nucleoplasm.
-- Reactome R-HSA-5692781 compartment: cytosol.
+The Reactome summaries cached locally place the MAPKAPK5 translocation events `R-HSA-5687120` and `R-HSA-5687123`, and the MAPKAPK5-DNAJB1 complex event `R-HSA-5690245`, in the cytosol. The other local Reactome event caches do not expose a compartment field, so this review leaves their exact nucleoplasm or cytosol component rows unresolved rather than relying on a manual ContentService inventory.
