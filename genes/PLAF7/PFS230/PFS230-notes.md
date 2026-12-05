@@ -8,11 +8,12 @@ plasma membrane, and EXP and IEA rows for `GO:0009986` cell surface.
 ## Evidence summary
 
 Williamson et al. 1996 is abstract-only in the cache. Its abstract is enough to
-support all four existing component rows and a more specific NEW `GO:0009897`
-external side of plasma membrane row: it says Pfs230 is made as a 360 kDa
+support all four existing component rows: it says Pfs230 is made as a 360 kDa
 protein at the parasitophorous vacuole/parasite plasma membrane and that
 emergent gametocytes process it to a 310 kDa form on the exterior gamete
-surface.
+surface. The abstract does not by itself establish membrane sidedness beyond
+`GO:0009986` cell surface, so the review does not add `GO:0009897` external
+side of plasma membrane.
 
 Kumar and Wizel 1992 is also abstract-only. The abstract supports Pfs230
 membership in the disulfide-sensitive 230/48/45 kDa gamete-surface complex, but
@@ -25,6 +26,12 @@ Pfs230-minus males cannot interact with uninfected RBCs or form exflagellation
 centres. I therefore added `GO:0044650` adhesion of symbiont to host cell and
 did not add male gamete generation or downstream mosquito/oocyst development
 terms.
+
+UniProt's `CC:FUNCTION` sentence on `P68874` cites Eksi et al. for all of RBC
+binding, male gamete exflagellation and male/female gamete fusion. That overstates
+the locally visible abstract, which says Pfs230 disruptants exflagellate and
+produce microgametes and does not directly discuss gamete fusion, so the review
+records a `PROBABLE` `source_defects` query against the UniProt FUNCTION text.
 
 The 2020 and 2021 Pfs230D1 papers establish domain 1 as a surface-exposed,
 6-cysteine, structurally tractable transmission-blocking antibody target. The
