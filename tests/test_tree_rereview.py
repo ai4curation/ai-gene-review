@@ -393,6 +393,10 @@ def test_the_committed_worklist_agrees_with_its_own_counts() -> None:
     # against the tree file
     assert worklist["counts"]["main_text_unread"] == 0
     assert all(tr.main_text_finding(entry) for entry in moved)
+    # every row kept over a change of main's is named, with what main changed and the reading of main's text
+    kept = worklist["kept_over_main_change"]
+    assert worklist["counts"]["kept_over_main_change"] == len(kept)
+    assert all(entry["changed_on_main"] and tr.main_text_finding(entry) for entry in kept)
     for finding in ("silent", "contradicted"):
         marked = [entry for entry in moved if entry.get(f"main_text_{finding}")]
         assert worklist["counts"][f"main_text_{finding}"] == len(marked)
@@ -629,12 +633,23 @@ def test_a_kept_row_that_main_changed_needs_a_reading_of_mains_text_too(tmp_path
     untouched = row(term="GO:0005688", outcome="applied")
     (tmp_path / "g901.yaml").write_text(tr.dump({"batch": "g901", "rows": [kept, read, untouched]}), encoding="utf-8")
 
-    counts = tr.worklist(tmp_path)["counts"]
+    worklist = tr.worklist(tmp_path)
+    counts = worklist["counts"]
 
     assert counts["kept_over_main_change"] == 2
     assert counts["main_text_unread"] == 1
     # neither is a row for a curator: the edit stands, and the reading says so
     assert counts["adjudicate"] == 0 and counts["needs_new_reading"] == 0
+    # a count would not say which rows hold main's text and the re-read's sentence in one reason: each is
+    # named, with what main changed and what the reading of main's text found, or that it has not been read
+    assert worklist["kept_over_main_change"] == [
+        {"batch": "g901", "gene": "human/TEST", "term": "GO:0005686", "changed_on_main": kept["changed_on_main"],
+         "main_text_unread": True},
+        {"batch": "g901", "gene": "human/TEST", "term": "GO:0005687", "changed_on_main": kept["changed_on_main"],
+         "main_text_read": read["main_text_read"]},
+    ]
+    # neither has a reader's note, so this list is the only place in the work list that names them
+    assert worklist["applied_with_note"] == []
 
 
 def test_a_family_reviews_history_goes_to_the_folder_that_already_holds_it(tmp_path: Path) -> None:
