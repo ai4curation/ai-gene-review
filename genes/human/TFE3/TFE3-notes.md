@@ -8,10 +8,11 @@ Seed family: PTHR45776. TFE3 is the TFEB paralog that shares MiT/TFE bHLH-leucin
 - Martina et al. showed that human TFE3 translocates from the cytosol to the nucleus under amino-acid starvation or lysosomal stress, binds CLEAR elements in the MCOLN1 promoter, induces lysosomal and autophagy genes, and promotes lysosomal biogenesis and lysosomal exocytosis [PMID:24448649 "The nutrient-responsive transcription factor TFE3 promotes autophagy, lysosomal biogenesis, and clearance of cellular debris"].
 - TFE3 also binds Rag GTPases and 14-3-3 in a nutrient-regulated cycle that parallels TFEB. The lysosomal membrane and cytosol rows describe this regulatory shuttling, while the core molecular activity acts in the nucleus at RNA polymerase II cis-regulatory regions.
 - FLCN loss increases TFE3 nuclear localization and transcriptional activity in renal cancer models, which supports TFE3 as a regulated MiT/TFE transcription factor but is not a core TFE3 biological process.
-- Mouse adipose TFE3 overexpression suppresses brown-fat thermogenesis indirectly by changing ATGL/Foxo1/G0S2/Perilipin1 expression. The human ISS row for `negative regulation of cold-induced thermogenesis` is kept as a non-core ortholog transfer rather than treated as the central lysosomal function.
+- Mouse adipose TFE3 overexpression suppresses brown-fat thermogenesis indirectly by changing ATGL/Foxo1/G0S2/Perilipin1 expression. The local cache for PMID:23885019 is abstract-only, so the human ISS rows for brown-fat differentiation and cold-induced thermogenesis are left `UNDECIDED` rather than read in opposite directions.
 
 ## Row-level policy notes
 
 - Bare `GO:0005515 protein binding` IPI rows are removed as uninformative; TFE3 binding to SUMO1, MITF, IPO8, LAMTOR3, or high-throughput interactors is not the core activity.
 - The `GO:0045785 positive regulation of cell adhesion` and FLCN-linked `GO:0045944` rows reflect a disease/tumor context and are kept non-core.
 - Generic transcription factor and DNA-binding terms are true but too broad beside the retained RNA-polymerase-II sequence-specific DNA-binding activator function.
+- No cached primary TFE3 paper reviewed for this PR established a direct human TFE3 role in osteoclast differentiation; the row is therefore treated as an InterPro2GO process overreach from the bHLHzip_TFE3 signature.

@@ -13,5 +13,6 @@ Seed: human TFEB in PTHR45776, MiT/TFE transcription factor. MITF is already rev
 ## Row-level policy notes
 
 - Generic `GO:0005515 protein binding` IPI rows are removed unless they can be refined to an informative binding activity; the existing TFEB rows are SUMO1, MITF, 14-3-3, Ragulator/RagC, ACSS2, and interactome-screen pairs, not standalone TFEB activities.
+- MITF and 14-3-3/YWHA generic binding rows can be refined: the MITF rows are better captured as `GO:0046982 protein heterodimerization activity`, while P62258/YWHAE rows are better captured as `GO:0071889 14-3-3 protein binding`.
 - The `GO:0019899 enzyme binding` MTOR rows are better represented as `GO:0019901 protein kinase binding`; the TFEB-mTORC1 physical interaction is regulatory and non-core.
 - `GO:0003700 DNA-binding transcription factor activity`, `GO:0000976 transcription cis-regulatory region binding`, and generic transcription-process terms are true but too broad once the Pol-II sequence-specific DNA-binding activator terms are retained.

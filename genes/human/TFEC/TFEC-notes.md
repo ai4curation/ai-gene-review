@@ -12,3 +12,4 @@ Seed family: PTHR45776. TFEC is the sparsest human MiT/TFE paralog in GOA, with 
 
 - TFEC `GO:0005515 protein binding` rows from the human interactome map are removed as bare, uninformative binary interactions.
 - The `GO:0001228` TAS row from PMID:9256061 is kept because the paper reports reporter activation by the cloned human TFEC isoform, and the `GO:0000122` row is kept as a secondary activity because the same abstract reports inhibition in other cell types.
+- PAINT's root placement of TFEC with MITF, TFE3, and TFEB supports the inherited MiT/TFE RNA-polymerase-II transcription-factor activity, but that propagation argument belongs in notes rather than the top-level biological description.
