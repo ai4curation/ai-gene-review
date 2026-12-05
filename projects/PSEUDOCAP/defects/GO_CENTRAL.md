@@ -1,8 +1,18 @@
 # Source-record defects for GO_CENTRAL
 
-117 open defect(s), generated from `source_defects` blocks in this repository's reviews. Do not edit by hand.
+120 open defect(s), generated from `source_defects` blocks in this repository's reviews. Do not edit by hand.
 
-## 1. WRONG_TERM (PROBABLE, NOT_REPORTED)
+## 1. WRONG_GENE_PRODUCT (CONFIRMED, NOT_REPORTED)
+
+- **Record:** UniProtKB:Q9I6G3 involved_in GO:0048870 cell motility (IDA, PMID:22927813)
+- **Field:** gene product
+- **Change:** delete the record asserting GO:0048870 involved_in, IDA, PMID:22927813, UniProtKB:Q9I6G3
+- **Likely cause:** CONTEXT_NOT_ASSAYED
+- **Recorded in:** `genes/PSEAE/PA0328/PA0328-ai-review.yaml`
+
+PMID:22927813 reports no motility data for any gene. Its single motility sentence is in the introduction, concerns the unrelated autotransporter EstA, and cites references [35] and [36] for the claim. The full text was read in full; no flagellar, pilus or chemotaxis term appears anywhere in it, which is what rules out the result sitting in an unread section. EstA is the probable intended subject and is named here as a candidate only: because this paper cites rather than reports the EstA result, the correct fix is to delete the row rather than repoint it to EstA on this reference. If the term is wanted for EstA, it needs references [35]/[36] of this paper as its source.
+
+## 2. WRONG_TERM (PROBABLE, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q9I596 involved_in GO:0042759 long-chain fatty acid biosynthetic process (IDA, PMID:9603946)
 - **Field:** GO_ID
@@ -15,7 +25,7 @@ The PTN004377481 ceramidase clade carries an IBD for GO:0042759 long-chain fatty
 > Interestingly, the 70-kDa protein catalyzed a reversible reaction in which the N-acyl linkage of ceramide was either cleaved or synthesized.
 > — PMID:9603946
 
-## 2. WRONG_TERM (PROBABLE, NOT_REPORTED)
+## 3. WRONG_TERM (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN002162750
 - **Subject:** UniProtKB:Q9I537
@@ -28,7 +38,7 @@ The IBD of GO:0055091 phospholipid homeostasis at PTN002162750 rests on one seed
 > Both proteins reveal a continuous tunnel that allows the hydrophobic lipid substrate PG and the polar aminoacyl-tRNA substrate to access the catalytic site from opposite directions.
 > — PMID:26261323
 
-## 3. WRONG_QUALIFIER (PROBABLE, NOT_REPORTED)
+## 4. WRONG_QUALIFIER (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN000511949
 - **Subject:** UniProtKB:Q9I4S0
@@ -45,7 +55,7 @@ PTN000511949 (PTHR43373 root, MrpA family, 16 leaf IBAs in 15 taxa) carries an I
 > Antiport activity requires hetero-oligomeric complexes of all six or seven hydrophobic Mrp proteins (MrpA-MrpG).
 > — PMID:20624916
 
-## 4. WRONG_QUALIFIER (PROBABLE, NOT_REPORTED)
+## 5. WRONG_QUALIFIER (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN002160376
 - **Subject:** UniProtKB:Q9I4R9
@@ -62,7 +72,7 @@ PTN002160376 (PTHR34583 root, Mrp/Mnh/Pha subunit C family, 24 leaf IBAs in 19 t
 > Antiport activity requires hetero-oligomeric complexes of all six or seven hydrophobic Mrp proteins (MrpA-MrpG).
 > — PMID:20624916
 
-## 5. WRONG_QUALIFIER (PROBABLE, NOT_REPORTED)
+## 6. WRONG_QUALIFIER (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN001865541
 - **Subject:** UniProtKB:Q9I4R8
@@ -79,7 +89,7 @@ PTN001865541 (PTHR42703 Eubacteria node, MrpD clade, 16 leaf IBAs in 13 taxa) ca
 > We disrupted PA1054 (a shaA homologue gene) and determined its effect on Na+ tolerance during growth, Na+ efflux, and pathogenicity in mice.
 > — PMID:16030218
 
-## 6. WRONG_QUALIFIER (PROBABLE, NOT_REPORTED)
+## 7. WRONG_QUALIFIER (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN002160407
 - **Subject:** UniProtKB:Q9I4R7
@@ -96,7 +106,7 @@ PTN002160407 (PTHR34584 root, Mrp/Mnh/Pha subunit E family, 20 leaf IBAs in 17 t
 > However, in B. subtilis, it was reported that MrpE is dispensable for ion transport activity
 > — PMID:29218041
 
-## 7. WRONG_QUALIFIER (PROBABLE, NOT_REPORTED)
+## 8. WRONG_QUALIFIER (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN002162906
 - **Subject:** UniProtKB:Q9I4R6
@@ -113,7 +123,7 @@ PTN002162906 (PTHR34702 root, Mrp/Mnh/Pha subunit F family, 19 GO_Central leaf I
 > Antiport activity requires hetero-oligomeric complexes of all six or seven hydrophobic Mrp proteins (MrpA-MrpG).
 > — PMID:20624916
 
-## 8. WRONG_QUALIFIER (PROBABLE, NOT_REPORTED)
+## 9. WRONG_QUALIFIER (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN002162936
 - **Subject:** UniProtKB:Q9I4R5
@@ -130,7 +140,7 @@ PTN002162936 (PTHR34703 root, Mrp/Mnh/Pha subunit G family, 19 GO_Central leaf I
 > Antiport activity requires hetero-oligomeric complexes of all six or seven hydrophobic Mrp proteins (MrpA-MrpG).
 > — PMID:20624916
 
-## 9. OTHER (CONFIRMED, NOT_REPORTED)
+## 10. OTHER (CONFIRMED, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN000770175
 - **Subject:** UniProtKB:Q9I487
@@ -142,7 +152,7 @@ The IBDs for GO:0015184 L-cystine transmembrane transporter activity and GO:0015
 > Knockouts in these genes affected growth on hydroxy-L-proline as a carbon source, and expression of all three genes was induced by hydroxy-L-proline (Table 2 and 3).
 > — PMID:18833300
 
-## 10. WRONG_TERM (PROBABLE, NOT_REPORTED)
+## 11. WRONG_TERM (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN000764525
 - **Subject:** UniProtKB:Q9I404
@@ -154,7 +164,7 @@ The IBD of GO:0006868 L-glutamine transport at PTN000764525 has one seed, the Ps
 > We describe an ATP-binding cassette (ABC) transporter in Pseudomonas putida KT2440 that mediates the uptake of glutamate and aspartate.
 > — PMID:18310026
 
-## 11. WRONG_TERM (PROBABLE, NOT_REPORTED)
+## 12. WRONG_TERM (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN001976860
 - **Subject:** UniProtKB:Q9I3B1
@@ -172,7 +182,7 @@ The GO:0009927 histidine phosphotransfer kinase activity IBD at PTN001976860 (se
 > between the cytosolic part of PA1611 (a.a. 202–652) and HptB has been confirmed with
 > — PMID:32939285
 
-## 12. WRONG_TERM (PROBABLE, NOT_REPORTED)
+## 13. WRONG_TERM (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN002826263
 - **Subject:** UniProtKB:Q9I238
@@ -184,7 +194,7 @@ The IBD of GO:0031408 oxylipin biosynthetic process at PTN002826263 has two seed
 > PA2077 and PA2078 display very low homology to other proteins in the databases, except for those corresponding to their orthologues in other P.
 > — PMID:26154497
 
-## 13. OTHER (PROBABLE, NOT_REPORTED)
+## 14. OTHER (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN000764275
 - **Subject:** UniProtKB:Q9I1Y8
@@ -196,19 +206,6 @@ PTN000764275 (PTHR30083, 12 leaf IBAs in 5 taxa) carries an IBD of GO:0071453 ce
 
 > positively controlled by Anr and anaerobiosis
 > — PMID:17890313
-
-## 14. WRONG_REFERENCE (CONFIRMED, NOT_REPORTED)
-
-- **Record:** PANTHER:PTN008682975
-- **Subject:** UniProtKB:Q9I1J5
-- **Change:** check PMID:22304305 (alternatives in the explanation)
-- **Likely cause:** OTHER
-- **Recorded in:** `genes/PSEAE/PA2280/PA2280-ai-review.yaml`
-
-The IBD of GO:0016655 at PTN008682975 rests on one seed, the PseudoCAP IDA of PA2280 (Q9I1J5) to PMID:22304305, which characterises Synechocystis sp. PCC 6803 ArsH, not the P. aeruginosa protein. The term is nonetheless supported for PA2280 by PMID:26621870 (recombinant P. aeruginosa ArsH shows NAD(P)H quinone oxidoreductase activity). Please confirm the seed once PseudoCAP re-cites it; the IBD content need not change.
-
-> Here we have expressed and purified Synechocystis ArsH and conducted an intensive biochemical study.
-> — PMID:22304305
 
 ## 15. WRONG_TERM (PROBABLE, NOT_REPORTED)
 
@@ -369,51 +366,7 @@ PTN002217427 is the root of PTHR39335 (7 reference leaves in 5 organisms) and ca
 > Alkane catabolism needs an alkane hydroxylase, rubredoxin and rubredoxin reductase; nothing in this family supplies any of them
 > — file:PSEAE/PA5359/PA5359-bioinformatics/RESULTS.md
 
-## 27. WRONG_TERM (PROBABLE, NOT_REPORTED)
-
-- **Record:** PANTHER:PTN002466744
-- **Subject:** UniProtKB:Q9HTI8
-- **Field:** GO_ID
-- **Change:** GO:0005275 → GO:0015418 (ABC-type quaternary ammonium compound transporting activity)
-- **Likely cause:** OTHER
-- **Recorded in:** `genes/PSEAE/PA5376/PA5376-ai-review.yaml`
-
-The IBD for GO:0005275 amine transmembrane transporter activity at PTN002466744 (PTHR43869, ProV/ChoV-type ABC ATPases, 14 leaf IBAs) is seeded by P. aeruginosa PA5376/CbcV (Q9HTI8, PseudoCAP IDA, PMID:19919675) and E. coli ProV (P14175, EcoCyc IDA, PMID:23249124). Both transport quaternary ammonium compounds (choline, glycine betaine, carnitine, proline betaine), which GO classifies under GO:0015651 and GO:0015418, not under amine transmembrane transporter activity. The IBD is therefore unsound on either seed. Please repoint it to GO:0015418 (or GO:0015651); because the node members are ATPase subunits, consider contributes_to. The parallel permease node PTN000766131 (PA5377/ProW) carries the same error.
-
-## 28. WRONG_TERM (PROBABLE, NOT_REPORTED)
-
-- **Record:** PANTHER:PTN000766131
-- **Subject:** UniProtKB:Q9HTI7
-- **Field:** GO_ID
-- **Change:** GO:0005275 → GO:0015418 (ABC-type quaternary ammonium compound transporting activity)
-- **Likely cause:** OTHER
-- **Recorded in:** `genes/PSEAE/PA5377/PA5377-ai-review.yaml`
-
-The IBD for GO:0005275 amine transmembrane transporter activity at PTN000766131 (PTHR47737, ProW/ChoW-type permeases, about 13 leaf IBAs) is seeded by P. aeruginosa PA5377/CbcW (Q9HTI7, PseudoCAP IDA, PMID:19919675) and E. coli ProW (P14176). Both transport quaternary ammonium compounds (choline, glycine betaine, carnitine, proline betaine), which GO classifies under GO:0015651 and GO:0015418, not under amine transmembrane transporter activity. Please repoint the IBD to GO:0015418 (or GO:0015651). Because the node members are permease subunits, consider contributes_to.
-
-## 29. OTHER (PROBABLE, NOT_REPORTED)
-
-- **Record:** PANTHER:PTN000766131
-- **Subject:** UniProtKB:Q9HTI7
-- **Field:** GO_ID
-- **Change:** check GO:0015226 (alternatives in the explanation)
-- **Likely cause:** OTHER
-- **Recorded in:** `genes/PSEAE/PA5377/PA5377-ai-review.yaml`
-
-The IBD for GO:0015226 carnitine transmembrane transporter activity at PTN000766131 (PTHR47737, about 13 leaf IBAs) rests only on P. aeruginosa PA5377/CbcW (Q9HTI7). In PMID:19919675, carnitine transport by CbcWV requires the separately encoded SBP CaiX (PA5388). The 98-100% identical P. syringae DC3000 Cbc core does not transport carnitine because DC3000 lacks caiX, and E. coli ProW, a co-seed of other IBDs at this node, is not a carnitine transporter. Substrate specificity is therefore not a property of the permease clade. Please remove this IBD, or replace it with GO:0015418 ABC-type quaternary ammonium compound transporting activity (contributes_to).
-
-## 30. OTHER (PROBABLE, NOT_REPORTED)
-
-- **Record:** PANTHER:PTN000766131
-- **Subject:** UniProtKB:Q9HTI7
-- **Field:** GO_ID
-- **Change:** check GO:1902603 (alternatives in the explanation)
-- **Likely cause:** OTHER
-- **Recorded in:** `genes/PSEAE/PA5377/PA5377-ai-review.yaml`
-
-The IBD for GO:1902603 carnitine transmembrane transport at PTN000766131 (PTHR47737, about 13 leaf IBAs) rests only on P. aeruginosa PA5377/CbcW (Q9HTI7, PseudoCAP IDA, PMID:21478341). Carnitine uptake by Cbc requires the separately encoded SBP CaiX (PMID:19919675). The 98-100% identical P. syringae DC3000 Cbc core does not transport carnitine, and E. coli ProW, in the same node, is a glycine betaine/proline betaine permease. Carnitine transport is therefore not a clade-wide property of these permeases. Please consider removing the IBD (keeping GO:0031460 and GO:0015871 if desired).
-
-## 31. OTHER (CONFIRMED, NOT_REPORTED)
+## 27. OTHER (CONFIRMED, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN002288302
 - **Subject:** UniProtKB:Q9HTB5
@@ -427,7 +380,7 @@ The PAINT IBD of GO:0016757 glycosyltransferase activity on PTN002288302 (57 lea
 > Gene sequence analysis indicated that pa5455 and pa5456 encode putative glycosyltransferases.
 > — PMID:23341552
 
-## 32. WRONG_TERM (PROBABLE, NOT_REPORTED)
+## 28. WRONG_TERM (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN000546715
 - **Subject:** UniProtKB:Q9HTB2
@@ -444,7 +397,7 @@ The PAINT IBD of GO:0000271 polysaccharide biosynthetic process at PTN000546715 
 > Mutation of the putative acetyltransferase-encoding gene pa5458 did not abrogate polysaccharide production
 > — PMID:23341552
 
-## 33. WRONG_TERM (PROBABLE, NOT_REPORTED)
+## 29. WRONG_TERM (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN000546841
 - **Subject:** UniProtKB:Q9HTB2
@@ -461,7 +414,7 @@ The PAINT IBD of GO:0009103 lipopolysaccharide biosynthetic process at PTN000546
 > the muramic acid of the oatA mutant lacked this modification
 > — PMID:15661003
 
-## 34. WRONG_TERM (PROBABLE, NOT_REPORTED)
+## 30. WRONG_TERM (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN002019107
 - **Subject:** UniProtKB:Q9HTB8
@@ -471,7 +424,7 @@ The PAINT IBD of GO:0009103 lipopolysaccharide biosynthetic process at PTN000546
 
 The IBD of GO:0015920 lipopolysaccharide transport at PTN002019107 (PTHR30413, inner membrane transport permease) rests on one seed, P. aeruginosa Wzm (Q9HTB8). Its PseudoCAP IMP (PMID:9244257) is sound: wzm mutants accumulate A-band polysaccharide in the cytoplasm. But the node's 24 leaves include Bacillus subtilis TagG (P42953, a wall teichoic acid exporter), Staphylococcus aureus SAOUHSC_00642, Listeria lmo1074, two Streptomyces permeases, the capsule exporters CtrC (P32015) and Synechocystis KpsM (P73974), and the archaeal permeases MA_1176 (Methanosarcina) and SSO1143 (Sulfolobus). Gram-positive bacteria and archaea make no lipopolysaccharide. The substrate-neutral parent GO:0015774 polysaccharide transport fits the clade. Otherwise, GO:0015920 should be restricted to a node confined to Gram-negative O-antigen Wzm permeases.
 
-## 35. OTHER (PROBABLE, NOT_REPORTED)
+## 31. OTHER (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN000530809
 - **Subject:** UniProtKB:Q52463
@@ -486,7 +439,7 @@ The PAINT IBDs for GO:0050501 hyaluronan synthase activity and GO:0030213 hyalur
 > O67594 alg, Q9FBM8 SCO5051, Q52463 alg8, Q97YM4 nodC-like, P26024 nodC
 > — file:PSEAE/alg8/alg8-notes.md
 
-## 36. OTHER (PROBABLE, NOT_REPORTED)
+## 32. OTHER (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN002019137
 - **Subject:** UniProtKB:G3XCW9
@@ -503,7 +456,7 @@ The IBD of GO:0009276 Gram-negative-bacterium-type cell wall on PTN002019137 (se
 > This analysis identifies AmpD of P. aeruginosa as the cytoplasmic protease for commitment to the cell-wall recycling events and for the reversal of the activation of the antibiotic-resistance pathway.
 > — PMID:23510438
 
-## 37. OTHER (PROBABLE, NOT_REPORTED)
+## 33. OTHER (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN005338738
 - **Subject:** UniProtKB:P13981
@@ -515,7 +468,7 @@ The GO:0016990 arginine deiminase activity IBD at PTN005338738 (23 leaf IBAs, so
 > The structure exhibits similarity to other arginine-modifying or substituted arginine-modifying enzymes such as dimethylarginine dimethylaminohydrolase (DDAH)
 > — PMID:14701825
 
-## 38. MISSING_NEGATION (PROBABLE, NOT_REPORTED)
+## 34. MISSING_NEGATION (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN000150424
 - **Subject:** UniProtKB:P08308
@@ -528,7 +481,7 @@ The PTN000150424 IBDs of GO:0006526 L-arginine biosynthetic process and GO:00192
 > This catabolic OTCase does not carry out the biosynthetic reaction because of a poor affinity and a marked cooperativity for carbamoyl phosphate
 > — file:PSEAE/arcB/arcB-uniprot.txt
 
-## 39. WRONG_TERM (PROBABLE, NOT_REPORTED)
+## 35. WRONG_TERM (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN000764469
 - **Subject:** UniProtKB:P13982
@@ -541,7 +494,7 @@ The PTN000764469 IBD of GO:0000256 allantoin catabolic process rests on a single
 > PATHWAY: Amino-acid degradation; L-arginine degradation via ADI pathway.
 > — file:PSEAE/arcC/arcC-uniprot.txt
 
-## 40. MISSING_NEGATION (PROBABLE, NOT_REPORTED)
+## 36. MISSING_NEGATION (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN000208945
 - **Subject:** UniProtKB:P18275
@@ -553,7 +506,7 @@ The GO:0043858 arginine:ornithine antiporter activity IBD at PTN000208945 (sole 
 > The chlamydial AaxC transporter was resistant to cadaverine, L-lysine and L-ornithine, which inhibit the E. coli AdiC antiporter.
 > — PMID:18790867
 
-## 41. WRONG_TERM (CONFIRMED, NOT_REPORTED)
+## 37. WRONG_TERM (CONFIRMED, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN004744913
 - **Subject:** UniProtKB:P22567
@@ -570,7 +523,7 @@ The PAINT IBD on PTN004744913 asserts GO:0004358 (acetyl-L-ornithine donor, the 
 > Reaction=L-glutamate + acetyl-CoA = N-acetyl-L-glutamate + CoA + H(+)
 > — file:PSEAE/argA/argA-uniprot.txt
 
-## 42. MISSING_NEGATION (PROBABLE, NOT_REPORTED)
+## 38. MISSING_NEGATION (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN000241318
 - **Subject:** UniProtKB:O30508
@@ -582,7 +535,7 @@ PTN000241318 (PTHR11986) is a SPECIATION node at the Eubacteria level holding 37
 > this explains the enzyme's dual role in arginine biosynthesis and catabolism
 > — PMID:16593724
 
-## 43. WRONG_TERM (CONFIRMED, NOT_REPORTED)
+## 39. WRONG_TERM (CONFIRMED, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN000764516
 - **Subject:** UniProtKB:P80357
@@ -596,7 +549,7 @@ The PTN000764516 IBD for GO:0009015 N-succinylarginine dihydrolase activity (sol
 > the aruF and aruG genes encode the subunits (AruAI and AruAII) of arginine and ornithine N2-succinyltransferases
 > — PMID:9393691
 
-## 44. WRONG_TERM (PROBABLE, NOT_REPORTED)
+## 40. WRONG_TERM (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN002212868
 - **Subject:** UniProtKB:P00282
@@ -604,6 +557,50 @@ The PTN000764516 IBD for GO:0009015 N-succinylarginine dihydrolase activity (sol
 - **Recorded in:** `genes/PSEAE/azu/azu-ai-review.yaml`
 
 The IBD of GO:0005886 plasma membrane at PTN002212868 rests on a single seed, Chloroflexus aurantiacus auracyanin A (P27197, UniProt IDA PMID:1313011), a membrane-associated cupredoxin of a monoderm bacterium. The 11 leaves include soluble periplasmic azurins (P. aeruginosa azu P00282, Shewanella azu Q8CVD5, Xanthomonas az1 Q8P5R2), P. aeruginosa CopI (Q9I036) and Neisseria Laz (P57026), an outer-membrane lipoprotein. P. aeruginosa azurin has a cleaved Sec signal peptide, no lipobox or transmembrane segment, and UniProt places it in the periplasm. Please restrict the IBD to the auracyanin clade or remove it. Leaves checked in the PAINT leaf file and P27197 annotations in QuickGO (2026-11-05).
+
+## 41. WRONG_TERM (PROBABLE, NOT_REPORTED)
+
+- **Record:** PANTHER:PTN002466744
+- **Subject:** UniProtKB:Q9HTI8
+- **Field:** GO_ID
+- **Change:** GO:0005275 → GO:0015418 (ABC-type quaternary ammonium compound transporting activity)
+- **Likely cause:** OTHER
+- **Recorded in:** `genes/PSEAE/cbcV/cbcV-ai-review.yaml`
+
+The IBD for GO:0005275 amine transmembrane transporter activity at PTN002466744 (PTHR43869, ProV/ChoV-type ABC ATPases, 14 leaf IBAs) is seeded by P. aeruginosa PA5376/CbcV (Q9HTI8, PseudoCAP IDA, PMID:19919675) and E. coli ProV (P14175, EcoCyc IDA, PMID:23249124). Both transport quaternary ammonium compounds (choline, glycine betaine, carnitine, proline betaine), which GO classifies under GO:0015651 and GO:0015418, not under amine transmembrane transporter activity. The IBD is therefore unsound on either seed. Please repoint it to GO:0015418 (or GO:0015651). The core function records the subunit contribution separately. The parallel permease node PTN000766131 (PA5377/ProW) carries the same error.
+
+## 42. WRONG_TERM (PROBABLE, NOT_REPORTED)
+
+- **Record:** PANTHER:PTN000766131
+- **Subject:** UniProtKB:Q9HTI7
+- **Field:** GO_ID
+- **Change:** GO:0005275 → GO:0015418 (ABC-type quaternary ammonium compound transporting activity)
+- **Likely cause:** OTHER
+- **Recorded in:** `genes/PSEAE/cbcW/cbcW-ai-review.yaml`
+
+The IBD for GO:0005275 amine transmembrane transporter activity at PTN000766131 (PTHR47737, ProW/ChoW-type permeases, about 13 leaf IBAs) is seeded by P. aeruginosa PA5377/CbcW (Q9HTI7, PseudoCAP IDA, PMID:19919675) and E. coli ProW (P14176). Both transport quaternary ammonium compounds (choline, glycine betaine, carnitine, proline betaine), which GO classifies under GO:0015651 and GO:0015418, not under amine transmembrane transporter activity. Please repoint the IBD to GO:0015418 (or GO:0015651). Because the node members are permease subunits, consider contributes_to.
+
+## 43. OTHER (PROBABLE, NOT_REPORTED)
+
+- **Record:** PANTHER:PTN000766131
+- **Subject:** UniProtKB:Q9HTI7
+- **Field:** GO_ID
+- **Change:** check GO:0015226 (alternatives in the explanation)
+- **Likely cause:** OTHER
+- **Recorded in:** `genes/PSEAE/cbcW/cbcW-ai-review.yaml`
+
+Please check the cargo-specific scope of the GO:0015226 IBD at PTN000766131 against descendant permease and binding-protein evidence. The PAO1 CbcW seed Q9HTI7 has direct CaiX-dependent carnitine-uptake evidence and its target claim is accepted. The paper contrasts closely related Cbc cores with different binding-protein complements, so cargo specificity cannot be established from the core sequence alone. Alternative native cargo or absence of a known partner does not by itself demonstrate evolutionary loss or justify pruning a leaf. The family review therefore keeps exact node placement UNRESOLVED; this CHECK does not request removal of the experimentally supported PAO1 annotation or use seed count as evidence against inheritance.
+
+## 44. OTHER (PROBABLE, NOT_REPORTED)
+
+- **Record:** PANTHER:PTN000766131
+- **Subject:** UniProtKB:Q9HTI7
+- **Field:** GO_ID
+- **Change:** check GO:1902603 (alternatives in the explanation)
+- **Likely cause:** OTHER
+- **Recorded in:** `genes/PSEAE/cbcW/cbcW-ai-review.yaml`
+
+Please check the cargo-specific scope of the GO:1902603 IBD at PTN000766131 against descendant permease and binding-protein evidence. The experimentally supported PAO1 CbcW target transports carnitine in the assembled CaiX-CbcWV importer, and that target process remains accepted. Alternative native cargo or absence of a known binding-protein partner does not establish evolutionary loss or justify pruning a leaf. Exact node scope remains UNRESOLVED in the family review. This CHECK is consistent with the GO:0015226 cargo-activity CHECK and does not request removal of the supported PAO1 annotation.
 
 ## 45. WRONG_TERM (CONFIRMED, NOT_REPORTED)
 
@@ -629,16 +626,15 @@ PTN002435498 carries an IBD of GO:0004129 cytochrome-c oxidase activity whose on
 > Pfam; PF13442; Cytochrome_CBB3; 2.
 > — file:PSEAE/ccoP1/ccoP1-uniprot.txt
 
-## 47. WRONG_TERM (PROBABLE, NOT_REPORTED)
+## 47. WRONG_TERM (SUSPECTED, NOT_REPORTED)
 
-- **Record:** PANTHER:PTN001273712
-- **Subject:** UniProtKB:Q9HTH9
+- **Record:** UniProtKB:Q9HTH9 enables GO:0047617 fatty acyl-CoA hydrolase activity (IBA, GO_REF:0000033)
 - **Field:** GO ID
-- **Change:** GO:0047617 → GO:0016289
+- **Change:** check GO:0047617 (alternatives in the explanation)
 - **Likely cause:** OTHER
 - **Recorded in:** `genes/PSEAE/cdhB/cdhB-ai-review.yaml`
 
-PAINT places fatty acyl-CoA hydrolase activity at PTN001273712, a node that includes the betainyl-CoA thioesterase subfamily SF2; the fatty-acyl substrate should be restricted to the FadM branch, or the node term generalized to acyl-CoA hydrolase activity.
+Investigate the substrate scope of the ancestral fatty-acyl assertion using target substrate-range data. The supported CdhB-type reaction is acyl-CoA hydrolysis, but an alternate physiological substrate alone does not justify deleting the secondary fatty-acyl possibility or restricting the node to FadM. No categorical propagation correction is requested.
 
 ## 48. WRONG_TERM (PROBABLE, NOT_REPORTED)
 
@@ -908,7 +904,7 @@ PTN002433936 (PTHR33442, 9 reference leaves in 7 organisms; 35 GOA rows in with/
 - **Likely cause:** OTHER
 - **Recorded in:** `genes/PSEAE/ligD/ligD-ai-review.yaml`
 
-The IBD for GO:0006269 DNA replication, synthesis of primer at PTN001627042 (LigD clade, 15 leaf IBAs) rests on M. tuberculosis LigD (P9WNV3, MTBBASE IDA, PMID:16023671). LigD polymerase/primase activity has been shown in vitro, but LigD functions in Ku-dependent NHEJ repair of double-strand breaks, not in chromosomal replication. The topology was checked with projects/PSEUDOCAP/panther_tree.py on 2026-11-05. PTN001627042 is a SPECIATION node (LUCA) with 15 leaves in two subfamilies (PTHR42705:SF2 12, SF3 3) and two children: PTN005127089 (SPECIATION, Eukaryota, 2 leaves: Monosiga MONBRDRAFT_36321 "DNA ligase D" and Gossypium LOC107941224) and PTN000048875 (SPECIATION, Eubacteria, 13 leaves), which holds the Terrabacteria clade PTN008085115 (7 leaves, including Mtb LigD P9WNV3 and B. subtilis LigD O34398, plus the Streptomyces SF2/SF3 duplication PTN000048869) and the Proteobacteria clade PTN005127091 (6 leaves, with P. aeruginosa LigD Q9I1X7 reached through the HORIZ_TRANSFER node PTN005127093). Every leaf is a LigD-type or ATP-dependent DNA ligase; the two with full names are both bifunctional NHEJ proteins, and no leaf is a replicative primase or a DnaG-type enzyme. The clade is thus homogeneous, which means the term cannot be rescued by moving it to a subclade: the mismatch is between the term and the whole family. Please remove this IBD (the activity is already covered by the GO:0003887 IBD at the same node and the role by GO:0006303 non-recombinational repair). PROBABLE rather than CONFIRMED because the topology settles that relocation is not the fix, while the Mtb seed paper PMID:16023671 was still not read and could report a replication-linked assay.
+Please check the GO:0006269 replication-process assignment at the LigD IBD PTN001627042 against the full PMID:16023671 experiment. The accessible abstract establishes primase chemistry in an NHEJ context, while this GO process is part_of DNA-templated DNA replication. Seed, node and inherited target process assignments remain unresolved without that context. This is a PROBABLE scoping concern, not a removal request or a claim that the seed lacks primase activity.
 
 ## 68. WRONG_TERM (CONFIRMED, NOT_REPORTED)
 
@@ -1252,6 +1248,19 @@ The IBD of GO:1900378 positive regulation of secondary metabolite biosynthetic p
 
 ## 94. WRONG_TERM (PROBABLE, NOT_REPORTED)
 
+- **Record:** UniProtKB:Q9I183 enables GO:0042626 ATPase-coupled transmembrane transporter activity (IBA, GO_REF:0000033)
+- **Field:** GO term
+- **Change:** check GO:0042626 (alternatives in the explanation)
+- **Likely cause:** OVER_PROPAGATION
+- **Recorded in:** `genes/PSEAE/pvdE/pvdE-ai-review.yaml`
+
+The IBD placing GO:0042626 ATPase-coupled transmembrane transporter activity at PTN000656738 (PTHR24221) is seeded only by PvdE (Q9I183), a full-length TMD-NBD exporter, but sits at a node whose membership is overwhelmingly nucleotide-binding domain only. A survey of the 140 leaves inheriting the IBA classified 126 as NBD-only soluble ATPases and 6 as full TMD-NBD transporters, the latter being PvdE itself, P. syringae SyrD, E. coli and Salmonella YojI, M. tuberculosis Rv2326c and Chloroflexus Caur_0793; the rest include energy-coupling-factor ATPases, ModF, FtsE and plant non-intrinsic ABC proteins. The node's two other IBDs are NBD-appropriate (GO:0005524 ATP binding, GO:0043190 ABC transporter complex), which indicates the clade is defined by the NBD. An enables transporter activity at that level over-propagates onto proteins that can at most contribute to their complex's transport, and onto FtsE, part of the non-transporting FtsEX system. Suggested fix: move the IBD down to the clade of TMD-NBD exporters containing PvdE, SyrD and YojI, or express it with contributes_to. The seed itself is sound and no change to this gene's annotation is requested beyond the refinement to GO:0015440. Raised at PROBABLE with CHECK rather than asserted: the leaf classification uses UniProt TRANSMEM features and Pfam cross-references rather than a fresh topology prediction or alignment, so an individual NBD-only call could be wrong even though the overall pattern is not in doubt.
+
+> total leaves: 140; FULL_TMD_NBD=6; NBD_ONLY=126; OTHER=8
+> — file:PSEAE/pvdE/pvdE-bioinformatics/RESULTS.md
+
+## 95. WRONG_TERM (PROBABLE, NOT_REPORTED)
+
 - **Record:** PANTHER:PTN001083175
 - **Subject:** UniProtKB:Q9I524
 - **Change:** check GO:0008893 (alternatives in the explanation)
@@ -1263,7 +1272,7 @@ The IBD of GO:0008893 guanosine-3',5'-bis(diphosphate) 3'-diphosphatase activity
 > while RelA is clearly more divergent, consistent with its loss of hydrolase activity
 > — PMID:21858139
 
-## 95. OTHER (PROBABLE, NOT_REPORTED)
+## 96. OTHER (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN002105365
 - **Subject:** UniProtKB:Q9HX69
@@ -1276,7 +1285,7 @@ The IBD of GO:0005886 plasma membrane (is_active_in) at PTN002105365 is seeded b
 > a finding consistent with the observation that RocR forms tetramers in solution
 > — PMID:22753070
 
-## 96. OTHER (PROBABLE, NOT_REPORTED)
+## 97. OTHER (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN002105365
 - **Subject:** UniProtKB:Q9HX69
@@ -1289,7 +1298,7 @@ The GO:0071111 IBD at PTN002105365 is sound for the clade as a whole and does no
 > These results suggested that the EAL domain of CsrD activity does not hydrolyze c-di-GMP.
 > — PMID:16980588
 
-## 97. WRONG_TERM (PROBABLE, NOT_REPORTED)
+## 98. WRONG_TERM (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN000779307
 - **Subject:** UniProtKB:P45684
@@ -1303,7 +1312,7 @@ The PAINT IBD of GO:0003899 DNA-directed RNA polymerase activity (enables) at PT
 > Sigma factors are initiation factors that promote the attachment of RNA polymerase to specific initiation sites and are then released.
 > — file:PSEAE/rpoS/rpoS-uniprot.txt
 
-## 98. MISSING_NEGATION (PROBABLE, NOT_REPORTED)
+## 99. MISSING_NEGATION (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN000561806
 - **Subject:** UniProtKB:Q9X4P2
@@ -1313,7 +1322,30 @@ The PAINT IBD of GO:0003899 DNA-directed RNA polymerase activity (enables) at PT
 
 The PTN000561806 IBD of GO:0000290 deadenylation-dependent decapping of nuclear-transcribed mRNA (eukaryotic seeds only) reaches the bacterial RppH leaf Q9X4P2. Please either move the IBD below the split from the bacterial RppH clade or add a NOT on the bacterial RppH subclade (PTN001500664). This node is not seeded by PseudoCAP; recorded because the propagation is a taxon mismatch.
 
-## 99. MISSING_NEGATION (CONFIRMED, NOT_REPORTED)
+## 100. WRONG_TERM (PROBABLE, NOT_REPORTED)
+
+- **Record:** UniProtKB:Q9HTE6 is_active_in GO:0005886 plasma membrane (IBA, GO_REF:0000033)
+- **Field:** GO term
+- **Change:** delete the record asserting GO:0005886
+- **Likely cause:** OVER_PROPAGATION
+- **Recorded in:** `genes/PSEAE/soxA/soxA-ai-review.yaml`
+
+The PTN000354478 IBD places plasma membrane on a clade reached from E. coli LhgD (P37339), an inner-membrane L-2-hydroxyglutarate dehydrogenase. SoxA is the alpha subunit of a soluble cytoplasmic sarcosine oxidase, carries no transmembrane segment or membrane keyword, and shares with the donor only the FAD/NAD-binding domain. The two other annotated orthologs at the related GO:0047545 node, human and Arabidopsis L2HGDH, are mitochondrial rather than plasma-membrane, so even within the donor clade the compartment is not conserved. Requested as a row deletion rather than a repoint because the correct compartment for this protein, cytoplasm, is already asserted on the sibling subunit soxB from a different node and needs no new propagation here. This disagrees with the family review for PTHR43104, which assesses PTN000354478 as SOUND, and the disagreement is deliberate rather than an oversight. The family side now carries the qualifier: its reason previously held that "bacterial members of this family are peripheral cytoplasmic-membrane quinone-reducing enzymes", which holds for the seed LhgD and for the clade the node represents but not for SoxA, and a GO:0005886 term assessment there now lists Q9HTE6 as a member exception beside the GO:0047545 one. A deletion alone will not hold. The row is produced by PAINT from the IBD at PTN000354478, so GOA regenerates it until the node is pruned for this member, and no paint_action could be written for that: target_node_id is validated against the cached PANTHER tree, and Q9HTE6 appears in neither PTHR43104-entries.csv nor PTHR43104-paint.tsv, so there is no leaf node to prune to. The member exception is the available mechanism, and the durable fix needs PANTHER to carry this protein in the family's own inventory first.
+
+## 101. WRONG_TERM (PROBABLE, NOT_REPORTED)
+
+- **Record:** UniProtKB:Q9HTE6 enables GO:0047545 (S)-2-hydroxyglutarate dehydrogenase activity (IBA, GO_REF:0000033)
+- **Field:** GO term
+- **Change:** delete the record asserting GO:0047545
+- **Likely cause:** OVER_PROPAGATION
+- **Recorded in:** `genes/PSEAE/soxA/soxA-ai-review.yaml`
+
+The PTN002454638 IBD asserts (S)-2-hydroxyglutarate dehydrogenase activity on a clade seeded entirely by L-2-hydroxyglutarate dehydrogenase orthologs (E. coli LhgD, human and Arabidopsis L2HGDH, plus fly and mouse members). SoxA is the alpha subunit of a heterotetrameric sarcosine oxidase: it carries IPR006277, a signature specific to that subunit, sits in the soxBDAG operon, and its transposon mutant accumulates sarcosine under 13C-choline feeding. What it shares with the donors is the FAD/NAD-binding domain alone. The underlying issue is that PANTHER assigns this protein to PTHR43104, a family named for mitochondrial L2HGDH, so a bacterial sarcosine-oxidase alpha subunit inherits a specific catalytic activity on a substrate it has never been shown to touch. Requested as a row deletion; the correct activity for this protein is already annotated as GO:0008115, with the qualifier correction requested separately. Reported as PROBABLE rather than CONFIRMED because the judgement rests on domain architecture and operon context rather than on an assay excluding the activity.
+
+> DR InterPro; IPR006277; Sarcosine_oxidase_asu.
+> — file:PSEAE/soxA/soxA-uniprot.txt
+
+## 102. MISSING_NEGATION (CONFIRMED, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN000159726
 - **Subject:** UniProtKB:Q9HVQ3
@@ -1326,7 +1358,7 @@ The PTN000159726 IBD of GO:0004586 ornithine decarboxylase activity propagates t
 > AZI is an enzymatically inactive ODC homolog that counteracts the negative effect of ODC antizymes
 > — file:PSEAE/speC/speC-notes.md
 
-## 100. WRONG_TERM (PROBABLE, NOT_REPORTED)
+## 103. WRONG_TERM (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN000168372
 - **Subject:** UniProtKB:Q9HV34
@@ -1339,7 +1371,7 @@ The thermospermine synthase activity (GO:0010487) IBD at PTN000168372 is seeded 
 > Catalyzes the irreversible transfer of a propylamine group
 > — file:PSEAE/speE2/speE2-uniprot.txt
 
-## 101. MISSING_NEGATION (PROBABLE, NOT_REPORTED)
+## 104. MISSING_NEGATION (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN008624361
 - **Subject:** UniProtKB:Q9I6J0
@@ -1352,7 +1384,7 @@ The PTN008624361 IBD of GO:0015847 putrescine transport (seeds E. coli PotF and 
 > Binds spermidine with high affinity (KD=14.3 nM). Does not bind putrescine, cadaverine or spermine.
 > — file:PSEAE/spuE/spuE-uniprot.txt
 
-## 102. MISSING_NEGATION (CONFIRMED, NOT_REPORTED)
+## 105. MISSING_NEGATION (CONFIRMED, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN008624361
 - **Subject:** UniProtKB:Q9I6J0
@@ -1365,7 +1397,7 @@ The PTN008624361 IBD of GO:0019810 putrescine binding (seeds SpuD, E. coli PotF 
 > we found that SpuD is a putrescine-preferential binding protein, while SpuE binds to spermidine exclusively.
 > — PMID:22300763
 
-## 103. WRONG_TERM (PROBABLE, NOT_REPORTED)
+## 106. WRONG_TERM (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN002126683
 - **Subject:** UniProtKB:Q9HZX3
@@ -1378,7 +1410,7 @@ The IBD of GO:0003810 protein-glutamine gamma-glutamyltransferase activity at PT
 > In the periplasm of B. bronchiseptica, WbmE protein catalyzes the deamidation of uronamide-rich O chains of lipopolysaccharide (LPS)
 > — PMID:23209712
 
-## 104. WRONG_TERM (PROBABLE, NOT_REPORTED)
+## 107. WRONG_TERM (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN001804941
 - **Subject:** UniProtKB:Q9HU66
@@ -1390,7 +1422,7 @@ The IBD of GO:0052837 thiazole biosynthetic process at PTN001804941, the root of
 > proteins annotated as ThiI based on containing only the AANH and THUMP domains are unlikely to be involved in thiazole synthesis and would be better annotated as 4-thiouridine sulfurtransferases
 > — PMID:21724998
 
-## 105. MISSING_NEGATION (CONFIRMED, NOT_REPORTED)
+## 108. MISSING_NEGATION (CONFIRMED, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN001464661
 - **Subject:** UniProtKB:P29364
@@ -1402,7 +1434,7 @@ Topology checked with projects/PSEUDOCAP/panther_tree.py on 2026-11-05. PTN00146
 > B. subtilis 168 has an amiN homolog (yerI) that also phosphorylates Ami, mediating natural B. subtilis resistance to the drug.
 > — PMID:30181282
 
-## 106. OUTDATED_STATEMENT (CONFIRMED, NOT_REPORTED)
+## 109. OUTDATED_STATEMENT (CONFIRMED, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN002454730
 - **Subject:** UniProtKB:P57668
@@ -1414,7 +1446,7 @@ The IBD at PTN002454730 (thiol peroxidase clade, 32 leaf IBAs in 30 taxa) uses G
 > The enzyme catalyzes thioredoxin-dependent peroxidation and can utilize organic hydroperoxides and H(2)O(2) as substrates.
 > — PMID:22609922
 
-## 107. WRONG_TERM (CONFIRMED, NOT_REPORTED)
+## 110. WRONG_TERM (CONFIRMED, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN001575314
 - **Subject:** UniProtKB:Q9HUF5
@@ -1427,7 +1459,7 @@ The IBD of GO:0008713 (heptosyl-Kdo2-lipid A + ADP-heptose, the heptosyltransfer
 > Catalyzes the addition of the first heptose unit to one 3-deoxy-D-manno-octulosonic acid (Kdo) residue of the Kdo2-lipid A module
 > — file:PSEAE/waaC/waaC-uniprot.txt
 
-## 108. WRONG_TERM (CONFIRMED, NOT_REPORTED)
+## 111. WRONG_TERM (CONFIRMED, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN000531351
 - **Subject:** UniProtKB:Q9HUG5
@@ -1439,7 +1471,7 @@ The IBD of GO:0009244 lipopolysaccharide core region biosynthetic process at PTN
 > These results provide evidence that WapR is the alpha-1,3-rhamnosyltransferase, while MigA is the alpha-1,6-rhamnosyltransferase.
 > — PMID:18178733
 
-## 109. WRONG_TERM (CONFIRMED, NOT_REPORTED)
+## 112. WRONG_TERM (CONFIRMED, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN001292385
 - **Subject:** UniProtKB:G3XD01
@@ -1453,7 +1485,7 @@ The IBD for GO:0006065 UDP-glucuronate biosynthetic process at PTN001292385 (PTH
 > we confirm that WbpD catalyzes the acetylation of UDP-GlcNAc(3NH(2))A to give UDP-GlcNAc(3NAc)A
 > — PMID:19348502
 
-## 110. MISSING_NEGATION (PROBABLE, NOT_REPORTED)
+## 113. MISSING_NEGATION (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN001056041
 - **Subject:** UniProtKB:G3XD61
@@ -1465,7 +1497,7 @@ PTN001056041 propagates GO:0008761 UDP-N-acetylglucosamine 2-epimerase activity,
 > Neither enzyme utilized UDP-alpha-D-GlcNAc, UDP-alpha-D-GlcNAcA (UDP-2-acetamido-2,3-dideoxy-alpha-D-glucuronic acid) or UDP-alpha-D-GlcNAc3NAc (UDP-2,3-diacetamido-2,3-dideoxy-alpha-D-glucose) as substrates.
 > — PMID:17346239
 
-## 111. OTHER (PROBABLE, NOT_REPORTED)
+## 114. OTHER (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN005302544
 - **Subject:** UniProtKB:Q9HTB9
@@ -1479,7 +1511,7 @@ The IBD for GO:0016757 glycosyltransferase activity at PTN005302544 (PTHR46401, 
 > We demonstrated that these GTs are indeed D-RhaTs and catalyze the transfer of D-Rha from GDP-D-Rha to the reaction product of WbpZ.
 > — PMID:35166992
 
-## 112. WRONG_TERM (PROBABLE, NOT_REPORTED)
+## 115. WRONG_TERM (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN002895351
 - **Subject:** UniProtKB:Q9HXT9
@@ -1492,7 +1524,7 @@ The IBD of GO:0005886 plasma membrane at PTN002895351 rests on six E. coli trans
 > Kyte-Doolittle, 19-residue window, mean above 1.6: no window found in WspR (347 aa).
 > — file:PSEAE/wspR/wspR-notes.md
 
-## 113. WRONG_QUALIFIER (PROBABLE, NOT_REPORTED)
+## 116. WRONG_QUALIFIER (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN002895351
 - **Subject:** UniProtKB:Q9HXT9
@@ -1505,7 +1537,7 @@ The IBD of GO:0043709 cell adhesion involved in single-species biofilm formation
 > While PA3177 contributed to biofilm drug tolerance, inactivation of PA3177 had no effect on attachment and biofilm formation.
 > — PMID:30082282
 
-## 114. WRONG_TERM (CONFIRMED, NOT_REPORTED)
+## 117. WRONG_TERM (CONFIRMED, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN000794252
 - **Subject:** UniProtKB:G3XCY2
@@ -1515,7 +1547,7 @@ The IBD of GO:0043709 cell adhesion involved in single-species biofilm formation
 
 The IBD of GO:0004713 protein tyrosine kinase activity at PTN000794252 is seeded by the E. coli BY-kinases Wzc (P76387) and Etk (P38134). The same node's plasma-membrane IBD lists Wzz1 (PAO1 PA3160, G3XCY2), Wzz2 (PA0938, Q9I520) and E. coli FepE (P26266) among its seeds, which are PCP-1 chain-length regulators. Their sequences end shortly after the second TM helix (Wzz1 is 348 aa with TM2 at 319-343) and lack the cytoplasmic Walker A/B tyrosine-autokinase domain, so they cannot have this activity. Please move the kinase IBD to the Wzc/Etk (PCP-2a) subclade or add NOT for the PCP-1 branch.
 
-## 115. WRONG_TERM (CONFIRMED, NOT_REPORTED)
+## 118. WRONG_TERM (CONFIRMED, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN002446181
 - **Subject:** UniProtKB:Q00516
@@ -1528,7 +1560,7 @@ The IBD of GO:0015627 type II protein secretion system complex at PTN002446181 (
 > The real fault is narrower: the IBD sits one node above PTN002215342 (Proteobacteria, 10 leaves), which holds every T2SS-named leaf including XcpV, while the root also covers two deep generic prepilins.
 > — file:PSEAE/xcpV/xcpV-bioinformatics/RESULTS.md
 
-## 116. WRONG_TERM (CONFIRMED, NOT_REPORTED)
+## 119. WRONG_TERM (CONFIRMED, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN002446181
 - **Subject:** UniProtKB:Q00516
@@ -1541,7 +1573,7 @@ The IBD of GO:0015628 protein secretion by the type II secretion system at PTN00
 > The real fault is narrower: the IBD sits one node above PTN002215342 (Proteobacteria, 10 leaves), which holds every T2SS-named leaf including XcpV, while the root also covers two deep generic prepilins.
 > — file:PSEAE/xcpV/xcpV-bioinformatics/RESULTS.md
 
-## 117. WRONG_TERM (PROBABLE, NOT_REPORTED)
+## 120. WRONG_TERM (PROBABLE, NOT_REPORTED)
 
 - **Record:** PANTHER:PTN001952271
 - **Subject:** UniProtKB:Q9HT73
