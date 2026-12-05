@@ -1,0 +1,3 @@
+# TBPL1 manual review notes
+
+TBPL1/TLF/TRF2 is a TBP-family transcription-initiation factor that supports a specialized metazoan RNA polymerase II initiation program rather than acting as canonical TBP. PMID:10220372 cloned human TRF2/TLF and showed that TRF2 binds TFIIA and TFIIB; PMID:15767669 showed that human TLF activates NF1, binds the NF1 promoter fragment with TFIIA, and acts oppositely to TBP on NF1 versus c-fos promoters. The 20200807 PAINT IRD on PTN000013141 blocks the ancestral `GO:0016251` placement above TBPL1, and the current human GOA rows reflect direct IDA evidence plus a broader `GO:0140223` IBA rather than that blocked specific IBA.
