@@ -157,3 +157,14 @@ is the proposed target, PMID:12604792) is open.
   the olfactory/vomeronasal axon scaffold?
 - What does PROK2 made by pachytene spermatocytes do in the testis?
 - What is the physiological role of the PROKR1-selective long isoform (PK2L/PK2beta)?
+
+## 2026-12-05 05:29 UTC: provider deep research did not arrive
+
+This review was made without provider deep research. No `PROK2-deep-research-openscientist.md` exists in
+this folder, and no run log for PROK2 was written to the coordinator's log directory. The OpenScientist runs
+that were started for other genes in the same campaign ended at "agentapi not found in PATH" without
+writing a report, so the provider could not be run in this environment. I waited a further 15 minutes after
+finishing the review (to 05:28 UTC) and no report or log appeared. The review rests on the UniProt record,
+the cached publications listed above, Reactome entries, the PANTHER tree extract and live ontology and
+annotation lookups. If a provider report is added later, it should be read against the open questions
+above and recorded as a reference with a `reference_review`; nothing in this review quotes one.

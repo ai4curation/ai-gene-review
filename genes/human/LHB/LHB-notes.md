@@ -151,3 +151,30 @@ and pro-opiomelanocortin."]
   (PMID:25280580), and whether this reflects different receptor contacts of the two beta chains.
 - Why women with biallelic LHB loss go through normal puberty and menarche while men do not virilise
   (PMID:17761593): how much follicular development and estradiol production proceeds without any LH.
+
+## 2026-12-05 05:29 UTC: provider deep research did not arrive
+
+This review was made without provider deep research. No `LHB-deep-research-openscientist.md` exists in
+this folder, and no run log for LHB was written to the coordinator's log directory. The OpenScientist runs
+that were started for other genes in the same campaign ended at "agentapi not found in PATH" without
+writing a report, so the provider could not be run in this environment. I waited a further 15 minutes after
+finishing the review (to 05:28 UTC) and no report or log appeared. The review rests on the UniProt record,
+the cached publications listed above, Reactome entries, the PANTHER tree extract and live ontology and
+annotation lookups. If a provider report is added later, it should be read against the open questions
+above and recorded as a reference with a `reference_review`; nothing in this review quotes one.
+
+## 2026-12-05 05:32 UTC: term-choice check against the related GO-CAM reviews
+
+LHB (UniProtKB:P01229) is in no cached GO-CAM (`gocams/index.tsv` has no row for it). The three related
+GO-CAM reviews were read for term choice only:
+
+- `gocams/59dc728000000351` and `gocams/69b3372b00003343` type the FSH ligand with `GO:0016913`
+  follicle-stimulating hormone activity in `GO:0005576` extracellular region; the second draws the ligand as
+  the FSH complex (`GO:0016914`) and the first as FSHB alone, which its review flags as a subunit
+  representation problem. GO has no luteinizing hormone activity term, so this review uses `GO:0005179`
+  hormone activity for the core function and proposes "luteinizing hormone activity" as a new term; the
+  location and the complex-level framing (`GO:0061696` pituitary gonadotropin complex) match those reviews.
+- `gocams/68d5ebd600001111` (KISS1/KISS1R in GnRH neurons) is upstream of LH release and does not contain
+  LHB; nothing in it bears on an LHB term.
+
+No disagreement was found.
