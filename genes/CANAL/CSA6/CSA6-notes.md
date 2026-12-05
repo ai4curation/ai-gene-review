@@ -46,3 +46,8 @@ deleting BUB2 partially suppressed the Csa6-depletion growth defect
   kinetochores, but those are phenotypic or proximity readouts rather than direct
   evidence that Csa6 acts at the kinetochore or in a chromosome-segregation
   mechanism separate from spindle-pole-body organization and mitotic exit.
+- The review also does not propose mitotic spindle elongation or a Tem1 protein
+  localization term. The hyper-elongated anaphase spindle is likely downstream
+  of the MEN block, and the single asymmetric Tem1 localization assay is evidence
+  for the proposed mitotic-exit row rather than direct evidence that Csa6
+  regulates Tem1 localization.
