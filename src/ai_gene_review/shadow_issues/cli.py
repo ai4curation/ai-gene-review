@@ -610,6 +610,8 @@ def validate_cmd(
             if not path.exists():
                 continue
             parsed, error = parse_for_validation(path)
+            if error is None and parsed is not None and not isinstance(parsed, dict):
+                error = "not a mapping"
             if error:
                 failures += 1
                 typer.echo(f"{path}: {error}", err=True)

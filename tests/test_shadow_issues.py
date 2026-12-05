@@ -972,12 +972,22 @@ def test_backfill_prior_work_leaves_an_unnamed_issue_untouched(config, tracker_d
     assert path.read_bytes() == before
 
 
+@pytest.mark.parametrize(
+    "content,message",
+    [
+        (b"summary: caf\xe9\n", "rating.yaml is not readable"),
+        (b"- a list\n", "rating.yaml is not a mapping"),
+    ],
+)
 @pytest.mark.parametrize("command", ["ratings", "agreement"])
-def test_rating_readers_name_an_unreadable_rating(config, tracker_dir, command):
-    """A rating file that is not UTF-8 fails naming it, in every command that reads ratings."""
+def test_rating_readers_name_an_unreadable_rating(
+    config, tracker_dir, command, content, message
+):
+    """A rating file that is not UTF-8, or not a mapping, fails naming it in every
+    command that reads ratings."""
     store_issue(config, tracker_dir, make_issue(), [])
     folder = tracker_dir / "101"
-    (folder / "rating.yaml").write_bytes(b"summary: caf\xe9\n")
+    (folder / "rating.yaml").write_bytes(content)
     (folder / "report.md").write_text("# r\n")
     (folder / "rating-second.yaml").write_text(yaml.safe_dump(RATING))
     (folder / "report-second.md").write_text("# r\n")
@@ -985,7 +995,7 @@ def test_rating_readers_name_an_unreadable_rating(config, tracker_dir, command):
         app, ["shadow-issues", command, "example", "--root", str(tracker_dir.parent)]
     )
     assert type(result.exception) is ValueError, result.output
-    assert "rating.yaml is not readable" in str(result.exception)
+    assert message in str(result.exception)
 
 
 def test_queue_for_names_an_unreadable_rating(tmp_path):
@@ -1002,6 +1012,7 @@ def test_queue_for_names_an_unreadable_rating(tmp_path):
 
 
 def test_read_rating_rejects_a_non_mapping(tmp_path):
+    """An empty rating (a rater part-way through) reads as {}; a list is refused."""
     from ai_gene_review.shadow_issues.store import read_rating
 
     path = tmp_path / "rating.yaml"
@@ -1060,6 +1071,8 @@ def test_load_issue_names_a_missing_file(config, tracker_dir):
         ),
         ("issue.yaml", "title: 'cut off", "issue.yaml: not valid YAML (ScannerError)"),
         ("issue.yaml", b"title: \xc3", "issue.yaml: not readable as UTF-8"),
+        ("issue.yaml", "- a list\n", "issue.yaml: not a mapping"),
+        ("rating.yaml", "- a list\n", "rating.yaml: not a mapping"),
     ],
 )
 def test_validate_reports_a_broken_mirror(config, tracker_dir, name, content, message):
