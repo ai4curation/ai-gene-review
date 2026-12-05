@@ -14,9 +14,22 @@ NCBI PubMed search
 on 2026-12-05 returned 6 records. The relevant primary papers were the
 Fu/Edwards CAD1/AAF1 cloning paper, the Rieg/Edwards AAF1-null paper, and the
 Li/Palecek heterologous S. cerevisiae screen; the remaining hits were two
-CAD/CAM dental-material papers and a Yarrowia Aaf1/Aaf2 paper that did not
-define C. albicans Aaf1's molecular activity. Homann et al. was retrieved from
-the GOA seed rather than from this title/abstract synonym search.
+CAD/CAM dental-material papers and a Yarrowia Aaf1/Aaf2 paper that is relevant
+for Aaf1-family domain architecture but does not define C. albicans Aaf1's
+molecular activity. Homann et al. was retrieved from the GOA seed rather than
+from this title/abstract synonym search.
+
+Manual inspection of P46589 identified the two central Myb/SANT-like
+helix-turn-helix regions that Xu et al. 2025 diagrammed for C. albicans Aaf1:
+residues 324-360, `FTPEQDDMIVNLKKKGKSWVEIAEITGVGSYLAARNR`, and residues
+391-425, `GEIEKWRFICCELNKSTNKNFTDYECREMIRQLFW`
+[file:CANAL/ADF1/ADF1-bioinformatics/RESULTS.md, "Manual inspection of P46589
+recovered two Myb/SANT-like helix-turn-helix regions"]. The 2025 Yarrowia study
+states that C. albicans Aaf1 contains two tandem SANT domains
+[PMID:40823848, "C. albicans Aaf1 (adhesion and aggregation factor 1) contains
+two tandem SANT domains."]. That sequence architecture supports the
+probable-transcription-regulator model but is not direct C. albicans
+DNA-binding evidence.
 
 Barki et al. cloned a C. albicans fragment that conferred autoaggregation and
 adhesion on S. cerevisiae, including buccal epithelial-cell adhesion in the
@@ -55,9 +68,10 @@ SWI1, MSB1, AAF1, and TEC1) upregulate expression of endogenous S. cerevisiae
 adhesins."].
 
 Homann et al. included AAF1 in their deletion collection of C. albicans
-transcriptional regulators [PMID:20041210, "We describe a collection of 143
-genetically matched strains of C. albicans, each of which has been deleted for
-a specific transcriptional regulator."] and identified aaf1 mutants among
+transcriptional regulators, which it defined as proteins that bind DNA and
+influence transcription rate [PMID:20041210, "We defined transcriptional
+regulators as any protein that binds DNA in and around a gene and influences
+its transcription rate."]. Homann et al. also identified aaf1 mutants among
 fluconazole- or fenpropimorph-resistant knockouts in the main text. Dataset S2
 from the same paper states that `aaf1` mutants had weak fluconazole resistance
 and reduced colony wrinkling on YEPD, YEPD plus 10% serum, and Spider medium at
@@ -67,7 +81,8 @@ at 30 C.
 ## Curation decisions
 
 - Keep the molecular-function ND row. The primary papers support a regulatory
-  role, but none identify whether Aaf1 directly binds DNA, binds another
+  role, and sequence analysis supports a tandem Myb/SANT-like architecture, but
+  none identify whether C. albicans Aaf1 directly binds DNA, binds another
   regulator, or acts through another molecular activity.
 - Keep the broad transcription-regulation and filamentous-growth rows as the
   only direct C. albicans biological-process signals in GOA.
