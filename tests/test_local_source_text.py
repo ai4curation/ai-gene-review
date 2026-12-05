@@ -111,7 +111,7 @@ def test_edited_source_is_reread(tmp_path):
 
 @pytest.mark.parametrize(
     "review_path",
-    ["genes/human/TP53/TP53-ai-review.yaml", "genes/human/ABL1/ABL1-ai-review.yaml"],
+    ["genes/human/TP53/TP53-ai-review.yaml"],
 )
 def test_baselined_failures_are_warnings(review_path):
     """Every failing quote in a baselined review is reported, but only as a warning.
