@@ -20,6 +20,6 @@ serine/threonine kinase activity, PAGE4 phosphorylation, nuclear localization
 and TNF-triggered cytoplasmic ASK1/JNK apoptotic signaling. The mouse Hipk1/2
 developmental eye, hematopoiesis and angiogenesis rows were kept as non-core.
 The Hipk1-node PML-body, Smoothened/Hedgehog and DNA-damage p53 IBA transfers
-were kept as non-core, the adherens-junction transfer was treated as
-over-propagated, and exact HPA/Reactome subcompartment calls were left
+were kept as non-core, the adherens-junction transfer was left unresolved, and
+exact HPA/Reactome subcompartment calls were left
 undecided where the cached evidence only reached nucleus or cytoplasm.
