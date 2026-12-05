@@ -8,13 +8,15 @@
   symbol `RHD1`, synonyms `BMT2`, `IFQ3`, and `WRY7`. The first
   `just fetch-gene CANAL BMT2` call resolved the different Candida protein
   `Q59ZI0`, a 25S rRNA adenine methyltransferase also named `BMT2`; the
-  review was reseeded from the correct accession with `--alias BMT2`.
+  review was reseeded from the correct accession with `--alias BMT2` and then
+  kept under `genes/CANAL/RHD1` to avoid colliding with Q59ZI0.
 - Mille et al. 2008 is abstract-only in `publications/PMID_18234669.md`.
-  Its full text identifies CaBMT1-4, constructs the C. albicans deletion
-  strains, analyzes phosphopeptidomannan by antibody, FACE and NMR, and
-  concludes that CaBmt2 adds the first beta-mannose on the PPM acid-labile
-  fraction.
+  The abstract reports deletion of four C. albicans genes acting on mannan and
+  says the CaBMT1-4 deletions did not affect PLM beta-mannosylation; the review
+  therefore uses the Courjol et al. full text for Bmt2-specific PPM/MP
+  phosphomannoside evidence.
 - Courjol et al. 2016 is cached with full text as `PMID_26427558`. It shows
+  that Bmt2 adds the first beta-mannose to PPM/MP phosphomannosides and
   that Bmt2 can redundantly replace the phospholipomannan-initiation enzyme
   Bmt5: bmt5 cells retain PLM beta-mannosylation in permissive 28 C / pH 6
   growth, whereas the bmt2 bmt5 double mutant loses detectable PLM
