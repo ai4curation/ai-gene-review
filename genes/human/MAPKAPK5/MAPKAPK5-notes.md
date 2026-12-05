@@ -10,7 +10,7 @@ PMID:21329882 supports a MAPKAPK5-FOXO3-miR-34b/c-MYC negative feedback loop, bu
 
 PMID:26758977 supports a contextual RAGE/amyloid-beta branch: it identifies PRAK as a RAGE interactor and shows that PRAK knockdown rescues Abeta-induced mTORC1 inactivation and reduces Abeta-induced autophagosome formation. The direct molecular role remains kinase signaling downstream of RAGE, not a core autophagy function.
 
-The PTHR24349 PAINT rows for `GO:0004683`, `GO:0005516`, and `GO:0009931` are family-root placements in a heterogeneous CAMK superfamily. `MAPKAPK5-phylo.yaml` shows that calmodulin binding and calcium/calmodulin-dependent kinase activity are seeded outside the MAPKAPK5 clade; the calcium-dependent kinase row is seeded by very distant Plasmodium/plant CDPK paralogs.
+The PTHR24349 PAINT rows for `GO:0004683`, `GO:0005516`, and `GO:0009931` are broad family-root placements in a heterogeneous CAMK superfamily. The root calmodulin-binding placement does not establish a calcium/calmodulin-specific function for the MAPKAPK5 branch, and the calcium-dependent kinase row is seeded by very distant Plasmodium/plant CDPK paralogs.
 
 ## Reactome event compartments
 
