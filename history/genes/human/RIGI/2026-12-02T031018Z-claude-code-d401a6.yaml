@@ -1,0 +1,25 @@
+history_version: 1
+target:
+  kind: gene
+  slug: RIGI
+  organism: human
+  path: genes/human/RIGI/RIGI-ai-review.yaml
+session:
+  id: 2026-12-02T031018Z-claude-code-d401a6
+  timestamp: '2026-12-02T03:10:18Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    agent_tool: claude-code
+links:
+  issues: []
+  prs:
+  - https://github.com/ai4curation/ai-gene-review/pull/7281
+  urls: []
+events:
+- type: AUDIT
+  outcome: changed
+  summary: Close the key-callback path around the column restriction, and stop the
+    summary line reading as a pass
+  details: |
+    Round-16 reviewer feedback on PR #7281 (approved, three non-blocking suggestions; two acted on, one explicitly declined on the reviewer's own advice). No curated content touched. Suggestion 1 was a genuine hole in the previous round's own fix, and I reproduced it before changing anything: read() applied the key callback to the raw csv row and only then built the restricted Row, so a key lambda reading an unlisted column worked silently - exactly the failure Row was added to prevent. Demonstrated by calling read('variant_structure_distances.tsv', lambda r: (r['variant'], r['pdb'], r['chain'], r['min_dist_Zn_A'])), which returned ('C268F','5E3H','A','53.06') without complaint although min_dist_Zn_A is not in that file's columns list. Fixed by building the Row first and applying the key to it, so the same call now raises naming the column and the list to add it to. Suggestion 2: when only the prose check failed, the final line printed '35 figures checked ...; 0 mismatched' and the function then returned 1, so the last thing a reader saw disagreed with the exit code. The figures genuinely had all been checked - it was the docstring describing them that was wrong - so rather than suppress the line, the run now adds 'FAILING on the docstring problems reported above, not on the figures'. Suggestion 3 the reviewer explicitly advised against acting on: 'Four arms' and 'Two boundaries' are themselves unpinnable prose counts, but an unenumerated arm surprises a reader rather than misleading one, so the direction is safe; left alone and recorded here rather than silently. Full sweep re-run under /usr/bin/python3 with no project environment, eleven guards: added row, Arg109 wording, table header, divergence paragraph, conservation drift, BeF3 drift, Mg drift, sentence reworded, missing row, renamed column, missing file - all fire; the key-callback bypass is closed; the prose-only failure now ends with the FAILING line; clean run 35/0 exit 0; chained import from 05_ returns 0.
