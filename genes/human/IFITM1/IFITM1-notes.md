@@ -8,4 +8,4 @@ The CD225/Leu-13 history supports a non-core B-cell surface-signaling role. PMID
 
 The glioma proliferation row from PMID:20838853 goes the opposite way from the older Leu-13/CD225 negative-proliferation row: IFITM1 knockdown inhibited glioma-cell proliferation, migration and invasion, so that row is reviewed as a `MODIFY` to positive regulation of proliferation rather than kept as a duplicate negative-regulation claim.
 
-PAINT node `PTN000360680` propagates `GO:0060337` type I interferon-mediated signaling pathway to IFITM1/2/3. The branch-level antiviral placement is sensible, but IFITM proteins are interferon-stimulated downstream antiviral effectors, not receptor-to-STAT signal transducers, so those rows are marked over-annotated with per-gene phylo receipts.
+PAINT node `PTN000360680` propagates `GO:0060337` type I interferon-mediated signaling pathway to IFITM1/2/3. The branch-level antiviral placement is sensible, but IFITM proteins are interferon-stimulated downstream antiviral effectors, not receptor-to-STAT signal transducers, so those rows are removed as `SOURCE_BAD` PAINT propagation with GO_CENTRAL `DELETE_ROW` source defects.
