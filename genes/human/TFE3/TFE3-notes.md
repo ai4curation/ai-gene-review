@@ -13,6 +13,7 @@ Seed family: PTHR45776. TFE3 is the TFEB paralog that shares MiT/TFE bHLH-leucin
 ## Row-level policy notes
 
 - Bare `GO:0005515 protein binding` IPI rows are removed as uninformative; TFE3 binding to SUMO1, MITF, IPO8, LAMTOR3, or high-throughput interactors is not the core activity.
-- The `GO:0045785 positive regulation of cell adhesion` row is sign-inverted by the FLCN/PRCC-TFE3 detachment assay and is corrected to `GO:0007162 negative regulation of cell adhesion`; the FLCN-linked `GO:0045944` row reflects a disease/tumor context and is kept non-core.
+- The `GO:0045785 positive regulation of cell adhesion` row is sign-inverted by the FLCN/PRCC-TFE3 detachment assay and is corrected to `GO:0007162 negative regulation of cell adhesion`; the FLCN-linked `GO:0045944` row reflects a direct transcriptional output in a disease/tumor context and is accepted.
+- Cached GO-CAMs for non-canonical mTORC1 and AMPK/FNIP1 signalling use the broad `GO:0003700` molecular activity for TFE3; this GAF review keeps the same lysosome-organization biology but refines paper-backed direct TFE3 rows to the RNA-polymerase-II-specific activator child where their evidence supports that child.
 - Generic transcription factor and DNA-binding terms are true but too broad beside the retained RNA-polymerase-II sequence-specific DNA-binding activator function.
 - Mouse genetics in PMID:11930005 provides plausible provenance for the TFE3 osteoclast-differentiation InterPro2GO row, but no cached primary human TFE3 paper reviewed for this PR established a direct human TFE3 role in that lineage process.
