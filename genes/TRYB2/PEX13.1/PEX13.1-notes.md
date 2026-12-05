@@ -15,9 +15,14 @@ papers instead.
   supports an explicit `GO:0030674` protein-macromolecule adaptor activity row
   for coupling the PTS1 receptor to the glycosomal membrane docking complex.
 - Bauer et al. found that PEX13.1 is glycosomal in glucose-rich procyclic
-  medium and shifts to an ER-associated pool under low glucose; both the
-  endoplasmic reticulum and endoplasmic reticulum membrane rows are therefore
-  kept as real but non-core locations.
+  medium and shifts to an ER-associated pool under low glucose in endogenous
+  Optiprep gradients that separate glycosome-rich fractions from lighter,
+  BiP-containing fractions [PMID:27339640, "Instead, the protein was found in
+  higher fractions (26–30), which also contained the ER resident protein BiP."].
+  Both the endoplasmic reticulum and endoplasmic reticulum membrane rows are
+  therefore kept as real but non-core locations. The low-glucose HA-tagged IFA
+  line is treated as secondary because the transgenic low-glucose cells also
+  relocalized BiP and aldolase into the same foci.
 - Crowe et al. resolved glycosomal membrane complexes containing PEX13.1,
   PEX13.2, and PEX14, confirming importomer membership.
 - The Erben et al. tethering-screen row is over-annotated for PEX13.1. The paper

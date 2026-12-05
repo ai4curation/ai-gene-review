@@ -23,7 +23,11 @@ papers instead.
   biologically meaningful complex is the PEX13-PEX14 glycosomal importomer.
 - PEX13.2's interaction with PEX13.1 and PEX14 in parasite co-IPs supports an
   explicit `GO:0030674` protein-macromolecule adaptor activity row for its
-  accessory role in the PEX13-PEX14 importomer.
+  accessory role in the PEX13-PEX14 importomer when paired with UniProt's
+  curated direct PEX5 interaction from the abstract-only Brennand et al. paper.
+  PEX13.2 is not essential for the primary PEX13.1-PEX14 membrane association,
+  so the row is grounded as accessory receptor-docking rather than required
+  PEX13.1/PEX14 bridging.
 - UniProt places PEX13.2 in PANTHER family PTHR19332, but there is no current
   PEX13.2 IBA row. This looks like a candidate PAINT propagation gap for
   kinetoplastid PEX13.2 members.
