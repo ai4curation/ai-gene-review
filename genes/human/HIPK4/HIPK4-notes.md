@@ -18,8 +18,9 @@ need a paralog-specific read.
 
 Reviewed annotations: HIPK4 was kept to the conservative claims supported by
 the cached human record: ATP-dependent HIPK-family Ser/Thr kinase activity and
-cytoplasmic localization. The nucleus IBA/IEA rows were treated as
-over-transfers from HIPK1/2/3 because the reviewed HIPK4 record has only a
-cytoplasmic by-similarity localization, bare protein-binding rows were removed
-under policy, and the histone-kinase/chromatin-remodeling transfer was left
-undecided pending direct HIPK4 evidence.
+cytoplasmic localization. The broad nucleus IBA row was treated as an
+over-transfer from HIPK1/2/3 because the reviewed HIPK4 record has only a
+cytoplasmic by-similarity localization, the mouse-Hipk4 Ensembl
+nucleus/histone rows were left undecided, bare protein-binding rows were
+removed under policy, and the chromatin-remodeling transfer was left undecided
+pending direct HIPK4 evidence.

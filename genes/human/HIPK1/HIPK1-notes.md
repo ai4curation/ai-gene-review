@@ -19,7 +19,7 @@ Reviewed annotations: HIPK1's direct, core annotations are its CMGC
 serine/threonine kinase activity, PAGE4 phosphorylation, nuclear localization
 and TNF-triggered cytoplasmic ASK1/JNK apoptotic signaling. The mouse Hipk1/2
 developmental eye, hematopoiesis and angiogenesis rows were kept as non-core.
-The PML-body, Smoothened/Hedgehog and DNA-damage p53 IBA transfers from a
-neighboring HIPK node were treated as over-propagated, and exact HPA/Reactome
-subcompartment calls were left undecided where the cached evidence only reached
-nucleus or cytoplasm.
+The Hipk1-node PML-body, Smoothened/Hedgehog and DNA-damage p53 IBA transfers
+were kept as non-core, the adherens-junction transfer was treated as
+over-propagated, and exact HPA/Reactome subcompartment calls were left
+undecided where the cached evidence only reached nucleus or cytoplasm.
