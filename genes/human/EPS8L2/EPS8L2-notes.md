@@ -79,10 +79,9 @@ EPS8L2 itself is not a GEF: SOS1 is the catalytic subunit. GOA correctly uses
 
 - actin binding (IBA, IDA) -> MODIFY to actin filament binding (GO:0051015); co-sedimentation
   with F-actin. MGI already carries GO:0051015 ISO from the same paper on mouse.
-- Rho protein signal transduction / regulation thereof -> MODIFY laterally to Rac protein
-  signal transduction (GO:0016601) / positive regulation of Rac protein signal transduction
-  (GO:0035022). Verified with OLS that GO:0016601 is not a descendant of GO:0007266 (the
-  Rho term is now defined as Rho subfamily); the complex activates Rac.
+- Rho protein signal transduction / regulation thereof -> MODIFY to positive regulation of
+  ruffle assembly under the small-GTPase option-C policy; Rac-family signaling terms are
+  still family-level buckets, and the complex acts in growth-factor-induced ruffling.
 - plasma membrane IBA -> MODIFY to ruffle membrane.
 - stereocilium, stereocilium bundle -> MODIFY to stereocilium tip (part_of chain verified).
 - 8x protein binding -> REMOVE (policy); ABI1 interaction is captured by GEF contributes_to.

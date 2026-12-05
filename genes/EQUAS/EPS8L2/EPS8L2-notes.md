@@ -59,7 +59,7 @@ All seven TreeGrafter rows cite PTN008992914 (the graft node; QuickGO shows it u
 - cytoplasm: ACCEPT -> KEEP_AS_NON_CORE (true, but functional locations are ruffle membrane and stereocilium tip).
 - plasma membrane: KEEP_AS_NON_CORE -> MODIFY to ruffle membrane (correct-but-general rule; ruffle membrane is part_of plasma membrane, verified via OLS ancestors).
 - vesicle: KEEP_AS_NON_CORE -> MARK_AS_OVER_ANNOTATED (proteomics-only, not in the PAINT IBA set).
-- Rho protein signal transduction, regulation of Rho protein signal transduction, ruffle membrane, positive regulation of ruffle assembly: ACCEPT (unchanged), now quoting PMID:14565974 directly.
+- Rho protein signal transduction / regulation of Rho protein signal transduction: MODIFY to positive regulation of ruffle assembly under the small-GTPase option-C policy; ruffle membrane and positive regulation of ruffle assembly remain ACCEPT, quoting PMID:14565974 directly.
 - NEW stereocilium tip (GO:0032426): retained, now referenced to the mouse primary paper (PMID:23918390, same SF20 subfamily) with ISS.
 - Not added: stereocilium maintenance (GO:0120045), sensory perception of sound (GO:0007605) - knockout phenotypes, and the CLAUDE.md rule against turning necessity into participation applies. Not added: contributes_to GEF activity (GO:0005085) - human IDA exists but PAINT did not propagate it; raised as a suggested question instead.
 - Core functions split into (1) Rac-GEF/ruffle module and (2) stereocilium-tip actin binding.
