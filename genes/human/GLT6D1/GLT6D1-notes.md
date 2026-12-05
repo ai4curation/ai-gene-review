@@ -11,9 +11,10 @@ Reviewed as the orphan human SF27 member of PTHR10462.
 - The projected substrate-binding span is AAN at positions 173..175, whereas
   the matching ABO GT-A metal-coordinating motif is DVD; the common short
   product therefore lacks both aspartates of the donor-binding DXD span.
-- PMID:19218399 classifies GLT6D1/GT6m7 among the human GT6 pseudogene
-  sequences, while PMID:19897590 supports transcript expression in gingiva,
-  leukocytes and testis but does not identify a retained catalytic reaction.
+- PMID:19218399 analyses GT6m7 among the human GT6 pseudogene sequences, and
+  UniProt cites that paper for the GLT6D1 pseudogene caution; PMID:19897590
+  supports transcript expression in gingiva, leukocytes and testis but does
+  not identify a retained catalytic reaction.
 - No human donor, acceptor, glycan product or Golgi localization evidence was
   found in the seeded local record or in these two papers. The root
   glycosyltransferase IBA should be pruned at the GLT6D1 leaf because of the
