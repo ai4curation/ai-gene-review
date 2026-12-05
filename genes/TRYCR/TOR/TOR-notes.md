@@ -20,6 +20,13 @@
   killing by expressing CRIT, that CRIT-derived peptides inhibit C2 binding to
   the T. cruzi surface, and that CRIT extracellular domain 1 inhibits MASP2
   cleavage of C2 and impairs C3 convertase formation.
+- `Q5J7P3` is flagged as a fragment in UniProt, so the N-terminal boundary is
+  unresolved and residue numbering for the extracellular C2-binding domain
+  should be treated as provisional.
+- The UniProt `CC:SUBCELLULAR LOCATION` note that places Q5J7P3 on the
+  "surface tegumental plasma membrane" is likely a cross-species wording
+  carryover from the Schistosoma TOR paper; T. cruzi has a plasma membrane but
+  no tegument.
 
 ## GO term decisions
 
@@ -39,7 +46,7 @@
 
 ## PANTHER and PAINT
 
-UniProt places Q5J7P3 in `PTHR12479:SF10`, a parasite TOR/CRIT subfamily inside
+UniProt places Q5J7P3 in `PTHR12479:SF10`, near parasite TOR/CRIT proteins inside
 the broader LAPTM/TOR family `PTHR12479`. The only PANTHER-derived GOA row is
 the GO_REF:0000118 TreeGrafter `GO:0005765` lysosomal membrane row from
 `PANTHER:PTN002647657`, and that location does not fit the characterized
