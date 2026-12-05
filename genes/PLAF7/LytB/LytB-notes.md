@@ -21,10 +21,11 @@ an Fe/S-containing HMBPP reductase [PMID:24188825].
 
 The GOA-cited apicoplast paper is also abstract-only. Its abstract explains
 that P. falciparum apicoplast precursors have bipartite signal-peptide and
-transit-peptide leaders [PMID:11738814], but it does not name LytB. The seeded
-experimental apicoplast row is biologically right, and UniProt separately
-curates the location, so the review keeps the row while noting that the cached
-abstract alone does not verify GeneDB's full-text evidence.
+transit-peptide leaders and describes PATS as a sequence-feature prediction
+system [PMID:11738814], but it does not name LytB or a direct LytB localization
+assay. The seeded experimental apicoplast row is biologically right, and
+UniProt separately curates the location, so the review keeps the row while
+recording a suspected GeneDB evidence-code defect.
 
 ## Annotation decisions
 
@@ -35,7 +36,7 @@ abstract alone does not verify GeneDB's full-text evidence.
 | `GO:0010322 regulation of isopentenyl diphosphate biosynthetic process, methylerythritol phosphate pathway` | `MODIFY` to `GO:0019288` | PMID:16289098 supports LytB as the terminal MEP enzyme, not as a distinct regulator of the pathway. |
 | `GO:0019288 isopentenyl diphosphate biosynthetic process, methylerythritol phosphate pathway` | `ACCEPT` | LytB directly produces IPP from HMBPP in the terminal MEP-pathway reaction. |
 | `GO:0020011 apicoplast` | `ACCEPT` | LytB is curated and seeded as an apicoplast-targeted enzyme. |
-| `GO:0046872 metal ion binding` | `MARK_AS_OVER_ANNOTATED` | The metal is the iron in the catalytic Fe/S cofactor rather than a generic metal ion binding activity. |
+| `GO:0046872 metal ion binding` | `MODIFY` to `GO:0051539` | The generic metal-binding mapping is correct but less specific than LytB's [4Fe-4S] cluster binding activity. |
 | `GO:0050992 dimethylallyl diphosphate biosynthetic process` | `ACCEPT` | LytB produces DMAPP from HMBPP. |
 | `GO:0051745 4-hydroxy-3-methylbut-2-enyl diphosphate reductase activity` | `ACCEPT` | Exact activity for the LytB/IspH reaction. |
 
