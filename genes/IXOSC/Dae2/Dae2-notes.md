@@ -23,6 +23,12 @@
   term. Dae2 began as a Tae2-family amidase acting on mDAP-containing PG and was
   later shown to hydrolyze lysine-containing Staphylococcus peptidoglycan too,
   so an overly bond-specific new term would be premature.
+- The Dae2Is C43 catalytic cysteine from Chou et al. corresponds to C38 in the
+  A0ACM8F717 sequence. A0ACM8F717 is five residues shorter upstream of the
+  IGCSD motif, but that difference sits inside the predicted N-terminal signal
+  peptide, and the motif itself is intact immediately downstream of the
+  predicted cleavage site. This is a numbering correspondence rather than
+  enough evidence for a gene_model_issues entry.
 - Dae2 directly kills Staphylococcus epidermidis, Staphylococcus hominis and
   Corynebacterium propinquum in vitro, and its knockdown or antibody
   neutralization raises Staphylococcus burden during a mouse blood meal.
