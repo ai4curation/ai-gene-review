@@ -198,3 +198,16 @@ The local bioinformatics results were not given to it and are not quoted in it.
   `reference_review` (correctness UNVERIFIED, since their figures were not re-derived).
 - Not done: pruning the 1.6 MB single-cell panel among the adipose report's artifacts. Provider
   artifacts are kept verbatim under the repository rule against hand-editing them.
+
+### 2026-12-05 re-derivation of the expression and IMPC figures
+
+- `KCNJ6-bioinformatics/expression_check.py` re-derives the GTEx bulk and IMPC figures that the
+  OpenScientist adipose report cited. They reproduce: subcutaneous adipose 0.025 TPM against 8.31 TPM
+  in cerebellar hemisphere; 213 IMPC parameters, 33 significant calls, none on fat or lean mass
+  (fat mass p = 0.815). See RESULTS.md section 7.
+- Adipose is at the all-tissue median for KCNJ6, so "adipose is low" really means "KCNJ6 is a brain
+  and pituitary gene". Bulk data cannot exclude a rare expressing population.
+- The single-cell figures were not checked and stay unverified.
+- Effect on the review: the question and the second suggested experiment now put the neural route
+  first; the knowledge gap stands. The dismech Keppen-Lubinsky entry (merged 2026-12-04) deliberately
+  does not assert these figures; it could cite section 7 on a future touch.
