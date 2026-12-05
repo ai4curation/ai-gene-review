@@ -59,12 +59,12 @@ All seven TreeGrafter rows cite PTN008992914 (the graft node; QuickGO shows it u
 - cytoplasm: ACCEPT -> KEEP_AS_NON_CORE (true, but functional locations are ruffle membrane and stereocilium tip).
 - plasma membrane: KEEP_AS_NON_CORE -> MODIFY to ruffle membrane (correct-but-general rule; ruffle membrane is part_of plasma membrane, verified via OLS ancestors).
 - vesicle: KEEP_AS_NON_CORE -> MARK_AS_OVER_ANNOTATED (proteomics-only, not in the PAINT IBA set).
-- Rho protein signal transduction / regulation of Rho protein signal transduction: MARK_AS_OVER_ANNOTATED
-  as redundant family-level branch rows under the project-local go-ontology#20864 option-C cleanup
+- Rho protein signal transduction / regulation of Rho protein signal transduction: MODIFY
+  as redundant family-level branch rows under the project-local go-ontology 20864 option-C cleanup
   recorded in `projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION.md`; GO had not yet ratified
   this branch retirement when applied. TreeGrafter already asserted positive regulation of ruffle
-  assembly from the same GO_REF:0000118/PTN008992914 source, so these rows are retired rather than
-  changed into duplicate GO:1900029 rows.
+  assembly from the same GO_REF:0000118/PTN008992914 source, so these out-of-branch changes collapse
+  the generic rows into an existing GO:1900029 row.
 - The branch retirement intentionally leaves Rac outside structured EQUAS GO annotations. GO:0005085
   was not propagated to the PTN008992914 TreeGrafter node; the suggested question records whether to
   add a `contributes_to` GEF row or continue leaving Rac specificity in prose.

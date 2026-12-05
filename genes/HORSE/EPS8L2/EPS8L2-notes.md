@@ -47,10 +47,11 @@ No deep-research file exists. The review uses the cached primary literature belo
   GEF activity (contributes_to; GO:0030676 Rac GEF is merged into GO:0005085, so Rac specificity
   stays in prose): ACCEPT.
 - Rho protein signal transduction and regulation of Rho protein signal transduction
-  rows -> MARK_AS_OVER_ANNOTATED under the project-local go-ontology#20864 option-C cleanup recorded in
+  rows -> MODIFY under the project-local go-ontology 20864 option-C cleanup recorded in
   `projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION.md`; GO had not yet ratified this branch
   retirement when applied. PTN000264860 already supplies GO:1900029 for PAINT, and Ensembl already
-  transfers GO:1900029 from the same human row as the Ensembl branch buckets.
+  transfers GO:1900029 from the same human row as the Ensembl branch buckets, so the out-of-branch
+  MODIFYs collapse into existing concrete-process rows.
 - Plasma membrane -> ruffle membrane; cytoplasm -> cytosol; stereocilium / stereocilium bundle
   -> stereocilium tip; plasma membrane bounded cell projection -> stereocilium tip + ruffle membrane.
 - Sensory perception of sound: KEEP_AS_NON_CORE (MGI IDA on mouse; organism-level).

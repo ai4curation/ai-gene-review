@@ -79,11 +79,14 @@ EPS8L2 itself is not a GEF: SOS1 is the catalytic subunit. GOA correctly uses
 
 - actin binding (IBA, IDA) -> MODIFY to actin filament binding (GO:0051015); co-sedimentation
   with F-actin. MGI already carries GO:0051015 ISO from the same paper on mouse.
-- Rho protein signal transduction / regulation thereof -> MARK_AS_OVER_ANNOTATED under the
-  project-local go-ontology#20864 option-C cleanup recorded in
+- Rho protein signal transduction / regulation thereof -> MODIFY under the
+  project-local go-ontology 20864 option-C cleanup recorded in
   `projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION.md`; GO had not yet ratified this branch
-  retirement when applied. PTN000264860 and PMID:14565974 IGI already assert GO:1900029 for the
-  PAINT and experimental rows, and ARBA already asserts GO:1900029 from GO_REF:0000117.
+  retirement when applied. This is an out-of-branch policy mapping, not an ontology refinement:
+  GO:0016601 positive regulation of Rac protein signal transduction was checked in OLS and is not
+  an is_a/part_of descendant of GO:0007266, and the current replacement GO:1900029 is likewise a
+  concrete process rather than a descendant. PTN000264860 and PMID:14565974 IGI already assert
+  GO:1900029 for the PAINT and experimental rows, and ARBA already asserts GO:1900029 from GO_REF:0000117.
 - The accepted `contributes_to` GO:0005085 rows retain the GEF-complex activity, but GO:0030676
   Rac guanyl-nucleotide exchange factor activity was merged into GO:0005085, so Rac specificity
   stays in prose.
