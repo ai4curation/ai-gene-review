@@ -40,3 +40,7 @@ Falcon and Perplexity-lite deep-research providers were unavailable.
 - Treat B-cell differentiation, anatomical morphogenesis, and secretion calls
   as over-annotated relative to the cached evidence; the mouse synapse projection
   is plausible but non-core.
+
+## Source checks
+
+- A QuickGO lookup on 2026-12-05 for mouse Tpd52/UniProtKB:Q62393 returned SynGO source annotations to both `GO:0045202 synapse` and `GO:0098978 glutamatergic synapse` from PMID:24413018; these are the Q62393 mouse assertions that Ensembl Compara projects to human TPD52 with GO_REF:0000107.
