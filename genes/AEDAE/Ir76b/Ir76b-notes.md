@@ -32,15 +32,28 @@
 - This evidence supports a direct but redundant role for Ir76b in Aedes human-odor
   detection. It is weaker than the Ir8a electrophysiology because the precise
   Ir76b-dependent odor classes in Aedes are not yet identified.
+- The Aedes evidence is only the olfactory human-odor arm. Benton et al. 2009
+  showed that Drosophila `Ir76b` is expressed in one neuron in all four antennal
+  IR clusters and is also expressed in the proboscis, so the orthologous biology
+  is broader and the Aedes gustatory/amine/salt arm needs direct testing before
+  curation [PMID:19135896, "Transcripts of these genes were not detected elsewhere
+  in the adult head, body or appendages, except for IR25a and IR76b, which are
+  also expressed in the proboscis"].
 
 ## Annotation decisions
 
 - Accepted the `coreceptor activity`, `ligand-gated monoatomic ion channel
-  activity`, `monoatomic ion transmembrane transport`, signal-transduction,
-  olfactory detection and smell rows.
+  activity`, `monoatomic ion transmembrane transport`, olfactory detection and
+  smell rows, and kept the signal-transduction row as non-core because more
+  specific olfactory-detection rows cover the core process.
 - Marked the generic `membrane` row TOO_GENERAL because the UniProt reviewed
   entry already supports plasma membrane.
 - The channel activity belongs to a heteromeric IR complex with ligand-selective
   subunits. A `contributes_to` qualifier would be cleaner for an Ir76b channel
   row, but this review leaves the original qualifier intact and records that
   scope in the reason and core function.
+- The A0A1S4FD88 entry is `PE 3: Inferred from homology` and flags
+  `Sequence=EAT42092.1` as an erroneous gene-model prediction. I treated the
+  current displayed UniProt/RefSeq/VectorBase AAEL006360 sequence as the curated
+  model and did not record a source defect or gene-model issue for the retired
+  EAT42092.1 sequence.

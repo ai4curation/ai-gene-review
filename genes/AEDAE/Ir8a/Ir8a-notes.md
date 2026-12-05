@@ -40,8 +40,9 @@
 ## Annotation decisions
 
 - Accepted `coreceptor activity`, the ligand-gated channel family assignment,
-  `monoatomic ion transmembrane transport`, the manual signal-transduction rows,
-  and the olfactory detection/smell rows.
+  `monoatomic ion transmembrane transport` and the olfactory detection/smell rows,
+  kept the signal-transduction rows as non-core, and recorded a source defect for
+  the copied Ir76b subject in the Ir8a UniProt FUNCTION text.
 - Refined the generic `monoatomic ion channel activity` to
   `ligand-gated monoatomic ion channel activity`, and generic `monoatomic ion
   transport` to `monoatomic ion transmembrane transport`.
