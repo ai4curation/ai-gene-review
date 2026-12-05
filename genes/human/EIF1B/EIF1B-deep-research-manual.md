@@ -18,9 +18,10 @@ papers.
 - Human EIF1 and EIF1B are close vertebrate paralogs: the PANTHER 19.0 receipt
   places them under a craniate/tunicate duplication and aligns them at about
   92% identity over 106 columns.
-- PMID:22681889 directly detected EIF1B in a human mRNA-bound-proteome screen.
-  This supports a broad RNA-binding row but does not resolve whether EIF1B binds
-  RNA as a 43S PIC factor.
+- PMID:22681889 reports a human mRNA-bound-proteome screen that is the source
+  of the EIF1B GOA HDA row, but the abstract-only cache does not name EIF1B/O60739,
+  so the row is kept only as broad RNA-binding context on independent PAINT/EIF1-family
+  support rather than as a locally verified protein-specific capture.
 - PMID:32296183 and PMID:32814053 produced high-throughput yeast-two-hybrid
   interactions for EIF1B. None of those partners establish a specific molecular
   activity beyond the inferred SUI1/eIF1 role.
