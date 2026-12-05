@@ -24,7 +24,7 @@ fitness equivalent to EVOL20 (Fig. 2c). Conversely, hrmA loss in EVOL20
 (ΔhrmAEV) results in a loss of H-MORPH during growth at 21% O2 (Fig. 2a, b),
 and a reduction in hypoxia fitness (Fig. 2c)."].
 
-The paper connects HrmA to transcriptional induction of the subtelomeric
+The paper connects HrmA to increased transcript accumulation from the subtelomeric
 hrmA-associated cluster (HAC). Deleting `hrmA` in EVOL20 lowered three nearby
 transcripts, and overexpressing the AF293 `hrmA` allele acted in trans to raise
 four HAC transcripts [PMID:31548684, "In ΔhrmAEV, the mRNA levels of three
