@@ -127,8 +127,12 @@ and pro-opiomelanocortin."]
 - three HuRI protein-binding rows (FHL3, SGTB, NTM): REMOVE under the protein-binding policy. All three
   partners are intracellular or GPI-anchored neuronal proteins with no known relation to a secreted
   pituitary hormone subunit; the yeast two-hybrid pairs are not evidence of a function.
-- `just phylo` was not run (the PANTHER release bundle is a 3 GB download shared by several concurrent
-  workstreams), so no IBA row was removed or marked over-annotated. None needed to be.
+- `just phylo human LHB` (PANTHER 19.0) and `just paint-losses human LHB` were run. No IRD or IKR loss
+  lies on the LHB lineage. The ovarian follicle development IBA is placed at a Euteleostomi speciation
+  node (PTN002609050) covering both gonadotropin beta clades with mouse Fshb, a paralog of LHB, as its
+  only seed; the LH signaling pathway IBA is placed at a Tetrapoda speciation node (PTN008972000) with
+  mouse Lhb, an ortholog across the later primate CGB duplications, as its seed; hormone activity and
+  extracellular region sit at the Bilateria family root. No IBA row is disputed.
 
 ### Consistency with other records in this repository
 
