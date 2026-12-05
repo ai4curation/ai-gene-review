@@ -21,6 +21,12 @@
   NETNES is a minor glycoprotein that coexists with the epimastigote surface
   GPI-linked coat components and that the mature molecule carries a GPI
   membrane anchor on its C-terminal aspartate.
+- The abstract's predicted 65-amino acid precursor decomposes exactly into a
+  26-amino acid N-terminal signal peptide, a 13-amino acid mature NETNES
+  peptide, and a 26-amino acid C-terminal GPI-addition signal peptide. The
+  `DE   Flags: Fragment` and `FT   NON_TER 1` lines on P84883 therefore mark a
+  mature-product entry rather than evidence for a missing mature NETNES
+  residue.
 - The curated UniProt record lists the subcellular location as `Cell membrane;
   Lipid-anchor, GPI-anchor.` and annotates Asp13 as a GPI-anchored residue.
 - P84883 has no PANTHER, Pfam, or InterPro line in the UniProt record, and
@@ -28,10 +34,15 @@
 
 ## Annotation decisions
 
-- Accept both `GO:0005886` plasma membrane rows. The direct row traces to the
-  structural paper describing mature NETNES as an epimastigote GPI-anchored
-  surface glycoconjugate, and the IEA row is a correct UniProtKB-SubCell
-  mapping of the curated cell-membrane location.
+- Accept both original `GO:0005886` plasma membrane rows and add a new IC
+  `GO:0009897` external side of plasma membrane row. The structural paper
+  describes mature NETNES as an epimastigote surface glycopeptide and
+  identifies a GPI membrane anchor on the C-terminal Asp13; the obsolete
+  GPI-anchored plasma-membrane component terms cannot carry that assertion
+  directly.
+- Accept the IEA `GO:0005886` row from UniProtKB-SubCell as a correct mapping
+  of the curated cell-membrane location. This propagated row stops at the
+  plasma-membrane parent by construction, so the review keeps the parent term.
 - Do not add a molecular-function or biological-process row. The 2005 paper
   structurally characterized an unusually small, heavily modified GPI-anchored
   glycopeptide but did not identify a catalytic, binding, transporter, or
