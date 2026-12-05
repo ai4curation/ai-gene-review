@@ -59,7 +59,7 @@ PfRipr/PCRCR papers cached as PMID:36396942, PMID:37072430, PMID:38849365 and PM
   the complex most likely to justify Plasmodium-wide PAINT propagation.
 - The RCR NTR wording here intentionally differs from the already-merged RH5 and CyRPA reviews by
   naming RCR as a subcomplex of post-2022 PCRCR and not the intact membrane-inserting unit; those two
-  sibling NTR definitions should be aligned in a follow-up.
+  sibling NTR definitions need a follow-up alignment.
 - PfRipr is not the scaffold of the invasion complex. The 2017 direct-binding work and the 2019 cryo-EM
   abstract both point to CyRPA as the bridging subunit, so the CyRPA review is the right place for
   `GO:0140378` protein complex scaffold activity.
