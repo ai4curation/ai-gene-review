@@ -17,8 +17,8 @@ supported by direct biochemical and structural papers rather than a KDM1B-specif
 PAINT IBD.
 
 Compartment checks for nucleoplasm rows:
-- Human Protein Atlas KDM1B subcellular main location: Nucleoplasm.
-- Reactome R-HSA-3214912 compartment: nucleoplasm.
-- Reactome R-HSA-5661123 compartment: nucleoplasm.
-- Reactome R-HSA-5690790 compartment: nucleoplasm.
-- Reactome R-HSA-9024386 compartment: nucleoplasm.
+- Human Protein Atlas KDM1B subcellular main location: Nucleoplasm. Retrieved 2026-12-05 from https://www.proteinatlas.org/ENSG00000165097-KDM1B/subcellular.
+- Reactome R-HSA-3214912 compartment: nucleoplasm. Retrieved 2026-12-05 from https://reactome.org/ContentService/data/query/R-HSA-3214912.
+- Reactome R-HSA-5661123 compartment: nucleoplasm. Retrieved 2026-12-05 from https://reactome.org/ContentService/data/query/R-HSA-5661123.
+- Reactome R-HSA-5690790 compartment: nucleoplasm. Retrieved 2026-12-05 from https://reactome.org/ContentService/data/query/R-HSA-5690790.
+- Reactome R-HSA-9024386 compartment: nucleoplasm. Retrieved 2026-12-05 from https://reactome.org/ContentService/data/query/R-HSA-9024386.
