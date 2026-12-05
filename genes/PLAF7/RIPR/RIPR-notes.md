@@ -40,9 +40,9 @@ PfRipr/PCRCR papers cached as PMID:36396942, PMID:37072430, PMID:38849365 and PM
 - PMID:38849365 is full text and confirms that the RH5/CyRPA/RIPR trimer can be purified as a
   heterotrimeric RCR vaccine antigen after the PCRCR discovery. It also confirmed PfRipr binding to
   PTRAMP-CSS and placed that interaction in the PfRipr tail.
-- PMID:41587959 is full text and shows that the PTRAMP/CSS/Ripr module is conserved across Plasmodium
-  species, including non-Laverania species without RH5. That supports a future apicomplexan Ripr PAINT
-  split but does not change the direct 3D7 GOA annotation decisions.
+- PMID:41587959 is full text and shows that the PTRAMP/CSS/Ripr PCR module is conserved across
+  Plasmodium species, including non-Laverania species without RH5. That supports a future Plasmodium
+  PCR PAINT split but does not change the direct 3D7 GOA annotation decisions.
 
 ## GO decisions
 
@@ -55,6 +55,8 @@ PfRipr/PCRCR papers cached as PMID:36396942, PMID:37072430, PMID:38849365 and PM
 - The RH5-CyRPA-Ripr term should name the trimeric RCR subcomplex rather than the full post-2022 PCRCR
   assembly. The Scally and Triglia PCRCR papers support a second cellular-component NTR for the
   five-membered PfPTRAMP/PfCSS/PfRipr/CyRPA/PfRH5 complex.
+- The conserved PTRAMP-CSS-Ripr PCR assembly could also support its own cellular-component NTR and is
+  the complex most likely to justify Plasmodium-wide PAINT propagation.
 - The RCR NTR wording here intentionally differs from the already-merged RH5 and CyRPA reviews by
   naming RCR as a subcomplex of post-2022 PCRCR and not the intact membrane-inserting unit; those two
   sibling NTR definitions should be aligned in a follow-up.
@@ -66,8 +68,9 @@ PfRipr/PCRCR papers cached as PMID:36396942, PMID:37072430, PMID:38849365 and PM
   vacuole, which also fits PfRipr.
 - `GO:0020009` microneme and `GO:0034494` microneme lumen are both retained: the former records the
   experimentally observed apical secretory organelle and the latter captures the soluble topology implied
-  by PfRipr's signal peptide and lack of an anchor.
+  by PfRipr's signal peptide and lack of an anchor. Later PCRCR work also shows that PfRipr and the
+  other PCRCR components transit through micronemes for PMX processing before surface relocation.
 - The PANTHER fetch placed O97302 in `PTHR24038:SF11`, a broad stabilin/integrin-like subfamily that
   does not name Ripr; `just paint-losses PLAF7 RIPR` reported that O97302 is not a leaf of the PTHR24038
-  tree. A PAINT follow-up would need a Ripr/apicomplexan-specific node before it could propagate the
-  microneme and erythrocyte-entry biology.
+  tree. A PAINT follow-up would need separate Plasmodium PCR and Laverania RCR/PCRCR nodes before it
+  could propagate the scope-appropriate complex and erythrocyte-entry biology.
