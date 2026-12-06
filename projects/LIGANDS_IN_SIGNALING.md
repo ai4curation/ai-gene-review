@@ -684,7 +684,8 @@ validators.
 - Gene reviews: NTN1, NTN3, KITLG, kitlga, EFNB1, MIF, IL34, IL21, IL22, FASLG, CXCL8, C5, C3,
   TSHB, CGA, GRP, NMB, COL1A1, DDR1, Ddr, NT1, spz5, Toll-6, kek6, EDN1, EDN3, GAL, GALP, PENK,
   PDYN, EDN2, PNOC, CCL19, APOA1 (#6802), CCL21, CCR7, DLL4 (#7270), FLT1 (new), JAG1, COL1A2,
-  COL2A1, COL3A1 (revised) (#7542).
+  COL2A1, COL3A1 (revised) (#7542), VEGFA, PGF, VEGFB, VEGFC, VEGFD (revised to decision 4)
+  (#7720).
 - Family reviews: PTHR45836, PTHR11574, PTHR11304, PTHR11954, PTHR28606, PTHR14356, PTHR48488,
   PTHR11471, PTHR12015, PTHR11412, PTHR11515, PTHR11509, PTHR16866, PTHR24023, PTHR13874,
   PTHR16839, PTHR20950, PTHR11438. PTHR11438 was re-scoped in #7270: opioid peptide activity
@@ -717,10 +718,10 @@ validators.
    The GPCR/hormone queue is done except `POMC` for the opioid module: EDN2 and PNOC are reviewed,
    CCL19-CCR7 (with CCL21) and apoA-I-ABCA1 have modules, and angiotensin was already modelled
    (`angiotensin_ii_receptor_signaling` has the AGT ligand step). Fas, CXCL8 and FGFR gaps already
-   have modules with the ligand and need the hole-filling run. VEGFR-1/3 does not:
-   `vegfr_signaling` has only VEGFA as a ligand and no PGF, VEGFC, VEGFD or FLT4 step. FLT1
-   (VEGFR-1) now has a review (#7542): VEGF and PlGF receptor activity in VEGFR-1 signaling, with
-   the soluble decoy isoform modelled separately.
+   have modules with the ligand and need the hole-filling run. VEGFR-1/3 is now modelled:
+   `vegfr_signaling` has PGF and VEGF-B ligand steps on VEGFR-1, VEGF-C and VEGF-D steps on
+   VEGFR-3, and an FLT4 receptor step (#7720). FLT1 (VEGFR-1) has a review (#7542): VEGF and PlGF
+   receptor activity in VEGFR-1 signaling, with the soluble decoy isoform modelled separately.
 2. **Module-driven hole filling.** Replace `curated/expected_ligands.yaml` with the modules: an
    annotation oracle for `src/ai_gene_review/module_logic.py` that resolves each ligand annoton's
    family to members per species (PANTHER membership, as in
@@ -738,16 +739,16 @@ validators.
    *vascular endothelial growth factor signaling pathway*, which is part_of that response.
    Decide alongside #15477; no edit was made.
 6. Check the fly over-annotation (O) calls against data before acting on them.
-7. **Decision 4 is applied unevenly.** EDN2, CCL19, CCL21, APOA1, PNOC, DLL4 and now JAG1
-   (#7542) MODIFY receptor-binding MF rows to the ligand activity; EDN1 and EDN3 (reviewed
-   earlier) still ACCEPT them. The VEGF family is next. All five VEGF-family reviews (VEGFA, and
-   PGF, VEGFB, VEGFC and VEGFD from #7214) use VEGF-receptor binding terms as their core MFs. The
-   four #7214 reviews also mark *receptor ligand activity* `TOO_GENERAL`. VEGFA instead ACCEPTs that
-   term on two rows as its core molecular function but leaves it out of `core_functions`, so for
-   VEGFA the fix is to move the accepted ligand term into `core_functions`. **Decided (curator delegated the choice, 2026-12-05):** reconcile the
-   merged #7214 reviews in place rather than replace them. The held-back ligand-gap versions of
-   PGF, VEGFC and VEGFD are dropped as duplicates; only their `vegfr_signaling` ligand steps
-   (PGF on VEGFR-1, VEGF-C and VEGF-D on VEGFR-3) are carried into the reconciliation batch.
+7. **Decision 4 is applied unevenly.** EDN2, CCL19, CCL21, APOA1, PNOC, DLL4, JAG1 (#7542)
+   and the VEGF family (#7720) MODIFY receptor-binding MF rows to the ligand activity; EDN1 and
+   EDN3 (reviewed earlier) still ACCEPT them and are next. The VEGF family was reconciled in
+   place, as the curator delegated on 2026-12-05: VEGFA, PGF, VEGFC and VEGFD have growth factor
+   activity as their core MF and VEGFB has receptor ligand activity, with new VEGFR-1 or VEGFR-3
+   signaling rows where a cited paper shows the ligand activating that receptor. VEGFA gets no
+   VEGFR-1 signaling row: the cached papers show binding, not VEGF-A-induced VEGFR-1 signaling
+   (see VEGFA notes). Still open from that batch: the VEGFA protein-binding IPI rows that
+   record a VEGFR partner, and VEGFR-2 signaling rows for VEGFC and VEGFD (deferred, not judged
+   unsupported).
 
 ### How to rerun
 
