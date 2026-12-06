@@ -1547,6 +1547,9 @@ WORKLIST_FIELDS = (
     "failure_modes_add", "failure_modes_remove", "false_claims", "note", "correction",
 )
 
+#: What a work-list entry says about an applied row kept under a text main had changed.
+KEPT_FIELDS = ("changed_on_main", "main_text_read")
+
 
 #: Start of the ``outcome_detail`` of a row whose review changed on main after it was read.
 NOT_REAPPLIED = "not re-applied when main was merged"
@@ -1667,6 +1670,23 @@ def disputed_contradictions(rows: Iterable[dict[str, Any]]) -> list[dict[str, An
     return [row for row in rows if _contradiction_left(row) and mapping(row.get("verifier")).get("agrees") is not True]
 
 
+def row_name(batch: str, row: dict[str, Any]) -> dict[str, Any]:
+    """The fields that say which row of which review a work-list entry is about.
+
+    >>> row_name("f001", {"family": "PTHR00001", "node": "PANTHER:PTN000000001", "term": "GO:0005739", "note": "n"})
+    {'batch': 'f001', 'family': 'PTHR00001', 'node': 'PANTHER:PTN000000001', 'term': 'GO:0005739'}
+    >>> row_name("g001", {"gene": "human/A", "term": "GO:0005739", "negated": True})
+    {'batch': 'g001', 'gene': 'human/A', 'term': 'GO:0005739', 'negated': True}
+    """
+    entry: dict[str, Any] = {"batch": batch}
+    for field in ("gene", "family", "node", "term"):
+        if row.get(field):
+            entry[field] = row[field]
+    if row.get("negated"):
+        entry["negated"] = True
+    return entry
+
+
 def worklist(runs: Path = RUNS) -> dict[str, Any]:
     """What the re-read leaves for a curator, from the run records in ``runs``.
 
@@ -1674,10 +1694,14 @@ def worklist(runs: Path = RUNS) -> dict[str, Any]:
     left a note: an applied row quotes its tree file and so drops out of the work list and
     out of the validator's warnings, which would otherwise make the note the last anyone
     hears of it. Also every review that quotes its tree file in an applied row and does not
-    list the file under ``references``, with the reason the entry could not be added.
+    list the file under ``references``, with the reason the entry could not be added, and
+    every applied row whose sentence a merge kept under a text main had changed: there
+    main's text and the re-read's sentence stand in one reason, and a count would not say
+    in which rows.
     """
     groups: dict[str, list[dict[str, Any]]] = {"adjudicate": [], "not_read": [], "applied_with_note": []}
-    standing = disputed = moved = kept = 0
+    kept_rows: list[dict[str, Any]] = []
+    standing = disputed = moved = 0
     main_text: Counter[str] = Counter()
     unlisted: dict[str, str] = {}
     for path in sorted(runs.glob("*.yaml")):
@@ -1691,17 +1715,16 @@ def worklist(runs: Path = RUNS) -> dict[str, Any]:
         for row in record["rows"]:
             outcome = row.get("outcome", "")
             if kept_over_main_change(row):
-                kept += 1
-                main_text[main_text_finding(row) or "unread"] += 1
+                found = main_text_finding(row) or "unread"
+                main_text[found] += 1
+                named = {**row_name(record["batch"], row), **{field: row[field] for field in KEPT_FIELDS if row.get(field)}}
+                if found != "agrees":
+                    named[f"main_text_{found}"] = True
+                kept_rows.append(named)
             group = outcome if outcome in ("adjudicate", "not_read") else "applied_with_note" if row.get("note") else ""
             if not group:
                 continue
-            entry: dict[str, Any] = {"batch": record["batch"]}
-            for field in ("gene", "family", "node", "term"):
-                if row.get(field):
-                    entry[field] = row[field]
-            if row.get("negated"):
-                entry["negated"] = True
+            entry = row_name(record["batch"], row)
             if id(row) in left:
                 entry["contradicted_and_left"] = True
             if id(row) in faulted:
@@ -1751,7 +1774,9 @@ def worklist(runs: Path = RUNS) -> dict[str, Any]:
             "count that is off by one, is noted in the entry and does not change the finding. "
             "kept_over_main_change counts applied rows whose review row "
             "main changed after the reading and whose sentence and quotes a merge kept under main's new text; "
-            "each records changed_on_main and main_text_read in the same way. main_text_unread counts rows "
+            "each records changed_on_main and main_text_read in the same way, and the list of that name "
+            "names each of them (one with a reader's note is under applied_with_note as well). "
+            "main_text_unread counts rows "
             "given up, or kept, without that reading and is 0 when a merge is pushed. tree_file_not_listed "
             "names each review that quotes "
             "its tree file in an applied row and does not list the file under references, with the reason "
@@ -1762,13 +1787,14 @@ def worklist(runs: Path = RUNS) -> dict[str, Any]:
             "contradicted_and_left": standing,
             "contradiction_disputed": disputed,
             "needs_new_reading": moved,
-            "kept_over_main_change": kept,
+            "kept_over_main_change": len(kept_rows),
             "main_text_unread": main_text["unread"],
             "main_text_silent": main_text["silent"],
             "main_text_contradicted": main_text["contradicted"],
             "tree_file_not_listed": len(unlisted),
         },
         "tree_file_not_listed": dict(sorted(unlisted.items())),
+        "kept_over_main_change": kept_rows,
         **groups,
     }
 
