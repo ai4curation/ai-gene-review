@@ -13,10 +13,12 @@ from __future__ import annotations
 import argparse
 from pathlib import Path
 import re
+from typing import Any, Iterable
 
 import yaml
 
 from ai_gene_review.validation.goa_support import validate_goa_support
+from ai_gene_review.validation.lrv_upgrade_baseline import baseline_note, baselined_cause
 from ai_gene_review.validation.supporting_text import build_supporting_text_validator
 from ai_gene_review.validation.validation_report import ValidationReport, ValidationSeverity
 
@@ -52,11 +54,43 @@ def source_path(reference_id: str, root: Path) -> Path | None:
         relative = reference_id.removeprefix("file:")
         gene_path = root / "genes" / relative
         return gene_path if gene_path.is_file() else root / relative
+    reference_id = canonical_reference_id(reference_id)
     if reference_id.startswith("PMID:"):
         return root / "publications" / f"PMID_{reference_id[5:]}.md"
     if reference_id.startswith("DOI:"):
         return root / "publications" / f"DOI_{reference_id[4:].replace('/', '_')}.md"
     return None
+
+
+def canonical_reference_id(reference_id: str) -> str:
+    """Upper-case a PMID or DOI prefix; other identifiers are returned unchanged.
+
+    >>> canonical_reference_id("doi:10.64898/2026.03.19.712954")
+    'DOI:10.64898/2026.03.19.712954'
+    >>> canonical_reference_id("pmid:123")
+    'PMID:123'
+    >>> canonical_reference_id("file:SCHPO/pmp20/x.md")
+    'file:SCHPO/pmp20/x.md'
+    """
+    prefix, sep, local = reference_id.partition(":")
+    if sep and prefix.upper() in ("PMID", "DOI"):
+        return f"{prefix.upper()}:{local}"
+    return reference_id
+
+
+def referenced_pmids(documents: Iterable[dict[str, Any]]) -> set[str]:
+    """PMIDs listed under ``references``, in canonical form, for ``--fetch``.
+
+    >>> sorted(referenced_pmids([{"references": [{"id": "pmid:42"}, {"id": "PMID:7"},
+    ...                                          {"id": "doi:10.1/x"}]}]))
+    ['PMID:42', 'PMID:7']
+    """
+    return {
+        canonical_reference_id(ref["id"])
+        for document in documents
+        for ref in document.get("references", [])
+        if canonical_reference_id(ref["id"]).startswith("PMID:")
+    }
 
 
 def local_quote_matches(quote: str, text: str) -> bool:
@@ -104,11 +138,11 @@ def validate_prediction_evidence(
                   "references")
             continue
         texts[ref_id] = source.read_text()
-        if ref_id.startswith(("PMID:", "DOI:")):
+        if canonical_reference_id(ref_id).startswith(("PMID:", "DOI:")):
             if validator is None:
                 error("Reference validation dependency unavailable", "references")
                 continue
-            result = validator.validate_title(ref_id, ref["title"])
+            result = validator.validate_title(canonical_reference_id(ref_id), ref["title"])
             if not result.is_valid:
                 error(f"Publication title mismatch: {ref_id}: {result.message}", "references")
             else:
@@ -144,11 +178,22 @@ def validate_prediction_evidence(
             if ref_id.startswith("file:"):
                 matched = local_quote_matches(quote, texts[ref_id])
             elif validator is not None:
-                matched = validator.validate(quote, ref_id).is_valid
+                matched = validator.validate(quote, canonical_reference_id(ref_id)).is_valid
             else:
                 matched = False
+            cause = (
+                None if matched or ref_id.startswith("file:")
+                else baselined_cause(f"{support_path}.supporting_text", ref_id, quote)
+            )
             if matched:
                 report.metadata["verified_quotes"] += 1
+            elif cause is not None:
+                # Listed in the linkml-reference-validator 0.9 upgrade baseline (shrink-only).
+                report.add_issue(
+                    ValidationSeverity.WARNING,
+                    f"Supporting text does not match source: {ref_id}{baseline_note(cause)}",
+                    path=support_path,
+                )
             else:
                 error(f"Supporting text does not match source: {ref_id}", support_path)
     validate_goa_support(data, report, path, root)
@@ -168,11 +213,7 @@ def main() -> int:
     if args.fetch:
         from ai_gene_review.etl.publication import cache_publication
 
-        pmids: set[str] = set()
-        for path in args.files:
-            data = yaml.safe_load(path.read_text())
-            pmids.update(ref["id"] for ref in data.get("references", [])
-                         if ref["id"].startswith("PMID:"))
+        pmids = referenced_pmids(yaml.safe_load(path.read_text()) for path in args.files)
         for pmid in sorted(pmids):
             cache = source_path(pmid, args.project_root)
             if cache is not None and not cache.is_file():

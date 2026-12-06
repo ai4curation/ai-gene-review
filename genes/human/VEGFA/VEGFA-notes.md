@@ -51,3 +51,25 @@ The shorter isoform (VEGF121) lacks heparin binding:
 
 - PMID:15520188 - VEGF165B anti-angiogenic properties
 - Original VEGF papers describing isoform differences
+
+## 2026-11-06 ORGANELLES ER batch 4 (endoplasmic reticulum rows)
+
+- Row: GO:0005783 IEA (GO_REF:0000044, SL-0095). Kept KEEP_AS_NON_CORE; summary and reason rewritten, quotes added.
+- Source: UniProt "[Isoform L-VEGF189]: Endoplasmic reticulum {ECO:0000269|PubMed:11731620}" (with Golgi). The other isoform lines (VEGF121, VEGF165, VEGF189) say Secreted. The displayed sequence (P15692-13) is L-VEGF189, so the row is not on the wrong isoform, and no source_defects entry was made.
+- PMID:11731620 (Huez et al. 2001) was fetched and is abstract-only. In transfected COS-7 cells: [PMID:11731620 "The AUG-initiated form and the COOH cleavage product of the L-VEGF are both secreted. In contrast, the large isoform and its NH2 fragment present an intracellular localization."] The abstract does not name the ER.
+- Decision: KEEP_AS_NON_CORE on curator deference (curated line from an unread full text). MARK_AS_OVER_ANNOTATED is the close alternative: overexpression data, and the classical isoforms only transit the ER. No lumen row: VEGFA is a secreted protein with no retention signal.
+
+## 2026-11-19 ORGANELLES Golgi batch 4 (Golgi apparatus rows)
+
+- Row: GO:0005794 IEA (GO_REF:0000044, SL-0132), located_in. Stays KEEP_AS_NON_CORE; reason rewritten. No sub-compartment row. Not is_active_in.
+- Source of the mapping: UniProt "[Isoform L-VEGF189]: Endoplasmic reticulum {ECO:0000269|PubMed:11731620}. Golgi apparatus {ECO:0000269|PubMed:11731620}". Huez et al. 2001 (PMID:11731620) is abstract-only and does not name the Golgi [PMID:11731620 "In contrast, the large isoform and its NH2 fragment present an intracellular localization."]; kept on curator deference, matching the ER row (2026-11-06). L-VEGF189 is the displayed isoform, so no isoform source defect.
+- Second, readable line: Guzman-Hernandez et al. 2014 (PMID:24501421, PMC3967971, DOI 10.1091/mbc.E13-07-0418), fetched into the cache with full text. Tagged VEGF165 at low expression in COS-7 cells and HUVECs shows Golgi localization beside a punctate outer-surface signal [PMID:24501421 "Cells expressing low levels of VEGF165-GFP showed a strong signal associated with the plasma membrane but also showed clear Golgi localization."]; Sar1/Arf1 mutants and brefeldin A block secretion and retain it in the ER. No Golgi marker is named in the text, so this is biosynthetic transit of an overexpressed tagged protein, not residence.
+- Transit is not residence: non-core; MARK_AS_OVER_ANNOTATED is the close alternative. Soluble signal-peptide protein with no Golgi retention, so no Golgi lumen row.
+
+## 2026-12-05 LIGANDS_IN_SIGNALING decision 4 (VEGF-family reconciliation)
+
+Receptor-specific binding rows (VEGF receptor binding GO:0005172 and its VEGFR-1/2/3 children, and IPI protein-binding rows recording a VEGFR partner) are MODIFY to receptor ligand activity (GO:0048018), per decision 4 of projects/LIGANDS_IN_SIGNALING.md: binding evidence supports the ligand activity, while the more specific growth factor activity (GO:0008083) keeps its own rows. The GO:0048018 rows previously marked TOO_GENERAL are ACCEPT: it is the decision-4 ligand term and is informative on its own (maintainer ruling 2026-11-14). IBA MODIFY rows carry a propagation_review: the VEGF-family PAINT node places receptor engagement correctly; only the term is wrong.
+
+The VEGF-receptor-binding core function is merged into the growth factor activity core function, which now carries VEGFR signaling and positive regulation of angiogenesis too. The protein-binding IPI rows (neuropilin and VEGFR2 studies) keep their earlier MARK_AS_OVER_ANNOTATED verdict; whether those recording a VEGFR partner should also become receptor ligand activity is left for a later pass.
+
+VEGFR-1 identity (raised in review of the batch-4 PR). Turning the VEGFR-1 binding rows into receptor ligand activity drops the receptor's name from VEGFA's MF rows, and VEGFA has no VEGFR-1 signaling row (GO:0036323) to keep it. That is deliberate. PGF and VEGFB got a NEW GO:0036323 row because a cached paper shows each ligand activating VEGFR-1 signaling (PMID:9467961, PMID:9751730). For VEGFA, the cached VEGFR-1 papers show binding (PMID:1312256, PMID:9393862) or a constitutively phosphorylated overexpressed receptor (PMID:11513746), not VEGF-A-induced VEGFR-1 signaling. VEGFR-1 is also mainly a decoy and regulatory receptor for VEGF-A. The monocyte and macrophage rows that say "via VEGFR1" rest on review-level statements. So a VEGFA GO:0036323 row waits for a primary paper on ligand-induced VEGFR-1 signaling in monocytes or endothelial cells. Meanwhile the VEGFA–VEGFR-1 pairing is still recorded in the vegfr_signaling module (the FLT1 receptor annoton in the ligand-engagement step) and in the Reactome VEGFR1-binding row.
