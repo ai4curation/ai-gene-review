@@ -10,8 +10,8 @@
 - R-HSA-983157: Reactome ContentService participant expansion places the NEDD4L-containing E3 ligases in proteasomal degradation participant set in cytosol.
 - R-NUL-2176427: Reactome ContentService participant expansion places NEDD4L [cytosol].
 - R-NUL-2176428: Reactome ContentService participant expansion places Smad7:NEDD4L [cytosol].
-- R-NUL-2176430: the cached Reactome summary reports NEDD4L-Smad7 binding but does not record a
-  nucleoplasmic participant path.
+- R-NUL-2176430: Reactome ContentService resolves the event compartment as nucleoplasm and places
+  NEDD4L input and Smad7:NEDD4L output participants in nucleoplasm.
 - R-NUL-2176431: Reactome ContentService participant expansion places Smad7:NEDD4L [cytosol].
 
 ## Open curation questions
