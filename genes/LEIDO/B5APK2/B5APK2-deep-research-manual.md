@@ -41,7 +41,7 @@ has no DHS activity. The B5APK2 electronic rows therefore agree with both the
 family assignment and the direct parasite paper.
 
 PTHR11703 has cached PAINT IBD rows for `GO:0034038` deoxyhypusine synthase
-activity and `GO:0005737` cytoplasm, but B5APK2 has no GO-Central IBA rows in
-its seeded GOA snapshot. That absence is recorded as a candidate PAINT/GOA
-scope query for a no-IBA *L. donovani* taxon, not as a defect in the PAINT
-placement itself.
+activity, `GO:0008216` polyamine metabolic process, and `GO:0005737`
+cytoplasm, but B5APK2 has no GO-Central IBA rows in its seeded GOA snapshot.
+That absence is recorded as a candidate PAINT/GOA scope query for a no-IBA
+*L. donovani* taxon, not as a defect in the PAINT placement itself.

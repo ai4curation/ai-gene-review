@@ -16,6 +16,12 @@
   abstract-only.
 - Candidate IBA scope query, not an asserted PAINT placement defect: B5APK2 is
   in PANTHER `PTHR11703:SF1`, PTHR11703 has PAINT IBD rows for
-  `GO:0034038` deoxyhypusine synthase activity and `GO:0005737` cytoplasm, and
-  this zero-IBA *L. donovani* GOA snapshot receives TreeGrafter/combined
-  automated GO_REF rows but no GO-Central IBA rows.
+  `GO:0034038` deoxyhypusine synthase activity, `GO:0008216` polyamine
+  metabolic process, and `GO:0005737` cytoplasm, and this zero-IBA *L. donovani*
+  GOA snapshot receives TreeGrafter/combined automated GO_REF rows but no
+  GO-Central IBA rows.
+- The first AI review round asked for the weak cytoplasm-row support to be
+  replaced with the cached PTHR11703 PAINT IBD row, for the description to avoid
+  adding the unobserved promastigote life-stage detail to the genetic
+  essentiality result, and for the PAINT notes to mention the third
+  `GO:0008216` IBD row.
