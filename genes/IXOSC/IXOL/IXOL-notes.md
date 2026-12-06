@@ -31,16 +31,23 @@
   GPIIb/IIIa and blocks platelet adhesion to soluble collagen, but the
   abstract does not report a RGD-substitution test.
 
-- Following the Aedes Aegyptin and Anopheles D7R3 reviews, the host platelet
+- Following the Aedes Aegyptin and Anopheles D7r2 reviews, the host platelet
   process should not be recorded as `GO:0090331` negative regulation of
   platelet aggregation on an I. scapularis gene product because `GO:0090331`
   and its parent `GO:0070527` platelet aggregation are constrained to
-  Vertebrata. The D7L1 review was not used as a precedent for this
-  anti-platelet call; the more general `GO:1900047` term records the
-  taxon-compatible anti-hemostatic host outcome. `GO:0035821` modulation of
-  process of another organism was also considered but not added, because
-  `GO:1900047` already captures the anti-hemostatic host outcome and Q4PMX3
-  itself has not been assayed.
+  Vertebrata. The Aegyptin review's QuickGO term-id comparator queries found
+  GO:1900047 rows on Aedes and Anopheles proteins, supporting GO:1900047 as
+  the taxon-compatible arthropod salivary anti-platelet term. The D7L1 review
+  was not used as a precedent for this anti-platelet call. `GO:0035821`
+  modulation of process of another organism was also considered but not added
+  because Q4PMX3 itself has not been assayed.
+
+- Q4PMX3 and Q4PMW1 were both cloned from I. scapularis salivary-gland cDNA
+  libraries in the same transcript-catalog study, but Q4PMX3 was cloned from
+  strain Is-all-306 and maps to EMBL DQ066000 while Q4PMW1 was cloned from
+  strain Is-all-979 and maps to EMBL DQ066012. This review uses the cautious
+  ISS action for the Q4PMW1-to-Q4PMX3 functional transfer until the two entries
+  can be resolved as separate same-species loci or strain alleles.
 
 - Q4PMX3 carries the UniProt `Toxin`, `Hemostasis impairing toxin` and
   `Platelet aggregation inhibiting toxin` keywords, but I did not add
