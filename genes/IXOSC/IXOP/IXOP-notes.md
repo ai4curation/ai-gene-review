@@ -10,7 +10,7 @@
 - The Falcon/perplexity deep-research recipe did not emit a provider research
   file in this environment because neither provider was available to the wrapper
   at run time. This pass therefore used the B7Q052 Swiss-Prot record and the
-  reviewed YY-39 comparator from `Q4PMW1`.
+  reviewed YY-39 donor record `Q4PMW1`.
 
 - B7Q052 has no direct linked functional publication in UniProt. Its
   anti-hemostatic function, salivary-gland tissue specificity, RGD motif and
@@ -22,10 +22,10 @@
   the reviewed Swiss-Prot record supports the same predicted function for the
   RGD-containing mature chain but no accessible paper directly assays B7Q052.
 
-- As in the YY-39 review, the host platelet process should not be recorded as
-  `GO:0090331` negative regulation of platelet aggregation on an I. scapularis
-  gene product. The more general `GO:1900047` term records the
-  taxon-compatible anti-hemostatic host outcome.
+- Following the Aedes Aegyptin and Anopheles D7 reviews, the host platelet
+  process should not be recorded as `GO:0090331` negative regulation of
+  platelet aggregation on an I. scapularis gene product. The more general
+  `GO:1900047` term records the taxon-compatible anti-hemostatic host outcome.
 
 - B7Q052 carries the UniProt `Toxin`, `Hemostasis impairing toxin` and
   `Platelet aggregation inhibiting toxin` keywords, but I did not add
