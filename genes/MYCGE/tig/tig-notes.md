@@ -109,7 +109,7 @@ Simulated tig disruption (data/deletionStrainSimulations.json): 6/6 strains grow
 own Figure 6B class of "decreasing growth due to diminishing protein content" fits:
 pre-existing folded proteins are diluted and no new protein matures.
 
-Measured tig disruption strain (data/singleGeneDeletions.csv in the same repository; the
+Measured tig disruption strain (data/singleGeneDeletions.xls in the same repository; the
 Karr lab growth measurements, 3 replicates, plate 56.1): mean doubling time 10.88 h (SD 1.78)
 vs wild type 9.03 h (SD 0.89, 9 replicates); normalised 1.20. So the strain is viable and
 grows about 20% slower than wild type. This is a mild fitness cost, as for E. coli/B.
