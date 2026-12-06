@@ -12,4 +12,4 @@ The PAINT GO:0007097/GO:0022008 rows reflect the conserved TACC role in centroso
 
 ## Bare protein-binding rows
 
-The CLTA and CKAP5 rows from PMID:21297582 are real interactions in the TACC3/ch-TOG/clathrin complex, and the EGFR row from PMID:27956147 may be a real secondary interaction. The row term, however, is only GO:0005515 protein binding. These and the high-throughput HuRI/BioPlex/cell-map rows are removed under the project protein-binding policy while the spindle complex itself is represented by location and process rows.
+The CLTA and CKAP5 rows from PMID:21297582 are real interactions in the TACC3/ch-TOG/clathrin complex, and the EGFR row from PMID:27956147 may be a real secondary interaction. The row term, however, is only GO:0005515 protein binding. These and the high-throughput HuRI/BioPlex/cell-map rows are removed under the project protein-binding policy while the spindle complex itself is represented by microtubule binding, the generic microtubule associated complex parent and location/process rows.
