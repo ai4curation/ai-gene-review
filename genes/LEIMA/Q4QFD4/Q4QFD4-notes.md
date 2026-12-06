@@ -43,15 +43,17 @@ activity` row:
 - `GO:0004867`, InterPro IEA: **ACCEPT**. The family mapping is biologically right for
   this protein and is backed by direct L. major ISP2 inhibition evidence from
   PMID:21098233 and PMID:31860690.
-- `GO:0042784`, GeneDB IMP to PMID:21098233: **ACCEPT**, with a GeneDB/TriTrypDB
-  source defect. The term is true at the broad level because purified L. major ISP2
-  directly inhibits MASP-1/MASP-2 and prevents lectin-pathway complement activation in
-  serum. The citation is the defect: Faria et al. 2011 is the macrophage
-  neutrophil-elastase/TLR4 study and does not assay host complement activation. A later
-  direct-assay row would likely use PMID:31860690 and perhaps the child
-  `GO:0141115 symbiont-mediated suppression of host complement activation by
-  inactivation of complement proteins`, but this old 2011 row cannot be `MODIFY`ed to
-  the child because the row's own evidence does not support the deeper term.
+- `GO:0042784`, GeneDB IMP to PMID:21098233: **MARK_AS_OVER_ANNOTATED**, with a
+  GeneDB/TriTrypDB source defect. Faria et al. 2011 is the macrophage
+  neutrophil-elastase/TLR4 study and does not assay host complement activation, so the
+  upstream row's term is wrong rather than merely linked to the wrong PMID. Nagy et al.
+  2019 make the MASP/complement claim biochemically plausible with purified ISP2, but
+  they do not show that native L. major ISP2 reaches host serum complement components
+  during infection. A future direct-assay row would need intact-parasite evidence and
+  might use the existing generic complement-suppression term, the child `GO:0141115
+  symbiont-mediated suppression of host complement activation by inactivation of
+  complement proteins`, or a new child for inhibition of lectin-pathway serine
+  proteases.
 
 ## PANTHER and IBA
 
@@ -65,8 +67,8 @@ because the PANTHER19.0 SQLite release is not present in this workspace.
 ## Open questions
 
 - Is L. major ISP2 physically exposed to serum MASP complexes in the parasite stage
-  relevant to mammalian entry, or is the MASP result primarily a biochemical capacity of
-  purified ISP2?
+  relevant to mammalian entry, or is the MASP/alternative-pathway result primarily a
+  biochemical capacity of purified ISP2?
 - Would GO prefer the existing generic complement-suppression term for MASP inhibition,
   the `GO:0141115` inactivation-of-complement-proteins child, or a new child describing
   suppression through inhibition of host complement lectin-pathway serine proteases?
