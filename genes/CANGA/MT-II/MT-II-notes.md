@@ -31,13 +31,16 @@ GOA.
 - `GO:0003674 molecular_function` ND: remove as stale because the same GOA file carries an
   older direct copper-binding annotation and the 1989 primary paper identifies that
   molecular function.
-- `GO:0071280 cellular response to copper ion`: accept. The MT-IIa/MT-IIb disruption series
-  assigns the high CuSO4 resistance of the amplified strain to MT-II copies.
+- `GO:0071280 cellular response to copper ion`: modify to `GO:1990880 cellular
+  detoxification of copper ion`. The MT-IIa/MT-IIb disruption series assigns the high
+  CuSO4 resistance of the amplified strain to MT-II copies, copper salts stimulate
+  production of MT-I/MT-II-like polypeptides, and the GO replacement is a GO:0071280
+  descendant.
 - `GO:0008150 biological_process` ND: remove as stale because the 1992 disruption paper
   demonstrates a protein-level role for MT-II genes in copper resistance.
 - `GO:0071292 cellular response to silver ion`: mark over-annotated. MT-II is
-  silver-inducible, but the cached evidence does not show direct silver binding by MT-II or
-  an MT-II silver-tolerance phenotype.
+  silver-inducible, but transcript induction alone does not show direct silver binding by
+  MT-II or an MT-II silver-tolerance phenotype.
 - `GO:0005575 cellular_component` ND: accept as a true direct-evidence gap. Searches of the
   cached MT-I/MT-II papers and the UniProt record found biochemical protein purification,
   sequencing, copper binding, RNA induction, and copper-resistance assays, but no direct

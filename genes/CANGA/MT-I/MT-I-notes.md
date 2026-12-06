@@ -27,11 +27,13 @@ fetched gene has no PANTHER family, and CANGA has no PAINT IBA rows in GOA.
 
 - `GO:0005507 copper ion binding`: accept. Purified MT-I contains abundant Cys-X-Cys motifs,
   shows Cu(I)-thiolate fluorescence, and binds about 11-12 copper(I) equivalents.
-- `GO:0071280 cellular response to copper ion`: accept. MT-I is copper inducible and the
-  residual CuSO4 resistance of an MT-II deletion strain is attributable to MT-I.
+- `GO:0071280 cellular response to copper ion`: modify to `GO:1990880 cellular
+  detoxification of copper ion`. MT-I is copper inducible, the residual CuSO4 resistance
+  of an MT-II deletion strain is attributable to MT-I, copper salts stimulate production of
+  MT-I/MT-II-like polypeptides, and the GO replacement is a GO:0071280 descendant.
 - `GO:0071292 cellular response to silver ion`: mark over-annotated. MT-I is
-  silver-inducible, but the cached abstract does not show direct silver binding by MT-I or an
-  MT-I silver-tolerance phenotype.
+  silver-inducible, but transcript induction alone does not show direct silver binding by
+  MT-I or an MT-I silver-tolerance phenotype.
 - `GO:0005575 cellular_component` ND: accept as a true direct-evidence gap. Searches of the
   cached MT-I/MT-II papers and the UniProt record found biochemical protein purification,
   sequencing, copper binding, RNA induction, and copper-resistance assays, but no direct
