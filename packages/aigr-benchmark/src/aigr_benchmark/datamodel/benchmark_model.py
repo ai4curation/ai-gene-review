@@ -205,6 +205,10 @@ class ItemFeatureEnum(str, Enum):
 class TargetSourceEnum(str, Enum):
     GOA_RELEASE = "GOA_RELEASE"
     AIGR_REVIEW = "AIGR_REVIEW"
+    BASELINE_CONTROL = "BASELINE_CONTROL"
+    """
+    A positive control drawn from a baseline-release experimental row.
+    """
 
 
 class KnowledgeCategoryEnum(str, Enum):
@@ -405,6 +409,7 @@ class BenchmarkSpec(ConfiguredBaseModel):
     description: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['BenchmarkSpec',
                        'EvaluationCondition',
                        'Predictor',
+                       'PositiveControl',
                        'Benchmark',
                        'Stratum']} })
     taxon: Taxon = Field(default=..., json_schema_extra = { "linkml_meta": {'domain_of': ['BenchmarkSpec', 'BenchmarkItem']} })
@@ -421,6 +426,7 @@ class BenchmarkSpec(ConfiguredBaseModel):
     dev_fraction: Optional[float] = Field(default=None, description="""Fraction of items assigned to the DEV split (seeded); the rest are TEST.""", json_schema_extra = { "linkml_meta": {'domain_of': ['BenchmarkSpec']} })
     seed: Optional[int] = Field(default=None, description="""Random seed for sampling and split assignment.""", json_schema_extra = { "linkml_meta": {'domain_of': ['BenchmarkSpec']} })
     features: Optional[list[FeatureQuota]] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['BenchmarkSpec', 'BenchmarkItem']} })
+    positive_controls: Optional[list[PositiveControl]] = Field(default=None, description="""Positive targets known at baseline by design, for example an active family member paired with a NOT target on a pseudoenzyme, so that answering no to every catalytic claim scores badly. Each must have a baseline experimental row for the term or a descendant; novelty is not required of them.""", json_schema_extra = { "linkml_meta": {'domain_of': ['BenchmarkSpec']} })
     mode: Optional[BuildModeEnum] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['BenchmarkSpec']} })
     near_duplicate_threshold: Optional[float] = Field(default=None, description="""Lin similarity at or above which a target counts as a near-duplicate of a baseline term.""", json_schema_extra = { "linkml_meta": {'domain_of': ['BenchmarkSpec']} })
     min_reference_date: Optional[date] = Field(default=None, description="""Optional. Keep only targets whose PubMed reference was published on or after this date (targets with non-PMID references are dropped).""", json_schema_extra = { "linkml_meta": {'domain_of': ['BenchmarkSpec', 'FeatureQuota']} })
@@ -471,6 +477,7 @@ class EvaluationCondition(ConfiguredBaseModel):
     description: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['BenchmarkSpec',
                        'EvaluationCondition',
                        'Predictor',
+                       'PositiveControl',
                        'Benchmark',
                        'Stratum']} })
 
@@ -489,8 +496,44 @@ class Predictor(ConfiguredBaseModel):
     description: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['BenchmarkSpec',
                        'EvaluationCondition',
                        'Predictor',
+                       'PositiveControl',
                        'Benchmark',
                        'Stratum']} })
+
+
+class PositiveControl(ConfiguredBaseModel):
+    """
+    A protein and term to include as a known positive target.
+    """
+    linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://w3id.org/ai4curation/ai-gene-review/benchmark'})
+
+    protein: str = Field(default=..., description="""UniProtKB CURIE of the protein.""", json_schema_extra = { "linkml_meta": {'domain_of': ['PositiveControl', 'BenchmarkItem', 'Claim']} })
+    term: str = Field(default=..., json_schema_extra = { "linkml_meta": {'domain_of': ['PositiveControl',
+                       'TargetAnnotation',
+                       'TermMatch',
+                       'DecoyTerm',
+                       'Claim',
+                       'Prediction']} })
+    paired_with: Optional[str] = Field(default=None, description="""UniProtKB CURIE of the item this control is paired with, typically a NOT target on an inactive homolog.""", json_schema_extra = { "linkml_meta": {'domain_of': ['PositiveControl', 'TargetAnnotation']} })
+    description: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['BenchmarkSpec',
+                       'EvaluationCondition',
+                       'Predictor',
+                       'PositiveControl',
+                       'Benchmark',
+                       'Stratum']} })
+
+    @field_validator('term')
+    def pattern_term(cls, v):
+        pattern=re.compile(r"^GO:\d{7}$")
+        if isinstance(v, list):
+            for element in v:
+                if isinstance(element, str) and not pattern.match(element):
+                    err_msg = f"Invalid term format: {element}"
+                    raise ValueError(err_msg)
+        elif isinstance(v, str) and not pattern.match(v):
+            err_msg = f"Invalid term format: {v}"
+            raise ValueError(err_msg)
+        return v
 
 
 class FeatureQuota(ConfiguredBaseModel):
@@ -548,6 +591,7 @@ class Benchmark(ConfiguredBaseModel):
     description: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['BenchmarkSpec',
                        'EvaluationCondition',
                        'Predictor',
+                       'PositiveControl',
                        'Benchmark',
                        'Stratum']} })
     created: date = Field(default=..., json_schema_extra = { "linkml_meta": {'domain_of': ['Benchmark']} })
@@ -582,7 +626,7 @@ class BenchmarkItem(ConfiguredBaseModel):
                        'BenchmarkItem',
                        'Term',
                        'Claim']} })
-    protein: str = Field(default=..., json_schema_extra = { "linkml_meta": {'domain_of': ['BenchmarkItem', 'Claim']} })
+    protein: str = Field(default=..., json_schema_extra = { "linkml_meta": {'domain_of': ['PositiveControl', 'BenchmarkItem', 'Claim']} })
     gene_symbol: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['BenchmarkItem']} })
     protein_name: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['BenchmarkItem']} })
     entry_name: Optional[str] = Field(default=None, description="""UniProtKB entry name (mnemonic), used in the FASTA header.""", json_schema_extra = { "linkml_meta": {'domain_of': ['BenchmarkItem']} })
@@ -642,7 +686,8 @@ class TargetAnnotation(ConfiguredBaseModel):
     """
     linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://w3id.org/ai4curation/ai-gene-review/benchmark'})
 
-    term: Term = Field(default=..., json_schema_extra = { "linkml_meta": {'domain_of': ['TargetAnnotation',
+    term: Term = Field(default=..., json_schema_extra = { "linkml_meta": {'domain_of': ['PositiveControl',
+                       'TargetAnnotation',
                        'TermMatch',
                        'DecoyTerm',
                        'Claim',
@@ -661,6 +706,8 @@ class TargetAnnotation(ConfiguredBaseModel):
                        'TargetAnnotation',
                        'ItemLiterature',
                        'ModelExposure']} })
+    control: Optional[bool] = Field(default=None, description="""A positive control from the spec's positive_controls: known at baseline by design, so novelty is not required.""", json_schema_extra = { "linkml_meta": {'domain_of': ['TargetAnnotation']} })
+    paired_with: Optional[str] = Field(default=None, description="""For a control, the item it is paired with.""", json_schema_extra = { "linkml_meta": {'domain_of': ['PositiveControl', 'TargetAnnotation']} })
     review_action: Optional[str] = Field(default=None, description="""Action an ai-gene-review review gave this annotation, when one exists.""", json_schema_extra = { "linkml_meta": {'domain_of': ['TargetAnnotation']} })
     review_file: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['TargetAnnotation']} })
     prior_knowledge: Optional[TargetPriorKnowledge] = Field(default=None, description="""What was knowable about this target before the cutoff, measured separately on each route (the protein's experimental annotations, predictions, homologs, literature, UniProt text). Replaces the single CAFA knowledge label.""", json_schema_extra = { "linkml_meta": {'domain_of': ['BenchmarkItem', 'TargetAnnotation']} })
@@ -715,7 +762,8 @@ class TermMatch(ConfiguredBaseModel):
     linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://w3id.org/ai4curation/ai-gene-review/benchmark'})
 
     relation: TermRelationEnum = Field(default=..., json_schema_extra = { "linkml_meta": {'domain_of': ['TermMatch']} })
-    term: Optional[Term] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['TargetAnnotation',
+    term: Optional[Term] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['PositiveControl',
+                       'TargetAnnotation',
                        'TermMatch',
                        'DecoyTerm',
                        'Claim',
@@ -920,6 +968,7 @@ class Stratum(ConfiguredBaseModel):
     description: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['BenchmarkSpec',
                        'EvaluationCondition',
                        'Predictor',
+                       'PositiveControl',
                        'Benchmark',
                        'Stratum']} })
     conditions: list[StratumCondition] = Field(default=..., json_schema_extra = { "linkml_meta": {'domain_of': ['BenchmarkSpec', 'Stratum']} })
@@ -949,7 +998,8 @@ class DecoyTerm(ConfiguredBaseModel):
     """
     linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://w3id.org/ai4curation/ai-gene-review/benchmark'})
 
-    term: Term = Field(default=..., json_schema_extra = { "linkml_meta": {'domain_of': ['TargetAnnotation',
+    term: Term = Field(default=..., json_schema_extra = { "linkml_meta": {'domain_of': ['PositiveControl',
+                       'TargetAnnotation',
                        'TermMatch',
                        'DecoyTerm',
                        'Claim',
@@ -1070,9 +1120,10 @@ class Claim(ConfiguredBaseModel):
                        'Prediction',
                        'ConditionScore',
                        'AgentFinding']} })
-    protein: str = Field(default=..., description="""UniProtKB CURIE.""", json_schema_extra = { "linkml_meta": {'domain_of': ['BenchmarkItem', 'Claim']} })
+    protein: str = Field(default=..., description="""UniProtKB CURIE.""", json_schema_extra = { "linkml_meta": {'domain_of': ['PositiveControl', 'BenchmarkItem', 'Claim']} })
     sequence_id: str = Field(default=..., description="""Id of the item's record in the exported FASTA.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Claim']} })
-    term: Term = Field(default=..., json_schema_extra = { "linkml_meta": {'domain_of': ['TargetAnnotation',
+    term: Term = Field(default=..., json_schema_extra = { "linkml_meta": {'domain_of': ['PositiveControl',
+                       'TargetAnnotation',
                        'TermMatch',
                        'DecoyTerm',
                        'Claim',
@@ -1115,7 +1166,8 @@ class Prediction(ConfiguredBaseModel):
                        'ConditionScore',
                        'AgentFinding']} })
     claim_id: Optional[str] = Field(default=None, description="""Id of the Claim answered; optional when term is given.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Prediction']} })
-    term: Optional[str] = Field(default=None, description="""GO term id the prediction is about; optional when claim_id is given.""", json_schema_extra = { "linkml_meta": {'domain_of': ['TargetAnnotation',
+    term: Optional[str] = Field(default=None, description="""GO term id the prediction is about; optional when claim_id is given.""", json_schema_extra = { "linkml_meta": {'domain_of': ['PositiveControl',
+                       'TargetAnnotation',
                        'TermMatch',
                        'DecoyTerm',
                        'Claim',
@@ -1249,6 +1301,7 @@ class AgentFinding(ConfiguredBaseModel):
 BenchmarkSpec.model_rebuild()
 EvaluationCondition.model_rebuild()
 Predictor.model_rebuild()
+PositiveControl.model_rebuild()
 FeatureQuota.model_rebuild()
 Taxon.model_rebuild()
 Benchmark.model_rebuild()
