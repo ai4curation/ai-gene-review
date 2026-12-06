@@ -27,6 +27,28 @@ melanosome assay. The UniProt GOA row still carries a melanosome IEA from
 UniProtKB-SubCell:SL-0161, but current curated text only supports myelin/cell
 membrane, cell cortex and mitochondrial pools.
 
+## 2026-12-06 review follow-up
+
+The 2026-12-06 follow-up incorporated PMID:32128616 as human genetic support
+for CNP's myelin role. The cache is abstract-only, so the review only quotes
+the PubMed abstract: biallelic CNP loss in an Omani family caused severe
+neuroregression and white-matter loss, supporting a human counterpart of the
+conserved mouse myelin-maintenance phenotype.
+
+PMID:38167610 and UniProt's CC:CAUTION also change the mitochondrial reading.
+The 2024 HIV-1 study showed that overexpressed human Flag-CNP2 can be detected
+at mitochondria, so the root mitochondrion row is acceptable, but its CNP2 N20aa
+experiments argue against a simple rat-to-human transfer of a mitochondrial
+transit peptide and UniProt explicitly says the human isoform-specific
+mitochondrial localization is not confirmed. The exact human CNP2 mitochondrial
+subcompartment therefore remains unresolved.
+
+PMID:38167610 supports an isoform-specific CNP1 HIV-1 assembly phenotype and
+PMID:38117830 supports a mitochondrion-targeted CNP SARS-CoV-2 phenotype in
+overexpression assays. GOA has no host-antiviral CNP row. Rather than add a
+late viral assembly process row in this corrective pass, the review records an
+expert question asking how to represent the isoform-specific infection contexts.
+
 No production GO-CAM in `gocams/index.tsv` contains UniProtKB:P09543, and
 PTHR10156 has only one reviewed human member. CNP has isoform-specific
 locations, but there is no multi-protein biological module to review in this
