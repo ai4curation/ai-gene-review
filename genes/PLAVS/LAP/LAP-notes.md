@@ -32,8 +32,10 @@ quotes only the abstract from that paper.
 - `GO:0070573` metallodipeptidase activity: keep as non-core. The Cys-Gly
   activity is real and Mn(2+)-dependent in vitro, but its Plasmodium
   glutathione-breakdown role remains postulated rather than directly tested.
-- `GO:0005737` cytoplasm: add a sibling cytosol row and mark both broad
-  cytoplasm rows too general under the eukaryotic cytoplasm policy.
+- `GO:0005737` cytoplasm: modify the PMID:19931315 EXP row to `GO:0005829`
+  cytosol because that row's own abstract-level evidence says PvLAP is
+  cytosolic; mark only the propagated cytoplasm row too general because its
+  electronic evidence stops at broad cytoplasm.
 - `GO:0008233` peptidase activity and `GO:0046872` metal ion binding: mark both
   true but too general beside the metalloaminopeptidase and metal-specific rows.
 - `GO:0006508` proteolysis, `GO:0043171` peptide catabolic process,
