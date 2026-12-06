@@ -18,6 +18,7 @@ from typing import Any, Iterable
 import yaml
 
 from ai_gene_review.validation.goa_support import validate_goa_support
+from ai_gene_review.validation.lrv_upgrade_baseline import baseline_note, baselined_cause
 from ai_gene_review.validation.supporting_text import build_supporting_text_validator
 from ai_gene_review.validation.validation_report import ValidationReport, ValidationSeverity
 
@@ -180,8 +181,19 @@ def validate_prediction_evidence(
                 matched = validator.validate(quote, canonical_reference_id(ref_id)).is_valid
             else:
                 matched = False
+            cause = (
+                None if matched or ref_id.startswith("file:")
+                else baselined_cause(f"{support_path}.supporting_text", ref_id, quote)
+            )
             if matched:
                 report.metadata["verified_quotes"] += 1
+            elif cause is not None:
+                # Listed in the linkml-reference-validator 0.9 upgrade baseline (shrink-only).
+                report.add_issue(
+                    ValidationSeverity.WARNING,
+                    f"Supporting text does not match source: {ref_id}{baseline_note(cause)}",
+                    path=support_path,
+                )
             else:
                 error(f"Supporting text does not match source: {ref_id}", support_path)
     validate_goa_support(data, report, path, root)
