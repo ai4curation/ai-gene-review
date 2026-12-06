@@ -29,8 +29,6 @@ left `UNDECIDED`, and bare `GO:0005515` protein-binding rows were removed under
 the generic protein-binding policy.
 
 `just paint-losses human HNRNPU` reported no IRD or IKR loss on the HNRNPU
-lineage. The one problematic PAINT placement is `GO:1990841`
-promoter-specific chromatin binding at PTN002644654: the human evidence
-supports RNA/chromatin/SAR binding, while the PAINT seed is murine Hnrnpu
-promoter occupancy, so those rows were marked over-propagated rather than used
-as HNRNPU core function.
+lineage. `GO:1990841` promoter-specific chromatin binding at PTN002644654 was
+retained as a non-core PAINT transfer: the Oct4-promoter seed is rodent, but
+human SAF-A rescues the mouse knockdown phenotype.
