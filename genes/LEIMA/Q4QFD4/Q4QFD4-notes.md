@@ -46,14 +46,19 @@ activity` row:
 - `GO:0042784`, GeneDB IMP to PMID:21098233: **MARK_AS_OVER_ANNOTATED**, with a
   GeneDB/TriTrypDB source defect. Faria et al. 2011 is the macrophage
   neutrophil-elastase/TLR4 study and does not assay host complement activation, so the
-  upstream row's term is wrong rather than merely linked to the wrong PMID. Nagy et al.
-  2019 make the MASP/complement claim biochemically plausible with purified ISP2, but
-  they do not show that native L. major ISP2 reaches host serum complement components
-  during infection. A future direct-assay row would need intact-parasite evidence and
-  might use the existing generic complement-suppression term, the child `GO:0141115
+  upstream row's term should be moved to the supported TLR4-suppression term rather
+  than merely linked to the wrong PMID or deleted outright. Nagy et al. 2019 make the
+  MASP/complement claim biochemically plausible with purified ISP2, but they do not
+  show that native L. major ISP2 reaches host serum complement components during
+  infection. A future direct-assay row would need intact-parasite evidence and might
+  use the existing generic complement-suppression term, the child `GO:0141115
   symbiont-mediated suppression of host complement activation by inactivation of
   complement proteins`, or a new child for inhibition of lectin-pathway serine
   proteases.
+- `GO:0039722`, PMID:21098233: **NEW**. Faria et al. show that ISP2 suppresses an
+  NE-dependent route to macrophage TLR4 activation. Although their mutant deletes both
+  `isp2` and `isp3`, recombinant ISP2 rescue and undetectable ISP3 protein support
+  attributing the pathway-suppression effect to ISP2.
 
 ## PANTHER and IBA
 

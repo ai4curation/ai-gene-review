@@ -42,11 +42,12 @@ intact-parasite evidence.
 - The InterPro `GO_REF:0000002` row to `GO:0004867 serine-type endopeptidase inhibitor
   activity` is correct for ISP2 and supported by direct L. major evidence.
 - The GeneDB row to `GO:0042784 symbiont-mediated suppression of host complement
-  activation` overstates the existing organism-level evidence. Its PMID:21098233
-  reference is wrong for the complement claim because the 2011 paper tested neutrophil
-  elastase, TLR4, ROS and macrophage survival. The 2019 complement assays are purified
-  ISP2 and diluted-serum experiments that do not show where native ISP2 sits or whether
-  intact L. major uses ISP2 to suppress host complement.
+  activation` overstates the existing organism-level evidence. The 2011 PMID:21098233
+  paper tested neutrophil elastase, TLR4, ROS and macrophage survival, so it supports a
+  new `GO:0039722 symbiont-mediated suppression of host toll-like receptor signaling
+  pathway` row for ISP2 and upstream re-pointing of the GeneDB term. The 2019 complement
+  assays are purified ISP2 and diluted-serum experiments that do not show where native
+  ISP2 sits or whether intact L. major uses ISP2 to suppress host complement.
 - PANTHER `PTHR35890` has a PAINT IBD to `GO:0004867` only within Gammaproteobacteria,
   so the lack of a Q4QFD4 IBA row is not a missing propagation from a family-wide
   ecotin node.
