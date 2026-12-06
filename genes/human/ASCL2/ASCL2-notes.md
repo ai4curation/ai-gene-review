@@ -18,7 +18,10 @@ support the existing experimental rows.
   mobility-shift assay, and that Hash-2 overexpression markedly decreases PACE4
   expression. The same abstract also reports that low oxygen decreases Hash-2
   and increases PACE4 in BeWo cells; that supports oxygen-dependent regulation
-  of ASCL2 abundance, not ASCL2 itself acting in the response to hypoxia.
+  of ASCL2 abundance, not ASCL2 itself acting in the response to hypoxia. Its
+  final rat-placenta sentence places rat Mash-2 RNA in the spongiotrophoblast
+  layer, supporting a reference/term query for the human UniProt
+  spongiotrophoblast-layer row.
 - PMID:12917334 is an abstract-only cache. Jiang and Mendelson report that
   Mash-2/ASCL2 overexpression prevents syncytiotrophoblast differentiation and
   CYP19 expression in human trophoblasts, but the abstract says Mash-2 did not
@@ -59,8 +62,11 @@ are mixed:
   as non-core rather than requesting a prune.
 - Neuron differentiation and sensory organ development are ASCL1/proneural
   outputs. The reviewed human ASCL2 member is a trophoblast/T follicular helper
-  bHLH factor; those two rows are marked over-propagated for ASCL2, and the
-  family review requests an ADD_IRD at the Eutherian ASCL2 node PTN000358356.
+  bHLH factor; the rat Ascl2 GO:0050767 seed and human neural expression data
+  leave regulation of neurogenesis plausible, but they do not establish direct
+  sensory-organ or neuron-differentiation output. Those two rows are marked
+  over-propagated for ASCL2, and the family review requests an ADD_IRD at the
+  Eutherian ASCL2 node PTN000358356.
 
 No human ASCL2 production GO-CAM appears in `gocams/index.tsv`, and the family
 does not form a multi-protein module that merits a reusable module review.
