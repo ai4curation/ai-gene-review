@@ -9,3 +9,5 @@
 - Liu et al. identified heterozygous human TBX2 variants in a multisystem cardiovascular/skeletal developmental disorder and showed reduced transcriptional repressor activity and lower TBX2 protein levels for the variants [PMID:29726930].
 
 The core molecular function is T-box, Pol II, cis-regulatory DNA binding coupled to transcriptional repression. The human cancer-cell EMT and ADAM10 data are good direct evidence for promoter binding/repression, while many Ensembl and ARBA rows are broad mouse transfers that reach beyond the direct human evidence.
+
+- The broad GO:0001708 IBA on PANTHER:PTN000137774 stays UNDECIDED because this worktree lacks `.cache/panther_release/PANTHER19.0.sqlite`, so `just phylo human TBX2` could not inspect whether TBX2 falls inside the PAINT cell-fate-specification seed clade.
