@@ -11,6 +11,10 @@
   localization in rings and young trophozoites, a mature trophozoite parasite
   pool, microneme localization in merozoites and secretion of active PfCK1 into
   culture supernatants.
+- `PMID:22188458` is full text in the local cache and supports a specific
+  recombinant pull-down interaction between PfCK1 and PfRab5B. I used it only
+  as a trafficking lead because the paper does not show that Rab5B controls
+  PfCK1 export.
 - `PMID:32356940` is abstract-only in the local cache. Only the abstract was
   used; it supports host GAPVD1 and SNX22 co-purification with PfCK1 and a
   trafficking hypothesis, but not a more specific molecular function.
@@ -27,12 +31,17 @@
   branches of PfCK1's curated EC 2.7.11.1 kinase reaction.
 - Removed both `GO:0005515` rows under the bare protein-binding policy. The
   RON3, CK2alpha, NAPL, GAPVD1 and SNX22 interactions are not treated as false;
-  they are candidate substrate or trafficking leads that do not by themselves
-  define a more specific PfCK1 molecular function.
-- Kept `GO:0005576`, `GO:0020009` and `GO:0044228` from direct experiments and
-  their UniProtKB-SubCell propagated rows. Kept the two `GO:0005737` cytoplasm
-  rows as non-core because cytoplasm is a broad eukaryotic location and should
-  not be a core PfCK1 location.
+  they are candidate substrate or trafficking leads that do not define one
+  shared, more specific PfCK1 molecular function. I considered `GO:0019901`
+  protein kinase binding for the first row, but only the CK2alpha partner is a
+  kinase.
+- Kept `GO:0005576` extracellular region on the direct secretion row because
+  GO's former extracellular-space child, `GO:0005615`, is now obsolete as
+  equivalent to `GO:0005576`. Kept `GO:0020009` and `GO:0044228` from direct
+  experiments and their UniProtKB-SubCell propagated rows. Kept the two
+  `GO:0005737` cytoplasm rows as non-core because GO does not place microneme
+  under cytoplasm and the trophozoite cytoplasmic pool is secondary to the
+  assayed secreted active pool.
 - Kept `GO:0005524` ATP binding as non-core: ATP is a real kinase substrate and
   Lys38 is an ATP-binding residue required for activity, but the binding term is
   a generic substrate-recognition property.
