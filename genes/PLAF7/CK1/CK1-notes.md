@@ -45,7 +45,9 @@
   `GO:0005737` cytoplasm rows as non-core because the trophozoite cytoplasmic
   pool is secondary to the assayed secreted active pool.
 - Checked the current QuickGO `is_a`/`part_of` ancestors for `GO:0020009`
-  microneme. The returned IDs were `GO:0005575`, `GO:0005622`, `GO:0020007`,
+  microneme on 2026-12-06 with
+  `https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO%3A0020009/ancestors?relations=is_a%2Cpart_of`.
+  The returned IDs were `GO:0005575`, `GO:0005622`, `GO:0020007`,
   `GO:0020009`, `GO:0043226`, `GO:0043227`, `GO:0043229`, `GO:0043231`,
   `GO:0045177` and `GO:0110165`; `GO:0005737` cytoplasm was absent, so the
   accepted microneme rows do not make the separate mature-trophozoite cytoplasm
