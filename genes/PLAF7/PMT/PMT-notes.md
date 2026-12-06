@@ -18,7 +18,9 @@ colocalization with a Rab6 Golgi marker.
 `PMID:24145416` is also abstract-only locally. Its abstract shows that parasites
 lacking PMT do not make mature gametocytes or transmit to mosquitoes, supporting
 the in-vivo importance of the PMT-dependent phosphatidylcholine route but not a
-new direct developmental GO annotation on the PMT enzyme itself.
+new direct developmental GO annotation on the PMT enzyme itself. UniProt also
+cites this paper for Golgi-membrane and cytoplasm statements, which underlie the
+SubCell IEA rows; those localization data are not visible in the cached abstract.
 
 ## Annotation decisions
 
