@@ -20,3 +20,7 @@
   against neurons and cloned host channels rather than ISTX loss of function
   during tick feeding. I therefore did not add a biological-process term for
   regulation of host sensory signaling.
+- I did not add `GO:0090729` toxin activity from the toxin-related UniProt
+  keywords. Rong et al. frame ISTX-I as a salivary analgesic that may dampen
+  host sensory signaling at a tick feeding site, not as a prey-incapacitating
+  toxin or a pathogenesis effector.
