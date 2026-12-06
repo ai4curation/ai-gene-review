@@ -47,3 +47,39 @@ Three retained HuRI records support human GSDME–TIFA association in yeast two-
 Following the standing ClinGen project instruction, the supported generic-binding row is retained as KEEP_AS_NON_CORE. No evidence-backed specific replacement has been established.
 
 Direct schema, ontology-term, reference, strict GOA and history checks passed. Five excerpts and 29 titles passed reference validation. Status remains DRAFT with three advisories: the binding-policy exception and the two pre-existing membrane/location advisories. HTML was regenerated.
+
+## Weekly compliance pass — 2026-12-04
+
+Scope was evidence completeness, not re-adjudication. No existing action was
+changed. Every annotation now carries a `review.summary`; the twelve
+experimental and Reactome TAS rows that had no verbatim literature behind them
+now cite one, and nine references carry `findings`.
+
+One annotation was added. GOA records GSDME's lytic-death terms but no cytokine
+term, even though the pore performs the release step itself. In human THP-1
+macrophages, CRISPR deletion of endogenous GSDME reduces IL-1β efflux and
+propidium-iodide influx after NLRP3 and NLRC4 inflammasome stimulation without
+producing full lysis, and the GSDMD/GSDME double knockout lowers mature IL-1β
+beyond either single knockout [PMID:33852854 "Thus, endogenous THP-1 GSDME is
+able to support movement of small ions and IL-1β across intact cell membrane
+with limited actual cellular lysis."; "The double gasdermin knockout further
+diminished cleaved IL-1β in both compartments, suggesting parallel instead of
+redundant pathways for IL-1β activation."].
+
+The comparator check runs the right way here. GSDMD, the same-role pore-forming
+gasdermin, already carries GO:0032731 by ISS and IEA (QuickGO, UniProtKB:P57764)
+while GSDME carries neither it nor any other cytokine term, so the absence is a
+gap rather than a convention. GO:0032611, the parent, defines production as the
+appearance of the cytokine due to biosynthesis *or secretion*, so a conduit does
+part of the work the term names. Positive regulation rather than the bare
+production term: GSDME is not the source of the cytokine, and acts on the rate
+and extent of its appearance outside the cell.
+
+Five rows still have no literature quote, and each is a genuine absence rather
+than an omission: the HuRI dataset paper (PMID:32296183) does not name GSDME or
+TIFA in its cached text; the HPA cytosol row cites a GO_REF with no publication;
+and the PIP2-binding, plasma-membrane IDA and cardiolipin rows all rest on
+PMID:28459430, whose cached record is abstract-only and states only that the
+fragment "perforates membranes". Thirty-four references still lack `findings`;
+these are sequence-deposit, proteomics and GO_REF entries with no
+GSDME-specific statement worth recording.
