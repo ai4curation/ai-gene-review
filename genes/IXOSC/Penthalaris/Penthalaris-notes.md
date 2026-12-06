@@ -23,11 +23,17 @@
   showed potent inhibition of host tissue factor/FVIIa-driven factor X
   activation, dependence on factor X or factor Xa as a scaffold, and blockade
   of cell-surface factor Xa generation in one tissue-factor setting. This
-  directly supports anti-hemostatic activity; following the sibling Aegyptin,
-  YY-39 and IXOL taxon-constraint checks, this review uses `GO:1900047`
-  negative regulation of hemostasis rather than the more specific
-  vertebrate-restricted blood-coagulation regulation terms for an I. scapularis
-  gene product.
+  directly supports anti-hemostatic activity. Because sibling reviews recorded
+  Vertebrata constraints on platelet-aggregation terms, while this review did
+  not check whether the blood-coagulation regulation terms carry the same
+  constraint, this review uses the broader taxon-compatible `GO:1900047`
+  negative regulation of hemostasis term used by GOA and local VectorBase
+  reviews for arthropod salivary anti-hemostatics.
+
+- I did not also add `GO:0035821` modulation of process of another organism:
+  `GO:1900047` already captures the direct host hemostasis process, and the
+  inter-organism fallback can wait for GO consensus on how to handle vector
+  salivary anticoagulants.
 
 - I kept `GO:0004867` serine-type endopeptidase inhibitor activity rather than
   proposing a more specific existing molecular-function term. Penthalaris binds
