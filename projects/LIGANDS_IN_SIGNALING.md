@@ -734,10 +734,11 @@ validators.
    ligands annotated only with receptor-specific binding terms; PomBase's pheromone convention
    (ligand and receptor as regulators of the MAPK cascade) and budding yeast pheromones missing
    from the pathway; optionally Hedgehog/Patched on #14275.
-5. **VEGFA review inconsistency, unresolved:** it REMOVEs *cellular response to vascular
-   endothelial growth factor stimulus* ("VEGFA is the ligand, not the responder") while ACCEPTing
-   *vascular endothelial growth factor signaling pathway*, which is part_of that response.
-   Decide alongside #15477; no edit was made.
+5. **Ligands and *cellular response to* terms (GO question, #15477):** the VEGFA review once
+   REMOVEd *cellular response to vascular endothelial growth factor stimulus* while ACCEPTing
+   *vascular endothelial growth factor signaling pathway*, which is part_of it. Batch 4 (#7720)
+   resolved the inconsistency: both rows are now KEEP_AS_NON_CORE. Still open is whether GO wants
+   a ligand to carry the receptor-side *cellular response to* term at all; decide alongside #15477.
 6. Check the fly over-annotation (O) calls against data before acting on them.
 7. **Decision 4 is applied unevenly.** EDN2, CCL19, CCL21, APOA1, PNOC, DLL4, JAG1 (#7542)
    and the VEGF family (#7720) MODIFY receptor-binding MF rows to the ligand activity; EDN1 and
