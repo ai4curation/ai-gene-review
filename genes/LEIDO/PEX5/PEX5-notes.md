@@ -26,14 +26,16 @@ faithfully follows its glycosome-matrix statement, and PEX5-family receptors
 enter the matrix transiently during the import cycle, but the direct
 experiment only resolves LdPEX5 as predominantly cytosolic with a
 glycosome-associated pool. The core review therefore names cytosol and
-peroxisomal membrane, not glycosome lumen.
+glycosome membrane, not glycosome lumen.
 
 ## PANTHER and PAINT
 
 UniProt places A0A3S7X906 in PEX5 family `PTHR10130:SF0`. The cached PAINT
-slice has `GO:0000268`, `GO:0005778`, `GO:0005829` and `GO:0016560` IBDs at
-the PEX5-family Eukaryota node `PTN000014838`; GOA has corresponding
-TreeGrafter or UniProt IEA rows for L. donovani, but no GO-Central IBA rows
-because L. donovani is not currently receiving PAINT IBA in this project. The
-review records that as a candidate PAINT/GOA coverage request rather than a
-biological propagation defect.
+slice has `GO:0000268`, `GO:0030674`, `GO:0005778`, `GO:0005829`,
+`GO:0016560` and `GO:0016561` IBDs at the PEX5-family Eukaryota node
+`PTN000014838`. GOA has corresponding direct, TreeGrafter, ARBA or UniProt IEA
+rows for four of those terms but no GO-Central IBA rows because L. donovani is
+not currently receiving PAINT IBA in this project; `GO:0030674` and
+`GO:0016561` are larger coverage gaps because no L. donovani GOA row covers
+either term at all. The review records that as a candidate PAINT/GOA coverage
+request rather than a biological propagation defect.
