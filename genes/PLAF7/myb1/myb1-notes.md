@@ -7,35 +7,37 @@ curates it as a transcriptional activator that binds Myb regulatory elements and
 directly regulates erythrocytic-cycle genes involved in cell-cycle regulation
 and progression.
 
-`just fetch-gene` found 11 current GOA rows and fetched only two GOA-cited
-PMIDs. Both PMID caches are abstract-only, and the `PMID:15500927` cache has no
-abstract text beyond citation metadata. The later Gissot et al. abstract
-summarizes that Boschet et al. had shown PfMyb1 in nuclear extracts with DNA
-binding activity and specific binding to Myb regulatory elements. Gissot et al.
-then reduced pfmyb1 transcript and protein with long dsRNA, observed 40 percent
-growth inhibition and mortality during the trophozoite-to-schizont transition,
-found differentially expressed transcripts on a thematic array, and used ChIP
-to detect PfMyb1 bound to several promoters in parasite nuclei.
+`just fetch-gene` found 12 current GOA rows, collapsed to 11 reviewable
+annotation tuples, and fetched only two GOA-cited PMIDs. Both PMID caches are
+abstract-only, and the `PMID:15500927` cache has no abstract text beyond
+citation metadata. The later Gissot et al. abstract summarizes that Boschet et
+al. had shown PfMyb1 in nuclear extracts with DNA binding activity and specific
+binding to Myb regulatory elements. Gissot et al. then reduced pfmyb1 transcript
+and protein with long dsRNA, observed 40 percent growth inhibition and mortality
+during the trophozoite-to-schizont transition, found differentially expressed
+transcripts on a thematic array, and used ChIP to detect PfMyb1 bound to several
+promoters in parasite nuclei.
 
 ## Annotation decisions
 
 | Term | Decision | Notes |
 | --- | --- | --- |
-| `GO:0003700 DNA-binding transcription factor activity` | `ACCEPT` | Core molecular function; supported by the Boschet et al. EMSA work as summarized in the 2005 abstract and curated by UniProt. |
+| `GO:0003700 DNA-binding transcription factor activity` | `ACCEPT` | Core molecular function; supported by the Boschet et al. EMSA work as summarized in the 2005 abstract and curated by UniProt; left at the general DNA-templated transcription-factor term because the cached Plasmodium evidence does not name RNA polymerase II. |
 | `GO:0005634 nucleus` | `ACCEPT` | Core location; PfMyb1 was assayed from nuclear extracts and by ChIP in parasite nuclei. |
 | `GO:0006355 regulation of DNA-templated transcription` | `TOO_GENERAL` | True but less informative than the positive-regulation descendant already asserted for PfMyb1. |
 | `GO:0007346 regulation of mitotic cell cycle` | `ACCEPT` | The 2005 knockdown and microarray data connect PfMyb1 to trophozoite-to-schizont progression and cell-cycle-gene regulation. |
-| `GO:0045893 positive regulation of DNA-templated transcription` | `ACCEPT` | UniProt curates PfMyb1 as a transcriptional activator, and the 2005 ChIP/knockdown work supports direct regulation of target promoters. |
+| `GO:0045893 positive regulation of DNA-templated transcription` | `ACCEPT` | UniProt curates PfMyb1 as a transcriptional activator, and the 2005 ChIP/knockdown work supports direct regulation of target promoters without resolving the activity to a polymerase II-specific descendant. |
 
 ## PANTHER and PAINT note
 
 The current PLAF7 QuickGO snapshot has no IBA rows for myb1 even though UniProt
-places the entry in the broad `PTHR46621` Myb-like DNA-binding family. `just
+places the entry in `PTHR46621`, which UniProt names "SNRNA-ACTIVATING PROTEIN
+COMPLEX SUBUNIT 4", with subfamily `PTHR46621:SF1` of the same name. `just
 paint-losses PLAF7 myb1` reports that Q8IEF6 is not a leaf of this tree. Because
-`PTHR46621` is a broad Myb-like DNA-binding family rather than a PfMyb1-specific
-transcription-factor tree, the first PAINT request is tree placement/review for
-Q8IEF6 rather than propagation of these Plasmodium-stage terms across the whole
-family.
+PANTHER's current `PTHR46621` assignment does not look like a PfMyb1-specific
+transcription-factor tree, the first PAINT request is to check whether Q8IEF6
+belongs in a Myb tree such as `PTHR45614 MYB PROTEIN-RELATED`; only after the
+family placement is correct can PAINT evaluate propagation of PfMyb1 terms.
 
 ## Deep research
 
