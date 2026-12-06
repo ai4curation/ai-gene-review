@@ -66,9 +66,10 @@ PfRH2 family, but not a RH2a-specific heparin-binding annotation.
 ## PANTHER and PAINT
 
 RH2a has UniProt cross-references to `PTHR13270` and `PTHR13270:SF14`, but no
-QuickGO IBA rows. A candidate PAINT request, once the PANTHER tree can split
-the Plasmodium RBL paralogs cleanly, is to place host erythrocyte receptor
-binding, symbiont adhesion, rhoptry/apical localization, and moving-junction
-localization on experimentally supported PfRh/RBP branches while keeping
-receptor-specific differences on the RH1, RH2a/RH2b, RH4, and RH5 paralog
-branches.
+QuickGO IBA rows. That PANTHER placement itself looks spurious: UniProt names
+`PTHR13270` as "PROTEIN C20ORF116-RELATED" and `PTHR13270:SF14` as "SEX
+DETERMINATION AND DOSAGE COMPENSATION PROTEIN SDC-2", not as a PfRh/RBP
+receptor-binding family. A candidate PAINT request cannot propagate host
+erythrocyte receptor binding, symbiont adhesion, rhoptry/apical localization, or
+moving-junction localization until RH2a is placed in an appropriate PfRh/RBP
+tree.
