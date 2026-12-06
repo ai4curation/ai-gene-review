@@ -20,7 +20,12 @@
   disrupted `PfSir2B`, found var genes that were silent in 3D7 but derepressed
   in the mutant, and showed breakdown of mutually exclusive var expression. I
   therefore modify it to `GO:0045892` negative regulation of DNA-templated
-  transcription rather than keeping the directionless parent.
+  transcription rather than keeping the directionless parent. The paper
+  supports Sir2-dependent antigenic variation, but I left `GO:0020033`
+  antigenic variation as a candidate rather than a `NEW` row because the direct
+  function shown for Sir2B is var transcriptional silencing, and the paper
+  infers rather than maps PfSir2B promoter occupancy and heterochromatin
+  spreading.
 - The `GO:0034979` IEA row is an inferred Rhea/EC assertion. No paper directly
   assayed recombinant PfSir2B deacetylation, but Q8IKW2 has the SIRTUIN
   ProSite profile, a curated EC 2.3.1.286 reaction, and conservation of
@@ -32,9 +37,11 @@
 
 ## PANTHER/PAINT
 
-Sir2B has a PANTHER family assignment to `PTHR36911` and subfamily
-`PTHR36911:SF3`, but the fetched GOA has no IBA row. That matches the
-PlasmoDB-wide export issue documented by the eukaryotic-pathogen survey. If
-P. falciparum resumes PAINT export, this branch is a candidate for review
-because the Swiss-Prot record already curates a ProSite-supported sirtuin
-deacetylase reaction on Q8IKW2.
+UniProt places Sir2B in PANTHER family `PTHR36911` and subfamily
+`PTHR36911:SF3`, whose Swiss-Prot DR line labels the subfamily
+`GATA ZINC FINGER DOMAIN-CONTAINING PROTEIN 4-RELATED`, despite the same record
+carrying sirtuin-specific Pfam `PF02146` and PROSITE `PS50305` signatures. The
+fetched GOA has no IBA row, matching the PlasmoDB-wide export issue documented
+by the eukaryotic-pathogen survey, but the family placement itself needs review
+before PAINT propagates the curated ProSite-supported sirtuin deacetylase
+reaction from Q8IKW2.
