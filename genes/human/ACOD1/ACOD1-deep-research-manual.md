@@ -29,6 +29,12 @@ responses, so they are better treated consistently as over-propagated response
 terms than split between `KEEP_AS_NON_CORE`, `MARK_AS_OVER_ANNOTATED` and
 `UNDECIDED`.
 
+The 12:52 review correctly noted that this was an over-correction for existing
+`cellular response to X` annotations: GO's response definitions include changes
+in gene expression. The rows whose cached abstracts name the relevant stimulus
+are defensible non-core orthology transfers, while the IFN-beta and IL-1 rows
+should stay unresolved until the exact UniProt mouse source is checked.
+
 GO:0002760 positive regulation of antimicrobial humoral response is an awkward
 fit for ACOD1 because ACOD1 makes an intracellular antibacterial metabolite in
 activated macrophages. The human antibacterial claim belongs on GO:0042742
@@ -37,3 +43,8 @@ produces itaconate and reports reduced macrophage antimicrobial activity during
 bacterial infections after Irg1 silencing, while PMID:35662396 shows
 IRG1-dependent itaconate promotes TFEB-dependent lysosomal biogenesis and
 antibacterial macrophage activity.
+
+The Ensembl Compara `GO:0071314` cellular response to cocaine row is a rat donor
+transfer from `UniProtKB:D3ZWM1`/`ENSRNOP00000013182`; the reviewed ACOD1
+macrophage and immune literature does not connect human ACOD1 to cocaine
+response.
