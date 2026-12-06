@@ -23,7 +23,11 @@
   showed potent inhibition of host tissue factor/FVIIa-driven factor X
   activation, dependence on factor X or factor Xa as a scaffold, and blockade
   of cell-surface factor Xa generation in one tissue-factor setting. This
-  directly supports `GO:0030195` negative regulation of blood coagulation.
+  directly supports anti-hemostatic activity; following the sibling Aegyptin,
+  YY-39 and IXOL taxon-constraint checks, this review uses `GO:1900047`
+  negative regulation of hemostasis rather than the more specific
+  vertebrate-restricted blood-coagulation regulation terms for an I. scapularis
+  gene product.
 
 - I kept `GO:0004867` serine-type endopeptidase inhibitor activity rather than
   proposing a more specific existing molecular-function term. Penthalaris binds
