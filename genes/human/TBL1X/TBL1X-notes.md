@@ -10,4 +10,6 @@ The HDAC3/NCOR/TBL1/TBLR1 complex has a non-transcriptional mitotic-spindle loca
 
 PMID:18374649 supports the ligand/phosphorylation-regulated exchange of corepressors at promoters but does not make TBL1X a protease; the broad `proteolysis` row is only kept as true in the more precise context of TBL1X-linked proteasome-mediated corepressor turnover.
 
+TBL1X mutations cause CHNG8, a congenital central hypothyroidism syndrome that UniProt notes can include hearing loss in some patients. The GO:0007605 `sensory perception of sound` row is still over-annotated because this phenotype is a downstream consequence of TBL1X-dependent thyroid-axis regulation, not evidence that the nuclear NCOR/SMRT subunit performs the sensory process.
+
 The Reactome TAS rows all assert `nucleoplasm`; although most cached event summaries describe pathway-level PPAR, LXR, Notch, or RXR events rather than exposing the exact event compartment, the Reactome CSL-NCOR event explicitly places TBL1X/TBL1XR1-containing NCOR machinery with DNA-bound transcriptional complexes, so the repeated nucleoplasm assertions are accepted.
