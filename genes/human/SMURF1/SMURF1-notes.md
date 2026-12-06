@@ -14,3 +14,9 @@
 - R-NUL-2169016: Reactome ContentService participant expansion places Smad7:SMURF1 [cytosol].
 - R-NUL-2169036: Reactome ContentService participant expansion places Smad7:SMURF1 [cytosol].
 - R-NUL-2176396: Reactome ContentService participant expansion places SMURF1 [cytosol].
+
+## Open curation questions
+
+- Reactome models PRICKLE1 ubiquitination with a SMURF1/2 set; until the primary Narimatsu PCP
+  evidence is reviewed for paralog specificity, this review keeps Wnt/PCP pathway rows as
+  peripheral rather than promoting them into SMURF1 core functions.

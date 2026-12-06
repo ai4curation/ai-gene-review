@@ -11,3 +11,10 @@
 - R-NUL-2176427: Reactome ContentService participant expansion places NEDD4L [cytosol].
 - R-NUL-2176428: Reactome ContentService participant expansion places Smad7:NEDD4L [cytosol].
 - R-NUL-2176431: Reactome ContentService participant expansion places Smad7:NEDD4L [cytosol].
+
+## Open curation questions
+
+- NEDD4L inhibition of ENaC, Nav, KCNQ1 and hERG currents is grounded in ubiquitination-dependent
+  channel internalization or degradation; the remaining curation question is whether channel
+  inhibitor molecular-function terms should be kept for the E3 ligase itself or represented only as
+  negative regulation of channel transport processes.

@@ -20,3 +20,10 @@
 - R-NUL-2167888: Reactome ContentService participant expansion places Smad7:SMURF2 [cytosol].
 - R-NUL-2169043: Reactome ContentService participant expansion places Smad7:SMURF2 [cytosol].
 - R-NUL-2176393: Reactome ContentService participant expansion places SMURF2 [cytosol].
+
+## Open curation questions
+
+- PMID:17719543 supports C2-HECT autoinhibition of SMURF2, but this review treats it as catalytic
+  regulation rather than a separate GO molecular function.
+- The review keeps SMURF1/2 Reactome PCP rows as peripheral on set-level Reactome evidence; the
+  primary PRICKLE1 paper should be read before making a paralog-specific PCP core-function claim.
