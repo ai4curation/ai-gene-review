@@ -22,7 +22,7 @@ promoters in parasite nuclei.
 
 | Term | Decision | Notes |
 | --- | --- | --- |
-| `GO:0003700 DNA-binding transcription factor activity` | `ACCEPT` | Core molecular function; supported by the Boschet et al. EMSA work as summarized in the 2005 abstract and curated by UniProt; left at the general DNA-templated transcription-factor term because the cached Plasmodium evidence does not name RNA polymerase II. |
+| `GO:0003700 DNA-binding transcription factor activity` | `MODIFY` | Core molecular function; supported by the Boschet et al. EMSA work as summarized in the 2005 abstract and by UniProt's publication-tied transcriptional-activator synthesis; refined to `GO:0001216 DNA-binding transcription activator activity` while avoiding a polymerase II-specific descendant because the cached Plasmodium evidence does not name RNA polymerase II. |
 | `GO:0005634 nucleus` | `ACCEPT` | Core location; PfMyb1 was assayed from nuclear extracts and by ChIP in parasite nuclei. |
 | `GO:0006355 regulation of DNA-templated transcription` | `TOO_GENERAL` | True but less informative than the positive-regulation descendant already asserted for PfMyb1. |
 | `GO:0007346 regulation of mitotic cell cycle` | `ACCEPT` | The 2005 knockdown and microarray data connect PfMyb1 to trophozoite-to-schizont progression and cell-cycle-gene regulation. |
