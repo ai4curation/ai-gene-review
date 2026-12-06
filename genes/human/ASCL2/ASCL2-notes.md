@@ -39,7 +39,10 @@ support the existing experimental rows.
 - PMID:24463518 is full text. Liu et al. report that ASCL2 is expressed in
   human tonsil CXCR5hi PD1hi T follicular helper cells and use mouse CD4+ T-cell
   overexpression, deletion and ChIP assays to place Ascl2 upstream of Cxcr5,
-  Cxcr4, Ccr7, Selplg and Tfh-cell migration/differentiation.
+  Cxcr4, Ccr7, Selplg and Tfh-cell migration/differentiation. The Th2 readout is
+  mixed because Ascl2 increases Il4 while repressing Gata3, Il5 and Il13, but
+  the authors and UniProt synthesize it as a suppressor of Th1-, Th2- and
+  Th17-related differentiation and expression.
 - PMID:28473536 is full text. Yin et al. report the large-scale methyl-HT-SELEX
   experiment behind the ARUK-UCL GO:1990837 IDA row; the cached article body
   documents the assay and result set but does not include the supplementary row
@@ -63,10 +66,12 @@ are mixed:
 - Neuron differentiation and sensory organ development are ASCL1/proneural
   outputs. The reviewed human ASCL2 member is a trophoblast/T follicular helper
   bHLH factor; the rat Ascl2 GO:0050767 seed and human neural expression data
-  leave regulation of neurogenesis plausible, but they do not establish direct
-  sensory-organ or neuron-differentiation output. Those two rows are marked
-  over-propagated for ASCL2, and the family review requests an ADD_IRD at the
-  Eutherian ASCL2 node PTN000358356.
+  leave regulation of neurogenesis plausible. The human UniProt record reports
+  fetal ASCL2 expression in retina, developing skin, brain and spinal-cord
+  neuronal cells, but that expression alone does not establish direct
+  sensory-organ-development or neuron-differentiation output. Those two rows are
+  marked over-propagated for ASCL2, and the family review requests an ADD_IRD at
+  the Eutherian ASCL2 node PTN000358356.
 
 No human ASCL2 production GO-CAM appears in `gocams/index.tsv`, and the family
 does not form a multi-protein module that merits a reusable module review.
