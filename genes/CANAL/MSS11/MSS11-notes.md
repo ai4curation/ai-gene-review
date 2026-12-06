@@ -3,9 +3,8 @@
 ## 2026-12-06 review
 
 - Direct seed evidence: the only CGD-curated MSS11 paper in the fetched GOA is
-  Su et al. 2009, PMID:19734367. The local cache is abstract-only, but the ASM
-  full text is available and was checked for the Lee-medium phenotypes behind
-  the neutral-pH rows.
+  Su et al. 2009, PMID:19734367. The PMC HTML full text is now cached and was
+  checked for the Lee-medium phenotypes behind the neutral-pH rows.
 - Core model: Mss11 is a LisH/LUFS-domain transcriptional activator that
   cooperates with Flo8 at the HWP1 upstream activating sequence. Su et al. show
   in vivo coimmunoprecipitation between Mss11 and Flo8, Mss11-Myc ChIP at the
