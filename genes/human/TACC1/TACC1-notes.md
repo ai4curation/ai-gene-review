@@ -8,7 +8,7 @@ PMID:20078863 is the main human TACC1 paper. Its abstract reports that TACC1 bin
 
 ## Centrosome/cytokinesis arm
 
-TACC1 is much less directly worked out at the mitotic spindle than TACC3. UniProt curates weak mitotic centrosome localization and midbody colocalization with AURKC from PMID:21531210. Those rows are kept as non-core locations/processes. The inherited PTN000357967 cytosol and PTN000357964 neurogenesis/nuclear-migration rows come from TACC2/TACC3-like neural-progenitor biology rather than from local TACC1 evidence.
+TACC1 is much less directly worked out at the mitotic spindle than TACC3. UniProt curates weak mitotic centrosome localization and midbody colocalization with AURKC from PMID:21531210. Those rows are kept as non-core locations/processes. The inherited PTN000357964/PTN000357967 neurogenesis and nuclear-migration rows come from a supported vertebrate TACC node and are kept as broad developmental context, whereas the PTN000357967 cytosol row rests on the human TACC2 seed alone and over-propagates that paralog-specific localization to TACC1.
 
 ## Bare protein-binding rows
 

@@ -12,4 +12,4 @@ Inspection of `interpro/panther/PTHR13924/PTHR13924-paint.tsv` found an IRD at P
 
 ## HPA rows
 
-Manual lookup of the Human Protein Atlas JSON for ENSG00000138162 on 2026-12-06 reported Subcellular location values Nucleoplasm, Plasma membrane, and Cytosol. That resolves the exact HPA GO_REF:0000052 nucleoplasm and cytosol rows independently of the older founding paper's broad cytoplasmic-pool statement.
+Manual lookup of the Human Protein Atlas JSON for ENSG00000138162 on 2026-12-06 reported Subcellular location values Nucleoplasm, Plasma membrane, and Cytosol. That resolves the exact HPA GO_REF:0000052 nucleoplasm and cytosol rows independently of the older founding paper's broad cytoplasmic-pool statement; the plasma-membrane signal had no GOA row in this review and was not proposed as a new non-core location.
