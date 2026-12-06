@@ -28,3 +28,36 @@ The three plasma-membrane annotations are retained as non-core. This aligns the 
 in the axon"]. Original-paper access and the abstract-only cache remain distinguished in the source guide.
 
 The previous validator warning was: `Inconsistent review actions for term GO:0005886 (plasma membrane): ACCEPT (IEA, ISS); KEEP_AS_NON_CORE (IDA)`. It came from `validation/validator.py` (`inconsistent_review_actions`), separately from the action-consistency rule table. Its original output and the prior DRAFT history are preserved; status must be recomputed after applying this follow-up.
+
+## Weekly compliance pass (2026-12-06)
+
+This pass added recommended documentation slots only; no annotation action, GO
+term, qualifier or verdict was changed, and the compartment-scope decisions
+recorded above still stand.
+
+What was filled in: `review.summary` on all fourteen annotation rows;
+verbatim literature quotes with `reference_section_type` on the three rows the
+evidence-aware `literature_support` metric covers (the HPA IDA plasma-membrane
+row, the IDA cell-surface row, and the TAS interstitial-matrix row);
+`references[].findings` with verbatim `supporting_text` for the ten substantive
+primary sources plus the UniProt record; quoted support on all five
+`core_functions.supported_by` entries and on the two `file:` sources backing the
+axon-term source defect; and descriptions for both alternative products.
+
+One substantive refinement: `core_functions.locations` now also names
+[GO:0140149](https://www.ebi.ac.uk/QuickGO/term/GO:0140149) non-collagenous
+component of interstitial matrix, verified via OLS. The core activity happens
+where the shed ectodomain sits, and that compartment is the nodal gap substance,
+not the extracellular region generally — the ectodomain is retained there by
+heparan sulfate proteoglycans [PMID:17485493, "The secreted extracellular domain
+of gliomedin binds to Schwann cells and is incorporated into the extracellular
+matrix (ECM) in a heparin-dependent manner, suggesting the involvement of heparan
+sulfate proteoglycans (HSPGs)."], and the surrounding compartment is a
+filamentous matrix [PMID:17485493, "These Schwann cell microvilli are embedded
+within a poorly defined filamentous matrix"]. `GO:0005576` extracellular region
+and `GO:0009986` cell surface are retained alongside it rather than replaced.
+
+Findings were deliberately not added to the cDNA/transcriptome resource
+citations (PMID:12642876, PMID:12975309, PMID:14702039, PMID:16141072,
+PMID:17974005) or to the `GO_REF` method citations: a finding there would be
+padding rather than evidence. Weighted compliance moved 38.38 -> 93.98.
