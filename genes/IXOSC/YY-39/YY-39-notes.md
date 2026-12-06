@@ -23,7 +23,6 @@
   platelet aggregation induced by ADP, thrombin and thromboxane A2, and that
   YY-39 bound purified GPIIb/IIIa in a dose-dependent manner.
 
-- I added `GO:0005178` integrin binding and `GO:0090331` negative regulation of
 - I added `GO:0005178` integrin binding and `GO:1900047` negative regulation of
   hemostasis. The more platelet-specific `GO:0090331` negative regulation of
   platelet aggregation names the host platelet process directly; the
