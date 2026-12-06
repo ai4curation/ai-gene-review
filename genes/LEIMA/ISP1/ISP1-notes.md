@@ -32,6 +32,14 @@
   ISP1 is needed for normal flagellar-pocket dynamics, motility and stage
   balance, but the direct molecular target is unknown, so a new process row
   would be premature.
+- Add direct cellular-component rows for `motile cilium`, `ciliary tip` and
+  `cytosol`. Morrison et al. validated the anti-ISP1 antibody against the
+  `isp1/isp2/isp3` null mutant, found ISP1 in the cytosol and in foci along the
+  flagellum with frequent flagellar-tip accumulation, and reproduced the
+  flagellar localization in *L. mexicana* where it was lost from the flagellum
+  of `pfr1` and `pfr2` mutants. No `core_functions.locations` value is recorded
+  because the compartment in which ISP1 inhibits its endogenous peptidase target
+  has not been resolved.
 - `just phylo LEIMA ISP1` could not run in the sparse worktree because the local
   PANTHER 19 SQLite database is absent. `just paint-losses LEIMA ISP1` did run
   and reported no IRD or IKR loss on the Q4QFF0 lineage.
