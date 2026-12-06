@@ -21,13 +21,14 @@ CtIP and argues that they promote BLM recruitment to DNA breaks, so I added a
 new homologous-recombination repair row to both HNRNPUL reviews rather than
 leaving HNRNPUL1 as RNA-only.
 
-The same paper connected E1B-AP5 to adenovirus mRNA export as a viral context,
-so the response-to-virus row is true but non-core. PRMT2 binding/methylation and
-BRD7 transcriptional regulation were also retained only as supported secondary
-contexts: the PRMT2 paper reports that "HRMT1L1 is responsible for specific
-E1B-AP5 methylation in vivo" [PMID:11513728], and the BRD7 paper concludes that
-"complex formation between BRD7 and E1B-AP5 links chromatin events" to
-transcriptional regulation [PMID:12489984].
+The first E1B-AP5 characterization also connected the protein to adenovirus mRNA
+export as a viral context, so the response-to-virus row is true but non-core.
+PRMT2 binding/methylation was retained as a supported secondary context: the
+PRMT2 paper reports that "HRMT1L1 is responsible for specific E1B-AP5
+methylation in vivo" [PMID:11513728]. The BRD7 reporter-assay paper concludes
+that "complex formation between BRD7 and E1B-AP5 links chromatin events" to
+transcriptional regulation [PMID:12489984], and the review captures that work
+with non-core direction-specific transcription-regulation rows.
 
 `just paint-losses human HNRNPUL1` reported no IRD or IKR loss on the HNRNPUL1
 lineage. I accepted the PTHR12381 PAINT RNA-binding and splicing rows because
