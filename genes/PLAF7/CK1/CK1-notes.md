@@ -28,7 +28,10 @@
   rows as core. The InterPro2GO `GO:0004672` row is true but too broad beside
   `GO:0004674` and `GO:0106310`.
 - Kept `GO:0018105` and `GO:0018107` as the process-level serine and threonine
-  branches of PfCK1's curated EC 2.7.11.1 kinase reaction.
+  branches of PfCK1's curated EC 2.7.11.1 kinase reaction, but used only the
+  serine branch in `core_functions` because the threonyl reaction is a
+  Swiss-Prot curator inference from the CK1-family reaction rather than a
+  residue-resolved PfCK1 assay.
 - Removed both `GO:0005515` rows under the bare protein-binding policy. The
   RON3, CK2alpha, NAPL, GAPVD1 and SNX22 interactions are not treated as false;
   they are candidate substrate or trafficking leads that do not define one
@@ -39,9 +42,14 @@
   GO's former extracellular-space child, `GO:0005615`, is now obsolete as
   equivalent to `GO:0005576`. Kept `GO:0020009` and `GO:0044228` from direct
   experiments and their UniProtKB-SubCell propagated rows. Kept the two
-  `GO:0005737` cytoplasm rows as non-core because GO does not place microneme
-  under cytoplasm and the trophozoite cytoplasmic pool is secondary to the
-  assayed secreted active pool.
+  `GO:0005737` cytoplasm rows as non-core because the trophozoite cytoplasmic
+  pool is secondary to the assayed secreted active pool.
+- Checked the current QuickGO `is_a`/`part_of` ancestors for `GO:0020009`
+  microneme. The returned IDs were `GO:0005575`, `GO:0005622`, `GO:0020007`,
+  `GO:0020009`, `GO:0043226`, `GO:0043227`, `GO:0043229`, `GO:0043231`,
+  `GO:0045177` and `GO:0110165`; `GO:0005737` cytoplasm was absent, so the
+  accepted microneme rows do not make the separate mature-trophozoite cytoplasm
+  rows `TOO_GENERAL` under `projects/CYTOPLASM.md`.
 - Kept `GO:0005524` ATP binding as non-core: ATP is a real kinase substrate and
   Lys38 is an ATP-binding residue required for activity, but the binding term is
   a generic substrate-recognition property.
