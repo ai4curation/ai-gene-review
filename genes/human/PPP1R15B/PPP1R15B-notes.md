@@ -214,3 +214,55 @@ GOA row `GO:0019888 / IEP / PMID:34847777` (assigned_by DisProt). PMID:34847777 
 no expression-pattern experiment; it is overexpression, co-immunoprecipitation and
 in-cell dephosphorylation activity assays in HEK293T. The claim is right, the code is
 not — recorded as a `source_defects` entry (`WRONG_EVIDENCE_CODE`, IEP → IMP).
+
+## 11. Review round 2 (PR 5779, 2026-12-06)
+
+Two 🟡 items from the review; both are addressed, and both turned out to be right.
+
+- **`GO:0019888` was `ACCEPT` on all four rows with a reason that ruled out refinement on
+  grounds the ontology does not impose.** The reason had said the children of
+  `GO:0019888` are only inhibitor and activator activity and that PPP1R15B is neither,
+  not being an allosteric modulator. Checked against OLS: `GO:0072542` *protein
+  phosphatase activator activity* is defined as "Binds to and increases the activity of a
+  protein phosphatase", with no allostery requirement — and PMID:34847777, in the
+  sentence this review already quotes, says PP1's "activity is enhanced by the middle
+  region of R15". The comparator check in section 9 above points the same way: PPP1R15A
+  carries `GO:0072542` by IDA, alongside `GO:0019888`. So all four rows are now `MODIFY`
+  with `proposed_replacement_terms: GO:0072542`. The mechanistic caveat is kept in the
+  reason rather than suppressed — the enhancement is substrate-directed, not a change in
+  PP1's intrinsic catalytic rate (PMID:38159565 substrate-side mutants leave PP1 binding
+  intact) — and `GO:0140767` enzyme-substrate adaptor activity remains the core MF.
+  - On why all four and not only the two experimental rows: the review initially marked
+    just the IEP and IMP rows, which is what CLAUDE.md's "MODIFY needs this row's own
+    evidence" rule suggests, but `just validate` warns on divergent actions for one term
+    (`inconsistent_review_actions`), and CLAUDE.md's own rule is that rows sharing a term
+    must share an action. The two propagated rows now follow the term-level decision, and
+    each says so explicitly. For the PAINT IBA this is more than bookkeeping: PPP1R15A
+    (`UniProtKB:O75807`) is one of the node's seeds and carries `GO:0072542` by IDA, so
+    the descendant evidence for refining the IBD exists in the family; the row carries a
+    `propagation_review` with `root_cause: TERM_SCOPING_PROBLEM` recording that the
+    transfer is sound and only the term's scope is at issue. For the Ensembl Compara IEA
+    the reason states plainly that an automatic orthologue transfer carries no evidence
+    reaching below `GO:0019888`.
+- **`core_functions[0].locations: GO:0005829` cytosol was asserted with nothing behind it.**
+  Confirmed: no CC annotation for cytosol, no `SUBCELLULAR LOCATION` section in the
+  UniProt record, and none of the core function's `supported_by` entries mention it.
+  `locations` is dropped rather than repointed to the ER, and the core function's
+  `description` now says why: the only location row kept is a family-node ER IBA held as
+  non-core, and `gocams/index.tsv` shows the PPP1R15B activity node of GO-CAM
+  61e0e55600000407 with no `occurs_in` where the PPP1R15A node in the same model has the
+  ER. Asserting a compartment in a machine-readable slot while declining an ER
+  sub-compartment term for want of evidence would have been inconsistent; the question is
+  left to `suggested_experiments[2]`, which already proposes the imaging that would settle
+  it.
+
+🔵 items: `status` flipped `DRAFT` → `COMPLETE` now that the `locations` point is settled.
+The `GO:1903898` reason now distinguishes this case from the EIF2AK3 precedent in
+`projects/INTEGRATED_STRESS_RESPONSE.md` (PR 3219 dropped a proposed `GO:0140467` row as a
+redundant ancestor of an accepted `GO:0036499`) — same rule, opposite direction of error:
+for PERK the branch term is exactly right, whereas for a phosphatase acting on
+phospho-eIF2alpha from any of the four kinases the branch term is the thing that is wrong,
+so the row moves up instead of gaining a parent. The `GO:0051246` reason already named the
+PPP1R15A `GO:0006446` IDA comparator, so no change was needed there.
+
+Revalidated: `just validate human PPP1R15B` → `✓ Valid`, `✓ All validations passed`.
