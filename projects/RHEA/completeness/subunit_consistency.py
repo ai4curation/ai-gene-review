@@ -2,7 +2,7 @@
 
 consistency.py classifies each (mapped RHEA id -> GO term g, Swiss-Prot entry carrying that RHEA id)
 pair by the entry's curated (non-IEA) MF annotations as consistent / ancestor_only / disjoint / none.
-About 17% of the pairs with any catalytic or transporter MF are ancestor_only or disjoint. Some of
+About 18% of the pairs with any catalytic or transporter MF are ancestor_only or disjoint. Some of
 those are entries that are one subunit of a complex: Swiss-Prot puts the complex reaction on every
 subunit, while GO curators annotate the complex activity to the subunit that carries it (or give the
 others `contributes_to`), so the other subunits look like disagreement.
@@ -18,24 +18,33 @@ of these sub-classes (first match wins):
                     subunit, not an isozyme or paralog), and shares a complex with this entry: the same
                     ComplexPortal id or the same specific GO cellular-component term whose label
                     contains "complex" (generic grouping terms with more than 10 is_a children, such as
-                    protein-containing complex, are ignored). The complex activity is annotated, on a
-                    partner subunit.
+                    protein-containing complex, and terms missing from go-basic are ignored). The complex
+                    activity is annotated, on a partner subunit.
   complex_only      as subunit_partner, but no shared complex is recorded: the entry only has a complex
                     signal of its own (ComplexPortal xref, specific GO 'complex' CC term, or a
                     heteromeric SUBUNIT note). Weaker.
   disagreement      none of the above: treated as real disagreement about the activity.
 
-The same split is reported for the all-sources classification for comparison.
+The same split is reported for the all-sources classification for comparison. The summary also reports:
+  - a join control: the share of contributes_to rows on these entries that appear (without qualifier) in
+    UniProt's GO cross-references;
+  - a sensitivity run of subunit_partner without the PANTHER-family condition, with examples it adds and
+    the complex each shares with its partner;
+  - where the collision pairs of subunit_projection.tsv land in the classification, and, for those in
+    `none`, the evidence code UniProt's cross-references show for the contributes_to term.
 
 Usage: subunit_consistency.py DATA_DIR GO_EDIT_OBO
 Inputs (DATA_DIR, from fetch_data.sh): rhea2uniprot_sprot.tsv, sp_mf.*.jsonl, go-basic.obo,
-goa_contributes_to_mf.tsv, sp_rhea_complex.tsv, sp_rhea_roles.tsv.
+goa_contributes_to_mf.tsv (checked against goa_contributes_to_mf_hits.txt), sp_rhea_complex.tsv,
+sp_rhea_roles.tsv; optionally subunit_projection.tsv (written by subunit_projection.py).
 Outputs: summary on stdout; DATA_DIR/subunit_consistency.tsv (one row per mapping with at least one
-non-consistent curated pair, with the per-sub-class counts and example accessions).
+non-consistent curated pair, with the per-sub-class counts and example accessions);
+DATA_DIR/consistency_entries.tsv (curated and all-sources class per mapping and entry).
 """
 import sys, glob, json, csv, re, collections
 sys.path.insert(0, sys.argv[0].rsplit("/", 1)[0])
-from rheago_lib import parse_obo, ancestors
+from rheago_lib import parse_obo, ancestors, specific_cc_test, load_contributes_to
+import os
 
 D, OBO = sys.argv[1], sys.argv[2]
 csv.field_size_limit(10**8)
@@ -45,10 +54,11 @@ def A(x): return ganc(x) if x in G else anc(x)
 ROOTS = {"GO:0003824", "GO:0005215"}
 CIRC = {"IEA:RHEA", "IEA:UniProtKB-EC"}
 
-native = {}
+native = {}; raw_native = {}
 for f in glob.glob(f"{D}/sp_mf.*.jsonl"):
     for l in open(f):
-        e = json.loads(l); native[e["ac"]] = [(t, ev) for t, ev in e["mf"] if ev not in CIRC]
+        e = json.loads(l); raw_native[e["ac"]] = [tuple(x) for x in e["mf"]]
+        native[e["ac"]] = [(t, ev) for t, ev in e["mf"] if ev not in CIRC]
 
 byid = collections.defaultdict(list)
 for t in T.values():
@@ -63,7 +73,8 @@ for r in csv.DictReader(open(f"{D}/rhea2uniprot_sprot.tsv"), delimiter="\t"):
         pairs[(r["MASTER_ID"], g)].add(r["ID"])
 
 ct = collections.defaultdict(set)
-for r in csv.DictReader(open(f"{D}/goa_contributes_to_mf.tsv"), delimiter="\t"):
+ct_rows, ct_hits = load_contributes_to(D)
+for r in ct_rows:
     ct[r["GENE PRODUCT ID"].split("-")[0]].add(r["GO TERM"])
 # GO terms on which the entry also has a row other than contributes_to is unknowable from the UniProt
 # cross-references (they carry no qualifier), so "contributes_to only" below means: every curated term in
@@ -73,9 +84,7 @@ HETERO = re.compile(r"heterodimer|heterotrimer|heterotetramer|hetero-?oligomer|h
 CCX = re.compile(r"([^;]*?complex[^;]*?) \[(GO:\d{7})\]")
 # A CC term counts as a shared complex only if it names a specific complex: generic grouping terms
 # (protein-containing complex, catalytic complex, membrane protein complex, ...) have many is_a children.
-kids = collections.Counter(p for t in G.values() for p in t["isa"])
-def specific_cc(t): return kids[t] <= GENERIC_CC_CHILDREN
-GENERIC_CC_CHILDREN = 10
+specific_cc, unknown_cc = specific_cc_test(G)
 fam = {}
 for r in csv.DictReader(open(f"{D}/sp_rhea_roles.tsv"), delimiter="\t"):
     fam[r["Entry"]] = {x for x in (r.get("PANTHER") or "").split(";") if x and ":" not in x}
@@ -97,8 +106,11 @@ def classify(terms, g, ga):
     return "none"
 
 SUB = ("subunit_ct", "subunit_partner", "complex_only", "disagreement")
+FIELDS = ["rhea", "go", "label", "cur_consistent_ct_only", *(f"cur_{x}" for x in SUB), *(f"all_{x}" for x in SUB),
+          "examples_subunit", "examples_disagreement"]
 tot = {s: collections.Counter() for s in ("cur", "all")}
 rows = []
+anyfam = collections.Counter(); anyfam_ex = []  # sensitivity: subunit_partner without the PANTHER-family condition
 for (m, g), prots in pairs.items():
     ga = A(g)
     cls = {"cur": {}, "all": {}}
@@ -120,6 +132,17 @@ for (m, g), prots in pairs.items():
             i = info.get(ac, {"cpx": set(), "cc": set(), "het": False, "taxon": None})
             sig = bool(i["cpx"] or i["cc"] or i["het"])
             mates = [b for b in ok if b != ac and info.get(b, {}).get("taxon") == i["taxon"] and i["taxon"] and other_kind(ac, b)]
+            if s == "cur" and not any(g in A(t) for t in ct.get(ac, ())):
+                sharing = [(b, (i["cpx"] & info[b]["cpx"]) | (i["cc"] & info[b]["cc"])) for b in ok
+                           if b != ac and i["taxon"] and info.get(b, {}).get("taxon") == i["taxon"]]
+                sharing = [(b, sh) for b, sh in sharing if sh]
+                if sharing:
+                    anyfam["any_family"] += 1
+                    if any(other_kind(ac, b) for b, _ in sharing):
+                        anyfam["different_family"] += 1
+                    elif len(anyfam_ex) < 8:
+                        b, sh = sharing[0]
+                        anyfam_ex.append((m, g, ac, b, ",".join(sorted(sh))))
             if any(g in A(t) for t in ct.get(ac, ())):
                 sub = "subunit_ct"
             elif any(i["cpx"] & info[b]["cpx"] or i["cc"] & info[b]["cc"] for b in mates):
@@ -142,7 +165,7 @@ for (m, g), prots in pairs.items():
 
 rows.sort(key=lambda r: (-(r["cur_subunit_ct"] + r["cur_subunit_partner"]), -r["cur_complex_only"], int(r["rhea"]), r["go"]))
 with open(f"{D}/subunit_consistency.tsv", "w") as f:
-    w = csv.DictWriter(f, fieldnames=list(rows[0].keys()), delimiter="\t"); w.writeheader(); w.writerows(rows)
+    w = csv.DictWriter(f, fieldnames=FIELDS, delimiter="\t"); w.writeheader(); w.writerows(rows)
 
 for s, name in (("cur", "Curated sources only"), ("all", "All non-circular sources")):
     t = tot[s]
@@ -159,6 +182,12 @@ for s, name in (("cur", "Curated sources only"), ("all", "All non-circular sourc
     sub_n = sum(v for k, v in t.items() if isinstance(k, tuple) and k[1] in ("subunit_ct", "subunit_partner"))
     print(f"  => subunit practice (subunit_ct + subunit_partner) explains {sub_n} pairs; disagreement rate falls from "
           f"{100*nonc/base:.1f}% to {100*(nonc-sub_n)/(base-sub_n):.1f}% if they are set aside")
+print(f"sensitivity (curated): a same-organism, curated-consistent partner sharing a complex exists for {anyfam['any_family']}"
+      f" non-consistent pairs without the PANTHER-family condition, {anyfam['different_family']} with it"
+      " (pairs with a contributes_to row on the term are left out, as subunit_ct takes them first)")
+for m, g, a, b, shared in anyfam_ex:
+    print(f"  dropped by the family condition: RHEA:{m} {g} {a} with partner {b}, sharing {shared}")
+print(f"CC terms ignored because they are missing from go-basic or obsolete: {len(unknown_cc)} distinct")
 print("top mappings by subunit-practice pairs (curated):")
 for r in rows[:15]:
     print(f"  {r['cur_subunit_ct']+r['cur_subunit_partner']:5d}  RHEA:{r['rhea']} {r['go']} {r['label']}")
@@ -168,7 +197,11 @@ for r in rows[:15]:
 # so a collision pair can only add to disagreement through `disjoint` or `ancestor_only` (the entry's curated
 # rows hold a different, e.g. subunit-level, activity); otherwise it is `consistent` (the contributes_to row
 # is read as agreement) or `none` (outside the denominator).
-import os
+inx = sum(1 for r in ct_rows if r["GENE PRODUCT ID"] in native)
+seen = sum(1 for r in ct_rows if r["GENE PRODUCT ID"] in native
+           and any(t == r["GO TERM"] for t, _ in raw_native.get(r["GENE PRODUCT ID"], [])))
+print(f"join control: contributes_to rows read {len(ct_rows)} (QuickGO numberOfHits {ct_hits if ct_hits is not None else 'not probed'});"
+      f" {inx} on Swiss-Prot Rhea entries, of which {seen} ({100*seen/inx:.1f}%) appear, without qualifier, in UniProt's GO cross-references")
 entry_cls = {}
 with open(f"{D}/consistency_entries.tsv", "w") as f:
     w = csv.writer(f, delimiter="\t"); w.writerow(["rhea", "go", "accession", "curated_class", "all_class"])
@@ -183,9 +216,13 @@ with open(f"{D}/consistency_entries.tsv", "w") as f:
 coll = f"{D}/subunit_projection.tsv"
 if os.path.exists(coll):
     cc = collections.Counter(); dis = collections.Counter()
+    none_ev = collections.Counter()
     for r in csv.DictReader(open(coll), delimiter="\t"):
         k = entry_cls.get((r["accession"], r["projected_go"]), "not_in_metric")
         cc[k] += 1
+        if k == "none":
+            evs = {ev for t, ev in raw_native.get(r["accession"], []) if t in r["native_contributes_to"].split(";")}
+            none_ev[";".join(sorted(evs)) or "absent from UniProt cross-references"] += 1
         if k in ("disjoint", "ancestor_only"):
             dis[(r["projected_go"], r["projected_label"])] += 1
     print(f"collision pairs from subunit_projection.tsv ({sum(cc.values())}) by curated consistency class: "
@@ -193,3 +230,7 @@ if os.path.exists(coll):
     print("  collision pairs counted as disagreement, by projected term:")
     for (g, n), c in dis.most_common(10):
         print(f"    {c:5d}  {g} {n}")
+    print("  collision pairs in `none`, by the evidence UniProt's cross-references show for the contributes_to term"
+          " (one evidence code per term; IEA:RHEA and IEA:UniProtKB-EC are excluded from the metric as circular):")
+    for k, c in none_ev.most_common():
+        print(f"    {c:5d}  {k}")

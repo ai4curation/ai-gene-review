@@ -21,11 +21,12 @@ curators give some complex subunits `contributes_to`. This page answers the two 
    - The complex signals find almost every curated `contributes_to` pair, but only 7–17% of the
      flagged pairs that carry a curated row are `contributes_to`.
    - The best signal is PAINT having placed `contributes_to` for the term in the entry's PANTHER
-     subfamily. It reaches about 60% precision (38% without IBA gold), which is good enough for a
-     review queue but not for a rule.
+     subfamily. Tested fairly, without IBA gold (the signal itself comes from PAINT), its precision is
+     34%, and 61% with IBA gold included. That is enough for a review queue but not for a rule.
    - The gold standard is itself inconsistent at catalytic subunits, which decides the question
-     before any signal does. One PANTHER subfamily of COX1 orthologs carries 106 UniProt ISS
-     `enables` rows and 66 UniProt ISS `contributes_to` rows for the same term.
+     before any signal does. In the COX1 subfamily PTHR10422:SF18, 106 members have a UniProt ISS
+     row for cytochrome-c oxidase activity and no `contributes_to` row, while 47 have an ISS
+     `contributes_to` row for the same term.
 
 ## Data
 
@@ -37,8 +38,14 @@ disjoint). The 2026-11-04 base gave about 17%; the difference comes from newer a
 a change in method.
 
 **Positive controls.** Every class below is non-empty, so each test is able to return a hit. The
-QuickGO join is checked directly: 75% of `contributes_to` rows on Swiss-Prot Rhea entries also
-appear, without qualifier, in UniProt's GO cross-references.
+QuickGO join is checked directly, and `subunit_consistency_summary.txt` prints it: 2,751 of the
+3,672 `contributes_to` rows on Swiss-Prot Rhea entries (74.9%) also appear, without qualifier, in
+UniProt's GO cross-references.
+
+**Completeness of the gold standard.** Everything that uses `contributes_to` rests on one QuickGO
+download (`goa_contributes_to_mf.tsv`, limit 200,000 rows). A download that hits its limit is
+truncated without error. Both scripts now refuse a file at the limit, and compare its row count with
+QuickGO's `numberOfHits`, which `fetch_data.sh` records. For this data both are 115,162.
 
 ## 1. Splitting the consistency metric
 
@@ -52,10 +59,13 @@ appear, without qualifier, in UniProt's GO cross-references.
 | `complex_only` | as `subunit_partner`, but with no shared complex recorded; the entry has only its own complex signal |
 | `disagreement` | none of the above |
 
-The PANTHER-family condition matters. Without it, the partner test caught catalytic paralogs that
-share a complex, such as CDK8 (P49336) and IKBKE (Q14164), and inflated `subunit_partner` from 114
-to 420. Generic CC terms (more than 10 `is_a` children, e.g. GO:0032991 protein-containing complex)
-are ignored for the same reason.
+The PANTHER-family condition matters. Without it, the partner test also catches paralogs that sit
+in the same complex. Examples are yeast MCM4 (P30665) and MCM6 (P53091), whose partner MCM7 (P38132)
+is in the same family (PTHR11630) and shares the MCM complex (CPX-2944). Another is eIF4A-I
+(P60842), whose paralog eIF4A-II (Q14240) shares the eIF4F complex (GO:0016281). The summary's
+sensitivity line counts 270 pairs with a partner sharing a complex, which falls to 114 with the
+family condition. Generic CC terms are ignored for the same reason: more than 10 `is_a` children
+(e.g. GO:0032991 protein-containing complex), or absent from go-basic (none in this data).
 
 Results (`subunit_consistency_summary.txt`; per-mapping counts in `subunit_consistency.tsv`):
 
@@ -89,8 +99,9 @@ Joining per-entry classes (`consistency_entries.tsv`, in the data directory) to
 So the collisions add only 35 pairs to disagreement (0.25% of the 14,255), led by anthranilate
 synthase (7). The 528 `none` pairs reveal a second input defect. UniProt's GO cross-references show
 one evidence code per term, and on 511 of these pairs the curated `contributes_to` row, mostly PAINT
-IBA, appears only under an IEA code (UniRule 359, EC 144). The curated-only metric therefore drops
-it. A qualifier-aware metric fed from GOA/QuickGO rows would fix both defects.
+IBA, appears only under an IEA code. Those are UniRule 359, EC 144, RHEA 6, InterPro 1 and
+EnsemblFungi 1; on the other 17 the term is absent from the cross-references. The curated-only
+metric therefore drops it. A qualifier-aware metric fed from GOA/QuickGO rows would fix both defects.
 
 **Spot-check of `subunit_partner`.** The class is mixed, so 167 is an upper bound.
 
@@ -124,17 +135,21 @@ Pairs with no curated row (187,309) are unlabelled.
 | Signal | Flagged | CT | EN | Precision | Recall | Precision, no IBA |
 |---|---:|---:|---:|---:|---:|---:|
 | ComplexPortal xref | 2,150 | 246 | 1,334 | 15.6% | 17.6% | 14.2% |
-| specific GO "complex" CC term | 18,262 | 1,156 | 5,662 | 17.0% | 82.5% | 12.9% |
-| heteromeric SUBUNIT note | 33,759 | 1,117 | 9,685 | 10.3% | 79.7% | 7.2% |
-| any of the three | 39,635 | 1,321 | 11,372 | 10.4% | 94.3% | 7.0% |
-| PAINT `contributes_to` in the PANTHER subfamily | 4,924 | 907 | 589 | 60.6% | 64.7% | 38.2% |
+| specific GO "complex" CC term | 18,262 | 1,156 | 5,662 | 17.0% | 82.5% | 12.6% |
+| heteromeric SUBUNIT note | 33,759 | 1,117 | 9,685 | 10.3% | 79.7% | 7.1% |
+| any of the three | 39,635 | 1,321 | 11,372 | 10.4% | 94.3% | 6.9% |
+| PAINT `contributes_to` in the PANTHER subfamily | 4,924 | 907 | 589 | 60.6% | 64.7% | 33.7% |
 | no ACT_SITE feature | 146,452 | 1,194 | 29,737 | 3.9% | 85.2% | 2.7% |
-| name says subunit/component/chain | 29,927 | 1,140 | 4,177 | 21.4% | 81.4% | 13.8% |
-| complex & no ACT_SITE & subunit name | 12,868 | 930 | 2,362 | 28.3% | 66.4% | 18.5% |
+| name says subunit/component/chain | 29,927 | 1,140 | 4,177 | 21.4% | 81.4% | 13.3% |
+| complex & no ACT_SITE & subunit name | 12,868 | 930 | 2,362 | 28.3% | 66.4% | 17.7% |
 | every projected pair (baseline) | 240,641 | 1,401 | 51,931 | 2.6% | 100% | 1.8% |
 
 The "no IBA" column drops IBA rows from both labels. Most CT rows are PAINT IBA, and the PAINT signal
-is derived from PAINT, so that column is the fairer test of it. The CT count here (1,401) is a little
+is derived from PAINT, so that column is the fairer test of it. An IBA `contributes_to` row is then
+ignored entirely: a pair whose only `contributes_to` is IBA, but which also has another curated row
+on the term, is EN. Human COX3 (P00414) is an example, with a PAINT `contributes_to` and a UniProt ISS
+row. An earlier version left such pairs unlabelled, which overstated the PAINT signal's precision
+(38.2%, now 33.7%). The CT count here (1,401) is a little
 higher than the 1,228 in `SUBUNIT-PROJECTION.md` because descendants are resolved with the go-basic
 closure.
 
@@ -143,9 +158,15 @@ closure.
 - **Cytochrome-c oxidase.** Swiss-Prot puts the reaction only on the catalytic core, COX1, COX2 and
   COX3. The nuclear subunits do not carry it, so they are not projected. All the human and yeast core
   subunits are CT. This is the [OXPHOS](../../OXPHOS.md) convention: even catalytic subunits only
-  contribute to the complex activity. The orthologs are split, however. Human COX3 (P00414) has a
-  PAINT `contributes_to` and a UniProt ISS `enables` for GO:0004129. Across the COX1 subfamily
-  PTHR10422:SF18, UniProt's own ISS rows give 106 `enables` and 66 `contributes_to`. No membership
+  contribute to the complex activity. The orthologs are split, however.
+  - Human COX3 (P00414, subfamily PTHR11403:SF7) has a PAINT `contributes_to` for GO:0004129 and a
+    UniProt ISS row with no `contributes_to`.
+  - In the three core subfamilies, members with a UniProt ISS row on GO:0004129 split as follows.
+    For COX1 (PTHR10422:SF18), 106 have no `contributes_to` row and 47 have an ISS
+    `contributes_to`. For COX2 (PTHR22888:SF9) the split is 124 vs 163. For COX3 it is 132 vs 0;
+    there, every `contributes_to` comes from IBA or ISO.
+
+  These figures come from the evidence lines in `subunit_flag_eval_summary.txt`. No membership
   signal can reproduce a split that the curation itself makes inconsistently.
 - **RNA polymerase.**
   - The catalytic subunits are labelled inconsistently: yeast RPB1, RPB2, RPA190 and RPC1 are CT,
@@ -166,12 +187,12 @@ closure.
 
 ### Convention check
 
-Among 5,960 (PANTHER subfamily, projected term) groups with at least two labelled members, with IBA
+Among 5,964 (PANTHER subfamily, projected term) groups with at least two labelled members, with IBA
 excluded:
 
-- 5,829 are all EN;
-- 25 are all CT;
-- 106 are mixed.
+- 5,832 are all EN;
+- 24 are all CT;
+- 108 are mixed.
 
 The mixed groups are led by the COX1, COX2 and COX3 subfamilies, then ATP synthase subunit a,
 complex I chain 5, the succinate dehydrogenase flavoprotein and the ribonucleotide reductase large
@@ -186,8 +207,9 @@ chain. Where curators use
    standard is inconsistent wherever it matters most.
 2. **Flag a review queue in two tiers,** without asserting anything:
    - *Tier A, PAINT disagrees:* projected `enables` rows where PAINT has placed `contributes_to`
-     for the term in the entry's PANTHER subfamily. That is 4,924 pairs at about 60% precision; the
-     rest are mainly the convention split above.
+     for the term in the entry's PANTHER subfamily. That is 4,924 pairs. Their precision is 34%
+     against non-IBA curation, which is the fair test, or 61% if PAINT's own rows count. The rest
+     are mainly the convention split above.
    - *Tier B, complex member with no curated decision:* projected rows on entries with a complex
      signal and no curated row on the term (about 27,000 pairs). The accessory-subunit errors such
      as rpoA and rpoZ live here, and nothing measured here can rank them yet.
@@ -214,6 +236,7 @@ committed as one.
 ```yaml
 # Not valid against the current schema: RuleGOAnnotation has no `qualifier`.
 id: CR-nnnn
+title: COX1 orthologs contribute to, rather than enable, cytochrome-c oxidase activity
 status: PROPOSED
 condition_sets:
 - number: 1
