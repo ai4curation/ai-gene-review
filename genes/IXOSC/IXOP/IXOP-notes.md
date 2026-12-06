@@ -17,6 +17,15 @@
   extracellular-location assertions are similarity transfers from the
   experimentally characterized I. scapularis paralog ixodegrin YY-39.
 
+- Tang et al. directly tested synthetic YY-39 and reported platelet
+  aggregation inhibition, GPIIb/IIIa binding and activity in two thrombosis
+  models. The cached Tang abstract does not state whether a refolded peptide
+  was assayed or whether an RGD-to-RGE control abolished integrin binding, so I
+  kept B7Q052 as a paralogous ISS transfer from Q4PMW1. Q4PMW1 itself
+  currently has only a `GO:0005576` extracellular-region row, so these
+  functional IXOP predictions transfer from Q4PMW1's Swiss-Prot FUNCTION text
+  and PMID:25152502 rather than from donor GO annotations.
+
 - I added ISS-style `NEW` rows for `GO:0005178` integrin binding and
   `GO:1900047` negative regulation of hemostasis rather than IDA rows, because
   the reviewed Swiss-Prot record supports the same predicted function for the
