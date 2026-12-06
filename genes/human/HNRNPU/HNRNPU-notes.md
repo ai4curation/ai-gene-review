@@ -22,10 +22,11 @@ required for splicing" and links this to U2 snRNP maturation [PMID:22325991].
 
 I kept Xist/inactive-X, telomerase, c-MYC mRNP, transcriptional regulation and
 mitotic-spindle rows as non-core contexts when the cached paper or UniProt
-function statement supported the row. High-throughput nucleoplasm, membrane and
-Reactome rows that could not be checked from the cache were left `UNDECIDED`,
-and bare `GO:0005515` protein-binding rows were removed under the generic
-protein-binding policy.
+function statement supported the row. PMID:28221134 supported the nucleoplasm
+rows directly; membrane-proteome survey rows were marked as over-annotations,
+exact cytosol and a few other rows without visible row-specific support were
+left `UNDECIDED`, and bare `GO:0005515` protein-binding rows were removed under
+the generic protein-binding policy.
 
 `just paint-losses human HNRNPU` reported no IRD or IKR loss on the HNRNPU
 lineage. The one problematic PAINT placement is `GO:1990841`
