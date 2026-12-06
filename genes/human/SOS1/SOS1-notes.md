@@ -41,13 +41,15 @@
 ## 2026-12 small-GTPase BP branch rework
 
 - GO has not obsoleted GO:0007264, GO:0007265, GO:0035022, or GO:0051057 yet; the changes in this
-  review record the GTPASE_PROCESS project-local option-C decision to stop keeping generic
-  family-level small-GTPase BP branch terms as companions to GEF molecular functions.
+  review record the project-local option-C cleanup in
+  `projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION.md` to stop keeping generic family-level
+  small-GTPase BP branch terms as companions to GEF molecular functions.
 - SOS1 keeps a direct `GO:0070374` positive regulation of ERK1 and ERK2 cascade row for the
   Ras-ERK arm, supported by Noonan syndrome gain-of-function evidence that SOS1 mutants enhance
-  RAS and ERK activation, while InterPro, PAINT, Ensembl Compara, and Ras-switch experimental rows
-  to the family-level GO:0007264/GO:0007265/GO:0051057 buckets are marked over-annotated rather
-  than modified by borrowing the Noonan paper.
+  RAS and ERK activation. InterPro, PAINT and Ensembl Compara rows to the family-level
+  GO:0007264/GO:0007265/GO:0051057 buckets are marked over-annotated rather than modified by
+  borrowing the Noonan paper; experimental and TAS GO:0007265 rows are retained non-core when
+  their own evidence supports the Ras switch itself.
 - The laminin/dystroglycan `GO:0035022` row is modified to `GO:0046330` positive regulation of JNK
   cascade, because the original evidence places the Grb2-Sos1-Rac1 step upstream of PAK1, JNK and
   c-Jun phosphorylation.

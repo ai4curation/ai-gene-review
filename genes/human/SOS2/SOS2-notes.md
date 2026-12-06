@@ -66,8 +66,8 @@
 ## 2026-12 small-GTPase BP branch rework
 
 - GO has not obsoleted GO:0007264 or GO:0007265 yet; the changes in this review record the
-  GTPASE_PROCESS project-local option-C decision to stop keeping generic family-level small-GTPase
-  BP branch terms as companions to GEF molecular functions.
+  project-local option-C cleanup in `projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION.md` to
+  stop keeping generic family-level small-GTPase BP branch terms as companions to GEF molecular functions.
 - SOS2 keeps a direct `GO:0070374` positive regulation of ERK1 and ERK2 cascade row, supported by
   Noonan syndrome gain-of-function mutants that constitutively up-regulate MEK and ERK activity,
   while InterPro and PAINT rows to the family-level GO:0007264/GO:0007265 buckets are marked
