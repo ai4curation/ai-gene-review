@@ -33,6 +33,12 @@
 - The 2020 model places PfERC upstream of the unknown protease required for PMX
   maturation. No direct PfERC-PMX interaction was detected by anti-HA
   co-immunoprecipitation, so the immediate PfERC client remains open.
+- No replacement biological-process row is proposed for the removed
+  `intracellular protein transport` row. The P. falciparum GOA set does not show
+  a pattern of annotating upstream egress-protease regulators to
+  `regulation of proteolysis` or to an egress process term, and the Fierro et al.
+  model leaves PfERC's immediate Ca2+-dependent partner upstream of PMX
+  unknown.
 
 ## Annotation decisions
 
