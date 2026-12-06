@@ -24,3 +24,10 @@
   keywords. Rong et al. frame ISTX-I as a salivary analgesic that may dampen
   host sensory signaling at a tick feeding site, not as a prey-incapacitating
   toxin or a pathogenesis effector.
+- The Swiss-Prot entry annotates a 65-residue chain spanning precursor
+  residues 24 to 88, but its PDB cross-reference assigns the 2NDI NMR structure
+  to residues 42 to 86 and all three experimentally mapped disulfide bonds are
+  within residues 43 to 79. Residues 24 to 41 may therefore be an unannotated
+  propeptide, but the mature-chain start is only a candidate UniProt check
+  because the full Rong et al. methods available in the cached article describe
+  recombinant ISTX-I expression without naming the cloned precursor interval.
