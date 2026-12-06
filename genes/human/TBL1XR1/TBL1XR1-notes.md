@@ -8,4 +8,4 @@ The Wnt/beta-catenin paper directly supports beta-catenin binding, Wnt target-pr
 
 The mitotic-spindle paper localizes the HDAC3 core complex, including TBL1 and TBLR1, to spindle microtubules, but its perturbation experiments test HDAC3 and N-CoR; the spindle row is kept as a non-core localization rather than elevated to a core function [PMID:18326024].
 
-The Reactome TAS rows all assert `nucleoplasm`, but the cached event summaries usually describe pathway-level PPAR, LXR, Notch, or RXR events and do not expose the event participant's modeled compartment. Those rows are left `UNDECIDED` rather than justified from weak "nucleus" or pathway-context quotes.
+The Reactome TAS rows all assert `nucleoplasm`; although most cached event summaries describe pathway-level PPAR, LXR, Notch, or RXR events rather than exposing the exact event compartment, the Reactome CSL-NCOR event explicitly places TBL1X/TBL1XR1-containing NCOR machinery with DNA-bound transcriptional complexes, so the repeated nucleoplasm assertions are accepted.

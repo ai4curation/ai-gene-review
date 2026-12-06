@@ -6,4 +6,4 @@ TBL1Y is a Y-linked TBL1X paralog in the same PTHR22846 family. It inherits the 
 
 The direct human TBL1Y paper is a hereditary-hearing-loss case study: it found a Y-linked family carrying a TBL1Y p.Asp69Val variant, showed restricted expression in adult human cochlea and prostate, and described reduced stability/misfolding for the variant protein [PMID:30341416]. That paper supports the direct nucleus row and an NCOR2 interaction but does not add a specific GO molecular function beyond the inherited corepressor function; the NCOR2 IPI row remains a bare `protein binding` removal.
 
-The HPA `nucleoplasm` row is plausible for a transcriptional coregulator, but the HPA evidence itself is not cached in a way that exposes a row-specific quote, so it is left `UNDECIDED`.
+The HPA `nucleoplasm` row is plausible for a transcriptional coregulator. A 2026-12-06 Human Protein Atlas TSV search for TBL1Y returned the ENSG00000092377/TBL1Y row with `Reliability (IF): Supported`, `Subcellular location: Nucleoplasm`, `Subcellular main location: Nucleoplasm`, and antibody HPA050857, so the GO_REF:0000052 row is accepted from the exact HPA claim.

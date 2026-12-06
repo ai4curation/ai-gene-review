@@ -10,4 +10,4 @@ The HDAC3/NCOR/TBL1/TBLR1 complex has a non-transcriptional mitotic-spindle loca
 
 PMID:18374649 supports the ligand/phosphorylation-regulated exchange of corepressors at promoters but does not make TBL1X a protease; the broad `proteolysis` row is only kept as true in the more precise context of TBL1X-linked proteasome-mediated corepressor turnover.
 
-The Reactome TAS rows all assert `nucleoplasm`, but the cached event summaries usually describe pathway-level PPAR, LXR, Notch, or RXR events and do not expose the event participant's modeled compartment. Those rows are left `UNDECIDED` rather than justified from weak "nucleus" or pathway-context quotes.
+The Reactome TAS rows all assert `nucleoplasm`; although most cached event summaries describe pathway-level PPAR, LXR, Notch, or RXR events rather than exposing the exact event compartment, the Reactome CSL-NCOR event explicitly places TBL1X/TBL1XR1-containing NCOR machinery with DNA-bound transcriptional complexes, so the repeated nucleoplasm assertions are accepted.
