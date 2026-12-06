@@ -3275,3 +3275,12 @@ validate-families: ensure-panther-members
     echo "Validating residue numbers reported on reference findings..."
     uv run python -m ai_gene_review.validation.finding_residue_mappings || rc=1
     exit $rc
+
+# Report AlphaFold DB confidence features for UniProt accessions: the entry metadata plus
+# the spans derived from its per-residue pLDDT (confidently folded stretches, likely-disordered
+# stretches, frayed termini). Structural context for a review, never evidence for a term on its
+# own: pLDDT says how confident the predictor was, not whether an annotation is right.
+# Example: just afdb Q9H6L5
+# Example: just afdb Q9H6L5 Q9Y6I9 -o genes/human/RETREG1/RETREG1-bioinformatics/afdb.yaml
+afdb *args="":
+    uv run ai-gene-review alphafold {{args}}

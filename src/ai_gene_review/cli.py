@@ -5995,6 +5995,85 @@ def panther_report_stats(
     )
 
 
+@app.command("alphafold")
+def alphafold(
+    accessions: Annotated[
+        List[str],
+        typer.Argument(help="UniProt accessions to look up in the AlphaFold Database."),
+    ],
+    output: Annotated[
+        Optional[Path],
+        typer.Option("--output", "-o", help="Write YAML here instead of stdout."),
+    ] = None,
+    min_span_length: Annotated[
+        int,
+        typer.Option(help="Shortest span reported as a confident or disordered feature."),
+    ] = 5,
+    disorder_threshold: Annotated[
+        float,
+        typer.Option(help="pLDDT below which a residue counts as not confidently folded."),
+    ] = 70.0,
+    cache_dir: Annotated[
+        Optional[Path],
+        typer.Option(help="Where to cache AFDB responses (default: <cwd>/.cache/alphafold)."),
+    ] = None,
+    refresh: Annotated[
+        bool, typer.Option("--refresh", help="Re-fetch even when a cached response exists.")
+    ] = False,
+):
+    """Report AlphaFold DB confidence features for UniProt accessions.
+
+    Emits, per accession, the AFDB entry metadata plus the spans derived from
+    its per-residue pLDDT: which stretches are confidently folded, which look
+    disordered, and how much of each terminus is frayed.
+
+    This is structural *context*, not evidence for a GO term on its own: a
+    pLDDT profile records how confident the predictor was, not whether an
+    annotation is right. It does not locate transmembrane segments, ligand
+    pockets or active sites, and ``is_complex`` only reports whether AFDB holds
+    a quaternary prediction for the accession.
+
+    Example:
+        ai-gene-review alphafold P38113 -o adh5-afdb.yaml
+    """
+    from ai_gene_review.etl.alphafold import (
+        AlphaFoldLookupError,
+        DEFAULT_CACHE_DIR,
+        fetch_confidence_profile,
+    )
+
+    cache = DEFAULT_CACHE_DIR if cache_dir is None else cache_dir
+    profiles: dict[str, dict] = {}
+    failures = 0
+    for accession in accessions:
+        try:
+            profile = fetch_confidence_profile(
+                accession,
+                min_span_length=min_span_length,
+                disorder_threshold=disorder_threshold,
+                cache_dir=cache,
+                refresh=refresh,
+            )
+        except AlphaFoldLookupError as error:
+            # One missing model should not abandon the rest of the batch.
+            typer.echo(f"✗ {error}", err=True)
+            failures += 1
+            continue
+        profiles[accession] = profile.to_dict()
+
+    import yaml as _yaml
+
+    rendered = _yaml.safe_dump(profiles, sort_keys=False, default_flow_style=False)
+    if output is None:
+        typer.echo(rendered)
+    else:
+        output.parent.mkdir(parents=True, exist_ok=True)
+        output.write_text(rendered)
+        typer.echo(f"✓ Wrote {output} ({len(profiles)} entries).", err=True)
+    if failures and not profiles:
+        raise typer.Exit(code=1)
+
+
 def main():
     """Main entry point for the CLI."""
     app()
