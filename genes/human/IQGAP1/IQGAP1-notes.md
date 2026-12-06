@@ -1,0 +1,14 @@
+# IQGAP1 curation notes
+
+## Evidence scope
+
+`just deep-research-openai human IQGAP1` could not run in this workspace because the local command reported that the OpenAI provider was unavailable and only `claude_code` was configured. A fallback `just deep-research human IQGAP1 --provider perplexity` also failed because the provider was unavailable locally. I therefore reviewed the cached UniProt, GOA, Reactome, and primary publication files directly rather than using a provider synthesis.
+
+## Key decisions
+
+- Core biochemical activities are active CDC42/RAC binding with stabilization of the GTP-bound state, F-actin binding, calmodulin binding, and PtdInsP3 binding. The family should not inherit `GO:0005096` GTPase activator activity from fungal/Dictyostelium IQGAP-like proteins with conventional GAP activity.
+- IQGAP1 has a well-supported non-core MAPK scaffold output through B-Raf/MEK/ERK and EGFR signaling. These rows are retained as non-core because they are pathway outputs of the same multidomain scaffold rather than the conserved Rho/F-actin core.
+- Nuclear, apical, ruffle, cell-junction, RNP-granule, midbody and microtubule rows describe specialized pools or proteomic detections and are kept only where the cached paper or a curated Reactome/UniProt record directly states the claim.
+- Abstract-only or supplementary-table proteomics rows were left `UNDECIDED` where the cached text did not name IQGAP1 in the assayed compartment.
+- PMID:22662192 and Reactome support IQGAP1 association with nephrin and slit-diaphragm proteins in podocytes, so the podocyte rows are judged against those primary podocyte barrier data rather than left as evidence gaps.
+- Several electronic transfers to growth-factor-specific processes, neuron projections and polarized epithelial membranes remain `UNDECIDED` where the cached evidence does not let this review check the exact claim row-by-row.
