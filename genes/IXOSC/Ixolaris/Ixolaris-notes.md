@@ -55,3 +55,11 @@
   characterized tick FX/FXa-binding anticoagulant. Treat both as likely
   PANTHER over-propagation and raise a candidate split or narrowing request for
   PTN009189638.
+
+- Following the Penthalaris and Salp14 reviews, the host-process assertion uses
+  `GO:1900047` negative regulation of hemostasis rather than `GO:0030195`
+  negative regulation of blood coagulation for this I. scapularis salivary
+  anticoagulant. `GO:1900047` captures the direct host-hemostasis process, and
+  the inter-organism fallback term `GO:0035821` modulation of process of
+  another organism can wait for GO consensus on how to handle vector salivary
+  anticoagulants.
