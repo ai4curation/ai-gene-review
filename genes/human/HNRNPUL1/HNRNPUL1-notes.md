@@ -28,7 +28,7 @@ PRMT2 paper reports that "HRMT1L1 is responsible for specific E1B-AP5
 methylation in vivo" [PMID:11513728]. The BRD7 reporter-assay paper concludes
 that "complex formation between BRD7 and E1B-AP5 links chromatin events" to
 transcriptional regulation [PMID:12489984], and the review captures that work
-with non-core direction-specific transcription-regulation rows.
+with direction-specific RNA polymerase II transcription-regulation rows.
 
 `just paint-losses human HNRNPUL1` reported no IRD or IKR loss on the HNRNPUL1
 lineage. I accepted the PTHR12381 PAINT RNA-binding and splicing rows because
