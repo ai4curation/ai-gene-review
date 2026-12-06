@@ -13,12 +13,8 @@
 - Rong et al. expressed the mature peptide and showed whole-cell patch-clamp
   inhibition of tetrodotoxin-sensitive dorsal-root-ganglion sodium currents and
   selective inhibition of human Nav1.7/SCN9A among tested sodium-channel
-  subtypes. This directly supports `GO:0008200` ion channel inhibitor activity.
-- GO currently has `GO:0008200` ion channel inhibitor activity and `GO:0017080`
-  sodium channel regulator activity, but it does not have a
-  sodium-channel-inhibitor molecular-function child. This review therefore adds
-  `GO:0008200` and requests the more exact child instead of adding both a broad
-  inhibitor term and a separate broad sodium-channel regulator term.
+  subtypes. This directly supports `GO:0019871` sodium channel inhibitor
+  activity; no new GO molecular-function term is needed.
 - The paper frames ISTX-I as a tick salivary neurotoxin that might reduce host
   pain or itch signaling during feeding, but it assays recombinant peptide
   against neurons and cloned host channels rather than ISTX loss of function
