@@ -736,8 +736,9 @@ validators.
    from the pathway; optionally Hedgehog/Patched on #14275.
 5. **Ligands and *cellular response to* terms (GO question, #15477):** the VEGFA review once
    REMOVEd *cellular response to vascular endothelial growth factor stimulus* while ACCEPTing
-   *vascular endothelial growth factor signaling pathway*, which is part_of it. Batch 4 (#7720)
-   resolved the inconsistency: both rows are now KEEP_AS_NON_CORE. Still open is whether GO wants
+   *vascular endothelial growth factor signaling pathway*, which is part_of it. #5975 resolved
+   the inconsistency: all three GO:0035924 rows are now KEEP_AS_NON_CORE, because removing them
+   would contradict the accepted GO:0038084. Still open is whether GO wants
    a ligand to carry the receptor-side *cellular response to* term at all; decide alongside #15477.
 6. Check the fly over-annotation (O) calls against data before acting on them.
 7. **Decision 4 is applied unevenly.** EDN2, CCL19, CCL21, APOA1, PNOC, DLL4, JAG1 (#7542)
