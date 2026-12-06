@@ -1,0 +1,6 @@
+# KMT2A review notes
+
+- OpenAI deep research was not available in this checkout: `just deep-research-openai human KMT2A` failed with `Provider 'openai' not available. Available: claude_code`. I therefore based the draft on the cached UniProt/GOA records, PAINT tree summaries, Reactome event records and cached primary papers.
+- PANTHER PTHR45838 places the three KMT2A IBA rows at PTN002911713, a eukaryotic speciation node that contains the KMT2A and KMT2B subfamilies. KMT2A is itself a PAINT seed for `GO:0035097` histone methyltransferase complex, `GO:0042800` histone H3K4 methyltransferase activity and `GO:0045893` positive regulation of DNA-templated transcription, so the IBA rows are biologically sound and do not need propagation overrule metadata.
+- The cached Reactome events that annotate KMT2A to nucleoplasm describe nuclear MLL1 activities but do not literally state `nucleoplasm`. Those rows are left `UNDECIDED` rather than quoting nucleus or chromatin evidence for the narrower compartment.
+- The two Reactome cytosol rows come from TASP1 cleavage events. The cached event states that TASP1 localizes to light-membrane and cytosolic fractions and cleaves KMT2A, but KMT2A itself is curated as nuclear, so these rows are marked over-annotated pending clearer direct evidence for a cytosolic KMT2A pool.
