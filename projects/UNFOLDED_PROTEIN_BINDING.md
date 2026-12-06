@@ -442,9 +442,12 @@ apply consistently across species.
 > carry mixed actions across their rows, and the rule for collapsing those to one count is not
 > recorded here). The numbers above are therefore left as-is rather than adjusted by hand.
 > Anyone refreshing this table should first state the counting basis, then regenerate it from
-> the YAMLs. COX20 has now landed upstream: SGD replaced its obsolete `GO:0051082` row with
-> a direct `GO:0044183` IDA. The three `OVER_ANNOTATED` → `MODIFY → GO:0044183` corrections
-> to CNE1, CPR6 and CPR7 below are not yet reflected in these counts.
+> the YAMLs. The four `OVER_ANNOTATED` → `MODIFY → GO:0044183` corrections
+> to CNE1, COX20, CPR6 and CPR7 below are not yet reflected in these counts. COX20 stays in
+> that list even though SGD has landed a direct `GO:0044183` IDA upstream: this footnote
+> tracks which recorded *review actions* the counts are stale against, and COX20's retired
+> `GO:0051082` row is still `action: MODIFY` with `proposed_replacement_terms: [GO:0044183]`,
+> so the upstream change does not settle the bookkeeping.
 
 ### Species breakdown
 
