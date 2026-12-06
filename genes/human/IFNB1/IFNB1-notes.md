@@ -238,3 +238,57 @@ IFN-beta is a licensed MS drug [UniProt `CC PHARMACEUTICAL` "Alleviates the
 exacerbations of multiple sclerosis (MS)"; Avonex/Betaseron/Rebif]. The pivotal
 trials are cited on the record [PMID:8469318, PMID:8469319] but are not GO
 annotations and are not added here.
+
+## Review follow-up (2026-12-06): ontology checks behind the four requested changes
+
+PR #7521 drew a `CHANGES_REQUESTED` review. Working through it changed two of the
+four items, so the checks are recorded here.
+
+**`GO:0045087` innate immune response is genuinely entailed by the accepted
+`GO:0060337`.** The review asked whether the `TOO_GENERAL` verdict had any kept
+descendant behind it, on the reading that `GO:0060337`'s parents (`GO:0019221`,
+`GO:0071357`) do not sit under the immune branch. They do not, but the path runs
+one level further up than the immediate parents: `GO:0060337` is_a `GO:0071357`
+cellular response to type I interferon is_a `GO:0034340` response to type I
+interferon, and `GO:0034340` has two is_a parents — `GO:0034097` response to
+cytokine **and `GO:0045087` innate immune response**. QuickGO's is_a/part_of
+ancestor closure for `GO:0060337` accordingly contains `GO:0045087`, `GO:0006955`,
+`GO:0006952` and `GO:0006950` (checked 2026-12-06 via
+`QuickGO/services/ontology/go/terms/GO:0060337/ancestors`, with direct parents
+read from OLS4 `hierarchicalParents`). The verdict stands; the reasons now state
+the chain so the next reader does not have to re-derive it. The three cosmetic
+cases were re-pointed at the nearest kept child instead: `GO:0051607` → `GO:0006952`
+→ `GO:0006950`, and `GO:0002250`/`GO:0006959` directly under `GO:0006955`.
+
+**`GO:0005615` extracellular space is obsolete, so the `GO:0005576` rows cannot be
+refined.** The review asked for extracellular space as the resolved compartment,
+citing GO_Central's use of it for the sibling interferon IFNL4. GO obsoleted
+`GO:0005615` on 2026-03-06 with `replaced_by GO:0005576` and the comment "This
+term was obsoleted because it represents the same concept as extracellular region;
+GO:0005576" (QuickGO, checked 2026-12-06); its name is now "obsolete extracellular
+space". Extracellular region is therefore as precise as GO can express this
+location, authoring a `NEW GO:0005615` row would trip the `obsolete_authored_term`
+check, and no human review in the corpus carries a `NEW GO:0005615` row. The
+IFNL4 GOA row predates the merge. This is noted on the EXP `GO:0005576` row.
+
+The other two items were real and are fixed: the AgBase `source_defects.slot`
+is now `GO_ID` (it was `Evidence_Code`, which would have told AgBase their evidence
+code was a GO term), and the `description` no longer calls IFN-beta the only type I
+interferon outside the IFNA cluster — IFN-epsilon and IFN-kappa are too; the claim
+that survives is single-gene, non-clustered.
+
+**InterPro2GO.** The per-gene `GO:0005126` → `GO:0005132` MODIFY is now also an
+`INTERPRO` source defect, since `IPR000471` is a family-level signature (current
+name "Interferon type I", checked against the InterPro API; the review previously
+called it "Interferon alpha/beta/delta", an older name) and every member is a type
+I interferon ligand. Its other two mappings, `GO:0006952` and `GO:0005576`, are not
+disputed.
+
+**UniProt's experimentally cited FUNCTION references** are now in `references`:
+PMID:10049744 (IFN-beta-selective IFNAR1/IFNAR2c co-immunoprecipitation),
+PMID:7665574 (only IFNAR2L reconstitutes JAK/STAT and antiviral response),
+PMID:6171735 (single amino-acid change abolishing antiviral activity) and
+PMID:9342320 (the 2.2 A crystal structure behind the fold, disulfide and
+glycosylation sentences). All four are abstract-only in the cache; PMID:6171735
+has no abstract text at all, so its substitution is quotable only from the UniProt
+feature lines.
