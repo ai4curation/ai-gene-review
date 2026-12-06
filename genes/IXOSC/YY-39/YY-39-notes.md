@@ -24,7 +24,15 @@
   YY-39 bound purified GPIIb/IIIa in a dose-dependent manner.
 
 - I added `GO:0005178` integrin binding and `GO:0090331` negative regulation of
-  platelet aggregation. I did not add a broader blood-coagulation or thrombosis
-  process row because the rat arteriovenous shunt and mouse tail thrombosis
-  experiments are in vivo consequences of platelet inhibition rather than the
-  direct process YY-39 executes.
+- I added `GO:0005178` integrin binding and `GO:1900047` negative regulation of
+  hemostasis. The more platelet-specific `GO:0090331` negative regulation of
+  platelet aggregation names the host platelet process directly; the
+  taxon-compatible hemostasis term follows the precedent from Aedes Aegyptin and
+  the Anopheles D7 proteins.
+
+- Q4PMW1 carries the UniProt `Toxin`, `Hemostasis impairing toxin` and
+  `Platelet aggregation inhibiting toxin` keywords, but I did not add
+  `GO:0090729` toxin activity from the abstract-only 2015 paper. The available
+  text supports direct integrin binding, platelet-aggregation inhibition and
+  downstream antithrombotic activity, but does not show that YY-39 initiates a
+  pathogenic state in the host.
