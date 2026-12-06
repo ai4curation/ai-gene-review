@@ -63,6 +63,10 @@ PfRH2 family, but not a RH2a-specific heparin-binding annotation.
   interaction is credible for the RH2 family, but the shared PfRH2a/PfRH2b
   antibody makes it unclear whether RH2a itself binds heparin.
 
+The merged RH2b review kept an equivalent heparin-binding row as non-core on
+the same native-band evidence. This RH2a review leaves the row undecided because
+the shared S3 antibody does not resolve RH2a-specific heparin binding.
+
 ## PANTHER and PAINT
 
 RH2a has UniProt cross-references to `PTHR13270` and `PTHR13270:SF14`, but no
