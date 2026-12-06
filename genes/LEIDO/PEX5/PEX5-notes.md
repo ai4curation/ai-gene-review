@@ -1,0 +1,39 @@
+# PEX5 notes
+
+## Deep research
+
+`just deep-research LEIDO PEX5 --provider perplexity` was attempted after
+seeding the review, but `agentapi` was not available on `PATH` and the command
+reported only `claude_code` as an available provider. No generated
+`PEX5-deep-research-*.md` file was written; the literature synthesis for this
+review is instead recorded in `PEX5-deep-research-manual.md`.
+
+## Annotation decisions
+
+The three direct `GO:0000268` rows are all true for LdPEX5. PMID:10788481
+measured full-length and C-terminal LdPEX5 binding to an XPRT PTS1 cargo;
+PMID:15929724 mapped the LdPEX5 surface that docks the PTS1-laden receptor at
+LdPEX14; PMID:38675653 purified the C-terminal LdPEX5 TPR domain and measured
+binding to PTS1 peptides from three glycosomal matrix cargos.
+
+The single `GO:0005515 protein binding` row is removed under the generic
+protein-binding policy even though the underlying LdPEX5-LdPEX14 interaction
+is well supported. The row is biologically represented by the existing
+`GO:0016560 protein import into peroxisome matrix, docking` row.
+
+`GO:0034468 glycosome lumen` is kept as non-core. UniProt's SubCell mapping
+faithfully follows its glycosome-matrix statement, and PEX5-family receptors
+enter the matrix transiently during the import cycle, but the direct
+experiment only resolves LdPEX5 as predominantly cytosolic with a
+glycosome-associated pool. The core review therefore names cytosol and
+peroxisomal membrane, not glycosome lumen.
+
+## PANTHER and PAINT
+
+UniProt places A0A3S7X906 in PEX5 family `PTHR10130:SF0`. The cached PAINT
+slice has `GO:0000268`, `GO:0005778`, `GO:0005829` and `GO:0016560` IBDs at
+the PEX5-family Eukaryota node `PTN000014838`; GOA has corresponding
+TreeGrafter or UniProt IEA rows for L. donovani, but no GO-Central IBA rows
+because L. donovani is not currently receiving PAINT IBA in this project. The
+review records that as a candidate PAINT/GOA coverage request rather than a
+biological propagation defect.
