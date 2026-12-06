@@ -47,3 +47,21 @@ Followed up on PR #3733 by changing the PMID:8078902-backed `GO:0005739
 mitochondrion` row from `KEEP_AS_NON_CORE` to `REMOVE`: the term is true for
 Cox17, but the row's COX10 reference makes the evidence chain invalid, and
 GO:0005739 is independently retained through the two HDA rows.
+
+That change was then reverted, also on PR #3733, and the row is back at
+`KEEP_AS_NON_CORE`. An unsound citation is not grounds for retracting a true
+claim: `REMOVE` is never the way to drop a true-but-broad term or to
+deduplicate rows sharing one, and `projects/ORGANELLES.md` keeps a
+direct-evidence root-organelle row unless the organelle claim itself fails.
+Cox17's mitochondrial localization is not in doubt, and the two HDA
+`GO:0005739` rows are `KEEP_AS_NON_CORE`, so all three rows on the root term
+now carry the same action. The real finding — that `PMID:8078902` is the COX10
+heme A:farnesyltransferase cloning paper, not a COX17 study — is recorded
+instead as a `WRONG_REFERENCE` `review.source_defects` entry (resource `MGI`,
+slot `DB:Reference`, `requested_change: CHECK`, `confidence: PROBABLE`) on both
+rows that cite it, so `just export-source-defects` emits it in the MGI report.
+Confidence stops at `PROBABLE` because `PMID:8078902` is abstract-only in our
+cache, and the intended paper was not identified. The `GO:0018343` protein
+farnesylation row keeps its `REMOVE`, which stands on term-level grounds:
+heme A:farnesyltransferase farnesylates heme, not protein, so no gene in the
+cited paper performs the annotated activity.
