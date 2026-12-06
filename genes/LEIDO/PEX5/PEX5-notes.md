@@ -39,3 +39,12 @@ not currently receiving PAINT IBA in this project; `GO:0030674` and
 `GO:0016561` are larger coverage gaps because no L. donovani GOA row covers
 either term at all. The review records that as a candidate PAINT/GOA coverage
 request rather than a biological propagation defect.
+
+QuickGO checks on 2026-12-06 returned `GO:0005777 peroxisome` and
+`GO:0042579 microbody` among the `is_a`/`part_of` ancestors of
+`GO:0020015 glycosome`, and returned `GO:0005778 peroxisomal membrane`,
+`GO:0031903 microbody membrane`, `GO:0020015 glycosome`, and `GO:0005777
+peroxisome` among the `is_a`/`part_of` ancestors of `GO:0046860 glycosome
+membrane`. The GOA `peroxisome` and `peroxisomal membrane` rows are therefore
+true in GO parentage; the `peroxisomal membrane` row is still modified to the
+taxon-specific glycosome membrane term for clarity.

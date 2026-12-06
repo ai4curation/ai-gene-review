@@ -36,8 +36,10 @@ function for LdPEX5.
 
 A0A3S7X906 is in PANTHER family `PTHR10130:SF0`. The cached PTHR10130 PAINT
 table places `GO:0000268 peroxisome signal sequence receptor activity`,
-`GO:0005778 peroxisomal membrane`, `GO:0005829 cytosol` and `GO:0016560
-protein import into peroxisome matrix, docking` at `PTN000014838`, the
-Eukaryota node for the PEX5 family. GOA currently provides L. donovani with
-UniProt/TreeGrafter IEA rows, but no GO-Central IBA rows, so those four terms
-are recorded as a candidate PAINT/GOA coverage request for TriTrypDB.
+`GO:0030674 protein-macromolecule adaptor activity`, `GO:0005778 peroxisomal
+membrane`, `GO:0005829 cytosol`, `GO:0016560 protein import into peroxisome
+matrix, docking` and `GO:0016561 protein import into peroxisome matrix,
+translocation` at `PTN000014838`, the Eukaryota node for the PEX5 family. GOA
+currently provides L. donovani with UniProt/TreeGrafter IEA rows, but no
+GO-Central IBA rows, so those six terms are recorded as a candidate PAINT/GOA
+coverage request for TriTrypDB.
