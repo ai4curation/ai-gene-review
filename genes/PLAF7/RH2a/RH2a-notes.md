@@ -36,8 +36,8 @@ PfRH2b-mediated but not PfRH2a-mediated invasion in 3D7 parasites.
 
 `PMID:24212193` directly detected a PfRH2-family band in heparin affinity
 chromatography, but the antibody used for PfRH2 did not separate RH2a from
-RH2b. Heparin is best treated as a soluble sulfated-polysaccharide inhibitor
-that can bind many apical ligands, not as RH2a's physiological host receptor.
+RH2b. The current evidence therefore supports heparin binding by the native
+PfRH2 family, but not a RH2a-specific heparin-binding annotation.
 
 ## Annotation decisions
 
@@ -59,9 +59,9 @@ that can bind many apical ligands, not as RH2a's physiological host receptor.
 - The `GO:0098609 cell-cell adhesion` ISS transfer from P. vivax RBP2 is
   correct at the level of erythrocyte binding but generic; it is modified to
   `GO:0044650 adhesion of symbiont to host cell`.
-- The `GO:0008201 heparin binding` row is kept as non-core. The biochemical
-  interaction is credible for the RH2 family, but it is not the unidentified
-  physiological erythrocyte receptor-binding activity that defines RH2a.
+- The `GO:0008201 heparin binding` row is left undecided. The biochemical
+  interaction is credible for the RH2 family, but the shared PfRH2a/PfRH2b
+  antibody makes it unclear whether RH2a itself binds heparin.
 
 ## PANTHER and PAINT
 
