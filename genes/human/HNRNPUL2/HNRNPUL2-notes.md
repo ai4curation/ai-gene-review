@@ -11,7 +11,10 @@ HNRNPUL2 has a narrower direct literature record than HNRNPU, but it is
 directly assayed in the HNRNPUL1/2 DNA-damage paper. I kept the conserved
 nuclear RNA-binding claim because PAINT places `GO:0003723` RNA binding at the
 PTHR12381 root and the protein retains the HNRNP U-like SAP, SPRY and
-AAA-domain architecture. I left exact HPA nucleoplasm and Ensembl synapse
+AAA-domain architecture. The two human mRNA-interactome HDA rows are also
+accepted by deference to the UniProt curator who could read their hit tables:
+their abstract-only local caches describe the capture protocols but do not
+expose the HNRNPUL2 hits. I left exact HPA nucleoplasm and Ensembl synapse
 transfers `UNDECIDED`, because the cached rows do not expose HNRNPUL2-specific
 evidence for those locations.
 
