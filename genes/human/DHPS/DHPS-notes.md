@@ -45,11 +45,16 @@ they are over-annotations.
 
 PAINT currently places `GO:0005737`, `GO:0008216`, and `GO:0034038` IBD rows at
 the PTHR11703 family root `PTN000193988`. The human DHPS IBA rows are safe
-because P49366 is an experimental seed for the two process/activity rows and the
-nearest mammalian seed is the rat ortholog. The root node is broader than the
+because P49366 is an experimental seed for the spermidine and DHPS-activity rows, the nearest
+mammalian cytoplasm seed is the mouse ortholog, and the nearest mammalian seed for spermidine
+metabolism and DHPS activity is the rat ortholog. The root node is broader than the
 experimental seed distribution, though: every seed for all three root rows sits
 inside the eukaryotic branch (`PTN000193990` in PANTHER 19), and the root also
 covers bacterial deoxyhypusine-synthase-like proteins outside hypusine biology.
+
+UniProt lists the Short splice isoform `P49366-2` as inactive, so the review records that
+isoform-specific catalytic distinction separately from the generated `alternative_products`
+list.
 
 `PTHR11703:SF0` has the official label `DEOXYHYPUSINE SYNTHASE` and contains
 human DHPS. Its PANTHER entry list also contains diverged plant
