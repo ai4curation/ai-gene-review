@@ -17,4 +17,4 @@
   inner membrane. Park et al. 2014 also support a damage-induced mitochondrial outer-membrane pool that
   helps recruit SQSTM1/p62 and LC3 during mitophagy; those outer-membrane rows are kept as specific but
   non-core localization rows, and the SQSTM1/LC3 cargo-recognition role is proposed as non-core `NEW`
-  mitophagy and protein-macromolecule-adaptor rows.
+  mitophagy and mitochondrion-autophagosome-adaptor rows.
