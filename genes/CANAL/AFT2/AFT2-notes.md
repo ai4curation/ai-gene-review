@@ -35,15 +35,17 @@
 
 - Aft2 is an experimentally supported nuclear transcriptional regulator of the
   iron regulon and of morphogenesis-associated phenotypes, but the full-text
-  local papers do not directly assay DNA binding. The InterPro MF row was kept
+  local papers do not directly assay DNA binding. The InterPro IPR014842
+  DNA-binding transcription-factor row was kept as a sequence-based inference
   while the CGD MF ND row was accepted as a gap in direct molecular-function
   evidence.
 - The nucleus IDA and UniProt SubCell IEA rows were accepted because Aft2-GFP
   moves into the nucleus under all three assayed regulatory cues.
 - Intracellular iron ion homeostasis, cellular response to iron ion starvation
   and oxidative stress rows were kept as central AFT2 biology.
-- The GO:0006355 ISS row was narrowed to GO:0006357 to match Aft2's nuclear
-  Pol-II transcription regulatory role in C. albicans.
+- The GO:0006355 ISS row was narrowed to the supported positive and negative
+  RNA-polymerase-II transcription regulatory children to match Aft2's nuclear
+  regulatory roles in C. albicans.
 - The GO:0007155 cell adhesion row was redirected to GO:0007162 negative
   regulation of cell adhesion because aft2/aft2 loss-of-function cells have
   increased flocculation, hydrophobicity and polystyrene adhesion.
