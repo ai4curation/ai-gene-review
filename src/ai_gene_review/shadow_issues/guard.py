@@ -18,6 +18,10 @@ a git ``commit-msg`` hook or a Claude Code hook without the project environment:
 
     python3 src/ai_gene_review/shadow_issues/guard.py MESSAGE_FILE [...]
 
+The scheduled comment sweep passes ``--jsonl``: each line of the file is a JSON
+object with the posted text in ``body`` and a link to it in ``url``, and every
+hazard is reported against that link (see :func:`find_hazards_in_items`).
+
 >>> find_notification_hazards("Fixes #12 in this repo")
 []
 >>> [h.kind for h in find_notification_hazards("See geneontology/go-annotation#6606")]
@@ -38,8 +42,10 @@ a git ``commit-msg`` hook or a Claude Code hook without the project environment:
 
 from __future__ import annotations
 
+import json
 import re
 import sys
+from collections.abc import Iterable
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -123,17 +129,48 @@ def strip_git_comments(text: str) -> str:
     return "\n".join(line for line in text.splitlines() if not line.startswith("#"))
 
 
+def find_hazards_in_items(lines: Iterable[str]) -> list[tuple[str, Hazard]]:
+    """Check JSON-lines items (``{"url": ..., "body": ...}``); pair hazards with urls.
+
+    Blank lines are skipped and a missing or null ``body`` counts as empty text.
+
+    >>> lines = [
+    ...     '{"url": "u1", "body": "fine"}',
+    ...     '',
+    ...     '{"url": "u2", "body": "see geneontology/go-annotation#1"}',
+    ...     '{"url": "u3", "body": null}',
+    ... ]
+    >>> [(url, h.kind) for url, h in find_hazards_in_items(lines)]
+    [('u2', 'shorthand_reference')]
+    """
+    found: list[tuple[str, Hazard]] = []
+    for line in lines:
+        if not line.strip():
+            continue
+        item = json.loads(line)
+        for hazard in find_notification_hazards(item.get("body") or ""):
+            found.append((item["url"], hazard))
+    return found
+
+
 def main(argv: list[str]) -> int:
     """Check each named file; exit 1 on any hazard.
 
     With ``--commit-msg`` the files are git commit messages, whose ``#`` lines are
     template comments; otherwise (PR bodies, where ``#`` starts a heading) every
-    line is checked.
+    line is checked. With ``--jsonl`` each file holds one posted item per line
+    (see :func:`find_hazards_in_items`) and hazards are reported by item url.
     """
     commit_msg = "--commit-msg" in argv
+    jsonl = "--jsonl" in argv
     found = False
-    for name in (a for a in argv if a != "--commit-msg"):
+    for name in (a for a in argv if a not in ("--commit-msg", "--jsonl")):
         text = Path(name).read_text()
+        if jsonl:
+            for url, hazard in find_hazards_in_items(text.splitlines()):
+                found = True
+                print(f"{url}: {hazard}", file=sys.stderr)
+            continue
         if commit_msg:
             text = strip_git_comments(text)
         for hazard in find_notification_hazards(text):

@@ -289,6 +289,42 @@ def test_guard_script_keeps_markdown_headings_but_drops_commit_comments(tmp_path
     assert run.returncode == 0
 
 
+def test_guard_script_jsonl_reports_each_offending_url(tmp_path):
+    """The scheduled comment sweep feeds the guard one posted item per line."""
+    items = tmp_path / "items.jsonl"
+    items.write_text(
+        "\n".join(
+            json.dumps(item)
+            for item in [
+                {"url": "https://example.org/c1", "body": "ok, see #12"},
+                {"url": "https://example.org/c2", "body": f"thanks {AT}ValWood"},
+                {"url": "https://example.org/c3", "body": None},
+                {
+                    "url": "https://example.org/c4",
+                    "body": "geneontology/go-annotation#1",
+                },
+            ]
+        )
+        + "\n"
+    )
+    run = subprocess.run(
+        [sys.executable, str(GUARD), "--jsonl", str(items)],
+        capture_output=True,
+        text=True,
+    )
+    assert run.returncode == 1
+    reported = [line.split(": ")[0] for line in run.stderr.splitlines()[:-1]]
+    assert reported == ["https://example.org/c2", "https://example.org/c4"]
+    clean = tmp_path / "clean.jsonl"
+    clean.write_text(json.dumps({"url": "u", "body": "fine"}) + "\n")
+    assert (
+        subprocess.run(
+            [sys.executable, str(GUARD), "--jsonl", str(clean)], capture_output=True
+        ).returncode
+        == 0
+    )
+
+
 @pytest.mark.parametrize(
     "command,blocked",
     [
