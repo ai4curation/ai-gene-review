@@ -160,3 +160,36 @@ Operational notes for whoever picks this up:
   than a plain run. The four gaps parked by the outage (BACSU plsY, BACSU plsC,
   CHLRE MITH1, CANAL CYB5) are still OPEN and their hypothesis texts and launch
   commands were preserved for one-line resubmission.
+
+## OpenScientist attempts on `kgap-plsy-g1p-in-vivo` (2026-12-07)
+
+Three submissions were made after the service recovered. None returned a report, so
+this gap stays **OPEN** with no run wired into the review.
+
+- **Attempts 1 and 2** used the full hypothesis preserved from the parked batch:
+  PlsY's Michaelis constants for each glycerophosphate enantiomer set against the
+  measured cellular pools, plus the downstream committing step and the lipid-ratio
+  consistency check. Attempt 2 ended with `openscientist: job did not finish within
+  7200s; job ac0b9f63-a08e-4b5d-8048-af921ff780b4 has been cancelled`.
+- **Attempt 3** narrowed the prompt to the Km-versus-pool comparison alone, with the
+  downstream enzyme, the committing step and the lipid-ratio arithmetic explicitly
+  excluded, and `max_iterations=2` instead of 3. It ended identically: job
+  `d9b42f16-4ee4-49c4-ab7f-aa9ad3cbc385`, cancelled at 7200s.
+
+Two conclusions worth recording for anyone who returns to this gap.
+
+1. **Breadth was not the binding constraint.** Attempt 3 was designed to test exactly
+   that, by cutting the question to a single arithmetic comparison and halving the
+   iteration budget. It timed out at the same point, so the cost sat somewhere other
+   than the number of sub-questions asked.
+2. **There is no timeout headroom left.** 7200s is the maximum the client accepts
+   (`OpenScientistParams.timeout` is bounded by `le=7200`), so a fourth attempt
+   cannot be given more time, only a different question. The recipe injects
+   `--param timeout=7200` already.
+
+The framing remains the right one for a later attempt: the carried-forward numbers
+are a ~6 µM glycerol-1-phosphate pool out of a ~30 µM combined pool at a 4:1 ratio of
+the 3-phosphate to the 1-phosphate enantiomer, established by the
+`kgap-egsa-ara-operon-coupling` run on BACSU/egsA. No annotation action in this review
+depends on the unreturned result: the in vivo status of the glycerol-1-phosphate
+reaction was already recorded as unresolved, and nothing here changes it.

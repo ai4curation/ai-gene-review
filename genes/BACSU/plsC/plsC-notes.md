@@ -96,3 +96,33 @@ pathway of this organism's only LPAAT, not a side reaction of a paralog.
 - GO:0006644 IEA, GO:0008654 IEA: MODIFY to GO:0006654.
 - GO:0016746 IEA: MODIFY to GO:0003841 (true but entailed by the specific term).
 - NEW: GO:0032153 cell division site (IDA, PMID:15743965), septal-membrane localization of the enzyme.
+
+## OpenScientist attempts on `kgap-plsc-s-enantiomer-rate` (2026-12-07)
+
+Three submissions were made after the service recovered. None returned a report, so
+this gap stays **OPEN** with no run wired into the review.
+
+- **Attempts 1 and 2** used the full hypothesis from the parked batch. Attempt 2
+  ended with `openscientist: job did not finish within 7200s; job
+  ecabf124-e017-4d28-834b-909e0d5596da has been cancelled`.
+- **Attempt 3** narrowed the prompt to one question — whether the published
+  coupled-system product ratio can establish any stereo-preference at all once the
+  (S)-LPA concentration difference is accounted for — with active-site structure, the
+  PlsC-family structural survey and the pathway-wide enantiomer arithmetic explicitly
+  excluded, and `max_iterations=2` instead of 3. It ended identically: job
+  `4f4aca5c-490a-4b82-96a2-de8ff6927a25`, cancelled at 7200s.
+
+Two conclusions worth recording for anyone who returns to this gap.
+
+1. **Breadth was not the binding constraint.** Attempt 3 was designed to test exactly
+   that, by cutting the question to a single arithmetic check and halving the
+   iteration budget. It timed out at the same point.
+2. **There is no timeout headroom left.** 7200s is the maximum the client accepts
+   (`OpenScientistParams.timeout` is bounded by `le=7200`), so a fourth attempt
+   cannot be given more time, only a different question.
+
+The reasoning recorded above stands on its own and does not depend on the unreturned
+result: the (S)-LPA activity was never measured on a defined substrate, the one
+quantitative comparison is confounded by the in situ supply difference, and so no
+`NEW` annotation, core function or separate proposed term was made for the (S)
+reaction. That remains the review's position.
