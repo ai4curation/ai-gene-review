@@ -10,7 +10,7 @@ for t in terms:
             d = json.load(urllib.request.urlopen(urllib.request.Request(f"https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/{t}/history", headers={"Accept": "application/json"}), timeout=60)); break
         except Exception: time.sleep(2 ** a)
     r = d["results"][0]; allh[t] = r
-json.dump(allh, open("go_history.json", "w"))  
+json.dump(allh, open("go_history.json", "w"))  # written to the working directory
 cats = collections.Counter(h["category"] for r in allh.values() for h in r.get("history", []))
 print("categories:", dict(cats))
 for t, r in allh.items():
