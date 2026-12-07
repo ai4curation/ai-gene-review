@@ -26,3 +26,21 @@
   operant conditioning and other organismal physiology were treated as
   over-annotations unless the human receptor's own literature supported the
   specific process.
+
+## 2026-12-07 Ensembl over-annotation receipts
+
+These receipts document the transferred donor row behind each Ensembl Compara
+process row that remains MARK_AS_OVER_ANNOTATED after pre-review. The donor
+PMIDs are from QuickGO lookups of the rat or mouse ortholog on 2026-12-07; the
+verdict still rests on term granularity and the distinction between downstream
+organismal/tissue outputs and direct human tachykinin receptor work.
+
+- GO:0014057 positive regulation of acetylcholine secretion, neurotransmission: QuickGO donor check on 2026-12-07 found that the human TACR2 Ensembl `GO_REF:0000107` row was transferred from rat Tacr2/P16610; the corresponding experimental donor row cites PMID:12747940.
+- GO:0033685 negative regulation of luteinizing hormone secretion: QuickGO donor check on 2026-12-07 found that the human TACR2 Ensembl `GO_REF:0000107` row was transferred from rat Tacr2/P16610; the corresponding experimental donor row cites PMID:9376629.
+- GO:0035106 operant conditioning: QuickGO donor check on 2026-12-07 found that the human TACR2 Ensembl `GO_REF:0000107` row was transferred from rat Tacr2/P16610; the corresponding experimental donor row cites PMID:17324063.
+- GO:0043117 positive regulation of vascular permeability: QuickGO donor check on 2026-12-07 found that the human TACR2 Ensembl `GO_REF:0000107` row was transferred from rat Tacr2/P16610; the corresponding experimental donor row cites PMID:9374705.
+- GO:0043270 positive regulation of monoatomic ion transport: QuickGO donor check on 2026-12-07 found that the human TACR2 Ensembl `GO_REF:0000107` row was transferred from rat Tacr2/P16610; the corresponding experimental donor row cites PMID:11275010.
+- GO:0051602 response to electrical stimulus: QuickGO donor check on 2026-12-07 found that the human TACR2 Ensembl `GO_REF:0000107` row was transferred from rat Tacr2/P16610; the corresponding experimental donor row cites PMID:18440496.
+- GO:0070459 prolactin secretion: QuickGO donor check on 2026-12-07 found that the human TACR2 Ensembl `GO_REF:0000107` row was transferred from rat Tacr2/P16610; the corresponding experimental donor row cites PMID:9376629.
+- GO:0070472 regulation of uterine smooth muscle contraction: QuickGO donor check on 2026-12-07 found that the human TACR2 Ensembl `GO_REF:0000107` row was transferred from mouse Tacr2/P30549; the corresponding experimental donor row cites PMID:15647454.
+- GO:0070474 positive regulation of uterine smooth muscle contraction: QuickGO donor check on 2026-12-07 found that the human TACR2 Ensembl `GO_REF:0000107` row was transferred from rat Tacr2/P16610; the corresponding experimental donor row cites PMID:12390879.

@@ -33,3 +33,45 @@
   putative tumor metastasis suppressor NM23 provides a novel mechanism of GTPase
   regulation." The plasma-membrane assertion is true for TACR1, but that PMID is
   the wrong support and was recorded as a source defect on the row.
+
+## 2026-12-07 Ensembl over-annotation receipts
+
+These receipts document the transferred donor row behind each Ensembl Compara
+process row that remains MARK_AS_OVER_ANNOTATED after pre-review. The donor
+PMIDs are from QuickGO lookups of the rat or mouse ortholog on 2026-12-07; the
+verdict still rests on term granularity and the distinction between downstream
+organismal/tissue outputs and direct human tachykinin receptor work.
+
+- GO:0002118 aggressive behavior: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:17678879.
+- GO:0003051 angiotensin-mediated drinking behavior: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:9437747.
+- GO:0007611 learning or memory: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:21611833.
+- GO:0007616 long-term memory: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:19071162.
+- GO:0008217 regulation of blood pressure: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:18938661.
+- GO:0008306 associative learning: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:19071162.
+- GO:0009725 response to hormone: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:18195491.
+- GO:0010193 response to ozone: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:18390473.
+- GO:0010996 response to auditory stimulus: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:18178320.
+- GO:0014910 regulation of smooth muscle cell migration: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:21777465.
+- GO:0032224 positive regulation of synaptic transmission, cholinergic: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:17949415.
+- GO:0032230 positive regulation of synaptic transmission, GABAergic: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:19261870.
+- GO:0032355 response to estradiol: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:10342838.
+- GO:0032570 response to progesterone: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:10342838.
+- GO:0035094 response to nicotine: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:18037142.
+- GO:0035106 operant conditioning: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:17324063.
+- GO:0042713 sperm ejaculation: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:19170843.
+- GO:0042755 eating behavior: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:17141213.
+- GO:0045471 response to ethanol: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:18555214.
+- GO:0045760 positive regulation of action potential: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:18440151.
+- GO:0045777 positive regulation of blood pressure: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:18337316.
+- GO:0045778 positive regulation of ossification: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:17204323.
+- GO:0045907 positive regulation of vasoconstriction: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:18602450.
+- GO:0046887 positive regulation of hormone secretion: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:15613740.
+- GO:0048266 behavioral response to pain: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:18407414.
+- GO:0048660 regulation of smooth muscle cell proliferation: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:21777465.
+- GO:0050671 positive regulation of lymphocyte proliferation: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:18621988.
+- GO:0050679 positive regulation of epithelial cell proliferation: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:18390473.
+- GO:0051496 positive regulation of stress fiber assembly: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:17435548.
+- GO:0051602 response to electrical stimulus: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:18440496.
+- GO:0060083 smooth muscle contraction involved in micturition: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:18945947.
+- GO:0070472 regulation of uterine smooth muscle contraction: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from mouse Tacr1/P30548; the corresponding experimental donor row cites PMID:15647454.
+- GO:0070474 positive regulation of uterine smooth muscle contraction: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:12390879.
