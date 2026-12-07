@@ -101,3 +101,32 @@ Provenance: cached `publications/PMID_*.md` (abstract-only for 9288753, 9288754,
 21245381; full text for the rest), UniProt O14786, and `NRP1-phylo.yaml`
 (PANTHER PTHR46806). GO term identities/ancestry checked in the local GO sqlite
 and OLS.
+
+## Review round 1 (PR 7829) revisions
+
+- **Row-specific reasons** replace the single template reason that had been applied
+  to 121 rows. Developmental BP rows are grouped by the core function they
+  instantiate (vascular development under the VEGF co-receptor role; neuronal
+  guidance and nerve patterning under the semaphorin co-receptor role; ECM/integrin,
+  CDC42, RTK-adaptor and VEGFR2-trafficking roles as secondary signalling).
+- **GO:0005829 cytosol (IDA PMID:21245381)** -> MARK_AS_OVER_ANNOTATED. NRP1 is a
+  single-pass type I TM glycoprotein with an experimentally confirmed signal peptide
+  (UniProt FT SIGNAL 1..21) and a 44-residue cytoplasmic tail (TOPO_DOM 880..923);
+  it cannot reside free in the cytosol. Full text of PMID:21245381 (PMC3067908) could
+  not be retrieved, so not REMOVEd. The GO:0005737 TOO_GENERAL reasons now rest on
+  mitochondrial membrane and the endosome terms, not on cytosol (correcting the
+  earlier note above).
+- **GO:0005576 extracellular region**: EXP row explained by soluble isoform 2
+  (sNRP1, O14786-2) [PMID:10688880 "sNRP1 is secreted by cells as a 90-kDa protein that binds VEGF(165), but not VEGF(121)"];
+  IDA row by H. pylori HtrA shedding [PMID:34742300 "we identified human desmoglein-2 (hDsg2), neuropilin-1, ephrin-B2, and semaphorin-4D as novel extracellular HpHtrA substrates"].
+- **TOO_GENERAL** (is_a/part_of descendants asserted, checked in GO): GO:0043235
+  (GO:0002116), GO:0038084 and GO:0035924 (GO:0038190 VEGF-activated neuropilin
+  signaling pathway), GO:0009887 (GO:0003148), GO:0048666 (GO:0007411),
+  GO:0120035 (GO:0051491), GO:0043005 (GO:0030424), GO:0031410 (GO:0005769,
+  GO:0097443). Note GO:0048010 is NOT a GO descendant of GO:0038084 (its parent is
+  GO:0007169), so GO:0038190 is the entailing term.
+- **GO:0098978 glutamatergic synapse (IEA)** -> MARK_AS_OVER_ANNOTATED, consistent
+  with the postsynaptic membrane row from the same mouse transfer.
+- **GO:0005021 TAS PMID:9288753**: the reference (Cell 1997 Aug 22) predates the
+  identification of NRP1 as a VEGF165 receptor (PMID:9529250, Cell 1998 Mar 20);
+  recorded as a WRONG_REFERENCE source defect against PINC (CONFIRMED, CHECK).

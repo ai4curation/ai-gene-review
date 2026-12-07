@@ -64,3 +64,23 @@ partly distinct ligand specificity:
 Provenance: cached `publications/PMID_*.md` (abstract-only for 9288754, 9331348,
 11112349; full text for 25752543, 33082294), UniProt O60462, `NRP2-phylo.yaml`
 (PANTHER PTHR46806). GO ancestry checked in local GO sqlite via OLS/runoak.
+
+## Review round 1 (PR 7829) revisions
+
+- **Row-specific reasons** replace the single template reason that had been applied
+  to 41 rows; neuronal BP rows grouped under the semaphorin co-receptor role.
+- **GO:0038084 VEGF signaling pathway** -> ACCEPT (core). NRP2 has no
+  GO:0048010/GO:0038190 row, so this term carries its VEGF/VEGF-C co-receptor role;
+  added to that core function's directly_involved_in.
+- **GO:0002116 semaphorin receptor complex** -> ACCEPT, consistent with NRP1; added as
+  in_complex of the semaphorin co-receptor core function.
+- **GO:0005576 extracellular region**: explained by the secreted soluble isoform
+  s9NRP2 (O60462-6) [PMID:25752543 "We find that s9Nrp2 forms a stable dimer that potently inhibits VEGF-C/Nrp2 binding and cellular signaling"].
+- **GO:0005021 TAS PMID:9331348** (Neuron 1997 Sep) predates the first identification
+  of a neuropilin as a VEGF receptor (PMID:9529250, Cell 1998 Mar 20): WRONG_REFERENCE
+  source defect against PINC (CONFIRMED, CHECK).
+- **GO:0038023 TAS PMID:9288754**: the abstract identifies neuropilin-2 but shows no
+  NRP2 receptor activity; queried as SUSPECTED / CHECK (full text unread; candidate
+  PMID:9331348). The GO:0016020 TAS row on the same paper is apt and not queried.
+- Protein-binding REMOVE reason corrected: the interactor is mouse VEGF-C
+  (P97953-1), not the NRP1 partner list.
