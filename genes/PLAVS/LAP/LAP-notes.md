@@ -32,16 +32,23 @@ quotes only the abstract from that paper.
 - `GO:0070573` metallodipeptidase activity: keep as non-core. The Cys-Gly
   activity is real and Mn(2+)-dependent in vitro, but its Plasmodium
   glutathione-breakdown role remains postulated rather than directly tested.
-- `GO:0005737` cytoplasm: modify the PMID:19931315 EXP row to `GO:0005829`
-  cytosol because that row's own abstract-level evidence says PvLAP is
-  cytosolic; mark only the propagated cytoplasm row too general because its
-  electronic evidence stops at broad cytoplasm.
+- `GO:0005737` cytoplasm: do not modify the PMID:19931315 EXP row because the
+  cached abstract does not show the localization assay; propose a separate
+  `GO:0005829` cytosol IC row from the PANTHER and PROSITE
+  cytosolic-aminopeptidase signatures, and mark both cytoplasm rows too general
+  beside that IC row.
 - `GO:0008233` peptidase activity and `GO:0046872` metal ion binding: mark both
   true but too general beside the metalloaminopeptidase and metal-specific rows.
-- `GO:0006508` proteolysis, `GO:0043171` peptide catabolic process,
-  `GO:0008270` zinc ion binding and `GO:0030145` manganese ion binding: retain
-  these as supported, with zinc binding treated as a non-core metal that appears
-  in solved structures but is not the most activating in vitro cation.
+- `GO:0006508` proteolysis and `GO:0043171` peptide catabolic process: retain
+  these as supported. GO has `GO:0042540` hemoglobin catabolic process, but
+  Pv-M17 directly hydrolyzes cytosolic oligopeptides downstream of vacuolar
+  hemoglobin cleavage, so the broader peptide-catabolism term is the safest
+  direct process.
+- `GO:0008270` zinc ion binding and `GO:0030145` manganese ion binding: retain
+  both as non-core while the native Pv-M17 active-site metal remains unresolved.
+  Zn(2+) is curated by UniProt and present in solved structures; Mn(2+) and
+  Co(2+) stimulate the highest Leu-Mec activity in vitro, and Mn(2+) uniquely
+  supports the assayed Cys-Gly dipeptidase activity.
 
 ## PANTHER and PAINT follow-up
 
