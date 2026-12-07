@@ -330,6 +330,12 @@ cache-gocams *args="":
 gocam-index *args="":
     uv run ai-gene-review gocam-index {{args}}
 
+# Export review actions (default REMOVE/MODIFY/MARK_AS_OVER_ANNOTATED) as rows of GO's
+# annotation-review ticket sheet (TSV + CSV). See docs/annotation_review_sheet.md.
+# Example: just export-annotation-review-sheet --project projects/FOO.md -o reports/FOO-review --split-by-group
+export-annotation-review-sheet *args="":
+    uv run ai-gene-review export-annotation-review-sheet {{args}}
+
 # Collect structured source-database defects (review.source_defects and GO-CAM
 # activity_reviews[].source_defects) into reports/source-defects.tsv plus one
 # Markdown report per upstream resource in reports/source-defects/. See docs/source_defects.md.
