@@ -34,10 +34,11 @@ locally cached primary papers instead of writing a synthetic provider file.
   process row.
 - Lieskovska et al. 2015 showed narrower Borrelia/TLR dendritic-cell effects for
   Sialostatin-L than for L2, including Sialostatin-L inhibition of
-  Borrelia-induced IFN-beta in plasmacytoid dendritic cells. A separate 2015
+  TLR7-induced IFN-beta in plasmacytoid dendritic cells. A separate 2015
   IFN/JAK-STAT paper cited by UniProt on Q8MVB6 has a cached title and abstract
-  that describe Sialostatin-L2 rather than Sialostatin-L, so this review did
-  not add `GO:0039514`.
+  that describe Sialostatin-L2 rather than Sialostatin-L, so this review treats
+  its Q8MVB6 support as unverified and did not add the JAK/STAT-specific
+  `GO:0039514`.
 - Klein et al. 2015 showed that Sialostatin-L also suppresses mast-cell IL-9
   production through an IL-1/IRF4 transcriptional route, supporting the
   host-innate immune suppression row alongside the dendritic-cell evidence.
@@ -53,14 +54,13 @@ locally cached primary papers instead of writing a synthetic provider file.
 - Accepted `GO:0005576` because the mature protein has a signal peptide and is
   verified in tick saliva.
 - Marked TreeGrafter `GO:0005737` and `GO:0031982` as over-annotated. PTHR46186
-  is the correct cystatin family and the inhibitor function holds, but a root
-  cytoplasm/vesicle location from the broad family node is a poor fit for a
+  is the correct type-2 cystatin family and the inhibitor function holds, but
+  the root cytoplasm/vesicle IBDs from `PTN005285938` are a poor fit for a
   secreted salivary protein. The host dendritic-cell paper implies that
   Sialostatin-L reaches cathepsin S after exogenous uptake, but it does not
   directly localize the tick protein to a specific host vesicle lumen.
-- Added only the broad interspecies immune-suppression processes
-  `GO:0052170` and `GO:0039504`. More specific host antigen-presentation or
-  Toll-like-receptor terms would overstate the evidence or fail to distinguish
-  direct Sialostatin-L effects from stronger Sialostatin-L2 effects.
-  `GO:0039514` is not a child of `GO:0052170` and the stronger direct evidence
-  for IFN/JAK-STAT suppression belongs to Sialostatin-L2.
+- Added the broad interspecies immune-suppression processes `GO:0052170` and
+  `GO:0039504`, plus `GO:0039722` for the 2015 Sialostatin-L/TLR7 evidence. GO
+  has an MHC class I-specific interspecies antigen-presentation suppression
+  term but no MHC class II counterpart, so the review records a proposed new
+  term instead of forcing the adaptive row into an inexact existing term.
