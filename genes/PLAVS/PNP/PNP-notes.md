@@ -26,9 +26,9 @@ cached full text of PMID:19575810, and the existing PTHR43691 family review.
   mark too general beside the specific purine-nucleoside activity and process
   rows.
 - TreeGrafter `GO:0004850` uridine phosphorylase activity and `GO:0006218`
-  uridine catabolic process: remove them. PTHR43691 is substrate heterogeneous;
-  `PTN002885040` is seeded by UPP-like uridine phosphorylases, and PvPNP has
-  direct purine-substrate evidence.
+  uridine catabolic process: remove them. PTHR43691 and SF11 are substrate
+  heterogeneous; `PTN002885040` is seeded by uridine phosphorylases, and PvPNP
+  has direct purine-substrate evidence.
 - TreeGrafter `GO:0005829` cytosol: accept it as the expected location for a
   small soluble Plasmodium purine-salvage enzyme. The cytosol PAINT node is
   `PTN000477856`, distinct from the uridine-specific `PTN002885040` node.
@@ -37,23 +37,33 @@ cached full text of PMID:19575810, and the existing PTHR43691 family review.
 
 PNP is classified in PANTHER `PTHR43691` / `PTHR43691:SF11`, an NP-I
 nucleoside phosphorylase family that contains uridine phosphorylases, DeoD-type
-PNPs, and AMP nucleosidases. Its current *P. vivax* GOA has no IBA rows because
+PNPs, and AMP nucleosidases. SF11 itself mixes the 245 aa Plasmodium PNPs
+`A5K9M4`, `Q8I3X4` and `Q8T9Z7` with 252-296 aa uridine phosphorylases:
+*Escherichia coli* `P12758`, *Salmonella* `P0A1F6`/`P0A1F7`,
+*Klebsiella aerogenes* `O08444`, *K. pneumoniae* `P52671`,
+*Treponema pallidum* `O83990`, *Haemophilus influenzae* `P43770`,
+*Schistosoma mansoni* `G4VGI0`/`G4VGH9`, and *Caenorhabditis elegans*
+`Q23588`. Its current *P. vivax* GOA has no IBA rows because
 `PLAVS` is absent from the GO/PANTHER terminal export set documented in
 `projects/EUKARYOTIC_PATHOGENS/iba_zero_diagnosis.md`, and `just paint-losses
 PLAVS PNP` reports that `A5K9M4` is not a leaf of the current PTHR43691 PAINT
 tree.
 
-The existing PTHR43691 review groups SF2 and SF11 as bacterial DeoD-type purine
-nucleoside phosphorylases, while the PANTHER cross-reference labels `A5K9M4` as
-`PTHR43691:SF11` / `FI09636P-RELATED`; SF11 is therefore broader than that
-family-review wording suggested, but the P. vivax direct assay still supports a
-purine-substrate conclusion.
+The existing PTHR43691 review groups SF11 with purine nucleoside phosphorylases
+in `coherence_reason` and scopes the `GO:0004850` / `GO:0006218`
+`term_assessments` away from SF11. The current entries table shows that this is
+too tidy: SF11 contains both Plasmodium purine PNPs and Udp-like uridine
+phosphorylases, so the family review needs a follow-up PR against the current
+PANTHER entries.
 
 Candidate PAINT/PANTHER follow-ups are to ensure that the `PTN002885040`
 uridine-specific IBD node does not project to the Plasmodium PNP branch, and to
 check whether `GO:0004731` purine-nucleoside phosphorylase activity plus
 `GO:0006152` purine nucleoside catabolic process can be placed on a Plasmodium
-PNP branch once `PLAVS` terminal export is repaired.
+PNP branch once `PLAVS` terminal export is repaired. The current
+`PTN000477991` IBDs for both purine terms carry `taxon:2`, so a PAINT update
+would need to revisit the taxon restriction as well as the missing Plasmodium
+leaf/export path.
 
 UniProt also curates a purine nucleoside salvage pathway for PvPNP, but no live
 GO term captures that exact pathway: `GO:0006166` purine ribonucleoside salvage
