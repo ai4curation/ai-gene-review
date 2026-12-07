@@ -28,7 +28,11 @@ cached full text of PMID:19575810, and the existing PTHR43691 family review.
 - TreeGrafter `GO:0004850` uridine phosphorylase activity and `GO:0006218`
   uridine catabolic process: remove them. PTHR43691 and SF11 are substrate
   heterogeneous; `PTN002885040` is seeded by uridine phosphorylases, and PvPNP
-  has direct purine-substrate evidence.
+  has direct purine-substrate evidence. The published phylogenetic placement of
+  Plasmodium PNPs as outliers equidistant between PNPs and uridine
+  phosphorylases explains the PAINT/TreeGrafter misprojection but leaves
+  substrate specificity to be settled by the PvPNP base-pocket and kinetics data
+  [PMID:19575810].
 - TreeGrafter `GO:0005829` cytosol: accept it as the expected location for a
   small soluble Plasmodium purine-salvage enzyme. The cytosol PAINT node is
   `PTN000477856`, distinct from the uridine-specific `PTN002885040` node.
@@ -55,6 +59,15 @@ in `coherence_reason` and scopes the `GO:0004850` / `GO:0006218`
 too tidy: SF11 contains both Plasmodium purine PNPs and Udp-like uridine
 phosphorylases, so the family review needs a follow-up PR against the current
 PANTHER entries.
+
+Chaikuad and Brady assayed PvPNP with inosine, guanosine, 2'-deoxyinosine and
+2'-deoxyguanosine and found slightly higher catalytic efficiency for guanosine
+than inosine, but the paper describes 2'-deoxyinosine as unlikely to be a
+biologically relevant Plasmodium PNP substrate despite its unusual PvPNP-specific
+substrate activation. The PvPNP substrate panel did not include
+methylthioinosine, the PfPNP activity that underlies the MT-ImmA inhibitor
+program, or adenosine, which the paper reports is not a PfPNP substrate
+[PMID:19575810].
 
 Candidate PAINT/PANTHER follow-ups are to ensure that the `PTN002885040`
 uridine-specific IBD node does not project to the Plasmodium PNP branch, and to
