@@ -13,13 +13,15 @@ description: Is GO:0005737 cytoplasm ever informative? In eukaryotes it is never
 nuclear, not extracellular". It is never a core location: never `ACCEPT`, and
 never in `core_functions.locations`. A cytoplasm row is `TOO_GENERAL` when the
 review asserts a more specific location that GO places under cytoplasm (cytosol,
-an organelle, a granule). It is `MODIFY` when the row's own evidence resolves
-where the protein is, and `KEEP_AS_NON_CORE` otherwise. In a **prokaryote**
-cytoplasm is the main localisation contrast (with membrane, periplasm and the
-outside), so it is informative and keeps the normal rules. `just validate` warns
-on the eukaryotic `ACCEPT`, `NEW`, `MODIFY`-to-cytoplasm and core-location cases
-(`check_type: cytoplasm_policy`), and `just cytoplasm-audit` lists every row the
-policy would change. Proposed 2026-11-26.
+an organelle, a granule) with a qualifier that entails the row's. It is `MODIFY`
+when the row's own evidence resolves where the protein is, and
+`KEEP_AS_NON_CORE` otherwise. In a **prokaryote** cytoplasm is the main
+localisation contrast (with membrane, periplasm and the outside), so it is
+informative and keeps the normal rules. `just validate` warns on the eukaryotic
+cases (`check_type: cytoplasm_policy`), and `just cytoplasm-audit` lists every
+row the policy would change. Existing rows change only when a review is
+revisited: there is [no bulk migration](#no-bulk-migration), because the
+relabel is not a deterministic rule. Proposed 2026-11-26; revised 2026-12-07.
 
 ## The question
 
@@ -98,12 +100,28 @@ construction.
    whose only location evidence is a nuclear/cytoplasmic fractionation ends up
    with no core location at all, where it used to record a weak one. The
    cytoplasm rows stay in the review as `KEEP_AS_NON_CORE`, so the claim is not
-   lost. It is just not presented as where the function happens.
-2. **`TOO_GENERAL` when the review asserts something GO places under cytoplasm.**
-   Cytoplasm is the cytoplasmic counterpart of `GO:0016020` membrane, the example
-   in the 2026-11-14 ruling: imprecise on its own ("which part of the
-   cytoplasm?"). This holds whatever the row's evidence code. It judges the term,
-   not the evidence.
+   lost. It is just not presented as where the function happens. The same goes
+   for `functional_isoforms[].isoform_specific_terms`: an isoform-specific
+   location usually says that one form is outside an organelle the others are in,
+   and cytoplasm, which contains the organelle, cannot say that. MECR's cMECR
+   variant lacks the mitochondrial targeting peptide; its term should be the
+   compartment the evidence shows (its "uniform distribution in the cytoplasm"
+   staining is cytosol by the table below).
+2. **`TOO_GENERAL` when the review asserts something GO places under cytoplasm,
+   with a qualifier that entails the row's.** Cytoplasm is the cytoplasmic
+   counterpart of `GO:0016020` membrane, the example in the 2026-11-14 ruling:
+   imprecise on its own ("which part of the cytoplasm?"). This holds whatever the
+   row's evidence code. It judges the term, not the evidence. But the term is not
+   the whole claim:
+   - **Qualifiers.** `is_active_in` and `part_of` entail `located_in`, not the
+     other way round, so `located_in` cytosol does not make an `is_active_in`
+     cytoplasm row redundant. A core-function location counts as `is_active_in`,
+     because the schema defines it as where the gene product functions. These are
+     the conventions of `action_consistency`.
+   - **Isoforms.** A row on one isoform is not made `TOO_GENERAL` by a row on
+     another, but only when the rows carry `isoform:`. A distinction argued only in
+     prose is invisible to the check: MECR's cytoplasm row belongs to cMECR and
+     says so in its reason, with no `isoform:` field. Record the isoform.
 3. **`MODIFY` only on the row's own evidence.** A propagated row (IBA, IEA, ISS,
    ISO, ISA, ISM, IGC, RCA) cannot support a deeper term, because its source is
    itself a cytoplasm annotation, keyword or mapping. Use `TOO_GENERAL` if a
@@ -118,10 +136,19 @@ construction.
    replacement is cytoplasm asserts cytoplasm just as a `NEW` row does. When a
    specific location is wrong, correct it laterally to the term that is right
    (a membrane, the organelle, cytosol), not up to cytoplasm. When it is right but
-   peripheral, keep the original term as `KEEP_AS_NON_CORE`. The case that
-   prompted this is human MCL1, whose cytosol rows were moved to cytoplasm because
-   the protein is membrane-associated rather than soluble. That argument points to
-   the membrane term, not to cytoplasm.
+   peripheral, keep the original term as `KEEP_AS_NON_CORE`. When the row's own
+   evidence does not establish the specific location at all, the row is
+   `MARK_AS_OVER_ANNOTATED`, and the gene's cytoplasm rows carry the cytoplasm
+   claim; use a lateral term only if the evidence supports one. Two reviews
+   prompted this:
+   - **Human MCL1**, whose cytosol rows were moved to cytoplasm because the protein
+     is membrane-associated rather than soluble. The review already asserts the
+     mitochondrion and its outer membrane, which is where that argument points.
+   - **Human EPM2A**, whose ER-membrane row from PMID:11001928 was moved to
+     cytoplasm because the paper shows laforin on polysomes in a microsomal
+     fraction and, in the review's words, "membrane attachment is not established
+     by the inspected experiments". That is an over-annotated ER-membrane row, not
+     a cytoplasm row.
 6. **Generality is not a reason to `REMOVE`.** A cytoplasm row on a
    mitochondrial-matrix protein is true by definition and is `TOO_GENERAL`.
    `REMOVE` or `MARK_AS_OVER_ANNOTATED` is for a claim that is wrong, such as a
@@ -182,78 +209,134 @@ So the review's own evidence names the cytosol, but the review records only the
 weaker term, as core. Under this policy:
 
 1. Add a `NEW` `GO:0005829` cytosol row on PMID:12615947, with that quote. The
-   IBA and IEA rows cannot be `MODIFY`, because their evidence stops at cytoplasm
+   paper describes a function in the cytosol, so the row can be `is_active_in`.
+   That matters: the IBA row is `is_active_in`, and the other five are
+   `located_in`. A `located_in` cytosol row would not entail the IBA row. The IBA
+   and IEA rows cannot be `MODIFY`, because their evidence stops at cytoplasm
    (rule 3).
-2. With the cytosol row in place, the IBA and IEA rows are `TOO_GENERAL` (rule 2).
-   Without it they would be `KEEP_AS_NON_CORE` (rule 4).
+2. With an `is_active_in` cytosol row in place, the IBA and IEA rows are
+   `TOO_GENERAL` (rule 2). Without it they would be `KEEP_AS_NON_CORE` (rule 4).
 3. Each IDA and EXP row is `MODIFY` to cytosol only if its own paper shows the
    cytosol. Otherwise it is `TOO_GENERAL` as well.
 
 NPR1 moves between nucleus and cytoplasm, and so do several of the other genes in
 the hard residue the audit finds (EMENI/veA, EMENI/velB, CANAL/HOG1).
 
-## Corpus census (2026-11-26)
+## Corpus census (2026-12-07)
 
-`just cytoplasm-audit` over 12,487 reviews. Non-`NOT` `GO:0005737` rows by
+`just cytoplasm-audit` over 13,345 reviews. Non-`NOT` `GO:0005737` rows by
 lineage and action:
 
 | Action | Eukaryota | Bacteria | Archaea | Viruses |
 |---|---:|---:|---:|---:|
-| `ACCEPT` | 4,618 | 509 | 20 | 0 |
-| `KEEP_AS_NON_CORE` | 1,345 | 81 | 0 | 0 |
-| `MODIFY` | 865 | 320 | 0 | 0 |
-| `TOO_GENERAL` | 235 | 39 | 0 | 0 |
-| `MARK_AS_OVER_ANNOTATED` | 176 | 8 | 0 | 0 |
-| `UNDECIDED` | 43 | 6 | 0 | 0 |
-| `REMOVE` | 24 | 7 | 0 | 0 |
-| `NEW` | 19 | 49 | 11 | 1 |
-
-What the policy would change:
-
-| Category | Findings | Warned by `just validate` | Fix |
-|---|---:|:-:|---|
-| `EUK_ACCEPT` | 4,618 | yes | `TOO_GENERAL` for 3,865 (3,236 of them entailed by cytosol); rule 3 or 4 for the other 753 |
-| `EUK_CORE_LOCATION` | 989 | yes | name the compartment, in 763 reviews |
-| `EUK_MODIFY_PROPAGATED` | 596 | no | `TOO_GENERAL` for 585; `KEEP_AS_NON_CORE` plus a `NEW` row for 11 |
-| `PROK_TOO_GENERAL` | 39 | no | back to `ACCEPT` or `KEEP_AS_NON_CORE` |
-| `EUK_NEW` | 19 | yes | the specific location, or drop |
-| `EUK_MODIFY_TO_CYTOPLASM` | 6 | yes | a lateral correction (rule 5): four MCL1 rows from cytosol, two EPM2A rows from ER-membrane terms |
-| `EUK_TOO_GENERAL_UNENTAILED` | 0 | no | |
+| `ACCEPT` | 4,627 | 511 | 20 | 0 |
+| `KEEP_AS_NON_CORE` | 1,571 | 82 | 1 | 0 |
+| `MODIFY` | 886 | 321 | 0 | 0 |
+| `TOO_GENERAL` | 799 | 39 | 0 | 0 |
+| `MARK_AS_OVER_ANNOTATED` | 199 | 8 | 0 | 0 |
+| `UNDECIDED` | 47 | 10 | 0 | 0 |
+| `REMOVE` | 28 | 7 | 0 | 0 |
+| `NEW` | 18 | 49 | 13 | 1 |
 
 No review with a cytoplasm row has an unreadable lineage: the audit's `unknown`
-column is zero throughout. The six bacterial `MODIFY`s to cytoplasm (from
-membrane or flagellar terms) are lateral corrections the prokaryote rules allow.
+column is zero throughout. Eukaryotic `TOO_GENERAL` rows rose from 235 on
+2026-11-26, as reviews were added or revisited.
 
-The warned categories fall in 1,981 review files. Of the 753 `EUK_ACCEPT` rows
-that nothing more specific entails, 275 are IEA, 177 IBA, 141 IDA, 50 EXP and 39
-HDA. A sample of twelve experimental ones included four proteins known to shuttle
-between nucleus and cytoplasm. Their assays have not been checked row by row.
+What the policy says about these rows, one review at a time:
+
+| Category | Findings | Warned by `just validate` | What the policy says |
+|---|---:|:-:|---|
+| `EUK_ACCEPT` | 4,627 | yes | `TOO_GENERAL` where entailed: 3,716 (3,161 of them through cytosol or a part of it); rule 3 or 4 for the other 911 |
+| `EUK_CORE_LOCATION` | 975 | yes | name the compartment, in 753 reviews |
+| `EUK_MODIFY_PROPAGATED` | 596 | no | `TOO_GENERAL` for the 583 entailed; `KEEP_AS_NON_CORE` plus a `NEW` row for 13 |
+| `PROK_TOO_GENERAL` | 39 | no | back to `ACCEPT` or `KEEP_AS_NON_CORE` |
+| `EUK_TOO_GENERAL_WEAKER` | 30 | yes | `KEEP_AS_NON_CORE`, or `MODIFY` on the row's own evidence (see [no bulk migration](#no-bulk-migration)) |
+| `EUK_NEW` | 18 | yes | the specific location, or drop |
+| `EUK_MODIFY_TO_CYTOPLASM` | 6 | yes | rule 5: MCL1 ×4 (lateral, to what the review already asserts), EPM2A ×2 |
+| `EUK_TOO_GENERAL_UNENTAILED` | 3 | no | `action_consistency` already warns: nothing more specific is asserted |
+| `EUK_ISOFORM_TERM` | 1 | yes | MECR's cMECR: the compartment its evidence shows |
+
+The six `MODIFY`-to-cytoplasm rows are not in the first table, because their own
+term is cytosol or an ER-membrane term, not cytoplasm. The six bacterial
+`MODIFY`s to cytoplasm (from membrane or flagellar terms) are lateral corrections
+the prokaryote rules allow.
+
+The warned categories fall in 2,007 review files. Of the 911 `EUK_ACCEPT` rows
+that nothing more specific entails, 297 are IBA, 276 IEA, 173 IDA, 50 EXP and 39
+HDA. In a 2026-11-26 sample of twelve experimental ones, four were proteins known
+to shuttle between nucleus and cytoplasm. Their assays have not been checked row
+by row.
+
+## No bulk migration
+
+A relabel is safe as a bulk edit only if it follows strictly from what each
+review already asserts and leaves nothing to judgement. Measured on 2026-12-07
+over the eukaryotic `ACCEPT` rows and the `MODIFY` rows on propagated evidence
+(`uv run python projects/CYTOPLASM/scripts/sweep_determinism.py`):
+
+| Rows | ACCEPT | MODIFY, propagated |
+|---|---:|---:|
+| Covered by a term under cytoplasm, qualifier ignored | 3,872 | 586 |
+| Entailed, qualifier included | 3,716 | 583 |
+| Covered only with a weaker qualifier | 156 | 3 |
+| Entailed only through a core-function location | 224 | 66 |
+| Entailed only through an organelle or structure, not cytosol | 555 | 152 |
+| Isoform argued in prose, no `isoform:` field | 68 | 21 |
+| Narrowest strict subset | 2,558 | |
+
+Each row of the table is a place where a mechanical relabel would go wrong or
+rest on something other than the row's own claim:
+
+- **Qualifiers.** "Located in cytosol" does not make "active in cytoplasm"
+  redundant. The policy's first release ignored qualifiers and told authors to
+  use `TOO_GENERAL` anyway. By 2026-12-07, 30 `is_active_in`, `part_of` or
+  `colocalizes_with` rows had been relabelled `TOO_GENERAL` beside a `located_in`
+  location, in 28 files, 26 of them edited after the policy merged. The
+  `EUK_TOO_GENERAL_WEAKER` warning now flags them for their next revisit.
+- **Core-function locations** entail by definition (`is_active_in`), but they
+  are the review's own summary. A relabel resting only on one inherits any error
+  in it.
+- **Organelle-only coverage** is logically sound, since the mitochondrion is part
+  of the cytoplasm. But these are the rows where a curator's "cytoplasm" most
+  likely meant a second, cytosolic pool, and a relabel drops that hint without
+  adding the cytosol row that would record it.
+- **Isoforms argued in prose** are invisible to any rule.
+- **Prose.** Even the narrowest strict subset (`ACCEPT` rows with a `located_in`
+  qualifier and no isoform in field or prose, entailed by an annotation row on
+  cytosol or a part of it) changes only the action. The summary and reason are the
+  reviewer's own words, often arguing for the old action, and no rule rewrites
+  them.
+
+So existing rows change only when someone revisits the review, with the warning
+as the prompt. That is how the 2026-11-14 ruling is handled too.
 
 ## Enforcement
 
 `src/ai_gene_review/validation/cytoplasm_policy.py`:
 
 - **`just validate`** warns (`cytoplasm_policy`) on eukaryotic `ACCEPT` and `NEW`
-  cytoplasm rows, on a `MODIFY` whose replacement is cytoplasm, and on cytoplasm in
-  `core_functions.locations`. The lineage is the first `OC` line of the UniProt
-  record beside the review. With the ontology loaded, the warning names any
-  asserted location that makes the row `TOO_GENERAL`. As in `action_consistency`,
-  a row on one isoform is not made `TOO_GENERAL` by a row on another isoform.
+  cytoplasm rows, on a `MODIFY` whose replacement is cytoplasm, on cytoplasm in
+  `core_functions.locations` or `isoform_specific_terms`, and on a `TOO_GENERAL`
+  cytoplasm row covered only with a weaker qualifier. The lineage is the first
+  `OC` line of the UniProt record beside the review. With the ontology loaded,
+  the warning names any asserted location that makes the row `TOO_GENERAL`, or
+  that is asserted only with a weaker qualifier. Entailment follows
+  `action_consistency`: qualifiers must entail, and rows on different isoforms do
+  not entail each other.
 - **`just cytoplasm-audit`** writes every finding to
-  `reports/cytoplasm-policy.tsv` (git-ignored), with the entailing terms, and
-  prints the tallies above.
+  `reports/cytoplasm-policy.tsv` (git-ignored), with the row's qualifier, the
+  entailing terms and the weaker-qualifier terms, and prints the tallies above.
 
 Severity is WARNING, as for the protein-binding policy. The policy applies to new
-and revisited reviews. Reviews merged before it are not retroactively defective,
-and migrating them is a separate sweep, not a condition of any content PR.
+and revisited reviews. Reviews merged before it are not retroactively defective.
 
 ## Open questions
 
-- **Bulk migration.** The 3,865 entailed `EUK_ACCEPT` rows and 585 entailed
-  `EUK_MODIFY_PROPAGATED` rows could be relabelled `TOO_GENERAL` mechanically. The
-  753 unentailed rows need a reviewer.
 - **Warn on `EUK_MODIFY_PROPAGATED`?** It follows from the 2026-11-14 ruling, but it
   is audit-only for now.
+- **Qualifiers in `action_consistency`.** Its check for a `TOO_GENERAL` row with
+  nothing more specific asserted compares terms only, for every term, not just
+  cytoplasm. Should it require a qualifier that entails, as this check does?
 - **Upstream.** Should UniProt's plain "Cytoplasm" sub-location be raised where its
   own evidence names the cytosol, as in the NPR1 example?
 - **Other near-root terms.** The same reasoning may apply to `GO:0005622`
