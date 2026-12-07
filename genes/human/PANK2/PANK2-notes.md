@@ -135,9 +135,15 @@ NOT remove IPI; mark over-annotated" is out of date: the review already removed
 them, and that is the current policy.)
 
 The GO_REF:0000120 mitochondrion and IMS rows list mouse PanK2 (Q7M753) as a
-source. Mouse PanK2 is cytosolic [PMID:17825826 "Mouse PanK2 localized in the
-cytosol"], so it is not a sound donor for a mitochondrial claim; the rows stand
-on the human UniProt SubCell mapping, which rests on human data.
+source. Mouse PanK2 localization is disputed: cytosolic in two studies
+[PMID:17825826 "Mouse PanK2 localized in the cytosol"; PMID:23152917], but
+mitochondrial in a Pank2 knockout study [PMID:22983956 "Here we demonstrate that
+the mouse Pank2 protein localizes to mitochondria"]. So it is a weak donor for
+a mitochondrial claim; the rows stand on the human UniProt SubCell mapping,
+which rests on human data. The earlier statement in these notes that mouse
+PanK2 "is cytosolic" should be read with this dispute in mind. The review's
+description and the PMID:17825826 finding now record it (finding_review
+DISPUTED).
 
 Policy changes applied:
 - Both cytoplasm rows (IEA GO_REF:0000044; EXP PMID:12554685) are now
@@ -168,4 +174,13 @@ testis, not specifically high expression in brain
 [file:human/PANK2/PANK2-uniprot.txt "Ubiquitous (PubMed:11479594)"].
 
 Deep research: falcon and perplexity-lite failed (no API keys in this
-environment); OpenScientist was run instead.
+environment); OpenScientist was run instead
+(`PANK2-deep-research-openscientist.md`). Verdict in its reference_review:
+DISPUTED. Adopted: the mouse localization conflict (PMID:22983956). Not adopted:
+calling UniProt residues S392/S395/R407 "substrate-binding" (UniProt annotates
+them as acetyl-CoA binding, by similarity to PANK1); extending pantetheine
+phosphorylation to PANK2 from a paper that did not study it (PMID:6299790); the
+untraced claim that the enzyme is near-saturated with pantothenate in vivo.
+Context only, no annotation change: the CoA -> 4'-phosphopantetheinyl-mtACP ->
+lipoylation/PDH output chain (PMID:31701655) is downstream of PANK2 and does not
+make PANK2 a participant in those processes.
