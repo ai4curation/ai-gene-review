@@ -9,8 +9,8 @@ TADA2A is ADA2-A, the ADA2 paralog specific to metazoan ATAC complexes. The deci
 family split is the Wang et al. ATAC/STAGA purification: native ATAC components
 interacted with ADA2-A but not with ADA2-B or SPT3, and the conclusion explicitly
 places ADA2-B in STAGA and ADA2-A in ATAC. Older PCAF-complex annotations to exact
-`GO:0000124` SAGA complex were therefore removed while `GO:0140672` ATAC complex and
-the parent `GO:0070461` SAGA-type complex were kept.
+`GO:0000124` SAGA complex were therefore marked over-annotated while `GO:0140672`
+ATAC complex and the parent `GO:0070461` SAGA-type complex were kept.
 
 The mitotic cell-division rows were kept as supported non-core ATAC biology. Orpinell
 et al. report Ada2a/Ada3 RNAi phenotypes, mitotic-spindle localization of ATAC, Cyclin
