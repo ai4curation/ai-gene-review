@@ -37,8 +37,12 @@ def build_supporting_text_validator(publications_dir: Optional[Path] = None):
         )
     except ImportError:
         return None, publications_dir
+    from ai_gene_review.validation.signed_excerpts import (
+        install_signed_excerpt_matching,
+    )
     from ai_gene_review.validation.title_matching import install_title_matching
 
+    install_signed_excerpt_matching()
     install_title_matching()
 
     config_data: dict = {}

@@ -178,6 +178,9 @@ def install_full_text_flag_grading(allowlist_path: Optional[Path] = None) -> Non
         ReferenceValidationPlugin,
     )
 
+    from ai_gene_review.validation.signed_excerpts import install_signed_excerpt_matching
+
+    install_signed_excerpt_matching()
     uninstall_full_text_flag_grading()
     original = ReferenceValidationPlugin._validate_instance
     listed_in = ALLOWLIST_PATH if allowlist_path is None else allowlist_path

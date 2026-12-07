@@ -245,7 +245,7 @@ def test_scan_grades_match_the_plugin(pubs, tmp_path):
 
 def test_committed_allowlist_lists_only_error_grades():
     loaded = yaml.safe_load((PROJECT_ROOT / "conf/full_text_flag_allowlist.yaml").read_text())
-    assert {e["grade"] for e in loaded["entries"]} == {Grade.WRONG_QUOTE.value}
+    assert {e["grade"] for e in loaded["entries"]} <= {Grade.WRONG_QUOTE.value}
     keys = {(e["file"], e["path"], e["digest"]) for e in loaded["entries"]}
     assert len(keys) == len(loaded["entries"])
 
