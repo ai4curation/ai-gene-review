@@ -10,6 +10,11 @@ species: [human, mouse, rat, DANRE, DROME]
 genes: [INSR, IGF1R, INSRR, TGFBR3, FGFRL1, EFEMP1, EFNA4, ROR1, ROR2, NRP1, NRP2, PDGFRL, ENG, EPHB6, EPHA10]
 autolink_exclude: [FGF, VEGF, PDGF, EGF, HGF, SCF, BMP, TGF]
 last_reviewed: '2026-12-07'
+manifest:
+  artifacts:
+    - href: https://claude.ai/artifact/Nh53LRfuCneZN9LyEVYKbB
+      title: Proposal for the GO ontology group
+      description: AI generated
 proposed_ontology_changes:
 - change_type: NODE_MOVE
   ontology: GO
@@ -75,8 +80,8 @@ proposed_ontology_changes:
     ephrin, boss, collagen receptor) or GO:0004675 (TGF-beta type I, II and III,
     activin type I and II, BMP). Since go-ontology 23056 (2022) their textual
     definitions say only "combining with an X receptor ligand and transmitting the
-    signal across the plasma membrane", with no catalysis clause; only the SCF, M-CSF
-    and TGF-beta terms ever had one. The kinase content therefore arrives by
+    signal across the plasma membrane", with no catalysis clause; only five carry one (SCF,
+    M-CSF, boss, collagen and TGF-beta receptor activity). The kinase content therefore arrives by
     inheritance alone, and a curator who reads the definition cannot see it. Curators
     have annotated non-kinase co-receptors, decoys and pseudokinases to these terms
     on definition-correct grounds: FGFRL1 (IDA, PMID:12813049) to FGF receptor
@@ -90,11 +95,17 @@ proposed_ontology_changes:
     GO:0004888 transmembrane signaling receptor activity directly or a new grouping
     "ligand-named transmembrane receptor activity", keeping their has_part ligand
     binding and part_of pathway links, and drop the EC broadMatch xrefs from them.
-    Kinase receptors then carry GO:0004714 or GO:0004675 as a separate annotation,
-    which PAINT already propagates widely (the IBA rows on INSR, IGF1R and the other
-    kinases). The alternative, keeping the is_a and adding the catalysis clause to
-    every definition, makes the kinase visible but leaves co-receptors with no
-    ligand-specific term. Either choice needs a migration of the non-kinase rows.
+    Kinase receptors then carry GO:0004714 or GO:0004675 as a separate annotation.
+    Of the 37 human Swiss-Prot proteins with a kinase domain on these terms, 35
+    already have a direct GO:0004714 row (13 curated or experimental, 3 IBA, 19 IEA
+    only, INSR among the last); the two without are the pseudokinases EPHA10 and
+    EPHB6. A PAINT IBD for GO:0004714 at the receptor tyrosine kinase ancestral nodes
+    would back the IEA-only cases. The alternative, keeping the is_a and adding the
+    catalysis clause to every definition, makes the kinase visible but forces the
+    non-kinase rows off these terms and leaves co-receptors with no ligand-specific
+    term. A third option, obsoleting the ligand-named terms in favour of the kinase
+    class plus has_input, follows the GO:0030369 ICAM-3 receptor activity precedent
+    but needs the largest migration.
   supported_by:
   - reference_id: PMID:12813049
     supporting_text: lacked the intracellular protein tyrosine kinase domain required
@@ -113,6 +124,8 @@ proposed_ontology_changes:
   - genes/human/IGF1R/IGF1R-ai-review.yaml
   - genes/DROME/InR/InR-ai-review.yaml
   - interpro/panther/PTHR24416/PTHR24416-review.yaml
+  see_also:
+  - https://claude.ai/artifact/Nh53LRfuCneZN9LyEVYKbB
 - change_type: REMOVE_MAPPING
   ontology: GO
   about_node:
@@ -174,7 +187,7 @@ same holds across the branch.
 
 | Branch | Class term | Ligand-named children | Catalysis in the children's definitions |
 |---|---|---|---|
-| Tyrosine kinase | GO:0004714 | ephrin (and GPI-linked, transmembrane), EGF, FGF, HGF, insulin, IGF, M-CSF, PDGF (alpha, beta), SCF, VEGF, PlGF, BDNF, boss, collagen | SCF and M-CSF only |
+| Tyrosine kinase | GO:0004714 | ephrin (and GPI-linked, transmembrane), EGF, FGF, HGF, insulin, IGF, M-CSF, PDGF (alpha, beta), SCF, VEGF, PlGF, BDNF, boss, collagen | SCF, M-CSF, boss and collagen |
 | Serine/threonine kinase | GO:0004675 | TGF-beta (type I, II, III), activin (type I, II), BMP | TGF-beta only; type III says the opposite |
 | Histidine kinase | GO:0009784 | cytokinin, ethylene and osmosensor receptors (plants, fungi, bacteria) | not examined here |
 
