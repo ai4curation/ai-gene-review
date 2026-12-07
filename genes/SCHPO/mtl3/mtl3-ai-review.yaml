@@ -84,9 +84,10 @@ references:
       Schizosaccharomyces pombe.
     findings:
       - statement: >-
-          Systematic GFP-fusion localization study; the source of the UniProt endoplasmic
-          reticulum subcellular-location assignment for mtl3 (a secretory-pathway compartment
-          consistent with a GPI-anchored membrane protein en route to the cell surface).
+          Systematic GFP-fusion localization study using C-terminal tags; the source of the
+          UniProt endoplasmic reticulum subcellular-location assignment for mtl3. For a
+          GPI-anchored protein the 3' tag deletes the transamidase recognition signal, so the
+          ER signal reports the construct rather than the native protein.
         supporting_text: "ORFeome cloning and global analysis of protein localization"
         reference_section_type: TITLE
     reference_review:
@@ -95,7 +96,13 @@ references:
       review_notes: >-
         PubMed-verified large-scale GFP-localization dataset (Matsuyama et al. 2006, Nat
         Biotechnol); cited by UniProt (ECO:0000269|PubMed:16823372) as the source of the ER
-        localization. A systematic dataset, not an mtl3-focused study.
+        localization. The salient problem is not that it is a systematic dataset rather than an
+        mtl3-focused study, which would be a weak objection: it is the tag position. The
+        abstract states that localization was determined by expressing each ORF tagged at the
+        3' terminus, and mtl3's GPI-attachment signal sits at the extreme C-terminus (PROPEP
+        ?..534), so the fusion deletes the signal the GPI transamidase reads. The study is
+        sound and correctly cited; it simply cannot report the native localization of a
+        GPI-anchored protein, which is why the ER row is marked over-annotated.
   - id: PMID:37787768
     title: Broad functional profiling of fission yeast proteins using phenomics and machine learning.
     findings:
@@ -172,16 +179,40 @@ existing_annotations:
     qualifier: located_in
     review:
       summary: >-
-        ER localization is supported by the systematic GFP-localization dataset cited by
-        UniProt (ECO:0000269|PubMed:16823372) and is plausible as a secretory-pathway transit
-        compartment for a signal-peptide-bearing, GPI-anchored membrane protein en route to
-        the cell surface. It is not the primary functional site of the protein, which is the
-        plasma membrane.
-      action: KEEP_AS_NON_CORE
+        The sole basis for this row is one C-terminally tagged construct, and for a
+        GPI-anchored protein that construct cannot report native localization. UniProt's ER
+        statement carries ECO:0000269|PubMed:16823372 and nothing else, while the cell-membrane
+        GPI statement is only ECO:0000305, so the IEA maps the one experimental datum on the
+        record. That datum comes from the ORFeome survey, which determined localization "by
+        expressing each ORF tagged at the 3' terminus". mtl3's GPI-attachment signal is at the
+        extreme C-terminus (UniProt PROPEP ?..534, removed in the mature form), so a 3' fusion
+        physically deletes the sequence the GPI transamidase recognises. Loss of that signal is
+        a known cause of secretory-pathway retention, so ER signal is the expected result of
+        the construct rather than evidence about the native protein.
+      action: MARK_AS_OVER_ANNOTATED
+      reason: >-
+        MARK_AS_OVER_ANNOTATED under the ER rule in the organelle policy
+        (projects/ORGANELLES.md, rule 7): transit is not residence, and a synthesis row resting
+        only on transit or on retention of an overexpressed or mutant protein is
+        MARK_AS_OVER_ANNOTATED. Both halves apply here, and the second is the stronger: a 3'
+        tag that removes the GPI signal makes the construct a mutant for precisely the feature
+        that determines where the protein ends up. Not REMOVE, because a secretory protein does
+        pass through the ER and the term is not false of it; what is unsupported is ER as a
+        reported location of the endogenous protein. This action follows from the topology
+        correction made in this PR and not from new evidence: under the earlier single-pass
+        reading a C-terminal tag is harmless and the row was ordinary transit, which is why it
+        was previously KEEP_AS_NON_CORE. Once the protein is GPI-anchored, the same tag is
+        destructive and the row loses its only support.
       supported_by:
         - reference_id: PMID:16823372
-          supporting_text: "ORFeome cloning and global analysis of protein localization"
-          reference_section_type: TITLE
+          supporting_text: >-
+            fission yeast genome project by expressing each ORF tagged at the 3' terminus.
+        - reference_id: file:SCHPO/mtl3/mtl3-hypotheses/kgap-mtl3-fold-and-features/openscientist.md
+          supporting_text: >-
+            **A C-terminal YFP fusion physically removes the signal recognised by the GPI
+            transamidase.** Loss of the GPI signal is a recognised cause of secretory-pathway
+            retention, so the reported ER signal is most simply explained as a tagging artifact
+            rather than steady-state ER residence of the native protein.
   - term:
       id: GO:0005886
       label: plasma membrane
@@ -269,6 +300,26 @@ existing_annotations:
         by the genome-wide GPI-protein prediction study and consistent with the UniProt
         GPI-anchor and topology features.
       action: ACCEPT
+      source_defects:
+        - defect_type: WRONG_EVIDENCE_CODE
+          resource: POMBASE
+          slot: Evidence_Code
+          requested_change: CHECK
+          asserted_value: TAS
+          confidence: PROBABLE
+          explanation: >-
+            The term and the location are right, so this is a query about the code and not
+            about the annotation. TAS records a traceable statement by the paper's authors, but
+            PMID:12845604 is a genome-wide computational screen that identifies candidate GPI
+            proteins from sequence features; it makes no author statement about where mtl3
+            sits, and its output for this protein is a prediction. A sequence-similarity or
+            electronic code would describe that evidence; ISS would fit if the assignment is
+            read as transferred from characterised GPI proteins. Worth checking rather than
+            asserting, since PomBase may be citing the paper for the GPI assignment as a
+            curated conclusion rather than for a localization statement.
+          supported_by:
+            - reference_id: PMID:12845604
+              supporting_text: Genome-wide identification of fungal GPI proteins.
       supported_by:
         - reference_id: PMID:12845604
           supporting_text: "only 33 GPI candidates were identified"
@@ -372,10 +423,10 @@ knowledge_gaps:
       S. pombe-specific singleton, whereas the boundary cites an S. japonicus ortholog. The run's report of
       no internal transmembrane segment is not a conflict; it agrees with the local UniProt record, which
       annotates SIGNAL 1..22, CHAIN 23..?, PROPEP ?..534 removed in the mature form and the GPI-anchor
-      keyword, and no TRANSMEM. An earlier version of this review described mtl3 as single-pass with a
-      transmembrane segment, which was wrong: a GPI-anchored protein is tethered by its lipid anchor, and
-      the C-terminal hydrophobic stretch that a topology predictor reads as a helix is the GPI-attachment
-      signal, which is cleaved off.
+      keyword, and no TRANSMEM. mtl3 is GPI-anchored and not single-pass: it is tethered by its lipid
+      anchor and lies wholly outside the membrane, and the C-terminal hydrophobic stretch that a topology
+      predictor reads as a helix is the GPI-attachment signal, which is cleaved off when the anchor is
+      attached.
     gap_kind:
       - BIOLOGY
     dark_aspect: WHOLLY_DARK
