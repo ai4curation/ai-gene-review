@@ -131,3 +131,15 @@ Summary:
   effect mistyped as activator).
 - UNDECIDED: SH2 domain binding (PMID:8070403; partner p130Cas lacks an SH2
   domain, abstract only).
+
+## 2026-12-07 small-GTPase BP cleanup
+
+- Replaced the inherited `GO:0035022` Rac-family rows with `GO:0046330`
+  positive regulation of JNK cascade. The mouse Src donor reports that laminin
+  binding to the dystroglycan glycoprotein complex signals through
+  syntrophin-Grb2-SOS1-Rac1-PAK1-JNK, and that c-Src and c-Fyn phosphorylate
+  syntrophin in this branch.
+- Replaced the two `GO:0051057` positive small-GTPase rows with `GO:0010976`
+  positive regulation of neuron projection development. PMID:18541665 shows
+  PACAP38 activates Rin downstream of Src, and that Src inhibition disrupts
+  PACAP38-dependent neurite elongation.
