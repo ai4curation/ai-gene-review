@@ -27,6 +27,11 @@
 - Xu et al. showed that AFT2 represses flocculation, hydrophobicity and
   polystyrene adhesion; the broad CGD cell-adhesion row was therefore rewritten
   as negative regulation of cell adhesion.
+- UniProt's curated Q59Z29 FUNCTION comment claims Aft2 negatively regulates
+  MRS4 through a conserved CACCC AFT-type sequence. That claim was recorded as
+  an over-specific UniProt statement to check: Xu et al.'s MRS4/CACCC sentence
+  is in the Discussion and points to citation 49, while the cached Results
+  sections expose no Aft2 ChIP, EMSA or CACCC-mutagenesis assay.
 - Deep research was attempted with the `perplexity` provider, but the wrapper
   failed before creating a provider artifact because the configured
   `templates/gene_research_go_focused.md` file was absent.

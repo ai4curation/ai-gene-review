@@ -40,3 +40,9 @@ family, and the fetched GOA seed therefore has no PAINT/IBA rows to review.
 Neither cached AFT2 paper identifies a direct DNA-binding assay or ChIP
 experiment for C. albicans Aft2, so the molecular-function review keeps the
 CGD ND row as an experimental gap.
+
+UniProt's Q59Z29 FUNCTION comment includes a publication-backed statement that
+Aft2 functions as a negative regulator of MRS4 expression through the CACCC
+AFT-type sequence. The cached Xu et al. full text does contain that claim in
+the Discussion, but the sentence defers to citation 49 and the paper itself
+does not report Aft2 ChIP, EMSA or CACCC-site mutagenesis.
