@@ -16,13 +16,17 @@
 - The MF/process rows are sound for an SLC29/equilibrative nucleoside transporter:
   Carter et al. cloned `LdNT2` by rescuing inosine/guanosine uptake in an FBD5
   transport mutant, and Stein et al. showed that LdNT family transport is
-  electrogenic. The direct xanthosine assignment remains weaker because it comes
-  from the xanthosine-salvage phenotype of the `ldnt2` knockout; I did not add a
-  separate `xanthosine:proton symporter activity` row.
+  electrogenic. Liu et al. identified xanthosine as an LdNT2 ligand, and
+  UniProt records a 43 uM xanthosine Km with direct PubMed:17050001 support. I
+  did not add `xanthosine:proton symporter activity` because UniProt's
+  xanthosine:H+ Rhea reaction is an ECO:0000305 curator inference.
 - The curated UniProt SubCell mapping places NT2 at the cell membrane and in the
   parasite flagellum/cilium. Because this transporter is a predicted multi-pass
-  membrane protein, the flagellar component should be represented as
-  `ciliary membrane`, not only `motile cilium`.
+  membrane protein, I added `ciliary membrane` beside the curated `motile
+  cilium` row.
+- UniProt flags Q9NBV4 as a fragment with a C-terminally open chain
+  (`CHAIN 1..>499`, `NON_TER 499`). I did not add a gene-model issue because the
+  record already captures the fragment status.
 - Candidate IBA scope query, not an asserted PAINT defect: Q9NBV4 receives
   PANTHER-backed GO_REF:0000120 rows through PTN000035880 in PTHR10332, but
   Leishmania donovani has no GO-Central IBA rows because LEIDO is absent from the

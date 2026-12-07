@@ -40,8 +40,8 @@ targeting and one truncation before transmembrane domain 8 [PMID:16464630].
 ## Genetics and localization
 
 Liu et al. replaced the `LdNT1` and `LdNT2` loci singly and together in
-*L. donovani*. The `Delta ldnt2` lesion reduced inosine transport, abolished
-efficient xanthosine salvage, and increased formycin B resistance, while the
+*L. donovani*. The `Delta ldnt2` lesion reduced inosine transport, identified
+xanthosine as an LdNT2 ligand, and increased formycin B resistance, while the
 single and double transporter knockouts remained viable on other purine sources
 and in macrophage infection models [PMID:17050001].
 
