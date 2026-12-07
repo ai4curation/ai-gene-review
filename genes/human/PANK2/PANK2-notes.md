@@ -122,3 +122,50 @@ two wrapped lines. All PMID quotes are verbatim substrings of the cached
 `publications/PMID_*.md` files.
 </content>
 </invoke>
+
+## Re-review 2026-12-07
+
+Source refresh (`just fetch-gene human PANK2 --force`): UniProt entry version 205.
+GOA moved the IEA mitochondrion, mitochondrial intermembrane space and cytosol
+rows from GO_REF:0000044/GO_REF:0000117 to the combined GO_REF:0000120. The
+review rows were re-keyed and their reviews carried over. The 11 Y2H partners of
+isoform Q9BZ23-2 from PMID:32814053 now appear as separate rows; all are REMOVE
+under the protein-binding policy. (The earlier line in these notes saying "do
+NOT remove IPI; mark over-annotated" is out of date: the review already removed
+them, and that is the current policy.)
+
+The GO_REF:0000120 mitochondrion and IMS rows list mouse PanK2 (Q7M753) as a
+source. Mouse PanK2 is cytosolic [PMID:17825826 "Mouse PanK2 localized in the
+cytosol"], so it is not a sound donor for a mitochondrial claim; the rows stand
+on the human UniProt SubCell mapping, which rests on human data.
+
+Policy changes applied:
+- Both cytoplasm rows (IEA GO_REF:0000044; EXP PMID:12554685) are now
+  TOO_GENERAL under projects/CYTOPLASM.md: the review asserts cytosol and
+  mitochondrion, both under cytoplasm. The EXP paper is abstract-only, so a
+  MODIFY to cytosol cannot be checked.
+- `just paint-losses human PANK2`: no IRD or IKR on the lineage.
+
+New literature (cached; full text):
+- Dibble et al. 2022: AKT phosphorylates PANK2 at Ser169 and Ser189
+  [PMID:35896750 "this phosphorylation was abrogated by mutating PANK2 Ser169 and Ser189"].
+  These are among the phosphoserines that would suit 14-3-3 binding, but no
+  study shows 14-3-3 binding changes PANK2 activity or location, so the 14-3-3
+  IPI stays REMOVE. PANK2 knockout in MCF10A gave no consistent CoA change
+  (compensation by PANK1/3), and the PI3K effect on CoA was traced to PANK4.
+- Nordlie et al. 2025 (bioRxiv preprint): with palmitate, PANK2 alone sustains
+  de novo CoA synthesis [PMID:41279021 "PANK2 uniquely sustains de novo CoA synthesis"].
+  This supports the physiological relevance of palmitoylcarnitine activation.
+  It is still substrate supply, so the fatty-acid and triglyceride regulation
+  rows stay MARK_AS_OVER_ANNOTATED.
+- Huang et al. 2022: Drosophila fumble (PANK2 homolog) acts downstream of PINK1
+  and promotes mitophagy through acetyl-CoA supply
+  [PMID:35504872 "Fbl (or PANK2) acts downstream of PINK1"]. Fly work and a
+  supply relationship, so no mitophagy process term for human PANK2.
+
+Description corrected: UniProt records broad expression with high levels in
+testis, not specifically high expression in brain
+[file:human/PANK2/PANK2-uniprot.txt "Ubiquitous (PubMed:11479594)"].
+
+Deep research: falcon and perplexity-lite failed (no API keys in this
+environment); OpenScientist was run instead.
