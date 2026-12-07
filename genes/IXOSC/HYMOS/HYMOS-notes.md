@@ -35,3 +35,8 @@
   a mast cell degranulator agonist, in a mouse model. Additionally,
   ixochymostatin inhibits the chymase-dependent generation of vasoconstrictor
   peptides."].
+- I added `GO:0035821` modulation of process of another organism to make the
+  interspecies scope of the `GO:0043116` vascular-permeability row explicit:
+  the salivary tick protein inhibits mammalian host chymase and cathepsin G and
+  reduces mouse vascular permeability, not a vascular process endogenous to the
+  tick.
