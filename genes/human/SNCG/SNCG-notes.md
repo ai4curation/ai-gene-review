@@ -12,3 +12,5 @@
   and can reduce alpha-synuclein's membrane-bound pool, but it also found gamma-synuclein is much less synaptic
   than alpha- or beta-synuclein. I treated the shared PANTHER synaptic process rows as over-propagated from
   alpha-synuclein.
+- I found direct Cu(I) support for alpha- and beta-synuclein in the PAINT donors, but no cached or targeted
+  primary source showing gamma-synuclein Cu(I) coordination.
