@@ -15,10 +15,8 @@ def main():
 
     from ai_gene_review.validation.full_text_flag import install_full_text_flag_grading
     from ai_gene_review.validation.lrv_upgrade_baseline import install_lrv_upgrade_baseline
-    from ai_gene_review.validation.signed_excerpts import install_signed_excerpt_matching
     from ai_gene_review.validation.title_matching import install_title_matching
 
-    install_signed_excerpt_matching()
     install_title_matching()
     install_full_text_flag_grading()
     install_lrv_upgrade_baseline()
