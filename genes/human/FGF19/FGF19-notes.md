@@ -38,3 +38,7 @@
 - REMOVE: cytoplasm IBA (secreted protein; family node includes intracellular FGFs), response to ethanol IEA (rat expression-response transfer).
 - MODIFY: protein binding (KLB, KL) -> GO:0005102 signaling receptor binding; negative regulation of gene expression -> GO:0070858.
 - GO:0005615 extracellular space is obsolete in the local GO build; used GO:0005576 extracellular region for core location.
+
+## 2026-12-07 LIGANDS_IN_SIGNALING batch 6: FGF ligand decision 4
+
+- Fibroblast growth factor receptor binding rows (and their type 1/type 2 children) are MODIFY to receptor ligand activity (GO:0048018), as for the VEGF family (#7720): a receptor-specific binding term describes the interaction, not the ligand's activity. Each row's evidence is receptor binding, which supports receptor ligand activity; the more specific activity is asserted on its own rows. IBA rows carry a propagation_review (term scoping, transfer sound). Protein-binding rows with an FGFR or Klotho partner now propose receptor ligand activity instead of a receptor-specific binding term. The receptor-binding core function now has receptor ligand activity (GO:0048018); FGF19 has no hormone activity row to anchor a more specific term, and its growth factor rows are non-core. The two protein-binding rows with beta-Klotho and alpha-Klotho partners now propose receptor ligand activity rather than signaling receptor binding.
