@@ -3,13 +3,14 @@
 ## Summary
 
 RBP2b/PVX_094255 encodes the *Plasmodium vivax* reticulocyte-binding protein
-PvRBP2b, a large type I membrane invasion ligand. Gruszczyk et al. 2018 in
-*Science* identified human TFRC/TfR1 as the reticulocyte receptor for PvRBP2b
-and showed in the cached abstract that RBP2b-blocking antibodies inhibit both
-reticulocyte binding and P. vivax entry into reticulocytes [PMID:29302006].
+PvRBP2b, a large predicted type I membrane invasion ligand. Gruszczyk et al.
+2018 in *Science* identified human TFRC/TfR1 as the reticulocyte receptor for
+PvRBP2b and showed in the cached abstract that RBP2b-blocking antibodies inhibit
+both reticulocyte binding and P. vivax entry into reticulocytes [PMID:29302006].
 Gruszczyk et al. 2018 in *Nature* solved a cryo-EM structure of PvRBP2b bound to
-human TfR1 and transferrin, supporting the same host receptor-binding function
-[PMID:29950717].
+human TfR1 and transferrin, and UniProt curates the Lys-600 mutagenesis that
+reduces reticulocyte binding and abolishes TFRC binding, supporting the same
+host receptor-binding function [PMID:29950717].
 
 Deep research using Falcon with a Perplexity-lite fallback failed because
 neither provider is configured in this runtime, so this review relies on the
