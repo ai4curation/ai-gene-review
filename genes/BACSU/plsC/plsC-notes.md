@@ -126,3 +126,34 @@ result: the (S)-LPA activity was never measured on a defined substrate, the one
 quantitative comparison is confounded by the in situ supply difference, and so no
 `NEW` annotation, core function or separate proposed term was made for the (S)
 reaction. That remains the review's position.
+
+### Correction: the 7200s cap was not the real ceiling, and attempt 3 used the wrong wrapper
+
+The three attempts above were all submitted with `just gene-hypothesis-research`, a
+plain run. That was a mistake, and this notes file had already recorded why: the
+2026-11-26 outage entry says 29 of 100 listed jobs were `cancelled`, "which is the
+signature of the client-side deadline cancelling queued work, so use the attach
+wrapper's bounded poll rather than a plain run." That advice was not followed.
+
+`scripts/openscientist_attach_job.py` states the mechanism plainly: "the provider's
+normal timeout counts queue time and then cancels the job", and in `submit` mode the
+job "is submitted normally but is still polled without the provider's own
+deadline-and-cancel behaviour, so it can wait out a busy queue." Since the
+server-side concurrency limit is about two and an unrelated campaign on the same API
+key was holding both slots, the most likely reading of all three timeouts is that the
+7200s was spent queued rather than working. Every attempt was cancelled at *exactly*
+7200s, which is the signature of a deadline expiring rather than of an analysis
+running out of road.
+
+So the paragraph above headed "There is no timeout headroom left" is wrong as a
+conclusion about this gap. 7200s is indeed the client's hard ceiling for a plain run
+(`OpenScientistParams.timeout` is bounded by `le=7200`), but the attach wrapper does
+not use that deadline at all: it polls under its own bound and never cancels, so
+hitting the bound stops polling and leaves the job alive. The barrier was the wrapper
+choice, not the question and not the available time.
+
+A fourth submission was therefore made through
+`openscientist_attach_job.py submit` with `OPENSCIENTIST_ATTACH_MAX_WAIT=14400`,
+using the same narrowed attempt-3 prompt. Its outcome is recorded below when it
+returns. The "breadth was not the binding constraint" finding above still stands on
+its own evidence and is unaffected.
