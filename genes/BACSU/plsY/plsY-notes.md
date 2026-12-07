@@ -146,3 +146,17 @@ Operational notes for whoever picks this up:
   rather than specificity-limited. That framing is worth keeping on a retry; the
   carried-forward numbers are the ~6 µM G1P pool and 4:1 enantiomer ratio established
   by the `kgap-egsa-ara-operon-coupling` run on BACSU/egsA.
+- **The service recovered on 2026-12-07.** The outage recorded above had a clean
+  cutoff after 2026-11-26 19:52:41, and the note above says the resume trigger is a
+  repair rather than elapsed time, so it was checked rather than assumed. Listing the
+  account's jobs on 2026-12-07 at ~08:50 UTC returns 69 completed of 100 listed, with
+  completions throughout that morning (jobs created 06:03 and 07:05 finishing 06:46 to
+  08:09), so jobs are being accepted and returning reports again. Two cautions before
+  relaunching this gap. The server-side concurrency limit is about two, and both slots
+  were taken by an unrelated disease-template campaign on the same API key (one
+  running, one queued), so submissions now will sit in the queue behind it; and 29 of
+  the 100 listed jobs are `cancelled`, which is the signature of the client-side
+  deadline cancelling queued work, so use the attach wrapper's bounded poll rather
+  than a plain run. The four gaps parked by the outage (BACSU plsY, BACSU plsC,
+  CHLRE MITH1, CANAL CYB5) are still OPEN and their hypothesis texts and launch
+  commands were preserved for one-line resubmission.
