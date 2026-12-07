@@ -75,13 +75,22 @@ done by hand from PubMed and the cached publications.
   returns 848 human RNA gene products with this term, all IEA GO_REF:0000115, so
   the fault is in the Rfam mapping for the U4 and U6 families, which has no taxon
   restriction. This is a mapping-level problem and a candidate for a mapping review.
-- Comparator check for the proposed `GO:0000398 mRNA splicing, via spliceosome`:
-  no human RNA gene product carries the term (QuickGO, same query shape, 0 hits;
-  the same query for GO:0017070 returns 77, so the query can return positives).
-  Human snRNAs have no manual GO annotation at all. In yeast, SGD annotates the
-  spliceosomal snRNAs to GO:0000398, including U4 (RNAcentral URS00001143F5_559292,
-  TAS, PMID:7862121) and others by IMP, IGI and IDA. The convention is therefore that
-  snRNAs carry the term; the human absence is missing curation.
+- Not proposed: `GO:0000398 mRNA splicing, via spliceosome`. It was drafted as a
+  NEW row and withdrawn on 2026-12-07: `GO:0000244` spliceosomal tri-snRNP complex
+  assembly, which the gene already carries, is_a `GO:0000387` spliceosomal snRNP
+  assembly, which is part_of `GO:0000398` (QuickGO ancestors, is_a and part_of).
+  The row would have repeated an accepted annotation at a more general level.
+  For the record, SGD annotates the yeast spliceosomal snRNAs to GO:0000398,
+  including U4 (RNAcentral URS00001143F5_559292, TAS, PMID:7862121), and no human
+  RNA gene product carries the term (QuickGO, 0 hits; the same query shape for
+  GO:0017070 returns 77).
 - Not proposed: `GO:0071001 U4/U6 snRNP`. U4 is certainly in the di-snRNP, but the
   rows already kept (U4 snRNP, tri-snRNP) and the new B-complex row cover the
   complexes without adding a fourth.
+- Comparator check for the proposed `GO:0071005 U2-type precatalytic spliceosome`
+  (QuickGO, 2026-12-07, queried by term id): no RNA gene product in any species
+  carries it or `GO:0071011`. The same call for human proteins returns 61 rows on
+  GO:0071005, 57 of them IDA, so the query can return positives. Yeast snRNAs have
+  two IDA rows under `GO:0005681` spliceosomal complex (SGD); human RNA products
+  have no experimental row under it. The absence on human snRNAs is missing
+  curation, not a convention against RNA members of the complex.
