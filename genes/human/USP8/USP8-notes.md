@@ -35,8 +35,8 @@ Relative to review next: mouse Usp8 (Q80U87, MGI:1934029), ortholog in the same 
 ## 2026-12-07: small-GTPase BP branch rework
 
 Under cmungall's practical option-C policy for go-ontology#20864, the retained IBA
-`GO:0007265 Ras protein signal transduction` row is now a `MODIFY` to `GO:0007032
-endosome organization`, the concrete endosomal cargo-sorting process already asserted
-for USP8 by the same PAINT transfer. USP8 can tune EGFR/MAPK output, but it does so
-through receptor deubiquitination and endosomal sorting rather than by executing a
-Ras-family signaling process.
+`GO:0007265 Ras protein signal transduction` row is now a `MODIFY` to `GO:0032801
+receptor catabolic process`. USP8 can tune EGFR/MAPK output, but it does so through
+receptor deubiquitination, EGFR/Met down-regulation, and endosomal sorting rather
+than by executing a Ras-family signaling process; this sign-neutral receptor-turnover
+term preserves the growth-factor-receptor content of the PAINT row.
