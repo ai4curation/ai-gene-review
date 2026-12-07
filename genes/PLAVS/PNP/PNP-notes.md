@@ -27,10 +27,11 @@ cached full text of PMID:19575810, and the existing PTHR43691 family review.
   rows.
 - TreeGrafter `GO:0004850` uridine phosphorylase activity and `GO:0006218`
   uridine catabolic process: remove them. PTHR43691 is substrate heterogeneous;
-  the existing family review scopes uridine phosphorylase activity to
-  UPP1/UPP2-like branches, and PvPNP has direct purine-substrate evidence.
+  `PTN002885040` is seeded by UPP-like uridine phosphorylases, and PvPNP has
+  direct purine-substrate evidence.
 - TreeGrafter `GO:0005829` cytosol: accept it as the expected location for a
-  small soluble Plasmodium purine-salvage enzyme.
+  small soluble Plasmodium purine-salvage enzyme. The cytosol PAINT node is
+  `PTN000477856`, distinct from the uridine-specific `PTN002885040` node.
 
 ## PANTHER and PAINT follow-up
 
@@ -42,8 +43,19 @@ PNPs, and AMP nucleosidases. Its current *P. vivax* GOA has no IBA rows because
 PLAVS PNP` reports that `A5K9M4` is not a leaf of the current PTHR43691 PAINT
 tree.
 
-Candidate PAINT/PANTHER follow-ups are to ensure that no uridine-specific
-TreeGrafter node covers the Plasmodium PNP branch, and to check whether
-GO:0004731 purine-nucleoside phosphorylase activity plus GO:0006152 purine
-nucleoside catabolic process can be placed on a Plasmodium PNP branch once
-`PLAVS` terminal export is repaired.
+The existing PTHR43691 review groups SF2 and SF11 as bacterial DeoD-type purine
+nucleoside phosphorylases, while the PANTHER cross-reference labels `A5K9M4` as
+`PTHR43691:SF11` / `FI09636P-RELATED`; SF11 is therefore broader than that
+family-review wording suggested, but the P. vivax direct assay still supports a
+purine-substrate conclusion.
+
+Candidate PAINT/PANTHER follow-ups are to ensure that the `PTN002885040`
+uridine-specific IBD node does not project to the Plasmodium PNP branch, and to
+check whether `GO:0004731` purine-nucleoside phosphorylase activity plus
+`GO:0006152` purine nucleoside catabolic process can be placed on a Plasmodium
+PNP branch once `PLAVS` terminal export is repaired.
+
+UniProt also curates a purine nucleoside salvage pathway for PvPNP, but no live
+GO term captures that exact pathway: `GO:0006166` purine ribonucleoside salvage
+and `GO:0043101` purine-containing compound salvage are obsolete, while the live
+purine salvage terms are nucleotide-level rather than nucleoside-level.
