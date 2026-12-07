@@ -9,7 +9,7 @@
 
 ## Physiological Substrates & Subcellular Pools
 1. **Mitochondrial Import Gate & Reductive Stress Response (`PMID:34562363`, `PMID:39642856`)**:
-   - Under reductive stress (depletion of mitochondrial complex III basal ROS), `CRL2^FEM1B` ubiquitylates reduced `FNIP1` via `Zn2+` molecular glue (`PMID:34562363`) and localizes to outer mitochondrial membrane `TOM` complexes (`GO:0005741`) to degrade import-gate substrates and sustain mitochondrial protein import (`GO:0072671`, `PMID:39642856`).
+   - Under reductive stress (depletion of mitochondrial complex III basal ROS), `CRL2^FEM1B` ubiquitylates reduced `FNIP1` via `Zn2+` molecular glue (`PMID:34562363`) and undergoes regulated ROS-gated recruitment to mitochondrial `TOM` complexes to degrade import-gate substrates and sustain mitochondrial protein import (`GO:0072671`, `PMID:39642856`). Per `projects/ORGANELLES.md` rule 7 (as `FEM1B` lacks `FT TRANSMEM`, `FT SIGNAL`, or `FT TRANSIT`, and its association reflects regulated ROS-gated recruitment rather than constitutive membrane tethering), mitochondrial localization stays at the root `GO:0005739` (`mitochondrion`, `ACCEPT`).
 2. **Heme-Dependent `BACH1` Redox Sensing (`PMID:42086045`)**:
    - `CRL2^FEM1B` recognizes a heme-induced degron on nuclear transcription factor `BACH1` to trigger `BACH1` ubiquitylation and degradation, derepressing `SLC7A11` and protecting cells against ferroptosis (`GO:0051775`).
 3. **Nuclear/Cytosolic `GLI1` and `SLBP` Turnover (`PMID:24076122`, `PMID:28118078`, `PMID:39140134`)**:
@@ -18,6 +18,6 @@
    - Prior to discovery of `CRL2^FEM1B` (`PMID:15601820`), `PMID:10542291` isolated `"F1Aalpha"` in a Fas cytoplasmic-tail yeast two-hybrid screen and overexpressed it to induce apoptosis; `GO:0005123`, `GO:0006915`, and `GO:1902041` are marked `MARK_AS_OVER_ANNOTATED`.
 
 ## Audit of `FEM1B-deep-research-affinage.md`
-- Scored `LOW_QUALITY` for automated grounding and excluded from `core_functions[].supported_by`, with **two** `WRONG_STATEMENT` `source_defects`:
+- Scored `LOW_QUALITY` for automated grounding and excluded from `ACCEPT`/`NEW`/`MODIFY` annotations and `core_functions[].supported_by`, with **two** `WRONG_STATEMENT` `source_defects`:
   1. `molecular_activity` falsely assigns `GO:0140096` (`catalytic activity, acting on a protein`) and `GO:0016874` (`ligase activity`) to non-catalytic `CRL2` substrate receptor `FEM1B`.
   2. Narrative and dated finding for `PMID:24076122` falsely assert `"Through its VHL-box, FEM1B binds and ubiquitylates the transcription factor Gli1"` / `"Fem1b directly binds Gli1 (mammalian homolog of nematode TRA-1) via its VHL-box"`, whereas `PMID:24076122` explicitly proved the opposite: C-terminal fragment `480–627` containing the VHL-box failed to co-IP `Gli1`, and VHL-box mutant `Fem1b L597A` bound `Gli1` directly just like wild-type `Fem1b` while losing `Elongin B/C`-dependent `Gli1` ubiquitylation!

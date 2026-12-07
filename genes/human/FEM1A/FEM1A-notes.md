@@ -16,7 +16,7 @@
    - Cytosolic (`GO:0005829`) and nucleoplasmic (`GO:0005654`) pools support `CRL2^FEM1A` and `SLBP` turnover; striated/cardiac muscle mitochondrial localization (`GO:0005739`) is demonstrated by immunofluorescence, immunogold EM, and fractionation in `PMID:19406122` (retained as `KEEP_AS_NON_CORE` per `projects/ORGANELLES.md`). Uncorroborated single-source HPA antibody Golgi staining (`GO:0005794`, `GO_REF:0000052`) lacks independent orthogonal support (`UNDECIDED`).
 
 ## Audit of `FEM1A-deep-research-affinage.md`
-- Scored `LOW_QUALITY` for automated grounding with **three** `WRONG_STATEMENT` `source_defects`:
+- Scored `LOW_QUALITY` for automated grounding and excluded from `ACCEPT`/`NEW`/`MODIFY` annotations and `core_functions[].supported_by`, with **three** `WRONG_STATEMENT` `source_defects`:
   1. `molecular_activity` falsely assigns `GO:0140096` (`catalytic activity, acting on a protein`) and `GO:0016874` (`ligase activity`) to non-catalytic `CRL2` substrate adaptor `FEM1A`.
   2. `partners` falsely lists paralogs `FEM1B` and `FEM1C` as physical interaction partners of `FEM1A` (`- **partners:** SLBP, CUL2, FEM1B, FEM1C, EP4 (PTGER4)`), conflating parallel `CRL2` adaptors assayed side-by-side in `PMID:28118078`/`PMID:33398168` with physical complex partners.
   3. Dated finding for `PMID:11733146` conflates Krakow et al. (2001)'s misnamed `FEM1C` clone (`617 amino acid protein` at `5q23.1`, which is `UniProtKB:Q96JP0` `FEM1C`!) with `FEM1A` (`669 aa` at `19p13.3`), producing the chimeric statement `"Human FEM1A encodes a 617 amino acid protein containing six N-terminal ankyrin repeat elements, maps to chromosome 19p13.3 (5q23.1)"`.
