@@ -1,0 +1,49 @@
+# PLAVS PNP notes
+
+## Summary
+
+PNP/PVX_080575 encodes the *Plasmodium vivax* Sal-1 purine nucleoside
+phosphorylase `A5K9M4` / `PNPH_PLAVS`. Chaikuad and Brady purified recombinant
+PvPNP, solved the `3EMV` crystal structure, and measured phosphate-dependent
+phosphorolysis of purine nucleosides including inosine and guanosine
+[PMID:19575810].
+
+Deep research using Perplexity-lite failed because the provider is unavailable
+in this runtime, so this review relies on the cached Swiss-Prot record, the
+cached full text of PMID:19575810, and the existing PTHR43691 family review.
+
+## Annotation Review
+
+- `GO:0004731` purine-nucleoside phosphorylase activity: accept both the direct
+  and EC-backed rows. The same cached full text supports the EC 2.4.2.1 mapping.
+- `GO:0047975` guanosine phosphorylase activity: accept the direct row and add
+  `GO:0046115` guanosine catabolic process. Guanosine was in the purified
+  Plasmodium PNP substrate panel.
+- `GO:0006195` purine nucleotide catabolic process: modify to `GO:0006152`
+  purine nucleoside catabolic process. The assayed substrates were nucleosides,
+  not phosphorylated nucleotides.
+- `GO:0003824` catalytic activity and `GO:0009116` nucleoside metabolic process:
+  mark too general beside the specific purine-nucleoside activity and process
+  rows.
+- TreeGrafter `GO:0004850` uridine phosphorylase activity and `GO:0006218`
+  uridine catabolic process: remove them. PTHR43691 is substrate heterogeneous;
+  the existing family review scopes uridine phosphorylase activity to
+  UPP1/UPP2-like branches, and PvPNP has direct purine-substrate evidence.
+- TreeGrafter `GO:0005829` cytosol: accept it as the expected location for a
+  small soluble Plasmodium purine-salvage enzyme.
+
+## PANTHER and PAINT follow-up
+
+PNP is classified in PANTHER `PTHR43691` / `PTHR43691:SF11`, an NP-I
+nucleoside phosphorylase family that contains uridine phosphorylases, DeoD-type
+PNPs, and AMP nucleosidases. Its current *P. vivax* GOA has no IBA rows because
+`PLAVS` is absent from the GO/PANTHER terminal export set documented in
+`projects/EUKARYOTIC_PATHOGENS/iba_zero_diagnosis.md`, and `just paint-losses
+PLAVS PNP` reports that `A5K9M4` is not a leaf of the current PTHR43691 PAINT
+tree.
+
+Candidate PAINT/PANTHER follow-ups are to ensure that no uridine-specific
+TreeGrafter node covers the Plasmodium PNP branch, and to check whether
+GO:0004731 purine-nucleoside phosphorylase activity plus GO:0006152 purine
+nucleoside catabolic process can be placed on a Plasmodium PNP branch once
+`PLAVS` terminal export is repaired.
