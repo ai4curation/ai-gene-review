@@ -89,3 +89,33 @@ Queries run against PubMed E-utilities on 2026-12-07:
   Kept.
 
 No core function can be stated. Recorded as an MF/BP knowledge gap.
+
+## 2026-12-07: UniProt TNK2/GRB2 subunit statement (PR review follow-up)
+
+- The PDGFRL UniProt entry has "SUBUNIT: Forms a complex composed of PDGFRL, TNK2 and
+  GRB2.", from PMID:19815557 (reference line "INTERACTION WITH GRB2 AND TNK2"). The
+  first version of this review said no binding partner had been demonstrated without
+  addressing it.
+- PMID:19815557 is about cytoplasmic ACK1 (TNK2) binding receptor tyrosine kinases via
+  GRB2; its abstract names Axl, LTK and ALK [PMID:19815557 "we have identified
+  additional receptor tyrosine kinases, including Axl, leukocyte tyrosine kinase, and
+  anaplastic lymphoma kinase, that can bind to the ACK1/MIG6 homology region"].
+- A forced `fetch-pmid` re-fetch (into a scratch directory) still gave abstract only:
+  PMC2787358 is publisher-restricted (PMC XML refused, HTML 403). Europe PMC's
+  full-text XML endpoint also failed.
+- Leads, not a reading: Europe PMC full-text index search restricted to this paper
+  finds the token "PDGFR" in the body, and finds nothing for "PDGFRL", "PRLTS" or
+  "PDGF receptor". UniProt's TNK2 entry (Q07912) cites the paper for complexes with
+  "numerous receptor tyrosine kinases (RTK) including LTK, AXL or PDGFRL", i.e. it
+  treats PDGFRL as an RTK. PDGFRA (P16234) and PDGFRB (P09619) entries do not cite the
+  paper.
+- Decision: the statement is cited and recorded as a SUSPECTED UniProt WRONG_STATEMENT
+  with requested_change CHECK on the PMID:19815557 reference_review. Candidates for
+  what was actually assayed (PDGFRA/PDGFRB) are named as candidates only. Description
+  and knowledge gap now say "no extracellular ligand or receptor" and mention the
+  unconfirmed complex. MF_DARK kept: even if real, a cytoplasmic kinase/adaptor complex
+  does not give secreted PDGFRL a molecular activity.
+- ARBA00086067 (rule behind the GO:0005017 IEA): one condition set, CATH FunFam
+  2.60.40.10:FF:000223 plus Mammalia (UniProt ARBA API, 2026-12-07). Reported as a
+  PROBABLE WRONG_TERM CHECK; the row stays MARK_AS_OVER_ANNOTATED for consistency with
+  its child GO:0005019, which is kept as an over-annotation.
