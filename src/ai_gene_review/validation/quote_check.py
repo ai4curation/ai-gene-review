@@ -76,6 +76,7 @@ from ai_gene_review.validation.uniprot_quote_source import (
     cross_reference_check,
     is_uniprot_source,
 )
+from ai_gene_review.validation.lrv_upgrade_baseline import baseline_note, baselined_cause
 from ai_gene_review.validation.supporting_text import (
     LITERATURE_PREFIXES,
     build_supporting_text_validator,
@@ -317,6 +318,13 @@ def check_document(
         if result.outcome in FAILURES and quote.reference_id:
             if quote_digest(quote.reference_id, quote.text) in known.get(result.outcome.value, set()):
                 result = QuoteResult(quote, result.outcome, result.detail, baselined=True)
+            elif result.outcome is Outcome.NOT_FOUND:
+                # The linkml-reference-validator 0.9 upgrade baseline (shrink-only).
+                cause = baselined_cause(quote.path, quote.reference_id, quote.text)
+                if cause is not None:
+                    result = QuoteResult(
+                        quote, result.outcome, result.detail + baseline_note(cause), baselined=True
+                    )
         results.append(result)
     return results
 

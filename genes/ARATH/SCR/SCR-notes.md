@@ -128,3 +128,7 @@ remains captured by the existing `proposed_new_terms` entry.
   to the JKD partner and describes SHR as a GRAS coregulator.
 - core_functions directly_involved_in: all three already YAML lists; no change needed.
 - Validation: `uv run ai-gene-review validate genes/ARATH/SCR/SCR-ai-review.yaml` -> Valid.
+
+## 2026-12-04: re-review of REMOVE actions
+
+- GO:0043565 sequence-specific DNA binding (IDA, PMID:17446396) is now MARK_AS_OVER_ANNOTATED, not REMOVE. The removal said that later work found no detectable DNA binding by the SHR-SCR complex. The structure paper does not report such an assay; it argues from the structure [PMID:28211915 "there is no evidence for direct binding of SHR-SCR or other GRAS proteins to DNA"] [PMID:28211915 "We did not find any DNA-binding motifs in our structure of the SHR-SCR complex"], and the mobility-shift assay it describes is of the zinc fingers of MGP and JKD with and without the complex. The same paper has the complex on target genes through its partners [PMID:28211915 "Our structure analysis of the JKD-SHR-SCR complex further supports that SHR-SCR play a role as transcription cofactors, which bind to target genes indirectly via the interacting BIRD transcription factors (e.g. JKD)."]. PMID:17446396 is cached as its abstract only, so the assay the curator recorded was not read. The rows for the same term on the partner SHR (from PMID:16640459 and PMID:17446396) were already MARK_AS_OVER_ANNOTATED.
