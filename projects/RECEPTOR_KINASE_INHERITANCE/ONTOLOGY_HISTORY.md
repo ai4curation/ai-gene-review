@@ -43,7 +43,7 @@ receptors.
 | 2011-01-30 | GO:0004714 and GO:0004675 redefined as "combining with a signal and transmitting [it] ... by catalysis of" the kinase reaction | QuickGO history |
 | 2011-08-18 | Ligand-named terms renamed "X-activated receptor activity"; definitions gain "transmitting the signal across the plasma membrane" | QuickGO history |
 | 2012-02-05 | GO:0005024 TGF-beta receptor activity gains the serine/threonine kinase catalysis clause, so its existing child GO:0070123 now contradicts it | QuickGO history |
-| 2012-03-24, 2012-04-29 | GO:0005020 SCF and GO:0005011 M-CSF receptor activity gain a tyrosine kinase catalysis clause. No other tyrosine-kinase-branch term ever did | QuickGO history |
+| 2012-03-24, 2012-04-29 | GO:0005020 SCF and GO:0005011 M-CSF receptor activity gain a tyrosine kinase catalysis clause. Of the other tyrosine-kinase-branch terms, only boss and collagen receptor activity carry one | QuickGO history |
 | 2015-07-11 | GO:0098821 BMP receptor activity created under GO:0004675 | QuickGO history |
 | 2022-03-22 (QuickGO 2022-04-05) | go-ontology 23056: labels revert to "X receptor activity" and definitions become "combining with an X receptor ligand"; the ligand is to be captured with `has_input` | go-ontology 23056 |
 | 2024-07-18 to 2024-08-16 | EC xrefs added: EC:2.7.10.1 on 16 tyrosine-kinase-branch terms, EC:2.7.11.30 on 7 serine/threonine-branch terms including GO:0070123 | QuickGO history; 2024-09-08 release; go-ontology 28520 |
@@ -80,7 +80,7 @@ receptors.
 - The `is_a` parents of the ligand-named terms, in any release we compared.
 - GO:0070123's parent, since its creation.
 - The textual definitions of the FGF, insulin, IGF, VEGF, PDGF, EGF, HGF, BDNF and
-  ephrin receptor terms never named catalysis.
+  ephrin receptor terms never named catalysis; in the current release 5 of the 26 ligand-named terms do (SCF, M-CSF, boss, collagen, TGF-beta).
 
 ## Current state (releases/2026-07-26)
 
