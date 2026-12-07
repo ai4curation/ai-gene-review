@@ -8,7 +8,7 @@ PMID:15207008 is abstract-only in the cache, but the abstract directly states th
 
 ## PAINT losses
 
-Inspection of `interpro/panther/PTHR13924/PTHR13924-paint.tsv` found an IRD at PTN002677496 that blocks the ancestral PTN002303366 centrosome and spindle-pole terms on the TACC2 branch. Only GO:0005813 centrosome is present in the TACC2 GOA review. That loss does not by itself refute the separate UniProt SubCell centrosome row, because UniProt cites the human centrosome paper PMID:15304323. The PubMed abstract for PMID:15304323 reports that both TTK and TACC2 localize to the centrosome and that kinase-dead TTK eliminated centrosomal TACC2 but not gamma-tubulin or NuMA.
+Inspection of `interpro/panther/PTHR13924/PTHR13924-paint.tsv` found an IRD at PTN002677496 that blocks the ancestral PTN002303366 centrosome and spindle-pole terms on the TACC2 branch. Only GO:0005813 centrosome is present in the TACC2 GOA review. That loss does not by itself refute the separate UniProt SubCell centrosome row, because human centrosome localization is reported both by PMID:11121038 and by PMID:15304323, whose abstract says that "both TTK and TACC2 are located to the centrosome" and that kinase-dead TTK eliminates TACC2 centrosomal localization without eliminating gamma-tubulin or NuMA.
 
 ## HPA rows
 
