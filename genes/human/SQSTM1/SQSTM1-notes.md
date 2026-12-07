@@ -33,7 +33,7 @@ Disease: dominant gain/loss SQSTM1 variants cause Paget disease of bone (PDB3), 
 - **Reactome cytosol TAS (many duplicates)**: correct localization, generic pathway context → ACCEPT a representative / KEEP_AS_NON_CORE the redundant ones.
 - **Ensembl GO_REF:0000107 ortholog-transfer IEA** (temperature homeostasis, response to ischemia, brown fat cell proliferation, energy homeostasis, synapse/glutamatergic synapse, sperm midpiece, LTP, ionotropic glutamate receptor binding): pleiotropic mouse-derived; biologically plausible but peripheral → KEEP_AS_NON_CORE (not REMOVE; experimentally grounded in mouse orthologs).
 - **GO:0035255 ionotropic glutamate receptor binding / synapse terms**: ortholog-transfer; keep non-core.
-- **GO:0046578 regulation of Ras protein signal transduction (NAS, PMID:8618896)**: early RASA1/Lck-binding paper; weak/historical → KEEP_AS_NON_CORE.
+- **GO:0046578 regulation of Ras protein signal transduction (NAS, PMID:8618896)**: abstract-only RASA1/Lck-binding lead that does not identify a concrete Ras-controlled downstream process for p62/SQSTM1 → UNDECIDED under the small-GTPase policy.
 - **GO:0045944 positive regulation of transcription by Pol II (TAS Reactome NRIF)**: indirect; KEEP_AS_NON_CORE.
 - **GO:0043065 positive regulation of apoptotic process (TAS Reactome NRIF cell death)**: indirect/context-specific → KEEP_AS_NON_CORE.
 
