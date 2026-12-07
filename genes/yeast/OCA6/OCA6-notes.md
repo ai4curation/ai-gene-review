@@ -208,17 +208,50 @@ Neither changes any annotation action; both point the same way as the delivered 
 - **The IBD donor set contains nothing from OCA6's own clade.** `PTN001258896`'s `WITH/FROM`
   (`interpro/panther/PTHR31126/PTHR31126-paint.tsv:3`) is four Arabidopsis loci — `AT1G05000`,
   `AT2G32960`, `AT3G02800`, `AT5G16480` — plus `SGD:S000005043` and `UniProtKB:I6WXK4`, `Q4QBX1`,
-  `Q6K461`, `Q9HXC7`. The four plant donors cannot be OCA-clade members: *A. thaliana* is a land plant,
-  and land plants have no OCA-clade orthologs at all [PMID:42347707 "Land plants and green algae lack
-  orthologs in the OCA clade, suggesting gene loss; however, the early diverging bryophytes have three
-  genes in the OCA clade"]. They therefore sit in the *active* PFA-DSP sister clade, which is where the
-  measured phosphatase activity lives, while OCA6 sits in the clade whose members have "substitutions or
+  `Q6K461`, `Q9HXC7`. The four plant donors cannot be OCA-clade members, but the reason needs stating
+  carefully: it is **not** that land plants lack OCA-clade orthologs outright. The sentence that would
+  support that also refutes it, because bryophytes *are* land plants [PMID:42347707 "Land plants and
+  green algae lack orthologs in the OCA clade, suggesting gene loss; however, the early diverging
+  bryophytes have three genes in the OCA clade"]. The argument only needs the angiosperm case, and the
+  same paragraph states it directly: *A. thaliana* is an angiosperm, and the genes land plants have
+  expanded are the catalytically **active** ones [PMID:42347707 "Land plants have expanded the number of
+  genes encoding catalytically active PFA‐DSP enzymes to 4 or 5 genes in Arabidopsis and rice"]. The four
+  Arabidopsis donors therefore sit in the *active* PFA-DSP sister clade, which is where the measured
+  phosphatase activity lives, while OCA6 sits in the clade whose members have "substitutions or
   deletions in the critical active site residues" [PMID:42347707 "The PFA‐DSP family has a sister clade,
   the OCA clade, that shares overall sequence conservation and the CC1 structural fold; however, these
   proteins have substitutions or deletions in the critical active site residues"]. That is the correct
   framing per `projects/IBA_REVIEW.md`: the objection is to the **node placement** — the IBD sits above
   the PFA-DSP/OCA split, so descent carries it into a clade that lost the activity — and not to a short
-  donor list, a weak source, or circularity. The non-plant donors (`SGD:S000005043` and the four
-  UniProtKB accessions) are deliberately left unidentified here; none is resolvable from the cached
-  files, and guessing which family member each is would be exactly the inference this argument does
-  not need.
+  donor list, a weak source, or circularity.
+
+- **Three of the five non-plant donors do resolve in-repo, and they strengthen the argument.** An
+  earlier revision of these notes said none of them was resolvable from the cached files. That was
+  wrong: three are listed in the committed `interpro/panther/PTHR31126/PTHR31126-entries.csv`, and
+  reading a committed classification file is a lookup, not the kind of invented placement the
+  CLAUDE.md restraint rule warns against.
+
+  | Donor | Entry name | Subfamily |
+  |---|---|---|
+  | `UniProtKB:I6WXK4` | Triple specificity protein phosphatase PtpB (*M. tuberculosis*) | `PTHR31126:SF1` |
+  | `UniProtKB:Q6K461` | Inositol diphosphatase DSP1 (*O. sativa*) | `PTHR31126:SF69` |
+  | `UniProtKB:Q9HXC7` | Dual specificity protein phosphatase TpbA (*P. aeruginosa*) | `PTHR31126:SF72` |
+
+  `UniProtKB:Q4QBX1` and `SGD:S000005043` genuinely are not resolvable from the cached files, so the
+  original caution was right for those two and they are still left unidentified. Every donor that *can*
+  be resolved is an active, catalytically intact phosphatase from outside the OCA clade — two bacterial
+  and one rice enzyme — which is precisely the node-placement point. For contrast, in the same committed
+  file OCA6 is `PTHR31126:SF14` (TYROSINE-PROTEIN PHOSPHATASE OCA6-RELATED), its yeast OCA-clade
+  paralogs occupy `SF8` (Oca1), `SF74` (Oca2) and `SF70` (Oca4), and the active family prototype
+  Siw14 sits at `SF48`. A donor set spanning bacteria, plants and fungi with no OCA-clade member in it
+  is a fold-level seed, not a seed for the activity OCA6 is being asked to inherit.
+
+- **The PAINT row states the depth problem in its own taxon field.** In
+  `interpro/panther/PTHR31126/PTHR31126-paint.tsv`, the `GO:0016791` IBD at `PTN001258896` (line 3)
+  carries an **empty** `taxon:` value, where the sibling rows in the same file are scoped: the
+  `GO:0005737` IBD at `PTN000779481` has `taxon:2759` (Eukaryota) and the `GO:0052840` IBD at
+  `PTN001258901` has `taxon:4751` (Fungi). An unscoped node whose seeds span bacteria
+  (PtpB, TpbA), plants and fungi is annotated at fold level across the PTP/DSP superfamily, far above
+  the PFA-DSP/OCA split. The contrast with `PTN001258901` is instructive: there the narrower activity
+  (inositol diphosphate tetrakisphosphate diphosphatase) is placed at a fungal node seeded by a single
+  SGD donor — the same family, annotated at a depth the evidence actually supports.
