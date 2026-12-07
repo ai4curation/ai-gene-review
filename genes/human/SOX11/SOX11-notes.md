@@ -1,0 +1,10 @@
+# SOX11 notes
+
+## 2026-12-07 SOXC review
+
+- `just deep-research-falcon human SOX11 --fallback perplexity-lite` could not run in this checkout because the only configured provider was `claude_code`; the `falcon` provider and the `perplexity-lite` fallback were unavailable. I reviewed the seeded GOA rows against cached publications, the UniProt record, and the local PTHR10270 PAINT slice instead.
+- SOX11 is a SOXC HMG-box transcription factor. The SOXC comparison found that "Sox11 activates transcription several times more efficiently than Sox4 and up to one order of magnitude more efficiently than Sox12" [PMID:18403418], supporting SOX11's Pol II activator core function alongside the UniProt sequence features.
+- Direct SOX11 target-gene regulation is supported by ChIP and expression work in mantle cell lymphoma: "Chromatin immunoprecipitation (ChIP) analysis showed that these genes are direct targets of the SOX11 protein", and siRNA confirmed that SOX11 controlled TUBB3 expression in Granta 519 cells [PMID:21124928].
+- The glioma study supports contextual repression and neuron-differentiation outputs: "overexpression of sox11 prevented tumorigenesis of NSCL61s by inducing their neuronal differentiation accompanied with decreased levels of plagl1" [PMID:19808959].
+- The lymphoid-proliferation paper demonstrated SOX11 growth effects by knockdown and overexpression, but its pathway row was left undecided where the exact GO term asserted regulation of transforming growth factor beta receptor signaling; the cached text verifies broad expression and proliferation changes and IPA pathway analysis rather than direct regulation of that signaling pathway [PMID:20624318].
+- SOX11 pathogenic variants and chromatin-remodeling context are useful disease evidence but not direct GO annotations here. One Coffin-Siris paper found "de novo SOX11 mutations in two patients with a mild CSS phenotype" and suggested "a link between the BAF complex and SOX11 transcriptional network in brain development" [PMID:24886874].
