@@ -6,4 +6,6 @@ The fetched GOA rows on Q5A1E0 contain two CGD no-data placeholders, direct and 
 
 PMID:21841123 is abstract-only in the local publication cache, but the article is open through PMC. The abstract itself states that Iff5 full-length protein behaved like Iff3/Iff9, Iff6 and Iff8 in showing covalent linkage to beta-1,6-glucan, and the full text reports anti-V5 immunofluorescence on intact cells for the IFF-family surface-exposure assay behind CGD's Iff5 cell-surface IDA row.
 
+The exact RESULTS sentence checked from the PMC full text for the cell-surface rows says that Iff2/Hyr3, Iff3 (or Iff9), Iff5, and Iff6 proteins were detected on the cell surface by direct addition of an anti-V5–Cy3–coupled antibody without any cell permeabilization.
+
 The UniProt record notes that IFF5 expression is down-regulated in the absence of GOA1. That is useful expression context, but it is not evidence for a direct IFF5 process until an IFF5 loss, complementation or gain-of-function experiment connects Iff5 to a wall, morphogenesis or host-interaction phenotype.
