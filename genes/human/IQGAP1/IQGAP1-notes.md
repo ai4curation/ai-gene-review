@@ -6,7 +6,7 @@
 
 ## Key decisions
 
-- Core biochemical activities are active CDC42/RAC binding with stabilization of the GTP-bound state, F-actin binding, calmodulin binding, and PtdInsP3 binding. The family should not inherit `GO:0005096` GTPase activator activity from fungal/Dictyostelium IQGAP-like proteins with conventional GAP activity.
+- Core biochemical activities are CDC42/RAC binding with stabilization of the GTP-bound state, F-actin binding, calmodulin binding, and PtdInsP3 binding. Reactome and UniProt support binding of activated CDC42/RAC1, while UniProt's CC SUBUNIT block also reports the CDC42 interaction in GTP-bound and nucleotide-free state from PMID:15355962. The family should not inherit `GO:0005096` GTPase activator activity from fungal/Dictyostelium IQGAP-like proteins with conventional GAP activity.
 - IQGAP1 has a well-supported non-core MAPK scaffold output through B-Raf/MEK/ERK and EGFR signaling. These rows are retained as non-core because they are pathway outputs of the same multidomain scaffold rather than the conserved Rho/F-actin core.
 - Nuclear, apical, ruffle, cell-junction, RNP-granule, midbody and microtubule rows describe specialized pools or proteomic detections and are kept only where the cached paper or a curated Reactome/UniProt record directly states the claim.
 - Most abstract-only or supplementary-table proteomics rows were left `UNDECIDED` where the cached text did not name IQGAP1 in the assayed compartment; the extracellular-exosome rows are kept because PMID:19199708 independently names IQGAP1 in parotid exosomes.
