@@ -13,6 +13,11 @@
   CR_02280W_A OR Q59V01)` found transcriptional, GPI-prediction,
   chemical-genetic and insertion-mutant papers, but no paper identifying
   a direct ligand, substrate or catalytic activity for Pga23.
+- The UniProt RN FUNCTION and INDUCTION references were also checked. The
+  fetched Sohn et al. 2006 cache supports adhesion-dependent PGA23
+  transcription, and UniProt records additional induction evidence from
+  Rim101-, CYR1-, SSN6- and milbemycin-response studies, but these entries do
+  not identify a direct Pga23 activity.
 - Sohn et al. 2006 found adhesion-dependent transcription of the predicted
   GPI-protein genes `PGA23` and `PGA7` alongside `PRA1` and `HWP1`;
   the cached PMID:17042758 abstract supports the PGA23 induction claim
@@ -24,10 +29,9 @@
   xenobiotic-response row remains unverified here.
 - Park et al. 2009 constructed a `pga23/PGA23` insertion mutant after
   finding increased PGA23 transcript after epithelial and endothelial-cell
-  contact. The cached PMID:19700637 abstract does not name PGA23, and the
-  publicly available table records normal damage and antimicrobial-peptide
-  phenotypes for the strain; this argues against a host-cell damage
-  annotation from that paper.
+  contact. The cached PMID:19700637 abstract names only YCK2, VPS51 and UEC1 as
+  genes required for host-cell damage or antimicrobial-peptide phenotypes, and
+  it does not expose a PGA23-specific result.
 - Degani et al. 2016 found that PGA23 was induced in the cell-wall class
   of the hyphal wall stress response in phr1Delta cells, but they used
   PGA23 as a wall-stress marker rather than testing Pga23 protein
