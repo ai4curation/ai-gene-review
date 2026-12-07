@@ -1,0 +1,3 @@
+# TNC manual notes
+
+Tenascin-C is best supported as a secreted, hexabrachion-forming extracellular-matrix protein that modulates adhesion through integrins and fibronectin. PMID:11731446 maps antiadhesive activity to interference with FNIII13/syndecan-4-dependent fibronectin adhesion; PMID:22654117 and the UniProt SUBUNIT section support ITGA9:ITGB1 binding; PMID:20979576 supports a collagen V interaction; PMID:29150600 supports direct TLR4 binding and inflammatory signaling. The Reactome ER-lumen row is secretory transit and the HDA membrane/focal-adhesion rows are secondary recoveries of a secreted matrix glycoprotein.
