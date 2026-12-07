@@ -31,6 +31,12 @@ otherwise adhesive morphotype. Together these papers support negative
 regulation of adhesion and biofilm formation by wall-resident Ywp1, not a
 positive direct adhesin activity.
 
+Tian et al. 2013 was one of the PubMed title/abstract search hits and is cited
+by UniProt as ECO:0000269 support for Ywp1's anti-adhesive function and BDSF
+induction. Its abstract reports that BDSF inhibited C. albicans adherence to
+polystyrene and urinary catheters while increasing YWP1 expression in treated
+yeasts, but it does not identify a direct Ywp1 molecular activity.
+
 The broad `extracellular region` rows are true but peripheral. The mature
 protein is abundant in the yeast cell wall, and both stationary-phase release
 and secretome proteomics show a soluble pool. Extracellular-region and
