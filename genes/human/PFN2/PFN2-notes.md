@@ -22,3 +22,13 @@ The synapse rows seeded from mouse PFN2 ortholog transfers were left `UNDECIDED`
 the human UniProt record supports brain enrichment, but the current local cache
 does not include a source review or human publication that verifies those exact
 Schaffer collateral/presynaptic/post-synaptic assertions.
+
+The source mouse Pfn2 synaptic papers resolve most of that set. PMID:17541406
+shows profilin2 in pre- and postsynaptic compartments, enrichment in the
+presynaptic matrix and a presynaptic vesicle-exocytosis phenotype in Pfn2-null
+glutamatergic neurons. PMID:21976510 independently supports Profilin2 as a
+regulator of activity-dependent presynaptic F-actin assembly, and PMID:26951674
+supports the PFN2a adult spine-actin role. The Schaffer collateral-CA1 row
+remains `UNDECIDED`, because PMID:17541406 uses Schaffer-collateral field
+recordings but reports no LTP/LTD defect or direct Pfn2 activity specific to that
+compartment.

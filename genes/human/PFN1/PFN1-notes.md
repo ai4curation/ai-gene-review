@@ -24,3 +24,13 @@ reduces them and PFN2 overexpression promotes stress fibers.
 Several PFN1 GOA rows are broad interactome or localization screens whose cached
 publications do not name PFN1 in the available text. Those were left `UNDECIDED`
 rather than accepted from a table that is absent from the local cache.
+
+PMID:26951674 resolves part of the transferred mouse Pfn1 neuronal set: the
+abstract supports PFN1/PFN2a regulation of spine actin dynamics and the need for
+both profilins during synaptogenesis, while still not demonstrating direct PFN1
+modulation of chemical synaptic transmission or a glutamatergic-synapse
+localization.
+
+PMID:10445846 supports a TC10/profilin interaction, but the abstract-only cache
+does not resolve the assayed profilin isoform, so the transferred mouse Pfn1
+small-GTPase-binding row stays `UNDECIDED`.
