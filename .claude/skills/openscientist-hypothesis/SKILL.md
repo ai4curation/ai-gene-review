@@ -92,6 +92,23 @@ hypothesis jobs for gene function review.
   `--dry-run` of the same hypothesis. It never re-submits or cancels, and writes the
   normal report. Pass `submit` instead of a job id to submit a new job that
   waits out a busy queue without being cancelled.
+- **Check the job matches the args.** The report body comes from the server job, but
+  the output path and the prompt metadata come from the args you pass, so a job id
+  taken from the wrong line files one hypothesis' report under another's name and
+  nothing downstream can detect it — and these reports get cited as `file:` evidence.
+  On attach the script fetches the job and prints its query to stderr; read it and
+  confirm it is the hypothesis you meant before letting the run finish.
+- **The wait is bounded, the job is not.** Polling stops after `--max-wait-seconds`
+  (default 6h, or `OPENSCIENTIST_ATTACH_MAX_WAIT`), exiting non-zero with the job id
+  so you can re-attach. Because the client's cancel is disabled, reaching the bound
+  only stops polling and never cancels a queued job. Do not remove the bound: without
+  one a server-side hang pins the process indefinitely, and in one session seven
+  consecutive jobs had to be killed by hand at ~2h each after the server stopped
+  returning reports.
+- **Cancelling.** The client's cancel is disabled, so Ctrl-C leaves the job running
+  and still holding one of the ~2 slots. To actually release a slot, cancel the job in
+  the OpenScientist web UI or with
+  `DELETE https://www.openscientist.io/api/v1/jobs/<job_id>`.
 
 ## Failure Modes
 
