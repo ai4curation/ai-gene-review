@@ -46,7 +46,11 @@ sensu lato isolates from complement-mediated killing [PMID:18426890]. Kolb et
 al. mapped this interaction away from the C-terminal CD4-binding peptide: "the
 sequences comprising residues P48-D67 of Salp15 and P48 to N67 of Iric-1 were
 necessary and sufficient for specific OspC binding" [PMID:25628987].
-This OspC activity shields a vector-borne bacterial pathogen from the mammalian
-host antibody and complement response rather than directly targeting a host
-process, so the review records it as an ontology gap rather than adding a broad
-`biological process involved in interspecies interaction between organisms` row.
+The OspC interaction is exogenous protein binding because Salp15 is a tick
+protein that binds a Borrelia protein, and it needs a child term under
+`GO:0140272 exogenous protein binding` to name OspC specifically. The
+subsequent cloaking activity shields a vector-borne bacterial pathogen from the
+mammalian host antibody and complement response rather than directly targeting
+a host process, so the review records the process as an ontology gap rather
+than adding a broad `biological process involved in interspecies interaction
+between organisms` row.
