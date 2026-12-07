@@ -100,7 +100,13 @@ proposed_ontology_changes:
     already have a direct GO:0004714 row (13 curated or experimental, 3 IBA, 19 IEA
     only, INSR among the last); the two without are the pseudokinases EPHA10 and
     EPHB6. A PAINT IBD for GO:0004714 at the receptor tyrosine kinase ancestral nodes
-    would back the IEA-only cases. The alternative, keeping the is_a and adding the
+    would back the IEA-only cases. The is_a also hides the kinase on genuine
+    kinases: a gene page lists the receptor term, and the kinase is visible only to
+    a reader who knows the ontology. Curators already compensate: 29 of the 35
+    genuine human receptor kinases on these terms carry a separate curator-made
+    kinase row (usually GO:0004713), and the other 6, all Eph receptors, show kinase
+    activity only by IEA. Reparenting matches the ontology to this dual-annotation
+    practice. The alternative, keeping the is_a and adding the
     catalysis clause to every definition, makes the kinase visible but forces the
     non-kinase rows off these terms and leaves co-receptors with no ligand-specific
     term. A third option, obsoleting the ligand-named terms in favour of the kinase
@@ -220,6 +226,20 @@ Six reviews in this repository already meet the problem and handled it row by ro
 FGFRL1, EFEMP1 and EFNA4 MODIFY their receptor rows away from the ligand-named term.
 TGFBR3 MODIFIES GO:0005024 for exactly this reason but ACCEPTs GO:0070123, which
 inherits the same kinase. ROR1 keeps its `NOT` row.
+
+## The converse: correct kinases look unannotated
+
+The overloaded `is_a` also hides the kinase on the genes that are kinases. INSR's
+curated rows say *insulin receptor activity* and, separately, the generic *protein
+tyrosine kinase activity* (EXP, IDA, IMP); GO:0004714, the term that joins the two, is
+there only as an IEA. Choosing *insulin receptor activity* as INSR's core function made
+a kinase core function redundant, and the review then read as though the kinase had
+been left out. Across the 35 genuine human receptor kinases annotated to these terms,
+16 have GO:0004714 by manual evidence, 13 have another kinase term (GO:0004713,
+GO:0004672) by manual evidence, and 6 (EPHA3, EPHA5, EPHA6, EPHA8, EPHB1, EPHB3) have a
+kinase term only by IEA. Curators already annotate the receptor and the kinase
+separately; reparenting would make the ontology agree with that practice, and makes
+the argument for dual annotation rather than an overloaded `is_a`.
 
 ## Proposed changes
 
