@@ -1,0 +1,272 @@
+---
+title: "Ligand-Named Receptor Terms That Inherit Kinase Activity"
+description: >-
+  GO's ligand-named receptor terms (insulin, FGF, VEGF, TGF-beta receptor activity
+  and others) are is_a the transmembrane receptor kinase classes, so annotating a
+  non-kinase co-receptor or decoy to them silently asserts kinase activity.
+maturity: SCOPING
+index_group: CROSS_CUTTING
+species: [human, mouse, rat, DANRE, DROME]
+genes: [INSR, IGF1R, INSRR, TGFBR3, FGFRL1, EFEMP1, EFNA4, ROR1, ROR2, NRP1, NRP2, PDGFRL, ENG, EPHB6, EPHA10]
+autolink_exclude: [FGF, VEGF, PDGF, EGF, HGF, SCF, BMP, TGF]
+last_reviewed: '2026-12-07'
+proposed_ontology_changes:
+- change_type: NODE_MOVE
+  ontology: GO
+  about_node:
+    id: GO:0070123
+    label: transforming growth factor beta receptor activity, type III
+  old_value: GO:0005024
+  subject:
+    id: GO:0015026
+    label: coreceptor activity
+  predicate: rdfs:subClassOf
+  change_dsl: move GO:0070123 rdfs:subClassOf GO:0005024 from GO:0005024 to GO:0015026
+  justification: >-
+    GO:0070123 is defined as combining with TGF-beta and facilitating ligand binding
+    to the type I and type II receptors. Betaglycan (TGFBR3), the protein the term was
+    made for, has a short cytoplasmic tail and no kinase domain. Its parent GO:0005024
+    is defined as transmitting the signal across the membrane by protein
+    serine/threonine kinase catalysis, and is itself is_a GO:0004675. So every
+    GO:0070123 annotation, including the IDA rows on human and mouse TGFBR3, entails
+    serine/threonine kinase activity, contradicting the term's own definition. The
+    child is older than the contradiction: GO:0070123 was created under GO:0005024 on
+    2008-11-22, and the catalysis clause was added to the parent's definition on
+    2012-02-05. GO:0015026 coreceptor activity ("in cooperation with a nearby primary
+    receptor") matches the type III definition and has no catalytic ancestor. Keeping
+    the ligand by adding has_part GO:0050431 transforming growth factor beta binding
+    would preserve what the TGF-beta parent contributed apart from the kinase.
+  supported_by:
+  - reference_id: PMID:10746731
+    supporting_text: betaglycan, can function as an inhibin co-receptor with ActRII
+  origin: SELF_PROPOSED
+  confidence: PROBABLE
+  request_status: NOT_FILED
+  ontology_state_verified: '2026-12-07'
+  affected_annotations:
+  - genes/human/TGFBR3/TGFBR3-ai-review.yaml
+- change_type: REMOVE_MAPPING
+  ontology: GO
+  about_node:
+    id: GO:0070123
+    label: transforming growth factor beta receptor activity, type III
+  old_value: EC:2.7.11.30
+  justification: >-
+    GO:0070123 carries skos:broadMatch EC:2.7.11.30 (receptor protein
+    serine/threonine kinase), added in the 2024 GO-EC alignment of catalytic activity
+    terms. The term's definition names no reaction, and the protein it describes
+    (betaglycan) has no kinase domain, so a mapping to a kinase EC class is wrong
+    whatever is decided about the term's parent. It should be removed, not demoted:
+    broadMatch still tells EC consumers the term is a kind of that reaction.
+  origin: SELF_PROPOSED
+  confidence: CONFIRMED
+  request_status: NOT_FILED
+  ontology_state_verified: '2026-12-07'
+  affected_annotations:
+  - genes/human/TGFBR3/TGFBR3-ai-review.yaml
+- change_type: COMPLEX_CHANGE
+  ontology: GO
+  about_node:
+    id: GO:0004714
+    label: transmembrane receptor protein tyrosine kinase activity
+  justification: >-
+    About 25 ligand-named receptor activity terms are asserted is_a GO:0004714
+    (EGF, FGF, HGF, insulin, IGF, M-CSF, PDGF alpha and beta, SCF, VEGF, PlGF, BDNF,
+    ephrin, boss, collagen receptor) or GO:0004675 (TGF-beta type I, II and III,
+    activin type I and II, BMP). Since go-ontology 23056 (2022) their textual
+    definitions say only "combining with an X receptor ligand and transmitting the
+    signal across the plasma membrane", with no catalysis clause; only the SCF, M-CSF
+    and TGF-beta terms ever had one. The kinase content therefore arrives by
+    inheritance alone, and a curator who reads the definition cannot see it. Curators
+    have annotated non-kinase co-receptors, decoys and pseudokinases to these terms
+    on definition-correct grounds: FGFRL1 (IDA, PMID:12813049) to FGF receptor
+    activity, neuropilins (TAS, NAS, IMP, zebrafish IDA, and the InterPro2GO mapping
+    of IPR014648 Neuropilin family) to VEGF receptor activity, PDGFRL to PDGF
+    receptor beta activity, TGFBR3, TGFBR3L and endoglin to TGF-beta receptor
+    activity, and EPHB6 and EPHA10 to ephrin receptor activity. Each such row also
+    asserts EC:2.7.10.1 or EC:2.7.11.30 through the closure, which the 2024 EC
+    broadMatch mappings on 23 of these terms now make explicit. Proposed fix: move
+    the ligand-named terms under a non-catalytic receptor class, either
+    GO:0004888 transmembrane signaling receptor activity directly or a new grouping
+    "ligand-named transmembrane receptor activity", keeping their has_part ligand
+    binding and part_of pathway links, and drop the EC broadMatch xrefs from them.
+    Kinase receptors then carry GO:0004714 or GO:0004675 as a separate annotation,
+    which PAINT already propagates widely (the IBA rows on INSR, IGF1R and the other
+    kinases). The alternative, keeping the is_a and adding the catalysis clause to
+    every definition, makes the kinase visible but leaves co-receptors with no
+    ligand-specific term. Either choice needs a migration of the non-kinase rows.
+  supported_by:
+  - reference_id: PMID:12813049
+    supporting_text: lacked the intracellular protein tyrosine kinase domain required
+      for signal transduction
+  origin: SELF_PROPOSED
+  confidence: PROBABLE
+  request_status: NOT_FILED
+  ontology_state_verified: '2026-12-07'
+  affected_annotations:
+  - genes/human/FGFRL1/FGFRL1-ai-review.yaml
+  - genes/human/TGFBR3/TGFBR3-ai-review.yaml
+  - genes/human/EFEMP1/EFEMP1-ai-review.yaml
+  - genes/human/EFNA4/EFNA4-ai-review.yaml
+  - genes/human/INSR/INSR-ai-review.yaml
+  - genes/mouse/Insr/Insr-ai-review.yaml
+  - genes/human/IGF1R/IGF1R-ai-review.yaml
+  - genes/DROME/InR/InR-ai-review.yaml
+  - interpro/panther/PTHR24416/PTHR24416-review.yaml
+- change_type: REMOVE_MAPPING
+  ontology: GO
+  about_node:
+    id: GO:0005021
+    label: vascular endothelial growth factor receptor activity
+  old_value: InterPro:IPR014648
+  justification: >-
+    InterPro2GO maps IPR014648 Neuropilin family to GO:0005021, which is is_a
+    GO:0004714, so every neuropilin carrying the signature receives an IEA asserting
+    receptor tyrosine kinase activity. Neuropilins have a short cytoplasmic tail with
+    no kinase domain and act as co-receptors for the VEGF receptor kinases. This
+    removal is needed only while GO:0005021 stays under GO:0004714; if the complex
+    change above is adopted, the mapping becomes correct and should stay.
+  origin: SELF_PROPOSED
+  confidence: PROBABLE
+  request_status: NOT_FILED
+  ontology_state_verified: '2026-12-07'
+---
+
+# Ligand-Named Receptor Terms That Inherit Kinase Activity
+
+**Bottom line.** GO has two kinds of receptor term under the transmembrane receptor
+kinase classes. The class terms (GO:0004714 *transmembrane receptor protein tyrosine
+kinase activity*, GO:0004675 *... serine/threonine kinase activity*) define the
+activity by its catalysis. The ligand-named terms beneath them (GO:0005009 *insulin
+receptor activity*, GO:0005007 *fibroblast growth factor receptor activity*,
+GO:0005021 *vascular endothelial growth factor receptor activity*, GO:0005024
+*transforming growth factor beta receptor activity* and about 20 more) are defined by
+the ligand alone: "combining with an X receptor ligand and transmitting the signal
+across the plasma membrane". Their kinase content comes only from the `is_a` link,
+which a curator reading the definition does not see. Curators have therefore
+annotated non-kinase co-receptors, decoys and pseudokinases to them, correctly by the
+definition and wrongly by the closure: FGFRL1 to FGF receptor activity, the
+neuropilins to VEGF receptor activity, betaglycan and endoglin to TGF-beta receptor
+activity. One child term, GO:0070123 *TGF-beta receptor activity, type III*,
+contradicts its own parent: it describes a receptor that facilitates ligand binding,
+and sits under a term defined by kinase catalysis.
+
+The `is_a` links are not recent; they are in the oldest GO release we could read
+(2004). What changed recently is how visible the kinase is. In 2022 the definitions
+were rewritten to name only the ligand, and in 2024 the terms were given EC
+broadMatch mappings (EC:2.7.10.1, EC:2.7.11.30) in the GO-EC alignment of catalytic
+activity terms, including the non-catalytic type III term. We found no earlier
+tracker discussion of the non-kinase members. Details are in
+[the ontology history](RECEPTOR_KINASE_INHERITANCE/ONTOLOGY_HISTORY.md) and
+[the affected annotations](RECEPTOR_KINASE_INHERITANCE/AFFECTED_ANNOTATIONS.md).
+
+## How it came up
+
+While reviewing the insulin receptor family (INSR, IGF1R, INSRR, mouse Insr,
+*Drosophila* InR), the core function picked for INSR was GO:0005009 *insulin receptor
+activity*. That term is more specific than GO:0004714 because it is `is_a` GO:0004714:
+it already entails a transmembrane receptor tyrosine kinase. That is right for INSR,
+and it means the separate kinase core function was redundant and was dropped. It also
+means anything else annotated to GO:0005009 is asserted to be a tyrosine kinase. The
+same holds across the branch.
+
+## The three receptor branches
+
+| Branch | Class term | Ligand-named children | Catalysis in the children's definitions |
+|---|---|---|---|
+| Tyrosine kinase | GO:0004714 | ephrin (and GPI-linked, transmembrane), EGF, FGF, HGF, insulin, IGF, M-CSF, PDGF (alpha, beta), SCF, VEGF, PlGF, BDNF, boss, collagen | SCF and M-CSF only |
+| Serine/threonine kinase | GO:0004675 | TGF-beta (type I, II, III), activin (type I, II), BMP | TGF-beta only; type III says the opposite |
+| Histidine kinase | GO:0009784 | cytokinin, ethylene and osmosensor receptors (plants, fungi, bacteria) | not examined here |
+
+Most of these terms were gene-product names before they were activities. The 2002
+definitions of GO:0005009 and GO:0005020 described a "type I membrane protein with
+tyrosine kinase activity" and a "type III transmembrane receptor kinase". The 2003
+rewrite to "combining with X" removed the kinase from the text, and the `is_a` link
+kept it.
+
+## Who is affected
+
+A scan of QuickGO annotations to the tyrosine-kinase branch in seven model organisms
+(human, mouse, rat, zebrafish, fly, worm, chicken; 3,509 annotations), cross-checked
+against UniProt domain content, found 321 annotated proteins with no protein kinase
+domain. Most are TrEMBL fragments and isoforms carrying IEA rows. The ones that
+matter are curated or experimental:
+
+- **Co-receptors and decoys with no kinase domain.** FGFRL1 (IDA, human and mouse),
+  NRP1 and NRP2 (TAS, NAS, ISS, mouse IMP, zebrafish IDA, IBA, and InterPro2GO IEA),
+  PDGFRL (TAS, IEA), TGFBR3, TGFBR3L and endoglin (IDA, IMP, IBA, NAS on GO:0005024 and
+  GO:0070123), rat IGF2R (TAS on IGF receptor activity).
+- **Pseudokinase receptors.** EPHB6 (TAS, IBA) and EPHA10 (IBA) on ephrin receptor
+  activity. ROR1 and RYK already carry `NOT` rows for GO:0004714.
+- **Proteins that are not receptors.** Ephrins (EFNA3, EFNA4, EFNB3) annotated to
+  ephrin receptor activity, neuregulin 2, EFEMP1, CRIM1, LTBP1 and LTBP4, and the mouse
+  major urinary proteins. These are annotation problems independent of the ontology
+  question, listed separately on the affected-annotations page as leads to check.
+
+Six reviews in this repository already meet the problem and handled it row by row.
+FGFRL1, EFEMP1 and EFNA4 MODIFY their receptor rows away from the ligand-named term.
+TGFBR3 MODIFIES GO:0005024 for exactly this reason but ACCEPTs GO:0070123, which
+inherits the same kinase. ROR1 keeps its `NOT` row.
+
+## Proposed changes
+
+Recorded structurally in the frontmatter, all `SELF_PROPOSED` and not yet filed:
+
+1. **Move GO:0070123 under GO:0015026 coreceptor activity** (with `has_part`
+   GO:0050431 *transforming growth factor beta binding*). The term contradicts its
+   parent's definition, and the contradiction is younger than the term.
+2. **Remove EC:2.7.11.30 from GO:0070123.** A kinase EC class on a term for a protein
+   with no kinase domain is wrong under either parent.
+3. **Decouple the ligand-named terms from the kinase classes** (complex change). Two
+   options: move them under a non-catalytic receptor class and annotate the kinase
+   separately, or keep the `is_a` and put the catalysis back into every definition.
+   The first keeps ligand-specific terms available to co-receptors; the second makes
+   the kinase visible but leaves co-receptors with nothing ligand-specific. The first
+   is our recommendation.
+4. **Remove the InterPro2GO mapping of IPR014648 Neuropilin family to GO:0005021**,
+   but only if item 3 is not adopted.
+
+## Plan
+
+- [ ] Search the go-ontology tracker for earlier tickets on any of these terms (our
+  search reached only the term-tracker items on the terms themselves and web search;
+  see the history page).
+- [ ] Draft a ticket for items 1 and 2, which are narrow and self-contained.
+- [ ] Draft a discussion ticket for item 3 with the inventory, framed as a choice
+  between the two options.
+- [ ] Revisit the TGFBR3 review once item 1 is decided: its ACCEPT of GO:0070123 is
+  inconsistent with its MODIFY of GO:0005024 under the current ontology.
+- [ ] Review the not-yet-reviewed co-receptors (NRP1, NRP2, PDGFRL, ENG, EPHB6,
+  EPHA10), recording each receptor row with the reasoning above.
+- [ ] Extend the scan to the serine/threonine and histidine kinase branches with the
+  same scripts.
+- [ ] Consider a validator that warns when a review keeps a term whose closure
+  includes a kinase class on a protein UniProt records as lacking a kinase domain,
+  modelled on `ec_class_consistency.py`.
+
+## Reproducing the scan
+
+Scripts are in [`RECEPTOR_KINASE_INHERITANCE/scripts/`](RECEPTOR_KINASE_INHERITANCE/scripts/)
+and the term lists they read are in `RECEPTOR_KINASE_INHERITANCE/data/`. They call the
+public QuickGO and UniProt REST APIs; outputs are written to the working directory and
+are not committed. Run them from `projects/RECEPTOR_KINASE_INHERITANCE/`.
+
+```bash
+python scripts/fetch_annotations.py data/rtk_terms.txt annotations.json
+```
+
+```bash
+python scripts/fetch_uniprot.py annotations.json uniprot.json
+```
+
+```bash
+python scripts/flag_non_kinases.py annotations.json uniprot.json data/rtk_terms.txt > flagged.txt
+```
+
+```bash
+python scripts/term_history.py data/rtk_terms.txt data/stk_terms.txt > history.txt
+```
+
+The second flag category in the output ("kinase domain but described inactive") is a
+regular-expression match on UniProt FUNCTION and CAUTION text and is noisy: it catches
+active kinases whose text mentions an inactive state. Read it by hand.
