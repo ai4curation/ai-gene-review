@@ -1,0 +1,72 @@
+# EPHA10 (Q5JZY3) curation notes
+
+## Sources and search
+
+No provider deep-research file is available (no API keys in this session). The
+literature on EPHA10 is sparse. Cached publications used (fetched with
+`just fetch-pmid`):
+
+- PMID:15777695 (abstract only) - identification, isoforms, testis expression,
+  ephrin-A binding
+- PMID:34431498 (full text) - biochemistry of the EphB6/EphA10 intracellular regions
+- PMID:36048850 (abstract only) - 5'UTR variant upregulating EPHA10 in
+  autosomal dominant hearing loss (DFNA88)
+
+The full-length paper on EphA10 itself is limited: [PMID:34431498 "Currently, our functional understanding of the EphB6 pseudokinase is limited, while EphA10 is unstudied."]
+
+## Identity, isoforms, expression
+
+- Last-identified EphA receptor; three isoforms (one soluble, two TM)
+  [PMID:15777695 "We report the identification of three putative EphA10 isoforms: one soluble and two transmembrane isoforms. One of the latter isoforms lacked the sterile alpha motif commonly found in Eph receptors."]
+- UniProt: isoform 2 (Epha10s) is the secreted form; the IDA/IPI rows in GOA are
+  on Q5JZY3-2.
+- Mainly testis [PMID:15777695 "expression studies show that EphA10 mRNA is mainly expressed in testis"].
+  Also cochlea in mouse (PMID:36048850).
+
+## Ligand binding
+
+- [PMID:15777695 "Binding studies to ephrin ligands suggests that this receptor belongs to the EphA subclass of Eph receptors binding mainly to ephrin-A ligands."]
+  GOA IPI partners are EFNA3 (P52797), EFNA4 (P52798), EFNA5 (P52803).
+- Ephrin-A ligands are GPI-anchored, so the IDA row's term GO:0005005
+  (transmembrane-ephrin, i.e. ephrin-B) names the wrong ligand class; the
+  GPI-ephrin sibling GO:0005004 would have been the matching term, but both sit
+  under transmembrane receptor protein tyrosine kinase activity. Abstract-only:
+  the assay format (receptor-Fc vs soluble isoform) is not visible in the cache.
+
+## Kinase-dead pseudokinase
+
+- Lacks the beta3 Lys and catalytic/activation-loop Asp residues
+  [PMID:34431498 "as would be expected for EphB6 and EphA10, which have substitutions of the β3 Lys, and Asp residues in both the activation and catalytic loops"].
+- Binds ATP (KD ~95 uM) [PMID:34431498 "Each of EphB6 and EphA10 bound ATP with an apparent KD of 94 μM and 95 μM, respectively"].
+- Intracellular region is monomeric in solution and conformationally flexible.
+- No direct demonstration of catalytic inactivity for EPHA10 (the GOA NOT row
+  is IKR, from the residue substitutions), consistent with [PMID:34431498 "The central pseudokinase domains of both EphB6 and EphA10 lack catalytic activity"].
+
+## Physiology
+
+- Hearing loss: a 5'UTR variant raises EPHA10 expression [PMID:36048850 "The variant caused upregulation of EPHA10 which may result from promoter activity enhancement after sequence change."]
+  Mechanism unknown; fly Eph overexpression affected chordotonal organs.
+- No experimental data on EPHA10 in ephrin signalling, axon guidance or dendrites.
+
+## Ontology issue (kinase inheritance)
+
+GO:0005005 is_a GO:0005003 is_a GO:0004714 (RTK activity), contradicting the
+NOT|enables GO:0004672 IKR row. GO has no "ephrin binding" MF term (OLS search
+for "ephrin binding" returns only ephrin receptor binding GO:0046875, which is the
+ligand-side term). Decision: MODIFY the GO:0005005 rows and the ephrin-A IPI rows
+to a proposed new term "ephrin binding" (NTR), recorded in proposed_new_terms. A
+GO request to reparent the ligand-named ephrin receptor terms off the kinase
+class is being drafted in the receptor-kinase inheritance project (open PR).
+
+## Review decisions summary
+
+- NOT protein kinase activity IKR: ACCEPT.
+- GO:0005005 IBA and IDA (isoform 2): MODIFY -> NTR ephrin binding; IDA also gets
+  a WRONG_TERM source defect (ligand class, PROBABLE).
+- Protein binding IPI to EFNA3/4/5: MODIFY -> NTR ephrin binding.
+- ATP binding IDA/IEA: KEEP_AS_NON_CORE.
+- Plasma membrane IBA/IEA/TAS: ACCEPT; membrane IEA: TOO_GENERAL; extracellular
+  region IEA (secreted isoform 2): KEEP_AS_NON_CORE.
+- Ephrin receptor signaling pathway IBA and IEA (isoform 2), RTK signalling IEA,
+  axon guidance IBA, dendrite IBA: MARK_AS_OVER_ANNOTATED (no EPHA10 data;
+  testis-restricted pseudokinase).
