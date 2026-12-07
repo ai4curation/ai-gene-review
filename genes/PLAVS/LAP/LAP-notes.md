@@ -43,9 +43,9 @@ quotes only the abstract from that paper.
   true but too general beside the metalloaminopeptidase and metal-specific rows.
 - `GO:0006508` proteolysis and `GO:0043171` peptide catabolic process: retain
   these as supported, and propose `GO:0042540` hemoglobin catabolic process.
-  Pv-M17 directly releases N-terminal residues from the hemoglobin-derived
-  LDPENF oligopeptide, supporting both generic peptide catabolism and the
-  host-hemoglobin pathway context.
+  `GO:0043171` is lateral rather than a child of `GO:0006508`, so the peptide-
+  and hemoglobin-catabolism rows are additive to the true broad proteolysis
+  claim.
 - `GO:0008270` zinc ion binding and `GO:0030145` manganese ion binding: retain
   both as non-core while the native Pv-M17 active-site metal remains unresolved.
   Zn(2+) is curated by UniProt and present in solved structures; Mn(2+) and
