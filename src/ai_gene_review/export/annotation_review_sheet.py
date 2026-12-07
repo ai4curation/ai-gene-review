@@ -31,6 +31,10 @@ Where each field comes from:
 * From the gene's ``GENE-uniprot.txt``: ``panther_family`` (the family-level
   ``DR PANTHER`` line).
 
+The library writes every action-selected row; the CLI additionally leaves out
+bare ``GO:0005515`` protein binding unless asked (``--include-protein-binding``)
+or that term is named with ``--term``.
+
 ``NEW`` proposals are not existing rows, so they are written to a separate
 ``-new`` file with the same columns and ``Add ...`` as the suggested action.
 """
@@ -532,9 +536,13 @@ def resolve_reviews(
         frontmatter, _ = parse_frontmatter(project.read_text())
         species = _as_string_list(frontmatter.get("species")) or ["*"]
         for gene in _as_string_list(frontmatter.get("genes")):
+            gene_species = species
+            if "/" in gene:  # the CODE/symbol form, e.g. worm/dpy-31
+                code, gene = gene.split("/", 1)
+                gene_species = [code]
             hits = [
                 hit
-                for sp in species
+                for sp in gene_species
                 for hit in sorted(genes_dir.glob(f"{sp}/{gene}/{gene}-ai-review.yaml"))
             ]
             if hits:

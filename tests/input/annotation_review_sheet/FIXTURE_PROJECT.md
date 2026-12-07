@@ -1,6 +1,6 @@
 ---
 title: Fixture project
-species: [human, mouse]
-genes: [TESTG, NOTYET]
+species: [human]
+genes: [TESTG, mouse/TESTG, NOTYET]
 ---
 # Fixture project

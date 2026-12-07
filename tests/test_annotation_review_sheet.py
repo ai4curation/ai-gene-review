@@ -221,6 +221,35 @@ def test_cli_absolute_path(tmp_path):
     assert result.exit_code == 0, result.output
 
 
+def test_cli_term_protein_binding(tmp_path):
+    """Naming GO:0005515 with --term overrides its default exclusion."""
+    args = ["export-annotation-review-sheet", "human/TESTG", "--genes-dir", str(GENES)]
+    args += ["-o", str(tmp_path / "out"), "--term", "GO:0005515"]
+    result = CliRunner().invoke(app, args)
+    assert result.exit_code == 0, result.output
+    assert "2 existing-annotation rows" in result.output
+
+
+def test_cli_review_outside_genes_dir(tmp_path):
+    """A review outside --genes-dir is a parameter error, not a traceback."""
+    args = ["export-annotation-review-sheet", str(REVIEW), "--genes-dir", str(tmp_path)]
+    args += ["-o", str(tmp_path / "out")]
+    result = CliRunner().invoke(app, args)
+    assert result.exit_code == 2
+    assert "outside --genes-dir" in result.output
+
+
+@pytest.mark.integration
+def test_descendants_filter():
+    """--descendants matches a term's is_a/part_of descendants (needs GO sqlite)."""
+    from ai_gene_review.export.annotation_review_sheet import descendant_filter
+
+    within = descendant_filter(["GO:0016020"])  # membrane
+    assert within("GO:0016020")
+    assert within("GO:0005886")  # plasma membrane
+    assert not within("GO:0005634")  # nucleus
+
+
 def test_cli_rejects_unknown_format(tmp_path):
     """Only tsv and csv are written; anything else is refused."""
     args = ["export-annotation-review-sheet", "human/TESTG", "--genes-dir", str(GENES)]

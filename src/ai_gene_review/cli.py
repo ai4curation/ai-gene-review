@@ -6096,11 +6096,16 @@ def export_annotation_review_sheet(
     reviews, missing = resolve_reviews(paths or [], project, list_file, genes_dir)
     if missing:
         typer.echo(f"project genes with no review yet (skipped): {', '.join(missing)}")
+    outside = [p for p in reviews if not p.resolve().is_relative_to(genes_dir.resolve())]
+    if outside:
+        raise typer.BadParameter(
+            f"reviews outside --genes-dir {genes_dir}: {', '.join(map(str, outside))}"
+        )
     included = None
     if term:
         included = descendant_filter(term) if descendants else set(term).__contains__
     excluded = set(exclude_term or [])
-    if not include_protein_binding:
+    if not include_protein_binding and PROTEIN_BINDING not in (term or []):
         excluded.add(PROTEIN_BINDING)
 
     def term_filter(term_id: str) -> bool:
