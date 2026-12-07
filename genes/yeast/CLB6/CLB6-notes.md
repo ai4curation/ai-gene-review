@@ -21,8 +21,10 @@ from the cached publications in `publications/` plus the UniProt record, and are
   UniProt places it in the cyclin AB subfamily
   [file:yeast/CLB6/CLB6-uniprot.txt "Belongs to the cyclin family. Cyclin AB subfamily."].
 - Only one disordered region is annotated (residues 63-91, MobiDB-lite), i.e.
-  the tandem cyclin box is the structured core and the short N-terminal
-  extension carries the instability determinants.
+  the tandem cyclin box is the structured core. Whether the short N-terminal
+  extension is where the instability determinants sit is my inference from that
+  architecture, not something the record states; no degron has been mapped in
+  Clb6.
 - The entry's own FUNCTION line is minimal
   [file:yeast/CLB6/CLB6-uniprot.txt "Involved in G1/S and or S phase progression. Interacts with CDC28."],
   and its only recorded interactor is the CDK catalytic subunit
@@ -64,11 +66,15 @@ from the cached publications in `publications/` plus the UniProt record, and are
   defect is actually suppressed by Clb1-4
   [PMID:9734354 "In clb5 clb6 double mutant cells, the late origin firing defect is suppressed,
   accounting for the normal duration of the phase despite its delayed onset."].
-- The reason Clb6 reaches only the early origins is its lifetime, not a
-  different docking surface: it is destroyed while S phase is still running
+- One candidate reason Clb6 reaches only the early origins is its lifetime: it
+  is destroyed while S phase is still running
   [PMID:29263158 "The Clb5 protein level remains elevated throughout the S phase, whereas Clb6 is
   rapidly degraded in early unperturbed S phase via an SCF Cdc4 - and anaphase promoter complex
   (APC)-dependent pathway during normal cell cycle progression ( 37 , 38 )."].
+  The alternative, a different docking surface, is not excluded by that
+  observation, and the RXL-independence of the Clb6-Swi6 interaction argues for
+  it; the review treats lifetime-versus-docking-surface as open in
+  `suggested_questions` and `suggested_experiments`.
 - Together the pair is the physiological S-phase CDK activator
   [PMID:29263158 "The Clb5/Clb6-dependent CDK activity peaks at the G 1 -to-S transition and is
   primarily responsible for cooperation with DDK to activate the firing of replication origins."],
