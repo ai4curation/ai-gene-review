@@ -1,0 +1,153 @@
+"""Offline tests for scripts/openscientist_attach_job.py.
+
+The script patches three private methods on the installed OpenScientist provider. The
+pin in pyproject.toml is the only thing holding those names, and the quiet failure mode
+is an upstream *refactor*: the patch still applies cleanly and does nothing, which
+brings back the bug the script exists to prevent without a traceback. These tests fire
+on that, and they run with no network and without deep-research-client installed.
+"""
+
+from __future__ import annotations
+
+import importlib.util
+import inspect
+import sys
+import types
+from pathlib import Path
+
+import pytest
+
+SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "openscientist_attach_job.py"
+
+
+def _load(provider_cls: type) -> types.ModuleType:
+    """Import the script with a stub provider module, so no package is needed."""
+    pkg = types.ModuleType("deep_research_client")
+    providers = types.ModuleType("deep_research_client.providers")
+    osp = types.ModuleType("deep_research_client.providers.openscientist")
+    osp.OpenScientistProvider = provider_cls  # type: ignore[attr-defined]
+    providers.openscientist = osp  # type: ignore[attr-defined]
+    pkg.providers = providers  # type: ignore[attr-defined]
+    saved = {
+        k: sys.modules.get(k)
+        for k in (
+            "deep_research_client",
+            "deep_research_client.providers",
+            "deep_research_client.providers.openscientist",
+        )
+    }
+    sys.modules.update(
+        {
+            "deep_research_client": pkg,
+            "deep_research_client.providers": providers,
+            "deep_research_client.providers.openscientist": osp,
+        }
+    )
+    try:
+        spec = importlib.util.spec_from_file_location("_attach_under_test", SCRIPT)
+        assert spec and spec.loader
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        return mod
+    finally:
+        for k, v in saved.items():
+            if v is None:
+                sys.modules.pop(k, None)
+            else:
+                sys.modules[k] = v
+
+
+class _GoodProvider:
+    """Stands in for the pinned provider: the three patch points, right signature."""
+
+    async def _submit_job(self, client, query, max_iterations):  # noqa: D102
+        ...
+
+    async def _poll_until_done(self, client, job_id, timeout, poll_interval):  # noqa: D102
+        ...
+
+    async def _cancel_job(self, client, job_id):  # noqa: D102
+        ...
+
+
+def test_patch_points_present_on_good_provider() -> None:
+    mod = _load(_GoodProvider)
+    assert mod._check_patch_points() is None
+
+
+def test_missing_patch_point_is_reported() -> None:
+    """Upstream renames or drops a patch point: must fail loudly at startup."""
+
+    class Renamed:
+        async def _submit_job(self, client, query, max_iterations): ...
+
+        async def _poll_until_done(self, client, job_id, timeout, poll_interval): ...
+
+        # _cancel_job renamed upstream
+
+    mod = _load(Renamed)
+    problem = mod._check_patch_points()
+    assert problem and "_cancel_job" in problem
+
+
+def test_refactored_poll_signature_is_reported() -> None:
+    """The quiet failure: timeout enforcement moves up and the patch becomes a no-op."""
+
+    class Refactored(_GoodProvider):
+        async def _poll_until_done(self, client, job_id, poll_interval):  # no timeout
+            ...
+
+    mod = _load(Refactored)
+    problem = mod._check_patch_points()
+    assert problem and "timeout" in problem
+
+
+@pytest.mark.parametrize(
+    "argv,expected,remaining",
+    [
+        (["research", "--x", "1"], 6 * 60 * 60, ["research", "--x", "1"]),
+        (["--max-wait-seconds", "60", "research"], 60, ["research"]),
+        (["--max-wait-seconds=120", "research"], 120, ["research"]),
+        (["research", "--max-wait-seconds", "30", "--y"], 30, ["research", "--y"]),
+    ],
+)
+def test_max_wait_parsing(argv, expected, remaining, monkeypatch) -> None:
+    monkeypatch.delenv("OPENSCIENTIST_ATTACH_MAX_WAIT", raising=False)
+    mod = _load(_GoodProvider)
+    value, rest = mod._max_wait_from(list(argv))
+    assert value == expected
+    assert rest == remaining
+
+
+def test_max_wait_env_override(monkeypatch) -> None:
+    monkeypatch.setenv("OPENSCIENTIST_ATTACH_MAX_WAIT", "99")
+    mod = _load(_GoodProvider)
+    value, _ = mod._max_wait_from(["research"])
+    assert value == 99
+
+
+@pytest.mark.parametrize("argv", [["--max-wait-seconds"], ["--max-wait-seconds", "0"]])
+def test_max_wait_rejects_bad_values(argv) -> None:
+    mod = _load(_GoodProvider)
+    with pytest.raises(SystemExit):
+        mod._max_wait_from(list(argv))
+
+
+def test_no_provider_deadline_is_named() -> None:
+    """The magic number should be a named constant, not inline in the poll call."""
+    mod = _load(_GoodProvider)
+    assert mod.NO_PROVIDER_DEADLINE_SECONDS == 10**7
+    assert "10**7" not in SCRIPT.read_text().split('"""', 2)[2].replace(
+        "NO_PROVIDER_DEADLINE_SECONDS = 10**7", ""
+    )
+
+
+@pytest.mark.integration
+def test_real_provider_still_matches_the_patch() -> None:
+    """Runs only where deep-research-client is installed; fires on a version bump."""
+    osp = pytest.importorskip("deep_research_client.providers.openscientist")
+    cls = osp.OpenScientistProvider
+    for attr in ("_submit_job", "_poll_until_done", "_cancel_job"):
+        assert hasattr(cls, attr), f"provider lost {attr}"
+    params = inspect.signature(cls._poll_until_done).parameters
+    assert {"timeout", "poll_interval"} <= set(params)
