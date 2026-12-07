@@ -34,10 +34,17 @@ locally cached primary papers instead of writing a synthetic provider file.
   process row.
 - Lieskovska et al. 2015 showed narrower Borrelia/TLR dendritic-cell effects for
   Sialostatin-L than for L2, including Sialostatin-L inhibition of
-  Borrelia-induced IFN-beta in plasmacytoid dendritic cells.
+  Borrelia-induced IFN-beta in plasmacytoid dendritic cells. A separate 2015
+  IFN/JAK-STAT paper cited by UniProt on Q8MVB6 has a cached title and abstract
+  that describe Sialostatin-L2 rather than Sialostatin-L, so this review did
+  not add `GO:0039514`.
 - Klein et al. 2015 showed that Sialostatin-L also suppresses mast-cell IL-9
   production through an IL-1/IRF4 transcriptional route, supporting the
   host-innate immune suppression row alongside the dendritic-cell evidence.
+- Wu et al. 2024 treated mannan-induced psoriasis-like inflammation in mice
+  with recombinant Sialostatin-L and three other tick cystatins; this supports
+  continued pharmacologic immunomodulatory activity in vivo but not an
+  additional natural tick-feeding process term for Sialostatin-L alone.
 
 ## Annotation decisions
 
@@ -55,3 +62,5 @@ locally cached primary papers instead of writing a synthetic provider file.
   `GO:0052170` and `GO:0039504`. More specific host antigen-presentation or
   Toll-like-receptor terms would overstate the evidence or fail to distinguish
   direct Sialostatin-L effects from stronger Sialostatin-L2 effects.
+  `GO:0039514` is not a child of `GO:0052170` and the stronger direct evidence
+  for IFN/JAK-STAT suppression belongs to Sialostatin-L2.
