@@ -21,6 +21,10 @@
   allowed obvious filamentous growth in the presence of mutanocyclin, supporting
   Iff8 as a contributor to mutanocyclin-dependent repression of filamentous
   growth.
+- The Tao et al. paper predates CGD's 2026 biological-process ND row, but a
+  QuickGO query by reference for PMID:35311622 on 2026-12-07 returned no
+  C. albicans annotations. CGD therefore appears not to have curated any of the
+  HYR4, SPR1 or IFF8 cell-wall-mutant phenotypes from this paper yet.
 - None of the three IFF8-specific papers, the fetched GOA seed or the UniProt
   record identified a catalytic activity, a ligand or a direct molecular partner
   for Iff8.
