@@ -13,7 +13,7 @@ RESULTS.md for how to read each case.
 |---|---|---|---|---|---|---|---|
 | ABOVE_TC | 807 | 20 | 31 | 45 | 49 | 7 | 6 |
 | BETWEEN_NC_TC | 10 | 0 | 1 | 1 | 2 | 0 | 2 |
-| BTC | 83 | 11 | 18 | 29 | 27 | 1 | 12 |
+| BTC | 83 | 10 | 18 | 29 | 27 | 2 | 12 |
 | NO_MODEL | 50 | 9 | 9 | 8 | 10 | 2 | 1 |
 | SFA | 17 | 7 | 8 | 6 | 14 | 1 | 2 |
 
@@ -27,7 +27,7 @@ The sweep keeps one row per protein and term (the first folder in sort order). T
 Their rows are merged in this sweep. Each pair needs a decision on whether both folders should exist.
 
 
-## Kept rows whose protein passes a family for another activity (41)
+## Kept rows whose protein passes a family for another activity (40)
 
 The strongest leads. The protein fails every family mapped to the term. It passes a function-level family that is neither named for it nor carries an EC its UniProt record states, or one carrying a record EC while the record does not state the annotated EC. Each passing family is tagged: `[named]` is named for the protein, `[record_ec]` carries an EC its UniProt record states (often the protein's own reaction), `[other]` is neither.
 
@@ -54,7 +54,6 @@ The strongest leads. The protein fails every family mapped to the term. It passe
 | PSEPK | ispG | GO:0141197 4-hydroxy-3-methylbut-2-enyl-diphosphate synthase activity (flavodoxin) | ACCEPT | NF002534.0 4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (242.6 / 886.0) | ec | TIGR00612.1 (E)-4-hydroxy-3-methylbut-2-enyl-diphosphate synthase [other]; NF001540.0 flavodoxin-dependent (E)-4-hydroxy-3-methylbut-2-enyl-diphosphate synthase [other] |
 | PSEPK | gdhA | GO:0004353 L-glutamate dehydrogenase [NAD(P)+] activity | KEEP_AS_NON_CORE | NF040817.1 glutamate dehydrogenase (217.3 / 750.0) | ec | NF006929.0 NADP-specific glutamate dehydrogenase [record_ec] |
 | ECOLI | sad | GO:0009013 succinate-semialdehyde dehydrogenase [NAD(P)+] activity | ACCEPT | NF008415.0 NADP-dependent succinate-semialdehyde dehydrogenase (283.2 / 828.0) | go_only | NF010575.0 succinate-semialdehyde dehydrogenase [other] |
-| PSEPK | aldB-II | GO:0004030 aldehyde dehydrogenase [NAD(P)+] activity | KEEP_AS_NON_CORE | NF007352.0 aldehyde dehydrogenase PuuC (386.5 / 850.0) | ec | NF050026.1 acetaldehyde dehydrogenase ExaC [other] |
 | PSEPK | nuoC | GO:0008137 NADH dehydrogenase (ubiquinone) activity | ACCEPT | NF005856.0 NADH-quinone oxidoreductase subunit C (103.9 / 224.0) | go_only | NF008728.0 NADH-quinone oxidoreductase subunit C/D [named]; NF004739.1 NADH-quinone oxidoreductase subunit D [other]; TIGR01962.1 NADH dehydrogenase (quinone) subunit D [other]; TIGR01961.1 NADH (or F420H2) dehydrogenase, subunit C [other] |
 | PSEPK | recD | GO:0043139 5'-3' DNA helicase activity | ACCEPT | TIGR01448.2 SF1B family DNA helicase RecD2 (249.0 / 500.0) | go_only | TIGR01447.1 exodeoxyribonuclease V subunit alpha [other] |
 | ECOLI | nuoC | GO:0008137 NADH dehydrogenase (ubiquinone) activity | ACCEPT | NF005856.0 NADH-quinone oxidoreductase subunit C (114.0 / 224.0) | go_only | NF008728.0 NADH-quinone oxidoreductase subunit C/D [named]; TIGR01962.1 NADH dehydrogenase (quinone) subunit D [other]; TIGR01961.1 NADH (or F420H2) dehydrogenase, subunit C [other]; NF004739.1 NADH-quinone oxidoreductase subunit D [other] |
