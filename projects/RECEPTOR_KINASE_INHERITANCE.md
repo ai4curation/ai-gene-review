@@ -237,7 +237,17 @@ a kinase core function redundant, and the review then read as though the kinase 
 been left out. Across the 35 genuine human receptor kinases annotated to these terms,
 16 have GO:0004714 by manual evidence, 13 have another kinase term (GO:0004713,
 GO:0004672) by manual evidence, and 6 (EPHA3, EPHA5, EPHA6, EPHA8, EPHB1, EPHB3) have a
-kinase term only by IEA. Curators already annotate the receptor and the kinase
+kinase term only by IEA.
+
+PAN-GO shows the split most plainly, because it is built from IBA annotations alone.
+PAINT gives each of these receptors one molecular-function term by IBA, never both: 26
+of the 35 receive only the ligand-named receptor term (INSR, IGF1R, INSRR, FGFR1-4,
+FLT1, FLT4, KDR, PDGFRA, PDGFRB, MET, CSF1R, DDR1, DDR2, NTRK2 and nine Eph receptors)
+and 9 receive only GO:0004714 (EGFR, ERBB4, KIT, FLT3, MST1R, NTRK1, EPHA1, EPHA2,
+EPHB4). A PAN-GO reader sees INSR as a receptor with no kinase activity and EGFR as a
+kinase with no ligand (QuickGO IBA rows, 2026-12-07).
+
+Curators already annotate the receptor and the kinase
 separately; reparenting would make the ontology agree with that practice, and makes
 the argument for dual annotation rather than an overloaded `is_a`.
 
