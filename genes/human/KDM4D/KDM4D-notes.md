@@ -26,8 +26,10 @@ events.
 - H3K36 activity was not proposed, matching the KDM4D/E side of the family split.
 - DNA-damage response rows were kept as non-core because the recruitment and
   repair phenotypes are context-specific outputs of KDM4D chromatin regulation.
-- The two DNA-binding projections and the inflammatory-response IBA row were
-  marked over-annotated.
+- The two DNA-binding projections were marked over-annotated.
+- The inflammatory-response IDA row was kept as non-core after PMID:35145029 linked
+  KDM4D-directed Il12/Il23 expression to dendritic-cell inflammation; its PMID:21914792
+  source is recorded as a wrong-reference query.
 - The PMID:25124442 H3K9 row carries a `WRONG_REFERENCE` query: the abstract is a
   C. elegans JMJD-3.1 H3K27 demethylase paper rather than a direct KDM4D H3K9
   demethylase paper.

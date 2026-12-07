@@ -35,6 +35,6 @@ events.
   non-core pathway contexts rather than as a second core molecular role.
 - Bare `GO:0005515` protein-binding rows were removed under the repository
   protein-binding policy.
-- The HPA fibrillar-center component and a mouse-derived pericentric
-  heterochromatin projection were left `UNDECIDED` because the cached evidence
-  supported nuclear chromatin activity but not those narrower locations.
+- The HPA fibrillar-center component was left `UNDECIDED`; the mouse-derived
+  pericentric heterochromatin projection was kept as non-core in deference to the
+  experimental mouse source and the PMID:16732293 heterochromatin evidence.
