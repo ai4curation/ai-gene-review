@@ -60,7 +60,11 @@ locally cached primary papers instead of writing a synthetic provider file.
   Sialostatin-L reaches cathepsin S after exogenous uptake, but it does not
   directly localize the tick protein to a specific host vesicle lumen.
 - Added the broad interspecies immune-suppression processes `GO:0052170` and
-  `GO:0039504`, plus `GO:0039722` for the 2015 Sialostatin-L/TLR7 evidence. GO
-  has an MHC class I-specific interspecies antigen-presentation suppression
-  term but no MHC class II counterpart, so the review records a proposed new
-  term instead of forcing the adaptive row into an inexact existing term.
+  `GO:0039504`, plus `GO:0039722` for the 2015 Sialostatin-L/TLR7 evidence.
+  Current GO does not place `GO:0039722` under `GO:0052170`, so the TLR row is
+  not an ancestor/descendant duplicate of the broad innate row; the broad row
+  remains justified by non-TLR mast-cell IL-9/IRF4 evidence. GO has an MHC
+  class I-specific interspecies antigen-presentation suppression term and the
+  host-side class II negative-regulation term `GO:0002581`, but no
+  symbiont-mediated MHC class II counterpart, so the review records a proposed
+  new term instead of forcing the adaptive row into an inexact existing term.
