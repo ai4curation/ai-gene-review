@@ -82,3 +82,7 @@ abstract-only, the full-text exceptions are noted).
 
 - IGF1 resistance (IGF1RES): intrauterine and postnatal growth retardation with raised
   IGF1. [file:human/IGF1R/IGF1R-uniprot.txt "A disorder characterized by intrauterine growth retardation, poor postnatal growth and increased plasma IGF1 levels."]
+
+## 2026-12-07: core functions consolidated
+
+The separate kinase core function (GO:0004714) was removed because it is entailed by GO:0005010 insulin-like growth factor receptor activity, which is_a GO:0004714 transmembrane receptor protein tyrosine kinase activity (itself is_a GO:0004713). Its protein autophosphorylation process and its supporting quotes were moved into the receptor-activity core function.

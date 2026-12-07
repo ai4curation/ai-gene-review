@@ -170,3 +170,7 @@ developmental growth (PMID:7693131, a leprechaunism patient).
 Shared terms were aligned with the final human INSR review, applying the 2026-11-14 TOO_GENERAL ruling: TOO_GENERAL is now used only for membrane and signaling receptor complex. Respectably specific terms (protein phosphorylation, cell surface receptor protein tyrosine kinase signaling pathway, regulation of glucose metabolic process, protein domain specific binding, phosphatidylinositol 3-kinase regulatory subunit binding, cell body, endosome) are ACCEPT or KEEP_AS_NON_CORE. Downstream-branch regulation terms (PI3K/AKT, MAPK, glucose import) are KEEP_AS_NON_CORE, so core function 2 now names the insulin receptor signaling pathway and protein autophosphorylation. Remaining deliberate differences:
 - GO:0045840 IMP PMID:23906066 is kept as non-core: the mouse study examined mitotic checkpoint arrest directly in Insr/Igf1r-deleted epidermis, unlike the human source; the transferred rows are over-annotated as in human.
 - GO:0004672 rat ISO row is accepted, while the IEA row is MODIFYed to GO:0004713, because only the IEA row's own evidence (IPR008266) resolves tyrosine specificity.
+
+## 2026-12-07: core functions consolidated
+
+The separate kinase core function (GO:0004713) was removed because it is entailed by GO:0005009 insulin receptor activity, which is_a GO:0004714 transmembrane receptor protein tyrosine kinase activity (itself is_a GO:0004713). Its protein autophosphorylation process and its supporting quotes were moved into the receptor-activity core function.

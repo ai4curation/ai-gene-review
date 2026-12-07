@@ -98,3 +98,7 @@ complex, insulin receptor signaling pathway, glucose homeostasis and positive re
 PI3K/AKT/MAPK sit at PTN000699611 (Bilateria) with INSR itself as a seed; plasma membrane sits at the
 RTK family duplication node. None was overruled; axon (seeded by rat Igf1r and worm daf-2) is kept
 as non-core.
+
+## 2026-12-07: core functions consolidated
+
+The separate kinase core function (GO:0004713) was removed because it is entailed by GO:0005009 insulin receptor activity, which is_a GO:0004714 transmembrane receptor protein tyrosine kinase activity (itself is_a GO:0004713). Its protein autophosphorylation process and its supporting quotes were moved into the receptor-activity core function.
