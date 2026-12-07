@@ -77,8 +77,8 @@ each cached abstract (full text where needed):
 
 ### 2026-12 small-GTPase BP rework
 
-- GO:0007265 Ras protein signal transduction IEA/TAS -> MODIFY. The ARBA row rests on the conserved GRB2-SOS-Ras-MAPK module and now points to the accepted GO:0043408 regulation of MAPK cascade row; the TAS PMID:8253073 row captures Ash/GRB2 as an EGF/PDGF receptor adaptor and now points to GO:0048008 platelet-derived growth factor receptor signaling pathway, which is the non-redundant receptor pathway in that paper.
-- GO:0035022 positive regulation of Rac protein signal transduction IC -> MODIFY to GO:0046330 positive regulation of JNK cascade. PMID:16475793 and PMID:12885773 place GRB2 between laminin/alpha-dystroglycan and the SOS1/2-Rac1-PAK1-JNK-c-Jun chain, so the owner option-C rework can replace the family-level Rac switch term with the named JNK output.
+- GO:0007265 Ras protein signal transduction IEA/TAS -> MODIFY. The ARBA row rests on the conserved GRB2-SOS-Ras-MAPK module and now points to the accepted GO:0043408 regulation of MAPK cascade row; the TAS PMID:8253073 row captures Ash/GRB2 as an EGF/PDGF receptor adaptor and now points to both GO:0007173 epidermal growth factor receptor signaling pathway and GO:0048008 platelet-derived growth factor receptor signaling pathway. The existing actin-cytoskeleton row from the same paper now captures the Rac/ruffle arm as GO:1900029 positive regulation of ruffle assembly.
+- GO:0035022 positive regulation of Rac protein signal transduction IC -> UNDECIDED. PMID:16475793 places GRB2 upstream of laminin/alpha-dystroglycan-induced Rac1 activation and PMID:12885773 connects the same DGC/Rac1/PAK1 branch to p46 JNK, but the accessible evidence does not directly perturb GRB2 and measure a concrete downstream JNK or actin output.
 - `core_functions.directly_involved_in` now name EGFR, PDGFR or MAPK outputs rather than GO:0007265.
 
 ## Earlier independent review (PR #3319, Kit signaling module)
