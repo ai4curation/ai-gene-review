@@ -27,10 +27,9 @@
   annotation [PMID:17038693, "B. burgdorferi and A. phagocytophilum acquisition
   was not affected 72 hours after feeding."].
 - Denisov et al. expressed recombinant I. scapularis Salp9Pac alongside TSLPI
-  and Salp14. All three proteins inhibited MBL binding to mannan and thereby
-  blocked lectin complement pathway activation, while only Salp14 appreciably
-  delayed thrombin generation [PMID:34118237, "All three proteins inhibited
-  binding of mannan-binding lectin to the polysaccharide mannan, preventing the
-  activation of the lectin complement pathway."; "In contrast, only Salp14
-  showed an appreciable effect on coagulation by prolonging the lag time of
-  thrombin generation."].
+  and Salp14. Salp9Pac inhibited mannan-triggered lectin-pathway complement
+  activation with an anti-C4b readout, while only Salp14 appreciably delayed
+  thrombin generation [PMID:34118237, "BSAP1 had a higher inhibitory activity
+  with EC50 values of ∼8 μM, similarly to Salp14 and Salp9 (Fig. S3)."; "In
+  contrast, only Salp14 showed an appreciable effect on coagulation by
+  prolonging the lag time of thrombin generation."].
