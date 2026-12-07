@@ -485,7 +485,7 @@ def test_cli_validate_show_outstanding(config, tracker_dir):
 def _commit(repo, path, message):
     target = repo / path
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(message)
+    target.write_text(message, encoding="utf-8")
     subprocess.run(["git", "add", path], cwd=repo, check=True)
     subprocess.run(
         [
@@ -922,17 +922,20 @@ def test_validate_and_ratings_survive_an_empty_file(config, tracker_dir, name):
 
 
 def test_backfill_prior_work_records_commits_naming_the_issue(config, tracker_dir):
-    """backfill-prior-work writes a NAMES_ISSUE entry for a commit naming the issue."""
+    """backfill-prior-work writes a NAMES_ISSUE entry for a commit naming the issue,
+    and a non-ASCII subject survives git log and write_yaml as UTF-8."""
     store_issue(config, tracker_dir, make_issue(), [])
     repo = tracker_dir.parent.parent
     subprocess.run(["git", "init", "-q"], cwd=repo, check=True)
-    _commit(repo, "genes/a.yaml", "Fix annotation (issues/example/101)")
+    _commit(repo, "genes/a.yaml", "Fix café annotation (issues/example/101)")
     root = str(tracker_dir.parent)
     result = CliRunner().invoke(
         app, ["shadow-issues", "backfill-prior-work", "example", "--root", root]
     )
     assert result.exit_code == 0, result.output
-    issue = yaml.safe_load((tracker_dir / "101" / "issue.yaml").read_text())
+    issue = yaml.safe_load(
+        (tracker_dir / "101" / "issue.yaml").read_text(encoding="utf-8")
+    )
     sha = subprocess.run(
         ["git", "rev-parse", "--short=12", "HEAD"],
         cwd=repo,
@@ -944,7 +947,7 @@ def test_backfill_prior_work_records_commits_naming_the_issue(config, tracker_di
         {
             "relation": "NAMES_ISSUE",
             "commit": sha,
-            "subject": "Fix annotation (issues/example/101)",
+            "subject": "Fix café annotation (issues/example/101)",
         }
     ]
 
@@ -1072,6 +1075,7 @@ def test_load_issue_names_a_missing_file(config, tracker_dir):
         ("issue.yaml", "title: 'cut off", "issue.yaml: not valid YAML (ScannerError)"),
         ("issue.yaml", b"title: \xc3", "issue.yaml: not readable as UTF-8"),
         ("issue.yaml", "- a list\n", "issue.yaml: not a mapping"),
+        ("self-rating.yaml", "- a list\n", "self-rating.yaml: not a mapping"),
         ("rating.yaml", "- a list\n", "rating.yaml: not a mapping"),
     ],
 )
