@@ -1,66 +1,18 @@
-# quiC1 notes (carried over from the retired duplicate folder quiC1_qsuB, first written as a qsuB review)
+# quiC1 notes
 
-## Colleague Question
-**Contact**: metabolic@doe.gov
-**Key Interest**: Aromatic compound degradation pathways
+These notes replace the ones carried over from the retired duplicate folder `quiC1_qsuB`. Those had been
+written for a *C. glutamicum* qsuB request that was answered with this P. putida protein. They had no
+sources, and two of their verdicts disagreed with the review: they called protocatechuate biosynthesis
+accurate and Mg²⁺ binding confirmed. The review keeps both as non-core (see below). The old text is in
+the Git history of this folder and of `genes/PSEPK/quiC1_qsuB/`.
 
-## Key Findings
-
-### Function: 3-Dehydroshikimate Dehydratase
-- Part of quinate/shikimate catabolism pathway
-- Converts 3-dehydroshikimate to protocatechuate
-- Essential for aromatic compound degradation
-- Found through BLAST search (no native C. glutamicum qsuB)
-
-### Molecular Mechanism
-1. **Catalytic activity**:
-   - Dehydration reaction (lyase)
-   - Mg²⁺-dependent catalysis
-   - Produces protocatechuate
-   - Links to central aromatic degradation
-
-2. **Pathway context**:
-   - Quinate → dehydroquinate → dehydroshikimate
-   - QsuB: dehydroshikimate → protocatechuate
-   - Protocatechuate enters β-ketoadipate pathway
-
-3. **Structural features**:
-   - Similar to AroD/AroZ family
-   - Metal binding site for Mg²⁺
-   - Conserved active site residues
-
-## Environmental Importance
-- Plant-derived aromatic degradation
-- Lignin breakdown pathway component
-- Bioremediation applications
-- Carbon cycling in soil
-
-## GO Annotation Review
-- IDA evidence for dehydratase activity (PMID:27706847)
-- Mg²⁺ binding confirmed experimentally
-- Quinate/shikimate catabolism validated
-- Protocatechuate biosynthesis accurate
-
-## Biotechnology Applications
-- Lignin valorization
-- Aromatic compound bioconversion
-- Metabolic engineering target
-- Bioplastic precursor production
-
-## Key Publications
-- [PMID:27706847] - Structural and functional characterization
-- Shows diverse dehydratase variants
-- Crystal structure available
-- Mechanistic insights
-
-## Remaining Questions
-- Regulation by aromatic compounds?
-- Engineering for novel substrates?
-- Role in environmental adaptation?
-- Industrial scale applications?
-
-## Note on Gene Finding
-- Original request for C. glutamicum had no qsuB
-- Found Q88JU3 from P. putida via BLAST
-- Shows conservation across bacteria
-- Important for annotation transfer issues
+- Q88JU3 (PP_2554, QuiC1) is a 3-dehydroshikimate dehydratase. It converts 3-dehydroshikimate to
+  protocatechuate [PMID:27706847 "catalyzing the conversion of 3-dehydroshikimate to protocatechuate"].
+- In P. putida KT2440 this is a step in quinate and shikimate catabolism. Knock-out of the gene
+  impairs growth on either substrate [PMID:27706847 "important for growth on either quinate or shikimate"].
+- The review keeps `GO:0046279` protocatechuate biosynthetic process as non-core. Protocatechuate is an
+  intermediate that feeds downstream aromatic degradation, so the quinate and shikimate catabolic-process
+  terms are the informative ones.
+- The review keeps `GO:0000287` magnesium ion binding as non-core. The IDA row reflects the Mg-bound
+  crystal structure (PDB 5HMQ). Mg²⁺ is one of several divalent cations that activate the enzyme, and the
+  review records Co²⁺ as preferred.
