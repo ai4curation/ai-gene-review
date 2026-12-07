@@ -22,18 +22,21 @@
   abstract available in the cache does not spell out which of NK1R/NK2R/NK3R was
   assigned to sperm head versus flagellum, so the head/flagellum IDA rows remain
   `UNDECIDED` pending full-text checking.
-- Rat and mouse Compara transfers to uterine smooth muscle, prolactin secretion,
-  operant conditioning and other organismal physiology were treated as
-  over-annotations unless the human receptor's own literature supported the
-  specific process.
+- Rat and mouse Compara transfers were kept as non-core when a fetched donor
+  abstract showed an NK2R-mediated tissue or cellular output, including
+  cholinergic release, colonic ion transport and uterine contraction. Prolactin
+  secretion, operant conditioning and assay-context rows with unread donors
+  remained over-annotated as downstream physiology rather than reusable NK2R
+  processes.
 
-## 2026-12-07 Ensembl over-annotation receipts
+## 2026-12-07 Ensembl Compara donor receipts
 
 These receipts document the transferred donor row behind each Ensembl Compara
-process row that remains MARK_AS_OVER_ANNOTATED after pre-review. The donor
-PMIDs are from QuickGO lookups of the rat or mouse ortholog on 2026-12-07; the
-verdict still rests on term granularity and the distinction between downstream
-organismal/tissue outputs and direct human tachykinin receptor work.
+process row checked during the over-annotation sweep. The donor PMIDs are from
+QuickGO lookups of the rat or mouse ortholog on 2026-12-07; fetched donor
+abstracts that directly supported NK2R-mediated tissue or cellular outputs were
+kept as non-core, while the remaining receipts support row-specific
+over-annotation calls without claiming the unread donor mechanisms.
 
 - GO:0014057 positive regulation of acetylcholine secretion, neurotransmission: QuickGO donor check on 2026-12-07 found that the human TACR2 Ensembl `GO_REF:0000107` row was transferred from rat Tacr2/P16610; the corresponding experimental donor row cites PMID:12747940.
 - GO:0033685 negative regulation of luteinizing hormone secretion: QuickGO donor check on 2026-12-07 found that the human TACR2 Ensembl `GO_REF:0000107` row was transferred from rat Tacr2/P16610; the corresponding experimental donor row cites PMID:9376629.

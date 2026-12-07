@@ -23,24 +23,25 @@
   PAINT rows as weak but sound for human receptors, so the sperm-midpiece and
   sperm-motility rows are non-core, not removed.
 - Most `GO_REF:0000107` rows on TACR1 are orthology transfers from rat or mouse
-  phenotypes of NK1R stimulation or knockout: aggressive behavior, pain behavior,
-  drinking/eating behavior, blood-pressure and smooth-muscle physiology, hormone
-  responses and sensory responses. These are downstream organismal or tissue
-  phenotypes rather than direct activities of the human receptor and are
-  over-annotation-grade.
+  phenotypes of NK1R stimulation or knockout. I kept rows as non-core when a
+  fetched donor abstract showed an NK1R-mediated tissue or cellular output, and
+  marked them over-annotated when the transferred process was an organism-level
+  behavior, exposure/assay context or regulation of receptor expression rather
+  than a reusable tachykinin receptor process.
 - `PMID:10611312`, cited on a PINC TAS plasma-membrane row, is the Rad/NM23 paper
   "Interaction of the Ras-related protein associated with diabetes rad and the
   putative tumor metastasis suppressor NM23 provides a novel mechanism of GTPase
   regulation." The plasma-membrane assertion is true for TACR1, but that PMID is
   the wrong support and was recorded as a source defect on the row.
 
-## 2026-12-07 Ensembl over-annotation receipts
+## 2026-12-07 Ensembl Compara donor receipts
 
 These receipts document the transferred donor row behind each Ensembl Compara
-process row that remains MARK_AS_OVER_ANNOTATED after pre-review. The donor
-PMIDs are from QuickGO lookups of the rat or mouse ortholog on 2026-12-07; the
-verdict still rests on term granularity and the distinction between downstream
-organismal/tissue outputs and direct human tachykinin receptor work.
+process row checked during the over-annotation sweep. The donor PMIDs are from
+QuickGO lookups of the rat or mouse ortholog on 2026-12-07; fetched donor
+abstracts that directly supported NK1R-mediated tissue or cellular outputs were
+kept as non-core, while the remaining receipts support row-specific
+over-annotation calls without claiming the unread donor mechanisms.
 
 - GO:0002118 aggressive behavior: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:17678879.
 - GO:0003051 angiotensin-mediated drinking behavior: QuickGO donor check on 2026-12-07 found that the human TACR1 Ensembl `GO_REF:0000107` row was transferred from rat Tacr1/P14600; the corresponding experimental donor row cites PMID:9437747.
