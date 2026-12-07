@@ -111,4 +111,4 @@ No NOT/negated qualifiers are present in the GOA file.
 
 ## 2026-12-06: small-GTPase BP branch rework
 
-The proposed `GO:0035025 positive regulation of Rho protein signal transduction` row is dropped under cmungall's option-C policy for go-ontology#20864; the same PMID:40091563 paper already supports the concrete `GO:0010977 negative regulation of neuron projection development` proposal. The core function keeps the neurite-outgrowth output and leaves the G12/13-RhoA cassette in prose rather than carrying a family-level Rho BP term.
+The proposed `GO:0035025 positive regulation of Rho protein signal transduction` row is dropped under cmungall's option-C policy for go-ontology#20864. The same PMID:40091563 paper supports the concrete `GO:0010977 negative regulation of neuron projection development` and `GO:0030336 negative regulation of cell migration` proposals, preserving both the neurite-growth and migration outputs while leaving the G12/13-RhoA cassette in prose rather than carrying a family-level Rho BP term.
