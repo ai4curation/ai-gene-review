@@ -34,6 +34,13 @@ The shared family activity is GO:0004860 (RAF antagonism; IBA at PTN000961788). 
 Under cmungall's practical option-C policy for go-ontology#20864, the retained IBA
 `GO:0046580 negative regulation of Ras protein signal transduction` row is now a
 `MODIFY` to `GO:0070373 negative regulation of ERK1 and ERK2 cascade`, the concrete
-RTK-feedback output already asserted for SPRY2 by the same PAINT node. The upstream
-GRB2/SOS-to-Ras step remains part of the mechanism in the row rationale and
-core-function prose, but the family-level Ras bucket is no longer listed as a core BP.
+RTK-feedback output already asserted for SPRY2 by the same PAINT node and by three
+experimental/inference rows. The upstream GRB2/SOS-to-Ras step remains true and
+remains part of the mechanism in the row rationale and core-function prose, but the
+family-level Ras bucket is no longer listed as a core BP.
+
+This is one leaf of a node-level cleanup for PAINT node `PANTHER:PTN000961788`, not
+a SPRY2-specific biological loss. The same rollout still needs to rework sibling
+SPRY1/SPRY4 rows from this node and the SPRED2 review's `GO:0046580` replacement in
+separate gene-owned PRs, plus update `modules/erk_cascade.yaml` so its Sprouty/SPRED
+variants stop listing `GO:0046580` beside `GO:0070373`.
