@@ -1,0 +1,19 @@
+# CLTA review notes
+
+## Scope
+
+PTHR10639 is a compact clathrin light-chain family. Human CLTA sits in SF1 and human CLTB in SF28, both below the Eukaryota root that carries the core PAINT clathrin coat rows.
+
+`just deep-research-falcon human CLTA --fallback perplexity-lite` was attempted on 2026-12-07 but the local deep-research providers were unavailable (`falcon` and `perplexity` were not registered). I therefore reviewed the UniProt curated FUNCTION/SUBUNIT/SUBCELLULAR statements, all fetched GOA rows, the PTHR10639 PAINT/phylo slices, the cached Reactome entries, and the cached primary literature directly.
+
+## Literature receipts
+
+- PMID:3267234 is the key human sequence comparison for LCa/LCb and supports a conserved heavy-chain-binding central helix in both human light-chain paralogs.
+- PMID:4066749 directly supports human LCa association with clathrin heavy chain and coordinate incorporation into coated vesicles.
+- PMID:21297582 and PMID:23532825 support the TACC3/ch-TOG/clathrin kinetochore-fiber role, which is kept as non-core.
+- PMID:30975920 supports a CLTA-specific cell-spreading and migration phenotype; the cached abstract does not substantiate the GO:0072318 clathrin coat disassembly row, so that row is left unresolved.
+- PMID:16595675 supports a CLTA/CALY interaction and calcyon-dependent transferrin uptake, but the GOA row is bare protein binding and is removed under the protein-binding policy.
+
+## PAINT assessment
+
+All five PTHR10639 IBD rows are sound for CLTA. The PTN000067451 heavy-chain-binding row is seeded directly by human CLTA; the PTN000067454 synaptic-vesicle membrane row is narrower and non-core but does not need pruning from the human CLTA lineage.
