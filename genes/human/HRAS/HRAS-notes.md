@@ -47,3 +47,14 @@ Left for later: most generic protein binding annotations remain PENDING. The
 right follow-up is to replace individual generic protein-binding rows with
 specific effector-binding terms only where there is direct, nucleotide-state
 dependent binding evidence.
+
+## 2026-12-07 small-GTPase BP rework
+
+The go-ontology#20864 option-C rollout replaces HRAS `GO:0007265` rows with
+specific RAF/MAPK output terms. The two generic signal-transduction rows now
+point to `GO:0043410` or `GO:0000165`, and the core GDP/GTP switch functions no
+longer name `GO:0007265` in `directly_involved_in`.
+
+The PMID:35831509 `GO:0046579` NAS row was not remapped: that paper analyzes the
+SHOC2-MRAS-PP1C holophosphatase, so it is too indirect for a concrete HRAS
+process row even though HRAS itself has separate accepted MAPK annotations.
