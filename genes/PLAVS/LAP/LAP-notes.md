@@ -20,9 +20,10 @@ quotes only the abstract from that paper.
 
 ## Annotation review
 
-- `GO:0004177` aminopeptidase activity: accept all rows. The term is correct
-  and informative; the sibling `GO:0070006` rows carry the metal-dependent
-  subclass.
+- `GO:0004177` aminopeptidase activity: modify direct rows to
+  `GO:0070006`, the child metalloaminopeptidase term, when the row's own
+  paper establishes metal-dependent N-terminal peptide cleavage; accept the
+  electronic EC mapping that stops at aminopeptidase activity.
 - `GO:0070006` metalloaminopeptidase activity: accept the direct and ARBA rows.
   Pv-M17 directly cleaves N-terminal leucine substrates, and active-site
   metal-binding mutants strongly reduce Leu-Mec catalytic efficiency.
@@ -34,9 +35,10 @@ quotes only the abstract from that paper.
   glutathione-breakdown role remains postulated rather than directly tested.
 - `GO:0005737` cytoplasm: do not modify the PMID:19931315 EXP row because the
   cached abstract does not show the localization assay; propose a separate
-  `GO:0005829` cytosol IC row from the PANTHER and PROSITE
-  cytosolic-aminopeptidase signatures, and mark both cytoplasm rows too general
-  beside that IC row.
+  `GO:0005829` cytosol IC row from UniProt's curated cytoplasmic localization,
+  the absence of signal, transit or transmembrane features, and the PANTHER and
+  PROSITE cytosolic-aminopeptidase signatures; mark both cytoplasm rows too
+  general beside that IC row.
 - `GO:0008233` peptidase activity and `GO:0046872` metal ion binding: mark both
   true but too general beside the metalloaminopeptidase and metal-specific rows.
 - `GO:0006508` proteolysis and `GO:0043171` peptide catabolic process: retain
