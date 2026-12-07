@@ -96,3 +96,17 @@ inheritance project (open PR, not yet on main).
 - Plasma membrane (IBA, IEA, 31 TAS): ACCEPT; membrane IEA: TOO_GENERAL;
   extracellular region: KEEP_AS_NON_CORE (secreted isoform 3); cytosol TAS
   (gamma-secretase CTF inferred from EPHB2): MARK_AS_OVER_ANNOTATED.
+
+## Revision after PR review (2026-12-07)
+
+- GORASP2 (Q9H8Y8) and GOPC (Q9HD26) PMID:35384245 AP-MS/BioID rows changed
+  from REMOVE to MODIFY -> GO:0030165 PDZ domain binding: both are PDZ-domain
+  proteins and both appear in the PMID:36115835 holdup set (PDZ domain to EPHB6
+  C-terminal PBM), so the binding mode is resolved for these partners. HSP90AB1
+  stays REMOVE (chaperone client).
+- Ephrin binding: the GO:0005003 TAS and GO:0005005 IBA rows now list both
+  GO:0004888 (receptor role) and the NTR ephrin binding (ligand identity:
+  ephrin-B1 [PMID:12517763 "the EphB6 ligand, ephrin-B1"], ephrin-B2
+  [PMID:15955811]). Added a matching proposed_new_terms entry (same name as in
+  the EPHA10 review) and an ephrin-binding core function. The GO:0038023 row
+  keeps GO:0004888 only, since its cloning paper has no ligand data.

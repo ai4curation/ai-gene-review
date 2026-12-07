@@ -70,3 +70,20 @@ class is being drafted in the receptor-kinase inheritance project (open PR).
 - Ephrin receptor signaling pathway IBA and IEA (isoform 2), RTK signalling IEA,
   axon guidance IBA, dendrite IBA: MARK_AS_OVER_ANNOTATED (no EPHA10 data;
   testis-restricted pseudokinase).
+
+## Revision after PR review (2026-12-07)
+
+- Added the missing GOA row: GO:0005515 IPI (PMID:15777695) on isoform
+  Q5JZY3-2 with EFNA4 (UniProtKB:P52798); MODIFY -> NTR ephrin binding like the
+  other EFN rows. Coverage now 28 review rows for 28 GOA rows (checked by term,
+  evidence, reference, isoform and WITH/FROM).
+- Dropped the uncited "overexpressed in some cancers" clause from the description.
+- Moved the ligand-sequestering decoy idea and the GO-gap remark out of
+  core_functions (the decoy idea is covered by the ligand-sink suggested question).
+- The NTR justification now cites GO:0019955 cytokine binding (is_a protein
+  binding, checked in OLS) as precedent for a receptor-side ligand-binding term.
+  EPHB6 now proposes the same NTR.
+- Shared artifact: this review quotes
+  `genes/human/EPHB6/EPHB6-bioinformatics/RESULTS.md` for the EPHA10 residue
+  evidence. Editing that file can break EPHA10's quotes; run
+  `just validate-quotes` after any change to it.
