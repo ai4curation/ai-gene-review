@@ -29,6 +29,18 @@ publications.
   APA/DFMO inhibition relative to human ODC, confirming ODC turnover by the
   Leishmania enzyme [PMID:17407445 "The K m and k cat reported here for L.
   donovani ODC are similar to the values reported earlier by Osterman et al."].
+- Jiang et al. 1999 (abstract only; no PMC full text) deleted both *ODC*
+  alleles in *L. donovani* and showed that the resulting mutants deplete
+  putrescine in polyamine-free medium and require putrescine or spermidine
+  supplementation [PMID:9920931 "Growth of Deltaodc cells in
+  polyamine-deficient medium resulted in a rapid and profound depletion of
+  cellular putrescine pools"].
+- Boitz et al. 2009 (abstract only in the repository cache, despite a PMC
+  identifier) reconstructed *odc* null alleles in a virulent *L. donovani*
+  background and showed putrescine-dependent growth, macrophage and mouse
+  attenuation, and episomal rescue [PMID:19064633 "The compromised infectivity
+  phenotypes of the Deltaodc knockouts in both macrophages and mice were
+  rescued by episomal complementation of the genetic lesion."].
 
 ## PANTHER and PAINT
 
