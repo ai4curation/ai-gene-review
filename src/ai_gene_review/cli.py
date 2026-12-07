@@ -6039,8 +6039,15 @@ def export_annotation_review_sheet(
     ] = False,
     exclude_term: Annotated[
         Optional[List[str]],
-        typer.Option(help="Drop annotations to these exact GO terms, e.g. GO:0005515 (repeatable)."),
+        typer.Option(help="Drop annotations to these exact GO terms (repeatable)."),
     ] = None,
+    include_protein_binding: Annotated[
+        bool,
+        typer.Option(
+            help="Keep bare GO:0005515 protein binding rows (left out by default: "
+            "their REMOVEs follow a blanket policy and are most of the rows)."
+        ),
+    ] = False,
     evidence: Annotated[
         Optional[List[str]],
         typer.Option(help="Only these GO evidence codes (repeatable)."),
@@ -6072,6 +6079,8 @@ def export_annotation_review_sheet(
     """
     from ai_gene_review.export.annotation_review_sheet import (
         DEFAULT_ACTIONS,
+        FORMATS,
+        PROTEIN_BINDING,
         collect_rows,
         descendant_filter,
         resolve_reviews,
@@ -6080,6 +6089,10 @@ def export_annotation_review_sheet(
 
     if not paths and not project and not list_file:
         raise typer.BadParameter("give review paths, --project or --list-file")
+    formats = fmt or list(FORMATS)
+    unknown = [f for f in formats if f not in FORMATS]
+    if unknown:
+        raise typer.BadParameter(f"--format must be one of {sorted(FORMATS)}: {unknown}")
     reviews, missing = resolve_reviews(paths or [], project, list_file, genes_dir)
     if missing:
         typer.echo(f"project genes with no review yet (skipped): {', '.join(missing)}")
@@ -6087,6 +6100,8 @@ def export_annotation_review_sheet(
     if term:
         included = descendant_filter(term) if descendants else set(term).__contains__
     excluded = set(exclude_term or [])
+    if not include_protein_binding:
+        excluded.add(PROTEIN_BINDING)
 
     def term_filter(term_id: str) -> bool:
         return term_id not in excluded and (included is None or included(term_id))
@@ -6100,7 +6115,7 @@ def export_annotation_review_sheet(
         assigned_by=assigned_by,
         taxa=taxon,
     )
-    written = write_sheets(rows, output, fmt or ("tsv", "csv"), split_by_group)
+    written = write_sheets(rows, output, formats, split_by_group)
     typer.echo(
         f"{len(reviews)} reviews -> {len(rows.existing)} existing-annotation rows, "
         f"{len(rows.new)} NEW rows"

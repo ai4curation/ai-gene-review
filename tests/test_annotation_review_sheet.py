@@ -1,6 +1,7 @@
 """Tests for the GO annotation-review ticket sheet exporter."""
 
 import csv
+import os
 from pathlib import Path
 
 import pytest
@@ -19,6 +20,7 @@ from ai_gene_review.export.annotation_review_sheet import (
 FIXTURE = Path(__file__).parent / "input" / "annotation_review_sheet"
 GENES = FIXTURE / "genes"
 REVIEW = GENES / "human" / "TESTG" / "TESTG-ai-review.yaml"
+MOUSE_REVIEW = GENES / "mouse" / "TESTG" / "TESTG-ai-review.yaml"
 
 
 def _rows(**filters):
@@ -39,12 +41,18 @@ def test_default_actions_rows():
     by_term: dict[str, list[dict[str, str]]] = {}
     for row in rows.existing:
         by_term.setdefault(row["annotation_class"], []).append(row)
-    assert set(by_term) == {"GO:0006287", "GO:0005515", "GO:0003677"}
+    assert set(by_term) == {
+        "GO:0006287",
+        "GO:0005515",
+        "GO:0003677",
+        "GO:0005576",
+        "GO:0005615",
+    }
     assert rows.new == []
 
     (modify,) = by_term["GO:0006287"]
     assert modify["Suggested action (by annotation review requester)"].startswith(
-        "Replace by GO:7770137 short-patch base-excision repair."
+        "Replace by GO:0006284 base-excision repair."
     )
     assert modify["assigned_by"] == "UniProt"
     assert modify["bioentity"] == "UniProtKB:Q00001"
@@ -53,7 +61,7 @@ def test_default_actions_rows():
     assert modify["taxon"] == "NCBITaxon:9606"
     assert modify["panther_family"] == "PANTHER:PTHR10322"
     assert modify["qualifier"] == "involved_in"
-    assert modify["aigr_proposed_replacement_terms"] == "GO:7770137"
+    assert modify["aigr_proposed_replacement_terms"] == "GO:0006284"
     assert modify["aigr_supporting_references"] == "PMID:10559260"
     assert modify["aigr_goa_match"] == "matched"
     assert modify["aigr_review_url"].endswith("/genes/human/TESTG/TESTG-ai-review.html")
@@ -77,10 +85,16 @@ def test_default_actions_rows():
     "filters,expected_terms",
     [
         ({"assigned_by": ["IntAct"]}, ["GO:0005515"]),
-        ({"assigned_by": ["uniprot"]}, ["GO:0005515", "GO:0006287"]),
+        (
+            {"assigned_by": ["uniprot"]},
+            ["GO:0005515", "GO:0005576", "GO:0005615", "GO:0006287"],
+        ),
         ({"term_filter": {"GO:0006287"}.__contains__}, ["GO:0006287"]),
         ({"evidence": ["IEA"]}, ["GO:0003677"]),
-        ({"exclude_evidence": ["IEA", "IPI"]}, ["GO:0006287"]),
+        (
+            {"exclude_evidence": ["IEA", "IPI"]},
+            ["GO:0005576", "GO:0005615", "GO:0006287"],
+        ),
         ({"taxa": ["NCBITaxon:10090"]}, []),
         ({"actions": ["ACCEPT"]}, ["GO:0005634"]),
     ],
@@ -89,6 +103,21 @@ def test_filters(filters, expected_terms):
     """Filters select rows by group, term, evidence, taxon and action."""
     rows = _rows(**filters)
     assert sorted({r["annotation_class"] for r in rows.existing}) == expected_terms
+
+
+@pytest.mark.parametrize(
+    "term_id,isoform",
+    [
+        ("GO:0005576", "UniProtKB:Q00001-2"),
+        ("GO:0005615", "UniProtKB:Q00001-PRO_0000000001"),
+    ],
+)
+def test_isoform_and_chain_rows(term_id, isoform):
+    """Isoform and PRO-chain rows match their GOA row and keep the base accession."""
+    (row,) = [r for r in _rows().existing if r["annotation_class"] == term_id]
+    assert row["aigr_goa_match"] == "matched"
+    assert row["bioentity"] == "UniProtKB:Q00001"
+    assert row["bioentity_isoform"] == isoform
 
 
 def test_extension_rendered_gaf_style():
@@ -133,7 +162,14 @@ def test_resolve_reviews_inputs(tmp_path):
     assert resolve_reviews(["human/TESTG"], genes_dir=GENES) == ([REVIEW], [])
     assert resolve_reviews(["human/TEST*"], genes_dir=GENES) == ([REVIEW], [])
     project = FIXTURE / "FIXTURE_PROJECT.md"
-    assert resolve_reviews(project=project, genes_dir=GENES) == ([REVIEW], ["NOTYET"])
+    assert resolve_reviews(project=project, genes_dir=GENES) == (
+        [REVIEW, MOUSE_REVIEW],
+        ["NOTYET"],
+    )
+    assert resolve_reviews([str(REVIEW.resolve())], genes_dir=GENES) == (
+        [REVIEW.resolve()],
+        [],
+    )
     list_file = tmp_path / "genes.txt"
     list_file.write_text("# fixture\nhuman/TESTG\n")
     assert resolve_reviews(list_file=list_file, genes_dir=GENES) == ([REVIEW], [])
@@ -161,8 +197,37 @@ def test_cli(tmp_path):
     )
     assert result.exit_code == 0, result.output
     assert "2 existing-annotation rows, 1 NEW rows" in result.output
-    assert (tmp_path / "out.tsv").exists()
+    with (tmp_path / "out.tsv").open(newline="") as handle:
+        terms = {r["annotation_class"] for r in csv.DictReader(handle, delimiter="\t")}
+    assert terms == {"GO:0005576", "GO:0005615"}
     assert (tmp_path / "out-new.csv").exists()
+    assert b"\r" not in (tmp_path / "out.tsv").read_bytes()
+
+
+def test_cli_include_protein_binding(tmp_path):
+    """Bare protein binding is left out unless --include-protein-binding is given."""
+    args = ["export-annotation-review-sheet", "human/TESTG", "--genes-dir", str(GENES)]
+    args += ["-o", str(tmp_path / "out"), "--action", "REMOVE"]
+    result = CliRunner().invoke(app, [*args, "--include-protein-binding"])
+    assert result.exit_code == 0, result.output
+    assert "4 existing-annotation rows" in result.output
+
+
+def test_cli_absolute_path(tmp_path):
+    """An absolute review path works with a relative genes dir."""
+    args = ["export-annotation-review-sheet", str(REVIEW.resolve())]
+    args += ["--genes-dir", os.path.relpath(GENES), "-o", str(tmp_path / "out")]
+    result = CliRunner().invoke(app, args)
+    assert result.exit_code == 0, result.output
+
+
+def test_cli_rejects_unknown_format(tmp_path):
+    """Only tsv and csv are written; anything else is refused."""
+    args = ["export-annotation-review-sheet", "human/TESTG", "--genes-dir", str(GENES)]
+    args += ["-o", str(tmp_path / "out"), "--format", "xlsx"]
+    result = CliRunner().invoke(app, args)
+    assert result.exit_code != 0
+    assert not list(tmp_path.iterdir())
 
 
 def test_cli_exclude_term(tmp_path):
@@ -177,13 +242,13 @@ def test_cli_exclude_term(tmp_path):
             "-o",
             str(tmp_path / "out"),
             "--exclude-term",
-            "GO:0005515",
+            "GO:0003677",
         ],
     )
     assert result.exit_code == 0, result.output
     with (tmp_path / "out.tsv").open(newline="") as handle:
         terms = {r["annotation_class"] for r in csv.DictReader(handle, delimiter="\t")}
-    assert terms == {"GO:0006287", "GO:0003677"}
+    assert terms == {"GO:0006287", "GO:0005576", "GO:0005615"}
 
 
 def test_cli_requires_input():

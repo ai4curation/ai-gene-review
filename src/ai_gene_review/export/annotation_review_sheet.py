@@ -39,11 +39,13 @@ from __future__ import annotations
 
 import csv
 import glob
+import os
 import re
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Callable, Iterable, Optional
 
+from ai_gene_review.export.propagation_rows import read_goa_rows
 from ai_gene_review.yaml_utils import safe_load
 
 TEMPLATE_COLUMNS: list[str] = [
@@ -82,6 +84,13 @@ EXTRA_COLUMNS: list[str] = [
 COLUMNS: list[str] = TEMPLATE_COLUMNS + EXTRA_COLUMNS
 
 DEFAULT_ACTIONS: tuple[str, ...] = ("REMOVE", "MODIFY", "MARK_AS_OVER_ANNOTATED")
+
+# Bare protein binding rows are removed by a blanket policy, not gene-specific
+# reasoning, and are most of the rows; the CLI leaves them out unless asked.
+PROTEIN_BINDING = "GO:0005515"
+
+# Output format -> csv dialect.
+FORMATS: dict[str, str] = {"tsv": "excel-tab", "csv": "excel"}
 
 SITE_URL = "https://ai4curation.io/ai-gene-review"
 
@@ -156,7 +165,7 @@ def suggested_action(review: dict[str, Any]) -> str:
     ...     {"id": "GO:1", "label": "a"}, {"id": "GO:2", "label": "b"}]})
     'Replace by GO:1 a or GO:2 b'
     >>> suggested_action({"action": "KEEP_AS_NON_CORE"})
-    'OK (non-core)'
+    "OK as annotated; peripheral to the gene's main function"
     """
     action = review.get("action", "")
     replacements = review.get("proposed_replacement_terms") or []
@@ -164,7 +173,10 @@ def suggested_action(review: dict[str, Any]) -> str:
     directive = {
         "REMOVE": "Remove",
         "MODIFY": f"Replace by {replace_text}" if replace_text else "Replace",
-        "MARK_AS_OVER_ANNOTATED": "Likely over-annotation; consider removing",
+        "MARK_AS_OVER_ANNOTATED": (
+            "Possible over-annotation; please consider whether a narrower term "
+            "is right, or removal"
+        ),
         "TOO_GENERAL": (
             f"Consider replacing by {replace_text}"
             if replace_text
@@ -172,7 +184,7 @@ def suggested_action(review: dict[str, Any]) -> str:
         ),
         "UNDECIDED": "Please check",
         "ACCEPT": "OK",
-        "KEEP_AS_NON_CORE": "OK (non-core)",
+        "KEEP_AS_NON_CORE": "OK as annotated; peripheral to the gene's main function",
         "NEW": "Add",
     }.get(action, action)
     summary = clean(review.get("summary"))
@@ -236,7 +248,7 @@ def panther_family(uniprot_path: Path) -> str:
     """
     if not uniprot_path.exists():
         return ""
-    for line in uniprot_path.read_text().splitlines():
+    for line in uniprot_path.read_text(encoding="utf-8").splitlines():
         match = re.match(r"DR   PANTHER; (PTHR\d+);", line)
         if match:
             return f"PANTHER:{match.group(1)}"
@@ -244,11 +256,8 @@ def panther_family(uniprot_path: Path) -> str:
 
 
 def read_goa(goa_path: Path) -> list[dict[str, str]]:
-    """Read a ``GENE-goa.tsv`` file into dicts keyed by its header."""
-    if not goa_path.exists():
-        return []
-    with goa_path.open(newline="") as handle:
-        return list(csv.DictReader(handle, delimiter="\t"))
+    """Read a ``GENE-goa.tsv`` file, or return no rows when it is absent."""
+    return read_goa_rows(goa_path) if goa_path.exists() else []
 
 
 def _with_from_set(value: str) -> set[str]:
@@ -313,10 +322,15 @@ def match_goa_rows(
 def review_url(review_path: Path, genes_dir: Path) -> str:
     """Return the published review page URL for a review YAML file.
 
+    Paths are compared resolved, so an absolute review path works with a
+    relative ``genes_dir``; a review outside ``genes_dir`` is an error.
+
     >>> review_url(Path("genes/human/CCM2/CCM2-ai-review.yaml"), Path("genes"))
     'https://ai4curation.io/ai-gene-review/genes/human/CCM2/CCM2-ai-review.html'
+    >>> review_url(Path("genes/human/CCM2/CCM2-ai-review.yaml").resolve(), Path("genes"))
+    'https://ai4curation.io/ai-gene-review/genes/human/CCM2/CCM2-ai-review.html'
     """
-    rel = review_path.relative_to(genes_dir).with_suffix(".html")
+    rel = review_path.resolve().relative_to(genes_dir.resolve()).with_suffix(".html")
     return f"{SITE_URL}/genes/{rel.as_posix()}"
 
 
@@ -338,7 +352,7 @@ def rows_for_review(
     taxa: Optional[Iterable[str]] = None,
 ) -> SheetRows:
     """Build sheet rows for one gene review YAML file."""
-    data = safe_load(review_path.read_text()) or {}
+    data = safe_load(review_path.read_text(encoding="utf-8")) or {}
     action_set = set(actions)
     evidence_set = set(evidence or [])
     exclude_set = set(exclude_evidence or [])
@@ -355,10 +369,7 @@ def rows_for_review(
     family = panther_family(gene_dir / f"{stem}-uniprot.txt")
     accession = data.get("id", "")
     bioentity = accession if ":" in accession else f"UniProtKB:{accession}"
-    try:
-        review_file = review_path.resolve().relative_to(Path.cwd()).as_posix()
-    except ValueError:
-        review_file = review_path.as_posix()
+    review_file = Path(os.path.relpath(review_path)).as_posix()
     url = review_url(review_path, genes_dir)
 
     result = SheetRows()
@@ -493,7 +504,7 @@ def resolve_reviews(
     A list file holds one path, glob or ``organism/GENE`` entry per line (``#``
     comments allowed).
     """
-    from ai_gene_review.render_projects import parse_frontmatter
+    from ai_gene_review.render_projects import _as_string_list, parse_frontmatter
 
     specs = list(paths)
     if list_file:
@@ -519,15 +530,13 @@ def resolve_reviews(
     missing: list[str] = []
     if project:
         frontmatter, _ = parse_frontmatter(project.read_text())
-        species = frontmatter.get("species") or ["*"]
-        if isinstance(species, str):
-            species = [species]
-        for gene in frontmatter.get("genes") or []:
-            hits: list[Path] = []
-            for sp in species:
-                hits = sorted(genes_dir.glob(f"{sp}/{gene}/{gene}-ai-review.yaml"))
-                if hits:
-                    break
+        species = _as_string_list(frontmatter.get("species")) or ["*"]
+        for gene in _as_string_list(frontmatter.get("genes")):
+            hits = [
+                hit
+                for sp in species
+                for hit in sorted(genes_dir.glob(f"{sp}/{gene}/{gene}-ai-review.yaml"))
+            ]
             if hits:
                 found.extend(hits)
             else:
@@ -558,11 +567,13 @@ def _slug(text: str) -> str:
 
 
 def write_table(rows: list[dict[str, str]], path: Path) -> Path:
-    """Write rows as TSV or CSV (chosen by suffix) with the sheet header."""
+    """Write rows as UTF-8 TSV or CSV (chosen by suffix) with LF line endings."""
+    dialect = FORMATS[path.suffix.lstrip(".")]
     path.parent.mkdir(parents=True, exist_ok=True)
-    dialect = "excel-tab" if path.suffix == ".tsv" else "excel"
-    with path.open("w", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=COLUMNS, dialect=dialect)
+    with path.open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.DictWriter(
+            handle, fieldnames=COLUMNS, dialect=dialect, lineterminator="\n"
+        )
         writer.writeheader()
         writer.writerows(rows)
     return path
@@ -579,6 +590,10 @@ def write_sheets(
     ``output`` is a path prefix without a suffix. The ``-new`` file is written
     only when there are NEW rows; per-group files use the GOA ``assigned_by``.
     """
+    formats = list(formats)
+    unknown = [f for f in formats if f not in FORMATS]
+    if unknown:
+        raise ValueError(f"unsupported format(s) {unknown}; use {sorted(FORMATS)}")
     written: list[Path] = []
     groups: dict[str, list[dict[str, str]]] = {}
     if split_by_group:

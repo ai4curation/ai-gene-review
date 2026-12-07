@@ -32,18 +32,19 @@ just export-annotation-review-sheet human --term GO:0006287 --descendants --assi
 | Option | Effect |
 |---|---|
 | positional paths | Review YAMLs, gene folders, organism folders or globs; `human/CCM2` is read relative to `genes/` |
-| `--project projects/FOO.md` | The page's frontmatter `genes`, looked up under its `species` |
+| `--project projects/FOO.md` | The page's frontmatter `genes`, looked up under every listed `species` (any organism when none is listed); genes without a review yet are reported and skipped |
 | `--list-file FILE` | One path, glob or `organism/GENE` per line; `#` starts a comment |
 | `--action` (repeatable) | Review actions to include. Default: `REMOVE`, `MODIFY`, `MARK_AS_OVER_ANNOTATED` (the ones that ask a group to change GOA). Add `TOO_GENERAL`, `UNDECIDED`, `KEEP_AS_NON_CORE`, `ACCEPT` or `NEW` as needed |
 | `--assigned-by` (repeatable) | Only rows whose GOA `ASSIGNED BY` is one of these groups (case-insensitive). Rows with no matching GOA row, and NEW rows, are dropped because they have no group |
 | `--term` (repeatable), `--descendants` | Only annotations to these GO terms; with `--descendants`, also their is_a/part_of descendants (oaklib `sqlite:obo:go`) |
-| `--exclude-term` (repeatable) | Drop annotations to these exact terms; `--exclude-term GO:0005515` removes the bare protein-binding IPI rows, which are about two thirds of the human rows |
+| `--exclude-term` (repeatable) | Drop annotations to these exact terms |
+| `--include-protein-binding` | Keep bare `GO:0005515` protein binding rows. They are left out by default: their REMOVEs follow the blanket protein-binding policy rather than gene-specific reasoning, and they are about two thirds of the human rows |
 | `--evidence`, `--exclude-evidence` (repeatable) | Keep or drop GO evidence codes |
 | `--taxon` (repeatable) | Only reviews whose `taxon.id` is one of these `NCBITaxon:` ids |
 | `--format` | `tsv`, `csv` (default both) |
 | `--split-by-group` | Also write `PREFIX-<assigned_by>.tsv/.csv`, since tickets go to groups |
 
-Outputs: `PREFIX.tsv`/`PREFIX.csv` (existing annotations) and, when NEW rows
+Outputs are UTF-8 with LF line endings: `PREFIX.tsv`/`PREFIX.csv` (existing annotations) and, when NEW rows
 were requested and found, `PREFIX-new.tsv`/`PREFIX-new.csv`. NEW proposals are
 not existing GOA rows, so the group has nothing to fix; they are kept apart
 with `Add.` as the suggested action, for the requester to raise separately.
@@ -55,7 +56,7 @@ conventions used in filled-in ticket sheets:
 
 | Column | Value | Source |
 |---|---|---|
-| Suggested action (by annotation review requester) | `Remove.`, `Replace by GO:nnnnnnn label.`, `Likely over-annotation; consider removing.`, `Please check.`, `OK.`, ... followed by the review `summary` | review action |
+| Suggested action (by annotation review requester) | `Remove.`, `Replace by GO:nnnnnnn label.`, `Possible over-annotation; please consider whether a narrower term is right, or removal.`, `Please check.`, `OK.`, ... followed by the review `summary` | review action |
 | COMMENT (FIXED /OK) - by Contributor | empty, for the group | |
 | Git handle of respondent | empty, for the group | |
 | assigned_by | e.g. `UniProt`, `MGI` | GOA TSV |
@@ -79,6 +80,19 @@ if the ticket should carry only the template:
 `aigr_summary`, `aigr_reason`, `aigr_supporting_references` (`supported_by` and
 `additional_reference_ids`), `aigr_source_defects` (`TYPE->CHANGE (CONFIDENCE)`),
 `aigr_goa_match`, `aigr_review_file`, `aigr_review_url`.
+
+## Example
+
+`projects/CARGO_RECEPTOR_LIGAND_ACTIVITY_OBSOLETION/CARGO_RECEPTOR_LIGAND_ACTIVITY_OBSOLETION-annotation-review.tsv`
+(and `.csv`) is the output for that project's genes, made with
+
+```bash
+just export-annotation-review-sheet \
+    --project projects/CARGO_RECEPTOR_LIGAND_ACTIVITY_OBSOLETION.md \
+    -o projects/CARGO_RECEPTOR_LIGAND_ACTIVITY_OBSOLETION/CARGO_RECEPTOR_LIGAND_ACTIVITY_OBSOLETION-annotation-review
+```
+
+It is a snapshot: re-run the command when those reviews change.
 
 ## Joining to GOA
 
