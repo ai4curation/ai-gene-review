@@ -61,9 +61,10 @@ locally cached primary papers instead of writing a synthetic provider file.
   directly localize the tick protein to a specific host vesicle lumen.
 - Added the broad interspecies immune-suppression processes `GO:0052170` and
   `GO:0039504`, plus `GO:0039722` for the 2015 Sialostatin-L/TLR7 evidence.
-  Current GO does not place `GO:0039722` under `GO:0052170`, so the TLR row is
-  not an ancestor/descendant duplicate of the broad innate row; the broad row
-  remains justified by non-TLR mast-cell IL-9/IRF4 evidence. GO has an MHC
+  Current OLS4 ancestor checks do not place `GO:0039722` under `GO:0052170` or
+  `GO:0052170` under `GO:0039722`, so the TLR row is not an
+  ancestor/descendant duplicate of the broad innate row; the broad row remains
+  justified by non-TLR mast-cell IL-9/IRF4 evidence. GO has an MHC
   class I-specific interspecies antigen-presentation suppression term and the
   host-side class II negative-regulation term `GO:0002581`, but no
   symbiont-mediated MHC class II counterpart, so the review records a proposed
