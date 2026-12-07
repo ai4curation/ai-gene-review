@@ -31,3 +31,12 @@ Changes made:
 - Other actions re-examined and retained: deubiquitinase, K48/K63 activities, endosome/early endosome/endosome membrane/cytosol as core; midbody/cytokinesis, Wnt, BACE1/lysosomal catabolism, plasma membrane, nucleus, synaptic and acrosome contexts as non-core; dexamethasone response, amyloid fibril formation and HDA cadherin binding as over-annotations; TAS cysteine-type endopeptidase -> MODIFY to deubiquitinase. No NEW terms proposed (cilium assembly from PMID:24378640 is downstream of HIF1A stabilisation and fails the participation test).
 
 Relative to review next: mouse Usp8 (Q80U87, MGI:1934029), ortholog in the same PANTHER subfamily SF27 and a PAINT donor for the cytosol/midbody node; extensive knockout and acrosome biogenesis data. No genes/mouse/Usp8 review exists in the repo.
+
+## 2026-12-07: small-GTPase BP branch rework
+
+Under cmungall's practical option-C policy for go-ontology#20864, the retained IBA
+`GO:0007265 Ras protein signal transduction` row is now a `MODIFY` to `GO:0007032
+endosome organization`, the concrete endosomal cargo-sorting process already asserted
+for USP8 by the same PAINT transfer. USP8 can tune EGFR/MAPK output, but it does so
+through receptor deubiquitination and endosomal sorting rather than by executing a
+Ras-family signaling process.
