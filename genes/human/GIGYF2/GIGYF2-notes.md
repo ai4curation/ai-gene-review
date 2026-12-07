@@ -61,3 +61,15 @@ neuropsychiatric phenotypes with compromised GIGYF2 (PMID:32726578).
   cytosol/SG/perikaryon/dendrite/endosome ACCEPT; membrane/vesicle/ER/Golgi KEEP_AS_NON_CORE
   or MARK_AS_OVER_ANNOTATED (likely from overexpression/HT).
 - IGF receptor signaling (IBA + IMP) -> KEEP_AS_NON_CORE (legacy GRB10 role).
+
+## 2026-11-24 ORGANELLES endosome batch 2
+
+- GO:0005768 endosome (IDA, PMID:20670374, ParkinsonsUK-UCL) is the only endosome row; no
+  stage rows. The paper is abstract-only (no PMC copy). The abstract states, with new GIGYF2
+  antibodies, [PMID:20670374 "GIGYF2 was present in endosomes immunopositive for Rab4 and
+  Grb10."] but not in which cells or whether the protein was endogenous.
+- Verdict: KEEP_AS_NON_CORE unchanged, on curator deference (rule 9: a curated human line from
+  an unreadable paper stating the location positively). The silencing activity is cytosolic and
+  is not shown at the endosome. No stage row: Rab4 is a single line from one study.
+- Added full_text_unavailable and a reference_review to PMID:20670374. The vesicle rows that
+  cite the same paper were left unchanged.

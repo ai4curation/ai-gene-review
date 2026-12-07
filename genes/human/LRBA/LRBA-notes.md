@@ -101,3 +101,17 @@ PubMed/current-primary-literature search was performed directly; project deep re
 was skipped as permitted. Publication caches were fetched with the project
 `fetch-pmid` command. No provider-named deep-research file was created. Annotation
 reviews, synthesis, and status were intentionally left untouched during this phase.
+
+## 2026-11-24 ORGANELLES endosome batch 2
+
+- GOA has no endosome row for LRBA; the review's own NEW GO:0005768 IDA row (PMID:31883622) is
+  the only endosome claim. Checked against PMID:39325073 (full text cached): endogenous LRBA in
+  HeLa colocalises most strongly with Rab4+ endosomes, is juxtaposed to but separate from Rab5+
+  early endosomes and overlaps only modestly with Rab11 [PMID:39325073 "However, we observed
+  the strongest colocalization of LRBA with Rab4+ endosomes (Fig. 6, B and C), TGN46, and Arf1
+  in the cell periphery"].
+- Verdict: the NEW root row stands, now on two independent unperturbed lines. No stage row: the
+  lines disagree (early and late in mononuclear phagocytes, abstract without markers; Rab4+ and
+  not Rab5+ in HeLa). No GO:0010009 row: Arf1/Arf3 recruitment is GTPase-regulated, not
+  tethering by an integral endosomal membrane protein. core_functions keep the endosome, since
+  losing the endosomal LRBA pool (ARF1+3 dKO) reproduces the enlarged-endolysosome phenotype.
