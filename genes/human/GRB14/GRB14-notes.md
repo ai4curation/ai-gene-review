@@ -16,5 +16,5 @@ the PTHR11243 PAINT/phylo context, and primary papers cached with `fetch-gene` o
 - The GO:0030971 receptor tyrosine kinase binding row is sound but too broad for
   PMID:16246733: that paper is specifically insulin-receptor binding. The DisProt
   GO:0060090 molecular adaptor activity row is likewise correct but should use the
-  more precise GO:0030674 protein-macromolecule adaptor activity term already
-  inherited by PAINT.
+  more precise GO:0030159 signaling receptor complex adaptor activity term supported
+  by PDK1 recruitment to the activated insulin receptor.
