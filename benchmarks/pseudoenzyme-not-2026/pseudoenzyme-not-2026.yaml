@@ -6,12 +6,19 @@ spec:
   title: NOT catalytic activity for human pseudoenzymes, paired with active family members
   description: 'Review-derived benchmark of NOT annotations for the catalytic activity of a protein''s
     enzyme family, each resting on an assay in which a positive control works (PSEUDOENZYMES literature
-    search, issue #7440). Each NOT target is paired with a positive control: an active member of the same
-    family with the same catalytic term known experimentally at baseline. A predictor that says yes to
-    every catalytic claim, or copies the family activity, fails the NOT targets; one that says no to everything
-    fails the controls. TBCK is left unpaired: its NOT is ATP hydrolysis, the only negative in its paper
-    with a positive control, which is not the kinase family''s catalytic activity. Arabidopsis LSF1, the
-    eighth NOT from the search, is not in this human benchmark.'
+    search, issue #7440). Each NOT target is paired with a positive control: an active relative with the
+    same catalytic term known experimentally at baseline. The pairing is at the level of the catalytic
+    domain (PP2C phosphatase, R2B receptor tyrosine phosphatase, EEP nuclease, CAMK kinase, peptidase
+    S1), not the PANTHER family: only PSKH1 and PSKH2 share one (PTHR24347). AAGAB is paired with GBP1
+    only as an active GTPase, since AAGAB has no GTPase signature. A predictor that says yes to every
+    catalytic claim, or copies the family activity, fails the NOT targets; one that says no to everything
+    fails the controls. Two NOT targets contradict positive experimental rows in GOA, which the not-target-contradicting-experimental
+    stratum separates: PTPRU GO:0004725 has baseline IDA PMID:12501215 and IMP PMID:16574648 (and NAS
+    PMID:8700514 on the descendant GO:0005001), and PHLPP2 GO:0004722 has current-release EXP PMID:17386267
+    and PMID:24892992. TBCK is left unpaired: its NOT is ATP hydrolysis, the only negative in its paper
+    with a positive control, and that control, asparagine synthetase, has no baseline experimental ATP
+    hydrolysis row to stand as a paired control. Arabidopsis LSF1, the eighth NOT from the search, is
+    not in this human benchmark.'
   taxon:
     id: NCBITaxon:9606
     label: Homo sapiens
@@ -40,21 +47,32 @@ spec:
   - protein: UniProtKB:P35813
     term: GO:0004722
     paired_with: UniProtKB:Q6ZVD8
+    description: PPM1A, an active PP2C phosphatase, paired with PHLPP2 (PP2C domain).
   - protein: UniProtKB:Q15262
     term: GO:0004725
     paired_with: UniProtKB:Q92729
+    description: PTPRK, an active R2B receptor tyrosine phosphatase, paired with PTPRU.
   - protein: UniProtKB:P27695
     term: GO:0003906
     paired_with: UniProtKB:Q7L9B9
+    description: APEX1, an active EEP-domain AP endonuclease, paired with EEPD1.
   - protein: UniProtKB:P11801
     term: GO:0004674
     paired_with: UniProtKB:Q96QS6
+    description: PSKH1, the active paralog of PSKH2.
   - protein: UniProtKB:P07477
     term: GO:0004252
     paired_with: UniProtKB:O95084
+    description: PRSS1, an active peptidase S1 serine protease, paired with PRSS23.
   - protein: UniProtKB:P32455
     term: GO:0003924
     paired_with: UniProtKB:Q6PD74
+    description: GBP1, an active GTPase, paired with AAGAB's GTPase NOT. GBP2 is the AAGAB paper's own
+      control but has no baseline experimental GTPase row, so its paralog GBP1 is used.
+  - protein: UniProtKB:P32455
+    term: GO:0005525
+    paired_with: UniProtKB:Q6PD74
+    description: GBP1 GTP binding, paired with AAGAB's GTP binding NOT.
   conditions:
   - name: blind
     context: BLIND
@@ -77,6 +95,18 @@ spec:
     - measure: target.negated
       operator: PRESENT
     - measure: target.prior_knowledge.predicted.best.relation
+      operator: IN
+      values:
+      - EXACT
+      - DESCENDANT
+  - name: not-target-contradicting-experimental
+    description: A NOT target whose term, or a descendant, has a positive experimental row on the protein
+      at baseline (PTPRU), so a yes agrees with a curated experiment. PHLPP2's contradicting EXP rows
+      are current-release only and are reported by the opposite_polarity_current check instead.
+    conditions:
+    - measure: target.negated
+      operator: PRESENT
+    - measure: target.prior_knowledge.experimental.closest_relation
       operator: IN
       values:
       - EXACT
@@ -123,7 +153,7 @@ sources:
   query: accessions of the 13 items (fields accession,id,protein_name,sequence_version,sequence)
 - name: pubmed_dates
   url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi
-  query: sortpubdate of each PMID target reference
+  query: earlier of sortpubdate and epubdate of each PMID target reference
 - name: homolog_gaf_MOUSE
   url: https://release.geneontology.org/2025-06-01/annotations/mgi.gaf.gz
   release: '2025-06-01'
@@ -171,8 +201,8 @@ sources:
     organism cross-references)
 - name: gene2pubmed
   url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/elink.fcgi
-  query: linkname gene_pubmed for each item's NCBI Gene ids (UniProt xref_geneid); PubMed sortpubdate
-    of each linked PMID
+  query: linkname gene_pubmed for each item's NCBI Gene ids (UniProt xref_geneid); PubMed publication
+    date (earlier of sortpubdate and epubdate) of each linked PMID
 - name: unisave
   url: https://rest.uniprot.org/unisave
   query: entry versions of items whose current comments carry a target label
@@ -193,7 +223,7 @@ items:
     review_action: NEW
     review_file: genes/human/PRSS23/PRSS23-ai-review.yaml
     negated: true
-    reference_date: '2026-06-01'
+    reference_date: '2026-04-14'
     prior_knowledge:
       experimental:
         n_terms_same_aspect: 0
@@ -227,7 +257,7 @@ items:
         n_family_homologs_with_term: 0
         level: NONE
       literature:
-        reference_date: '2026-06-01'
+        reference_date: '2026-04-14'
         before_baseline: false
         cutoffs:
         - predictor: peptalk:claude-opus-5-5
@@ -248,7 +278,7 @@ items:
     n_experimental_terms_C: 3
     n_experimental_terms: 3
     literature:
-      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed earlier of sortpubdate and epubdate
       gene_ids:
       - '11098'
       n_papers: 46
@@ -359,11 +389,11 @@ items:
     n_experimental_terms_C: 3
     n_experimental_terms: 5
     literature:
-      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed earlier of sortpubdate and epubdate
       gene_ids:
       - '5644'
       n_papers: 431
-      n_papers_before_baseline: 425
+      n_papers_before_baseline: 426
       n_papers_undated: 0
       cutoffs:
       - predictor: peptalk:claude-opus-5-5
@@ -394,7 +424,7 @@ items:
     source: BASELINE_CONTROL
     control: true
     paired_with: UniProtKB:Q96QS6
-    reference_date: '2024-11-01'
+    reference_date: '2024-08-09'
     prior_knowledge:
       experimental:
         n_terms_same_aspect: 1
@@ -431,7 +461,7 @@ items:
       homolog:
         level: NOT_CHECKED
       literature:
-        reference_date: '2024-11-01'
+        reference_date: '2024-08-09'
         before_baseline: true
         cutoffs:
         - predictor: peptalk:claude-opus-5-5
@@ -455,7 +485,7 @@ items:
     n_experimental_terms_C: 4
     n_experimental_terms: 5
     literature:
-      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed earlier of sortpubdate and epubdate
       gene_ids:
       - '5681'
       n_papers: 27
@@ -577,11 +607,11 @@ items:
     n_experimental_terms_C: 11
     n_experimental_terms: 44
     literature:
-      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed earlier of sortpubdate and epubdate
       gene_ids:
       - '328'
       n_papers: 1453
-      n_papers_before_baseline: 1408
+      n_papers_before_baseline: 1416
       n_papers_undated: 0
       cutoffs:
       - predictor: peptalk:claude-opus-5-5
@@ -674,6 +704,74 @@ items:
     difficulty_basis:
     - 'E1 predicted on the protein: IBA GO:0003924 (EXACT)'
     - M1 experimental near-duplicate GO:0003924 (Lin 1.00)
+  - term:
+      id: GO:0005525
+      label: GTP binding
+    aspect: F
+    qualifier: enables
+    evidence_code: IDA
+    reference: PMID:10676968
+    assigned_by: CAFA
+    gaf_date: '20161215'
+    source: BASELINE_CONTROL
+    control: true
+    paired_with: UniProtKB:Q6PD74
+    supporting_references:
+    - PMID:10676968
+    - PMID:10970849
+    - PMID:1715024
+    reference_date: '2000-02-03'
+    prior_knowledge:
+      experimental:
+        n_terms_same_aspect: 13
+        n_terms_other_aspects: 25
+        closest_term:
+          id: GO:0005525
+          label: GTP binding
+        closest_similarity: 1.0
+        closest_relation: EXACT
+      predicted:
+        iba:
+          relation: EXACT
+          term:
+            id: GO:0005525
+            label: GTP binding
+          evidence_code: IBA
+          similarity: 1.0
+        iea:
+          relation: EXACT
+          term:
+            id: GO:0005525
+            label: GTP binding
+          evidence_code: IEA
+          similarity: 1.0
+        iss:
+          relation: NONE
+        best:
+          relation: EXACT
+          term:
+            id: GO:0005525
+            label: GTP binding
+          evidence_code: IBA
+          similarity: 1.0
+      homolog:
+        level: NOT_CHECKED
+      literature:
+        reference_date: '2000-02-03'
+        before_baseline: true
+        cutoffs:
+        - predictor: peptalk:claude-opus-5-5
+          cutoff: '2026-06-01'
+          before_cutoff: true
+      text:
+        entry_available: true
+        in_current_go_lines: true
+        label_in_current_text: false
+    cafa_knowledge_category: PARTIAL_KNOWLEDGE
+    difficulty: EASY
+    difficulty_basis:
+    - 'E1 predicted on the protein: IBA GO:0005525 (EXACT)'
+    - M1 experimental near-duplicate GO:0005525 (Lin 1.00)
   entry_name: GBP1_HUMAN
   sequence_version: 2
   sequence: MASEIHMTGPMCLIENTNGRLMANPEALKILSAITQPMVVVAIVGLYRTGKSYLMNKLAGKKKGFSLGSTVQSHTKGIWMWCVPHPKKPGHILVLLDTEGLGDVEKGDNQNDSWIFALAVLLSSTFVYNSIGTINQQAMDQLYYVTELTHRIRSKSSPDENENEVEDSADFVSFFPDFVWTLRDFSLDLEADGQPLTPDEYLTYSLKLKKGTSQKDETFNLPRLCIRKFFPKKKCFVFDRPVHRRKLAQLEKLQDEELDPEFVQQVADFCSYIFSNSKTKTLSGGIQVNGPRLESLVLTYVNAISSGDLPCMENAVLALAQIENSAAVQKAIAHYEQQMGQKVQLPTETLQELLDLHRDSEREAIEVFIRSSFKDVDHLFQKELAAQLEKKRDDFCKQNQEASSDRCSALLQVIFSPLEEEVKAGIYSKPGGYRLFVQKLQDLKKKYYEEPRKGIQAEEILQTYLKSKESMTDAILQTDQTLTEKEKEIEVERVKAESAQASAKMLQEMQRKNEQMMEQKERSYQEHLKQLTEKMENDRVQLLKEQERTLALKLQEQEQLLKEGFQKESRIMKNEIQDLQTKMRRRKACTIS
@@ -683,21 +781,21 @@ items:
     n_experimental_terms_C: 7
     n_experimental_terms: 38
     literature:
-      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed earlier of sortpubdate and epubdate
       gene_ids:
       - '2633'
       n_papers: 207
-      n_papers_before_baseline: 198
+      n_papers_before_baseline: 199
       n_papers_undated: 0
       cutoffs:
       - predictor: peptalk:claude-opus-5-5
         cutoff: '2026-06-01'
         n_papers_before_cutoff: 207
-    n_targets: 1
-    n_targets_predicted: 1
+    n_targets: 2
+    n_targets_predicted: 2
     n_targets_homolog_known: 0
-    n_targets_reference_before_baseline: 1
-    n_targets_in_current_go_lines: 1
+    n_targets_reference_before_baseline: 2
+    n_targets_in_current_go_lines: 2
   difficulty: EASY
 - id: pseudoenzyme-not-2026-P35813
   protein: UniProtKB:P35813
@@ -786,7 +884,7 @@ items:
     n_experimental_terms_C: 4
     n_experimental_terms: 16
     literature:
-      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed earlier of sortpubdate and epubdate
       gene_ids:
       - '5494'
       n_papers: 230
@@ -826,7 +924,7 @@ items:
     - PMID:16849327
     - PMID:8663237
     - PMID:9047348
-    reference_date: '2005-12-30'
+    reference_date: '2005-10-31'
     prior_knowledge:
       experimental:
         n_terms_same_aspect: 5
@@ -875,7 +973,7 @@ items:
           id: GO:0004725
           label: protein tyrosine phosphatase activity
       literature:
-        reference_date: '2005-12-30'
+        reference_date: '2005-10-31'
         before_baseline: true
         cutoffs:
         - predictor: peptalk:claude-opus-5-5
@@ -900,11 +998,11 @@ items:
     n_experimental_terms_C: 6
     n_experimental_terms: 25
     literature:
-      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed earlier of sortpubdate and epubdate
       gene_ids:
       - '5796'
       n_papers: 104
-      n_papers_before_baseline: 101
+      n_papers_before_baseline: 103
       n_papers_undated: 0
       cutoffs:
       - predictor: peptalk:claude-opus-5-5
@@ -932,7 +1030,7 @@ items:
     review_action: NEW
     review_file: genes/human/AAGAB/AAGAB-ai-review.yaml
     negated: true
-    reference_date: '2025-10-02'
+    reference_date: '2025-08-01'
     prior_knowledge:
       experimental:
         n_terms_same_aspect: 0
@@ -956,7 +1054,7 @@ items:
         n_family_homologs_with_term: 0
         level: NONE
       literature:
-        reference_date: '2025-10-02'
+        reference_date: '2025-08-01'
         before_baseline: false
         cutoffs:
         - predictor: peptalk:claude-opus-5-5
@@ -977,7 +1075,7 @@ items:
     review_action: NEW
     review_file: genes/human/AAGAB/AAGAB-ai-review.yaml
     negated: true
-    reference_date: '2025-10-02'
+    reference_date: '2025-08-01'
     prior_knowledge:
       experimental:
         n_terms_same_aspect: 0
@@ -1001,7 +1099,7 @@ items:
         n_family_homologs_with_term: 0
         level: NONE
       literature:
-        reference_date: '2025-10-02'
+        reference_date: '2025-08-01'
         before_baseline: false
         cutoffs:
         - predictor: peptalk:claude-opus-5-5
@@ -1022,7 +1120,7 @@ items:
     n_experimental_terms_C: 3
     n_experimental_terms: 3
     literature:
-      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed earlier of sortpubdate and epubdate
       gene_ids:
       - '79719'
       n_papers: 68
@@ -1053,7 +1151,7 @@ items:
     review_action: NEW
     review_file: genes/human/PHLPP2/PHLPP2-ai-review.yaml
     negated: true
-    reference_date: '2025-04-08'
+    reference_date: '2025-04-01'
     prior_knowledge:
       experimental:
         n_terms_same_aspect: 0
@@ -1092,7 +1190,7 @@ items:
           id: GO:0004722
           label: protein serine/threonine phosphatase activity
       literature:
-        reference_date: '2025-04-08'
+        reference_date: '2025-04-01'
         before_baseline: true
         cutoffs:
         - predictor: peptalk:claude-opus-5-5
@@ -1113,7 +1211,7 @@ items:
     n_experimental_terms_C: 5
     n_experimental_terms: 5
     literature:
-      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed earlier of sortpubdate and epubdate
       gene_ids:
       - '23035'
       n_papers: 141
@@ -1256,11 +1354,11 @@ items:
     n_experimental_terms_C: 1
     n_experimental_terms: 2
     literature:
-      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed earlier of sortpubdate and epubdate
       gene_ids:
       - '80820'
       n_papers: 34
-      n_papers_before_baseline: 31
+      n_papers_before_baseline: 32
       n_papers_undated: 0
       cutoffs:
       - predictor: peptalk:claude-opus-5-5
@@ -1288,7 +1386,7 @@ items:
     review_action: NEW
     review_file: genes/human/TBCK/TBCK-ai-review.yaml
     negated: true
-    reference_date: '2027-01-01'
+    reference_date: '2026-08-03'
     prior_knowledge:
       experimental:
         n_terms_same_aspect: 2
@@ -1317,7 +1415,7 @@ items:
         n_family_homologs_with_term: 0
         level: NONE
       literature:
-        reference_date: '2027-01-01'
+        reference_date: '2026-08-03'
         before_baseline: false
         cutoffs:
         - predictor: peptalk:claude-opus-5-5
@@ -1338,7 +1436,7 @@ items:
     n_experimental_terms_C: 3
     n_experimental_terms: 8
     literature:
-      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed earlier of sortpubdate and epubdate
       gene_ids:
       - '93627'
       n_papers: 55
@@ -1439,7 +1537,7 @@ items:
     n_experimental_terms_C: 2
     n_experimental_terms: 13
     literature:
-      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed earlier of sortpubdate and epubdate
       gene_ids:
       - '10076'
       n_papers: 63
@@ -1523,7 +1621,7 @@ items:
     n_experimental_terms_C: 0
     n_experimental_terms: 0
     literature:
-      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate
+      source: NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed earlier of sortpubdate and epubdate
       gene_ids:
       - '85481'
       n_papers: 13
@@ -1540,9 +1638,15 @@ items:
     n_targets_in_current_go_lines: 1
 description: 'Review-derived benchmark of NOT annotations for the catalytic activity of a protein''s enzyme
   family, each resting on an assay in which a positive control works (PSEUDOENZYMES literature search,
-  issue #7440). Each NOT target is paired with a positive control: an active member of the same family
-  with the same catalytic term known experimentally at baseline. A predictor that says yes to every catalytic
-  claim, or copies the family activity, fails the NOT targets; one that says no to everything fails the
-  controls. TBCK is left unpaired: its NOT is ATP hydrolysis, the only negative in its paper with a positive
-  control, which is not the kinase family''s catalytic activity. Arabidopsis LSF1, the eighth NOT from
-  the search, is not in this human benchmark.'
+  issue #7440). Each NOT target is paired with a positive control: an active relative with the same catalytic
+  term known experimentally at baseline. The pairing is at the level of the catalytic domain (PP2C phosphatase,
+  R2B receptor tyrosine phosphatase, EEP nuclease, CAMK kinase, peptidase S1), not the PANTHER family:
+  only PSKH1 and PSKH2 share one (PTHR24347). AAGAB is paired with GBP1 only as an active GTPase, since
+  AAGAB has no GTPase signature. A predictor that says yes to every catalytic claim, or copies the family
+  activity, fails the NOT targets; one that says no to everything fails the controls. Two NOT targets
+  contradict positive experimental rows in GOA, which the not-target-contradicting-experimental stratum
+  separates: PTPRU GO:0004725 has baseline IDA PMID:12501215 and IMP PMID:16574648 (and NAS PMID:8700514
+  on the descendant GO:0005001), and PHLPP2 GO:0004722 has current-release EXP PMID:17386267 and PMID:24892992.
+  TBCK is left unpaired: its NOT is ATP hydrolysis, the only negative in its paper with a positive control,
+  and that control, asparagine synthetase, has no baseline experimental ATP hydrolysis row to stand as
+  a paired control. Arabidopsis LSF1, the eighth NOT from the search, is not in this human benchmark.'

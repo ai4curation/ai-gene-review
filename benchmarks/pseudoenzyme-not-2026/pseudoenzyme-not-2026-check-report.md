@@ -5,49 +5,50 @@ Generated 2026-12-07.
 | check | pass | info | warn | fail |
 |---|---|---|---|---|
 | schema | 1 | 0 | 0 | 0 |
-| novelty | 9 | 6 | 0 | 0 |
-| present_in_current | 6 | 9 | 0 | 0 |
+| novelty | 9 | 7 | 0 | 0 |
+| present_in_current | 7 | 9 | 0 | 0 |
 | review_agreement | 10 | 0 | 0 | 0 |
-| prior_knowledge | 15 | 0 | 0 | 0 |
-| uniprot_leakage | 20 | 10 | 0 | 0 |
-| reference_recency | 1 | 6 | 8 | 0 |
-| header_leakage | 11 | 0 | 4 | 0 |
-| date_window | 0 | 6 | 0 | 0 |
-| prior_prediction | 1 | 0 | 6 | 0 |
-| homolog_leakage | 1 | 5 | 1 | 0 |
-| near_duplicate | 0 | 1 | 6 | 0 |
+| opposite_polarity_current | 0 | 2 | 2 | 0 |
+| prior_knowledge | 16 | 0 | 0 | 0 |
+| uniprot_leakage | 21 | 11 | 0 | 0 |
+| reference_recency | 1 | 7 | 8 | 0 |
+| header_leakage | 12 | 0 | 4 | 0 |
+| date_window | 0 | 7 | 0 | 0 |
+| prior_prediction | 1 | 0 | 7 | 0 |
+| homolog_leakage | 1 | 6 | 1 | 0 |
+| near_duplicate | 0 | 1 | 7 | 0 |
 | balance | 1 | 0 | 0 | 0 |
 
 ## Stats
 
-13 items, 15 targets; targets per item 1/1.0/2 (min/median/max); mean IC 7.258 bits; top reference share 0.133.
+13 items, 16 targets; targets per item 1/1.0/2 (min/median/max); mean IC 7.255 bits; top reference share 0.125.
 
 | dimension | value | count |
 |---|---|---|
-| aspect | F | 15 |
-| assigned_by | CAFA | 1 |
+| aspect | F | 16 |
+| assigned_by | CAFA | 2 |
 | assigned_by | UNSET | 9 |
 | assigned_by | UniProt | 5 |
 | cafa_knowledge_category | LIMITED_KNOWLEDGE | 6 |
 | cafa_knowledge_category | NO_KNOWLEDGE | 1 |
-| cafa_knowledge_category | PARTIAL_KNOWLEDGE | 8 |
-| difficulty | EASY | 6 |
+| cafa_knowledge_category | PARTIAL_KNOWLEDGE | 9 |
+| difficulty | EASY | 7 |
 | difficulty | MEDIUM | 1 |
 | difficulty | UNSET | 8 |
-| evidence_code | IDA | 13 |
+| evidence_code | IDA | 14 |
 | evidence_code | IMP | 1 |
 | evidence_code | TAS | 1 |
 | feature | NONE | 13 |
-| negated | False | 7 |
+| negated | False | 8 |
 | negated | True | 8 |
 | source | AIGR_REVIEW | 9 |
-| source | BASELINE_CONTROL | 6 |
+| source | BASELINE_CONTROL | 7 |
 | split | TEST | 13 |
+| top_reference | PMID:10676968 | 2 |
 | top_reference | PMID:40752490 | 2 |
 | top_reference | PMID:41830330 | 2 |
 | top_reference | PMID:41985786 | 1 |
 | top_reference | PMID:8841182 | 1 |
-| top_reference | PMID:39132680 | 1 |
 
 ## Prior-knowledge strata
 
@@ -55,38 +56,40 @@ Targets per value of each prior-knowledge measure (spec `stratify_by`) and per n
 
 | measure | value | targets |
 |---|---|---|
-| target.difficulty | EASY | 6 |
+| target.difficulty | EASY | 7 |
 | target.difficulty | MEDIUM | 1 |
 | target.difficulty | unknown | 8 |
 | target.cafa_knowledge_category | LIMITED_KNOWLEDGE | 6 |
 | target.cafa_knowledge_category | NO_KNOWLEDGE | 1 |
-| target.cafa_knowledge_category | PARTIAL_KNOWLEDGE | 8 |
+| target.cafa_knowledge_category | PARTIAL_KNOWLEDGE | 9 |
 | target.prior_knowledge.predicted.best.relation | ANCESTOR | 2 |
-| target.prior_knowledge.predicted.best.relation | EXACT | 10 |
+| target.prior_knowledge.predicted.best.relation | EXACT | 11 |
 | target.prior_knowledge.predicted.best.relation | NONE | 3 |
-| target.prior_knowledge.predicted.iba.relation | EXACT | 8 |
+| target.prior_knowledge.predicted.iba.relation | EXACT | 9 |
 | target.prior_knowledge.predicted.iba.relation | NONE | 7 |
 | target.prior_knowledge.homolog.level | FAMILY | 4 |
 | target.prior_knowledge.homolog.level | NONE | 6 |
-| target.prior_knowledge.homolog.level | NOT_CHECKED | 4 |
+| target.prior_knowledge.homolog.level | NOT_CHECKED | 5 |
 | target.prior_knowledge.homolog.level | SUBFAMILY | 1 |
 | target.prior_knowledge.literature.before_baseline | false | 6 |
-| target.prior_knowledge.literature.before_baseline | true | 9 |
+| target.prior_knowledge.literature.before_baseline | true | 10 |
 | target.prior_knowledge.literature.cutoffs.before_cutoff[peptalk:claude-opus-5-5] | false | 1 |
-| target.prior_knowledge.literature.cutoffs.before_cutoff[peptalk:claude-opus-5-5] | true | 14 |
+| target.prior_knowledge.literature.cutoffs.before_cutoff[peptalk:claude-opus-5-5] | true | 15 |
 | target.prior_knowledge.text.in_current_go_lines | false | 5 |
-| target.prior_knowledge.text.in_current_go_lines | true | 10 |
-| target.prior_knowledge.text.label_in_current_text | false | 15 |
+| target.prior_knowledge.text.in_current_go_lines | true | 11 |
+| target.prior_knowledge.text.label_in_current_text | false | 16 |
 | stratum:not-target-with-baseline-positive-prediction | in | 4 |
-| stratum:not-target-with-baseline-positive-prediction | out | 11 |
-| stratum:positive-control | in | 6 |
+| stratum:not-target-with-baseline-positive-prediction | out | 12 |
+| stratum:not-target-contradicting-experimental | in | 1 |
+| stratum:not-target-contradicting-experimental | out | 15 |
+| stratum:positive-control | in | 7 |
 | stratum:positive-control | out | 9 |
 
-## Warnings and failures (25)
+## Warnings and failures (29)
 
 | check | status | item | term | message |
 |---|---|---|---|---|
-| reference_recency | WARN | pseudoenzyme-not-2026-O95084 | GO:0004252 | peptalk:claude-opus-5-5: PMID:41985786 published 2026-06-01, before model cutoff 2026-06-01 |
+| reference_recency | WARN | pseudoenzyme-not-2026-O95084 | GO:0004252 | peptalk:claude-opus-5-5: PMID:41985786 published 2026-04-14, before model cutoff 2026-06-01 |
 | prior_prediction | WARN | pseudoenzyme-not-2026-P07477 | GO:0004252 | predicted before cutoff by IBA,IEA |
 | near_duplicate | WARN | pseudoenzyme-not-2026-P07477 | GO:0004252 | closest baseline term GO:0004252 serine-type endopeptidase activity (Lin 1.00) |
 | prior_prediction | WARN | pseudoenzyme-not-2026-P11801 | GO:0004674 | predicted before cutoff by IBA,IEA |
@@ -97,16 +100,20 @@ Targets per value of each prior-knowledge measure (spec `stratify_by`) and per n
 | near_duplicate | WARN | pseudoenzyme-not-2026-P27695 | GO:0003906 | closest baseline term GO:0003906 DNA-(apurinic or apyrimidinic site) endonuclease activity (Lin 1.00) |
 | prior_prediction | WARN | pseudoenzyme-not-2026-P32455 | GO:0003924 | predicted before cutoff by IBA,IEA |
 | near_duplicate | WARN | pseudoenzyme-not-2026-P32455 | GO:0003924 | closest baseline term GO:0003924 GTPase activity (Lin 1.00) |
+| prior_prediction | WARN | pseudoenzyme-not-2026-P32455 | GO:0005525 | predicted before cutoff by IBA,IEA |
+| near_duplicate | WARN | pseudoenzyme-not-2026-P32455 | GO:0005525 | closest baseline term GO:0005525 GTP binding (Lin 1.00) |
 | prior_prediction | WARN | pseudoenzyme-not-2026-P35813 | GO:0004722 | predicted before cutoff by IBA,IEA |
 | near_duplicate | WARN | pseudoenzyme-not-2026-P35813 | GO:0004722 | closest baseline term GO:0004722 protein serine/threonine phosphatase activity (Lin 1.00) |
 | prior_prediction | WARN | pseudoenzyme-not-2026-Q15262 | GO:0004725 | predicted before cutoff by IBA,IEA |
 | near_duplicate | WARN | pseudoenzyme-not-2026-Q15262 | GO:0004725 | closest baseline term GO:0004725 protein tyrosine phosphatase activity (Lin 1.00) |
 | header_leakage | WARN | pseudoenzyme-not-2026-Q15262 | GO:0004725 | protein name 'Receptor-type tyrosine-protein phosphatase kappa' shares ['phosphatase', 'tyrosine'] with the target label (FULL-header conditions) |
-| reference_recency | WARN | pseudoenzyme-not-2026-Q6PD74 | GO:0003924 | peptalk:claude-opus-5-5: PMID:40752490 published 2025-10-02, before model cutoff 2026-06-01 |
-| reference_recency | WARN | pseudoenzyme-not-2026-Q6PD74 | GO:0005525 | peptalk:claude-opus-5-5: PMID:40752490 published 2025-10-02, before model cutoff 2026-06-01 |
-| reference_recency | WARN | pseudoenzyme-not-2026-Q6ZVD8 | GO:0004722 | peptalk:claude-opus-5-5: PMID:40168118 published 2025-04-08, before model cutoff 2026-06-01 |
+| reference_recency | WARN | pseudoenzyme-not-2026-Q6PD74 | GO:0003924 | peptalk:claude-opus-5-5: PMID:40752490 published 2025-08-01, before model cutoff 2026-06-01 |
+| reference_recency | WARN | pseudoenzyme-not-2026-Q6PD74 | GO:0005525 | peptalk:claude-opus-5-5: PMID:40752490 published 2025-08-01, before model cutoff 2026-06-01 |
+| opposite_polarity_current | WARN | pseudoenzyme-not-2026-Q6ZVD8 | GO:0004722 | NOT target contradicted by 2 experimental positive row(s) in the current release |
+| reference_recency | WARN | pseudoenzyme-not-2026-Q6ZVD8 | GO:0004722 | peptalk:claude-opus-5-5: PMID:40168118 published 2025-04-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | pseudoenzyme-not-2026-Q7L9B9 | GO:0003906 | peptalk:claude-opus-5-5: PMID:41830330 published 2026-02-24, before model cutoff 2026-06-01 |
 | reference_recency | WARN | pseudoenzyme-not-2026-Q7L9B9 | GO:0003690 | peptalk:claude-opus-5-5: PMID:41830330 published 2026-02-24, before model cutoff 2026-06-01 |
+| opposite_polarity_current | WARN | pseudoenzyme-not-2026-Q92729 | GO:0004725 | NOT target contradicted by 3 experimental positive row(s) in the current release |
 | reference_recency | WARN | pseudoenzyme-not-2026-Q92729 | GO:0004725 | peptalk:claude-opus-5-5: PMID:32591542 published 2020-06-26, before model cutoff 2026-06-01 |
 | header_leakage | WARN | pseudoenzyme-not-2026-Q92729 | GO:0004725 | protein name 'Receptor-type tyrosine-protein phosphatase U' shares ['phosphatase', 'tyrosine'] with the target label (FULL-header conditions) |
 | reference_recency | WARN | pseudoenzyme-not-2026-Q96QS6 | GO:0004674 | peptalk:claude-opus-5-5: PMID:36520605 published 2023-01-31, before model cutoff 2026-06-01 |

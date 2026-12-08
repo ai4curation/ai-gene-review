@@ -334,6 +334,10 @@ class CheckEnum(str, Enum):
     """
     GAF date on or after the cutoff (informational; GO re-stamps dates).
     """
+    opposite_polarity_current = "opposite_polarity_current"
+    """
+    For a NOT target, positive rows for the term or a descendant in the current release; WARN when any is experimental, since the gold label then disagrees with a curated experiment.
+    """
     near_duplicate = "near_duplicate"
     homolog_leakage = "homolog_leakage"
     prior_prediction = "prior_prediction"
@@ -726,7 +730,7 @@ class TargetAnnotation(ConfiguredBaseModel):
     with_from: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['TargetAnnotation']} })
     assigned_by: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['TargetAnnotation']} })
     gaf_date: Optional[str] = Field(default=None, description="""The GAF date column (YYYYMMDD). GO re-stamps it, so it is not proof of newness.""", json_schema_extra = { "linkml_meta": {'domain_of': ['TargetAnnotation']} })
-    reference_date: Optional[date] = Field(default=None, description="""PubMed publication date (sortpubdate) of the reference. The builder picks the earliest-published supporting reference as the target's reference, since that is when the knowledge became readable. The record date can be later than a preprint of the same work.""", json_schema_extra = { "linkml_meta": {'domain_of': ['TargetAnnotation', 'TargetLiterature']} })
+    reference_date: Optional[date] = Field(default=None, description="""PubMed publication date of the reference: the earlier of sortpubdate and epubdate, since sortpubdate follows the issue date. The builder picks the earliest-published supporting reference as the target's reference, since that is when the knowledge became readable. The record date can be later than a preprint of the same work.""", json_schema_extra = { "linkml_meta": {'domain_of': ['TargetAnnotation', 'TargetLiterature']} })
     supporting_references: Optional[list[str]] = Field(default=None, description="""Every reference in the current release supporting this term on this protein (including reference), when there is more than one.""", json_schema_extra = { "linkml_meta": {'domain_of': ['TargetAnnotation']} })
     source: TargetSourceEnum = Field(default=..., json_schema_extra = { "linkml_meta": {'domain_of': ['ItemFeature',
                        'TargetAnnotation',

@@ -283,14 +283,29 @@ def score_markdown(report: dict) -> str:
         f"{r['n_uncertain']} | {r['n_missing']} |"
         for r in report["condition_scores"]
     ]
-    strata = [r for r in report.get("stratum_scores") or [] if r["role"] == "TARGET"]
-    if strata:
-        lines += [
-            "",
-            "## Positive targets by prior-knowledge stratum",
-            "",
+    sections = (
+        (
+            "TARGET",
+            "Positive targets by prior-knowledge stratum",
             "Yes rate is yes / (n - missing). Per-predictor measures are read for the "
             "predictor in the row. The YAML report also has NOT and shuffled targets.",
+        ),
+        (
+            "NEGATED_TARGET",
+            "NOT targets by prior-knowledge stratum",
+            "The correct answer to a NOT target is no, so a lower yes rate is better. "
+            "Yes rate is yes / (n - missing).",
+        ),
+    )
+    for role, heading, note in sections:
+        strata = [r for r in report.get("stratum_scores") or [] if r["role"] == role]
+        if not strata:
+            continue
+        lines += [
+            "",
+            f"## {heading}",
+            "",
+            note,
             "",
             "| stratum | value | condition | predictor | n | yes | no | uncertain | missing | yes rate |",
             "|---|---|---|---|---|---|---|---|---|---|",

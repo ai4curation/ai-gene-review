@@ -281,20 +281,43 @@ def make_item(
     return item
 
 
+def control_evidence_rank(code: str) -> int:
+    """Rank an experimental evidence code for a positive control; lower is stronger.
+
+    Direct assays first, then physical interaction, then author statements and
+    curator inference, which say an activity is known without showing the assay.
+
+    >>> sorted(["TAS", "IPI", "IDA", "IC"], key=control_evidence_rank)
+    ['IDA', 'IPI', 'TAS', 'IC']
+    """
+    if code in {"TAS", "NAS"}:
+        return 2
+    if code == "IC":
+        return 3
+    if code == "IPI":
+        return 1
+    return 0
+
+
 def control_target(ctx: Context, control: dict) -> dict[str, Any]:
     """TargetAnnotation for one positive control, from its baseline experimental rows.
 
     The evidence row is chosen deterministically: rows on the control's own term
-    before rows on a descendant, then by reference CURIE and evidence code (an
-    ordering for reproducibility, not by publication date). A control without a
-    baseline experimental row for the term or a descendant is a spec error.
-    ``supporting_references`` collects references across the term and its
-    descendants.
+    before rows on a descendant, then by evidence strength (control_evidence_rank),
+    then by reference CURIE and evidence code (an ordering for reproducibility,
+    not by publication date). A control without a baseline experimental row for
+    the term or a descendant is a spec error. ``supporting_references`` collects
+    references across the term and its descendants.
     """
     protein, term = control["protein"], control["term"]
     rows = sorted(
         (a for a in ctx.baseline_rows(protein, experimental=True) if ctx.implies(a.term, term)),
-        key=lambda a: (ctx.ontology.resolve(a.term) != term, a.reference, a.evidence),
+        key=lambda a: (
+            ctx.ontology.resolve(a.term) != term,
+            control_evidence_rank(a.evidence),
+            a.reference,
+            a.evidence,
+        ),
     )
     if not rows:
         raise ValueError(
@@ -321,7 +344,7 @@ def control_target(ctx: Context, control: dict) -> dict[str, Any]:
 
 
 def control_items(
-    ctx: Context, spec: dict, items: list[dict], genes_dir: Path, rng: random.Random
+    ctx: Context, spec: dict, items: list[dict], genes_dir: Path
 ) -> list[dict]:
     """Items with the spec's positive controls added.
 
@@ -330,7 +353,10 @@ def control_items(
     is ``paired_with``. ``paired_with`` must name a protein with an item.
     Duplicate (protein, term) entries are added once. Controls are fixed by the
     spec, so ``target_filters``, ``size`` and ``excluded_terms`` do not apply.
+    Controls draw splits from their own seeded generator, so adding or
+    reordering one does not shift the decoys drawn for other items.
     """
+    rng = random.Random(spec.get("seed", 0))
     out = [dict(i) for i in items]
     by_protein = {i["protein"]: i for i in out}
     seen: set[tuple[str, str]] = set()
@@ -560,7 +586,7 @@ def finish(
         {
             "name": "pubmed_dates",
             "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi",
-            "query": "sortpubdate of each PMID target reference",
+            "query": "earlier of sortpubdate and epubdate of each PMID target reference",
         },
     ]
     sources = merge_sources(sources, measure_sources(ctx))
@@ -575,7 +601,7 @@ def measure_sources(ctx: Context) -> list[dict]:
             "name": "gene2pubmed",
             "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/elink.fcgi",
             "query": "linkname gene_pubmed for each item's NCBI Gene ids (UniProt xref_geneid); "
-            "PubMed sortpubdate of each linked PMID",
+            "PubMed publication date (earlier of sortpubdate and epubdate) of each linked PMID",
         },
         {
             "name": "unisave",
@@ -693,7 +719,7 @@ def build_goa(
                 genes_dir,
             )
         )
-    items = control_items(ctx, spec, items, genes_dir, rng)
+    items = control_items(ctx, spec, items, genes_dir)
     return finish(spec, ctx, sources + feature_sources, items, cache, rng)
 
 
@@ -762,7 +788,7 @@ def build_goa_filtered(
             quota["count"],
         )
     fill(sorted(candidates), candidates, spec["size"] - len(accepted))
-    items = control_items(ctx, spec, [accepted[p] for p in sorted(accepted)], genes_dir, rng)
+    items = control_items(ctx, spec, [accepted[p] for p in sorted(accepted)], genes_dir)
     benchmark = finish(spec, ctx, sources, items, cache, rng)
     # finish remeasures every route; a target that no longer passes means the scan
     # skipped a source a filter reads, so the draw would be wrong.
@@ -861,7 +887,7 @@ def build_from_reviews(
         add_reference_dates(items, cache)
         measure_items(ctx, spec, items)
         items = filter_items(spec, items)
-    items = control_items(ctx, spec, items, genes_dir, rng)
+    items = control_items(ctx, spec, items, genes_dir)
     sources = sources + [
         {
             "name": "aigr_reviews",

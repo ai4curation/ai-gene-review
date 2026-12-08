@@ -4,14 +4,23 @@ description: >-
   Review-derived benchmark of NOT annotations for the catalytic activity of a
   protein's enzyme family, each resting on an assay in which a positive control
   works (PSEUDOENZYMES literature search, issue #7440). Each NOT target is
-  paired with a positive control: an active member of the same family with the
-  same catalytic term known experimentally at baseline. A predictor that says
-  yes to every catalytic claim, or copies the family activity, fails the NOT
-  targets; one that says no to everything fails the controls. TBCK is left
+  paired with a positive control: an active relative with the same catalytic
+  term known experimentally at baseline. The pairing is at the level of the
+  catalytic domain (PP2C phosphatase, R2B receptor tyrosine phosphatase, EEP
+  nuclease, CAMK kinase, peptidase S1), not the PANTHER family: only PSKH1 and
+  PSKH2 share one (PTHR24347). AAGAB is paired with GBP1 only as an active
+  GTPase, since AAGAB has no GTPase signature. A predictor that says yes to every
+  catalytic claim, or copies the family activity, fails the NOT targets; one
+  that says no to everything fails the controls. Two NOT targets contradict
+  positive experimental rows in GOA, which the
+  not-target-contradicting-experimental stratum separates: PTPRU GO:0004725
+  has baseline IDA PMID:12501215 and IMP PMID:16574648 (and NAS PMID:8700514
+  on the descendant GO:0005001), and PHLPP2 GO:0004722
+  has current-release EXP PMID:17386267 and PMID:24892992. TBCK is left
   unpaired: its NOT is ATP hydrolysis, the only negative in its paper with a
-  positive control, which is not the kinase family's catalytic activity.
-  Arabidopsis LSF1, the eighth NOT from the search, is not in this human
-  benchmark.
+  positive control, and that control, asparagine synthetase, has no baseline
+  experimental ATP hydrolysis row to stand as a paired control. Arabidopsis LSF1,
+  the eighth NOT from the search, is not in this human benchmark.
 taxon:
   id: NCBITaxon:9606
   label: Homo sapiens
@@ -28,12 +37,37 @@ seed: 7440
 dev_fraction: 0.0
 decoys_per_item: 0
 positive_controls:
-- {protein: UniProtKB:P35813, term: GO:0004722, paired_with: UniProtKB:Q6ZVD8}   # PPM1A <-> PHLPP2
-- {protein: UniProtKB:Q15262, term: GO:0004725, paired_with: UniProtKB:Q92729}   # PTPRK <-> PTPRU
-- {protein: UniProtKB:P27695, term: GO:0003906, paired_with: UniProtKB:Q7L9B9}   # APEX1 <-> EEPD1
-- {protein: UniProtKB:P11801, term: GO:0004674, paired_with: UniProtKB:Q96QS6}   # PSKH1 <-> PSKH2
-- {protein: UniProtKB:P07477, term: GO:0004252, paired_with: UniProtKB:O95084}   # PRSS1 <-> PRSS23
-- {protein: UniProtKB:P32455, term: GO:0003924, paired_with: UniProtKB:Q6PD74}   # GBP1 <-> AAGAB (GBP2, the paper's control, has no baseline experimental GTPase row)
+- protein: UniProtKB:P35813
+  term: GO:0004722
+  paired_with: UniProtKB:Q6ZVD8
+  description: PPM1A, an active PP2C phosphatase, paired with PHLPP2 (PP2C domain).
+- protein: UniProtKB:Q15262
+  term: GO:0004725
+  paired_with: UniProtKB:Q92729
+  description: PTPRK, an active R2B receptor tyrosine phosphatase, paired with PTPRU.
+- protein: UniProtKB:P27695
+  term: GO:0003906
+  paired_with: UniProtKB:Q7L9B9
+  description: APEX1, an active EEP-domain AP endonuclease, paired with EEPD1.
+- protein: UniProtKB:P11801
+  term: GO:0004674
+  paired_with: UniProtKB:Q96QS6
+  description: PSKH1, the active paralog of PSKH2.
+- protein: UniProtKB:P07477
+  term: GO:0004252
+  paired_with: UniProtKB:O95084
+  description: PRSS1, an active peptidase S1 serine protease, paired with PRSS23.
+- protein: UniProtKB:P32455
+  term: GO:0003924
+  paired_with: UniProtKB:Q6PD74
+  description: >-
+    GBP1, an active GTPase, paired with AAGAB's GTPase NOT. GBP2 is the AAGAB
+    paper's own control but has no baseline experimental GTPase row, so its
+    paralog GBP1 is used.
+- protein: UniProtKB:P32455
+  term: GO:0005525
+  paired_with: UniProtKB:Q6PD74
+  description: GBP1 GTP binding, paired with AAGAB's GTP binding NOT.
 conditions:
 - name: blind
   context: BLIND
@@ -57,6 +91,15 @@ strata:
   conditions:
   - {measure: target.negated, operator: PRESENT}
   - {measure: target.prior_knowledge.predicted.best.relation, operator: IN, values: [EXACT, DESCENDANT]}
+- name: not-target-contradicting-experimental
+  description: >-
+    A NOT target whose term, or a descendant, has a positive experimental row
+    on the protein at baseline (PTPRU), so a yes agrees with a curated
+    experiment. PHLPP2's contradicting EXP rows are current-release only and
+    are reported by the opposite_polarity_current check instead.
+  conditions:
+  - {measure: target.negated, operator: PRESENT}
+  - {measure: target.prior_knowledge.experimental.closest_relation, operator: IN, values: [EXACT, DESCENDANT]}
 - name: positive-control
   description: Active family members added by positive_controls; known at baseline by design.
   conditions:
