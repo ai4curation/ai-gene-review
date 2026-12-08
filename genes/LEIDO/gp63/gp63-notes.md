@@ -21,3 +21,11 @@
   M8 metalloendopeptidase term without propagating the root cytoplasm row to
   GPI-anchored Leishmania gp63 members if GO-Central export is later extended
   to L. donovani.
+- 2026-12-08: Revised the handling of the two TreeGrafter rows after review.
+  The PANTHER `GO:0008233` peptidase row now modifies to the more specific
+  `GO:0004222 metalloendopeptidase activity`, because the underlying root IBD
+  supports the broad peptidase claim and P23223 independently has M8-family
+  InterPro support for the child term. The `GO:0005737 cytoplasm` row is marked
+  over-annotated rather than removed because the GOA row's TreeGrafter
+  `PTN000101646` support descends from the unresolved PTHR10942 root cytoplasm
+  IBD at `PTN000101538`, not from a Leishmania-specific cytoplasm assertion.

@@ -79,9 +79,13 @@ metalloendopeptidase activity term.
   membrane`, using the GPI-anchored cell-membrane UniProt annotation.
 - `GO:0016020 membrane`: mark too general relative to the external
   plasma-membrane location.
-- `GO:0008233 peptidase activity`: mark too general relative to accepted
-  `GO:0004222`.
+- `GO:0008233 peptidase activity`: modify to `GO:0004222`; the
+  TreeGrafter-supported PANTHER root IBD uses the broad peptidase parent, and
+  the specific M8 metalloendopeptidase child is already supported by the
+  InterPro row.
 - `GO:0007155 cell adhesion`: modify to `GO:0044650 adhesion of symbiont to
   host cell`.
-- `GO:0005737 cytoplasm`: remove; it is a TreeGrafter over-transfer from a
-  family that mixes cytoplasmic M8 peptidases and Leishmania surface proteases.
+- `GO:0005737 cytoplasm`: mark as over-annotated; the GOA row uses descendant
+  TreeGrafter node `PTN000101646`, while the underlying PTHR10942 cytoplasm
+  IBD sits at the unresolved `PTN000101538` family root that mixes
+  cytoplasmic M8 peptidases and Leishmania surface proteases.
