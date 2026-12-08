@@ -21,6 +21,8 @@ FIXTURE = Path(__file__).parent / "input" / "annotation_review_sheet"
 GENES = FIXTURE / "genes"
 REVIEW = GENES / "human" / "TESTG" / "TESTG-ai-review.yaml"
 MOUSE_REVIEW = GENES / "mouse" / "TESTG" / "TESTG-ai-review.yaml"
+# Wide enough that rich does not wrap usage-error messages mid-phrase.
+WIDE = {"COLUMNS": "400", "TERMINAL_WIDTH": "400"}
 
 
 def _rows(**filters):
@@ -166,6 +168,15 @@ def test_resolve_reviews_inputs(tmp_path):
         [REVIEW, MOUSE_REVIEW],
         ["NOTYET"],
     )
+    multi = tmp_path / "MULTI.md"
+    multi.write_text("---\nspecies: [human, mouse]\ngenes: [TESTG]\n---\n")
+    assert resolve_reviews(project=multi, genes_dir=GENES) == (
+        [REVIEW, MOUSE_REVIEW],
+        [],
+    )
+    coded = tmp_path / "CODED.md"
+    coded.write_text("---\nspecies: [human]\ngenes: [mouse/NOPE]\n---\n")
+    assert resolve_reviews(project=coded, genes_dir=GENES) == ([], ["mouse/NOPE"])
     assert resolve_reviews([str(REVIEW.resolve())], genes_dir=GENES) == (
         [REVIEW.resolve()],
         [],
@@ -234,10 +245,19 @@ def test_cli_review_outside_genes_dir(tmp_path):
     """A review outside --genes-dir is a parameter error, not a traceback."""
     args = ["export-annotation-review-sheet", str(REVIEW), "--genes-dir", str(tmp_path)]
     args += ["-o", str(tmp_path / "out")]
-    result = CliRunner().invoke(app, args)
+    result = CliRunner().invoke(app, args, env=WIDE)
     assert result.exit_code == 2  # click's usage-error code, not a traceback
-    assert result.exception is None or isinstance(result.exception, SystemExit)
+    assert "reviews outside --genes-dir" in result.output
     assert not (tmp_path / "out.tsv").exists()
+
+
+def test_cli_unknown_gene(tmp_path):
+    """A mistyped gene is a parameter error, not a traceback."""
+    args = ["export-annotation-review-sheet", "human/NOPE", "--genes-dir", str(GENES)]
+    args += ["-o", str(tmp_path / "out")]
+    result = CliRunner().invoke(app, args, env=WIDE)
+    assert result.exit_code == 2
+    assert "no review found for human/NOPE" in result.output
 
 
 @pytest.mark.integration

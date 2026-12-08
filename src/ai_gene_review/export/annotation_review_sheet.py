@@ -33,7 +33,8 @@ Where each field comes from:
 
 The library writes every action-selected row; the CLI additionally leaves out
 bare ``GO:0005515`` protein binding unless asked (``--include-protein-binding``)
-or that term is named with ``--term``.
+or a ``--term`` filter is given (which then decides, with ``--descendants``,
+whether protein binding is in scope).
 
 ``NEW`` proposals are not existing rows, so they are written to a separate
 ``-new`` file with the same columns and ``Add ...`` as the suggested action.
@@ -535,10 +536,10 @@ def resolve_reviews(
     if project:
         frontmatter, _ = parse_frontmatter(project.read_text())
         species = _as_string_list(frontmatter.get("species")) or ["*"]
-        for gene in _as_string_list(frontmatter.get("genes")):
-            gene_species = species
-            if "/" in gene:  # the CODE/symbol form, e.g. worm/dpy-31
-                code, gene = gene.split("/", 1)
+        for entry in _as_string_list(frontmatter.get("genes")):
+            gene_species, gene = species, entry
+            if "/" in entry:  # the CODE/symbol form, e.g. worm/dpy-31
+                code, gene = entry.split("/", 1)
                 gene_species = [code]
             hits = [
                 hit
@@ -548,7 +549,7 @@ def resolve_reviews(
             if hits:
                 found.extend(hits)
             else:
-                missing.append(str(gene))
+                missing.append(entry)
     return sorted(set(found)), missing
 
 

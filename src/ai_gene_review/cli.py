@@ -6045,7 +6045,8 @@ def export_annotation_review_sheet(
         bool,
         typer.Option(
             help="Keep bare GO:0005515 protein binding rows (left out by default: "
-            "their REMOVEs follow a blanket policy and are most of the rows)."
+            "their REMOVEs follow a blanket policy and are most of the rows). "
+            "A --term filter replaces this default."
         ),
     ] = False,
     evidence: Annotated[
@@ -6093,7 +6094,10 @@ def export_annotation_review_sheet(
     unknown = [f for f in formats if f not in FORMATS]
     if unknown:
         raise typer.BadParameter(f"--format must be one of {sorted(FORMATS)}: {unknown}")
-    reviews, missing = resolve_reviews(paths or [], project, list_file, genes_dir)
+    try:
+        reviews, missing = resolve_reviews(paths or [], project, list_file, genes_dir)
+    except FileNotFoundError as err:  # a mistyped gene or path is a usage error
+        raise typer.BadParameter(str(err)) from err
     if missing:
         typer.echo(f"project genes with no review yet (skipped): {', '.join(missing)}")
     outside = [p for p in reviews if not p.resolve().is_relative_to(genes_dir.resolve())]
@@ -6105,7 +6109,7 @@ def export_annotation_review_sheet(
     if term:
         included = descendant_filter(term) if descendants else set(term).__contains__
     excluded = set(exclude_term or [])
-    if not include_protein_binding and PROTEIN_BINDING not in (term or []):
+    if not include_protein_binding and not term:
         excluded.add(PROTEIN_BINDING)
 
     def term_filter(term_id: str) -> bool:

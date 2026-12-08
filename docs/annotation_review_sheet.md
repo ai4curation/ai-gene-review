@@ -32,13 +32,13 @@ just export-annotation-review-sheet human --term GO:0006287 --descendants --assi
 | Option | Effect |
 |---|---|
 | positional paths | Review YAMLs, gene folders, organism folders or globs; `human/CCM2` is read relative to `genes/` |
-| `--project projects/FOO.md` | The page's frontmatter `genes`, looked up under every listed `species` (any organism when none is listed); genes without a review yet are reported and skipped |
+| `--project projects/FOO.md` | The page's frontmatter `genes`, looked up under every listed `species` (any organism when none is listed); an entry in the `CODE/symbol` form, such as `worm/dpy-31`, is looked up under that species only; genes without a review yet are reported and skipped |
 | `--list-file FILE` | One path, glob or `organism/GENE` per line; `#` starts a comment |
 | `--action` (repeatable) | Review actions to include. Default: `REMOVE`, `MODIFY`, `MARK_AS_OVER_ANNOTATED` (the ones that ask a group to change GOA). Add `TOO_GENERAL`, `UNDECIDED`, `KEEP_AS_NON_CORE`, `ACCEPT` or `NEW` as needed |
 | `--assigned-by` (repeatable) | Only rows whose GOA `ASSIGNED BY` is one of these groups (case-insensitive). Rows with no matching GOA row, and NEW rows, are dropped because they have no group |
 | `--term` (repeatable), `--descendants` | Only annotations to these GO terms; with `--descendants`, also their is_a/part_of descendants (oaklib `sqlite:obo:go`) |
 | `--exclude-term` (repeatable) | Drop annotations to these exact terms |
-| `--include-protein-binding` | Keep bare `GO:0005515` protein binding rows. They are left out by default: their REMOVEs follow the blanket protein-binding policy rather than gene-specific reasoning, and they are about two thirds of the human rows |
+| `--include-protein-binding` | Keep bare `GO:0005515` protein binding rows. They are left out by default: their REMOVEs follow the blanket protein-binding policy rather than gene-specific reasoning, and they are about two thirds of the human rows. A `--term` filter replaces this default: protein binding rows are kept when the term (or, with `--descendants`, one of its ancestors) is named |
 | `--evidence`, `--exclude-evidence` (repeatable) | Keep or drop GO evidence codes |
 | `--taxon` (repeatable) | Only reviews whose `taxon.id` is one of these `NCBITaxon:` ids |
 | `--format` | `tsv`, `csv` (default both) |
