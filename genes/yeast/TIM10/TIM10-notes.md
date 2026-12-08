@@ -122,3 +122,38 @@
   alongside its `GO:0045039` parent.
 - Reworded the retired `GO:0032977 membrane insertase activity` propagation
   comment so it no longer says the exact row is still live in GOA.
+
+## 2026-12-08 PR 3716 shepherd check
+
+Re-read the 2026-10-01 `ai4c-reviewer` round against the current branch head.
+Both blocking items were already resolved by the 2026-10-05 and 2026-11-01
+commits, and all four non-blocking suggestions bar one as well:
+
+- Item 1, `GO:7770063`: the row is `KEEP_AS_NON_CORE`, and it now carries the
+  in-organello evidence the reviewer pointed to
+  [PMID:30445040 "revealed defects in porin assembly for the TIM chaperone mutants"]
+  beside the NMR CSP observation.
+- Item 2, `GO:0140318`: there is now a single core function, on
+  `GO:0140309 unfolded protein holdase activity`. Both `GO:0140318` rows are
+  retired, consistent with SGD having re-termed them to `GO:0140309` on
+  PMID:9430585 (IMP) and PMID:9495346 (IDA), which are now three live
+  `GO:0140309` rows.
+- The `GO:0032977` `propagation_review` comment no longer claims GOA still
+  carries the row, and the MODIFY reason records `GO:0140309` as realized in
+  three live rows rather than outstanding.
+- The PMID:22984289 IMS-localization quote was re-quoted in the 2026-11-01
+  commit.
+
+The one suggestion still outstanding was the route-agnostic process term, now
+applied: dropped `GO:0045039 protein insertion into mitochondrial inner
+membrane` from `core_functions.directly_involved_in`, because a QuickGO
+`is_a`/`part_of` ancestor query on `GO:7770061` returns `GO:0045039`, so the
+specific route term already entails it and listing both was redundant. The
+`GO:0045039` IBA row itself is untouched and still kept.
+
+`just validate yeast TIM10` reports no review-specific errors or warnings. The
+one remaining error is the strict NCBITaxon label check, which wants
+`Saccharomyces cerevisiae S288C` for NCBITaxon:559292; it fires identically on
+untouched yeast reviews such as `genes/yeast/ACL4`, and 219 of 224 yeast reviews
+use the short label, so it is a corpus-wide convention rather than a defect here
+and was left alone.
