@@ -22,3 +22,8 @@ PANTHER PTHR10443 has a root `GO:0016805` IBD that descends to DPEP2 and a
 Chordata `GO:0005886` plasma-membrane IBD. DPEP2 is itself a seed for the
 root dipeptidase node, so the IBA is not circular; it is a true parent of the
 InterPro2GO `GO:0070573` metallodipeptidase activity row.
+
+The current DPEP2 GOA rows are mostly phylogenetic or orthology transfers backed
+by the conserved M19 active site and by the direct Hayashi et al. DPEP2/DPEP3
+biochemical contrast; keep that curation provenance in the row reasons rather
+than in the top-level biological description.
