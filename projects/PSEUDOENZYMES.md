@@ -39,7 +39,7 @@ positive control that works in the same assay, and turned them into the
 project's first proposed NOT annotations: PHLPP2, PTPRU, EEPD1, PSKH2, PRSS23,
 AAGAB, TBCK and Arabidopsis LSF1. Three of the NOTs contradict experimental
 GOA rows (PHLPP2, PTPRU, LSF1). A benchmark pairs the human NOT targets with
-active family members (see [Literature search, NOT annotations and
+active relatives (see [Literature search, NOT annotations and
 benchmark](#literature-search-not-annotations-and-benchmark)).
 
 We did this because family-based propagation never checks whether the
@@ -384,7 +384,7 @@ pseudoenzyme:
 
 ### Search and triage
 
-A reproducible Europe PMC search (`PSEUDOENZYMES/literature_search/`, run
+A reproducible Europe PMC search ([literature_search](PSEUDOENZYMES/literature_search/README.md), run
 2026-12-01) used eight queries ("pseudoenzyme", pseudokinase,
 pseudophosphatase, pseudoprotease, pseudo-GTPase/ATPase, other pseudo-enzyme
 words, "catalytically inactive" homologs, and "lacks catalytic activity"
@@ -405,9 +405,11 @@ results table, run log, LinkML triage schema and triage file are committed.
 | D: "pseudo" used loosely, or inactivity restated | 23 | no |
 | E: off target (engineered dead mutants, unrelated phrases) | 28 | no |
 
-Most recent hits are not new pseudoenzyme evidence. Of the 61 recent papers
-that matched the absence screen, four gave a NOT, while the 13 earlier papers
-read, chosen by title, gave four.
+The 88 are all 61 recent papers that matched the absence screen, 14 other
+recent papers and 13 earlier ones, both chosen by title. Most recent hits are
+not new pseudoenzyme evidence: the 61 screened recent papers gave four NOTs and
+the 14 other recent papers none, while the 13 earlier papers gave four (and the
+two already in GOA).
 
 ### Proposed NOT annotations
 
@@ -417,21 +419,27 @@ the assay and its control:
 | Gene | NOT | Paper (first published) | Positive control | Live GOA rows contradicted |
 |---|---|---|---|---|
 | PHLPP2 (human) | GO:0004722 protein Ser/Thr phosphatase activity | PMID:40168118 (2025-04) | lambda phosphatase | EXP, EXP, IBA, IEA |
-| PTPRU (human) | GO:0004725 protein tyrosine phosphatase activity | PMID:32591542 (2020-06) | PTPRK D1 | IDA, IMP, IBA, IEA |
+| PTPRU (human) | GO:0004725 protein tyrosine phosphatase activity | PMID:32591542 (2020-06) | PTPRK D1 | IDA, IMP, IBA, IEA; NAS on child GO:0005001 |
 | LSF1 (Arabidopsis) | GO:0019203 carbohydrate phosphatase activity | PMID:31266901 (2019-07) | SEX4 | IMP, IEA |
-| PSKH2 (human) | GO:0004674 protein Ser/Thr kinase activity | PMID:36520605 (2023-01) | PKA, Aurora A, CK2 | IBA, IEA, IEA |
+| PSKH2 (human) | GO:0004674 protein Ser/Thr kinase activity | PMID:36520605 (2023-01) | PKA, Aurora A, CK2 | IBA, IEA; IEA on child GO:0106310 |
 | PRSS23 (human) | GO:0004252 serine-type endopeptidase activity | PMID:41985786 (2026-04) | kallikrein; mesotrypsin | IEA |
-| EEPD1 (human) | GO:0003906 AP-site endonuclease activity | PMID:41830330 (2026-02) | APE1 | none |
+| EEPD1 (human) | GO:0003906 DNA-(apurinic or apyrimidinic site) endonuclease activity | PMID:41830330 (2026-02) | APE1 | none |
 | AAGAB (human) | GO:0003924 GTPase activity; GO:0005525 GTP binding | PMID:40752490 (2025-08) | GBP2 | none |
 | TBCK (human) | GO:0016887 ATP hydrolysis activity | PMID:42546825 (2026-08) | asparagine synthetase | none |
 
 The rows contradicting experimental annotations (PHLPP2, PTPRU, LSF1) are the
 ones to report to GO, PAN-GO and TAIR. For PHLPP2 and PTPRU the experimental
-positive rows stay UNDECIDED and the propagated rows are MARK_AS_OVER_ANNOTATED.
-The later papers explain the earlier activity (PP2A contamination for PHLPP2;
-indirect cell-based readouts for PTPRU), but the earlier assays were not fully
-read. Each review records `source_defects` for the PAINT node, the UniProt EC
-lines or the InterPro mapping that regenerates the wrong rows. For TBCK, only
+positive rows stay UNDECIDED, and the propagated rows (and PTPRU's NAS author
+statement) are MARK_AS_OVER_ANNOTATED. The later papers explain the earlier
+activity (PP2A contamination for PHLPP2; indirect cell-based readouts for
+PTPRU), but the earlier assays were not fully read. LSF1 is the asymmetric
+case: both its GO:0019203 rows, including the experimental IMP, are REMOVEd,
+because the full text of both papers was read and the 2010 mutant study behind
+the IMP never measured LSF1 activity. The PHLPP2, PTPRU, PSKH2, EEPD1 and LSF1
+reviews record `source_defects` for the PAINT node, UniProt EC lines, InterPro
+mapping or TAIR row that regenerates the wrong rows; PRSS23, AAGAB and TBCK
+record none, although PRSS23's REMOVEd IEA row comes from an InterPro mapping
+that will regenerate it. For TBCK, only
 the positively controlled negative (ATP hydrolysis) is proposed; ATP binding
 (a thermal-shift assay with no binding control) and kinase activity (never
 assayed) are not.
@@ -458,8 +466,10 @@ has the same term experimentally at baseline:
 | PRSS23 | PRSS3 (mesotrypsin, the paper's own probe control) | IDA |
 | AAGAB (GTPase and GTP binding) | GBP1 (GBP2, the paper's control, has no baseline row) | IDA |
 
-The pairs are relatives at the catalytic-domain level; only PSKH1 and PSKH2
-share a PANTHER family. TBCK is unpaired, because its paper's control
+Five pairs are relatives at the catalytic-domain level, and only PSKH1 and
+PSKH2 share a PANTHER family. AAGAB and GBP1 are not relatives: AAGAB has no
+GTPase signature, and GBP1 stands in for the paper's GBP2 only as an active
+GTPase, so this is the weakest pairing. TBCK is unpaired, because its paper's control
 (asparagine synthetase) has no baseline experimental ATP hydrolysis row, and
 LSF1 is out of a human benchmark. A predictor that says yes to every catalytic
 claim, or copies the family activity, fails the NOT targets; one that says no
@@ -667,7 +677,8 @@ Good template for families where the pseudoenzyme has neofunctionalized
       catalysis (#7440; `PSEUDOENZYMES/literature_search/`)
 - [x] Add human examples and the project's first proposed NOT annotations
       (PHLPP2, PTPRU, EEPD1, PSKH2, PRSS23, AAGAB, TBCK; Arabidopsis LSF1)
-- [x] Curated table of cases (`triage.yaml`, LinkML-validated)
+- [x] Triage table of the searched literature (`triage.yaml`,
+      LinkML-validated)
 - [x] Benchmark of NOT catalytic-activity targets paired with active family
       members (`benchmarks/pseudoenzyme-not-2026`)
 - [ ] Report the three NOTs that contradict experimental rows (PHLPP2, PTPRU,
@@ -680,6 +691,8 @@ Good template for families where the pseudoenzyme has neofunctionalized
       and add a bioRxiv search
 - [ ] Review OTULINL, a well-characterised pseudo-DUB that already carries GOA
       NOT rows but has no review here
+- [ ] Record a `source_defects` entry in the PRSS23 review for the InterPro
+      mapping that regenerates its REMOVEd serine-type endopeptidase IEA row
 - [ ] Run predictors on the benchmark (blind and full-header conditions)
 - [ ] Add an action-consistency rule for a NEW negated row beside a kept
       positive row for the same term
@@ -689,5 +702,8 @@ Good template for families where the pseudoenzyme has neofunctionalized
       family Pfam ID and canonical member, and screens all paralogs in a
       given organism
 - [ ] Link to M-CSA programmatically for catalytic residue extraction
+- [ ] Consider a curated table of all pseudoenzymes identified across the
+      project (gene, family, evidence type, category, references); the
+      literature triage covers only the searched papers
 - [ ] Compare pseudoenzyme detection results to what PANTHER/IBA annotates,
       to quantify over-annotation rate for pseudoenzymes specifically
