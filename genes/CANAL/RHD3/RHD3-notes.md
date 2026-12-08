@@ -9,17 +9,19 @@
   cell-wall rows, one hyphal cell-wall row and one fungal-type cell-wall
   organization row.
 - The Q5A5U4 UniProtKB record is reviewed and has no PANTHER family. It
-  records an N-terminal signal peptide, a C-terminal GPI-anchor signal,
-  direct support from the RHD3/PGA29 paper for wall localization and mutant
-  phenotypes, and induction evidence from wall-proteomics experiments.
+  records an N-terminal signal peptide, a C-terminal GPI-anchor signal, the
+  `SIMILARITY: Belongs to the SRP1/TIP1 family` line, direct support from the
+  RHD3/PGA29 paper for wall localization and mutant phenotypes, and induction
+  evidence from wall-proteomics experiments.
 - A PubMed title/abstract search on 2026-12-07 for `(Candida albicans)
   AND (RHD3 OR Pga29 OR PGA29 OR Q5A5U4 OR LDG7 OR CaO19.12765 OR
-  CaO19.5305)` returned five RHD3/Pga29 hits: the de Boer Pga29 deletion
-  paper, the Sosinska and Heilmann wall-proteomics papers, a Sap9/Sap10
-  cleavage paper and a micafungin-overexpression paper. These papers
-  localize or perturb Rhd3/Pga29 but do not identify a catalytic reaction,
-  host or fungal ligand, or direct binding partner for the mature wall
-  protein.
+  CaO19.5305)` returned five RHD3/Pga29 hits: PMID:20533408, the de Boer Pga29
+  deletion paper; PMID:18227255 and PMID:21602216, the Sosinska and Heilmann
+  wall-proteomics papers; PMID:21097664, the Schild Sap9/Sap10 cleavage paper;
+  and PMID:24090751, the Vavala/Angiolella micafungin-overexpression paper.
+  These papers localize or perturb Rhd3/Pga29 but do not identify a catalytic
+  reaction, host or fungal ligand, or direct binding partner for the mature
+  wall protein.
 
 ## Interpretation
 
