@@ -4,6 +4,10 @@ maturity: IN_PROGRESS
 tags: [OBSOLETION]
 species: []
 genes: []
+manifest:
+  artifacts:
+    - href: https://claude.ai/artifact/4vnQ1QAThkiV2Sp1G4buTt
+      title: PomBase case study
 index_group: GO_TRACKER_BACKLOG
 ---
 
@@ -188,6 +192,17 @@ The focused follow-up passes pulled out the cases named in the first triage:
   6,031 exact GO_Central IBA rows span 86 PAINT nodes; 65 target rows are
   reviewed locally, with 17 rows where the PAINT row may still be the only
   switch-process statement on the gene.
+- [Group practice comparison](SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION/group_practice.md):
+  current exact QuickGO rows show PomBase has kept experimental use almost
+  entirely to the SIN/septation branch, mostly on negative-regulation rows,
+  whereas MGI and FlyBase retain experimental rows to both direct signal and
+  regulation terms for Ras/Rho/Rac/Rab/small-GTPase families; the PomBase GAF
+  case study shows Ras/Rho regulators and several Rab/ARF switches represented
+  as GTPase/GEF/GAP MFs plus specific downstream BPs. The detailed case table
+  also records Etd1, an Spg1 activator, with `GO:0005096 GTPase activator
+  activity`, which looks like a molecular-function error, and shows that
+  gap1's only `GO:0046580 negative regulation of Ras protein signal
+  transduction` row is a GO_Central IBA rather than a PomBase manual row.
 
 ## Candidate Policy Options
 

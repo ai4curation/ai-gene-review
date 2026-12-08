@@ -63,6 +63,16 @@
   heterodimerization activity with another protein.
 - PMID:19593445 (known batch miscitation) is not present in the SOS2 GOA set.
 
+## 2026-12 small-GTPase BP branch rework
+
+- GO has not obsoleted GO:0007264 or GO:0007265 yet; the changes in this review record the
+  project-local option-C cleanup in `projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION.md` to
+  stop keeping generic family-level small-GTPase BP branch terms as companions to GEF molecular functions.
+- SOS2 keeps a direct `GO:0070374` positive regulation of ERK1 and ERK2 cascade row, supported by
+  Noonan syndrome gain-of-function mutants that constitutively up-regulate MEK and ERK activity,
+  while InterPro and PAINT rows to the family-level GO:0007264/GO:0007265 buckets are marked
+  over-annotated rather than modified by borrowing the Noonan paper.
+
 ## Earlier independent review on main (commit fda391d9a)
 
 SOS2 was reviewed independently on main (commit fda391d9a) while this review was in progress. When PR #3381 was merged with main (2026-10-08), this review was kept as canonical because it is COMPLETE and re-types bare protein-binding rows to informative terms where the other review removed them; what the other review added that this one lacked was ported: the NEW EGFR signaling pathway row from PMID:30181243 and two open questions. Its notes are preserved below for provenance; its deep-research file is in git history at fda391d9a.

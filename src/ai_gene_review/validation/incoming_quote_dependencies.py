@@ -34,6 +34,7 @@ from ai_gene_review.validation.quote_check import (
     iter_quotes,
     load_baseline,
 )
+from ai_gene_review.validation.lrv_upgrade_baseline import baseline_note, baselined_cause
 from ai_gene_review.validation.supporting_text import build_supporting_text_validator
 
 
@@ -265,9 +266,15 @@ def _baseline_marked(
         return QuoteResult(quote, result.outcome, result.detail, baselined=True)
 
     known = baseline.get(key, {})
-    if digest not in known.get(result.outcome.value, set()):
-        return result
-    return QuoteResult(quote, result.outcome, result.detail, baselined=True)
+    if digest in known.get(result.outcome.value, set()):
+        return QuoteResult(quote, result.outcome, result.detail, baselined=True)
+    if result.outcome is Outcome.NOT_FOUND:
+        cause = baselined_cause(quote.path, quote.reference_id, quote.text)
+        if cause is not None:
+            return QuoteResult(
+                quote, result.outcome, result.detail + baseline_note(cause), baselined=True
+            )
+    return result
 
 
 def check_incoming_quotes(
