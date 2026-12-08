@@ -24,3 +24,31 @@ Python 3.12.9; no third-party Python packages. Commands and URLs are in `justfil
 
 - `3N29.pdb`: `592b46b8d9c81680947852e5fc5c9eead0183d05893d34ed4d0323d956fcb0ce`
 - `8H52.pdb`: `ec3fc32013e43ff43b82b5318d266d71ff8723d1620a7079ea9564d56a05c85e`
+
+## Addendum (2026-12-07): re-derivation of the gene-model claim
+
+The review asserts a `CONFIRMED` gene-model issue with a specific corrected CDS,
+`AE000511.1:1580280..1581479`. That coordinate was taken from a deep-research run
+report and had not been re-derived here, which left the decisive datum of the whole
+review resting on an assertion. `scripts/cds_translation.py` (`just check-gene-model`)
+now walks and translates the asserted interval from the committed genomic sequence and
+compares the product with the RefSeq protein and with the UniProt entry in this gene
+folder. It computes every figure below; nothing is hardcoded.
+
+The asserted interval is 1200 nt, opens with TTG (a normal bacterial initiator, reported as Met), runs one ORF with no internal stop, and terminates at a TAG at nt 1198–1200. Translating it gives a 399-residue product that is identical to WP_015056101.1 over its full length, with zero mismatches. The asserted coordinates therefore do reconstruct the full-length protein, which is what the `CONFIRMED` status claims.
+
+The relationship to the reviewed 385-residue entry is an N-terminal offset rather than a
+set of substitutions, so a residue-by-residue diff is misleading here (it reports 368
+mismatches, as though the two were unrelated proteins). The script tests the relevant question directly: the entry is the same reading frame begun 14 codons further in, with the remaining 384 residues identical. The entry's Met1 corresponds to Val15 of the full-length form, whose codon is GTG at genomic coordinate 1580322, an internal alternative initiator, which is how a start-site misprediction of this shape arises.
+
+This settles one of the alternatives left open above ("the reference start may be
+incorrect, an alternative start may exist"): the full-length reading is the one supported
+by the genomic sequence, and the entry's start is the internal GTG. It does **not**
+establish which start the bacterium actually uses in vivo — that is a measurement
+(N-terminal sequencing, ribosome profiling, proteomics), and none has been done for this
+locus. Nor does it speak to the substrate question, which remains open.
+
+Fetched from NCBI on 2026-12-07. Input SHA256:
+
+- `HP_1507-cds-AE000511.1.fna`: `bc07696c40bee0c37ce9880a3a93727e92ae21a01b79fe122bd77e8ccf99ed6b`
+- `WP_015056101.1.faa`: `30f168084f058807439e928b9c009c4e9ea822e781b8e5ed89f2e682267613ee`

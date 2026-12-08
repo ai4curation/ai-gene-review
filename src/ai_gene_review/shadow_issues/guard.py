@@ -227,7 +227,7 @@ def main(argv: list[str]) -> int:
     found = False
     nothing_checked = False
     for name in (a for a in argv if a not in ("--commit-msg", JSONL_FLAG)):
-        text = Path(name).read_text()
+        text = Path(name).read_text(encoding="utf-8")
         if jsonl:
             result = find_hazards_in_items(text.splitlines())
             for reason in result.skipped:
