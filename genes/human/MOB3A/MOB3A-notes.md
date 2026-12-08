@@ -1,0 +1,5 @@
+# MOB3A review notes
+
+OpenAI family deep research was unavailable for PTHR22599 in this checkout because `OPENAI_API_KEY` was not set. I reviewed MOB3A from the fetched GOA and UniProt records plus the PANTHER PAINT and phylogenetic slices.
+
+MOB3A has no cached human primary papers in GOA. It belongs to the MOB3 branch that split from the MOB1/MOB2 branch at PTN004560006 and continues through PTN008372360, while the human MOB1 and MOB2 literature supports direct NDR-family kinase activation on the other side of that duplication. The inherited protein kinase activator row was therefore treated as over-propagated rather than as direct evidence for MOB3A.
