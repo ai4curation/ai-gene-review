@@ -83,7 +83,7 @@ Action policy applied:
   go-ontology#20864 small-GTPase policy. The cached PMID:8618896 record is
   abstract-only and supports a historical p62/SQSTM1 binding lead to
   RASA1/RasGAP and the p56lck SH2 domain, but it does not identify a concrete
-  Ras-controlled downstream process for p62. The row therefore cannot stay on
-  the family-level Ras regulation bucket, and should not be mapped to the
-  endosome organization or selective-autophagy biology that rests on separate
-  SQSTM1 evidence.
+  Ras-controlled downstream process for p62. The row stays unresolved pending
+  the PMC40352 full text or direct Ras-output evidence, and should not be
+  mapped to the endosome organization or selective-autophagy biology that rests
+  on separate SQSTM1 evidence.
