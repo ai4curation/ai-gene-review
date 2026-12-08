@@ -30,14 +30,17 @@
   extracts)" and that "In contrast, the secreted protein fraction contained a
   specific band at approximately 90 kDa."
 - Boisrame et al. named Iff11 as the one C. albicans IFF-family protein not
-  predicted to be C-terminally GPI modified. The PMID:21841123 abstract says
-  that protein localization and surface exposure were monitored by adding a V5
-  tag to all family members, but its positive full-length localization
-  sentence lists beta-1,6-glucan linkage for only Iff3/Iff9, Iff5, Iff6 and
-  Iff8. The exact cell-surface RESULTS sentence checked from the primary full
-  text says that intact-cell immunofluorescence found Iff2/Hyr3, Iff3 (or
-  Iff9), Iff5 and Iff6 exposed on the surface, whereas Iff8 was embedded in
-  glucan.
+  predicted to be C-terminally GPI modified. The PMID:21841123 abstract reports
+  a family-wide V5-localization experiment, names Iff3/Iff9, Iff5, Iff6 and
+  Iff8 as the complete-protein beta-1,6-glucan-linked positives, and says some
+  IFF-family proteins were undetectable. The checked cell-surface result from
+  the Boisrame et al. full text names Iff2/Hyr3, Iff3/Iff9, Iff5 and Iff6 as
+  intact-cell immunofluorescence positives and treats Iff8 as embedded in
+  glucan, but does not report a positive Iff11 surface-localization result.
+  Together with the direct Bates et al. Iff11 secretion data, those results make
+  the two CGD PMID:21841123 IFF11 rows probable family-batch
+  over-propagations rather than row defects that can be confirmed from the
+  abstract alone.
 - A 2026-12-08 QuickGO reference query for CGD annotations to PMID:21841123 in
   C. albicans returned 21 rows: 11 fungal-type cell-wall IDA rows and 10
   cell-surface IDA rows assigned on 2014-06-25 across the HYR/IFF family,
