@@ -4,6 +4,7 @@ import csv
 import os
 from pathlib import Path
 
+import click
 import pytest
 from typer.testing import CliRunner
 
@@ -21,7 +22,8 @@ FIXTURE = Path(__file__).parent / "input" / "annotation_review_sheet"
 GENES = FIXTURE / "genes"
 REVIEW = GENES / "human" / "TESTG" / "TESTG-ai-review.yaml"
 MOUSE_REVIEW = GENES / "mouse" / "TESTG" / "TESTG-ai-review.yaml"
-# Wide enough that rich does not wrap usage-error messages mid-phrase.
+# Wide enough that rich does not wrap usage-error messages mid-phrase; colour
+# codes (FORCE_COLOR in CI) are stripped with click.unstyle where messages are checked.
 WIDE = {"COLUMNS": "400", "TERMINAL_WIDTH": "400"}
 
 
@@ -247,7 +249,7 @@ def test_cli_review_outside_genes_dir(tmp_path):
     args += ["-o", str(tmp_path / "out")]
     result = CliRunner().invoke(app, args, env=WIDE)
     assert result.exit_code == 2  # click's usage-error code, not a traceback
-    assert "reviews outside --genes-dir" in result.output
+    assert "reviews outside --genes-dir" in click.unstyle(result.output)
     assert not (tmp_path / "out.tsv").exists()
 
 
@@ -257,7 +259,7 @@ def test_cli_unknown_gene(tmp_path):
     args += ["-o", str(tmp_path / "out")]
     result = CliRunner().invoke(app, args, env=WIDE)
     assert result.exit_code == 2
-    assert "no review found for human/NOPE" in result.output
+    assert "no review found for human/NOPE" in click.unstyle(result.output)
 
 
 @pytest.mark.integration
