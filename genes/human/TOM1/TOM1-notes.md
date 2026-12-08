@@ -21,4 +21,4 @@ Deep-research generation through the Falcon/Perplexity stack was unavailable in 
 - Generic `GO:0005515` rows were removed as bare protein-binding annotations, including direct Tollip/ZFYVE16 rows and broad BioPlex/OpenCell/map interactions.
 - The Reactome neutrophil-granule membrane rows were left `UNDECIDED`: the cached event pages do not expose TOM1 as a participant.
 - The high-throughput urinary/prostate exosome rows were left `UNDECIDED` because the cached texts do not expose a TOM1 peptide or endogenous localization statement.
-- The PTHR13856 root `GO:0007165` IBA was marked over-annotated for TOM1. The generated TOM1 PAINT lineage places TOM1 outside the signal-transduction seed clade, and the family review asks PAINT to move or remove that root-level assertion.
+- The PTHR13856 root `GO:0007165` IBA was marked over-annotated for TOM1. The generated TOM1 PAINT lineage places TOM1 outside the signal-transduction seed clade, and the family review leaves that root-level assertion unresolved for PAINT curator review.
