@@ -4,25 +4,26 @@
 
 `just deep-research-falcon PLABA YOP1 --fallback perplexity-lite` failed in this
 checkout because the Falcon and Perplexity Lite providers were not available;
-only the `claude_code` provider was listed by the wrapper. I therefore used the
-cached GOA-driven publication files, the Swiss-Prot record, QuickGO context, the
-PANTHER family assignment in UniProt, and the full PMC text only for orientation.
-Because `publications/PMID_27484902.md` and `publications/PMID_32432369.md`
-cached as `full_text_available: false`, the review quotes only their cached
-abstract sections and UniProt's curated record text.
+only the `claude_code` provider was listed by the wrapper. The reviewer-suggested
+`just deep-research PLABA YOP1 --provider perplexity` check failed for the same
+reason. I therefore used the cached GOA-driven publication files, the
+Swiss-Prot record, QuickGO context, and the PANTHER family assignment in
+UniProt.
 
 ## Literature
 
 `PMID:27484902` is the direct biochemical source for the IDA
-`GO:1990809` row. The cached publication file contains no narrative abstract or
-body text, so I used the Swiss-Prot `CC:FUNCTION` and `CC:DOMAIN` summaries to
-record the liposome reconstitution result: purified PbYOP1 induces membrane
-curvature and membrane tubule formation.
+`GO:1990809` row. After refetching from PMC XML, the cached publication file
+contains the full paper and directly reports that purified PbYOP1 bends
+liposomes into membrane tubules in vitro. It also supports the Swiss-Prot
+`CC:DOMAIN` summary that the C-terminus is dispensable for membrane tubule
+formation and the `CC:SUBUNIT` summary that PbYOP1 may oligomerize.
 
 `PMID:32432369` is the P. berghei localization and knockout paper. Its cached
-abstract directly supports the abnormal ER architecture, enlarged digestive
-vacuole, attenuated asexual blood-stage growth, reduced virulence, and
-sporozoite motility/invasion phenotypes. I accepted the ER membrane and ER
+PMID file remains abstract-only after PMC XML/HTML and local full-text-provider
+attempts. The abstract directly supports the abnormal ER architecture, enlarged
+digestive vacuole, attenuated asexual blood-stage growth, reduced virulence,
+and sporozoite motility/invasion phenotypes. I accepted the ER membrane and ER
 tubular-network rows, but treated `GO:0007033 vacuole organization` as an
 over-annotation because the digestive-vacuole defect is downstream of YOP1's
 ER-shaping role rather than a direct vacuole-assembly activity.
