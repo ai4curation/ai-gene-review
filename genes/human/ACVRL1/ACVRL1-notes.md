@@ -149,3 +149,44 @@ the local cache remains abstract-only.
 Source access was assessed per experiment, rather than inferred from a cache's
 full-text flag. Earlier notes and session histories remain available as the
 record of the preceding review.
+
+
+## 2026-12-08 PR review follow-up
+
+This entry supersedes the preceding CK2beta generalization and DNA-replication
+interpretation. The CK2beta interaction remains supported, but the source does
+not establish binding to catalytic CK2alpha or an assembled CK2 holoenzyme.
+The row is marked as over-annotated without proposing a bare protein-binding
+replacement. ALK5 and TGFBR2 are different, catalytic partner contexts, so their
+kinase-binding refinements remain valid [PMID:19592636; PMID:14580334; PMID:8242742].
+QuickGO's regulatory-subunit binding comparators GO:0034237 and GO:0036312 do not
+descend from GO:0019901. This is a term-specific distinction, not a claim that
+ALK1 can never associate with the CK2 holoenzyme.
+
+The HPAEC thymidine-incorporation assay measures a population growth response.
+It supports negative regulation of endothelial proliferation, already present
+in the review, without resolving a replication-specific mechanism. The original
+TAS paper cites this earlier negative response and separately reports positive
+proliferation contexts [PMID:19366699; PMID:20406889].
+
+The verified epidermal-versus-endothelial error now has a WRONG_TERM source
+defect assigned to HGNC_UCL. Its requested deletion preserves the same paper's
+existing negative-migration annotation. The defect is NOT_REPORTED; no upstream
+message was sent [PMID:12453878]. Reference judgments now distinguish partial
+local caches from online figure access, and abstract-only flags are aligned
+with the native cached records. Earlier audit strings are replaced by a single
+current assessment in each reference record.
+
+### ACVRL1 PR #7967 follow-up: evidence and provenance corrections
+
+These findings supersede the earlier overly compressed access notes and the earlier incomplete donor interpretation; previous journal entries remain historical.
+
+The 2026-11-14 CLAUDE.md own-row-evidence ruling was inspected. The current standing user specificity instruction permits independent corroborating evidence and takes precedence. The kinase refinement therefore explicitly separates InterPro domain evidence from UniProt receptor topology and the ALK1 serine-phosphorylation experiment. No TOO_GENERAL decision is introduced.
+
+The raw PTHR23255 PAINT TSV at the reviewed revision lists PTN000583833 GO:0009953 IBD seeds FB:FBgn0003317, ZFIN:ZDB-GENE-021003-1 and ZFIN:ZDB-GENE-990415-9. The per-gene phylogeny uses the two GOA WITH seeds and resolves only the fly. [ZFIN identifies the unresolved seed as acvrl1](https://zfin.org/ZDB-GENE-021003-1), and the third raw seed as acvr1l. The one-branch extract is not a complete absence of support in the ALK1 lineage.
+
+[QuickGO donor verification](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=UniProtKB%3AQ8JFB0&limit=100) on 2026-12-08 found UniProtKB:Q8JFB0, acvrl1, taxon 7955, GO:0048264, IDA/ECO:0000314, acts_upstream_of_or_within, ZFIN, PMID:12050147, annotation date 20061030. The [primary Fig. 7 caption hosted by ZFIN](https://zfin.org/ZDB-FIG-100804-11) describes early injection of activated receptor causing Smad1 phosphorylation, gata2 upregulation and ventralization, with dominant-negative receptor causing dorsalization. The donor assay is real but ectopic; physiological human patterning remains unresolved. The native cache contains only the abstract, so this online caption is supported by reference and location rather than presented as a cached quotation.
+
+PMID:11266516, PMID:21791611 and PMID:18974388 are contextual interaction evidence and return to MEDIUM relevance. PMID:15611116 remains HIGH because its cached abstract explicitly describes ALK1-centered binding identification, domain mapping and signaling inhibition. Relevance and full-text access are separate judgments.
+
+Proliferation is refined to the positive child because PMID:20406889 directly tested that directional response in specified endothelial systems. Migration remains direction-neutral because the source discusses opposite directions across ligand contexts. Both outcomes are non-core. Redundant additional_reference_ids on rows 64 and 108 are removed while their supported_by references remain.
