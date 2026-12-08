@@ -19,9 +19,9 @@ locally cached primary papers instead of writing a synthetic provider file.
   Sialostatin-L and Sialostatin-L2, so this review did not add a single-gene
   tick-feeding process row for B7PKZ1.
 - Kotsyfakis et al. 2008 vaccinated guinea pigs with Sialostatin-L2 and found
-  that the host antibody response neutralized the protease-inhibitor activity
-  and impaired I. scapularis nymph feeding, supporting a natural salivary role
-  for Sialostatin-L2 during attachment.
+  that the host antibody response neutralized this single salivary protein's
+  protease-inhibitor activity and impaired I. scapularis nymph feeding,
+  supporting a natural salivary role for Sialostatin-L2 during attachment.
 - Kotsyfakis et al. 2010 solved the Sialostatin-L2 structure, showed that its
   unusual mature N terminus shapes target specificity, refined its target
   profile to strong papain and cathepsin L inhibition plus weak cathepsin S
@@ -62,16 +62,21 @@ locally cached primary papers instead of writing a synthetic provider file.
 - Marked both cytoplasm rows and both vesicle rows as over-annotated. PAINT
   places all four IBDs at PTN005285938, which is biologically right for the
   activity and extracellular location but too generic for cytoplasm and vesicle.
-  Sialostatin-L2 has host intracellular effects after secretion, but the direct
-  literature does not identify the mature tick protein as a tick-cytoplasm or
-  tick-vesicle resident.
-- Added `GO:0140272` for direct binding to host mouse ANXA2 and a proposed
-  `host annexin A2 binding` child term.
-- Added the broad host innate immune suppression row and three direct
+  `just phylo` confirmed that B7PKZ1 is inside the broad Bilateria seed clade
+  for the cytoplasm row, but the nearest seed is a remote C. elegans ortholog;
+  the vesicle seeds sit in a rat duplication clade 12 steps below the PAINT
+  node, outside Sialostatin-L2's branch. Sialostatin-L2 has host intracellular
+  effects after secretion, but the direct literature does not identify the
+  mature tick protein as a tick-cytoplasm or tick-vesicle resident.
+- Added `GO:0140272` for direct binding to host mouse ANXA2, with target
+  specificity carried in the IPI supporting entity.
+- Added the broad host innate immune suppression row for the independent
+  cathepsin-linked immunomodulatory claim plus three direct
   host-pathway rows: host JAK-STAT cascade suppression for the IFN-beta paper,
   host TLR signaling suppression for the Borrelia/TLR2 paper, and host
   inflammasome signaling suppression for the Anaplasma/ANXA2 papers. No direct
-  pathogen-transmission or blood-feeding row was added because the natural
-  feeding phenotypes were from combined Sialostatin-L/Sialostatin-L2
-  interference or antibody neutralization, and the pathogen growth phenotypes
-  are downstream of host immune modulation.
+  pathogen-transmission row was added because the pathogen growth phenotypes
+  are downstream of host immune modulation. No direct tick-feeding row was
+  added because the reverse-genetic feeding phenotype came from combined
+  Sialostatin-L/Sialostatin-L2 knockdown, and the single-protein neutralization
+  phenotype is captured as evidence for host immune suppression.
