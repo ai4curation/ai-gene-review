@@ -23,11 +23,11 @@ The local PMID:21414038 cache is abstract-only. The Wiley full text shows that
 Bonhomme et al. constructed a homozygous `orf19.7459` deletion strain, CEC298,
 in the SC5314-derived BWP17 auxotrophic background with URA3 restored. The
 paper identifies `orf19.7459` as the *C. albicans* counterpart of
-*S. cerevisiae* RMD9:
+*S. cerevisiae* RMD9 and states:
 
-strong impact on both biofilm and planktonic growth, suggesting that the
-biofilm defect was a consequence of the overall requirement of orf19.7459 for
-growth
+> strong impact on both biofilm and planktonic growth, suggesting that the
+> biofilm defect was a consequence of the overall requirement of orf19.7459 for
+> growth
 
 The Table 1 row for CEC298 reported a biofilm biomass value of 0% relative to
 wild type, but it also scored defective planktonic growth kinetics and
