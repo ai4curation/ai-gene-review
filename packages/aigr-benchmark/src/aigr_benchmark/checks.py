@@ -619,8 +619,11 @@ def opposite_polarity_current(
     """For a NOT target, current-release positive rows on the term or a descendant.
 
     Such rows mean the gold label disagrees with a curated annotation. A WARN
-    when any is experimental, since a predictor answering yes then agrees with
-    an experiment; INFO when all are predictions. None for positive targets.
+    when any row has curated evidence (Annotation.experimental, which also
+    counts author statements and curator inference), since a predictor
+    answering yes then agrees with a curator; the message names the evidence
+    codes so a reader can tell an assay from a statement. INFO when all rows
+    are predictions. None for positive targets.
     """
     if not target.get("negated"):
         return None
@@ -640,7 +643,8 @@ def opposite_polarity_current(
         return result(
             "opposite_polarity_current",
             "WARN",
-            f"NOT target contradicted by {len(experimental)} experimental positive row(s) in the current release",
+            f"NOT target contradicted by {len(experimental)} positive row(s) with curated evidence "
+            f"({', '.join(sorted({a.evidence for a in experimental}))}) in the current release",
             item_id,
             term,
             [row_text(a) for a in experimental],

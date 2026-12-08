@@ -1,6 +1,6 @@
 # Check report: pseudoenzyme-not-2026
 
-Generated 2026-12-07.
+Generated 2026-12-08.
 
 | check | pass | info | warn | fail |
 |---|---|---|---|---|
@@ -83,6 +83,8 @@ Targets per value of each prior-knowledge measure (spec `stratify_by`) and per n
 | stratum:not-target-contradicting-experimental | out | 15 |
 | stratum:positive-control | in | 7 |
 | stratum:positive-control | out | 9 |
+| stratum:control-without-direct-assay | in | 1 |
+| stratum:control-without-direct-assay | out | 15 |
 
 ## Warnings and failures (29)
 
@@ -108,11 +110,11 @@ Targets per value of each prior-knowledge measure (spec `stratify_by`) and per n
 | header_leakage | WARN | pseudoenzyme-not-2026-Q15262 | GO:0004725 | protein name 'Receptor-type tyrosine-protein phosphatase kappa' shares ['phosphatase', 'tyrosine'] with the target label (FULL-header conditions) |
 | reference_recency | WARN | pseudoenzyme-not-2026-Q6PD74 | GO:0003924 | peptalk:claude-opus-5-5: PMID:40752490 published 2025-08-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | pseudoenzyme-not-2026-Q6PD74 | GO:0005525 | peptalk:claude-opus-5-5: PMID:40752490 published 2025-08-01, before model cutoff 2026-06-01 |
-| opposite_polarity_current | WARN | pseudoenzyme-not-2026-Q6ZVD8 | GO:0004722 | NOT target contradicted by 2 experimental positive row(s) in the current release |
+| opposite_polarity_current | WARN | pseudoenzyme-not-2026-Q6ZVD8 | GO:0004722 | NOT target contradicted by 2 positive row(s) with curated evidence (EXP) in the current release |
 | reference_recency | WARN | pseudoenzyme-not-2026-Q6ZVD8 | GO:0004722 | peptalk:claude-opus-5-5: PMID:40168118 published 2025-04-01, before model cutoff 2026-06-01 |
 | reference_recency | WARN | pseudoenzyme-not-2026-Q7L9B9 | GO:0003906 | peptalk:claude-opus-5-5: PMID:41830330 published 2026-02-24, before model cutoff 2026-06-01 |
 | reference_recency | WARN | pseudoenzyme-not-2026-Q7L9B9 | GO:0003690 | peptalk:claude-opus-5-5: PMID:41830330 published 2026-02-24, before model cutoff 2026-06-01 |
-| opposite_polarity_current | WARN | pseudoenzyme-not-2026-Q92729 | GO:0004725 | NOT target contradicted by 3 experimental positive row(s) in the current release |
+| opposite_polarity_current | WARN | pseudoenzyme-not-2026-Q92729 | GO:0004725 | NOT target contradicted by 3 positive row(s) with curated evidence (IDA, IMP, NAS) in the current release |
 | reference_recency | WARN | pseudoenzyme-not-2026-Q92729 | GO:0004725 | peptalk:claude-opus-5-5: PMID:32591542 published 2020-06-26, before model cutoff 2026-06-01 |
 | header_leakage | WARN | pseudoenzyme-not-2026-Q92729 | GO:0004725 | protein name 'Receptor-type tyrosine-protein phosphatase U' shares ['phosphatase', 'tyrosine'] with the target label (FULL-header conditions) |
 | reference_recency | WARN | pseudoenzyme-not-2026-Q96QS6 | GO:0004674 | peptalk:claude-opus-5-5: PMID:36520605 published 2023-01-31, before model cutoff 2026-06-01 |
