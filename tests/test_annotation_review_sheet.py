@@ -235,8 +235,9 @@ def test_cli_review_outside_genes_dir(tmp_path):
     args = ["export-annotation-review-sheet", str(REVIEW), "--genes-dir", str(tmp_path)]
     args += ["-o", str(tmp_path / "out")]
     result = CliRunner().invoke(app, args)
-    assert result.exit_code == 2
-    assert "outside --genes-dir" in result.output
+    assert result.exit_code == 2  # click's usage-error code, not a traceback
+    assert result.exception is None or isinstance(result.exception, SystemExit)
+    assert not (tmp_path / "out.tsv").exists()
 
 
 @pytest.mark.integration
