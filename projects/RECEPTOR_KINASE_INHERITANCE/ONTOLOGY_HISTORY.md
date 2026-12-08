@@ -45,7 +45,7 @@ receptors.
 | 2008-11-22 | GO:0070123 *TGF-beta receptor activity, type III* created under GO:0005024, defined as facilitating ligand binding to the type I and II receptors | QuickGO history |
 | 2011-01-30 | GO:0004714 and GO:0004675 redefined as "combining with a signal and transmitting [it] ... by catalysis of" the kinase reaction | QuickGO history |
 | 2011-08-18 | Ligand-named terms renamed "X-activated receptor activity"; definitions gain "transmitting the signal across the plasma membrane" | QuickGO history |
-| 2012-02-05 | GO:0005024 TGF-beta receptor activity gains the serine/threonine kinase catalysis clause, so its existing child GO:0070123 now contradicts it | QuickGO history |
+| 2012-02-05 | GO:0005024 TGF-beta receptor activity gains the serine/threonine kinase catalysis clause in its own definition. Its child GO:0070123 had inherited that catalysis through GO:0004675 since its creation in 2008; from now on the direct parent's text, which a curator reads, states it too | QuickGO history |
 | 2012-03-24, 2012-04-29 | GO:0005020 SCF and GO:0005011 M-CSF receptor activity gain a tyrosine kinase catalysis clause. Of the other tyrosine-kinase-branch terms, only boss and collagen receptor activity carry one | QuickGO history |
 | 2015-07-11 | GO:0098821 BMP receptor activity created under GO:0004675 | QuickGO history |
 | 2022-03-22 (QuickGO 2022-04-05) | go-ontology 23056: labels revert to "X receptor activity" and definitions become "combining with an X receptor ligand"; the ligand is to be captured with `has_input` | go-ontology 23056 |

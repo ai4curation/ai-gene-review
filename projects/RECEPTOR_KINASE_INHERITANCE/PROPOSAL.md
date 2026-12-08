@@ -13,7 +13,8 @@ they can be reviewed with the rest of the project. The same content is mirrored,
 diagrams, on the
 [companion page for the GO ontology group](https://claude.ai/artifact/Nh53LRfuCneZN9LyEVYKbB).
 Proposals 1 and 2 are narrow and can be decided alone. Proposal 3 is a choice between
-options, and option A has a precondition on the PAINT side, set out below.
+options, and option A has a precondition on the PAINT side, set out below. Proposal 4 is
+a request to InterPro and does not wait on proposal 3.
 
 All "current" stanzas are from the GO release with `data-version: releases/2026-07-26`
 (published 2026-08-05), which was still the release served by the `go.obo` PURL when it
@@ -24,8 +25,9 @@ unmarked lines are unchanged.
 
 GO:0070123 is defined as facilitating ligand binding to the type I and type II
 receptors, which is what betaglycan (TGFBR3) does; betaglycan has no kinase domain. Its
-parent GO:0005024 has been defined by serine/threonine kinase catalysis since 2012.
-GO:0015026 *coreceptor activity* matches the definition and has no catalytic ancestor.
+parent GO:0005024 has been `is_a` GO:0004675 since before GO:0070123 was created in 2008,
+so the type III term has inherited serine/threonine kinase catalysis from the start;
+since 2012 GO:0005024's own definition also names the catalysis. GO:0015026 *coreceptor activity* matches the definition and has no catalytic ancestor.
 The TGF-beta ligand and pathway, which the term would otherwise lose with its parent,
 are kept as relations, the way other ligand-named terms carry them (GO:0005007 has
 `has_part GO:0017134` and `part_of GO:0008543`). The EC broadMatch names a kinase
@@ -84,8 +86,18 @@ kinase class moves.
 ```
 
 The receptor term then says what the protein binds and transduces, and the kinase class
-says what it catalyses. Co-receptor, decoy and pseudokinase rows stop implying
-catalysis, and no such row has to move.
+says what it catalyses. This fixes the pseudokinase case exactly: EPHB6 and EPHA10 bind
+and transduce but do not catalyse, so their ephrin receptor rows can stay and no longer
+contradict their `NOT` *protein kinase activity* rows. It does not fix the decoys,
+co-receptors and secreted proteins (FGFRL1, NRP1, NRP2, PDGFRL, TGFBR3): a reparented
+ligand-named term still says the protein transmits the signal across the plasma
+membrane and is part of the receptor's signaling pathway. Under any option the rule is
+a ligand-named receptor term for proteins that transduce the signal, GO:0015026
+*coreceptor activity* plus a ligand-binding term for proteins that present the ligand to
+a receptor, and a ligand-binding term alone for decoys. That is what proposal 1 does
+for the type III term, and what this repository's reviews already did for FGFRL1 (to GO:0017134 *fibroblast growth factor
+binding*) and for the ligands EFEMP1 and EFNA4 (to GO:0005154 and GO:0046875 receptor
+binding terms).
 
 **Precondition: the kinases must keep their kinase annotation through the release.**
 Reparenting removes the inherited kinase from every protein whose only kinase claim is
@@ -112,9 +124,10 @@ with a PAINT check, not before it:
   the same check; it has not been counted here.
 
 Outside PAINT nothing is lost: every one of the 35 human kinases has a direct GO:0004714
-row by IEA at least, and 26 have a generic kinase term by curated or experimental
-evidence. Reviews that folded generic kinase rows into a ligand-named term need
-revisiting under option A; the
+row by IEA at least, and 26 have a generic kinase term (GO:0004714, GO:0004713,
+GO:0004672, GO:0016301 or GO:0019199) by curated or experimental evidence. Reviews that
+folded generic kinase rows into a ligand-named term, or marked them TOO_GENERAL because
+the ligand-named term entails them (FLT4), need revisiting under option A; the
 [affected annotations page](AFFECTED_ANNOTATIONS.md) lists them.
 
 ### Option B: put catalysis into every definition
@@ -128,8 +141,10 @@ revisiting under option A; the
 ```
 
 This makes the existing closure visible to a curator reading the definition. The
-co-receptor, decoy and pseudokinase rows then have to move off these terms, and nothing
-ligand-specific is left for them.
+pseudokinase rows then have to move off these terms as well, leaving them only a
+ligand-binding term and a generic receptor term. The co-receptor and decoy rows belong
+on GO:0015026 plus a ligand-binding term, or a ligand-binding term alone, under either
+option.
 
 ### Option C: obsolete the ligand-named terms
 
@@ -141,8 +156,15 @@ needs the largest migration of the three and removes the ligand from simple GAF 
 
 ## Proposal 4: the InterPro2GO mapping of IPR014648 Neuropilin to GO:0005021
 
-Under option A the mapping is right and should stay. Under option B, or if nothing
-changes, it asserts receptor tyrosine kinase activity on every neuropilin and should be
-removed or remapped (to GO:0015026 *coreceptor activity* or GO:0038085 *vascular
-endothelial growth factor binding*). It has not been filed with InterPro, because the fix
-depends on proposal 3.
+While GO:0005021 is under GO:0004714, the mapping asserts receptor tyrosine kinase
+activity on every neuropilin, which has a short cytoplasmic tail with no kinase domain.
+Option A would remove that kinase claim, the most serious error, but not the rest:
+GO:0005021 would still be defined as "combining with a VEGF receptor ligand and
+transmitting the signal across the plasma membrane", with `has_part` ligand binding and
+`part_of` the VEGF receptor signaling pathway, so every neuropilin would still be
+annotated as a transducer of the VEGF signal. Neuropilins bind VEGF and present it to
+the VEGF receptor kinases; whether they also transduce a VEGF signal through their own
+cytoplasmic tail is disputed, and a family-wide mapping should not assert it. The
+mapping should be removed or repointed under every outcome of proposal 3, to GO:0015026
+*coreceptor activity* and/or GO:0038085 *vascular endothelial growth factor binding*.
+Not yet filed with InterPro.
