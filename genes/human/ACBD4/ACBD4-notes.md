@@ -19,20 +19,22 @@ non-header rows.
 The native UniProt record curates medium- and long-chain acyl-CoA ester binding.
 The 2023 ACBD4/ACBD5 study provides direct purified-protein competition binding
 evidence: C16-CoA competes bound radiolabeled C18:1-CoA from ACBD4 similarly to
-unlabeled C18:1-CoA, whereas ACBD5 shows a stronger C24 preference. The review
-therefore accepts both native GO:0000062 rows, but it does not claim ACBD4 has
-the same very-long-chain preference as ACBD5.
+unlabeled C18:1-CoA, whereas ACBD5, but not ACBD4, shows a stronger C24
+preference. The review therefore accepts both native GO:0000062 rows, but it
+does not claim ACBD4 has the same very-long-chain preference as ACBD5.
 
 Cellular ACBD4 evidence is centered at the peroxisomal membrane. The cached
 full text states that ACBD4 and ACBD5 are C-terminally tail-anchored peroxisomal
-membrane proteins with cytosol-facing ACB domains. ACBD4 binds VAPB through an
-FFAT motif, recombinant ACBD4 and VAPB bind directly in vitro, and ACBD4 plus
-VAPB overexpression increases peroxisome-ER contacts by EM. The same paper is
-careful about the asymmetry between ACBD4 and ACBD5: loss of ACBD4 does not
-reduce basal peroxisome-ER contacts in HEK293 cells, while ACBD5 loss does.
-ACBD4 is therefore given a NEW peroxisome-ER tether MF as a supported capacity,
-but its core function describes it as a less dominant or conditional tether
-relative to ACBD5.
+membrane proteins with cytosol-facing ACB domains, but this is an author
+statement from prior localization work rather than a localization experiment
+repeated in the 2023 paper. ACBD4 binds VAPB through an FFAT motif, recombinant
+ACBD4 and VAPB bind directly in vitro, and ACBD4 plus VAPB overexpression
+increases peroxisome-ER contacts by EM. The same paper is careful about the
+asymmetry between ACBD4 and ACBD5: loss of ACBD4 does not reduce basal
+peroxisome-ER contacts in HEK293 cells, while ACBD5 loss does. ACBD4 is
+therefore given a NEW peroxisome-ER tether MF as a supported capacity, but its
+core function describes it as a less dominant or conditional tether relative to
+ACBD5.
 
 The fatty-acid-metabolism BP row is retained because ACBD4 loss or overexpression
 alters very-long-chain fatty-acid beta-oxidation at the peroxisome-ER interface.

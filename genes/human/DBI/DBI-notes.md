@@ -48,5 +48,15 @@ this review. They are left UNDECIDED, not removed.
 PMID:3020548 reports that recombinant human DBI recapitulates the ligand
 displacement behavior of natural DBI at the
 beta-carboline/benzodiazepine-recognition site of the GABA(A) receptor. The
-GO:0030156 TAS row is retained as a non-core molecular function because the
-PTHR23310 family review is centered on acyl-CoA binding and lipid metabolism.
+GO:0030156 TAS row is retained as a non-core molecular function. A 2025 native
+human alpha1-containing GABA(A) receptor cryo-EM/MS study did not detect DBI by
+mass spectrometry in the receptor preparations and argued that small-molecule
+endozepines are unlikely to bind the observed densities at meaningful
+physiological concentrations.
+
+On 2026-12-08, deep research was retried for DBI, ACBD4 and ACBD7 with
+`just deep-research human <GENE> --provider perplexity`, but this environment
+still reported only the `claude_code` provider as available. The exosome rows
+therefore remain limited to what can be verified in the cached proteomics
+records, and the review no longer states that DBI has no known extracellular or
+exosome biology.

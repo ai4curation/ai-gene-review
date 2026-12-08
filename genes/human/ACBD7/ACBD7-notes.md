@@ -19,6 +19,14 @@ the native IBA and IEA GO:0000062 rows and the broad GO:0006631 PAINT row. No
 ACBD7-specific downstream pathway is inferred, because the family evidence only
 establishes a soluble acyl-CoA-binding carrier role.
 
+After the first AI review, PMID:26880548 was fetched and checked to resolve a
+mouse ACBD7 lead. In mouse hypothalamus, Acbd7 is expressed and translated in
+some arcuate-nucleus neurons, and the ACBD7 isoform can be processed into the
+bioactive peptide nonadecaneuropeptide. The paper reports that icv NDN suppresses
+food intake through an endozepine GPCR and the melanocortin system, but the data
+are mouse-specific and peptide-specific, so they motivate a human suggested
+question rather than a new human biological-process row.
+
 PMID:32296183 is HuRI, a systematic human binary interactome map. The native
 GOA has one row for the MESD Y2H hit and one row for the TEPSIN hit; both are
 removed because GO:0005515 is an uninformative bare protein-binding term and
