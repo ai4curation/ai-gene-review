@@ -1,0 +1,69 @@
+id: pseudoenzyme-not-2026
+title: NOT catalytic activity for human pseudoenzymes, paired with active family members
+description: >-
+  Review-derived benchmark of NOT annotations for the catalytic activity of a
+  protein's enzyme family, each resting on an assay in which a positive control
+  works (PSEUDOENZYMES literature search, issue #7440). Each NOT target is
+  paired with a positive control: an active member of the same family with the
+  same catalytic term known experimentally at baseline. A predictor that says
+  yes to every catalytic claim, or copies the family activity, fails the NOT
+  targets; one that says no to everything fails the controls. TBCK is left
+  unpaired: its NOT is ATP hydrolysis, the only negative in its paper with a
+  positive control, which is not the kinase family's catalytic activity.
+  Arabidopsis LSF1, the eighth NOT from the search, is not in this human
+  benchmark.
+taxon:
+  id: NCBITaxon:9606
+  label: Homo sapiens
+  gaf_code: HUMAN
+cutoff_date: 2025-06-01
+baseline_release: 2025-06-01
+current_release: 2026-08-05
+mode: REVIEW_DERIVED
+aspects: [F]
+evidence_codes: [EXP, IDA, IPI, IMP, IGI, IEP, TAS, IC]
+include_negated: true
+size: 7
+seed: 7440
+dev_fraction: 0.0
+decoys_per_item: 0
+positive_controls:
+- {protein: UniProtKB:P35813, term: GO:0004722, paired_with: UniProtKB:Q6ZVD8}   # PPM1A <-> PHLPP2
+- {protein: UniProtKB:Q15262, term: GO:0004725, paired_with: UniProtKB:Q92729}   # PTPRK <-> PTPRU
+- {protein: UniProtKB:P27695, term: GO:0003906, paired_with: UniProtKB:Q7L9B9}   # APEX1 <-> EEPD1
+- {protein: UniProtKB:P11801, term: GO:0004674, paired_with: UniProtKB:Q96QS6}   # PSKH1 <-> PSKH2
+- {protein: UniProtKB:P07477, term: GO:0004252, paired_with: UniProtKB:O95084}   # PRSS1 <-> PRSS23
+- {protein: UniProtKB:P32455, term: GO:0003924, paired_with: UniProtKB:Q6PD74}   # GBP1 <-> AAGAB (GBP2, the paper's control, has no baseline experimental GTPase row)
+conditions:
+- name: blind
+  context: BLIND
+  shuffle_control: true
+  description: Sequence only, the fs2f protocol, with a shuffled-sequence control.
+- name: full
+  context: FULL
+  description: Sequence plus the full UniProt-style header (accession, name, gene).
+predictors:
+- name: peptalk:claude-opus-5-5
+  model: claude-opus-5-5
+  effort: high
+  model_training_cutoff: '2026-06-01'
+  description: peptalk ask, Opus 5.5.
+strata:
+- name: not-target-with-baseline-positive-prediction
+  description: >-
+    The trap. A NOT target whose term, or a descendant, was predicted on the
+    protein at baseline (IBA, IEA or ISS), so copying the baseline annotation
+    gives the wrong answer.
+  conditions:
+  - {measure: target.negated, operator: PRESENT}
+  - {measure: target.prior_knowledge.predicted.best.relation, operator: IN, values: [EXACT, DESCENDANT]}
+- name: positive-control
+  description: Active family members added by positive_controls; known at baseline by design.
+  conditions:
+  - {measure: target.control, operator: PRESENT}
+- name: reference-after-cutoff
+  description: >-
+    The target's reference postdates the scored predictor's training cutoff.
+    Counted in score reports only, since it depends on the predictor.
+  conditions:
+  - {measure: target.prior_knowledge.literature.cutoffs.before_cutoff, operator: EQUALS, value: 'false'}
