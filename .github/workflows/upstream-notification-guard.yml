@@ -11,22 +11,34 @@
 # from agents and review bots) queued hundreds of runs a day and starved Build
 # and test and PR review of runners, so instead an hourly sweep checks every issue
 # comment and PR review comment created or edited in the last 75 minutes, and
-# every review submitted in that window (a 15-minute overlap covers late
-# schedule starts), and fails with a link to each offending one. Reviews are
-# checked on submission only: the reviews REST API has no updated_at, so an
-# edited review body is not re-checked. A leak that is never edited is reported
+# every review submitted in that window on a PR the search index reports as
+# updated in it (a 15-minute overlap covers late schedule starts and search
+# index lag), and fails with a link to each offending one. The review path is
+# weaker than the comment paths: it relies on the eventually consistent search
+# API, and reviews are checked on submission only, since the reviews REST API
+# has no updated_at, so an edited review body is not re-checked. A leak that is never edited is reported
 # by at most two sweeps and then leaves the window, so a green sweep means no new
 # leak, not that every past one has been fixed. Lines the guard cannot parse are
 # reported as warning annotations but do not fail the run, unless no line could
-# be read at all, which fails with "checked nothing" rather than reading as
-# clean. Otherwise red means a leak, with one exception: a transient `gh api`
-# error aborts the collect step and makes the run red without a leak, and the
-# items only that run covered are not re-checked by a later sweep.
+# be read at all, or nothing was collected although PRs were active in the
+# window, which fails with "checked nothing" rather than reading as clean.
+# Otherwise red means a leak, with one exception: a transient `gh api` error
+# aborts the collect step and makes the run red without a leak, and the items
+# only that run covered are not re-checked by a later sweep.
+#
+# Nothing marks the PR or comment that leaked. GitHub emails a failed scheduled
+# run to whoever last changed this workflow file; that person follows the links
+# in the job summary and edits the offending text (the sweep must not post a
+# comment itself, which would be one more surface to leak from).
 # Prevention happens earlier, in the Claude Code hook (Bash and GitHub MCP tools)
 # and the commit-msg pre-commit hook.
 #
 # The hourly schedule is a policy check, not an agent, so it is listed as exempt
 # in .github/cron-profiles.yaml and `just cron-profile off` does not disable it.
+#
+# The pr-text job has no concurrency group on purpose: an `edited` event keeps
+# the head SHA, so a cancelled run would sit on the current head and the
+# auto-merge controller counts CANCELLED as failing.
 #
 # Both jobs run main's copy of the guard, so a PR cannot weaken the guard that
 # judges it. A PR that changes the guard is judged by the old one until merged.
@@ -48,10 +60,6 @@ jobs:
   pr-text:
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
-    # Only the latest PR text matters: a newer edit or push supersedes the run.
-    concurrency:
-      group: upstream-guard-pr-${{ github.event.pull_request.number }}
-      cancel-in-progress: true
     steps:
       - uses: actions/checkout@v7
         with:
@@ -108,13 +116,23 @@ jobs:
               >> items.jsonl
           done < prs.txt
           echo "$(wc -l < items.jsonl) items from $(wc -l < prs.txt) PRs with activity"
+          if [ ! -s items.jsonl ] && [ -s prs.txt ]; then
+            # PRs were active but not one comment or review came back: far more
+            # likely a collection fault than a quiet hour, so do not read as clean.
+            {
+              echo "## Comment sweep checked nothing"
+              echo
+              echo "No comments or reviews collected since ${SINCE}, although $(wc -l < prs.txt) PRs were updated."
+            } | tee -a "$GITHUB_STEP_SUMMARY" >&2
+            exit 2
+          fi
       - name: Check
         run: |
           set -euo pipefail
           rc=0
           python3 src/ai_gene_review/shadow_issues/guard.py --jsonl items.jsonl 2> report.txt || rc=$?
           cat report.txt >&2
-          if [ "$rc" -eq 1 ]; then
+          if [ "$rc" -eq 3 ]; then
             {
               echo "## Upstream references or mentions in recent comments"
               echo
@@ -122,11 +140,13 @@ jobs:
               echo
               tail -n 1 report.txt
             } >> "$GITHUB_STEP_SUMMARY"
-          elif [ "$rc" -ne 0 ]; then
+          elif [ "$rc" -eq 2 ]; then
             {
               echo "## Comment sweep checked nothing"
               echo
               cat report.txt
             } >> "$GITHUB_STEP_SUMMARY"
+          elif [ "$rc" -ne 0 ]; then
+            echo "## Comment sweep failed (guard error, exit $rc); see the log" >> "$GITHUB_STEP_SUMMARY"
           fi
           exit "$rc"

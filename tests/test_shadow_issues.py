@@ -283,7 +283,7 @@ def test_guard_script_keeps_markdown_headings_but_drops_commit_comments(tmp_path
         subprocess.run(
             [sys.executable, str(GUARD), str(body)], capture_output=True
         ).returncode
-        == 1
+        == 3
     )
     message = tmp_path / "COMMIT_EDITMSG"
     message.write_text("Title\n# geneontology/go-annotation#1 (git template comment)\n")
@@ -316,7 +316,7 @@ def test_guard_script_jsonl_reports_each_offending_url(tmp_path):
         capture_output=True,
         text=True,
     )
-    assert run.returncode == 1
+    assert run.returncode == 3
     reported = [line.split(": ")[0] for line in run.stderr.splitlines()[:-1]]
     assert reported == ["https://example.org/c2", "https://example.org/c4"]
     # Only url and kind are reported, never the offending text itself.
@@ -392,8 +392,11 @@ def test_comment_sweep_workflow_matches_guard_jsonl_contract():
     )
     assert f"ITEM='{item_shape}'" in scripts
     assert f"shadow_issues/guard.py {guard.JSONL_FLAG} items.jsonl" in scripts
-    assert '[ "$rc" -eq 1 ]' in scripts  # only EXIT_HAZARD is reported as a leak
-    assert guard.EXIT_HAZARD == 1
+    # Only EXIT_HAZARD is reported as a leak, and only EXIT_NOTHING_CHECKED as a
+    # broken collection; anything else (a crash) is neither.
+    assert f'[ "$rc" -eq {guard.EXIT_HAZARD} ]' in scripts
+    assert f'[ "$rc" -eq {guard.EXIT_NOTHING_CHECKED} ]' in scripts
+    assert 1 not in (guard.EXIT_HAZARD, guard.EXIT_NOTHING_CHECKED)
 
 
 @pytest.mark.parametrize(

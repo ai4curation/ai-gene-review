@@ -140,8 +140,10 @@ ITEM_URL_KEY = "url"
 ITEM_BODY_KEY = "body"
 
 # Exit codes: hazards found, or a --jsonl file whose every item was unreadable
-# (a broken collection, which must not read as clean or as a leak).
-EXIT_HAZARD = 1
+# (a broken collection, which must not read as clean or as a leak). Neither is 1,
+# which is what an unhandled Python exception exits with, so a crash is never
+# reported as a leak.
+EXIT_HAZARD = 3
 EXIT_NOTHING_CHECKED = 2
 
 
@@ -209,7 +211,7 @@ def find_hazards_in_items(lines: Iterable[str]) -> ItemCheck:
 
 
 def main(argv: list[str]) -> int:
-    """Check each named file; exit 1 on any hazard (2: a ``--jsonl`` file unread).
+    """Check each named file; exit 3 on any hazard (2: a ``--jsonl`` file unread).
 
     With ``--commit-msg`` the files are git commit messages, whose ``#`` lines are
     template comments; otherwise (PR bodies, where ``#`` starts a heading) every

@@ -6,7 +6,6 @@ parses as the YAML 1.1 boolean ``True``, which a naive re-dump corrupts. These
 tests pin the three cases that matters: replace, remove, and re-insert.
 """
 
-
 import pytest
 import yaml
 
