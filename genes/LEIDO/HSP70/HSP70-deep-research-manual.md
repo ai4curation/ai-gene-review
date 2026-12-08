@@ -12,7 +12,7 @@ The MAPK1/foldosome paper checked during this pass identifies an HSP70 band by t
 
 ## Family and zero-IBA assessment
 
-Reviewed UniProtKB accession P17804 is a 653-aa full-length Hsp70-family protein. Its UniProt record carries InterPro signatures for the ATPase nucleotide-binding domain, the Hsp70 peptide-binding superfamily and the broad Hsp70 family, and places the protein in PANTHER family PTHR19375.
+Reviewed UniProtKB accession P17804 is a 653-aa full-length Hsp70-family protein. Its UniProt record carries InterPro signatures for the ATPase nucleotide-binding domain, the Hsp70 peptide-binding superfamily and the broad Hsp70 family, and places the protein in PANTHER family PTHR19375. The UniProt feature table records a 1..653 full-length chain with no signal-peptide or transit-peptide feature; the terminal formatted SQ line is `LESVCNPIMT KMYQSMGGAG GGMPGGMPDM SGMSGGAGPA GGASSGPKVE EVD`, which encodes the C-terminal `GGASSGPKVEEVD` tail.
 
 The cached PTHR19375 PAINT slice contains positive IBD rows at ancestral node PTN000452648 for `GO:0016887` ATP hydrolysis activity and `GO:0044183` protein folding chaperone. The same slice has no loss row for either term; its only current IRD rows are a fungal pruning of `GO:0042026` protein refolding and a separate mitochondrial-location pruning. This supports the two seeded InterPro ATPase-family rows and a single missing protein-folding-chaperone row. The broader `GO:0042026` protein refolding biological process was not added for L. donovani HSP70 because even the family review treats that PAINT root as needing pruning in specialized Hsp70 branches, and no direct P17804 paper establishes refolding of a denatured substrate.
 
