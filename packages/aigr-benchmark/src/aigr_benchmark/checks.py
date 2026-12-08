@@ -439,6 +439,30 @@ def present_in_current(
     )
 
 
+def control_novelty(ctx: Context, protein: str, term: str, item_id: str) -> Result:
+    """Novelty for a positive control: it must be known at baseline, the inverse of a target.
+
+    A control flag on a target that is new at baseline is a FAIL, so the flag
+    cannot be used to silence the novelty check.
+    """
+    known = novelty(ctx, protein, term, False, item_id)["status"] == "FAIL"
+    if known:
+        return result(
+            "novelty",
+            "INFO",
+            "positive control: known at baseline with experimental evidence, as required",
+            item_id,
+            term,
+        )
+    return result(
+        "novelty",
+        "FAIL",
+        "marked as a positive control but not known at baseline with experimental evidence",
+        item_id,
+        term,
+    )
+
+
 def date_window(ctx: Context, target: dict, item_id: str) -> Result | None:
     """GAF date on or after the cutoff (informational, since GO re-stamps dates)."""
     gaf_date = target.get("gaf_date")
@@ -446,6 +470,14 @@ def date_window(ctx: Context, target: dict, item_id: str) -> Result | None:
         return None
     cutoff = ctx.cutoff.replace("-", "")
     term = target["term"]["id"]
+    if target.get("control"):
+        return result(
+            "date_window",
+            "INFO",
+            f"positive control: GAF date {gaf_date}, in the baseline release by design",
+            item_id,
+            term,
+        )
     if gaf_date >= cutoff:
         return result(
             "date_window",
@@ -542,14 +574,22 @@ def reference_recency(
 ) -> list[Result]:
     """Was the target's earliest supporting reference published after each predictor's training cutoff?
 
+    A positive control is meant to be known, so its result is INFO whichever
+    side of the cutoff its reference falls; the message still reports the date.
+
     >>> t = {"term": {"id": "GO:1"}, "reference": "PMID:1", "reference_date": "2025-09-01"}
     >>> [r["status"] for r in reference_recency(t, [{"name": "peptalk:m", "model_training_cutoff": "2026-06-01"}], "x")]
     ['WARN']
     >>> [r["status"] for r in reference_recency(t, [{"name": "interproscan"}], "x")]
     ['INFO']
+    >>> c = dict(t, control=True)
+    >>> r = reference_recency(c, [{"name": "peptalk:m", "model_training_cutoff": "2025-01-01"}], "x")[0]
+    >>> r["status"], r["message"]
+    ('INFO', 'peptalk:m: positive control; PMID:1 published 2025-09-01, after model cutoff 2025-01-01')
     """
     term = target["term"]["id"]
     published = target.get("reference_date")
+    control = bool(target.get("control"))
     out = []
     for predictor in predictors:
         cutoff = predictor.get("model_training_cutoff")
@@ -560,36 +600,59 @@ def reference_recency(
                 if not cutoff
                 else f"publication date of {target['reference']}"
             )
-            out.append(
-                result(
-                    "reference_recency",
-                    "INFO",
-                    f"{name}: {missing} unknown",
-                    item_id,
-                    term,
-                )
-            )
+            status, message = "INFO", f"{missing} unknown"
         elif published > cutoff:
-            out.append(
-                result(
-                    "reference_recency",
-                    "PASS",
-                    f"{name}: {target['reference']} published {published}, after model cutoff {cutoff}",
-                    item_id,
-                    term,
-                )
-            )
+            status = "PASS"
+            message = f"{target['reference']} published {published}, after model cutoff {cutoff}"
         else:
-            out.append(
-                result(
-                    "reference_recency",
-                    "WARN",
-                    f"{name}: {target['reference']} published {published}, before model cutoff {cutoff}",
-                    item_id,
-                    term,
-                )
-            )
+            status = "WARN"
+            message = f"{target['reference']} published {published}, before model cutoff {cutoff}"
+        if control:
+            status, message = "INFO", f"positive control; {message}"
+        out.append(result("reference_recency", status, f"{name}: {message}", item_id, term))
     return out
+
+
+def opposite_polarity_current(
+    ctx: Context, protein: str, target: dict, item_id: str
+) -> Result | None:
+    """For a NOT target, current-release positive rows on the term or a descendant.
+
+    Such rows mean the gold label disagrees with a curated annotation. A WARN
+    when any is experimental, since a predictor answering yes then agrees with
+    an experiment; INFO when all are predictions. None for positive targets.
+    """
+    if not target.get("negated"):
+        return None
+    term = target["term"]["id"]
+    rows = sorted(
+        (
+            a
+            for a in ctx.current.get(protein, [])
+            if not a.negated and ctx.implies(a.term, term)
+        ),
+        key=lambda a: (not a.experimental, a.term, a.reference, a.evidence),
+    )
+    if not rows:
+        return None
+    experimental = [a for a in rows if a.experimental]
+    if experimental:
+        return result(
+            "opposite_polarity_current",
+            "WARN",
+            f"NOT target contradicted by {len(experimental)} experimental positive row(s) in the current release",
+            item_id,
+            term,
+            [row_text(a) for a in experimental],
+        )
+    return result(
+        "opposite_polarity_current",
+        "INFO",
+        f"NOT target has {len(rows)} predicted positive row(s) in the current release",
+        item_id,
+        term,
+        [row_text(a) for a in rows[:3]],
+    )
 
 
 def decoy_check(ctx: Context, protein: str, decoy: dict, item_id: str) -> Result:
@@ -900,10 +963,15 @@ def stats(benchmark: dict, ic: InformationContent) -> tuple[dict, list[Result]]:
     }
     findings = []
     spec = benchmark["spec"]
-    if len(items) < spec["size"]:
+    drawn = [
+        i for i in items if not all(t.get("control") for t in i["target_annotations"])
+    ]
+    if len(drawn) < spec["size"]:
         findings.append(
             result(
-                "balance", "WARN", f"{len(items)} items drawn, {spec['size']} requested"
+                "balance",
+                "WARN",
+                f"{len(drawn)} items drawn (not counting control-only items), {spec['size']} requested",
             )
         )
     for aspect in spec.get("aspects") or ["F", "P", "C"]:
@@ -987,13 +1055,17 @@ def run_checks(
         for target in item["target_annotations"]:
             term = target["term"]["id"]
             negated = bool(target.get("negated"))
-            results.append(novelty(ctx, protein, term, negated, item_id))
+            if target.get("control"):
+                results.append(control_novelty(ctx, protein, term, item_id))
+            else:
+                results.append(novelty(ctx, protein, term, negated, item_id))
             results.append(present_in_current(ctx, protein, target, item_id))
             results += [
                 r
                 for r in (
                     date_window(ctx, target, item_id),
                     review_agreement(target, item_id),
+                    opposite_polarity_current(ctx, protein, target, item_id),
                 )
                 if r
             ]

@@ -484,11 +484,55 @@ def parse_sortpubdate(value: str) -> str | None:
     return value[:10].replace("/", "-") if value else None
 
 
+def parse_epubdate(value: str) -> str | None:
+    """ISO date from PubMed's epubdate ("2026 Aug 3"); a missing day or month is the first.
+
+    >>> parse_epubdate("2026 Aug 3")
+    '2026-08-03'
+    >>> parse_epubdate("2026 Aug")
+    '2026-08-01'
+    >>> parse_epubdate("") is None
+    True
+    """
+    import re
+
+    months = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
+    m = re.fullmatch(r"(\d{4})(?: ([A-Z][a-z]{2})(?: (\d{1,2}))?)?", value.strip())
+    if not m or (m[2] and m[2] not in months):
+        return None
+    month = months.index(m[2]) + 1 if m[2] else 1
+    return f"{m[1]}-{month:02d}-{int(m[3] or 1):02d}"
+
+
+def earliest_pubdate(summary: dict) -> str | None:
+    """The earlier of sortpubdate and epubdate from one PubMed esummary record.
+
+    sortpubdate follows the issue date, which for an article published online
+    ahead of print can lie months after it became readable, even in the future.
+
+    >>> earliest_pubdate({"sortpubdate": "2027/01/01 00:00", "epubdate": "2026 Aug 3"})
+    '2026-08-03'
+    >>> earliest_pubdate({"sortpubdate": "1996/10/01 00:00", "epubdate": ""})
+    '1996-10-01'
+    >>> earliest_pubdate({}) is None
+    True
+    """
+    found = [
+        d
+        for d in (
+            parse_sortpubdate(summary.get("sortpubdate", "")),
+            parse_epubdate(summary.get("epubdate", "")),
+        )
+        if d
+    ]
+    return min(found) if found else None
+
+
 def pubmed_dates(pmids: Iterable[str], cache: Path) -> dict[str, str]:
-    """PubMed publication dates (sortpubdate) for bare PMIDs, cached in one JSON file."""
+    """PubMed publication dates for bare PMIDs (earliest_pubdate), cached in one JSON file."""
     import json
 
-    path = cache / "pubmed-dates.json"
+    path = cache / "pubmed-earliest-dates.json"
     known: dict[str, str | None] = json.loads(path.read_text()) if path.exists() else {}
     missing = sorted(set(pmids) - set(known))
     for start in range(0, len(missing), 200):
@@ -506,9 +550,7 @@ def pubmed_dates(pmids: Iterable[str], cache: Path) -> dict[str, str]:
         response.raise_for_status()
         payload = response.json()["result"]
         for pmid in chunk:
-            known[pmid] = parse_sortpubdate(
-                (payload.get(pmid) or {}).get("sortpubdate", "")
-            )
+            known[pmid] = earliest_pubdate(payload.get(pmid) or {})
     if missing:
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(known, indent=0, sort_keys=True))
