@@ -9,6 +9,8 @@ for t in terms:
         try:
             d = json.load(urllib.request.urlopen(urllib.request.Request(f"https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/{t}/history", headers={"Accept": "application/json"}), timeout=60)); break
         except Exception: time.sleep(2 ** a)
+    else:
+        sys.exit(f"failed to fetch history for {t}")
     r = d["results"][0]; allh[t] = r
 json.dump(allh, open("go_history.json", "w"))  # written to the working directory
 cats = collections.Counter(h["category"] for r in allh.values() for h in r.get("history", []))

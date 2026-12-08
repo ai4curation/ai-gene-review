@@ -1,4 +1,4 @@
-"""Stream an OBO file and keep [Term] stanzas whose id is in the given set."""
+"""Stream an OBO file and keep the stanzas ([Term] or [Typedef]) whose id is in the given comma-separated set."""
 import sys
 ids = set(sys.argv[1].split(","))
 keep, buf, out = False, [], []

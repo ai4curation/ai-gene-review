@@ -24,7 +24,10 @@ receptors.
 - **Archived GO releases** from `release.geneontology.org`: go-basic or
   gene_ontology.obo for 2004-03-01 through 2026-08-05, and the full `go.obo` for
   2021-02-01, 2022-03-22, 2024-09-08 and 2025-10-10, compared stanza by stanza. The
-  current-state checks used the PURL `go.obo` (data-version releases/2026-07-26).
+  current-state checks used the PURL `go.obo` (data-version releases/2026-07-26,
+  published in the 2026-08-05 release). Re-checked on 2026-12-07: the PURL still served
+  that file, unchanged, so it was the current release on the date recorded as
+  `ontology_state_verified`.
 - **The go-ontology tracker**: the term-tracker items on the affected terms
   (go-ontology 23056, 28520, 30980, 28176), go-ontology 28340 and 5829, read in full
   from the public issue pages, plus web searches for earlier discussion of
