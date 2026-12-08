@@ -53,6 +53,8 @@ def _is_shallow(repo_root: Path) -> bool:
         cwd=repo_root,
         capture_output=True,
         text=True,
+        encoding="utf-8",
+        errors="replace",
         check=True,
     ).stdout.strip()
     return out == "true"
@@ -65,11 +67,13 @@ def shallow_boundary(repo_root: Path) -> list[str]:
         cwd=repo_root,
         capture_output=True,
         text=True,
+        encoding="utf-8",
+        errors="replace",
         check=True,
     ).stdout.strip()
     shallow = (repo_root / path) if not Path(path).is_absolute() else Path(path)
     return (
-        shallow.read_text().split()
+        shallow.read_text(encoding="utf-8").split()
         if _is_shallow(repo_root) and shallow.exists()
         else []
     )
@@ -103,6 +107,8 @@ def commits_naming_issues(
         cwd=repo_root,
         capture_output=True,
         text=True,
+        encoding="utf-8",
+        errors="replace",
         check=True,
     ).stdout
     found: dict[int, list[dict[str, Any]]] = defaultdict(list)
