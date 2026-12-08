@@ -310,6 +310,10 @@ def test_queue_for(tmp_path, triage, shadow, state, ratings, expected):
         ("see https://github.com/ai4curation/ai-gene-review/pull/1", []),
         (f"thanks {AT}ValWood", ["mention"]),
         (f"cc {AT}cmungall", []),
+        # Our own GitHub App handles cannot notify an upstream curator.
+        (f"{AT}ai4c-agent please re-review", []),
+        (f"{AT}ai4c-reviewer approved", []),
+        (f"{AT}ai4c-agentx please", ["mention"]),
         (f"`{AT}decorator` and ```\n{AT}code\n```", []),
         ("Co-Authored-By: Claude <noreply@anthropic.com>", []),
     ],
@@ -325,7 +329,7 @@ def test_guard_script_keeps_markdown_headings_but_drops_commit_comments(tmp_path
         subprocess.run(
             [sys.executable, str(GUARD), str(body)], capture_output=True
         ).returncode
-        == 1
+        == 3
     )
     message = tmp_path / "COMMIT_EDITMSG"
     message.write_text("Title\n# geneontology/go-annotation#1 (git template comment)\n")
@@ -333,6 +337,112 @@ def test_guard_script_keeps_markdown_headings_but_drops_commit_comments(tmp_path
         [sys.executable, str(GUARD), "--commit-msg", str(message)], capture_output=True
     )
     assert run.returncode == 0
+
+
+def test_guard_script_jsonl_reports_each_offending_url(tmp_path):
+    """The scheduled comment sweep feeds the guard one posted item per line."""
+    items = tmp_path / "items.jsonl"
+    items.write_text(
+        "\n".join(
+            json.dumps(item)
+            for item in [
+                {"url": "https://example.org/c1", "body": "ok, see #12"},
+                {"url": "https://example.org/c2", "body": f"thanks {AT}ValWood"},
+                {"url": "https://example.org/c3", "body": None},
+                {
+                    "url": "https://example.org/c4",
+                    "body": "geneontology/go-annotation#1",
+                },
+            ]
+        )
+        + "\n"
+    )
+    run = subprocess.run(
+        [sys.executable, str(GUARD), "--jsonl", str(items)],
+        capture_output=True,
+        text=True,
+    )
+    assert run.returncode == 3
+    reported = [line.split(": ")[0] for line in run.stderr.splitlines()[:-1]]
+    assert reported == ["https://example.org/c2", "https://example.org/c4"]
+    # Only url and kind are reported, never the offending text itself.
+    assert "go-annotation#" not in run.stderr
+    assert "ValWood" not in run.stderr
+    clean = tmp_path / "clean.jsonl"
+    clean.write_text(json.dumps({"url": "u", "body": "fine"}) + "\n")
+    assert (
+        subprocess.run(
+            [sys.executable, str(GUARD), "--jsonl", str(clean)], capture_output=True
+        ).returncode
+        == 0
+    )
+
+
+def test_guard_script_jsonl_skips_malformed_lines_without_failing(tmp_path):
+    """A collection fault is reported but does not turn the sweep red."""
+    items = tmp_path / "items.jsonl"
+    items.write_text(
+        "not json\n"
+        + json.dumps({"body": "no url here"})
+        + "\n"
+        + json.dumps({"url": "https://example.org/ok", "body": "fine"})
+        + "\n"
+    )
+    run = subprocess.run(
+        [sys.executable, str(GUARD), "--jsonl", str(items)],
+        capture_output=True,
+        text=True,
+    )
+    assert run.returncode == 0
+    assert "skipped line 1: not valid JSON" in run.stdout
+    assert "skipped line 2: no url" in run.stdout
+    assert run.stdout.startswith("::warning::")
+
+
+@pytest.mark.parametrize(
+    "content,returncode",
+    [
+        ("", 0),  # a quiet hour: nothing posted, nothing to check
+        ("\n", 0),
+        ("not json\n" + json.dumps({"html_url": "u", "body": "x"}) + "\n", 2),
+    ],
+)
+def test_guard_script_jsonl_fails_when_nothing_could_be_checked(
+    tmp_path, content, returncode
+):
+    """A collection whose every item is unreadable must not read as clean."""
+    items = tmp_path / "items.jsonl"
+    items.write_text(content)
+    run = subprocess.run(
+        [sys.executable, str(GUARD), "--jsonl", str(items)],
+        capture_output=True,
+        text=True,
+    )
+    assert run.returncode == returncode
+    if returncode:
+        assert "nothing was checked" in run.stderr
+
+
+def test_comment_sweep_workflow_matches_guard_jsonl_contract():
+    """The sweep's jq item shape and flag must match what guard.py reads."""
+    from ai_gene_review.shadow_issues import guard
+
+    workflow = yaml.safe_load(
+        (REPO_ROOT / ".github/workflows/upstream-notification-guard.yml").read_text()
+    )
+    steps = workflow["jobs"]["comment-sweep"]["steps"]
+    scripts = "\n".join(step.get("run", "") for step in steps)
+    item_shape = (
+        f'{{{guard.ITEM_URL_KEY}: .html_url, {guard.ITEM_BODY_KEY}: (.body // "")}}'
+        " | tojson"
+    )
+    assert f"ITEM='{item_shape}'" in scripts
+    assert f"shadow_issues/guard.py {guard.JSONL_FLAG} items.jsonl" in scripts
+    # Only EXIT_HAZARD is reported as a leak, and only EXIT_NOTHING_CHECKED as a
+    # broken collection; anything else (a crash) is neither.
+    assert f'[ "$rc" -eq {guard.EXIT_HAZARD} ]' in scripts
+    assert f'[ "$rc" -eq {guard.EXIT_NOTHING_CHECKED} ]' in scripts
+    assert 1 not in (guard.EXIT_HAZARD, guard.EXIT_NOTHING_CHECKED)
 
 
 @pytest.mark.parametrize(

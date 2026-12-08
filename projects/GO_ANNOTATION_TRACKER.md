@@ -169,8 +169,12 @@ Enforcement, all built on `src/ai_gene_review/shadow_issues/guard.py`:
   or body file contains a hazard;
 - a `commit-msg` pre-commit hook (`pre-commit install --hook-type commit-msg`);
 - the `upstream-notification-guard` workflow checks PR titles, bodies and commit
-  messages. It cannot undo a cross-reference GitHub has already made, but it
-  stops the squash commit from repeating it on main;
+  messages on every PR event. It cannot undo a cross-reference GitHub has already
+  made, but it stops the squash commit from repeating it on main. An hourly sweep
+  in the same workflow checks issue comments, PR review comments and reviews from
+  the last 75 minutes and fails with a link to each leak (reviews are checked on
+  submission only). Mentions of `cmungall` and of our own GitHub Apps
+  (`ai4c-agent`, `ai4c-reviewer`) are allowed;
 - `just check-upstream-refs FILE` checks a body before you use it.
 
 ## Status

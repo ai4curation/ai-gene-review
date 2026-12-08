@@ -18,6 +18,10 @@ a git ``commit-msg`` hook or a Claude Code hook without the project environment:
 
     python3 src/ai_gene_review/shadow_issues/guard.py MESSAGE_FILE [...]
 
+The scheduled comment sweep passes ``--jsonl``: each line of the file is a JSON
+object with the posted text in ``body`` and a link to it in ``url``, and every
+hazard is reported against that link (see :func:`find_hazards_in_items`).
+
 >>> find_notification_hazards("Fixes #12 in this repo")
 []
 >>> [h.kind for h in find_notification_hazards("See geneontology/go-annotation#6606")]
@@ -38,13 +42,18 @@ a git ``commit-msg`` hook or a Claude Code hook without the project environment:
 
 from __future__ import annotations
 
+import json
 import re
 import sys
+from collections.abc import Iterable
 from dataclasses import dataclass
 from pathlib import Path
 
 OWN_REPO = "ai4curation/ai-gene-review"
-ALLOWED_HANDLES = frozenset({"cmungall"})
+# Our own GitHub App handles cannot notify an upstream curator, and the mention
+# responder in .github/workflows/ai.yml only fires on the prose form.
+OWN_APP_HANDLES = frozenset({"ai4c-agent", "ai4c-reviewer"})
+ALLOWED_HANDLES = frozenset({"cmungall"}) | OWN_APP_HANDLES
 
 _FENCED_CODE = re.compile(r"```.*?(```|\Z)", re.DOTALL)
 _INLINE_CODE = re.compile(r"`[^`\n]*`")
@@ -123,17 +132,117 @@ def strip_git_comments(text: str) -> str:
     return "\n".join(line for line in text.splitlines() if not line.startswith("#"))
 
 
+# The ``--jsonl`` contract with the comment sweep in
+# .github/workflows/upstream-notification-guard.yml, which builds each line with
+# jq; tests/test_shadow_issues.py checks the workflow against these names.
+JSONL_FLAG = "--jsonl"
+ITEM_URL_KEY = "url"
+ITEM_BODY_KEY = "body"
+
+# Exit codes: hazards found, or a --jsonl file whose every item was unreadable
+# (a broken collection, which must not read as clean or as a leak). Neither is 1,
+# which is what an unhandled Python exception exits with, so a crash is never
+# reported as a leak.
+EXIT_HAZARD = 3
+EXIT_NOTHING_CHECKED = 2
+
+
+@dataclass(frozen=True)
+class ItemCheck:
+    """Result of checking JSON-lines items: hazards by url, and lines not checked."""
+
+    hazards: list[tuple[str, Hazard]]
+    skipped: list[str]
+    checked: int
+
+    @property
+    def nothing_checked(self) -> bool:
+        """True when there were items but none could be read.
+
+        >>> ItemCheck([], ["line 1: no url"], 0).nothing_checked
+        True
+        >>> ItemCheck([], [], 0).nothing_checked
+        False
+        """
+        return bool(self.skipped) and self.checked == 0
+
+
+def find_hazards_in_items(lines: Iterable[str]) -> ItemCheck:
+    """Check JSON-lines items (``{"url": ..., "body": ...}``); pair hazards with urls.
+
+    Blank lines are skipped silently and a missing or null ``body`` counts as empty
+    text. A line that is not a JSON object with a ``url`` is not checked; it is
+    reported in ``skipped`` so that a collection fault never reads as a leak.
+
+    >>> lines = [
+    ...     '{"url": "u1", "body": "fine"}',
+    ...     '',
+    ...     '{"url": "u2", "body": "see geneontology/go-annotation#1"}',
+    ...     '{"url": "u3", "body": null}',
+    ...     'not json',
+    ...     '{"body": "no url"}',
+    ... ]
+    >>> result = find_hazards_in_items(lines)
+    >>> [(url, h.kind) for url, h in result.hazards]
+    [('u2', 'shorthand_reference')]
+    >>> result.skipped
+    ['line 5: not valid JSON', 'line 6: no url']
+    >>> result.checked
+    3
+    """
+    hazards: list[tuple[str, Hazard]] = []
+    skipped: list[str] = []
+    checked = 0
+    for number, line in enumerate(lines, start=1):
+        if not line.strip():
+            continue
+        try:
+            item = json.loads(line)
+        except json.JSONDecodeError:
+            skipped.append(f"line {number}: not valid JSON")
+            continue
+        if not isinstance(item, dict) or not item.get(ITEM_URL_KEY):
+            skipped.append(f"line {number}: no {ITEM_URL_KEY}")
+            continue
+        checked += 1
+        for hazard in find_notification_hazards(item.get(ITEM_BODY_KEY) or ""):
+            hazards.append((item[ITEM_URL_KEY], hazard))
+    return ItemCheck(hazards, skipped, checked)
+
+
 def main(argv: list[str]) -> int:
-    """Check each named file; exit 1 on any hazard.
+    """Check each named file; exit 3 on any hazard (2: a ``--jsonl`` file unread).
 
     With ``--commit-msg`` the files are git commit messages, whose ``#`` lines are
     template comments; otherwise (PR bodies, where ``#`` starts a heading) every
-    line is checked.
+    line is checked. With ``--jsonl`` each file holds one posted item per line
+    (see :func:`find_hazards_in_items`); hazards are reported by item url and kind
+    only, so the offending text is not repeated. Each skipped line is reported as a
+    GitHub Actions ``::warning`` annotation without failing the check, but a file
+    whose every item was skipped exits 2: a collection that checked nothing must
+    not read as clean.
     """
     commit_msg = "--commit-msg" in argv
+    jsonl = JSONL_FLAG in argv
     found = False
-    for name in (a for a in argv if a != "--commit-msg"):
+    nothing_checked = False
+    for name in (a for a in argv if a not in ("--commit-msg", JSONL_FLAG)):
         text = Path(name).read_text(encoding="utf-8")
+        if jsonl:
+            result = find_hazards_in_items(text.splitlines())
+            for reason in result.skipped:
+                print(f"::warning::{name}: skipped {reason}")
+            if result.nothing_checked:
+                nothing_checked = True
+                print(
+                    f"{name}: none of {len(result.skipped)} items could be read; "
+                    "the collection is broken, so nothing was checked.",
+                    file=sys.stderr,
+                )
+            for url, hazard in result.hazards:
+                found = True
+                print(f"{url}: {hazard.kind}", file=sys.stderr)
+            continue
         if commit_msg:
             text = strip_git_comments(text)
         for hazard in find_notification_hazards(text):
@@ -143,10 +252,12 @@ def main(argv: list[str]) -> int:
         print(
             "Upstream references or @mentions would notify curators. Refer to an "
             "upstream issue by its folder (issues/<tracker>/<number>) instead, and "
-            "mention no one but @cmungall.",
+            "mention no one but @cmungall or our own GitHub Apps.",
             file=sys.stderr,
         )
-    return 1 if found else 0
+    if found:
+        return EXIT_HAZARD
+    return EXIT_NOTHING_CHECKED if nothing_checked else 0
 
 
 if __name__ == "__main__":
