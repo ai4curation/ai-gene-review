@@ -1697,11 +1697,12 @@ def worklist(runs: Path = RUNS) -> dict[str, Any]:
     list the file under ``references``, with the reason the entry could not be added, and
     every applied row whose sentence a merge kept under a text main had changed: there
     main's text and the re-read's sentence stand in one reason, and a count would not say
-    in which rows.
+    in which rows. A kept row with a reader's note is in both lists, and
+    ``kept_with_note`` counts those rows.
     """
     groups: dict[str, list[dict[str, Any]]] = {"adjudicate": [], "not_read": [], "applied_with_note": []}
     kept_rows: list[dict[str, Any]] = []
-    standing = disputed = moved = 0
+    standing = disputed = moved = kept_noted = 0
     main_text: Counter[str] = Counter()
     unlisted: dict[str, str] = {}
     for path in sorted(runs.glob("*.yaml")):
@@ -1721,6 +1722,7 @@ def worklist(runs: Path = RUNS) -> dict[str, Any]:
                 if found != "agrees":
                     named[f"main_text_{found}"] = True
                 kept_rows.append(named)
+                kept_noted += bool(row.get("note"))
             group = outcome if outcome in ("adjudicate", "not_read") else "applied_with_note" if row.get("note") else ""
             if not group:
                 continue
@@ -1775,8 +1777,9 @@ def worklist(runs: Path = RUNS) -> dict[str, Any]:
             "kept_over_main_change counts applied rows whose review row "
             "main changed after the reading and whose sentence and quotes a merge kept under main's new text; "
             "each records changed_on_main and main_text_read in the same way, and the list of that name "
-            "names each of them (one with a reader's note is under applied_with_note as well). "
-            "main_text_unread counts rows "
+            "names every one of them. A kept row on which the reader also left a note is under "
+            "applied_with_note as well, with the same two fields, so those rows are in the file twice; "
+            "kept_with_note counts them. main_text_unread counts rows "
             "given up, or kept, without that reading and is 0 when a merge is pushed. tree_file_not_listed "
             "names each review that quotes "
             "its tree file in an applied row and does not list the file under references, with the reason "
@@ -1788,6 +1791,7 @@ def worklist(runs: Path = RUNS) -> dict[str, Any]:
             "contradiction_disputed": disputed,
             "needs_new_reading": moved,
             "kept_over_main_change": len(kept_rows),
+            "kept_with_note": kept_noted,
             "main_text_unread": main_text["unread"],
             "main_text_silent": main_text["silent"],
             "main_text_contradicted": main_text["contradicted"],

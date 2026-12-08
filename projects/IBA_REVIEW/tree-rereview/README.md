@@ -28,11 +28,11 @@ are read against the family's node listing (`<PTHR>-tree-nodes.yaml`) in the sam
 with two additions from the release tree: where each seed sits, and how many leaves of
 each subfamily the review names as affected lie below the node.
 
-## Status (2026-12-05)
+## Status (2026-12-08)
 
 | | Batches | Rows read | Applied | Left for adjudication |
 |---|---:|---:|---:|---:|
-| Gene reviews, candidate genes (`g001` to `g012`) | 12 of 73 | 278 | 216 | 60, and 2 not read |
+| Gene reviews, candidate genes (`g001` to `g012`) | 12 of 73 | 278 | 215 | 61, and 2 not read |
 | Gene reviews, pilot of the corrected rules (`g013`, `g014`) | 2 of 73 | 47 | 41 | 6 |
 | Gene reviews, the rest (`g015` to `g073`) | 0 of 59 | 0 | | |
 | Family reviews (`f001` to `f018`) | 18 of 18 | 386 | 307, three of them by hand | 79 |
@@ -41,9 +41,9 @@ each subfamily the review names as affected lie below the node.
 [tree-evidence.md](../tree-evidence.md#the-re-read). What is left for a curator is in
 [`needs-curator.yaml`](needs-curator.yaml).
 
-The re-read landed on main on 2026-12-01. Main has since changed six of its applied rows,
-which is why the applied family rows are five fewer than on that day (see "A row main
-changed after it was read", below).
+The re-read landed on main on 2026-12-01. Main has since changed eight of its applied
+rows, which is why the applied rows are six fewer than on that day: five family rows and
+one gene row (see "A row main changed after it was read", below).
 
 The 59 unread gene batches hold 1,349 rows in 918 genes that are still overruled. Since
 the plans were made, reviews merged on main have added 575 overruled IBA rows in 374
@@ -145,15 +145,15 @@ is left for a curator, with the reason in the run record:
     text, it goes back under main's text word for word, with its quotes, through the
     script's editor. The row stays `applied`. Its record says what main changed
     (`changed_on_main`) and what the reading found (`main_text_read`); `vouch` writes
-    both and renews the row's digest (below). 17 rows today.
+    both and renews the row's digest (below). 18 rows today.
   - **Given up.** Where main's text now says the same itself, or the sentence no longer
     describes the row, the row stays main's. So does a row main has split into two
     assessments or given another verdict: the script's edit has to reach exactly one
     row, and a reading was of one verdict. The work list marks it `needs_new_reading`
-    (66 today): its `action`, `tree_reading` and `note` describe the review as it was
+    (67 today): its `action`, `tree_reading` and `note` describe the review as it was
     read and may no longer describe the committed one. A row that was already waiting
     for a curator when main rewrote it gets the same mark: its record keeps why it was
-    left (`outcome_detail`) and says what main changed. Five of the 66 are of this kind.
+    left (`outcome_detail`) and says what main changed. Five of the 67 are of this kind.
   - **A sentence is never reworded at a merge.** New wording is a new reading. It is
     made by hand, checked against the tree file and recorded in `correction`.
 
@@ -182,10 +182,13 @@ is left for a curator, with the reason in the run record:
   the same agent, wrote new sentences into three PTHR11822 rows that main had split or
   given another verdict; `check` named them, and they are main's rows again. The rule
   holds after the re-read has landed as well, for the next round on this branch: by
-  2026-12-05 main had changed six applied rows. Its audit of bacterial L-carnitine
+  2026-12-08 main had changed eight applied rows. Its audit of bacterial L-carnitine
   catabolism gave four PTHR47737 assessments and one of PTHR31793 the verdict
-  `UNRESOLVED` and rewrote their reasons, and those five were given up; in human
-  HSD17B12 it completed a truncated UniProt quote, and that row is vouched for again.
+  `UNRESOLVED` and rewrote their reasons, and its ligand project changed human POMC
+  `GO:0001664` to `MODIFY`; those six were given up. In human HSD17B12 and in PTHR42940
+  it completed a truncated UniProt quote, and those two rows are vouched for again. It
+  also changed the quotes of a row given up earlier (ANOGA PGRPS1), whose text was read
+  again.
 - **Every applied row is vouched for.** The record of an applied row carries a digest of
   the review row as the edit left it (`row_digest`): the verdict, the reason and the
   other fields a reading depends on (the summary, failure modes and source notes of a
@@ -199,7 +202,7 @@ is left for a curator, with the reason in the run record:
   anyone, that changes such a row makes `check` name the row until it has been read
   again and vouched for. The digest says that the row has not changed since it was
   vouched for; the comparison of texts says that what was vouched for is what was read.
-  Of the 564 applied rows, 550 hold their recorded text word for word and the other
+  Of the 563 applied rows, 549 hold their recorded text word for word and the other
   14 are excused by a `correction`. 23 applied rows carry a correction in all;
   9 of them hold their recorded text as well.
 - **The test suite holds that only while the re-read is in flight.** The script names
@@ -277,8 +280,10 @@ horizontal-transfer node between it and the gene is never a one-to-one ortholog.
   `needs_new_reading`, with what a reading of main's present text against the tree file
   found (`main_text_read`). `kept_over_main_change` names each applied row whose sentence a
   merge kept under a text main had changed, with what main changed and what the reading of
-  main's text found. `tree_file_not_listed` names each review that quotes its tree file
-  in an applied row and does not list the file under `references`, because it has no
+  main's text found. A kept row with a reader's note is under `applied_with_note` as well,
+  and `kept_with_note` counts those rows. `tree_file_not_listed` names each review that
+  quotes its tree file in an applied row and does not list the file under `references`,
+  because it has no
   `references` list the script could add to (five family reviews today). A curator adds
   the list; the script does not create one.
 - `workflows/`: the instructions the reading and verifying agents work from, as workflow

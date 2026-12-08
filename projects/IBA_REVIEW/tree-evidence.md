@@ -76,8 +76,11 @@ at a tree and left only prose was not counted.
   can therefore hold a gene whose review has stopped overruling its IBA row in the
   meantime (human SOD1, since 2026-11-22), and a listing that its family review has
   stopped quoting, because the rows that quoted it were given up to main at a merge
-  (PTHR11822, since 2026-11-29; that review still disputes four placements). Such a file
-  is still correct; the set is rebuilt as a whole with the regeneration for PANTHER 20.0.
+  (PTHR11822, since 2026-11-29). Such a file is still correct; the set is rebuilt as a
+  whole with the regeneration for PANTHER 20.0. What a curator would act on in PTHR11822
+  is the review: it still disputes four placements (three `NEEDS_PRUNING`, one
+  `WRONG_NODE`), none of them quotes the listing any more, and the family validator's
+  tree-evidence check reports each as `UNRESOLVED`.
 
 The file format, the numbering rules and the limits are in
 [docs/phylo.md](https://github.com/ai4curation/ai-gene-review/blob/main/docs/phylo.md).
@@ -284,7 +287,7 @@ then edited by script. The method, the plans and a record of every row are in
 
 | | Rows read | Applied | Left for adjudication |
 |---|---:|---:|---:|
-| Gene reviews: the 12 batches that hold every candidate gene | 278 | 216 | 60, and 2 not read |
+| Gene reviews: the 12 batches that hold every candidate gene | 278 | 215 | 61, and 2 not read |
 | Gene reviews: two further batches, as a pilot of the corrected rules | 47 | 41 | 6 |
 | Family reviews: every disputed node assessment without a tree listing | 386 | 307, three of them by hand | 79 |
 
@@ -293,19 +296,22 @@ what the tree shows. The script changed no verdict. 57 rows that had been applie
 changed on main before this work was merged with it, and were given up (26 at the first
 merge, 2 at the second, 1 at the fourth, 1 at the sixth, 17 at the eighth, 3 at the
 ninth, 4 at the eleventh, 3 at the thirteenth); 56 of them are counted here as left for
-adjudication. Five more were given up on 2026-12-05, after the work had landed: main's
-audit of bacterial L-carnitine catabolism gave four PTHR47737 assessments and one of
-PTHR31793 the verdict `UNRESOLVED` and rewrote their reasons. The
-other of the 57, a PTHR11525 assessment given up at the ninth merge, got its tree fact back by
-hand: main's text treats two terms alike that the tree files tell apart (spo9 is itself a
-seed of FPP biosynthesis at the family root and no seed of the FPPS activity there).
-Seventeen more rows that main changed keep the re-read's sentence, under main's new text:
+adjudication. The other, a PTHR11525 assessment given up at the ninth merge, got its tree
+fact back by hand: main's text treats two terms alike that the tree files tell apart
+(spo9 is itself a seed of FPP biosynthesis at the family root and no seed of the FPPS
+activity there). Six more rows were given up after the work had landed, and are counted
+as left for adjudication too: on 2026-12-05 four PTHR47737 assessments and one of
+PTHR31793, which main's audit of bacterial L-carnitine catabolism had given the verdict
+`UNRESOLVED`, and on 2026-12-08 human POMC `GO:0001664`, which main's ligand project had
+changed to `MODIFY`.
+Eighteen more rows that main changed keep the re-read's sentence, under main's new text:
 five from the tenth merge, which another agent made, seven from the eleventh, two from
-the twelfth, two from the thirteenth, and human HSD17B12, where main completed a
-truncated UniProt quote after the work had landed. In most of them main had named the node for a
-PAINT loss, and the node is the clade the sentence counts. Main's present text of every one of these rows, and of
+the twelfth, two from the thirteenth, and two after the work had landed (human HSD17B12
+and PTHR42940, in each of which main completed a truncated UniProt quote). In most of
+the others main had named the node for a PAINT loss, and the node is the clade the
+sentence counts. Main's present text of every one of these rows, and of
 5 rows main rewrote while they waited for a curator, has been read against the tree
-file: the 17 kept rows agree with it; of the 66 that are main's, 63 state nothing that
+file: the 18 kept rows agree with it; of the 67 that are main's, 64 state nothing that
 bears on their verdict and that the tree file contradicts, and leave out no fact against
 it, and 3 gene rows do not say that the gene is itself the only seed of its node
 ([the rule](tree-rereview/README.md#what-the-script-will-not-do)). Sixteen of the
@@ -366,7 +372,7 @@ whole. A contradiction whose drafted correction the verifier faulted is counted 
 (`contradiction_disputed`, 12 today, below).
 
 What the re-read leaves for a curator is in
-[`needs-curator.yaml`](tree-rereview/needs-curator.yaml): the rows below, and the 330
+[`needs-curator.yaml`](tree-rereview/needs-curator.yaml): the rows below, and the 329
 applied rows on which the reader left a note, often about a verdict or failure mode that
 no longer fits.
 
@@ -415,15 +421,15 @@ Three things follow.
   More than half of the disputed node assessments make a placement argument that the tree
   bears out.
 
-145 rows are left for adjudication, each with its reason in the run records: 37 where the
+146 rows are left for adjudication, each with its reason in the run records: 37 where the
 verifier did not accept the reading or its correction (among them 1 verdict the reader
 found unsupported and 2 kept rows under a PAINT loss), 26 family rows whose node or term
 is not in the listing (all read as `CANNOT_TELL`; the run records give them as "a row
 that must be verified was not checked by the verifier", since the verifier was not asked
-about a reading with nothing to check), 66 rows that changed on main after they were
+about a reading with nothing to check), 67 rows that changed on main after they were
 read, 11 kept rows under a PAINT loss, and 5 verdicts or assessments the tree does not
-support. Two gene rows were not read: the reader returned no entry for them. Of the 66
-rows that changed on main, 61 had been applied and were not re-applied, and 5 were
+support. Two gene rows were not read: the reader returned no entry for them. Of the 67
+rows that changed on main, 62 had been applied and were not re-applied, and 5 were
 already waiting for a curator when main rewrote them. All are marked `needs_new_reading`
 in `needs-curator.yaml`: what their entries say describes the review as it was read, and
 `main_text_read` says what main's present text was found to do with the tree file.
