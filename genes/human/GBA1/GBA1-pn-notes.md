@@ -100,3 +100,23 @@
 ## Note
 
 This file is generated from the current PROTEOSTASIS phase-1 dossier and local gene-review artifacts. Edit the source review, PN mapping, or dossier rather than this generated note when correcting the underlying curation.
+
+## 2026-12-08 correction: no ALR proposed term in the GBA1 review
+
+The consistency paragraphs above say the review's `proposed_new_terms` "includes
+'autophagic lysosome reformation' (parent GO:0007040) ... plus 'lysosomal
+glucosylceramide catabolic process' (parent GO:0006680)". That is wrong: the review has
+no `proposed_new_terms` at all. It raises autophagic lysosome reformation (ALR) only as a
+suggested question, and its GO:0007040 lysosome organization row says "No new
+reformation-specific term is asserted."
+
+That is the right call, so the review was not changed. The ALR evidence for GBA1
+(PMID:27378698) shows that loss of GCase activity impairs ALR: phospho-S6K is reduced,
+Rab7 accumulates, and recombinant GCase rescues both. In the paper's own words this
+"suggest[s]" ALR is compromised, and it does not show that GCase does any step of
+lysosome regeneration such as tubulation or proto-lysosome budding. Under the
+participation rule in CLAUDE.md this is necessity evidence, which would not justify
+annotating GBA1 to an ALR term even once one exists. The term request is already made,
+under the same name and parent, by the ALR machinery reviews (AP5M1, ZFYVE26, SPG11,
+PIP5K1B), which is where it belongs. The "lysosomal glucosylceramide catabolic process"
+proposal described above is not in the review either.
