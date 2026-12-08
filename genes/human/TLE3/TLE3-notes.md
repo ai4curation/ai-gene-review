@@ -9,3 +9,5 @@ TLE3 also has a direct adipocyte transcriptional coregulator role. PMID:21459326
 Generic interactome IPI rows were not kept as bare `GO:0005515`. The TBX18 paper cited in the TLE3 record supports a DNA-binding transcription-factor interaction; the CHERP/CSTF2/KRTAP15-1 screen rows do not establish a specific evolved TLE3 molecular activity.
 
 As with other full-length TLEs, Reactome correctly places TLE3 in Wnt promoter regulatory complexes but several GOA rows overstate the exact subnuclear compartment as `nucleoplasm`. The review accepts nucleus and chromatin while not accepting unsupported nucleoplasm specificity.
+
+Manual HPA subcellular lookup on 2026-12-08: the Human Protein Atlas TLE3 subcellular page reported `Localized to the Nucleoplasm (supported)`, summarized `Mainly localized to the nucleoplasm. In addition localized to the cytosol`, and listed antibody HPA054116 staining as `Nucleoplasm` in A-431, HeLa and U2OS cells.

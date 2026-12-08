@@ -7,3 +7,5 @@ TLE2 is a full-length Groucho/TLE family corepressor. PTHR10814 `PTN000850324` p
 The single DDB1 IPI is a generic cullin-DDB1 WD40 interactome row and is not a useful molecular-function annotation for a transcriptional corepressor. The pooled tear-fluid HDA extracellular-region row is inconsistent with the nuclear Wnt/TCF corepressor biology and has no secreted or extracellular TLE2 function in the primary literature checked here.
 
 The Reactome Wnt rows are mechanistically relevant to TLE2 as a TCF/LEF corepressor, but the cached event summaries talk about promoter-bound TCF/LEF and nuclear Wnt complexes rather than directly measuring nucleoplasm. The HPA nuclear-body row was kept as a non-core location unless a stronger exact compartment claim appears later.
+
+Manual HPA subcellular lookup on 2026-12-08: the Human Protein Atlas TLE2 subcellular page listed antibody HPA049103 staining as `Nuclear bodies` in MCF-7 and RT-4 cells and `Nucleoplasm` plus `Focal adhesion sites` in U2OS cells.
