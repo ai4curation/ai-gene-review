@@ -28,3 +28,26 @@ PTHR23255 contains BMP, activin/nodal, AMH and TGF-beta receptor branches. The s
 - The cached PMID:19506109 abstract verifies defective ALK2 L343P kinase/BMP reporter activity and abnormal atrioventricular canal formation, but did not by itself verify the more specific mitral-valve, endocardial-cushion, septum, or dorsal-identity rows; those were left `UNDECIDED`.
 
 - PMID:26333933 established the FOP-specific ACVR1 R206H activin-A gain of response: wild-type ACVR1 is normally antagonized by activin A in BMP6 signaling, whereas the R206H mutant signals through SMAD1/5 in response to activin A and drives heterotopic ossification in the knock-in mouse model.
+
+## ClinGen follow-up, 2026-12-08
+
+This follow-up reviews all 106 existing annotation contexts from the merged PTHR23255 review (PR #7239). Native GO identifiers, evidence codes, reference identifiers, supporting entities, qualifiers and the NOT flag are preserved. No new annotation is proposed. The two overlapping core-function descriptions are consolidated around the BMP receptor kinase mechanism.
+
+The current binding decisions supersede the earlier blanket removal of generic protein binding. Under the ClinGen project's standing instruction, supported generic interactions are non-core; ACVR1/BMPR1A heterodimerization (PMID:18436533) and EPHA6 association (PMID:31483918, constitutively active ALK2 in glioma cells) support specific replacements. Three unresolved interaction assays remain UNDECIDED. Binding to a kinase is not over-annotation merely because the term is broad.
+
+### Ligand and signaling scope
+
+- [PMID:32235336](https://pubmed.ncbi.nlm.nih.gov/32235336/), full text section 3.5 and Discussion: endogenous wild-type ALK2 mediates activin-dependent SMAD1/5 signaling in selected cell models. [PMID:26735394](https://pubmed.ncbi.nlm.nih.gov/26735394/) adds hepatocyte activin-B evidence. These qualify a blanket claim that activins signal through ACVR1 only in FOP mutants. [PMID:26333933](https://pubmed.ncbi.nlm.nih.gov/26333933/) still establishes the pathological R206H activin-A response driving heterotopic ossification.
+- [PMID:29376829](https://pubmed.ncbi.nlm.nih.gov/29376829/), full text Results/Fig. 3 and Discussion: TGFBR1 activates ACVR1 through phosphorylation after TGF-beta stimulation. This supports pathway participation. GO:0005025's live QuickGO definition requires association with a TGF-beta/type-II-receptor complex; that exact activity, and direct TGF-beta binding, remain unresolved. The term is not a generic TGF-beta-superfamily label.
+- [PMID:26598555](https://pubmed.ncbi.nlm.nih.gov/26598555/), full text Fig. 3F-H: ALK2 associates with c-Src and contributes to BMP6-dependent signaling in endothelial cells. [PMID:19736306](https://pubmed.ncbi.nlm.nih.gov/19736306/) distinguishes endoglin-dependent pro-migratory effects from SMAD-mediated inhibitory effects. These are contextual outcomes.
+- [PMID:38588481](https://pubmed.ncbi.nlm.nih.gov/38588481/), full text: hepatocyte Alk2 contributes to HJV-hepcidin signaling and systemic iron balance. This does not settle the more specific intracellular iron-homeostasis annotation supported by the sparse cached record for PMID:31800957.
+
+### Ortholog evidence and unresolved assays
+
+Live QuickGO mouse P37172 annotations trace the cardiac transfers to [PMID:16140292](https://pmc.ncbi.nlm.nih.gov/articles/PMC1361261/). Primary full-text Results/Figs. 1-5 support cushion formation, fusion, septal and valve development, endothelial transformation and downstream transcription. The published endothelial knockout result leaves outflow septation intact, but the Discussion contrasts neural-crest deletion defects in [PMID:15226263](https://pubmed.ncbi.nlm.nih.gov/15226263/). The transferred NOT row therefore stays UNDECIDED with its flag intact and its lineage limitation explicit.
+
+[PMID:10704880](https://pubmed.ncbi.nlm.nih.gov/10704880/) explicitly reports apical ActR-I localization in developing mouse epithelia. The inflammation donor [PMID:12151307](https://pubmed.ncbi.nlm.nih.gov/12151307/) provides expression-based evidence, leaving participation uncertain. The exact cardiac and dorsal-polarity assays in PMID:19506109 and the original binding assays in PMID:8242742/PMID:12054694 remain incompletely accessible. A title foregrounding another receptor or species is not proof of curation error.
+
+The cached PMID:16140292 record is abstract-only; its primary full text was inspected separately online. Full-text-specific decisions use reference-only support with figure locations above, and do not claim cached quote verification. Newly added references were fetched with the native publication helper. Existing publication caches and provider outputs were not edited.
+
+Falcon research failed authentication; its Perplexity-lite fallback failed with insufficient quota. No provider report was produced or synthesized under a provider filename. This dated section records the manual primary-source follow-up. The shared retained runtime was reused without installation; direct cache/validation helpers use project code from this registered checkout.
