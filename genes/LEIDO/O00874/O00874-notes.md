@@ -36,3 +36,19 @@
   local `PTHR45861-paint.tsv`. The review therefore cites O00874's own
   Swiss-Prot PANTHER cross-reference and the seeded TreeGrafter node, but does
   not name a PAINT IBD node.
+
+## 2026-12-08
+
+- Followed up on the first AI review by replacing the manual zero-IBA quote on
+  `GO:0003682` with the row-local UniProt PANTHER subfamily cross-reference;
+  adding the same family support to the origin-binding, alpha-primase-complex
+  and mitotic-initiation TreeGrafter rows; demoting single-stranded DNA binding
+  to non-core because it is subordinate to DNA-directed DNA polymerase activity;
+  and demoting leading- and lagging-strand elongation to non-core because
+  alpha-primase contributes short primer-extension tracts rather than the
+  processive elongation later carried out by downstream polymerases.
+- Tightened the description and nucleotide/nucleic-acid-binding rationales,
+  added a reference review for the abstract-only O00874 sequence paper, added a
+  biology knowledge gap for direct L. donovani DPOLA enzymology, complex
+  assembly and localization, and recorded GO:0006269 DNA replication, synthesis
+  of primer as a candidate curation question rather than a de novo row.
