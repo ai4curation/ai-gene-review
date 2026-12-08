@@ -87,3 +87,22 @@ class is being drafted in the receptor-kinase inheritance project (open PR).
   `genes/human/EPHB6/EPHB6-bioinformatics/RESULTS.md` for the EPHA10 residue
   evidence. Editing that file can break EPHA10's quotes; run
   `just validate-quotes` after any change to it.
+
+## Second revision after PR review (2026-12-08)
+
+- Description and core function now say that ephrin-A binding was shown only
+  on the soluble secreted isoform (Q5JZY3-2, Epha10s; the GOA IDA/IPI rows from
+  PMID:15777695 are on that isoform); binding by the transmembrane isoforms is
+  inferred from the shared Eph ligand-binding domain (isoform 2 keeps residues
+  1-283 and lacks the fibronectin repeats and TM segment). GO:0005576 was not added to the core
+  locations: its only GOA row is an IEA UniProt-SubCell mapping kept as non-core.
+- Added a BIOLOGY knowledge gap (physiological function unknown; BP_DARK),
+  resolved by the existing suggested experiments
+  [PMID:34431498 "Currently, our functional understanding of the EphB6 pseudokinase is limited, while EphA10 is unstudied."].
+- Reactome: one SUSPECTED / CHECK source defect on the R-HSA-3928578 plasma
+  membrane TAS row. EPHA10 (Q5JZY3) is a participant of the autophosphorylation
+  reaction and of R-HSA-3928607 (p-EPHs bind VAV2,3), read from the Reactome
+  content service on 2026-12-08.
+- The CREATE history record was restored to its original text (27 rows); the
+  27 -> 28 correction lives only in the later EDIT record.
+- Status set to COMPLETE.

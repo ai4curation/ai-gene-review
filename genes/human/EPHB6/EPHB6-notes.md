@@ -110,3 +110,25 @@ inheritance project (open PR, not yet on main).
   [PMID:15955811]). Added a matching proposed_new_terms entry (same name as in
   the EPHA10 review) and an ephrin-binding core function. The GO:0038023 row
   keeps GO:0004888 only, since its cloning paper has no ligand data.
+
+## Second revision after PR review (2026-12-08)
+
+- HSP90AB1 rows (PMID:22939624, PMID:35384245): REMOVE -> MODIFY to
+  GO:0051087 protein-folding chaperone binding ("Binding to a chaperone
+  protein", checked in OLS). The binding mode is the subject of the cited
+  paper [PMID:22939624 "HSP90 is a molecular chaperone that associates with numerous substrate proteins called clients."];
+  EPHB6 is the client. Non-core; not carried into core_functions.
+- Axon-guidance IBA reason: the negative is now scoped to the papers searched
+  (GOA PMIDs plus the UniProt-cited experimental papers, no provider deep
+  research), not "any species".
+- Reactome: one SUSPECTED / CHECK source defect on the R-HSA-3928578 plasma
+  membrane TAS row. Participant lists read from the Reactome content service on
+  2026-12-08: EPHB6 (O15197) is a participant of R-HSA-3928578 (catalyst:
+  protein tyrosine kinase activity of EPH-ephrin oligomers), R-HSA-3928627 and
+  R-HSA-4093332, i.e. a kinase-dead receptor sits in catalytic sets.
+- Core functions 1 (GO:0004888) and 3 (ephrin binding NTR) stay separate: a
+  core function cannot carry both molecular_function and
+  proposed_molecular_function.
+- Status set to COMPLETE (no PENDING rows; validation clean apart from
+  environment warnings). Provider deep research is still absent; the search
+  scope is recorded under "Sources and search".
