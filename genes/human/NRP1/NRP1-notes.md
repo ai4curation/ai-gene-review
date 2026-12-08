@@ -130,3 +130,38 @@ and OLS.
 - **GO:0005021 TAS PMID:9288753**: the reference (Cell 1997 Aug 22) predates the
   identification of NRP1 as a VEGF165 receptor (PMID:9529250, Cell 1998 Mar 20);
   recorded as a WRONG_REFERENCE source defect against PINC (CONFIRMED, CHECK).
+
+## Review round 2 (PR 7829) revisions
+
+These supersede the round-0 bullets above for the rows named.
+
+- **GO:0005096 GTPase activator activity (IMP PMID:26051942)** -> REMOVE (was
+  MARK_AS_OVER_ANNOTATED). The full text of Fantin 2015 is cached and contains no
+  GAP assay: CDC42 activity is measured as the GTP-bound form by PAK1-PBD pull-down
+  [PMID:26051942 "To measure levels of GTP-bound (i.e., activated) CDC42, we used a pull-down assay with the p21-binding domain of the p21-activated protein kinase PAK1"],
+  and NRP1 is required for CDC42 activation, the opposite of what a GAP does. The
+  finding is already on NRP1 from the same paper as GO:0032489 and GO:0051491 (IMP).
+  Source defect WRONG_TERM against ARUK_UCL (BHF-UCL), DELETE_ROW, CONFIRMED.
+- **GO:0097102 endothelial tip cell fate specification (ISS)** -> REMOVE (was
+  MARK_AS_OVER_ANNOTATED): contradicted by direct evidence on NRP1
+  [PMID:26051942 "NRP1 is dispensable for the genetic specification of tip cells but essential for CDC42 activation"].
+  The row is ISS, not IBA. QuickGO (2026-12-08): mouse Nrp1 (P97333) carries no
+  GO:0097102 annotation; positive control, the same term query returns mouse Dll1
+  (IMP). Source defect WRONG_TERM against ARUK_UCL, CHECK, PROBABLE.
+- **GO:0019901 protein kinase binding (IEA)** -> KEEP_AS_NON_CORE (was
+  MARK_AS_OVER_ANNOTATED). The Ensembl source is mouse Nrp1's IPI with TAOK2
+  (PMID:22683681, ARUK-UCL; QuickGO) [PMID:22683681 "We found that Npn1 associates with TAO2 in lysates from P0 mouse cortices"];
+  human NRP1 also forms a VEGF-dependent complex with the kinase KDR
+  [PMID:21653826 "VEGF-A165 binding to NRP1 is essential for ligand-dependent complex formation between NRP1 and KDR"].
+  Not MODIFYed to GO:0043184 VEGFR2 binding because this row's own evidence is
+  the TAOK2 interaction.
+- **GO:0005515 protein binding** REMOVE reasons are now per partner: VEGF-A is
+  captured by GO:0038085, the KDR complex by GO:0015026 coreceptor activity (and
+  GO:0019901), the spike by GO:0046718; ITGA5, FLNA, ABL1 and paxillin have no
+  retained MF term and are recorded only through non-core process/location rows.
+- **Reactome plasma membrane rows**: participant lists checked through the Reactome
+  ContentService (`/data/participants/{stId}`, 2026-12-08). NRP1 (O14786) is a
+  participant of all nine events, through NRP1:VEGFR2, L1:NRP1, NRP1:PlexinA:FARP2:FYN
+  and the Sema3A:Nrp-1:PlexinA complexes, so no Reactome defect.
+- **core_functions[0]** now lists GO:0038190 VEGF-activated neuropilin signaling
+  pathway, the term the TOO_GENERAL calls on GO:0038084 and GO:0035924 rest on.
