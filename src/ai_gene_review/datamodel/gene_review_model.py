@@ -2683,7 +2683,7 @@ class GoCamClaimVerdictEnum(str, Enum):
     """
     WRONG = "WRONG"
     """
-    The activity contradicts the evidence or violates a hard best-practice rule (e.g. binding-as-function, wrong causal directionality).
+    The activity contradicts the evidence or violates a hard best-practice rule (e.g. wrong causal directionality, a function on the wrong gene product). A binding-only activity whose binding is supported is UNCERTAIN, not WRONG.
     """
 
 
