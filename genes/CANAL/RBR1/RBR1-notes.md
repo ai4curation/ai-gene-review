@@ -22,7 +22,13 @@
   found that rbr1/rbr1 cells failed to filament normally on acidic
   M-199 soft agar before a later likely starvation-associated hyphal
   outgrowth.
+- UniProt lists predicted secreted cell-wall and membrane/GPI-anchor
+  locations for Rbr1, but GOA currently has only the membrane
+  SubCell projection and no cell wall or extracellular-region row.
 - The GO:0036178 neutral-pH row has the wrong pH specificity for
   RBR1. GO has a pH-general filamentous-growth term, GO:0036177, but
   no acidic-pH sibling of GO:0036178, so the neutral-pH row can only be
   repointed to the pH-general term.
+- The GO:0036244 neutral-pH row has the same polarity problem, but GO
+  does have an acidic sibling for this cellular-response branch:
+  GO:0071468, cellular response to acidic pH.
