@@ -35,9 +35,8 @@ Generated 2026-12-07.
 | difficulty | EASY | 7 |
 | difficulty | MEDIUM | 1 |
 | difficulty | UNSET | 8 |
-| evidence_code | IDA | 14 |
+| evidence_code | IDA | 15 |
 | evidence_code | IMP | 1 |
-| evidence_code | TAS | 1 |
 | feature | NONE | 13 |
 | negated | False | 8 |
 | negated | True | 8 |
@@ -48,7 +47,7 @@ Generated 2026-12-07.
 | top_reference | PMID:40752490 | 2 |
 | top_reference | PMID:41830330 | 2 |
 | top_reference | PMID:41985786 | 1 |
-| top_reference | PMID:8841182 | 1 |
+| top_reference | PMID:39132680 | 1 |
 
 ## Prior-knowledge strata
 
@@ -90,8 +89,6 @@ Targets per value of each prior-knowledge measure (spec `stratify_by`) and per n
 | check | status | item | term | message |
 |---|---|---|---|---|
 | reference_recency | WARN | pseudoenzyme-not-2026-O95084 | GO:0004252 | peptalk:claude-opus-5-5: PMID:41985786 published 2026-04-14, before model cutoff 2026-06-01 |
-| prior_prediction | WARN | pseudoenzyme-not-2026-P07477 | GO:0004252 | predicted before cutoff by IBA,IEA |
-| near_duplicate | WARN | pseudoenzyme-not-2026-P07477 | GO:0004252 | closest baseline term GO:0004252 serine-type endopeptidase activity (Lin 1.00) |
 | prior_prediction | WARN | pseudoenzyme-not-2026-P11801 | GO:0004674 | predicted before cutoff by IBA,IEA |
 | near_duplicate | WARN | pseudoenzyme-not-2026-P11801 | GO:0004674 | closest baseline term GO:0004674 protein serine/threonine kinase activity (Lin 1.00) |
 | header_leakage | WARN | pseudoenzyme-not-2026-P11801 | GO:0004674 | protein name 'Serine/threonine-protein kinase H1' shares ['kinase', 'serine', 'threonine'] with the target label (FULL-header conditions) |
@@ -102,6 +99,8 @@ Targets per value of each prior-knowledge measure (spec `stratify_by`) and per n
 | near_duplicate | WARN | pseudoenzyme-not-2026-P32455 | GO:0003924 | closest baseline term GO:0003924 GTPase activity (Lin 1.00) |
 | prior_prediction | WARN | pseudoenzyme-not-2026-P32455 | GO:0005525 | predicted before cutoff by IBA,IEA |
 | near_duplicate | WARN | pseudoenzyme-not-2026-P32455 | GO:0005525 | closest baseline term GO:0005525 GTP binding (Lin 1.00) |
+| prior_prediction | WARN | pseudoenzyme-not-2026-P35030 | GO:0004252 | predicted before cutoff by IBA,IEA |
+| near_duplicate | WARN | pseudoenzyme-not-2026-P35030 | GO:0004252 | closest baseline term GO:0004252 serine-type endopeptidase activity (Lin 1.00) |
 | prior_prediction | WARN | pseudoenzyme-not-2026-P35813 | GO:0004722 | predicted before cutoff by IBA,IEA |
 | near_duplicate | WARN | pseudoenzyme-not-2026-P35813 | GO:0004722 | closest baseline term GO:0004722 protein serine/threonine phosphatase activity (Lin 1.00) |
 | prior_prediction | WARN | pseudoenzyme-not-2026-Q15262 | GO:0004725 | predicted before cutoff by IBA,IEA |

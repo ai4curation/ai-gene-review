@@ -143,14 +143,17 @@ protein with an item, and a new control item takes that item's split. The novelt
 check verifies a control the other way round (FAIL if it is *not* known at
 baseline), and `date_window` and `reference_recency` report controls as INFO
 (`reference_recency` still states the date against each cutoff). A control's
-evidence row is the strongest available: direct experimental codes (EXP, IDA,
-IMP, IGI, IEP and the high-throughput ones) before IPI, then TAS, IC and NAS, so
-a control rests on an assay where one exists. Give each control a
+evidence row is the strongest available: direct assays (EXP, IDA, HDA) first,
+then mutant-phenotype and expression inferences (IMP, IGI, IEP and their
+high-throughput forms), which do not isolate the activity, then IPI, TAS and
+NAS, and IC last, so a control rests on a direct assay where one exists. Give each control a
 `description` naming the pair and any substitution, since it is the only
 rationale that survives in the built benchmark.
 Controls are scored as ordinary targets, so read scores per `target.control`
 (add it to `stratify_by`, or define a stratum) rather than as one headline
-number. Duplicate entries are added once, `excluded_terms` does not apply to
+number. Treat NOT targets that `opposite_polarity_current` WARNs on the same
+way: a yes there agrees with a curated experiment that the source review may
+have left standing, so report the NOT-target score with and without them. Duplicate entries are added once, `excluded_terms` does not apply to
 controls, and a control's `supporting_references` span the term and its
 descendants.
 

@@ -284,19 +284,16 @@ def make_item(
 def control_evidence_rank(code: str) -> int:
     """Rank an experimental evidence code for a positive control; lower is stronger.
 
-    Direct assays first, then physical interaction, then author statements and
-    curator inference, which say an activity is known without showing the assay.
+    A control should show the activity itself, so direct assays (EXP, IDA, HDA)
+    come first; mutant-phenotype and expression inferences (IMP, IGI, IEP and
+    their high-throughput forms) next, since they do not isolate the activity;
+    then physical interaction, author statements and curator inference.
 
-    >>> sorted(["TAS", "IPI", "IDA", "IC"], key=control_evidence_rank)
-    ['IDA', 'IPI', 'TAS', 'IC']
+    >>> sorted(["TAS", "IPI", "IMP", "IDA", "IC"], key=control_evidence_rank)
+    ['IDA', 'IMP', 'IPI', 'TAS', 'IC']
     """
-    if code in {"TAS", "NAS"}:
-        return 2
-    if code == "IC":
-        return 3
-    if code == "IPI":
-        return 1
-    return 0
+    ranks = {"EXP": 0, "IDA": 0, "HDA": 0, "IPI": 2, "TAS": 3, "NAS": 3, "IC": 4}
+    return ranks.get(code, 1)
 
 
 def control_target(ctx: Context, control: dict) -> dict[str, Any]:
