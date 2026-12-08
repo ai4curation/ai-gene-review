@@ -22,13 +22,26 @@
   concentrated culture medium and not in the cell pellet or in
   beta-1,6-glucanase, beta-1,3-glucanase or NaOH wall-extractable fractions,
   leading the authors to conclude that Iff11 is secreted and not associated
-  with the cell wall.
+  with the cell wall. The exact localization RESULTS sentences checked from the
+  primary full text say that "No specific bands could be detected in a range of
+  cell wall fractions, including nonconvalently attached proteins (whole-cell
+  beta-mercaptoethanol- and SDS-treated cell wall extracts) and covalently
+  attached proteins (mild alkali, HF-pyridine, and beta-1,3-glucanase
+  extracts)" and that "In contrast, the secreted protein fraction contained a
+  specific band at approximately 90 kDa."
 - Boisrame et al. named Iff11 as the one C. albicans IFF-family protein not
-  predicted to be C-terminally GPI modified. Boisrame et al.'s full-length
-  V5-tagged constructs represented Iff2/Hyr3, Iff3/Iff9, Iff5, Iff6 and Iff8,
-  and their C-terminal Iff5 fusion constructs represented Iff1/Rbr3, Iff2/Hyr3,
-  Iff4, Iff7/Hyr4 and Iff10/Flo9. No IFF11 full-length or C-terminal construct
-  was listed.
+  predicted to be C-terminally GPI modified. The PMID:21841123 abstract says
+  that protein localization and surface exposure were monitored by adding a V5
+  tag to all family members, but its positive full-length localization
+  sentence lists beta-1,6-glucan linkage for only Iff3/Iff9, Iff5, Iff6 and
+  Iff8. The exact cell-surface RESULTS sentence checked from the primary full
+  text says that intact-cell immunofluorescence found Iff2/Hyr3, Iff3 (or
+  Iff9), Iff5 and Iff6 exposed on the surface, whereas Iff8 was embedded in
+  glucan.
+- A 2026-12-08 QuickGO reference query for CGD annotations to PMID:21841123 in
+  C. albicans returned 21 rows: 11 fungal-type cell-wall IDA rows and 10
+  cell-surface IDA rows assigned on 2014-06-25 across the HYR/IFF family,
+  including both IFF11 rows.
 - Bates et al. assayed the iff11 null strain with API-ZYM, a BSA protease
   plate and a 4-methylumbelliferyl-beta-D-glucoside overlay, but did not detect
   a candidate enzyme activity that explained Iff11's wall-stress phenotype.
