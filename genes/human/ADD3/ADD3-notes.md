@@ -7,3 +7,4 @@ ADD3 is the gamma adducin subunit. Its direct human GOA is sparse, so the accept
 - PMID:8893809, the human gamma-adducin cloning paper, now backs the ADD3 structural-constituent and membrane rows instead of relying only on the curated UniProt summary.
 - The generic ADD3 actin-polymerization NAS row keeps a MODIFY to barbed-end capping, but it now cites PMID:29862265 for the core family statement that adducin caps the fast-growing barbed end of actin filaments.
 - The PAINT cytoskeleton and plasma-membrane IBAs are still accepted for human ADD3, while the family review asks PAINT to move both IBD assertions to the Bilateria adducin node so the unseeded cnidarian branch no longer inherits them.
+- ADD3 core_functions keep GO:0005200 rather than GO:0008093 because human ADD3 carries structural-constituent rows but not a cytoskeletal-anchor row; the accepted spectrin-actin network role is otherwise homologous to the ADD1/ADD2 anchoring function.
