@@ -8188,3 +8188,21 @@ The source-bound audit verified 42 quotations against 19 quoted publication sour
 Only ACTN2 is newly checked. All 235 dated queue records, 186 prior completion updates, earlier journal bytes and original snapshot metadata are preserved. Canonical tracker sources are updated; generated pages remain deployment outputs. Acceptance receipt `ACTN2-root-delivery-acceptance-v1.json` (SHA256 `342e3a46624708f9f2f884fa99786776e3efc02ef1e0d572420102d1c3e286dd`) identifies retained local provenance and is not a public download link.
 
 [Project history](https://github.com/ai4curation/ai-gene-review/blob/main/history/projects/CLINGEN_MENDELIAN/2026-12-03T170609Z-codex-5a239a.yaml).
+
+## Completion checkpoint 768 (2026-12-08 20:07:12 UTC)
+
+768 complete; 2,108 of 2,876 remain. This publishes ROOT's acceptance of the previously merged human ADA2 review (HGNC:1839; Q9NZK5), with zero additional acceptance credit. ADA2 was still unchecked at the checkpoint-767 cutoff.
+
+[PR #7460](https://github.com/ai4curation/ai-gene-review/pull/7460) merged as [5b5661cd](https://github.com/ai4curation/ai-gene-review/commit/5b5661cd8ce7c3b2cd5ab48598f1ce0d6c030b8d). Approval 6155444261 applies to exact head 56d87603d5962fb9fabd1b2eed402d2ea7ebab57. [Merge-group run 46975437112](https://github.com/ai4curation/ai-gene-review/actions/runs/46975437112), attempt 1, passed. The review, ten cited local sources, native GOA and ADA2 history/checklist blobs are unchanged between the approved head, actual merge and pinned main 990b7ff2. The merge is an ancestor of this tracker base.
+
+The delivered review preserves all 24 native annotation contexts and two alternative products: 18 ACCEPT, 3 KEEP_AS_NON_CORE, 1 MARK_AS_OVER_ANNOTATED, 1 historical TOO_GENERAL and 1 UNDECIDED. There are no NEW annotations and one core function. The source file is COMPLETE, while azurophil-granule localization and the physiological-substrate question remain explicitly unresolved. Established free-adenosine enzymology is distinguished from the proposed lysosomal DNA-deamination model. All six cached PMID records are abstract-only; this reconciliation does not claim full-text access or reopen biological curation.
+
+The source-bound audit verified 44 quotation occurrences: 20 raw-exact, 16 after whitespace normalization and 8 after UniProt CC-format plus whitespace normalization, with no substantive mismatches. These categories are not all literal substrings of raw source files.
+
+ROOT inspected the actual integration logs. Examples passed 12/12; main pytest passed 8,102 with 1 skipped and 209 deselected; doctests passed 651 with 37 skipped; the isolated benchmark passed 72 with 8 skipped; the separate automation pytest command passed 500. These are distinct commands, not a combined test count. Scoped ADA2/MAPDA validation reported two valid files, zero errors and zero warnings. All-gene schemas, histories and family checks ran. The corpus quotation step retained 894 unchecked and 4 baselined cases; the family quotation step retained 86 unchecked and 1 baselined case, with no blocking results. Curation-history coverage and upstream PAINT checks were skipped in the merge-group workflow. Successful integration does not resolve those corpus limitations; the direct ADA2 quotation audit is separate.
+
+Only ADA2 is newly checked. MAPDA and family rows in the same source PR earn no additional campaign credit, and ACVR1, ACVRL1 and ACY1 remain unchecked at this cutoff. All 235 dated queue records, 187 prior completion updates, earlier journal bytes and original snapshot metadata are preserved. No new gene review, checkout, environment, source archive or generated page was created. The existing source branches and Git objects remain retained; no workspace belonging to another workstream was retired.
+
+Acceptance receipt `ADA2-root-delivery-acceptance-v1.json` (SHA256 `48b72d888d133e952a685636170db379d0fef427cd786697daed436026a536a5`) identifies retained local provenance, not a public download link.
+
+[Project history](https://github.com/ai4curation/ai-gene-review/blob/main/history/projects/CLINGEN_MENDELIAN/2026-12-08T200712Z-codex-df9964.yaml).

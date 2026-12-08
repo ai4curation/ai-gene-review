@@ -2993,9 +2993,9 @@ records that review’s scoped use of supported, non-core interaction annotation
 and its evidence limits. It is a gene-specific exception to the general
 generic-binding guidance.
 
-**767 of 2,876 genes are complete; 2,109 remain.**
-This checkpoint records the accepted human ACTN2 actual merge and merge-group checks.
-[Review progress](CLINGEN_MENDELIAN/review-progress.md#completion-checkpoint-767-2026-12-03-170733-utc) records the evidence and retained uncertainties.
+**768 of 2,876 genes are complete; 2,108 remain.**
+This checkpoint records the accepted human ADA2 actual merge and merge-group checks.
+[Review progress](CLINGEN_MENDELIAN/review-progress.md#completion-checkpoint-768-2026-12-08-200712-utc) records the evidence and retained uncertainties.
 
 Completion records accepted merged work; it does not resolve every biological
 uncertainty or change the reviews' computed statuses. Catalogue identities,
@@ -3119,7 +3119,7 @@ MONDO ID, inheritance mode, and association-specific evidence classification.
 - [ ] **ACVRL1** — HGNC:175; [telangiectasia, hereditary hemorrhagic, type 2](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_fbbb72c5-84a0-4096-8d49-6df506cfee0e-2022-12-05T170000.000Z) (MONDO:0010880; AD; Definitive).
 - [ ] **ACY1** — HGNC:177; [aminoacylase 1 deficiency](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_67196825-d32f-4070-9c15-debaa2287b73-2020-09-25T160000.000Z) (MONDO:0012368; AR; Definitive).
 - [x] **ADA** — HGNC:186; [severe combined immunodeficiency, autosomal recessive, T cell-negative, B cell-negative, NK cell-negative, due to adenosine deaminase deficiency](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_664ba77c-3db6-47da-941e-316ac819432a-2020-11-19T170000.000Z) (MONDO:0007064; AR; Definitive).
-- [ ] **ADA2** — HGNC:1839; [obsolete deficiency of adenosine deaminase 2](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_e05f1338-6a58-4991-af3b-6433bd165a9f-2023-05-30T170000.000Z) (MONDO:0100317; AR; Definitive).
+- [x] **ADA2** — HGNC:1839; [obsolete deficiency of adenosine deaminase 2](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_e05f1338-6a58-4991-af3b-6433bd165a9f-2023-05-30T170000.000Z) (MONDO:0100317; AR; Definitive).
 - [ ] **ADAM17** — HGNC:195; [congenital heart disease](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_8ad3a100-7a22-4065-aaa2-87c64a843486-2023-08-14T160000.000Z) (MONDO:0005453; AD; Limited); [inflammatory skin and bowel disease, neonatal, 1](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_9f83d44c-a12b-4c2f-a379-ac63ce5d1ec0-2026-08-18T160000.000Z) (MONDO:0013693; AR; Definitive).
 - [ ] **ADAM22** — HGNC:201; [developmental and epileptic encephalopathy](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_56fddd27-a06e-4a89-87f9-653731f7edb0-2026-04-07T160000.000Z) (MONDO:0100620; AR; Definitive).
 - [ ] **ADAM9** — HGNC:216; [ADAM9-related retinopathy](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_c648ec73-186d-4680-93ea-29f5fdf91812-2022-09-01T160000.000Z) (MONDO:0800398; AR; Definitive).
