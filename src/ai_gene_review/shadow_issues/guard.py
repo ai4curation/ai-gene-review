@@ -50,7 +50,10 @@ from dataclasses import dataclass
 from pathlib import Path
 
 OWN_REPO = "ai4curation/ai-gene-review"
-ALLOWED_HANDLES = frozenset({"cmungall"})
+# Our own GitHub App handles cannot notify an upstream curator, and the mention
+# responder in .github/workflows/ai.yml only fires on the prose form.
+OWN_APP_HANDLES = frozenset({"ai4c-agent", "ai4c-reviewer"})
+ALLOWED_HANDLES = frozenset({"cmungall"}) | OWN_APP_HANDLES
 
 _FENCED_CODE = re.compile(r"```.*?(```|\Z)", re.DOTALL)
 _INLINE_CODE = re.compile(r"`[^`\n]*`")
@@ -129,28 +132,51 @@ def strip_git_comments(text: str) -> str:
     return "\n".join(line for line in text.splitlines() if not line.startswith("#"))
 
 
-def find_hazards_in_items(lines: Iterable[str]) -> list[tuple[str, Hazard]]:
+@dataclass(frozen=True)
+class ItemCheck:
+    """Result of checking JSON-lines items: hazards by url, and lines not checked."""
+
+    hazards: list[tuple[str, Hazard]]
+    skipped: list[str]
+
+
+def find_hazards_in_items(lines: Iterable[str]) -> ItemCheck:
     """Check JSON-lines items (``{"url": ..., "body": ...}``); pair hazards with urls.
 
-    Blank lines are skipped and a missing or null ``body`` counts as empty text.
+    Blank lines are skipped silently and a missing or null ``body`` counts as empty
+    text. A line that is not a JSON object with a ``url`` is not checked; it is
+    reported in ``skipped`` so that a collection fault never reads as a leak.
 
     >>> lines = [
     ...     '{"url": "u1", "body": "fine"}',
     ...     '',
     ...     '{"url": "u2", "body": "see geneontology/go-annotation#1"}',
     ...     '{"url": "u3", "body": null}',
+    ...     'not json',
+    ...     '{"body": "no url"}',
     ... ]
-    >>> [(url, h.kind) for url, h in find_hazards_in_items(lines)]
+    >>> result = find_hazards_in_items(lines)
+    >>> [(url, h.kind) for url, h in result.hazards]
     [('u2', 'shorthand_reference')]
+    >>> result.skipped
+    ['line 5: not valid JSON', 'line 6: no url']
     """
-    found: list[tuple[str, Hazard]] = []
-    for line in lines:
+    hazards: list[tuple[str, Hazard]] = []
+    skipped: list[str] = []
+    for number, line in enumerate(lines, start=1):
         if not line.strip():
             continue
-        item = json.loads(line)
+        try:
+            item = json.loads(line)
+        except json.JSONDecodeError:
+            skipped.append(f"line {number}: not valid JSON")
+            continue
+        if not isinstance(item, dict) or not item.get("url"):
+            skipped.append(f"line {number}: no url")
+            continue
         for hazard in find_notification_hazards(item.get("body") or ""):
-            found.append((item["url"], hazard))
-    return found
+            hazards.append((item["url"], hazard))
+    return ItemCheck(hazards, skipped)
 
 
 def main(argv: list[str]) -> int:
@@ -159,7 +185,9 @@ def main(argv: list[str]) -> int:
     With ``--commit-msg`` the files are git commit messages, whose ``#`` lines are
     template comments; otherwise (PR bodies, where ``#`` starts a heading) every
     line is checked. With ``--jsonl`` each file holds one posted item per line
-    (see :func:`find_hazards_in_items`) and hazards are reported by item url.
+    (see :func:`find_hazards_in_items`); hazards are reported by item url and kind
+    only, so the offending text is not repeated, and skipped lines are reported on
+    stdout without failing the check.
     """
     commit_msg = "--commit-msg" in argv
     jsonl = "--jsonl" in argv
@@ -167,9 +195,12 @@ def main(argv: list[str]) -> int:
     for name in (a for a in argv if a not in ("--commit-msg", "--jsonl")):
         text = Path(name).read_text()
         if jsonl:
-            for url, hazard in find_hazards_in_items(text.splitlines()):
+            result = find_hazards_in_items(text.splitlines())
+            for reason in result.skipped:
+                print(f"{name}: skipped {reason}")
+            for url, hazard in result.hazards:
                 found = True
-                print(f"{url}: {hazard}", file=sys.stderr)
+                print(f"{url}: {hazard.kind}", file=sys.stderr)
             continue
         if commit_msg:
             text = strip_git_comments(text)
@@ -180,7 +211,7 @@ def main(argv: list[str]) -> int:
         print(
             "Upstream references or @mentions would notify curators. Refer to an "
             "upstream issue by its folder (issues/<tracker>/<number>) instead, and "
-            "mention no one but @cmungall.",
+            "mention no one but @cmungall or our own GitHub Apps.",
             file=sys.stderr,
         )
     return 1 if found else 0

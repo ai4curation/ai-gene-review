@@ -10,10 +10,19 @@
 # visible. Checking them per event (one run per comment, review and edit, mostly
 # from agents and review bots) queued hundreds of runs a day and starved Build
 # and test and PR review of runners, so instead an hourly sweep checks every issue
-# comment, PR review comment and review created or edited in the last 75 minutes
-# (a 15-minute overlap covers late schedule starts) and fails with a link to each
-# offending one. Prevention happens earlier, in the Claude Code hook (Bash and
-# GitHub MCP tools) and the commit-msg pre-commit hook.
+# comment and PR review comment created or edited in the last 75 minutes, and
+# every review submitted in that window (a 15-minute overlap covers late
+# schedule starts), and fails with a link to each offending one. Reviews are
+# checked on submission only: the reviews REST API has no updated_at, so an
+# edited review body is not re-checked. A leak that is never edited is reported
+# by at most two sweeps and then leaves the window, so a green sweep means no new
+# leak, not that every past one has been fixed. Lines the guard cannot parse are
+# reported in the log but do not fail the run, so red means a leak.
+# Prevention happens earlier, in the Claude Code hook (Bash and GitHub MCP tools)
+# and the commit-msg pre-commit hook.
+#
+# The hourly schedule is a policy check, not an agent, so it is listed as exempt
+# in .github/cron-profiles.yaml and `just cron-profile off` does not disable it.
 #
 # Both jobs run main's copy of the guard, so a PR cannot weaken the guard that
 # judges it. A PR that changes the guard is judged by the old one until merged.

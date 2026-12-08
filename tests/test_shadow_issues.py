@@ -264,6 +264,10 @@ def test_queue_for(tmp_path, triage, shadow, state, rated, expected):
         ("see https://github.com/ai4curation/ai-gene-review/pull/1", []),
         (f"thanks {AT}ValWood", ["mention"]),
         (f"cc {AT}cmungall", []),
+        # Our own GitHub App handles cannot notify an upstream curator.
+        (f"{AT}ai4c-agent please re-review", []),
+        (f"{AT}ai4c-reviewer approved", []),
+        (f"{AT}ai4c-agentx please", ["mention"]),
         (f"`{AT}decorator` and ```\n{AT}code\n```", []),
         ("Co-Authored-By: Claude <noreply@anthropic.com>", []),
     ],
@@ -315,6 +319,9 @@ def test_guard_script_jsonl_reports_each_offending_url(tmp_path):
     assert run.returncode == 1
     reported = [line.split(": ")[0] for line in run.stderr.splitlines()[:-1]]
     assert reported == ["https://example.org/c2", "https://example.org/c4"]
+    # Only url and kind are reported, never the offending text itself.
+    assert "go-annotation#" not in run.stderr
+    assert "ValWood" not in run.stderr
     clean = tmp_path / "clean.jsonl"
     clean.write_text(json.dumps({"url": "u", "body": "fine"}) + "\n")
     assert (
@@ -323,6 +330,26 @@ def test_guard_script_jsonl_reports_each_offending_url(tmp_path):
         ).returncode
         == 0
     )
+
+
+def test_guard_script_jsonl_skips_malformed_lines_without_failing(tmp_path):
+    """A collection fault is reported but does not turn the sweep red."""
+    items = tmp_path / "items.jsonl"
+    items.write_text(
+        "not json\n"
+        + json.dumps({"body": "no url here"})
+        + "\n"
+        + json.dumps({"url": "https://example.org/ok", "body": "fine"})
+        + "\n"
+    )
+    run = subprocess.run(
+        [sys.executable, str(GUARD), "--jsonl", str(items)],
+        capture_output=True,
+        text=True,
+    )
+    assert run.returncode == 0
+    assert "skipped line 1: not valid JSON" in run.stdout
+    assert "skipped line 2: no url" in run.stdout
 
 
 @pytest.mark.parametrize(
