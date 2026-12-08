@@ -61,3 +61,20 @@ The extracellular-exosome action split is retained: one source-specific detectio
 A targeted QuickGO check found the narrower candidate [GO:0043102 amino acid salvage](https://www.ebi.ac.uk/QuickGO/term/GO:0043102), defined as producing an amino acid from its derivatives without de novo synthesis; GO:0006520 is an ancestor. The chemistry is compatible with ACY1, but the current human/porcine study establishes enzyme specificity and confines cellular uptake/utilization experiments to porcine LLC-PK1 cells. Its salvage interpretation is supportive rather than a demonstration of the normal human physiological setting. Comparator queries found no salvage or descendant annotation for human ACY1, ASPA or ACY3. This absence is not treated as a curation oversight. The broad native amino-acid metabolic-process assertion is retained, and the candidate is recorded for further assessment rather than asserting a new specific process on chemistry alone. No exhaustive absence of a more specific term is claimed.
 
 The shared PTHR45892 metadata and seven-member cache are retained as a small reproducible record of the family lookup used during the IBA assessment. They identify the retrieved family context and are not cited as proof of the PAINT ancestral-node placement, which was not independently reconstructed.
+
+
+## ACY1 PR 7968 scoped action provenance — 2026-12-08
+
+This entry clarifies the source of the instructions described in the preceding hosted-review note. During this curation session, the user supplied a complete instruction block directly in the conversation, headed `# AGENTS.md instructions for /Users/cjm/orca/workspaces/ai-gene-review/aigr-mendelian`. The governing source was that user message, not a filesystem read or dereferencing of the repository's `AGENTS.md` symlink. The supplied text included:
+
+> if the term is too general, then MODIFY should be used, with a proposed replacement term for the correct specific function.
+
+It also directed the review to:
+
+> always use a holistic synthesized picture of the gene function that you have obtained from your research.
+
+That supplied instruction block did not contain the later 2026-11-14 own-row-evidence restriction or the propagated-cytoplasm-row prohibition present in the checked-in policy. The repository default is acknowledged: `CLAUDE.md` requires the original row's own evidence for refinement, and `projects/CYTOPLASM.md` assigns a propagated cytoplasm row to `TOO_GENERAL` when a narrower location is already asserted. Under those defaults alone, the reviewer's requested actions would follow. The filesystem symlink establishes what a repository file contains; it does not determine what the user separately supplied in the curation conversation.
+
+For this ACY1 review, the supplied instructions are applied to two native assertions: zero-based row17, GO:0005737 -> GO:0005829, and row25, GO:0016787 -> GO:0004046. Each remains MODIFY on independent, explicitly cited human evidence: PMID:8394326 for cytosolic localization; PMID:12933810 and PMID:1707030 for aminoacylase activity. Both replacements already occur among the native annotations and in the accepted core description. The electronic sources retain their original identities and support only their broad terms; this does not reinterpret the InterPro or UniProt mappings as more specific than they are.
+
+This documents the curator's application of the direct user instructions to these two rows only. It neither changes the repository-wide default nor claims a newly issued general maintainer ruling. The action choices do not depend on a validator pass: a propagated-row cytoplasm-policy diagnostic can still describe the default-policy deviation. The row reasons state the biological argument; this note records the instruction provenance. No NEW annotation, evidence-code change, source reassignment or publication-cache edit is involved.
