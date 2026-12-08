@@ -24,7 +24,7 @@ those projects.
 |---|---|---|
 | Model checks annotation | Annotations that conflict with a model's curated gene-reaction rules, or that a model run shows cannot be right | [Metabolic model analysis](METABOLIC_MODEL_ANALYSIS.md), [Yeast metabolic engineering](YEAST_METABOLIC_ENGINEERING.md), [Whole-cell model](WHOLE_CELL_MODEL.md) |
 | Annotation checks model | Model gene assignments, reactions or mechanistic explanations that the reviewed literature does not support | [Metabolic model analysis](METABOLIC_MODEL_ANALYSIS.md), [Yeast metabolic engineering](YEAST_METABOLIC_ENGINEERING.md), [Whole-cell model](WHOLE_CELL_MODEL.md) |
-| Annotation builds model | Gaps that only appear when curated modules are run as models | [Executable models](EXECUTABLE_MODELS.md), [Yeast metabolic engineering](YEAST_METABOLIC_ENGINEERING.md), [Boolean models](BOOLEAN_MODELS.md), [Agent-based trafficking](ABM_TRAFFICKING.md) |
+| Annotation builds model | Gaps that only appear when curated modules are run as models | [Executable models](EXECUTABLE_MODELS.md), [Boolean models](BOOLEAN_MODELS.md), [Agent-based trafficking](ABM_TRAFFICKING.md) |
 
 [Genome-wide validation](GENOME_WIDE_VALIDATION.md) sits beside these: it
 checks whether a whole genome's annotation set could support a viable cell,
@@ -39,10 +39,13 @@ Examples so far:
   HADHB is the clearest two-sided case: each side corrected the other. A flux-balance run showed that correcting
   *rbsD* turns a no-effect knockout on ribose into a lethal one.
 - The yeast metabolic engineering audit of iMM904 found the model assigning
-  GPD2 only to a mitochondrial reaction, so a *gpd2* knockout had no predicted
-  effect on glycerol; after the gene rule was corrected, knockout predictions
-  were rerun against known mutant phenotypes. It also found that iMM904 gives
-  ERG26 the same isomerase EC that Recon3D implies for NSDHL.
+  GPD2 only to a mitochondrial reaction. Unmodified iMM904 secretes no glycerol
+  anaerobically, so the error only showed once three anaerobic bypass loops
+  were closed: a *gpd2* knockout then had no predicted effect on glycerol. The
+  gene rule was corrected and the knockout predictions rerun against known
+  mutant phenotypes. The same wrong EC (5.3.3.1) appears on ERG26 in iMM904
+  and on NSDHL in Recon3D, by different routes; both models come from BiGG, so
+  this is not independent confirmation.
 - In the whole-cell model of *Mycoplasma genitalium*, the model's name *pdp*
   (pyrimidine-nucleoside phosphorylase) for MG051 fits the evidence better than
   UniProt's "thymidine phosphorylase", while the model's explanation that Nox
