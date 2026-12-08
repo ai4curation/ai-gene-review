@@ -350,6 +350,50 @@ def test_guard_script_jsonl_skips_malformed_lines_without_failing(tmp_path):
     assert run.returncode == 0
     assert "skipped line 1: not valid JSON" in run.stdout
     assert "skipped line 2: no url" in run.stdout
+    assert run.stdout.startswith("::warning::")
+
+
+@pytest.mark.parametrize(
+    "content,returncode",
+    [
+        ("", 0),  # a quiet hour: nothing posted, nothing to check
+        ("\n", 0),
+        ("not json\n" + json.dumps({"html_url": "u", "body": "x"}) + "\n", 2),
+    ],
+)
+def test_guard_script_jsonl_fails_when_nothing_could_be_checked(
+    tmp_path, content, returncode
+):
+    """A collection whose every item is unreadable must not read as clean."""
+    items = tmp_path / "items.jsonl"
+    items.write_text(content)
+    run = subprocess.run(
+        [sys.executable, str(GUARD), "--jsonl", str(items)],
+        capture_output=True,
+        text=True,
+    )
+    assert run.returncode == returncode
+    if returncode:
+        assert "nothing was checked" in run.stderr
+
+
+def test_comment_sweep_workflow_matches_guard_jsonl_contract():
+    """The sweep's jq item shape and flag must match what guard.py reads."""
+    from ai_gene_review.shadow_issues import guard
+
+    workflow = yaml.safe_load(
+        (REPO_ROOT / ".github/workflows/upstream-notification-guard.yml").read_text()
+    )
+    steps = workflow["jobs"]["comment-sweep"]["steps"]
+    scripts = "\n".join(step.get("run", "") for step in steps)
+    item_shape = (
+        f'{{{guard.ITEM_URL_KEY}: .html_url, {guard.ITEM_BODY_KEY}: (.body // "")}}'
+        " | tojson"
+    )
+    assert f"ITEM='{item_shape}'" in scripts
+    assert f"shadow_issues/guard.py {guard.JSONL_FLAG} items.jsonl" in scripts
+    assert '[ "$rc" -eq 1 ]' in scripts  # only EXIT_HAZARD is reported as a leak
+    assert guard.EXIT_HAZARD == 1
 
 
 @pytest.mark.parametrize(

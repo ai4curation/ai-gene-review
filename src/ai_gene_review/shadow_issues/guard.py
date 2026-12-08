@@ -132,12 +132,37 @@ def strip_git_comments(text: str) -> str:
     return "\n".join(line for line in text.splitlines() if not line.startswith("#"))
 
 
+# The ``--jsonl`` contract with the comment sweep in
+# .github/workflows/upstream-notification-guard.yml, which builds each line with
+# jq; tests/test_shadow_issues.py checks the workflow against these names.
+JSONL_FLAG = "--jsonl"
+ITEM_URL_KEY = "url"
+ITEM_BODY_KEY = "body"
+
+# Exit codes: hazards found, or a --jsonl file whose every item was unreadable
+# (a broken collection, which must not read as clean or as a leak).
+EXIT_HAZARD = 1
+EXIT_NOTHING_CHECKED = 2
+
+
 @dataclass(frozen=True)
 class ItemCheck:
     """Result of checking JSON-lines items: hazards by url, and lines not checked."""
 
     hazards: list[tuple[str, Hazard]]
     skipped: list[str]
+    checked: int
+
+    @property
+    def nothing_checked(self) -> bool:
+        """True when there were items but none could be read.
+
+        >>> ItemCheck([], ["line 1: no url"], 0).nothing_checked
+        True
+        >>> ItemCheck([], [], 0).nothing_checked
+        False
+        """
+        return bool(self.skipped) and self.checked == 0
 
 
 def find_hazards_in_items(lines: Iterable[str]) -> ItemCheck:
@@ -160,9 +185,12 @@ def find_hazards_in_items(lines: Iterable[str]) -> ItemCheck:
     [('u2', 'shorthand_reference')]
     >>> result.skipped
     ['line 5: not valid JSON', 'line 6: no url']
+    >>> result.checked
+    3
     """
     hazards: list[tuple[str, Hazard]] = []
     skipped: list[str] = []
+    checked = 0
     for number, line in enumerate(lines, start=1):
         if not line.strip():
             continue
@@ -171,33 +199,44 @@ def find_hazards_in_items(lines: Iterable[str]) -> ItemCheck:
         except json.JSONDecodeError:
             skipped.append(f"line {number}: not valid JSON")
             continue
-        if not isinstance(item, dict) or not item.get("url"):
-            skipped.append(f"line {number}: no url")
+        if not isinstance(item, dict) or not item.get(ITEM_URL_KEY):
+            skipped.append(f"line {number}: no {ITEM_URL_KEY}")
             continue
-        for hazard in find_notification_hazards(item.get("body") or ""):
-            hazards.append((item["url"], hazard))
-    return ItemCheck(hazards, skipped)
+        checked += 1
+        for hazard in find_notification_hazards(item.get(ITEM_BODY_KEY) or ""):
+            hazards.append((item[ITEM_URL_KEY], hazard))
+    return ItemCheck(hazards, skipped, checked)
 
 
 def main(argv: list[str]) -> int:
-    """Check each named file; exit 1 on any hazard.
+    """Check each named file; exit 1 on any hazard (2: a ``--jsonl`` file unread).
 
     With ``--commit-msg`` the files are git commit messages, whose ``#`` lines are
     template comments; otherwise (PR bodies, where ``#`` starts a heading) every
     line is checked. With ``--jsonl`` each file holds one posted item per line
     (see :func:`find_hazards_in_items`); hazards are reported by item url and kind
-    only, so the offending text is not repeated, and skipped lines are reported on
-    stdout without failing the check.
+    only, so the offending text is not repeated. Each skipped line is reported as a
+    GitHub Actions ``::warning`` annotation without failing the check, but a file
+    whose every item was skipped exits 2: a collection that checked nothing must
+    not read as clean.
     """
     commit_msg = "--commit-msg" in argv
-    jsonl = "--jsonl" in argv
+    jsonl = JSONL_FLAG in argv
     found = False
-    for name in (a for a in argv if a not in ("--commit-msg", "--jsonl")):
+    nothing_checked = False
+    for name in (a for a in argv if a not in ("--commit-msg", JSONL_FLAG)):
         text = Path(name).read_text()
         if jsonl:
             result = find_hazards_in_items(text.splitlines())
             for reason in result.skipped:
-                print(f"{name}: skipped {reason}")
+                print(f"::warning::{name}: skipped {reason}")
+            if result.nothing_checked:
+                nothing_checked = True
+                print(
+                    f"{name}: none of {len(result.skipped)} items could be read; "
+                    "the collection is broken, so nothing was checked.",
+                    file=sys.stderr,
+                )
             for url, hazard in result.hazards:
                 found = True
                 print(f"{url}: {hazard.kind}", file=sys.stderr)
@@ -214,7 +253,9 @@ def main(argv: list[str]) -> int:
             "mention no one but @cmungall or our own GitHub Apps.",
             file=sys.stderr,
         )
-    return 1 if found else 0
+    if found:
+        return EXIT_HAZARD
+    return EXIT_NOTHING_CHECKED if nothing_checked else 0
 
 
 if __name__ == "__main__":

@@ -17,7 +17,11 @@
 # edited review body is not re-checked. A leak that is never edited is reported
 # by at most two sweeps and then leaves the window, so a green sweep means no new
 # leak, not that every past one has been fixed. Lines the guard cannot parse are
-# reported in the log but do not fail the run, so red means a leak.
+# reported as warning annotations but do not fail the run, unless no line could
+# be read at all, which fails with "checked nothing" rather than reading as
+# clean. Otherwise red means a leak, with one exception: a transient `gh api`
+# error aborts the collect step and makes the run red without a leak, and the
+# items only that run covered are not re-checked by a later sweep.
 # Prevention happens earlier, in the Claude Code hook (Bash and GitHub MCP tools)
 # and the commit-msg pre-commit hook.
 #
@@ -107,8 +111,10 @@ jobs:
       - name: Check
         run: |
           set -euo pipefail
-          if ! python3 src/ai_gene_review/shadow_issues/guard.py --jsonl items.jsonl 2> report.txt; then
-            cat report.txt >&2
+          rc=0
+          python3 src/ai_gene_review/shadow_issues/guard.py --jsonl items.jsonl 2> report.txt || rc=$?
+          cat report.txt >&2
+          if [ "$rc" -eq 1 ]; then
             {
               echo "## Upstream references or mentions in recent comments"
               echo
@@ -116,5 +122,11 @@ jobs:
               echo
               tail -n 1 report.txt
             } >> "$GITHUB_STEP_SUMMARY"
-            exit 1
+          elif [ "$rc" -ne 0 ]; then
+            {
+              echo "## Comment sweep checked nothing"
+              echo
+              cat report.txt
+            } >> "$GITHUB_STEP_SUMMARY"
           fi
+          exit "$rc"
