@@ -24,7 +24,7 @@
   Iff3/Iff9, Iff5, Iff6 and Iff8, while Hyr4/Iff7 appears only in the
   later C-terminal-Iff5 fusion list after some IFF proteins were
   undetectable. The cached abstract therefore supports a
-  beta-1,6-glucanase wall signal in the C terminus of Hyr4/Iff7 but not
+  beta-1,6-glucan wall signal in the C terminus of Hyr4/Iff7 but not
   direct full-length Hyr4 localization or cell-surface exposure.
 - The DDR48 mutant wall-proteomics abstract identifies Hyr4 among
   wild-type C. albicans wall-proteome proteins; that is independent
