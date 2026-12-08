@@ -157,3 +157,50 @@ A fourth submission was therefore made through
 using the same narrowed attempt-3 prompt. Its outcome is recorded below when it
 returns. The "breadth was not the binding constraint" finding above still stands on
 its own evidence and is unaffected.
+
+### Outcome of the attach-mode attempt: no report after 7.5 hours
+
+The fourth submission did not return a report either, and this gap is left **OPEN**
+with no run wired in. What it did establish is worth more than the gap itself.
+
+Timeline, 2026-12-07/08 UTC. Submitted 19:27 through
+`openscientist_attach_job.py submit`. Polled past 2h02m, which is the point at which
+all three earlier plain-wrapper attempts were cancelled, and kept going. First poll
+bound reached at 23:27 after 14400s; the wrapper stopped polling without cancelling
+and printed the live job id. Re-attached by id at 23:28. A container restart killed
+local polling at ~00:58; re-attached again at 01:00 with a 7200s bound, which expired
+at 03:00. Total job age at that point about 7h35m with nothing returned.
+
+Job ids, for anyone who wants to try retrieving them later: plsY
+`6fd8df59-7160-4713-9bb7-34820805e200`, plsC
+`9d37f0bb-c97e-4aa5-808a-4e38886a11a8`. Neither was ever cancelled by us, so they may
+still exist server-side.
+
+**What was established.** The provider's client-side deadline, not the question, is
+what killed attempts 1 to 3: the same job under a wrapper that does not cancel ran
+more than three times as long. That is a durable fact about the tooling and it
+generalises to every gap in this campaign. What was *not* established is whether these
+jobs were doing useful work for those 7.5 hours or had hung server-side. Three prior
+campaign observations suggest hanging: the attach script's own docstring records a
+session in which seven consecutive jobs were abandoned by hand at ~2h after the
+server stopped returning reports; no successful run in this campaign took anything
+near this long; and the service was already known to be degraded.
+
+**Two cautions for whoever picks this up.**
+
+1. **The documented stall test no longer discriminates.** The note above says "no
+   output directory after ~2 hours means hung". That was calibrated when 2 hours was
+   also the cancellation point, so the two coincided. Under the attach wrapper a job
+   can legitimately sit with no directory well past 2 hours, and these did. Use
+   process liveness and open sockets instead.
+2. **The job-management API is denied to this key.** `GET /api/v1/jobs` returns 403
+   for both the collection and a single job id, so the attach script's pairing check
+   — which prints the server's record of the job so an operator can confirm the id
+   matches the arguments — never ran, in any attempt. Pairing here rests only on
+   provenance: each job id was read from that gene's own log. Listing this account's
+   jobs worked at ~08:50 UTC on 2026-12-07, per the entry above, so the scope was lost
+   during that day. Until it is restored, a job id taken from anywhere less direct
+   than its own log cannot be verified, and a wrong one would file one hypothesis'
+   report under another's name.
+
+No annotation action in this review depends on the unreturned result.
