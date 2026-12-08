@@ -7,11 +7,12 @@
   and five CGD rows from Gelis et al. 2012 for fungal cell-wall localization,
   filamentous growth, population filamentous growth, fungal-type cell-wall
   organization and negative regulation of flocculation.
-- The Q5A343 UniProtKB record is reviewed and has no PANTHER family. Its
-  features predict an N-terminal secretion signal and a C-terminal GPI anchor;
-  its curated comments summarize the Gelis et al. wall-localization and mutant
-  phenotypes and describe fungal GPI-CWP transfer from the membrane precursor
-  to a beta-1,6-glucan wall linkage.
+- The Q5A343 UniProtKB record is reviewed and has no PANTHER family, but it
+  does place Pga13 in the PGA family through InterPro `IPR063437` and Pfam
+  `PF29361`. Its features predict an N-terminal secretion signal and a
+  C-terminal GPI anchor; its curated comments summarize the Gelis et al.
+  wall-localization and mutant phenotypes and describe fungal GPI-CWP transfer
+  from the membrane precursor to a beta-1,6-glucan wall linkage.
 - A PubMed title/abstract search on 2026-12-07 for `(Candida albicans) AND
   (PGA13 OR Pga13 OR Q5A343 OR CaO19.6420 OR CaO19.13778 OR CR_08510W_A)`
   returned four PGA13 hits: PMID:22343036, PMID:27411447, PMID:30530734 and
@@ -29,8 +30,19 @@ PGA13 increased sensitivity to Congo red, Calcofluor white and zymolyase, and
 that the mutant had poorer protoplast wall recovery, delayed filamentation,
 higher surface hydrophobicity, increased adherence and increased flocculation.
 
-The abstract supports the existing fungal-type cell-wall, cell-wall
-organization, filamentous-growth and negative regulation of flocculation rows.
-It does not identify a direct Pga13 molecular activity, and the mature protein
-is best treated as a wall-linked GPI mannoprotein rather than a standing
-membrane protein.
+The abstract supports the existing fungal-type cell-wall and cell-wall
+organization rows. The filamentation and negative regulation of flocculation
+phenotypes are real but are likely downstream of the wall-architecture defect.
+The increased flocculation and adherence phenotypes may be mediated by the
+abstract's reported ALS up-regulation rather than by a direct anti-flocculation
+activity of mature Pga13. The abstract does not say whether Gelis et al. used a
+URA3-marked disruption or a complemented/reintegrant strain, so this review
+keeps the deletion phenotypes but treats flocculation and filamentation as
+non-core.
+
+## Structural constituent comparator
+
+GO:0005199 is not restricted to hydrophobin rodlet proteins. A 2026-12-08
+QuickGO comparator check for `GO:0005199` returned S. cerevisiae CWP1, CWP2 and
+TIP1 and returned C. albicans PIR/CIS/CSP proteins, while a local corpus search
+found hydrophobin positives in EMENI rodA/dewA.
