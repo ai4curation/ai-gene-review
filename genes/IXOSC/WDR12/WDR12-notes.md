@@ -21,7 +21,13 @@
   the PeBoW and preribosome terms on PTN000458044 Deuterostomia and
   PTN000458086 Ascomycota rather than on an arthropod-covering node, while
   `just paint-losses IXOSC WDR12` reported no IRD or IKR loss on this gene's
-  lineage.
+  lineage. B7PY76 has no IBA rows, so no existing annotation in this review
+  needed tree-specific IBA evidence.
+- UniProtKB searches on 2026-12-08 for taxonomy_id:6945 AND xref:PTHR12221 and
+  taxonomy_id:6945 AND xref:PTHR17605 found A0ACM8FXH7, an I. scapularis
+  Pescadillo homolog assigned to PTHR12221/PTHR12221:SF6, and A0ACM8DN31, an
+  I. scapularis ribosome biogenesis protein BOP1 homolog assigned to
+  PTHR17605/PTHR17605:SF0.
 - Mammalian WDR12 directly supports the predicted function: Holzel et al.
   found WDR12 in a stable Pes1 and Bop1 complex and required for processing the
   32S precursor rRNA [PMID:16043514, "Here, we show that the products of the nucleolar target
@@ -38,6 +44,12 @@
   mutations delay pre-rRNA processing [PMID:16287855, "Ytm1 binds directly to
   Erb1 and is present in a heterotrimeric subcomplex together with Erb1 and
   Nop7, both within preribosomes and independently of preribosomes."].
+- The N-terminal WDR12/Ytm1 UBL/MIDO region links the PeBoW subcomplex to
+  Rea1/Mdn1 remodeling: yeast Ytm1 uses this N-terminal domain to bind the Rea1
+  MIDAS and release the Ytm1-Erb1-Nop7 subcomplex from early pre-60S particles
+  [PMID:20542003, "Here, we demonstrate that Ytm1 is capable of binding to the
+  Rea1 MIDAS and that this contact is essential for an earlier step during 60S
+  subunit biogenesis."].
 - The existing PTHR19855 family review assesses the Deuterostomia and
   Ascomycota PeBoW-complex IBD placements as SOUND and summarizes WDR12/Ytm1
   as a conserved pre-60S assembly clade. The arthropod B7PY76 review therefore
