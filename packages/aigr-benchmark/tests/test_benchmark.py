@@ -1170,19 +1170,43 @@ def test_positive_controls_come_from_baseline_experimental_rows(
             {"protein": "UniProtKB:P1", "term": "GO:0004672"},
         ],
     }
-    items = control_items(ctx, spec, [], tmp_path, random.Random(1))
+    paired = make_item(ctx, SPEC, "UniProtKB:P5", "G5", "", [], [], random.Random(1), tmp_path)
+    paired["split"] = "DEV"
+    items = [i for i in control_items(ctx, spec, [paired], tmp_path, random.Random(1)) if i is not paired]
     by_protein = {i["protein"]: i for i in items}
     target = by_protein["UniProtKB:P4"]["target_annotations"][0]
     assert target["control"] is True
     assert target["paired_with"] == "UniProtKB:P5"
     assert target["source"] == "BASELINE_CONTROL"
     assert (target["evidence_code"], target["reference"]) == ("IDA", "PMID:1")
+    # a control inherits the split of the item it is paired with
+    assert by_protein["UniProtKB:P4"]["split"] == "DEV"
     # a control on a protein that already has an item is added to that item
     existing = make_item(ctx, SPEC, "UniProtKB:P1", "G", "", [], [], random.Random(1), tmp_path)
-    merged = control_items(ctx, spec, [existing], tmp_path, random.Random(1))
+    merged = control_items(ctx, spec, [existing, paired], tmp_path, random.Random(1))
     p1 = next(i for i in merged if i["protein"] == "UniProtKB:P1")
     assert [t["term"]["id"] for t in p1["target_annotations"]] == ["GO:0004672"]
-    assert len(merged) == 2
+    assert len(merged) == 3
+
+
+def test_positive_control_descendant_row_and_duplicates(ctx: Context, tmp_path: Path) -> None:
+    # P2 is known at baseline only through an obsolete id merged into a descendant of GO:0004672
+    control = {"protein": "UniProtKB:P2", "term": "GO:0004672"}
+    spec = {**SPEC, "positive_controls": [control, dict(control)]}
+    items = control_items(ctx, spec, [], tmp_path, random.Random(1))
+    assert len(items) == 1
+    assert [t["term"]["id"] for t in items[0]["target_annotations"]] == ["GO:0004672"]
+
+
+def test_positive_control_paired_with_must_resolve(ctx: Context, tmp_path: Path) -> None:
+    spec = {
+        **SPEC,
+        "positive_controls": [
+            {"protein": "UniProtKB:P4", "term": "GO:0106310", "paired_with": "UniProtKB:P9"}
+        ],
+    }
+    with pytest.raises(ValueError, match="paired_with UniProtKB:P9"):
+        control_items(ctx, spec, [], tmp_path, random.Random(1))
 
 
 def test_positive_control_needs_baseline_experimental_evidence(
@@ -1206,4 +1230,12 @@ def test_novelty_is_info_for_positive_controls(ctx: Context, tmp_path: Path) -> 
     report = run_checks(benchmark, ctx, tmp_path, uniprot=False)
     statuses = {(r["check"], r.get("item_id"), r["status"]) for r in report["results"]}
     assert ("novelty", "toy-P4", "INFO") in statuses
+    assert ("date_window", "toy-P4", "WARN") not in statuses
+    assert ("reference_recency", "toy-P4", "WARN") not in statuses
     assert sum(s["failed"] for s in report["summary"]) == 0
+    # a hand-set control flag on a target that is new at baseline is a FAIL, not INFO
+    p1 = next(i for i in benchmark["items"] if i["protein"] == "UniProtKB:P1")
+    p1["target_annotations"][0]["control"] = True
+    report = run_checks(benchmark, ctx, tmp_path, uniprot=False)
+    statuses = {(r["check"], r.get("item_id"), r["status"]) for r in report["results"]}
+    assert ("novelty", "toy-P1", "FAIL") in statuses

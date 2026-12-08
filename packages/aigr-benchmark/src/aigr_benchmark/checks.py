@@ -439,6 +439,30 @@ def present_in_current(
     )
 
 
+def control_novelty(ctx: Context, protein: str, term: str, item_id: str) -> Result:
+    """Novelty for a positive control: it must be known at baseline, the inverse of a target.
+
+    A control flag on a target that is new at baseline is a FAIL, so the flag
+    cannot be used to silence the novelty check.
+    """
+    known = novelty(ctx, protein, term, False, item_id)["status"] == "FAIL"
+    if known:
+        return result(
+            "novelty",
+            "INFO",
+            "positive control: known at baseline with experimental evidence, as required",
+            item_id,
+            term,
+        )
+    return result(
+        "novelty",
+        "FAIL",
+        "marked as a positive control but not known at baseline with experimental evidence",
+        item_id,
+        term,
+    )
+
+
 def date_window(ctx: Context, target: dict, item_id: str) -> Result | None:
     """GAF date on or after the cutoff (informational, since GO re-stamps dates)."""
     gaf_date = target.get("gaf_date")
@@ -446,6 +470,14 @@ def date_window(ctx: Context, target: dict, item_id: str) -> Result | None:
         return None
     cutoff = ctx.cutoff.replace("-", "")
     term = target["term"]["id"]
+    if target.get("control"):
+        return result(
+            "date_window",
+            "INFO",
+            f"positive control: GAF date {gaf_date}, in the baseline release by design",
+            item_id,
+            term,
+        )
     if gaf_date >= cutoff:
         return result(
             "date_window",
@@ -550,6 +582,17 @@ def reference_recency(
     """
     term = target["term"]["id"]
     published = target.get("reference_date")
+    if target.get("control"):
+        return [
+            result(
+                "reference_recency",
+                "INFO",
+                f"{p['name']}: positive control, published before the cutoff by design",
+                item_id,
+                term,
+            )
+            for p in predictors
+        ]
     out = []
     for predictor in predictors:
         cutoff = predictor.get("model_training_cutoff")
@@ -900,10 +943,15 @@ def stats(benchmark: dict, ic: InformationContent) -> tuple[dict, list[Result]]:
     }
     findings = []
     spec = benchmark["spec"]
-    if len(items) < spec["size"]:
+    drawn = [
+        i for i in items if not all(t.get("control") for t in i["target_annotations"])
+    ]
+    if len(drawn) < spec["size"]:
         findings.append(
             result(
-                "balance", "WARN", f"{len(items)} items drawn, {spec['size']} requested"
+                "balance",
+                "WARN",
+                f"{len(drawn)} items drawn (not counting control-only items), {spec['size']} requested",
             )
         )
     for aspect in spec.get("aspects") or ["F", "P", "C"]:
@@ -988,15 +1036,7 @@ def run_checks(
             term = target["term"]["id"]
             negated = bool(target.get("negated"))
             if target.get("control"):
-                results.append(
-                    result(
-                        "novelty",
-                        "INFO",
-                        "positive control: known at baseline by design (spec positive_controls)",
-                        item_id,
-                        term,
-                    )
-                )
+                results.append(control_novelty(ctx, protein, term, item_id))
             else:
                 results.append(novelty(ctx, protein, term, negated, item_id))
             results.append(present_in_current(ctx, protein, target, item_id))

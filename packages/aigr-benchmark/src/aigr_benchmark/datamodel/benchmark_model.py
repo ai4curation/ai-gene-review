@@ -514,13 +514,26 @@ class PositiveControl(ConfiguredBaseModel):
                        'DecoyTerm',
                        'Claim',
                        'Prediction']} })
-    paired_with: Optional[str] = Field(default=None, description="""UniProtKB CURIE of the item this control is paired with, typically a NOT target on an inactive homolog.""", json_schema_extra = { "linkml_meta": {'domain_of': ['PositiveControl', 'TargetAnnotation']} })
+    paired_with: Optional[str] = Field(default=None, description="""UniProtKB CURIE of the protein this control is paired with, typically a NOT target on an inactive homolog. It must have an item in the benchmark.""", json_schema_extra = { "linkml_meta": {'domain_of': ['PositiveControl', 'TargetAnnotation']} })
     description: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['BenchmarkSpec',
                        'EvaluationCondition',
                        'Predictor',
                        'PositiveControl',
                        'Benchmark',
                        'Stratum']} })
+
+    @field_validator('protein')
+    def pattern_protein(cls, v):
+        pattern=re.compile(r"^UniProtKB:[A-Z0-9]+(-\d+)?$")
+        if isinstance(v, list):
+            for element in v:
+                if isinstance(element, str) and not pattern.match(element):
+                    err_msg = f"Invalid protein format: {element}"
+                    raise ValueError(err_msg)
+        elif isinstance(v, str) and not pattern.match(v):
+            err_msg = f"Invalid protein format: {v}"
+            raise ValueError(err_msg)
+        return v
 
     @field_validator('term')
     def pattern_term(cls, v):
@@ -532,6 +545,19 @@ class PositiveControl(ConfiguredBaseModel):
                     raise ValueError(err_msg)
         elif isinstance(v, str) and not pattern.match(v):
             err_msg = f"Invalid term format: {v}"
+            raise ValueError(err_msg)
+        return v
+
+    @field_validator('paired_with')
+    def pattern_paired_with(cls, v):
+        pattern=re.compile(r"^UniProtKB:[A-Z0-9]+(-\d+)?$")
+        if isinstance(v, list):
+            for element in v:
+                if isinstance(element, str) and not pattern.match(element):
+                    err_msg = f"Invalid paired_with format: {element}"
+                    raise ValueError(err_msg)
+        elif isinstance(v, str) and not pattern.match(v):
+            err_msg = f"Invalid paired_with format: {v}"
             raise ValueError(err_msg)
         return v
 
@@ -707,7 +733,7 @@ class TargetAnnotation(ConfiguredBaseModel):
                        'ItemLiterature',
                        'ModelExposure']} })
     control: Optional[bool] = Field(default=None, description="""A positive control from the spec's positive_controls: known at baseline by design, so novelty is not required.""", json_schema_extra = { "linkml_meta": {'domain_of': ['TargetAnnotation']} })
-    paired_with: Optional[str] = Field(default=None, description="""For a control, the item it is paired with.""", json_schema_extra = { "linkml_meta": {'domain_of': ['PositiveControl', 'TargetAnnotation']} })
+    paired_with: Optional[str] = Field(default=None, description="""For a control, the UniProtKB CURIE of the protein it is paired with.""", json_schema_extra = { "linkml_meta": {'domain_of': ['PositiveControl', 'TargetAnnotation']} })
     review_action: Optional[str] = Field(default=None, description="""Action an ai-gene-review review gave this annotation, when one exists.""", json_schema_extra = { "linkml_meta": {'domain_of': ['TargetAnnotation']} })
     review_file: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['TargetAnnotation']} })
     prior_knowledge: Optional[TargetPriorKnowledge] = Field(default=None, description="""What was knowable about this target before the cutoff, measured separately on each route (the protein's experimental annotations, predictions, homologs, literature, UniProt text). Replaces the single CAFA knowledge label.""", json_schema_extra = { "linkml_meta": {'domain_of': ['BenchmarkItem', 'TargetAnnotation']} })
@@ -715,6 +741,19 @@ class TargetAnnotation(ConfiguredBaseModel):
     difficulty: Optional[DifficultyEnum] = Field(default=None, description="""Grade derived from the prior-knowledge measures by the rules in knowledge.grade_difficulty.""", json_schema_extra = { "linkml_meta": {'domain_of': ['BenchmarkItem', 'TargetAnnotation']} })
     difficulty_basis: Optional[list[str]] = Field(default=None, description="""The grading rules that fired, with the evidence that fired them.""", json_schema_extra = { "linkml_meta": {'domain_of': ['TargetAnnotation']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['BenchmarkItem', 'ItemFeature', 'TargetAnnotation']} })
+
+    @field_validator('paired_with')
+    def pattern_paired_with(cls, v):
+        pattern=re.compile(r"^UniProtKB:[A-Z0-9]+(-\d+)?$")
+        if isinstance(v, list):
+            for element in v:
+                if isinstance(element, str) and not pattern.match(element):
+                    err_msg = f"Invalid paired_with format: {element}"
+                    raise ValueError(err_msg)
+        elif isinstance(v, str) and not pattern.match(v):
+            err_msg = f"Invalid paired_with format: {v}"
+            raise ValueError(err_msg)
+        return v
 
 
 class TargetPriorKnowledge(ConfiguredBaseModel):

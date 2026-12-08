@@ -284,13 +284,17 @@ def make_item(
 def control_target(ctx: Context, control: dict) -> dict[str, Any]:
     """TargetAnnotation for one positive control, from its baseline experimental rows.
 
-    The earliest-referenced baseline experimental row for the term (or a
-    descendant) is the evidence. A control without one is a spec error.
+    The evidence row is chosen deterministically: rows on the control's own term
+    before rows on a descendant, then by reference CURIE and evidence code (an
+    ordering for reproducibility, not by publication date). A control without a
+    baseline experimental row for the term or a descendant is a spec error.
+    ``supporting_references`` collects references across the term and its
+    descendants.
     """
     protein, term = control["protein"], control["term"]
     rows = sorted(
         (a for a in ctx.baseline_rows(protein, experimental=True) if ctx.implies(a.term, term)),
-        key=lambda a: (a.reference, a.evidence),
+        key=lambda a: (ctx.ontology.resolve(a.term) != term, a.reference, a.evidence),
     )
     if not rows:
         raise ValueError(
@@ -322,22 +326,35 @@ def control_items(
     """Items with the spec's positive controls added.
 
     A control on a protein that already has an item becomes another target of
-    that item; otherwise it gets an item of its own. Controls are not subject
-    to target_filters or size: they are fixed by the spec.
+    that item; otherwise it gets an item of its own, in the split of the item it
+    is ``paired_with``. ``paired_with`` must name a protein with an item.
+    Duplicate (protein, term) entries are added once. Controls are fixed by the
+    spec, so ``target_filters``, ``size`` and ``excluded_terms`` do not apply.
     """
     out = [dict(i) for i in items]
     by_protein = {i["protein"]: i for i in out}
+    seen: set[tuple[str, str]] = set()
     for control in spec.get("positive_controls") or []:
+        protein, term = control["protein"], control["term"]
+        if (protein, term) in seen:
+            continue
+        seen.add((protein, term))
+        paired = control.get("paired_with")
+        if paired and paired not in by_protein:
+            raise ValueError(
+                f"positive control {protein} {term}: paired_with {paired} has no item in the benchmark"
+            )
         target = control_target(ctx, control)
-        protein = control["protein"]
         if protein in by_protein:
             item = by_protein[protein]
             item["target_annotations"] = [*item["target_annotations"], target]
             continue
-        rows = ctx.baseline.get(protein) or ctx.current.get(protein) or []
+        rows = ctx.current.get(protein) or ctx.baseline.get(protein) or []
         symbol = rows[0].symbol if rows else ""
         name = rows[0].name if rows else ""
         item = make_item(ctx, spec, protein, symbol, name, [target], [], rng, genes_dir)
+        if paired:
+            item["split"] = by_protein[paired]["split"]
         out.append(item)
         by_protein[protein] = item
     return out

@@ -138,7 +138,15 @@ baseline by design, so the novelty check reports them as INFO, and they are not
 subject to `target_filters` or `size`. Pair each NOT target on a pseudoenzyme
 with an active family member (`paired_with`), so that a predictor that answers
 no to every catalytic claim scores badly on the controls, while one that copies
-the family activity scores badly on the NOT targets.
+the family activity scores badly on the NOT targets. `paired_with` must name a
+protein with an item, and a new control item takes that item's split. The novelty
+check verifies a control the other way round (FAIL if it is *not* known at
+baseline), and `date_window` and `reference_recency` report controls as INFO.
+Controls are scored as ordinary targets, so read scores per `target.control`
+(add it to `stratify_by`, or define a stratum) rather than as one headline
+number. Duplicate entries are added once, `excluded_terms` does not apply to
+controls, and a control's `supporting_references` span the term and its
+descendants.
 
 Both modes pin each item's UniProt sequence and sequence version, record
 PubMed publication dates, attach the review action when the gene has a review,
