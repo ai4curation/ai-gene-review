@@ -35,7 +35,9 @@ Castillo et al. analyzed C. albicans cell-wall proteins by LC-MS from
 HF-pyridine material and whole SDS-extracted walls and compared blastospore and
 mycelial walls.
 
-Manual inspection of Castillo et al. Table 1 and Table 2 found the Pga30 peptide
-DSFAVVTNGGEGSIPFK assigned to extraction samples 3, 7, 9 and 10, which
-correspond to whole yeast-form walls, HF-pyridine yeast-form walls,
-HF-pyridine mycelial walls and trypsin-shaved yeast-form walls.
+Manual inspection of a public Proteomics PDF mirror at the Instituto de Salud
+Carlos III Repisalud repository found the Pga30 row in Castillo et al. Table 2.
+The row lists the Pga30 peptide DSFAVVTNGGEGSIPFK as residues 133-149 and
+assigns it to extraction samples 3, 7, 9 and 10, which Table 1 defines as
+whole yeast-form walls, HF-pyridine yeast-form walls, HF-pyridine mycelial
+walls and trypsin-shaved yeast-form walls.
