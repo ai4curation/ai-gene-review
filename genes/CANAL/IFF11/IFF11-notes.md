@@ -45,6 +45,16 @@
   C. albicans returned 21 rows: 11 fungal-type cell-wall IDA rows and 10
   cell-surface IDA rows assigned on 2014-06-25 across the HYR/IFF family,
   including both IFF11 rows.
+- Extracellular space (`GO:0005615`) is not obsolete. The direct
+  extracellular-region row is nevertheless kept because CGD uses
+  `GO:0005576` for secreted *C. albicans* proteins, including Xog1, and a
+  concentrated culture-medium fraction does not itself distinguish
+  extracellular space from the broader extracellular region.
+- The closest local fungal-type cell wall organization comparator is XOG1: like
+  Iff11, Xog1 is secreted into the extracellular region, and CGD annotates it to
+  `GO:0031505` by IMP from a mutant cell-wall phenotype. The IFF11 row is kept
+  on the same loss-of-function basis, not because the secreted protein has been
+  shown to be a mature wall structural constituent.
 - Bates et al. assayed the iff11 null strain with API-ZYM, a BSA protease
   plate and a 4-methylumbelliferyl-beta-D-glucoside overlay, but did not detect
   a candidate enzyme activity that explained Iff11's wall-stress phenotype.
