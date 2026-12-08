@@ -26,13 +26,13 @@ cached full text of PMID:19575810, and the existing PTHR43691 family review.
   mark too general beside the specific purine-nucleoside activity and process
   rows.
 - TreeGrafter `GO:0004850` uridine phosphorylase activity and `GO:0006218`
-  uridine catabolic process: remove them. PTHR43691 and SF11 are substrate
-  heterogeneous; `PTN002885040` is seeded by uridine phosphorylases, and PvPNP
-  has direct purine-substrate evidence. The published phylogenetic placement of
-  Plasmodium PNPs as outliers equidistant between PNPs and uridine
-  phosphorylases explains the PAINT/TreeGrafter misprojection but leaves
-  substrate specificity to be settled by the PvPNP base-pocket and kinetics data
-  [PMID:19575810].
+  uridine catabolic process: mark the activity over-annotated and remove the
+  process. PTHR43691 and SF11 are substrate heterogeneous; `PTN002885040` is
+  seeded by uridine phosphorylases, and PvPNP has direct purine-substrate
+  evidence. The published phylogenetic placement of Plasmodium PNPs as outliers
+  equidistant between PNPs and uridine phosphorylases explains the
+  PAINT/TreeGrafter misprojection but leaves substrate specificity to be settled
+  by the PvPNP base-pocket and kinetics data [PMID:19575810].
 - TreeGrafter `GO:0005829` cytosol: accept it as the expected location for a
   small soluble Plasmodium purine-salvage enzyme. The cytosol PAINT node is
   `PTN000477856`, distinct from the uridine-specific `PTN002885040` node.
