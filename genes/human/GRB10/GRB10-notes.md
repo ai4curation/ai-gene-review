@@ -19,3 +19,6 @@ the PTHR11243 PAINT/phylo context, and primary papers cached with `fetch-gene` o
 - Non-core branches: LRP6/Wnt, VEGFR2/NEDD4, FLT3, and mTORC1/thermogenesis are
   retained as context-specific extensions of GRB10 adaptor biology rather than the
   receptor-inhibitory core.
+- Phosphorylated GRB10 binds 14-3-3 proteins through Ser428. The five YWHA-family
+  bare protein-binding rows are still removed under the repository policy, but the
+  specific 14-3-3 protein binding activity is proposed from PMID:15722337.
