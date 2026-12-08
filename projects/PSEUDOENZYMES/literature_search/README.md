@@ -60,34 +60,35 @@ earlier ones chosen by title. Categories:
 
 | Category | Meaning | Papers |
 |---|---|---|
-| A_ABSENCE_SHOWN | Activity assayed and absent, with an active family member or positive control working in the same assay | 9 |
+| A_ABSENCE_SHOWN | Activity assayed and absent, with an active family member or positive control working in the same assay | 10 |
 | A_UNVERIFIED | Absence reported, but blocked: no control or full text (6), or the UniProt accession is unresolved (4); see `blocker` | 10 |
 | B_RESIDUES_LOST_NOT_TESTED | Catalytic residues lost, or a structure incompatible with catalysis, with no assay | 10 |
 | C_REDUCED_OR_OTHER_SUBSTRATE | Reduced activity, activity on another substrate, or an inactive domain within an active protein | 7 |
-| D_LOOSE_OR_RESTATED | "Pseudo" or "inactive" used loosely, or inactivity restated from earlier work | 24 |
+| D_LOOSE_OR_RESTATED | "Pseudo" or "inactive" used loosely, or inactivity restated from earlier work | 23 |
 | E_OFF_TARGET | Engineered catalytic-dead mutants, disease variants, or unrelated uses of the phrase | 28 |
 
-Only category A_ABSENCE_SHOWN leads to a NOT annotation. One of its nine papers
-(OTULINL) already has NOT rows in GOA; PADI6 (category D, a structure paper
-restating earlier inactivity) does too. The other eight give the NOT rows
-proposed in gene reviews (`proposed_not_term`, `review_path`).
-`contradicted_annotations` lists the evidence codes of the live GOA rows each NOT
-contradicts:
+Only category A_ABSENCE_SHOWN leads to a NOT annotation. Two of its ten papers
+(OTULINL, with OTULIN as the control, and PADI6, with PAD4) already have NOT rows
+in GOA: the triage recovers both known negatives. The other eight give the NOT
+rows proposed in gene reviews (`proposed_not_term`, `review_path`).
+`contradicted_annotations` lists each live GOA row (term, evidence code,
+reference) that a NOT contradicts. `domain_level` marks inactive domains of
+active proteins.
 
 | Gene | NOT term(s) | Contradicts | Kind |
 |---|---|---|---|
 | PHLPP2 | GO:0004722 | EXP, EXP, IBA, IEA | dispute with experimental rows |
-| PTPRU | GO:0004725 | IDA, IMP, IBA, IEA | dispute with experimental rows |
+| PTPRU | GO:0004725 | IDA, IMP, IBA, IEA; NAS on child GO:0005001 | dispute with experimental rows |
 | LSF1 (Arabidopsis) | GO:0019203 | IMP, IEA | dispute with an experimental row |
-| PSKH2 | GO:0004674 | IBA, IEA, IEA | correction of propagated rows |
+| PSKH2 | GO:0004674 | IBA, IEA; IEA on child GO:0106310 | correction of propagated rows |
 | PRSS23 | GO:0004252 | IEA | correction of an electronic row |
 | EEPD1 | GO:0003906 | none | prospective |
 | AAGAB | GO:0003924, GO:0005525 | none | prospective |
 | TBCK | GO:0016887 | none | prospective (kinase and ATP-binding rows handled by REMOVE) |
 
 Three of the reviews existed before the search (AAGAB, TBCK, PRSS23; PR #7447),
-and five are new (PHLPP2, PTPRU, EEPD1, PSKH2, LSF1; PR #7448). The full texts
-read for the new reviews are cached in `publications/` by #7448; the abstract
+and five are new (PHLPP2, PTPRU, EEPD1, PSKH2, LSF1; PR #7448), all now merged.
+The full texts read for category A are cached in `publications/`; the abstract
 cache under `.cache/` holds abstracts only.
 
 ## Limits
