@@ -134,12 +134,14 @@ Summary:
 
 ## 2026-12-07 small-GTPase BP cleanup
 
-- Replaced the inherited `GO:0035022` Rac-family rows with `GO:0046330`
-  positive regulation of JNK cascade. The mouse Src donor reports that laminin
-  binding to the dystroglycan glycoprotein complex signals through
-  syntrophin-Grb2-SOS1-Rac1-PAK1-JNK, and that c-Src and c-Fyn phosphorylate
-  syntrophin in this branch.
-- Replaced the two `GO:0051057` positive small-GTPase rows with `GO:0010976`
-  positive regulation of neuron projection development. PMID:18541665 shows
+- Redirected the inherited `GO:0035022` Rac-family rows to `GO:0046330`
+  positive regulation of JNK cascade. The mouse Src donor directly supports
+  laminin-induced, Src-family-dependent Rac1 activation; its JNKp46 output is
+  title-level/pan-SFK in the cached abstract-only record. The source mouse Src
+  row still keeps `GO:0035022` and needs a separate option-C alignment pass.
+- Kept the two `GO:0051057` positive small-GTPase rows as non-core Rin-GTP
+  claims and added `GO:0010976` positive regulation of neuron projection
+  development as a NEW concrete downstream process. PMID:18541665 shows
   PACAP38 activates Rin downstream of Src, and that Src inhibition disrupts
-  PACAP38-dependent neurite elongation.
+  PACAP38-dependent neurite elongation while leaving Rin-Q78L-driven outgrowth
+  intact; the ARBA `GO:0051057` row has no Rin-specific evidence of its own.
