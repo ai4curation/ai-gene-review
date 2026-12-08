@@ -40,6 +40,15 @@ We did this to test whether curated metabolic models can catch GO annotation
 errors that sequence-based pipelines propagate, and the answer is yes, provided
 the complex-subunit EC convention is filtered out first.
 
+A fourth model, the *S. cerevisiae* model iMM904, was audited the same way in
+the [Yeast metabolic engineering](YEAST_METABOLIC_ENGINEERING.md) project
+([results](YEAST_METABOLIC_ENGINEERING/RESULTS.md)). That audit covers 540
+reviewed yeast genes, separates complex-subunit EC propagation using the
+structure of each gene rule, and is reproducible from the repository. It
+corroborates one finding here: iMM904 tags yeast/ERG26 with the steroid isomerase EC
+5.3.3.1, the same EC inferred for its human counterpart NSDHL in Recon3D (see
+below), where both enzymes are dehydrogenases (EC 1.1.1.170).
+
 ## Overview
 
 Analysis of genome-scale metabolic models (GEMs) as an additional source for GO annotation validation. This project uses the **iRP911** model for *Methylorubrum extorquens* AM1 as a pilot to identify discrepancies between model annotations and UniProt/GO annotations.
@@ -543,6 +552,8 @@ Focused on subsystems implicated in Alzheimer's disease metabolic dysfunction:
 | UniProt | 1.1.1.170 | NAD(P)-dependent steroid dehydrogenase |
 
 NSDHL (NAD(P)-dependent steroid dehydrogenase-like) is assigned to a reaction called "Tryptase" in the model, with no EC annotation. The model's inferred EC (5.3.3.1) from other sources is an isomerase, but NSDHL is a dehydrogenase involved in cholesterol biosynthesis.
+
+Its yeast counterpart yeast/ERG26 carries the same isomerase EC in iMM904 (see [Yeast metabolic engineering results](YEAST_METABOLIC_ENGINEERING/RESULTS.md)).
 
 ### Key Observations
 
