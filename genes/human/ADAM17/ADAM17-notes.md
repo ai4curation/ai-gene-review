@@ -249,3 +249,27 @@ Original primary evidence: [publisher](https://www.science.org/doi/10.1126/scitr
 Action policy: refinements use the current user instruction to replace overly general terms with more specific, independently supported terms. Original source identities are preserved; independent corroboration is named rather than attributed to the original mapping. The native caches are unchanged.
 
 Independent final QA aligned both Notch-binding rows with the non-core NOTCH1 peptide-processing decision. Recombinant peptide cleavage supports limited enzyme-substrate recognition, not a separately measured affinity, stable receptor complex or full-length physiological ligand function. The signaling endpoints in PMID:38771644 remain distinct from the independent peptide assay in PMID:24226769; the source-specific limitation does not negate the independently supported gene-level capacity.
+
+## 2026-12-08 — exact evidence excerpts and core specificity
+
+### ADAM17 PR7970 feedback evidence follow-up
+
+Supersedes prior notes that online-only evidence could only be represented by a bare reference: the schema permits `supporting_text_fulltext` for exact full-text excerpts absent from immutable native caches. It is not validated against the cache, so the original figure/section and access route are recorded explicitly. `record_section` is reserved for UniProt section codes and is not used for article locators.
+
+The core retains two mechanistic units: ectodomain proteolysis and the distinct integrin-binding activity. Cytokine precursor processing (GO:0140447) is the specific child of GO:0140448 and makes the defining TNF-processing role explicit without adding an overlapping core unit. VASN-dependent TGF-beta inhibition and stimulated APP alpha-cleavage remain supported but are designated context-dependent non-core outputs. Substrate count alone does not justify additional core units.
+
+Rows164/165 retain UNDECIDED because the specific cold-induced thermogenesis interpretation remains unresolved after reading the full mouse paper. Standing instructions permit scientific uncertainty as well as inaccessible evidence; availability alone is not a reason to force MARK_AS_OVER_ANNOTATED.
+
+TREM2 source locator: Kleinberger et al., DOI10.1126/scitranslmed.3009093, Fig.4C, journal p.5, original figure uploaded by coauthor Christine Van Broeckhoven at https://www.researchgate.net/figure/Altered-localization-and-reduced-shedding-of-mutant-TREM2-in-BV2-microglial-cells-A_fig4_263601674. Publisher URL: https://www.science.org/doi/10.1126/scitranslmed.3009093 (direct full text currently cookie-blocked). The BV2 experiment is in mouse cells expressing human TREM2, with pharmacological GL506-3 attribution; the HEK293 Fig.1B context differs. The inherited sole-sheddase wording in PMID:28855300 remains a historical summary, not evidence excluding all ADAM17 involvement.
+
+The specificity instruction used here was supplied directly by the user in this session as AGENTS.md instructions. Its authority is that direct message, not discovery of a checkout file or symlink. It supports an evidence-backed more-specific replacement for an overly general term, with independent corroboration named separately from the native source. This is a scoped application to the documented refinements, not a repository-wide policy amendment.
+
+Inherited excerpts relocated from revised evidence nodes are retained below as source context. The mesangial-cell result concerns proliferation and migration, the mouse phenotype concerns broad energy balance, and the TREM2 mutation result concerns ADAM-family shedding without identifying ADAM17 by itself. None substitutes for the more specific assay evidence above.
+
+[PMID:18373975] "Finally, we could show that the inhibition of CXCL16, ADAM10, and ADAM17 led to a strong reduction of cell proliferation and migration of hMCs."
+
+[PMID:18687778] "Because this effect is not matched by increased food intake, mice lacking TACE exhibit a lean phenotype."
+
+[PMID:18687778] "Elevated levels of uncoupling protein-1 in brown adipose tissue from Tace Δ Zn /Δ Zn mice when compared with weight-matched controls suggest that deficient TACE activity is linked to increased sympathetic outflow."
+
+[PMID:24990881] "missense mutations associated with FTD and FTD-like syndrome reduce TREM2 maturation, abolish shedding by ADAM proteases, and impair the phagocytic activity of TREM2-expressing cells"
