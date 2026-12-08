@@ -10,8 +10,9 @@ External deep research could not be generated in this checkout because the confi
 
 - PMID:3267234 supports LCb as a human clathrin light-chain paralog with a conserved central heavy-chain-binding region.
 - PMID:11889126 supports direct interaction of HIP1 and HIP12/HIP1R with clathrin light chain; the corresponding GOA rows remain bare protein-binding rows and are removed under the project policy.
-- PMID:30975920 explicitly distinguishes CLCa-specific spreading and migration from CLCb depletion. Its GO:0072318 and GO:0072583 NAS rows were weighed carefully rather than treated as generic CLTB primary evidence.
-- The exact rat TreeGrafter donor/source evidence was not cached for the GO:0048488 and GO:0098835 Ensembl rows, so those source-specific projections are unresolved rather than kept from the broader rat PAINT synaptic-vesicle-membrane IBD.
+- PMID:30975920 explicitly distinguishes CLCa-specific spreading and migration from CLCb depletion. Its GO:0072318 and GO:0072583 NAS rows were kept only where module, PAINT or Reactome evidence independently supported the term.
+- A 2026-12-08 UniProt lookup of the rat TreeGrafter donor P08082 found exact IDA/SynGO rows for GO:0048488 and GO:0098835. Those CLTB rows are therefore kept as non-core neuronal clathrin-coat contexts rather than left unresolved from the broader rat PAINT synaptic-vesicle-membrane IBD.
+- The mouse-derived ciliary and trans-Golgi CLTB TreeGrafter locations still need curator review against their donor evidence; this is a curation follow-up rather than a wet-lab biology gap.
 - PMID:21297582 and PMID:23532825 are the ComplexPortal sources for mitotic TACC3/ch-TOG/clathrin rows; the rows are kept as non-core because the complex is clathrin-based but the cached abstracts do not separate CLTB from the triskelion.
 
 ## PAINT assessment
