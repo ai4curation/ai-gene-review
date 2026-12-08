@@ -70,13 +70,12 @@ locally cached primary papers instead of writing a synthetic provider file.
   mature tick protein as a tick-cytoplasm or tick-vesicle resident.
 - Added `GO:0140272` for direct binding to host mouse ANXA2, with target
   specificity carried in the IPI supporting entity.
-- Added the broad host innate immune suppression row for the independent
-  cathepsin-linked immunomodulatory claim plus three direct
-  host-pathway rows: host JAK-STAT cascade suppression for the IFN-beta paper,
-  host TLR signaling suppression for the Borrelia/TLR2 paper, and host
-  inflammasome signaling suppression for the Anaplasma/ANXA2 papers. No direct
-  pathogen-transmission row was added because the pathogen growth phenotypes
-  are downstream of host immune modulation. No direct tick-feeding row was
-  added because the reverse-genetic feeding phenotype came from combined
-  Sialostatin-L/Sialostatin-L2 knockdown, and the single-protein neutralization
-  phenotype is captured as evidence for host immune suppression.
+- Added three direct host-pathway rows: host JAK-STAT cascade suppression for
+  the IFN-beta paper, host TLR signaling suppression for the Borrelia/TLR2
+  paper, and host inflammasome signaling suppression for the Anaplasma/ANXA2
+  papers. No direct pathogen-transmission row was added because the pathogen
+  growth phenotypes are downstream of host immune modulation. No direct
+  tick-feeding row was added because the reverse-genetic feeding phenotype came
+  from combined Sialostatin-L/Sialostatin-L2 knockdown, and the single-protein
+  neutralization phenotype is an in vivo perturbation rather than a direct
+  tick-feeding activity.
