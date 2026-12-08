@@ -1,0 +1,174 @@
+history_version: 1
+target:
+  kind: other
+  slug: CR-0012
+  path: rules/curated/CR-0012.yaml
+session:
+  id: 2026-12-02T121259Z-claude-code-16fbd0
+  timestamp: '2026-12-02T12:12:59Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+links:
+  issues: []
+  prs: []
+  urls: []
+events:
+- type: CREATE
+  outcome: changed
+  sections:
+  - condition_sets
+  - validation_runs
+  summary: 'Propose CR-0012: ASADH lysine-pathway mapping holds outside Fungi only'
+  details: |
+    Follow-up to the genes/yeast/HOM2 review, where GO:0009085 L-lysine biosynthetic process is
+    adjudicated REMOVE because InterPro:IPR012080 assigns it by interpro2go (GO_REF:0000002) and
+    aspartate-4-semialdehyde is a lysine precursor only in the diaminopimelate pathway. Fungi make
+    lysine by the alpha-aminoadipate pathway from acetyl-CoA and 2-oxoglutarate, so fungal ASADH
+    feeds homoserine and from there threonine and methionine only (PMID:23106124). Per
+    rules/curated/README.md a term that is right for some members and wrong for others, with a
+    condition that separates them, is a curated rule rather than a mapping removal.
+
+    Two corrections to the premises this started from, both found by checking rather than assuming.
+
+    First, the sibling threonine mapping. The HOM2 GOA row for GO:0009088 L-threonine biosynthetic
+    process cites GO_REF:0000120, not GO_REF:0000002, so the plan's framing of "the same InterPro
+    entry's other mapping" did not follow from that row. The live InterPro API nevertheless shows
+    GO:0009088 on IPR012080, and 26 of 26 fungal members carry it, so the framing is right for the
+    entry even though the row that suggested it came from elsewhere. Recorded because the route to
+    the conclusion was wrong even though the conclusion held.
+
+    Second, a cached test cassette (tests/cassettes/test_rule_analysis/) was the initial source for
+    the mapping sets and is stale in two ways: it shows a GO:0009086 methionine mapping on
+    IPR012080 that the live API no longer carries, and a grep of it suggested IPR005676 had no
+    mapping at all when it in fact carries GO:0050661 NADP binding. The accurate statement, and the
+    one used, is that IPR005676 carries no biosynthetic-process mapping. Both claims would have been
+    false in the rule had the live API not been queried.
+
+    The rule needs two condition sets, which was not evident from HOM2. IPR011534
+    (Aspartate-semialdehyde dehydrogenase, gamma-type) carries the same GO:0009085 mapping and is an
+    independent source of the same fungal false positive: Linnemannia gamsii A0A9P6UW04 has
+    IPR011534 without IPR012080 and still carries the term, so a rule on IPR012080 alone would have
+    left it. Found by querying the two entries separately rather than by reasoning from the one gene.
+
+    Condition choice, recorded per README (count what each keeps and what each drops). Taxon:
+    (IPR012080 OR IPR011534) NOT Fungi drops 27 members, all fungal, all carrying GO:0009085, and
+    keeps 18278. Signature: IPR012080 NOT IPR005676 drops 126, of which 100 are bacterial or
+    archaeal diaminopimelate-pathway users, so it over-drops. Taxon wins. The IPR005676 comparison
+    is also what shows the generic entry to be the sole source here: members of IPR005676 annotated
+    to GO:0009085 without IPR012080 number 0, and IPR005676 covers 1556 fungal ASADHs that
+    consequently never receive the term, which is why the defect is 27 rows and not thousands.
+
+    Scale stated against the right denominator: 8575 fungal UniProtKB entries carry GO:0009085,
+    nearly all of them the alpha-aminoadipate enzymes. This is a precision defect inside a large
+    sound set, not a systematic error, and the rule is proposed on that basis.
+
+    Left open deliberately. Some thermophilic bacteria and archaea also use a modified
+    alpha-aminoadipate pathway (PMID:23106124) and Thermaceae have 26 IPR012080 members, so the term
+    may be wrong there too; "some thermophilic bacteria and archaea" is not a clean taxon condition
+    and no per-genus evidence was checked, so the rule does not extend and the question is recorded
+    rather than answered. The two Linnemannia sequences may be assembly contamination rather than
+    fungal gamma-type ASADHs, which would make the sequences the thing to correct; that is named as
+    a candidate and was not checked against the assembly.
+
+    Header counts in projects/INTERPRO/interpro2go.sssom.yaml were recounted from the file after the
+    two rows were added, not incremented: 40 subject entries, 68 rows, 29 entries with no cached
+    metadata file, 31 entries and 43 rows failing the conjunctive provenance claim. That paragraph
+    records four earlier versions of its own figures that were written without being counted, so a
+    clause now says every figure in it is measured against the set as it stands and must be
+    recounted when rows are added.
+
+    Verification: just validate-curated-rules (12/12 rules pass), just validate-interpro-mappings
+    (SSSOM schema plus GO label validation, 68 mappings), and quote_check on the two files (3 quotes
+    verified, 0 failures). Entry names, the GO term and NCBITaxon:4751 were each confirmed against
+    the live InterPro, QuickGO and UniProt APIs rather than written from memory. Cache files that the
+    validators rewrote (cache/go/terms.csv, cache/enums/) were reverted, since shared caches are
+    refreshed in dedicated PRs.
+- type: EDIT
+  outcome: changed
+  sections:
+  - notes
+  summary: Record the corpus corroboration, at the per-term denominator
+  details: |
+    The suspect_interpro_mappings.tsv refresh (a separate PR) produced evidence the rule did not
+    have when it was written, and the reviewed corpus splits along this rule's condition without
+    having been asked to. Exactly 3 reviewed annotations of GO:0009085 come from IPR012080:
+    genes/SCHPO/hom2 REMOVE, genes/yeast/HOM2 REMOVE, genes/ARATH/At1g14810 ACCEPT. Two fungal
+    reviews reached that independently, and the plant review accepts the term, which is what the
+    taxon condition predicts.
+
+    First draft of this note said "of the 6 reviewed annotations sourced from IPR012080, the 2
+    marked REMOVE are ...", taking the count from the interpro_family_priorities.tsv aggregate.
+    That is true but mixes two terms: 3 of the 6 are GO:0050661 NADP binding rows, all ACCEPT, and
+    they say nothing about the lysine question. The aggregate file also gives action_breakdown and
+    example_genes in separate columns and does not map one to the other, so "the 2 REMOVEs are HOM2
+    and hom2" was an inference from it rather than a reading of it. Checked against the per-row
+    file before pushing, which both confirmed the pairing and showed the per-term denominator is 3,
+    not 6. Corrected to the per-term count with the 6 named and set aside, so a reader meeting the
+    other figure elsewhere can reconcile them.
+
+    Recorded in notes and not in supported_by: these are reviewer adjudications, not primary
+    evidence, and the project's rule against citing the state of an annotation as evidence for it
+    applies to a review action as much as to a GOA row.
+
+    Also recorded as adjacent and out of scope: IPR011534's 2 reviewed annotations are both
+    MARK_AS_OVER_ANNOTATED, on genes/ECOLI/asd and genes/PSEPK/asd__Q88LE4, both for L-isoleucine
+    biosynthetic process rather than lysine and both bacterial, so no taxon condition addresses
+    them. Noted so the finding is not lost with the refresh.
+- type: EDIT
+  outcome: changed
+  sections:
+  - supported_by
+  - notes
+  summary: 'Review response: cite the paper that makes the rule''s load-bearing negative claim'
+  details: |
+    Automated review of PR 7494 found that supported_by cited only PMID:23106124, which
+    establishes that fungi use the alpha-aminoadipate pathway but never states that the
+    diaminopimelate branch is absent. The taxon condition rests on that absence: it is what
+    makes aspartate-4-semialdehyde unable to reach lysine in a fungus. The finding is correct
+    and the gap was real - the rule derived its verdict from genes/yeast/HOM2 and
+    genes/SCHPO/hom2, both of which cite PMID:29959064 as their first supported_by entry, and
+    then did not carry that reference across.
+
+    Added two PMID:29959064 quotes: that DHDPS catalyses the first committed step of the DAP
+    pathway in bacteria, archaea and plants, and that DHDPS and the DAP pathway are absent in
+    fungi. DHDPS is the enzyme that condenses aspartate-4-semialdehyde with pyruvate, so its
+    absence is precisely why the substrate cannot enter lysine biosynthesis in fungi. Both
+    quotes were checked against publications/PMID_29959064.md before being written; the paper
+    is abstract-only (full_text_available: false) and both claims sit in the abstract.
+
+    One suggested quote in the review was checked and not used as given: the reviewer's second
+    quotation appeared not to be present on a literal grep. It is in fact verbatim, but broken
+    across a line wrap in the cached file, so it was reflowed to a single line before being
+    stored, as the validator's normalisation requires.
+
+    Optional findings carried in the same push, since it was happening anyway: section banners
+    for the two new SSSOM rows, matching the convention used by the other 39 entries; "its
+    other biological-process mapping" changed to "its threonine mapping", which does not depend
+    on how many biological-process mappings the entry carries; the sentence about 35 non-fungal
+    members reworded, because those members already fall under the existing unconditional
+    mapping and their gap measures GOA coverage rather than any change this rule makes; and a
+    clause naming the derivation of the corpus figures from committed GO_REF:0000002 rows in
+    genes/*/*/*-goa.tsv, so the paragraph can be checked without the uncommitted refresh.
+
+    Not done: the review also noted that IPR011534 -> GO:1901705 has no SSSOM row although two
+    reviews adjudicate it. That is a second (entry, term) pair and a separate verdict, so it is
+    left to a dedicated change rather than widened into this one.
+
+    Second review round. The citation fix had landed only in the rule file: the two SSSOM
+    provenance notes still attributed the fungal verdict to the genes/yeast/HOM2 review "plus
+    PMID:23106124", and those rows, not the rule, are what becomes the InterPro correction
+    request and the source that interpro2go.terms.yaml is generated from. Both now cite
+    PMID:29959064 for the absence of DHDPS, with PMID:23106124 kept where it belongs, on the
+    alpha-aminoadipate pathway fungi use instead, and interpro2go.terms.yaml was regenerated
+    (the comment text propagates into it, unlike the banners).
+
+    The scope of that citation is now stated, because it bears on the kingdom-wide condition:
+    the paper's residue survey covers all publicly available fungal sequences, none carrying all
+    seven residues critical for DHDPS activity, so it is kingdom-wide like the condition; only
+    the in vitro enzymology behind it is Ascomycota (Coccidioides immitis, Fonsecaea pedrosoi).
+
+    Two corrections to this record's own earlier entries. The "threonine mapping" rewording was
+    reported as done when it had only been applied in CR-0012; it is now applied in the SSSOM
+    comment too. And gene_reviews listed only genes/yeast/HOM2, omitting genes/SCHPO/hom2, which
+    is the review the PMID:29959064 reference came from; both are now listed.

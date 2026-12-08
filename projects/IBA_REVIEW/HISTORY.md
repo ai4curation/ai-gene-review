@@ -133,6 +133,345 @@ evidence**. Flagging a curated IBA as wrong is a strong claim; treat it like one
     control before trusting the contrast — a mislabelled control (PGRP-LE for PGRP-LB)
     makes real enzymes look degenerate.
 
+14. **Read the tree before arguing with a node.** For most of this project I judged node
+    placements from the GOA row: a node id and a seed list. That is not what the PAINT
+    curator saw, and it let three errors stand in this project's own flagship examples
+    for months: a branch called the longest that was the second longest (Cds1), the
+    family root called a gene's own subfamily node, with an IRD recommended there
+    (CIRBP), and two rat RBMX-family seeds called rat Tra2 (CIRBP). `just phylo` states
+    where the node sits, where the seeds sit and where the gene sits, in a file a review
+    can quote. Quote it, and if it does not support the verdict, change the verdict.
+    Corollary: never count residues along a PANTHER alignment row. The rows leave out
+    unaligned stretches, so the count is not a position in the protein.
+
+---
+
+## 2026-11-17 — What review of the re-read found, and what changed
+
+The pull request was reviewed after each push. The reviews found defects in the tooling
+and in rows the re-read had already applied. All were put right
+before any further batch was run. Details: [tree-evidence.md](tree-evidence.md#the-re-read)
+and [tree-rereview](tree-rereview/README.md#what-the-script-will-not-do).
+
+What was wrong, in the order it mattered:
+
+- **The flagship example quoted around the fact that stood against it.** The CIRBP reasons
+  said the seeds "all sit in one branch below" the node and that "CIRBP's own branch holds
+  none of them": two different nodes, 14 steps apart, with the extract's "CIRBP is inside
+  that clade" sitting unquoted between the two sentences that were quoted. I had corrected
+  two factual errors in that review a week earlier and written the new reason from the
+  parts of the extract that suited the verdict. The verdict is right; the argument for it
+  is the duplications that separate CIRBP from each seed, and it now says so.
+- **The same shortcut was open to the script.** A row could be applied with a quote that
+  named the term and nothing adverse. 65 applied rows had left out the sentence saying the
+  gene is inside the seed clade or shares its branch with seeds. A reading must now quote
+  every such sentence, and `just validate` warns on any review that does not
+  (`tree_evidence_adverse_unquoted`).
+- **The extract called a seed a one-to-one ortholog across a horizontal-transfer node.**
+  The re-read then used "all six seeds are one-to-one orthologs" to rewrite cab4's reason
+  and swap its failure mode. Four of the six are separated from cab4 by transfer nodes.
+- **An ortholog call was used against two reviews that dispute the placement itself**
+  (mam, cab4). The call is read from the placement, so it cannot refute an argument that
+  the placement is wrong. Failure modes are now a curator's to change.
+- **Correcting a reason left the same claim standing in the summary, a source note or the
+  list of affected subfamilies** (ten rows), and one edit reached a second row through a
+  shared YAML block.
+- **History records said "added to the reason" where the reason had been rewritten.**
+
+What I take from it:
+
+- **A quote check that asks only "is it verbatim" is passed by a true sentence chosen to
+  mislead.** The check has to know which sentences are adverse.
+- **A tool that refuses an edit must refuse it from both ends of a shared value**, and the
+  check that compares the result with the intent must not share objects with the result.
+- **A row's fields have to agree after an edit, not only the field that was edited.** If
+  the script cannot make the whole correction, it should make none.
+- **Review the first batches before running the rest.** The 61 unread batches would have
+  repeated every one of these.
+
+Since the plan was made, reviews merged on main have added 277 overruled IBA rows in 204
+genes and 174 disputed node assessments in 106 families. They have extracts and listings
+and are in neither plan.
+
+**Pilot of the corrected rules.** Asked to run two of the unread batches on Opus before
+any more. `g013` and `g014`: 47 rows, 46 applied, 1 left for a curator because the claim
+the tree contradicts is in the summary and a source note as well as the reason. Every
+reading quoted the sentences it had to; the verifier, now given every row with an adverse
+sentence, faulted 3 of 36 and corrected all three; no failure mode was proposed. Cost:
+311,000 agent tokens a batch and about two minutes of wall time each.
+
+**After review of the pilot (2026-11-18).** The row left for a curator, ARATH MNS1
+`GO:0036503`, said in its summary, its reason and a source note that no seed lies in
+MNS1's own branch; human MAN1A1 does. The reviewer's point: the script's rule about what
+it may rewrite should not decide whether a statement known to be false stays in a review.
+MNS1 was corrected by hand with the reason the verifier had checked, and so were two
+family assessments of the same kind (PTHR10048 `GO:0005944`, PTHR16675 `GO:0002476`: a
+subfamily listed as affected has no leaf below the node), each after checking the release
+tree. `finish` now names a row that both agents found contradicted and the script left,
+and `needs-curator.yaml` counts them (0). Fifteen further readings of a contradiction
+have no agreed correction, because the verifier faulted the draft; they need a fresh
+reading under the corrected rules. Also sized, since the pilot kept meeting it four rows at
+a time: 97 rows in 63 reviews are overruled for residue or sub-activity loss without a
+residue claim (`residue-evidence-backlog.yaml`).
+
+- **A rule about what a tool may edit is not a rule about what may stay wrong.** When
+  both agents agree a statement is false and the tool cannot make the whole correction,
+  the correction is made by hand before the batch ships, not filed.
+
+**Fourth merge with main (2026-11-21).** One applied row had changed on main since it was
+read (yeast SIR3 `GO:0003688`, now `MARK_AS_OVER_ANNOTATED` with a new reason) and was not
+re-applied, which makes 29 such rows over four merges. Main's new reviews brought the
+rows outside either plan to 288 overruled rows in 210 genes and 216 disputed node
+assessments in 119 families; six genes and two families among them had no extract or
+listing and now have one. From the review of the previous push: the count of
+contradictions left standing covered only readings the verifier accepted whole, so the
+15 whose draft it faulted are now counted apart (`contradiction_disputed`), and the
+PTHR16675 seeds list agrees with its PAINT row.
+
+**Fifth merge with main (2026-11-21, the same day).** Five conflicts, all in family
+reviews and all of one kind: both sides had added entries at the same place (the
+references list; in PTHR23024 also a new node assessment next to quotes added here). Both
+kept; no applied row had changed on main. Three more genes and 19 more families from main
+got an extract or a listing. Outside either plan there are now 293 overruled rows in 213
+genes and 254 disputed node assessments: 238 in 138 families the plan does not cover and
+16 new ones in 10 families it had read. The figure given at the fourth merge counted only
+the first kind and so left 8 assessments out. The residue backlog grew to 105 rows in 65
+reviews with main's new reviews. From the review of the previous push: a row not
+re-applied after a merge is marked `needs_new_reading` in the work list (29), since its
+entry describes the review as it was read; and `finish` prints how many disputed
+contradictions a batch leaves.
+
+**Sixth merge with main (2026-11-22).** Two conflicts, both taken as on main. Main had
+re-quoted CANAL ERG13 itself, with the same sentence, so this branch's record of that
+re-quote was withdrawn. And main changed the verdict of human SOD1 `GO:0005777` (the
+peroxisome IBA row, now `KEEP_AS_NON_CORE`) after it had been read, so that row is not
+re-applied: 30 such rows over six merges, and 595 rows applied. Thirteen more genes and
+four more families from main got an extract or a listing; not read by the re-read there
+are now 333 overruled rows in 226 genes and 272 disputed node assessments.
+
+**Seventh merge with main (2026-11-22).** No conflict. The validation job had failed on
+the sixth merge's head for a reason that lay on main: a content PR had rewritten cached
+publications, and 395 quotes in 242 human gene reviews, nearly all of them a paper's
+title, no longer matched. This PR saw it because it changes validators, which makes its
+CI validate every gene review; main's own runs validate only the reviews a push changes.
+The diagnosis, the count of title quotes still exposed to the next rewrite (about 19,600
+in 1,534 reviews) and the repairs are on the repository's issue 6604; main restored ten
+publication files and re-quoted two reviews. After the merge every quote of the rewritten
+publications matches again (4,434), each of the 595 applied rows keeps the verdict that
+was read, and four more genes and three more families from main got an extract or a
+listing. Not read by the re-read there are now 337 overruled rows in 230 genes and 276
+disputed node assessments. The extract of human ADAT3 records that PANTHER's sequence
+for it (351 residues) is not the one in its UniProt file (367).
+
+**Eighth merge with main (2026-11-22).** Twelve gene reviews conflicted. Main had run a
+re-review of its own, of every IBA row marked `REMOVE` against the PAINT tree (the entry
+of 2026-11-21 below), and had rewritten 16 gene rows that this re-read had edited; one
+family assessment had been rewritten by a family review. All 17 are main's rows now and
+were not re-applied: 47 such rows over eight merges, and 578 rows applied. Six of the
+reviews hold no edit of this re-read any more. Three of the rows had carried a statement
+the tree contradicts, corrected here (LCYB, MNS1, NDUFA9); main's text was checked and
+does not make those statements. Five more rows that were waiting for a curator here were
+rewritten by main too, and the work list now marks them as needing a new reading instead
+of counting three of them as disputed contradictions. Four more genes and two more
+families from main got an extract or a listing. Of the 1,695 overruled gene rows this
+re-read has not read, main's re-review judged 654; 1,041, nearly all
+`MARK_AS_OVER_ANNOTATED`, have been read against the tree by nobody.
+
+**Ninth merge with main (2026-11-23).** Two family reviews conflicted. A review of the
+ERG20 family had rewritten the reasons of two PTHR11525 assessments, and main's new
+verdict `TERM_SUPERSEDED` (PAINT has superseded the IBD at the same node) had replaced
+`WRONG_NODE` on a PTHR11550 assessment. All three are main's rows now: 50 rows not
+re-applied over nine merges, and 575 applied. Three more genes and two more families
+from main got an extract or a listing. The five family reviews that quote their tree
+listing without a `references` list are now named in the work list, and `docs/phylo.md`
+says that an extract's facts are per node and term, with yeast DUG2 as the example.
+
+**Review of the ninth merge (2026-11-23).** The review found that taking a row as on main
+had put a wrong statement back into a review. Before the merge, the PTHR11525 assessment
+of FPP biosynthesis at the family root ended with the re-read's sentence that S. pombe
+spo9 is itself a seed of that term. Main's rewritten reason treats the term like the FPPS
+activity on the same node, for which spo9 is no seed, and the merge gave the sentence up.
+At the eighth merge main's new text had been read before a correction was given up, but
+only for the three rows whose reading had been a contradiction; at the ninth it was not
+read at all. The fact is back, by hand, as a sentence checked against the node listing,
+spo9's extract, the PAINT row and spo9's GOA file: 576 rows applied. Main's present text
+was then read against the tree file for all 55 rows that had changed on main over the
+nine merges (50 given up, 5 rewritten while they waited for a curator). This row was the
+only one whose text states something its tree file contradicts. Three gene
+rows (E. coli kdpC, mlaB and mlaF) do not say that the gene is itself the only seed of
+its node; they state nothing the extract contradicts and wait for a new reading. The node
+ids and leaf counts that main's rewritten texts cite match the release tree, but for one
+leaf count that is off by one (yeast SSZ1). The run records now say for each of the 54
+rows what the reading found (`main_text_read`), the work list counts rows given up
+without it, and a test holds that count at 0. The review of that push asked for two
+things more, both done with the next push: the PAINT-row quote of the corrected
+assessment runs through the seed list, so that the fact the passage turns on is in a
+quote, and `agrees` is defined by what bears on the verdict, since one such record
+notes a leaf count that is off by one.
+
+**Tenth merge with main (2026-11-23), made by another agent.** While this session was
+down, the repository's merge agent merged main into the branch. Four family reviews
+conflicted. It kept main's refined text and put the re-read's sentence and quotes after
+it, which is not what the nine merges before had done: they had given every such row up.
+In five rows main had changed something the re-read had edited (PTHR22573, PTHR31310,
+PTHR43206, PTHR43452, PTHR43765). In one of them, PTHR43206, the merge reworded the
+verified sentence to fit main's new text, and no record said so: the run record and the
+history record went on describing a sentence that was no longer in the review. The
+review of that merge asked for the rewording to be undone or recorded, and for a test
+that would have caught it.
+
+**Eleventh merge with main (2026-11-27).** Ten conflicts after 320 commits on main: nine
+reviews and one import. Main's work on PAINT losses had changed eleven rows the re-read
+had edited, mostly by naming the node for the loss. Each was set to main's text and
+main's text read against the listing and the release tree. Seven rows keep the re-read's
+sentence, put back word for word under main's text; in each the node main names is the
+clade the sentence counts. Four are main's rows now: two PTHR24220 rows whose corrected
+reason main's rewrite makes unnecessary, a PTHR43668 row to which main added a second
+objection, and yeast PET100, whose disputed IBA is gone from GOA. That is 54 rows given
+up over the merges and 12 kept under a change of main's, with 572 applied. The
+PTHR43206 rewording was checked against the tree, kept, and recorded as a correction.
+PET100's extract was made again from its new GOA file; no other gene with an extract
+had its GOA file changed, and no family with a listing its PAINT slice. 56 more genes
+and 35 more families from main got an extract or a listing. Three things changed in the
+script. Every applied row now carries a digest of the review row its record vouches for,
+and a test fails when the verdict, the reason or the tree quote of such a row is no
+longer what was recorded. The same test compares the text each record says was applied
+with the row's reason, word for word, and passes a difference only where a `correction`
+says how the row was changed by hand: 558 of the 572 rows then applied held their text
+and the other 14 were excused by a correction (24 applied rows carried one in all). A row
+kept under main's text records what main changed and
+what a reading of main's text found, as a row given up does. And the merge-time checks
+that had lived in scratch files are commands: `changed-on-main`, `vouch` and `check`.
+
+**Twelfth merge with main (2026-11-27).** Main moved 23 commits while the eleventh merge
+was being checked, and conflicted again before it could be pushed: the docs navigation,
+and the PTHR11748 review, where the review of human LDHD had rewritten two assessments
+the re-read had edited and named the node for the loss. The commands of the eleventh
+merge were enough this time. `changed-on-main` named the two rows; both were set to
+main's text and main's text read against the listing and the release tree; the node main
+names holds all thirteen SF119 leaves and no seed, as the sentences say; both sentences
+went back word for word and `vouch` recorded the reading. That is 14 rows kept under a
+change of main's, still 572 applied. Five more genes and three more families from main
+got an extract or a listing (1,486 and 406).
+
+**Thirteenth merge with main, by another agent (2026-11-29).** The pull request had been
+green and approved for two days when main conflicted with it again, in three family
+reviews, human PFKM and the quote baseline. The agent that tends stuck pull requests
+merged main, 176 commits, and resolved the five files by hand. It kept main's text and
+put the branch's tree material after it. For two rows that was the rule: PTHR11384 and
+PTHR43206 hold main's text and the verified sentence word for word. In PTHR11822 main had
+split two assessments in two and given the third another verdict, and the agent wrote
+new sentences of its own to fit; in PFKM it also put back a quote main had removed. No
+record said any of it. `check` named all five rows the same evening, and
+`changed-on-main` listed the six main had changed. Main's texts were read against the
+release tree: every node they name is what they say it is. PTHR11822 is main's review
+again, whole, and its three rows are given up; PFKM has main's row with the verified
+sentence and its two extract quotes, and not the quote main removed. That is 569 rows
+applied, 57 given up over the merges and 16 kept under a change of main's. The extracts
+of PFKM and yeast LPL1 were made again from the GOA files main had refetched, and 76
+more genes and 17 more families from main got an extract or a listing (1,562 and 423).
+
+- **Two re-reads of the same rows ran at once without knowing of each other.** Both were
+  about the tree, both edited the reason of a `REMOVE` row, and sixteen rows had to be
+  given up at the merge. Work of this kind should be announced where the other can see
+  it before it starts.
+- **A check that runs on part of the corpus says nothing about the rest.** The break
+  above merged green and stayed invisible until a PR that validates everything met it.
+  A source that other records quote needs its incoming quotes checked when it changes.
+- **A long-lived branch pays for every day it stays open.** Nine merges in twelve days,
+  each one a re-check of every applied row against a moving base. Where a re-read can
+  land in small pieces, it should.
+- **Giving a row up is an edit too.** A row taken from the other side of a merge loses
+  whatever the re-read had made it say, and the rule that the row is the other side's
+  says nothing about whether the other side's text is right. The text that replaces a
+  given-up sentence is read against the same tree file, every time, and the record says
+  so. A check made at one merge and skipped at the next was a habit, not a rule; it is a
+  rule once something fails when it is skipped.
+- **A record has to be checkable against the file it describes.** The run records said
+  which sentence had been added to which row, and nothing compared the two. One merge
+  by another agent was enough to make a record false without anyone seeing it. What a
+  record vouches for is now a digest of the row, the text it says was applied is
+  compared with the row's reason, and both comparisons are a test.
+- **A check on files that others edit must not outlive the work it guards.** The
+  first form of that test failed on any change to one of 572 review rows, on any
+  branch. On this branch that is the point. On main, after the re-read has landed, it
+  would have failed in the merge queue for every pull request that edits such a row,
+  and main edits them several times a week. The test now binds only on the branch the
+  re-read is in flight on and is skipped elsewhere, with the reason; the command
+  reports the rows at any time. Found on re-reading the push, before it was merged.
+- **Other agents will merge this branch.** The merge rule lived in this session's notes
+  and scratch files, where the agent that made the tenth merge could not find it. A
+  rule that only one session knows is not the repository's rule. It is in the README
+  and in the script's commands now.
+- **A rule in a README does not reach an agent that does not read it.** The thirteenth
+  merge was made after the rule and the commands existed, by an agent that used neither.
+  What caught it was the check, run by the session that owns the re-read when the merge
+  woke it. CI could not have: it does not run the test suite on a pull request of more
+  than 3,000 files. A merge by someone else is therefore read again as a matter of
+  course, with `check` and `changed-on-main`, before anything is said about it.
+
+---
+
+## 2026-11-16 — Re-read with the tree: candidate genes and families
+
+Asked to run the re-read as batches of agents. 278 gene rows (every gene with a row on the
+candidate list) and all 386 disputed family node assessments were read against the tree
+and checked by a second agent; 549 rows now quote their extract or listing and say what
+the tree shows, and 113 are left for a curator, 26 of them because the review changed on
+main between the reading and the merge. Results:
+[tree-evidence.md](tree-evidence.md#the-re-read); method and run records:
+[tree-rereview](tree-rereview/README.md).
+
+What I would do the same way again, and what I would not:
+
+- **Agents read; one script writes.** A checkout is 7.7 GB, so a worktree per agent does
+  not fit. The agents return readings, and `tree_rereview.py` makes the edits from one
+  checkout: quotes assembled from the extract's own sentences, one row's text changed at a
+  time, the file reloaded and compared, the review validated and put back if it fails.
+- **Give the reader a dossier and nothing else.** The first reader was given a 45-row
+  dossier and leave to look around the repository. It spent 400k tokens exploring and
+  returned nothing. With a 24-row dossier and an instruction to work from it alone, a
+  reader finishes in two minutes.
+- **The verifier earns its place.** It faulted about one reading in six, mostly a number
+  or relation stated loosely, and it caught the cases where a row read as harmless hid a
+  claim the tree contradicts.
+- **A smaller model is not a substitute reader.** On two batches it agreed with the
+  larger model on 38 of 43 readings and missed four of the five contradictions.
+- **Seven in ten overrulings are not about the tree at all.** The extract's job there is
+  to show that placement is not the issue.
+
+Not done: the 61 gene batches with no candidate row, about 1,420 rows.
+
+---
+
+## 2026-11-10 — Tree and alignment evidence
+
+Asked how deeply these reviews look at the full tree and the alignment, I counted the
+artifacts committed behind every IBA row: 1.8% of 29,084 rows, and 4.5% of the 1,586 we
+had overruled, had any tree or alignment artifact. The live PANTHER tree service timed
+out from this environment, so the fix reads PANTHER's release files instead.
+
+- **Tooling.** `just fetch-panther-release` (trees with events and branch lengths,
+  family alignments, full-length sequences, node table), `just phylo <org> <GENE>`
+  (`GENE-phylo.yaml`), `just phylo-family <PTHR>` (`<PTHR>-tree-nodes.yaml`). Format and
+  limits: `docs/phylo.md`.
+- **Checks.** `missing_tree_evidence`, `tree_evidence_other_row` and
+  `missing_residue_evidence` in `just validate`; `NODE_TREE_EVIDENCE` in
+  `just validate-families`. All advisory. A review row whose IBA has since been
+  withdrawn from GOA is not asked for a quote: its extract has no row for it.
+- **Backfill.** Extracts for the 1,184 genes whose review overrules an IBA row; node
+  listings for 220 families.
+- **Join.** `tree_evidence.py` joins all 29,101 reviewed IBA rows with their tree facts.
+  Results, corrections and the 233 rows to re-review are in
+  [tree-evidence.md](tree-evidence.md).
+- **Three reviews re-read with the tree** (MYCTU and VIBCH `cds1`, human CIRBP): verdicts
+  unchanged, reasons corrected, extracts quoted.
+
+Two things found while building it, both now handled in the tool: a family's rows in
+PANTHER's node table are not contiguous (its internal nodes and its leaves sit in
+different places), and the alignment rows are trimmed to the model's match columns, with
+selenocysteine written as `X`.
+
 ---
 
 ## 2026-11-21 — Every IBA removal re-judged against the PAINT tree
@@ -198,15 +537,17 @@ asked for.
 What this pass changed in how removals are reviewed, and the patterns it added to the
 findings page (18 to 22), are on the [main page](../IBA_REVIEW.md#what-needs-action-now).
 
-## 2026-11-11 — High-distance & shallow-parent IBA curation batches (Batches A–D: PRs #6213, #6236, #6271, and #6289)
+---
+
+## 2026-11-11 — High-distance & shallow-parent IBA curation batches (Batches A–E: PRs #6213, #6236, #6271, #6289, and #6482)
 
 Continued systematic triage of candidates surfaced by
 `uv run python projects/IBA_REVIEW/single_organism_distance.py --candidates --all-regimes`
-across four 5-gene batches (**20 genes total**), refreshing the corpus-wide distance tables
-in [`single-organism-distance.md`](single-organism-distance.md) across all **29,427 positive
-GOA `IBA` rows** (**7,489 GOA genes**, **7,480 reviewed**; **4,090 non-self single-organism
-IBAs**, **3,988 rated**; **9,243 rated non-self resolved IBA rows** with known donor lineages,
-**9,394 incl. 151 in Tier 0**):
+across five 5-gene batches (**25 genes total**), refreshing the corpus-wide distance tables
+in [`single-organism-distance.md`](single-organism-distance.md) across all **31,829 positive
+GOA `IBA` rows** (**8,238 GOA genes**, **8,224 reviewed**; **4,585 non-self single-organism
+IBAs**, **4,469 rated**; **10,028 rated non-self resolved IBA rows** with known donor lineages,
+**10,183 incl. 155 in Tier 0**):
 
 - **Batch A — Single-donor (`R1`) metabolic/vesicle role conflations & paralog sibling harmonization ([PR #6213](https://github.com/ai4curation/ai-gene-review/pull/6213)):**
   - `human/GNMT` (`GO:0006111 regulation of gluconeogenesis`, `R1` Tier 1 from mouse `Gnmt` `MGI:MGI:1202304` via `PTN001046627`; `KEEP_AS_NON_CORE` $\to$ `MARK_AS_OVER_ANNOTATED`, harmonizing with `rat/Gnmt`).
@@ -230,10 +571,16 @@ IBAs**, **3,988 rated**; **9,243 rated non-self resolved IBA rows** with known d
   - `human/PFAS` (`GO:0005737 cytoplasm` and `GO:0006164 purine nucleotide biosynthetic process`, `R4` via `PTN008493809`; `ACCEPT` $\to$ `MODIFY` to `GO:0005829 cytosol` and `GO:0006189 'de novo' IMP biosynthetic process` as `TERM_SCOPING_PROBLEM` / `GRANULARITY_MISMATCH`).
   - `worm/pef-1` (`GO:0005634 nucleus`, retained as `REMOVE` with `propagation_review`, and `GO:0005829 cytosol`, `KEEP_AS_NON_CORE` $\to$ `MARK_AS_OVER_ANNOTATED` with `propagation_review`, both `R4` Tier 4 propagated at the broad `PP5/BSU1/PPEF` ancestor node `PTN001362369` from non-acylated soluble `PPP5C`/`BSU1`/`BSL1` phosphatases whereas *C. elegans* PEF-1 is constitutively myristoylated at Gly-2 and palmitoylated at Cys-3 to anchor at the plasma membrane and sensory ciliary axoneme, `PMID:11312268`, `PMID:39550471`; plus `IEA` `MODIFY` refinements).
   - `worm/sir-2.1` (`GO:0005637 nuclear inner membrane` and `GO:0033553 rDNA heterochromatin`, `R1` Tier 4 from human `SIRT1` `UniProtKB:Q96EB6` via `PTN000872223` at `Bilateria`; `KEEP_AS_NON_CORE` $\to$ `MARK_AS_OVER_ANNOTATED` because mammalian lamin-A inner-membrane and eNoSC nucleolar rDNA silencing complex localizations are not demonstrated for *C. elegans* SIR-2.1, which acts at subtelomeric and dosage-compensated X-chromosome chromatin, `PMID:19380489`, `PMID:22393255`; plus `GO:0016740` and `GO:0010468` `MODIFY` refinements).
+- **Batch E — Legacy cross-supergroup ER-membrane over-propagation, vertebrate `TOP2A`/`TOP2B` subfunctionalization, obsolete GO replacement harmonization, and shallow `cytoplasm` / `pyrimidine` refinements ([PR #6482](https://github.com/ai4curation/ai-gene-review/pull/6482)):**
+  - `human/DNAJC25` (`GO:0005789 endoplasmic reticulum membrane`, `R1` Tier 6 from *Oryza sativa* `ERDJ7` `UniProtKB:Q2QUP1` via legacy 2018 PAINT node `PTN002544518` shared between `PTHR44176` and `PTHR44653` at `Eukaryota`; `KEEP_AS_NON_CORE` $\to$ `MARK_AS_OVER_ANNOTATED` with `COMPARTMENT_OR_COMPLEX_MISMATCH` because rice donor `Q2QUP1` is a soluble ER-lumenal protein without transmembrane domains whereas human `DNAJC25` has three predicted transmembrane helices and stays at `GO:0016020 membrane` (`ACCEPT`) alongside `GO:0031072 heat shock protein binding` (`NEW` `IC`); plus `NO_FAILURE_NON_CORE` `propagation_review` on `GO:0006457 protein folding` from *S. cerevisiae* `ERJ5` `SGD:S000001937` on `PTN002544518`).
+  - `worm/atg-18` (obsolete `GO:0034045 phagophore assembly site membrane` via `PTN000132136`; `MARK_AS_OVER_ANNOTATED` $\to$ `MODIFY` to `GO:7770114 phagophore membrane` with `TERM_SCOPING_PROBLEM`, harmonizing with sibling `human/WIPI2`, plus structured `propagation_review` on retained Tier 3–5 selective-autophagy and adaptor IBAs `GO:0030674`, `GO:0000425`, `GO:0044804`, and `GO:0061723`, and `ACCEPT` $\to$ `TOO_GENERAL` on `GO:0005737 cytoplasm` `IEA` and `IDA` rows per `projects/CYTOPLASM.md`).
+  - `SCHPO/ura7` (`GO:0005737 cytoplasm`, `R1` Tier 5 from *Drosophila* `CTPsyn` `FB:FBgn0266452` via `PTN000167476`, plus `HDA` `PMID:16823372`, changed from `ACCEPT` $\to$ `TOO_GENERAL` because those rows' own evidence stops at `cytoplasm` while `GO:0005829 cytosol` and `GO:0097268 cytoophidium` are accepted on the review; and `GO:0019856 pyrimidine nucleobase biosynthetic process`, `R1` Tier 3 from *S. cerevisiae* `URA7` `SGD:S000000135` via `PTN000167473`, updated `MODIFY` replacement from `GO:0006221` `TOO_GENERAL` to `GO:0006241 CTP biosynthetic process` with `propagation_review`).
+  - `human/GYG1` (`status: INITIALIZED` $\to$ `COMPLETE`; `GO:0005737 cytoplasm`, `R3` Tier 4 from `PomBase:SPAC5H10.12c|PomBase:SPBC4C3.08|PomBase:SPBC4C3.09|WB:WBGene00006863` via `PTN000127027`, plus `IEA` and 2 `ISS` rows, changed from `ACCEPT` $\to$ `TOO_GENERAL` with `propagation_review` alongside adding `GO:0042587 glycogen granule` as a `NEW` `IC` row and `ISS` `GO:0005634 nucleus` `propagation_review`).
+  - `human/TOP2B` (`GO:0000819 sister chromatid segregation`, `R4` from single-`TOP2` invertebrate/fungal donors `FB:FBgn0284220|PomBase:SPBC1A4.03c|WB:WBGene00010785`, and `GO:0000712 resolution of meiotic recombination intermediates`, `R1` Tier 5 from *S. pombe* `top2` `PomBase:SPBC1A4.03c`, both on eukaryotic root node `PTN000018888`; `KEEP_AS_NON_CORE` $\to$ `MARK_AS_OVER_ANNOTATED` with `WRONG_ORTHOLOG_OR_PARALOG` and `FUNCTIONAL_DIVERGENCE` because pre-duplication mitotic/meiotic chromosome-segregation roles partition to vertebrate `TOP2A` `PTHR10169:SF14` whereas `TOP2B` `PTHR10169:SF36` diffuses into the cytosol during mitosis, `PMID:9049244`, and acts in interphase transcription and post-meiotic spermatid chromatin remodeling, `PMID:21228215`).
 
-**Synthesized impression across Batches A–D:** The remaining `--candidates` hits fall cleanly into two buckets:
-1. **True biological over-propagations (`MARK_AS_OVER_ANNOTATED` / `REMOVE`)** driven by (a) lineage-specific organelle or metabolic specializations seeded deep at `Opisthokonta`/`Bilateria` (`TOMM20` tRNA import from yeast, `pik3`/`AHP1` peroxisome, `sir-2.1` mammalian lamin-A/eNoSC sub-compartments), (b) broad PANTHER ancestor nodes that lump distinct subfamilies with different targeting motifs (`pef-1` lipid-anchored ciliary RdgC/PPEF lumped with soluble nuclear/cytosolic PP5/BSU1 at `PTN001362369`), or (c) experimental assay/indirect-effect conflations on a single donor (`GNMT` gluconeogenesis, `PKM` liver `Pklr` insulin response, `COPG1`/`COPG2` retrograde COPI vs anterograde ER-to-Golgi/secretion).
-2. **Valid homology transfers of overly general GO terms (`MODIFY` with `TERM_SCOPING_PROBLEM` / `GRANULARITY_MISMATCH`)** where earlier reviews used `KEEP_AS_NON_CORE` or `ACCEPT` while arguing in `reason` that a more specific `is_a`/`part_of` descendant is already carried on the gene (`PFAS`, `secF`, `PTM1`, `spoVD`, `dmtA`, `JAK1`) or where a specific child term (`NTR: sphingoid base-1-phosphate dephosphorylation` under `GO:0046839` for `SGPP2`) is needed in `proposed_new_terms`.
+**Synthesized impression across Batches A–E:** The remaining `--candidates` hits fall cleanly into two buckets:
+1. **True biological over-propagations (`MARK_AS_OVER_ANNOTATED` / `REMOVE`)** driven by (a) lineage-specific organelle or metabolic specializations seeded deep at `Eukaryota`/`Opisthokonta`/`Bilateria` (`DNAJC25` ER membrane from soluble ER-lumenal rice `ERDJ7` across legacy merged node `PTN002544518`, `TOMM20` tRNA import from yeast, `pik3`/`AHP1` peroxisome, `sir-2.1` mammalian lamin-A/eNoSC sub-compartments), (b) broad PANTHER ancestor nodes that lump distinct subfamilies or pre-duplication single-copy orthologs with diverged vertebrate paralogs (`TOP2B` inheriting mitotic/meiotic chromosome segregation from single-`TOP2` fungal/invertebrate donors on `PTN000018888`, `pef-1` lipid-anchored ciliary RdgC/PPEF lumped with soluble nuclear/cytosolic PP5/BSU1 at `PTN001362369`), or (c) experimental assay/indirect-effect conflations on a single donor (`GNMT` gluconeogenesis, `PKM` liver `Pklr` insulin response, `COPG1`/`COPG2` retrograde COPI vs anterograde ER-to-Golgi/secretion).
+2. **Valid homology transfers of overly general or obsolete GO terms (`MODIFY` or `TOO_GENERAL` with `TERM_SCOPING_PROBLEM` / `GRANULARITY_MISMATCH`)** where earlier reviews used `KEEP_AS_NON_CORE`, `ACCEPT`, or `MARK_AS_OVER_ANNOTATED` while a more specific `is_a`/`part_of` descendant or replacement term is supported (`PFAS`, `ura7`, `GYG1`, `atg-18`, `secF`, `PTM1`, `spoVD`, `dmtA`, `JAK1`) or where a specific child term (`NTR: sphingoid base-1-phosphate dephosphorylation` under `GO:0046839` for `SGPP2`) is needed in `proposed_new_terms`.
 
 ---
 
@@ -566,6 +913,12 @@ neo-functionalization in SF135: longest branch length (0.528), different EC clas
 ~24% identity with synthases (synthases share 43%), distinct active-site motif
 (ASSGST vs PTSGNTG). Experimental: PMID:34439535 (M. tuberculosis), PMID:34283874
 (V. cholerae). Detail: `interpro/panther/PTHR10314/PTHR10314-notes.md`.
+
+*Correction (2026-11-10): "longest branch length (0.528)" was wrong. The five branches below
+the PTHR10314 root are 0.412, 0.528, 0.659, 0.458 and 0.402, so the Cds1 branch is the
+second longest; the threonine synthase branch is the longest. What the tree does show is
+that all 19 seeds sit in three of the other four branches and none in the Cds1 branch. See
+[tree-evidence.md](tree-evidence.md).*
 
 **RIMBP2** — organism/tissue context transfer: `GO:0007274` (neuromuscular synaptic
 transmission) transferred from the Drosophila ortholog (FB:FBgn0262483, NMJ is the

@@ -1,4 +1,4 @@
-"""`aigr-benchmark` commands (also `ai-gene-review benchmark`): build, check, export, import, score, validate."""
+"""`aigr-benchmark` commands (also `ai-gene-review benchmark`): build, measure, check, export, import, score, validate."""
 
 from __future__ import annotations
 
@@ -9,9 +9,17 @@ from typing import Annotated, Optional
 import typer
 import yaml
 
-from aigr_benchmark.build import build_from_reviews, build_goa, load_context
+from aigr_benchmark.build import (
+    build_from_reviews,
+    build_goa,
+    load_context,
+    measure_sources,
+    merge_sources,
+)
 from aigr_benchmark.checks import report_markdown, run_checks, validate_schema
 from aigr_benchmark.importers import peptalk as peptalk_importer
+from aigr_benchmark.importers import probes as probes_importer
+from aigr_benchmark.knowledge import check_spec_paths, measure_items
 from aigr_benchmark.importers import reviews as reviews_importer
 from aigr_benchmark.predictions import (
     Verdicts,
@@ -87,6 +95,75 @@ def build_cmd(
     typer.echo(f"wrote {path}: {len(benchmark['items'])} items, {n_targets} targets")
 
 
+def read_probes(paths: list[Path]) -> list[dict]:
+    """ExposureProbe records from probe files, each validated as a ProbeSet."""
+    out: list[dict] = []
+    for path in paths:
+        data = read_prediction_set(path, key="probes")
+        require_valid(data, "ProbeSet", path)
+        out += data["probes"]
+    return out
+
+
+@benchmark_app.command("measure")
+def measure_cmd(
+    benchmark_file: Annotated[Path, typer.Argument(help="Benchmark YAML, rewritten in place.")],
+    probes: Annotated[
+        Optional[list[Path]],
+        typer.Option(
+            "--probes",
+            help="ExposureProbe files (.jsonl or ProbeSet .yaml; repeatable). "
+            "Default: every <benchmark folder>/probes/*.jsonl and *.yaml; with none, "
+            "recorded exposure is kept.",
+        ),
+    ] = None,
+    no_probes: Annotated[
+        bool, typer.Option("--no-probes", help="Read no probe files and clear recorded exposure.")
+    ] = False,
+    literature: Annotated[
+        bool,
+        typer.Option(
+            help="Count papers about each protein (NCBI gene2pubmed, PubMed dates); "
+            "--no-literature keeps the recorded counts."
+        ),
+    ] = True,
+    uniprot: Annotated[
+        bool,
+        typer.Option(
+            help="Read current UniProt entries and UniSave for the text measure; "
+            "--no-uniprot keeps the recorded text measures."
+        ),
+    ] = True,
+    cache: CacheOpt = DEFAULT_CACHE,
+) -> None:
+    """Recompute every target's prior-knowledge measures, legacy CAFA label and difficulty.
+
+    Targets, decoys and splits are not redrawn, so predictions and scores stay valid.
+    """
+    if no_probes and probes:
+        raise typer.BadParameter("give --probes or --no-probes, not both")
+    folder = benchmark_file.parent / "probes"
+    found = sorted(folder.glob("*.jsonl")) + sorted(folder.glob("*.yaml"))
+    paths = [] if no_probes else probes or found
+    benchmark = load_yaml(benchmark_file)
+    check_spec_paths(benchmark["spec"])
+    ctx, _ = load_context(benchmark["spec"], cache)
+    # No probe files and no --no-probes: keep whatever exposure is recorded.
+    records = read_probes(paths) if paths or no_probes else None
+    measure_items(ctx, benchmark["spec"], benchmark["items"], literature, uniprot, records)
+    if paths:
+        typer.echo(f"read {len(paths)} probe file(s): {', '.join(map(str, paths))}")
+    else:
+        typer.echo("no probe files: exposure cleared" if no_probes else "no probe files: kept recorded exposure")
+    benchmark["sources"] = merge_sources(benchmark.get("sources") or [], measure_sources(ctx))
+    require_valid(benchmark, "Benchmark", benchmark_file)
+    dump_yaml(benchmark, benchmark_file)
+    graded = [t.get("difficulty", "NOT") for i in benchmark["items"] for t in i["target_annotations"]]
+    typer.echo(f"measured {len(graded)} targets in {benchmark_file}: " + ", ".join(
+        f"{g} {graded.count(g)}" for g in ("EASY", "MEDIUM", "HARD")
+    ))
+
+
 @benchmark_app.command("check")
 def check_cmd(
     benchmark_file: Annotated[Path, typer.Argument(help="Benchmark YAML.")],
@@ -124,16 +201,18 @@ def validate_cmd(
 ) -> None:
     """Validate a benchmark document (Benchmark, BenchmarkSpec, CheckReport, ...).
 
-    A ``.jsonl`` file is read as Prediction records and validated as a PredictionSet.
+    A ``.jsonl`` file is read as Prediction records and validated as a
+    PredictionSet, or, with ``--class ProbeSet``, as ExposureProbe records.
     """
-    if path.suffix == ".jsonl":
+    if path.suffix == ".jsonl" and target_class != "ProbeSet":
         target_class = "PredictionSet"
     try:
-        data = (
-            read_prediction_set(path)
-            if target_class == "PredictionSet"
-            else load_yaml(path)
-        )
+        if target_class in ("PredictionSet", "ProbeSet"):
+            data = read_prediction_set(
+                path, key="probes" if target_class == "ProbeSet" else "predictions"
+            )
+        else:
+            data = load_yaml(path)
     except (ValueError, OSError, yaml.YAMLError) as exc:
         raise typer.BadParameter(f"{path}: {exc}") from exc
     require_valid(data, target_class, path)
@@ -145,6 +224,7 @@ class Importer(str, Enum):
 
     peptalk = "peptalk"
     reviews = "reviews"
+    peptalk_function = "peptalk-function"
 
 
 class ExportFormat(str, Enum):
@@ -218,10 +298,33 @@ def import_cmd(
     model: Annotated[
         Optional[str], typer.Option(help="Model that wrote the reviews.")
     ] = None,
+    id_map: Annotated[
+        Optional[Path],
+        typer.Option(
+            help="For peptalk-function: YAML mapping probe sequence ids to item ids "
+            "(a top-level 'probes' mapping), when the probe hid the FASTA ids."
+        ),
+    ] = None,
     cache: CacheOpt = DEFAULT_CACHE,
 ) -> None:
-    """Convert a predictor's native output into generic Prediction records."""
+    """Convert a predictor's native output into generic Prediction records.
+
+    ``--from peptalk-function`` converts identity probes (``peptalk annotate
+    --task function``) into ExposureProbe records instead, for ``measure --probes``.
+    """
     benchmark = load_yaml(benchmark_file)
+    if source is Importer.peptalk_function:
+        mapping = (load_yaml(id_map)["probes"] if id_map else None)
+        try:
+            probes = probes_importer.peptalk_function_probes(
+                benchmark, peptalk_importer.read_jsonl(inputs), mapping
+            )
+        except ValueError as exc:
+            raise typer.BadParameter(str(exc)) from exc
+        require_valid({"probes": probes}, "ProbeSet", output)
+        write_predictions(benchmark["id"], probes, output, key="probes")
+        typer.echo(f"wrote {len(probes)} probes to {output}")
+        return
     try:
         if source is Importer.peptalk:
             if any(value is not None for value in (condition, predictor, model)):

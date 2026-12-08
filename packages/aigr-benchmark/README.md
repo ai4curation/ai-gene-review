@@ -33,15 +33,29 @@ Prefer the PyPI release once there is one. Pin a commit for reproducibility.
 ## Command line
 
 ```bash
-aigr-benchmark build    <id>-spec.yaml -o benchmarks/<id>    # draw items -> <id>.yaml
+aigr-benchmark build    <id>-spec.yaml -o benchmarks/<id>    # draw and measure items -> <id>.yaml
+aigr-benchmark measure  benchmarks/<id>/<id>.yaml [--probes probes.jsonl]  # remeasure prior knowledge in place
 aigr-benchmark check    benchmarks/<id>/<id>.yaml             # -> <id>-check-report.{yaml,md}
 aigr-benchmark export   benchmarks/<id>/<id>.yaml             # -> run-inputs/ (FASTA, claims, baseline GOA)
 aigr-benchmark import   benchmarks/<id>/<id>.yaml runs/blind.jsonl --from peptalk -o predictions.jsonl
+aigr-benchmark import   benchmarks/<id>/<id>.yaml runs/function.jsonl --from peptalk-function -o probes.jsonl
 aigr-benchmark score    benchmarks/<id>/<id>.yaml -p predictions.jsonl
 aigr-benchmark validate benchmarks/<id>/<id>.yaml --class Benchmark
 ```
 
 `ai-gene-review benchmark <command>` is the same Typer app.
+
+## Prior knowledge
+
+Each target records what was knowable before the cutoff, one measure per
+route: the protein's own experimental annotations, predictions on it (IBA,
+IEA, ISS/ISO), experimental annotations of PANTHER homologs in other species,
+papers before the baseline and each predictor's training cutoff, UniProt text,
+and (from identity probes) whether a model names the protein from sequence.
+Difficulty and the legacy CAFA knowledge label are derived from these
+(`aigr_benchmark.knowledge`), and specs filter (`target_filters`) and
+stratify (`strata`, `stratify_by`) on any of them; check and score reports
+break results down by stratum. See the guide for the rules.
 
 ## Library
 
@@ -49,6 +63,7 @@ aigr-benchmark validate benchmarks/<id>/<id>.yaml --class Benchmark
 from aigr_benchmark.checks import validate_schema, feature_label, uniprot_leakage
 from aigr_benchmark.predictions import read_prediction_set, verdicts
 from aigr_benchmark.run import score
+from aigr_benchmark.knowledge import measure_items, grade_difficulty, holds
 from aigr_benchmark.datamodel.benchmark_model import Benchmark, Prediction
 ```
 

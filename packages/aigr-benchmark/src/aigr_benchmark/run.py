@@ -26,6 +26,13 @@ from typing import Any
 import yaml
 
 from aigr_benchmark.checks import Context
+from aigr_benchmark.knowledge import (
+    as_text,
+    check_spec_paths,
+    in_stratum,
+    resolve,
+    stratify_by,
+)
 from aigr_benchmark.predictions import (
     SHUFFLED,
     Verdicts,
@@ -180,7 +187,56 @@ def score(benchmark: dict, verdicts: Verdicts, inputs: list[str]) -> dict[str, A
             score_row(c, m, r, counts) for (c, m, r), counts in sorted(overall.items())
         ],
         "item_scores": per_item,
+        "stratum_scores": stratum_scores(benchmark, verdicts),
     }
+
+
+def target_strata(benchmark: dict, item: dict, target: dict, predictor: str) -> list[tuple[str, str]]:
+    """(stratum, value) labels of one target, reading per-predictor measures for ``predictor``."""
+    spec = benchmark["spec"]
+    labels = [(path, as_text(resolve(path, target, item, predictor))) for path in stratify_by(spec)]
+    labels += [
+        (f"stratum:{s['name']}", "in" if in_stratum(s, target, item, predictor) else "out")
+        for s in spec.get("strata") or []
+    ]
+    return labels
+
+
+def stratum_scores(benchmark: dict, verdicts: Verdicts) -> list[dict]:
+    """ConditionScore rows of target-derived queries per stratum value.
+
+    Every stratify_by measure is a dimension, one row per value; every named
+    stratum gives an in and an out row. Per-predictor measures (training
+    cutoff, exposure) are read for the predictor being scored, so a target can
+    sit in different strata for different predictors.
+    """
+    check_spec_paths(benchmark["spec"])
+    tallies: dict[tuple[str, str, str, str, str], Counter] = {}
+    for condition, predictor in sorted({(c, p) for c, p, _, _ in verdicts}):
+        shuffled_asked = any(
+            c == condition and p == predictor and t.startswith(SHUFFLED)
+            for c, p, _, t in verdicts
+        )
+        for item in benchmark["items"]:
+            for target in item["target_annotations"]:
+                term = target["term"]["id"]
+                role = "NEGATED_TARGET" if target.get("negated") else "TARGET"
+                asked = [(term, role)]
+                if shuffled_asked and role == "TARGET":
+                    asked.append((SHUFFLED + term, "SHUFFLED_TARGET"))
+                labels = target_strata(benchmark, item, target, predictor)
+                for key_term, query_role in asked:
+                    verdict = verdicts.get((condition, predictor, item["id"], key_term), "missing")
+                    for stratum, value in labels:
+                        key = (stratum, value, condition, predictor, query_role)
+                        tallies.setdefault(key, Counter())[verdict] += 1
+    order = {s: i for i, s in enumerate(dict.fromkeys(k[0] for k in tallies))}
+    return [
+        score_row(condition, predictor, role, counts, stratum=(stratum, value))
+        for (stratum, value, condition, predictor, role), counts in sorted(
+            tallies.items(), key=lambda kv: (order[kv[0][0]], kv[0][1:])
+        )
+    ]
 
 
 def score_row(
@@ -189,6 +245,7 @@ def score_row(
     role: str,
     counts: Counter,
     item_id: str | None = None,
+    stratum: tuple[str, str] | None = None,
 ) -> dict:
     """ConditionScore dict.
 
@@ -198,6 +255,8 @@ def score_row(
     row: dict[str, Any] = {"condition": condition, "predictor": predictor}
     if item_id:
         row["item_id"] = item_id
+    if stratum:
+        row["stratum"], row["stratum_value"] = stratum
     row.update(
         {
             "role": role,
@@ -224,4 +283,31 @@ def score_markdown(report: dict) -> str:
         f"{r['n_uncertain']} | {r['n_missing']} |"
         for r in report["condition_scores"]
     ]
+    strata = [r for r in report.get("stratum_scores") or [] if r["role"] == "TARGET"]
+    if strata:
+        lines += [
+            "",
+            "## Positive targets by prior-knowledge stratum",
+            "",
+            "Yes rate is yes / (n - missing). Per-predictor measures are read for the "
+            "predictor in the row. The YAML report also has NOT and shuffled targets.",
+            "",
+            "| stratum | value | condition | predictor | n | yes | no | uncertain | missing | yes rate |",
+            "|---|---|---|---|---|---|---|---|---|---|",
+        ]
+        lines += [
+            f"| {r['stratum']} | {r['stratum_value']} | {r['condition']} | {r['predictor']} | {r['n']} | "
+            f"{r['n_yes']} | {r['n_no']} | {r['n_uncertain']} | {r['n_missing']} | {yes_rate(r)} |"
+            for r in strata
+        ]
     return "\n".join(lines) + "\n"
+
+
+def yes_rate(row: dict) -> str:
+    """Yes / answered, as text.
+
+    >>> yes_rate({"n": 4, "n_yes": 1, "n_missing": 2}), yes_rate({"n": 1, "n_yes": 0, "n_missing": 1})
+    ('0.50', '')
+    """
+    answered = row["n"] - row["n_missing"]
+    return f"{row['n_yes'] / answered:.2f}" if answered else ""
