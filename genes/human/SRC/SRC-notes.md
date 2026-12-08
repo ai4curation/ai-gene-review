@@ -143,4 +143,6 @@ Summary:
   claims. PMID:18541665 shows that PACAP38 activates Rin downstream of Src;
   the neurite-elongation assay used PP2 rather than a Src-specific perturbation,
   so `GO:0010976` positive regulation of neuron projection development is left
-  as a suggested question.
+  as a suggested question. `GO:0046579` positive regulation of Ras protein
+  signal transduction would be the only within-branch Rin refinement, but it is
+  also in the Ras-family target branch slated for removal.
