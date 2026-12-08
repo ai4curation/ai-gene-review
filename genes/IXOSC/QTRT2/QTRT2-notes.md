@@ -35,13 +35,14 @@ enzyme-substrate adaptor rather than as the catalytic transglycosylase
 [PMID:34241577].
 
 The original mouse study found functional cooperativity between mouse TGT/QTRT1
-and QTRTD1/QTRT2 and reported that the Qv1 splice form was stably associated
-with mitochondria, possibly recruiting TGT weakly to the outer mitochondrial
-membrane [PMID:19414587]. That supports a mammalian mitochondrial-membrane
-lead, but the B7Q5K1 UniProt entry itself propagates only cytoplasm by HAMAP and
-does not curate a mitochondrial membrane association. I therefore kept the
-cytoplasm row as non-core and marked the two ARBA organelle-membrane rows as
-over-annotated.
+and QTRTD1/QTRT2 and reported that the predominant adult Qv1 splice form was
+stably associated with mitochondria, possibly recruiting TGT weakly to the outer
+mitochondrial membrane [PMID:19414587]. Mouse QTRT2/B8ZXI1 carries a curated
+cytoplasmic-side-of-mitochondrial-outer-membrane annotation, so that location is
+a real mammalian lead, but the B7Q5K1 UniProt entry itself propagates only
+cytoplasm by HAMAP and does not curate a mitochondrial membrane association. I
+therefore kept the cytoplasm row as non-core and marked the two ARBA
+organelle-membrane rows as over-annotated queries rather than deletion requests.
 
 ## PAINT candidate
 
