@@ -17,6 +17,11 @@
   Grigore and Meade 2006 then demonstrated LDH1A/LDH1B proton-pump activity in
   yeast, including LDH1A support of growth at pH 3 and LDH1A-driven medium
   acidification.
+- The PMID:2469011 abstract says ATPase 1a/H1A RNA was present in both
+  developmental forms and ATPase 1b/H1B was much more abundant in amastigotes;
+  H1B's P12522 UniProt developmental-stage line agrees with that direction,
+  while P11718's H1A promastigote-enrichment line is recorded as a suspected
+  UniProt CC:DEVELOPMENTAL STAGE source-text discrepancy to check.
 - Candidate IBA scope query, not an asserted PAINT defect: local
   `just fetch-panther-paint PTHR42861` resolved a GO-Central IBD for P-type
   proton-exporting transporter activity on PTN000644064, a eukaryotic

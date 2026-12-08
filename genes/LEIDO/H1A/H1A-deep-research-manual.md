@@ -14,9 +14,9 @@ was very similar to its upstream neighbor (ATPase 1a)."].
 
 The strongest direct activity paper is Grigore and Meade 2006, which expressed
 LDH1A and LDH1B in a *Saccharomyces cerevisiae* strain deficient in endogenous
-H+-ATPase activity. Their abstract reports that LDH1A supports growth at pH 3
-and acidifies the medium, demonstrating that LDH1A encodes a functional proton
-pump [PMID:16442543, "LDH1A shows a greater ability to acidify media."].
+H+-ATPase activity. Their abstract reports the isoform difference for both
+traits, demonstrating that LDH1A encodes a functional proton pump
+[PMID:16442543, "LDH1A, but not LDH1B, supports yeast growth at pH 3 and LDH1A shows a greater ability to acidify media."].
 Swiss-Prot curates P11718 with EC 7.1.2.1/Rhea:20852, cell-membrane location,
 and Type IIIA P-type cation-transport ATPase family membership.
 
