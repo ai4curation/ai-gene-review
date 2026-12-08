@@ -59,3 +59,10 @@ The human isolated NC1 study and the complete available chick self-assembly abst
 The description now includes the hypertrophic-chondrocyte context from the official COL10A1 record and the dominant Schmid metaphyseal chondrodysplasia relationship from the clinical source. It does not attribute tissue-expression evidence to the PMID:8554571 abstract. The source-specific skeletal-development assertion remains: structural participation can support a developmental role, but the available clinical/assembly evidence does not resolve the narrower cartilage-to-bone conversion or cartilage-development process. No new mineralization process is inferred from expression or disease alone.
 
 [UniProt Q03692](https://www.uniprot.org/uniprotkb/Q03692/entry) lists calcium-coordinating residues 626, 627, 633 and 634. All these features refer to PMID:11839302/PDB 1GR3, so this is corroborating annotation of the same original structural result, not an independent second experiment. The existing non-core calcium-binding assertion retains the isolated human construct and no mineral-nucleation or native stoichiometry claim.
+## 2026-12-06 LIGANDS_IN_SIGNALING: DDR2 ligand
+
+Collagen X is a DDR2 ligand: "Collagen X bound to the DDR2 extracellular domain with high affinity and stimulated DDR2 autophosphorylation, the first step in transmembrane signalling." [PMID:16806867].
+
+This adds NEW receptor ligand activity (GO:0048018, enables) and NEW involved_in collagen-activated tyrosine kinase receptor signaling (GO:0038063), both IC, with a matching core function. The qualifier is enables, as for COL1A1, because collagen X is an alpha-1(X) homotrimer. The evidence code is IC rather than IDA because the collagen X in that study may not be human.
+
+Comparator check: QuickGO by term id (GO:0038063, human, exact; 26 hits) lists the collagen IV chains COL4A2 and COL4A6 by IBA in the same ligand role.

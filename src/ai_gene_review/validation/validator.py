@@ -34,15 +34,23 @@ from ai_gene_review.validation.action_consistency import (
     go_ancestors,
 )
 from ai_gene_review.validation.nd_policy import check_nd_policy
+from ai_gene_review.validation.ontology_change_policy import (
+    check_ontology_change_policy,
+)
 from ai_gene_review.validation.paint_loss_check import check_paint_losses, has_paint_losses
 from ai_gene_review.validation.decomposition import (
     check_decomposition,
     go_is_a_ancestors,
     go_names,
 )
+from ai_gene_review.validation.ec_class_consistency import (
+    check_ec_class_consistency,
+    go_term_ecs,
+)
 from ai_gene_review.validation.protein_binding_policy import (
     check_protein_binding_policy,
 )
+from ai_gene_review.validation.cytoplasm_policy import check_cytoplasm_policy
 from ai_gene_review.validation.validation_report import (
     ValidationReport,
     ValidationSeverity,
@@ -57,6 +65,12 @@ from ai_gene_review.validation.uniprot_quote_source import (
     validate_uniprot_quote_sources,
 )
 from ai_gene_review.validation.goa_support import validate_goa_support
+from ai_gene_review.validation.lrv_upgrade_baseline import baseline_note, baselined_cause
+from ai_gene_review.validation.tree_evidence import check_tree_evidence
+from ai_gene_review.validation.obsolete_authored_terms import (
+    build_label_lookup,
+    check_obsolete_authored_terms,
+)
 from ai_gene_review.validation.source_statement_defects import validate_statement_defects
 from ai_gene_review.mod_providers import is_mod_description_file
 from ai_gene_review.taxon import is_ncbitaxon_curie
@@ -245,6 +259,12 @@ def validate_reference_finding_supporting_text(
                 suggestion = (
                     "Replace the quote with an exact substring from the cached publication"
                 )
+            # A failure listed in the linkml-reference-validator 0.9 upgrade baseline
+            # is a warning for its grace period; the baseline only shrinks.
+            cause = baselined_cause(path, reference_id, supporting_text)
+            if cause is not None:
+                severity = ValidationSeverity.WARNING
+                message += baseline_note(cause)
             report.add_issue(
                 severity,
                 f"{prefix} for {reference_id}: {message}",
@@ -398,17 +418,18 @@ def validate_gene_review(
         check_best_practices_rules(
             data,
             report,
-            yaml_file_path if check_goa else None,
+            yaml_file_path,
             check_supporting_text=check_supporting_text,
             progress_callback=progress_callback,
             publications_dir=publications_dir,
             check_ontology=check_ontology,
+            check_goa=check_goa,
         )
         # Local sources need no network, so this runs even when reference
         # validation is off (validate-all's best-practices pass): the external
         # validator skips file: and Reactome: quotes entirely.
         validate_local_source_quotes(data, report, yaml_file_path)
-        validate_uniprot_quote_sources(data, report)
+        validate_uniprot_quote_sources(data, report, yaml_file=yaml_file_path)
         validate_record_sections(data, report)
         validate_goa_support(data, report, yaml_file_path)
         validate_statement_defects(data, report)
@@ -472,6 +493,7 @@ def check_best_practices_rules(
     progress_callback: Optional[Callable] = None,
     publications_dir: Optional[Path] = None,
     check_ontology: bool = False,
+    check_goa: bool = True,
 ) -> None:
     """Check for best practices and add soft failures (warnings).
 
@@ -500,7 +522,26 @@ def check_best_practices_rules(
     validate_alternative_records(data, report)
     validate_gene_model_issues(data, report)
     check_protein_binding_policy(data, report)
-    check_nd_policy(data, report)
+    # Eukaryotic GO:0005737 is never a core location (projects/CYTOPLASM.md). The
+    # domain comes from the UniProt record beside the review; with the ontology, the
+    # advice names any asserted location that makes the row TOO_GENERAL.
+    check_cytoplasm_policy(
+        data,
+        report,
+        Path(yaml_file) if yaml_file is not None else None,
+        ancestors=go_ancestors() if check_ontology else None,
+    )
+    check_nd_policy(data, report, yaml_file)
+    check_tree_evidence(data, report, Path(yaml_file) if yaml_file is not None else None)
+    check_ontology_change_policy(data, report)
+    # Author-supplied GO ids are checked for obsoletion here because neither the
+    # (deliberately absent) existing-annotation id check nor the core_functions
+    # dynamic enums reach it: an obsoleted term is still branch-reachable.
+    check_obsolete_authored_terms(
+        data,
+        report,
+        build_label_lookup(get_project_root(), use_ontology=check_ontology),
+    )
     check_decomposition(
         data,
         report,
@@ -511,6 +552,8 @@ def check_best_practices_rules(
     check_action_consistency(
         data, report, ancestors=go_ancestors() if check_ontology else None
     )
+    if check_ontology and yaml_file is not None:
+        check_ec_class_consistency(data, report, Path(yaml_file), go_term_ecs())
     if has_paint_losses(data):
         from ai_gene_review.validation.module_validator import load_paint_index
 
@@ -720,6 +763,12 @@ def check_best_practices_rules(
                         action = review["action"]
                         # Skip PENDING actions in consistency check
                         if action == "PENDING":
+                            continue
+                        # A NOT row asserts the opposite claim to the positive
+                        # rows on the same term, so its action is not expected
+                        # to match theirs (accepting a function and removing
+                        # its contradicting negation is consistent).
+                        if annotation.get("negated"):
                             continue
                         evidence_code = annotation.get("evidence_type", "unknown")
 
@@ -1023,14 +1072,20 @@ def check_best_practices_rules(
                             suggestion="Either use a term from ACCEPTED/NEW existing annotations/proposed replacements, or add supported_by references",
                         )
 
-                    # A core function with a BIOLOGY gap on the MF aspect may be a contested
-                    # activity deliberately left out of the NEW rows. The gap need not be about
-                    # this term, so keep the issue but lower it to INFO and drop the NEW advice.
+                    # A BIOLOGY gap on the MF aspect may mark a contested activity deliberately
+                    # left out of the NEW rows. Read the core function's own gaps, and the
+                    # top-level gaps only when this is the review's only core function. The
+                    # gap need not be about this term, so keep the issue but lower it to
+                    # INFO and drop the NEW advice.
+                    candidate_gaps = list(core_func.get("knowledge_gaps") or [])
+                    if len(data["core_functions"]) == 1:
+                        candidate_gaps += data.get("knowledge_gaps") or []
                     has_mf_gap = any(
                         isinstance(gap, dict)
-                        and "BIOLOGY" in (gap.get("gap_kind") or [])
+                        and isinstance(gap.get("gap_kind"), list)
+                        and "BIOLOGY" in gap["gap_kind"]
                         and gap.get("dark_aspect") == "MF_DARK"
-                        for gap in core_func.get("knowledge_gaps") or []
+                        for gap in candidate_gaps
                     )
                     if not is_from_annotations and has_support:
                         report.add_issue(
@@ -1038,7 +1093,7 @@ def check_best_practices_rules(
                             f"Core function term {term_id} ({term_label}) is not reflected in existing_annotations block",
                             path=f"core_functions[{i}].molecular_function",
                             suggestion=(
-                                "The core function has an MF_DARK knowledge gap; if that gap is about this "
+                                "The review has an MF_DARK knowledge gap; if that gap is about this "
                                 "activity, leaving it out of NEW rows is intended"
                                 if has_mf_gap
                                 else "Consider adding this term to existing_annotations with action: NEW if it's a novel annotation"
@@ -1225,7 +1280,7 @@ def check_best_practices_rules(
         )
 
     # Validate against GOA file if enabled
-    if yaml_file is not None and "existing_annotations" in data:
+    if check_goa and yaml_file is not None and "existing_annotations" in data:
         if progress_callback:
             progress_callback("Validating against GOA")
         goa_validator = GOAValidator()

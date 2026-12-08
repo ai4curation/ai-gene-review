@@ -23,7 +23,9 @@ def build_supporting_text_validator(publications_dir: Optional[Path] = None):
     bracketed chemical notation such as ``[4Fe-4S]`` or ``[Na(+)]`` from being
     stripped as citation markers, and ``skip_prefixes`` / ``unknown_prefix_severity``.
     ``cache_dir`` is taken from ``publications_dir`` and ``fetch_full_text`` is
-    forced off regardless of what the config declares.
+    forced off regardless of what the config declares. A literature quote may
+    also match the cached record's title (see ``title_matching``), or exactly match
+    an excerpt in ``signed_excerpts/<STEM>.yaml`` (``signed_excerpts_dir``).
     """
     project_root = Path(__file__).resolve().parents[3]
     if publications_dir is None:
@@ -35,6 +37,9 @@ def build_supporting_text_validator(publications_dir: Optional[Path] = None):
         )
     except ImportError:
         return None, publications_dir
+    from ai_gene_review.validation.title_matching import install_title_matching
+
+    install_title_matching()
 
     config_data: dict = {}
     config_path = project_root / "conf" / "reference_validator_config.yaml"
@@ -45,13 +50,15 @@ def build_supporting_text_validator(publications_dir: Optional[Path] = None):
 
     # The caller owns the cache directory; never let the config's relative
     # cache_dir override the resolved absolute path. Resolve reference_base_dir
-    # against the project root so file: references still resolve, and force
+    # and signed_excerpts_dir against the project root so file: references and
+    # signed excerpts still resolve from any working directory, and force
     # full-text fetching off (the findings path only checks cached text).
     config_data["cache_dir"] = publications_dir
     config_data["fetch_full_text"] = False
-    reference_base_dir = config_data.get("reference_base_dir")
-    if reference_base_dir is not None and not Path(reference_base_dir).is_absolute():
-        config_data["reference_base_dir"] = project_root / reference_base_dir
+    for key in ("reference_base_dir", "signed_excerpts_dir"):
+        value = config_data.get(key)
+        if value is not None and not Path(value).is_absolute():
+            config_data[key] = project_root / value
 
     config = ReferenceValidationConfig(**config_data)
     return SupportingTextValidator(config), publications_dir

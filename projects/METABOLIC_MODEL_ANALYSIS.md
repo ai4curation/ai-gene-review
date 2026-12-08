@@ -2,6 +2,7 @@
 title: "Metabolic Model Analysis Project"
 maturity: MATURE
 tags: [PIPELINE, FLAGSHIP, EVALUATION]
+collections: [MODELS]
 species: [METEA, ECOLI, human]
 genes: [ecm, sucB, mdcD, gcvP, rbsD, glgX, HADHB, CPT1C]
 manifest:
@@ -11,6 +12,7 @@ manifest:
   artifacts:
     - href: https://claude.ai/artifact/JcAT9tMrYkugHrVWdvf4jf
       title: Project brief
+index_group: CROSS_CUTTING
 ---
 
 # Metabolic Model Analysis Project
