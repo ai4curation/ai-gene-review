@@ -190,3 +190,10 @@ The raw PTHR23255 PAINT TSV at the reviewed revision lists PTN000583833 GO:00099
 PMID:11266516, PMID:21791611 and PMID:18974388 are contextual interaction evidence and return to MEDIUM relevance. PMID:15611116 remains HIGH because its cached abstract explicitly describes ALK1-centered binding identification, domain mapping and signaling inhibition. Relevance and full-text access are separate judgments.
 
 Proliferation is refined to the positive child because PMID:20406889 directly tested that directional response in specified endothelial systems. Migration remains direction-neutral because the source discusses opposite directions across ligand contexts. Both outcomes are non-core. Redundant additional_reference_ids on rows 64 and 108 are removed while their supported_by references remain.
+
+
+## 2026-12-08 Residual kinase-binding evidence follow-up
+
+2026-12-08 — Residual PR review follow-up: the preceding CK2beta-specific MARK_AS_OVER_ANNOTATED decision is superseded by KEEP_AS_NON_CORE at the gene-claim level. ALK1 binding to receptor kinases independently supports GO:0019901. The distinct CK2beta evidence-mapping concern is preserved as WRONG_TERM / CHECK / PROBABLE for ARUK_UCL, which the schema explicitly uses for the native BHF-UCL provider. The regulatory-subunit interaction remains supported; no CK2 holoenzyme association or replacement complex-binding term is inferred. The source defect is NOT_REPORTED. This follows hosted review 6249190539 on commit 86fe971e4ace7cb58e5ba96f6c1d53d793c137f0 and does not change native annotation identities, evidence codes or partners.
+
+The regulator-binding comparators and source-provider mapping are recorded in the retained evidence audit. This change supersedes the earlier term-level MARK_AS_OVER_ANNOTATED decision while preserving the original CK2beta quotation and all native row fields. Independent ALK5 and TGFBR2 references corroborate the gene-level claim; they do not establish a CK2 catalytic-subunit interaction.
