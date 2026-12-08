@@ -39,13 +39,16 @@ human WDR12/Q9GZL7 returned 46 total QuickGO rows, including five
 `GO:0070545` PeBoW complex rows.
 
 A simple Kyte-Doolittle 19-residue window scan of B7QIN3 found the strongest
-hydrophobic segment over residues 55-73, overlapping the UniProt 53-73
-transmembrane feature, and did not find an N-terminal window above the common
-transmembrane-helix threshold of 2.0. That low-stringency check supports
-UniProt's single C-terminal helix rather than a two-pass hairpin. Because
-residue 74 is the only residue after that predicted helix and UniProt curates
-no signal peptide, SMIM7 has a tail-anchor-like architecture with its residues
-1-52 expected on the cytosolic side of the membrane.
+hydrophobic segment over residues 55-73, with a mean score of 2.29 overlapping
+the UniProt 53-73 transmembrane feature, and found a weaker best N-terminal
+window over residues 1-19 with a mean score of 1.80, above a permissive 1.6
+threshold but below the common transmembrane-helix threshold of 2.0. That
+low-stringency check supports UniProt's single C-terminal helix rather than a
+two-pass hairpin. The charge distribution over residues 1-52 is roughly
+balanced, so the positive-inside rule gives no independent topology signal.
+Because residue 74 is the only residue after that predicted helix and UniProt
+curates no signal peptide, SMIM7 has a tail-anchor-like architecture with its
+residues 1-52 expected on the cytosolic side of the membrane.
 
 PubMed searches for `B7QIN3`, `ISCW013552`, `SMIM7`, `small integral membrane
 protein 7`, `C19orf42` and `RP11-909N17.2` found no direct publication on the
