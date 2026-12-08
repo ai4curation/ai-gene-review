@@ -33,10 +33,10 @@ activation and type II interferon-mediated signaling pathway. The first two
 process rows include human IFNG itself as a seed or rest on the same
 one-to-one-ortholog branch, as captured in `IFNG-phylo.yaml`.
 
-The older `GO:0006959` humoral immune response row at `PTN000152037` was
-weaker: it rests on a single mouse seed at an Amniota node. IFNG is broadly
-immunoregulatory, but this row was marked over-annotated in the gene review
-rather than treated as a conserved IFNG core assertion.
+The older `GO:0006959` humoral immune response row at `PTN000152037` is an
+Amniota placement seeded from mouse Ifng. The phylogenetic summary places human
+IFNG below that speciation node without an intervening duplication, so the row
+was kept as a true but non-core inherited immune output.
 
 ## Contextual rows
 
