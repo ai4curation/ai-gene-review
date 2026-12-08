@@ -13,11 +13,12 @@ and host cytoplasm during liver-stage development [PMID:20361051].
 
 That paper supports the existing GOA cellular-component rows for extracellular
 region and host cell cytoplasm and the UniProt SubCell-derived microneme and
-secretory-vesicle rows. It also supports a missing molecular-function row:
-`GO:0004869` cysteine-type endopeptidase inhibitor activity. The later
-structure paper is abstract-only in our cache but confirms that the PbICP
-C-terminal inhibitory domain forms a chagasin-like fold in complex with
-falcipain-2 [PMID:21742259].
+secretory-vesicle rows. It also supports missing rows for `GO:0020004`
+symbiont-containing vacuolar space, `GO:0004869` cysteine-type endopeptidase
+inhibitor activity, and `GO:0010951` negative regulation of endopeptidase
+activity. The later structure paper is abstract-only in our cache but confirms
+that the PbICP C-terminal inhibitory domain forms a chagasin-like fold in
+complex with falcipain-2 [PMID:21742259].
 
 Boysen and Matuschewski then disrupted `icp` in *P. berghei* and found that
 blood infection, oocyst formation and sporogony proceeded, but hemocoel
