@@ -78,3 +78,74 @@ activity, type I`. That term is legacy-compatible with some ALK1 biology, but it
 does not name the BMP9-bound receptor state depicted in this model. The activity
 should use `GO:0098821 BMP receptor activity`, supported by the BMP9/BMP10
 functional receptor work and by the BMP9-ALK1-ActRIIB ternary structure.
+
+
+## 2026-12-08 ClinGen source audit
+
+This follow-up re-examines all 132 native annotation contexts. It preserves the
+BMP9/BMP10 receptor core, all machine-supplied evidence identities and the NOT
+flag, and proposes no new annotations. Falcon authentication and the
+Perplexity-lite fallback quota prevented provider research; the work below is
+manual primary-source research. All 28 original publication caches were present
+and were kept unchanged.
+
+### Interactions and ontology scope
+
+This section supersedes the blanket removal policy in the earlier interaction
+paragraph. Supported generic interactions are retained as non-core when a more
+specific activity is not established. Unavailable ALK1-specific assays remain
+undecided rather than being rejected from an abstract. Nuclear receptor binding
+to LXRbeta and binding to receptor kinases can be stated more specifically
+[PMID:12393874; PMID:14580334; PMID:8242742]. The exact PDXDC2P pairs are supported
+by official IntAct records [EBI-21891905](https://www.ebi.ac.uk/intact/interaction/EBI-21891905)
+and [EBI-54792451](https://www.ebi.ac.uk/intact/interaction/EBI-54792451)
+[PMID:28514442; PMID:33961781]; these support association, without proving a direct
+binary or physiological mechanism.
+
+Primary figure inspection confirms ALK1 in the InhBP comparison (Fig. 5,
+PMID:11266516), both S- and L-endoglin constructs in the isoform comparison
+(Fig. 3, PMID:18974388), and ALK1 in the TSC-22 receptor comparison (Fig. 2C,
+PMID:21791611). The GDF7 and TGFBRAP1 panels remain unverified
+[PMID:16049014; PMID:11278302]. These distinctions avoid treating the gene
+foregrounded by an abstract as the only protein tested.
+
+CK2beta is an ALK1 interactor, not the catalytic kinase subunit. The full online
+Results (Figs. 1-4) and separate CK2alpha kinase control (Supplementary Fig. 1)
+support generalizing that evidence-specific binding term, while other receptor
+interactions support the separate electronic kinase-binding assertion
+[PMID:19592636]. Its local cache contains Abstract and Discussion but omits
+Methods and Results despite its full-text flag. The same limitation applies to
+PMID:19366699; the online Methods/Fig. 7 supply the DNA-synthesis assay context.
+Reference-only support records these online checks without inventing cached
+quotations.
+
+The epidermal wound-spreading removal is retained after checking full Methods
+and Figs. 3-6: the cells tested are endothelial, whereas GO:0035313 requires
+epidermal continuity [PMID:12453878]. Conversely, QuickGO places endothelial
+tube morphogenesis GO:0061154 under epithelial tube morphogenesis GO:0060562;
+the broader term is refined, not rejected for being epithelial
+[PMID:19592636, Fig. 8B and Matrigel methods].
+
+### Developmental inference and experimental endpoints
+
+The PAINT assertion for dorsal/ventral patterning is explicitly at Bilaterian
+node PTN000583833. The cached PTHR23255 PAINT record and ACVRL1 phylogeny place
+ALK1 below this ancestor across a later duplication. Endothelial specialization
+does not establish loss, so the prior over-propagation claim becomes unresolved.
+This judgment does not use donor count or target-self evidence as a defect.
+
+QuickGO traces both mouse Q61288 endothelial-differentiation signs to
+PMID:20406889. The review distinguishes differentiation from proliferation
+instead of treating opposite signs as inherently contradictory. Broad process
+terms are refined only where the evidence supports the particular replacement.
+
+The NOT cushion-transition donor is mouse Q61288, BHF-UCL IMP, PMID:12941632.
+Indexed primary Results pp. 243-245/Fig. 6 describe preserved EMT and collagen
+invasion in Alk1-null AVC explants. This supports no detectable requirement in
+that assay, without excluding indirect cardiovascular effects. Relevant indexed
+passages were inspected; direct retrieval did not expose the whole article and
+the local cache remains abstract-only.
+
+Source access was assessed per experiment, rather than inferred from a cache's
+full-text flag. Earlier notes and session histories remain available as the
+record of the preceding review.
