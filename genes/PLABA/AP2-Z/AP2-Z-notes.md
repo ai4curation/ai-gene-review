@@ -20,12 +20,14 @@ forming mature ookinetes [PMID:35947628].
 
 The existing `GO:0003677` DNA binding row is therefore correct but less
 specific than the evidence: AP2-Z is a zygote sequence-specific DNA-binding
-transcription factor, so `GO:0000981` is a better molecular-function term.
-Likewise, the `GO:0006351` DNA-templated transcription row should be refined to
-`GO:0045944` positive regulation of transcription by RNA polymerase II: AP2-Z
-activates the Pol-II zygote program but is not the polymerase machinery that
-directly synthesizes RNA. The nucleus, chromosome and development-of-symbiont
-rows match the localization, ChIP-seq and knockout data [PMID:35947628].
+transcription factor, so `GO:0000977` and `GO:0000981` are better
+molecular-function terms. Likewise, the `GO:0006351` DNA-templated
+transcription row should be refined to `GO:0045944` positive regulation of
+transcription by RNA polymerase II: AP2-Z direct targets are enriched among
+genes downregulated in `ap2-z` mutants even though the mutant transcriptome also
+has upregulated genes, and AP2-Z is not the polymerase machinery that directly
+synthesizes RNA. The nucleus, chromatin and development-of-symbiont rows match
+the localization, ChIP-seq and knockout data [PMID:35947628].
 
 ## PANTHER and PAINT
 
