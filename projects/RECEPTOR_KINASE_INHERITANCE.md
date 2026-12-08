@@ -9,7 +9,7 @@ index_group: CROSS_CUTTING
 species: [human, mouse, rat, DANRE, DROME, HORSE, EQUAS]
 genes: [TGFBR3, FGFRL1, EFEMP1, EFNA4, ROR1, ROR2, ENG, EGFR, EPHB4, DDR1, DDR2, FLT4, AMHR2]
 autolink_exclude: [FGF, VEGF, PDGF, EGF, HGF, SCF, BMP, TGF]
-last_reviewed: '2026-12-07'
+last_reviewed: '2026-12-08'
 manifest:
   artifacts:
     - href: https://claude.ai/artifact/Nh53LRfuCneZN9LyEVYKbB
@@ -215,8 +215,8 @@ proposed_ontology_changes:
     their ephrin receptor rows can stay and no longer contradict their NOT rows. It
     does not make a ligand-named term right for decoys, co-receptors and secreted
     proteins (FGFRL1, NRP1, NRP2, PDGFRL, TGFBR3), because a reparented term still
-    says the protein transmits the signal across the plasma membrane and is part of
-    the receptor's signaling pathway. Under any option the rule is a ligand-named
+    says, in its definition text, that the protein transmits the signal across the
+    plasma membrane. Under any option the rule is a ligand-named
     receptor term for proteins that transduce the signal, GO:0015026 coreceptor
     activity plus a ligand-binding term for proteins that present the ligand to a
     receptor, and a ligand-binding term alone for decoys. The alternative (option B),
@@ -306,13 +306,14 @@ proposed_ontology_changes:
     proposal 3 on the project page) would remove that kinase claim, the most serious
     error, but not the rest of what the mapping asserts: GO:0005021 would still be
     defined as combining with a VEGF receptor ligand and transmitting the signal
-    across the plasma membrane, with has_part ligand binding and part_of the VEGF receptor signaling pathway, so every
-    neuropilin would still be annotated as a transducer of the VEGF signal. Whether
-    neuropilins transduce a VEGF signal through their own short cytoplasmic tail is
-    disputed, and a family-wide mapping should not assert it. The mapping should be
+    across the plasma membrane, so every neuropilin would still be annotated as a
+    transducer of the VEGF signal. That neuropilins transduce a VEGF signal through
+    their own short cytoplasmic tail is not established by the evidence we could
+    cite, and a family-wide mapping should not assert it. The mapping should be
     removed or repointed under every outcome of proposal 3, to GO:0015026 coreceptor
-    activity and/or GO:0038085 vascular endothelial growth factor binding. Not yet
-    filed with InterPro.
+    activity and/or GO:0038085 vascular endothelial growth factor binding. Removal is
+    the minimum request; repointing is the preferred form. Not yet filed with
+    InterPro.
   origin: SELF_PROPOSED
   confidence: PROBABLE
   request_status: NOT_FILED
@@ -537,11 +538,11 @@ Recorded structurally in the frontmatter, all `SELF_PROPOSED` and not yet filed:
 4. **Remove or repoint the InterPro2GO mapping of IPR014648 Neuropilin family to
    GO:0005021.** Option A of proposal 3 would remove the kinase claim this mapping makes,
    the most serious error, but GO:0005021 would still assert that every neuropilin
-   transmits the VEGF signal across the membrane and takes part in the VEGF receptor
-   pathway, and whether neuropilins transduce is disputed. The mapping should be
-   removed or repointed under every outcome of proposal 3, to GO:0015026 *coreceptor
-   activity* and/or GO:0038085 *vascular endothelial growth factor binding*. Not yet
-   filed with InterPro.
+   transmits the VEGF signal across the membrane, which the evidence we could cite
+   does not establish. The mapping should be removed or repointed under every outcome
+   of proposal 3, to GO:0015026 *coreceptor activity* and/or GO:0038085 *vascular
+   endothelial growth factor binding*; removal is the minimum request and repointing
+   the preferred form. Not yet filed with InterPro.
 
 ## Plan
 

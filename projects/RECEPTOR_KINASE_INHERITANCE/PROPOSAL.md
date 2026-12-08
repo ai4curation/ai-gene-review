@@ -90,8 +90,10 @@ says what it catalyses. This fixes the pseudokinase case exactly: EPHB6 and EPHA
 and transduce but do not catalyse, so their ephrin receptor rows can stay and no longer
 contradict their `NOT` *protein kinase activity* rows. It does not fix the decoys,
 co-receptors and secreted proteins (FGFRL1, NRP1, NRP2, PDGFRL, TGFBR3): a reparented
-ligand-named term still says the protein transmits the signal across the plasma
-membrane and is part of the receptor's signaling pathway. Under any option the rule is
+ligand-named term still says, in its definition text, that the protein transmits the
+signal across the plasma membrane. GO:0070123 has no such clause: it says the protein
+"facilitates ligand binding to type I and type II TGF-beta receptors", which is why
+proposal 1 can keep its ligand and pathway as `has_part` and `part_of`. Under any option the rule is
 a ligand-named receptor term for proteins that transduce the signal, GO:0015026
 *coreceptor activity* plus a ligand-binding term for proteins that present the ligand to
 a receptor, and a ligand-binding term alone for decoys. That is what proposal 1 does
@@ -160,11 +162,11 @@ While GO:0005021 is under GO:0004714, the mapping asserts receptor tyrosine kina
 activity on every neuropilin, which has a short cytoplasmic tail with no kinase domain.
 Option A would remove that kinase claim, the most serious error, but not the rest:
 GO:0005021 would still be defined as "combining with a VEGF receptor ligand and
-transmitting the signal across the plasma membrane", with `has_part` ligand binding and
-`part_of` the VEGF receptor signaling pathway, so every neuropilin would still be
+transmitting the signal across the plasma membrane", so every neuropilin would still be
 annotated as a transducer of the VEGF signal. Neuropilins bind VEGF and present it to
-the VEGF receptor kinases; whether they also transduce a VEGF signal through their own
-cytoplasmic tail is disputed, and a family-wide mapping should not assert it. The
-mapping should be removed or repointed under every outcome of proposal 3, to GO:0015026
-*coreceptor activity* and/or GO:0038085 *vascular endothelial growth factor binding*.
-Not yet filed with InterPro.
+the VEGF receptor kinases; that they also transduce a VEGF signal through their own
+cytoplasmic tail is not established by the evidence we could cite, and a family-wide
+mapping should not assert it. The mapping should be removed or repointed under every
+outcome of proposal 3, to GO:0015026 *coreceptor activity* and/or GO:0038085 *vascular
+endothelial growth factor binding*. Removal is the minimum request; repointing is the
+preferred form. Not yet filed with InterPro.
