@@ -23,6 +23,11 @@ but that later paper is not one of the GOA references for this entry. I left it
 out of the review until it is cached and read; the 2001 abstract plus
 Swiss-Prot record are enough to judge the four current localization rows.
 
+The Swiss-Prot record also transfers a P48/45-P230 heterodimerization statement
+from the *P. falciparum* Pfs48/45 record by sequence similarity. I treated that
+as a candidate conserved complex that sharpens the MF_DARK gap rather than as
+direct support for a new *P. berghei* complex annotation.
+
 ## QuickGO and PANTHER
 
 QuickGO returned only the four localization rows seeded into
@@ -30,6 +35,10 @@ QuickGO returned only the four localization rows seeded into
 It also returned no biological-process rows for the P. falciparum P48/45 entry
 `UniProtKB:Q8I6T1` in a direct accession query on 2026-12-08, so the new
 fertilization row is not already mirrored on the falciparum ortholog in GOA.
+As a positive comparator, the reviewed P. berghei HAP2/GCS1 ortholog
+`UniProtKB:Q4YCF6` carries `GO:0009566` by IMP from `PMID:21209845` and
+`PMID:29212032`, showing that the broad fertilization term is used for
+Plasmodium gamete-surface proteins when the evidence supports it.
 
 `Q4YSU6` (`PBANKA_1359600`) has InterPro cross-references for two 6-Cys
 domains, but has no PANTHER family cross-reference in UniProtKB release
