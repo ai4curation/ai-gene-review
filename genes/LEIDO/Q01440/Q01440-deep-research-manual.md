@@ -41,10 +41,17 @@ for Q01440.
 - The seeded `GO:0022857` transmembrane transporter activity row is correct but
   too broad once the directly assayed `GO:0005366` myo-inositol:proton
   symporter activity is added.
-- `GO:0055085` transmembrane transport is the only currently cached BP that
-  describes the D1/MIT process without over-specifying a life-cycle context.
+- `GO:0055085` transmembrane transport is correct but broad; the Drew and
+  Seyfang studies support the narrower `GO:1904679` myo-inositol import across
+  plasma membrane for D1/MIT.
 - `GO:0016020` membrane is correct but too broad because the same cached
   primary work and Swiss-Prot curation support `GO:0005886` plasma membrane.
+- The Q01440 Swiss-Prot record is stale for the experimentally characterized
+  D1/MIT transporter: it lacks a `CC:FUNCTION`, uses the generic RecName
+  "Membrane transporter D1", keeps `PE   3: Inferred from homology;`, cites
+  only the 1992 cloning paper, and supports cell-membrane localization with a
+  non-experimental Langford citation even though Drew et al. directly localized
+  the protein by immunostaining.
 - Candidate IBA scope query, not an asserted PAINT defect: Q01440 receives
   PANTHER-backed GO_REF:0000120 rows through PTN000628367 in PTHR48020, but
   Leishmania donovani has no GO-Central IBA rows because LEIDO is absent from
