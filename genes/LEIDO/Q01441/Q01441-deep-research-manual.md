@@ -40,11 +40,13 @@ publication and local family evidence for Q01441.
 
 ## Targeted literature search
 
-- Targeted searches for `Q01441`, `GTR2_LEIDO` and `D2 membrane transporter`
-  found database or sequence-classification mentions, but no direct L.
-  donovani D2/Q01441 substrate-uptake study beyond the cached 1992 cloning
-  abstract.
-- The L. mexicana transporter literature names LmGT4 as a related D2 hexose
-  transporter, but that paper was not pulled into this review as direct support
-  for L. donovani Q01441 because one-to-one orthology between those products
-  was not established here.
+- Local repository searches with `git grep` for `Q01441`, `GTR2_LEIDO`,
+  `Membrane transporter D2`, and `LmGT4` found no paper in `publications/`
+  with direct L. donovani D2/Q01441 substrate-uptake data beyond the cached
+  1992 cloning abstract.
+- Public searches for `Leishmania donovani D2 glucose transporter`,
+  `Leishmania Pro-1 D2 glucose transporter`, and `Leishmania functional
+  expression glucose transporter isoforms` found related Leishmania
+  transporter literature, but no paper assaying L. donovani D2/Q01441 itself
+  and no paper establishing a one-to-one experimentally assayed ortholog for
+  Q01441.
