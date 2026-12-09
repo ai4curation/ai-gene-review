@@ -28,7 +28,7 @@ def ask(tc):
     text = j.get("result") or ""; m = re.search(r"\{.*\}", text, re.S); ans = None
     try: ans = json.loads(m.group(0)) if m else None
     except Exception: pass
-    return dict(accession=t["accession"], condition=c, text=text, ans=ans, cost=j.get("total_cost_usd"),
+    return dict(accession=t["accession"], condition=c, effort=eff, text=text, ans=ans, cost=j.get("total_cost_usd"),
                 thinking=j.get("usage", {}).get("output_tokens_details", {}).get("thinking_tokens"), served=list(j.get("modelUsage", {})))
 todo = [q for q in qs if (q[0]["accession"], q[1]) not in done]
 with ThreadPoolExecutor(8) as ex, open(out, "a") as fh:

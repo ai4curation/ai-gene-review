@@ -13,8 +13,8 @@ Draft of a short preprint on the four sequence-only tests described on the
 - `references.bib`: bibliography. Entries with a DOI were checked against Europe PMC.
 - `figures/make_figures.py`: draws both figures from the committed model outputs
   in `../pseudo/` and `../structure/`. Nothing in it is typed in by hand.
-- `figures/*.pdf`: figures used by the manuscript. `figures/*.png` are copies for
-  the project page.
+- `figures/*.pdf`: figures used by the manuscript. `figures/*.png` are the same
+  figures for the project page; `make_figures.py` writes both.
 
 ## Build
 
