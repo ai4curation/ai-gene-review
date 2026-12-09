@@ -8331,3 +8331,69 @@ All 235 original queue records, 189 previous completion updates, prior snapshot 
 
 
 [Native project history](https://github.com/ai4curation/ai-gene-review/blob/main/history/projects/CLINGEN_MENDELIAN/2026-12-09T024240Z-codex-62f7c3.yaml).
+
+## Completion checkpoint 775 (2026-12-09 21:21:04 UTC)
+
+775 complete; 2,101 of 2,876 remain. This publishes ROOT's existing acceptance of ADAMTS13, ordinal 775. Public progress remains 774 until this tracker PR merges. The tracker grants zero additional acceptance credit, creates no new gene review, and retires no workspace. ADAMTS13's logical delivery workstream was already retired; ADAMTS9, ADAMTS18 and ADAMTS19 receive no credit in this checkpoint.
+
+The frozen cutoff is [`d71e6709e8f40cc19e34f0622b952eaa9bc79c7a`](https://github.com/ai4curation/ai-gene-review/commit/d71e6709e8f40cc19e34f0622b952eaa9bc79c7a). The delivered checkpoint-774 predecessor is [PR #7989](https://github.com/ai4curation/ai-gene-review/pull/7989), actual merge [`8c2e9f7f49e40fb196756f2389bf30680348b352`](https://github.com/ai4curation/ai-gene-review/commit/8c2e9f7f49e40fb196756f2389bf30680348b352). Both that merge and the ADAMTS13 merge below are ancestors of the cutoff.
+
+| Ordinal | Gene | PR / actual merge | Approval | Integration | Native / products / cores / status |
+|---|---|---|---|---|---|
+| 775 | ADAMTS13 (HGNC:1366; Q76LX8) | [#7985](https://github.com/ai4curation/ai-gene-review/pull/7985) / [`e5ed7a273d90`](https://github.com/ai4curation/ai-gene-review/commit/e5ed7a273d90d8a5b54acefdad55dc1f940fcd7b) | [6259243244](https://github.com/ai4curation/ai-gene-review/pull/7985#pullrequestreview-6259243244) | [48291346353, attempt 1](https://github.com/ai4curation/ai-gene-review/actions/runs/48291346353/attempts/1) | 56 / 4 / 1 / DRAFT |
+
+The historical reviewed head is [`22a533dd74da518c3b593381f41ff0746daa73d7`](https://github.com/ai4curation/ai-gene-review/commit/22a533dd74da518c3b593381f41ff0746daa73d7). Acceptance means the review and delivery audit finished, not that every annotation became certain. Its 18 ACCEPT, 14 MODIFY, 12 KEEP_AS_NON_CORE, 5 MARK_AS_OVER_ANNOTATED and 7 UNDECIDED contexts remain unchanged, with no NEW or REMOVE. The DRAFT status and all recorded source-access and scientific limitations remain.
+
+The direct canonical quote audit verified 126 parsed `supporting_text` occurrences against 32 retained inputs including the review (31 supporting files), with zero unchecked, blocking or baselined occurrences. The literal-key count is also 126; this equality was checked rather than assumed. These are occurrences, not a count of distinct quotation strings. There are zero `supporting_text_fulltext` occurrences. Source matching establishes textual correspondence, not biological entailment or full-text access.
+
+The checkpoint-775 entry in [publication-queue.json](publication-queue.json) embeds portable evidence: actual merge, historical reviewed head, approval and integration links; the three successful actual-merge jobs; executed target-validation excerpts and raw-log hashes; and Git blob, size and SHA256 pins for the 42-file union of 34 reviewed manifest paths and 32 quotation inputs. Public reproduction uses the main-reachable actual merge and cutoff, not private paths or guaranteed availability of a squash-merged PR head. Local receipt hashes identify provenance; they are not the sole public evidence.
+
+From a clone containing those public revisions, with project Python dependencies, the following read-only check verifies retained file identities and reproduces occurrence counts. It does not rerun source matching or biological review:
+
+```bash
+PYTHONDONTWRITEBYTECODE=1 python - <<'PYCOUNT'
+import hashlib, json, re, subprocess, yaml
+def git(*args):
+    return subprocess.check_output(["git", *args])
+def occurrences(x, key):
+    if isinstance(x, dict):
+        for k, v in x.items():
+            if k == key:
+                yield v
+            yield from occurrences(v, key)
+    elif isinstance(x, list):
+        for v in x:
+            yield from occurrences(v, key)
+queue = json.loads(git("show", "HEAD:projects/CLINGEN_MENDELIAN/publication-queue.json"))
+update, = [u for u in queue["completion_updates"] if u.get("counts", {}).get("completed") == 775]
+for entry in update["new_completed_genes"]:
+    e = entry["durable_merge_evidence"]
+    for rev in (e["actual_merge"], update["completion_cutoff_main"]):
+        for record in e["retained_inputs"]:
+            metadata, path = git("ls-tree", rev, "--", record["path"]).decode().strip().split("\t")
+            mode, kind, blob = metadata.split()
+            data = git("cat-file", "blob", blob)
+            assert (path, mode, kind, blob, len(data), hashlib.sha256(data).hexdigest()) == (
+                record["path"], record["mode"], record["type"], record["git_blob"], record["bytes"], record["sha256"])
+    raw = git("show", e["actual_merge"] + ":" + e["review_path"])
+    doc = yaml.safe_load(raw)
+    canonical = list(occurrences(doc, "supporting_text"))
+    online = list(occurrences(doc, "supporting_text_fulltext"))
+    counts = e["direct_gene_quotes"]
+    assert len(canonical) == counts["verified_occurrences"]
+    assert len(re.findall(rb"^\s*supporting_text:", raw, re.M)) == counts["literal_supporting_text_fields"]
+    assert (len(online), len(set(online))) == (e["online_only_quotes"]["occurrences"], e["online_only_quotes"]["distinct_excerpts"])
+    print(e["gene"], "canonical occurrences", len(canonical), "online-only", len(online), "distinct online excerpts", len(set(online)))
+PYCOUNT
+```
+
+The accepted integration run executed target validation, schema, quotation, history, family, example, test, isolated-benchmark and automation checks on the actual merge. The pinned logs retain existing corpus baselines, unreadable-source exceptions, unresolved family evidence, skipped cases and scoped advisories. Successful integration does not erase them. Different test scopes are not summed into a distinct-test total.
+
+All 235 original queue records, 190 prior completion updates, other queue metadata, existing checkboxes and every previous journal byte are preserved. Only the ADAMTS13 checkbox is newly checked. ADAMTS13 is absent from prior completion credits by gene symbol, HGNC and UniProt identity.
+
+| Retained ROOT receipt | SHA256 |
+|---|---|
+| ADAMTS13 acceptance, ordinal 775 | `ca28386b7a53c8a4fee7e7b86824448d5d89936ec98aa8a2473b6764ffbc8085` |
+| Tracker774 delivery | `f2c16646ea09978310b878aac59ec78e1e6a694127bef1661af9625b6db35ed9` |
+
+[Native project history](https://github.com/ai4curation/ai-gene-review/blob/main/history/projects/CLINGEN_MENDELIAN/2026-12-09T212104Z-codex-d465ea.yaml).
