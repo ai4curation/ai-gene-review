@@ -42,6 +42,28 @@ by *P. falciparum* CDPK1 (P62344), so a candidate PAINT request is to add the
 stage-specific ookinete translational-activation and sporozoite-motility roles
 should not be asserted at the PTHR24349 root.
 
+## Follow-up comparator checks
+
+The PbCDPK1 host cell plasma membrane and symbiont-containing vacuole membrane
+rows inherit from the *P. falciparum* 3D7 CDPK1 donor P62344. The donor carries
+`GO:0020002` by IDA from PMID:23204525 and `GO:0020005` by IDA/EXP from
+PMID:15491359, PMID:23204525 and PMID:29716996, so these are experimentally
+grounded ortholog transfers rather than weak SubCell-only predictions. They are
+still non-core here because the direct *P. berghei* phenotypes are in sexual
+stages and sporozoites rather than exported erythrocytic-stage pools.
+
+The `GO:0031514` motile cilium row is different: the UniProt transfer is from
+*P. falciparum* NF54 CDPK1, and the same SubCell mapping on the reviewed Pf3D7
+entry is only an IEA GO_REF:0000044 row. No experimental GOA row grounds a
+CDPK1 flagellum location in that chain.
+
+The CDPK1-aid-HA invasion assay in PMID:32866196 leaves HepG2 invasion reduced
+by about half but does not make PbCDPK1 an entry ligand like CSP, RH5 or CyRPA.
+PfCDPK1 likewise has multiple IDA rows for kinase activity and regulated
+secretion but no host-entry term, so the PLABA review keeps the sporozoite
+phenotype as `GO:2000147` positive regulation of cell motility rather than
+adding `GO:0044409` or `GO:0085017`.
+
 ## Research log
 
 - 2026-12-09: `just deep-research-falcon PLABA CDPK1` and
