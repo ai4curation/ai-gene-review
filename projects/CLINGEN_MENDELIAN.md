@@ -2993,9 +2993,9 @@ records that review’s scoped use of supported, non-core interaction annotation
 and its evidence limits. It is a gene-specific exception to the general
 generic-binding guidance.
 
-**768 of 2,876 genes are complete; 2,108 remain.**
-This checkpoint records the accepted human ADA2 actual merge and merge-group checks.
-[Review progress](CLINGEN_MENDELIAN/review-progress.md#completion-checkpoint-768-2026-12-08-200712-utc) records the evidence and retained uncertainties.
+**769 of 2,876 genes are complete; 2,107 remain.**
+This checkpoint records the accepted human ACVR1 actual merge and merge-group checks.
+[Review progress](CLINGEN_MENDELIAN/review-progress.md#completion-checkpoint-769-2026-12-08-231846-utc) records the evidence and retained uncertainties.
 
 Completion records accepted merged work; it does not resolve every biological
 uncertainty or change the reviews' computed statuses. Catalogue identities,
@@ -3115,7 +3115,7 @@ MONDO ID, inheritance mode, and association-specific evidence classification.
 - [x] **ACTG1** — HGNC:144; [Baraitser-winter syndrome 2](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_9969a221-1ce9-44c6-8ab7-2ad5f7ccd5ab-2019-01-07T170000.000Z) (MONDO:0013812; AD; Definitive); [nonsyndromic genetic hearing loss](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_db9f5d19-5ebc-4a1a-a4c3-79ff27f69a0e-2019-01-07T170000.000Z) (MONDO:0019497; AD; Definitive).
 - [x] **ACTN1** — HGNC:163; [platelet-type bleeding disorder 15](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_215f3113-cfb6-44cc-a68b-1eb6539c9fa0-2020-11-25T170000.000Z) (MONDO:0014078; AD; Definitive).
 - [x] **ACTN2** — HGNC:164; [ACTN2-related cardiac and skeletal myopathy](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_6710e329-d391-4355-85a5-02d03f8791a3-2025-07-23T040000.000Z) (MONDO:0700349; AD; Definitive).
-- [ ] **ACVR1** — HGNC:171; [congenital heart disease](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_a34f19aa-a12e-483c-ae09-a0fce770647b-2023-08-14T160000.000Z) (MONDO:0005453; AD; Limited); [fibrodysplasia ossificans progressiva](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_0439e75f-fc1b-4841-8c9a-17f3568ce8a4-2023-03-01T170000.000Z) (MONDO:0007606; AD; Definitive).
+- [x] **ACVR1** — HGNC:171; [congenital heart disease](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_a34f19aa-a12e-483c-ae09-a0fce770647b-2023-08-14T160000.000Z) (MONDO:0005453; AD; Limited); [fibrodysplasia ossificans progressiva](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_0439e75f-fc1b-4841-8c9a-17f3568ce8a4-2023-03-01T170000.000Z) (MONDO:0007606; AD; Definitive).
 - [ ] **ACVRL1** — HGNC:175; [telangiectasia, hereditary hemorrhagic, type 2](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_fbbb72c5-84a0-4096-8d49-6df506cfee0e-2022-12-05T170000.000Z) (MONDO:0010880; AD; Definitive).
 - [ ] **ACY1** — HGNC:177; [aminoacylase 1 deficiency](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_67196825-d32f-4070-9c15-debaa2287b73-2020-09-25T160000.000Z) (MONDO:0012368; AR; Definitive).
 - [x] **ADA** — HGNC:186; [severe combined immunodeficiency, autosomal recessive, T cell-negative, B cell-negative, NK cell-negative, due to adenosine deaminase deficiency](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_664ba77c-3db6-47da-941e-316ac819432a-2020-11-19T170000.000Z) (MONDO:0007064; AR; Definitive).
