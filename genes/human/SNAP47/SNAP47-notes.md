@@ -10,3 +10,9 @@ Key family reading:
 - The `PTN000447754` synaptic-vesicle terms are SNAP25/Snap25-specific and over-propagate to SNAP29, SNAP47 and SNAP23-lineage proteins.
 - SNAP29 is best established as an autophagy and ciliogenesis SNARE through the STX17-SNAP29-VAMP7/VAMP8 and ciliary-vesicle fusion literature.
 - SNAP47 is a long endomembrane SNARE with direct evidence for the STX17-SNAP47-VAMP7/VAMP8 complex in autophagosome-lysosome fusion and BLOC-1 binding that does not make SNAP47 a BLOC-1 subunit.
+
+SNAP47-specific cached evidence:
+
+- PMID:38182888 shows that SNAP47 is recruited to autophagosomes through ATG8 plus PI(4,5)P2 detection and forms the autophagy STX17-SNAP47-VAMP7/VAMP8 complex [PMID:38182888 "SNAP47 is recruited to autophagosomes following concurrent detection of ATG8s and PI(4,5)P2 via its Pleckstrin homology domain."].
+- PMID:26359495 supports a generic VAMP7 exocytic-trafficking role for SNAP47, without localizing SNAP47 itself to the plasma membrane [PMID:26359495 "WT and mutant SNAP-47 overexpression impaired VAMP7 exocytic activity."].
+- PMID:19546860 supports BLOC-1 binding as a non-core association, not BLOC-1 membership [PMID:19546860 "both alternatively spliced variants of SNAP-25 (a and b) robustly interacted with BLOC-1, like SNAP-47 and unlike the related proteins SNAP-23 and -29."].

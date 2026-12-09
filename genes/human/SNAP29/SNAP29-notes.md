@@ -10,3 +10,8 @@ Key family reading:
 - The `PTN000447754` synaptic-vesicle terms are SNAP25/Snap25-specific and over-propagate to SNAP29, SNAP47 and SNAP23-lineage proteins.
 - SNAP29 is best established as an autophagy and ciliogenesis SNARE through the STX17-SNAP29-VAMP7/VAMP8 and ciliary-vesicle fusion literature.
 - SNAP47 is a long endomembrane SNARE with direct evidence for the STX17-SNAP47-VAMP7/VAMP8 complex in autophagosome-lysosome fusion and BLOC-1 binding that does not make SNAP47 a BLOC-1 subunit.
+
+SNAP29-specific cached evidence:
+
+- PMID:25686604 supports SNAP29 as the Qbc component of the STX17-SNAP29-VAMP8 autophagic t-SNARE complex [PMID:25686604 "STX17, SNAP29 and the vesicle (v)-SNARE VAMP8 (vesicle-associated membrane protein 8) form a SNARE complex"].
+- PMID:38182888 preserves SNAP29's starvation-induced autophagy role while distinguishing it from SNAP47's default role in non-starvation selective autophagy [PMID:38182888 "Two SNAP29-containing SNARE complexes have been extensively studied in starvation-induced bulk autophagy"].
