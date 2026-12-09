@@ -34,6 +34,11 @@ human review had already curated the same mechanistic picture: LIS1 dimers bind
 cytoplasmic dynein and dynactin, regulate the dynein motor rather than merely
 binding it, and act in microtubule-dependent mitotic and transport processes.
 
+NudF/Pac1/LIS1's eponymous nuclear-distribution or nuclear-migration role is
+deeply conserved in fungi and animals, but the B7PS00 GOA seed has no nuclear
+migration row and this review does not add a tick-specific ISS row without a
+stronger arthropod or tick anchor.
+
 The core molecular-function row added here is GO:0140659 cytoskeletal motor
 regulator activity. As in the human PAFAH1B1 review, I did not choose
 GO:0140660 cytoskeletal motor activator activity because LIS1 promotes assembly
@@ -50,7 +55,10 @@ and maintenance of centrosome location rows.
 
 The current reviewed UniProt record instead lists B7PS00 in
 `PTHR22847:SF637`, a broad WD-repeat group that also contains Mdv1, WDR5-family
-members and other unrelated WD-repeat proteins. The review therefore records a
-candidate PANTHER/InterPro triage question: B7PS00 should either remain in the
-LIS1/NudF PAINT family or the PAINT and current family data should otherwise be
-reconciled so the existing LIS1-family IBA coverage is not lost.
+members and other unrelated WD-repeat proteins, and it flags the submitted
+EEC09372.1 translation as an erroneous gene model prediction even though the
+current 411 aa B7PS00 sequence looks consistent with full-length LIS1 homologs.
+The review therefore records a candidate PANTHER/InterPro triage question:
+B7PS00 should either remain in the LIS1/NudF PAINT family or the PAINT and
+current family data should otherwise be reconciled so the existing LIS1-family
+IBA coverage is not lost.
