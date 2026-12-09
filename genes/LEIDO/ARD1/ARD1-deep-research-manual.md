@@ -31,7 +31,14 @@ from the distinct LDBPK_130260 NatA/NAA10-like ARD1 locus on chromosome 13.
 Q05885 also has a GNAT-domain match, a PROSITE GNAT record and a predicted
 N-acetyltransferase domain spanning residues 2-161, which support an
 acetyl-CoA-dependent N-terminal acetyltransferase enzyme rather than a generic
-unresolved GNAT fold.
+unresolved GNAT fold. Its legacy UniProt RecName and CC:SIMILARITY text still
+use NatA/NAA10-style ARD1 nomenclature, but its modern PANTHER and InterPro
+signatures identify it as the NAA20/NatB catalytic subunit.
+
+The UniProt REST query `(organism_id:5661) AND (xref:panther-PTHR22767)`
+returned A0A3S7X316_LEIDO, a putative L. donovani NatB non-catalytic subunit
+in PTHR22767:SF3 with TriTrypDB identifiers LdBPK_300540.1, LdCL_300010500
+and LDHU3_30.0720.
 
 Q05885 is present in PTHR45910:SF1, the NAA20/NatB catalytic-subunit
 subfamily.

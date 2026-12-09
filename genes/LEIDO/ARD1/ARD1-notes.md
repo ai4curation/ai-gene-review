@@ -30,3 +30,11 @@
   are in scope for GO-Central IBA export before filing any upstream PAINT/GOA
   request; the local PANTHER 19 tree did not place Q05885 as a leaf, so the
   exact inheritance path could not be verified.
+- AI review round 1 asked that the final review carry two caveats that were
+  only explicit in these notes: Q05885's legacy ARD1/NatA-like UniProt name
+  conflicts with the PTHR45910:SF1 and IPR051646 NAA20/NatB signatures, and
+  the GOA TreeGrafter node PTN000558159 is distinct from the fetched
+  PTN000558099 PAINT IBD node.
+- A UniProt REST query for L. donovani proteins in PTHR22767 found
+  A0A3S7X316_LEIDO (`LdBPK_300540.1`), a putative NAA25/NatB auxiliary subunit
+  in PTHR22767:SF3.
