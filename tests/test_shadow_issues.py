@@ -1359,17 +1359,21 @@ def test_work_product_problems(tmp_path, product, expected):
 
 @pytest.mark.skipif(sys.platform == "win32", reason="the fake gh is a shell script")
 @pytest.mark.parametrize(
-    "env,gh_stdout,expected",
+    "env,gh_stdout,gh_exit,expected_token,raises_naming",
     [
-        ({}, b"gho_abc123\n", "gho_abc123"),
-        ({}, b"", None),
-        ({}, b"gho_caf\xe9\n", "`gh auth token`"),
-        ({"GITHUB_TOKEN": "env_abc123"}, b"gho_abc123\n", "env_abc123"),
+        ({}, b"gho_abc123\n", 0, "gho_abc123", None),
+        ({}, b"", 0, None, None),
+        # gh that fails must not have its output used, even if it printed something.
+        ({}, b"not logged in\n", 1, None, None),
+        ({}, b"gho_caf\xe9\n", 0, None, "`gh auth token`"),
+        ({"GITHUB_TOKEN": "env_abc123"}, b"gho_abc123\n", 0, "env_abc123", None),
         # A non-UTF-8 byte in the environment arrives as a lone surrogate on POSIX.
-        ({"GH_TOKEN": "env_caf\udce9"}, b"gho_abc123\n", "GH_TOKEN"),
+        ({"GH_TOKEN": "env_caf\udce9"}, b"gho_abc123\n", 0, None, "GH_TOKEN"),
     ],
 )
-def test_github_token(tmp_path, monkeypatch, env, gh_stdout, expected):
+def test_github_token(
+    tmp_path, monkeypatch, env, gh_stdout, gh_exit, expected_token, raises_naming
+):
     """A token is returned as ASCII text; a non-ASCII one fails naming its source.
 
     gh is a real executable on PATH printing raw bytes, so the test also fails if
@@ -1381,20 +1385,20 @@ def test_github_token(tmp_path, monkeypatch, env, gh_stdout, expected):
     bin_dir.mkdir()
     (bin_dir / "gh.out").write_bytes(gh_stdout)
     gh = bin_dir / "gh"
-    gh.write_text(f'#!/bin/sh\ncat "{bin_dir / "gh.out"}"\n')
+    gh.write_text(f'#!/bin/sh\ncat "{bin_dir / "gh.out"}"\nexit {gh_exit}\n')
     gh.chmod(0o755)
     monkeypatch.setenv("PATH", f"{bin_dir}{os.pathsep}{os.environ['PATH']}")
     for var in ("GITHUB_TOKEN", "GH_TOKEN"):
         monkeypatch.delenv(var, raising=False)
     for var, value in env.items():
         monkeypatch.setenv(var, value)
-    if expected in ("`gh auth token`", "GH_TOKEN"):
+    if raises_naming:
         with pytest.raises(
-            ValueError, match=f"token from {expected} is not ASCII"
+            ValueError, match=f"token from {raises_naming} is not ASCII"
         ) as info:
             sync.github_token()
         # Exactly ValueError: a UnicodeDecodeError (a ValueError subclass) would mean
         # the bytes were decoded strictly and the source was never named.
         assert type(info.value) is ValueError
     else:
-        assert sync.github_token() == expected
+        assert sync.github_token() == expected_token
