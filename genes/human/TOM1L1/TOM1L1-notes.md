@@ -14,6 +14,7 @@ Deep-research generation through the Falcon/Perplexity stack was unavailable in 
 ## Curation decisions
 
 - TOM1L1's core direct function was represented as a phosphorylated EGFR endocytic adaptor that binds clathrin heavy chain. The Src/PDGF signaling and HRS/TSG101 MVB-sorting roles were retained as non-core or contextual rather than expanded into broad new process rows.
+- The InterPro phosphatidylinositol-binding row was left undecided: TOM1L1 shares the VHS/GAT signatures behind the mapping and its GAT domain binds ubiquitin/Tollip, but the cached literature did not expose a TOM1L1-specific phosphoinositide-binding assay or a residue-loss comparison to TOM1.
 - The negated `GO:2000278` row was accepted because the cited PMID:16479011 abstract specifically says TOM1L1 does not affect DNA synthesis induced by constitutively active SrcY527F, even though it inhibits PDGF-induced DNA synthesis.
 - The 1999 TOM1 homology paper does not directly localize TOM1L1 to lysosomes; the old lysosome TAS row was therefore marked over-annotated.
 - Broad high-throughput `GO:0005515` rows from yeast-two-hybrid, BioPlex, OpenCell, and related screens were removed as uninformative protein-binding assertions.

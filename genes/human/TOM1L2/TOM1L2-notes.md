@@ -13,6 +13,6 @@ Deep-research generation through the Falcon/Perplexity stack was unavailable in 
 ## Curation decisions
 
 - Clathrin binding is the only TOM1L2 molecular function kept as core; the endosome row was retained because the Tollip coexpression abstract states endosomal recruitment, but the stronger TOM1 ubiquitin/PI5P/PtdIns(3)P/autophagy functions were not projected to TOM1L2.
-- The InterPro phosphatidylinositol- and ubiquitin-binding transfers were marked over-annotated because the TOM1L2-specific cached literature supports Tollip, clathrin, and MYO6 binding without directly showing TOM1L2 ubiquitin or phosphoinositide binding.
+- The InterPro phosphatidylinositol-binding transfer was left undecided because TOM1L2 shares the VHS/GAT signatures behind the mapping but the cached literature does not directly show TOM1L2 phosphoinositide binding or a TOM1-to-TOM1L2 residue comparison; the ubiquitin-binding rows were likewise left undecided where this pass found no TOM1L2-specific assay.
 - The `GO:0007165` IBA and direct TOM1L2 experimental mitogenic row were retained as non-core because the cached PMID:16479011 abstract reports only overexpressed TOM1L2/Src signaling, not a core endosomal-adaptor function.
 - Broad high-throughput `GO:0005515` rows and exosome proteomics rows were pruned or left undecided according to whether the cached paper exposed TOM1L2-specific evidence.
