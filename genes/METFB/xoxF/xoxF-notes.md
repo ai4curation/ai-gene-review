@@ -65,3 +65,54 @@ and the lanthanide-free control grew a little from La carried over from pre-cult
 Change: the metal ion binding row and core function now rest on the native Ce-containing
 enzyme (PMID:24034209, PDB 4MAE) and the UniProt cofactor note; the Eu and Pm papers are
 reasons/context, not primary support.
+
+## 2026-12-09: Eu(3+) moved back to the natural cofactor set
+
+Correcting the 2026-11-21 entry above, which lumped Eu with Pm/Am/Cm as metal-site
+tolerance. Europium is a naturally occurring lanthanide and the Eu case is in vivo
+loading, not in vitro reconstitution: SolV grew exponentially on EuCl3 as its sole
+rare-earth element and the Eu-MDH was purified from those cells
+[PMID:29524328 "SolV exhibited exponential growth under these conditions"], with ~70 %
+Eu per monomer by ICP-MS and a 1.4 Å structure (PDB 6FKW). UniProt curates Eu(3+) as a
+COFACTOR with experimental evidence `{ECO:0000269|PubMed:29524328}`, in the same block as
+La/Ce/Pr/Nd (`xoxF-uniprot.txt:97-98`). What is true of Eu is that it is a *suboptimal*
+natural cofactor — more than 200-fold lower catalytic efficiency and a growth rate of
+0.032 vs ≈0.085 h⁻¹ for La [PMID:29524328] — which is a different claim from "the site
+tolerates it" [PMID:30020281 "The early Ln like La3+ and Pr3+ led to fast growth of
+strain SolV and high MDH activity while cultivation with Eu3+ was slower, albeit still
+exponential bacterial growth occurred, and this metal ion was able to produce an active
+MDH enzyme"]. The tolerance framing now covers only Pm (virtually absent from nature,
+and its enzyme activity measured on reconstituted apo-enzyme) and the synthetic
+actinides Am and Cm.
+
+Also reconciled the two ranges that the 2026-11-21 entry used interchangeably. The
+*activity* range is La–Gd [PMID:30020281 "only the earlier lanthanides (La-Gd) promote
+high MDH activity"]; La–Nd is the light set preferentially taken up and depleted in the
+field, which is a separate observation. The review's `description` and
+`core_functions[1]` now say which is which.
+
+### Upstream: InterPro2GO defects recorded
+
+Both REMOVEd IEA rows trace to one interpro2go line each on IPR017512, the family
+signature that spans Ca-dependent MxaF and Ln-dependent XoxF enzymes, so they are now
+recorded as `review.source_defects` (resource INTERPRO, slot interpro2go) rather than
+only argued in `reason`:
+
+- `IPR017512 → GO:0005509` calcium ion binding: REPOINT to GO:0046872 metal ion binding,
+  which holds for both halves of the family. Not previously catalogued in
+  `projects/INTERPRO/suspect_interpro_mappings.tsv`.
+- `IPR017512 → GO:0016020` membrane: DELETE_ROW; the signature matches both
+  membrane-associated and soluble periplasmic quinoprotein dehydrogenases, so it fixes no
+  location. Already catalogued for METEA/xoxF1, PSEPK/pedE and PSEPK/pedH, so this is a
+  recurring family-level defect.
+
+The shared TSV is deliberately not edited here; it is a single-file shared cache and
+belongs in its own PR.
+
+### UniProt quotes made machine-checkable
+
+The six `UniProt:I0JWN7` `reference_id`s are now `file:METFB/xoxF/xoxF-uniprot.txt`.
+`resolve_local_source()` only resolves `file:` and `Reactome:` prefixes, so the previous
+form was reported as unchecked, skipped the `uniprot_quote_*` policy checks and could not
+carry `record_section`. This matters most for the GO:0016614 ACCEPT, whose only support
+is a UniProt quote.
