@@ -14,6 +14,9 @@
   mesenchyme`, so the metanephric/ureteric-bud rows are kept as core one-to-one transfers.
 - PMID:17300925 supports Six1-dependent mesonephric-tubule formation and a cooperative Six1/Six4 role in
   metanephric Gdnf expression and ureteric-bud formation, but not later ureteric-bud branching rows.
+- PMID:19027001 supports Six1-dependent olfactory epithelial proliferation in the single Six1 mutant; it
+  leaves the Six4-alone epithelial-proliferation row unresolved because Six4 single mutants have no reported
+  embryonic phenotype.
 - PMID:15141091 and PMID:19497856 establish the BOR-relevant EYA arm of the bipartite SIX-EYA complex: the
   former assays Eya1-Six1 interaction defects in human BOR variants and the latter shows direct human SIX1-EYA2
   complex formation, EYA nuclear recruitment, DNA binding and transcriptional activation defects.

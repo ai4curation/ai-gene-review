@@ -11,7 +11,8 @@
   PMID:15788460, PMID:19962975 and PMID:20696153 support Six4 involvement in myogenic programs, including
   early Pax3/Mrf expression, fast-type muscle gene activation and satellite-cell repression contexts.
 - PMID:17300925 supports cooperation between Six1 and Six4 in metanephric mesenchyme for Gdnf expression and
-  ureteric-bud branching. PMID:19027001, PMID:19660448, PMID:21884692 and PMID:23987514 support additional
+  initial ureteric-bud formation, but not later ureteric-bud branching. PMID:19027001, PMID:19660448,
+  PMID:21884692 and PMID:23987514 support additional
   Six1/Six4 developmental roles in olfactory, trigeminal, gustatory and male gonadal development.
 - The generic PTHR root IBA terms are sound for the homeobox TF activity, but the reviewed process rows were
   treated individually; a process that holds for Six4 in mouse was not automatically promoted to a core human
