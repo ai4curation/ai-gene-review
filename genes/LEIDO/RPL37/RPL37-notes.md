@@ -1,0 +1,10 @@
+# RPL37 curation notes
+
+## 2026-12-09
+
+- Seeded the review with `just fetch-gene LEIDO RPL37`. The GOA seed contained five electronic rows: TreeGrafter rows for `GO:0003723` RNA binding and `GO:0022625` cytosolic large ribosomal subunit, plus InterPro2GO rows for `GO:0003735` structural constituent of ribosome, `GO:0005840` ribosome, and `GO:0006412` translation.
+- `just fetch-gene-pmids LEIDO RPL37` found no GOA-cited PMIDs. The primary structure papers PMID:27373148, PMID:27752045 and PMID:29150609 were identified from the PDB IDs in the reviewed UniProt record and cached with `just fetch-pmid`.
+- `just deep-research-perplexity-lite LEIDO RPL37` could not run because the frozen runtime had only the `claude_code` provider, so the review uses `RPL37-deep-research-manual.md` rather than a fabricated provider report.
+- Accepted `GO:0003735` structural constituent of ribosome and `GO:0022625` cytosolic large ribosomal subunit as the core molecular function and complex/location, respectively. P62885 is an eL37-family protein that UniProt maps into the L. donovani 5T2A 80S ribosome structure, and Zhang et al. modeled eL37 among the LSU proteins.
+- Refined generic `GO:0005840` ribosome to `GO:0022625` cytosolic large ribosomal subunit, and refined generic `GO:0006412` translation to `GO:0002181` cytoplasmic translation. Kept broad `GO:0003723` RNA binding as non-core because rRNA binding is part of the eL37 ribosomal structural role.
+- Candidate PAINT/GOA scope query: PTHR10768 has PAINT IBD rows for `GO:0022625` cytosolic large ribosomal subunit, `GO:0003735` structural constituent of ribosome, and `GO:0000448` maturation of LSU-rRNA at PTN000080456, and P62885 is in the reviewed PTHR10768 member table, but no GO-Central IBA row was exported for this L. donovani accession. Check whether P62885 and taxon 5661 are in scope for GO-Central IBA export before filing any upstream PAINT/GOA request; the local PANTHER 19 tree did not place P62885 as a leaf, so the exact inheritance path could not be verified.
