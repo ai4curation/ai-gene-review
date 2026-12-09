@@ -24,7 +24,10 @@ ligand-binding paper.
 
 Shih et al. 2019 assayed PGA45 only as an Ada2-regulated and
 chitosan-repressed transcript. The paper did not assay a pga45 mutant or a
-Pga45 molecular activity.
+Pga45 molecular activity. Supplementary Table S4 recorded 11 significant
+cell-surface mutant hits from the 186 cell-surface mutants screened with
+chitosan; PGA45 was not among the hits named in the paper text, which selected
+ADA2 rather than a PGA45 mutant for follow-up.
 
 UniProt cites Garcia-Sanchez et al. 2005 (PMID:15814841), Enjalbert et al. 2006
 (PMID:16339080), Bruno et al. 2006 (PMID:16552442), and Bonhomme et al. 2011
@@ -44,10 +47,11 @@ mycelial walls.
 Manual inspection of Table 2 in the public Proteomics PDF mirror at the
 Instituto de Salud Carlos III Repisalud repository found the Pga45 row as
 `Pga45 Unknown function YSGALSQILQDLEK 351-364 3 75`. Sample 3 is a whole-wall,
-yeast-form SDS extraction, so the table supports the existing yeast-form wall
-and surface rows but not a hyphal-cell-wall row. The recovered peptide,
-`YSGALSQILQDLEK`, maps to residues 352-365 in current Q5AA33 sequence version 2;
-the 351-364 table coordinates therefore reflect the pre-2017 Q5AA33 sequence.
+yeast-form SDS extraction by the sample-to-condition mapping in Table 1, so the
+table supports the existing yeast-form wall and surface rows but not a
+hyphal-cell-wall row. The recovered peptide, `YSGALSQILQDLEK`, maps to residues
+352-365 in current Q5AA33 sequence version 2; the 351-364 table coordinates
+therefore reflect the pre-2017 Q5AA33 sequence.
 
 ## Sorgo et al. 2010
 
@@ -58,10 +62,11 @@ growth.
 
 Manual inspection of Table 2 in the UvA-DARE University of Amsterdam PDF found
 the Pga45 row among wall-related proteins, `Pga45 GPI-WP, unknown 0 0.4 0.3
-0.2 0.4`. The leading 0 is the "No. of PP" column, not a fifth medium. The four
-mean peptide-identification columns report pH 7.4 at 37 C yeast+hyphae, pH 7.4
-at 37 C plus GlcNAc hyphae, pH 7.4 at 30 C yeast, and pH 4 at 37 C yeast
-samples, indicating low-level release into growth medium under each of the four
-condition-specific columns. The authors interpreted many proteins in the
-secretome as wall-related proteins that were probably released accidentally from
-walls.
+0.2 0.4`. The leading 0 is the Table 2 "No. of PP" column, not a fifth medium.
+The four mean peptide-identification columns map through Table 1 to pH 7.4 at
+37 C yeast+hyphae, pH 7.4 at 37 C plus GlcNAc hyphae, pH 7.4 at 30 C yeast,
+and pH 4 at 37 C yeast samples, indicating low-level release into growth medium
+under each of the four condition-specific columns. The abstract named seven
+other proteins, not Pga45, as consistently present under all tested conditions.
+The authors interpreted many proteins in the secretome as wall-related proteins
+that were probably released accidentally from walls.
