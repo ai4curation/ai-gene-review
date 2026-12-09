@@ -17,16 +17,22 @@ PF29143; PGA45_C` and `Pfam; PF29144; PGA45_N`.
 ## Literature search
 
 On 2026-12-09, a PubMed title/abstract search for PGA45/Q5AA33/ORF aliases and
-Candida albicans returned only the 2019 Shih chitosan/SAGA expression paper as
-a direct PGA45 abstract hit; local exact-string searches found only proteomics
-or expression contexts and no PGA45 mutant, biochemical or ligand-binding
-paper.
+Candida albicans returned PMID:30972050, the 2019 Shih chitosan/SAGA expression
+paper, as the only direct PGA45 abstract hit; local exact-string searches found
+only proteomics or expression contexts and no PGA45 mutant, biochemical or
+ligand-binding paper.
 
-UniProt cites Enjalbert et al. 2006 and Bonhomme et al. 2011 for induction
-notes, and both are cached locally. The Enjalbert full text and the Bonhomme
-abstract do not identify PGA45 by name in the cached text, so the UniProt
-induction block is treated as expression context only rather than evidence for
-a PGA45 biological-process annotation.
+Shih et al. 2019 assayed PGA45 only as an Ada2-regulated and
+chitosan-repressed transcript. The paper did not assay a pga45 mutant or a
+Pga45 molecular activity.
+
+UniProt cites Garcia-Sanchez et al. 2005 (PMID:15814841), Enjalbert et al. 2006
+(PMID:16339080), Bruno et al. 2006 (PMID:16552442), and Bonhomme et al. 2011
+(PMID:21414038) for induction notes. The Garcia-Sanchez and Bonhomme local
+caches are abstract-only; the Bruno and Enjalbert full-text caches do not expose
+a PGA45-specific main-text sentence. The UniProt induction block is therefore
+treated as expression context only rather than evidence for a PGA45
+biological-process annotation.
 
 ## Castillo et al. 2008
 
@@ -35,10 +41,13 @@ Castillo et al. analyzed C. albicans cell-wall proteins by LC-MS from
 HF-pyridine material and whole SDS-extracted walls and compared blastospore and
 mycelial walls.
 
-Manual inspection of the full-text Table 2 found the Pga45 row as `Pga45
-Unknown function YSGALSQILQDLEK 351-364 3 75`. Sample 3 is a whole-wall,
+Manual inspection of Table 2 in the public Proteomics PDF mirror at the
+Instituto de Salud Carlos III Repisalud repository found the Pga45 row as
+`Pga45 Unknown function YSGALSQILQDLEK 351-364 3 75`. Sample 3 is a whole-wall,
 yeast-form SDS extraction, so the table supports the existing yeast-form wall
-and surface rows but not a hyphal-cell-wall row.
+and surface rows but not a hyphal-cell-wall row. The recovered peptide,
+`YSGALSQILQDLEK`, maps to residues 352-365 in current Q5AA33 sequence version 2;
+the 351-364 table coordinates therefore reflect the pre-2017 Q5AA33 sequence.
 
 ## Sorgo et al. 2010
 
@@ -47,8 +56,12 @@ Sorgo et al. used LC-MS/MS to identify proteins in C. albicans growth media
 under conditions that differed in pH, temperature and GlcNAc-induced hyphal
 growth.
 
-Manual inspection of the full-text Table 2 found the Pga45 row among
-wall-related proteins, `Pga45 GPI-WP, unknown 0 0.4 0.3 0.2 0.4`, indicating
-low-level release into growth medium under each of the four tested conditions.
-The authors interpreted many proteins in the secretome as wall-related proteins
-that were probably released accidentally from walls.
+Manual inspection of Table 2 in the UvA-DARE University of Amsterdam PDF found
+the Pga45 row among wall-related proteins, `Pga45 GPI-WP, unknown 0 0.4 0.3
+0.2 0.4`. The leading 0 is the "No. of PP" column, not a fifth medium. The four
+mean peptide-identification columns report pH 7.4 at 37 C yeast+hyphae, pH 7.4
+at 37 C plus GlcNAc hyphae, pH 7.4 at 30 C yeast, and pH 4 at 37 C yeast
+samples, indicating low-level release into growth medium under each of the four
+condition-specific columns. The authors interpreted many proteins in the
+secretome as wall-related proteins that were probably released accidentally from
+walls.
