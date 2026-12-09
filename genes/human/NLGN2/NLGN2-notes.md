@@ -6,6 +6,6 @@
 - PMID:15620359 localized neuroligin-2 primarily to GABA synapses and distinguished it from neuroligin-1, -3 and -4 glutamatergic postsynaptic localization.
 - PMID:22528485 supports the pancreatic beta-cell branch: NLGN2 transcellular interactions enhance insulin secretion and operate independently of neurexin.
 - PMID:37865312 showed that N-linked glycosylation is required for NLGN2 surface delivery and for its recruitment to GABAergic synapses in a NLGN1/2/3/4 knockout background.
-- PMID:24613359 primarily assays calsyntenins and uses NL-2 as a heterologous synapse-formation positive
-  control; the cached full text does not show an NLGN2-specific protein-localization-to-synapse assay, so the
-  MGI human NLGN2 IDA row needs source checking against its supplement or a possible NLGN1 target.
+- PMID:24613359 primarily assays calsyntenins, but its Figure 1 uses NL-2 as a heterologous
+  synapse-formation positive control that induces VGLUT1 and GAD67 clustering, supporting the MGI human
+  NLGN2 protein-localization-to-synapse IDA row.
