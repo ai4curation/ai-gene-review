@@ -79,3 +79,9 @@ locally cached primary papers instead of writing a synthetic provider file.
   from combined Sialostatin-L/Sialostatin-L2 knockdown, and the single-protein
   neutralization phenotype is an in vivo perturbation rather than a direct
   tick-feeding activity.
+- Dropped the broad GO:0052170 host innate immune suppression proposal from
+  Sialostatin-L2 because GO:0141081 is already a descendant of GO:0052170,
+  GO:0039514 and GO:0039722 are not, and the broad cathepsin/feeding evidence
+  does not establish an innate-immune-specific process beyond the three direct
+  host-pathway rows. Sialostatin-L keeps GO:0052170 because that paralog has a
+  broader immune-suppression record and less direct host-pathway annotation.
