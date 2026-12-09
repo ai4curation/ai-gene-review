@@ -102,7 +102,7 @@ Row: GO:0005783 IEA (GO_REF:0000044, SL-0095), the only ER row. No sub-compartme
 ## 2026-12-08 small-GTPase BP cleanup
 
 The `PMID:9054499` `GO:0007265` Ras protein signal transduction row was changed
-from `ACCEPT` to `MODIFY` with `GO:2000774` `positive regulation of cellular
-senescence` as the replacement. The 1997 Ras paper places p53 downstream of
-oncogenic Ras as a senescence effector, not as a component of the generic Ras
-switch branch.
+from `ACCEPT` to `MARK_AS_OVER_ANNOTATED`. The 1997 Ras paper places p53
+downstream of oncogenic Ras as a senescence effector, not as a component of the
+generic Ras switch branch; `GO:2000774` `positive regulation of cellular
+senescence` is already asserted on p53-specific evidence.

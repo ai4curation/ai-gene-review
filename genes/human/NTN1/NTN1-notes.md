@@ -11,8 +11,8 @@ Updated the molecular function on `core_functions` and the three receptor-intera
 ## 2026-12-08 small-GTPase BP cleanup
 
 The ISS `GO:0007265` Ras and `GO:0032488` Cdc42 signal-transduction rows were
-changed from `KEEP_AS_NON_CORE` to `MODIFY` with `GO:0038007`
-`netrin-activated signaling pathway` as the replacement. They described
-intracellular Ras/Cdc42 branches downstream of DCC rather than NTN1's direct
-role; the reviewed `NEW` netrin pathway row carries the process-level ligand
-function.
+changed from `KEEP_AS_NON_CORE` to `MARK_AS_OVER_ANNOTATED` because they
+described intracellular Ras/Cdc42 branches downstream of NTN1's receptors rather
+than NTN1's direct ligand role. The reviewed `NEW` netrin-activated signaling
+pathway row carries the process-level ligand function without modifying these
+family-level small-GTPase rows to a term that is already asserted.

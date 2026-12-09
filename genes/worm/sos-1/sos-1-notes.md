@@ -21,8 +21,8 @@ was removed as unsupported for SOS-1.
 ## 2026-12-08 small-GTPase BP cleanup
 
 The InterPro `GO:0007264` small-GTPase and PAINT `GO:0007265` Ras
-signal-transduction rows now use `MODIFY` with the existing `GO:0007173`
-epidermal growth factor receptor signaling pathway row. That keeps the concrete
-LET-23/EGFR-to-LET-60 process from Chang et al. while dropping the family-level
-switch buckets, and `core_functions.directly_involved_in` now names only EGFR
-signaling.
+signal-transduction rows are marked over-annotated as family-level branch
+buckets. The review keeps the named LET-23/EGFR-to-LET-60 and
+EGL-15/FGFR-to-LET-60 routes from Chang et al. in
+`core_functions.directly_involved_in`; the same abstract also reports an
+unknown RTK route that cannot yet be mapped to a more specific GO process.

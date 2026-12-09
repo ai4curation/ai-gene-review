@@ -99,7 +99,7 @@ direction. Validation: 0 errors; the pre-existing GO:0001701 consistency warning
 
 Review follow-up 2026-12-08: the ISO `GO:0007265` Ras protein signal
 transduction row transferred from human TP53 was changed from `KEEP_AS_NON_CORE`
-to `MODIFY` with `GO:2000774` `positive regulation of cellular senescence` as
-the replacement. The human evidence behind this cross-talk is oncogenic
-Ras-induced p53 senescence, so the p53 effector process is the specific
-replacement for the generic Ras switch term.
+to `MARK_AS_OVER_ANNOTATED`. The human evidence behind this cross-talk is
+oncogenic Ras-induced p53 senescence, so the generic Ras switch term overstates
+rat Tp53 as a Ras-pathway component; `GO:2000774` `positive regulation of
+cellular senescence` is already asserted on p53-specific evidence.
