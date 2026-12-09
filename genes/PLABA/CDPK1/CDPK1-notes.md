@@ -22,6 +22,15 @@ UTR reporter assay placed translational activation in ookinetes under CDPK1
 control. The direct kinase substrates that connect CDPK1 to this translational
 response remain unknown.
 
+PMID:24265753 is full text in the cache. Jebiwott et al. recovered a direct
+`cdpk1-` knockout, confirming that PbCDPK1 is dispensable for asexual
+erythrocytic-stage growth while still being required for mosquito-stage
+transmission. The same paper's Flp/FRT `CDPK1 cKO` sporozoites formed normal
+numbers of HepG2 liver stages and gave normal mouse patency. Govindasamy and
+Bhanot later reconciled that negative sporozoite phenotype by detecting
+residual CDPK1 protein in the `CDPK1 cKO` sporozoites and showing that acute
+AID-mediated CDPK1 depletion impairs sporozoite gliding and HepG2 invasion.
+
 PMID:32866196 is full text in the cache. Govindasamy and Bhanot used
 auxin-inducible depletion to re-test CDPK1 in pre-erythrocytic stages. CDPK1 was
 detected in sporozoites but not liver stages. Acute depletion in sporozoites
