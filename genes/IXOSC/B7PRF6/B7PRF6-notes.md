@@ -44,8 +44,11 @@ methylthiopropionate, CO and formate and diverts the acireductone away from
 KMTB and methionine regeneration. The PANTHER family review does not assert a
 Ni-ARD term for SF0, and the yeast ADI1 review marks the UniRule nickel row as
 over-annotated because the known eukaryotic salvage phenotype rests on the
-Fe-dependent reaction. With no tick-specific Ni evidence, B7PRF6 should follow
-that conservative treatment.
+Fe-dependent reaction. The Drosophila Adi1 review keeps the nickel rows as
+non-core because direct fly evidence makes a secondary Ni-ARD activity
+plausible, but B7PRF6 is a PE 3 tick protein with no species-specific metal or
+enzyme assay. With no tick-specific Ni evidence, B7PRF6 should follow that
+conservative treatment.
 
 The two process rows need narrowing. `GO:0006555` is only the broad parent
 L-methionine metabolic process. The PAINT and UniRule/InterPro rows to
