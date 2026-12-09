@@ -1,5 +1,5 @@
 # NEFL manual review notes
 
-Automated deep research was attempted for VIM in this worktree but neither Falcon nor Perplexity-lite was available in the configured local provider set. The family was therefore reviewed manually from the cached GOA references, UniProt records, PAINT `PTHR45652` extracts, and the already-reviewed human DES and GFAP records in the same PANTHER family.
+Automated deep research was attempted for NEFL in this worktree but neither Falcon nor Perplexity-lite was available in the configured local provider set. The family was therefore reviewed manually from the cached GOA references, UniProt records, PAINT `PTHR45652` extracts, and the already-reviewed human DES and GFAP records in the same PANTHER family.
 
-The conserved core for NEFL is intermediate-filament structural assembly. Bare high-throughput protein-binding rows were left `UNDECIDED` unless the cached paper and partner context supported a more specific molecular function; row-level WITH/FROM accessions were preserved for later focused interaction curation.
+NEFL was reviewed as the neurofilament light-chain backbone of axonal neurofilaments. PMID:12432080 and PMID:15857389 were used for the core assembly/axonal-transport phenotype, whereas postsynaptic PAINT transfers from single mouse leaves were rejected as over-specific. Bare `GO:0005515` IPI rows were removed under the protein-binding policy while preserving every row's WITH/FROM accession.

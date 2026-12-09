@@ -1,5 +1,5 @@
 # PRPH manual review notes
 
-Automated deep research was attempted for VIM in this worktree but neither Falcon nor Perplexity-lite was available in the configured local provider set. The family was therefore reviewed manually from the cached GOA references, UniProt records, PAINT `PTHR45652` extracts, and the already-reviewed human DES and GFAP records in the same PANTHER family.
+Automated deep research was attempted for PRPH in this worktree but neither Falcon nor Perplexity-lite was available in the configured local provider set. The family was therefore reviewed manually from the cached GOA references, UniProt records, PAINT `PTHR45652` extracts, and the already-reviewed human DES and GFAP records in the same PANTHER family.
 
-The conserved core for PRPH is intermediate-filament structural assembly. Bare high-throughput protein-binding rows were left `UNDECIDED` unless the cached paper and partner context supported a more specific molecular function; row-level WITH/FROM accessions were preserved for later focused interaction curation.
+PRPH was reviewed as a neuronal type III peripherin filament protein. The UniProt FUNCTION text and PMIDs 15322088 and 15446584 support PRPH filament assembly; mouse/rat PAINT supports axonal localization, while the single-leaf plasma-membrane transfer was marked as over-propagated. Bare `GO:0005515` IPI rows were removed under the protein-binding policy while preserving every row's WITH/FROM accession.
