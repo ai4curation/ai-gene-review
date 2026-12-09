@@ -56,3 +56,9 @@ Swiss-Prot entry is classified by PANTHER but is not a leaf in the PAINT tree.
 A candidate PAINT request is to add A0A509AF89 as a P. berghei SF3 leaf and
 propagate the sound ancestral arginase activity, manganese ion binding and
 cytosol terms.
+
+The nucleus term is a separate PAINT issue. PTN000144387 propagates both
+cytosol and nucleus to SF3, and the ARG2 clade prunes both inherited terms, but
+PTHR43782 only has a family term assessment for cytosol. No cached P. berghei
+or P. falciparum ARG primary paper reviewed here reports a nuclear localization
+assay or asserts a nuclear localization for Plasmodium ARG.
