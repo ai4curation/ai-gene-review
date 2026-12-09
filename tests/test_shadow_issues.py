@@ -1046,6 +1046,9 @@ def test_backfill_prior_work_records_commits_naming_the_issue(config, tracker_di
     subprocess.run(["git", "init", "-q"], cwd=repo, check=True)
     _commit(repo, "genes/a.yaml", "Fix café annotation (issues/example/101)")
     # A user's git config may ask for latin-1 log output; the reader must override it.
+    # latin-1 can represent é, so git really re-encodes and the subject below is
+    # mangled without the pin; a subject latin-1 cannot represent would be passed
+    # through unchanged and would prove nothing.
     subprocess.run(
         ["git", "config", "i18n.logOutputEncoding", "latin1"], cwd=repo, check=True
     )
