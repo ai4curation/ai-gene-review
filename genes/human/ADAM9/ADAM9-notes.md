@@ -59,3 +59,42 @@ Indexed original PMID:15361064 Methods and Results (https://pmc.ncbi.nlm.nih.gov
 ## Completed annotation assessment
 
 All 70 native contexts and two alternative products are preserved. Actions: 23 ACCEPT, 21 KEEP_AS_NON_CORE, 16 MODIFY, 9 UNDECIDED, 1 MARK_AS_OVER_ANNOTATED. Two distinct core functions summarize metalloprotease-dependent ectodomain shedding and integrin-ligand adhesion. No NEW annotation is proposed. UNDECIDED entries retain their specific evidence-access or mechanistic limitations.
+
+
+## Review follow-up — 2026-12-09 UTC
+
+The current assessment has 23 ACCEPT, 20 KEEP_AS_NON_CORE, 17 MODIFY,
+9 UNDECIDED and 1 MARK_AS_OVER_ANNOTATED. All 70 native annotation identities,
+two alternative products, two core functions and existing quote strings remain
+unchanged; no NEW annotation is added.
+
+The extracellular-region annotation remains ACCEPT. Live official
+[QuickGO](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0005615)
+and [AmiGO](https://amigo.geneontology.org/amigo/term/GO:0005615) checks confirm
+that GO:0005615 is obsolete and replaced by GO:0005576. Its reason now focuses
+on direct secretion of the short human ADAM9s isoform from transfected COS
+cells (PMID:12054541), without implying secretion of the membrane-anchored
+long product.
+
+Native row 35 (zero-based index; PMID:15361064) is refined to
+[GO:0001953 negative regulation of cell-matrix adhesion](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0001953).
+Murine ADAM9 constructs expressed in human HEK293 cells reduce attachment to
+collagen I/IV, laminin and vitronectin; deleting the disintegrin region removes
+this effect. The replacement preserves that inhibitory direction and the
+construct, substrate and cell-system limits. GO:0001953 is_a GO:0001952
+regulation of cell-matrix adhesion and negatively_regulates GO:0007160;
+it is not an is_a child of the adhesion process. The separate immobilized-domain
+adhesion assays test ADAM9 as an integrin ligand in a different presentation.
+The existing integrin-ligand core remains supported, including by independent
+human keratinocyte experiments (PMID:17704059).
+
+Quotation coverage is 88 canonical supporting_text occurrences. Four separate
+supporting_text_fulltext occurrences comprise three distinct online excerpts
+from three original papers: PACSIN3 (row 12; PMID:12952982, Figure 7/Discussion),
+the Eve-1 Figure 9 caption reused in rows 14 and 15 (PMID:15280379), and
+differentiation-associated expression (row 49; PMID:17704059, Figure 1/Results).
+Their original article URLs, figure locations and access limits are recorded
+above. The latter two were checked against publisher-indexed original passages,
+not newly downloaded complete PDFs. These online-only excerpts are outside the
+88 canonical cached-source checks. No native publication text or full-text flag
+has been changed.
