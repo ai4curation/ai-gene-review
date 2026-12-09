@@ -22,7 +22,8 @@ was removed as unsupported for SOS-1.
 
 The InterPro `GO:0007264` small-GTPase and PAINT `GO:0007265` Ras
 signal-transduction rows are marked over-annotated as family-level branch
-buckets. The review keeps the named LET-23/EGFR-to-LET-60 and
-EGL-15/FGFR-to-LET-60 routes from Chang et al. in
+BP buckets that promote the RasGEF class to a generic process. The review keeps
+the named LET-23/EGFR-to-LET-60 and EGL-15/FGFR-to-LET-60 routes from Chang et
+al. in
 `core_functions.directly_involved_in`; the same abstract also reports an
 unknown RTK route that cannot yet be mapped to a more specific GO process.
