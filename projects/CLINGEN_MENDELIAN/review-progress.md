@@ -8215,7 +8215,27 @@ Acceptance receipt `ADA2-root-delivery-acceptance-v1.json` (SHA256 `48b72d888d13
 
 The delivered DRAFT review retains all 106 native annotation contexts, including one NOT context: 27 ACCEPT, 52 KEEP_AS_NON_CORE, 9 MODIFY and 18 UNDECIDED. It has one core function and zero NEW annotations. Completion records a finished evidence review, not resolution of the 18 remaining assay/access uncertainties or promotion of DRAFT to COMPLETE. The NOT polarity remains preserved.
 
-The separate canonical source-bound quotation audit verified all 74 supporting-text occurrences against 16 input files, with zero unchecked, blocking or baselined occurrences. The inputs were pinned before and after checking. The receipt does not divide those occurrences into raw-exact or normalization categories, and quotation matching does not establish biological entailment.
+The separate canonical source-bound quotation audit verified 74 quotation occurrences after YAML alias expansion: 65 literal `supporting_text` fields plus nine reused occurrences. Anchor `id002`, defined at `existing_annotations[14].review.supported_by`, is reused at rows 16–21 (six extra occurrences); `id003`, defined at row 32, is reused at rows 33, 34 and 43 (three extra occurrences). Row indices are zero-based. The checker visits every document path, including alias uses; 74 is not a count of distinct snippets. The 16 pinned input files comprise the review itself and 15 supporting sources: 13 PMID caches, one UniProt record and one PAINT TSV. All 74 occurrences were verified, with zero unchecked, blocking or baselined occurrences. Inputs were pinned before and after checking. The accepted receipt does not divide occurrences into raw-exact or normalization categories, and quotation matching does not establish biological entailment.
+
+The count can be reproduced from the accepted review commit in the repository Python environment (this counts occurrences; it does not rerun source matching):
+
+```bash
+PYTHONPATH=src python - <<'PYCOUNT'
+import hashlib, re, subprocess, yaml
+from ai_gene_review.validation.quote_check import iter_quotes
+raw = subprocess.check_output([
+    "git", "show",
+    "61290f951d21f8984a4f08bffbaf742f3001cf2f:genes/human/ACVR1/ACVR1-ai-review.yaml",
+])
+assert hashlib.sha256(raw).hexdigest() == "5f3445f2397ffc8432669136ed124cda69f4e715dd700921794c69b4a29a277c"
+quotes = list(iter_quotes(yaml.safe_load(raw)))
+print("literal fields:", len(re.findall(rb"^\s*supporting_text:", raw, re.M)))
+print("parsed occurrences:", len(quotes))
+print("supporting sources:", len({q.reference_id for q in quotes}))
+PYCOUNT
+```
+
+Expected output: `literal fields: 65`, `parsed occurrences: 74`, `supporting sources: 15`. The merged review and its original acceptance receipt are unchanged.
 
 The integration evidence records actual execution of scoped ACVR1 validation, all-gene schemas, whole-repository quotations, history and family checks, examples, tests, the isolated benchmark and automation. Scoped ACVR1 validation passed with one generic protein-binding advisory, retained under the explicit campaign binding instruction. The aggregate observed both dependencies succeeding. The corpus quotation check reported 37,096 verified, 16 baselined and 1,027 unchecked across 5,069 files; successful integration does not resolve those corpus limits or existing family advisories. Main pytest reported 8,280 passed, 1 skipped and 210 deselected; doctests reported 676 passed and 37 skipped; the isolated benchmark reported 83 passed and 8 skipped. These are separate commands, not one combined test count. Decoded log representation and execution excerpts are pinned in the linked integration receipt; no full logs are copied here.
 
