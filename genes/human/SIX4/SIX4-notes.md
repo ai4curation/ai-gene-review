@@ -8,8 +8,9 @@
   but the local human experimental cache is sparse, so most developmental rows rely on one-to-one mouse Six4
   transfers and are kept as non-core rather than as central human functions.
 - PMID:14966291 identifies mouse Six4 as TrexBF, a MEF3-site binding activity in skeletal muscle cells.
-  PMID:15788460, PMID:19962975 and PMID:20696153 support Six4 involvement in myogenic programs, including
-  early Pax3/Mrf expression, fast-type muscle gene activation and satellite-cell repression contexts.
+  PMID:15788460 and PMID:19962975 support Six4 involvement in early Pax3/Mrf expression and fast-type muscle
+  gene activation, while PMID:20696153 supports a gain-of-function myogenin-repression capability but conflicts
+  on the sign of Six4 satellite-cell differentiation regulation.
 - PMID:17300925 supports cooperation between Six1 and Six4 in metanephric mesenchyme for Gdnf expression and
   initial ureteric-bud formation, but not later ureteric-bud branching. PMID:19027001, PMID:19660448,
   PMID:21884692 and PMID:23987514 support additional
