@@ -23,8 +23,10 @@
 - GO:0021955 central nervous system neuron axonogenesis is a PAINT
   over-propagation candidate: PTN000553604 is a Bilateria Spastin node, but the
   IBD is seeded only by zebrafish Spastin from the deuterostome branch; the tick
-  member is on the protostome branch and has no target-specific evidence for
-  this vertebrate CNS neuron axonogenesis context.
+  member is on the protostome branch. Ortholog neuronal phenotypes would
+  establish necessity or downstream consequence rather than direct
+  axonogenesis work by the Spastin hexamer, and this tick review found no
+  target-specific evidence for a CNS neuron axonogenesis context.
 - GO:0007626 locomotory behavior, GO:0045773 positive regulation of axon
   extension, GO:0048468 cell development, and GO:0048513 animal organ
   development are retained as over-annotation calls rather than as core
