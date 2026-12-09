@@ -9,8 +9,8 @@
 ## Summary of Annotation Decisions
 - **ACCEPT**: All 23 `GO:0048188` (`Set1C/COMPASS complex`) rows, `GO:0005634` (`nucleus`), `GO:0000781` (`chromosome, telomeric region`), and `GO:0031509` (`subtelomeric heterochromatin formation`).
 - **KEEP_AS_NON_CORE**: `GO:0000723` (`telomere maintenance`, `IMP PMID:11742990`).
+- **MARK_AS_OVER_ANNOTATED**: All 4 `contributes_to GO:0042800` (`histone H3K4 methyltransferase activity`) rows (`IDA PMID:11742990`, `IMP PMID:11752412`, `IDA PMID:11805083`, `IMP PMID:11805083`, `assigned_by=SGD`) with `PROBABLE` `SGD` `source_defects` (`CHECK` -> `GO:0008047` `enzyme activator activity`), because isolated Set1p catalyzes basal H3K4 monomethylation independently (so GO's `contributes_to` criterion is not met; cf. `projects/SDH_GP2TERM_CONTRIBUTES_TO.md`) while Bre2p/Cps60 allosterically activates Set1p (`PMID:30100186`, `PMID:31922488`).
 - **REMOVE**:
-  - `GO:0000976` (`transcription cis-regulatory region binding`, `IBA GO_REF:0000033`) because Bre2p lacks the `IPR053835` winged-helix DNA-binding domain.
-  - All 4 `contributes_to GO:0042800` (`histone H3K4 methyltransferase activity`) rows (`IDA PMID:11742990`, `IMP PMID:11752412`, `IDA PMID:11805083`, `IMP PMID:11805083`, `assigned_by=SGD`) with `PROBABLE` `SGD` `source_defects` (`CHECK` -> `GO:0008047` `enzyme activator activity`), because Set1p is the sole catalytic methyltransferase subunit whereas Bre2p/Cps60 allosterically activates Set1p (`PMID:30100186`, `PMID:31922488`).
+  - `GO:0000976` (`transcription cis-regulatory region binding`, `IBA GO_REF:0000033`) because Bre2p lacks the `IPR053835` winged-helix DNA-binding domain (`BRE2-phylo.yaml`).
   - All 11 bare `GO:0005515` (`protein binding`) rows.
-- **NEW**: `GO:0008047` (`enzyme activator activity`, `IDA PMID:30100186`) and `GO:0045815` (`transcription initiation-coupled chromatin remodeling`, `IDA PMID:31922488`).
+- **NEW**: `GO:0008047` (`enzyme activator activity`, `IDA PMID:30100186`) and `GO:0006338` (`chromatin remodeling`, `IDA PMID:31922488`; note `GO:0051568` `histone H3-K4 methylation` and `GO:0016570` `histone modification` were obsoleted in GO as molecular functions).

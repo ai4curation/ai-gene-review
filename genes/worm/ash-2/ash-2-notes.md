@@ -10,4 +10,4 @@
 - **ACCEPT**: `GO:0048188` (`Set1C/COMPASS complex`, `IBA` and `IEA`) and `GO:0005634` (`nucleus`, `IEA` and `IDA PMID:20555324`).
 - **KEEP_AS_NON_CORE**: `GO:0008340` (`determination of adult lifespan`, `IMP PMID:20555324`) and `GO:0012501` (`programmed cell death`, `IMP PMID:27472063`).
 - **REMOVE**: `GO:0000976` (`transcription cis-regulatory region binding`, `IBA GO_REF:0000033`).
-- **NEW**: `GO:0008047` (`enzyme activator activity`, `ISS PMID:26886794`, `supporting_entities: ["UniProtKB:Q9UBL3"]`) and `GO:0045815` (`transcription initiation-coupled chromatin remodeling`, `IMP PMID:20555324`).
+- **NEW**: `GO:0008047` (`enzyme activator activity`, `ISS PMID:26886794`, `supporting_entities: ["UniProtKB:Q9UBL3"]`) and `GO:0006338` (`chromatin remodeling`, `IMP PMID:20555324`; note `GO:0051568` `histone H3-K4 methylation` and `GO:0016570` `histone modification` were obsoleted in GO as molecular functions).

@@ -46,10 +46,5 @@ Script: `member_survey.py` (this folder); output table: `member_architectures.ts
 - **Pairwise Structural-Window Alignment**: Using Biopython (`Bio.Align.PairwiseAligner`, `BLOSUM62`, gap open `-10.0`, gap extend `-0.5`, semi-global `target_end_gap_score=0.0`), human `Q9UBL3` (`SV=1`) winged-helix residues `161..271` are aligned strictly within each member's pre-SPRY N-terminal segment (`1..spry_start-1`), and `Q9UBL3` SPRY core residues `380..583` are aligned within the C-terminal SPRY region (`spry_start-20..end`).
 - **Command to Reproduce**:
   ```bash
-  CDPATH= PYTHONPATH=src:packages/aigr-benchmark/src \
-    UV_PROJECT_ENVIRONMENT=/Users/cjm/repos/ai-gene-review/.venv \
-    UV_PYTHON=/Users/cjm/repos/ai-gene-review/.venv/bin/python \
-    UV_NO_SYNC=1 UV_FROZEN=1 PYTHONDONTWRITEBYTECODE=1 \
-    /Users/cjm/repos/ai-gene-review/.venv/bin/python \
-    interpro/panther/PTHR10598/PTHR10598-bioinformatics/member_survey.py
+  PYTHONPATH=src uv run python interpro/panther/PTHR10598/PTHR10598-bioinformatics/member_survey.py
   ```
