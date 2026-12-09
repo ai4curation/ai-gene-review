@@ -37,3 +37,14 @@ publication and local family evidence for Q01441.
   cached PAINT TSV, and `just paint-losses LEIDO Q01441` reported that Q01441
   is not a leaf of the local PTHR23503 tree and found no IRD or IKR loss on the
   gene's lineage.
+
+## Targeted literature search
+
+- Targeted searches for `Q01441`, `GTR2_LEIDO` and `D2 membrane transporter`
+  found database or sequence-classification mentions, but no direct L.
+  donovani D2/Q01441 substrate-uptake study beyond the cached 1992 cloning
+  abstract.
+- The L. mexicana transporter literature names LmGT4 as a related D2 hexose
+  transporter, but that paper was not pulled into this review as direct support
+  for L. donovani Q01441 because one-to-one orthology between those products
+  was not established here.
