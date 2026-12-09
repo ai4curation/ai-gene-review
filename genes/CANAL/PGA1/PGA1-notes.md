@@ -42,7 +42,10 @@ sentences support those CGD rows as real phenotypes, but the cached abstract
 does not name the exact host-cell adhesion substrate or expose the full biofilm
 assay. The host-adhesion row is therefore retained by deferring to CGD's
 full-text IMP curation rather than by claiming the cached abstract alone
-specifies the assay.
+specifies the assay. The oxidative-stress tolerance defect is not curated as a
+new GO oxidative-stress term because the accessible text does not show whether
+Pga1 directly participates in reactive-oxygen defense or whether the phenotype
+is secondary to the mutant's wall and surface-protein defects.
 
 ## Awad et al. 2018
 
