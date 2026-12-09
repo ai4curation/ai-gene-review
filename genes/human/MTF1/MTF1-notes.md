@@ -98,7 +98,10 @@ renamed to one.
   induces MT via MTF-1 in cells, but does not activate MTF-1 DNA binding in vitro
   [PMID:9507026] and does not work in the yeast transplant [PMID:12136095]), so I left
   that under the general `GO:0010038` response to metal ion row rather than proposing a
-  cadmium child.
+  cadmium child. Because the zinc and copper arms are each carried by their own specific
+  child, the claim unique to the `GO:0010038` rows is that unresolved cadmium response, so
+  both are `KEEP_AS_NON_CORE` and the term is not listed in `core_functions` (where it
+  would have been redundant with its descendant `GO:0071294` in any case).
 
 ## Target genes beyond metallothionein
 
@@ -145,20 +148,53 @@ Both run against QuickGO, with the query shape verified to return a positive bef
 absence was trusted (per `CLAUDE.md`; the negative is the fragile result).
 
 1. **`GO:0008270` zinc ion binding — NOT proposed.** MTF1 has six C2H2 fingers, so zinc
-   binding is certain, but GO systematically does not annotate it on C2H2 transcription
-   factors: SP1 (P08047), ZNF143 (P52747), GLI3 (P10071), KLF9 (Q13886), ZFX (P17010),
-   ZBTB1 (Q9Y2K1) and mouse Mtf1 (Q07243) all return **0** hits for `GO:0008270`, while the
-   identical query returns 2 hits (IEA + IDA PMID:3151020) for carbonic anhydrase 2
-   (P00918). That is a convention about structural zinc in the DNA-binding fold, not a
-   twenty-year oversight. The InterPro API confirms `IPR013087` (Zinc finger C2H2-type
-   domain) carries no GO terms at all, so no InterPro2GO mapping would supply it either.
-2. **`GO:0106219` zinc ion sensor activity — proposed.** Definition: "Binding to and
-   responding, e.g. by conformational change, to changes in the cellular level of zinc."
-   256 annotations exist; the experimental holders are *S. pombe* `SPBC14F5.13c`/Loz1
-   (IDA, PMID:31239353), human SLC39A4/ZIP4 (IMP, PMID:32348750) and *Drosophila* pHCl-2
-   (IDA, PMID:32269334). Loz1 is a zinc-responsive transcription factor — the same role as
-   MTF1 — so the convention permits a zinc-sensing TF to carry this term, and MTF1's
-   absence is a gap rather than a rule.
+   binding is certain. My first pass reported it as systematically absent from C2H2
+   transcription factors: SP1 (P08047), ZNF143 (P52747), GLI3 (P10071), KLF9 (Q13886), ZFX
+   (P17010), ZBTB1 (Q9Y2K1) and mouse Mtf1 (Q07243) all return **0** hits for `GO:0008270`
+   on a query shape that returns 2 hits (IEA + IDA PMID:3151020) for carbonic anhydrase 2
+   (P00918). **That "convention" conclusion is withdrawn — seven negatives did not support
+   it, and counterexamples exist in this repository's own GOA files:**
+   `genes/human/WT1/WT1-goa.tsv` carries `GO:0008270` by **IDA** twice (PMID:25258363,
+   PMID:15518539) plus IEA from `UniProtKB-KW:KW-0863`, and WT1 is a canonical four-C2H2
+   transcription factor; `genes/human/CTCF/CTCF-goa.tsv` carries it by TAS (PMID:8649389);
+   `genes/human/GATA1/GATA1-goa.tsv` carries it by IEA from `InterPro:IPR013088`, which also
+   narrows my companion claim: `IPR013087` (Zinc finger C2H2-type) really does carry no GO
+   terms, and MTF1's only InterPro zinc-finger signatures are `IPR013087` and `IPR036236`, so
+   InterPro2GO would not supply `GO:0008270` *for MTF1* — but the generalisation that no
+   zinc-finger class carries the mapping is wrong, since `IPR013088` (Zinc finger,
+   NHR/GATA-type) maps to `GO:0008270` and `GO:0006355` (InterPro API, checked 2026-12-09).
+   *S. pombe* Loz1 itself carries `GO:0008270` by IDA (PMID:39865413). The decision not to
+   propose the term stands, but on the simpler and sufficient ground that structural zinc in
+   the DNA-binding fold is uninformative for this gene, and `GO:0106219` is the zinc claim
+   worth making.
+2. **`GO:0106219` zinc ion sensor activity — proposed, on a corrected comparator.** Definition:
+   "Binding to and responding, e.g. by conformational change, to changes in the cellular level
+   of zinc." 256 annotations exist, of which exactly **three** are experimental, and **none is
+   a transcription factor**:
+   - *S. pombe* `SPBC14F5.13c` = **pho8**, alkaline phosphatase (UniProtKB:O60109) — IDA,
+     PMID:31239353. An **enzyme** whose catalytic activity is zinc-gated. My first pass
+     misread this row as Loz1; it is not. `interpro/panther/PTHR11596/PTHR11596-entries.csv:2`
+     identifies `SPBC14F5.13c` as O60109 Alkaline phosphatase, and
+     `analysis/pombase_training_data/canto_go_annotations_with_comments.tsv:1983` carries the
+     curator comment "the activity of Pho8 is directly affected by cellular zinc status".
+   - human **SLC39A4**/ZIP4 (IMP, PMID:32348750) — a **transporter**.
+   - *Drosophila* **pHCl-2** (IDA, PMID:32269334) — a **channel**.
+
+   The near miss runs **against** this proposal and is recorded rather than dropped: Loz1 is
+   `SPAC25B8.19c` (UniProtKB:Q9UTA1), and in that same paper PomBase curated it as
+   `GO:0001227` with `part_of(GO:0071294)` and `has_input(pho8)` — giving the sensor term to
+   the phosphatase and declining it for the zinc-responsive TF
+   (`canto_go_annotations_with_comments.tsv:1014`; confirmed against QuickGO for Q9UTA1).
+
+   So the proposal does **not** rest on established practice for transcription factors. It
+   rests on the principle all three holders share: the protein's *own* molecular activity is
+   directly gated by cellular zinc level. That holds for MTF1's DNA binding (PMID:9507026,
+   PMID:16847313, PMID:12136095), and it is what separates MTF1 from Loz1 on present
+   evidence — Loz1's zinc-responsiveness is modelled as the process context its repressor
+   activity acts in, whereas MTF1's finger array is itself shown to be the sensing device
+   (swapping one inter-finger linker abolishes sensing and leaves the protein constitutively
+   active). A curator could reasonably apply the Loz1 treatment to MTF1 instead; that is now
+   put to GO as a `suggested_questions` entry rather than asserted as settled practice.
 3. **`GO:7770152` negative regulation of cuproptosis — proposed, with a caveat recorded in
    the row.** `GO:0160119` cuproptosis and both of its regulation children
    (`GO:7770152`, `GO:7770153`) have **zero** annotations in GOA as of 2026-12-04. So the
