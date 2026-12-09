@@ -15,7 +15,7 @@ establishes a generic signaling role but not one specific receptor-to-Ras
 route. The `GO:0007265` PAINT row is marked over-annotated as a family-level BP
 bucket, and the review now keeps the named LET-23/EGFR and EGL-15/FGFR receptor
 tyrosine kinase routes in `core_functions.directly_involved_in`. The three
-`GO:0002119` nematode-larval-development rows are all left `UNDECIDED` pending
-WormBase context: PMID:11861555 supports the retained
-GO:0040026-positive-regulation rows, and PMID:21868609 visibly reports no
-LET-60 gland-projection defect.
+`GO:0002119` nematode-larval-development rows remain `KEEP_AS_NON_CORE`:
+PMID:11861555 ties LIN-45/Raf downstream of Ras to larval viability, and
+PMID:21868609 used an L1 let-60 lethal allele as a negative gland-projection
+control rather than as evidence for a core LET-60 gland role.
