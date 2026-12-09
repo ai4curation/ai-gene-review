@@ -8225,7 +8225,7 @@ import hashlib, re, subprocess, yaml
 from ai_gene_review.validation.quote_check import iter_quotes
 raw = subprocess.check_output([
     "git", "show",
-    "61290f951d21f8984a4f08bffbaf742f3001cf2f:genes/human/ACVR1/ACVR1-ai-review.yaml",
+    "694c5b5bc44fa5e2dcbf941a3268ed443f3526d8:genes/human/ACVR1/ACVR1-ai-review.yaml",
 ])
 assert hashlib.sha256(raw).hexdigest() == "5f3445f2397ffc8432669136ed124cda69f4e715dd700921794c69b4a29a277c"
 quotes = list(iter_quotes(yaml.safe_load(raw)))
