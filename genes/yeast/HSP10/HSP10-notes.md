@@ -25,3 +25,20 @@ Hsp60-Hsp10 structural studies, including 2024-2025 cryo-EM/cryo-ET analyses of
 the mitochondrial Hsp60-Hsp10 chamber. Those reinforce the conserved Hsp10
 cochaperonin model but do not supersede the yeast-specific HSP10 annotations or
 change the curation calls here.
+
+## 2026-12-09 GO:0046872 action reconciled with the merged re-review
+
+The 2026-10-01 entry above records the `GO:0046872` metal ion binding IBA as a
+REMOVE. That is superseded: the re-review merged from `main` in #6613 settled on
+`MARK_AS_OVER_ANNOTATED`, and the merge into this branch kept that block
+verbatim. The distinction matters, so recording it rather than leaving the two
+records disagreeing: the argument against the row is that the PTN000080668 root
+placement is too deep for its single bacterial GroES seed (P9WPE5, IDA from
+PMID:11807250, in the bacterial child clade PTN008505467 while yeast Hsp10 sits
+in PTN000080669), **not** that yeast Hsp10 is shown to lack a metal site. Absence
+of yeast data is not evidence against the term, so the claim is plausible and
+unverified — an over-annotation, not a demonstrated error.
+
+`projects/IBA_REVIEW/rereview-2026-09-20/hsp10-mitochondrial-cochaperonin.yaml`
+was updated in the same change, since it still carried `action: REMOVE` with the
+superseded rationale.
