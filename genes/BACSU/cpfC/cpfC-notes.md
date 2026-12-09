@@ -72,3 +72,23 @@ proposal follows them: "coproporphyrin ferrochelatase activity", parent GO:00168
 - porphyrin-containing compound biosynthetic process (IEA): TOO_GENERAL (ancestor
   of GO:0006783).
 - cytoplasm (IEA, EXP): ACCEPT (bacterium; soluble enzyme).
+
+## 2026-12-09 revision after PR 8020 review
+
+- Proposed definition rewritten in the insertion direction: "coproporphyrin III +
+  Fe2+ = Fe-coproporphyrin III + 2 H+". UniProt records RHEA:49572 with
+  "PhysiologicalDirection=right-to-left; Xref=Rhea:RHEA:49574", and the Rhea API
+  gives RHEA:49574 as "coproporphyrin III + Fe(2+) => Fe-coproporphyrin III + 2 H(+)".
+  Mapping: exactMatch RHEA:49572 (master, undirected), narrowMatch RHEA:49574
+  (directional, physiological), exactMatch EC:4.99.1.9. Caveat: GO:0004325's own
+  definition in go-edit.obo ("heme B (protoheme) + H+ = Fe(2+) + protoporphyrin IX")
+  follows its Rhea master text in the iron-release direction, so GO precedent is the
+  master text, not the insertion direction. The justification says so; the side
+  order of an "=" equation does not change the activity.
+- References added: PMID:25826316 (Mielcarek et al. 2015, full text cached) shows
+  Fra binds HemH and is "a specific ferrous iron donor for the ferrochelatase HemH";
+  its assays used protoporphyrin IX, so it supports the Fra partnership, not the
+  physiological substrate. PMID:28123057 (Dailey et al. 2017 MMBR review, abstract
+  only) states that "Gram-positive organisms oxidize coproporphyrinogen III to
+  coproporphyrin III, insert iron to make coproheme, and finally decarboxylate
+  coproheme to protoheme"; it is the source of the CpfC naming.

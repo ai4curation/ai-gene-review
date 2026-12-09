@@ -51,9 +51,11 @@ Conclusion: no GO term exists for the RutB reaction.
 - GO precedent in the same pathway: GO:0052614 uracil oxygenase activity (RutA) is
   one term with one RHEA exactMatch (RHEA:31587) whose definition adds "Can also use
   thymine as a substrate". So one proposed term, "ureidoacrylate amidohydrolase
-  activity", parent GO:0016811, mapped exactMatch RHEA:42624 (the EC-linked
-  reaction), closeMatch RHEA:31603 (same step with the direct product carbamate),
-  narrowMatch RHEA:42620 (methyl-substituted substrate variant).
+  activity", parent GO:0016811, mapped exactMatch RHEA:31603 (the enzymatic step,
+  direct product carbamate), closeMatch RHEA:42624 (overall reaction including the
+  spontaneous carbamate breakdown; the EC-linked one in UniProt), narrowMatch
+  RHEA:42620 (methyl-substituted substrate variant). (Mapping swapped 2026-12-09;
+  see the revision below.)
 
 ### Annotation decisions
 - GO:0016811 rows (IEA from HAMAP MF_00830/IPR019916; IDA from PMID:20400551): the
@@ -63,3 +65,22 @@ Conclusion: no GO term exists for the RutB reaction.
 - nitrogen utilization (IEA, IDA, IMP): KEEP_AS_NON_CORE; RutB releases ring N as
   ammonium for nitrogen scavenging under NtrC control, but the term is the
   physiological program of which uracil catabolism is one part.
+
+## 2026-12-09 revision after PR 8020 review
+
+- GO:0016811 IEA row (MODIFY to the NTR): the reason now rests on the row's own
+  sources, IPR019916 (RutB) and HAMAP MF_00830 (RutB). UniProt's SIMILARITY line
+  places the protein in the RutB subfamily on MF_00830 (ECO:0000255
+  HAMAP-Rule:MF_00830), and the record also matches NCBIfam TIGR03614 (RutB). The
+  earlier reason cited the UniProt catalytic-activity lines, but the RHEA:31603 line
+  carries ECO:0000269 from PMID:20400551, so it is experimental evidence belonging to
+  the IDA row, not to an IEA. The IEA row now quotes the SIMILARITY line and the
+  InterPro and HAMAP cross-references only.
+- Proposed term mappings swapped: exactMatch RHEA:31603 (what the enzyme catalyses;
+  PMID:20400551 "Presumably the direct products are aminoacrylate and carbamate, both
+  of which hydrolyze spontaneously"), closeMatch RHEA:42624 (adds the non-enzymatic
+  carbamate breakdown). The definition now leads with the RHEA:31603 equation and
+  gives the overall reaction second. The suggested question now asks whether this
+  split suits GO when UniProt pairs EC 3.5.1.110 with RHEA:42624.
+- IDA GO:0016811 row: the UniProt quote now uses the RHEA:31603 line (ECO:0000269,
+  PMID:20400551).

@@ -67,6 +67,26 @@ activity", parent GO:0016811.
   is a lipid-linked amino sugar; GO places these pathways under carbohydrate
   derivative and glycolipid metabolism, not carbohydrate metabolic process.
   MARK_AS_OVER_ANNOTATED.
-- response to iron(III) ion (IEP, IGI) and response to antibiotic (IMP):
-  KEEP_AS_NON_CORE (regulatory induction and the resistance phenotype downstream
-  of the lipid A modification).
+- response to iron(III) ion (IEP, IGI): first draft KEEP_AS_NON_CORE, revised to
+  MARK_AS_OVER_ANNOTATED (see revision below). Response to antibiotic (IMP):
+  KEEP_AS_NON_CORE (resistance phenotype downstream of the lipid A modification).
+
+## 2026-12-09 revision after PR 8020 review
+
+- Compared with the merged arnE and arnF reviews (same operon, same rows):
+  - GO:0010041 response to iron(III) ion, IEP (PMID:15322361) and IGI
+    (PMID:12139617, P30843): changed from KEEP_AS_NON_CORE to
+    MARK_AS_OVER_ANNOTATED to align with arnE/arnF. The reason already argued that
+    the response is regulatory context and not ArnD's activity, so the action now
+    matches it.
+  - GO:0009103 LPS biosynthesis, GO:0009245 lipid A biosynthesis and GO:0046493
+    lipid A metabolic process: deliberately kept as KEEP_AS_NON_CORE, unlike the
+    ACCEPT in arnE/arnF. ArnD supplies the L-Ara4N donor and is not needed to make
+    lipid A or LPS. Its core processes are GO:0036108 (donor synthesis) and
+    GO:1901760 (Ara4N-lipid A), and neither is a descendant of these three terms
+    in go.db. Each reason now says so.
+  - GO:0046677 response to antibiotic: KEEP_AS_NON_CORE kept; reason reworded so it
+    no longer argues against the term.
+- The proposal's justification now carries the caveat that the ArnD activity has
+  not been assayed with purified enzyme (UniProt "Probable"; PMID:15695810
+  postulated the deformylase).

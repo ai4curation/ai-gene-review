@@ -47,13 +47,12 @@ Searched go-ontology master `src/ontology/go-edit.obo` (copy of origin/master
 | positive control `EC:3\.5\.1\.105` | GO:0036311, GO:0052773 |
 
 Conclusion: no GO term for the phosphorylated-substrate reaction. Proposed:
-"diacetylchitobiose-6-phosphate deacetylase activity", parent GO:0019213
-deacetylase activity (the staged broader term); GO:0016811 would also be a valid
-parent (the parent of the sibling GO:0036311).
+"diacetylchitobiose-6-phosphate deacetylase activity", parent GO:0016811 (see
+the 2026-12-09 revision below; the first draft used GO:0019213).
 
 ### Annotation decisions
-- deacetylase activity IBA: ACCEPT (family-level node, chbG is the seed).
-- deacetylase activity IMP: MODIFY to GO:0036311 + NTR (paper identifies the reaction).
+- deacetylase activity IBA and IMP: ACCEPT (see revision below; an early draft
+  had the IMP row as MODIFY).
 - GO:0016811 IEA: TOO_GENERAL (GO:0036311 accepted and is_a GO:0016811).
 - GO:0036311 IEA and EXP: ACCEPT.
 - GO:0052773 IDA: MODIFY to GO:0036311 (lateral regiochemistry correction).
@@ -66,3 +65,23 @@ parent (the parent of the sibling GO:0036311).
   by GO:0052777 in the ontology (that term sits under carbohydrate derivative
   catabolism), and the fold-level mapping supports nothing narrower.
 - cytoplasm (IEA, EXP): ACCEPT (bacterium; informative).
+
+## 2026-12-09 revision after PR 8020 review
+
+- Ontology check of GO:0019213 vs GO:0016811 (reasoned go.db snapshot plus
+  go-edit.obo master 1fa35227b): GO:0036311 is_a* GO:0016811 = true, is_a*
+  GO:0019213 = false; GO:0052773 likewise (GO:0016811 true, GO:0019213 false).
+  GO:0019213 deacetylase activity sits only under GO:0160215 deacylase activity.
+- Proposed parent moved from GO:0019213 (the staged broader term) to GO:0016811,
+  so the new term sits with its two sibling chitobiose deacetylase terms.
+- Row actions made consistent on ontology grounds only: GO:0016811 is TOO_GENERAL
+  because the asserted GO:0036311 is its descendant; both GO:0019213 rows (IBA,
+  IMP) are ACCEPT because no asserted GO term is a descendant of GO:0019213. The
+  IMP row is ACCEPT (it was MODIFY in an early draft; the journal line above was
+  stale). The IBA reason no longer claims the family has diverse substrates:
+  PANTHER 19.0 places it in one subfamily (PTHR31609:SF1).
+- GO:0052773 verified in go-edit.obo master: product
+  beta-D-glucosaminyl-(1->4)-N-acetyl-D-glucosamine, xrefs EC:3.5.1.136,
+  RHEA:62168, MetaCyc:RXN-12543. Added GO-directed questions on whether older
+  annotations predate that regiochemistry and on placing chitobiose deacetylases
+  under GO:0019213.
