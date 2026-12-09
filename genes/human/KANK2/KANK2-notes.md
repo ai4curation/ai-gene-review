@@ -5,7 +5,8 @@ the local research runner exposed only the `claude_code` provider. This review w
 assembled manually from the cached UniProt record, GOA stubs, cached primary papers, and the
 PTHR24168 PAINT slice.
 
-KANK2/SIP diverges from KANK1 toward soluble sequestration roles. The SRC paper
+KANK2/SIP retains the focal-adhesion-rim/CMSC branch shared with KANK1 and adds
+soluble cofactor sequestration roles. The SRC paper
 [PMID:17476305, "Both gain-of-function and loss-of-function experiments indicate that SIP
 functions to sequester SRC coactivators in the cytoplasm and buffer the availability of these
 coactivators"] supports negative regulation of nuclear-receptor transcription through
@@ -18,6 +19,13 @@ interacts directly with AIF in mitochondria"] supports the mitochondrial program
 branch. The podocyte paper [PMID:25961457, "In rat glomeruli and cultured human podocytes,
 KANK2 interacted with ARHGDIA"] supports the ARHGDIA/RHOA pathway and kidney/podocyte
 phenotype rows.
+
+The focal-adhesion/CMSC papers now ground the rows from the exocytosis review:
+KANK2 forms belts around focal adhesions and interacts with talin
+[PMID:28491287, "KANK2, a KANK1 homologue, also localizes as a tight “belt”
+around FAs and interacts with talin"], and Bouchet et al. show that the KANK2 KN
+motif binds talin while KANK1/KANK2 co-depletion abolishes LL5beta/KIF21A CMSC
+clustering at the cell edge.
 
 The KANK2 GOA table also contains 212 bare `GO:0005515` IPI rows from targeted and
 proteome-scale interaction screens. They were all left as distinct rows but removed under the
