@@ -78,3 +78,16 @@ Read-only copy at /tmp/claude-0/s/324487373401/scratchpad/go-edit.obo, stanza-aw
   OM enzyme).
 - GO:0009245 lipid A biosynthetic process (IDA PMID:11013210; IEA) → ACCEPT; core BP (PagP
   catalyses the lipid A palmitoylation step).
+
+## Revision 2026-12-09 (PR 8021 review)
+
+- Proposed term renamed to **lipid A acyltransferase (phospholipid acyl donor) activity**, the
+  name staged in the RHEA-GO SSSOM comments on RHEA:74275. The comments on RHEA:74283
+  ("phosphatidylcholine-dependent") and RHEA:74279 ("lipid IVA palmitoyltransferase") name
+  the same proposal differently. The phospholipid-donor name is preferred because PC is Rhea's
+  representative donor, not a requirement, and the acyl group is generic in all three
+  reactions. The rename is recorded in the justification.
+- `core_functions.directly_involved_in` now carries GO:0009245 lipid A biosynthetic process
+  (the ACCEPTed core BP).
+- Added a suggested question: should a "lipid A palmitoyltransferase activity" child of
+  GO:0016409 also exist, so that one term says PagP moves palmitate onto lipid A?

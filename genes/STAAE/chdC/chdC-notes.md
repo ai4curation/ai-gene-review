@@ -85,3 +85,15 @@ Read-only copy at /tmp/claude-0/s/324487373401/scratchpad/go-edit.obo, stanza-aw
 - GO:0098869 cellular oxidant detoxification (IEA, from GO:0004601) → MARK_AS_OVER_ANNOTATED:
   derived from the questionable peroxidase annotation; the peroxide-sensitivity phenotype of
   the mutant is indirect (loss of heme b impairs heme-dependent catalases).
+
+## Revision 2026-12-09 (PR 8021 review)
+
+- The two half-reactions RHEA:57940 and RHEA:57944 are now mapped `skos:narrowMatch` to the
+  proposed coproheme decarboxylase term, beside the exactMatch to RHEA:56516. Each is one step
+  of the overall activity. They are staged as broadMatch to GO:0016627 with comments asking
+  for this term, so mapping them lets both be repointed when it is created. This replaces the
+  earlier decision above to leave them out. GO:0016684 (peroxide as acceptor) is noted as an
+  alternative or additional parent.
+- `core_functions.directly_involved_in` now carries GO:0006785 heme B biosynthetic process
+  (the ACCEPTed core BP), and that row also quotes the terminal-step statement in
+  PMID:26083961.

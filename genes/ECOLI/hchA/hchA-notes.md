@@ -143,3 +143,33 @@ nucleotide or nucleic-acid deglycase activity; the 12 RHEA reactions have no GO 
 - cytoplasm/cytosol rows (prokaryote; cytoplasm is informative per CYTOPLASM.md) → cytosol
   IDA/HDA ACCEPT; cytoplasm IBA/IEA KEEP_AS_NON_CORE.
 - bare protein binding (GO:0005515, IPI) → REMOVE (protein-binding policy; uninformative).
+
+## Revision 2026-12-09 (PR 8021 review)
+
+The decisions above were revised after review; the summary list above records the first pass.
+
+- Deglycase rows: GO:0036524 (EXP/IDA/IEA), GO:0036525, GO:0030091 (IDA/IEA), GO:0106044,
+  GO:0006281 (IEA/IMP) and GO:0042245 are now UNDECIDED, harmonised with the PARK7 review.
+  KEEP_AS_NON_CORE asserted the claim as true and only peripheral, but the dispute is whether
+  the reaction is enzyme-catalysed at all [PMID:31653696], and I have not read every
+  Richarme-lab full text. Each repair-process row rests only on the deglycase claim: an
+  indirect effect of losing glyoxalase activity (more free MG/GO, so more adducts) would give
+  the same mutator and glycated-DNA/RNA phenotypes, so none has independent support. The
+  strongest in-vivo negative is the yhbO hchA double knockout
+  [PMID:42372922 "Dysfunction of both yhbO and hchA had no effect, as there was no increase in peptides with CML or CEL modifications"],
+  now in `references`.
+- GO:0016811 is also UNDECIDED. It is the only existing term covering the 12
+  nucleotide/nucleic-acid reactions, but on HchA its only basis is the deglycase chemistry
+  (glyoxalase III is a hydro-lyase, EC 4.2.1.130, not a C-N hydrolase).
+- GO:0051596 methylglyoxal catabolic process is ACCEPTed as the core BP and added to
+  `core_functions.directly_involved_in`. Glyoxalase III converting MG to D-lactate is MG
+  catabolism, shown on the E. coli protein
+  [PMID:21696459 "glyoxalase activity that catalyses the conversion of methylglyoxal (MG) to"].
+  The IBA seeds lie outside hchA's clade, so the acceptance rests on the direct assay.
+  GO:0051595 response to methylglyoxal stays non-core (deletion phenotype), as does
+  response to acidic pH.
+- Both term-request justifications now say that enzyme catalysis itself is disputed, and that
+  a new term would propagate family-wide through UniRule/ARBA, so curators should weigh the
+  dispute before adopting it. The requests stay, because Rhea curates the reactions and
+  Swiss-Prot carries them on P31658.
+- core_functions rests only on glyoxalase III; nothing in it depends on deglycase.
