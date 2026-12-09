@@ -38,10 +38,10 @@
 - The DDR48 mutant wall-proteomics abstract identifies Hyr4 among
   wild-type C. albicans wall-proteome proteins; that is independent
   support for a wall compartment but not functional evidence about HYR4.
-- Tao et al.'s refs 42/43 behind the HYR4/IFF8 family statement resolve to
-  the Richard and Plaine GPI-anchored-protein review and the Boisrame
-  HYR1/IFF localization paper, not a HYR4 wall-integrity, adhesion or
-  biofilm mutant assay.
+- Tao et al.'s full-text bibliography for PMC8942415 in Europe PMC resolves
+  refs 42/43 behind the HYR4/IFF8 family statement to the Richard and Plaine
+  GPI-anchored-protein review and the Boisrame HYR1/IFF localization paper,
+  not a HYR4 wall-integrity, adhesion or biofilm mutant assay.
 - Tao et al. are the only current process evidence for HYR4. They
   screened C. albicans cell-wall mutants and found that deletion of
   HYR4, SPR1 or IFF8 allowed obvious filamentous growth in the presence
