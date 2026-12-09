@@ -13,7 +13,7 @@
    - Canonical members combine an N-terminal/central ankyrin-repeat substrate-binding array with a C-terminal SOCS box (`IPR001496` / `PS50225`) containing an Elongin BC-binding BC-box (`L-x(3)-[CA]-R`) and a Cullin-5-binding Cul5-box (`L-P`).
    - Across `Q9H672` (`ASB7`, 318 aa, v2), `Q8WXK1` (`ASB15`, 588 aa, v3), `Q96NS5` (`ASB16`, 453 aa, v2), and `Q6ZVZ8` (`ASB18`, 466 aa, v2), four core positions of the bipartite SOCS box are invariant: `Leu278`/`Arg283` (BC-box) and `Leu301`/`Pro302` (Cul5-box) in `Q9H672` numbering (`Leu537`/`Arg542`/`Leu563`/`Pro564` in `Q8WXK1`; `Leu411`/`Arg416`/`Leu434`/`Pro435` in `Q96NS5`, where position `415` is `Ala` rather than `Cys`; `Leu424`/`Arg429`/`Leu447`/`Pro448` in `Q6ZVZ8`).
    - **Misannotated and misgrafted leaves inside the ASB clade (`PTN009082291`)**:
-     - `UniProtKB:Q58CT0` (*Bos taurus*, `SF101`, 356 aa, v1) is mislabeled `DNAH12` ("Dynein axonemal heavy chain 12") in UniProt/TrEMBL, but sequence inspection shows 6 ankyrin repeats (`17..218`) and an intact C-terminal SOCS box (`290..345`, carrying `302-SLKHLCRLKIRKCMGRLRLRCPVFMSFLPLP-332` with BC-box `Leu303`/`Cys307`/`Arg308` and Cul5-box `Leu329`/`Pro330`) identical to the C-terminus of bovine `ASB14` (`UniProtKB:G8JKY1`, `518..573`), confirming it is a genuine N-terminally truncated ASB14 CRL5 adaptor isoform rather than a dynein heavy chain.
+     - `UniProtKB:Q58CT0` (*Bos taurus*, `SF101`, 356 aa, v1) is mislabeled `DNAH12` ("Dynein axonemal heavy chain 12") in UniProtKB/Swiss-Prot, but sequence inspection shows 6 ankyrin repeats (`17..218`) and an intact C-terminal SOCS box (`290..345`, carrying `302-SLKHLCRLKIRKCMGRLRLRCPVFMSFLPLP-332` with BC-box `Leu303`/`Cys307`/`Arg308` and Cul5-box `Leu329`/`Pro330`) identical to the C-terminus of bovine `ASB14` (`UniProtKB:G8JKY1`, `518..573`), confirming it is a genuine N-terminally truncated ASB14 CRL5 adaptor isoform rather than a dynein heavy chain.
      - Four PAINT-tree leaves nested inside `PTN009082294` lack any SOCS box and cannot assemble CRL5 complexes: chicken `UniProtKB:A0A8V0Z2A5` (`PTN000651692`, `SF102`, 324 aa, v1; C-terminally divergent after its ankyrin array), dog `UniProtKB:A0A8I3PKW2` (`PTN009082297`, `SF102`, 1098 aa, v1; `ANKRD44` protein phosphatase 6 regulatory subunit with 27 SMART ANK repeats), chimpanzee `UniProtKB:H2R0N3` (`PTN001194585`, `SF101`, 860 aa, v1; `MPHOSPH8` chromodomain HUSH-complex subunit), and platypus `UniProtKB:F7E2V9` (`PTN000653241`, `SF102`, 598 aa, v3; `LMOD2` cardiac leiomodin-2 containing LRR and Tropomodulin domains with zero ankyrin repeats and zero SOCS box).
      - Basal chordate `SF99` branches under `PTN009082291` also include non-ASB proteins lacking SOCS boxes: *Ciona intestinalis* `UniProtKB:F6XFA2` (`PTN001537904`, 1017 aa, v2; IkappaB-like ankyrin protein) and *Branchiostoma floridae* `UniProtKB:A0A9J7MQG1` (`PTN002383161`, 442 aa, v1) and `UniProtKB:A0A9J7KLD2` (`PTN009082300`, 612 aa, v1; CARD-domain ankyrin protein).
 
@@ -33,3 +33,16 @@
 5. **Polyphyletic catch-all `SF99` and viral `SF100`**:
    - `SF99` lumps *Drosophila* nuclear IkappaB-like cofactor `Charon`/`Pickle` (`UniProtKB:Q9VPY3`, 524 aa, v2; 4 SMART ANK repeats across its C-terminal IkappaB-like ankyrin-repeat domain), *C. elegans* `IKB-1` (`UniProtKB:G5EFS1`, 597 aa, v1; 4 PROSITE ANK repeats `212..381` + C-terminal Death domain `502..595`), *S. pombe* `SPAC6C3.08` (`UniProtKB:Q10311`, 518 aa), *Dictyostelium* BTB+ANK protein `DDB_G0277249` (`UniProtKB:Q86K42`, 510 aa), mouse `Potefam3c`/`3d`/`3f`, poxviral ANK+PRANC F-box-like proteins (`UniProtKB:A0A7H0DNH0`, `UniProtKB:Q9J503`), and *Legionella pneumophila* Fido-domain GDP-fucose/CDP-choline phosphocholine transferase `AnkX` (`UniProtKB:Q5ZXN6`, 949 aa, EC `2.7.8.42`).
    - `SF100` (`FYVE-TYPE DOMAIN-CONTAINING PROTEIN`) is misnamed: its sole live InterPro member, Fowlpox `FPV024` (`UniProtKB:Q9J5H7`, 596 aa, v1), contains 13 ankyrin repeats (`5..423`) and a C-terminal poxviral PRANC F-box-like domain (`IPR018272`) with **no FYVE domain**.
+
+## 3. Methods and Reproducibility
+
+- **Inputs**:
+  - PANTHER 19.0 reference-proteome membership table (`.cache/panther/panther-members-19.0.tsv`)
+  - Live InterPro PANTHER protein slice (`interpro/panther/PTHR24118/PTHR24118-entries.csv`) and PAINT ancestral node slice (`interpro/panther/PTHR24118/PTHR24118-paint.tsv`)
+  - PANTHER 19.0 family tree topology (`https://pantherdb.org/services/oai/pantherdb/treeinfo?family=PTHR24118`)
+  - UniProtKB REST JSON records (`https://rest.uniprot.org/uniprotkb/<accession>.json`)
+- **Reproduction command** (from repository root):
+  ```bash
+  python interpro/panther/PTHR24118/PTHR24118-bioinformatics/member_survey.py
+  ```
+  This regenerates both `member_architectures.tsv` (60 accessions spanning the 52 PANTHER 19.0 reference-proteome members, 4 out-of-tree InterPro entries, and 4 non-reference PAINT-tree exception leaves) and `PTHR24118-tree-check.txt` (node summaries and full recursive subtree listings for all 6 PAINT ancestral `PTN` nodes).
