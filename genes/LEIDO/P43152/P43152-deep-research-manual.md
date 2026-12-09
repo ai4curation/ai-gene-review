@@ -15,4 +15,6 @@ P43152 is a bona fide HGPRT with two phosphoribosyltransferase activities: hypox
 
 A 2026-12-09 QuickGO query of the `GO:0032264 IMP salvage` is_a/part_of ancestor set did not return `GO:0046100 hypoxanthine metabolic process`. `GO:0046100` is true for HGPRT's hypoxanthine substrate flux, but `GO:0032264` is a lateral exact-process term rather than its formal GO descendant.
 
+Live broad terms such as `GO:0006177 GMP biosynthetic process` can be marked `TOO_GENERAL` when they are correct but uninformative relative to a specific kept row; obsolete rows such as `GO:0006166 purine ribonucleoside salvage`, `GO:0006178 guanine salvage`, and `GO:0043101 purine-containing compound salvage` need `MODIFY` or `MARK_AS_OVER_ANNOTATED` because a retired GO class cannot be kept.
+
 The direct L. donovani localization paper supersedes the PTHR43340 cytosol transfer for this taxon. `GO:0005737 cytoplasm` is true only as a broad ancestor of `GO:0020015 glycosome`; `GO:0005829 cytosol` is contradicted by exclusive glycosomal targeting.
