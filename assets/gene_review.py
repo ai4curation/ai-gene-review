@@ -4547,7 +4547,7 @@ class GoCamClaimVerdictEnum(EnumDefinitionImpl):
         description="""Defensible but imprecise or under-supported; a minor best-practice or evidence issue that needs qualification.""")
     WRONG = PermissibleValue(
         text="WRONG",
-        description="""The activity contradicts the evidence or violates a hard best-practice rule (e.g. binding-as-function, wrong causal directionality).""")
+        description="""The activity contradicts the evidence or violates a hard best-practice rule (e.g. wrong causal directionality, a function on the wrong gene product). A binding-only activity whose binding is supported is UNCERTAIN, not WRONG.""")
 
     _defn = EnumDefinition(
         name="GoCamClaimVerdictEnum",

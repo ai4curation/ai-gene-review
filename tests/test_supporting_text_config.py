@@ -88,3 +88,21 @@ def test_findings_validator_loads_repo_bracket_patterns():
     assert list(getattr(config, "literal_bracket_patterns", None) or []) == list(
         expected
     ), "Built validator should carry the repo config's literal_bracket_patterns"
+
+
+def test_signed_excerpts_dir_resolves_against_project_root(tmp_path, monkeypatch):
+    """The config's relative ``signed_excerpts_dir`` names the repo's directory
+    whatever the working directory, as ``reference_base_dir`` does."""
+    monkeypatch.chdir(tmp_path)
+    build_supporting_text_validator.cache_clear()
+    validator, _ = build_supporting_text_validator()
+    build_supporting_text_validator.cache_clear()
+    if validator is None:
+        pytest.skip("linkml_reference_validator is not installed")
+    assert validator.config.signed_excerpts_dir == PROJECT_ROOT / "signed_excerpts"
+    result = validator.validate(
+        "abnormalities in the number, size, shape, and position of lateral organs",
+        "PMID:9856939",
+    )
+    assert result.is_valid
+    assert result.match_result.match_location == "signed_excerpts"

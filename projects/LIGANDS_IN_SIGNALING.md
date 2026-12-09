@@ -679,13 +679,19 @@ validators.
   `il22_signaling`, `death_receptor_apoptotic_signaling` (upgraded), `chemokine_signaling`
   (upgraded), `c5a_signaling`, `tsh_signaling`, `bombesin_receptor_signaling`,
   `collagen_ddr_signaling`, `neurotrophin_toll_signaling`, `endothelin_receptor_signaling`,
-  `galanin_signaling`, `opioid_receptor_signaling`.
+  `galanin_signaling`, `opioid_receptor_signaling`, `ccl19_ccr7_signaling` (CCL19 and CCL21
+  routes to CCR7), `apoa1_abca1_signaling`.
 - Gene reviews: NTN1, NTN3, KITLG, kitlga, EFNB1, MIF, IL34, IL21, IL22, FASLG, CXCL8, C5, C3,
   TSHB, CGA, GRP, NMB, COL1A1, DDR1, Ddr, NT1, spz5, Toll-6, kek6, EDN1, EDN3, GAL, GALP, PENK,
-  PDYN.
+  PDYN, EDN2, PNOC, CCL19, APOA1 (#6802), CCL21, CCR7, DLL4 (#7270), FLT1 (new), JAG1, COL1A2,
+  COL2A1, COL3A1 (revised) (#7542), VEGFA, PGF, VEGFB, VEGFC, VEGFD (revised to decision 4)
+  (#7720).
 - Family reviews: PTHR45836, PTHR11574, PTHR11304, PTHR11954, PTHR28606, PTHR14356, PTHR48488,
   PTHR11471, PTHR12015, PTHR11412, PTHR11515, PTHR11509, PTHR16866, PTHR24023, PTHR13874,
-  PTHR16839, PTHR20950, PTHR11438.
+  PTHR16839, PTHR20950, PTHR11438. PTHR11438 was re-scoped in #7270: opioid peptide activity
+  (GO:0001515) now covers only the proenkephalin and prodynorphin subfamilies, neuropeptide hormone
+  activity (GO:0005184) is family-wide, the PNOC clade gets a structured ADD_IRD request, and two
+  swapped clade-node labels (PNOC and PDYN) were corrected.
 - Report page: [report/ligand-gap-report.html](LIGANDS_IN_SIGNALING/report/ligand-gap-report.html)
   (human, fly and fission yeast snapshot). It predates the GPCR scope and the other species, so
   its counts are lower than section 3.
@@ -703,12 +709,19 @@ validators.
    spz5 reviews move the ligands onto neurotrophin signaling pathway, and the Toll-6 review removes
    the Roundabout-binding IBA from the Slit PAINT node. The fly Ddr review predicts a pseudokinase
    and gives Ddr's core role as wrapping-glia axon ensheathment, so fly Ddr was dropped as a module
-   representative; human COL1A1 now carries a receptor-ligand-activity core function for DDR
-   signaling, while the other collagen reviews (COL1A2, COL2A1, COL3A1, COL4A1, COL10A1) do not yet.
-   Remaining GPCR/hormone queue: angiotensin signaling (AGT), CCL19 signaling, APOA1 signaling (plus
-   remaining ligand paralogs `EDN2`, `PNOC`, and `POMC` for the endothelin and opioid modules).
-   Several human gaps (VEGFR-1/3, FGFR, Fas, CXCL8) already have modules with the
-   ligand; they need the hole-filling run, not new modules.
+   representative. COL1A1, COL2A1 and COL3A1 now carry a receptor-ligand-activity core function
+   for DDR signaling, and COL1A2 carries `contributes_to` it as a chain of the collagen I helix
+   (the alpha-2(I) chain never forms a trimer on its own) (#7542); COL4A1 and COL10A1 do not yet. DLL4 is a representative
+   of the `notch_signaling` Delta ligand step, placed in `PTHR24044:SF320` by a reasoned row in
+   `panther-members-overrides.tsv` (UniProt's PTHR24049 cross-reference is an HMM best hit); DLL1
+   has the same split.
+   The GPCR/hormone queue is done except `POMC` for the opioid module: EDN2 and PNOC are reviewed,
+   CCL19-CCR7 (with CCL21) and apoA-I-ABCA1 have modules, and angiotensin was already modelled
+   (`angiotensin_ii_receptor_signaling` has the AGT ligand step). Fas, CXCL8 and FGFR gaps already
+   have modules with the ligand and need the hole-filling run. VEGFR-1/3 is now modelled:
+   `vegfr_signaling` has PGF and VEGF-B ligand steps on VEGFR-1, VEGF-C and VEGF-D steps on
+   VEGFR-3, and an FLT4 receptor step (#7720). FLT1 (VEGFR-1) has a review (#7542): VEGF and PlGF
+   receptor activity in VEGFR-1 signaling, with the soluble decoy isoform modelled separately.
 2. **Module-driven hole filling.** Replace `curated/expected_ligands.yaml` with the modules: an
    annotation oracle for `src/ai_gene_review/module_logic.py` that resolves each ligand annoton's
    family to members per species (PANTHER membership, as in
@@ -721,11 +734,23 @@ validators.
    ligands annotated only with receptor-specific binding terms; PomBase's pheromone convention
    (ligand and receptor as regulators of the MAPK cascade) and budding yeast pheromones missing
    from the pathway; optionally Hedgehog/Patched on #14275.
-5. **VEGFA review inconsistency, unresolved:** it REMOVEs *cellular response to vascular
-   endothelial growth factor stimulus* ("VEGFA is the ligand, not the responder") while ACCEPTing
-   *vascular endothelial growth factor signaling pathway*, which is part_of that response.
-   Decide alongside #15477; no edit was made.
+5. **Ligands and *cellular response to* terms (GO question, #15477):** the VEGFA review once
+   REMOVEd *cellular response to vascular endothelial growth factor stimulus* while ACCEPTing
+   *vascular endothelial growth factor signaling pathway*, which is part_of it. #5975 resolved
+   the inconsistency: all three GO:0035924 rows are now KEEP_AS_NON_CORE, because removing them
+   would contradict the accepted GO:0038084. Still open is whether GO wants
+   a ligand to carry the receptor-side *cellular response to* term at all; decide alongside #15477.
 6. Check the fly over-annotation (O) calls against data before acting on them.
+7. **Decision 4 is applied unevenly.** EDN2, CCL19, CCL21, APOA1, PNOC, DLL4, JAG1 (#7542)
+   and the VEGF family (#7720) MODIFY receptor-binding MF rows to the ligand activity; EDN1 and
+   EDN3 (reviewed earlier) still ACCEPT them and are next. The VEGF family was reconciled in
+   place, as the curator delegated on 2026-12-05: VEGFA, PGF, VEGFC and VEGFD have growth factor
+   activity as their core MF and VEGFB has receptor ligand activity, with new VEGFR-1 or VEGFR-3
+   signaling rows where a cited paper shows the ligand activating that receptor. VEGFA gets no
+   VEGFR-1 signaling row: the cached papers show binding, not VEGF-A-induced VEGFR-1 signaling
+   (see VEGFA notes). Still open from that batch: the VEGFA protein-binding IPI rows that
+   record a VEGFR partner, and VEGFR-2 signaling rows for VEGFC and VEGFD (deferred, not judged
+   unsupported).
 
 ### How to rerun
 

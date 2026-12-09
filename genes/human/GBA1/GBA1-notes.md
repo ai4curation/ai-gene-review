@@ -155,3 +155,17 @@ GO:0042176 regulation of protein catabolic process (TOO_GENERAL here);
 GO:1904457 positive regulation of neuronal action potential (UNDECIDED here).
 For a lysosomal hydrolase the hormone-response and TOR-signalling rows are typical
 indirect over-annotations, so these are candidates for a later re-check.
+
+## 2026-12-08 correction: ALR proposed term (moved here from the generated PN notes)
+
+`GBA1-pn-notes.md` claims this review carries a `proposed_new_terms` entry for autophagic
+lysosome reformation (ALR), and one for lysosomal glucosylceramide catabolic process. It
+carries neither, and that is deliberate. It raises ALR only as a suggested question, and its
+GO:0007040 row says "No new reformation-specific term is asserted." PMID:27378698 shows that
+loss of GCase activity impairs ALR (reduced phospho-S6K, Rab7 accumulation, rescue by
+recombinant GCase). That is necessity evidence, not evidence that GCase does a step of
+lysosome regeneration, so under the participation rule GBA1 would not take an ALR term even
+once GO creates one. The ALR term request belongs with the ALR machinery reviews (AP5M1,
+ZFYVE26, SPG11, PIP5K1B), which already make it. The same correction is appended to the
+generated PN notes file. This file is the durable copy, because that one is regenerated
+from the PN dossier.

@@ -195,3 +195,19 @@ product. Source-specific UNDECIDED contexts are retained because the relevant
 historical papers or source-specific assay details remain inaccessible; they
 are not converted into verified original experiments by independent support
 for the same biological function.
+
+## 2026-11-24 ORGANELLES endosome batch 2
+
+- One endosome row, GO:0005768 IDA PMID:17077303 (BHF-UCL). Full text in cache read: ACE-GFP
+  co-expressed with B2-mRFP in CHO cells looked "concentrated in endosomes" 30 min after the B2
+  agonist, with no endosome marker; ACE-GFP alone did not internalize even after 1 h. The pool
+  exists only beside an overexpressed partner and is carried by a large fusion (rule 11 perturbed
+  lines; GRAP2 precedent). Action KEEP_AS_NON_CORE -> MARK_AS_OVER_ANNOTATED (KEEP_AS_NON_CORE is
+  the alternative).
+- Searched PubMed ("angiotensin-converting enzyme" endosome internalization endothelial; 4 hits,
+  2026-11-28). The only relevant hit, PMID:20022959 (Lucero et al. 2010, J Biol Chem,
+  DOI 10.1074/jbc.M109.074740, PMC2820783), tracks exogenously added ACE through early endosomes in
+  smooth muscle and endothelial cells. PMC returned no full text (abstract only read). It traces an
+  added protein as cargo and does not place the cells' own ectoenzyme in endosomes; cached and cited
+  in the reason as considered and not rescuing.
+- No stage row exists or was added. Description and core_functions do not mention the endosome.

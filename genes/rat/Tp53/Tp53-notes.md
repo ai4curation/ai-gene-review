@@ -96,3 +96,10 @@ of the generic Jmjd5 sentence; MGI records the IGI partner as Lig4 (MGI:1335098)
 GO:0001701 summary no longer says all three donors show lethality from p53 activation: the
 Msh2 donor (PMID:9288110) reports lethality in Msh2/p53 double-null mice, the loss-of-function
 direction. Validation: 0 errors; the pre-existing GO:0001701 consistency warning remains.
+
+Review follow-up 2026-12-08: the ISO `GO:0007265` Ras protein signal
+transduction row transferred from human TP53 was changed from `KEEP_AS_NON_CORE`
+to `MARK_AS_OVER_ANNOTATED`. The human evidence behind this cross-talk is
+oncogenic Ras-induced p53 senescence, so the generic Ras switch term overstates
+rat Tp53 as a Ras-pathway component; `GO:2000774` `positive regulation of
+cellular senescence` is already asserted on p53-specific evidence.

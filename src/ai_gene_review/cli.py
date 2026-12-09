@@ -42,7 +42,7 @@ from ai_gene_review.validation import (
 from ai_gene_review.validation.goa_validator import GOAValidator
 from ai_gene_review.validation.validator import get_project_root, get_schema_path
 from ai_gene_review.draw import ReviewVisualizer
-from ai_gene_review.benchmark.cli import benchmark_app
+from aigr_benchmark.cli import benchmark_app
 from ai_gene_review.litscan.cli import litscan_app
 from ai_gene_review.shadow_issues.cli import shadow_issues_app
 from ai_gene_review.sequence_read.cli import sequence_read_app
@@ -5993,6 +5993,144 @@ def panther_report_stats(
         "| cited accessions resolved to a PANTHER family | "
         f"{len(index):,} / {collected:,} |"
     )
+
+
+@app.command("export-annotation-review-sheet")
+def export_annotation_review_sheet(
+    paths: Annotated[
+        Optional[List[str]],
+        typer.Argument(
+            help="Review YAMLs, gene folders, organism folders or globs "
+            "(paths may also be relative to genes/, e.g. human/CCM2)."
+        ),
+    ] = None,
+    output: Annotated[
+        Path,
+        typer.Option(
+            "--output", "-o", help="Output path prefix (no suffix); writes PREFIX.tsv/.csv."
+        ),
+    ] = Path("reports/annotation-review-sheet"),
+    project: Annotated[
+        Optional[Path],
+        typer.Option(help="Project page whose frontmatter genes/species select reviews."),
+    ] = None,
+    list_file: Annotated[
+        Optional[Path],
+        typer.Option(help="File with one review path, glob or organism/GENE per line."),
+    ] = None,
+    action: Annotated[
+        Optional[List[str]],
+        typer.Option(
+            help="Review actions to include (repeatable). Default: REMOVE, MODIFY, "
+            "MARK_AS_OVER_ANNOTATED. NEW rows go to a separate PREFIX-new file."
+        ),
+    ] = None,
+    assigned_by: Annotated[
+        Optional[List[str]],
+        typer.Option(help="Only rows whose GOA assigned_by is one of these groups."),
+    ] = None,
+    term: Annotated[
+        Optional[List[str]],
+        typer.Option(help="Only annotations to these GO terms (repeatable)."),
+    ] = None,
+    descendants: Annotated[
+        bool,
+        typer.Option(help="With --term, also include is_a/part_of descendants (uses oaklib GO)."),
+    ] = False,
+    exclude_term: Annotated[
+        Optional[List[str]],
+        typer.Option(help="Drop annotations to these exact GO terms (repeatable)."),
+    ] = None,
+    include_protein_binding: Annotated[
+        bool,
+        typer.Option(
+            help="Keep bare GO:0005515 protein binding rows (left out by default: "
+            "their REMOVEs follow a blanket policy and are most of the rows). "
+            "A --term filter replaces this default."
+        ),
+    ] = False,
+    evidence: Annotated[
+        Optional[List[str]],
+        typer.Option(help="Only these GO evidence codes (repeatable)."),
+    ] = None,
+    exclude_evidence: Annotated[
+        Optional[List[str]],
+        typer.Option(help="Drop these GO evidence codes, e.g. IEA (repeatable)."),
+    ] = None,
+    taxon: Annotated[
+        Optional[List[str]],
+        typer.Option(help="Only reviews for these taxa, as NCBITaxon:nnnn (repeatable)."),
+    ] = None,
+    fmt: Annotated[
+        Optional[List[str]],
+        typer.Option("--format", help="Output formats: tsv, csv (default both)."),
+    ] = None,
+    split_by_group: Annotated[
+        bool,
+        typer.Option(help="Also write one PREFIX-<assigned_by> file per group."),
+    ] = False,
+    genes_dir: Annotated[Path, typer.Option(help="Root of the gene review folders.")] = Path(
+        "genes"
+    ),
+):
+    """Export review actions as rows of GO's annotation-review ticket sheet.
+
+    The first 17 columns follow the go-annotation "Review annotations to GOID"
+    template; aigr_* columns carry the rationale. See docs/annotation_review_sheet.md.
+    """
+    from ai_gene_review.export.annotation_review_sheet import (
+        DEFAULT_ACTIONS,
+        FORMATS,
+        PROTEIN_BINDING,
+        collect_rows,
+        descendant_filter,
+        resolve_reviews,
+        write_sheets,
+    )
+
+    if not paths and not project and not list_file:
+        raise typer.BadParameter("give review paths, --project or --list-file")
+    formats = fmt or list(FORMATS)
+    unknown = [f for f in formats if f not in FORMATS]
+    if unknown:
+        raise typer.BadParameter(f"--format must be one of {sorted(FORMATS)}: {unknown}")
+    try:
+        reviews, missing = resolve_reviews(paths or [], project, list_file, genes_dir)
+    except FileNotFoundError as err:  # a mistyped gene or path is a usage error
+        raise typer.BadParameter(str(err)) from err
+    if missing:
+        typer.echo(f"project genes with no review yet (skipped): {', '.join(missing)}")
+    outside = [p for p in reviews if not p.resolve().is_relative_to(genes_dir.resolve())]
+    if outside:
+        raise typer.BadParameter(
+            f"reviews outside --genes-dir {genes_dir}: {', '.join(map(str, outside))}"
+        )
+    included = None
+    if term:
+        included = descendant_filter(term) if descendants else set(term).__contains__
+    excluded = set(exclude_term or [])
+    if not include_protein_binding and not term:
+        excluded.add(PROTEIN_BINDING)
+
+    def term_filter(term_id: str) -> bool:
+        return term_id not in excluded and (included is None or included(term_id))
+    rows = collect_rows(
+        reviews,
+        genes_dir,
+        actions=action or DEFAULT_ACTIONS,
+        term_filter=term_filter,
+        evidence=evidence,
+        exclude_evidence=exclude_evidence,
+        assigned_by=assigned_by,
+        taxa=taxon,
+    )
+    written = write_sheets(rows, output, formats, split_by_group)
+    typer.echo(
+        f"{len(reviews)} reviews -> {len(rows.existing)} existing-annotation rows, "
+        f"{len(rows.new)} NEW rows"
+    )
+    for path in written:
+        typer.echo(f"  wrote {path}")
 
 
 def main():
