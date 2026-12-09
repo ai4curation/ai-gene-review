@@ -210,3 +210,38 @@ These notes are the manual research journal instead.
   `progress.tsv`, the matching `reviewed`/`unreviewed` counts in `progress.json`,
   and the SET6 entry in `source-preservation-check.json` (same `baseline_commit`
   on both sides).
+
+## 2026-12-09 shepherd follow-up
+
+Closes the one blocking item from the 2026-11-25 review: `status: COMPLETE` was
+incompatible with a `GO:0008150` ND row whose own `reason` said "A curator should
+check it before this ACCEPT stands", which was also the file's last `just validate`
+warning (`nd_policy`: ND ACCEPTed without evidence that the literature was searched).
+
+- **`GO:0008150` (BP) ND.** Adjudicated the one candidate the 2026-11-06 pass raised
+  instead of deferring it. PMID:14718668 is a genome-wide chemogenomic screen whose
+  readout is inhibition of proliferation across heterozygous deletion strains, so it
+  assigns no process to SET6, and UniProt's own curation of the hit notes the effect
+  may reflect compound availability. Drug-conditional fitness of uncertain mechanism
+  is a phenotype, not a biological process the gene product performs, so no literature
+  on SET6 in *S. cerevisiae* identifies a BP and the ND follows the evidence-code
+  guideline. Set `nd_case: TRUE_GAP` and cited both the paper and the notes' BP-aspect
+  search result in `supported_by`. The `ACCEPT` is unchanged; what changed is that it
+  now rests on a stated judgement rather than on an open question.
+- **`GO:0005575` (CC) ND.** Same judgement one aspect over, as the reviewer noted.
+  Set `nd_case: TRUE_GAP` and added PMID:31642774 beside the existing notes quote —
+  that paper states Set6's localization is not yet known, and the `GO:0005634` nucleus
+  row this review keeps is an IBA family transfer rather than a measurement on SET6.
+- **Split the bundled knowledge gap** so each ND has a matching `dark_aspect`, which
+  is what `nd_case: TRUE_GAP` requires. The old `knowledge_gaps[2]` covered "the
+  biological role and subcellular localization" under a single `BP_DARK`; these are
+  two independent unknowns closed by different experiments, so they are now a
+  `BP_DARK` gap (phenotypic profiling) and a `CC_DARK` gap (tagging plus
+  fractionation), each pointing at the ND row that records it. Both were already
+  `gap_kind: [BIOLOGY]` and remain so — localization here is unmeasured, not merely
+  uncurated, so it passes the wet-lab test.
+
+No action changed, so the sidecar's action tally (ACCEPT 3 / KEEP_AS_NON_CORE 2 /
+MARK_AS_OVER_ANNOTATED 1 / REMOVE 1) still reconciles; the sidecar records only the
+IBA rows, so the ND rows have nothing to mirror there. `just validate yeast SET6`
+now passes with no warnings, so `status: COMPLETE` is supportable.
