@@ -102,8 +102,17 @@ def commits_naming_issues(
             + "); fetch the full history (git fetch --unshallow), or pass "
             "--allow-shallow after checking the hidden commits name no issue"
         )
+    # git re-encodes log output to i18n.logOutputEncoding (else i18n.commitEncoding);
+    # pin it so the UTF-8 decode below holds whatever the user's git config says.
     log = subprocess.run(
-        ["git", "log", "--name-only", "--format=%x1e%H%x00%s%x00%B%x1f"],
+        [
+            "git",
+            "-c",
+            "i18n.logOutputEncoding=UTF-8",
+            "log",
+            "--name-only",
+            "--format=%x1e%H%x00%s%x00%B%x1f",
+        ],
         cwd=repo_root,
         capture_output=True,
         text=True,

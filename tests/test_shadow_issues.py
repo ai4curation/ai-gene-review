@@ -1045,6 +1045,10 @@ def test_backfill_prior_work_records_commits_naming_the_issue(config, tracker_di
     repo = tracker_dir.parent.parent
     subprocess.run(["git", "init", "-q"], cwd=repo, check=True)
     _commit(repo, "genes/a.yaml", "Fix café annotation (issues/example/101)")
+    # A user's git config may ask for latin-1 log output; the reader must override it.
+    subprocess.run(
+        ["git", "config", "i18n.logOutputEncoding", "latin1"], cwd=repo, check=True
+    )
     root = str(tracker_dir.parent)
     result = CliRunner().invoke(
         app, ["shadow-issues", "backfill-prior-work", "example", "--root", root]
