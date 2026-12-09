@@ -11,6 +11,6 @@
 - PMID:12500905 supports developmentally regulated cytoplasmic-to-nuclear localization of human Six5 and mouse
   Six1/Six5 during myogenesis; the row was kept as non-core cellular localization evidence, while unsupported
   HPA-only cytosol and nucleoplasm rows were left undecided pending the underlying images.
-- The mouse satellite-cell repression annotation was left undecided for SIX5 because the local cache did not
-  establish the SIX5-specific transfer strongly enough, even though UniProt by-similarity statements make the
-  general transcription-factor role plausible.
+- PMID:20696153 supports the one-to-one mouse Six5 satellite-cell proliferation transfer: Six5 overexpression
+  repressed proliferation, Six5 knockdown increased proliferation, and Six4(+/-)Six5(-/-) satellite cells
+  proliferated to higher density. The row is kept as a supported but non-core adult muscle-regeneration role.
