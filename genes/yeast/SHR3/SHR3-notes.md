@@ -89,3 +89,44 @@ did not alter the GO action calls.
   `reason` why the HDA row's own paper cannot be quoted for the claim. The
   action stays ACCEPT: the ER localization is well supported, and the HDA row
   itself is sound curation of a screen hit.
+
+## 2026-12-09 shepherd follow-up
+
+- Reviewer point 1: the retired `GO:0006888` IBA was classified
+  `root_cause: NO_FAILURE_CORE`, which asserts the term is core for Shr3 — but the
+  2026-10-05 pass had just removed `GO:0006888` from `core_functions` in favour of
+  the more specific live `GO:0090114`. Changed it to `SOURCE_STALE_OR_MISSING`,
+  which is what the row's own single `source_entities` status already said and what
+  `genes/yeast/CHS7/CHS7-ai-review.yaml` uses for the same situation. The value was
+  changed in step in `projects/IBA_REVIEW/rereview-2026-09-20/shr3-aap-carrier-chaperone.yaml`.
+  The `ACCEPT` action is unchanged: the process is still biologically right for
+  Shr3, it is simply neither core nor recoverable from the current PAINT export.
+- Reviewer point 2: the `GO:0043332 mating projection tip` HDA row had the same
+  defect that point 4 of the previous round fixed for `GO:0005783` — it quoted a
+  gene-agnostic methods sentence from PMID:19053807. Unlike the PMID:26928762 case,
+  here the cached full text does name the gene, so no `reason`-level excuse is
+  needed: repointed the quote to the shmoo-tip passage that lists Shr3 among the
+  COPII sorting proteins observed there. The cached text renders the citation
+  superscripts as `Shr342,43`, so the verbatim quote carries them.
+- Reviewer point 3: PMID:10564255 states "Aaps fully integrate into the ER membrane
+  and fold properly independently of Shr3p", which PMID:15623581 and PMID:37477900
+  (same group) overturned — correct topology is not correct folding, and AAPs
+  aggregate without Shr3. That supersession is the whole basis of the
+  `GO:0044183 protein folding chaperone` core function, so it is now recorded as a
+  `findings[].finding_review` on PMID:10564255 with `finding_status: OVERTURNED` and
+  PMID:15623581's abstract snippet as `supported_by`, per `docs/reference_curation.md`.
+  The paper's COPII-interaction finding is untouched and still supports `GO:0090114`
+  and `GO:0140597`.
+- Reviewer point 5: `GO:0015031 protein transport` was the one retirement the
+  2026-10-01 entry did not explain. Cause, from this PR's own UniProt diff: the line
+  `DR   GO; GO:0015031; P:protein transport; IEA:UniProtKB-KW.` was dropped at entry
+  version 184, so the keyword-derived IEA row is no longer in the source record. The
+  row stays `KEEP_AS_NON_CORE`; protein transport is true of Shr3 but generic next to
+  the retained `GO:0090114`.
+- Reviewer point 6 settled by the term validator rather than by judgement: `just
+  validate yeast SHR3` emitted `Label mismatch for 'GO:0140597': expected 'protein
+  carrier chaperone', got 'protein carrier activity'`. So `protein carrier chaperone`
+  is the current primary name and the cohort's usage is right. Corrected the two
+  authored slots (the `proposed_replacement_terms` entry and `core_functions[1]`);
+  left the GOA-sourced `existing_annotations` label alone, since that column is what
+  the snapshot says.
