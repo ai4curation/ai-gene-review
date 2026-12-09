@@ -6,7 +6,8 @@ PLSH_PLABA (A0A509AGE2; PBANKA_0506900) is the reviewed *Plasmodium berghei*
 ANKA phospholipid scramblase, or PbPLS. UniProt classifies the 431 aa protein
 in InterPro `IPR005552` and PANTHER family `PTHR23248:SF9`, predicts a single
 C-terminal transmembrane helix, and transfers calcium-dependent
-phosphatidylethanolamine scrambling from the *P. falciparum* ortholog Q8IJH8.
+phosphatidylethanolamine scrambling from the *P. falciparum* ortholog Q8IJH8,
+whose scramblase activity Cha et al. note was experimentally confirmed.
 
 PMID:34799567 is full text in the repository cache and is the direct source for
 the experimental PbPLS rows. Cha et al. used a hepatocyte-binding HP1 peptide
@@ -20,7 +21,7 @@ protein.
 The paper supports PbPLS as a cell-surface parasite ligand for host CPS1 during
 sporozoite-hepatocyte interaction. It does not directly assay the conserved
 phospholipid scramblase activity in *P. berghei*, and the authors caution that
-PLS may not use its enzyme activity for host-receptor interaction because the
+PLS may not use its enzyme activity for host-CPS1 interaction because the
 enzyme-substrate pocket is predicted to sit within the parasite plasma membrane.
 
 ## PANTHER / PAINT
