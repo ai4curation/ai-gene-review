@@ -12,10 +12,11 @@
   because the frozen runtime had only the `claude_code` provider, so the review
   uses `Q01441-deep-research-manual.md` rather than a provider report.
 - Accepted `GO:0015149` hexose transmembrane transporter activity and
-  `GO:0008645` hexose transmembrane transport as the predicted core activity
-  and process for the D2 MFS sugar porter. Q01441 is in PTHR23503:SF8,
-  Swiss-Prot curates it as a cell-membrane MFS sugar-family transporter, and
-  Langford et al. cloned D2 as an L. donovani transporter similar to Pro-1.
+  `GO:0008645` hexose transmembrane transport as the core activity and process
+  for the D2/LdGT4 MFS sugar porter. Q01441 is in PTHR23503:SF8, Swiss-Prot
+  curates it as a cell-membrane MFS sugar-family transporter, Langford et al.
+  cloned D2 as an L. donovani transporter similar to Pro-1, and the 1995
+  Langford et al. paper assayed D2/LdGT4 as a high-Km hexose transporter.
 - Accepted `GO:0005886` plasma membrane from the reviewed Swiss-Prot
   subcellular-location statement, and marked `GO:0016020` membrane,
   `GO:0022857` transmembrane transporter activity, `GO:0015749`

@@ -19,12 +19,34 @@ publication and local family evidence for Q01441.
   It has no formal gene name in the record, although the entry name is
   `GTR2_LEIDO`.
 
+## Direct hexose-transport evidence
+
+- PubMed exact-title search for `Functional expression and subcellular
+  localization of a high-Km hexose transporter from Leishmania donovani`
+  returned PMID:7547915, the Langford et al. 1995 Biochemistry paper flagged
+  by the AI re-review. Its abstract reports Xenopus oocyte functional
+  expression of an L. donovani hexose transporter that uses glucose, fructose
+  and mannose, high-Km 2-deoxy-D-glucose uptake, and plasma-membrane
+  immunolocalization in parasites.
+- The broad PubMed query `Landfear[au] AND Leishmania AND (hexose OR glucose)
+  AND transport* AND 1993:2000[pdat]` returned PMID:7547915 among nine hits.
+  It also returned PMID:7565702, which is the L. donovani D1/MIT
+  myo-inositol/H+ symporter paper and does not describe Q01441.
+- Feng et al. later reviewed that the candidate L. donovani D2 permease was
+  renamed LdGT4 and that it functions as a low-affinity hexose transporter in
+  Xenopus oocytes, tying the 1995 high-Km L. donovani assay paper to the D2
+  transporter cloned in 1992.
+- Local repository searches with `git grep` for `Q01441`, `GTR2_LEIDO`,
+  `LdGT4`, `LdBPK_330310.1`, `LdCL_330008000`, and `LDHU3_33.0380` found no
+  additional species-specific D2/LdGT4 uptake paper in `publications/` beyond
+  PMID:7547915 and the cached 1992 cloning abstract.
+
 ## Annotation implications
 
 - The seeded `GO:0015149` hexose transmembrane transporter activity and
-  `GO:0008645` hexose transmembrane transport rows are plausible for the core
-  function because Q01441 is a plasma-membrane MFS sugar porter in the
-  GLUT-like PTHR23503 family.
+  `GO:0008645` hexose transmembrane transport rows match the L. donovani D2
+  high-Km glucose, fructose and mannose uptake activity assayed in Xenopus
+  oocytes.
 - The seeded `GO:0022857` transmembrane transporter activity and `GO:0055085`
   transmembrane transport rows are correct but too broad beside the accepted
   hexose-transporter rows.
@@ -37,16 +59,3 @@ publication and local family evidence for Q01441.
   cached PAINT TSV, and `just paint-losses LEIDO Q01441` reported that Q01441
   is not a leaf of the local PTHR23503 tree and found no IRD or IKR loss on the
   gene's lineage.
-
-## Targeted literature search
-
-- Local repository searches with `git grep` for `Q01441`, `GTR2_LEIDO`,
-  `Membrane transporter D2`, and `LmGT4` found no paper in `publications/`
-  with direct L. donovani D2/Q01441 substrate-uptake data beyond the cached
-  1992 cloning abstract.
-- Public searches for `Leishmania donovani D2 glucose transporter`,
-  `Leishmania Pro-1 D2 glucose transporter`, and `Leishmania functional
-  expression glucose transporter isoforms` found related Leishmania
-  transporter literature, but no paper assaying L. donovani D2/Q01441 itself
-  and no paper establishing a one-to-one experimentally assayed ortholog for
-  Q01441.
