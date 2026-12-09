@@ -6,6 +6,6 @@ Falcon/perplexity deep research was unavailable for this run, so the review rest
 
 Key calls:
 
-- RPS6KB2 is a direct p70 S6 kinase paralog. The p70beta cloning papers support serine/threonine kinase activity, and the MEAK7 paper gives direct human-cell evidence for S6K2 phosphorylation and S6 signaling downstream of an alternative mTOR branch.
-- The two RPS6KB2 Reactome nucleoplasm rows summarize AKT phosphorylation of RPS6KB2, but the cached extracts do not expose the event compartment field; all three nucleoplasm rows were left undecided while the UniProt-backed nuclear/cytoplasmic localization rows were kept.
+- RPS6KB2 is a direct p70 S6 kinase paralog. The p70beta cloning papers support ribosomal S6 and serine/threonine kinase activity, and the MEAK7 paper gives direct human-cell evidence for S6K2 phosphorylation and S6 signaling downstream of one alternative mTOR branch.
+- The three RPS6KB2 nucleoplasm rows were kept on the PTN000682103 PAINT branch and UniProt's curated nuclear/cytoplasmic partitioning evidence; the two broad cytoplasm rows stay non-core because the cached evidence does not resolve the HPA cytosol row.
 - The `PMID:16763566` eIF4B row was retained with the other `GO:0045948` rows because the MEAK7 paper independently supports S6K2 coupling to 4E-BP1/eIF4E signaling.
