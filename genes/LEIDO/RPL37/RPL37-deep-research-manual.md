@@ -12,6 +12,14 @@ Zhang et al. 2016 (PMID:27752045) solved a 2.9 A L. donovani 80S ribosome and ma
 
 Shalev-Benami et al. 2017 (PMID:29150609) solved an intact cytosolic L. donovani ribosome bound to paromomycin; UniProt maps P62885 residues 2-81 to chain j of the associated PDB 6AZ3 structure.
 
+The reviewed P62885 record also maps residues 1-83 to chain j of PDB 3JCS and records 6AZ3-derived secondary-structure features for this chain, so all three cached structure papers support assignment of P62885 to the cytosolic large ribosomal subunit.
+
+## UniProt rRNA and zinc statements
+
+UniProt's P62885 `CC:FUNCTION` line says "Binds to the 23S rRNA. {ECO:0000250}." The rRNA-binding part is consistent with an eL37 protein in the cytosolic LSU, but 23S rRNA is the bacterial/archaeal LSU ribotype rather than a L. donovani cytosolic LSU molecule. Zhang et al. state that "In most ribosomes the LSU rRNA is known to exist as a single 28S rRNA molecule, but in ribosomes from Leishmania and related trypanosomes the LSU rRNA is split into six segments (LSU-α, LSU-β, srRNA1, srRNA2, srRNA3 and srRNA4), likely produced by cleavage of a larger precursor." [PMID:27752045]
+
+P62885 has a C4-type zinc-finger feature over residues 19-37, four Zn(2+) BINDING features, and a by-similarity COFACTOR line stating that it binds one zinc ion per subunit. That supports a non-core `GO:0008270` zinc ion binding row beside structural constituent of ribosome.
+
 ## PANTHER and IBA gap
 
 P62885 is present in the PTHR10768 reviewed-member table as a PTHR10768:SF0 ribosomal protein L37 member. The current PTHR10768 PAINT snapshot has IBD rows for GO:0022625, GO:0003735 and GO:0000448 at PTN000080456, but P62885 has no GO-Central IBA rows in the seeded GOA snapshot.
