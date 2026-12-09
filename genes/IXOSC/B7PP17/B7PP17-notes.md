@@ -39,6 +39,9 @@ al. then resolved the human interaction mechanism, finding that the anamorsin
 linker forms a stable complex with NDOR1 while the C-terminal [2Fe-2S] domain
 contacts the FMN-binding region for electron transfer
 [PMID:23596212, "the C-terminal region of anamorsin, containing the\n[2Fe-2S] redox center, transiently interacts through complementary charged\nresidues with the FMN-binding site region of Ndor1 to perform electron transfer"].
+HAMAP predicts a second B7PP17 site-B [4Fe-4S] cluster, but the human Cx2C
+C-terminal domain was reported to bind [2Fe-2S]
+[PMID:21700214, "the C-terminal domain binds a [2Fe-2S] cluster through a previously unknown cysteine binding motif in Fe/S proteins"], so the site-B cluster type needs direct testing before proposing a new `GO:0051539` 4 iron, 4 sulfur cluster binding row on B7PP17.
 
 The mitochondrial intermembrane-space row is plausible because the predicted
 C-terminal twin Cx2C motif is a substrate motif for the MIA40-ERV1 disulfide
@@ -58,3 +61,12 @@ anamorsin node is a candidate for PAINT propagation of:
 
 - `GO:0009055` electron transfer activity
 - `GO:0051537` 2 iron, 2 sulfur cluster binding
+- `GO:0051539` 4 iron, 4 sulfur cluster binding only if the predicted site-B
+  cluster is experimentally confirmed to be [4Fe-4S] rather than [2Fe-2S] as in
+  the human Cx2C domain
+
+I did not add a `GO:0005829` cytosol row because the automated cytoplasm rows do
+not resolve the core cytosolic CIA activity to cytosol in tick cells. I also did
+not add a ribonucleotide reductase cofactor-maturation row because the predicted
+RNR role in the B7PP17 UniProt record is HAMAP-propagated and no direct Ixodes
+or arthropod evidence shows that output.
