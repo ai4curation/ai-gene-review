@@ -17,7 +17,10 @@ donor branch; the authors' abstract argues that most SMM-dependent
 homocysteine methylation is carried by BHMT2.
 
 No human GO-CAM for the BHMT/BHMT2 reactions was present in the local index.
-The production Drosophila L-methionine-cycle GO-CAM
+Two rat models, `gomodel:6918f23700005081/693b3c0900006233` and
+`gomodel:693b3c0900005618/693b3c0900005619`, use RGD:621496/Bhmt for rat
+betaine-homocysteine S-methyltransferase activity and cross-check the rat seed
+used by PAINT. The production Drosophila L-methionine-cycle GO-CAM
 `gomodel:696022cd00003098` uses human BHMT2 as an orthology source for a fly
 activity, so it does not need a human GO-CAM review in this PR. The family also
 does not form an obligate multi-part module: BHMT and BHMT2 are alternative
