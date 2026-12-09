@@ -281,6 +281,52 @@ nicotinamide into the PNC V cycle, but QuickGO shows the NAD-biosynthesis branch
 is otherwise annotated to Pnc1 rather than to the NAD-consuming SIR2/HST/SIRT
 sirtuins, so the process RCA rows are GO-CAM import spillover.
 
+### Provenance for the Pnc1 comparator check (retrieved 2026-12-09)
+
+The comparator claim above is load-bearing for the `GO:0009435` and `GO:0034355`
+`REMOVE` actions, so the query and its result are recorded here rather than left
+as an unsourced assertion. Note that `genes/yeast/PNC1/PNC1-goa.tsv` in this
+repository does **not** contain these two rows, so the check cannot be
+reproduced from the local snapshot; it has to be run against the live service.
+
+Query shape (QuickGO annotation search, one call per gene product):
+
+```
+https://www.ebi.ac.uk/QuickGO/services/annotation/search?goId=GO:0009435,GO:0034355&geneProductId=UniProtKB:<ACC>
+```
+
+| Gene | Accession | Taxon | GO:0009435 | GO:0034355 |
+|---|---|---|---|---|
+| PNC1 | P53184 | 559292 | RCA, GO_REF:0000123, assigned by SGD | RCA, GO_REF:0000123, assigned by SGD |
+| SIR2 | P06700 | 559292 | present (the row under review) | present (the row under review) |
+| HST1 | P53685 | 559292 | absent | absent |
+| HST2 | P53686 | 559292 | absent | absent |
+| HST3 | P53687 | 559292 | absent | absent |
+| HST4 | P53688 | 559292 | absent | absent |
+| SIRT1 | Q96EB6 | 9606 | absent | absent |
+| SIRT6 | Q8N6T7 | 9606 | absent | absent |
+
+So the gene named in the two `reason` fields is correct: it is Pnc1, the
+nicotinamidase, that carries the pair, and the row really is an SGD RCA
+(`GO_REF:0000123`). The salvage enzymes downstream of Pnc1 (Npt1, Nma1, Nma2,
+Qns1) were not the holders of the comparator rows and are not claimed to be.
+
+Two guards were run so that a malformed query could not produce a confident
+false absence. Each term was first queried on its own to confirm the call shape
+returns hits at all (`GO:0009435` 196039 annotations, `GO:0034355` 20341), and
+each accession was resolved back to its symbol and taxon through the same
+endpoint, giving the Gene/Accession/Taxon columns above. A negative result is
+the fragile one here, since it is the absence on Hst1-Hst4 and SIRT1/SIRT6 that
+licenses reading the Sir2 rows as spillover.
+
+What the comparator does and does not establish: it shows that GOA usage
+reserves this process branch for the NAD-producing enzymes, which corroborates
+the removal but does not by itself prove it. The decisive argument remains the
+participation test in the same `reason` fields — Sir2 liberates nicotinamide,
+the salvage pathway's input, and catalyses none of the NAD+-forming steps, so
+it is the substrate producer rather than a participant in `GO:0009435` or
+`GO:0034355`.
+
 A 2026 search also found PMID:42049784, "Sir proteins impede, but do not
 prevent, access to silent chromatin in living Saccharomyces cerevisiae". The
 paper further supports a dynamic view of Sir-protein chromatin occupancy and
