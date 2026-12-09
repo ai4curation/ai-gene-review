@@ -1,0 +1,25 @@
+# Research Notes: ARTN (Human Artemin, UniProtKB:Q5T4W7)
+
+## Summary of Gene Function and Family Context (`PANTHER:PTHR12173:SF9`)
+
+- **Nomenclature and Gene Product**: Human `ARTN` (HGNC:727; synonyms Enovin/`EVN`, Neublastin/`NBN`; `UniProtKB:Q5T4W7`, 220 aa canonical isoform `Q5T4W7-1`, `sv: 1`) encodes **artemin**, one of the four vertebrate glial cell line-derived neurotrophic factor (GDNF) family ligands (GFLs) within `PANTHER:PTHR12173` (`PTHR12173:SF9`).
+- **Biosynthesis and Disulfide Architecture**: Synthesized as a preproprotein with an N-terminal signal peptide (`1..39`) and propeptide (`40..107`) cleaved at a dibasic/furin-like motif to release the 113-aa mature secreted monomer (`108..220`) (`file:human/ARTN/ARTN-uniprot.txt`). Mature `ARTN` dimerizes via an interchain disulfide bond at `Cys187` and contains three intramolecular cystine-knot disulfides (`Cys123-Cys188`, `Cys150-Cys216`, `Cys154-Cys218`) verified by X-ray crystallography (`PDB:2ASK`, `PDB:2GH0`; [PMID:16765900]) and cryo-EM (`PDB:6Q2S`; [PMID:31535977]). Alternative 5'/signal-region splice isoforms (`Q5T4W7-2`, `Q5T4W7-3`) alter only the N-terminal signal sequence upstream of the propeptide and yield the identical mature `108..220` growth factor chain; non-coding/truncated splice transcripts have also been reported across human tissues ([PMID:10583383]).
+- **Receptor Mechanism and Cystine-Knot Superfamily Trap**:
+  - Although `ARTN` carries the cystine-knot domain signature `InterPro:IPR001839` (*TGF-beta, C-terminal*), it does **not** bind or activate canonical `TGFBR1`/`TGFBR2`-`SMAD` serine/threonine kinase receptors.
+  - Instead, homodimeric `ARTN` binds preferentially to the GPI-anchored co-receptor **GFRalpha3 (`GFRA3`, `UniProtKB:O60609`; `Kd` ~ 3.1 nM)** and, with lower secondary affinity in vitro, to `GFRA1` ([PMID:9883723]; [PMID:10583383]; [PMID:16765900]). Two `GFRA3` subunits engage the symmetric `ARTN` homodimer to recruit two molecules of the transmembrane receptor tyrosine kinase **`RET` (`UniProtKB:P07949`)** into a C-clamp 2:2:2 extracellular signaling complex (`PDB:6Q2S`), juxtaposing the membrane-proximal `RET` cysteine-rich domains for intracellular trans-autophosphorylation and downstream Ras/MAPK and PI3K/AKT signaling ([PMID:31535977]).
+  - Immobilized matrix-bound `ARTN` also binds heparan sulfate glycosaminoglycans and the transmembrane heparan sulfate proteoglycan **syndecan-3 (`SDC3`)** (`Kd` 10-50 nM) via basic N-terminal/pre-helix epitopes, triggering `RET`-independent Src-family kinase activation and cell spreading ([PMID:21200028]), and can engage `NCAM1` as an alternative receptor.
+- **Physiological Roles**:
+  - Vascular smooth muscle-derived chemoattractant and axon guidance cue for developing `GFRA3`/`RET`+ sympathetic neuroblasts and sympathetic fibers projecting along blood vessels ([PMID:12160745]).
+  - Survival and trophic maintenance factor for `GFRA3`+ nociceptive/peptidergic sensory neurons in dorsal root and trigeminal ganglia, as well as midbrain dopaminergic neurons in culture and in vivo neuroprotection models ([PMID:9883723]; [PMID:10673327]).
+  - Stromal chemoattractant for `RET`+/ `GFRA3`+ fetal gut `CD45+CD4-CD3-Il7Ralpha-c-Kit+CD11c+` hematopoietic lymphoid tissue initiator cells during Peyer's patch organogenesis ([PMID:17322904]).
+  - Unlike `GDNF` (`SF1`), `ARTN` is dispensable for metanephric ureteric bud branching morphogenesis.
+
+## Production GO-CAM Alignment (`gomodel:65c57c3400001909`)
+
+- Cached model `gocams/65c57c3400001909/65c57c3400001909-src.yaml` (*The ARTN-GFRA3 signaling pathway (Human)*) models `UniProtKB:Q5T4W7` activity `65c57c3400001910` as `GO:0008083` (`growth factor activity`) occurring in `GO:0005576` (`extracellular region`) and `part_of` `GO:0035860` (`glial cell-derived neurotrophic factor receptor signaling pathway`), directly positively regulating (`RO:0002629`) `GFRA3` (`UniProtKB:O60609`, `GO:0016167`) upstream of `RET` (`UniProtKB:P07949`, `GO:0004714`). Note that `PMID:15204970` cited on `occurs_in` `GO:0005576` is abstract-only in our publication cache and its abstract does not mention secretion, so `GO:0005576` is additionally anchored here to `PMID:31535977` (full text) and `PMID:21200028` (full text).
+
+## Audit of `ARTN-deep-research-affinage.md`
+
+- Rated `HIGH` relevance, `LOW_QUALITY` correctness:
+  1. **Major literature omissions (`MISSING_STATEMENT`)**: Omits the foundational discovery paper of `ARTN` and its `GFRA3-RET` receptor pairing ([PMID:9883723]), both X-ray and cryo-EM structural determinations ([PMID:16765900]; [PMID:31535977]), syndecan-3 heparan sulfate receptor binding ([PMID:21200028]), and fetal gut Peyer's patch organogenesis ([PMID:17322904]), while weighting 11/27 citations toward carcinoma cell-line overexpression studies.
+  2. **Wrong GO molecular function grounding (`WRONG_STATEMENT`)**: Assigns `GO:0060089` (`molecular transducer activity`) in `molecular_activity`; `ARTN` is an extracellular secreted growth-factor ligand (`GO:0008083`, `GO:0030116`), whereas `GO:0060089` describes transmembrane signal-transducing receptors such as `RET`.

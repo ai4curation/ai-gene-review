@@ -69,11 +69,17 @@ each cached abstract (full text where needed):
 - GO:0042802 identical protein binding -> MODIFY to GO:0042803 homodimerization for PMID:22536782
   and PMID:22726438; over-annotated for the SILAC pulldown (PMID:12577067).
 - GO:0008180 COP9 signalosome (IBA/IDA/IEA) -> MARK_AS_OVER_ANNOTATED, consistent with mouse Grb2.
-- GO:0007165 signal transduction IBA -> MODIFY to GO:0007265, consistent with mouse Grb2.
+- GO:0007165 signal transduction IBA -> MODIFY to GO:0043408 regulation of MAPK cascade, deliberately diverging from mouse Grb2 until the small-GTPase BP rework reaches that review.
 - GO:0003723 RNA binding (HDA) and extracellular exosome (HDA) -> MARK_AS_OVER_ANNOTATED.
 - NEW: GO:0050852 T cell receptor signaling pathway (PMID:25870599). Participation: GRB2 is the
   adaptor that cross-links pLAT to effectors. Comparator: LAT and LCP2/SLP-76 carry GO:0050852 in GOA.
 - 305 Reactome cytosol TAS rows and 8 plasma membrane TAS rows -> ACCEPT (correct locations).
+
+### 2026-12 small-GTPase BP rework
+
+- GO:0007265 Ras protein signal transduction IEA/TAS -> MODIFY. The ARBA row rests on the conserved GRB2-SOS-Ras-MAPK module and now points to the accepted GO:0043408 regulation of MAPK cascade row; the TAS PMID:8253073 row captures Ash/GRB2 as an EGF/PDGF receptor adaptor and now points to both GO:0007173 epidermal growth factor receptor signaling pathway and GO:0048008 platelet-derived growth factor receptor signaling pathway. The existing actin-cytoskeleton row from the same paper now captures the contextual Rac/ruffle arm as GO:1900029 positive regulation of ruffle assembly.
+- GO:0035022 positive regulation of Rac protein signal transduction IC -> KEEP_AS_NON_CORE. PMID:16475793 places GRB2 upstream of laminin/alpha-dystroglycan-induced Rac1 activation and PMID:12885773 connects the same DGC/Rac1/PAK1 branch to p46 JNK, but the accessible evidence does not directly perturb GRB2 and measure a concrete downstream JNK or actin output. SOS1 currently maps the same IC row to GO:0046330 and should be reconciled when SOS1 is revisited.
+- `core_functions.directly_involved_in` now name EGFR, PDGFR or MAPK outputs rather than GO:0007265.
 
 ## Earlier independent review (PR #3319, Kit signaling module)
 
@@ -176,3 +182,10 @@ Biomolecules review; Malagrino 2024; Nocka 2023 eLife BTK; Qiu 2024 PNAS).
 - The human UniProt Golgi item is ECO:0000250 by similarity to mouse Grb2; the mouse item is curated (ECO:0000269) from PMID:11571277 (QuickGO: mouse EXP row, assigned by UniProt). That paper (PrPC yeast two-hybrid interactors) is abstract-only in the cache, Europe PMC lists no PMC copy (subscription), and doi.org/jbc.org returned 403 on 2026-11-18. The abstract does not mention the Golgi.
 - PMID:17276458 (full text in cache, PMC1861842), the source the earlier reason used, shows Grb2/PLD2 in the "perinuclear Golgi region" and "Golgi-like structures" after EGF, but no Golgi marker (GM130, giantin, TGN46 etc.) or brefeldin A test appears in the text: not the Golgi by the CABP2 standard.
 - Unreadable donor plus unmarked human data -> UNDECIDED (CD247 line). Either reading is non-core: GRB2 acts at activated receptors at the plasma membrane and on endosomes. No sub-compartment row.
+
+## 2026-11-23 ORGANELLES endosome batch 1
+
+- Two GO:0005768 rows (IDA PMID:21179510; IEA SL-0101 tagged to the same paper), both KEEP_AS_NON_CORE, unchanged.
+- The cited paper is a perturbed line (co-overexpression with EGFP-HD-PTP in HeLa, endosomes defined by the partner itself; see GRAP2 notes). It would not hold the row alone.
+- Unperturbed line found and cached: [PMID:24259669 "Endogenous Grb2 was replaced in these cells by Grb2 fused to yellow fluorescent protein (YFP). After transient residence in the plasma membrane, Rhodamine-conjugated EGF (EGF-Rh) and Grb2-YFP were rapidly internalized and accumulated in endosomes."] (HeLa, low physiological EGF; abstract only, PMC3889400 not read). Earlier overexpression work from the same group (Jiang and Sorkin 2002, PMID:12006650; Sorkin et al. 2000, PMID:11084343) agrees but was not cached or cited.
+- Recruited adaptor riding on internalised EGFR: non-core; no tethering (rule 7), no stage marker, so no sub-compartment row.

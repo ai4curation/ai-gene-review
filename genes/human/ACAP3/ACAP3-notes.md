@@ -282,3 +282,13 @@ function regulator activity`, no localisation) and was not used. Its fifth findi
 (PMID:21105360, the UPS29 minisatellite enhancer assay in rat astrocytes) is about an
 intron of the gene, not the protein, and has no annotation consequence. No affinage
 sentence is quoted as `supporting_text` anywhere in the review.
+
+## 10. Human ACAP3 curation gap
+
+All ten GOA rows in the seeded human ACAP3 review are phylogenetic, electronic, or
+high-throughput interaction inferences even though PMID:41520057 and PMID:39098591 study
+human ACAP3 in tumor-cell contexts and PMID:27330119 and PMID:28919417 characterize the
+mouse orthologue. Curating those primary papers, then deciding whether the mouse IMP/IDA
+rows should transfer by ISS, would turn the human record from inference-only to
+experiment-grounded without requiring a new wet-lab experiment; this is a curation lead,
+not a biological knowledge gap.
