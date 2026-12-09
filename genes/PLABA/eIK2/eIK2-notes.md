@@ -26,11 +26,12 @@ and `GO:0017148` rows capture the translational consequence of that phosphorylat
 
 ## PANTHER and PAINT
 
-The 2026_05 Swiss-Prot record maps `A0A509AH51` to `PTHR43671`, subfamily
-`PTHR43671:SF13`, and the seeded `GO:0004674` row cites `PANTHER:PTN008683914`.
-The subfamily name is NEK2-like, so the current PANTHER placement captures the
-generic serine/threonine kinase domain but not the specialized Plasmodium eIF2alpha
-kinase role in salivary gland sporozoite latency.
+The 2026_05 Swiss-Prot record has a curated similarity note placing eIK2 in the
+GCN2 subfamily of the serine/threonine kinase family, but its PANTHER
+cross-reference maps `A0A509AH51` to `PTHR43671:SF13`, a NEK2-like subfamily, and
+the seeded `GO:0004674` row cites `PANTHER:PTN008683914`. The current PANTHER
+placement therefore captures the generic serine/threonine kinase domain but not the
+specialized Plasmodium eIF2alpha kinase role in salivary gland sporozoite latency.
 
 `just paint-losses PLABA eIK2` reports:
 
