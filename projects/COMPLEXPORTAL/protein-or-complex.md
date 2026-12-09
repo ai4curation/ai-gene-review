@@ -190,9 +190,14 @@ pairs):**
     but the slot it uses is `molecular_function`, not
     `contributes_to_molecular_function`. PomBase's row is `contributes_to`. A
     check that compares core-function prose with the slot would catch this.
-  - **human EMC subunits** (EMC1, EMC3, EMC4, EMC6, EMC7, MMGT1): the reviews give
-    `enables` membrane insertase activity to subunits that are not the
-    EMC3/EMC6 insertase core.
+  - **human EMC subunits** (EMC1, EMC4, EMC7, MMGT1): the reviews give `enables`
+    membrane insertase activity to subunits outside the EMC3/EMC6 insertase
+    core. EMC1 is the clearest lead: its own core-function description says it
+    "contributes to the complex's energy-independent membrane insertase
+    activity ... though the catalytic vestibule is formed by EMC3 and EMC6",
+    yet the slot is `molecular_function`. EMC3 and EMC6 are the expected
+    enablers of the activity and are not leads, and EMC2 and EMC8 already use
+    `contributes_to_molecular_function`.
 - **Homomers are the control.** For the 260 homomeric pairs, GOA never uses
   `contributes_to`, as expected. In three homomeric pairs the review's `core_functions`
   do use it. These need a look, because for a homomer `contributes_to` is a
