@@ -33,21 +33,24 @@ def github_token() -> str | None:
     """A token from ``GITHUB_TOKEN``/``GH_TOKEN`` or the gh CLI, if any.
 
     Unauthenticated requests work for public repositories but are limited to 60 an hour.
+    The token goes verbatim into an HTTP header, so output from gh that is not ASCII
+    is refused here, naming its source, rather than failing later inside requests.
     """
     for var in ("GITHUB_TOKEN", "GH_TOKEN"):
         if os.environ.get(var):
             return os.environ[var]
     if shutil.which("gh"):
         result = subprocess.run(
-            ["gh", "auth", "token"],
-            capture_output=True,
-            text=True,
-            encoding="utf-8",
-            errors="replace",
-            check=False,
+            ["gh", "auth", "token"], capture_output=True, check=False
         )
-        if result.returncode == 0 and result.stdout.strip():
-            return result.stdout.strip()
+        token = result.stdout.strip()
+        if result.returncode == 0 and token:
+            if not token.isascii():
+                raise ValueError(
+                    "`gh auth token` printed a token that is not ASCII; "
+                    "run `gh auth login` again"
+                )
+            return token.decode("ascii")
     return None
 
 

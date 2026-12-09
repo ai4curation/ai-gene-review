@@ -597,6 +597,9 @@ def _commit(repo, path, message):
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(message, encoding="utf-8")
     subprocess.run(["git", "add", path], cwd=repo, check=True)
+    # The message goes through a UTF-8 file, not argv, whose encoding follows the locale.
+    message_file = repo / ".git" / "TEST_COMMIT_MSG"
+    message_file.write_text(message, encoding="utf-8")
     subprocess.run(
         [
             "git",
@@ -605,8 +608,9 @@ def _commit(repo, path, message):
             "-c",
             "user.email=t@example.org",
             "commit",
-            "-qm",
-            message,
+            "-q",
+            "-F",
+            str(message_file),
         ],
         cwd=repo,
         check=True,
@@ -1348,3 +1352,27 @@ def test_work_product_problems(tmp_path, product, expected):
     problems = work_product_problems(issue, tmp_path)
     assert len(problems) == len(expected)
     assert all(e in p for e, p in zip(expected, problems))
+
+
+@pytest.mark.parametrize(
+    "stdout,expected",
+    [(b"gho_abc123\n", "gho_abc123"), (b"", None), (b"gho_caf\xe9\n", ValueError)],
+)
+def test_github_token_from_gh(monkeypatch, stdout, expected):
+    """A token from gh is returned as ASCII text; a non-ASCII one fails naming gh."""
+    from ai_gene_review.shadow_issues import sync
+
+    monkeypatch.delenv("GITHUB_TOKEN", raising=False)
+    monkeypatch.delenv("GH_TOKEN", raising=False)
+    monkeypatch.setattr(sync.shutil, "which", lambda name: "/usr/bin/gh")
+    monkeypatch.setattr(
+        sync.subprocess,
+        "run",
+        lambda *a, **k: subprocess.CompletedProcess(a[0], 0, stdout, b""),
+    )
+    if expected is ValueError:
+        with pytest.raises(ValueError, match="gh auth token") as info:
+            sync.github_token()
+        assert type(info.value) is ValueError
+    else:
+        assert sync.github_token() == expected
