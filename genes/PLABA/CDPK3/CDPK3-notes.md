@@ -21,6 +21,12 @@ CDPK3-dependent. Its video and aggregate-dispersal assays support a general defe
 in productive ookinete gliding, not a defect only at a specialized transition point
 at the edge of the mosquito blood meal.
 
+The two primary studies agree that CDPK3 is needed for transmission to the mosquito
+midgut, but Siden-Kiamos et al. explicitly disputed the Ishino et al. model that
+CDPK3 controlled gel penetration separately from surface movement. Their Discussion
+re-scored the movies from Ishino et al. and argued that the mutant instead had a
+general productive-gliding defect.
+
 The existing cytoplasm rows are retained as non-core. UniProt cites PMID:16430692
 for the cytoplasm line, but the cache is abstract-only and the available local text
 does not justify refining cytoplasm to cytosol or to a motility-machine compartment.
