@@ -27,3 +27,9 @@ Native fetch created the UniProt record, GOA and initial review before curation.
 Follow-up priorities are to identify physiological substrates using active-site controls and direct cleavage-site measurements, distinguish catalytic from noncatalytic matrix effects in valve cells, and test which molecular event links interstitial-cell ADAMTS19 to endothelial mechanosensing. No isoform-specific mechanism is inferred from a record with no seeded alternative-products section.
 
 This gene remains in progress until its content PR has passed the required review and checks and is verified merged. The CLINGEN_MENDELIAN project checkbox is handled separately after delivery. Validation and independent QA results are recorded in the PR.
+
+## 2026-12-09 — hosted review follow-up
+
+The IPR024079 metallopeptidase row is TOO_GENERAL, with no replacement request. The accepted metalloendopeptidase/proteolysis rows and the core now quote the target M12B domain, annotated active site and catalytic zinc ligands, together with the corresponding PAINT node summaries. The UniProt features are sequence/similarity annotations and the tree is alignment-free; neither is target-specific enzymology or evidence for a named substrate. Counts are 7 ACCEPT, 9 KEEP_AS_NON_CORE and 1 TOO_GENERAL, with no MODIFY, NEW or REMOVE. [Native UniProt Q8TE59; native PANTHER 19.0 target-path report.]
+
+For the existing ECM-organization IBA, the native report also identifies mouse Adamts19 (MGI:2442875/P59509) as a one-to-one-ortholog seed at the Euarchontoglires node PTN000347605, tree distance 0.077. This strengthens the matrix role specifically; catalytic inheritance still rests on the appropriate ancestral placement and sequence-domain evidence, without using donor counts as a confidence score.
