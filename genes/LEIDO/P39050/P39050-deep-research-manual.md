@@ -45,6 +45,19 @@ record, the local PTHR42737 family review, and cached primary publications.
   [PMID:10672177]. That is ortholog evidence for keeping cell redox homeostasis
   and the oxidative-stress response on *L. donovani* TPR, not host infection or
   virulence process terms.
+- Dumas et al. attempted to create *L. donovani* TR-null mutants by targeted
+  disruption but recovered a partial trisomy for the TR locus instead; the
+  resulting *L. donovani* and *L. major* partial mutants had reduced TR activity
+  and poor intracellular macrophage survival when macrophages produced reactive
+  oxygen intermediates [PMID:9184206].
+- Tovar et al. used heterologous expression of a trans-dominant mutant
+  *Trypanosoma cruzi* enzyme to deplete active L. donovani TryR. These
+  recombinants regenerated dihydrotrypanothione poorly after diamide oxidation
+  and had decreased survival in activated macrophages [PMID:9560272].
+- A second Tovar et al. targeted-replacement paper showed that precise
+  replacement of the L. donovani `tryA` locus required simultaneous episomal
+  `tryA` expression, supporting an essential cellular role for TryR
+  [PMID:9720880].
 
 ## Localization
 
