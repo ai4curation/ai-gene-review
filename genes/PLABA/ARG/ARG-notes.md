@@ -62,3 +62,7 @@ cytosol and nucleus to SF3, and the ARG2 clade prunes both inherited terms, but
 PTHR43782 only has a family term assessment for cytosol. No cached P. berghei
 or P. falciparum ARG primary paper reviewed here reports a nuclear localization
 assay or asserts a nuclear localization for Plasmodium ARG.
+
+The current `PTHR43782-paint.tsv` table has no positive `GO:0005634`
+IBD row; its only `GO:0005634` line is the `PTN002886720` IRD seeded by
+`PANTHER:PTN000144387`.
