@@ -52,6 +52,14 @@ cached representative primary papers for the conserved CBP20/CBP80 functions.
   primary miRNA stage [PMID:20436454 "Moreover, pre- and mature miRNAs become
   depleted, whereas primary miRNA transcripts accumulate"].
 
+## siRNA and antiviral immunity
+
+- UniProt's homology-inferred function text states that Cbp20 participates in
+  siRNA processing and restricts viral RNA production by similarity. I did not
+  find direct Ixodes evidence for that claim or add a GO biological-process row
+  for antiviral RNAi, but the vector relevance makes it a useful experimental
+  question for future tick-virus challenge studies.
+
 No paper I found directly assays Ixodes Cbp20, but the PANTHER tree contains no
 duplication or loss event that would make the tick protein diverge from the
 well-supported eukaryotic NCBP2/CBP20 functions.
