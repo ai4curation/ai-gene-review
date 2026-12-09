@@ -8,6 +8,6 @@ CLK2 is a dual-specificity CLK kinase. Its catalytic activity is supported by th
 
 CLK2 shares the conserved SR-protein and pre-mRNA-splicing role with CLK3 [PMID:9637771, "can regulate the alternative splicing of a model precursor mRNA substrate in vivo"]. The AKT/ionizing-radiation paper shows the opposite phosphorylation direction, with AKT phosphorylating CLK2 at Ser34 and Thr127; that supports the radiation-response phenotype as non-core but does not itself demonstrate CLK2 acting as the kinase [PMID:20682768, "AKT directly binds to and phosphorylates CLK2 on serine 34 and threonine 127"].
 
-## Isoform-specific nuclear speckles
+## Nuclear-speckle localization
 
-PMID:9637771 and UniProt both put the short CLK2(T) / isoform 2 protein in nuclear speckles, and UniProt notes that isoform 2 lacks the kinase domain. The full-length catalytic isoform is nuclear in the PAGE4 phosphorylation study [PMID:28289210, "Nucleus"] but is not the isoform assayed in the nuclear-speckle row.
+UniProt curates both full-length CLK2 isoform 1 and the short CLK2(T) / isoform 2 protein to nuclear speckles from PMID:9637771; the speckle location is therefore not isoform-restricted [file:human/CLK2/CLK2-uniprot.txt, "[Isoform 1]: Nucleus"]. The PMID:9637771 abstract reports that hClk2(T) colocalizes with SR proteins in nuclear speckles [PMID:9637771, "colocalize with SR proteins in nuclear speckles"]. Isoform 1 is also nuclear by the PAGE4 phosphorylation study [PMID:28289210, "Nucleus"], while isoform 2 lacks the kinase domain.
