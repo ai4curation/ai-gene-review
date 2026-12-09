@@ -143,8 +143,10 @@ Pma1 H+-ATPase; molecular mechanism unknown. I will use the BP "regulation of pr
 - Confirmed that the current `PTHR32440` PAINT cache still places the live
   `GO:0004721` phosphoprotein phosphatase IBD on `PTN001286392` from the
   `SGD:S000004353` DCR2 seed. The only other cached IBD is the
-  `GO:0016788` phosphoric ester hydrolase activity row on `PTN000793892`, which
-  is not in the current SIA1 GOA snapshot.
+  `GO:0016788` hydrolase activity, acting on ester bonds row on `PTN000793892`,
+  which is not in the current SIA1 GOA snapshot. (The term was renamed from
+  "phosphoric ester hydrolase activity"; the current GO label is the one given
+  here.)
 - Searched current literature for SIA1/YOR137C/Pma1/eIF5A papers beyond the
   2024 Pma1 phosphoregulation study already in the review; no newer direct
   SIA1 paper was found that demonstrates catalytic phosphatase activity, a SIA1
@@ -163,3 +165,30 @@ Pma1 H+-ATPase; molecular mechanism unknown. I will use the BP "regulation of pr
 ## ND literature-search citations (2026-11-06)
 
 - existing_annotations[4], GO:0005575 cellular_component (ND, GO_REF:0000015), ACCEPT: the ND may be stale. SIA1-deep-research-falcon.md states that in the Huh et al. (2003) genome-wide GFP localization study (PMID:14562095) Sia1p localizes to the cytoplasm. If that is right, a localization screen identifies a location for this gene product in S. cerevisiae. GOA carries no HDA cytoplasm row for SIA1, so the falcon claim needs checking against the Huh et al. dataset before any CC annotation is made. The review action was left unchanged.
+
+## ND staleness check resolved (2026-12-09)
+
+- Followed up the 2026-11-06 item above, which had left the `GO:0005575` ACCEPT
+  hedged on an unchecked claim. The claim does not hold up:
+  - `publications/PMID_14562095.md` is cached but `full_text_available: false`
+    (`content_type: abstract_only`), and the record names neither `SIA1` nor
+    `YOR137C` anywhere — so nothing in the cached record assigns Sia1p a location.
+  - `SIA1-goa.tsv` has five rows and **no `HDA` row of any kind**, let alone an HDA
+    cytoplasm row. That absence is informative rather than neutral, because Huh et
+    al. 2003 is the study behind the HDA localization annotations SGD assigns across
+    the corpus: had Sia1p been scored in that screen, the row would be here.
+- Under the ND policy, a secondary report's unsourced assertion about a dataset is
+  not literature on this gene product identifying a function in this aspect, so the
+  ND is not stale. The review now records `action: ACCEPT` with
+  `nd_case: TRUE_GAP`, cites `PMID:14562095` in `supported_by` as the publication
+  searched (not as support for a location), states in `reason` that the Falcon claim
+  is unverified and probably wrong, and the hedge asking a curator to check before
+  the ACCEPT stands has been dropped. The matching `CC_DARK` BIOLOGY knowledge gap
+  is what carries the open question, and closing it needs an endogenous-tag
+  localization experiment.
+- `nd_case` on the `GO:0003674` MF ND row is deliberately still unset: the choice
+  between `INFERABLE` (a retained inferred row, the `GO:0004721` IBA, does cover the
+  aspect) and `TRUE_GAP` (this review's own position that the family inference is
+  not defensible for Sia1p, recorded as two `MF_DARK` BIOLOGY gaps and the possible
+  pseudophosphatase hypothesis) is a curation judgement on how much the DCR2-seeded
+  IBA is worth, not a bookkeeping fix. Raised on the PR rather than guessed.

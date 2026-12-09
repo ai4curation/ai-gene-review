@@ -1,0 +1,110 @@
+history_version: 1
+target:
+  kind: gene
+  slug: SIA1
+  organism: yeast
+  path: genes/yeast/SIA1/SIA1-ai-review.yaml
+session:
+  id: 2026-12-09T140939Z-pr-shepherd-b8b8fd
+  timestamp: '2026-12-09T14:09:39Z'
+  actors:
+  - type: ai_agent
+    name: pr-shepherd
+    model: claude-opus-5
+    agent_tool: claude-code
+links:
+  issues: []
+  prs:
+  - https://github.com/ai4curation/ai-gene-review/pull/3710
+  urls: []
+events:
+- type: REVIEW
+  outcome: changed
+  sections:
+  - existing_annotations
+  - references
+  - notes
+  summary: 'Address the 2026-11-24 review on PR #3710: rendered HTML, unvalidated
+    quote fields, GO:0016787 action grain, CC ND search citation'
+  details: |
+    Follow-up pass on PR #3710 after the 2026-11-24 automated review requested
+    changes (4 yellow items, no blockers). All four are conventions and
+    bookkeeping; no curation judgement on the five GOA rows was changed except
+    item 3, which is an action-grain correction the repo's own rules prescribe.
+
+    1. Re-rendered gene HTML. genes/yeast/SIA1/SIA1-ai-review.html is gitignored
+       (.gitignore:230) and is a build product of `just render-all` from main, but
+       this branch restaged a re-render of it (504 insertions / 475 deletions, 979
+       of the PR's added lines). CI misses it because reject_added_review_html.sh
+       filters on --diff-filter=A and the path already exists on main. Restored
+       main's blob rather than `git rm --cached`, because untracking the still-tracked
+       copies is a separate batched task (#6221), not this PR's business. Softened the
+       gene history record's "rerendered the SIA1 HTML page" line to say the page is a
+       build product and is deliberately not restaged.
+
+    2. Four UniProt quotes used supporting_text_fulltext, which the schema reserves
+       for full text that cannot be shared and which is never validated
+       (gene_review.yaml:103-107, nd_policy.py:132) - applied here to
+       file:yeast/SIA1/SIA1-uniprot.txt, a file committed in this repo, so the
+       checker could read it all along. That is the same gap that let a fabricated
+       Falcon quote survive two months on this branch. Renamed all four to
+       supporting_text; each was verified verbatim against the cited file first.
+       `just backfill-record-sections genes/yeast/SIA1` then added record_section
+       (DR:Pfam, DR:InterPro) to the two that sit in existing_annotations; the two in
+       knowledge_gaps[].provenance are outside what that tool walks, and were not
+       hand-written. Per-file quote_check now verifies 20 of 20 quotes in this file.
+
+    3. GO:0016787 hydrolase activity (IEA, InterPro2GO) was KEEP_AS_NON_CORE while
+       its own summary and reason argued the term is uninformative and subsumed by
+       the more specific phosphatase term - the TOO_GENERAL definition, and a
+       combination CLAUDE.md forbids ("never ACCEPT or KEEP_AS_NON_CORE while arguing
+       that the term is too general"). Switched to TOO_GENERAL. The term is a strict
+       ancestor of GO:0004721, which this review retains as KEEP_AS_NON_CORE on the
+       IBA row, and action_consistency.yaml:95-100 blesses exactly that pairing
+       (TOO_GENERAL over a KEEP_AS_NON_CORE descendant) as severity OK. Rewrote the
+       reason to say why it is not MODIFY (the row's own evidence, a generic
+       calcineurin-like phosphoesterase signature, reaches no deeper than the parent)
+       and not REMOVE (the fold is genuinely present).
+
+    4. The GO:0005575 cellular_component ND was ACCEPTed while its reason said "A
+       curator should check it before this ACCEPT stands", and cited no literature
+       search, firing the live nd_policy warning. Checked the one candidate for
+       staleness and it does not hold: SIA1-deep-research-falcon.md asserts that the
+       Huh et al. 2003 GFP screen (PMID:14562095) puts Sia1p in the cytoplasm, but
+       the cached record for that PMID is abstract-only and names neither SIA1 nor
+       YOR137C anywhere, and SIA1-goa.tsv has no HDA row of any kind - informative,
+       because Huh et al. is the source of the HDA localization rows SGD assigns
+       corpus-wide. The abstract also states the screen covers 75% of the proteome,
+       so non-inclusion is the likeliest explanation. A secondary report's unsourced
+       assertion about a dataset is not literature on this gene identifying a
+       location, so the ND stands: kept ACCEPT, dropped the hedge, set
+       nd_case: TRUE_GAP (paired with the existing CC_DARK BIOLOGY knowledge gap, as
+       the schema requires), and cited PMID:14562095 in supported_by as the
+       publication searched - unquoted, which is what the policy asks for. Added the
+       reference with its verified title and a verbatim abstract quote for the
+       coverage figure. nd_policy violations for this file go from 1 to 0.
+
+    Also addressed two cheap blue suggestions, both verified rather than taken on
+    trust: the PMID:11389906 reference_review said "Abstract not in cache" when the
+    cached record is abstract-only with the abstract present (reworded to "full text
+    not cached", noting the abstract names neither YOR137C nor SIA1); and
+    SIA1-notes.md labelled GO:0016788 "phosphoric ester hydrolase activity" when the
+    current GO label, checked against OLS, is "hydrolase activity, acting on ester
+    bonds".
+
+    Deliberately not done: nd_case on the GO:0003674 MF ND row is left unset. The
+    choice between INFERABLE (a retained inferred row, the GO:0004721 IBA, does
+    cover the aspect, which is the heuristic NO_DATA.md:345 describes) and TRUE_GAP
+    (this review's own position that the family inference is not defensible for
+    Sia1p, recorded as two MF_DARK BIOLOGY gaps plus the pseudophosphatase
+    hypothesis) is a judgement about how much the DCR2-seeded IBA is worth, and N2's
+    definition requires the function be "known by any reasonable standard" and
+    explicitly "not a knowledge gap", which contradicts this review's MF_DARK gaps.
+    It produces no validation warning either way, so it is raised on the PR rather
+    than guessed. The remaining blue suggestions (restoring PAP29 to the GO:0004721
+    reason in corrected singular form, recording the GNHD/E absence directly from
+    the sequence) are the PR author's curation calls and were left alone.
+
+    Validation: `just validate yeast SIA1` passes; `just validate-quotes` reports 0
+    not found and 0 blocking corpus-wide; per-file quote_check 20/20 verified;
+    nd_policy 0 violations; action_consistency 0 conflicts.
