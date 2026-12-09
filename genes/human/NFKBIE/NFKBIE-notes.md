@@ -20,6 +20,6 @@
   2. `partners` lists **`MYD88`** while omitting `RELA` and `REL`, misreading genetic cooperation between *Nfkbie* loss and oncogenic *MYD88* signaling in mouse B cells (`PMID:32170099`) as a physical interaction.
 
 ## 4. Key GOA Annotation Curation Decisions
-- **Removed**: `GO:0001650` (`fibrillar center`, HPA IDA) as an off-target nucleolar antibody artifact, and all 14 bare `GO:0005515` IPI rows under the generic protein-binding policy.
+- **Removed / Over-annotated**: All 14 bare `GO:0005515` IPI rows are removed under the generic protein-binding policy; `GO:0001650` (`fibrillar center`, HPA IDA `GO_REF:0000052`, `Supported` staining in `projects/HUMAN_PROTEIN_ATLAS/data/subcellular_location.tsv` alongside `Cytosol;Nucleoplasm`) is marked `MARK_AS_OVER_ANNOTATED` because immunofluorescence staining alone does not establish a functional sub-nucleolar role and is peripheral to IkappaB-epsilon's cytosolic RelA/c-Rel retention and CRM1-dependent nucleoplasmic shuttling (`PMID:9135156`, `PMID:11970947`).
 - **Cytoplasmic hierarchy (`projects/CYTOPLASM.md`)**: Retaining all five `GO:0005829` (`cytosol`) rows as `ACCEPT` requires marking all three `GO:0005737` (`cytoplasm`) rows `TOO_GENERAL`; `GO:0005654` (`nucleoplasm`, HPA IDA) is `KEEP_AS_NON_CORE` because CRM1-regulated nucleocytoplasmic shuttling is experimentally verified (`PMID:11970947`).
 - **Proposed `NEW` annotations**: `GO:0051059` (`NF-kappaB binding`, `IDA`, `PMID:9135156`) and `GO:0033256` (`I-kappaB/NF-kappaB complex`, `IDA`, `PMID:9135156`).

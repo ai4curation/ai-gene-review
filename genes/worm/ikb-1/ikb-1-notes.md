@@ -23,7 +23,8 @@
 
 ## 4. Key GOA Annotation Curation Decisions
 - **Removed**: Four high-throughput Y2H `GO:0005515` rows (`PMID:14704431`, `PMID:19123269` with `nhl-1` and `meg-4`) under the generic protein-binding policy.
-- **Kept as non-core**: `GO:0005737` (`cytoplasm`, HDA `PMID:21611156`), compliant with `projects/CYTOPLASM.md` because Category 13 cannot resolve cytosol versus cytoplasmic organelles and no cytoplasmic child term is asserted.
+- **Kept as non-core**:
+  - `GO:0005737` (`cytoplasm`, HDA `PMID:21611156`), compliant with `projects/CYTOPLASM.md` because Category 13 (`Other Cytoplasmic or Cytosol`) cannot resolve cytosol versus cytoplasmic organelles (`PMID:32999373` Introduction's mention of muscle cytosol merely cites `PMID:21611156` as ref. 7, while `PMID:32999373` Figure S2C `IKB-1::mCherry` confocal microscopy resolves only cytoplasmic localization) and no cytoplasmic child term is asserted.
+  - `GO:0050829` (`defense response to Gram-negative bacterium`, IMP `PMID:17975555`, `WB:WBVar00091385`), because although cached `PMID_17975555.md` is abstract-only, full-text `PMID:32999373` (citing `PMID:17975555` as ref. 9) independently corroborates that *ikb-1* mutants are less resistant to *Salmonella enterica*-mediated killing, supporting retention as non-core downstream pleiotropy relative to IKB-1's primary chromatin function.
 - **Over-annotated (`source_defect` on `INTERPRO`)**: `GO:0007165` (`signal transduction`, IEA `InterPro:IPR000488` Death domain) — over-reach of the Death-domain InterPro2GO mapping onto a chromatin-regulating ankyrin+Death protein in NF-kappaB-less *C. elegans*.
-- **Undecided**: `GO:0050829` (`defense response to Gram-negative bacterium`, IMP `PMID:17975555`, `WB:WBVar00091385`), because cached `PMID_17975555.md` is abstract-only and its abstract names only `tol-1` without mentioning `ikb-1`, preventing direct verification of the primary mutant assay.
 - **Proposed `NEW` annotations (`PMID:32999373`)**: `GO:0042393` (`histone binding`, `IDA`), `GO:0003682` (`chromatin binding`, `IDA`), `GO:0000785` (`chromatin`, `IDA`), and `GO:0006325` (`chromatin organization`, `IMP`).
