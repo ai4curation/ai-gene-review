@@ -11,6 +11,8 @@ Automated Falcon/Perplexity deep research was unavailable in this checkout, so t
 
 ## Curation interpretation
 
-P43152 is a bona fide HGPRT with two core phosphoribosyltransferase activities: hypoxanthine to IMP and guanine to GMP. The existing GO rows for obsolete or broad purine-salvage parents should be refined to `GO:0032264 IMP salvage` and `GO:0032263 GMP salvage`, while the exact molecular-function rows should be accepted.
+P43152 is a bona fide HGPRT with two phosphoribosyltransferase activities: hypoxanthine to IMP and guanine to GMP. The guanine activity is real, but PMID:16603734 argues against making the `GO:0032263 GMP salvage` process core because "all exogenous purines are funneled to hypoxanthine and/or xanthine by L. donovani". The exact molecular-function rows should be accepted, the exact GMP-salvage process should be kept as non-core, and obsolete or broad purine-salvage process rows should be reviewed against the `GO:0032264 IMP salvage` core.
+
+A 2026-12-09 QuickGO query of the `GO:0032264 IMP salvage` is_a/part_of ancestor set did not return `GO:0046100 hypoxanthine metabolic process`. `GO:0046100` is true for HGPRT's hypoxanthine substrate flux, but `GO:0032264` is a lateral exact-process term rather than its formal GO descendant.
 
 The direct L. donovani localization paper supersedes the PTHR43340 cytosol transfer for this taxon. `GO:0005737 cytoplasm` is true only as a broad ancestor of `GO:0020015 glycosome`; `GO:0005829 cytosol` is contradicted by exclusive glycosomal targeting.
