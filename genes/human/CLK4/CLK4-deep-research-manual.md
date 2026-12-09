@@ -6,7 +6,7 @@ CLK4 is the fourth human vertebrate CLK paralog and has the same curated dual-sp
 
 ## Splicing role
 
-The direct CLK4 process evidence in GOA comes from the human endothelial tissue-factor splicing study, where depletion or inhibition of CLK-family SR-protein kinases altered tissue-factor pre-mRNA splicing [PMID:19168442, "serine/arginine-rich protein kinases modulate splicing of TF pre-mRNA in human endothelial cells"]. The review therefore refines those experimental GO:0043484 rows to regulation of alternative mRNA splicing, via spliceosome, while retaining the broader PAINT and ARBA propagation rows at GO:0043484.
+The direct CLK4 process evidence in GOA comes from the human endothelial tissue-factor splicing study, where depletion or inhibition of CLK-family SR-protein kinases altered tissue-factor pre-mRNA splicing [PMID:19168442, "serine/arginine-rich protein kinases modulate splicing of TF pre-mRNA in human endothelial cells"]. The review therefore refines all three GO:0043484 rows to regulation of alternative mRNA splicing, via spliceosome; the propagated PAINT and ARBA rows are gene-level granularity corrections, with the ARBA mapping able to emit only the generic RNA-splicing parent.
 
 ## Localization and interactions
 
