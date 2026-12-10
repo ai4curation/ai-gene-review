@@ -173,8 +173,20 @@ with UniProt against the model:
   and Fig4 is the physiological 5-phosphatase
   ([SAC1 review](../../../genes/yeast/SAC1/SAC1-ai-review.yaml)).
 
-acpH, yqhD, PUS2, PUS4 and POS5 had no review and are being reviewed in
-separate pull requests.
+The other five were reviewed in separate pull requests (#8084, #8086, #8088,
+#8092, #8089); each review's notes file has a section on the model assignment
+with quotes. All five side with the annotation:
+
+| Gene | Model | Model assignment | Verdict |
+|---|---|---|---|
+| acpH | iML1515 | seven fatty-acyl-ACP hydrolase reactions (FA*ACPHi) | Not supported. AcpH cleaves the phosphopantetheine phosphodiester of holo-ACP (RHEA:20537), releasing acyl groups still attached to phosphopantetheine (PMID:16107329); the model has no reaction for it. |
+| yqhD | iML1515 | ALDD2y, ALDD3y (aldehyde to acid, NADP), 13PPDH2 | ALDD2y and ALDD3y not supported: YqhD is an NADPH aldehyde reductase (PMID:18211903). 13PPDH2 is supported, though 3-hydroxypropanal is not made by wild-type K-12. |
+| PUS2 | iMM904 | YUMPS (uracil + ribose 5-phosphate to pseudouridine 5'-phosphate) | Not supported. Pus2 modifies U27/28 in mitochondrial tRNAs (PMID:17684231). Pseudouridine 5'-phosphate is used by no other model reaction. |
+| PUS4 | iMM904 | YUMPS | Not supported. Pus4 modifies U55 in tRNAs (PMID:9358157). |
+| POS5 | iMM904 | NADK (cytosol), NADKm | NADK not supported (Pos5 is mitochondrial). NADKm partly supported: Pos5 prefers NADH by roughly 2- to 120-fold depending on the study (PMID:12727869, PMID:19158096). The mitochondrial NADH kinase reaction (RHEA:12260) is missing from the model. |
+
+Who, if anyone, should carry the FA*ACPHi and YUMPS reactions was not
+investigated.
 
 ## Limitations
 
