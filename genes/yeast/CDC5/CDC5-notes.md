@@ -66,3 +66,13 @@ Kinase activity confirmed with casein as exogenous substrate [PMID:8321244 "An a
 - GO:0019941 modification-dependent protein catabolic process -> MODIFY to GO:0045732 positive regulation of protein catabolic process.
 - Meiosis terms, nucleus-shape, Mih1 import, cytoplasm IBA, Rho-GEF localisation sub-step -> KEEP_AS_NON_CORE.
 - All IBA rows accepted (PTN000679870 / PTN007795324 / PTN001217810), cytoplasm as non-core, consistent with PTHR24345 review.
+
+## 2026-12-10: small-GTPase BP cleanup
+
+- Replaced the experimental `GO:0035025 positive regulation of Rho protein
+  signal transduction` row with `GO:0110083 positive regulation of protein
+  localization to cell division site involved in mitotic actomyosin contractile
+  ring assembly` under the project option-C policy. PMID:16763112 supports Cdc5
+  control of Rho1-GEF targeting and activation at the bud neck, and the retained
+  SGD cytokinesis row captures the concrete downstream process without the
+  family-level Rho BP bucket.

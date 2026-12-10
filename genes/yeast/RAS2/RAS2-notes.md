@@ -54,3 +54,11 @@ antagonising galactose induction, which does not support a positive term. But
 the full text could contain a ras2 loss-of-function result, and the SGD curator
 read it, so the row stays UNDECIDED (not REMOVE or MODIFY). The question is
 recorded in `suggested_questions`.
+
+## 2026-12-10: small-GTPase BP cleanup
+
+- Replaced the PAINT-inherited `GO:0007265 Ras protein signal transduction` row
+  with `GO:0141156 cAMP/PKA signal transduction` under the project option-C
+  policy. The PTN008393310 node still supports a Ras2-mediated signaling switch,
+  but the concrete yeast output is adenylate-cyclase/cAMP/PKA signaling rather
+  than a family-level Ras BP bucket.
