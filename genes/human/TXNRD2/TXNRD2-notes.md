@@ -12,4 +12,4 @@ Reactome R-HSA-3323050 places TXNRD2-catalyzed TXN2 reduction in the mitochondri
 
 The PTHR42737 thioredoxin reductase and mitochondrion PAINT rows are appropriate for TXNRD2. The cytoplasm row is only a too-general ancestor of mitochondrial locations, and the cytosol row inherited from the same unresolved PTN001115370 node is over-annotated for the mitochondrial paralog.
 
-Several Ensembl Compara rows transfer rat neuronal compartments or selenium/hyperoxia response terms. I treated those as over-annotations because the accessible human evidence supports the mitochondrial matrix enzyme and mitochondrial redox homeostasis, not a separate axon, dendrite, neuronal-cell-body, selenium-response, or hyperoxia-response function.
+Several Ensembl Compara rows transfer rat neuronal compartments, protein-containing complex binding, or selenium/hyperoxia response terms. I treated those as over-annotations because the accessible human evidence supports the mitochondrial matrix enzyme and mitochondrial redox homeostasis, not separate axon, dendrite, neuronal-cell-body, protein-containing-complex-binding, selenium-response, or hyperoxia-response functions.
