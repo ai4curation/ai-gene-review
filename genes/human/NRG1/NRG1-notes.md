@@ -17,9 +17,9 @@ binding of the EGF-like domain modulates ERBB3 phosphorylation [PMID:20682778
 ability of NRG1 to bind to ErbB3 but markedly reduced the ability of NRG1 to
 induce ErbB3 phosphorylation and AKT and Erk1/2 activation"], apically secreted
 heregulin can be segregated from basolateral ErbB2/3/4 receptors in airway
-epithelia until injury [PMID:12646923 "we found that heregulin is concentrated
-at the apical plasma membrane, where it is secreted into the airway surface
-liquid, physically separated from erbB2-4"], and NRG1beta reverses CA1
+epithelia until injury [PMID:12646923 "heregulin-alpha is present exclusively in
+the apical membrane and the overlying airway surface liquid, physically separated
+from erbB2-4"], and NRG1beta reverses CA1
 long-term potentiation by internalizing surface GluA1-containing AMPA receptors
 [PMID:16221846 "NRG-1beta stimulates the internalization of surface glutamate
 receptor 1-containing AMPA receptors"].
@@ -30,6 +30,7 @@ molecular activity of the ligand. The cached full text for PMID:17336907
 places NRG1 downstream of Notch and EphrinB2 during trabecular development
 [PMID:17336907 "NRG1 expression and activity was markedly reduced in Notch1
 and RBPJk embryos, indicating that Notch and NRG1/ErbB signaling interact
-during trabecular development"]. The `GO:0003712` and `GO:0045892` rows from
-PMID:15073182 were removed because the abstract assigns E2F-promoter binding
-and transcriptional repression to Ebp1, with heregulin acting upstream.
+during trabecular development"]. The `GO:0003712` row from PMID:15073182 was left
+unresolved because the abstract assigns E2F-promoter binding and transcriptional
+coregulation to Ebp1, whereas the `GO:0045892` row was kept because heregulin acts
+upstream of Ebp1-mediated transcriptional repression.
