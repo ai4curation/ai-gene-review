@@ -38,10 +38,9 @@ EUKARYOTIC_PATHOGENS zero-IBA diagnosis directly.
   `PTN000009661` to be sound, and judges the eukaryotic `GO:0005759`
   mitochondrial-matrix node `PTN000009663` to be sound.
 - The PTHR10093 `GO:0008198` ferrous-iron-binding PAINT node remains unresolved
-  because biochemical evidence supports some direct iron interaction in E. coli
-  IscU, but the family review did not settle the full ancestral node extent.
-  That leaves the A0A3S7X9M5 `GO:0005506` iron-ion-binding InterPro row
-  plausible but too weak to accept.
+  for the root branch, but the review explicitly keeps the eukaryotic seeds and
+  raw PAINT assertion in place; this supports refining the broad A0A3S7X9M5
+  `GO:0005506` row rather than marking it over-annotated.
 - *L. donovani* has no PAINT IBA rows in the seeded GOA snapshot, even though
   A0A3S7X9M5 has a PTHR10093 family classification. The zero-IBA diagnosis
   found taxon 5661 absent from the PAINT reference-taxon set and GO exports,
@@ -55,10 +54,10 @@ EUKARYOTIC_PATHOGENS zero-IBA diagnosis directly.
   review support the conserved ISC-scaffold role.
 - Remove `GO:0005515` protein binding because the frataxin interaction is real
   but the term is uninformative.
-- Treat `GO:0005506` iron ion binding as over-annotated: U-type scaffolds bind
-  Fe-S clusters, but the reviewed PANTHER family left free Fe(II) binding
-  unresolved and the L. donovani paper does not assay free iron binding by
-  Ld-IscU.
+- Refine `GO:0005506` iron ion binding to `GO:0008198` ferrous iron binding:
+  the broad InterPro row points at a real metal-binding activity, and the
+  eukaryotic ISCU seeds supporting the PTHR10093 ferrous-iron-binding PAINT
+  node make ferrous iron the better term for this L. donovani scaffold.
 - Refine `GO:0051536` iron-sulfur cluster binding to the more specific
   `GO:0051537` 2 iron, 2 sulfur cluster binding that PTHR10093 supports.
 - Mark ARBA `GO:0005737` cytoplasm too general because A0A3S7X9M5 is inferred
