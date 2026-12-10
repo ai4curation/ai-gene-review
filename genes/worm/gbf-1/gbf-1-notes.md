@@ -29,3 +29,10 @@
   established (mitochondrial paper abstract only).
 - No NEW rows (strict NEW bar). A COPI-coat recruitment term would be the natural participation
   term, but there is no worm-specific evidence beyond phenotypes; raised as a question.
+
+## 2026-12-10 small-GTPase branch follow-up
+
+- The GO:0032012 regulation of ARF protein signal transduction InterPro row was changed from
+  `ACCEPT` to `MODIFY` under the project-local go-ontology 20864 option-C cleanup. The Sec7-domain
+  GEF claim stays as GO:0005085, while the BP replacement is the already reviewed COPI-associated
+  core process, GO:0006890 retrograde vesicle-mediated transport, Golgi to endoplasmic reticulum.
