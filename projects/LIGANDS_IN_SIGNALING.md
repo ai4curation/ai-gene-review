@@ -173,6 +173,12 @@ annotating ligands only with "X receptor binding" terms is history, not policy:
    places under signaling receptor binding (such as *transmembrane receptor protein tyrosine
    kinase adaptor activity*) are already activities and are excluded.
 
+**Proposed carve-out, pending curator sign-off:** a ligand's binding row whose partner is a
+non-signaling co-receptor (first case: TGFB1 binding betaglycan, GO:0034714, #8097) is kept
+as a non-core binding term rather than modified, because the ligand does not change that
+partner's activity. This keys on the partner, not on the annotated protein, so it is a new
+axis beside decision 4 rather than part of it. Details in next step 9.
+
 ## 3. The ligand gap check
 
 **Rule.** For each organism, every pathway term P under *cell surface receptor signaling
@@ -759,11 +765,11 @@ validators.
    (#7814). The GPCR/hormone queue is done: POMC is reviewed and in the opioid module (#7814),
    EDN2 and PNOC are reviewed, CCL19-CCR7 (with CCL21) and apoA-I-ABCA1 have modules, and
    angiotensin was already modelled (`angiotensin_ii_receptor_signaling` has the AGT ligand
-   step). Fas, CXCL8 and FGFR gaps already
-   have modules with the ligand and need the hole-filling run. VEGFR-1/3 is now modelled:
-   `vegfr_signaling` has PGF and VEGF-B ligand steps on VEGFR-1, VEGF-C and VEGF-D steps on
-   VEGFR-3, and an FLT4 receptor step (#7720). FLT1 (VEGFR-1) has a review (#7542): VEGF and PlGF
-   receptor activity in VEGFR-1 signaling, with the soluble decoy isoform modelled separately.
+   step). Fas, CXCL8 and FGFR gaps already have modules with the ligand and need the
+   hole-filling run. VEGFR-1/3 is now modelled: `vegfr_signaling` has PGF and VEGF-B ligand
+   steps on VEGFR-1, VEGF-C and VEGF-D steps on VEGFR-3, and an FLT4 receptor step (#7720).
+   FLT1 (VEGFR-1) has a review (#7542): VEGF and PlGF receptor activity in VEGFR-1 signaling,
+   with the soluble decoy isoform modelled separately.
 2. **Module-driven hole filling.** Replace `curated/expected_ligands.yaml` with the modules: an
    annotation oracle for `src/ai_gene_review/module_logic.py` that resolves each ligand annoton's
    family to members per species (PANTHER membership, as in
@@ -783,16 +789,16 @@ validators.
    would contradict the accepted GO:0038084. Still open is whether GO wants
    a ligand to carry the receptor-side *cellular response to* term at all; decide alongside #15477.
 6. Check the fly over-annotation (O) calls against data before acting on them.
-7. **Decision 4 is applied unevenly.** EDN2, CCL19, CCL21, APOA1, PNOC, DLL4, JAG1 (#7542)
-   and the VEGF family (#7720) MODIFY receptor-binding MF rows to the ligand activity; EDN1 and
+7. **Decision 4 is applied unevenly.** EDN2, CCL19, CCL21, APOA1, PNOC, DLL4, JAG1 (#7542) and
+   the VEGF family (#7720) MODIFY receptor-binding MF rows to the ligand activity; EDN1 and
    EDN3 now follow it too, with hormone activity as the specific term (#7814). The VEGF family
-   was reconciled in place, as the curator delegated on 2026-12-05: VEGFA, PGF, VEGFC and VEGFD have growth factor
-   activity as their core MF and VEGFB has receptor ligand activity, with new VEGFR-1 or VEGFR-3
-   signaling rows where a cited paper shows the ligand activating that receptor. VEGFA gets no
-   VEGFR-1 signaling row: the cached papers show binding, not VEGF-A-induced VEGFR-1 signaling
-   (see VEGFA notes). The VEGFA protein-binding IPI rows that record a VEGFR partner now
-   follow decision 4 as well (#7814). Still open from that batch: VEGFR-2 signaling rows for VEGFC and
-   VEGFD (deferred, not judged unsupported).
+   was reconciled in place, as the curator delegated on 2026-12-05: VEGFA, PGF, VEGFC and VEGFD
+   have growth factor activity as their core MF and VEGFB has receptor ligand activity, with
+   new VEGFR-1 or VEGFR-3 signaling rows where a cited paper shows the ligand activating that
+   receptor. VEGFA gets no VEGFR-1 signaling row: the cached papers show binding, not VEGF-A-
+   induced VEGFR-1 signaling (see VEGFA notes). The VEGFA protein-binding IPI rows that record
+   a VEGFR partner now follow decision 4 as well (#7814). Still open from that batch: VEGFR-2
+   signaling rows for VEGFC and VEGFD (deferred, not judged unsupported).
 8. **FGF ligands (#7891).** FGF1, FGF2, FGF3, FGF7, FGF8, FGF9, FGF10, FGF19, FGF21 and FGF23
    MODIFY FGFR-binding and FGFR/Klotho protein-binding rows to receptor ligand activity. Core MFs
    are growth factor activity for the paracrine FGFs and hormone activity for FGF19, FGF21 and
@@ -816,9 +822,11 @@ validators.
    - **First exception to decision 4.** TGFB1's three type III receptor (betaglycan,
      GO:0034714) binding rows are kept as non-core, not modified. Betaglycan has no signaling
      domain and presents the ligand to the type II receptor, so TGF-beta1 binding it does not
-     change a receptor's activity in the sense of GO:0048018. This is the "replacement depends
-     on the protein" clause applied to a non-signaling co-receptor partner, and later
-     co-receptor binding rows should be judged the same way.
+     change a receptor's activity in the sense of GO:0048018. The case keys on the partner
+     being a non-signaling co-receptor, not on the annotated protein, so it is a new axis
+     beside decision 4 rather than an application of its "replacement depends on the
+     protein" clause. It is recorded under the decisions in section 2 as a proposed carve-out
+     pending curator sign-off.
    - **Where receptor identity lives.** After decision 4 a ligand's MF set no longer records
      which receptor it acts on (EREG's EGFR/ERBB4 dual specificity, PDGF-AA's PDGFRalpha bias,
      FGF7/FGF10's FGFR2-IIIb selectivity). It is in the core descriptions and the module
