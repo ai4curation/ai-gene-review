@@ -9,6 +9,8 @@
   filamentous-growth row from Epp et al. 2010.
 - UniProt has no `DR   PANTHER` line for Q5AHD6, so BMT8 has no PAINT IBA
   rows.
+- Mille et al. 2008 identified the fungal beta-mannosyltransferase family and
+  found nine *C. albicans* homologs, giving BMT8 its BMT-family membership.
 - Epp et al. 2010 is abstract-only in `publications/PMID_20141603.md`; its
   abstract reports a 4700-mutant forward-genetics screen for hyphal-development
   defects. The Wiley PDF was readable off-repo on 2026-12-10. Its main text
