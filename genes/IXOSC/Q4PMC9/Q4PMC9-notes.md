@@ -9,10 +9,10 @@
 - I found no paper that directly assayed I. scapularis Q4PMC9 localization, RNA
   binding, NOB1 interaction, or role in 18S pre-rRNA processing. UniProt has
   only the Ribeiro et al. salivary gland transcript catalog on the Q4PMC9 entry.
-- PMIDs 12736301, 15497447 and 21075849 were already present in the shared
-  publication cache and provide primary human and yeast PNO1/Dim2 evidence for
-  nucleolar localization, pre-18S rRNA processing and NOB1-related small-subunit
-  maturation.
+- PMIDs 12736301, 15497447, 21075849 and 32129764 were already present in the
+  shared publication cache and provide primary human and yeast PNO1/Dim2
+  evidence for nucleolar localization, pre-18S rRNA processing, cytoplasmic
+  pre-40S particle membership and NOB1-related small-subunit maturation.
 
 ## PANTHER / PAINT
 
@@ -33,9 +33,9 @@
   correct transfers for a conserved nuclear/nucleolar PNO1-family protein.
 - Accepted both GO:0005730 nucleolus rows based on the UniProt SubCell
   inference and the manually transferred human PNO1 localization.
-- Marked the lone ARBA GO:0005737 cytoplasm row as over-annotated because the
-  I. scapularis record and the accepted PAINT row only support nuclear and
-  nucleolar localization.
+- Kept the lone ARBA GO:0005737 cytoplasm row as non-core because cached human
+  evidence supports DIM2/PNO1 transit on cytoplasmic pre-40S particles, but the
+  cytoplasmic pool is transient rather than the dominant site of PNO1 activity.
 - Modified ARBA GO:0042254 ribosome biogenesis to GO:0042274 ribosomal small
   subunit biogenesis, the more specific process supported by yeast
   Rrp20/Dim2-family evidence.
