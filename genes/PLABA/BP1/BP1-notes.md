@@ -22,6 +22,12 @@
   priming of ligands needed for merozoite infectivity but leaves open whether
   the critical cleavage occurs in late EEFs, hepatic merozoites, blood-stage
   schizonts, or mature erythrocyte entry itself.
+- Endogenous BP1-myc is transiently BiP-positive at 33 h in liver-stage
+  parasites, then perinuclear from 48-56 h, and does not colocalize with the
+  cytosolic HSP70, merozoite-membrane MSP1 or CSP markers. Because this does
+  not distinguish ER residence from secretory-pathway transit to a mature
+  apical compartment, the UniProtKB-SubCell `GO:0016020` row stays at generic
+  membrane and the review does not add a `GO:0005789` ER-membrane row.
 - `just paint-losses PLABA BP1` reported that `A0A509APV9` is not a leaf of the
   local PTHR12411 tree, so losses could not be checked. No IRD or IKR was found
   on the BP1 lineage; candidate PAINT follow-up is to add BP1 as a
