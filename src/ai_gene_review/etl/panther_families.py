@@ -40,12 +40,27 @@ from __future__ import annotations
 
 import json
 import re
+import sys
 import urllib.error
 import urllib.parse
 import urllib.request
 from dataclasses import dataclass
+from functools import lru_cache
 from pathlib import Path
-from typing import Callable, Dict, Iterable, Iterator, List, NamedTuple, Optional, Set, Tuple
+from typing import (
+    Callable,
+    Dict,
+    Final,
+    Iterable,
+    Iterator,
+    List,
+    Literal,
+    Mapping,
+    NamedTuple,
+    Optional,
+    Set,
+    Tuple,
+)
 
 import requests
 import yaml
@@ -416,6 +431,49 @@ class MemberIndexGaps(NamedTuple):
 
     unchecked: Set[str]
     """UniProt was not consulted, so the status is unknown. Rerun to resolve."""
+
+
+# Outcomes of member_corroboration. A descriptor's members either reach the index
+# (whether they agree with its family id is the member check's job), were never looked
+# up (a refresh resolves it), were looked up and have no PANTHER family (permanent), or
+# do not exist. Consumers branch on it ending in typing.assert_never, so mypy names any
+# consumer that misses a new outcome.
+MemberCorroboration = Literal["indexed", "not_looked_up", "no_family", "no_members"]
+MEMBERS_INDEXED: Final = "indexed"
+MEMBERS_NOT_LOOKED_UP: Final = "not_looked_up"
+MEMBERS_NO_FAMILY: Final = "no_family"
+MEMBERS_NONE: Final = "no_members"
+
+
+def member_corroboration(
+    accessions: Iterable[str], index: Mapping[str, str], gaps: MemberIndexGaps
+) -> MemberCorroboration:
+    """How far a descriptor's representative members can corroborate its family id.
+
+    Label tools act on the answer. ``MEMBERS_NOT_LOOKED_UP`` (no member in the index,
+    and some never looked up) leaves the id alone until the index is refreshed: no
+    member can confirm or dispute it yet. ``MEMBERS_NO_FAMILY`` (every member looked
+    up, none with a PANTHER family) carries the same risk -- a wrong id behind an
+    official name -- but no refresh will ever change it, so skipping would leave the
+    label wrong for good; tools relabel it and say so. ``MEMBERS_NONE`` has nothing to
+    look up, and nothing could ever confirm the id either, so it is treated the same.
+
+    >>> gaps = MemberIndexGaps(absent={"P3"}, unchecked={"P2"})
+    >>> member_corroboration({"P1", "P2"}, {"P1": "PTHR1"}, gaps)
+    'indexed'
+    >>> member_corroboration({"P2"}, {}, gaps), member_corroboration({"P4"}, {}, gaps)
+    ('not_looked_up', 'not_looked_up')
+    >>> member_corroboration({"P3", "P4"}, {}, gaps)
+    'not_looked_up'
+    >>> member_corroboration({"P3"}, {}, gaps), member_corroboration(set(), {}, gaps)
+    ('no_family', 'no_members')
+    """
+    accessions = set(accessions)
+    if not accessions:
+        return MEMBERS_NONE
+    if any(accession in index for accession in accessions):
+        return MEMBERS_INDEXED
+    return MEMBERS_NOT_LOOKED_UP if accessions - gaps.absent else MEMBERS_NO_FAMILY
 
 
 def render_member_index(
@@ -1098,13 +1156,20 @@ def load_subfamily_counts(path: Path) -> Dict[str, int]:
     return counts
 
 
+# Why rewrite_panther_labels held a label back: the label names a different protein
+# than the id's official name, or the id was renamed since the previous release.
+DeferralReason = Literal["divergent", "renamed_in_switch"]
+
+
 class DeferredLabel(NamedTuple):
     """A label :func:`rewrite_panther_labels` held back, and why."""
 
     curie: str
     old: str
     new: str
-    reason: str  # "divergent" | "renamed_in_switch"
+    # Consumers branch on it ending in typing.assert_never (cli.fix_panther_labels),
+    # so mypy names any consumer that misses a new reason.
+    reason: DeferralReason
 
 
 def rewrite_panther_labels(
@@ -1112,7 +1177,7 @@ def rewrite_panther_labels(
     names: Dict[str, str],
     skip_curies: Optional[Set[str]] = None,
     allow_divergent: bool = False,
-    previous_names: Optional[Dict[str, str]] = None,
+    previous_names: Optional[Mapping[str, str]] = None,
 ) -> Tuple[str, List[Tuple[str, str, str]], List[DeferredLabel]]:
     """Rewrite PANTHER family/subfamily labels to their official PANTHER names.
 
@@ -1536,3 +1601,171 @@ def previous_release_members(
         ).items():
             index.setdefault(accession, family_sf)
     return index
+
+
+# --------------------------------------------------------------------------- #
+# Loaded artifacts: the current release's, and during a switch the previous one's
+# --------------------------------------------------------------------------- #
+
+
+class PantherArtifacts(NamedTuple):
+    """The pinned release's PANTHER artifacts, as the validators use them."""
+
+    # Read-only: the lru_cache in panther_artifacts hands every caller the same objects.
+    names: Mapping[str, str]  # PANTHER:<id> -> official name, from panther.obo
+    members: Mapping[str, str]  # UniProt accession -> PTHR family:SF, from the member index
+    gaps: MemberIndexGaps
+    alternates: Mapping[str, str]
+
+
+def panther_artifacts(panther_dir: Path) -> PantherArtifacts:
+    """Load ``panther.obo`` and the member index once per ``interpro/panther`` directory.
+
+    ``panther_dir`` is ``<repo>/interpro/panther``. Cached per resolved directory,
+    because ``panther.obo`` is 13.8 MB and validators call this once per file. The
+    member index is a build artifact in ``<repo>/.cache/panther``; on a fresh checkout
+    its loaders return empty mappings rather than raising, and ``gaps`` tells an
+    accession PANTHER has no family for from one whose lookup was never done.
+    """
+    return _panther_artifacts_cached(Path(panther_dir).resolve())
+
+
+@lru_cache(maxsize=None)
+def _panther_artifacts_cached(panther_dir: Path) -> PantherArtifacts:
+    members = member_index_path(panther_dir.parents[1])
+    return PantherArtifacts(
+        load_obo_names(panther_dir / "panther.obo"),
+        load_member_index(members),
+        load_member_index_gaps(members),
+        load_member_index_alternates(members),
+    )
+
+
+class PreviousLabels(NamedTuple):
+    """The names of the PANTHER release being left during a switch.
+
+    ``labels`` maps ``PANTHER:<id>`` to that release's name, escaped as in the OBO. It
+    is read-only: the cached copy is shared with :class:`PreviousRelease`.
+    """
+
+    release: str
+    labels: Mapping[str, str]
+
+
+class PreviousRelease(NamedTuple):
+    """The PANTHER release being left during a switch (``PANTHER_PREVIOUS_RELEASE``).
+
+    ``labels`` maps ``PANTHER:<id>`` to that release's name; ``members`` maps a UniProt
+    accession to its ``PTHR family:SF`` there. While a switch is in progress, an id,
+    label or membership that matches this release but not the current one is reported
+    as UNRESOLVED (remap pending) instead of FAIL.
+    """
+
+    release: str
+    labels: Mapping[str, str]  # read-only, shared with the cached PreviousLabels
+    members: Mapping[str, str]  # read-only, shared through the lru_cache
+
+
+def switch_release() -> Optional[str]:
+    """The release being left during a PANTHER switch, or None outside one.
+
+    >>> switch_release() == PANTHER_PREVIOUS_RELEASE  # None outside a switch
+    True
+    """
+    if PANTHER_PREVIOUS_RELEASE is not None and PANTHER_PREVIOUS_RELEASE == PANTHER_RELEASE:
+        raise ValueError(
+            f"PANTHER_PREVIOUS_RELEASE equals PANTHER_RELEASE ({PANTHER_RELEASE}); "
+            "set it to the release being left, or to None outside a switch"
+        )
+    return PANTHER_PREVIOUS_RELEASE
+
+
+def load_previous_labels(repo_root: Path, release: str) -> Optional[PreviousLabels]:
+    """Load ``release``'s names from the PANTHER cache, offline, or None if not cached.
+
+    ``repo_root`` is the repository root (the cache is ``<repo>/.cache/panther``), not
+    the ``interpro/panther`` directory that :func:`previous_release_labels` takes.
+    Nothing is downloaded: ``just ensure-panther-members`` caches the names file while
+    a switch is on. When it is absent this warns once and returns None, so checks run
+    as they would without the switch allowance rather than depending on the network.
+    Tools that must not run without the allowance check :func:`switch_release` too.
+    """
+    cache = panther_cache_dir(repo_root)
+    if not hmm_classifications_path(cache, release).exists():
+        print(
+            f"warning: PANTHER {release} classifications are not cached in {cache}, so the "
+            "switch allowance is off; run `just ensure-panther-members`",
+            file=sys.stderr,
+        )
+        return None
+    return PreviousLabels(release, previous_release_names(cache, release))
+
+
+def load_previous_release(repo_root: Path, release: str) -> Optional[PreviousRelease]:
+    """Load ``release``'s names and memberships from the PANTHER cache, offline.
+
+    ``repo_root`` is the repository root, as for :func:`load_previous_labels`. The names
+    come from :func:`load_previous_labels` (and are None with it). Organisms
+    whose classification file is not cached are named in a warning and checked
+    without the allowance.
+    """
+    return _with_members(repo_root, load_previous_labels(repo_root, release))
+
+
+def _with_members(repo_root: Path, labels: Optional[PreviousLabels]) -> Optional[PreviousRelease]:
+    if labels is None:
+        return None
+    cache = panther_cache_dir(repo_root)
+    missing = [
+        organism
+        for organism in DEFAULT_ORGANISMS
+        if not sequence_classification_path(cache, organism, labels.release).exists()
+    ]
+    if missing:
+        print(
+            f"warning: PANTHER {labels.release} classifications for {', '.join(missing)} are "
+            f"not cached in {cache}, so memberships in those organisms are checked without "
+            "the switch allowance; run `just ensure-panther-members`",
+            file=sys.stderr,
+        )
+    members = previous_release_members(cache, labels.release, cached_only=True)
+    return PreviousRelease(labels.release, labels.labels, members)
+
+
+@lru_cache(maxsize=None)
+def _previous_labels_cached(repo_root: Path, release: str) -> Optional[PreviousLabels]:
+    return load_previous_labels(repo_root, release)
+
+
+@lru_cache(maxsize=None)
+def _previous_release_cached(repo_root: Path, release: str) -> Optional[PreviousRelease]:
+    # Built on the labels cache, so a process that both validates and fixes labels
+    # parses the names file once.
+    return _with_members(repo_root, _previous_labels_cached(repo_root, release))
+
+
+def previous_release_labels(panther_dir: Path) -> Optional[PreviousLabels]:
+    """The previous release's names during a switch, or None.
+
+    ``panther_dir`` is ``<repo>/interpro/panther``, as for :func:`panther_artifacts`.
+    None outside a switch, and also when the names file is not cached; callers that
+    must tell those apart check :func:`switch_release`. Reads only the names file, not
+    the per-organism member map. Cached per resolved repository, shared with
+    :func:`previous_release`.
+    """
+    release = switch_release()
+    if release is None:
+        return None
+    return _previous_labels_cached(Path(panther_dir).resolve().parents[1], release)
+
+
+def previous_release(panther_dir: Path) -> Optional[PreviousRelease]:
+    """The previous release's names and memberships during a switch, or None.
+
+    For the validators. Cached per resolved repository, so callers that spell the path
+    differently share one load.
+    """
+    release = switch_release()
+    if release is None:
+        return None
+    return _previous_release_cached(Path(panther_dir).resolve().parents[1], release)

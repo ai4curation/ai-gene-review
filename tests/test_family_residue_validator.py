@@ -1028,7 +1028,7 @@ def test_atom_provenance_is_optional_and_does_not_affect_checking():
 # has moved to SF9 (see PANTHER_LABELS / PANTHER_MEMBERS above).
 
 def _previous():
-    from ai_gene_review.validation.family_residue_validator import PreviousRelease
+    from ai_gene_review.etl.panther_families import PreviousRelease
     return PreviousRelease(
         "19.0",
         {**PANTHER_LABELS, "PANTHER:PTHR00001:SF1": "AN OLD NAME",
@@ -1098,7 +1098,7 @@ def test_transition_defers_unclassified_member_of_a_changed_id():
     ]
     assert outcomes == [("PANTHER_LABEL", Outcome.UNRESOLVED), ("PANTHER_MEMBERSHIP", Outcome.UNRESOLVED)]
     unchanged_family = {**_previous().labels, "PANTHER:PTHR00001:SF1": "A SUBFAMILY"}
-    from ai_gene_review.validation.family_residue_validator import PreviousRelease
+    from ai_gene_review.etl.panther_families import PreviousRelease
     same_name = PreviousRelease("19.0", unchanged_family, _previous().members)
     outcomes = [
         (r.kind, r.outcome)
@@ -1120,10 +1120,8 @@ def test_transition_defers_unclassified_member_of_a_changed_id():
 )
 def test_transition_does_not_defer_release_independent_scope_errors(sf_id, kind):
     """An id gone in the current release still fails a scope rule it breaks in every release."""
-    from ai_gene_review.validation.family_residue_validator import (
-        PreviousRelease,
-        check_panther_ids,
-    )
+    from ai_gene_review.etl.panther_families import PreviousRelease
+    from ai_gene_review.validation.family_residue_validator import check_panther_ids
     # current release: the review's family exists, the id in the subfamily slot is gone
     labels = {"PANTHER:PTHR00001": "SOME FAMILY", "PANTHER:PTHR00001:SF1": "A SUBFAMILY"}
     previous = PreviousRelease("19.0", {sf_id: "OLD NAME"}, {})
@@ -1135,7 +1133,7 @@ def test_transition_does_not_defer_release_independent_scope_errors(sf_id, kind)
 
 
 def test_load_previous_release_is_offline_and_off_when_not_cached(tmp_path, capsys):
-    from ai_gene_review.validation.family_residue_validator import load_previous_release
+    from ai_gene_review.etl.panther_families import load_previous_release
     assert load_previous_release(tmp_path, "99.0") is None
     assert "switch allowance is off" in capsys.readouterr().err
 
@@ -1151,3 +1149,61 @@ def test_load_previous_release_is_offline_and_off_when_not_cached(tmp_path, caps
     assert "mouse" in listed and "human" not in listed
     assert previous.labels == {"PANTHER:PTHR00001:SF7": "OLD SUBFAMILY"}
     assert previous.members == {"P00002": "PTHR00001:SF7"}
+
+
+@pytest.mark.parametrize(
+    "verdict,expected",
+    [
+        ("TOO_DEEP", "UNRESOLVED"),
+        ("WRONG_NODE", "UNRESOLVED"),
+        ("NEEDS_PRUNING", "UNRESOLVED"),
+        ("LOSS_CONTRADICTED", "UNRESOLVED"),
+        ("LOSS_TOO_BROAD", "UNRESOLVED"),
+        ("SOUND", None),
+        ("LOSS_SUPPORTED", None),
+        ("LOSS_STALE", None),
+        ("UNRESOLVED", None),
+    ],
+)
+def test_verdicts_that_dispute_a_placement_are_asked_for_the_tree(verdict, expected):
+    """Only a verdict that says PAINT's placement is wrong has to show the tree was read."""
+    from ai_gene_review.validation.family_residue_validator import check_node_tree_evidence
+
+    review = {
+        "family_id": "PANTHER:PTHR11801",
+        "node_assessments": [
+            {"node_id": "PANTHER:PTN000927860", "asserted_term": {"id": "GO:0007259"}, "assessment": verdict,
+             "supported_by": [{"reference_id": "file:interpro/panther/PTHR11801/PTHR11801-paint.tsv", "supporting_text": "x"}]}
+        ],
+    }
+    results = check_node_tree_evidence(review)
+    if expected is None:
+        assert results == []
+        return
+    (result,) = results
+    assert result.outcome.value == expected
+    assert result.kind == "NODE_TREE_EVIDENCE"
+    assert "just phylo-family PTHR11801" in result.message
+    assert (result.site_id, result.accession) == ("PANTHER:PTN000927860", "GO:0007259")
+
+
+@pytest.mark.parametrize(
+    "reference",
+    [
+        "file:interpro/panther/PTHR11801/PTHR11801-tree-nodes.yaml",
+        "file:interpro/panther/PTHR48073/PTHR48073-tree-check.txt",
+        "file:worm/sta-1/sta-1-phylo.yaml",
+    ],
+)
+def test_any_tree_listing_satisfies_the_request(reference):
+    from ai_gene_review.validation.family_residue_validator import check_node_tree_evidence
+
+    review = {
+        "family_id": "PANTHER:PTHR11801",
+        "node_assessments": [
+            {"node_id": "PANTHER:PTN000927860", "asserted_term": {"id": "GO:0007259"}, "assessment": "TOO_DEEP",
+             "supported_by": [{"reference_id": reference, "supporting_text": "x"}]}
+        ],
+    }
+    (result,) = check_node_tree_evidence(review)
+    assert result.outcome.value == "PASS"

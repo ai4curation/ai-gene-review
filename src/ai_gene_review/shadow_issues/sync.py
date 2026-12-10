@@ -39,7 +39,12 @@ def github_token() -> str | None:
             return os.environ[var]
     if shutil.which("gh"):
         result = subprocess.run(
-            ["gh", "auth", "token"], capture_output=True, text=True, check=False
+            ["gh", "auth", "token"],
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            check=False,
         )
         if result.returncode == 0 and result.stdout.strip():
             return result.stdout.strip()
@@ -86,7 +91,7 @@ def read_cursor(tracker_dir: Path) -> str | None:
     state = tracker_dir / "sync-state.yaml"
     if not state.exists():
         return None
-    return yaml.safe_load(state.read_text())["last_updated_at"]
+    return yaml.safe_load(state.read_text(encoding="utf-8"))["last_updated_at"]
 
 
 def sync_tracker(

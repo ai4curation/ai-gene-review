@@ -8126,3 +8126,274 @@ Five source defects are confirmed and remain NOT_REPORTED: four annotation targe
 Only human ACSF3 is newly checked. All 235 dated queue records, 182 prior completion updates and earlier journal bytes are preserved. ROOT receipt `ACSF3-root-delivery-acceptance-v1.json` (SHA256 `918e74c2936d0b94afd0d5492ee121a861f5fca1ccdaa9efe21455c2aa6bc976`) is retained local provenance, not a public download link.
 
 [Project history](https://github.com/ai4curation/ai-gene-review/blob/main/history/projects/CLINGEN_MENDELIAN/2026-11-16T021036Z-codex-38519f.yaml).
+
+## Completion checkpoint 764 (2026-11-19 05:59:55 UTC)
+
+764 complete; 2,112 of 2,876 remain. This publishes ROOT's prior acceptance of human ACTC1 (HGNC:143; P68032), with zero new acceptance credit.
+
+[PR #6529](https://github.com/ai4curation/ai-gene-review/pull/6529) merged as [5998a93d](https://github.com/ai4curation/ai-gene-review/commit/5998a93d835d1d8503ccc92072345def147cc99b); [merge-group run 44416940241](https://github.com/ai4curation/ai-gene-review/actions/runs/44416940241) passed. Approval of exact head 7e94803d, all 42 reviewed files, the 21-path actual change set, 21 identical inherited paths and fresh-main ancestry were verified.
+
+The review preserves all 54 native GOA contexts: 32 ACCEPT, 4 KEEP_AS_NON_CORE, 2 TOO_GENERAL, 1 REMOVE and 15 UNDECIDED, with zero NEW annotations. Its DRAFT status is unchanged. Completion means a delivered review with explicit evidence-limited assessments, not full access to every original assay or resolution of every uncertainty.
+
+Three core functions distinguish the structural thin-filament scaffold, myosin binding and intrinsic actin ATP hydrolysis. I-band localization applies to structural thin filaments; myosin interaction occurs where thin and thick filaments overlap. Original PMID:16611632 Methods/Results were inspected and support removal of that motor assignment; inaccessible PMID:17765196 remains UNDECIDED. Five chicken ACTA2 transfers and unresolved proteomic identifications retain source-access limits. Supported generic protein binding remains non-core under the standing project instruction. Both nonblocking validation advisories remain explicit. No upstream reports or new ontology assertions were made.
+
+The source-bound audit verified 115 quotations against 37 pinned inputs (the review plus 36 sources), with zero unchecked, blocking or baselined quotes. All inputs match the approved commit and actual merge. Integration executed ACTC1 validation, repository gene schemas, history, family and configured suite checks. The default corpus quote step excludes main gene reviews and had 408 unreadable-source cases; the direct ACTC1 audit is separate. Other warnings, skips and unresolved family checks remain in the delivery proof.
+
+Only ACTC1 is newly checked. All 235 dated queue records, 183 prior completion updates, earlier journal bytes, original snapshot metadata and unrelated project frontmatter are preserved. Local acceptance receipt `ACTC1-root-delivery-acceptance-v1.json` (SHA256 `384d54721ddebacc33a561f9a0d44fd65b8b05637e51bc4769a7760a5a11083f`) identifies retained provenance; it is not a public download link.
+
+[Project history](https://github.com/ai4curation/ai-gene-review/blob/main/history/projects/CLINGEN_MENDELIAN/2026-11-19T055618Z-codex-763ec1.yaml).
+
+## Completion checkpoint 765 (2026-11-21 23:52:05 UTC)
+
+765 complete; 2,111 of 2,876 remain. This publishes ROOT's prior acceptance of human ACTG1 (HGNC:144; P63261), with zero new acceptance credit.
+
+[PR #6544](https://github.com/ai4curation/ai-gene-review/pull/6544) merged as [86e952f8](https://github.com/ai4curation/ai-gene-review/commit/86e952f8dc15cf920d1d9731fd61487727b9ad7b); [merge-group run 44668894648](https://github.com/ai4curation/ai-gene-review/actions/runs/44668894648) passed. Approval of exact head e55d8d28, all 85 reviewed files, the 20-path actual change set, 65 identical inherited paths and fresh-main ancestry were verified.
+
+All 136 native GOA contexts retain their identities: 65 ACCEPT, 51 KEEP_AS_NON_CORE, 13 UNDECIDED, 6 TOO_GENERAL and 1 MARK_AS_OVER_ANNOTATED. No NEW, REMOVE or MODIFY actions were introduced. DRAFT status and unavailable original assay assignments remain explicit. Completion means delivery of a reviewed locus with documented limitations, not resolution of every uncertainty.
+
+Two core functions describe the structural actin cytoskeleton and intrinsic ATP hydrolysis. Supported generic binding remains non-core. Five duplicate binding claims use independent positive evidence without claiming access to the original supplements; HTT support is restricted to an N-terminal two-hybrid fragment. Similarity-based UniProt catalytic support is not an independent human experiment. No source defects or upstream reports were asserted.
+
+The source-bound audit verified 13 exact quote occurrences across 8 sources, with zero unchecked or baselined quotes; all 78 local reference inputs are pinned and match the actual merge. Integration executed ACTG1 validation (37 expected generic-binding warnings), all-gene schemas, history, modules and family checks. The main suite passed 6,942 tests with 203 deselected; 487 doctests passed and 37 were skipped. Default repository quote checking excludes ordinary gene reviews and retained 408 unreadable-source cases. Other unresolved corpus checks are recorded in the integration receipts, not treated as resolved by this delivery.
+
+Only ACTG1 is newly checked. All 235 dated queue records, 184 prior completion updates, earlier journal bytes and original snapshot metadata are preserved. Local acceptance receipt `ACTG1-root-delivery-acceptance-v1.json` (SHA256 `3f628e6dbf3e1bcd779fc621942e16c1b4adf4051bef68c17b60a73aa6952c7b`) identifies retained provenance; it is not a public download link.
+
+[Project history](https://github.com/ai4curation/ai-gene-review/blob/main/history/projects/CLINGEN_MENDELIAN/2026-11-21T235117Z-codex-ae3a5c.yaml).
+
+## Completion checkpoint 766 (2026-11-26 17:22:18 UTC)
+
+766 complete; 2,110 of 2,876 remain. This publishes ROOT's prior acceptance of human ACTN1 (HGNC:163; P12814), with zero new acceptance credit.
+
+[PR #7002](https://github.com/ai4curation/ai-gene-review/pull/7002) merged as [e262778f](https://github.com/ai4curation/ai-gene-review/commit/e262778fce4e9737b7b3498399d1b94b403a82f3); [merge-group run 45748846439](https://github.com/ai4curation/ai-gene-review/actions/runs/45748846439), attempt 1, succeeded. ROOT verified approval of reviewed head d8335c8f, 57 reviewed files, 34 actual changed paths, 23 identical inherited paths, and actual-merge ancestry of the fresh tracker base.
+
+The delivered review retains 128 native annotation contexts from 136 downloaded GOA rows, with 8 duplicate source rows collapsed. Final actions: 54 ACCEPT, 57 KEEP_AS_NON_CORE, 16 UNDECIDED, 1 TOO_GENERAL. Review status remains DRAFT; 0 NEW contexts and 3 core functions are recorded. Sixteen inaccessible or unresolved original evidence assignments remain UNDECIDED, including both native NOT assertions. Supported generic binding stays non-core; independent same-pair support is distinguished from access to original assays. Purified human, isolated-domain, rodent-neuron and heterologous-cell evidence retain their experimental scope. Precise actin-filament cross-linking activity is supported as a core function without creating a NEW annotation. No source defects or upstream reports asserted.
+
+The source-bound quote audit verified 30 quotations, with 0 unchecked and 0 baselined, across 22 quoted sources. All 48 local reference inputs are pinned. ROOT's executed-log audit, actual job/log pins and their scope limits are retained in this checkpoint's durable merge evidence; a successful step badge alone is not treated as evidence that every possible test ran.
+
+Only ACTN1 is newly checked. All 235 dated queue records, 185 prior completion updates, earlier journal bytes and original snapshot metadata are preserved. Canonical tracker sources are updated; generated pages are left to the deployment renderer. Acceptance receipt `ACTN1-root-delivery-acceptance-v1.json` (SHA256 `9b5d68d5b4764dd04ea3d46af4af835489b0ac5c395e16190f67607f01d14832`) identifies retained provenance and is not a public download link.
+
+[Project history](https://github.com/ai4curation/ai-gene-review/blob/main/history/projects/CLINGEN_MENDELIAN/2026-11-26T172137Z-codex-0c9e8d.yaml).
+
+## Completion checkpoint 767 (2026-12-03 17:07:33 UTC)
+
+767 complete; 2,109 of 2,876 remain. This publishes ROOT's prior acceptance of human ACTN2 (HGNC:164; P35609), with zero new acceptance credit.
+
+[PR #7147](https://github.com/ai4curation/ai-gene-review/pull/7147) merged as [0ccfb64f](https://github.com/ai4curation/ai-gene-review/commit/0ccfb64ff8e55e7c91bdb72a258a01cb9a62f856); [merge-group run 46290165811](https://github.com/ai4curation/ai-gene-review/actions/runs/46290165811), attempt 1, succeeded. ROOT verified approval of reviewed head 2527695f, all 31 reviewed files, the 31-path actual change set and actual-merge ancestry of the tracker base.
+
+The delivered review preserves 208 native annotation contexts from 209 downloaded GOA rows, with one duplicate source row collapsed, and adds one NEW context. Final actions: 35 ACCEPT, 142 KEEP_AS_NON_CORE, 22 UNDECIDED, 8 TOO_GENERAL, 1 REMOVE and 1 NEW. Two core functions are recorded. Review status remains DRAFT. Completion means delivery of a reviewed locus with explicit evidence limits, not resolution of every uncertainty.
+
+The proposed actin-filament cross-linking activity is a single-paper IC inference from human dimer architecture, binding evidence and a two-filament model, not a direct cross-linking assay. Supported generic protein binding remains non-core. Two suspected citation defects remain unresolved and unreported upstream; neither earns additional completion credit.
+
+The source-bound audit verified 42 quotations against 19 quoted publication sources, with zero unchecked, blocking or baselined quotes. All 55 local publication reference inputs are pinned to the approved head and actual merge. Integration executed ACTN2 validation with 113 documented generic-binding warnings, all-gene schemas, repository history and family checks, and the configured test suites. The main suite passed 7,762 tests with 209 deselected; doctests passed 590 with 37 skipped. The repository quote check retained 610 unchecked cases across 4,827 files; the direct ACTN2 audit is separate. Skipped family snippets, unresolved residue checks and skipped upstream PAINT and history-coverage steps remain explicit in the durable merge evidence.
+
+Only ACTN2 is newly checked. All 235 dated queue records, 186 prior completion updates, earlier journal bytes and original snapshot metadata are preserved. Canonical tracker sources are updated; generated pages remain deployment outputs. Acceptance receipt `ACTN2-root-delivery-acceptance-v1.json` (SHA256 `342e3a46624708f9f2f884fa99786776e3efc02ef1e0d572420102d1c3e286dd`) identifies retained local provenance and is not a public download link.
+
+[Project history](https://github.com/ai4curation/ai-gene-review/blob/main/history/projects/CLINGEN_MENDELIAN/2026-12-03T170609Z-codex-5a239a.yaml).
+
+## Completion checkpoint 768 (2026-12-08 20:07:12 UTC)
+
+768 complete; 2,108 of 2,876 remain. This publishes ROOT's acceptance of the previously merged human ADA2 review (HGNC:1839; Q9NZK5), with zero additional acceptance credit. ADA2 was still unchecked at the checkpoint-767 cutoff.
+
+[PR #7460](https://github.com/ai4curation/ai-gene-review/pull/7460) merged as [5b5661cd](https://github.com/ai4curation/ai-gene-review/commit/5b5661cd8ce7c3b2cd5ab48598f1ce0d6c030b8d). Approval 6155444261 applies to exact head 56d87603d5962fb9fabd1b2eed402d2ea7ebab57. [Merge-group run 46975437112](https://github.com/ai4curation/ai-gene-review/actions/runs/46975437112), attempt 1, passed. The review, ten cited local sources, native GOA and ADA2 history/checklist blobs are unchanged between the approved head, actual merge and pinned main 990b7ff2. The merge is an ancestor of this tracker base.
+
+The delivered review preserves all 24 native annotation contexts and two alternative products: 18 ACCEPT, 3 KEEP_AS_NON_CORE, 1 MARK_AS_OVER_ANNOTATED, 1 historical TOO_GENERAL and 1 UNDECIDED. There are no NEW annotations and one core function. The source file is COMPLETE, while azurophil-granule localization and the physiological-substrate question remain explicitly unresolved. Established free-adenosine enzymology is distinguished from the proposed lysosomal DNA-deamination model. All six cached PMID records are abstract-only; this reconciliation does not claim full-text access or reopen biological curation.
+
+The source-bound audit verified 44 quotation occurrences: 20 raw-exact, 16 after whitespace normalization and 8 after UniProt CC-format plus whitespace normalization, with no substantive mismatches. These categories are not all literal substrings of raw source files.
+
+ROOT inspected the actual integration logs. Examples passed 12/12; main pytest passed 8,102 with 1 skipped and 209 deselected; doctests passed 651 with 37 skipped; the isolated benchmark passed 72 with 8 skipped; the separate automation pytest command passed 500. These are distinct commands, not a combined test count. Scoped ADA2/MAPDA validation reported two valid files, zero errors and zero warnings. All-gene schemas, histories and family checks ran. The corpus quotation step retained 894 unchecked and 4 baselined cases; the family quotation step retained 86 unchecked and 1 baselined case, with no blocking results. Curation-history coverage and upstream PAINT checks were skipped in the merge-group workflow. Successful integration does not resolve those corpus limitations; the direct ADA2 quotation audit is separate.
+
+Only ADA2 is newly checked. MAPDA and family rows in the same source PR earn no additional campaign credit, and ACVR1, ACVRL1 and ACY1 remain unchecked at this cutoff. All 235 dated queue records, 187 prior completion updates, earlier journal bytes and original snapshot metadata are preserved. No new gene review, checkout, environment, source archive or generated page was created. The existing source branches and Git objects remain retained; no workspace belonging to another workstream was retired.
+
+Acceptance receipt `ADA2-root-delivery-acceptance-v1.json` (SHA256 `48b72d888d133e952a685636170db379d0fef427cd786697daed436026a536a5`) identifies retained local provenance, not a public download link.
+
+[Project history](https://github.com/ai4curation/ai-gene-review/blob/main/history/projects/CLINGEN_MENDELIAN/2026-12-08T200712Z-codex-df9964.yaml).
+
+## Completion checkpoint 769 (2026-12-08 23:18:46 UTC)
+
+769 complete; 2,107 of 2,876 remain. This publishes ROOT's existing acceptance of human ACVR1 (HGNC:171; Q04771), ordinal 769, with zero additional acceptance credit. ACVR1 was still unchecked on the merged checkpoint-768 base `ee4bdd84094ff2f89dc737236632cc2fe7a2984d`. Public checkpoint remains 768 until this tracker change merges; the accepted checkpoint is already 769.
+
+[PR #7957](https://github.com/ai4curation/ai-gene-review/pull/7957) merged at 2026-12-08T22:21:08Z as [694c5b5b](https://github.com/ai4curation/ai-gene-review/commit/694c5b5bc44fa5e2dcbf941a3268ed443f3526d8). Approval 6248172192 applies to exact head `61290f951d21f8984a4f08bffbaf742f3001cf2f`. [Merge-group run 48156096536](https://github.com/ai4curation/ai-gene-review/actions/runs/48156096536), attempt 1, completed successfully on that actual merge SHA. The actual merge is an ancestor of this tracker base, whose ACVR1 review matches the accepted SHA256 `5f3445f2397ffc8432669136ed124cda69f4e715dd700921794c69b4a29a277c`. The accepted delivery evidence verified 23 retained review, source and history paths on pinned main `a48779180b0cb7dc25ea6893a456d9aa5947a7aa`.
+
+The delivered DRAFT review retains all 106 native annotation contexts, including one NOT context: 27 ACCEPT, 52 KEEP_AS_NON_CORE, 9 MODIFY and 18 UNDECIDED. It has one core function and zero NEW annotations. Completion records a finished evidence review, not resolution of the 18 remaining assay/access uncertainties or promotion of DRAFT to COMPLETE. The NOT polarity remains preserved.
+
+The separate canonical source-bound quotation audit verified 74 quotation occurrences after YAML alias expansion: 65 literal `supporting_text` fields plus nine reused occurrences. Anchor `id002`, defined at `existing_annotations[14].review.supported_by`, is reused at rows 16–21 (six extra occurrences); `id003`, defined at row 32, is reused at rows 33, 34 and 43 (three extra occurrences). Row indices are zero-based. The checker visits every document path, including alias uses; 74 is not a count of distinct snippets. The 16 pinned input files comprise the review itself and 15 supporting sources: 13 PMID caches, one UniProt record and one PAINT TSV. All 74 occurrences were verified, with zero unchecked, blocking or baselined occurrences. Inputs were pinned before and after checking. The accepted receipt does not divide occurrences into raw-exact or normalization categories, and quotation matching does not establish biological entailment.
+
+The count can be reproduced from the accepted review commit in the repository Python environment (this counts occurrences; it does not rerun source matching):
+
+```bash
+PYTHONPATH=src python - <<'PYCOUNT'
+import hashlib, re, subprocess, yaml
+from ai_gene_review.validation.quote_check import iter_quotes
+raw = subprocess.check_output([
+    "git", "show",
+    "694c5b5bc44fa5e2dcbf941a3268ed443f3526d8:genes/human/ACVR1/ACVR1-ai-review.yaml",
+])
+assert hashlib.sha256(raw).hexdigest() == "5f3445f2397ffc8432669136ed124cda69f4e715dd700921794c69b4a29a277c"
+quotes = list(iter_quotes(yaml.safe_load(raw)))
+print("literal fields:", len(re.findall(rb"^\s*supporting_text:", raw, re.M)))
+print("parsed occurrences:", len(quotes))
+print("supporting sources:", len({q.reference_id for q in quotes}))
+PYCOUNT
+```
+
+Expected output: `literal fields: 65`, `parsed occurrences: 74`, `supporting sources: 15`. The merged review and its original acceptance receipt are unchanged.
+
+The integration evidence records actual execution of scoped ACVR1 validation, all-gene schemas, whole-repository quotations, history and family checks, examples, tests, the isolated benchmark and automation. Scoped ACVR1 validation passed with one generic protein-binding advisory, retained under the explicit campaign binding instruction. The aggregate observed both dependencies succeeding. The corpus quotation check reported 37,096 verified, 16 baselined and 1,027 unchecked across 5,069 files; successful integration does not resolve those corpus limits or existing family advisories. Main pytest reported 8,280 passed, 1 skipped and 210 deselected; doctests reported 676 passed and 37 skipped; the isolated benchmark reported 83 passed and 8 skipped. These are separate commands, not one combined test count. Decoded log representation and execution excerpts are pinned in the linked integration receipt; no full logs are copied here.
+
+Only ACVR1 is newly checked. The 235 original queue records, 188 prior completion updates, original snapshot metadata and every prior journal byte are preserved. No additional credit is assigned to MAPDA, ACVRL1, ACY1, ADAM17, ADAM22, ADAM9 or any other gene. This change creates no gene review, checkout, runtime, source archive or generated page, and retires no other workspace.
+
+Retained local acceptance receipt `clingen-acvr1-20261208/root-delivery-acceptance-v1.json` has SHA256 `4b36590339f0b9a7964b4c59d064b3c996669d99c74136af740eed8b153059da`; it identifies local provenance, not a public download link. It pins the delivery verification, independent acceptance QA, manifest, direct-quote audit and integration execution receipts. Merged tracker-768 acceptance is separately pinned by SHA256 `ca40313b3c497864fa48882f0b3c71fa0fb494a4c6af9932c60d06b91a9a4a33`.
+
+[Project history](https://github.com/ai4curation/ai-gene-review/blob/main/history/projects/CLINGEN_MENDELIAN/2026-12-08T231846Z-codex-594df4.yaml).
+
+## Completion checkpoint 774 (2026-12-09 02:42:40 UTC)
+
+774 complete; 2,102 of 2,876 remain. This publishes ROOT's five existing acceptances, ordinals 770–774, in one tracker update. Public progress remains 769 until this tracker PR merges. It grants zero additional acceptance credit, creates no new gene review, and retires no workspace. The unapplied checkpoint-770 draft was preparation only and is replaced by this consolidated publication.
+
+The frozen tracker base is [`626189dfa38c682b3c6bc9ca0751c2fdb2cfba61`](https://github.com/ai4curation/ai-gene-review/commit/626189dfa38c682b3c6bc9ca0751c2fdb2cfba61). The actual delivered checkpoint-769 predecessor is [PR #7983](https://github.com/ai4curation/ai-gene-review/pull/7983), merge [`56c8052dd3d5d79d28ab32eddbb706cdb949b44e`](https://github.com/ai4curation/ai-gene-review/commit/56c8052dd3d5d79d28ab32eddbb706cdb949b44e), with six files and no new gene acceptance. Every gene merge below is an ancestor of the frozen base. All reviewed manifest files and quotation input files were checked against the reviewed head, actual merge and this base before applying the tracker change.
+
+| Ordinal | Gene | PR / actual merge | Approval | Integration | Native / cores / status |
+|---|---|---|---|---|---|
+| 770 | ACVRL1 (HGNC:175) | [#7967](https://github.com/ai4curation/ai-gene-review/pull/7967) / [7e31ee75a4a5](https://github.com/ai4curation/ai-gene-review/commit/7e31ee75a4a59ed97486fd27e2f38aa20c7fafe2) | [6249962397](https://github.com/ai4curation/ai-gene-review/pull/7967#pullrequestreview-6249962397) | [48184442137](https://github.com/ai4curation/ai-gene-review/actions/runs/48184442137/attempts/1) | 132 / 1 / COMPLETE |
+| 771 | ACY1 (HGNC:177) | [#7968](https://github.com/ai4curation/ai-gene-review/pull/7968) / [bb38c5c0f970](https://github.com/ai4curation/ai-gene-review/commit/bb38c5c0f9704ff13afd5bc500c31c3bedb29d46) | [6251800642](https://github.com/ai4curation/ai-gene-review/pull/7968#pullrequestreview-6251800642) | [48205815847](https://github.com/ai4curation/ai-gene-review/actions/runs/48205815847/attempts/1) | 34 / 1 / DRAFT |
+| 772 | ADAM17 (HGNC:195) | [#7970](https://github.com/ai4curation/ai-gene-review/pull/7970) / [a99891259848](https://github.com/ai4curation/ai-gene-review/commit/a99891259848afaee7e0cf9ca48b8090b06216ee) | [6251845630](https://github.com/ai4curation/ai-gene-review/pull/7970#pullrequestreview-6251845630) | [48205819787](https://github.com/ai4curation/ai-gene-review/actions/runs/48205819787/attempts/1) | 172 / 2 / COMPLETE |
+| 773 | ADAM9 (HGNC:216) | [#7981](https://github.com/ai4curation/ai-gene-review/pull/7981) / [cdb54ff28b97](https://github.com/ai4curation/ai-gene-review/commit/cdb54ff28b9730c536bbb14a9dd135a8b8c713e0) | [6252192067](https://github.com/ai4curation/ai-gene-review/pull/7981#pullrequestreview-6252192067) | [48205823472](https://github.com/ai4curation/ai-gene-review/actions/runs/48205823472/attempts/1) | 70 / 2 / DRAFT |
+| 774 | ADAM22 (HGNC:201) | [#7973](https://github.com/ai4curation/ai-gene-review/pull/7973) / [626189dfa38c](https://github.com/ai4curation/ai-gene-review/commit/626189dfa38c682b3c6bc9ca0751c2fdb2cfba61) | [6252348763](https://github.com/ai4curation/ai-gene-review/pull/7973#pullrequestreview-6252348763) | [48205830898](https://github.com/ai4curation/ai-gene-review/actions/runs/48205830898/attempts/1) | 53 / 2 / DRAFT |
+
+
+Acceptance means the evidence review and delivery audit finished, not that every annotation became certain. DRAFT statuses, remaining UNDECIDED contexts, the ACVRL1 NOT context, and all recorded source-access limitations remain. The application changes only the five HGNC-identified checkboxes; it does not change their biological reviews.
+
+| Gene | Canonical occurrences | Inputs including review | Online occurrences / distinct excerpts |
+|---|---:|---:|---:|
+| ACVRL1 | 19 | 15 | 0 / 0 |
+| ACY1 | 32 | 11 | 0 / 0 |
+| ADAM17 | 260 | 52 | 5 / 3 |
+| ADAM9 | 88 | 27 | 4 / 3 |
+| ADAM22 | 103 | 18 | 2 / 1 |
+
+
+Canonical counts are parsed `supporting_text` occurrences, including each YAML alias use, rather than distinct quotation strings. The pinned direct checker reported zero unchecked, blocking or baselined occurrences for each target. The current literal-key counts happen to equal the parsed counts for these five reviews; that equivalence is checked, not assumed. Input counts include the review itself. No raw-exact versus normalization split is asserted. Source matching establishes textual correspondence, not biological entailment or complete publication access.
+
+`supporting_text_fulltext` occurrences are reported separately: they are online-only evidence, outside the canonical cache-verification totals. Their original source references, precise locators and access limits remain in the merged reviews/notes. Neither matching a quote count nor observing a successful workflow upgrades an abstract-only cache to full text.
+
+The `completion_updates` entry for checkpoint 774 in [publication-queue.json](publication-queue.json) embeds portable evidence for each gene: actual merge and reviewed-head commits, approval and integration links, successful job identities, executed target-validation excerpts with decoded-log pins, normalized manifest/quotation-input records, checker revision, native review scope, and separate online-only occurrence hashes. Local acceptance-receipt hashes identify retained provenance; they are not the sole public evidence or public download links.
+
+The reviewed head is the historical approval identity and was checked locally; squash-merged PR heads need not exist in an ordinary clone. From any clone containing the main-reachable actual merges and cutoff commit, with the project Python dependencies, this read-only check verifies every retained file at each public Git revision and reproduces occurrence counts. It does not rerun canonical source matching or biological review:
+
+```bash
+PYTHONDONTWRITEBYTECODE=1 python - <<'PYCOUNT'
+import hashlib, json, re, subprocess, yaml
+def git(*args):
+    return subprocess.check_output(["git", *args])
+def occurrences(x, key):
+    if isinstance(x, dict):
+        for k, v in x.items():
+            if k == key:
+                yield v
+            yield from occurrences(v, key)
+    elif isinstance(x, list):
+        for v in x:
+            yield from occurrences(v, key)
+queue = json.loads(git("show", "HEAD:projects/CLINGEN_MENDELIAN/publication-queue.json"))
+update, = [u for u in queue["completion_updates"] if u.get("counts", {}).get("completed") == 774]
+for entry in update["new_completed_genes"]:
+    e = entry["durable_merge_evidence"]
+    for rev in (e["actual_merge"], update["completion_cutoff_main"]):
+        for record in e["retained_inputs"]:
+            metadata, path = git("ls-tree", rev, "--", record["path"]).decode().strip().split("\t")
+            mode, kind, blob = metadata.split()
+            data = git("cat-file", "blob", blob)
+            assert (path, mode, kind, blob, len(data), hashlib.sha256(data).hexdigest()) == (
+                record["path"], record["mode"], record["type"], record["git_blob"], record["bytes"], record["sha256"])
+    raw = git("show", e["actual_merge"] + ":" + e["review_path"])
+    doc = yaml.safe_load(raw)
+    canonical = list(occurrences(doc, "supporting_text"))
+    online = list(occurrences(doc, "supporting_text_fulltext"))
+    counts = e["direct_gene_quotes"]
+    assert len(canonical) == counts["verified_occurrences"]
+    assert len(re.findall(rb"^\s*supporting_text:", raw, re.M)) == counts["literal_supporting_text_fields"]
+    assert (len(online), len(set(online))) == (e["online_only_quotes"]["occurrences"], e["online_only_quotes"]["distinct_excerpts"])
+    print(e["gene"], "canonical occurrences", len(canonical), "online-only", len(online), "distinct online excerpts", len(set(online)))
+PYCOUNT
+```
+
+Executed integration gates cover each actual merge, including direct target validation, schemas, quotations, histories, families, examples, tests, isolated benchmark and automation. The public run links and retained log pins preserve the exact execution identities. Successful integration does not erase repository baselines, unreadable-source exceptions, skipped steps, unresolved family evidence or scoped advisories. Whole-repository quote totals are not substituted for the separate gene audits. Main pytest, doctests, isolated benchmark, automation and history tests have overlapping scopes and are not summed into a distinct-test total.
+
+All 235 original queue records, 189 previous completion updates, prior snapshot metadata and every previous journal byte are preserved. The five HGNC loci are distinct and absent from earlier completion credits, by gene symbol, HGNC and UniProt identity. No credit is assigned to ADAMTS13 or any other pending stream.
+
+| ROOT acceptance | SHA256 |
+|---|---|
+| ACVRL1 ordinal 770 | `6c1208d16bce823a9354a33ad7a7e9d7f8567b1a9dc4f954c9b43afcca312413` |
+| ACY1 ordinal 771 | `e856c5fe588deca8d7199c58b6ff3515d3e4dfa63fe13e56ee8bb6b507fc5b93` |
+| ADAM17 ordinal 772 | `034f5c78a7975ba54c240b7ed761272f436a2325ab5f1170f34e6957a7a7636d` |
+| ADAM9 ordinal 773 | `e5ee86d7a50baddfec4c3f5acaebfcd1390426b03bbb3d59bae687920b8fe67b` |
+| ADAM22 ordinal 774 | `71065d5e259cc651372024c30253dea8eeb5edade4da03053b56d15d294f4614` |
+| Tracker769 delivery | `d51aba06f397e3c5a44ba2ec7b06a5bb62b817fe43e5aa51b28990d69a75f4af` |
+
+
+[Native project history](https://github.com/ai4curation/ai-gene-review/blob/main/history/projects/CLINGEN_MENDELIAN/2026-12-09T024240Z-codex-62f7c3.yaml).
+
+## Completion checkpoint 775 (2026-12-09 21:21:04 UTC)
+
+775 complete; 2,101 of 2,876 remain. This publishes ROOT's existing acceptance of ADAMTS13, ordinal 775. Public progress remains 774 until this tracker PR merges. The tracker grants zero additional acceptance credit, creates no new gene review, and retires no workspace. ADAMTS13's logical delivery workstream was already retired; ADAMTS9, ADAMTS18 and ADAMTS19 receive no credit in this checkpoint.
+
+The frozen cutoff is [`d71e6709e8f40cc19e34f0622b952eaa9bc79c7a`](https://github.com/ai4curation/ai-gene-review/commit/d71e6709e8f40cc19e34f0622b952eaa9bc79c7a). The delivered checkpoint-774 predecessor is [PR #7989](https://github.com/ai4curation/ai-gene-review/pull/7989), actual merge [`8c2e9f7f49e40fb196756f2389bf30680348b352`](https://github.com/ai4curation/ai-gene-review/commit/8c2e9f7f49e40fb196756f2389bf30680348b352). Both that merge and the ADAMTS13 merge below are ancestors of the cutoff.
+
+| Ordinal | Gene | PR / actual merge | Approval | Integration | Native / products / cores / status |
+|---|---|---|---|---|---|
+| 775 | ADAMTS13 (HGNC:1366; Q76LX8) | [#7985](https://github.com/ai4curation/ai-gene-review/pull/7985) / [`e5ed7a273d90`](https://github.com/ai4curation/ai-gene-review/commit/e5ed7a273d90d8a5b54acefdad55dc1f940fcd7b) | [6259243244](https://github.com/ai4curation/ai-gene-review/pull/7985#pullrequestreview-6259243244) | [48291346353, attempt 1](https://github.com/ai4curation/ai-gene-review/actions/runs/48291346353/attempts/1) | 56 / 4 / 1 / DRAFT |
+
+The historical reviewed head is [`22a533dd74da518c3b593381f41ff0746daa73d7`](https://github.com/ai4curation/ai-gene-review/commit/22a533dd74da518c3b593381f41ff0746daa73d7). Acceptance means the review and delivery audit finished, not that every annotation became certain. Its 18 ACCEPT, 14 MODIFY, 12 KEEP_AS_NON_CORE, 5 MARK_AS_OVER_ANNOTATED and 7 UNDECIDED contexts remain unchanged, with no NEW or REMOVE. The DRAFT status and all recorded source-access and scientific limitations remain.
+
+The direct canonical quote audit verified 126 parsed `supporting_text` occurrences against 32 retained inputs including the review (31 supporting files), with zero unchecked, blocking or baselined occurrences. The literal-key count is also 126; this equality was checked rather than assumed. These are occurrences, not a count of distinct quotation strings. There are zero `supporting_text_fulltext` occurrences. Source matching establishes textual correspondence, not biological entailment or full-text access.
+
+The checkpoint-775 entry in [publication-queue.json](publication-queue.json) embeds portable evidence: actual merge, historical reviewed head, approval and integration links; the three successful actual-merge jobs; executed target-validation excerpts and raw-log hashes; and Git blob, size and SHA256 pins for the 42-file union of 34 reviewed manifest paths and 32 quotation inputs. Public reproduction uses the main-reachable actual merge and cutoff, not private paths or guaranteed availability of a squash-merged PR head. Local receipt hashes identify provenance; they are not the sole public evidence.
+
+From a clone containing those public revisions, with project Python dependencies, the following read-only check verifies retained file identities and reproduces occurrence counts. It does not rerun source matching or biological review:
+
+```bash
+PYTHONDONTWRITEBYTECODE=1 python - <<'PYCOUNT'
+import hashlib, json, re, subprocess, yaml
+def git(*args):
+    return subprocess.check_output(["git", *args])
+def occurrences(x, key):
+    if isinstance(x, dict):
+        for k, v in x.items():
+            if k == key:
+                yield v
+            yield from occurrences(v, key)
+    elif isinstance(x, list):
+        for v in x:
+            yield from occurrences(v, key)
+queue = json.loads(git("show", "HEAD:projects/CLINGEN_MENDELIAN/publication-queue.json"))
+update, = [u for u in queue["completion_updates"] if u.get("counts", {}).get("completed") == 775]
+for entry in update["new_completed_genes"]:
+    e = entry["durable_merge_evidence"]
+    for rev in (e["actual_merge"], update["completion_cutoff_main"]):
+        for record in e["retained_inputs"]:
+            metadata, path = git("ls-tree", rev, "--", record["path"]).decode().strip().split("\t")
+            mode, kind, blob = metadata.split()
+            data = git("cat-file", "blob", blob)
+            assert (path, mode, kind, blob, len(data), hashlib.sha256(data).hexdigest()) == (
+                record["path"], record["mode"], record["type"], record["git_blob"], record["bytes"], record["sha256"])
+    raw = git("show", e["actual_merge"] + ":" + e["review_path"])
+    doc = yaml.safe_load(raw)
+    canonical = list(occurrences(doc, "supporting_text"))
+    online = list(occurrences(doc, "supporting_text_fulltext"))
+    counts = e["direct_gene_quotes"]
+    assert len(canonical) == counts["verified_occurrences"]
+    assert len(re.findall(rb"^\s*supporting_text:", raw, re.M)) == counts["literal_supporting_text_fields"]
+    assert (len(online), len(set(online))) == (e["online_only_quotes"]["occurrences"], e["online_only_quotes"]["distinct_excerpts"])
+    print(e["gene"], "canonical occurrences", len(canonical), "online-only", len(online), "distinct online excerpts", len(set(online)))
+PYCOUNT
+```
+
+The accepted integration run executed target validation, schema, quotation, history, family, example, test, isolated-benchmark and automation checks on the actual merge. The pinned logs retain existing corpus baselines, unreadable-source exceptions, unresolved family evidence, skipped cases and scoped advisories. Successful integration does not erase them. Different test scopes are not summed into a distinct-test total.
+
+All 235 original queue records, 190 prior completion updates, other queue metadata, existing checkboxes and every previous journal byte are preserved. Only the ADAMTS13 checkbox is newly checked. ADAMTS13 is absent from prior completion credits by gene symbol, HGNC and UniProt identity.
+
+| Retained ROOT receipt | SHA256 |
+|---|---|
+| ADAMTS13 acceptance, ordinal 775 | `ca28386b7a53c8a4fee7e7b86824448d5d89936ec98aa8a2473b6764ffbc8085` |
+| Tracker774 delivery | `f2c16646ea09978310b878aac59ec78e1e6a694127bef1661af9625b6db35ed9` |
+
+[Native project history](https://github.com/ai4curation/ai-gene-review/blob/main/history/projects/CLINGEN_MENDELIAN/2026-12-09T212104Z-codex-d465ea.yaml).

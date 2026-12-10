@@ -2,7 +2,8 @@
 
 [Back to the project](../ORGANELLE_LIFECYCLES.md)
 
-**Bottom line:** every eukaryote-wide rule candidate, and the lineage-scoped acidocalcisome rule, was evaluated with the module engine against
+**Bottom line:** every eukaryote-wide rule candidate, and the lineage-scoped acidocalcisome and lysosome-related
+organelle rules, was evaluated with the module engine against
 PANTHER's release-19 sequence classification files for 24 organisms. Three things show up. First,
 in lineages that certainly have the organelle, several rules failed on a single selector that held
 only the human protein or missed one lineage's subfamily; those are selector defects, not biology. The
@@ -10,16 +11,20 @@ two largest, MPP and Pex2, are fixed (#6416, #6418) and the results below are re
 rest are listed below for fixing. Second, the lineages with reduced or absent organelles (the
 mitosome-bearing *Giardia* and *Entamoeba*, the hydrogenosome-bearing *Trichomonas*, the non-ciliated
 lineages for the cilium, the lineages without VTC for the acidocalcisome) fail as expected, so the rules
-discriminate. Third, the engine cannot evaluate
-a protein-complex step from family selectors, because it compiles the complex into one atom without its
-units; the census supplies the units itself.
+discriminate. Third, a protein complex is evaluated as one step per active unit, all of which must
+hold, so a failing complex is reported by the unit it lacks. The descriptive modules (phagosome, synaptic
+vesicle and contractile vacuole) are evaluated too, but they are not rules: their parts are not specific to
+the organelle.
 
 ## Method
 
 [selector_census.py](selector_census.py) compiles each module with `ai_gene_review.module_logic`, so
 optional parts, variant sets and module references count as the engine reads them. A step holds in an
 organism when one of its PANTHER family or subfamily ids selects a protein in that organism's
-classification file; a protein-complex step holds when every active unit's ids do. A step that also
+classification file; the engine compiles a protein complex into one step per active unit, and the complex
+holds when every unit does. A step selected only by UniProt accession holds where the organism's file
+lists the accession or where the accession is that organism's own protein by UniProt's organism name
+(`accession_steps` in the census). A step that also
 requires an InterPro domain holds only when a selected protein carries that domain in UniProt's InterPro
 cross-references, which the script fetches once and caches. The per-organism
 counts, the verdicts and the engine's innermost gaps are in
@@ -28,12 +33,14 @@ counts, the verdicts and the engine's innermost gaps are in
 ```
 uv run python projects/ORGANELLE_LIFECYCLES/selector_census.py \
     mitochondrial_protein_import mitochondrial_iron_sulfur_cluster_assembly \
+    mitochondrion_related_organelle_core \
     peroxisomal_protein_import escrt_iii_intralumenal_vesicle_formation \
     vacuolar_atpase_acidification er_cotranslational_translocation \
     er_oxidative_protein_folding autophagosome_core_biogenesis \
     intraflagellar_transport_core golgi_copi_vesicle_coat nuclear_pore_transport_core \
     lipid_droplet_neutral_lipid_storage acidocalcisome_polyphosphate_storage \
-    phagosome_maturation synaptic_vesicle_cycle \
+    lysosome_related_organelle_biogenesis phagosome_maturation synaptic_vesicle_cycle \
+    contractile_vacuole_complex \
     -o projects/ORGANELLE_LIFECYCLES/selector-census.yaml
 ```
 
@@ -50,8 +57,9 @@ disagreement between the two sources rather than a wrong selector.
 
 | Module | Hs | Dm | Ce | Nv | Ta | Mb | Bd | Cr | Pp | Tb | Lm | Gi | Tv | Pt | Ph | Pf | Tp | At | Os | Sc | Sp | Nc | Dd | Eh |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| `mitochondrial_protein_import` | ✓ | ✓ | ✓ | 3 | 1 | 2 | ✓ | ✓ | ✓ | 4 | 4 | 9 | 5 | 1 | ✓ | ✓ | 1 | ✓ | ✓ | ✓ | ✓ | ✓ | 1 | 9 |
+| `mitochondrial_protein_import` | ✓ | ✓ | ✓ | 3 | 1 | 2 | 1 | ✓ | ✓ | 5 | 5 | 10 | 6 | 1 | ✓ | ✓ | 1 | ✓ | ✓ | ✓ | ✓ | ✓ | 1 | 10 |
 | `mitochondrial_iron_sulfur_cluster_assembly` | ✓ | ✓ | ✓ | ✓ | 1 | 1 | 1 | 1 | 1 | ✓ | ✓ | 2 | 2 | ✓ | 2 | 1 | 3 | 1 | 1 | ✓ | ✓ | ✓ | ✓ | 4 |
+| `mitochondrion_related_organelle_core` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | `peroxisomal_protein_import` | ✓ | ✓ | 2 | 4 | 3 | 7 | 1 | ✓ | ✓ | 2 | 2 | 10 | 8 | 4 | 1 | 10 | 8 | ✓ | 1 | 1 | 1 | ✓ | ✓ | 9 |
 | `escrt_iii_intralumenal_vesicle_formation` | ✓ | ✓ | ✓ | ✓ | ✓ | 1 | ✓ | ✓ | ✓ | ✓ | ✓ | 2 | ✓ | 1 | ✓ | 1 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | `vacuolar_atpase_acidification` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | 1 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -63,8 +71,10 @@ disagreement between the two sources rather than a wrong selector.
 | `nuclear_pore_transport_core` | ✓ | ✓ | 1 | 2 | 2 | 1 | ✓ | ✓ | ✓ | 1 | 1 | 2 | 3 | 2 | ✓ | 3 | ✓ | 1 | 1 | ✓ | ✓ | ✓ | ✓ | 3 |
 | `lipid_droplet_neutral_lipid_storage` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | 1 | 1 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | 1 |
 | `acidocalcisome_polyphosphate_storage` | 1 | 1 | 1 | 1 | 1 | 1 | ✓ | ✓ | 1 | ✓ | ✓ | 1 | 1 | 1 | 1 | ✓ | ✓ | 1 | 1 | ✓ | ✓ | ✓ | 1 | 1 |
-| `phagosome_maturation` | 3 | 1 | 1 | 1 | 2 | 1 | 2 | 3 | 3 | 4 | 4 | 7 | 3 | 3 | 4 | 3 | 5 | 5 | 4 | 2 | 4 | 2 | 3 | 4 |
-| `synaptic_vesicle_cycle` | ✓ | ✓ | ✓ | ✓ | 1 | 3 | 3 | 2 | 3 | 4 | 4 | 4 | 4 | 3 | 3 | 4 | 3 | 3 | 3 | 3 | 3 | 3 | 2 | 4 |
+| `lysosome_related_organelle_biogenesis` | ✓ | ✓ | ✓ | 2 | ✓ | 2 | 3 | 5 | 3 | 5 | 5 | 5 | 2 | 4 | 4 | 5 | 5 | 3 | 3 | 5 | 5 | 4 | 1 | 3 |
+| `phagosome_maturation` | 3 | 1 | 1 | 1 | 2 | 1 | 2 | 3 | 3 | 4 | 4 | 9 | 3 | 4 | 4 | 4 | 6 | 5 | 4 | 2 | 4 | 2 | 3 | 5 |
+| `synaptic_vesicle_cycle` | ✓ | ✓ | ✓ | ✓ | 1 | 4 | 3 | 2 | 3 | 5 | 5 | 5 | 5 | 3 | 4 | 4 | 3 | 3 | 3 | 3 | 3 | 3 | 2 | 4 |
+| `contractile_vacuole_complex` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | 1 | 1 | 1 | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 Key: Hs *Homo sapiens*; Dm *Drosophila melanogaster*; Ce *Caenorhabditis elegans*; Nv *Nematostella vectensis*; Ta *Trichoplax adhaerens*; Mb *Monosiga brevicollis*; Bd *Batrachochytrium dendrobatidis*; Cr *Chlamydomonas reinhardtii*; Pp *Physcomitrium patens*; Tb *Trypanosoma brucei*; Lm *Leishmania major*; Gi *Giardia intestinalis*; Tv *Trichomonas vaginalis*; Pt *Paramecium tetraurelia*; Ph *Phytophthora ramorum*; Pf *Plasmodium falciparum*; Tp *Thalassiosira pseudonana*; At *Arabidopsis thaliana*; Os *Oryza sativa*; Sc *Saccharomyces cerevisiae*; Sp *Schizosaccharomyces pombe*; Nc *Neurospora crassa*; Dd *Dictyostelium discoideum*; Eh *Entamoeba histolytica*.
 
@@ -149,8 +159,10 @@ with such a subunit: the chytrid, Chlamydomonas, *Trypanosoma*, *Leishmania*,
 domain requirement excludes the Vtc1-like proteins, which have only the DUF202 membrane domain.
 Dictyostelium's two `PTHR46140:SF1` proteins (Q54JW8, Q54ZD5) are of that kind, so without the domain the
 rule would pass there on the wrong protein. The domain does not exclude every non-catalytic VTC subunit:
-the entries table places Toxoplasma Vtc2 in `PTHR46140:SF1`, so *Plasmodium*'s pass, on the putative VTC
-protein C6KT60, does not establish a catalytic Vtc4 there. The other passes are on proteins named Vtc4,
+*Toxoplasma* has both a Vtc2 and a Vtc4 (PMID:42126255), and the entries table places its Vtc2 in
+`PTHR46140:SF1`, so an apicomplexan VTC-domain protein in that subfamily need not be the catalytic subunit.
+Nothing establishes which kind the putative *Plasmodium* protein C6KT60 is, so its pass may rest on a
+non-catalytic subunit. The other passes are on proteins named Vtc4,
 or on the Chlamydomonas, Leishmania and Thalassiosira VTC-domain proteins (the module lists them).
 
 The failures in animals and land plants are expected, since neither has VTC. A failure does not mean the
@@ -160,16 +172,68 @@ polyphosphate with a bacterial-type PPK1 (PMID:17940044). Paramecium and Phytoph
 protein in these files either, and whether they have acidocalcisomes is not checked here. The three fungi
 pass on their polyphosphate-filled vacuole, which the rule does not distinguish from an acidocalcisome.
 
+## The lysosome-related organelle rule
+
+`lysosome_related_organelle_biogenesis` takes Metazoa as its context. It needs AP-3 (evaluated on the delta subunit,
+`PTHR22781:SF12`), BLOC-1 (BLOC1S1, BLOC1S2 and Snapin), a Rab32/38-family GTPase (`PTHR24073:SF839` or
+`SF862`) and an exchange factor for it: BLOC-3 (HPS1 `PTHR12761:SF1` and HPS4 `PTHR14407:SF9`) or the
+nematode GLO-3. It is met in human, *Drosophila*, *C. elegans* and Trichoplax. The worm has no HPS1 or HPS4
+(PMID:30419011); it passes on GLO-3 (Q21045), which with CCZ-1 activates the worm Rab32 GLO-1. GLO-3 has
+no PANTHER classification, so the step is selected by its accession and holds in the worm because UniProt
+names *C. elegans* as its organism; it is the module's only accession step. An accession step can only
+show that the protein's own organism has it, so elsewhere it does not hold by construction: the census
+marks the exchange-factor gaps of the other 20 organisms under `gaps_on_accession_steps`. For those
+gaps the observed part is the absence of BLOC-3 in PANTHER's files; GLO-3 itself was not looked for. Nematostella
+fails on both Rab32/38 and the exchange factor: PANTHER's file has no Rab32/38-subfamily protein for it, and
+an HPS4 but no HPS1. Outside animals the rule's parts are older than the organelles it describes.
+Dictyostelium has AP-3, BLOC-1, a Rab32 and HPS1, and fails only on HPS4. Monosiga has a Rab32 and HPS1 and
+fails on BLOC1S1 and HPS4. The failures outside animals say nothing about lysosome-related organelles there,
+which the rule does not claim to describe. Zero counts can also be a limit of sequence classification: PSI-BLAST
+finds none of the eight BLOC-1 subunits in budding yeast, which has distant homologues of three
+(PMID:21159114). In divergent protists some selectors hold several proteins (eight AP-3 delta and five HPS1
+proteins in *Trichomonas*; four Rab32/38-subfamily proteins in *Trichomonas* and *Paramecium*, three in
+*Entamoeba*); these are subfamily counts, not checked orthologues.
+
+## The mitochondrion-related organelle rule
+
+`mitochondrion_related_organelle_core` takes Eukaryota as its context and needs two matrix chaperones of
+mitochondrial origin: a mitochondrial-type Hsp70 (`PTHR19375:SF184`, or `SF505`/`SF545` for the
+Arabidopsis mitochondrial Hsp70s) and a mitochondrial Cpn60 (`PTHR45633:SF3`, or `SF17` for human HSPD1).
+These are the proteins whose genes first showed that *Giardia*, *Trichomonas* and *Entamoeba* once had
+mitochondria (PMID:9419358, PMID:11880223), and their products are in the mitosome and hydrogenosome
+(PMID:10022906, PMID:22079833). The rule is met in all 24 census organisms, as expected if every one of
+them keeps a mitochondrion or an MRO. That makes it the weakest rule here: it shows the organelle, not
+any function of it, and it has not been tested against a genome with no MRO, since none is in the census.
+Using the mitochondrial subfamilies rather than the whole families matters: PTHR19375 holds 47
+*Trichomonas* proteins, against 3 in `SF184`, and PTHR45633's other subfamilies hold the plastid Cpn60
+subunits. In plastid-bearing lineages the plastid DnaK-type Hsp70 may still fall in `SF184`, so the Hsp70
+step alone does not show a mitochondrion there. The count of 7 `SF184` proteins in *Entamoeba* is a
+subfamily count, not checked orthologues.
+
+## The contractile vacuole module
+
+`contractile_vacuole_complex` is descriptive, not a rule. It needs the V-ATPase (the
+`vacuolar_atpase_acidification` rule) and a Rab11-family GTPase (`PTHR47979:SF33`, or `SF110`/`SF41` for
+human RAB11A and RAB11B), the two parts of the Dictyostelium complex with the clearest evidence
+(PMID:24016530, PMID:11686306). It is met in 21 of the 24 organisms, including human, the fly, the worm and
+both yeasts, none of which has a contractile vacuole. That is the expected result: both parts run
+membrane traffic in every eukaryote, so meeting the module shows that a genome has the parts the complex
+uses, not that it has the organelle. It fails in three organisms: in Arabidopsis and rice, whose RabA proteins sit
+in other subfamilies of PTHR47979, which the module does not select; and in Thalassiosira, which fails the
+V-ATPase rule itself on the V1 G subunit. A rule for the organelle would need a part found only where
+contractile vacuoles are, and none of the organelle's known components is such a part.
+
 ## Expected failures
 
 - **Reduced mitochondria.** *Giardia* and *Entamoeba* (mitosomes) and *Trichomonas* (hydrogenosomes)
-  fail `mitochondrial_protein_import` on 5 to 9 steps and the iron-sulfur rule on 2 to 4. That fits
+  fail `mitochondrial_protein_import` on 6 to 10 steps and the iron-sulfur rule on 2 to 4. That fits
   reduced import machinery. With the MPP selectors fixed the counts no longer include that defect: the
   census finds an MPP beta but no MPP alpha in *Giardia* and *Entamoeba*, and both in *Trichomonas*.
   Other selector defects may still be among these gaps, so the counts are not yet a clean description
-  of what these organelles keep.
-- **Kinetoplastids.** *Trypanosoma* and *Leishmania* fail the import rule on TOM40, TIM23, Tim17 and
-  Tim44. As `coverage.yaml` records, kinetoplastids replace the TIM23/TIM22 pair with a single
+  of what these organelles keep. What they do keep is tested by `mitochondrion_related_organelle_core`, which all
+  three pass (see the section above).
+- **Kinetoplastids.** *Trypanosoma* and *Leishmania* fail the import rule on TOM40, Tim50, TIM23, Tim17
+  and Tim44. As `coverage.yaml` records, kinetoplastids replace the TIM23/TIM22 pair with a single
   Tim17-family translocase, so the rule needs a lineage variant set before it can be read there.
 - **Peroxisomes.** The same three lineages and *Plasmodium* fail `peroxisomal_protein_import` on 8 to 10
   steps.
@@ -177,15 +241,18 @@ pass on their polyphosphate-filled vacuole, which the rule does not distinguish 
   Entamoeba) fails `intraflagellar_transport_core` on all 14 required steps. *Plasmodium* fails on all 14
   as well, although its male gametes are flagellated: the census finds no IFT subunit in it.
 
-## Engine limitation
+## Protein complexes
 
-`module_logic` compiles a protein-complex annoton into one atom from the participant's `gene`,
-`gene_product` or `family` slots, and its `active_units` are not read. A family-keyed oracle therefore
-sees no selector for the complex, and the step can never hold. The census works around this by reading
-the units itself. It also reports, per module, any complex whose units mix family-keyed and gene-keyed
-selectors (`mixed_complex_steps` in the census), because such a complex is evaluated on its family-keyed
-units alone; none of the 15 modules has one. A fix in the engine, compiling a complex into an AND over
-its units, would let any oracle evaluate these steps.
+`module_logic` compiles a protein-complex annoton that lists `active_units` into an AND over one step
+per unit, each grounded through that unit's own selector, so any oracle can evaluate a complex and a
+gap names the missing unit (`bloc1_complex/snapin_unit`, not `bloc1_complex`). Each unit carries its
+own `function`, or the complex's when it has none, so function-keyed oracles still test the step. Before this, the engine
+compiled a complex into a single step with no selector and the census read the units itself; the
+verdicts are the same either way, except that a unit selected by accession is now evaluated, which is
+how the worm's GLO-3 step holds. The Tim50 step that the import rule gained in #6736
+(`PTHR12210:SF3`) fails in chytrid, both kinetoplastids, *Giardia*, *Trichomonas* and *Entamoeba*;
+the chytrid miss is the one not explained by reduced import machinery and is worth checking as a
+selector defect.
 
 ## Full gap list
 
@@ -193,6 +260,7 @@ Every step that fails in at least one organism, with the organisms it fails in (
 
 - `mitochondrial_protein_import`
   - `tim44_tether` (7): Nv, Tb, Lm, Gi, Tp, Dd, Eh
+  - `tim50_presequence_receptor` (6): Bd, Tb, Lm, Gi, Tv, Eh
   - `tim17_subunit` (5): Tb, Lm, Gi, Tv, Eh
   - `tim23_channel` (5): Tb, Lm, Gi, Tv, Eh
   - `sam50_insertase` (4): Nv, Gi, Pt, Eh
@@ -274,18 +342,31 @@ Every step that fails in at least one organism, with the organisms it fails in (
   - `dgat_family` (3): Gi, Tv, Eh
 - `acidocalcisome_polyphosphate_storage`
   - `vtc4_catalytic_subunit` (15): Hs, Dm, Ce, Nv, Ta, Mb, Pp, Gi, Tv, Pt, Ph, At, Os, Dd, Eh
+- `lysosome_related_organelle_biogenesis`
+  - `rab32_38_gef` (20): Nv, Mb, Bd, Cr, Pp, Tb, Lm, Gi, Tv, Pt, Ph, Pf, Tp, At, Os, Sc, Sp, Nc, Dd, Eh
+  - `bloc1s2_unit` (16): Bd, Cr, Pp, Tb, Lm, Gi, Pt, Ph, Pf, Tp, At, Os, Sc, Sp, Nc, Eh
+  - `rab32_38_gtpase` (13): Nv, Bd, Cr, Pp, Tb, Lm, Pf, Tp, At, Os, Sc, Sp, Nc
+  - `snapin_unit` (13): Cr, Tb, Lm, Gi, Tv, Pt, Ph, Pf, Tp, Sc, Sp, Nc, Eh
+  - `bloc1s1_unit` (10): Mb, Tb, Lm, Gi, Pt, Ph, Pf, Tp, Sc, Sp
+  - `ap3_delta_unit` (2): Cr, Gi
 - `phagosome_maturation`
   - `rilp_rab7_effector` (23): Dm, Ce, Nv, Ta, Mb, Bd, Cr, Pp, Tb, Lm, Gi, Tv, Pt, Ph, Pf, Tp, At, Os, Sc, Sp, Nc, Dd, Eh
   - `lamp_proteins` (18): Bd, Cr, Pp, Tb, Lm, Gi, Tv, Pt, Ph, Pf, Tp, At, Os, Sc, Sp, Nc, Dd, Eh
-  - `hops_tether` (14): Cr, Pp, Tb, Lm, Gi, Tv, Pt, Ph, Pf, Tp, At, Os, Dd, Eh
-  - `mon1_ccz1_rab7_gef` (6): Tb, Lm, Gi, Ph, Tp, Sp
+  - `vps39_unit` (14): Cr, Pp, Tb, Lm, Gi, Tv, Pt, Ph, Pf, Tp, At, Os, Dd, Eh
+  - `ccz1_unit` (6): Tb, Lm, Gi, Ph, Tp, Sp
   - `pikfyve_pi35p2` (6): Hs, Ta, Gi, Tp, Os, Eh
   - `rab5_gtpase` (4): Hs, Gi, At, Sp
-  - `v_atpase` (2): Hs, At
+  - `vps41_unit` (4): Gi, Pt, Pf, Eh
+  - `mon1_unit` (2): Gi, Tp
+  - `v0a_unit` (2): Hs, At
   - `rab7_gtpase` (1): Gi
 - `synaptic_vesicle_cycle`
   - `synapsin_vesicle_tether` (20): Ta, Mb, Bd, Cr, Pp, Tb, Lm, Gi, Tv, Pt, Ph, Pf, Tp, At, Os, Sc, Sp, Nc, Dd, Eh
   - `cycle_synaptotagmin` (19): Mb, Bd, Cr, Pp, Tb, Lm, Gi, Tv, Pt, Ph, Pf, Tp, At, Os, Sc, Sp, Nc, Dd, Eh
-  - `cycle_snare_complex` (11): Mb, Pp, Tb, Lm, Gi, Tv, Ph, Pf, Tp, At, Os
   - `cycle_vesicular_transporter` (11): Bd, Tb, Lm, Gi, Tv, Pt, Pf, Sc, Sp, Nc, Eh
+  - `cycle_vamp2` (10): Mb, Pp, Tb, Lm, Gi, Tv, Ph, Pf, At, Os
+  - `cycle_snap25` (7): Mb, Tb, Lm, Gi, Tv, Ph, Tp
   - `cycle_clathrin_coat` (1): Eh
+- `contractile_vacuole_complex`
+  - `cvc_rab11_gtpase` (2): At, Os
+  - `vacuolar_atpase_acidification#v1_g_stator` (1): Tp

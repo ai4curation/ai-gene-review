@@ -116,7 +116,7 @@ def test_init_baseline_refuses_partial_scope_and_existing_file(tmp_path, monkeyp
 
 
 def test_committed_baseline_uses_known_outcomes():
-    """Every committed entry is filed under not_found or unresolved.
+    """Every committed entry is filed under not_found, unresolved or dr_go_only.
 
     The file must exist, but it may be empty: the baseline only shrinks, and it
     reached zero entries when the rule reviews that held all of them were corrected.
@@ -125,7 +125,7 @@ def test_committed_baseline_uses_known_outcomes():
 
     assert quote_check.BASELINE_PATH.exists(), "conf/quote_check_baseline.yaml should exist"
     baseline = load_baseline()
-    assert all(set(v) <= {"not_found", "unresolved"} for v in baseline.values())
+    assert all(set(v) <= {"not_found", "unresolved", "dr_go_only"} for v in baseline.values())
 
 
 def test_main_exit_code(tmp_path: Path):
@@ -138,12 +138,13 @@ def test_main_exit_code(tmp_path: Path):
 
 
 def test_default_scope_covers_every_non_gene_review_kind():
-    """The gate reaches modules, families, GO-CAM reviews, rules and projects."""
+    """The gate reaches shared review kinds, sidecars and shadow issues."""
     rel = {p.relative_to(PROJECT_ROOT).as_posix() for p in default_files()}
-    for prefix in ("modules/", "interpro/panther/", "interpro/pfam/", "gocams/", "rules/", "projects/"):
+    for prefix in ("modules/", "interpro/panther/", "interpro/pfam/", "gocams/", "rules/", "projects/", "issues/"):
         assert any(r.startswith(prefix) for r in rel), prefix
     assert not any(r.endswith("-ai-review.yaml") and r.startswith("genes/") for r in rel)
     assert not any("recapitulation-experiment" in r for r in rel)
+    assert "genes/PSEPK/BenR/BenR-regulatory-evidence.yaml" in rel
 
 
 def test_main_reports_unparseable_yaml_and_fails(tmp_path: Path, capsys):
@@ -197,3 +198,66 @@ def test_init_refuses_when_a_file_is_unparseable(tmp_path, monkeypatch, capsys):
     assert main(["--init-baseline"]) == 1
     assert not baseline.exists()
     assert "Not writing a baseline" in capsys.readouterr().out
+
+
+# --- Quotes of only UniProt DR GO lines (issue #6970) ---
+
+DR_GO_TP53 = "GO:0005783; C:endoplasmic reticulum; IEA:UniProtKB-SubCell"
+
+
+@pytest.mark.parametrize(
+    "text,outcome",
+    [
+        (DR_GO_TP53, Outcome.DR_GO_ONLY),
+        ("DR   GO; GO:0005783; C:endoplasmic reticulum; IEA:UniProtKB-SubCell.", Outcome.DR_GO_ONLY),
+        # family cross-references support membership, which these documents cite them for
+        ("PANTHER; PTHR11447; CELLULAR TUMOR ANTIGEN P53", Outcome.VERIFIED),
+        ("InterPro; IPR011615; p53_DNA-bd.", Outcome.VERIFIED),
+        # curated free text beside a GO line is evidence
+        (f"{GOOD_TP53} ... C:endoplasmic reticulum; IEA:UniProtKB-SubCell", Outcome.VERIFIED),
+    ],
+)
+def test_check_quote_flags_dr_go_only(text, outcome):
+    result = check_quote(Quote("x", TP53, text))
+    assert result.outcome is outcome
+    assert result.blocking is (outcome is Outcome.DR_GO_ONLY)
+
+
+def test_dr_go_only_quote_in_a_non_uniprot_file_is_not_flagged(tmp_path):
+    """The check reads UniProt records only; the same words in notes are just text."""
+    notes = tmp_path / "genes" / "human" / "X" / "X-notes.md"
+    notes.parent.mkdir(parents=True)
+    notes.write_text(f"DR   GO; {DR_GO_TP53}.\n")
+    result = check_quote(Quote("x", "file:human/X/X-notes.md", DR_GO_TP53), project_root=tmp_path)
+    assert result.outcome is Outcome.VERIFIED
+
+
+def test_dr_go_only_failure_can_be_baselined():
+    doc = {"evidence": [{"source_id": TP53, "supporting_text": DR_GO_TP53}]}
+    yaml_file = PROJECT_ROOT / "modules" / "x.yaml"
+    digest = quote_digest(TP53, DR_GO_TP53)
+    [unlisted] = check_document(doc, yaml_file, baseline={})
+    [listed] = check_document(doc, yaml_file, baseline={"modules/x.yaml": {"dr_go_only": {digest}}})
+    [other] = check_document(doc, yaml_file, baseline={"modules/x.yaml": {"not_found": {digest}}})
+    assert unlisted.blocking and not listed.blocking and other.blocking
+
+
+def test_seed_outcome_adds_only_its_outcome_once(tmp_path, monkeypatch):
+    from ai_gene_review.validation import quote_check
+
+    doc = tmp_path / "doc.yaml"
+    doc.write_text(yaml.safe_dump({"evidence": [
+        {"source_id": TP53, "supporting_text": DR_GO_TP53},
+        {"source_id": TP53, "supporting_text": "invented"},
+    ]}))
+    baseline_path = tmp_path / "baseline.yaml"
+    baseline_path.write_text("entries: {}\n")
+    monkeypatch.setattr(quote_check, "BASELINE_PATH", baseline_path)
+    monkeypatch.setattr(quote_check, "default_files", lambda project_root=PROJECT_ROOT: [doc])
+    monkeypatch.setattr(quote_check, "baseline_key", lambda path, project_root=PROJECT_ROOT: "doc.yaml")
+    assert main(["--seed-outcome", "dr_go_only"]) == 0
+    assert load_baseline() == {"doc.yaml": {"dr_go_only": {quote_digest(TP53, DR_GO_TP53)}}}
+    # the invented quote still blocks; the seeded one is a warning
+    assert main([str(doc)]) == 1
+    with pytest.raises(SystemExit):
+        main(["--seed-outcome", "dr_go_only"])

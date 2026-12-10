@@ -10,7 +10,7 @@ from tempfile import TemporaryDirectory
 from typing import TYPE_CHECKING, List, Optional
 
 import typer
-from typing_extensions import Annotated
+from typing_extensions import Annotated, assert_never
 
 if TYPE_CHECKING:
     from ai_gene_review.etl.arba_match import RuleMatch
@@ -42,13 +42,17 @@ from ai_gene_review.validation import (
 from ai_gene_review.validation.goa_validator import GOAValidator
 from ai_gene_review.validation.validator import get_project_root, get_schema_path
 from ai_gene_review.draw import ReviewVisualizer
+from aigr_benchmark.cli import benchmark_app
 from ai_gene_review.litscan.cli import litscan_app
 from ai_gene_review.shadow_issues.cli import shadow_issues_app
+from ai_gene_review.sequence_read.cli import sequence_read_app
 from ai_gene_review.tools.audit_fulltext_flags import audit as audit_flags
 
 app = typer.Typer(help="ai-gene-review: Gene data ETL and review tool.")
 app.add_typer(litscan_app, name="litscan")
+app.add_typer(benchmark_app, name="benchmark")
 app.add_typer(shadow_issues_app, name="shadow-issues")
+app.add_typer(sequence_read_app, name="sequence-read")
 
 
 @app.command()
@@ -3902,6 +3906,71 @@ def compare_module_regulation(
 
 
 @app.command()
+def compare_module_sbml(
+    module_file: Annotated[
+        Path, typer.Argument(help="Curated module YAML (e.g. modules/erk_cascade.yaml)")
+    ],
+    sbml_file: Annotated[
+        Path, typer.Argument(help="SBML kinetic model to read signed edges from")
+    ],
+    mapping: Annotated[
+        Path,
+        typer.Option(
+            "--mapping",
+            "-m",
+            help="Reviewed mapping with modules, external and activity_levels sections",
+        ),
+    ],
+    module_key: Annotated[
+        Optional[str],
+        typer.Option(
+            "--module-key",
+            help="Key under modules: in the mapping (default: module file stem)",
+        ),
+    ] = None,
+    seed: Annotated[
+        int, typer.Option("--seed", help="Seed for the derivative-sign sampling")
+    ] = 0,
+    samples: Annotated[
+        int,
+        typer.Option(
+            "--samples", min=1, help="Sample points per effector for the sign check"
+        ),
+    ] = 64,
+):
+    """Diff a curated module's signed causal graph against an SBML kinetic model.
+
+    Signed edges are read from the model's rate laws (sign of the partial
+    derivative of each rate with respect to each effector, times the reaction's
+    effect on its target's activity) and compared with the module's signed edges
+    through the reviewed mapping. The model is evidence, not truth; nothing is
+    written to the module. Re-run with another --seed or more --samples to check
+    whether an undetermined (?) model sign is robust.
+
+    Example:
+        ai-gene-review compare-module-sbml \\
+            modules/erk_cascade.yaml \\
+            models/kinetic/biomd0000000010/model.xml \\
+            -m models/kinetic/biomd0000000010/mapping_to_modules.yaml
+    """
+    from ai_gene_review.sbml_signed import compare_module_to_sbml, format_comparison
+
+    for path in (module_file, sbml_file, mapping):
+        if not path.exists():
+            typer.echo(f"Error: file not found: {path}", err=True)
+            raise typer.Exit(code=1)
+    comparison = compare_module_to_sbml(
+        module_file,
+        sbml_file,
+        mapping,
+        module_key=module_key,
+        seed=seed,
+        samples=samples,
+    )
+    typer.echo(format_comparison(comparison))
+
+
+@app.command()
 def fetch_descriptions(
     organism: Annotated[
         str, typer.Argument(help="Organism name (e.g., human, yeast)")
@@ -5003,10 +5072,10 @@ def refresh_panther_members(
 
     repo_root = output_dir or Path.cwd()
     from ai_gene_review.etl.panther_families import (
-        PANTHER_PREVIOUS_RELEASE,
         fetch_hmm_classifications,
         hmm_url,
         panther_cache_dir,
+        switch_release,
     )
 
     cache = cache_dir or panther_cache_dir(repo_root)
@@ -5015,11 +5084,12 @@ def refresh_panther_members(
     # During a PANTHER switch, validators read the previous release's names and
     # memberships from this cache without downloading anything; warm it here. Only the
     # default organisms: they are what the validators read, whatever --organism says.
-    if PANTHER_PREVIOUS_RELEASE is not None:
-        fetch_hmm_classifications(cache, url=hmm_url(PANTHER_PREVIOUS_RELEASE))
+    previous = switch_release()  # raises on a misconfigured switch
+    if previous is not None:
+        fetch_hmm_classifications(cache, url=hmm_url(previous))
         for slug in DEFAULT_ORGANISMS:
-            fetch_sequence_classification(slug, cache, release=PANTHER_PREVIOUS_RELEASE)
-        typer.echo(f"cached PANTHER {PANTHER_PREVIOUS_RELEASE} classifications for the switch allowance")
+            fetch_sequence_classification(slug, cache, release=previous)
+        typer.echo(f"cached PANTHER {previous} classifications for the switch allowance")
 
     # Every representative member, grounded or not -- an ungrounded descriptor's
     # members are the ones whose real family most needs resolving -- plus the
@@ -5401,7 +5471,9 @@ def fix_panther_labels(
             "--allow-divergent",
             help="Also rewrite labels that describe a different protein than the "
             "id's official name. Held back by default because that pattern "
-            "usually means the ID is wrong; only pass this after checking.",
+            "usually means the ID is wrong; only pass this after checking. "
+            "During a PANTHER switch it does not apply to ids renamed since the "
+            "previous release: those are remapped, never relabelled.",
         ),
     ] = False,
 ):
@@ -5411,7 +5483,19 @@ def fix_panther_labels(
     verified; the curator's readable description belongs in `preferred_term`.
     Descriptors whose declared family does not contain their representative
     member are deliberately SKIPPED -- relabelling those would hide a wrong
-    family id behind an authoritative-looking name. Fix the id first.
+    family id behind an authoritative-looking name. Fix the id first. So are
+    descriptors none of whose representative members has been looked up yet:
+    their id can be neither confirmed nor disputed until the index is refreshed.
+    A label on an id that no member can ever confirm (PANTHER has no family for
+    its members, or it names none) is rewritten, since no refresh would change
+    that, and listed for a check by hand.
+
+    The guards read cached data (the member index and, during a PANTHER switch,
+    the previous release's names). When that data is missing a guard cannot
+    act, so --apply refuses to run; a dry run reports the same and continues.
+    `just fix-panther-labels` builds the caches first with
+    `just ensure-panther-members`; when calling this command directly, run that
+    recipe yourself.
 
     Example:
         ai-gene-review fix-panther-labels --apply
@@ -5419,10 +5503,21 @@ def fix_panther_labels(
     import yaml
 
     from ai_gene_review.etl.panther_families import (
+        load_member_index_alternates,
+        load_member_index_gaps,
         load_obo_names,
+        MEMBERS_INDEXED,
+        MEMBERS_NO_FAMILY,
+        MEMBERS_NONE,
+        MEMBERS_NOT_LOOKED_UP,
+        DeferralReason,
+        member_corroboration,
+        member_index_path,
+        panther_cache_dir,
+        previous_release_labels,
         rewrite_panther_labels,
+        switch_release,
     )
-    from ai_gene_review.validation.family_residue_validator import previous_release_labels
     from ai_gene_review.validation.module_validator import (
         iter_family_member_uses,
         load_member_index,
@@ -5435,13 +5530,41 @@ def fix_panther_labels(
     # During a PANTHER switch, a label still carrying the previous release's name is
     # held back for remapping rather than relabelled (see rewrite_panther_labels).
     previous = previous_release_labels(repo_root / "interpro" / "panther")
-    previous_names = previous[1] if previous is not None else None
-    from ai_gene_review.etl.panther_families import member_index_path
-
-    from ai_gene_review.etl.panther_families import load_member_index_alternates
-
     member_index = load_member_index(member_index_path(repo_root))
     member_alternates = load_member_index_alternates(member_index_path(repo_root))
+    member_gaps = load_member_index_gaps(member_index_path(repo_root))
+
+    # Without their cached data the guards are silently off: never relabel unguarded.
+    # An empty index refuses outright; a partial one skips, per descriptor, the ids
+    # none of whose members has been looked up (see member_corroboration below).
+    # `just fix-panther-labels` runs ensure-panther-members first, which only warns
+    # when the build fails; calling this command directly runs nothing first.
+    refresh_log = panther_cache_dir(repo_root) / "refresh.log"
+    build_hint = (
+        "`just ensure-panther-members` builds the member index and the switch caches. "
+        "`just fix-panther-labels` runs it first: if it ran and failed, see "
+        f"{refresh_log}; if you called `ai-gene-review fix-panther-labels` directly, "
+        "run it yourself."
+    )
+    unguarded: list[str] = []
+    switch = switch_release()
+    if switch is not None and previous is None:
+        unguarded.append(
+            f"PANTHER {switch} names are not cached, so labels on ids renamed in the "
+            "switch cannot be held back"
+        )
+    if not member_index:
+        unguarded.append(
+            "the PANTHER member index is empty, so descriptors whose representative "
+            "members contradict their family id cannot be skipped"
+        )
+    for reason in unguarded:
+        typer.echo(f"⚠  {reason}.", err=True)
+    if unguarded:
+        typer.echo(build_hint, err=True)
+        if apply:
+            typer.echo("Refusing --apply until they are built.", err=True)
+            raise typer.Exit(1)
     # Same PAINT-corroboration rule the validator applies, so a grounding the
     # validator merely warns about is not treated here as disputed.
     paint_index = load_paint_index(repo_root / "interpro" / "panther")
@@ -5450,27 +5573,87 @@ def fix_panther_labels(
     total = 0
     held_back: list[tuple[Path, str, str, str, bool]] = []
     renamed: list[tuple[Path, str, str, str]] = []
+    not_looked_up: list[tuple[Path, str, str, str, str]] = []
+    uncorroborated_changes: list[tuple[Path, str, str, str, str]] = []
+
+    def also_deferred(reason: DeferralReason) -> str:
+        """Why a withheld label would also have been deferred had its id been confirmed."""
+        if reason == "divergent":
+            return "the label also describes a different protein than the id's name"
+        if reason == "renamed_in_switch":
+            return "the id was also renamed in the PANTHER switch"
+        assert_never(reason)
+
     for path in targets:
         text = path.read_text()
         doc = yaml.safe_load(text)
         skip: set[str] = set()
+        unconfirmed: set[str] = set()
         corroborated: set[str] = set()
+        no_family: set[str] = set()
         for use in iter_family_member_uses(doc):
             errors, _ = validate_family_members(
                 [use], member_index, paint_index, alternates=member_alternates
             )
+            corroboration = member_corroboration(
+                use.representative_accessions, member_index, member_gaps
+            )
             if errors:
                 skip.update(use.declared_family_curies)
-            elif any(a in member_index for a in use.representative_accessions):
+            elif corroboration == MEMBERS_NOT_LOOKED_UP:
+                unconfirmed.update(use.declared_family_curies)
+            elif corroboration == MEMBERS_INDEXED:
                 corroborated.update(use.declared_family_curies)
+            elif corroboration == MEMBERS_NO_FAMILY:
+                no_family.update(use.declared_family_curies)
+            elif corroboration == MEMBERS_NONE:
+                pass  # never yielded: iter_family_member_uses requires members
+            else:
+                assert_never(corroboration)
+        previous_names = None if previous is None else previous.labels
         new_text, changes, deferred = rewrite_panther_labels(
-            text, names, skip, allow_divergent=allow_divergent, previous_names=previous_names
+            text,
+            names,
+            skip | unconfirmed,
+            allow_divergent=allow_divergent,
+            previous_names=previous_names,
         )
+        if unconfirmed - skip:
+            # Report every label the skip withheld, including those the rewrite would
+            # also have deferred: a skipped id is never deferred, so it would otherwise
+            # be listed nowhere.
+            _, would_change, would_defer = rewrite_panther_labels(
+                text, names, skip, allow_divergent=allow_divergent, previous_names=previous_names
+            )
+            withheld = unconfirmed - skip
+            not_looked_up.extend(
+                (path, curie, old, new, "") for curie, old, new in would_change if curie in withheld
+            )
+            not_looked_up.extend(
+                (path, item.curie, item.old, item.new, also_deferred(item.reason))
+                for item in would_defer
+                if item.curie in withheld
+            )
+        # Relabelled although no member corroborates the id: PANTHER has no family for
+        # any of its members, or it names no UniProtKB member at all. No refresh will
+        # change either, so the label is rewritten; it is listed because the risk the
+        # skip guards against (a wrong id behind an official name) is the same.
+        for curie, old, new in changes:
+            if curie in corroborated:
+                continue
+            why = (
+                "PANTHER has no family for any representative member"
+                if curie in no_family
+                else "no UniProtKB representative member names the id"
+            )
+            uncorroborated_changes.append((path, curie, old, new, why))
         for item in deferred:
             if item.reason == "renamed_in_switch":
                 renamed.append((path, item.curie, item.old, item.new))
-            else:
+            elif item.reason == "divergent":
                 held_back.append((path, item.curie, item.old, item.new, item.curie in corroborated))
+            else:
+                assert_never(item.reason)
         if not changes:
             continue
         total += len(changes)
@@ -5485,11 +5668,35 @@ def fix_panther_labels(
     if renamed and previous is not None:
         typer.echo(
             f"\n⚠  {len(renamed)} label(s) NOT rewritten: they are on ids whose name "
-            f"changed since PANTHER {previous[0]}, so the id may now "
-            "name something else. Remap them from `just panther-release-diff`."
+            f"changed since PANTHER {previous.release}, so the id may now "
+            "name something else. Remap them from `just panther-release-diff`; "
+            "--allow-divergent does not apply to these."
         )
         for path, curie, old, new in renamed:
             typer.echo(f"  {path.name}: {curie}  {old!r} -> now {new!r}")
+
+    if not_looked_up:
+        typer.echo(
+            f"\n⚠  {len(not_looked_up)} label(s) NOT rewritten: no representative "
+            "member of the id has been looked up in the member index yet, so the id "
+            f"can be neither confirmed nor disputed. {build_hint} --allow-divergent "
+            "does not override this skip."
+        )
+        for path, curie, old, new, note in not_looked_up:
+            typer.echo(f"  {path.name}: {curie}  {old!r} -> {new!r}")
+            if note:
+                typer.echo(f"      ({note}; check the id once its members are looked up)")
+
+    if uncorroborated_changes:
+        verb = "rewritten" if apply else "to be rewritten"
+        typer.echo(
+            f"\nℹ  {len(uncorroborated_changes)} label(s) {verb} without member "
+            "corroboration: no representative member can confirm the id itself, and no "
+            "refresh will change that. Check these ids by hand."
+        )
+        for path, curie, old, new, why in uncorroborated_changes:
+            typer.echo(f"  {path.name}: {curie}  {old!r} -> {new!r}")
+            typer.echo(f"      ({why})")
 
     if held_back:
         typer.echo(
@@ -5786,6 +5993,144 @@ def panther_report_stats(
         "| cited accessions resolved to a PANTHER family | "
         f"{len(index):,} / {collected:,} |"
     )
+
+
+@app.command("export-annotation-review-sheet")
+def export_annotation_review_sheet(
+    paths: Annotated[
+        Optional[List[str]],
+        typer.Argument(
+            help="Review YAMLs, gene folders, organism folders or globs "
+            "(paths may also be relative to genes/, e.g. human/CCM2)."
+        ),
+    ] = None,
+    output: Annotated[
+        Path,
+        typer.Option(
+            "--output", "-o", help="Output path prefix (no suffix); writes PREFIX.tsv/.csv."
+        ),
+    ] = Path("reports/annotation-review-sheet"),
+    project: Annotated[
+        Optional[Path],
+        typer.Option(help="Project page whose frontmatter genes/species select reviews."),
+    ] = None,
+    list_file: Annotated[
+        Optional[Path],
+        typer.Option(help="File with one review path, glob or organism/GENE per line."),
+    ] = None,
+    action: Annotated[
+        Optional[List[str]],
+        typer.Option(
+            help="Review actions to include (repeatable). Default: REMOVE, MODIFY, "
+            "MARK_AS_OVER_ANNOTATED. NEW rows go to a separate PREFIX-new file."
+        ),
+    ] = None,
+    assigned_by: Annotated[
+        Optional[List[str]],
+        typer.Option(help="Only rows whose GOA assigned_by is one of these groups."),
+    ] = None,
+    term: Annotated[
+        Optional[List[str]],
+        typer.Option(help="Only annotations to these GO terms (repeatable)."),
+    ] = None,
+    descendants: Annotated[
+        bool,
+        typer.Option(help="With --term, also include is_a/part_of descendants (uses oaklib GO)."),
+    ] = False,
+    exclude_term: Annotated[
+        Optional[List[str]],
+        typer.Option(help="Drop annotations to these exact GO terms (repeatable)."),
+    ] = None,
+    include_protein_binding: Annotated[
+        bool,
+        typer.Option(
+            help="Keep bare GO:0005515 protein binding rows (left out by default: "
+            "their REMOVEs follow a blanket policy and are most of the rows). "
+            "A --term filter replaces this default."
+        ),
+    ] = False,
+    evidence: Annotated[
+        Optional[List[str]],
+        typer.Option(help="Only these GO evidence codes (repeatable)."),
+    ] = None,
+    exclude_evidence: Annotated[
+        Optional[List[str]],
+        typer.Option(help="Drop these GO evidence codes, e.g. IEA (repeatable)."),
+    ] = None,
+    taxon: Annotated[
+        Optional[List[str]],
+        typer.Option(help="Only reviews for these taxa, as NCBITaxon:nnnn (repeatable)."),
+    ] = None,
+    fmt: Annotated[
+        Optional[List[str]],
+        typer.Option("--format", help="Output formats: tsv, csv (default both)."),
+    ] = None,
+    split_by_group: Annotated[
+        bool,
+        typer.Option(help="Also write one PREFIX-<assigned_by> file per group."),
+    ] = False,
+    genes_dir: Annotated[Path, typer.Option(help="Root of the gene review folders.")] = Path(
+        "genes"
+    ),
+):
+    """Export review actions as rows of GO's annotation-review ticket sheet.
+
+    The first 17 columns follow the go-annotation "Review annotations to GOID"
+    template; aigr_* columns carry the rationale. See docs/annotation_review_sheet.md.
+    """
+    from ai_gene_review.export.annotation_review_sheet import (
+        DEFAULT_ACTIONS,
+        FORMATS,
+        PROTEIN_BINDING,
+        collect_rows,
+        descendant_filter,
+        resolve_reviews,
+        write_sheets,
+    )
+
+    if not paths and not project and not list_file:
+        raise typer.BadParameter("give review paths, --project or --list-file")
+    formats = fmt or list(FORMATS)
+    unknown = [f for f in formats if f not in FORMATS]
+    if unknown:
+        raise typer.BadParameter(f"--format must be one of {sorted(FORMATS)}: {unknown}")
+    try:
+        reviews, missing = resolve_reviews(paths or [], project, list_file, genes_dir)
+    except FileNotFoundError as err:  # a mistyped gene or path is a usage error
+        raise typer.BadParameter(str(err)) from err
+    if missing:
+        typer.echo(f"project genes with no review yet (skipped): {', '.join(missing)}")
+    outside = [p for p in reviews if not p.resolve().is_relative_to(genes_dir.resolve())]
+    if outside:
+        raise typer.BadParameter(
+            f"reviews outside --genes-dir {genes_dir}: {', '.join(map(str, outside))}"
+        )
+    included = None
+    if term:
+        included = descendant_filter(term) if descendants else set(term).__contains__
+    excluded = set(exclude_term or [])
+    if not include_protein_binding and not term:
+        excluded.add(PROTEIN_BINDING)
+
+    def term_filter(term_id: str) -> bool:
+        return term_id not in excluded and (included is None or included(term_id))
+    rows = collect_rows(
+        reviews,
+        genes_dir,
+        actions=action or DEFAULT_ACTIONS,
+        term_filter=term_filter,
+        evidence=evidence,
+        exclude_evidence=exclude_evidence,
+        assigned_by=assigned_by,
+        taxa=taxon,
+    )
+    written = write_sheets(rows, output, formats, split_by_group)
+    typer.echo(
+        f"{len(reviews)} reviews -> {len(rows.existing)} existing-annotation rows, "
+        f"{len(rows.new)} NEW rows"
+    )
+    for path in written:
+        typer.echo(f"  wrote {path}")
 
 
 def main():

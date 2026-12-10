@@ -50,6 +50,7 @@ from ai_gene_review.validation.ec_class_consistency import (
 from ai_gene_review.validation.protein_binding_policy import (
     check_protein_binding_policy,
 )
+from ai_gene_review.validation.cytoplasm_policy import check_cytoplasm_policy
 from ai_gene_review.validation.validation_report import (
     ValidationReport,
     ValidationSeverity,
@@ -64,6 +65,12 @@ from ai_gene_review.validation.uniprot_quote_source import (
     validate_uniprot_quote_sources,
 )
 from ai_gene_review.validation.goa_support import validate_goa_support
+from ai_gene_review.validation.lrv_upgrade_baseline import baseline_note, baselined_cause
+from ai_gene_review.validation.tree_evidence import check_tree_evidence
+from ai_gene_review.validation.obsolete_authored_terms import (
+    build_label_lookup,
+    check_obsolete_authored_terms,
+)
 from ai_gene_review.validation.source_statement_defects import validate_statement_defects
 from ai_gene_review.mod_providers import is_mod_description_file
 from ai_gene_review.taxon import is_ncbitaxon_curie
@@ -252,6 +259,12 @@ def validate_reference_finding_supporting_text(
                 suggestion = (
                     "Replace the quote with an exact substring from the cached publication"
                 )
+            # A failure listed in the linkml-reference-validator 0.9 upgrade baseline
+            # is a warning for its grace period; the baseline only shrinks.
+            cause = baselined_cause(path, reference_id, supporting_text)
+            if cause is not None:
+                severity = ValidationSeverity.WARNING
+                message += baseline_note(cause)
             report.add_issue(
                 severity,
                 f"{prefix} for {reference_id}: {message}",
@@ -416,7 +429,7 @@ def validate_gene_review(
         # validation is off (validate-all's best-practices pass): the external
         # validator skips file: and Reactome: quotes entirely.
         validate_local_source_quotes(data, report, yaml_file_path)
-        validate_uniprot_quote_sources(data, report)
+        validate_uniprot_quote_sources(data, report, yaml_file=yaml_file_path)
         validate_record_sections(data, report)
         validate_goa_support(data, report, yaml_file_path)
         validate_statement_defects(data, report)
@@ -509,8 +522,26 @@ def check_best_practices_rules(
     validate_alternative_records(data, report)
     validate_gene_model_issues(data, report)
     check_protein_binding_policy(data, report)
+    # Eukaryotic GO:0005737 is never a core location (projects/CYTOPLASM.md). The
+    # domain comes from the UniProt record beside the review; with the ontology, the
+    # advice names any asserted location that makes the row TOO_GENERAL.
+    check_cytoplasm_policy(
+        data,
+        report,
+        Path(yaml_file) if yaml_file is not None else None,
+        ancestors=go_ancestors() if check_ontology else None,
+    )
     check_nd_policy(data, report, yaml_file)
+    check_tree_evidence(data, report, Path(yaml_file) if yaml_file is not None else None)
     check_ontology_change_policy(data, report)
+    # Author-supplied GO ids are checked for obsoletion here because neither the
+    # (deliberately absent) existing-annotation id check nor the core_functions
+    # dynamic enums reach it: an obsoleted term is still branch-reachable.
+    check_obsolete_authored_terms(
+        data,
+        report,
+        build_label_lookup(get_project_root(), use_ontology=check_ontology),
+    )
     check_decomposition(
         data,
         report,
@@ -732,6 +763,12 @@ def check_best_practices_rules(
                         action = review["action"]
                         # Skip PENDING actions in consistency check
                         if action == "PENDING":
+                            continue
+                        # A NOT row asserts the opposite claim to the positive
+                        # rows on the same term, so its action is not expected
+                        # to match theirs (accepting a function and removing
+                        # its contradicting negation is consistent).
+                        if annotation.get("negated"):
                             continue
                         evidence_code = annotation.get("evidence_type", "unknown")
 
