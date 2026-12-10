@@ -39,7 +39,7 @@ TFMS release from the glucan/chitin matrix and LC-MS/MS.
 
 ## Structural constituent comparator
 
-A 2026-12-10 QuickGO comparator check from the PGA13 review confirmed that
-GO:0005199 is not restricted to hydrophobins: it is used for fungal structural
-wall proteins including Saccharomyces CWP1, CWP2 and TIP1 and Candida
-PIR/CIS/CSP proteins.
+A 2026-12-10 QuickGO comparator check for GO:0005199 confirmed that the term is
+not restricted to hydrophobins: it is used for fungal structural wall proteins
+including Saccharomyces CWP1, CWP2 and TIP1 and Candida PIR/CIS/CSP proteins,
+while a local corpus search found hydrophobin positives in EMENI rodA/dewA.
