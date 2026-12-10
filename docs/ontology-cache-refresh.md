@@ -28,13 +28,26 @@ No validation gate is weakened by installing this job.
 
 Successful refreshes retain unrelated cache files and labels not used by the
 selected corpus; those retained entries are **not** claimed freshly checked.
-Online validation explicitly uses LTV's `--saturate-enum-caches` to materialize
-full closures, including members absent from the selected corpus. Fresh completion
-markers travel with their CSVs; an incomplete replacement cannot be applied.
+Online validation uses LTV's strict binding and dynamic-enum plugins, materializing
+full closures for encountered enums except `NCBITaxonEnum`. GO closures therefore
+still include members absent from the selected corpus. Fresh completion markers
+travel with their CSVs; an incomplete full-closure replacement cannot be applied.
+
+Taxonomy is deliberately progressive: each submitted taxon is checked through its
+label and ancestry, without enumerating descendants of the NCBI taxonomy root.
+These checks start from the empty staging cache, so retained positive memberships
+cannot hide an invalid submitted taxon. Offline replay checks only that fresh cache.
+The candidate then merges rechecked taxonomy memberships with unrelated retained
+positives and removes any old completion marker on that refreshed taxonomy file.
+Reports distinguish `rechecked` memberships from `retained_unchecked` entries;
+the latter are preserved, not certified current. A taxonomy cache is never marked
+complete by refresh. Only the canonical unrestricted `NCBITaxonEnum` definition
+receives this policy; a changed definition fails closed pending explicit review.
+
 By default **any membership removal blocks application**. Inspect the per-enum
 before/after counts and ontology changes, then explicitly authorize a bounded
 number with `--max-enum-removals N` if justified. This is a removal budget, not
-permission to use incomplete closures or ignore validation failures.
+permission to use incomplete full closures or ignore validation failures.
 The allowance is an aggregate across refreshed enums: inspect each enum's removed
 count before choosing it. The first production run needs human inspection: it may
 add completion markers to existing closures, and obsolete memberships will block
