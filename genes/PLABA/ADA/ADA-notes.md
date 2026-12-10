@@ -15,10 +15,14 @@
   recombinant enzyme with adenosine and MTA. Both molecular functions are core:
   GO:0004000 adenosine deaminase activity and GO:0090614
   5'-methylthioadenosine deaminase activity.
-- The PANTHER/TreeGrafter rows for GO:0004000, GO:0006154, GO:0043103,
+- The PANTHER/TreeGrafter rows for GO:0004000, GO:0006154,
   GO:0046103 and GO:0005829 are biologically compatible with a soluble
   Plasmodium ADA and agree with the existing PTHR11409 family review where that
   review covers the root PAINT calls.
+- The GO:0043103 hypoxanthine salvage TreeGrafter row is biologically adjacent
+  to Plasmodium ADA but must not be retained because the term is obsolete. The
+  row was marked over-annotated, while GO:0009168 carries the current upstream
+  purine-salvage process claim.
 - GO:0009897 external side of plasma membrane and GO:0060169 negative
   regulation of adenosine receptor signaling pathway look like spillover from
   human ecto-ADA/CD26 biology. P. berghei ADA has no signal peptide or membrane
