@@ -18,5 +18,5 @@
 
 - Accepted GO:0003735 structural constituent of ribosome and GO:0022625 cytosolic large ribosomal subunit for both the PAINT and electronic rows.
 - Kept the broad TreeGrafter GO:0003723 RNA binding row as non-core: it is compatible with an rRNA-associated ribosomal protein but not as informative as structural constituent of ribosome.
-- Kept the broad ARBA/SubCell GO:0005737 cytoplasm row as non-core because cytoplasm is true for a cytosolic ribosomal protein but not a core cellular location for a protein-containing complex member.
-- Marked InterPro2GO GO:0005840 ribosome and GO:0006412 translation as too general in the context of the accepted cytosolic large ribosomal subunit and cytoplasmic translation rows.
+- Marked the broad ARBA/SubCell GO:0005737 cytoplasm row as too general because the accepted GO:0022625 cytosolic large ribosomal subunit term is under cytosol and cytoplasm in GO.
+- Modified InterPro2GO GO:0005840 ribosome and GO:0006412 translation to the accepted cytosolic large ribosomal subunit and cytoplasmic translation terms.
