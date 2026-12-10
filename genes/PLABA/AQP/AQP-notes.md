@@ -24,6 +24,9 @@
   transport to Plasmodium AQPs; `just paint-losses PLABA AQP` did not find an
   IRD or IKR loss on the local PbAQP lineage, although `A0A509APT1` was not a
   leaf in the local tree and therefore no exact-leaf loss check was possible.
+- PbAQP has non-canonical NLA and NPS motifs at the two canonical NPA pore
+  positions, matching its directly measured aquaglyceroporin permeability for
+  both water and glycerol.
 - Candidate PAINT follow-up: add `A0A509APT1` as a P. berghei leaf in the
   PTHR43829:SF9 Plasmodium/protist aquaglyceroporin branch, and check whether
   the vertebrate-seeded, locally unresolved `PTN000441001` urea transporter
