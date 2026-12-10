@@ -70,9 +70,8 @@ Kinase activity confirmed with casein as exogenous substrate [PMID:8321244 "An a
 ## 2026-12-10: small-GTPase BP cleanup
 
 - Replaced the experimental `GO:0035025 positive regulation of Rho protein
-  signal transduction` row with `GO:0110083 positive regulation of protein
-  localization to cell division site involved in mitotic actomyosin contractile
-  ring assembly` under the project option-C policy. PMID:16763112 supports Cdc5
-  control of Rho1-GEF targeting and activation at the bud neck, and the retained
-  SGD cytokinesis row captures the concrete downstream process without the
-  family-level Rho BP bucket.
+  signal transduction` row with `GO:0032467 positive regulation of cytokinesis`
+  under the project-local go-ontology 20864 option-C cleanup. PMID:16763112
+  supports Cdc5 control of local Rho1-GEF activation at the bud neck to promote
+  cytokinesis, while the retained `GO:0110083` SGD row captures the paired Rho1-GEF
+  targeting statement without keeping the family-level Rho BP bucket.

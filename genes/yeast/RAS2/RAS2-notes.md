@@ -58,7 +58,7 @@ recorded in `suggested_questions`.
 ## 2026-12-10: small-GTPase BP cleanup
 
 - Replaced the PAINT-inherited `GO:0007265 Ras protein signal transduction` row
-  with `GO:0141156 cAMP/PKA signal transduction` under the project option-C
-  policy. The PTN008393310 node still supports a Ras2-mediated signaling switch,
-  but the concrete yeast output is adenylate-cyclase/cAMP/PKA signaling rather
-  than a family-level Ras BP bucket.
+  with `GO:0141156 cAMP/PKA signal transduction` under the project-local
+  go-ontology 20864 option-C cleanup. The PTN008393310 node still supports a
+  Ras-mediated signaling switch, but the concrete yeast output is
+  adenylate-cyclase/cAMP/PKA signaling rather than a family-level Ras BP bucket.
