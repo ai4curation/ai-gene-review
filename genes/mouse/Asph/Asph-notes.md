@@ -24,3 +24,5 @@
   - `GO:0005886` (`plasma membrane`; `IEA`, `ISO` — propagated cortical ER-PM junction conflation from `PMID:21062895`), `GO:0031647` (`regulation of protein stability`; `IDA` `PMID:22123818` — misannotation of reversible `CASQ2` macromolecular depolymerization `GO:1901879`), `GO:0045862` (`positive regulation of proteolysis`; `IEA`, `ISO` — propagated from unvalidated human `PMID:18387192` screen), and `GO:0005515` (`protein binding`; `IPI` `PMID:22123818`) per `protein_binding_policy`.
 - **`NEW` (non-redundant)**:
   - `GO:0036140` (`[protein]-asparagine 3-dioxygenase activity`; `ISS` from `UniProtKB:Q12797`, `PMID:31659163` on `Q8BSY0-1`), `GO:0005506` (`iron ion binding`; `ISS` from `UniProtKB:Q12797`, `PMID:31659163` on `Q8BSY0-1`).
+- **Upstream GOA curation note**:
+  - Mouse GOA omits `GO:0036140` and `GO:0005506` on `Q8BSY0` and carries un-isoform-qualified rows mixing catalytic `Q8BSY0-1` with non-catalytic junctin (`Q8BSY0-2`) and humbug (`Q8BSY0-3`).

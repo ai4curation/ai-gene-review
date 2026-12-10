@@ -17,9 +17,10 @@
 - **`ACCEPT` (core)**:
   - `GO:0062101` (`peptidyl-aspartic acid 3-dioxygenase activity`; `EXP`, `IBA`, `IDA`, `IEA`): directly purified and assayed on bovine liver and recombinant bovine ASPH (`PMID:1856229`, `PMID:1378441`, `PMID:8672427`).
   - `GO:0005789` (`endoplasmic reticulum membrane`; `IEA`): single-pass type II ER transmembrane anchor (`57..77`, `PMID:1378441`).
-  - `GO:0005788` (`endoplasmic reticulum lumen`; `TAS` `Reactome:R-BTA-9631356`): catalytic TPR + DSBH domains (`78..754`) project into and act within the ER lumen (and undergo partial luminal proteolysis to soluble 56/52-kDa luminal forms, `PMID:1856229`).
-  - `GO:0005783` (`endoplasmic reticulum`; `IBA`, `IEA`): root organelle kept alongside `GO:0005789` and `GO:0005788` per `projects/ORGANELLES.md`.
+  - `GO:0005783` (`endoplasmic reticulum`; `IBA`, `IEA`): root organelle kept alongside `GO:0005789` per `projects/ORGANELLES.md`.
   - `GO:0051480` (`regulation of cytosolic calcium ion concentration`; `IBA` `GO_REF:0000033`): conserved mammalian `SF33` locus architecture including the luminal `109-DADGDGDFDVDDAK-122` EF-hand-like Ca2+-sensing motif.
+- **`KEEP_AS_NON_CORE`**:
+  - `GO:0005788` (`endoplasmic reticulum lumen`; `TAS` `Reactome:R-BTA-9631356`): soluble 56/52-kDa N-terminally cleaved luminal catalytic fragments recovered from bovine liver microsomes (`PMID:1856229`, `PMID:1378441`), whereas full-length 754-aa ASPH is anchored in `GO:0005789`.
 - **`TOO_GENERAL`**:
   - `GO:0016020` (`membrane`; `IEA`): true of the type II transmembrane enzyme, but uninformative given `GO:0005789`.
 - **`NEW` (non-redundant)**:

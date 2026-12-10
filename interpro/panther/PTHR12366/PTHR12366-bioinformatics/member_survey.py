@@ -1,26 +1,35 @@
 #!/usr/bin/env python3
-"""Reproducible domain-architecture, active-site, and Ca2+-motif survey of PANTHER PTHR12366.
+"""Reproducible domain-architecture, active-site, Ca2+-motif, and teleost-paralog survey of PANTHER PTHR12366.
 
 Surveys all 32 PANTHER 19.0 reference-proteome tree leaves of `PANTHER:PTHR12366`
 (*ASPARTYL/ASPARAGINYL BETA-HYDROXYLASE*, encompassing all 3 reviewed Swiss-Prot
 entries in `PTHR12366-entries.csv`) across subfamilies `PTHR12366:SF33`,
-`PTHR12366:SF32`, and `PTHR12366:SF29`.
+`PTHR12366:SF32`, and `PTHR12366:SF29`, plus a dedicated teleost paralog audit
+(`teleost_paralog_audit.tsv`) covering all 14 *Danio rerio* `PTHR12366` UniProtKB
+entries across Chromosome 2 (`asph`, `ZFIN:ZDB-GENE-031112-5`, `SF32`) and
+Chromosome 7 (`unm_hu7910`, `ZFIN:ZDB-GENE-120727-22`, `SF33`, omitted from the
+PANTHER 19.0 reference-proteome tree) alongside *Oryzias latipes* `H2LDM2` (`SF33`)
+and `A0A3B3H6K5` (`SF32`).
 
 Reads cached `genes/*/*/*-uniprot.txt` and `.cache/uniprot_txt/*.txt` records first,
 falling back to UniProtKB REST `.txt` retrieval when run outside a populated cache,
-and writes `member_architectures.tsv` quantifying:
+and writes `member_architectures.tsv` and `teleost_paralog_audit.tsv` quantifying:
 1. Domain architecture: N-terminal cytoplasmic tail + single-pass type II ER
    transmembrane helix (`FT TRANSMEM`), luminal tetratricopeptide-repeat (`TPR`)
    substrate-recognition domain, and C-terminal `IPR007803` (`Asp_Arg_Hydrox`)
    double-stranded beta-helix dioxygenase domain;
-2. Exact 1-based conservation of the atypical two-histidine Fe(II)-coordinating
-   dyad (`His679`, `His725`, with `Gly681` at the canonical `HxD/E` position and
-   second-sphere `Asp721` hydrogen-bonding the Fe-ligating water `W1`) and
-   2-oxoglutarate / substrate-coordinating pocket (`Ser668`, `Arg688`, `His690`,
-   `Arg735`) anchored to human `ASPH` (`UniProtKB:Q12797`, `SV=3`, 758 aa);
-3. Vertebrate-specific conservation of the luminal EF-hand-like acidic Ca2+-binding
-   motif (`91-DADGDGDFDVDDAK-104` in `Q12797`, shared by full-length ASPH, junctate,
-   and humbug) across `SF33` and `SF32` versus complete absence in invertebrate/diatom `SF29`.
+2. Unfiltered full-sequence Smith-Waterman alignment (`BLOSUM62`, gap open `-10.0`,
+   extend `-0.5`) of human `ASPH` oxygenase domain (`UniProtKB:Q12797`, `SV=3`,
+   residues `560..758`) against the **entire full-length sequence** of every member
+   (no `IPR007803` gate and no C-terminal window truncation), reporting both the
+   raw `oxygenase_alignment_score` and 1-based mapped coordinates of the atypical
+   two-histidine Fe(II)-coordinating dyad (`His679`, `His725`, `Gly681`, `Asp721`)
+   and 2-oxoglutarate/substrate pocket (`Ser668`, `Arg688`, `His690`, `Arg735`);
+3. Full-length ungapped motif scan across **every residue (`1..len(seq)`, up to
+   1,451 aa)** for the vertebrate luminal EF-hand-like acidic Ca2+-binding motif
+   (`91-DADGDGDFDVDDAK-104` in `Q12797`);
+4. Locus-level verification of teleost `SF32` vs `SF33` retention across *Danio rerio*
+   and *Oryzias latipes*.
 """
 
 from __future__ import annotations
@@ -75,6 +84,30 @@ PTHR12366_MEMBERS: list[tuple[str, str, str, str]] = [
     ("B8C852", "PTN000961845", "PTHR12366:SF29", "Thalassiosira pseudonana"),
 ]
 
+# Complete Danio rerio (UP000000437, 14 PTHR12366 entries across two chromosomes)
+# and Oryzias latipes (UP000001038, 2 PTHR12366 entries) paralog audit set
+TELEOST_PARALOG_ENTRIES: list[tuple[str, str]] = [
+    # Danio rerio ZDB-GENE-120727-22 (unm_hu7910, Chromosome 7, PTHR12366:SF33 — omitted from PANTHER 19.0 tree)
+    ("A0A2R8QJF6", "omitted_from_panther19_tree"),
+    ("A0AC58G151", "omitted_from_panther19_tree"),
+    ("A0AC58G174", "omitted_from_panther19_tree"),
+    # Danio rerio ZDB-GENE-031112-5 (asph, Chromosome 2, PTHR12366:SF32 — PTN000271245 = A0A8M2BAF4)
+    ("A0A8M2BAF4", "PTN000271245"),
+    ("A0A8M2BAT0", "additional_isoform_of_ZDB-GENE-031112-5"),
+    ("B0S5J7", "additional_isoform_of_ZDB-GENE-031112-5"),
+    ("A0AC58GF50", "additional_isoform_of_ZDB-GENE-031112-5"),
+    ("A0A8M2BAF1", "additional_isoform_of_ZDB-GENE-031112-5"),
+    ("A0AC58GF75", "additional_isoform_of_ZDB-GENE-031112-5"),
+    ("A0AB32TW51", "additional_isoform_of_ZDB-GENE-031112-5"),
+    ("A0A8M2BAJ6", "additional_isoform_of_ZDB-GENE-031112-5"),
+    ("A0AC58GF97", "additional_isoform_of_ZDB-GENE-031112-5"),
+    ("A0AC58GF77", "additional_isoform_of_ZDB-GENE-031112-5"),
+    ("A0AC58GF81", "additional_isoform_of_ZDB-GENE-031112-5"),
+    # Oryzias latipes reference-proteome paralog pair
+    ("H2LDM2", "PTN002644240"),
+    ("A0A3B3H6K5", "PTN007571019"),
+]
+
 LOCAL_UNIPROT: dict[str, Path] = {
     "Q12797": ROOT / "genes/human/ASPH/ASPH-uniprot.txt",
     "Q28056": ROOT / "genes/BOVIN/ASPH/ASPH-uniprot.txt",
@@ -87,6 +120,7 @@ LOCAL_UNIPROT: dict[str, Path] = {
 # Human Q12797 (SV=3, 758 aa) C-terminal oxygenase domain (560..758) active-site coordinates
 ANCHOR_CATALYTIC_POSITIONS: list[int] = [668, 679, 681, 688, 690, 721, 725, 735]
 HUMAN_CA_MOTIF = "DADGDGDFDVDDAK"  # Q12797 residues 91..104
+OXYGENASE_SCORE_THRESHOLD = 140.0
 
 
 def load_entries_csv_set() -> set[str]:
@@ -100,7 +134,8 @@ def load_entries_csv_set() -> set[str]:
 def fetch_uniprot_txt(acc: str) -> str | None:
     if acc in LOCAL_UNIPROT and LOCAL_UNIPROT[acc].exists():
         return LOCAL_UNIPROT[acc].read_text()
-    cache_txt = ROOT / ".cache/uniprot_txt" / f"{acc}.txt"
+    cache_dir = ROOT / ".cache/uniprot_txt"
+    cache_txt = cache_dir / f"{acc}.txt"
     if cache_txt.exists():
         txt = cache_txt.read_text()
         return txt if txt.startswith("ID   ") else None
@@ -109,7 +144,11 @@ def fetch_uniprot_txt(acc: str) -> str | None:
     try:
         with urllib.request.urlopen(req, timeout=20) as resp:
             txt = resp.read().decode("utf-8")
-            return txt if txt.startswith("ID   ") else None
+            if txt.startswith("ID   "):
+                cache_dir.mkdir(parents=True, exist_ok=True)
+                cache_txt.write_text(txt)
+                return txt
+            return None
     except urllib.error.HTTPError as exc:
         if exc.code in (400, 404, 410):
             return None
@@ -121,7 +160,13 @@ def parse_uniprot_txt(txt: str) -> dict[str, object]:
     reviewed = False
     sv = 1
     gene = ""
+    gene_source = ""
     organism = ""
+    zfin_id = ""
+    gene_id = ""
+    ensembl_gene = ""
+    chromosome = ""
+    panther_sfs: list[str] = []
     interpro: list[str] = []
     transmem: list[str] = []
     domains: list[str] = []
@@ -136,16 +181,41 @@ def parse_uniprot_txt(txt: str) -> dict[str, object]:
             m = re.search(r"sequence version\s+(\d+)", line)
             if m:
                 sv = int(m.group(1))
-        elif line.startswith("GN   ") and not gene:
-            for key in ("Name=", "ORFNames=", "OrderedLocusNames="):
-                if key in line:
-                    part = line.split(key, 1)[1]
-                    gene = re.split(r"[;{ ]", part)[0].strip()
-                    if gene:
-                        break
+        elif line.startswith("GN   "):
+            if not gene:
+                for key in ("Name=", "ORFNames=", "OrderedLocusNames="):
+                    if key in line:
+                        part = line.split(key, 1)[1]
+                        gene = re.split(r"[;{ ]", part)[0].strip()
+                        if gene:
+                            break
+            if "{ECO:" in line and not gene_source:
+                m = re.search(r"\{([^}]+)\}", line)
+                if m:
+                    gene_source = m.group(1)
         elif line.startswith("OS   ") and not organism:
             organism = line[5:].strip().rstrip(".")
             organism = re.sub(r"\s*\([^)]*\)\s*$", "", organism)
+        elif line.startswith("DR   ZFIN;") and not zfin_id:
+            parts = [p.strip().rstrip(".") for p in line[5:].split(";")]
+            if len(parts) >= 2:
+                zfin_id = parts[1]
+        elif line.startswith("DR   GeneID;") and not gene_id:
+            parts = [p.strip().rstrip(".") for p in line[5:].split(";")]
+            if len(parts) >= 2:
+                gene_id = parts[1]
+        elif line.startswith("DR   Ensembl;") and not ensembl_gene:
+            parts = [p.strip().rstrip(".") for p in line[5:].split(";")]
+            if len(parts) >= 4:
+                ensembl_gene = parts[3].split()[0]
+        elif line.startswith("DR   Proteomes;") and not chromosome:
+            parts = [p.strip().rstrip(".") for p in line[5:].split(";")]
+            if len(parts) >= 3:
+                chromosome = parts[2]
+        elif line.startswith("DR   PANTHER;"):
+            parts = [p.strip().rstrip(".") for p in line[5:].split(";")]
+            if len(parts) >= 2 and ":SF" in parts[1]:
+                panther_sfs.append(parts[1])
         elif line.startswith("DR   InterPro;"):
             parts = [p.strip() for p in line[5:].split(";")]
             if len(parts) >= 2:
@@ -183,7 +253,13 @@ def parse_uniprot_txt(txt: str) -> dict[str, object]:
         "reviewed": reviewed,
         "seq_version": sv,
         "gene_symbol": gene or "-",
+        "gene_source": gene_source or "-",
         "organism": organism,
+        "zfin_id": zfin_id or "-",
+        "gene_id": gene_id or "-",
+        "ensembl_gene": ensembl_gene or "-",
+        "chromosome": chromosome or "-",
+        "panther_sf": ";".join(panther_sfs) if panther_sfs else "-",
         "interpro": interpro,
         "transmem": transmem,
         "domains": domains,
@@ -206,24 +282,22 @@ def map_catalytic_residues(
     anchor_oxy: str,
     anchor_offset: int,
     target_seq: str,
-    has_dioxygenase_domain: bool,
-) -> dict[int, str]:
-    """Map human Q12797 oxygenase-domain residues onto target_seq (1-based coordinates)."""
-    if not has_dioxygenase_domain or len(target_seq) < 120:
-        return {p: "-" for p in ANCHOR_CATALYTIC_POSITIONS}
+) -> tuple[float, dict[int, str]]:
+    """Align Q12797 oxygenase domain (560..758) against full-length target_seq without domain pre-filtering."""
+    if not target_seq:
+        return 0.0, {p: "-" for p in ANCHOR_CATALYTIC_POSITIONS}
 
-    c_start = max(0, len(target_seq) - 320)
-    target_c = target_seq[c_start:]
-    aln = aligner.align(anchor_oxy, target_c)[0]
-    if aln.score < 140.0:
-        return {p: "-" for p in ANCHOR_CATALYTIC_POSITIONS}
+    aln = aligner.align(anchor_oxy, target_seq)[0]
+    score = round(float(aln.score), 1)
+    if score < OXYGENASE_SCORE_THRESHOLD:
+        return score, {p: "-" for p in ANCHOR_CATALYTIC_POSITIONS}
 
     q_blocks, t_blocks = aln.aligned
     q_to_t: dict[int, int] = {}
     for (qs, qe), (ts, te) in zip(q_blocks, t_blocks):
         for offset in range(qe - qs):
             q_pos_1based = anchor_offset + qs + offset + 1
-            t_pos_1based = c_start + ts + offset + 1
+            t_pos_1based = ts + offset + 1
             q_to_t[q_pos_1based] = t_pos_1based
 
     mapped: dict[int, str] = {}
@@ -233,23 +307,21 @@ def map_catalytic_residues(
             mapped[pos] = f"{target_seq[t_pos - 1]}{t_pos}"
         else:
             mapped[pos] = "-"
-    return mapped
+    return score, mapped
 
 
-def detect_luminal_ca_motif(seq: str, transmem: list[str]) -> str:
-    """Detect the vertebrate luminal EF-hand-like acidic Ca2+-binding motif (91-DADGDGDFDVDDAK-104).
+def detect_luminal_ca_motif(seq: str) -> str:
+    """Scan full-length sequence (1..len(seq)) for the vertebrate EF-hand-like Ca2+-binding 14-mer.
 
-    Searches the luminal juxtamembrane/N-terminal region (residues 1..220) for an ungapped
-    14-mer sharing >=8/14 identities with human `DADGDGDFDVDDAK` (including conserved G94, G96,
-    F98 and >=5 acidic Asp/Glu positions). Returns `<start>-<14mer>-<end>` or `absent`.
+    Searches every 14-residue window across the entire sequence (no N-terminal residue cap)
+    for >=8/14 identities with human `DADGDGDFDVDDAK` (requiring conserved G4, G6 and >=5
+    acidic Asp/Glu residues). Returns `<start>-<14mer>-<end>` or `absent`.
     """
-    if len(seq) < 80:
+    if len(seq) < len(HUMAN_CA_MOTIF):
         return "absent"
-    # N-terminally truncated fragments lacking any pre-TPR luminal region cannot carry the motif
-    search_end = min(len(seq), 220)
     best_hit = None
     best_ident = 0
-    for idx in range(0, search_end - len(HUMAN_CA_MOTIF) + 1):
+    for idx in range(0, len(seq) - len(HUMAN_CA_MOTIF) + 1):
         window = seq[idx : idx + len(HUMAN_CA_MOTIF)]
         ident = sum(a == b for a, b in zip(window, HUMAN_CA_MOTIF))
         acidic = sum(ch in ("D", "E") for ch in window)
@@ -262,6 +334,7 @@ def detect_luminal_ca_motif(seq: str, transmem: list[str]) -> str:
 
 def classify_architecture(
     uniprot_status: str,
+    oxy_score: float,
     has_ipr007803: bool,
     transmem: list[str],
     ca_motif: str,
@@ -269,12 +342,17 @@ def classify_architecture(
 ) -> str:
     if uniprot_status != "active":
         return "deleted_uniprot_record"
-    if not has_ipr007803:
+    has_oxygenase_fold = oxy_score >= OXYGENASE_SCORE_THRESHOLD
+    if has_oxygenase_fold != has_ipr007803:
+        raise RuntimeError(
+            f"Discordance between full-sequence oxygenase alignment (score={oxy_score}) "
+            f"and IPR007803 ({has_ipr007803})"
+        )
+    if not has_oxygenase_fold:
         if transmem and ca_motif != "absent":
             return "non_catalytic_TM_Ca_motif_paralog_no_dioxygenase"
         return "non_catalytic_truncated_no_dioxygenase"
 
-    # Active-site check: His679, Gly681, Asp721, His725, Arg735
     intact_core = (
         mapped[679].startswith("H")
         and mapped[721].startswith("D")
@@ -321,6 +399,7 @@ def main() -> None:
         "ft_transmem",
         "ft_domains_repeats",
         "luminal_ef_like_ca_motif",
+        "oxygenase_alignment_score",
         "aligned_S668_H679_G681_R688_H690_D721_H725_R735",
         "architecture_class",
     ]
@@ -348,6 +427,7 @@ def main() -> None:
                     "ft_transmem": "none",
                     "ft_domains_repeats": "none",
                     "luminal_ef_like_ca_motif": "absent",
+                    "oxygenase_alignment_score": 0.0,
                     "aligned_S668_H679_G681_R688_H690_D721_H725_R735": "-/-/-/-/-/-/-/-",
                     "architecture_class": "deleted_uniprot_record",
                 }
@@ -367,9 +447,9 @@ def main() -> None:
             repeats_list
         )
 
-        mapped = map_catalytic_residues(aligner, anchor_oxy, anchor_offset, seq, has_ipr007803)
-        ca_motif = detect_luminal_ca_motif(seq, transmem_list)
-        arch_class = classify_architecture("active", has_ipr007803, transmem_list, ca_motif, mapped)
+        oxy_score, mapped = map_catalytic_residues(aligner, anchor_oxy, anchor_offset, seq)
+        ca_motif = detect_luminal_ca_motif(seq)
+        arch_class = classify_architecture("active", oxy_score, has_ipr007803, transmem_list, ca_motif, mapped)
 
         aligned_str = "/".join(mapped[p] for p in ANCHOR_CATALYTIC_POSITIONS)
         ft_dom_rep = ";".join(domains_list + [f"TPR_count={len(repeats_list)}"] if repeats_list else domains_list)
@@ -393,6 +473,7 @@ def main() -> None:
                 "ft_transmem": ";".join(transmem_list) if transmem_list else "none",
                 "ft_domains_repeats": ft_dom_rep if ft_dom_rep else "none",
                 "luminal_ef_like_ca_motif": ca_motif,
+                "oxygenase_alignment_score": oxy_score,
                 "aligned_S668_H679_G681_R688_H690_D721_H725_R735": aligned_str,
                 "architecture_class": arch_class,
             }
@@ -404,6 +485,75 @@ def main() -> None:
         writer.writerows(rows)
 
     print(f"Wrote {len(rows)} rows to {out_path.relative_to(ROOT)}")
+
+    teleost_out = HERE / "teleost_paralog_audit.tsv"
+    teleost_fields = [
+        "accession",
+        "organism",
+        "gene_symbol",
+        "gene_symbol_source",
+        "zfin_id",
+        "ncbi_gene_id",
+        "ensembl_gene",
+        "chromosome",
+        "panther_subfamily",
+        "panther19_tree_status",
+        "length",
+        "seq_version",
+        "has_ipr007803_dioxygenase",
+        "has_tpr_repeats",
+        "ft_transmem",
+        "luminal_ef_like_ca_motif",
+        "oxygenase_alignment_score",
+        "aligned_S668_H679_G681_R688_H690_D721_H725_R735",
+    ]
+    teleost_rows: list[dict[str, object]] = []
+    for acc, tree_status in TELEOST_PARALOG_ENTRIES:
+        txt = fetch_uniprot_txt(acc)
+        if txt is None:
+            raise RuntimeError(f"Expected teleost UniProt record {acc} not found")
+        info = parse_uniprot_txt(txt)
+        seq = str(info["seq"])
+        interpro_list = list(info["interpro"])  # type: ignore[arg-type]
+        transmem_list = list(info["transmem"])  # type: ignore[arg-type]
+        repeats_list = list(info["repeats"])  # type: ignore[arg-type]
+        has_ipr007803 = "IPR007803" in interpro_list
+        has_tpr = any(ipr in interpro_list for ipr in ("IPR011990", "IPR013026", "IPR019734")) or bool(
+            repeats_list
+        )
+        oxy_score, mapped = map_catalytic_residues(aligner, anchor_oxy, anchor_offset, seq)
+        ca_motif = detect_luminal_ca_motif(seq)
+        teleost_rows.append(
+            {
+                "accession": acc,
+                "organism": info["organism"],
+                "gene_symbol": info["gene_symbol"],
+                "gene_symbol_source": info["gene_source"],
+                "zfin_id": info["zfin_id"],
+                "ncbi_gene_id": info["gene_id"],
+                "ensembl_gene": info["ensembl_gene"],
+                "chromosome": info["chromosome"],
+                "panther_subfamily": info["panther_sf"],
+                "panther19_tree_status": tree_status,
+                "length": len(seq),
+                "seq_version": info["seq_version"],
+                "has_ipr007803_dioxygenase": has_ipr007803,
+                "has_tpr_repeats": has_tpr,
+                "ft_transmem": ";".join(transmem_list) if transmem_list else "none",
+                "luminal_ef_like_ca_motif": ca_motif,
+                "oxygenase_alignment_score": oxy_score,
+                "aligned_S668_H679_G681_R688_H690_D721_H725_R735": "/".join(
+                    mapped[p] for p in ANCHOR_CATALYTIC_POSITIONS
+                ),
+            }
+        )
+
+    with teleost_out.open("w", newline="") as fh:
+        writer = csv.DictWriter(fh, fieldnames=teleost_fields, delimiter="\t")
+        writer.writeheader()
+        writer.writerows(teleost_rows)
+
+    print(f"Wrote {len(teleost_rows)} rows to {teleost_out.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":
