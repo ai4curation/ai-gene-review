@@ -9,13 +9,9 @@ directly. The cached abstract reports that "Leishmania SepSecS enzyme was found
 to be active", that "LdSepSecS was found to exist as a tetramer", that
 "LdSepSecS was found to localize in the cytoplasm of the parasite", and that L.
 donovani encoded "three selenoproteins, which were only expressed in the
-presence of SepSecS." The externally inspected JBC full text shows that the
-localization experiment used anti-LdSepSecS immunofluorescence, MitoTracker Red,
-and DAPI in log-phase promastigotes; LdSepSecS was predominantly cytoplasmic and
-did not substantially colocalize with MitoTracker Red. The null mutant lacked
-detectable 75Se-labeled SelK, SelT, and SelTryp but showed no major promastigote
-growth defect and no defect in macrophage infection under the reported assay
-conditions.
+presence of SepSecS." The null mutant lacked detectable 75Se-labeled SelK,
+SelT, and SelTryp but showed no major promastigote growth defect and no defect
+in macrophage infection under the reported assay conditions.
 
 UniProtKB/Swiss-Prot A0A3S7WQS5 cites PMID:26586914 for the SepSecS function,
 RHEA:25041/EC:2.9.1.2 catalytic activity, step 2 of the archaeal/eukaryal
