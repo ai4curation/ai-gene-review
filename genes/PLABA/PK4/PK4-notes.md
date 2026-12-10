@@ -22,7 +22,7 @@ PAINT snapshot.
   row is flagged as a likely evidence-code issue because the cached experiment
   directly localized tagged PK4 at the BiP-marked ER rather than perturbing the
   gene product.
-- The generic IPI `GO:0005515` row is refined to heat shock protein binding:
+- The generic IPI `GO:0005515` row is refined to Hsp70 protein binding:
   the partner is the ER Hsp70 chaperone BIP, and the reciprocal BIP review
   already judged the same paper sufficient for protein kinase binding.
 - `GO:0005634` nucleus is removed. PTHR11042 mixes eIF2alpha, Wee1/Myt1 and
@@ -33,6 +33,10 @@ PAINT snapshot.
 - A `NEW` `GO:0098554` cytoplasmic side of endoplasmic reticulum membrane row
   records the inference from direct ER-membrane localization plus the UniProt
   model of a cytosolic C-terminal protein kinase domain.
+- UniProt predicts ATP-binding features at 1880..1888 and 1905, both upstream
+  of the PRU00159 `DOMAIN 2181..2532` feature. I treated the full kinase
+  region as a split, cytosolic N-lobe/C-lobe cassette rather than assuming the
+  `DOMAIN` feature contains the ATP loop.
 
 ## PAINT request candidate
 
