@@ -795,10 +795,10 @@ validators.
    was reconciled in place, as the curator delegated on 2026-12-05: VEGFA, PGF, VEGFC and VEGFD
    have growth factor activity as their core MF and VEGFB has receptor ligand activity, with
    new VEGFR-1 or VEGFR-3 signaling rows where a cited paper shows the ligand activating that
-   receptor. VEGFA gets no VEGFR-1 signaling row: the cached papers show binding, not VEGF-A-
-   induced VEGFR-1 signaling (see VEGFA notes). The VEGFA protein-binding IPI rows that record
-   a VEGFR partner now follow decision 4 as well (#7814). Still open from that batch: VEGFR-2
-   signaling rows for VEGFC and VEGFD (deferred, not judged unsupported).
+   receptor. VEGFA gets no VEGFR-1 signaling row: the cached papers show binding, not
+   VEGF-A-induced VEGFR-1 signaling (see VEGFA notes). The VEGFA protein-binding IPI rows that
+   record a VEGFR partner now follow decision 4 as well (#7814). Still open from that batch:
+   VEGFR-2 signaling rows for VEGFC and VEGFD (deferred, not judged unsupported).
 8. **FGF ligands (#7891).** FGF1, FGF2, FGF3, FGF7, FGF8, FGF9, FGF10, FGF19, FGF21 and FGF23
    MODIFY FGFR-binding and FGFR/Klotho protein-binding rows to receptor ligand activity. Core MFs
    are growth factor activity for the paracrine FGFs and hormone activity for FGF19, FGF21 and
