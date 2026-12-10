@@ -13,10 +13,11 @@ PR and the Reactome records cited by the seeded GOA rows.
   homodimer interface that completes the active site.
 - PMID:25660941 is abstract-only locally and supports TPST1/TPST2 heterodimers
   and the shared topology in the trans-Golgi membrane.
-- Reactome R-HSA-8954262 and R-HSA-9668023 are true substrate examples for
-  PODXL2 and FVIII tyrosine sulfation by TPST1/2. R-HSA-9668148 is a disease
-  event for a nonsulfated F8 variant and is not primary positive evidence for
-  the TPST enzymes. R-HSA-156584 is a cytosolic SULT pathway; TPST1 consumes
-  PAPS but the cited event is not the right Reactome source for TPST1.
+- Reactome R-HSA-9668023 is a cached FVIII tyrosine-sulfation event for TPST1/2,
+  while R-HSA-9668148 is a disease event for a nonsulfated F8 variant and is not
+  primary positive evidence for the TPST enzymes. R-HSA-8954262 is uncached here,
+  so rows sourced to it are kept on primary TPST biochemistry and topology instead
+  of uncached PODXL2 event text. R-HSA-156584 is a cytosolic SULT pathway; TPST1
+  consumes PAPS but the cited event is not the right Reactome source for TPST1.
 
 `just paint-losses human TPST1` reported no IRD or IKR on the TPST1 lineage.
