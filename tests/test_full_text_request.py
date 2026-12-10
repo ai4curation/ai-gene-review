@@ -288,3 +288,23 @@ def test_scan_paths_equal_plugin_paths(pubs, grading):
     scan_paths = {p for p, _ in iter_requests(doc)}
     assert scan_paths == {"existing_annotations[0].review.supported_by[1]", "core_functions[0].supported_by[0]"}
     assert plugin_paths == scan_paths
+
+
+@pytest.mark.parametrize("reason", ["FIND_SUPPORT", "CHECK_FIGURES_TABLES"])
+def test_cached_full_text_does_not_resolve_other_reasons(pubs, grading, reason):
+    """Finding the quote in cached full text says nothing about a table or missing support."""
+    doc = _review(FULL, IN_FULL_TEXT, True)
+    doc["existing_annotations"][0]["review"]["supported_by"][0]["full_text_request"]["reason"] = reason
+    assert _results(doc, pubs) == []
+
+
+@pytest.mark.parametrize("reason", ["FIND_SUPPORT", "CHECK_FIGURES_TABLES"])
+def test_signed_excerpt_resolves_other_reasons_even_when_in_abstract(pubs, grading, tmp_path, reason):
+    """A signed excerpt resolves any request, though the validator matched the abstract first."""
+    signed = tmp_path / "signed_abstract"
+    signed.mkdir()
+    (signed / "PMID_1.yaml").write_text(yaml.safe_dump({"reference_id": ABSTRACT, "excerpts": [{"text": IN_ABSTRACT}]}))
+    doc = _review(ABSTRACT, IN_ABSTRACT, True)
+    doc["existing_annotations"][0]["review"]["supported_by"][0]["full_text_request"]["reason"] = reason
+    results = _results(doc, pubs, signed)
+    assert [s for s, _ in results] == ["INFO"] and "signed excerpt" in results[0][1]

@@ -3,12 +3,15 @@
 A ``full_text_request`` on a ``supported_by`` item asks someone with the cited paper's full
 text to check a quote (see ``validation.full_text_request``). ``just full-text-requests``
 collects every request from the quote-carrying files, joins each with what the publications
-cache says about the paper (``supporting_text.reference_availability``), then works through
-three tiers and reports which ones it skipped and why:
+cache says about the paper (``supporting_text.reference_availability``), places it in one of
+the states shared with dismech and the mechmaker template (:class:`State`: resolved, read,
+refetch, needs access, not cached, unobtainable), then works through three tiers and reports
+which ones it skipped and why:
 
 1. **Anyone.** List and triage the requests. Re-run the public full-text fetch
-   (``etl.publication_warm``) for requests whose paper is open access but has no full text
-   cached, since the fetcher may simply have missed it (``--no-fetch`` skips this).
+   (``etl.publication_warm``) for ``refetch`` requests: the paper is open access but no full
+   text is cached, and the fetcher may simply have missed it (``--no-fetch`` skips this). The
+   sweep reads ``PMID_*.md`` records, so DOI-only ``refetch`` papers are reported, not fetched.
 2. **Read access to go-claimstore** (a local clone; ``--claimstore`` or
    ``GO_CLAIMSTORE_DIR``, default ``~/repos/go-claimstore``). Sync the signed excerpts that
    answer requests, and report which requested papers the store holds in full.
@@ -63,59 +66,69 @@ CLAIMSTORE_REPO = "ai4curation/go-claimstore"
 DEFAULT_CLAIMSTORE = Path.home() / "repos" / "go-claimstore"
 
 
-class Triage(str, Enum):
-    """What should happen next to a request."""
+class State(str, Enum):
+    """Where a request stands. Shared with dismech and the mechmaker template."""
 
-    #: The quote validates against cached full text or a signed excerpt: remove the request.
+    #: Matches a signed excerpt, or (VERIFY_SNIPPET_IN_CONTEXT only) validates against
+    #: cached full text: remove the request.
     RESOLVED = "resolved"
-    #: The cache holds full text and the quote is not in it: fix the quote.
-    FIX_QUOTE = "fix_quote"
-    #: Marked UNOBTAINABLE: tools stop retrying.
-    UNOBTAINABLE = "unobtainable"
+    #: Full text is cached, and the request still needs someone to read it.
+    READ = "read"
     #: Open access, but no full text cached: the public fetch may have missed it.
-    OA_RETRY = "oa_retry"
-    #: Needs someone with the full text (go-claimstore, a library).
-    NEEDS_FULL_TEXT = "needs_full_text"
-    #: No literature quote the validator can check (a file: source, blank quote, ...).
-    UNCHECKABLE = "uncheckable"
+    REFETCH = "refetch"
+    #: Closed or unknown: needs someone with access to the full text.
+    NEEDS_ACCESS = "needs access"
+    #: The reference is not in the publications cache.
+    NOT_CACHED = "not cached"
+    #: Marked UNOBTAINABLE: not retried.
+    UNOBTAINABLE = "unobtainable"
 
 
-def triage(
-    grade: Optional[Grade], status: str, availability: FullTextAvailability, reference_id: str = "PMID:0"
-) -> Triage:
-    """Decide what should happen next to one request.
+#: States whose full text someone outside the public cache must supply (tiers 2 and 3).
+NEEDS_FULL_TEXT = (State.REFETCH, State.NEEDS_ACCESS)
 
-    Only PMID records are re-fetched (the warm sweep reads ``PMID_*.md``), so an
-    open-access DOI-only paper still needs someone with the full text.
+
+def state(grade: Optional[Grade], status: str, availability: FullTextAvailability) -> State:
+    """Where one request stands; the same rule as dismech's ``state()``.
 
     >>> closed = FullTextAvailability(cached=True, full_text=False)
-    >>> oa = FullTextAvailability(cached=True, full_text=False, oa_status="gold")
-    >>> triage(Grade.RESOLVED, "OPEN", closed).value, triage(Grade.WRONG_QUOTE, "OPEN", closed).value
-    ('resolved', 'fix_quote')
-    >>> triage(Grade.UNVERIFIABLE, "UNOBTAINABLE", oa).value
+    >>> full = FullTextAvailability(cached=True, full_text=True)
+    >>> green = FullTextAvailability(cached=True, full_text=False, oa_status="green")
+    >>> state(Grade.RESOLVED, "OPEN", full).value, state(Grade.READ, "OPEN", full).value
+    ('resolved', 'read')
+    >>> state(Grade.WRONG_QUOTE, "OPEN", full).value
+    'read'
+    >>> state(Grade.UNVERIFIABLE, "OPEN", green).value, state(Grade.IN_ABSTRACT, "OPEN", closed).value
+    ('refetch', 'needs access')
+    >>> declined = FullTextAvailability(cached=True, full_text=False, oa_status="bronze",
+    ...                                 full_text_declined="landing_page_only")
+    >>> state(Grade.UNVERIFIABLE, "OPEN", declined).value
+    'needs access'
+    >>> state(Grade.UNVERIFIABLE, "OPEN", FullTextAvailability(cached=True, full_text=False, pmcid="PMC1")).value
+    'refetch'
+    >>> state(None, "OPEN", FullTextAvailability(cached=False)).value
+    'not cached'
+    >>> state(Grade.RESOLVED, "UNOBTAINABLE", full).value
     'unobtainable'
-    >>> triage(Grade.UNVERIFIABLE, "OPEN", oa).value, triage(Grade.IN_ABSTRACT, "OPEN", closed).value
-    ('oa_retry', 'needs_full_text')
-    >>> triage(Grade.UNVERIFIABLE, "OPEN", oa, "DOI:10.1/x").value
-    'needs_full_text'
-    >>> triage(None, "OPEN", closed).value
-    'uncheckable'
     """
-    if grade is None:
-        return Triage.UNCHECKABLE
-    if grade == Grade.RESOLVED:
-        return Triage.RESOLVED
-    if grade == Grade.WRONG_QUOTE:
-        return Triage.FIX_QUOTE
     if status == "UNOBTAINABLE":
-        return Triage.UNOBTAINABLE
-    retryable = availability.open_access and reference_id.upper().startswith("PMID:")
-    return Triage.OA_RETRY if retryable else Triage.NEEDS_FULL_TEXT
+        return State.UNOBTAINABLE
+    if not availability.cached:
+        return State.NOT_CACHED
+    if grade == Grade.RESOLVED:
+        return State.RESOLVED
+    if availability.full_text:
+        return State.READ
+    # dismech's rule (an open oa_status, nothing declined); a PMC copy counts as open
+    # access too, since this repository's older cache records carry a pmcid but no oa_status.
+    if availability.open_access and not availability.full_text_declined:
+        return State.REFETCH
+    return State.NEEDS_ACCESS
 
 
 @dataclass(frozen=True)
 class RequestRow:
-    """A request joined with its cache entry and triage."""
+    """A request joined with its cache entry and state."""
 
     file: str
     path: str
@@ -126,7 +139,7 @@ class RequestRow:
     claims_to_check: List[str]
     quote: Optional[str]
     grade: Optional[str]
-    triage: Triage
+    state: State
     availability: str
     oa_status: Optional[str]
     license: Optional[str]
@@ -158,7 +171,7 @@ def build_rows(quotes: List[RequestedQuote], publications_dir: Path) -> List[Req
             reason=str(q.request.get("reason")), status=status, note=q.request.get("note"),
             claims_to_check=list(q.request.get("claims_to_check") or []),
             quote=q.quote, grade=q.grade.value if q.grade else None,
-            triage=triage(q.grade, status, availability, q.reference_id), availability=availability.badge,
+            state=state(q.grade, status, availability), availability=availability.badge,
             oa_status=availability.oa_status, license=availability.license,
             doi=availability.doi, year=availability.year, journal=availability.journal,
         ))
@@ -166,24 +179,25 @@ def build_rows(quotes: List[RequestedQuote], publications_dir: Path) -> List[Req
 
 
 def collect(root: Path = PROJECT_ROOT) -> List[RequestRow]:
-    """Collect, grade and triage every request under *root*."""
+    """Collect, grade and place every request under *root*."""
     publications_dir = root / "publications"
-    return build_rows(scan_files(request_files(root), publications_dir), publications_dir)
+    quotes = scan_files(request_files(root), publications_dir, root / "signed_excerpts")
+    return build_rows(quotes, publications_dir)
 
 
 def summarize(rows: List[RequestRow]) -> str:
-    """One line of counts by triage.
+    """One line of counts by state.
 
     >>> summarize([])
     'full_text_request items: 0'
     """
-    counts = Counter(r.triage.value for r in rows)
+    counts = Counter(r.state.value for r in rows)
     detail = ", ".join(f"{k}={v}" for k, v in sorted(counts.items()))
     return f"full_text_request items: {len(rows)}" + (f" ({detail})" if detail else "")
 
 
-def _paper_ids(rows: List[RequestRow], wanted: Triage) -> List[str]:
-    return sorted({r.reference_id for r in rows if r.triage == wanted})
+def _paper_ids(rows: List[RequestRow], wanted: State) -> List[str]:
+    return sorted({r.reference_id for r in rows if r.state == wanted})
 
 
 # --- Tier 1: retry the public fetch ---
@@ -193,7 +207,8 @@ def retry_open_access(rows: List[RequestRow], publications_dir: Path, limit: Opt
     """Re-run the public full-text fetch for open-access requested papers without full text."""
     from ai_gene_review.etl.publication_warm import warm_publications
 
-    only = {publications_dir / f"PMID_{rid.partition(':')[2]}.md" for rid in _paper_ids(rows, Triage.OA_RETRY)}
+    only = {publications_dir / f"PMID_{rid.partition(':')[2]}.md"
+            for rid in _paper_ids(rows, State.REFETCH) if rid.upper().startswith("PMID:")}
     stats = warm_publications(publications_dir=publications_dir, limit=limit,
                               retry_attempted=True, only=only)
     clear_publication_caches()
@@ -256,7 +271,7 @@ def held_full_texts(rows: List[RequestRow], clone: Path) -> List[str]:
     """Requested papers (still needing full text) that go-claimstore holds in full."""
     from linkml_reference_validator.cache import cache_filename
 
-    wanted = {r.reference_id for r in rows if r.triage in (Triage.NEEDS_FULL_TEXT, Triage.OA_RETRY)}
+    wanted = {r.reference_id for r in rows if r.state in NEEDS_FULL_TEXT}
     return sorted(rid for rid in wanted if (clone / "references_cache" / cache_filename(rid)).is_file())
 
 
@@ -277,14 +292,14 @@ def requests_for_store(rows: List[RequestRow]) -> List[Dict[str, Any]]:
     are left out when the request has none.
 
     >>> row = RequestRow("genes/human/X/X-ai-review.yaml", "p", "PMID:1", "FIND_SUPPORT", "OPEN",
-    ...     "Fig. 3", ["c"], "q", "unverifiable", Triage.NEEDS_FULL_TEXT, "abstract only", None, None,
+    ...     "Fig. 3", ["c"], "q", "unverifiable", State.NEEDS_ACCESS, "abstract only", None, None,
     ...     None, None, None)
     >>> requests_for_store([row])[0]["claims_to_check"], requests_for_store([row])[0]["note"]
     (['c'], 'Fig. 3')
     """
     entries = []
     for r in rows:
-        if r.triage not in (Triage.NEEDS_FULL_TEXT, Triage.OA_RETRY):
+        if r.state not in NEEDS_FULL_TEXT:
             continue
         entry: Dict[str, Any] = {"reference_id": r.reference_id, "reason": r.reason,
                                  "supporting_text": r.quote or "", "target": f"ai-gene-review:{r.file}"}
@@ -485,7 +500,7 @@ def run(
         Path(os.environ.get("GO_CLAIMSTORE_DIR", DEFAULT_CLAIMSTORE)), help="Local go-claimstore clone."
     ),
     do_deposit: bool = typer.Option(False, "--deposit", help="Tier 3: deposit, push to go-claimstore, sync back."),
-    report: Optional[Path] = typer.Option(None, help="Write every request, triaged, as YAML here."),
+    report: Optional[Path] = typer.Option(None, help="Write every request, with its state, as YAML here."),
     verbose: bool = typer.Option(False, "--verbose", "-v", help="List every request, not only counts."),
     root: Path = typer.Option(PROJECT_ROOT, help="Repository root."),
 ) -> None:
@@ -497,9 +512,13 @@ def run(
     typer.echo("Tier 1 (anyone): list and triage: done")
     if not fetch:
         typer.echo("Tier 1 (anyone): OA re-fetch skipped: --no-fetch")
-    elif not _paper_ids(rows, Triage.OA_RETRY):
-        typer.echo("Tier 1 (anyone): OA re-fetch skipped: no open-access paper lacks full text")
+    elif not _paper_ids(rows, State.REFETCH):
+        typer.echo("Tier 1 (anyone): OA re-fetch skipped: no request is in the refetch state")
     else:
+        doi_only = [rid for rid in _paper_ids(rows, State.REFETCH) if not rid.upper().startswith("PMID:")]
+        if doi_only:
+            typer.echo(f"Tier 1 (anyone): OA re-fetch skips {len(doi_only)} DOI-only paper(s), "
+                       f"which the PMID warm sweep cannot fetch: {', '.join(doi_only)}")
         stats = retry_open_access(rows, publications_dir, limit)
         typer.echo(f"Tier 1 (anyone): OA re-fetch: {stats}")
         rows = collect(root)
@@ -532,12 +551,12 @@ def run(
     typer.echo(summarize(rows))
     if verbose:
         for r in rows:
-            typer.echo(f"{r.triage.value:16} {r.reference_id:24} {r.reason:26} [{r.availability}] {r.file}: {r.path}")
+            typer.echo(f"{r.state.value:16} {r.reference_id:24} {r.reason:26} [{r.availability}] {r.file}: {r.path}")
             for claim in r.claims_to_check:
                 typer.echo(f"{'':16} claim to check: {' '.join(claim.split())}")
     if report:
         report.write_text(yaml.safe_dump(
-            [{**asdict(r), "triage": r.triage.value} for r in rows], sort_keys=False, allow_unicode=True,
+            [{**asdict(r), "state": r.state.value} for r in rows], sort_keys=False, allow_unicode=True,
         ))
         typer.echo(f"Wrote {report}")
 

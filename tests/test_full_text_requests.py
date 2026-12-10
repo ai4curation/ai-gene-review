@@ -11,7 +11,7 @@ pytest.importorskip("linkml_reference_validator")
 
 from ai_gene_review.cli import app
 from ai_gene_review.tools.full_text_requests import (
-    Triage,
+    State,
     collect,
     detect_access,
     held_full_texts,
@@ -179,11 +179,11 @@ def repo(tmp_path: Path) -> Iterator[Path]:
     build_supporting_text_validator.cache_clear()
 
 
-def test_collect_triages_each_request(repo):
+def test_collect_places_each_request(repo):
     assert [f.name for f in request_files(repo)] == ["X-ai-review.yaml"]
     rows = collect(repo)
-    assert [r.triage for r in rows] == [
-        Triage.NEEDS_FULL_TEXT, Triage.OA_RETRY, Triage.RESOLVED, Triage.UNOBTAINABLE,
+    assert [r.state for r in rows] == [
+        State.NEEDS_ACCESS, State.REFETCH, State.RESOLVED, State.UNOBTAINABLE,
     ]
     assert rows[1].availability == "abstract only · gold OA"
     assert rows[2].availability == "full text"
@@ -210,10 +210,12 @@ def claimstore(tmp_path: Path) -> Path:
 
 
 def test_tier2_syncs_cited_bundles_and_reports_held_full_texts(repo, claimstore):
+    assert held_full_texts(collect(repo), claimstore) == ["PMID:1"]
     report = sync_signed_excerpts_from(claimstore, repo)
     assert report.added == ["PMID_1.yaml"]
     assert sorted(p.name for p in (repo / "signed_excerpts").iterdir()) == ["PMID_1.yaml"]
-    assert held_full_texts(collect(repo), claimstore) == ["PMID:1"]
+    # the synced signed excerpt is the requested quote, so that request is now resolved
+    assert collect(repo)[0].state == State.RESOLVED
 
 
 def test_access_detection_without_a_clone_or_gh(tmp_path, monkeypatch):
@@ -239,5 +241,38 @@ def test_cli_reports_every_tier(repo, claimstore, tmp_path, monkeypatch):
     assert "Tier 3 (go-claimstore write): skipped: cannot check push access" in result.output
     assert f"claim to check: {CLAIM}" in result.output
     rows = yaml.safe_load(report.read_text())
-    assert [r["triage"] for r in rows] == ["needs_full_text", "oa_retry", "resolved", "unobtainable"]
+    # the first request is resolved by the signed excerpt that tier 2 synced
+    assert [r["state"] for r in rows] == ["resolved", "refetch", "resolved", "unobtainable"]
     assert rows[0]["claims_to_check"] == [CLAIM]
+
+
+@pytest.mark.parametrize(
+    "reason,expected",
+    [
+        # cached public full text resolves only a request to read the quote in context ...
+        ("VERIFY_SNIPPET_IN_CONTEXT", State.RESOLVED),
+        # ... a cached full text also holds the abstract, so finding the quote there says
+        # nothing about a table or about support the abstract lacked
+        ("FIND_SUPPORT", State.READ),
+        ("CHECK_FIGURES_TABLES", State.READ),
+    ],
+)
+def test_cached_full_text_resolves_only_verify(repo, reason, expected):
+    review = repo / "genes/human/X/X-ai-review.yaml"
+    item = _supported("PMID:3", IN_ABSTRACT)
+    item["full_text_request"]["reason"] = reason
+    review.write_text(yaml.safe_dump({"core_functions": [{"supported_by": [item]}]}))
+    assert [r.state for r in collect(repo)] == [expected]
+
+
+@pytest.mark.parametrize("reason", ["VERIFY_SNIPPET_IN_CONTEXT", "FIND_SUPPORT", "CHECK_FIGURES_TABLES"])
+def test_signed_excerpt_resolves_any_request(repo, reason):
+    """A quote that is exactly a signed excerpt resolves the request, even when the abstract also has it."""
+    signed = repo / "signed_excerpts"
+    signed.mkdir()
+    (signed / "PMID_1.yaml").write_text(yaml.safe_dump({"reference_id": "PMID:1", "excerpts": [{"text": IN_ABSTRACT}]}))
+    review = repo / "genes/human/X/X-ai-review.yaml"
+    item = _supported("PMID:1", IN_ABSTRACT)
+    item["full_text_request"]["reason"] = reason
+    review.write_text(yaml.safe_dump({"core_functions": [{"supported_by": [item]}]}))
+    assert [r.state for r in collect(repo)] == [State.RESOLVED]

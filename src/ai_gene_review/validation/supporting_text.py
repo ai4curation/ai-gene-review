@@ -262,6 +262,31 @@ def reference_availability(reference_id: str, publications_dir: Path) -> FullTex
     )
 
 
+def matches_signed_excerpt(reference_id: str, quote: str, signed_excerpts_dir: Optional[Path]) -> bool:
+    """True when *quote* is exactly (whitespace collapsed) an excerpt in the reference's signed bundle.
+
+    Asked separately from the validator, which stops at the first match: a quote also found
+    in the abstract never reaches the signed excerpts.
+
+    >>> matches_signed_excerpt("PMID:1", "x", None)
+    False
+    """
+    if signed_excerpts_dir is None:
+        return False
+    from linkml_reference_validator.cache import cache_filename
+
+    bundle = Path(signed_excerpts_dir) / f"{Path(cache_filename(reference_id.strip())).stem}.yaml"
+    if not bundle.is_file():
+        return False
+    target = " ".join(quote.split())
+    excerpts = (yaml.safe_load(bundle.read_text()) or {}).get("excerpts") or []
+    for item in excerpts:
+        text = item if isinstance(item, str) else (item.get("text") or item.get("snippet") or item.get("supporting_text"))
+        if isinstance(text, str) and " ".join(text.split()) == target:
+            return True
+    return False
+
+
 def cached_full_text_available(
     reference_id: str,
     publications_dir: Path,

@@ -39,5 +39,7 @@ The validator treats both kinds the same: an exact match verifies the quote.
 - `signed_excerpts/**` is in the `infra` CI path filter, so a sync PR
   re-validates everything that may quote a bundle.
 - A quote verified this way is graded as found. If it carries a
-  `full_text_request`, the request is resolved, exactly as for a quote found in
-  cached full text (see `src/ai_gene_review/validation/full_text_request.py`).
+  `full_text_request`, the request is resolved, whatever its reason: a signed
+  excerpt was written against the full text for that claim. Cached public full
+  text resolves only `VERIFY_SNIPPET_IN_CONTEXT` (see
+  `src/ai_gene_review/validation/full_text_request.py`).

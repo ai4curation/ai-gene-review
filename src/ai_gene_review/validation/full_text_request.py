@@ -1,21 +1,27 @@
 """Grade ``supported_by`` quotes that carry a ``full_text_request``.
 
-A ``full_text_request`` asks someone with the cited publication's full text to check a
-quote. Only the request is stored. Whether full text is available is worked out from the
-publications cache entry (see ``supporting_text.reference_availability``), and whether the
-request is resolved is worked out from whether its quote validates against cached full text
-or a signed excerpt. The quote is always checked; the request only selects how a result is
-reported:
+A ``full_text_request`` asks someone with the cited paper's full text to check a quote. Only the
+request is stored. Whether full text is available is worked out from the publications cache entry
+(see ``supporting_text.reference_availability``), and whether the request is resolved is worked
+out, never recorded. The rule is shared with dismech and the mechmaker template:
+
+* A quote that exactly matches a **signed excerpt** resolves any request: a curator wrote that
+  excerpt in go-claimstore for this claim, against the full text.
+* Public full text in the cache resolves only a **VERIFY_SNIPPET_IN_CONTEXT** request, when the
+  quote validates against it. A cached full text also holds the abstract, so a quote validating
+  there says nothing about a table (CHECK_FIGURES_TABLES) or about support the abstract lacked
+  (FIND_SUPPORT); those stay open until someone reads the full text and removes the request.
+
+The quote is always checked; the request only selects how a result is reported:
 
 * Not found, and the cache holds no full text (abstract-only, no body, not cached): a
   **warning**. The quote cannot be checked until someone with the full text checks it.
-* Found in the cached abstract, and the cache holds no full text: clean. The request stays
-  open, since only the full text or a signed excerpt shows the quote in context.
-* Found in cached full text or a signed excerpt: **resolved**, reported as INFO so the
-  request can be removed. The weekly cache warmer creates this case whenever it upgrades an
-  abstract to full text, so it must not block unrelated changes.
-* Not found, and the cache holds full text: an **error**. The text the request asked for is
-  there, and the quote is not in it.
+* Resolved: reported as INFO, so the request can be removed. The weekly cache warmer creates
+  this case whenever it upgrades an abstract to full text, so it must not block other changes.
+* Found, not resolved (in the abstract, or a FIND_SUPPORT / CHECK_FIGURES_TABLES quote found in
+  cached full text): clean, and the request stays open.
+* Not found, and the cache holds full text: an **error**, as for any quote. A request never
+  excuses a quote that the full text does not contain.
 
 Only ``supported_by`` items carry requests. ``references[].findings`` quotes are graded by
 ``validator.validate_reference_finding_supporting_text``, which excuses no mismatch, and
@@ -41,6 +47,7 @@ from ai_gene_review.validation.supporting_text import (
     LITERATURE_PREFIXES,
     build_supporting_text_validator,
     cached_full_text_available,
+    matches_signed_excerpt,
 )
 
 SLOT = "full_text_request"
@@ -52,14 +59,20 @@ _MARKER = "_ai_gene_review_full_text_request_grading"
 _ORIGINAL_ATTR = "_ai_gene_review_original_validate_instance"
 
 
+#: The one reason that cached public full text can resolve.
+VERIFY = "VERIFY_SNIPPET_IN_CONTEXT"
+
+
 class Grade(str, Enum):
     """What the check of a requested quote concluded."""
 
     #: Found in the cached abstract; the cache holds no full text. Still open.
     IN_ABSTRACT = "in_abstract"
+    #: Found in cached full text, but the request asks for more than the quote. Still open.
+    READ = "read"
     #: Not found, and the cache holds no full text: a warning.
     UNVERIFIABLE = "unverifiable"
-    #: Found in cached full text or a signed excerpt: the request is resolved.
+    #: Matches a signed excerpt, or (VERIFY_SNIPPET_IN_CONTEXT) is in cached full text.
     RESOLVED = "resolved"
     #: Not found, and the cache holds full text: an error.
     WRONG_QUOTE = "wrong_quote"
@@ -94,20 +107,30 @@ def cache_holds_full_text(reference_id: str, publications_dir: Path) -> bool:
     return cached_full_text_available(reference_id.strip(), Path(publications_dir)) is True
 
 
-def grade(found: bool, full_text: bool, signed_excerpt: bool = False) -> Grade:
-    """Grade a requested quote from where it matched and what the cache holds.
+def grade(found: bool, full_text: bool, reason: str = VERIFY, signed_excerpt: bool = False) -> Grade:
+    """Grade a requested quote from where it matched, what the cache holds, and the reason.
 
     >>> grade(True, False), grade(False, False)
     (<Grade.IN_ABSTRACT: 'in_abstract'>, <Grade.UNVERIFIABLE: 'unverifiable'>)
     >>> grade(True, True), grade(False, True)
     (<Grade.RESOLVED: 'resolved'>, <Grade.WRONG_QUOTE: 'wrong_quote'>)
-    >>> grade(True, False, signed_excerpt=True)
+
+    Cached full text resolves only VERIFY_SNIPPET_IN_CONTEXT:
+
+    >>> grade(True, True, "FIND_SUPPORT"), grade(True, True, "CHECK_FIGURES_TABLES")
+    (<Grade.READ: 'read'>, <Grade.READ: 'read'>)
+
+    A signed excerpt resolves any request:
+
+    >>> grade(True, False, "FIND_SUPPORT", signed_excerpt=True)
     <Grade.RESOLVED: 'resolved'>
     """
-    if found and (full_text or signed_excerpt):
+    if found and signed_excerpt:
         return Grade.RESOLVED
     if full_text:
-        return Grade.WRONG_QUOTE
+        if not found:
+            return Grade.WRONG_QUOTE
+        return Grade.RESOLVED if reason == VERIFY else Grade.READ
     return Grade.IN_ABSTRACT if found else Grade.UNVERIFIABLE
 
 
@@ -132,12 +155,24 @@ def matched_signed_excerpt(result: Any) -> bool:
     return bool(result.is_valid and match is not None and match.match_location == "signed_excerpts")
 
 
-def grade_result(result: Any, full_text: bool) -> Optional[Grade]:
-    """Grade an upstream result, or None when it failed for a reason a request does not cover."""
+def grade_result(
+    result: Any, full_text: bool, reason: str = VERIFY, in_signed_excerpt: bool = False
+) -> Optional[Grade]:
+    """Grade an upstream result, or None when it failed for a reason a request does not cover.
+
+    *in_signed_excerpt* is asked separately (``supporting_text.matches_signed_excerpt``),
+    since the validator stops at the first match.
+    """
     missing = quote_missing(result)
     if not result.is_valid and not missing:
         return None
-    return grade(not missing, full_text, matched_signed_excerpt(result))
+    signed = matched_signed_excerpt(result) or in_signed_excerpt
+    return grade(not missing or signed, full_text, reason, signed)
+
+
+def request_reason(item: dict) -> str:
+    """The request's reason (VERIFY_SNIPPET_IN_CONTEXT when unstated)."""
+    return str(item[SLOT].get("reason") or VERIFY)
 
 
 def _resolved_message(reference_id: str, signed_excerpt: bool) -> str:
@@ -175,7 +210,8 @@ def install_full_text_request_grading() -> None:
         full_text = cache_holds_full_text(reference_id, self.cache_dir)
         # Runs after the plugin's own check, so the record is already loaded.
         check = self.validator.validate(quote, reference_id, path=excerpt_path)
-        verdict = grade_result(check, full_text)
+        signed = matches_signed_excerpt(reference_id, quote, self.validator.config.signed_excerpts_dir)
+        verdict = grade_result(check, full_text, request_reason(instance), signed)
         for result in results:
             if (
                 verdict == Grade.UNVERIFIABLE
@@ -192,7 +228,7 @@ def install_full_text_request_grading() -> None:
             yield LinkMLValidationResult(
                 type="reference_validation",
                 severity=Severity.INFO,
-                message=_resolved_message(reference_id, matched_signed_excerpt(check)),
+                message=_resolved_message(reference_id, signed or matched_signed_excerpt(check)),
                 instance={"supporting_text": quote, "reference_id": reference_id},
                 instantiates=excerpt_path,
                 context=[excerpt_path],
@@ -257,12 +293,18 @@ def iter_requests(data: Any, path: str = "") -> Iterator[Tuple[str, dict]]:
 
 
 def scan_files(
-    files: List[Path], publications_dir: Path = PROJECT_ROOT / "publications"
+    files: List[Path],
+    publications_dir: Path = PROJECT_ROOT / "publications",
+    signed_excerpts_dir: Optional[Path] = None,
 ) -> List[RequestedQuote]:
-    """Grade every ``full_text_request`` in *files* against the cache and signed excerpts."""
+    """Grade every ``full_text_request`` in *files* against the cache and signed excerpts.
+
+    *signed_excerpts_dir* defaults to the one in the reference validator config.
+    """
     validator, publications_dir = build_supporting_text_validator(publications_dir)
     if validator is None:
         raise RuntimeError("linkml_reference_validator is not installed")
+    signed_dir = signed_excerpts_dir or validator.config.signed_excerpts_dir
     found: List[RequestedQuote] = []
     for file in files:
         data = yaml.safe_load(file.read_text())
@@ -275,6 +317,8 @@ def scan_files(
                 verdict = grade_result(
                     validator.validate(quote, reference_id),
                     cache_holds_full_text(reference_id, publications_dir),
+                    request_reason(item),
+                    matches_signed_excerpt(reference_id, str(quote), signed_dir),
                 )
             found.append(RequestedQuote(key, path, reference_id, quote, item[SLOT], verdict))
     return found

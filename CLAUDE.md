@@ -988,9 +988,15 @@ supported_by:
       status: OPEN                       # or UNOBTAINABLE; never "resolved"
 ```
 
-The quote is always checked. Not found, and the cache holds no full text: a warning. Found in
-cached full text or a signed excerpt: the request is resolved (reported as info; remove it).
-Not found, and the cache holds full text: an error, so quote the full text verbatim. A quote
+The quote is always checked. Not found, and the cache holds no full text: a warning. Not
+found, and the cache holds full text: an error, so quote the full text verbatim. A request is
+resolved (reported as info; remove it) when the quote is exactly a signed excerpt, which
+resolves any request, or, for `VERIFY_SNIPPET_IN_CONTEXT` only, when it validates against cached
+full text. A `FIND_SUPPORT` or `CHECK_FIGURES_TABLES` request stays open on cached full text
+until someone reads it, fixes the quote and removes the request: the full text also holds the
+abstract, so a match there says nothing about a table or missing support. `just
+full-text-requests` reports each request's state (resolved, read, refetch, needs access, not
+cached, unobtainable), the same states as dismech. A quote
 read from a PDF that cannot be cached belongs in `supporting_text_fulltext`. `just
 full-text-requests` lists and triages every request and works through them as far as your
 access allows: re-fetch open-access papers (anyone), sync signed excerpts and report papers
