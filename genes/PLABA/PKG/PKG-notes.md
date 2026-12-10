@@ -28,23 +28,31 @@ also hit NCBI 429 and are not referenced directly in the review.
 - TreeGrafter projects `GO:0004691 cAMP-dependent protein kinase activity` and
   `GO:0005952 cAMP-dependent protein kinase complex` from PTHR24353 to PKG.
   The current GOA rows name graft point `PANTHER:PTN001219509`; the local PAINT
-  TSV shows both bad claims on the deeper `PTN000682575` IBD. These were
-  removed and recorded as probable GO_CENTRAL/PAINT check requests because
-  P. berghei PKG is a cGMP-dependent kinase and the P. falciparum ortholog is
-  monomeric.
-- The three cytoplasm rows were kept as non-core. PMID:19779564 reports diffuse
-  cytosolic endogenous PKG-GFP in erythrocytic stages, gametocytes and
-  ookinetes, and PMID:27425827 reports cytoplasmic PKG-HA in sporozoites and
-  liver stages, but neither resolves the signal to cytosol or another child of
-  eukaryotic cytoplasm.
+  TSV does not contain that graft point but does show both bad claims on the
+  deeper Eukaryota-level `PTN000682575` IBD. These were removed and recorded as
+  probable GO_CENTRAL/PAINT check requests because P. berghei PKG is a
+  cGMP-dependent kinase and the P. falciparum ortholog is monomeric; the requests
+  note that TreeGrafter may instead have grafted PLABA PKG to an inappropriate
+  node.
+- The direct cytoplasm rows from PMID:19779564 and PMID:27425827 were modified
+  to `GO:0005829 cytosol` because diffuse endogenous PKG-GFP or PKG-HA staining
+  resolves eukaryotic cytoplasm to cytosol; the propagated UniProt SubCell
+  cytoplasm row was marked `TOO_GENERAL` because the review now asserts cytosol
+  and the transferred ER-membrane rows.
 - The two `GO:0005789 endoplasmic reticulum membrane` rows were kept as
   non-core transfers from the 3D7 ortholog. The direct P. berghei studies cited
   here did not test ER markers.
+- A new `GO:2000147 positive regulation of cell motility` row was added because
+  PKG regulates ookinete and sporozoite gliding through the cGMP-to-calcium
+  signaling module. This follows the same process-level shape already used by
+  the P. berghei CDPK1 and CDPK3 reviews.
 
 ## Candidate PAINT request
 
-The PTHR24353 node `PTN000682575` carries cAMP-dependent protein kinase
-activity and cAMP-dependent protein kinase complex at a level that reaches the
-apicomplexan cGMP-dependent kinases in SF37. The request for GO/PANTHER is to
-inspect whether those two IBDs should be blocked before the Plasmodium,
-Toxoplasma and Eimeria PKG branch.
+The PTHR24353 node `PTN000682575` carries cAMP-dependent protein kinase activity
+and cAMP-dependent protein kinase complex at a level that reaches the
+apicomplexan cGMP-dependent kinases in SF37 if the TreeGrafter graft point
+`PTN001219509` is in that path; `PTN001219509` is not present in the local PAINT
+TSV. The request for GO/PANTHER is to inspect whether those two IBDs should be
+blocked before the Plasmodium, Toxoplasma and Eimeria PKG branch or whether
+TreeGrafter has grafted PLABA PKG to the wrong node.
