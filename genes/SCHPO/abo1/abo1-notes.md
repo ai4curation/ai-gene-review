@@ -12,7 +12,7 @@
   - **Degenerate `AAA2` (D2) ring**: lacks canonical Walker A/B motifs (`624-GRKGLGQT-631` and `712-ILFLALSS-719`) and exhibits zero bound nucleotide in ATP, ADP, or apo cryo-EM maps (`PMID:31848341`; `RESULTS.md`).
   - **Non-canonical bromodomain (`794..922`)**: positioned in a hexameric ring above the `AAA1` tier via antiparallel ~40-aa linker arms (`755..775` and return linker). Like budding yeast Yta7 and paralog Abo2, Abo1 lacks the canonical acetyl-lysine-binding `ZA`-loop `Tyr` (`His836` in `DPETGHSY`) and `BC`-loop `Tyr-Asn` dyad, replacing it with **`Leu899-Glu900`** (`LILRDALQLED`), where alanine substitution **`E900A`** abolishes H3-H4 loading onto DNA curtains (`PMID:31848341`; `RESULTS.md`).
 
-## 2. Directionality Inversion: Nucleosome Assembly (`GO:0006335`) vs Over-Propagated Disassembly (`GO:0006337`)
+## 2. Directionality Inversion: Nucleosome Assembly (`GO:0006334` / `GO:0006335`) vs Over-Propagated Disassembly (`GO:0006337`)
 
 - **Core Experimental Discovery (`PMID:26582768`; `PMID:31848341`; `PMID:33658433`; `PMID:37770645`)**:
   - Gal et al. 2016 (`PMID:26582768`) discovered that—opposite to budding yeast `yta7Δ`, which increases nucleosome density—fission yeast `abo1Δ` causes a **global reduction in nucleosome occupancy**, loss of well-positioned nucleosome arrays across coding regions, spurious cryptic intragenic transcription, and pericentromeric/subtelomeric silencing defects, while physically associating with histone H3 and `FACT` (`Spt16`/`Pob3`).
