@@ -31,8 +31,9 @@ in the cached GOA publications, the UniProt record, the generated
   because it is independently supported for human ZYX, not because the local
   abstract exposes a human stress-fiber assay.
 - The HDA RNA-binding row and large-scale bare protein-binding IPI rows are not
-  treated as core molecular functions. All GO:0005515 rows are removed under the
-  repository protein-binding policy.
+  treated as core molecular functions. Most GO:0005515 rows are removed under the
+  repository protein-binding policy, while the focused ENAH row is refined to
+  protein-macromolecule adaptor activity.
 - The Ensembl Compara phagocytic-vesicle row appears to be a mouse projection
   that is too specific for the direct ZYX localization literature: the human
   protein is supported at focal adhesions, adhesion-associated stress fibers,

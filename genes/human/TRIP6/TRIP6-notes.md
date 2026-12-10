@@ -25,16 +25,16 @@ in the cached GOA publications, the UniProt record, the generated
   These pathways are canonical NF-kappaB pathways; the existing
   `GO:1901224` non-canonical NF-kappaB rows are therefore modified to
   `GO:0043123`.
-- The broad PAINT `signal transduction` row is true but uninformative once the
-  LPA-adhesion and canonical NF-kappaB branches are recorded. The PAINT
+- The broad PAINT `signal transduction` row is retained as secondary context for
+  the LPA-adhesion and canonical NF-kappaB branches. The PAINT
   stress-fiber row is inherited through the ZYX branch, but the specific
   TRIP6/LPA paper independently places TRIP6 at actin stress fibers, so the
-  row is kept as non-core rather than removed.
+  row is accepted rather than removed.
 - The HDA RNA-binding row, the mouse embryonic-development Compara row, and the
   many large-scale bare protein-binding rows are not core TRIP6 activities.
-  GO:0005515 rows are removed under the repository protein-binding policy while
-  the specific receptor/kinase/nuclear-receptor binding rows are retained or
-  refined.
+  GO:0005515 rows are either refined to specific domain-binding activities or
+  removed under the repository protein-binding policy while the specific
+  receptor/kinase/nuclear-receptor binding rows are retained or refined.
 - The mouse chordate-embryonic-development Compara row projects a developmental
   source to human TRIP6, but the direct human record supports focal-adhesion,
   LPA2 and RIP2/NF-kappaB adaptor functions rather than a conserved embryonic
