@@ -11,7 +11,8 @@ to be active", that "LdSepSecS was found to exist as a tetramer", that
 donovani encoded "three selenoproteins, which were only expressed in the
 presence of SepSecS." The null mutant lacked detectable 75Se-labeled SelK,
 SelT, and SelTryp but showed no major promastigote growth defect and no defect
-in macrophage infection under the reported assay conditions.
+in macrophage infection under the reported assay conditions [UniProt
+`CC DISRUPTION PHENOTYPE`, citing PMID:26586914].
 
 UniProtKB/Swiss-Prot A0A3S7WQS5 cites PMID:26586914 for the SepSecS function,
 RHEA:25041/EC:2.9.1.2 catalytic activity, step 2 of the archaeal/eukaryal
