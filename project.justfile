@@ -1227,12 +1227,6 @@ validate-terms-all:
         {{term_validator}} validate-data "$f" -s {{schema_path}} -t GeneReview --labels -c {{oak_config}}
     done
 
-# Audit references flagged full_text_unavailable whose cached publication has full text.
-# Silent defect: no validator checks the pair, and the flag discourages extracting the
-# evidence an annotation needs. Add --fix to remove them. Exits non-zero if any remain.
-audit-fulltext-flags *args="":
-    uv run ai-gene-review audit-fulltext-flags {{args}}
-
 # Reference validation (publication titles + supporting text snippets)
 [group('QC')]
 validate-references file:
@@ -1595,30 +1589,37 @@ quote-truncation-audit *args:
 validate-incoming-quotes *args:
     uv run python -m ai_gene_review.validation.incoming_quote_dependencies {{args}}
 
-# Example: just full-text-flag-allowlist scan
-#          just full-text-flag-allowlist prune
-# Count supported_by quotes flagged full_text_unavailable by grade, and maintain
-# conf/full_text_flag_allowlist.yaml, which only shrinks (issue #3125).
+# List and triage every full_text_request, then do as much as your access allows:
+# re-fetch open-access papers (anyone; --no-fetch skips it), sync signed excerpts
+# and report papers go-claimstore holds in full (a local clone of the private
+# store; --claimstore or GO_CLAIMSTORE_DIR), and with --deposit, push access and
+# a Zotero library, curate excerpts for the requests in go-claimstore, validate,
+# push and sync back. Full texts never enter this repository.
+# Example: just full-text-requests --no-fetch -v
+#          just full-text-requests --report reports/full-text-requests.yaml
+#          just full-text-requests --deposit
 [group('QC')]
-full-text-flag-allowlist *args:
-    uv run python -m ai_gene_review.validation.full_text_flag {{args}}
+full-text-requests *args:
+    uv run ai-gene-review full-text-requests run {{args}}
+
+# Replace the retired full_text_unavailable flag with full_text_request where a
+# quote still needs the full text, and drop it everywhere else.
+# Example: just migrate-full-text-flags genes/human/TP53/TP53-ai-review.yaml
+[group('QC')]
+migrate-full-text-flags *files:
+    uv run ai-gene-review full-text-requests migrate {{files}}
 
 # Copy signed excerpts (pre-verified quotes of full texts the repo may not
-# redistribute) for every reference cited by any quote-carrying file (gene
-# reviews and the kinds just validate-quotes checks) from a local checkout of
-# the private store into signed_excerpts/ (signed_excerpts_dir in
-# conf/reference_validator_config.yaml). Add --check to only report drift.
+# redistribute) for every reference cited by any quote-carrying file
+# (signed_excerpts_sync.referenced_in in conf/reference_validator_config.yaml)
+# from a local checkout of the private store into signed_excerpts/. Add --check
+# to only report drift.
 # See docs/signed_excerpts.md for what a bundle attests.
 # Example: just sync-signed-excerpts ../go-claimstore/signed_excerpts
 #          just sync-signed-excerpts ../go-claimstore/signed_excerpts --check
 [group('QC')]
 sync-signed-excerpts source *args:
     uv run linkml-reference-validator excerpts sync --source {{source}} --signed-excerpts-dir signed_excerpts \
-        --referenced-in 'genes/**/*-ai-review.yaml' --referenced-in 'genes/**/*-predictions-review.yaml' \
-        --referenced-in 'genes/**/*-regulatory-evidence.yaml' --referenced-in 'modules/**/*.yaml' \
-        --referenced-in 'interpro/**/*-review.yaml' --referenced-in 'gocams/**/*-review.yaml' \
-        --referenced-in 'rules/**/*.yaml' --referenced-in 'models/**/*.yaml' \
-        --referenced-in 'projects/**/*.yaml' --referenced-in 'issues/**/issue.yaml' \
         --config {{ref_validator_config}} {{args}}
 
 # Example: just lrv-upgrade-baseline scan

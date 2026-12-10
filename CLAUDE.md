@@ -962,21 +962,40 @@ references:
   but the claim is contested) · `LOW_QUALITY` (correctly cited but methodologically weak/preliminary).
 - **`review_notes`**: free text explaining the judgment (e.g. what you verified, or why it is wrong).
 
-This complements (does not replace) the existing `is_invalid` (retracted/replaced) and
-`full_text_unavailable` flags. All fields are optional; an absent `reference_review` simply means the
+This complements (does not replace) the existing `is_invalid` (retracted/replaced) flag.
+All fields are optional; an absent `reference_review` simply means the
 reference has not been manually adjudicated. **Verify, don't trust**: confirm a PMID against PubMed (or
 anchor a claim to a checkable fact such as the GOA evidence code) before marking it `VERIFIED` — an
 LLM-generated deep-research summary asserting a citation is not sufficient.
 
-**`full_text_unavailable` on a `supported_by` entry selects a severity; it never skips the
-check.** The quote is always checked against `publications/`. If it is not found and the
-cached record is abstract-only (or has no body), that is a warning. If the cached record holds
-full text, the flag is stale. A quote found there gets a warning to remove the flag (cache
-refreshes create this case). A quote not found there is an error: quote the full text
-verbatim. A quote read from a PDF that cannot be cached belongs in `supporting_text_fulltext`.
-Errors that predate this rule are listed in `conf/full_text_flag_allowlist.yaml`, which only
-shrinks (`just full-text-flag-allowlist prune`;
-`src/ai_gene_review/validation/full_text_flag.py`).
+**Full-text availability is never stored; ask for the full text with `full_text_request`.**
+Whether a paper's full text is cached is worked out from its `publications/` entry
+(`content_type`, `full_text_attempted`, `full_text_declined`, `oa_status`, `license`) and shown
+as a badge on rendered pages. The old `full_text_unavailable` boolean is retired; `just
+migrate-full-text-flags FILE` converts it. When a `supported_by` quote needs someone with the
+full text, add a request (the shape is shared with the other mechs):
+
+```yaml
+supported_by:
+  - reference_id: PMID:12345
+    supporting_text: "...quote read from the full text..."
+    full_text_request:
+      reason: VERIFY_SNIPPET_IN_CONTEXT   # or FIND_SUPPORT, CHECK_FIGURES_TABLES
+      note: Methods section, Fig. 3B
+      requested_by: your-handle          # optional
+      status: OPEN                       # or UNOBTAINABLE; never "resolved"
+```
+
+The quote is always checked. Not found, and the cache holds no full text: a warning. Found in
+cached full text or a signed excerpt: the request is resolved (reported as info; remove it).
+Not found, and the cache holds full text: an error, so quote the full text verbatim. A quote
+read from a PDF that cannot be cached belongs in `supporting_text_fulltext`. `just
+full-text-requests` lists and triages every request and works through them as far as your
+access allows: re-fetch open-access papers (anyone), sync signed excerpts and report papers
+held in full (a local go-claimstore clone), and with `--deposit`, push access and a Zotero
+library, curate excerpts in go-claimstore, push and sync back. Full texts are never committed
+here (`src/ai_gene_review/validation/full_text_request.py`,
+`src/ai_gene_review/tools/full_text_requests.py`).
 
 **Deleted duplicate PMIDs and conflicting findings:** Keep GOA's
 `original_reference_id`. Record a verified canonical identifier in

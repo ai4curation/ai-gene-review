@@ -1,5 +1,6 @@
 """Shared helpers for validating literature supporting-text snippets."""
 
+from dataclasses import dataclass
 from functools import lru_cache
 from pathlib import Path
 from typing import Optional
@@ -73,7 +74,7 @@ def is_unfetchable(message: str) -> bool:
 def clear_publication_caches() -> None:
     """Drop the memoised reads of the publication cache.
 
-    ``cached_full_text_available``, ``cached_record_has_no_body`` and
+    ``reference_availability``, ``cached_record_has_no_body`` and
     ``cached_text_missing`` are ``lru_cache``d filesystem reads with no invalidation, which
     is fine for a validation run (nothing writes) and a trap for a repair workflow: call
     ``cache_publication(pmid, force=True)`` and re-validate **in the same process** and you
@@ -82,7 +83,7 @@ def clear_publication_caches() -> None:
 
     Call this after any write to ``publications/``.
     """
-    cached_full_text_available.cache_clear()
+    reference_availability.cache_clear()
     cached_record_has_no_body.cache_clear()
     cached_text_missing.cache_clear()
 
@@ -151,35 +152,119 @@ def _cached_text(reference_id: str, publications_dir: Path) -> Optional[str]:
     return path.read_text() if path.exists() else None
 
 
-@lru_cache(maxsize=None)
-def cached_full_text_available(
-    reference_id: str,
-    publications_dir: Path,
-) -> Optional[bool]:
-    """Return cached full-text availability, or `None` when not recorded."""
-    text = _cached_text(reference_id, publications_dir)
-    if text is None:
-        return None
+#: ``oa_status`` values that mean some version of the work is free to read.
+OPEN_ACCESS_STATUSES = frozenset({"gold", "green", "hybrid", "bronze", "diamond"})
+
+
+@dataclass(frozen=True)
+class FullTextAvailability:
+    """What the publications cache says about one reference's full text.
+
+    Worked out from the cache entry every time; never stored in a review. Both
+    cache formats are read: the linkml-reference-validator one (``content_type``,
+    ``full_text_attempted``, ``full_text_declined``, ``oa_status``, ``license``)
+    and the older ``full_text_available`` one.
+
+    >>> FullTextAvailability(cached=True, full_text=False, content_type="abstract_only").badge
+    'abstract only'
+    >>> FullTextAvailability(cached=True, full_text=True, oa_status="green", license="cc-by").badge
+    'full text · green OA · cc-by'
+    >>> FullTextAvailability(cached=True, full_text=False, oa_status="gold", full_text_attempted=True).badge
+    'abstract only · gold OA · fetch attempted'
+    >>> FullTextAvailability(cached=True, full_text=False, full_text_declined="landing_page_only").badge
+    'abstract only · declined: landing_page_only'
+    >>> FullTextAvailability(cached=False).badge
+    'not cached'
+    >>> FullTextAvailability(cached=True, full_text=False, pmcid="PMC1").open_access
+    True
+    """
+
+    cached: bool
+    full_text: Optional[bool] = None
+    content_type: Optional[str] = None
+    full_text_attempted: bool = False
+    full_text_declined: Optional[str] = None
+    oa_status: Optional[str] = None
+    license: Optional[str] = None
+    pmcid: Optional[str] = None
+    doi: Optional[str] = None
+    year: Optional[str] = None
+    journal: Optional[str] = None
+
+    @property
+    def open_access(self) -> bool:
+        """True when some version is free to read: an open ``oa_status`` or a PMC copy."""
+        return (self.oa_status or "").lower() in OPEN_ACCESS_STATUSES or bool(self.pmcid)
+
+    @property
+    def badge(self) -> str:
+        """A short label for rendered pages and reports."""
+        if not self.cached:
+            return "not cached"
+        if self.full_text is None:
+            parts = ["availability not recorded"]
+        else:
+            parts = ["full text" if self.full_text else "abstract only"]
+        if self.oa_status:
+            parts.append(f"{self.oa_status} OA")
+        if self.license:
+            parts.append(self.license)
+        if not self.full_text and self.full_text_declined:
+            parts.append(f"declined: {self.full_text_declined}")
+        elif not self.full_text and self.full_text_attempted:
+            parts.append("fetch attempted")
+        return " · ".join(parts)
+
+
+def _frontmatter(text: str) -> Optional[dict]:
+    """The YAML header of a cached record, or None when it has none."""
     if not text.startswith("---"):
         return None
     end = text.find("\n---", 3)
     if end == -1:
         return None
-    frontmatter = yaml.safe_load(text[3:end])
-    if not isinstance(frontmatter, dict):
-        return None
-    if "full_text_available" in frontmatter:
-        return bool(frontmatter["full_text_available"])
-    content_type = frontmatter.get("content_type")
-    if not isinstance(content_type, str):
-        return None
-    # Mirror the authoritative mapping in etl/publication.py, which is a NEGATIVE list:
-    #   full_text_available = content_type not in ("unavailable", "abstract_only")
-    # An earlier positive allow-list here named only full_text_html and full_text_pdf, so
-    # every full_text_xml record -- 90 of them, including PMC-sourced green-OA bodies --
-    # resolved to None. None here means "not recorded", and a caller that reads it as "not
-    # cached" then tells the author to go cache a record that is already there.
-    normalized_content_type = content_type.lower()
-    if normalized_content_type in NO_FULL_TEXT_CONTENT_TYPES:
-        return False
-    return True
+    loaded = yaml.safe_load(text[3:end])
+    return loaded if isinstance(loaded, dict) else None
+
+
+def _optional_str(value: object) -> Optional[str]:
+    return None if value is None else str(value)
+
+
+@lru_cache(maxsize=None)
+def reference_availability(reference_id: str, publications_dir: Path) -> FullTextAvailability:
+    """Work out full-text availability for *reference_id* from its cache entry."""
+    text = _cached_text(reference_id, publications_dir)
+    if text is None:
+        return FullTextAvailability(cached=False)
+    header = _frontmatter(text) or {}
+    content_type = header.get("content_type")
+    full_text: Optional[bool] = None
+    if "full_text_available" in header:
+        full_text = bool(header["full_text_available"])
+    elif isinstance(content_type, str):
+        # A NEGATIVE list, matching etl/publication.py: an earlier positive allow-list
+        # here named only full_text_html and full_text_pdf, so every full_text_xml record
+        # resolved to "not recorded".
+        full_text = content_type.lower() not in NO_FULL_TEXT_CONTENT_TYPES
+    return FullTextAvailability(
+        cached=True,
+        full_text=full_text,
+        content_type=_optional_str(content_type),
+        full_text_attempted=bool(header.get("full_text_attempted", False)),
+        full_text_declined=_optional_str(header.get("full_text_declined")),
+        oa_status=_optional_str(header.get("oa_status")),
+        license=_optional_str(header.get("license")),
+        pmcid=_optional_str(header.get("pmcid")),
+        doi=_optional_str(header.get("doi")),
+        year=_optional_str(header.get("year")),
+        journal=_optional_str(header.get("journal")),
+    )
+
+
+def cached_full_text_available(
+    reference_id: str,
+    publications_dir: Path,
+) -> Optional[bool]:
+    """Return cached full-text availability, or `None` when not recorded or not cached."""
+    return reference_availability(reference_id, publications_dir).full_text

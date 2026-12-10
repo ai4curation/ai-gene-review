@@ -46,35 +46,14 @@ from aigr_benchmark.cli import benchmark_app
 from ai_gene_review.litscan.cli import litscan_app
 from ai_gene_review.shadow_issues.cli import shadow_issues_app
 from ai_gene_review.sequence_read.cli import sequence_read_app
-from ai_gene_review.tools.audit_fulltext_flags import audit as audit_flags
+from ai_gene_review.tools.full_text_requests import app as full_text_requests_app
 
 app = typer.Typer(help="ai-gene-review: Gene data ETL and review tool.")
 app.add_typer(litscan_app, name="litscan")
 app.add_typer(benchmark_app, name="benchmark")
 app.add_typer(shadow_issues_app, name="shadow-issues")
 app.add_typer(sequence_read_app, name="sequence-read")
-
-
-@app.command()
-def audit_fulltext_flags(
-    repo_root: Path = typer.Option(Path("."), help="Repository root."),
-    gene_dir: List[Path] = typer.Option(
-        None, help="Limit to specific gene directories; defaults to all of genes/."
-    ),
-    fix: bool = typer.Option(False, "--fix", help="Remove the stale flags, not just report."),
-) -> None:
-    """Report references flagged full_text_unavailable whose cached publication has full text.
-
-    No validator compares that pair, and the flag discourages extracting the evidence an
-    annotation needs, so the defect is silent. A stale flag on a reference with zero findings
-    is the signature: the flag suppressed the extraction. Exits non-zero if any remain.
-    """
-    try:
-        code = audit_flags(repo_root, gene_dir, fix, echo=typer.echo)
-    except FileNotFoundError as exc:
-        raise typer.BadParameter(str(exc)) from exc
-    if code:
-        raise typer.Exit(code=code)
+app.add_typer(full_text_requests_app, name="full-text-requests")
 
 
 @app.command()

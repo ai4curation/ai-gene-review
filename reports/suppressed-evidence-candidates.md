@@ -10,7 +10,9 @@ mislabel the reference, it suppressed the extraction. Those are the curation can
 Removing the flag (already done) does **not** re-extract the evidence — that is a reading task, not a
 mechanical one.
 
-Re-check the current state at any time with `just audit-fulltext-flags`.
+`audit-fulltext-flags` has since been retired with the flag itself: availability is now worked out
+from the publications cache, and a quote that needs the full text carries a `full_text_request`
+(`just full-text-requests`).
 
 ## Zero findings — highest priority
 
