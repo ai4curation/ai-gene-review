@@ -23,6 +23,14 @@ statement that phosphorylation of the regulatory Ser-59 on Plasmodium
 eIF2alpha is essential for completion of the erythrocytic cycle, but this review
 does not quote the uncached mutagenesis details.
 
+This round considered a `NEW` `GO:0032057` row for Ser-59-phosphorylated
+eIF2alpha inhibition of eIF2B. The row was not added because the cached
+PMID:22355110 record is abstract-only and the direct _P. berghei_ Ser-59
+mutagenesis evidence has not been read from the full text. The substrate-side
+mechanism is instead recorded as a knowledge gap and question for follow-up once
+the full paper or an equivalent direct parasite eIF2B-binding assay is
+available.
+
 ## PANTHER and PAINT
 
 The cached 2026_04 Swiss-Prot record maps `A0A509AJP9` to `PTHR10602:SF0`,
