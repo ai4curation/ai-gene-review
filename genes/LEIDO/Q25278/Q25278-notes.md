@@ -22,8 +22,8 @@ history rather than as evidence for a core cell-surface location.
 The structural constituent of ribosome and cytosolic large ribosomal subunit
 rows are direct matches to the mature-ribosome structural evidence. The generic
 ribosome and translation rows should be refined to cytosolic LSU and
-cytoplasmic translation. I kept broad RNA binding as a non-core
-family-architecture call because eL14 is a KOW-domain LSU protein, and I marked
-ribosomal large subunit biogenesis as over-annotated pending L. donovani
-depletion or precursor-rRNA experiments that would test whether RPL14 has an
-assembly-specific role beyond being a structural eL14 subunit.
+cytoplasmic translation. I refined the broad RNA binding row to rRNA binding
+because eL14 is a KOW-domain LSU protein, and I marked ribosomal large subunit
+biogenesis as over-annotated pending L. donovani depletion or precursor-rRNA
+experiments that would test whether RPL14 has an assembly-specific role beyond
+being a structural eL14 subunit.

@@ -30,8 +30,8 @@ review.
 - GO:0022625 cytosolic large ribosomal subunit is the correct complex/location.
 - GO:0005840 ribosome and GO:0006412 translation are true but should be refined
   to GO:0022625 and GO:0002181 cytoplasmic translation, respectively.
-- GO:0003723 RNA binding is plausible for an eL14 KOW-domain LSU protein but is
-  less informative than the structural-ribosome assignment.
+- GO:0003723 RNA binding is broad for an eL14 KOW-domain LSU protein and can
+  be refined to GO:0019843 rRNA binding.
 - GO:0042273 ribosomal large subunit biogenesis is over-propagated from
   TreeGrafter unless depletion data show that L. donovani RPL14 specifically
   participates in LSU assembly or rRNA maturation.
