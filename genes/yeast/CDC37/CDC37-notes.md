@@ -73,9 +73,13 @@ PR.
 
 ## 2026-10-01 Update: current GOA and PAINT alignment
 
-- Forced a current GOA and UniProt refresh. The current GOA snapshot has 19 rows,
-  collapsing to 18 review signatures because the live `PMID:15766533`
-  `GO:0005515` row appears with two Hsp90 supporting entities.
+- Forced a current GOA and UniProt refresh. `CDC37-goa.tsv` is 19 lines, which is
+  1 header line plus 18 annotation rows, and those 18 rows map one-to-one onto the
+  18 live review signatures. (An earlier version of this note read the 19 lines as
+  19 annotations and explained the gap as the live `PMID:15766533` `GO:0005515` row
+  collapsing two Hsp90 supporting entities into one signature. That was wrong: the
+  row appears exactly once, with the single `WITH/FROM` entity `UniProtKB:P02829`,
+  and no collapse takes place.)
 - Current PTHR12800 PAINT retains `GO:0006457` protein folding,
   `GO:0031072` heat shock protein binding, and `GO:0050821` protein
   stabilization on `PTN000980613`, adds `GO:1990565` HSP90-CDC37 chaperone
