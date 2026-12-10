@@ -55,9 +55,11 @@ were later fetched with full text after the transient NCBI 429 cleared.
   follows the same process-level shape already used by the P. berghei CDPK1 and
   CDPK3 reviews.
 - UniProt also curates the xanthurenic-acid-induced gametocyte activation and
-  exflagellation phenotypes at `ECO:0000269`, but these were not added as `NEW`
-  rows because the local GO snapshot only has broad gamete-generation terms that
-  do not capture activation of the malaria gametocyte.
+  exflagellation phenotypes at `ECO:0000269`. Calcium mobilization in activated
+  gametocytes is captured by the new `GO:0051281` row, but no separate
+  activation or exflagellation row was added because the local GO snapshot only
+  has broad gamete-generation terms that do not capture activation of the malaria
+  gametocyte.
 
 ## Candidate PAINT request
 
