@@ -80,8 +80,13 @@ class Triage(str, Enum):
     UNCHECKABLE = "uncheckable"
 
 
-def triage(grade: Optional[Grade], status: str, availability: FullTextAvailability) -> Triage:
+def triage(
+    grade: Optional[Grade], status: str, availability: FullTextAvailability, reference_id: str = "PMID:0"
+) -> Triage:
     """Decide what should happen next to one request.
+
+    Only PMID records are re-fetched (the warm sweep reads ``PMID_*.md``), so an
+    open-access DOI-only paper still needs someone with the full text.
 
     >>> closed = FullTextAvailability(cached=True, full_text=False)
     >>> oa = FullTextAvailability(cached=True, full_text=False, oa_status="gold")
@@ -91,6 +96,8 @@ def triage(grade: Optional[Grade], status: str, availability: FullTextAvailabili
     'unobtainable'
     >>> triage(Grade.UNVERIFIABLE, "OPEN", oa).value, triage(Grade.IN_ABSTRACT, "OPEN", closed).value
     ('oa_retry', 'needs_full_text')
+    >>> triage(Grade.UNVERIFIABLE, "OPEN", oa, "DOI:10.1/x").value
+    'needs_full_text'
     >>> triage(None, "OPEN", closed).value
     'uncheckable'
     """
@@ -102,7 +109,8 @@ def triage(grade: Optional[Grade], status: str, availability: FullTextAvailabili
         return Triage.FIX_QUOTE
     if status == "UNOBTAINABLE":
         return Triage.UNOBTAINABLE
-    return Triage.OA_RETRY if availability.open_access else Triage.NEEDS_FULL_TEXT
+    retryable = availability.open_access and reference_id.upper().startswith("PMID:")
+    return Triage.OA_RETRY if retryable else Triage.NEEDS_FULL_TEXT
 
 
 @dataclass(frozen=True)
@@ -150,7 +158,7 @@ def build_rows(quotes: List[RequestedQuote], publications_dir: Path) -> List[Req
             reason=str(q.request.get("reason")), status=status, note=q.request.get("note"),
             claims_to_check=list(q.request.get("claims_to_check") or []),
             quote=q.quote, grade=q.grade.value if q.grade else None,
-            triage=triage(q.grade, status, availability), availability=availability.badge,
+            triage=triage(q.grade, status, availability, q.reference_id), availability=availability.badge,
             oa_status=availability.oa_status, license=availability.license,
             doi=availability.doi, year=availability.year, journal=availability.journal,
         ))
@@ -185,8 +193,7 @@ def retry_open_access(rows: List[RequestRow], publications_dir: Path, limit: Opt
     """Re-run the public full-text fetch for open-access requested papers without full text."""
     from ai_gene_review.etl.publication_warm import warm_publications
 
-    only = {publications_dir / f"PMID_{rid.partition(':')[2]}.md"
-            for rid in _paper_ids(rows, Triage.OA_RETRY) if rid.upper().startswith("PMID:")}
+    only = {publications_dir / f"PMID_{rid.partition(':')[2]}.md" for rid in _paper_ids(rows, Triage.OA_RETRY)}
     stats = warm_publications(publications_dir=publications_dir, limit=limit,
                               retry_attempted=True, only=only)
     clear_publication_caches()
@@ -236,7 +243,7 @@ def detect_access(claimstore: Path) -> ClaimstoreAccess:
     if shutil.which("gh"):
         result = subprocess.run(
             ["gh", "api", f"repos/{CLAIMSTORE_REPO}", "--jq", ".permissions.push"],
-            capture_output=True, text=True,
+            capture_output=True, text=True, timeout=60,
         )
         if result.returncode == 0:
             can_push = result.stdout.strip() == "true"
@@ -263,22 +270,30 @@ def sync_signed_excerpts_from(clone: Path, root: Path = PROJECT_ROOT) -> Any:
     return report
 
 
-def requests_for_store(rows: List[RequestRow]) -> List[Dict[str, str]]:
+def requests_for_store(rows: List[RequestRow]) -> List[Dict[str, Any]]:
     """The input of go-claimstore's ``ingest-requests`` recipe: one entry per open request.
 
-    Each of ``claims_to_check`` is a target for an excerpt.
+    Each of ``claims_to_check`` is a target for an excerpt; ``note`` and ``claims_to_check``
+    are left out when the request has none.
 
     >>> row = RequestRow("genes/human/X/X-ai-review.yaml", "p", "PMID:1", "FIND_SUPPORT", "OPEN",
-    ...     None, ["c"], "q", "unverifiable", Triage.NEEDS_FULL_TEXT, "abstract only", None, None,
+    ...     "Fig. 3", ["c"], "q", "unverifiable", Triage.NEEDS_FULL_TEXT, "abstract only", None, None,
     ...     None, None, None)
-    >>> requests_for_store([row])
-    [{'reference_id': 'PMID:1', 'reason': 'FIND_SUPPORT', 'supporting_text': 'q', 'claims_to_check': ['c'], 'target': 'ai-gene-review:genes/human/X/X-ai-review.yaml'}]
+    >>> requests_for_store([row])[0]["claims_to_check"], requests_for_store([row])[0]["note"]
+    (['c'], 'Fig. 3')
     """
-    return [
-        {"reference_id": r.reference_id, "reason": r.reason, "supporting_text": r.quote or "",
-         "claims_to_check": r.claims_to_check, "target": f"ai-gene-review:{r.file}"}
-        for r in rows if r.triage in (Triage.NEEDS_FULL_TEXT, Triage.OA_RETRY)
-    ]
+    entries = []
+    for r in rows:
+        if r.triage not in (Triage.NEEDS_FULL_TEXT, Triage.OA_RETRY):
+            continue
+        entry: Dict[str, Any] = {"reference_id": r.reference_id, "reason": r.reason,
+                                 "supporting_text": r.quote or "", "target": f"ai-gene-review:{r.file}"}
+        if r.note:
+            entry["note"] = r.note
+        if r.claims_to_check:
+            entry["claims_to_check"] = r.claims_to_check
+        entries.append(entry)
+    return entries
 
 
 def _run(cmd: List[str], cwd: Path) -> None:
@@ -289,10 +304,11 @@ def _run(cmd: List[str], cwd: Path) -> None:
 def deposit(rows: List[RequestRow], clone: Path) -> None:
     """Tier 3: curate excerpts for the open requests in go-claimstore, validate, commit and push."""
     entries = requests_for_store(rows)
-    with tempfile.NamedTemporaryFile("w", suffix=".yaml", delete=False) as handle:
-        yaml.safe_dump({"requests": entries}, handle, sort_keys=False, allow_unicode=True)
     just = ["just", "--justfile", str(clone / "justfile"), "--working-directory", str(clone)]
-    _run([*just, "ingest-requests", handle.name], clone)
+    with tempfile.TemporaryDirectory() as tmp:
+        requests_file = Path(tmp) / "requests.yaml"
+        requests_file.write_text(yaml.safe_dump({"requests": entries}, sort_keys=False, allow_unicode=True))
+        _run([*just, "ingest-requests", str(requests_file)], clone)
     _run([*just, "validate"], clone)
     _run(["git", "add", "references_cache", "excerpts", "signed_excerpts", "cache"], clone)
     staged = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=clone)
@@ -426,9 +442,9 @@ def migrate_text(text: str, grade_quote) -> Tuple[str, Counter]:  # type: ignore
 def migration_files(root: Path = PROJECT_ROOT) -> List[Path]:
     """Curated files validated against the gene review schema that still use the old flag.
 
-    ``*-source-evidence.yaml`` sidecars keep their own provenance field of that name, and
-    ``history/``, ``analysis/`` and ``projects/`` hold records and snapshots that are not
-    rewritten.
+    ``*-source-evidence.yaml`` sidecars are not validated against this schema (their
+    reference entries are frozen copies, kept as recorded), and ``history/``, ``analysis/``
+    and ``projects/`` hold records and snapshots that are not rewritten.
     """
     candidates = [f for d in ("genes", "modules", "interpro", "gocams", "rules")
                   for f in (root / d).glob("**/*.yaml")]
@@ -518,7 +534,7 @@ def run(
         for r in rows:
             typer.echo(f"{r.triage.value:16} {r.reference_id:24} {r.reason:26} [{r.availability}] {r.file}: {r.path}")
             for claim in r.claims_to_check:
-                typer.echo(f"{'':16} claim to check: {claim}")
+                typer.echo(f"{'':16} claim to check: {' '.join(claim.split())}")
     if report:
         report.write_text(yaml.safe_dump(
             [{**asdict(r), "triage": r.triage.value} for r in rows], sort_keys=False, allow_unicode=True,

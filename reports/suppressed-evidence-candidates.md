@@ -104,3 +104,17 @@ The flag was wrong but did not stop the work.
 | `genes/worm/atf-4/atf-4-ai-review.yaml` | [23692540](https://pubmed.ncbi.nlm.nih.gov/23692540/) | 3 |
 | `genes/worm/csr-1/csr-1-ai-review.yaml` | [19123269](https://pubmed.ncbi.nlm.nih.gov/19123269/) | 1 |
 | `genes/worm/lbp-8/lbp-8-ai-review.yaml` | [30713071](https://pubmed.ncbi.nlm.nih.gov/30713071/) | 1 |
+
+## Full-text requests whose quote is not in the open-access full text (2026-12-10)
+
+A trial `just full-text-requests --limit 3` run fetched open-access full text for three
+migrated requests; none of the quotes is in it (each reads as a paraphrase). The cache updates
+were not committed. The requests now say `FIND_SUPPORT`, with the claim in `claims_to_check`.
+Once the warm sweep or a fetch caches the full text, each quote becomes a validation error until
+it is replaced with a verbatim passage.
+
+| gene review | PMID | claim to check |
+|---|---|---|
+| `genes/human/APEX1/APEX1-ai-review.yaml` | 10805771 | the paper describes UNG structures and does not assay APEX1 |
+| `genes/PSEPK/hpd/hpd-ai-review.yaml` | 15262943 | hpd mutants cannot grow on L-phenylalanine or L-tyrosine |
+| `genes/PSEPK/pilA/pilA-ai-review.yaml` | 11673428 | PilA appears after surface attachment, not in planktonic culture |

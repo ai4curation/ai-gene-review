@@ -17,6 +17,7 @@ from ai_gene_review.tools.full_text_requests import (
     held_full_texts,
     migrate_text,
     migration_files,
+    request_globs,
     requests_for_store,
     request_files,
     sync_signed_excerpts_from,
@@ -117,6 +118,15 @@ def test_migrate_text_refuses_a_shape_it_cannot_edit():
 def test_unchanged_text_is_byte_identical():
     doc = "id: P1\nreferences:\n- id: PMID:1\n  title: 'A: paper'\n"
     assert migrate_text(doc, grade_all(None))[0] == doc
+
+
+def test_sync_signed_excerpts_reads_the_shared_globs():
+    """``just sync-signed-excerpts`` passes no --referenced-in: LRV must read the list from config."""
+    from linkml_reference_validator.cli.shared import load_validation_config
+
+    config = load_validation_config(PROJECT_ROOT / "conf/reference_validator_config.yaml", load_custom_sources=False)
+    assert config.signed_excerpts_sync.referenced_in == request_globs(PROJECT_ROOT)
+    assert "genes/**/*-ai-review.yaml" in config.signed_excerpts_sync.referenced_in
 
 
 def test_repository_is_migrated():
