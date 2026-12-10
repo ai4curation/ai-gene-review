@@ -18,6 +18,6 @@
 ## Annotation Decisions
 - **`GO:0001764` (`neuron migration`, `IBA`, `IEA`)**: `ACCEPT` — core function conserved across 1:1 vertebrate `SF8` orthologs (`PMID:8602532`, `PMID:11861479`).
 - **`GO:0007158` (`neuron cell-cell adhesion`, `IBA`)**: `ACCEPT` — `Q0P4N7` sits inside `SF8` (`PTN002703251`) as a 1:1 ortholog of seed mouse `Astn1` (`MGI:MGI:1098567`).
-- **`GO:0016020` (`membrane`, `IBA`)**: `ACCEPT` — dual-pass integral membrane glycoprotein (`148..172` and `391..409`), sole membrane-level CC annotation in GOA on `Q0P4N7`.
+- **`GO:0016020` (`membrane`, `IBA`)**: `TOO_GENERAL` — true of this dual-pass integral membrane glycoprotein (`148..172` and `391..409`), but uninformative because it is entailed by the specific `GO:0005886` (`plasma membrane`) annotation asserted in this review.
 - **`GO:0005768` (`endosome`, `IBA`, `is_active_in`)**: `MARK_AS_OVER_ANNOTATED` — consistent with `human/ASTN1` and `mouse/Astn1`, endosome localization for `SF8` rests solely on ectopic RhoB-GFP co-transfection in HEK293T cells (`PMID:20573900`), and `is_active_in` misplaces `ASTN1`'s plasma-membrane adhesion function (`WRONG_QUALIFIER` recorded).
 - **`NEW` `GO:0098632` (`cell-cell adhesion mediator activity`, `ISS` from `PMID:8602532`, `UniProtKB:Q61137`)**: Proposed to capture the conserved core neuronal surface adhesion-ligand activity missing from GOA on `Q0P4N7`, matching `human/ASTN1` (`ISO`) and `mouse/Astn1` (`IDA`).

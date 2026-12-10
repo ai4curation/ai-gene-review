@@ -452,6 +452,7 @@ def main() -> None:
         "fniii_ip_flank_1177",
         "hairpin_ip_stack_1310",
         "ectodomain_disulfide_pairs_intact",
+        "ectodomain_disulfide_pairs_detail",
     ]
 
     rows_out: list[dict[str, object]] = []
@@ -466,15 +467,20 @@ def main() -> None:
         }
 
         disulf_intact = 0
+        disulf_details: list[str] = []
         for c1, c2 in O75129_ECTO_DISULFIDE_PAIRS:
             p1, p2 = map_a2.get(c1), map_a2.get(c2)
-            if (
+            r1 = format_mapped_site(seq, p1)
+            r2 = format_mapped_site(seq, p2)
+            is_intact = (
                 p1 is not None
                 and p2 is not None
                 and seq[p1 - 1] == "C"
                 and seq[p2 - 1] == "C"
-            ):
+            )
+            if is_intact:
                 disulf_intact += 1
+            disulf_details.append(f"{c1}-{c2}:{'Y' if is_intact else 'N'}({r1}/{r2})")
 
         p452, p453 = map_a2.get(452), map_a2.get(453)
         cleavage_str = f"{format_mapped_site(seq, p452)}/{format_mapped_site(seq, p453)}"
@@ -520,6 +526,7 @@ def main() -> None:
                 "fniii_ip_flank_1177": format_mapped_site(seq, map_a2.get(1177)),
                 "hairpin_ip_stack_1310": format_mapped_site(seq, map_a2.get(1310)),
                 "ectodomain_disulfide_pairs_intact": f"{disulf_intact}/8",
+                "ectodomain_disulfide_pairs_detail": ";".join(disulf_details),
             }
         )
 
