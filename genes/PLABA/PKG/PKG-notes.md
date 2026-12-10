@@ -49,9 +49,15 @@ were later fetched with full text after the transient NCBI 429 cleared.
 - New `GO:2000147 positive regulation of cell motility` and `GO:0045921
   positive regulation of exocytosis` rows were added because PKG regulates
   ookinete and sporozoite gliding through the cGMP-to-calcium signaling module
-  and regulates TRAP exposure from sporozoite micronemes. The motility term
+  and regulates TRAP exposure from sporozoite micronemes. A `GO:0051281 positive
+  regulation of release of sequestered calcium ion into cytosol` row was added to
+  capture the phosphoinositide-linked calcium-release arm. The motility term
   follows the same process-level shape already used by the P. berghei CDPK1 and
   CDPK3 reviews.
+- UniProt also curates the xanthurenic-acid-induced gametocyte activation and
+  exflagellation phenotypes at `ECO:0000269`, but these were not added as `NEW`
+  rows because the local GO snapshot only has broad gamete-generation terms that
+  do not capture activation of the malaria gametocyte.
 
 ## Candidate PAINT request
 
