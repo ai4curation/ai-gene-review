@@ -141,6 +141,8 @@ def test_resolved_request_says_it_can_be_removed(pubs, grading):
     [
         (REQUEST, True),
         ({"reason": "CHECK_FIGURES_TABLES"}, True),
+        ({"reason": "FIND_SUPPORT", "claims_to_check": ["a claim", "another claim"]}, True),
+        ({"reason": "FIND_SUPPORT", "claims_to_check": [{"not": "a string"}]}, False),
         ({"reason": "FIND_SUPPORT", "requested_by": "an-agent", "status": "UNOBTAINABLE"}, True),
         ({"reason": "VERIFY_SNIPPET_IN_CONTEXT", "status": "RESOLVED"}, False),  # never stored
         ({"reason": "PLEASE"}, False),

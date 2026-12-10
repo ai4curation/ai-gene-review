@@ -982,6 +982,8 @@ supported_by:
     full_text_request:
       reason: VERIFY_SNIPPET_IN_CONTEXT   # or FIND_SUPPORT, CHECK_FIGURES_TABLES
       note: Methods section, Fig. 3B
+      claims_to_check:                   # optional; each is a target for an excerpt
+        - the Fig. 3B localisation is nuclear, not cytoplasmic
       requested_by: your-handle          # optional
       status: OPEN                       # or UNOBTAINABLE; never "resolved"
 ```

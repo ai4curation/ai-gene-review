@@ -3765,6 +3765,11 @@ class FullTextRequest(ConfiguredBaseModel):
                        'Review',
                        'ConsistencyException']} })
     note: Optional[str] = Field(default=None, description="""Free-text detail for whoever takes the request on.""", json_schema_extra = { "linkml_meta": {'domain_of': ['FullTextRequest', 'ResidueMapping']} })
+    claims_to_check: Optional[list[str]] = Field(default=None, description="""Specific claims that whoever has the full text should check against it. Each listed claim is a target for an excerpt.""", json_schema_extra = { "linkml_meta": {'domain_of': ['FullTextRequest'],
+         'examples': [{'value': 'APEX1 knockdown reduces AP endonuclease activity in '
+                                'nuclear extracts'},
+                      {'value': 'the Fig. 3B localisation is nuclear, not '
+                                'cytoplasmic'}]} })
     requested_by: Optional[str] = Field(default=None, description="""Who raised the request (an ORCID, GitHub handle or agent name).""", json_schema_extra = { "linkml_meta": {'domain_of': ['FullTextRequest']} })
     status: Optional[FullTextRequestStatus] = Field(default=FullTextRequestStatus.OPEN, description="""OPEN until someone finds the full text cannot be obtained. Resolved is never stored: it is worked out from validation.""", json_schema_extra = { "linkml_meta": {'domain_of': ['GeneReview',
                        'ReferenceProteomeAssessment',

@@ -17,6 +17,7 @@ from ai_gene_review.tools.full_text_requests import (
     held_full_texts,
     migrate_text,
     migration_files,
+    requests_for_store,
     request_files,
     sync_signed_excerpts_from,
 )
@@ -131,9 +132,13 @@ def _record(pmid: str, full_text: bool, body: str, oa_status: str | None = None)
     )
 
 
+CLAIM = "the protein is nuclear in Fig. 3B"
+
+
 def _supported(reference_id: str, quote: str, status: str = "OPEN") -> dict:
     return {"reference_id": reference_id, "supporting_text": quote,
-            "full_text_request": {"reason": "VERIFY_SNIPPET_IN_CONTEXT", "status": status}}
+            "full_text_request": {"reason": "VERIFY_SNIPPET_IN_CONTEXT", "status": status,
+                                  "claims_to_check": [CLAIM]}}
 
 
 @pytest.fixture
@@ -173,6 +178,9 @@ def test_collect_triages_each_request(repo):
     assert rows[1].availability == "abstract only · gold OA"
     assert rows[2].availability == "full text"
     assert rows[0].path == "core_functions[0].supported_by[0]"
+    assert rows[0].claims_to_check == [CLAIM]
+    # open requests reach go-claimstore's ingest-requests input with their claims
+    assert [e["claims_to_check"] for e in requests_for_store(rows)] == [[CLAIM], [CLAIM]]
 
 
 @pytest.fixture
@@ -219,5 +227,7 @@ def test_cli_reports_every_tier(repo, claimstore, tmp_path, monkeypatch):
     assert "Tier 2 (go-claimstore read): signed excerpts added 1" in result.output
     assert "held in full text: 1 PMID:1" in result.output
     assert "Tier 3 (go-claimstore write): skipped: cannot check push access" in result.output
+    assert f"claim to check: {CLAIM}" in result.output
     rows = yaml.safe_load(report.read_text())
     assert [r["triage"] for r in rows] == ["needs_full_text", "oa_retry", "resolved", "unobtainable"]
+    assert rows[0]["claims_to_check"] == [CLAIM]

@@ -115,6 +115,7 @@ class RequestRow:
     reason: str
     status: str
     note: Optional[str]
+    claims_to_check: List[str]
     quote: Optional[str]
     grade: Optional[str]
     triage: Triage
@@ -147,6 +148,7 @@ def build_rows(quotes: List[RequestedQuote], publications_dir: Path) -> List[Req
         rows.append(RequestRow(
             file=q.file, path=q.path, reference_id=q.reference_id,
             reason=str(q.request.get("reason")), status=status, note=q.request.get("note"),
+            claims_to_check=list(q.request.get("claims_to_check") or []),
             quote=q.quote, grade=q.grade.value if q.grade else None,
             triage=triage(q.grade, status, availability), availability=availability.badge,
             oa_status=availability.oa_status, license=availability.license,
@@ -264,15 +266,17 @@ def sync_signed_excerpts_from(clone: Path, root: Path = PROJECT_ROOT) -> Any:
 def requests_for_store(rows: List[RequestRow]) -> List[Dict[str, str]]:
     """The input of go-claimstore's ``ingest-requests`` recipe: one entry per open request.
 
+    Each of ``claims_to_check`` is a target for an excerpt.
+
     >>> row = RequestRow("genes/human/X/X-ai-review.yaml", "p", "PMID:1", "FIND_SUPPORT", "OPEN",
-    ...     None, "q", "unverifiable", Triage.NEEDS_FULL_TEXT, "abstract only", None, None, None,
-    ...     None, None)
+    ...     None, ["c"], "q", "unverifiable", Triage.NEEDS_FULL_TEXT, "abstract only", None, None,
+    ...     None, None, None)
     >>> requests_for_store([row])
-    [{'reference_id': 'PMID:1', 'reason': 'FIND_SUPPORT', 'supporting_text': 'q', 'target': 'ai-gene-review:genes/human/X/X-ai-review.yaml'}]
+    [{'reference_id': 'PMID:1', 'reason': 'FIND_SUPPORT', 'supporting_text': 'q', 'claims_to_check': ['c'], 'target': 'ai-gene-review:genes/human/X/X-ai-review.yaml'}]
     """
     return [
         {"reference_id": r.reference_id, "reason": r.reason, "supporting_text": r.quote or "",
-         "target": f"ai-gene-review:{r.file}"}
+         "claims_to_check": r.claims_to_check, "target": f"ai-gene-review:{r.file}"}
         for r in rows if r.triage in (Triage.NEEDS_FULL_TEXT, Triage.OA_RETRY)
     ]
 
@@ -513,6 +517,8 @@ def run(
     if verbose:
         for r in rows:
             typer.echo(f"{r.triage.value:16} {r.reference_id:24} {r.reason:26} [{r.availability}] {r.file}: {r.path}")
+            for claim in r.claims_to_check:
+                typer.echo(f"{'':16} claim to check: {claim}")
     if report:
         report.write_text(yaml.safe_dump(
             [{**asdict(r), "triage": r.triage.value} for r in rows], sort_keys=False, allow_unicode=True,
