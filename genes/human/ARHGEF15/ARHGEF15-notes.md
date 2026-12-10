@@ -263,3 +263,13 @@ was imported from it.
   positive-regulation-of-Cdc42 term. The Cdc42 evidence is mouse brain and mouse retina plus
   one human knockdown; that is a knowledge gap and a `suggested_questions` item, not an
   assertion.
+
+## 2026-12-05 small-GTPase BP rework
+
+The option-C small-GTPase decision supersedes the older note that the BP branch
+should carry ARHGEF15 substrate identity. RHOA and CDC42 now stay on the
+accepted `GO:0005085` rows as `has_input` extensions. The human PMID:36929019
+`GO:0035025` row is remapped to the concrete actin-cytoskeleton term already
+supported by the same paper, and the Reactome `GO:0051056` row is treated as a
+whole-cycle bucket because its useful content is the RHOA/CDC42 GEF activity
+captured on the Reactome MF rows.

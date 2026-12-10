@@ -36,7 +36,10 @@ class LabelFixer:
         """Load all ontology caches into memory."""
         if not self.cache_dir.exists():
             print(f"Error: Cache directory not found at {self.cache_dir}")
-            print("Run 'just update-cache' first to build the cache.")
+            print(
+                "Run 'uv run python -m ai_gene_review.tools.build_ontology_cache "
+                "--ontology go' from the repository root to build the cache."
+            )
             return
 
         for cache_file in self.cache_dir.glob("*.tsv"):
