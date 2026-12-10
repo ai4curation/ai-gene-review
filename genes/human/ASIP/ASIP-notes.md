@@ -23,4 +23,4 @@
   - `TOO_GENERAL`: `2` (`GO:0005102` x2)
   - `MARK_AS_OVER_ANNOTATED`: `2` (`GO:0009755`, `GO:0048023`)
   - `REMOVE`: `2` (`GO:0005184` PAINT paralog over-propagation; `GO:0006091` legacy PINC linkage misannotation from `PMID:7937887`)
-  - `NEW`: `1` (`GO:0043473` `pigmentation` `IMP` from `PMID:11833005` / `PMID:36536132`)
+  - `NEW`: `1` (`GO:0043473` `pigmentation` `ISS` from `UniProtKB:Q03288` / `PMID:7757071` / `PMID:11833005`)

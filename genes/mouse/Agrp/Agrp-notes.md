@@ -9,14 +9,13 @@
 - **GO Ontology Sign & PAINT Audit**:
   - Core molecular function is `GO:0048019` (`receptor antagonist activity`, under `GO:0030547`); `GO:0005184` (`neuropeptide hormone activity`, x5) is retained as `KEEP_AS_NON_CORE` because `Agrp` is an experimental hypothalamic neuropeptide seed while `GO:0005184` sits under `GO:0030546` (`projects/LIGANDS_IN_SIGNALING.md`).
   - False PAINT `IBA` `GO:0070996` (`type 1 melanocortin receptor binding`) at `PANTHER:PTN002703177` is `REMOVE`d because both seeds sit inside actinopterygian branch `PANTHER:PTN002703182` (`Agrp-phylo.yaml`, `PTHR16551-tree-nodes.yaml`) and mammalian `Agrp` does not bind `Mc1r` (`PMID:9311920`, `PMID:9892020`).
-  - Missing `GO:0031779` (`melanocortin receptor binding`) is added as `NEW` (`IDA`, `PMID:9892020`).
+  - Specific central receptor-binding rows `GO:0031781` (`Mc3r`) and `GO:0031782` (`Mc4r`) are `ACCEPT`ed with direct mouse `Agrp` biochemical support (`PMID:9311920`, `PMID:9892020`), so parent `GO:0031779` is not proposed as a redundant `NEW` ancestor.
 
 ## 3. Reconciled Annotation Action Summary (`Agrp-ai-review.yaml`)
-- **Total reviewed entries**: `51` (`50` existing GOA rows + `1` `NEW` row):
+- **Total reviewed entries**: `50` (`50` existing GOA rows + `0` `NEW` rows):
   - `ACCEPT`: `26` (`GO:0005576` x6, `GO:0007218` x5, `GO:0008343` x3, `GO:0031781` x1, `GO:0031782` x1, `GO:0032100` x2, `GO:0048019` x2, `GO:0106072` x2, `GO:1904000` x1, `GO:2000253` x3)
   - `KEEP_AS_NON_CORE`: `11` (`GO:0005184` x5, `GO:0005796` x3, `GO:0009755` x1, `GO:0043025` x2)
   - `MODIFY`: `5` (`GO:0032098` x3 -> `GO:0032100`; `GO:0060259` x2 -> `GO:2000253`)
   - `TOO_GENERAL`: `3` (`GO:0005102` x1, `GO:0042755` x2)
   - `MARK_AS_OVER_ANNOTATED`: `2` (`GO:0007623`, `GO:0032868`)
   - `REMOVE`: `3` (`GO:0048571` long-day photoperiodism IEA; `GO:0060135` maternal pregnancy IEA; `GO:0070996` teleost-seeded PAINT `Mc1r` IBA)
-  - `NEW`: `1` (`GO:0031779` `IDA` from `PMID:9892020`)

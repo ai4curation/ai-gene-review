@@ -9,7 +9,7 @@
 - **CRISPR Resolution of Morpholino Artifacts & Subfunctionalization (`PMID:31178320` vs `PMID:20980662`)**:
   - Pioneer morpholino knockdown experiments (`PMID:20980662`) reported impaired white-background melanosome contraction (`GO:0043473` x2 `IMP` on `ZDB-MRPHLNO-150212-5` and `-6`).
   - Shainer et al. (`PMID:31178320`) generated germline `agrp2` (`asip2b`) CRISPR knockouts (`ZFIN:ZDB-GENO-200602-2`) and targeted pineal `AgRP2`-cell ablations, proving:
-    1. **`asip2b` is NOT required for background-adaptation melanosome aggregation/dispersion** -> both morpholino `GO:0043473` rows are `REMOVE`d with `ZFIN` `source_defects` (`PMID:20980662` finding marked `OVERTURNED`).
+    1. **`asip2b` is NOT required for white-background melanosome aggregation** (normal white-background aggregation in `agrp2` KOs and intact background adaptation after `AgRP2` cell ablation, though `agrp2` KOs show a modestly larger pigment coverage area after prolonged black-background exposure) -> both morpholino `GO:0043473` rows are marked `MARK_AS_OVER_ANNOTATED` with `SUSPECTED`/`CHECK` `ZFIN` `source_defects` (`PMID:20980662` white-background requirement marked `OVERTURNED` while in vitro `Mc1r`/`Mc4r` pharmacology stands).
     2. **`asip2b` is NOT required for feeding behavior** (`NOT | GO:0007631` `IMP` -> `ACCEPT`, whereas paralogous `agrpa` knockout reduces food intake) -> directly refutes unpruned PAINT feeding `IBA`s `GO:0008343` and `GO:2000253` propagated across `PTN002703182` (`REMOVE` with `asip2b-phylo.yaml` and `PTHR16551-tree-nodes.yaml` evidence; recommend `ADD_IRD` at `PTN002703183`).
     3. **Pre-optic `asip2b` neurons project to the pituitary vasculature and act via the circulation on `mc1r`/`mc4r`-expressing interrenal tissue to suppress basal and stress-evoked cortisol secretion** (`GO:0051463` `IMP` -> `ACCEPT`).
 
@@ -18,5 +18,6 @@
   - `ACCEPT`: `7` (`GO:0005576` x2, `GO:0007218` x1, `NOT | GO:0007631` x1, `GO:0051463` x1, `GO:0070996` x2)
   - `KEEP_AS_NON_CORE`: `2` (`GO:0005184` IBA, `GO:0009755` IEA)
   - `TOO_GENERAL`: `1` (`GO:0005102` IEA)
-  - `REMOVE`: `4` (`GO:0008343` PAINT IBA; `GO:2000253` PAINT IBA; `GO:0043473` x2 morpholino IMPs)
-  - `NEW`: `2` (`GO:0048019` `receptor antagonist activity` `IDA`; `GO:0031782` `type 4 melanocortin receptor binding` `IDA` from `PMID:20980662` / `PMID:31178320`)
+  - `MARK_AS_OVER_ANNOTATED`: `2` (`GO:0043473` x2 morpholino IMPs whose white-background aggregation defect was not reproduced in germline CRISPR knockouts)
+  - `REMOVE`: `2` (`GO:0008343` PAINT IBA; `GO:2000253` PAINT IBA)
+  - `NEW`: `2` (`GO:0048019` `receptor antagonist activity` `IDA`; `GO:0031782` `type 4 melanocortin receptor binding` `IDA` from `PMID:20980662` / ref `[36]` in `PMID:31178320`)
