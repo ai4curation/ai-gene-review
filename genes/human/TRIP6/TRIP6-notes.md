@@ -35,7 +35,7 @@ in the cached GOA publications, the UniProt record, the generated
   GO:0005515 rows are either refined to specific domain-binding activities or
   removed under the repository protein-binding policy while the specific
   receptor/kinase/nuclear-receptor binding rows are retained or refined.
-- The mouse chordate-embryonic-development Compara row projects a developmental
-  source to human TRIP6, but the direct human record supports focal-adhesion,
-  LPA2 and RIP2/NF-kappaB adaptor functions rather than a conserved embryonic
-  process annotation.
+- The mouse chordate-embryonic-development Compara row projects a source that
+  was not traced here. The direct human TRIP6 papers establish focal-adhesion,
+  LPA2 and RIP2/NF-kappaB adaptor functions but do not test chordate embryonic
+  development, so this review leaves the transfer unresolved.
