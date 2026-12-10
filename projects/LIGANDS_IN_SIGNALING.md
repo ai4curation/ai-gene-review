@@ -36,6 +36,40 @@ genes:
   - GALP
   - PENK
   - PDYN
+  - EDN2
+  - PNOC
+  - CCL19
+  - APOA1
+  - CCL21
+  - CCR7
+  - DLL4
+  - FLT1
+  - JAG1
+  - COL1A2
+  - COL2A1
+  - COL3A1
+  - PGF
+  - VEGFB
+  - VEGFC
+  - VEGFD
+  - POMC
+  - COL4A1
+  - COL10A1
+  - FGF1
+  - FGF2
+  - FGF3
+  - FGF7
+  - FGF8
+  - FGF9
+  - FGF10
+  - FGF19
+  - FGF21
+  - FGF23
+  - EGF
+  - EREG
+  - PDGFA
+  - PDGFB
+  - TGFB1
 manifest:
   artifacts:
     - href: https://claude.ai/artifact/J3MezLgjhawKdowHbNDKRJ
@@ -686,7 +720,11 @@ validators.
   PDYN, EDN2, PNOC, CCL19, APOA1 (#6802), CCL21, CCR7, DLL4 (#7270), FLT1 (new), JAG1, COL1A2,
   COL2A1, COL3A1 (revised) (#7542), VEGFA, PGF, VEGFB, VEGFC, VEGFD (revised to decision 4)
   (#7720), VEGFA protein-binding rows, EDN1, EDN3, POMC, COL4A1, COL10A1 (revised) (#7814),
-  FGF1, FGF2, FGF3, FGF7, FGF8, FGF9, FGF10, FGF19, FGF21, FGF23 (revised to decision 4) (#7891).
+  FGF1, FGF2, FGF3, FGF7, FGF8, FGF9, FGF10, FGF19, FGF21, FGF23 (revised to decision 4) (#7891),
+  EGF, EREG, PDGFA, PDGFB, TGFB1 (revised to decision 4) (#8097).
+- Module revisions: `fgfr_signaling` ligand steps moved from FGFR binding to growth factor
+  activity (paracrine FGFs) and hormone activity (endocrine FGFs), with the FGF review
+  cross-references restated (#8097).
 - PANTHER override: DLL1 placed in its Delta subfamily by a reasoned row in
   `panther-members-overrides.tsv`, as for DLL4 (#7814).
 - Family reviews: PTHR45836, PTHR11574, PTHR11304, PTHR11954, PTHR28606, PTHR14356, PTHR48488,
@@ -715,13 +753,13 @@ validators.
    representative. COL1A1, COL2A1 and COL3A1 now carry a receptor-ligand-activity core function
    for DDR signaling, and COL1A2 carries `contributes_to` it as a chain of the collagen I helix
    (the alpha-2(I) chain never forms a trimer on its own) (#7542); COL4A1 and COL10A1 now have
-   DDR ligand cores too (#7814). DLL4 is a representative
-   of the `notch_signaling` Delta ligand step, placed in `PTHR24044:SF320` by a reasoned row in
-   `panther-members-overrides.tsv` (UniProt's PTHR24049 cross-reference is an HMM best hit); DLL1
-   now has the same override (#7814).
-   The GPCR/hormone queue is done: POMC is reviewed and in the opioid module (#7814), EDN2 and PNOC are reviewed,
-   CCL19-CCR7 (with CCL21) and apoA-I-ABCA1 have modules, and angiotensin was already modelled
-   (`angiotensin_ii_receptor_signaling` has the AGT ligand step). Fas, CXCL8 and FGFR gaps already
+   DDR ligand cores too (#7814). DLL4 is a representative of the `notch_signaling` Delta ligand
+   step, placed in `PTHR24044:SF320` by a reasoned row in `panther-members-overrides.tsv`
+   (UniProt's PTHR24049 cross-reference is an HMM best hit); DLL1 now has the same override
+   (#7814). The GPCR/hormone queue is done: POMC is reviewed and in the opioid module (#7814),
+   EDN2 and PNOC are reviewed, CCL19-CCR7 (with CCL21) and apoA-I-ABCA1 have modules, and
+   angiotensin was already modelled (`angiotensin_ii_receptor_signaling` has the AGT ligand
+   step). Fas, CXCL8 and FGFR gaps already
    have modules with the ligand and need the hole-filling run. VEGFR-1/3 is now modelled:
    `vegfr_signaling` has PGF and VEGF-B ligand steps on VEGFR-1, VEGF-C and VEGF-D steps on
    VEGFR-3, and an FLT4 receptor step (#7720). FLT1 (VEGFR-1) has a review (#7542): VEGF and PlGF
@@ -747,8 +785,8 @@ validators.
 6. Check the fly over-annotation (O) calls against data before acting on them.
 7. **Decision 4 is applied unevenly.** EDN2, CCL19, CCL21, APOA1, PNOC, DLL4, JAG1 (#7542)
    and the VEGF family (#7720) MODIFY receptor-binding MF rows to the ligand activity; EDN1 and
-   EDN3 now follow it too, with hormone activity as the specific term (#7814). The VEGF family was reconciled in
-   place, as the curator delegated on 2026-12-05: VEGFA, PGF, VEGFC and VEGFD have growth factor
+   EDN3 now follow it too, with hormone activity as the specific term (#7814). The VEGF family
+   was reconciled in place, as the curator delegated on 2026-12-05: VEGFA, PGF, VEGFC and VEGFD have growth factor
    activity as their core MF and VEGFB has receptor ligand activity, with new VEGFR-1 or VEGFR-3
    signaling rows where a cited paper shows the ligand activating that receptor. VEGFA gets no
    VEGFR-1 signaling row: the cached papers show binding, not VEGF-A-induced VEGFR-1 signaling
@@ -760,19 +798,39 @@ validators.
    are growth factor activity for the paracrine FGFs and hormone activity for FGF19, FGF21 and
    FGF23; FGF19 gained a NEW hormone activity row. FGF11 to FGF14 are left out because they are
    intracellular and not receptor ligands. Follow-ups:
-   - `modules/fgfr_signaling.yaml` (statement cross-references around its FGF ligand steps)
-     still describes the old FGFR-binding cores for FGF1, FGF2, FGF7, FGF10, FGF19, FGF21 and
-     FGF23. Its ligand steps should use receptor ligand activity or the specific child, with
-     receptor selectivity (FGF7 and FGF10 to FGFR2b; FGF23 to FGFR1c with alpha-Klotho) carried on
-     the receptor input rather than in a binding term. This needs its own module PR.
+   - Done in #8097: `modules/fgfr_signaling.yaml` now gives the paracrine ligand step growth
+     factor activity and the endocrine step hormone activity, and its cross-references state the
+     current cores. For FGF21 and FGF23 only the binding half of the old statement was stale;
+     hormone activity was already right. Receptor selectivity (FGF7 and FGF10 to FGFR2b; FGF23
+     to FGFR1c with alpha-Klotho) stays in the representative-member descriptions.
    - FGF19's hormone activity row is TAS on PMID:19085950, which cites the serum measurement
      from an uncached primary paper (its reference 28); caching that paper would let the row be
      upgraded.
    - The FGF23 type 1 FGFR binding row summary still says "PAINT IBD placement within the FGF
      ligand family", while its node comment names the FGF23 orthology node PTN002608225; tighten
      it when FGF23 is next edited.
-9. **Further decision-4 families** from the corpus scan: EGF/EREG and the other EGFR ligands,
-   PDGF and TGF-beta ligands carry receptor-specific binding MF rows in the same pattern.
+9. **EGF, PDGF and TGF-beta ligands (#8097).** EGF, EREG, PDGFA, PDGFB and TGFB1 MODIFY their
+   receptor-specific binding rows to receptor ligand activity. Core MFs are growth factor
+   activity for EGF, EREG, PDGFA and PDGFB. TGFB1's two receptor-binding cores are merged into
+   one cytokine activity core. Points from review:
+   - **First exception to decision 4.** TGFB1's three type III receptor (betaglycan,
+     GO:0034714) binding rows are kept as non-core, not modified. Betaglycan has no signaling
+     domain and presents the ligand to the type II receptor, so TGF-beta1 binding it does not
+     change a receptor's activity in the sense of GO:0048018. This is the "replacement depends
+     on the protein" clause applied to a non-signaling co-receptor partner, and later
+     co-receptor binding rows should be judged the same way.
+   - **Where receptor identity lives.** After decision 4 a ligand's MF set no longer records
+     which receptor it acts on (EREG's EGFR/ERBB4 dual specificity, PDGF-AA's PDGFRalpha bias,
+     FGF7/FGF10's FGFR2-IIIb selectivity). It is in the core descriptions and the module
+     representative-member descriptions. Open for C. Mungall: should it be an annotation
+     extension (has_input or occurs_in the receptor), left to GO-CAM models, or left to modules?
+   - **Parent or child as the replacement.** Rows are modified to GO:0048018 even where the
+     specific child (growth factor, hormone or cytokine activity) is accepted on the gene's own
+     rows, on the grounds that binding evidence supports only the parent. A reviewer noted that
+     once the protein is accepted as the activating ligand, the child is equally supported. Open:
+     settle whether the replacement should be the child wherever that child is already accepted.
+   - Still to do: the other EGFR ligands (TGFA, HBEGF, BTC, AREG, EPGN) and PDGFC, PDGFD,
+     TGFB2 and TGFB3 have no reviews yet.
 
 ### How to rerun
 
