@@ -9,8 +9,18 @@
   PTN001278656 at the KRTCAP2 family root. The only seed is human Q8N6L1, an
   ortholog by the PANTHER tree with 48% identity over 134 aligned columns that
   span 99% of Q5Q995.
-- `just paint-losses IXOSC Q5Q995` reported no IRD or IKR loss on the Q5Q995
-  lineage.
+- The generated phylo file has `paint_slice: false`, and no
+  `interpro/panther/PTHR32001/PTHR32001-paint.tsv` slice was available for
+  this content PR. The review therefore does not assert a verified absence of
+  PTHR32001 PAINT losses.
+- A read-only query of the PANTHER 19 release bundle found a second IXOSC leaf
+  under the same PTN008643493 duplication: UniProtKB:B7PWJ5,
+  EnsemblGenome=ISCW008252, 135 aa, same PTHR32001:SF1 subfamily, and
+  near-identical to the reviewed Q5Q995 sequence. The Q5Q995 UniProt flatfile
+  also cross-references `VectorBase:ISCW008252`, while Q5Q995 is the reviewed
+  accession carrying the GOA rows, so the ISS rows in this review are made to
+  the reviewed Q5Q995/KTAP2_IXOSC representative of this KRTCAP2 locus rather
+  than assuming a single tick copy.
 - `just deep-research-falcon IXOSC Q5Q995 --fallback perplexity-lite` did not
   create a deep-research file because the configured environment only exposed
   `claude_code` and the fallback Perplexity provider was unavailable.
@@ -31,8 +41,8 @@ Q5Q995 but no OST complex, ER membrane, or protein-macromolecule adaptor rows
 despite the direct human KCP2 evidence behind Q8N6L1.
 
 Q5Q995 is outside the human seed leaf itself but remains in the same
-Bilateria-spanning KRTCAP2 subfamily, and no PAINT loss was reported on the tick
-lineage. PTHR32001 is therefore a candidate for PAINT propagation of:
+Bilateria-spanning KRTCAP2 subfamily. PTHR32001 is therefore a candidate for
+PAINT propagation of:
 
 - `GO:0008250` oligosaccharyltransferase complex, from human KCP2/STT3A-OST
   evidence.
