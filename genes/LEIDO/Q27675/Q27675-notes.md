@@ -18,11 +18,17 @@
   Sanchez et al. and Biswas et al. abstracts and the UniProt record.
 - Sanchez et al. showed that RAC-A, unlike RAC-B, has adenylate cyclase
   activity when expressed in *Xenopus* oocytes. Biswas et al. later identified
-  LdRAC-A as the major cAMP generator under phagolysosome-like conditions, so
-  the review accepts adenylate cyclase activity and cyclic nucleotide
-  biosynthesis and adds the narrower cAMP biosynthetic process.
+  LdRAC-A as the major cAMP generator under phagolysosome-like conditions. The
+  review accepts adenylate cyclase activity and adds the narrower cAMP
+  biosynthetic process; the InterPro2GO cyclic nucleotide biosynthesis row is
+  true but too general beside the cAMP-specific assertion.
 - Candidate PAINT/GOA scope query, not an asserted PAINT defect: Q27675 is in
   PTHR43081:SF1 and has no GO-Central IBA rows in the seeded L. donovani GOA
   snapshot; PTHR43081 should be checked for a PAINT node that can propagate
   adenylate cyclase activity and cAMP biosynthesis to Leishmania RAC-A-like
   branches while avoiding inactive RAC-B-like paralogs.
+- Follow-up after the 10:22 AI review changed the generic
+  GO:0009190 cyclic nucleotide biosynthetic process row to TOO_GENERAL,
+  limited the ISS plasma-membrane wording to the UniProtKB:Q99280 accession,
+  and added a BIOLOGY knowledge gap for RAC-A's unidentified ligand or
+  phagolysosome-condition activation cue.
