@@ -25,6 +25,13 @@
   identified CaBmt1 and CaBmt3 act together to generate
   Man-beta-1,2-Man-beta-1,2-[Man-alpha-1,2]n products from alpha-1,2-linked
   oligomannosides.
+- Ueno et al. 2013 is abstract-only in `publications/PMID_23101887.md` and is
+  cited by UniProt's BMT1 FUNCTION comment. Its abstract reports that
+  `mnn4`/`bmt1` double-mutant mannan lacks N-linked beta-1,2-mannosides and
+  induces higher IL-6, IL-12p40 and TNF-alpha production by mouse dendritic
+  cells than wild-type mannan; this supports the host-recognition context of
+  the acid-stable beta-mannan chain but not a direct BMT1 immune-response GO
+  row.
 - The reviewed BMT1 papers support Bmt1 beta-1,2-mannosyltransferase activity
   and roles in phosphopeptidomannan and O-mannan beta-1,2-oligomannoside
   synthesis, but no checked primary paper directly localized native
