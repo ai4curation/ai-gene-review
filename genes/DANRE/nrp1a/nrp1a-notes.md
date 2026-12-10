@@ -27,8 +27,8 @@ kinase or other catalytic domain** — the central fact for the GO:0005021 rows 
 
 ## ZFIN TrEMBL duplication (not covered here)
 
-The same ZFIN IDA GO:0005021 annotation from PMID:12142468 that sits on this Swiss-Prot entry
-is also carried, by ZFIN, on eight TrEMBL `nrp1a` isoform accessions:
+The IDA GO:0005021 annotation from PMID:12142468 on this Swiss-Prot entry is assigned by UniProt.
+ZFIN makes the same annotation from the same paper on eight TrEMBL `nrp1a` isoform accessions:
 A0AC58IPN6, A0AC58IPN7, A0AC58IPN8, A0AC58IPN9, A0AC58IPP0, A0AC58IPP1, A0AC58IPP2 and
 Q1RLY9 (confirmed in QuickGO). **This review covers only the Swiss-Prot entry Q8QFX6.** The
 GO:0005021 correction requested below (to GO:0015026 / GO:0038085) applies equally to those
@@ -77,13 +77,13 @@ second replacement term as well as an accepted core function.
   intersegmental vessel sprouting and tip-cell filopodia in zebrafish. ACCEPT (filopodium
   assembly) and ACCEPT (sprouting migration) as core endothelial outputs.
 - KEEP_AS_NON_CORE: GO:0001570 vasculogenesis, GO:0001755 neural crest cell migration,
-  GO:0009611 response to wounding, GO:0030424 axon, GO:0005925 focal adhesion — all real
+  GO:0009611 response to wounding, GO:0030424 axon, GO:0005925 focal adhesion, GO:0038084 VEGF
+  signaling pathway (not TOO_GENERAL: GO:0048010 is a sibling under GO:0007167, so it does not
+  entail GO:0038084) — all real
   neuropilin-1 contexts (several propagated from mammalian experiments in the clade) that are
   peripheral to the gene's core VEGF/semaphorin co-receptor function. No zebrafish paper in
   the GOA tests the wounding, neural-crest or focal-adhesion rows directly.
-- TOO_GENERAL: GO:0016020 membrane (plasma membrane is asserted), GO:0038084 VEGF signaling
-  pathway (the specific GO:0048010 VEGF receptor signaling pathway is asserted as core),
-  GO:0120035 regulation of plasma-membrane-bounded cell projection organization (GO:0051491
+- TOO_GENERAL: GO:0016020 membrane (plasma membrane is asserted), GO:0120035 regulation of plasma-membrane-bounded cell projection organization (GO:0051491
   filopodium assembly is a descendant and is accepted).
 
 ## Open questions
