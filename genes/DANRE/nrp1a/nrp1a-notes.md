@@ -93,3 +93,24 @@ second replacement term as well as an accepted core function.
 - nrp1a vs nrp1b sub-functionalisation: Fantin et al. show redundancy in trunk ISV
   angiogenesis; the distinct developmental roles of the two co-orthologs (and whether either
   carries a non-redundant semaphorin/axon-guidance role) are not settled by the cited papers.
+
+## Follow-up revisions (2026-12-11)
+
+Carried from the optional suggestions on the approving review of ai4curation/ai-gene-review#8132.
+
+- The ZFIN half of the GO:0005021 request now has its own `source_defects` entry with
+  `resource: ZFIN` (record ZFIN:ZDB-GENE-030519-2), so `just export-source-defects` routes it to
+  ZFIN. QuickGO, queried 2026-12-11 with geneProductId=A0AC58IPN6,...,Q1RLY9 and
+  goId=GO:0005021, returned one ZFIN IDA row from PMID:12142468 (dated 2010-04-27) on each of
+  the eight TrEMBL accessions listed above, next to the InterPro2GO / ARBA IEA rows.
+- The GO:0001755 and GO:0009611 IBA rows are rows where nrp1a is itself a seed. The ZFIN
+  grounding, from the same QuickGO query on A0AC58IPN6: GO:0001755 neural crest cell migration,
+  IMP, PMID:16860789 (Sato et al. 2006, nrp1a morpholino); GO:0060055 angiogenesis involved in
+  wound healing (a GO:0009611 descendant), IMP, PMID:31167777 (Lowe et al. 2019, nrp1a knockout
+  in heart regeneration). Both abstracts are now cached and quoted on those rows. In the Sato
+  abstract nrp1a is expressed in lateral plate mesoderm, not in the crest, and the crest
+  migrating towards it is proposed rather than shown [PMID:16860789 "We propose that a population
+  of sema3D-dependent neural crest cells follow a novel migratory pathway, perhaps toward
+  nrp1A-expressing LPM"]. Both rows stay non-core.
+- The GO:0017154 IBA row now quotes the `/note="CUB 1"` and `/note="CUB 2"` lines with their
+  DOMAIN coordinates.
