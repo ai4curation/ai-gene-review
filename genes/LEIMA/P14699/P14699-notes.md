@@ -15,12 +15,13 @@
 - A manual look at the PMC2188794 full text reinforced the empty GO review: the
   authors reported that anti-clone-20 fusion-protein antibodies did not
   significantly surface-label promastigotes and noted that the 250 kDa proteins
-  could still be intracellular or secreted.
+  could still be intracellular or secreted; the passage is quoted in the review
+  as PMID:3502718 `supporting_text_fulltext`.
 - No candidate PAINT request was recorded because UniProt maps P14699 to no
   PANTHER family. The record's only orthology cross-reference is eggNOG
-  `KOG0241`, a kinesin-like group; P14699 has no annotated kinesin motor domain
-  or InterPro/PANTHER model, so this lone KOG assignment does not change the
-  no-curatable-family conclusion.
+  `KOG0241`, a kinesin-like group. KOG0241 is a plausible lead for full-length
+  LmjF.16.1460, but the 214-aa fragment is too small to support a motor
+  annotation or candidate PAINT request and has no InterPro/PANTHER model.
 - The reviewed UniProt sequence is assembled from two sources: PMID:3502718
   supplies residues 1-115, while residues 116-214 come from an unpublished
   Wallis direct submission to EMBL/GenBank/DDBJ from 1989.

@@ -17,13 +17,16 @@ text, and the local UniProt record.
   14-amino-acid repeats and maps it to TriTrypDB locus `LmjF.16.1460`, but it
   lists no experimentally supported function, no resolved subcellular location,
   and no InterPro or PANTHER family. Its eggNOG `KOG0241` cross-reference is a
-  kinesin-like orthologous group, but the reviewed 214-aa P14699 fragment has no
-  annotated kinesin motor domain and the assignment does not resolve a
-  curatable clone-20 repeat-antigen family.
+  kinesin-like orthologous group. The 214-aa P14699 sequence covers too little
+  of the approximately 250 kDa clone-20 antigens to test whether the full-length
+  locus is a kinesin-like protein whose stalk carries the repeats, and the
+  assignment does not by itself resolve a curatable clone-20 repeat-antigen
+  family.
 - The Wallis and McMaster full text confirms that the anti-clone-20 fusion
   protein antibodies recognized total denatured *L. major* proteins but did not
   significantly surface-label promastigotes, so the paper itself left the
-  clone-20 proteins' native location unresolved.
+  clone-20 proteins' native location unresolved. This PMC2188794 passage is
+  quoted in the P14699 review as PMID:3502718 `supporting_text_fulltext`.
 
 ## Annotation conclusions
 
@@ -35,7 +38,9 @@ P14699 product, and the UniProtKB record has no transmembrane, signal-peptide,
 or family features that would justify a new membrane or surface annotation.
 
 No PAINT request is made because the UniProt record carries no PANTHER family.
-The KOG0241 kinesin-like assignment is discordant with the fragment's lack of a
-motor-domain annotation and does not change that conclusion. The open
-classification question is whether the historical clone-20 fragment corresponds
-to a full-length repeat-antigen family that InterPro or PANTHER should model.
+The KOG0241 kinesin-like assignment is an unconfirmed lead for the full-length
+LmjF.16.1460 product, not a basis for a motor-activity annotation on this
+fragment or a candidate PAINT request without a PANTHER model. The open
+classification question is whether LmjF.16.1460 is a kinesin-like protein whose
+stalk carries the clone-20 repeats or instead corresponds to a full-length
+repeat-antigen family that InterPro or PANTHER should model separately.
