@@ -105,13 +105,17 @@ slots:
     description: Supporting text from the full-text PDF when the full text cannot be committed to the repository.
       This is an interim solution for cases where we have access to full text but cannot share it publicly.
       Unlike supporting_text, this field is not validated against cached publication text.
-  full_text_unavailable:
-    range: boolean
+  full_text_request:
+    range: FullTextRequest
+    inlined: true
     description: >-
-      Whether the full text of the cited publication is unavailable to the
-      repository, so a quote may come from text that is not cached. Its effect
-      on validation depends on where it is set; see the slot_usage on
-      SupportingTextInReference. It never excuses a references[].findings quote.
+      A request for someone with the cited publication's full text to check
+      this quote or claim. Whether the full text is available is never stored
+      here: it is worked out from the publications cache entry when a page is
+      rendered or a file is validated. A request is resolved, and never marked
+      so, when its supporting_text exactly matches a signed excerpt, or (for
+      VERIFY_SNIPPET_IN_CONTEXT only) validates against cached full text.
+      Lists and works through requests with `just full-text-requests`.
   evidence_type:
     range: EvidenceType
     description: Source GO evidence code (e.g., IDA, IBA, ISS, TAS), or an explicitly supported ECO identifier when the source supplies no GO shorthand.
@@ -765,7 +769,6 @@ classes:
       - findings
       - is_invalid
       - publication_type
-      - full_text_unavailable
       - reference_review
     slot_usage:
       id:
@@ -1122,7 +1125,6 @@ classes:
     slots:
       - statement
       - supporting_text
-      - full_text_unavailable
       - reference_section_type
       - record_section
       - finding_review
@@ -1151,19 +1153,54 @@ classes:
       - reference_id
       - supporting_text
       - supporting_text_fulltext
-      - full_text_unavailable
+      - full_text_request
       - reference_section_type
       - record_section
     slot_usage:
-      full_text_unavailable:
+      full_text_request:
         description: >-
-          Declares that the cited publication's full text is not cached, so this
-          quote may come from it. The quote is still checked against the cache: if
-          it is not found and the cached record is abstract-only, has no body or is
-          not cached, validation warns instead of failing. If the cached record
-          holds full text the flag is stale: a quote found there warns that the
-          flag should be removed, and a quote not found there is an error. A quote
+          Asks for this quote to be checked against the full text. The quote is
+          still checked against the cache: if it is not found and the cached
+          record holds no full text, validation warns instead of failing. If the
+          quote exactly matches a signed excerpt, or (VERIFY_SNIPPET_IN_CONTEXT
+          only) validates against cached full text, the request is resolved and
+          validation says it can be removed. If the cached record
+          holds full text and the quote is not in it, that is an error. A quote
           read from a PDF that cannot be cached belongs in supporting_text_fulltext.
+
+  FullTextRequest:
+    description: >-
+      A request for someone with access to a publication's full text to check a
+      claim. Shared with the other mechs (mechmaker evidence model). Only the
+      request is stored; availability is worked out from the publications cache,
+      and resolution from whether the quote matches a signed excerpt or (for
+      VERIFY_SNIPPET_IN_CONTEXT only) validates against cached full text.
+    attributes:
+      reason:
+        range: FullTextRequestReason
+        required: true
+        description: What the full text is needed for.
+      note:
+        range: string
+        description: Free-text detail for whoever takes the request on.
+      claims_to_check:
+        range: string
+        multivalued: true
+        description: >-
+          Specific claims that whoever has the full text should check against
+          it. Each listed claim is a target for an excerpt.
+        examples:
+          - value: APEX1 knockdown reduces AP endonuclease activity in nuclear extracts
+          - value: the Fig. 3B localisation is nuclear, not cytoplasmic
+      requested_by:
+        range: string
+        description: Who raised the request (an ORCID, GitHub handle or agent name).
+      status:
+        range: FullTextRequestStatus
+        ifabsent: string(OPEN)
+        description: >-
+          OPEN until someone finds the full text cannot be obtained. Resolved is
+          never stored: it is worked out from validation.
 
   # ============== Module KB Classes ==============
   #
@@ -5761,13 +5798,38 @@ enums:
       NONE:
         description: Not relevant to this gene's function (a candidate for removal from the references)
 
+  FullTextRequestReason:
+    description: Why a claim needs someone with the full text.
+    permissible_values:
+      VERIFY_SNIPPET_IN_CONTEXT:
+        description: >-
+          The quote is believed to come from the full text, which the repository
+          does not hold; check it there, in context.
+      FIND_SUPPORT:
+        description: >-
+          The claim needs a supporting quote from the full text, for example
+          because the current quote is not in the paper.
+      CHECK_FIGURES_TABLES:
+        description: The claim rests on figures, tables or supplementary data.
+
+  FullTextRequestStatus:
+    description: >-
+      Stored states of a full-text request. Resolved is never stored: a request
+      is resolved when its quote exactly matches a signed excerpt, or (for
+      VERIFY_SNIPPET_IN_CONTEXT only) validates against cached full text.
+    permissible_values:
+      OPEN:
+        description: Not yet resolved; tools may keep trying to obtain the full text.
+      UNOBTAINABLE:
+        description: Someone tried and could not obtain the full text; tools stop retrying.
+
   ReferenceCorrectnessEnum:
     description: >-
       Reviewer's overall manual assessment of a reference's trustworthiness, spanning both citation
       correctness (does the identifier point to the intended paper that supports its use) and
       scientific soundness (is that paper's claim reliable). Single-valued: record the most salient
       issue and elaborate in review_notes. Complements is_invalid (retracted/replaced) and
-      full_text_unavailable.
+      full_text_request.
     permissible_values:
       VERIFIED:
         description: Identifier resolves to the intended paper, which supports how it is used, with no soundness concerns
