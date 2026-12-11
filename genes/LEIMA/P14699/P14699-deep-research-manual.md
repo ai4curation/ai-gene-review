@@ -3,7 +3,8 @@
 `just deep-research-falcon LEIMA P14699 --fallback perplexity-lite` could not
 produce a provider research file in this workspace because the configured
 remote research providers were unavailable. I therefore built the P14699 review
-from the cached UniProt-cited primary paper and the local UniProt record.
+from the cached UniProt-cited primary paper, a manual check of its open PMC full
+text, and the local UniProt record.
 
 ## Key evidence
 
@@ -15,7 +16,14 @@ from the cached UniProt-cited primary paper and the local UniProt record.
 - The UniProtKB P14699 entry records clone 20 as a fragment with four
   14-amino-acid repeats and maps it to TriTrypDB locus `LmjF.16.1460`, but it
   lists no experimentally supported function, no resolved subcellular location,
-  and no InterPro or PANTHER family.
+  and no InterPro or PANTHER family. Its eggNOG `KOG0241` cross-reference is a
+  kinesin-like orthologous group, but the reviewed 214-aa P14699 fragment has no
+  annotated kinesin motor domain and the assignment does not resolve a
+  curatable clone-20 repeat-antigen family.
+- The Wallis and McMaster full text confirms that the anti-clone-20 fusion
+  protein antibodies recognized total denatured *L. major* proteins but did not
+  significantly surface-label promastigotes, so the paper itself left the
+  clone-20 proteins' native location unresolved.
 
 ## Annotation conclusions
 
@@ -27,6 +35,7 @@ P14699 product, and the UniProtKB record has no transmembrane, signal-peptide,
 or family features that would justify a new membrane or surface annotation.
 
 No PAINT request is made because the UniProt record carries no PANTHER family.
-The open classification question is whether the historical clone-20 fragment
-corresponds to a full-length repeat-antigen family that InterPro or PANTHER
-should model.
+The KOG0241 kinesin-like assignment is discordant with the fragment's lack of a
+motor-domain annotation and does not change that conclusion. The open
+classification question is whether the historical clone-20 fragment corresponds
+to a full-length repeat-antigen family that InterPro or PANTHER should model.

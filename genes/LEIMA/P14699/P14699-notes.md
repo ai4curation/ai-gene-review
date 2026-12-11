@@ -10,8 +10,17 @@
   repeats.
 - No `NEW` GO rows were added. The cloned fragment is a membrane-antiserum hit
   and the anti-clone-20 fusion-protein antibodies recognized high-molecular
-  weight parasite proteins, but the accessible abstract does not establish a
-  molecular activity, a precise cellular component, or a direct biological
-  process for P14699.
+  weight parasite proteins, but the cached abstract does not establish a
+  molecular activity, subcellular location, or cellular role for P14699.
+- A manual look at the PMC2188794 full text reinforced the empty GO review: the
+  authors reported that anti-clone-20 fusion-protein antibodies did not
+  significantly surface-label promastigotes and noted that the 250 kDa proteins
+  could still be intracellular or secreted.
 - No candidate PAINT request was recorded because UniProt maps P14699 to no
-  PANTHER family.
+  PANTHER family. The record's only orthology cross-reference is eggNOG
+  `KOG0241`, a kinesin-like group; P14699 has no annotated kinesin motor domain
+  or InterPro/PANTHER model, so this lone KOG assignment does not change the
+  no-curatable-family conclusion.
+- The reviewed UniProt sequence is assembled from two sources: PMID:3502718
+  supplies residues 1-115, while residues 116-214 come from an unpublished
+  Wallis direct submission to EMBL/GenBank/DDBJ from 1989.
