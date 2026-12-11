@@ -20,9 +20,9 @@ Key curation decisions:
   because the assay localized a triple ING2 PHD-domain PI(5)P probe rather than
   endogenous full-length ING2.
 - Mouse Ing2 ISS/IEA rows for spermatogenesis and male meiosis were kept as
-  non-core; the more specific male germ-line stem-cell asymmetric division row
-  was left undecided because the cached mouse paper supports meiotic progression
-  and spermatogenesis rather than that exact stem-cell process.
+  non-core; the more specific male germ-line stem-cell asymmetric division rows
+  were marked over-annotated because the cached mouse paper supports meiotic
+  progression and spermatogenesis rather than that exact stem-cell process.
 - The PI(5)P binding row was narrowed from generic phosphoinositide binding to
   `GO:0010314` based on Gozani et al. 2003.
 - SAP30/FAM60A-derived ComplexPortal rows were accepted where the Sin3-HDAC

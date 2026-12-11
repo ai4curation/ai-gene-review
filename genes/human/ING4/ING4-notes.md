@@ -20,4 +20,5 @@ Key curation decisions:
   where the cached papers supported ING4-dependent cellular effects.
 - H3K14 acetyltransferase contribution was accepted and H4K5/H4K8/H4K12 rows
   were kept as non-core from UniProt's BRPF-versus-JADE HBO1/KAT7 split; the
-  negated H4K16 row was accepted as a non-H4K16 KAT7 activity boundary.
+  negated H4K16 row stays undecided until the full Doyon 2006 text can verify
+  the lysine-specific boundary.
