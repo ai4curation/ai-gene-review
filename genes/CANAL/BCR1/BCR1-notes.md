@@ -76,9 +76,9 @@ immunoprecipitation arrays [PMID:19779551,
 "orf19.723BCR1USV1Transcription factorBiofilm regulationXXXX"]. The same paper
 deleted 33 genes whose transcripts were She3-bound and reported that about one
 third had solid-medium filamentation defects. The cached full text does not
-state which deletion phenotype belonged to BCR1, so that row is kept as a
-secondary broad filamentation phenotype rather than promoted into a core
-BCR1 function.
+state which deletion phenotype belonged to BCR1, so that row is left undecided
+while the independently checked Homann row retains a secondary broad
+filamentation phenotype.
 
 Guan et al. identified a separate acidic-pH context in which bcr1/bcr1 loss
 increased filamentation, leading to the signed `GO:1900742` row [PMID:37933972,
