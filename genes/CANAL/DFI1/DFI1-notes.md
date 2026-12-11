@@ -14,6 +14,11 @@
   biofilm-forming conditions. That supports treating the GO:0007155 cell
   adhesion row as an over-annotation of an agar-invasion phenotype rather than
   as a broad cell-adhesion function.
+- Zucchi et al. also found that dfi1 null mutants are hypersensitive to
+  caspofungin, Congo Red and Calcofluor White, while the signaling-dead
+  dfi1G273,277L mutant remained drug-resistant and the pcz6 CPP1/cpp1 bypass
+  restored invasion without rescuing cell-wall-drug sensitivity. This separates
+  the wall-maintenance output from the matrix-dependent Cek1/invasion output.
 - Davis, Zucchi and Kumamoto 2013 showed that the Dfi1 C-terminal tail binds
   calmodulin in vitro. RKAA and WWQQ changes in the predicted 1-5-8-14
   calmodulin-binding motif reduced or abolished calmodulin binding, and
@@ -42,3 +47,7 @@
 - Add `GO:0009277 fungal-type cell wall` as a proposed direct localization
   because a Dfi1 subpopulation remains wall-linked after detergent extraction
   and is released from isolated cell walls by enzymatic digestion.
+- Do not add `GO:0031505 fungal-type cell wall organization` from the
+  caspofungin, Congo Red and Calcofluor White hypersensitivity phenotypes
+  alone. The phenotypes show that Dfi1 is required for cell-wall integrity, but
+  not that it directly builds or reorganizes the wall.
