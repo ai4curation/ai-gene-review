@@ -37,8 +37,9 @@ performs `GO:1990570 GDP-mannose transmembrane transport`, and GO currently
 lacks an exact `GDP-mannose import into Golgi lumen` child for that process.
 LPG2 can also mediate GDP-Fuc uptake in Leishmania microsomes and purified
 proteoliposomes, supporting `GO:0005457 GDP-fucose transmembrane transporter
-activity` as a secondary biochemical activity of unknown in vivo relevance;
-GDP-Man is the direct substrate connected to the phosphoglycan-repeat defect.
+activity` as a secondary biochemical activity. GDP-Ara uptake is supported by
+the same assays but currently lacks an exact GO activity term. GDP-Man is the
+direct substrate connected to the phosphoglycan-repeat defect.
 
 The generic `GO:0016020 membrane` UniProtKB-SubCell row is true because the
 protein has ten predicted transmembrane helices, but it is too general beside

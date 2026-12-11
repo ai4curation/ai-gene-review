@@ -21,10 +21,12 @@
 - Direct functional rows added: `GO:0005458 GDP-mannose transmembrane
   transporter activity` and `GO:1990570 GDP-mannose transmembrane transport`
   from the purified-protein liposome assay, `GO:0005457 GDP-fucose
-  transmembrane transporter activity` as a secondary in vitro activity,
-  `GO:0015297 antiporter activity` from GMP exchange, and `GO:0000139 Golgi
-  membrane` from the active tagged LPG2 Golgi localization plus transmembrane
-  topology.
+  transmembrane transporter activity` as a non-core secondary biochemical
+  activity, `GO:0015297 antiporter activity` from GMP exchange, and
+  `GO:0000139 Golgi membrane` from the active tagged LPG2 Golgi localization
+  plus transmembrane topology. GDP-Ara uptake has similar assay support but no
+  exact GO term, so the review proposes a new
+  GDP-arabinose-specific transporter term.
 - The seeded host-process IMP was marked `MARK_AS_OVER_ANNOTATED`. Its cached
   abstract supports LPG-dependent Syt XI exclusion from Leishmania vacuoles,
   while LPG2 is the upstream Golgi GDP-Man transporter required to synthesize
