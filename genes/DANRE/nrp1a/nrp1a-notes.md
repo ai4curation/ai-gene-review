@@ -77,7 +77,7 @@ second replacement term as well as an accepted core function.
   intersegmental vessel sprouting and tip-cell filopodia in zebrafish. ACCEPT (filopodium
   assembly) and ACCEPT (sprouting migration) as core endothelial outputs.
 - KEEP_AS_NON_CORE: GO:0001570 vasculogenesis, GO:0001755 neural crest cell migration,
-  GO:0009611 response to wounding, GO:0030424 axon, GO:0005925 focal adhesion, GO:0038084 VEGF
+  GO:0030424 axon, GO:0005925 focal adhesion, GO:0038084 VEGF
   signaling pathway (not TOO_GENERAL: GO:0048010 is a sibling under GO:0007167, so it does not
   entail GO:0038084) — all real
   neuropilin-1 contexts (several propagated from mammalian experiments in the clade) that are
@@ -111,6 +111,10 @@ Carried from the optional suggestions on the approving review of ai4curation/ai-
   abstract nrp1a is expressed in lateral plate mesoderm, not in the crest, and the crest
   migrating towards it is proposed rather than shown [PMID:16860789 "We propose that a population
   of sema3D-dependent neural crest cells follow a novel migratory pathway, perhaps toward
-  nrp1A-expressing LPM"]. Both rows stay non-core.
+  nrp1A-expressing LPM"]. Both roles are non-core. GO:0001755 stays KEEP_AS_NON_CORE. Following
+  review on PR 8185, GO:0009611 is MODIFY to GO:0060055 angiogenesis involved in wound healing:
+  that descendant is what ZFIN asserts on nrp1a, and the knockout result quoted on the row supports
+  it [PMID:31167777 "The regenerating hearts of nrp1a mutants were less vascularized"]. The two
+  papers are now also declared in `references` with a `reference_review`.
 - The GO:0017154 IBA row now quotes the `/note="CUB 1"` and `/note="CUB 2"` lines with their
   DOMAIN coordinates.
