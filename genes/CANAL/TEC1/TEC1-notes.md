@@ -12,14 +12,15 @@ mating phenotype, and two heterologous adhesion rows.
   al. tagged TEC1 with GFP/myc and recovered WPRE-containing pheromone-response
   promoters by anti-myc ChIP in white cells. Nobile et al. used a custom Tec1
   antibody for whole-genome ChIP-chip in biofilm-grown cells and called 76
-  Tec1-bound intergenic regions. The TEA/ATTS InterPro row and the PAINT IBA
-  rows are therefore kept, while the broad `GO:0043565` row is refined to
-  `GO:0000978`.
+  Tec1-bound intergenic regions. The `GO:0003700` rows with local activator
+  evidence are refined to `GO:0001228`, the PAINT Pol II transcription-factor
+  IBA row is kept at its unsigned term, and the broad `GO:0043565` row is
+  refined to `GO:0000978`.
 - The `GO:0001216` row from Wakade et al. is refined to the Pol II-specific
-  activator term and supported with the Nobile biofilm ChIP-chip/direct-target
-  analysis. Wakade et al. measured reduced filament initiation in mouse ears
-  rather than a transcription activator molecular function, so that CGD
-  reference is recorded as a source defect.
+  activator term and supported with Wakade's in vivo target-expression analysis
+  plus the Nobile biofilm ChIP-chip/direct-target analysis. Wakade et al.'s
+  Figure 6 connects Tec1 to expression of filamentation-associated transcription
+  factors and hypha-specific genes, so the CGD reference is retained.
 - The PAINT `GO:0005667` transcription-regulator-complex row is marked
   over-annotated. The direct Candida papers identify Tec1 DNA binding and
   Tec1-dependent transcription, not a named stable Tec1-containing complex.
