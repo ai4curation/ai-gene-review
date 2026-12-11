@@ -21,3 +21,7 @@ and the curated UniProt record.
 - enzyme regulator activity -> enzyme activator activity (GlnE) MODIFY.
 - positive regulation of nitrogen utilization (IMP, PMID:12366843) MODIFY to GO:0006808 since the reported effect is mixed in sign (limits Ntr expression, enables recovery).
 - NEW: ADP binding (GO:0043531), PMID:17190799.
+
+## 2026-12-10
+
+PMID:10231487 explicitly establishes activation of NtrB phosphatase by purified E. coli GlnK. Added the demonstrated activity to core_functions and the primary reference, preserving every existing machine annotation payload. The suggested question now concerns relative physiological contributions, and the experiment extends rather than repeats the established purified assay. Read the cached abstract; the in vitro result does not by itself establish all in vivo states.
