@@ -19,3 +19,8 @@
 - UniProt P14700 is only a 53-residue fragment and has no InterPro/PANTHER
   family. There is therefore no candidate PAINT request: no PANTHER node exists
   for Lm39 propagation in *L. major* or the zero-IBA TriTrypDB taxa.
+- The generic UniProt `Membrane` row is over-annotated. The 1987
+  membrane-antiserum expression-library screen discovered clone 39 but did not
+  localize it, and the 1994 anti-repeat-peptide immunoEM abstract places
+  Lm39-repeat proteins at the ER and other membrane-bounded cytoplasmic
+  structures without resolving membrane topology.

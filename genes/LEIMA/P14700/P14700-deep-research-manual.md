@@ -23,11 +23,20 @@ the two Wallis primary papers on Lm39/clone 39.
 ## Annotation conclusions
 
 The sole existing GOA row maps the UniProt generic `Membrane` subcellular
-location to `GO:0016020`. The later Lm39 immunoelectron microscopy paper makes
-the broad membrane localization plausible and adds direct support for an
-endoplasmic reticulum annotation, but the abstract does not distinguish ER
-membrane from lumen and does not identify a specific cytoplasmic membrane
-organelle for the non-ER signal.
+location to `GO:0016020`. The later Lm39 immunoelectron microscopy paper adds
+direct support for an endoplasmic reticulum annotation, but the abstract does
+not distinguish ER membrane from lumen and the report of other "membraneous
+structures" should be read as membrane-bounded cytoplasmic structures, not as
+proof that the Lm39-repeat proteins are embedded in or attached to a bilayer.
+The current P14700 sequence is only a 53-aa fragment of a product represented by
+a 7.5-kb transcript, so the absence of TM or signal features on the fragment
+also does not rule out membrane association by the full-length protein.
+
+The 1994 localization rests on antibodies raised against a synthetic Lm39
+repeat peptide. Because the abstract reports antibody reactivity with
+"proteins" in the plural, the ER signal is best attributed to the class of
+Lm39-repeat-bearing proteins rather than uniquely to a single current Friedlin
+locus until the full text and the contemporary gene model are resolved.
 
 No molecular-function or biological-process annotation is warranted. The
 original membrane-antiserum screen was a discovery assay for repeat-antigen
