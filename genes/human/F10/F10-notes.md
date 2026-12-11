@@ -51,3 +51,62 @@ The exact reviewed baseline is e8fb9a8340c4bc5cb1123fe132f52fa2870e7782. The pri
 This checkpoint supersedes the preceding checkpoint’s use of GO:0031638 as the sole replacement for the two broad proteolysis rows. Both remain MODIFY, now to GO:0016485 protein processing, with explicit summaries. Current definition/parentage and the same independently read human prothrombin/PAR2 evidence plus curated VII/V/VIII catalyst models support activation-related processing across enzyme precursors, procofactors and receptor substrates. Factor V intermediates and VIII inactivation are kept distinct. No redundant parent/child assertion or new core was added. The TOR row remains UNDECIDED with its positive PMID support and original rule provenance preserved; only the method reference is removed from supported_by.
 
 All 58 imported source objects, 42 references and their availability fields, description, single core, absent alternative-products field, DRAFT status and zero NEW/quotation counts remain fixed. Counts remain 43 ACCEPT, two MODIFY, ten KEEP_AS_NON_CORE and three UNDECIDED. Availability still means complete-original access: 6323392 and 6587384 have complete original sources; 14718574 has positive selected excerpts but not established complete-main access. This does not edit cached availability metadata or expand any earlier read scope. Prior notes are retained as dated checkpoints. Private schema/GOA and ontology-proof receipts accompany the revision; ROOT owns canonical checks, history and publication.
+
+
+## 2026-12-02 — weekly compliance pass
+
+Mechanical evidence-completeness pass only. **No action, term, qualifier, reference
+identity, availability field or core-function assignment was changed**, and no
+annotation was added or removed: the counts remain 58 contexts (43 ACCEPT, two MODIFY,
+ten KEEP_AS_NON_CORE, three UNDECIDED), 42 references, one core function, status DRAFT.
+This review was selected because its weighted compliance (43.96) was the lowest of the
+five ClinGen coagulation-cascade genes in this batch (F10, F5, F8, F9, F13A1).
+
+What was added:
+
+- `review.summary` on the 41 contexts that had only a `reason`. Each is a one-sentence
+  restatement of what the row asserts, in the register of the existing summaries; none
+  introduces a claim absent from the row's own `reason`.
+- `supporting_text` on `supported_by` entries that previously cited a reference without
+  quoting it, plus a small number of additional PMID entries where a quotation from an
+  already-cited reference substantiates the row. This is explicitly permitted by the
+  campaign instructions ("Concise publication quotations may be added when they help
+  substantiate a claim"); the earlier checkpoints' "zero quotation" count reflected the
+  instruction text as it then stood. Every quotation is a verbatim substring of the
+  immutable cached publication or cached Reactome entry — 198 verified by
+  `just validate-quotes`, zero not found, zero unchecked. Inherited quotations and caches
+  are untouched.
+- `findings` on the 38 references that have quotable cached text (20 Reactome events, 13
+  publications, counting both lanes). The four GO_REF entries keep an empty list: a
+  GO_REF has no quotable body, so the gap is not closable and is left visible rather than
+  filled with paraphrase.
+- `hypothesis` on both suggested experiments, stating the proposition each would falsify.
+- `supporting_text` on all six `core_functions[0].supported_by` entries.
+
+Evidence-pairing choices worth recording:
+
+- The extracellular-region rows (15–29) are Reactome model assertions; their independent
+  support is PMID:6587384's description of factor X as "a plasma protein participating in
+  the middle phase of the blood coagulation cascade", not a localisation experiment. The
+  distinction the earlier checkpoints drew between modeled compartments and measured
+  locations is preserved in the reasons and is not overstated by the added quotations.
+- The plasma-membrane rows (36–48) are supported by PMID:17469850's measured
+  dissociation constants of 30–60 nM for factor X and Xa binding 100 nm phospholipid
+  vesicles, and by PMID:22409427's statement that the Gla domain is essential for
+  prothrombin activation in prothrombinase. Both describe peripheral, calcium- and
+  lipid-dependent association; neither implies an integral membrane segment.
+- The ER- and Golgi-lumen rows (30–35) are supported by PMID:3011603's prepro-protein
+  leader sequence and by PMID:39880037, whose cryo-EM structures place the carboxylase in
+  the ER membrane. PMID:39880037 also supplies two facts specific to this gene that the
+  review had not used: the **factor X propeptide is the highest-affinity substrate of the
+  four VKDPs tested (<1 nM)**, and the glutamate poised in the catalytic site of the FX
+  complex is **E+6** of the mature sequence. Both are recorded as reference findings. They
+  do not change any annotation: F10 remains the carboxylation substrate, GGCX the enzyme.
+- Two quotations added in a first pass were withdrawn before commit (PMID:14718574's
+  closing sentence about candidate marker proteins on rows 24 and 29). The sentence is
+  verbatim but does not name factor X, so it does not substantiate the row; PMID:6587384
+  already carries those rows.
+- The four non-core binding rows (6–9) and the three UNDECIDED migration/TOR rows are
+  unchanged, per the campaign instructions. `just validate` therefore still reports four
+  `protein_binding_policy` warnings, which are the expected computed status for this
+  project and are reported rather than suppressed.
