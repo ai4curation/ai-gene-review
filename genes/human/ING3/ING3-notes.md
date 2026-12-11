@@ -16,5 +16,7 @@ Key curation decisions:
   accepted.
 - NuA4 histone acetyltransferase complex rows were accepted from the ING3/NuA4
   human evidence and the eumetazoan PAINT node.
-- Rows whose cached support was abstract-only, indirect, or too specific for the
-  non-catalytic ING3 subunit were left undecided rather than removed.
+- Piccolo NuA4 and the contributes_to H4 acetyltransferase row were accepted;
+  direct `enables` rows for specific H4 lysine acetyltransferase activities were
+  marked as over-annotated because ING3 is a non-catalytic reader subunit rather
+  than KAT5 itself.

@@ -18,6 +18,9 @@ Key curation decisions:
 - Chromatin binding, chromosome localization, H3K4me3 reader activity, the
   histone acetyltransferase complex rows and the MOZ/MORF rows were accepted
   from ING5 ChIP/biochemical evidence plus the PTHR10333 PAINT nodes.
+- Generic DNA-templated transcription rows were kept as non-core because the
+  chromatin acetyltransferase complexes can act at promoters but the broad
+  process term is peripheral to the core histone-acetyltransferase-complex role.
 - Growth and apoptosis rows with direct ING5 evidence were kept as non-core.
 - Developmental and hemopoiesis rows were left undecided because they are
   downstream contexts of MOZ/MORF biology and the cached ING5 evidence does not

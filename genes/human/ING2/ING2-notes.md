@@ -23,4 +23,8 @@ Key curation decisions:
   non-core; the more specific male germ-line stem-cell asymmetric division row
   was left undecided because the cached mouse paper supports meiotic progression
   and spermatogenesis rather than that exact stem-cell process.
-- SAP30/FAM60A-derived ComplexPortal rows were marked as over-annotated.
+- The PI(5)P binding row was narrowed from generic phosphoinositide binding to
+  `GO:0010314` based on Gozani et al. 2003.
+- SAP30/FAM60A-derived ComplexPortal rows were accepted where the Sin3-HDAC
+  ING2 repression claim was true and annotated with source defects where the
+  cited reference itself covered another Sin3 subunit.
