@@ -31,8 +31,11 @@ IBA export enabled before the node can propagate IBAs into QuickGO.
   over-specific for CDPK4 itself. CDPK4 associates with the MCM2-7/Cdt1/ORC
   complex and phosphorylates SOC1 upstream of S-phase entry, but the current
   evidence does not show CDPK4 directly executes the origin-loading event.
-- `GO:0005634` nucleus is refined to `GO:0005694` chromosome because the 2017
-  localization evidence specifically resolves the myristoylated large isoform
-  to a chromatin-associated pool.
+- `GO:0005634` nucleus is refined to `GO:0000228` nuclear chromosome because
+  the 2017 localization evidence places a small myristoylated large-isoform pool
+  possibly on chromatin, and a eukaryotic chromosome pool preserves the nuclear
+  location claim.
 - The cytoplasm rows are retained as non-core broad localizations under the
-  eukaryotic cytoplasm policy; no current assay resolves them to cytosol.
+  eukaryotic cytoplasm policy. The 2017 IFA and fractionation show a largely
+  soluble population, but cytoplasm is still non-core beside the membrane and
+  possible chromatin pools.
