@@ -37,10 +37,10 @@ mating phenotype, and two heterologous adhesion rows.
   auxiliary in vivo filament-initiation regulator, and the 2012 biofilm paper
   specifically notes that the tec1/tec1 biofilm defect is not caused by a
   general inability to form hyphae.
-- The `GO:0007617` glucose-depletion mating row is modified to negative
-  regulation of conjugation with cellular fusion because Huang et al. found
-  TEC1 deletion promotes white-cell mating and ectopic Tec1 expression represses
-  it.
+- The CGD `GO:0007617` glucose-depletion mating row is recorded as a wrong-term
+  lateral/sign correction to negative regulation of conjugation with cellular
+  fusion because Huang et al. found TEC1 deletion promotes white-cell mating and
+  ectopic Tec1 expression represses it.
 - The PMID:15039365 NOT row for `GO:0044114` is removed. Staib et al. support
   only Tec1-independent SAP5 promoter activation in two animal models; later
   mouse-ear imaging directly contradicts a broad claim that host development is
