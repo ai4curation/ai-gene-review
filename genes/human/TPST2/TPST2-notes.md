@@ -16,7 +16,7 @@ PR and the Reactome records cited by the seeded GOA rows.
   while R-HSA-9668148 is a disease event for a nonsulfated F8 variant and is not
   primary positive evidence for the TPST enzymes. R-HSA-8954262 is uncached here,
   so rows sourced to it are kept on primary TPST biochemistry and topology instead
-  of uncached PODXL2 event text. R-HSA-156584 is a cytosolic SULT pathway; TPST2
+  of uncached event text. R-HSA-156584 is a cytosolic SULT pathway; TPST2
   consumes PAPS but the cited event is not the right Reactome source for TPST2.
 - The GO_REF:0000054 ER row traces to an expressed-fusion localization pipeline.
   Because TPST2 is a type-II Golgi membrane resident and only transits through
