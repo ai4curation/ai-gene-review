@@ -12,7 +12,9 @@ PMID:21696602 supports chemokine-triggered flotillin caps at T-lymphocyte uropod
 
 PMID:23983584 directly supports the negated apical plasma membrane rows: the paper localizes flotillins to the basolateral membrane and subapical vesicles of human enterocytes, but not to the apical membrane.
 
-Manual review found FLOT1 support for general plasma membrane, membrane raft, endosome, flotillin complex, BACE1/DAT cargo sorting, cadherin junctions, T-cell uropods, TLR3 signaling and macrophage podosome matrix degradation, but no direct human evidence that FLOT1 itself is localized at a sarcolemma, presynapse, presynaptic active zone, glutamatergic synapse or GABA-ergic synapse.
+PMID:25204797 shows that FLOT1 shRNA attenuates poly-I:C uptake and TLR3-mediated endothelial inflammatory activation, but the proposed mechanism is caveolin-dependent ligand transport rather than direct work in the TLR3 signaling pathway.
+
+Manual review found FLOT1 support for general plasma membrane, membrane raft, endosome, flotillin complex, BACE1/DAT cargo sorting, cadherin junctions, T-cell uropods and macrophage podosome matrix degradation, but no direct human evidence that FLOT1 itself is localized at a sarcolemma, presynapse, presynaptic active zone, glutamatergic synapse or GABA-ergic synapse.
 
 The PMID:24046456 lamellipodium row was left UNDECIDED because the cached abstract supports cell-cell junctions and cortical F-actin but not lamellipodia. The PMID:23319823 NF-kappaB row was left UNDECIDED because the cached abstract links both flotillins to NF-kappaB hyperactivation in ESCC without exposing row-specific FLOT1 loss-of-function evidence. The PMID:21399631 dopaminergic-synapse rows were kept as non-core because its mouse midbrain dopaminergic-neuron assays show that Flot1 knockdown blocks PMA-regulated DAT surface reduction and AMPH-induced dopamine efflux, supporting a specialized DAT context that is peripheral to FLOT1's broad membrane-scaffold role.
 
