@@ -24,6 +24,6 @@
 - Kept GO:0005634 nucleus as the core location.
 - Kept GO:0030619 U1 snRNA binding and GO:0030627 pre-mRNA 5'-splice site binding as the specific RNA contacts.
 - Kept GO:0008270 zinc ion binding as a non-core structural cofactor of the N-terminal matrin-type zinc finger.
+- Kept GO:0000387 spliceosomal snRNP assembly as non-core: a U1-specific protein that binds U1 snRNA plausibly contributes structure to its particle, but the stable U1 snRNP and 5'-splice-site recognition are the core assertions for B7Q2M2.
 - Modified GO:0003729 mRNA binding to GO:0030627 pre-mRNA 5'-splice site binding because the UniRule evidence describes a contact with unspliced pre-mRNA.
 - Marked GO:0003676 nucleic acid binding too general because this review keeps the specific U1 snRNA and pre-mRNA 5'-splice-site binding rows.
-- Marked GO:0000387 spliceosomal snRNP assembly as over-annotated because the U1-C family evidence supports function in a mature U1 snRNP during initial spliceosome assembly, not assembly of the snRNP particle itself.
