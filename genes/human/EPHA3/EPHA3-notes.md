@@ -64,3 +64,7 @@ hand:
   describes actin/myosin; UNDECIDED.
 - Extracellular region rows reflect the secreted isoform 2 [UniProt "SUBCELLULAR LOCATION:
   [Isoform 2]: Secreted"]; kept non-core.
+
+## Follow-up (after PR 8184 merged)
+
+- The PMID:11877430 WRONG_GENE source defect now quotes all five UniProt FT DOMAIN entries (Eph LBD, the two fibronectin type-III repeats, the kinase domain and the SAM domain), so the domain-architecture argument rests on the record rather than on prose.
