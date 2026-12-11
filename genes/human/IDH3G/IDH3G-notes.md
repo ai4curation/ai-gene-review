@@ -20,10 +20,10 @@ This split explains the PAINT pattern in PTHR11835. IDH3A keeps direct
 activity from the metazoan regulatory branch containing IDH3G. The old ISS and
 TAS `enables GO:0004449` rows on IDH3G therefore over-assign alpha-subunit
 catalysis to a regulatory subunit and were marked over-annotated, while IDH3G
-itself still contributes to GO:0004449 because Asp215G and Arg97G are part of
-the shared active site [PMID:16737955; PMID:14555658]. The TCA-cycle and
-isocitrate-process rows were kept because IDH3G directly regulates the IDH3
-reaction.
+itself still contributes to GO:0004449 because gamma-Asp215 and gamma-Arg97,
+Asp254 and Arg136 in P51553 numbering, are part of the shared active site
+[PMID:16737955; PMID:14555658]. The TCA-cycle and isocitrate-process rows were
+kept because IDH3G directly regulates the IDH3 reaction.
 
 The 2025 X-linked retinitis pigmentosa paper is cached only as an abstract, but
 the abstract itself states that IDH3G encodes the mitochondrial IDH3 gamma
