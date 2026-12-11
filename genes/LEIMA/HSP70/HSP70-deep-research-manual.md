@@ -12,9 +12,9 @@ PMID:17054823 is a later comparative study of HSP70 locus organization and expre
 
 ## PTHR19375 and missing IBA
 
-The seeded P14834 GOA snapshot contains only InterPro2GO ATP-binding and ATP-hydrolysis IEA rows. It has no GO-Central IBA rows from PTHR19375. Because UniProtKB:P14834 is a fragmentary LmjF.28.2780-linked representative and LmjF.28.2780 may have a distinct full-length UniProtKB accession, the review records the missing IBA as a candidate accession-scope PAINT/GOA query rather than a checked explanation.
+The seeded P14834 GOA snapshot contains only InterPro2GO ATP-binding and ATP-hydrolysis IEA rows. It has no GO-Central IBA rows from PTHR19375. The sibling L. donovani review at `genes/LEIDO/HSP70` describes the same absence for full-length P17804, so the review records the missing HSP70-family IBA rows as a PAINT/GOA export-scope or near-zero-IBA taxon query rather than a P14834-specific fragment-scoping explanation.
 
-The cached PTHR19375 PAINT slice includes ancestral positive IBD rows at `PTN000452648` for `GO:0016887` ATP hydrolysis activity, `GO:0031072` heat shock protein binding, and `GO:0044183` protein folding chaperone. The review adds `GO:0044183` because PTHR19375's family-root Hsp70 chaperone placement is sound for an Hsp70-family LmjF.28.2780 product and is absent from the seeded snapshot.
+The cached PTHR19375 PAINT slice includes ancestral positive IBD rows at `PTN000452648` for `GO:0016887` ATP hydrolysis activity, `GO:0031072` heat shock protein binding, `GO:0042026` protein refolding, and `GO:0044183` protein folding chaperone. The review adds the ATP-dependent chaperone child `GO:0140662` because PTHR19375's family-root Hsp70 chaperone placement is sound for an Hsp70-family LmjF.28.2780 product, the accepted rows already support ATP binding and hydrolysis, and the chaperone row is absent from the seeded snapshot. The `GO:0044183` seeds bracket `PTN000452648`, while the `GO:0031072` and `GO:0042026` seeds all fall under PTN002321897 rather than spanning both root branches, so those sibling rows are left as lower-priority PAINT leads pending L. major HSP70-specific evidence.
 
 No cytoplasm row is added. P14834 has no UniProt subcellular-location comment and no seeded cellular-component row. The HSP70 fragment has the expected Hsp70 family architecture but no direct LmjF.28.2780 localization assay in the cached abstracts.
 
@@ -22,3 +22,4 @@ No cytoplasm row is added. P14834 has no UniProt subcellular-location comment an
 
 - `GO:0005524` ATP binding: accept. UniProt records the Hsp70 ATPase_NBD and Hsp70-family InterPro signatures on the P14834 fragment.
 - `GO:0016887` ATP hydrolysis activity: accept. P14834 is an Hsp70-family protein with the ATPase_NBD InterPro hit, and PTHR19375 places ATP hydrolysis at the ancestral Hsp70/DnaK node.
+- `GO:0140662` ATP-dependent protein folding chaperone: add by curator inference from the PTHR19375 protein-folding-chaperone PAINT root node and the accepted Hsp70 ATP-binding/ATP-hydrolysis rows.
