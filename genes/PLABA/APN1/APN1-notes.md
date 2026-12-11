@@ -15,11 +15,19 @@
   characterized P. falciparum APN1 ortholog `Q8IE02`, so the PANTHER
   AP-endonuclease and base-excision repair rows are plausible but still
   inferred.
+- `PMID:31386260` is newly cached as abstract-only and verifies that
+  P. falciparum APN1 is a mitochondrial Zn/Mn-dependent AP endonuclease with
+  3'-phosphatase activity. The abstract supports transfer of those two
+  molecular functions to P. berghei APN1 but not transfer of the 3'-5'
+  exonuclease or nucleotide-incision repair activities seen in other EndoIV
+  homologs.
 - `PTHR21445` / `PTN001086974` is useful for AP endonuclease and base-excision
-  repair, but it also propagated a nucleus row to P. berghei APN1. Because the
-  direct P. berghei paper reports exclusive mitochondrial localization, the
-  candidate PAINT follow-up is to remove the nuclear propagation from the
-  mitochondrial Plasmodium APN1 branch.
+  repair and plausibly supports 3'-phosphatase transfer, but it also propagated
+  a nucleus row to P. berghei APN1 and chose the top-level
+  `GO:0008081 phosphoric diester hydrolase activity` for the phosphatase. The
+  candidate PAINT follow-ups are to narrow the nuclear propagation away from
+  mitochondrial Plasmodium APN1 and to replace `GO:0008081` with the
+  3'-phosphate-specific `GO:0046403 polynucleotide 3'-phosphatase activity`.
 - `just paint-losses PLABA APN1` reported that `A0A509ASK2` is not a leaf of the
   local PTHR21445 tree, so losses could not be checked. No IRD or IKR was found
   on the APN1 lineage.
