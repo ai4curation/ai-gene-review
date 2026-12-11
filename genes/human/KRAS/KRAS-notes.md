@@ -25,22 +25,23 @@ endomembrane localization and ARAF interaction [PMID:29239724 SIRT2 and lysine f
 acylation regulate the transforming activity of K-Ras4a, "SIRT2-mediated lysine
 defatty-acylation promotes endomembrane localization of K-Ras4a"].
 
-KRAS participates directly in Ras protein signal transduction. SOS1 facilitates
-GDP-to-GTP exchange on KRAS [PMID:38188543 Studying early structural changes in SOS1
-mediated KRAS activation mechanism, "SOS1 facilitates the exchange of GDP to GTP
-thereby leading to activation of KRAS"]. GTP-bound RAS recruits RAF and promotes RAF
-activation in the RAF-MEK-ERK cascade [Reactome:R-HSA-5673001 RAF/MAP kinase cascade,
-"GTP-bound RAS recruits RAF"; PMID:33608534 KRAS interaction with RAF1 RAS-binding
-domain and cysteine-rich domain provides insights into RAS-mediated RAF activation,
-"Active RAS recruits RAF to the membrane where RAF dimerizes and becomes active"].
+KRAS participates directly in the RAF-MEK-ERK MAPK cascade. SOS1 facilitates
+GDP-to-GTP exchange on KRAS [PMID:38188543 Studying early structural changes in
+SOS1 mediated KRAS activation mechanism, "SOS1 facilitates the exchange of GDP
+to GTP thereby leading to activation of KRAS"]. GTP-bound RAS recruits RAF and
+promotes RAF activation in the RAF-MEK-ERK cascade [Reactome:R-HSA-5673001
+RAF/MAP kinase cascade, "GTP-bound RAS recruits RAF"; PMID:33608534 KRAS
+interaction with RAF1 RAS-binding domain and cysteine-rich domain provides
+insights into RAS-mediated RAF activation, "Active RAS recruits RAF to the
+membrane where RAF dimerizes and becomes active"].
 RAS-PI3Kalpha interaction also supports PI3K-AKT-mTOR signaling [PMID:39788953
 Structural insights into isoform-specific RAS-PI3Kalpha interactions and the role of
 RAS in PI3Kalpha activation, "activating PI3Kα and amplifying the PI3K-AKT-mTOR pathway"].
 
 ## Curation decisions
 
-Core annotations are GTPase activity, G protein activity/GTP-GDP switch behavior, Ras
-protein signal transduction, and MAPK cascade activation at membranes. Plasma membrane,
+Core annotations are GTPase activity, G protein activity/GTP-GDP switch behavior,
+and MAPK cascade activation at membranes. Plasma membrane,
 cytoplasmic side of plasma membrane, endomembrane system, cytosol/cytoplasm, Golgi,
 ER, and mitochondrial outer membrane annotations were handled according to how directly
 they support KRAS signaling versus trafficking or isoform/modification-specific biology.
@@ -57,12 +58,17 @@ of KRAS effector signaling.
 
 ## Limitations
 
-`just fetch-gene human KRAS` hit NCBI HTTP 429 errors for several PMIDs. I retried
-PMID:20949621, PMID:22065586, PMID:35831509, and PMID:39043660 but the fetch still
-failed. I updated their reference titles from accessible web/PubMed or structural
-database metadata and marked findings as full-text unavailable where needed. These
-failed cached publications should be refreshed later with `just fetch-gene-pmids human KRAS`
-or targeted `just fetch-pmid` retries.
+`just fetch-gene human KRAS` hit NCBI HTTP 429 errors for several PMIDs in the
+initial pass. Later cached publication fetches have filled in PMID:35831509; any
+remaining missing articles should be refreshed only by targeted publication
+fetches.
+
+## 2026-12-07 small-GTPase BP rework
+
+The go-ontology#20864 option-C rollout remapped `GO:0007265` rows to `GO:0000165`
+and removed the Ras-family intermediate from the `GO:0046579` replacement list.
+KRAS remains curated as a Ras-family GTPase, but BP rows now name RAF/MAPK as the
+specific downstream process.
 
 ## Falcon deep research backfill
 
@@ -78,3 +84,29 @@ should not be propagated without direct wild-type evidence [file:human/KRAS/KRAS
 "It explicitly avoids over-annotation from (i) pathway membership, (ii) overexpression
 systems, and (iii) oncogenic-mutant phenotypes unless the claim is a direct biochemical
 consequence of the mutation that is relevant to the core switch mechanism."].
+
+## 2026-09-30 PIP5K1A protein binding backfill
+
+`just fetch-gene human KRAS` added a second `GO:0005515` / `PMID:30194290`
+IPI row with `UniProtKB:Q99755` as the supporting entity. I reviewed the full-text
+PMID:30194290 cache; Adhikari and Counter report that "PIP5K1A binds to a unique
+region in KRAS", supporting the PIP5K1A-KRAS interaction. The row was marked
+`REMOVE` for the same reason as the preexisting generic binding row from this
+paper: the interaction is credible, but `GO:0005515` is not an informative KRAS
+molecular-function term, and the oncogenic-mutant dependency evidence should not
+be expanded into a new wild-type KRAS process annotation.
+
+## 2026-11-15 re-review of the PMID:23209302 source defect
+
+The `WRONG_GENE_PRODUCT` defect on the MGI row GO:0044877 protein-containing complex
+binding (IDA, PMID:23209302) was withdrawn and the action changed from `REMOVE` to
+`UNDECIDED`. QuickGO by reference shows that MGI annotated sixteen human proteins to
+this term from the paper on 2018-02-19 (RAP1A, RAP1B, RRAS, NRAS, KRAS, GNB1, GNB2, GNB4,
+MB21D2, SLC25A3, KCTD2, KCTD5, PFKP, NDUFA8, NDUFA9, COXFA4), each with an ISO row on the
+mouse ortholog. Fig. 3B of the paper (FLAG-Radil pull-downs analysed by LC-MS/MS) shows
+RAP1A, RAP1B, GNB1, GNB2, GNB4, RRAS, C3orf59 (MB21D2) and SLC25A3 among others; KRAS is
+not in that figure, so it presumably comes from supplementary Table S1 or S2, which were
+not retrievable. A batch made from a mass-spectrometry table is deliberate practice, and
+the absence of KRAS from the main text is not evidence of a mis-attribution
+[PMID:23209302 "a list of proteins that we identified in FLAG-Radil complexes using
+immunoprecipitation and mass spectrometry (Fig. 1 A; Table S1)"].

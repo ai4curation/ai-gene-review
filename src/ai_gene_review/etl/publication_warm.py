@@ -1,6 +1,6 @@
 """Warm the publications cache with full text via linkml-reference-validator.
 
-This module drives the linkml-reference-validator (>= 0.2.1) full-text provider
+This module drives the linkml-reference-validator (>= 0.3.0) full-text provider
 chain — PMC, Europe PMC preprints, Unpaywall, OpenAlex by default — over the
 repo's own ``publications/PMID_*.md`` cache to upgrade abstract-only records to
 full text. It is modeled on the monarch-initiative/dismech
@@ -31,7 +31,7 @@ import re
 import time
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Any, Dict, List, Optional, Set, Tuple
 
 import yaml
 
@@ -394,8 +394,8 @@ def warm_publication(
         # routine `ReferenceFetcher.fetch` uses internally; it is not yet public
         # API — public-API request tracked in
         # https://github.com/ai4curation/ai-gene-review/issues/2789 (to be
-        # transferred to linkml-reference-validator); pyproject bounds LRV <0.3
-        # until it lands.
+        # transferred to linkml-reference-validator). The contract is tested with
+        # LRV 0.3; recheck it before lifting the next minor-version bound.
         try:  # external system boundary: symmetric with the locate guard above,
             # so one failed download still lets later providers try this record
             text, fmt, _pdf_bytes, error = fetcher._materialize(location)
@@ -447,6 +447,7 @@ def warm_publications(
     dry_run: bool = False,
     fetcher: Optional[ReferenceFetcher] = None,
     retry_attempted: bool = False,
+    only: Optional[Set[Path]] = None,
 ) -> Dict[str, int]:
     """Run a bounded, resumable full-text warm sweep over the cache.
 
@@ -461,6 +462,8 @@ def warm_publications(
         retry_attempted: Also re-attempt records already tagged
             ``full_text_attempted: true`` — for when the provider chain or
             acceptance guards have improved since a previous sweep.
+        only: Restrict the sweep to these cache files (``just full-text-requests``
+            passes the papers that open requests are waiting on).
 
     Returns:
         Counts: ``candidates``, ``processed``, ``full_text``, ``attempted``,
@@ -469,6 +472,8 @@ def warm_publications(
     candidates = find_warm_candidates(
         publications_dir, include_attempted=retry_attempted
     )
+    if only is not None:
+        candidates = [c for c in candidates if c.path in only]
     stats = {
         "candidates": len(candidates),
         "processed": 0,
