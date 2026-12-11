@@ -102,11 +102,11 @@ plain biofilm-mass or adhesion assay.
 
 ## Source caveats
 
-The BCR1 `GO:0001216` row from PMID:36847358 over-translates a
-biological-process mutant phenotype into a molecular-function activator term.
-Bcr1 does positively regulate transcription elsewhere, but the Wakade et al.
-row itself is evidence for in vivo filament initiation, not for a direct MF
-activator assay.
+The BCR1 `GO:0001216` row from PMID:36847358 appears to carry the wrong
+reference for a true molecular-function claim. Wakade et al. report an in vivo
+filament-initiation phenotype for bcr1 deletion and do not assay DNA binding or
+transcriptional activator activity, while Nobile and Mitchell 2005 and Nobile
+et al. 2012 directly support Bcr1 activator activity at Pol-II target genes.
 
 The BCR1 `GO:0036164` row from PMID:23572557 appears to be an over-propagation
 from RHR2 pathway context. The direct bcr1/bcr1 cell-substrate adherence assay
