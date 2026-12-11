@@ -8,7 +8,7 @@ PMID:24612608 supports a FLOT1/FLOT2 role in BACE1 endosomal sorting and BACE1 s
 
 PMID:21696602 supports chemokine-triggered flotillin caps at T-lymphocyte uropods, FLOT1/FLOT2 co-assembly in those caps and a requirement for membrane-bound FLOT2 in T-cell polarization and recruitment of endogenous FLOT1 and PSGL-1. PMID:24046456 supports FLOT1/FLOT2 localization at cadherin-dependent cell-cell junctions and a role in cadherin recruitment and adherens-junction organization. PMID:21119006 supports a specialized human macrophage role for FLOT2 in podosomal matrix degradation.
 
-PMID:23983584 directly contradicts the apical plasma membrane rows: the paper localizes flotillins to the basolateral membrane and subapical vesicles of human enterocytes, but not to the apical membrane.
+PMID:23983584 directly supports the negated apical plasma membrane rows: the paper localizes flotillins to the basolateral membrane and subapical vesicles of human enterocytes, but not to the apical membrane.
 
 The PMID:25105415 cache localizes FLOT2 in neonatal human muscle-cell vesicles but reports the expression decrease during differentiation in chick primary myogenic cultures, leaving the human GO:0045661 regulation of myoblast differentiation rows over-annotated.
 
@@ -16,4 +16,4 @@ Manual review found no direct human FLOT2 evidence for acrosomal membrane, dendr
 
 The old ESA PMID:8051082 cell-adhesion and epidermis-development rows were left UNDECIDED because the cached abstract suggests an epidermal adhesion role from expression but does not directly assay FLOT2 cell adhesion or epidermis development. The PMID:24046456 lamellipodium row was left UNDECIDED because the cached abstract supports cell-cell junctions and cortical F-actin but not lamellipodia. The PMID:23319823 NF-kappaB row was left UNDECIDED because the cached abstract links both flotillins to NF-kappaB hyperactivation in ESCC without exposing row-specific FLOT2 loss-of-function evidence.
 
-The three high-throughput extracellular-exosome rows and the focal-adhesion row were left UNDECIDED because the cached proteomics publications do not expose row-specific FLOT2 evidence.
+The PMID:19056867 and PMID:20458337 high-throughput extracellular-exosome rows were left UNDECIDED because those cached proteomics publications do not expose row-specific FLOT2 evidence. The PMID:21423176 focal-adhesion row and PMID:23533145 extracellular-exosome row expose FLOT1/FLOT2-specific evidence and were kept as non-core. The FLOT2 GO:0030139 endocytic-vesicle row was left UNDECIDED because UniProt places FLOT2 at endosomes and caveolae from PMID:20682791, but the cached Ecm29 proteasome paper does not expose row-specific FLOT2 evidence for the narrower endocytic-vesicle compartment.

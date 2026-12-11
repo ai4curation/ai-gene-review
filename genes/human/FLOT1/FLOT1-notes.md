@@ -10,10 +10,10 @@ PMID:21399631 supports FLOT1-dependent PKC-triggered internalization of DAT and 
 
 PMID:21696602 supports chemokine-triggered flotillin caps at T-lymphocyte uropods and heterooligomeric cap formation when FLOT1 and FLOT2 are co-expressed. PMID:24046456 supports FLOT1/FLOT2 localization at cadherin-dependent cell-cell junctions and a role in cadherin recruitment and adherens-junction organization. PMID:21119006 supports a specialized human macrophage role for reggie/flotillin proteins in podosomal matrix degradation.
 
-PMID:23983584 directly contradicts the apical plasma membrane rows: the paper localizes flotillins to the basolateral membrane and subapical vesicles of human enterocytes, but not to the apical membrane.
+PMID:23983584 directly supports the negated apical plasma membrane rows: the paper localizes flotillins to the basolateral membrane and subapical vesicles of human enterocytes, but not to the apical membrane.
 
 Manual review found FLOT1 support for general plasma membrane, membrane raft, endosome, flotillin complex, BACE1/DAT cargo sorting, cadherin junctions, T-cell uropods, TLR3 signaling and macrophage podosome matrix degradation, but no direct human evidence that FLOT1 itself is localized at a sarcolemma, presynapse, presynaptic active zone, glutamatergic synapse or GABA-ergic synapse.
 
 The PMID:24046456 lamellipodium row was left UNDECIDED because the cached abstract supports cell-cell junctions and cortical F-actin but not lamellipodia. The PMID:23319823 NF-kappaB row was left UNDECIDED because the cached abstract links both flotillins to NF-kappaB hyperactivation in ESCC without exposing row-specific FLOT1 loss-of-function evidence. The PMID:21399631 dopaminergic-synapse rows were left UNDECIDED because the cached text reports DAT systems and primary dopaminergic neurons but does not establish human FLOT1 activity in a dopaminergic synapse compartment.
 
-The COP9 signalosome, centriolar satellite, focal adhesion, lysosomal membrane and extracellular exosome rows were left UNDECIDED because their cached high-throughput proteomics publications do not expose row-specific FLOT1 evidence.
+The COP9 signalosome, centriolar satellite, microtubule organizing center, lysosomal membrane and PMID:19056867/PMID:20458337 extracellular exosome rows were left UNDECIDED because their cached high-throughput proteomics publications do not expose row-specific FLOT1 evidence; the PMID:21423176 focal-adhesion row and PMID:23533145 extracellular-exosome row expose FLOT1/FLOT2-specific evidence and were kept as non-core.
