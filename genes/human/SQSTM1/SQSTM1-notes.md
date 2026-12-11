@@ -33,7 +33,7 @@ Disease: dominant gain/loss SQSTM1 variants cause Paget disease of bone (PDB3), 
 - **Reactome cytosol TAS (many duplicates)**: correct localization, generic pathway context → ACCEPT a representative / KEEP_AS_NON_CORE the redundant ones.
 - **Ensembl GO_REF:0000107 ortholog-transfer IEA** (temperature homeostasis, response to ischemia, brown fat cell proliferation, energy homeostasis, synapse/glutamatergic synapse, sperm midpiece, LTP, ionotropic glutamate receptor binding): pleiotropic mouse-derived; biologically plausible but peripheral → KEEP_AS_NON_CORE (not REMOVE; experimentally grounded in mouse orthologs).
 - **GO:0035255 ionotropic glutamate receptor binding / synapse terms**: ortholog-transfer; keep non-core.
-- **GO:0046578 regulation of Ras protein signal transduction (NAS, PMID:8618896)**: early RASA1/Lck-binding paper; weak/historical → KEEP_AS_NON_CORE.
+- **GO:0046578 regulation of Ras protein signal transduction (NAS, PMID:8618896)**: abstract-only RASA1/Lck-binding lead that does not identify a concrete Ras-controlled downstream process for p62/SQSTM1 → UNDECIDED under the small-GTPase policy.
 - **GO:0045944 positive regulation of transcription by Pol II (TAS Reactome NRIF)**: indirect; KEEP_AS_NON_CORE.
 - **GO:0043065 positive regulation of apoptotic process (TAS Reactome NRIF cell death)**: indirect/context-specific → KEEP_AS_NON_CORE.
 
@@ -61,3 +61,29 @@ Action policy applied:
 - bare protein binding GO:0005515 (~55 IPI): KEEP_AS_NON_CORE (uninformative but experimental — never REMOVE).
 - Ensembl ortholog-transfer IEA GO_REF:0000107 (temperature homeostasis, ischemia, brown fat, energy homeostasis, synapse/glutamatergic synapse, sperm midpiece, LTP, mitochondrion, Lewy body): KEEP_AS_NON_CORE (mouse-grounded, peripheral). Mitochondrion IEA over-broad but plausible.
 - GO:0043065 apoptosis (Reactome NRIF TAS), GO:0045944 pos reg transcription (Reactome NRIF), GO:0046578 reg Ras signaling (NAS): indirect/historical, KEEP_AS_NON_CORE.
+
+## 2026-11-03 ORGANELLES batch 4 (mitochondrion rows)
+
+- Rows: GO:0005739 IEA (GO_REF:0000107, Ensembl projection from mouse Q64337), located_in. No sub-compartment rows. Action stays KEEP_AS_NON_CORE; reason extended to record the check.
+- Projection source: mouse Sqstm1 has one mitochondrion row, a UniProt IDA from PMID:32047033 (QuickGO, 2026-11-03), not circular, no NOT row dropped. In that paper p62 is recruited to depolarised mitochondria [PMID:32047033 "over 80% of VDAC1 WT or K274R-expressing cells showed colocalization of p62/SQSTM1 with the mitochondria when treated with CCCP"]; human data agree [PMID:20098416 "the autophagic adaptor p62/SQSTM1 is recruited to mitochondrial clusters"].
+- UniProt gives no mitochondrial location for human SQSTM1 (autophagosome, cytosol, PML body, late endosome, lysosome...).
+- Outcome: root only. Recruited cargo-receptor pool on ubiquitinated outer-membrane proteins (TRAF3/BRAF precedent); no anchor or transit peptide, so GO:0005741 not added.
+
+## 2026-11-06 ORGANELLES ER batch 4 (endoplasmic reticulum rows)
+
+- Rows: GO:0005783 IEA (GO_REF:0000044, SL-0095) and EXP (PMID:22178386). Mitochondrion rows from batch 4 untouched.
+- UniProt: "Endoplasmic reticulum {ECO:0000269|PubMed:22178386}". PMID:22178386 is abstract-only; it is about the ER-resident E3 ligase TRIM13, which interacts with p62 in ER-stress autophagy; the p62 location assay is not stated in the abstract.
+- Outcome: both stay KEEP_AS_NON_CORE on curator deference; p62 is soluble, so the ER pool is recruited on the cytosolic face (consistent with the recruited mitochondrial pool call); root only, no membrane/lumen row.
+
+## 2026-12-07 SMALL_GTPASE row rework
+
+- Row: `GO:0046578 regulation of Ras protein signal transduction` NAS
+  from PMID:8618896.
+- Outcome: changed from `KEEP_AS_NON_CORE` to `UNDECIDED` under the
+  go-ontology#20864 small-GTPase policy. The cached PMID:8618896 record is
+  abstract-only and supports a historical p62/SQSTM1 binding lead to
+  RASA1/RasGAP and the p56lck SH2 domain, but it does not identify a concrete
+  Ras-controlled downstream process for p62. The row stays unresolved pending
+  the PMC40352 full text or direct Ras-output evidence, and should not be
+  mapped to the endosome organization or selective-autophagy biology that rests
+  on separate SQSTM1 evidence.

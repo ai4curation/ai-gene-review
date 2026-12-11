@@ -1,10 +1,58 @@
 ---
 title: "Metabolic Model Analysis Project"
-maturity: COMPLETE
-tags: [PIPELINE, FLAGSHIP]
+maturity: MATURE
+tags: [PIPELINE, FLAGSHIP, EVALUATION]
+collections: [MODELS]
+species: [METEA, ECOLI, human]
+genes: [ecm, sucB, mdcD, gcvP, rbsD, glgX, HADHB, CPT1C]
+manifest:
+  slides:
+    - href: METABOLIC_MODEL_ANALYSIS/slides/METABOLIC_MODEL_ANALYSIS-slides.html
+      description: AI generated
+  artifacts:
+    - href: https://claude.ai/artifact/JcAT9tMrYkugHrVWdvf4jf
+      title: Project brief
+index_group: CROSS_CUTTING
 ---
 
 # Metabolic Model Analysis Project
+
+**Bottom line:** Genome-scale metabolic models (GEMs) link genes to reactions
+and EC numbers through curated gene-protein-reaction rules, so they can act as
+an independent check on GO molecular-function annotations. We compared the EC
+numbers in three models with UniProt: iRP911 for *Methylorubrum extorquens*
+AM1, iML1515 for *E. coli* K-12 and human Recon3D. Disagreement is common: 42%,
+51% and 61% of aligned genes respectively. Much of it is expected (EC class 7
+was created after the models, and GEMs attach every EC of a complex to every
+subunit), but reviewing eight flagged genes found real errors on both sides.
+UniProt and GO were wrong for mdcD, a decarboxylase annotated as a carboxylase
+(7 GO rows removed), for ecm's methylmalonyl-CoA mutase term, and for HADHB,
+whose hydratase and dehydrogenase rows belong to HADHA. The models were wrong
+for rbsD, glgX, HADHB (mapped only to histidase in Recon3D) and CPT1C (a
+thioesterase included in 92 carnitine palmitoyltransferase reactions). Flux
+balance analysis showed that correcting rbsD turns a no-effect knockout on
+ribose into a lethal one, and that a HADHB knockout in Recon3D blocks only
+histidase. The model files and FBA scripts listed below under
+`models/metabolic/` are not in this repository, and three flagged
+*M. extorquens* genes (mdcB, ilvC, purK) are still unreviewed.
+
+We did this to test whether curated metabolic models can catch GO annotation
+errors that sequence-based pipelines propagate, and the answer is yes, provided
+the complex-subunit EC convention is filtered out first.
+
+A fourth model, the *S. cerevisiae* model iMM904, was audited the same way in
+the [Yeast metabolic engineering](YEAST_METABOLIC_ENGINEERING.md) project
+([results](YEAST_METABOLIC_ENGINEERING/RESULTS.md)). That audit covers 540
+reviewed yeast genes, separates complex-subunit EC propagation using the
+structure of each gene rule, and is reproducible from the repository. One
+wrong EC number appears in both audits, by different routes. iMM904 maps
+<gene species="yeast" symbol="ERG26">ERG26</gene> to the correct reactions but
+tags them with the steroid isomerase EC 5.3.3.1. Recon3D assigns its human
+counterpart NSDHL to a reaction named "Tryptase" with no EC, and 5.3.3.1 was
+inferred for it from other sources (see below). Both enzymes are dehydrogenases
+(EC 1.1.1.170). Because both models come from BiGG, the yeast results attribute
+the iMM904 tag to an EC inherited through BiGG, so the two observations are not
+independent confirmation of each other.
 
 ## Overview
 
@@ -509,6 +557,8 @@ Focused on subsystems implicated in Alzheimer's disease metabolic dysfunction:
 | UniProt | 1.1.1.170 | NAD(P)-dependent steroid dehydrogenase |
 
 NSDHL (NAD(P)-dependent steroid dehydrogenase-like) is assigned to a reaction called "Tryptase" in the model, with no EC annotation. The model's inferred EC (5.3.3.1) from other sources is an isomerase, but NSDHL is a dehydrogenase involved in cholesterol biosynthesis.
+
+The same EC number, 5.3.3.1, appears in iMM904 on the yeast counterpart <gene species="yeast" symbol="ERG26">ERG26</gene>, but there it tags the correct reactions rather than coming from an unrelated reaction assignment (see [Yeast metabolic engineering results](YEAST_METABOLIC_ENGINEERING/RESULTS.md)).
 
 ### Key Observations
 

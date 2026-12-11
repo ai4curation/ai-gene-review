@@ -69,3 +69,8 @@ No UNDECIDED actions existed in the review (all annotations already adjudicated)
 
 ## Validation
 `uv run ai-gene-review validate genes/ARATH/RGA/RGA-ai-review.yaml` -> Valid (1 non-blocking warning about mixed actions on GO:0010029, which reflects the genuine distinction between negated NOT-annotations and the positive non-core germination role).
+
+## 2026-12-04: re-review of REMOVE actions
+
+- GO:0000976 transcription cis-regulatory region binding (IPI; PMID:22037706, PMID:25352272, PMID:25533953, PMID:31806676) is now MARK_AS_OVER_ANNOTATED on all four rows, not REMOVE. The rows are TAIR records of yeast one-hybrid hits by physical interaction with promoter loci. The promoters they name overlap (At2g34710 in three rows, At1g18590 and At4g35160 in two), so the four rows are not four independent results. A one-hybrid positive is a direct observation, and the absence of a DNA-binding domain does not refute it; what the term over-reads is the mechanism [PMID:25035403 "a chromatin immunoprecipitation ( ChIP ) assay showed an in vivo association of DELLAs with promoters of several genes, although DELLAs lack known DNA binding motifs"]. The row from PMID:25533953 on the paralog GAI and the promoter-specific chromatin binding rows in this review were already MARK_AS_OVER_ANNOTATED. The cached texts of the four papers do not name RGA (PMID:22037706 is cached as its abstract only; the interactions are in data tables), so the hits themselves were not seen.
+- Not changed: the NOT row for GO:1905613 regulation of developmental vegetative growth (IMP, PMID:11606552) stays REMOVE here, while the same NOT row is ACCEPT in the GAI review. The two reviews read that row differently; it needs one decision.

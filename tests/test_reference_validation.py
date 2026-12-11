@@ -58,7 +58,6 @@ def test_valid_reference_ids():
 
 def _finding_quote_review(
     *findings,
-    reference_flag=False,
     reference_id="PMID:12345",
 ):
     """Build a minimal review containing parent-PMID finding quotes."""
@@ -67,8 +66,6 @@ def _finding_quote_review(
         "title": "Test publication",
         "findings": list(findings),
     }
-    if reference_flag:
-        reference["full_text_unavailable"] = True
     return {
         "id": "P10592",
         "gene_symbol": "SSA2",
@@ -132,8 +129,17 @@ def test_reference_finding_supporting_text_is_validated(tmp_path):
     assert quote_errors[0].path == "references[0].findings[1].supporting_text"
 
 
-def test_abstract_only_finding_mismatch_is_warning(tmp_path):
-    """A quote absent from an abstract-only cache does not block validation."""
+def test_abstract_only_undeclared_finding_mismatch_is_error(tmp_path):
+    """An *undeclared* quote absent from an abstract-only cache now blocks.
+
+    This reverses the prior behaviour, which this test asserted as a WARNING. The
+    reasoning for the change: the old rule made an unverifiable quote indistinguishable
+    from a verified one, and 47% of the publication cache is abstract-only, so the silent
+    case is common rather than marginal.
+
+    There is no escape hatch: findings carry no ``full_text_request``, and the retired
+    ``full_text_unavailable`` flag no longer exists in the schema.
+    """
     _write_cached_publication(tmp_path, full_text_available=False)
     review_path = tmp_path / "review.yaml"
     review_path.write_text(
@@ -158,40 +164,7 @@ def test_abstract_only_finding_mismatch_is_warning(tmp_path):
         if issue.check_type == "reference_finding_supporting_text"
     ]
     assert len(quote_issues) == 1
-    assert quote_issues[0].severity == ValidationSeverity.WARNING
-
-
-@pytest.mark.parametrize("flag_location", ["reference", "finding"])
-def test_full_text_unavailable_flag_downgrades_mismatch(
-    tmp_path, flag_location
-):
-    """Reference- and finding-level escape hatches prevent false hard errors."""
-    _write_cached_publication(tmp_path, full_text_available=True)
-    finding = {
-        "statement": "Full-text result.",
-        "supporting_text": "A sentence available only in uncached full text.",
-    }
-    if flag_location == "finding":
-        finding["full_text_unavailable"] = True
-    data = _finding_quote_review(
-        finding,
-        reference_flag=flag_location == "reference",
-    )
-    review_path = tmp_path / "review.yaml"
-    review_path.write_text(yaml.safe_dump(data))
-
-    report = validate_gene_review(
-        review_path,
-        check_goa=False,
-        publications_dir=tmp_path / "publications",
-    )
-    quote_issues = [
-        issue
-        for issue in report.issues
-        if issue.check_type == "reference_finding_supporting_text"
-    ]
-    assert len(quote_issues) == 1
-    assert quote_issues[0].severity == ValidationSeverity.WARNING
+    assert quote_issues[0].severity == ValidationSeverity.ERROR
 
 
 @pytest.mark.parametrize(
@@ -220,8 +193,12 @@ def test_legacy_cache_content_type_is_recognized(
     )
 
 
-def test_legacy_doi_abstract_only_mismatch_is_warning(tmp_path):
-    """A DOI quote absent from a legacy abstract-only cache remains advisory."""
+def test_legacy_doi_abstract_only_undeclared_mismatch_is_error(tmp_path):
+    """Same reversal for a legacy DOI-keyed abstract-only cache.
+
+    The reference prefix does not change the argument: an unverifiable quote that nobody
+    has declared unverifiable is indistinguishable from a checked one.
+    """
     reference_id = "DOI:10.1234/example"
     _write_cached_publication(
         tmp_path,
@@ -252,7 +229,7 @@ def test_legacy_doi_abstract_only_mismatch_is_warning(tmp_path):
         if issue.check_type == "reference_finding_supporting_text"
     ]
     assert len(quote_issues) == 1
-    assert quote_issues[0].severity == ValidationSeverity.WARNING
+    assert quote_issues[0].severity == ValidationSeverity.ERROR
 
 
 def test_invalid_reference_id():

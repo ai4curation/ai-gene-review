@@ -262,14 +262,30 @@ routine event in the repo into a red X.
   that identity, so this does not block ordinary closing passes. It still
   affects the generated-page lane, whose independent approval is deliberately
   tied to `ai4c-reviewer`.
-- **A stale `dragon-ai-agent` collaborator entry remains** on the repo. The
-  account itself is deleted (`GET /users/dragon-ai-agent` 404s) so it grants
-  nothing, but the entry should be removed — that is a settings click, not a
-  code change. The recipes that re-added it, and that re-installed `PAT_FOR_PR`,
-  were removed in the cleanup PR; before that, a single `just gh-add-secrets`
-  would have reinstalled the exposed credential and undone this migration.
-  Worth remembering that a revoked token is not a revoked account, and a deleted
-  account is not a removed collaborator.
+- **`dragon-ai-agent` holds `admin` on this repository**, and is an active
+  `ai4curation` organization owner. This entry was described here as "stale" and
+  the account as "deleted"; both were wrong. In July the account was *suspended*
+  — `GET /users/dragon-ai-agent` 404s for a suspended account, which is easy to
+  misread as deletion, but the membership API returns `state: active` and a
+  deleted account would have lost that membership. It was then **unsuspended on
+  2026-08-05** and is operating again. So the grant is live, not vestigial:
+
+  ```
+  GET /repos/ai4curation/ai-gene-review/collaborators/dragon-ai-agent/permission
+      -> permission: admin
+  ```
+
+  No workflow here needs it — that is the point of this migration — so the
+  privilege is unearned. Reducing it is a settings change, not a code one.
+  The recipes that re-added the account and re-installed `PAT_FOR_PR` were
+  removed in the cleanup PR; before that, a single `just gh-add-secrets` would
+  have reinstalled the exposed credential and undone this migration.
+
+  Worth stating plainly, since it has now been misread in both directions: a
+  revoked token is not a revoked account, a suspended account is not a deleted
+  one, a deleted account is not a removed collaborator, and unsuspension
+  silently restores every privilege the account held. Membership and permission
+  endpoints are authoritative; `GET /users/:login` is not.
 - **The `PAT_FOR_PR` secret still exists**, though nothing references it — the
   only mentions left in the tree are two do-not-reintroduce comments
   (`justfile:180`, `ai.yml:187`) and this document. It
@@ -277,7 +293,7 @@ routine event in the repo into a red X.
   fails outright, which is how `pr-shepherd` came to fail 121 runs in a row — so
   deleting it is bookkeeping rather than a cutover.
 - **Five workflows run with `--dangerously-skip-permissions`**:
-  `arba-issue-monitor`, `curation-scanner`, `go-annotation-scanner`,
+  `arba-issue-monitor`, `curation-scanner`, `shadow-issues-worker`,
   `pr-shepherd` and `weekly-compliance`. Not just the scanners —
   **`pr-shepherd` reads PR titles, bodies, diffs and review comments**, a wider
   untrusted-input surface than upstream GO issue text. The mitigations are the
@@ -303,7 +319,8 @@ routine event in the repo into a red X.
 dismech has scanners this repo deliberately did not take: `discussion-scanner`,
 `literature-scan`, `preprint-scan`, `knowledge-gap-scan`. ai-gene-review does
 less literature mining and more scanning of GO repositories, which its own
-`go-annotation-scanner`, `arba-issue-monitor` and `litscan-module-member` cover.
+`shadow-issues-worker` (which replaced `go-annotation-scanner`), `arba-issue-monitor`
+and `litscan-module-member` cover.
 `post-review-agent` (turns human review comments into suggested changes) and
 `auto-merge-compliance` are still open candidates.
 
@@ -380,11 +397,11 @@ assignment, or `shepherd:hold` when fresh content needs additional observation
 time.
 
 Reads use the built-in read-only token. A separately scoped ai4c-agent token
-(Contents write + pull-request write + Workflows write) is supplied only to the head-pinned merge
-and best-effort courtesy-comment subprocesses. API uncertainty fails an execute
-run red. A positively observed head movement is instead a benign skip:
-concurrent automation changed the candidate, so its new state must pass a later
-sweep. The separate ai4c-reviewer credential is explicitly scoped to
+(Contents write + pull-request write, matching DisMech) is supplied only to the
+head-pinned merge and best-effort courtesy-comment subprocesses. API uncertainty
+fails an execute run red. A positively observed head movement is instead a
+benign skip: concurrent automation changed the candidate, so its new state must
+pass a later sweep. The separate ai4c-reviewer credential is explicitly scoped to
 pull-request write only; it can record the approval but cannot push content.
 
 The feature flag and execute preflight are not substitutes for protection. The
@@ -411,10 +428,9 @@ rule in repository settings or with
   There is no additional human or CODEOWNERS gate for `.github/`, `scripts/`,
   or `src/`; do not infer one from `.protected`. The same current-head approval,
   CI, conflict, hold, and age checks apply to all files;
-- the ai4c-agent App registration and installation grant **Workflows: write**, in
-  addition to Contents and Pull requests write, so the merge token can support
-  workflow-changing PRs without a file-path exception. The separate reviewer
-  token remains scoped to Pull requests write only;
+- the ai4c-agent App installation grants Contents and Pull requests write, the
+  two permissions requested by DisMech's merge token and this workflow. The
+  separate reviewer token remains scoped to Pull requests write only;
 - unresolved review conversations block merging;
 - the ai4c-agent and ai4c-reviewer Apps have no pull-request bypass allowance,
   while force pushes and branch deletion remain disabled;
@@ -431,12 +447,20 @@ Shepherd run.
 During the PR #3041 review, the live merge flag was already `true` (set August
 10), and `main` required one review with stale-review dismissal and no CODEOWNERS
 requirement. The ai4c-agent App and its ai4curation installation both lacked
-Workflows write. Before merging the token-permission change in #3041, add that
-permission in the [App registration](https://github.com/settings/apps/ai4c-agent/permissions)
-and approve it for the [ai4curation installation](https://github.com/organizations/ai4curation/settings/installations/130616615).
-Requesting it in YAML cannot expand the installation's grant; token minting will
-fail until the grant is approved. GitHub documents this two-step process in
-[Changing App permissions](https://docs.github.com/en/apps/maintaining-github-apps/modifying-a-github-app-registration#changing-the-permissions-of-a-github-app).
+Workflows write. The review follow-up added a request for that ungranted
+permission, which would make token creation fail before any PR could be processed
+in execute mode. That request has been removed to match DisMech's two-permission
+merge token; no App permission upgrade is a prerequisite for this workflow.
+The controller still applies no file-path veto, and reports GitHub merge errors
+per PR while continuing to process other candidates.
+
+DisMech currently uses a merge queue; this repository does not. DisMech uses the
+same scoped token for both enqueueing and its direct-merge fallback. The latter
+uses `gh pr merge --squash --match-head-commit`, as this controller does. Matching
+the token scope does not establish that GitHub accepts every workflow-changing
+direct merge: any such rejection needs evidence from that specific operation,
+not an unconditional permission request that blocks all candidates at token
+creation.
 
 Generated-page PRs use a separate lane. Their workflow's staged-file allowlist
 proves the commit contains derived artifacts only and always builds from the
@@ -526,10 +550,13 @@ the live schedule. Manual `review_retry_mode` remains independent. This switch
 does not cancel requests accepted by previous sweeps.
 
 The retry sweep checks the current PR and attempt again before acting, skips
-superseded commits, completed formal verdicts, generated-page branches, and
+superseded commits, generated-page branches, and
 already running or newer reviews, and reports actions and deferrals in the
 Actions summary. Draft state, author identity, assignment, PR age, and merge
-eligibility do not suppress recovery of an already-triggered review. GitHub's
+eligibility do not suppress recovery of an already-triggered review. A formal
+approval or change request does not suppress recovery either: the verdict can
+predate a later failed run, or a job can fail after posting its verdict. The
+failed Actions check still needs recovery. GitHub's
 [rerun limits](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/re-run-workflows-and-jobs)
 restrict this lane to runs less than 30 days old and below the attempt limit.
 Missing/cancelled reviews, successful runs without a verdict, and expired or
