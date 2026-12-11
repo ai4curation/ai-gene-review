@@ -39,6 +39,18 @@ depend on the unread full text. The most likely intended entry is the reviewed r
 an inference, not something read in the paper, so it is named as a candidate only and the
 requested change is CHECK. Both rows are REMOVE.
 
+An alternative reading, added 2026-12-11 after the review of ai4curation/ai-gene-review#8133: the
+entity was meant and the reference is the error. This fragment is the tail of the soluble FGFR1
+isoform SR1, the entry's own citation is PMID:9763444, and that paper's experiment involves FGF2,
+which is exactly the WITH on both rows [PMID:9763444 "recombinant SR1 inhibited the neurotrophic
+activity of exogenous FGF2"]. A curator who meant to annotate SR1 from PMID:9763444 but keyed
+PMID:10766846 would produce these rows. I keep the entity-pick reading as primary: it needs one
+error (choosing an entry by the name "FGF receptor 1") where this one needs the fragment entry to
+have been chosen deliberately for an FGF-binding claim, and a 13-residue tail cannot carry that
+claim whichever paper is cited. Under either reading the rows are wrong as they stand, so the
+action stays REMOVE and both readings go into the CHECK request to MGI. Only the abstract of
+PMID:9763444 was read; it reports inhibition of FGF2 activity, not a binding assay.
+
 ## Related observations on the same MGI batch (not part of this review's rows)
 
 While checking how MGI annotated PMID:10766846 across rat entries (QuickGO by reference):
