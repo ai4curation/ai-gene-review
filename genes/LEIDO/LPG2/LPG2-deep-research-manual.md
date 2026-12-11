@@ -19,6 +19,12 @@ from the cached primary LPG2 papers and the local UniProt record.
 - PMID:15542612 purified epitope-tagged *L. donovani* LPG2 and reconstituted
   GDP-Man uptake in proteoliposomes, showing that LPG2 itself is sufficient for
   nucleotide-sugar transporter activity.
+- PMID:28465349 established an *L. major* requirement for GDP-Fuc and showed
+  that high engineered GDP-Fuc is accessible in the secretory pathway, while
+  leaving the native essential fucoconjugate unidentified.
+- PMID:36394313 deeply profiled *L. major* and found no protein fucosylation or
+  fucosylated N-glycans, reinforcing that the native fucosylated acceptor
+  remains unresolved.
 - PMID:19328787 tested an `lpg2` null mutant in virulent LdBob *L. donovani* and
   found attenuated mouse infection, failure to replicate in macrophages, loss of
   phagolysosomal-fusion delay and increased complement sensitivity.
@@ -37,9 +43,12 @@ performs `GO:1990570 GDP-mannose transmembrane transport`, and GO currently
 lacks an exact `GDP-mannose import into Golgi lumen` child for that process.
 LPG2 can also mediate GDP-Fuc uptake in Leishmania microsomes and purified
 proteoliposomes, supporting `GO:0005457 GDP-fucose transmembrane transporter
-activity` as a secondary biochemical activity. GDP-Ara uptake is supported by
-the same assays but currently lacks an exact GO activity term. GDP-Man is the
-direct substrate connected to the phosphoglycan-repeat defect.
+activity` as a secondary biochemical activity rather than as a core function:
+GDP-Fuc is genetically required in *L. major* and can enter the secretory
+pathway when overproduced, but the native fucosylated acceptor and the native
+GDP-Fuc flux through LPG2 remain unresolved. GDP-Ara uptake is supported by the
+same assays but currently lacks an exact GO activity term. GDP-Man is the direct
+substrate connected to the phosphoglycan-repeat defect.
 
 The generic `GO:0016020 membrane` UniProtKB-SubCell row is true because the
 protein has ten predicted transmembrane helices, but it is too general beside
