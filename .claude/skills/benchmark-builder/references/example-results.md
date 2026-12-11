@@ -12,7 +12,7 @@ The four pseudoenzyme items use their own paper floor of 2023-01-01. The full re
 | present_in_current | 51 | 0 | 0 | 0 |
 | date_window | 45 | 0 | 6 | 0 |
 | prior_prediction | 43 | 0 | 7 | 0 |
-| homolog_leakage | 3 | 47 | 0 | 0 |
+| homolog_leakage | 32 | 10 | 8 | 0 |
 | near_duplicate | 33 | 15 | 2 | 0 |
 | uniprot_leakage | 49 | 48 | 5 | 0 |
 | reference_recency | 0 | 51 | 102 | 0 |
@@ -40,10 +40,17 @@ The four pseudoenzyme items use their own paper floor of 2023-01-01. The full re
   only on isoform-2 text.
 - **One paper can tie items together.** PMID:40446798 supplies 10 targets to
   three items (`balance` WARN).
-- **The same-species homolog check rarely applies.** Most human PANTHER
-  subfamilies have one human member, so `homolog_leakage` could check only 3 of
-  the 51 targets (the other 47 are INFO, not checked). Cross-species ortholog
-  knowledge enters through IBA, ISS and ISO rows (`prior_prediction`).
+- **Homologs must be read across species.** Most human PANTHER subfamilies
+  have one human member, so a same-species check covered 3 of the 51 targets.
+  Reading nine species' baseline GAFs covers 44, finds 8 targets known on a
+  subfamily homolog and 4 more elsewhere in the family, and moves 4 targets
+  from HARD to EASY (yeast and fission yeast homologs) and 3 from HARD to
+  MEDIUM.
+- **CAFA's labels hide the routes.** 12 targets are legacy `NO_KNOWLEDGE`, yet
+  48 of the 51 targets are in today's UniProt GO lines and every target's
+  paper predates the June 2026 model cutoff. The "Prior-knowledge strata"
+  table of the check report and the stratum rows of the score report show this
+  per route.
 - **The FULL header can give the answer away.** TGDS's name contains its target
   activity (`header_leakage`).
 
@@ -79,3 +86,20 @@ two on target terms, which score as missing (the 2 refused above), and two on
 decoy terms, which are not scored for shuffled sequences. The fifth was on an
 organism-condition target (LRP4 virus receptor activity), which also scores
 as missing. Opus refused none.
+
+## Agent-review run (2026-11-26)
+
+The AGENT_REVIEW condition was run on all 24 items by the
+`ai-gene-review:claude-opus-5-5` predictor (Opus 5.5 at high effort), each gene in a sandbox holding only the baseline GOA, the UniProt entry
+version of the baseline date and pre-baseline cached papers, for $14.33. It
+found 10 of the 50 targets. Seven of those were targets already present in
+the baseline GOA file it was given (IBA, IEA or ISS rows, the `prior_prediction`
+WARNs), which it kept. It found 3 of the other 43. A review must name a term
+unprompted, while the peptalk runs are asked about each target, so compare the
+two with care, and split agent-review targets by whether the input already
+entails them. The reviews were converted with `benchmark import --from
+reviews` into `predictions/agent-review-ai-gene-review-claude-opus-5-5.jsonl`
+(51 predictions; decoys are not asked of a review), which reproduces the
+earlier agent-review scores exactly. The
+method, the leakage audit and the comparison table are in
+`projects/SEQFUN_BENCHMARK.md`.

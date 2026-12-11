@@ -29,20 +29,49 @@ API = "https://api.github.com"
 CURSOR_OVERLAP = timedelta(hours=1)
 
 
+def _ascii_token(token: str, source: str) -> str:
+    """Return ``token`` if it is ASCII; otherwise raise naming ``source``.
+
+    A token goes verbatim into an HTTP header, which must be ASCII.
+
+    >>> _ascii_token("gho_abc123", "GITHUB_TOKEN")
+    'gho_abc123'
+    >>> _ascii_token("gho_caf\\udce9", "GITHUB_TOKEN")
+    Traceback (most recent call last):
+    ...
+    ValueError: the token from GITHUB_TOKEN is not ASCII, so it cannot go in an HTTP header
+    """
+    if not token.isascii():
+        raise ValueError(
+            f"the token from {source} is not ASCII, so it cannot go in an HTTP header"
+        )
+    return token
+
+
 def github_token() -> str | None:
     """A token from ``GITHUB_TOKEN``/``GH_TOKEN`` or the gh CLI, if any.
 
     Unauthenticated requests work for public repositories but are limited to 60 an hour.
+    The token goes verbatim into an HTTP header, so a token that is not ASCII is
+    refused here, naming its source, rather than failing later inside requests.
+    An undecodable byte becomes U+FFFD in gh's output and a lone surrogate in
+    ``os.environ`` (on POSIX); neither is ASCII, so the same check catches both.
     """
     for var in ("GITHUB_TOKEN", "GH_TOKEN"):
         if os.environ.get(var):
-            return os.environ[var]
+            return _ascii_token(os.environ[var], var)
     if shutil.which("gh"):
         result = subprocess.run(
-            ["gh", "auth", "token"], capture_output=True, text=True, check=False
+            ["gh", "auth", "token"],
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            check=False,
         )
-        if result.returncode == 0 and result.stdout.strip():
-            return result.stdout.strip()
+        token = result.stdout.strip()
+        if result.returncode == 0 and token:
+            return _ascii_token(token, "`gh auth token`")
     return None
 
 
@@ -86,7 +115,7 @@ def read_cursor(tracker_dir: Path) -> str | None:
     state = tracker_dir / "sync-state.yaml"
     if not state.exists():
         return None
-    return yaml.safe_load(state.read_text())["last_updated_at"]
+    return yaml.safe_load(state.read_text(encoding="utf-8"))["last_updated_at"]
 
 
 def sync_tracker(
