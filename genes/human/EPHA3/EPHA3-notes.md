@@ -34,8 +34,11 @@ hand:
 
 - The abstract defines the kinase studied as Etk/BMX [PMID:11877430 "Etk/BMX tyrosine kinase is
   involved in regulation of various cellular processes including proliferation, differentiation,
-  motility, and apoptosis"]. EPHA3 shares only the legacy alias ETK1 (UniProt: "Tyrosine-protein
-  kinase receptor ETK1").
+  motility, and apoptosis"]. EPHA3 carries the legacy synonyms ETK and ETK1 (UniProt GN line:
+  "Synonyms=ETK, ETK1, HEK, TYRO4"; DE: "Tyrosine-protein kinase receptor ETK1"), and ETK is the exact
+  name in the paper title. Independently of the alias, the abstract says Etk binds RUFY1 through its
+  SH3 and SH2 domains [PMID:11877430 "Etk interacts with RUFY1 through its SH3 and SH2 domains"];
+  EPHA3 has neither (UniProt domains: Eph LBD, two fibronectin type-III, protein kinase, SAM).
 - QuickGO by reference: the five rows from this paper sit on EPHA3 (P29320) and the reciprocal
   RUFY1/RUFY2 rows carry P29320 in With/From; BMX (P51813) has none.
 - All five EPHA3 rows REMOVED; one CONFIRMED WRONG_GENE_PRODUCT source defect per row, resource

@@ -52,3 +52,10 @@ hand:
 - miRNA-target studies give opposite signs in different lines (breast: EPHA4 promotes migration,
   PMID:28795314; melanoma and hepatoma: EPHA4 restrains migration, PMID:29093007, PMID:22996586).
   All kept as non-core context-dependent phenotypes.
+
+## Duplicate GOA row collapsed
+
+- `EPHA4-goa.tsv` lines 87 and 141 are the same UniProt ISS row (GO:0005886 plasma membrane,
+  GO_REF:0000024, With/From UniProtKB:Q03137), differing only in date (20251027 vs 20110819). The
+  review keeps one row for it deliberately (149 reviewed rows for 150 GOA lines); it is a duplicate
+  in the export, not a distinct claim, so no source defect is filed.
