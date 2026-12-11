@@ -1,0 +1,9 @@
+# SMC1B manual review notes
+
+Perplexity-lite deep research was unavailable in this runtime, including on a 2026-12-03 retry, so this review is based on the seeded UniProt, GOA, PAINT and publication caches.
+
+SMC1B is the meiosis-enriched SMC1 paralog. UniProt summarizes it as a meiosis-specific cohesin component required mainly for maintenance of meiotic cohesion and for axial-element organization, synapsis, recombination and chromosome movements. The single cached primary paper, RAD21L characterization [PMID:21242291], is a mouse study but full text is available and directly describes SMC1beta-SMC3 meiotic cohesin assemblies with REC8 or RAD21L.
+
+PMID:15146193 assayed Smc1b-deficient mice and found that axial elements were markedly shortened, chromatin extended farther from the axial elements, chromosome synapsis was incomplete, arm and centromere sister-chromatid cohesion was lost prematurely, and crossover-associated recombination foci were absent or reduced. That supports the maintenance-of-meiotic-cohesion row and the UniProt synthesis that SMC1B helps organize axial-element loops. I did not add `GO:0007130` synaptonemal complex assembly, `GO:0007126` meiotic nuclear division, or a generic recombination term because the cohesin ring is a scaffold for axial-loop architecture and cohesion rather than the direct catalyst of SC central-element assembly or DNA-strand exchange, and this GO snapshot has no precise axial-element chromatin-loop organization process.
+
+The PAINT node for `GO:0030893` is confined to the SMC1 branch and uses both human SMC1 paralogs as seeds. The SMC1B rows for nucleus, chromosome, centromere, synaptonemal complex and lateral element are all consistent with mouse SMC1beta localization as summarized by UniProt, but the bare HPA nucleoplasm row from `GO_REF:0000052` cannot be checked beyond that generic location.
