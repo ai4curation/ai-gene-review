@@ -6,7 +6,7 @@ Perplexity deep research was unavailable in this environment, so this review use
 
 TXNRD1 is the cytosolic, selenocysteine-containing mammalian thioredoxin reductase. The original human lung adenocarcinoma purification reported a 57 kDa selenoprotein homodimer containing FAD that catalyzed NADPH-dependent DTNB reduction and thioredoxin-dependent insulin reduction [PMID:8577704, "The selenoprotein contains FAD as a prosthetic group and catalyzes NADPH-dependent reduction of 5,5'-dithiobis(2-nitrobenzoic acid) (DTNB), and reduction of insulin in the presence of thioredoxin (Trx)."]. The hTrxR1 Sec-to-Cys crystal structure confirmed a homodimeric FAD/NADP(+) flavoprotein and supports the FAD and homodimer rows [PMID:17512005, "Here we report the first crystal structure of hTrxR1 (Sec-->Cys) in complex with FAD and NADP(+)"].
 
-UniProt records H2O2/NADPH peroxidase chemistry from mammalian TrxR mutagenesis, and the cached abstract shows H2O2 was a substrate for wild-type mammalian TrxR but not for selenocysteine mutants [PMID:10849437, "Whereas H(2)O(2) was a substrate for the wild type enzyme, all mutant enzymes lacked hydroperoxidase activity."]. I treated this as a real secondary activity, not as the core molecular function.
+UniProt records H2O2/NADPH peroxidase chemistry from mammalian TrxR mutagenesis, and the cached abstract shows H2O2 was a substrate for wild-type rat recombinant TrxR but not for selenocysteine mutants [PMID:10849437, "Whereas H(2)O(2) was a substrate for the wild type enzyme, all mutant enzymes lacked hydroperoxidase activity."]. Because UniProt reports a 2.5 mM K_m for H2O2, I treated this as a weak in vitro activity rather than a human TXNRD1 function.
 
 ## Isoforms and locations
 
