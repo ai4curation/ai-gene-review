@@ -76,6 +76,20 @@ necessary for catalytic activity because mutations in any of the three"]. The sp
 complex rows are kept; the generic HDA2/HDA3 protein-binding rows are removed as
 uninformative molecular-function annotations.
 
+Correction to the SGD identifier on the GO:0070823 IPI row. That row's
+`supporting_entities` is `SGD:S000006383`, which an earlier draft of this review read
+as HDA2. It is HDA3: UniProt Q06623 (HDA3_YEAST, `OrderedLocusNames=YPR179C`) carries
+`DR SGD; S000006383; HDA3.`, while HDA2 (Q06629, YDR295C) is `SGD:S000002703`. The
+systematic names agree with the hypoxia-relocalization table, which lists `YDR295C
+HDA2` and `YPR179C HDA3` [PMID:22932476 "YDR295CHDA2Subunit of a class II histone
+deacetylase complexYPR179CHDA3Subunit of a class II histone deacetylase complex"].
+Independent corroboration that `S000006383` is the SNF2-homologous subunit: it appears
+as a PAINT IBD donor for GO:0003677 and GO:0003682 in `PTHR10799` and `PTHR45623`,
+which is what the Hda3 DNA-binding domain's structural homology to the SWI2/SNF2
+helicase lobes predicts. The `ACCEPT` action is unaffected; only the partner name in
+the row prose changed, so the review now reads the Q06629 row as the Hda1-Hda2
+interaction and this row as the Hda1-Hda3 interaction.
+
 Newer literature search: exact searches for HDA1/Hda1/YNL021W with Saccharomyces
 cerevisiae in 2024-2026 did not find a peer-reviewed paper that changes GO curation.
 A 2026 SSRN preprint reports Hda1 effects on leucine homeostasis, and a 2025
