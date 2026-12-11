@@ -8,7 +8,7 @@ UniProtKB:P12076 is the Swiss-Prot representative for *Leishmania major* HSP70.1
 
 PMID:8314893 sequenced the cognate *L. major* gene and raised specific antibodies against its encoded product. The cached abstract states that the predicted ORF shares Hsp70-family features, including conserved residues implicated in ATP binding and an N-terminal sequence characteristic of a mitochondrial targeting signal, and that antibodies recognize a constitutive 65 kDa molecule that localizes to the mitochondrion in all parasite life-cycle stages.
 
-PMID:27371955 re-analyzed the trypanosomatid HSP70 family. Its phylogeny placed the five *L. major* chromosome 30 genes `LmjF.30.2460-90` and `LmjF.30.2550` in a strongly supported cluster with human mitochondrial HSPA9 and proposed the names `LmjF_HSPA9A-E`. This confirms that P12076/`LmjF.30.2460` is the first representative of the mitochondrial HSPA9 subfamily rather than a cytosolic HSPA1/HSPA2/HSPA3 member or an ER HSPA5/BiP member.
+PMID:27371955 re-analyzed the trypanosomatid HSP70 family. Its phylogeny placed the five *L. major* chromosome 30 genes `LmjF.30.2460-90` and `LmjF.30.2550` in a strongly supported cluster with human mitochondrial HSPA9 and proposed the names `LmjF_HSPA9A-E`. P12076/`LmjF.30.2460` lacks the C-terminal acidic poly-glutamine stretch diagnostic for the other chromosome-30 HSPA9 proteins, but the authors still defined it as the first representative of the mitochondrial HSPA9 subfamily by phylogeny rather than as a cytosolic HSPA1/HSPA2/HSPA3 member or an ER HSPA5/BiP member.
 
 ## PTHR19375 and missing IBA
 
@@ -18,7 +18,7 @@ The seeded P12076 GOA snapshot contains only InterPro2GO and UniProtKB-SubCell I
 
 The review adds `GO:0044183` as the missing PAINT-supported molecular-function row because the PTHR19375 family-root placement is sound for a canonical mitochondrial Hsp70 and is not already covered by the InterPro2GO seed rows. It does not add `GO:0016226` or `GO:0031072`: those PAINT assertions are useful leads, but the P12076-specific literature retrieved here does not directly assay a J-protein/Hsp40 interaction or iron-sulfur-cluster assembly for the chromosome-30 HSPA9 representatives.
 
-No mitochondrial-matrix row is added. The N-terminal transit peptide, HSPA9 phylogenetic placement, and soluble Hsp70 chaperone architecture all point to a mitochondrial matrix protein, but the retrieved *L. major* primary evidence resolves only the root mitochondrion term.
+The review adds `GO:0005759` mitochondrial matrix as an IC row. The N-terminal transit peptide, HSPA9/Ssc1 phylogenetic placement, and soluble Hsp70 chaperone architecture point to a mitochondrial matrix protein under the root-organelle policy's sub-compartment inference standard, even though the retrieved *L. major* primary assay resolves only the root mitochondrion term.
 
 ## Existing annotations
 
