@@ -16,6 +16,13 @@ mating phenotype, and two heterologous adhesion rows.
   rows with local activator evidence are refined to `GO:0001228`, the InterPro
   `GO:0003700` and PAINT Pol II transcription-factor rows are kept at their
   unsigned terms, and the broad `GO:0043565` row is refined to `GO:0000978`.
+  The InterPro/local `GO:0003700` split intentionally leaves a standing
+  `inconsistent_review_actions` warning because the generic TEA/ATTS signature
+  supports DNA-binding transcription factor activity without the activator sign
+  that the local IDA and IMP rows establish.
+  The PAINT/local split on `GO:0006357` follows the same rule: PAINT transfers
+  the unsigned Pol II transcription-regulation process, while local mutant
+  expression evidence supports `GO:0045944`.
 - The `GO:0001216` row from Wakade et al. is refined to the Pol II-specific
   activator term and supported with Wakade's in vivo target-expression analysis
   plus the Nobile biofilm ChIP-chip/direct-target analysis. Wakade et al.'s
@@ -24,14 +31,15 @@ mating phenotype, and two heterologous adhesion rows.
 - The PAINT `GO:0005667` transcription-regulator-complex row is marked
   over-annotated. The direct Candida papers identify Tec1 DNA binding and
   Tec1-dependent transcription, not a named stable Tec1-containing complex.
-- The inanimate-substrate biofilm rows are either kept on the signed positive
-  term or modified from `GO:1900231` to `GO:1900233`. Nobile and Mitchell placed
-  BCR1 downstream of Tec1, Nobile et al. 2006 partially rescued a tec1/tec1
-  silicone biofilm defect with TEF1-BCR1, Sahni et al. showed a TEC1-dependent
-  white-cell plastic biofilm response, Nobile et al. 2012 identified tec1/tec1
-  in a six-regulator biofilm screen, and Lin et al. independently reconstructed
-  tec1 mutants and found defects in conventional and pheromone-stimulated
-  abiotic biofilms.
+- The inanimate-substrate biofilm rows are either kept on `GO:0044011` as
+  evidence for the positive-regulation core process or modified from
+  `GO:1900231` to `GO:1900233`. Nobile and Mitchell placed BCR1 downstream of
+  Tec1, Nobile et al. 2006 partially rescued a tec1/tec1 silicone biofilm
+  defect with TEF1-BCR1, Sahni et al. showed a TEC1-dependent white-cell
+  plastic biofilm response, Nobile et al. 2012 identified tec1/tec1 in a
+  six-regulator biofilm screen, and Lin et al. independently reconstructed tec1
+  mutants and found defects in conventional and pheromone-stimulated abiotic
+  biofilms.
 - The serum and in vivo hyphal rows are kept as non-core. TEC1 has a real role
   in specific hyphal-growth contexts, but Wakade et al. classify Tec1 as an
   auxiliary in vivo filament-initiation regulator, and the 2012 biofilm paper
