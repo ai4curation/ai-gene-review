@@ -32,16 +32,20 @@ LPG2's core molecular function is Golgi GDP-Man transport. The purified-protein
 liposome assay in PMID:15542612 is the decisive IDA evidence for
 `GO:0005458 GDP-mannose transmembrane transporter activity`; the microsome and
 complementation papers independently show that LPG2 is necessary and sufficient
-for the same uptake activity in a cellular membrane context. LPG2 can mediate
-GDP-Ara and GDP-Fuc uptake in experimental systems, but no more specific GO
-term is available for those activities and GDP-Man is the direct substrate
-connected to the phosphoglycan-repeat defect.
+for the same uptake activity in a cellular membrane context. LPG2 directly
+performs `GO:1990570 GDP-mannose transmembrane transport`, and GO currently
+lacks an exact `GDP-mannose import into Golgi lumen` child for that process.
+LPG2 can also mediate GDP-Fuc uptake in Leishmania microsomes and purified
+proteoliposomes, supporting `GO:0005457 GDP-fucose transmembrane transporter
+activity` as a secondary biochemical activity of unknown in vivo relevance;
+GDP-Man is the direct substrate connected to the phosphoglycan-repeat defect.
 
 The generic `GO:0016020 membrane` UniProtKB-SubCell row is true because the
 protein has ten predicted transmembrane helices, but it is too general beside
 the direct Golgi localization and should not be modified: the UniProt
 subcellular-location statement itself only says "Membrane". Add
-`GO:0000139 Golgi membrane` as a new direct component row.
+`GO:0000139 Golgi membrane` as a new inferred component row from direct Golgi
+localization and transmembrane topology.
 
 The IMP host-process row from PMID:25063865 should not be a core function of
 LPG2. LPG on the parasite surface excludes Syt XI from Leishmania vacuoles, and
