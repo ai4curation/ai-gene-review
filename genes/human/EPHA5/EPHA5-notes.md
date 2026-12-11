@@ -92,3 +92,7 @@ PMID:35384245 is a systematic AP-MS/BioID atlas of activated RTKs. EphA5 appears
 partners ("we detected six interactions between EphA2 and another RTK (AXL, EphA3, EphA5,
 EphA6, EphA7, and LTK)") and EphB4 among EphA5 high-confidence interactors. Both are Eph-Eph
 receptor interactions, so ephrin receptor binding (GO:0046875) is the informative replacement.
+
+## Review round 1 (PR 8230)
+
+- Added `full_text_request` items (FIND_SUPPORT, status OPEN) where a row or source defect depends on text not in the cache: the rough ER and perinuclear IDA rows from PMID:10375373 (the abstract names neither compartment; Europe PMC lists only the SAGE PDF, not an open copy), the insulin-responsive compartment ISS row (PMID:17448994), and the two PMID:7748564 WRONG_EVIDENCE_CODE defects (was human EPHA5 assayed, or only rat REK7?). Actions unchanged; the location rows stay non-core under the defer-to-curator rule, now with the missing support tracked as a request.

@@ -90,3 +90,10 @@ Papers read: PMID:8798570, 9430661, 9499402, 10205170, 11532925, 11713248, 12093
 Extracellular region (R-HSA-3928657, MMP2/9 cleave EPHB) and cytosol (R-HSA-3928656,
 gamma-secretase cleaves EPHB2) rows come from events described from EPHB2 data; no EPHB1
 cleavage study was found.
+
+## Review round 1 (PR 8230)
+
+- GO:0050965 (IEA, ISS): the over-annotation now quotes the positive baseline result from the cached full text [PMID:19025592 "Before receiving CCI treatment, the EphB1-/- and EphB1+/- and the WT mice exhibited similar thermal sensitivity."] instead of arguing from absence.
+- GO:0001525 angiogenesis (IDA, PMID:9499402): the background sentence was replaced by the paper's own result [PMID:9499402 "only ephrin-B1 multimers (tetramers) promoted endothelial capillary-like assembly, cell attachment, and the recruitment of low-molecular-weight phosphotyrosine phosphatase (LMW-PTP) to receptor complexes"].
+- Reactome GO:0005576 and GO:0005829 rows: UNDECIDED changed to MARK_AS_OVER_ANNOTATED. The Reactome entries were read; the events come from EPHB2 data and are applied to the whole EPHB set, so these are set-level over-propagation, not an access problem.
+- Added `full_text_request` items for the rows blocked on unavailable full text: filopodium tip (PMID:24305805), cytoplasm (PMID:12093895), hindbrain tangential migration (PMID:28276447), protein-containing complex binding (PMID:17310244), and the second ERK row (PMID:18034775, now quoting its own abstract with a CHECK_FIGURES_TABLES request). Three of these papers have PMC ids, but a re-fetch on 2026-12-11 got abstract only (PMC returns 403 for full text).
