@@ -37,6 +37,18 @@ review.
   also contains ferroxidases, but Anopheles Lac2 has direct evidence for the
   more specific laccase/diphenol oxidoreductase activity.
 
+## UniProt localization check
+
+UniProt currently predicts `CC:SUBCELLULAR LOCATION` as `Membrane;
+Single-pass membrane protein` from the FT `TRANSMEM` 707..727 feature. That
+segment sits wholly inside the 580..729 plastocyanin-like 3 domain and
+overlaps copper-binding residues 712, 713, 714, and 718, which UniProt itself
+labels as type-1 and type-3 copper-site ligands. A transmembrane helix there
+would embed the Lac2 catalytic copper centre in the bilayer, so the feature is
+probably a hydrophobic-region false positive. The 1..24 signal peptide and the
+PMID:18675911 sequence analysis, which called the non-MCO4 Anopheles MCOs
+likely secreted proteins, better fit the enzyme.
+
 ## PAINT gap
 
 The VectorBase candidate list reports Q58IU3 as a reviewed Anopheles entry with
