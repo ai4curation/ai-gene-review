@@ -15,14 +15,16 @@ mating phenotype, and two heterologous adhesion rows.
   Tec1-bound intergenic regions. The TEA/ATTS InterPro row and the PAINT IBA
   rows are therefore kept, while the broad `GO:0043565` row is refined to
   `GO:0000978`.
-- The `GO:0001216` row from Wakade et al. is marked over-annotated. Tec1 is an
-  activator in the Nobile biofilm direct-target analysis, but Wakade et al.
-  measured reduced filament initiation in mouse ears rather than a transcription
-  activator molecular function.
+- The `GO:0001216` row from Wakade et al. is refined to the Pol II-specific
+  activator term and supported with the Nobile biofilm ChIP-chip/direct-target
+  analysis. Wakade et al. measured reduced filament initiation in mouse ears
+  rather than a transcription activator molecular function, so that CGD
+  reference is recorded as a source defect.
 - The PAINT `GO:0005667` transcription-regulator-complex row is marked
   over-annotated. The direct Candida papers identify Tec1 DNA binding and
   Tec1-dependent transcription, not a named stable Tec1-containing complex.
-- The inanimate-substrate biofilm rows are kept. Nobile and Mitchell placed
+- The inanimate-substrate biofilm rows are either kept on the signed positive
+  term or modified from `GO:1900231` to `GO:1900233`. Nobile and Mitchell placed
   BCR1 downstream of Tec1, Nobile et al. 2006 partially rescued a tec1/tec1
   silicone biofilm defect with TEF1-BCR1, Sahni et al. showed a TEC1-dependent
   white-cell plastic biofilm response, Nobile et al. 2012 identified tec1/tec1
@@ -34,6 +36,10 @@ mating phenotype, and two heterologous adhesion rows.
   auxiliary in vivo filament-initiation regulator, and the 2012 biofilm paper
   specifically notes that the tec1/tec1 biofilm defect is not caused by a
   general inability to form hyphae.
+- The `GO:0007617` glucose-depletion mating row is modified to negative
+  regulation of conjugation with cellular fusion because Huang et al. found
+  TEC1 deletion promotes white-cell mating and ectopic Tec1 expression represses
+  it.
 - The PMID:15039365 NOT row for `GO:0044114` is removed. Staib et al. support
   only Tec1-independent SAP5 promoter activation in two animal models; later
   mouse-ear imaging directly contradicts a broad claim that host development is
