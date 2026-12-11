@@ -9,14 +9,20 @@
 - Automated deep research was unavailable in this checkout: provider
   `claude_code` was not a valid provider name, provider `claude-code` failed
   because Claude Code was not logged in and `agentapi` was absent from `PATH`,
-  and provider `codex` mapped to an unavailable `cyberian` provider. This
-  manual note records the database and literature review instead.
+  provider `codex` mapped to an unavailable `cyberian` provider, and provider
+  `perplexity` was not available from the local `deep-research-client`
+  installation. This manual note records the database and literature review
+  instead.
 - The review used the reviewed UniProt Q8MZM3 record, the QuickGO-derived GOA
   seed, the full text of PMID:26732497, and the local PANTHER PTHR11511 entries
   extract.
 - `just fetch-gene` seeded five non-IBA PPO8 rows; `just phylo ANOGA PPO8`
   reported no IBA rows, and `just paint-losses ANOGA PPO8` reported no IRD or
   IKR loss on the PPO8 lineage.
+- The successful PubMed E-utilities queries before NCBI throttling were
+  `Anopheles gambiae PPO8`, `"PPO8" "Anopheles gambiae"`, and
+  `"AGAP004976"`; both PPO8 queries returned only PMID:26732497, and the
+  AGAP004976 query returned no hits.
 
 ## Functional evidence
 
@@ -38,7 +44,17 @@ synonyms "diphenol oxidase activity" and "o-diphenolase activity" and GO's
 GO:0004503 tyrosinase activity comment points oxidation of dopamine and other
 diphenols back to GO:0004097. The tyramine hydroxylation is an
 EC 1.14.18.-/RHEA:66596 activity in UniProt, but GO:0004503 specifically names
-the tyrosine-to-DOPAquinone reaction, so this review does not add GO:0004503.
+the tyrosine-to-DOPAquinone reaction, so this review records a proposed
+tyramine hydroxylase molecular-function term and links it to the second core
+AgPPO8 reaction.
+
+Hu et al. is also the only PPO8-specific paper found by direct PubMed searches.
+It amplified AgPPO8 cDNA from second instar larvae, expressed recombinant
+full-length protein in E. coli, activated the purified enzyme with CPC, and did
+not assay native secretion, PPO8 cleavage by an A. gambiae PAP, or a PPO8
+knockdown/knockout phenotype. The two existing GO:0005576 extracellular-region
+rows are therefore plausible transfers from other arthropod PPO biology rather
+than direct native localizations for PPO8.
 
 ## PANTHER context
 
@@ -57,6 +73,10 @@ without propagating that activity to hemocyanin or storage-protein branches.
 - GO:0004097 catechol oxidase activity (IDA, ARBA IEA): ACCEPT. Direct assays
   establish dopamine oxidation by CPC-activated AgPPO8, and GO uses this term
   for diphenol oxidase activity.
+- Tyramine hydroxylase activity: record as a proposed GO term and second core
+  molecular function. Direct assays establish dopamine formation from tyramine,
+  but GO:0004503 is not an exact fit because its definition names tyrosine as
+  the substrate.
 - GO:0016491 oxidoreductase activity (InterPro IPR002227 IEA): TOO_GENERAL.
   The tyrosinase copper-binding domain supports an oxidoreductase, but the
   direct GO:0004097 row is more specific.
