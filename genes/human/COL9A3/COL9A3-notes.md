@@ -60,3 +60,35 @@ anchors — 2026-10-12" above; it is not cache-verifiable, and inventing a cache
 to close a compliance metric would assert something the cached sources do not say. The annotation
 action (`KEEP_AS_NON_CORE`), the term and the `reason` are unchanged: only the two quotes the
 compliance pass added, and the `summary` that restated them, were touched.
+
+## All seven GO:0005576 rows settled on TOO_GENERAL — 2026-12-11
+
+The review round of 2026-11-28 left one determinate item, and this is how it was closed.
+
+The seven `GO:0005576` extracellular region rows are all Reactome `TAS` and all true: the
+secretion event (`R-HSA-2089971`) ends with collagen IX outside the cell, the cross-linking event
+(`R-HSA-2213210`) puts it on type II fibril surfaces, and the five ligand events place it in the
+extracellular compartment as an integrin, NCAM1 or PDGF partner. None of that is in dispute, and
+`TOO_GENERAL` does not dispute it — it judges the term.
+
+What makes the term uninformative here is that `GO:0031012` extracellular matrix is `ACCEPT`ed on
+its own `HDA` row (`PMID:25037231`, ECM-enriched fractions of human tissue) and is a strict
+descendant of `GO:0005576` (`GO:0031012` → `GO:0030312` → … → `GO:0005576`, checked against the GO
+sqlite snapshot). The specific term is therefore already asserted on evidence that establishes it
+directly, and it entails every one of the seven general rows.
+
+Two things that look like alternatives are not:
+
+- **`MODIFY` on all seven fails the maintainer ruling.** `MODIFY` needs this row's own evidence to
+  support the deeper term. Six of the seven rest on Reactome ligand or secretion events that place
+  the protein in the extracellular compartment without placing it in the matrix, so their evidence
+  stops at the general term.
+- **`review.consistency_exception` would not have allowed a mixed set.** The warning comes from the
+  legacy same-term check in `validator.py`, which never reads that field; `consistency_exception` is
+  handled only by the rules-table checker in `action_consistency.py`. Because the legacy check fires
+  on any action mix across rows sharing a term, six `TOO_GENERAL` plus one `MODIFY` still warned.
+  All seven `TOO_GENERAL` is the only coherent clean state.
+
+The `R-HSA-2213210` row's earlier `reason` argued that a Reactome event's scope could narrow the
+location, and its `proposed_replacement_terms` entry has been dropped with that argument: a
+`located_in` row asserts where the gene product is, not what one event modelled.
