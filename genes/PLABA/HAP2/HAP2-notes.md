@@ -9,9 +9,10 @@ rows from the 2010 P. berghei domain-deletion paper and the 2017 anti-cd-loop
 paper.
 
 No automated `-deep-research-*.md` file was generated for this small review.
-I read the UniProt flat file and the cached full text of PMID:18367645,
-PMID:21209845 and PMID:29212032 directly. The cached PMID:18403203 record is
-abstract-only, so its quote in the YAML comes only from the abstract.
+I read the UniProt flat file, the cached full text of PMID:18367645,
+PMID:21209845, PMID:29212032, and the P. falciparum HAP2/HAP2p comparator
+paper PMID:36241929 directly. The cached PMID:18403203 record is abstract-only,
+so its quote in the YAML comes only from the abstract.
 
 ## Functional evidence
 
@@ -27,12 +28,17 @@ abstract-only, so its quote in the YAML comes only from the abstract.
   HAP2/GCS1 domain, the transmembrane plus C-terminal region or only the
   C-terminal tail. The intact and tail-deleted proteins retained fertility, but
   the HAP2/GCS1-domain and TM/C deletions produced no ookinetes
-  [PMID:21209845 "no ookinates were detected in -HG- and -TM/C-KI parasites, suggesting that the highly conserved N-terminal domain and TM of PbGCS1 are similarly critical to parasite gamete fusion"].
+  [PMID:21209845 "no ookinates were detected in –HG- and –TM/C-KI parasites, suggesting that the highly conserved N-terminal domain and TM of PbGCS1 are similarly critical to parasite gamete fusion"].
 - Angrisano et al. 2017 stained native male gametes with antibodies raised to
   the P. berghei cd fusion loop and an upstream HAP2 peptide, used HAP2-KO
   gametocytes/gametes as the specificity control, and showed that the cd-loop
   antibodies inhibit ookinete conversion
   [PMID:29212032 "Staining was absent in assays with HAP2-KO parasite lines, indicating the ability of these antibodies to recognize natively folded HAP2 on the gamete surface (Figures 2A and 2B)."].
+- Kumar et al. 2022 showed that P. falciparum has distinct PfHAP2 and PfHAP2p
+  paralogs and that either protein can independently fuse heterologous BHK cells
+  [PMID:36241929 "This revealed two distinct HAP2/GCS1-encoding genes in all Plasmodium species, PfHAP2 (PlasmoDB ID PF3D7_1014200) and PfHAP2p (paralog of HAP2, PlasmoDB ID PF3D7_0816300)"];
+  [PMID:36241929 "both PfHAP2 and PfHAP2p possess independent fusogenic activity as their expression mediated cell fusion, cell content mixing, and syncytia formation."]. This is comparator support for PbHAP2 and not direct
+  evidence on P. berghei HAP2.
 
 ## GO decisions
 
@@ -45,15 +51,17 @@ abstract-only, so its quote in the YAML comes only from the abstract.
   membrane-merger step of gamete fusion, so the knockout and antibody-blocking
   phenotypes are direct consequences of losing that function.
 - `GO:0007342` fusion of sperm to egg plasma membrane involved in single
-  fertilization: modify both rows to `GO:0009566`. The term label describes the
-  right event fairly well, but the ontology places it under
+  fertilization: decompose both rows to `GO:0140253` cell-cell fusion. The term
+  label describes the right event fairly well, but OLS lists it directly under
   `GO:0022412` cellular process involved in reproduction in multicellular
-  organism, which is the wrong taxonomic context for Plasmodium. The PfHAP2
-  review made the same call by proposing only `GO:0009566`.
+  organism, which is the wrong taxonomic context for Plasmodium. The
+  fertilization context is already captured in the accepted `GO:0009566` rows
+  and in `core_functions`.
 - Missing molecular function: add IC `GO:0140522` fusogenic activity. P. berghei
-  has no HAP2-only BHK or liposome fusion assay, so IC is more honest than IDA,
-  but the genetic post-attachment block plus conserved class II fusogen
-  structure/function are enough to say HAP2 itself is the inferred fusogen.
+  has no HAP2-only BHK or liposome fusion assay, so IC is more honest than IDA.
+  The genetic post-attachment block, HAP2-specific cd-loop antibody inhibition,
+  and direct P. falciparum HAP2/HAP2p BHK-fusion comparator together support
+  HAP2 itself as the inferred Plasmodium gamete fusogen.
 
 ## PANTHER and PAINT
 
