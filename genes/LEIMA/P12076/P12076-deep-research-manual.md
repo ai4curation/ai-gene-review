@@ -16,7 +16,7 @@ P12076 belongs to the Hsp70/DnaK PANTHER family `PTHR19375`. The cached PTHR1937
 
 The seeded P12076 GOA snapshot contains only InterPro2GO and UniProtKB-SubCell IEA rows, with no GO-Central IBA rows from PTHR19375. Unlike zero-IBA *L. donovani*, LEIMA does receive IBA rows for other genes; P12076's absence of GO-Central IBA is therefore best treated as a candidate accession-scope PAINT/GOA query rather than a taxon-level export gap or a disagreement with the cached PTHR19375 node placements.
 
-The review adds `GO:0044183` as the missing PAINT-supported molecular-function row because the PTHR19375 family-root placement is sound for a canonical mitochondrial Hsp70 and is not already covered by the InterPro2GO seed rows. It does not add `GO:0016226` or `GO:0031072`: those PAINT assertions are useful leads, but the P12076-specific literature retrieved here does not directly assay a J-protein/Hsp40 interaction or iron-sulfur-cluster assembly for the chromosome-30 HSPA9 representatives.
+The review adds `GO:0140662` as an ATP-dependent refinement of the missing PAINT-supported protein folding chaperone row because the PTHR19375 family-root placement is sound for a canonical mitochondrial Hsp70, ATP hydrolysis is already supported, and the chaperone function is not already covered by the InterPro2GO seed rows. It does not add `GO:0016226` or `GO:0031072`: those PAINT assertions are useful leads, but the P12076-specific literature retrieved here does not directly assay a J-protein/Hsp40 interaction or iron-sulfur-cluster assembly for the chromosome-30 HSPA9 representatives.
 
 The review adds `GO:0005759` mitochondrial matrix as an IC row. The N-terminal transit peptide, HSPA9/Ssc1 phylogenetic placement, and soluble Hsp70 chaperone architecture point to a mitochondrial matrix protein under the root-organelle policy's sub-compartment inference standard, even though the retrieved *L. major* primary assay resolves only the root mitochondrion term.
 
@@ -24,5 +24,5 @@ The review adds `GO:0005759` mitochondrial matrix as an IC row. The N-terminal t
 
 - `GO:0005524` ATP binding: accept. P12076 carries the Hsp70 ATPase/NBD InterPro signatures, and PMID:8314893 reports conserved residues implicated in ATP binding in the predicted ORF.
 - `GO:0005739` mitochondrion: accept. UniProt records mitochondrial location and a transit peptide, PMID:8314893 localized the cognate product to mitochondria, and PMID:27371955 assigned `LmjF.30.2460` to the mitochondrial HSPA9 cluster.
-- `GO:0006457` protein folding: accept. The term is broad but appropriate for a canonical Hsp70 chaperone; the precise molecular activity is captured by the added `GO:0044183` row.
+- `GO:0006457` protein folding: accept. The term is broad but appropriate for a canonical Hsp70 chaperone; the precise molecular activity is captured by the added `GO:0140662` row.
 - `GO:0016887` ATP hydrolysis activity: accept. PTHR19375 places ATP hydrolysis at the ancestral Hsp70-family node, and P12076 is a full-length Hsp70 member with the ATPase domain.
