@@ -10,8 +10,8 @@
   cached with full text.
 - Hirai et al. identified `PbGCbeta` as a guanylate-cyclase-domain protein with
   an N-terminal P-type-ATPase-like region; the abstract reports that disrupted
-  parasites form ookinetes but lose severe motility and fail to produce oocysts
-  in mosquitoes.
+  parasites form ookinetes but have a severe motility defect and fail to
+  produce oocysts in mosquitoes.
 - Moon et al. independently disrupted `gcβ`, confirmed normal gametocyte,
   zygote and ookinete formation with sharply reduced oocyst formation, and
   found only rare slow gliding in `gcβ` mutant ookinetes. Their double-mutant
