@@ -46,10 +46,10 @@ ROB1 flat file.
 - `GO:0000981`, `GO:0044011` and `GO:1900231` can cite the UniProt
   publication-backed `FUNCTION` and `DISRUPTION PHENOTYPE` comments as curated
   summaries of the Nobile and Lin biofilm evidence.
-- The McCall epithelial-cell microcolony assay supports adding the
-  host-surface biofilm branch as `GO:1900230 positive regulation of
-  single-species biofilm formation in or on host organism`, distinct from the
-  existing conventional-biofilm rows under the inanimate-substrate branch.
+- The Nobile rat catheter and denture biofilm assays support adding
+  `GO:1900230 positive regulation of single-species biofilm formation in or on
+  host organism`, and the McCall epithelial-cell microcolony assay reinforces a
+  host-derived epithelial-surface microcolony role.
 - The Xu and de Barros papers support UniProt comments about mammalian
   infection, proliferation and CAPE-regulated expression but do not by
   themselves warrant new GO rows for ROB1.
