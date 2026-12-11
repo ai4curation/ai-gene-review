@@ -10,6 +10,6 @@ The same abstract frames ribose-5-phosphate isomerase as an enzyme of the pentos
 
 ## Family and PAINT scope
 
-UniProt places G9JM00 in InterPro IPR004785, IPR003500, and IPR036569 and in PANTHER PTHR43732:SF1. PTHR43732 contains a mixture of ribose-5-phosphate isomerase B and related bacterial D-erythrulose-4-phosphate isomerases, so the generic IPR003500/IPR036569 mappings support broad carbohydrate/isomerase rows but do not by themselves resolve the exact RpiB reaction.
+UniProt places G9JM00 in InterPro IPR004785, IPR003500, IPR036569, and IPR051812, in NCBIfam TIGR00689, and in PANTHER PTHR43732:SF1 under the parent PTHR43732 family. The combination of the DerI-like IPR051812 assignment, the broad rpiB_lacA_lacB NCBIfam assignment, and the parent PTHR43732 placement flagged that the generic IPR003500/IPR036569 mappings support broad carbohydrate/isomerase rows but do not by themselves resolve the exact RpiB reaction.
 
 Candidate PAINT/GOA scope query, not an asserted PAINT defect: G9JM00 is assigned to PTHR43732:SF1 in UniProt but has no GO-Central IBA rows in the seeded L. donovani GOA snapshot. The local PTHR43732 PAINT slice carries bacterial-scope IBD rows at PTN000768713 for GO:0004751 ribose-5-phosphate isomerase activity and GO:0009052 pentose-phosphate shunt, non-oxidative branch, and `just paint-losses LEIDO G9JM00` reported that G9JM00 is not a leaf of this tree.
