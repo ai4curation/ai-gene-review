@@ -1,0 +1,20 @@
+# PDGFRB review notes
+
+## Search scope
+
+No provider deep-research file exists for this gene, so the literature work was done directly:
+
+- Read the UniProt record (P09619) FUNCTION, SUBCELLULAR LOCATION and FT lines, and the PANTHER/PAINT tree extract (`PDGFRB-phylo.yaml`).
+- Read the cached abstracts (and full text where cached) of every PMID in the GOA file, fetching missing ones with `just fetch-pmid` (PMID:7687537, 8555205, 2157284 among them).
+- Extra source read: PMID:11788434 (rat paper behind the nucleus/cytoplasm ISS rows).
+- QuickGO: checked GO:0004992 (platelet activating factor receptor activity, a GPCR function), GO:0043547 (not obsolete), GO:0160185 and GO:0030165.
+- InterPro API: IPR027288 is the PDGFR-beta-specific family, which lets the InterPro-derived GO:0048008 row be refined to the beta pathway.
+
+## Key findings
+
+- PDGFRB is the beta PDGF receptor: binds PDGF-BB, less PDGF-AB, not PDGF-AA [PMID:2850496 "bound PDGF-BB and, to a lesser extent, PDGF-AB, but not PDGF-AA"]. All seven GO:0005019 rows match the subunit, and all PDGF-binding claims name PDGF-B, consistent with the beta receptor. The PDGF-B protein-binding row from PMID:17981115 (anti-PlGF tumour therapy) was removed rather than refined, because the abstract describes no binding assay.
+- GO:0004992 platelet activating factor receptor activity (TAS, PINC, PMID:2536956) is a term chosen by label: PAF receptor is a GPCR for a lipid. Source defect recorded (CONFIRMED, DELETE_ROW); the GOC-inferred GO:0007186 GPCR signalling row derives from it and is removed too.
+- GO:0005096 GTPase activator activity (IMP, UniProt, PMID:1653029): the paper shows the receptor tyrosine-phosphorylates RasGAP [PMID:1653029 "Tyrosine phosphorylation of GAP and PLC gamma 1 was reduced markedly by the F857 mutation"]; the GAP activity belongs to RASA1. Source defect recorded (PROBABLE; abstract-level reading).
+- The C terminus is a PDZ-binding motif: NHERF1/2 and many PDZ proteins bind it [PMID:16456542 "NHERFs were shown to interact directly with platelet-derived growth factor receptor (PDGFR)"; PMID:36115835 PDZome holdup]. Those protein-binding rows are refined to PDZ domain binding (GO:0030165).
+- 114 protein-binding rows: 90 removed (SH2 effectors, phosphatases, screen hits), refined where the row's own evidence supports a specific term (PDGF binding, PDZ domain binding).
+- The angiogenesis IBA (single mouse seed, one-to-one ortholog) is kept as non-core: PDGFRB acts in mural cells during vessel maturation.
