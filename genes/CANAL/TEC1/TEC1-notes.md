@@ -12,10 +12,10 @@ mating phenotype, and two heterologous adhesion rows.
   al. tagged TEC1 with GFP/myc and recovered WPRE-containing pheromone-response
   promoters by anti-myc ChIP in white cells. Nobile et al. used a custom Tec1
   antibody for whole-genome ChIP-chip in biofilm-grown cells and called 76
-  Tec1-bound intergenic regions. The `GO:0003700` rows with local activator
-  evidence are refined to `GO:0001228`, the PAINT Pol II transcription-factor
-  IBA row is kept at its unsigned term, and the broad `GO:0043565` row is
-  refined to `GO:0000978`.
+  Tec1-bound intergenic regions. The Sahni and Nobile/Mitchell `GO:0003700`
+  rows with local activator evidence are refined to `GO:0001228`, the InterPro
+  `GO:0003700` and PAINT Pol II transcription-factor rows are kept at their
+  unsigned terms, and the broad `GO:0043565` row is refined to `GO:0000978`.
 - The `GO:0001216` row from Wakade et al. is refined to the Pol II-specific
   activator term and supported with Wakade's in vivo target-expression analysis
   plus the Nobile biofilm ChIP-chip/direct-target analysis. Wakade et al.'s
