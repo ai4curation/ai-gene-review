@@ -8,10 +8,9 @@
   on exact-species CGD experimental evidence and by-similarity UniProt
   locations.
 - Deep research: `just deep-research CANGA MSS11 --provider perplexity` did
-  not create a provider file because this runtime reported `Provider
-  'perplexity' not available. Available: claude_code`; this file records manual
-  notes from the fetched GOA, UniProt record and exact-species Wang et al. full
-  text instead.
+  not create a provider file because that provider was unavailable in this
+  runtime; this file records manual notes from the fetched GOA, UniProt record
+  and exact-species Wang et al. full text instead.
 - Direct experimental evidence: all CGD experimental rows in the fetched GOA
   use Wang et al. 2023, PMID:38239503. The PMC full text is cached and was
   checked. Wang et al. made an ATCC 2001 mss11 null mutant, a complemented
@@ -24,7 +23,8 @@
   biomass by crystal violet staining, biofilm metabolic activity by XTT, normal
   mature-biofilm structure by scanning electron microscopy, and virulence in
   Galleria mellonella.
-- Cellular component: Wang et al. did not directly image endogenous Mss11, but
-  ChIP-seq of Mss11-3xFLAG demonstrates a nuclear, chromatin-associated active
-  pool. UniProt's cytoplasm row is retained as a plausible non-core
-  by-similarity projection.
+- Cellular component: No exact-species fluorescence, fractionation or
+  endogenous-localization assay was found; Wang et al. mapped DNA occupancy
+  with an ectopic PDC1-driven Mss11-3xFLAG strain but did not localize native
+  Mss11. UniProt's cytoplasm and nucleus rows are retained as plausible
+  non-core by-similarity projections.
