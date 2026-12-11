@@ -19,3 +19,11 @@ PMID:32814053 is a neurodegeneration-focused Y2H interactome and supports only b
 PTHR10356 has human AIF1 in SF4 and human AIF1L in SF5. The six PAINT IBD rows are all on PTN000039781, the Unikonts root. The family review marks all six gains as TOO_DEEP: actin filament, ruffle membrane, actin filament binding and actin filament bundle assembly should move to the PTN000039788 chordate AIF1/AIF1L duplication node, while calcium binding and ruffle assembly should move to the PTN008305033 AIF1/SF4 node.
 
 The distinction is driven by paralog biology. AIF1L directly binds/cross-links F-actin and can enter bacteria-induced ruffle zones, so the actin/ruffle-membrane assertions are not AIF1-only. AIF1L lacks detectable Ca2+ binding and is not shown to execute ruffle assembly, so those two assertions should not propagate to SF5.
+
+## 2026-12-11 small-GTPase BP cleanup
+
+AIF1's two mouse-derived `GO:0016601 Rac protein signal transduction` rows were
+marked over-annotated under the small-GTPase option-C policy. The mouse and
+human evidence support RAC activation in actin-rich remodeling, while the
+review already retains the concrete phagocytosis and ruffle-assembly outputs
+and the F-actin binding/bundling mechanism.
