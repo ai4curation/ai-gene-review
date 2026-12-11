@@ -10,6 +10,6 @@ The strongest physiological paper is the 2022 mouse knockout/full-text study. It
 
 ## Locations and high-throughput interactions
 
-The Human Protein Atlas GO_REF:0000052 source rows for cytosol and nucleoplasm could not be verified because the local HPA record was not cached, so those specific rows are left `UNDECIDED`. UniProt records cytoplasm, nucleus and endoplasmic reticulum by similarity to mouse; these support the electronic cytoplasm/ER/nucleus rows as peripheral locations.
+The local Human Protein Atlas record behind GO_REF:0000052 is not cached; the cytosol row is retained by curator deference because it agrees with UniProt's Q99MD6-supported cytoplasm line, while the more specific nucleoplasm row stays `UNDECIDED`. UniProt records cytoplasm, nucleus and microsome by similarity to mouse, but the endoplasmic-reticulum line has only a bare `ECO:0000250`; the by-similarity cytoplasm and nucleus calls support peripheral or broad-parent locations, while the bare ER row is over-annotation-grade for soluble TXNRD3.
 
 The eight PMID:32296183 IPI rows all assert the bare GO:0005515 protein-binding placeholder with different partners. They were kept distinct and each partner stayed in `supporting_entities`, but the action for each is `REMOVE` under the repository protein-binding policy.
