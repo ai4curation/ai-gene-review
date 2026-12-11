@@ -33,4 +33,7 @@
   on the BP1 lineage; candidate PAINT follow-up is to add BP1 as a
   `PTHR12411` Plasmodium/falcipain leaf and check whether the ancestral
   `PTN000274640` cysteine-type endopeptidase activity should propagate to
-  Plasmodium falcipain-1/berghepain-1.
+  Plasmodium falcipain-1/berghepain-1. BP1 is still curated by UniProt as EC
+  3.4.22.- by similarity to P. falciparum falcipain-1, and PTN000274640 carries
+  `GO:0004197` by IBD, supporting the core endopeptidase function once BP1 is
+  placed in the PAINT tree.
