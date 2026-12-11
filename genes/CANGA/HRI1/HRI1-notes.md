@@ -16,19 +16,19 @@ FungiDB coverage report.
 ## Evidence Searched
 
 - `just deep-research CANGA HRI1 --provider perplexity` failed before creating
-  a provider file because this branch does not contain the
-  `templates/gene_research_go_focused.md` prompt file required by
-  `scripts/deep_research_wrapper.py`; retrying `deep-research-client` with an
-  absolute template path failed with the same template error. This file
-  therefore records manual notes, not provider deep research.
+  a provider file with a `Template file not found` error for
+  `templates/gene_research_go_focused.md`; a direct `deep-research-client`
+  retry with an absolute template path failed with the same error for
+  `/srv/home/cmungall/orca/workspaces/ai-gene-review/aigr-ros-eukpath-fungi-slot4/templates/gene_research_go_focused.md`.
+  This file therefore records manual notes, not provider deep research.
 - Local and web searches for `HRI1`, `Q6FR71` and `CAGL0I00462g` found the C.
   glabrata biofilm-matrix proteome curated by CGD, but no C. glabrata paper
   testing a direct Hri1 binding, catalytic or transporter activity.
 - The 2021 Goncalves et al. paper that CGD used for the `GO:0062040` IDA row is
   abstract-only in `PMID_33555340.md`. The abstract verifies that the study
   characterized the C. glabrata biofilm matrix proteome, but it does not name
-  HRI1. The exact Hri1 peptide or table hit remains behind CGD's full-text or
-  supplement read.
+  HRI1. The exact Hri1 peptide or table hit remains a full-text request against
+  the article tables or supplement.
 - The EnsemblFungi rows to `GO:0005789 endoplasmic reticulum membrane` and
   `GO:0006612 protein targeting to membrane` point to S. cerevisiae Hri1/Q05905
   and SGD `YLR301W`. Current QuickGO rows for Q05905 trace the ER-membrane and
