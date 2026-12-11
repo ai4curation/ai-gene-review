@@ -1,9 +1,11 @@
 ---
 title: "CollecTF Evaluation"
+# No collection: this evaluates literature curation/export; no dedicated collection exists.
 maturity: SCOPING
 tags: [EVALUATION, PIPELINE]
-species: [PSEPK]
-genes: [PSEPK/hmgA, PSEPK/hexR, PSEPK/ptxS]
+species: [PSEPK, PSEAE, ECOLI, SHEON, CAUVC]
+genes: [PSEPK/hmgA, PSEPK/hexR, PSEPK/ptxS, PSEAE/ptxS]
+# Explicit organism-qualified links distinguish same-symbol proteins across species.
 autolink_gene_symbols: false
 index_group: CROSS_CUTTING
 description: Evaluate CollecTF-assigned GO annotations, beginning with regulator-versus-target identity errors in P. putida.
@@ -20,9 +22,10 @@ done. This page assembles prior work; it does not change any gene annotations.
 
 [CollecTF](https://www.collectf.org/) is a bacterial transcription-factor
 binding-site resource developed by the Erill group at UMBC. Its
-[2014 database paper](https://academic.oup.com/nar/article/42/D1/D156/1051934) describes manual
+[2014 database paper, PMID:24234444](https://pubmed.ncbi.nlm.nih.gov/24234444/) describes manual
 curation of experimentally validated binding sites. The
-[2016 pipeline paper](https://doi.org/10.1093/database/baw055) describes
+[2016 pipeline paper, PMID:27114493](https://pubmed.ncbi.nlm.nih.gov/27114493/)
+(DOI:10.1093/database/baw055) describes
 automatic generation of GO annotations from curated experimental evidence and
 regulatory information, with GPAD export to GOA. That is the published pipeline
 description, not a verification of the current implementation.
@@ -83,6 +86,14 @@ that HmgR lacked the corresponding CollecTF rows also needs a fresh source
 check. Do not mechanically move all four rows without checking the current
 GO terms, relations, and evidence for each assertion.
 
+A concrete trace lead: the cached
+[HmgA UniProt record](../genes/PSEPK/hmgA/hmgA-uniprot.txt) contains all four
+CollecTF-attributed `DR GO` lines but no `DR CollecTF` EXPREG cross-reference.
+The [HexR](../genes/PSEPK/hexR/hexR-uniprot.txt) and
+[PtxS](../genes/PSEPK/ptxS/ptxS-uniprot.txt) records have both. Compare this
+asymmetry with source records and exports; it does not by itself locate the
+error or prove that a historical CollecTF record was absent.
+
 ## Reuse the putida TF work and supported controls
 
 Start from the [P. putida project](P_PUTIDA.md),
@@ -111,9 +122,35 @@ replicates. Correct-but-broad annotations are refinements, not wrong-gene
 errors; membership in a functional protein-DNA complex is not inherently an
 over-annotation.
 
+## Inventory scope: all cached organisms
+
+The inventory and sampling frame cover **all tracked `genes/**/*-goa.tsv`
+files**, selecting rows whose `ASSIGNED BY` field is exactly `CollecTF`.
+The putida cases above are the starting evidence, not the population boundary.
+A read-only count of commit `97bdbc8f1166d9527dbe2b1c7be34393ec92db66`
+(counted 2026-12-11 UTC) finds:
+
+| Organism directory | Gene directories with matching rows | CollecTF rows |
+|---|---:|---:|
+| PSEAE | 19 | 116 |
+| PSEPK | 9 | 48 |
+| ECOLI | 1 | 3 |
+| SHEON | 1 | 1 |
+| CAUVC | 1 | 1 |
+| Total | 31 | 169 |
+
+These are repository-cache counts, not a census of the live resource or a
+count of independent experiments. Recompute them from tracked paths at the
+evaluation's input revision and report reviewed subsets separately.
+Include [PSEAE/ptxS](../genes/PSEAE/ptxS/ptxS-goa.tsv) (G3XD97) as a
+cross-species identity-mapping check against PSEPK/ptxS (Q88HH7), preserving
+each strain, accession and paper; this is a candidate control, not a newly
+adjudicated annotation. Other available leads include PSEAE/ptxR,
+ECOLI/narL, SHEON/omcA and CAUVC/imuA.
+
 ## Handoff: next agent's bounded first pass
 
-- [ ] Inventory CollecTF-assigned rows in the existing PSEPK caches. Preserve
+- [ ] Produce the row-level inventory across all cached organisms above. Preserve
   accession, locus/aliases, strain, GO term/relation, ECO/evidence code,
   reference, WITH/FROM, annotation date and source record ID where available.
   Record the Git revision of the input and distinguish cached from current data.
@@ -121,8 +158,15 @@ over-annotation.
   CollecTF record, any available export, and current GOA rows for both HmgA
   and HmgR. Identify the earliest stage containing the wrong accession. Keep
   uncertain stages explicitly unresolved if historical exports are unavailable.
-- [ ] Recheck HexR and PtxS as positive controls. Select an additional balanced
-  sample across proteins, publications, GO aspects and export dates, including
+  In the follow-up gene-review PR, record the quote's full-text provenance using
+  `supporting_text_fulltext` when the full text cannot be committed, or use the
+  signed excerpt workflow, following the [SupportingText schema](../src/ai_gene_review/schema/gene_review.yaml).
+  Run `just validate-quotes` and record remaining access/verification limits;
+  `supporting_text_fulltext` is not matched against the cached publication, so
+  moving a quote between fields alone is not evidence verification.
+- [ ] Recheck putida HexR/PtxS and the PSEAE/ptxS identity-mapping control.
+  Select an additional balanced sample across organisms, proteins,
+  publications, GO aspects and export dates, including
   non-TF target proteins and annotations presently accepted by our reviews.
 - [ ] Review TF activity, direct targets and regulation of pathways separately.
   A regulator of catabolic genes does not itself catalyse the pathway; the
@@ -132,7 +176,8 @@ over-annotation.
   specificity, incorrect sign, outdated term, evidence-code mapping and
   unresolved evidence. Do not reject rows solely because they come from CollecTF.
 - [ ] Report denominators for rows, unique proteins, papers and source records;
-  cluster repeated rows from one identity error. These seed examples cannot
+  distinguish the full cached inventory from each organism and reviewed subset,
+  and cluster repeated rows from one identity error. These seed examples cannot
   establish a resource-wide error rate.
 - [ ] Prepare a reproducible findings table and a proposed upstream correction
   bundle identifying the responsible pipeline stage where established. Draft
