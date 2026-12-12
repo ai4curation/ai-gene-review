@@ -27,8 +27,9 @@
 - Treat catalytic activity, oxidoreductase activity and the NAD/NADP
   CH-OH-donor oxidoreductase parent as true but too general once the LDH
   activity is asserted.
-- Treat the TreeGrafter lactate metabolic process row as true but too general
-  for the pyruvate fermentation step.
+- Accept the TreeGrafter lactate metabolic process row as true and core for
+  the pyruvate-to-lactate fermentation step, while treating PANTHER
+  PTN002454946 itself as nonspecific family support.
 - Modify glycolytic process to pyruvate fermentation to lactate: LDH is the
   fermentation enzyme that consumes pyruvate and regenerates NAD+, not an
   upstream glycolytic enzyme that produces pyruvate from glucose.
@@ -41,11 +42,14 @@
 The LDH GOA rows include TreeGrafter/UniProt PANTHER node PTN002454946 for
 GO:0004459 L-lactate dehydrogenase (NAD+) activity and GO:0006089 lactate
 metabolic process, and the locally fetched PTHR43128 reviewed-entry list places
-Q7SI97 in PTHR43128:SF16. PLABA has no exported IBA rows in QuickGO, so this
-gene should be checked when GO/PANTHER re-enables or repairs P. berghei IBA
-export.
+Q7SI97 in PTHR43128:SF16. PTHR43128:SF16 is not lactate-specific: it also
+contains bacterial malate dehydrogenases, and the PAINT IBD node PTN000166277
+that asserts GO:0004459 and GO:0019244 covers only the
+Metazoa-Choanoflagellida and Streptophyta branches, so no Plasmodium LDH
+descends from that curated node.
 
-Candidate PAINT request: after the PLABA terminal-export gap is fixed, inspect
-whether the PTHR43128:SF16 / PTN002454946 L-lactate dehydrogenase clade should
-propagate GO:0004459 and the appropriate lactate-fermentation process by IBA to
-P. berghei, P. falciparum and P. vivax LDH proteins.
+Candidate PAINT request: inspect whether the PTHR43128 tree should place
+GO:0004459 and GO:0019244 at a node that includes the Plasmodium enzymes, or
+whether apicomplexan LDHs need a separate curated IBD below the malate/LDH
+split, so the appropriate lactate-dehydrogenase and lactate-fermentation terms
+can propagate by IBA to P. berghei, P. falciparum and P. vivax LDH proteins.
