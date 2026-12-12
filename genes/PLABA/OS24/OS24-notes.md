@@ -18,7 +18,8 @@ acids which contained a putative amino-terminal signal sequence and a putative
 carboxy-terminal hydrophobic membrane anchor."] [PMID:8341324 "The amino-acid
 sequence was characterised by a large number of cysteine residues which were
 organized into 4 epidermal growth factor-like domains."]. UniProt predicts the
-mature chain to end at Asn-190 and curates that residue as a GPI-anchor site.
+mature chain to end at Asn-190, curates that residue as a GPI-anchor site, and
+annotates the first and fourth EGF-like domains as truncated.
 
 The accepted GO cellular-component rows rest on the surface-antigen evidence.
 The cached abstract of Paton et al. explicitly places Pbs21 on the surface of
@@ -40,10 +41,25 @@ UniProt SubCell plasma-membrane row.
 The Pbs21 mRNA is present before protein accumulation [PMID:8341324 "This mRNA
 is synthesised in the precursor cells to female gametes (gametocytes) however
 the protein is observed only after activation of the gametes, suggesting that
-translation of the mRNA is controlled by a post-transcriptional process."], but
-the cached abstracts do not resolve the direct parasite-side function of the
-surface protein. The antibody literature supports Pbs21 as a
-transmission-blocking immunogen, not a GO process term by itself.
+translation of the mRNA is controlled by a post-transcriptional process."], and
+the Sinden et al. abstract places Pbs21 closer to the P28 branch of the P25/P28
+family than to P25 proteins. Tomas et al. later tested the P. berghei P25/P28
+pair with single and double knockouts [PMID:11483501 "By using single (Sko) and
+double gene knock-out (Dko) Plasmodium berghei parasites, we show that P25 and
+P28 share multiple functions during ookinete/oocyst development."].
+
+The P25/P28 double knockout was much more severe than either single knockout:
+the cached Tomas abstract reports reduced protection from mosquito-midgut
+lethal factors, reduced epithelial traversal and reduced oocyst transformation
+in the double knockout, but only mild compromise in either single knockout
+[PMID:11483501 "P25 and P28 are partially redundant in these functions, since
+the efficiency of ookinete/oocyst development is only mildly compromised in
+parasites lacking either P25 or P28 (Sko parasites) compared with that of Dko
+parasites."]. This review does not add a new biological-process term from that
+abstract. The phenotype is partially redundant across two major surface
+proteins and does not distinguish a direct execution role in protease
+protection, epithelial traversal or oocyst transformation from maintenance of a
+protective surface coat that is required for those processes.
 
 ## PANTHER and PAINT
 
@@ -56,6 +72,6 @@ The candidate PAINT request is to build a Plasmodium P25/P28-family tree around
 the GPI-anchored, four-EGF-domain ookinete surface proteins. Pbs21 should group
 with Pfs25, Pvs25, Pgs25, Pgs28 and the corresponding P25/P28 paralogs before
 PAINT curates the cell-surface and plasma-membrane annotations for the
-appropriate Plasmodium sexual-stage surface-protein clades. The currently
-accessible Pbs21 papers do not yet justify propagating a molecular-function or
-biological-process annotation.
+appropriate Plasmodium sexual-stage surface-protein clades. The cached
+abstracts of the Pbs21 and P25/P28 papers do not yet justify propagating a
+molecular-function or biological-process annotation.
