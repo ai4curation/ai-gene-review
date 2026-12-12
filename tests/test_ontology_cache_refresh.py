@@ -86,6 +86,132 @@ def snapshot(folder: Path) -> dict[str, bytes]:
     }
 
 
+@pytest.fixture
+def taxonomy_corpus(corpus):
+    """Real local taxonomy alongside an ordinary fully materialized enum."""
+    root = corpus["root"]
+    ontology = root / "test.obo"
+    ontology.write_text(
+        ontology.read_text() + "\n"
+        "[Term]\nid: NCBITaxon:1\nname: root\n\n"
+        "[Term]\nid: NCBITaxon:2\nname: submitted taxon\nis_a: NCBITaxon:1 ! root\n\n"
+        "[Term]\nid: NCBITaxon:3\nname: unused taxon\nis_a: NCBITaxon:1 ! root\n"
+    )
+    config = yaml.safe_load(corpus["oak_config"].read_text())
+    config["ontology_adapters"]["NCBITaxon"] = f"simpleobo:{ontology}"
+    corpus["oak_config"].write_text(yaml.safe_dump(config))
+    schema = next(iter(corpus["grouped"])).schema
+    data = yaml.safe_load(schema.read_text())
+    data["prefixes"]["NCBITaxon"] = "http://purl.obolibrary.org/obo/NCBITaxon_"
+    data["classes"]["Record"]["attributes"]["taxon"] = {
+        "range": "Term",
+        "inlined": True,
+        "bindings": [{"range": "NCBITaxonEnum", "binds_value_of": "id"}],
+    }
+    data["enums"]["NCBITaxonEnum"] = {
+        "reachable_from": {
+            "source_nodes": ["NCBITaxon:1"],
+            "relationship_types": ["rdfs:subClassOf"],
+            "include_self": True,
+            "is_direct": False,
+        }
+    }
+    schema.write_text(yaml.safe_dump(data))
+    record = root / "one-ai-review.yaml"
+    record.write_text(
+        record.read_text() + "taxon: {id: 'NCBITaxon:2', label: submitted taxon}\n"
+    )
+    return corpus
+
+
+def test_taxonomy_refresh_is_progressive_but_other_enums_are_complete(taxonomy_corpus):
+    report = refresh(**taxonomy_corpus, apply=True)
+    assert report["ready"]
+    enums = taxonomy_corpus["cache_dir"] / "enums"
+    taxon = next(enums.glob("ncbitaxonenum_*.csv"))
+    assert taxon.read_text().splitlines() == ["curie", "NCBITaxon:2"]
+    assert not taxon.with_suffix(".csv.complete").exists()
+    other = next(enums.glob("testenum_*.csv"))
+    assert other.with_suffix(".csv.complete").exists()
+    # A retained positive outside the submitted corpus survives, but is not
+    # counted as rechecked and must not carry a stale complete marker forward.
+    taxon.write_text(taxon.read_text() + "NCBITaxon:3\n")
+    taxon.with_suffix(".csv.complete").write_text("complete\n")
+    taxonomy_corpus["output_dir"] = taxonomy_corpus["root"] / "second"
+    report = refresh(**taxonomy_corpus, apply=True)
+    assert report["ready"] and report["offline"]["complete"]
+    assert taxon.read_text().splitlines() == ["curie", "NCBITaxon:2", "NCBITaxon:3"]
+    assert not taxon.with_suffix(".csv.complete").exists()
+    row = next(e for e in report["changes"]["enums"] if "ncbitaxonenum" in e["file"])
+    assert row["refresh_mode"] == "progressive"
+    assert row["rechecked"] == 1 and row["retained_unchecked"] == 1
+    assert row["complete"] is False
+    assert not report["changes"]["incomplete_enums"]
+    summary = (taxonomy_corpus["output_dir"] / "summary.md").read_text()
+    assert "1 rechecked; 1 retained without rechecking" in summary
+
+
+def test_progressive_taxonomy_rejects_generated_complete_marker(taxonomy_corpus):
+    from ai_gene_review.tools.ontology_refresh_validation import progressive_cache_files
+
+    assert refresh(**taxonomy_corpus)["ready"]
+    fresh = taxonomy_corpus["output_dir"] / "fresh-cache"
+    taxon = next((fresh / "enums").glob("ncbitaxonenum_*.csv"))
+    taxon.with_suffix(".csv.complete").write_text("complete\n")
+    files = progressive_cache_files(
+        [next(iter(taxonomy_corpus["grouped"])).schema], fresh
+    )
+    with pytest.raises(ValueError, match="Unexpected complete marker"):
+        make_candidate(
+            taxonomy_corpus["cache_dir"],
+            fresh,
+            taxonomy_corpus["root"] / "bad-candidate",
+            files,
+        )
+
+
+def test_changed_taxonomy_definition_fails_closed(taxonomy_corpus):
+    schema = next(iter(taxonomy_corpus["grouped"])).schema
+    data = yaml.safe_load(schema.read_text())
+    data["enums"]["NCBITaxonEnum"]["reachable_from"]["traverse_up"] = True
+    schema.write_text(yaml.safe_dump(data))
+    before = snapshot(taxonomy_corpus["cache_dir"])
+    report = refresh(**taxonomy_corpus, apply=True)
+    assert not report["ready"] and not report["applied"]
+    assert "Unsupported NCBITaxonEnum" in str(report["failures"])
+    assert snapshot(taxonomy_corpus["cache_dir"]) == before
+
+
+def test_taxonomy_multifile_batch_does_not_hide_a_missing_label(taxonomy_corpus):
+    kind = next(iter(taxonomy_corpus["grouped"]))
+    missing = taxonomy_corpus["root"] / "two-ai-review.yaml"
+    missing.write_text("taxon: {id: 'NCBITaxon:999', label: absent}\n")
+    taxonomy_corpus["grouped"][kind].append(missing)
+    report = refresh(**taxonomy_corpus)
+    assert not report["ready"]
+    assert report["online"]["files_checked"] == 2
+    assert "NCBITaxon:999" in str(report["online"])
+
+
+def test_taxonomy_refresh_does_not_trust_retained_positive(taxonomy_corpus):
+    assert refresh(**taxonomy_corpus, apply=True)["ready"]
+    before = snapshot(taxonomy_corpus["cache_dir"])
+    ontology = taxonomy_corpus["root"] / "test.obo"
+    ontology.write_text(
+        ontology.read_text().replace(
+            "name: submitted taxon\nis_a: NCBITaxon:1 ! root", "name: submitted taxon"
+        )
+    )
+    taxonomy_corpus["output_dir"] = taxonomy_corpus["root"] / "invalid"
+    report = refresh(**taxonomy_corpus, apply=True)
+    assert not report["ready"] and not report["applied"]
+    assert any(
+        "NCBITaxon:2" in str(f) and "not in dynamic enum" in str(f)
+        for f in report["online"]["other_findings"]
+    )
+    assert snapshot(taxonomy_corpus["cache_dir"]) == before
+
+
 def test_refresh_rechecks_stale_labels_and_verifies_membership(corpus):
     before = snapshot(corpus["cache_dir"])
     report = refresh(**corpus)

@@ -29,6 +29,7 @@ import yaml
 
 from ai_gene_review.tools import ontology_cache_coverage as coverage
 from ai_gene_review.tools.cache_lint import check_file
+from ai_gene_review.tools.ontology_refresh_validation import progressive_cache_files
 
 
 def digest(path: Path) -> str:
@@ -111,7 +112,20 @@ def run_batch(
     """Run actual LTV, retrying only timeouts and explicit service outages."""
     command = coverage.ltv_command(kind, files, offline, fresh, config=config)
     if not offline:
-        command.append("--saturate-enum-caches")
+        command = [
+            sys.executable,
+            "-m",
+            "ai_gene_review.tools.ontology_refresh_validation",
+            *[str(path) for path in files],
+            "--schema",
+            str(kind.schema),
+            "--target-class",
+            kind.target_class,
+            "--config",
+            str(config),
+            "--cache-dir",
+            str(fresh),
+        ]
     for attempt in range(attempts):
         remaining = (
             timeout if deadline is None else min(timeout, deadline - time.monotonic())
@@ -220,12 +234,19 @@ def generated_csv_files(fresh: Path) -> list[Path]:
     return csv_files
 
 
-def make_candidate(retained: Path, fresh: Path, candidate: Path) -> dict:
+def make_candidate(
+    retained: Path,
+    fresh: Path,
+    candidate: Path,
+    progressive_files: set[str] | None = None,
+) -> dict:
     """Overlay revalidated entries, retaining unrelated data and stable timestamps.
 
     Labels outside this corpus are retained, explicitly not claimed refreshed.
     Fresh completion markers are retained only with their matching enum CSV.
-    The caller must reject incomplete closures and unapproved membership losses.
+    Explicitly identified progressive taxonomy caches retain unchecked positives
+    without claiming completeness. Other incomplete closures remain blocking.
+    The caller must reject unapproved membership losses.
     """
     generated = generated_csv_files(fresh)
     shutil.copytree(retained, candidate, ignore=shutil.ignore_patterns("*.lock"))
@@ -263,23 +284,36 @@ def make_candidate(retained: Path, fresh: Path, candidate: Path) -> dict:
                     row["retrieved_at"] = previous.get("retrieved_at", "")
             rows = old | new
         else:
-            added, removed = len(new.keys() - old.keys()), len(old.keys() - new.keys())
+            progressive = relative.as_posix() in (progressive_files or set())
+            rows = old | new if progressive else new
+            added, removed = (
+                len(rows.keys() - old.keys()),
+                len(old.keys() - rows.keys()),
+            )
             changes["enum_memberships_added"] += added
             changes["enum_memberships_removed"] += removed
-            rows = new
             marker = source.with_suffix(".csv.complete")
             complete = (
                 marker.is_file()
                 and marker.read_text(encoding="utf-8").strip() == "complete"
             )
+            if progressive and marker.exists():
+                raise ValueError(
+                    f"Unexpected complete marker for progressive cache: {relative}"
+                )
             changes["enums"].append(
                 {
                     "file": relative.as_posix(),
                     "before": len(old),
-                    "after": len(new),
+                    "after": len(rows),
                     "added": added,
                     "removed": removed,
                     "complete": complete,
+                    "refresh_mode": "progressive" if progressive else "full_closure",
+                    "rechecked": len(new),
+                    "retained_unchecked": len(old.keys() - new.keys())
+                    if progressive
+                    else 0,
                 }
             )
             target.parent.mkdir(parents=True, exist_ok=True)
@@ -288,7 +322,8 @@ def make_candidate(retained: Path, fresh: Path, candidate: Path) -> dict:
                 shutil.copyfile(marker, target_marker)
             else:
                 target_marker.unlink(missing_ok=True)
-                changes["incomplete_enums"].append(relative.as_posix())
+                if not progressive:
+                    changes["incomplete_enums"].append(relative.as_posix())
         target.parent.mkdir(parents=True, exist_ok=True)
         with target.open("w", newline="", encoding="utf-8") as handle:
             writer = csv.DictWriter(handle, fieldnames=header, lineterminator="\n")
@@ -416,6 +451,9 @@ def write_report(report: dict, output_dir: Path) -> None:
         "",
         f"Labels added: {len(changes.get('labels_added', []))}; labels changed: {len(changes.get('labels_changed', []))}.",
         f"Memberships added: **{changes.get('enum_memberships_added', 0)}**; removed: **{changes.get('enum_memberships_removed', 0)}**.",
+        "Progressive taxonomy memberships: "
+        f"{sum(e.get('rechecked', 0) for e in changes.get('enums', []) if e.get('refresh_mode') == 'progressive')} rechecked; "
+        f"{sum(e.get('retained_unchecked', 0) for e in changes.get('enums', []) if e.get('refresh_mode') == 'progressive')} retained without rechecking. No complete-taxonomy claim.",
         advisory_summary,
         "Observed findings only: zero counts from an incomplete phase do not establish a clean result.",
         "Candidate counts describe only generated files; an incomplete run does not certify a refresh.",
@@ -436,7 +474,7 @@ def write_report(report: dict, output_dir: Path) -> None:
         "",
         summary_yaml(report["provenance"]),
         "",
-        "Only complete fresh enum closures may be applied; unrelated entries are retained, not claimed refreshed.",
+        "Full-closure enums require fresh completion; taxonomy remains progressive. Unrelated entries are retained, not claimed refreshed.",
         "Curated records and provider research are unchanged. Refs #5731.",
         "",
     ]
@@ -462,7 +500,7 @@ def refresh(
     max_runtime: float = 18000,
     max_enum_removals: int = 0,
 ) -> dict:
-    """Build full closures and replay offline, checkpointing even on failures.
+    """Refresh full closures and submitted taxa, then replay offline.
 
     Membership removals default to zero. A positive removal budget authorizes
     only that many losses; it never bypasses coverage or completeness checks.
@@ -516,7 +554,7 @@ def refresh(
             "input_files": len(inputs),
             "max_runtime_seconds": max_runtime,
             "max_enum_removals": max_enum_removals,
-            "refresh_scope": "Labels checked by LTV in supplied gene, prediction and family reviews; full closures for encountered enums, including shared definition caches. No module-specific validation.",
+            "refresh_scope": "Labels checked by LTV in supplied gene, prediction and family reviews; submitted taxa checked progressively, other encountered enums refreshed as full closures. Retained taxonomy entries outside the corpus are not claimed refreshed. No module-specific validation.",
         },
     }
 
@@ -527,6 +565,10 @@ def refresh(
     stage = "prepare"
     checkpoint()
     try:
+        progressive_files = progressive_cache_files(
+            sorted({kind.schema for kind, _ in work}), fresh
+        )
+        report["provenance"]["progressive_enum_files"] = sorted(progressive_files)
         report["provenance"].update(
             {
                 "input_sha256": fingerprint(inputs, root),
@@ -623,7 +665,9 @@ def refresh(
         stage = "candidate"
         inventory(fresh)  # refuse generated symlinks before overlaying
         candidate = output_dir / "candidate-cache"
-        report["changes"] = make_candidate(cache_dir, fresh, candidate)
+        report["changes"] = make_candidate(
+            cache_dir, fresh, candidate, progressive_files
+        )
         after = inventory(candidate)
         report["changed_files"] = sorted(
             name
