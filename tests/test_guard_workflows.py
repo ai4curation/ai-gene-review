@@ -16,18 +16,20 @@ def _job(path: Path, name: str) -> dict:
     return yaml.safe_load(path.read_text())["jobs"][name]
 
 
-def test_comment_guard_skips_exactly_the_controllers():
-    """The skip list in the `if:` must equal the gate's controller list.
+def test_comment_guard_skips_only_controllers():
+    """Every login the `if:` skips must be a controller the gate trusts.
 
     A login in the `if:` but not in the controllers file would never be
-    checked, although the gate would no longer trust it.
+    checked, although the gate would no longer trust it. The reverse (a
+    controller the `if:` omits) only costs a no-op run, so adding a controller
+    does not require a workflow edit.
     """
     condition = _job(COMMENT_GUARD, "guard-comment")["if"]
     match = re.search(r"fromJSON\('(\[.*?\])'\)", condition)
     assert match, condition
     skipped = {login.lower() for login in json.loads(match.group(1))}
     controllers = {login.lower() for login in json.loads(CONTROLLERS.read_text())}
-    assert skipped == controllers
+    assert skipped <= controllers
 
 
 def test_comment_guard_still_skips_bots():
