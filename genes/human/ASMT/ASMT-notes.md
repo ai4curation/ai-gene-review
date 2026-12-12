@@ -5,7 +5,7 @@ UniProt: P46597 (ASMT_HUMAN). HGNC:750. Gene on the pseudoautosomal region 1
 
 ## Core biology
 
-ASMT (historically hydroxyindole O-methyltransferase, HIOMT) is a cytosolic,
+ASMT (historically hydroxyindole O-methyltransferase, HIOMT) is a soluble
 S-adenosyl-L-methionine (SAM)-dependent O-methyltransferase that catalyzes the
 **last step of melatonin biosynthesis**: O-methylation of N-acetylserotonin to
 melatonin.
@@ -32,10 +32,11 @@ melatonin.
 - SAM-dependent, class I-like methyltransferase. UniProt: "Belongs to the class
   I-like SAM-binding methyltransferase superfamily. Cation-independent O-
   methyltransferase family" [file:human/ASMT/ASMT-uniprot.txt].
-- Crystal structure (PDB 4A6D, 4A6E) solved with SAM and N-acetylserotonin
-  bound. Botros et al.: "we present the X-ray crystal structure of human N-acetyl
-  serotonin methyltransferase (ASMT)" and "The polypeptide chain of ASMT consists
-  of a C-terminal domain, which is typical of other SAM-dependent
+- Crystal structure (PDB 4A6D, 4A6E). The locally cached abstract does not state
+  whether these structures carry bound SAM or N-acetylserotonin, so the review cites
+  only what it supports. Botros et al.: "we present the X-ray crystal structure of
+  human N-acetyl serotonin methyltransferase (ASMT)" and "The polypeptide chain of
+  ASMT consists of a C-terminal domain, which is typical of other SAM-dependent
   O-methyltransferases, and an N-terminal domain, which intertwines several
   helices with another monomer to form the physiologically active dimer"
   [PMID:22775292 abstract].
@@ -64,9 +65,10 @@ isoform 1.
 
 ## Localization / expression
 
-- Cytosolic (Reactome places the reaction in cytosol; GO:0005829 TAS Reactome).
-  No transit peptide or membrane anchor in UniProt; class I O-MTases are soluble
-  cytosolic enzymes.
+- Reactome places the reaction in cytosol (GO:0005829 TAS Reactome), but the local
+  event cache does not include the participant/compartment record and UniProt has no
+  curated SUBCELLULAR LOCATION line; the exact cytosol row is therefore left
+  UNDECIDED.
 - TISSUE SPECIFICITY (UniProt): "Expressed in the pineal gland (at protein
   level). In the retina, very low expression is found at the mRNA level
   (PubMed:7989373), and not at the protein level (PubMed:8574683)"
@@ -90,33 +92,60 @@ findings, not a distinct core molecular function.
 Core MF: acetylserotonin O-methyltransferase activity (GO:0017096) — strong,
 multi-source, including experimental IDA (PMID:22775292).
 Core BP: melatonin biosynthetic process (GO:0030187) — IDA + IBA + IEA.
-Core CC: cytosol (GO:0005829) — TAS Reactome.
+No core CC is asserted while exact endogenous ASMT localization remains unresolved.
 
 Over-annotations / non-core:
 - GO:0008172 S-methyltransferase activity (TAS Reactome): WRONG BRANCH. ASMT is
   an O-methyltransferase (methyl transferred to an oxygen), not an
   S-methyltransferase (methyl to sulfur). This is a Reactome->GO mapping artifact.
-  MARK_AS_OVER_ANNOTATED (non-experimental; not the enzyme's chemistry).
+  REMOVE with a CONFIRMED Reactome source defect because the cached Reactome entry
+  itself describes an O-methylation reaction.
 - GO:0008168 methyltransferase activity (IEA) and GO:0008171 O-methyltransferase
   activity (IEA/TAS): correct but general parents of the specific MF; keep as
   non-core / accept-but-general.
 - GO:0046983 protein dimerization activity (IEA InterPro): generic; the specific,
-  evidence-backed term is GO:0042803 homodimerization. MARK_AS_OVER_ANNOTATED /
-  keep non-core.
+  evidence-backed term is GO:0042803 homodimerization. TOO_GENERAL beside the
+  homodimerization row.
 - GO:0042802 identical protein binding (IPI) and GO:0042803 protein
   homodimerization activity (IPI): real homodimer, but structural, not core
-  catalytic. KEEP_AS_NON_CORE.
-- GO:0046219 indolalkylamine biosynthetic process (TAS Reactome): correct but a
-  broad parent of melatonin biosynthesis; KEEP_AS_NON_CORE.
+  catalytic; GO:0042802 is TOO_GENERAL and GO:0042803 is KEEP_AS_NON_CORE.
+- GO:0046219 indolalkylamine biosynthetic process (TAS Reactome): correct
+  pathway context for melatonin synthesis; KEEP_AS_NON_CORE rather than
+  TOO_GENERAL because GO places melatonin biosynthesis under hormone biosynthesis,
+  not under indolalkylamine biosynthesis.
 - GO:0032259 methylation (IBA): high-level BP parent; KEEP_AS_NON_CORE.
 - GO:0006412 translation (TAS PMID:8397829): almost certainly a legacy PINC/ProtInc
   mis-annotation — the 1993 paper is about cloning HIOMT cDNA (which discusses a
   LINE-1 fragment and mRNA), NOT about ASMT participating in protein translation.
   The abstract does not support any role in translation. Non-experimental TAS,
-  clearly wrong -> MARK_AS_OVER_ANNOTATED (policy: do not REMOVE; use
-  MARK_AS_OVER_ANNOTATED for non-IEA wrong annotations). Provenance: abstract
+  clearly wrong -> REMOVE with a PROBABLE PINC source defect. Provenance: abstract
   discusses "three species of HIOMT mRNA" and a "LINE-1 fragment," i.e. gene
   structure/mRNA, not the protein's role in translation [PMID:8397829].
+
+## 2026-11-30 AI re-review follow-up
+
+- Trimmed an unsupported ligand-specific structural claim: PMID:22775292 is
+  abstract-only in the cache and supports the X-ray structure plus variant
+  radioenzymology, but does not say SAM or N-acetylserotonin were bound.
+- Reworded the Reactome cytosol row to distinguish the evidence gap from the local
+  event-cache gap: the participant/compartment record was not fetched, and UniProt
+  lacks a curated SUBCELLULAR LOCATION line.
+- Reconciled broad parent actions in the review: GO:0042802 is now TOO_GENERAL
+  beside the kept homodimerization row, and GO:0046219 is kept as non-core
+  because GO does not formally connect it to melatonin biosynthesis.
+- Added `functional_isoforms` entries for catalytically active isoform 1 and
+  inactive isoforms 2/3, and tagged the four PMID:22775292 experimental rows as
+  isoform 1 evidence.
+- Kept the Reactome cytosol row UNDECIDED but recorded the unresolved ASMT
+  compartment as a structured knowledge gap. The serotonin/melatonin module keeps
+  pathway-level cytosol from the directly supported TPH/DDC/AANAT steps and omits
+  an ASMT-specific location until direct ASMT localization evidence is available.
+- Left the UniProt/Rhea `PhysiologicalDirection=right-to-left` lead as a
+  source-defect candidate rather than a structured defect, because the Rhea
+  directional record was not independently fetched in this PR.
+- No provider `ASMT-deep-research-*.md` artifact exists for this folder; this
+  review is based on UniProt, GOA, Reactome, the cached PMIDs, PAINT, and manual
+  notes, with the unresolved localization literature recorded as a follow-up gap.
 
 Note on GO:0006629 lipid metabolic process (IEA UniProtKB-KW, from the "Lipid
 metabolism" keyword) appears in the UniProt DR GO block but is NOT in the seeded

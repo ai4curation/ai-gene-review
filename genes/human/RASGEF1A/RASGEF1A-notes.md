@@ -55,13 +55,21 @@ GO:0005085 is the most specific MF term available.
 ### Decisions
 
 - GO:0005085 (IBA, 2x IDA, IEA): ACCEPT. Core.
-- GO:0007264 small GTPase-mediated signal transduction (IEA): ACCEPT. This holds whichever
-  GTPase is the substrate.
-- GO:0007265 Ras protein signal transduction (IBA) and GO:0046579 positive regulation of
-  Ras protein signal transduction (IDA): KEEP_AS_NON_CORE, because the Ras substrate is
-  disputed by the purified-protein study. I did not propose NEW GO:0032486 Rap protein
-  signal transduction: the only evidence is in vitro exchange on Rap2, and there is no
-  cellular evidence that RASGEF1A activates Rap2. This is raised as a question instead.
+- GO:0007264 small GTPase-mediated signal transduction (IEA): UNDECIDED under
+  cmungall's option-C small-GTPase ruling. The GEF molecular function is sound,
+  and this substrate-agnostic term would cover either Rap2 or Ras exchange, but
+  no study names a concrete downstream process to annotate.
+- GO:0007265 Ras protein signal transduction (IBA): UNDECIDED. The Ras
+  specificity is contested by the Rap2-specific purified-protein data. I did not
+  propose NEW GO:0032486 Rap protein signal transduction: the only evidence is
+  in vitro exchange on Rap2, and there is no cellular evidence that RASGEF1A
+  activates Rap2. This is raised as a question instead.
+- GO:0046579 positive regulation of
+  Ras protein signal transduction (IDA): UNDECIDED. The Ras specificity is
+  contested for direct exchange, but Ura's cell-based Ras activation would
+  support this regulation term even if it were indirect. It stays unresolved
+  because option C drops the Ras-regulation branch and no downstream process is
+  known.
 - GO:0016477 cell migration (IDA): KEEP_AS_NON_CORE. The only evidence is an
   overexpression motility phenotype in heterologous COS7 cells.
 - GO:0005829 cytosol (Reactome TAS) and GO:0005886 plasma membrane (IBA): KEEP_AS_NON_CORE.
@@ -71,3 +79,11 @@ GO:0005085 is the most specific MF term available.
 For transfer to orthologs: only the GEF activity is experimentally established, and only
 in vitro (two human studies). The substrate (Rap2 vs H/K/N-Ras), localization and
 cellular process roles are inferred or disputed.
+
+## 2026-12-04 GTPase branch policy follow-up
+
+This row-rework batch applies cmungall's option-C small-GTPase ruling to the donkey and horse RASGEF1A orthologs. Their Ras-subfamily BP rows and substrate-agnostic small-GTPase BP rows remain unresolved until the physiological substrate and concrete downstream process are known. GO has not obsoleted these family-level terms yet, so this records a project-local deferral rather than a merged ontology change.
+
+## 2026-12-06 - Small-GTPase BP cleanup
+
+The follow-up human cleanup applies the same verdict to Q8N9B8 itself. `GO:0007264`, `GO:0007265`, and `GO:0046579` are all left `UNDECIDED`; the GEF activity is retained, but no cellular experiment has resolved whether the physiological substrate is Rap2 or Ras or named a replacement downstream BP.

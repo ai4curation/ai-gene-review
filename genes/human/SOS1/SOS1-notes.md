@@ -38,6 +38,23 @@
 - 126 Reactome cytosol TAS rows accepted (cytosolic pool; events are GRB2:SOS1 recruitment, Ras exchange, or signalosome events that carry SOS1 as a complex member).
 - PMID:19593445 (known batch miscitation) does not occur in SOS1 GOA.
 
+## 2026-12 small-GTPase BP branch rework
+
+- GO has not obsoleted GO:0007264, GO:0007265, GO:0035022, or GO:0051057 yet; the changes in this
+  review record the project-local option-C cleanup in
+  `projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION.md` to stop keeping generic family-level
+  small-GTPase BP branch terms as companions to GEF molecular functions.
+- SOS1 keeps a direct `GO:0070374` positive regulation of ERK1 and ERK2 cascade row for the
+  Ras-ERK arm, supported by Noonan syndrome gain-of-function evidence that SOS1 mutants enhance
+  RAS and ERK activation. Rows to the family-level GO:0007264/GO:0007265/GO:0051057 buckets are
+  marked over-annotated rather than modified by borrowing the Noonan paper; even IDA and TAS rows
+  that support SOS1 at the Ras switch still stop at the family-level Ras bucket instead of naming
+  the concrete downstream process.
+- The laminin/dystroglycan `GO:0035022` row is modified to `GO:0046330` positive regulation of JNK
+  cascade, because the original evidence places the Grb2-Sos1-Rac1 step upstream of PAK1, JNK and
+  c-Jun phosphorylation. The context-dependent Rac/actin arm stays in the core-function prose
+  without a separate actin or membrane-ruffle BP assertion in this row-rework batch.
+
 ## Earlier independent review (PR #3319, Kit signaling module)
 
 SOS1 was reviewed independently on main in PR #3319 while this review was in progress. When the MAPK_CASCADES branch was merged with main (2026-10-01), this review was kept as the canonical version because it re-types many bare protein-binding rows to informative terms where the earlier review removed them; its description and open questions were folded in where they added content. The earlier review's notes are preserved below for provenance (its deep-research file is in git history at commit 43395a519).
