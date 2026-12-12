@@ -38,12 +38,15 @@ manual literature review built from the UniProt record and primary papers cached
   EF-hand IEA row; only EF-1 bound calcium in the biochemical assays, but the GO term
   itself is correct.
 - `GO:0005813 centrosome`: ACCEPT because centriolar/centrosomal CEN2 is a real pool.
-  The term misses the apical, annular and basal pools, and `GO:0020007 apical complex`
-  is broader than the preconoidal rings and peripheral annuli where these pools sit. GO
-  currently lacks precise terms for preconoidal rings, peripheral annuli and the
-  Toxoplasma basal complex.
+  The term misses the apical, annular and basal pools, so the review adds
+  `GO:0020007 apical complex` as the best available GO term for the functionally
+  important apical pool. GO currently lacks precise terms for preconoidal rings,
+  peripheral annuli and the Toxoplasma basal complex.
 - `GO:0005814 centriole`: NEW because the direct localization paper named a centriolar
   CEN2 pool and GOA had only the broader electronic centrosome row.
+- `GO:0020007 apical complex`: NEW as the closest current GO cellular-component term for
+  the preconoidal-ring/peripheral-annulus pool whose depletion disrupts microneme
+  secretion, motility, invasion and egress.
 - `GO:0016460 myosin II complex`: REMOVE. TgCEN2 acts with TgMyoJ, a parasite class XIV
   myosin, at the basal complex; it is not a subunit of a myosin II complex. The
   TreeGrafter term comes from a broad family that also contains myosin II light chains.
