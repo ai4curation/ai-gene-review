@@ -42,10 +42,11 @@ member table, but `just paint-losses LEIMA P45520` reports that P45520 is not a
 leaf of the cached PANTHER tree and therefore cannot check whether
 conventional-actin PAINT rows would reach this accession.
 
-PTHR11937 as a family is heterogeneous. The committed PTHR11937 review currently
-assesses only structural-constituent losses in actin-related-protein clades such
-as ARP1, ARP2, ARP3 and ARP6/10; it does not review the conventional actin clade
-or resolve the P45520 leaf mismatch.
+The PTHR11937 PAINT snapshot carries an IBD for `GO:0005200` at conventional
+actin node `PTN000940351`. PTHR11937 as a family is heterogeneous, and the
+committed PTHR11937 review currently assesses only structural-constituent losses
+in actin-related-protein clades such as ARP1, ARP2, ARP3 and ARP6/10; it does
+not review the conventional actin clade or resolve the P45520 leaf mismatch.
 
 ## Annotation decisions
 
