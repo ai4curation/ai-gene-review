@@ -11,6 +11,10 @@ manifest:
   slides:
     - href: YEAST_METABOLIC_ENGINEERING/slides/YEAST_METABOLIC_ENGINEERING-slides.html
       description: Yeast metabolic engineering slides
+  artifacts:
+    - href: https://claude.ai/artifact/118EypZUrfPk5aPhrLoTGV
+      title: Flux Models Meet Curation
+      description: AI generated
 index_group: YEAST
 ---
 

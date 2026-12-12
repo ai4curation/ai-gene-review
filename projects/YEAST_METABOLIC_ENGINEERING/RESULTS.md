@@ -156,15 +156,17 @@ In `iMM904`, de novo nicotinate-nucleotide synthesis (`NNDPR`) has two compoundi
 
 ## 5. AST-Based E-Flux vs. ChatGEM's Regex Parser
 
-In `pnnl/ChatGEM`'s reference script `46._automatic_E_flux.py`, GPR strings are parsed with `re.split(r"\(|\)", gpr)` and reduced with `max(stack)` at the top level. Benchmarking this parser against our AST evaluator (`eval_gpr_ast_eflux` in [`run_yeast_gem_audit.py`](run_yeast_gem_audit.py)) on nested GPR rules with synthetic per-gene levels ([`out/ast_eflux_conditions.yaml`](out/ast_eflux_conditions.yaml)) demonstrates why AST traversal is mandatory:
+In `pnnl/ChatGEM`'s reference script `46._automatic_E_flux.py`, GPR strings are split on parentheses with `re.split(r"\(|\)", gpr)`. Each piece is scored on its own (`and` = `min`, `or` = `max`) and the pieces are reduced with `max(stack)`, so the operator that joins the pieces is lost. We reported this upstream as ChatGEM issue #9 (<https://github.com/pnnl/ChatGEM/issues/9>). The benchmark compares a reimplementation of that parser (`chatgem_buggy_eflux_parser` in [`run_yeast_gem_audit.py`](run_yeast_gem_audit.py)) with our AST evaluator (`eval_gpr_ast_eflux`) on nested GPR rules with synthetic per-gene levels ([`out/ast_eflux_conditions.yaml`](out/ast_eflux_conditions.yaml)). To isolate the parsing bug, the error column compares the parser with the AST evaluator under ChatGEM's own conventions:
 
-| Test Case | GPR Rule | True AST Capacity ($\text{AND}=\min, \text{OR}=\sum$) | ChatGEM Regex Capacity (`max(stack)`) | Error |
-|---|---|---:|---:|---:|
-| `PFK` heterooctamer (`AND`) | `YGR240C and YMR205C` | `0.2000` | `0.2000` | `0.0000` |
-| Cytosolic `GPD` isozymes (`OR`) | `YDL022W or YOL059W` | `1.1000` | `1.1000` | `0.0000` |
-| Hexokinase isozymes (3-way `OR`) | `YFR053C or YGL253W or YCL040W` | `1.1500` | `1.1500` | `0.0000` |
-| **Nested complex with isozyme subunits** | `(YFR053C or YGL253W) and YMR205C` | **`0.2000`** | **`1.0000`** | **`+0.8000` (evaluates outer `AND` as `OR`)** |
-| **Alternative complexes** | `(YGR240C and YMR205C) or (YDL022W and YOL059W)` | **`0.3500`** | **`0.2000`** | **`-0.1500` (evaluates outer `OR` as `max` instead of `sum`)** |
+| Test Case | GPR Rule | AST, ChatGEM conventions ($\text{AND}=\min, \text{OR}=\max$) | ChatGEM Regex Parser | Parser Error | AST, $\text{OR}=\sum$ |
+|---|---|---:|---:|---:|---:|
+| `PFK` heterooctamer (`AND`) | `YGR240C and YMR205C` | `0.2000` | `0.2000` | `0.0000` | `0.2000` |
+| Cytosolic `GPD` isozymes (`OR`) | `YDL022W or YOL059W` | `0.9500` | `0.9500` | `0.0000` | `1.1000` |
+| Hexokinase isozymes (3-way `OR`) | `YFR053C or YGL253W or YCL040W` | `0.9000` | `0.9000` | `0.0000` | `1.1500` |
+| **Nested complex with isozyme subunits** | `(YFR053C or YGL253W) and YMR205C` | **`0.2000`** | **`0.9000`** | **`+0.7000` (outer `AND` evaluated as `OR`)** | `0.2000` |
+| Alternative complexes | `(YGR240C and YMR205C) or (YDL022W and YOL059W)` | `0.2000` | `0.2000` | `0.0000` | `0.3500` |
+
+Only rules with an `and` outside a parenthesised group are mis-scored. The last column scores `OR` as the sum of the isozyme levels instead of the maximum. That is a different convention, also used in the E-Flux literature, and not a parsing error. An earlier version of this table reimplemented ChatGEM's parser with `OR` as a sum, which made the alternative-complexes row look like a bug when it is only the difference between the two conventions.
 
 The per-gene levels in this benchmark are synthetic inputs chosen to expose the parser bug, not measured expression data, so the benchmark says nothing about which isozyme dominates in any condition. Resolving the `OR`-GPR isozyme degeneracy noted in [YEAST_METABOLIC_ENGINEERING](../YEAST_METABOLIC_ENGINEERING.md) needs condition-specific transcriptomic or proteomic data, which this audit does not load.
 
