@@ -62,7 +62,11 @@ Establishes FNTA as an essential subunit whose alpha-subunit residues affect cat
 Crystal structures (Beese lab) repeatedly show the heterodimer: "The beta subunit ...
 contains most of the substrate-binding residues and is partially enveloped by the crescent
 shaped alpha subunit" [PMID:19246009 full text]. FNTA contacts the CaaX X-residue binding
-pocket via residues A129alpha, Y131alpha, N167alpha (PMID:19246009).
+pocket via residues A129alpha, Y131alpha, N167alpha (PMID:19246009). These positions are
+in the numbering of that paper's mammalian (rat) FTase structures, not in human P49354:
+Ala-129 and Tyr-131 agree with the human sequence, but P49354 position 167 is Gln and its
+nearest Asn is 165, so the human counterpart of N167alpha needs an explicit rat/human
+alignment before it is cited as a human residue.
 
 Because catalysis is a property of the assembled heterodimer (the Zn2+ and most substrate
 contacts are in beta), the appropriate GO-CAM-style modeling gives FNTA a subunit-level
