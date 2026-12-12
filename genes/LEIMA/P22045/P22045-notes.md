@@ -24,6 +24,9 @@
   prostaglandin F2-alpha. The same abstract reports PCR, western and
   immunofluorescence evidence that PGFS protein and gene are present in Old
   World Leishmania and that the protein localizes to the promastigote cytosol.
+  Leishmania promastigote prostaglandin production was heat-sensitive and
+  aspirin/indomethacin-insensitive, consistent with an enzymatic pathway
+  distinct from mammalian cyclooxygenase inhibition.
 - UniProt records the corresponding Rhea reaction, pathway and subunit:
   prostaglandin F2alpha + NADP(+) = prostaglandin H2 + NADPH + H(+) under
   RHEA:45312, lipid metabolism/prostaglandin biosynthesis, and a monomeric
@@ -36,11 +39,14 @@
 - Mark seeded `GO:0005737` cytoplasm as `TOO_GENERAL` and add a `GO:0005829`
   cytosol row because the primary localization result resolves PGFS to the
   promastigote cytosol.
-- Mark generic `GO:0016491` oxidoreductase activity as `TOO_GENERAL` beside
-  `GO:0016616`, the closest existing GO molecular-function parent for the
-  NADPH-dependent prostaglandin H2 reductase reaction.
-- Record `prostaglandin-F2-alpha synthase activity` as a proposed new term under
-  `GO:0016616` because GO currently has no exact term for RHEA:45312.
+- Mark generic `GO:0016491` oxidoreductase activity as `TOO_GENERAL` beside the
+  more specific `GO:0016616` NAD(P)-dependent CH-OH oxidoreductase parent.
+  P100/11E carries faster in vitro activity toward nonphysiological synthetic
+  aldo/keto-reductase substrates, but the curated physiological activity is the
+  prostaglandin H2 reductase reaction.
+- Add the exact `GO:0036130` prostaglandin H2 endoperoxidase reductase activity
+  term for RHEA:45312; the review closes P22045's ancestor-only ARBA
+  `GO:0016616` annotation gap with the existing exact GO term.
 
 ## PAINT scope
 
