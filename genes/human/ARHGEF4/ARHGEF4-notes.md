@@ -18,7 +18,7 @@
 - **REMOVE:** generic protein binding with DNAJA3 and HSF2BP.
 - Review round (PR #4170):
   - CC rows now quote the UniProt SubCell line (isoform 3: cytoplasm, ruffle membrane).
-  - GO:0051056 rows → MODIFY to GO:0032489 regulation of Cdc42 protein signal transduction.
+  - GO:0051056 rows are now `MARK_AS_OVER_ANNOTATED`: the evidence supports CDC42 exchange, but not a concrete CDC42-dependent BP outside the family-level small-GTPase branch.
   - Filopodium assembly IEA → MARK_AS_OVER_ANNOTATED (filopodia data are Asef2's, and the PAINT IBD is on the SPATA13 node). The IMP row is left non-core, deferring to the curator; validation warns about the inconsistency.
   - Cdc42-vs-Rac1 substrate question recorded as an MF_DARK knowledge gap. Rac1 evidence:
     - EGF-induced Rac1 activation with Tyr94 phosphorylation [PMID:18653540].
