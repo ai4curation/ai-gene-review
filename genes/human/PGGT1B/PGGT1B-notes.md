@@ -58,8 +58,7 @@
   Several of these papers are large-scale interactome/proteomics screens (Cell Rep 2014 chromatin AP-MS;
   Nat Struct Mol Biol 2019 GGTase3; Nature 2020 HuRI binary interactome; Cell 2021 BioPlex; Nature 2025
   multimodal cell maps) — the FNTA edge is the retained annotation. These are non-core "protein binding":
-  the partner is informative (structural heterodimer), but GO:0005515 itself is uninformative and should be
-  MARK_AS_OVER_ANNOTATED per policy (never REMOVE an IPI).
+  the partner is informative (structural heterodimer), but GO:0005515 itself is uninformative.
 - PMID:31209342 (Kuchay et al., GGTase3) is background on the prenylation code; it does NOT report a
   functional PGGT1B assay (it describes a distinct enzyme, GGTase3 = PTAR1:RabGGTB). The FNTA edge is
   IntAct-curated from it.
@@ -79,6 +78,47 @@
 - Core cofactor MF: **GO:0008270 zinc ion binding** (catalytic Zn2+ on the beta subunit).
 - Core BP: **GO:0018344 protein geranylgeranylation**.
 - Core complex: **GO:0005953 CAAX-protein geranylgeranyltransferase complex** (in_complex).
+## Curation update 2026-12-12 (compliance pass)
+
+Reasons were added to every annotation row, findings were extracted for the four references
+with quotable cached text, and four action changes were made:
+
+- The five bare **GO:0005515** IPI rows are now **REMOVE**, not `MARK_AS_OVER_ANNOTATED`. The
+  earlier note here ("MARK_AS_OVER_ANNOTATED per policy, never REMOVE an IPI") was wrong:
+  `src/ai_gene_review/validation/protein_binding_policy.py` excludes
+  `MARK_AS_OVER_ANNOTATED` for `GO:0005515` by name, because the defect is absence of
+  functional information rather than a claim exceeding the evidence, and `just validate`
+  warned on all five rows. MODIFY is unavailable — none of the five papers (a chromatin
+  AP-MS screen, the GGTase3 paper, HuRI, BioPlex, a multimodal cell map) assays a PGGT1B
+  molecular function — and the informative content of the edge, FNTA/PGGT1B heterodimer
+  membership, is a CC claim already carried by the four `GO:0005953` rows. Removal does not
+  dispute the interaction (UniProt NbExp=12).
+- **GO:0003824** catalytic activity and **GO:0008318** protein prenyltransferase activity are
+  now **TOO_GENERAL** rather than `MARK_AS_OVER_ANNOTATED`. Both claims are true and the
+  InterPro signature behind them genuinely supports them, so nothing exceeds the evidence;
+  they are simply entailed by `GO:0004662`, which this review accepts on IDA, TAS, ISS and IBA
+  rows. Neither is `MODIFY`, because an InterPro2GO mapping from a family signature shared
+  with FNTB and RABGGTB supplies no evidence of its own for the isoprenoid preference.
+- The two Reactome **GO:0005829** cytosol TAS rows moved from `KEEP_AS_NON_CORE` to **ACCEPT**,
+  so that they agree with each other and with `core_functions.locations`. GGTase-I has no TM
+  segment, signal peptide or targeting sequence; it is a soluble heterodimer acting on CAAX
+  GTPases before they acquire membrane affinity, so the cytosol is where the core activity is
+  exercised. `projects/CYTOPLASM.md` governs `GO:0005737`, not the specific child `GO:0005829`.
+
+PMID:31209342 was raised from LOW to MEDIUM relevance: it reports no PGGT1B assay, but it shows
+that FBXL2, which carries a GGTase-I-consensus CaaX motif, is prenylated by GGTase3 instead
+[PMID:31209342 "In cells, FBXL2 is specifically recognized by GGTase3 despite having a typical
+carboxy-terminal CaaX prenylation motif that is predicted to be recognized by GGTase1."]. That
+bounds how much of the motif-predicted substrate repertoire is actually PGGT1B's, and it is now
+one of the suggested experiments.
+
+Remaining known compliance gaps, all judged unfixable without inventing text: the five GO_REF
+pipeline references and the four large-scale interactome papers carry no PGGT1B-specific
+statement to quote (none of the three cached full texts mentions PGGT1B, FNTA or
+geranylgeranyl at all), so their `findings` stay empty; and the five protein-binding REMOVE
+rows plus the two Reactome cytosol rows have no literature quote to offer, since their sources
+are an IntAct edge and a Reactome reaction rather than a paper making the claim.
+
 - `contributes_to` qualifier on the IBA MF is appropriate — the activity is a property of the heterodimer,
   but PGGT1B carries the catalytic Zn2+ and the isoprenoid/peptide binding sites, so it is more than a
   purely structural contributor; still, the complex-level activity is shared with FNTA, so
