@@ -11,7 +11,12 @@ Everything is fetched live and nothing about the result is hard-coded:
 * the PAINT rows in ``<FAMILY>-paint.tsv``;
 * the reference residues: every UniProt ``Binding site`` feature of ``REFERENCE``;
 * experimental GO annotations of the tree leaves (QuickGO, queried by gene product and
-  filtered on evidence code, so the query does not depend on a term-name field).
+  filtered on evidence code, so the query does not depend on a term-name field), and the
+  IBA rows GOA currently carries for the leaves that deviate at a reference site.
+
+Residue numbers are only printed in a protein's own numbering when its PANTHER alignment
+row is identical to the current UniProt sequence (PANTHER rows can leave out unaligned
+stretches, so counting along a row is not safe otherwise); the check is printed.
 
 Raw payloads are kept only under the git-ignored ``.cache/``. Output:
 ``<FAMILY>-analysis.txt`` (compact, committed).
@@ -38,7 +43,7 @@ QUICKGO = "https://www.ebi.ac.uk/QuickGO/services/annotation/search"
 REFERENCE = "Q9Y3A0"
 #: Leaves whose aligned motif region is printed in full (the experimentally studied
 #: members and one per major lineage); any leaf that deviates is printed as well.
-SHOW = ["Q9Y3A0", "Q8BGB8", "Q9VVG6", "P91428", "O13525", "O94453", "Q54CZ2",
+SHOW = ["Q9Y3A0", "Q8BGB8", "Q9VVG6", "P91428", "C0HL93", "O13525", "O94453", "Q54CZ2",
         "Q9ZPR0", "Q8IIP1", "Q382H9", "A0A2K3DVY4", "Q7NKR1"]
 EXPERIMENTAL = {"EXP", "IDA", "IMP", "IGI", "IPI", "IEP", "HDA", "HMP", "HGI", "HEP", "HTP"}
 
@@ -60,6 +65,18 @@ def get_json(url: str, name: str, params: dict | None = None) -> dict:
             print(f"{name}: {e}", file=sys.stderr)
             time.sleep(5 * (attempt + 1))
     raise SystemExit(f"could not fetch {name}")
+
+
+def uniprot_entry(acc: str) -> dict:
+    """Current UniProt entry for ``acc`` ({} if none); cached under ``.cache/``."""
+    CACHE.mkdir(parents=True, exist_ok=True)
+    path = CACHE / f"{acc}.json"
+    if path.exists():
+        return json.loads(path.read_text())
+    r = requests.get(f"https://rest.uniprot.org/uniprotkb/{acc}.json", timeout=60)
+    entry = r.json() if r.ok else {}
+    path.write_text(json.dumps(entry))
+    return entry
 
 
 def children(node: dict) -> list[dict]:
@@ -204,12 +221,19 @@ def main() -> None:
     for pos, col, lig, ev in site_cols:
         out.append(f"reference site {ref_seq[pos - 1]}{pos} ({lig}; {', '.join(ev)}) = alignment column {col + 1}")
 
+    def row_is_uniprot(ptn: str) -> bool:
+        """True when the alignment row, ungapped, is the current UniProt sequence."""
+        seq = uniprot_entry(acc_of[ptn]).get("sequence", {}).get("value")
+        return seq is not None and "".join(c for c in msa[ptn] if c.isalpha()).upper() == seq
+
     def own_pos(ptn: str, col: int) -> str:
-        """Residue and own-sequence position of a row at an alignment column."""
+        """Residue at an alignment column, numbered only if the row is the UniProt sequence."""
         row = msa[ptn]
         ch = row[col]
         if not ch.isalpha():
             return "-"
+        if not row_is_uniprot(ptn):
+            return f"{ch.upper()}?"
         return f"{ch.upper()}{sum(c.isalpha() for c in row[:col + 1])}"
 
     if site_cols:
@@ -237,8 +261,8 @@ def main() -> None:
             inside = [x for x in below[p] if x in msa]
             ok = sum("".join(msa[x][c].upper() for _, c, _, _ in site_cols) == ref_pattern for x in inside)
             out.append(f"  under subfamily node {p} ({sf}): {ok} of {len(inside)} aligned leaves carry {ref_pattern}")
-        out.append("Leaves deviating at a site column (own-sequence numbering from the PANTHER alignment row; "
-                   "branch length to parent; aligned residues of the row):")
+        out.append("Leaves deviating at a site column (own numbering where the row is the UniProt sequence, "
+                   "else '?'; branch length to parent; aligned residues of the row):")
         for p, pat in deviants:
             n = nodes[p]
             if p not in msa:
@@ -259,8 +283,7 @@ def main() -> None:
         out.append("Deviant leaves against their current UniProt entry:")
         for p, _pat in deviants:
             a = acc_of[p]
-            r = requests.get(f"https://rest.uniprot.org/uniprotkb/{a}.json", timeout=60)
-            entry = r.json() if r.ok else {}
+            entry = uniprot_entry(a)
             if "sequence" not in entry:
                 out.append(f"  UniProtKB:{a}: no current sequence in UniProt "
                            f"({entry.get('entryType', 'not found')}; "
@@ -276,7 +299,8 @@ def main() -> None:
                        f"{len(row)} residues, identical to UniProt: {row == seq}, contained in UniProt: {row in seq}; "
                        f"motif in UniProt sequence: {f'{m.group(0)}@{m.start() + 1}' if m else 'none'}"
                        + (f"; UniProt caution: {' '.join(cautions)}" if cautions else ""))
-        out.append("Motif window of selected leaves (gap-only columns of the family removed; own numbering of site residues):")
+        out.append("Motif window of selected leaves (gap-only columns of the family removed; own numbering of "
+                   "site residues; branch length to parent; whether the row is the current UniProt sequence):")
         for a in SHOW:
             p = ptn_of.get(a)
             if p is None or p not in msa:
@@ -284,7 +308,12 @@ def main() -> None:
                 continue
             res = " ".join(own_pos(p, c) for _, c, _, _ in site_cols)
             window = msa[p][lo:hi + 1].replace(".", "")
-            out.append(f"  UniProtKB:{a} {nodes[p].get('organism')}: {window} [{res}] residues {sum(c.isalpha() for c in msa[p])}")
+            out.append(f"  UniProtKB:{a} {nodes[p].get('organism')}: {window} [{res}] residues "
+                       f"{sum(c.isalpha() for c in msa[p])} branch {nodes[p].get('branch_length')} "
+                       f"row equals UniProt: {row_is_uniprot(p)}")
+        bl = Counter(str(nodes[p].get("branch_length")) for p in leaves)
+        top, n_top = max(bl.items(), key=lambda kv: float(kv[0]))
+        out.append(f"largest leaf branch length in the tree: {top}, shared by {n_top} leaves")
         out.append("Reconstructed ancestral rows at the PAINT nodes and the root:")
         for p in dict.fromkeys([root["persistent_id"]] + [r[1] for r in paint_rows]):
             if p in msa:
@@ -308,6 +337,7 @@ def main() -> None:
     out.append("## 3. Experimental GO annotations of tree leaves (QuickGO)")
     accs = sorted(a for a in acc_of.values() if a)
     hits = []
+    propagated = []
     total = 0
     for k in range(0, len(accs), 40):
         chunk = accs[k:k + 40]
@@ -317,6 +347,7 @@ def main() -> None:
                             {"geneProductId": ",".join(chunk), "limit": 200, "page": page})
             total += len(data["results"])
             hits.extend(r for r in data["results"] if r["goEvidence"] in EXPERIMENTAL)
+            propagated.extend(r for r in data["results"] if r["goEvidence"] == "IBA")
             if page >= data["pageInfo"]["total"]:
                 break
             page += 1
@@ -337,6 +368,14 @@ def main() -> None:
         out.append(f"  {r['goAspect'][:1].upper()} {r['goId']} {r['qualifier']} {r['goEvidence']} "
                    f"{r['reference']} UniProtKB:{a} {r.get('symbol')} [{nodes[p].get('organism')}] "
                    f"assigned_by {r['assignedBy']} under {','.join(under) or 'no PAINT node'}")
+    out.append(f"IBA rows on tree leaves: {len(propagated)}; on leaves deviating at a reference site:")
+    deviant_accs = {acc_of[p] for p, _ in deviants} if site_cols else set()
+    for r in sorted(propagated, key=lambda r: (r["geneProductId"], r["goId"])):
+        a = r["geneProductId"].split(":")[1].split("-")[0]
+        if a in deviant_accs:
+            src = ",".join(x["id"] for w in (r.get("withFrom") or []) for x in w["connectedXrefs"])
+            out.append(f"  {r['goAspect'][:1].upper()} {r['goId']} {r['qualifier']} IBA {r['reference']} "
+                       f"UniProtKB:{a} {r.get('symbol')} with {src}")
     (HERE / f"{FAMILY}-analysis.txt").write_text("\n".join(out) + "\n")
     print("\n".join(out))
 
