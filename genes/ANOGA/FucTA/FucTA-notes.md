@@ -57,10 +57,22 @@ database and literature review for `A0A1S4GHV7`, the UniProtKB/Swiss-Prot
 
 ## PANTHER triage
 
-FucTA maps to PTHR48438, `ALPHA-(1,3)-FUCOSYLTRANSFERASE C-RELATED`. A
-transient `just fetch-gene ANOGA A0A1S4GHV7 --alias FucTA` PANTHER extract
-listed AgFucTA, AgFucTC, Apis mellifera FucTA/FucTC/inactive FucTB, Drosophila
-FucTA/FucTC/inactive FucTD, and four C. elegans FUT enzymes in the single
-PTHR48438:SF1 subfamily. A future PAINT request should ask whether the family
-tree can separate core FucTA homologs from Lewis-type and inactive paralogs
-before any exact core-alpha-1,3 fucosyltransferase IBD is added.
+FucTA maps to PTHR48438, `ALPHA-(1,3)-FUCOSYLTRANSFERASE C-RELATED`, and
+subfamily `PTHR48438:SF1` in its reviewed UniProt entry. No FucTA row in the
+seeded 2026-07-27 GOA file used IBA. A transient `just fetch-gene ANOGA
+A0A1S4GHV7 --alias FucTA` PANTHER extract placed AgFucTA, AgFucTC, Apis
+mellifera FucTA/FucTB/FucTC, Drosophila FucTA/FucTB/FucTC/FucTD, and four C.
+elegans FUT enzymes in the single PTHR48438:SF1 subfamily.
+
+Kurz et al. cite Drosophila FucTA as a defined core alpha-1,3-fucosyltransferase
+and summarize the insect paralog boundary as honeybee FucTA and FucTC having
+detectable biochemical function, while Drosophila FucTB, FucTC and FucTD had not
+yet been proven to encode active enzymes [PMID:26617287, "Interestingly, three
+fruit fly α1,3-fucosyltransferase genes (FucTB, FucTC and FucTD) have not yet
+been proven to encode active enzymes, whereas only two of three
+α1,3-fucosyltransferase homologues from the honeybee (the core-modifying FucTA
+and the Lewis-like FucTC) have detectable biochemical function"]. A future PAINT
+request should ask whether the family tree can separate core FucTA homologs from
+Lewis-type FucTC branches and Drosophila FucTB/FucTC/FucTD paralogs not yet
+proven to be active before any exact core-alpha-1,3 fucosyltransferase IBD is
+added.
