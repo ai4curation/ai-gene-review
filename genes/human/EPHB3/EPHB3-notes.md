@@ -84,3 +84,7 @@ I read abstracts only for both papers.
 - GO:0022407 regulation of cell-cell adhesion (IDA, PMID:8397371): KEEP_AS_NON_CORE changed to MODIFY → GO:0022409 positive regulation of cell-cell adhesion, matching the direction rule used on the other regulation rows and the ligand-class row on the same disputed reference. Like that row, the refinement rests on the candidate replacement paper PMID:8798744, and both reasons now say so. GO:0098742 (mediating adhesion) was considered and not used: the abstract reports adhesion as an effect of ligand binding.
 - Reactome GO:0005576 and GO:0005829 rows: UNDECIDED changed to MARK_AS_OVER_ANNOTATED (EPHB2-derived cleavage events applied to the whole EPHB set).
 - Added `full_text_request` items on both GO:0050770 rows (PMID:17719550) and on the PMID:8397371 quote in both WRONG_REFERENCE defects.
+
+## Follow-up (after PR 8230 merged)
+
+- The GO:0022407 reason no longer names GO:0098742, which is obsolete; the round-1 note above refers to the same retired term and is kept as a record of what was considered.
