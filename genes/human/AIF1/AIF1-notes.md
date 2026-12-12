@@ -23,7 +23,7 @@ The distinction is driven by paralog biology. AIF1L directly binds/cross-links F
 ## 2026-12-11 small-GTPase BP cleanup
 
 AIF1's two mouse-derived `GO:0016601 Rac protein signal transduction` rows were
-marked over-annotated under the small-GTPase option-C policy. The mouse and
-human evidence support RAC activation in actin-rich remodeling, while the
-review already retains the concrete phagocytosis and ruffle-assembly outputs
-and the F-actin binding/bundling mechanism.
+marked over-annotated under the project-local small-GTPase option-C cleanup.
+Both rows trace to the same close mouse Aif1 evidence already represented by
+the retained phagocytosis and ruffle-assembly outputs, while human evidence
+captures the canonical protein's F-actin binding/bundling mechanism.
