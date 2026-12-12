@@ -8,3 +8,7 @@ Manual review performed 2026-12-12 after the local deep-research provider was un
 - PMID:21189423 showed that Ccd1/DIXDC1 up-regulates canonical Wnt signaling by controlling DVL DIX-domain polymer size.
 - PMID:16814745 showed that long DIXDC1 localizes to actin stress fibers and focal adhesions and directly binds filamentous actin.
 - PMID:19375513 showed endogenous DIXDC1 colocalized with gamma-tubulin at centrosomes in HEK293 cells and co-immunoprecipitated with gamma-tubulin.
+- The GO:0005737 cytoplasm rows are too general for DIXDC1 because this review keeps the more specific GO:0005829 cytosol, GO:0001725 stress fiber, GO:0005925 focal adhesion, and GO:0005813 centrosome locations.
+- The GO:0016055 Wnt signaling pathway row is too general for DIXDC1 because this review keeps the more specific GO:0060070 canonical Wnt signaling pathway assertion.
+- Mouse Dixdc1 Ensembl-propagated GO:0021795, GO:0021799, GO:0021846, GO:0021869, GO:0030177, GO:0045665, and GO:0070507 rows are kept as non-core because they represent neurodevelopmental outputs of DIXDC1/Ccd1 signaling rather than the direct actin, gamma-tubulin, or canonical-Wnt scaffold functions.
+- Mouse Dixdc1 SynGO-propagated GO:0098794, GO:0098885, and GO:0098978 rows are kept as non-core because they represent postsynaptic contexts of DIXDC1/Ccd1 actin remodeling rather than the direct actin, gamma-tubulin, or canonical-Wnt scaffold functions.
