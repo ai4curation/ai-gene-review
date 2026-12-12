@@ -33,10 +33,11 @@ the manual review.
   well inferred from the RON2-like signal peptide, transmembrane helix,
   extracellular D3 segment and PDB 3ZLD structure, but the direct sporoRON2 work
   did not show host membrane insertion or exact secretion route. Both rows are
-  left `UNDECIDED`.
+  kept as non-core by-similarity locations pending direct sporozoite
+  moving-junction localization.
 - The direct function is the sporoRON2/sporoAMA1 interaction. The review adds
-  `GO:0098631 cell adhesion mediator activity` for the specific D3-mediated
-  binding interface.
+  `GO:0098632 cell-cell adhesion mediator activity` for the specific
+  D3-mediated binding interface.
 - `GO:0020007 apical complex` is added as the direct component supported by
   sporozoite immunostaining while the exact storage organelle and
   moving-junction destination remain unresolved.
