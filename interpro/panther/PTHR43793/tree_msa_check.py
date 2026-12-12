@@ -17,7 +17,7 @@ Sources, all fetched and cached under the git-ignored ``.cache/family_checks/<FA
 * UniProt REST (sequence, sequence version, names, features, cross-references).
 * QuickGO (IBA rows with their PTN source; experimental rows).
 
-Sections of ``<FAMILY>-tree-msa-check.txt``:
+Sections of ``<FAMILY>-tree-check.txt``:
 
 1. TREE      every node with event, species and leaf count; every leaf.
 2b.          leaves the ``OTHER_TREES`` trees hold from the same genomes (shows where a
@@ -333,6 +333,20 @@ def main() -> None:
             else:
                 g, nm, ln = names[a]
                 out.append(f"  {a} reviewed member, not a leaf of this tree: {g} | {nm} | {ln} aa")
+    out.append("reviewed members that are not leaves of this tree, and the other trees that hold them:")
+    other_accs = {fam: {x["acc"] for x in onodes if x["leaf"]} for fam, (onodes, _) in other.items()}
+    for m in members:
+        if m["id"] in leaf_accs:
+            continue
+        held = [fam for fam, accs in other_accs.items() if m["id"] in accs]
+        out.append(
+            f"  {m['id']} {m['gene'] or '-'} | {m['name']} | {m['subfamily']} | "
+            + (f"leaf of {', '.join(held)}" if held else f"leaf of none of {FAMILY}, {', '.join(OTHER_TREES)}")
+        )
+    out.append(
+        f"reviewed members that are leaves of this tree: "
+        f"{' '.join(m['id'] for m in members if m['id'] in leaf_accs)}"
+    )
     no_iba = [a for a in leaf_accs if not any(a in v for v in per_node.values())]
     out.append(f"tree leaves with no IBA row: {' '.join(no_iba) or 'none'}")
 
@@ -376,7 +390,11 @@ def main() -> None:
             cells = []
             for p in sorted(positions):
                 col = column_of(arow, p)
-                ch = row[col] if col is not None else "?"
+                if col is None:  # the anchor has no residue at this position
+                    cells.append("?")
+                    tally[p]["no column"] += 1
+                    continue
+                ch = row[col]
                 if ch in "-.":
                     cells.append("-")
                 else:
@@ -452,8 +470,8 @@ def main() -> None:
         f"({sum(a in with_exp for a in leaf_accs)} of {len(leaf_accs)})"
     )
 
-    (HERE / f"{FAMILY}-tree-msa-check.txt").write_text("\n".join(out) + "\n")
-    print(f"wrote {FAMILY}-tree-msa-check.txt ({len(out)} lines)", file=sys.stderr)
+    (HERE / f"{FAMILY}-tree-check.txt").write_text("\n".join(out) + "\n")
+    print(f"wrote {FAMILY}-tree-check.txt ({len(out)} lines)", file=sys.stderr)
 
 
 if __name__ == "__main__":
