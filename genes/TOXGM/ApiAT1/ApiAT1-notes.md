@@ -25,6 +25,20 @@ family paper proposed `ApiAT1` for the former `TgNPT1` transporter.
   the newly defined apicomplexan amino acid transporter (ApiAT) family, "we
   propose that the family be renamed the Apicomplexan Amino acid Transporter
   (ApiAT) family"].
+- Rajendran et al. 2021 showed that TgApiAT1 abundance and
+  TgApiAT1-dependent arginine uptake increase when extracellular arginine is low
+  and that regulation is post-transcriptional through an ApiAT1 uORF
+  [PMID:34352043 Substrate-mediated regulation of the arginine transporter of
+  Toxoplasma gondii, "Arg-dependent regulation of TgApiAT1 expression is
+  post-transcriptional, mediated by an upstream open reading frame (uORF) in the
+  TgApiAT1 transcript"].
+- Fairweather et al. 2021 identified TgApiAT6-1 as the previously unknown
+  broad cationic transporter that provides lower-affinity arginine uptake beside
+  selective ApiAT1 [PMID:34432856 Coordinated action of multiple transporters in
+  the acquisition of essential cationic amino acids by the intracellular
+  parasite Toxoplasma gondii, "TgApiAT6-1 is a general cationic amino acid
+  transporter that mediates both the high-affinity uptake of lysine and the
+  low-affinity uptake of arginine"].
 
 ## Annotation decisions
 
@@ -42,7 +56,8 @@ family paper proposed `ApiAT1` for the former `TgNPT1` transporter.
 
 ## Open points
 
-- The backup pathway that imports arginine, lysine and ornithine in Δnpt1
-  parasites is still unidentified.
+- TgApiAT6-1 explains the residual, lysine-sensitive cationic amino-acid uptake
+  in Δnpt1 parasites; the upstream sensor or ribosome-associated factor that
+  acts on the ApiAT1 uORF remains unknown.
 - The direct substrate specificity and stage-specific requirement of ApiAT1
   outside tachyzoites remain untested.
