@@ -16,8 +16,22 @@
 - UniProt P34836 has InterPro `IPR001421` and Pfam `PF00895` ATP8
   cross-references but no PANTHER family cross-reference. There are no IBA rows
   to diagnose and no candidate PAINT propagation request for this gene.
-- Curation outcome: accept the ATP8-family proton-transporter and ATP-synthesis
-  rows as complex-context annotations for a minor F0 ATP synthase subunit,
-  accept the UniProtKB-SubCell mitochondrial membrane row, and keep the GO
-  logical inference to proton transmembrane transport because proton movement is
-  the F0-sector process that drives F1 rotary catalysis.
+- Ortholog literature is enough to separate the ATP8/A6L contribution from the
+  direct proton pathway. UniProt places ANOGA ATP8 as a "Minor subunit located
+  with subunit a in the membrane" within the F0 domain
+  [file:genes/ANOGA/P34836/P34836-uniprot.txt]. In human mitochondria, ATP6 and
+  ATP8 are inserted together after the F1-c8/peripheral-stalk intermediate has
+  formed; He et al. report "This intermediate provides the template for
+  insertion of ATP6 and ATP8, which are synthesized on mitochondrial ribosomes.
+  Their association with the complex is stabilized by addition of the 6.8
+  proteolipid, and the complex is coupled to ATP synthesis at this point"
+  [PMID:29440398]. Those data support treating ATP8 as a minor F0-domain subunit
+  at the ATP6/peripheral interface that contributes to Complex V proton-coupled
+  ATP synthase activity, not as an ATP6-like or c-ring-like pore-forming
+  transporter on its own.
+- Curation outcome: modify the ATP8-family proton-transporter row to
+  `contributes_to`, accept the ATP-synthesis row as a complex-context process
+  annotation for a minor F0 ATP synthase subunit, add inferred F0-domain complex
+  membership and mitochondrial-inner-membrane rows, and keep the GO logical
+  inference to proton transmembrane transport because proton movement is the
+  F0-sector process that drives F1 rotary catalysis.
