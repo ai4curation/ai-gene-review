@@ -39,6 +39,10 @@ family paper proposed `ApiAT1` for the former `TgNPT1` transporter.
   parasite Toxoplasma gondii, "TgApiAT6-1 is a general cationic amino acid
   transporter that mediates both the high-affinity uptake of lysine and the
   low-affinity uptake of arginine"].
+- The local `interpro/panther/PTHR20772/PTHR20772-entries.csv` table places
+  S8EZA7/ApiAT1 and A0A509AE54/P. berghei NPT1 in the same `PTHR20772:SF2`
+  subfamily, so the PbNPT1 gametocyte-development requirement is a useful
+  comparative hook for future ApiAT1 stage-specificity tests.
 
 ## Annotation decisions
 
@@ -47,9 +51,14 @@ family paper proposed `ApiAT1` for the former `TgNPT1` transporter.
   the expected site of parasite arginine uptake.
 - `GO:0061459 L-arginine transmembrane transporter activity` and `GO:0097638
   L-arginine import across plasma membrane` are accepted as the core function.
-  The 2017 oocyte and parasite-uptake assays establish direct L-arginine
-  transport; the 2019 ApiAT1 mutant result is kept with PMID:28205520 as the
+  The 2017 oocyte and parasite-uptake assays and the 2021 ApiAT1 oocyte
+  trans-stimulation and net-accumulation assays establish direct L-arginine
+  transport; the 2019 ApiAT1 mutant result is kept with those papers as the
   direct biochemical support.
+- No `GO:0005887 integral component of plasma membrane` row is added in this
+  review. The UniProt entry predicts 12 transmembrane helices and the MFS fold
+  requires a polytopic membrane transporter, but the topology evidence is
+  predicted rather than experimentally mapped for ApiAT1.
 - The InterPro2GO rows for `GO:0022857 transmembrane transporter activity` and
   `GO:0055085 transmembrane transport` are true but too generic beside the
   experimentally demonstrated arginine-specific rows.
