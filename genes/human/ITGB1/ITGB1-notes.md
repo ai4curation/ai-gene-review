@@ -53,6 +53,30 @@ limited to what the abstract says, and experimental rows were not removed on tha
   integrin": cell adhesion receptor activity (GO:0004895), integrin-mediated signaling
   pathway, focal adhesion. This matches the core MF chosen here.
 
+## 2026-12-12 mechanobiology alignment
+
+- ITGB1 is the shared beta subunit of force-bearing alpha/beta1 extracellular-matrix
+  receptors at focal adhesions, not a direct mechanosensitive ion channel. The reviewed
+  evidence supports beta1 integrins as matrix-binding receptors, talin-linked actin
+  connectors and integrin-signaling initiators; it does not support `GO:0008381`
+  mechanosensitive ion channel activity or direct sensory `GO:0050982` detection of
+  mechanical stimulus.
+- The alpha5beta1-fibronectin primary literature gives a concrete force-coupled mechanism
+  for this receptor class. Friedland et al. showed that "alpha(5)beta(1) integrin switches
+  between relaxed and tensioned states in response to myosin II-generated cytoskeletal
+  force" and that the switch controls alpha5beta1-fibronectin bond strength through the
+  fibronectin synergy site and is required for FAK phosphorylation [PMID:19179533,
+  abstract only]. Seong et al. used a FRET FAK biosensor and found that FN-mediated FAK
+  activation depends on mechanical tension and converges at beta1 activation
+  [PMID:24222685, abstract only].
+- The current GO surface already lands at the right level for this pass: keep
+  `GO:0007160` cell-matrix adhesion, `GO:0033627` cell adhesion mediated by integrin,
+  `GO:0007229` integrin-mediated signaling pathway, `GO:0005925` focal adhesion and the
+  fibronectin-binding molecular functions as the core mechanobiology-relevant claims.
+  Alpha4beta1 leukocyte rolling under shear flow is a real beta1 activity but a
+  leukocyte-specific adhesion output, so it remains non-core rather than becoming an
+  endothelial fluid-shear mechanotransduction annotation.
+
 ## Decisions by group (349 rows)
 
 - **Protein binding (74 rows).** Repository policy: MODIFY where the cited paper supports a
@@ -137,4 +161,3 @@ So, on current evidence:
   adhesion via counter-receptors (VCAM1, ADAMs), coreceptor roles in chemokine/growth factor
   signalling, angiogenesis, leukocyte trafficking, myogenesis, osteoclast and neural
   functions. These are tissue-level roles of the beta1 paralog in a multicellular body.
-
