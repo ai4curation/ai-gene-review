@@ -39,10 +39,13 @@ family paper proposed `ApiAT1` for the former `TgNPT1` transporter.
   parasite Toxoplasma gondii, "TgApiAT6-1 is a general cationic amino acid
   transporter that mediates both the high-affinity uptake of lysine and the
   low-affinity uptake of arginine"].
-- The local `interpro/panther/PTHR20772/PTHR20772-entries.csv` table places
-  S8EZA7/ApiAT1 and A0A509AE54/P. berghei NPT1 in the same `PTHR20772:SF2`
-  subfamily, so the PbNPT1 gametocyte-development requirement is a useful
-  comparative hook for future ApiAT1 stage-specificity tests.
+- Rajendran et al. 2017 also used TgNPT1 to probe the substrate specificity of
+  P. berghei NPT1, which they framed as a plasma-membrane protein essential for
+  sexual-stage gametocyte development; that direct comparison is the stable hook
+  for future ApiAT1 stage-specificity tests. The local
+  `interpro/panther/PTHR20772/PTHR20772-entries.csv` table places both proteins
+  in `PTHR20772:SF2`, but that sample subfamily is broader than cationic
+  amino-acid transport and is not the basis for the comparison.
 
 ## Annotation decisions
 
@@ -56,12 +59,15 @@ family paper proposed `ApiAT1` for the former `TgNPT1` transporter.
   transport; the 2019 ApiAT1 mutant result is kept with those papers as the
   direct biochemical support.
 - No `GO:0005887 integral component of plasma membrane` row is added in this
-  review. The UniProt entry predicts 12 transmembrane helices and the MFS fold
-  requires a polytopic membrane transporter, but the topology evidence is
-  predicted rather than experimentally mapped for ApiAT1.
+  review because that term is obsolete and has been merged into `GO:0005886`
+  plasma membrane.
 - The InterPro2GO rows for `GO:0022857 transmembrane transporter activity` and
   `GO:0055085 transmembrane transport` are true but too generic beside the
   experimentally demonstrated arginine-specific rows.
+- The fetched `PTHR20772-metadata.yaml` file records the InterPro integrated
+  entry name for `IPR052599`, not PANTHER's own family label. Use
+  `interpro/panther/panther.obo` as the source of PANTHER term labels; it lists
+  `PANTHER:PTHR20772` as `PROTEIN FMP42`.
 
 ## Open points
 
