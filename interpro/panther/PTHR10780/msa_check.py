@@ -137,6 +137,10 @@ def main() -> None:
     record = uniprot_text(REFERENCE)
     ref_seq, ref_version = record_sequence(record)
     aligned_ref = re.sub(r"[^A-Za-z]", "", ref_row).upper()
+    if aligned_ref != ref_seq:
+        raise SystemExit(
+            f"MSA row for {REFERENCE} differs from its UniProt sequence; UniProt positions cannot be mapped to columns"
+        )
     sites = insertase_mutagenesis(record)
     if not sites:
         raise SystemExit(f"no insertase MUTAGEN feature found on {REFERENCE}; nothing to check")
