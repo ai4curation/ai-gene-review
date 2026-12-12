@@ -16,6 +16,8 @@ Shalev-Benami et al. 2017 solved another intact cytosolic Leishmania ribosome st
 
 No L. major species paper found in this pass directly assayed P39095 by endogenous tagging, depletion or RNA binding, so the review treats the structural constituent, rRNA binding, cytosolic LSU and cytoplasmic translation rows as homology-supported inferences from the reviewed eL30 family assignment and the L. donovani structural work rather than as direct experimental annotations.
 
+The extra-ribosomal own-transcript regulation reported for yeast L30e proteins was left as a suggested question rather than annotated. No L. major paper found in this pass tested such a role for P39095, and the L. major GOA snapshot only carries the generic InterPro2GO RNA-binding row.
+
 ## PANTHER and IBA gap
 
 The fetched PTHR11449 PAINT slice places GO:0022625 cytosolic large ribosomal subunit, GO:0003723 RNA binding, and GO:0003735 structural constituent of ribosome together at node PTN000154874. P39095 is in the PTHR11449 reviewed-member table, but the seeded GOA snapshot has no GO-Central IBA rows for this accession.
