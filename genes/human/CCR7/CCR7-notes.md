@@ -60,3 +60,10 @@ the ISS/IEA rows, found by listing P47774 experimental annotations in QuickGO (P
 5. Root organelle policy: mitochondrion (HPA IDA) kept as non-core (direct evidence that cannot be
    overruled from here), flagged as implausible for a plasma-membrane GPCR in notes and reason.
 6. Membrane (InterPro IEA) TOO_GENERAL: plasma membrane is asserted on several rows.
+
+## 2026-12-12 small-GTPase BP cleanup
+
+- Proposed `GO:0045807 positive regulation of endocytosis` for the propagated `GO:0032489` /
+  `GO:0035022` rows from PMID:12609829: the source names Cdc42 and Rac activation as the intermediate
+  by which CCL19/CCR7 ligands induce rapid FITC-dextran uptake in mature dendritic cells, without
+  resolving a narrower pinocytosis or macropinocytosis route.
