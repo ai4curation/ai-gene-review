@@ -151,6 +151,6 @@ The earlier journal's unexplained “T” denotes the computational reviewer ass
 
 - Replaced the `GO:0051058 negative regulation of small GTPase mediated signal transduction`
   row from PMID:22891260 with `GO:0007043 cell-cell junction assembly`. The paper supports
-  CD2AP as a scaffold in the SH3BP1/JACOP junctional complex; CD2AP depletion inhibits actin
-  remodeling and junction formation while reducing bulk Cdc42 activity, so a blanket negative
-  Cdc42 replacement would misstate the measured sign.
+  CD2AP as a scaffold in the SH3BP1/JACOP junctional complex under the go-ontology#20864
+  option-C cleanup; CD2AP depletion inhibits actin remodeling and junction formation while reducing
+  bulk Cdc42 activity, so a blanket negative Cdc42 replacement would misstate the measured sign.
