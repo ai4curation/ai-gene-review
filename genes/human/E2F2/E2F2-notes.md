@@ -1,0 +1,11 @@
+# E2F2 notes
+
+## 2026-12-12 annotation review
+
+- Provider deep research was unavailable in this runtime, so this review used cached PMID files, Reactome event summaries, the UniProt flat file, `E2F2-phylo.yaml`, PTHR12081 PAINT context, and the completed E2F1/E2F7/E2F8 reviews as family context.
+- Core function: canonical DP-dependent nuclear/chromatin E2F transcriptional activator. The key direct literature remains the E2F2 cloning and biochemical paper plus the E2F/DP association paper, which together support sequence-specific promoter binding, DP-family heterodimerization and Pol II transcriptional activation.
+- Accepted the four PTHR12081 root IBAs for `GO:0000978`, `GO:0000981`, `GO:0006357` and `GO:0090575`; `E2F2-phylo.yaml` places E2F2 on the canonical branch below the root, and E2F2 is itself a seed for the Pol II transcription-factor, Pol II transcription-regulation and Pol II transcription-regulator-complex rows.
+- Treated the Reactome nucleoplasm rows as supported locations for promoter binding and RB1 inhibition events, while keeping the evidence tied to each individual Reactome event.
+- Refined generic sequence-specific DNA-binding and generic transcription-factor rows toward Pol II cis-regulatory-region binding or Pol II-specific DNA-binding transcription factor activity where the row-local paper supported E2F promoter binding. Generic `DNA binding`, `transcription regulator complex` and `regulation of DNA-templated transcription` were marked `TOO_GENERAL`.
+- Removed the bare-protein-binding interpretation from interaction rows where a better molecular function was warranted: RB1 interactions became `GO:0001222` transcription corepressor binding, and DP/TFDP interactions became `GO:0046982` protein heterodimerization activity. Protein-interaction screens whose cached text did not expose the exact E2F2 prey row were removed under the protein-binding policy rather than treated as evidence for a more specific E2F2 activity.
+- Marked the miR-155/endothelial sprouting row `MARK_AS_OVER_ANNOTATED`: the paper supports E2F2 as a miR-155 target whose overexpression suppresses HUVEC tube formation, but that endothelial stress context is not a core function of E2F2.
