@@ -28,3 +28,7 @@
 
 ## Module relevance (fgfr_signaling)
 - Module's use of GO:0005104 for the endocrine FGF ligand annoton is supported for FGF21; hormone activity (GO:0005179) would be a more informative additional ligand-side MF for the endocrine variant.
+
+## 2026-12-07 LIGANDS_IN_SIGNALING batch 6: FGF ligand decision 4
+
+- Fibroblast growth factor receptor binding rows (and their type 1/type 2 children) are MODIFY to receptor ligand activity (GO:0048018), as for the VEGF family (#7720): a receptor-specific binding term describes the interaction, not the ligand's activity. Each row's evidence is receptor binding, which supports receptor ligand activity; the more specific activity is asserted on its own rows. IBA rows carry a propagation_review (term scoping, transfer sound). Protein-binding rows with an FGFR or Klotho partner now propose receptor ligand activity instead of a receptor-specific binding term. The receptor-binding core function now has hormone activity (GO:0005179), matching its accepted hormone core. The beta-Klotho protein-binding rows now propose receptor ligand activity rather than signaling receptor binding.

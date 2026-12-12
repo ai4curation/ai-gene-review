@@ -32,3 +32,16 @@ publications and the UniProt record.
   of ROS biosynthetic process` marked over-annotated (electronically transferred, no mechanism).
 - Numerous tissue/organismal outputs (bone, tooth, T-cell development, angiogenesis, valve
   formation) kept as non-core.
+
+## 2026-11-24 ORGANELLES endosome batch 2
+
+- One GO:0005768 endosome row (IMP, PMID:19887681, AgBase); no stage rows. The paper (full text
+  cached) is about the Salmonella effector SseJ. Its only endosome observation is constitutively
+  active RhoA G14V co-transfected with SseJ on the enlarged endosomal compartment that ectopic
+  SseJ creates [PMID:19887681 "We found that when cotransfected, CA RhoA and SseJ colocalized as
+  expected, and the endosomal compartments appeared enlarged (Fig. S2) as compared to cells
+  expressing SseJ alone."]; wild-type myc-RhoA stayed evenly distributed.
+- Verdict: KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED (readable source, perturbed-only line,
+  the only endosome claim). The GO:0031982 vesicle IDA row from the same paper kept its action,
+  but its reason no longer cites an endosomal localization; it may deserve the same scrutiny in
+  a vesicle pass.
