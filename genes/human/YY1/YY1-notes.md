@@ -42,7 +42,8 @@ delineates the interplay of factors YY1 and YY2 as it occurs at the sites at -3
 kb and -2 kb (otherwise called HS1 and HS2), consistent with the idea that the
 novel factor YY2 antagonizes the negative actions exerted by YY1."], while
 PMID:22065573 gives direct TLR3/IFN-beta repression evidence and justifies the
-specific negative-regulation replacement for the generic gene-expression row.
+specific negative-regulation row; the parent negative gene-expression row is true
+but too broad beside the accepted negative RNA polymerase II transcription arm.
 
 Several Ensembl and Reactome projections were left `UNDECIDED` where the row
 asserts a mouse/rat- or pathway-specific subnuclear or process context that was
