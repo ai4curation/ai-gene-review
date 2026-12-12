@@ -17,10 +17,11 @@ database and literature review for `A0A1S4GHV7`, the UniProtKB/Swiss-Prot
   An. gambiae N-glycans and cloned three Anopheles fucosyltransferase genes
   whose in vitro activities match those glycan structures.
 - Recombinant AgFucTA used GDP-Fuc and a dabsylated GnGn N-glycopeptide,
-  preferred the core N-glycan substrate, and added fucose after AgFucT6 had
-  created the core alpha-1,6-fucosylated GnGnF6 acceptor. The resulting
-  difucosylated GnGnF3F6 product and its HF sensitivity showed that AgFucTA is
-  the core alpha-1,3-fucosyltransferase rather than the Lewis-type enzyme.
+  preferred that core N-glycan substrate, and formed the core-alpha-1,3 GnGnF3
+  product. AgFucTA could also add a second core fucose after AgFucT6 had
+  created the core alpha-1,6-fucosylated GnGnF6 acceptor, yielding
+  difucosylated GnGnF3F6, whereas AgFucT6 did not use the AgFucTA-generated
+  GnGnF3 product.
 - PubMed E-utilities queries on 2026-12-12 for
   `(Anopheles gambiae[Title/Abstract] OR An. gambiae[Title/Abstract]) AND
   (FucTA OR AgFucTA OR fucosyltransferase)` found PMID:26617287 and a honey bee
@@ -47,6 +48,12 @@ database and literature review for `A0A1S4GHV7`, the UniProtKB/Swiss-Prot
   glycosyltransferase.
 - GO:0016020 membrane: TOO_GENERAL. The Golgi cisterna membrane row captures
   the specific inferred membrane.
+- The 2026 UniProt entry has PMID:26617287 experimental evidence on the
+  FUNCTION, CATALYTIC ACTIVITY, COFACTOR, ACTIVITY REGULATION,
+  BIOPHYSICOCHEMICAL PROPERTIES and PATHWAY blocks, but the 2026-07-27 GOA
+  rows are still electronic only. This leaves a straightforward upstream
+  curation request for an IDA `GO:0018392 glycoprotein
+  3-alpha-L-fucosyltransferase activity` row from Kurz et al.
 
 ## PANTHER triage
 
