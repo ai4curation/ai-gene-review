@@ -32,11 +32,19 @@
   TgVP1 (Fig. 4C) at the site of a large vacuolar structure as visualized by
   DIC microscopy."]. I accepted `GO:0005774 vacuolar membrane` for both the
   direct IDA row and the UniProtKB-SubCell row.
-- I kept the water, glycerol, urea and polyol rows as AQP's direct channel
-  activities and processes. The `GO:0019755 one-carbon compound transport` ARBA
-  row was kept as non-core: it is a broad description of the ammonia and
-  methylamine/methylammonium side permeability reported by the 2006 paper and
-  UniProt, not a main water/glycerol/urea channel term.
+- I kept the water, glycerol, urea and polyol rows as AQP's direct activities
+  and processes, and split them into separate `core_functions` so the high
+  glycerol permeability and Swiss-Prot-curated urea/polyol conductance are not
+  hidden under a single water-channel entry. The urea rows stay at
+  `GO:0015204 urea transmembrane transporter activity` because the
+  abstract-only transporter papers and Swiss-Prot catalytic line support urea
+  flux but not enough TgAQP-specific channel mechanism to justify `GO:0015265`
+  in this review.
+- The `GO:0019755 one-carbon compound transport` ARBA row was kept as
+  non-core: UniProt's methylamine/methylammonium statement supports a
+  carbon-containing side permeability, while the 2006 paper's ammonia result is
+  not itself a one-carbon-compound claim. I did not add `GO:0008519 ammonium
+  channel activity` because the TgAQP support for ammonia is abstract-only.
 - The InterPro and electronic generic rows were treated as true ancestors:
   `GO:0015267 channel activity`, `GO:0055085 transmembrane transport`,
   `GO:0005737 cytoplasm` and `GO:0016020 membrane` are all entailed by the
@@ -50,4 +58,10 @@
   eukaryotic IBD rows for `GO:0015250 water channel activity`,
   `GO:0006833 water transport` and `GO:0016020 membrane`, so I recorded a
   candidate question asking whether TOXGM is missing terminal IBA rows because
-  of TreeGrafter/PAINT leaf coverage or export.
+  of TreeGrafter/PAINT leaf coverage or export. The two PANTHER-backed IEA
+  reasons now spell out that the GOA rows cite PTN009181498 whereas the local
+  PAINT evidence available in this checkout is the upstream PTN002318122 IBD
+  node.
+- The open wet-lab question about the in vivo flux split across water,
+  glycerol, urea, ammonia, methylamine/methylammonium and other small neutral
+  solutes is now recorded as a BIOLOGY knowledge gap.
