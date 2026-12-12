@@ -17,6 +17,9 @@ import pytest
 
 from ai_gene_review.validation.quote_truncation import (
     CutKind,
+    _delimited_token,
+    _FOLD,
+    _fold,
     audit_files,
     find_truncation,
     scan_document,
@@ -295,6 +298,216 @@ def test_suspended_hyphen_still_recognised_when_the_coordinate_is_hyphenated() -
         assert cut is not None, quote
         assert cut.kind is CutKind.TOKEN_BOUNDARY, quote
         assert cut.continuation == follower
+
+
+def test_a_trailing_minus_sign_is_a_charge_not_a_cut() -> None:
+    """A quote ending in U+2212 is complete: the sign is chemistry, not a wrap.
+
+    ``_fold`` normalises dashes so a quote re-typed with one still matches its source,
+    which also makes a trailing charge sign look like a line-wrap hyphen. A wrap
+    hyphen in a flat file or a cached paper is always ASCII; U+2212 MINUS SIGN and
+    U+207B SUPERSCRIPT MINUS are math symbols (category ``Sm``) carrying a charge or a
+    genotype, where the dash punctuation U+2010 and friends are category ``Pd``.
+
+    These are the real corpus cases, and in each the text that follows is apparatus
+    rather than the rest of a name: a citation, a measurement, a reference marker.
+    """
+    for quote, source in [
+        (
+            "permeable to HCO3\u2212",
+            "shown to be permeable to HCO3\u2212 (Qu and Hartzell, 2008)",
+        ),
+        (
+            "higher level of O 2 \u2212",
+            "generated a slightly higher level of O 2 \u2212 (0.50 nmol/min)",
+        ),
+        (
+            "Psen1\u2212/\u2212;Psen2\u2212/\u2212",
+            "activity, Rbpj\u2212/\u2212 and Psen1\u2212/\u2212;Psen2\u2212/\u2212 [39]",
+        ),
+    ]:
+        assert find_truncation(quote, source) is None, quote
+
+
+def test_a_pdf_extracted_minus_over_an_ascii_source_is_still_a_cut() -> None:
+    """The charge rule must key on the source, not on the quote.
+
+    The justification for the rule is that a wrap hyphen in a flat file or a cached
+    paper is always ASCII -- a claim about the *source*. The quote is the one string
+    in play that an agent typed or copied, and PDF text extraction is a known producer
+    of U+2212 where the page has a hyphen. Such a quote matches its ASCII source
+    fine, because ``_fold`` maps both to ``-``, so it is a real mid-word cut; keying
+    the rule on the quote would drop it silently, which is the failure class this
+    module exists to find.
+    """
+    cut = find_truncation(
+        "the ATP-dependent trans\u2212", "the ATP-dependent trans-membrane step"
+    )
+    assert cut is not None
+    assert cut.continuation == "membrane"
+    assert cut.kind is CutKind.MID_WORD
+
+
+def test_a_retyped_unicode_hyphen_is_still_a_cut() -> None:
+    """The charge rule must not swallow the dash-punctuation case.
+
+    U+2010 HYPHEN is what a re-typed wrap hyphen looks like, and that quote is
+    genuinely truncated -- so only the math minuses are excluded.
+    """
+    cut = find_truncation("the light\u2010", "the light-induced step was measured")
+    assert cut is not None
+    assert cut.continuation == "induced"
+
+
+def test_a_continuation_opening_with_a_paren_is_reported() -> None:
+    """A cut whose remainder starts with punctuation is still a cut.
+
+    ``_TOKEN`` requires a word character first, so ``N(1)-`` followed by
+    ``(5-phospho-D-ribosyl)glycinamide`` used to return ``None`` and the finding was
+    dropped entirely -- silently, and for the cases that matter most: the lost text is
+    the sugar moiety that gives the metabolite its identity. This is the real ADE57
+    PATHWAY line.
+    """
+    source = (
+        "CC   -!- PATHWAY: Purine metabolism; IMP biosynthesis via de novo pathway; N(1)-\n"
+        "CC       (5-phospho-D-ribosyl)glycinamide from 5-phospho-alpha-D-ribose 1-"
+    )
+    cut = find_truncation("de novo pathway; N(1)-", source)
+    assert cut is not None
+    assert cut.continuation == "(5-phospho-D-ribosyl)glycinamide"
+    assert cut.kind is CutKind.MID_WORD
+
+
+def test_a_bracketed_continuation_containing_a_space_is_reported_whole() -> None:
+    """The completion runs to the closing bracket, not to the next space.
+
+    ``Fe(III)-`` completes to ``[cytochrome c]``, a protein-bound cofactor whose
+    brackets enclose a space. Stopping at whitespace would offer ``[cytochrome`` and
+    read as free ferric iron, which is the error the cut makes in the first place.
+    """
+    source = (
+        "CC       Reaction=2 Fe(II)-[cytochrome c] + H2O2 + 2 H(+) = 2 Fe(III)-\n"
+        "CC         [cytochrome c] + 2 H2O; Xref=Rhea:RHEA:16653"
+    )
+    cut = find_truncation("= 2 Fe(III)-", source)
+    assert cut is not None
+    assert cut.continuation == "[cytochrome c]"
+    assert cut.kind is CutKind.MID_WORD
+
+
+def test_a_space_before_a_punctuation_continuation_is_still_a_token_boundary() -> None:
+    """The gap decides the kind; punctuation handling must not change that."""
+    cut = find_truncation("both (R)-", "from both (R)- (S)-isomers of the substrate")
+    assert cut is not None
+    assert cut.kind is CutKind.TOKEN_BOUNDARY
+    assert cut.continuation == "(S)-isomers"
+
+
+def test_a_delimited_token_never_crosses_a_line() -> None:
+    """A locally-unmatched opener must not balance against a closer further down.
+
+    Scanning the whole remainder for the matching closer makes the unbalanced-opener
+    fallback almost unreachable: in a flat file or a paper there is nearly always a
+    closer somewhere below, so the completion became that entire span -- newlines and
+    the ``CC`` margin included, which is the very defect the margin fix closed, by
+    another route. ``rest.lstrip()`` has already consumed the wrap and the margin was
+    stripped only at position 0, so a span that crosses a line embeds a margin.
+    """
+    swallowed = "(unclosed and then more text\nCC   later there is a closer) and more"
+    token = _delimited_token(swallowed)
+    assert token == "(unclosed"
+    assert "\n" not in token
+    assert "CC" not in token
+
+
+def test_a_completion_never_ends_on_a_hyphen() -> None:
+    """The fallback must not hand back another hyphen-terminal string.
+
+    ``_TOKEN`` is built so a completion never ends on a hyphen (that is what makes a
+    completed quote complete), but the unbalanced-opener fallback took a whitespace
+    token verbatim -- so a bracketed name whose first token is itself wrap-cut gave
+    back ``(5-phospho-`` and the completed quote was still hyphen-terminal: a repair
+    that repairs nothing.
+    """
+    assert _delimited_token("(5-phospho- and more text") is None
+    cut = find_truncation(
+        "the product L-aspartate-", "the product L-aspartate-\n  (5-phospho- and more"
+    )
+    assert cut is None
+
+
+def test_every_fold_entry_maps_one_character_to_one() -> None:
+    """The table's 1-to-1 convention is what makes ``translate`` length-preserving.
+
+    This is the likelier of the two ways the offsets can break: ``_FOLD`` is edited in
+    this repository, where CPython's lowercase data is not, so an entry such as
+    ``"Ĳ": "IJ"`` is a more plausible regression than a Unicode change. The convention
+    was asserted in a comment and enforced by nothing.
+    """
+    assert all(len(value) == 1 for value in _FOLD.values()), {
+        key: value for key, value in _FOLD.items() if len(value) != 1
+    }
+
+
+def test_a_source_mentioning_istanbul_still_reports_its_cuts() -> None:
+    """The fold handles the one expanding character rather than abstaining on the file.
+
+    ``str.lower()`` expands U+0130 LATIN CAPITAL LETTER I WITH DOT ABOVE to two code
+    points, which would shift every offset after it and leave the charge rule deciding
+    on a neighbouring character. The first fix abstained for the whole document, so one
+    Turkish surname in a reference list silently cost every finding in that file.
+    ``_FOLD`` now maps the character instead -- before ``.lower()`` runs -- so the cut
+    is reported, which is the behaviour worth having.
+    """
+    source = "\u0130stanbul measured the light-induced step"
+    cut = find_truncation("measured the light-", source)
+    assert cut is not None
+    assert cut.continuation == "induced"
+    # The length-guard backstop is not what carries this: the fold really is equal.
+    assert len(_fold(source)) == len(source)
+
+
+def test_the_fallback_guard_tells_a_charge_sign_from_a_wrap_hyphen() -> None:
+    """The guard must not repeat the conflation this module exists to separate.
+
+    Refusing a hyphen-terminal fallback is right, but the test was written against
+    ``_fold``, which maps U+2212 to a hyphen -- so a fallback ending in a *charge*
+    sign was refused as though a wrap had cut it. A charge sign is not a wrap hyphen;
+    that is the distinction the charge rule itself turns on, and it was lost one level
+    down.
+    """
+    assert _delimited_token("(HCO3\u2212 and more text") == "(HCO3\u2212"
+    # A real wrap hyphen is still refused.
+    assert _delimited_token("(5-phospho- and more text") is None
+
+
+def test_a_bare_opener_is_not_a_completion() -> None:
+    """``(`` on its own names nothing, so it is not worth offering."""
+    assert _delimited_token("( and more text") is None
+    assert _delimited_token("[ cytochrome") is None
+
+
+def test_an_evidence_tag_is_not_a_chemical_name() -> None:
+    """``{`` opens a UniProt evidence tag, never a metabolite.
+
+    Offering ``{ECO:0000255|HAMAP-Rule:MF_00001}`` as a completion would dress an
+    annotation artefact as the chemistry the cut removed.
+    """
+    assert _delimited_token("{ECO:0000255|HAMAP-Rule:MF_00001} rest") is None
+
+
+def test_an_unclosed_delimiter_does_not_swallow_the_rest_of_the_record() -> None:
+    """An unbalanced bracket falls back to the whitespace-delimited token.
+
+    Flat files are not guaranteed well-formed, and a completion that ran to the end of
+    the file would be worse than none.
+    """
+    cut = find_truncation(
+        "the labelled compound-",
+        "the labelled compound-\n  (unclosed and then more text",
+    )
+    assert cut is not None
+    assert cut.continuation == "(unclosed"
 
 
 def test_audit_scope_includes_gene_reviews(tmp_path) -> None:
