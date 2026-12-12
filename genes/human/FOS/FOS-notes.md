@@ -1,0 +1,6 @@
+# FOS manual notes
+
+- Provider deep research was not regenerated in this worktree because the Falcon/Perplexity Lite path was unavailable in this environment (`agentapi` was missing and only `claude_code` was available). These notes capture the manual evidence synthesis used for the review.
+- FOS is reviewed as a human member of PANTHER:PTHR23351, an AP-1-related bZIP family. The conserved core is nuclear bZIP dimerization, AP-1/cis-regulatory DNA binding, and RNA polymerase II transcription regulation.
+- Reinke et al. measured metazoan bZIP dimerization networks in vitro [PMID:23661758, "We studied the basic region-leucine zipper (bZIP) transcription factors and quantified bZIP dimerization networks"], and Rodriguez-Martinez et al. paired those dimerization data with SELEX-seq to measure DNA-binding specificity of human bZIP dimers [PMID:28186491, "we examined DNA binding specificities of 270 human bZIP pairs"].
+- The PTHR23351 PAINT node PTN001156258 carries broad IBD assertions for nucleus, Pol II cis-regulatory DNA binding, Pol II-specific DNA-binding transcription-factor activity, and regulation of transcription by RNA polymerase II. `just phylo-family PTHR23351` shows that all seeds for these rows sit in the Bilateria child PTN001516578, making the current Eumetazoan gain too broad but still safe for the reviewed human FOS-family proteins.
