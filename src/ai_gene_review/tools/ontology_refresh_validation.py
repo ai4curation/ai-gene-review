@@ -25,12 +25,19 @@ def progressive_taxonomy(enum: EnumDefinition) -> bool:
     """Recognize only the repository's unrestricted taxonomy binding.
 
     Refuse a changed definition rather than silently broadening this exception or
-    falling back to full-taxonomy expansion. The LTV definition hash still keys
-    the cache, so a similarly named stale file never receives this policy.
+    falling back to full-taxonomy expansion. A renamed or additional enum rooted
+    at NCBITaxon:1 also requires explicit review. The LTV definition hash still
+    keys the cache, so a similarly named stale file never receives this policy.
     """
-    if enum.name != "NCBITaxonEnum":
-        return False
     query = enum.reachable_from
+    if enum.name != "NCBITaxonEnum":
+        if query and "NCBITaxon:1" in (query.source_nodes or []):
+            raise ValueError(
+                f"Unsupported taxonomy-root enum {enum.name!r}: NCBITaxon:1 "
+                "requires the canonical NCBITaxonEnum definition for progressive "
+                "refresh; refusing whole-taxonomy expansion"
+            )
+        return False
     if not (
         query
         and list(query.source_nodes or []) == ["NCBITaxon:1"]

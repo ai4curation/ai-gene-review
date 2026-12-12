@@ -182,6 +182,35 @@ def test_changed_taxonomy_definition_fails_closed(taxonomy_corpus):
     assert snapshot(taxonomy_corpus["cache_dir"]) == before
 
 
+@pytest.mark.parametrize("variant", ["renamed", "additional", "multiple_roots"])
+def test_noncanonical_taxonomy_root_fails_during_prepare(taxonomy_corpus, variant):
+    """A renamed or additional root enum must never start taxonomy expansion."""
+    schema = next(iter(taxonomy_corpus["grouped"])).schema
+    data = yaml.safe_load(schema.read_text())
+    enum_name = "OtherTaxonomyEnum"
+    definition = data["enums"]["NCBITaxonEnum"]
+    if variant == "renamed":
+        del data["enums"]["NCBITaxonEnum"]
+    if variant == "multiple_roots":
+        definition = {"reachable_from": dict(definition["reachable_from"])}
+        definition["reachable_from"]["source_nodes"] = ["NCBITaxon:1", "TEST:0"]
+    data["enums"][enum_name] = definition
+    data["classes"]["Record"]["attributes"]["taxon"]["bindings"][0]["range"] = enum_name
+    schema.write_text(yaml.safe_dump(data))
+
+    before = snapshot(taxonomy_corpus["cache_dir"])
+    report = refresh(**taxonomy_corpus, apply=True)
+
+    assert report["status"] == "failed"
+    assert not report["ready"] and not report["applied"]
+    assert report["progress"]["batches_completed"] == 0
+    assert report["failures"][0]["phase"] == "prepare"
+    assert enum_name in report["failures"][0]["reason"]
+    assert "NCBITaxon:1" in report["failures"][0]["reason"]
+    assert not list((taxonomy_corpus["output_dir"] / "fresh-cache").rglob("*.csv"))
+    assert snapshot(taxonomy_corpus["cache_dir"]) == before
+
+
 def test_taxonomy_multifile_batch_does_not_hide_a_missing_label(taxonomy_corpus):
     kind = next(iter(taxonomy_corpus["grouped"]))
     missing = taxonomy_corpus["root"] / "two-ai-review.yaml"

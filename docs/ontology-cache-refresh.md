@@ -43,6 +43,10 @@ Reports distinguish `rechecked` memberships from `retained_unchecked` entries;
 the latter are preserved, not certified current. A taxonomy cache is never marked
 complete by refresh. Only the canonical unrestricted `NCBITaxonEnum` definition
 receives this policy; a changed definition fails closed pending explicit review.
+A renamed or additional enum with `NCBITaxon:1` among its source nodes also
+fails during preparation, naming the offending enum before any validation batch
+runs. This prevents a schema change from silently restoring whole-taxonomy
+expansion, including when the root is combined with other source nodes.
 
 By default **any membership removal blocks application**. Inspect the per-enum
 before/after counts and ontology changes, then explicitly authorize a bounded
