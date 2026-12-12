@@ -9,11 +9,12 @@
   The Swiss-Prot `CC SUBCELLULAR LOCATION` statement is based on
   PMID:32165544; the `DR   GO;` line was not used as evidence.
 - Because the entry has no PANTHER family, there is no PTN node to propagate a
-  PAINT/IBA annotation for cell-surface localization or mosquito complement
+  PAINT/IBA annotation for parasite-surface localization or mosquito complement
   evasion. A first PAINT request would be a new Plasmodium PIMMS43 family, with
-  `GO:0009986 cell surface` and `GO:0141177 symbiont-mediated evasion of
-  recognition by host innate immune effector` at the conserved Plasmodium node
-  and no molecular-function assertion until the ligand or activity is known.
+  `GO:0009897 external side of plasma membrane` and `GO:0141177
+  symbiont-mediated evasion of recognition by host innate immune effector` at
+  the conserved Plasmodium node and no molecular-function assertion until the
+  ligand or activity is known.
 
 ## PMID:32165544
 
@@ -38,6 +39,16 @@ surface of 2-d-old oocysts found on the A. coluzzii midgut cell wall and
 reappeared in sporozoites found in mature P. falciparum oocysts 11 dpbf and
 P. berghei oocysts 15 dpbf"].
 
+The C-terminal hydrophobic segments were also predicted by PredGPI to carry GPI
+lipid-anchor addition signals with high probability [PMID:32165544, "The
+transmembrane domains are predicted by PredGPI to also contain signals for
+attachment of a GPI lipid anchor with 99% probability."]. Western blotting
+detected a 37-kDa PbPIMMS43 band and a disulfide-sensitive 75-kDa band,
+consistent with either a homodimer or a heterodimer [PMID:32165544, "The former
+band matches the predicted molecular weight of PbPIMMS43 monomer and the latter
+band could correspond to PbPIMMS43 dimer, either a homodimer formed upon
+disulfide bonding of the conserved pair of cysteine residues or a heterodimer"].
+
 The first pimms43 knockout had normal blood-stage growth, male gametocyte
 activation, and macrogametocyte-to-ookinete conversion, but no oocysts were
 seen in A. coluzzii midguts at 3, 5, 7 or 10 days post blood feeding
@@ -61,6 +72,21 @@ remain small in size and produce a very small number of sporozoites that
 additionally are not infectious"], leaving a second stage or a structural role
 unresolved.
 
+Ukegbu et al. explicitly revisited earlier POS8 and PSOP25 reports and
+separated PIMMS43 from the originally proposed ookinete-maturation and midgut
+invasion defects [PMID:32165544, "Here we demonstrate that PIMMS43 has no
+detectable function in ookinete maturation or mosquito midgut invasion but
+plays a key role in ookinete evasion of the mosquito complement-like response"].
+Those earlier papers could be useful for additional antibody-inhibition data,
+but PMID:32165544 supersedes the specific POS8/PSOP25 developmental-function
+claims.
+
+The authors left two mechanistic hypotheses open: PIMMS43 might contribute
+through Plasmodium GPI moieties, or it might structurally maintain the ookinete
+sheath [PMID:32165544, "The mechanism by which these molecules exert their
+function is unclear. A general explanation may lie with their GPI constituents
+or with their structural role in the formation of the ookinete sheath."].
+
 ## PMID:37708854
 
 Ukegbu et al. later used a female-donor PlasmoGEM barcode screen across the
@@ -72,12 +98,12 @@ before productive oocyst-stage development.
 
 ## Curation decisions
 
-- `GO:0016020 membrane`: `MODIFY` to `GO:0009986 cell surface`. The row's own
-  UniProt SubCell source is backed by surface IFAs and detergent
-  fractionation. I did not propose `GO:0009897 external side of plasma
-  membrane`: the surface antibody staining establishes exposure, but the exact
-  mature topology or GPI processing state is still predicted rather than
-  experimentally resolved.
+- `GO:0016020 membrane`: `MODIFY` to `GO:0009897 external side of plasma
+  membrane`. The row's own UniProt SubCell source is backed by detergent
+  fractionation, parasite-surface IFAs, and Swiss-Prot's experimentally
+  supported `Extracellular side` statement. The exact mature anchor could be a
+  single C-terminal helix or a GPI lipid anchor, but both models place the
+  ectodomain outside the parasite plasma membrane.
 - `GO:0141177 symbiont-mediated evasion of recognition by host innate immune
   effector`: `NEW`, because the knockout and LRIM1/TEP1 rescue experiments
   directly place PIMMS43 in evasion of the mosquito complement-like TEP1
@@ -85,3 +111,7 @@ before productive oocyst-stage development.
 - No molecular-function term. The direct PIMMS43 ligand or activity remains
   unknown, and the anti-PIMMS43 transmission-blocking data only show that the
   extracellular domain is accessible and important for infection.
+- No separate biological-process term for oocyst maturation, sporozoite
+  development or infectivity. Complement silencing and hemocoel injection show a
+  later requirement after ookinete immune evasion, but the mechanism is still
+  unknown and could be downstream of the same surface-sheath defect.
