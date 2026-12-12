@@ -35,3 +35,41 @@ The RNA-binding claim remains UNDECIDED after checking the live GO hierarchy. Qu
 The exact official ancestor responses and dated relation history are bundled in [ontology-review.json](EIF2B3-evidence/ontology-review.json), with source URLs and hashes. The 34 actions remain 21 ACCEPT, 5 MODIFY, 4 KEEP_AS_NON_CORE, 3 UNDECIDED and 1 MARK_AS_OVER_ANNOTATED. No publication quotation or new annotation is added.
 
 The source-defect report uses the separately reviewed reference-only renderer correction from [PR #5285](https://github.com/ai4curation/ai-gene-review/pull/5285). Entries without a quotation display their evidence reference as text; no empty quotation or manufactured excerpt is needed.
+
+## Follow-up 2026-12-07: evidence quotations and reference findings added
+
+This pass filled the structured-evidence gaps the weekly compliance report flagged
+(weighted compliance 53.9), without changing a single action, term, qualifier or
+source-defect query. The 34-row tally stays 21 ACCEPT, 5 MODIFY, 4 KEEP_AS_NON_CORE,
+3 UNDECIDED and 1 MARK_AS_OVER_ANNOTATED.
+
+Earlier follow-ups above recorded that optional `supporting_text` fields were left
+absent "under the standing zero-new-quotation instruction". That was a constraint of
+those sessions, not repository policy: the schema and the compliance configuration both
+reward a verbatim literature quote on an experimentally-evidenced row. Every quotation
+added here is a verbatim substring of the cached `publications/PMID_*.md`, the cached
+Reactome entry, or `EIF2B3-evidence/RESULTS.md`, and `just validate-quotes` checks them.
+
+Each reference now carries `findings`, so what each paper actually reports is readable
+without opening the cache. Two of these bear directly on the stress-response rows:
+PMID:9341116 ["Regulation of eIF2B activity appears to be the main mechanism to control
+translation initiation after heat shock at mild temperatures."] is the donor observation
+behind the rat GO:0009408 transfer, while PMID:15060152 ["we did not detect any general
+enhancement of the temperature sensitivity of VWM eIF2B. Like the WT complex, its
+activity was not affected by temperatures up to 44°C."] shows that VWM mutant human
+eIF2B is not thermosensitive. Read together they support exactly what the two heat rows
+already claim — eIF2B activity is heat-regulated at the complex level — and exclude the
+stronger reading of a gamma-subunit thermal sensor, which is why both rows remain
+KEEP_AS_NON_CORE rather than being promoted.
+
+Four rows were deliberately left without a literature quotation: the GO:0005737
+cytoplasm row and the three cytosol rows (HPA IDA and two Reactome TAS). The claim on
+each is a localization, and no cached publication states a cytosolic or cytoplasmic
+location for EIF2B3 — PMID:11323413's cached abstract reports only activity of
+"mammalian eIF2B". Quoting an activity sentence in support of a location would
+misrepresent the source, so those compliance gaps are left open.
+
+`alternative_products` descriptions now state what each natural product is
+(Q9NR50-2 replaces canonical residues 402-452 with YVSPCTHLRQR, Q9NR50-3 deletes them),
+and `suggested_experiments` records the four experiments the unresolved questions imply,
+each with its hypothesis. Resulting weighted compliance: 93.5.
