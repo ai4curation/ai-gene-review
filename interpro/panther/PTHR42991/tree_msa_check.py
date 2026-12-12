@@ -71,6 +71,14 @@ def uniprot_text(acc: str) -> str:
     return r.text
 
 
+def uniprot_sequence_or_none(acc: str) -> str | None:
+    """Current UniProt sequence of ``acc``, or None when the entry is no longer served."""
+    r = requests.get(f"{UNIPROT}{acc}.txt", timeout=120)
+    if r.status_code != 200 or "\nSQ   " not in r.text:
+        return None
+    return record_sequence(r.text)
+
+
 def record_sequence(text: str) -> str:
     """Sequence from a UniProt flat file.
 
@@ -157,6 +165,10 @@ class Tree:
         """UniProt accession of a leaf."""
         return next(t.split("=", 1)[1] for t in self.nodes[leaf]["node_name"].split("|") if t.startswith("UniProtKB="))
 
+    def gene_id(self, leaf: str) -> str:
+        """The source-database gene identifier PANTHER records for a leaf (e.g. a locus tag)."""
+        return self.nodes[leaf]["node_name"].split("|")[1].split("=", 1)[1]
+
     def org(self, leaf: str) -> str:
         """PANTHER organism mnemonic of a leaf."""
         return self.nodes[leaf]["node_name"].split("|")[0]
@@ -183,7 +195,7 @@ def pairwise_map(a: str, b: str) -> dict[int, int]:
     out: dict[int, int] = {}
     for (rs, re_), (qs, _qe) in zip(*aln.aligned):
         for i in range(re_ - rs):
-            out[rs + i + 1] = qs + i + 1
+            out[int(rs) + i + 1] = int(qs) + i + 1
     return out
 
 
@@ -248,7 +260,7 @@ def main() -> None:
         below = tree.leaves(node)
         out.append(f"{evidence} {node} {term} negated={row[5]} seeds={seeds}: {tree.describe(node)}")
         out.append("  path from root: " + " > ".join(
-            f"{p}[{tree.nodes[p].get('event_type', '')}:{tree.nodes[p].get('species', '') or '-'}]" for p in tree.path(node)))
+            f"{p}[{tree.nodes[p].get('event_type', '')}:{tree.nodes[p].get('species', '') or '-'}:leaves={len(tree.leaves(p))}]" for p in tree.path(node)))
         out.append("  leaf organisms: " + ", ".join(f"{k}={v}" for k, v in sorted(Counter(tree.org(x) for x in below).items())))
         dups = [p for p in tree.nodes if node in tree.path(p) and tree.nodes[p].get("event_type") == "DUPLICATION"]
         out.append(f"  duplication nodes at or below: {len(dups)}")
@@ -287,21 +299,45 @@ def main() -> None:
         f"anchor is not a tree leaf; columns found through leaf {best} UniProtKB:{tree.acc(best)} "
         f"(identity to anchor {identity(anchor_seq, leaf_seq[best]):.2f}; its MSA row equals its UniProt sequence: "
         f"{leaf_seq[best] == record_sequence(uniprot_text(tree.acc(best)))})",
-        "each cell is the residue and its position in that protein's own MSA-row numbering; '-' is an alignment gap;",
-        "lower case is a PANTHER insert-state residue. clade = PAINT nodes above the leaf, else the child of the root.",
-        "leaf\torg\taccession\tlength\tclade\t" + "\t".join(f"{anchor_seq[p - 1]}{p}" for p in cols),
+        "each cell is the residue and its position in that protein's own current UniProt sequence; '-' is an",
+        "alignment gap. The column is taken from the alignment, the number from the UniProt sequence: where the",
+        "MSA row equals the UniProt sequence (numbering ROW=SEQ) the count along the row is the native position;",
+        "where it differs (MAPPED) the row residue is carried to the UniProt sequence by pairwise alignment and",
+        "shown with '?' if the mapped residue differs; NO_UNIPROT means the accession is no longer served and the",
+        "number is the position in the PANTHER row only. length is the PANTHER row length.",
+        "clade = PAINT nodes above the leaf, else the child of the root. gene = PANTHER's source gene identifier.",
+        "leaf\torg\taccession\tgene\tlength\tnumbering\tclade\t" + "\t".join(f"{anchor_seq[p - 1]}{p}" for p in cols),
     ]
     patterns: dict[str, Counter] = {}
+    numbering_counts: Counter = Counter()
     for leaf in tree.leaf_order:
         row = msa[leaf]
+        native = uniprot_sequence_or_none(tree.acc(leaf))
+        if native is None:
+            numbering, to_native = "NO_UNIPROT", None
+        elif native == leaf_seq[leaf]:
+            numbering, to_native = "ROW=SEQ", None
+        else:
+            numbering, to_native = "MAPPED", pairwise_map(leaf_seq[leaf], native)
+        numbering_counts[numbering] += 1
         cells = []
         for p, c in cols.items():
             ch = row[c]
-            cells.append("-" if ch in ".-" else f"{ch}{len(ungap(row[: c + 1]))}")
+            if ch in ".-":
+                cells.append("-")
+                continue
+            pos = len(ungap(row[: c + 1]))
+            if to_native is None:
+                cells.append(f"{ch}{pos}")
+            elif native is not None and pos in to_native and native[to_native[pos] - 1] == ch.upper():
+                cells.append(f"{ch}{to_native[pos]}")
+            else:
+                cells.append(f"{ch}?")
         path = tree.path(leaf)
         clade = ",".join(x for x in paint_nodes if x in path) or (path[1] if len(path) > 1 else path[0])
-        out.append(f"{leaf}\t{tree.org(leaf)}\t{tree.acc(leaf)}\t{len(leaf_seq[leaf])}\t{clade}\t" + "\t".join(cells))
+        out.append(f"{leaf}\t{tree.org(leaf)}\t{tree.acc(leaf)}\t{tree.gene_id(leaf)}\t{len(leaf_seq[leaf])}\t{numbering}\t{clade}\t" + "\t".join(cells))
         patterns.setdefault(clade, Counter())["".join(x[0].upper() for x in cells)] += 1
+    out.append("numbering check over all leaves: " + ", ".join(f"{k}={v}" for k, v in sorted(numbering_counts.items())))
     out.append("residue patterns per clade (one letter per position above, in order; count of leaves):")
     for clade, counter in patterns.items():
         out.append(f"  {clade}: " + ", ".join(f"{k} x{v}" for k, v in counter.most_common()))
@@ -358,13 +394,15 @@ def main() -> None:
                    f"leaves below the node with an experimental row for the term: {', '.join(exp_below) or 'none'}")
         grafts = Counter()
         for r in rows:
-            if r["goId"] == term and r["reference"] == TREEGRAFTER_REF:
+            if r["goId"] == term and r["goEvidence"] == "IEA":
                 for w in with_from(r):
                     if w.startswith("PANTHER:PTN"):
                         g = w.split(":")[1]
                         inside = "below the IBD node" if g in tree.nodes and node in tree.path(g) else "NOT below the IBD node"
-                        grafts[f"{r['geneProductId'].split(':')[1]} grafted at {g} ({inside})"] += 1
-        out.append(f"  TreeGrafter ({TREEGRAFTER_REF}) rows for {term}: {len(grafts)}")
+                        grafts[f"{r['geneProductId'].split(':')[1]} grafted at {g} ({inside}) {r['reference']}"] += 1
+        n_in = sum("(below the IBD node)" in k for k in grafts)
+        out.append(f"  electronic rows for {term} that name a PANTHER graft node ({TREEGRAFTER_REF} TreeGrafter, or a combined "
+                   f"GO_REF:0000120 row): {len(grafts)}; graft point below the IBD node {n_in}, not below it {len(grafts) - n_in}")
         out += [f"    {k}" for k in sorted(grafts)]
     review = HERE / f"{FAMILY}-review.yaml"
     pmids = sorted(set(re.findall(r"^- id: PMID:(\d+)$", review.read_text(), flags=re.M)), key=int) if review.exists() else []
