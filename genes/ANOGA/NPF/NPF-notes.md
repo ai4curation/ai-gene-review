@@ -25,6 +25,15 @@ support the source annotations, but the mosquito literature currently supports
 the conserved secreted ligand/receptor signaling activity rather than those
 specific behavioral outputs.
 
+The Aedes aegypti NPF entry Q8MP00 is another mosquito NPF source in the
+UniProt by-similarity comment, but it currently carries only an
+extracellular-region GO annotation and therefore does not support the three
+Drosophila-derived A. gambiae behavioral rows. Aedes NPF and A. gambiae NPF
+both support the conserved mosquito secreted-peptide and receptor-ligand
+biology, but the behavioral process source is Drosophila NPF; these mosquito
+records do not show the Drosophila larval substrate-burrowing or
+cooperative-burrowing phenotypes in aquatic mosquito larvae.
+
 The Q7Q7R8 UniProt entry has no PANTHER family cross-reference. `just
 paint-losses ANOGA NPF` therefore reported no PAINT lineage to inspect for this
 gene.
