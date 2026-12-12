@@ -4,7 +4,7 @@
 
 CLAMP (A0A509AE98; PBANKA_0514200) is a reviewed, apicomplexan-specific P. berghei microneme protein characterized directly by Loubens et al. 2023. The endogenous DiCre/3xFlag study localizes CLAMP to sporozoite micronemes and the apical tip, finds TRAP in CLAMP-Flag immunoprecipitates, shows partial CLAMP/TRAP colocalization in micronemes by U-ExM, and shows that clamp-deleted haemolymph sporozoites shed little TRAP after stimulated microneme secretion.
 
-The protein has no solved molecular function. The paper's own model is explicitly unresolved between TRAP trafficking, microneme secretion, and TRAP surface processing, so this review keeps the existing membrane and microneme cellular-component rows and records the TRAP/gliding role in `description`, `core_functions`, and a molecular-function knowledge gap rather than adding a new GO molecular-function or biological-process row.
+The protein has no solved molecular function. The paper's own model is explicitly unresolved between TRAP trafficking, microneme secretion, and TRAP surface processing, so this review modifies the existing membrane row to the supported `GO:0030659 cytoplasmic vesicle membrane` parent, keeps the microneme row, and uses a regulatory cell-motility process term rather than assigning CLAMP directly to adhesin-mediated gliding.
 
 ## PANTHER and IBA
 
@@ -12,6 +12,6 @@ The cached Swiss-Prot CLAMP entry has no `DR   PANTHER` cross-reference, and `ju
 
 ## Manual GO decisions
 
-- Accept `GO:0016020 membrane` from UniProtKB-SubCell. UniProt predicts four transmembrane helices and describes CLAMP as a multi-pass membrane protein; the P. berghei Flag localization places it in micronemes, but GO does not have a microneme membrane term.
+- Modify `GO:0016020 membrane` from UniProtKB-SubCell to `GO:0030659 cytoplasmic vesicle membrane`. UniProt predicts four transmembrane helices and places CLAMP in a cytoplasmic vesicle / secretory vesicle / microneme compartment; the P. berghei Flag localization places it in micronemes, but GO does not have a microneme membrane term.
 - Accept `GO:0020009 microneme` from UniProtKB-SubCell. Loubens et al. directly localized CLAMP-Flag to puncta consistent with micronemes and observed partial colocalization of CLAMP and TRAP in a subset of micronemes.
-- Do not add `GO:0071980 cell surface adhesin-mediated gliding motility`. CLAMP is clearly required for TRAP shedding and gliding, but its direct molecular role is not resolved, and the evidence is compatible with a trafficking, exocytosis or surface-cleavage regulator upstream of the TRAP-bearing cell surface.
+- Add `GO:2000147 positive regulation of cell motility`. Conditional clamp deletion almost abolishes circular sporozoite gliding and strongly reduces TRAP shedding, supporting a regulatory motility process. `GO:0071980 cell surface adhesin-mediated gliding motility` is not added directly because CLAMP appears to act on TRAP handling upstream of the TRAP-bearing cell surface.
