@@ -83,7 +83,7 @@ Each arrow below was checked in actual ContentService records, including referen
 | RAC2 exchange / cytosol | [9014296](https://reactome.org/content/detail/R-HSA-9014296) → catalystActivity 9014402 → physicalEntity CandidateSet 9014398 → **hasMember** 200938 → referenceEntity 89244, Q92608, human 1–1830, GO:0005829 |
 | Cytosol in Nef reaction | [200952](https://reactome.org/content/detail/R-HSA-200952) → input 200938; output 200937 has the exact DOCK2 component |
 | Cytosol in RHOG context | [9014449](https://reactome.org/content/detail/R-HSA-9014449) → input set 9014451 → hasMember 200938 |
-| Broad RHO-cycle refinement | [9012999](https://reactome.org/content/detail/R-HSA-9012999) → RAC2 cycle 9013404 → 9014296 |
+| Broad RHO-cycle source | [9012999](https://reactome.org/content/detail/R-HSA-9012999) → RAC2 cycle 9013404 → 9014296 |
 | Specific-granule lumen | [6798749](https://reactome.org/content/detail/R-HSA-6798749) → input set 6799354 → member 6799558, human Q92608 1–1830, GO:0035580 |
 | Extracellular output | 6798749 → output set 6806312 → member 6806310, human Q92608 1–1830, GO:0005576 |
 
@@ -97,7 +97,7 @@ PANTHER family PTHR45653 has target leaf PTN002511203. Its ancestor path include
 
 Human DOCK4 Q8N1I0/PMID:16464467 provides small-GTPase-binding descendant evidence. Zebrafish Dock1 A8E1V6 and Dock5 A8E1V7/PMID:17670792 and fly myoblast city supply myoblast-fusion grounding. Mouse Dock1 Q8BUR4/PMID:15728191 supplies migration context. These are not relabeled as direct human DOCK2 experiments. DOCK2 self-inclusion in exchange IBD evidence is legitimate experimental grounding, not circularity.
 
-IPR026791 and IPR026799 map DOCK/DHR2 exchange and signaling functions. The latter also maps GO:0005096, whose current definition requires increased GTP hydrolysis. That electronic mapping contradicts the target's established exchange mechanism and is removed; the mouse experimental source is not rejected because full text was inaccessible. The specific RAC-regulation refinement is biological and uses a typed path that includes regulatory relations, not an asserted is_a-only descendant chain. Cytoplasm-to-cytosol refinement preserves the original source's broad resolution and the independent target-specific basis.
+IPR026791 and IPR026799 map DOCK/DHR2 exchange and signaling functions. The latter also maps GO:0005096, whose current definition requires increased GTP hydrolysis. That electronic mapping contradicts the target's established exchange mechanism and is removed; the mouse experimental source is not rejected because full text was inaccessible. The family-level small-GTPase BP rows are dropped rather than refined to another Rac bucket; target-specific actin and migration rows preserve the concrete outputs. Cytoplasm-to-cytosol refinement preserves the original source's broad resolution and the independent target-specific basis.
 
 ## Mouse uptake study and addendum
 
