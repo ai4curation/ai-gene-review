@@ -60,7 +60,7 @@ rerecord-cassettes:
 	uv run pytest -m integration --vcr-record=all -x -v
 
 doctest:
-  uv run pytest  --doctest-modules src packages/aigr-benchmark/src
+  uv run pytest  --doctest-modules src packages/aigr-benchmark/src projects/INTERPRO/extract_suspect_interpro_mappings.py
 
 mypy:
   uv run mypy src tests packages/aigr-benchmark/src packages/aigr-benchmark/tests --exclude "src/ai_gene_review/(datamodel|tools|export)/" --exclude "packages/aigr-benchmark/src/aigr_benchmark/datamodel/"
@@ -95,6 +95,10 @@ enzyme-fingerprint-check ACC *ARGS:
 # cache online first (then review, `just lint-caches` and commit cache/).
 ontology-cache-coverage *args:
 	uv run python -m ai_gene_review.tools.ontology_cache_coverage {{args}}
+
+# Recheck terms in an empty staging cache; --apply requires a successful offline replay.
+refresh-ontology-cache *args:
+	uv run python -m ai_gene_review.tools.ontology_cache_refresh {{args}}
 
 # Exercise the DISMECH_METABOLIC_ALIGNMENT page generator's refusals: each case breaks one
 # thing in a copy of the committed reports and checks the generator refuses with the message

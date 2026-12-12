@@ -47,3 +47,8 @@ Source: `file:ARATH/PAL1/PAL1-deep-research-falcon.md` (Edison Scientific Litera
 - Transcriptional regulation (new context, not annotated): ERF114 directly binds the PAL1 promoter and activates expression during elicitor/pathogen defense ("ERF114 positively modulates elicitor-induced lignin and SA accumulation, likely via PAL1 activation"); WHY1 represses PAL1 indirectly via MYB15. These are regulators OF PAL1, not PAL1 functions, so they do not generate new PAL1 GO annotations.
 
 No UNDECIDED annotations existed; none required resolution. No new GO term could be added with a GOA/UniProt-verifiable ID beyond those already present (regulatory/defense relationships are upstream-of-PAL1 and not appropriate as PAL1 MF/BP additions). `proposed_new_terms` therefore remains empty. status kept DRAFT.
+
+## 2026-12-04: re-review of REMOVE actions
+
+- GO:0046244 salicylic acid catabolic process (IMP, PMID:20566705) is now MODIFY to GO:0009697 salicylic acid biosynthetic process: the mutant result is real and only its direction was mis-stated [PMID:20566705 "The quadruple mutants also accumulated substantially reduced levels of salicylic acid"].
+- GO:0046274 lignin catabolic process stays REMOVE. The cached record of PMID:20566705 is its abstract, which does not mention lignin, so the corrected term could not be tied to the row's own evidence. The full text is in PubMed Central (PMC2923909) but could not be retrieved for this review; once it is read, the row can probably be redirected to lignin biosynthetic process.

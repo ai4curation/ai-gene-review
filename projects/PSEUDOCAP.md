@@ -4,7 +4,7 @@ collections: [HOMOLOGY_PROPAGATION]
 maturity: IN_PROGRESS
 tags: [BIOLOGY_DOMAIN, PIPELINE]
 species: [PSEAE]
-genes: [aer, aguB, alg8, algA, algB, algC, algU, algZ, alr, ampD, ampDh2, ampDh3, ampG, ampR, arcA, arcB, arcC, arcD, argA, arr, aruC, aruG, aruH, astA, astB, atsA, atuR, azoR1, azoR2, azoR3, azu, betT1, bfd, bifA, braC, braD, braF, braG, brlR, cbrA, ccmC, ccmF, ccoN1, ccoN2, ccoO1, ccoO2, ccoP1, ccoP2, ccoQ1, ccoQ2, ccpA, cdhR, cheZ, cif, cifR, copR, ctpH, ctpL, ctpM, cueR, cupA3, cyaA, cyaB, cysB, cysH, dadA1, dadA2, dadX, dctP, dctQ, dgcB, dgcP, dksA, dsbB1, dsbB2, dsdA, eddB, eraR, estA, exsA, fabA, fabB, fabD, fabV, fadD1, fdnG, fdnH, fdnI, femA, femI, fimU, fiuA, fleN, fleQ, fleS, fliC, fliD, folP, foxA, foxI, foxR, fpr, fpvI, fpvR, fur, galU, gbcB, gbdR, gbuA, glmM, glmR, gltA, gmd, gntR, hasR, hemB, hfq, hom, hutF, hutH, hutI, hutU, infB, katA, kynB, lap, lasB, lasI, lhpL, ligD, liuA, liuB, liuC, liuD, liuE, lolA, lolD, lpxA, lpxC, lpxL, lysA, mcpB, mexA, mexT, mexX, mexZ, mgtE, migA, mltB1, motA, motB, motC, msrA, mucA, mucB, mucD, mucR, nalC, nalD, nbdA, ndk, nfxB, nirJ, nmoA, np20, nrdA, nrdJa, nuh, ohrR, opdP, opmQ, oprB, oprD, oprE, oprG, PA0011, PA0148, PA0149, PA0305, PA0317, PA0471, PA0472, PA0692, PA0845, PA0847, PA0906, PA0920, PA0938, PA0949, PA1014, PA1024, PA1054, PA1055, PA1056, PA1057, PA1058, PA1059, PA1107, PA1204, PA1242, PA1257, PA1268, PA1340, PA1341, PA1342, PA1486, PA1566, PA1611, PA1810, PA1811, PA2050, PA2057, PA2070, PA2077, PA2078, PA2089, PA2093, PA2126, PA2127, PA2133, PA2200, PA2280, PA2403, PA2412, PA2580, PA2590, PA2634, PA2870, PA2986, PA2988, PA3047, PA3170, PA3177, PA3271, PA3343, PA3345, PA3677, PA3678, PA3697, PA3760, PA3761, PA3825, PA3859, PA3891, PA3933, PA3992, PA4079, PA4088, PA4156, PA4178, PA4218, PA4332, PA4379, PA4400, PA4503, PA4504, PA4505, PA4506, PA4521, PA4596, PA4624, PA4675, PA4843, PA4896, PA4910, PA4912, PA4921, PA4975, PA5017, PA5082, PA5085, PA5089, PA5134, PA5190, PA5208, PA5291, PA5359, PA5376, PA5377, PA5384, PA5455, PA5456, PA5458, PA5484, PA5498, PA5504, PA5542, parC, parE, parR, parS, pchA, pchB, pctA, pctB, pctC, pelA, pfeA, pfeE, pfeS, phnA, phnB, phr, phuR, phzC1, phzM, phzS, pilA, pilB, pilD, pilM, pilN, pilT, pilU, pirA, plcH, pldA, pmpM, pmrB, ppkA, pppA, pprA, ppx, pqsA, pqsC, pqsH, prc, prpC, pscC, pslC, psrA, ptrB, ptxR, ptxS, putA, putP, pvdD, pvdE, pvdH, pvdJ, pvdL, pvdQ, pvdR, pvdS, pvdT, pyrE, Q9HTB8, quiP, recG, relA, rhdA, rmlC, rocA1, rocR, rpoS, rppH, sigX, sltB1, speA, speC, speE2, speH, spuA, spuB, spuD, spuE, spuI, sucC, sucD, tatA, tatB, tatC, tesA, tgpA, thiI, thrB, tpbA, tpbB, tpx, trpA, trpC, trpE, trpG, trpI, tse6, tsi6, vgrG1a, vgrG1b, vgrG1c, vreI, waaC, waaF, waaL, wapR, wbpA, wbpD, wbpE, wbpI, wbpL, wbpW, wbpX, wbpY, wspR, wzx, wzz, xcpQ, xcpR, xcpS, xcpT, xcpU, xcpV, xcpW, xcpX, znuC]
+genes: [aer, aguB, alg8, algA, algB, algC, algU, algZ, alr, ampD, ampDh2, ampDh3, ampG, ampR, arcA, arcB, arcC, arcD, argA, arr, aruC, aruG, aruH, astA, astB, atsA, atuR, azoR1, azoR2, azoR3, azu, betT1, bfd, bifA, braC, braD, braF, braG, brlR, cbrA, ccmC, ccmF, ccoN1, ccoN2, ccoO1, ccoO2, ccoP1, ccoP2, ccoQ1, ccoQ2, ccpA, cdhR, cheZ, cif, cifR, copR, ctpH, ctpL, ctpM, cueR, cupA3, cyaA, cyaB, cysB, cysH, dadA1, dadA2, dadX, dctP, dctQ, dgcB, dgcP, dksA, dsbB1, dsbB2, dsdA, eddB, eraR, estA, exsA, fabA, fabB, fabD, fabV, fadD1, fdnG, fdnH, fdnI, femA, femI, fimU, fiuA, fleN, fleQ, fleS, fliC, fliD, folP, foxA, foxI, foxR, fpr, fpvI, fpvR, fur, galU, gbcB, gbdR, gbuA, glmM, glmR, gltA, gmd, gntR, hasR, hemB, hfq, hom, hutF, hutH, hutI, hutU, infB, katA, kynB, lap, lasB, lasI, lhpL, ligD, liuA, liuB, liuC, liuD, liuE, lolA, lolD, lpxA, lpxC, lpxL, lysA, mcpB, mexA, mexT, mexX, mexZ, mgtE, migA, mltB1, motA, motB, motC, msrA, mucA, mucB, mucD, mucR, nalC, nalD, nbdA, ndk, nfxB, nirJ, nmoA, np20, nrdA, nrdJa, nuh, ohrR, opdP, opmQ, oprB, oprD, oprE, oprG, PA0011, PA0148, PA0149, PA0305, PA0317, PA0471, PA0472, PA0681, PA0685, PA0692, PA0845, PA0847, PA0906, PA0920, PA0938, PA0949, PA1014, PA1024, PA1054, PA1055, PA1056, PA1057, PA1058, PA1059, PA1107, PA1204, PA1242, PA1257, PA1268, PA1340, PA1341, PA1342, PA1486, PA1566, PA1611, PA1810, PA1811, PA2050, PA2057, PA2070, PA2077, PA2078, PA2089, PA2093, PA2126, PA2127, PA2133, PA2200, PA2280, PA2403, PA2412, PA2580, PA2590, PA2634, PA2870, PA2986, PA2988, PA3047, PA3170, PA3177, PA3271, PA3343, PA3345, PA3677, PA3678, PA3697, PA3760, PA3761, PA3825, PA3859, PA3891, PA3933, PA3992, PA4079, PA4088, PA4156, PA4178, PA4218, PA4332, PA4379, PA4400, PA4503, PA4504, PA4505, PA4506, PA4521, PA4596, PA4624, PA4675, PA4843, PA4896, PA4910, PA4912, PA4921, PA4975, PA5017, PA5082, PA5085, PA5089, PA5134, PA5190, PA5208, PA5291, PA5359, PA5376, PA5377, PA5384, PA5455, PA5456, PA5458, PA5484, PA5498, PA5504, PA5542, parC, parE, parR, parS, pchA, pchB, pctA, pctB, pctC, pelA, pfeA, pfeE, pfeS, phnA, phnB, phr, phuR, phzC1, phzM, phzS, pilA, pilB, pilD, pilM, pilN, pilT, pilU, pirA, plcH, pldA, pmpM, pmrB, ppkA, pppA, pprA, ppx, pqsA, pqsC, pqsH, prc, prpC, pscC, pslC, psrA, ptrB, ptxR, ptxS, putA, putP, pvdD, pvdE, pvdH, pvdJ, pvdL, pvdQ, pvdR, pvdS, pvdT, pyrE, Q9HTB8, quiP, recG, relA, rhdA, rmlC, rocA1, rocR, rpoS, rppH, sigX, sltB1, speA, speC, speE2, speH, spuA, spuB, spuD, spuE, spuI, sucC, sucD, tatA, tatB, tatC, tesA, tgpA, thiI, thrB, tpbA, tpbB, tpx, trpA, trpC, trpE, trpG, trpI, tse6, tsi6, vgrG1a, vgrG1b, vgrG1c, vreI, waaC, waaF, waaL, wapR, wbpA, wbpD, wbpE, wbpI, wbpL, wbpW, wbpX, wbpY, wspR, wzx, wzz, xcpQ, xcpR, xcpS, xcpT, xcpU, xcpV, xcpW, xcpX, xqhA, znuC]
 autolink_exclude: [III, PTS, katA, fruB, ptsP, ampD, caiX, dgcA, argJ]
 manifest:
   artifacts:
@@ -41,13 +41,13 @@ nor their defects are in these figures. The 113 and 74 are part of the 308 and
 below), written up in [`PSEUDOCAP/defects/`](PSEUDOCAP/defects/PSEUDOCAP.md).
 
 Tier 2, the 289 proteins whose node terms have other seeds as well, is now
-reviewed too: 286 of 289 genes, 342 seedings and 43,061 leaf IBAs. There most
-seeds hold and most nodes stand on their other seeds, but the reviews still
-record 156 PseudoCAP defects and 41 for PAINT, including eleven seed rows that
-describe a different gene or organism and a pair of choline transporters whose
-annotations are swapped. Across all PAO1 reviews the reports now hold 308
-PseudoCAP, 120 PAINT/GO Central, 30 UniProt, 9 InterPro, 2 GOA at EBI and 1
-CACAO -- 470 in all, counted 2026-11-27 from
+reviewed too, and complete as of 2026-11-29: 289 of 289 genes, 342 seedings and
+43,061 leaf IBAs. There most seeds hold and most nodes stand on their other
+seeds, but the reviews still record 156 PseudoCAP defects and 41 for PAINT,
+including eleven seed rows that describe a different gene or organism and a pair
+of choline transporters whose annotations are swapped. Across all PAO1 reviews
+the reports now hold 308 PseudoCAP, 120 PAINT/GO Central, 30 UniProt, 9
+InterPro, 2 GOA at EBI and 1 CACAO -- 470 in all, counted 2026-11-27 from
 [`export_pseae_defects.py`](PSEUDOCAP/export_pseae_defects.py).
 
 ## Why start with IBA seeds
@@ -602,18 +602,35 @@ rpoS's RNA polymerase activity).
   start sites that truncate a DNA-binding domain, a signal peptide, or the 18
   residues an active BetT1 needs.
 
-### Not completed (tier 2)
+### The last three tier-2 genes, and the algC audit
 
-PA0681 (HxcT), PA0685 (HxcQ) and xqhA are fetched but unreviewed: the agent's
-draft was stopped by a safety classifier. xcpT and xcpU were in that list and are
-now reviewed, which also retires the claim that the analysis exists in no review
-file: the tier-1 Xcp pattern it found is recorded as a `WRONG_EVIDENCE_CODE`
-defect on `GO:0015628` in each, `ECO:0000314` to `ECO:0000304` at `CONFIRMED` --
-the 1998 review PMID:9818381 cited as IDA where it supports only TAS. Both judged
-their nodes sound.
-The algC audit in the same batch also went unwritten; it found the
-PMID:22513190 IMP seed to be an indirect phenotype, since that paper measures
-polysaccharide output and never assays phosphomannomutase.
+This section listed PA0681 (HxcT), PA0685 (HxcQ) and xqhA as fetched but
+unreviewed, their draft having been stopped by a safety classifier. All three now
+have review files, so tier 2 is complete at 289 of 289 and no `genes/PSEAE` folder
+is review-less. They add no PseudoCAP or PAINT defect; xqhA's one defect is a
+`WRONG_TERM` against InterPro, at `SUSPECTED`.
+
+xcpT and xcpU were in that list earlier and are also reviewed, which retired the
+claim that the analysis existed in no review file: the tier-1 Xcp pattern it found
+is recorded as a `WRONG_EVIDENCE_CODE` defect on `GO:0015628` in each,
+`ECO:0000314` to `ECO:0000304` at `CONFIRMED` -- the 1998 review PMID:9818381
+cited as IDA where it supports only TAS. Both judged their nodes sound.
+
+The algC audit in the same batch was recorded as unwritten, having found the
+PMID:22513190 IMP seed to be an indirect phenotype because that paper measures
+polysaccharide output and never assays phosphomannomutase. The merged algC review
+does engage that reference -- it is cited nine times -- and defers to the curator
+on the phosphomannomutase row, filing no defect. Deferring is right on the claim:
+AlgC's phosphomannomutase activity is directly assayed on the purified enzyme in
+PMID:8050998 (Km for mannose 1-phosphate 17 uM, kcat 1350 min-1, Mg2+ required for
+maximal activity), so the row's assertion holds whatever that one paper measured.
+What the audit raised is the narrower question of whether PMID:22513190 supports an
+IMP code for that term, and the review does not leave that untouched: its `reason`
+makes the audit's own observation, that "the paper does not itself assay enzyme
+activity, so the IMP is weaker than the IDA evidence", and then defers rather than
+filing a `WRONG_EVIDENCE_CODE`. So this is a reasoned deferral, not a gap -- the
+code question is recorded as not worth a defect, without a verdict on the code
+itself, and it is about the code rather than the activity.
 
 
 ## Tier 3: experimental rows that are not seeds
@@ -656,14 +673,16 @@ which is the argument for grouping by shared claim rather than reviewing gene by
 gene.
 
 Every one of the 22 groups is now fully reviewed: each member is among the 142
-selected genes, carries a `review_folder`, and has its review on disk, so the script
-reports no incomplete group and none of the five review-less `genes/PSEAE` folders is
-a group member. They are still worth re-reading as groups, because a shared claim
-reviewed gene by gene is where parallel batches drifted apart in tier 2. The widest spans are
-`GO:0004129` across the eight cbb3 subunits and `GO:0015385` from PMID:16030218
-across PA1054-PA1059; `GO:0016987` from PMID:18086184 reaches five genes, and
-`GO:0015562` on opmQ/pvdR/pvdT is only three but carries three separate
-references for the same term.
+selected genes, carries a `review_folder`, and has its review on disk, so the
+script reports no incomplete group. The clause that used to stand here, that
+none of the five review-less `genes/PSEAE` folders was a group member, is now
+moot: every one of the 520 `genes/PSEAE` folders carries a review (checked
+2026-11-29 against `main`). They are still worth re-reading as groups, because a
+shared claim reviewed gene by gene is where parallel batches drifted apart in
+tier 2. The widest spans are `GO:0004129` across the eight cbb3 subunits and
+`GO:0015385` from PMID:16030218 across PA1054-PA1059; `GO:0016987` from
+PMID:18086184 reaches five genes, and `GO:0015562` on opmQ/pvdR/pvdT is only
+three but carries three separate references for the same term.
 
 The `GO:0016987` group is now reviewed and is the sharpest vindication of reading
 shared claims as groups, because an earlier version of this page described it as
@@ -896,8 +915,8 @@ is the line the `involved_in` rule draws, so that row is marked over-annotated.
 3. Send the PseudoCAP and PAINT reports upstream, starting with the 21
    withdraw-or-repoint cases. The PAINT report now names a target node for each
    relocatable IBD (see "Checked against the tree").
-4. ~~Tier 2 (289 proteins that share each node with other seeds).~~ Done for
-   286; PA0681, PA0685 and xqhA still need review files.
+4. ~~Tier 2 (289 proteins that share each node with other seeds).~~ Done for all
+   289: PA0681, PA0685 and xqhA have review files as of 2026-11-29.
 5. Reconcile tier-2 inconsistencies between parallel batches: MODIFY versus
    TOO_GENERAL for the same general term (rpoS against algU/pvdS; wbpE against
    wbpD/wbpY; nrdA against nrdJa), whether an IDA code resting on a mutant

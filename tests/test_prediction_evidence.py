@@ -165,3 +165,93 @@ def test_doi_reference_is_resolved_whatever_the_prefix_case(
     assert not any("Unsupported source" in issue.message for issue in report.issues)
     assert report.metadata["verified_titles"] == (1 if title_ok else 0)
 
+
+
+# A UniProt flat file wraps a CC paragraph across lines, each line reopened with the
+# two-letter line code. Layout copied from CADM1's real record, where an evidence tag
+# straddles the wrap.
+UNIPROT_FLAT = (
+    "ID   CADM1_HORSE             Reviewed;         442 AA.\n"
+    "CC   -!- SUBCELLULAR LOCATION: Cell membrane {ECO:0000269|PubMed:11279526,\n"
+    "CC       ECO:0000269|PubMed:22438059}; Single-pass type I membrane protein\n"
+    "CC       {ECO:0000255}.\n"
+)
+
+#: The span as the record reads it, with the line codes gone: one contiguous quote.
+WRAPPED_SPAN = (
+    "SUBCELLULAR LOCATION: Cell membrane "
+    "{ECO:0000269|PubMed:11279526, ECO:0000269|PubMed:22438059};"
+)
+
+
+def test_wrapped_span_needs_the_uniprot_rendering() -> None:
+    """A quote crossing a CC wrap matches only once the line codes are removed.
+
+    Against the raw text the collapsed source reads ``...11279526, CC ECO:...``,
+    so the span is absent; the de-prefixed rendering is the record's own prose.
+    """
+    assert not local_quote_matches(WRAPPED_SPAN, UNIPROT_FLAT)
+    assert local_quote_matches(WRAPPED_SPAN, UNIPROT_FLAT, Path("X-uniprot.txt"))
+
+
+def test_uniprot_rendering_recognised_by_content_not_only_by_name() -> None:
+    """``ID   `` marks a flat file whose name does not end in ``-uniprot.txt``."""
+    assert local_quote_matches(WRAPPED_SPAN, UNIPROT_FLAT, Path("P12345.dat"))
+
+
+def test_non_uniprot_source_keeps_the_raw_rendering_only() -> None:
+    """The relaxation is scoped to flat files: other sources gain no renderings.
+
+    The obstacle has to be a line code, not a newline: whitespace collapse joins
+    wrapped lines in every rendering, so only code removal distinguishes them.
+    """
+    prose = "CC   Cell membrane {ECO:0000269|PubMed:11279526,\nCC       more text\n"
+    span = "Cell membrane {ECO:0000269|PubMed:11279526, more text"
+    assert not local_quote_matches(span, prose, Path("notes.md"))
+    assert local_quote_matches(span, prose, Path("X-uniprot.txt"))
+
+
+def test_renderings_do_not_admit_text_absent_from_the_source() -> None:
+    """Extra renderings must not turn a fabricated span into a match."""
+    assert not local_quote_matches(
+        "Cell membrane {ECO:0000269|PubMed:99999999};",
+        UNIPROT_FLAT,
+        Path("X-uniprot.txt"),
+    )
+
+
+def test_segment_order_still_enforced_within_a_uniprot_rendering() -> None:
+    """Ordering is a property of each rendering, not only of the raw text."""
+    forwards = "Cell membrane ... Single-pass type I membrane protein"
+    backwards = "Single-pass type I membrane protein ... Cell membrane"
+    assert local_quote_matches(forwards, UNIPROT_FLAT, Path("X-uniprot.txt"))
+    assert not local_quote_matches(backwards, UNIPROT_FLAT, Path("X-uniprot.txt"))
+
+
+def test_explicit_ellipsis_across_a_wrap_still_matches() -> None:
+    """The ``...`` form stays valid: corpus quotes already use it for this case."""
+    segmented = (
+        "SUBCELLULAR LOCATION: Cell membrane {ECO:0000269|PubMed:11279526, "
+        "... ECO:0000269|PubMed:22438059};"
+    )
+    assert local_quote_matches(segmented, UNIPROT_FLAT, Path("X-uniprot.txt"))
+    assert local_quote_matches(segmented, UNIPROT_FLAT)
+
+
+def test_sidecar_quoting_across_a_uniprot_wrap_validates(tmp_path: Path) -> None:
+    """End to end: the span a gene review may quote is now legal in a sidecar too."""
+    (tmp_path / "genes").mkdir()
+    (tmp_path / "genes/CADM1-uniprot.txt").write_text(UNIPROT_FLAT)
+    path = tmp_path / "review.yaml"
+    path.write_text(yaml.safe_dump({
+        "source_documents": ["genes/CADM1-uniprot.txt"],
+        "references": [{"id": "file:CADM1-uniprot.txt", "title": "Record"}],
+        "predictions": [{"review": {
+            "assessment": "UNC", "confidence_score": 1,
+            "supported_by": [{"reference_id": "file:CADM1-uniprot.txt",
+                              "supporting_text": WRAPPED_SPAN}],
+        }}],
+    }))
+    report = validate_prediction_evidence(path, tmp_path)
+    assert report.is_valid, [str(i) for i in report.issues]
+    assert report.metadata["verified_quotes"] == 1

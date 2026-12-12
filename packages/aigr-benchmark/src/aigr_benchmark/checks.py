@@ -25,10 +25,14 @@ from jsonschema.exceptions import best_match
 from jsonschema.protocols import Validator
 from jsonschema.validators import validator_for
 
+from aigr_benchmark import knowledge
+from aigr_benchmark.knowledge import ENTAILS
 from aigr_benchmark.sources import (
     DEFAULT_CACHE,
     Annotation,
+    HomologIndex,
     InformationContent,
+    Member,
     Ontology,
     uniprot_entry,
 )
@@ -77,7 +81,15 @@ def row_text(a: Annotation) -> str:
 
 @dataclass
 class Context:
-    """Everything the checks read: two releases, one ontology, IC and homologs."""
+    """Everything the checks read: two releases, one ontology, IC and homologs.
+
+    Homologs come from one of two places. With a ``homologs`` index (the
+    builder's), family members are reviewed UniProt entries in every species
+    the index read, and other species' rows come from their GO release GAFs.
+    Without one, ``subfamily`` maps each protein to its PANTHER subfamily (or
+    family), ``taxa`` to its taxon, and ``baseline`` is assumed to hold every
+    member's rows, whatever the species (the CAFA3 import does this).
+    """
 
     ontology: Ontology
     baseline: dict[str, list[Annotation]]
@@ -88,15 +100,60 @@ class Context:
     cutoff: str = ""
     excluded_terms: frozenset[str] = frozenset()
     cache: Path = DEFAULT_CACHE
-    _members: dict[str, set[str]] = field(default_factory=dict, repr=False)
+    taxa: dict[str, str] = field(default_factory=dict)
+    homologs: HomologIndex | None = None
+    _families: dict[str, list[Member]] = field(default_factory=dict, repr=False)
 
-    def members(self, protein: str) -> set[str]:
-        """Other proteins in the same PANTHER subfamily."""
-        if not self._members:
-            for member, family in self.subfamily.items():
-                self._members.setdefault(family, set()).add(member)
-        sf = self.subfamily.get(protein)
-        return (self._members.get(sf, set()) - {protein}) if sf else set()
+    def panther_of(self, protein: str) -> str | None:
+        """PANTHER subfamily (or family, when UniProt gives no subfamily) of a protein."""
+        return self.subfamily.get(protein)
+
+    def taxon_of(self, protein: str) -> str | None:
+        """Taxon of a protein, when known."""
+        if protein in self.taxa:
+            return self.taxa[protein]
+        if self.homologs:
+            panther = self.panther_of(protein)
+            family = panther.split(":")[0] if panther else ""
+            return next(
+                (m.taxon for m in self.homologs.families.get(family, []) if m.protein == protein),
+                self.homologs.taxon,
+            )
+        return None
+
+    def family_members(self, protein: str) -> list[Member]:
+        """Members of the protein's PANTHER family (the protein included) in the species read."""
+        panther = self.panther_of(protein)
+        if not panther:
+            return []
+        family = panther.split(":")[0]
+        if self.homologs:
+            return self.homologs.members(family)
+        if not self._families:
+            for member, assignment in sorted(self.subfamily.items()):
+                self._families.setdefault(assignment.split(":")[0], []).append(
+                    Member(member, self.taxa.get(member, ""), assignment)
+                )
+        return self._families.get(family, [])
+
+    def member_rows(self, member: Member) -> list[Annotation]:
+        """Baseline positive experimental rows of a family member."""
+        rows = self.baseline_rows(member.protein, experimental=True)
+        if rows or not self.homologs or member.taxon == self.homologs.taxon:
+            return rows
+        return self.homologs.rows(member)
+
+    @property
+    def homolog_taxa(self) -> frozenset[str] | None:
+        """Taxa whose homologs are read; None when the baseline covers every taxon."""
+        return self.homologs.covered if self.homologs else None
+
+    def prepare_homologs(self, proteins: list[str]) -> None:
+        """Fetch the families of these proteins (with an index; a no-op otherwise)."""
+        if self.homologs:
+            self.homologs.prepare(
+                {p.split(":")[0] for protein in proteins if (p := self.panther_of(protein))}
+            )
 
     def implies(self, annotated: str, target: str) -> bool:
         """True when an annotation to ``annotated`` entails ``target``."""
@@ -157,12 +214,19 @@ def novelty(
 def prior_prediction(
     ctx: Context, protein: str, term: str, item_id: str | None = None
 ) -> Result:
-    """Was the term (or a descendant) predicted on the protein before the cutoff?"""
-    hits = [
-        a
-        for a in ctx.baseline_rows(protein, experimental=False)
-        if ctx.implies(a.term, term)
-    ]
+    """Was the term (or a descendant) predicted on the protein before the cutoff?
+
+    The same reading as the ``predicted`` measure: EXACT or DESCENDANT in any group.
+    """
+    measure = knowledge.predicted(ctx, protein, term)
+    if measure["best"]["relation"] not in ENTAILS:
+        hits = []
+    else:
+        hits = [
+            a
+            for a in ctx.baseline_rows(protein, experimental=False)
+            if ctx.implies(a.term, term)
+        ]
     if hits:
         codes = sorted({a.evidence for a in hits})
         return result(
@@ -185,34 +249,52 @@ def prior_prediction(
 def homolog_leakage(
     ctx: Context, protein: str, term: str, item_id: str | None = None
 ) -> Result:
-    """Was the term experimentally annotated on a same-subfamily homolog before the cutoff?"""
-    hits = [
-        a
-        for member in sorted(ctx.members(protein))
-        for a in ctx.baseline_rows(member, experimental=True)
-        if ctx.implies(a.term, term)
-    ]
-    sf = ctx.subfamily.get(protein, "no PANTHER subfamily")
-    if hits:
-        homologs = sorted({a.protein for a in hits})
-        return result(
-            "homolog_leakage",
-            "WARN",
-            f"known on {len(homologs)} {sf} homolog(s) at baseline",
-            item_id,
-            term,
-            [row_text(a) for a in hits[:5]],
+    """Was the term experimentally annotated on a PANTHER family homolog before the cutoff?
+
+    The ``homolog`` measure, in any species read: WARN for a same-subfamily
+    homolog, INFO for one elsewhere in the family or when nothing could be
+    checked, PASS when members were checked and none had it.
+    """
+    measure = knowledge.homolog(ctx, protein, term)
+    where = measure.get("subfamily") or measure.get("family") or "no PANTHER family"
+    species = (
+        f"{measure['n_species_checked']} species" if "n_species_checked" in measure else "all species"
+    )
+    level = measure["level"]
+    if level in ("SUBFAMILY", "FAMILY"):
+        evidence = [
+            f"{measure['closest_homolog']} ({measure.get('closest_homolog_taxon', 'taxon unknown')}) "
+            f"{measure['closest_homolog_term']['id']}"
+        ]
+        message = (
+            f"known on {measure['n_subfamily_homologs_with_term']} {where} homolog(s) "
+            f"({measure['n_family_homologs_with_term']} in the family) at baseline, {species} checked"
         )
-    if not ctx.members(protein):
+        if level == "SUBFAMILY":
+            return result("homolog_leakage", "WARN", message, item_id, term, evidence)
         return result(
             "homolog_leakage",
             "INFO",
-            f"not checked: {sf} has no other member in this species",
+            f"known only on {measure['n_family_homologs_with_term']} {measure['family']} homolog(s) "
+            f"outside {where} at baseline, {species} checked",
+            item_id,
+            term,
+            evidence,
+        )
+    if level == "NOT_CHECKED":
+        return result(
+            "homolog_leakage",
+            "INFO",
+            f"not checked: {where} has no other reviewed member in the {species} checked",
             item_id,
             term,
         )
     return result(
-        "homolog_leakage", "PASS", f"not on {sf} homologs at baseline", item_id, term
+        "homolog_leakage",
+        "PASS",
+        f"not on {measure['n_family_members']} {measure['family']} homolog(s) at baseline, {species} checked",
+        item_id,
+        term,
     )
 
 
@@ -246,47 +328,72 @@ def near_duplicate(
 
 
 def knowledge_category(ctx: Context, protein: str, aspect: str) -> str:
-    """CAFA knowledge category at baseline, on experimental rows outside the excluded terms."""
-    aspects = {
-        a.aspect
-        for a in ctx.baseline_rows(protein, experimental=True)
-        if a.term not in ctx.excluded_terms
-    }
-    if not aspects:
-        return "NO_KNOWLEDGE"
-    return "PARTIAL_KNOWLEDGE" if aspect in aspects else "LIMITED_KNOWLEDGE"
-
-
-def difficulty(results: list[Result]) -> str:
-    """Grade a target from its prior_prediction, homolog_leakage and near_duplicate results.
-
-    >>> difficulty([{"check": "prior_prediction", "status": "WARN"}])
-    'EASY'
-    >>> difficulty([{"check": "near_duplicate", "status": "WARN"}, {"check": "homolog_leakage", "status": "PASS"}])
-    'MEDIUM'
-    >>> difficulty([])
-    'HARD'
-    """
-    flagged = {r["check"] for r in results if r["status"] == "WARN"}
-    if flagged & {"prior_prediction", "homolog_leakage"}:
-        return "EASY"
-    if "near_duplicate" in flagged:
-        return "MEDIUM"
-    return "HARD"
-
-
-DIFFICULTY_ORDER = {"EASY": 0, "MEDIUM": 1, "HARD": 2}
+    """Legacy CAFA knowledge category at baseline, from the experimental measure only."""
+    terms = knowledge.experimental_terms(ctx, protein)
+    return knowledge.cafa_knowledge_category(
+        {
+            "n_terms_same_aspect": len(terms.get(aspect, ())),
+            "n_terms_other_aspects": sum(len(v) for k, v in terms.items() if k != aspect),
+        }
+    )
 
 
 def grading_results(
     ctx: Context, protein: str, term: str, item_id: str | None = None
 ) -> list[Result]:
-    """The three checks that set difficulty."""
+    """The three checks that report the measures difficulty is graded on."""
     return [
         prior_prediction(ctx, protein, term, item_id),
         homolog_leakage(ctx, protein, term, item_id),
         near_duplicate(ctx, protein, term, item_id),
     ]
+
+
+def recomputed(ctx: Context, protein: str, target: dict, spec: dict) -> dict:
+    """A copy of a target with its offline measures and grade recomputed."""
+    copy = {k: v for k, v in target.items() if k not in ("prior_knowledge",)}
+    knowledge.measure_target(ctx, protein, copy, spec)
+    return copy
+
+
+def measure_drift(target: dict, fresh: dict, item_id: str) -> list[Result]:
+    """WARN when a recorded difficulty or offline measure differs from the recomputed one."""
+    term = target["term"]["id"]
+    out = []
+    recorded = target.get("difficulty")
+    if recorded and recorded != fresh.get("difficulty"):
+        out.append(
+            result(
+                "difficulty",
+                "WARN",
+                f"recorded difficulty {recorded} but the measures give {fresh.get('difficulty')}",
+                item_id,
+                term,
+                fresh.get("difficulty_basis"),
+            )
+        )
+    pk = target.get("prior_knowledge")
+    if pk is None:
+        out.append(result("prior_knowledge", "WARN", "no prior_knowledge recorded (run measure)", item_id, term))
+        return out
+    stale = [
+        block
+        for block in ("experimental", "predicted", "homolog")
+        if pk.get(block) != fresh["prior_knowledge"][block]
+    ]
+    if stale:
+        out.append(
+            result(
+                "prior_knowledge",
+                "WARN",
+                f"recorded {', '.join(stale)} measure(s) differ from the sources (rerun measure)",
+                item_id,
+                term,
+            )
+        )
+    else:
+        out.append(result("prior_knowledge", "PASS", "offline measures match the sources", item_id, term))
+    return out
 
 
 def present_in_current(
@@ -332,6 +439,30 @@ def present_in_current(
     )
 
 
+def control_novelty(ctx: Context, protein: str, term: str, item_id: str) -> Result:
+    """Novelty for a positive control: it must be known at baseline, the inverse of a target.
+
+    A control flag on a target that is new at baseline is a FAIL, so the flag
+    cannot be used to silence the novelty check.
+    """
+    known = novelty(ctx, protein, term, False, item_id)["status"] == "FAIL"
+    if known:
+        return result(
+            "novelty",
+            "INFO",
+            "positive control: known at baseline with experimental evidence, as required",
+            item_id,
+            term,
+        )
+    return result(
+        "novelty",
+        "FAIL",
+        "marked as a positive control but not known at baseline with experimental evidence",
+        item_id,
+        term,
+    )
+
+
 def date_window(ctx: Context, target: dict, item_id: str) -> Result | None:
     """GAF date on or after the cutoff (informational, since GO re-stamps dates)."""
     gaf_date = target.get("gaf_date")
@@ -339,6 +470,14 @@ def date_window(ctx: Context, target: dict, item_id: str) -> Result | None:
         return None
     cutoff = ctx.cutoff.replace("-", "")
     term = target["term"]["id"]
+    if target.get("control"):
+        return result(
+            "date_window",
+            "INFO",
+            f"positive control: GAF date {gaf_date}, in the baseline release by design",
+            item_id,
+            term,
+        )
     if gaf_date >= cutoff:
         return result(
             "date_window",
@@ -368,9 +507,21 @@ def uniprot_leakage(
     >>> entry = "CC   -!- FUNCTION: Has protein kinase activity.\\nDR   GO; GO:0004672; F:protein kinase activity; IDA:UniProtKB.\\n"
     >>> [r["status"] for r in uniprot_leakage(entry, "GO:0004672", "protein kinase activity", "x")]
     ['INFO', 'WARN']
-    >>> [r["status"] for r in uniprot_leakage("", "GO:0004672", "protein kinase activity", "x")]
+    >>> [r["status"] for r in uniprot_leakage("ID   X\\n", "GO:0004672", "protein kinase activity", "x")]
     ['PASS', 'PASS']
+    >>> [r["status"] for r in uniprot_leakage("", "GO:0004672", "protein kinase activity", "x")]
+    ['INFO']
     """
+    if not entry_text.strip():
+        return [
+            result(
+                "uniprot_leakage",
+                "INFO",
+                "not checked: the current UniProt entry is deleted or empty",
+                item_id,
+                term,
+            )
+        ]
     out = []
     if f"DR   GO; {term};" in entry_text:
         out.append(
@@ -423,14 +574,22 @@ def reference_recency(
 ) -> list[Result]:
     """Was the target's earliest supporting reference published after each predictor's training cutoff?
 
+    A positive control is meant to be known, so its result is INFO whichever
+    side of the cutoff its reference falls; the message still reports the date.
+
     >>> t = {"term": {"id": "GO:1"}, "reference": "PMID:1", "reference_date": "2025-09-01"}
     >>> [r["status"] for r in reference_recency(t, [{"name": "peptalk:m", "model_training_cutoff": "2026-06-01"}], "x")]
     ['WARN']
     >>> [r["status"] for r in reference_recency(t, [{"name": "interproscan"}], "x")]
     ['INFO']
+    >>> c = dict(t, control=True)
+    >>> r = reference_recency(c, [{"name": "peptalk:m", "model_training_cutoff": "2025-01-01"}], "x")[0]
+    >>> r["status"], r["message"]
+    ('INFO', 'peptalk:m: positive control; PMID:1 published 2025-09-01, after model cutoff 2025-01-01')
     """
     term = target["term"]["id"]
     published = target.get("reference_date")
+    control = bool(target.get("control"))
     out = []
     for predictor in predictors:
         cutoff = predictor.get("model_training_cutoff")
@@ -441,36 +600,63 @@ def reference_recency(
                 if not cutoff
                 else f"publication date of {target['reference']}"
             )
-            out.append(
-                result(
-                    "reference_recency",
-                    "INFO",
-                    f"{name}: {missing} unknown",
-                    item_id,
-                    term,
-                )
-            )
+            status, message = "INFO", f"{missing} unknown"
         elif published > cutoff:
-            out.append(
-                result(
-                    "reference_recency",
-                    "PASS",
-                    f"{name}: {target['reference']} published {published}, after model cutoff {cutoff}",
-                    item_id,
-                    term,
-                )
-            )
+            status = "PASS"
+            message = f"{target['reference']} published {published}, after model cutoff {cutoff}"
         else:
-            out.append(
-                result(
-                    "reference_recency",
-                    "WARN",
-                    f"{name}: {target['reference']} published {published}, before model cutoff {cutoff}",
-                    item_id,
-                    term,
-                )
-            )
+            status = "WARN"
+            message = f"{target['reference']} published {published}, before model cutoff {cutoff}"
+        if control:
+            status, message = "INFO", f"positive control; {message}"
+        out.append(result("reference_recency", status, f"{name}: {message}", item_id, term))
     return out
+
+
+def opposite_polarity_current(
+    ctx: Context, protein: str, target: dict, item_id: str
+) -> Result | None:
+    """For a NOT target, current-release positive rows on the term or a descendant.
+
+    Such rows mean the gold label disagrees with a curated annotation. A WARN
+    when any row has curated evidence (Annotation.experimental, which also
+    counts author statements and curator inference), since a predictor
+    answering yes then agrees with a curator; the message names the evidence
+    codes so a reader can tell an assay from a statement. INFO when all rows
+    are predictions. None for positive targets.
+    """
+    if not target.get("negated"):
+        return None
+    term = target["term"]["id"]
+    rows = sorted(
+        (
+            a
+            for a in ctx.current.get(protein, [])
+            if not a.negated and ctx.implies(a.term, term)
+        ),
+        key=lambda a: (not a.experimental, a.term, a.reference, a.evidence),
+    )
+    if not rows:
+        return None
+    experimental = [a for a in rows if a.experimental]
+    if experimental:
+        return result(
+            "opposite_polarity_current",
+            "WARN",
+            f"NOT target contradicted by {len(experimental)} positive row(s) with curated evidence "
+            f"({', '.join(sorted({a.evidence for a in experimental}))}) in the current release",
+            item_id,
+            term,
+            [row_text(a) for a in experimental],
+        )
+    return result(
+        "opposite_polarity_current",
+        "INFO",
+        f"NOT target has {len(rows)} predicted positive row(s) in the current release",
+        item_id,
+        term,
+        [row_text(a) for a in rows[:3]],
+    )
 
 
 def decoy_check(ctx: Context, protein: str, decoy: dict, item_id: str) -> Result:
@@ -741,7 +927,7 @@ def stats(benchmark: dict, ic: InformationContent) -> tuple[dict, list[Result]]:
     for item, t in targets:
         counts["aspect"][t["aspect"]] += 1
         counts["evidence_code"][t["evidence_code"]] += 1
-        counts["knowledge_category"][t.get("knowledge_category", "UNSET")] += 1
+        counts["cafa_knowledge_category"][t.get("cafa_knowledge_category", "UNSET")] += 1
         counts["difficulty"][t.get("difficulty", "UNSET")] += 1
         counts["negated"][str(bool(t.get("negated")))] += 1
         counts["assigned_by"][t.get("assigned_by", "UNSET")] += 1
@@ -762,6 +948,7 @@ def stats(benchmark: dict, ic: InformationContent) -> tuple[dict, list[Result]]:
         {"dimension": "top_reference", "value": ref, "count": n}
         for ref, n in references.most_common(5)
     ]
+    table += knowledge.stratum_counts(benchmark)
     out = {
         "n_items": len(items),
         "n_targets": len(targets),
@@ -780,10 +967,15 @@ def stats(benchmark: dict, ic: InformationContent) -> tuple[dict, list[Result]]:
     }
     findings = []
     spec = benchmark["spec"]
-    if len(items) < spec["size"]:
+    drawn = [
+        i for i in items if not all(t.get("control") for t in i["target_annotations"])
+    ]
+    if len(drawn) < spec["size"]:
         findings.append(
             result(
-                "balance", "WARN", f"{len(items)} items drawn, {spec['size']} requested"
+                "balance",
+                "WARN",
+                f"{len(drawn)} items drawn (not counting control-only items), {spec['size']} requested",
             )
         )
     for aspect in spec.get("aspects") or ["F", "P", "C"]:
@@ -847,6 +1039,7 @@ def run_checks(
                 "No predictors declared. Training cutoff fairness is unassessed.",
             )
         )
+    ctx.prepare_homologs([item["protein"] for item in benchmark["items"]])
     for item in benchmark["items"]:
         protein, item_id = item["protein"], item["id"]
         accession = protein.split(":", 1)[1]
@@ -866,30 +1059,25 @@ def run_checks(
         for target in item["target_annotations"]:
             term = target["term"]["id"]
             negated = bool(target.get("negated"))
-            results.append(novelty(ctx, protein, term, negated, item_id))
+            if target.get("control"):
+                results.append(control_novelty(ctx, protein, term, item_id))
+            else:
+                results.append(novelty(ctx, protein, term, negated, item_id))
             results.append(present_in_current(ctx, protein, target, item_id))
             results += [
                 r
                 for r in (
                     date_window(ctx, target, item_id),
                     review_agreement(target, item_id),
+                    opposite_polarity_current(ctx, protein, target, item_id),
                 )
                 if r
             ]
             if not negated:
-                graded = grading_results(ctx, protein, term, item_id)
-                results += graded
-                recorded = target.get("difficulty")
-                if recorded and recorded != difficulty(graded):
-                    results.append(
-                        result(
-                            "difficulty",
-                            "WARN",
-                            f"recorded difficulty {recorded} but checks give {difficulty(graded)}",
-                            item_id,
-                            term,
-                        )
-                    )
+                results += grading_results(ctx, protein, term, item_id)
+            results += measure_drift(
+                target, recomputed(ctx, protein, target, benchmark["spec"]), item_id
+            )
             if entry is not None:
                 results += uniprot_leakage(
                     entry, term, target["term"].get("label"), item_id
@@ -927,6 +1115,15 @@ def run_checks(
     }
 
 
+def is_stratum(dimension: str) -> bool:
+    """Is a CountTable dimension a prior-knowledge stratum (a measure path or a named stratum)?
+
+    >>> is_stratum("target.difficulty"), is_stratum("stratum:dark"), is_stratum("aspect")
+    (True, True, False)
+    """
+    return dimension.startswith(("target.", "item.", "stratum:"))
+
+
 def report_markdown(report: dict) -> str:
     """Human-readable rendering of a CheckReport."""
     lines = [
@@ -954,8 +1151,24 @@ def report_markdown(report: dict) -> str:
         "| dimension | value | count |",
         "|---|---|---|",
     ]
+    strata = [c for c in st["counts"] if is_stratum(c["dimension"])]
     lines += [
-        f"| {c['dimension']} | {c['value']} | {c['count']} |" for c in st["counts"]
+        f"| {c['dimension']} | {c['value']} | {c['count']} |"
+        for c in st["counts"]
+        if not is_stratum(c["dimension"])
+    ]
+    lines += [
+        "",
+        "## Prior-knowledge strata",
+        "",
+        "Targets per value of each prior-knowledge measure (spec `stratify_by`) and per "
+        "named stratum. `[predictor]` marks a measure read for that predictor.",
+        "",
+        "| measure | value | targets |",
+        "|---|---|---|",
+    ]
+    lines += [
+        f"| {c['dimension']} | {c['value']} | {c['count']} |" for c in strata
     ]
     flagged = [r for r in report["results"] if r["status"] in ("WARN", "FAIL")]
     lines += [

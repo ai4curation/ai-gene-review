@@ -359,11 +359,10 @@ plastids come later.
       than against it: rule 2 says a direct-evidence row that cannot resolve the
       sub-compartment keeps the organelle; here the row is over-annotated because the
       organelle claim itself does not hold in an unperturbed cell, as with rule 8's
-      perturbation-only evidence. The same holds for a
-      receptor whose cargo, not itself, is degraded (SORL1). Degradation cargo never enters
-      `core_functions` and gets no sub-compartment row, even with its own TM. A function is
-      not part of the test (`located_in` needs none); it decides only whether a kept pool
-      could be core.
+      perturbation-only evidence. The same holds for a receptor whose cargo, not itself, is
+      degraded (SORL1). Degradation cargo never enters `core_functions` and gets no
+      sub-compartment row, even with its own TM. A function is not part of the test
+      (`located_in` needs none); it decides only whether a kept pool could be core.
     - **A function at the organelle makes a pool more than cargo**, and can make it core:
       an activity measured in purified lysosomes (ADA, PLD4), a transport activity in a
       lysosome fraction (SLCO2A1, non-core because its core activity is at the plasma
@@ -502,6 +501,51 @@ plastids come later.
       is not a location negative; a later knockdown-checked reagent restores the claim on
       every row of the term, with a `WRONG_REFERENCE` `CHECK` naming the better paper as a
       candidate (C9orf72, the RAB9A pattern).
+    - **Existing stage rows** (endosome batch 2). Rule 11's two-line bar is for rows we
+      add. An existing experimental stage row holds on one line of its own: that stage's
+      marker in an unperturbed setting, or a mutant measured against wild type at a named
+      marker, which implies the wild-type pool. A readable abstract is enough for either,
+      and holds the row on deference (BACE1 early endosome; UVRAG, "Rab9-positive
+      endosomes"). A stage row whose evidence cannot resolve the stage (LAMP1, LAMP2 or
+      "late endosome/lysosome" wording, perturbation-only data) is
+      `MARK_AS_OVER_ANNOTATED` when the gene keeps an endosome claim elsewhere, and is
+      `MODIFY` to `GO:0005768` when it is the gene's only endosome claim and the root
+      holds; if the root fails on the same line it is `MARK_AS_OVER_ANNOTATED` too
+      (GRIN2B; `UNDECIDED` is the alternative when the root is expected but unshown).
+      Where the papers behind a lysosome row cannot resolve the stage, late-endosome rows
+      from those papers take the lysosome row's action, and a multivesicular body row
+      (is_a late endosome) follows the late-endosome row (BACE1); a stage marker in the
+      same papers takes precedence (UVRAG). A YFP fusion in a native cell can corroborate
+      an unreadable curated line but not carry it (BACE1 recycling endosome).
+    - **A gene that is itself a stage marker** (RAB9A for the late endosome) cannot be
+      staged by co-staining with itself. Judge the row on the papers that made it a
+      marker, especially those that measure its activity on isolated stage membranes.
+      Binding a stage-defining GTPase (RUBCN with Rab7) explains recruitment but is not a
+      location line: Rab7 is also on autophagosomes and lysosomes.
+    - **Rab4 does not choose a stage on its own**: it marks early and recycling
+      compartments (LRBA, GIGYF2).
+    - **Cargo, ligands and partners.** A ligand carried through endosomes by its own
+      receptor's recycling is cargo, non-core even when the recycling serves its signalling
+      (IL15 with IL15RA). Rule 11's ligand-driven exemption needs the ligand to act on the
+      annotated protein itself: a non-receptor co-internalised beside an overexpressed
+      receptor after that receptor's agonist falls under the overexpressed-partner clause
+      (ACE with B2). Exogenously added purified protein tracked as cargo does not place the
+      cell's own copy in endosomes (ACE). A constitutively active GTPase seen only on
+      compartments a co-expressed pathogen effector induces, with the wild-type protein
+      negative, is `MARK_AS_OVER_ANNOTATED` (RHOA with SseJ). A Reactome summary that
+      paraphrases one abstract is one line with that paper, not two (IL15).
+    - **Morphology-only immunogold** on the endogenous protein, together with an activity
+      read out at endosomes after depletion, carries the root, and can make it core, but
+      never a stage, because the stage markers label the cargo (EZR). This is the
+      recruited-protein counterpart of membership plus function. Cells whose own membrane
+      systems resemble endosomes (parietal-cell tubulovesicles) need care before "endocytic
+      membranes" is read as the endosome (CBLIF).
+    - **`core_functions` with no root row.** Naming `GO:0005768` in `core_functions` warns
+      unless an accepted row, a `NEW` row or a `MODIFY` replacement carries it, and is an
+      error if the core function also lacks `supported_by`; a non-core root row does not
+      silence it. A `NEW` root row would be an ancestor of kept stage rows,
+      so a gene whose stage rows are all non-core is left with no endosome location there
+      (RUBCN). Whether to name the root in that case, and how, is open.
 
 ## Survey under this policy
 
@@ -640,27 +684,27 @@ From the 2026-10-18 run, mitochondrion only, leaving out REMOVEd rows:
   - [ ] Propose CLAUDE.md wording that adds the endosome to the root-organelle
         exception (the maintainer decision is recorded in rule 11; CLAUDE.md still
         lists the endosome as not covered, so a reviewer reading CLAUDE.md alone would
-        MODIFY an endosome root row). Do this before endosome batch 2
+        MODIFY an endosome root row). Endosome batch 2 went ahead on the brief, which
+        carried the decision; the wording is still owed
   - [ ] Add GO:0005768 to FIRST_PASS in `ORGANELLES/scripts/root_organelle_usage.py` so
         the red-flags page lists endosome rows, ahead of the 74-gene sweep
-  - [ ] Check the 8 human genes whose endosome rows are root-only with direct or TAS
-        evidence only (ACE, AVPR1A, CBLIF, EZR, GIGYF2, IL15, LRBA, RHOA) for rule 11
-        stage candidates
-  - [ ] Endosome batch 2: stage rows that rest on the same evidence as a lysosome row
-        changed in the lysosome batches. GRIN2B (SEP-NR2B figure), BACE1 (LAMP2 imaging
-        that cannot separate late endosome from lysosome), RUBCN (overexpressed
-        GFP-Rubicon), RAB9A (late endosome IDA on the same background sentence as its
-        lysosome IDA), UVRAG (late and early endosome rows on the same unread papers).
-        UNC93B1's endosome rows were settled in batch 1
+  - [x] Endosome batch 2 (2026-11-28, #7268; review follow-ups in #7306): the 5
+        stage-row genes (BACE1, GRIN2B, RUBCN, RAB9A, UVRAG) and the 8 root-only
+        direct-evidence genes (ACE, AVPR1A, CBLIF, EZR, GIGYF2, IL15, LRBA, RHOA); no NEW
+        rows; existing-stage-row lessons added to rule 11
+  - [ ] RHOA's GO:0031982 vesicle row rests on the same SseJ-induced compartments as its
+        endosome row (now MARK_AS_OVER_ANNOTATED); review it in a vesicle pass
+  - [ ] GRIN2B: look for a readable unperturbed line on wild-type NR2B in endosomes
+        (PMID:15306643 and PMID:20427279 use chimeras or motif mutants); with one, its
+        late-endosome rows could become MODIFY to GO:0005768
+  - [ ] Decide whether a gene whose stage rows are all non-core should carry the
+        endosome root in core_functions (RUBCN; see rule 11)
   - [ ] Check the 74 human genes that already carry an endosome stage row for stage
         rows resting on a single line, or on perturbed or LAMP-only evidence
   - [ ] OPRM1: GOA has two ISS GO:0005768 rows from P97266 (2017 and 2025), the review
         one; pick up at the next fetch-gene refresh
-  - [ ] UVRAG's GO:0000323 lytic vacuole MODIFY lists lysosome as a replacement while
-        the lysosome row is KEEP_AS_NON_CORE, the shape CLAUDE.md's "replacement must be
-        a claim you would ACCEPT" rule targets; fix ahead of the rest of the vacuole
-        series (likely KEEP_AS_NON_CORE on GO:0000323, or drop lysosome from the
-        replacement list)
+  - [x] UVRAG's GO:0000323 lytic vacuole MODIFY, which listed the non-core lysosome as a
+        replacement: now KEEP_AS_NON_CORE with no replacements (#7268)
   - [ ] SORL1's GO:1905146 lysosomal protein catabolic process row needs the
         participation test (sorLA sorts the cargo; it does not degrade it)
   - [ ] At the next `just local-quote-baseline --prune`, check the RAB7B and RAB9A
@@ -670,6 +714,38 @@ From the 2026-10-18 run, mitochondrion only, leaving out REMOVEd rows:
 - [ ] Separate sections for nucleus, autophagy series and plastids (endosome: rule 11)
 
 # NOTES
+
+## 2026-11-28 (endosome batch 2: stage rows and direct-evidence roots, 13 human genes)
+
+Endosome batch 2 (#7268, with review follow-ups in #7306) took two groups. The first is
+the 5 genes whose early, late or recycling endosome rows rest on the same evidence as a
+lysosome row changed in the lysosome batches. The second is the 8 genes whose endosome
+rows are root-only with direct or TAS evidence, which batch 1 left out of scope. No gene
+gained a NEW row. Rows changed action on 7 genes (ACE, BACE1, GRIN2B, IL15, RHOA, RUBCN,
+UVRAG); RAB9A gained a source-defect CHECK. The brief added a rule for existing
+stage rows, now folded into rule 11 with the other lessons.
+
+| gene | outcome | evidence |
+|---|---|---|
+| BACE1 | root and endosome membrane stay ACCEPT (core); early endosome (7 rows) and recycling endosome (4) ACCEPT to KEEP_AS_NON_CORE; late endosome (6) and multivesicular body to MARK_AS_OVER_ANNOTATED; stages out of core_functions | endogenous and exogenous BACE1 in endosomes (PMID:11466313); a motif mutant against wild type in EEA1 compartments (PMID:23109336); BBS-BACE1-YFP in TfR/Rab11b recycling endosomes in neurons (PMID:24386896); the late-endosome papers are the lysosome rows' LAMP2, perturbation-only papers; all abstract-level except PMID:24386896 |
+| GRIN2B | late endosome (IEA, ISS) KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED; WRONG_STATEMENT CHECK on the mouse UniProt item | full text of the donor (PMID:31424425): overexpressed SEP-NR2B beside TMEM25 with LAMP2 in HEK293; the late-endosome markers were on TMEM25; GRIN2B's only endosome rows, so not MODIFY to the root |
+| RUBCN | early and late endosome (IBA, IEA, EXP, IDA) ACCEPT to KEEP_AS_NON_CORE; WRONG_QUALIFIER CHECKs on both IBAs; no locations left in core_functions | deference to abstract-only curated papers (PMID:20974968, PMID:19270696); the readable line is overexpressed Rubicon on vacuoles it enlarges (PMID:19270693) |
+| RAB9A | late endosome stays ACCEPT (core); WRONG_EVIDENCE_CODE CHECK on the MGI IDA | Rab9 is itself the marker; PMID:8440258 places most rab9 on late endosomes and measures transport there |
+| UVRAG | late endosome stays ACCEPT (core); early endosome ACCEPT to KEEP_AS_NON_CORE; GO:0000323 lytic vacuole MODIFY to KEEP_AS_NON_CORE with a WRONG_QUALIFIER CHECK; GO:0031410 replacements drop early endosome | "UVRAG primarily associates with Rab9-positive endosomes" (PMID:18843052); fusion activity at late endosomes (PMID:18552835); no early-endosome marker named |
+| ACE | IDA KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED | ACE-GFP enters endosomes only beside overexpressed B2 after the B2 agonist (PMID:17077303, full text); PMID:20022959 tracks exogenous ACE as cargo |
+| AVPR1A | IDA and TAS stay KEEP_AS_NON_CORE | wild-type HA-V1aR internalised by its own agonist and recycled in HEK293T (PMID:14757828, full text) |
+| CBLIF | IDA stays KEEP_AS_NON_CORE | deference: immunoEM on "endocytic and apical membranes" of parietal cells (PMID:8886952, abstract) |
+| EZR | IDA stays ACCEPT (core) | endogenous immunogold on morphology-defined endosomes, with the HOPS/Rab7 role read out at endosomes after ERM depletion (PMID:21148287, full text); KEEP_AS_NON_CORE is the alternative |
+| GIGYF2 | IDA stays KEEP_AS_NON_CORE | deference: "present in endosomes immunopositive for Rab4" (PMID:20670374, abstract) |
+| IL15 | two TAS ACCEPT to KEEP_AS_NON_CORE | cargo of IL15RA trans-endosomal recycling (PMID:12433361; the Reactome summary repeats that abstract); early endosomes of CD34+ cells (PMID:10851076) |
+| LRBA | the review's own NEW IDA row stands | endogenous LRBA on Rab4+ endosomes in HeLa (PMID:39325073, full text) and in early and late endosomes of phagocytes (PMID:31883622); the stages disagree |
+| RHOA | IMP KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED | constitutively active RhoA G14V only on compartments induced by co-expressed SseJ; wild-type RhoA negative (PMID:19887681, full text) |
+
+The agents stopped on the weekly usage limit on 2026-11-24 and resumed on 2026-11-28, so
+the dated sentences in the reviews say 2026-11-24. The review bot's session limit also
+blocked the first review of #7268 until someone re-ran it.
+
+Lessons are folded into rule 11.
 
 ## 2026-11-26 (PROC: direct rows on a secretory transit pool)
 

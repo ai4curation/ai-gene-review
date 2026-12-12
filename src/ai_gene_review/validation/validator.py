@@ -65,6 +65,8 @@ from ai_gene_review.validation.uniprot_quote_source import (
     validate_uniprot_quote_sources,
 )
 from ai_gene_review.validation.goa_support import validate_goa_support
+from ai_gene_review.validation.lrv_upgrade_baseline import baseline_note, baselined_cause
+from ai_gene_review.validation.tree_evidence import check_tree_evidence
 from ai_gene_review.validation.obsolete_authored_terms import (
     build_label_lookup,
     check_obsolete_authored_terms,
@@ -199,9 +201,8 @@ def validate_reference_finding_supporting_text(
             # used to soften this made an unverified quote indistinguishable from a
             # verified one, which is the only thing this check exists to tell apart.
             #
-            # full_text_unavailable remains meaningful as *metadata* about the cached
-            # record, but it no longer excuses a mismatch -- declaring that you cannot
-            # check a quote is not the same as checking it.
+            # Findings carry no full_text_request: declaring that you cannot check a
+            # quote is not the same as checking it.
             severity = ValidationSeverity.ERROR
             if is_unfetchable(message):
                 prefix = "Finding supporting text could not be checked"
@@ -257,6 +258,12 @@ def validate_reference_finding_supporting_text(
                 suggestion = (
                     "Replace the quote with an exact substring from the cached publication"
                 )
+            # A failure listed in the linkml-reference-validator 0.9 upgrade baseline
+            # is a warning for its grace period; the baseline only shrinks.
+            cause = baselined_cause(path, reference_id, supporting_text)
+            if cause is not None:
+                severity = ValidationSeverity.WARNING
+                message += baseline_note(cause)
             report.add_issue(
                 severity,
                 f"{prefix} for {reference_id}: {message}",
@@ -524,6 +531,7 @@ def check_best_practices_rules(
         ancestors=go_ancestors() if check_ontology else None,
     )
     check_nd_policy(data, report, yaml_file)
+    check_tree_evidence(data, report, Path(yaml_file) if yaml_file is not None else None)
     check_ontology_change_policy(data, report)
     # Author-supplied GO ids are checked for obsoletion here because neither the
     # (deliberately absent) existing-annotation id check nor the core_functions

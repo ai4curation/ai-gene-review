@@ -1,0 +1,7 @@
+# PARP3 manual review notes
+
+Deep-research providers were unavailable in the frozen child worktree, so this note records the evidence synthesis from cached primary papers, UniProt and the GOA seed.
+
+PARP3 is not a PAR polymerase equivalent to PARP1 or PARP2. Purified human PARP3 automodifies itself and histone H1 but generates mono-ADP-ribose rather than PAR chains [PMID:20064938], and family-wide PARP biochemical profiling likewise classified PARP3 among mono-ADP-ribosyltransferases [PMID:25043379]. The clearest chromatin substrate is histone H2B Glu2 in nicked nucleosomes: PARP3 preferentially binds nicked mononucleosomes and transfers ADP-ribose onto H2B Glu2 [PMID:27530147]. Purified PARP3 can also mono-ADP-ribosylate terminal phosphates on damaged DNA in vitro [PMID:29361132].
+
+The DSB/NHEJ annotations are supported but should not be expanded into every phenotypic consequence of PARP3 loss. PARP3 acts with APLF to retain XRCC4/LIG4 on chromatin and accelerate chromosomal NHEJ [PMID:21211721], and it modifies Ku70/Ku80 to help control the balance between BRCA1/53BP1 and end resection [PMID:24598253]. PARP3 also limits G4 DNA near damage sites; PARP3-null cells recruit less CtIP/RPA at G4-rich breaks and are hypersensitive to G4 ligands [PMID:28447610]. Telomerase, telomere and mitotic-spindle phenotypes are retained only as non-core or unresolved rows because they are downstream or less mechanistically direct than mono-ADP-ribosylation at damaged chromatin.
