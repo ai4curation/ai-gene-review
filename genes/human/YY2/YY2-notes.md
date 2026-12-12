@@ -23,6 +23,7 @@ The PTHR14003 PAINT rows for generic chromatin association, RNA polymerase
 II-specific DNA-binding transcription-factor activity and transcription
 regulation descend to YY2 plausibly. In contrast, the transcription-regulator
 complex, PcG-complex, DNA-damage and cell-development PAINT rows are seeded from
-YY1/Pho/ZFP42 branches and lack direct evidence on YY2, so the review marks
-them as over-propagated for this gene rather than inheriting YY1's INO80,
-Polycomb, Xist and repair biology wholesale.
+YY1/Pho/ZFP42 branches and lack direct evidence on YY2, so the review marks the
+broad transcription-regulator-complex row as over-propagated and leaves the PcG,
+DNA-damage and cell-development transfers unresolved rather than inheriting YY1's
+INO80, Polycomb, Xist and repair biology wholesale.

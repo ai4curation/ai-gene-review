@@ -22,9 +22,10 @@ revealed that both YY1 and INO80 are essential in homologous
 recombination-based DNA repair (HRR), which was further supported by the
 finding that YY1 preferentially bound a recombination-intermediate structure in
 vitro."] and the human INO80 subassembly abstract places YY1 in the HSA/PTH
-domain module of the complex [PMID:21303910]. Later INO80-complex cell-cycle and
-oncogenic-transcription papers assayed INO80/ARP8/INO80B rather than YY1 itself,
-so their YY1 rows are treated as over-annotations.
+domain module of the complex [PMID:21303910]. Later INO80-complex cell-cycle,
+fork-recovery and oncogenic-transcription papers assayed INO80/ARP8/INO80B
+rather than YY1 itself, so their direct phenotype rows are treated as
+over-annotations while broad transcription parents are judged at the term level.
 
 Second, YY1 can bind long noncoding Xist RNA and help dock Xist onto chromatin;
 this supports the lncRNA-binding and chromatin context rows without making Xist
@@ -35,6 +36,8 @@ through Repeat C."]
 The Human Protein Atlas YY1 subcellular page for ENSG00000100811-YY1 reports:
 "Mainly localized to the nucleoplasm. In addition localized to the nucleoli
 fibrillar center and nuclear bodies."
+Recorded from the HPA version 26.0 subcellular page at
+https://www.proteinatlas.org/ENSG00000100811-YY1/subcellular on 2026-12-12.
 
 The IFNB1 rows are target-specific. The remote-control promoter paper places YY1
 and YY2 at the far-upstream HS1/HS2 sites [PMID:16260628, "Our present study
