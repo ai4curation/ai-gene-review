@@ -77,6 +77,23 @@ PMID:23364476).
   not generated, so the `missing_tree_evidence` warning is expected until `just phylo` runs.
 - NEW (both `acts_upstream_of_or_within`, IMP, PMID:16357253): GO:0048066 developmental
   pigmentation (also PMID:32274888) and GO:0032438 melanosome organization.
+- NEW (`located_in`, ISS from human NCKX5, PMID:29981211): GO:0032588 trans-Golgi network
+  membrane, also the core location.
+
+### Independent review (2026-12-12)
+
+A second reviewer, working without these notes, checked every call, quote and GO id. It
+agreed with all actions and found every quote verbatim and every id live. Changes made from
+it: the GO:0006874 propagation block now reads as a clean non-core transfer (no failure mode);
+the membrane row's reason no longer claims the Golgi rows entail membrane, and the
+trans-Golgi network membrane row was added; "functionally interchangeable" was corrected to
+partial rescue by human cDNA [PMID:23071798 "partial rescue of the golden phenotype by human
+alleles of SLC24A5"]; PMID:9007256 is the Kelsh et al. 1996 screen, not an slc45a2 paper; the
+MGI Slc24a5 pigmentation rows are ISO from human data; the HPS delivery of NCKX5 to melanosomes
+is a proposal from mouse BLOC mutants; the REMOVE now quotes the Ca2+ flux result and flags
+the seed as read at abstract level; substrates and the Na+ and K+ transport processes were
+added to core functions. Not taken up: questioning the mouse Slc24a5 IMP row for negative
+regulation of melanin biosynthesis, which is outside this gene's rows.
 
 ### Quote check
 
