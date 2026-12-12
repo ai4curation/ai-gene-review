@@ -31,7 +31,7 @@ import re
 import time
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Any, Dict, List, Optional, Set, Tuple
 
 import yaml
 
@@ -447,6 +447,7 @@ def warm_publications(
     dry_run: bool = False,
     fetcher: Optional[ReferenceFetcher] = None,
     retry_attempted: bool = False,
+    only: Optional[Set[Path]] = None,
 ) -> Dict[str, int]:
     """Run a bounded, resumable full-text warm sweep over the cache.
 
@@ -461,6 +462,8 @@ def warm_publications(
         retry_attempted: Also re-attempt records already tagged
             ``full_text_attempted: true`` — for when the provider chain or
             acceptance guards have improved since a previous sweep.
+        only: Restrict the sweep to these cache files (``just full-text-requests``
+            passes the papers that open requests are waiting on).
 
     Returns:
         Counts: ``candidates``, ``processed``, ``full_text``, ``attempted``,
@@ -469,6 +472,8 @@ def warm_publications(
     candidates = find_warm_candidates(
         publications_dir, include_attempted=retry_attempted
     )
+    if only is not None:
+        candidates = [c for c in candidates if c.path in only]
     stats = {
         "candidates": len(candidates),
         "processed": 0,

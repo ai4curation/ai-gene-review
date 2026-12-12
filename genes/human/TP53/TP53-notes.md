@@ -98,3 +98,11 @@ Row: GO:0005783 IEA (GO_REF:0000044, SL-0095), the only ER row. No sub-compartme
 - Independent: PMID:25624484 (Giorgi et al. 2015 PNAS; fetched, abstract-only): [PMID:25624484 "Here we show that, in the cytoplasm, WT p53 localizes at the ER and at specialized contact domains between the ER and mitochondria (mitochondria-associated membranes)."] and [PMID:25624484 "WT p53 directly binds to the sarco/ER Ca(2+)-ATPase (SERCA) pump at the ER"].
 - The old ACCEPT cited PMID:14744935 ("Endoplasmic reticulum stress induces p53 cytoplasmic localization"), which is about cytoplasm, not ER; replaced.
 - Outcome: ACCEPT -> KEEP_AS_NON_CORE (recruited regulatory pool of a soluble nuclear TF). Root only; no NEW MAM (GO:0044233) row because it rests on one abstract-only study of a recruited pool. Mitochondrion rows untouched.
+
+## 2026-12-08 small-GTPase BP cleanup
+
+The `PMID:9054499` `GO:0007265` Ras protein signal transduction row was changed
+from `ACCEPT` to `MARK_AS_OVER_ANNOTATED`. The 1997 Ras paper places p53
+downstream of oncogenic Ras as a senescence effector, not as a component of the
+generic Ras switch branch; `GO:2000774` `positive regulation of cellular
+senescence` is already asserted on p53-specific evidence.
