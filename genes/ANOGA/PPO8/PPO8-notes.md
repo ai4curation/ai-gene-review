@@ -23,6 +23,9 @@
   `Anopheles gambiae PPO8`, `"PPO8" "Anopheles gambiae"`, and
   `"AGAP004976"`; both PPO8 queries returned only PMID:26732497, and the
   AGAP004976 query returned no hits.
+- A broader PubMed E-utilities query for `Anopheles gambiae
+  prophenoloxidase` on 2026-12-12 returned 46 family-level records, including
+  PMID:26732497. A PubMed E-utilities query for `"AgPPO"` returned no records.
 
 ## Functional evidence
 
@@ -45,8 +48,12 @@ GO:0004503 tyrosinase activity comment points oxidation of dopamine and other
 diphenols back to GO:0004097. The tyramine hydroxylation is an
 EC 1.14.18.-/RHEA:66596 activity in UniProt, but GO:0004503 specifically names
 the tyrosine-to-DOPAquinone reaction, so this review records a proposed
-tyramine hydroxylase molecular-function term and links it to the second core
-AgPPO8 reaction.
+tyramine 3-monooxygenase molecular-function term under GO:0016716 and links it
+to the second core AgPPO8 reaction. QuickGO's live 2026-12-12 GO:0004503 record
+defines that term as L-tyrosine plus O2 to L-DOPAquinone plus H2O and states
+that GO:0004503 describes monooxygenation of the monophenol L-tyrosine, whereas
+GO:0016716 is the live ancestor for EC 1.14 reactions using another compound as
+one donor and incorporating one atom of oxygen.
 
 Hu et al. is also the only PPO8-specific paper found by direct PubMed searches.
 It amplified AgPPO8 cDNA from second instar larvae, expressed recombinant
@@ -73,10 +80,10 @@ without propagating that activity to hemocyanin or storage-protein branches.
 - GO:0004097 catechol oxidase activity (IDA, ARBA IEA): ACCEPT. Direct assays
   establish dopamine oxidation by CPC-activated AgPPO8, and GO uses this term
   for diphenol oxidase activity.
-- Tyramine hydroxylase activity: record as a proposed GO term and second core
-  molecular function. Direct assays establish dopamine formation from tyramine,
-  but GO:0004503 is not an exact fit because its definition names tyrosine as
-  the substrate.
+- Tyramine 3-monooxygenase activity: record as a proposed GO term and second
+  core molecular function. Direct assays establish dopamine formation from
+  tyramine, but GO:0004503 is not an exact fit because its definition names
+  tyrosine as the substrate.
 - GO:0016491 oxidoreductase activity (InterPro IPR002227 IEA): TOO_GENERAL.
   The tyrosinase copper-binding domain supports an oxidoreductase, but the
   direct GO:0004097 row is more specific.
