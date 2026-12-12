@@ -10,3 +10,7 @@
 ## Decisions
 - Plasmodesma HDA (PD proteome) -> REMOVE. This nuclear PRC2 enzyme is very likely a contaminant: [PMID:21533090 "still has a significant number (35%) of putative cytoplasmic contaminants"].
 - Protein-binding rows -> REMOVE. NEW ESC/E(Z) complex.
+
+## 2026-12-04: re-review of REMOVE actions
+
+- Plasmodesma HDA is now MARK_AS_OVER_ANNOTATED, not REMOVE: the detection is real and the paper itself limits what it shows [PMID:21533090 "still has a significant number (35%) of putative cytoplasmic contaminants"].

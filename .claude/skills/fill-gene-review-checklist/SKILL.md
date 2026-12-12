@@ -13,7 +13,7 @@ you cannot back up. This is a warn-only pilot: no CI job runs it yet, but
 ## Setup
 
 ```bash
-uv tool install git+ssh://git@github.com/ai4curation/linkml-checklist-validator   # provides `lcv`
+uv tool install 'linkml-checklist-validator>=0.1.0,<0.2'   # PyPI release; provides `lcv`
 ```
 
 ## Steps
