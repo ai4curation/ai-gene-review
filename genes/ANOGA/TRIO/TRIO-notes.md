@@ -28,14 +28,21 @@ efficiently after intradermal injection. The same abstract records two
 host-response assays: "AgTRIO decreased the expression of proinflammation
 cytokines by splenocytes in vitro" and "AgTRIO decreased the expression of
 TNF-alpha when coinjected with sporozoites into the skin" [PMID:31285253].
-Those direct AgTRIO-addition and knockdown results are the basis for the
-`GO:0052031` proposal. Because the cached paper is abstract-only, I avoided
-more specific TNF or immune-cell process terms.
+Those recombinant AgTRIO-addition results are the surviving basis for the
+`GO:0052031` proposal. The 2019 RNAi bite-site result that AgTRIO-knockdown
+mosquitoes produced more local host TNF is disputed by the 2024 complete
+AgTRIO knockout paper, which found no measurable bite-site cytokine difference.
+Because the cached 2019 paper is abstract-only and the endogenous TNF phenotype
+is disputed, I avoided more specific TNF, immune-cell, or directional
+host-defense-suppression terms.
 
 Chuang et al. later generated CRISPR-Cas9 AgTRIO knockout A. gambiae and showed
 that knockout mosquitoes probed longer and required more probing events on mice,
-while membrane feeding was unchanged [PMID:39126653]. The same complete-KO
-paper complicates a simple Plasmodium-transmission annotation: isolated
+while membrane feeding was unchanged [PMID:39126653]. The review keeps the
+probing phenotype in core_functions but does not add a probing GO row: the
+mechanism is unknown, and AgTRIO is required for a mosquito behavior rather than
+itself executing a GO biological process. The same complete-KO paper complicates
+a simple Plasmodium-transmission annotation: isolated
 sporozoites from AgTRIO KO salivary glands again gave lower liver burden after
 intradermal injection, but P. berghei-infected KO mosquitoes produced higher
 liver burden after mouse bites, which the authors attribute to prolonged,
