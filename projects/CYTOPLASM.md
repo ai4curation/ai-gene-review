@@ -115,7 +115,10 @@ construction.
    the whole claim:
    - **Qualifiers.** `is_active_in` and `part_of` entail `located_in`, not the
      other way round, so `located_in` cytosol does not make an `is_active_in`
-     cytoplasm row redundant. A core-function location counts as `is_active_in`,
+     cytoplasm row redundant. `colocalizes_with` is the weakest of the four (the
+     schema: "Weaker than located_in or part_of"), so every other positive CC
+     qualifier entails it and a `colocalizes_with` cytoplasm row *is* covered by a
+     `located_in` cytosol row. A core-function location counts as `is_active_in`,
      because the schema defines it as where the gene product functions. These are
      the conventions of `action_consistency`.
    - **Isoforms.** A row on one isoform is not made `TOO_GENERAL` by a row on
@@ -246,11 +249,11 @@ What the policy says about these rows, one review at a time:
 
 | Category | Findings | Warned by `just validate` | What the policy says |
 |---|---:|:-:|---|
-| `EUK_ACCEPT` | 4,627 | yes | `TOO_GENERAL` where entailed: 3,716 (3,161 of them through cytosol or a part of it); rule 3 or 4 for the other 911 |
+| `EUK_ACCEPT` | 4,627 | yes | `TOO_GENERAL` where entailed: 3,717 (3,162 of them through cytosol or a part of it); rule 3 or 4 for the other 910 |
 | `EUK_CORE_LOCATION` | 975 | yes | name the compartment, in 753 reviews |
 | `EUK_MODIFY_PROPAGATED` | 596 | no | `TOO_GENERAL` for the 583 entailed; `KEEP_AS_NON_CORE` plus a `NEW` row for 13 |
 | `PROK_TOO_GENERAL` | 39 | no | back to `ACCEPT` or `KEEP_AS_NON_CORE` |
-| `EUK_TOO_GENERAL_WEAKER` | 30 | yes | `KEEP_AS_NON_CORE`, or `MODIFY` on the row's own evidence (see [no bulk migration](#no-bulk-migration)) |
+| `EUK_TOO_GENERAL_WEAKER` | 26 | yes | `KEEP_AS_NON_CORE`, or `MODIFY` on the row's own evidence (see [no bulk migration](#no-bulk-migration)) |
 | `EUK_NEW` | 18 | yes | the specific location, or drop |
 | `EUK_MODIFY_TO_CYTOPLASM` | 6 | yes | rule 5: MCL1 ×4 (lateral, to what the review already asserts), EPM2A ×2 |
 | `EUK_TOO_GENERAL_UNENTAILED` | 3 | no | `action_consistency` already warns: nothing more specific is asserted |
@@ -261,8 +264,8 @@ term is cytosol or an ER-membrane term, not cytoplasm. The six bacterial
 `MODIFY`s to cytoplasm (from membrane or flagellar terms) are lateral corrections
 the prokaryote rules allow.
 
-The warned categories fall in 2,007 review files. Of the 911 `EUK_ACCEPT` rows
-that nothing more specific entails, 297 are IBA, 276 IEA, 173 IDA, 50 EXP and 39
+The warned categories fall in 2,003 review files. Of the 910 `EUK_ACCEPT` rows
+that nothing more specific entails, 297 are IBA, 276 IEA, 172 IDA, 50 EXP and 39
 HDA. In a 2026-11-26 sample of twelve experimental ones, four were proteins known
 to shuttle between nucleus and cytoplasm. Their assays have not been checked row
 by row.
@@ -277,8 +280,8 @@ over the eukaryotic `ACCEPT` rows and the `MODIFY` rows on propagated evidence
 | Rows | ACCEPT | MODIFY, propagated |
 |---|---:|---:|
 | Covered by a term under cytoplasm, qualifier ignored | 3,872 | 586 |
-| Entailed, qualifier included | 3,716 | 583 |
-| Covered only with a weaker qualifier | 156 | 3 |
+| Entailed, qualifier included | 3,717 | 583 |
+| Covered only with a weaker qualifier | 155 | 3 |
 | Entailed only through a core-function location | 224 | 66 |
 | Entailed only through an organelle or structure, not cytosol | 555 | 152 |
 | Isoform argued in prose, no `isoform:` field | 68 | 21 |
@@ -289,9 +292,9 @@ rest on something other than the row's own claim:
 
 - **Qualifiers.** "Located in cytosol" does not make "active in cytoplasm"
   redundant. The policy's first release ignored qualifiers and told authors to
-  use `TOO_GENERAL` anyway. By 2026-12-07, 30 `is_active_in`, `part_of` or
-  `colocalizes_with` rows had been relabelled `TOO_GENERAL` beside a `located_in`
-  location, in 28 files, 26 of them edited after the policy merged. The
+  use `TOO_GENERAL` anyway. By 2026-12-07, 26 `is_active_in` or `part_of`
+  rows had been relabelled `TOO_GENERAL` beside a `located_in` location, in 24
+  files, 23 of them edited after the policy merged. The
   `EUK_TOO_GENERAL_WEAKER` warning now flags them for their next revisit.
 - **Core-function locations** entail by definition (`is_active_in`), but they
   are the review's own summary. A relabel resting only on one inherits any error

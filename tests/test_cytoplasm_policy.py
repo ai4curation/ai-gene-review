@@ -320,14 +320,21 @@ def test_audit_tallies_rows_and_findings(tmp_path):
         ("is_active_in", "is_active_in", True),
         ("is_active_in", "located_in", False),
         ("is_active_in", "part_of", False),
-        ("colocalizes_with", "located_in", False),
+        ("colocalizes_with", "located_in", True),
+        ("colocalizes_with", "is_active_in", True),
+        ("colocalizes_with", "part_of", True),
         ("colocalizes_with", "colocalizes_with", True),
     ],
 )
 def test_entailment_needs_the_qualifier_too(
     row_qualifier, entailer_qualifier, entailed
 ):
-    """'Located in cytosol' does not make 'active in cytoplasm' redundant."""
+    """'Located in cytosol' does not make 'active in cytoplasm' redundant.
+
+    ``colocalizes_with`` is the weakest CC qualifier, so it is entailed by all of
+    them: a cytosol row of any positive qualifier covers a ``colocalizes_with``
+    cytoplasm row.
+    """
     data = doc(
         row(CYTOPLASM, "ACCEPT", qualifier=row_qualifier),
         row(CYTOSOL, "ACCEPT", qualifier=entailer_qualifier),
