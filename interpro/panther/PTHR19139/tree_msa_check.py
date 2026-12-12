@@ -14,7 +14,9 @@ fetched (and cached, raw, under the git-ignored ``.cache/panther_family_review/`
   to each PAINT term and its descendants, and for every experimental annotation of the
   leaves below a PAINT loss node.
 
-PAINT rows are read from ``<FAMILY>-paint.tsv``. For rows whose node is not in this
+PAINT rows are read from ``<FAMILY>-paint.tsv``. Every other node id that
+``<FAMILY>-review.yaml`` names (change-request targets, clade nodes) gets a line with its
+event, taxon, leaf count, subfamilies and leaves. For rows whose node is not in this
 family's tree, the other cached PAINT slices under ``interpro/panther/`` are scanned for
 the same node and the tree of each such family is loaded to see where the node sits.
 
@@ -204,6 +206,35 @@ def tree_section(tree: Tree, paint: list[dict], out: list[str]) -> None:
         out.append(
             "  multi-species duplications below: "
             + (", ".join(f"{d} (leaves {len(tree.leaves(d))})" for d in dups) or "-")
+        )
+
+
+def named_nodes_section(tree: Tree, paint: list[dict], out: list[str]) -> None:
+    """One line per tree node that the family review names but PAINT does not annotate."""
+    review = HERE / f"{FAMILY}-review.yaml"
+    out.append("")
+    out.append("## Other nodes named in the review (not PAINT nodes)")
+    if not review.exists():
+        out.append("no review file")
+        return
+    paint_nodes = {r["node"] for r in paint}
+    named = sorted(set(re.findall(r"PTN\d{9}", review.read_text())) - paint_nodes)
+    for node in named:
+        if node not in tree.nodes:
+            out.append(f"{node}: NOT IN THIS TREE")
+            continue
+        lv = tree.leaves(node)
+        anc = tree.ancestors(node)
+        members = ", ".join(
+            f"{org(x)}:{acc(x)}:{x.get('gene_symbol') or '-'}" for x in lv
+        ) if len(lv) <= 12 else ", ".join(
+            f"{org(x)}:{acc(x)}:{x.get('gene_symbol') or '-'}" for x in lv if org(x) in MODEL_ORGS
+        )
+        out.append(
+            f"{node}: {tree.label(node)}; leaves {len(lv)}; organisms {len({org(x) for x in lv})}; "
+            f"subfamilies {fmt_counter(Counter(sf(x) for x in lv))}; parent {anc[0] if anc else '-'}; "
+            f"nearest PAINT ancestor {next((a for a in anc if a in paint_nodes), '-')}; "
+            f"{'leaves' if len(lv) <= 12 else 'model-organism leaves'}: {members or '-'}"
         )
 
 
@@ -502,6 +533,7 @@ def main() -> None:
         "",
     ]
     tree_section(tree, paint, out)
+    named_nodes_section(tree, paint, out)
     foreign_nodes(tree, paint, out)
     msa_section(tree, paint, msa, out)
     annotation_section(tree, paint, out)
