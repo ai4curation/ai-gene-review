@@ -21,6 +21,13 @@
   binds the promoters of many stage-specific genes and represents a counterpoint
   to the ApiAP2 factors that dominate our current view of parasite gene
   regulation."].
+- Waldman et al. also corrected the TGME49_200385 model now represented by the
+  UniProt BFD1 entry: cDNA sequencing changed the predicted frame after ToxoDB
+  v42 exon 5, yielding a 2,415 aa protein with two tandem SANT/Myb-like domains
+  [PMID:31955846, "Updated gene model and protein sequence of TGME49_200385.
+  Sequencing of cDNA confirmed changes to the gene model after the 5th exon
+  annotated on ToxoDB v. 42, which change the reading frame of the latter third
+  of the protein."].
 - Licon et al. 2023 identified BFD2 as a downstream BFD1 target and an upstream
   translational activator of BFD1, defining a positive-feedback loop rather than
   a second core molecular activity for BFD1
