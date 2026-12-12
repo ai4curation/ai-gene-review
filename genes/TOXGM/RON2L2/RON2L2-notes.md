@@ -29,15 +29,20 @@ the manual review.
 ## Annotation decisions
 
 - The two existing GOA rows are UniProt SubCell IEA projections from
-  by-similarity `Secreted` and `Host cell membrane` statements. The biology is
-  plausible for a RON2 paralog, but the direct sporoRON2 work did not show host
-  membrane insertion or exact secretion route. Both are marked
-  `MARK_AS_OVER_ANNOTATED`.
-- The direct function is the sporoRON2/sporoAMA1 interaction. GO has no specific
-  term, so the review adds an NTR-backed `apical membrane antigen 1 binding`
-  annotation.
+  by-similarity `Secreted` and `Host cell membrane` statements. The topology is
+  well inferred from the RON2-like signal peptide, transmembrane helix,
+  extracellular D3 segment and PDB 3ZLD structure, but the direct sporoRON2 work
+  did not show host membrane insertion or exact secretion route. Both rows are
+  left `UNDECIDED`.
+- The direct function is the sporoRON2/sporoAMA1 interaction. The review adds
+  `GO:0098631 cell adhesion mediator activity` for the specific D3-mediated
+  binding interface.
+- `GO:0020007 apical complex` is added as the direct component supported by
+  sporozoite immunostaining while the exact storage organelle and
+  moving-junction destination remain unresolved.
 - The D3 invasion-blocking assay supports a new, stage-specific
-  `GO:0085017 entry into host cell by a symbiont-containing vacuole` annotation.
+  `GO:0085017 entry into host cell by a symbiont-containing vacuole` annotation,
+  with IMP evidence for the recombinant-fragment perturbation.
 
 ## Open points
 

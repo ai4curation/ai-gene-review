@@ -37,14 +37,16 @@ instead of fabricating a provider-named deep-research file.
 - `GO:0020002 host cell plasma membrane` is accepted for all four rows once the
   2009 and 2011 papers are considered together. The 2005 paper identified RON2
   in the AMA1/RON complex but did not itself settle membrane topology.
-- `GO:0005576 extracellular region` is over-annotated. RON2 is secreted out of
-  the parasite rhoptry, but its mature destination is the host plasma membrane,
-  not a soluble extracellular compartment.
-- `GO:0005737 cytoplasm` is modified to host cell plasma membrane. The source
-  work explains host-facing topology of a membrane protein rather than diffuse
-  parasite-cytoplasmic localization.
-- `GO:0005515 protein binding` is not wrong, but the partner is known: the row
-  should become the proposed term `apical membrane antigen 1 binding`.
+- `GO:0005576 extracellular region` is over-annotated. RON2 is injected from the
+  parasite rhoptry into the host plasma membrane, and the AMA1-binding
+  ectodomain remains membrane-tethered rather than soluble in the extracellular
+  region.
+- `GO:0005737 cytoplasm` is a host-cytosol topology claim. The experimental row
+  should be modified to `GO:0030430 host cell cytoplasm`; the electronic SubCell
+  row from `SL-0086` should be removed as a wrong-organism mapping.
+- `GO:0005515 protein binding` is not wrong, but the row should become
+  `GO:0098631 cell adhesion mediator activity`, which captures the direct RON2
+  bridge between the host and parasite plasma membranes.
 - Missing from GOA and proposed as `NEW`: `GO:0020008 rhoptry` and
   `GO:0085017 entry into host cell by a symbiont-containing vacuole`.
 
