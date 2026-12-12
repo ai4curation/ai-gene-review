@@ -10,6 +10,10 @@
 - The reviewed UniProt record contains no PANTHER family cross-reference and
   GOA has no PAINT IBA rows for this entry, so the review rests on the direct
   Ekena et al. mutant paper rather than phylogenetic propagation.
+- A 2026-12-12 QuickGO lookup for `GO:0000905` defined the term as "The
+  formation of a spore-bearing structure by fungus where spores will arise from
+  asexual reproduction." and returned the related synonyms "haploid fruiting",
+  "homokaryotic fruiting", and "monokaryotic fruiting".
 
 ## PMID:17993575
 
@@ -31,7 +35,11 @@ experiments behind the alpha-fruiting and complementation claims.
 
 The sexual-development and monokaryotic-fruiting annotations both therefore
 have direct deletion and complementation support. PMID:17993575 also shows that
-Sxi1alpha/Sxi2a bind the `CLP1` promoter in vitro and regulate `CLP1`
+Sxi1alpha/Sxi2a bind the CLP1 promoter in vitro and regulate CLP1
 transcript abundance during sexual development, but that upstream regulation
 does not identify Clp1's own molecular activity. No subcellular localization for
 Clp1 is curated in UniProt or tested in the paper.
+
+`core_functions` is deliberately empty: both accepted GO rows are biological
+process phenotypes, while the molecular function that Clp1 enables during
+post-fusion growth and monokaryotic fruiting remains unknown.
