@@ -14,11 +14,15 @@ the newly cached PMID:38722744 abstract.
   family.
 - UniProt maps full-length P48157 to multiple cryo-EM structures of L. major
   80S ribosomes, including chain D in the 8OVJ parental-strain ribosome from
-  Rajan et al. 2024 and chain LD in the 9FXO translating ribosome.
+  Rajan et al. 2024 and chain LD in the 9FXO structure.
 - Zhang et al. 2016 solved a 2.9 A L. donovani 80S ribosome and modeled uL5
   among 41 large-subunit proteins. Shalev-Benami et al. 2017 solved a fully
   active cytosolic Leishmania ribosome, confirming that these structures are
   cytosolic rather than mitochondrial.
+- Love et al. 1995 cloned and characterized a Leishmania ribosomal L11 gene.
+  UniProt cites this PMID for NIH S genomic DNA sequence, but the local cache
+  has no abstract or full text that would show a functional, expression or
+  localization assay.
 
 ## Annotation conclusions
 

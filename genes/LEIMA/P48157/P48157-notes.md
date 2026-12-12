@@ -10,6 +10,12 @@
   supply Leishmania cytosolic-ribosome context. PMID:38722744 was missing and
   was fetched as an abstract-only cache entry for the L. major ribosome
   structures.
+- UniProt's RX reference list was also checked. PMID:7477109, the only
+  gene-specific UniProt reference, was fetched, but the local cache has only
+  bibliographic metadata and no abstract or full text; UniProt scopes the
+  paper to NIH S genomic DNA sequence. The other RX entries are a Friedlin
+  physical-map paper and the L. major genome paper, not RPL11 functional
+  studies.
 - `just deep-research-falcon LEIMA P48157 --fallback perplexity-lite` failed
   because neither configured remote provider was available, so the local
   literature synthesis is in `P48157-deep-research-manual.md`.
