@@ -42,22 +42,27 @@ member table, but `just paint-losses LEIMA P45520` reports that P45520 is not a
 leaf of the cached PANTHER tree and therefore cannot check whether
 conventional-actin PAINT rows would reach this accession.
 
-The PTHR11937 PAINT snapshot carries an IBD for `GO:0005200` at conventional
-actin node `PTN000940351`. PTHR11937 as a family is heterogeneous, and the
-committed PTHR11937 review currently assesses only structural-constituent losses
-in actin-related-protein clades such as ARP1, ARP2, ARP3 and ARP6/10; it does
-not review the conventional actin clade or resolve the P45520 leaf mismatch.
+The PTHR11937 PAINT snapshot carries an ancestral IBD for `GO:0005200` at
+`PTN000940351`, plus downstream IRD losses against that structural-constituent
+assertion in actin-related-protein clades such as ARP1, ARP2, ARP3 and ARP6/10.
+It also carries a conventional-actin `GO:0015629` actin cytoskeleton IBD at
+`PTN002631484`. The committed PTHR11937 review currently assesses only the ARP
+structural-constituent losses, not the conventional actin clade or the P45520
+leaf mismatch.
 
 ## Annotation decisions
 
-- Keep `GO:0005856` cytoskeleton from UniProtKB-SubCell. The term is broad, but
-  no direct `L. major` paper maps endogenous P45520 to a narrower cellular
-  component.
-- Keep `GO:0016887` ATP hydrolysis activity from the human actin ISS donor.
+- Mark `GO:0005856` cytoskeleton too general because P45520 is a conventional
+  actin and the review adds the more informative `GO:0015629` actin
+  cytoskeleton location.
+- Keep `GO:0016887` ATP hydrolysis activity from the P. falciparum actin ISS
+  donor.
   Actin ATP hydrolysis is conserved and directly tied to P45520 filament
   turnover.
 - Add `GO:0005200` structural constituent of cytoskeleton from direct `L. major`
   filament biochemistry and structures.
+- Add `GO:0015629` actin cytoskeleton from the conventional-actin PAINT node
+  while recording the P45520 TreeGrafter/leaf export gap as a PAINT question.
 
 No process annotation for endocytosis, flagellum assembly or kinetoplast DNA
 remodeling is added: the direct `L. major` work is in vitro or structural, while

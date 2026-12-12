@@ -35,9 +35,9 @@ records.
 
 The L. major P45520 UniProt record places the protein in PANTHER family
 PTHR11937. That family groups conventional actins with diverse actin-related
-proteins, and the PAINT snapshot records a GO:0005200 IBD on
-conventional-actin node PTN000940351. The committed local family review covers
-only several structural-constituent IRD losses in ARP clades. P45520 appears in
+proteins. The PAINT snapshot records a GO:0005200 IBD on ancestral actin-fold
+node PTN000940351, downstream IRD losses in ARP clades, and a GO:0015629 actin
+cytoskeleton IBD on conventional-actin node PTN002631484. P45520 appears in
 `PTHR11937-entries.csv`, but `just paint-losses LEIMA P45520` reports that the
 accession is not a leaf of the cached PTHR11937 tree, so any absent IBA rows are
 best treated as an accession/tree-scope query rather than a concrete PAINT node
