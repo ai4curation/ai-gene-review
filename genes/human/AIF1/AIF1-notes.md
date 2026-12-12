@@ -23,7 +23,9 @@ The distinction is driven by paralog biology. AIF1L directly binds/cross-links F
 ## 2026-12-11 small-GTPase BP cleanup
 
 AIF1's two mouse-derived `GO:0016601 Rac protein signal transduction` rows were
-modified to a `Rac-dependent ruffle assembly` NTR under the project-local
-small-GTPase option-C cleanup. The existing phagocytosis and ruffle-assembly
-rows capture downstream outputs, but not the Rac dependency supported by the
-mouse Iba1 and human AIF1 activation papers.
+modified to the existing `GO:1900029 positive regulation of ruffle assembly`
+term under the project-local small-GTPase option-C cleanup. The same source
+lines already assert `GO:0097178 ruffle assembly`, so a new Rac-dependent child
+would be redundant; `PMID:10934045` supports the positive-regulation replacement
+by showing that Iba1 mutants specifically suppress dominant-active
+Rac1V12-induced membrane ruffling.
