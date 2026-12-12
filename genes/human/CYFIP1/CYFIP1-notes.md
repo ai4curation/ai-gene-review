@@ -8,7 +8,7 @@ Falcon deep research with the configured Perplexity fallback was attempted for C
 
 The WRC role is directly supported by the human Sra1/CYFIP1 structure and reconstitution work. PMID:21107423 places Sra1/Cyfip1 in the pentameric WRC with Nap1/Hem-2, Abi and HSPC300, describes WRC stimulation by Rac GTPase, reports a 2.3 A structure, and uses Sra1-containing WRC to connect Rac binding to Arp2/3 activation at the plasma membrane. PMID:19363480 independently reconstituted recombinant human WRC and showed that Rac1-GMPPNP activates WRC toward Arp2/3 in a nucleotide-dependent fashion without dissociating the complex. Reactome R-HSA-2029465 likewise records CYFIP1/CYFIP2 as WRC subunits that directly bind RAC1:GTP, supporting the cytosolic WRC rows without assigning WAVE or ARP2/3 enzymatic activity to CYFIP1.
 
-Generic `GO:0005515 protein binding` rows to NCKAP1 were removed when the paper only supports WRC membership, because `GO:0031209 SCAR complex` and `GO:0031267 small GTPase binding` are the informative claims. The two Arabidopsis 2004 papers and the 2014 C. elegans axon-branching paper are abstract-only in the local cache and do not expose the exact human CYFIP1/NCKAP1 target table rows, so those bare IPI assertions were left UNDECIDED rather than turned into wrong-gene accusations.
+Generic `GO:0005515 protein binding` rows to NCKAP1 or other WRC partners were removed when they only support WRC membership or high-throughput two-hybrid associations, because `GO:0031209 SCAR complex` and `GO:0031267 small GTPase binding` are the informative claims and the protein-binding policy treats bare `GO:0005515` as uninformative without denying that the reported interactions are real.
 
 ## FMRP/eIF4E translational repression
 
