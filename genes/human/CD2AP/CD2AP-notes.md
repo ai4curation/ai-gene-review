@@ -146,3 +146,11 @@ The proposed CP-specific inhibitor term follows the existing [CARMIL2 proposal](
 The nuclear-envelope lumen electronic row is now over-annotated at its compartmental precision. A cytoplasmic adaptor with no annotated signal peptide or transmembrane feature and perinuclear staining lacks demonstrated luminal topology; this does not establish absolute biological impossibility or invalidate the underlying microscopy. SH3-domain recognition and the broad structural-constituent assertion remain supported non-core annotations. The structural term is not restricted to polymer subunits, but junctional knockdown necessity alone does not establish its molecular mechanism. The core now records direct filament binding/capping, partner assembly and CPI-mediated CP inhibition separately. The human mutation abstract supplies an additional limited F-actin-binding anchor, and GO:0003779 to GO:0051015 is explicitly a collapse/refinement, not a new assertion. [PMID:17713465](https://pubmed.ncbi.nlm.nih.gov/17713465/).
 
 The earlier journal's unexplained “T” denotes the computational reviewer assigned the bounded source consultation, not a biological source or an experimenter. Its historical sentence remains in the unchanged prefix; the biological judgments above are grounded in the named papers. New prose here avoids repeating source-access bookkeeping for every unchanged partner.
+
+## 2026-12-12 small-GTPase BP cleanup
+
+- Replaced the `GO:0051058 negative regulation of small GTPase mediated signal transduction`
+  row from PMID:22891260 with `GO:0007043 cell-cell junction assembly`. The paper supports
+  CD2AP as a scaffold in the SH3BP1/JACOP junctional complex; CD2AP depletion inhibits actin
+  remodeling and junction formation while reducing bulk Cdc42 activity, so a blanket negative
+  Cdc42 replacement would misstate the measured sign.
