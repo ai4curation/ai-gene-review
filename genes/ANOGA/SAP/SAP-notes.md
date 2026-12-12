@@ -42,6 +42,12 @@ the manual literature review for `A0A1S4GMU2`, the UniProtKB/Swiss-Prot
 entry, so the lack of IBA is a PANTHER classification/family-coverage gap rather
 than a terminal propagation gap from an existing PAINT family.
 
+UniProt curates AgSAP as secreted based on the Arora et al. saliva and
+sporozoite-surface evidence, but the entry has no `FT SIGNAL` or transmembrane
+feature. The secretion route is therefore unresolved, and the protein's papilin
+homolog name in some anophelines may reflect a domain-level annotation inherited
+from extracellular matrix proteins rather than a classical signal-peptide model.
+
 The heparan sulfate ELISA supports adding `GO:1904399 heparan sulfate binding`.
 The authors also connect that activity to mammalian heparan sulfate
 proteoglycans through a Jurkat cell-binding assay, but the purified binding
@@ -54,5 +60,12 @@ ligand is unknown and could be a protein, glycan, or other surface molecule.
 That makes `GO:0140272 exogenous protein binding` too specific for the
 sporozoite-side interaction. The Plasmodium transmission effect is clear from
 RNAi, immunization, passive antiserum, and recombinant co-injection experiments,
-but the safe GO addition is the assayed negative regulation of inflammatory
-response rather than a precise parasite-development term.
+so the review adds `GO:0051851 host-mediated perturbation of symbiont process`,
+parallel to the curated SAMSP1 row, rather than a precise parasite-development
+term.
+
+The Jurkat and mouse-ear AgSAP-addition assays support a separate vertebrate
+host-defense term. The review uses `GO:0052031 symbiont-mediated perturbation
+of host defense response` because `GO:0050728 negative regulation of
+inflammatory response` is a vertebrate-side process and would be misframed as an
+ordinary single-species inflammatory response on an Anopheles gene product.
