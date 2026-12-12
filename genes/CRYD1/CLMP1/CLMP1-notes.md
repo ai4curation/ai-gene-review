@@ -32,6 +32,10 @@ experiments behind the alpha-fruiting and complementation claims.
 - In the `CLP1 is required for alpha fruiting.` Results section, Ekena et al.
   report that `clp1`-delta alpha strains failed to filament under fruiting
   conditions and that fruiting was restored by a single wild-type `CLP1` copy.
+- This CLMP1 branch did not run `just full-text-requests` against PMC2224147;
+  the remaining Fig. 6 alpha-fruiting quote is held under
+  `supporting_text_fulltext` with an open manual verification request and
+  PMID:17993575 remains abstract-only in the repository cache.
 
 The sexual-development and monokaryotic-fruiting annotations both therefore
 have direct deletion and complementation support. PMID:17993575 also shows that
