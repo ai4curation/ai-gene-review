@@ -21,9 +21,10 @@ transcript homeostasis and the survival of Toxoplasma gondii., "The identified
 candidate Toxoplasma RNA triphosphatase, guanylyltransferase, and guanine-N7
 methyltransferase were named TgCet"]. The recombinant TgCet assays support the
 EC-derived `mRNA 5'-triphosphate monophosphatase activity`: full-length TgCet
-released phosphate from NTPs, required divalent cation, lost most activity after
-E366A/E726A mutation of conserved tunnel residues, and acted on an RNA substrate
-to confirm that "TgCet indeed has RNA triphosphatase activity" [PMID:40595475].
+released phosphate from NTPs in a manganese-dependent assay that was ineffective
+with magnesium, lost most ATPase activity after E366A/E726A mutation of
+conserved tunnel residues, and acted on an RNA substrate to confirm that "TgCet
+indeed has RNA triphosphatase activity" [PMID:40595475].
 
 The UniProt nucleus row is backed by direct localization. Anti-TgCet antibodies
 showed that the protein was expressed in tachyzoites and bradyzoites and
