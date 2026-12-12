@@ -48,3 +48,15 @@ malabsorption.
 - CC lysosomal lumen (TAS Reactome): the IF-Cbl complex is delivered to lysosomes in the enterocyte for degradation/Cbl release; real trafficking endpoint, non-core. KEEP_AS_NON_CORE.
 - MF protein binding (GO:0005515) IPI: CUBN (PMID:20237569) is the real, functionally central partner but the bare `protein binding` term is uninformative → MARK_AS_OVER_ANNOTATED (per policy, not REMOVE). HuRI hits (PMID:32296183) → MARK_AS_OVER_ANNOTATED (uninformative screen hits).
 </content>
+
+## 2026-11-24 ORGANELLES endosome batch 2
+
+- One endosome row, GO:0005768 IDA PMID:8886952 (UniProt). Abstract only; PMC (PMC1167747) returned
+  no text on 2026-11-28 (scanned article). Endogenous intrinsic factor in human gastric mucosa by
+  immunoelectron microscopy, labelling abolished by preabsorption: "highest antigen density on
+  endocytic and apical membranes of parietal cells". No marker or stage is stated.
+- Kept KEEP_AS_NON_CORE under curator deference (rule 9). Caveat: "endocytic membranes" in a
+  parietal cell may be the tubulovesicular system rather than endosomes; MARK_AS_OVER_ANNOTATED is
+  the alternative if the full text shows that. No stage or membrane row.
+- The IF-cobalamin complex also passes through enterocyte endosomes after cubam uptake on its way to
+  lysosomes (degradation-route cargo; the Reactome uptake event), also non-core.
