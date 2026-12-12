@@ -1,0 +1,48 @@
+# ApiAT1/NPT1 notes
+
+Manual notes were used because the local deep-research wrapper did not expose
+the Perplexity provider. The target is one UniProt entry, S8EZA7: UniProt uses
+`NPT1` as the primary gene name and `ApiAT1` as a synonym, while the 2019 ApiAT
+family paper proposed `ApiAT1` for the former `TgNPT1` transporter.
+
+## Literature
+
+- Rajendran et al. 2017 identified TGME49_215490 as `TgNPT1`, observed
+  endogenous TgNPT1-HA at the parasite periphery with SAG1 overlap, and then
+  showed in Xenopus oocytes that TgNPT1 is a selective arginine transporter with
+  a Km of 88 uM [PMID:28205520 Cationic amino acid transporters play key roles
+  in the survival and transmission of apicomplexan parasites, "TgNPT1-mediated
+  uptake of arginine showed Michaelis-Menten kinetics, with an apparent Km of
+  88±15 μM for arginine"].
+- The same paper showed that TgNPT1 contributes to arginine uptake in T.
+  gondii: Δnpt1 parasites had reduced initial [14C]arginine uptake, and ectopic
+  TgNPT1 restored uptake above the wild-type rate [PMID:28205520 "The initial
+  rate of [14C]Arg uptake in Δnpt1 parasites was reduced to 71±5%
+  (mean±s.e.m., P<0.05, Student's t test, n=3) of that in the WT strain"].
+- Parker et al. 2019 renamed the Novel Putative Transporter family to
+  Apicomplexan Amino acid Transporters and renamed TgNPT1 as TgApiAT1
+  [PMID:30742695 The tyrosine transporter of Toxoplasma gondii is a member of
+  the newly defined apicomplexan amino acid transporter (ApiAT) family, "we
+  propose that the family be renamed the Apicomplexan Amino acid Transporter
+  (ApiAT) family"].
+
+## Annotation decisions
+
+- `GO:0005886 plasma membrane` is accepted on both direct and SubCell rows
+  because TgNPT1-HA colocalizes with the SAG1 plasma-membrane marker and this is
+  the expected site of parasite arginine uptake.
+- `GO:0061459 L-arginine transmembrane transporter activity` and `GO:0097638
+  L-arginine import across plasma membrane` are accepted as the core function.
+  The 2017 oocyte and parasite-uptake assays establish direct L-arginine
+  transport; the 2019 ApiAT1 mutant result is kept with PMID:28205520 as the
+  direct biochemical support.
+- The InterPro2GO rows for `GO:0022857 transmembrane transporter activity` and
+  `GO:0055085 transmembrane transport` are true but too generic beside the
+  experimentally demonstrated arginine-specific rows.
+
+## Open points
+
+- The backup pathway that imports arginine, lysine and ornithine in Δnpt1
+  parasites is still unidentified.
+- The direct substrate specificity and stage-specific requirement of ApiAT1
+  outside tachyzoites remain untested.
