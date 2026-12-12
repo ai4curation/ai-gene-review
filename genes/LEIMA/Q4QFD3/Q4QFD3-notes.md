@@ -29,6 +29,9 @@ reviews, and the PTHR35890 cached PAINT files manually.
   ISP3 has not been directly assayed. Eschenlauer et al. expressed and purified
   an N-terminal truncated ISP3 but only reported kinetic constants for ISP2:
   [PMID:19016791 "Recombinant ISP1, ISP2 and truncated ISP3 (rISP1, rISP2, rISP3), each with an N-terminal histidine tag, were expressed and purified from E. coli."].
+- ISP3 lacks the canonical ecotin P1 reactive methionine, but the 2009 sequence
+  alignment still found conservation in ecotin secondary binding-site loops:
+  [PMID:19016791 "The P1 reactive site methionine of ecotin occurs in L. major ISP2, but not ISP1 or ISP3 (Fig. 1B)."]
 - ISP3 protein was undetectable in the 2009 western blot survey, while the same
   antibody detected episomally overexpressed ISP3
   [PMID:19016791 "ISP3 was not detected in any of the life cycle stages of the parasite. The antipeptide antibody, however, was able to detect ISP3 when it was overexpressed in procyclic promastigotes using an extra-chromosomal construct (Fig. 2)."].
@@ -36,9 +39,10 @@ reviews, and the PTHR35890 cached PAINT files manually.
 ## Biological process
 
 - The `GO:0042784 symbiont-mediated suppression of host complement activation`
-  IMP row is over-annotated. The cited paper made an `isp2/isp3` double mutant
-  and assayed macrophage uptake, delayed early intracellular growth, CR3 blocking,
-  footpad burdens, and lymph-node burdens. It did not assay complement activation.
+  IMP row is unsupported for ISP3. The cited paper made an `isp2/isp3` double
+  mutant and assayed macrophage uptake, delayed early intracellular growth, CR3
+  blocking, footpad burdens, and lymph-node burdens. It did not assay complement
+  activation.
 - The phenotype is not ISP3-specific. The 2009 work did not detect endogenous
   ISP3 and rescued the double mutant by reintroducing both loci. Later ISP2 work
   and the current Q4QFD4 review assign the early macrophage effect much more
@@ -53,14 +57,13 @@ reviews, and the PTHR35890 cached PAINT files manually.
 - `just paint-losses LEIMA Q4QFD3` reported no IRD or IKR loss on the Q4QFD3
   lineage.
 - A candidate PAINT request should ask whether a kinetoplastid or Leishmania
-  node inside PTHR35890:SF3 can carry GO:0004867 based on the assayed ISP1 and
-  ISP2 paralogs while keeping ISP3 flagged as inferred until it is assayed.
+  node inside PTHR35890:SF3 can carry GO:0004867 while keeping ISP3 flagged as
+  inferred until it is assayed.
 
 ## Annotation decisions
 
 - `GO:0004867`, InterPro IEA: **ACCEPT**. The ecotin-family signature supports a
   broad serine-type endopeptidase inhibitor inference, but no substrate-specific
   molecular function or host-process term is warranted.
-- `GO:0042784`, GeneDB IMP to PMID:19016791: **MARK_AS_OVER_ANNOTATED**. The row
-  overstates a double-mutant macrophage-uptake study as complement suppression by
-  ISP3.
+- `GO:0042784`, GeneDB IMP to PMID:19016791: **REMOVE**. The row overstates a
+  double-mutant macrophage-uptake study as complement suppression by ISP3.
