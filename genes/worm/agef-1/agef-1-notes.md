@@ -28,3 +28,10 @@
   dispersed mini-stacks and tagged AGEF-1 is in puncta throughout the cytoplasm.
 - No NEW rows. Secretion, LET-23 EGFR negative regulation, lysosome size and axon integrity are
   mutant phenotypes downstream of trafficking (strict NEW bar). Raised as questions instead.
+
+## 2026-12-10 small-GTPase branch follow-up
+
+- The GO:0032012 regulation of ARF protein signal transduction InterPro row was changed from
+  `ACCEPT` to `MODIFY` under the project-local go-ontology 20864 option-C cleanup. The Sec7-domain
+  GEF claim stays as GO:0005085, while the BP replacement is the already reviewed post-Golgi
+  trafficking process, GO:0006893 Golgi to plasma membrane transport.

@@ -126,3 +126,39 @@ finding; no fabricated function was introduced.
   sets the characterisation status to "biological role published". A genome-wide screen on this gene in
   S. pombe that PomBase treats as establishing a biological role means the ND may no longer hold; a curator
   should check whether PomBase now has a BP for mtl3. The action was not changed.
+
+## Correction (2026-12-07): there is no transmembrane segment, and mtl3 is not a Mid2-like sensor
+
+Two linked claims above are wrong and are corrected here rather than deleted, since this
+file is an append-only journal and the error is instructive.
+
+**1. The "single N-terminal transmembrane segment ~7-29" does not exist.** The note calls the
+UniProt record "decisive" for it, but the record says the opposite. O94317 carries SIGNAL
+1..22, CHAIN 23..?, PROPEP ?..534 "Removed in mature form", and the `GPI-anchor` keyword,
+with **no TRANSMEM feature at all**. The quoted 7-29 range overlaps SIGNAL 1..22 almost
+entirely, which is the diagnosis: a signal peptide was counted a second time as a
+transmembrane helix. The genuine C-terminal hydrophobic stretch that a topology predictor
+would read as a helix is the GPI-attachment signal, and it is cleaved off when the anchor is
+attached. A GPI-anchored protein is tethered by its lipid anchor and lies wholly outside the
+membrane; it is not single-pass, and it retains no cytoplasmic residues.
+
+**2. The Mid2-like cell-wall sensor assignment does not survive that correction.** The
+Mid2/Mtl1/Wsc family is defined by a topology, not a composition: a Ser/Thr-rich mannosylated
+ectodomain, **one internal transmembrane helix**, and a **cytoplasmic tail that recruits Rho1
+GEFs**. mtl3 has the first element and neither of the others, so there is no surface on which
+a GEF could be recruited. An OpenScientist run
+(`mtl3-hypotheses/kgap-mtl3-fold-and-features/openscientist.md`, section "Why the sensor
+assignment fails") also records a STRING experimental score of 0.000 to mtl2 and that no
+sensor assay has ever been performed on mtl3.
+
+The name is a historical artefact, which is why it misled: SPBC215.13 once carried the symbol
+`mtl1`, lost it to SPAC17H9.02 (the MTREC helicase), and kept the "Mtl1/Mtl3" and "cell wall
+sensor" product description. So the very nomenclature collision this file opens by warning
+about is also the source of the sensor claim — the note correctly separated mtl3 from the
+helicase while inheriting the sensor label that the same symbol move left behind.
+
+Consequently "All downstream reasoning below treats mtl3/SPBC215.13 strictly as the Mid2-like
+cell-wall sensor" no longer holds, and the deletion phenotypes below should be read as
+downstream readouts of a cell surface missing an abundant protein, not as evidence of
+signalling. The review now describes mtl3 as a GPI-anchored cell-surface glycoprotein of
+undetermined molecular function.
