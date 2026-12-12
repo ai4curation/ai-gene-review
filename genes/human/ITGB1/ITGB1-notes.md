@@ -59,8 +59,8 @@ limited to what the abstract says, and experimental rows were not removed on tha
   receptors at focal adhesions, not a direct mechanosensitive ion channel. The reviewed
   evidence supports beta1 integrins as matrix-binding receptors, talin-linked actin
   connectors and integrin-signaling initiators; it does not support `GO:0008381`
-  mechanosensitive ion channel activity or direct sensory `GO:0050982` detection of
-  mechanical stimulus.
+  mechanosensitive monoatomic ion channel activity or direct sensory `GO:0050982`
+  detection of mechanical stimulus.
 - The alpha5beta1-fibronectin primary literature gives a concrete force-coupled mechanism
   for this receptor class. Friedland et al. showed that "alpha(5)beta(1) integrin switches
   between relaxed and tensioned states in response to myosin II-generated cytoskeletal
