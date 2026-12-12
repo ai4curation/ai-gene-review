@@ -47,10 +47,8 @@ instead of fabricating a provider-named deep-research file.
 - `GO:0005515 protein binding` is not wrong, but the row should become
   `GO:0098632 cell-cell adhesion mediator activity`, which captures the direct
   RON2 bridge between the host and parasite plasma membranes.
-- Missing from GOA and proposed as `NEW`: `GO:0020008 rhoptry` and
+- Missing from GOA and proposed as `NEW`: `GO:1990225 rhoptry neck` and
   `GO:0085017 entry into host cell by a symbiont-containing vacuole`.
-- GO is also missing the more specific `rhoptry neck` child term that would
-  capture the RON storage compartment directly observed in tachyzoites.
 
 ## Open points
 
