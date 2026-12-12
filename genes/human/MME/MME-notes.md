@@ -5,8 +5,9 @@ The review was therefore built from the fetched UniProt/GOA records, the PANTHER
 Reactome summaries and cached primary papers.
 
 MME/CD10 is well supported as a type II cell-surface M13 zinc endopeptidase. Human kidney neprilysin
-cleaves substance P and neurotensin at internal bonds [PMID:6208535 "NEP cleaved substance P (SP) at
-Gln6-Phe7,-Phe8, and Gly9-Leu10 and neurotensin (NT) at Pro10-Tyr11 and Tyr11-Ile12"], purified human
+cleaves substance P and neurotensin and can release a C-terminal dipeptide from substance P [PMID:6208535
+"NEP cleaved substance P (SP) at Gln6-Phe7,-Phe8, and Gly9-Leu10 and neurotensin (NT) at
+Pro10-Tyr11 and Tyr11-Ile12"], purified human
 enkephalinase was classified as a broad neutral metalloendopeptidase [PMID:6349683 "human
 \"enkephalinase\" can be classified as a neutral metalloendopeptidase with a broad substrate specificity"],
 and recombinant human NEP cleaves angiotensin peptides under defined kinetic conditions
