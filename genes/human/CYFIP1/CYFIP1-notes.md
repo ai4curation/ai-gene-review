@@ -16,7 +16,7 @@ CYFIP1 differs from CYFIP2 in this family review. PMID:18805096 reports that CYF
 
 ## Localization and contextual neuronal rows
 
-The UniProt subcellular-location synthesis transfers ruffle, lamellipodial, perinuclear and synaptosomal pools from mouse Cyfip1. Because the review also accepts Reactome cytosol rows, both broad eukaryotic cytoplasm rows are marked `TOO_GENERAL` under the cytoplasm policy. The CRMP2 source supports a contextual Sra-1/WAVE1 role in axon outgrowth through a transport pathway, not a new autonomous CYFIP1 motor or microtubule activity. The fragile-X expression-profiling paper supports a molecular link between CYFIP1 and FMR1 in autism-associated lymphoblastoid cells, but not a direct cognition process assay; that row is marked over-annotated rather than removed.
+The UniProt subcellular-location synthesis transfers ruffle, lamellipodial, perinuclear and synaptosomal pools from mouse Cyfip1. Because the review also accepts Reactome cytosol rows, both broad eukaryotic cytoplasm rows are marked `TOO_GENERAL` under the cytoplasm policy. The CRMP2 source supports a contextual Sra-1/WAVE1 role in axon outgrowth through a transport pathway, not a new autonomous CYFIP1 motor or microtubule activity. The fragile-X expression-profiling paper supports a molecular link between CYFIP1 and FMR1 in autism-associated lymphoblastoid cells, but not a direct cognition process assay; that row is left `UNDECIDED` pending full-text support.
 
 ## High-throughput localization and degranulation rows
 
