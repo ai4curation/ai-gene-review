@@ -24,6 +24,10 @@
   that gPGK activity was detected.
 - UniProt P50312 records the same EC 2.7.2.3/RHEA phosphoglycerate kinase
   reaction, glycolysis pathway membership and glycosome localization.
+- The review did not add separate `GO:0005524` ATP binding or `GO:0000287`
+  magnesium ion binding rows. ATP/ADP use is already part of the accepted
+  phosphoglycerate kinase core function, and Mg(2+) is captured as a UniProt
+  cofactor for that reaction rather than as an additional missing MF row.
 - The curated PTHR11406 family review records family-wide support for
   phosphoglycerate kinase activity and glycolytic process; the PAINT snapshot
   places both terms at the PTHR11406 root. Because `P50312` did not resolve as a
