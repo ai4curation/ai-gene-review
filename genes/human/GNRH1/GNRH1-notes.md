@@ -286,3 +286,29 @@ UniProtKB:P07490 GO:0098556 IDA PMID:2183089, which is topologically impossible 
 precursor and is probably pre-embedding immuno-EM labelling of cytoplasmic membrane faces; and two against AFFINAGE
 (GO:0060089 grounding, and the PMID:9886846 / PMID:11750725 year errors plus the unstated monkey species for
 PMID:21896672).
+
+## Independent review fixes
+
+Changes made after an independent review of this file (2026-12-12):
+
+- GnRH-associated peptide (GAP) hormone activity is no longer a core function: the review itself calls it non-core.
+  The GO:0005179 TAS row (PMID:2863757, GAP, rat pituitary cells) is now KEEP_AS_NON_CORE; the GO:0005179 IEA
+  InterPro2GO row stays ACCEPT as the general statement of the core GnRH hormone function. Both reasons explain that
+  the two actions grade one true claim by the product each row rests on. `ai-gene-review validate` still warns on the
+  mixed actions for GO:0005179; this is deliberate (the row-level `consistency_exception` is not read by that check).
+- The six rat "response to" projections were checked in QuickGO by term id on rat Gnrh1 (P07490); each is a single
+  RGD IEP row: GO:0032496 LPS (PMID:9075691, hypothalamic LHRH transcription after immune challenge), GO:0033574
+  testosterone (PMID:9771467, thymic LHRH), GO:0034695 prostaglandin E and GO:0035864 potassium ion (PMID:3282935,
+  proLHRH fragment secretion), GO:0043434 peptide hormone and GO:1990637 prolactin (PMID:7760850, Nb2 T-cell lymphoma
+  line). Following projects/IEP.md (KEEP_AS_NON_CORE for a sound induction observation, MARK_AS_OVER_ANNOTATED when
+  the term overstates the role) and the GAL review: LPS and prostaglandin E stay KEEP_AS_NON_CORE; testosterone
+  (thymus), potassium ion (artificial depolarising stimulus), peptide hormone and prolactin (lymphoma line) are now
+  MARK_AS_OVER_ANNOTATED. The rat papers are not cached, so these rows still have no quotes.
+- GO:0043679 axon terminus is now KEEP_AS_NON_CORE, like dendrite and perikaryon. QuickGO shows the rat sources are
+  RGD IDA rows from PMID:3044520 (axon terminus), PMID:6183141 (dendrite) and PMID:11842221 (perikaryon), not
+  PMID:2036986, which is a human mapping study; the reasons now say so, and the perikaryon row quotes the human
+  cell-body finding instead of the fibre finding.
+- GO:0023051 regulation of signaling (TOO_GENERAL) no longer carries proposed_replacement_terms.
+- The NEW GO:0032278 reason no longer says KISS1 carries the same term. QuickGO by term id: human KISS1R and GNAQ
+  carry GO:0032278 (positive control), mouse and rat Kiss1 carry it by ISO from human KISS1, and human KISS1 itself
+  carries only the child GO:0033686 positive regulation of luteinizing hormone secretion (IBA).

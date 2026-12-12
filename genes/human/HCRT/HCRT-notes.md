@@ -270,3 +270,24 @@ Departures from the per-row proposals in the table above:
 Source defects raised: PINC GO:0008021 (WRONG_TERM, REPOINT to GO:0098992, PROBABLE); GOC GO:0098794
 (WRONG_TERM, CHECK, OVER_PROPAGATION of an inter-ontology rule onto a diffusible ligand); two against AFFINAGE
 (GO:0060089 grounding, and the PMID:26555080 year).
+
+## Independent review fixes
+
+Changes made after an independent review of this file (2026-12-12):
+
+- GO:0007631 feeding behavior (IEA, InterPro IPR001704): MODIFY to GO:0042755 withdrawn. Under the 2026-11-14
+  maintainer ruling a row's own evidence must support the replacement, and an InterPro2GO family mapping stops at
+  feeding behavior. Feeding behavior is not imprecise on its own, so it is not TOO_GENERAL either; it is now
+  KEEP_AS_NON_CORE, with the core feeding claim carried by the accepted GO:0042755 eating behavior rows.
+- The OX1R core function no longer says "selective, high-affinity". PMID:14691055 reports low affinity of the native
+  peptides at OX1R in antagonist-radioligand competition, and PMID:10498827 (recombinant human receptors, calcium
+  readout) shows orexin-A equipotent at OX1R and OX2R with orexin-B modestly OX2R-selective. The core function now
+  says this and cites PMID:10498827.
+- GO:0031410 cytoplasmic vesicle (IEA SubCell, ISS): MODIFY to GO:0098992 replaced by TOO_GENERAL. Neither row's own
+  source names dense core vesicles (UniProt says "large granular vesicles"), and GO:0030141 secretory granule and
+  GO:0099013 neuronal dense core vesicle lumen are accepted elsewhere. This supersedes the note above that three rows
+  converge on GO:0098992; only the PINC synaptic vesicle row is still repointed there.
+- The sleep suggested question now names GO:0010841 positive regulation of circadian sleep/wake cycle, wakefulness
+  (checked in OLS, live).
+- Core location: GO:0005576 extracellular region is kept. GO:0005615 extracellular space is obsolete in the current
+  GO release (OLS), so it cannot replace it.

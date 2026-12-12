@@ -242,17 +242,65 @@ Deviations from the verdicts proposed earlier in these notes, and why:
   and nonamer are read by RAG1. The IBA row is kept and refined rather than removed, per the
   repo rule on IBA rows, with a `propagation_review` recording that the PANTHER tree extract
   could not be generated in this environment.
-- **GO:0097519 DNA recombinase complex → ACCEPT with a source defect.** The annotation is
-  right in spirit (RAG2 is part of the RAG heterotetramer), but the term's own definition
-  describes a RecA/RAD51-type strand-exchange filament, which the RAG complex is not. Recorded
-  as a GOC `WRONG_TERM` defect on the term's `definition` slot with `requested_change: CHECK`,
-  confidence SUSPECTED, and a `proposed_new_terms` entry for a V(D)J recombination activating
-  complex under GO:0032993.
+- **GO:0097519 DNA recombinase complex → ACCEPT with a source defect.** *(Superseded — see
+  "Independent review fixes" below: the row is now MODIFY with an NTR replacement.)* The
+  annotation is right in spirit (RAG2 is part of the RAG heterotetramer), but the term's own
+  definition describes a RecA/RAD51-type strand-exchange filament, which the RAG complex is
+  not. Recorded as a GOC `WRONG_TERM` defect on the term's `definition` slot with
+  `requested_change: CHECK`, confidence SUSPECTED, and a `proposed_new_terms` entry for a
+  V(D)J recombination activating complex under GO:0032993.
 - **Ten phosphoinositide rows → UNDECIDED, not ACCEPT.** The binding is real but every piece
   of evidence traced here is murine or By-similarity; UniProt's DOMAIN text is ECO:0000250
   throughout. One OPEN `full_text_request` is attached to the GO:0035091 IEA row asking which
   species' protein and which assay PMID:15964836 used.
 - **Remaining validation warnings:** one environment artifact (a deprecated `UV_NATIVE_TLS`
   variable in the reference-validation subprocess), and "No annotations reference available
-  deep research files". The second is intentional: the Affinage record was assessed as
-  LOW_QUALITY and supports no annotation in this review.
+  deep research files". *(The second was cleared in the independent-review pass below, by
+  citing the record's murine structural summary on the one row that relies on it.)*
+
+## Independent review fixes
+
+An independent reviewer read the first pass; the points raised and what was changed:
+
+- **GO:0097519 DNA recombinase complex: ACCEPT → MODIFY.** ACCEPTing the row while arguing in
+  the same `reason` that the term's definition (a RecA/RAD51-type strand-exchange filament)
+  does not describe the RAG heterotetramer put the action at odds with the reason. The row is
+  now `MODIFY` with `proposed_replacement_terms: [{id: NTR, label: V(D)J recombination
+  activating complex}]`, which is how the schema names a term that does not exist yet (the
+  label must begin with the `proposed_name` of the `proposed_new_terms` entry, and the
+  validator checks that). The replacement is a lateral definitional correction, not a
+  refinement to a descendant. `core_functions[0].in_complex` no longer names GO:0097519;
+  the complex is described in prose in that core function's `description` until the proposed
+  term exists, since `core_functions` has no `proposed_in_complex` slot. The GOC
+  `WRONG_TERM`/`definition` source defect is unchanged, and a `propagation_review` was added,
+  which the IBA-MODIFY check requires.
+- **GO:0170053 nuclease activator activity: IDA → IGI with RAG1 (UniProtKB:P15918), and the
+  quotes replaced.** The "enhances RAG1 cleavage activity hundreds of fold" sentence is
+  PMID:34644584's Introduction citing earlier (largely murine) work, not a result of that
+  study, so it was dropped from `supported_by`. The row now quotes Results: the 293T-CJ
+  reporter comparison with and without RAG2 ("In the absence of RAG2 ... the recombination
+  level increased more than 1100 fold"), the authors' own conclusion that RAG2 stimulates RAG
+  activity by overcoming RAG1 aggregation, and the interaction-interface mutant. Those
+  readouts score RAG2's effect on RAG1 rather than a nuclease assay on RAG2, so IGI with RAG1
+  is the fitting code. The row was not dropped: the activation is large, human, and
+  mechanistically tied to RAG1 binding. PMID:39560443 is the one in vitro human cleavage assay
+  available here, but it has no RAG1-only arm, so it is cited as context only.
+- **`core_functions[0]`: `contributes_to_molecular_function` GO:0004520 removed.** Asserting
+  both GO:0170053 and `contributes_to` DNA endonuclease activity mixes two incompatible models
+  of a non-catalytic subunit, and no annotation row backed the second. The activator model was
+  kept, because it is the one this review's evidence measures, and the choice is now stated in
+  the core function's `description`.
+- **GO:0005654 nucleoplasm: reasons corrected on both rows.** The claim that nucleoplasm is "no
+  more informative than nucleus" was wrong — it is a more specific child. Both rows stay
+  `KEEP_AS_NON_CORE`, now on the right ground: the ARBA row is a machine-learning refinement
+  and the Reactome row is a traceable-author statement, and neither rests on an assay that
+  resolves the nucleoplasm from chromatin, so neither should become the review's core location
+  claim.
+- **Deep-research warning cleared honestly.** The Affinage record's species-labelled summary of
+  the murine RAG1-RAG2 crystal structure (the (RAG1-RAG2)2 heterotetramer architecture) is now
+  cited on the GO:0097519 MODIFY row, where that architecture is exactly what makes the term's
+  definition fail. Its `reference_review` was updated to say so; nothing else in the review
+  rests on the record, and no claim about the human protein is taken from it.
+
+Validation after the fixes: valid, with only the environment's deprecated `UV_NATIVE_TLS`
+warning from the reference-validation subprocess. The deep-research warning is gone.

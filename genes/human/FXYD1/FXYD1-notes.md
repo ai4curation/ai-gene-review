@@ -178,3 +178,24 @@ ontology/convention issue rather than an FXYD1-specific error; raise it once for
   regulator activity rather than removed; GO:0141108 is a verified ancestor of the channel terms
   (channel regulator activity is_a transporter regulator activity), so this is a generalisation that
   does not dispute the PAINT node placement. The PANTHER tree extract could not be generated here.
+
+## Independent review fixes (2026-12-12)
+
+- `description` is now biology only. The removed curation remark: the FXYD-family signature terms that
+  describe FXYD1 as a channel regulator (GO:0017080 x3, GO:0099106) are revised in this review, by
+  MODIFY to GO:0141108 transporter regulator activity.
+- The NEW row for GO:1903406 regulation of P-type sodium:potassium-exchanging transporter activity
+  was dropped. OLS confirms GO:1903406 is_a GO:2000649 is_a GO:1902305 regulation of sodium ion
+  transmembrane transport, which the gene already carries (IEA, ACCEPT), and a NEW term below a carried
+  term is redundant. MODIFY of the GO:1902305 row was not used because that row's own evidence is an
+  Ensembl Compara projection of the mouse term, which does not show the pump-specific claim; TOO_GENERAL
+  was not used because GO:1902305 is respectably specific. The human evidence (PMID:26429909, 21449573)
+  stays on the GO:1902305 row, and core_functions now names GO:1902305 as the core process. A GO curator
+  could still make a direct IDA to GO:1903406 from PMID:26429909.
+- The GO:1903278 rows and the GO:0043269 TOO_GENERAL row now point to the GO:1902305 row rather than
+  to the dropped NEW row; the GO:1903278 reasons state that the positive sign holds only for
+  phosphorylated FXYD1. (The per-row table above still lists those rows as MODIFY to GO:1903406; the
+  review keeps them as KEEP_AS_NON_CORE.)
+- The NEW GO:0141108 row was kept. It is the same term as the four MODIFY replacements, not an extra
+  claim; it adds the one direct human experimental basis (IDA, PMID:26429909), whereas every MODIFYed
+  row is IBA, IEA or ISS. Its reason now says so.

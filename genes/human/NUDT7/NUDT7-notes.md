@@ -162,3 +162,15 @@ human substrate specificity.
   material not read). The negated GO:0140933 row is ACCEPTed on the same paper.
 - PMID:30143643: knockdown in normal human chondrocytes disrupts lipid homeostasis, but the readouts
   are downstream cellular phenotypes, so no new biological-process row was proposed from it.
+
+## Independent review fixes (2026-12-12)
+
+- `description` is now biology only. The removed curation remarks: human-protein evidence for NUDT7 is
+  limited to tissue expression, crystal structures and enzyme assays from inhibitor-discovery work, and
+  the rest of the annotation set rests on inference from mouse Nudt7; the U8 snoRNA binding rows are
+  questioned here (MARK_AS_OVER_ANNOTATED, see above).
+- core_functions: the PMID:31060360 quote no longer includes the assay-buffer description. The cached
+  full text has no Results sentence stating that human NUDT7 hydrolyses acetyl-CoA (the Results report
+  only inhibitor IC50 values in "a NUDT7 enzymatic activity assay"), so the quote is now the Methods
+  clause naming the acetyl-CoA hydrolysis assay, paired with the Methods sentence identifying the
+  construct as human NUDT7 (residues 14-235).

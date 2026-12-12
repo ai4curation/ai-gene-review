@@ -222,9 +222,12 @@ Problems:
    are rat, but nothing in the narrative distinguishes them from the human-cell
    work. Its one-line "Current model" presents all of it as human BCAT1 biology.
 5. Its localization grounding (`GO:0005829 cytosol`, `GO:0005764 lysosome`,
-   `GO:0005694 chromosome`) is defensible, but `GO:0005764` should be the
-   membrane term (`GO:0005765`) on PMID:40924473's wording, and `GO:0005694` is
-   an over-read of "localizes to mitotic structures" in PMID:36260995.
+   `GO:0005694 chromosome`) is defensible, but it does not record that the
+   lysosomal localisation is conditional on BCR/TLR9 stimulation, and
+   `GO:0005694` is an over-read of "localizes to mitotic structures" in
+   PMID:36260995. *(Corrected in the independent-review pass below: `GO:0005764`
+   is the right term under `projects/ORGANELLES.md`, and this file's earlier
+   preference for `GO:0005765` was the error.)*
 6. It never mentions the reversibility of the reaction, which is the single most
    important fact for deciding between `GO:0006550`/`GO:0006552`/`GO:0006574`
    and `GO:0009082` — and the one point on which the ancient TAS rows turn out
@@ -284,5 +287,59 @@ Deviations from the verdicts proposed earlier in these notes, and why:
   neurodevelopmental process from PMID:41029903, which fails the participation standard.
 - **Remaining validation warnings:** the environment's deprecated `UV_NATIVE_TLS` variable;
   the expected missing-PANTHER-tree warning; the intentional GO:0005737 action split described
-  above; and "No annotations reference available deep research files", which is intentional
-  because the Affinage record is LOW_QUALITY and supports no annotation.
+  above; and "No annotations reference available deep research files". *(The last was cleared
+  in the independent-review pass below, by citing the record's B-cell lysosomal finding on the
+  GO:0005764 row.)*
+
+## Independent review fixes
+
+An independent reviewer read the first pass; the points raised and what was changed:
+
+- **NEW lysosomal location: GO:0005765 lysosomal membrane → GO:0005764 lysosome.** BCAT1 is
+  soluble, has no transmembrane segment and no lysosomal targeting sequence, no named integral
+  partner tethers it, and it reaches the organelle only after BCR/TLR9 costimulation. Under
+  rule 7 of `projects/ORGANELLES.md` that is regulated recruitment, which stays at the root
+  organelle; the membrane term would imply a constitutive membrane component. The row stays
+  `NEW`/IDA on PMID:40924473, framed as a conditional, non-core location and still absent from
+  `core_functions.locations`. The `full_text_request` reason became `CHECK_FIGURES_TABLES`:
+  the cached full text already validates the snippet, so a `VERIFY_SNIPPET_IN_CONTEXT` request
+  would close itself without anyone reading the colocalisation figures, which is what is
+  actually wanted. The AFFINAGE `WRONG_TERM` defect that repointed GO:0005764 → GO:0005765 was
+  deleted (the record's term was right), and the `reference_review` note was corrected: what
+  the record omits is that the localisation is stimulation-dependent, not the compartment.
+- **`core_functions[1]` (GO:0016209 antioxidant activity + GO:0051983 regulation of chromosome
+  segregation) removed.** The peroxidase-like CXXC activity is a single-laboratory, cell-free,
+  catalysis-independent result whose own authors hedge ("The biochemical data presented
+  suggest ..."), with no rate, no comparison with a dedicated cellular peroxidase and no
+  independent replication, and the mitotic role runs through the same activity. Both `NEW`
+  rows are kept — the evidence is good enough for an annotation — but are now explicitly
+  framed in their `reason` as a secondary, moonlighting module held out of `core_functions`
+  until replicated outside the originating group. `core_functions` therefore holds the
+  transaminase function alone.
+- **GO:0030170 pyridoxal phosphate binding: `original_reference_id` PMID:42520105 →
+  PMID:16141215.** PMID:42520105's quotable claims are about the S123 phosphorylation site;
+  PMID:16141215 is the hBCATc structural study and the paper UniProt's cofactor
+  (ECO:0000269|PubMed:16141215) and Lys-222 modified-residue entries point at. Its cached
+  entry is abstract-only and the abstract does not name PLP, so the row cites the structural
+  sentence verbatim, keeps the UniProt COFACTOR and MOD_RES lines, keeps PMID:42520105 as
+  secondary context, and carries an OPEN `FIND_SUPPORT` request for the cofactor and
+  Schiff-base statement from the full text.
+- **GO:0005739 mitochondrion IBA: the missing-tree gap stated plainly.** The `reason` now says
+  outright that no PANTHER tree placement is cited because none could be obtained here (the
+  PANTHER host is unreachable, `just phylo human BCAT1` cannot run, no `BCAT1-phylo.yaml`
+  exists to quote), that the validator's warning on this row therefore stands and is expected,
+  and that it should be closed by running `just phylo` where PANTHER is reachable rather than
+  by weakening the verdict.
+- **`core_functions[0].directly_involved_in`: GO:0009081 dropped.** It is an ancestor of the
+  four process terms already listed (GO:0006550, GO:0006552, GO:0006574 via branched-chain
+  amino acid catabolic process, and GO:0009082), confirmed in OLS, so it was redundant.
+  GO:0006536 glutamate metabolic process is not under it and stays.
+- **Deep-research warning cleared honestly.** The Affinage record's B-cell lysosomal finding
+  states the conditional, stimulation-dependent recruitment the GO:0005764 row rests on, so it
+  is cited there beside the primary evidence, and the `reference_review` was updated to say
+  which single claim is used.
+
+Validation after the fixes: valid, with three warnings — the environment's deprecated
+`UV_NATIVE_TLS` variable, the expected missing-PANTHER-tree warning on the GO:0005739 row, and
+the pre-existing GO:0005737 cytoplasm action split described above. The deep-research warning
+is gone.
