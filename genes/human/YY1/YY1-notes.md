@@ -32,6 +32,10 @@ biology the core function: [PMID:21729784, "Specific YY1-to-RNA and YY1-to-DNA
 contacts are required to load Xist particles onto X. YY1 interacts with Xist RNA
 through Repeat C."]
 
+The Human Protein Atlas YY1 subcellular page for ENSG00000100811-YY1 reports:
+"Mainly localized to the nucleoplasm. In addition localized to the nucleoli
+fibrillar center and nuclear bodies."
+
 The IFNB1 rows are target-specific. The remote-control promoter paper places YY1
 and YY2 at the far-upstream HS1/HS2 sites [PMID:16260628, "Our present study
 delineates the interplay of factors YY1 and YY2 as it occurs at the sites at -3
