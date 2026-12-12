@@ -28,3 +28,9 @@ expression markedly affects the proliferation and apoptosis of hCMEC/D3 cells" a
 that similar results followed ZO-1 perturbation [PMID:29771433], while the second
 used E-cadherin-BirA* to biotinylate "neighboring proteins, whether they interact
 with it directly or indirectly" [PMID:25468996].
+
+ZO-1 also has a direct actin-filament-binding activity that is not present in the
+current GOA file. UniProt maps this to a C-terminal actin-binding region, and the
+cached primary abstracts report that a GST fusion of the ABR "can bind directly
+to F-actin in vitro" [PMID:12354695] and that "the unique proline-rich C-terminal
+half of ZO-1 cosediments with F-actin" [PMID:9792688].
