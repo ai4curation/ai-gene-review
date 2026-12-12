@@ -25,7 +25,7 @@ members, so the second domain is checked separately by a pairwise alignment
 -0.5) of the reference
 sequence against the leaf sequence that follows the first domain.
 
-Output: ``<FAMILY>-tree-msa-check.txt``.
+Output: ``<FAMILY>-tree-check.txt``.
 """
 
 from __future__ import annotations
@@ -373,6 +373,30 @@ def main() -> None:
             add(f"  {tree.label(leaf)}: first {pats[leaf]}, second {tail_pat[leaf]} "
                 f"({tail_detail[leaf]}) ({org})")
 
+    # ---- the proton donor/acceptor position across both domains -------------------------
+    act = [p for p in order if "active site" in sites[p]]
+    if act:
+        idx = order.index(act[0])
+        tag = f"{ref_seq[act[0] - 1]}{act[0]}"
+        add("")
+        add(f"## Leaves without the reference residue at the {tag} column (active site)")
+        lacking = [x for x in leaves if pats[x][idx] != ref_pat[idx]]
+        add(f"{len(lacking)} of {len(leaves)} leaves lack {tag[0]} at the first-domain {tag} column; "
+            "by subfamily: " + ", ".join(
+                f"{k}={v}" for k, v in sorted(Counter(tree.sf(x) for x in lacking).items())))
+        add("columns: leaf; first|second domain pattern; PANTHER sequence length; whether the "
+            "PANTHER sequence equals the current UniProt sequence; parent node")
+        for leaf in lacking:
+            seq = ungapped(msa[leaf])
+            r = requests.get(f"https://rest.uniprot.org/uniprotkb/{tree.acc(leaf)}.fasta", timeout=120)
+            current = "".join(r.text.splitlines()[1:]) if r.ok else ""
+            same = "no current UniProt entry" if not current else str(current == seq)
+            second = tail_pat.get(leaf, "no second domain")
+            also = "" if leaf not in tail_pat else (
+                f"; second domain has {tail_pat[leaf][idx]} there")
+            add(f"  {tree.label(leaf)}: {pats[leaf]}|{second}{also}; {len(seq)} aa; "
+                f"same as UniProt: {same}; parent {tree.label(tree.parent[leaf])}")
+
     # ---- targeting proxies for cellular-component rows --------------------------------
     add("")
     add("## Targeting proxies (from the MSA sequences)")
@@ -430,8 +454,8 @@ def main() -> None:
         add(f"  {r['geneProductId']} {r['symbol']} {r['qualifier']} {r['goId']} "
             f"{r['goEvidence']} {r['reference']} {r['assignedBy']} {with_ or '-'}")
 
-    (HERE / f"{FAMILY}-tree-msa-check.txt").write_text("\n".join(out) + "\n")
-    print(f"wrote {FAMILY}-tree-msa-check.txt ({len(out)} lines)", file=sys.stderr)
+    (HERE / f"{FAMILY}-tree-check.txt").write_text("\n".join(out) + "\n")
+    print(f"wrote {FAMILY}-tree-check.txt ({len(out)} lines)", file=sys.stderr)
 
 
 if __name__ == "__main__":
