@@ -142,6 +142,106 @@ def test_no_provider_deadline_is_named() -> None:
     )
 
 
+def _run(coro):
+    import asyncio
+
+    return asyncio.run(coro)
+
+
+def test_bound_expiry_reports_the_bound_and_exits_4(capsys) -> None:
+    """The bound really elapsed: name it, print the job id, exit 4."""
+    mod = _load(_GoodProvider)
+
+    async def never_finishes(self, client, jid, timeout, poll_interval):
+        import asyncio
+
+        await asyncio.sleep(3600)
+
+    poll = mod._bounded_poll(never_finishes, 0.05)
+    with pytest.raises(SystemExit) as exc:
+        _run(poll(_GoodProvider(), None, "job-123", None, 0.01))
+    assert exc.value.code == 4
+    err = capsys.readouterr().err
+    assert "stopped polling job job-123" in err
+    assert "NOT" in err  # the job was not cancelled
+
+
+def test_read_timeout_inside_the_poll_is_not_the_bound(capsys) -> None:
+    """A transport timeout 'early' must propagate, not be misreported as the bound.
+
+    On 3.11+ ``asyncio.TimeoutError`` is ``TimeoutError``, which aiohttp raises on a
+    read timeout. Discriminating on elapsed time is the only thing separating the two.
+    """
+    mod = _load(_GoodProvider)
+
+    async def read_timeout(self, client, jid, timeout, poll_interval):
+        raise TimeoutError("read timeout")
+
+    poll = mod._bounded_poll(read_timeout, 21600)
+    with pytest.raises(TimeoutError):
+        _run(poll(_GoodProvider(), None, "job-123", None, 0.01))
+    assert "stopped polling" not in capsys.readouterr().err
+
+
+def test_the_poll_passes_the_no_provider_deadline_through() -> None:
+    """The provider must never see a deadline it would cancel the job on."""
+    mod = _load(_GoodProvider)
+    seen = {}
+
+    async def record(self, client, jid, timeout, poll_interval):
+        seen["timeout"] = timeout
+        return "report"
+
+    poll = mod._bounded_poll(record, 60)
+    assert _run(poll(_GoodProvider(), None, "job-123", 5, 0.01)) == "report"
+    assert seen["timeout"] == mod.NO_PROVIDER_DEADLINE_SECONDS
+
+
+@pytest.mark.parametrize("payload", [{"job": None}, {"job": [1, 2]}, [1, 2], "nope"])
+def test_describe_job_survives_an_unknown_response_shape(
+    payload, monkeypatch, capsys
+) -> None:
+    """The identity check is advisory: no response shape may abort before polling."""
+    import contextlib
+    import io
+    import json as _json
+
+    mod = _load(_GoodProvider)
+    monkeypatch.setenv("OPENSCIENTIST_API_KEY", "k")
+
+    @contextlib.contextmanager
+    def fake_urlopen(req, timeout=None):
+        yield io.BytesIO(_json.dumps(payload).encode())
+
+    monkeypatch.setattr(mod.urllib.request, "urlopen", fake_urlopen)
+    mod._describe_job("job-123")  # must return, not raise
+    assert "job-123" in capsys.readouterr().err
+
+
+def test_describe_job_prints_the_query_when_the_shape_is_known(
+    monkeypatch, capsys
+) -> None:
+    """The pairing check still has to work for the shape the server does return."""
+    import contextlib
+    import io
+    import json as _json
+
+    mod = _load(_GoodProvider)
+    monkeypatch.setenv("OPENSCIENTIST_API_KEY", "k")
+
+    @contextlib.contextmanager
+    def fake_urlopen(req, timeout=None):
+        yield io.BytesIO(
+            _json.dumps({"job": {"query": "does lys-1 hydrolyse X", "status": "running"}}).encode()
+        )
+
+    monkeypatch.setattr(mod.urllib.request, "urlopen", fake_urlopen)
+    mod._describe_job("job-123")
+    err = capsys.readouterr().err
+    assert "does lys-1 hydrolyse X" in err
+    assert "running" in err
+
+
 @pytest.mark.integration
 def test_real_provider_still_matches_the_patch() -> None:
     """Runs only where deep-research-client is installed; fires on a version bump."""

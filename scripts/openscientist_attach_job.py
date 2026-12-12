@@ -70,6 +70,12 @@ DEFAULT_MAX_WAIT_SECONDS = 6 * 60 * 60
 
 API_BASE = "https://www.openscientist.io/api/v1"
 
+#: Fraction of ``max_wait`` that must have elapsed before an ``asyncio.TimeoutError``
+#: out of the poll is attributed to this script's bound rather than to a read timeout
+#: inside it. Not 1.0: ``asyncio.wait_for`` fires on the first loop iteration at or
+#: after the deadline, so the measured elapsed time can sit a hair under it.
+ELAPSED_TOLERANCE = 0.99
+
 #: Private provider attributes this script patches. Guarded at startup so that an
 #: upstream rename fails loudly here rather than silently doing nothing.
 PATCHED_ATTRS = ("_submit_job", "_poll_until_done", "_cancel_job")
@@ -148,7 +154,16 @@ def _describe_job(job_id: str) -> None:
     except (urllib.error.URLError, OSError, ValueError) as exc:
         print(f"attach: could not fetch job {job_id} ({exc}); polling anyway", file=sys.stderr)
         return
-    body = payload.get("job", payload) if isinstance(payload, dict) else {}
+    body = payload.get("job", payload) if isinstance(payload, dict) else payload
+    if not isinstance(body, dict):
+        # Advisory means advisory: a response shape we do not recognise
+        # ({"job": null}, {"job": [...]}, a bare list) must not cost the job.
+        print(
+            f"attach: job {job_id} lookup returned {type(body).__name__}, not an object; "
+            "cannot confirm the pairing. Polling anyway",
+            file=sys.stderr,
+        )
+        return
     query = body.get("query") or body.get("prompt") or "(no query field in response)"
     if isinstance(query, str) and len(query) > 600:
         query = query[:600] + " ...[truncated]"
@@ -162,6 +177,42 @@ def _describe_job(job_id: str) -> None:
         "since the report body comes from the job and the output path from the args",
         file=sys.stderr,
     )
+
+
+def _bounded_poll(orig_poll, max_wait: int):
+    """Wrap the provider's poll in our own bound, replacing its deadline-and-cancel.
+
+    Module level, not a closure in ``main``, so both exits can be tested offline.
+    """
+
+    async def _poll(self, client, jid, timeout, poll_interval):
+        import asyncio
+        import time
+
+        started = time.monotonic()
+        try:
+            return await asyncio.wait_for(
+                orig_poll(self, client, jid, NO_PROVIDER_DEADLINE_SECONDS, poll_interval),
+                timeout=max_wait,
+            )
+        except asyncio.TimeoutError:
+            # On 3.11+ asyncio.TimeoutError *is* TimeoutError, which aiohttp raises on a
+            # read timeout inside the poll. Only our own bound can have elapsed by now;
+            # anything earlier is a transport timeout and must not be reported as the
+            # bound, or the tool that exists to separate "queued" from "hung" gives a
+            # false diagnosis and loses the job id.
+            if time.monotonic() - started < max_wait * ELAPSED_TOLERANCE:
+                raise
+            print(
+                f"attach: stopped polling job {jid} after {max_wait}s "
+                f"(--max-wait-seconds / OPENSCIENTIST_ATTACH_MAX_WAIT). The job was NOT "
+                f"cancelled and may still be running; re-attach with:\n"
+                f"  uv run python scripts/openscientist_attach_job.py {jid} <same args>",
+                file=sys.stderr,
+            )
+            raise SystemExit(4) from None
+
+    return _poll
 
 
 def main() -> int:
@@ -194,30 +245,12 @@ def main() -> int:
     async def _submit(self, client, query, max_iterations, *args, **kwargs):
         return job_id
 
-    async def _poll(self, client, jid, timeout, poll_interval):
-        import asyncio
-
-        try:
-            return await asyncio.wait_for(
-                orig_poll(self, client, jid, NO_PROVIDER_DEADLINE_SECONDS, poll_interval),
-                timeout=max_wait,
-            )
-        except asyncio.TimeoutError:
-            print(
-                f"attach: stopped polling job {jid} after {max_wait}s "
-                f"(--max-wait-seconds / OPENSCIENTIST_ATTACH_MAX_WAIT). The job was NOT "
-                f"cancelled and may still be running; re-attach with:\n"
-                f"  uv run python scripts/openscientist_attach_job.py {jid} <same args>",
-                file=sys.stderr,
-            )
-            raise SystemExit(4) from None
-
     async def _no_cancel(self, client, jid):
         return None
 
     if job_id != "submit":
         osp.OpenScientistProvider._submit_job = _submit
-    osp.OpenScientistProvider._poll_until_done = _poll
+    osp.OpenScientistProvider._poll_until_done = _bounded_poll(orig_poll, max_wait)
     osp.OpenScientistProvider._cancel_job = _no_cancel
 
     from deep_research_client.cli import main as cli_main
