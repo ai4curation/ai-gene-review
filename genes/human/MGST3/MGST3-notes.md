@@ -4,11 +4,10 @@
 
 MGST3 is the mitochondrial PTHR10250:SF26 MAPEG enzyme. UniProt now records it
 at the mitochondrial outer membrane and cautions that the older ER assignment
-for "microsomal GST-III" was based on sequence similarity and has been replaced.
-The human review therefore accepts mitochondrial outer membrane, treats the
-mitochondrion root as too general, and marks the PTHR10250 ER and nuclear
-envelope IBA rows as over-propagated from the vertebrate ALOX5AP/LTC4S/MGST2
-branches.
+for "microsomal GST-III" was based on sequence similarity. The human review
+therefore accepts mitochondrion and mitochondrial outer membrane, and marks the
+PTHR10250 ER and nuclear-envelope IBA rows as over-propagated from the
+vertebrate ALOX5AP/LTC4S/MGST2 branches.
 
 The original MGST3 discovery paper found that baculovirus-expressed microsomal
 GST-III "possess[es] glutathione-dependent peroxidase activity" and can
