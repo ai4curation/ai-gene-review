@@ -30,5 +30,6 @@ Term notes
   The abstract-only rat source reports increased SUN1 protein abundance after mandibular distraction
   osteogenesis, along with FAK1, NESPRIN1, LAMIN A/C, BMP-2, SMAD1 phosphorylation and alkaline phosphatase.
   That is a distal expression response, so the row is MARK_AS_OVER_ANNOTATED rather than evidence that SUN1
-  acts at the first mechanical-detection step. No GO:0050982 detection of mechanical stimulus row should be
-  added from the current evidence.
+  itself performs a defined response-to-mechanical-stimulus process. SUN1-specific knockdown/rescue data
+  point to reverse force transmission through the LINC anchor, not a separate broad response BP; no GO:0050982
+  detection of mechanical stimulus row should be added from the current evidence.

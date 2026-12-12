@@ -18,6 +18,6 @@
   nesprins in the LINC bridge.
 - PMID:18396275 supports SUN1/2-KASH1/2/3 binding and shared LINC-dependent fibroblast stiffness; it perturbs
   all SUN/KASH LINC bridges rather than isolating SUN2-specific mechanical sensing. SUN2 should be treated
-  as a LINC force transmitter and nuclear-positioning adaptor, not as a first-step GO:0050982 mechanical
-  detector. No broad GO:0009612 response-to-mechanical-stimulus row is present, and none should be added from
-  the current evidence.
+  as a LINC force transmitter and nuclear-positioning adaptor; current evidence does not establish that
+  SUN2 itself performs a GO:0009612 response-to-mechanical-stimulus process, and no GO:0050982 detection
+  of mechanical stimulus row should be added from the current evidence.
