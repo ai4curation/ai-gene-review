@@ -53,11 +53,14 @@ over the Pernas/Blank/Kelly MAF1 primary literature.
 
 ## Curation decisions
 
-- Mark the EXP row to `GO:0020005` `UNDECIDED`, because the PVM localization
-  evidence is visual in the Figure 5A-B anti-HA image panels themselves. The
-  cached caption identifies the chimeric HA-MAF1RHa1/HA-MAF1RHb1 transfections
-  and the main text says TgMAF1RHa1 localized like the positive TgMAF1RHb1
-  control, but neither cached passage explicitly describes a PVM membrane ring.
+- Accept the EXP row to `GO:0020005` with an explicit transitive argument:
+  TgMAF1RHa1 localized like the positive TgMAF1RHb1 control, PMID:26920761's
+  Introduction describes MAF1 proteins as dense granule proteins at the PVM, the
+  chimeric construct keeps the MAF1a1 C-terminal transmembrane segment, and
+  Swiss-Prot curated the PVM location for S8GJB7 from that same paper. The
+  Figure 5A-B panels are still worth checking directly because the cached
+  caption names the HA-MAF1RHa1/HA-MAF1RHb1 transfections but does not spell out
+  the anti-HA PVM signal.
 - Accept the UniProtKB-SubCell IEA row to `GO:0020005`, which maps the reviewed
   UniProt entry's curated parasitophorous-vacuole-membrane statement.
 - Do not add host-mitochondrial association or parasite growth annotations to
@@ -69,3 +72,6 @@ over the Pernas/Blank/Kelly MAF1 primary literature.
 - The endogenous biological role remains a real biology gap: the MAF1a family
   has a weak ADP-ribose-binding macro-domain and shared MICOS/MIB interaction,
   but its ancestral role is still unresolved.
+- Suggested follow-up experiments now pair with that `WHOLLY_DARK` gap: delete
+  or specifically perturb MAF1a1 in a ME49 background and identify endogenous
+  MAF1a1 complexes and potential ADP-ribosylated targets.
