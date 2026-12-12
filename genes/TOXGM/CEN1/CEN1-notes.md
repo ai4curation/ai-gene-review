@@ -43,3 +43,6 @@ manual literature review built from the UniProt record and primary papers cached
   the outer centrosome core, not a myosin II complex subunit.
 - No BP annotation is proposed until CEN1 itself is perturbed or a direct TgCEN1
   effector is identified in vivo.
+- The paired knowledge gap and suggested experiment ask for a direct CEN1 perturbation
+  to test whether calcium-dependent CEN1/SFI1 binding controls outer-core assembly or
+  daughter-cell budding.
