@@ -7,7 +7,7 @@ Frizzled receptors that can rescue beta-catenin signaling in Frizzled-mutant hum
 Wnt ligands.
 
 Several FZD5 rows represent receptor regulation rather than a distinct core function. PMID:19643732
-describes CVAK104/AAK1-mediated lysosomal degradation of FZD5, PMID:22895187 identifies RNF43 as an
+describes CVAK104/SCYL2-mediated lysosomal degradation of FZD5, PMID:22895187 identifies RNF43 as an
 E3 ligase that induces Wnt-receptor endocytosis, and PMID:22575959 makes the same kind of turnover
 claim for ZNRF3. Reactome events also describe WNT5A-dependent internalization of FZD2/FZD5/ROR2 and
 WNT3A-stimulated internalization of FZD5:p-LRP6.
