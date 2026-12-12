@@ -98,7 +98,8 @@ core FNTB function.
   heterodimer, and FNTB is the catalytic subunit contributing that activity.
 - IEA to less-specific ancestors (catalytic activity GO:0003824, prenyltransferase activity
   GO:0004659, protein prenyltransferase activity GO:0008318): correct but subsumed by the specific
-  GO:0004660 → MODIFY / MARK as less informative (kept; replaced by the specific term).
+  GO:0004660. All three are now `TOO_GENERAL` (see the correction below); none has evidence of
+  its own for the farnesyl-specific term.
 - IEA GO:0004660 (GO_REF:0000120, from Q02293 rat ortholog / RHEA / EC): correct, redundant with
   the experimental term → ACCEPT (redundant but correct).
 - cytosol (TAS Reactome): ACCEPT — FTase is a soluble cytosolic enzyme.
@@ -136,11 +137,19 @@ Changes and why:
   `TOO_GENERAL`. A MODIFY needs the row's own evidence for the deeper term, and an ARBA
   association rule has none: CLAUDE.md lists ARBA output as an unvetted prediction that
   cannot support a specific function.
-- **`GO:0003824` and `GO:0008318` keep `MODIFY`**, and the reasons now say why the two
-  InterPro rows are treated differently from the ARBA one: FNTB matches IPR026872, which
-  is InterPro's entry for the farnesyltransferase beta subunit itself, so the signature
-  behind those rows does reach `GO:0004660` and the InterPro2GO mapping is what stops
-  short. That is a mapping request GO/InterPro can act on, which is what MODIFY is for.
+- **`GO:0003824` and `GO:0008318`: `MODIFY` → `TOO_GENERAL`.** An earlier pass kept MODIFY on
+  these two rows on the grounds that FNTB matches IPR026872, InterPro's entry for the
+  farnesyltransferase beta subunit itself, so the signature behind them reached `GO:0004660`.
+  **That attribution was wrong** (caught in PR review, corrected 2026-12-12). Per
+  `FNTB-goa.tsv` the WITH/FROM values are `InterPro:IPR001330` (Prenyltrans) on `GO:0003824`
+  and `InterPro:IPR045089` (PGGT1B-like) on `GO:0008318`; IPR026872 (FTB) is behind the
+  `GO:0005965` complex row only. Both of those signatures are shared with PGGT1B and RABGGTB
+  in this corpus, which carry the identical IPR001330 → `GO:0003824` and IPR045089 →
+  `GO:0008318` rows, so neither row has evidence of its own for the farnesyl-specific term and
+  neither can be MODIFY. The mappings are also correctly pitched as they stand: remapping
+  IPR045089 to `GO:0004660` would push farnesyltransferase activity onto a
+  geranylgeranyltransferase and a Rab geranylgeranyltransferase beta subunit. These are
+  therefore the same case as the FNTA `GO:0008318` row, not its mirror.
 - **`GO:0004660` IEA (`GO_REF:0000120`) keeps `ACCEPT`**, and the `enables` qualifier
   concern is now recorded as a `WRONG_QUALIFIER` source defect (`enables` →
   `contributes_to`) rather than left in prose. The evidence that FNTB cannot act alone is
@@ -150,10 +159,19 @@ Changes and why:
   `KEEP_AS_NON_CORE` → `MARK_AS_OVER_ANNOTATED`, with a `WRONG_TERM` source defect. The
   term is defined as binding and increasing the activity of an *acetyltransferase*;
   HDAC6 is a deacetylase, so read as defined the claim is false, and a non-core action
-  (true but peripheral) is the wrong instrument. Searched GO via OLS for a
-  deacetylase-activator or hydrolase-activator molecular function and found none, so
-  there is nothing to MODIFY to; `requested_change: CHECK` with no `corrected_value`. The
-  same row and the same defect exist on FNTA.
+  (true but peripheral) is the wrong instrument. **Correction (2026-12-12, after PR review):**
+  an earlier pass recorded that no deacetylase-regulator molecular function exists. That was
+  wrong. `GO:0035033` histone deacetylase regulator activity is current ("Binds to and
+  modulates the activity of histone deacetylase") and is used by BHF-UCL itself on MAPK8
+  (`genes/human/MAPK8/MAPK8-goa.tsv` row for `GO:0035033`, IMP, PMID:20027304); `GO:0008047`
+  enzyme activator activity also exists, and `GO:0090045` positive regulation of deacetylase
+  activity is a closer process term than the `GO:0051345` cited before. The row still is not
+  MODIFYed, but on fit rather than availability: `GO:0035033` names histone deacetylase whereas
+  the demonstrated HDAC6 substrate here is alpha-tubulin, and `GO:0008047` is restricted to a
+  regulator that directly activates the enzyme, which loss of HDAC6 activity on removing FTase
+  from microtubules does not establish (the paper puts the microtubule contact on the alpha
+  subunit). So `requested_change: CHECK` with no `corrected_value`, but with both candidates
+  named for the curator. The same row and the same defect exist on FNTA.
 - **Added a question about one-subunit interactions.** PMID:19228685 attributes the
   microtubule contact to the alpha subunit, yet the microtubule-complex, enzyme-binding
   and HDAC6-regulation rows were made on both subunits. The reasons on those rows now say
