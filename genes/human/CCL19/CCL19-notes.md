@@ -72,9 +72,11 @@
 
 ## 2026-12-12 small-GTPase BP cleanup
 
-- Replaced the propagated `GO:0032489` / `GO:0035022` rows from PMID:12609829 with
-  `GO:0045807 positive regulation of endocytosis`: the source names Cdc42 and Rac activation as the
-  intermediate by which CCL19/CCR7 ligands induce rapid FITC-dextran uptake in mature dendritic cells.
+- Marked the propagated `GO:0032489` / `GO:0035022` rows from PMID:12609829 over-annotated because
+  the existing kept `GO:0045807 positive regulation of endocytosis` row already preserves the concrete
+  outside-branch process. The source names Cdc42 and Rac activation as the intermediate by which
+  CCL19/CCR7 ligands induce rapid FITC-dextran uptake in mature dendritic cells, without resolving a
+  narrower pinocytosis or macropinocytosis route.
 
 ## Follow-ups (out of scope for this slice)
 
