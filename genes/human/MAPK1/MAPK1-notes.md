@@ -85,6 +85,19 @@ matching the already reviewed mouse/rat-supported nicotine response rows:
 nicotine is an upstream stimulus context that can recruit ERK signaling, not
 MAPK1's primary conserved function.
 
+## 2026-12-13 MECHANOBIOLOGY pass
+
+MAPK1/ERK2 sits downstream of many mechanobiology inputs, including ECM/integrin
+and focal-adhesion signaling, rather than in the force-sensor tier. The reviewed
+focal-adhesion rows remain MARK_AS_OVER_ANNOTATED because their own sources are
+UniProt SubCell/ARBA transfer or the abstract-only Yao & Seger 2009
+compartmentalization review [PMID:19565474 "The signals of these stimuli are
+then transferred by the cascade's components to a large number of targets at
+distinct subcellular compartments"]. The MAPK1 core therefore remains MAP kinase
+activity in the cytosol and nucleus. A mechanical-stimulus BP should only be
+added from evidence that perturbs MAPK1/ERK2 itself, not from total phospho-ERK1/2
+readouts downstream of stretch, shear, matrix stiffness, or integrin-FAK.
+
 ## 2026-11-03 ORGANELLES batch 4 (mitochondrion rows)
 
 Rows: GO:0005739 IEA (GO_REF:0000107, Ensembl projection from mouse Mapk1 P63085) and TAS (PMID:19565474),

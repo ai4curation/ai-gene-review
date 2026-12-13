@@ -65,6 +65,19 @@
 - PMID:19593445 (BAD / prostate cancer): documented batch miscitation for GO:0071260
   (see projects/MISCITATIONS.md) -> UNDECIDED; reference relevance NONE, MISCITED.
 
+## 2026-12-13 MECHANOBIOLOGY pass
+
+MAPK3/ERK1 is a downstream ERK-cascade effector in mechanobiology contexts, not a
+primary mechanosensor. The GO:0071260 `cellular response to mechanical stimulus`
+IEP row remains UNDECIDED because the cited PMID:19593445 source is the
+BAD/prostate cancer paper [PMID:19593445 "increased BAD expression stimulates
+proliferation of prostate cancer cells"], so the intended 2011 UniProt batch
+source for the mechanical-stimulus row is still unknown. Rat-derived
+GIT1-dependent focal-adhesion recruitment [file:human/MAPK3/MAPK3-uniprot.txt
+"Interacts with GIT1; this interaction is necessary for MAPK3 localization to
+focal adhesions"] is retained as a peripheral ERK1 location and does not by
+itself support a mechanical-stimulus BP.
+
 ## Protein binding (GO:0005515) policy
 
 Replacement MF terms follow the MAPK1 review choices:
