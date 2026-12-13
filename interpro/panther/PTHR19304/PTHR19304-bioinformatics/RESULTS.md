@@ -49,7 +49,6 @@ Using human `ATF2` (`UniProtKB:P15336`, `SV=4`, `505` aa) as the sequence anchor
   - `105/108` (`97.2%`) carry canonical `N-x2-[A/S/T]-A-x2-[C/F/Y/S]-R` (`Asn362` conserved in `105/108`, `Ala366` in `108/108`, `Arg370` in `107/108`), including the basal chlorophyte leaf *Chlamydomonas reinhardtii* `PTN004510482` (`A0A2K3DSZ4`: `NRVTAARSR@248`).
   - `2/108` Dipteran `SF5` orthologs (*Drosophila melanogaster* `Atf-2` `Q2PE13` `RRAAASRYR@291` and *Anopheles gambiae* `A0A1S4GYW6` `WKEAAKRYR@305`) substitute `Arg` or `Trp` at the `Asn362`-equivalent column and `Tyr` at `Cys369` while preserving `Ala-Ala`, `Arg`, and the leucine zipper (`LLLLH`).
   - Only `1/108` leaf — unreviewed *Sclerotinia sclerotiorum* gene model `A7ET35` (`SS1G_08490`, `PTHR19304:SF43`) — shows a 1-residue register shift (`NARAAIKRD@399`) in the basic helix.
-- **Absence of Acetyltransferase Fold**: Across all `23` Swiss-Prot entries and `108` tree leaves, zero members contain an acetyl-CoA-binding GNAT, MYST, or p300/CBP catalytic domain; the region linking the N-terminal regulatory modules to the C-terminal bZIP domain is intrinsically disordered.
 
 ---
 
