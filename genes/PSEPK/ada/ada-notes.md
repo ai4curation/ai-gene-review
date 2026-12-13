@@ -19,3 +19,7 @@ Withdrawn the authored NEW GO:0035510 and its core-function entry: in this prote
 The N-terminal row now refines to [GO:0008172 S-methyltransferase activity](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0008172), whose definition does not constrain the donor to SAM. The row's original IPR004026 and keyword provenance are recorded in supporting_entities. A proposed substrate-specific MF names methylphosphotriester repair, corresponding to [provisional EC 2.1.1.n11](https://enzyme.expasy.org/EC/2.1.1.n11). No exact GO MF was found in current term searches or among GO:0008172 children. GO:0106363 is SAM-dependent and GO:0003886 is cytosine methylation; neither describes this reaction.
 
 Methylation remains ACCEPT and is now explicitly represented in the repair core: methyl transfer to cysteine is the repair chemistry itself, not incidental secondary activity. The description is biological rather than an assay audit. Structured questions and experiments capture promoter occupancy, methylation sensing, single-copy dosage and substrate specificity. The existing TF MF plus supported positive-regulation process are retained without an extra overlapping activator MF proposal.
+
+## 2026-12-13 proposed-term representation follow-up
+
+Aligned the methyltransferase MODIFY replacement with the exact proposed molecular function using NTR, as required by the current repository convention. GO:0008172 remains the proposed parent. The supported reaction and inferential evidence are unchanged; no new biological claim is introduced.
