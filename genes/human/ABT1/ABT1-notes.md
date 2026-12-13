@@ -15,7 +15,7 @@ In the ABT1 `ABT1-phylo.yaml` slice, all six PAINT IBD rows sit at `PTN000267771
 
 ## Transcription annotations
 
-Oda et al. characterized mouse mABT1 as a nuclear TBP-binding protein that can enhance basal transcription in a reconstituted system and reporter assays [PMID:10648625, "mABT1 significantly enhanced transcription from an adenovirus major late promoter in a reconstituted cell-free system"]. The cached paper is abstract-only and the experiments were mouse rather than direct human ABT1. I kept the transcription coactivator / Pol II process / transcription regulator complex rows as non-core mammalian evidence, kept the logically inferred positive-regulation row as non-core, and treated `GO:0006355` as too general once the more specific positive-regulation row is retained.
+Oda et al. is UniProt's source for the human ABT1 cDNA and its abstract reports that mouse mABT1 is nuclear, binds TBP, and enhances basal transcription in a reconstituted system and reporter assays [PMID:10648625, "mABT1 significantly enhanced transcription from an adenovirus major late promoter in a reconstituted cell-free system"]. The cached paper is abstract-only, so the review requests the full text to determine which assays used hABT1 versus mABT1. I kept the transcription coactivator / Pol II process / positive-regulation rows as non-core mammalian evidence, marked the Ensembl transcription-regulator-complex transfer over-annotated, and treated `GO:0006355` as too general once the more specific positive-regulation row is retained.
 
 ## Protein-binding rows
 
