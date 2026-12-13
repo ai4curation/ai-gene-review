@@ -14,7 +14,8 @@ The lytic-cycle defects in SERCA-depleted parasites are severe: no plaque format
 
 ## Existing GOA row decisions
 
-- `GO:0005388` P-type calcium transporter activity, `GO:0005524` ATP binding, `GO:0016887` ATP hydrolysis activity and `GO:0070588` calcium ion transmembrane transport are all kept as core statements. The Toxoplasma paper has direct calcium-refill evidence, while the exact Ca(2+)/ATP reaction and ATP-binding residues are Swiss-Prot homology curation from characterized animal SERCA proteins.
+- `GO:0005388` P-type calcium transporter activity and `GO:0070588` calcium ion transmembrane transport are kept as core statements. The Toxoplasma paper has direct calcium-refill evidence, while the exact Ca(2+)/ATP reaction is Swiss-Prot homology curation from a characterized animal SERCA.
+- `GO:0005524` ATP binding and `GO:0016887` ATP hydrolysis activity are retained as non-core subactivities because they are steps of the ATP-dependent calcium pump cycle rather than independent molecular functions.
 - `GO:0005789` endoplasmic reticulum membrane is accepted because endogenous TgSERCA-mAID-3HA colocalized with Der1-GFP.
 - `GO:0000166` nucleotide binding is too general beside ATP binding and P-type calcium transport.
 - `GO:0005737` cytoplasm, `GO:0012505` endomembrane system and `GO:0016020` membrane are too general beside the accepted ER membrane row.
