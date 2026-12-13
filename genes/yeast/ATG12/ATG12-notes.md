@@ -17,7 +17,8 @@
    - Asserts: `FT MUTAGEN 154 /note="F->A: Impairs conjugation to ATG5 and autophagic activity." /evidence="ECO:0000269|PubMed:16874032"`.
    - **Defect (`WRONG_STATEMENT`)**: Hanada & Ohsumi (`PMID:16874032`) explicitly demonstrate the opposite for conjugation: `"mutation at Y149 affects conjugate formation catalyzed by Atg10, an E2-like enzyme, while mutation at F154 has no effect on Atg12-Atg5 conjugate formation but its hydrophobic nature is essential for autophagy."` Only `Y149A` impairs `Atg12–Atg5` conjugation; `F154A` forms the covalent `Atg12–Atg5` conjugate normally while failing in `Atg12–Atg5·Atg16` complex assembly and `Atg8–PE` lipidation!
 
-## 3. GOA Review Decisions (`43` rows)
+## 3. GOA Review Decisions (`43` review entries covering all `44` GOA rows)
+- **Exact-duplicate GOA row collapsed (`44` GOA rows -> `43` `existing_annotations`)**: `(GO:0034274, part_of, IDA, PMID:11897782)` appears twice in `ATG12-goa.tsv`, differing only in assigning source (`ComplexPortal` `20240827` and `SGD` `20130807`).
 - **Core functions (`ACCEPT`)**: `GO:0031386` (`protein tag activity`, 4 rows), `GO:0019776` (`Atg8-family ligase activity`, `contributes_to`, 2 rows), `GO:0000045` (`autophagosome assembly`, 4 rows), `GO:0006501` (`C-terminal protein lipidation`, 1 row), `GO:0016236` (`macroautophagy`, 1 row), `GO:0034274` (`Atg12-Atg5-Atg16 complex`, 2 rows), `GO:1990234` (`transferase complex`, 1 row), `GO:0000421` (`autophagosome membrane`, 1 row), `GO:0005829` (`cytosol`, 2 rows).
 - **Refinements & Decompositions (`MODIFY`)**:
   - `GO:0008047` (`enzyme activator activity`, `IDA PMID:23503366`): `MODIFY` -> `GO:0019776` (`Atg8-family ligase activity`), because `Atg12–Atg5` stimulates `Atg3` E2 conjugase activity specifically as the E3-like Atg8-family ligase (`PMID:17986448`, `PMID:23503366`).

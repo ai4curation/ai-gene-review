@@ -9,7 +9,10 @@
   - `Atg5`-interface patch: `Phe109` (`106-NQSFAPS-112`) and `Asp114` (`111-PSPDQEV-117`).
   - Exposed C-terminal catalytic glycine: `Gly141` (`138-QAWG-141`, `FT CROSSLNK 141`).
 
-## 2. Source Defects & GOA Audit (`59` rows)
+## 2. Source Defects & GOA Audit (`59` review entries covering all `61` GOA rows)
+- **Exact-duplicate GOA rows collapsed (`61` GOA rows -> `59` `existing_annotations`)**:
+  - `(GO:0000045, involved_in, IMP, PMID:11266458)`: two identical GOA rows differing only in assigning source (`ComplexPortal` `20240827` and `UniProt` `20080707`).
+  - `(GO:0032991, part_of, ISO, GO_REF:0000096, RGD:1306306)`: two identical `GO_Central` GOA rows differing only in date stamp (`20250828` and `20260723`).
 - **UniProtKB `Q9CQY1` (`Atg12-uniprot.txt`) `CC:SUBUNIT` partner-attribution defects**:
   1. Asserts `"The ATG12-ATG5 conjugate interacts with RAB33A; this interaction is bridged by ATG16L1 and promotes ATG12-ATG5-ATG16L1 complex recruitment to phagophores (By similarity)."` — transferred from human `O94817`, where `PubMed:32960676` characterizes `RAB33B` (not `RAB33A`).
   2. Asserts `"The ATG12-ATG5 conjugate interacts with PDCD6IP (via the BRO1 domain); this interaction is bridged by ATG12 and promotes multiple PDCD6IP-mediated functions such as endolysosomal trafficking, macroautophagy and exosome biogenesis (PubMed:25686249)."` — Murrow et al. (`PMID:25686249`) demonstrate in mouse cells that the **`ATG12–ATG3` conjugate** (not `ATG12–ATG5`) binds the `BRO1` domain of `Alix`/`PDCD6IP`!
