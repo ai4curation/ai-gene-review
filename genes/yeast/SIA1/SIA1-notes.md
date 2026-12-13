@@ -143,3 +143,18 @@ Pma1 H+-ATPase; molecular mechanism unknown. I will use the BP "regulation of pr
 ## ND literature-search citations (2026-11-06)
 
 - existing_annotations[4], GO:0005575 cellular_component (ND, GO_REF:0000015), ACCEPT: the ND may be stale. SIA1-deep-research-falcon.md states that in the Huh et al. (2003) genome-wide GFP localization study (PMID:14562095) Sia1p localizes to the cytoplasm. If that is right, a localization screen identifies a location for this gene product in S. cerevisiae. GOA carries no HDA cytoplasm row for SIA1, so the falcon claim needs checking against the Huh et al. dataset before any CC annotation is made. The review action was left unchanged.
+
+### Resolution (2026-12-13)
+
+Checked the per-gene calls of the two genome-wide GFP studies. Huh et al. 2003
+[PMID:14562095], yeastgfp dataset (https://yeastgfp.yeastgenome.org/allOrfData.txt), row for
+YOR137C: `tagged / not visualized / not TAP visualized / abundance: not visualized`, with an empty
+localization summary, so the falcon claim of a Huh 2003 cytoplasmic call is wrong.
+Weill et al. 2018 [PMID:29988094], Supplementary table 1 (Europe PMC supplementary files for
+PMC6076999), row for YOR137C: tagging type SWAT (GFP placed in front of the predicted 1-27 signal
+peptide), NOP1pr-GFP `ER`, TEF2pr-mCherry `ER,vacuole`, NATIVEpr-GFP `below threshold`, known C'
+localization `below threshold`. SGD has no CC annotation from either paper (SGD makes no GO
+annotations from Weill 2018 for any gene reviewed here).
+Deciding sentence: SIA1 was not visualized in Huh 2003 and was below threshold from its native
+promoter in Weill 2018; the ER/vacuole calls come only from overexpressed N-terminal fusions that
+mask its signal peptide. The CC ND stays ACCEPT (not stale), nd_case TRUE_GAP.

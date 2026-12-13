@@ -137,3 +137,18 @@ therefore keeps the existing conservative BP-dark model.
 ## ND literature-search citations (2026-11-06)
 
 - existing_annotations[8], GO:0005575 cellular_component (ND, GO_REF:0000015), ACCEPT: the ND may be stale. UBP11-deep-research-falcon.md reports that a systematic localization study of budding-yeast DUBs places Ubp11 in the cytoplasm (cited through the Suresh et al. 2020 review). If the underlying screen is confirmed, it identifies a location for this gene product in S. cerevisiae. The primary study is not cached, so a curator should check it before adding a CC annotation. The review action was left unchanged.
+
+### Resolution (2026-12-13)
+
+Suresh et al. 2020 [PMID:33081638] is a review; its DUB table lists UBP11 as `mitochondria`, not
+cytoplasm (the falcon summary misread it). The primary screen is Weill et al. 2018 [PMID:29988094],
+Supplementary table 1 (Europe PMC supplementary files for PMC6076999), row for YKR098C: tagging
+type SWAT, NOP1pr-GFP `mitochondria`, TEF2pr-mCherry `mitochondria`, NATIVEpr-GFP `punctate`,
+known C' localization `below threshold`. Huh et al. 2003 [PMID:14562095], yeastgfp dataset, row
+for YKR098C: `tagged / not visualized / TAP visualized / abundance: low signal`. SGD has no CC
+annotation from any of these papers.
+Deciding sentence: UBP11 was not visualized in Huh 2003 and its native-promoter call in Weill 2018
+is an unresolved punctate pattern; the mitochondrial call comes only from overexpressed N-terminal
+fusions, so no location for the endogenous protein is established. The CC ND stays ACCEPT (not
+stale), nd_case TRUE_GAP. This is the borderline case of the five: two fluorophores agree on
+mitochondria, and native-level colocalization would settle it.
