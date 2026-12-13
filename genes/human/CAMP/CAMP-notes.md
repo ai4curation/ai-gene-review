@@ -6,7 +6,7 @@ PMID:9736536 reports that LL-37 permeabilizes Escherichia coli membranes, binds 
 
 The rat-transfer rows with UniProtKB:G3V8S9 in WITH/FROM trace to rat Camp cytokine and lipid-mediator phenotypes rather than to direct human CAMP assays; they were treated as indirect downstream inflammatory responses unless the same claim was independently supported for human CAMP. The transferred terms are a mixed set of regulated inflammatory outputs, including prostaglandin, cytokine and chemokine production, plus developmental and tissue-level phenotypes such as dentinogenesis and angiogenesis. These rows report responses to altered rat Camp expression, not the peptide activities of human CAMP itself.
 
-PMID:21115716 is cached as abstract-only; its abstract discusses human beta-defensin assays and mouse cathelicidin-deficient corneas, but it does not expose a direct human CAMP localization or bacterial-defense experiment.
+PMID:21115716 is cached as abstract-only; its abstract exposes a human corneal epithelial AMP-knockdown barrier assay and murine beta-defensin 3 loss in mice, but it does not expose a direct human CAMP extracellular-localization assay.
 
 PMID:12759353 supports extracellular seminal-plasma hCAP-18/ALL-38, but the cached abstract does not show a specific-granule localization assay.
 
