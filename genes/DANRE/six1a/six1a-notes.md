@@ -117,3 +117,11 @@ Q6DHF9 itself. It is not quoted as support anywhere in the review.
 
 - Added a suggested question on whether the PAINT seed for GO:0000981 at PTN000044272 should move from
   six1a to six1b once ZFIN moves the PMID:21745464 row (the IBA reason already carried the caveat).
+
+## 2026-12-13 change after CI (family cross-check)
+
+- GO:0000981 IMP (PMID:21745464): REMOVE -> MARK_AS_OVER_ANNOTATED. The PTHR10390 family review scopes
+  GO:0000981 to six1a's subfamily, and `just validate-families` treats a REMOVE as saying the term is wrong
+  for the gene. Here only the row's evidence is wrong (it is about six1b); the term stays accepted on the IBA
+  and IEA rows. The WRONG_GENE_PRODUCT source defect and its REPOINT request are unchanged. GO:2000980 IMP
+  stays REMOVE, because nothing shows that six1a regulates inner ear receptor cell differentiation.
