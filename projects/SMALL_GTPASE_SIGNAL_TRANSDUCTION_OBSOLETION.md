@@ -38,17 +38,40 @@ annotated only to a generic small-GTPase process.
   regulation of the pathway.
 
 The immediate trigger in this repository was the TSC2/RALGAPA1 discussion in
-PR #7282: GAPs clearly act on small GTPases, but the open policy question is
+PR #7282. GAPs clearly act on small GTPases, and the question was
 whether that should be represented as involvement in
 `GO:0007264`/`GO:0032484`, as negative regulation of a downstream process, or
 only as the molecular function plus the biological process being switched.
 
 ## Status
 
-Updated 2026-12-01: the exact-term inventory, local review join, same-gene
-value-loss triage, five focused value-loss audits, and A/B/C policy option
-counts are complete. The remaining owner decision is which policy option to
-take back to GO, especially for GAP/GDI handling.
+On 2026-12-03, cmungall chose a practical version of **option C** for gene
+reviews in this repository and as the position to take to GO. The inventory,
+same-gene value-loss analysis and focused audits are complete. Row-level
+rework is in progress. GO tracks the upstream ontology question separately.
+
+## Decision
+
+Keep named pathways that use a GTPase, including septation initiation signaling
+(`GO:0031028`) and its regulation. Drop `GO:0007264`, the generic Ras, Rho,
+Rac, Rab, Ran, Rap, Ral and Arf signal-transduction classes, and regulation
+of those family-level classes from the process claims retained in a review.
+
+Use each gene's evidence to annotate the specific downstream process directly.
+For a GEF or GAP, keep the molecular activity, identify its GTPase with
+`has_input`, and connect the activity to the supported process with `part_of`.
+Determine the sign of a GAP's effect from what loss of the GAP does to that
+process. When the paper does not identify the process, record the unresolved
+mapping as `UNDECIDED` and preserve the evidence for the switch interaction.
+
+| Fission yeast regulator | Molecular activity and input | Downstream process supported by PomBase |
+|---|---|---|
+| Scd1 | GEF acting on Cdc42 | Establishment of cell polarity (`GO:0030010`). PomBase records both the activity extension and a direct process annotation. |
+| Gap1 | GAP acting on Ras1 | Positive regulation of mating projection assembly (`GO:1902917`). The negative Ras-signaling row in the inventory is a GO_Central IBA. |
+| Rga4 | GAP acting on Cdc42 or Rho2 | Positive regulation of establishment of bipolar cell polarity (`GO:0061173`) for Cdc42, and negative regulation of the cell integrity MAPK cascade (`GO:1903138`) for Rho2. |
+
+The [PomBase case table](SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION/group_practice_pombase_case_study_terms.tsv)
+lists the evidence codes, activity extensions, assigning groups and publications for these examples.
 
 ## Inventory
 
@@ -204,7 +227,7 @@ The focused follow-up passes pulled out the cases named in the first triage:
   gap1's only `GO:0046580 negative regulation of Ras protein signal
   transduction` row is a GO_Central IBA rather than a PomBase manual row.
 
-## Candidate Policy Options
+## Options Compared Before The Decision
 
 [Generated policy option counts](SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION/policy_options.md)
 record consequences rather than deciding among the options:
@@ -229,11 +252,10 @@ includes a draft comment for geneontology/go-ontology#20864 that summarizes the
 GAP/GDI, Reactome TAS, experimental, only-BP, and PAINT IBA audits, and the
 three A/B/C policy choices.
 
-## Open Questions
+## Questions For Upstream Implementation
 
-- Should GAPs for trafficking GTPases be modelled as terminators of the
-  switch, participants in the transport route, or only as enzymes that act on
-  a Rab/ARF-family substrate?
+- Which transport steps can be assigned to individual Rab/Arf GAPs from
+  evidence identifying the cargo, route or membrane compartment?
 - Can the family-level process terms be replaced by a small number of
   downstream BP mappings, or are several rows irreducible without GO-CAM?
 - Does PAINT need new node-level guidance for IBA rows whose support is a
