@@ -76,7 +76,13 @@ lupus 2, interferonopathies rather than immunodeficiencies.
   [PMID:24035396 "An enzymatic active site mutant SAMHD1 maintained substantial anti-LINE-1
   activity."] and involves ORF2p
   [PMID:29610582 "we found that SAMHD1 binds to ORF2 protein of L1 and that this interaction
-  is regulated by T592 phosphorylation"].
+  is regulated by T592 phosphorylation"]. The two restriction arms also differ in cell state:
+  the retroviral arm needs non-dividing cells, whereas L1 restriction is seen in dividing cells,
+  where dNTP synthesis is high and the dNTPase is downregulated
+  [PMID:24035396 "SAMHD1 inhibits HIV/SIV in nondividing but not dividing cells. In contrast,
+  LINE-1 inhibition by SAMHD1 is observed in dividing cells."]. The top-level `description`
+  therefore attributes dNTP depletion to the retroviral and DNA-virus arms only, and describes
+  L1 restriction as not following from dNTP depletion alone.
 - **Curation gap:** no SAMHD1 entry in any species carries a transposable-element term, while
   same-role human L1 restriction factors do (APOBEC3A `GO:0010526` IDA PMID:16527742 and
   PMID:21123384; MOV10 `GO:0010526` IDA PMID:23093941; APOBEC3B/3C/3F/3G IDA on the same
