@@ -35,3 +35,7 @@ Key synthesis:
 - The RNA-binding GOA row was removed. The accessible PMID:17965274 text supports
   MPB2C as an RNA and HD motif binding protein, and UniProt describes STM RNA
   binding as "By similarity", not direct Arabidopsis STM evidence.
+
+## 2026-12-04: re-review of REMOVE actions
+
+- The RNA-binding row (IDA, PMID:17965274) is now UNDECIDED, not REMOVE. The cached text of the paper lacks the results section, so an RNA-binding assay on STM cannot be excluded. UniProt made RNA binding rows from this paper on the same day for MPB2C of tobacco and Arabidopsis, for maize KN1 and for STM (QuickGO, checked 2026-12-04). Its STM entry points both ways: the function comment states RNA binding by similarity to maize KN1, and the subunit comment cites this paper for the statement that binding to MBP2C reduces RNA binding capacity. The full text is in PubMed Central (PMC2174720) but could not be retrieved for this review.

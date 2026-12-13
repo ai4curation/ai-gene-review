@@ -47,3 +47,10 @@ modules/synaptic_vesicle_endocytosis.yaml (GO:0004439 -> GO:0016191).
 - Deep research (falcon) succeeded; it agrees that the 5-phosphatase reaction
   on PI(4,5)P2 is the essential activity and that Sac1 catalysis is largely
   dispensable.
+
+## 2026-11-30: re-review of REMOVE actions
+
+- GO:0036092 phosphatidylinositol-3-phosphate biosynthetic process (IEA) is now MARK_AS_OVER_ANNOTATED, not
+  REMOVE. It is the automatic projection (GO_REF:0000108) of the GO:0043813 phosphatidylinositol-3,5-bisphosphate
+  5-phosphatase activity row, which is kept as non-core, so it takes its standing from that row. No in vivo
+  evidence that UNC-26 produces PI3P has been found.
