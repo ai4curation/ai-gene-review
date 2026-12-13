@@ -20,26 +20,27 @@ SERA3 (`A0A509AC44`, `SERA3_PLABA`, `PBANKA_0304900`) is the next absent
   activated-gametocyte supernatants are PbSUB1-dependent. The male-gamete
   egress phenotype belongs to PbSUB1 perturbation and should not be transferred
   to PbSERA3.
-- PMID:24089525 was fetched as `publications/PMID_24089525.md` because UniProt
-  cites it for proteolytic cleavage, but the cache is abstract-only and the
-  cached abstract does not name SERA3. This review therefore does not cite that
-  paper.
+- PMID:24089525 is cited by UniProt for proteolytic cleavage, but the paper was
+  not present in the local publications cache for this PR. This review therefore
+  does not make a full-text-dependent claim from that paper.
 
 ## GOA row decisions
 
 - `GO:0020003` symbiont-containing vacuole: accepted. Direct P. berghei
-  evidence places PbSERA3 in the PV/PV-compatible compartments.
+  evidence places PbSERA3 in the PV/PV-compatible compartments in blood and
+  gametocyte stages; cytomere-stage liver parasites instead showed the
+  C-terminally tagged pool mainly in the parasite cytoplasm and PVM.
 - `GO:0030430` host cell cytoplasm: kept as non-core. The location is directly
   observed in late liver stages after PVM rupture, but the core pool appears to
   be in the parasite/PV before rupture.
-- `GO:0005576` extracellular region: accepted as a broad consequence of signal
-  peptide-driven secretion beyond the parasite plasma membrane.
+- `GO:0005576` extracellular region: kept as non-core as a broad consequence of
+  signal peptide-driven secretion beyond the parasite plasma membrane.
 - `GO:0005886` plasma membrane: marked over-annotated and a UniProt check was
   recorded. The SubCell row rests on `Cell membrane` transferred from Q9TY95,
   the *P. falciparum* PfSERA5 paralog, while Pace et al. name PfSERA6 as the
   *P. falciparum* ortholog when comparing PbSERA3 processing and the direct
-  P. berghei localization papers do not demonstrate a plasma-membrane pool for
-  PbSERA3.
+  P. berghei localization papers instead provide PVM explanations for
+  peripheral PbSERA3 signal.
 - `GO:0008234` cysteine-type peptidase activity and `GO:0006508` proteolysis:
   accepted as sequence-supported C1/cysteine-type SERA annotations, with the
   important caveat that PbSERA3 has not itself been purified for a peptidase
