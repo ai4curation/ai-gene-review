@@ -12,8 +12,10 @@ PMID:22019272 identified human CYP26B1 mutations that impair localized retinoic-
 
 PMID:26937021 showed CYP26B1 oxidation of tazarotenic acid. That xenobiotic substrate is kept as a supported secondary activity.
 
-PMID:22899867 is cached as abstract-only and its abstract covers human gonadal expression of meiotic regulators, but it does not mention cytoplasm or a CYP26B1 localization assay. I left the GO:0005737 cytoplasm row undecided because the paper may have a full-text staining or fractionation result that is not present in the cache.
+PMID:22899867 is cached as abstract-only and its abstract covers human gonadal expression of meiotic regulators, but it does not mention cytoplasm or a CYP26B1 localization assay. The GO:0005737 cytoplasm row is still too general because the review accepts the more specific ER-membrane location that GO places under cytoplasm.
 
 The PMID:32814053 JPH3 interaction is a bare protein-binding IPI from a large yeast two-hybrid interactome; it does not define CYP26B1 function and is removed under the project protein-binding policy.
 
 The GO_REF:0000107 kidney-development row is an Ensembl transfer from rat Cyp26b1; this CYP26B1 evidence corpus did not identify human CYP26B1 literature supporting a direct kidney-development annotation.
+
+The GO_REF:0000107 tongue-development rows are Ensembl transfers from mouse Cyp26b1; this CYP26B1 evidence corpus supports skeletal and craniofacial effects but did not identify tongue-specific human CYP26B1 support.
