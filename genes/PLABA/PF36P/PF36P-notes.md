@@ -14,9 +14,22 @@ passages curated by UniProt are not available here.
 The P36p single-mutant PNAS paper [PMID:16103357] is also abstract-only in
 the local cache. Its abstract says P36p-deficient sporozoites can still infect
 and traverse hepatocytes but abort during development within the hepatocyte.
+This conflicts with Ishino et al. 2005 [PMID:16313615], whose abstract says
+p36p-null and p36-null sporozoites cannot commit to infection and continue to
+traverse hepatocytes.
+
 Ploemen et al. 2012 [PMID:23227206] extends that picture for p52/p36 double
 mutants: most abort soon after invasion, while a minority develop without an
 apparent parasitophorous vacuole membrane.
+
+van Dijk et al. 2010 [PMID:20386715] has full text in
+`publications/PMID_20386715.md`; it records that p36p transcription is
+sporozoite-exclusive, unlike p36.
+
+An attempted Perplexity-lite deep-research run failed because that provider is
+not configured in this checkout. The curation in this PR is therefore limited
+to the Swiss-Prot records and the cached PMID:16313615, PMID:16103357,
+PMID:20386715 and PMID:23227206 records.
 
 ## Curation decisions
 
@@ -29,3 +42,7 @@ apparent parasitophorous vacuole membrane.
   mutant can still infect and traverse hepatocytes; the molecular activity is
   more specific to productive liver-stage development than to host-cell entry
   itself.
+- Do not add `GO:0085017` entry into host cell by a symbiont-containing vacuole.
+  The P36/P52 phenotypes suggest defective productive invasion or PVM formation,
+  but the participation of P52 in that membrane-remodeling step is still not
+  resolved.
