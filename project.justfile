@@ -330,6 +330,12 @@ cache-gocams *args="":
 gocam-index *args="":
     uv run ai-gene-review gocam-index {{args}}
 
+# Export review actions (default REMOVE/MODIFY/MARK_AS_OVER_ANNOTATED) as rows of GO's
+# annotation-review ticket sheet (TSV + CSV). See docs/annotation_review_sheet.md.
+# Example: just export-annotation-review-sheet --project projects/FOO.md -o reports/FOO-review --split-by-group
+export-annotation-review-sheet *args="":
+    uv run ai-gene-review export-annotation-review-sheet {{args}}
+
 # Collect structured source-database defects (review.source_defects and GO-CAM
 # activity_reviews[].source_defects) into reports/source-defects.tsv plus one
 # Markdown report per upstream resource in reports/source-defects/. See docs/source_defects.md.
@@ -517,6 +523,10 @@ show-shadow-issue number *args="":
 # Print the table of all shadow-issue ratings, generated from rating.yaml files
 shadow-ratings tracker="go-annotation":
     uv run ai-gene-review shadow-issues ratings {{tracker}}
+
+# Inter-rater agreement per dimension, over shadow issues rated more than once
+shadow-agreement tracker="go-annotation":
+    uv run ai-gene-review shadow-issues agreement {{tracker}}
 
 # Validate issue.yaml and rating.yaml files against the shadow_issue schema
 [group('QC')]
@@ -1217,12 +1227,6 @@ validate-terms-all:
         {{term_validator}} validate-data "$f" -s {{schema_path}} -t GeneReview --labels -c {{oak_config}}
     done
 
-# Audit references flagged full_text_unavailable whose cached publication has full text.
-# Silent defect: no validator checks the pair, and the flag discourages extracting the
-# evidence an annotation needs. Add --fix to remove them. Exits non-zero if any remain.
-audit-fulltext-flags *args="":
-    uv run ai-gene-review audit-fulltext-flags {{args}}
-
 # Reference validation (publication titles + supporting text snippets)
 [group('QC')]
 validate-references file:
@@ -1585,30 +1589,37 @@ quote-truncation-audit *args:
 validate-incoming-quotes *args:
     uv run python -m ai_gene_review.validation.incoming_quote_dependencies {{args}}
 
-# Example: just full-text-flag-allowlist scan
-#          just full-text-flag-allowlist prune
-# Count supported_by quotes flagged full_text_unavailable by grade, and maintain
-# conf/full_text_flag_allowlist.yaml, which only shrinks (issue #3125).
+# List and triage every full_text_request, then do as much as your access allows:
+# re-fetch open-access papers (anyone; --no-fetch skips it), sync signed excerpts
+# and report papers go-claimstore holds in full (a local clone of the private
+# store; --claimstore or GO_CLAIMSTORE_DIR), and with --deposit, push access and
+# a Zotero library, curate excerpts for the requests in go-claimstore, validate,
+# push and sync back. Full texts never enter this repository.
+# Example: just full-text-requests --no-fetch -v
+#          just full-text-requests --report reports/full-text-requests.yaml
+#          just full-text-requests --deposit
 [group('QC')]
-full-text-flag-allowlist *args:
-    uv run python -m ai_gene_review.validation.full_text_flag {{args}}
+full-text-requests *args:
+    uv run ai-gene-review full-text-requests run {{args}}
+
+# Replace the retired full_text_unavailable flag with full_text_request where a
+# quote still needs the full text, and drop it everywhere else.
+# Example: just migrate-full-text-flags genes/human/TP53/TP53-ai-review.yaml
+[group('QC')]
+migrate-full-text-flags *files:
+    uv run ai-gene-review full-text-requests migrate {{files}}
 
 # Copy signed excerpts (pre-verified quotes of full texts the repo may not
-# redistribute) for every reference cited by any quote-carrying file (gene
-# reviews and the kinds just validate-quotes checks) from a local checkout of
-# the private store into signed_excerpts/ (signed_excerpts_dir in
-# conf/reference_validator_config.yaml). Add --check to only report drift.
+# redistribute) for every reference cited by any quote-carrying file
+# (signed_excerpts_sync.referenced_in in conf/reference_validator_config.yaml)
+# from a local checkout of the private store into signed_excerpts/. Add --check
+# to only report drift.
 # See docs/signed_excerpts.md for what a bundle attests.
 # Example: just sync-signed-excerpts ../go-claimstore/signed_excerpts
 #          just sync-signed-excerpts ../go-claimstore/signed_excerpts --check
 [group('QC')]
 sync-signed-excerpts source *args:
     uv run linkml-reference-validator excerpts sync --source {{source}} --signed-excerpts-dir signed_excerpts \
-        --referenced-in 'genes/**/*-ai-review.yaml' --referenced-in 'genes/**/*-predictions-review.yaml' \
-        --referenced-in 'genes/**/*-regulatory-evidence.yaml' --referenced-in 'modules/**/*.yaml' \
-        --referenced-in 'interpro/**/*-review.yaml' --referenced-in 'gocams/**/*-review.yaml' \
-        --referenced-in 'rules/**/*.yaml' --referenced-in 'models/**/*.yaml' \
-        --referenced-in 'projects/**/*.yaml' --referenced-in 'issues/**/issue.yaml' \
         --config {{ref_validator_config}} {{args}}
 
 # Example: just lrv-upgrade-baseline scan
@@ -1636,10 +1647,12 @@ ec-class-audit *files:
     uv run python -m ai_gene_review.validation.ec_class_consistency {{files}}
 
 # List every GO:0005737 cytoplasm row the cytoplasm policy (projects/CYTOPLASM.md)
-# would change: eukaryotic ACCEPT/NEW rows, MODIFYs to cytoplasm and core locations
+# would change: eukaryotic ACCEPT/NEW rows, MODIFYs to cytoplasm, core locations,
+# isoform-specific terms and TOO_GENERAL rows covered only with a weaker qualifier
 # (also warned by `just validate`), MODIFY on propagated eukaryotic rows,
 # TOO_GENERAL rows nothing entails, and prokaryotic TOO_GENERAL rows. Prints
 # domain x action tallies and writes reports/cytoplasm-policy.tsv (git-ignored).
+# This is a worklist for revisits, not input to a bulk edit (see the project page).
 # Loads the GO sqlite snapshot (downloaded on first use) for the TOO_GENERAL
 # entailment; --no-ontology skips it, e.g. offline.
 # Example: just cytoplasm-audit --no-ontology genes/human/TP53/TP53-ai-review.yaml

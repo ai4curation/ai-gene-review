@@ -16,3 +16,10 @@ Gram-positive bacterium defense rows as non-core pathway outputs, and accept the
 LET-60/Ras small-GTPase-binding IPI row as biologically correct while using Hsu
 et al. 2002 as additional support because the cached PMID:9674433 abstract did
 not expose the full original IPI evidence.
+
+## 2026-12-10 small-GTPase branch follow-up
+
+- The PMID:11861555 GO:0007265 Ras protein signal transduction row was changed from `ACCEPT` to
+  `MODIFY` under the project-local go-ontology 20864 option-C cleanup. The LET-60/Ras context is
+  kept through small-GTPase binding and the concrete downstream BP replacement is the already
+  reviewed GO:0070371 ERK1 and ERK2 cascade.
