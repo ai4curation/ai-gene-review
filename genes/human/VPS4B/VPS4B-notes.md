@@ -35,7 +35,11 @@ component of the inflammasome that endogenously interacts with ASC and caspase-1
 PMID:42714851, "Vps4B forms a ring-like structure encircling the ASC filament and
 catalyzes the disassembly and liberation of the used caspase-1 CARD domain."].
 
-**No change made to this review.** The claimed activity is mechanistically continuous
+**No annotation change made to this review.** `PMID:42714851` is recorded in
+`references` with its two quoted abstract findings and `full_text_unavailable: true`,
+and the open question is recorded in `suggested_questions`; no `existing_annotations`
+row, action, term or core function was added or changed. The claimed activity is
+mechanistically continuous
 with the established core function - ATP-dependent disassembly of a protein polymer
 through the central pore of stacked VPS4 rings - but the evidence does not yet support
 an annotation here:

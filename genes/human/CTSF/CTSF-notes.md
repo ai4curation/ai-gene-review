@@ -43,3 +43,44 @@ The same catalytic core now includes the already accepted protein-catabolic proc
 Reference access flags now distinguish cache format from access to an original. The original 9822672, 10318784, 15752368 and 18570454 texts were available beyond their abstract-only caches; those false full_text_unavailable flags remain accurate. The 17974005 cache contains XML-derived full text, so its flag is corrected to false. This does not claim a CTSF clone-table or functional-assay review; its role remains sequence-resource context. All cached files are unchanged. Original-reader attribution is preserved in the historical notes above and the immutable audit ledger, while public reference and source summaries now state scientific access limits without agent names.
 
 The extracellular-vesicle question now asks which molecular form and activity are present. The PXD000608 numbering inconsistency and the five peptide entries, including four requiring I/L equivalence, remain disclosed in the preceding notes and source index; no seven-peptide reconstruction is claimed. GO_REF method references are marked LOW gene-specific relevance, without changing the soundness of the individual mappings or experimental source assertions.
+
+## Weekly compliance pass (2026-12-06)
+
+Documentation-only pass; no annotation action, GO term, qualifier, replacement
+term or verdict was changed. Weighted compliance 40.74 -> 96.74.
+
+Filled in: `review.summary` on all 21 annotation rows; verbatim literature
+quotes with `reference_section_type` on the eleven rows the evidence-aware
+`literature_support` metric covers (the TAS catalytic and location rows, the
+cystatin F IPI row, the Reactome antigen-processing row, and the three
+high-throughput fraction rows); `references[].findings` with verbatim
+`supporting_text` for the fifteen substantive sources, including the three cached
+Reactome events; quoted support on all five `core_functions.supported_by`
+entries; and a `hypothesis` for each suggested experiment.
+
+Two things worth recording from reading the sources again.
+
+**The ECM row is a regulator row, not a structural one.** `GO:0031012` on CTSF
+comes from matrisome proteomics of colon carcinoma and liver metastasis, where
+remodelling proteases are classified as ECM regulators rather than core matrisome
+[PMID:25037231, "ECM regulators include ECM remodeling enzymes (crosslinking
+enzymes, proteases and their regulators; D), ECM-affiliated proteins (E) and
+ECM-associated secreted factors"]. That reading is independently coherent for
+cathepsin F, whose secreted pool degrades apoB-100 and acts in the
+proteoglycan-rich intima [PMID:15184381, "proteolytic modification of LDL by
+cathepsin F may be one mechanism leading to the extracellular accumulation of
+LDL-derived lipid droplets within the proteoglycan-rich extracellular matrix of
+the arterial intima during atherogenesis"]. The row stays `KEEP_AS_NON_CORE`.
+
+**The 1998 trafficking inference is recorded as overturned, not quietly dropped.**
+PMID:9822672 concluded that CTSF reaches the lysosome by a signal-peptide-
+independent route because its cDNA encoded no signal sequence. The clone was
+partial; the full-length precursor does carry one [PMID:10318784, "with the same
+domain organization as other cysteine proteinases, including a hydrophobic signal
+sequence, a prodomain, and a catalytic region"]. That is now a `finding_review`
+with `finding_status: OVERTURNED` and `superseded_by: [PMID:10318784]` on the
+affected finding, rather than only prose in the annotation reasons.
+
+Findings were not added to the four `GO_REF` method citations or to the
+cDNA/resource citations (PMID:14702039, PMID:15489334, PMID:17974005,
+PMID:19159218), where a finding would be padding.

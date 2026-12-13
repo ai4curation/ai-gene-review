@@ -392,7 +392,7 @@ class (human + non-human combined):
 | 5 | **Chaperonin/TRiC/CCT** | TCP1, CCT2-8 (yeast); GroEL (E. coli); HSP60, HSP10 (yeast) | MODIFY → GO:0044183 |
 | 6 | **Prefoldin** | PFDN1-6, VBP1 (human); PFD1, EGD1, EGD2 (yeast) | MODIFY → GO:0044183 |
 | 7 | **Disaggregase** | HSP104 (yeast) | MODIFY → GO:0044183 (also GO:0140545) |
-| 8 | **ER quality control** | UGGT1, ERLEC1, SYVN1 (human); Uggt1 (rat); CNE1, EPS1, PDI1, EUG1, ROT1, IRE1 (yeast); IRE1 (T. reesei); CSH3 (C. albicans); Edem2 (fly) | OVER_ANNOTATED or REMOVE (sensors, not chaperones) |
+| 8 | **ER quality control** | UGGT1, ERLEC1, SYVN1 (human); Uggt1 (rat); CNE1, EPS1, PDI1, EUG1, ROT1, IRE1 (yeast); IRE1 (T. reesei); CSH3 (C. albicans); Edem2 (fly) | Sensors: OVER_ANNOTATED or REMOVE; ROT1 is retained as a GO:0044183 ER chaperone after SGD's post-obsoletion replacement |
 | 9 | **Mito import/assembly** | TOMM20, GRPEL1 (human); TIM9, TIM10, COX20, PET100, SHY1, ATP10, ATP11 (yeast); Grpel2 (mouse); cia30 (N. crassa) | OVER_ANNOTATED (assembly factors) or MODIFY (TIMs → GO:0140309) |
 | 10 | **Ubiquitin/QC sensor** | SYVN1 (human); SAN1 (yeast); Fbxo2 (mouse); slrP (Salmonella) | REMOVE or MODIFY to GO:0051787 |
 | 11 | **Envelope/secretion chaperone systems** | SurA, Skp, Spy, SecB, HdeA, HdeB, CpxP (E. coli) | Carrier-holdases SurA, SecB, and Skp: MODIFY → GO:0140309; SecB is a cytosolic secretion-coupled holdase, whereas the others act in the periplasm or envelope stress pathway. HdeA/HdeB/Spy await the general holdase NTR; CpxP has REMOVE x2 for obsolete GO:0051082 rows, MODIFY → GO:0140767, NEW GO:0140767/GO:0070298, and MODIFY → GO:0030547/GO:0045862. HdeA, HdeB, and Spy re-reviews found no defined acceptor or delivery destination and added GO:0050821 protein stabilization |
@@ -503,7 +503,12 @@ established:
    complexes bind specific subunits during complex assembly rather than
    unfolded proteins generally, making a generic UPB row over-annotated.
    Later re-reviews rescued CNE1, COX20, CPR6 and CPR7 to chaperone terms
-   where direct chaperone or refolding evidence was available.
+   where direct chaperone or refolding evidence was available. PET100 was
+   re-reviewed after SGD's 2026 recuration and the live GO:0140597 carrier
+   term is accepted for its Cox7/Cox8/Cox9 subassembly role; GO:0140777
+   (protein-containing complex stabilizing activity) remains a plausible
+   narrower alternative for cases whose evidence supports stabilization more
+   directly than carrier/adaptor activity.
 
 6. **IRE1 (yeast + T. reesei)** — UPR sensor kinase/endoribonuclease. Detects unfolded
    proteins in the ER lumen as a signaling sensor, not a chaperone. Cross-kingdom confirmation
@@ -610,12 +615,12 @@ established:
 | NSG1 | *S. cerevisiae* | P38837 | 16 | OVER_ANNOTATED | Sterol-binding |
 | NSG2 | *S. cerevisiae* | P53898 | 8 | OVER_ANNOTATED | Sterol-binding |
 | PDI1 | *S. cerevisiae* | P17967 | 32 | OVER_ANNOTATED | Protein disulfide isomerase |
-| PET100 | *S. cerevisiae* | P38958 | 12 | OVER_ANNOTATED | Cox assembly factor |
+| PET100 | *S. cerevisiae* | P38958 | 15 | GO:0044183 MODIFY → GO:0140597 | Cox7/Cox8/Cox9 carrier/adaptor for complex IV assembly; GO:0140777 remains a stabilization question |
 | PFD1 | *S. cerevisiae* | P46988 | 20 | MODIFY → GO:0044183 | Prefoldin subunit |
 | PHO86 | *S. cerevisiae* | P46956 | 12 | MODIFY | Phosphate transporter chaperone |
 | PNO1 | *S. cerevisiae* | Q99216 | 18 | OVER_ANNOTATED | Ribosome biogenesis |
 | ROT1 | *S. cerevisiae* | Q03691 | 23 | MODIFY | ER chaperone |
-| RRB1 | *S. cerevisiae* | Q04225 | 11 | MODIFY | Ribosome assembly |
+| RRB1 | *S. cerevisiae* | Q04225 | 6 | GO:0051082 absent from refreshed GOA; GO:0140309 accepted | Rpl3 carrier-holdase; current-GOA re-review complete |
 | SAN1 | *S. cerevisiae* | P22470 | 20 | MODIFY (GO:0051787) | E3 ligase QC sensor (GO:0031249) |
 | SHQ1 | *S. cerevisiae* | P40486 | 12 | MODIFY | H/ACA snoRNP assembly |
 | SHR3 | *S. cerevisiae* | Q02774 | 18 | MODIFY | Amino acid permease chaperone |

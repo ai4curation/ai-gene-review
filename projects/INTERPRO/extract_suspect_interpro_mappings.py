@@ -23,8 +23,9 @@ reviewer's action. It then writes:
    worth researching.
 
 An annotation is "suspect" when its review action is anything other than ``ACCEPT``
-(i.e. MODIFY, REMOVE, MARK_AS_OVER_ANNOTATED, KEEP_AS_NON_CORE, UNDECIDED, ...). Plain
-ACCEPT means the reviewer endorsed the InterPro2GO mapping as-is.
+(MODIFY, REMOVE, MARK_AS_OVER_ANNOTATED, KEEP_AS_NON_CORE, TOO_GENERAL, UNDECIDED).
+Plain ACCEPT means the reviewer endorsed the InterPro2GO mapping as-is. ``NEW`` and
+``PENDING`` are not verdicts on a mapping and are excluded from the corpus entirely.
 
 Reproduce::
 
@@ -44,14 +45,38 @@ from typing import Dict, List, Tuple
 import yaml
 
 INTERPRO2GO_REF = "GO_REF:0000002"
-# Actions that mean the reviewer did NOT endorse the InterPro2GO mapping as-is.
-SUSPECT_ACTIONS = {
-    "MODIFY",
-    "REMOVE",
-    "MARK_AS_OVER_ANNOTATED",
-    "KEEP_AS_NON_CORE",
-    "UNDECIDED",
-}
+
+#: The one action that endorses an InterPro2GO mapping as-is. Everything else is
+#: "suspect": the reviewer declined to endorse the mapping as it stands.
+#:
+#: This was previously an explicit five-action set, which silently omitted
+#: ``TOO_GENERAL`` (added to the schema later) and so recorded 1831 non-endorsed
+#: mappings as endorsed. ``TOO_GENERAL`` is the signature failure of a
+#: signature-level mapping -- the term is true but uninformative -- so it is the
+#: most actionable class for the interpro2go edits this worklist exists to rank,
+#: and omitting it sank 187 entries to ``n_suspect 0``. Deriving the flag from
+#: ACCEPT rather than from a list cannot drift as the action enum grows.
+ENDORSING_ACTION = "ACCEPT"
+
+#: Actions that are not a verdict on an InterPro2GO mapping at all. ``NEW`` is a
+#: reviewer-proposed annotation (a ``NEW`` row carrying GO_REF:0000002 is a corpus
+#: defect, not a mapping under review) and ``PENDING`` is an unreviewed stub. Both
+#: previously counted toward ``n_reviewed`` and, being non-suspect, read as
+#: endorsements. They are excluded and reported separately instead.
+NON_VERDICT_ACTIONS = {"NEW", "PENDING"}
+
+
+def is_suspect(action: str) -> bool:
+    """True when the reviewer did not endorse the mapping as-is.
+
+    >>> is_suspect("ACCEPT")
+    False
+    >>> is_suspect("TOO_GENERAL")
+    True
+    >>> is_suspect("REMOVE")
+    True
+    """
+    return action != ENDORSING_ACTION
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 GENES_DIR = REPO_ROOT / "genes"
@@ -177,6 +202,11 @@ def main() -> None:
     for path in review_files:
         all_mappings.extend(process_review(path))
 
+    # Rows that are not a verdict on a mapping never belonged in the corpus: counting
+    # them as reviewed-and-not-suspect reads as an endorsement nobody made.
+    non_verdict = [m for m in all_mappings if m.action in NON_VERDICT_ACTIONS]
+    all_mappings = [m for m in all_mappings if m.action not in NON_VERDICT_ACTIONS]
+
     # Per-annotation TSV
     per_ann = OUT_DIR / "suspect_interpro_mappings.tsv"
     with per_ann.open("w", newline="", encoding="utf-8") as fh:
@@ -203,7 +233,7 @@ def main() -> None:
                     m.term_id,
                     m.term_label,
                     m.action,
-                    "yes" if m.action in SUSPECT_ACTIONS else "no",
+                    "yes" if is_suspect(m.action) else "no",
                     m.proposed_terms,
                     m.reason.replace("\n", " "),
                 ]
@@ -219,7 +249,7 @@ def main() -> None:
             fs.actions[m.action] += 1
             fs.genes.append(f"{m.organism}/{m.gene}")
             fs.term_labels.add(m.term_label)
-            if m.action in SUSPECT_ACTIONS:
+            if is_suspect(m.action):
                 fs.suspect += 1
 
     priorities = OUT_DIR / "interpro_family_priorities.tsv"
@@ -260,13 +290,19 @@ def main() -> None:
             )
 
     # Console summary
-    n_suspect = sum(1 for m in all_mappings if m.action in SUSPECT_ACTIONS)
+    n_suspect = sum(1 for m in all_mappings if is_suspect(m.action))
     n_resolved = sum(1 for m in all_mappings if m.interpro_ids)
     n_entries = len([k for k in stats if k != "UNRESOLVED"])
     print(f"Reviewed gene files scanned : {len(review_files)}")
     print(f"InterPro2GO annotations     : {len(all_mappings)}")
     print(f"  resolved to an IPR id     : {n_resolved}")
     print(f"  flagged suspect (!=ACCEPT): {n_suspect}")
+    if non_verdict:
+        kinds = ", ".join(
+            f"{a}:{sum(1 for m in non_verdict if m.action == a)}"
+            for a in sorted({m.action for m in non_verdict})
+        )
+        print(f"  excluded, not a verdict   : {len(non_verdict)} ({kinds})")
     print(f"Distinct InterPro entries   : {n_entries}")
     print(f"Wrote {per_ann.relative_to(REPO_ROOT)}")
     print(f"Wrote {priorities.relative_to(REPO_ROOT)}")
