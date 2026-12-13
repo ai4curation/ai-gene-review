@@ -33,7 +33,7 @@ skeleton with the helper, then edit the emitted `details`:
 just new-history --kind gene --organism human --slug CFAP300 \
   --event CREATE --outcome changed \
   --summary "Create review: CFAP300" \
-  --agent-tool claude-code --model <model-id> \
+  --agent-tool claude-code --model <model-id> --reasoning-effort <effort> \
   --sections existing_annotations,core_functions \
   --pr 2500 --issue 2400 \
   --details "One-paragraph summary of what was curated and how it was validated."
@@ -43,7 +43,20 @@ just new-history --kind gene --organism human --slug CFAP300 \
 (`schema`/`other` require an explicit `--path`; `gene` requires `--organism`).
 `--event` is one of `CREATE`/`EDIT`/`REVIEW`/`AUDIT`/`GENERAL`; `--outcome` is
 `changed`/`no_change`/`needs_followup`/`blocked`. `--issue`/`--pr`/`--url`
-accept bare numbers (expanded to repo URLs) or full URLs and repeat. Run
+accept bare numbers (expanded to repo URLs) or full URLs and repeat.
+
+`--reasoning-effort` records the reasoning effort an AI agent ran with
+(`none`, `minimal`, `low`, `medium`, `high`, `xhigh`, `max`, `ultra`, or
+`unknown`), stored as `reasoning_effort` next to `model` on the actor. For an
+`ai_agent` actor it defaults from the agent's own environment, chosen by
+`--agent-tool` (or `--actor-name`): `CLAUDE_EFFORT` under Claude Code, and
+`model_reasoning_effort` (or the selected profile's value) in
+`$CODEX_HOME/config.toml`, default `~/.codex/config.toml`, under Codex. The
+Codex config is only the default, so a session launched with a different
+effort (`codex -c model_reasoning_effort=...`) must pass the flag. If nothing
+can be inferred the command stops and asks for the flag; use `unknown` only
+when the effort genuinely cannot be determined. Human and automation actors
+carry no effort. Run
 `just new-history --help` for the full option list. The command prints the
 path it created; validate it with `just validate-history <path>` and
 `git add history/`.
@@ -88,6 +101,8 @@ session:
     - type: ai_agent
       name: claude-code
       agent_tool: claude-code
+      model: claude-opus-5-5
+      reasoning_effort: xhigh
     - type: human
       name: cjm
 
