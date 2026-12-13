@@ -264,7 +264,7 @@ jobs:
       # PR_DIR/title.txt.
       - name: Generate publish token
         id: publish-token
-        if: ${{ steps.worker.outcome == 'success' && (inputs.dry_run || 'false') != 'true' }}
+        if: ${{ steps.worker.outcome == 'success' && !inputs.dry_run }}
         uses: actions/create-github-app-token@bcd2ba49218906704ab6c1aa796996da409d3eb1 # v3.2.0
         with:
           app-id: ${{ secrets.AI4C_AGENT_APP_ID }}
@@ -280,6 +280,9 @@ jobs:
           if [ ! -f "$PR_DIR/title.txt" ]; then
             echo "The agent asked for no PR."; exit 0
           fi
+          if [ -z "$(head -n1 "$PR_DIR/title.txt" | tr -d '[:space:]')" ] || [ ! -s "$PR_DIR/body.md" ]; then
+            echo "::error::PR_DIR/title.txt is blank or PR_DIR/body.md is missing"; exit 1
+          fi
           branch="$(git branch --show-current)"
           case "$branch" in
             shadow/*) ;;
@@ -289,12 +292,11 @@ jobs:
             echo "::error::branch $branch has no commits beyond main"; exit 1
           fi
           # Check the title, body and every commit message before anything
-          # leaves the runner.
+          # leaves the runner. Not --commit-msg: that skips '#' lines, which a
+          # commit made with -m keeps and GitHub renders.
           git log --format=%B origin/main..HEAD > "$RUNNER_TEMP/commit-messages.txt"
           python3 src/ai_gene_review/shadow_issues/guard.py \
-            "$PR_DIR/title.txt" "$PR_DIR/body.md"
-          python3 src/ai_gene_review/shadow_issues/guard.py --commit-msg \
-            "$RUNNER_TEMP/commit-messages.txt"
+            "$PR_DIR/title.txt" "$PR_DIR/body.md" "$RUNNER_TEMP/commit-messages.txt"
           git push origin "HEAD:refs/heads/$branch"
           gh pr create --base main --head "$branch" \
             --title "$(head -n1 "$PR_DIR/title.txt")" --body-file "$PR_DIR/body.md"
