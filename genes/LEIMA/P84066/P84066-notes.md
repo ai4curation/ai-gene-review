@@ -13,5 +13,5 @@
 - 2026-12-12: Recorded a candidate PAINT/GO-Central scope query for P84066
   because UniProt places it in PTHR10472:SF1 and the PTHR10472 PAINT root rows
   for `GO:0051500` and `GO:0006399` would be appropriate for a resolved L. major
-  ATD/DTD2 leaf, but the current seeded GOA snapshot contains only InterPro2GO
+  ATD leaf, but the current seeded GOA snapshot contains only InterPro2GO
   and UniProtKB-SubCell IEA rows.
