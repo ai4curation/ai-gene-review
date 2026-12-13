@@ -28,6 +28,28 @@ ENZYME_NAME_RE = re.compile(
 )
 CATALYTIC_FUNCTION_RE = re.compile(r"\bcataly[sz]es\b", re.IGNORECASE)
 
+DEFAULT_SEARCH_FIELDS = (
+    "primary_gene",
+    "ordered_locus",
+    "protein_name",
+    "primary_bucket_id",
+    "primary_bucket_label",
+    "primary_module_area",
+    "Function [CC]",
+)
+PRODUCT_SEARCH_FIELDS = (
+    "primary_gene",
+    "ordered_locus",
+    "protein_name",
+    "Function [CC]",
+)
+DISPOSITION_LABELS = {
+    "existing_reviews": "Already in genes/PSEPK/",
+    "tf_census": "TF-census candidates after existing reviews",
+    "enzyme_filtered": "EC/catalytic/name enzyme filter after existing reviews and TFs",
+    "included_worklist": "Non-enzyme, non-TF worklist",
+}
+
 
 @dataclass(frozen=True)
 class WorklistGroup:
@@ -35,16 +57,32 @@ class WorklistGroup:
     label: str
     proposed_order: int
     patterns: tuple[re.Pattern[str], ...]
+    search_fields: tuple[str, ...] = DEFAULT_SEARCH_FIELDS
+    catch_all: bool = False
 
     def matches(self, row: dict[str, str], metadata: dict[str, str]) -> bool:
-        text = searchable_text(row, metadata)
+        if self.catch_all:
+            return True
+        text = searchable_text(row, metadata, self.search_fields)
         return any(pattern.search(text) for pattern in self.patterns)
+
+
+@dataclass(frozen=True)
+class WorklistReport:
+    rows: list[dict[str, str]]
+    dispositions: Counter[str]
+
+    @property
+    def partition_total(self) -> int:
+        return sum(self.dispositions.values())
 
 
 def compile_patterns(*patterns: str) -> tuple[re.Pattern[str], ...]:
     return tuple(re.compile(pattern, re.IGNORECASE) for pattern in patterns)
 
 
+# GROUPS declaration order is match precedence. proposed_order is the display and
+# curation order after each protein has been assigned to its first matching group.
 GROUPS: tuple[WorklistGroup, ...] = (
     WorklistGroup(
         "chemoreceptors_chemotaxis",
@@ -96,12 +134,14 @@ GROUPS: tuple[WorklistGroup, ...] = (
             r"\bsolute-binding\b",
             r"\bperiplasmic binding protein\b",
         ),
+        PRODUCT_SEARCH_FIELDS,
     ),
     WorklistGroup(
         "mfs_transporters",
         "MFS transporters",
         11,
         compile_patterns(r"\bMFS\b", r"\bmajor facilitator\b"),
+        PRODUCT_SEARCH_FIELDS,
     ),
     WorklistGroup(
         "tonb_outer_membrane",
@@ -111,8 +151,9 @@ GROUPS: tuple[WorklistGroup, ...] = (
             r"\bTonB\b",
             r"\bouter membrane receptor\b",
             r"\bporin\b",
-            r"\bOpr[A-Z0-9]*\b",
+            r"\bOpr[A-Za-z0-9]*\b",
         ),
+        PRODUCT_SEARCH_FIELDS,
     ),
     WorklistGroup(
         "other_transporters",
@@ -129,6 +170,7 @@ GROUPS: tuple[WorklistGroup, ...] = (
             r"\btranslocase\b",
             r"\btransport",
         ),
+        PRODUCT_SEARCH_FIELDS,
     ),
     WorklistGroup(
         "outer_membrane_envelope",
@@ -214,7 +256,8 @@ GROUPS: tuple[WorklistGroup, ...] = (
         "other_named",
         "Other named non-enzyme proteins",
         800,
-        compile_patterns(r"."),
+        (),
+        catch_all=True,
     ),
 )
 
@@ -224,19 +267,12 @@ def read_tsv(path: Path) -> list[dict[str, str]]:
         return list(csv.DictReader(handle, delimiter="\t"))
 
 
-def searchable_text(row: dict[str, str], metadata: dict[str, str]) -> str:
-    return " ".join(
-        [
-            row.get("primary_gene", ""),
-            row.get("ordered_locus", ""),
-            row.get("protein_name", ""),
-            row.get("keywords", ""),
-            row.get("primary_bucket_id", ""),
-            row.get("primary_bucket_label", ""),
-            row.get("primary_module_area", ""),
-            metadata.get("Function [CC]", ""),
-        ]
-    )
+def searchable_text(
+    row: dict[str, str],
+    metadata: dict[str, str],
+    fields: tuple[str, ...],
+) -> str:
+    return " ".join(row.get(field, metadata.get(field, "")) for field in fields)
 
 
 def load_metadata(project_dir: Path) -> dict[str, dict[str, str]]:
@@ -277,28 +313,33 @@ def assign_group(row: dict[str, str], metadata: dict[str, str]) -> WorklistGroup
     raise ValueError(msg)
 
 
-def build_worklist(
+def build_report(
     project_dir: Path = DEFAULT_PROJECT_DIR,
     genes_dir: Path = DEFAULT_GENES_DIR,
-) -> list[dict[str, str]]:
+) -> WorklistReport:
     partition = read_tsv(project_dir / "data" / "psepk_pathway_partition.tsv")
     metadata_by_accession = load_metadata(project_dir)
     tf_accessions = load_tf_accessions(project_dir)
     reviewed_names, reviewed_accessions = reviewed_identifiers(genes_dir)
 
+    dispositions: Counter[str] = Counter()
     rows: list[dict[str, str]] = []
     for row in partition:
         accession = row.get("uniprot_accession", "")
         review_name = row.get("suggested_review_name", "")
         metadata = metadata_by_accession.get(accession, {})
-        if accession in tf_accessions:
-            continue
         if review_name in reviewed_names or accession in reviewed_accessions:
+            dispositions["existing_reviews"] += 1
+            continue
+        if accession in tf_accessions:
+            dispositions["tf_census"] += 1
             continue
         if is_enzyme(row, metadata):
+            dispositions["enzyme_filtered"] += 1
             continue
 
         group = assign_group(row, metadata)
+        dispositions["included_worklist"] += 1
         rows.append(
             {
                 "proposed_order": str(group.proposed_order),
@@ -323,7 +364,14 @@ def build_worklist(
             row["uniprot_accession"],
         )
     )
-    return rows
+    return WorklistReport(rows=rows, dispositions=dispositions)
+
+
+def build_worklist(
+    project_dir: Path = DEFAULT_PROJECT_DIR,
+    genes_dir: Path = DEFAULT_GENES_DIR,
+) -> list[dict[str, str]]:
+    return build_report(project_dir, genes_dir).rows
 
 
 def write_tsv(rows: list[dict[str, str]], handle: TextIO) -> None:
@@ -345,16 +393,36 @@ def write_tsv(rows: list[dict[str, str]], handle: TextIO) -> None:
     writer.writerows(rows)
 
 
-def write_summary(rows: list[dict[str, str]], handle: TextIO) -> None:
-    counts = Counter(row["group_id"] for row in rows)
+def write_summary(report: WorklistReport, handle: TextIO) -> None:
+    handle.write(f"scope\tpartition_total\t{report.partition_total}\tPSEPK partition\n")
+    for disposition, label in DISPOSITION_LABELS.items():
+        handle.write(
+            f"disposition\t{disposition}\t"
+            f"{report.dispositions.get(disposition, 0)}\t{label}\n"
+        )
+    counts = Counter(row["group_id"] for row in report.rows)
     for group in sorted(GROUPS, key=lambda candidate: candidate.proposed_order):
         count = counts.get(group.group_id, 0)
         if count:
-            handle.write(f"{group.proposed_order}\t{group.group_id}\t{count}\t{group.label}\n")
+            handle.write(
+                f"group\t{group.proposed_order}\t{group.group_id}\t{count}\t"
+                f"{group.label}\n"
+            )
 
 
-def write_markdown(rows: list[dict[str, str]], handle: TextIO) -> None:
-    counts = Counter(row["group_id"] for row in rows)
+def write_markdown(report: WorklistReport, handle: TextIO) -> None:
+    handle.write("| Disposition | Proteins |\n")
+    handle.write("|---|---:|\n")
+    for disposition, label in DISPOSITION_LABELS.items():
+        count = report.dispositions.get(disposition, 0)
+        if disposition == "included_worklist":
+            handle.write(f"| **{label}** | **{count}** |\n")
+        else:
+            handle.write(f"| {label} | {count} |\n")
+    handle.write(f"| **PSEPK partition total** | **{report.partition_total}** |\n")
+    handle.write("\n")
+
+    counts = Counter(row["group_id"] for row in report.rows)
     total = sum(counts.values())
     handle.write("| Order | Group | Proteins |\n")
     handle.write("|---:|---|---:|\n")
@@ -382,13 +450,13 @@ def main() -> None:
     )
     args = parser.parse_args()
 
-    rows = build_worklist(args.project_dir, args.genes_dir)
+    report = build_report(args.project_dir, args.genes_dir)
     if args.format == "summary":
-        write_summary(rows, sys.stdout)
+        write_summary(report, sys.stdout)
     elif args.format == "markdown":
-        write_markdown(rows, sys.stdout)
+        write_markdown(report, sys.stdout)
     else:
-        write_tsv(rows, sys.stdout)
+        write_tsv(report.rows, sys.stdout)
 
 
 if __name__ == "__main__":

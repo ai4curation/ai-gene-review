@@ -86,38 +86,52 @@ with source provenance and explicit alias conflicts.
 
 ### Non-enzyme, non-TF backlog
 
-The remaining genome-wide lane covers reference-proteome proteins that are not
-already in `genes/PSEPK/`, do not carry an EC number or a UniProt catalytic
-`FUNCTION` statement, and are not in the TF census candidate union. Build the
-current queue directly from the checked-in metadata and review folders:
+This follow-on lane starts from the genome-wide partition and selects
+reference-proteome proteins that are not already in `genes/PSEPK/`, are not in
+the TF census candidate union, and do not carry an EC number, a UniProt
+catalytic `FUNCTION` statement, or a strongly enzyme-like product name. Build
+the current queue directly from the checked-in metadata and review folders:
 
 ```bash
 python3 projects/P_PUTIDA/build_non_enzyme_worklist.py --format markdown
 ```
 
 No generated worklist TSV is committed; rerunning the script measures progress
-from review files that actually exist. Its initial grouping leaves the largest
-DUF/unknown block until after named systems with experimental or ortholog
-evidence.
+from review files that actually exist. The counts below are as of 2026-12-13,
+with filters applied in table order so each row is disjoint. The enzyme-name
+filter intentionally keeps sensor histidine kinases and other enzyme-suffix
+signaling proteins out of this lane; they need a small follow-on lane rather
+than being folded into the non-enzyme backlog. The initial grouping leaves the
+largest DUF/unknown block until after named systems with experimental or
+ortholog evidence and matches transporters by gene, product, and function text
+rather than generic `Transport` or `Electron transport` keywords.
+
+| Disposition | Proteins |
+|---|---:|
+| Already in genes/PSEPK/ | 1025 |
+| TF-census candidates after existing reviews | 587 |
+| EC/catalytic/name enzyme filter after existing reviews and TFs | 1192 |
+| **Non-enzyme, non-TF worklist** | **2723** |
+| **PSEPK partition total** | **5527** |
 
 | Order | Group | Proteins |
 |---:|---|---:|
-| 10 | ABC transporters and solute-binding proteins | 189 |
+| 10 | ABC transporters and solute-binding proteins | 165 |
 | 11 | MFS transporters | 52 |
-| 12 | TonB-dependent receptors and outer-membrane porins | 58 |
-| 13 | Other transporters and membrane carriers | 531 |
+| 12 | TonB-dependent receptors and outer-membrane porins | 37 |
+| 13 | Other transporters and membrane carriers | 324 |
 | 20 | Chemoreceptors and chemotaxis | 59 |
 | 30 | Flagellum assembly and motility | 11 |
 | 40 | Pili, fimbriae, and twitching motility | 9 |
 | 50 | Protein secretion systems | 46 |
-| 60 | Outer-membrane and envelope proteins | 87 |
-| 70 | Ribosome and translation factors | 93 |
-| 80 | Chaperones and protein-folding factors | 17 |
-| 90 | Toxin-antitoxin systems | 17 |
-| 100 | Phage and mobile-element proteins | 97 |
-| 110 | Binding and structural proteins | 125 |
-| 800 | Other named non-enzyme proteins | 145 |
-| 900 | DUF and unknown-function proteins | 1187 |
+| 60 | Outer-membrane and envelope proteins | 113 |
+| 70 | Ribosome and translation factors | 96 |
+| 80 | Chaperones and protein-folding factors | 19 |
+| 90 | Toxin-antitoxin systems | 21 |
+| 100 | Phage and mobile-element proteins | 100 |
+| 110 | Binding and structural proteins | 53 |
+| 800 | Other named non-enzyme proteins | 369 |
+| 900 | DUF and unknown-function proteins | 1249 |
 |  | **Total** | **2723** |
 
 ### Pathway coverage
