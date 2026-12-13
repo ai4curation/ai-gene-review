@@ -20,9 +20,9 @@
 - PMID:23108668 is abstract-only in the local cache. Its abstract supports GEN1
   acting with XRCC3 at the Holliday-junction resolution stage, but it attributes
   the centrosome defects and spindle assembly checkpoint persistence to XRCC3
-  knockdown. I left the GEN1 centrosome-duplication and spindle-checkpoint rows
-  from that paper `UNDECIDED` rather than overrule a curator from an incomplete
-  article.
+  knockdown. I kept the centrosome-duplication row by comparison with
+  PMID:23166748 and left the spindle-checkpoint row from PMID:23108668
+  `UNDECIDED` rather than overrule a curator from an incomplete article.
 - GO:0031297 replication fork processing appears to trace to PMID:26578604
   cleavage of a synthetic replication-fork-shaped DNA substrate by purified
   GEN1. I treated the source and PAINT transfer as over-annotation because the
