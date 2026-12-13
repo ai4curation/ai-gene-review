@@ -32,3 +32,8 @@ during the oocyte-to-embryo transition. Lorenzo-Orts et al. 2024 directly tested
 mouse and human EIF4E1Bs in vitro, found m7G-cap, EIF4EBP1 and EIF4ENIF1
 binding without detectable EIF4G binding, and placed zebrafish eIF4E1b in an
 EIF4ENIF1/P-body mRNA-dormancy pathway.
+
+GOA currently captures human EIF4E1B RNA 7-methylguanosine cap binding only via
+the PANTHER IBA row. The Lorenzo-Orts et al. 2024 human m7G pulldown, including
+loss of binding after mutation of the conserved cap-binding tryptophans, is an
+uncaptured IDA-grade curation gap.
