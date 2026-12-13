@@ -42,7 +42,13 @@ fallback exited because the installed `deep-research-client` exposed only
   broad InterPro2GO odorant-binding row is supported.
 - GO:0005576 extracellular region: ACCEPT. UniProt predicts OBP47 to be
   secreted, consistent with soluble insect OBPs acting in extracellular
-  sensillum or chemosensory lymph rather than as intracellular proteins.
+  sensillum or chemosensory lymph rather than as intracellular proteins. The
+  `Secreted` call is an ECO:0000305 inference, and UniProt has no annotated
+  SIGNAL feature for Q7PF80; the displayed sequence instead has a downstream
+  M35 followed by an internal hydrophobic segment at residues 41-56, and the
+  3PM2 crystal construct starts at residue 58 immediately before the first
+  curated disulfide at C60, consistent with a suspected 34-residue spurious
+  N-terminal extension.
 
 ## PANTHER triage
 
