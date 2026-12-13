@@ -29,3 +29,12 @@
 ## ND literature-search citations (2026-11-06)
 
 - existing_annotations[10], GO:0008150 biological_process (ND, ACCEPT): may be stale. PMID:33079132 characterizes rat SDHL as a multifunctional enzyme (glutamate racemase plus L-serine/L-threonine dehydratase), and the 2026-10-04 re-review notes above record that "The rat paper shows L-serine/L-threonine decomposition in cells, so a process annotation could be considered by a curator". The Falcon report's statement that no rat enzymology was retrieved predates or missed this paper. A process term such as L-serine catabolic process may replace the ND. Action not changed here.
+
+### Resolution (2026-12-13)
+
+- existing_annotations[10], GO:0008150 ND: REMOVE, `nd_case: STALE`. The ND is RGD 2009; PMID:33079132
+  (Katane et al. 2020, abstract-only cache) characterized recombinant rat SDHL and reports "Further
+  experiments using cultured mammalian cells confirmed that d-glutamate was synthesized and l-serine and
+  l-threonine were decomposed." The rat enzyme itself catalyses L-serine deamination, so it performs the
+  catabolic step. Added NEW GO:0006565 L-serine catabolic process (IDA, PMID:33079132; id/label verified
+  in OLS). Threonine catabolism and D-glutamate synthesis were left out to keep the addition conservative.
