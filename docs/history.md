@@ -253,3 +253,33 @@ just validate-history-all
 ```
 
 The schema lives at `src/ai_gene_review/schema/history.yaml`.
+
+## Backfilling reasoning effort
+
+Records written before `reasoning_effort` existed were backfilled from the
+agents' own session logs, never by assumption. The tool is
+`ai-gene-review history-effort` (`src/ai_gene_review/history_effort/`):
+
+```bash
+just history-effort-index-local mac                     # ~/.codex/sessions, ~/.claude/projects
+just history-effort-index-remote user@host rosalind     # streams the stdlib-only indexer over ssh
+just history-effort-backfill --month 2026-10 --agent codex            # dry run, prints coverage
+just history-effort-backfill --month 2026-10 --agent codex --apply    # writes reasoning_effort
+```
+
+The indexer reads each Codex rollout (`turn_context` carries `model` and
+`effort`) and Claude Code transcript (assistant messages carry `effort` in
+recent versions) and records every history path the session wrote or named,
+with the effort in force at that moment. It only reads the logs. A record is
+matched to sessions of its own agent tool:
+
+- `created`: the session wrote the file (the `new_history.py` banner, a Codex
+  `apply_patch` `Add File`, or a Claude Code `Write` call);
+- `active_mention`: otherwise, the session named the path within two hours
+  after the record's timestamp (bulk scripts followed by `git status` or
+  validation).
+
+The record gets `unknown` when no log of its tool covers it (Claude Code on
+the web, GitHub Actions, Antigravity), when matched sessions disagree, when
+the log predates the effort field, or when the record's `model` contradicts
+the log. The insertion edits one line and checks that nothing else changed.

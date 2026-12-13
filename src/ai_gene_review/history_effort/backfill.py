@@ -1,0 +1,346 @@
+"""Backfill ``reasoning_effort`` on history records from agent session logs.
+
+Each history record is matched to the agent session that wrote it, using the
+compact session index built by :mod:`ai_gene_review.history_effort.session_index`
+from Codex rollouts and Claude Code transcripts. The effort is read from the
+log at the moment the session touched the record. Nothing is guessed: a record
+without a single, consistent match from the same agent tool gets ``unknown``.
+
+Match methods, strongest first:
+
+``created``
+    A session of the record's agent tool wrote the record file (the
+    ``new_history.py`` banner, an ``apply_patch`` ``Add File`` hunk, or a
+    Write tool call names its path).
+``active_mention``
+    No session shows the write, but a session of the same tool was running
+    at the record's timestamp and names the record's path within
+    ``MENTION_WINDOW`` after it (bulk scripts that write records without
+    printing a creation banner are usually followed by ``git status`` or a
+    validation run that lists them).
+
+When candidate sessions disagree on the effort, or the record names a model
+the log contradicts, the record gets ``unknown`` and the reason is reported.
+"""
+
+from __future__ import annotations
+
+import json
+import re
+from collections import Counter, defaultdict
+from collections.abc import Iterable, Iterator
+from dataclasses import dataclass, field
+from datetime import datetime, timedelta
+from pathlib import Path
+
+import yaml
+
+UNKNOWN = "unknown"
+# HistoryReasoningEffortEnum in src/ai_gene_review/schema/history.yaml
+# (pinned by tests/test_history_effort.py).
+EFFORT_LEVELS = ("none", "minimal", "low", "medium", "high", "xhigh", "max", "ultra", UNKNOWN)
+MENTION_WINDOW = timedelta(hours=2)
+MENTION_SLACK = timedelta(minutes=2)
+
+
+def tool_family(*values: str | None) -> str | None:
+    """Map an actor's ``agent_tool``/``name``/``model`` to a log family.
+
+    The first value that names a known tool wins, so ``agent_tool`` should be
+    passed first.
+
+    >>> tool_family("codex", "claude-code", None)
+    'codex'
+    >>> tool_family(None, "Claude (AI-assisted)", None)
+    'claude-code'
+    >>> tool_family(None, "annotation-reviewer", "claude-opus-4-8")
+    'claude-code'
+    >>> tool_family("antigravity", "antigravity", "gemini-4-carbon") is None
+    True
+    """
+    for value in values:
+        token = (value or "").lower()
+        if not token:
+            continue
+        if "codex" in token or token.startswith("gpt"):
+            return "codex"
+        if "claude" in token:
+            return "claude-code"
+        if any(t in token for t in ("antigravity", "agy", "gemini")):
+            return None
+    return None
+
+
+def normalize_model(model: str | None) -> str | None:
+    """Normalize a model id for comparison (case, ``[1m]`` context suffix).
+
+    >>> normalize_model("claude-opus-5[1m]")
+    'claude-opus-5'
+    >>> normalize_model("GPT-6")
+    'gpt-6'
+    """
+    if not model:
+        return None
+    return re.sub(r"\[[^\]]*\]$", "", model.strip().lower())
+
+
+def models_compatible(record_model: str | None, log_model: str | None) -> bool:
+    """A record's model agrees with the log unless both are set and differ.
+
+    >>> models_compatible(None, "gpt-6")
+    True
+    >>> models_compatible("claude-opus-5[1m]", "claude-opus-5")
+    True
+    >>> models_compatible("claude-opus-5", "claude-opus-5-5")
+    False
+
+    A named variant of the same model (``gpt-6`` run as ``gpt-6-astra``) is
+    compatible; a different version number is not.
+
+    >>> models_compatible("gpt-6", "gpt-6-astra")
+    True
+    >>> models_compatible("gpt-5", "gpt-rosalind-5.5")
+    False
+    """
+    a, b = normalize_model(record_model), normalize_model(log_model)
+    if a is None or b is None or a == b:
+        return True
+    short, long = sorted((a, b), key=len)
+    suffix = long[len(short) :]
+    return long.startswith(short) and bool(re.fullmatch(r"-[a-z]+", suffix))
+
+
+@dataclass(frozen=True)
+class Ref:
+    """One session's reference to a history record path."""
+
+    session: str
+    tool: str
+    host: str
+    kind: str  # "create" or "mention"
+    ts: str | None
+    model: str | None
+    effort: str | None
+    start: str | None
+    end: str | None
+
+
+@dataclass
+class Match:
+    """Outcome for one history record."""
+
+    path: str
+    effort: str
+    method: str
+    sessions: list[str] = field(default_factory=list)
+    note: str = ""
+
+
+def load_refs(index_files: Iterable[Path]) -> dict[str, list[Ref]]:
+    """Read session index JSONL files into ``record path -> [Ref]``."""
+    refs: dict[str, list[Ref]] = defaultdict(list)
+    for index_file in index_files:
+        with index_file.open(encoding="utf-8") as fh:
+            for line in fh:
+                s = json.loads(line)
+                session = f"{s.get('host')}:{s.get('session_id') or s['file']}"
+                for path, (kind, ts, model, effort) in s["refs"].items():
+                    refs[path].append(
+                        Ref(
+                            session=session,
+                            tool=s["tool"],
+                            host=s.get("host") or "",
+                            kind=kind,
+                            ts=ts,
+                            model=model,
+                            effort=effort,
+                            start=s.get("start"),
+                            end=s.get("end"),
+                        )
+                    )
+    return refs
+
+
+def parse_ts(ts: str) -> datetime:
+    """Parse an ISO UTC timestamp to a naive UTC datetime (seconds precision).
+
+    >>> parse_ts("2026-10-04T06:37:32.517Z")
+    datetime.datetime(2026, 10, 4, 6, 37, 32)
+    """
+    return datetime.fromisoformat(ts[:19])
+
+
+def mentioned_near(ref: Ref, record_time: datetime) -> bool:
+    """True when a session mentions the record shortly after its timestamp.
+
+    >>> r = Ref("h:s", "codex", "h", "mention", "2026-10-26T18:53:17Z", None, "high", None, None)
+    >>> mentioned_near(r, parse_ts("2026-10-26T18:51:56Z"))
+    True
+    >>> mentioned_near(r, parse_ts("2026-10-20T18:51:56Z"))
+    False
+    """
+    if not ref.ts:
+        return False
+    delta = parse_ts(ref.ts) - record_time
+    return -MENTION_SLACK <= delta <= MENTION_WINDOW
+
+
+def decide(
+    path: str, family: str | None, record_model: str | None, record_ts: str, refs: list[Ref]
+) -> Match:
+    """Choose the effort for one record from the sessions that reference it.
+
+    >>> r = Ref("h:s1", "codex", "h", "create", "2026-10-04T06:38:00Z", "gpt-6", "xhigh", None, None)
+    >>> decide("p", "codex", "gpt-6", "2026-10-04T06:37:32Z", [r]).effort
+    'xhigh'
+    >>> decide("p", "claude-code", None, "2026-10-04T06:37:32Z", [r]).method
+    'no_log'
+    >>> r2 = Ref("h:s2", "codex", "h", "create", "2026-10-04T06:39:00Z", "gpt-6", "high", None, None)
+    >>> decide("p", "codex", None, "2026-10-04T06:37:32Z", [r, r2]).method
+    'conflict'
+    """
+    if family is None:
+        return Match(path, UNKNOWN, "no_log", note="agent tool has no session logs")
+    same_tool = [r for r in refs if r.tool == family]
+    created = [r for r in same_tool if r.kind == "create"]
+    if created:
+        method, chosen = "created", created
+    else:
+        t = parse_ts(record_ts)
+        method = "active_mention"
+        chosen = [r for r in same_tool if mentioned_near(r, t)]
+    if not chosen:
+        return Match(path, UNKNOWN, "no_log", note="no session of this tool wrote it or named it near its time")
+    sessions = sorted({r.session for r in chosen})
+    logged = {r.effort for r in chosen}
+    if None in logged:
+        return Match(path, UNKNOWN, "no_effort_in_log", sessions, "log predates effort field")
+    efforts = {e for e in logged if e is not None}
+    if len(efforts) > 1:
+        return Match(path, UNKNOWN, "conflict", sessions, f"efforts {sorted(efforts)}")
+    effort = efforts.pop()
+    if effort not in EFFORT_LEVELS:
+        return Match(path, UNKNOWN, "unrecognized_effort", sessions, f"log effort {effort!r}")
+    bad_models = {r.model for r in chosen if not models_compatible(record_model, r.model)}
+    if bad_models:
+        return Match(
+            path,
+            UNKNOWN,
+            "model_mismatch",
+            sessions,
+            f"record model {record_model} vs log {sorted(m or '' for m in bad_models)}",
+        )
+    return Match(path, effort, method, sessions)
+
+
+def record_family(record: dict) -> str | None:
+    """Log family of a record's single ai_agent actor (see :func:`tool_family`)."""
+    agents = [a for a in record["session"]["actors"] if a.get("type") == "ai_agent"]
+    if len(agents) != 1:
+        return None
+    a = agents[0]
+    return tool_family(a.get("agent_tool"), a.get("name"), a.get("model"))
+
+
+def iter_records(history_dir: Path) -> Iterator[Path]:
+    yield from sorted(history_dir.rglob("*.yaml"))
+
+
+def match_records(
+    history_dir: Path, refs: dict[str, list[Ref]], root: Path
+) -> Iterator[tuple[Path, dict, Match | None]]:
+    """Yield ``(file, record, match)``; ``match`` is None when already set."""
+    for f in iter_records(history_dir):
+        record = yaml.safe_load(f.read_text(encoding="utf-8"))
+        actors = record["session"]["actors"]
+        agents = [a for a in actors if a.get("type") == "ai_agent"]
+        if not agents or all("reasoning_effort" in a for a in agents):
+            yield f, record, None
+            continue
+        if len(agents) != 1:
+            raise ValueError(f"{f}: backfill expects one ai_agent actor, found {len(agents)}")
+        a = agents[0]
+        family = record_family(record)
+        rel = f.relative_to(root).as_posix()
+        yield f, record, decide(rel, family, a.get("model"), record["session"]["timestamp"], refs.get(rel, []))
+
+
+ACTOR_KEY = re.compile(r"^(?P<indent>\s*)(?:- )?(?P<key>[a-z_]+):")
+
+
+def insert_effort(text: str, effort: str) -> str:
+    """Insert ``reasoning_effort`` as the last key of the single ai_agent actor.
+
+    Edits the text in place, so the rest of the record is byte-identical.
+
+    >>> rec = '''session:
+    ...   id: x
+    ...   actors:
+    ...   - type: ai_agent
+    ...     name: codex
+    ...     model: gpt-6
+    ...     agent_tool: codex
+    ... links:
+    ...   issues: []
+    ... '''
+    >>> print(insert_effort(rec, "xhigh"), end="")
+    session:
+      id: x
+      actors:
+      - type: ai_agent
+        name: codex
+        model: gpt-6
+        agent_tool: codex
+        reasoning_effort: xhigh
+    links:
+      issues: []
+    """
+    lines = text.splitlines(keepends=True)
+    start = next(i for i, line in enumerate(lines) if line.strip() == "actors:")
+    actors_indent = len(lines[start]) - len(lines[start].lstrip())
+    item = start + 1
+    first = lines[item]
+    item_indent = len(first) - len(first.lstrip())
+    if not first.lstrip().startswith("- ") or item_indent < actors_indent:
+        raise ValueError("actors list not in block style")
+    key_indent = " " * (item_indent + 2)
+    end = item + 1
+    while end < len(lines):
+        line = lines[end]
+        stripped = line.lstrip()
+        indent = len(line) - len(stripped)
+        if stripped and (indent <= item_indent):
+            break
+        end += 1
+    # Drop trailing blank lines from the item.
+    while end > item + 1 and not lines[end - 1].strip():
+        end -= 1
+    newline = "\n" if lines[end - 1].endswith("\n") else ""
+    if not newline:
+        lines[end - 1] += "\n"
+    lines.insert(end, f"{key_indent}reasoning_effort: {effort}\n")
+    return "".join(lines)
+
+
+def apply_match(f: Path, record: dict, match: Match) -> None:
+    """Write the effort into ``f`` and check only that key changed."""
+    text = f.read_text(encoding="utf-8")
+    new_text = insert_effort(text, match.effort)
+    updated = yaml.safe_load(new_text)
+    expected_actor = dict(record["session"]["actors"][0], reasoning_effort=match.effort)
+    if updated["session"]["actors"][0] != expected_actor or {
+        k: v for k, v in updated.items() if k != "session"
+    } != {k: v for k, v in record.items() if k != "session"}:
+        raise ValueError(f"{f}: inserting reasoning_effort changed other content")
+    f.write_text(new_text, encoding="utf-8")
+
+
+def summarize(matches: list[Match]) -> dict:
+    """Coverage counts by method and by effort."""
+    return {
+        "records": len(matches),
+        "set_from_logs": sum(1 for m in matches if m.effort != UNKNOWN),
+        "unknown": sum(1 for m in matches if m.effort == UNKNOWN),
+        "by_method": dict(Counter(m.method for m in matches).most_common()),
+        "by_effort": dict(Counter(m.effort for m in matches).most_common()),
+    }

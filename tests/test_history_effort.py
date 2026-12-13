@@ -1,0 +1,217 @@
+"""Tests for the reasoning-effort backfill (``ai-gene-review history-effort``).
+
+Synthetic Codex rollouts and Claude Code transcripts stand in for real logs;
+each test builds the logs, indexes them with the real indexer, and runs the
+real matcher and CLI over real history record files.
+"""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+import pytest
+import yaml
+from typer.testing import CliRunner
+
+from ai_gene_review.cli import app
+from ai_gene_review.history_effort import backfill, session_index
+
+RECORD_TEMPLATE = """history_version: 1
+target:
+  kind: module
+  slug: {slug}
+  path: modules/{slug}.yaml
+session:
+  id: {sid}
+  timestamp: '{ts}'
+  actors:
+  - type: ai_agent
+    name: {name}
+{extra}    agent_tool: {tool}
+links:
+  issues: []
+  prs: []
+  urls: []
+events:
+- type: EDIT
+  outcome: changed
+  summary: s
+  details: d
+"""
+
+
+def write_record(root: Path, slug: str, ts: str, tool: str, model: str | None = None) -> str:
+    stamp = ts.replace(":", "").replace("-", "")[:15]
+    sid = f"{ts[:10]}T{stamp[9:15]}Z-{tool}-abc123"
+    rel = f"history/modules/{slug}/{sid}.yaml"
+    extra = f"    model: {model}\n" if model else ""
+    path = root / rel
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(
+        RECORD_TEMPLATE.format(slug=slug, sid=sid, ts=ts, name=tool, tool=tool, extra=extra),
+        encoding="utf-8",
+    )
+    return rel
+
+
+def codex_rollout(path: Path, lines: list[dict]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    meta = {
+        "timestamp": "2026-10-01T00:00:00.000Z",
+        "type": "session_meta",
+        "payload": {"id": path.stem, "cwd": "/w", "git": {"branch": "b", "commit_hash": "c"}},
+    }
+    with path.open("w", encoding="utf-8") as fh:
+        for d in [meta, *lines]:
+            fh.write(json.dumps(d, separators=(",", ":")) + "\n")
+
+
+def turn(ts: str, effort: str, model: str = "gpt-6") -> dict:
+    return {"timestamp": ts, "type": "turn_context", "payload": {"model": model, "effort": effort}}
+
+
+def output(ts: str, text: str) -> dict:
+    return {"timestamp": ts, "type": "response_item", "payload": {"type": "function_call_output", "output": text}}
+
+
+def claude_line(ts: str, effort: str | None, content: str, kind: str = "assistant") -> dict:
+    d: dict = {
+        "type": kind,
+        "timestamp": ts,
+        "sessionId": "cs1",
+        "cwd": "/w",
+        "gitBranch": "b",
+        "message": {"model": "claude-opus-5-5", "content": content},
+    }
+    if effort:
+        d["effort"] = effort
+    return d
+
+
+@pytest.fixture
+def world(tmp_path: Path) -> dict:
+    """A repo with five records and logs covering four of them."""
+    repo = tmp_path / "repo"
+    recs = {
+        "created": write_record(repo, "a", "2026-10-01T01:00:00Z", "codex", "gpt-6"),
+        "mention": write_record(repo, "b", "2026-10-01T02:00:00Z", "codex"),
+        "late": write_record(repo, "c", "2026-10-01T03:00:00Z", "codex"),
+        "claude": write_record(repo, "d", "2026-10-01T04:00:00Z", "claude-code"),
+        "nolog": write_record(repo, "e", "2026-10-01T05:00:00Z", "claude-code"),
+    }
+    logs = tmp_path / "logs"
+    codex_rollout(
+        logs / "codex" / "rollout-1.jsonl",
+        [
+            turn("2026-10-01T00:59:00.000Z", "xhigh"),
+            output("2026-10-01T01:00:01.000Z", f"Wrote history record: {recs['created']}"),
+            turn("2026-10-01T01:59:00.000Z", "high"),
+            output("2026-10-01T02:30:00.000Z", f"?? {recs['mention']}"),
+            # Named a day later: too far from the record's time to be its writer.
+            output("2026-10-02T03:00:00.000Z", f"cat {recs['late']}"),
+        ],
+    )
+    transcript = logs / "claude" / "proj" / "cs1.jsonl"
+    transcript.parent.mkdir(parents=True)
+    with transcript.open("w", encoding="utf-8") as fh:
+        call = f'"name":"Write","input":{{"file_path":"/w/{recs["claude"]}"'
+        fh.write(json.dumps(claude_line("2026-10-01T04:00:01.000Z", "medium", "x")) + "\n")
+        fh.write(
+            json.dumps(claude_line("2026-10-01T04:00:02.000Z", "medium", "x"))[:-1]
+            + f",{call}}}}}\n"
+        )
+        fh.write('{"type":"assistant","timestamp":"2026-10-01T04:00:03' + "\n")  # cut off mid-write
+    index = tmp_path / "index.jsonl"
+    with index.open("w", encoding="utf-8") as out:
+        session_index.write_index("codex", logs / "codex", "t", out)
+        session_index.write_index("claude-code", logs / "claude", "t", out)
+    return {"repo": repo, "recs": recs, "index": index}
+
+
+def test_index_records_effort_and_bad_lines(world):
+    sessions = [json.loads(line) for line in world["index"].read_text().splitlines()]
+    codex = next(s for s in sessions if s["tool"] == "codex")
+    assert [e[2] for e in codex["efforts"]] == ["xhigh", "high"]
+    assert codex["refs"][world["recs"]["created"]][0] == "create"
+    claude = next(s for s in sessions if s["tool"] == "claude-code")
+    assert claude["refs"][world["recs"]["claude"]] == ["create", "2026-10-01T04:00:02.000Z", "claude-opus-5-5", "medium"]
+    assert claude["bad_lines"] == 1
+
+
+def test_matches(world):
+    refs = backfill.load_refs([world["index"]])
+    got = {
+        Path(f).parent.name: m
+        for f, _, m in backfill.match_records(world["repo"] / "history", refs, world["repo"])
+    }
+    assert (got["a"].effort, got["a"].method) == ("xhigh", "created")
+    assert (got["b"].effort, got["b"].method) == ("high", "active_mention")
+    assert (got["c"].effort, got["c"].method) == ("unknown", "no_log")
+    assert (got["d"].effort, got["d"].method) == ("medium", "created")
+    assert (got["e"].effort, got["e"].method) == ("unknown", "no_log")
+
+
+def test_cli_backfill_applies_and_is_idempotent(world):
+    runner = CliRunner()
+    args = ["history-effort", "backfill", "--index", str(world["index"]), "--history-dir", str(world["repo"] / "history")]
+    dry = runner.invoke(app, args)
+    assert dry.exit_code == 0, dry.output
+    assert "set_from_logs: 3" in dry.output and "unknown: 2" in dry.output
+    before = (world["repo"] / world["recs"]["created"]).read_text()
+    applied = runner.invoke(app, [*args, "--apply"])
+    assert applied.exit_code == 0, applied.output
+    after = (world["repo"] / world["recs"]["created"]).read_text()
+    assert after.replace("    reasoning_effort: xhigh\n", "") == before
+    assert yaml.safe_load(after)["session"]["actors"][0]["reasoning_effort"] == "xhigh"
+    again = runner.invoke(app, [*args, "--apply"])
+    assert "records: 0" in again.output
+
+
+def test_cli_backfill_month_filter(world):
+    runner = CliRunner()
+    result = runner.invoke(
+        app,
+        ["history-effort", "backfill", "--index", str(world["index"]), "--history-dir", str(world["repo"] / "history"), "--month", "2026-11"],
+    )
+    assert result.exit_code == 0, result.output
+    assert "records: 0" in result.output
+
+
+def test_conflicting_sessions_give_unknown():
+    refs = [
+        backfill.Ref("h:1", "codex", "h", "create", "2026-10-01T01:00:00Z", "gpt-6", "high", None, None),
+        backfill.Ref("h:2", "codex", "h", "create", "2026-10-01T01:00:05Z", "gpt-6", "xhigh", None, None),
+    ]
+    m = backfill.decide("p", "codex", None, "2026-10-01T01:00:00Z", refs)
+    assert (m.effort, m.method) == ("unknown", "conflict")
+
+
+def test_model_mismatch_gives_unknown():
+    refs = [backfill.Ref("h:1", "codex", "h", "create", "2026-10-01T01:00:00Z", "gpt-rosalind-5.5", "xhigh", None, None)]
+    m = backfill.decide("p", "codex", "gpt-5", "2026-10-01T01:00:00Z", refs)
+    assert (m.effort, m.method) == ("unknown", "model_mismatch")
+
+
+def test_log_without_effort_gives_unknown():
+    refs = [backfill.Ref("h:1", "claude-code", "h", "create", "2026-10-01T01:00:00Z", "claude-opus-4-8", None, None, None)]
+    m = backfill.decide("p", "claude-code", None, "2026-10-01T01:00:00Z", refs)
+    assert (m.effort, m.method) == ("unknown", "no_effort_in_log")
+
+
+@pytest.mark.parametrize("agent,expected", [("codex", 3), ("claude-code", 2), ("other", 0)])
+def test_cli_backfill_agent_filter(world, agent, expected):
+    result = CliRunner().invoke(
+        app,
+        ["history-effort", "backfill", "--index", str(world["index"]), "--history-dir", str(world["repo"] / "history"), "--agent", agent],
+    )
+    assert result.exit_code == 0, result.output
+    assert f"records: {expected}" in result.output
+
+
+def test_effort_levels_match_schema_enum():
+    from linkml_runtime.utils.schemaview import SchemaView  # type: ignore[import-untyped]
+
+    schema = Path(__file__).parent.parent / "src" / "ai_gene_review" / "schema" / "history.yaml"
+    enum = SchemaView(str(schema)).get_enum("HistoryReasoningEffortEnum")
+    assert tuple(enum.permissible_values) == backfill.EFFORT_LEVELS
