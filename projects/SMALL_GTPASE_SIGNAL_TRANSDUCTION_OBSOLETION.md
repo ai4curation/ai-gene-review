@@ -53,20 +53,30 @@ rework is in progress. GO tracks the upstream ontology question separately.
 ## Decision
 
 Keep named pathways that use a GTPase, including septation initiation signaling
-(`GO:0031028`) and its regulation. Drop `GO:0007264`, the generic Ras, Rho,
-Rac, Cdc42, Rab, Ran, Rap, Ral and Arf signal-transduction classes, and regulation
-of those family-level classes from the process claims retained in a review.
+(`GO:0031028`) and its regulation. Drop small GTPase mediated signal transduction
+(`GO:0007264`) and regulation of that process (`GO:0051056`), including positive
+(`GO:0051057`) and negative (`GO:0051058`) regulation. The TSC2 and RALGAPA1
+reviews both carry a `GO:0051056` row. Also drop the generic
+Ras, Rho, Rac, Cdc42, Rab, Ran, Rap, Ral and Arf signal-transduction classes
+and their regulation terms. The table below covers existing rows during rework.
 Apply the same rule to family-level rows on Rheb or Rag proteins. The
 [inventoried terms](SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION/target_terms.tsv)
 include no separate Rheb or Rag class. Retain TOR signaling where the gene's
 evidence supports it.
 
 Use each gene's evidence to annotate the specific downstream process directly.
+For the GTPase itself, retain its GTPase activity and annotate the transport
+step, cytoskeletal process or named pathway in which the evidence places it.
+For example, the RHOA review maps one experimental Rho signaling row to
+Roundabout signaling and negative regulation of cell migration. Family
+membership alone leaves the choice of process open.
+
 For a GEF or GAP, keep the molecular activity, identify its GTPase with
 `has_input`, and connect the activity to the supported process with `part_of`.
-Assign the sign for each substrate and downstream process in the assayed context.
-If loss of the GAP decreases the process, the GAP **positively regulates** it.
-If loss of the GAP increases the process, the GAP **negatively regulates** it.
+For a GEF, GAP or GDI, assign the sign for each substrate and downstream process
+in the assayed context. If loss of the regulator decreases the process, the
+regulator **positively regulates** it. If loss of the regulator increases the
+process, the regulator **negatively regulates** it.
 A change in GTP loading alone leaves the direction of the downstream effect open.
 
 The family-level rule applies to GDIs, effectors and scaffolds too. For a GDI,
@@ -81,6 +91,8 @@ assembly supports. Binding alone leaves the downstream process unresolved.
 |---|---|
 | The row's own evidence identifies a specific downstream process. | `MODIFY` and name the supported process in `proposed_replacement_terms`. |
 | The source supports a role in the GTPase cycle, and the family-level pathway claim exceeds that evidence, as with the SOS1 InterPro2GO RasGEF mapping. | `MARK_AS_OVER_ANNOTATED`. Record what the source establishes and where the review preserves it. |
+| The source identifies the switch or its effector. The review preserves that relationship and its demonstrated outputs, and the family-level BP row adds no distinct process claim. | `MARK_AS_OVER_ANNOTATED`. RHOA retains its switch activity and stress-fiber and migration roles. ROCK1 and ROCK2 retain their Rho-effector kinase activity and cytoskeletal outputs. This applies even to an experimental row, as in the ROCK2 IDA. |
+| A PAINT node supports a conserved regulatory role in the recipient's clade. The specific process demonstrated in that species cannot be assigned across the node. | `KEEP_AS_NON_CORE` on the existing IBA when it preserves that conserved role. Document the node and keep the species-specific process on its own evidence. KCTD10's `GO:0035024` IBA preserves the CUL3 adaptor's Rho-family substrate relationship. Direct human data support the endothelial barrier role. |
 | The term is true but imprecise, and a more specific process retained on the same gene entails it through GO `is_a` or `part_of`. | `TOO_GENERAL`. Name the entailing term. A downstream effect by itself does not establish entailment. |
 | The paper establishes a switch interaction but leaves the downstream process unresolved. | `UNDECIDED`. Keep the original row, its evidence and the unresolved question for follow-up. |
 
