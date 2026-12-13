@@ -22,7 +22,7 @@ candidate Toxoplasma RNA triphosphatase, guanylyltransferase, and guanine-N7
 methyltransferase were named TgCet"]. The recombinant TgCet assays support the
 EC-derived `mRNA 5'-triphosphate monophosphatase activity`: full-length TgCet
 released phosphate from NTPs in a manganese-dependent assay that was ineffective
-with magnesium, lost most ATPase activity after E366A/E726A mutation of
+at 5 mM magnesium, lost most ATPase activity after E366A/E726A mutation of
 conserved tunnel residues, and acted on an RNA substrate to confirm that "TgCet
 indeed has RNA triphosphatase activity" [PMID:40595475].
 
@@ -37,6 +37,9 @@ The process term missing from GOA is `GO:0006370`
 enzyme in the TgCet/TgCeg/TgCmt capping system, and auxin-induced depletion of
 the endogenous protein reduced the capped RNA pool: "rapid depletion of TgCet
 leads to downregulation of global m7G-capped transcripts of essential genes"
-[PMID:40595475]. Because TgCet is the enzyme that removes the terminal
-phosphate during mRNA cap synthesis, this is direct participation in mRNA
-capping, not just a growth or survival phenotype.
+[PMID:40595475]. A plasmid carrying TgCet also complemented yeast cells lacking
+endogenous Cet1: "We found that 2μ TgCet, TgCeg, and TgCmt supported the growth
+of Δcet1, Δceg1, and Δabd1 cells, respectively" [PMID:40595475]. Because TgCet
+is the enzyme that removes the terminal phosphate during mRNA cap synthesis,
+this is direct participation in mRNA capping, not just a growth or survival
+phenotype.
