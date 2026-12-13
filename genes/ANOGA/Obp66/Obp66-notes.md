@@ -22,9 +22,11 @@ fallback exited because the installed `deep-research-client` exposed only
   subfamilies [PMID:23292137].
 - Manoharan et al. define mosquito Atypical OBPs as two-domain OBPs with an
   N-terminal Classic OBP-like domain plus a conserved six-cysteine C-terminal
-  extension; Obp66's OBP47-like signature should therefore be read as a
-  divergent Atypical/two-domain OBP rather than a classic single-domain OBP
-  [PMID:23292137; file:genes/ANOGA/Obp66/Obp66-uniprot.txt].
+  extension. Obp66 is a long, OBP47-like protein with twelve cysteines that
+  split into two six-cysteine clusters in the mature sequence, consistent with
+  an Atypical/two-domain OBP rather than a classic single-domain OBP, although
+  the cached paper's main text does not assign AgamOBP66 to a subfamily
+  directly [PMID:23292137; file:genes/ANOGA/Obp66/Obp66-uniprot.txt].
 - An exact PubMed search on 2026-12-12 for `Obp66`, `OBP66`, `AGAP007283`, or
   `A0NBD9` found no direct A. gambiae Obp66 ligand-binding, expression, or
   localization papers.
@@ -33,7 +35,8 @@ fallback exited because the installed `deep-research-client` exposed only
 
 - GO:0005549 odorant binding: ACCEPT. Obp66 has a signal peptide and multiple
   specific insect OBP signatures, including the PBP/GOBP superfamily that
-  generated this InterPro2GO row. Obp66 is an Atypical/two-domain OBP, not a
+  generated this InterPro2GO row. Its 212-aa OBP47-like sequence and 6+6
+  cysteine pattern fit a divergent Atypical/two-domain OBP better than a
   classic single-domain OBP, and no ligand assay was found, but the row states
   the broad inferred activity rather than a specific ligand profile.
 - GO:0005576 extracellular region: ACCEPT. UniProt predicts Obp66 to be
