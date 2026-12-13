@@ -127,3 +127,10 @@ an accepted ND with a citation. The paper is not in the cache, so this needs che
   425:686-691). A genome-wide GFP screen that localizes YDR242W is literature on this gene in
   this species, so the CC ND would be stale; the Huh et al. data for YDR242W still need checking
   before the row is re-actioned.
+- 2026-12-13 resolution: NOT STALE, ACCEPT (nd_case TRUE_GAP). Checked the Huh et al. 2003
+  data [PMID:14562095] directly: the YeastGFP dataset file (https://yeastgfp.yeastgenome.org/allOrfData.txt,
+  downloaded 2026-12-13) has the row "YDR242W AMD2 tagged, not visualized, not TAP visualized,
+  abundance not visualized, empty localization summary". In the Huh et al. GFP screen AMD2 was tagged
+  but not visualized, so the screen assigns it no location. The falcon report's "cytoplasm" claim is not
+  supported by the Huh data; UniProt P22580 carries no SUBCELLULAR LOCATION line and does not cite
+  PMID:14562095, and SGD re-dated its CC ND on 2021-08-25 with no HDA/IDA localization for AMD2.
