@@ -58,14 +58,13 @@ review that only examined the single human member.
   metabolic process rows, and the ER rows.
 - NEW: GO:0005788 endoplasmic reticulum lumen, by IC from the 2019 lumenal
   localization evidence.
-- KEEP_AS_NON_CORE: GO:0006096 glycolysis. The enzyme can feed glycolytic
-  remodeling in activated T cells, but Richter 2012 did not find a measurable
-  tumor-cell glycolytic contribution, so glycolysis is not the constitutive core
-  ADPGK process.
+- MARK_AS_OVER_ANNOTATED: GO:0006096 glycolysis and the obsolete Reactome
+  GO:0061620 row. ADPGK perturbs glycolytic remodeling in activated T cells, but
+  Richter 2012 did not find a measurable tumor-cell glycolytic contribution,
+  the curated enzyme is ER-lumenal, and the transporter or flux step connecting
+  luminal G6P to cytosolic glycolysis remains unresolved.
 - TOO_GENERAL: carbohydrate metabolic process and phosphotransferase activity,
   alcohol group as acceptor.
-- MODIFY: obsolete GO:0061620 to GO:0006096 glycolysis, mirroring the existing
-  yeast handling of this obsolete YeastPathways/Reactome term.
 - MARK_AS_OVER_ANNOTATED: extracellular region, ER membrane and generic membrane.
   These rows are either unsupported SubCell inference, older Reactome membrane
   topology, or a broad HDA membrane-proteome hit; none outweighs the direct
