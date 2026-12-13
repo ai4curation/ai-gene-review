@@ -153,7 +153,6 @@ def parse_entry(txt: str) -> dict[str, object]:
 
     seq = "".join(seq_parts)
     ipr_set = set(interpro)
-    has_maf = bool(ipr_set & {"IPR003697", "IPR029001"})
     has_asmt = bool(ipr_set & {"IPR001077", "IPR016461", "IPR012967"})
     has_nudix = "IPR000086" in ipr_set
 
@@ -270,7 +269,6 @@ def summarize_entries_csv() -> dict[str, object]:
     with open(entries_csv) as f:
         rows = list(csv.DictReader(f))
     by_sf = Counter(r["subfamily"] for r in rows)
-    lengths = [int(r["length"]) for r in rows]
     fusions = [r for r in rows if int(r["length"]) > 260]
     single_lengths = [int(r["length"]) for r in rows if int(r["length"]) <= 260]
     return {
