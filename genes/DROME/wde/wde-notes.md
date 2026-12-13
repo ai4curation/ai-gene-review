@@ -11,11 +11,11 @@
 
 ## 2. Primary *Drosophila* Literature Synthesis
 - **Essential nuclear cofactor of `Eggless`/`dSETDB1` in female germ cells (`PMID:19750210`, Koch et al. 2009)**:
-  - `wde` null mutants are late larval/pupal lethal; germline clones arrest oogenesis before stage 6 (`GO:0048477`) due to germ-cell apoptosis phenocopying `eggless` (`egg`) mutants.
-  - `Wde` is strictly nuclear, colocalizes with `Egg` and `POF` (`Painting of fourth`) on chromosome 4 and pericentric heterochromatin of salivary gland polytene chromosomes (`GO:0005700`), directly binds `Egg` via coiled-coil aa 802–926 (requiring `Egg` aa 336–549), and is required for `Egg` nuclear abundance and H3K9me3 deposition in female germ cells.
-- **Nuclear piRNA-guided retrotransposon heterochromatin silencing (`PMID:23665231`, Czech et al. 2013)**:
-  - Transcriptome-wide ovarian somatic and germline knockdown screens demonstrate that `wde` and `egg` are core effectors of Piwi/piRNA-mediated transcriptional transposable element silencing (`GO:0141006`), repressing `gypsy`, `mdg1`, `HeT-A`, and `burdock` transposons.
-- **Chromatin recruitment & regulation of monoubiquitinated `Eggless` (`PMID:31576653`, Smolko et al. 2020)**:
+  - `wde` null mutants are late larval/pupal lethal; egg chambers with `wde` null germline clones fail to develop beyond stage 8 (arresting oogenesis before stage 10, `GO:0048477`) due to germ-cell apoptosis phenocopying `eggless` (`egg`) mutants.
+  - `Wde` is strictly nuclear in interphase, localizes to euchromatic bands and is strongly enriched with `Egg` and `POF` (`Painting of fourth`) on chromosome 4 of salivary gland polytene chromosomes (`GO:0005700`, without prominent chromocenter enrichment), directly binds `Egg` via its coiled-coil region (aa 842–907 sufficient; `Egg` aa 366–521 minimal), and is required for `Egg` nuclear abundance and H3K9me3 deposition in female germ cells.
+- **Nuclear piRNA-guided retrotransposon heterochromatin silencing (`PMID:23665231`, Handler et al. 2013)**:
+  - Ovarian somatic and germline knockdown screens demonstrate that `wde` and `egg` are core chromatin effectors of Piwi/piRNA-mediated transcriptional transposable element silencing (`GO:0141006`).
+- **Chromatin recruitment & regulation of monoubiquitinated `Eggless` (`PMID:31576653`, Osumi et al. 2019)**:
   - `Wde` controls `Egg` nuclear protein abundance and recruits nuclear monoubiquitinated `Egg` to chromatin targets without directly performing catalysis (`Wde` addition alone does not stimulate recombinant `Egg` in vitro without nuclear monoubiquitination; `Wde` acts as a nuclear chromatin-targeting and stabilizing corepressor scaffold, `GO:0003714`).
 
 ## 3. Audit of FlyBase MOD Description (`wde-deep-research-flybase.md`)
@@ -24,5 +24,5 @@
 
 ## 4. Key GOA Annotation Decisions
 - Remarkably, `wde-goa.tsv` has ONLY 4 PAINT `IBA` rows (`GO:0005634`, `GO:0003712`, `GO:0006355`, `GO:0005667`) and zero experimental FlyBase GOA rows in QuickGO!
-- **`GO:0005634` (`nucleus`, `IBA`), `GO:0005667` (`transcription regulator complex`, `IBA`), `GO:0003712` (`transcription coregulator activity`, `IBA`)**: `ACCEPT` (with `GO:0006355` `TOO_GENERAL` because specific piRNA-guided transposon heterochromatin silencing and corepression are directly demonstrated).
+- **`GO:0005634` (`nucleus`, `IBA`), `GO:0005667` (`transcription regulator complex`, `IBA`), `GO:0003712` (`transcription coregulator activity`, `IBA`), `GO:0006355` (`regulation of DNA-templated transcription`, `IBA`)**: `ACCEPT` across all four PAINT `IBA` rows (`GO:0141006` is not an ontological descendant of `GO:0006355` in GO).
 - **Proposed `NEW` annotations**: `GO:0141006` (`transposable element silencing by piRNA-mediated heterochromatin formation`, `PMID:23665231`, `PMID:31576653`), `GO:0003714` (`transcription corepressor activity`, `PMID:19750210`, `PMID:23665231`), `GO:0048477` (`oogenesis`, `PMID:19750210`), and `GO:0005700` (`polytene chromosome`, `PMID:19750210`).
