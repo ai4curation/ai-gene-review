@@ -20,3 +20,8 @@ supported ligand-triggered receptor activation
 An independent re-review of this gene's wrong-gene / wrong-reference source defects changed the following; where earlier notes above say otherwise, this section supersedes them.
 
 - GO:0042802 / PMID:23139410: defect withdrawn (evidence depth: FULL_TEXT). Full text (PMC3523867, via WebFetch) describes the PDGF-BB homodimer in the SOMAmer co-crystal ("PDGF-BB homodimer bound to SOMAmer SL5", aptamer "crossing the homodimer interface"). IntAct curates the chains of a crystal structure as a physical association, so the paper does support PDGFB self-association. Defect deleted; reason rewritten; the abstract quote moved to review.supported_by.
+
+
+## 2026-12-10 LIGANDS_IN_SIGNALING batch 7
+
+Applied decision 4 of the LIGANDS_IN_SIGNALING project. The six PDGF receptor binding rows (including the IBA on PTN000180420, which gets a propagation_review) are MODIFYed to GO:0048018 receptor ligand activity. The core molecular function changes to GO:0008083 growth factor activity, and the description now names growth factor activity toward PDGF receptors.

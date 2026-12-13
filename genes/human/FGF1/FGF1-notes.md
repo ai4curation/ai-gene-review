@@ -44,3 +44,7 @@ Context: reviewed as the representative paracrine ligand of the FGFR signaling m
 ### Module relevance
 - Supports modelling FGF1 as the paracrine FGFR ligand with GO:0005104 in the extracellular region, with heparin binding (GO:0008201) as the HS co-receptor contribution.
 - Note: GO:0005615 extracellular space is obsolete in the current GO build; use GO:0005576.
+
+## 2026-12-07 LIGANDS_IN_SIGNALING batch 6: FGF ligand decision 4
+
+- Fibroblast growth factor receptor binding rows (and their type 1/type 2 children) are MODIFY to receptor ligand activity (GO:0048018), as for the VEGF family (#7720): a receptor-specific binding term describes the interaction, not the ligand's activity. Each row's evidence is receptor binding, which supports receptor ligand activity; the more specific activity is asserted on its own rows. IBA rows carry a propagation_review (term scoping, transfer sound). Protein-binding rows with an FGFR or Klotho partner now propose receptor ligand activity instead of a receptor-specific binding term. The receptor-binding core function now has growth factor activity (GO:0008083), alongside its existing growth factor core. Shared YAML anchors in this file were expanded where touched rows used them; the content of untouched rows is unchanged.
