@@ -7,6 +7,7 @@ PMID:9205125 detected DNAS1L2 expression in brain by RT-PCR and predicted conser
 PMID:15203207 characterized DNASE1L2 as the only divalent-cation-dependent acid DNase then known in mammals and reported that the short isoform DNAS1L2-S kept the long isoform's apparent enzymatic properties.
 
 PMID:16902420 found DNase1L2 preferentially expressed in differentiating epidermal keratinocytes and showed siRNA knockdown in a human skin equivalent retained nuclei through all stratum corneum layers.
+QuickGO term-id lookup for human GO:0070268 cornification returned established curated positives including TGM1 (UniProtKB:P22735) and CASP14 (UniProtKB:P31944) but no DNASE1L2 row; the absence is specific rather than a malformed query.
 
 PMID:28514442 and PMID:33961781 are proteome-scale AP-MS screens; their isolated DNASE1L2-HSPA5 detections are not enough to establish a native DNASE1L2 binding function.
 
