@@ -106,6 +106,7 @@ EXISTENCE_CHECK = "uniprot_quote_existence_as_support"
 RECORD_SECTION_CHECK = "record_section_mismatch"
 DR_GO_CHECK = "uniprot_quote_dr_go_only"
 DR_FAMILY_CHECK = "uniprot_quote_dr_family_only"
+LABEL_ONLY_CHECK = "uniprot_quote_label_only_support"
 
 #: Line codes that are labels for the entry rather than evidence about it:
 #: identifiers, names, gene names, taxonomy, keywords and the sequence.
@@ -814,6 +815,67 @@ def quote_source_findings(data: Any, project_root: Path = PROJECT_ROOT) -> List[
     return findings
 
 
+#: Quote findings that mean the quote is a label or an unvetted prediction,
+#: not evidence: the checks ``LABEL_ONLY_CHECK`` counts.
+LABEL_CHECKS = frozenset({UNVETTED_CHECK, FIELD_CHECK, DR_GO_CHECK})
+
+_SUPPORTED_BY = re.compile(r"^((existing_annotations\[\d+\]\.review|core_functions\[\d+\])\.supported_by)\[(\d+)\]")
+
+
+def _supported_by_items(data: Any) -> Dict[str, int]:
+    """Number of ``supported_by`` items per claim: annotation rows (not ND) and core functions.
+
+    >>> _supported_by_items({"existing_annotations": [
+    ...     {"evidence_type": "IEA", "review": {"supported_by": [{}, {}]}},
+    ...     {"evidence_type": "ND", "review": {"supported_by": [{}]}}],
+    ...     "core_functions": [{"supported_by": [{}]}, {}]})
+    {'existing_annotations[0].review.supported_by': 2, 'core_functions[0].supported_by': 1}
+    """
+    counts: Dict[str, int] = {}
+    for i, row in enumerate((data or {}).get("existing_annotations") or []):
+        row = row or {}
+        if row.get("evidence_type") == "ND":
+            continue
+        items = (row.get("review") or {}).get("supported_by") or []
+        if items:
+            counts[f"existing_annotations[{i}].review.supported_by"] = len(items)
+    for i, cf in enumerate((data or {}).get("core_functions") or []):
+        items = (cf or {}).get("supported_by") or []
+        if items:
+            counts[f"core_functions[{i}].supported_by"] = len(items)
+    return counts
+
+
+def label_only_support_findings(data: Any, findings: List[QuoteFinding]) -> List[str]:
+    """Claims whose every ``supported_by`` item is a UniProt label or unvetted prediction.
+
+    Returns the ``supported_by`` path of each annotation row (other than ND) or
+    core function in which every item has a ``LABEL_CHECKS`` finding. One real
+    item clears the claim; the flagged items then stay per-quote warnings.
+
+    >>> data = {"core_functions": [{"supported_by": [{}, {}]}]}
+    >>> def f(i, check):
+    ...     return QuoteFinding(f"core_functions[0].supported_by[{i}].supporting_text", "x", check, (), "q")
+    >>> label_only_support_findings(data, [f(0, FIELD_CHECK), f(1, UNVETTED_CHECK)])
+    ['core_functions[0].supported_by']
+    >>> label_only_support_findings(data, [f(0, FIELD_CHECK), f(0, UNVETTED_CHECK)])
+    []
+    >>> label_only_support_findings(data, [f(0, FIELD_CHECK), f(1, DR_FAMILY_CHECK)])
+    []
+    """
+    flagged: Dict[str, set] = {}
+    for finding in findings:
+        if finding.check_type not in LABEL_CHECKS:
+            continue
+        m = _SUPPORTED_BY.match(finding.path)
+        if m:
+            flagged.setdefault(m.group(1), set()).add(int(m.group(3)))
+    return [
+        claim for claim, n in _supported_by_items(data).items()
+        if len(flagged.get(claim, ())) == n
+    ]
+
+
 def _describe(statements: Tuple[Statement, ...]) -> str:
     labels: Dict[str, None] = {}
     for s in statements:
@@ -863,7 +925,8 @@ def validate_uniprot_quote_sources(
     """
     key = baseline_key(yaml_file, project_root) if yaml_file is not None else None
     known = _baseline().get(key, set()) if key else set()
-    for f in quote_source_findings(data, project_root):
+    findings = quote_source_findings(data, project_root)
+    for f in findings:
         severity = ValidationSeverity.WARNING
         if f.check_type in CROSS_REFERENCE_MESSAGES:
             message, suggestion = CROSS_REFERENCE_MESSAGES[f.check_type]
@@ -918,6 +981,23 @@ def validate_uniprot_quote_sources(
             suggestion=suggestion,
             validation_category="BestPractices",
             check_type=f.check_type,
+        )
+    for claim in label_only_support_findings(data, findings):
+        report.add_issue(
+            ValidationSeverity.ERROR,
+            "Every supporting_text for this claim quotes a UniProt label (name, keyword, "
+            "DR GO line, sequence) or an unvetted prediction (ARBA, submitter import, "
+            "machine-generated name); the claim has no evidence behind it",
+            path=claim,
+            suggestion=(
+                "Cite real support: curated UniProt text with PubMed, HAMAP or RuleBase "
+                "evidence, family or domain signatures, sequence features, the publication "
+                "behind the record (its RP lines and evidence tags name it), or deep research. "
+                "If nothing supports the claim, drop the label quotes and say so in "
+                "review.reason; UNDECIDED is the action when no evidence was found"
+            ),
+            validation_category="BestPractices",
+            check_type=LABEL_ONLY_CHECK,
         )
 
 

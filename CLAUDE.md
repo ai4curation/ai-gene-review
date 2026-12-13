@@ -932,6 +932,13 @@ lines) is an **error** (`uniprot_quote_dr_go_only`), in gene reviews and in
 behind it instead. Only `DR   InterPro`/`DR   PANTHER` lines, cited for an
 ACCEPT or NEW row or a core function, warn (`uniprot_quote_dr_family_only`);
 they remain fair support for family membership.
+A claim whose **every** `supported_by` quote is a label or an unvetted
+prediction (an annotation row other than ND, or a core function) is an
+**error** (`uniprot_quote_label_only_support`), whatever the row's action: it
+has no evidence behind it. One real item clears it, and the flagged quotes
+beside it stay warnings. Follow the record to the paper behind the label (its
+`RP` lines and the PubMed ids in its evidence tags), or drop the label quotes
+and say in `reason` that no evidence was found.
 
 **Record which section a UniProt quote comes from.** A UniProt quote's
 `supporting_text` item carries `record_section`, the section(s) of the record
