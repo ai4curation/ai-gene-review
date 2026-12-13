@@ -24,3 +24,7 @@ MIC2 traction outside the tachyzoite-only branch, changed the RON2/RON2L2 axis
 from a route choice to an exactly-one realizer choice, removed the
 curation-only motor and AMA1-partner gaps from `knowledge_gaps`, and replaced
 the superseded aldolase-to-actin bridge with the GAC connector paper.
+
+Follow-up: `genes/TOXGM/MIC2/MIC2-ai-review.yaml` should receive the same
+aldolase/GAC correction after this module lands, because the merged review
+still carries the older aldolase-coupling model.
