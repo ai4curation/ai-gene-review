@@ -53,3 +53,16 @@ Decisions summary
 - Action kept KEEP_AS_NON_CORE (recruited motor; core is actin-based contraction elsewhere), reason
   rewritten. No sub-compartment row: one unreadable TGN line versus a stack-boundary line.
 - Neither new reference is cited for any other row.
+
+## 2026-12-13 mechanobiology force-generation pass
+
+- MYH9 sits in the actomyosin force-generation tier of the mechanobiology project, not the
+  primary-sensor tier. The review already captures the core chain as regulatory light-chain
+  phosphorylation by ROCK/MLCK followed by NMIIA filament assembly, actin-activated ATPase
+  activity, stress-fiber/cortex/contractile-ring contraction, and force-dependent leukocyte
+  rear retraction or amoeboid nuclear repositioning.
+- No `GO:0050982` detection of mechanical stimulus or `GO:0009612` response to mechanical
+  stimulus row was added. In the inspected evidence, MYH9 generates and transmits contractile
+  force downstream of RhoA/ROCK and adhesion/cortical systems; the supported molecular
+  functions are the myosin motor and actin-filament-binding activities already present in
+  `core_functions`, rather than a direct mechanical-stimulus detection activity.
