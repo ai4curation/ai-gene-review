@@ -19,10 +19,12 @@
 - Already reviewed on `main`: `HDP`, `PMII`, `APP`, `M1AAP`.
 - Concrete proteins included but not locally reviewed yet: `FP2A`, `FP2B`,
   `PMIV`, `PMIII/HAP`, `FLN` and `LAP`.
-- `PMI` and `FP3` are deliberately not in this first HFC-centered draft. `PMI`
-  is a food-vacuole plasmepsin but was not named in the Chugh et al. HFC
-  abstract/result quoted here; `FP3` is a food-vacuole falcipain but was not
-  identified in the anti-FP2/HDP HFC pulldowns.
+- `PMI` and `FP3` are deliberately not in this first HFC-centered draft. This
+  first endopeptidase node follows the anti-HDP/anti-FP2 HFC pulldowns rather
+  than all food-vacuole hemoglobinases: `PMI` is a food-vacuole plasmepsin but
+  was not named in the Chugh et al. HFC abstract/result quoted here, while
+  `FP3` is a food-vacuole falcipain but was not identified in the anti-FP2/HDP
+  HFC pulldowns.
 
 ## Follow-up curation
 
