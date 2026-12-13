@@ -20,14 +20,16 @@ cached under `publications/`.
   glutathione-dependent conversion of PGH2 to PGE2. The 2008 and 2016
   structural/mechanistic papers also establish glutathione binding and catalytic
   residues.
-- PMID:12672824 directly measured slow CDNB-conjugating activity and low
-  glutathione-dependent peroxidase activity. These are real in vitro side
-  activities but are much weaker than the PGE synthase reaction and are treated
-  as over-annotations rather than PTGES core functions.
+- PMID:12672824 measured slow CDNB-conjugating activity and low
+  glutathione-dependent peroxidase activity, while PMID:12460774 could not
+  detect either activity with a range of substrates. Because the positive rates
+  are far below the PGE synthase reaction and MGST1/MGST2 carry the dedicated
+  glutathione transferase/peroxidase role, these PTGES rows are treated as
+  side-activity over-annotations rather than core functions.
 - PMID:12244105 and UniProt support reactions on endocannabinoid-derived PGH2-G
-  and 5-HPETE. Those are retained only where they support the prostaglandin E
-  synthase reaction or the low side peroxidase activity; they are not treated as
-  evidence that oxidant detoxification is a PTGES cellular function.
+  and 5-HPETE. PMID:12244105 supports prostaglandin E synthase chemistry, not
+  glutathione peroxidase activity, so the PMID:12244105 GO:0004602 IDA row is
+  flagged as a probable reference mismatch.
 
 ## Annotation decisions
 
@@ -35,8 +37,9 @@ cached under `publications/`.
   prostaglandin metabolic process, and cyclooxygenase pathway as the core PTGES
   reaction and pathway context.
 - Accept glutathione binding as part of the PTGES active site.
-- Accept ER and ER membrane localization; modify the generic cytoplasm transfer
-  to GO:0048471 perinuclear region of cytoplasm; remove nuclear envelope lumen.
+- Accept ER, ER membrane and perinuclear-cytoplasm localization; mark the
+  generic cytoplasm transfer as too general beside the accepted perinuclear
+  region of cytoplasm row; remove nuclear envelope lumen.
 - Mark generic GO:0016020 `membrane` rows as `TOO_GENERAL` beside the accepted
   ER membrane rows.
 - Mark glutathione transferase activity, glutathione peroxidase activity,
