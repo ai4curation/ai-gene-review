@@ -4,6 +4,8 @@ Automated deep research was attempted on 2026-12-13 with the Falcon provider and
 
 PMID:11241278 reports that targeted DNASE1 disruption made Jurkat JA3 cells resistant to apoptotic stimuli, while DNASE1 overexpression accelerated or induced internucleosomal DNA degradation in several human cell lines.
 
+GO:0006309 comparator check: DFFB, DNASE1L3, DNASE2, ENDOG, DICER1, and DFFA carry apoptotic-DNA-fragmentation rows in the repository's human GOA snapshots, confirming that term-id lookups recover established nuclease/apoptosis positives while DNASE1 lacks the specific child term.
+
 PMID:2251263 cloned and expressed recombinant human DNase I and showed that catalytic rhDNase reduced cystic fibrosis sputum viscosity by decreasing sputum DNA size.
 
 PMID:2277032 purified human urinary DNase I as a glycoprotein whose N-terminal sequence and catalytic properties closely resembled DNase I from other sources.
