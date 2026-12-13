@@ -67,12 +67,20 @@
   row was added.
 - Extracted 20 `findings` across the nine literature references and the local
   bioinformatics sidecar. Four are worth flagging:
-  - **The compartment conflict is now recorded in the file, not just implied.**
+  - **Why no cellular-component term is asserted is now recorded in the file, not
+    just implied.** Both compartments are reported for the mammalian protein:
     PMID:11536050 localises HACS1 "predominantly to the cytoplasm" by
-    immunostaining and fractionation; PMID:11594764 reports the same human
-    protein (as Nash1) in the nucleus, inferred from its predicted NLS. The two
-    reports disagree, which is why this review asserts no cellular-component
-    term for samsn1a. Previously that reasoning existed nowhere in the file.
+    immunostaining and fractionation, PMID:11594764 reports the same human
+    protein (as Nash1) in the nucleus, and PMID:15381729 records cytoplasmic and
+    nuclear staining within a single study. That pattern reads as dual
+    nucleocytoplasmic localisation rather than as two reports disagreeing, and
+    the earlier draft of this pass overstated it as a conflict. Note also that
+    PMID:11594764 is abstract-only and does not state how the nuclear
+    localisation was assessed, only that the result was consistent with the
+    predicted NLS. The term is declined on simpler grounds regardless: GOA
+    carries no CC row for samsn1a, there is no zebrafish localisation data at
+    all, and `projects/CYTOPLASM.md` bars proposing a NEW cytoplasm row in a
+    eukaryote. Previously that reasoning existed nowhere in the file.
   - **The mouse knockout is specifically *not* developmental.** Hacs1-/- mice are
     "viable and fertile and had normal bone marrow B-cell development and normal
     splenic T- and B-cell populations" [PMID:19923443]; only activation responses
