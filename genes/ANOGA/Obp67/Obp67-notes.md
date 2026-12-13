@@ -11,18 +11,30 @@ database and literature review for `Q5TXN1`, the UniProtKB/Swiss-Prot
 - `just fetch-gene ANOGA Obp67` created the UniProt, GOA, and seeded review
   files for the two electronic GOA rows. The GOA set has no IBA row.
 - UniProt curates Q5TXN1 as a general odorant-binding protein with an
-  N-terminal signal peptide, a predicted mature chain starting at residue 23,
-  three inferred intramolecular disulfide bonds, and PBP/GOBP-family,
-  PANTHER:PTHR21066, Pfam:PF22651 OBP47_like, and InterPro:IPR036728
-  cross-references [file:genes/ANOGA/Obp67/Obp67-uniprot.txt].
+  N-terminal signal peptide and a predicted 23-204 mature chain. Its
+  by-similarity disulfides pair Cys57-Cys85, Cys81-Cys147, and Cys128-Cys157,
+  leaving six additional mature-chain cysteines at 31, 42, 43, 166, 177, and
+  188. Together with the PANTHER:PTHR21066, Pfam:PF22651 OBP47_like, and
+  InterPro:IPR036728 cross-references, this supports an OBP47-like and
+  PlusC-like PBP/GOBP protein rather than a simple classic OBP
+  [file:genes/ANOGA/Obp67/Obp67-uniprot.txt].
 - Manoharan et al. included AgamOBP67 while extending the OBP repertoires of
   *Anopheles gambiae*, *Aedes aegypti*, and *Culex quinquefasciatus* by
   comparative genomics; they retained new candidate sequences after checking for
   a signal peptide, a PBP/GOBP domain, or alignment with Atypical/PlusC
   subfamilies [PMID:23292137].
-- An exact PubMed search on 2026-12-13 for `Obp67`, `OBP67`, `AGAP012659`, or
-  `Q5TXN1` found no direct *A. gambiae* Obp67 ligand-binding, expression, or
-  localization papers beyond the Manoharan et al. comparative-genomics paper.
+- Exact PubMed and Europe PMC searches on 2026-12-13 showed that this query
+  shape can recover positive mosquito OBP literature: `AgamOBP1` returned 20
+  PubMed records and 78 Europe PMC records. Exact searches for `Obp67`,
+  `OBP67`, `AgamOBP67`, `AGAP012659`, `AGAMI1_013915`, or `Q5TXN1` found no
+  direct *A. gambiae* Obp67 ligand-binding, expression, or localization paper:
+  Europe PMC found only Pelletier and Leal's *Culex quinquefasciatus* OBP survey
+  for `AgamOBP67`, where AgamOBP67 is used only as a comparative homolog.
+- No biological-process row was proposed from the UniProt keywords `Olfaction`,
+  `Sensory transduction`, and `Transport`; those keyword mappings are not direct
+  evidence that Obp67 itself acts in olfaction, and the literature search did
+  not find endogenous expression data or process evidence for this specific
+  *A. gambiae* gene.
 
 ## GOA row decisions
 
@@ -36,10 +48,9 @@ database and literature review for `Q5TXN1`, the UniProtKB/Swiss-Prot
 
 ## PANTHER triage
 
-Obp67 maps to PTHR21066, `ODORANT-BINDING PROTEIN 59A-RELATED`, subfamily
-PTHR21066:SF3. A transient `just fetch-gene ANOGA Obp67` PANTHER extract listed
-*A. gambiae* Obp67 and OBP47 as the only reviewed local PTHR21066:SF3 members.
-The current seeded GOA set has no IBA row for Obp67 and only the two electronic
-GOA rows, so the missing IBA is a candidate PAINT coverage gap for review of the
-Obp67/OBP47 branch. Ligand and expression evidence should be checked before an
-odorant-binding IBD is added to this mosquito OBP subfamily.
+Obp67 maps to PTHR21066:SF3 in the reviewed UniProt record, within the
+PTHR21066 `ODORANT-BINDING PROTEIN 59A-RELATED` family. The current seeded GOA
+set has no IBA row for Obp67 and only the two electronic GOA rows. That absence
+is a candidate PAINT coverage gap for review of the PTHR21066:SF3/IP02236P node,
+but ligand and expression evidence should be checked before an odorant-binding
+IBD is added to this mosquito OBP subfamily.
