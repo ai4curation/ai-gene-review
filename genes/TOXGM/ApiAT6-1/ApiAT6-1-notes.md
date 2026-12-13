@@ -52,9 +52,9 @@ available through the local deep-research wrapper. The target is UniProt
   plasma-membrane marker.
 - New direct activity rows are warranted for `GO:0015189 L-lysine
   transmembrane transporter activity` and `GO:0061459 L-arginine transmembrane
-  transporter activity`; both substrates were transported in oocytes and lost
-  from parasite uptake after conditional knockdown.
-- `GO:1903401 L-lysine transmembrane transport` and `GO:0097638 L-arginine
+  transporter activity`. Oocytes transported both substrates, and parasite
+  uptake of each fell after conditional knockdown.
+- `GO:0097639 L-lysine import across plasma membrane` and `GO:0097638 L-arginine
   import across plasma membrane` record the directly measured parasite uptake
   processes. The activity is bidirectional in oocytes, but the parasite assays
   establish import of Lys and Arg across the plasma membrane as ApiAT6-1's
