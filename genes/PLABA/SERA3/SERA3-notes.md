@@ -35,9 +35,11 @@ SERA3 (`A0A509AC44`, `SERA3_PLABA`, `PBANKA_0304900`) is the next absent
 - `GO:0005576` extracellular region: accepted as a broad consequence of signal
   peptide-driven secretion beyond the parasite plasma membrane.
 - `GO:0005886` plasma membrane: marked over-annotated and a UniProt check was
-  recorded. The SubCell row rests on `Cell membrane` transferred from
-  *P. falciparum* SERA5, while the direct P. berghei localization papers do not
-  demonstrate a plasma-membrane pool for PbSERA3.
+  recorded. The SubCell row rests on `Cell membrane` transferred from Q9TY95,
+  the *P. falciparum* PfSERA5 paralog, while Pace et al. name PfSERA6 as the
+  *P. falciparum* ortholog when comparing PbSERA3 processing and the direct
+  P. berghei localization papers do not demonstrate a plasma-membrane pool for
+  PbSERA3.
 - `GO:0008234` cysteine-type peptidase activity and `GO:0006508` proteolysis:
   accepted as sequence-supported C1/cysteine-type SERA annotations, with the
   important caveat that PbSERA3 has not itself been purified for a peptidase
