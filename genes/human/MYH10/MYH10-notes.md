@@ -13,8 +13,8 @@
 
 ## 2026-12-13 mechanobiology force-generation pass
 
-- MYH10 fits the actomyosin force-generation tier of the mechanobiology project. The review
-  already records NM IIB as a high-duty-ratio myosin II heavy chain whose RLC-phosphorylated
+- MYH10 fits the Cytoskeletal force transmission module of the mechanobiology project as
+  a force-transducing component. The review already records NM IIB as a high-duty-ratio myosin II heavy chain whose RLC-phosphorylated
   filaments translocate actin, generate cortical and stress-fiber tension, and provide
   contractile force for cytokinesis, cell-shape control, and neuronal migration/nucleokinesis
   contexts.
@@ -26,3 +26,7 @@
   evidence supports microfilament motor activity, actomyosin structure organization, cell-shape
   control, and neuron migration rather than direct sensing of stretch, shear, stiffness, or
   membrane tension.
+- The Falcon report calls NM2-B a "strongly mechanosensitive motor" and notes that "Resisting
+  load alters NM2-B ADP release about 12-fold"; that describes load-dependent product release
+  during the myosin motor cycle, making NM IIB a tension-maintaining mechanochemical endpoint
+  rather than a stimulus-detection channel, receptor, or sensory transducer.
