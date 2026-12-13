@@ -53,3 +53,8 @@ asserts a mouse/rat- or pathway-specific subnuclear or process context that was
 not directly rechecked here. All bare `GO:0005515` IPI rows were removed under
 the repository protein-binding policy while preserving their distinct
 WITH/FROM seeds.
+
+YY1 also associates with the EED-containing Polycomb silencing complex. Satijn
+et al. link the YY1-EED interaction to the complex at target DNA, supporting
+the two PcG annotations and the chromatin-silencing-complex annotation as
+secondary roles. [PMID:11158321](https://pubmed.ncbi.nlm.nih.gov/11158321/)
