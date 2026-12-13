@@ -189,3 +189,5 @@ methylation", DOI:10.1080/15476286.2018.1440875). Extra context NOT added to the
   literature on this gene in this species supporting a process term such as peptidyl-lysine
   (mono)methylation / protein methylation. Only the downstream physiological role of the mark
   is unknown, so the root BP ND may be stale.
+
+- Resolution (2026-12-13): BP ND is STALE; set to REMOVE (nd_case STALE) and added NEW GO:0018026 peptidyl-lysine monomethylation (IMP, PMID:26115316) [PMID:26115316 "In contrast, Lys390 in eEF1A from ynl024cΔ cells was exclusively detected in the unmethylated state"]. Comparator: SGD annotates EFM5 to GO:0018023 peptidyl-lysine trimethylation (IMP/IDA). The BP_DARK knowledge gap (physiological role of the mark) is left for the main curator.
