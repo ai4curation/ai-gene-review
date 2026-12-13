@@ -92,12 +92,17 @@ assembly supports. Binding alone leaves the downstream process unresolved.
 | The row's own evidence identifies a specific downstream process. | `MODIFY` and name the supported process in `proposed_replacement_terms`. |
 | The source supports a role in the GTPase cycle, and the family-level pathway claim exceeds that evidence, as with the SOS1 InterPro2GO RasGEF mapping. | `MARK_AS_OVER_ANNOTATED`. Record what the source establishes and where the review preserves it. |
 | The source identifies the switch or its effector. The review preserves that relationship and its demonstrated outputs, and the family-level BP row adds no distinct process claim. | `MARK_AS_OVER_ANNOTATED`. RHOA retains its switch activity and stress-fiber and migration roles. ROCK1 and ROCK2 retain their Rho-effector kinase activity and cytoskeletal outputs. This applies even to an experimental row, as in the ROCK2 IDA. |
-| A PAINT node supports a conserved regulatory role in the recipient's clade. The specific process demonstrated in that species cannot be assigned across the node. | `KEEP_AS_NON_CORE` on the existing IBA when it preserves that conserved role. Document the node and keep the species-specific process on its own evidence. KCTD10's `GO:0035024` IBA preserves the CUL3 adaptor's Rho-family substrate relationship. Direct human data support the endothelial barrier role. |
 | The term is true but imprecise, and a more specific process retained on the same gene entails it through GO `is_a` or `part_of`. | `TOO_GENERAL`. Name the entailing term. A downstream effect by itself does not establish entailment. |
 | The paper establishes a switch interaction but leaves the downstream process unresolved. | `UNDECIDED`. Keep the original row, its evidence and the unresolved question for follow-up. |
 
 Reserve `REMOVE` for an independently supported judgment that the annotation
 is incorrect. The local policy alone does not justify that action.
+
+KCTD10's existing `GO:0035024` IBA is marked `KEEP_AS_NON_CORE` and awaits
+rework. Drop the family-level BP term and preserve the PAINT evidence for the
+CUL3 adaptor's Rho-family substrate relationship in the review's account of
+its mechanism. Separate human IDA rows already record RHOB ubiquitination
+and establishment of the endothelial barrier (`GO:0061028`).
 
 | Fission yeast regulator | Molecular activity and input | Downstream process supported by PomBase |
 |---|---|---|
