@@ -30,8 +30,10 @@ node plus direct *C. glabrata* evidence.
   are Fks1, Fks2, Aqy1, Pma1, Inp53, and Osh2"].
 - Wakade et al. used an endogenous N-terminal HaloTag on Fks2. The fusion
   remained functional in an Fks2-S663P background and localized to the bud tip
-  in wild-type cells [PMID:40525410, "HT-Fks2 was predominantly localized to the
-  growing bud (daughter cell)"].
+  in wild-type cells [PMID:40525410, "in larger daughter cells, HT-Fks2 was
+  concentrated near the bud tip"]. In an `fks1` deletion background, excess
+  Fks2 was spread more diffusely through the daughter cell rather than always
+  targeted to sites of new cell-wall production.
 - The `GO:0062040` fungal biofilm matrix row cites a global biofilm matrix
   proteome [PMID:33555340]. The cached abstract shows the study's scope but not
   the Fks2 protein table, so the exact IDA row is not auditable from the local
@@ -47,4 +49,7 @@ node plus direct *C. glabrata* evidence.
 - Leave `GO:0062040` undecided because the row may be supported by the paper's
   full protein table, but the cached abstract does not identify Fks2.
 - Mark the `GO:0071466` rows as over-annotated: FKS2 hotspot substitutions and
-  clinical resistance are not the wild-type function of the synthase.
+  clinical resistance are not the wild-type function of the synthase. FKS2
+  transcription is stress responsive, but that regulation is a property of the
+  FKS2 locus rather than evidence that Fks2 protein is itself a
+  xenobiotic-response effector.

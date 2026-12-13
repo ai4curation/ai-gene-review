@@ -1,10 +1,11 @@
 # CANGA FKS1 notes
 
-`FKS1` is UniProt `Q6FTN8` / `CAGL0G01034g`, one of two *N. glabratus*
-GT48/FKS catalytic subunits. `just fetch-gene CANGA FKS1` seeded 14 rows:
-automated FKS family calls, one direct plasma-membrane row from the 2026 native
-membrane study, an ND molecular-function root, and five CGD `GO:0071466`
-rows from clinical echinocandin-resistance studies.
+`FKS1` is UniProt `Q6FTN8` / `CAGL0G01034g`, one of three *N. glabratus*
+GT48/FKS paralogs and one of the two major functionally redundant glucan-synthase
+catalytic subunits. `just fetch-gene CANGA FKS1` seeded 14 rows: automated FKS
+family calls, one direct plasma-membrane row from the 2026 native membrane study,
+an ND molecular-function root, and five CGD `GO:0071466` rows from clinical
+echinocandin-resistance studies.
 
 Like the rest of `CANGA`, there is no PAINT IBA in the fetched GOA. The
 `PANTHER:PTN000787445` TreeGrafter rows were therefore checked against the
@@ -29,6 +30,13 @@ treated as reviewed IBA transfer.
   beta-1,3-glucan synthase holoenzyme [PMID:36949198, "active site of the
   enzyme at the membrane-cytoplasm interface"; PMID:40021629, "GS holoenzyme
   comprises the glycosyltransferase FKS1 and its regulatory factor Rho1"].
+- A 2026 C. glabrata FKS1/FKS2 expression study frames FKS1 and FKS2 as the
+  two functionally redundant glucan-synthase paralogs and FKS3 as a third,
+  minimally expressed paralog [PMID:40525410, "The third GS subunit paralog,
+  FKS3, has not been implicated in resistance"]. It also reports that the
+  Garcia-Effron et al. qRT-PCR primers assigned to FKS1 and FKS2 had been
+  swapped, so this review uses Garcia-Effron only for the mutant
+  glucan-synthase kinetics quoted in the abstract.
 - The xenobiotic-response rows all come from resistant clinical isolate or
   mutant glucan-synthase work [PMID:19546367, PMID:20145084, PMID:20368396,
   PMID:20421445, PMID:20534798]. These papers support FKS as the echinocandin
