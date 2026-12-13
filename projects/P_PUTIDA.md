@@ -84,6 +84,42 @@ files; file presence is not evidence of a current or validated review. The censu
 joins RegPrecise and published PRECISE321 regulator identities by accession/locus,
 with source provenance and explicit alias conflicts.
 
+### Non-enzyme, non-TF backlog
+
+The remaining genome-wide lane covers reference-proteome proteins that are not
+already in `genes/PSEPK/`, do not carry an EC number or a UniProt catalytic
+`FUNCTION` statement, and are not in the TF census candidate union. Build the
+current queue directly from the checked-in metadata and review folders:
+
+```bash
+python3 projects/P_PUTIDA/build_non_enzyme_worklist.py --format markdown
+```
+
+No generated worklist TSV is committed; rerunning the script measures progress
+from review files that actually exist. Its initial grouping leaves the largest
+DUF/unknown block until after named systems with experimental or ortholog
+evidence.
+
+| Order | Group | Proteins |
+|---:|---|---:|
+| 10 | ABC transporters and solute-binding proteins | 189 |
+| 11 | MFS transporters | 52 |
+| 12 | TonB-dependent receptors and outer-membrane porins | 58 |
+| 13 | Other transporters and membrane carriers | 531 |
+| 20 | Chemoreceptors and chemotaxis | 59 |
+| 30 | Flagellum assembly and motility | 11 |
+| 40 | Pili, fimbriae, and twitching motility | 9 |
+| 50 | Protein secretion systems | 46 |
+| 60 | Outer-membrane and envelope proteins | 87 |
+| 70 | Ribosome and translation factors | 93 |
+| 80 | Chaperones and protein-folding factors | 17 |
+| 90 | Toxin-antitoxin systems | 17 |
+| 100 | Phage and mobile-element proteins | 97 |
+| 110 | Binding and structural proteins | 125 |
+| 800 | Other named non-enzyme proteins | 145 |
+| 900 | DUF and unknown-function proteins | 1187 |
+|  | **Total** | **2723** |
+
 ### Pathway coverage
 
 The next phase expands the project from selected genes to a pathway-by-pathway
