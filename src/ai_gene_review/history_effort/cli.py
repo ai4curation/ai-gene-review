@@ -54,6 +54,10 @@ def backfill_cmd(
     report: Annotated[
         Optional[Path], typer.Option(help="Write a YAML coverage report here")
     ] = None,
+    model_report: Annotated[
+        Optional[Path],
+        typer.Option(help="Write records whose model field disagrees with their matched log (YAML)"),
+    ] = None,
     matches_out: Annotated[
         Optional[Path], typer.Option(help="Write per-record matches as JSONL here")
     ] = None,
@@ -76,12 +80,19 @@ def backfill_cmd(
             continue
         matches.append(match)
         if match_fh:
-            match_fh.write(json.dumps(match.__dict__) + "\n")
+            match_fh.write(
+                json.dumps({**match.__dict__, "log_source": match.log_source}) + "\n"
+            )
         if apply:
             backfill.apply_match(f, record, match)
     if match_fh:
         match_fh.close()
     summary = backfill.summarize(matches)
+    if model_report:
+        model_report.write_text(
+            yaml.safe_dump(backfill.model_disagreements(matches), sort_keys=False),
+            encoding="utf-8",
+        )
     summary["months"] = month or "all"
     summary["agent"] = agent or "all"
     summary["applied"] = apply

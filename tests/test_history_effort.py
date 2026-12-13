@@ -215,3 +215,23 @@ def test_effort_levels_match_schema_enum():
     schema = Path(__file__).parent.parent / "src" / "ai_gene_review" / "schema" / "history.yaml"
     enum = SchemaView(str(schema)).get_enum("HistoryReasoningEffortEnum")
     assert tuple(enum.permissible_values) == backfill.EFFORT_LEVELS
+
+
+def test_report_splits_by_log_source_and_lists_model_disagreements(world, tmp_path):
+    """Codex records are reported by the host whose log matched them, and a
+    record whose model differs from its matched log is listed, not changed."""
+    rec = world["repo"] / world["recs"]["created"]
+    rec.write_text(rec.read_text().replace("model: gpt-6", "model: gpt-rosalind-5.5"))
+    report = tmp_path / "models.yaml"
+    result = CliRunner().invoke(
+        app,
+        ["history-effort", "backfill", "--index", str(world["index"]), "--history-dir", str(world["repo"] / "history"), "--model-report", str(report)],
+    )
+    assert result.exit_code == 0, result.output
+    summary = yaml.safe_load(result.output)
+    assert summary["by_log_source"]["codex/t"] == {"high": 1, "unknown": 1}
+    assert summary["by_log_source"]["codex/unmatched"] == {"unknown": 1}
+    listed = yaml.safe_load(report.read_text())
+    assert [(d["record_model"], d["log_models"], d["effort"]) for d in listed] == [
+        ("gpt-rosalind-5.5", ["gpt-6"], "unknown")
+    ]

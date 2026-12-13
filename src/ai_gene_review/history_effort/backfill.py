@@ -134,6 +134,35 @@ class Match:
     method: str
     sessions: list[str] = field(default_factory=list)
     note: str = ""
+    family: str | None = None
+    hosts: list[str] = field(default_factory=list)
+    record_model: str | None = None
+    log_models: list[str] = field(default_factory=list)
+
+    @property
+    def log_source(self) -> str:
+        """Where the matched log was found: ``<family>/<host>[+host]`` or ``/unmatched``.
+
+        >>> Match("p", "xhigh", "created", family="codex", hosts=["rosalind"]).log_source
+        'codex/rosalind'
+        >>> Match("p", "unknown", "no_log", family="codex").log_source
+        'codex/unmatched'
+        """
+        return f"{self.family or 'other'}/{'+'.join(self.hosts) or 'unmatched'}"
+
+    @property
+    def model_disagrees(self) -> bool:
+        """The record names a model and a matched log ran a different one.
+
+        Stricter than :func:`models_compatible`: a named variant counts.
+
+        >>> Match("p", "xhigh", "created", record_model="gpt-6", log_models=["gpt-6-astra"]).model_disagrees
+        True
+        >>> Match("p", "xhigh", "created", record_model="GPT-6", log_models=["gpt-6"]).model_disagrees
+        False
+        """
+        rm = normalize_model(self.record_model)
+        return rm is not None and any(normalize_model(m) != rm for m in self.log_models)
 
 
 def load_refs(index_files: Iterable[Path]) -> dict[str, list[Ref]]:
@@ -188,6 +217,18 @@ def mentioned_near(ref: Ref, record_time: datetime) -> bool:
 def decide(
     path: str, family: str | None, record_model: str | None, record_ts: str, refs: list[Ref]
 ) -> Match:
+    """Like :func:`_decide`, also recording where the log was found and its models."""
+    match, chosen = _decide(path, family, record_model, record_ts, refs)
+    match.family = family
+    match.record_model = record_model
+    match.hosts = sorted({r.host for r in chosen})
+    match.log_models = sorted({r.model for r in chosen if r.model})
+    return match
+
+
+def _decide(
+    path: str, family: str | None, record_model: str | None, record_ts: str, refs: list[Ref]
+) -> tuple[Match, list[Ref]]:
     """Choose the effort for one record from the sessions that reference it.
 
     >>> r = Ref("h:s1", "codex", "h", "create", "2026-10-04T06:38:00Z", "gpt-6", "xhigh", None, None)
@@ -200,7 +241,7 @@ def decide(
     'conflict'
     """
     if family is None:
-        return Match(path, UNKNOWN, "no_log", note="agent tool has no session logs")
+        return Match(path, UNKNOWN, "no_log", note="agent tool has no session logs"), []
     same_tool = [r for r in refs if r.tool == family]
     created = [r for r in same_tool if r.kind == "create"]
     if created:
@@ -210,17 +251,17 @@ def decide(
         method = "active_mention"
         chosen = [r for r in same_tool if mentioned_near(r, t)]
     if not chosen:
-        return Match(path, UNKNOWN, "no_log", note="no session of this tool wrote it or named it near its time")
+        return Match(path, UNKNOWN, "no_log", note="no session of this tool wrote it or named it near its time"), chosen
     sessions = sorted({r.session for r in chosen})
     logged = {r.effort for r in chosen}
     if None in logged:
-        return Match(path, UNKNOWN, "no_effort_in_log", sessions, "log predates effort field")
+        return Match(path, UNKNOWN, "no_effort_in_log", sessions, "log predates effort field"), chosen
     efforts = {e for e in logged if e is not None}
     if len(efforts) > 1:
-        return Match(path, UNKNOWN, "conflict", sessions, f"efforts {sorted(efforts)}")
+        return Match(path, UNKNOWN, "conflict", sessions, f"efforts {sorted(efforts)}"), chosen
     effort = efforts.pop()
     if effort not in EFFORT_LEVELS:
-        return Match(path, UNKNOWN, "unrecognized_effort", sessions, f"log effort {effort!r}")
+        return Match(path, UNKNOWN, "unrecognized_effort", sessions, f"log effort {effort!r}"), chosen
     bad_models = {r.model for r in chosen if not models_compatible(record_model, r.model)}
     if bad_models:
         return Match(
@@ -229,8 +270,8 @@ def decide(
             "model_mismatch",
             sessions,
             f"record model {record_model} vs log {sorted(m or '' for m in bad_models)}",
-        )
-    return Match(path, effort, method, sessions)
+        ), chosen
+    return Match(path, effort, method, sessions), chosen
 
 
 def record_family(record: dict) -> str | None:
@@ -343,4 +384,25 @@ def summarize(matches: list[Match]) -> dict:
         "unknown": sum(1 for m in matches if m.effort == UNKNOWN),
         "by_method": dict(Counter(m.method for m in matches).most_common()),
         "by_effort": dict(Counter(m.effort for m in matches).most_common()),
+        "by_log_source": {
+            src: dict(Counter(m.effort for m in matches if m.log_source == src).most_common())
+            for src, _ in Counter(m.log_source for m in matches).most_common()
+        },
+        "model_disagreements": sum(1 for m in matches if m.model_disagrees),
     }
+
+
+def model_disagreements(matches: list[Match]) -> list[dict]:
+    """Records whose model field differs from the model in their matched log."""
+    return [
+        {
+            "path": m.path,
+            "record_model": m.record_model,
+            "log_models": m.log_models,
+            "log_source": m.log_source,
+            "method": m.method,
+            "effort": m.effort,
+        }
+        for m in matches
+        if m.model_disagrees
+    ]
