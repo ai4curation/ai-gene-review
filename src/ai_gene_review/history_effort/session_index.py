@@ -32,6 +32,7 @@ import re
 import sys
 from pathlib import Path
 
+LINE_TIMESTAMP = re.compile(r'\{"timestamp":"([^"]+)"')
 RECORD_PATH = re.compile(
     r"history/(?:genes|modules|gocams|projects|schema|other)/[^\s\"'\\,;:()\[\]{}<>|*]+?\.yaml"
 )
@@ -66,7 +67,8 @@ def parse_line(line: str, session: "SessionIndex") -> dict | None:
     """Parse one JSONL line; count and skip lines that are not JSON objects.
 
     Logs written by a live or crashed process can end in a blank or truncated
-    line. Those lines are counted in ``bad_lines`` rather than guessed at.
+    line. Such lines are counted in ``bad_lines`` rather than guessed at
+    (only lines the indexer needed to parse are counted).
 
     >>> s = SessionIndex("codex", "f")
     >>> parse_line('{"a": 1}', s), parse_line('{"a": ', s), parse_line('', s), s.bad_lines
@@ -89,24 +91,31 @@ class SessionIndex:
         self.meta: dict = {}
         self.start: str | None = None
         self.end: str | None = None
-        self.model: str | None = None
-        self.effort: str | None = None
+        # (model, effort) per chain: Claude Code can interleave sub-agent
+        # (sidechain) turns, which run at their own effort, with the main loop.
+        self.state: dict[bool, tuple[str | None, str | None]] = {}
         self.efforts: list[list] = []
         self.refs: dict[str, list] = {}
         self.bad_lines = 0
 
-    def set_effort(self, ts: str | None, model: str | None, effort: str | None) -> None:
-        """Record a (model, effort) state, keeping only changes.
+    def set_effort(
+        self, ts: str | None, model: str | None, effort: str | None, sidechain: bool = False
+    ) -> None:
+        """Record a (model, effort) state for one chain, keeping only changes.
+
+        Effort values are normalized to lowercase.
 
         >>> s = SessionIndex("codex", "f")
-        >>> s.set_effort("t1", "m", "high"); s.set_effort("t2", "m", "high"); s.set_effort("t3", "m", "xhigh")
+        >>> s.set_effort("t1", "m", "high"); s.set_effort("t2", "m", "High"); s.set_effort("t3", "m", "xhigh")
         >>> s.efforts
-        [['t1', 'm', 'high'], ['t3', 'm', 'xhigh']]
+        [['t1', 'm', 'high', False], ['t3', 'm', 'xhigh', False]]
         """
-        model = model or self.model
-        if (model, effort) != (self.model, self.effort) or not self.efforts:
-            self.efforts.append([ts, model, effort])
-        self.model, self.effort = model, effort
+        old_model, old_effort = self.state.get(sidechain, (None, None))
+        model = model or old_model
+        effort = effort.strip().lower() if effort else None
+        if (model, effort) != (old_model, old_effort) or sidechain not in self.state:
+            self.efforts.append([ts, model, effort, sidechain])
+        self.state[sidechain] = (model, effort)
 
     def see(self, ts: str | None) -> None:
         if ts:
@@ -115,21 +124,33 @@ class SessionIndex:
             if self.end is None or ts > self.end:
                 self.end = ts
 
-    def add_refs(self, ts: str | None, text: str) -> None:
+    def add_refs(
+        self,
+        ts: str | None,
+        text: str,
+        sidechain: bool = False,
+        written: frozenset[str] = frozenset(),
+    ) -> None:
         """Note record paths in ``text``; a creation supersedes a mention.
 
+        ``written`` holds paths the caller already knows this line wrote
+        (parsed tool calls). The ref takes the effort of the line's own chain.
+
         >>> s = SessionIndex("codex", "f"); s.set_effort("t0", "m", "high")
+        >>> s.set_effort("t0", "m", "low", sidechain=True)
         >>> s.add_refs("t1", "cat history/other/x/a.yaml"); s.add_refs("t2", "Add File: history/other/x/a.yaml")
+        >>> s.add_refs("t3", "history/other/x/b.yaml", sidechain=True, written=frozenset({"history/other/x/b.yaml"}))
         >>> s.refs
-        {'history/other/x/a.yaml': ['create', 't2', 'm', 'high']}
+        {'history/other/x/a.yaml': ['create', 't2', 'm', 'high'], 'history/other/x/b.yaml': ['create', 't3', 'm', 'low']}
         """
         if "history/" not in text:
             return
+        model, effort = self.state.get(sidechain, (None, None))
         for path, created in extract_record_refs(text):
-            kind = "create" if created else "mention"
+            kind = "create" if created or path in written else "mention"
             old = self.refs.get(path)
             if old is None or (kind == "create" and old[0] == "mention"):
-                self.refs[path] = [kind, ts, self.model, self.effort]
+                self.refs[path] = [kind, ts, model, effort]
 
     def as_dict(self) -> dict:
         return {
@@ -180,7 +201,8 @@ def index_codex_rollout(path: Path) -> dict:
                 s.set_effort(d.get("timestamp"), p.get("model"), p.get("effort"))
                 continue
             if "history/" in line:
-                ts = line[14:38] if line.startswith('{"timestamp":"') else None
+                m = LINE_TIMESTAMP.match(line)
+                ts = m.group(1) if m else None
                 s.see(ts)
                 s.add_refs(ts, line)
     return s.as_dict()
@@ -195,7 +217,7 @@ def index_claude_transcript(path: Path) -> dict:
     s = SessionIndex("claude-code", str(path))
     with path.open(encoding="utf-8", errors="replace") as fh:
         for line in fh:
-            is_assistant = '"type":"assistant"' in line
+            is_assistant = '"assistant"' in line  # cheap prefilter; parsed below
             if not is_assistant and "history/" not in line:
                 continue
             d = parse_line(line, s)
@@ -213,13 +235,34 @@ def index_claude_transcript(path: Path) -> dict:
                     "repo": None,
                     "cli_version": d.get("version"),
                 }
+            sidechain = bool(d.get("isSidechain"))
+            message = d.get("message") or {}
             if d.get("type") == "assistant":
-                model = (d.get("message") or {}).get("model")
+                model = message.get("model")
                 if model and not model.startswith("<"):
-                    s.set_effort(ts, model, d.get("effort"))
+                    s.set_effort(ts, model, d.get("effort"), sidechain)
             if "history/" in line:
-                s.add_refs(ts, line)
+                s.add_refs(ts, line, sidechain, written_paths(message))
     return s.as_dict()
+
+
+def written_paths(message: dict) -> frozenset[str]:
+    """Record paths written by ``Write`` tool calls in a Claude message.
+
+    >>> written_paths({"content": [{"type": "tool_use", "name": "Write",
+    ...     "input": {"content": "x", "file_path": "/w/history/other/x/a.yaml"}}]})
+    frozenset({'history/other/x/a.yaml'})
+    >>> written_paths({"content": "text"})
+    frozenset()
+    """
+    content = message.get("content")
+    if not isinstance(content, list):
+        return frozenset()
+    found = set()
+    for item in content:
+        if isinstance(item, dict) and item.get("type") == "tool_use" and item.get("name") == "Write":
+            found.update(RECORD_PATH.findall(str((item.get("input") or {}).get("file_path", ""))))
+    return frozenset(found)
 
 
 def iter_session_files(tool: str, root: Path):

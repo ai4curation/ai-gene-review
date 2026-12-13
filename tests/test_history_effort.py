@@ -235,3 +235,52 @@ def test_report_splits_by_log_source_and_lists_model_disagreements(world, tmp_pa
     assert [(d["record_model"], d["log_models"], d["effort"]) for d in listed] == [
         ("gpt-rosalind-5.5", ["gpt-6"], "unknown")
     ]
+
+
+def test_apply_targets_the_ai_agent_actor_not_the_first(tmp_path):
+    """With [human, ai_agent] the effort must land on the agent, and the guard
+    compares against the whole expected record."""
+    rec = tmp_path / "r.yaml"
+    rec.write_text(
+        RECORD_TEMPLATE.format(
+            slug="m", sid="s", ts="2026-10-01T00:00:00Z", name="codex", tool="codex", extra=""
+        ).replace("  actors:\n", "  actors:\n  - type: human\n    name: cjm\n"),
+        encoding="utf-8",
+    )
+    record = yaml.safe_load(rec.read_text())
+    backfill.apply_match(rec, record, backfill.Match("r", "xhigh", "created"))
+    human, agent = yaml.safe_load(rec.read_text())["session"]["actors"]
+    assert "reasoning_effort" not in human
+    assert agent["reasoning_effort"] == "xhigh"
+
+
+def test_revisit_unknown_upgrades_only_with_new_evidence(world):
+    runner = CliRunner()
+    base = ["history-effort", "backfill", "--history-dir", str(world["repo"] / "history")]
+    empty = world["index"].parent / "empty.jsonl"
+    empty.write_text("", encoding="utf-8")
+    # First pass without logs: every record gets unknown.
+    assert runner.invoke(app, [*base, "--index", str(empty), "--apply"]).exit_code == 0
+    created = world["repo"] / world["recs"]["created"]
+    assert yaml.safe_load(created.read_text())["session"]["actors"][0]["reasoning_effort"] == "unknown"
+    # Without --revisit-unknown the records are settled.
+    assert "records: 0" in runner.invoke(app, [*base, "--index", str(world["index"])]).output
+    # With it, the logs upgrade what they cover and leave the rest unchanged.
+    result = runner.invoke(app, [*base, "--index", str(world["index"]), "--revisit-unknown", "--apply"])
+    assert result.exit_code == 0, result.output
+    assert "applied: 3" in result.output
+    assert yaml.safe_load(created.read_text())["session"]["actors"][0]["reasoning_effort"] == "xhigh"
+    assert created.read_text().count("reasoning_effort") == 1
+
+
+def test_claude_sidechain_effort_does_not_leak_into_main_loop(tmp_path):
+    """A main-loop tool result that follows a sub-agent turn takes the main
+    loop's effort, not the sub-agent's."""
+    transcript = tmp_path / "t.jsonl"
+    main = claude_line("2026-10-01T03:59:00.000Z", "xhigh", "x")
+    side = claude_line("2026-10-01T04:00:00.000Z", "low", "x")
+    side["isSidechain"] = True
+    result = claude_line("2026-10-01T04:00:01.000Z", None, "Wrote history record: history/other/x/a.yaml", kind="user")
+    transcript.write_text("\n".join(json.dumps(d) for d in (main, side, result)) + "\n", encoding="utf-8")
+    refs = session_index.index_claude_transcript(transcript)["refs"]
+    assert refs["history/other/x/a.yaml"] == ["create", "2026-10-01T04:00:01.000Z", "claude-opus-5-5", "xhigh"]

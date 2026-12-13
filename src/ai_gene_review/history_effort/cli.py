@@ -50,6 +50,10 @@ def backfill_cmd(
         Optional[str],
         typer.Option(help="Only records whose agent maps to this log family: codex, claude-code or other"),
     ] = None,
+    revisit_unknown: Annotated[
+        bool,
+        typer.Option(help="Re-match records already marked unknown (e.g. after indexing another host)"),
+    ] = False,
     apply: Annotated[bool, typer.Option(help="Write reasoning_effort into the records")] = False,
     report: Annotated[
         Optional[Path], typer.Option(help="Write a YAML coverage report here")
@@ -71,7 +75,12 @@ def backfill_cmd(
     root = history_dir.resolve().parent
     matches: list[backfill.Match] = []
     match_fh = matches_out.open("w", encoding="utf-8") if matches_out else None
-    for f, record, match in backfill.match_records(history_dir.resolve(), refs, root):
+    to_apply: list[tuple[Path, dict, backfill.Match]] = []
+    # Match everything before writing anything, so an error part-way through
+    # leaves the records untouched.
+    for f, record, match in backfill.match_records(
+        history_dir.resolve(), refs, root, revisit_unknown
+    ):
         if match is None:
             continue
         if month and not any(record["session"]["timestamp"].startswith(m) for m in month):
@@ -83,10 +92,14 @@ def backfill_cmd(
             match_fh.write(
                 json.dumps({**match.__dict__, "log_source": match.log_source}) + "\n"
             )
-        if apply:
-            backfill.apply_match(f, record, match)
+        current = record["session"]["actors"][backfill.agent_index(record)].get("reasoning_effort")
+        if current != match.effort:
+            to_apply.append((f, record, match))
     if match_fh:
         match_fh.close()
+    if apply:
+        for f, record, match in to_apply:
+            backfill.apply_match(f, record, match)
     summary = backfill.summarize(matches)
     if model_report:
         model_report.write_text(
@@ -95,7 +108,7 @@ def backfill_cmd(
         )
     summary["months"] = month or "all"
     summary["agent"] = agent or "all"
-    summary["applied"] = apply
+    summary["applied"] = len(to_apply) if apply else 0
     text = yaml.safe_dump(summary, sort_keys=False)
     if report:
         report.write_text(text, encoding="utf-8")

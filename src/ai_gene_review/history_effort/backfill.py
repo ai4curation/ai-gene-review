@@ -25,6 +25,7 @@ the log contradicts, the record gets ``unknown`` and the reason is reported.
 
 from __future__ import annotations
 
+import copy
 import json
 import re
 from collections import Counter, defaultdict
@@ -101,13 +102,15 @@ def models_compatible(record_model: str | None, log_model: str | None) -> bool:
     True
     >>> models_compatible("gpt-5", "gpt-rosalind-5.5")
     False
+    >>> models_compatible("claude-haiku-4-5", "claude-haiku-4-5-20251001")
+    True
     """
     a, b = normalize_model(record_model), normalize_model(log_model)
     if a is None or b is None or a == b:
         return True
     short, long = sorted((a, b), key=len)
     suffix = long[len(short) :]
-    return long.startswith(short) and bool(re.fullmatch(r"-[a-z]+", suffix))
+    return long.startswith(short) and bool(re.fullmatch(r"-(?:[a-z]+|\d{8})", suffix))
 
 
 @dataclass(frozen=True)
@@ -287,92 +290,121 @@ def iter_records(history_dir: Path) -> Iterator[Path]:
     yield from sorted(history_dir.rglob("*.yaml"))
 
 
+def agent_index(record: dict, where: str = "record") -> int:
+    """Index of the record's single ``ai_agent`` actor.
+
+    >>> agent_index({"session": {"actors": [{"type": "human"}, {"type": "ai_agent"}]}})
+    1
+    """
+    idx = [i for i, a in enumerate(record["session"]["actors"]) if a.get("type") == "ai_agent"]
+    if len(idx) != 1:
+        raise ValueError(f"{where}: backfill expects one ai_agent actor, found {len(idx)}")
+    return idx[0]
+
+
 def match_records(
-    history_dir: Path, refs: dict[str, list[Ref]], root: Path
+    history_dir: Path, refs: dict[str, list[Ref]], root: Path, revisit_unknown: bool = False
 ) -> Iterator[tuple[Path, dict, Match | None]]:
-    """Yield ``(file, record, match)``; ``match`` is None when already set."""
+    """Yield ``(file, record, match)``; ``match`` is None when nothing to do.
+
+    A record whose agent already has ``reasoning_effort`` is skipped, except
+    that ``revisit_unknown`` re-matches ``unknown`` ones (for example after
+    indexing another host's logs).
+    """
     for f in iter_records(history_dir):
         record = yaml.safe_load(f.read_text(encoding="utf-8"))
         actors = record["session"]["actors"]
-        agents = [a for a in actors if a.get("type") == "ai_agent"]
-        if not agents or all("reasoning_effort" in a for a in agents):
+        if not any(a.get("type") == "ai_agent" for a in actors):
             yield f, record, None
             continue
-        if len(agents) != 1:
-            raise ValueError(f"{f}: backfill expects one ai_agent actor, found {len(agents)}")
-        a = agents[0]
-        family = record_family(record)
+        a = actors[agent_index(record, str(f))]
+        current = a.get("reasoning_effort")
+        if current is not None and not (revisit_unknown and current == UNKNOWN):
+            yield f, record, None
+            continue
         rel = f.relative_to(root).as_posix()
-        yield f, record, decide(rel, family, a.get("model"), record["session"]["timestamp"], refs.get(rel, []))
+        yield f, record, decide(
+            rel, record_family(record), a.get("model"), record["session"]["timestamp"], refs.get(rel, [])
+        )
 
 
-ACTOR_KEY = re.compile(r"^(?P<indent>\s*)(?:- )?(?P<key>[a-z_]+):")
+def set_effort_text(text: str, actor: int, effort: str) -> str:
+    """Set ``reasoning_effort`` on the ``actor``-th entry of ``session.actors``.
 
-
-def insert_effort(text: str, effort: str) -> str:
-    """Insert ``reasoning_effort`` as the last key of the single ai_agent actor.
-
-    Edits the text in place, so the rest of the record is byte-identical.
+    Replaces an existing ``reasoning_effort`` line in that entry, or appends
+    one as its last key. Only that line changes; the rest is byte-identical.
 
     >>> rec = '''session:
     ...   id: x
     ...   actors:
+    ...   - type: human
+    ...     name: cjm
     ...   - type: ai_agent
     ...     name: codex
-    ...     model: gpt-6
     ...     agent_tool: codex
     ... links:
     ...   issues: []
     ... '''
-    >>> print(insert_effort(rec, "xhigh"), end="")
+    >>> out = set_effort_text(rec, 1, "xhigh")
+    >>> print(out, end="")
     session:
       id: x
       actors:
+      - type: human
+        name: cjm
       - type: ai_agent
         name: codex
-        model: gpt-6
         agent_tool: codex
         reasoning_effort: xhigh
     links:
       issues: []
+    >>> print(set_effort_text(out, 1, "high").splitlines()[8])
+        reasoning_effort: high
     """
     lines = text.splitlines(keepends=True)
     start = next(i for i, line in enumerate(lines) if line.strip() == "actors:")
-    actors_indent = len(lines[start]) - len(lines[start].lstrip())
-    item = start + 1
-    first = lines[item]
+    first = lines[start + 1]
     item_indent = len(first) - len(first.lstrip())
-    if not first.lstrip().startswith("- ") or item_indent < actors_indent:
+    if not first.lstrip().startswith("- "):
         raise ValueError("actors list not in block style")
-    key_indent = " " * (item_indent + 2)
-    end = item + 1
+    # Locate the item boundaries: lines starting "- " at item_indent.
+    items: list[int] = []
+    end = start + 1
     while end < len(lines):
         line = lines[end]
         stripped = line.lstrip()
         indent = len(line) - len(stripped)
-        if stripped and (indent <= item_indent):
+        if stripped and indent < item_indent:
             break
+        if stripped and indent == item_indent:
+            if not stripped.startswith("- "):
+                break
+            items.append(end)
         end += 1
-    # Drop trailing blank lines from the item.
-    while end > item + 1 and not lines[end - 1].strip():
-        end -= 1
-    newline = "\n" if lines[end - 1].endswith("\n") else ""
-    if not newline:
-        lines[end - 1] += "\n"
-    lines.insert(end, f"{key_indent}reasoning_effort: {effort}\n")
+    items.append(end)
+    lo, hi = items[actor], items[actor + 1]
+    while hi > lo + 1 and not lines[hi - 1].strip():
+        hi -= 1
+    key_indent = " " * (item_indent + 2)
+    new_line = f"{key_indent}reasoning_effort: {effort}\n"
+    for i in range(lo, hi):
+        if lines[i].startswith(f"{key_indent}reasoning_effort:"):
+            lines[i] = new_line
+            return "".join(lines)
+    if not lines[hi - 1].endswith("\n"):
+        lines[hi - 1] += "\n"
+    lines.insert(hi, new_line)
     return "".join(lines)
 
 
 def apply_match(f: Path, record: dict, match: Match) -> None:
-    """Write the effort into ``f`` and check only that key changed."""
-    text = f.read_text(encoding="utf-8")
-    new_text = insert_effort(text, match.effort)
-    updated = yaml.safe_load(new_text)
-    expected_actor = dict(record["session"]["actors"][0], reasoning_effort=match.effort)
-    if updated["session"]["actors"][0] != expected_actor or {
-        k: v for k, v in updated.items() if k != "session"
-    } != {k: v for k, v in record.items() if k != "session"}:
-        raise ValueError(f"{f}: inserting reasoning_effort changed other content")
+    """Write the effort into ``f``; fail unless exactly that key changed."""
+    idx = agent_index(record)
+    new_text = set_effort_text(f.read_text(encoding="utf-8"), idx, match.effort)
+    expected = copy.deepcopy(record)
+    expected["session"]["actors"][idx]["reasoning_effort"] = match.effort
+    if yaml.safe_load(new_text) != expected:
+        raise ValueError(f"{f}: setting reasoning_effort changed other content")
     f.write_text(new_text, encoding="utf-8")
 
 

@@ -93,7 +93,10 @@ def codex_config_effort(config_path: Path) -> str | None:
     """
     if not config_path.exists():
         return None
-    config = tomllib.loads(config_path.read_text(encoding="utf-8"))
+    try:
+        config = tomllib.loads(config_path.read_text(encoding="utf-8"))
+    except tomllib.TOMLDecodeError as e:  # user's config file, not ours: say so plainly
+        sys.exit(f"error: cannot read {config_path} ({e}); pass --reasoning-effort explicitly")
     profile = config.get("profile")
     if profile:
         value = config.get("profiles", {}).get(profile, {}).get("model_reasoning_effort")
@@ -147,6 +150,7 @@ def resolve_reasoning_effort(args: argparse.Namespace) -> str | None:
             f"read from the environment (agent {agent!r}). Pass one of: "
             + ", ".join(REASONING_EFFORTS)
         )
+    effort = effort.strip().lower()
     if effort not in REASONING_EFFORTS:
         sys.exit(f"error: inferred reasoning effort {effort!r} is not one of {REASONING_EFFORTS}")
     return effort
