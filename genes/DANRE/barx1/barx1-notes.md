@@ -133,3 +133,7 @@ directly or via hand2) is unknown.
   transformation; barx1 instead has bidirectional, within-segment joint gain/loss data.
 - Softened "raised gdf5 and chordin" in the row summary, the PMID:18590717 finding and these notes to the
   abstract's own wording ("positively influenced").
+
+### PR review fixes (2026-12-13)
+
+- Pharyngeal system development (GO:0060037) rows moved from ACCEPT to KEEP_AS_NON_CORE, and the reason now says why GO:0048703 is not a refinement of them and why barx1 gets no GO:0048703 row.

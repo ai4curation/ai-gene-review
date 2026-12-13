@@ -93,3 +93,7 @@ other genes). Only one paper reports loss of function of zebrafish gdf5 itself.
 
 - Full text of PMID:34242444 (allele, rescue, jaw joint and other cranial joints).
 - PANTHER tree placement (no `just phylo`).
+
+### PR review fixes (2026-12-13)
+
+- Signal transduction (GO:0007165) IEA moved from ACCEPT to KEEP_AS_NON_CORE, since the core function names the fin and skeletal processes. Accession check: A0ACD6B682 (isoform X1) and A0AC58JWI5 (isoform X2) both carry the same 8 GOA rows; `just fetch-gene DANRE gdf5` should be run to confirm which one the pipeline picks.

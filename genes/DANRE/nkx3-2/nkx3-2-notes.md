@@ -115,3 +115,7 @@ the mutant/morpholino comparison isolates a post-embryonic requirement in chondr
   evidence goes past the general term: a homeodomain signature mapping, and an IPR017970 mapping whose
   co-mapping to a Pol II TF activity is not evidence on this row for the process child. The specific
   terms stay on the gene through the ARBA and IBA rows.
+
+### PR review fixes (2026-12-13)
+
+- Skeletal system development (GO:0001501) ARBA row moved from ACCEPT to KEEP_AS_NON_CORE, since the core functions name the specific joint and skeletal terms.

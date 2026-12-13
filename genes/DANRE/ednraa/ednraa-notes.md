@@ -122,3 +122,7 @@ conservation with mammalian EDNRA and on vascular expression.
 - Added PMID:23951404 to references (morpholino identity only).
 - Validation: no errors; one expected warning for mixed actions on GO:0051216 (UNDECIDED on the
   probable wrong-gene row, KEEP_AS_NON_CORE on the others).
+
+### PR review fixes (2026-12-13)
+
+- The UNDECIDED GO:0051216 row's reason now says its action deliberately differs from the other cartilage rows, because it is the only one whose gene attribution is in doubt.

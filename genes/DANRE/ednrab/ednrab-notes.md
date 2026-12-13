@@ -171,3 +171,11 @@ cached publications (whitespace-normalised substring match).
 - Softened the claim that ZDB-GENO-140411-5 is the fn mutant (see point 3 above).
 - The ednraa review has since been edited by the second review: its 070829-1 row is UNDECIDED
   with a PROBABLE wrong-gene query to ZFIN naming ednrab, which the NEW joint row's reason now notes.
+
+### PR review fixes (2026-12-13)
+
+- The developmental pigmentation IBA row (GO:0048066) is now UNDECIDED rather than
+  MARK_AS_OVER_ANNOTATED. Whether it is over-annotation depends on whether ednrab sits inside
+  the clade the seeds (mouse and rat Ednrb, zebrafish ednraa) span, which only the PANTHER tree
+  can show, and `just phylo` could not run here. The morpholino result still points towards
+  over-annotation; settle the row once the tree can be read.

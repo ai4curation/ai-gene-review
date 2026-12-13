@@ -141,3 +141,7 @@ Note: GO:0005615 extracellular space now resolves as obsolete in QuickGO, so it 
   mammalian activity plus orthology, domain architecture and matching loss-of-function phenotype.
 - QuickGO re-check (2026-12-13): human PRG4 Q92954 still carries no GO:0030197; the term has
   only 5 annotations corpus-wide.
+
+### PR review fixes (2026-12-13)
+
+- The lubricant activity ISS reason now says the with/from names the ortholog whose experimental data were reviewed, not an existing annotation on it.
