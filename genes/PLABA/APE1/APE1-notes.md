@@ -40,12 +40,23 @@ merosomes to infect erythrocytes efficiently."].
 
 - Accept `GO:0003906`, `GO:0008311`, `GO:0006284` and `GO:0005739` by
   orthology from PfApe1 and from the Swiss-Prot transfer from `O97240`.
-- Treat the broad catalytic, nuclease and phosphoric-diester hydrolase rows as
-  correct but too general once the AP-endonuclease and exonuclease rows are
-  retained.
+- Treat the broad catalytic row as correct but too general once the
+  AP-endonuclease and exonuclease rows are retained. Modify the `IPR004808`
+  nuclease and PANTHER phosphoric-diester hydrolase rows to specific
+  AP-endonuclease and 3'-5' exonuclease activities.
 - Modify generic `GO:0006281` DNA repair to `GO:0006284` base-excision repair;
   the AP endonuclease family signature and the PfApe1 abstract point to BER
   rather than only to an undifferentiated DNA repair process.
+- Keep the mitochondrial localization at the root organelle term. A matrix
+  location is plausible for soluble mitochondrial DNA repair, but the transit
+  peptide is transferred from the same PfApe1 record as the root mitochondrial
+  localization, so the review does not add a separate matrix IC row from two
+  non-independent lines.
+- Do not add NEW 3'-phosphatase, RNase H-like or nucleotide-incision-repair
+  rows from the abstract-only PfApe1 paper. UniProt transfers the
+  3'-phosphatase and RNase-H-like activities by similarity, and the abstract
+  also reports NIR on PfApe1, but those activities are absent from PbAPE1 GOA
+  and should be revisited when full text is available.
 - Mark the TreeGrafter `GO:0005634` nucleus row as over-annotated. The
   Plasmodium-specific evidence available here localizes PfApe1 to the
   mitochondrion and UniProt transfers that mitochondrial localization to PbAPE1;
