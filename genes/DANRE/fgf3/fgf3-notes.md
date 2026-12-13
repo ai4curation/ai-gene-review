@@ -103,3 +103,10 @@
   negated row; cached abstract is silent on fgf3, nothing contradicts the curation).
 - GO:0008283 cell population proliferation (IMP, PMID:30681411): added a WRONG_QUALIFIER source defect for
   ZFIN (acts_upstream_of_or_within -> acts_upstream_of_or_within_negative_effect, PROBABLE).
+
+## 2026-12-13 changes after the PR review
+
+- GO:0005737 cytoplasm (IBA, is_active_in): MARK_AS_OVER_ANNOTATED -> KEEP_AS_NON_CORE, and the
+  propagation_review removed. An over-annotation verdict on an IBA row has to quote the PANTHER tree,
+  which could not be read here, so it is not known whether fgf3 is itself a seed. Revisit with
+  `just phylo DANRE fgf3`.
