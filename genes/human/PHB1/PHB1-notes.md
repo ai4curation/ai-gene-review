@@ -68,3 +68,5 @@ review, rather than provider-generated deep research.
   CD86."] and CD86-induced Oct-2/IgG1 expression falls after Phb1/2 knockdown or mutation
   of the CD86 cytoplasmic domain. As in the merged PHB2 review, the NF-kappaB branch is
   canonical and `GO:1901224` non-canonical NF-kappaB is modified to the canonical term.
+
+The reciprocal PHB2 review refines the PMID:20959514 and PMID:30021884 bare protein-binding rows to heterodimerization. For PHB1, reciprocal immunoprecipitation in the first study demonstrates association in a complex. The second reports a nuclear crosslinking survey. Neither row supplies the dimer-specific result used for the independent PHB1/PHB2 annotation from PMID:28017329.
