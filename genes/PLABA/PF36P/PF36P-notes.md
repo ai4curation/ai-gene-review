@@ -48,4 +48,7 @@ left unresolved by the cached local evidence.
 - Do not add `GO:0085017` entry into host cell by a symbiont-containing vacuole.
   The P36/P52 phenotypes suggest defective productive invasion or PVM formation,
   but the participation of P52 in that membrane-remodeling step is still not
-  resolved.
+  resolved. BP1, RH2b and RIPR are not controlling because their perturbation
+  phenotypes directly score erythrocyte invasion, whereas P36/P52's accessible
+  local evidence conflicts over whether the block is before entry or after
+  hepatocyte infection; PF12 is weaker because it only had localization.
