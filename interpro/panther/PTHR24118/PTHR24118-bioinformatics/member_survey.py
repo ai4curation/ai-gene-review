@@ -399,7 +399,6 @@ def build_paint_node_summaries(
     n_asb = nodes_by_ptn["PTN009082291"]
     asb_leaves = leaves_under["PTN009082291"]
     asb_tax = n_asb.get("taxonomic_range", "")
-    n_dup = nodes_by_ptn["PTN009082294"]
     dup_leaves = leaves_under["PTN009082294"]
     dup_tax = lca_taxon_name(dup_leaves, arch_by_acc)
     u_ciona = arch_by_acc["F6XFA2"]
