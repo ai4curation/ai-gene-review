@@ -132,8 +132,8 @@ def main() -> None:
         leaves_here = tree.leaves_below(an)
         sfs_here = Counter(tree.subfamily_of.get(lf, "?") for lf in leaves_here)
         if (
-            ptn in {"PTN000305307", "PTN000305308", "PTN001767506", "PTN007594750", "PTN004390441"}
-            or lbl in {"Eukaryota", "Viridiplantae", "Mesangiospermae", "Brassicales", "Brassicaceae", "Metazoa", "Chordata", "Fungi", "Saccharomycetales", "Caenorhabditis", "Alveolata", "Amoebozoa"}
+            ptn in {"PTN000305307", "PTN000305308", "PTN001767506", "PTN007594750", "PTN004390441", "PTN007594771", "PTN008543524"}
+            or lbl in {"Eukaryota", "Bikonts", "Viridiplantae", "Bryophyta-Tracheophyta", "Mesangiospermae", "Brassicales", "Brassicaceae", "Metazoa", "Chordata", "Fungi", "Saccharomycetales", "Caenorhabditis", "Alveolata", "Amoebozoa"}
         ):
             print(
                 f"  {ptn} ({an}) | event={node.event} | taxon={lbl or '-'} | "
