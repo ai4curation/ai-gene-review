@@ -4,7 +4,9 @@
   checkout because Rosalind currently exposes only the `claude_code` provider. I
   completed the review from the cached UniProt/GOA inputs, `GEN1-phylo.yaml`,
   the PTHR11081 family data, Reactome, and the six cached primary publications.
-- Core role: GEN1 is a nuclear Rad2/XPG-family structure-selective endonuclease.
+- Core role: GEN1 is a Rad2/XPG-family structure-selective endonuclease whose
+  C-terminal nuclear export signal keeps it primarily cytoplasmic until nuclear
+  envelope breakdown gives it access to mitotic Holliday junctions.
   PMID:26578604 purified full-length human GEN1 and showed coordinated
   nick/counter-nick cleavage of Holliday junctions with dimerization on the
   junction. PMID:26682650 solved a GEN1-HJ DNA structure and validated the
