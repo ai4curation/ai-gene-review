@@ -7,3 +7,10 @@
 - The core PptA reaction is protein phosphopantetheinylation. It modifies AarA, the lysine-biosynthesis alpha-aminoadipate reductase, and multiple NRPS/PKS carrier-domain enzymes. The individual PHI-base annotations to DHN-melanin, TAFC, fumiquinazoline C, fumigaclavine C, fumagillin, and gliotoxin biosynthesis are direct carrier-domain natural-product pathway assertions rather than distant phenotypes, and only the older broad pigment row needs refinement to DHN-melanin biosynthesis.
 - Deep research using `falcon` with `perplexity-lite` fallback was attempted but failed because this checkout only exposed the `claude_code` provider.
 - Literature search found no newer direct PptA biochemical paper that supersedes Neville 2005 or Johns 2017. Song et al. 2026 (PMID:41498629) is relevant to fumiquinazoline C biology and virulence, but it studies CsdA-LaeB regulation rather than PptA function directly.
+
+
+## 2026-12-13 Single-organism IBA distance review (Batch J)
+
+- Generated `pptA-phylo.yaml` (`PANTHER 19.0`, `PTHR12215:SF10`) and added `propagation_review` and verbatim tree-summary citations across all four GOA `IBA` rows (`GO:0005829`, `GO:0008897`, `GO:0009085`, `GO:0051604`).
+- Refined `GO:0051604` (`protein maturation`, single-seed `R1` Tier 5 `IBA` at root `PTN000259224` from human `AASDHPPT`/`UniProtKB:Q9NRN7`, 27% identity over 214 aligned columns across Opisthokonts `PTN000259227`) from `ACCEPT` to `MODIFY` -> `GO:0018215` (`protein phosphopantetheinylation`; `TERM_SCOPING_PROBLEM` / `GRANULARITY_MISMATCH`), matching `pptA`'s existing `NEW` `IDA` row (`PMID:15719355`) and `core_functions` while avoiding `gocheck_obsoletion_candidate` `GO:0018070`.
+- Removed the uninformative `DR:PANTHER`-only UniProt quote from the `GO:0008897` `IEA` (`GO_REF:0000120`) row (`uniprot_quote_dr_family_only`).
