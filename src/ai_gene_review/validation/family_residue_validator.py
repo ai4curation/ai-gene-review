@@ -41,20 +41,24 @@ from __future__ import annotations
 import http.client
 import json
 import ssl
-import sys
 import time
 import urllib.error
 import urllib.request
 from dataclasses import dataclass, field
-from functools import lru_cache
 from typing import TYPE_CHECKING, Any, Callable, NamedTuple
 from enum import Enum
 from pathlib import Path
-from typing import Iterable
+from typing import Iterable, Mapping
 
 import yaml
 
-if TYPE_CHECKING:  # annotation only; the runtime import lives in _panther_index
+from ai_gene_review.etl.panther_families import (
+    PreviousRelease,
+    panther_artifacts,
+    previous_release,
+)
+
+if TYPE_CHECKING:
     from ai_gene_review.etl.panther_families import MemberIndexGaps
 
 UNIPROT_JSON = "https://rest.uniprot.org/uniprotkb/{acc}.json"
@@ -406,165 +410,6 @@ def check_term_assessment_site_refs(review: dict) -> list[ResidueCheck]:
     return results
 
 
-@lru_cache(maxsize=None)
-def _panther_index(
-    panther_dir: Path,
-) -> "tuple[dict[str, str], dict[str, str], MemberIndexGaps, dict[str, str]]":
-    """Load the PANTHER artifacts once per directory.
-
-    Reuses ``etl.panther_families`` rather than reimplementing: those loaders are
-    tested, they skip the artifact's comment block deliberately rather than by luck,
-    and ``load_member_index`` degrades to an empty mapping on a fresh checkout instead
-    of raising. Cached because ``panther.obo`` is 13.8 MB and this runs once per family
-    review file.
-
-    The third element distinguishes an accession PANTHER genuinely has no family for
-    from one whose lookup was never done -- reporting both as "run
-    refresh-panther-members" would give advice that cannot work for the former.
-    """
-    from ai_gene_review.etl.panther_families import (
-        load_member_index,
-        load_member_index_alternates,
-        load_member_index_gaps,
-        load_obo_names,
-        member_index_path,
-    )
-
-    # panther_dir is <repo>/interpro/panther; the member index is a build
-    # artifact in <repo>/.cache/panther.
-    members = member_index_path(Path(panther_dir).parents[1])
-    return (
-        load_obo_names(panther_dir / "panther.obo"),
-        load_member_index(members),
-        load_member_index_gaps(members),
-        load_member_index_alternates(members),
-    )
-
-
-class PreviousRelease(NamedTuple):
-    """The PANTHER release being left during a switch (``PANTHER_PREVIOUS_RELEASE``).
-
-    ``labels`` maps ``PANTHER:<id>`` to that release's name; ``members`` maps a UniProt
-    accession to its ``PTHR family:SF`` there. While a switch is in progress, an id,
-    label or membership that matches this release but not the current one is reported
-    as UNRESOLVED (remap pending) instead of FAIL.
-    """
-
-    release: str
-    labels: dict[str, str]
-    members: dict[str, str]
-
-
-def load_previous_release(repo_root: Path, release: str) -> "PreviousRelease | None":
-    """Load ``release``'s names and memberships from the PANTHER cache, offline.
-
-    Nothing is downloaded: ``just ensure-panther-members`` (``refresh-panther-members``)
-    caches these files while a switch is on. If the names file is not cached, the
-    allowance is off for this run, with a warning, and checks fail as they would
-    without it, rather than the validator depending on the network.
-    """
-    from ai_gene_review.etl.panther_families import (
-        DEFAULT_ORGANISMS,
-        hmm_classifications_path,
-        panther_cache_dir,
-        previous_release_members,
-        previous_release_names,
-        sequence_classification_path,
-    )
-
-    cache = panther_cache_dir(repo_root)
-    if not hmm_classifications_path(cache, release).exists():
-        print(
-            f"warning: PANTHER {release} classifications are not cached in {cache}, so the "
-            "switch allowance is off; run `just ensure-panther-members`",
-            file=sys.stderr,
-        )
-        return None
-    missing = [
-        organism
-        for organism in DEFAULT_ORGANISMS
-        if not sequence_classification_path(cache, organism, release).exists()
-    ]
-    if missing:
-        print(
-            f"warning: PANTHER {release} classifications for {', '.join(missing)} are not "
-            f"cached in {cache}, so memberships in those organisms are checked without the "
-            "switch allowance; run `just ensure-panther-members`",
-            file=sys.stderr,
-        )
-    return PreviousRelease(
-        release,
-        previous_release_names(cache, release),
-        previous_release_members(cache, release, cached_only=True),
-    )
-
-
-def _switch_release() -> "str | None":
-    """The release being left during a PANTHER switch, or None outside one."""
-    from ai_gene_review.etl.panther_families import (
-        PANTHER_PREVIOUS_RELEASE,
-        PANTHER_RELEASE,
-    )
-
-    if PANTHER_PREVIOUS_RELEASE is not None and PANTHER_PREVIOUS_RELEASE == PANTHER_RELEASE:
-        raise ValueError(
-            f"PANTHER_PREVIOUS_RELEASE equals PANTHER_RELEASE ({PANTHER_RELEASE}); "
-            "set it to the release being left, or to None outside a switch"
-        )
-    return PANTHER_PREVIOUS_RELEASE
-
-
-def _previous_release(panther_dir: Path) -> "PreviousRelease | None":
-    """The previous release's names and memberships, or None outside a switch.
-
-    Cached per resolved directory, so callers that spell the path differently share
-    one load.
-    """
-    release = _switch_release()
-    if release is None:
-        return None
-    return _load_previous_release_cached(Path(panther_dir).resolve(), release)
-
-
-@lru_cache(maxsize=None)
-def _load_previous_release_cached(panther_dir: Path, release: str) -> "PreviousRelease | None":
-    return load_previous_release(panther_dir.parents[1], release)
-
-
-def previous_release_labels(panther_dir: Path) -> "tuple[str, dict[str, str]] | None":
-    """``(release, PANTHER:<id> -> name)`` for the release being left, or None.
-
-    For label tools such as ``fix-panther-labels``: reads only the names file from
-    the cache, not the per-organism member map. None outside a switch, or when the
-    names file is not cached.
-    """
-    release = _switch_release()
-    if release is None:
-        return None
-    return _load_previous_labels_cached(Path(panther_dir).resolve(), release)
-
-
-@lru_cache(maxsize=None)
-def _load_previous_labels_cached(
-    panther_dir: Path, release: str
-) -> "tuple[str, dict[str, str]] | None":
-    from ai_gene_review.etl.panther_families import (
-        hmm_classifications_path,
-        panther_cache_dir,
-        previous_release_names,
-    )
-
-    cache = panther_cache_dir(panther_dir.parents[1])
-    if not hmm_classifications_path(cache, release).exists():
-        print(
-            f"warning: PANTHER {release} classifications are not cached in {cache}; run "
-            "`just ensure-panther-members`",
-            file=sys.stderr,
-        )
-        return None
-    return release, previous_release_names(cache, release)
-
-
 class PantherTerm(NamedTuple):
     """One PANTHER identifier found in a review, with the rule that governs it.
 
@@ -612,10 +457,10 @@ def _iter_panther_terms(review: dict):
 
 def check_panther_ids(
     review: dict,
-    labels: dict[str, str],
-    members: dict[str, str],
+    labels: Mapping[str, str],
+    members: Mapping[str, str],
     gaps: "MemberIndexGaps | None" = None,
-    alternates: "dict[str, str] | None" = None,
+    alternates: "Mapping[str, str] | None" = None,
     previous: "PreviousRelease | None" = None,
 ) -> list[ResidueCheck]:
     """Check every PANTHER family/subfamily id resolves, and that labels are verbatim.
@@ -846,7 +691,7 @@ def check_panther_ids(
     return results
 
 
-GAIN_VERDICTS = frozenset({"SOUND", "TOO_DEEP", "WRONG_NODE", "NEEDS_PRUNING"})
+GAIN_VERDICTS = frozenset({"SOUND", "TOO_DEEP", "WRONG_NODE", "NEEDS_PRUNING", "TERM_SUPERSEDED"})
 LOSS_VERDICTS = frozenset({"LOSS_SUPPORTED", "LOSS_CONTRADICTED", "LOSS_TOO_BROAD", "LOSS_STALE"})
 
 
@@ -908,6 +753,7 @@ ALLOWED_PAINT_ACTIONS: dict[str, frozenset[str]] = {
     "TOO_DEEP": frozenset({"MOVE_IBD", "REMOVE_IBD"}),
     "WRONG_NODE": frozenset({"MOVE_IBD", "REMOVE_IBD"}),
     "NEEDS_PRUNING": frozenset({"ADD_IRD", "ADD_IKR"}),
+    "TERM_SUPERSEDED": frozenset({"REMOVE_IBD"}),
     "LOSS_CONTRADICTED": frozenset({"REMOVE_LOSS"}),
     "LOSS_STALE": frozenset({"REMOVE_LOSS"}),
     "LOSS_TOO_BROAD": frozenset({"MOVE_LOSS"}),
@@ -1198,6 +1044,63 @@ def check_node_assessments(review: dict, paint_index: dict) -> list[ResidueCheck
     return results
 
 
+#: Node verdicts that say PAINT's placement (of a gain or of a loss) is wrong.
+PLACEMENT_DISPUTES = frozenset(
+    {"TOO_DEEP", "WRONG_NODE", "NEEDS_PRUNING", "LOSS_CONTRADICTED", "LOSS_TOO_BROAD"}
+)
+#: Files that record what a node covers in the PANTHER tree: the release-derived node
+#: listing (``just phylo-family``), a gene's own extract (``just phylo``), and the
+#: older listing written from the PANTHER treeinfo service by ``tree_check.py``.
+TREE_LISTING_SUFFIXES = ("-tree-nodes.yaml", "-phylo.yaml", "-tree-check.txt")
+
+
+def check_node_tree_evidence(review: dict) -> list[ResidueCheck]:
+    """Ask each verdict that disputes a PAINT placement to cite the tree.
+
+    ``TOO_DEEP``, ``WRONG_NODE``, ``NEEDS_PRUNING``, ``LOSS_CONTRADICTED`` and
+    ``LOSS_TOO_BROAD`` are claims about which leaves sit below a node and where its seeds
+    are. The PAINT slice gives only the node id and the seed ids, so such a verdict should
+    quote a tree listing in ``supported_by``. One that does not is reported UNRESOLVED,
+    never FAIL: the verdict may well be right, but nothing shows that the tree was read.
+    Verdicts that accept the placement are not asked for it.
+
+    >>> a = {"node_id": "PANTHER:PTN1", "asserted_term": {"id": "GO:1"}, "assessment": "TOO_DEEP"}
+    >>> [r.outcome.value for r in check_node_tree_evidence({"node_assessments": [a]})]
+    ['UNRESOLVED']
+    >>> a["supported_by"] = [{"reference_id": "file:interpro/panther/PTHR1/PTHR1-tree-nodes.yaml"}]
+    >>> [r.outcome.value for r in check_node_tree_evidence({"node_assessments": [a]})]
+    ['PASS']
+    >>> check_node_tree_evidence({"node_assessments": [{"assessment": "SOUND"}]})
+    []
+    """
+    family_id = review.get("family_id", "?")
+    results: list[ResidueCheck] = []
+    for assessment in review.get("node_assessments") or []:
+        verdict = assessment.get("assessment")
+        if verdict not in PLACEMENT_DISPUTES:
+            continue
+        node = assessment.get("node_id", "?")
+        term = (assessment.get("asserted_term") or {}).get("id", "?")
+        cited = any(
+            str(item.get("reference_id", "")).endswith(TREE_LISTING_SUFFIXES)
+            for item in assessment.get("supported_by") or []
+            if isinstance(item, dict)
+        )
+        results.append(
+            ResidueCheck(
+                family_id, node, term, 0, [], None,
+                Outcome.PASS if cited else Outcome.UNRESOLVED,
+                f"{verdict} cites a tree listing"
+                if cited
+                else f"{verdict} does not quote the PANTHER tree; run `just phylo-family "
+                f"{str(family_id).split(':')[-1]}` and quote the node's summary from its "
+                "-tree-nodes.yaml in supported_by",
+                kind="NODE_TREE_EVIDENCE",
+            )
+        )
+    return results
+
+
 def check_controls(review: dict, cache: SequenceCache) -> list[ResidueCheck]:
     """Validate the declared positive and negative controls.
 
@@ -1384,12 +1287,13 @@ def validate_family_review(
     review = yaml.safe_load(path.read_text())
     cache = SequenceCache(cache_dir)
     paint_index = load_paint_index(panther_dir)
-    labels, members, gaps, alternates = _panther_index(panther_dir)
-    previous = _previous_release(panther_dir)
+    labels, members, gaps, alternates = panther_artifacts(panther_dir)
+    previous = previous_release(panther_dir)
     return (
         check_anchor_residues(review, cache)
         + check_controls(review, cache)
         + check_node_assessments(review, paint_index)
+        + check_node_tree_evidence(review)
         + check_proposed_actions(review, lambda fam: load_family(fam, tree_cache_dir))
         + check_term_assessment_site_refs(review)
         + check_panther_ids(review, labels, members, gaps, alternates, previous)

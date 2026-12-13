@@ -478,6 +478,42 @@ class SourceResourceEnum(str, Enum):
     """
     SynGO expert curation of synaptic genes (assigned_by SynGO in GOA). SynGO annotates the species studied and maps the annotation to the human ortholog, so a defect can sit on the rodent row, the human row, or both.
     """
+    AGBASE = "AGBASE"
+    """
+    AgBase curation (assigned_by AgBase in GOA).
+    """
+    HGNC_UCL = "HGNC_UCL"
+    """
+    The HGNC-UCL curation group (assigned_by HGNC-UCL in GOA). A separate group from ARUK_UCL: both are at UCL, but a report has to reach the team that made the row.
+    """
+    PARKINSONSUK_UCL = "PARKINSONSUK_UCL"
+    """
+    The ParkinsonsUK-UCL curation group (assigned_by ParkinsonsUK-UCL in GOA). As for HGNC_UCL, distinct from ARUK_UCL despite the shared institution.
+    """
+    GDB = "GDB"
+    """
+    The legacy GDB annotation set (assigned_by GDB in GOA), largely TAS rows on human entries.
+    """
+    YUBIOLAB = "YUBIOLAB"
+    """
+    YuBioLab curation (assigned_by YuBioLab in GOA).
+    """
+    MENGO = "MENGO"
+    """
+    MENGO, the microbial energy processes GO curation project (assigned_by MENGO in GOA).
+    """
+    PROSITE = "PROSITE"
+    """
+    A PROSITE pattern or its ProRule (e.g. PS00161 / PRU10119), where the rule places a protein name, EC number or feature on every match of a motif too broad to support it. The fix is to the rule's scope. Distinct from UNIPROT, which only applies the rule, and from INTERPRO, whose InterPro2GO mappings are a different mechanism; PROSITE assigns no GOA rows of its own.
+    """
+    RCSB_PDB = "RCSB_PDB"
+    """
+    RCSB PDB entry or entity metadata - a deposition's description strings rather than its sequences or coordinates.
+    """
+    AFFINAGE = "AFFINAGE"
+    """
+    An Affinage gene record (the Cheeseman Lab LLM synthesis served at affinage.wi.mit.edu and cached here as GENE-deep-research-affinage.md). The defect is in the synthesis itself - a wrong grounding, an omitted complex, a malformed citation - not in any GOA row, so `record` is the record's URL and `slot` is the field within it.
+    """
     OTHER = "OTHER"
     """
     Name the resource in the explanation.
@@ -2409,9 +2445,41 @@ class ReferenceRelevanceEnum(str, Enum):
     """
 
 
+class FullTextRequestReason(str, Enum):
+    """
+    Why a claim needs someone with the full text.
+    """
+    VERIFY_SNIPPET_IN_CONTEXT = "VERIFY_SNIPPET_IN_CONTEXT"
+    """
+    The quote is believed to come from the full text, which the repository does not hold; check it there, in context.
+    """
+    FIND_SUPPORT = "FIND_SUPPORT"
+    """
+    The claim needs a supporting quote from the full text, for example because the current quote is not in the paper.
+    """
+    CHECK_FIGURES_TABLES = "CHECK_FIGURES_TABLES"
+    """
+    The claim rests on figures, tables or supplementary data.
+    """
+
+
+class FullTextRequestStatus(str, Enum):
+    """
+    Stored states of a full-text request. Resolved is never stored: a request is resolved when its quote exactly matches a signed excerpt, or (for VERIFY_SNIPPET_IN_CONTEXT only) validates against cached full text.
+    """
+    OPEN = "OPEN"
+    """
+    Not yet resolved; tools may keep trying to obtain the full text.
+    """
+    UNOBTAINABLE = "UNOBTAINABLE"
+    """
+    Someone tried and could not obtain the full text; tools stop retrying.
+    """
+
+
 class ReferenceCorrectnessEnum(str, Enum):
     """
-    Reviewer's overall manual assessment of a reference's trustworthiness, spanning both citation correctness (does the identifier point to the intended paper that supports its use) and scientific soundness (is that paper's claim reliable). Single-valued: record the most salient issue and elaborate in review_notes. Complements is_invalid (retracted/replaced) and full_text_unavailable.
+    Reviewer's overall manual assessment of a reference's trustworthiness, spanning both citation correctness (does the identifier point to the intended paper that supports its use) and scientific soundness (is that paper's claim reliable). Single-valued: record the most salient issue and elaborate in review_notes. Complements is_invalid (retracted/replaced) and full_text_request.
     """
     VERIFIED = "VERIFIED"
     """
@@ -2647,7 +2715,7 @@ class GoCamClaimVerdictEnum(str, Enum):
     """
     WRONG = "WRONG"
     """
-    The activity contradicts the evidence or violates a hard best-practice rule (e.g. binding-as-function, wrong causal directionality).
+    The activity contradicts the evidence or violates a hard best-practice rule (e.g. wrong causal directionality, a function on the wrong gene product). A binding-only activity whose binding is supported is UNCERTAIN, not WRONG.
     """
 
 
@@ -2782,6 +2850,7 @@ class GeneReview(ConfiguredBaseModel):
     status: Optional[GeneReviewStatusEnum] = Field(default=None, description="""Overall status of the gene review""", json_schema_extra = { "linkml_meta": {'domain_of': ['GeneReview',
                        'ReferenceProteomeAssessment',
                        'GeneModelIssue',
+                       'FullTextRequest',
                        'ModuleReview',
                        'Conformance',
                        'GoCamReview',
@@ -2854,6 +2923,7 @@ class ReferenceProteomeAssessment(ConfiguredBaseModel):
     status: ReferenceProteomeAssessmentStatusEnum = Field(default=..., json_schema_extra = { "linkml_meta": {'domain_of': ['GeneReview',
                        'ReferenceProteomeAssessment',
                        'GeneModelIssue',
+                       'FullTextRequest',
                        'ModuleReview',
                        'Conformance',
                        'GoCamReview',
@@ -2865,6 +2935,7 @@ class ReferenceProteomeAssessment(ConfiguredBaseModel):
     reason: str = Field(default=..., json_schema_extra = { "linkml_meta": {'domain_of': ['ReferenceProteomeAssessment',
                        'AlternativeRecord',
                        'ReferenceReplacement',
+                       'FullTextRequest',
                        'Review',
                        'ConsistencyException']} })
     evidence: list[AlternativeRecordEvidence] = Field(default=..., min_length=1, json_schema_extra = { "linkml_meta": {'domain_of': ['ReferenceProteomeAssessment',
@@ -2930,6 +3001,7 @@ class AlternativeRecord(ConfiguredBaseModel):
     reason: str = Field(default=..., description="""Curator's rationale for the relationship, including unresolved questions or qualifications about locus identity, cultivar, or annotation differences.""", json_schema_extra = { "linkml_meta": {'domain_of': ['ReferenceProteomeAssessment',
                        'AlternativeRecord',
                        'ReferenceReplacement',
+                       'FullTextRequest',
                        'Review',
                        'ConsistencyException']} })
     evidence: list[AlternativeRecordEvidence] = Field(default=..., description="""Typed, cited evidence. Reference-proteome relationships require membership evidence and sequence-comparison or locus-mapping evidence. Record history and qualitative context alone do not establish equivalence.""", min_length=1, json_schema_extra = { "linkml_meta": {'domain_of': ['ReferenceProteomeAssessment',
@@ -3138,6 +3210,7 @@ class GeneModelIssue(ConfiguredBaseModel):
     status: GeneModelIssueStatusEnum = Field(default=..., description="""How well established the problem is.""", json_schema_extra = { "linkml_meta": {'domain_of': ['GeneReview',
                        'ReferenceProteomeAssessment',
                        'GeneModelIssue',
+                       'FullTextRequest',
                        'ModuleReview',
                        'Conformance',
                        'GoCamReview',
@@ -3282,7 +3355,8 @@ class FunctionalIsoform(ConfiguredBaseModel):
     source_defects: Optional[list[SourceDefect]] = Field(default=None, description="""Defects in UniProt's (or another source's) record of this isoform, for example an isoform established in the literature that the reviewed UniProt entry does not list (defect_type MISSING_ISOFORM). See docs/source_defects.md.""", json_schema_extra = { "linkml_meta": {'domain_of': ['FunctionalIsoform',
                        'ReferenceReview',
                        'GoCamActivityReview',
-                       'Review']} })
+                       'Review',
+                       'RuleReview']} })
 
 
 class FunctionalIsoformMapping(ConfiguredBaseModel):
@@ -3401,7 +3475,6 @@ class Reference(ConfiguredBaseModel):
     findings: Optional[list[Finding]] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['Reference'], 'recommended': True} })
     is_invalid: Optional[bool] = Field(default=None, description="""Whether the reference is invalid (e.g., retracted or replaced)""", json_schema_extra = { "linkml_meta": {'domain_of': ['Reference']} })
     publication_type: Optional[PublicationTypeEnum] = Field(default=None, description="""The kind of publication or source this reference is (e.g. primary research article, review, meta-analysis, database record, AI deep-research report). For PMIDs this is normally inferred from the PubMed publication-type ('PT') metadata rather than set by hand; for non-PMID references (GO_REF, Reactome, file:) it is inferred from the identifier. Lets analyses ask, e.g., whether review articles or abstracts alone are sufficient to support a given annotation action.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Reference']} })
-    full_text_unavailable: Optional[bool] = Field(default=None, description="""Whether the full text is unavailable""", json_schema_extra = { "linkml_meta": {'domain_of': ['Reference', 'Finding', 'SupportingTextInReference']} })
     reference_review: Optional[ReferenceReview] = Field(default=None, description="""Manual reviewer assessment of this reference (relevance, and citation correctness / scientific soundness). Reviewer-supplied, distinct from the machine-fetched id/title.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Reference']} })
 
 
@@ -3433,7 +3506,8 @@ class ReferenceReview(ConfiguredBaseModel):
     source_defects: Optional[list[SourceDefect]] = Field(default=None, description="""Errors in the cited source's own curated text (a MOD gene description cited as its -deep-research-<mod>.md file, or a UniProt FUNCTION or other comment cited as the -uniprot.txt file), in reportable form. Use WRONG_STATEMENT, OUTDATED_STATEMENT or MISSING_STATEMENT. See docs/source_defects.md, \"Cited source text\".""", json_schema_extra = { "linkml_meta": {'domain_of': ['FunctionalIsoform',
                        'ReferenceReview',
                        'GoCamActivityReview',
-                       'Review']} })
+                       'Review',
+                       'RuleReview']} })
 
 
 class ReferenceReplacement(ConfiguredBaseModel):
@@ -3448,6 +3522,7 @@ class ReferenceReplacement(ConfiguredBaseModel):
     reason: ReferenceReplacementReasonEnum = Field(default=..., description="""Why the source identifier should resolve to the target reference.""", json_schema_extra = { "linkml_meta": {'domain_of': ['ReferenceProteomeAssessment',
                        'AlternativeRecord',
                        'ReferenceReplacement',
+                       'FullTextRequest',
                        'Review',
                        'ConsistencyException']} })
 
@@ -3562,7 +3637,6 @@ class Finding(ConfiguredBaseModel):
                        'GoCamActivityReview'],
          'implements': ['oa:exact'],
          'recommended': True} })
-    full_text_unavailable: Optional[bool] = Field(default=None, description="""Whether the full text is unavailable""", json_schema_extra = { "linkml_meta": {'domain_of': ['Reference', 'Finding', 'SupportingTextInReference']} })
     reference_section_type: Optional[ManuscriptSection] = Field(default=None, description="""Type of section in the reference (e.g., 'ABSTRACT', 'METHODS', 'RESULTS', 'DISCUSSION')""", json_schema_extra = { "linkml_meta": {'domain_of': ['Finding', 'SupportingTextInReference'], 'recommended': True} })
     record_section: Optional[list[str]] = Field(default=None, description="""For a quote from a database record (currently a cached UniProt record: a flat file, `file:...-uniprot.txt`, or a UniSave snapshot, `file:...-record-evidence.yaml`), the section(s) of the record the quote comes from, as the line code followed, where the line code has one, by its topic: the comment topic for `CC` (e.g. `CC:CAUTION`, `CC:FUNCTION`, `CC:SUBCELLULAR LOCATION`), the feature key for `FT` (e.g. `FT:BINDING`), the database for `DR` (e.g. `DR:Pfam`), and `REF` for a citation block. Plain line codes are used otherwise (e.g. `DE`, `KW`). A quote whose `...`-separated parts come from different sections lists each once, in order. A quote whose text occurs in several sections (a short phrase found in both a keyword and a comment) has no established section and is left without a value. This is the database-record counterpart of `reference_section_type`, which describes manuscript sections. The value is derived from the cited file, so fill it with `just backfill-record-sections` rather than by hand; validation warns when a stated value disagrees with the cited file.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Finding', 'SupportingTextInReference']} })
     finding_review: Optional[FindingReview] = Field(default=None, description="""Manual reviewer assessment of this specific finding - in particular whether the finding remains current, is disputed, or has been overturned/superseded by later evidence. Reviewer-supplied; distinct from the statement/supporting_text that describe the finding itself.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Finding']} })
@@ -3626,7 +3700,33 @@ class SupportingTextInReference(ConfiguredBaseModel):
     """
     A supporting text in a reference.
     """
-    linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://ai4curation.io/ai-gene-review'})
+    linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://ai4curation.io/ai-gene-review',
+         'slot_usage': {'full_text_request': {'description': 'Asks for this quote to '
+                                                             'be checked against the '
+                                                             'full text. The quote is '
+                                                             'still checked against '
+                                                             'the cache: if it is not '
+                                                             'found and the cached '
+                                                             'record holds no full '
+                                                             'text, validation warns '
+                                                             'instead of failing. If '
+                                                             'the quote exactly '
+                                                             'matches a signed '
+                                                             'excerpt, or '
+                                                             '(VERIFY_SNIPPET_IN_CONTEXT '
+                                                             'only) validates against '
+                                                             'cached full text, the '
+                                                             'request is resolved and '
+                                                             'validation says it can '
+                                                             'be removed. If the '
+                                                             'cached record holds full '
+                                                             'text and the quote is '
+                                                             'not in it, that is an '
+                                                             'error. A quote read from '
+                                                             'a PDF that cannot be '
+                                                             'cached belongs in '
+                                                             'supporting_text_fulltext.',
+                                              'name': 'full_text_request'}}})
 
     reference_id: str = Field(default=..., json_schema_extra = { "linkml_meta": {'domain_of': ['ReferenceReplacement', 'SupportingTextInReference'],
          'implements': ['dcterms:references']} })
@@ -3637,7 +3737,7 @@ class SupportingTextInReference(ConfiguredBaseModel):
          'implements': ['oa:exact'],
          'recommended': True} })
     supporting_text_fulltext: Optional[str] = Field(default=None, description="""Supporting text from the full-text PDF when the full text cannot be committed to the repository. This is an interim solution for cases where we have access to full text but cannot share it publicly. Unlike supporting_text, this field is not validated against cached publication text.""", json_schema_extra = { "linkml_meta": {'domain_of': ['SupportingTextInReference']} })
-    full_text_unavailable: Optional[bool] = Field(default=None, description="""Whether the full text is unavailable""", json_schema_extra = { "linkml_meta": {'domain_of': ['Reference', 'Finding', 'SupportingTextInReference']} })
+    full_text_request: Optional[FullTextRequest] = Field(default=None, description="""Asks for this quote to be checked against the full text. The quote is still checked against the cache: if it is not found and the cached record holds no full text, validation warns instead of failing. If the quote exactly matches a signed excerpt, or (VERIFY_SNIPPET_IN_CONTEXT only) validates against cached full text, the request is resolved and validation says it can be removed. If the cached record holds full text and the quote is not in it, that is an error. A quote read from a PDF that cannot be cached belongs in supporting_text_fulltext.""", json_schema_extra = { "linkml_meta": {'domain_of': ['SupportingTextInReference']} })
     reference_section_type: Optional[ManuscriptSection] = Field(default=None, description="""Type of section in the reference (e.g., 'ABSTRACT', 'METHODS', 'RESULTS', 'DISCUSSION')""", json_schema_extra = { "linkml_meta": {'domain_of': ['Finding', 'SupportingTextInReference'], 'recommended': True} })
     record_section: Optional[list[str]] = Field(default=None, description="""For a quote from a database record (currently a cached UniProt record: a flat file, `file:...-uniprot.txt`, or a UniSave snapshot, `file:...-record-evidence.yaml`), the section(s) of the record the quote comes from, as the line code followed, where the line code has one, by its topic: the comment topic for `CC` (e.g. `CC:CAUTION`, `CC:FUNCTION`, `CC:SUBCELLULAR LOCATION`), the feature key for `FT` (e.g. `FT:BINDING`), the database for `DR` (e.g. `DR:Pfam`), and `REF` for a citation block. Plain line codes are used otherwise (e.g. `DE`, `KW`). A quote whose `...`-separated parts come from different sections lists each once, in order. A quote whose text occurs in several sections (a short phrase found in both a keyword and a comment) has no established section and is left without a value. This is the database-record counterpart of `reference_section_type`, which describes manuscript sections. The value is derived from the cited file, so fill it with `just backfill-record-sections` rather than by hand; validation warns when a stated value disagrees with the cited file.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Finding', 'SupportingTextInReference']} })
 
@@ -3653,6 +3753,39 @@ class SupportingTextInReference(ConfiguredBaseModel):
             err_msg = f"Invalid record_section format: {v}"
             raise ValueError(err_msg)
         return v
+
+
+class FullTextRequest(ConfiguredBaseModel):
+    """
+    A request for someone with access to a publication's full text to check a claim. Shared with the other mechs (mechmaker evidence model). Only the request is stored; availability is worked out from the publications cache, and resolution from whether the quote matches a signed excerpt or (for VERIFY_SNIPPET_IN_CONTEXT only) validates against cached full text.
+    """
+    linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://ai4curation.io/ai-gene-review'})
+
+    reason: FullTextRequestReason = Field(default=..., description="""What the full text is needed for.""", json_schema_extra = { "linkml_meta": {'domain_of': ['ReferenceProteomeAssessment',
+                       'AlternativeRecord',
+                       'ReferenceReplacement',
+                       'FullTextRequest',
+                       'Review',
+                       'ConsistencyException']} })
+    note: Optional[str] = Field(default=None, description="""Free-text detail for whoever takes the request on.""", json_schema_extra = { "linkml_meta": {'domain_of': ['FullTextRequest', 'ResidueMapping']} })
+    claims_to_check: Optional[list[str]] = Field(default=None, description="""Specific claims that whoever has the full text should check against it. Each listed claim is a target for an excerpt.""", json_schema_extra = { "linkml_meta": {'domain_of': ['FullTextRequest'],
+         'examples': [{'value': 'APEX1 knockdown reduces AP endonuclease activity in '
+                                'nuclear extracts'},
+                      {'value': 'the Fig. 3B localisation is nuclear, not '
+                                'cytoplasmic'}]} })
+    requested_by: Optional[str] = Field(default=None, description="""Who raised the request (an ORCID, GitHub handle or agent name).""", json_schema_extra = { "linkml_meta": {'domain_of': ['FullTextRequest']} })
+    status: Optional[FullTextRequestStatus] = Field(default=FullTextRequestStatus.OPEN, description="""OPEN until someone finds the full text cannot be obtained. Resolved is never stored: it is worked out from validation.""", json_schema_extra = { "linkml_meta": {'domain_of': ['GeneReview',
+                       'ReferenceProteomeAssessment',
+                       'GeneModelIssue',
+                       'FullTextRequest',
+                       'ModuleReview',
+                       'Conformance',
+                       'GoCamReview',
+                       'KnowledgeGap',
+                       'RuleReview',
+                       'CuratedRule',
+                       'PredictionReview'],
+         'ifabsent': 'string(OPEN)'} })
 
 
 class EvidenceItem(ConfiguredBaseModel):
@@ -4374,7 +4507,7 @@ class ProteinComplexDescriptor(CellularComponentDescriptor):
     """
     linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://ai4curation.io/ai-gene-review'})
 
-    active_units: Optional[list[ComplexUnit]] = Field(default=None, description="""Active units or role-bearing components of the complex. This is used to avoid leaving functionally important complex structure as prose.""", json_schema_extra = { "linkml_meta": {'domain_of': ['ProteinComplexDescriptor']} })
+    active_units: Optional[list[ComplexUnit]] = Field(default=None, description="""Active units or role-bearing components of the complex. This is used to avoid leaving functionally important complex structure as prose. The module engine (module_logic) evaluates a complex with active units as a conjunction: the complex step holds in a context only when every listed unit holds, each through its own participant selector. List the units that must all be present, which can be a discriminating subset of the subunits; a unit that is common to unrelated complexes or is not required belongs in prose, not in this list.""", json_schema_extra = { "linkml_meta": {'domain_of': ['ProteinComplexDescriptor']} })
     preferred_term: str = Field(default=..., json_schema_extra = { "linkml_meta": {'domain_of': ['Descriptor']} })
     description: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['GeneReview',
                        'AlternativeRecordEvidence',
@@ -5196,6 +5329,7 @@ class ModuleReview(ConfiguredBaseModel):
     status: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['GeneReview',
                        'ReferenceProteomeAssessment',
                        'GeneModelIssue',
+                       'FullTextRequest',
                        'ModuleReview',
                        'Conformance',
                        'GoCamReview',
@@ -5542,6 +5676,7 @@ class ModuleNode(ConfiguredBaseModel):
                        'RuleReview',
                        'CuratedRule',
                        'PredictionReview']} })
+    intentionally_ungrounded: Optional[bool] = Field(default=None, description="""Whether this terminal node intentionally represents a distributed or open-ended role that cannot be grounded to a single representative protein without misrepresenting the module. Set this only on leaf nodes whose abstract participant selector is part of the biological model, not a placeholder awaiting curation.""", json_schema_extra = { "linkml_meta": {'domain_of': ['ModuleNode']} })
     concepts: Optional[list[Descriptor]] = Field(default=None, description="""Optional ontology/database grounding for this module node.""", json_schema_extra = { "linkml_meta": {'domain_of': ['ModuleNode']} })
     context: Optional[ModuleContext] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['ModuleNode', 'ModuleConnection']} })
     annotons: Optional[list[ModuleAnnoton]] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['ModuleNode']} })
@@ -5616,6 +5751,7 @@ class Conformance(ConfiguredBaseModel):
     status: Optional[ConformanceStatusEnum] = Field(default=None, description="""Whether the node matches the template exactly, matches with the noted deviations, or matches the core motif while extending it.""", json_schema_extra = { "linkml_meta": {'domain_of': ['GeneReview',
                        'ReferenceProteomeAssessment',
                        'GeneModelIssue',
+                       'FullTextRequest',
                        'ModuleReview',
                        'Conformance',
                        'GoCamReview',
@@ -6134,6 +6270,7 @@ class GoCamReview(ConfiguredBaseModel):
     status: Optional[GoCamReviewStatusEnum] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['GeneReview',
                        'ReferenceProteomeAssessment',
                        'GeneModelIssue',
+                       'FullTextRequest',
                        'ModuleReview',
                        'Conformance',
                        'GoCamReview',
@@ -6217,7 +6354,8 @@ class GoCamActivityReview(ConfiguredBaseModel):
     source_defects: Optional[list[SourceDefect]] = Field(default=None, description="""Defects in the cached GO-CAM model itself (e.g. the activity is enabled_by the wrong gene product), in reportable structured form. See docs/source_defects.md.""", json_schema_extra = { "linkml_meta": {'domain_of': ['FunctionalIsoform',
                        'ReferenceReview',
                        'GoCamActivityReview',
-                       'Review']} })
+                       'Review',
+                       'RuleReview']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
                        'ComplexUnit',
@@ -6539,6 +6677,7 @@ class Review(ConfiguredBaseModel):
     reason: Optional[str] = Field(default=None, description="""Reason for the action""", json_schema_extra = { "linkml_meta": {'domain_of': ['ReferenceProteomeAssessment',
                        'AlternativeRecord',
                        'ReferenceReplacement',
+                       'FullTextRequest',
                        'Review',
                        'ConsistencyException'],
          'recommended': True} })
@@ -6576,7 +6715,8 @@ class Review(ConfiguredBaseModel):
     source_defects: Optional[list[SourceDefect]] = Field(default=None, description="""Defects in the source database's record that this review has identified, recorded in structured form so they can be reported upstream (to TAIR, GOA, UniProt, GO-CAM and so on). Use it when the error lives in the source record rather than in this review, e.g. an annotation or GO-CAM activity attached to the wrong gene product (\"that gene, not this gene\") or keyed to the wrong reference. The review's own action still says what this repository does with the claim. See docs/source_defects.md.""", json_schema_extra = { "linkml_meta": {'domain_of': ['FunctionalIsoform',
                        'ReferenceReview',
                        'GoCamActivityReview',
-                       'Review']} })
+                       'Review',
+                       'RuleReview']} })
     nd_case: Optional[NoDataCaseEnum] = Field(default=None, description="""For an ND (No biological Data available) row only: why there is no data for this gene product in this aspect. It records which case of the ND taxonomy applies (projects/NO_DATA.md) and determines the expected action. An ND row that follows the evidence-code guideline (no literature on this gene product, in this species, identifies a function in that aspect) is ACCEPT; STALE and ONTOLOGY_BLOCKED are the cases where it is not. TRUE_GAP and EXISTENCE rows should be paired with a BIOLOGY knowledge gap whose dark_aspect matches the ND aspect.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Review']} })
 
 
@@ -6589,6 +6729,7 @@ class ConsistencyException(ConfiguredBaseModel):
     reason: str = Field(default=..., description="""Why the apparent contradiction is correct.""", json_schema_extra = { "linkml_meta": {'domain_of': ['ReferenceProteomeAssessment',
                        'AlternativeRecord',
                        'ReferenceReplacement',
+                       'FullTextRequest',
                        'Review',
                        'ConsistencyException']} })
 
@@ -6732,7 +6873,7 @@ class ResidueMapping(ConfiguredBaseModel):
 
     as_reported: ResiduePosition = Field(default=..., description="""The residue as the source numbers it, in the sequence that numbering refers to, e.g. UniProtKB:Q9UJF2-2 (a UniProt isoform) or an unreviewed UniProtKB accession when the isoform is not in the reviewed entry.""", json_schema_extra = { "linkml_meta": {'domain_of': ['ResidueMapping']} })
     canonical: Optional[ResiduePosition] = Field(default=None, description="""The same residue in the displayed sequence of this review's entry (the review's own id). Omit when as_reported already is the displayed sequence, or when the residue has no counterpart there.""", json_schema_extra = { "linkml_meta": {'domain_of': ['ResidueMapping']} })
-    note: Optional[str] = Field(default=None, description="""How the mapping was established, or why canonical is absent.""", json_schema_extra = { "linkml_meta": {'domain_of': ['ResidueMapping']} })
+    note: Optional[str] = Field(default=None, description="""How the mapping was established, or why canonical is absent.""", json_schema_extra = { "linkml_meta": {'domain_of': ['FullTextRequest', 'ResidueMapping']} })
 
 
 class PropagationSource(ConfiguredBaseModel):
@@ -6899,6 +7040,7 @@ class KnowledgeGap(ConfiguredBaseModel):
     status: Optional[KnowledgeGapStatusEnum] = Field(default=None, description="""Lifecycle status of the gap, tracking progress toward resolution.""", json_schema_extra = { "linkml_meta": {'domain_of': ['GeneReview',
                        'ReferenceProteomeAssessment',
                        'GeneModelIssue',
+                       'FullTextRequest',
                        'ModuleReview',
                        'Conformance',
                        'GoCamReview',
@@ -7010,6 +7152,7 @@ class RuleReview(ConfiguredBaseModel):
     status: Optional[RuleReviewStatusEnum] = Field(default=None, description="""Status of the rule review""", json_schema_extra = { "linkml_meta": {'domain_of': ['GeneReview',
                        'ReferenceProteomeAssessment',
                        'GeneModelIssue',
+                       'FullTextRequest',
                        'ModuleReview',
                        'Conformance',
                        'GoCamReview',
@@ -7051,6 +7194,11 @@ class RuleReview(ConfiguredBaseModel):
     biological_meaning: Optional[BiologicalMeaningAssessment] = Field(default=None, description="""Whether the rule is a sensible biological statement: do its condition sets pick out recognisable biological units, and is the consequent the most informative true statement about them? This is judged separately from accuracy (annotation_assessments): a rule can be true for every protein it matches and still say almost nothing.""", json_schema_extra = { "linkml_meta": {'domain_of': ['RuleReview']} })
     biological_units: Optional[list[BiologicalUnit]] = Field(default=None, description="""The biological units (families, complexes, pathway steps) the condition sets resolve into, each with the most informative term that is true of it. This is the evidence for biological_meaning, and the plan for a SPLIT.""", json_schema_extra = { "linkml_meta": {'domain_of': ['RuleReview']} })
     corrections: Optional[list[RuleReviewCorrection]] = Field(default=None, description="""Claims an earlier version of this review made that a later check showed to be wrong, each with the evidence that refuted it. The wrong claim is removed from the review's prose and recorded here, so that review errors stay countable and can become test cases.""", json_schema_extra = { "linkml_meta": {'domain_of': ['RuleReview']} })
+    source_defects: Optional[list[SourceDefect]] = Field(default=None, description="""Defects found, while reviewing the rule, in an annotation record the review cites as a receipt (for example a curated GOA row whose reference looks mis-keyed), in reportable structured form. Set `record` to the row (subject, term, evidence code, reference). A defect of the rule itself is the review's verdict, not a source defect. See docs/source_defects.md.""", json_schema_extra = { "linkml_meta": {'domain_of': ['FunctionalIsoform',
+                       'ReferenceReview',
+                       'GoCamActivityReview',
+                       'Review',
+                       'RuleReview']} })
 
 
 class BiologicalMeaningAssessment(ConfiguredBaseModel):
@@ -7519,6 +7667,7 @@ class CuratedRule(ConfiguredBaseModel):
     status: CuratedRuleStatusEnum = Field(default=..., description="""Lifecycle status of the rule""", json_schema_extra = { "linkml_meta": {'domain_of': ['GeneReview',
                        'ReferenceProteomeAssessment',
                        'GeneModelIssue',
+                       'FullTextRequest',
                        'ModuleReview',
                        'Conformance',
                        'GoCamReview',
@@ -8290,6 +8439,7 @@ class PredictionReview(ConfiguredBaseModel):
     status: Optional[GeneReviewStatusEnum] = Field(default=None, description="""Overall status of the gene review""", json_schema_extra = { "linkml_meta": {'domain_of': ['GeneReview',
                        'ReferenceProteomeAssessment',
                        'GeneModelIssue',
+                       'FullTextRequest',
                        'ModuleReview',
                        'Conformance',
                        'GoCamReview',
@@ -8377,6 +8527,7 @@ SourceDefect.model_rebuild()
 Finding.model_rebuild()
 FindingReview.model_rebuild()
 SupportingTextInReference.model_rebuild()
+FullTextRequest.model_rebuild()
 EvidenceItem.model_rebuild()
 Descriptor.model_rebuild()
 ChemicalEntityDescriptor.model_rebuild()

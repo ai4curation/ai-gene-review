@@ -12,6 +12,7 @@ from urllib.parse import quote
 import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
+from ai_gene_review.render import full_text_badge
 from ai_gene_review.module_qc import collect_module_qc, index_gene_reviews, iter_nodes
 
 
@@ -480,6 +481,7 @@ def _environment(template_path: Path) -> Environment:
     )
     env.filters["enum_label"] = enum_label
     env.filters["descriptor_text"] = descriptor_text
+    env.filters["full_text_badge"] = full_text_badge
     env.globals["anchor_id"] = slugify
     env.globals["as_list"] = as_list
     env.globals["descriptor_text"] = descriptor_text

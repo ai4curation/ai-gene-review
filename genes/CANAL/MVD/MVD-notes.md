@@ -74,3 +74,28 @@ built from the UniProt record, the cached publications and the searches below.
 - GO:0016831 carboxy-lyase activity (InterPro IPR005935) marked TOO_GENERAL: IPR005935 is the
   combined diphosphomevalonate/phosphomevalonate decarboxylase family, so this row's own evidence
   does not reach GO:0004163, but the specific activity is accepted on four other rows.
+
+
+---
+
+## Independent review merged from main (PR 6653, 2026-11-22)
+
+The notes below come from a parallel review of this gene that landed on main while this branch was
+open. The two reviews were reconciled on 2026-12-13; see the review YAML and its history records.
+
+# CANAL MVD notes
+
+## 2026-11-22 fungal PTHR10977 review
+
+- `CANAL/MVD` is UniProt `A0A1D8PC43` and PANTHER `PTHR10977:SF3`, matching
+  the conserved fungal diphosphomevalonate decarboxylase clade.
+- The direct C. albicans publication cloned `MVD`, showed that it is a single
+  copy gene, and showed that a C. albicans MVD copy under the `NOP1` promoter
+  complements the S. cerevisiae `erg19(ts)` MVD defect
+  [PMID:12073030].
+- The cached PMID:12073030 record is abstract-only, so the three CGD IGI rows
+  are accepted by combining the abstract-level complementation evidence with
+  the full-text CGD curatorship.
+- Literature searches for newer C. albicans papers found follow-on expression
+  studies but no newer direct MVD catalytic, localization or deletion paper
+  that changes the GO conclusions.
