@@ -4,7 +4,7 @@
 perplexity-lite` failed in this workspace because the Falcon provider was not
 available and the perplexity-lite fallback exited nonzero. I reviewed the seeded
 UniProt/GOA files, cached PubMed abstracts for PMID:8314766 and PMID:8008021,
-the PTHR23002 reviewed-entry and PAINT files, and the local PAINT-loss result.
+the Q04832 UniProt family cross-references, and the local PAINT-loss result.
 
 ## Identity and direct evidence
 
@@ -29,35 +29,44 @@ the PTHR23002 reviewed-entry and PAINT files, and the local PAINT-loss result.
 - The HEXBP-deficient promastigotes did not have a detectable GP63 abundance
   defect and could still form BALB/c lesions:
   [PMID:8008021 "Characterization HEXBP-deficient promastigotes revealed that HEXBP deficiency had no effect on the abundance of GP63 mRNA and protein in in vitro cultivated promastigotes and that HEXBP-deficient promastigotes were capable of lesion formation in BALB/c mice."].
-- The existing literature supports an in vitro single-stranded DNA-binding
-  molecular function. It does not establish the in vivo nucleic-acid substrate,
-  a specific biological process, or a direct native subcellular localization.
+- The existing literature supports an in vitro sequence-specific
+  single-stranded DNA-binding molecular function. It does not establish the in
+  vivo nucleic-acid substrate, a specific biological process, or a direct native
+  subcellular localization.
+
+## Family context
+
+- The UniProt record groups Q04832 with universal minicircle sequence binding
+  and RNA-recognition-like FunFam hits:
+  [file:LEIMA/Q04832/Q04832-uniprot.txt "DR   FunFam; 4.10.60.10:FF:000044; Putative universal minicircle sequence binding protein; 1."]
+  [file:LEIMA/Q04832/Q04832-uniprot.txt "DR   FunFam; 4.10.60.10:FF:000053; RNA recognition motif domain containing protein; 2."].
+- The assayed GP63-repeat ssDNA activity should therefore be retained but not
+  over-interpreted as the in vivo role; the endogenous target may be kinetoplast
+  ssDNA, RNA, or another CCHC-zinc-finger ligand.
+- The local `genes/LEIMA/gp63` review covers the leishmanolysin whose 5'-UTR
+  repeats define the HEXBP in vitro binding substrate.
 
 ## PANTHER and PAINT
 
-- Q04832 appears in the current PTHR23002 reviewed-entry inventory as an
-  *L. major* member of the CCHC-type zinc-finger nucleic-acid-binding family.
 - `just paint-losses LEIMA Q04832` reported `PTHR23002: Q04832 is not a leaf
   of this tree; losses not checked` and no IRD/IKR loss on the lineage.
 - `just phylo LEIMA Q04832` could not run because this child checkout lacks the
   PANTHER 19.0 SQLite tree database.
-- The cached PTHR23002 PAINT IBDs are all placed at the eukaryotic root and
-  cover cytoplasm, polypyrimidine tract binding, mRNA 3'-UTR binding, translation
-  regulator activity, and positive regulation of translational initiation. Those
-  GIS2/CNBP-like terms are not candidates for propagation onto HEXBP's
-  assayed GP63-repeat single-stranded DNA-binding activity.
+- UniProt places Q04832 in PTHR23002, but this PR does not cite a local
+  PTHR23002 PAINT snapshot because that family is not committed in this checkout.
 
 ## Annotation decisions
 
 - `GO:0003676`, InterPro IEA: **TOO_GENERAL**. The InterPro signatures capture
   CCHC-family nucleic acid binding, but direct *L. major* evidence supports the
-  child `GO:0003697 single-stranded DNA binding`, which is added as a NEW row.
-- `GO:0003697`, new IDA: **NEW**. Webb and McMaster directly demonstrated
-  HEXBP binding to single-stranded GP63-derived DNA probes.
-- `GO:0005634`, UniProtKB-SubCell IEA: **KEEP_AS_NON_CORE**. Nuclear
-  localization is plausible for a GP63-locus ssDNA-binding protein and is
-  curated by UniProt, but the cached papers do not directly localize native
-  HEXBP.
+  child `GO:0098847 sequence-specific single stranded DNA binding`, which is
+  added as a NEW row.
+- `GO:0098847`, new IDA: **NEW**. Webb and McMaster directly demonstrated
+  HEXBP binding to sequence-specific, single-stranded GP63-derived DNA probes.
+- `GO:0005634`, UniProtKB-SubCell IEA: **MARK_AS_OVER_ANNOTATED**. The
+  UniProt nucleus line lacks an evidence tag, the GP63-locus inference was
+  weakened by the HEXBP deletion result, and native HEXBP has not been
+  localized directly.
 - `GO:0008270`, InterPro IEA: **KEEP_AS_NON_CORE**. The nine CCHC zinc fingers
   support zinc binding as a structural nucleic-acid-binding feature rather than
   a separate core function.
