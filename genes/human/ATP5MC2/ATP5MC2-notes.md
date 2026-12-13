@@ -50,6 +50,15 @@ For ATP5MC2 review:
 
 The functional annotations are identical to ATP5MC1 since the mature protein sequences are identical.
 
+## UniProt c-ring stoichiometry note
+
+- UniProt P05496 (ATP5MC1) has been updated to state that the mammalian
+  mitochondrial c-ring is a homooctamer, while Q06055 (ATP5MC2) still carries
+  the older generic statement that a homomeric c-ring of probably 10 subunits is
+  part of the complex rotary element. The review cites the shared, non-conflicting
+  proton-translocation and F(0)-domain membership sentences from Q06055 and uses
+  mammalian structural summaries for the c8 stoichiometry.
+
 ## Core Functions (Same as ATP5MC1)
 
 1. Proton channel activity → proton transmembrane transport

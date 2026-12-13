@@ -101,6 +101,16 @@ classes:
         range: FeatureQuota
         multivalued: true
         inlined_as_list: true
+      positive_controls:
+        range: PositiveControl
+        multivalued: true
+        inlined_as_list: true
+        description: >-
+          Positive targets known at baseline by design, for example an active
+          family member paired with a NOT target on a pseudoenzyme, so that
+          answering no to every catalytic claim scores badly. Each must have a
+          baseline experimental row for the term or a descendant; novelty is
+          not required of them.
       mode:
         range: BuildModeEnum
       near_duplicate_threshold:
@@ -211,6 +221,23 @@ classes:
           Training data cutoff of the model. Targets whose reference predates
           it may be known to the model from the literature, whatever the GO
           release dates say.
+      description:
+
+  PositiveControl:
+    description: A protein and term to include as a known positive target.
+    attributes:
+      protein:
+        required: true
+        description: UniProtKB CURIE of the protein.
+        pattern: "^UniProtKB:[A-Z0-9]+(-\\d+)?$"
+      term:
+        required: true
+        pattern: "^GO:\\d{7}$"
+      paired_with:
+        description: >-
+          UniProtKB CURIE of the protein this control is paired with, typically a
+          NOT target on an inactive homolog. It must have an item in the benchmark.
+        pattern: "^UniProtKB:[A-Z0-9]+(-\\d+)?$"
       description:
 
   FeatureQuota:
@@ -373,7 +400,8 @@ classes:
       reference_date:
         range: date
         description: >-
-          PubMed publication date (sortpubdate) of the reference. The builder
+          PubMed publication date of the reference: the earlier of sortpubdate
+          and epubdate, since sortpubdate follows the issue date. The builder
           picks the earliest-published supporting reference as the target's
           reference, since that is when the knowledge became readable. The
           record date can be later than a preprint of the same work.
@@ -385,6 +413,14 @@ classes:
       source:
         range: TargetSourceEnum
         required: true
+      control:
+        range: boolean
+        description: >-
+          A positive control from the spec's positive_controls: known at
+          baseline by design, so novelty is not required.
+      paired_with:
+        description: For a control, the UniProtKB CURIE of the protein it is paired with.
+        pattern: "^UniProtKB:[A-Z0-9]+(-\\d+)?$"
       review_action:
         description: Action an ai-gene-review review gave this annotation, when one exists.
       review_file:
@@ -1124,6 +1160,8 @@ enums:
     permissible_values:
       GOA_RELEASE:
       AIGR_REVIEW:
+      BASELINE_CONTROL:
+        description: A positive control drawn from a baseline-release experimental row.
 
   KnowledgeCategoryEnum:
     description: >-
@@ -1210,6 +1248,11 @@ enums:
         description: The target row is in the current release.
       date_window:
         description: GAF date on or after the cutoff (informational; GO re-stamps dates).
+      opposite_polarity_current:
+        description: >-
+          For a NOT target, positive rows for the term or a descendant in the
+          current release; WARN when any is experimental, since the gold label
+          then disagrees with a curated experiment.
       near_duplicate:
       homolog_leakage:
       prior_prediction:

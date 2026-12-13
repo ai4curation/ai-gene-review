@@ -1,0 +1,19 @@
+# Curation Notes for Bacillus subtilis maf (UniProtKB:Q02169)
+
+## 1. Gene Identity and Structural Prototype Role in PANTHER:PTHR43213:SF5
+- **Gene / Protein**: `maf` (*multicopy associated filamentation*; locus `BSU28050`, `UniProtKB:Q02169`, `SV=1`, 189 aa; `NCBITaxon:224308` *Bacillus subtilis* subsp. *subtilis* str. 168). Located in the `radC/mreBH-maf` chromosomal region (`PMID:8387996`).
+- **Structural Prototype of the Maf Fold**: Minasov et al. 2000 (`PMID:10841541`) solved the 1.85 Å crystal structures of *B. subtilis* `Maf` (`PDB:1EX2`) with and without bound `dUTP`, defining the two-lobe alpha/beta Maf/HAM1-like fold, intermolecular `beta6` homodimerization (`aa 155–183`), and the conserved active-site cleft (`Ser9`, `Arg14`, `Glu34`, `Lys53`, `Asp70`, `Lys82`).
+- **Active-Site Conservation**: `Q02169` conserves all six `PANTHER:PTHR43213#maf_catalytic_core` residues (`Ser9`, `Arg14`, `Glu34`, `Lys53`, `Asp70`, `Lys82`) and all three `PANTHER:PTHR43213#sf5_pyrimidine_specificity_triad` residues (`Arg13`, `Thr71`, `Gln153`).
+
+## 2. Direct Biochemical Characterization (`PMID:24210219`)
+- Tchigvintsev et al. 2013 (`PMID:24210219`) demonstrated that recombinant `BSU28050` (`Maf`) is a divalent-metal-dependent (`Co2+`/`Mg2+`) pyrimidine and modified-pyrimidine nucleoside triphosphate diphosphatase (`GO:0047429`):
+  - **Substrates**: Hydrolyzes `pseudo-UTP` (`RHEA:58740`, `KM = 400 uM`), `5-methyl-UTP` (`RHEA:58736`, `KM = 93 uM`), `UTP` (`GO:0036221`, `RHEA:29395`, `KM = 179 uM`), `dTTP` (`GO:0036218`, `RHEA:28534`, `KM = 247 uM`), `CTP` (`RHEA:27762`), and `5-methyl-CTP` (`RHEA:58732`), while inactive against `7-methyl-GTP` (`PMID:24210219`).
+  - **Mutagenesis**: Alanine substitution of `Arg14` (`R14A`), `Lys53` (`K53A`), `Asp70` (`D70A`), or `Lys82` (`K82A`) completely abolishes `BSU28050` pyrophosphatase activity, and `E34A` reduces activity to low residual levels (`PMID:24210219`).
+
+## 3. Biological Role in Competence-Induced Septation Arrest (`PMID:8387996`, `PMID:21564336`, `PMID:24210219`)
+- **Not a Core Divisome Component (`GO:0051301` rejected)**: Butler et al. 1993 (`PMID:8387996`) isolated `maf` because multicopy amplification arrests septum formation and causes lethal filamentation, whereas insertional inactivation (`maf` null) produces normal growth and septation in vegetative cells. Thus `Maf` is NOT required for `cell division` (`GO:0051301`), explaining why `cell division` must never be propagated across `PTHR43213`.
+- **Physiological Competence Checkpoint (`NEW` `GO:0051782`, `negative regulation of cell division`)**: Briley et al. 2011 (`PMID:21564336`) demonstrated that `maf` is transcriptionally induced during natural genetic competence under direct control of the master regulator `ComK` and acts downstream of `ComGA` to transiently inhibit cell division while transformants exit the K-state and repair/replicate chromosomes:
+  - Deletion of `maf` abolishes the residual cell-division delay in `comGA`-null competent cells, and ectopic `Maf` expression inhibits septation independently of `ComGA` (`PMID:21564336`).
+  - `Maf` localizes to the cytoplasm (`GO:0005737`, `ACCEPT` for a bacterium, corroborated by `Maf-Myc` immunofluorescence between nucleoids and cell poles in `PMID:21564336`) and physically interacts with `DivIVA` and `ComGA`.
+  - Crucially, the active-site mutant `Maf K53A` fails to complement `maf` deletion in vivo (`PMID:21564336`) AND is catalytically dead in `dTTP`/`UTP` hydrolysis in vitro (`PMID:24210219`), linking active-site catalysis and `DivIVA` engagement to transient septation arrest (`GO:0051782`).
+- **Granularity of `GO:0016462` (`pyrophosphatase activity`)**: Marked `TOO_GENERAL` because `GO:0047429` (`nucleoside triphosphate diphosphatase activity`) and its child terms `GO:0036218` / `GO:0036221` are accepted on the same review and strictly entail `GO:0016462`.
