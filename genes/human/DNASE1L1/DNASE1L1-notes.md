@@ -8,6 +8,8 @@ PMID:16107205 showed ectopically expressed human DNase X in HeLa S3 cells locali
 
 PMID:9205125 compared DNASE1L1 with DNASE1 and reported conserved catalytic, calcium-binding, and DNA-binding residues plus a potentially cleavable signal peptide.
 
+PMID:11141064 directly assayed recombinant human DNase X and found Ca2+/Mg2+-dependent endonuclease activity with high activity under neutral-pH conditions.
+
 PMID:30021884 is a nuclear crosslinking mass-spectrometry study; its global crosslink list is not enough to establish native DNASE1L1 protein binding for GO curation.
 
 PMID:32814053 is a neurodegenerative-disease yeast two-hybrid interactome map, so its DNASE1L1 binary hits should not be promoted to native partner-specific DNASE1L1 functions.

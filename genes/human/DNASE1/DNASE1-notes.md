@@ -2,7 +2,7 @@
 
 Automated deep research was attempted on 2026-12-13 with the Falcon provider and Perplexity Lite fallback, but both providers were unavailable in this environment; manual review used GOA, UniProt, PTHR11371 PAINT/phylogeny outputs, and cached publications instead.
 
-PMID:11241278 reports that targeted DNASE1 disruption made Jurkat JA3 cells resistant to apoptotic stimuli, while DNASE1 overexpression accelerated or induced internucleosomal DNA degradation in several human cell lines.
+PMID:11241278 reports that targeted DNASE1 disruption made Jurkat JA3 cells resistant to apoptotic stimuli, while DNASE1 overexpression accelerated or induced internucleosomal DNA degradation in several human cell lines; PMID:11141064 found that transient DNase I overexpression did not produce extensive apoptotic DNA fragmentation in HeLa S3 cells, so this process annotation is disputed and cell-context-dependent.
 
 GO:0006309 comparator check: DFFB, DNASE1L3, DNASE2, ENDOG, DICER1, and DFFA carry apoptotic-DNA-fragmentation rows in the repository's human GOA snapshots, confirming that term-id lookups recover established nuclease/apoptosis positives while DNASE1 lacks the specific child term.
 
@@ -14,7 +14,7 @@ PMID:2349940 identified the same serum DNase I polymorphism patterns in urine an
 
 PMID:29191910 showed in mouse sterile neutrophilia and septicemia models that DNase1 and DNase1l3 degrade circulating NETs, with double deficiency causing intravascular NET clots.
 
-PMID:12849983 is an actin-expression methods paper that used DNase I affinity purification to test recombinant skeletal muscle alpha-actin behavior; it is not evidence that DNASE1 has a specific native protein-binding partner.
+PMID:12849983 is an actin-expression methods paper that used DNase I affinity purification to test recombinant skeletal muscle alpha-actin behavior; it supports DNASE1 actin-monomer binding but not a specific native regulatory partner.
 
 PMID:23533145 detected DNASE1 in a pooled proteomics survey of extracellular vesicle preparations from expressed prostatic secretions in urine; the study supports vesicle detection, not a prostate-specific DNASE1 function.
 
