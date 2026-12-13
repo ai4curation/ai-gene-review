@@ -28,12 +28,16 @@ fertilization and mosquito-stage development.
 An attempted Perplexity-lite deep-research run failed because that provider is
 not configured in this checkout. The curation in this PR is therefore limited
 to the Swiss-Prot records and the cached PMID:16313615, PMID:16103357,
-PMID:20386715 and PMID:23227206 records.
+PMID:20386715 and PMID:23227206 records. Manual search found later, uncached
+work on P36 host-receptor usage and the P36/P52 complex, so the MF knowledge
+gap here is intentionally limited to the direct P. berghei activity or complex
+left unresolved by the cached local evidence.
 
 ## Curation decisions
 
 - Mark `GO:0005886` plasma membrane over-annotated because Q4Z4D1 has no
-  anchor feature or literature attribution for this topology.
+  anchor feature, no literature attribution for this topology, and no cleaved
+  C-terminal propeptide/GPI-anchor pair like the one UniProt predicts for P52.
 - Accept `GO:0009986` cell surface on the curated Swiss-Prot surface statement,
   but do not deepen it to external side of plasma membrane because the record
   lacks a GPI-anchor feature.
