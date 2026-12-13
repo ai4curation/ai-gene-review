@@ -1,0 +1,8 @@
+# dmd-3 notes (comparative with mab-3, workstream B3)
+
+- Fetch 2026-12-12: 20 GOA annotations fetched, 18 seeded (Q9XWN9). No IBA rows at all and no protein-binding rows — the mirror image of mab-3 (5 IBA, 2 IPI protein binding).
+- Sign: bifunctional/context-dependent, directness unresolved both ways. Promotes eff-1 [PMID:18550714, "the transcriptional activation of eff-1 by DMD-3 and MAB-3 may not be direct"] and eat-4 scaling [PMID:28065609, "may be directly or indirectly controlled by DMD-3"]; represses ast-1 activity in ray neurons [PMID:22069471] and negatively regulates nhr-25 [PMID:21408209]. UniProt "Transcriptional activator" therefore overstates; core MF is unsigned GO:0000981 (NEW, IC), and GO:0045944 acts_upstream rows are KEEP_AS_NON_CORE. No activator/repressor MF term proposed.
+- IBA / PAINT: no node to audit for dmd-3. mab-3's node PTN000960547 (PTHR12322) transfers only unsigned terms and is partly self-seeded; it does not reach dmd-3. Whether that is clade structure (SF110 vs mab-3 SF125; vertebrate DMRT1 SF70) or a PAINT loss on the dmd-3 branch cannot be told without the tree: `.cache/panther_release/PANTHER19.0.sqlite` absent, `just phylo` fails. Priority follow-up.
+- Location: nucleus is IEA-only; perikaryon (EXP+IEA) and neuronal cell body (IDA) rest on a DMD-3::YFP fusion that "lacks a nuclear localization signal, consequently the fusion protein fills the entire neuron" [PMID:22069471] — MARK_AS_OVER_ANNOTATED. No cytoplasm row; cytoplasm policy does not arise, nucleus is sole core location.
+- WormBase "homologous to vertebrate dmrt-1" should not be read as 1:1 orthology (subfamilies above); description also omits ray/PHC neuronal roles.
+- Isoform b (Q9XWN9-2) replaces residues 1-111; no isoform-specific evidence.

@@ -1,0 +1,10 @@
+# mab-3 notes (comparative with dmd-3, workstream B3)
+
+- Fetch 2026-12-12: 22 GOA annotations fetched, 21 seeded (O18214). Cross-check: UniProt DR GO lines list the same core terms; GOA additionally carries IEA/IPI rows not in the DR list.
+- Sign: direct repressor. vit-2 promoter binding + site required to prevent male transcription [PMID:9927589, "MAB-3 is a direct repressor of vitellogenin transcription"]; ref-1 repression in V-ray precursors [PMID:15935777]. The only positive-regulation row (GO:0045944, IGI, acts_upstream_of_or_within) is indirect eff-1 promotion: candidate-site mutation had no effect, "the transcriptional activation of eff-1 by DMD-3 and MAB-3 may not be direct" [PMID:18550714]. Kept KEEP_AS_NON_CORE, not a sign inversion.
+- IBA / PAINT node PTN000960547 (all 5 IBA rows, PTHR12322): GO:0000978, GO:0006357 and GO:0007548 are self-seeded (WB:WBGene00003100 = mab-3); GO:0007548 also seeds other worm DM genes WB:WBGene00007929/WB:WBGene00017326; GO:0005634 seeds are vertebrate only. PAINT transferred only unsigned terms (GO:0000981, GO:0006357) — no activator term, so no REGULATORY_SIGN_INVERSION of the tra-1 type. Unsigned rows are TOO_GENERAL next to NEW GO:0001227 / GO:0000122.
+- Paralog comparison: dmd-3 (Q9XWN9, PTHR12322:SF110) receives NO IBA rows, while mab-3 (PTHR12322:SF125) receives 5. Either dmd-3 sits outside PTN000960547's clade or a PAINT loss prunes it. `.cache/panther_release/PANTHER19.0.sqlite` was absent in this shared checkout, so `just phylo worm mab-3` failed with FileNotFoundError and tree placement/seeds-bracketing could not be inspected; no IBA row was REMOVE/MODIFY, so no tree quote was required. Re-run phylo for both genes once the release is fetched.
+- Protein binding: both IPI rows are POP-1 (Q10666); REMOVE per policy.
+- Cytoplasm: no cytoplasm row; nucleus is the only core location.
+- Isoform b (O18214-3) lacks residues 1-133 (first DM domain); no isoform-specific evidence.
+- WormBase description accurate on ref-1/yolk/TRA-1A but omits tail-tip redundancy with dmd-3.
