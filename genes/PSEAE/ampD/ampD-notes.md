@@ -68,3 +68,13 @@ ampD IBA row), because ampD is the gene for which the propagation is directly wr
 and ampDh3 cross-reference it. The ampD PseudoCAP cell-wall row gets a `resource: PSEUDOCAP`
 WRONG_TERM defect. Both PROBABLE: the 1998 full text was not read and the tree topology
 under the node was not inspected.
+
+## 2026-12-12 family review
+
+The PANTHER 19.0 tree was read. PTN002019137 has two children. PTN002825391 is the
+AmpD clade (8 leaves, SF4). PTN001252283 is the other child (10 leaves) and holds
+AmpDh2, AmpDh3 and E. coli AmiD. The PTHR30417 family review moves the GO:0009276
+IBD to PTN001252283. G3XCW9 is cytoplasmic AmpD, not a periplasmic seed. In this
+protein's own numbering the zinc site is His36, Glu118, His157, Lys165, Asp167
+(+2 then +3 from E. coli AmpD). The PseudoCAP cell-wall row stays PROBABLE because
+PMID:9835532 is still abstract-only.
