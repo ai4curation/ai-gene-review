@@ -28,7 +28,10 @@ papers, and the local PTHR22595 files.
   chitin, stronger activity on the longer 4-MU-(GlcNAc)3 reporter than on
   4-MU-(GlcNAc)2, and competition by chitopentaose but not cellopentaose. The
   E158A, H169A and E177A GH19 mutants impaired activity, including the unusual
-  H169-to-glutamate substitution (PMID:39879244).
+  H169-to-glutamate substitution. In the in vivo complementation series,
+  H169/E177 catalytic substitutions failed to rescue daughter cyst formation,
+  while a rice chitinase OsChi GH19 domain rescued daughter cyst formation and
+  spontaneous cyst rupture (PMID:39879244).
 - The GO:0008843 endochitinase activity row from UniProt EC is therefore the
   best available GO activity for the assayed bond preference.
 - The broader InterPro2GO GO:0004568 chitinase activity row is true and
@@ -65,6 +68,8 @@ papers, and the local PTHR22595 files.
 - CLP1 is therefore not a missed Toxoplasma export of an existing
   apicomplexan IBD node; any future PAINT propagation requires T. gondii leaf
   coverage plus a coccidian GH19 branch decision.
-- GO lacks a precise cellular-component term for the Toxoplasma bradyzoite cyst
-  wall and an activity/process term for the endogenous glycan remodeling
-  reaction CLP1 catalyzes there.
+- GO:0020003 symbiont-containing vacuole is the existing cellular-component
+  parent that covers the Toxoplasma bradyzoite cyst wall, and GO:0006517
+  protein deglycosylation is the existing biological-process term that best
+  fits CLP1's glycoprotein trimming until the native cyst-wall substrate is
+  identified.
