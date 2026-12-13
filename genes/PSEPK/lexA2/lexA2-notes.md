@@ -36,3 +36,7 @@ No new GO assertion is needed for these edges. The existing distinction between
 SOS participation, regulation of damage-tolerance machinery and inferred
 LexA-family autocleavage remains appropriate. The earlier notes claiming no
 KT2440 cleavage assay exists remain superseded by the qualified November audit.
+
+## 2026-12-13 — PR #8464 binding-evidence follow-up
+
+Both direct relationships now include an additional evidence item citing the exact binding quotation in the declared primary-regulon source analysis. Rechecked the 2004 publisher/author manuscript and the 2007 publisher Results/Figure 2. The former establishes sequence-dependent LexA2 binding to its promoter; the latter explicitly reports specific PP_3901 binding by both LexA proteins. The existing PMID evidence supplies functional regulation. Existing abstract-only publication caches and provider research remain unchanged. Directness is retained on primary binding plus functional evidence, rather than inferred from the abstract's regulation statement alone.

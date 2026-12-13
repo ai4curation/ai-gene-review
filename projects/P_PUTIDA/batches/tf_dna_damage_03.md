@@ -10,7 +10,7 @@ and validated, with its two direct promoter relationships added to the TF pilot.
 
 Ada's 13 original GOA annotation payloads are preserved. The redundant NEW
 alkylation-repair row is withdrawn; the DNA-repair refinement already supplies it.
-DNA dealkylation is explicitly inferred from the repair reaction. Positive
+The separate NEW DNA-dealkylation assertion was withdrawn during review because it repeats the same repair event. Positive
 transcriptional regulation is supported by the ada mutant phenotype. No extra
 activator molecular-function term is manufactured from promoter dependence alone.
 The existing LexA2 review is unchanged.
@@ -37,8 +37,7 @@ LexA2 and the previously completed source audit are recorded in its notes.
 
 Both `just validate PSEPK ada` and `just validate PSEPK lexA2` pass, including
 LinkML sidecar structure, identity, declared references and supporting quotations.
-The explicit quote gate verifies all 23 quotations across the changed review and
-two sidecars. All four history records validate. A read-only annotation-reviewer
+The scoped quote gate verifies 26 quotations in the changed review and both sidecars, including the added primary binding excerpts. All eight history records validate. A read-only annotation-reviewer
 consultation found no further material biological corrections.
 
 All 13 original Ada annotation payloads, the LexA2 review, existing UniProt/GOA,
@@ -51,11 +50,14 @@ seven output hashes verify. Its review-file inventory incorporates changes alrea
 on main; candidate counts are unchanged. Allocated campaign storage measured
 26.66 GiB (28.62 GB), counting the shared Git store once.
 
-The required `just validate-all` run passed schema validation for all 14,063 gene
-reviews. Its remaining corpus-wide stages were still running when this report
-was prepared; the PR records the final outcome separately. Scoped checks above
-are complete.
+The required `just validate-all` run completed: all 14,063 reviews passed schema and best-practice validation (zero errors), term validation reported advisory label issues, and all 54 pathway files with PMID references passed. The aggregate run nevertheless exited 1 because reference validation crashed on unchanged ANOGA/TRIO with a runtime `ReferenceValidationConfig.signed_excerpts_dir` AttributeError. This is not a full-corpus pass. The changed records pass scoped reference/quote validation; GitHub Build and test also passed on the initial PR head. Generated local ontology-cache differences were retained separately and excluded from the biology PR.
 
 The calibration now has ten validated full-review cases of twenty scoped cases,
 with 25 relationships across the three batches. This is not the whole-proteome
 completion fraction: the provisional census contains 422 main TF candidates.
+
+## PR review follow-up
+
+Removed the overlapping authored DNA-dealkylation assertion without claiming an ancestry relationship that current GO does not contain. Added the specific S-methyltransferase refinement and a proposed N-terminal substrate-specific MF, made supporting entities explicit, and added targeted questions/experiments. Methylation remains core repair chemistry. Both LexA2 edges now cite locally checkable primary binding excerpts alongside their functional-regulation evidence; the protected publication caches remain unchanged.
+
+The LinkML evidence class now permits a local primary excerpt only with its primary PMID/DOI and source URL. Both references must be declared; all quotations must match. The 48 regulatory-evidence tests pass, including standalone snippet constraints, missing provenance, undeclared primary references and unmatched excerpts. No JSON Schema was authored.
