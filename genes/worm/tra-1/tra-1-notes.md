@@ -143,3 +143,35 @@ The negative-regulation IBA at the same node is self-seeded by tra-1
 to state tree placement alone does not separate tra-1 from activator seeds,
 verdict rests on direct repression evidence. Re-validated: valid, no
 warnings.
+
+## PR #8337 claude-review fixes, 2026-12-12 (local only, not pushed)
+
+Addressed REQUEST_CHANGES findings 1-4 and suggestions 5-9 in
+tra-1-ai-review.yaml: removed all YAML anchors/shared supported_by objects
+(deep-copied; grep finds no &id/*id); GO:0043525 now cites ceh-30/CEM
+evidence from PMID:18056429 plus a full_text_request FIND_SUPPORT for
+abstract-only PMID:10458607; GO:0000122 cites its own self-seed phylo
+summary; GO:0019099 cites PMID:10862749 fog-3 quotes. GO:0045944 REMOVE
+now engages UniProt's by-similarity "activates fog-3" (ECO:0000250)
+statements, rebutted with PMID:24682813 direct fog-3 repression, with a
+WRONG_STATEMENT source_defect against UNIPROT (CHECK) on the
+tra-1-uniprot.txt reference. Added verbatim supported_by to
+KEEP_AS_NON_CORE rows GO:0007283, GO:0008406 x3, GO:0008270, GO:0005737 x2.
+Ran `just mod-description-deep-research worm tra-1`: wrote
+tra-1-deep-research-wormbase.md (WB:WBGene00006604); reference_review
+HIGH/VERIFIED, no WormBase source_defects (its "positively regulates" is
+genetic, not transcriptional activation). Provider deep research was
+attempted (`just deep-research worm tra-1 --provider perplexity`) and
+FAILED before any provider call: "Template error: Template file not
+found: templates/gene_research_go_focused.md" in this sparse checkout;
+no provider deep-research file exists and none was hand-written.
+Suggestions: isoform P34708-1 on GO:0043565 and NEW GO:0001227;
+GO:0000977 TOO_GENERAL -> KEEP_AS_NON_CORE per 2026-11-14 maintainer
+ruling (tallies now 17 ACCEPT, 9 KEEP_AS_NON_CORE, 3 TOO_GENERAL,
+3 REMOVE, 1 NEW); GO:0000122 added to both core_functions
+directly_involved_in; proteolytic processing of TRA-1 to the ~90 kDa
+feminizing form added to description (PMID:24682813, WormBase);
+ceh-30 PMID 18056428 (UniProt) vs 18056429 (GOA) cross-check noted.
+Validation: `just validate worm tra-1` valid, no warnings;
+`just validate-quotes genes/worm/tra-1/tra-1-ai-review.yaml`: 61 quotes
+verified, 0 not found.
