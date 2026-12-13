@@ -28,3 +28,8 @@ The cytoplasm row is retained as UNDECIDED, and no activity location is asserted
 ## PR6105 provenance follow-up (2026-11-06)
 
 Removed the localization row's quotation of this review's own UNDECIDED conclusion. That conclusion belongs in the review reason; repeating it from the manual source-analysis note is not independent localization evidence. The PMID:26058574 genetic observation remains as evidence for what was measured, with the explicit limitation that it does not locate the enzyme. No annotation action or core function changed. The standard record-section backfill also identified the InterPro and NCBIfam classification quotes as `DR:InterPro` and `DR:NCBIfam`.
+
+## 2026-12-13 PTHR45953 family review
+
+The TreeGrafter sulfuric ester hydrolase row (PTN000819111) is TOO_GENERAL. The family review keeps that general activity at the LUCA root and does not assign choline-sulfatase activity from the PANTHER family. Choline-sulfatase activity stays on its own accepted row. The GO:0047753 term object remains the core-function anchor.
+
