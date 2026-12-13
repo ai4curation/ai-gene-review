@@ -54,21 +54,44 @@ rework is in progress. GO tracks the upstream ontology question separately.
 
 Keep named pathways that use a GTPase, including septation initiation signaling
 (`GO:0031028`) and its regulation. Drop `GO:0007264`, the generic Ras, Rho,
-Rac, Rab, Ran, Rap, Ral and Arf signal-transduction classes, and regulation
+Rac, Cdc42, Rab, Ran, Rap, Ral and Arf signal-transduction classes, and regulation
 of those family-level classes from the process claims retained in a review.
+Apply the same rule to family-level rows on Rheb or Rag proteins. The
+[inventoried terms](SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION/target_terms.tsv)
+include no separate Rheb or Rag class. Retain TOR signaling where the gene's
+evidence supports it.
 
 Use each gene's evidence to annotate the specific downstream process directly.
 For a GEF or GAP, keep the molecular activity, identify its GTPase with
 `has_input`, and connect the activity to the supported process with `part_of`.
-Determine the sign of a GAP's effect from what loss of the GAP does to that
-process. When the paper does not identify the process, record the unresolved
-mapping as `UNDECIDED` and preserve the evidence for the switch interaction.
+Assign the sign for each substrate and downstream process in the assayed context.
+If loss of the GAP decreases the process, the GAP **positively regulates** it.
+If loss of the GAP increases the process, the GAP **negatively regulates** it.
+A change in GTP loading alone leaves the direction of the downstream effect open.
+
+The family-level rule applies to GDIs, effectors and scaffolds too. For a GDI,
+retain the demonstrated activity and GTPase partner. Annotate recycling or a
+particular transport step when the evidence places the GDI in it. A signed
+regulation term requires evidence of the direction of the effect on that step.
+For an effector, record the activity it executes and the process it serves.
+For a scaffold, record the partners it brings together and the process that
+assembly supports. Binding alone leaves the downstream process unresolved.
+
+| Evidence for an incoming family-level BP row | Review action |
+|---|---|
+| The row's own evidence identifies a specific downstream process. | `MODIFY` and name the supported process in `proposed_replacement_terms`. |
+| The source supports a role in the GTPase cycle, and the family-level pathway claim exceeds that evidence, as with the SOS1 InterPro2GO RasGEF mapping. | `MARK_AS_OVER_ANNOTATED`. Record what the source establishes and where the review preserves it. |
+| The term is true but imprecise, and a more specific process retained on the same gene entails it through GO `is_a` or `part_of`. | `TOO_GENERAL`. Name the entailing term. A downstream effect by itself does not establish entailment. |
+| The paper establishes a switch interaction but leaves the downstream process unresolved. | `UNDECIDED`. Keep the original row, its evidence and the unresolved question for follow-up. |
+
+Reserve `REMOVE` for an independently supported judgment that the annotation
+is incorrect. The local policy alone does not justify that action.
 
 | Fission yeast regulator | Molecular activity and input | Downstream process supported by PomBase |
 |---|---|---|
 | Scd1 | GEF acting on Cdc42 | Establishment of cell polarity (`GO:0030010`). PomBase records both the activity extension and a direct process annotation. |
 | Gap1 | GAP acting on Ras1 | Positive regulation of mating projection assembly (`GO:1902917`). The negative Ras-signaling row in the inventory is a GO_Central IBA. |
-| Rga4 | GAP acting on Cdc42 or Rho2 | Positive regulation of establishment of bipolar cell polarity (`GO:0061173`) for Cdc42, and negative regulation of the cell integrity MAPK cascade (`GO:1903138`) for Rho2. |
+| Rga4 | GAP acting on Cdc42 or Rho2 | The Cdc42 link to positive regulation of establishment of bipolar cell polarity (`GO:0061173`) is inferred from the Cdc42 study and PomBase's separate IMP row ([PMID:18328707](https://pubmed.ncbi.nlm.nih.gov/18328707/)). The GAP activity extension explicitly pairs Rho2 with negative regulation of the cell integrity MAPK cascade (`GO:1903138`). |
 
 The [PomBase case table](SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION/group_practice_pombase_case_study_terms.tsv)
 lists the evidence codes, activity extensions, assigning groups and publications for these examples.
@@ -151,7 +174,7 @@ lost if the row vanished:
 | Ran | likely replace with nucleocytoplasmic transport terms | ask which cargo transport step the exchange factor enables | ask whether negative regulation of transport is real or whether only the cycle MF is captured | capture nuclear import/export activity or adapter/scaffold role |
 | Rab/ARF | vesicle-mediated or organelle-specific trafficking | a GEF catalyzes nucleotide exchange in the trafficking route it activates | a GAP may terminate a Rab/ARF switch without being a negative regulator of the whole traffic route | keep effector/adaptor terms only when binding recruits or tethers cargo/coat machinery |
 | Rho/Rac/Cdc42 | actin cytoskeleton organization or named polarity/morphogenesis process | positive regulation of the downstream actin or polarity process may fit | GAP/GDI rows need the strongest scrutiny because "turns the GTPase off" can either terminate one process or prime recycling for another | use actin nucleation, kinase cascade, or scaffold process terms when the effector executes them |
-| Ras/Ral/Rap/Rheb/Rag | named kinase/TOR/integrin cascades where known | RS-2 suggests the GEF belongs in the pathway it activates | TSC2/RALGAPA1 is the key open pattern for GAPs | many rows may be ordinary downstream kinase or scaffold activities rather than a GTPase pathway |
+| Ras/Ral/Rap/Rheb/Rag | named kinase/TOR/integrin cascades where known | RS-2 suggests the GEF belongs in the pathway it activates | apply the downstream-process and sign rules separately to TSC2 and RALGAPA1 | many rows may be ordinary downstream kinase or scaffold activities rather than a GTPase pathway |
 | Septation initiation signaling | spindle pole body/septation initiation network process | check Schizosaccharomyces-specific switch terms | check whether GAP rows carry process information beyond SIN regulation | likely model as the mitotic exit/septation network rather than a GTPase family pathway |
 
 ### Local Existing-Annotation Review
@@ -254,6 +277,8 @@ three A/B/C policy choices.
 
 ## Questions For Upstream Implementation
 
+- If GO obsoletes the family-level parent, where should septation initiation
+  signaling and its regulation attach in the ontology?
 - Which transport steps can be assigned to individual Rab/Arf GAPs from
   evidence identifying the cargo, route or membrane compartment?
 - Can the family-level process terms be replaced by a small number of
