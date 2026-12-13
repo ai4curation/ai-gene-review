@@ -10,6 +10,7 @@ notes against the fetched GOA, UniProt and publication cache.
   while still leaving the exact human axonemal dynein assembly unclear.
 - The Reactome `R-HSA-177479` rows describe axonal transport of NGF:Trk vesicles by cytoplasmic
   dynein, not an axonemal DNAL4 event, so the inherited motor-activity, plasma-membrane and
-  axonal-transport process annotations are treated as wrong-pathway projections.
+  axonal-transport process annotations are treated as pathway-context overreach pending a Reactome
+  participant check.
 - Bare `GO:0005515` interaction rows were removed under the repository protein-binding policy; the
   HuRI DNAL4 self-interaction was retained only as contextual identical-protein binding.

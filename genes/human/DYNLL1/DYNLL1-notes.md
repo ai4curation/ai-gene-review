@@ -13,7 +13,8 @@ notes against the fetched GOA, UniProt, PANTHER phylogeny and publication cache.
   contextual AMBRA1/dynein cytoskeletal interaction; and Jung et al. support the contextual
   IkappaBalpha phosphorylation row.
 - The `GO:0035721` and `GO:0044458` IBA rows both come from a single mouse Dynll1 ciliary seed placed
-  thirteen steps below the Deuterostomia IBD. They were marked over-annotated pending narrower PAINT
-  placement rather than used as DYNLL1 core functions.
+  thirteen steps below the Deuterostomia IBD. Because that seed is a near-identical mouse ortholog
+  across later duplications of DYNLL1, the human rows were kept as non-core while the family review
+  records that the Deuterostomia IBD itself may still be too broad.
 - PMID:18084006 could not be fetched during this pass, so DYNLL1 mitochondrion rows that depend on
   the apoptosis-translocation paper were left `UNDECIDED`.
