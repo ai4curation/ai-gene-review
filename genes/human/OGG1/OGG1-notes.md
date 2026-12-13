@@ -25,7 +25,17 @@ binding [PMID:27251462].
 
 Reactome covers canonical nucleoplasmic base-excision repair of 8-oxoG and
 FapyG by OGG1 and a more tentative mitochondrial-translocation branch for the
-OGG1beta isoform. The OGG1beta events support mitochondrion but not
-mitochondrial matrix or cytosol as resident compartments, and Reactome itself
-states that whether OGG1beta participates in mitochondrial 8-oxoG repair is
-uncertain.
+OGG1beta isoform. The OGG1beta events support mitochondrion, and the
+N-terminal mitochondrial targeting sequence makes the mitochondrial matrix a
+plausible destination, but they do not establish cytosol as a resident
+compartment. Reactome itself states that whether OGG1beta participates in
+mitochondrial 8-oxoG repair is uncertain.
+
+The promoter-signaling branch is real but contextual. Ba et al. showed that
+TNF-alpha-induced oxidative stress recruits OGG1 to promoter 8-oxoG and that
+promoter-associated OGG1 facilitates recruitment of NF-kappaB/RelA, Sp1, TFIID
+and phosphorylated RNA polymerase II to drive rapid inflammatory gene expression
+[PMID:24489103]. Visnes et al. showed that the active-site inhibitor TH5487
+blocks OGG1-DNA interactions at guanine-rich proinflammatory promoters and
+reduces NF-kappaB occupancy and proinflammatory gene expression
+[PMID:30442810].
