@@ -6,3 +6,4 @@
 - `PMID:12177062` is abstract-only but directly states that CBLB uses a CIN85/endophilin route to down-regulate multiple receptor tyrosine kinases and that blocking CIN85-CBLB binding impairs CBLB-mediated EGFR internalization. I used it only for those abstract-supported receptor-internalization claims.
 - `GO:0050821` protein stabilization is left `UNDECIDED`: the LAG3 abstract describes stabilization of a cytoplasmic-tail conformation rather than protein abundance, while the IFT20 paper makes IFT20 the stabilizer of CBL proteins.
 - `GO:0006607` NLS-bearing protein import into nucleus is treated as over-annotated. The old sequence paper supports an NLS motif and zinc finger, not a role for CBLB in importing NLS-bearing cargo.
+- Human Protein Atlas CBLB subcellular page checked on 2026-12-13: its summary reports "Mainly localized to the cytosol. In addition localized to the nucleoplasm.", supporting the direct HPA cytosol row.
