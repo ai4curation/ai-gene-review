@@ -69,7 +69,8 @@ papers, and the local PTHR22595 files.
   apicomplexan IBD node; any future PAINT propagation requires T. gondii leaf
   coverage plus a coccidian GH19 branch decision.
 - GO:0020003 symbiont-containing vacuole is the existing cellular-component
-  parent that covers the Toxoplasma bradyzoite cyst wall, and GO:0006517
-  protein deglycosylation is the existing biological-process term that best
-  fits CLP1's glycoprotein trimming until the native cyst-wall substrate is
+  parent that covers the Toxoplasma bradyzoite cyst wall, GO still lacks a
+  precise Toxoplasma tissue cyst wall child, and GO:0006517 protein
+  deglycosylation is the existing biological-process term that best fits
+  CLP1's glycoprotein trimming until the native cyst-wall substrate is
   identified.
