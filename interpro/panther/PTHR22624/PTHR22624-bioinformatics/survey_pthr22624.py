@@ -46,13 +46,35 @@ ANCHOR_SITES = {
 }
 
 
+def parse_sv_from_uniprot_txt(acc: str) -> int | None:
+    """Parse ``DT ..., sequence version N.`` from cached or gene-dir UniProt flatfiles."""
+    candidates = [TXT_CACHE / f"{acc}.txt"]
+    genes_dir = REPO_ROOT / "genes"
+    if genes_dir.exists():
+        candidates.extend(genes_dir.glob("*/*/*-uniprot.txt"))
+    for txt_path in candidates:
+        if not txt_path.exists():
+            continue
+        text = txt_path.read_text(encoding="utf-8", errors="replace")
+        if txt_path.parent != TXT_CACHE and not re.search(rf"^AC\s+.*\b{re.escape(acc)};", text, re.M):
+            continue
+        m = re.search(r"^DT\s+.*,\s+sequence version\s+(\d+)\.", text, re.M)
+        if m:
+            return int(m.group(1))
+    return None
+
+
 def load_seq_and_sv(acc: str) -> tuple[str, int]:
     """Load sequence and UniProt sequence version from local gene or cache files."""
     seq_file = SEQ_CACHE / f"{acc}.seq"
     sv_file = SEQ_CACHE / f"{acc}.sv"
     if seq_file.exists():
         seq = seq_file.read_text().strip()
-        sv = int(sv_file.read_text().strip()) if sv_file.exists() else 1
+        if sv_file.exists():
+            sv = int(sv_file.read_text().strip())
+        else:
+            parsed_sv = parse_sv_from_uniprot_txt(acc)
+            sv = parsed_sv if parsed_sv is not None else 1
         return seq, sv
     raise FileNotFoundError(f"Missing cached sequence for {acc} in {SEQ_CACHE}")
 
@@ -95,12 +117,20 @@ def map_non_tree_sites(anchor_seq: str, target_seq: str) -> dict[str, tuple[int,
 
 
 def find_c_term_lir(seq: str) -> str:
-    """Locate canonical C-terminal LIR motif ([WFY]xx[LIV]) in last 25 aa."""
+    """Locate putative C-terminal LIR motif ([WFY]xx[LIV]) in last 25 aa.
+
+    Note: The 4-residue degenerate ``[WFY]xx[LIV]`` pattern in a 25-aa window is a
+    candidate-motif heuristic rather than proof of functional LIR binding on its own.
+    When no match occurs in the extreme C-terminal 25 aa, a targeted 80-aa fallback
+    recovers experimentally validated internal C-tail cLIR motifs such as S. cerevisiae
+    Atg4 ``424-YVDI-427`` (PMID:28287329; PMID:28330855).
+    """
     tail_start = max(1, len(seq) - 24)
     tail = seq[tail_start - 1 :]
     matches = list(re.finditer(r"[WFY][A-Z]{2}[LIV]", tail))
     if not matches:
-        # Yeast P53867 carries internal C-tail LIR 424-YVDI-427 within last 80 aa
+        # Targeted 80-aa fallback for experimentally validated internal C-tail cLIR
+        # (yeast P53867 424-YVDI-427; PMID:28287329, PMID:28330855)
         tail80_start = max(1, len(seq) - 80)
         tail80 = seq[tail80_start - 1 :]
         m80 = list(re.finditer(r"YVDI|FEIL|FVLL|FTIL|WQLL|WDLL", tail80))
@@ -133,10 +163,6 @@ def main() -> None:
 
     an_by_acc: dict[str, str] = {}
     lid_by_an: dict[str, str] = {}
-    sf_by_an: dict[str, str] = {}
-    conn_rows = rel._conn.execute(
-        "SELECT an, ptn, subfamily FROM node WHERE family = ?", (FAMILY,)
-    ).fetchall() if hasattr(rel, "_conn") else []
 
     for an, node in tree.nodes.items():
         if node.event == "LEAF":
@@ -183,7 +209,8 @@ def main() -> None:
     ]:
         if not (SEQ_CACHE / f"{extra_acc}.seq").exists() and extra_acc in an_by_acc:
             (SEQ_CACHE / f"{extra_acc}.seq").write_text(pthr_seqs[lid_by_an[an_by_acc[extra_acc]]])
-            (SEQ_CACHE / f"{extra_acc}.sv").write_text("1")
+            parsed_sv = parse_sv_from_uniprot_txt(extra_acc)
+            (SEQ_CACHE / f"{extra_acc}.sv").write_text(str(parsed_sv if parsed_sv is not None else 1))
         entries.append(
             {
                 "id": extra_acc,
