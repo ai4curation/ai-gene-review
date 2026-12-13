@@ -20,6 +20,9 @@
   contexts.
 - No `GO:0050982` detection of mechanical stimulus or `GO:0009612` response to mechanical
   stimulus row was added. MYH10 is a downstream force-producing motor in mechanically
-  responsive actomyosin networks; the cached evidence supports microfilament motor activity,
-  actomyosin structure organization, cell-shape control, and neuron migration rather than
-  direct sensing of stretch, shear, stiffness, or membrane tension.
+  responsive actomyosin networks: mechanochemical inputs converge through Rho-family and
+  myosin light-chain regulators to bipolar NM IIB filaments, whose actin-based tension
+  maintains cell shape and powers cytokinetic or neuronal nucleokinetic movements. The cached
+  evidence supports microfilament motor activity, actomyosin structure organization, cell-shape
+  control, and neuron migration rather than direct sensing of stretch, shear, stiffness, or
+  membrane tension.
