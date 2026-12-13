@@ -33,4 +33,3 @@ factors.
 - Do not add `GO:0009897` external side of plasma membrane for P36. Unlike P52,
   the Q4Z4D1 record has no GPI-anchor feature, and the current evidence stops
   at "cell surface".
-

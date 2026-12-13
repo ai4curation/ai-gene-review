@@ -29,4 +29,3 @@ apparent parasitophorous vacuole membrane.
   mutant can still infect and traverse hepatocytes; the molecular activity is
   more specific to productive liver-stage development than to host-cell entry
   itself.
-
