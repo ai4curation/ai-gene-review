@@ -104,3 +104,7 @@ anterior presomitic mesoderm (PSM).
 - No direct subcellular-localisation data for zebrafish Ripply2 were found. Nucleus rests on the
   paralog, the family and the activity.
 - PMID:29879477 (Kinoshita et al. 2018) was read only as an abstract.
+
+## Deep research
+
+No deep-research provider file (`ripply2-deep-research-*.md`) was generated for this review: the deep-research providers were not run in this environment. These notes and the cached publications under `publications/` are the literature record. Generate a provider file with `just deep-research DANRE ripply2` where the providers are available.

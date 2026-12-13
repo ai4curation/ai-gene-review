@@ -107,3 +107,7 @@ Other roles
 - PANTHER trees (`just phylo`) and the `--terms` ontology check could not run.
 - Full texts of PMID:9007237, 9706695, 13678588, 16607654, 17849437, 25725067, 31444219,
   12021786, 18332117 are not cached (abstract only).
+
+## Deep research
+
+No deep-research provider file (`tbx6-deep-research-*.md`) was generated for this review: the deep-research providers were not run in this environment. These notes and the cached publications under `publications/` are the literature record. Generate a provider file with `just deep-research DANRE tbx6` where the providers are available.

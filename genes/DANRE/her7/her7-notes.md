@@ -117,3 +117,7 @@ accessions. This is a curation note, not a review change.
 - No GOA row on her7 captures its repressor activity or transcriptional repression, although
   PMID:22911291, PMID:22278920 and PMID:17535112 support them; added as NEW rows.
 - PMID:12050140 and PMID:22278920 are not cited by any her7 GOA row.
+
+## Deep research
+
+No deep-research provider file (`her7-deep-research-*.md`) was generated for this review: the deep-research providers were not run in this environment. These notes and the cached publications under `publications/` are the literature record. Generate a provider file with `just deep-research DANRE her7` where the providers are available.

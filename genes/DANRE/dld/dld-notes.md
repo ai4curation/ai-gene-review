@@ -160,3 +160,7 @@ validator reports no errors.
 ## 2026-12-12 independent review fixes
 
 A separate reviewer found that the cytoplasm rows broke the cytoplasm policy and that the A/P row should be MODIFY. Fixed: PMID:19056830 cytoplasm row MODIFY to GO:0031410, other cytoplasm rows TOO_GENERAL, IMP GO:0009952 row MODIFY to GO:0032525, duplicate NEW rows dropped, ligand-activity evidence led by the PMID:19056830 trans-activation quote, TOO_GENERAL reasons name their entailing terms.
+
+## Deep research
+
+No deep-research provider file (`dld-deep-research-*.md`) was generated for this review: the deep-research providers were not run in this environment. These notes and the cached publications under `publications/` are the literature record. Generate a provider file with `just deep-research DANRE dld` where the providers are available.

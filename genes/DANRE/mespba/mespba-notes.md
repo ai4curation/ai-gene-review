@@ -109,3 +109,7 @@ Molecular function
 - ZFIN genotype/morpholino identities (ZDB-GENO-160517-1/-2, ZDB-GENO-161208-3,
   ZDB-GENO-161206-2, ZDB-MRPHLNO-060113-7, ZDB-MRPHLNO-150603-3): zfin.org blocked.
 - PANTHER tree for the IBA rows (`just phylo` cannot run here).
+
+## Deep research
+
+No deep-research provider file (`mespba-deep-research-*.md`) was generated for this review: the deep-research providers were not run in this environment. These notes and the cached publications under `publications/` are the literature record. Generate a provider file with `just deep-research DANRE mespba` where the providers are available.

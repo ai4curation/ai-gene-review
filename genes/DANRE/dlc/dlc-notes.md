@@ -81,3 +81,7 @@ cytoplasmic tail with C-terminal ATEV PDZ-binding motif (UniProt FT, sequence an
 - No direct biochemical DeltaC-Notch ectodomain binding assay in zebrafish was found; Notch binding rests
   on the IBA and functional Notch activation data.
 - PANTHER tree for IBA rows not readable here.
+
+## Deep research
+
+No deep-research provider file (`dlc-deep-research-*.md`) was generated for this review: the deep-research providers were not run in this environment. These notes and the cached publications under `publications/` are the literature record. Generate a provider file with `just deep-research DANRE dlc` where the providers are available.
