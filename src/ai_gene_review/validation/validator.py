@@ -201,9 +201,8 @@ def validate_reference_finding_supporting_text(
             # used to soften this made an unverified quote indistinguishable from a
             # verified one, which is the only thing this check exists to tell apart.
             #
-            # full_text_unavailable remains meaningful as *metadata* about the cached
-            # record, but it no longer excuses a mismatch -- declaring that you cannot
-            # check a quote is not the same as checking it.
+            # Findings carry no full_text_request: declaring that you cannot check a
+            # quote is not the same as checking it.
             severity = ValidationSeverity.ERROR
             if is_unfetchable(message):
                 prefix = "Finding supporting text could not be checked"
