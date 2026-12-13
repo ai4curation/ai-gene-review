@@ -65,9 +65,9 @@ impairs COX subunit expression, mitochondrial function, and virulence."].
 Q25306 is a reviewed PTHR19868 RACK1-family member in the cached PANTHER member
 CSV. PTHR19868 has six root PTN000458645 IBDs, for GO:0005634 nucleus,
 GO:0005829 cytosol, GO:0005080 protein kinase C binding, GO:0043022 ribosome
-binding, GO:0072344 rescue of stalled ribosome, and GO:2001125 regulation of
-translation in response to stress. The GO:0005829 seed list includes
-UniProtKB:Q4Q7Y7, which should be checked as a possible L. major
+binding, GO:0072344 rescue of stalled cytosolic ribosome, and GO:2001125
+negative regulation of translational frameshifting. The GO:0005829 seed list
+includes UniProtKB:Q4Q7Y7, which should be checked as a possible L. major
 reference-proteome duplicate of Q25306. The seeded LEIMA GOA snapshot contains
 only InterPro-derived electronic rows and no GO-Central IBA rows for Q25306. A
 local `just paint-losses LEIMA Q25306` run reported "Q25306 is not a leaf of
