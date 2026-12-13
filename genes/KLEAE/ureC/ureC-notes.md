@@ -7,3 +7,4 @@ Deep research: `just deep-research KLEAE ureC --provider perplexity` was attempt
 - Catalytic rate enhancement and active-site residues [PMID:10913264 "uses a dinuclear nickel active site to catalyze urea hydrolysis at >10(14)-fold the spontaneous rate"].
 - Apoenzyme is preorganized [PMID:8718850 "the structure of the apoenzyme is nearly identical to that of the holoenzyme"].
 - Decisions: urease activity, nickel binding, urea catabolism, cytoplasm ACCEPT; hydrolase parents MODIFY -> GO:0009039; 3x GO:0005515 REMOVE; NEW urease complex.
+- 2026-12-13: residue check against P18314 sequence version 1. His134, His136, Lys217, His246, His272 and Asp360 are the dinickel ligands. His246 and His272 ligate structure Ni-1; His134, His136 and Asp360 ligate structure Ni-2. UniProt ligand_label is the reverse. His219, Asp221, His320 and Arg336 are retained. Claims are on the urease-activity row and cite PTHR43440.
