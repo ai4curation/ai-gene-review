@@ -63,3 +63,17 @@ The Falcon (Edison Scientific) deep-research report for LMAN1L returned **no gen
 - **(Paralog-inferred)** 2024 cryo-EM structure of full-length ERGIC-53/LMAN1 in complex with MCFD2 (tetramer, clover-like head, coiled-coil stalk) [Watanabe et al. 2024, Nat Commun, DOI:10.1038/s41467-024-46747-1] is offered only as a *structural analog* for LMAN1L; it does not contain LMAN1L data.
 - **(Database-level only, not promoted)** Falcon cites OpenTargets trait associations for LMAN1L (hypertension, alcohol drinking, osteoarthritis, hip OA, pregnancy-induced hypertension). These are aggregated GWAS/association signals, hypothesis-generating only, with no mechanistic link to LMAN1L function; NOT added as references or annotations.
 - **Net effect on review:** none. Falcon reaffirms that LMAN1L remains characterized at the transcript level only (PE 2), with all functional roles homology-inferred. No YAML changes; existing KEEP_AS_NON_CORE / MARK_AS_OVER_ANNOTATED dispositions stand.
+
+
+## Batch I IBA distance & active-site/tail-motif audit (2026-12)
+
+- Generated `LMAN1L-phylo.yaml` (`PTHR12223`, 6 IBA rows on Eukaryota speciation node `PTN000259611`) and compared `LMAN1L` (`Q9HAT1`) directly against `LMAN1` (`P49257`) and `LMAN2` (`Q12907`).
+- **Active-site and sorting-motif findings (`LMAN1L-uniprot.txt` vs `LMAN1-uniprot.txt`/`LMAN2-uniprot.txt`)**:
+  1. In the lumenal L-type lectin-like fold (`31–252`), `LMAN1L` carries non-conservative substitutions at the core `Ca2+`- and mannose-coordinating residues conserved in `LMAN1` and `LMAN2`: `Asp-121` (`LMAN1`) / `Asp-131` (`LMAN2`) -> `Gln-108` (`GLGRRGAQGMAVWY`); `DSFDN` (`152–156` in `LMAN1`) / `DTYPN` (`162–166` in `LMAN2`) -> `DSPAE` (`139–143`, `Phe-154 -> Pro-141` and `Asn-156 -> Glu-143`); and loss of the pH-sensor `His-178` (`GHIPSEQPG`). Accordingly, `PROSITE-ProRule:PRU00658` omits all `Ca(2+)` and carbohydrate `BINDING` annotations on `Q9HAT1`.
+  2. In the cytoplasmic tail (`484–526`), `LMAN1L` has a divergent 43-residue proline-rich sequence ending in `...RRQPLPASMPA`, lacking both the C-terminal `FF` COPII ER-export signal and `KKXX` COPI ER-retrieval signal of `LMAN1` (`...RSQQEAAAKKFF`).
+- **Updated dispositions**:
+  - `GO:0005537` (`D-mannose binding`, `R1` `CROSS_SF` from `LMAN2`/`Q12907`, `27%` identity): `KEEP_AS_NON_CORE` -> `MARK_AS_OVER_ANNOTATED` (`PROPAGATION_BAD`: `PSEUDO_OR_SUBACTIVITY_LOSS`, `WRONG_ORTHOLOG_OR_PARALOG`).
+  - `GO:0000139` (`Golgi membrane`, `R2` Tier 5 from yeast `EMP46`/`EMP47`, `16–18%` identity), `GO:0006888` (`endoplasmic reticulum to Golgi vesicle-mediated transport`, `R2` Tier 5 from yeast `EMP46`/`EMP47`), and `GO:0030134` (`COPII-coated ER to Golgi transport vesicle`, from mouse `Lman1` + yeast `EMP46`/`EMP47`): `KEEP_AS_NON_CORE` -> `MARK_AS_OVER_ANNOTATED` (`PROPAGATION_BAD`: `PSEUDO_OR_SUBACTIVITY_LOSS`).
+  - `GO:0005789` (`endoplasmic reticulum membrane`) and `GO:0005793`/`GO:0033116` (`ERGIC` / `ERGIC membrane`): retained cautiously as `KEEP_AS_NON_CORE` (`NO_FAILURE_NON_CORE`).
+  - `GO:0012505` (`endomembrane system`) and `GO:0016020` (`membrane`) `IEA` rows: migrated `MARK_AS_OVER_ANNOTATED` -> `TOO_GENERAL` (entailed by `GO:0005789` and `GO:0033116`).
+  - Cleared `core_functions: []` (appropriate for an experimentally uncharacterized `PE 2` paralog with zero `ACCEPT`ed core annotations).
