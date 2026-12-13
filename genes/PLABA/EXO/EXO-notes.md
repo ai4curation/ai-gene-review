@@ -21,9 +21,12 @@
   PfExo and cleaves that substrate very poorly.
 - PbExo lacks the P. falciparum LCR, lacks [4Fe-4S], cannot cleave ssDNA in the
   5'-3' direction, and cannot process blunt-end DNA.
-- PbExo does cleave RNA-DNA hybrids, but that activity is not in the current GOA
-  rows and was not added here because there is no direct in vivo evidence for
-  RNA-DNA hybrid processing as an evolved PbExo function.
+- PbExo cleaves RNA in RNA-DNA hybrids (PMID:38888125, Results, Fig. S7E/F).
+  The review proposes `GO:0004540` RNA nuclease activity by IDA. The definition
+  of `GO:0004523` requires internal cleavage yielding 5'-phosphomonoesters.
+  The assay measured product lengths and polarity. Those results leave the
+  cleavage mechanism and terminal chemistry open. The IBA row for zebrafish
+  fen1 documents a comparator in another species.
 - Direct apicoplast localization is shown for PfExo with anti-PfExo and the
   PfHU apicoplast marker. PbExo carries a similarity-based Swiss-Prot
   apicoplast assignment, so the GO:0020011 row was accepted as an IEA row rather
@@ -54,6 +57,10 @@
 - PbExo is assigned to PANTHER `PTHR42646:SF2`; QuickGO has no IBA rows for
   this P. berghei protein because the current GO IBA export omits the PLABA
   taxon.
+- PANTHER 19 treeinfo for `PTHR42646` identifies the P. falciparum reference
+  leaf `PTN008447238` (O96139, PF3D7_0203900). PbExo has a sequence-family
+  assignment and no reference leaf in this tree. The PfExo leaf is a starting
+  point for evaluating ancestral nodes.
 - Candidate PAINT request after the direct annotations are in place: review
   PTHR42646/SF2 for 5'-3' exonuclease and 5'-flap endonuclease propagation into
   the Plasmodium/apicomplexan lineage, while avoiding a family-wide assertion of
