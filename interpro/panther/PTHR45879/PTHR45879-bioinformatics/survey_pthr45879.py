@@ -22,7 +22,7 @@ import json
 import re
 import sqlite3
 import zlib
-from collections import Counter, defaultdict
+from collections import Counter
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[4]
