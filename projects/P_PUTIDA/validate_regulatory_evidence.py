@@ -64,6 +64,9 @@ def check_record(data, review, metadata, validator):
         for evidence in assertion['evidence']:
             if evidence['reference_id'] not in reference_ids:
                 raise ValueError(f'Undeclared gene-review reference: {evidence["reference_id"]}')
+            primary = evidence.get('primary_reference_id')
+            if primary is not None and primary not in reference_ids:
+                raise ValueError(f'Undeclared primary reference: {primary}')
     check_quotes(data)
     return ids
 

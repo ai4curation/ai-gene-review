@@ -20,3 +20,7 @@ UniProt record.
 - GO:0036094 small molecule binding: MODIFY to ATP binding + carboxylic acid binding (no GO term for 2-oxoglutarate binding exists; possible ontology request).
 - GO:0042304: MODIFY to GO:0045717 negative regulation of fatty acid biosynthetic process (ACC inhibition, in vitro).
 - Homotrimer (GO:0042802): KEEP_AS_NON_CORE.
+
+## 2026-12-10
+
+Reconciled the ACC annotation rationale with the retained ACC-regulatory core function: this is an additional target of carbon/nitrogen signal integration. The specific negative-regulation replacement and primary support are unchanged; no new annotation is proposed.

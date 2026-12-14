@@ -43,3 +43,8 @@ carried in with the internalising receptor and are kept as non-core.
   interactome hits (CXCL9, MS4A13, OLFM4, NINJ2) removed.
 - Ovarian, immune and cell-type-specific proliferation rows, and the DNA-replication and
   mitotic-division readouts, were kept as non-core.
+
+
+## 2026-12-10 LIGANDS_IN_SIGNALING batch 7
+
+Applied decision 4 of the LIGANDS_IN_SIGNALING project. The EGFR/ERBB4 binding rows are MODIFYed to GO:0048018 receptor ligand activity. The IBA row gets supporting_entities and a propagation_review (term scoping problem on PTN000077690; the source supports transfer). The two receptor-partner protein-binding rows now point to GO:0048018. Core 1 changes to GO:0008083 growth factor activity. Core 2 (GO:0030297) is unchanged.
