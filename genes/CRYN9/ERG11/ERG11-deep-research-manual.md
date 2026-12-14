@@ -14,6 +14,11 @@ the enzyme class. They do not establish which substrate predominates in H99.
 
 **Sequence check.** J9VHT4 and Q09GQ2 are identical at 546 of 547 positions
 in an end-to-end comparison. Both canonical UniProt sequences had length 547.
+The sole difference is at one-based position 99, isoleucine in H99 J9VHT4
+and valine in Q09GQ2. This comparison uses the canonical proteins. Warrilow
+et al. modified the termini of the recombinant enzyme used in their assay.
+[J9VHT4 sequence](https://rest.uniprot.org/uniprotkb/J9VHT4.fasta) · [Q09GQ2 sequence](https://rest.uniprot.org/uniprotkb/Q09GQ2.fasta)
+
 The count is the number of equal characters at corresponding positions in
 the two unmodified amino-acid strings. SHA-256 of the uppercase sequence
 without FASTA header, whitespace or terminal newline:
