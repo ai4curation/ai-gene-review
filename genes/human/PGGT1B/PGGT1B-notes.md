@@ -58,8 +58,15 @@
   Several of these papers are large-scale interactome/proteomics screens (Cell Rep 2014 chromatin AP-MS;
   Nat Struct Mol Biol 2019 GGTase3; Nature 2020 HuRI binary interactome; Cell 2021 BioPlex; Nature 2025
   multimodal cell maps) — the FNTA edge is the retained annotation. These are non-core "protein binding":
-  the partner is informative (structural heterodimer), but GO:0005515 itself is uninformative and should be
-  MARK_AS_OVER_ANNOTATED per policy (never REMOVE an IPI).
+  the partner is informative (structural heterodimer), but GO:0005515 itself is uninformative.
+  **2026-12-06 correction:** these five rows were previously marked MARK_AS_OVER_ANNOTATED on the reasoning
+  that an IPI should never be removed. That is wrong for this term: the project's protein-binding policy
+  (`src/ai_gene_review/validation/protein_binding_policy.py`) excludes MARK_AS_OVER_ANNOTATED for
+  GO:0005515 by name, because the problem is lack of functional information rather than a claim exceeding
+  the evidence. All five are now REMOVE, with each `reason` stating explicitly that removal does not mean
+  the FNTA interaction is false and that no more specific MF term is supported by the cited screen (so
+  MODIFY is unavailable). `just validate` previously emitted five `protein_binding_policy` warnings here
+  and now emits none.
 - PMID:31209342 (Kuchay et al., GGTase3) is background on the prenylation code; it does NOT report a
   functional PGGT1B assay (it describes a distinct enzyme, GGTase3 = PTAR1:RabGGTB). The FNTA edge is
   IntAct-curated from it.
