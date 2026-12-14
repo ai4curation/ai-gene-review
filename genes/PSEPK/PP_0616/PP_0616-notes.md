@@ -9,4 +9,16 @@
 
 ## Localization reassessment
 
-The plasma membrane row is now UNDECIDED. The KT2440 UniProt record identifies a LivG-like ATPase and provides no localization measurement or evidence of membrane attachment. The core function describes ATP coupling.
+The previous assessment left the plasma membrane row UNDECIDED. The KT2440 UniProt record identifies a LivG-like ATPase and provides no localization measurement or evidence of membrane attachment. The core function describes ATP coupling.
+
+## 2026-12-14 ortholog evidence
+
+KT2440 PP_0616 and Pseudomonas aeruginosa PAO1 BraF (P21629) share 109 identical residues across 242 aligned residue pairs. Counts come from a global alignment of the full-length UniProt sequences with Biopython PairwiseAligner, BLOSUM62, gap opening −10 and gap extension −0.5. The pairs exclude gaps. [Reviewed BraF annotation](../../PSEAE/braF/braF-ai-review.yaml)
+
+Hoshino and colleagues reconstituted transport with the five P. aeruginosa Bra components. The complex transported leucine, alanine and threonine, and leucine uptake required internal ATP. The KT2440 five-gene locus supports transfer of the subunit roles. Its individual substrate affinities have not been measured. [Reconstitution study](https://pubmed.ncbi.nlm.nih.gov/1400443/)
+
+PAO BraF was recovered in a membrane fraction after heterologous expression. The PAO BraDEFG proteins formed a complex in the E. coli membrane. The KT2440 localization is inferred for a peripheral ATPase associated with the inner-membrane permeases. [Membrane fraction study](https://pubmed.ncbi.nlm.nih.gov/2120183/)
+
+PTHR45772 describes an ATPase component of an ABC transporter for natural amino acids. The motor family supports ATP coupling, while the substrate-binding protein helps determine ligand range. The transporter could accept substrates beyond branched-chain amino acids.
+
+The new BraF evidence supports ACCEPT for plasma membrane and places ATP hydrolysis at the membrane-associated complex.

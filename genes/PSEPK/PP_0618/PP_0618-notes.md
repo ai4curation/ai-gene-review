@@ -6,3 +6,11 @@
 - Deep-research generation was unavailable in this runtime: the installed provider list exposed only `claude_code`, and that path failed because `agentapi` was not on `PATH`. No provider research file was edited or created.
 - PP_0618 is curated as the LivH-like inner-membrane permease of the PP_0615-PP_0619 predicted branched-chain amino acid ABC importer. InterPro `IPR052157`, PANTHER `PTHR11795`, and seven predicted transmembrane helices support a BCAA permease subunit role.
 - GOA stopped at generic transmembrane transporter/activity rows; the LivH-family evidence supports new branched-chain amino acid transport annotations for this permease.
+
+## 2026-12-14 ortholog evidence
+
+KT2440 PP_0618 and Pseudomonas aeruginosa PAO1 BraD (P21627) share 94 identical residues across 283 aligned residue pairs. Counts come from a global alignment of the full-length UniProt sequences with Biopython PairwiseAligner, BLOSUM62, gap opening −10 and gap extension −0.5. The pairs exclude gaps. [Reviewed BraD annotation](../../PSEAE/braD/braD-ai-review.yaml)
+
+Hoshino and colleagues reconstituted transport with the five P. aeruginosa Bra components. The complex transported leucine, alanine and threonine, and leucine uptake required internal ATP. The KT2440 five-gene locus supports transfer of the subunit roles. Its individual substrate affinities have not been measured. [Reconstitution study](https://pubmed.ncbi.nlm.nih.gov/1400443/)
+
+The complete reviewed E. coli location record is stored verbatim in [the gene evidence folder](homologs/P0AEX7-uniprot.txt). The file can be retrieved byte-for-byte from [UniSave entry version 132](https://rest.uniprot.org/unisave/P0AEX7?format=txt&versions=132).
