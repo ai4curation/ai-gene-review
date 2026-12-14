@@ -91,18 +91,15 @@ MAPK1's primary conserved function.
 Both GO:0005925 focal-adhesion rows are KEEP_AS_NON_CORE. The IEA location is
 transferred from mouse Mapk1 (P63085). The TAS cites a review whose cached
 abstract describes ERK signaling across compartments [PMID:19565474
-"targets at distinct subcellular compartments"]. The primary GIT1 study gives
-the localization evidence: in EGF-stimulated HeLa cells, phospho-ERK1/2
-colocalized with paxillin and vinculin, and GIT1 knockdown reduced recruitment
-to adhesions (Figs. 1–2). The imaging pooled the two kinases. Separate
-coimmunoprecipitation and pull-down assays showed an interaction with ERK2
-(Figs. 4–5). This supports a stimulus-dependent pool for ERK2 as for ERK1.
-[Yin et al., 2005](https://doi.org/10.1074/jbc.M502271200)
+"targets at distinct subcellular compartments"].
+Yin et al. detected both activated ERKs together at focal adhesions after EGF
+stimulation [PMID:15923189 "Immunofluorescence showed that GIT1 co-localized with phospho-ERK1/2 in focal adhesions after epidermal growth factor stimulation."].
+GIT1 knockdown reduced that local pool [PMID:15923189 "GIT1 small interfering RNA significantly inhibited ERK1/2 recruitment to and activation in focal adhesions."].
+This supports stimulus-dependent recruitment. The imaging does not resolve the two kinases.
 
-In stretched human venous endothelial cells, a MEK1/2 inhibitor reduced
-ERK1/2 phosphorylation (Fig. 3C). That places the measured ERK activity
-downstream of MEK. The combined readout cannot assign force detection to ERK2.
-[Hu et al., 2013](https://doi.org/10.1371/journal.pone.0071359)
+Hu et al. measured ERK1/2 phosphorylation downstream of MEK in stretched human
+umbilical vein endothelial cells (Fig. 3C) [PMID:23977025 "PD98059, a selective inhibitor of MEK1/2, inhibited stretch-induced phosphorylation of Erk1/2 in a dose-dependent manner"].
+This experiment does not establish a force-detection role for ERK2.
 
 ## 2026-11-03 ORGANELLES batch 4 (mitochondrion rows)
 

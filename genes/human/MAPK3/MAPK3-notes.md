@@ -69,16 +69,17 @@
 ## 2026-12-13 MECHANOBIOLOGY pass
 
 Both GO:0005925 focal-adhesion rows are KEEP_AS_NON_CORE, as for MAPK1.
-Mouse Mapk3 (Q63844), the donor for the human focal-adhesion location, cites
-the GIT1 study. Its HeLa imaging detected both ERKs together: GIT1 knockdown
-reduced ERK1/2 recruitment to focal adhesions following EGF stimulation
-(Figs. 1–2). This supports a peripheral ERK1 pool under growth-factor stimulation.
-[Yin et al., 2005](https://doi.org/10.1074/jbc.M502271200)
+The UniProt focal-adhesion location names mouse Mapk3 (Q63844) as its donor.
+The separate GIT1 interaction is annotated by similarity in a SUBUNIT block
+that cites both rat P21708 and mouse Q63844.
+Yin et al. detected both activated ERKs together at focal adhesions after EGF
+stimulation [PMID:15923189 "Immunofluorescence showed that GIT1 co-localized with phospho-ERK1/2 in focal adhesions after epidermal growth factor stimulation."].
+GIT1 knockdown reduced that local pool [PMID:15923189 "GIT1 small interfering RNA significantly inhibited ERK1/2 recruitment to and activation in focal adhesions."].
+This supports stimulus-dependent recruitment. The imaging does not resolve the two kinases.
 
-Stretch increased ERK1/2 phosphorylation in human venous endothelial cells,
-and MEK1/2 inhibition reduced this response (Fig. 3C). This places ERK
-activation downstream of MEK. The assay did not resolve an ERK1-specific role
-in force detection. [Hu et al., 2013](https://doi.org/10.1371/journal.pone.0071359)
+Hu et al. measured ERK1/2 phosphorylation downstream of MEK in stretched human
+umbilical vein endothelial cells (Fig. 3C) [PMID:23977025 "PD98059, a selective inhibitor of MEK1/2, inhibited stretch-induced phosphorylation of Erk1/2 in a dose-dependent manner"].
+This experiment does not establish a force-detection role for ERK1.
 
 The GO:0071260 IEP row remains UNDECIDED. Its cited study measured BAD
 expression and prostate cancer growth. Figure 1E identifies the purpose of
