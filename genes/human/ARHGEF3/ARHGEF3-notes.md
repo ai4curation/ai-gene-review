@@ -11,8 +11,9 @@
 
 ## GOA calls
 - **Protein binding (15 rows, all Y2H screens) → REMOVE.** Partners: TRIM27, TRIM23, CEP70, HSF2BP, TERF1, DDIT4L, PBX4, PICK1.
-- **ACCEPT:** GEF activity; positive regulation of Rho signal transduction (IBA, PTN000517811 seeded by fly RhoGEF64C); cytosol.
-- **Non-core:** Rho signal transduction (TAS), general signalling parents, cytoplasm.
+- **GEF activity:** The two Reactome exchange reactions identify RHOA and RHOB as separate inputs. The core function connects exchange to positive regulation of stress fiber assembly (GO:0051496). The cell assay measured the response to XPLN expression and did not resolve the contribution of each GTPase independently. [PMID:12221096](https://pubmed.ncbi.nlm.nih.gov/12221096/)
+- **Family-level processes:** Under option C, the RhoGEF64C-seeded PAINT row, the ARBA rule and the Reactome cycle projection are over-annotated. Their switch information is preserved in the GEF activity and its substrates. The cloning-paper TAS is UNDECIDED: Thiesen et al. measured expression and mapped ARHGEF3, leaving its downstream process unresolved. [Thiesen et al., full text](https://uol.de/f/6/dept/neuro/ag/neurogen/download/Thiesen_-_BBRC_2000.pdf)
+- **Non-core:** The general InterPro intracellular signaling row and the reviewed cytosol and cytoplasm rows.
 - **NEW:** protein kinase inhibitor activity (IDA) and negative regulation of TORC2 signaling (IDA), both from PMID:24043828.
 - Review round (PR #4167):
   - NEW kinase-inhibitor term changed to GO:0030291 (Ser/Thr kinase inhibitor). Comparator: DEPTOR (Q8TB45) carries GO:0030291 by IDA and IBA (QuickGO, 2026-10-04).
