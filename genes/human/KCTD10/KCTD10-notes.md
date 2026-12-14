@@ -12,7 +12,7 @@ BCR) RING E3 ubiquitin ligase**. Family: BACURD (BTB/POZ adapters for CUL3).
   lysosomal degradation, or non-degradative (signaling) ubiquitination
   [UniProtKB:Q9H3F6 FUNCTION].
 - Binds CUL3 directly via its N-terminal **BTB/POZ** domain and oligomerizes —
-  forms a homopentamer and a **5:5 heterodecamer with CUL3** [PMID:28963344].
+  forms a two-fold symmetric BTB tetramer in isolation and a **5:5 heterodecamer with CUL3** [PMID:28963344].
 - GO MF: **ubiquitin-like ligase-substrate adaptor activity** (GO:1990756, IDA
   [PMID:30404837]); complex: **Cul3-RING ubiquitin ligase complex** (GO:0031463).
 
@@ -65,3 +65,7 @@ KCTD13, TCEA2), so its many biological-process annotations (Rho signaling,
 ciliogenesis, ferroptosis, endothelial barrier, innate immunity) are
 substrate-specific consequences of one ubiquitin-ligase-adapter activity rather
 than independent core functions.
+
+## Human Protein Atlas localization
+
+The Human Protein Atlas lists Nucleoplasm as the main subcellular location of KCTD10 (ENSG00000110906). The entry was checked on 2026-12-14. [HPA subcellular record](https://www.proteinatlas.org/ENSG00000110906-KCTD10/subcellular)
