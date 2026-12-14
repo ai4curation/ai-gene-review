@@ -70,11 +70,14 @@ is a family entry covering both whole subunits.
 The problem in this slice is the loss assertions, not the gains. PAINT places five IRDs at
 PTN000288402 (NCBITaxon:7227, *Drosophila melanogaster*) that negate the same five root
 terms. The tree listing records that node as one leaf in one species and one subfamily,
-and the member inventory shows the family's only *Drosophila* protein is Irbp (Q23976) in
-PTHR12604:SF2, so the five rows negate terms on a single gene rather than on a clade. For
-three of the five terms that same gene, FB:FBgn0011774, is one of the root seeds, and for
-telomere maintenance and NHEJ fly Ku80 (FB:FBgn0041627) is a second root seed that sits
-outside the pruned node and keeps the term. All five are assessed LOSS_CONTRADICTED with
+Irbp (Q23976) in PTHR12604:SF2, so the five rows negate terms on a single gene rather than
+on a clade. For three of the five terms that same gene, FB:FBgn0011774, is one of the root
+seeds, and for telomere maintenance and NHEJ fly Ku80 (FB:FBgn0041627) is a second root
+seed that sits outside the pruned node and keeps the term. Ku80 is a second *Drosophila*
+member of the family, not an outsider: the tree listing records the seeds of those two
+gains as resolving to leaves of this tree. The 38-protein inventory in
+`PTHR12604-entries.csv` covers 3 of the 5 subfamilies against 9,275 members, so absence
+from it says nothing about membership. All five are assessed LOSS_CONTRADICTED with
 `paint_action: REMOVE_LOSS`.
 
 ## 3. Functional divergence across the family
@@ -104,10 +107,11 @@ must not be propagated family-wide either.
 
 ## 4. Taxonomic scope
 
-The signature is broadly eukaryotic, 9,080 taxa by the same count, with reviewed members spanning animals,
-fungi (budding and fission yeast) and plants. End-binding, NHEJ and telomere association
-are reported across that range, so the family-wide scope on all five root terms survives
-the taxonomic test rather than leaking into clades where the pathway is absent.
+The signature is broadly eukaryotic, 9,080 taxa by the same count, with reviewed members
+spanning animals, fungi (budding and fission yeast) and plants. End-binding, NHEJ and
+telomere association are reported across that range, so the family-wide scope on all five
+root terms survives the taxonomic test rather than leaking into clades where the pathway
+is absent.
 
 *Drosophila* is what PAINT singles out, though on one leaf rather than a clade, and the
 fly literature contradicts the loss on every one of the five terms:
