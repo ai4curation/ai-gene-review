@@ -12,6 +12,7 @@ Draft for the geneontology/go-ontology new-term-request template. **Not filed.**
 - **Parent(s) (is_a):** GO:0016835 carbon-oxygen lyase activity
 - **Synonyms:** virginiamycin B lyase activity (EXACT); Vgb activity (NARROW)
 - **Cross-references:** EC:4.2.99.- (UniProt P17978 Vgb carries EC 4.2.99.-; no full EC number); no Rhea reaction found (Rhea searched for virginiamycin, 2026-11-27)
+- **Rhea and rhea2go (2026-12-14):** no Rhea reaction; UniProt has only EC 4.2.99.- on Vgb P17978. A Rhea reaction is needed as well as the GO term.
 - **ARO terms that would map to it:** ARO:3000376 streptogramin vgb lyase
 - **Example gene products:** UniProtKB:P17978 (Vgb, Staphylococcus aureus)
 
