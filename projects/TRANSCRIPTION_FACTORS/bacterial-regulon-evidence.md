@@ -3,8 +3,8 @@
 Parent: [Transcription Factor Annotation Review Project](../TRANSCRIPTION_FACTORS.md).
 Pilot: [P. putida KT2440 (PSEPK)](../P_PUTIDA.md).
 Status: provisional census, membership/weight importer repair and 20 scoped calibration
-assessments complete; first four full GO reviews and 12 regulatory relationships curated.
-Last updated: 2026-11-08.
+assessments complete; ten calibration cases with validated full GO reviews and 25 regulatory relationships curated.
+Last updated: 2026-12-13.
 
 The first [KT2440 coverage report](../P_PUTIDA/tf_census/data/coverage.md) and
 [prioritized inventory](../P_PUTIDA/tf_census/data/candidates.tsv) are available,
@@ -191,9 +191,20 @@ apply the participation and comparator checks before proposing a process term.
 - [x] Repair the membership/weight importer and check all 84 PRECISE321 modules.
 - [x] Review BenR, HexR, PtxS and CbrB GO annotations; capture 12 supported regulatory relationships and pathway context in [validated sidecars](../P_PUTIDA/tf_census/regulatory-evidence.md).
 - [ ] Acquire remaining evidence sources and curate structured experimental relationships.
-- [ ] Complete the remaining 16 calibration GO reviews, then regulatory-system and family batches.
+- [ ] Complete the remaining 10 calibration GO reviews, then regulatory-system and family batches.
 
 ## Notes
+
+### 2026-12-13 — DNA-damage regulation
+
+[Batch 3](../P_PUTIDA/batches/tf_dna_damage_03.md) re-reviews Ada and reuses the
+completed LexA2 ImuABC review, adding three promoter relationships. Ada activation
+is demonstrated in PaW85 (KT2440-isogenic); physical binding remains unresolved.
+LexA2 directly represses its own cassette and PP_3901. Including the four reviews
+and ten relationships in [batch 2](../P_PUTIDA/batches/tf_signaling_rna_02.md), ten
+of the twenty calibration cases now have validated full reviews and the sidecars
+contain 25 relationships. These counts include separately classified sigma/RNA
+regulators and measure calibration progress, not completion of the TF census.
 
 ### 2026-11-08 — first full GO-review batch
 
