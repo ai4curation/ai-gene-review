@@ -1,32 +1,15 @@
-# P. berghei SufE curation notes
+# P. berghei SufE
 
-## Literature and provider coverage
+PbSufE is A0A509AER3 (PBANKA_0303800). The single native GOA row maps Swiss-Prot SL-0018 to the apicoplast. Haussig et al. observed overlap between endogenously tagged SufE and the apicoplast marker ACP. That experiment establishes location. The authors did not assay sulfur transfer by the purified Pb protein. [Haussig et al.](https://pubmed.ncbi.nlm.nih.gov/24586983/)
 
-- `just fetch-gene PLABA SufE` seeded the reviewed UniProtKB/Swiss-Prot entry
-  A0A509AER3 (`SUFE_PLABA`, PBANKA_0303800) with one GOA row: the
-  UniProtKB-SubCell-derived apicoplast cellular-component annotation.
-- The 2014 Haussig, Matuschewski and Kooij paper is the direct P. berghei
-  evidence for SufE. It C-terminally tagged the sufE locus, localized SufE::tag
-  with the apicoplast marker ACP, and failed to recover sufE deletion parasites
-  in four independent transfections.
-- `just deep-research-falcon PLABA SufE` did not produce a research file in
-  this checkout because Falcon was unavailable:
+## Literature and accession checks, 14 December 2026
 
-```text
-WARNING - agentapi not found in PATH
-ERROR - Provider 'falcon' not available. Available: claude_code
-Provider falcon exited with code 1
-All providers failed
-```
+A PubMed title/abstract search for `Plasmodium AND (SufE OR PfSufE OR "sulfur utilization factors")` returned four records, including Charan et al. A separate search for `"Plasmodium berghei" AND ("sulfur utilization" OR SUF OR PbSufE)` returned the 2014 localization study and a subsequent pathway study. A search for `(SufE OR PbSufE OR PBANKA_0303800) AND ("Plasmodium berghei" OR "P. berghei")` in titles/abstracts also found a study whose biochemical assays used *P. vivax*. Screening these publications identified direct biochemical evidence in congeners and no direct determination of the immediate PbSufE acceptor. The species boundary is important. The previous Falcon attempt failed and the Perplexity credential was unavailable; these were manual literature searches. [P. berghei localization](https://pubmed.ncbi.nlm.nih.gov/24586983/) · [Subsequent pathway study](https://pubmed.ncbi.nlm.nih.gov/28695709/) · [Charan et al.](https://pubmed.ncbi.nlm.nih.gov/24709262/) · [P. vivax study](https://pubmed.ncbi.nlm.nih.gov/30721667/)
 
-## Review decisions
+- Live Swiss-Prot records identify O96155 as SufE of *P. falciparum* 3D7 (PF3D7_0206100) and P76194 as SufE of *E. coli* K-12 (b1679). These are the accession-level sources for the Pb entry's FUNCTION comment. Only P76194 is cited on the predicted persulfide site. [PfSufE](https://www.uniprot.org/uniprotkb/O96155/entry) · [E. coli SufE](https://www.uniprot.org/uniprotkb/P76194/entry)
+- Charan et al. directly report that “the PfSufS-PfSufE complex is detected in vivo” and that PfSufE stimulates the cysteine desulfurase. The sulfur-carrier assignment and the enzyme-activator assignment describe distinct contributions. Both are ISS for PbSufE. QuickGO independently records GO:0016226 for E. coli SufE. [Primary study](https://pubmed.ncbi.nlm.nih.gov/24709262/) · [Comparator annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=P76194)
+- The P. vivax study detects SufS/SufE interaction and sulfur delivery to a scaffold in that species. The identity of the immediate downstream acceptor in P. berghei remains open. [P. vivax study](https://pubmed.ncbi.nlm.nih.gov/30721667/)
 
-- `GO:0020011` is accepted. The SubCell mapping is supported by the endogenous
-  mCherry-3xMyc SufE localization to the apicoplast in trophozoites and liver
-  stages.
-- `GO:0016226` is proposed as an ISS row. P. berghei SufE is in the SufE
-  family, UniProt projects sulfur-acceptor/SufS-stimulatory activity from
-  P. falciparum and E. coli SufE, and Haussig et al. experimentally place
-  P. berghei SufE in the apicoplast SUF system. Because the Plasmodium SufE
-  protein has not been reconstituted with Plasmodium SufS and SufBCD in vitro,
-  the review does not add a direct molecular-function annotation.
+## Candidate PAINT request
+
+PfSufE has IBA annotations for sulfur carrier activity (GO:0097163), enzyme activator activity (GO:0008047), and sulfurtransferase complex (GO:1990228) through PTN000978101. PbSufE has a PTHR43597 family assignment but no PAINT leaf in the surveyed reference taxa. If the Pb ortholog is included in a future reference set, check its placement relative to PTN000978101 and assess the two molecular functions separately from complex membership. [PfSufE QuickGO rows](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=O96155) · [Taxon survey](../../../projects/EUKARYOTIC_PATHOGENS/iba_zero_diagnosis.md)
