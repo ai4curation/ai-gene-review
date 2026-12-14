@@ -74,9 +74,13 @@ Stage rows checked under rule 11 (no GO:0005768 root row exists for RUBCN).
   as minor. Rab7 binding is a mechanism of recruitment, not a location line. Both stages were
   removed from core_functions.locations; the endosome root is entailed by the kept stage rows, so
   no root location or NEW row was added. WRONG_QUALIFIER CHECKs (GO_CENTRAL) on both IBA rows.
-- Not changed: the lysosome rows (lysosome batch 2). Their reason still says the late endosome
-  stays in core_functions.locations, which this batch changed; left untouched as instructed and
-  reported to the coordinator.
+- Lysosome rows (lysosome batch 2): actions unchanged. Their reason said the late endosome stays in
+  core_functions.locations; the coordinator updated that sentence in this batch to record that the
+  endosome stages left core_functions too.
+- core_functions now has no locations. Naming GO:0005768 there with no GO:0005768 row raises a "not
+  reflected in existing_annotations" warning, and a NEW root row would be an ancestor of the kept
+  stage rows; the endosomal/lysosomal membrane site of PI3KC3-C2 inhibition is recorded in the stage
+  and lysosome rows instead.
 - Close alternatives: ACCEPT for the late endosome if endogenous Rubicon is shown on RAB7- or
   LBPA-positive late endosomes; MARK_AS_OVER_ANNOTATED for either stage if the unread figures
   show only overexpressed protein.

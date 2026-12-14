@@ -12,7 +12,7 @@ The four pseudoenzyme items use their own paper floor of 2023-01-01. The full re
 | present_in_current | 51 | 0 | 0 | 0 |
 | date_window | 45 | 0 | 6 | 0 |
 | prior_prediction | 43 | 0 | 7 | 0 |
-| homolog_leakage | 3 | 47 | 0 | 0 |
+| homolog_leakage | 32 | 10 | 8 | 0 |
 | near_duplicate | 33 | 15 | 2 | 0 |
 | uniprot_leakage | 49 | 48 | 5 | 0 |
 | reference_recency | 0 | 51 | 102 | 0 |
@@ -40,10 +40,17 @@ The four pseudoenzyme items use their own paper floor of 2023-01-01. The full re
   only on isoform-2 text.
 - **One paper can tie items together.** PMID:40446798 supplies 10 targets to
   three items (`balance` WARN).
-- **The same-species homolog check rarely applies.** Most human PANTHER
-  subfamilies have one human member, so `homolog_leakage` could check only 3 of
-  the 51 targets (the other 47 are INFO, not checked). Cross-species ortholog
-  knowledge enters through IBA, ISS and ISO rows (`prior_prediction`).
+- **Homologs must be read across species.** Most human PANTHER subfamilies
+  have one human member, so a same-species check covered 3 of the 51 targets.
+  Reading nine species' baseline GAFs covers 44, finds 8 targets known on a
+  subfamily homolog and 4 more elsewhere in the family, and moves 4 targets
+  from HARD to EASY (yeast and fission yeast homologs) and 3 from HARD to
+  MEDIUM.
+- **CAFA's labels hide the routes.** 12 targets are legacy `NO_KNOWLEDGE`, yet
+  48 of the 51 targets are in today's UniProt GO lines and every target's
+  paper predates the June 2026 model cutoff. The "Prior-knowledge strata"
+  table of the check report and the stratum rows of the score report show this
+  per route.
 - **The FULL header can give the answer away.** TGDS's name contains its target
   activity (`header_leakage`).
 

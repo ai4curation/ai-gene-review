@@ -44,11 +44,14 @@ No deep-research file exists. The review uses the cached primary literature belo
 ### Decisions
 
 - Actin binding, ruffle membrane, positive regulation of ruffle assembly, stereocilium tip,
-  GEF activity (contributes_to; GO:0030676 Rac GEF is merged into GO:0005085): ACCEPT.
-- Rho protein signal transduction (IBA+IEA) -> MODIFY to Rac protein signal transduction
-  (GO:0016601 is not a descendant of GO:0007266; evidence is for Rac).
-- Regulation of Rho protein signal transduction (IBA+IEA) -> MODIFY to positive regulation of
-  Rac protein signal transduction (GO:0035022).
+  GEF activity (contributes_to; GO:0030676 Rac GEF is merged into GO:0005085, so Rac specificity
+  stays in prose): ACCEPT.
+- Rho protein signal transduction and regulation of Rho protein signal transduction
+  rows -> MODIFY under the project-local go-ontology 20864 option-C cleanup recorded in
+  `projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION.md`; GO had not yet ratified this branch
+  retirement when applied. PTN000264860 already supplies GO:1900029 for PAINT, and Ensembl already
+  transfers GO:1900029 from the same human row as the Ensembl branch buckets, so the out-of-branch
+  MODIFYs collapse into existing concrete-process rows.
 - Plasma membrane -> ruffle membrane; cytoplasm -> cytosol; stereocilium / stereocilium bundle
   -> stereocilium tip; plasma membrane bounded cell projection -> stereocilium tip + ruffle membrane.
 - Sensory perception of sound: KEEP_AS_NON_CORE (MGI IDA on mouse; organism-level).
