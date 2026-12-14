@@ -181,6 +181,12 @@ matching this family:
   **ACCEPT** for TXNIP; **REMOVE** anywhere else they propagate.
 - GO:0005886 plasma membrane, GO:0005768 endosome — **KEEP_AS_NON_CORE** on the
   surface-acting clades; **UNDECIDED** for ARRDC5.
+- GO:0005737 cytoplasm — **TOO_GENERAL**. The root IBD at PTN000127176 is assessed SOUND
+  because every characterized member really does act in a cytoplasmic compartment, but
+  `projects/CYTOPLASM.md` sets the gene-level rule: in a eukaryote cytoplasm is never a
+  core location and never ACCEPT, and it is TOO_GENERAL wherever the review already
+  asserts a compartment GO places under it, which the plasma membrane and endosome rows
+  do.
 - GO:0005667, GO:0016592, GO:0045944 — **REMOVE**. These describe MED25/PFT1, not any
   PTHR11188 member.
 
@@ -195,10 +201,9 @@ whole adaptor proteins rather than proteins that happen to carry an arrestin mod
 - 10 of 37 subfamilies were reviewed. The remaining 27, and the bulk of the 24,379
   members, were not examined. Given how often a term here turned out to be
   clade-restricted, the FAMILY_WIDE calls are the ones most exposed to that gap.
-- PMIDs 37069147, 41420860 and 23236378 are cached under `publications/`; the other
-  thirteen PMIDs in the review's reference list are **not**, so claims resting on them are
-  cited without a quoted `supporting_text`. Caching needs the repository's own fetcher,
-  which cannot run in this environment.
+- All sixteen PMIDs in the review's reference list are cached under `publications/`, so
+  nothing here is blocked on the repository's fetcher. An earlier revision of this file
+  said thirteen of them were missing; that was wrong.
 - A curator verdict is left open at PTN008513893: a `TOO_DEEP` assessment may be more
   appropriate than the current `UNRESOLVED` for the two ARRDC5 compartment rows, depending
   on whether the node is judged to sit at the wrong depth or merely to lack evidence. That

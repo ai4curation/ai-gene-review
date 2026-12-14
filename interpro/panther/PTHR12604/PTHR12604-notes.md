@@ -14,7 +14,7 @@ deep-research provider, and it is deliberately not named `-deep-research-<provid
 | InterPro parent | none (`integrated: null`) |
 | Root node | PANTHER:PTN000288287 |
 | Subfamilies | 5 (3 in the reviewed slice) |
-| Members / taxa | 9,275 proteins across 9,080 taxa |
+| Members / taxa | 9,275 proteins across 9,080 taxa, by InterPro's own counter |
 | Reference protein | UniProtKB:P12956 (human XRCC6 / Ku70) |
 | Representative structure | 6TYU, Ku80 von Willebrand domain with the MRI Ku-binding motif |
 | Functional coherence | MOSTLY_COHERENT |
@@ -49,8 +49,8 @@ the PAINT slice asserts no term for.
 
 The InterPro API returned no InterPro2GO terms for this entry (`go_terms: null`), so
 there is no InterPro2GO mapping to judge. What is under review instead is PANTHER's own
-PAINT annotation set: five positive IBD assertions at the family root and five
-Drosophila IRD loss assertions below it.
+PAINT annotation set: five positive IBD assertions at the family root and five IRD loss
+assertions on a single Drosophila leaf below it.
 
 | Term | Node | Assessment | Scope |
 |---|---|---|---|
@@ -67,9 +67,14 @@ process rather than bare "DNA repair". Nothing here needs demoting to a child te
 nothing is a whole-protein function hung on a bare domain signature, because PTHR12604
 is a family entry covering both whole subunits.
 
-The problem in this slice is the loss assertions, not the gains. PAINT places five IRDs
-at PTN000288402 (NCBITaxon:7227, *Drosophila melanogaster*) that negate the same five
-root terms for the fly. All five are assessed LOSS_CONTRADICTED with
+The problem in this slice is the loss assertions, not the gains. PAINT places five IRDs at
+PTN000288402 (NCBITaxon:7227, *Drosophila melanogaster*) that negate the same five root
+terms. The tree listing records that node as one leaf in one species and one subfamily,
+and the member inventory shows the family's only *Drosophila* protein is Irbp (Q23976) in
+PTHR12604:SF2, so the five rows negate terms on a single gene rather than on a clade. For
+three of the five terms that same gene, FB:FBgn0011774, is one of the root seeds, and for
+telomere maintenance and NHEJ fly Ku80 (FB:FBgn0041627) is a second root seed that sits
+outside the pruned node and keeps the term. All five are assessed LOSS_CONTRADICTED with
 `paint_action: REMOVE_LOSS`.
 
 ## 3. Functional divergence across the family
@@ -99,13 +104,13 @@ must not be propagated family-wide either.
 
 ## 4. Taxonomic scope
 
-The signature is broadly eukaryotic: 9,080 taxa, with reviewed members spanning animals,
+The signature is broadly eukaryotic, 9,080 taxa by the same count, with reviewed members spanning animals,
 fungi (budding and fission yeast) and plants. End-binding, NHEJ and telomere association
 are reported across that range, so the family-wide scope on all five root terms survives
 the taxonomic test rather than leaking into clades where the pathway is absent.
 
-*Drosophila* is the clade PAINT singles out, and the fly literature contradicts it on
-every one of the five terms:
+*Drosophila* is what PAINT singles out, though on one leaf rather than a clade, and the
+fly literature contradicts the loss on every one of the five terms:
 
 - **End joining and dsDNA binding.** RNA interference against DmKu70 or DmKu80 changes
   how P element-induced double-strand breaks are repaired, increasing both small (1-49 bp)
@@ -131,8 +136,8 @@ protein the family matches, and the recommended action pattern for genes matchin
 family is **ACCEPT** for all five terms. There is no over-annotation to mark and nothing
 to demote to a child entry.
 
-The defect runs the other way: this family is **under**-annotated for *Drosophila* by
-five spurious loss assertions. Recommendation to PANTHER is to remove the five IRDs at
+The defect runs the other way: the family's one *Drosophila* member is **under**-annotated
+by five spurious loss assertions. Recommendation to PANTHER is to remove the five IRDs at
 PTN000288402 rather than to touch anything at the root.
 
 Separately, PANTHER should be asked to retire the "DNA HELICASE" element of the family

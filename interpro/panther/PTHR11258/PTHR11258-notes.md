@@ -132,7 +132,10 @@ for a genuinely family-wide statement within the eukaryotic part of the tree.
 **Partially over-broad, with two frank over-annotations.** Recommended action pattern for
 genes matching this family:
 
-- GO:0003725 dsRNA binding — **ACCEPT**.
+- GO:0003725 dsRNA binding — **ACCEPT** on the five OAS and OASL subfamilies the review
+  scopes it to (SF13, SF3, SF4, SF16, SF7); the review records it SUBFAMILY_ONLY, not
+  FAMILY_WIDE, so it should not be accepted where the root propagates it into the
+  non-vertebrate CD-NTase arm.
 - GO:0001730 2-5A synthetase activity — **ACCEPT** for OAS1/OAS2/OAS3 members;
   **MARK_AS_OVER_ANNOTATED** where it reaches OASL-like or rodent-inactive paralogs.
 - GO:0016020 membrane, GO:0005654 nucleoplasm — **MODIFY** to the specific compartment on
@@ -145,10 +148,11 @@ the two signalling IBDs at PTN001344149, and give SF11 an informative name, sinc
 
 ## Caveats on the evidence base
 
-- PMIDs 40412389, 41420860 (cited in the sibling PTHR11188 notes), 37069147 and 23236378
-  are cached under `publications/`; PMIDs 12080145, 34342578, 9826176, 12799444, 25925578
-  and 32270034 are **not**, so claims resting on them are cited in prose without a quoted
-  `supporting_text`. Caching needs the repository's own fetcher, which cannot run here.
+- Of the seven PMIDs in the review's reference list, five are cached under
+  `publications/`; PMIDs 12080145 and 34342578 are **not**, so claims resting on those two
+  are cited in prose without a quoted `supporting_text`. Caching them needs the
+  repository's own fetcher, which cannot run here. Every other PMID cited in these notes
+  is cached.
 - The SF17 `LOSS_SUPPORTED` receipt in the review still rests on a UniProt `DE` name
   rather than a cached publication, for the same reason.
 - A curator verdict is deliberately left open at the root: whether GO:0001730 and
