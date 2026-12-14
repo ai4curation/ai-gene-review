@@ -27,8 +27,11 @@ double-stranded DNA; the ring threads onto a free duplex end, so binding is
 sequence-independent and end-dependent rather than base-specific. Bound Ku protects the
 end from resection, then recruits DNA-PKcs and the downstream ligation machinery, which
 is how classical non-homologous end joining is initiated. The same end-binding property
-puts Ku at native chromosome ends, where it binds telomeric repeats and contributes to
-telomere maintenance.
+puts Ku at native chromosome ends, where it contributes to telomere maintenance. The
+binding is end-dependent rather than sequence-dependent, which matters for this family:
+*Drosophila* telomeres are HeT-A and TART retrotransposon arrays with no telomere repeat,
+so describing Ku as a repeat binder would miss the one species the whole PAINT dispute
+turns on.
 
 Note the PANTHER family name is misleading. "KU AUTOANTIGEN DNA HELICASE" preserves an
 early assignment of helicase activity to the Ku complex; the DNA-dependent ATPase and
@@ -91,10 +94,16 @@ The reviewed slice splits into three subfamilies:
 | PTHR12604:SF5 | X-RAY REPAIR CROSS-COMPLEMENTING PROTEIN 6 | Human XRCC6/Ku70 (P12956) |
 | PTHR12604:SF2 | X-RAY REPAIR CROSS-COMPLEMENTING PROTEIN 6 | Ku70 of mouse, budding yeast, *S. pombe*, plants and fungi |
 
-The split is between the two subunits of one obligate complex, not between divergent
-activities. Both subunits are needed for the ring, so a term describing the ring or its
-end-binding behaviour is properly family-wide: that is the structural reason the five
-FAMILY_WIDE scopes hold. There are no pseudo-enzyme members here, because there is no
+One oddity in that table is PANTHER's own: Ku70 is split across two subfamilies carrying
+the same label, with human XRCC6 (P12956) alone in SF5 while chicken (O93257) and mouse
+(P23475) Ku70 sit in SF2. Nothing in the biology separates them, so the split looks like a
+tree artefact rather than a functional boundary, and it is worth knowing about before
+reading either label as a clade.
+
+The split that matters is between the two subunits of one obligate complex, not between
+divergent activities. Both subunits are needed for the ring, so a term describing the ring
+or its end-binding behaviour is properly family-wide: that is the structural reason the
+five FAMILY_WIDE scopes hold. There are no pseudo-enzyme members here, because there is no
 catalytic activity to lose.
 
 Two caveats worth recording. First, SF5 and SF2 carry the same PANTHER label while
