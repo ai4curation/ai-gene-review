@@ -131,8 +131,8 @@ than a convention, which supports the NEW row.
 
 A reviewer on PR #7088 suggested that the GO:0006730 one-carbon metabolic process row is
 redundant because GO:0019386 methanogenesis, from carbon dioxide, would sit below it.
-Checked in QuickGO (is_a and part_of ancestors of GO:0019386, retrieved 2026-12-13): its
-12 ancestors run through GO:0015948 methanogenesis, GO:0015947 methane metabolic process,
+Checked in QuickGO (is_a and part_of ancestors of GO:0019386, retrieved 2026-12-13): QuickGO
+returns 12 terms, the term itself and 11 ancestors, which run through GO:0015948 methanogenesis, GO:0015947 methane metabolic process,
 GO:0015975 energy derivation by oxidation of reduced inorganic compounds, GO:0015980
 energy derivation by oxidation of organic compounds, GO:0045333 cellular respiration,
 GO:0009061 anaerobic respiration and GO:0006091 generation of precursor metabolites and
