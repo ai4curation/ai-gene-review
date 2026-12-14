@@ -61,7 +61,10 @@ def backfill_cmd(
             "(only when the log is on one host and ran one model)"
         ),
     ] = False,
-    apply: Annotated[bool, typer.Option(help="Write reasoning_effort into the records")] = False,
+    apply: Annotated[
+        bool,
+        typer.Option(help="Write reasoning_effort (and, with --correct-models, model) into the records"),
+    ] = False,
     report: Annotated[
         Optional[Path], typer.Option(help="Write a YAML coverage report here")
     ] = None,
@@ -100,6 +103,11 @@ def backfill_cmd(
                 json.dumps({**match.__dict__, "log_source": match.log_source}) + "\n"
             )
         current = record["session"]["actors"][backfill.agent_index(record)].get("reasoning_effort")
+        if current not in (None, backfill.UNKNOWN):
+            # Re-examined only for a model correction: never change a set effort.
+            if match.corrected_model and match.effort == current:
+                to_apply.append((f, record, match))
+            continue
         if current != match.effort or match.corrected_model:
             to_apply.append((f, record, match))
     if match_fh:

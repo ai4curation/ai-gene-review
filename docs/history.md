@@ -288,8 +288,13 @@ Options:
 
 - `--correct-models` sets a record's `model` to the model its matched log ran
   when the two differ (e.g. `gpt-6` run as `gpt-6-astra`), and takes the
-  log's effort. It does so only when every matched session is on one host and
-  ran one model; otherwise the record keeps its model and stays `unknown`.
+  log's effort. It does so only for `created` matches whose sessions are all
+  on one host and ran one model; otherwise the record keeps its model (and,
+  for a contradicting model, stays `unknown`). A mention-only match never
+  rewrites a model, and a release-date suffix (`-20251001`) is not a
+  disagreement. Records that already have an effort are re-examined for a
+  model correction, and their effort is never changed, so the flag can be
+  used on a later run as well as on the first.
 - `--model-report FILE` lists every record whose `model` differs from its
   matched log, with the log's models, host and the outcome.
 - `--revisit-unknown` re-matches records already marked `unknown`, for

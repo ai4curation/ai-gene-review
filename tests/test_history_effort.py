@@ -308,3 +308,28 @@ def test_correct_models_leaves_multi_host_matches_unknown():
     ]
     m = backfill.decide("p", "codex", "gpt-6", "2026-10-01T01:00:00Z", refs, correct_models=True)
     assert (m.effort, m.method, m.corrected_model) == ("unknown", "model_mismatch", None)
+
+
+def test_correct_models_skips_active_mention():
+    """A differing model on a mention-only match means the session may be a
+    reader: the model is not rewritten and the effort falls back to unknown."""
+    r = backfill.Ref("h:1", "codex", "h", "mention", "2026-10-01T01:10:00Z", "gpt-rosalind-5.5", "xhigh", None, None)
+    m = backfill.decide("p", "codex", "gpt-5", "2026-10-01T01:00:00Z", [r], correct_models=True)
+    assert (m.effort, m.method, m.corrected_model) == ("unknown", "model_mismatch", None)
+
+
+def test_correct_models_reexamines_records_with_effort_set(world):
+    """A record whose effort was set on an earlier run without the flag can
+    still get its model corrected, and its effort is left alone."""
+    rec = world["repo"] / world["recs"]["created"]
+    rec.write_text(rec.read_text().replace("model: gpt-6", "model: gpt"))
+    base = ["history-effort", "backfill", "--index", str(world["index"]), "--history-dir", str(world["repo"] / "history")]
+    assert CliRunner().invoke(app, [*base, "--apply"]).exit_code == 0
+    actor = yaml.safe_load(rec.read_text())["session"]["actors"][0]
+    assert (actor["model"], actor["reasoning_effort"]) == ("gpt", "unknown")  # gpt vs gpt-6 is a mismatch
+    # Force a set effort with a variant model, as a run without the flag would leave it.
+    rec.write_text(rec.read_text().replace("model: gpt\n", "model: gpt-6-mini\n").replace("reasoning_effort: unknown", "reasoning_effort: xhigh"))
+    result = CliRunner().invoke(app, [*base, "--correct-models", "--apply"])
+    assert result.exit_code == 0, result.output
+    actor = yaml.safe_load(rec.read_text())["session"]["actors"][0]
+    assert (actor["model"], actor["reasoning_effort"]) == ("gpt-6", "xhigh")

@@ -21,6 +21,13 @@ Match methods, strongest first:
 
 When candidate sessions disagree on the effort, or the record names a model
 the log contradicts, the record gets ``unknown`` and the reason is reported.
+
+With ``correct_models``, a ``created`` match whose single host and single
+model differ from the record's ``model`` also corrects that field to the
+log's model (records already given an effort are re-examined for this, and
+their effort is never changed). An ``active_mention`` match never rewrites a
+model: there, a differing model is evidence that the session is a reader,
+not the writer.
 """
 
 from __future__ import annotations
@@ -83,6 +90,15 @@ def normalize_model(model: str | None) -> str | None:
     if not model:
         return None
     return re.sub(r"\[[^\]]*\]$", "", model.strip().lower())
+
+
+def strip_release_date(model: str | None) -> str | None:
+    """Drop a trailing ``-YYYYMMDD`` release date from a model id.
+
+    >>> strip_release_date("claude-haiku-4-5-20251001")
+    'claude-haiku-4-5'
+    """
+    return re.sub(r"-\d{8}$", "", model) if model else model
 
 
 def models_compatible(record_model: str | None, log_model: str | None) -> bool:
@@ -164,9 +180,17 @@ class Match:
         True
         >>> Match("p", "xhigh", "created", record_model="GPT-6", log_models=["gpt-6"]).model_disagrees
         False
+
+        A release-date suffix is the same model, not a disagreement.
+
+        >>> Match("p", "low", "created", record_model="claude-haiku-4-5",
+        ...       log_models=["claude-haiku-4-5-20251001"]).model_disagrees
+        False
         """
-        rm = normalize_model(self.record_model)
-        return rm is not None and any(normalize_model(m) != rm for m in self.log_models)
+        rm = strip_release_date(normalize_model(self.record_model))
+        return rm is not None and any(
+            strip_release_date(normalize_model(m)) != rm for m in self.log_models
+        )
 
 
 def load_refs(index_files: Iterable[Path]) -> dict[str, list[Ref]]:
@@ -242,11 +266,14 @@ def decide(
     ('xhigh', 'created', 'gpt-rosalind-5.5')
     """
     match, chosen = _decide(path, family, None if correct_models else record_model, record_ts, refs)
+    if correct_models and match.method != "created":
+        # Only a demonstrated write can overrule the record's model.
+        match, chosen = _decide(path, family, record_model, record_ts, refs)
     match.family = family
     match.record_model = record_model
     match.hosts = sorted({r.host for r in chosen})
     match.log_models = sorted({r.model for r in chosen if r.model})
-    if correct_models and match.model_disagrees:
+    if correct_models and match.method == "created" and match.model_disagrees:
         single = len(match.hosts) == 1 and len(match.log_models) == 1
         if single and match.effort != UNKNOWN:
             match.corrected_model = match.log_models[0]
@@ -341,7 +368,8 @@ def match_records(
 
     A record whose agent already has ``reasoning_effort`` is skipped, except
     that ``revisit_unknown`` re-matches ``unknown`` ones (for example after
-    indexing another host's logs).
+    indexing another host's logs) and ``correct_models`` re-examines set ones
+    for a model correction (the caller keeps their effort).
     """
     for f in iter_records(history_dir):
         record = yaml.safe_load(f.read_text(encoding="utf-8"))
@@ -351,7 +379,10 @@ def match_records(
             continue
         a = actors[agent_index(record, str(f))]
         current = a.get("reasoning_effort")
-        if current is not None and not (revisit_unknown and current == UNKNOWN):
+        reopen = (revisit_unknown and current == UNKNOWN) or (
+            correct_models and current not in (None, UNKNOWN)
+        )
+        if current is not None and not reopen:
             yield f, record, None
             continue
         rel = f.relative_to(root).as_posix()
@@ -365,11 +396,14 @@ def match_records(
         )
 
 
-def set_effort_text(text: str, actor: int, effort: str, key: str = "reasoning_effort") -> str:
+def set_effort_text(
+    text: str, actor: int, value: str, key: str = "reasoning_effort", replace_only: bool = False
+) -> str:
     """Set ``key`` (default ``reasoning_effort``) on the ``actor``-th entry of ``session.actors``.
 
     Replaces an existing ``key`` line in that entry, or appends one as its
-    last key. Only that line changes; the rest is byte-identical.
+    last key; with ``replace_only`` a missing key is an error rather than an
+    append. Only that line changes; the rest is byte-identical.
 
     >>> rec = '''session:
     ...   id: x
@@ -423,11 +457,13 @@ def set_effort_text(text: str, actor: int, effort: str, key: str = "reasoning_ef
     while hi > lo + 1 and not lines[hi - 1].strip():
         hi -= 1
     key_indent = " " * (item_indent + 2)
-    new_line = f"{key_indent}{key}: {effort}\n"
+    new_line = f"{key_indent}{key}: {value}\n"
     for i in range(lo, hi):
         if lines[i].startswith(f"{key_indent}{key}:"):
             lines[i] = new_line
             return "".join(lines)
+    if replace_only:
+        raise ValueError(f"actor {actor} has no {key} line to replace")
     if not lines[hi - 1].endswith("\n"):
         lines[hi - 1] += "\n"
     lines.insert(hi, new_line)
@@ -441,12 +477,10 @@ def apply_match(f: Path, record: dict, match: Match) -> None:
     expected = copy.deepcopy(record)
     expected["session"]["actors"][idx]["reasoning_effort"] = match.effort
     if match.corrected_model:
-        if "model" not in record["session"]["actors"][idx]:
-            raise ValueError(f"{f}: a model correction needs an existing model field")
-        new_text = set_effort_text(new_text, idx, match.corrected_model, key="model")
+        new_text = set_effort_text(new_text, idx, match.corrected_model, key="model", replace_only=True)
         expected["session"]["actors"][idx]["model"] = match.corrected_model
     if yaml.safe_load(new_text) != expected:
-        raise ValueError(f"{f}: setting reasoning_effort changed other content")
+        raise ValueError(f"{f}: the edit changed content other than reasoning_effort/model")
     f.write_text(new_text, encoding="utf-8")
 
 
