@@ -48,7 +48,9 @@ only as the molecular function plus the biological process being switched.
 On 2026-12-03, cmungall chose a practical version of **option C** for gene
 reviews in this repository and as the position to take to GO. The inventory,
 same-gene value-loss analysis and focused audits are complete. Row-level
-rework is in progress. GO tracks the upstream ontology question separately.
+rework is in progress. The decision was relayed through Ros-orchestrate and
+applied in the [first row-rework PR](https://github.com/ai4curation/ai-gene-review/pull/7543).
+GO tracks the upstream ontology question separately.
 
 ## Decision
 
@@ -56,7 +58,7 @@ Keep named pathways that use a GTPase, including septation initiation signaling
 (`GO:0031028`) and its regulation. Drop small GTPase mediated signal transduction
 (`GO:0007264`) and regulation of that process (`GO:0051056`), including positive
 (`GO:0051057`) and negative (`GO:0051058`) regulation. The TSC2 and RALGAPA1
-reviews both carry a `GO:0051056` row. Also drop the generic
+reviews both carry a `GO:0051056` row marked `UNDECIDED` pending rework. Also drop the generic
 Ras, Rho, Rac, Cdc42, Rab, Ran, Rap, Ral and Arf signal-transduction classes
 and their regulation terms. The table below covers existing rows during rework.
 Apply the same rule to family-level rows on Rheb or Rag proteins. The
@@ -87,16 +89,30 @@ For an effector, record the activity it executes and the process it serves.
 For a scaffold, record the partners it brings together and the process that
 assembly supports. Binding alone leaves the downstream process unresolved.
 
+Withdraw local `NEW` proposals for the dropped classes. When the proposal's
+own evidence identifies a specific downstream process, propose that process if
+it is missing, or cite the existing process row. Preserve any supported switch
+relationship in the activity and its substrates. This also applies to a
+family-level term listed under `core_functions.directly_involved_in`.
+
 | Evidence for an incoming family-level BP row | Review action |
 |---|---|
-| The row's own evidence identifies a specific downstream process. | `MODIFY` and name the supported process in `proposed_replacement_terms`. |
+| The row's own evidence identifies a specific downstream process. | `MODIFY` and name the supported process in `proposed_replacement_terms`. A lateral replacement, such as Rho signaling to Roundabout signaling, can carry the experimental result. |
+| The term is true but imprecise, and a more specific process retained on the same gene entails it through GO `is_a` or `part_of`. | `TOO_GENERAL`. Check entailment before considering over-annotation. For example, retained septation initiation signaling entails the generic parent. A downstream effect alone does not establish entailment. |
 | The source supports a role in the GTPase cycle, and the family-level pathway claim exceeds that evidence, as with the SOS1 InterPro2GO RasGEF mapping. | `MARK_AS_OVER_ANNOTATED`. Record what the source establishes and where the review preserves it. |
 | The source identifies the switch or its effector. The review preserves that relationship and its demonstrated outputs, and the family-level BP row adds no distinct process claim. | `MARK_AS_OVER_ANNOTATED`. RHOA retains its switch activity and stress-fiber and migration roles. ROCK1 and ROCK2 retain their Rho-effector kinase activity and cytoskeletal outputs. This applies even to an experimental row, as in the ROCK2 IDA. |
-| The term is true but imprecise, and a more specific process retained on the same gene entails it through GO `is_a` or `part_of`. | `TOO_GENERAL`. Name the entailing term. A downstream effect by itself does not establish entailment. |
 | The paper establishes a switch interaction but leaves the downstream process unresolved. | `UNDECIDED`. Keep the original row, its evidence and the unresolved question for follow-up. |
 
 Reserve `REMOVE` for an independently supported judgment that the annotation
 is incorrect. The local policy alone does not justify that action.
+
+For an IBA marked `MARK_AS_OVER_ANNOTATED` or `REMOVE`, run
+`just phylo ORGANISM GENE` and quote the relevant term's node summary from
+`GENE-phylo.yaml` in `review.supported_by`. Include any evidence favoring
+transfer, such as the gene being a seed or lying within the seed clade. Explain
+what the placement supports. When transfer is sound and only the family-level
+BP is over-annotated, record `propagation_review.root_cause: TERM_SCOPING_PROBLEM`
+and `failure_modes: [GRANULARITY_MISMATCH]`, as in the human SOS1 review.
 
 KCTD10's existing `GO:0035024` IBA is marked `KEEP_AS_NON_CORE` and awaits
 rework. Drop the family-level BP term and preserve the PAINT evidence for the
