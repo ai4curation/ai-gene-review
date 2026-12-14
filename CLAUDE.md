@@ -124,7 +124,12 @@ per target, kept outside the curated files themselves (mechanism ported from
 dismech). When a PR creates or edits curated content (a gene review, module,
 GO-CAM review, or project page), add a matching record — scaffold it with
 `just new-history` (never hand-write the filename/session id), edit the
-emitted `details`, then check it with `just validate-history <path>`. Records
+emitted `details`, then check it with `just validate-history <path>`. An AI
+agent records its `--agent-tool`, `--model` and `--reasoning-effort` (the effort
+level it runs with: `low`, `medium`, `high`, `xhigh`, `max`, ...). Under Claude
+Code the effort defaults from `CLAUDE_EFFORT`, under Codex from
+`model_reasoning_effort` in `~/.codex/config.toml`; pass it explicitly when you
+were launched with a different effort, and `unknown` only when you cannot tell. Records
 are append-only: never rewrite an existing record's `target.slug`/`target.path`;
 use `target.superseded_by` for renames. See `docs/history.md` for the format
 and `just backfill-history` for retrospectively generating records from PRs.
