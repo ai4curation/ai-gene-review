@@ -26,7 +26,16 @@ van Dijk et al. 2010 [PMID:20386715] has full text in
 `publications/PMID_20386715.md`; it records that p36p transcription is
 sporozoite-exclusive, unlike p36.
 
-The Perplexity provider remains unavailable in this workspace. The later P36 receptor-usage study and the P36/P52 complex study are bibliographic leads. The latter examines localization in *P. yoelii*. Neither citation by itself establishes native *P. berghei* surface topology. The two P36 localization claims are flagged against the original Ishino paper. [Receptor-usage study](https://pubmed.ncbi.nlm.nih.gov/28506360/) · [P36/P52 complex study](https://pubmed.ncbi.nlm.nih.gov/30547015/)
+The genetic evidence for receptor usage does not demonstrate direct receptor
+binding by either protein [PMID:28506360]. Co-immunoprecipitation supports a
+P36/P52 complex in *P. yoelii* sporozoites [PMID:30547015]. This evidence
+does not assign a biochemical activity or establish native surface exposure
+for either *P. berghei* protein.
+
+Table 1 and Figure 2 of van Dijk et al. distinguish traversal from subsequent
+development [PMID:16103357]. Figure 2 of Ploemen et al. documents the membrane
+phenotype in the double mutant [PMID:23227206]. It cannot assign an individual
+vacuole-forming activity to P52 or PBS36.
 
 On 14 December 2026, a QuickGO accession query returned two annotations each for reviewed P36 and P52 in *P. falciparum* (Q8I1Y5, Q8I1Y4) and *P. yoelii* (Q7RPW4, Q7K5V2). None of the eight was GO:0046718 or GO:0085017. As a same-stage control, CSP (P23093) had three IMP rows for GO:0085017. TRAP (A0A509AST0) had two annotations and neither term. The SPECT and CelTOS accessions A0A509APC6 and A0A509AQS4 returned no rows, so they do not inform this comparison. The decision about *P. berghei* still rests on the direct studies and their differing readouts. [QuickGO annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=Q8I1Y5,Q8I1Y4,Q7RPW4,Q7K5V2)
 
