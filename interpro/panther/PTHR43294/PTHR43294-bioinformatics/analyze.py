@@ -27,7 +27,9 @@ from ai_gene_review.etl.panther_release import (
 HERE = Path(__file__).resolve().parent
 REPO_ROOT = HERE.parents[3]
 FAMILY_ID = "PTHR43294"
-ENTRIES_CSV = REPO_ROOT / "interpro" / "panther" / FAMILY_ID / f"{FAMILY_ID}-entries.csv"
+ENTRIES_CSV = (
+    REPO_ROOT / "interpro" / "panther" / FAMILY_ID / f"{FAMILY_ID}-entries.csv"
+)
 PANTHER_DB = REPO_ROOT / ".cache" / "panther_release" / "PANTHER19.0.sqlite"
 UNIPROT_SEQ_DIR = REPO_ROOT / ".cache" / "uniprot_seq"
 SURVEY_TSV = HERE / "survey.tsv"
@@ -37,19 +39,19 @@ ANCHOR_ACC = "P05023"
 ANCHOR_AN = "AN176"
 
 ANCHOR_SITES = {
-    "a_tges_glu": 221,       # A-domain actuator phosphatase loop 218-LTGES-222 (Glu221)
-    "tm4_pegl_glu": 334,     # TM4 cation-binding site II 332-VPEGL-336 (Glu334)
-    "p_dktgt_asp": 376,      # P-domain catalytic nucleophile 376-DKTGTLT-382 (Asp376)
-    "p_dktgt_lys": 377,      # P-domain phosphoryl-stabilizing Lys377
-    "p_dktgt_thr": 378,      # P-domain Thr378
-    "n_kgape_lys": 508,      # N-domain nucleotide-binding pocket 508-KGAPE-512 (Lys508)
-    "p_tgdgvnd_asp1": 717,   # P-domain Mg2+ ligand 1 in 715-TGDGVND-721 (Asp717)
-    "p_tgdgvnd_asp2": 721,   # P-domain Mg2+ ligand 2 in 715-TGDGVND-721 (Asp721)
+    "a_tges_glu": 221,  # A-domain actuator phosphatase loop 218-LTGES-222 (Glu221)
+    "tm4_pegl_glu": 334,  # TM4 cation-binding site II 332-VPEGL-336 (Glu334)
+    "p_dktgt_asp": 376,  # P-domain catalytic nucleophile 376-DKTGTLT-382 (Asp376)
+    "p_dktgt_lys": 377,  # P-domain phosphoryl-stabilizing Lys377
+    "p_dktgt_thr": 378,  # P-domain Thr378
+    "n_kgape_lys": 508,  # N-domain nucleotide-binding pocket 508-KGAPE-512 (Lys508)
+    "p_tgdgvnd_asp1": 717,  # P-domain Mg2+ ligand 1 in 715-TGDGVND-721 (Asp717)
+    "p_tgdgvnd_asp2": 721,  # P-domain Mg2+ ligand 2 in 715-TGDGVND-721 (Asp721)
     "tm5_selectivity": 782,  # TM5 selectivity switch: Ser782 (ATP1A1-4) vs Lys793 (ATP4A) / Lys797 (ATP12A)
-    "tm5_cation_glu": 786,   # TM5 site I/II cation ligand Glu786 (779-TLTSNIPEI-787)
-    "tm6_site1": 811,        # TM6 cation/counterion residue 1: Asp811 (ATP1A1-4/ATP12A) vs Glu822 (ATP4A)
-    "tm6_asp2": 815,         # TM6 site I/III ligand 2: Asp815 (809-CIDLGTD-815)
-    "tm8_asp": 933,          # TM8 site III Na+-coordinating Asp933 (930-QWAD-933)
+    "tm5_cation_glu": 786,  # TM5 site I/II cation ligand Glu786 (779-TLTSNIPEI-787)
+    "tm6_site1": 811,  # TM6 cation/counterion residue 1: Asp811 (ATP1A1-4/ATP12A) vs Glu822 (ATP4A)
+    "tm6_asp2": 815,  # TM6 site I/III ligand 2: Asp815 (809-CIDLGTD-815)
+    "tm8_asp": 933,  # TM8 site III Na+-coordinating Asp933 (930-QWAD-933)
 }
 
 
@@ -60,7 +62,9 @@ def native_window(seq: str, pos_1based: int, left: int, right: int) -> str:
     start = max(0, pos_1based - 1 - left)
     end = min(len(seq), pos_1based + right)
     sub = seq[start:end]
-    assert "-" not in sub and "." not in sub, f"Gap character found in native slice: {sub}"
+    assert "-" not in sub and "." not in sub, (
+        f"Gap character found in native slice: {sub}"
+    )
     return f"{start + 1}-{sub}-{end}"
 
 
@@ -102,11 +106,12 @@ def classify_sequence(
     tm5_glu = res_map["tm5_cation_glu"][0]
     tm6_1 = res_map["tm6_site1"][0]
     tm6_2 = res_map["tm6_asp2"][0]
-    tm8_d = res_map["tm8_asp"][0]
 
     # Metazoan P2C pumps conserve TM5 Glu and TM6 Asp2 (or conservative Ser/Asn in rare arthropod paralogs)
     # alongside the P2C TM5 signature [TSILV][LIVMA][TS][SKNHAT][NKSR][LIV][PA]E
-    has_p2c_tm5 = bool(re.search(r"[TSILV][LIVMA][TS][SKNHAT][NKSR][LIVM][PA]E", native_seq))
+    has_p2c_tm5 = bool(
+        re.search(r"[TSILV][LIVMA][TS][SKNHAT][NKSR][LIVM][PA]E", native_seq)
+    )
     is_p2c_scaffold = tm5_glu == "E" and (tm6_2 in ("D", "N", "S")) and has_p2c_tm5
     if is_p2c_scaffold:
         if tm5_sel == "K" and tm6_1 == "E":
@@ -186,9 +191,13 @@ def main() -> None:
     assert anchor_long is not None
     anchor_seq = panther_seqs[anchor_long]
     u_anchor_seq, u_anchor_sv = load_uniprot_seq(ANCHOR_ACC)
-    assert anchor_seq == u_anchor_seq, "PANTHER19.0 P05023 sequence differs from UniProt P05023 v1"
+    assert anchor_seq == u_anchor_seq, (
+        "PANTHER19.0 P05023 sequence differs from UniProt P05023 v1"
+    )
     anchor_emb = embed_row(msa[ANCHOR_AN], anchor_seq)
-    anchor_cols = {k: column_of_position(anchor_emb, pos) for k, pos in ANCHOR_SITES.items()}
+    anchor_cols = {
+        k: column_of_position(anchor_emb, pos) for k, pos in ANCHOR_SITES.items()
+    }
 
     entries_by_acc: dict[str, dict[str, str]] = {}
     with ENTRIES_CSV.open() as fh:
@@ -213,7 +222,9 @@ def main() -> None:
         native_seq = p_seq
         seq_match = "N/A"
         if u_seq:
-            seq_match = "EXACT" if u_seq == p_seq else f"LEN_{len(p_seq)}_VS_{len(u_seq)}"
+            seq_match = (
+                "EXACT" if u_seq == p_seq else f"LEN_{len(p_seq)}_VS_{len(u_seq)}"
+            )
         assert "-" not in native_seq, f"Gap in native leaf sequence {an}"
 
         emb = embed_row(msa[an], native_seq)
@@ -223,7 +234,9 @@ def main() -> None:
             pos_1, _certain = emb[col]
             ch = msa[an][col].upper()
             if pos_1 > 0:
-                assert native_seq[pos_1 - 1] == ch, f"Residue mismatch at {an} {k}: {native_seq[pos_1 - 1]} vs {ch}"
+                assert native_seq[pos_1 - 1] == ch, (
+                    f"Residue mismatch at {an} {k}: {native_seq[pos_1 - 1]} vs {ch}"
+                )
                 res_map[k] = (ch, pos_1)
             else:
                 res_map[k] = ("-", 0)
@@ -245,17 +258,27 @@ def main() -> None:
                 "gene_symbol": entry_meta.get("gene", "") or "-",
                 "subfamily_id": sf,
                 "length_aa": str(len(native_seq)),
-                "a_tges_motif": native_window(native_seq, res_map["a_tges_glu"][1], 3, 1),
+                "a_tges_motif": native_window(
+                    native_seq, res_map["a_tges_glu"][1], 3, 1
+                ),
                 "a_tges_glu": f"{res_map['a_tges_glu'][0]}{res_map['a_tges_glu'][1] or ''}",
-                "tm4_pegl_motif": native_window(native_seq, res_map["tm4_pegl_glu"][1], 2, 2),
+                "tm4_pegl_motif": native_window(
+                    native_seq, res_map["tm4_pegl_glu"][1], 2, 2
+                ),
                 "tm4_pegl_glu": f"{res_map['tm4_pegl_glu'][0]}{res_map['tm4_pegl_glu'][1] or ''}",
-                "p_dktgt_motif": native_window(native_seq, res_map["p_dktgt_asp"][1], 0, 6),
+                "p_dktgt_motif": native_window(
+                    native_seq, res_map["p_dktgt_asp"][1], 0, 6
+                ),
                 "p_dktgt_asp": f"{res_map['p_dktgt_asp'][0]}{res_map['p_dktgt_asp'][1] or ''}",
                 "n_kgape_lys": f"{res_map['n_kgape_lys'][0]}{res_map['n_kgape_lys'][1] or ''}",
-                "p_tgdgvnd_motif": native_window(native_seq, res_map["p_tgdgvnd_asp1"][1], 2, 4),
+                "p_tgdgvnd_motif": native_window(
+                    native_seq, res_map["p_tgdgvnd_asp1"][1], 2, 4
+                ),
                 "p_tgdgvnd_asp1": f"{res_map['p_tgdgvnd_asp1'][0]}{res_map['p_tgdgvnd_asp1'][1] or ''}",
                 "p_tgdgvnd_asp2": f"{res_map['p_tgdgvnd_asp2'][0]}{res_map['p_tgdgvnd_asp2'][1] or ''}",
-                "tm5_motif": native_window(native_seq, res_map["tm5_selectivity"][1], 3, 5),
+                "tm5_motif": native_window(
+                    native_seq, res_map["tm5_selectivity"][1], 3, 5
+                ),
                 "tm5_selectivity": f"{res_map['tm5_selectivity'][0]}{res_map['tm5_selectivity'][1] or ''}",
                 "tm5_cation_glu": f"{res_map['tm5_cation_glu'][0]}{res_map['tm5_cation_glu'][1] or ''}",
                 "tm6_motif": native_window(native_seq, res_map["tm6_site1"][1], 2, 4),
@@ -289,12 +312,16 @@ def main() -> None:
                 "length_aa": str(len(u_seq)),
                 "a_tges_motif": native_window(u_seq, res_map["a_tges_glu"][1], 3, 1),
                 "a_tges_glu": f"{res_map['a_tges_glu'][0]}{res_map['a_tges_glu'][1] or ''}",
-                "tm4_pegl_motif": native_window(u_seq, res_map["tm4_pegl_glu"][1], 2, 2),
+                "tm4_pegl_motif": native_window(
+                    u_seq, res_map["tm4_pegl_glu"][1], 2, 2
+                ),
                 "tm4_pegl_glu": f"{res_map['tm4_pegl_glu'][0]}{res_map['tm4_pegl_glu'][1] or ''}",
                 "p_dktgt_motif": native_window(u_seq, res_map["p_dktgt_asp"][1], 0, 6),
                 "p_dktgt_asp": f"{res_map['p_dktgt_asp'][0]}{res_map['p_dktgt_asp'][1] or ''}",
                 "n_kgape_lys": f"{res_map['n_kgape_lys'][0]}{res_map['n_kgape_lys'][1] or ''}",
-                "p_tgdgvnd_motif": native_window(u_seq, res_map["p_tgdgvnd_asp1"][1], 2, 4),
+                "p_tgdgvnd_motif": native_window(
+                    u_seq, res_map["p_tgdgvnd_asp1"][1], 2, 4
+                ),
                 "p_tgdgvnd_asp1": f"{res_map['p_tgdgvnd_asp1'][0]}{res_map['p_tgdgvnd_asp1'][1] or ''}",
                 "p_tgdgvnd_asp2": f"{res_map['p_tgdgvnd_asp2'][0]}{res_map['p_tgdgvnd_asp2'][1] or ''}",
                 "tm5_motif": native_window(u_seq, res_map["tm5_selectivity"][1], 3, 5),
