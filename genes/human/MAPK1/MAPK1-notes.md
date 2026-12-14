@@ -32,8 +32,9 @@ and accumulates in the nucleus after activation
 [file:human/MAPK1/MAPK1-deep-research-falcon.md "ERK is predominantly
 cytoplasmic in quiescent cells and accumulates in the nucleus after activation
 by certain stimuli; nuclear ERK phosphorylates nuclear targets and contributes
-to induced gene expression programs."]. I accepted cytoplasm, cytosol, nucleus,
-and one nucleoplasm row with this stimulus-dependent caveat. Most repetitive
+to induced gene expression programs."]. Cytosol and nucleus are the core locations.
+The cytoplasm rows are TOO_GENERAL because cytosol entails cytoplasm. Nuclear
+and nucleoplasm localization carry the stimulus-dependent caveat. Most repetitive
 Reactome cytosol/nucleoplasm rows and more specific compartments remain pending
 unless later primary-source review supports a stronger decision.
 
