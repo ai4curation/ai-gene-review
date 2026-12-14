@@ -108,3 +108,12 @@ Source: go-ontology `src/ontology/go-edit.obo`, origin/master commit 1fa35227b
 | POSITIVE CONTROL `RHEA:47612` (alpha analogue) | 2 (def and xref of GO:0047228) |
 
 Conclusion: no GO term exists for either beta reaction.
+
+## 2026-12-14 revision (PR review)
+
+- GO:0016757 glycosyltransferase activity (IEA, InterPro IPR001296): changed from
+  KEEP_AS_NON_CORE to TOO_GENERAL. GO:0016758 hexosyltransferase activity, which
+  is_a GO:0016757, is asserted and kept in the same review.
+- GO:0016758 and GO:0008194 (ARBA): stay KEEP_AS_NON_CORE; reasons now say they sit
+  at the sugar (hexose) and donor (UDP-sugar) level and are as precise as the ARBA
+  rule allows.

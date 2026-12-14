@@ -74,3 +74,13 @@ broadMatch GO:0015407 ABC-type monosaccharide transporter activity. GO:0102014
 "beta-D-galactose-importing ATPase activity" is anomer-specific and its definition
 text says "beta-D-galactoside", so it does not fit cleanly either. Left as a
 suggested question.
+
+## 2026-12-14 revision (PR review)
+
+- Dropped the second core function that carried the complex-level
+  proposed_molecular_function ("ABC-type methyl-beta-D-galactoside transporter
+  activity"): MglA alone does not carry the transporter activity. The first core
+  function's description now names RHEA:72531 as the complex-level reaction backing
+  the proposal; the proposed_new_terms entry is unchanged.
+- Added a BIOLOGY knowledge gap (MF_DARK) for the missing purified MglA ATPase /
+  MglABC reconstitution, resolved by the existing suggested experiment.

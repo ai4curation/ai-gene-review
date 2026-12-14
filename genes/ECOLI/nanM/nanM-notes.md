@@ -79,3 +79,8 @@ the proposed term goes beside them under GO:0016857.
 RHEA:25233 and EC:5.1.3.24 (ENZYME 5.1.3.24 "N-acetylneuraminate epimerase" has
 the single reaction N-acetyl-alpha-neuraminate = N-acetyl-beta-neuraminate).
 Definition written in the RHEA:25233 direction.
+
+## 2026-12-14 revision (PR review)
+
+- GO:0042597 IEA row reason now states that the refinement to GO:0030288 rests on
+  the taxon (diderm E. coli) and the EXP/IDA rows, not on the SubCell keyword.

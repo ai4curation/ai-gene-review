@@ -71,15 +71,17 @@ this session.
 
 - GO:0004366 (acyl-CoA, RHEA:15325): EXP x2 (Ferri 1997, Tamada 2004, acyl-CoA
   assays) and IEA. Real in vitro activity with an artificial donor; the enzyme's
-  physiological donor is acyl-ACP. Judged a genuine secondary activity (same
-  chemistry and active site, robust rates, used to measure selectivity), so
-  KEEP_AS_NON_CORE for all three rows; the core activity is the proposed acyl-ACP
-  term.
-- GO:0016746 acyltransferase activity (IEA InterPro): TOO_GENERAL; GO:0004366,
-  kept in this review, is_a GO:0016747 is_a GO:0016746.
+  physiological donor is acyl-ACP. UniProt calls acyl-CoA an artificial in vitro
+  donor and no stromal acyl-CoA pool is shown to feed the enzyme, so this is
+  tier 2 (real in vitro activity of unknown relevance): MARK_AS_OVER_ANNOTATED for
+  all three rows (revised 2026-12-14, see below); the core activity is the
+  proposed acyl-ACP term.
+- GO:0016746 acyltransferase activity (IEA InterPro): MODIFY to the proposed
+  acyl-ACP term (revised 2026-12-14; was TOO_GENERAL via GO:0004366).
 - GO:0016024 CDP-diacylglycerol biosynthetic process (UniPathway, step 1/3):
   ACCEPT; LPA formation is the first step.
-- GO:0006650 glycerophospholipid metabolic process (InterPro): KEEP_AS_NON_CORE.
+- GO:0006650 glycerophospholipid metabolic process (InterPro): TOO_GENERAL
+  (reasoned ancestor of GO:0016024 via GO:0046341; revised 2026-12-14).
 - GO:0006655 phosphatidylglycerol biosynthetic process (TreeGrafter): downstream
   product of the plastid pathway; KEEP_AS_NON_CORE.
 - GO:0009570 chloroplast stroma: ACCEPT (stromal enzyme; transit peptide).
@@ -103,3 +105,18 @@ RHEA:15325 (acyl-CoA) and GO:0043772 by acyl phosphate; both are is_a GO:0016747
 (checked in their stanzas), so the proposal is their acyl-ACP sibling under
 GO:0016747. The RELATED synonym on GO:0004366 ("ACP:sn-glycerol-3-phosphate
 acyltransferase activity", from EC 2.3.1.15) would move to the new term.
+
+## 2026-12-14 revision (PR review)
+
+- GO:0004366 x3: re-tiered from KEEP_AS_NON_CORE (tier 1, genuine secondary
+  activity) to MARK_AS_OVER_ANNOTATED (tier 2). The tier-1 reading needs a
+  plausible physiological acyl-CoA donor in the stroma; UniProt's own CC:FUNCTION
+  calls acyl-CoA an artificial donor for in vitro reactions, and none of the
+  cached papers shows stromal acyl-CoA use.
+- GO:0006650: the earlier reason said it was not an ancestor of GO:0016024. That
+  was true only of the asserted (pre-reasoned) go-edit.obo hierarchy. QuickGO's
+  reasoned is_a ancestors of GO:0016024 include GO:0046341 CDP-diacylglycerol
+  metabolic process and GO:0006650, so the row is now TOO_GENERAL.
+- GO:0016746: was TOO_GENERAL on the strength of GO:0004366. With GO:0004366 now
+  marked over-annotated, no kept existing term entails it, so it becomes MODIFY to
+  the proposed acyl-ACP term (NTR), which would sit under GO:0016747.
