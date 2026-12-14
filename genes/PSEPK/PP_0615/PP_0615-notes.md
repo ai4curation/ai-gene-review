@@ -18,3 +18,7 @@ PAO BraG was recovered in a membrane fraction after heterologous expression. The
 PP_0615 and PAO1 BraG (P21630) share 102/229 identical aligned residues (44.5%). Their PANTHER placements are PTHR43820:SF2 and PTHR43820:SF4. The sequence comparison supports a subunit-role inference and leaves one-to-one orthology unresolved. [Reproducible comparison](../PP_0615/PP_0615-bioinformatics/RESULTS.md)
 
 Sonawane et al. assign BraDEFG to PP1140–PP1137, a separate KT2440 locus. Their expression study does not assign the PAO1 ligand spectrum to PP_0615–PP_0619. [Primary study](https://pubmed.ncbi.nlm.nih.gov/17021207/)
+
+## Two-locus comparison
+
+PP_1137 is the subfamily-matched KT2440 ortholog of PAO1 BraG. The side-by-side alignments supersede the earlier single-locus interpretation. The functional inference for PP_0615 rests on its KT2440 domain and locus. [Sequence comparison](../PP_0615/PP_0615-bioinformatics/RESULTS.md)

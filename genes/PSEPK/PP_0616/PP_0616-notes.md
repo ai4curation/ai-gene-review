@@ -26,3 +26,9 @@ The new BraF evidence supports ACCEPT for plasma membrane and places ATP hydroly
 PP_0616 and PAO1 BraF (P21629) share 109/242 identical aligned residues (45.0%). Their PANTHER placements are PTHR45772:SF3 and PTHR45772:SF11. The sequence comparison supports a subunit-role inference and leaves one-to-one orthology unresolved. [Reproducible comparison](../PP_0615/PP_0615-bioinformatics/RESULTS.md)
 
 Sonawane et al. assign BraDEFG to PP1140–PP1137, a separate KT2440 locus. Their expression study does not assign the PAO1 ligand spectrum to PP_0615–PP_0619. [Primary study](https://pubmed.ncbi.nlm.nih.gov/17021207/)
+
+## Two-locus comparison
+
+PP_1138 is the subfamily-matched KT2440 ortholog of PAO1 BraF. The side-by-side alignments supersede the earlier single-locus interpretation. The functional inference for PP_0616 rests on its KT2440 domain and locus. [Sequence comparison](../PP_0615/PP_0615-bioinformatics/RESULTS.md)
+
+The current GO:0005886 judgment is ACCEPT for peripheral association with the cytoplasmic face of the assembled importer. The earlier UNDECIDED entry records an intermediate judgment.

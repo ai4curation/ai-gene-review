@@ -1,17 +1,17 @@
-# PP_0615–PP_0619 comparison with the PAO1 Bra importer
+# Which KT2440 locus corresponds to PAO1 Bra?
 
-Run `python compare_bra.py` from this folder with Biopython installed. The script globally aligns the full-length UniProt sequences with BLOSUM62, gap opening −10 and extension −0.5. The denominator counts positions with residues in both sequences. Four PAO1 records are in the repository. For BraE the script reads [UniSave P21628 version 138](https://rest.uniprot.org/unisave/P21628?format=txt&versions=138).
+Run `python compare_bra.py` with Biopython. Each cell reports identical residues divided by aligned residue pairs in a full-length global BLOSUM62 alignment (gap opening −10, extension −0.5). Gaps are excluded from the denominator. The two KT2440 proteins in each row were aligned independently to the same PAO1 sequence.
 
-PP_0615 and PAO1 BraG (P21630) share 102/229 identical aligned residues (44.5%). Their PANTHER placements are PTHR43820:SF2 and PTHR43820:SF4.
+| PAO1 protein and subfamily | KT2440 reviewed locus | KT2440 Bra locus |
+|---|---|---|
+| BraG (P21630, PTHR43820:SF4) | PP_0615 (Q88Q80, PTHR43820:SF2): 102/229 (44.5%) | PP_1137 (Q88NR8, PTHR43820:SF4): 204/233 (87.6%) |
+| BraF (P21629, PTHR45772:SF11) | PP_0616 (Q88Q79, PTHR45772:SF3): 109/242 (45.0%) | PP_1138 (Q88NR7, PTHR45772:SF11): 221/255 (86.7%) |
+| BraE (P21628, PTHR30482:SF20) | PP_0617 (Q88Q78, PTHR30482:SF17): 96/318 (30.2%) | PP_1139 (Q88NR6, PTHR30482:SF20): 304/417 (72.9%) |
+| BraD (P21627, PTHR11795:SF371) | PP_0618 (Q88Q77, PTHR11795:SF442): 94/283 (33.2%) | PP_1140 (Q88NR5, PTHR11795:SF371): 255/307 (83.1%) |
+| BraC (P21175, PTHR47151:SF3) | PP_0619 (Q88Q76, PTHR30483:SF6): 96/343 (28.0%) | PP_1141 (Q88NR4, PTHR47151:SF3): 258/369 (69.9%) |
 
-PP_0616 and PAO1 BraF (P21629) share 109/242 identical aligned residues (45.0%). Their PANTHER placements are PTHR45772:SF3 and PTHR45772:SF11.
+PP_1137–PP_1141 match the PAO1 Bra subfamilies at all five positions and have higher sequence identity throughout. Sonawane et al. assign KT2440 BraDEFG to PP_1140–PP_1137. The PP_0615–PP_0619 locus encodes a paralogous importer. Its ATPases and permeases carry Liv-like signatures. PP_0619 and PP_1141 both carry IPR028081, but only PP_1141 carries the BraC-like cd06342 and IPR000709 signatures. PP_0619 also has a predicted Tat export signal and belongs to a different binding-protein family. The measured PAO1 ligand spectrum therefore cannot establish which amino acids PP_0619 recognizes. [KT2440 primary study](https://pubmed.ncbi.nlm.nih.gov/17021207/)
 
-PP_0617 and PAO1 BraE (P21628) share 96/318 identical aligned residues (30.2%). Their PANTHER placements are PTHR30482:SF17 and PTHR30482:SF20.
+Full-length KT2440 target records and four PAO1 records are read from their gene folders. The FASTA supplies the remaining sequences and PANTHER placements. Each header gives the UniProt entry version for retrieval from UniSave, for example [BraE version 138](https://rest.uniprot.org/unisave/P21628?format=txt&versions=138). No network access is required. PANTHER 19.0 has no IBA rows for these five review targets. The subfamilies in the table are from the UniProt cross-references.
 
-PP_0618 and PAO1 BraD (P21627) share 94/283 identical aligned residues (33.2%). Their PANTHER placements are PTHR11795:SF442 and PTHR11795:SF371.
-
-PP_0619 and PAO1 BraC (P21175) share 96/343 identical aligned residues (28.0%). Their PANTHER placements are PTHR30483:SF6 and PTHR47151:SF3.
-
-The two ATPases and two permeases each share a family with the PAO1 comparison protein but occupy different subfamilies. The binding proteins occupy different families. The KT2440 receptor PP_0619 carries the natural-amino-acid transporter binding-protein assignment PTHR30483:SF6. Its Tat export signal and IPR051010 support an exported Liv-like receptor, while PAO1 BraC has a conventional signal peptide compatible with Sec and carries cd06342 and IPR000709. PP_0619 lacks both of these BraC signatures. The comparisons support roles in an amino acid importer. They do not establish one-to-one orthology or an identical ligand range.
-
-With PANTHER 19.0, `just phylo PSEPK GENE` reports no IBA rows for each of the five genes. The release leaf index contains the five PAO1 accessions and none of the five KT2440 accessions. The placements above are from the annotated UniProt subfamilies. Sonawane et al. identify a separate KT2440 BraDEFG locus at PP1140 to PP1137. [KT2440 amino acid transport study](https://pubmed.ncbi.nlm.nih.gov/17021207/)
+QuickGO lists neither GO:0015803 nor GO:0015807 among the other's is_a/part_of ancestors. The former specifies a branched side chain and the latter L stereochemistry. The two process annotations can therefore record complementary information. [Branched-chain amino acid transport](https://www.ebi.ac.uk/QuickGO/term/GO:0015803) · [L-amino acid transport](https://www.ebi.ac.uk/QuickGO/term/GO:0015807)

@@ -20,3 +20,7 @@ PP_0619 and PAO1 BraC (P21175) share 96/343 identical aligned residues (28.0%). 
 Sonawane et al. assign BraDEFG to PP1140–PP1137, a separate KT2440 locus. Their expression study does not assign the PAO1 ligand spectrum to PP_0615–PP_0619. [Primary study](https://pubmed.ncbi.nlm.nih.gov/17021207/)
 
 A repeat of provider research on 2026-12-14 found no available Perplexity provider or agentapi executable. A manual search of KT2440 amino acid transport studies identified the separate BraDEFG locus above.
+
+## Two-locus comparison
+
+PP_1141 is the subfamily-matched KT2440 ortholog of PAO1 BraC. The side-by-side alignments supersede the earlier single-locus interpretation. The functional inference for PP_0619 rests on its KT2440 domain and locus. [Sequence comparison](../PP_0615/PP_0615-bioinformatics/RESULTS.md)
