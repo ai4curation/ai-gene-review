@@ -3,7 +3,7 @@
 ## 1. Dataset & Scope
 
 - **PANTHER 19.0 family tree**: `PANTHER:PTHR11139` (`ATAXIA TELANGIECTASIA MUTATED  ATM -RELATED`), **511 leaves** across **99 species** and **17 subfamilies**.
-- **Indexed members in `panther-members-19.0.tsv`**: **95 proteins**, all 88/95 resolved directly to leaves of the PANTHER 19.0 tree.
+- **Indexed members in `panther-members-19.0.tsv`**: **95 proteins**, 88 of 95 resolved directly to leaves of the PANTHER 19.0 tree.
 - **Anchor protein**: human ATM (`UniProtKB:Q13315`, 3,056 aa, sequence version 4; leaf `AN337` / `PTN002476674` in `PANTHER:PTHR11139:SF72`).
   -Note on UniProt cross-reference lag: `ATM` (`Q13315`) and budding-yeast `TEL1` (`P38110`) still list legacy `DR PANTHER; PTHR37079` (`PTHR37079:SF4`) in their UniProt flat files, whereas PANTHER 19.0 merged `PTHR37079` into `PTHR11139` (`Q13315` in `PTHR11139:SF72` and `P38110` in `PTHR11139:SF69`), and all PAINT IBAs for both genes propagate from `PTHR11139` nodes.
 
@@ -51,7 +51,7 @@ In raw PANTHER 19.0 MSA columns (`PTHR11139.AN.fasta`), **16 of 53 leaves** in `
 ## 4. Critical Finding 2: Complete Active-Site Degeneration Across `PTN000124276` (`SF1`, `SF105`, `SF120`)
 
 PAINT places `IRD` loss `NOT GO:0004674` (`protein serine/threonine kinase activity`) at `PANTHER:PTN000124276` (Eukaryota speciation root of the TRRAP/Tra1 clade, 102 leaves across 3 subfamilies):
-1. **`PANTHER:PTHR11139:SF1` (`TRANSFORMATION_TRANSCRIPTION DOMAIN-ASSOCIATED PROTEIN`, 98 leaves)**: Every member lacks the `DRHxxN` catalytic loop. Human `TRRAP` (`Q9Y4A5`) carries `M3531` (for `K2717`), `3690-RLNEAM-3695` (`R3690` for `D2870`, `N3692` for `H2872`, `M3695` for `N2875`), and `Y3709` (for `D2889`). Budding-yeast `TRA1` (`P38811`) carries `Q3406`, `3566-NRTEAK-3571` (`N3566`, `T3568`, `K3571`), and `E3585`. Fission-yeast SAGA-specific `tra1` (`Q9HFE8`, leaf `PTN000124318`) and NuA4-specific `tra2` (`Q10064`, leaf `PTN000124317`) carry `G`/`S`/`K` in place of `D`/`H`/`N`.
+1. **`PANTHER:PTHR11139:SF1` (`TRANSFORMATION_TRANSCRIPTION DOMAIN-ASSOCIATED PROTEIN`, 98 leaves)**: Every member lacks the `DRHxxN` catalytic loop. Human `TRRAP` (`Q9Y4A5`) carries `M3531` (for `K2717`), `3690-RLNPEM-3695` (`R3690` for `D2870`, `N3692` for `H2872`, `M3695` for `N2875`), and `Y3709` (for `D2889`). Budding-yeast `TRA1` (`P38811`) carries `Q3406`, `3566-NRTPHK-3571` (`N3566`, `T3568`, `K3571`), and `E3585`. Fission-yeast SAGA-specific `tra1` (`Q9HFE8`, leaf `PTN000124318`) carries `3538-NRIPAK-3543` (`N3538`/`I3540`/`K3543`) and NuA4-specific `tra2` (`Q10064`, leaf `PTN000124317`) carries `3494-GRSPQK-3499` (`G3494`/`S3496`/`K3499`) in place of `D`/`H`/`N`.
 2. **`PANTHER:PTHR11139:SF105` (`PHOSPHOTRANSFERASES_INOSITOL OR PHOSPHATIDYLINOSITOL KINASE`, 2 Brassicaceae leaves: *Arabidopsis* `TRA1B` `F4JPL2` / `AT4G36080` and *Brassica rapa* `M4D5A2`)**: Despite PANTHER's misleading automated enzymatic subfamily label, `F4JPL2` carries `Q3493`, `G3653-R3654-S3655`, and `K3658` — identical at every substituted position to *Arabidopsis* `TRA1A` (`F4IPJ1` in `SF1`: `Q3517`, `G3677-R3678-S3679`, `K3682`). Both `SF105` proteins are catalytically dead plant Tra1/TRRAP pseudokinase scaffolds of SAGA and NuA4, confirming that `PTN000124276 NOT GO:0004674 IRD` applies to `SF105` as well as `SF1`.
 3. **`PANTHER:PTHR11139:SF120` (`NON-SPECIFIC SERINE_THREONINE PROTEIN KINASE`, 2 angiosperm leaves: `W1P9M8`, `A0A078GRU5`)**: C-terminally truncated Tra1-clade sequences (958 aa and 2,523 aa) missing the entire PI3K/PI4K-like and FATC domains (`-` at all active-site columns).
 

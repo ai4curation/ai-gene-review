@@ -23,7 +23,9 @@ Writes `survey.tsv` and `RESULTS.md` in the same directory.
 
 from __future__ import annotations
 
+import argparse
 import csv
+import os
 import re
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -113,8 +115,17 @@ def sf_sort_key(sf_curie: str) -> tuple[int, str]:
 
 
 def main() -> None:
-    sqlite_path = REPO_ROOT / ".cache/panther_release/PANTHER19.0.sqlite"
-    members_tsv = REPO_ROOT / ".cache/panther/panther-members-19.0.tsv"
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument(
+        "--cache-dir",
+        type=Path,
+        default=Path(os.environ.get("AIGR_CACHE_DIR", str(REPO_ROOT / ".cache"))),
+        help="Path to shared .cache directory holding panther_release/ and panther/.",
+    )
+    args = parser.parse_args()
+    cache_root = args.cache_dir
+    sqlite_path = cache_root / "panther_release/PANTHER19.0.sqlite"
+    members_tsv = cache_root / "panther/panther-members-19.0.tsv"
     obo_path = REPO_ROOT / "interpro/panther/panther.obo"
 
     obo_labels = load_obo_labels(obo_path)
@@ -125,13 +136,24 @@ def main() -> None:
     msa = rel.alignment("PTHR11139")
     seqs = rel.sequences("PTHR11139")
 
-    # Map accession -> leaf AN
+    # Map accession -> leaf AN and native ungapped sequence
     acc_to_an: dict[str, str] = {}
+    acc_to_seq: dict[str, str] = {}
     for an, nd in tree.nodes.items():
         if tree.is_leaf(an) and nd.long_id:
             _, _, acc = parse_leaf_meta(nd.long_id)
             if acc:
                 acc_to_an[acc] = an
+                acc_to_seq[acc] = seqs.get(nd.long_id, "")
+
+    def motif_slice(acc: str, start_1: int, end_1: int) -> str:
+        """Extract 1-based inclusive slice directly from ungapped native UniProt sequence."""
+        seq = acc_to_seq[acc]
+        sub = seq[start_1 - 1 : end_1]
+        assert len(sub) == end_1 - start_1 + 1 and "-" not in sub, (
+            f"Invalid native slice {acc}[{start_1}..{end_1}]: {sub!r}"
+        )
+        return f"{start_1}-{sub}-{end_1}"
 
     anchor_an = acc_to_an[ANCHOR_ACC]
     anchor_seq = seqs[tree.nodes[anchor_an].long_id]
@@ -293,7 +315,7 @@ def main() -> None:
     )
     md.append(
         f"- **Indexed members in `panther-members-19.0.tsv`**: **{len(member_idx)} proteins**, "
-        f"all {sum(1 for acc in member_idx if acc in by_acc)}/{len(member_idx)} resolved directly to leaves of the PANTHER 19.0 tree."
+        f"{sum(1 for acc in member_idx if acc in by_acc)} of {len(member_idx)} resolved directly to leaves of the PANTHER 19.0 tree."
     )
     md.append(
         "- **Anchor protein**: human ATM (`UniProtKB:Q13315`, 3,056 aa, sequence version 4; leaf `AN337` / `PTN002476674` in `PANTHER:PTHR11139:SF72`)."
@@ -310,12 +332,12 @@ def main() -> None:
     )
     md.append("1. **ATP-coordinating N-lobe lysine** (`K2717` in human ATM; MSA 0-based col `2362`).")
     md.append(
-        "2. **Catalytic-loop `DRHxxN` motif** (`2870-DRHVQN-2875` in human ATM; MSA cols `2513..2518`), "
+        f"2. **Catalytic-loop `DRHxxN` motif** (`{motif_slice('Q13315', 2870, 2875)}` in human ATM; MSA cols `2513..2518`), "
         "where `D2870` is the general-base catalytic aspartate (`D2870A` abolishes ATM kinase activity, PMID:9733515), "
         "`H2872` stabilizes the catalytic loop, and `N2875` coordinates the catalytic Mg2+ ion (`N2875K` abolishes kinase activity, PMID:9733515)."
     )
     md.append(
-        "3. **Activation-loop `H[ILMV]D[LFY]` Mg2+-chelating aspartate** (`D2889` in `2887-HIDLG-2891` of human ATM; MSA col `2532`), "
+        f"3. **Activation-loop `H[ILMV]D[LFY]` Mg2+-chelating aspartate** (`D2889` in `{motif_slice('Q13315', 2887, 2891)}` of human ATM; MSA col `2532`), "
         "which sits at an invariant **+19 residue spacing** downstream of the catalytic-loop `D2870` across all active PIKK clades."
     )
     md.append("")
@@ -359,7 +381,7 @@ def main() -> None:
         "- PANTHER 19.0 anchored the C-terminal FATC domain of mammalian SMG1 (`3629-3661`) and aligned the immediately preceding C-insertion (`~3300-3530`) against the kinase domain of other PIKKs, excising SMG1's true kinase domain (`2124-2463`) as an unaligned insertion."
     )
     md.append(
-        "- In full-length human `SMG1` (`Q96Q15`), the true catalytic motifs are 100% conserved at **`K2155`**, **`2335-DRHLDN-2340`** (`D2335`, `R2336`, `H2337`, `N2340`; `D2335A` abolishes UPF1 kinase activity, PMID:11331269 / PMID:11544179), and **`2352-HIDYN-2356`** (`D2354`, exactly +19 aa after `D2335`, with `cterm_after_d_mg = 1307` aa). Accounting for this C-insertion restores **52/53 (98.1%)** active-site conservation across `PTHR11139:SF71` (the single remaining non-matching leaf is a partial draft-genome fragment)."
+        f"- In full-length human `SMG1` (`Q96Q15`), the true catalytic motifs are 100% conserved at **`K2155`**, **`{motif_slice('Q96Q15', 2335, 2340)}`** (`D2335`, `R2336`, `H2337`, `N2340`; `D2335A` abolishes UPF1 kinase activity, PMID:11331269 / PMID:11544179), and **`{motif_slice('Q96Q15', 2352, 2356)}`** (`D2354`, exactly +19 aa after `D2335`, with `cterm_after_d_mg = 1307` aa). Accounting for this C-insertion restores **52/53 (98.1%)** active-site conservation across `PTHR11139:SF71` (the single remaining non-matching leaf is a partial draft-genome fragment)."
     )
     md.append("")
     md.append("## 4. Critical Finding 2: Complete Active-Site Degeneration Across `PTN000124276` (`SF1`, `SF105`, `SF120`)")
@@ -368,7 +390,7 @@ def main() -> None:
         "PAINT places `IRD` loss `NOT GO:0004674` (`protein serine/threonine kinase activity`) at `PANTHER:PTN000124276` (Eukaryota speciation root of the TRRAP/Tra1 clade, 102 leaves across 3 subfamilies):"
     )
     md.append(
-        "1. **`PANTHER:PTHR11139:SF1` (`TRANSFORMATION_TRANSCRIPTION DOMAIN-ASSOCIATED PROTEIN`, 98 leaves)**: Every member lacks the `DRHxxN` catalytic loop. Human `TRRAP` (`Q9Y4A5`) carries `M3531` (for `K2717`), `3690-RLNEAM-3695` (`R3690` for `D2870`, `N3692` for `H2872`, `M3695` for `N2875`), and `Y3709` (for `D2889`). Budding-yeast `TRA1` (`P38811`) carries `Q3406`, `3566-NRTEAK-3571` (`N3566`, `T3568`, `K3571`), and `E3585`. Fission-yeast SAGA-specific `tra1` (`Q9HFE8`, leaf `PTN000124318`) and NuA4-specific `tra2` (`Q10064`, leaf `PTN000124317`) carry `G`/`S`/`K` in place of `D`/`H`/`N`."
+        f"1. **`PANTHER:PTHR11139:SF1` (`TRANSFORMATION_TRANSCRIPTION DOMAIN-ASSOCIATED PROTEIN`, 98 leaves)**: Every member lacks the `DRHxxN` catalytic loop. Human `TRRAP` (`Q9Y4A5`) carries `M3531` (for `K2717`), `{motif_slice('Q9Y4A5', 3690, 3695)}` (`R3690` for `D2870`, `N3692` for `H2872`, `M3695` for `N2875`), and `Y3709` (for `D2889`). Budding-yeast `TRA1` (`P38811`) carries `Q3406`, `{motif_slice('P38811', 3566, 3571)}` (`N3566`, `T3568`, `K3571`), and `E3585`. Fission-yeast SAGA-specific `tra1` (`Q9HFE8`, leaf `PTN000124318`) carries `{motif_slice('Q9HFE8', 3538, 3543)}` (`N3538`/`I3540`/`K3543`) and NuA4-specific `tra2` (`Q10064`, leaf `PTN000124317`) carries `{motif_slice('Q10064', 3494, 3499)}` (`G3494`/`S3496`/`K3499`) in place of `D`/`H`/`N`."
     )
     md.append(
         "2. **`PANTHER:PTHR11139:SF105` (`PHOSPHOTRANSFERASES_INOSITOL OR PHOSPHATIDYLINOSITOL KINASE`, 2 Brassicaceae leaves: *Arabidopsis* `TRA1B` `F4JPL2` / `AT4G36080` and *Brassica rapa* `M4D5A2`)**: Despite PANTHER's misleading automated enzymatic subfamily label, `F4JPL2` carries `Q3493`, `G3653-R3654-S3655`, and `K3658` — identical at every substituted position to *Arabidopsis* `TRA1A` (`F4IPJ1` in `SF1`: `Q3517`, `G3677-R3678-S3679`, `K3682`). Both `SF105` proteins are catalytically dead plant Tra1/TRRAP pseudokinase scaffolds of SAGA and NuA4, confirming that `PTN000124276 NOT GO:0004674 IRD` applies to `SF105` as well as `SF1`."

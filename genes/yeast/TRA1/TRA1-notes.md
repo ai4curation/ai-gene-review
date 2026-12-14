@@ -12,7 +12,7 @@
 
 - Alignment across 511 `PTHR11139` sequences (`interpro/panther/PTHR11139/PTHR11139-bioinformatics/RESULTS.md`) confirms complete loss of every catalytic residue required for ATP binding, Mg2+ chelation, and phosphoryl transfer in `TRA1` (`P38811`):
   - **N-lobe P-loop lysine** (`K2717` in human ATM): substituted by **`Gln3406` (`Q3406`)**.
-  - **Catalytic loop** (`2870-DRHVQN-2875` in human ATM): replaced by **`3566-NRTEAK-3571`** (`Asn3566` in place of catalytic `Asp`, `Thr3568` in place of `His`, `Lys3571` in place of Mg2+-liganding `Asn`).
+  - **Catalytic loop** (`2870-DRHVQN-2875` in human ATM): replaced by **`3566-NRTPHK-3571`** (`Asn3566` in place of catalytic `Asp`, `Thr3568` in place of `His`, `Lys3571` in place of Mg2+-liganding `Asn`).
   - **Activation-segment `DFG`/`DLG` aspartate** (`D2889` in human ATM): substituted by **`Glu3585` (`E3585`)**.
 - Directly corroborated biochemically by Saleh et al. (`PMID:9756893`, `"Despite the similarity of Tra1p to a group of putative protein kinases, we have not detected protein kinase activity within immunoprecipitates of Tra1p or the Ada.Spt complexes."`) and structurally by Díaz-Santín et al. (`PMID:28767037`). Accordingly, the existing negated FlyBase-assigned GOA row `NOT | enables GO:0004672` (`protein kinase activity`, `IDA`, `PMID:9756893`) is **accepted** (`ACCEPT`).
 
@@ -20,11 +20,11 @@
 
 1. **Activator-Docking Coactivator Scaffold of SAGA/SLIK and NuA4**:
    - Brown et al. (`PMID:11423663`) demonstrated by affinity chromatography and photo-cross-linking label transfer that acidic transactivation domains (Gal4p, VP16, Gcn4p, Hap4p) directly contact Tra1p in vitro and in vivo, and that C-terminal `tra1` alleles (`tra1-2`) disrupt activator binding, promoter-specific histone acetylation, and RNA polymerase II transcription.
-   - Remarkably, `TRA1-goa.tsv` currently lacks any positive Molecular Function annotation other than 38 uninformative IntAct `GO:0005515` (`protein binding`) rows against fellow SAGA/NuA4 subunits and one erroneous `contributes_to GO:0004402` (`histone acetyltransferase activity`) row. We propose two `NEW` MF annotations grounded in `PMID:11423663` and `PMID:28767037`:
+   - Remarkably, `TRA1-goa.tsv` currently lacks any positive Molecular Function annotation other than 38 uninformative IntAct `GO:0005515` (`protein binding`) rows against fellow SAGA/NuA4 subunits and one over-annotated `contributes_to GO:0004402` (`histone acetyltransferase activity`) row. We propose two `NEW` MF annotations grounded in `PMID:11423663` and `PMID:28767037`:
      - `enables GO:0003713` (`transcription coactivator activity`, `IMP`, `PMID:11423663`)
      - `enables GO:0140297` (`DNA-binding transcription factor binding`, `IDA`, `PMID:11423663`)
-2. **Erroneous `contributes_to GO:0004402` (`histone acetyltransferase activity`, `IDA`, `PMID:10911987`, `SGD`) -> `REMOVE` + `source_defects`**:
-   - Esa1p is the sole catalytic acetyltransferase subunit of NuA4 (`PMID:10487762`, `PMID:10911987`), and the trimeric Piccolo NuA4 subcomplex (`Esa1p-Epl1p-Yng2p`) catalyzes nucleosomal H4/H2A acetylation independently of Tra1p. Tra1p is the peripheral activator-docking module that recruits NuA4 to promoters (`PMID:11423663`, `PMID:28767037`) and does not contribute to the acetyltransferase active site.
+2. **Over-annotated `contributes_to GO:0004402` (`histone acetyltransferase activity`, `IDA`, `PMID:10911987`, `SGD`) -> `MARK_AS_OVER_ANNOTATED` + `source_defects` (`CHECK`)**:
+   - While SGD deliberately uses `contributes_to` for holo-NuA4 subunits, Esa1p is the sole catalytic acetyltransferase subunit of NuA4 (`PMID:10487762`, `PMID:10911987`), and the trimeric Piccolo NuA4 subcomplex (`Esa1p-Epl1p-Yng2p`) catalyzes nucleosomal H4/H2A acetylation independently of Tra1p. Tra1p is the peripheral activator-docking module that recruits NuA4 to promoters (`PMID:11423663`, `PMID:28767037`) rather than contributing to the acetyltransferase catalytic core.
 3. **Erroneous `part_of GO:0110078` (`TTT Hsp90 cochaperone complex`, `HDA`, `PMID:19040720`, `SGD`) -> `REMOVE` + `source_defects`**:
    - GO defines `GO:0110078` as *"A Hsp90 cochaperone complex acting as an adapter between Hps90 and its substrates, members of the PIKK kinase family."* In Shevchenko et al. (`PMID:19040720`), nascent Tra1p co-purified with Tel2p-Tti1p-Tti2p-Rvb1p/Rvb2p-Asa1p (termed ASTRA before TTT's PIKK-chaperone mechanism was established). Subsequent mechanistic studies (`PMID:31769470`) established that Tra1/TRRAP is a *folding client/substrate* of the Tel2-Tti1-Tti2 (TTT) cochaperone during de novo biogenesis and complex assembly, not an integral cochaperone subunit.
 4. **`GO:0046695` (`SLIK (SAGA-like) complex`) -> `KEEP_AS_NON_CORE`**:
