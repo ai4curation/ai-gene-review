@@ -40,22 +40,21 @@ BCR) RING E3 ubiquitin ligase**. Family: BACURD (BTB/POZ adapters for CUL3).
 
 ## Localization, structure, isoforms
 
-- Subcellular: **nucleus** [PMID:19125419] and **cytoplasm** (IDA
-  [PMID:30404837]); nucleoplasm by HPA immunofluorescence (GO_REF:0000052).
+- Cytoplasmic KCTD10 staining is visible in the SLC7A11 study (PMID:38959043,
+  supplementary figure S2C). The original cytoplasm IDA cites PMID:30404837 and
+  awaits a full-text check. Its abstract directly supports the mother centriole.
+  Nuclear localization is supported by PMID:19125419 and HPA reports nucleoplasm.
 - Homo-oligomer (BTB-mediated); interacts with CUL3, KCTD13, TNFAIP1, PCNA,
   POLD2. Three splice isoforms (Q9H3F6-1/-2/-3).
 
-## Curation flag — confirmed mis-citation propagated into GOA
+## UniProt reference checks
 
-The GOA annotation **GO:0160020 positive regulation of ferroptosis (IDA,
-PMID:30404837)** cites the **CEP97/ciliogenesis** paper, which contains no
-ferroptosis/SLC7A11 content (verified abstract). The correct primary source is
-**PMID:38959043** (Gou et al., *PNAS* 2024), which UniProt cites for this exact
-function. This is the same mechanically-valid-but-semantically-wrong citation
-found in GO-CAM gomodel:69729a3800005900 (USP18/SLC7A11 activity), where
-PMID:30404837 was inherited from the (correctly-cited) KCTD10 adaptor activity
-onto the antagonist node. The ferroptosis *biology is correct*; only the
-reference is wrong. Recorded in the GO:0160020 review with additional_reference_ids.
+- **Cilium assembly (GO:0045724).** The full text of PMID:29358211 examines RHOB
+  turnover and endothelial barrier function. Repoint this IDA to PMID:30404837,
+  which reports impaired ciliogenesis after depletion of the CEP97 ligase.
+- **Ferroptosis (GO:0160020).** The cited PMID:30404837 abstract concerns CEP97.
+  Check the full text before changing the reference. PMID:38959043 is a candidate
+  because its experiments link KCTD10-mediated SLC7A11 turnover to ferroptosis.
 
 ## Summary
 
