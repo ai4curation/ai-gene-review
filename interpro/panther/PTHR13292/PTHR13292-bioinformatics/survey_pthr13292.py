@@ -187,7 +187,6 @@ def main() -> None:
         committed_records[acc] = parsed
 
     anchor_seq = str(committed_records[ANCHOR_ACC]["seq"])
-    anchor_sv = int(committed_records[ANCHOR_ACC]["sv"])
     anchor_feats = find_anchor_features(anchor_seq)
 
     rel = PantherRelease(root / ".cache" / "panther_release" / "PANTHER19.0.sqlite")
