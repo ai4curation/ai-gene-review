@@ -89,7 +89,8 @@ effectors. The PAINT cytoplasm node includes GPA-12 itself among its seeds.
   regulation of gene expression (IMP).
 - ACCEPT / KEEP_AS_NON_CORE (true but generic or supporting): GO:0003924 GTPase activity (IEA);
   GO:0019001 guanyl nucleotide binding (IEA); GO:0031683 G-protein beta/gamma-subunit complex
-  binding (IEA); GO:0001664 GPCR binding (IEA); GO:0007165 signal transduction (IEA, generic).
+  binding (IEA); GO:0001664 GPCR binding (IEA).
+- TOO_GENERAL: GO:0007165 signal transduction (IEA). The accepted GO:0007186 GPCR signaling pathway entails it.
 - KEEP_AS_NON_CORE / defer: GO:0005634 nucleus (IDA) and GO:0005737 cytoplasm (IBA and IDA) — localization supported, no subcellular site of signaling assigned.
 - REMOVE / MARK_AS_OVER_ANNOTATED (over-propagated to this G12/13 worm protein):
   - GO:0007188 adenylate cyclase-modulating GPCR signaling pathway (IBA) — REMOVE: cAMP/adenylate
