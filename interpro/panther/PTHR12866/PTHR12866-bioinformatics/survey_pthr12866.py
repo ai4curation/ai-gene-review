@@ -23,7 +23,6 @@ import re
 from collections import Counter, defaultdict
 from pathlib import Path
 
-import yaml
 
 from ai_gene_review.etl.panther_release import (
     PantherRelease,
