@@ -179,84 +179,47 @@ Up to 3 rows are shown per likely-unique bucket, deduped by gene inside each buc
 
 ## Draft go-ontology#20864 Comment
 
-> We have now run a local same-gene value-loss pass for the exact
-> `GO:0007264` target set and the `GO:0051056` regulation descendants. The
-> global direct QuickGO footprint downloaded at 2026-11-29T06:18:18+00:00
-> was 485,615 exact non-NOT rows across
-> 33 target terms; the
-> repo-side reviewed sample now has
-> 404 existing target rows plus
-> 18 `NEW` target-branch proposals. In that sample,
-> 8 existing rows already propose
-> an outside-branch BP replacement and another
-> 292 have a sign-compatible, likely
-> downstream BP candidate on the same reviewed gene. Those are heuristic
-> triage matches, not guaranteed replacements: 64
-> of the 292 likely-downstream rows rest on
-> exactly one distinct downstream term and should be audited first. Conversely,
-> the 77 retained rows in likely-unique buckets
-> are inspection leads where same-gene downstream coverage was not obvious, not
-> proof that the small-GTPase term is irreducible. Another
-> 5 rows are still `UNDECIDED`;
-> 22 target rows were already judged
-> over-annotated or removable in local review.
-> The global footprint is 477,178
-> (98.26%) IEA and 932
-> (0.19%) experimental, with
-> 364,206 rows (75.00%) still
-> role-`other`, so the local role splits below should not be read as the
-> global composition.
+> We recommend obsoleting small GTPase-mediated signal transduction (`GO:0007264`),
+> its generic family-level signaling classes
+> (Ras, Rho, Rac, Cdc42, Rab, Ran, Rap, Ral and Arf), and the corresponding
+> regulation classes. Keep named pathways that use a GTPase, including septation
+> initiation signaling (`GO:0031028`) and its regulation. Please retain a parent
+> for the septation initiation network (SIN) when placing it outside this branch.
 >
-> A GEF-in-pathway/GAP-as-terminator rule would keep
-> 119 bucket-retained GEF rows in family switch terms and
-> touch 56 retained GAP/GDI rows. All
-> 45 bucket-retained GEF `MODIFY` rows
-> have 45 in-branch
-> proposed replacement rows and
-> 0 outside-branch
-> proposed replacement rows; the 39/6
-> split is the value-loss bucket order, not an outside-branch/in-branch split.
-> That GAP/GDI figure is a triage maximum rather than a direct sign rewrite:
-> Rab/ARF trafficking-cycle rows can complete or recycle a route rather than
-> oppose it, all 3 retained GDI rows in this
-> stratum are Rab-cycle rows (human `CHM`, human `GDI1`;
-> target-family split:
-> Rab: 1, small_GTPase: 2), and the
-> local role axis is projected from unreviewed `*-goa.tsv` MF rows, with
-> PANTHER/symbol fallbacks, and does not honor local MF review actions. The
-> RhoGDI case, human ARHGDIB/RhoGDI2, is outside this stratum because a
-> `GO:0003924` MF row that its review already `MODIFY`s to `GO:0005094`
-> places 4 retained Rho rows under
-> `gtpase`; RhoGDI sequestration opposes Rho signaling, so negative
-> regulation of Rho signaling is the right sign. For GAPs/GDIs,
-> 45 of those rows already have an explicit or
-> likely same-gene downstream BP candidate, while
-> 11 are in the likely-unique buckets,
-> including 5 with no kept or proposed
-> non-target BP on the same gene. By current target-term sign, the retained
-> GAP/GDI rows split into 22 negative,
-> 15 unsigned-regulation,
-> 18 base, and
-> 1 positive row.
-> The positive-signed retained GAP/GDI row (rat `Arrb1`) inherits a GAP role call from an MF source its own review already rejects: its `GO:0005096` row is `MARK_AS_OVER_ANNOTATED` because the evidence shows RhoA activation, not GAP activity.
-> These role calls are
-> provisional: 119 of the 404
-> local existing rows are still `other`, the unclassified residual, and
-> 0 Ran,
-> 0 Ral, and
-> 10 ARF local rows were reviewed
-> even though `GO:0032012` alone contributes 49,393
-> exact global rows. The broad
-> alternative is to retain/document the current branch for all switch
-> components; that preserves 377 retained
-> local rows but also keeps 300 rows
-> that should be inspected for possible same-gene downstream replacement. The
-> third option is to obsolete or discourage the family branch and map rows to
-> specific outputs; our current replacement areas are Ran -> nucleocytoplasmic
-> transport, Rab/ARF
-> -> vesicle/organelle traffic, Rho/Rac/Cdc42/Ral -> cytoskeleton/polarity/
-> adhesion/cytokinesis/traffic outputs, Ras/Rap -> MAPK/TOR/cAMP/adhesion/
-> immune/traffic outputs, and septation initiation signaling -> cytokinesis/SIN
-> output. That option needs manual handling for the 77
-> likely-unique rows, especially Ras GEF rows that currently say only that a
-> factor activates Ras in an upstream receptor pathway.
+> Our QuickGO inventory at 2026-11-29T06:18:18+00:00 found
+> 485,615 exact, non-negated annotation rows across
+> 33 terms, including 477,178 electronic
+> (IEA) and 932 experimental rows. Of the total,
+> 3,917 rows use the 4 SIN terms we would keep. The remaining
+> 481,698 use the generic terms proposed for retirement.
+> [Inventory](https://github.com/ai4curation/ai-gene-review/blob/main/projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION/summary.md)
+>
+> In our pre-rework sample of 404 existing rows,
+> 8 already proposed a process outside the branch and
+> 292 had a plausible same-gene process that still needed
+> checking against the row's own evidence. We flagged 77 for
+> possible loss of information, including 3 SIN rows. A further
+> 5 were undecided and 22 had already been
+> judged over-annotated or removable. We counted 18
+> local proposals separately from existing annotations. All 45
+> retained GEF rows marked for replacement led to terms within the branch. The
+> role counts use source molecular-function annotations before local review, with
+> PANTHER and gene-name fallbacks. [Same-gene analysis](https://github.com/ai4curation/ai-gene-review/blob/main/projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION/local_value_loss_analysis.md)
+>
+> For each GEF or GAP, name the GTPase substrate with `has_input` and link the
+> activity to the downstream process with `part_of`. Annotate the supported process
+> directly. Assign the sign of regulation from the effect of losing the regulator
+> on that process. PomBase records Gap1 acting on Ras1 in **positive regulation
+> of mating projection assembly**
+> (`GO:1902917`). For Rga4, the Cdc42 study supports positive regulation of bipolar
+> polarity (`GO:0061173`), whereas PomBase explicitly links its GAP activity on Rho2
+> to negative regulation of the cell integrity MAPK cascade (`GO:1903138`).
+> [PomBase annotations](https://github.com/ai4curation/ai-gene-review/blob/main/projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION/group_practice_pombase_case_study_terms.tsv) ·
+> [Cdc42 study](https://pubmed.ncbi.nlm.nih.gov/18328707/) · [Rho2 study](https://pubmed.ncbi.nlm.nih.gov/20164182/)
+>
+> Review each affected annotation against its source before migration. For example,
+> use a particular Rab trafficking step when the evidence identifies the route.
+> Where a paper establishes only a switch or effector interaction, preserve that
+> relationship and leave the downstream process undecided. The electronic footprint
+> makes it particularly important to review the source mappings before propagating
+> replacements.

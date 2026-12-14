@@ -3,8 +3,8 @@
 
 The inventory, local review, and value-loss passes write row-level TSVs. This
 script keeps the next layer reproducible: it turns those rows into the counts
-needed to discuss the three policy shapes in go-ontology#20864 without choosing
-among them.
+for the historical comparison of three options and the draft recommendation
+for go-ontology#20864.
 
 Run from the repository root:
 
@@ -20,7 +20,7 @@ from collections import Counter
 from pathlib import Path
 from typing import Iterable
 
-from review_existing_annotations import FAMILY_ORDER, ROLE_ORDER
+from review_existing_annotations import FAMILY_ORDER, ROLE_ORDER, term_family
 from value_loss import (
     BUCKET_ORDER,
     LIKELY_UNIQUE_BUCKETS,
@@ -716,88 +716,58 @@ def render_markdown(summary: dict[str, object]) -> str:
             "No positive-signed retained GAP/GDI target rows are present."
         )
 
+    sin_terms = [
+        row for row in global_terms_by_id.values() if term_family(row["term_id"]) == "septation"
+    ]
+    sin_rows = sum(row["count"] for row in sin_terms)
+    sin_likely_unique = family_rows_by_name["septation"]["likely_unique_rows"]
+    project_url = "https://github.com/ai4curation/ai-gene-review/blob/main/projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION"
+
     comment = f"""\
-> We have now run a local same-gene value-loss pass for the exact
-> `GO:0007264` target set and the `GO:0051056` regulation descendants. The
-> global direct QuickGO footprint downloaded at {summary["global_downloaded_at"]}
-> was {summary["global_exact_rows"]:,} exact non-NOT rows across
-> {summary["target_term_count"]} target terms; the
-> repo-side reviewed sample now has
-> {local["existing_target_rows"]} existing target rows plus
-> {local["new_target_proposals"]} `NEW` target-branch proposals. In that sample,
-> {option_c["explicit_downstream_replacements"]} existing rows already propose
-> an outside-branch BP replacement and another
-> {option_c["likely_downstream_present"]} have a sign-compatible, likely
-> downstream BP candidate on the same reviewed gene. Those are heuristic
-> triage matches, not guaranteed replacements: {local["single_term_likely_downstream_rows"]}
-> of the {option_c["likely_downstream_present"]} likely-downstream rows rest on
-> exactly one distinct downstream term and should be audited first. Conversely,
-> the {option_c["likely_unique_rows"]} retained rows in likely-unique buckets
-> are inspection leads where same-gene downstream coverage was not obvious, not
-> proof that the small-GTPase term is irreducible. Another
-> {option_c["undecided_rows"]} rows are still `UNDECIDED`;
-> {option_c["not_retained_rows"]} target rows were already judged
-> over-annotated or removable in local review.
-> The global footprint is {global_iea["count"]:,}
-> ({global_iea["share"]}%) IEA and {global_experimental["count"]:,}
-> ({global_experimental["share"]}%) experimental, with
-> {global_other_role["count"]:,} rows ({global_other_role["share"]}%) still
-> role-`other`, so the local role splits below should not be read as the
-> global composition.
+> We recommend obsoleting small GTPase-mediated signal transduction (`GO:0007264`),
+> its generic family-level signaling classes
+> (Ras, Rho, Rac, Cdc42, Rab, Ran, Rap, Ral and Arf), and the corresponding
+> regulation classes. Keep named pathways that use a GTPase, including septation
+> initiation signaling (`GO:0031028`) and its regulation. Please retain a parent
+> for the septation initiation network (SIN) when placing it outside this branch.
 >
-> A GEF-in-pathway/GAP-as-terminator rule would keep
-> {option_a["gef_retained_rows"]} bucket-retained GEF rows in family switch terms and
-> touch {option_a["gap_gdi_retained_rows"]} retained GAP/GDI rows. All
-> {option_a["gef_retained_modify_rows"]} bucket-retained GEF `MODIFY` rows
-> have {option_a["gef_retained_modify_in_branch_replacements"]} in-branch
-> proposed replacement rows and
-> {option_a["gef_retained_modify_outside_branch_replacements"]} outside-branch
-> proposed replacement rows; the {option_a["gef_retained_modify_likely_downstream_bucket_rows"]}/{option_a["gef_retained_modify_target_refinement_bucket_rows"]}
-> split is the value-loss bucket order, not an outside-branch/in-branch split.
-> That GAP/GDI figure is a triage maximum rather than a direct sign rewrite:
-> Rab/ARF trafficking-cycle rows can complete or recycle a route rather than
-> oppose it, all {option_a["gdi_retained_rows"]} retained GDI rows in this
-> stratum are Rab-cycle rows ({format_gene_list(option_a["retained_gdi_rows"])};
-> target-family split:
-> {format_count_map(option_a["gdi_retained_rows_by_family"])}), and the
-> local role axis is projected from unreviewed `*-goa.tsv` MF rows, with
-> PANTHER/symbol fallbacks, and does not honor local MF review actions. The
-> RhoGDI case, human ARHGDIB/RhoGDI2, is outside this stratum because a
-> `GO:0003924` MF row that its review already `MODIFY`s to `GO:0005094`
-> places {option_a["arhgdib_retained_rho_rows"]} retained Rho rows under
-> `gtpase`; RhoGDI sequestration opposes Rho signaling, so negative
-> regulation of Rho signaling is the right sign. For GAPs/GDIs,
-> {option_a["gap_gdi_covered_rows"]} of those rows already have an explicit or
-> likely same-gene downstream BP candidate, while
-> {option_a["gap_gdi_likely_unique_rows"]} are in the likely-unique buckets,
-> including {option_a["gap_gdi_no_other_bp_rows"]} with no kept or proposed
-> non-target BP on the same gene. By current target-term sign, the retained
-> GAP/GDI rows split into {gap_gdi_signs.get("negative", 0)} negative,
-> {gap_gdi_signs.get("regulation", 0)} unsigned-regulation,
-> {gap_gdi_signs.get("base", 0)} base, and
-> {positive_gap_gdi_count} {plural(positive_gap_gdi_count, "positive row")}.
-> {positive_gap_gdi_sentence}
-> These role calls are
-> provisional: {other_role["current_rows"]} of the {local["existing_target_rows"]}
-> local existing rows are still `other`, the unclassified residual, and
-> {family_rows_by_name["Ran"]["current_rows"]} Ran,
-> {family_rows_by_name["Ral"]["current_rows"]} Ral, and
-> {family_rows_by_name["ARF"]["current_rows"]} ARF local rows were reviewed
-> even though `GO:0032012` alone contributes {arf_regulation_term["count"]:,}
-> exact global rows. The broad
-> alternative is to retain/document the current branch for all switch
-> components; that preserves {option_b["retained_existing_rows"]} retained
-> local rows but also keeps {option_b["already_covered_or_replaced_rows"]} rows
-> that should be inspected for possible same-gene downstream replacement. The
-> third option is to obsolete or discourage the family branch and map rows to
-> specific outputs; our current replacement areas are Ran -> nucleocytoplasmic
-> transport, Rab/ARF
-> -> vesicle/organelle traffic, Rho/Rac/Cdc42/Ral -> cytoskeleton/polarity/
-> adhesion/cytokinesis/traffic outputs, Ras/Rap -> MAPK/TOR/cAMP/adhesion/
-> immune/traffic outputs, and septation initiation signaling -> cytokinesis/SIN
-> output. That option needs manual handling for the {option_c["likely_unique_rows"]}
-> likely-unique rows, especially Ras GEF rows that currently say only that a
-> factor activates Ras in an upstream receptor pathway.
+> Our QuickGO inventory at {summary["global_downloaded_at"]} found
+> {summary["global_exact_rows"]:,} exact, non-negated annotation rows across
+> {summary["target_term_count"]} terms, including {global_iea["count"]:,} electronic
+> (IEA) and {global_experimental["count"]:,} experimental rows. Of the total,
+> {sin_rows:,} rows use the {len(sin_terms)} SIN terms we would keep. The remaining
+> {summary["global_exact_rows"] - sin_rows:,} use the generic terms proposed for retirement.
+> [Inventory]({project_url}/summary.md)
+>
+> In our pre-rework sample of {local["existing_target_rows"]} existing rows,
+> {option_c["explicit_downstream_replacements"]} already proposed a process outside the branch and
+> {option_c["likely_downstream_present"]} had a plausible same-gene process that still needed
+> checking against the row's own evidence. We flagged {option_c["likely_unique_rows"]} for
+> possible loss of information, including {sin_likely_unique} SIN rows. A further
+> {option_c["undecided_rows"]} were undecided and {option_c["not_retained_rows"]} had already been
+> judged over-annotated or removable. We counted {local["new_target_proposals"]}
+> local proposals separately from existing annotations. All {option_a["gef_retained_modify_rows"]}
+> retained GEF rows marked for replacement led to terms within the branch. The
+> role counts use source molecular-function annotations before local review, with
+> PANTHER and gene-name fallbacks. [Same-gene analysis]({project_url}/local_value_loss_analysis.md)
+>
+> For each GEF or GAP, name the GTPase substrate with `has_input` and link the
+> activity to the downstream process with `part_of`. Annotate the supported process
+> directly. Assign the sign of regulation from the effect of losing the regulator
+> on that process. PomBase records Gap1 acting on Ras1 in **positive regulation
+> of mating projection assembly**
+> (`GO:1902917`). For Rga4, the Cdc42 study supports positive regulation of bipolar
+> polarity (`GO:0061173`), whereas PomBase explicitly links its GAP activity on Rho2
+> to negative regulation of the cell integrity MAPK cascade (`GO:1903138`).
+> [PomBase annotations]({project_url}/group_practice_pombase_case_study_terms.tsv) ·
+> [Cdc42 study](https://pubmed.ncbi.nlm.nih.gov/18328707/) · [Rho2 study](https://pubmed.ncbi.nlm.nih.gov/20164182/)
+>
+> Review each affected annotation against its source before migration. For example,
+> use a particular Rab trafficking step when the evidence identifies the route.
+> Where a paper establishes only a switch or effector interaction, preserve that
+> relationship and leave the downstream process undecided. The electronic footprint
+> makes it particularly important to review the source mappings before propagating
+> replacements.
 """
 
     lines = [
