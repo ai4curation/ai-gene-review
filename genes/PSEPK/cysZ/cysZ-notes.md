@@ -8,7 +8,7 @@ Assur Sanghai et al. measured sulfate flux in reconstituted Pseudomonas CysZ hom
 
 Zhang et al. observed pH- and uncoupler-sensitive sulfate uptake for E. coli CysZ and interpreted it as proton-gradient-driven transport. This E. coli result underlies the proton-dependent assignment in the CysZ family. [Zhang et al., 2014](https://pubmed.ncbi.nlm.nih.gov/24657232/)
 
-O’Connell identifies PP_0785 as cysZ in the KT2440 sulfur map. Chapter 3 describes a combined transporter phenotype, but its Table 2 omits cysZ from the ST7 genotype. That strain therefore supplies no gene-specific observation for PP_0785. [Thesis, chapters 1 and 3](https://backend.orbit.dtu.dk/ws/files/406857921/PhD_Thesis_-_Garret_William_O_Connell.pdf)
+O’Connell identifies PP_0785 as cysZ in the KT2440 sulfur map. Chapter 3 describes a combined transporter phenotype, but its Table 2 omits cysZ from the ST7 genotype. Residual growth above 100 µM sulfate is compatible with uptake through intact CysZ and provides weak indirect support. Other uptake routes remain possible; ST7 does not isolate CysZ activity. [Thesis, chapters 1 and 3](https://backend.orbit.dtu.dk/ws/files/406857921/PhD_Thesis_-_Garret_William_O_Connell.pdf)
 
 The [assimilatory sulfate reduction module](../../../modules/aps_dependent_assimilatory_sulfate_reduction.yaml) treats import as an upstream boundary. The reviewed protein acts in substrate acquisition.
 

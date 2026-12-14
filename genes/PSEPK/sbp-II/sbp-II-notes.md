@@ -17,3 +17,5 @@ O’Connell assigns CysAWU and Sbp-I/II to active sulfate uptake in KT2440. The 
 The [assimilatory sulfate reduction module](../../../modules/aps_dependent_assimilatory_sulfate_reduction.yaml) treats import as an upstream boundary. The reviewed protein acts in substrate acquisition.
 
 Evidence was reviewed manually. The FEBA lookup returned no accessible KT2440 fitness data.
+
+Only Sbp-II has the PROSITE PS00757 and InterPro IPR034408 sulfate/thiosulfate binding-site signatures. CDD cd01005 and NCBIfam NF008106 occur on both proteins. KEGG classifications provide context; the contact alignment supplies the residue-level comparison. [Reproducible analysis](../sbp-II/sbp-II-bioinformatics/RESULTS.md)
