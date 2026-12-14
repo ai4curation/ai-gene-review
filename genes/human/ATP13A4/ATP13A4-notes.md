@@ -32,3 +32,5 @@
   - Coarse `goslim_generic` terms (`GO:0005215`, `GO:0140657`, `GO:0016787`, `GO:0005768`) were not imported.
 - **`Reactome:R-HSA-5251989`** (*ATP13A4,5 transport divalent ions from extracellular region to cytosol*):
   - Outdated speculative reaction extrapolating yeast `ypk9Δ` divalent heavy-metal toxicity to plasma-membrane divalent-cation import by human `ATP13A4`/`ATP13A5`; generates erroneous `TAS` rows on `GO:0005886` (`plasma membrane`) and `GO:0019829` (`ATPase-coupled monoatomic cation transmembrane transporter activity`), both `REMOVE`d and logged in `source_defects`.
+- **Rhea2GO ABC-Transporter Mapping (`GO_REF:0000116` — `RHEA:29999` -> `GO:0015417` and `RHEA:29995` -> `GO:0015594`)**:
+  - Generic ATP-hydrolyzing polyamine/putrescine reactions (`RHEA:29999`, `RHEA:29995`) map via Rhea2GO to ABC-type GO terms (`GO:0015417` `ABC-type polyamine transporter activity`, `GO:0015594` `ABC-type putrescine transporter activity`); both `IEA` rows are marked `REMOVE` (`NOT_APPLICABLE` across `PTHR45630`) with structured `source_defects` (`WRONG_TERM`, `resource: UNIPROT`) for upstream export.
