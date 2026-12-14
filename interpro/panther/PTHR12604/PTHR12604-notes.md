@@ -140,8 +140,8 @@ protein the family matches, and the recommended action pattern for genes matchin
 family is **ACCEPT** for all five terms. There is no over-annotation to mark and nothing
 to demote to a child entry.
 
-The defect runs the other way: the family's one *Drosophila* member is **under**-annotated
-by five spurious loss assertions. Recommendation to PANTHER is to remove the five IRDs at
+The defect runs the other way: Irbp, the one leaf PAINT prunes, is **under**-annotated by
+five spurious loss assertions. Recommendation to PANTHER is to remove the five IRDs at
 PTN000288402 rather than to touch anything at the root.
 
 Separately, PANTHER should be asked to retire the "DNA HELICASE" element of the family
