@@ -19,6 +19,11 @@ and valine in Q09GQ2. This comparison uses the canonical proteins. Warrilow
 et al. modified the termini of the recombinant enzyme used in their assay.
 [J9VHT4 sequence](https://rest.uniprot.org/uniprotkb/J9VHT4.fasta) · [Q09GQ2 sequence](https://rest.uniprot.org/uniprotkb/Q09GQ2.fasta)
 
+To repeat the check, run
+`python3 genes/CRYN9/ERG11/ERG11-bioinformatics/compare_sequences.py` from
+the repository root. This reads both canonical UniProt records and reports
+the lengths, digests, identity count and each differing position.
+
 The count is the number of equal characters at corresponding positions in
 the two unmodified amino-acid strings. SHA-256 of the uppercase sequence
 without FASTA header, whitespace or terminal newline:
