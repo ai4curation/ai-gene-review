@@ -1,18 +1,19 @@
-# ATG13 notes (human, O75143)
+# Curation Notes: human ATG13 (`UniProtKB:O75143`, `PANTHER:PTHR13430:SF4`)
 
-Deep research: not run (falcon times out after 600 s in this environment and perplexity-lite is not
-installed). Review based on cached publications and the UniProt record.
+## Summary & Architecture
+- **Gene / Protein**: Human `ATG13` (`UniProtKB:O75143`, `SV=1`, canonical `O75143-1` = 517 aa; `PANTHER:PTHR13430:SF4`, leaf `PTN002491598`).
+- **Bipartite domain & SLiM organization** (verified against `ATG13-uniprot.txt` and `interpro/panther/PTHR13430/PTHR13430-bioinformatics/RESULTS.md`):
+  - **N-terminal HORMA domain (`1-191`, `PF10033` / `IPR018731`)**: Adopts a closed-Mad2 (`C-Mad2`) fold that forms an obligate heterodimer with the open-Mad2-like (`O-Mad2`) subunit `ATG101` (`PDB:5C50`, [PMID:26299944]) via a buried polar dyad (`Ser127` + `Arg133` in `O75143`; `S127H/R133D` abolishes `ATG101` binding) and recruits the C-terminal `HDIR` tail of `ATG9A` lipid scramblase trimers via a hydrophobic groove (`Trp50` + `Tyr118` in `O75143`, `PDB:8DO8`, [PMID:36791199]; `Y118D` abolishes `ATG9A` recruitment and mitophagy flux rescue).
+  - **C-terminal intrinsically disordered region (`192-517`)**: Scaffolds `RB1CC1`/`FIP200` (`363-460`, [PMID:40442316], [PMID:40552710]), binds `GABARAP`/`MAP1LC3A/B/C` via an acidic `LIR` motif (`442-DDFVMI-447`, core anchors `Phe444` and `Ile447`, `PDB:3WAN`/`6HYN`, [PMID:23043107], [PMID:24290141]), and tethers/activates `ULK1`/`ULK2` via C-terminal tandem `MIT`-interacting motifs (`MIM`, `460-517`, critical hydrophobic pairs `Leu495`+`Leu499` and `Phe509`+`Phe512`, `PDB:8SOI`, [PMID:40442316]).
+- **Isoform & Coordinate Disambiguation**:
+  - Canonical `O75143-1` (517 aa) vs `O75143-2` (`480 aa`, lacking `265-301`): `ULK1`-mediated mitophagy site reported as `Ser318` in `O75143-2` ([PMID:21855797]) maps to **`Ser355`** (`352-VSNSSE-357`) in canonical `O75143-1`.
+  - `O75143-3` (`405 aa`, `VSP_002431` + `VSP_002432` + `VSP_002433` `Delta443..517`, lacking both the `FVMI` `LIR` and the entire C-terminal `ULK1`/`ULK2`-binding `MIM`), `O75143-4` (`401 aa`, `VSP_044503` `Delta1..79` + `VSP_044504` `Delta263..299`, deleting the N-terminal 79 residues of the HORMA domain including `Trp50`), and `O75143-5` (`550 aa`, `VSP_044640` central IDR insertion).
+  - Mouse `Atg13` (`Q91YI1`, 516 aa) `mTORC1` site **`Ser258`** (`254-SFSTSP-259`, [PMID:26801615]) corresponds to human **`Ser259`** (`255-SFSTSP-260`); human residue `258` is `Thr258`. `AMPK`-modulated **`Ser224`** (`221-PSSSPMH-227`) is identical in numbering between human and mouse.
 
-## Key findings
-- Subunit of ULK1-ATG13-FIP200 complex [PMID:19211835 "Atg13, which forms a stable approximately 3-MDa protein complex with ULK1 and FIP200"]; on isolation membrane and essential for autophagosome formation [PMID:19211835 "Atg13 localizes on the autophagic isolation membrane and is essential for autophagosome formation."].
-- Activates ULK and bridges to FIP200 [PMID:19225151 "The binding of Atg13 stabilizes and activates ULK and facilitates the phosphorylation of FIP200 by ULK"].
-- ATG101 binds via ATG13 HORMA [PMID:19597335; PMID:26299944].
-- LIR binds LC3 isoforms [PMID:24290141].
-- Mitophagy: recruited to damaged mitochondria after ULK1 phosphorylation [PMID:21855797].
-- ULK1C:PI3KC3-C1 supercomplex; contacts mainly FIP200 with VPS15/ATG14/BECN1 [PMID:40442316].
-- The lipidation paper itself says ATG13 "may not be essential for the lipidation of LC3" [PMID:19225151].
-
-## Decisions
-- Class III PI3K complex (IPI), autophagosome (IBA), regulation of protein lipidation, piecemeal microautophagy of nucleus (IBA, yeast route) and the obsolete parkin-screen term: MARK_AS_OVER_ANNOTATED.
-- Obsolete PAS membrane -> MODIFY to phagophore assembly site.
-- Core MF: protein kinase regulator activity (GO:0019887) in Atg1/ULK1 kinase complex, matching worm atg-13.
+## Key Annotation & Audit Decisions (`99` `existing_annotations` covering all `100` GOA rows; 1 exact-duplicate `GO:0005515` `IPI` `PMID:19597335` `Q9BSB4` pair collapsed)
+- **Core functions & module alignment**: Retained `GO:0019887` (`protein kinase regulator activity`) + `GO:0019209` (`kinase activator activity`), `GO:0000045` (`autophagosome assembly`), `GO:0000423` (`mitophagy`), `GO:0000407` (`phagophore assembly site`), `GO:0005829` (`cytosol`), and `GO:1990316` (`Atg1/ULK1 kinase complex`), conforming with `modules/autophagosome_core_biogenesis.yaml` and `modules/metazoan_autophagosome_biogenesis.yaml`.
+- **`GO:0005737` (`cytoplasm`, `IC` `PMID:29487085`)**: Set to `TOO_GENERAL` because `GO:0005829` (`cytosol`) and `GO:0000407` (`phagophore assembly site`) are accepted.
+- **`GO:0005776` (`autophagosome`, `IBA`)**: Set to `KEEP_AS_NON_CORE` (transient association with nascent autophagic membranes prior to closure; aligns with `PTHR13430-review.yaml` `FAMILY_WIDE` assessment).
+- **`GO:0034727` (`piecemeal microautophagy of the nucleus`, `IBA`)**: Set to `MARK_AS_OVER_ANNOTATED` (`PROPAGATION_BAD` / `LINEAGE_OR_TAXON_MISMATCH`), quoting `ATG13-phylo.yaml` and [PMID:18701704].
+- **`GO:0035032` (`phosphatidylinositol 3-kinase complex, class III`, `IPI` `PMID:40442316`)**: Set to `REMOVE` with `COMPLEX_PORTAL` `source_defects` (`REPOINT` -> `GO:1990316`); [PMID:40442316] shows `FIP200` bridges `ULK1C` to `PI3KC3-C1` while `ATG13-ATG101` does not bind `PI3KC3-C1`.
+- **Affinage audit (`ATG13-deep-research-affinage.md`)**: Recorded `LOW_QUALITY` correctness and 4 `AFFINAGE` `source_defects` for mouse `Ser258` -> human `Ser259` drift, budding-yeast `Atg14`/`Atg17`/`Vac8`-lipid-binding/`PKA`/`Mec1` conflation (`GO:0008289`), and malformed `PMID:bio_...` citation tokens.
