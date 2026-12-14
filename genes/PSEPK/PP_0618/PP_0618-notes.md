@@ -14,3 +14,11 @@ KT2440 PP_0618 and Pseudomonas aeruginosa PAO1 BraD (P21627) share 94 identical 
 Hoshino and colleagues reconstituted transport with the five P. aeruginosa Bra components. The complex transported leucine, alanine and threonine, and leucine uptake required internal ATP. The KT2440 five-gene locus supports transfer of the subunit roles. Its individual substrate affinities have not been measured. [Reconstitution study](https://pubmed.ncbi.nlm.nih.gov/1400443/)
 
 The complete reviewed E. coli location record is stored verbatim in [the gene evidence folder](homologs/P0AEX7-uniprot.txt). The file can be retrieved byte-for-byte from [UniSave entry version 132](https://rest.uniprot.org/unisave/P0AEX7?format=txt&versions=132).
+
+TreeGrafter node PTN001248729 lists GO:0005886, GO:0022857 and GO:0055085. The PANTHER 19.0 PAINT release of 2026-08-28 assigns these terms to PTHR11795:AN52. Its row in the release table reads
+
+```text
+PTHR11795:AN52	PTHR11795:SF442  GO:0005886;GO:0022857;GO:0055085;  PC00046;	PTN001248729
+```
+
+[TreeGrafter annotation table, 2026-08-28](https://data.pantherdb.org/ftp/downloads/paint/19.0/2026-08-28/PAINT_TreeGrafter_Annotations_TOTAL.txt.gz)
