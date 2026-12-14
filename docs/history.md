@@ -283,3 +283,19 @@ The record gets `unknown` when no log of its tool covers it (Claude Code on
 the web, GitHub Actions, Antigravity), when matched sessions disagree, when
 the log predates the effort field, or when the record's `model` contradicts
 the log. The insertion edits one line and checks that nothing else changed.
+
+Options:
+
+- `--correct-models` sets a record's `model` to the model its matched log ran
+  when the two differ (e.g. `gpt-6` run as `gpt-6-astra`), and takes the
+  log's effort. It does so only when every matched session is on one host and
+  ran one model; otherwise the record keeps its model and stays `unknown`.
+- `--model-report FILE` lists every record whose `model` differs from its
+  matched log, with the log's models, host and the outcome.
+- `--revisit-unknown` re-matches records already marked `unknown`, for
+  example after indexing another host's logs, and changes only those the new
+  evidence resolves. `unknown` therefore means "not determined from the logs
+  indexed so far", not "unknowable".
+- The coverage summary splits records by where the log was found
+  (`by_log_source`, e.g. `codex/rosalind`, `codex/mac`, `codex/unmatched`)
+  and reports `would_change`, the number of records an `--apply` run edits.

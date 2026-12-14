@@ -284,3 +284,27 @@ def test_claude_sidechain_effort_does_not_leak_into_main_loop(tmp_path):
     transcript.write_text("\n".join(json.dumps(d) for d in (main, side, result)) + "\n", encoding="utf-8")
     refs = session_index.index_claude_transcript(transcript)["refs"]
     assert refs["history/other/x/a.yaml"] == ["create", "2026-10-01T04:00:01.000Z", "claude-opus-5-5", "xhigh"]
+
+
+def test_correct_models_sets_log_model_and_effort(world):
+    """--correct-models takes both effort and model from a single matched log."""
+    rec = world["repo"] / world["recs"]["created"]
+    rec.write_text(rec.read_text().replace("model: gpt-6", "model: GPT-5"))
+    base = ["history-effort", "backfill", "--index", str(world["index"]), "--history-dir", str(world["repo"] / "history")]
+    plain = CliRunner().invoke(app, base)
+    assert "models_corrected: 0" in plain.output
+    result = CliRunner().invoke(app, [*base, "--correct-models", "--apply"])
+    assert result.exit_code == 0, result.output
+    assert "models_corrected: 1" in result.output
+    actor = yaml.safe_load(rec.read_text())["session"]["actors"][0]
+    assert (actor["model"], actor["reasoning_effort"]) == ("gpt-6", "xhigh")
+    assert rec.read_text().count("model:") == 1
+
+
+def test_correct_models_leaves_multi_host_matches_unknown():
+    refs = [
+        backfill.Ref("a:1", "codex", "a", "create", "2026-10-01T01:00:00Z", "gpt-6-astra", "high", None, None),
+        backfill.Ref("b:2", "codex", "b", "create", "2026-10-01T01:00:05Z", "gpt-rosalind-5.5", "high", None, None),
+    ]
+    m = backfill.decide("p", "codex", "gpt-6", "2026-10-01T01:00:00Z", refs, correct_models=True)
+    assert (m.effort, m.method, m.corrected_model) == ("unknown", "model_mismatch", None)

@@ -54,6 +54,13 @@ def backfill_cmd(
         bool,
         typer.Option(help="Re-match records already marked unknown (e.g. after indexing another host)"),
     ] = False,
+    correct_models: Annotated[
+        bool,
+        typer.Option(
+            help="Set a record's model to its matched log's model when they differ "
+            "(only when the log is on one host and ran one model)"
+        ),
+    ] = False,
     apply: Annotated[bool, typer.Option(help="Write reasoning_effort into the records")] = False,
     report: Annotated[
         Optional[Path], typer.Option(help="Write a YAML coverage report here")
@@ -79,7 +86,7 @@ def backfill_cmd(
     # Match everything before writing anything, so an error part-way through
     # leaves the records untouched.
     for f, record, match in backfill.match_records(
-        history_dir.resolve(), refs, root, revisit_unknown
+        history_dir.resolve(), refs, root, revisit_unknown, correct_models
     ):
         if match is None:
             continue
@@ -93,7 +100,7 @@ def backfill_cmd(
                 json.dumps({**match.__dict__, "log_source": match.log_source}) + "\n"
             )
         current = record["session"]["actors"][backfill.agent_index(record)].get("reasoning_effort")
-        if current != match.effort:
+        if current != match.effort or match.corrected_model:
             to_apply.append((f, record, match))
     if match_fh:
         match_fh.close()
@@ -108,6 +115,7 @@ def backfill_cmd(
         )
     summary["months"] = month or "all"
     summary["agent"] = agent or "all"
+    summary["would_change"] = len(to_apply)
     summary["applied"] = len(to_apply) if apply else 0
     text = yaml.safe_dump(summary, sort_keys=False)
     if report:

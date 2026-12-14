@@ -141,6 +141,7 @@ class Match:
     hosts: list[str] = field(default_factory=list)
     record_model: str | None = None
     log_models: list[str] = field(default_factory=list)
+    corrected_model: str | None = None
 
     @property
     def log_source(self) -> str:
@@ -218,14 +219,41 @@ def mentioned_near(ref: Ref, record_time: datetime) -> bool:
 
 
 def decide(
-    path: str, family: str | None, record_model: str | None, record_ts: str, refs: list[Ref]
+    path: str,
+    family: str | None,
+    record_model: str | None,
+    record_ts: str,
+    refs: list[Ref],
+    correct_models: bool = False,
 ) -> Match:
-    """Like :func:`_decide`, also recording where the log was found and its models."""
-    match, chosen = _decide(path, family, record_model, record_ts, refs)
+    """Like :func:`_decide`, also recording where the log was found and its models.
+
+    With ``correct_models``, a record whose model differs from its matched
+    log is corrected to the log's model and takes the log's effort, but only
+    when every matched session is on one host and ran one model. Records whose
+    matched logs span hosts or models keep their model and stay ``unknown``.
+
+    >>> r = Ref("h:s", "codex", "h", "create", "2026-10-04T06:38:00Z", "gpt-rosalind-5.5", "xhigh", None, None)
+    >>> m = decide("p", "codex", "GPT-5", "2026-10-04T06:37:32Z", [r])
+    >>> m.effort, m.corrected_model
+    ('unknown', None)
+    >>> m = decide("p", "codex", "GPT-5", "2026-10-04T06:37:32Z", [r], correct_models=True)
+    >>> m.effort, m.method, m.corrected_model
+    ('xhigh', 'created', 'gpt-rosalind-5.5')
+    """
+    match, chosen = _decide(path, family, None if correct_models else record_model, record_ts, refs)
     match.family = family
     match.record_model = record_model
     match.hosts = sorted({r.host for r in chosen})
     match.log_models = sorted({r.model for r in chosen if r.model})
+    if correct_models and match.model_disagrees:
+        single = len(match.hosts) == 1 and len(match.log_models) == 1
+        if single and match.effort != UNKNOWN:
+            match.corrected_model = match.log_models[0]
+        elif match.effort != UNKNOWN:
+            # Matched logs span hosts or models: keep the model, stay unknown.
+            match.effort, match.method = UNKNOWN, "model_mismatch"
+            match.note = f"record model {record_model} vs logs {match.log_models} on {match.hosts}"
     return match
 
 
@@ -303,7 +331,11 @@ def agent_index(record: dict, where: str = "record") -> int:
 
 
 def match_records(
-    history_dir: Path, refs: dict[str, list[Ref]], root: Path, revisit_unknown: bool = False
+    history_dir: Path,
+    refs: dict[str, list[Ref]],
+    root: Path,
+    revisit_unknown: bool = False,
+    correct_models: bool = False,
 ) -> Iterator[tuple[Path, dict, Match | None]]:
     """Yield ``(file, record, match)``; ``match`` is None when nothing to do.
 
@@ -324,15 +356,20 @@ def match_records(
             continue
         rel = f.relative_to(root).as_posix()
         yield f, record, decide(
-            rel, record_family(record), a.get("model"), record["session"]["timestamp"], refs.get(rel, [])
+            rel,
+            record_family(record),
+            a.get("model"),
+            record["session"]["timestamp"],
+            refs.get(rel, []),
+            correct_models,
         )
 
 
-def set_effort_text(text: str, actor: int, effort: str) -> str:
-    """Set ``reasoning_effort`` on the ``actor``-th entry of ``session.actors``.
+def set_effort_text(text: str, actor: int, effort: str, key: str = "reasoning_effort") -> str:
+    """Set ``key`` (default ``reasoning_effort``) on the ``actor``-th entry of ``session.actors``.
 
-    Replaces an existing ``reasoning_effort`` line in that entry, or appends
-    one as its last key. Only that line changes; the rest is byte-identical.
+    Replaces an existing ``key`` line in that entry, or appends one as its
+    last key. Only that line changes; the rest is byte-identical.
 
     >>> rec = '''session:
     ...   id: x
@@ -386,9 +423,9 @@ def set_effort_text(text: str, actor: int, effort: str) -> str:
     while hi > lo + 1 and not lines[hi - 1].strip():
         hi -= 1
     key_indent = " " * (item_indent + 2)
-    new_line = f"{key_indent}reasoning_effort: {effort}\n"
+    new_line = f"{key_indent}{key}: {effort}\n"
     for i in range(lo, hi):
-        if lines[i].startswith(f"{key_indent}reasoning_effort:"):
+        if lines[i].startswith(f"{key_indent}{key}:"):
             lines[i] = new_line
             return "".join(lines)
     if not lines[hi - 1].endswith("\n"):
@@ -403,6 +440,11 @@ def apply_match(f: Path, record: dict, match: Match) -> None:
     new_text = set_effort_text(f.read_text(encoding="utf-8"), idx, match.effort)
     expected = copy.deepcopy(record)
     expected["session"]["actors"][idx]["reasoning_effort"] = match.effort
+    if match.corrected_model:
+        if "model" not in record["session"]["actors"][idx]:
+            raise ValueError(f"{f}: a model correction needs an existing model field")
+        new_text = set_effort_text(new_text, idx, match.corrected_model, key="model")
+        expected["session"]["actors"][idx]["model"] = match.corrected_model
     if yaml.safe_load(new_text) != expected:
         raise ValueError(f"{f}: setting reasoning_effort changed other content")
     f.write_text(new_text, encoding="utf-8")
@@ -421,6 +463,7 @@ def summarize(matches: list[Match]) -> dict:
             for src, _ in Counter(m.log_source for m in matches).most_common()
         },
         "model_disagreements": sum(1 for m in matches if m.model_disagrees),
+        "models_corrected": sum(1 for m in matches if m.corrected_model),
     }
 
 
@@ -434,6 +477,7 @@ def model_disagreements(matches: list[Match]) -> list[dict]:
             "log_source": m.log_source,
             "method": m.method,
             "effort": m.effort,
+            "corrected_model": m.corrected_model,
         }
         for m in matches
         if m.model_disagrees
