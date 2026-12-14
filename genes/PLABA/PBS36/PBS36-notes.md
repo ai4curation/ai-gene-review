@@ -25,13 +25,9 @@ in liver-infective sporozoites" framing for P36 by recording that p36 is
 transcribed in gametocytes and sporozoites; it disrupts p36 and reports normal
 fertilization and mosquito-stage development.
 
-An attempted Perplexity-lite deep-research run failed because that provider is
-not configured in this checkout. The curation in this PR is therefore limited
-to the Swiss-Prot records and the cached PMID:16313615, PMID:16103357,
-PMID:20386715 and PMID:23227206 records. Manual search found later, uncached
-work on P36 host-receptor usage and the P36/P52 complex, so the MF knowledge
-gap here is intentionally limited to the direct P. berghei activity or complex
-left unresolved by the cached local evidence.
+The Perplexity provider remains unavailable in this workspace. The later P36 receptor-usage study and the P36/P52 complex study are bibliographic leads. The latter examines localization in *P. yoelii*. Neither citation by itself establishes native *P. berghei* surface topology. The two P36 localization claims are flagged against the original Ishino paper. [Receptor-usage study](https://pubmed.ncbi.nlm.nih.gov/28506360/) · [P36/P52 complex study](https://pubmed.ncbi.nlm.nih.gov/30547015/)
+
+On 14 December 2026, a QuickGO accession query returned two annotations each for reviewed P36 and P52 in *P. falciparum* (Q8I1Y5, Q8I1Y4) and *P. yoelii* (Q7RPW4, Q7K5V2). None of the eight was GO:0046718 or GO:0085017. As a same-stage control, CSP (P23093) had three IMP rows for GO:0085017. TRAP (A0A509AST0) had two annotations and neither term. The SPECT and CelTOS accessions A0A509APC6 and A0A509AQS4 returned no rows, so they do not inform this comparison. The decision about *P. berghei* still rests on the direct studies and their differing readouts. [QuickGO annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=Q8I1Y5,Q8I1Y4,Q7RPW4,Q7K5V2)
 
 ## Curation decisions
 
@@ -47,10 +43,4 @@ left unresolved by the cached local evidence.
 - Do not add `GO:0085017` entry into host cell by a symbiont-containing vacuole.
   The P36/P52 phenotypes suggest defective productive invasion or PVM formation,
   but the participation of P36 in that membrane-remodeling step is still not
-  resolved. BP1, RH2b and RIPR are not controlling because their perturbation
-  phenotypes directly score erythrocyte invasion, whereas P36/P52's accessible
-  local evidence conflicts over whether the block is before entry or after
-  hepatocyte infection; PF12 is weaker because it only had localization.
-- Do not add `GO:0009897` external side of plasma membrane for P36. Unlike P52,
-  the Q4Z4D1 record has no GPI-anchor feature, and the current evidence stops
-  at "cell surface".
+  resolved.
