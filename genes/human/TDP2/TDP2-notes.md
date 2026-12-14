@@ -34,3 +34,5 @@ neurons. The direct molecular role remains TOP2-DNA break repair.
 immunofluorescence result as "Mainly localized to the nucleoplasm and nuclear bodies"
 and lists "Nucleoplasm (supported), Nuclear bodies (supported)" as the main locations
 for HPA074011.
+
+Human Protein Atlas subcellular record for HPA074011: https://www.proteinatlas.org/ENSG00000111802-TDP2/subcellular
