@@ -11,7 +11,7 @@
 
 The previous assessment left the plasma membrane row UNDECIDED. The KT2440 UniProt record identifies a LivG-like ATPase and provides no localization measurement or evidence of membrane attachment. The core function describes ATP coupling.
 
-## 2026-12-14 ortholog evidence
+## 2026-12-14 homolog evidence
 
 KT2440 PP_0616 and Pseudomonas aeruginosa PAO1 BraF (P21629) share 109 identical residues across 242 aligned residue pairs. Counts come from a global alignment of the full-length UniProt sequences with Biopython PairwiseAligner, BLOSUM62, gap opening −10 and gap extension −0.5. The pairs exclude gaps. [Reviewed BraF annotation](../../PSEAE/braF/braF-ai-review.yaml)
 
@@ -22,3 +22,7 @@ PAO BraF was recovered in a membrane fraction after heterologous expression. The
 PTHR45772 describes an ATPase component of an ABC transporter for natural amino acids. The motor family supports ATP coupling, while the substrate-binding protein helps determine ligand range. The transporter could accept substrates beyond branched-chain amino acids.
 
 The new BraF evidence supports ACCEPT for plasma membrane and places ATP hydrolysis at the membrane-associated complex.
+
+PP_0616 and PAO1 BraF (P21629) share 109/242 identical aligned residues (45.0%). Their PANTHER placements are PTHR45772:SF3 and PTHR45772:SF11. The sequence comparison supports a subunit-role inference and leaves one-to-one orthology unresolved. [Reproducible comparison](../PP_0615/PP_0615-bioinformatics/RESULTS.md)
+
+Sonawane et al. assign BraDEFG to PP1140–PP1137, a separate KT2440 locus. Their expression study does not assign the PAO1 ligand spectrum to PP_0615–PP_0619. [Primary study](https://pubmed.ncbi.nlm.nih.gov/17021207/)

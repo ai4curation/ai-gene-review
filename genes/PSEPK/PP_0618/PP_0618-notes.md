@@ -7,7 +7,7 @@
 - PP_0618 is curated as the LivH-like inner-membrane permease of the PP_0615-PP_0619 predicted branched-chain amino acid ABC importer. InterPro `IPR052157`, PANTHER `PTHR11795`, and seven predicted transmembrane helices support a BCAA permease subunit role.
 - GOA stopped at generic transmembrane transporter/activity rows; the LivH-family evidence supports new branched-chain amino acid transport annotations for this permease.
 
-## 2026-12-14 ortholog evidence
+## 2026-12-14 homolog evidence
 
 KT2440 PP_0618 and Pseudomonas aeruginosa PAO1 BraD (P21627) share 94 identical residues across 283 aligned residue pairs. Counts come from a global alignment of the full-length UniProt sequences with Biopython PairwiseAligner, BLOSUM62, gap opening −10 and gap extension −0.5. The pairs exclude gaps. [Reviewed BraD annotation](../../PSEAE/braD/braD-ai-review.yaml)
 
@@ -22,3 +22,7 @@ PTHR11795:AN52	PTHR11795:SF442  GO:0005886;GO:0022857;GO:0055085;  PC00046;	PTN0
 ```
 
 [TreeGrafter annotation table, 2026-08-28](https://data.pantherdb.org/ftp/downloads/paint/19.0/2026-08-28/PAINT_TreeGrafter_Annotations_TOTAL.txt.gz)
+
+PP_0618 and PAO1 BraD (P21627) share 94/283 identical aligned residues (33.2%). Their PANTHER placements are PTHR11795:SF442 and PTHR11795:SF371. The sequence comparison supports a subunit-role inference and leaves one-to-one orthology unresolved. [Reproducible comparison](../PP_0615/PP_0615-bioinformatics/RESULTS.md)
+
+Sonawane et al. assign BraDEFG to PP1140–PP1137, a separate KT2440 locus. Their expression study does not assign the PAO1 ligand spectrum to PP_0615–PP_0619. [Primary study](https://pubmed.ncbi.nlm.nih.gov/17021207/)
