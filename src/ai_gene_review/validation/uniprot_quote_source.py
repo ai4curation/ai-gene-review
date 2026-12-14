@@ -81,7 +81,7 @@ import re
 from dataclasses import dataclass
 from functools import lru_cache
 from pathlib import Path
-from typing import Any, Dict, FrozenSet, List, Optional, Tuple
+from typing import Any, Dict, FrozenSet, List, Optional, Set, Tuple
 
 import yaml
 
@@ -816,10 +816,18 @@ def quote_source_findings(data: Any, project_root: Path = PROJECT_ROOT) -> List[
 
 
 #: Quote findings that mean the quote is a label or an unvetted prediction,
-#: not evidence: the checks ``LABEL_ONLY_CHECK`` counts.
-LABEL_CHECKS = frozenset({UNVETTED_CHECK, FIELD_CHECK, DR_GO_CHECK})
+#: not evidence: the checks ``LABEL_ONLY_CHECK`` counts. ``EXISTENCE_CHECK``
+#: is raised only where a quote supports accepting a function (an ACCEPT or
+#: NEW row, or a core function), so counting it never touches a row that cites
+#: protein existence to argue an annotation rests on prediction.
+#: ``DR_FAMILY_CHECK`` is not counted: a family line is fair support for
+#: membership.
+LABEL_CHECKS = frozenset({UNVETTED_CHECK, FIELD_CHECK, DR_GO_CHECK, EXISTENCE_CHECK})
 
-_SUPPORTED_BY = re.compile(r"^((existing_annotations\[\d+\]\.review|core_functions\[\d+\])\.supported_by)\[(\d+)\]")
+#: The claims ``LABEL_ONLY_CHECK`` judges. Anchored on the claim's own
+#: ``supported_by``, so ``review.source_defects[].supported_by`` (where a name
+#: or species line is the evidence of a wrong With/From) is out of scope.
+_SUPPORTED_BY = re.compile(r"^((?:existing_annotations\[\d+\]\.review|core_functions\[\d+\])\.supported_by)\[(\d+)\]")
 
 
 def _supported_by_items(data: Any) -> Dict[str, int]:
@@ -853,6 +861,12 @@ def label_only_support_findings(data: Any, findings: List[QuoteFinding]) -> List
     core function in which every item has a ``LABEL_CHECKS`` finding. One real
     item clears the claim; the flagged items then stay per-quote warnings.
 
+    *findings* are taken before the local-quote baseline downgrade on
+    purpose: a grandfathered quote is still a label, and a claim with nothing
+    else behind it has no evidence however old the quote is. A quote that
+    cannot be located in its record has no finding and counts as an item;
+    the supporting-text check reports it.
+
     >>> data = {"core_functions": [{"supported_by": [{}, {}]}]}
     >>> def f(i, check):
     ...     return QuoteFinding(f"core_functions[0].supported_by[{i}].supporting_text", "x", check, (), "q")
@@ -863,13 +877,13 @@ def label_only_support_findings(data: Any, findings: List[QuoteFinding]) -> List
     >>> label_only_support_findings(data, [f(0, FIELD_CHECK), f(1, DR_FAMILY_CHECK)])
     []
     """
-    flagged: Dict[str, set] = {}
+    flagged: Dict[str, Set[int]] = {}
     for finding in findings:
         if finding.check_type not in LABEL_CHECKS:
             continue
         m = _SUPPORTED_BY.match(finding.path)
         if m:
-            flagged.setdefault(m.group(1), set()).add(int(m.group(3)))
+            flagged.setdefault(m.group(1), set()).add(int(m.group(2)))
     return [
         claim for claim, n in _supported_by_items(data).items()
         if len(flagged.get(claim, ())) == n
@@ -919,9 +933,12 @@ def validate_uniprot_quote_sources(
 ) -> None:
     """Report UniProt quotes that are unvetted predictions, labels or only cross-references.
 
-    A quote of only ``DR   GO;`` lines is an error unless it is listed for
-    *yaml_file* in ``conf/local_quote_baseline.yaml`` (quotes that predate the
-    check), when it is a warning; every other finding is a warning.
+    Two findings are errors. A quote of only ``DR   GO;`` lines is an error
+    unless it is listed for *yaml_file* in ``conf/local_quote_baseline.yaml``
+    (quotes that predate the check), when it is a warning. A claim whose every
+    ``supported_by`` item is a label or unvetted prediction
+    (:func:`label_only_support_findings`) is an error whether or not its
+    quotes are baselined. Every other finding is a warning.
     """
     key = baseline_key(yaml_file, project_root) if yaml_file is not None else None
     known = _baseline().get(key, set()) if key else set()
@@ -986,15 +1003,16 @@ def validate_uniprot_quote_sources(
         report.add_issue(
             ValidationSeverity.ERROR,
             "Every supporting_text for this claim quotes a UniProt label (name, keyword, "
-            "DR GO line, sequence) or an unvetted prediction (ARBA, submitter import, "
-            "machine-generated name); the claim has no evidence behind it",
+            "DR GO line, sequence), protein existence, or an unvetted prediction (ARBA, "
+            "submitter import, machine-generated name); the claim has no evidence behind it",
             path=claim,
             suggestion=(
                 "Cite real support: curated UniProt text with PubMed, HAMAP or RuleBase "
                 "evidence, family or domain signatures, sequence features, the publication "
                 "behind the record (its RP lines and evidence tags name it), or deep research. "
-                "If nothing supports the claim, drop the label quotes and say so in "
-                "review.reason; UNDECIDED is the action when no evidence was found"
+                "If nothing supports the claim, remove the label quotes from supported_by "
+                "(changing the action alone does not clear this) and say in review.reason "
+                "that no evidence was found"
             ),
             validation_category="BestPractices",
             check_type=LABEL_ONLY_CHECK,

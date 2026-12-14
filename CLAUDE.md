@@ -935,7 +935,8 @@ they remain fair support for family membership.
 A claim whose **every** `supported_by` quote is a label or an unvetted
 prediction (an annotation row other than ND, or a core function) is an
 **error** (`uniprot_quote_label_only_support`), whatever the row's action: it
-has no evidence behind it. One real item clears it, and the flagged quotes
+has no evidence behind it. A `PE` quote counts here when it supports an ACCEPT,
+a NEW or a core function, and a baselined quote counts like any other. One real item clears it, and the flagged quotes
 beside it stay warnings. Follow the record to the paper behind the label (its
 `RP` lines and the PubMed ids in its evidence tags), or drop the label quotes
 and say in `reason` that no evidence was found.

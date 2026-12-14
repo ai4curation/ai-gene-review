@@ -16,6 +16,7 @@ import pytest
 import yaml
 
 from ai_gene_review.validation import ValidationSeverity, validate_gene_review
+from ai_gene_review.validation.validation_report import ValidationReport
 from ai_gene_review.validation.uniprot_quote_source import (
     UNVETTED_CHECK,
     _part_variants,
@@ -31,6 +32,7 @@ from ai_gene_review.validation.uniprot_quote_source import (
     locate_quote,
     parse_uniprot_statements,
     quote_source_findings,
+    validate_uniprot_quote_sources,
 )
 
 SERA_PSEPK = "file:PSEPK/serA/serA-uniprot.txt"
@@ -535,3 +537,50 @@ def test_label_only_support_is_an_error(tmp_path):
     # the per-quote warnings are unchanged
     assert any(i.check_type == FIELD_CHECK and i.severity == ValidationSeverity.WARNING.value
                for i in report.issues)
+
+
+@pytest.mark.parametrize("action,expected", [
+    # protein existence cannot support accepting a function: alone, it is no evidence
+    ("ACCEPT", ["existing_annotations[0].review.supported_by"]),
+    ("NEW", ["existing_annotations[0].review.supported_by"]),
+    # arguing that an annotation rests on prediction is a fair use of PE
+    ("MARK_AS_OVER_ANNOTATED", []),
+    ("KEEP_AS_NON_CORE", []),
+])
+def test_label_only_counts_protein_existence_where_it_supports_acceptance(action, expected):
+    assert _label_only(_annotation(action)) == expected
+
+
+def test_label_only_protein_existence_core_function():
+    data = _review([{"reference_id": FBL22, "supporting_text": "PE   4: Predicted;"}])
+    assert _label_only(data) == ["core_functions[0].supported_by"]
+
+
+def test_label_only_ignores_source_defect_support():
+    """In a WRONG_WITH_FROM defect the donor's name and species are the evidence."""
+    data = _review([])
+    row = _row([PAPER], action="MARK_AS_OVER_ANNOTATED")
+    row["review"]["source_defects"] = [{"defect_type": "WRONG_WITH_FROM", "supported_by": [SERA_NAME]}]
+    data["existing_annotations"] = [row]
+    assert FIELD_CHECK in [f.check_type for f in quote_source_findings(data)]
+    assert _label_only(data) == []
+
+
+def test_label_only_is_an_error_even_when_the_quote_is_baselined():
+    """A grandfathered DR GO quote only warns, but a claim with nothing else behind it
+    still has no evidence: the claim-level error is not grandfathered.
+
+    If CASP5's DR GO quotes are fixed and pruned, pin another listed review.
+    """
+    review = PROJECT_ROOT / "genes" / "POPTR" / "CASP5" / "CASP5-ai-review.yaml"
+    full = yaml.safe_load(review.read_text())
+    dr_go = [f for f in quote_source_findings(full) if f.check_type == DR_GO_CHECK]
+    assert dr_go, f"{review} no longer quotes a DR GO line; pin another baselined review"
+    data = _review([])
+    data["existing_annotations"] = [_row([{"reference_id": dr_go[0].reference_id,
+                                           "supporting_text": dr_go[0].quote}])]
+    report = ValidationReport(file_path=review, is_valid=True)
+    validate_uniprot_quote_sources(data, report, yaml_file=review)
+    by_check = {i.check_type: i.severity for i in report.issues}
+    assert by_check[DR_GO_CHECK] == ValidationSeverity.WARNING.value
+    assert by_check[LABEL_ONLY_CHECK] == ValidationSeverity.ERROR.value
