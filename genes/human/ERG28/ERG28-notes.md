@@ -1,0 +1,19 @@
+# Human ERG28
+
+## Cholesterol synthesis and binding partners
+
+Capell-Hattam et al. measured de novo sterol synthesis in three ERG28-null Huh7 cell lines. Radiolabeled precursor incorporation fell by 60–75% and recovered on re-expression of ERG28. In HEK293T cells the split-luciferase assay detected ERG28 self-association and contacts with the cholesterol synthesis enzymes NSDHL and MSMO1 (SC4MOL). These results support a structural contribution to cholesterol synthesis. The assay tested the partners separately. Simultaneous assembly of a human ternary complex remains an inference. Inhibitor and tracer experiments placed the main flux defect between HMG-CoA reductase and squalene monooxygenase and gave a different profile from the one expected for an isolated C4-demethylation block. The same paper detected no EBP–ERG28 interaction in its assay, despite the binary interactome result. [Human ERG28 study, Figs. 3–7](https://pmc.ncbi.nlm.nih.gov/articles/PMC9730225/)
+
+The HuRI and BioPlex screens provide individual partners. The UniProt interaction section records the partner accessions and isoforms independently of the GO rows. SCN3B occurs in both screens. For MSMO1, an independently confirmed enzyme partner in the same pathway, the binding observation has a functional interpretation. For the other screen-only pairs, physical association alone does not identify the proteins that ERG28 organizes for cholesterol synthesis. [HuRI](https://pubmed.ncbi.nlm.nih.gov/32296183/) · [BioPlex](https://pubmed.ncbi.nlm.nih.gov/33961781/) · [Human UniProt record](https://www.uniprot.org/uniprotkb/Q9UKR5/entry)
+
+## Localization
+
+The human sequence contains four predicted transmembrane helices. Figure 19 of the C14orf1 localization study shows N-terminal GFP-tagged human C14orf1 colocalizing with ER-Tracker in HeLa cells. The result concerns a tagged construct. The independent yeast membrane fractionation and ER localization experiments agree with the human ER membrane assignment. [Human microscopy, Fig. 19](https://mediatum.ub.tum.de/doc/603307/603307.pdf#page=44) · [Human sequence](https://www.uniprot.org/uniprotkb/Q9UKR5/entry) · [Yeast study](https://pubmed.ncbi.nlm.nih.gov/12119386/)
+
+LIFEdb curated transport vesicle localization from imaging an expressed fusion. I traced the human cDNA AL136658 (DKFZp564H0664) to the secretory-pathway screen. The paper identifies an ER retrieval motif in AL136658. I could not verify a vesicle marker or the original clone-specific LIFEdb images. Whether the puncta establish residence of human ERG28 in transport vesicles remains open. [Clone](https://www.ncbi.nlm.nih.gov/nuccore/AL136658) · [Secretory-pathway screen](https://pmc.ncbi.nlm.nih.gov/articles/PMC524419/) · [LIFEdb curation protocol](https://geneontology.org/GO_REF/0000054)
+
+## PAINT evidence
+
+Arabidopsis At1g10030 and budding-yeast Erg28 lie on opposite sides of the eukaryotic root of PTHR15451. Both are orthologs of human ERG28 in release 19.0. In Arabidopsis, ERG28-GFP localized to the ER and tagged ERG28 pulled down the sterol enzymes SMO1, CSD and SKR. In yeast, a purified complex contained Erg25, Erg26, Erg27 and Erg28. The family tree supports ER association and an adaptor function beyond the species tested, with different client proteins possible. In the sterol-auxotrophic nematode, ERG-28 promotes SLO-1 trafficking. Expression of human C14orf1 partially rescued a worm movement phenotype, while a native human BK-channel trafficking role remains untested in that study. [Plant localization and binding](https://pmc.ncbi.nlm.nih.gov/articles/PMC3903993/) · [Yeast complex isolation](https://pubmed.ncbi.nlm.nih.gov/12119386/) · [Worm genetics and human transgene](https://elifesciences.org/articles/24733)
+
+Falcon and Perplexity were unavailable. This review draws on the primary publications, the UniProt record and the PANTHER tree.
