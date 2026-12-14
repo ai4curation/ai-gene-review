@@ -67,7 +67,17 @@ An earlier draft of this page also asked for RHEA:46900 (MCR) on `GO:0043838`. T
 outer-Kdo enzyme (its definition cites PMID:15795227), so the lipid A reactions get a new sibling term instead
 ([draft](go_term_requests/lipid-a-phosphoethanolamine-transferase.md)). The same finding means the aro2go row
 `ARO:3004112` → `GO:0043838`, and its 79 candidates, point at the wrong term; the row is flagged and should move
-to the new term when it exists.
+to the new term when it exists. `GO:0043838` itself matches RHEA:24698/RHEA:46908 (EC 2.7.8.42), which could be
+added to it as xrefs. Five existing reviews that use `GO:0043838` for MCR are listed in the draft for follow-up.
+
+## Question for GO: response to antibiotic on drug-modifying enzymes
+
+Several reviews in this project propose `GO:0046677` response to antibiotic as `NEW` for enzymes that inactivate
+or modify the drug (eptA, vatD, vanYB, fosB, mcr-1). A comparator check in the eptA review found the term
+systematically absent from ArnT, EptB, EptC and MCR-1 in GOA while a positive control (AcrB) carries it, which
+suggests a convention rather than a gap. One project-level question to GO, whether drug-inactivating and
+target-modifying resistance enzymes should carry `GO:0046677` (or a more specific child), is more useful than
+parallel per-gene proposals; aro2go's mechanism rows propose it for 4,176 entries.
 
 ## UniProt-side gaps
 

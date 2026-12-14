@@ -99,7 +99,12 @@ What follows:
 - **`GO:0043838` is the wrong term for MCR/EptA.** It is defined from EptB, the outer-Kdo
   enzyme (PMID:15795227), not lipid A phosphate transfer (EC 2.7.8.43). The aro2go row
   `ARO:3004112` → `GO:0043838` and its 79 candidates are therefore flagged until the
-  lipid A term exists; the spot-review verdict below and the MCR-1 review predate this.
+  lipid A term exists. `GO:0043838` matches RHEA:24698 (EC 2.7.8.42, outer Kdo); MCR/EptA are
+  EC 2.7.8.43. The spot-review verdict below predates this, and five existing reviews need a
+  follow-up revisit: mcr-1, mcr2, mcr-3 and mcr-4 assert `GO:0043838` (as `NEW` rows, core
+  functions, and `MODIFY` replacements that would repoint GOA rows onto it), and PP_0024's
+  reasoning calls it the lipid A activity. They are listed in the
+  [lipid A term draft](ANTIMICROBIAL_RESISTANCE/go_term_requests/lipid-a-phosphoethanolamine-transferase.md).
 - **Some gaps are on the UniProt side.** AAC(2')-Ic (P9WQG9) has EC 2.3.1.- and no Rhea,
   although GO's `GO:0047921` already carries EC 2.3.1.59 and RHEA:24516. A Rhea reaction
   on an entry also does not guarantee the annotation: 418 aro2go candidates are terms the

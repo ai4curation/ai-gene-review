@@ -65,7 +65,7 @@ the gene's own evidence (PMID:30016658 and the UniProt zinc cofactor).
   location (single predicted transmembrane helix at 25-47); ACCEPT.
 - `GO:0008233 peptidase activity`: TOO_GENERAL; entailed by the NEW
   `GO:0009046 zinc D-Ala-D-Ala carboxypeptidase activity` row (core function).
-- `GO:0006508 proteolysis`: KEEP_AS_NON_CORE; the substrate is a peptidoglycan
-  peptide, not a protein. NEW `GO:0000270 peptidoglycan metabolic process` asserts
+- `GO:0006508 proteolysis`: KEEP_AS_NON_CORE; true (a peptide bond is cleaved)
+  but peripheral to the enzyme's role in peptidoglycan remodelling. NEW `GO:0000270 peptidoglycan metabolic process` asserts
   the process the enzyme actually performs (the enzyme does the step).
 - `GO:0046677 response to antibiotic`: NEW, hedged like UniProt's "may increase".

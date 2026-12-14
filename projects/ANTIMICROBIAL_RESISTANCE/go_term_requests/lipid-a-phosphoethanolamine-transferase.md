@@ -29,14 +29,23 @@ Rhea/rhea2go analysis ([ANNOTATION_GAIN.md](../ANNOTATION_GAIN.md#rhea-and-rhea2
 
 `GO:0043838` phosphatidylethanolamine:Kdo2-lipid A phosphoethanolamine transferase activity is defined from
 EptB (PMID:15795227; synonym "EptB"), which modifies the outer Kdo residue of the LPS core, not a lipid A
-phosphate. EptA and the MCR enzymes modify the lipid A 1- and 4'-phosphates, so they need this sibling term,
+phosphate. Its reaction is the one Rhea curates as RHEA:24698 (Kdo2-lipid A → 7-O-phosphoethanolamine on the
+outer Kdo) and RHEA:46908 (the Kdo2-lipid IVA analogue), both **EC 2.7.8.42**; EptA and MCR are **EC 2.7.8.43**.
+GO:0043838 has no EC or Rhea xref today, so adding RHEA:24698/RHEA:46908 and EC 2.7.8.42 to it would be a
+separate, straightforward xref request. EptA and the MCR enzymes modify the lipid A 1- and 4'-phosphates, so they need this sibling term,
 and `GO:0043838` should **not** receive RHEA:46900 or EC 2.7.8.43. An earlier version of
 [GO_TERM_REQUESTS.md](../GO_TERM_REQUESTS.md) proposed exactly that xref; this draft replaces it.
 
 Consequence for this project: the aro2go row `ARO:3004112` → `GO:0043838` (CARD-reviewed, confidence 0.9) and
 the 79 `GO:0043838` candidates it produces in the annotation-gain report point at the EptB term. The row should
-move to this term once it exists; until then it is flagged in the row's comment. The existing MCR-1 review
-(`genes/ECOLX/mcr-1`) also uses `GO:0043838` and should be revisited.
+move to this term once it exists; until then it is flagged in the row's comment.
+
+Existing reviews that assert `GO:0043838` for lipid A phosphoethanolamine transferases and need a follow-up
+revisit (not changed here, to keep this PR to its own slice):
+
+- `genes/ECOLX/mcr-1` (`NEW` row and `core_functions.molecular_function`)
+- `genes/ECOLX/mcr2`, `genes/AERME/mcr-3`, `genes/SALSP/mcr-4` (each: a `NEW` row, `core_functions.molecular_function`, and `proposed_replacement_terms: [GO:0043838]` on two `MODIFY` rows, which are outgoing requests to repoint `GO:0016772`/`GO:0016776` onto the wrong term)
+- `genes/PSEPK/PP_0024` (annotation fine at `GO:0016780`, but its `reason` text calls `GO:0043838` the lipid A-specific activity)
 
 PMIDs were checked against PubMed esummary titles, and Rhea ids and EC numbers against Rhea on 2026-12-14. The
 absence of a GO term was checked by Rhea and EC xref and by name in `go-edit.obo` on the same day.
