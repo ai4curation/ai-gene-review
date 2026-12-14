@@ -22,7 +22,7 @@
   - `GTPase binding` with dynamins: the paper reports dynamin bound GST and GST-Plk2c equally -> REMOVE.
   - `clathrin heavy chain binding`: only in supplementary mass-spec table, not inspected -> UNDECIDED.
 - LTP/LTD IDA rows from PMID:21382555: the paper mentions LTP/LTD only as background on Ras/Rap -> over-annotation.
-- Postsynapse IEP/IMP rows: wrong evidence code for a location; kept with the IDA row, WRONG_EVIDENCE_CODE CHECK.
+- Postsynapse IEP/IMP rows (superseded 2026-12-14; see the SynGO review below): wrong evidence code for a location; kept with the IDA row, WRONG_EVIDENCE_CODE CHECK.
 - Kinetochore, spindle pole, nucleus IBA rows rest on PLK1/Polo-type donors; no Plk2 evidence -> MARK_AS_OVER_ANNOTATED.
 - Mouse miRNA-target and knockdown phenotype rows (angiogenesis, senescence, bone marrow apoptosis) -> over-annotated.
 
