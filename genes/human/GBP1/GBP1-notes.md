@@ -30,6 +30,6 @@
 ## 4. Audit of External Deep Research (`GBP1-deep-research-affinage.md`)
 - High-value synthesis of modern innate-immunity literature (LPS binding, C-terminal `RRR` coat, cryo-ET ~30,000-molecule coat, caspase-4 inflammasome, *Toxoplasma* vacuole lysis, `D192` cleavage, PIM1/14-3-3sigma guard circuit).
 - **Defects recorded in `reference_review.source_defects`**:
-  1. `WRONG_STATEMENT` on `molecular_activity`: assigns `GO:0140110 transcription regulator activity` based on an isolated alpha9-helix peptide binding TEAD in proliferation assays (`PMID:30120107`) while omitting GBP1's defining enzymatic second-step `GO:0004382` (`GDP phosphatase activity`).
+  1. `WRONG_STATEMENT` on `molecular_activity`: assigns `GO:0140110 transcription regulator activity` based on an isolated alpha9-helix peptide binding TEAD in antiproliferative assays while omitting GBP1's defining enzymatic second-step `GO:0004382` (`GDP phosphatase activity`).
   2. `MISSING_STATEMENT` on `Dated findings`: omits the foundational biochemical and crystallographic studies establishing GBP1's GB1 fold, internal `Arg48` arginine finger, Switch I `His74-Thr75-Lys76` phosphate cap, `G4` `Arg183-Asp184` guanine cap, processive `GTP -> GDP -> GMP` catalysis, and nucleotide-driven farnesyl switch (`PMID:7512561`, `PMID:10676968`, `PMID:10970849`, `PMID:16511497`, `PMID:28645896`).
   3. `OTHER` on `Citations`: emits malformed `PMID:bio_10.1101_2025.04.28.650982` token for a bioRxiv DOI (`doi:10.1101/2025.04.28.650982`).
