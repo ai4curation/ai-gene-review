@@ -1,0 +1,9 @@
+# CBLB curation notes
+
+- PTHR23007 seed: CBLB is the human PTHR23007:SF3 CBL-B member; CBL and CBLC were already used as PAINT seeds for the family root ubiquitin-ligase and EGFR-downregulation nodes.
+- `CBLB-goa.tsv` has 100 rows. I kept all 68 `GO:0005515` rows as one review entry per GOA row and preserved each `supporting_entities` partner, but set them to `REMOVE` because bare protein binding is uninformative under the current policy; UniProt `CC:INTERACTION` corroborates each exact IntAct edge except CBL and IFT20, which are in `CC:SUBUNIT`.
+- The core molecular function is RING E3 ubiquitin-ligase activity with an N-terminal PTB/TKB module for phosphotyrosine recognition. The CBLB UniProt FUNCTION and CATALYTIC ACTIVITY sections support the broad E3 terms, and the 2025 LAG3 paper supports direct CBL/CBLB-dependent LAG3 ubiquitination in immune-checkpoint signaling.
+- `PMID:12177062` is abstract-only but directly states that CBLB uses a CIN85/endophilin route to down-regulate multiple receptor tyrosine kinases and that blocking CIN85-CBLB binding impairs CBLB-mediated EGFR internalization. I used it only for those abstract-supported receptor-internalization claims.
+- `GO:0050821` protein stabilization is left `UNDECIDED`: the LAG3 abstract describes stabilization of a cytoplasmic-tail conformation rather than protein abundance, while the IFT20 paper makes IFT20 the stabilizer of CBL proteins.
+- `GO:0006607` NLS-bearing protein import into nucleus is treated as over-annotated. The old sequence paper supports an NLS motif and zinc finger, not a role for CBLB in importing NLS-bearing cargo.
+- Human Protein Atlas CBLB subcellular page checked on 2026-12-13: its summary reports "Mainly localized to the cytosol. In addition localized to the nucleoplasm.", supporting the direct HPA cytosol row.
