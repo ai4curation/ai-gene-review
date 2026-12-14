@@ -39,7 +39,15 @@ vacuole-forming activity to P52 or PBS36.
 
 On 14 December 2026, a QuickGO accession query returned two annotations each for reviewed P36 and P52 in *P. falciparum* (Q8I1Y5, Q8I1Y4) and *P. yoelii* (Q7RPW4, Q7K5V2). None of the eight was GO:0046718 or GO:0085017. As a same-stage control, CSP (P23093) had three IMP rows for GO:0085017. TRAP (A0A509AST0) had two annotations and neither term. The SPECT and CelTOS accessions A0A509APC6 and A0A509AQS4 returned no rows, so they do not inform this comparison. The decision about *P. berghei* still rests on the direct studies and their differing readouts. [QuickGO annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=Q8I1Y5,Q8I1Y4,Q7RPW4,Q7K5V2)
 
+UniProt cites PMID:17604034 in the P52 function comment. The paper examines
+protective immunity and does not determine P52 surface topology.
+
 ## Curation decisions
+
+- PMID:30547015 places P36 and P52 together in some *P. yoelii* sporozoite
+  micronemes. This identifies an intracellular pool in that species. Neither
+  a *P. berghei* microneme annotation (GO:0020009) nor plasma-membrane
+  topology follows from the ortholog observation.
 
 - Accept the two existing IEA SubCell rows on the curated Swiss-Prot
   sporozoite-surface and GPI-anchor statements.

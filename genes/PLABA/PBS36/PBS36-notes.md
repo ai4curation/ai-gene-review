@@ -40,6 +40,11 @@ On 14 December 2026, a QuickGO accession query returned two annotations each for
 
 ## Curation decisions
 
+- PMID:30547015 places P36 and P52 together in some *P. yoelii* sporozoite
+  micronemes. This identifies an intracellular pool in that species. Neither
+  a *P. berghei* microneme annotation (GO:0020009) nor plasma-membrane
+  topology follows from the ortholog observation.
+
 - Mark `GO:0005886` plasma membrane over-annotated because Q4Z4D1 has no
   anchor feature, no literature attribution for this topology, and no cleaved
   C-terminal propeptide/GPI-anchor pair like the one UniProt predicts for P52.
