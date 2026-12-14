@@ -114,14 +114,21 @@ TAS), 16 `GO:0005739`. About 48 distinct terms.
 - **Interferon direction errors (3 rows).** `GO:0060337` and `GO:0060340` are about the pathway
   *initiated by* type I interferon binding IFNAR; MAVS acts upstream of interferon synthesis and has
   never been placed in the JAK-STAT cascade. `GO:0035458 cellular response to interferon-beta` from
-  [PMID:31390091] is the same error: that paper's assays measure IFN-beta promoter and ISRE output
-  downstream of MAVS. All three are `MODIFY` (lateral correction) to the interferon-production terms
-  the gene already carries. Whether this is a systematic habit across RLR genes is raised in
-  `suggested_questions`.
-- **`GO:0051262 protein tetramerization`** → `MODIFY` to `GO:0051258 protein polymerization`. The word
-  *tetramer* appears **nowhere** in the full text of [PMID:31390091]; what the authors did was
-  *"enforced the multimerization of MAVS‐Region III by artificially tagging it with GCN4‐derived
-  peptides"*. The term reflects the engineering device, not MAVS.
+  [PMID:31390091] is the same error, and the grounds are biological rather than evidential: MAVS sits
+  upstream of interferon production, activating TBK1-IRF3 and IKK-NF-kappaB to induce it
+  [PMID:31390091 "MAVS subsequently induces interferon production by activating two signaling pathways
+  mediated by TBK1‐IRF3 and IKK‐NF‐κB respectively."], so what that study perturbs is interferon
+  induction *by* MAVS, not a response of MAVS-expressing cells *to* interferon-beta. All three are
+  `MODIFY` (lateral correction) to the interferon-production terms the gene already carries. Whether
+  this is a systematic habit across RLR genes is raised in `suggested_questions`.
+- **`GO:0051262 protein tetramerization`** → `MODIFY` to `GO:0051258 protein polymerization`. The
+  physiological assembly of MAVS is the prion-like CARD filament resolved by cryo-EM at 4.2 Å from
+  mammalian cells [PMID:26314863 "we obtained a 4.2 Å resolution reconstruction of MAVS CARD filaments
+  purified from mammalian cells under native conditions"], not a tetramer. The likely origin of the
+  tetramer wording is the engineering device in the cited study, which imposes a stoichiometry of its
+  own: [PMID:31390091 *"we enforced the multimerization of MAVS‐Region III by artificially tagging it
+  with GCN4‐derived peptides, which are able to mediate multimerization independently"*]. The term
+  reflects that construct, not MAVS.
 - **`GO:0045944` and `GO:0042307`** → `MARK_AS_OVER_ANNOTATED`. MAVS activates IRF3 and NF-kappaB; the
   transcription and the nuclear import are done by those factors and the import machinery. Reasoning
   is on biological grounds only — [PMID:18818105] is a MITA/STING paper whose full text I have not
