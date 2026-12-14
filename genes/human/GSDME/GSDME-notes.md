@@ -55,16 +55,28 @@ changed. Every annotation now carries a `review.summary`; the twelve
 experimental and Reactome TAS rows that had no verbatim literature behind them
 now cite one, and nine references carry `findings`.
 
-One annotation was added. GOA records GSDME's lytic-death terms but no cytokine
-term, even though the pore performs the release step itself. In human THP-1
-macrophages, CRISPR deletion of endogenous GSDME reduces IL-1β efflux and
-propidium-iodide influx after NLRP3 and NLRC4 inflammasome stimulation without
-producing full lysis, and the GSDMD/GSDME double knockout lowers mature IL-1β
-beyond either single knockout [PMID:33852854 "Thus, endogenous THP-1 GSDME is
-able to support movement of small ions and IL-1β across intact cell membrane
-with limited actual cellular lysis."; "The double gasdermin knockout further
-diminished cleaved IL-1β in both compartments, suggesting parallel instead of
-redundant pathways for IL-1β activation."].
+One annotation was added, as IMP: every experiment behind it is a knockout or a
+reconstitution, not a direct assay. GOA records GSDME's lytic-death terms but no
+cytokine term, even though the pore performs the release step itself. The GSDME
+contribution in human THP-1 macrophages has to be read in a GSDMD-null
+background, because GSDME single deletion on its own does not alter
+nigericin-induced cell-death parameters [PMID:33852854 "Notably, GSDME single
+deletion did not alter cell death parameters in response to nigericin (Figure
+S2A)"]. Measured that way, the GSDMD−/−GSDME−/− double knockout shows reduced
+membrane permeabilization without full lysis relative to GSDME-sufficient
+GSDMD−/− cells [PMID:33852854 "Nigericin treatment revealed greatly reduced
+propidium iodide influx with a small drop in cell lysis as compared with
+GSDME-sufficient GSDMD−/− cells"], and on IL-1β itself — read out by immunoblot
+after nigericin or the NLRC4 activator *S. typhimurium*, not by PI influx —
+double deletion prevents release of both pro- and mature p17 IL-1β
+[PMID:33852854 "Double-gasdermin deletion further prevented release of both
+pro-IL-1β and mature p17 IL-1β into the supernatant, indicating dependency on
+GSDME"; "Thus, endogenous THP-1 GSDME is able to support movement of small ions
+and IL-1β across intact cell membrane with limited actual cellular lysis."]. The
+effect depends on cleavage at Asp270: re-expressing wild-type but not
+non-cleavable GSDME in double-knockout cells restores mature IL-1β release
+[PMID:33852854 "substantial mature IL-1β release only in wild-type,
+non-inhibited GSDME-competent cells"].
 
 The comparator check runs the right way here. GSDMD, the same-role pore-forming
 gasdermin, already carries GO:0032731 by ISS and IEA (QuickGO, UniProtKB:P57764)
