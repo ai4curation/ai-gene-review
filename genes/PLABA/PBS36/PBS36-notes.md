@@ -31,10 +31,12 @@ P36/P52 complex in *P. yoelii* sporozoites [PMID:30547015]. This evidence
 does not assign a biochemical activity or establish native surface exposure
 for either *P. berghei* protein.
 
-Table 1 and Figure 2 of van Dijk et al. distinguish traversal from subsequent
-development [PMID:16103357]. Figure 2 of Ploemen et al. documents the membrane
-phenotype in the double mutant [PMID:23227206]. It cannot assign an individual
-vacuole-forming activity to P52 or PBS36.
+The cached van Dijk abstract reports entry followed by developmental arrest
+for the *P. berghei* P52 single mutant [PMID:16103357]. Ploemen et al. report
+the double-mutant phenotype in *P. berghei* [PMID:23227206]. In *P. yoelii*,
+the vacuole was absent after entry for each single mutant [PMID:30547015].
+That result bears on timing, while the two 2005 *P. berghei* interpretations
+remain distinct. Neither phenotype identifies a direct biochemical activity.
 
 On 14 December 2026, a QuickGO accession query returned two annotations each for reviewed P36 and P52 in *P. falciparum* (Q8I1Y5, Q8I1Y4) and *P. yoelii* (Q7RPW4, Q7K5V2). None of the eight was GO:0046718 or GO:0085017. As a same-stage control, CSP (P23093) had three IMP rows for GO:0085017. TRAP (A0A509AST0) had two annotations and neither term. The SPECT and CelTOS accessions A0A509APC6 and A0A509AQS4 returned no rows, so they do not inform this comparison. The decision about *P. berghei* still rests on the direct studies and their differing readouts. [QuickGO annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=Q8I1Y5,Q8I1Y4,Q7RPW4,Q7K5V2)
 
@@ -43,7 +45,10 @@ On 14 December 2026, a QuickGO accession query returned two annotations each for
 - PMID:30547015 places P36 and P52 together in some *P. yoelii* sporozoite
   micronemes. This identifies an intracellular pool in that species. Neither
   a *P. berghei* microneme annotation (GO:0020009) nor plasma-membrane
-  topology follows from the ortholog observation.
+  topology follows from the ortholog observation. The same study detected
+  secreted P36 while P52 was retained. The authors describe GPI-anchored P52
+  acting as a scaffold as a model. The experiment does not establish anchor
+  chemistry or membrane sidedness for either *P. berghei* protein.
 
 - Mark `GO:0005886` plasma membrane over-annotated because Q4Z4D1 has no
   anchor feature, no literature attribution for this topology, and no cleaved
