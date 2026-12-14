@@ -2,7 +2,7 @@
 
 ## Session 2026-10-28
 
-- `just fetch-gene rat Plk2` resolved Q9R012 (PLK2_RAT, Swiss-Prot; RGD:620760; GeneID 83722). 83 GOA rows.
+- `just fetch-gene rat Plk2` resolved Q9R012 (PLK2_RAT, Swiss-Prot; RGD:620760; GeneID 83722). 91 source rows, including five SynGO IDA entries each for GO:0098794 and GO:0140252 from PMID:14576440.
 - Full text read: PMID:18723513, PMID:20802490, PMID:21382555, PMID:23983262, PMID:27908889.
   Abstract only: PMID:10523297, PMID:14576440, PMID:18498738, and the human/mouse donor papers.
 - See `Plk2-deep-research-manual.md` for the literature summary with provenance.
