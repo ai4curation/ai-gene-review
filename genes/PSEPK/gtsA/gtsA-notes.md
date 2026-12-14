@@ -11,3 +11,7 @@ For the sequence comparison, I used the KT2440 precursor from the local UniProt 
 GtsABCD supplies cytoplasmic glucose to the phosphorylative route described in the [Entner–Doudoroff module](../../../modules/entner_doudoroff_and_gluconeogenesis.yaml). That module starts this route with glucokinase.
 
 Automated deep research was unavailable in this runtime. I checked the primary literature and sequence records directly. The FEBA lookup returned no accessible data source.
+
+The Gram-negative periplasm term entails cell envelope through the is_a/part_of closure. [QuickGO](https://www.ebi.ac.uk/QuickGO/term/GO:0030288)
+
+[Reproducible sequence and topology results](../oprB-I/oprB-I-bioinformatics/RESULTS.md)
