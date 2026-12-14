@@ -5,11 +5,11 @@
 ### Summary and Architecture
 - **Gene / Accession / Subfamily**: Human `ATP8B1` (`FIC1`, `HGNC:3706`, `UniProtKB:O43520`, `PTHR24092:SF48`, 1,251 aa, `SV=3`), encoding a class-1b (`P4A`) eukaryotic lipid flippase mutated in progressive familial intrahepatic cholestasis type 1 (`PFIC1`) and benign recurrent intrahepatic cholestasis type 1 (`BRIC1`) ([PMID:11682026](../../publications/PMID_11682026.md), [PMID:19731236](../../publications/PMID_19731236.md)).
 - **Native ungapped motif coordinates (`UniProtKB:O43520`, `SV=3`, 1,251 aa; `interpro/panther/PTHR24092/PTHR24092-bioinformatics/RESULTS.md`)**:
-  - P-domain catalytic phosphorylation loop: `454-DKTGT-458` (`Asp454`).
-  - A-domain dephosphorylation loop: `233-DGET-236` (`Glu234`).
+  - P-domain catalytic phosphorylation loop: `454-DKTGTLT-460` (`Asp454`).
+  - A-domain dephosphorylation loop: `232-DGET-235` (`Glu234`).
   - TM4 central hydrophobic gate and *sn*-2 ester sensor: `401-PISL-404` (`Ile402`, immediately followed by `Ser403`, which recognizes the *sn*-2 ester bond of glycerophospholipid substrates in cryo-EM structures; [PMID:37980352](../../publications/PMID_37980352.md)).
-  - TM1 headgroup pocket residue: `Gln131` (`129-FIQIA-133`).
-  - TM6 P4A dephosphorylation sensor: `Asn989` (`987-LYNVA-991`).
+  - TM1 headgroup pocket residue: `Gln131/Ala132` (`129-ILQAV-133`).
+  - TM6 P4A dephosphorylation sensor: `Asn989` (`987-LYNVLYT-993`).
   - Autoinhibitory N- and C-terminal tails: C-terminal `1208-AYAFS-1212` occupies the A/N/P cytoplasmic domain cleft and is displaced upon synergistic binding of phosphoinositides (especially `PI(3,4,5)P3`) in an electropositive TM5/7/8/10 pocket and bile salts ([PMID:35349344](../../publications/PMID_35349344.md), [PMID:35416773](../../publications/PMID_35416773.md), [PMID:37980352](../../publications/PMID_37980352.md)).
 
 ### Obligate Subunit, Substrate Broadening, and Physiological Context

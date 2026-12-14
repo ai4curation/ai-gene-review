@@ -5,12 +5,12 @@
 ### Summary, Architecture, and Headgroup Specificity Shift
 - **Gene / Accession / Subfamily**: Human `ATP10B` (`HGNC:13543`, `UniProtKB:O94823`, `PTHR24092:SF79`, 1,461 aa, `SV=2`), encoding a class-5 (`P4A`) late endosomal and lysosomal glucosylceramide (`GlcCer`) and phosphatidylcholine (`PC`) flippase whose loss-of-function variants impair lysosomal membrane integrity and cause dopaminergic neurodegeneration ([PMID:32172343](../../publications/PMID_32172343.md), [PMID:38086447](../../publications/PMID_38086447.md), [PMID:40676227](../../publications/PMID_40676227.md)).
 - **Native ungapped motif coordinates (`UniProtKB:O94823`, `SV=2`, 1,461 aa; `interpro/panther/PTHR24092/PTHR24092-bioinformatics/RESULTS.md`)**:
-  - P-domain phosphorylation loop: `433-DKTGT-437` (`Asp433`).
-  - A-domain dephosphorylation loop: `209-DGET-212` (`Glu210`).
+  - P-domain phosphorylation loop: `433-DKTGTLT-439` (`Asp433`).
+  - A-domain dephosphorylation loop: `208-DGET-211` (`Glu210`).
   - TM4 central hydrophobic gate: `380-PISL-383` (`Ile381`), preceded by exoplasmic `Gln376` (`376-Q`) in TM4.
-  - **TM1 headgroup-specificity switch (`SUBSTITUTED` relative to `ATP8A2` `Gln107`)**: `103-FLNLA-107` (`Asn105` replaces the canonical aminophospholipid-selective `Gln107`, pairing with `Trp106` outside the core pentapeptide and `Gln376` in TM4 to remodel the exoplasmic entry cavity so that bulky neutral `GlcCer` and `PC` headgroups are flipped while `PS` and `PE` are excluded; [PMID:32172343](../../publications/PMID_32172343.md), [PMID:38086447](../../publications/PMID_38086447.md)).
-  - TM6 P4A dephosphorylation sensor: `1149-LYNLA-1153` (`Asn1151`).
-  - C-terminal autoinhibitory motif variant: `1438-GFAFT-1442`.
+  - **TM1 headgroup-specificity switch (`SUBSTITUTED` relative to `ATP8A2` `Gln107`)**: `103-ILNWM-107` (`Asn105/Trp106` replaces the canonical aminophospholipid-selective `Gln107/Gln108` dyad, pairing with `Gln376` in TM4 to remodel the exoplasmic entry cavity so that bulky neutral `GlcCer` and `PC` headgroups are flipped while `PS` and `PE` are excluded; [PMID:32172343](../../publications/PMID_32172343.md), [PMID:38086447](../../publications/PMID_38086447.md)).
+  - TM6 P4A dephosphorylation sensor: `1149-FFNLFFT-1155` (`Asn1151`).
+  - C-terminal tail lacks the class-1 `(G/A)(Y/F)AFS` autoinhibitory motif.
 
 ### Subunit Assembly, Late Endo-Lysosomal Targeting, and Annotation Decisions
 - **Obligate `CDC50A`/`TMEM30A` heterodimer (`GO:0046982`, `GO:1990531`)**: `ATP10B` requires `CDC50A` (`UniProtKB:Q9NV96`) to exit the ER and reach `Rab7`/`LAMP1`-positive late endosomal and lysosomal membranes ([PMID:21914794](../../publications/PMID_21914794.md), [PMID:25947375](../../publications/PMID_25947375.md), [PMID:38086447](../../publications/PMID_38086447.md)). Both `GO:0005515` `IPI` rows (`with=UniProtKB:Q9NV96`) are refined via `MODIFY` to `GO:0046982` (`protein heterodimerization activity`).
