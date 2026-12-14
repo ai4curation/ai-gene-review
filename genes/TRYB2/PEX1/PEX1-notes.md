@@ -1,0 +1,9 @@
+# T. brucei PEX1 (Q581V6)
+
+Mahadevan and colleagues identified Tb927.4.1250 as the PEX1 ortholog and detected an interaction with TbPEX6. Procyclic parasites carrying a tagged endogenous copy showed colocalization with the glycosomal marker aldolase. In bloodstream forms, depletion impaired matrix enzyme import and reduced the abundance of both import receptors. The paper did not measure ATP turnover or directly observe substrate threading by the parasite complex. [PMID:38510966](https://pubmed.ncbi.nlm.nih.gov/38510966/)
+
+The TrypTag record for Tb927.4.1250 identifies Q581V6. The successful C-terminal tag was scored as cytoplasm with the modifiers “points” and “strong”. Signal intensity was flagged as faint and fainter than parental. The N-terminal experiment produced no localization call. The screen identifies puncta, whereas the targeted aldolase colabeling identifies the organelle. [TrypTag record](https://tryptag.org/database/Tb927.4.1250.json) · [Atlas publication](https://pubmed.ncbi.nlm.nih.gov/36804636/)
+
+The human PEX1 literature distinguishes membrane protein targeting from recycling a soluble matrix-cargo receptor. In a mammalian cell-free assay, receptor entry continued in PEX1-deficient membranes while receptor export failed. An independent study found unfolding during PEX5 extraction. These experiments identify the likely motor mechanism in trypanosomes. The loss of both TbPEX5 and TbPEX7 upon TbPEX1 depletion does not establish that the motor threads both receptors. [PMID:16314507](https://pubmed.ncbi.nlm.nih.gov/16314507/) · [PMID:29884772](https://pubmed.ncbi.nlm.nih.gov/29884772/)
+
+Q581V6 already has PAINT annotations for ATP hydrolysis, matrix import, protein unfolding, the peroxisomal membrane and cytosol. The taxon-level IBA export gap documented for *L. donovani* and *T. cruzi* does not apply to this *T. brucei* accession.
