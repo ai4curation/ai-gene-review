@@ -87,16 +87,21 @@ MAPK1's primary conserved function.
 
 ## 2026-12-13 MECHANOBIOLOGY pass
 
-MAPK1/ERK2 sits downstream of many mechanobiology inputs, including ECM/integrin
-and focal-adhesion signaling, rather than in the force-sensor tier. The reviewed
-focal-adhesion rows remain MARK_AS_OVER_ANNOTATED because their own sources are
-UniProt SubCell/ARBA transfer or the abstract-only Yao & Seger 2009
-compartmentalization review [PMID:19565474 "The signals of these stimuli are
-then transferred by the cascade's components to a large number of targets at
-distinct subcellular compartments"]. The MAPK1 core therefore remains MAP kinase
-activity in the cytosol and nucleus. A mechanical-stimulus BP should only be
-added from evidence that perturbs MAPK1/ERK2 itself, not from total phospho-ERK1/2
-readouts downstream of stretch, shear, matrix stiffness, or integrin-FAK.
+Both GO:0005925 focal-adhesion rows are KEEP_AS_NON_CORE. The IEA location is
+transferred from mouse Mapk1 (P63085). The TAS cites a review whose cached
+abstract describes ERK signaling across compartments [PMID:19565474
+"targets at distinct subcellular compartments"]. The primary GIT1 study gives
+the localization evidence: in EGF-stimulated HeLa cells, phospho-ERK1/2
+colocalized with paxillin and vinculin, and GIT1 knockdown reduced recruitment
+to adhesions (Figs. 1–2). The imaging pooled the two kinases. Separate
+coimmunoprecipitation and pull-down assays showed an interaction with ERK2
+(Figs. 4–5). This supports a stimulus-dependent pool for ERK2 as for ERK1.
+[Yin et al., 2005](https://doi.org/10.1074/jbc.M502271200)
+
+In stretched human venous endothelial cells, a MEK1/2 inhibitor reduced
+ERK1/2 phosphorylation (Fig. 3C). That places the measured ERK activity
+downstream of MEK. The combined readout cannot assign force detection to ERK2.
+[Hu et al., 2013](https://doi.org/10.1371/journal.pone.0071359)
 
 ## 2026-11-03 ORGANELLES batch 4 (mitochondrion rows)
 

@@ -35,8 +35,9 @@
   cytoplasmic because of anchoring by MEK and proteins such as PEA-15."].
 - Nuclear accumulation on stimulation [file:human/MAPK3/MAPK3-uniprot.txt
   "Autophosphorylation at Thr-207 promotes nuclear localization"].
-- ERK1-specific (rat ortholog) caveola and focal adhesion (GIT1-dependent) are in UniProt;
-  kept as non-core. Endosome/Golgi/mitochondrion/cytoskeleton rows come from the Yao &
+- The UniProt location record transfers caveola from rat Erk1 (P21708) and focal
+  adhesion from mouse Mapk3 (Q63844). Both locations are non-core.
+  Endosome/Golgi/mitochondrion/cytoskeleton rows come from the Yao &
   Seger 2009 review (PMID:19565474) and ARBA rules; these are compartment-restricted pools,
   treated as over-annotations, consistent with MAPK1 review.
 - Nuclear envelope IDA (PMID:20455999) is an insulin/caveolin-2-specific event
@@ -67,16 +68,23 @@
 
 ## 2026-12-13 MECHANOBIOLOGY pass
 
-MAPK3/ERK1 is a downstream ERK-cascade effector in mechanobiology contexts, not a
-primary mechanosensor. The GO:0071260 `cellular response to mechanical stimulus`
-IEP row remains UNDECIDED because the cited PMID:19593445 source is the
-BAD/prostate cancer paper [PMID:19593445 "increased BAD expression stimulates
-proliferation of prostate cancer cells"], so the intended 2011 UniProt batch
-source for the mechanical-stimulus row is still unknown. Rat-derived
-GIT1-dependent focal-adhesion recruitment [file:human/MAPK3/MAPK3-uniprot.txt
-"Interacts with GIT1; this interaction is necessary for MAPK3 localization to
-focal adhesions"] is retained as a peripheral ERK1 location and does not by
-itself support a mechanical-stimulus BP.
+Both GO:0005925 focal-adhesion rows are KEEP_AS_NON_CORE, as for MAPK1.
+Mouse Mapk3 (Q63844), the donor for the human focal-adhesion location, cites
+the GIT1 study. Its HeLa imaging detected both ERKs together: GIT1 knockdown
+reduced ERK1/2 recruitment to focal adhesions following EGF stimulation
+(Figs. 1–2). This supports a peripheral ERK1 pool under growth-factor stimulation.
+[Yin et al., 2005](https://doi.org/10.1074/jbc.M502271200)
+
+Stretch increased ERK1/2 phosphorylation in human venous endothelial cells,
+and MEK1/2 inhibition reduced this response (Fig. 3C). This places ERK
+activation downstream of MEK. The assay did not resolve an ERK1-specific role
+in force detection. [Hu et al., 2013](https://doi.org/10.1371/journal.pone.0071359)
+
+The GO:0071260 IEP row remains UNDECIDED. Its cited study measured BAD
+expression and prostate cancer growth. Figure 1E identifies the purpose of
+the ERK blot [PMID:19593445 "Expression of total ERK was used as loading
+control."]. The citation error is confirmed; the intended reference for this
+2011 UniProt batch remains unknown.
 
 ## Protein binding (GO:0005515) policy
 
