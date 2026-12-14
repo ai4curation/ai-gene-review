@@ -1,0 +1,9 @@
+# TAB3 manual review notes
+
+Perplexity deep research was unavailable (`Provider 'perplexity' not available. Available: claude_code`), so this pass used the cached GOA rows, the UniProt record, the PANTHER PTHR46253 member list, and cached primary papers.
+
+TAB3 is the TAB2 paralog in PTHR46253:SF3. It has the same N-terminal CUE domain and C-terminal RanBP2/NZF zinc finger architecture, and the conserved reviewed function is NZF-mediated K63-linked polyubiquitin binding as a TAB1-MAP3K7/TAK1 signalosome adaptor. PMID:15327770 directly assays both TAB2 and TAB3, showing that their conserved zinc fingers bind preferentially to Lys63-linked polyubiquitin chains and that the domain is required for TAK1 and IKK activation. PMID:22158122 reports that bacterial NleE inactivates human TAB2 and TAB3 by methylating the NZF cysteine and causing loss of zinc and ubiquitin-chain binding.
+
+Autophagy down-regulation is shared with TAB2 but secondary to the MAP3K7 adaptor role: PMID:21976705 states that TAB2 and TAB3 bind Beclin1, colocalize in the cytoplasm, and negatively regulate autophagy independently of TAK1. I treated plasma-membrane and endosomal Reactome location rows for TAB3 as over-annotation because they reflect upstream receptor pathway compartments; unlike TAB2, TAB3 has no curated UniProt subcellular-location claim or direct cached localization paper for the endosome or lysosome. The single endoplasmic-reticulum IDA row from PMID:15327770 remains undecided because the cached abstract supports K63-polyubiquitin-dependent NF-kappaB signaling but not native TAB3 ER localization.
+
+The generic GO:0005515 IPI rows were all removed under the protein-binding policy while keeping the rows distinct. The functional TAB3 interactions are represented more specifically by K63-linked polyubiquitin modification-dependent protein binding, molecular adaptor activity, and membership in the TAB1-MAP3K7 serine/threonine kinase complex.
