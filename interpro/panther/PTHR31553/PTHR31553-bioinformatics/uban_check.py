@@ -14,7 +14,9 @@ NEMO (Q9Y6K9) positions:
 
 Positions are reported in each protein's own numbering. It also reports, for every leaf
 below the NEMO speciation node PTN002835062, its identity to human NEMO over the aligned
-columns and the stretches of human NEMO that have no aligned residue in it. Nothing is
+columns and the stretches of human NEMO that have no aligned residue in it, and for
+each leaf of the subfamily SF4 the nodes from it up to PTN002835062, with each node's
+event, taxon and the leaves below it. Nothing is
 hard-coded except the family, the reference accession and the NEMO positions.
 
 Usage: uv run python interpro/panther/PTHR31553/PTHR31553-bioinformatics/uban_check.py
@@ -34,6 +36,7 @@ REFERENCE = "Q9Y6K9"  # human NEMO
 UBAN = [300, 307, 308, 311, 312, 315, 317, 323, 329]
 ZINC = [397, 400, 413, 417]
 NEMO_NODE = "PTN002835062"
+SUBFAMILY = "PTHR31553:SF4"
 
 
 def accession(tree, an: str) -> str:
@@ -114,6 +117,27 @@ def main() -> None:
             f"length {len(seqs.get(acc, ''))}\tidentity {stats.identity:.3f}\t"
             f"NEMO residues with no aligned residue: {ranges(missing)}"
         )
+
+    print()
+    print(f"Lineage of each {SUBFAMILY} leaf up to {NEMO_NODE}:")
+    for an in sorted(tree.leaves_below(an_of_ptn[NEMO_NODE]), key=lambda a: species(tree, a)):
+        if tree.subfamily_of.get(an, "") != SUBFAMILY:
+            continue
+        print(f"{species(tree, an)}\t{accession(tree, an)}")
+        node = tree.nodes[an].parent
+        while node:
+            below = sorted(
+                f"{species(tree, leaf)} {accession(tree, leaf)}"
+                for leaf in tree.leaves_below(node)
+            )
+            n = tree.nodes[node]
+            print(
+                f"  {tree.ptn_of.get(node, node)}\t{n.event}\t{n.taxon}\t"
+                f"{len(below)} leaves: {', '.join(below) if len(below) <= 8 else '...'}"
+            )
+            if tree.ptn_of.get(node) == NEMO_NODE:
+                break
+            node = n.parent
 
 
 if __name__ == "__main__":
