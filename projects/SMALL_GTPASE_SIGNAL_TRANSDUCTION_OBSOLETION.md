@@ -113,6 +113,8 @@ transfer, such as the gene being a seed or lying within the seed clade. Explain
 what the placement supports. When transfer is sound and only the family-level
 BP is over-annotated, record `propagation_review.root_cause: TERM_SCOPING_PROBLEM`
 and `failure_modes: [GRANULARITY_MISMATCH]`, as in the human SOS1 review.
+The RHOA, ROCK1 and ROCK2 `GO:0007266` IBA rows marked `MARK_AS_OVER_ANNOTATED`
+above still need their gene-specific `just phylo` extracts and node-summary quotes.
 
 KCTD10's existing `GO:0035024` IBA is marked `KEEP_AS_NON_CORE` and awaits
 rework. Drop the family-level BP term and preserve the PAINT evidence for the
