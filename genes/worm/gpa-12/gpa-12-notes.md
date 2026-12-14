@@ -82,16 +82,19 @@ effectors. The PAINT cytoplasm node includes GPA-12 itself among its seeds.
   endogenous tissue/behavioral repertoire of GPA-12, and why the immune requirement is
   epidermis/cell-type restricted, are not resolved.
 
-## Original annotation review plan (20 incoming rows)
+The following historical plan predates the December 2026 neuronal Rho review below.
+
+## Annotation review plan (existing_annotations, 20 total)
 - ACCEPT (core): GO:0003925 G protein activity (IBA); GO:0061760 antifungal innate immune
   response (IMP); GO:0050832 defense response to fungus (IMP, ×2); GO:0007186 GPCR signaling
-  pathway (IEA); GO:0005834 heterotrimeric G-protein complex (IBA, part_of); GO:0010628 positive
+  pathway (IEA); GO:0007266 Rho protein signal transduction (IBA) [canonical G12/13 effector,
+  homology]; GO:0005834 heterotrimeric G-protein complex (IBA, part_of); GO:0010628 positive
   regulation of gene expression (IMP).
 - ACCEPT / KEEP_AS_NON_CORE (true but generic or supporting): GO:0003924 GTPase activity (IEA);
   GO:0019001 guanyl nucleotide binding (IEA); GO:0031683 G-protein beta/gamma-subunit complex
-  binding (IEA); GO:0001664 GPCR binding (IEA).
-- TOO_GENERAL: GO:0007165 signal transduction (IEA). The accepted GO:0007186 GPCR signaling pathway entails it.
-- KEEP_AS_NON_CORE / defer: GO:0005634 nucleus (IDA) and GO:0005737 cytoplasm (IBA and IDA) — localization supported, no subcellular site of signaling assigned.
+  binding (IEA); GO:0001664 GPCR binding (IEA); GO:0007165 signal transduction (IEA, generic);
+  GO:0007266 Rho signal transduction (IEA, redundant with IBA); GO:0005737 cytoplasm (IBA & IDA).
+- KEEP_AS_NON_CORE / defer: GO:0005634 nucleus (IDA) — unusual for a Gα, full text unavailable.
 - REMOVE / MARK_AS_OVER_ANNOTATED (over-propagated to this G12/13 worm protein):
   - GO:0007188 adenylate cyclase-modulating GPCR signaling pathway (IBA) — REMOVE: cAMP/adenylate
     cyclase modulation is a Gs/Gi function; G12/13 subfamily does not signal this way (pan-Gα
@@ -116,6 +119,10 @@ effectors. The PAINT cytoplasm node includes GPA-12 itself among its seeds.
 The PAINT node for the Rho term has four vertebrate seeds. InterPro IPR000469 identifies the
 Gα12/13 family. Neither source assigns a neuronal process. The review marks both GO:0007266
 rows as over-annotated under option C and proposes two process annotations from worm experiments.
+GO:0007266 remains in GO. The change records the project’s choice of biological process while
+retaining the experimentally supported RHGF-1 and RHO-1 connection. The current review also
+classifies GO:0007165 as TOO_GENERAL beside the retained GPCR signaling pathway (GO:0007186)
+and keeps the two cytoplasm rows as non-core.
 
 - Activated GPA-12 associates with the RGS domain of RHGF-1. In cholinergic motor neurons,
   activated GPA-12 increased acetylcholine release through RHGF-1 and RHO-1. The effect depended
@@ -124,4 +131,3 @@ rows as over-annotated under option C and proposes two process annotations from 
 - In D-type motor neurons, two gpa-12 mutant alleles impaired axon regeneration after injury.
   Activated RHO-1 rescued the rhgf-1 regeneration defect. This supports a positive role for
   GPA-12 downstream of SER-7 in axon regeneration (Alam et al., Fig. 3). [PMID:26790951]
-</content>
