@@ -65,3 +65,9 @@ The four `protein binding` IPI rows are kept as four distinct rows with their or
 WITH/FROM partners and removed under the bare-binding policy. The two
 `identical protein binding` and two `protein homotetramerization` rows are retained as
 non-core claims because homotetramerization regulates catalytic efficiency.
+
+
+## PANTHER 19.0 IBA phylogenetic audit (2026-12-15)
+- Generated `TK1-phylo.yaml`: `human/TK1` (`PTN002479050`, `PTHR11441:SF0`, 234 aa) sits 19 speciation steps below family-root `PTN000154158` (`SPECIATION` at `LUCA`, 165 leaves in 102 species across 5 subfamilies) across 0 duplications, path length 2.222.
+- `GO:0004797` (`thymidine kinase activity`, `ACCEPT`, `NO_FAILURE_CORE` at `PTN000154158`): 8/8 seeds resolved across 2/2 branches, including `TK1` itself (`UniProtKB:P04183`, `SELF`), 5 one-to-one orthologs (`MGI:MGI:98763` `MOUSE Tk1` at 93% identity over 180 cols / 77% target coverage, `WB:WBGene00006568` `CAEEL` at 49%, `dictyBase:DDB_G0289179` at 59%, `UniProtKB:Q38CF2` at 49%, and `UniProtKB:P23331` `ECOLI Tdk` at 23%), and 2 plant orthologs across later duplications (`AGI_LocusCode:AT5G23070` 45%, `AGI_LocusCode:AT3G07800` 43%). Matches `SOUND` / `FAMILY_WIDE` in `PTHR11441-review.yaml`.
+- `GO:0036198` (`dTMP salvage`, `ACCEPT`, `NO_FAILURE_CORE` at `PTN000154158`): sole resolved seed `UniProtKB:P23331` (`ECOLI Tdk`, 1:1 ortholog at LUCA root `PTN000154158`, tree distance 3.654, 23% identity over 175 cols, 75% target coverage); `SOUND` / `FAMILY_WIDE` in `PTHR11441-review.yaml`.
