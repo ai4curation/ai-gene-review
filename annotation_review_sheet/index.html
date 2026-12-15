@@ -479,6 +479,15 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#template-controls" class="md-nav__link">
+    <span class="md-ellipsis">
+      Template controls
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#joining-to-goa" class="md-nav__link">
     <span class="md-ellipsis">
       Joining to GOA
@@ -844,6 +853,15 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#template-controls" class="md-nav__link">
+    <span class="md-ellipsis">
+      Template controls
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#joining-to-goa" class="md-nav__link">
     <span class="md-ellipsis">
       Joining to GOA
@@ -888,9 +906,10 @@ Google Sheet copied from the template <em>"Review Annotations template Ticket -
 Review annotations to GOID"</em>: one row per existing annotation, a suggested
 action from the requester, and two columns for the group's answer.</p>
 <p><code>export-annotation-review-sheet</code> turns the actions in our gene reviews into
-rows of that sheet, so a batch of proposals can be pasted into a copy of the
-template and sent to the groups that made the annotations. It never writes to
-Google Sheets: it writes TSV and CSV files to paste or import.</p>
+rows of that sheet, so a batch of proposals can be sent to the groups that
+made the annotations. It works offline and writes TSV, CSV and <code>.xlsx</code> files;
+the <code>.xlsx</code> keeps the template's dropdown and formatting (see
+<a href="#template-controls">Template controls</a>) and becomes a Google Sheet on upload.</p>
 <pre><code class="language-bash"># Every REMOVE / MODIFY / MARK_AS_OVER_ANNOTATED row for a project's genes,
 # with one extra file per assigned_by group
 just export-annotation-review-sheet --project projects/FOO.md \
@@ -955,16 +974,16 @@ just export-annotation-review-sheet human --term GO:0006287 --descendants --assi
 </tr>
 <tr>
 <td><code>--format</code></td>
-<td><code>tsv</code>, <code>csv</code> (default both)</td>
+<td><code>tsv</code>, <code>csv</code>, <code>xlsx</code> (default all three)</td>
 </tr>
 <tr>
 <td><code>--split-by-group</code></td>
-<td>Also write <code>PREFIX-&lt;assigned_by&gt;.tsv/.csv</code>, since tickets go to groups</td>
+<td>Also write <code>PREFIX-&lt;assigned_by&gt;.&lt;fmt&gt;</code>, since tickets go to groups, and add one tab per group to <code>PREFIX.xlsx</code></td>
 </tr>
 </tbody>
 </table>
-<p>Outputs are UTF-8 with LF line endings: <code>PREFIX.tsv</code>/<code>PREFIX.csv</code> (existing annotations) and, when NEW rows
-were requested and found, <code>PREFIX-new.tsv</code>/<code>PREFIX-new.csv</code>. NEW proposals are
+<p>Outputs are <code>PREFIX.&lt;fmt&gt;</code> (existing annotations) and, when NEW rows
+were requested and found, <code>PREFIX-new.&lt;fmt&gt;</code>; TSV and CSV are UTF-8 with LF line endings. NEW proposals are
 not existing GOA rows, so the group has nothing to fix; they are kept apart
 with <code>Add.</code> as the suggested action, for the requester to raise separately.</p>
 <h2 id="columns">Columns</h2>
@@ -1075,6 +1094,56 @@ if the ticket should carry only the template:</p>
     -o projects/CARGO_RECEPTOR_LIGAND_ACTIVITY_OBSOLETION/CARGO_RECEPTOR_LIGAND_ACTIVITY_OBSOLETION-annotation-review
 </code></pre>
 <p>It is a snapshot: re-run the command when those reviews change.</p>
+<h2 id="template-controls">Template controls</h2>
+<p>GO's template sheet (<code>1z496xuif_6RrooHLW4kKl0ob-GiZ_JPc0qd7Vv19RyE</code>) carries
+more than its header, and a TSV/CSV import loses all of it. The <code>.xlsx</code> output
+rebuilds it (<code>src/ai_gene_review/export/annotation_review_workbook.py</code>):</p>
+<table>
+<thead>
+<tr>
+<th>Template feature</th>
+<th>In the <code>.xlsx</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Column B <code>COMMENT (FIXED /OK) - by Contributor</code> dropdown: <code>Changed</code>, <code>Removed</code>, <code>Checked (and unchanged)</code>, <code>Will be automatically fixed (IEA/ISO /P2GO ISS)</code>; other input rejected</td>
+<td>Same list on B2:B976, or to the last row when longer</td>
+</tr>
+<tr>
+<td>Header row frozen, bold, wrapped</td>
+<td>Same</td>
+</tr>
+<tr>
+<td>B1:C1 (the contributor's columns) filled yellow</td>
+<td>Same</td>
+</tr>
+<tr>
+<td>Auto-filter on the header</td>
+<td>Over the rows written, <code>aigr_*</code> columns included</td>
+</tr>
+<tr>
+<td>Template column widths</td>
+<td>Same, for the template columns</td>
+</tr>
+<tr>
+<td><code>GetStats</code> tab: total rows, <code>UNIQUE</code> of <code>assigned_by</code>, count per group, over <code>Sheet1!D2:D2000</code></td>
+<td>Same formulas over <code>Sheet1</code> (the main tab keeps the template's name so they resolve), extended past row 2000 for a longer sheet; the group list and counts are filled down 100 rows, which the template asks the user to do by hand, so at most 100 groups are listed</td>
+</tr>
+</tbody>
+</table>
+<p>Column B is the only validated column in the template (read 2026-12-14); the
+template's saved filter view is a Sheets-only feature and is not carried.</p>
+<p>The route is "write an <code>.xlsx</code>, let Drive convert it" rather than "copy the
+template in Drive and fill the copy" because it keeps the command offline and
+testable, needs no Sheets API code, and gives Excel users the same dropdown. A
+template change upstream would not be picked up automatically, so check for
+drift before sending a batch:</p>
+<pre><code class="language-bash">just check-annotation-review-template   # exports the live template with gog, exits 1 on drift
+</code></pre>
+<p>It compares the header order, the dropdowns, the header fills and the frozen
+row with the exporter's constants (<code>ai-gene-review check-annotation-review-template
+FILE.xlsx</code> does the same for a file you exported yourself).</p>
 <h2 id="joining-to-goa">Joining to GOA</h2>
 <p>Review YAML does not record <code>assigned_by</code> or the annotation date, so each
 review entry is joined to the gene's local <code>GENE-goa.tsv</code> (no network lookup)
@@ -1091,8 +1160,11 @@ and <code>aigr_goa_match</code> set to <code>no matching row in GENE-goa.tsv</co
 comes only from the review's <code>extensions</code>.</p>
 <h2 id="sending-a-ticket">Sending a ticket</h2>
 <ol>
-<li>Copy the template sheet and import <code>PREFIX.csv</code> (File &gt; Import &gt; Replace
-   current sheet), or paste the TSV.</li>
+<li>Upload <code>PREFIX.xlsx</code> to Drive as a Google Sheet:
+   <code>just upload-annotation-review-sheet PREFIX.xlsx FOLDER_ID "Review annotations to GO:nnnnnnn ..."</code>
+   (<code>gog drive upload --convert</code>; the sheet stays private until you share it).
+   Opening the <code>.xlsx</code> in Sheets and choosing File &gt; Save as Google Sheets
+   does the same.</li>
 <li>Check each row; the suggested actions are AI proposals, and the ticket's
    respondents will act on them.</li>
 <li>When writing the ticket, do not paste review prose that names upstream
