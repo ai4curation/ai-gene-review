@@ -65,7 +65,7 @@ and 29 for GO:0005542. The rest is propagation:
 | GO:0046655 | TreeGrafter (GO_REF:0000118) | 18,787 | PANTHER PTHR48069 (dihydrofolate reductase) PAINT IBD at PTN000167322, inherited by DHFR across 16,665 taxa |
 | GO:0046655 | ARBA (GO_REF:0000117) | 3,128 | ARBA00091997, a FunFam-conditioned rule |
 | GO:0046656 | InterPro2GO (GO_REF:0000002) | 5,681 | IPR017824 aminodeoxychorismate lyase class IV (3,952) and IPR003564 dihydroneopterin triphosphate diphosphatase (1,729) |
-| GO:0046657 | TreeGrafter | 9,602 | PANTHER PTHR30575 (AbgB / peptidase M20 / PM20D2), PAINT IBD at PTN000778600/PTN000778601 |
+| GO:0046657 | TreeGrafter | 9,602 | PANTHER PTHR30575 (AbgB / peptidase M20 / PM20D2), PAINT IBD at the root PTN000778600 (seeds *E. coli* AbgA/AbgB), blocked in opisthokonts by an IKR at PTN000778601 |
 | GO:0005542 | InterPro2GO | 4,098 | six formiminotransferase (FTCD) domain and superfamily entries (IPR004227, IPR012886, IPR013802, IPR022384, IPR037064, IPR037070) |
 | GO:0005542 | UniProt keyword (GO_REF:0000120) | 899 | KW-0290 Folate-binding |
 | GO:0005542 | TreeGrafter | 600 | PANTHER PTHR10686 (SLC19 family) nodes, SLC19A1 subfamily |
@@ -125,9 +125,9 @@ something that happens only where a synthetic vitamer has been supplied.
 - **In vivo substrate**: 5-methyl-THF and other reduced folate
   monoglutamates, exchanged for organic phosphates; also 2'3'-cGAMP and other
   cyclic dinucleotides [PMID:31511694, PMID:31126740].
-- **Discrimination**: strong, **against** folic acid. "The K_m_ for
+- **Discrimination**: strong, **against** folic acid. "The Km for
   5-methylTHF, 5-formylTHF, and MTX influx mediated by RFC is in the 3–7 µM
-  range" while "RFC has a very low affinity for folic acid (K_i_ ∼ 150–200 µM)"
+  range" while "RFC has a very low affinity for folic acid (Ki ∼ 150–200 µM)"
   [PMID:19173758].
 - **Granularity verdict**: annotating RFC to "folic acid binding" or "folic
   acid transmembrane transporter activity" reverses its specificity. The right
@@ -143,7 +143,7 @@ something that happens only where a synthetic vitamer has been supplied.
   in the acidic proximal intestine, and folates leaving acidified endosomes
   [PMID:17129779, PMID:19173758].
 - **Discrimination**: little between folic acid and reduced folates; PCFT is
-  "a high-affinity folate transporter with a low pH optimum", with "a K_m_ for
+  "a high-affinity folate transporter with a low pH optimum", with "a Km for
   folic acid at or below 1µM", and folic acid and 5-methyl-THF have
   "comparable affinities" [PMID:19173758].
 - **Granularity verdict**: class-level transporter. Because it happens to
@@ -250,10 +250,18 @@ something that happens only where a synthetic vitamer has been supplied.
   glutamate, and AbgT takes it up, enabling pABA auxotrophs to grow on it
   [PMID:17307853]. The authors note that the true physiological substrate may be
   a related molecule.
-- The PTHR30575 PAINT node that carries GO:0046657 also covers animal PM20D2,
-  which is a β-alanyl-lysine dipeptidase (metabolite repair in carnosine
-  synthesis) [PMID:24891507]. Human PM20D2 therefore inherits "folic acid
-  catabolic process" by IBA with no folate connection.
+- The purified AbgAB enzyme barely touches folic acid: "Folic acid and a
+  variety of dipeptides served as poor substrates of PGH" [PMID:20190044]. The
+  *E. coli* selection that first found abgT was a selection for growth "on folic
+  acid", and "Supplementation was shown to be due to p-aminobenzoyl-glutamate
+  present as a breakdown product in commercial folic acid preparations"
+  [PMID:9829935], a cautionary case for folic-acid-based assays.
+- The PTHR30575 root node (PTN000778600) carries GO:0046657 and GO:0071713
+  seeded by AbgA/AbgB, and also a dipeptidase IBD seeded only by mammalian
+  PM20D2, a β-alanyl-lysine dipeptidase [PMID:24891507]. PAINT blocks the folate
+  terms in opisthokonts with an IKR at PTN000778601, so animal PM20D2 carries
+  NOT rows; the dipeptidase term, in turn, descends to AbgAB, which is not a
+  dipeptidase. The root is the wrong place for either function.
 - **Granularity verdict**: AbgAB is a para-aminobenzoyl-glutamate hydrolase
   (GO:0071713, which is correct and molecule-specific because the substrate
   really is one molecule) acting in folate **salvage**; GO:0046657 is wrong for
@@ -303,7 +311,7 @@ something that happens only where a synthetic vitamer has been supplied.
 |---|---|---|---|
 | 1 | GO:0046655 folic acid metabolic process | Merge into GO:0006760 (relabel the target "folate metabolic process"; keep "folic acid metabolic process" as a broad/related synonym) | Annotated genes are folate-class genes; text, label and use disagree |
 | 2 | GO:0046656 folic acid biosynthetic process | Merge into GO:0009396 (relabel "folate biosynthetic process") | No pathway makes folic acid; KW-0289 mapping already means the class |
-| 3 | GO:0046657 folic acid catabolic process | Obsolete, consider GO:0009397 and the new term in 10 | Zero genes degrade folic acid as such; current use is AbgAB (pABA-Glu) and an over-deep PAINT node reaching PM20D2 |
+| 3 | GO:0046657 folic acid catabolic process | Obsolete, consider GO:0009397 and the new term in 10 | Zero genes degrade folic acid as such; current use is AbgAB (pABA-Glu hydrolase, folic acid a poor substrate) propagated from one root PAINT node |
 | 4 | GO:0006760 / GO:0009396 / GO:0009397 | Relabel "folate metabolic / biosynthetic / catabolic process"; change logical definitions from CHEBI:37445 to CHEBI:67011 (conjugate-base convention, matching other GO anion terms) | Make the class terms the obvious target |
 | 5 | GO:0005542 folic acid binding | Rename "folate binding" (existing exact synonym), redefine on the class, logical definition on CHEBI:67011 | Most annotations are FTCD/THF-binding and RFC (which barely binds folic acid) |
 | 6 | GO:0008517 / GO:0015884 | Rename "folate transmembrane transporter activity" / "folate transport", redefine on the class | Transporters carry reduced folates; RFC discriminates against folic acid |
@@ -320,7 +328,7 @@ something that happens only where a synthetic vitamer has been supplied.
 |---|---|---|
 | Merge GO:0046655 → GO:0006760 | 22,415 | PAINT PTHR48069 PTN000167322 (retire the GO:0046655 IBD; GO:0046654 already at the node) → 18,787 TreeGrafter + 104 IBA; ARBA00091997 (3,128); Ensembl projections (202); Reactome R-HSA-196757 (10) |
 | Merge GO:0046656 → GO:0009396 | 6,095 | InterPro2GO IPR017824 and IPR003564 (5,681) should map to GO:0046654 (or GO:0009396); UniProt KW-0289 mapping |
-| Obsolete GO:0046657 | 9,748 | PAINT PTHR30575 PTN000778600/601 → TreeGrafter (9,602) + IBA (68); replace with GO:0071713 (already co-propagated, 9,675 rows) plus the NTR, and restrict below the AbgB clade so animal PM20D2 does not inherit it |
+| Obsolete GO:0046657 | 9,748 | PAINT PTHR30575 PTN000778600/601 → TreeGrafter (9,602) + IBA (68); replace with GO:0071713 (already co-propagated, 9,675 rows) plus the NTR, and the opisthokont IKR already keeps it off PM20D2 |
 | Rename GO:0005542 | 5,868 (no reannotation needed if renamed) | InterPro2GO FTCD entries (4,098) become correct as "folate binding"; TreeGrafter PTHR10686 SLC19A1 nodes (600) become correct |
 | Rename transport/receptor terms | ~1,400 | none, label/definition change only |
 

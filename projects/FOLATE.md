@@ -65,10 +65,16 @@ was whether rolling up to the class loses real specificity.
    affinity for folic acid (Ki about 150-200 µM) against 3-7 µM for reduced
    folates, yet 600 TreeGrafter rows give the SLC19A1 clade "folic acid
    binding".
-4. **An IBA reaches the wrong protein.** The PTHR30575 node that gives *E. coli*
-   AbgAB "folic acid catabolic process" also covers animal PM20D2, a
-   β-alanyl-lysine dipeptidase, so human PM20D2 is annotated to folic acid
-   catabolism.
+4. **The "folic acid catabolic" enzyme does not act on folic acid.** The
+   PTHR30575 root node gives GO:0046657 to *E. coli* AbgAB and, by TreeGrafter,
+   to 9,602 proteins; AbgAB is a p-aminobenzoyl-glutamate hydrolase for which
+   "Folic acid and a variety of dipeptides served as poor substrates"
+   (PMID:20190044). The same root node also carries a dipeptidase IBD seeded only
+   by mammalian PM20D2 (a β-alanyl-lysine dipeptidase), which descends to AbgAB;
+   PAINT already blocks the folate terms in opisthokonts with an IKR, so animal
+   PM20D2 carries NOT rows. Even the *E. coli* "growth on folic acid" that led to
+   the abg genes was growth on p-aminobenzoyl-glutamate contaminating commercial
+   folic acid (PMID:9829935).
 5. **This repo disagrees with itself.** Human reviews mostly ACCEPT or keep
    GO:0046655, yeast reviews MODIFY it to GO:0035999 or GO:0046654 (counts in
    the analysis). This project's reviews follow the class reading consistently.

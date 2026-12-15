@@ -42,10 +42,11 @@ None of these is "folic acid vs other folates".
    synonyms.
 2. Obsolete GO:0046657 folic acid catabolic process (consider GO:0009397). Its
    9,748 rows come almost entirely from one PANTHER PTHR30575 PAINT node via
-   TreeGrafter; the *E. coli* members (AbgA/AbgB) hydrolyse
-   p-aminobenzoyl-glutamate, and the same node reaches animal PM20D2, a
-   β-alanyl-lysine dipeptidase (PMID:24891507). A new term "p-aminobenzoyl-
-   glutamate catabolic process" would give AbgAB a correct process.
+   TreeGrafter; the seeds, *E. coli* AbgA/AbgB, hydrolyse
+   p-aminobenzoyl-glutamate, and "Folic acid and a variety of dipeptides served
+   as poor substrates" of the enzyme (PMID:20190044). A new term
+   "p-aminobenzoyl-glutamate catabolic process" would give AbgAB a correct
+   process.
 3. Rename GO:0005542 folic acid binding, GO:0008517/GO:0015884 folic acid
    transport, GO:0061714 folic acid receptor activity and GO:0140211 folic
    acid:proton symporter activity to "folate ...", using their existing exact
