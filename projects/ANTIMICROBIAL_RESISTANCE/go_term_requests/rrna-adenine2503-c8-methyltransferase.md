@@ -12,6 +12,7 @@ Draft for the geneontology/go-ontology new-term-request template. **Not filed.**
 - **Parent(s) (is_a):** GO:0008169 C-methyltransferase activity; GO:0016433 rRNA (adenine) methyltransferase activity
 - **Synonyms:** 23S rRNA m8A2503 methyltransferase activity (EXACT); Cfr methyltransferase activity (NARROW)
 - **Cross-references:** EC:2.1.1.224; RHEA:42632
+- **Rhea and rhea2go (2026-12-14):** RHEA:42632 is on 6 CARD entries (4 reviewed, all Cfr). Neither rhea2go nor ec2go (EC 2.1.1.224) has a term for it.
 - **ARO terms that would map to it:** ARO:3000202 Cfr-like 23S rRNA methyltransferase; ARO:3009650 23S rRNA (adenine(2503)-C(8))-methyltransferase
 - **Example gene products:** UniProtKB:Q9FBG4 (Cfr, Mammaliicoccus sciuri); UniProtKB:A5HBL2 (Cfr, Staphylococcus aureus)
 

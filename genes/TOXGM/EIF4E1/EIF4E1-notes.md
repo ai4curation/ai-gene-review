@@ -1,0 +1,18 @@
+# EIF4E1 in Toxoplasma gondii
+
+The reviewed ME49 entry A0A125YS62 corresponds to TGME49_223410. Holmes et al. distinguish this protein from eIF4E2 and eIF4E3. In tachyzoites, the tagged eIF4E1 protein associated with the 5′ ends of mRNAs. Protein interaction data support two eIF4F complexes that contain eIF4E1 and either eIF4G1 or eIF4G2. Copurification identifies an association and does not establish direct contact with every recovered initiation factor. Figure 1E also places eIF4E1 in cytoplasmic stress granules during oxidative stress. [Holmes et al., final publication, PMID:38747593](https://pubmed.ncbi.nlm.nih.gov/38747593/)
+
+Aswale et al. tested the chemical specificity of cap recognition directly. In Figure 5D–F, purified TgeIF4E bound RNA bearing the 7-methylguanosine cap, with a reported dissociation constant of about 8 nM. The unmethylated guanosine-capped and triphosphorylated RNAs had no detectable binding in that assay. Figure 5C shows green signal distributed within the cell boundary outside the nucleus, with some brighter foci. A basal cytosolic pool is inferred from this distribution together with the protein’s role in the cytosolic initiation complex. The enzyme that installs the cap is a different protein. [Aswale et al., PMID:40595475](https://pubmed.ncbi.nlm.nih.gov/40595475/)
+
+## Annotation sources
+
+The IPR001040 entry describes the substrate and timing in the same sentence. It says that eIF-4E “recognises and binds the 7-methylguanosine-containing (m7Gppp) cap during an early step in the initiation of protein synthesis”. That description supports refining the generic RNA-binding, initiation-factor and initiation-process terms on the rows that cite IPR001040. The accepted TreeGrafter cap-binding row already supplies the RNA-binding replacement. Cap recognition is intrinsic to the subunit. Ribosome recruitment is a property of the assembled initiation machinery. [InterPro IPR001040](https://www.ebi.ac.uk/interpro/entry/InterPro/IPR001040/) · [GO cap-dependent translation initiation factor activity](https://amigo.geneontology.org/amigo/term/GO:0160296)
+
+PTHR11960 includes several eIF4E paralogs. Its family assessment supports cap binding and eIF4F membership across the reviewed branches, with paralog-specific qualifications. The PAINT snapshot records both terms at PTN000238660, along with initiation factor activity and translational initiation. The ME49 TreeGrafter rows name PTN000943601. The project diagnostic found no Toxoplasma PAINT leaf. Given the direct target evidence, this protein is a candidate for a coverage check for cap recognition and complex membership. [Family assessment](../../../interpro/panther/PTHR11960/PTHR11960-review.yaml) · [PAINT snapshot](../../../interpro/panther/PTHR11960/PTHR11960-paint.tsv) · [Taxon diagnostic](../../../projects/EUKARYOTIC_PATHOGENS/iba_zero_diagnosis.md)
+
+
+## Developmental phenotype and annotation scope
+
+Holmes et al. report that eIF4E1 abundance varies with developmental state and that perturbing translation initiation affects encystation. The demonstrated molecular step is cap recognition during translation initiation. The developmental phenotype alone does not establish direct participation in cyst formation, so it is recorded as biological context in the description. [Holmes et al.](https://pubmed.ncbi.nlm.nih.gov/38747593/)
+
+The PTHR11960 snapshot records the generic initiation activity and process at PTN000238660. The cap-dependent and subunit-level assignments rely on the parasite studies. The candidate PAINT coverage request above concerns the target's placement in a future reference tree. [Family assertions](../../../interpro/panther/PTHR11960/PTHR11960-paint.tsv)
