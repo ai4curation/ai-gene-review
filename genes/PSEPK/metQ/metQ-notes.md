@@ -10,7 +10,7 @@ ARBA00004635 assigns a lipid anchor. Q88RL7 has no cysteine and its predicted ma
 
 The bacterial methionine cycle describes intracellular metabolism downstream of uptake. Transport supplies free methionine from outside the cell. [Module boundary](../../../modules/bacterial_methionine_cycle.yaml)
 
-KT2440 MetQ retains ten of the twelve 4YAH contact identities, including Asn214. PP_0221 retains seven and has Ile221 at the equivalent position. This difference limits transfer of stereospecific transport to the second locus. The E. coli structure places Asn229 against the amino acid backbone. [4YAH primary study](https://pubmed.ncbi.nlm.nih.gov/25803078/)
+In wild-type E. coli 4YAH, Asn229 contacts the amino and carboxyl groups of bound L-methionine. KT2440 MetQ retains ten of twelve pocket residues, including Asn214. PP_0221 retains seven, with Ile221 at the aligned position. These comparisons inform the ligand hypothesis. Neither the single substitution nor overall pocket identity establishes D/L transport selectivity. [4YAH primary study](https://pubmed.ncbi.nlm.nih.gov/25803078/)
 
 The Falcon and Perplexity research providers were unavailable in this runtime. The primary papers and database records were checked manually.
 
