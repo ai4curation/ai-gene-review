@@ -713,13 +713,7 @@ def render_markdown(summary: dict[str, object]) -> str:
     family_rows_by_name = {row["family"]: row for row in family_rows}
     other_role = next(row for row in role_rows if row["role"] == "other")
     global_other_role = next(row for row in global_role_rows if row["role"] == "other")
-    global_iea = next(
-        row for row in global_evidence_rows if row["evidence_bucket"] == "IEA"
-    )
-    global_iba = next(row["count"] for row in global_evidence_rows if row["evidence_bucket"] == "IBA")
-    global_experimental = next(
-        row for row in global_evidence_rows if row["evidence_bucket"] == "experimental"
-    )
+    evidence_counts = {row["evidence_bucket"]: row["count"] for row in global_evidence_rows}
     arf_regulation_term = global_terms_by_id["GO:0032012"]
     positive_gap_gdi_count = gap_gdi_signs.get("positive", 0)
 
@@ -782,17 +776,24 @@ def render_markdown(summary: dict[str, object]) -> str:
 > regulation (`GO:0051058`), and the Ras, Rho, Rac, Cdc42, Rab, Ran, Rap, Ral
 > and Arf signaling classes along with their regulation terms where those exist.
 > For Ran, the inventory lists only Ran protein signal transduction (`GO:0031291`).
-> Keep named pathways that use a GTPase.
-> Where should septation initiation signaling (`GO:0031028`) and its regulation
-> terms sit once their generic parents are retired? [Full list of target terms]({project_url}/target_terms.tsv)
+> A family-level annotation identifies the switch involved but leaves its downstream
+> process unspecified. The same switch can serve several processes, so we propose
+> no automatic `replaced_by` term for any of these generic classes. [Full list of target terms]({project_url}/target_terms.tsv)
+>
+> Keep named pathways such as TOR signaling when the gene's evidence supports them.
+> For septation initiation signaling (`GO:0031028`), we suggest retaining
+> intracellular signal transduction (`GO:0035556`), a current ancestor, as a
+> candidate parent. Spg1 loss prevents septum formation while mitosis continues.
+> Could GO also capture SIN's role in regulating cytokinesis and retain the
+> regulation terms linked to SIN itself? [Spg1 study](https://pubmed.ncbi.nlm.nih.gov/9203579/)
 >
 > Our QuickGO inventory at {summary["global_downloaded_at"]} found
 > {summary["global_exact_rows"]:,} exact, non-negated annotation rows across
-> {summary["target_term_count"]} terms, including {global_iea["count"]:,} electronic
-> (IEA), {global_iba:,} phylogenetically inferred (IBA) and {global_experimental["count"]:,}
-> experimental rows. Of the total, {sin_rows:,} use the {len(sin_terms)} terms for the
+> {summary["target_term_count"]} terms. Evidence was electronic (IEA) for {evidence_counts["IEA"]:,} rows,
+> phylogenetically inferred (IBA) for {evidence_counts["IBA"]:,}, experimental for
+> {evidence_counts["experimental"]:,}, and from other evidence codes for {evidence_counts["other"]:,}. Of the total, {sin_rows:,} use the {len(sin_terms)} terms for the
 > septation initiation network (SIN) that we would keep, and {generic_total:,} use generic terms.
-> Of the {global_experimental["count"]:,} experimental rows, {global_experimental["count"] - sin_experimental:,}
+> Of the {evidence_counts["experimental"]:,} experimental rows, {evidence_counts["experimental"] - sin_experimental:,}
 > are on generic terms and {sin_experimental:,} are on SIN terms. The former need
 > individual assessment for migration. The global role classification left
 > {global_other_role["share"]}% of rows in the residual `other` category. [Inventory]({project_url}/summary.md) ·
@@ -842,9 +843,16 @@ def render_markdown(summary: dict[str, object]) -> str:
 > directly. Assign the sign of regulation from the effect of losing the regulator
 > on that process. A change in GTP loading alone leaves the downstream sign open.
 > A Rab or Arf regulator can help complete a transport step or recycle the switch
-> for another round. PomBase records Gap1 acting on Ras1 in **positive regulation
-> of mating projection assembly**
-> (`GO:1902917`). Rga4 acts as a GAP for both Cdc42 and Rho2. We infer that
+> for another round.
+>
+> Gap1 limits active Ras1 during mating. PomBase links its Ras1 GAP activity to
+> **positive regulation of mating projection assembly** (`GO:1902917`) and records
+> that process directly from mutant evidence (IMP). The only family-level row for
+> Gap1 in the snapshot is a GO_Central IBA for negative regulation of Ras protein
+> signal transduction. The two signs describe different outcomes. [Gap1 study](https://pubmed.ncbi.nlm.nih.gov/29453312/) ·
+> [PomBase annotations]({project_url}/group_practice_pombase_case_study_terms.tsv)
+>
+> Rga4 acts as a GAP for both Cdc42 and Rho2. We infer that
 > its Cdc42 GAP activity contributes to positive regulation of establishment of
 > bipolar cell polarity (`GO:0061173`) from the Cdc42 study and PomBase's
 > separate mutant-phenotype annotation citing that study. PomBase explicitly links
@@ -861,11 +869,16 @@ def render_markdown(summary: dict[str, object]) -> str:
 > alone cannot select a replacement. [Candidate family mappings]({project_url}/policy_options.md#candidate-family-mappings)
 >
 > Where a paper establishes only a switch or effector interaction, preserve that
-> relationship and leave the downstream process undecided. For individual Rab and Arf
-> GAPs, which transport step can the mapped cargo, route or compartment establish?
-> Which switch–effector relationships need a GO-CAM model to preserve the mechanism?
-> For Reactome TAS projections, can curators map each RHO/RAS source event to the
-> downstream process supported by that event? [Reactome projection audit]({project_url}/reactome_tas.md)
+> relationship and leave the downstream process undecided. For individual Rab and
+> Arf GAPs, which transport step can curators identify from the cargo, route or
+> compartment reported in the paper? Which switch–effector relationships need a
+> GO-CAM model to preserve the mechanism?
+>
+> Reactome's *RHO GTPase cycle* groups switches, regulators and effectors into
+> sets. Membership alone supplies no single downstream process for its TAS rows.
+> Which participants have evidence for a specific effector reaction, and which
+> process does the separate *Activation of RAS in B cells* event support?
+> [Reactome projection audit]({project_url}/reactome_tas.md)
 """
 
     lines = [
