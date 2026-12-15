@@ -12,6 +12,6 @@ GtsABCD supplies cytoplasmic glucose to the phosphorylative route described in t
 
 Automated deep research was unavailable in this runtime. I checked the primary literature and sequence records directly. The FEBA lookup returned no accessible data source.
 
-The Gram-negative periplasm term entails cell envelope through the is_a/part_of closure. [QuickGO](https://www.ebi.ac.uk/QuickGO/term/GO:0030288)
+QuickGO returns a direct part_of edge from GO:0030288 (outer membrane-bounded periplasmic space) to GO:0030313 (cell envelope). [QuickGO relationship path](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0030288/paths/GO:0030313?relations=is_a,part_of)
 
 [Reproducible sequence and topology results](../oprB-I/oprB-I-bioinformatics/RESULTS.md)
