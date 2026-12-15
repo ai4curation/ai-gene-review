@@ -39,7 +39,7 @@ The terms, their text and logical definitions, and their size:
 | GO:0009397 folic acid-containing compound catabolic process | "folic acid and its derivatives" | CHEBI:37445 | 0 |
 | GO:0046653 tetrahydrofolate metabolic process | THF | (not retrieved) | 83,876 |
 | GO:0046654 tetrahydrofolate biosynthetic process | THF | (not retrieved) | 103,875 |
-| GO:0035999 folate cycle (was "tetrahydrofolate interconversion") | one-carbon THF interconversions | (not retrieved) | 121,437 |
+| GO:0035999 folate cycle (label in current GO; the pinned ontology in `cache/go/terms.csv` still has "tetrahydrofolate interconversion") | one-carbon THF interconversions | (not retrieved) | 121,437 |
 
 Two observations before any biology:
 
@@ -90,7 +90,7 @@ intermediate of folate biosynthesis (the de novo pathway makes dihydropteroate
 and then dihydrofolate) and it is not a cellular folate.
 
 - "The parent structure is folic acid, a pharmacologic agent not found in
-  nature." and "Endogenous folic acid is not found in cells." [PMID:19173758]
+  nature." [PMID:19173758]
 - "Folic acid is a synthetic oxidized form not significantly found in fresh
   natural foods; to be used it must be converted to tetrahydrofolate by
   dihydrofolate reductase (DHFR)." [PMID:19706381]
@@ -318,9 +318,24 @@ something that happens only where a synthetic vitamer has been supplied.
 | 7 | GO:0098838 folate transmembrane transport | Change logical definition from CHEBI:62501 to CHEBI:67011 to match its text | Text/logic mismatch |
 | 8 | GO:0140211 folic acid:proton symporter activity; GO:1904447, GO:1904947 folate import terms | Rename/redefine on the class (GO:1904447 and GO:1904947 text definitions say "folic acid") | PCFT and mitochondrial import carry reduced folates |
 | 9 | GO:0061714 folic acid receptor activity | Rename "folate receptor activity", define on the class | In vivo ligand is 5-methyl-THF |
-| 10 | NTR | "para-aminobenzoyl-glutamate catabolic process" (is_a GO:0009397 or a folate salvage parent; has_primary_input CHEBI:60903) | Correct BP for AbgAB/AbgT and the (still unidentified) plant pABA-Glu hydrolase [PMID:17698154] |
+| 10 | NTR | "para-aminobenzoyl-glutamate catabolic process" (not is_a GO:0009397: pABA-Glu has no pterin, so it is a folate breakdown product, not a member of CHEBI:37445; parent under N-acyl-amino-acid/amide catabolism, optionally part_of a new "folate salvage" process; has_primary_input CHEBI:60903 N-(4-aminobenzoyl)-L-glutamate, checked in OLS) | Correct BP for AbgAB/AbgT and the (still unidentified) plant pABA-Glu hydrolase [PMID:17698154] |
 | 11 | GO:0051593 / GO:0071231 response to folic acid | Keep but add a usage comment: do not annotate supplementation experiments; prefer "response to folate" for in vivo status | Experimental-compound antipattern |
 | 12 | GO:0033560 folate reductase activity, GO:0051871 dihydrofolic acid binding | Keep as molecule-level | The reaction or ligand really is the molecule |
+
+## Where the PAINT evidence lives
+
+The PAINT claims above can be checked from repository files:
+`interpro/panther/PTHR48069/PTHR48069-paint.tsv` (both the GO:0046655 and the
+GO:0046654 IBD at PTN000167322), `interpro/panther/PTHR10686/PTHR10686-paint.tsv`
+(GO:0005542 at PTN002581208, single seed) and, once the biosynthesis content PR
+merges, `interpro/panther/PTHR30575/PTHR30575-paint.tsv` and
+`PTHR30575-tree-nodes.yaml` (root IBDs at PTN000778600 seeded by AbgA/AbgB and
+by mammalian PM20D2; opisthokont IKR at PTN000778601). The InterPro2GO
+mappings (IPR017824, IPR003564 to GO:0046656) are in the cached InterPro2GO
+data. The family review `PTHR48069-review.yaml` on `main` currently assesses
+the GO:0046655 IBD as SOUND; the biosynthesis content PR revises it to
+TERM_SUPERSEDED with a REMOVE_IBD request, which is itself an instance of the
+repo-internal disagreement documented below.
 
 ## Annotation impact
 

@@ -62,7 +62,7 @@ was whether rolling up to the class loses real specificity.
    GO:0046657: 9,602 TreeGrafter rows from PTHR30575. Experimental rows are 13,
    19 and 6 respectively.
 3. **The reduced folate carrier is the clearest case.** SLC19A1 has very low
-   affinity for folic acid (Ki about 150-200 µM) against 3-7 µM for reduced
+   affinity for folic acid (Ki about 150-200 µM) against an influx Km of 3-7 µM for reduced
    folates, yet 600 TreeGrafter rows give the SLC19A1 clade "folic acid
    binding".
 4. **The "folic acid catabolic" enzyme does not act on folic acid.** The
@@ -77,7 +77,10 @@ was whether rolling up to the class loses real specificity.
    folic acid (PMID:9829935).
 5. **This repo disagrees with itself.** Human reviews mostly ACCEPT or keep
    GO:0046655, yeast reviews MODIFY it to GO:0035999 or GO:0046654 (counts in
-   the analysis). This project's reviews follow the class reading consistently.
+   the analysis), and the committed PTHR48069 family review assesses the DHFR
+   GO:0046655 IBD as SOUND while this analysis proposes retiring it (revised in
+   the biosynthesis content PR). This project's reviews follow the class reading
+   consistently.
 
 ## Plan
 
