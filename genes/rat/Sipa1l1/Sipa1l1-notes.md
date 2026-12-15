@@ -10,7 +10,7 @@
   Abstract only: PMID:11502259, PMID:12059963, PMID:15703396, PMID:15823548, PMID:16522626,
   PMID:18498738, PMID:35121636.
 
-## Key decisions
+## Decisions from the October review
 
 - MF: GTPase activator activity (GO:0005096) accepted on all three rows; GO:0046582 Rap GTPase
   activator activity is obsolete, so no more specific MF exists.
@@ -32,3 +32,20 @@
 - No NEW terms proposed. Homeostatic synaptic plasticity evidence (degradation of SPAR by
   Plk2) shows SPAR is the regulated target; did not propose a homeostatic-plasticity process
   term.
+
+## December 15, 2026. Rap GAP activity and neuronal processes
+
+The October assignment to GO:0051058 is superseded. IPR000331 and IPR035974 map to GO:0051056
+and GO:0005096. Those signatures identify a GAP. The neuronal process and its direction come
+from experiments on SPAR.
+
+- Richter et al. tested rat SPAR with human Rap1A and mouse Rap2A. Both responded downstream
+  of EphA4. Constitutively active Rap1 prevented ephrin-induced growth cone collapse in rat
+  hippocampal neurons, whereas constitutively active Rap2 allowed collapse. The GAP activity
+  records both inputs at the species-independent Protein Ontology level. The Rap1 activity row
+  links that input to the ephrin receptor pathway. [PMID:18094260](https://pubmed.ncbi.nlm.nih.gov/18094260/)
+- Pak et al. found that dominant-negative SPAR narrowed spines and that SPAR overexpression
+  enlarged their heads. The experimental GO:0061001 row therefore supports GO:0061003.
+  Lee et al. independently observed narrower heads and lower spine density after SPAR silencing.
+  The spine experiments establish the direction in cultured neurons and leave the Rap isoform open.
+  [Pak et al.](https://pubmed.ncbi.nlm.nih.gov/11502259/) [Lee et al.](https://pubmed.ncbi.nlm.nih.gov/21382555/)
