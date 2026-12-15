@@ -47,7 +47,7 @@ Mechanism of the error (verified in `rules/arba/_interpro2go.txt`):
 `InterPro:IPR023590 → GO:0045550 geranylgeranyl reductase activity` (line 21314). `GO:0045550` was
 obsoleted with `replaced_by GO:0102067`, so GOA now shows the plant diphosphate-reductase term for the
 archaeal family. Recorded as a `source_defects` entry (resource INTERPRO, WRONG_TERM, CHECK,
-cause PRACTICE_CHANGE) on the `GO:0102067` annotation, which is MODIFY'd to the proposed archaeal term.
+cause PRACTICE_CHANGE) on the `GO:0102067` annotation, which is MODIFY'd to both proposed archaeal terms.
 
 ## Proposed new terms (backing RHEA:84207 and RHEA:84215)
 
@@ -125,8 +125,10 @@ a term had one existed.
 - `GO:0050661 NADP binding` (IEA UniRule) — **ACCEPT**. Uses NADPH experimentally (RHEA:36035).
 - `GO:0051287 NAD binding` (IEA UniRule) — **ACCEPT**. Required NADH for activity (PMID:16788058;
   RHEA:36039).
-- `GO:0102067 geranylgeranyl diphosphate reductase activity` (IEA InterPro) — **MODIFY** → NTR
-  digeranylgeranylglycerophospholipid reductase activity, with an INTERPRO `source_defects` entry (see
+- `GO:0102067 geranylgeranyl diphosphate reductase activity` (IEA InterPro) — **MODIFY** → both sibling
+  NTRs (2,3-bis-O-geranylgeranyl-sn-glycerol 1-phospholipid reductase activity, RHEA:64376; and
+  digeranylgeranylglycerophospholipid reductase activity, RHEA:84207), since the IPR023590 mapping is
+  family-wide and the enzyme does both reactions, with an INTERPRO `source_defects` entry (see
   above). Wrong reaction (plant free-diphosphate enzyme).
 
 ## Backer choice (why Q9HKS9)
