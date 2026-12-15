@@ -71,14 +71,28 @@ The tick protein participates directly in regulation through its measured extrac
 
 ## 2026-12-15 — Alignment with the Ixodes anticoagulant module
 
-GO:0035821 supersedes GO:1900047 in the proposed IDA row and the core function.
+The proposed IDA rows and the core function now pair GO:0035821 (the affected
+process belongs to another organism) with GO:1900047 (host hemostasis is inhibited).
 The tick supplies Ixolaris and the vertebrate host supplies the coagulation
 factors. Francischetti et al. found that recombinant Ixolaris reduced factor X
 activation and blocked factor Xa generation by endothelial cells expressing
 tissue factor. These assays support the tick protein's role in modulation of
 another organism's process. [Primary study](https://pubmed.ncbi.nlm.nih.gov/11986214/)
 
+Francischetti et al. also found similar inhibitory activity in tick saliva
+fractions and recombinant Ixolaris fractions. The salivary-gland origin and
+these assays support an inferred role during tick feeding. GO:0044003,
+symbiont-mediated perturbation of host process, would ascribe the effect to
+Ixolaris during the tick–host interaction itself. GO:0035821 matches the
+module and the direct observation of a tick protein acting on vertebrate
+factors in vitro. [Francischetti et al., Results](https://doi.org/10.1182/blood-2001-12-0237)
+and [GO:0044003](https://amigo.geneontology.org/amigo/term/GO:0044003).
+
 The Ixolaris connection in the module records which reaction is affected and in
 which direction. It links the tick protein's inhibitory activity to reduced
 initiation of the host extrinsic coagulation pathway.
 [Ixodes anticoagulant module](../../../modules/ixodes_salivary_tissue_factor_pathway_inhibition.yaml)
+
+After the Ixolaris and Penthalaris follow-ups merge, update the module notes
+to reflect the process terms each gene review actually carries. For Ixolaris
+the gene review pairs GO:0035821 and GO:1900047.
