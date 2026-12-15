@@ -13,3 +13,9 @@ Reactome lists the cytosolic protein among PEX5 cargos in both the docking and t
 ## Family alignment and isoforms
 
 The active-site table maps human canonical H372, D408 and S481 to alignment columns 387, 469 and 546 (one-based) of PANTHER 19.0. Each leaf row was embedded in its release sequence to recover residue numbering. A gap denotes an unaligned position. For the two Paramecium sister copies, the release sequences were also checked against the corresponding UniProt FASTA records. The sequence argument applies to the catalytic activity. A possible noncatalytic role in processing remains open for the divergent copy. The canonical human protein retains the triad and ends in SKL. The alternative splice product annotated by UniProt lacks residues 399–566 of the canonical sequence, including Ser481 and the targeting signal. Its localization and activity have not been established by the canonical-protein experiments. [UniProt Q2T9J0](https://www.uniprot.org/uniprotkb/Q2T9J0/entry)
+
+## Sources and reproducibility
+
+The [manual research synthesis](TYSND1-deep-research-manual.md) records the assays behind the positive effect on oxidation, PEX5 cargo association, membrane-fraction recovery and plant substrate processing. The human S481A annotation cites the loss of self-cleavage that can be checked in the committed sources.
+
+To reproduce the [active-site comparison](../../../interpro/panther/PTHR21004/PTHR21004-active-site.yaml), run `just fetch-panther-release` and then `uv run python interpro/panther/PTHR21004/active_site_check.py` from the repository root. Each leaf includes the persistent identifier and event of its immediate parent. A question mark after a residue denotes an unresolved full-length position. Of the 74 leaves with H/D/S, 73 have unambiguous positions for all three residues.
