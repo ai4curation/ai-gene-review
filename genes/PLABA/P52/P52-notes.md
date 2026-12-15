@@ -52,7 +52,9 @@ protective immunity and does not determine P52 surface topology.
   sporozoite-surface and GPI-anchor statements.
 - Add `GO:0009897` external side of plasma membrane by IC. P52 has a signal
   peptide plus a predicted GPI-anchor amidated serine, and the mature protein
-  is curated as a sporozoite surface/cell-membrane protein.
+  is curated as a sporozoite surface/cell-membrane protein. The IC inference
+  locates the protein. The infection phenotype does not locate its activity
+  at the sporozoite surface, so the core function has no assigned location.
 - Do not add `GO:0046718` symbiont entry into host cell. The P36p single
   mutant can still infect and traverse hepatocytes; the molecular activity is
   more specific to productive liver-stage development than to host-cell entry

@@ -20,10 +20,10 @@ parasites can complete liver-stage development, P36/P52 are not simple entry
 factors.
 
 van Dijk et al. 2010 [PMID:20386715] has full text in
-`publications/PMID_20386715.md`. It supersedes the older "specifically produced
-in liver-infective sporozoites" framing for P36 by recording that p36 is
-transcribed in gametocytes and sporozoites; it disrupts p36 and reports normal
-fertilization and mosquito-stage development.
+`publications/PMID_20386715.md`. It reports p36 transcripts in gametocytes and sporozoites, qualifying the
+sporozoite-only interpretation of the earlier study. Transcript detection
+alone does not establish gametocyte PBS36 protein production. The study
+also reports normal fertilization and mosquito-stage development after p36 disruption.
 
 Manzoni et al. identify a role for *Plasmodium* P36 in receptor usage. The species attribution awaits a full-text excerpt. Direct binding to a receptor remains unverified. [PMID:28506360](https://pmc.ncbi.nlm.nih.gov/articles/PMC5470872/) Co-immunoprecipitation supports a
 P36/P52 complex in *P. yoelii* sporozoites [PMID:30547015]. This evidence
@@ -44,6 +44,9 @@ On 14 December 2026, a QuickGO accession query returned two annotations each for
   acting as a scaffold as a model. The experiment does not establish anchor
   chemistry or membrane sidedness for either *P. berghei* protein.
 
+- The secretion observation in PMID:30547015 is on *P. yoelii*. It does
+  not establish extracellular region (GO:0005576) for native *P. berghei*
+  PBS36. The signal peptide alone cannot establish its destination.
 - Mark `GO:0005886` plasma membrane over-annotated because Q4Z4D1 has no
   anchor feature, no literature attribution for this topology, and no cleaved
   C-terminal propeptide/GPI-anchor pair like the one UniProt predicts for P52.
