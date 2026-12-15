@@ -65,8 +65,17 @@ the **reduction (physiological) direction**.
    GO:0016627. This follows the SSSOM comment for RHEA:84215 verbatim ("Propose '2,3-bis-O-geranylgeranyl-sn-glycerol
    1-phospholipid reductase activity' (parent RHEA:64376); this reaction would be narrowMatch").
 
-The core function uses `proposed_molecular_function: digeranylgeranylglycerophospholipid reductase
-activity` (term 1); `molecular_function` is left unset because no GO term exists yet.
+**Term 1 is not a child of term 2.** In ChEBI, CDP-2,3-bis-O-(geranylgeranyl)-sn-glycerol (CHEBI:58838)
+has no ancestor CHEBI:138140 (2,3-bis-O-(geranylgeranyl)-sn-glycerol 1-phospholipid) or CHEBI:62643
+(anionic phospholipid): its sn-1 substituent is CDP, not a phospholipid head group. Archaetidylserine
+(CHEBI:71517) is under CHEBI:138140. Checked via the OLS ChEBI hierarchicalAncestors API and the Rhea
+equations of RHEA:84207 and RHEA:64376. Both terms are therefore siblings under GO:0016627.
+
+Rhea writes RHEA:64376 in the oxidation direction (UniProt PhysiologicalDirection=right-to-left);
+RHEA:84207 and RHEA:84215 are written in the reduction direction (left-to-right).
+
+Two core functions: term 1 (CDP-DGGG, probable per UniProt) and term 2 (archaetidic acid and phospholipid
+analogues, experimental, PMID:16788058); `molecular_function` is left unset because no GO term exists yet.
 
 Naming note: Rhea/ChEBI write the shared reductant as a generic "A"/"AH2"; UniProt and the literature
 name the activity for its enzyme and lipid substrate (GGR / DGGGPL reductase). The proposed names follow

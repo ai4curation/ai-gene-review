@@ -60,8 +60,8 @@ beta-specific term had one existed.
 
 - `GO:0000287 magnesium ion binding` (IEA InterPro) — **ACCEPT**. Class I terpene synthase Mg2+
   chemistry; DDXXD motif recorded in UniProt.
-- `GO:0005737 cytoplasm` (IEA SubCell) — **KEEP_AS_NON_CORE**. UniProt Cytoplasm (ECO:0000305); this
-  row resolves no further than cytoplasm. (Core location refined to cytosol as a NEW row.)
+- `GO:0005737 cytoplasm` (IEA SubCell) — **TOO_GENERAL**. UniProt Cytoplasm (ECO:0000305); entailed
+  by the NEW cytosol row asserted below (cytosol is part of cytoplasm).
 - `GO:0005829 cytosol` — **NEW** (IC). Inferred refinement: soluble cytosolic plant sesquiterpene
   synthase acting on cytosolic FPP; the compartment where the core activity occurs.
 - `GO:0010333 terpene synthase activity` (IEA InterPro) — **MODIFY** → [GO:0010334 sesquiterpene synthase
