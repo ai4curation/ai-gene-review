@@ -30,4 +30,4 @@
   - `ACCEPT`: `GO:0001671` (`ATPase activator activity`), `GO:1990573` (`potassium ion import across plasma membrane`).
   - `TOO_GENERAL`: `GO:0006813` (`potassium ion transport`, `IEA`), subsumed by `GO:1990573`.
   - `REMOVE`: `GO:0005890` (`sodium:potassium-exchanging ATPase complex`, `IBA` + `IEA`), `GO:0006814` (`sodium ion transport`, `IEA`), `GO:0006883` (`intracellular sodium ion homeostasis`, `IBA`), `GO:0036376` (`sodium ion export across plasma membrane`, `IBA`), and `GO:0030007` (`intracellular potassium ion homeostasis`, `IBA`).
-  - `NEW`: `part_of GO:0005889` (`potassium:proton exchanging ATPase complex`, `IDA`, `PMID:25993003`) and `involved_in GO:0001696` (`gastric acid secretion`, `ISS`, `PMID:10464136`).
+  - `NEW`: `part_of GO:0005889` (`potassium:proton exchanging ATPase complex`, `ISS`, `PMID:29618813`, `UniProtKB:P19156`) and `involved_in GO:0001696` (`gastric acid secretion`, `ISS`, `PMID:10464136`).
