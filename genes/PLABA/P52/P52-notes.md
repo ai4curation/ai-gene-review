@@ -26,18 +26,12 @@ van Dijk et al. 2010 [PMID:20386715] has full text in
 `publications/PMID_20386715.md`; it records that p36p transcription is
 sporozoite-exclusive, unlike p36.
 
-The genetic evidence for receptor usage does not demonstrate direct receptor
-binding by either protein [PMID:28506360]. Co-immunoprecipitation supports a
+Manzoni et al. report genetic evidence for a receptor-usage phenotype of *P. berghei* P36 in their full Results. Direct binding to a receptor remains unverified. [PMID:28506360](https://pmc.ncbi.nlm.nih.gov/articles/PMC5470872/) Co-immunoprecipitation supports a
 P36/P52 complex in *P. yoelii* sporozoites [PMID:30547015]. This evidence
 does not assign a biochemical activity or establish native surface exposure
 for either *P. berghei* protein.
 
-The cached van Dijk abstract reports entry followed by developmental arrest
-for the *P. berghei* P52 single mutant [PMID:16103357]. Ploemen et al. report
-the double-mutant phenotype in *P. berghei* [PMID:23227206]. In *P. yoelii*,
-the vacuole was absent after entry for each single mutant [PMID:30547015].
-That result bears on timing, while the two 2005 *P. berghei* interpretations
-remain distinct. Neither phenotype identifies a direct biochemical activity.
+Van Dijk et al. distinguish traversal and entry from subsequent loss of trophozoites in Table 1 and follow intracellular development in Figure 2. Ploemen et al. show no apparent vacuolar membrane around the illustrated developing double mutants in Figure 2. This does not assign membrane formation to either protein. The *P. yoelii* complex was observed by co-immunoprecipitation. That experiment alone does not establish binary stoichiometry or the composition of a native *P. berghei* complex. [Van Dijk et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC1189305/) · [Ploemen et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3515443/) · [Arredondo et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6280682/)
 
 On 14 December 2026, a QuickGO accession query returned two annotations each for reviewed P36 and P52 in *P. falciparum* (Q8I1Y5, Q8I1Y4) and *P. yoelii* (Q7RPW4, Q7K5V2). None of the eight was GO:0046718 or GO:0085017. As a same-stage control, CSP (P23093) had three IMP rows for GO:0085017. TRAP (A0A509AST0) had two annotations and neither term. The SPECT and CelTOS accessions A0A509APC6 and A0A509AQS4 returned no rows, so they do not inform this comparison. The decision about *P. berghei* still rests on the direct studies and their differing readouts. [QuickGO annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=Q8I1Y5,Q8I1Y4,Q7RPW4,Q7K5V2)
 
