@@ -10,5 +10,142 @@ triage:
     activity; removing the redundant parent is a small, well-defined mapping change.
   triaged_by: claude-opus-5
   triaged_at: '2026-12-10T00:45:00Z'
+prior_work:
+  - relation: COVERS_SUBJECT
+    commit: c1f79a9aeea
+    subject: 'YeastPathways to modules (06/12): glutathione, thioredoxin and detoxification (#4543)'
+    path: genes/SCHPO/gsa1/gsa1-ai-review.yaml
+    note: >-
+      Already set the GO:0016874 row (GO_REF:0000002, InterPro:IPR014042 as sole source) to
+      TOO_GENERAL, reasoning "True but uninformative; entailed by GO:0004363 glutathione synthase
+      activity, accepted in this review" - the issue's conclusion, reached independently and before
+      the issue was opened.
+  - relation: COVERS_SUBJECT
+    commit: c1f79a9aeea
+    subject: 'YeastPathways to modules (06/12): glutathione, thioredoxin and detoxification (#4543)'
+    path: genes/yeast/GSH2/GSH2-ai-review.yaml
+    note: >-
+      Same conclusion on Q08220, TOO_GENERAL, "General parent of GO:0004363". Same commit as gsa1,
+      recorded separately because it is an independent per-gene disposition.
+  - relation: COVERS_SUBJECT
+    commit: f76206e29cd
+    subject: Add rat review batch 4 (#442)
+    path: genes/rat/Gss/Gss-ai-review.yaml
+    note: >-
+      Set the same row on P46413 to MODIFY with proposed_replacement_terms GO:0004363, rather than
+      TOO_GENERAL. Lands in the same place (the broad row goes, the specific term stays) but differs
+      in action from the two above.
+  - relation: COVERS_SUBJECT
+    commit: c1349bc165d
+    subject: Complete ferroptosis gene review project with 22 human genes
+    path: genes/human/GSS/GSS-ai-review.yaml
+    note: >-
+      Had the row as ACCEPT, with a reason that argued against its own action ("While more specific
+      terms exist, this parent term is accurate"), the combination CLAUDE.md forbids. This run changes
+      it to TOO_GENERAL. The human row is also the one whose evidence is not InterPro alone
+      (InterPro:IPR014042 plus UniProtKB-KW:KW-0436).
 shadow:
-  status: NOT_STARTED
+  status: DONE
+  blinding: PARTIAL
+  thread_snapshot_at: '2026-12-15T07:29:50Z'
+  started_at: '2026-12-15T07:29:50Z'
+  completed_at: '2026-12-15T08:20:00Z'
+  worker: claude-opus-5
+  worker_run: https://github.com/ai4curation/ai-gene-review/actions/runs/49486700920
+  saw_prior_work: true
+  diagnosis: >-
+    The issue is correct and the fix is a removal. GO:0016874 ligase activity is an is_a ancestor of
+    GO:0004363 glutathione synthase activity (GO:0004363 -> GO:0016881 acid-amino acid ligase activity
+    -> GO:0016879 ligase activity, forming carbon-nitrogen bonds -> GO:0016874), and IPR014042 carries
+    both, so every protein receiving the broad term from the entry receives the specific term from the
+    same entry in the same pass. The broad mapping is redundant rather than wrong: the alpha-helical
+    domain is the ATP-grasp lid of a genuine carbon-nitrogen ligase, so GO:0016874 is true of every
+    member. Removal costs nothing, because GO:0004363 reaches the same proteins through this entry's
+    own mapping and through four sibling entries (IPR004887, IPR005615, IPR014049, IPR037013), none of
+    which carries GO:0016874. Two findings beyond the issue. First, the InterPro removal will not clear
+    every affected annotation - on human GSS (P48637) the GO:0016874 row is GO_REF:0000120 sourced
+    from InterPro:IPR014042 plus UniProtKB-KW:KW-0436 (Ligase), so the keyword supplies it
+    independently. Second, the shape is systematic: in the interpro2go release with version date
+    2026/07/06, 327 (entry, term, same-aspect is_a ancestor) pairs occur over 312 entries, led by
+    GO:0000166 nucleotide binding (54 entries, mostly beside GO:0005524 on aminoacyl-tRNA synthetase
+    entries) and GO:0016020 membrane (41). Those 327 are candidates, not established errors, since an
+    entry may carry a broad term for part of its membership and a specific term for another part; that
+    distinction was checked for IPR014042 and for none of the others. A further 1,144 pairs are
+    cross-aspect (an MF term part_of a BP term) and are NOT redundancy, since GO annotation keeps both
+    rows, so the raw 1,672 total would overstate the problem fivefold.
+  supported_by:
+    - reference_id: file:rules/arba/_interpro2go.txt
+      supporting_text: 'InterPro:IPR014042 Glutathione synthase, alpha-helical > GO:ligase activity ; GO:0016874'
+      note: >-
+        Cached interpro2go snapshot in this repository (version date 2025/09/01). The live file at
+        geneontology.org, version date 2026/07/06, was fetched on 2026-12-15 and still carried the
+        same four rows for this entry, so the removal was not released as of that date.
+    - reference_id: file:rules/arba/_interpro2go.txt
+      supporting_text: 'InterPro:IPR014042 Glutathione synthase, alpha-helical > GO:glutathione synthase activity ; GO:0004363'
+      note: The specific term on the same entry, which is what makes the broad one redundant.
+    - reference_id: file:rules/arba/_interpro2go.txt
+      supporting_text: 'InterPro:IPR005615 Glutathione synthase > GO:glutathione synthase activity ; GO:0004363'
+      note: >-
+        One of four sibling entries carrying GO:0004363 (with IPR004887, IPR014049 and IPR037013),
+        none of which carries GO:0016874. This is the rule cover for the removal.
+    - reference_id: file:human/GSS/GSS-uniprot.txt
+      supporting_text: 'Reaction=gamma-L-glutamyl-L-cysteine + glycine + ATP = glutathione + ADP + phosphate + H(+)'
+      note: >-
+        Curated catalytic activity on P48637, evidence ECO:0000269|PubMed:7646467 and
+        ECO:0000269|PubMed:9215686. GSS is a real C-N ligase, which is why the mapping is redundant
+        rather than incorrect.
+  proposed_actions:
+    - action: REMOVE_MAPPING
+      subject: InterPro:IPR014042
+      term_id: GO:0016874
+      note: >-
+        Remove the ligase activity mapping from this entry. Redundant, not incorrect: the entry's own
+        GO:0004363 mapping and four sibling entries supply the specific term to the same proteins, and
+        no InterPro entry other than IPR014042 gives these proteins GO:0016874.
+      supported_by:
+        - reference_id: file:rules/arba/_interpro2go.txt
+          supporting_text: 'InterPro:IPR014042 Glutathione synthase, alpha-helical > GO:ligase activity ; GO:0016874'
+    - action: REMOVE
+      subject: UniProtKB:P46413
+      term_id: GO:0016874
+      note: >-
+        Rat Gss. A GO_REF:0000002 row whose only source is InterPro:IPR014042, so it goes with the
+        mapping. The existing review records it as MODIFY to GO:0004363, a term the gene already
+        carries; the outcome is the same either way.
+    - action: REMOVE
+      subject: UniProtKB:Q08220
+      term_id: GO:0016874
+      note: Yeast GSH2. Same case as P46413; the review already marks the row TOO_GENERAL.
+    - action: REMOVE
+      subject: UniProtKB:P35669
+      term_id: GO:0016874
+      note: SCHPO gsa1. Same case as P46413; the review already marks the row TOO_GENERAL.
+    - action: FLAG_FOR_CHECK
+      subject: UniProtKB:P48637
+      term_id: GO:0016874
+      note: >-
+        Human GSS. This row is GO_REF:0000120 with InterPro:IPR014042 plus UniProtKB-KW:KW-0436, so
+        the keyword keeps it alive after the InterPro removal. Deliberately not proposed as a
+        keyword2go removal: the Ligase keyword is defensible for proteins with no specific activity
+        term, and only the co-assertion with a descendant makes it redundant. The question for a
+        curator is whether the annotation pipeline should drop a mapping-derived ancestor when a
+        descendant arrives in the same pass. The gene review row here is set to TOO_GENERAL.
+    - action: FLAG_FOR_CHECK
+      subject: InterPro:interpro2go
+      note: >-
+        326 further candidate (entry, term, same-aspect is_a ancestor) pairs over 311 further entries
+        in the 2026/07/06 release, led by GO:0000166 beside GO:0005524 on the aminoacyl-tRNA
+        synthetase entries and by GO:0016020 membrane. A mechanical pre-filter would catch this class
+        before it reaches the tracker one entry at a time. Flagged rather than proposed as removals:
+        each needs its entry's membership checked, which was done for IPR014042 only.
+  work_products:
+    - kind: PROJECT_PAGE
+      path: projects/INTERPRO/interpro2go.sssom.yaml
+    - kind: GENE_REVIEW
+      path: genes/human/GSS/GSS-ai-review.yaml
+    - kind: ANALYSIS
+      path: issues/go-annotation/6716/redundant_ancestor_scan.py
+    - kind: ANALYSIS
+      path: issues/go-annotation/6716/redundant-ancestor-scan-results.md
+    - kind: OTHER
+      path: issues/go-annotation/6716/shadow.md
