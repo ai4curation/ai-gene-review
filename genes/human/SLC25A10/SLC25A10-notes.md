@@ -21,7 +21,7 @@
 ## Localization
 - Mitochondrion inner membrane; multi-pass membrane protein. [file:human/SLC25A10/SLC25A10-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion inner membrane; Multi-pass membrane"]
 - Confirmed mitochondrial by HPA IDA (GO:0005739) and by the high-confidence mitochondrial proteome (Morgenstern et al. 2021). [PMID:34800366]
-- A `nucleus` HDA annotation (GO:0005634) derives from a sperm-nucleus proteome (de Mateo et al. 2011); this is almost certainly a co-purification/contaminant artifact for an inner-membrane transporter and contradicts the established IMM localization. [PMID:21630459] Marked as over-annotated (HDA, high-throughput, not physiological).
+- A `nucleus` HDA annotation (GO:0005634) derives from a sperm-nucleus proteome (de Mateo et al. 2011). The paper does not support a contamination explanation -- it reports sperm nuclei "isolated to over 99.9% purity without any tail fragments, acrosome or mitochondria as assessed by optical microscopy and transmission electron microscopy" -- so the judgement rests on the protein: a six-helix integral inner-membrane carrier has no route to the nucleoplasm and no reported nuclear activity. [PMID:21630459] Marked as over-annotated (HDA, high-throughput, single dataset), not removed.
 
 ## Biological processes / physiology
 - Supplies substrates for gluconeogenesis, fatty-acid metabolism, urea synthesis and sulfur metabolism, especially in liver. [file:human/SLC25A10/SLC25A10-uniprot.txt "Plays an important role in gluconeogenesis, fatty acid metabolism, urea"]
