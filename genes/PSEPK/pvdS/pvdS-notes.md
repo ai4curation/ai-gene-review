@@ -12,7 +12,7 @@ The 2016 Rsm-family paper's strain table (PMID:27422830; PMC5007770) calls a str
 
 ## Annotation decisions
 
-All six original GOA payloads are preserved. The DNA-binding row's IPR013249 sigma-region-4 evidence supports sequence-specific DNA-binding refinement. The TF row's own sigma signatures support GO:0016987: live QuickGO confirms that sigma factor activity is an is_a child of GO:0003700. Sigma factors are not excluded from the parent TF term. The generic regulation row refines to the already-present regulation-of-initiation term using its own sigma-specific evidence. The authored siderophore-regulation proposal now cites IMP/PMID:29511247 instead of the former curator_inference entry.
+All six original GOA payloads are preserved. The DNA-binding row's IPR013249 signature identifies the promoter-recognition domain of a sigma factor. GO:0016987 captures its role in the RNA polymerase holoenzyme. Autonomous sequence-specific binding and individual direct targets in KT2440 remain unverified. The TF row's own sigma signatures support GO:0016987: live QuickGO confirms that sigma factor activity is an is_a child of GO:0003700. Sigma factors are not excluded from the parent TF term. The generic regulation row refines to the already-present regulation-of-initiation term using its own sigma-specific evidence. The authored siderophore-regulation proposal now cites IMP/PMID:29511247 instead of the former curator_inference entry.
 
 NCBIfam TIGR02937 and the retained region-2/region-4 features support generic sigma mechanism. ARBA-only text and protein-name labels are not used as evidence. Direct targets, endogenous promoter recognition and direct ligand sensing remain unassigned.
 
