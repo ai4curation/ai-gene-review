@@ -10,7 +10,7 @@ This batch reviews three calibration candidates from their current UniProt/GOA s
 | PP_4754 | Q88DR9 | Refine its one DNA-binding row to sequence-specific DNA binding using that row's TetR-domain evidence. Propose generic TF activity and transcription regulation. |
 | PP_4660 | Q88E08 | Review all five existing rows: retain TF, sequence-specific DNA-binding and transcription-regulation functions; DNA binding is too general; the RNA-synthesis process is over-annotated relative to the supported regulatory role. |
 
-The derived census is regenerated from this checkout, including upstream review/rename changes already present on main. These background differences are not new biological edits by this batch. The candidate denominator and immutable source snapshots are unchanged.
+The gene reviews and their evidence are the deliverables of this batch. Shared TF census updates belong in a separate status PR after merge.
 
 ## Evidence boundaries
 
