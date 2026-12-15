@@ -615,9 +615,8 @@ def write_sheets(
     if split_by_group:
         for row in rows.existing:
             groups.setdefault(row["assigned_by"], []).append(row)
-    tabs = dict(
-        sorted((group or "unassigned", g_rows) for group, g_rows in groups.items())
-    )
+    # Raw group names as keys; write_workbook names the "" tab "unassigned".
+    tabs = {g: groups[g] for g in sorted(groups, key=lambda g: g or "unassigned")}
 
     def write(table: list[dict[str, str]], path: Path, with_tabs: bool = False) -> Path:
         if path.suffix == ".xlsx":

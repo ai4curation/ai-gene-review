@@ -7,6 +7,7 @@ from pathlib import Path
 import click
 import pytest
 from openpyxl import load_workbook
+from openpyxl.worksheet.cell_range import MultiCellRange
 from typer.testing import CliRunner
 
 from ai_gene_review.cli import app
@@ -338,7 +339,7 @@ def test_comment_dropdown_matches_template():
     assert TEMPLATE_COLUMNS[1] == "COMMENT (FIXED /OK) - by Contributor"
 
 
-@pytest.mark.parametrize("n_rows", [0, 3, 1200])
+@pytest.mark.parametrize("n_rows", [0, 3, 1200, 2500])
 def test_workbook_keeps_template_controls(tmp_path, n_rows):
     """The xlsx has the template's columns, dropdown, frozen header, filter and fills."""
     row = {name: f"v-{name}" for name in COLUMNS}
@@ -361,8 +362,11 @@ def test_workbook_keeps_template_controls(tmp_path, n_rows):
     assert fills == HEADER_FILLS
     assert all(c.font.b for c in ws[1])
     stats = wb["GetStats"]
+    data = f"Sheet1!D2:D{max(2000, n_rows + 1)}"
+    assert stats["A2"].value == f'=COUNTIF({data}, "<>")'
     assert stats["B2"].value.ref == "B2:B101"
-    assert stats["C2"].value == '=IF(B2="", "", COUNTIF(Sheet1!D2:D2000, B2))'
+    assert stats["B2"].value.text == f"=_xlfn.UNIQUE({data})"
+    assert stats["C2"].value == f'=IF(B2="", "", COUNTIF({data}, B2))'
 
 
 def test_template_drift(tmp_path):
@@ -376,6 +380,14 @@ def test_template_drift(tmp_path):
     wb.save(tmp_path / "drift.xlsx")
     problems = template_drift(tmp_path / "drift.xlsx")
     assert [p.split(":")[0] for p in problems] == ["header differs", "dropdowns differ"]
+
+
+def test_read_validations_spans_columns(tmp_path):
+    """A dropdown over several columns is reported for each of them."""
+    ws = load_workbook(write_workbook([], tmp_path / "ok.xlsx"))["Sheet1"]
+    ws.data_validations.dataValidation[0].sqref = MultiCellRange("B2:C976")
+    found = read_validations(ws)
+    assert found["Git handle of respondent"] == COMMENT_CHOICES
 
 
 def test_cli_check_template(tmp_path):

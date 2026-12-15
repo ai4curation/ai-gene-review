@@ -108,7 +108,7 @@ rebuilds it (`src/ai_gene_review/export/annotation_review_workbook.py`):
 | B1:C1 (the contributor's columns) filled yellow | Same |
 | Auto-filter on the header | Over the rows written, `aigr_*` columns included |
 | Template column widths | Same, for the template columns |
-| `GetStats` tab: total rows, `UNIQUE` of `assigned_by`, count per group | Same formulas on tab `Sheet1` (the main tab keeps the template's name so they resolve); the count is filled down 100 rows, which the template asks the user to do by hand |
+| `GetStats` tab: total rows, `UNIQUE` of `assigned_by`, count per group, over `Sheet1!D2:D2000` | Same formulas over `Sheet1` (the main tab keeps the template's name so they resolve), extended past row 2000 for a longer sheet; the group list and counts are filled down 100 rows, which the template asks the user to do by hand, so at most 100 groups are listed |
 
 Column B is the only validated column in the template (read 2026-12-14); the
 template's saved filter view is a Sheets-only feature and is not carried.

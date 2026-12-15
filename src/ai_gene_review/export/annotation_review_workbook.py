@@ -41,7 +41,9 @@ STATS_SHEET = "GetStats"
 
 COMMENT_COLUMN = "COMMENT (FIXED /OK) - by Contributor"
 
-# Column B dropdown, in the template's order.
+# Column B dropdown, in the template's order. Written as an xlsx literal list,
+# so no value may contain a comma and the joined list must stay under 255
+# characters (checked in _add_validations).
 COMMENT_CHOICES: tuple[str, ...] = (
     "Changed",
     "Removed",
@@ -83,10 +85,13 @@ STATS_HEADERS: tuple[str, ...] = (
     "assigner",
     "annotation per assigner (copy C2 to other rows to complete)",
 )
-STATS_RANGE = f"{MAIN_SHEET}!D2:D2000"
+# The template counts Sheet1!D2:D2000; a longer sheet extends the range to its
+# own last row so no row is left out of the totals.
+STATS_ROW_COUNT = 2000
 # Rows the UNIQUE list of groups may fill. The template's single-cell UNIQUE
 # spills in Google Sheets, but an .xlsx array formula has a fixed extent, so
 # a one-cell formula converts to a one-cell result; give it room instead.
+# At most this many distinct groups are listed.
 STATS_GROUP_ROWS = 100
 
 
@@ -105,10 +110,13 @@ def _style_header(ws: Worksheet) -> None:
 def _add_validations(ws: Worksheet, last_row: int) -> None:
     """Add the template's dropdowns from row 2 to ``last_row``."""
     for name, choices in VALIDATIONS.items():
+        listed = ",".join(choices)
+        if any("," in choice for choice in choices) or len(listed) > 255:
+            raise ValueError(f"{name}: choices do not fit an xlsx literal list")
         letter = get_column_letter(COLUMNS.index(name) + 1)
         validation = DataValidation(
             type="list",
-            formula1='"' + ",".join(choices) + '"',
+            formula1=f'"{listed}"',
             allow_blank=True,
             showErrorMessage=True,
         )
@@ -128,15 +136,19 @@ def fill_sheet(ws: Worksheet, rows: list[dict[str, str]]) -> None:
     ws.auto_filter.ref = f"A1:{get_column_letter(len(COLUMNS))}{len(rows) + 1}"
 
 
-def _add_stats(wb: Workbook) -> None:
-    """Add the template's GetStats tab, with column C filled down as it asks."""
+def _add_stats(wb: Workbook, n_rows: int) -> None:
+    """Add the template's GetStats tab over ``n_rows`` data rows of Sheet1.
+
+    Column C is filled down, as the template asks.
+    """
     ws = wb.create_sheet(STATS_SHEET)
     ws.append(list(STATS_HEADERS))
-    ws["A2"] = f'=COUNTIF({STATS_RANGE}, "<>")'
+    data = f"{MAIN_SHEET}!D2:D{max(STATS_ROW_COUNT, n_rows + 1)}"
+    ws["A2"] = f'=COUNTIF({data}, "<>")'
     last = STATS_GROUP_ROWS + 1
-    ws["B2"] = ArrayFormula(f"B2:B{last}", f"=_xlfn.UNIQUE({STATS_RANGE})")
+    ws["B2"] = ArrayFormula(f"B2:B{last}", f"=_xlfn.UNIQUE({data})")
     for row in range(2, last + 1):
-        ws[f"C{row}"] = f'=IF(B{row}="", "", COUNTIF({STATS_RANGE}, B{row}))'
+        ws[f"C{row}"] = f'=IF(B{row}="", "", COUNTIF({data}, B{row}))'
 
 
 def _tab_title(name: str, taken: set[str]) -> str:
@@ -178,7 +190,7 @@ def write_workbook(
         title = _tab_title(name, taken)
         taken.add(title)
         fill_sheet(wb.create_sheet(title), tab_rows)
-    _add_stats(wb)
+    _add_stats(wb, len(rows))
     path.parent.mkdir(parents=True, exist_ok=True)
     wb.save(path)
     return path
@@ -204,8 +216,9 @@ def read_validations(ws: Worksheet) -> dict[str, tuple[str, ...]]:
             else (formula,)
         )
         for cell_range in validation.sqref.ranges:
-            letter = get_column_letter(cell_range.min_col)
-            found[str(headers.get(letter, letter))] = choices
+            for col in range(cell_range.min_col, cell_range.max_col + 1):
+                letter = get_column_letter(col)
+                found[str(headers.get(letter, letter))] = choices
     return found
 
 
@@ -231,13 +244,14 @@ def template_drift(template_xlsx: Path) -> list[str]:
         problems.append(
             f"dropdowns differ: template {validations} vs ours {VALIDATIONS}"
         )
-    fills = {
-        str(cell.value): str(cell.fill.fgColor.rgb)[-6:]
-        for cell in ws[1]
-        if cell.value is not None
-        and cell.fill.fill_type == "solid"
-        and str(cell.fill.fgColor.rgb)[-6:] != "FFFFFF"
-    }
+    fills = {}
+    for cell in ws[1]:
+        if cell.value is None or cell.fill.fill_type != "solid":
+            continue
+        color = cell.fill.fgColor
+        rgb = color.rgb[-6:] if color.type == "rgb" else f"non-RGB {color.type} colour"
+        if rgb != "FFFFFF":
+            fills[str(cell.value)] = rgb
     if fills != HEADER_FILLS:
         problems.append(f"header fills differ: template {fills} vs ours {HEADER_FILLS}")
     if ws.freeze_panes != "A2":
