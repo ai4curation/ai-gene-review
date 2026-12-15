@@ -30,3 +30,8 @@ UniProt and fetched with the repository tooling.
 | PTN000157250 | GO:0004096 catalase activity | 25 | 283 (109 taxa) | GO:0004096, IDA, PMID:10368148 (PseudoCAP) | 24 others, including human CAT P04040, yeast CTA1 and CTT1, Drosophila Cat, Arabidopsis AT4G35090, MGI:88271, RGD:2279 | Yes | SOUND | Purified-enzyme kinetics, complementation and loss of activity in the mutant. Node term fits the monofunctional heme catalase clade. |
 
 No GO_CENTRAL defect.
+
+
+## 2026-12-13 IBA propagation audit (Batch M)
+- Generated `katA-phylo.yaml` (PANTHER 19.0, `PTHR11465`, pre-LUCA duplication root `PTN000157250`, 283 leaves).
+- Added `propagation_review` across all five `IBA` rows (`GO:0004096`, `GO:0005737`, `GO:0020037` [single seed human `CAT` `P04040`, 51.9% identity], `GO:0042542`, `GO:0042744` — all `NO_FAILURE_CORE`), and replaced the `DR:Pfam`-only UniProt quote on `GO:0004096` `IBA` with `CC:SIMILARITY`.
