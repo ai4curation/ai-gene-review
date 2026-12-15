@@ -4,11 +4,11 @@ TgAT1 is the ME49 protein A0A125YUW9 (TGME49_215940). Its four QuickGO rows are 
 
 ## Location and transport
 
-Tymoshenko et al. identified TgAT1 in the perinuclear ER (Figure 3B–C). This microscopy result and the sequence-based topology prediction together support the ER membrane annotation. The committed PMID record is the reference fetcher’s unedited abstract-only output. The annotation includes the full-text excerpt with its figure locator. [Tymoshenko et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC4441489/)
+The UniProt topology prediction supports a membrane location for TgAT1. Jonas et al. established ER membrane transport for mammalian AT-1, and Nyonda et al. identified the parasite homolog. The cached passages support the family relationship but do not resolve the parasite membrane compartment. The ER membrane IEA therefore remains undecided. [UniProt features](AT1-source-evidence/A0A125YUW9-features.tsv) · [Jonas et al.](https://pubmed.ncbi.nlm.nih.gov/20826464/) · [Nyonda et al.](https://pubmed.ncbi.nlm.nih.gov/35621049/)
 
 TgAT1 and human SLC33A1 (O00400) both belong to PTHR12778:SF9. Jonas et al. measured acetyl-CoA transport by the mammalian homolog. The broader IPR024371 signature also occurs in bacterial AmpG permeases, which fall in SF10. The evidence for a particular substrate therefore comes from SF9 and the mammalian assay. The direction of transport in the parasite remains open. [PANTHER members](../../../interpro/panther/PTHR12778/PTHR12778-entries.csv) · [Jonas et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC2939804/)
 
-Nyonda et al. identified an AT1 homolog in T. gondii and found that global lysine and N-terminal acetylation persisted in its absence. Their acetylation measurements address the consequences of AT1 loss. They do not measure acetyl-CoA flux across the parasite ER membrane. [Nyonda et al.](https://pubmed.ncbi.nlm.nih.gov/35621049/)
+Nyonda et al. identified an AT1 homolog in T. gondii and found that global lysine and N-terminal acetylation persisted in its absence. Their acetylation measurements address the consequences of AT1 loss. They do not measure acetyl-CoA flux by the parasite protein. [Nyonda et al.](https://pubmed.ncbi.nlm.nih.gov/35621049/)
 
 ## PAINT coverage
 
