@@ -94,8 +94,12 @@ DEFAULT_ACTIONS: tuple[str, ...] = ("REMOVE", "MODIFY", "MARK_AS_OVER_ANNOTATED"
 # reasoning, and are most of the rows; the CLI leaves them out unless asked.
 PROTEIN_BINDING = "GO:0005515"
 
-# Output format -> csv dialect.
-FORMATS: dict[str, str] = {"tsv": "excel-tab", "csv": "excel"}
+# Delimited output format -> csv dialect.
+DIALECTS: dict[str, str] = {"tsv": "excel-tab", "csv": "excel"}
+
+# All output formats. xlsx keeps the template's dropdown, frozen header,
+# filter and colours (see annotation_review_workbook).
+FORMATS: tuple[str, ...] = ("tsv", "csv", "xlsx")
 
 SITE_URL = "https://ai4curation.io/ai-gene-review"
 
@@ -577,7 +581,7 @@ def _slug(text: str) -> str:
 
 def write_table(rows: list[dict[str, str]], path: Path) -> Path:
     """Write rows as UTF-8 TSV or CSV (chosen by suffix) with LF line endings."""
-    dialect = FORMATS[path.suffix.lstrip(".")]
+    dialect = DIALECTS[path.suffix.lstrip(".")]
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", newline="", encoding="utf-8") as handle:
         writer = csv.DictWriter(
@@ -591,34 +595,45 @@ def write_table(rows: list[dict[str, str]], path: Path) -> Path:
 def write_sheets(
     rows: SheetRows,
     output: Path,
-    formats: Iterable[str] = ("tsv", "csv"),
+    formats: Iterable[str] = FORMATS,
     split_by_group: bool = False,
 ) -> list[Path]:
     """Write ``<output>.<fmt>``, ``<output>-new.<fmt>`` and optional per-group files.
 
     ``output`` is a path prefix without a suffix. The ``-new`` file is written
     only when there are NEW rows; per-group files use the GOA ``assigned_by``.
+    With ``split_by_group`` the main ``.xlsx`` also gets one tab per group.
     """
+    from ai_gene_review.export.annotation_review_workbook import write_workbook
+
     formats = list(formats)
     unknown = [f for f in formats if f not in FORMATS]
     if unknown:
-        raise ValueError(f"unsupported format(s) {unknown}; use {sorted(FORMATS)}")
+        raise ValueError(f"unsupported format(s) {unknown}; use {list(FORMATS)}")
     written: list[Path] = []
     groups: dict[str, list[dict[str, str]]] = {}
     if split_by_group:
         for row in rows.existing:
             groups.setdefault(row["assigned_by"], []).append(row)
+    # Raw group names as keys; write_workbook names the "" tab "unassigned".
+    tabs = {g: groups[g] for g in sorted(groups, key=lambda g: g or "unassigned")}
+
+    def write(table: list[dict[str, str]], path: Path, with_tabs: bool = False) -> Path:
+        if path.suffix == ".xlsx":
+            return write_workbook(table, path, tabs if with_tabs else None)
+        return write_table(table, path)
+
     for fmt in formats:
         written.append(
-            write_table(rows.existing, output.with_name(f"{output.name}.{fmt}"))
+            write(rows.existing, output.with_name(f"{output.name}.{fmt}"), True)
         )
         if rows.new:
             written.append(
-                write_table(rows.new, output.with_name(f"{output.name}-new.{fmt}"))
+                write(rows.new, output.with_name(f"{output.name}-new.{fmt}"))
             )
         for group, group_rows in sorted(groups.items()):
             written.append(
-                write_table(
+                write(
                     group_rows, output.with_name(f"{output.name}-{_slug(group)}.{fmt}")
                 )
             )
