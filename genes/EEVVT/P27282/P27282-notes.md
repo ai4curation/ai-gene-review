@@ -60,7 +60,7 @@ Key molecular-function decisions:
 - **nsP2 activities** — GO:0003724 RNA helicase, GO:0004386 helicase, GO:0016887 ATP hydrolysis, GO:0017111 ribonucleoside-triphosphate phosphatase, GO:0140818 mRNA 5'-triphosphate monophosphatase, GO:0008233/GO:0008234 peptidase/cysteine-type peptidase, GO:0006508 proteolysis: kept (ACCEPT / KEEP_AS_NON_CORE) per UniProt FUNCTION for nsP2; these are correct and left as they are.
 - **nsP3** — GO:0140293 ADP-ribosylglutamate-[protein] hydrolase activity (RHEA:58248): ACCEPT (macrodomain de-MARylation, experimentally shown PubMed:27440879, PubMed:28150709).
 - **nsP4** — GO:0003968 RdRp, GO:1990817 poly(A) RNA polymerase, GO:0039694 viral RNA genome replication: ACCEPT.
-- Generic/root rows (GO:0003824 catalytic, GO:0016740 transferase, GO:0016787 hydrolase, GO:0000166 nucleotide binding, GO:0006396 RNA processing, GO:0006397 mRNA processing, GO:0006556 mRNA modification): TOO_GENERAL where a more specific asserted term entails them, else KEEP_AS_NON_CORE.
+- Generic/root rows (GO:0003824 catalytic, GO:0016740 transferase, GO:0016787 hydrolase, GO:0000166 nucleotide binding, GO:0006396 RNA processing, GO:0006397 mRNA processing, GO:0016556 mRNA modification): TOO_GENERAL where a more specific asserted term entails them, else KEEP_AS_NON_CORE.
 
 Localization rows (host cytoplasmic vesicle membrane, host cytoplasm, host nucleus, host plasma membrane, host filopodium) kept per the per-chain SUBCELLULAR LOCATION blocks; the host-nucleus/cytoplasm shuttling of nsP2 is experimentally supported (PubMed:17652399).
 
@@ -71,3 +71,10 @@ Localization rows (host cytoplasmic vesicle membrane, host cytoplasm, host nucle
 ## Provenance / caveats
 
 - Deep research: perplexity unavailable; `--provider asta` succeeded (`P27282-deep-research-asta.md`, corpus retrieval). Primary evidence taken from UniProt and cached abstracts (PubMed:26041283 full text not available from PMC: `full_text_available: false`).
+
+## Revision 2026-12-15 (review-bot follow-up)
+
+- GO:0016779 nucleotidyltransferase activity (KW-0548): changed KEEP_AS_NON_CORE -> TOO_GENERAL. The accepted nsP4 RdRp (GO:0003968) is a descendant of GO:0016779 and entails it; the scope point about the term-less nsP1 guanylyltransferase (RHEA:54792/54800) is kept in the reason and raised as a suggested_questions entry. This aligns with the sibling VSV L review, which MODIFYs its own GO:0016779 to the PRNTase NTR (different reason: L's PRNTase has no GO term, whereas P27282's second nucleotidyltransferase activity, the guanylyltransferase, also has no term but is not part of this RHEA-backing batch).
+- Added two core_functions matching the ACCEPTed nsP2 and nsP3 rows: nsP2 RNA helicase/NTPase/RTPase (GO:0003724, directly_involved_in GO:0039694) and nsP3 macrodomain ADP-ribosylglutamate hydrolase (GO:0140293, directly_involved_in GO:0039694). Fetched and cited PubMed:27440879 and PubMed:28150709 (the ECO:0000269 sources for RHEA:58248).
+- Added row-level review.supported_by to the two MODIFY rows (GO:0008168, GO:0008174) with the UniProt RHEA:46948 Reaction= quote and the PubMed:26041283 quote.
+- Optional GO:0062105/GO:0004483 suggestion: not acted on (per instruction). The GO:0062105 RNA 2'-O-MTase row is on the VSV L review, not this one, so it does not apply here.
