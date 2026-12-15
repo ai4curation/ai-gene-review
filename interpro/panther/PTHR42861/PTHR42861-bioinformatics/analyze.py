@@ -24,7 +24,6 @@ from ai_gene_review.etl.panther_release import (
     PantherRelease,
     column_of_position,
     embed_row,
-    parse_long_id,
 )
 from ai_gene_review.validation.family_residue_validator import (
     SequenceCache,
@@ -51,7 +50,9 @@ RE_P2A_TM6 = re.compile(r"([NI])[LIVM]{2}([TMN])(D)[GS][LP]PA([A-Z])")
 RE_ENA_TM6 = re.compile(r"([NIV])[LIVM]{2}(T)([SC])[FLTPC]{2}PA([MIVL])")
 
 
-def find_offset(pattern: re.Pattern[str], seq: str, start: int = 0, end: int | None = None) -> tuple[int, re.Match[str]] | tuple[int, None]:
+def find_offset(
+    pattern: re.Pattern[str], seq: str, start: int = 0, end: int | None = None
+) -> tuple[int, re.Match[str]] | tuple[int, None]:
     sub = seq[start:end]
     m = pattern.search(sub)
     if m is None:
@@ -94,17 +95,19 @@ def analyze() -> None:
     assert emb_ref is not None
 
     ref_cols = {
-        "tges_glu": column_of_position(emb_ref, 183),      # Glu183
-        "tm4_gate": column_of_position(emb_ref, 309),      # Glu309 (PEGLP)
-        "dktgt_asp": column_of_position(emb_ref, 351),     # Asp351 (DKTGTLT)
-        "tgdgvnd_d1": column_of_position(emb_ref, 703),    # Asp703 (TGDGVND)
-        "tgdgvnd_d2": column_of_position(emb_ref, 707),    # Asp707 (TGDGVND)
-        "tm6_asn": column_of_position(emb_ref, 796),       # Asn796
-        "tm6_thr": column_of_position(emb_ref, 799),       # Thr799 (Met in SPCA)
-        "tm6_asp": column_of_position(emb_ref, 800),       # Asp800 (Site II Asp)
-        "tm6_p5": column_of_position(emb_ref, 805),        # Thr805 (Gln747/777/783 in SPCA)
-        "p3a_tm6_asp": column_of_position(emb_ref, 813),   # aligns to PMA1 Asp730 / AHA2 Asp684
-        "tm8_glu": column_of_position(emb_ref, 908),       # Glu908 (SERCA Site I TM8 Glu)
+        "tges_glu": column_of_position(emb_ref, 183),  # Glu183
+        "tm4_gate": column_of_position(emb_ref, 309),  # Glu309 (PEGLP)
+        "dktgt_asp": column_of_position(emb_ref, 351),  # Asp351 (DKTGTLT)
+        "tgdgvnd_d1": column_of_position(emb_ref, 703),  # Asp703 (TGDGVND)
+        "tgdgvnd_d2": column_of_position(emb_ref, 707),  # Asp707 (TGDGVND)
+        "tm6_asn": column_of_position(emb_ref, 796),  # Asn796
+        "tm6_thr": column_of_position(emb_ref, 799),  # Thr799 (Met in SPCA)
+        "tm6_asp": column_of_position(emb_ref, 800),  # Asp800 (Site II Asp)
+        "tm6_p5": column_of_position(emb_ref, 805),  # Thr805 (Gln747/777/783 in SPCA)
+        "p3a_tm6_asp": column_of_position(
+            emb_ref, 813
+        ),  # aligns to PMA1 Asp730 / AHA2 Asp684
+        "tm8_glu": column_of_position(emb_ref, 908),  # Glu908 (SERCA Site I TM8 Glu)
     }
     for k, v in ref_cols.items():
         assert v is not None, f"Unaligned reference column: {k}"
@@ -150,15 +153,23 @@ def analyze() -> None:
         dkt_str = f"{seq[dkt_pos - 1]}{dkt_pos}" if dkt_pos else "MISSING"
 
         tge_start = max(0, dkt_idx - 230) if m_dkt else 0
-        tge_idx, m_tge = find_offset(RE_TGES, seq, tge_start, dkt_idx if m_dkt else len(seq))
+        tge_idx, m_tge = find_offset(
+            RE_TGES, seq, tge_start, dkt_idx if m_dkt else len(seq)
+        )
         tge_pos = (tge_idx + 3) if m_tge else 0  # Glu of xGEx
-        tge_str = f"{seq[tge_pos - 1]}{tge_pos}({m_tge.group(0)})" if m_tge else "MISSING"
+        tge_str = (
+            f"{seq[tge_pos - 1]}{tge_pos}({m_tge.group(0)})" if m_tge else "MISSING"
+        )
 
         tgd_idx, m_tgd = find_offset(RE_TGDGVND, seq, dkt_idx if m_dkt else 0)
         tgd_pos = (tgd_idx + 3) if m_tgd else 0  # first Asp of xGDGx[ND]D
-        tgd_d2 = (tgd_idx + 7) if m_tgd else 0   # second Asp/Asn+1 of xGDGx[ND]D
+        tgd_d2 = (tgd_idx + 7) if m_tgd else 0  # second Asp/Asn+1 of xGDGx[ND]D
         tgd_motif = m_tgd.group(0) if m_tgd else ""
-        tgd_str = f"{seq[tgd_pos - 1]}{tgd_pos}/{seq[tgd_d2 - 1]}{tgd_d2}({tgd_motif})" if m_tgd else "MISSING"
+        tgd_str = (
+            f"{seq[tgd_pos - 1]}{tgd_pos}/{seq[tgd_d2 - 1]}{tgd_d2}({tgd_motif})"
+            if m_tgd
+            else "MISSING"
+        )
 
         catalytic_intact = bool(m_dkt and m_tge and m_tgd)
 
@@ -227,7 +238,9 @@ def analyze() -> None:
             seq_class = classify_clade_in_tree(tree, an)
         elif tm4_str and "(PEMLP)" in tm4_str and tgd_motif.endswith("GIND"):
             seq_class = "Bacterial_P3B_MgtAB_Mg"
-        elif serca_tm5_str.startswith("E") and (tm8_glu_str.startswith("E") or tm6_site2_str.startswith("D")):
+        elif serca_tm5_str.startswith("E") and (
+            tm8_glu_str.startswith("E") or tm6_site2_str.startswith("D")
+        ):
             seq_class = "P2A_SERCA_Ca"
         elif tm6_site2_str.startswith("D") and tm6_p5_str.startswith("Q"):
             seq_class = "P2A_SPCA_Ca_Mn"
@@ -303,7 +316,10 @@ def analyze() -> None:
             st["dktgt_D"] += 1
         if aa_at(ref_cols["tges_glu"]) == "E":
             st["tges_E"] += 1
-        if aa_at(ref_cols["tgdgvnd_d1"]) == "D" and aa_at(ref_cols["tgdgvnd_d2"]) == "D":
+        if (
+            aa_at(ref_cols["tgdgvnd_d1"]) == "D"
+            and aa_at(ref_cols["tgdgvnd_d2"]) == "D"
+        ):
             st["tgdgvnd_DD"] += 1
         if aa_at(ref_cols["tm4_gate"]) == "E":
             st["tm4_E"] += 1
