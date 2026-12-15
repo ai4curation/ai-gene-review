@@ -437,6 +437,16 @@ def make_summary() -> dict[str, object]:
         )
 
     quickgo_total_by_evidence, global_evidence_rows = quickgo_evidence_counts()
+    experimental_audit = json.loads((OUT / "experimental_summary.json").read_text())
+    experimental_by_family = experimental_audit["rows_by_family"]
+    experimental_total = next(
+        row["count"] for row in global_evidence_rows if row["evidence_bucket"] == "experimental"
+    )
+    if (
+        experimental_audit["quickgo_downloaded_at"] != inventory_summary["downloaded_at"]
+        or sum(experimental_by_family.values()) != experimental_total
+    ):
+        raise ValueError("Experimental family counts must match the QuickGO evidence snapshot")
     quickgo_total_by_role, global_role_rows = quickgo_role_counts()
     quickgo_total_by_term, global_term_rows = quickgo_term_counts()
     quickgo_total = int(inventory_summary["quickgo_rows"])
@@ -575,6 +585,7 @@ def make_summary() -> dict[str, object]:
         "source_files": [
             "summary.json",
             "local_review_summary.json",
+            "experimental_summary.json",
             "target_terms.tsv",
             "quickgo_counts_by_evidence_bucket.tsv",
             "local_modify_replacements.tsv",
@@ -590,9 +601,11 @@ def make_summary() -> dict[str, object]:
         "global_rows_by_evidence_bucket": global_evidence_rows,
         "global_rows_by_role": global_role_rows,
         "global_rows_by_term": global_term_rows,
+        "experimental_rows_by_family": experimental_by_family,
         "local_review_actions": local_review_summary["existing_rows_by_action"],
         "local_rows": {
             "reviewed_target_rows": len(all_rows),
+            "new_generic_proposals": sum(row["term_family"] != "septation" for row in new_target_rows),
             "existing_target_rows": len(existing_rows),
             "new_target_proposals": len(new_target_rows),
             "retained_existing_rows": len(retained_rows),
@@ -720,6 +733,7 @@ def render_markdown(summary: dict[str, object]) -> str:
         row for row in global_terms_by_id.values() if term_family(row["term_id"]) == "septation"
     ]
     sin_rows = sum(row["count"] for row in sin_terms)
+    sin_experimental = summary["experimental_rows_by_family"].get("septation", 0)
     sin_likely_unique = family_rows_by_name["septation"]["likely_unique_rows"]
     project_url = "https://github.com/ai4curation/ai-gene-review/blob/main/projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION"
 
@@ -737,7 +751,10 @@ def render_markdown(summary: dict[str, object]) -> str:
 > (IEA) and {global_experimental["count"]:,} experimental rows. Of the total,
 > {sin_rows:,} rows use the {len(sin_terms)} SIN terms we would keep. The remaining
 > {summary["global_exact_rows"] - sin_rows:,} use the generic terms proposed for retirement.
-> [Inventory]({project_url}/summary.md)
+> Of the {global_experimental["count"]:,} experimental rows, {global_experimental["count"] - sin_experimental:,}
+> are on generic terms and {sin_experimental:,} are on SIN terms. The former need
+> individual assessment for migration. [Inventory]({project_url}/summary.md) ·
+> [Experimental audit]({project_url}/experimental_summary.md)
 >
 > In our pre-rework sample of {local["existing_target_rows"]} existing rows,
 > {option_c["explicit_downstream_replacements"]} already proposed a process outside the branch and
@@ -745,25 +762,37 @@ def render_markdown(summary: dict[str, object]) -> str:
 > checking against the row's own evidence. We flagged {option_c["likely_unique_rows"]} for
 > possible loss of information, including {sin_likely_unique} SIN rows. A further
 > {option_c["undecided_rows"]} were undecided and {option_c["not_retained_rows"]} had already been
-> judged over-annotated or removable. We counted {local["new_target_proposals"]}
-> local proposals separately from existing annotations. All {option_a["gef_retained_modify_rows"]}
-> retained GEF rows marked for replacement led to terms within the branch. The
-> role counts use source molecular-function annotations before local review, with
-> PANTHER and gene-name fallbacks. [Same-gene analysis]({project_url}/local_value_loss_analysis.md)
+> judged over-annotated or removable. Our reviewers also proposed {local["new_generic_proposals"]}
+> new annotations to generic terms. We will withdraw those proposals and retain
+> any specific process their evidence supports. [Same-gene analysis]({project_url}/local_value_loss_analysis.md)
+>
+> In that local sample, the {option_a["gef_retained_modify_rows"]} retained GEF rows
+> marked for modification had {option_a["gef_retained_modify_in_branch_replacements"]}
+> replacements inside the branch and {option_a["gef_retained_modify_outside_branch_replacements"]}
+> outside it. We identified GEFs from source molecular-function annotations before
+> local review, with PANTHER and gene-name fallbacks. Globally, {global_other_role["share"]}%
+> of rows fell in the residual `other` role, which limits extrapolation from this sample.
 >
 > For each GEF or GAP, name the GTPase substrate with `has_input` and link the
 > activity to the downstream process with `part_of`. Annotate the supported process
 > directly. Assign the sign of regulation from the effect of losing the regulator
 > on that process. PomBase records Gap1 acting on Ras1 in **positive regulation
 > of mating projection assembly**
-> (`GO:1902917`). For Rga4, the Cdc42 study supports positive regulation of bipolar
-> polarity (`GO:0061173`), whereas PomBase explicitly links its GAP activity on Rho2
-> to negative regulation of the cell integrity MAPK cascade (`GO:1903138`).
+> (`GO:1902917`). Rga4 acts as a GAP for both Cdc42 and Rho2. The Cdc42 study
+> and PomBase's separate mutant-phenotype BP annotation support positive regulation of
+> establishment of bipolar cell polarity (`GO:0061173`). PomBase explicitly links
+> the Rho2 GAP activity to negative regulation of cell integrity MAPK cascade
+> (`GO:1903138`). The same GAP thus promotes one process and restrains the other.
 > [PomBase annotations]({project_url}/group_practice_pombase_case_study_terms.tsv) ·
 > [Cdc42 study](https://pubmed.ncbi.nlm.nih.gov/18328707/) · [Rho2 study](https://pubmed.ncbi.nlm.nih.gov/20164182/)
 >
-> Review each affected annotation against its source before migration. For example,
-> use a particular Rab trafficking step when the evidence identifies the route.
+> Review each affected annotation against its source before migration. For Ran,
+> look for a nucleocytoplasmic transport step. For Rab or Arf, look for a
+> vesicle trafficking route. Rho, Rac, Cdc42 and Ral evidence can identify
+> cytoskeletal, polarity or trafficking processes. Ras and Rap evidence can
+> identify particular kinase pathways or adhesion processes. Family membership
+> alone cannot select a replacement. [Candidate family mappings]({project_url}/policy_options.md#candidate-family-mappings)
+>
 > Where a paper establishes only a switch or effector interaction, preserve that
 > relationship and leave the downstream process undecided. The electronic footprint
 > makes it particularly important to review the source mappings before propagating
@@ -773,9 +802,10 @@ def render_markdown(summary: dict[str, object]) -> str:
     lines = [
         "# Small-GTPase Policy Options",
         "",
-        "Generated by `policy_options.py` from the local inventory, review-action, "
-        "and value-loss tables. Counts are consequences of each policy shape, not "
-        "a decision among them.",
+        "The inventory below compares the three options considered before the decision. "
+        "On December 3, 2026, cmungall chose a version of option C that preserves named pathways. "
+        "The draft comment at the end gives the recommendation for GO. "
+        "[Project decision](../SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION.md#decision)",
         "",
         "## Local Count Basis",
         "",
@@ -913,7 +943,9 @@ def render_markdown(summary: dict[str, object]) -> str:
             "the role axis for policy rewrites."
         ),
         "",
-        "## Option A - GEFs Stay, GAPs/GDIs Become Negative Regulation",
+        "## Options Compared Before the Decision",
+        "",
+        "### Option A - GEFs Stay, GAPs/GDIs Become Negative Regulation",
         "",
         (
             f"This puts {option_a['gef_retained_rows']} bucket-retained GEF rows "
@@ -1036,7 +1068,7 @@ def render_markdown(summary: dict[str, object]) -> str:
             "outside the GEF/GAP/GDI split for a second policy rule."
         ),
         "",
-        "## Option B - Keep Involved-In For All Switch Components",
+        "### Option B - Keep Involved-In For All Switch Components",
         "",
         (
             f"This leaves the branch available for all "
@@ -1052,7 +1084,7 @@ def render_markdown(summary: dict[str, object]) -> str:
             "redundancy review if the current family terms stay available."
         ),
         "",
-        "## Option C - Drop The Branch And Annotate Specific Outputs",
+        "### Option C - Drop The Branch And Annotate Specific Outputs",
         "",
         (
             f"This can use explicit local replacements for "
