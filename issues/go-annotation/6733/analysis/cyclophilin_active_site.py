@@ -31,9 +31,18 @@ rather than as a loss, because a misaligned column looks exactly like a
 substitution. Controls of known activity are included so that a silent failure
 of the whole method would be visible as controls scoring wrongly.
 
-No result is hardcoded: sequences and domain boundaries are fetched live from
-the UniProt REST API, and every reported residue is read off the computed
-alignment.
+Each entry's InterPro cross-references are recorded too, so the table shows
+which proteins rules/curated/CR-0013.yaml reaches and which it excludes.
+
+The exclusion of IPR029488 Hemingway/CFA97 rests on two named members, so the
+whole intersection of IPR002130 and IPR029488 is also fetched and scored, and
+its gatekeeper and His126 residues are tallied.
+
+No result is hardcoded: sequences, domain boundaries, cross-references and set
+members are fetched live from the UniProt REST API, and every reported residue
+is read off the computed alignment. Results are written next to this script as
+active_site_calls.json (named queries and controls) and
+cfa97_subset_calls.json (the IPR029488 intersection).
 
 Run:  uv run python cyclophilin_active_site.py
 """
@@ -43,8 +52,11 @@ from __future__ import annotations
 import json
 import re
 import sys
+import urllib.parse
 import urllib.request
+from collections import Counter
 from dataclasses import dataclass, asdict
+from pathlib import Path
 
 from Bio import Align
 from Bio.Align import substitution_matrices
@@ -112,9 +124,21 @@ QUERIES: list[tuple[str, str, str]] = [
     ("P25007", "Dmel Cyp1", "fly prototype"),
 ]
 
+# The InterPro entries rules/curated/CR-0013.yaml is written on.
+RULE_ANCHOR = "IPR002130"
+RULE_EXCLUDED = ("IPR035538", "IPR029488")
+
+# The excluded subset scored in full, to test the exclusion beyond its two
+# named members.
+SUBSET_QUERY = "xref:interpro-IPR002130 AND xref:interpro-IPR029488"
+
 UNIPROT_TXT = "https://rest.uniprot.org/uniprotkb/{acc}.txt"
+UNIPROT_STREAM = "https://rest.uniprot.org/uniprotkb/stream?{params}"
 
 DOMAIN_LINE = re.compile(r"^FT   DOMAIN\s+(\d+)\.\.(\d+)")
+INTERPRO_LINE = re.compile(r"^DR   InterPro; (IPR\d+);")
+
+OUT_DIR = Path(__file__).resolve().parent
 
 
 @dataclass
@@ -123,16 +147,39 @@ class Entry:
 
     accession: str
     sequence: str
-    domain_start: int
-    domain_end: int
+    domain_spans: list[tuple[int, int]]
+    interpro: list[str]
+
+    @property
+    def domain_start(self) -> int:
+        return self.single_span()[0]
+
+    @property
+    def domain_end(self) -> int:
+        return self.single_span()[1]
 
     @property
     def domain(self) -> str:
         return self.sequence[self.domain_start - 1 : self.domain_end]
 
+    @property
+    def rule_fires(self) -> bool:
+        """Whether CR-0013's single condition set matches this entry."""
+        return RULE_ANCHOR in self.interpro and not any(
+            entry in self.interpro for entry in RULE_EXCLUDED
+        )
+
+    def single_span(self) -> tuple[int, int]:
+        if len(self.domain_spans) != 1:
+            raise RuntimeError(
+                f"{self.accession} has {len(self.domain_spans)} FT DOMAIN lines "
+                "naming a PPIase domain; this analysis needs exactly one"
+            )
+        return self.domain_spans[0]
+
 
 def fetch_entry(accession: str) -> Entry:
-    """Fetch a sequence and its annotated PPIase cyclophilin-type domain."""
+    """Fetch a sequence, its PPIase domain spans and its InterPro entries."""
     with urllib.request.urlopen(
         UNIPROT_TXT.format(acc=accession), timeout=60
     ) as handle:
@@ -140,7 +187,8 @@ def fetch_entry(accession: str) -> Entry:
 
     sequence_parts: list[str] = []
     in_sequence = False
-    span: tuple[int, int] | None = None
+    spans: list[tuple[int, int]] = []
+    interpro: list[str] = []
     pending: tuple[int, int] | None = None
 
     for line in lines:
@@ -153,23 +201,33 @@ def fetch_entry(accession: str) -> Entry:
         if in_sequence:
             sequence_parts.append(line.replace(" ", ""))
             continue
+        interpro_match = INTERPRO_LINE.match(line)
+        if interpro_match:
+            interpro.append(interpro_match.group(1))
+            continue
         match = DOMAIN_LINE.match(line)
         if match:
             pending = (int(match.group(1)), int(match.group(2)))
             continue
         if pending and line.startswith("FT                   ") and "PPIase" in line:
-            span = pending
+            spans.append(pending)
             pending = None
 
     sequence = "".join(sequence_parts)
     if not sequence:
         raise RuntimeError(f"no sequence parsed for {accession}")
-    if span is None:
-        raise RuntimeError(
-            f"{accession} has no FT DOMAIN line naming a PPIase domain; "
-            "this analysis needs one to cut the domain out"
-        )
-    return Entry(accession, sequence, span[0], span[1])
+    return Entry(accession, sequence, spans, sorted(interpro))
+
+
+def fetch_accessions(query: str) -> list[str]:
+    """All UniProtKB accessions matching a query, via the stream endpoint."""
+    params = urllib.parse.urlencode(
+        {"query": query, "fields": "accession", "format": "list"}
+    )
+    with urllib.request.urlopen(
+        UNIPROT_STREAM.format(params=params), timeout=120
+    ) as handle:
+        return sorted(handle.read().decode("ascii").split())
 
 
 def make_aligner() -> Align.PairwiseAligner:
@@ -283,6 +341,8 @@ def verdict(calls: dict[int, ResidueCall], coverage: float) -> str:
         return "GATEKEEPER_UNRESOLVED"
     if gatekeeper.query_residue not in GATEKEEPER_TOLERATED:
         return "GATEKEEPER_DIVERGENT"
+    # Seven of nine is the line between intact and degraded: PPID, an active
+    # control, keeps eight because it carries His at the gatekeeper.
     if retained >= 7:
         return "ACTIVE_SITE_INTACT"
     return "ACTIVE_SITE_DEGRADED"
@@ -300,33 +360,10 @@ def main() -> int:
                 f"expected {expected}{position}; numbering frame has shifted"
             )
 
-    rows = []
-    for accession, label, role in QUERIES:
-        query = fetch_entry(accession)
-        calls, coverage = analyse(reference, query, aligner)
-        rows.append(
-            {
-                "accession": accession,
-                "label": label,
-                "role": role,
-                "length": len(query.sequence),
-                "domain": f"{query.domain_start}..{query.domain_end}",
-                "coverage": round(coverage, 3),
-                "verdict": verdict(calls, coverage),
-                "retained": sum(1 for call in calls.values() if call.retained),
-                "unresolved": sum(
-                    1 for call in calls.values() if not call.in_register
-                ),
-                "of": len(ACTIVE_SITE),
-                "active_site": " ".join(
-                    calls[position].render() for position in sorted(ACTIVE_SITE)
-                ),
-                "calls": {
-                    str(position): asdict(calls[position])
-                    for position in sorted(ACTIVE_SITE)
-                },
-            }
-        )
+    rows = [
+        score(reference, fetch_entry(accession), aligner, label, role)
+        for accession, label, role in QUERIES
+    ]
 
     header = (
         f"{'accession':<12}{'label':<28}{'role':<18}{'domain':>12}{'cov':>7}"
@@ -342,6 +379,14 @@ def main() -> int:
             f"{row['unresolved']:>7}  {row['verdict']}"
         )
     print()
+    print("InterPro entries named in CR-0013, and whether the rule fires:")
+    for row in rows:
+        named = [e for e in row["interpro"] if e in (RULE_ANCHOR, *RULE_EXCLUDED)]
+        print(
+            f"{row['accession']} {row['label']}: {' '.join(named)}"
+            f"  rule_fires={row['rule_fires']}"
+        )
+    print()
     print("Active-site calls (reference position, = retained, ! substituted):")
     for row in rows:
         print(f"{row['accession']} {row['label']}: {row['active_site']}")
@@ -354,9 +399,112 @@ def main() -> int:
             f"    Trp121 {row['calls'][str(GATEKEEPER)]['window']}"
         )
 
-    with open("active_site_calls.json", "w") as handle:
+    with open(OUT_DIR / "active_site_calls.json", "w") as handle:
         json.dump(rows, handle, indent=2)
+        handle.write("\n")
+
+    score_subset(reference, aligner)
     return 0
+
+
+def score(
+    reference: Entry,
+    query: Entry,
+    aligner: Align.PairwiseAligner,
+    label: str,
+    role: str,
+) -> dict:
+    """Align one entry's cyclophilin domain to PPIA's and summarise it."""
+    calls, coverage = analyse(reference, query, aligner)
+    return {
+        "accession": query.accession,
+        "label": label,
+        "role": role,
+        "length": len(query.sequence),
+        "domain": f"{query.domain_start}..{query.domain_end}",
+        "interpro": query.interpro,
+        "rule_fires": query.rule_fires,
+        "coverage": round(coverage, 3),
+        "verdict": verdict(calls, coverage),
+        "retained": sum(1 for call in calls.values() if call.retained),
+        "unresolved": sum(1 for call in calls.values() if not call.in_register),
+        "of": len(ACTIVE_SITE),
+        "active_site": " ".join(
+            calls[position].render() for position in sorted(ACTIVE_SITE)
+        ),
+        "calls": {
+            str(position): asdict(calls[position]) for position in sorted(ACTIVE_SITE)
+        },
+    }
+
+
+def resolved_residue(row: dict, position: int) -> str:
+    """The residue at a reference position, or 'unresolved'."""
+    call = row["calls"][str(position)]
+    if not call["in_register"]:
+        return "unresolved"
+    return call["query_residue"] or "gap"
+
+
+def score_subset(reference: Entry, aligner: Align.PairwiseAligner) -> None:
+    """Score every member of the IPR029488 exclusion, not just the named two."""
+    accessions = fetch_accessions(SUBSET_QUERY)
+    scored: list[dict] = []
+    skipped: list[dict] = []
+    for accession in accessions:
+        entry = fetch_entry(accession)
+        if len(entry.domain_spans) != 1:
+            # Unreviewed entries do not always carry a PPIase FT DOMAIN line, so
+            # there is no domain to cut out; record them rather than guess one.
+            skipped.append(
+                {"accession": accession, "ppiase_domains": len(entry.domain_spans)}
+            )
+            continue
+        scored.append(score(reference, entry, aligner, "", "IPR029488 subset"))
+
+    gatekeeper = Counter(resolved_residue(row, GATEKEEPER) for row in scored)
+    his126 = Counter(resolved_residue(row, 126) for row in scored)
+    arg55 = Counter(resolved_residue(row, CATALYTIC) for row in scored)
+    verdicts = Counter(row["verdict"] for row in scored)
+
+    print()
+    print(f"IPR029488 subset ({SUBSET_QUERY}): {len(accessions)} members")
+    print(
+        f"  scored {len(scored)}, skipped {len(skipped)} without exactly one PPIase domain"
+    )
+    print(f"  verdicts:          {dict(verdicts.most_common())}")
+    print(f"  Trp121 gatekeeper: {dict(gatekeeper.most_common())}")
+    print(f"  His126:            {dict(his126.most_common())}")
+    print(f"  Arg55:             {dict(arg55.most_common())}")
+
+    summary = {
+        "query": SUBSET_QUERY,
+        "members": len(accessions),
+        "scored": len(scored),
+        "skipped": skipped,
+        "verdicts": dict(verdicts.most_common()),
+        "gatekeeper_121": dict(gatekeeper.most_common()),
+        "his_126": dict(his126.most_common()),
+        "arg_55": dict(arg55.most_common()),
+        "rows": [
+            {
+                key: row[key]
+                for key in (
+                    "accession",
+                    "domain",
+                    "coverage",
+                    "verdict",
+                    "retained",
+                    "unresolved",
+                    "active_site",
+                )
+            }
+            for row in scored
+        ],
+    }
+    with open(OUT_DIR / "cfa97_subset_calls.json", "w") as handle:
+        json.dump(summary, handle, indent=2)
+        handle.write("\n")
 
 
 if __name__ == "__main__":

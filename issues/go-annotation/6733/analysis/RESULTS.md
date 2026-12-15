@@ -27,23 +27,33 @@ Each call carries a register check: the ±4 aligned window must be gap-free on
 both sides, otherwise the call is reported as **unresolved** rather than as a
 loss, since a misaligned column is indistinguishable from a substitution.
 
-Controls of known in-vitro activity are run alongside, so that a failure of the
-method as a whole would show up as controls scoring wrongly rather than as a
-confident wrong answer about the query set.
+The verdict is read in order: catalytic Arg55 unresolved or lost, then the
+Trp121 gatekeeper unresolved or substituted by anything but His, and only then
+the count of retained positions, where 7 of 9 or more is ACTIVE_SITE_INTACT and
+fewer is ACTIVE_SITE_DEGRADED.
+
+Controls are run alongside, so that a failure of the method as a whole would
+show up as controls scoring wrongly rather than as a confident wrong answer
+about the query set. Seven of them were assayed in PMID:20676357; human PPIL4 is
+the paper's own prediction, and Drosophila Cyp1 is a reference fly cyclophilin
+that the paper did not assay.
+
+Every call, with each protein's InterPro cross-references, is in
+`active_site_calls.json`; the IPR029488 subset is in `cfa97_subset_calls.json`.
 
 ## Controls behave correctly
 
-| Protein | Expected | Retained | Verdict |
+| Protein | Status | Retained | Verdict |
 |---|---|---|---|
-| human PPIA (P62937) | active | 9/9 | ACTIVE_SITE_INTACT |
-| human PPIB (P23284) | active | 9/9 | ACTIVE_SITE_INTACT |
-| human PPID (Q08752) | active | 8/9 | ACTIVE_SITE_INTACT |
-| human PPIF (P30405) | active | 9/9 | ACTIVE_SITE_INTACT |
-| Dmel Cyp1 (P25007) | active | 9/9 | ACTIVE_SITE_INTACT |
-| human PPIL2 (Q13356) | inactive | 7/9 | GATEKEEPER_DIVERGENT (Tyr389) |
-| human CWC27 (Q6UX04) | inactive | 7/9 | GATEKEEPER_DIVERGENT (Glu122) |
-| human PPIL6 (Q8IXY8) | inactive | 4/9 | GATEKEEPER_DIVERGENT (Tyr266) |
-| human PPIL4 (Q8WUA2) | predicted inactive | 3/9 | CATALYTIC_ARG_LOST (Asn44) |
+| human PPIA (P62937) | active, assayed | 9/9 | ACTIVE_SITE_INTACT |
+| human PPIB (P23284) | active, assayed | 9/9 | ACTIVE_SITE_INTACT |
+| human PPID (Q08752) | active, assayed | 8/9 | ACTIVE_SITE_INTACT |
+| human PPIF (P30405) | active, assayed | 9/9 | ACTIVE_SITE_INTACT |
+| human PPIL2 (Q13356) | inactive, assayed | 7/9 | GATEKEEPER_DIVERGENT (Tyr389) |
+| human CWC27 (Q6UX04) | inactive, assayed | 7/9 | GATEKEEPER_DIVERGENT (Glu122) |
+| human PPIL6 (Q8IXY8) | inactive, assayed | 4/9 | GATEKEEPER_DIVERGENT (Tyr266) |
+| human PPIL4 (Q8WUA2) | predicted inactive by the paper | 3/9 | CATALYTIC_ARG_LOST (Asn44) |
+| Dmel Cyp1 (P25007) | not assayed in the paper | 9/9 | ACTIVE_SITE_INTACT |
 
 PMID:20676357 reports that "Three cyclophilins neither bound cyclosporin nor
 tetrapeptide: PPIL2, PPIL6, and SDCCAG-10", and that "they are, along with
@@ -53,8 +63,9 @@ residues the paper names — Tyr389 in PPIL2 and Glu122 in SDCCAG-10/CWC27 — c
 out of the computation without being supplied to it. Active PPID carries His141
 at the Trp121 position, which is why histidine is tolerated there.
 
-Two consequences for the question at hand. The active-site read is a usable
-proxy for catalytic competence in this family. And the human cyclophilin class
+All seven assayed controls score as the paper found them. Two consequences for
+the question at hand. The active-site read is a usable proxy for catalytic
+competence in this family. And the human cyclophilin class
 is overwhelmingly catalytically active: the inactive members are a named
 minority of four.
 
@@ -159,8 +170,53 @@ Only IPR035538 is clean, and it covers just the PPIL4 clade.
 
 IPR029488 Hemingway/CFA97 is a family of 3,465 members; its human members
 (CFAP97, CFAP97D1, CFAP97D2) carry no cyclophilin domain at all, so the entry is
-not about cyclophilins. Its intersection with IPR002130 is 162 members, which is
-the fly-type subset containing CG32236 and CG30350.
+not about cyclophilins. Its intersection with IPR002130 is 162 members, among
+them CG32236 and CG30350.
+
+## Which proteins CR-0013 reaches
+
+Read from each entry's UniProt InterPro cross-references on 2026-12-15. The rule
+fires on IPR002130 unless IPR035538 or IPR029488 is also present.
+
+| Protein | Activity | IPR002130 | IPR035538 | IPR029488 | Rule fires |
+|---|---|---|---|---|---|
+| Dmel Ppil4 (Q9XYZ6) | compromised | yes | yes | no | no |
+| Dmel CG32236 (Q7KV46) | compromised | yes | no | yes | no |
+| Dmel CG30350 (A1Z7J3) | compromised | yes | no | yes | no |
+| Dmel CG5071 (Q8IMS5) | compromised | yes | no | no | yes |
+| Dmel Cyp40 (A4V1R6) | compromised | yes | no | no | yes |
+| Dmel CG3492 (Q9W170) | compromised | yes | no | no | yes |
+| Dmel CG15767 (Q9W473) | compromised | yes | no | no | yes |
+| Dmel CG3511 (Q7KVG0) | intact | yes | no | no | yes |
+| human PPIL2 (Q13356) | inactive, assayed | yes | no | no | yes |
+| human CWC27 (Q6UX04) | inactive, assayed | yes | no | no | yes |
+| human PPIL6 (Q8IXY8) | inactive, assayed | yes | no | no | yes |
+| human PPIL4 (Q8WUA2) | predicted inactive | yes | yes | no | no |
+| human PPIA, PPIB, PPID, PPIF | active, assayed | yes | no | no | yes |
+
+So the rule removes the term from three of the seven compromised fly proteins
+and from PPIL4, keeps it on every active control and on CG3511, and still
+assigns it to four compromised fly proteins and to all three experimentally
+inactive human cyclophilins.
+
+## The IPR029488 exclusion, scored in full
+
+The exclusion was first argued from two members, CG32236 and CG30350. The
+script now scores every member of IPR002130 and IPR029488. Of the 162, 161
+carry one PPIase domain and were aligned; A0A212EX06 carries none.
+
+| Position | Placed in register | Active residue kept | Substituted |
+|---|---|---|---|
+| Trp121 gatekeeper (Trp or His tolerated) | 144 | 0 | 144 |
+| His126 | 151 | 36 | 115 |
+| Arg55 (catalytic) | 123 | 110 | 13 |
+
+Every placed gatekeeper is substituted, most often by Thr (42), Gln (39) or Val
+(36), and no member scores ACTIVE_SITE_INTACT. The catalytic arginine, by
+contrast, is mostly kept. So the subset is excluded on the gatekeeper: the
+position PMID:20676357 uses to separate the inactive human isoforms from the
+active ones. The His126 substitution seen in the two fly proteins is not shared
+by the whole subset.
 
 ## Membership counts
 
@@ -187,11 +243,12 @@ the whole cyclophilin enzyme class, human PPIA included, which carries both
 entries alongside its own IDA evidence for the activity. The proportionate fix
 is to restrict rather than remove: keep the mapping for IPR002130 outside the
 two excludable subsets, and ask InterPro for child entries covering the
-remaining divergent clades (the PPIL2-like RING-plus-cyclophilin proteins and the
-fly CG3492/CG15767 group), since no existing signature separates them. That is
+remaining divergent clades (the PPIL2-like RING-plus-cyclophilin proteins,
+the CWC27-like and PPIL6-like clades, and the fly CG3492/CG15767 group), since
+no existing signature separates them. That is
 recorded as `rules/curated/CR-0013.yaml`.
 
 Not established here: whether any of the seven compromised Drosophila proteins
 has been assayed, and whether the catalytic arginine is genuinely absent from
 CG15767, CG32236 and CG30350, which a profile alignment rather than a pairwise
-one would settle.
+one would settle. The IPR029488 exclusion does not depend on that column.

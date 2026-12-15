@@ -123,10 +123,17 @@ members and drops 3,477.
 
 The rule is deliberately partial, and the gap is stated in it: CG5071, Cyp40,
 CG3492 and CG15767 cannot be excluded by any condition, because no signature
-separates them from active members. Closing that needs new InterPro child entries
-for the PPIL2-like and CG3492-like clades, which is a request to InterPro rather
-than something a mapping condition can express. Until then those four annotations
+separates them from active members, and the rule still assigns the activity to
+the three experimentally inactive human cyclophilins PPIL2, CWC27 and PPIL6.
+Closing that needs new InterPro child entries for the PPIL2-like, CWC27-like,
+PPIL6-like and CG3492-like clades, which is a request to InterPro rather than
+something a mapping condition can express. Until then those seven annotations
 remain wrong and belong in per-gene reviews.
+
+The IPR029488 exclusion was first argued from CG32236 and CG30350 alone. Scored
+across all 162 members, the Trp121 gatekeeper is placed for 144 and substituted
+in every one, while the catalytic arginine is mostly kept, so the exclusion
+stands on the gatekeeper.
 
 Leave IPR024936 alone.
 
@@ -136,7 +143,8 @@ Leave IPR024936 alone.
   none of the eight has a gene folder here.
 - Whether the catalytic arginine is genuinely absent from CG15767, CG32236 and
   CG30350 is unresolved: pairwise alignment does not place that column in
-  register, and a profile alignment against Pfam PF00160 would settle it.
+  register, and a profile alignment against Pfam PF00160 would settle it. The
+  IPR029488 exclusion no longer depends on it.
 - Whether any of the seven compromised proteins has been assayed was not
   investigated; the verdicts rest on sequence plus the human orthologs' measured
   activity.
