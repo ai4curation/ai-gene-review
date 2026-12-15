@@ -1,12 +1,11 @@
 # Research & Curation Notes: rat `Atp5mf` (`UniProtKB:D3ZAF6`)
 
-## 1. Gene Identity & Critical F6 Homonym Collision (`PMID:10887193`)
+## 1. Gene Identity & Reference-Level Check on `PMID:10887193`
 - **RGD symbol**: `Atp5mf` (`RGD:1596067`, UniProt `D3ZAF6`, `ATPK_RAT`, 88 aa; legacy symbol `Atp5j2`, chromosome 12).
 - **Direct rat Complex V proteomics (`PMID:17575325`)**: Meyer et al. 2007 (`PMID:17575325`) purified monomeric and dimeric mammalian F1Fo ATP synthase from rat, mouse, human, and bovine mitochondria by digitonin blue-native/clear-native PAGE and MALDI-TOF/ESI-MS/MS, directly identifying rat subunit f (`D3ZAF6`, recorded in `Atp5mf-uniprot.txt` `CC:SUBUNIT` under `PubMed:17575325`).
-- **Confirmed `SYMBOL_COLLISION` on `PMID:10887193` (`Atp5mf` vs `Atp5pf`/F6)**:
-  - RGD attached `GO:0045259` (`IDA`, `PMID:10887193`, 2008-04-17) to `RGD:1596067` (`Atp5mf`, Fo membrane subunit f).
-  - Inspection of Pedersen et al. 2000 (`PMID:10887193`, *"Mitochondrial F(0)F(1) ATP synthase. Subunit regions on the F1 motor shielded by F(0), Functional significance, and evidence for an involvement of the unique F(0) subunit F(6)"*) proves that `PMID:10887193` investigates **coupling factor 6 (`F6`)**, encoded in rat by **`Atp5pf`** (`RGD:621376`, legacy `Atp5j`, `UniProtKB:P21571`), NOT membrane subunit f (`Atp5mf` / `Atp5j2`)!
-  - Because rat `Atp5mf` genuinely IS part of `GO:0045259` (proven by `PMID:17575325`), action consistency keeps `GO:0045259` as `ACCEPT` (supported by `PMID:17575325`), while recording a `CONFIRMED` `WRONG_GENE_PRODUCT` `source_defects` (`resource: RGD`, `slot: DB_Object_ID`, `requested_change: REPOINT`, `asserted_value: RGD:1596067`, `corrected_value: RGD:621376`) and marking `PMID:10887193` `correctness: MISCITED` (`relevance: NONE`).
+- **QuickGO reference-level check on `PMID:10887193` (`Ko et al. 2000`)**:
+  - RGD attached `GO:0045259` (`IDA`, `PMID:10887193`, 2008-04-17) to `RGD:1596067` (`Atp5mf`, Fo membrane subunit f). Only the abstract of `PMID:10887193` is cached locally (`full_text_available: false`).
+  - Querying QuickGO by `reference=PMID:10887193` returns **14 RGD `IDA` rows across all 12 nuclear-encoded rat F1Fo ATP synthase subunits** (`Atp5f1a`, `Atp5f1b`, `Atp5f1c`, `Atp5f1d`, `Atp5f1e`, `Atp5pb`, `Atp5pd`, `Atp5pf` `P21571`, `Atp5po`, `Atp5me`, `Atp5mf` `D3ZAF6`, and `Atp5mg`), confirming that RGD intentionally annotated the full nuclear subunit inventory from the N-terminal sequence and mass-spectral characterization of rat liver mitochondrial `F(0)F(1)` in `PMID:10887193` rather than confusing `Atp5mf` with `Atp5pf` (`F6`). `GO:0045259` (`IDA`, `PMID:10887193`) is therefore `ACCEPT` without a `source_defects` entry, with `correctness: UNVERIFIED` recorded in `reference_review` because only the abstract of `PMID:10887193` is cached locally.
 
 ## 2. Sequence & Structural Conservation (`PANTHER:PTHR13080`, `PTHR13080:SF16`)
 - Rat `D3ZAF6` (88 aa, 96.6% identical to mouse `P56135`; Ser3 phosphorylation mapped across rat organs in `PMID:22673903`) retains all four anchor functional sites of human `P56134`:
