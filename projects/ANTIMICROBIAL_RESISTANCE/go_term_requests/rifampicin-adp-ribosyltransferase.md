@@ -12,6 +12,7 @@ Draft for the geneontology/go-ontology new-term-request template. **Not filed.**
 - **Parent(s) (is_a):** GO:0016763 pentosyltransferase activity
 - **Synonyms:** rifampin ADP-ribosyltransferase activity (EXACT); rifamycin ADP-ribosyltransferase activity (BROAD); Arr activity (NARROW)
 - **Cross-references:** no EC number found; no Rhea reaction found (Rhea searched for rifampicin, 2026-11-27: monooxygenase, phosphotransferase and transport reactions only)
+- **Rhea and rhea2go (2026-12-14):** no Rhea reaction and no EC number. A Rhea reaction is needed as well as the GO term.
 - **ARO terms that would map to it:** ARO:3000390 rifampin ADP-ribosyltransferase (Arr)
 - **Example gene products:** UniProtKB:I6NK65 (Arr-2, Klebsiella pneumoniae (unreviewed)); UniProtKB:D0E7L0 (Arr-2, Pseudomonas aeruginosa (unreviewed))
 
