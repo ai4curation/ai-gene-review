@@ -182,27 +182,42 @@ Up to 3 rows are shown per likely-unique bucket, deduped by gene inside each buc
 ## Draft go-ontology#20864 Comment
 
 > We recommend obsoleting small GTPase-mediated signal transduction (`GO:0007264`),
-> its generic family-level signaling classes
-> (Ras, Rho, Rac, Cdc42, Rab, Ran, Rap, Ral and Arf), and the corresponding
-> regulation classes. Keep named pathways that use a GTPase, including septation
-> initiation signaling (`GO:0031028`) and its regulation. Please retain a parent
-> for the septation initiation network (SIN) when placing it outside this branch.
+> its regulation (`GO:0051056`), positive regulation (`GO:0051057`) and negative
+> regulation (`GO:0051058`), and the Ras, Rho, Rac, Cdc42, Rab, Ran, Rap, Ral
+> and Arf signaling and regulation classes. Keep named pathways that use a GTPase.
+> Where should septation initiation signaling (`GO:0031028`) and its regulation
+> terms sit once their generic parents are retired? [Full list of target terms](https://github.com/ai4curation/ai-gene-review/blob/main/projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION/target_terms.tsv)
 >
 > Our QuickGO inventory at 2026-11-29T06:18:18+00:00 found
 > 485,615 exact, non-negated annotation rows across
 > 33 terms, including 477,178 electronic
-> (IEA) and 932 experimental rows. Of the total,
-> 3,917 rows use the 4 SIN terms we would keep. The remaining
-> 481,698 use the generic terms proposed for retirement.
+> (IEA), 6,031 phylogenetically inferred (IBA) and 932
+> experimental rows. Of the total, 3,917 use the 4 terms for the
+> septation initiation network (SIN) that we would keep, and 481,698 use generic terms.
 > Of the 932 experimental rows, 881
 > are on generic terms and 51 are on SIN terms. The former need
 > individual assessment for migration. [Inventory](https://github.com/ai4curation/ai-gene-review/blob/main/projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION/summary.md) ·
 > [Experimental audit](https://github.com/ai4curation/ai-gene-review/blob/main/projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION/experimental_summary.md)
 >
+> Of the 481,698 generic rows, InterPro2GO assigned 196,957
+> (40.89%), PANTHER TreeGrafter assigned 192,055
+> (39.87%), and UniProt electronic methods assigned 70,725
+> (14.68%). Review the InterPro mappings, TreeGrafter annotations
+> and UniProt rules (UniRule and ARBA) at source. For combined UniProt annotations,
+> the With/From field identifies the contributing methods. [Mapping sources](https://github.com/ai4curation/ai-gene-review/blob/main/projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION/mapping_sources.tsv) ·
+> [Combined annotation method](https://geneontology.org/GO_REF/0000120.html)
+>
+> PAINT accounts for 5,982 IBA rows on generic terms and 49 on SIN terms.
+> Which downstream processes can PAINT curators support at the ancestral node,
+> and what should they propagate when the evidence supports only the switch activity?
+> [PAINT node audit](https://github.com/ai4curation/ai-gene-review/blob/main/projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION/paint_iba.md)
+>
 > In our pre-rework sample of 404 existing rows,
 > 8 already proposed a process outside the branch and
 > 292 had a plausible same-gene process that still needed
-> checking against the row's own evidence. We flagged 77 for
+> checking against the row's own evidence. Of these, 64
+> had just one candidate. Prioritize the 60 on generic terms
+> for evidence checks. We flagged 77 for
 > possible loss of information, including 3 SIN rows. A further
 > 5 were undecided and 22 had already been
 > judged over-annotated or removable. Our reviewers also proposed 18
@@ -212,14 +227,18 @@ Up to 3 rows are shown per likely-unique bucket, deduped by gene inside each buc
 > In that local sample, the 45 retained GEF rows
 > marked for modification had 45
 > replacements inside the branch and 0
-> outside it. We identified GEFs from source molecular-function annotations before
+> outside it. The family-level replacements would themselves be retired.
+> Recheck the original evidence for a specific downstream process. We identified GEFs
+> from source molecular-function annotations before
 > local review, with PANTHER and gene-name fallbacks. Globally, 75.00%
 > of rows fell in the residual `other` role, which limits extrapolation from this sample.
 >
 > For each GEF or GAP, name the GTPase substrate with `has_input` and link the
 > activity to the downstream process with `part_of`. Annotate the supported process
 > directly. Assign the sign of regulation from the effect of losing the regulator
-> on that process. PomBase records Gap1 acting on Ras1 in **positive regulation
+> on that process. A change in GTP loading alone leaves the downstream sign open.
+> A Rab or Arf regulator can help complete a transport step or recycle the switch
+> for another round. PomBase records Gap1 acting on Ras1 in **positive regulation
 > of mating projection assembly**
 > (`GO:1902917`). Rga4 acts as a GAP for both Cdc42 and Rho2. The Cdc42 study
 > and PomBase's separate mutant-phenotype BP annotation support positive regulation of
@@ -237,6 +256,8 @@ Up to 3 rows are shown per likely-unique bucket, deduped by gene inside each buc
 > alone cannot select a replacement. [Candidate family mappings](https://github.com/ai4curation/ai-gene-review/blob/main/projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION/policy_options.md#candidate-family-mappings)
 >
 > Where a paper establishes only a switch or effector interaction, preserve that
-> relationship and leave the downstream process undecided. The electronic footprint
-> makes it particularly important to review the source mappings before propagating
-> replacements.
+> relationship and leave the downstream process undecided. For individual Rab and Arf
+> GAPs, which transport step can the mapped cargo, route or compartment establish?
+> Which switch–effector relationships need a GO-CAM model to preserve the mechanism?
+> For Reactome TAS projections, can curators map each RHO/RAS source event to the
+> downstream process supported by that event? [Reactome projection audit](https://github.com/ai4curation/ai-gene-review/blob/main/projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION/reactome_tas.md)

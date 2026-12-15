@@ -318,6 +318,27 @@ def quickgo_term_counts() -> tuple[int, list[dict[str, object]]]:
     return sum(int(row["count"]) for row in out), out
 
 
+def migration_source_counts(term_rows: list[dict[str, object]]) -> dict[str, object]:
+    expected = {row["term_id"]: row["count"] for row in term_rows}
+    mapping_totals = Counter()
+    generic_iea = Counter()
+    paint_iba = Counter()
+    for row in read_tsv(OUT / "mapping_sources.tsv"):
+        term = row["term_id"]
+        count = int(row["count"])
+        mapping_totals[term] += count
+        family = term_family(term)
+        if row["evidence_code"] == "IEA" and family != "septation":
+            generic_iea[row["assigned_by"]] += count
+        if (row["assigned_by"], row["evidence_code"], row["reference"]) == (
+            "GO_Central", "IBA", "GO_REF:0000033"
+        ):
+            paint_iba["sin" if family == "septation" else "generic"] += count
+    if dict(mapping_totals) != expected:
+        raise ValueError("Mapping-source counts disagree with the exact QuickGO term counts")
+    return {"generic_iea_by_assigner": dict(generic_iea), "paint_iba": dict(paint_iba)}
+
+
 def row_summaries(rows: list[dict[str, str]]) -> list[dict[str, str]]:
     return [{field: row[field] for field in ROW_SUMMARY_FIELDS} for row in rows]
 
@@ -594,6 +615,7 @@ def make_summary() -> dict[str, object]:
             "local_value_loss_single_term_likely.tsv",
             "quickgo_counts_by_role.tsv",
             "quickgo_counts_by_term.tsv",
+            "mapping_sources.tsv",
         ],
         "global_exact_rows": quickgo_total,
         "global_downloaded_at": inventory_summary["downloaded_at"],
@@ -601,6 +623,7 @@ def make_summary() -> dict[str, object]:
         "global_rows_by_evidence_bucket": global_evidence_rows,
         "global_rows_by_role": global_role_rows,
         "global_rows_by_term": global_term_rows,
+        "migration_sources": migration_source_counts(global_term_rows),
         "experimental_rows_by_family": experimental_by_family,
         "local_review_actions": local_review_summary["existing_rows_by_action"],
         "local_rows": {
@@ -612,6 +635,9 @@ def make_summary() -> dict[str, object]:
             "high_value_existing_rows": len(high_value_rows),
             "already_covered_or_replaced_rows": len(covered_rows),
             "single_term_likely_downstream_rows": len(single_term_likely_rows),
+            "single_term_likely_generic_rows": sum(
+                row["term_family"] != "septation" for row in single_term_likely_rows
+            ),
         },
         "existing_rows_by_bucket": bucket_counter_rows(existing_rows),
         "existing_rows_by_role": role_rows,
@@ -683,6 +709,7 @@ def render_markdown(summary: dict[str, object]) -> str:
     global_iea = next(
         row for row in global_evidence_rows if row["evidence_bucket"] == "IEA"
     )
+    global_iba = next(row["count"] for row in global_evidence_rows if row["evidence_bucket"] == "IBA")
     global_experimental = next(
         row for row in global_evidence_rows if row["evidence_bucket"] == "experimental"
     )
@@ -733,33 +760,52 @@ def render_markdown(summary: dict[str, object]) -> str:
         row for row in global_terms_by_id.values() if term_family(row["term_id"]) == "septation"
     ]
     sin_rows = sum(row["count"] for row in sin_terms)
+    generic_total = summary["global_exact_rows"] - sin_rows
+    source_counts = summary["migration_sources"]
+    generic_iea = Counter(source_counts["generic_iea_by_assigner"])
+    paint_iba = Counter(source_counts["paint_iba"])
     sin_experimental = summary["experimental_rows_by_family"].get("septation", 0)
     sin_likely_unique = family_rows_by_name["septation"]["likely_unique_rows"]
     project_url = "https://github.com/ai4curation/ai-gene-review/blob/main/projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION"
 
     comment = f"""\
 > We recommend obsoleting small GTPase-mediated signal transduction (`GO:0007264`),
-> its generic family-level signaling classes
-> (Ras, Rho, Rac, Cdc42, Rab, Ran, Rap, Ral and Arf), and the corresponding
-> regulation classes. Keep named pathways that use a GTPase, including septation
-> initiation signaling (`GO:0031028`) and its regulation. Please retain a parent
-> for the septation initiation network (SIN) when placing it outside this branch.
+> its regulation (`GO:0051056`), positive regulation (`GO:0051057`) and negative
+> regulation (`GO:0051058`), and the Ras, Rho, Rac, Cdc42, Rab, Ran, Rap, Ral
+> and Arf signaling and regulation classes. Keep named pathways that use a GTPase.
+> Where should septation initiation signaling (`GO:0031028`) and its regulation
+> terms sit once their generic parents are retired? [Full list of target terms]({project_url}/target_terms.tsv)
 >
 > Our QuickGO inventory at {summary["global_downloaded_at"]} found
 > {summary["global_exact_rows"]:,} exact, non-negated annotation rows across
 > {summary["target_term_count"]} terms, including {global_iea["count"]:,} electronic
-> (IEA) and {global_experimental["count"]:,} experimental rows. Of the total,
-> {sin_rows:,} rows use the {len(sin_terms)} SIN terms we would keep. The remaining
-> {summary["global_exact_rows"] - sin_rows:,} use the generic terms proposed for retirement.
+> (IEA), {global_iba:,} phylogenetically inferred (IBA) and {global_experimental["count"]:,}
+> experimental rows. Of the total, {sin_rows:,} use the {len(sin_terms)} terms for the
+> septation initiation network (SIN) that we would keep, and {generic_total:,} use generic terms.
 > Of the {global_experimental["count"]:,} experimental rows, {global_experimental["count"] - sin_experimental:,}
 > are on generic terms and {sin_experimental:,} are on SIN terms. The former need
 > individual assessment for migration. [Inventory]({project_url}/summary.md) ·
 > [Experimental audit]({project_url}/experimental_summary.md)
 >
+> Of the {generic_total:,} generic rows, InterPro2GO assigned {generic_iea["InterPro"]:,}
+> ({pct(generic_iea["InterPro"], generic_total)}%), PANTHER TreeGrafter assigned {generic_iea["TreeGrafter"]:,}
+> ({pct(generic_iea["TreeGrafter"], generic_total)}%), and UniProt electronic methods assigned {generic_iea["UniProt"]:,}
+> ({pct(generic_iea["UniProt"], generic_total)}%). Review the InterPro mappings, TreeGrafter annotations
+> and UniProt rules (UniRule and ARBA) at source. For combined UniProt annotations,
+> the With/From field identifies the contributing methods. [Mapping sources]({project_url}/mapping_sources.tsv) ·
+> [Combined annotation method](https://geneontology.org/GO_REF/0000120.html)
+>
+> PAINT accounts for {paint_iba["generic"]:,} IBA rows on generic terms and {paint_iba["sin"]:,} on SIN terms.
+> Which downstream processes can PAINT curators support at the ancestral node,
+> and what should they propagate when the evidence supports only the switch activity?
+> [PAINT node audit]({project_url}/paint_iba.md)
+>
 > In our pre-rework sample of {local["existing_target_rows"]} existing rows,
 > {option_c["explicit_downstream_replacements"]} already proposed a process outside the branch and
 > {option_c["likely_downstream_present"]} had a plausible same-gene process that still needed
-> checking against the row's own evidence. We flagged {option_c["likely_unique_rows"]} for
+> checking against the row's own evidence. Of these, {local["single_term_likely_downstream_rows"]}
+> had just one candidate. Prioritize the {local["single_term_likely_generic_rows"]} on generic terms
+> for evidence checks. We flagged {option_c["likely_unique_rows"]} for
 > possible loss of information, including {sin_likely_unique} SIN rows. A further
 > {option_c["undecided_rows"]} were undecided and {option_c["not_retained_rows"]} had already been
 > judged over-annotated or removable. Our reviewers also proposed {local["new_generic_proposals"]}
@@ -769,14 +815,18 @@ def render_markdown(summary: dict[str, object]) -> str:
 > In that local sample, the {option_a["gef_retained_modify_rows"]} retained GEF rows
 > marked for modification had {option_a["gef_retained_modify_in_branch_replacements"]}
 > replacements inside the branch and {option_a["gef_retained_modify_outside_branch_replacements"]}
-> outside it. We identified GEFs from source molecular-function annotations before
+> outside it. The family-level replacements would themselves be retired.
+> Recheck the original evidence for a specific downstream process. We identified GEFs
+> from source molecular-function annotations before
 > local review, with PANTHER and gene-name fallbacks. Globally, {global_other_role["share"]}%
 > of rows fell in the residual `other` role, which limits extrapolation from this sample.
 >
 > For each GEF or GAP, name the GTPase substrate with `has_input` and link the
 > activity to the downstream process with `part_of`. Annotate the supported process
 > directly. Assign the sign of regulation from the effect of losing the regulator
-> on that process. PomBase records Gap1 acting on Ras1 in **positive regulation
+> on that process. A change in GTP loading alone leaves the downstream sign open.
+> A Rab or Arf regulator can help complete a transport step or recycle the switch
+> for another round. PomBase records Gap1 acting on Ras1 in **positive regulation
 > of mating projection assembly**
 > (`GO:1902917`). Rga4 acts as a GAP for both Cdc42 and Rho2. The Cdc42 study
 > and PomBase's separate mutant-phenotype BP annotation support positive regulation of
@@ -794,9 +844,11 @@ def render_markdown(summary: dict[str, object]) -> str:
 > alone cannot select a replacement. [Candidate family mappings]({project_url}/policy_options.md#candidate-family-mappings)
 >
 > Where a paper establishes only a switch or effector interaction, preserve that
-> relationship and leave the downstream process undecided. The electronic footprint
-> makes it particularly important to review the source mappings before propagating
-> replacements.
+> relationship and leave the downstream process undecided. For individual Rab and Arf
+> GAPs, which transport step can the mapped cargo, route or compartment establish?
+> Which switch–effector relationships need a GO-CAM model to preserve the mechanism?
+> For Reactome TAS projections, can curators map each RHO/RAS source event to the
+> downstream process supported by that event? [Reactome projection audit]({project_url}/reactome_tas.md)
 """
 
     lines = [
