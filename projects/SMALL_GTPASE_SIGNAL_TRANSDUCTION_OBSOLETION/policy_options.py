@@ -322,6 +322,7 @@ def migration_source_counts(term_rows: list[dict[str, object]]) -> dict[str, obj
     expected = {row["term_id"]: row["count"] for row in term_rows}
     mapping_totals = Counter()
     generic_iea = Counter()
+    generic_compara = 0
     paint_iba = Counter()
     for row in read_tsv(OUT / "mapping_sources.tsv"):
         term = row["term_id"]
@@ -330,13 +331,19 @@ def migration_source_counts(term_rows: list[dict[str, object]]) -> dict[str, obj
         family = term_family(term)
         if row["evidence_code"] == "IEA" and family != "septation":
             generic_iea[row["assigned_by"]] += count
+            if row["reference"] == "GO_REF:0000107":
+                generic_compara += count
         if (row["assigned_by"], row["evidence_code"], row["reference"]) == (
             "GO_Central", "IBA", "GO_REF:0000033"
         ):
             paint_iba["sin" if family == "septation" else "generic"] += count
     if dict(mapping_totals) != expected:
         raise ValueError("Mapping-source counts disagree with the exact QuickGO term counts")
-    return {"generic_iea_by_assigner": dict(generic_iea), "paint_iba": dict(paint_iba)}
+    return {
+        "generic_iea_by_assigner": dict(generic_iea),
+        "generic_ensembl_compara_iea": generic_compara,
+        "paint_iba": dict(paint_iba),
+    }
 
 
 def row_summaries(rows: list[dict[str, str]]) -> list[dict[str, str]]:
@@ -763,6 +770,7 @@ def render_markdown(summary: dict[str, object]) -> str:
     generic_total = summary["global_exact_rows"] - sin_rows
     source_counts = summary["migration_sources"]
     generic_iea = Counter(source_counts["generic_iea_by_assigner"])
+    generic_compara = source_counts["generic_ensembl_compara_iea"]
     paint_iba = Counter(source_counts["paint_iba"])
     sin_experimental = summary["experimental_rows_by_family"].get("septation", 0)
     sin_likely_unique = family_rows_by_name["septation"]["likely_unique_rows"]
@@ -772,7 +780,9 @@ def render_markdown(summary: dict[str, object]) -> str:
 > We recommend obsoleting small GTPase-mediated signal transduction (`GO:0007264`),
 > its regulation (`GO:0051056`), positive regulation (`GO:0051057`) and negative
 > regulation (`GO:0051058`), and the Ras, Rho, Rac, Cdc42, Rab, Ran, Rap, Ral
-> and Arf signaling and regulation classes. Keep named pathways that use a GTPase.
+> and Arf signaling classes along with their regulation terms where those exist.
+> For Ran, the inventory lists only Ran protein signal transduction (`GO:0031291`).
+> Keep named pathways that use a GTPase.
 > Where should septation initiation signaling (`GO:0031028`) and its regulation
 > terms sit once their generic parents are retired? [Full list of target terms]({project_url}/target_terms.tsv)
 >
@@ -784,7 +794,8 @@ def render_markdown(summary: dict[str, object]) -> str:
 > septation initiation network (SIN) that we would keep, and {generic_total:,} use generic terms.
 > Of the {global_experimental["count"]:,} experimental rows, {global_experimental["count"] - sin_experimental:,}
 > are on generic terms and {sin_experimental:,} are on SIN terms. The former need
-> individual assessment for migration. [Inventory]({project_url}/summary.md) ·
+> individual assessment for migration. The global role classification left
+> {global_other_role["share"]}% of rows in the residual `other` category. [Inventory]({project_url}/summary.md) ·
 > [Experimental audit]({project_url}/experimental_summary.md)
 >
 > Of the {generic_total:,} generic rows, InterPro2GO assigned {generic_iea["InterPro"]:,}
@@ -794,6 +805,11 @@ def render_markdown(summary: dict[str, object]) -> str:
 > and UniProt rules (UniRule and ARBA) at source. For combined UniProt annotations,
 > the With/From field identifies the contributing methods. [Mapping sources]({project_url}/mapping_sources.tsv) ·
 > [Combined annotation method](https://geneontology.org/GO_REF/0000120.html)
+>
+> Ensembl Compara transferred {generic_compara:,} rows ({pct(generic_compara, generic_total)}%
+> of all generic rows) from source-species annotations to orthologs. Review the
+> source-species annotations first, then regenerate the transfers.
+> [Ensembl Compara transfer method](https://geneontology.org/GO_REF/0000107.html)
 >
 > PAINT accounts for {paint_iba["generic"]:,} IBA rows on generic terms and {paint_iba["sin"]:,} on SIN terms.
 > Which downstream processes can PAINT curators support at the ancestral node,
@@ -816,10 +832,10 @@ def render_markdown(summary: dict[str, object]) -> str:
 > marked for modification had {option_a["gef_retained_modify_in_branch_replacements"]}
 > replacements inside the branch and {option_a["gef_retained_modify_outside_branch_replacements"]}
 > outside it. The family-level replacements would themselves be retired.
-> Recheck the original evidence for a specific downstream process. We identified GEFs
-> from source molecular-function annotations before
-> local review, with PANTHER and gene-name fallbacks. Globally, {global_other_role["share"]}%
-> of rows fell in the residual `other` role, which limits extrapolation from this sample.
+> Recheck the original evidence for a specific downstream process. The local role
+> classification uses unreviewed GOA molecular-function annotations, with PANTHER
+> and gene-name fallbacks. It omits subsequent review decisions on those annotations
+> and leaves {other_role["current_rows"]} of {local["existing_target_rows"]} existing rows classified as `other`.
 >
 > For each GEF or GAP, name the GTPase substrate with `has_input` and link the
 > activity to the downstream process with `part_of`. Annotate the supported process
@@ -828,9 +844,10 @@ def render_markdown(summary: dict[str, object]) -> str:
 > A Rab or Arf regulator can help complete a transport step or recycle the switch
 > for another round. PomBase records Gap1 acting on Ras1 in **positive regulation
 > of mating projection assembly**
-> (`GO:1902917`). Rga4 acts as a GAP for both Cdc42 and Rho2. The Cdc42 study
-> and PomBase's separate mutant-phenotype BP annotation support positive regulation of
-> establishment of bipolar cell polarity (`GO:0061173`). PomBase explicitly links
+> (`GO:1902917`). Rga4 acts as a GAP for both Cdc42 and Rho2. We infer that
+> its Cdc42 GAP activity contributes to positive regulation of establishment of
+> bipolar cell polarity (`GO:0061173`) from the Cdc42 study and PomBase's
+> separate mutant-phenotype annotation citing that study. PomBase explicitly links
 > the Rho2 GAP activity to negative regulation of cell integrity MAPK cascade
 > (`GO:1903138`). The same GAP thus promotes one process and restrains the other.
 > [PomBase annotations]({project_url}/group_practice_pombase_case_study_terms.tsv) ·
@@ -853,6 +870,9 @@ def render_markdown(summary: dict[str, object]) -> str:
 
     lines = [
         "# Small-GTPase Policy Options",
+        "",
+        "Generated by [policy_options.py](policy_options.py) from the inventory, review-action, "
+        "and value-loss tables. To revise the draft comment, edit the generator and rerun it.",
         "",
         "The inventory below compares the three options considered before the decision. "
         "On December 3, 2026, cmungall chose a version of option C that preserves named pathways. "
