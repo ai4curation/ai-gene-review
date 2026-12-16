@@ -29,3 +29,29 @@
 ## Interactor identities (IntAct IPI with/from)
 - P56381 = ATP5F1E (epsilon) — genuine central-stalk complex partner.
 - P54253 = ATXN1; P60410 = KRTAP10-8; Q99750 = MDFI; P0DPK4 = NOTCH2NLC; Q05519-2 = SRSF11; Q63HR2 = TNS2 — nuclear/cytoplasmic proteins, high-throughput Y2H/AP-MS; not established as biologically meaningful complex-V interactions.
+
+
+---
+
+## Batch 60 (`PANTHER:PTHR13822`) Comparative & Provider Audit Notes (2026-12-15)
+
+### 1. Evolutionary Orthology & Nomenclature Trap (`PTHR13822`)
+- Human `ATP5F1D` (`UniProtKB:P30049`, `SV=2`, 168 aa; `PTHR13822:SF7`) is the eukaryotic mitochondrial F1 central-stalk **delta** subunit, which is the true evolutionary ortholog of **bacterial F1 epsilon (`atpC`, `P0A6E6`)** and **chloroplastic CF1 epsilon (`atpE`, `P09468`)** in `PTHR13822:SF10` (and plant mitochondrial `delta'` `AT5G47030`/`Q96252` in `PTHR13822:SF22`), NOT bacterial delta (`atpH`, orthologous to mitochondrial `ATP5PO`/OSCP in `PTHR11910`) and NOT mitochondrial supernumerary epsilon (`ATP5F1E` in `PTHR12448`).
+- Sequence and structural mapping (`interpro/panther/PTHR13822/PTHR13822-bioinformatics/RESULTS.md` and cryo-EM `PMID:37244256`):
+  - Residues `1-22`: cleavable mitochondrial matrix/inner-membrane transit peptide (`FT TRANSIT 1..22`).
+  - N-terminal 10-stranded antiparallel beta-sandwich foot: carries the conserved beta3-beta4 c-ring coupling hairpin `72-AHVPT-76` (`His73`/`Pro75`, corresponding to `P09468:His37`/`Pro39` in `PMID:29748256` and `P0A6E6:His39`/`Pro41`) and conserved beta-sandwich core residues `Pro82` and `Val106` mutated in autosomal-recessive Complex V deficiency `MC5DN5` (`p.Pro82Leu` and `p.Val106Gly`, `PMID:29478781`).
+  - C-terminal alpha-helical hairpin (`125-LDLGAA-130`): permanently clamped against the central-stalk foot by supernumerary mitochondrial epsilon (`ATP5F1E`, `PMID:21602818`), lacking the bacterial `I(L)DXXRA` regulatory ATP-sensor arginine (`Ala129` at `P0A6E6:Arg94`, `PMID:17581881`).
+
+### 2. Audit of `ATP5F1D-deep-research-affinage.md` and `ATP5F1D-uniprot.txt`
+- **Affinage (`ATP5F1D-deep-research-affinage.md`)**:
+  - Correctly summarizes `PMID:29478781` (`p.Pro82Leu` and `p.Val106Gly` impair F1Fo assembly, cristae architecture, and Complex V activity, rescued by wild-type human `ATP5F1D` in *Drosophila* `ATPsyndelta` RNAi) and post-transcriptional m1A regulation (`PMID:35867754`).
+  - **Defect 1 (`WRONG_STATEMENT` in `molecular_activity`)**: Asserts `- **molecular_activity:** GO:0140657 ATP-dependent activity, GO:0005215 transporter activity`. `ATP5F1D` is a non-catalytic structural central-stalk subunit (`GO:0005198`, `contributes_to GO:0046933`) that neither hydrolyzes ATP to drive an activity nor forms the transmembrane proton channel (`MT-ATP6`/`ATP5MC` c-ring).
+  - **Defect 2 (`WRONG_STATEMENT` in `pathway`)**: Asserts `- **pathway (Reactome):** R-HSA-1430728 Metabolism, R-HSA-5357801 Programmed Cell Death`. `ATP5F1D` belongs to Reactome `R-HSA-163210` (*Formation of ATP by chemiosmotic coupling*); `R-HSA-5357801` (*Programmed Cell Death*) conflates indirect cancer/endothelial knockdown mtROS-pyroptosis phenotypes (`PMID:39079199`, `PMID:40817715`) with pathway membership.
+  - Also note `PMID:24615392` (reported cytoplasmic/plasma-membrane c-Mpl interaction) represents questionable ectopic/non-canonical co-IP of a dedicated mitochondrial inner-membrane Complex V subunit and is not adopted into core annotations.
+- **UniProt (`ATP5F1D-uniprot.txt`)**:
+  - Contains a typographical error in `CC:FUNCTION`: `"ATP synthase complex consist of a soluble F(1) head domain - the catalytic core - and a membrane F(1) domain - the membrane proton channel (PubMed:37244256)."` (`membrane F(1) domain` instead of `membrane F(0) domain`, contradicting `CC:SUBUNIT`). Recorded as a `CONFIRMED` `WRONG_STATEMENT` `source_defect`.
+
+### 3. GOA Updates for Full Policy & Family Consistency (`43` GOA rows)
+- **All 9 `GO:0005515` (`protein binding`, `IPI`) rows**: `REMOVE` per repository `protein_binding_policy` (`ATP5F1E` interaction is captured by `part_of GO:0045259`; Y2H nuclear/cytoplasmic hits `ATXN1`, `KRTAP10-8`, `MDFI`, `NOTCH2NLC`, `SRSF11`, `TNS2` are non-physiological).
+- **`GO:0046933` (`enables`, `IEA`, `GO_REF:0000002`, `InterPro:IPR001469`)**: `ACCEPT` the term (matching `IBA` and `IDA` `contributes_to GO:0046933`) while recording a `CONFIRMED` `WRONG_QUALIFIER` `source_defect` (`enables` -> `contributes_to`) on `INTERPRO` (`InterPro:IPR001469`).
+- **`PMID:12539966` (`NAS`) rows for `GO:0005524` (`ATP binding`), `GO:0043531` (`ADP binding`), and `GO:0046688` (`response to copper ion`)**: `REMOVE` all three (`ATP5F1D` lacks both catalytic nucleotide-binding sites [on `ATP5F1A`/`ATP5F1B`] and the bacterial `I(L)DXXRA` sensor [`Ala129` at `P0A6E6:Arg94`], and `PMID:12539966` is a dietary copper-deficiency review noting secondary decreases in rat cardiac delta protein rather than nucleotide binding or copper sensing; `PROBABLE` + `CHECK` `source_defects` on `UNIPROT`).
