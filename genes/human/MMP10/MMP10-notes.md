@@ -137,3 +137,18 @@ rests on a murine paper (PMID:9427548).
 - Proteolysis (GO:0006508, TOO_GENERAL): entailment now rests on zymogen activation (GO:0031638
   is_a protein processing is_a proteolysis, checked in OLS), not on the metalloendopeptidase rows
   (cross-aspect).
+
+## Review bot fixes (PR 8534)
+
+- Finding 1 (GO:0005615 said to be live; MODIFY the GO:0005576 rows): **declined**. GO:0005615
+  extracellular space is obsolete. Checked 2026-12-16 in OLS (label "obsolete extracellular space",
+  isObsolete true) and QuickGO ("obsoleted because it represents the same concept as extracellular
+  region; GO:0005576"); the repo's frozen GO 2026-03-25 sentinels
+  (`src/ai_gene_review/bioreason_ontology.py`) and `genes/human/ANG/ANG-goa.tsv` agree. The
+  `cache/go/terms.csv` row (retrieved 2026-05-08) still carries the live label and is stale, which
+  is presumably where the finding came from. A MODIFY to GO:0005615 would propose an obsolete term,
+  so all ten GO:0005576 rows stay ACCEPT and core_functions keeps GO:0005576. The only change is
+  wording: the reasons no longer call GO:0005615 "more specific", since GO retired it as the same
+  concept as GO:0005576. The earlier note above ("obsolete in current GO (checked in OLS)") stands.
+- Finding 5 (TODO titles): R-HSA-1602458, R-NUL-2485115 and R-NUL-2533858 have no
+  `reactome/<id>.md` entry and no other review in the corpus gives a title, so the titles stay TODO.

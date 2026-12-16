@@ -112,7 +112,7 @@ and a restraint on human cardiomyocyte proliferation and electrophysiological ma
 | GO:0140311 protein sequestering activity | IEA, ISS | ACCEPT (core) | mechanism of the above |
 | GO:0016015 morphogen activity | IBA, IEA, ISS | KEEP_AS_NON_CORE ×3 | family convention (CER1 carries it by IDA) and asymmetric protein distribution make it defensible, but no gradient-dependent patterning assay exists for human or mouse DAND5, and the informative MF terms are already present |
 | GO:0005576 extracellular region | IBA, IEA, NAS | ACCEPT ×3 | signal peptide, UniProt Secreted, human serum/retina detection |
-| GO:0007368 determination of L/R symmetry | ISS ×2 | ACCEPT ×2 | core process; now also human recessive genetics |
+| GO:0007368 determination of L/R symmetry | ISS ×2 | ACCEPT ×2 [superseded: TOO_GENERAL ×2, see Review bot fixes (PR 8534)] | core process; now also human recessive genetics |
 | GO:0003140 L/R asymmetry in lateral mesoderm | IEA, ISS, NAS | ACCEPT ×3 | the specific process DAND5 regulates from the node |
 | GO:0061371 determination of heart L/R asymmetry | IBA, IEA, ISS | ACCEPT ×3 | mouse KO + human CHD/heterotaxy |
 | GO:0003281 / GO:0003283 septum development | IEA+ISS each | KEEP_AS_NON_CORE ×4 | real but downstream of the laterality and proliferation roles |
@@ -259,3 +259,23 @@ points and what was done. Where this section and anything above it disagree, thi
 Remaining warnings on validate: two `missing_tree_evidence` warnings (`GO:0009948`, `GO:0023019`),
 unchanged and expected — PANTHER is unreachable, so no `DAND5-phylo.yaml` exists and both
 overruled IBA rows argue from the biology instead.
+
+## Review bot fixes (PR 8534)
+
+- **GO:0007368 determination of left/right symmetry (ISS ×2): ACCEPT → TOO_GENERAL.** The old
+  reason argued the term was less precise than GO:0003140 and GO:0061371 yet accepted it, which
+  breaks the CLAUDE.md rule that the action must match the reason. Checked in OLS (2026-12-16):
+  both GO:0003140 (determination of left/right asymmetry in lateral mesoderm) and GO:0061371
+  (determination of heart left/right asymmetry) are is_a descendants of GO:0007368, and both are
+  asserted on the gene and accepted in this review (three rows each; GO:0003140 is also a
+  core_functions process). core_functions does not list GO:0007368. The rows' evidence (mouse
+  knockout, human heterotaxy, frog coco) is sound and still quoted; TOO_GENERAL judges the term.
+- **Cerberus citations on the GO:0009948 row checked.** PMID:15004567, PMID:18241853,
+  PMID:8757128 and PMID:12952900 were fetched. The abstracts match the prose: 15004567 shows
+  Lefty1 and Cerl set the direction of DVE migration (anterior patterning in mouse); 18241853
+  removes Cer1 with Cripto and rescues A-P axis orientation; 8757128 shows cerberus mRNA induces
+  ectopic heads in Xenopus; 12952900 shows endogenous Xenopus Cerberus is required, with BMP,
+  Nodal and Wnt, for anterior head specification. The evidence codes the prose attributes were
+  confirmed in QuickGO for GO:0009948 and descendants: mouse Cer1 (O55233) IDA and IGI
+  PMID:15004567 and IGI PMID:18241853; Xenopus cer1 (P70041) IMP PMID:8757128 and PMID:12952900
+  (plus an IGI from PMID:12885561, not cited). No prose correction needed.

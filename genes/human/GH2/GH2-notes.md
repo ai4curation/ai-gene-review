@@ -176,7 +176,8 @@ inference in any case.
 - **InterPro2GO IEA rows (2).** Somatotropin signatures mapped to hormone activity and GH
   receptor binding: both right, and both independently supported by the human hormone's own
   measurements. Per the maintainer ruling an InterPro row cannot be MODIFYed to a deeper
-  term, so the human evidence is cited on the row and the row is accepted.
+  term, so the human evidence is cited on the row and the row is accepted. [Superseded wording:
+  the ruling does not bar MODIFY on InterPro rows; see Review bot fixes (PR 8534).]
 - **ARBA rows (3): cytoplasm, endomembrane system, vesicle.** This is a secreted,
   signal-peptide protein (`FT SIGNAL 1..26`, `CC SUBCELLULAR LOCATION: Secreted.`). Cytoplasm
   is the classic default localisation prediction for a protein that is in fact secreted
@@ -314,3 +315,17 @@ the first pass did.
 Remaining warnings on validate: two `missing_tree_evidence` warnings (`GO:0031667`,
 `GO:0048513`), unchanged and expected — PANTHER is unreachable, so no `GH2-phylo.yaml` exists
 and both overruled IBA rows argue from the biology instead.
+
+## Review bot fixes (PR 8534)
+
+- **Wording of the maintainer ruling corrected** on the GO:0005131 growth hormone receptor
+  binding IEA (InterPro2GO) row. The ruling does not say an InterPro2GO row can never be
+  MODIFYed; it says a MODIFY needs a deeper term and this row's own evidence for it. For this row
+  neither holds: GO:0005131 has no descendants in GO (OLS, 2026-12-16), and the somatotropin
+  family signature (IPR034975) identifies the receptor-binding hormone family, which is what the
+  term already says. Action unchanged (ACCEPT). The same overstatement ("refining a machine-rule
+  row is not available") on the endomembrane system ARBA row was reworded the same way; its action
+  (MARK_AS_OVER_ANNOTATED) is unchanged. The hormone activity IEA row's wording ("its evidence
+  stops at the family-level term") was already accurate and was left.
+- **Reactome titles:** R-HSA-1362485 and R-HSA-982765 have no `reactome/` cache entry and no other
+  review gives a title, so they stay TODO.

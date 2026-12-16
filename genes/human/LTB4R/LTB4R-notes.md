@@ -116,8 +116,8 @@ Signalling is desensitized by GRK6 phosphorylation of Thr308 in the cytoplasmic 
 | GO:0000166 nucleotide binding | TAS PMID:8702478 | REMOVE | The P2Y7/purinoceptor identity was refuted (PMID:9207227); the protein is the LTB4 receptor. Source defects filed against PINC and against the UniProt FUNCTION text. |
 | GO:0001632 LTB4 receptor activity | IBA GO_REF:0000033 | ACCEPT | The core activity; human direct evidence (PMID:9177352, PMID:34016973, PMID:35241677) cited on the row per the batch policy of not duplicating as NEW. |
 | GO:0004930 GPCR activity | IEA InterPro | ACCEPT | True and respectably specific; an InterPro2GO mapping's evidence stops here, so it is the general statement of the core activity, not a MODIFY and not TOO_GENERAL. |
-| GO:0004974 leukotriene receptor activity | IEA GO_REF:0000120 | ACCEPT | True ligand-class statement; the row's evidence is electronic (ARBA plus InterPro signatures), so it is kept at this depth. |
-| GO:0004974 leukotriene receptor activity | TAS PMID:9177352 | MODIFY → GO:0001632 [superseded: ACCEPT, see Independent review fixes] | This row's own paper identifies the ligand as LTB4 and measures Kd 0.154 nM, which is exactly what the deeper term asserts. |
+| GO:0004974 leukotriene receptor activity | IEA GO_REF:0000120 | ACCEPT [superseded: MODIFY → GO:0001632, see Review bot fixes (PR 8534)] | True ligand-class statement; the row's evidence is electronic (ARBA plus InterPro signatures), so it is kept at this depth. |
+| GO:0004974 leukotriene receptor activity | TAS PMID:9177352 | MODIFY → GO:0001632 [superseded: ACCEPT, see Independent review fixes; superseded again: MODIFY → GO:0001632, see Review bot fixes (PR 8534)] | This row's own paper identifies the ligand as LTB4 and measures Kd 0.154 nM, which is exactly what the deeper term asserts. |
 | GO:0005886 plasma membrane (×7: IBA, IEA SubCell, TAS PMID:9177352, 4 Reactome TAS) | — | ACCEPT | A cell-surface receptor; surface expression confirmed by intact-cell ELISA (PMID:9207227) and by the crystal and cryo-EM structures. |
 | GO:0006936 muscle contraction | TAS PMID:8702478 | REMOVE | Rests on the refuted purinoceptor identity plus heart/skeletal-muscle mRNA; the paper itself only speculates, and BLT1 protein is leukocyte-restricted. Source defect to PINC. |
 | GO:0006954 inflammatory response | TAS PMID:9177352 | KEEP_AS_NON_CORE | True context (mouse knockout: eosinophil recruitment in peritonitis) but a broad organismal outcome, not what the receptor itself performs. |
@@ -233,7 +233,7 @@ with warnings that are expected rather than unresolved:
 - GO:0008528 (IBA) propagation_review: removed the UniProtKB:Q15722 (this gene) source entity,
   which is not in the row's WITH/FROM. All other source_entities on GO:0008528 and GO:0007218
   were checked against the GOA WITH/FROM column and are present.
-- Same-term consistency: GO:0004974 leukotriene receptor activity and GO:0007186 GPCR signaling
+- [Superseded for GO:0004974 by Review bot fixes (PR 8534); GO:0007186 unchanged.] Same-term consistency: GO:0004974 leukotriene receptor activity and GO:0007186 GPCR signaling
   pathway are now ACCEPT on both rows of each pair (the general terms are true). The specific
   claims PMID:9177352 supports sit elsewhere: GO:0001632 leukotriene B4 receptor activity is
   already on the gene (IBA, accepted, core), and GO:0007193 adenylate cyclase-inhibiting GPCR
@@ -247,3 +247,23 @@ with warnings that are expected rather than unresolved:
   quoted on the plasma membrane rows and the "could not be read" wording is removed. The
   summaries are generic Gq events that do not name the receptor. R-HSA-391941 is not cached and
   reactome.org is unreachable, so its title stays TODO and that row keeps the caveat.
+
+## Review bot fixes (PR 8534)
+
+- **record_section backfilled.** `ai-gene-review backfill-record-sections` added it to all six
+  UniProt quotes (one `CC:SIMILARITY`, five `CC:SUBCELLULAR LOCATION`); nothing unlocated or
+  ambiguous.
+- **GO:0004974 leukotriene receptor activity, both rows: MODIFY → GO:0001632 leukotriene B4
+  receptor activity.** The earlier wording ("establishes membership of the leukotriene receptor
+  family and nothing more precise") misread the row. The maintainer ruling keys on whether the
+  row's own evidence reaches the deeper term, and here it does: the IEA row's sources are
+  InterPro IPR003981 "Leukotriene B4 receptor" and IPR003983 "Leukotriene B4 type 1 receptor"
+  (family entries, checked in the InterPro API 2026-12-16; InterPro2GO maps both only to
+  GO:0004974) and rat Ltb4r1 Q9R0Q2, the BLT1 orthologue. All name LTB4 as the ligand. The TAS
+  row was moved to MODIFY too, so the two rows on GO:0004974 agree again: its own paper
+  (PMID:9177352) measures LTB4 binding and signalling, which is the case the ruling gives for
+  MODIFY, and leaving it ACCEPT beside a MODIFY electronic row would invert the evidence. This
+  replaces the "Independent review fixes" choice of ACCEPT on both rows. The GO_REF:0000120
+  reference note is updated to match.
+- **Reactome title:** R-HSA-391941 still has no `reactome/` cache entry and no other review gives
+  a title, so it stays TODO.
