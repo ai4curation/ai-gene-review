@@ -98,6 +98,6 @@ Three follow-up batches have brought ten of the twenty cases to validated
 full GO reviews. Comparing module members against the curated regulatory
 relationships remains open. The
 [bacterial regulon workstream](../projects/TRANSCRIPTION_FACTORS/bacterial-regulon-evidence.md)
-tracks these separately from the completed membership import.
+tracks that comparison.
 The [iModulonDB project](../projects/IMODULONS.md) describes dataset access,
 an E. coli PRECISE-1K example and proposed extensions.
