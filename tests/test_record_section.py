@@ -434,3 +434,16 @@ def test_backfilled_text_loads_with_the_reference_validators_yaml_loader(text):
     result = backfill_text(text)
     assert result.added == 1
     assert YAML(typ="safe").load(result.text) == yaml.safe_load(result.text)
+
+
+def test_backfill_module_imports_first_in_fresh_interpreter():
+    """Importing the tool before the validation package must not hit a circular import."""
+    import subprocess
+    import sys
+
+    result = subprocess.run(
+        [sys.executable, "-c", "import ai_gene_review.tools.backfill_record_sections"],
+        capture_output=True,
+        text=True,
+    )
+    assert result.returncode == 0, result.stderr

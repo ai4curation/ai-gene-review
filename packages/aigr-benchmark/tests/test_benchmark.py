@@ -18,6 +18,8 @@ from typer.testing import CliRunner
 from aigr_benchmark.build import (
     add_decoys,
     collapse_rows,
+    control_items,
+    control_target,
     goa_candidates,
     make_item,
     review_targets,
@@ -29,6 +31,7 @@ from aigr_benchmark.checks import (
     knowledge_category,
     near_duplicate,
     novelty,
+    opposite_polarity_current,
     prior_prediction,
     run_checks,
     SCHEMA,
@@ -38,7 +41,7 @@ from aigr_benchmark.cli import benchmark_app
 from aigr_benchmark.importers import peptalk as peptalk_importer
 from aigr_benchmark.importers import reviews as reviews_importer
 from aigr_benchmark.predictions import read_prediction_set, verdicts
-from aigr_benchmark.run import export, score
+from aigr_benchmark.run import export, score, score_markdown
 from aigr_benchmark.sources import (
     Annotation,
     InformationContent,
@@ -691,7 +694,7 @@ def test_date_filter_drops_targets_with_any_old_reference(
 ) -> None:
     from aigr_benchmark.build import date_filtered
 
-    (tmp_path / "pubmed-dates.json").write_text(
+    (tmp_path / "pubmed-earliest-dates.json").write_text(
         json.dumps(
             {
                 "10": "2026-01-01",
@@ -1157,3 +1160,139 @@ def test_filtered_build_raises_when_the_scan_skips_a_source(
     ]
     with pytest.raises(ValueError, match="fail them on the full measures"):
         build.build_goa({**SPEC, "decoys_per_item": 0, "target_filters": filters}, ctx, [], tmp_path, tmp_path)
+
+
+def test_positive_controls_come_from_baseline_experimental_rows(
+    ctx: Context, tmp_path: Path
+) -> None:
+    spec = {
+        **SPEC,
+        "positive_controls": [
+            {"protein": "UniProtKB:P4", "term": "GO:0106310", "paired_with": "UniProtKB:P5"},
+            {"protein": "UniProtKB:P1", "term": "GO:0004672"},
+        ],
+    }
+    paired = make_item(ctx, SPEC, "UniProtKB:P5", "G5", "", [], [], random.Random(1), tmp_path)
+    paired["split"] = "DEV"
+    items = [i for i in control_items(ctx, spec, [paired], tmp_path) if i is not paired]
+    by_protein = {i["protein"]: i for i in items}
+    target = by_protein["UniProtKB:P4"]["target_annotations"][0]
+    assert target["control"] is True
+    assert target["paired_with"] == "UniProtKB:P5"
+    assert target["source"] == "BASELINE_CONTROL"
+    assert (target["evidence_code"], target["reference"]) == ("IDA", "PMID:1")
+    # a control inherits the split of the item it is paired with
+    assert by_protein["UniProtKB:P4"]["split"] == "DEV"
+    # a control on a protein that already has an item is added to that item
+    existing = make_item(ctx, SPEC, "UniProtKB:P1", "G", "", [], [], random.Random(1), tmp_path)
+    merged = control_items(ctx, spec, [existing, paired], tmp_path)
+    p1 = next(i for i in merged if i["protein"] == "UniProtKB:P1")
+    assert [t["term"]["id"] for t in p1["target_annotations"]] == ["GO:0004672"]
+    assert len(merged) == 3
+
+
+def test_positive_control_descendant_row_and_duplicates(ctx: Context, tmp_path: Path) -> None:
+    # P2 is known at baseline only through an obsolete id merged into a descendant of GO:0004672
+    control = {"protein": "UniProtKB:P2", "term": "GO:0004672"}
+    spec = {**SPEC, "positive_controls": [control, dict(control)]}
+    items = control_items(ctx, spec, [], tmp_path)
+    assert len(items) == 1
+    assert [t["term"]["id"] for t in items[0]["target_annotations"]] == ["GO:0004672"]
+
+
+def test_positive_control_paired_with_must_resolve(ctx: Context, tmp_path: Path) -> None:
+    spec = {
+        **SPEC,
+        "positive_controls": [
+            {"protein": "UniProtKB:P4", "term": "GO:0106310", "paired_with": "UniProtKB:P9"}
+        ],
+    }
+    with pytest.raises(ValueError, match="paired_with UniProtKB:P9"):
+        control_items(ctx, spec, [], tmp_path)
+
+
+def test_positive_control_needs_baseline_experimental_evidence(
+    ctx: Context, tmp_path: Path
+) -> None:
+    spec = {**SPEC, "positive_controls": [{"protein": "UniProtKB:P3", "term": "GO:0004713"}]}
+    with pytest.raises(ValueError, match="no baseline experimental row"):
+        control_items(ctx, spec, [], tmp_path)
+
+
+def test_novelty_is_info_for_positive_controls(ctx: Context, tmp_path: Path) -> None:
+    benchmark = toy_benchmark(ctx, tmp_path)
+    spec = {**SPEC, "positive_controls": [{"protein": "UniProtKB:P4", "term": "GO:0106310"}]}
+    benchmark["spec"] = spec
+    controls = control_items(ctx, spec, [], tmp_path)
+    for item in controls:
+        item.update({"entry_name": "P4_HUMAN", "sequence": "MKVL", "sequence_version": 1})
+    knowledge.measure_items(ctx, spec, controls, literature=False, uniprot=False)
+    benchmark["items"] += controls
+    assert validate_schema(benchmark, "Benchmark") == []
+    report = run_checks(benchmark, ctx, tmp_path, uniprot=False)
+    statuses = {(r["check"], r.get("item_id"), r["status"]) for r in report["results"]}
+    assert ("novelty", "toy-P4", "INFO") in statuses
+    assert ("date_window", "toy-P4", "WARN") not in statuses
+    assert ("reference_recency", "toy-P4", "WARN") not in statuses
+    assert sum(s["failed"] for s in report["summary"]) == 0
+    # a hand-set control flag on a target that is new at baseline is a FAIL, not INFO
+    p1 = next(i for i in benchmark["items"] if i["protein"] == "UniProtKB:P1")
+    p1["target_annotations"][0]["control"] = True
+    report = run_checks(benchmark, ctx, tmp_path, uniprot=False)
+    statuses = {(r["check"], r.get("item_id"), r["status"]) for r in report["results"]}
+    assert ("novelty", "toy-P1", "FAIL") in statuses
+
+
+@pytest.mark.parametrize(
+    "protein,term,negated,status",
+    [
+        ("UniProtKB:P1", "GO:0004672", True, "WARN"),  # current IDA/IMP on a descendant
+        ("UniProtKB:P7", "GO:0004713", True, "INFO"),  # only an IEA positive
+        ("UniProtKB:P6", "GO:0004672", True, None),  # only the NOT row itself
+        ("UniProtKB:P1", "GO:0004672", False, None),  # positive targets are not checked
+    ],
+)
+def test_opposite_polarity_current(
+    ctx: Context, protein: str, term: str, negated: bool, status: str | None
+) -> None:
+    target = {"term": {"id": term}, "negated": negated}
+    found = opposite_polarity_current(ctx, protein, target, "x")
+    assert (found or {}).get("status") == status
+    if status == "WARN":
+        assert found is not None
+        assert all(" IDA " in e or " IMP " in e for e in found["evidence"])
+
+
+def test_control_prefers_direct_assay_over_author_statement(ctx: Context) -> None:
+    import dataclasses
+
+    rows = [
+        gaf("UniProtKB:P4", "GO:0106310", "TAS", "PMID:1"),
+        gaf("UniProtKB:P4", "GO:0106310", "IDA", "PMID:9"),
+    ]
+    stronger = dataclasses.replace(ctx, baseline={**ctx.baseline, "UniProtKB:P4": rows})
+    target = control_target(stronger, {"protein": "UniProtKB:P4", "term": "GO:0106310"})
+    assert (target["evidence_code"], target["reference"]) == ("IDA", "PMID:9")
+
+
+def test_score_markdown_reports_not_target_strata() -> None:
+    row = {
+        "stratum": "trap",
+        "stratum_value": "true",
+        "condition": "blind",
+        "predictor": "m",
+        "n": 2,
+        "n_yes": 1,
+        "n_no": 1,
+        "n_uncertain": 0,
+        "n_missing": 0,
+    }
+    report = {
+        "benchmark_id": "b",
+        "condition_scores": [],
+        "stratum_scores": [dict(row, role="NEGATED_TARGET")],
+    }
+    text = score_markdown(report)
+    assert "## NOT targets by prior-knowledge stratum" in text
+    assert "## Positive targets" not in text
+    assert "| trap | true | blind | m | 2 | 1 | 1 | 0 | 0 | 0.50 |" in text
