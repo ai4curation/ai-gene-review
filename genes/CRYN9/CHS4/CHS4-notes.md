@@ -41,3 +41,11 @@
   This connects CHS4 to the echinocandin stress response but does not by itself
   show that CHS4 protein relocalizes or has a distinct stress-specific
   molecular function.
+
+## Chs4 class and septum evidence (2026-12-16)
+
+Banks et al. grouped Chs4 and Chs5 in class V using the conserved catalytic domain. Their Figure 2A compares JEC21 sequences. The H99 measurements in Figure 8 concern wall chitin. [Banks et al., 2005](https://pmc.ncbi.nlm.nih.gov/articles/PMC1287864/)
+
+In the seven-class scheme, the *C. neoformans* row places Chs5 in column V and Chs4 in column VII. The family entries place H99 Chs4 (J9VF17, CNAG_00546) in PTHR22914:SF13 and both H99 Chs5 (J9VNT4) and *A. nidulans* CsmA (G5EB74) in SF45. [Lenardon et al., Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC2923753/#tbl1) · [PTHR22914 family entries](../../../interpro/panther/PTHR22914/PTHR22914-entries.csv)
+
+Takeshita et al. observed tagged CsmA at hyphal tips and forming septa in *A. nidulans*. This identifies the location of the SF45 donor. H99 Chs4 septal localization remains open. [Takeshita et al., 2005](https://pubmed.ncbi.nlm.nih.gov/15703213/)
