@@ -43,9 +43,13 @@ reaction from purified proteins and concluded that
 within the MRX complex"], with
 [PMID:25231868 "Sae2 is the key regulator of this process"]. The decisive control is the
 active-site mutant: in the Cejka lab's reconstituted ensemble,
+[PMID:29321177 "MRX–Sae2 that harbors the Mre11 (H125L/D126V) nuclease-dead mutant
+(Bressan et al. 1998) lacks DNA cleavage activity"], and the same holds for the
+protein-blocked substrates -
 [PMID:29321177 "MRX variants that harbor either the Mre11 (H125L/D126V) nuclease-dead
 mutant or a mutation (K40A, K40E, or K40R) in the Rad50 Walker A motif lack the ability to
-endonucleolytically cleave the nucleosomal substrate"]. The 2019 paper describes the system
+endonucleolytically cleave the nucleosomal substrate"] - while
+[PMID:29321177 "Neither Sae2 nor CtIP showed any nuclease activity alone"]. The 2019 paper describes the system
 as an ensemble in which Sae2 licenses both Mre11 activities, with
 [PMID:30819891 "Phosphorylated Sae2, along with stimulating the MRX endonuclease as shown
 previously, also overcomes this inhibition to promote the 3' -> 5' exonuclease of MRX"].
@@ -63,9 +67,24 @@ on SAE2 come from SGD, and one of them re-reads the 2007 paper itself (`IMP`,
 PMID:18042458). So the curators have moved the claim from catalysis to activation; the
 remaining `GO:0004520` row is Reactome's, keyed to the same 2007 paper.
 
+**What the Mre11 active-site control does and does not show** (added 2026-12-16, after PR
+review). Every substrate in PMID:29321177 is duplex - Ku-occluded 70/100 bp ends, a
+site-specific nucleosome, other internal protein blocks - whereas the 2007 claim was
+cleavage of *single-stranded* DNA. So the nuclease-dead-Mre11 ensemble result settles which
+subunit performs the endonucleolytic chemistry of the MRX-Sae2 resection reaction; it is not
+a test of an intrinsic Sae2 ssDNA activity and cannot refute one. The companion
+"Neither Sae2 nor CtIP showed any nuclease activity alone" control is also run on duplex
+substrates (Fig. 1A, Supplemental Fig. S1E). The review's `reason` fields are worded
+accordingly, and the unreplicated ssDNA measurement is left in `knowledge_gaps` rather than
+treated as refuted.
+
 **Verdict used in the review.** `GO:0004520` is `REMOVE`, with a `WRONG_TERM` source defect
 filed against Reactome (corrected value `GO:0170053`) and an `OUTDATED_STATEMENT` defect
-against UniProt's `DE`/EC fields. The honest residual uncertainty is recorded as a knowledge
+against UniProt's `DE`/EC fields. The removal is the wrong-subunit case - the term names an
+activity performed by a different subunit of the same ensemble, as with the thiolase MF
+removed from HADHA in `projects/ENZYME_SPECIFICITY.md` - rather than a promiscuity-tier call,
+whose `REMOVE` criteria are keyed to a paralog's noise-level activity and do not fit here.
+The honest residual uncertainty is recorded as a knowledge
 gap: no nuclease-dead *Sae2* separation-of-function allele exists, because the only
 candidate, G270D, is not separation-of-function -
 [file:yeast/SAE2/SAE2-uniprot.txt "G->D: Abolishes DNA-binding and endonuclease activity."].
@@ -136,9 +155,26 @@ mutants, which accumulate DSB ends."] and
 in the N-terminally mutated and the C-terminally mutated strains"]. UniProt records
 [file:yeast/SAE2/SAE2-uniprot.txt "Accumulates in foci at the precise time when MRE11 foci
 disassemble and RAD52 foci assemble"]. `GO:0035861` site of double-strand break is carried
-by 27 yeast gene products including MRE11, RAD52 and RAD9 (QuickGO by term id; 65371
-annotations across all taxa), so the comparator check is positive and SAE2's absence is a
-gap.
+by 27 *S. cerevisiae* S288C gene products including MRE11, RAD52 and RAD9, so the comparator
+check is positive and SAE2's absence is a gap.
+
+QuickGO counts re-run by term id on 2026-12-16, after the PR review queried the all-taxa
+figure (`/QuickGO/services/annotation/search?goId=GO:0035861&goUsage=exact`, reading
+`numberOfHits`):
+
+```
+goUsage=exact                                   -> 65371
+goUsage=exact, taxonId=559292                   -> 27      (S288C)
+goUsage=exact, taxonId=4932                     -> 36
+goUsage=exact, evidenceCode=ECO:0000501 (IEA)   -> 62889
+goUsage=exact, evidenceCode=ECO:0000352 (manual)->  2482
+goUsage=exact, evidenceCode=ECO:0000314 (IDA)   ->   282
+no goId, taxonId=559292 (filter control)        -> 136331
+```
+
+The 65371 figure reproduces and is not an unfiltered total - the filter control returns a
+different, larger number - but 96% of it is IEA, so the all-taxa count says little and the
+yeast set named above is what licenses the row.
 
 ## Rows that look wrong
 
@@ -213,6 +249,34 @@ and Sae2"] - an interaction requirement, which the two `GO:0005515` `IPI` rows (
   the compartment is plausible, but it is a pathway-model assertion with no sub-nuclear
   experiment behind it; `KEEP_AS_NON_CORE`, with the informative location added as the
   `GO:0035861` NEW row.
+
+## Curated UniProt roles deliberately not proposed as NEW rows
+
+Added 2026-12-16 after the PR review noted these were neither annotated nor declined. The
+curated `CC FUNCTION` block carries three further roles with `ECO:0000269` PubMed evidence
+that this review does **not** turn into `NEW` process rows:
+
+* [file:yeast/SAE2/SAE2-uniprot.txt "With TEL1, promotes microhomology-mediated end joining
+  (MMEJ) but inhibits non-homologous end joining (NHEJ), likely by regulating
+  MRE11-dependent ssDNA accumulation at DNA break"]. UniProt's own hedge names the mechanism:
+  the work Sae2 performs is licensing MRE11 resection, and the MMEJ/NHEJ split is what that
+  resection does to the downstream choice of pathway. Under the participation test in
+  `CLAUDE.md`, the entity performing MMEJ is the annealing and fill-in machinery
+  (Pol4/Rad1-Rad10/Lig4), not Sae2; `GO:0000729` already states Sae2's step. A
+  pathway-balance term would also need the sign to be evidence-backed in both directions on
+  Sae2 alone, which the `with TEL1` framing does not give.
+* [file:yeast/SAE2/SAE2-uniprot.txt "impairs the formation of palindromic structures in the
+  genome"]. This is the hairpin-opening activity of the MRX-Sae2 ensemble read out as a
+  genome-stability phenotype. It is the same `GO:0000729` step applied to a hairpin end, and
+  the genome-level outcome is a consequence, not separate Sae2 work.
+* [file:yeast/SAE2/SAE2-uniprot.txt "Involved in homing efficiency of VMA1 intein VDE and in
+  repair of transposon excision sites"]. Both are assays in which a defined break is made by
+  another enzyme (VDE endonuclease, transposase) and then resected; `sae2` mutants fail at
+  the resection step. Necessity for the assay outcome, again supplied by `GO:0000729`.
+
+None of the three is doubted; they are all consequences of the one resection step the review
+does annotate, which is why no additional term is proposed. Recorded here so the decision is
+explicit rather than silent.
 
 ## Open questions
 
