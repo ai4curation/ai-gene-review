@@ -47,8 +47,8 @@ are separable: direct phosphorylation of Relish on S528/S529, which is needed fo
 polymerase II recruitment, and a **non-catalytic** contribution to Dredd-dependent
 cleavage [PMID:19497884 "whereas IKK functions noncatalytically to support
 Dredd-mediated cleavage of Relish"]. Independent reviews of the pathway describe Kenny
-in exactly these terms [PMID:22427641 "the IKK complex consisting of the catalytic
-subunit IKKbeta, encoded by ird5, and the regulatory subunit IKKgamma, encoded by Kenny
+in exactly these terms [PMID:22427641 "the IΚΚ complex consisting of the catalytic
+subunit IKΚβ, encoded by ird5, and the regulatory subunit IKΚγ, encoded by Kenny
 (key)"], and place the complex downstream of Imd ubiquitination
 [PMID:19046341 "IMD is thought to initiate assembly of a complex containing the IKKbeta
 homologue IRD5 and the IKKgamma homologue Kenny, encoded by the key gene"].
