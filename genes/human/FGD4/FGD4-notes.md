@@ -28,7 +28,7 @@ The cDNA studies provide sequence provenance rather than functional assays. The 
 
 No new annotation or publication quotation is proposed. Evidence locators and explicit uncertainty follow the [ClinGen project instructions](../../../projects/CLINGEN_MENDELIAN.md#curation-instructions).
 
-The current ontology explicitly includes an exchange-defined process, GO:0090630 activation of GTPase activity, as a strict descendant of GO:0043087. It describes activation by replacing GDP with GTP, so the existing row 19 is refined to that term without asserting GAP activity or faster GTP hydrolysis. The core uses GO:0032489 regulation of Cdc42 protein signal transduction, a strict descendant of the broader GO:0051056 already retained in the imported rows. Actual target CDC42 catalyst membership supports this specificity. No new annotation is added, and no historical term-merge claim is inferred from IDs absent from the API response. See [ontology evidence](FGD4-ontology-evidence.yaml).
+The current ontology explicitly includes an exchange-defined process, GO:0090630 activation of GTPase activity, as a strict descendant of GO:0043087. It describes activation by replacing GDP with GTP, so the existing row 19 is refined to that term without asserting GAP activity or faster GTP hydrolysis. The earlier core used GO:0032489 regulation of Cdc42 protein signal transduction, a strict descendant of the broader GO:0051056 already retained in the imported rows, but the small-GTPase BP rollout removes that family-level bucket rather than keeping it in `core_functions`. Actual target CDC42 catalyst membership supports the CDC42 specificity. No new annotation is added, and no historical term-merge claim is inferred from IDs absent from the API response. See [ontology evidence](FGD4-ontology-evidence.yaml).
 
 ## 2026-10-27: PR review follow-up
 
@@ -48,3 +48,11 @@ Computed status remains DRAFT with two advisory action differences. The cytoplas
   propagation review now reads PROPAGATION_BAD with WRONG_ORTHOLOG_OR_PARALOG and COMPARTMENT_OR_COMPLEX_MISMATCH.
 - The UniProt DR GO line still carries the 2005 Golgi ISS while the CC line has dropped it: a stale UniProt
   GO assertion worth reporting upstream.
+
+## 2026-12-13 small-GTPase BP rollout
+
+The core function is deliberately MF-only in the small-GTPase BP rollout batch. The existing actin-cytoskeleton
+and filopodium rows remain non-core because their strongest target-specific support comes from rat frabin
+overexpression and target-ortholog protrusion assays rather than direct human FGD4 evidence for a core
+filopodium-assembly process. The deleted family-level GO:0032489 core `directly_involved_in` term is therefore
+not replaced with GO:0046847 in this batch.

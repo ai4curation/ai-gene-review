@@ -437,7 +437,7 @@ def item_literature(
     dated = [dates[p] for p in pmids if p in dates]
     baseline = str(spec["baseline_release"])
     out: dict[str, Any] = {
-        "source": "NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed sortpubdate",
+        "source": "NCBI gene2pubmed (E-utilities elink gene_pubmed), PubMed earlier of sortpubdate and epubdate",
         "gene_ids": genes,
         "n_papers": len(pmids),
         "n_papers_before_baseline": sum(d <= baseline for d in dated),
