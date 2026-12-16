@@ -10,7 +10,7 @@ Mouse nuclear localization required cotransfection with Bex in HEK293 cells (PMI
 
 The InterPro entries IPR009103 and IPR036727 both describe OMP as a modulator of the olfactory signal transduction cascade. The odor-evoked electrical response measured in the knockout supports signaling. Neither that measurement nor the InterPro mapping specifies the receptor class. GPCR reconstitution (PMID:32703433) supports the specific GO:0007186 proposal, so both generic signal-transduction rows receive TOO_GENERAL.
 
-All six PANTHER IBD placements were read against the tree and experimental seeds. The two teleost OMP paralogs have different expression patterns, including retinal OMP2 expression (PMID:26555542). The root placements for nuclear localization, axonal localization and neurogenesis remain unresolved across both fish branches.
+All six PANTHER IBD placements were read against the tree and experimental seeds. The two teleost OMP paralogs have different expression patterns, including retinal OMP2 expression (PMID:26555542). The root placements for nuclear and axonal localization remain unresolved. The neurogenesis IBD at PTN002692382 lacks a seed experiment establishing that function.
 
 The configured Perplexity research provider was unavailable. Literature research used PubMed, full-text primary studies and the mouse and rat QuickGO donor records.
 
