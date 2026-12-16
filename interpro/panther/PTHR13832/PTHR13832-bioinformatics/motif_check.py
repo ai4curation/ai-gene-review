@@ -34,6 +34,7 @@ STRUCTURE = "P35813"  # human PP2Calpha (PPM1A), family PTHR47992
 CLADES = {"TAB1 clade": "PTN007625279", "PPM1L clade": "PTN000353615"}
 TAB1_BONY_VERTEBRATES = "PTN002675954"
 MOTIF = "DGHGG"  # in the reference sequence; its His is the third residue
+CONTROLS = ("O15355", "P49593", "Q15750")  # PPM1G, PPM1F (positive), TAB1 (negative)
 PROTEINS_API = "https://www.ebi.ac.uk/proteins/api/proteins/"
 
 
@@ -129,6 +130,13 @@ def main() -> None:  # noqa: PLR0915 - one linear report
         emb = embedding(an)
         pos = emb[col][0] if emb and res != "-" else 0
         return f"{res}{pos}" if pos else res
+
+    print("\nControl proteins of the residue site, read at the same columns:")
+    print("accession\t" + "\t".join(labels[p] for p in positions))
+    for acc in CONTROLS:
+        an = an_of_acc.get(acc)
+        cells = "\t".join(residue(an, columns[p]) if an else "not in family" for p in positions)
+        print(f"{acc}\t{cells}")
 
     for name, ptn in CLADES.items():
         leaves = tree.leaves_below(an_of_ptn[ptn])

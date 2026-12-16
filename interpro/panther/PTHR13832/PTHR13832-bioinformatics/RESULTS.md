@@ -36,6 +36,12 @@ the PP2C catalytic domain binds two manganese ions but does not list the ligands
   amphioxus, sea urchin, insects, Daphnia, sea anemone, Trichoplax) are mixed: Asp at
   the DGHGG position in 6 of 8, His in 5 of 8, both in 4 of 8.
 
+- The controls of the review's `residue_sites` entry are read at the same columns.
+  PPM1G (O15355) has D60, G61, H62, D441 and D496, and PPM1F (P49593) has D198, G199,
+  H200, D360 and D404, so the positions stated for the two positive controls are the
+  aligned residues, not only residues of the right identity. TAB1 (Q15750), the
+  negative control, has N69, G70, Y71, E290 and nothing aligned to the D342 ligand.
+
 ## Reading
 
 Human TAB1 has no detectable phosphatase activity and lacks several residues needed
