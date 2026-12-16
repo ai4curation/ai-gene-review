@@ -9,3 +9,5 @@ The ATP-citrate lyase studies measured substrate phosphorylation, enzyme activit
 The NHLBI Urinary Exosome Protein Database lists “phosphohistidine phosphatase 1 | PHPT1 | 2 | NP_054891” in the human urinary exosome inventory. The row identifies the Gonzales dataset (reference 2, PMID:19056867). This provides evidence of detection in a urinary vesicle preparation. [Study data table](https://esbl.nhlbi.nih.gov/UrinaryExosomes/)
 
 The configured Perplexity provider was unavailable. The literature assessment above uses primary studies directly.
+
+The full paper on actin binding (PMID:27924678) reports a high-speed F-actin cosedimentation assay in addition to imaging and knockdown. Direct filament binding supports retaining this molecular function; coupling to dephosphorylation remains an open question.
