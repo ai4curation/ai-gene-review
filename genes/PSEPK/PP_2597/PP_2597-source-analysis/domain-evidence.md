@@ -30,4 +30,4 @@ The conserved architecture supports a generic, explicitly inferred DNA-binding t
 
 ## Reproduction
 
-Run `python genes/PSEPK/PP_2597/PP_2597-source-analysis/inspect_interpro.py` from any directory. It checks the live sequence against the retained local record and prints the compact match table. It does not overwrite this retained report or save full API payloads. Live database changes can change the result; this document records the retrieval above.
+Run `python genes/PSEPK/PP_2597/PP_2597-source-analysis/inspect_interpro.py` from any directory. It checks the live sequence against the retained local record and prints the compact match table and the live IPR050109 family description used above. It does not overwrite this retained report or save full API payloads. Live database changes can change the result; this document records the retrieval above.

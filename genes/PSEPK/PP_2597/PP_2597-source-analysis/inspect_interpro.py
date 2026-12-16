@@ -1,6 +1,7 @@
 """Print compact current InterPro domain evidence; do not overwrite retained sources."""
 import datetime
 import hashlib
+from html.parser import HTMLParser
 import json
 from pathlib import Path
 from urllib.request import urlopen
@@ -10,6 +11,15 @@ BASE = 'https://www.ebi.ac.uk/interpro/api/'
 def read(path):
     with urlopen(BASE + path, timeout=60) as response:
         return json.load(response)
+
+
+class DescriptionText(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.parts = []
+
+    def handle_data(self, data):
+        self.parts.append(data)
 
 
 def main():
@@ -34,6 +44,12 @@ def main():
         assert len(protein_matches) == 1
         spans = [f"{f['start']}–{f['end']}" for loc in protein_matches[0]['entry_protein_locations'] for f in loc['fragments']]
         print('|', meta['accession'], '|', meta['type'], '|', ', '.join(spans), '|', ', '.join(meta['member_databases']), '|')
+    family = read('entry/interpro/IPR050109/')['metadata']
+    assert family['accession'] == 'IPR050109'
+    parser = DescriptionText()
+    for paragraph in family['description']:
+        parser.feed(paragraph['text'])
+    print('\nIPR050109 family description:\n', ' '.join(' '.join(parser.parts).split()))
     print('\nSources:')
     for path in ['protein/uniprot/Q88JQ2/', 'entry/interpro/protein/uniprot/Q88JQ2/', 'entry/interpro/IPR050109/']:
         print('- ' + BASE + path)

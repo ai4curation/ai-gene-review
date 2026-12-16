@@ -2,7 +2,7 @@
 
 ## Family inference and the older census
 
-The current Q88JQ2 record has IPR050109 (HTH-type TetR-like transcriptional-regulator family), IPR015893 (TetR-like C-terminal domain), IPR036271 (C-terminal superfamily) and IPR009057 (homeodomain-like fold). It lacks a TetR_N Pfam hit and a PROSITE DNA-binding feature, so the inference is less specific than for PP_4754. Nonetheless, the whole-family and C-terminal signatures supply support beyond the ProtNLM-generated name. PANTHER's broad family label containing RutR does not identify this protein as a pyrimidine regulator. Two generic computational proposals are made: GO:0003700 and GO:0006355. No target, sign or ligand is proposed.
+The IPR009057/SSF46689 fold at residues 10–71 provides the DNA-binding part of the PP_2597 prediction. The partial IPR050109 family match and C-terminal IPR036271 match at 85–201 support a TetR-like regulator architecture. Structural work on TetR locates operator recognition in its N-terminal helix-turn-helix. PP_2597 has only a broad match there. GO:0003700 infers sequence-selective promoter binding at family level, while the available evidence cannot identify an operator or support an independent binding row. GO:0006355 captures the corresponding regulatory process. [Orth et al., TetR–operator structure](https://www.nature.com/articles/nsb0300_215)
 
 The retained census metadata recorded only broad-fold signatures and even older membrane/transmembrane keywords. The freshly fetched record does not carry those keywords or a TM feature. This review uses its current domain classification; the immutable census source snapshot is not silently rewritten. No localization annotation is inferred from either set of keywords.
 
@@ -29,3 +29,5 @@ Direct target promoters, regulatory sign and physiological effector remain unres
 ## InterPro inspection follow-up
 
 The sequence-checked [domain report](PP_2597-source-analysis/domain-evidence.md) records actual match spans, including a partial IPR050109 family match. The broad family includes SlmA as a non-transcriptional DNA-associated protein; this exception is why the generic TF assignment remains explicitly computational. The supporting analysis does not count the database GO mapping as independent evidence.
+
+The physiological effector, direct target promoters and direction of regulation for PP_2597 remain unresolved.

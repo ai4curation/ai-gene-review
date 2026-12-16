@@ -22,10 +22,10 @@ Falcon authentication failed, the fallback provider reported exhausted quota, an
 
 ## Validation
 
-All three scoped gene-validation commands pass; all 26 quotations verify with no missing or unchecked sources; all four scaffolded history records validate. The final read-only biological review found no blocking issue. Original GOA row payloads and downloaded gene sources are preserved, and the shared runtime and lockfile are unchanged.
+The original three gene validations and 26 quote checks passed. Seven history records preceded the December 16 review round, which adds one per gene and one for this batch. The final read-only biological review found no blocking issue. Original GOA row payloads and downloaded gene sources are preserved, and the shared runtime and lockfile are unchanged.
 
 The required aggregate command passed schema checks on the 1,029 available PSEPK reviews and reported no blocking term errors (one advisory label issue). It was stopped during reference validation because sparse-hidden tracked publications were being re-fetched. Generated differences were preserved in a recovery patch and the original publication/cache bytes restored; none are included in this PR. This is not a full-corpus pass. The earlier full-corpus run for batch 3 also encountered the retained runtime’s signed_excerpts_dir reference-validator error. GitHub CI must independently validate the branch. Generic computational inferences remain biological judgments, not experimentally certified functions.
 
 ## Worktree and storage
 
-The batch branches independently from main at 29ce55ad06231161e88b3450f23aaebe01301922. The checkout is Orca-managed and has one writer. After sparse checkout reduction, measured campaign allocation was 22.15 GB (21,635,404 KiB), counting the shared Git store once, across the coordinator and two active batch checkouts. Three unfinished writing/PR workstreams were present; the read-only reviewer has delivered. This is allocated file storage, not a claim about APFS physical free-space recovery.
+The batch branches independently from main at 70617af949753360f5b2a400a419f1601796118c. The checkout is Orca-managed and has one writer. After sparse checkout reduction, measured campaign allocation was 22.15 GB (21,635,404 KiB), counting the shared Git store once, across the coordinator and two active batch checkouts. Three unfinished writing/PR workstreams were present; the read-only reviewer has delivered. This is allocated file storage, not a claim about APFS physical free-space recovery.

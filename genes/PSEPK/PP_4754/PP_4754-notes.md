@@ -27,3 +27,5 @@ Manual searches used the exact locus with and without its underscore, the UniPro
 ## Remaining questions
 
 Direct target promoters, regulatory sign and physiological effector remain unresolved in the evidence inspected. A clean deletion/complementation series with transcriptomics, native-level occupancy measurements, promoter mutation and purified-protein binding can distinguish direct regulation from indirect expression effects. Ligand screening should follow a validated target assay. Do not assign antibiotic resistance, nutrient catabolism or a named pathway from a family label or genomic adjacency.
+
+The physiological effector, direct target promoters and direction of regulation for PP_4754 remain unresolved.
