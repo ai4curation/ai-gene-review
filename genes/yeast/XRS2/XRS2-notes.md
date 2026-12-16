@@ -39,14 +39,30 @@ annotation set rests on:
   that lose it behave like `xrs2Δ`.
 - **Tel1-binding, extreme C-terminus.** "These results indicate that Xrs2 contains two
   functional domains, Mre11- and Tel1-binding domains" and "The second class, lacking a
-  C-terminal end, showed defects only in telomere control" [PMID:15716496]. SGD's own
-  description puts it the same way: "FHA domain is required for activation of Tel1p"
-  [file:yeast/XRS2/XRS2-deep-research-sgd.md] — though note that SGD attributes Tel1
-  activation to the FHA domain, while PMID:15716496 maps the Tel1-association domain to
-  the C-terminal end (recorded as a `source_defects` query on the SGD text).
+  C-terminal end, showed defects only in telomere control" [PMID:15716496]; the full text
+  attributes the residue-level mapping to an earlier study — "It has already been reported
+  that Tel1 associates with the C-terminal (693–854 aa) region of Xrs2 and is recruited at
+  the DSB site through this region of the Xrs2 protein" [PMID:15716496].
 - **Lif1-binding, FHA domain.** "ablating Lif1 interaction by mutation of conserved
   residues within the Xrs2 FHA domain (xrs2-SH mutant) reduced NHEJ by 10-fold"
   [PMID:27746018].
+
+SGD's description attributes Tel1 activation to the FHA domain instead — "FHA domain is
+required for activation of Tel1p" [file:yeast/XRS2/XRS2-deep-research-sgd.md] — which reads
+at first sight as a conflict with the C-terminal mapping above, and an earlier draft of
+these notes claimed the discrepancy had been recorded as a `source_defects` query on the
+SGD text. It had not been, and on checking it should not be: the two statements are about
+different steps. Iwasaki et al. show that "the Xrs2 FHA domain of budding yeast is required
+both to suppress the imprecise repair of DSBs and to promote the robust activation of Tel1
+in the DNA damage response pathway", and that "The role of the Xrs2 FHA domain in Tel1
+activation was independent of the Tel1-binding activity of the Xrs2 C terminus, which
+mediates Tel1 recruitment to DSB ends" [PMID:26990569]. What the FHA domain supplies is
+sustained rather than initial signalling — "The FHA domain function of Xrs2 is not required
+for initial activation of Tel1 but is required for robust activation as well as its
+maintenance" [PMID:26990569]; in an `xrs2-SH` FHA point mutant Tel1 still assembles at the
+break at wild-type levels. SGD is therefore right and terse, not wrong: no source defect is
+recorded, the description is adjudicated as `VERIFIED` in `references[].reference_review`,
+and core function 1 now carries both steps (C terminus recruits, FHA sustains).
 
 ## The key experiment for reading this gene's annotations
 
@@ -153,20 +169,31 @@ make sure the query shape can return hits.
   review records.
 - **`GO:0097552` mitochondrial DSB repair via HR** — `KEEP_AS_NON_CORE`, as in both.
 
-## `GO:0030435` sporulation: kept, but non-core
+## `GO:0030435` sporulation: over-annotated
 
 PMID:15548595 did score spore formation and viability ("Therefore, a region necessary for
 both spore formation and meiotic viability is located between the N terminus and the
 32-amino acid region"), so the row is not unsupported. But spore failure is the readout of
 the meiotic recombination defect, and Xrs2 does none of the work of spore morphogenesis.
-The comparator check is genuinely mixed rather than a clean absence: of 226 yeast
-annotations to `GO:0030435` (QuickGO, 2026-12-06, 166 distinct symbols), the set is
-dominated by spore-wall and morphogenesis genes (CDA1, CDA2, DIT1, DIT2, ADY3, ADY4,
-CHS3), and SPO11, RAD50, RAD51, DMC1 and SAE2 are all absent — but MRE11 does carry it,
-twice, by IMP (PMID:7625279, PMID:17396017; these rows are in QuickGO but not in our
-cached `MRE11-goa.tsv`, so the merged MRE11 review never saw them). With a same-role
-comparator carrying the term I am not willing to call it an over-annotation, so it is
-`KEEP_AS_NON_CORE` and the participation question is raised for the experts.
+
+The comparator check is a clean absence. Of 226 yeast annotations to `GO:0030435`
+(QuickGO, 2026-12-06, 166 distinct symbols, so the query returns positives freely), the set
+is dominated by spore-wall and morphogenesis genes (CDA1, CDA2, DIT1, DIT2, ADY3, ADY4,
+CHS3), and SPO11, RAD50, RAD51, DMC1 and SAE2 are all absent. **MRE11 does not carry
+`GO:0030435`**, contrary to what an earlier draft of these notes said: the descendant-
+inclusive QuickGO query that reported it was matching `GO:0030437 ascospore formation`,
+which MRE11 carries twice by IMP from PMID:7625279 and PMID:17396017. Those two rows are in
+the cached `genes/yeast/MRE11/MRE11-goa.tsv` (lines 84 and 92), the merged MRE11 review did
+see them, and it marked **both** `MARK_AS_OVER_ANNOTATED` on the same argument used here —
+the spore defect is downstream of failed meiotic DSB formation and processing, and Mre11
+does no part of the work of building the spore.
+
+So the one near neighbour invoked in support of keeping the row is a row this corpus has
+already rejected, and nothing in the same role carries the term at all. The row is
+`MARK_AS_OVER_ANNOTATED`, consistent with MRE11; it is not `REMOVE`, because the mutant
+really does fail to sporulate. The participation question is still raised for the experts,
+reframed to ask whether the XRS2 `GO:0030435` and MRE11 `GO:0030437` rows should be retired
+together.
 
 ## The mis-keyed IntAct reference
 
@@ -182,6 +209,9 @@ the protein-binding policy rather than on the reference problem.
 
 ## Row tally
 
-44 GOA rows. 17 `ACCEPT`, 13 `REMOVE` (all bare `GO:0005515`), 10 `KEEP_AS_NON_CORE`,
-4 `MARK_AS_OVER_ANNOTATED`. No `TOO_GENERAL`, no `NEW` rows, no `UNDECIDED`. All 103 quotes
+44 GOA rows. 17 `ACCEPT`, 13 `REMOVE` (all bare `GO:0005515`), 9 `KEEP_AS_NON_CORE`,
+5 `MARK_AS_OVER_ANNOTATED`. No `TOO_GENERAL`, no `NEW` rows, no `UNDECIDED`. All quotes
 verify and `just validate yeast XRS2` passes.
+
+(First pass: 10 `KEEP_AS_NON_CORE` and 4 `MARK_AS_OVER_ANNOTATED`; the `GO:0030435` row
+moved after the comparator claim was corrected — see the sporulation section above.)
