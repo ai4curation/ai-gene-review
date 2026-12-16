@@ -37,13 +37,16 @@ Pairwise global alignment (BLOSUM62, gap open -10, extend -0.5) to Arabidopsis L
 | D54 | D132 | D53 | D71 | D73 |
 | Y59 | Y137 | Y58 | Y76 | Y78 |
 | K87 | K163 | K86 | K102 | K102 |
-| H124 | H206 | H124 | H143 | H143 |
+| H124 | H206 (superseded; see below) | H124 | H143 | H143 |
 
-- mec-14 retains all four AKR catalytic tetrad residues (D132, Y137, K163, H206), so it is not predicted to be a pseudoenzyme.
+- mec-14 retains three of the four AKR catalytic tetrad residues (D132, Y137, K163), so it is not predicted to be a pseudoenzyme; the fourth position is Gln204, not His206.
+- **Correction to the fourth-position assignment.** The H124 -> H206 row above comes from this pairwise sequence alignment and is superseded. MEC-14 carries a 2-residue insertion in the beta5 loop, which makes sequence alignment route the catalytic-histidine column to His206; direct structural superposition of the MEC-14 AlphaFold model onto that of L-galactose dehydrogenase (228 CA pairs, 1.01 A RMSD) instead places **Gln204** at the L-GalDH His124 site (CA-CA 1.04 A, side-chain tip 0.93 A, pLDDT 91), with His206 5.76 A away at pLDDT 70. Across 19 nematode orthologs Gln204 is 94.7% conserved and no ortholog restores a histidine, so the glutamine is a fixed family feature rather than a C. elegans-specific loss. The superposition does not depend on the sequence alignment, which is why it settles the register. Source: the OpenScientist run `kgap-mec14-akr-site-and-cofactor` (see `../mec-14-hypotheses/kgap-mec14-akr-site-and-cofactor/openscientist.md`); both Gln204 and His206 were confirmed in the local Q20127 record, and the structural measurements were not recomputed here.
+- **What this does and does not change.** The three-residue Asp132-Lys163-Tyr137 proton relay is still assembled with near-crystal geometry, so mec-14 is still not a pseudoenzyme. But the Tyr137-to-fourth-residue hydrogen bond that tunes the catalytic tyrosine in conventional AKRs is absent, and a glutamine amide cannot do the general acid-base chemistry of an imidazole. This is the arrangement seen in human Kv-channel beta subunit 2, where Asn158 replaces the histidine and the protein is a very slow NADPH oxidoreductase rather than a conventional AKR. Generic oxidoreductase activity therefore remains supported; a substrate-specific aldo-keto reductase activity does not.
 - Identity of mec-14: 40.3% to LGALDH (310 aligned), 34.6% to ARA2, 43.5% to CG18547, 40.4% to CG12224.
 - mec-14 (453 aa) has an N-terminal extension of about 75 residues absent from LGALDH (319 aa), including the MobiDB-lite disordered region 28-55, and a C-terminal extension of about 40 residues. Their function is unknown.
 
 ## Limitations
 
-- Retention of the catalytic tetrad indicates likely catalytic competence but says nothing about substrate. In PTHR42686:SF1 the characterised members act on different substrates (L-galactose in plants, D-arabinose in yeast, D-threo-aldoses and pyridoxal in bacteria), so the substrate of mec-14 cannot be inferred from family membership.
+- Retention of the three-residue proton relay indicates likely catalytic competence but says nothing about substrate. In PTHR42686:SF1 the characterised members act on different substrates (L-galactose in plants, D-arabinose in yeast, D-threo-aldoses and pyridoxal in bacteria), so the substrate of mec-14 cannot be inferred from family membership.
+- The fourth-position correction above rests on AlphaFold models, not experimental structures; the Gln204 side-chain placement in particular is a predicted rotamer. The register assignment is the robust part, since it comes from backbone superposition.
 - No enzyme assay of MEC-14 has been published.

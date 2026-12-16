@@ -19,7 +19,7 @@ uv tool install 'linkml-checklist-validator>=0.1.0,<0.2'   # PyPI release; provi
 ## Steps
 
 1. Finish the review first: `just validate <org> <GENE>` passes and the
-   history record exists (`just new-history ... --agent-tool <tool> --model <model-id>`).
+   history record exists (`just new-history ... --agent-tool <tool> --model <model-id> --reasoning-effort <effort>`).
    Checklist keys follow the review's annotations, including WITH/FROM, so if you
    edit or refetch the review afterwards, regenerate or re-check.
 2. Write the skeleton under `rubrics/checklists/`, named by the history record's session id

@@ -336,6 +336,21 @@ gocam-index *args="":
 export-annotation-review-sheet *args="":
     uv run ai-gene-review export-annotation-review-sheet {{args}}
 
+# Check GO's live annotation-review template (Google Sheet) against the exporter's
+# column order and dropdowns; needs gog signed in. Exits 1 on drift.
+check-annotation-review-template:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    tmp=$(mktemp -d)
+    trap 'rm -rf "$tmp"' EXIT
+    gog sheets export 1z496xuif_6RrooHLW4kKl0ob-GiZ_JPc0qd7Vv19RyE --format xlsx --out "$tmp/template.xlsx" >/dev/null
+    uv run ai-gene-review check-annotation-review-template "$tmp/template.xlsx"
+
+# Upload an exported .xlsx sheet to a Google Drive folder as a native Google Sheet
+# (keeps the dropdowns); needs gog signed in. The sheet stays private to your account.
+upload-annotation-review-sheet file folder name="":
+    gog drive upload "{{file}}" --parent "{{folder}}" --convert {{ if name != "" { "--name '" + name + "'" } else { "" } }}
+
 # Collect structured source-database defects (review.source_defects and GO-CAM
 # activity_reviews[].source_defects) into reports/source-defects.tsv plus one
 # Markdown report per upstream resource in reports/source-defects/. See docs/source_defects.md.
@@ -3224,6 +3239,38 @@ validate-history-all:
 [positional-arguments]
 backfill-history *ARGS:
     uv run python scripts/backfill_history_from_prs.py "$@"
+
+# Reasoning-effort backfill (see docs/history.md). Index agent session logs into
+# compact JSONL under .cache/history-effort/ (read-only on the logs), then match
+# history records to the sessions that wrote them.
+history_effort_dir := ".cache/history-effort"
+
+# Index this machine's Codex rollouts and Claude Code transcripts.
+[group('QC')]
+history-effort-index-local label="mac":
+    mkdir -p {{history_effort_dir}}
+    uv run ai-gene-review history-effort index codex ~/.codex/sessions --host {{label}} -o {{history_effort_dir}}/{{label}}-codex.jsonl
+    uv run ai-gene-review history-effort index claude-code ~/.claude/projects --host {{label}} -o {{history_effort_dir}}/{{label}}-claude.jsonl
+
+# Index a remote host's logs by streaming the stdlib-only indexer over ssh
+# (nothing is installed or written on the host).
+# Example: just history-effort-index-remote cmungall@test-rosalind-compute.berkeleybop.io rosalind
+[group('QC')]
+history-effort-index-remote host label:
+    mkdir -p {{history_effort_dir}}
+    # Write to a .part file and rename only on success, so a dropped ssh run
+    # cannot leave a short index behind under the final name.
+    ssh -o BatchMode=yes {{host}} 'nice python3 - codex ~/.codex/sessions {{label}}' < src/ai_gene_review/history_effort/session_index.py > {{history_effort_dir}}/{{label}}-codex.jsonl.part
+    mv {{history_effort_dir}}/{{label}}-codex.jsonl.part {{history_effort_dir}}/{{label}}-codex.jsonl
+    ssh -o BatchMode=yes {{host}} 'nice python3 - claude-code ~/.claude/projects {{label}}' < src/ai_gene_review/history_effort/session_index.py > {{history_effort_dir}}/{{label}}-claude.jsonl.part
+    mv {{history_effort_dir}}/{{label}}-claude.jsonl.part {{history_effort_dir}}/{{label}}-claude.jsonl
+
+# Match records to sessions; add --apply to write, --month YYYY-MM to batch.
+# Example: just history-effort-backfill --month 2026-09 --apply
+[group('QC')]
+[positional-arguments]
+history-effort-backfill *ARGS:
+    set -- $(printf -- '--index %s ' {{history_effort_dir}}/*.jsonl) "$@"; [ -e "$2" ] || { echo "no session index in {{history_effort_dir}}; run just history-effort-index-local first" >&2; exit 1; }; uv run ai-gene-review history-effort backfill "$@"
 
 # ============== PANTHER Family Reviews ==============
 
