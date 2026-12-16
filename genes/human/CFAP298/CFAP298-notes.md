@@ -23,3 +23,11 @@ QuickGO lists rat Cfap298 (Q5U3Z0) in the cytosol by IDA from PMID:24094744. The
 PANTHER release 19.0 has 67 leaves and 130 persistent nodes in PTHR13238. SF0 contains 63 leaves; SF7 and SF8 each contain two. The reviewed entry list includes seven SF0 proteins, with one human member and two Xenopus laevis homeologs. An intersection of the 130 persistent node IDs with the 2026-08-28 IBD.gaf yielded zero node assertions. The 13 human GOA rows include zero IBAs. There is consequently no family PAINT node assessment to make. The GO-CAM production index has no direct P57076 activity.
 
 The primary papers, supplementary table, curated record and imaging data were reviewed manually. Falcon and its fallback were unavailable.
+
+## Evidence checked in re-review
+
+Figure 3C compares rescue of Kupffer’s vesicle cilia by wild-type and variant human C21orf59. Figure 5A images rat tracheal epithelium and resolves perinuclear puncta. This verifies the rat donor paper while leaving its soluble cytosolic fraction unresolved. The independent human HPA observation supplies the cytosol evidence. [Austin-Tse et al., Figures 3 and 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC3791264/)
+
+Figures 4 and 5 show that Zmynd10 loss lowers C21ORF59 protein in mouse airway cells and testis. The isolated MYND domain fails to recover C21ORF59 in the tracheal-cell pulldown. [Cho et al.](https://doi.org/10.1371/journal.pgen.1007316)
+
+Human HPA imaging supports a basal-body location. The frog-based UniProt location and ciliary-base enrichment reported for Kur provide corroboration. The human assembly site itself is established at lower resolution. QuickGO lists GO:0070286 and GO:0060271 among the is_a/part_of ancestors of both arm assembly terms. [HPA](https://www.proteinatlas.org/ENSG00000159079-CFAP298/subcellular) · [Jaffe et al.](https://pubmed.ncbi.nlm.nih.gov/26904945/) · [QuickGO](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0036158,GO:0036159/ancestors?relations=is_a,part_of)
