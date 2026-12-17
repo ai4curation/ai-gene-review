@@ -12,7 +12,20 @@ Yoshida and colleagues investigated Nrf1/NFE2L1 in the context of impaired NGLY1
 
 ## What the inherited process term means
 
-The GO:0006491 IBD at PTN004410260 cites two Arabidopsis proteins. TAIR assigns GO:0006491 by IDA to both At5g05460/ENGASE1 (F4JZC2, SF1) and At3g11040/ENGASE2 (Q9SRL4, SF6) from PMID:21796445. The study measured the substrate specificities of recombinant plant enzymes and the loss of single-GlcNAc free glycans in the double knockout. GO:0006491 describes maturation of the glycan initially transferred to a protein and is classified under glycoprotein biosynthesis. Cleavage of a glycan during degradation can occur while the glycan is free or attached to protein. Assigning a biosynthetic maturation role would require evidence that cleavage helps generate the mature glycoform. The human knockdown independently supports GO:0009313, oligosaccharide catabolic process. [Plant study](https://pubmed.ncbi.nlm.nih.gov/21796445/) · [GO:0006491](https://www.ebi.ac.uk/QuickGO/term/GO:0006491) · [GO:0009313](https://www.ebi.ac.uk/QuickGO/term/GO:0009313)
+The Gene Ontology defines GO:0006491 (N-glycan processing) as follows.
+
+> The conversion of N-linked glycan (N = nitrogen) structures from the initially transferred oligosaccharide to a mature form, by the actions of glycosidases and glycosyltransferases. The early processing steps are conserved and play roles in glycoprotein folding and trafficking.
+
+The GO record lists two direct parent relationships.
+
+```obo
+is_a: GO:0009101 ! glycoprotein biosynthetic process
+relationship: part_of GO:0006487 ! protein N-linked glycosylation
+```
+
+[GO source record at the checked revision](https://github.com/geneontology/go-ontology/blob/0e10880d96fa430adb715a5d90724e0a3bb58c19/src/ontology/go-edit.obo#L65054-L65063) · [QuickGO term record](https://www.ebi.ac.uk/QuickGO/term/GO:0006491)
+
+The GO:0006491 IBD at PTN004410260 cites two Arabidopsis proteins. TAIR assigns GO:0006491 by IDA to both At5g05460/ENGASE1 (F4JZC2, SF1) and At3g11040/ENGASE2 (Q9SRL4, SF6) from PMID:21796445. The study measured the substrate specificities of recombinant plant enzymes and the loss of single-GlcNAc free glycans in the double knockout. Cleavage of a glycan during degradation can occur while the glycan is free or attached to protein. Assigning a biosynthetic maturation role would require evidence that cleavage helps generate the mature glycoform. The human knockdown independently supports GO:0009313, oligosaccharide catabolic process. [Plant study](https://pubmed.ncbi.nlm.nih.gov/21796445/) · [GO:0006491](https://www.ebi.ac.uk/QuickGO/term/GO:0006491) · [GO:0009313](https://www.ebi.ac.uk/QuickGO/term/GO:0009313)
 
 ## Reactome event hierarchy
 
