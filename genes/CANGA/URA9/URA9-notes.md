@@ -1,0 +1,7 @@
+# URA9 curation notes
+
+The review uses UniProt's CBS 138 symbol URA9. The NCBI symbol URA1 and the name CgUra1 in the proteomics literature refer to the same locus, CAGL0M12881g. Hall et al. included its sequence in the type 2 group [PMID:15947202, “C. glabrata have the type 2 enzyme”]. This passage is in the published Results and the repository cache holds the abstract. [Hall et al.](https://journals.asm.org/doi/10.1128/ec.4.6.1102-1115.2005) · [UniProt](URA9-uniprot.txt)
+
+Electron-acceptor assignment depends on the enzyme class. The class 2 signature supports the quinone-specific activity on the combined GO:0004152 row. The two class-independent signatures underlying GO:0016627 support generic DHODH activity. The species paper establishes the class by phylogeny, and Zameitat et al. identify the direct acceptor for class 2 yeast enzymes [PMID:15196933, “which use quinones as direct and oxygen as the final electron acceptor”]. [Comparative biochemistry](https://pubmed.ncbi.nlm.nih.gov/15196933/)
+
+Nagy et al. provide organelle-level data for the Ensembl donor [PMID:1409592, “The DHOdehase from Sch. pombe was localized in the mitochondria”]. Pais et al. detected CgUra1 in a membrane-enriched preparation. Its precise submitochondrial location remains inferred. The functional assignment alone does not establish susceptibility to a DHODH inhibitor in N. glabratus. [Native-species proteomics](https://pubmed.ncbi.nlm.nih.gov/28066366/) · [Donor analysis](URA9-deep-research-manual.md)
