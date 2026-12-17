@@ -42,6 +42,12 @@ def main() -> None:
     print()
     by_sub = defaultdict(list)
     intact = defaultdict(int)
+    # A leaf whose three positions are all gaps has no call at all: nothing
+    # aligned to the catalytic columns, which is not the same as three
+    # substitutions. Counted separately so that a zero tally is not read as
+    # evidence of catalytic loss.
+    no_call = defaultdict(int)
+    substituted = defaultdict(int)
     for an, acc in acc_of.items():
         row = msa.get(an)
         full = full_of.get(acc)
@@ -55,8 +61,13 @@ def main() -> None:
             pos, _ = emb[col]
             calls.append(f"{name}={full[pos-1]}{pos}" if pos else f"{name}=gap")
         sub = tree.subfamily_of.get(an, "none")
-        if all(c.split("=")[1][:1] == want for c, want in zip(calls, "HKH")):
+        states = [c.split("=")[1] for c in calls]
+        if all(s[:1] == want for s, want in zip(states, "HKH")):
             intact[sub] += 1
+        elif all(s == "gap" for s in states):
+            no_call[sub] += 1
+        else:
+            substituted[sub] += 1
         by_sub[sub].append(f"  {tree.ptn_of.get(an, an)} {species} {acc}: " + " ".join(calls))
     for sub in sorted(by_sub):
         print(sub)
@@ -66,6 +77,24 @@ def main() -> None:
     print("Leaves with His12, Lys41 and His119 all present, by subfamily:")
     for sub in sorted(by_sub):
         print(f"  {sub}: {intact[sub]} of {len(by_sub[sub])}")
+    print()
+    print("Of the leaves not counted above, how many carry substitutions at one")
+    print("or more of the three positions and how many align to none of them")
+    print("(no call, which is not evidence of catalytic loss), by subfamily:")
+    for sub in sorted(by_sub):
+        if substituted[sub] or no_call[sub]:
+            print(f"  {sub}: {substituted[sub]} substituted, {no_call[sub]} no call")
+    print()
+    print("Subfamilies by how the triad stands:")
+    whole = [s for s in sorted(by_sub) if intact[s] == len(by_sub[s])]
+    most = [s for s in sorted(by_sub) if 0 < intact[s] < len(by_sub[s])]
+    none_intact = [s for s in sorted(by_sub) if intact[s] == 0]
+    gone = [s for s in none_intact if substituted[s]]
+    uncalled = [s for s in none_intact if not substituted[s]]
+    print(f"  intact in every leaf ({len(whole)}): " + ", ".join(whole))
+    print(f"  intact in some leaves ({len(most)}): " + ", ".join(most))
+    print(f"  substituted in every leaf ({len(gone)}): " + ", ".join(gone))
+    print(f"  no call in every leaf ({len(uncalled)}): " + ", ".join(uncalled))
 
 
 if __name__ == "__main__":
