@@ -17,7 +17,7 @@ The matching condition in ARBA00027289 is FunFam 3.90.550.10:FF:000038, the prot
 
 ## Acceptor specificity in the variant studies
 
-Xu et al. measured transfer to peptide-linked mannose. Wang et al. used a methyl mannoside in the phosphatase-coupled assay for Leu120Arg. Only the first assay tests the peptide-linked acceptor in the proposed molecular function. [PMID:26908613 "GlcNAc transferred to an O-mannosyl peptide"] [Xu et al., activity assay](https://pmc.ncbi.nlm.nih.gov/articles/PMC4805308/) · [Wang et al., primary methods excerpt and Figure 5](https://www.bioz.com/product/7414-GT/Recombinant%2BHuman%2BPOMGNT1%2BProtein%2C%2BCF/pm27391550-62-5-13)
+Xu et al. measured transfer to peptide-linked mannose. Wang et al. used a methyl mannoside in the phosphatase-coupled assay for Leu120Arg. Only the first assay tests the peptide-linked acceptor in the proposed molecular function. [PMID:26908613 "GlcNAc transferred to an O-mannosyl peptide"] [Xu et al., activity assay](https://pmc.ncbi.nlm.nih.gov/articles/PMC4805308/) · [Wang et al., pp. 3602–3604 and Figure 5 (PDF)](https://pdfs.semanticscholar.org/8d27/6d024d1be718568eb2aefde532738aa9e0b8.pdf)
 
 ## Family evidence
 
