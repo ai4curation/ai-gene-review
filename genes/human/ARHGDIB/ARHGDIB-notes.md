@@ -107,7 +107,8 @@ cell-migration row.
 
 ## 2026-12-17 follow-up on the two experimental Rho regulation rows
 
-The December 5 decision to keep both GO:0035023 rows as non-core is superseded.
-Adra et al. measured GDI activity against CDC42 and RAC1. Both are recorded as substrates of the core GDI activity. The downstream BP for this IDA remains undecided. [Adra et al.](https://pubmed.ncbi.nlm.nih.gov/7512369/)
+Adra et al. measured GDI activity of human D4 against CDC42 and RAC1. The accepted activity row and its core substrates capture the result. The family-level BP inference is over-annotated under option C. The cellular process served by either switch in this experiment remains open. [Adra et al.](https://pubmed.ncbi.nlm.nih.gov/7512369/)
 
-Leffers et al. observed stress fiber loss and disruption of adhesion belts after overexpressing RhoGDI2 in differentiated human keratinocytes. The IMP supports regulation of actin cytoskeleton organization (GO:0032956). The overexpression assay leaves the direction of an endogenous loss-of-function effect open. [Leffers et al.](https://pubmed.ncbi.nlm.nih.gov/8262133/)
+The December 5 decision ruled out negative regulation of stress fiber assembly and also dismissed any common downstream process. Phalloidin staining provides the missing distinction. Stress fibers and adhesion belts are both actin structures, and both were disrupted in keratinocytes overexpressing a GDI. This justifies regulation of actin cytoskeleton organization (GO:0032956). Endpoint images leave assembly and disassembly unresolved, and overexpression does not establish the sign of an endogenous loss-of-function effect. The authors’ interpretation of Rho inhibition is retained on the GDI activity TAS. [Leffers et al.](https://pubmed.ncbi.nlm.nih.gov/8262133/)
+
+The substrate list records direct assays of GDI activity. The evidence for GDP-bound RAC2 is a crystal structure, and LyGDI was recovered in a two-hybrid screen for RHOG partners. [Scherle et al.](https://pubmed.ncbi.nlm.nih.gov/8356058/) · [Scheffzek et al.](https://pubmed.ncbi.nlm.nih.gov/10655614/) · [Vignal et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC99969/)
