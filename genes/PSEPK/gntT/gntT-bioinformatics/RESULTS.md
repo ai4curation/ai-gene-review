@@ -26,3 +26,12 @@ Disruption of PP_3417 reduced fitness at both glucose concentrations. PP_0652 fi
 Both KT2440 proteins match PANTHER PTHR30354:SF22, the subfamily of E. coli K-12 GntT (P39835). The broader IPR003474 family includes permeases with other substrates. Global pairwise alignment of each target to P39835 gave 206 identical positions out of 452 alignment columns for PP_3417 and 170 out of 467 for PP_0652. The alignments used the three deposited UniProt sequences, Biopython PairwiseAligner, BLOSUM62, gap opening −10 and extension −0.5, with terminal gaps included. [E. coli GntT, entry version 170](https://rest.uniprot.org/unisave/P39835?versions=170&format=txt) · [PANTHER family review](../../../../interpro/panther/PTHR30354/PTHR30354-review.yaml)
 
 Porco et al. measured gluconate uptake by the E. coli GntT system. Daley et al. studied inner-membrane protein topology in E. coli, and the reviewed P39835 record attributes its inner-membrane localization to that study. Together these support a substrate and location hypothesis for SF22. The kinetic properties measured in E. coli cannot distinguish the KT2440 paralogs. [Porco et al.](https://doi.org/10.1128/jb.179.5.1584-1590.1997) · [Daley et al.](https://doi.org/10.1126/science.1109730)
+
+## Reproduce the comparisons
+
+Run these commands from the repository root. The first script joins the pinned Borchert fitness matrix to its sample metadata by experiment name and prints the table above. The second uses Biopython to align the three UniProt records in this PR.
+
+```sh
+uv run python genes/PSEPK/gntT/gntT-bioinformatics/glucose_fitness.py
+uv run python genes/PSEPK/gntT/gntT-bioinformatics/carrier_identity.py
+```
