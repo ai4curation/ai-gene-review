@@ -1,0 +1,19 @@
+# Sal-1 POFUT2 (A5K6G1, PVX_098900)
+
+## Which protein was measured?
+
+Figure 1b–c of Lopaticki et al. compares two purified *P. falciparum* thrombospondin type 1 repeat (TSR) domains with and without recombinant *P. vivax* POFUT2. Both acceptors gained one fucose equivalent in the presence of the enzyme. Supplementary Figure 6 identifies the modified residue on the TRAP acceptor as threonine. These data establish transfer by the vivax enzyme. They establish neither serine turnover in this experiment nor the identities of endogenous Sal-1 acceptors. [Figure 1 and supplementary data](https://pmc.ncbi.nlm.nih.gov/articles/PMC5601480/#Fig1)
+
+Supplementary Figure 7D localizes tagged *P. falciparum* POFUT2 with the ER marker plasmepsin V. W7K6N5 (NF54) is the donor actually named in the Sal-1 ISS row. Its curated UniProt location cites this paper as experimental evidence. The Sal-1 SL-0095 electronic row maps the same transferred location. The Sal-1 UniProt record predicts a cleavable signal peptide at residues 1–22. A signal peptide establishes a route into the secretory pathway, and the ortholog microscopy supports the ER assignment. The study does not resolve retention or sidedness for native Sal-1 POFUT2. [Primary study and supplementary figures](https://pmc.ncbi.nlm.nih.gov/articles/PMC5601480/) · [NF54 donor record](https://www.uniprot.org/uniprotkb/W7K6N5/entry)
+
+## Acceptor specificity in GO and EC
+
+The current GO:0046922 definition restricts the acceptor to a serine hydroxy group. The same stanza maps the term exactly to EC 2.4.1.221, whose reaction explicitly includes protein serine and threonine. UniProt records both reactions for A5K6G1, with RHEA:70492 for the forward threonyl reaction. GO:0046922 is the appropriate activity assignment by enzyme class. A definition change to include threonine would also capture the residue localized in the PvPOFUT2 assay. GO:0036066 already covers both acceptor residues. [GO source, 1eb11410](https://github.com/geneontology/go-ontology/blob/1eb11410aabdc8a90aeb1bfd46bda615410b9f55/src/ontology/go-edit.obo) · [IUBMB reaction](https://iubmb.qmul.ac.uk/enzyme/EC2/4/1/221.html) · [Rhea reaction](https://www.rhea-db.org/rhea/70492)
+
+## PAINT and annotation provenance
+
+The 2026-12-17 QuickGO export contains six Sal-1 rows and no IBA. Sal-1 falls outside the PAINT reference panel. Its combined electronic activity assignment includes the graft PTN001002102, InterPro IPR045130 and EC 2.4.1.221. The 3D7 reference ortholog Q8I360 carries an activity IBA from PTN000333762, with human, mouse, fly and worm genes listed as evidence sources. 3D7 carries the fucosylation process and ER location electronically. NF54 W7K6N5 supplies localization evidence independently of the 3D7 comparison. [3D7 annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=Q8I360) · [Project taxon diagnosis](../../../projects/EUKARYOTIC_PATHOGENS/iba_zero_diagnosis.md)
+
+The Sal-1 assay corroborates the activity already propagated to 3D7. Ask PAINT to assess a GO:0036066 process assertion on the POFUT2 branch containing the plasmodial orthologs, using the biochemical assay to distinguish TSR O-fucosylation from other fucosylation reactions. Check GO:0005783 separately using the experimental NF54 donor. These are candidate requests.
+
+The UniProt snapshot is Swiss-Prot entry version 64, sequence version 1. QuickGO's enriched annotation search returned HTTP 500. I used its accession-only search and the repository TSV writer, with GO display labels from the local GO database and product and organism names from UniProt. All six annotation identities were checked against the separate QuickGO TSV download, including their WITH/FROM identifiers. The new PMID record preserves the PubMed abstract. The figure interpretations above were checked against the published full text. [Sal-1 QuickGO annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=A5K6G1)
