@@ -7,3 +7,14 @@ The racemase experiment used rat Sdsl. The human Rhea mapping and the two ISS ro
 Reactome events R-HSA-9929460 and R-HSA-9014627 list both human paralogs and explicitly place serine and threonine deamination in the cytosol. In PANTHER 19.0 the two human proteins diverge at PTN000816717. SDSL is a seed for both lyase activities. Catabolism has independent support from the substrate assays.
 
 The standard QuickGO display-field request returned HTTP 500. All 21 records came from the same QuickGO accession query with optional display fields omitted. Term labels were filled from the local ontology vocabulary. No extension is present. The Perplexity provider was unavailable. The evidence above was reviewed directly.
+
+## Human SDSL homodimer
+
+Figure 1 of Yamada et al. describes two noncrystallographic dimers and a third dimer formed across a crystallographic symmetry axis. The deposited coordinates identify chains A and B as human Q96GA7. The 2RKB record for biological assembly 1 reads:
+
+```text
+REMARK 350 BIOMOLECULE: 1
+REMARK 350 SOFTWARE DETERMINED QUATERNARY STRUCTURE: DIMERIC
+```
+
+The dimer assignment is supported by the authors’ structural interpretation and the paired protein chains. The abstract-only local publication cache supplies the resolution of the crystal structure. [PMID:18342636, structural results](https://www.sciencedirect.com/science/article/abs/pii/S0304416508000354) · [2RKB coordinates and assembly records](https://files.rcsb.org/view/2RKB.pdb)
