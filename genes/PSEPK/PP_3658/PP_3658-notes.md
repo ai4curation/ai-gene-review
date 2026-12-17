@@ -1,0 +1,7 @@
+# PP_3658 in Pseudomonas putida KT2440
+
+Wada et al. place PP_3658 in the KT2440 aromatic acid/proton symporter family. They examined the deletion strain alongside four family members, but the growth and conversion experiments did not identify a physiological cargo for PP_3658. Comparison of predicted binding pockets with HcnK in supplementary Table S6 generated a structural hypothesis. Sumi et al. observed transcriptional induction of PP_3658 and the neighboring nfnB locus upon illumination. Neither coexpression nor proximity to the reductase identifies the transported acid. [Wada et al., full text](https://www.sciencedirect.com/science/article/am/pii/S1096717621000215) · [Sumi et al., Table 2](https://doi.org/10.1128/JB.00146-20)
+
+TreeGrafter node PTN002781834 in PANTHER release 19.0 resolves to the Pseudomonas aeruginosa PAO1 reference leaf PA2006 (Q9I2A3) in family PTHR23508. The PAO1 leaf establishes the family placement. Ligand assignments require evidence for the KT2440 protein. The node is reproducible with PantherRelease.tree("PTHR23508") by looking up its persistent ID in an_of and inspecting leaves_below. [PANTHER release 19.0](https://data.pantherdb.org/ftp/panther_library/19.0/)
+
+The KT2440 PP_3658 record contains 12 Phobius-predicted transmembrane segments. The multipass topology and aromatic acid/proton symporter family placement support a cytoplasmic membrane location. [KT2440 sequence features](PP_3658-uniprot.txt) · [Wada et al., full text](https://www.sciencedirect.com/science/article/am/pii/S1096717621000215)
