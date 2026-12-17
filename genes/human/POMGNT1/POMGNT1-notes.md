@@ -2,9 +2,9 @@
 
 ## Reaction and glycan recognition
 
-Zhang et al. identified the β1,2 GlcNAc–mannose product by proton NMR and found that an O-mannosylated peptide was a better acceptor than the tested model oligosaccharides. GO:0047223 instead specifies β1,3 addition to a terminal galactose. OLS searches by RHEA:54128, O-mannosyl acceptor and β1,2 linkage found no exact GO term for the protein-O-mannose reaction. GO:0003827 and GO:0008455 specify mannose linked to another mannose in their acceptors. [Primary enzyme study](https://pubmed.ncbi.nlm.nih.gov/11742540/) · [Rhea reaction](https://www.rhea-db.org/rhea/54128)
+Zhang et al. identified the β1,2 GlcNAc–mannose product by proton NMR and found that an O-mannosylated peptide was a better acceptor than the tested model oligosaccharides. GO:0047223 instead specifies β1,3 addition to a terminal galactose. OLS searches by RHEA:54128, O-mannosyl acceptor and β1,2 linkage found no exact GO term for the protein-O-mannose reaction. GO:0003827 and GO:0008455 specify mannose linked to another mannose in their acceptors. [PMID:11742540 "GnT I.2 is specific for alpha-linked terminal Man"] [Primary enzyme study](https://pubmed.ncbi.nlm.nih.gov/11742540/) · [Rhea reaction](https://www.rhea-db.org/rhea/54128)
 
-The modified residue at the reducing end determines which O-glycosylation process applies. GlcNAc transfer by POMGNT1 elongates O-mannose. The distal GalNAc on core M3 belongs to a glycan anchored through mannose. The stem binds β-GlcNAc-bearing O-mannosyl glycans. The proposed recruitment of fukutin is a model for that observation. Fukutin association and Golgi localization were independently measured by Xiong et al. [Human enzyme and disease](https://pubmed.ncbi.nlm.nih.gov/11709191/) · [Structural study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4995984/) · [Fukutin study](https://pubmed.ncbi.nlm.nih.gov/17034757/)
+The modified residue at the reducing end determines which O-glycosylation process applies. GlcNAc transfer by POMGNT1 elongates O-mannose. The distal GalNAc on core M3 belongs to a glycan anchored through mannose. The stem binds β-GlcNAc-bearing O-mannosyl glycans. The proposed recruitment of fukutin is a model for that observation. Fukutin association and Golgi localization were independently measured by Xiong et al. [PMID:27493216 "the stem domain recognizes the β-linked GlcNAc of O-mannosyl glycan"] [PMID:17034757 "fukutin co-localizes with POMGnT1 in the Golgi apparatus."] [Human enzyme and disease](https://pubmed.ncbi.nlm.nih.gov/11709191/) · [Structural study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4995984/) · [Fukutin study](https://pubmed.ncbi.nlm.nih.gov/17034757/)
 
 POMGNT1 structure 5GGI contains direct Mn(II) contacts from Asp395 and His500. Selected fields from the deposited mmCIF metal coordination records follow, using the authors’ chain A residue numbers. [PDB 5GGI](https://www.rcsb.org/structure/5GGI) · [Deposited coordinates](https://files.rcsb.org/view/5GGI.cif)
 
@@ -14,6 +14,10 @@ POMGNT1 structure 5GGI contains direct Mn(II) contacts from Asp395 and His500. S
 | 5GGI human POMGNT1 | His500 NE2 | Mn(II) | 2.370 |
 
 The matching condition in ARBA00027289 is FunFam 3.90.550.10:FF:000038, the protein O-linked-mannose beta-1,2-N-acetylglucosaminyltransferase 1 family. Other branches of this rule recognize different O-glycosylation families. The matched family identifies the mannose acceptor in this human annotation. [UniProt rule](https://rest.uniprot.org/arba/ARBA00027289.json) · [Human signature](https://www.uniprot.org/uniprotkb/Q8WZA1/entry)
+
+## Acceptor specificity in the variant studies
+
+Xu et al. measured transfer to peptide-linked mannose. Wang et al. used a methyl mannoside in the phosphatase-coupled assay for Leu120Arg. Only the first assay tests the peptide-linked acceptor in the proposed molecular function. [PMID:26908613 "GlcNAc transferred to an O-mannosyl peptide"] [Xu et al., activity assay](https://pmc.ncbi.nlm.nih.gov/articles/PMC4805308/) · [Wang et al., primary methods excerpt and Figure 5](https://www.bioz.com/product/7414-GT/Recombinant%2BHuman%2BPOMGNT1%2BProtein%2C%2BCF/pm27391550-62-5-13)
 
 ## Family evidence
 
