@@ -13,3 +13,5 @@ The PANTHER 19.0 tree has 32 leaves under PTN005308948 (Eukaryota), all in SF1. 
 The Falcon and Perplexity provider attempts returned no report. This review used the primary studies, GOA, PANTHER release data, UniProt, HPA and InterPro. The production GO-CAM activity index contains neither ADAT1 Q9BUB4 nor TRMT5 Q32P41.
 
 Arabidopsis tad1 mutants lose A37 editing and complementation restores it. Arabidopsis AT1G01760 and fly FBgn0028658 are the two seeds for GO:0008251 at PTN000098822, listed among the other-tree nodes in the generated slice. The corresponding PTN005308948 row on the PTHR46516 tree has human ADAT1 as its only seed. [Arabidopsis primary study](https://pubmed.ncbi.nlm.nih.gov/23355609/)
+
+For the TRMT5 module term proposal, the 17 December 2026 GO source contained GO:0052906 for methylation of guanine at tRNA position 37. Searching live terms and synonyms for the corresponding inosine-37 methylation identified no equivalent activity. The GO source blob was `ca20eb54d0ba914283dd6a02c92436c0e0991589`. [GO ontology source](https://github.com/geneontology/go-ontology/blob/fb8baddab23fde860e3b5f0bcafb8e46f1a85587/src/ontology/go-edit.obo)
