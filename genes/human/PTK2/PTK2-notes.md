@@ -81,6 +81,25 @@ tyrosine kinase activity:
   The cell-cell restriction does not fit the matrix-adhesion assays, so the positive row was
   modified to GO:0033630.
 
+## 2026-11-29 mechanobiology alignment
+
+- PTK2/FAK is a force-coupled focal-adhesion kinase, not a primary mechanical sensor. The core
+  GO process remains `GO:0007229` integrin-mediated signaling pathway plus `GO:0051893`
+  regulation of focal adhesion assembly: substrate force and integrin clustering change FAK
+  activation, and FAK then phosphorylates adhesion substrates and helps tune assembly and turnover.
+- The BHF-UCL `GO:0035995` detection of muscle stretch row from PMID:30568254 was downgraded to
+  over-annotation. That paper examines PI3K/gelsolin-dependent cytoskeletal remodeling during
+  cardiomyocyte stretch and cites integrin-mediated FAK autophosphorylation as one cardiac
+  mechanotransduction branch; it does not show that PTK2 itself receives or encodes the stretch
+  stimulus. The row is useful context for PTK2 downstream of muscle load but should not be treated
+  like a direct sensor-layer detection annotation.
+- The Reactome `GO:0097706` vascular endothelial cell response to oscillatory fluid shear stress row
+  is kept as non-core. In that model PIEZO1 and integrins are upstream shear-responsive elements, and
+  PTK2 phosphorylates CHUK downstream in the inflammatory NF-kappaB arm.
+- Cytoplasm rows were changed to `TOO_GENERAL` under `projects/CYTOPLASM.md`: the review already
+  keeps cytosol for the diffuse pool and focal adhesion for the core membrane-proximal signaling
+  site.
+
 ## Annotation decisions (summary)
 
 - 75 generic protein-binding rows: 66 removed under the repository policy. 9 modified where the

@@ -2,6 +2,7 @@
 title: "Metabolic Model Analysis Project"
 maturity: MATURE
 tags: [PIPELINE, FLAGSHIP, EVALUATION]
+collections: [MODELS]
 species: [METEA, ECOLI, human]
 genes: [ecm, sucB, mdcD, gcvP, rbsD, glgX, HADHB, CPT1C]
 manifest:
@@ -11,6 +12,7 @@ manifest:
   artifacts:
     - href: https://claude.ai/artifact/JcAT9tMrYkugHrVWdvf4jf
       title: Project brief
+index_group: CROSS_CUTTING
 ---
 
 # Metabolic Model Analysis Project
@@ -37,6 +39,20 @@ histidase. The model files and FBA scripts listed below under
 We did this to test whether curated metabolic models can catch GO annotation
 errors that sequence-based pipelines propagate, and the answer is yes, provided
 the complex-subunit EC convention is filtered out first.
+
+A fourth model, the *S. cerevisiae* model iMM904, was audited the same way in
+the [Yeast metabolic engineering](YEAST_METABOLIC_ENGINEERING.md) project
+([results](YEAST_METABOLIC_ENGINEERING/RESULTS.md)). That audit covers 540
+reviewed yeast genes, separates complex-subunit EC propagation using the
+structure of each gene rule, and is reproducible from the repository. One
+wrong EC number appears in both audits, by different routes. iMM904 maps
+<gene species="yeast" symbol="ERG26">ERG26</gene> to the correct reactions but
+tags them with the steroid isomerase EC 5.3.3.1. Recon3D assigns its human
+counterpart NSDHL to a reaction named "Tryptase" with no EC, and 5.3.3.1 was
+inferred for it from other sources (see below). Both enzymes are dehydrogenases
+(EC 1.1.1.170). Because both models come from BiGG, the yeast results attribute
+the iMM904 tag to an EC inherited through BiGG, so the two observations are not
+independent confirmation of each other.
 
 ## Overview
 
@@ -541,6 +557,8 @@ Focused on subsystems implicated in Alzheimer's disease metabolic dysfunction:
 | UniProt | 1.1.1.170 | NAD(P)-dependent steroid dehydrogenase |
 
 NSDHL (NAD(P)-dependent steroid dehydrogenase-like) is assigned to a reaction called "Tryptase" in the model, with no EC annotation. The model's inferred EC (5.3.3.1) from other sources is an isomerase, but NSDHL is a dehydrogenase involved in cholesterol biosynthesis.
+
+The same EC number, 5.3.3.1, appears in iMM904 on the yeast counterpart <gene species="yeast" symbol="ERG26">ERG26</gene>, but there it tags the correct reactions rather than coming from an unrelated reaction assignment (see [Yeast metabolic engineering results](YEAST_METABOLIC_ENGINEERING/RESULTS.md)).
 
 ### Key Observations
 
