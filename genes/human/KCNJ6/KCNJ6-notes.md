@@ -198,3 +198,40 @@ The local bioinformatics results were not given to it and are not quoted in it.
   `reference_review` (correctness UNVERIFIED, since their figures were not re-derived).
 - Not done: pruning the 1.6 MB single-cell panel among the adipose report's artifacts. Provider
   artifacts are kept verbatim under the repository rule against hand-editing them.
+
+### 2026-12-05 re-derivation of the expression and IMPC figures
+
+- `KCNJ6-bioinformatics/expression_check.py` re-derives the GTEx bulk and IMPC figures that the
+  OpenScientist adipose report cited. They reproduce: subcutaneous adipose 0.025 TPM against 8.31 TPM
+  in cerebellar hemisphere; 213 IMPC parameters, 33 significant calls, none on fat or lean mass
+  (fat mass p = 0.815). See RESULTS.md section 7.
+- Adipose is at the all-tissue median for KCNJ6, so "adipose is low" really means "KCNJ6 is a brain
+  and pituitary gene". Bulk data cannot exclude a rare expressing population.
+- The single-cell figures were not checked and stay unverified.
+- Effect on the review: the question and the second suggested experiment now put the neural route
+  first; the knowledge gap stands. The dismech Keppen-Lubinsky entry (merged 2026-12-04) deliberately
+  does not assert these figures; it could cite section 7 on a future touch.
+
+### 2026-12-05 provider deep research (OpenScientist)
+
+`just deep-research-openscientist human KCNJ6` completed (about 89 minutes) and wrote
+`KCNJ6-deep-research-openscientist.md` with its artifacts. The file is provider content and is kept
+verbatim. It arrived after the review was written, so it was read as a cross-check, not as a source
+for the annotation decisions.
+
+- Agreement: K+ as substrate, Gbeta-gamma and PIP2 gating, plasma membrane and extrasynaptic
+  postsynaptic location, SNX27 sorting through the C-terminal PDZ ligand, and a dominant gain of
+  function for every disease allele. No annotation action changes.
+- Disagreement: it states "sustained depolarisation and Ca2+ loading" as the consequence of the leak
+  without qualification. The review keeps the narrower statement by expression system
+  [PMID:8986828, PMID:10794678, PMID:15240766].
+- New to this review, not adopted as annotations: an acrosomal plasma membrane pool in mouse and boar
+  sperm [PMID:22054410 "localized the GIRK2 K(+) containing channels to the acrosomal region of the
+  sperm plasma membrane"], which is ortholog evidence; R7-RGS/Gbeta5 deactivation kinetics; Ts65Dn
+  dosage data.
+- Checked: PMID:42926686, PMID:41279669, PMID:39493862 and PMID:22054410 resolve in PubMed to the
+  papers the report describes (the first two are bioRxiv preprints).
+- Not checked: the report's paralog conservation analysis (14 Kir3 signature positions, 4 of them in
+  M2, q = 0.038). The report itself flags that the result does not survive correction over all the
+  regions it examined. One of those positions, L172, is next to the disease residue L171; that is an
+  observation, not evidence about L171R.

@@ -1,0 +1,21 @@
+# Asb12 (Mus musculus, UniProtKB:Q9D738) Curation Notes
+
+## Identity & Sequence Architecture
+- **Gene / Accession**: Mouse `Asb12` (`MGI:1917642`, X chromosome), `UniProtKB:Q9D738` (`ASB12_MOUSE`, reviewed, 308 aa, sequence version 1). Note that `Asb12-uniprot.txt` still carries stale `PE 2: Evidence at transcript level` despite KO-validated protein immunofluorescence in mouse spermatids and cauda epididymal sperm (`PMID:35280661`).
+- **Domain & repeat features (`Asb12-uniprot.txt`)**:
+  - Five annotated N-terminal ankyrin repeats (`FT REPEAT`): `ANK 1` (`63..92`), `ANK 2` (`96..125`), `ANK 3` (`129..158`), `ANK 4` (`171..200`), `ANK 5` (`213..243`)—identical repeat coordinates to human `ASB12` (`Q8WXK4`, 309 aa, which differs in length solely by one extra C-terminal residue `Leu309`).
+  - C-terminal `SOCS box` (`FT DOMAIN 268..308`; `InterPro:IPR001496`, `Pfam:PF07525`, `SMART:SM00969`):
+    - Elongin B/C-binding BC box: `270-SLLSQTRLVIRRS-282` with invariant **Leu271** and downstream **Cys284** (`283-LC-284`).
+    - Cul5-Rbx2-selective Cul5 box: `295-LDIPPVLISYL-305` with conserved central **Pro298**.
+- **Phylogenetic / PANTHER placement**:
+  - Member of `PANTHER:PTHR24120:SF8` (`ANKYRIN REPEAT AND SOCS BOX PROTEIN 12`, clade `PANTHER:PTN002791126`) in PANTHER 19.0 (`OrthoDB:539213at2759`, `HOGENOM:CLU_053981_1_0_1`, `GeneTree:ENSGT00940000153902`), 1:1 ortholog of human `ASB12` (`UniProtKB:Q8WXK4`). Note that UniProt release 2026_01 shifted its `DR PANTHER` cross-reference to `PTHR24161:SF85` (`PALMITOYLTRANSFERASE HIP14`, a misleading repeat-HMM label given that `Q9D738` has no DHHC palmitoyltransferase domain).
+
+## Literature & Experimental Evidence Synthesis
+1. **Direct experimental characterization of mouse `Asb12` (`PMID:35280661`, Zhang et al., *Transl Androl Urol* 2022, full text)**:
+   - RT-qPCR across mouse organs showed `Asb12` is predominantly expressed in adult mouse testis.
+   - CRISPR/Cas9 editing of exon 4 on the X chromosome (1-bp insertion predicting a 123-aa truncation lacking part of the ANK region and the entire SOCS box, accompanied by marked mRNA decay) generated `Asb12`-KO (`-/Y`) CD-1 mice.
+   - Immunofluorescence of testicular sections and cauda epididymal sperm (co-stained with peanut agglutinin, PNA, and validated by complete loss of acrosomal staining in `Asb12`-KO `-/Y` testes and sperm, while basal-compartment signal persisted in KO as non-specific background) demonstrated that endogenous mouse `Asb12` protein localizes specifically to the acrosomal vesicle (`GO:0001669`, `NEW` `IDA`) of elongated spermatids and mature spermatozoa.
+   - Phenotypically, `Asb12`-KO males had normal litter sizes, testis/bodyweight ratio, seminiferous tubule/epididymal histology, meiotic prophase progression (`SCP3`/`gammaH2AX`), TUNEL apoptotic counts, CASA sperm count/motility, TEM `9 + 2` axoneme and acrosome ultrastructure, and progesterone-induced acrosome reaction. RT-qPCR of all 18 `Asb` genes in KO testes revealed significant transcriptional upregulation of 13 paralogs (`Asb1`, `Asb2`, `Asb3`, `Asb4`, `Asb5`, `Asb7`, `Asb8`, `Asb9`, `Asb11`, `Asb14`, `Asb15`, `Asb17`, `Asb18`), indicating genetic redundancy/compensation rather than an essential solo requirement in spermatogenesis. Accordingly, no spermatogenesis BP annotation is proposed.
+2. **Orthologous CRL5 E3 ligase assembly and substrate-adaptor function (`PMID:16325183`, `PMID:15590664`, `PMID:21737450`)**:
+   - Human ortholog `ASB12` (`UniProtKB:Q8WXK4`) physically binds `CUL5` and `RNF7`/`RBX2` (and neither `CUL2` nor `RBX1`) to form an active Cul5-RING E3 ubiquitin ligase complex (`PMID:16325183`), and mouse `Asb12` shares 100% conservation of domain spans (`ANK 1-5` at `63..243`, `SOCS box` at `268..308`), BC-box `Leu271`/`Cys284`, and Cul5-box `Pro298`.
+   - Consistent with human `ASB12` and experimentally characterized ASB-family substrate receptors such as human `ASB2` (`UniProtKB:Q96Q27`; `PMID:15590664`, `PMID:21737450`), mouse `Asb12` is annotated with `NEW` `ISS` `GO:1990756` (`ubiquitin-like ligase-substrate adaptor activity`), while its three `GO:0000151` (`ubiquitin ligase complex`) orthology rows (`IBA`, `IEA`, `ISO`) are refined via `MODIFY` to `GO:0031466` (`Cul5-RING ubiquitin ligase complex`). No protein substrate of `Asb12` has been identified in mouse or any other species.

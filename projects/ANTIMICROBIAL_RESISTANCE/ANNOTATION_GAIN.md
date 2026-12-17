@@ -24,43 +24,48 @@ families to mechanisms.
 - Entries gaining ≥1 **new** candidate GO annotation: **1,158**
 - Total candidate new annotations: **1,784**
 - Suppressed as redundant (entry already has a more specific term): **111**
+- New candidates whose term (or a more specific one) the entry's own Rhea/EC already gives through rhea2go/ec2go, but which UniProt does not show: **418** (a Rhea reaction on an entry does not guarantee the rhea2go annotation)
 
 ## Candidate annotations by GO term
 
-| GO term | label | entries matched | new | already annotated | suppressed (subsumed) |
-|---------|-------|----------------:|----:|------------------:|----------------------:|
-| GO:0046677 | response to antibiotic | 4,176 | 1,112 | 3,062 | 2 |
-| GO:0008800 | beta-lactamase activity | 3,243 | 448 | 2,795 | 0 |
-| GO:0043838 | phosphatidylethanolamine:Kdo2-lipid A phosphoethanolamine transferase activity | 79 | 79 | 0 | 0 |
-| GO:0008988 | rRNA (adenine-N6-)-methyltransferase activity | 41 | 29 | 0 | 12 |
-| GO:0034069 | aminoglycoside N-acetyltransferase activity | 77 | 25 | 1 | 51 |
-| GO:0034068 | aminoglycoside nucleotidyltransferase activity | 35 | 13 | 0 | 22 |
-| GO:0034071 | aminoglycoside phosphotransferase activity | 31 | 12 | 0 | 19 |
-| GO:0070043 | rRNA (guanine-N7-)-methyltransferase activity | 12 | 12 | 0 | 0 |
-| GO:0009046 | zinc D-Ala-D-Ala carboxypeptidase activity | 10 | 10 | 0 | 0 |
-| GO:0050073 | macrolide 2'-kinase activity | 10 | 10 | 0 | 0 |
-| GO:0160220 | D-alanine-(R)-lactate ligase activity | 7 | 6 | 1 | 0 |
-| GO:0030378 | serine racemase activity | 6 | 5 | 1 | 0 |
-| GO:0160237 | D-Ala-D-Ala dipeptidase activity | 9 | 4 | 5 | 0 |
-| GO:0042910 | xenobiotic transmembrane transporter activity | 5 | 4 | 1 | 0 |
-| GO:0160222 | D-alanine-D-serine ligase activity | 5 | 4 | 1 | 0 |
-| GO:0052912 | 23S rRNA (guanine(748)-N(1))-methyltransferase activity | 4 | 4 | 0 | 0 |
-| GO:0004364 | glutathione transferase activity | 3 | 2 | 1 | 0 |
-| GO:0016433 | rRNA (adenine) methyltransferase activity | 2 | 2 | 0 | 0 |
-| GO:0016887 | ATP hydrolysis activity | 29 | 1 | 28 | 0 |
-| GO:0050071 | phosphatidylglycerol lysyltransferase activity | 5 | 1 | 4 | 0 |
-| GO:0047663 | aminoglycoside 6'-N-acetyltransferase activity | 4 | 1 | 3 | 0 |
-| GO:0004146 | dihydrofolate reductase activity | 48 | 0 | 48 | 0 |
-| GO:0008811 | chloramphenicol O-acetyltransferase activity | 30 | 0 | 30 | 0 |
-| GO:0000155 | phosphorelay sensor kinase activity | 11 | 0 | 11 | 0 |
-| GO:0000156 | phosphorelay response regulator activity | 11 | 0 | 11 | 0 |
-| GO:0047809 | D-lactate dehydrogenase activity | 5 | 0 | 0 | 5 |
-| GO:0004156 | dihydropteroate synthase activity | 4 | 0 | 4 | 0 |
-| GO:0004822 | isoleucine-tRNA ligase activity | 3 | 0 | 3 | 0 |
-| GO:0015288 | porin activity | 2 | 0 | 2 | 0 |
-| GO:0050380 | undecaprenyl-diphosphatase activity | 2 | 0 | 2 | 0 |
-| GO:0030743 | 23S rRNA (adenosine(1067)-2'-O-ribose)-methyltransferase activity | 1 | 0 | 1 | 0 |
-| GO:0050394 | viomycin kinase activity | 1 | 0 | 1 | 0 |
+"Covered by Rhea" counts the entries for which the term, or a more specific one, already comes
+from the entry's own Rhea reactions or EC numbers through GO's rhea2go/ec2go (see
+[Rhea and rhea2go](#rhea-and-rhea2go)).
+
+| GO term | label | entries matched | covered by Rhea (matched) | new | covered by Rhea (new) | already annotated | suppressed (subsumed) |
+|---------|-------|----------------:|----:|----:|----:|------------------:|----------------------:|
+| GO:0046677 | response to antibiotic | 4,176 | 0 | 1,112 | 0 | 3,062 | 2 |
+| GO:0008800 | beta-lactamase activity | 3,243 | 3,181 | 448 | 417 | 2,795 | 0 |
+| GO:0043838 | phosphatidylethanolamine:Kdo2-lipid A phosphoethanolamine transferase activity | 79 | 0 | 79 | 0 | 0 | 0 |
+| GO:0008988 | rRNA (adenine-N6-)-methyltransferase activity | 41 | 12 | 29 | 0 | 0 | 12 |
+| GO:0034069 | aminoglycoside N-acetyltransferase activity | 77 | 51 | 25 | 0 | 1 | 51 |
+| GO:0034068 | aminoglycoside nucleotidyltransferase activity | 35 | 22 | 13 | 0 | 0 | 22 |
+| GO:0034071 | aminoglycoside phosphotransferase activity | 31 | 19 | 12 | 0 | 0 | 19 |
+| GO:0070043 | rRNA (guanine-N7-)-methyltransferase activity | 12 | 0 | 12 | 0 | 0 | 0 |
+| GO:0009046 | zinc D-Ala-D-Ala carboxypeptidase activity | 10 | 0 | 10 | 0 | 0 | 0 |
+| GO:0050073 | macrolide 2'-kinase activity | 10 | 1 | 10 | 1 | 0 | 0 |
+| GO:0160220 | D-alanine-(R)-lactate ligase activity | 7 | 1 | 6 | 0 | 1 | 0 |
+| GO:0030378 | serine racemase activity | 6 | 1 | 5 | 0 | 1 | 0 |
+| GO:0160237 | D-Ala-D-Ala dipeptidase activity | 9 | 5 | 4 | 0 | 5 | 0 |
+| GO:0042910 | xenobiotic transmembrane transporter activity | 5 | 0 | 4 | 0 | 1 | 0 |
+| GO:0160222 | D-alanine-D-serine ligase activity | 5 | 1 | 4 | 0 | 1 | 0 |
+| GO:0052912 | 23S rRNA (guanine(748)-N(1))-methyltransferase activity | 4 | 0 | 4 | 0 | 0 | 0 |
+| GO:0004364 | glutathione transferase activity | 3 | 1 | 2 | 0 | 1 | 0 |
+| GO:0016433 | rRNA (adenine) methyltransferase activity | 2 | 0 | 2 | 0 | 0 | 0 |
+| GO:0016887 | ATP hydrolysis activity | 29 | 0 | 1 | 0 | 28 | 0 |
+| GO:0050071 | phosphatidylglycerol lysyltransferase activity | 5 | 4 | 1 | 0 | 4 | 0 |
+| GO:0047663 | aminoglycoside 6'-N-acetyltransferase activity | 4 | 3 | 1 | 0 | 3 | 0 |
+| GO:0004146 | dihydrofolate reductase activity | 48 | 47 | 0 | 0 | 48 | 0 |
+| GO:0008811 | chloramphenicol O-acetyltransferase activity | 30 | 28 | 0 | 0 | 30 | 0 |
+| GO:0000155 | phosphorelay sensor kinase activity | 11 | 0 | 0 | 0 | 11 | 0 |
+| GO:0000156 | phosphorelay response regulator activity | 11 | 0 | 0 | 0 | 11 | 0 |
+| GO:0047809 | D-lactate dehydrogenase activity | 5 | 1 | 0 | 0 | 0 | 5 |
+| GO:0004156 | dihydropteroate synthase activity | 4 | 4 | 0 | 0 | 4 | 0 |
+| GO:0004822 | isoleucine-tRNA ligase activity | 3 | 3 | 0 | 0 | 3 | 0 |
+| GO:0015288 | porin activity | 2 | 0 | 0 | 0 | 2 | 0 |
+| GO:0050380 | undecaprenyl-diphosphatase activity | 2 | 1 | 0 | 0 | 2 | 0 |
+| GO:0030743 | 23S rRNA (adenosine(1067)-2'-O-ribose)-methyltransferase activity | 1 | 1 | 0 | 0 | 1 | 0 |
+| GO:0050394 | viomycin kinase activity | 1 | 1 | 0 | 0 | 1 | 0 |
 
 ## By mapped ARO term
 
@@ -108,4 +113,128 @@ Each (entry, GO term) proposal is credited to the most specific mapped ARO term 
 | ARO:3000149 | FosA | 1 | 0 |
 | ARO:3004261 | viomycin phosphotransferase | 1 | 0 |
 | ARO:3009652 | tsnR 23S rRNA methyltransferase | 1 | 0 |
+
+## Rhea and rhea2go
+
+UniProt curates Rhea reactions and EC numbers on most of these entries, and GO's `rhea2go` and
+`ec2go` then give them a molecular-function term electronically, as they already do for mphA/B.
+This section, from `rhea_coverage.py` (`just rhea-coverage`), measures how far that route goes and
+what aro2go adds on top of it. aro2go is kept complete even where it repeats rhea2go.
+
+- Sources: UniProt release: 2026_04; fetched 2026-12-14; GO rhea2go and ec2go `releases/2026-07-26`;
+  GO `go-edit.obo` (development) fetched 2026-12-14.
+- Entries with a CARD cross-reference: **4,182** (326 reviewed).
+- With at least one Rhea reaction: **3,441 (82%)**; every reaction maps to GO for **3,385 (81%)**, some for 14, none for 42.
+- Without a Rhea reaction: **741 (18%)**, 622 of them unreviewed; 80 carry an EC number (35 complete). Most are not enzymes (efflux pumps, Qnr, ribosomal protection proteins, regulators).
+- Distinct Rhea reactions on these entries: 96; with no GO term in rhea2go: **52** (listed below). Of those, 0 already have a GO term carrying the Rhea xref in `go-edit.obo` that has not reached a release.
+- aro2go gives a molecular-function term that rhea2go/ec2go do not entail to **343** entries: it is the only MF for 289, more specific than the reaction-derived MF for 36, and unrelated to it for 18 (disagreements to check; see `data/card_rhea_coverage.tsv`, column `aro2go_mf_relation`).
+- aro2go is the only source of a biological-process term: it gives one to **4,176** entries; rhea2go and ec2go give MF only.
+
+| Rhea status | entries | reviewed | aro2go adds an MF |
+|---|---:|---:|---:|
+| ALL_MAPPED | 3,385 | 176 | 18 |
+| SOME_MAPPED | 14 | 2 | 0 |
+| NONE_MAPPED | 42 | 29 | 23 |
+| NO_RHEA | 741 | 119 | 302 |
+
+### Rhea reactions on CARD entries with no GO term
+
+From `data/rhea_reactions_without_go.tsv`. `ec2go` is the GO term the reaction's EC number maps to,
+if any. Drafts for the missing terms are in [GO_TERM_REQUESTS.md](GO_TERM_REQUESTS.md).
+
+| Rhea | EC | entries (reviewed) | genes | ec2go | equation |
+|---|---|---:|---|---|---|
+| RHEA:63228 | — | 16 (3) | aadA, spc, ant, recombined aadA6, aadA7, A0AA42KJC0, A0AAI9KXE0, ant(3'')-Ib, A0A752E868, aadA17, aadA21, A0A2S5T091, aadA14, A0A1X1A5Y1, A0A547E8L3, aadA3 | — | spectinomycin + ATP = 9-O-adenylylspectinomycin + diphosphate |
+| RHEA:42772 | 2.1.1.179 | 11 (3) | sgm, rmtB, rmtC, A0A3V6HH17, rmtE, rmtG, rmtD2, rmtD, rmtH, rmtA, rmtF | — | guanosine(1405) in 16S rRNA + S-adenosyl-L-methionine = N(7)-methylguanosine(1405) in 16S rRNA + S-adenosyl-L-homocysteine |
+| RHEA:42632 | 2.1.1.224 | 6 (4) | cfr (6) | — | adenosine(2503) in 23S rRNA + 2 reduced [2Fe-2S]-[ferredoxin] + 2 S-adenosyl-L-methionine = 8-methyladenosine(2503) in 23S rRNA + 5'-deoxyadenosine + L-methionine + 2 oxidized [2Fe-2S]-[ferredoxin] + S-adenosyl-L-homocysteine |
+| RHEA:58696 | 1.14.13.211 | 3 (3) | rox (2), iri | — | rifampicin + NADPH + O2 = rifampicin para-naphthoquinone carboxamide + NADP(+) + H2O + H(+) |
+| RHEA:58712 | 1.14.13.211 | 3 (3) | rox (2), iri | — | rifampicin + NADH + O2 = rifampicin para-naphthoquinone carboxamide + NAD(+) + H2O + H(+) |
+| RHEA:61456 | — | 3 (3) | tet(56), tet(55), tet(50) | — | 7-chlorotetracycline + NADPH + O2 + H(+) = (1S,10S,10aS)-3-(CONH2)-9-Cl-1-(Me2N)-3,3a,4,10-(HO)4-10-Me-2,5-dioxo-1H,10aH,11H,11aH-cyclopenta[b]anthracen-6-olate + CO + NADP(+) + H2O |
+| RHEA:61564 | — | 3 (3) | tet(56), tet(55), tet(50) | — | a tetracycline + NADPH + O2 + H(+) = a (1S,10aS)-3-(CONH2)-1-(Me2N)-3,3a,4,6-(HO)4-2,5-dioxo-1H,10aH,11H,11aH-cyclopenta[b]anthracene + CO + NADP(+) + H2O |
+| RHEA:87431 | — | 3 (3) | mphB, mphK, mphJ | — | erythromycin A + GTP = erythromycin A 2'-O-phosphate + GDP + H(+) |
+| RHEA:87455 | — | 3 (3) | mphB, mphK, mphJ | — | azithromycin + GTP = azithromycin 2'-O-phosphate + GDP + H(+) |
+| RHEA:87459 | — | 3 (3) | mphB, mphK, mphJ | — | telithromycin + GTP = telithromycin 2'-O-phosphate + GDP + H(+) |
+| RHEA:42776 | 2.1.1.180 | 2 (2) | kamB, npmA | — | adenosine(1408) in 16S rRNA + S-adenosyl-L-methionine = N(1)-methyladenosine(1408) in 16S rRNA + S-adenosyl-L-homocysteine + H(+) |
+| RHEA:46900 | 2.7.8.43 | 2 (2) | mcr2, mcr1 | — | lipid A (E. coli) + a 1,2-diacyl-sn-glycero-3-phosphoethanolamine + H(+) = lipid A 4'-(2-aminoethyl diphosphate) (E. coli) + a 1,2-diacyl-sn-glycerol |
+| RHEA:57000 | — | 2 (2) | sta, sat-1; sat-2 | — | streptothricin F + acetyl-CoA = N(beta)-acetylstreptothricin F + CoA + H(+) |
+| RHEA:61444 | — | 2 (1) | tet(X) (2) | — | a tetracycline + NADPH + O2 + H(+) = an 11a-hydroxytetracycline + NADP(+) + H2O |
+| RHEA:87427 | — | 2 (2) | mphB, mphK | — | spiramycin I + GTP = spiramycin I 2'-O-phosphate + GDP + H(+) |
+| RHEA:87463 | — | 2 (2) | mphB, mphJ | — | tylosin + GTP = tylosin 2'-O-phosphate + GDP + H(+) |
+| RHEA:87467 | — | 2 (2) | mphB, mphK | — | josamycin + GTP = josamycin 2'-O-phosphate + GDP + H(+) |
+| RHEA:26064 | 2.7.1.163 | 1 (1) | hph | — | hygromycin B + ATP = 4-O-phosphohygromycin B + ADP + H(+) |
+| RHEA:29831 | — | 1 (1) | nicT | — | Ni(2+)(in) = Ni(2+)(out) |
+| RHEA:50004 | 1.14.13.231 | 1 (1) | tet(X) | — | tetracycline + NADPH + O2 + H(+) = 11a-hydroxytetracycline + NADP(+) + H2O |
+| RHEA:56304 | 2.7.9.6 | 1 (1) | rph | — | rifampicin + ATP + H2O = 21-phosphorifampicin + AMP + phosphate + 2 H(+) |
+| RHEA:58676 | — | 1 (1) | rox | — | rifamycin SV + NADPH + O2 = rifamycin SV para-naphthoquinone carboxamide + NADP(+) + H2O |
+| RHEA:58688 | — | 1 (1) | rox | — | rifamycin SV + NADH + O2 = rifamycin SV para-naphthoquinone carboxamide + NAD(+) + H2O |
+| RHEA:63236 | — | 1 (1) | aadK | — | streptomycin + ATP = 6-O-adenylylstreptomycin + diphosphate |
+| RHEA:69540 | — | 1 (1) | aadK | — | streptomycin + GTP = 6-O-guanylylstreptomycin + diphosphate |
+| RHEA:69544 | — | 1 (1) | aadK | — | streptidine + ATP = 6-O-adenylylstreptidine + diphosphate |
+| RHEA:76159 | — | 1 (0) | ccrB | — | fluoride(in) = fluoride(out) |
+| RHEA:83667 | — | 1 (1) | knt | — | amikacin + ATP = 4'-adenylylamikacin + diphosphate |
+| RHEA:83671 | — | 1 (1) | knt | — | kanamycin A + ATP = 4'-adenylylkanamycin A + diphosphate |
+| RHEA:83675 | — | 1 (1) | knt | — | neomycin B + ATP = 4'-adenylylneomycin B + diphosphate |
+| RHEA:83679 | — | 1 (1) | knt | — | paromomycin + ATP = 4'-adenylylparomomycin + diphosphate |
+| RHEA:83683 | — | 1 (1) | knt | — | ribostamycin + ATP = 4'-adenylylribostamycin + diphosphate |
+| RHEA:83687 | — | 1 (1) | knt | — | tobramycin + ATP = 4'-adenylyltobramycin + diphosphate |
+| RHEA:83691 | — | 1 (1) | knt | — | kanamycin A + CTP = 4'-cytidylylkanamycin A + diphosphate |
+| RHEA:83695 | — | 1 (1) | knt | — | kanamycin A + GTP = 4'-guanylylkanamycin A + diphosphate |
+| RHEA:83699 | — | 1 (1) | knt | — | kanamycin A + ITP = 4'-inosinylylkanamycin A + diphosphate |
+| RHEA:83703 | — | 1 (1) | knt | — | dTTP + kanamycin A = 4'-thymidylylkanamycin A + diphosphate |
+| RHEA:83707 | — | 1 (1) | knt | — | kanamycin A + UTP = 4'-uridylylkanamycin A + diphosphate |
+| RHEA:83711 | — | 1 (1) | knt | — | kanamycin A + dATP = 4'-(2'-deoxyadenylyl)kanamycin A + diphosphate |
+| RHEA:83715 | — | 1 (1) | knt | — | kanamycin A + dCTP = 4'-(2'-deoxycytidylyl)kanamycin A + diphosphate |
+| RHEA:83719 | — | 1 (1) | knt | — | kanamycin A + dGTP = 4'-(2'-deoxyguanylyl)kanamycin A + diphosphate |
+| RHEA:83723 | — | 1 (1) | knt | — | dUTP + kanamycin A = 4'-(2'-deoxyuridylyl)kanamycin A + diphosphate |
+| RHEA:83727 | — | 1 (1) | knt | — | amikacin + GTP = 4'-guanylylamikacin + diphosphate |
+| RHEA:83731 | — | 1 (1) | knt | — | amikacin + ITP = 4'-inosinylylamikacin + diphosphate |
+| RHEA:83735 | — | 1 (1) | knt | — | amikacin + CTP = 4'-cytidylylamikacin + diphosphate |
+| RHEA:83739 | — | 1 (1) | knt | — | amikacin + UTP = 4'-uridylylamikacin + diphosphate |
+| RHEA:83743 | — | 1 (1) | knt | — | amikacin + dTTP = 4'-thymidylylamikacin + diphosphate |
+| RHEA:87451 | — | 1 (1) | mphJ | — | clarithromycin + GTP = clarithromycin 2'-O-phosphate + GDP + H(+) |
+| RHEA:87471 | — | 1 (1) | mphB | — | roxithromycin + GTP = roxithromycin 2'-O-phosphate + GDP + H(+) |
+| RHEA:88159 | 2.7.1.136 | 1 (1) | mphB | GO:0050073 macrolide 2'-kinase activity | erythromycin A + ATP = erythromycin A 2'-O-phosphate + ADP + H(+) |
+| RHEA:88163 | 2.7.1.136 | 1 (1) | mphB | GO:0050073 macrolide 2'-kinase activity | spiramycin I + ATP = spiramycin I 2'-O-phosphate + ADP + H(+) |
+| RHEA:88167 | — | 1 (1) | mphB | — | josamycin + ATP = josamycin 2'-O-phosphate + ADP + H(+) |
+
+### Reviewed enzyme entries without a Rhea reaction
+
+Reviewed entries with an EC number (usually partial) but no Rhea reaction, so neither rhea2go nor a
+specific ec2go term reaches them; aro2go is their only route to a specific GO term.
+
+| entry | gene | EC | protein | organism |
+|---|---|---|---|---|
+| P13079 | carB | 2.1.1.- | rRNA methyltransferase | Streptomyces thermotolerans |
+| P09891 | ermA | 2.1.1.- | rRNA adenine N-6-methyltransferase | Aeromicrobium erythreum (strain ATCC 51598 / DSM 8599 / JCM 8359 / NBRC 15406 / NRRL B-3381) |
+| P10337 | ermF | 2.1.1.- | rRNA adenine N-6-methyltransferase | Bacteroides fragilis |
+| Q04720 | ermJ | 2.1.1.- | rRNA adenine N-6-methyltransferase | Bacillus anthracis |
+| P37000 | myrA | 2.1.1.- | Putative 23S rRNA | Micromonospora griseorubida |
+| P43433 | myrB | 2.1.1.- | Mycinamicin-resistance protein MyrB | Micromonospora griseorubida |
+| P94968 | aac | 2.3.1.- | Aminoglycoside 2'-N-acetyltransferase | Mycolicibacterium smegmatis (strain ATCC 700084 / mc(2)155) (Mycobacterium smegmatis) |
+| P9WQG9 | aac | 2.3.1.- | Aminoglycoside 2'-N-acetyltransferase | Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv) |
+| Q49157 | aac | 2.3.1.- | Aminoglycoside 2'-N-acetyltransferase | Mycolicibacterium fortuitum (Mycobacterium fortuitum) |
+| P26839 | vat | 2.3.1.- | Virginiamycin A acetyltransferase | Staphylococcus aureus |
+| P50870 | vatD | 2.3.1.- | Streptogramin A acetyltransferase | Enterococcus faecium (Streptococcus faecium) |
+| A8Z522 | fosB | 2.5.1.- | Metallothiol transferase FosB | Staphylococcus aureus (strain USA300 / TCH1516) |
+| Q4L2Y9 | fosB | 2.5.1.- | Metallothiol transferase FosB | Staphylococcus haemolyticus (strain JCSC1435) |
+| Q81EF2 | fosB | 2.5.1.- | Metallothiol transferase FosB | Bacillus cereus (strain ATCC 14579 / DSM 31 / CCUG 7414 / JCM 2152 / NBRC 15305 / NCIMB 9373 / NCTC 2599 / NRRL B-3711) |
+| Q81W73 | fosB2 | 2.5.1.- | Metallothiol transferase FosB 2 | Bacillus anthracis |
+| P30845 | eptA | 2.7.-.- | Phosphoethanolamine transferase EptA | Escherichia coli (strain K12) |
+| Q9ZNK8 | mphC | 2.7.1.- | Macrolide 2'-phosphotransferase III protein MphC | Staphylococcus aureus |
+| C7MEP1 | mphH | 2.7.1.- | Macrolide 2'-phosphotransferase VIII protein MphH | Brachybacterium faecium (strain ATCC 43885 / DSM 4810 / JCM 11609 / LMG 19847 / NBRC 14762 / NCIMB 9860 / 6-10) |
+| Q7A0W5 | arlS | 2.7.13.3 | Signal transduction histidine-protein kinase ArlS | Staphylococcus aureus (strain MW2) |
+| P0AE82 | cpxA | 2.7.13.3 | Sensor histidine kinase CpxA | Escherichia coli (strain K12) |
+| P30855 | evgS | 2.7.13.3 | Sensor protein EvgS | Escherichia coli (strain K12) |
+| Q06240 | vanS | 2.7.13.3 | Sensor protein VanS | Enterococcus faecium (Streptococcus faecium) |
+| Q47745 | vanSB | 2.7.13.3 | Sensor protein VanSB | Enterococcus faecalis (strain ATCC 700802 / V583) |
+| Q9KJT3 | vanSc | 2.7.13.3 | Sensor protein VanSC | Enterococcus gallinarum |
+| P0AE04 | aadB | 2.7.7.46 | 2''-aminoglycoside nucleotidyltransferase | Escherichia coli |
+| B2RI48 | lpxF | 3.1.-.- | Lipid A 4'-phosphatase | Porphyromonas gingivalis (strain ATCC 33277 / DSM 20709 / CIP 103683 / JCM 12257 / NCTC 11834 / 2561) |
+| P07684 | ereA | 3.1.1.- | Erythromycin esterase type I | Escherichia coli |
+| P05789 | ereB | 3.1.1.- | Erythromycin esterase type II | Escherichia coli |
+| P37711 | vanY | 3.4.17.- | D-alanyl-D-alanine carboxypeptidase | Enterococcus faecium (Streptococcus faecium) |
+| Q47746 | vanYB | 3.4.17.- | D-alanyl-D-alanine carboxypeptidase | Enterococcus faecalis (strain ATCC 700802 / V583) |
+| Q93A44 | vanTE | 5.1.1.- | Amino-acid racemase | Enterococcus faecalis (Streptococcus faecalis) |
+| Q32E34 | msbA | 7.5.2.6 | ATP-dependent lipid A-core flippase | Shigella dysenteriae serotype 1 (strain Sd197) |
+| Q5MK06 | macB | 7.6.2.- | Macrolide export ATP-binding/permease protein MacB | Neisseria gonorrhoeae |
 

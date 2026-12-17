@@ -1,0 +1,9 @@
+# Human ITPA
+
+Lin et al. measured hydrolysis of three noncanonical substrates by the human enzyme. ITP, dITP and XTP all yielded monophosphates, with comparable turnover numbers and much less activity on other NTPs. Burgis and Cunningham directly compared human, mouse, yeast and bacterial enzymes. Their dITP measurements support a shared role in clearing noncanonical purines before incorporation into DNA. The human enzyme–substrate structure shows how a dimer interface contributes to the active site. [Substrate assays](https://pubmed.ncbi.nlm.nih.gov/11278832/) · [Comparative enzymology](https://pubmed.ncbi.nlm.nih.gov/17090528/) · [Human structure](https://pubmed.ncbi.nlm.nih.gov/17138556/)
+
+Kevelam et al. measured severely reduced ITPase activity in erythrocytes and fibroblasts from patients with recessive ITPA variants. These observations connect the purified enzyme to activity in human cells. [Patient cell measurements](https://pubmed.ncbi.nlm.nih.gov/26224535/)
+
+The cached Lin et al. abstract describes enzyme activity. The experimental localization row retains the paper’s cytoplasm assignment at the resolution recorded by the curator. HPA022824 and HPA073963 support cytosolic localization of endogenous human ITPA. The HPA record also assigns nucleoplasm. The nuclear IBA uses the stronger relation is_active_in and draws on human ITPA itself. An independent assay would be needed to establish hydrolysis in that compartment. Reactome assigns each of the three physiological substrate reactions to the cytosol. [Lin et al.](https://pubmed.ncbi.nlm.nih.gov/11278832/) · [Human Protein Atlas](https://www.proteinatlas.org/ENSG00000125877-ITPA/subcellular) · [Reactome ITP hydrolysis](https://reactome.org/content/detail/R-HSA-2509827)
+
+Perplexity Lite was unavailable. The evidence for this review comes from the primary studies, imaging records, and phylogenetic and reaction records.
