@@ -21,22 +21,22 @@ deep-research provider, and it is deliberately not named `-deep-research-<provid
 
 ## 1. Family definition and biochemistry
 
-The family holds the two subunits of the eukaryotic Ku heterodimer, Ku70 (XRCC6) and
-Ku80 (XRCC5). The two chains preassemble into a ring whose central channel admits
+The family holds the two subunits of the eukaryotic Ku heterodimer, Ku70 (XRCC6) and Ku80
+(XRCC5). The two chains preassemble into a ring whose central channel admits
 double-stranded DNA; the ring threads onto a free duplex end, so binding is
 sequence-independent and end-dependent rather than base-specific. Bound Ku protects the
-end from resection, then recruits DNA-PKcs and the downstream ligation machinery, which
-is how classical non-homologous end joining is initiated. The same end-binding property
-puts Ku at native chromosome ends, where it contributes to telomere maintenance. Ku's own
+end from resection, then recruits DNA-PKcs and the downstream ligation machinery, which is
+how classical non-homologous end joining is initiated. The same end-binding property puts
+Ku at native chromosome ends, where it contributes to telomere maintenance. Ku's own
 binding is end-dependent rather than sequence-dependent, but GO:0042162 is not an
 end-binding term: GO defines it as any molecular function by which a gene product
 interacts selectively and non-covalently with a telomeric DNA repeat sequence, and files
-it under sequence-specific DNA binding (QuickGO and OLS, both consulted 2026-12-17; the
-definition was rewritten in this form on 2026-02-24, when the term was renamed from
-telomeric DNA binding). That distinction decides the one species the whole PAINT dispute
-turns on, because *Drosophila* telomeres are HeT-A and TART retrotransposon arrays with no
-telomere repeat, so the term does not follow Ku into the fly on the end-binding argument
-alone.
+it under sequence-specific DNA binding (QuickGO and OLS, both consulted 2026-12-17; GO's
+term history dates the definition rewrite and the rename from telomeric DNA binding to
+2026-02-24, a change the repo's committed GO caches have not picked up). That distinction
+decides the one species the whole PAINT dispute turns on, because *Drosophila* telomeres
+are HeT-A and TART retrotransposon arrays with no telomere repeat, so the term does not
+follow Ku into the fly on the end-binding argument alone.
 
 Note the PANTHER family name is misleading. "KU AUTOANTIGEN DNA HELICASE" preserves an
 early assignment of helicase activity to the Ku complex; the DNA-dependent ATPase and
