@@ -1,0 +1,7 @@
+# Experimental evidence for the cryptococcal ERG1 assignment
+
+Singh et al. measured sterol profiles in pathogenic Cryptococcus strains. Their Figure 5 includes H99 in a reconstruction that places the Erg1 reaction before lanosterol formation. The mass-spectrometry data establish pathway products and provide context for the electronic annotation. They do not measure turnover by the CNAG_06829 protein. [Singh et al.](https://doi.org/10.1194/jlr.M078600)
+
+Ryder and Dupont identified squalene epoxidation and a requirement for FAD in Candida albicans membrane fractions. Favre and Ryder linked that reaction to the cloned Candida enzyme by expressing it in budding yeast. In separate work, Ryder and Dupont demonstrated allylamine inhibition of Candida epoxidases. These results identify the conserved reaction and explain interest in the enzyme family as an antifungal target. They do not establish the inhibitor sensitivity of H99 Erg1. [Particulate enzyme](https://pubmed.ncbi.nlm.nih.gov/6378256/) · [Cloned ortholog](https://pubmed.ncbi.nlm.nih.gov/9161422/) · [Allylamine inhibition](https://pubmed.ncbi.nlm.nih.gov/3877503/)
+
+Leber et al. used fractionation and microscopy to localize Saccharomyces cerevisiae Erg1 to the ER and lipid particles. The ER location for H99 is an ortholog inference. The cryptococcal GOA snapshot contains no lipid-particle annotation, and the literature retrieved for ERG1, CNAG_06829 and J9VK81 supplied no native localization measurement for the H99 protein. [Leber et al.](https://pubmed.ncbi.nlm.nih.gov/9450962/)
