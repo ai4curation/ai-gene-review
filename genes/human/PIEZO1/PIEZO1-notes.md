@@ -51,3 +51,7 @@ locations are not used in core functions. The ER/ERGIC rows come from early Fam3
 localization; the lamellipodium row is a regulated endothelial sublocation under shear;
 and the mouse stereocilium/cuticular-plate transfer is a specialized inner-ear
 localization rather than a demonstrated human core location.
+
+## Endothelial alignment under flow
+
+Fluid shear evokes PIEZO1-dependent current and calcium entry in human endothelial cells. Sustained flow aligns cells and actin stress fibers with the flow axis. Miyazaki et al. used isoform-specific knockdown to identify m-calpain as a downstream protease in this response. Li et al. connected channel-dependent calcium entry to calpain activity, and Ranade et al. independently observed impaired cellular and stress-fiber orientation after PIEZO1 loss. The mouse vascular phenotype supports a developmental role for the sensor. The proteolysis and alignment experiments establish the downstream mechanism in cultured endothelium. [Endothelial shear-response module](../../../modules/piezo1_endothelial_shear_response.yaml) · [Li et al.](https://pubmed.ncbi.nlm.nih.gov/25119035/) · [Miyazaki et al.](https://pubmed.ncbi.nlm.nih.gov/17596297/) · [Ranade et al.](https://pubmed.ncbi.nlm.nih.gov/24958852/)
