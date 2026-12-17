@@ -52,9 +52,11 @@ reading in this file and the review, which treated NRAMP1 as an established anti
   and notes [PMID:39824808 "The protein was described in different studies to either operate as an H+-coupled metal ion symporter"]
   or antiporter. UniProt nevertheless cites PMID:39824808 as evidence for the antiport
   reactions RHEA:29439 and RHEA:73063; the paper does not support antiport. This looks like an
-  evidence-attribution error in the UniProt entry; it is recorded as a suggested question
-  rather than a structured source defect, because no GOA row under review derives from those
-  catalytic-activity lines.
+  evidence-attribution error in the UniProt entry. It is recorded as a structured source defect
+  (`WRONG_REFERENCE`, `resource: UNIPROT`, `record: UniProtKB:P49279`, `slot: CC:CATALYTIC ACTIVITY`,
+  confidence PROBABLE) under the UniProt record's `reference_review` in the review file, so that
+  `just export-source-defects` reports it to UniProt; no GOA row is needed for that, and the review
+  itself cites the Fe2+ antiport line in `proposed_new_terms`.
 - Physiology: depleting the acidic phagosome of metal (UniProt FUNCTION, by similarity to mouse)
   fits symport (metal and H+ leave the lumen together); antiport against the lumen-to-cytosol
   H+ gradient would load the lumen with metal. The previous core-function text ("proton-coupled
