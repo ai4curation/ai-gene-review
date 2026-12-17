@@ -1,0 +1,15 @@
+# ADGRG7 (GPR128)
+
+## Human receptor activity and surface expression
+
+In Figure 3B and 3E the human G7 column shows positive tethered-agonist-dependent Gs and G13 biosensor responses for the ADGRG7 C-terminal fragment compared with the agonist-deleted fragment. The displayed ΔBRET values are about 0.15 and 0.18, respectively. The comparison tests the receptor's intrinsic ability to activate heterotrimeric G proteins. It leaves the physiological stimulus and G protein in human intestine open. Figure 4B detects human G7 C-terminal constructs at the plasma membrane by anti-HA staining of intact HEK293T cells. The agonist-deleted G7 construct has the stronger surface signal. Both panels use engineered fragments. [Dates et al., Figure 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC11330365/#F3), [Figure 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC11330365/#F4)
+
+The human transcript analysis predicts a GPS and a seven-helix signaling domain across variants. Long variants 2–4 have an extra N-terminal helix. Figure 3D explicitly identifies Q96K78 as a long form. Figure 4 used the **mouse** receptor in COS-7 cells. Moving the HA tag to the far side of the extra helix made it accessible on intact cells, supporting the predicted orientation by orthology. The human UniProt feature table calls residues 1–26 a signal peptide by prediction. The experimental distinction between retention and cleavage of this segment in endogenous human Q96K78 remains open. [Kuhn et al., Figures 3 and 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC11039983/)
+
+## Orthology and physiological context
+
+The human and mouse adhesion-GPCR repertoire included GPR128 (PMID:15203201). Gpr128-deficient mice had increased contraction frequency in the isolated small intestine and reduced body weight. This provides a mouse physiological phenotype. It leaves both a human intestinal process assignment and a ligand–receptor mechanism unresolved. [Ni et al.](https://pubmed.ncbi.nlm.nih.gov/24574718/)
+
+The family member inventory assigns human Q96K78 and mouse Q8BM96 to SF1. The release 19.0 tree contains 40 SF1 leaves and two SF2 sea urchin entries, A0A7M7PH72 and A0A7M7PH97. The two PAINT nodes cited by human GOA, PTN000244280 and PTN002279899, are absent from this tree. The release 19.0 proteome classification places Q96K78 in PTHR12011:SF305 at PTN002485827. The gene phylogeny resolves both donor nodes in this larger adhesion-GPCR tree. The 16 activity and 15 signaling seeds in the human GOA rows span two children of PTN000244280. All 33 plasma-membrane seeds occupy the bilaterian branch below PTN002279899. The human assays independently test the recipient assignments. No production GO-CAM annoton was indexed for Q96K78. A physiological upstream ligand and downstream partner for a dedicated human module remain to be established.
+
+The optional Perplexity provider was unavailable. The receptor survey, published figures, transcript/topology study, mouse knockout abstract and the three interaction studies were examined directly. The binary interaction records preserve four partner identities in six GOA rows.
