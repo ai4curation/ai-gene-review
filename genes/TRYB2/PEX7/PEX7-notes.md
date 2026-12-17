@@ -1,0 +1,5 @@
+# Tb927.3.3610 (PEX7)
+
+The bloodstream-form PTS2 cargo phenotype, PEX7-family assignment and Leishmania aldolase-binding result support PTS2 receptor activity. Preserve the stage and species for each piece of evidence. In particular, the cytosolic proteins measured after TbPEX7 depletion include mislocalized cargo. Their location cannot establish the receptor's own localization. [Galland et al.](https://pubmed.ncbi.nlm.nih.gov/17320990/) · [Pilar et al.](https://pubmed.ncbi.nlm.nih.gov/18178267/)
+
+UniProt Q57W97 cites the trypanosome study for cytosol and transfers glycosome matrix from L. donovani E9BKM3. TrypTag resolves the whole glycosome. For the matrix-activity IBA, the PAINT tree and mechanistic studies on other eukaryotic PEX7 proteins supply the inference. The three GO-Central IBA annotations on Q57W97 establish that this trypanosome receives PAINT exports. [UniProt Q57W97](https://www.uniprot.org/uniprotkb/Q57W97/entry) · [Billington et al.](https://pubmed.ncbi.nlm.nih.gov/36804636/)
