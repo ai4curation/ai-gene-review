@@ -129,3 +129,53 @@ generic "membrane" GO:0016020; nucleus GO:0005634 (sperm-nucleus contaminant).
 
 Generic IEA that duplicate specific terms are ACCEPTed where correct (transmembrane
 transport GO:0055085) or KEEP as redundant.
+
+## 2026-12-17 — corrections superseding the sections above
+
+Everything above predates the 2026-12-03 weekly compliance pass on
+`SLC25A6-ai-review.yaml`. Five statements in it no longer match the review and one
+of them misstates project policy, so they are corrected here rather than edited in
+place, keeping the earlier reasoning readable. Read this section first on a revisit.
+
+- **Bare `GO:0005515` protein binding is REMOVE, not MARK_AS_OVER_ANNOTATED.** The
+  "Protein interactions" section above says these IPI rows are "kept but
+  MARK_AS_OVER_ANNOTATED (never removed)", and the decision summary repeats it.
+  That is the reverse of the policy. CLAUDE.md names bare protein binding as the
+  one sanctioned exception where REMOVE is the correct action, and
+  `src/ai_gene_review/validation/protein_binding_policy.py` excludes
+  `MARK_AS_OVER_ANNOTATED` for `GO:0005515` by name (it was emitting ten warnings on
+  this file). All ten IPI rows are now REMOVE. Removal is about the term carrying no
+  functional information, not about doubting the interactions: the functionally
+  meaningful ones (VDAC1, influenza PB1-F2) stay recorded through the mPTP complex
+  (`GO:0005757`) and regulation of mitochondrial membrane permeability
+  (`GO:0046902`) rows, as the section above already noted.
+- **`GO:0016020` membrane is KEEP_AS_NON_CORE, not an over-annotation.** Both rows
+  carry that action. The IDA row encodes a detection in the *erythrocyte* membrane,
+  and mature erythrocytes have no mitochondria, so `GO:0005743` mitochondrial inner
+  membrane does not entail it; the term is not fully subsumed for this gene and so
+  is not TOO_GENERAL either. It is non-core because membrane location in general is
+  peripheral to ADP/ATP exchange at a named membrane.
+- **`GO:0055085` transmembrane transport is TOO_GENERAL, not ACCEPT.** The decision
+  summary above has it ACCEPTed as a correct generic IEA. `GO:0140021` and
+  `GO:1990544` are both accepted descendants in this review, which is exactly the
+  TOO_GENERAL case; and because the row is IEA its own evidence stops at the general
+  term, so MODIFY would be wrong.
+- **The three `GO:0005739` mitochondrion rows are ACCEPT, not KEEP_AS_NON_CORE.**
+  `projects/ORGANELLES.md` makes the organelle term informative in its own right and
+  ACCEPTs direct evidence from an assay that cannot resolve the sub-compartment —
+  which is what MitoCoP, the muscle-mitochondria phosphoproteome and the ARBA call
+  are. The earlier "correct but non-specific" framing is what that policy rules out.
+- **PMID:27641616 detects the ANT family, not ANT3 specifically.** The localization
+  section above says it "detects ANT3 at protein level in erythrocyte membranes".
+  The cached full text puts the detection at family level, attributes it to the
+  authors' earlier study, and is a TSPO2-focused paper: [PMID:27641616 "we
+  demonstrated the expression of two well-characterised TSPO partners in the RBC
+  membrane: the voltage dependent anion channel (VDAC) and the adenine nucleotide
+  transporter (ANT)"]. It therefore supports a membrane location without resolving
+  the paralog, which is why the row is kept at `GO:0016020` rather than modified to a
+  specific membrane.
+
+Unchanged by the pass: the core function set (MF `GO:0005471`, BP `GO:0140021` +
+`GO:1990544`, CC `GO:0005743`), the nucleus `GO:0005634` sperm-proteome row as an
+over-annotation, the mPTP and membrane-permeability rows as non-core, and
+`GO:0005744` TIM23 left UNDECIDED pending full text of PMID:2541251.
