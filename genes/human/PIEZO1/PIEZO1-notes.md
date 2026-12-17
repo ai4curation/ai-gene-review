@@ -52,6 +52,29 @@ localization; the lamellipodium row is a regulated endothelial sublocation under
 and the mouse stereocilium/cuticular-plate transfer is a specialized inner-ear
 localization rather than a demonstrated human core location.
 
-## Endothelial alignment under flow
+## 2026-12-17 — Endothelial alignment under flow
 
-Fluid shear evokes PIEZO1-dependent current and calcium entry in human endothelial cells. Sustained flow aligns cells and actin stress fibers with the flow axis. Miyazaki et al. used isoform-specific knockdown to identify m-calpain as a downstream protease in this response. Li et al. connected channel-dependent calcium entry to calpain activity, and Ranade et al. independently observed impaired cellular and stress-fiber orientation after PIEZO1 loss. The mouse vascular phenotype supports a developmental role for the sensor. The proteolysis and alignment experiments establish the downstream mechanism in cultured endothelium. [Endothelial shear-response module](../../../modules/piezo1_endothelial_shear_response.yaml) · [Li et al.](https://pubmed.ncbi.nlm.nih.gov/25119035/) · [Miyazaki et al.](https://pubmed.ncbi.nlm.nih.gov/17596297/) · [Ranade et al.](https://pubmed.ncbi.nlm.nih.gov/24958852/)
+Human endothelial cells need PIEZO1 for the full calcium response to flow
+[PMID:25119035 "Piezo1 depletion and GsMTx4 were found to suppress shear
+stress-evoked Ca2+ entry in HUVECs"]. Sustained flow also changes cell shape
+[PMID:25119035 "We therefore measured alignment of HUVECs and found it to be
+suppressed by Piezo1 depletion or GsMTx4"]. The flow assay supports a separate
+IMP row for GO:0071498. Ranade et al. independently observed impaired
+alignment of cells and stress fibers
+[PMID:24958852 "loss of Piezo1 in endothelial cells leads to deficits in stress
+fiber and cellular orientation in response to shear stress"].
+
+In mice, endothelial Piezo1 disruption impaired vessel development
+[PMID:25119035 "prevented development of normal yolk sac vasculature"].
+Whole-embryo lysates also linked Piezo1 genetically to protease activity
+[PMID:25119035 "calpain activity was significantly less in Piezo1−/− compared
+with Piezo1+/+ embryos"]. That assay measured total calpain. Miyazaki et al.
+distinguished the catalytic paralogs in sheared human endothelial cells
+[PMID:17596297 "Short interfering RNA-induced silencing of m-calpain, but not
+of micro-calpain, suppressed the activity."]. Calcium influx and PI3K both
+contribute to the m-calpain response [PMID:17596297 "physiological shear
+stress elicits Ca(2+) influx-sensitive activation of m-calpain in HUVECs"]
+[PMID:17596297 "This activity is facilitated primarily through the PI3K
+pathway"].
+
+[Endothelial shear-response module](../../../modules/piezo1_endothelial_shear_response.yaml)
