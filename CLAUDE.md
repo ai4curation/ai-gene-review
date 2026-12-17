@@ -124,7 +124,12 @@ per target, kept outside the curated files themselves (mechanism ported from
 dismech). When a PR creates or edits curated content (a gene review, module,
 GO-CAM review, or project page), add a matching record — scaffold it with
 `just new-history` (never hand-write the filename/session id), edit the
-emitted `details`, then check it with `just validate-history <path>`. Records
+emitted `details`, then check it with `just validate-history <path>`. An AI
+agent records its `--agent-tool`, `--model` and `--reasoning-effort` (the effort
+level it runs with: `low`, `medium`, `high`, `xhigh`, `max`, ...). Under Claude
+Code the effort defaults from `CLAUDE_EFFORT`, under Codex from
+`model_reasoning_effort` in `~/.codex/config.toml`; pass it explicitly when you
+were launched with a different effort, and `unknown` only when you cannot tell. Records
 are append-only: never rewrite an existing record's `target.slug`/`target.path`;
 use `target.superseded_by` for renames. See `docs/history.md` for the format
 and `just backfill-history` for retrospectively generating records from PRs.
@@ -409,22 +414,27 @@ are not covered yet. For these five terms the policy is an exception to the
 than "not nuclear, not extracellular". The policy is `projects/CYTOPLASM.md`:
 
 - **Eukaryotes.** Never `ACCEPT` a cytoplasm row or name cytoplasm in
-  `core_functions.locations`. A row is `TOO_GENERAL` when the review asserts a location GO
-  places under cytoplasm (cytosol, an organelle, a granule; not cytoskeleton, microtubule,
-  centrosome or ribosome). It is `MODIFY` only when the row's own evidence resolves the
-  location: diffuse staining or a high-speed supernatant is cytosol, while a
-  nuclear/cytoplasmic fractionation is not. Otherwise it is `KEEP_AS_NON_CORE`. A
-  propagated row (IBA, IEA, ISS, ISO, ...) stops at cytoplasm by construction, so it is
-  never `MODIFY`. Add the specific location as a `NEW` row on evidence of its own; never
-  propose a `NEW` cytoplasm row, or `MODIFY` another location to cytoplasm (correct a
-  wrong location laterally, to the term that is right).
+  `core_functions.locations` or `isoform_specific_terms`. A row is `TOO_GENERAL` when the
+  review asserts a location GO places under cytoplasm (cytosol, an organelle, a granule;
+  not cytoskeleton, microtubule, centrosome or ribosome) with a qualifier that entails the
+  row's: `located_in` cytosol does not make an `is_active_in` cytoplasm row redundant, and
+  an isoform distinction counts only when the rows carry `isoform:`. It is `MODIFY` only
+  when the row's own evidence resolves the location: diffuse staining or a high-speed
+  supernatant is cytosol, while a nuclear/cytoplasmic fractionation is not. Otherwise it
+  is `KEEP_AS_NON_CORE`. A propagated row (IBA, IEA, ISS, ISO, ...) stops at cytoplasm by
+  construction, so it is never `MODIFY`. Add the specific location as a `NEW` row on
+  evidence of its own; never propose a `NEW` cytoplasm row, or `MODIFY` another location
+  to cytoplasm: correct a wrong location laterally, to the term that is right, or use
+  `MARK_AS_OVER_ANNOTATED` when the row's own evidence does not establish it.
 - **Prokaryotes.** Cytoplasm is the main localisation contrast and is informative: normal
   rules, and never `TOO_GENERAL`.
 
 `just validate` warns (`cytoplasm_policy`, `src/ai_gene_review/validation/cytoplasm_policy.py`)
-on the eukaryotic `ACCEPT`, `NEW`, `MODIFY`-to-cytoplasm and core-location cases;
-`just cytoplasm-audit` lists every row the policy would change. Reviews merged before the
-policy are not retroactively defective.
+on these eukaryotic cases, and on a `TOO_GENERAL` cytoplasm row covered only with a weaker
+qualifier; `just cytoplasm-audit` lists every row the policy would change. Existing rows
+change only when a review is revisited: the relabel is not a deterministic rule, so there
+is no bulk migration (see the project page). Reviews merged before the policy are not
+retroactively defective.
 
 ### Do not overrule curators from incomplete evidence
 
@@ -927,6 +937,14 @@ lines) is an **error** (`uniprot_quote_dr_go_only`), in gene reviews and in
 behind it instead. Only `DR   InterPro`/`DR   PANTHER` lines, cited for an
 ACCEPT or NEW row or a core function, warn (`uniprot_quote_dr_family_only`);
 they remain fair support for family membership.
+A claim whose **every** `supported_by` quote is a label or an unvetted
+prediction (an annotation row other than ND, or a core function) is an
+**error** (`uniprot_quote_label_only_support`), whatever the row's action: it
+has no evidence behind it. A `PE` quote counts here when it supports an ACCEPT,
+a NEW or a core function, and a baselined quote counts like any other. One real item clears it, and the flagged quotes
+beside it stay warnings. Follow the record to the paper behind the label (its
+`RP` lines and the PubMed ids in its evidence tags), or drop the label quotes
+and say in `reason` that no evidence was found.
 
 **Record which section a UniProt quote comes from.** A UniProt quote's
 `supporting_text` item carries `record_section`, the section(s) of the record

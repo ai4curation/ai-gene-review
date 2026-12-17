@@ -47,6 +47,7 @@ from ai_gene_review.litscan.cli import litscan_app
 from ai_gene_review.shadow_issues.cli import shadow_issues_app
 from ai_gene_review.sequence_read.cli import sequence_read_app
 from ai_gene_review.tools.full_text_requests import app as full_text_requests_app
+from ai_gene_review.history_effort.cli import history_effort_app
 
 app = typer.Typer(help="ai-gene-review: Gene data ETL and review tool.")
 app.add_typer(litscan_app, name="litscan")
@@ -54,6 +55,7 @@ app.add_typer(benchmark_app, name="benchmark")
 app.add_typer(shadow_issues_app, name="shadow-issues")
 app.add_typer(sequence_read_app, name="sequence-read")
 app.add_typer(full_text_requests_app, name="full-text-requests")
+app.add_typer(history_effort_app, name="history-effort")
 
 
 @app.command()
@@ -5986,7 +5988,9 @@ def export_annotation_review_sheet(
     output: Annotated[
         Path,
         typer.Option(
-            "--output", "-o", help="Output path prefix (no suffix); writes PREFIX.tsv/.csv."
+            "--output",
+            "-o",
+            help="Output path prefix (no suffix); writes PREFIX.tsv/.csv/.xlsx.",
         ),
     ] = Path("reports/annotation-review-sheet"),
     project: Annotated[
@@ -6042,7 +6046,11 @@ def export_annotation_review_sheet(
     ] = None,
     fmt: Annotated[
         Optional[List[str]],
-        typer.Option("--format", help="Output formats: tsv, csv (default both)."),
+        typer.Option(
+            "--format",
+            help="Output formats: tsv, csv, xlsx (default all). The xlsx keeps the "
+            "template's column-B dropdown, frozen header, filter and colours.",
+        ),
     ] = None,
     split_by_group: Annotated[
         bool,
@@ -6072,7 +6080,7 @@ def export_annotation_review_sheet(
     formats = fmt or list(FORMATS)
     unknown = [f for f in formats if f not in FORMATS]
     if unknown:
-        raise typer.BadParameter(f"--format must be one of {sorted(FORMATS)}: {unknown}")
+        raise typer.BadParameter(f"--format must be one of {list(FORMATS)}: {unknown}")
     try:
         reviews, missing = resolve_reviews(paths or [], project, list_file, genes_dir)
     except FileNotFoundError as err:  # a mistyped gene or path is a usage error
@@ -6110,6 +6118,30 @@ def export_annotation_review_sheet(
     )
     for path in written:
         typer.echo(f"  wrote {path}")
+
+
+@app.command("check-annotation-review-template")
+def check_annotation_review_template(
+    template_xlsx: Annotated[
+        Path,
+        typer.Argument(help="An .xlsx export of GO's annotation-review template sheet."),
+    ],
+):
+    """Check that GO's annotation-review template still matches the exporter.
+
+    Compares the header order, dropdowns, header fills and frozen row of a
+    template export with the constants export-annotation-review-sheet writes;
+    exits 1 on any difference. `just check-annotation-review-template` exports
+    the live template with gog first.
+    """
+    from ai_gene_review.export.annotation_review_workbook import template_drift
+
+    problems = template_drift(template_xlsx)
+    for problem in problems:
+        typer.echo(problem)
+    if problems:
+        raise typer.Exit(1)
+    typer.echo("template matches the exporter")
 
 
 def main():

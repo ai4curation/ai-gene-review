@@ -19,3 +19,17 @@ PMID:32814053 is a neurodegeneration-focused Y2H interactome and supports only b
 PTHR10356 has human AIF1 in SF4 and human AIF1L in SF5. The six PAINT IBD rows are all on PTN000039781, the Unikonts root. The family review marks all six gains as TOO_DEEP: actin filament, ruffle membrane, actin filament binding and actin filament bundle assembly should move to the PTN000039788 chordate AIF1/AIF1L duplication node, while calcium binding and ruffle assembly should move to the PTN008305033 AIF1/SF4 node.
 
 The distinction is driven by paralog biology. AIF1L directly binds/cross-links F-actin and can enter bacteria-induced ruffle zones, so the actin/ruffle-membrane assertions are not AIF1-only. AIF1L lacks detectable Ca2+ binding and is not shown to execute ruffle assembly, so those two assertions should not propagate to SF5.
+
+## 2026-12-12 small-GTPase BP cleanup
+
+AIF1's two mouse-derived `GO:0016601 Rac protein signal transduction` rows were
+modified to the existing `GO:1900029 positive regulation of ruffle assembly`
+term under the project-local small-GTPase option-C cleanup. The same source
+lines already assert `GO:0097178 ruffle assembly`, so a new Rac-dependent child
+would be redundant; `PMID:11916959` supports the positive-regulation
+replacement by showing that Iba1 add-back restores ruffling in PDGF Tyr-1021
+receptor-mutant cells. `PMID:10934045` also showed that Iba1 mutants suppress
+dominant-active Rac1V12-induced membrane ruffling without suppressing
+Cdc42V12-induced microspikes or RhoAV14-induced stress fibers, a Rac-specific
+detail that belongs in a future GO-CAM or module rather than in a new
+precomposed GO class.
