@@ -1,6 +1,6 @@
 # PP_0414 and the PP_0411–PP_0414 ABC importer
 
-Six predicted helices and a type-1 ABC permease domain support the second membrane subunit. The YdcV family label provides no measurement of cargo specificity.
+The 275-residue PP_0414 has six predicted helices. The first starts at residue 12 and the type-1 ABC domain spans residues 71–259. The COG1177 and TM_PBP2 assignments support a PotC-like receptor-dependent permease. [KT2440 sequence and features](https://www.uniprot.org/uniprotkb/Q88QS4/entry)
 
 Li et al. detected induction of this locus during growth of wild-type KT2440 on 1,4-butanediol. The results describe a PP_0411–14 knockout with no growth defect on the diol, while Table 1 identifies the mutant as ΔPP_0411–13. That discrepancy prevents a PP_0414-specific interpretation. The paper calls the locus a spermidine/putrescine transporter but reports no uptake or binding assay for either ligand. [Li et al., PMID:32256468](https://doi.org/10.3389/fmicb.2020.00382)
 

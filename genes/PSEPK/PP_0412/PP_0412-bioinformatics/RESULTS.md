@@ -19,3 +19,7 @@ The table reports the deposited KT2440 gene fitness scores for every single-subs
 | set29IT007 | Putrescine (N) | -0.034 | 0.050 | -0.153 | -0.013 |
 
 All four locus scores were negative in the single GABA carbon-source sample and in both β-alanine nitrogen-source samples. The GABA nitrogen-source scores were closer to zero, as were the putrescine and spermidine nitrogen-source scores. These comparisons concern distinct growth conditions. The four genes lie in the same operon, so polar effects may contribute to their common fitness pattern. Neither the pattern nor its absence in another condition establishes which compound binds the receptor or crosses the membrane.
+
+## ATPase reference sequence
+
+The PP_0411 evidence comes from UniProt Q88QS7, entry version 156 (4 November 2026), sequence version 1. The archived bytes have SHA-256 `2b3e0b77dcbed44b9d92196fc9e57460bf74ca7ef3236e9fcd25da2b0bc9a04a`. The versioned copy identifies the source used for the PotA domain and ATP-binding feature even if a later PP_0411 review uses another release. [UniSave entry version 156](https://rest.uniprot.org/unisave/Q88QS7?format=txt&versions=156)

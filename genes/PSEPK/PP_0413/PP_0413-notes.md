@@ -1,6 +1,6 @@
 # PP_0413 and the PP_0411–PP_0414 ABC importer
 
-The six transmembrane segments and type-1 ABC permease domain support a membrane pathway with PP_0414. The automated CysTW subfamily assignment alone cannot establish sulfate specificity in this locus.
+In the 415-residue PP_0413, the helix at 33–54 precedes the type-1 ABC domain at 197–403, which contains the other five predicted helices. The COG1176 and TM_PBP2 assignments support a PotB-like receptor-dependent permease. [KT2440 sequence and features](https://www.uniprot.org/uniprotkb/Q88QS5/entry)
 
 Li et al. detected induction of this locus during growth of wild-type KT2440 on 1,4-butanediol. The results describe a PP_0411–14 knockout with no growth defect on the diol, while Table 1 identifies the mutant as ΔPP_0411–13. That discrepancy prevents a PP_0414-specific interpretation. The paper calls the locus a spermidine/putrescine transporter but reports no uptake or binding assay for either ligand. [Li et al., PMID:32256468](https://doi.org/10.3389/fmicb.2020.00382)
 
