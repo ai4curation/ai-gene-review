@@ -27,11 +27,16 @@ double-stranded DNA; the ring threads onto a free duplex end, so binding is
 sequence-independent and end-dependent rather than base-specific. Bound Ku protects the
 end from resection, then recruits DNA-PKcs and the downstream ligation machinery, which
 is how classical non-homologous end joining is initiated. The same end-binding property
-puts Ku at native chromosome ends, where it contributes to telomere maintenance. The
-binding is end-dependent rather than sequence-dependent, which matters for this family:
-*Drosophila* telomeres are HeT-A and TART retrotransposon arrays with no telomere repeat,
-so describing Ku as a repeat binder would miss the one species the whole PAINT dispute
-turns on.
+puts Ku at native chromosome ends, where it contributes to telomere maintenance. Ku's own
+binding is end-dependent rather than sequence-dependent, but GO:0042162 is not an
+end-binding term: GO defines it as any molecular function by which a gene product
+interacts selectively and non-covalently with a telomeric DNA repeat sequence, and files
+it under sequence-specific DNA binding (QuickGO and OLS, both consulted 2026-12-17; the
+definition was rewritten in this form on 2026-02-24, when the term was renamed from
+telomeric DNA binding). That distinction decides the one species the whole PAINT dispute
+turns on, because *Drosophila* telomeres are HeT-A and TART retrotransposon arrays with no
+telomere repeat, so the term does not follow Ku into the fly on the end-binding argument
+alone.
 
 Note the PANTHER family name is misleading. "KU AUTOANTIGEN DNA HELICASE" preserves an
 early assignment of helicase activity to the Ku complex; the DNA-dependent ATPase and
@@ -59,16 +64,18 @@ assertions on a single Drosophila leaf below it.
 |---|---|---|---|
 | GO:0043564 Ku70:Ku80 complex | PTN000288287 | SOUND | FAMILY_WIDE |
 | GO:0003690 double-stranded DNA binding | PTN000288287 | SOUND | FAMILY_WIDE |
-| GO:0042162 telomeric DNA binding | PTN000288287 | SOUND | FAMILY_WIDE |
+| GO:0042162 telomeric repeat DNA binding | PTN000288287 | SOUND | UNRESOLVED |
 | GO:0000723 telomere maintenance | PTN000288287 | SOUND | FAMILY_WIDE |
 | GO:0006303 DSB repair via NHEJ | PTN000288287 | SOUND | FAMILY_WIDE |
 
-All five sit at the root and all five are judged SOUND and FAMILY_WIDE. None is generic
-in the unhelpful sense: GO:0043564 names the specific complex, GO:0042162 is a child of
-DNA binding specific to telomeric sequence, and GO:0006303 is the specific end-joining
-process rather than bare "DNA repair". Nothing here needs demoting to a child term, and
-nothing is a whole-protein function hung on a bare domain signature, because PTHR12604
-is a family entry covering both whole subunits.
+All five gains sit at the root and all five are judged SOUND; four carry FAMILY_WIDE scope
+and GO:0042162 is left UNRESOLVED, because its definition asks for a telomeric repeat and
+PANTHER's subfamilies do not separate the one member whose telomeres have none. None is
+generic in the unhelpful sense: GO:0043564 names the specific complex, GO:0042162 is a
+child of DNA binding specific to telomeric sequence, and GO:0006303 is the specific
+end-joining process rather than bare "DNA repair". Nothing here needs demoting to a child
+term, and nothing is a whole-protein function hung on a bare domain signature, because
+PTHR12604 is a family entry covering both whole subunits.
 
 The problem in this slice is the loss assertions, not the gains. PAINT places five IRDs at
 PTN000288402 (NCBITaxon:7227, *Drosophila melanogaster*) that negate the same five root
@@ -80,8 +87,11 @@ seed that sits outside the pruned node and keeps the term. Ku80 is a second *Dro
 member of the family, not an outsider: the tree listing records the seeds of those two
 gains as resolving to leaves of this tree. The 38-protein inventory in
 `PTHR12604-entries.csv` covers 3 of the 5 subfamilies against 9,275 members, so absence
-from it says nothing about membership. All five are assessed LOSS_CONTRADICTED with
-`paint_action: REMOVE_LOSS`.
+from it says nothing about membership. Four are assessed LOSS_CONTRADICTED with
+`paint_action: REMOVE_LOSS`. The fifth, GO:0042162, is left UNRESOLVED with no proposed
+action: the term asks for binding to a telomeric repeat, *Drosophila* telomeres have none,
+no fly gene seeds that particular root gain, and the one fly datum is dosage genetics, so
+PAINT's exception there has a biological basis the other four lack.
 
 ## 3. Functional divergence across the family
 
@@ -96,9 +106,11 @@ The reviewed slice splits into three subfamilies:
 
 One oddity in that table is PANTHER's own: Ku70 is split across two subfamilies carrying
 the same label, with human XRCC6 (P12956) alone in SF5 while chicken (O93257) and mouse
-(P23475) Ku70 sit in SF2. Nothing in the biology separates them, so the split looks like a
-tree artefact rather than a functional boundary, and it is worth knowing about before
-reading either label as a clade.
+(P23475) Ku70 sit in SF2. Alone there is true of the reviewed slice only;
+`PTHR12604-tree-nodes.yaml` gives SF5 four leaves in the 19.0 tree against 103 in SF2.
+Nothing in the biology separates them, so the split looks like a tree artefact rather than
+a functional boundary, and it is worth knowing about before reading either label as a
+clade.
 
 The split that matters is between the two subunits of one obligate complex, not between
 divergent activities. Both subunits are needed for the ring, so a term describing the ring
@@ -118,12 +130,13 @@ must not be propagated family-wide either.
 
 The signature is broadly eukaryotic, 9,080 taxa by the same count, with reviewed members
 spanning animals, fungi (budding and fission yeast) and plants. End-binding, NHEJ and
-telomere association are reported across that range, so the family-wide scope on all five
-root terms survives the taxonomic test rather than leaking into clades where the pathway
-is absent.
+telomere association are reported across that range, so the family-wide scope survives the
+taxonomic test on four of the five root terms rather than leaking into clades where the
+pathway is absent; GO:0042162 is the exception, and it is left open rather than granted
+family-wide.
 
 *Drosophila* is what PAINT singles out, though on one leaf rather than a clade, and the
-fly literature contradicts the loss on every one of the five terms:
+fly literature contradicts the loss on four of the five terms:
 
 - **End joining and dsDNA binding.** RNA interference against DmKu70 or DmKu80 changes
   how P element-induced double-strand breaks are repaired, increasing both small (1-49 bp)
@@ -137,21 +150,26 @@ fly literature contradicts the loss on every one of the five terms:
   conversion; loss of Ku80 has the stronger effect, while lower Ku70 reduces the
   stability of terminally deficient chromosomes
   ([PMID:15781709](https://doi.org/10.1534/genetics.104.034538), according to PubMed).
-  That is direct in vivo telomere involvement.
+  That is dosage genetics: it shows fly Ku controlling what happens at chromosome ends
+  rather than bound to a telomeric repeat there, which is why the GO:0042162 row is left
+  open while telomere maintenance is not.
 
-So the five IRDs are not supported exceptions; they are wrong, and REMOVE_LOSS is the
-right action on all five.
+So four of the five IRDs are not supported exceptions; they are wrong, and REMOVE_LOSS is
+the right action on those. The GO:0042162 IRD is the one that may be right, and it is left
+UNRESOLVED rather than removed.
 
 ## 5. Over-annotation verdict
 
-**Sound.** PAINT's five positive assertions at PTHR12604 are appropriate for every
-protein the family matches, and the recommended action pattern for genes matching this
-family is **ACCEPT** for all five terms. There is no over-annotation to mark and nothing
+**Sound.** PAINT's five positive assertions at PTHR12604 are appropriate for the proteins
+the family matches, and the recommended action pattern for genes matching this family is
+**ACCEPT** on four of them; for GO:0042162 it is ACCEPT in species whose telomeres carry a
+repeat and open in *Drosophila*. There is no over-annotation to mark and nothing
 to demote to a child entry.
 
 The defect runs the other way: Irbp, the one leaf PAINT prunes, is **under**-annotated by
-five spurious loss assertions. Recommendation to PANTHER is to remove the five IRDs at
-PTN000288402 rather than to touch anything at the root.
+four spurious loss assertions. Recommendation to PANTHER is to remove those four IRDs at
+PTN000288402, to leave the GO:0042162 one standing until the repeat question is settled,
+and to touch nothing at the root.
 
 Separately, PANTHER should be asked to retire the "DNA HELICASE" element of the family
 name, which asserts an activity the complex does not have and which no annotation in the

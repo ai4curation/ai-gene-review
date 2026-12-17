@@ -47,7 +47,9 @@ while p42 stays cytosolic.
 ## 2. PAINT propagation appropriateness
 
 The InterPro API returned no InterPro2GO terms (`go_terms: null`), so the mappings under
-review are PANTHER's PAINT assertions. Fifteen node assessments cover six distinct terms.
+review are PANTHER's PAINT assertions. Fifteen node assessments cover nine distinct terms,
+six of which also carry a family-level scope judgement; the other three are marked with a
+dash below.
 
 | Term | Node | Assessment | Scope |
 |---|---|---|---|
