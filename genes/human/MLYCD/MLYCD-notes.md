@@ -1,0 +1,15 @@
+# Human malonyl-CoA decarboxylase
+
+Purified human MCD turns over malonyl-CoA with or without its 39-residue N-terminal extension. The product is acetyl-CoA. Loss of enzyme activity in patient material and activity of the recombinant gene product independently identify MLYCD. The human tetramer contains a catalytic Ser329/His423 pair. Substitution at either site reduces turnover. [PMID:9869665, PMID:10417274, PMID:10455107, PMID:15003260, PMID:23482565, PMID:23791943]
+
+In human myotubes, reducing MCD expression increased malonyl-CoA, reduced palmitate oxidation and shifted fuel use toward glucose. In rat heart, increasing MCD activity coincides with increased beta-oxidation. The enzyme regulates mitochondrial fatty acid entry by consuming malonyl-CoA, an inhibitor of CPT1. The rat ischemia study measured the effects of inhibiting this reaction during ischemia and reperfusion. The human protein has a demonstrated role in fuel selection. [PMID:18314420, PMID:10516138, PMID:15105298]
+
+Goose uropygial gland makes branched lipids. In that tissue MCD removes a competing chain extender, leaving methylmalonyl-CoA for fatty acid synthase. The human purified-enzyme study measured decarboxylase kinetics. Assigning direct participation in fatty acid synthesis to human MLYCD conflates these roles. [PMID:3619442, PMID:318451, PMID:15003260]
+
+The targeting extension on O95822-1 and the C-terminal SKL on the short product account for the mitochondrial and peroxisomal pools. Human mitochondrial proteomics lists O95822 explicitly in Table S1B, row 539 (protein group 3507). Rat fractionation and immunogold studies measured active enzyme in mitochondria, peroxisomes and cytosol. The human genetics study used rat liver for its organelle fractionation. Reactome lists O95822-2 as PTS1 cargo and as a peroxisomal matrix catalyst. In the translocation event the cytosol is the source compartment; the released cargo is in the matrix. [PMID:34800366, PMID:10417274, PMID:16298369, Reactome:R-HSA-977317, Reactome:R-HSA-9033235, Reactome:R-HSA-9033236]
+
+The rat nutrient-response transfer cites a high-fructose diet and drug intervention. Mlycd transcript abundance was unchanged in that experiment. A separate fasting study measured increased hepatic decarboxylase activity. Both the rat and human studies support regulation of lipid oxidation, with the nutritional response qualified by species and tissue. [PMID:26394137, PMID:17316539, PMID:18314420]
+
+Arabidopsis At4g04320 directed GFP to mitochondria or peroxisomes depending on which terminus was exposed (Fig. 1). The rice comparison reported loss of dual targeting in its Results section. The PANTHER leaf sequences carry terminal SRL in Arabidopsis and IEV in rice. The proposed PAINT pruning is limited to the rice leaf. [PMID:19036033, PMID:23257241]
+
+The Perplexity research provider was unavailable. The manual review used primary papers, the two experimental targeting studies, the human proteomics supplement, Reactome participant sets and PANTHER release 19.
