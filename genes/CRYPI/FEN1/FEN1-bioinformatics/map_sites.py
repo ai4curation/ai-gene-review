@@ -1,7 +1,3 @@
-# /// script
-# requires-python = ">=3.11"
-# dependencies = ["biopython==1.85"]
-# ///
 """Map annotated ligand-binding positions from a UniProt reference onto a homolog."""
 import argparse
 import csv
