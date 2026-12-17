@@ -64,10 +64,21 @@ O’Conor et al. measured calcium responses to relative hypo-osmotic shifts
 and, in a separate experiment, repeatedly compressed precultured constructs.
 Loaded constructs accumulated more sulfated glycosaminoglycan and collagen
 than free-swelling controls. TRPV4 inhibition during loading prevented both
-gains (Fig. 3). A change in osmolarity during the loading cycle is a plausible
-link between these observations. [Osmotic challenge, PMID:19790068](https://pubmed.ncbi.nlm.nih.gov/19790068/) · [Compression, PMID:24474754](https://pubmed.ncbi.nlm.nih.gov/24474754/)
+gains. Phan et al. proposed that fluid displacement and reabsorption during
+loading change the osmotic environment of chondrocytes. Whether this opens the
+channel during a particular loading cycle remains unresolved. [Osmotic challenge, PMID:19790068](https://pubmed.ncbi.nlm.nih.gov/19790068/) · [Compression, PMID:24474754](https://pubmed.ncbi.nlm.nih.gov/24474754/)
 
-Servin-Vences et al. tested the stimulus directly in primary mouse chondrocytes.
+O’Conor et al., Results for Figure 3C–D, describe the increase in loaded disks
+and the effect of adding GSK205 during loading. [Figure 3 and Results, PMID:24474754](https://pmc.ncbi.nlm.nih.gov/articles/PMC3910592/#F3)
+
+> total sulfated glycosaminoglycan (s-GAG) content (P = 0.01) and total collagen content (P < 0.01), whereas the presence of GSK205 prevented these increases
+
+Phan et al. deposited the porcine chondrocyte TRPV4 cDNA as GenBank EU784669.
+UniProtKB:B3VP30 lists this mRNA and its translation ACF05802.1 for *Sus scrofa*.
+[Phan et al., PMID:19790068](https://pubmed.ncbi.nlm.nih.gov/19790068/) · [UniProtKB:B3VP30](https://rest.uniprot.org/uniprotkb/B3VP30.txt)
+
+Servin-Vences et al. identify hypo-osmotic challenge as the stimulus in
+O’Conor et al.’s calcium-imaging experiment. They tested force directly in primary mouse chondrocytes.
 Both TRPV4 and PIEZO1 contributed to currents evoked by deflecting the substrate
 at cell contacts. Pressure-clamp stretch currents persisted in Trpv4-null
 patches and were attenuated by Piezo1 knockdown. These assays distinguish
