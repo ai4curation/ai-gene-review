@@ -20,3 +20,23 @@ The genuine existing provider research was read and preserved unchanged; primary
 ## 2026-11-07 PR6169 review follow-up
 
 Refine the original GO:0006508 proteolysis row to GO:0016540 protein autoprocessing, and associate the already-supported autoprotease core with this specific process. Fresh QuickGO definition and is_a/part_of ancestry establish the refinement. Original source payload and quote support are unchanged; no new annotation is created. The narrow regulon participates in SOS signaling, so the family cross-reference must no longer say this review rejects SOS response.
+
+## 2026-12-13 — TF calibration batch 3
+
+Reused the ImuABC review and added two regulatory relationships. For PP_3901,
+the [primary article](https://journals.asm.org/doi/full/10.1128/JB.01213-07)
+provides specific-competition EMSA and mutant expression measurements in Figures
+2–3. The broader prophage response is not an additional direct target.
+The existing source analysis documents PlexA2 binding and promoter substitutions
+in PMID:15458417. Sidecar quotations use the unchanged abstract caches; full-text
+assay detail was checked separately. Direct PMC retrieval was intermittent and
+Europe PMC XML timed out; indexed publisher text supplied the PP_3901 evidence.
+
+No new GO assertion is needed for these edges. The existing distinction between
+SOS participation, regulation of damage-tolerance machinery and inferred
+LexA-family autocleavage remains appropriate. The earlier notes claiming no
+KT2440 cleavage assay exists remain superseded by the qualified November audit.
+
+## 2026-12-13 — PR #8464 binding-evidence follow-up
+
+Both direct relationships now include an additional evidence item citing the exact binding quotation in the declared primary-regulon source analysis. Rechecked the 2004 publisher/author manuscript and the 2007 publisher Results/Figure 2. The former establishes sequence-dependent LexA2 binding to its promoter; the latter explicitly reports specific PP_3901 binding by both LexA proteins. The existing PMID evidence supplies functional regulation. Existing abstract-only publication caches and provider research remain unchanged. Directness is retained on primary binding plus functional evidence, rather than inferred from the abstract's regulation statement alone.

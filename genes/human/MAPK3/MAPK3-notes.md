@@ -35,8 +35,9 @@
   cytoplasmic because of anchoring by MEK and proteins such as PEA-15."].
 - Nuclear accumulation on stimulation [file:human/MAPK3/MAPK3-uniprot.txt
   "Autophosphorylation at Thr-207 promotes nuclear localization"].
-- ERK1-specific (rat ortholog) caveola and focal adhesion (GIT1-dependent) are in UniProt;
-  kept as non-core. Endosome/Golgi/mitochondrion/cytoskeleton rows come from the Yao &
+- The UniProt location record transfers caveola from rat Erk1 (P21708) and focal
+  adhesion from mouse Mapk3 (Q63844). Both locations are non-core.
+  Endosome/Golgi/mitochondrion/cytoskeleton rows come from the Yao &
   Seger 2009 review (PMID:19565474) and ARBA rules; these are compartment-restricted pools,
   treated as over-annotations, consistent with MAPK1 review.
 - Nuclear envelope IDA (PMID:20455999) is an insulin/caveolin-2-specific event
@@ -64,6 +65,27 @@
   as over-annotation (full text not available).
 - PMID:19593445 (BAD / prostate cancer): documented batch miscitation for GO:0071260
   (see projects/MISCITATIONS.md) -> UNDECIDED; reference relevance NONE, MISCITED.
+
+## 2026-12-13 MECHANOBIOLOGY pass
+
+Both GO:0005925 focal-adhesion rows are KEEP_AS_NON_CORE, as for MAPK1.
+The UniProt focal-adhesion location names mouse Mapk3 (Q63844) as its donor.
+The separate GIT1 interaction is annotated by similarity in a SUBUNIT block
+that cites both rat P21708 and mouse Q63844.
+Yin et al. detected both activated ERKs together at focal adhesions after EGF
+stimulation [PMID:15923189 "Immunofluorescence showed that GIT1 co-localized with phospho-ERK1/2 in focal adhesions after epidermal growth factor stimulation."].
+GIT1 knockdown reduced that local pool [PMID:15923189 "GIT1 small interfering RNA significantly inhibited ERK1/2 recruitment to and activation in focal adhesions."].
+This supports stimulus-dependent recruitment. The imaging does not resolve the two kinases.
+
+Hu et al. measured ERK1/2 phosphorylation downstream of MEK in stretched human
+umbilical vein endothelial cells (Fig. 3C) [PMID:23977025 "PD98059, a selective inhibitor of MEK1/2, inhibited stretch-induced phosphorylation of Erk1/2 in a dose-dependent manner"].
+This experiment does not establish a force-detection role for ERK1.
+
+The GO:0071260 IEP row remains UNDECIDED. Its cited study measured BAD
+expression and prostate cancer growth. Figure 1E identifies the purpose of
+the ERK blot [PMID:19593445 "Expression of total ERK was used as loading
+control."]. The citation error is confirmed; the intended reference for this
+2011 UniProt batch remains unknown.
 
 ## Protein binding (GO:0005515) policy
 

@@ -34,3 +34,11 @@ E. coli K-12 and P. putida KT2440 (see projects/PROTEIN_COMPLEX_FUNCTIONS.md):
 Regulation of elongation (GO:0032784) is kept as non-core for beta and
 beta-prime because pausing is intrinsic to the active centre
 [PMID:26132790 "Pausing is thus an intrinsic property of RNAP augmented by sequence context"].
+
+## 2026-12-15 PANTHER 19.0 IBA Phylogenetic Context Audit
+- Generated `rpoB-phylo.yaml` (`PANTHER:PTHR20856`, 498 leaves across 141 species; `rpoB` / `UniProtKB:P0A8V2` at leaf `PTN000466111` in `PTHR20856:SF20`, 5 steps below LUCA family root `PTN000465875` and 4 steps below Eubacteria speciation node `PTN000466095` across 0 duplications, path lengths 0.585 / 0.319).
+- Added structured `propagation_review` and verbatim `rpoB-phylo.yaml` quotes (cross-referencing `interpro/panther/PTHR20856/PTHR20856-review.yaml`) on all 4 GOA `IBA` rows:
+  - `GO:0000345` (`cytosolic DNA-directed RNA polymerase complex`, Eubacteria node `PTN000466095`, sole seed `UniProtKB:P0A8V2`, the target itself): `ACCEPT` (`NO_FAILURE_CORE`; sound bacterial clade node grounded on *E. coli* `rpoB`'s own experimental `IPI` structures while encoding phylogenetic inheritance across the 34-leaf bacterial clade).
+  - `GO:0003899` (`DNA-directed RNA polymerase activity`, `contributes_to`, LUCA root `PTN000465875`, 6 eukaryotic Pol I/II/III subunit-2 seeds including `PomBase:SPAC23G3.01` `rpb2` at 24% identity over 911 aligned columns): `ACCEPT` (`NO_FAILURE_CORE`).
+  - `GO:0006352` (`DNA-templated transcription initiation`, Eubacteria node `PTN000466095`, sole seed `UniProtKB:P0A8V2`, the target itself): `ACCEPT` (`NO_FAILURE_CORE`; grounded on *E. coli* `rpoB`'s own `IDA` initiation rows while `PTN000466095` encodes bacterial-clade inheritance).
+  - `GO:0006354` (`DNA-templated transcription elongation`, LUCA root `PTN000465875`, 5 eukaryotic Pol I/II subunit-2 seeds including human `UniProtKB:P30876` `POLR2B` at 24% identity over 915 aligned columns): `ACCEPT` (`NO_FAILURE_CORE`).

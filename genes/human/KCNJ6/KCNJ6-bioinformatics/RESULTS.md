@@ -101,3 +101,29 @@ Within the filter (150-157) only I153T (2 alleles), G154C (1) and Y157H (1) occu
    channel, PMID:35411015), G154C (PMID:43080660), L171R (as mouse L173R, PMID:29852244) and the
    deletion (as mouse T154del, PMID:34881429). No functional data were found for p.Gly154Arg; its
    mechanism is inferred from its position.
+
+## 7. Expression and mouse-knockout figures behind the lipodystrophy question
+
+Reproduce with `uv run expression_check.py` (output `results/kcnj6_expression_check.json`). Run on
+2026-12-05 against the GTEx Portal API v2 (dataset `gtex_v8`, ENSG00000157542.9) and the IMPC Solr
+cores. This re-derives figures first reported in a provider hypothesis report; it was written after
+that report and is not independent of the question it asked.
+
+- GTEx v8 bulk median expression of KCNJ6 over 54 tissues: cerebellar hemisphere 8.31 TPM, cerebellum
+  7.46, frontal cortex 4.83, cortex 4.16, pituitary 3.81, hypothalamus 1.77. Subcutaneous adipose is
+  0.025 TPM and visceral omentum 0.007 TPM. The highest tissue outside brain, pituitary and nerve is
+  pancreas at 0.13 TPM. The highest brain value is 333 times the higher adipose value.
+- Subcutaneous adipose ranks 26th of 54, at the all-tissue median (0.024 TPM): KCNJ6 is close to
+  absent from most non-neural tissues, and adipose is typical of them, not unusually low.
+- IMPC Kcnj6 null homozygotes: 213 parameters tested, 33 significant genotype-phenotype calls, of
+  which 30 are behavioural or neurological, 2 homeostasis or metabolism and 1 haematopoietic. No
+  significant call concerns fat, lean mass or body weight. Body composition: fat mass p = 0.815
+  (effect size -0.40), fat/body weight p = 0.764, lean mass p = 0.519.
+- Not checked: the single-cell figures (CELLxGENE census, GTEx single-nucleus) in the same report.
+
+Reading. Bulk expression makes an adipose cell-autonomous origin of the lipodystrophy unlikely,
+since a toxic cation leak can only harm cells that express the channel; it does not exclude
+expression in a rare adipose-lineage population that bulk data would miss, which is what the
+unverified single-cell figures address. The IMPC result shows that losing GIRK2 does not change body
+composition in mice, but the disease alleles are gain of function, so the null is not a model of
+them and this is weak evidence either way.

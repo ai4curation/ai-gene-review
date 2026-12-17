@@ -1,0 +1,5 @@
+# FMO2 review notes
+
+Human FMO2 Q99518 is the full-length FMO2*1 allele product, a pulmonary ER-membrane monooxygenase that S-oxygenates soft-nucleophile xenobiotics. The common FMO2*2A allele truncates the C-terminus and is inactive, but recombinant full-length human FMO2.1 was produced and assayed directly for S-oxygenation [PMID:11744609, "Full-length human (hFMO2.1) and monkey (mFMO2) flavin-containing monooxygenase proteins, which share 97% sequence identity, were produced by baculovirus-mediated expression in insect cells and assayed for S-oxygenation"].
+
+The direct xenobiotic and toxin process rows are kept because FMO2.1 oxidizes thiourea xenobiotics, including toxic lung substrates [PMID:15144220, "human FMO2.1 protein expressed in Sf9 microsomes has high activity toward a series of thioureas that are known or suspected lung toxicants"]. GO:0019417 sulfur oxidation is marked over-annotated because the term is defined for elemental sulfur oxidation, not sulfur atoms in organic thioureas.

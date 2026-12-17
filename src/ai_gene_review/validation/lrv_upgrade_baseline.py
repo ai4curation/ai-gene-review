@@ -22,7 +22,7 @@ The upgrade snapshot is committed. Restore it from git if it is deleted.
 the base revision. Unlisted failures are errors.
 
 An entry is keyed on the quote's path in its document and
-``quote_digest(reference_id, text)``, as in ``full_text_flag``: the reference
+``quote_digest(reference_id, text)``, as in ``local_source_text``: the reference
 validator plugin does not see file names. The file name is recorded for readers.
 
     just lrv-upgrade-baseline scan     # counts by cause, and entries that now pass
@@ -280,7 +280,7 @@ def gene_review_files(project_root: Path = PROJECT_ROOT) -> List[Path]:
 def iter_failures(files: List[Path], publications_dir: Path = PROJECT_ROOT / "publications") -> Iterator[Failure]:
     """Every error the reference validator plugin raises in *files*, unbaselined.
 
-    Runs the plugin as ``reference_cli`` does (title matching and full-text-flag
+    Runs the plugin as ``reference_cli`` does (title matching and full-text-request
     grading installed), so a quote counts here exactly when it would fail there.
     """
     from linkml.validator import Validator
@@ -290,11 +290,11 @@ def iter_failures(files: List[Path], publications_dir: Path = PROJECT_ROOT / "pu
         ReferenceValidationPlugin,
     )
 
-    from ai_gene_review.validation.full_text_flag import install_full_text_flag_grading
+    from ai_gene_review.validation.full_text_request import install_full_text_request_grading
     from ai_gene_review.validation.title_matching import install_title_matching
 
     install_title_matching()
-    install_full_text_flag_grading()
+    install_full_text_request_grading()
     uninstall_lrv_upgrade_baseline()
     config_data = yaml.safe_load((PROJECT_ROOT / "conf" / "reference_validator_config.yaml").read_text())
     config_data.update(
