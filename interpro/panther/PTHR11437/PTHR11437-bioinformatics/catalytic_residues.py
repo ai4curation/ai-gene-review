@@ -48,6 +48,11 @@ def main() -> None:
     # evidence of catalytic loss.
     no_call = defaultdict(int)
     substituted = defaultdict(int)
+    # A leaf that keeps every residue it aligns to but is unaligned at one or
+    # two of the columns is counted with the substituted leaves, because it is
+    # neither wholly intact nor wholly uncalled. It carries no substitution,
+    # so the leaves in that position are listed below the tally.
+    partly_uncalled = []
     for an, acc in acc_of.items():
         row = msa.get(an)
         full = full_of.get(acc)
@@ -68,6 +73,15 @@ def main() -> None:
             no_call[sub] += 1
         else:
             substituted[sub] += 1
+            if not [
+                st
+                for st, want_res in zip(states, "HKH")
+                if st != "gap" and st[:1] != want_res
+            ]:
+                partly_uncalled.append(
+                    f"  {sub} {tree.ptn_of.get(an, an)} {species} {acc}: "
+                    + " ".join(calls)
+                )
         by_sub[sub].append(f"  {tree.ptn_of.get(an, an)} {species} {acc}: " + " ".join(calls))
     for sub in sorted(by_sub):
         print(sub)
@@ -78,12 +92,18 @@ def main() -> None:
     for sub in sorted(by_sub):
         print(f"  {sub}: {intact[sub]} of {len(by_sub[sub])}")
     print()
-    print("Of the leaves not counted above, how many carry substitutions at one")
-    print("or more of the three positions and how many align to none of them")
+    print("Of the leaves not counted above, how many depart from the triad at one")
+    print("or more of the three positions, by a substituted residue or by not")
+    print("aligning to that column, and how many align to none of the three")
     print("(no call, which is not evidence of catalytic loss), by subfamily:")
     for sub in sorted(by_sub):
         if substituted[sub] or no_call[sub]:
             print(f"  {sub}: {substituted[sub]} substituted, {no_call[sub]} no call")
+    print()
+    print(f"Of those {sum(substituted.values())} leaves, these keep every residue they")
+    print("align to and are unaligned at the rest, so they carry no substitution:")
+    for line in sorted(partly_uncalled):
+        print(line)
     print()
     print("Subfamilies by how the triad stands:")
     whole = [s for s in sorted(by_sub) if intact[s] == len(by_sub[s])]

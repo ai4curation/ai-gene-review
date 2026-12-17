@@ -53,7 +53,7 @@ A zero in the first tally does not by itself mean catalytic loss. A leaf scores
 zero when its residues are substituted and also when nothing in it aligns to the
 catalytic columns, and those are different claims: the first is evidence of loss,
 the second is absence of evidence. The second tally separates them, and the
-distinction matters for exactly one subfamily.
+distinction decides the reading of exactly one subfamily.
 
 SF61's two leaves, chimpanzee A0A2K6I215 and gorilla G3QR85, read
 `His12=gap Lys41=gap His119=gap`. They are short predicted entries in the
@@ -64,6 +64,17 @@ the review asserts nothing about it. Every leaf of the five genuinely dead
 subfamilies, by contrast, carries at least one real substitution: SF20 has no gaps
 at all, and in SF11, SF14, SF22 and SF63 the gapped leaves still show Pro, Ile,
 Val, Glu or Phe at the other positions.
+
+The same conflation survives in milder form inside the second tally's first
+count, which holds every leaf that is neither wholly intact nor wholly uncalled.
+Three leaves there keep both residues they align to and are unaligned only at
+His119: cat A0A2I2UVI5 (SF31), pig A0A5G2R360 and horse F7ATC2 (SF53). The
+script now lists them below the tally so they are not read as substitutions.
+These three are in fact every non-intact leaf of those two subfamilies, SF31's
+one and SF53's two, so neither carries a substitution anywhere: both are
+conserved as far as they align. None of the three is cited in the review, which
+reports both subfamilies only as intact in most leaves, SF31 8 of 9 and SF53 12
+of 14, so no verdict rests on the distinction here.
 
 ## What this supports and what it does not
 
