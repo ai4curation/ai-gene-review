@@ -19,8 +19,10 @@ vertebrate branch `PTN000240382`, one step below the node; the tunicate branch
 Seed spread alone cannot settle whether the root placement is too deep. This
 survey asks instead whether the tunicate branch retains the sequence feature
 that gap junction channel activity depends on: the six extracellular cysteines,
-three in each extracellular loop, whose three inter-hemichannel disulfide bonds
-dock two hemichannels into a channel.
+three in each extracellular loop, paired as three disulfide bonds that brace the
+two loops against each other and hold the docking surface in shape. UniProt
+marks none of the connexin 26 bonds `/interchain`: they are intrachain, between
+E1 and E2 of one subunit, and connexon-connexon docking itself is non-covalent.
 
 ## Method
 
