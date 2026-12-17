@@ -9,3 +9,9 @@ Banci et al. solved the structure of human CHCHD7. Its third helix packs against
 The production GO-CAM activity index contains no Q9BUK0 entry. The existing complex IV assembly module describes experimentally positioned assembly factors. The available human experiments locate and characterize CHCHD7 but do not place it at a particular step in that module.
 
 The automated research providers were unavailable for this session. Primary papers, the original MitoCoP workbook and the release 19.0 PAINT tree were reviewed manually.
+
+## Cox23 donor evidence
+
+The COX23 review assigns GO:0033617 to the yeast deletion and suppressor observations. Dela Cruz et al. found that Cox1-I101F restores oxidase activity and respiration in the absence of Cox23. The bypass implicates a Cox1 maturation step and leaves the molecular contact open. The same uncertainty about biochemical activity applies to the human ortholog. [Cox23 suppressor study](https://pubmed.ncbi.nlm.nih.gov/28357365/)
+
+Vögtle et al. discuss yeast Cox23 among known IMS proteins for which a GFP survey gave cytosolic or nuclear locations. Barros et al. recovered Cox23 in both the IMS and the postmitochondrial supernatant. Longen et al. assessed respiratory-chain phenotypes across yeast twin-CX9C deletion strains. The complex IV-specific evidence for Cox23 comes from the individual mutant and suppressor studies. [IMS proteomics](https://pubmed.ncbi.nlm.nih.gov/22984289/) · [Yeast twin-CX9C survey](https://pubmed.ncbi.nlm.nih.gov/19703468/) · [Cox23 fractionation](https://pubmed.ncbi.nlm.nih.gov/15145942/)
