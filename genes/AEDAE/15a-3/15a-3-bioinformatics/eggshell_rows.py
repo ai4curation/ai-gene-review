@@ -1,7 +1,7 @@
 """Extract the Q16G12 entries from Marinotti et al., Additional file 1.
 
 Usage: python eggshell_rows.py 1471-213X-14-15-S1.xls > eggshell_rows.tsv
-Requires xlrd. The gene notes link to the source and describe the measurements.
+See RESULTS.md for the input, output fields and interpretation.
 """
 
 import csv
@@ -24,7 +24,7 @@ def main(workbook_path: Path) -> None:
     for row in range(sheet.nrows):
         heading, accession, description = sheet.row_values(row, 0, 3)
         if str(heading).startswith("Gel slice "):
-            gel_slice = heading
+            gel_slice = heading.removeprefix("Gel slice ")
         if accession == "Q16G12":
             writer.writerow([row + 1, gel_slice, accession, description])
 
