@@ -27,3 +27,24 @@ Points for the nucleokinesis module:
 - Module says kinesin-1 restrains nuclear movement (inhibition accelerates migration; cortex,
   PMID:32619477). In cerebellar granule neurons PMID:39115447 finds both motor-binding sites are
   required and kinesin contributes productively; the relationship appears cell-type dependent.
+
+## 2026-11-03 ORGANELLES batch 4 (mitochondrion rows)
+
+- Rows: GO:0005739 IDA (PMID:15671068) and IEA (GO_REF:0000044, SL-0173), located_in. Both stay KEEP_AS_NON_CORE; reasons extended.
+- PMID:15671068 is abstract-only in the cache and Europe PMC has no full text. Immunogold EM with three epitope antibodies [PMID:15671068 "detected nesprin-2 isoforms at multiple locations including intranuclear foci, both membranes of the NE, mitochondria, sarcomeric structures and plasma membrane foci"]. The curator's organelle call is deferred to (rule 2).
+- UniProt lists "Mitochondrion." without an evidence tag, beside locations tagged with PMID:15671068; the SL-0173 mapping is sound.
+- Outcome: root only. The KASH tail anchor is placed by UniProt in the outer nuclear and SR membranes, not mitochondria; nothing resolves a mitochondrial sub-compartment or the isoform involved.
+
+## 2026-12-12 MECHANOBIOLOGY Batch C alignment
+
+- SYNE2 is the best defined actin/TAN-line KASH anchor in the Batch C LINC layer. Keep the direct molecular
+  function as GO:0140444 cytoskeleton-nuclear membrane anchor activity at GO:0005640 nuclear outer membrane,
+  with GO:0106094 LINC complex membership and the existing nuclear-migration process rows.
+- PMID:20724637 used mouse NIH3T3 fibroblasts to show nesprin-2G and SUN2 TAN lines linking the nucleus to
+  retrograde dorsal actin cables; the paper explicitly interprets those arrays as transmitting retrograde
+  actin-flow force to the nucleus. This supports LINC force transmission and GO:0031022 nuclear migration
+  along microfilament, not first-step GO:0050982 detection of mechanical stimulus.
+- PMID:18396275 supports the shared LINC bridge through KASH2 binding to SUN1/SUN2 and through bulk LINC
+  disruption weakening fibroblast mechanical stiffness. Treat ESCRT-mediated counteraction of nesprin-2G
+  mechanical force during nuclear-envelope repair (PMID:34818527) as a peripheral interaction context unless
+  a row specifically addresses nuclear-envelope repair.

@@ -55,7 +55,17 @@ cover (see "Do not add what curators deliberately declined to add" in CLAUDE.md)
   and my gene does not", name two or three other gene products in the **same role**
   relative to the same kind of process and query whether they carry it. A systematic
   absence across species and MODs is a convention you have not identified yet, not a
-  curation lapse. Check the term's parents too: a process under `GO:0006508 proteolysis`
+  curation lapse. **A negative result is the fragile one, because it is the one that
+  licenses the strong conclusion, so confirm the query can return a positive before you
+  trust it** — query the term id directly, or run it against a gene you know carries the
+  term. A malformed query returns a clean, confident, false absence and does not look
+  like an error; a result too tidy to be curation usually is not curation. (This has
+  happened: a GZMB review declined `GO:0042742` on a reported absence across all four
+  granule effectors, from a query that filtered on a field it returned empty. GNLY
+  carries that term by IDA.) A positive result does not compel the annotation either:
+  comparators show whether a convention exists, never that your gene does the work, and
+  the participation test still governs. Check the term's parents too: a process under
+  `GO:0006508 proteolysis`
   names whatever does the cleaving, which is the substrate itself in the autoprocessing
   case (`GO:0016540`) and otherwise is not.
 
@@ -97,6 +107,41 @@ evidence and, where a PAINT node is at fault, a `pruned_node_id` matching a nega
 `node_assessment`. The exception is the family's judgement on that member, so the gene
 review's `REMOVE` then agrees with it. Do not downgrade a justified `REMOVE` to
 `MARK_AS_OVER_ANNOTATED` just to silence the check.
+
+**Read the tree before you overrule an IBA.** The GOA row gives the node id and the seed
+ids, nothing else. Run `just phylo <organism> <GENE>` (it needs `just fetch-panther-release`
+once per machine). It writes `GENE-phylo.yaml`, which states for every IBA row what the
+PAINT curator had in view:
+
+- where the PAINT node sits (speciation, duplication or transfer; taxon; leaves, species
+  and subfamilies below it) and how many steps and duplications separate it from the gene;
+- whether the seeds bracket the node or all sit in one branch below it, and whether the
+  gene is inside the clade the seeds span;
+- how each seed is related to the gene by the tree (one-to-one ortholog, ortholog across
+  later duplications, ortholog across horizontal-transfer nodes, paralog, xenolog), their
+  tree distance, and their identity and coverage in the family alignment;
+- PAINT losses on the path, and the family's curated residue sites read off the alignment.
+
+A `REMOVE` or `MARK_AS_OVER_ANNOTATED` on an IBA row argues with a placement, so it quotes
+that row's `summary` in `supported_by` (start the quote at the term id), with
+`reference_id: file:<organism>/<GENE>/<GENE>-phylo.yaml`. Say in `reason` what the tree
+shows and how it bears on the verdict. If the tree does not support the verdict (a
+one-to-one ortholog seed, no duplication on the path, the gene inside the seed clade),
+the verdict needs other evidence or needs changing; do not drop the citation instead.
+Validation warns on an overruled IBA row without it (`missing_tree_evidence`).
+
+Quote the sentences of the summary that stand against your verdict as well, and answer
+them in `reason`: that the gene is itself a seed, that it is inside the clade the seeds
+span, that seeds share its own branch below the node, or (when you call the row
+`WRONG_ORTHOLOG_OR_PARALOG`) that every seed is an ortholog by the tree. A verdict can
+hold in spite of any of these; a quote that steps around them is a selected slice of the
+tree, and validation warns (`tree_evidence_adverse_unquoted`). When you mean a branch, name
+its node: the branch directly below the PAINT node and the gene's own small clade many
+steps down are different things. An ortholog call does not refute an argument that the
+family or subfamily placement is itself wrong, because the call is read from that
+placement. List the extract under the review's `references`. Positions
+in the extract are in each protein's own numbering. Never count residues along a PANTHER
+alignment row: the rows leave out unaligned stretches. See `docs/phylo.md`.
 
 **Check the PAINT losses on the gene's lineage.** Run `just paint-losses <organism> <GENE>`
 before judging IBA rows. It lists every IRD or IKR whose PANTHER node lies above the gene,
@@ -245,6 +290,14 @@ experimental annotations whose full text you have not read.
      Apply this policy to new reviews and to annotations touched during re-review.
      Older untouched reviews may retain legacy actions; migrate those when they
      are re-reviewed rather than treating their presence as an exception.
+   - **High-throughput knockout screens (IMPC/KOMP/EUCOMM, Sanger MGP) report
+     organism-level phenotypes.** Such a result supports at most an organism-level
+     process row, usually `KEEP_AS_NON_CORE`, and never a molecular-function or
+     `core_functions` claim without a separate assay of the product. Lethality alone
+     says the gene is required, not what it does. The converse also holds: a screen
+     with no significant call across many tests is a tested absence of phenotype
+     for those systems, usable when downgrading process rows (as `human/ARHGAP4`
+     does), but not evidence against a molecular function. See `projects/IMPC.md`.
    - Consider specificity - terms that are too general should be modified to more specific functions
    - Watch for overly specific or contorted terms that might need generalization
    - Evaluate whether annotations truly represent core vs. peripheral functions

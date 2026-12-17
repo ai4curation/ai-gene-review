@@ -57,6 +57,12 @@ CANNOT_REJECT = {
         "a site with neither its own anchor nor a family reference_protein is "
         "incomplete, not contradicted, so this check reports UNRESOLVED by design"
     ),
+    "NODE_TREE_EVIDENCE": (
+        "a verdict that disputes a PAINT placement without quoting a tree listing is "
+        "unsupported, not contradicted: the verdict may be right, and only reading the "
+        "tree can say. Whether a quoted listing really contains the quote is the quote "
+        "validator's job, and that check does fail"
+    ),
 }
 
 #: The validator test modules whose execution defines coverage.
@@ -64,6 +70,7 @@ VALIDATOR_TESTS = [
     "tests/test_family_residue_validator.py",
     "tests/test_gene_residue_claims.py",
     "tests/test_family_gene_crosscheck.py",
+    "tests/test_family_proposed_actions.py",
 ]
 
 VALIDATOR_SOURCES = [

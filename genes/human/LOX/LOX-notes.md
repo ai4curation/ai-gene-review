@@ -104,3 +104,11 @@ localization directly support that core. Released-propeptide signaling and
 overexpression-dependent nuclear localization should remain non-core and retain their
 tested-fragment and cellular-context qualifiers. Human thoracic-aortic disease supports
 physiological importance but is not itself a molecular function.
+
+## Mechanobiology Batch E pass - 2026-11-29
+
+LOX fits Batch E as a matrix-mechanics modifier. It is not a direct sensor of stretch, shear, or membrane tension; its direct function is the extracellular copper/LTQ oxidation of selected collagen and elastin lysines that produces aldehydes for covalent cross-links. The existing core `GO:0004720` protein-lysine 6-oxidase activity with `GO:0018057` peptidyl-lysine oxidation, `GO:0030199` collagen fibril organization, and `GO:0048251` elastic fiber assembly already captures that GO-level mechanism.
+
+The mechanical consequence is material remodeling of the fibrous extracellular matrix: collagen and elastin cross-links stabilize fibrils and elastic fibers, and loss of LOX activity compromises aortic-wall matrix integrity. That downstream mechanics should be represented through the cross-linking mechanism here, not by adding a generic response-to-mechanical-stimulus or fibrosis annotation to LOX.
+
+I added a stiffness-focused suggested question to separate site-resolved LOX biochemistry from the tissue-scale mechanical phenotypes that also depend on substrate abundance, LOXL paralogs, collagen/elastin composition, and remodeling by other matrix enzymes.

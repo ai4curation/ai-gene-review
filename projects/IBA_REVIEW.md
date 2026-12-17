@@ -3,7 +3,7 @@ title: "IBA Annotation Quality Project"
 collections: [HOMOLOGY_PROPAGATION, FUNCTION_PREDICTION]
 maturity: MATURE
 tags: [PIPELINE, FLAGSHIP]
-species: [human, CANAL, MYCTU, VIBCH, SCHPO, ECOLI, mouse, rat, worm, yeast, ANOGA, POPTR, DANRE, DICDI, NEUCR, SHEON]
+species: [human, CANAL, MYCTU, VIBCH, SCHPO, ECOLI, mouse, rat, worm, yeast, ANOGA, POPTR, DANRE, DICDI, NEUCR, PSEAE, SHEON]
 genes:
   - DNAH12
   - cao-1
@@ -83,6 +83,32 @@ genes:
   - gei-17
   - sta-1
   - ccmC
+  - estA
+  - lap
+  - fleN
+  - pqsH
+  - PA5458
+  - pilU
+  - hutI
+  - wbpD
+  - PA3760
+  - pilM
+  - PA1055
+  - PA1057
+  - thiI
+  - PA0920
+  - liuC
+  - lasI
+  - cysB
+  - ptrB
+  - lhpL
+  - znuC
+  - pchB
+  - nirJ
+  - fur
+  - mucB
+  - phzC1
+autolink_exclude: [III, PTS, pvdE, fruB, ptsP]
 manifest:
   slides:
     - href: IBA_REVIEW/slides/IBA_REVIEW-slides.html
@@ -92,7 +118,10 @@ manifest:
       title: Project brief
     - href: https://claude.ai/artifact/4MLfbbbWWnLchDvspwdPuM
       title: JAK-STAT briefing
+    - href: https://claude.ai/artifact/44UaWpaBByrMaZcALkgq5R
+      title: PseudoCAP seed audit
       description: AI generated
+index_group: CROSS_CUTTING
 ---
 
 # IBA Annotation Quality Project
@@ -100,9 +129,9 @@ manifest:
 **Bottom line:** IBA annotations transfer GO terms along PANTHER family trees
 from experimentally studied proteins to their relatives, and they make up a
 large share of GO for most genomes. Working from gene reviews, we catalogued
-where those transfers go wrong and why: 15 recurring failure patterns (such as
+where those transfers go wrong and why: 16 recurring failure patterns (such as
 pseudo-enzymes that keep a catalytic term, neo-functionalized subfamilies,
-wrong-paralog and cross-kingdom transfers) plus one positive control, 53 worked cases in the
+wrong-paralog and cross-kingdom transfers) plus one positive control, 79 worked cases in the
 table below, and a structured `propagation_review` vocabulary (root cause,
 failure modes, per-source status) that reviews now use; 691 gene reviews
 carried 3,580 such blocks as of 2026-09-26. We did this because an IBA error at a family node
@@ -112,6 +141,14 @@ curated core molecular functions (across 423 genes) have no IBA support at
 all. A corpus-wide re-review started on 2026-09-20 over 3,427 genes and 11,829
 propagated annotations; 81 genes are reviewed and 65 await adjudication
 ([rereview-2026-09-20](IBA_REVIEW/rereview-2026-09-20/README.md)).
+Until 2026-11 these verdicts were made from the GOA row alone, which carries a node id
+and a seed list: a census found a tree or alignment artifact behind 4.5% of the IBA rows
+we had overruled. Each review can now read the PANTHER tree and family alignment for its
+own rows (`just phylo`), an overruled IBA row is asked to quote it, including what in it
+stands against the verdict, and a join of all 31,805 reviewed IBA rows with their tree
+facts shows where our verdicts and the tree
+agree and where they do not
+([tree and alignment evidence](IBA_REVIEW/tree-evidence.md)).
 
 ## Overview
 
@@ -120,10 +157,17 @@ propagated annotations; 81 genes are reviewed and 65 await adjudication
 > Consistency audit of the structured `propagation_review` blocks across all 1843 rows:
 > [IBA_REVIEW/propagation-review-audit.md](IBA_REVIEW/propagation-review-audit.md).
 >
+> Tree and alignment evidence behind the verdicts, what it corrected in this page's own
+> examples, and the rows to re-review: [IBA_REVIEW/tree-evidence.md](IBA_REVIEW/tree-evidence.md).
+>
 > External check: [RAR_MISANNOTATION](RAR_MISANNOTATION.md) re-examines Wei *et al.* 2020
 > (PMID:32470107), which reported IBA as the leading non-IEA source of taxon-inconsistent
 > annotations. Most of its 290 flagged pairs are now gone from GOA; its plant lipid A flags
 > are refuted by experiment.
+>
+> Spin-off: [TRANSPOSON_DERIVED_ANNOTATIONS](TRANSPOSON_DERIVED_ANNOTATIONS.md) follows PAINT nodes
+> that carry host-gene biology to transposable-element ORFs (issue 12 below), starting from a
+> node that gives fly Pericardin's heart terms to 2,072 reverse-transcriptase ORFs.
 
 This project examines the quality of IBA (Inferred from Biological Aspect of Ancestor) annotations discovered through AI-assisted gene review. IBA annotations use phylogenetic trees to transfer function from characterized proteins to uncharacterized orthologs.
 
@@ -134,10 +178,59 @@ While IBA is a powerful curation tool, it can produce problematic annotations wh
 4. **Over-generalization** - Broad terms transferred when specific functions differ
 
 This project covers **both directions** of IBA quality: most of the page catalogs
-where IBA is *wrong* (over-annotation, patterns 1–16), while
+where IBA is *wrong* (over-annotation, patterns 1–21) and where removing one is
+wrong (pattern 22), while
 [IBA Incompleteness](#iba-incompleteness-core-function-that-iba-fails-to-propagate)
 quantifies where IBA *under-calls* established biology — 511 curated human core
 molecular functions that IBA alone would miss.
+
+## What needs action now
+
+The open work on IBAs, as of the November 2026 re-review of every removal
+([how it was done](IBA_REVIEW/HISTORY.md)).
+
+**For PAINT curators: 515 change requests in 304 families.** One line each in
+[paint_requests.tsv](IBA_REVIEW/rereview-2026-11-21/paint_requests.tsv), with the node, the
+term, the change and the reviewed genes it affects.
+
+| Request | Count | When it is asked for |
+|---|---:|---|
+| Add a loss (IRD) at a named clade | 325 | The function is lost or replaced in the target's clade |
+| Move the IBD down to the seeded clade | 131 | Every seed sits in one child of the node and the target in another |
+| Retire the IBD | 44 | The seed annotation the node rests on is itself wrong |
+| Add a loss from key residues (IKR) | 14 | Catalytic or binding residues are gone |
+| Move an existing loss | 1 | A recorded loss covers more of the clade than the evidence does |
+
+The requests that reach the most reviewed genes:
+
+| Family | Node | Term | Request |
+|---|---|---|---|
+| PTHR10572 | PTN000060347 | peroxisomal membrane (HMG-CoA reductases) | move to the animal clade PTN000832033 |
+| PTHR10921 | PTN000100519 | kinesin complex (NDE1 and NDEL1 family) | retire: the seed paper describes Ndel1 as kinesin cargo |
+| PTHR24119 | PTN001191022 | endoplasmic reticulum and plasma membrane (ACBD6) | move to PTN001152722 |
+| PTHR10676 | PTN000743491 | dynein light intermediate chain binding | move to the cytoplasmic dynein 1 clade PTN000072732 |
+| PTHR13964 | PTN000359478 | transcription cis-regulatory region binding (ARID4) | move to PTN009015189 |
+
+**For the annotating groups: 46 requests rest on a seed that looks wrong.** They are the
+lines of the same file with `BAD_SEED` among their grounds. Where the seed paper was read only as an
+abstract, the batch record says so, and those are queries, not confirmed errors.
+
+**For PANTHER: five leaves in four families sit in the wrong tree**, which no PAINT change can fix:
+human NTN1 and NTN3 in the POU family, yeast CDC4 in the Utp13 family, worm `ccep-290`
+beside the SMC2 condensin subunit, and poplar chloroplast `atpB` on a V-ATPase leaf. Each
+inherits a whole family's terms.
+
+**For reviewers here:**
+
+- A `REMOVE` on an IBA must name a ground that can be checked on the tree: loss in the
+  target's clade, a misplaced IBD, a bad seed, or a term foreign to the lineage. Print the
+  tree first: `uv run python projects/IBA_REVIEW/rereview-2026-11-21/treeview.py <organism> <gene> <GO id>`.
+- Seventeen family reviews now disagree with a gene-level verdict or are out of date. They
+  are listed, with what each misses, in the
+  [re-review record](IBA_REVIEW/rereview-2026-11-21/README.md#open-items).
+- 658 removals are open predictions about PAINT. Re-run
+  `projects/IBA_REVIEW/rereview-2026-11-21/upstream_outcomes.py` after each PAINT snapshot
+  to see which ones PAINT has made.
 
 ## Propagation Taxonomy and Checklist
 
@@ -228,6 +321,16 @@ GRPEL1 co-donor, and `Gulo GO:0016491` said the same while carrying seven gene d
 spanning fungi, plants and bacteria. Both now enumerate their full `WITH/FROM`.
 
 ### Resolving a donor before calling it unresolvable
+
+**Start with the gene's phylo extract.** `GENE-phylo.yaml` (`just phylo <org> <GENE>`)
+lists every seed of every IBA row with the tree leaf it resolves to: organism, gene id,
+UniProt accession and subfamily. A PANTHER leaf id carries the MOD id and the accession
+together (`RAT|RGD=1565256|UniProtKB=Q4V898`), so there a MOD-id seed *is* a lookup, not a
+name match, and "resolved" is the right verb for it. The 29,075 reviewed IBA rows placed
+in a PANTHER 19.0 tree carry 198,437 seed tokens, and all but 514 resolve this way. The
+rest of this section, written before the extract existed, applies where a gene has no
+extract or a seed is not a leaf of the release tree. Its `entries.csv` route is still how
+a resolved accession gets its protein name.
 
 `interpro/panther/<FAMILY>/<FAMILY>-entries.csv` is keyed on **UniProt accession** and
 covers the whole family, not just `representative_members`. It gives the protein name,
@@ -840,6 +943,11 @@ grounding exists, and on the target itself.
 
 Before a strong `REMOVE` on an IBA row, record that these checks were done:
 
+- `just phylo <org> <GENE>` was run and the row's `summary` from `GENE-phylo.yaml` is
+  quoted in `supported_by`: where the PAINT node sits, whether the gene is inside the
+  clade the seeds span, how each seed is related to it (one-to-one ortholog, ortholog
+  across later duplications, paralog) and how similar they are in the family alignment.
+  Validation warns when an overruled IBA row lacks it. See [docs/phylo.md](../docs/phylo.md).
 - The GO term definition, aspect, qualifier, and taxon constraints were checked.
 - The GOA `WITH/FROM` field was read and the PANTHER `PTN...` node and seed
   proteins were recorded.
@@ -915,11 +1023,14 @@ ubiquitin terms.
 |----------|--------------|-------------------------|
 | EC Number | **4.4.1.1** (lyase) | 2.5.1.47 (transferase) |
 | Reaction | L-Cys → H2S + pyruvate | O-Ac-Ser + H2S → L-Cys |
-| Branch length | **0.528** (longest) | 0.402-0.458 |
+| Position in the PANTHER 19.0 tree | own branch below the root duplication (PTN008304321, 15 leaves in 11 species) | three of the other four branches below the same duplication |
+| Seeds of the root IBD | **none** | all 19 |
 | Seq identity to synthases | **~24%** | 40-43% between each other |
 | Active site motif | **ASSGST** | PTSGNTG |
 
-The subfamily SF135 shares only 24% identity with synthases - less than synthases share with each other (43%). The longest branch length indicates maximum divergence and neo-functionalization.
+The term sits on the family root, which the PANTHER 19.0 tree marks as a duplication that predates LUCA, with five branches below it. All 19 seeds lie in three of the other four branches and none in the Cds1 branch, so every seed is a paralog of Cds1, and *M. tuberculosis* Cds1 is 21-27% identical to them in the family alignment (`genes/MYCTU/cds1/cds1-phylo.yaml`). SF135 shares less identity with the synthases than they share with each other (43%).
+
+*Correction (2026-11): this section used to call the Cds1 branch the longest from the root and read that as the sign of neo-functionalization. It is the second longest: 0.528, against 0.659 for the threonine synthase branch. Branch length was never the evidence; the seed distribution is. See [tree and alignment evidence](IBA_REVIEW/tree-evidence.md).*
 
 ### 5. Paralog/Secondary Activity Transfer
 
@@ -997,7 +1108,7 @@ as a secondary function.
 - **ALDH1L1 (rat)** — `GO:0005739` (mitochondrion): UniProt names it *Cytosolic 10-formyltetrahydrofolate dehydrogenase* with `SUBCELLULAR LOCATION: Cytoplasm, cytosol` and a cytosol IDA. Mitochondrial one-carbon oxidation is the job of the distinct paralog **ALDH1L2**.
 - **HMGCS2 (rat)** — `GO:0010142` (farnesyl-PP biosynthesis, mevalonate pathway): a **paralog-pathway conflation**. The IBA comes from a PANTHER node (PTN000222418) that lumps the HMGCS paralogs. The cytosolic paralog **HMGCS1** feeds mevalonate→FPP→sterol/isoprenoid synthesis; mitochondrial HMGCS2's HMG-CoA is cleaved by HMG-CoA lyase to acetoacetate (ketogenesis). The shared HMG-CoA-synthase *reaction* is correctly classified under mevalonate biosynthesis (UniProt UniPathway tag), but assigning HMGCS2 to **FPP/isoprenoid** biosynthesis follows the wrong paralog's flux — an over-annotation. *(Nuance: the enzymatic step is real, so this is paralog over-annotation, not a fabricated activity.)*
 - **PEX2 (human)** — `GO:0016593` (Cdc73/Paf1 complex): PEX2 is a peroxisomal RING E3 ligase for PEX5 retrotranslocation (UniProt) and has no role in RNA Pol II transcription elongation, so membership in the Cdc73/Paf1 complex is clearly wrong. *(Caveat: the cause is unconfirmed — the IBA WITH/FROM is a PANTHER node, not a PAF1 gene. A legacy synonym collision — PEX2's old name "PAF1"/Peroxisome Assembly Factor 1 vs the unrelated transcription factor PAF1 — is a plausible but unverified explanation.)*
-- **CIRBP (human)** — `GO:0005681` (spliceosomal complex) + `GO:0000398` (mRNA splicing, via spliceosome): the cold-inducible RNA-binding protein CIRBP shares only the N-terminal RRM with the transformer-2/RBMX splicing factors that anchor these terms. PANTHER PAINT shows the splicing IBD sits at ancestral node **PTN000391532** (seeded by TRA2A, TRA2B, RBMX, *Drosophila* tra2, rat Tra2 — all bona fide splicing factors), while CIRBP's own subfamily node **PTN008729690** carries only `mRNA binding`. CIRBP has no experimental splicing evidence; its function is 3'-UTR binding, mRNA stabilization and translational control. A non-enzyme instance of complex-membership over-transfer across a functional-divergence boundary. *(See Featured Example and `interpro/panther/PTHR48034/PTHR48034-review.md`.)*
+- **CIRBP (human)** — `GO:0005681` (spliceosomal complex) + `GO:0000398` (mRNA splicing, via spliceosome): the cold-inducible RNA-binding protein CIRBP shares only the N-terminal RRM with the transformer-2/RBMX splicing factors that anchor these terms. PANTHER PAINT shows the splicing IBD sits at ancestral node **PTN000391532** (seeded by TRA2A, TRA2B, RBMX, *Drosophila* tra2 and the rat RBMX-family proteins Rbmx and Rbmxrtl), while the family root **PTN008729690** carries only `mRNA binding`. In the PANTHER 19.0 tree PTN000391532 is a speciation node at Eukaryota one step below the root, covering 373 of the family's 405 leaves. CIRBP is inside the clade the seeds span, and all of them share its branch directly below that node; a duplication separates it from each of them, and CIRBP and RBM3 have their own clade 14 steps further down (**PTN008483167**, 45 leaves), which holds no splicing seed. CIRBP has no experimental splicing evidence; its function is 3'-UTR binding, mRNA stabilization and translational control. A non-enzyme instance of complex-membership over-transfer across a functional-divergence boundary. *(See Featured Example and `interpro/panther/PTHR48034/PTHR48034-review.md`.)*
 - **Lesson**: complex membership, compartment, and downstream pathway are not conserved across paralogs even when the fold/reaction is; verify the protein actually occupies the annotated complex/compartment and that its product reaches the annotated pathway.
 
 ### 11. Substrate Over-Propagation From a Multi-Specificity Enzyme Family
@@ -1039,6 +1150,7 @@ as a secondary function.
 - **NTN1 / NTN3 (human)** — `GO:0000981`/`GO:0006357`/`GO:0000978` (DNA-binding transcription-factor activity, Pol II transcription regulation, cis-regulatory DNA binding): Netrins are **secreted** axon-guidance cues (UniProt: extracellular; PANTHER PTHR10574 Netrin/Laminin) with no DNA-binding domain — yet they carry nuclear **POU-domain transcription-factor** IBAs. The WITH/FROM proves it: the source list is POU-domain TFs (POU2F1 P14859, POU1F1 P28069, POU4F1 Q12837, POU4F3 Q15319, …). A secreted protein cannot be a Pol II transcription factor; this is a phylogenetic grouping error.
 - **NOTCH1 (human)** — `GO:0007411` (axon guidance): the WITH/FROM is **SLIT1/2/3** (O75093, O94813, O75094). NOTCH1 signals in neurogenesis but axon guidance is a SLIT function transferred across an over-broad node.
 - **IL23R (human)** — `GO:0004925` (prolactin receptor activity), `GO:0017046` (peptide hormone binding): the WITH/FROM is **PRLR** (P16471). IL23R is a type-I cytokine receptor that binds the cytokine IL-23, not the hormone prolactin; the superfamily node is too broad.
+- **Transposon ORFs (many species)** — `GO:0007508` larval heart development, `GO:0061343`, `GO:0031012`: PAINT node PTN008655974 carries fly Pericardin's terms to reverse-transcriptase ORFs because PANTHER PTHR33395 groups Pericardin (SF21) with "REVERSE TRANSCRIPTASE DOMAIN-CONTAINING PROTEIN" (SF22); 2,072 rows (QuickGO, 2026-11-23). Followed up in [Transposon-derived proteins](TRANSPOSON_DERIVED_ANNOTATIONS.md).
 
 **Tier B — wrong paralog** (subtle; the source is a close relative with a different function):
 - **ABRAXAS1 (human)** — `GO:0090307`/`GO:0008608`/`GO:0008017` (mitotic spindle assembly, spindle–kinetochore attachment, microtubule binding): every one of these IBAs traces via WITH/FROM to **`UniProtKB:Q15018` = ABRAXAS2** (ABRO1, the BRISC-complex paralog). ABRAXAS1 is a nuclear BRCA1-A DNA-damage scaffold; the spindle/MT biology belongs to ABRAXAS2.
@@ -1080,7 +1192,7 @@ as a secondary function.
 - **gei-17 (worm, PTHR10782)** — `GO:0046426` (negative regulation of receptor signaling pathway via JAK-STAT): the IBD sits on the eumetazoan PIAS node **PTN000845825**, seeded by human PIAS1 (STAT1 inhibition) and fly Su(var)2-10 — sound for both. GEI-17 inherits it through the ecdysozoan branch, but *C. elegans* has **no conserved JAK homolog** and its STAT STA-1 acts JAK-independently (PMID:28874466). Same nematode gap as sta-2 below it, but reached from the *regulator* side: the inherited term regulates a pathway the organism lacks. The fix is an IRD on the nematode branch (the [PTHR10782 FamilyReview](../interpro/panther/PTHR10782/PTHR10782-review.yaml) rates the node `NEEDS_PRUNING`), not removal from the node, since the node also carries the valid fly seed. SF94 holds both GEI-17 and the fly seed, so no subfamily-level scope can separate them; the family review records GEI-17 as a **member exception** (`member_exceptions` on the term assessment, anchored to the `NEEDS_PRUNING` node), which is what lets the gene review `REMOVE` the row without the family/gene cross-check reporting a disagreement. This is the general pattern for a loss on a branch that PANTHER's subfamilies do not split. The sibling IBD on the same node, `GO:0140416` transcription regulator inhibitor activity, is left UNDECIDED on GEI-17. The term covers inhibition by binding *or* post-translational modification, so ligase-dependent inhibition is within it. An OpenScientist analysis ruled out a binding route through the SAP domain (GEI-17 has none, and human PIAS1 does not need it; PMID:24036127). Binding through PIAS1's SIM-adjacent acidic module is not excluded, since GEI-17 keeps an equivalent module at the same position after the SP-RING (`genes/worm/gei-17/gei-17-bioinformatics/RESULTS.md`). GEI-17 also inhibits the piRNA USTC transcription complex in a SUMOylation-dependent way (PMID:40316696, abstract only), so the modification route is plausible but not shown. An earlier version of the gene review marked this over-annotated on a misreading of the term definition.
 - **fshr-1 (worm)** — `GO:0009755` (hormone-mediated signaling): *C. elegans* lacks gonadotropins (FSH/LH/TSH); FSHR-1 functions in innate immunity/stress.
 - **HEN1 (Arabidopsis)** — `GO:0034587` (piRNA processing): piRNAs are metazoan; plant HEN1 methylates miRNA/siRNA duplexes. Over-transfer from the metazoan HEN1/HENMT1 context.
-- **The JAK-STAT cluster (worm sta-1, sta-2, gei-17; Dictyostelium statA, statC) — one structural cause.** The [STAT family review](../interpro/panther/PTHR11801/PTHR11801-review.yaml) places the STAT JAK-STAT IBD on **PTN000927860, the Unikonts node**, though its seeds support only Bilateria (`TOO_DEEP`); the [JAK family review](../interpro/panther/PTHR45807/PTHR45807-review.yaml) shows JAKs are animal-only (PANTHER root at Eumetazoa, no nematode or amoebozoan leaf). The term sits where STATs arose, the pathway arose with JAKs, so every lineage that kept STATs without JAKs inherits it. Per-gene REMOVEs and PAINT IRDs treat the symptoms; the class-level fix is a GO taxon constraint on `GO:0007259` and `GO:0046425`, proposed with evidence in [TAXON_PATHWAY_VARIANCE](TAXON_PATHWAY_VARIANCE.md) (TPV-001 to TPV-003). A public briefing written for GO editors and PAINT curators summarises the whole case: [JAK-STAT Without JAK](https://claude.ai/artifact/4MLfbbbWWnLchDvspwdPuM). The same review pair found the reverse error too: a PAINT IRD that wrongly says **TYK2 lost** JAK-STAT signaling (PTN002910252, rated `WRONG_NODE` against TYK2's own IDA evidence).
+- **The JAK-STAT cluster (worm sta-1, sta-2, gei-17; Dictyostelium statA, statC) — one structural cause.** The [STAT family review](../interpro/panther/PTHR11801/PTHR11801-review.yaml) places the STAT JAK-STAT IBD on **PTN000927860, the Unikonts node**, though its seeds support only Bilateria (`TOO_DEEP`); the [JAK family review](../interpro/panther/PTHR45807/PTHR45807-review.yaml) shows JAKs are animal-only (PANTHER root at Eumetazoa, no nematode or amoebozoan leaf). The term sits where STATs arose, the pathway arose with JAKs, so every lineage that kept STATs without JAKs inherits it. Per-gene REMOVEs and PAINT IRDs treat the symptoms; the class-level fix is a GO taxon constraint on `GO:0007259` and `GO:0046425`, proposed with evidence in [TAXON_PATHWAY_VARIANCE](TAXON_PATHWAY_VARIANCE.md) (TPV-001 to TPV-003) and accepted by GO in [go-ontology#32689](https://github.com/geneontology/go-ontology/issues/32689) (2026-11-03). A public briefing written for GO editors and PAINT curators summarises the whole case: [JAK-STAT Without JAK](https://claude.ai/artifact/4MLfbbbWWnLchDvspwdPuM). The same review pair found the reverse error too: a PAINT IRD that wrongly says **TYK2 lost** JAK-STAT signaling (PTN002910252, rated `WRONG_NODE` against TYK2's own IDA evidence).
 - **Lesson**: check **taxon appropriateness** — does the process even occur in this lineage? GO taxon constraints catch some of these; the WITH/FROM naming a vertebrate/insect source is the tell. Watch especially for organelle-system swaps (plastid↔mitochondrion; cytoplasmic↔axonemal dynein).
 
 ### 15. Regulator / Effector and Direct / Downstream Conflation
@@ -1108,6 +1220,233 @@ as a secondary function.
 **Watch the inter-ontology drag.** A bad molecular function does not stay inside its own aspect: `GO_REF:0000108` derives process terms logically from molecular function, so an MF that should never have existed pulls a BP term along behind it. On ccmC, `GO:0098869` cellular oxidant detoxification arrived as an `IEA` whose only supporting entity is `GO:0004096`. One phenotype row therefore reaches two aspects of a leaf's annotation, and withdrawing the premise has to withdraw the conclusion with it.
 
 **Lesson**: ask what kind of claim the seed row makes before arguing about where the node sits. An experimental evidence code is not an aspect warrant — `IMP` grounds "needed for", and only an assay grounds "does". A sole-seed IBD inherits the seed's weaknesses exactly, so read the donor's own row, its evidence code, and its sibling rows from the same reference before treating a family-wide MF as a phylogenetic judgement at all.
+
+### 17. Seed-Side Errors Found by Auditing One Source: the PseudoCAP Sweep
+
+**The Problem**: Pattern 16 is the clearest case of a wider class. Patterns 1-15 are errors in where a node sits or what it passes
+down; this one is upstream of the tree: the experimental annotation that PAINT
+used as a seed is itself wrong, so the IBD is wrong even at a correctly placed
+node. The commonest form is an IMP row that turns a mutant phenotype into the
+gene's own function. It matters most when the bad row is the node's **only**
+seed, because then nothing else holds the IBD up. Seed-side errors are best
+found by reviewing the seeds of one annotation source, which is what the
+[PSEUDOCAP](PSEUDOCAP.md) project does for *P. aeruginosa* PAO1: 398 PAO1
+proteins carry a PseudoCAP annotation that supports an IBD seeding (522 node
+terms, 51,455 leaf IBAs), and for 139 node terms (4,772 leaf IBAs) the PAO1
+protein is the sole seed. Of those 109 proteins, 106 have full reviews (the
+review files for pvdE, pqsA and PA2403 are still to be written): for 21 the seed is wrong or an indirect phenotype and the IBD should be
+withdrawn or repointed, for 23 the seed is right but the node term does not fit
+the clade, for 30 the claim is true but the seed row misstates its evidence,
+qualifier or reference, and 32 are sound (see [PSEUDOCAP](PSEUDOCAP.md) for the
+per-gene table and the upstream defect reports).
+
+**Examples:**
+- **PSEAE/ccmC (PA1477)**, `GO:0004096` catalase activity on node
+  **PTN001247822** (sole seed, 143 leaf IBAs in 59 taxa, including back onto
+  PSEAE/ccmC). The protein is the six-helix heme-handling membrane subunit of the cytochrome
+  c maturation system and has no catalase domain. The PseudoCAP IMP row records
+  that a *ccmC* mutant has no detectable catalase, which follows from losing
+  heme delivery to the heme catalases. The row also cites the wrong paper
+  (PMID:16824107, *E. coli* CcmABC biochemistry; the phenotypes match the
+  *P. aeruginosa* mutant paper PMID:18174132). The same node's plasma membrane
+  and cytochrome c biosynthesis IBDs rest on *E. coli* seeds and are sound, so
+  the fix is to drop the one term from the node, not to move the node.
+- **estA (PSEAE, PA5112)**, `GO:0008610` lipid biosynthetic process on
+  **PTN005219546** (sole seed, 960 leaf IBAs in 51 taxa). EstA is an
+  outer-membrane autotransporter esterase. The seed rows (UniProt IMP lipid
+  biosynthesis, PseudoCAP IMP glycolipid biosynthesis, both PMID:17631636)
+  record that an *estA* deletion makes little rhamnolipid; the biosynthetic
+  steps are RhlA/B/C and EstA has no activity on their acyl-CoA substrates. The
+  same node's carboxylic ester hydrolase IBD is sound (active-site Ser mutant,
+  kinetics), so again one term should come off a well-placed node.
+- **fleN (PSEAE, PA1454)**, `GO:0005524` ATP binding on **PTN000344128**
+  (sole seed, 149 leaf IBAs in 75 taxa). The term is true (FleN structures with
+  an ATP analogue, PMID:28065505), but the seed is an IDA row on a paper
+  (PMID:10629180) that only reports an ATP-binding sequence motif. The IBD is
+  right for the wrong reason, and needs re-seeding with real evidence before
+  the PseudoCAP row is corrected to ISM.
+- **pvdE (PSEAE, PA2397)**, `GO:0042626` ATPase-coupled transmembrane
+  transporter activity on **PTN000656738** (sole seed, 140 leaf IBAs). The seed
+  is sound (the full-length exporter's mutant fails to move the pyoverdine
+  precursor to the periplasm), but only 6 of the 140 leaves have a
+  transmembrane domain; 126 are stand-alone nucleotide-binding subunits
+  (EcfA/CbiO, ModF, FtsE, plant ABCI). A transporter activity seeded from a
+  fused TMD-NBD exporter does not fit a node made mostly of NBD-only proteins:
+  the term belongs on the PvdE/SyrD clade, or as `contributes_to`.
+- **PA5458 (PSEAE)**, an O-antigen-modifying acyltransferase (PMID:23341552),
+  sole seed of two process IBDs. `GO:0009103` LPS biosynthetic process on
+  **PTN000546841** reaches 31 leaves, 15 in organisms with no LPS (the
+  peptidoglycan O-acetyltransferase OatA of *S. aureus* and *Listeria*,
+  mycobacteria, *Streptomyces*); `GO:0000271` polysaccharide biosynthetic
+  process on **PTN000546715** reaches 113 leaves, 109 of them nematode and
+  oomycete proteins. The seed is fine; the nodes carry a lineage-specific
+  process past the lineage (compare pattern 14).
+- **pqsH (PSEAE, PA2587)**, `GO:0004497` monooxygenase activity on
+  **PTN008173107** (sole seed, 297 leaf IBAs). The seed is sound (purified
+  enzyme, PMID:20662781) and the generic term suits the node, which is the
+  PTHR45934 root. But about 294 of the leaves are plant FAD monooxygenases
+  below a horizontal-transfer node, so a whole plant clade's MF IBA rests on one
+  bacterial enzyme. Sound today; fragile if the seed is ever revised.
+- **pilU (PSEAE, PA0396)**, `GO:0016888` DNA endonuclease activity, producing
+  5'-phosphomonoesters on **PTN000766390** (sole seed). PilU is a PilT-like
+  pilus retraction ATPase. The paper (PMID:18174131) reports ATPase activity of
+  purified PilB, PilT and PilU, and PseudoCAP gave PilB `GO:0016887` ATP
+  hydrolysis activity from it on the same day: the PilU row is a one-digit id
+  slip. The clade's endonuclease IBA exists only because of it. The same
+  GO:0016888 row was also put on fimT, a minor pilin the paper does not
+  describe; fimT seeds no node, so that copy does not propagate.
+- **hutI (PSEAE, PA5092)**, imidazolonepropionase activity on the LUCA-level
+  node **PTN000505272** (sole seed, 52 leaves including human AMDHD1). The term
+  is right, but the only seed is an IMP row on a 1967 pathway paper that
+  predates the gene and does not describe step III. Right answer, no anchor.
+- **thiI (PSEAE, PA5118)**, `GO:0052837` thiazole biosynthetic process on
+  **PTN001804941** (sole seed, 25 leaves). The seed paper (PMID:9209060) is a
+  *Salmonella* genetics study coded as a P. aeruginosa IDA. The node is the ThiI
+  family root, which is mostly short, rhodanese-less ThiI proteins (Firmicutes,
+  archaea) that make tRNA 4-thiouridine but not thiazole; the rhodanese domain is
+  what thiazole synthesis needs (PMID:21724998, PMID:22773787). A seed-side error
+  and a sub-activity loss (pattern 8) at once.
+- **More seed-side cases from the full tier 1 sweep.** A signal synthase given
+  signal transduction (lasI; GO's process starts at reception, quorum sensing is
+  the right term); a transcriptional activator's auxotrophy given the pathway
+  itself (cysB, cysteine biosynthesis); a type III secretion repressor given
+  positive regulation of secondary metabolism with no such phenotype in the
+  paper (ptrB); a 4-hydroxyproline epimerase seed on a protein that Swiss-Prot
+  records experimentally as lacking that activity (lhpL; PAO1's real epimerase
+  is PA1268); an importer ATPase's EDTA growth defect given "response to zinc
+  ion" (znuC, a node reaching ~1,455 GOA rows); and a seed paper from another
+  species in which the gene was never tested (PA1340, *P. putida*).
+- **The node-side counterpart.** For 23 genes the seed is right for PAO1 but
+  the node is the whole family: salicylate synthesis on the chorismate mutase
+  root (pchB), heme d1 synthesis on an archaeal radical SAM clade (nirJ),
+  siderophore repression on Fur proteins of bacteria without siderophores
+  (fur), polysaccharide regulation on sigmaE-regulating RseB orthologs (mucB),
+  and phenazine biosynthesis on housekeeping DAH7P synthases, including PAO1's
+  own PA2843 (phzC1). These are pattern 14 or pattern 8 errors whose single
+  seed makes them easy to trace.
+- **Control: lap (PSEAE, PA2939)**, `GO:0006508` proteolysis on
+  **PTN000254534** (sole seed, 272 leaf IBAs in 109 taxa) is SOUND: the
+  PseudoCAP IDA (PMID:11533066) assays the purified aminopeptidase directly.
+  A sole seed is a reason to look, not a verdict.
+
+**Lesson**: when an IBA looks wrong but the node placement looks right, read
+the seed rows behind the IBD. Seed-side errors seen so far: indirect
+phenotypes (PSEAE/ccmC, estA), a mistyped GO id (pilU), inflated evidence codes
+(fleN), and anchors that predate the gene (hutI). An IMP seed for a molecular-function term is the
+first thing to check: ask whether the mutant lost the activity because the gene
+does it, or because the gene is needed upstream (cofactor supply, export,
+regulation). Record a wrong seed twice, as a `source_defects` item for the
+seed's own resource and one for `GO_CENTRAL` naming the PTN node.
+
+### 18. An IBD Placed One Node Above Its Seeds
+
+**The Problem**: the commonest placement error is small and regular. All the experimental
+seeds sit in one child clade of the annotated node, and the term is asserted at the parent,
+so it reaches a sister clade that has no evidence and often a different biology. It accounts
+for 188 of the 658 removals that held when every removal was re-judged against the tree.
+
+**The diagnostic**: list the children of the IBD node and count the seeds in each. If the
+target's child clade holds none, the removal almost always stands (45 of 47 in the first
+batches). If it holds one, look closer before removing anything: the seed may be the
+target's own ortholog.
+
+**Examples (verified against the tree):**
+- **Axonemal dynein heavy chains (PTHR10676)**: `GO:0051959` dynein light intermediate
+  chain binding is seeded only in the cytoplasmic dynein 1 clade and asserted above the
+  split, so DNAH5, DNAH8, DNAH9, DNAH11 and DNAH17 inherit it.
+- **HMG-CoA reductases (PTHR10572)**: peroxisomal membrane is seeded by the animal enzyme and
+  reaches seven fungal reductases.
+- **RSAD1 and HemW (PTHR13932)**: porphyrin biosynthesis is asserted at the family root. The
+  only placement that takes it off both the animal RSAD1 clade and the bacterial HemW clade
+  is the HemN node, two levels down.
+
+**Lesson**: the fix is to move the IBD, not to add a loss. A loss says the function was
+there and went; here it was never shown in that clade.
+
+### 19. A Loss That Stops One Term and Lets Its Relatives Through
+
+**The Problem**: PAINT prunes per term. A curator who records that a clade lost an activity
+has blocked that one term, and the family's related terms, a child of the activity, the
+process it drives, the complex it belongs to, still flow into the same clade.
+
+**Examples (verified against the tree):**
+- **CPT1C (PTHR22589)**: PAINT records the loss of carnitine palmitoyltransferase activity
+  on the CPT1C clade. Fatty acid metabolic process and carnitine metabolic process still
+  reach it.
+- **UQCRC1 (PTHR11851)**: the loss of metalloendopeptidase activity is recorded on the
+  UQCRC1 clade, and mitochondrial processing peptidase complex still propagates.
+- **CRMP and DPYSL (PTHR11647)**: an IKR blocks dihydropyrimidinase activity at each clade,
+  and the parent hydrolase term gets through.
+- **RPE65 (PTHR10543)**: a loss of carotenoid dioxygenase activity is recorded, and the more
+  specific beta-carotene dioxygenase term, which is not its is_a descendant, still reaches
+  zebrafish `rpe65a`.
+
+**Lesson**: when a loss is recorded or asked for, ask for it on every term the lost
+function implies. An existing loss on a sibling clade or a related term is also the best
+precedent for the request: it shows a curator has already judged the divergence real.
+
+### 20. A Seed Annotated to the Wrong Term
+
+**The Problem**: patterns 16 and 17 cover seeds that over-read a phenotype. A plainer
+failure is a seed whose term does not match its paper at all. The IBD then carries a
+confident experimental code for something nobody showed.
+
+**The diagnostic**: look up every annotation made from the seed's paper. One term applied
+to every protein in the paper, or a term that shares a word with the paper's subject, is
+the signature.
+
+**Examples:**
+- **COP9 signalosome on GRB2 (reaching fly `drk` and worm `sem-5`)**: the seed paper is about
+  the T-cell receptor signalosome, and the same paper gives the COP9 term to TESPA1, LAT,
+  PLCG1, GRB2 and THEMIS alike. Abstract only; recorded as a query.
+- **Kinesin complex on the NDE1 and NDEL1 family**: the rat Ndel1 seed paper describes Ndel1 as cargo
+  of kinesin-1, not a subunit. Read in full.
+- **Cytoplasm on zebrafish collagen**: the seed paper uses `col1a1` only as an in situ
+  probe. Read in full.
+- **Transepithelial chloride transport on CLCN7**: the word appears once in the seed paper,
+  in a sentence about the family.
+
+**Lesson**: a bad seed is fixed at the seed. The gene review removes the IBA, and the
+source row goes to the annotating group as a source defect, graded by how much of the
+paper was read.
+
+### 21. Places a Protein Passes Through, Used as Seeds
+
+**The Problem**: a location annotation records that a protein was seen somewhere. PAINT
+propagates it with `is_active_in`, which says the protein works there. For secreted and
+circulating proteins the two come apart.
+
+**Examples (verified against the tree):**
+- **Secreted FGFs (PTHR11486)**: six of the thirteen seeds for cytoplasm are located_in rows
+  on secreted FGFs, Golgi for mouse Fgf7 and Fgf22, lysosome for zebrafish fgf8a. The term
+  is true as secretory transit and wrong as a site of action.
+- **Creatine kinases**: extracellular region is seeded by plasma creatine kinase, a real
+  observation of an enzyme that has leaked from muscle.
+
+**Lesson**: these are not removals. The term is true of the protein, so the row is
+over-annotated or non-core, and the question for PAINT is whether a transit location should
+seed an `is_active_in` IBD at all.
+
+### 22. When Removing an IBA Is the Wrong Call
+
+Seventy-seven of 735 removals did not survive a reading of the tree. Three situations
+account for most of them, and none is visible from the gene review alone.
+
+- **The gene is itself a seed.** Its own experimental row is one of the annotations the
+  IBD rests on, and the review keeps that row. Removing the IBA then contradicts the
+  review's own verdict (yeast DUG2 peptidase activity, *S. pombe* `pom1` cytoskeleton,
+  worm `ced-3` enzyme activator activity). Seeds are often listed by a model-organism
+  identifier, so the gene's accession will not appear in the list.
+- **The reason says the seeds are elsewhere, and one is next door.** CCND1's removal said
+  the centrosome term arose in another clade; cyclin F and rat cyclin E1 are seeds in
+  CCND1's own child clade.
+- **The term is true and general.** *S. pombe* SPBC3H7.04 was removed from cytoplasm because
+  it is a mitoribosomal protein; mitochondrion is part of cytoplasm in GO, and three of the
+  five seeds are mitoribosomal proteins in its own clade. That is a `MODIFY`.
+
+The written reason predicts the error. A removal that argued from missing evidence and
+named no node changed action about one time in three (18 of 58); one that named a node,
+one time in fourteen (30 of 416).
 
 ## Featured Examples
 
@@ -1235,7 +1574,7 @@ The IBA inference of "transmembrane transporter activity" comes from propagating
 2. Root annotation propagates to ALL descendants, including subfamily SF135 (Cds1)
 3. SF135 underwent **neo-functionalization**: same fold, opposite reaction
 4. Evidence of neo-functionalization:
-   - Longest branch length (0.528) from root = most divergent
+   - In the PANTHER 19.0 tree the root is a duplication with five branches; all 19 seeds sit in three of the other four and none in the Cds1 branch (PTN008304321), so every seed is a paralog of Cds1 (`genes/MYCTU/cds1/cds1-phylo.yaml`). The Cds1 branch is not the longest from the root, as this list used to say: its length is 0.528 and the threonine synthase branch is 0.659
    - Different EC class: 4.4.1.1 (lyase/catabolism) vs 2.5.1.47 (transferase/biosynthesis)
    - Only 24% sequence identity with synthases (synthases share 40-43% with each other)
    - Distinct active site motif: ASSGST (Cds1) vs PTSGNTG (synthases)
@@ -1265,18 +1604,20 @@ See detailed family analysis: `interpro/panther/PTHR10314/PTHR10314-notes.md`
 **Lesson**: PTHR48034 is a heterogeneous RRM family that lumps two functionally divergent groups sharing only the N-terminal RRM: (i) **transformer-2/RBMX/SR-type splicing regulators** (RS-domain C-terminus) and (ii) **cold-inducible mRNA-stability/translation proteins** CIRBP and RBM3 (glycine-rich/RGG C-terminus). The splicing terms are real for group (i) but were propagated across the divergence boundary into group (ii). This is the RNA-biology analogue of the arnF case — homology correctly identifies the fold, but the annotation does not track the functional split (pre-mRNA splicing → mRNA stabilization/translational control). CIRBP's verified activities are 3'-UTR binding (IDA: RPA2, TXN), mRNA stabilization, and translational control, with stress-granule recruitment — none of which is splicing.
 
 **Root Cause Analysis** (PANTHER PAINT, `interpro/panther/PTHR48034/PTHR48034-paint.tsv`):
-1. Splicing IBD is anchored at **internal node PTN000391532**, seeded *only* by splicing factors: `GO:0000398` from TRA2A (Q13595), TRA2B (P62995), *Drosophila* tra2 (FBgn0003742), rat Tra2 (RGD:1306751, RGD:1565256); `GO:0005681` from TRA2B (P62995), RBMX (P38159), rat Tra2 (RGD:1306751).
+1. Splicing IBD is anchored at **internal node PTN000391532**, seeded *only* by splicing factors: `GO:0000398` from TRA2A (Q13595), TRA2B (P62995), *Drosophila* tra2 (FBgn0003742), rat Rbmx (RGD:1565256, Q4V898) and rat Rbmxrtl (RGD:1306751, P84586); `GO:0005681` from TRA2B (P62995), RBMX (P38159) and rat Rbmxrtl (RGD:1306751). *Correction (2026-11): the two RGD seeds were listed here as "rat Tra2". The PANTHER leaf ids resolve them to the rat RBMX-family proteins (`RAT|RGD=1565256|UniProtKB=Q4V898`, `RAT|RGD=1306751|UniProtKB=P84586`; names from `interpro/panther/PTHR48034/PTHR48034-entries.csv`). Rat Tra2b (P62997) is not a seed.*
 2. The node's annotations descend as IBA to **all** descendants, including the cold-shock branch.
-3. CIRBP's own subfamily node **PTN008729690** carries only `GO:0003729` mRNA binding (and lists CIRBP, Q14011, as a seed) — the correct, generic call.
-4. CIRBP's GOA WITH/FROM names the source node explicitly: `PANTHER:PTN000391532|...|UniProtKB:P62995|UniProtKB:Q13595` — a textbook case of mis-grouping revealed by the WITH/FROM column (pattern 12).
-5. PAINT already prunes other branches of this family (node PTN001924395 carries IRD/NOT records blocking `GO:0003729`, `GO:0000381`, `GO:0016607`), so the gap is the absence of an equivalent pruning on the CIRBP/RBM3 branch.
+3. The family root **PTN008729690** carries `GO:0003729` mRNA binding for the whole family (CIRBP, Q14011, is one of its seeds) — the correct, generic call. *Correction (2026-11): earlier versions called PTN008729690 CIRBP's own subfamily node. It is the root of the tree, with all 405 leaves below it.*
+4. At the splicing node itself the tree does not set CIRBP apart: all five `GO:0000398` seeds lie in the same branch below PTN000391532 as CIRBP (PTN000391533), and CIRBP is inside the clade they span (common ancestor PTN002690243, Bilateria, 213 leaves). The separation is by duplication further down. The clade that holds CIRBP and RBM3 is **PTN008483167**, a speciation node at Euteleostomi with 45 leaves (25 in the CIRBP subfamily SF5, 16 in the RBM3 subfamily SF12). It is one of the two branches below the duplication PTN009224850; the other, PTN002690247, holds RBMX. No splicing seed lies in it. By the tree four of the five `GO:0000398` seeds are paralogs of CIRBP, and the fifth (fly tra2) joins it at a speciation with four duplications and a horizontal-transfer node between; the nearest of them is 52% identical to CIRBP over 157 aligned columns that span 91% of CIRBP but only 40% of the seed (`genes/human/CIRBP/CIRBP-phylo.yaml`).
+5. CIRBP's GOA WITH/FROM names the source node explicitly: `PANTHER:PTN000391532|...|UniProtKB:P62995|UniProtKB:Q13595` — a textbook case of mis-grouping revealed by the WITH/FROM column (pattern 12).
+6. PAINT already prunes other branches of this family (node PTN001924395 carries IRD/NOT records blocking `GO:0003729`, `GO:0000381`, `GO:0016607`), so the gap is the absence of an equivalent pruning on the CIRBP/RBM3 branch.
 
 **Seed (mod) genes verified as bona fide splicing factors** (no change needed):
 - TRA2B (P62995): UniProt "participates in the control of pre-mRNA splicing"; direct IDA GO:0000398 (PMID:9546399); controls SMN2 exon 7 / MAPT exon 10. Falcon: "Belongs to the splicing factor SR family."
-- TRA2A (Q13595), RBMX (P38159), *Drosophila* tra2 (P19018), rat Tra2b (P62997): all UniProt-confirmed pre-mRNA / alternative splicing regulators.
+- TRA2A (Q13595), RBMX (P38159), *Drosophila* tra2 (P19018): all UniProt-confirmed pre-mRNA / alternative splicing regulators.
+- Rat Rbmx (Q4V898) and Rbmxrtl (P84586), the two RGD seeds: identified from the PANTHER leaf ids; their own experimental annotations were not re-read for this page.
 
 **Recommendation for PANTHER Curators**:
-- Add an IRD/NOT (or restrictive re-annotation) for GO:0000398 and GO:0005681 on the CIRBP/RBM3 subfamily branch (node PTN008729690 and descendants), so the splicing terms stop descending to the cold-inducible mRNA-stability members.
+- Add an IRD/NOT (or restrictive re-annotation) for GO:0000398 and GO:0005681 on the CIRBP/RBM3 branch (node **PTN008483167** and its descendants), so the splicing terms stop descending to the cold-inducible mRNA-stability members. *Correction (2026-11): this recommendation used to name PTN008729690. That is the family root, above the node that carries the splicing terms, so a loss placed there would stop nothing.*
 
 See detailed family analysis: `interpro/panther/PTHR48034/PTHR48034-review.md`
 
@@ -1438,6 +1779,28 @@ The row is `GO_REF:0000033` with `WITH/FROM` `PANTHER:PTN001247822|UniProtKB:Q9I
 | acgA, pdsA, yakA | DICDI | Role/granularity conflation (peptide-receptor, neg-reg cAMP/PKA, generic Tyr-kinase) | LOW | COMPLETE |
 | DNAH12 / Dnah12 | human, mouse | **Ortholog split across PANTHER families** (human PTHR46532, mouse PTHR10676 in PANTHER 19): human gets no IBA, while mouse inherits inner dynein arm assembly (PTN008951089). Mouse also over-inherits microtubule motor activity, although DNAH12 lacks a microtubule-binding domain | MEDIUM | COMPLETE |
 | ccmC | SHEON | Phenotype-derived MF as IBD seed: catalase activity from a PseudoCAP IMP phenotype row, propagated by PTHR30071 node PTN001247822 to its descendant leaves | HIGH | DRAFT |
+| PSEAE/ccmC | PSEAE | **Seed-side error**: catalase activity IBD (PTN001247822, sole seed, 143 leaves) seeded by a PseudoCAP IMP mutant phenotype on a heme exporter; seed also cites the wrong PMID | HIGH | COMPLETE |
+| estA | PSEAE | **Seed-side error**: lipid biosynthetic process IBD (PTN005219546, sole seed, 960 leaves) seeded by a rhamnolipid-deficiency phenotype of an outer-membrane esterase | HIGH | COMPLETE |
+| pilU | PSEAE | **Seed-side error**: DNA endonuclease IBD (PTN000766390, sole seed) from a PseudoCAP GO id slip (GO:0016888 for GO:0016887) on a pilus ATPase | HIGH | COMPLETE |
+| hutI | PSEAE | Seed-side: LUCA imidazolonepropionase IBD (PTN000505272, reaches AMDHD1) anchored only on a 1967 paper that predates the gene | LOW | COMPLETE |
+| wbpD | PSEAE | Seed-side: UDP-glucuronate biosynthesis IBD (PTN001292385, sole seed) from a PseudoCAP row placing a UDP-ManNAc3NAcA-pathway acetyltransferase in the wrong pathway | MEDIUM | COMPLETE |
+| PA3760 | PSEAE | Seed sound, node too broad: N-acetylglucosamine transport (PTN000532509) on a general PTS Enzyme I node (PtsI, PtsP, FruB) | MEDIUM | COMPLETE |
+| pilM | PSEAE | Seed-side: type IV pilus CC IBD (PTN001286216, sole seed) from an IMP 'no pili' phenotype recorded as located_in; node also reaches EutJ | MEDIUM | COMPLETE |
+| PA1055 / PA1057 | PSEAE | Seed-side: Na+/H+ antiporter activity IBDs seeded as IMP `enables` on subunits that were never mutated; complex activity, should be contributes_to | MEDIUM | COMPLETE |
+| thiI | PSEAE | Seed-side + sub-activity loss: thiazole IBD (PTN001804941, sole seed) from a Salmonella paper coded IDA, placed on a root of rhodanese-less ThiI | MEDIUM | COMPLETE |
+| PA0920 | PSEAE | Seed-side: phospholipid homeostasis IBD (PTN002162750) is a consequence of A-PG synthesis; node includes fungal sterol glycyltransferases | MEDIUM | COMPLETE |
+| liuC | PSEAE | Seed-side: terpene catabolic process IBD (PTN001733227) true for PAO1 only through pathway context the other leaves lack | MEDIUM | COMPLETE |
+| lasI | PSEAE | Seed-side: signal transduction IBD (PTN002217335) on a LuxI-family signal synthase; quorum sensing is the right term | MEDIUM | COMPLETE |
+| cysB | PSEAE | Seed-side: L-cysteine biosynthesis IBD (PTN002824317) from the auxotrophy of a mutant of the pathway's activator; all 10 leaves are CysB/Cbl regulators | MEDIUM | COMPLETE |
+| ptrB | PSEAE | Seed-side: positive regulation of secondary metabolism IBD (PTN002215317); paper shows PtrB represses type III secretion | MEDIUM | COMPLETE |
+| lhpL | PSEAE | Seed-side: 4-hydroxyproline epimerase IBD (PTN002433936) on a protein experimentally shown to lack that activity | HIGH | COMPLETE |
+| znuC | PSEAE | Seed-side: response to zinc ion IBD (PTN001952271, ~1,455 GOA rows) from an EDTA growth defect of an importer ATPase | MEDIUM | COMPLETE |
+| pchB, nirJ, fur, mucB, phzC1 | PSEAE | Seed sound, node is the whole family: gene-specific roles (salicylate, heme d1, siderophore repression, alginate regulation, phenazines) propagated to family members without them | MEDIUM | COMPLETE |
+| lap | PSEAE | Control: sole PseudoCAP IDA seed of proteolysis IBD (PTN000254534, 272 leaves) is sound | N/A | COMPLETE |
+| fleN | PSEAE | Seed-side: ATP binding IBD (PTN000344128, sole seed, 149 leaves) seeded by an IDA row that rests on a sequence motif; term true from later structures | MEDIUM | COMPLETE |
+| pvdE | PSEAE | Seed sound but node too deep: transmembrane transporter activity (PTN000656738, sole seed) on 126 NBD-only leaves of 140 | MEDIUM | DRAFT |
+| PA5458 | PSEAE | Seed sound; LPS (PTN000546841) and polysaccharide (PTN000546715) biosynthesis IBDs reach non-LPS bacteria and eukaryotes | MEDIUM | COMPLETE |
+| pqsH | PSEAE | Seed sound; one bacterial seed carries ~294 plant monooxygenase IBAs across an HGT node (PTN008173107) | LOW | COMPLETE |
 
 ## IBA Incompleteness: core function that IBA fails to propagate
 
@@ -1586,7 +1949,7 @@ should not.
 ## Recommendations for IBA Curation
 
 1. **Flag pseudo-enzyme candidates**: Proteins with enzyme domains but missing catalytic residues
-2. **Flag neo-functionalized subfamilies**: Long branch lengths and different EC numbers indicate potential opposite function
+2. **Flag neo-functionalized subfamilies**: a branch with no seed of its own, only paralogous seeds, and a different EC number indicate a potential opposite function (read `GENE-phylo.yaml`; branch length alone is not the signal, see the Cds1 correction)
 3. **Validate substrate specificity**: Don't assume identical specificity across orthologs
 4. **Distinguish core vs. secondary**: a genuine secondary activity is non-core, but noise-level promiscuous activity of a paralog is removed; see the promiscuous-activity tiers in [ENZYME_SPECIFICITY](ENZYME_SPECIFICITY.md)
 5. **Prefer specific terms**: Replace generic IBA with specific terms when evidence exists
@@ -1599,12 +1962,16 @@ should not.
 12. **Don't inherit a paralog's compartment/complex**: family members share folds but not localization or complex membership — verify the protein actually occupies the annotated complex/compartment (EIF4E2, ALDH1L1, PEX2)
 13. **Check the GO term's definition, not just its label, before calling an IBA directionally wrong**: e.g. "copper ion import" (GO:0015677) covers movement into a cell *or organelle*, so a Golgi-loading copper exporter can still satisfy it — a label that *looks* opposite may not be
 14. **Read the WITH/FROM column first**: it names the exact source proteins. If they are the wrong family (NTN1←POU TFs; NOTCH1←SLITs) or a single wrong paralog (ABRAXAS1←ABRAXAS2; HINT2←HINT1), that is near-mechanical evidence of error. If they are a broad, coherent set of true orthologs, the transfer is probably defensible — slow down before flagging
+15. **Check the seeds, not only the node**: an IBD is only as good as the experimental rows it rests on. When one seed carries a node, especially an IMP row for a molecular function, confirm the paper shows the gene's own activity rather than a downstream mutant phenotype (PSEAE/ccmC catalase; see patterns 16 and 17 and [PSEUDOCAP](PSEUDOCAP.md))
+16. **Count the seeds in each child of the IBD node before judging it**: seeds confined to one child, with the target in another, is a misplaced IBD and the request is to move it (pattern 18). A seed in the target's own child clade means the removal needs target-specific evidence of loss
+17. **Ask for a loss on every term the lost function implies**: PAINT prunes per term, so a loss of an activity leaves its process, complex and child terms flowing (pattern 19)
+18. **Check whether the gene is its own seed, by every identifier it has**: if the review keeps the gene's experimental row, the IBA that rests on it cannot be removed (pattern 22)
 
 ## Quality Indicators
 
 **Signs of problematic IBA**:
 - Enzymatic activity for proteins with degenerate active sites
-- **Long branch lengths from family root** (indicates divergence/neo-functionalization)
+- **The gene's own branch holds no seed and every seed is a paralog** (in `GENE-phylo.yaml`; this, not the branch length first cited, is what the tree shows for Cds1)
 - **Different EC numbers between subfamilies** (may catalyze opposite reactions!)
 - Generic terms when specific function is known
 - Process annotations that don't match organism biology
@@ -1812,6 +2179,8 @@ We defined and benchmarked four quantitative phylogenetic distance metrics in [`
 2. **Excess PAINT Node Depth ($\Delta_{\text{depth}} = d_{\text{LCA}} - d_{\text{PTN}}$):** Calibrated on close donor–target pairs ($d_{\text{LCA}} \ge 6$, $n = 1{,}538$ total: 785 in locally cached PAINT families with an explicit node taxid, 226 in cached families with an unrecorded blank `taxon:` in `*-paint.tsv`, and 527 uncached), single-organism IBAs whose `IBD` was placed at `LUCA`/`Eukaryota`/`Opisthokonta` ($d_{\text{PTN}} \le 1$, $n = 121$) or intermediate pre-vertebrate clades ($2 \le d_{\text{PTN}} \le 5$, $n = 252$) have a **7- to 8-fold higher `REMOVE` rate** (**4.1%** and **3.6%**, with **8.3%** and **7.1%** Fail, **14.9%** and **13.9%** total downgraded) than those scoped within the clade/Vertebrata ($d_{\text{PTN}} \ge 6$, $n = 412$: **0.5%** `REMOVE`, **6.6%** Fail, **13.6%** total downgraded). Rows in cached families with an unrecorded blank `taxon:` string ($n = 226$) show **8.4%** Fail and **4.9%** `REMOVE` (**12.4%** total downgraded).
 3. **PANTHER Subfamily Dilution (`SAME_SF` vs `CROSS_SF`):** Across the 1,156 rated rows with resolved PANTHER subfamilies and donor lineages, crossing a subfamily boundary increases the propagation failure (`% Fail`) rate and nearly doubles the `REMOVE` rate across both close/moderate taxa ($d_{\text{LCA}} \ge 4$: **10.6%** vs **7.4%** Fail; **4.2%** vs **2.3%** `REMOVE`; $n = 189$ vs $n = 430$) and distant taxa ($0 \le d_{\text{LCA}} \le 3$: **19.1%** vs **12.3%** Fail; **8.7%** vs **5.8%** `REMOVE`; $n = 277$ vs $n = 260$).
 4. **Exact PANTHER Tree Edge Steps & Duplications (`projects/TREEGRAFTER/graft_paths_all.tsv`):** Across all 383 rated single-taxon `IBD` paths in `graft_paths_all.tsv` (which audits reviewed **TreeGrafter (`IEA`)** graft paths on non-PANTHER species rather than the 3,433 GOA `IBA` population, and has only $n = 2$ direct row overlap with GOA `IBA` annotations), crossing a gene-duplication node on `< 10` step paths raises the failure rate from **12.9%** (`REMOVE` **4.8%**, $n = 209$) to **17.3%** (`REMOVE` **8.0%**, $n = 162$), and to **20.0%** (`REMOVE` **10.0%**, $n = 10$) on paths of $\ge 10$ tree steps with duplication.
+
+*What this distance is*: the depth of the donor and target **species'** common ancestor, plus PAINT's node taxon and PANTHER subfamily labels. It is a proxy for the gene tree: two proteins of one species can be paralogs across the family root, and two from different kingdoms can be one-to-one orthologs. [Tree and alignment evidence](IBA_REVIEW/tree-evidence.md) asks the same question of the gene tree for all 29,101 reviewed IBA rows: we overrule 1.3% of rows where the gene is itself a seed and 20.0% where it lies outside the clade the seeds span with no one-to-one ortholog among them, and 3.6% of rows at least 80% identical to a seed against 25.3% of rows under 20%.
 
 *Methodological note*: Because review actions in this repository were generated under `IBA_REVIEW.md` guidelines that explicitly instruct reviewers to scrutinize deep-node and cross-kingdom propagations, observed failure rates partly reflect reviewer policy rather than an independent experimental ground truth; see [`IBA_REVIEW/single-organism-distance.md`](IBA_REVIEW/single-organism-distance.md) for full discussion of confounds, sample sizes, and candidate re-reviews.
 

@@ -21,3 +21,7 @@ abstract-only for 11685578, 15331665, 16996038, 17922003). Deep research (falcon
 - protein binding (NUD-2) -> REMOVE (no informative MF term; interaction not disputed).
 - ARBA signaling / cell communication -> REMOVE; ARBA phagocytosis and IEA synapse, IMP locomotion -> MARK_AS_OVER_ANNOTATED.
 - Deep research (falcon) arrived 18:11 and agrees: LIS-1 non-catalytic dynein regulator; yolk-granule minus-end transport abolished; not enriched at MT plus ends (supports non-core microtubule sliding). Incorporated as supporting text.
+
+## 2026-11-30: re-review of REMOVE actions
+
+- ARBA signaling and cell communication are now TOO_GENERAL, not REMOVE. The review keeps synaptic transmission, GABAergic (IGI) as non-core, and GO places that term under both, so removing them contradicted the kept row [PMID:16996038 "We found that depletion of LIS1 pathway components resulted in defective GABA synaptic vesicle trafficking."]. This is not evidence of a wider signalling role.
