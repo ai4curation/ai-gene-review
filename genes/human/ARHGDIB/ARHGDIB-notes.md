@@ -104,3 +104,10 @@ negative regulation of stress fiber assembly. The Rho/Rac-regulatory BP claim
 from PAINT and InterPro is dropped with no replacement. The only concrete BP
 retained from the same switch biology is the PMID:24554735 trophoblast
 cell-migration row.
+
+## 2026-12-17 follow-up on the two experimental Rho regulation rows
+
+The December 5 decision to keep both GO:0035023 rows as non-core is superseded.
+Adra et al. measured GDI activity against CDC42 and RAC1. Both are recorded as substrates of the core GDI activity. The downstream BP for this IDA remains undecided. [Adra et al.](https://pubmed.ncbi.nlm.nih.gov/7512369/)
+
+Leffers et al. observed stress fiber loss and disruption of adhesion belts after overexpressing RhoGDI2 in differentiated human keratinocytes. The IMP supports regulation of actin cytoskeleton organization (GO:0032956). The overexpression assay leaves the direction of an endogenous loss-of-function effect open. [Leffers et al.](https://pubmed.ncbi.nlm.nih.gov/8262133/)
