@@ -7,3 +7,10 @@ Deep research was not run separately for this compact side of PTHR10063; review 
 - PMID:16490346 reports human AS250/RALGAPA2 as an adipocyte Akt substrate in a KIAA1219/RALGAPB-containing complex, supporting a cytoplasmic RalGAP-like complex but not a detectable effect on the insulin outputs tested in that paper.
 - The nucleus IEA is marked over-annotated for RALGAPA2 because the human UniProt entry records only cytoplasm, while the InterPro2GO nucleus row appears to propagate a family-level nuclear location from RALGAPA1's conditional TCF3/E12-associated nuclear note.
 - The tear-fluid proteomics extracellular-region row is treated as over-annotated. The assay detects proteins in pooled tears from breast-cancer patients and controls and does not establish an extracellular RALGAPA2 function.
+
+## Small-GTPase decision follow-up
+
+The earlier open pathway question is settled by option C in go-ontology#20864. Withdraw the local GO:0032485 proposal and retain the RALA and RALB substrate relationships on the GAP activity.
+
+- The mouse PAINT seed (MGI:3036245, UniProtKB:A3KGS3) has an MGI IMP for GO:0032484 from PMID:21148297. Figure 7B shows increased insulin-stimulated glucose uptake after loss of RGC2 in 3T3-L1 adipocytes. Figure 7F also shows increased cell-surface GLUT4 after RGC depletion. This supplies the replacement process and its sign by orthology. The earlier AS250 study reported only a slight effect on GLUT4 translocation (PMID:16490346).
+- In human prostate epithelial cells, RALGAPA2 depletion increased migration (PMID:31058283). This separately supports negative regulation of epithelial cell migration. The experiments do not resolve an individual Ral substrate for this phenotype.
