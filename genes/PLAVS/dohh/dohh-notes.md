@@ -6,7 +6,7 @@ The reviewed UniProt entry A5JZ19 maps to PVX_121970 and encodes a 346-residue e
 
 Figure 5 identifies hypusine by mass spectrometry after recombinant P. vivax DOHH acted on deoxyhypusinated eIF5A. Human deoxyhypusine synthase supplied the eIF5A precursor for this experiment. The two enzymes can therefore be assigned to different steps. The synthase makes the modified lysine substrate, and the hydroxylase completes eIF5A hypusination. [Atemnkeng et al., PMID:23505486, Figure 5](https://doi.org/10.1371/journal.pone.0058318.g005)
 
-For the iron-binding ISS, the named donor Q9BU89 is human DOHH. The crystal structure resolves two iron ions at its active site. This supports a catalytic cofactor for the Sal-1 homolog by transfer. The metal stoichiometry in the parasite protein remains an inference. [Han et al., PMID:25865244](https://pubmed.ncbi.nlm.nih.gov/25865244/)
+For the iron-binding ISS, the named donor Q9BU89 is human DOHH. The crystal structure resolves two iron ions at its active site. Atemnkeng et al. also measured inhibition of recombinant PvDOHH by zileuton and attributed it to ferrous iron chelation. The inhibition supports a role for iron in the parasite enzyme. The number of iron ions bound per parasite subunit remains an inference from homologs. [Han et al., PMID:25865244](https://pubmed.ncbi.nlm.nih.gov/25865244/) · [Atemnkeng et al., PMID:23505486](https://pubmed.ncbi.nlm.nih.gov/23505486/)
 
 ## Candidate PAINT request
 
