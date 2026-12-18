@@ -82,3 +82,20 @@ UniProt also curates a purine nucleoside salvage pathway for PvPNP, but no live
 GO term captures that exact pathway: `GO:0006166` purine ribonucleoside salvage
 and `GO:0043101` purine-containing compound salvage are obsolete, while the live
 purine salvage terms are nucleotide-level rather than nucleoside-level.
+
+## Purine salvage module and species-specific substrate evidence
+
+The [purine salvage and catabolism module](../../../modules/purine_salvage_and_catabolism.yaml)
+represents the Sal-1 enzyme's measured chemistry at the `pnp_step` node. Inosine
+yields hypoxanthine and guanosine yields guanine. These free bases feed the
+module's `hprt1_step`. The crystallographic and kinetic study compared the
+vivax and falciparum enzymes and found a modest preference for guanosine over
+inosine [PMID:19575810]. Sal-1 PNP belongs to PTHR43691:SF11. The human/yeast
+PNP family in the same pathway is PTHR11904.
+
+Cui et al. measured uridine turnover in *P. falciparum* PNP at about 0.4% of
+its catalytic efficiency on inosine [PMID:20817362, abstract]. This narrows
+the interpretation of the Sal-1 TreeGrafter projection. Weak turnover is
+plausible in a related enzyme, but a physiological role in uridine catabolism
+in Sal-1 has no direct support. The Sal-1 substrate panel did not test uridine
+or methylthioinosine [PMID:19575810].
