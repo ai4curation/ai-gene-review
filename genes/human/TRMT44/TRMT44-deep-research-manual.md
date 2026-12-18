@@ -12,6 +12,8 @@ The PANTHER 19.0 tree has an opisthokont branch and a smaller Dictyostelium bran
 
 Both Dictyostelium proteins (Q55E88 and F0ZI09) and budding yeast Trm44 (Q02648) carry the Trm44-specific IPR011671 signature and its associated N-terminal domain IPR060419. Human TRMT44 also matches IPR011671. Its C-terminal CCCH finger (IPR000571) is absent from the InterPro assignments of those three proteins. The independent domain comparisons support transfer of the broad reaction to the two branches, while the human accessory domain has a narrower distribution. [D. discoideum](https://rest.uniprot.org/uniprotkb/Q55E88.json) · [D. purpureum](https://rest.uniprot.org/uniprotkb/F0ZI09.json) · [S. cerevisiae](https://rest.uniprot.org/uniprotkb/Q02648.json) · [H. sapiens](https://rest.uniprot.org/uniprotkb/Q8IYL2.json)
 
+The family evidence file preserves the four complete InterPro cross-reference lists and the UniProt entry versions returned on 2026-12-18. [UniProtKB table](https://rest.uniprot.org/uniprotkb/search?query=%28accession%3AQ55E88+OR+accession%3AF0ZI09+OR+accession%3AQ02648+OR+accession%3AQ8IYL2%29&format=tsv&fields=accession%2Cid%2Cversion%2Cxref_interpro)
+
 ## What the human data establish
 
 The Human Protein Atlas detected TRMT44 in the cytosol of three lines and in nuclear bodies in K-562 cells. The location of U44 methylation remains unresolved. The associated cell-line observations are transcribed in the gene notes. [Human Protein Atlas](https://www.proteinatlas.org/ENSG00000155275-TRMT44/subcellular)
