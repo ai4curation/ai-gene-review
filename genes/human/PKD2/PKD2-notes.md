@@ -8,7 +8,7 @@ The strongest molecular core is cation-channel activity in a membrane channel co
 
 Several rows are bare `GO:0005515 protein binding` annotations from interaction papers. These should all be removed under the project-wide protein-binding policy rather than curated one by one, while more specific interaction terms such as homomerization, heterotetramerization, actinin binding, ATPase binding, and phosphoprotein binding can be judged on their own evidence.
 
-PKD2 has reported roles in mechanical or physical stimuli through ciliary and PKD1-containing channel complexes, but those inputs remain context-specific rather than the central annotation theme. The broad mechanosensory and pressure-response process rows are kept as non-core or over-annotated instead of driving the core function.
+PKD2 has reported roles in mechanical or physical stimuli through ciliary and PKD1-containing channel complexes, but those inputs remain context-specific rather than the central annotation theme. The human endothelial knockdown supports refining the experimental shear-response row to vascular endothelial cell response to fluid shear stress. The hydrostatic- and osmotic-pressure rows retain a non-core role for actin-dependent regulation of PC2 in placental apical membranes. [Endothelial shear, PMID:19265036](https://pubmed.ncbi.nlm.nih.gov/19265036/) · [Placental pressure responses, PMID:16025301](https://pubmed.ncbi.nlm.nih.gov/16025301/)
 
 ## Endothelial flow responses in human cells and mouse arteries
 
