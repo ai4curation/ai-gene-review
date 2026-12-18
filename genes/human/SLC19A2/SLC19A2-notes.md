@@ -109,31 +109,63 @@ ACCEPT — strongly supported by IDA/IMP + UniProt, correct even where the speci
 (do not over-annotate a gene's own core function just because a redundant electronic copy exists).
 
 - Pyridoxine transport (GO:0031923) — real secondary function, IDA-supported (PMID:33008889),
-  human protein directly assayed; ACCEPT (as non-core relative to thiamine). Only MF-level
-  gap: no pyridoxine transmembrane transporter activity (GO:0031928) MF annotation exists →
-  propose as new term.
+  human protein directly assayed; KEEP_AS_NON_CORE (non-core relative to thiamine). The
+  MF-level pyridoxine transmembrane transporter activity (GO:0031928) is NOT annotated in GOA
+  but the term already exists in the ontology, so this is a curation gap, not an ontology gap
+  → added as a NEW MF row (see below), not proposed as a new term.
 - Folic acid transport / folic acid transmembrane transporter activity (GO:0015884 IEA;
   GO:0008517 NAS) — family-homology artifact contradicted by PMID:10542220 substrate
-  specificity. GO:0015884 is a clearly-wrong logically-inferred IEA (from the NAS folate MF)
-  → REMOVE. GO:0008517 is NAS (author statement, not experiment) but not an experimental
-  code → MARK_AS_OVER_ANNOTATED (do not lose provenance; it is the origin of the folate story).
+  specificity. Both REMOVE. GO:0008517 is the root (a UniProt NAS resting on reduced-folate-carrier
+  family membership, not a folate assay); GO:0015884 is logically inferred from it (GO_REF:0000108).
+  Both carry a `review.source_defects` entry (requested_change DELETE_ROW) so the correction is
+  exported upstream. (These are demonstrably wrong annotations, not a judgement call: the abstract
+  itself states the transporter is specific to thiamine, so the unread full text cannot overturn it.)
 - vitamin transport / vitamin transmembrane transporter activity (GO:0051180, GO:0090482 IEA)
-  — correct but very general parents of the specific thiamine terms; KEEP_AS_NON_CORE.
-- membrane (GO:0016020 IEA InterPro; GO:0016020 NAS) — correct but generic parent of plasma
-  membrane; KEEP_AS_NON_CORE.
+  — correct as the union over the two established vitamin substrate activities (thiamine +
+  pyridoxine); KEEP_AS_NON_CORE (a true generalization, not a vaguer restatement of one child).
+- membrane (GO:0016020 IEA InterPro; GO:0016020 NAS) — "membrane" is imprecise on its own and
+  the specific plasma membrane term is asserted elsewhere with IDA/TAS; TOO_GENERAL (not
+  KEEP_AS_NON_CORE, and not MODIFY — the row evidence is topology, which cannot resolve which
+  membrane).
 - spermatogenesis (GO:0007283 IEA from mouse ortholog Q9EQN9 via Ensembl Compara) —
   phenotype-derived electronic transfer from mouse; not a molecular function of a thiamine
   transporter and no human evidence; MARK_AS_OVER_ANNOTATED (electronic phenotype
   over-propagation; not experimental so does not require ACCEPT).
 - thiamine-containing compound metabolic process (GO:0042723 TAS Reactome) — SLC19A2 imports
-  thiamine, enabling downstream ThPP metabolism; broad but defensible as the pathway context;
-  KEEP_AS_NON_CORE.
-- protein binding (GO:0005515) x3 IPI — bare uninformative term; MARK_AS_OVER_ANNOTATED
-  (never REMOVE an IPI protein-binding call).
+  intact thiamine and does not chemically transform it (phosphorylation to ThPP is done by other
+  enzymes); transport is not a sub-process of thiamine metabolism, so the metabolic-process term
+  over-states its role; MARK_AS_OVER_ANNOTATED (consistent with the riboflavin-metabolic-process
+  calls in the SLC52 batch).
+- protein binding (GO:0005515) x3 IPI — bare uninformative term; REMOVE, per the protein-binding
+  policy (`protein_binding_policy.py`: COMPLIANT_ACTIONS = MODIFY/REMOVE/UNDECIDED/PENDING;
+  MARK_AS_OVER_ANNOTATED is non-compliant for bare GO:0005515). Removal does not assert the
+  interaction is false; the functionally real TSPAN1 stabilization is kept in the description/notes.
 
-## Proposed new terms
-- GO:0031928 pyridoxine transmembrane transporter activity (MF) — currently only the BP
-  GO:0031923 pyridoxine transport is annotated; the MF is directly supported by IDA
-  (PMID:33008889) and mutagenesis (PMID:35724964).
-</content>
-</invoke>
+## Curation gap filled as NEW row
+- GO:0031928 pyridoxine transmembrane transporter activity (MF) — the term already exists in the
+  ontology, so this is a curation gap, not an ontology gap: added as a NEW MF row (IDA,
+  PMID:33008889), the molecular-function counterpart of the GO:0031923 BP rows. Directly supported
+  by saturable, KM-quantified pyridoxine uptake (PMID:33008889) and mutagenesis dissociating it
+  from thiamine transport (PMID:35724964). Not proposed as a new term.
+
+## Update 2026-12-09 (Batch 30 finalization + PR #8017 review round)
+
+Decision records above were revised to match the finalized YAML (the earlier
+drafts recorded superseded calls):
+
+- GO:0005515 (protein binding, x3 IPI): MARK_AS_OVER_ANNOTATED → **REMOVE** (protein-binding
+  policy; MARK_AS_OVER_ANNOTATED is non-compliant for bare GO:0005515). The earlier note
+  "never REMOVE an IPI protein-binding call" was wrong and is corrected.
+- GO:0008517 (folic acid transmembrane transporter activity, NAS): MARK_AS_OVER_ANNOTATED →
+  **REMOVE**, with a `source_defects` DELETE_ROW entry (resource UNIPROT). Family-name artifact
+  contradicted by PMID:10542220 substrate specificity.
+- GO:0015884 (folic acid transport, IEA): **REMOVE** with a `source_defects` DELETE_ROW entry
+  (resource GOA_EBI); logically inferred from the GO:0008517 defect.
+- GO:0042723 (thiamine-containing compound metabolic process, TAS): KEEP_AS_NON_CORE →
+  **MARK_AS_OVER_ANNOTATED** (transport is not a sub-process of metabolism).
+- GO:0016020 (membrane, IEA + NAS): KEEP_AS_NON_CORE → **TOO_GENERAL** ('membrane' is imprecise
+  on its own; plasma membrane asserted elsewhere; row evidence is topology, so not MODIFY).
+- GO:0090482 (vitamin transmembrane transporter activity): reason reworked to the union argument
+  (thiamine + pyridoxine substrate activities); stays KEEP_AS_NON_CORE.
+- GO:0031928 (pyridoxine transmembrane transporter activity, MF): added as a **NEW** row (curation
+  gap, term already exists), IDA from PMID:33008889.

@@ -1,0 +1,7 @@
+# TNNT1 notes
+
+Manual review focused on the conserved role of slow skeletal troponin T as the tropomyosin-binding troponin T subunit. The review keeps direct troponin-complex, tropomyosin-binding and appropriate muscle-contraction rows; it removes only bare GO:0005515 physical-interaction rows and down-ranks Reactome cytosol compartments or disease-only phenotypes that do not assert a molecular activity.
+
+The TNNT1 core assignment rests on its direct role as slow skeletal TnT. Amish nemaline myopathy maps to a TNNT1 stop codon that truncates slow skeletal muscle TnT [PMID:10952871 "The gene for the sarcomeric thin-filament protein, slow skeletal muscle troponin T (TNNT1), maps to this interval and was sequenced. We identified a stop codon in exon 11, predicted to truncate the protein at amino acid 179, which segregates with the disease."], and biochemical follow-up showed that the truncated slow TnT loses one tropomyosin-binding site [PMID:15665378 "The slow TnT-(1-179) fragment has substantially lower affinity for binding to tropomyosin, in keeping with the loss of one of two tropomyosin-binding sites."].
+
+PMID:18032382 is not enough by itself for the TNNT1 IDA rows because its visible abstract studies human cardiac TnT RCM mutants, not slow skeletal TNNT1 [PMID:18032382 "The mutation was introduced into adult and fetal isoforms of human cardiac TnT (HCTnT3-DeltaE96 and HCTnT1-DeltaE106, respectively) and studied with either cardiac troponin I (CTnI) or slow skeletal troponin I (SSTnI)."].
