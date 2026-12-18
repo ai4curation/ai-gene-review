@@ -68,7 +68,13 @@ Round 7 of projects/INVOLVED_IN_PRECOMPOSITION.md (2026-11-18) supersedes the ro
 Reddien and Horvitz demonstrated binding of CED-2 to CED-5 (Fig. 3). Overexpression of CED-10
 rescued both the corpse-clearance and distal tip cell migration defects of ced-2(n1994) (Table 3
 and accompanying text). This supports the adaptor’s position upstream of Rac in both processes.
-WormBase and UniProt each report the two phenotypes from this paper. The signal transduction IMP
-is too general because the separately retained GO:0007167 row entails GO:0007165 through
-GO:0007166. That ontology path is independent of the two worm phenotype assignments.
-[Reddien and Horvitz](https://doi.org/10.1038/35004000) · [GO:0007167](https://www.ebi.ac.uk/QuickGO/term/GO:0007167)
+WormBase and UniProt each report the two phenotypes from this paper. The signal transduction
+IMP maps to both measured processes, with CED-5 and CED-10 recorded as participants. Figure 3
+identifies the direct binding partner as CED-5. Table 3 places CED-10 downstream genetically.
+The engulfment module records the adaptor, GEF and Rac as distinct activities.
+[Reddien and Horvitz, Fig. 3 and Table 3](https://web.mit.edu/horvitz/www/assets/publications/reddien2000.pdf#page=4) · [Phagocytic engulfment module](../../../modules/phagocytic_engulfment.yaml)
+
+The PAINT family root supports cell migration. The two worm IMPs support distal tip cell migration.
+The core functions have no assigned subcellular location. The cytoplasm IBA is broad, and recruitment
+to the plasma membrane was proposed as a model. The bypass and binding assays do not localize the
+active adaptor in either cell type. [Reddien and Horvitz, Fig. 4](https://web.mit.edu/horvitz/www/assets/publications/reddien2000.pdf#page=4)
