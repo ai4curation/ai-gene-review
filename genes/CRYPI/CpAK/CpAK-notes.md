@@ -1,0 +1,19 @@
+# CpAK (cgd8_2370), *Cryptosporidium parvum* Iowa II
+
+## Identity and reaction
+
+Galazka, Striepen and Ullman characterized CpAK from *C. parvum*. NCBI Gene 3374392 links the species-level enzyme record Q6S4V5 and the Iowa II Q5CVY1 record to cgd8_2370. The entire 387-residue species-level sequence matches residues 9–395 of Q5CVY1. This connects the biochemical result to the locus while leaving the native translation start unresolved. [NCBI Gene 3374392](https://www.ncbi.nlm.nih.gov/gene/3374392) · [Q5CVY1](https://www.uniprot.org/uniprotkb/Q5CVY1/entry) · [Q6S4V5](https://www.uniprot.org/uniprotkb/Q6S4V5/entry)
+
+Adenosine was the preferred natural nucleoside in the purified-enzyme study. ATP, GTP, UTP and CTP could supply phosphate. With ATP as donor, adenosine gives AMP and ATP gives ADP (EC 2.7.1.20, RHEA:20824). This is the adenosine kinase step of the repository's purine salvage and catabolism module. The 2006 paper inferred a single purine salvage route from the genome. In 2019, Pawlowic and colleagues found evidence for an additional supply of purine nucleotides. The evidence supports the CpAK reaction without requiring it to account for all cellular AMP. [Galazka et al., PMID:16879885](https://pubmed.ncbi.nlm.nih.gov/16879885/) · [Pawlowic et al., PMID:31570573](https://pubmed.ncbi.nlm.nih.gov/31570573/) · [RHEA:20824](https://www.rhea-db.org/rhea/20824)
+
+## Localization
+
+Searches by species name, CpAK, adenosine kinase and cgd8_2370 found enzyme kinetics and nucleotide-labeling results. Pawlowic et al. describe an interpretation in which “adenosine is activated by AK in the parasite cytoplasm.” Labeling follows the metabolite and does not identify the protein's compartment. At PAINT node PTN000062161 the cytosol seeds are mammalian. The nuclear seeds include both mammalian and trypanosome enzymes. Cui et al. observed different distributions for the two mammalian isoforms, including nuclear localization of the long form. I found no corresponding localization measurement for native CpAK that resolves either GO compartment. [Pawlowic et al., Results](https://pmc.ncbi.nlm.nih.gov/articles/PMC6800313/) · [Cui et al., PMID:19635462](https://pubmed.ncbi.nlm.nih.gov/19635462/) · [PTHR45769 PAINT assertions](../../../interpro/panther/PTHR45769/PTHR45769-paint.tsv)
+
+## Process terms and PAINT coverage
+
+The distinction between free base, nucleoside and nucleotide separates three GO rows. Adenosine already contains ribose. Phosphorylating it makes a nucleotide, AMP, while preserving the glycosidic bond. The obsolete GO:0006166 describes recovery of a nucleoside. The IPR001805 signature identifies the specific reaction and supports refinement to AMP salvage (GO:0044209). GO:0006144 names a process acting on a purine nucleobase. The PTHR45769 family review traces that assignment to PTN000062161 and recommends retiring it. [GO:0006166](https://www.ebi.ac.uk/QuickGO/term/GO:0006166) · [GO:0044209](https://www.ebi.ac.uk/QuickGO/term/GO:0044209) · [GO:0006144](https://www.ebi.ac.uk/QuickGO/term/GO:0006144) · [PTHR45769 family review](../../../interpro/panther/PTHR45769/PTHR45769-review.yaml)
+
+All six Iowa II GOA rows are electronic. The project's PAINT coverage audit found no Iowa II reference leaf. The family review assesses adenosine kinase activity as family-wide, and species-level biochemistry supplies independent evidence. GO:0004001 is therefore the candidate to consider if PAINT coverage expands. The TreeGrafter node listed in GOA is PTN002908691. The family IBD is at PTN000062161. [Coverage audit](../../../projects/EUKARYOTIC_PATHOGENS/iba_zero_diagnosis.md) · [PTHR45769 family review](../../../interpro/panther/PTHR45769/PTHR45769-review.yaml)
+
+The Perplexity provider was unavailable. These notes record a manual primary-literature review.
