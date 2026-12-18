@@ -114,9 +114,10 @@ clade.
 
 The split that matters is between the two subunits of one obligate complex, not between
 divergent activities. Both subunits are needed for the ring, so a term describing the ring
-or its end-binding behaviour is properly family-wide: that is the structural reason the
-five FAMILY_WIDE scopes hold. There are no pseudo-enzyme members here, because there is no
-catalytic activity to lose.
+or the end binding it performs is properly family-wide: that is the structural reason the
+four FAMILY_WIDE scopes hold. It does not reach GO:0042162, whose scope is left
+UNRESOLVED, because that term asks for a telomeric repeat rather than for end binding.
+There are no pseudo-enzyme members here, because there is no catalytic activity to lose.
 
 Two caveats worth recording. First, SF5 and SF2 carry the same PANTHER label while
 holding different taxonomic slices of Ku70, so a curator matching on label alone will
@@ -163,8 +164,8 @@ UNRESOLVED rather than removed.
 **Sound.** PAINT's five positive assertions at PTHR12604 are appropriate for the proteins
 the family matches, and the recommended action pattern for genes matching this family is
 **ACCEPT** on four of them; for GO:0042162 it is ACCEPT in species whose telomeres carry a
-repeat and open in *Drosophila*. There is no over-annotation to mark and nothing
-to demote to a child entry.
+repeat and UNDECIDED in *Drosophila*. There is no over-annotation to mark and nothing to
+demote to a child entry.
 
 The defect runs the other way: Irbp, the one leaf PAINT prunes, is **under**-annotated by
 four spurious loss assertions. Recommendation to PANTHER is to remove those four IRDs at
