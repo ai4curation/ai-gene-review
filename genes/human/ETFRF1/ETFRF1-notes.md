@@ -10,7 +10,7 @@ The Drosophila gene osi encodes Orsai (FBgn0040985, Q9VJG4). Human ETFRF1 rescue
 
 ## Family alignment
 
-PANTHER release 19.0 places all 50 leaves of PTHR21024 in SF0. To compare the named LYR-family motif, we embedded the human model row AN17 into the full Q6IPR1 sequence using the repository’s FamilyAlignment.embedding method. Human residues 14–16 are LYK and map unambiguously to model columns 15–17 (one-based). At these columns 41 of 50 leaves read LYK, including human, fly and all three leaves of the Alveolata–Stramenopiles branch. Three read IYK, one VYR and one VYK. The remaining four lack at least one aligned residue. This identifies a conserved region, but a targeting signal or ETF deflavination cannot be read from these three residues. [Fly sequence comparison, PMID 36266680](https://pubmed.ncbi.nlm.nih.gov/36266680/)
+The release 19.0 alignment places the LYK motif in corresponding columns in human ETFRF1 and fly Orsai. The per-clade counts include every leaf and retain gapped rows. [Reproducible motif counts](ETFRF1-bioinformatics/RESULTS.md) · [Fly sequence comparison, PMID 36266680](https://pubmed.ncbi.nlm.nih.gov/36266680/)
 
 ## Localization
 
