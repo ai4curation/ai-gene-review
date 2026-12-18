@@ -1,0 +1,11 @@
+# Evidence for Leishmania major PGKB
+
+McKoy et al. identified the gene B product in the cytosol and the gene C product in glycosomes. They measured roughly four times as much activity for the B isoenzyme in promastigotes. This compares the contributions of the two isoenzymes in those samples. It does not measure an intrinsic difference in catalytic rate. Azevedo et al. subsequently reported greater stability of both the PGKB transcript and protein. These are expression properties of PGKB. [McKoy et al., PMID:9497041](https://pubmed.ncbi.nlm.nih.gov/9497041/) · [Azevedo et al., PMID:26431819](https://pubmed.ncbi.nlm.nih.gov/26431819/)
+
+The Q27683 catalytic record specifies the reversible PGK reaction (RHEA:14801). The ISS donor, human PGK1 (P00558), has experimental evidence for the reaction with the same substrates and products. The L. major isoenzyme assay independently establishes activity in the organism. The SubCell mapping stops at cytoplasm, while the primary localization result supports a separate cytosol annotation. [UniProt Q27683](https://www.uniprot.org/uniprotkb/Q27683/entry) · [UniProt P00558](https://www.uniprot.org/uniprotkb/P00558/entry) · [Rhea 14801](https://www.rhea-db.org/rhea/14801)
+
+## Accession-level PAINT coverage
+
+The four Q27683 rows in QuickGO comprise two molecular-function rows, one pathway row and one localization row. The Friedlin genome product Q4QD33 (PGKB, LMJF_20_0110) has six IBA rows from PTN000150497, including cytosol, phosphoglycerate kinase activity and glycolytic process. PTHR11406 places these terms at its root. Both UniProt accessions have 417 residues and map to PTHR11406:SF23, but their sequence checksums differ. The review records an accession-mapping question and uses the primary data to assess Q27683. [Q27683 annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=Q27683) · [Q4QD33 annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=Q4QD33) · [Q4QD33 genome product](https://www.uniprot.org/uniprotkb/Q4QD33/entry)
+
+Manual research used the two primary studies, the UniProt records, the PTHR11406 family review and its PAINT table. The Falcon and Perplexity providers were unavailable in this session.
