@@ -57,3 +57,10 @@
   discrimination (destabilizes non-initiator / non-canonical start-codon complexes).
 
 `just paint-losses ECOLI infC`: no IRD/IKR loss on this lineage.
+
+
+## PANTHER 19.0 IBA phylogenetic audit (2026-12-15)
+- Generated `infC-phylo.yaml`: `ECOLI/infC` (`PTN000101536`, `PTHR10938:SF0`, 180 aa) sits 6 steps below family-root `PTN000101471` (`SPECIATION` at `LUCA`, 186 leaves in 116 species) and 5 steps below `PTN000101520` (`SPECIATION` at `Eubacteria`, 35 leaves) across 0 duplications and 1 horizontal-transfer node (`PTN004210012`).
+- `GO:0003743` (`translation initiation factor activity`, `ACCEPT`, `NO_FAILURE_CORE` at `PTN000101471`): 3/3 seeds resolved across 2/2 branches, including `infC` itself (`UniProtKB:P0A707`, `SELF` from `PMID:4922687`) plus organellar orthologs across horizontal-transfer nodes `PomBase:SPBC18E5.13` (`SCHPO mti3`, 23% identity over 168 cols, 93% target coverage) and `AGI_LocusCode:AT2G24060` (`ARATH IF3-2`, 38% identity over 169 cols, 94% target coverage). Matches `SOUND` / `FAMILY_WIDE` in `PTHR10938-review.yaml`.
+- `GO:0006413` (`translational initiation`, `ACCEPT`, `NO_FAILURE_CORE` at `PTN000101471`): sole resolved seed `PomBase:SPBC18E5.13` (`PTN000859407`, 6 steps below `PTN000101471`), ortholog across a horizontal-transfer node (23% identity over 168 cols, 93% target coverage); `SOUND` / `FAMILY_WIDE` in `PTHR10938-review.yaml`.
+- `GO:0005829` (`cytosol`, `ACCEPT`, `NO_FAILURE_CORE` at `PTN000101520`): sole resolved seed `UniProtKB:P0A707` (`SELF` from `PMID:18304323` `IDA`), restricting cytosol to the bacterial branch (`SOUND` in `PTHR10938-review.yaml`).
