@@ -18,7 +18,7 @@ An independent KT2440 deletion series provides another comparison. At 5 g/L acet
 
 ## PANTHER grafts
 
-Both KT2440 grafts descend from the acetate IBD node PTN000213736. In PANTHER 19.0 the path from that node is PTN000213736 → PTN000213744 → PTN000213750 (ActP-II and ActP-III) → PTN002457446 (ActP-I). The generic transport IBDs are at the root, PTN005155964. The paths identify the source of each transfer. Substrate discrimination requires evidence on the individual receiver.
+Both KT2440 grafts descend from the acetate IBD node PTN000213736. In PANTHER 19.0 the path from that node is PTN000213736 → PTN000213744 → PTN000213750 (ActP-II and ActP-III) → PTN002457446 (ActP-I). The generic transport IBDs are at the root, PTN005155964. The more deeply nested ActP-I graft has the highest reported identity to the E. coli acetate carrier (79%, compared with 68% for ActP-II and 59% for ActP-III). These graft positions trace the inherited annotation. Inferring the direction of substrate evolution would require ancestral substrate evidence beyond the placement of these three sequences. [Paralog sequence comparisons](https://doi.org/10.3390/microorganisms9081558)
 
 To reproduce from the repository root with the PANTHER 19.0 release database installed, run the following. The GOA files name the grafts in the acetate IEA rows. The standard gene phylogeny extractor only emits files for IBA rows. [Family PAINT assertions](../../../../interpro/panther/PTHR48086/PTHR48086-paint.tsv)
 
