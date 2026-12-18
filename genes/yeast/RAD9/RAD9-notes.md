@@ -157,9 +157,11 @@ and the transcription coupled repair gene RAD26 are essential for inducible NER"
 [PMID:11267834]. But Rad9 performs no repair chemistry, and the cloning paper makes the
 point explicitly: "The rad9 delta mutation does not affect the frequency of spontaneous or
 UV-induced mutation and recombination, suggesting that RAD9 is not directly involved in
-mutagenic or recombinational repair processes" [PMID:2664461]. So `GO:0006281 DNA repair`
-is kept as non-core, and the two specific repair rows are re-pointed to regulation terms
-(`GO:2000819`, `GO:2000779`).
+mutagenic or recombinational repair processes" [PMID:2664461]. An `involved_in` row is a
+participation claim, so all five `GO:0006281 DNA repair` rows are re-pointed to `GO:0006282
+regulation of DNA repair`, matching the two specific repair rows that go to `GO:2000819` and
+`GO:2000779`. `GO:0006282` stays out of `core_functions` because its child `GO:2000779` is
+already there.
 
 ## The IBA rows and the PANTHER tree
 
