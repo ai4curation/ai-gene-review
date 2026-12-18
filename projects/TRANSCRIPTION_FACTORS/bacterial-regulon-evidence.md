@@ -3,8 +3,8 @@
 Parent: [Transcription Factor Annotation Review Project](../TRANSCRIPTION_FACTORS.md).
 Pilot: [P. putida KT2440 (PSEPK)](../P_PUTIDA.md).
 Status: provisional census, membership/weight importer repair and 20 scoped calibration
-assessments complete; ten calibration cases with validated full GO reviews and 25 regulatory relationships curated.
-Last updated: 2026-12-13.
+assessments complete; fifteen calibration cases with merged, validated full GO reviews and 26 regulatory relationships curated.
+Last updated: 2026-12-17.
 
 The first [KT2440 coverage report](../P_PUTIDA/tf_census/data/coverage.md) and
 [prioritized inventory](../P_PUTIDA/tf_census/data/candidates.tsv) are available,
@@ -191,9 +191,25 @@ apply the participation and comparator checks before proposing a process term.
 - [x] Repair the membership/weight importer and check all 84 PRECISE321 modules.
 - [x] Review BenR, HexR, PtxS and CbrB GO annotations; capture 12 supported regulatory relationships and pathway context in [validated sidecars](../P_PUTIDA/tf_census/regulatory-evidence.md).
 - [ ] Acquire remaining evidence sources and curate structured experimental relationships.
-- [ ] Complete the remaining 10 calibration GO reviews, then regulatory-system and family batches.
+- [ ] Complete the remaining five calibration GO reviews: RsmE/PP_3832, CheY, FlgM, KsgA/PP_0401 and XylR; then continue regulatory-system and family batches.
 
 ## Notes
+
+### 2026-12-17 — merged-batch reconciliation
+
+[Batches 3](../P_PUTIDA/batches/tf_dna_damage_03.md),
+[4](../P_PUTIDA/batches/tf_unnamed_04.md) and
+[5](../P_PUTIDA/batches/tf_sigma_nucleoid_05.md) have merged as
+[PR #8464](https://github.com/ai4curation/ai-gene-review/pull/8464),
+[PR #8487](https://github.com/ai4curation/ai-gene-review/pull/8487) and
+[PR #8489](https://github.com/ai4curation/ai-gene-review/pull/8489).
+Fifteen of twenty calibration cases now have validated full reviews. The eleven
+merged regulatory sidecars contain 26 relationships, including TurB control of
+the pCAR1 car cluster with unresolved physical directness. The unchanged census
+membership is 647 candidates; 64 have an accession-matched review file. File
+presence is distinct from a completed calibration review. The pending sigma-factor
+PR #8807 is excluded from these merged counts. Historical notes below retain
+their original dates and counts.
 
 ### 2026-12-13 — DNA-damage regulation
 

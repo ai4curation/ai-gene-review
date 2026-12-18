@@ -74,12 +74,15 @@ independent evidence.
 - [x] Repair and validate all 84 PRECISE321 module imports; complete [20 scoped calibration assessments](P_PUTIDA/tf_census/calibration-review.md) and [importer checks](P_PUTIDA/tf_census/imodulon/calibration-results.md).
 - [x] Complete [carbon-utilization batch 1](P_PUTIDA/batches/tf_carbon_utilization_01.md): BenR, HexR, PtxS and CbrB, with structured target evidence and pathway-regulatory context.
 - [x] Complete [signaling/RNA batch 2](P_PUTIDA/batches/tf_signaling_rna_02.md): GacA, FleQ, RpoS and Hfq, with ten target relationships and explicit regulatory levels.
-- [ ] Complete full GO reviews for the remaining 12 calibration cases.
+- [x] Complete [DNA-damage batch 3](P_PUTIDA/batches/tf_dna_damage_03.md): Ada and LexA2 ([PR #8464](https://github.com/ai4curation/ai-gene-review/pull/8464)).
+- [x] Complete [unnamed-regulator batch 4](P_PUTIDA/batches/tf_unnamed_04.md): PP_2597, PP_4754 and PP_4660 ([PR #8487](https://github.com/ai4curation/ai-gene-review/pull/8487)).
+- [x] Complete [sigma/nucleoid batch 5](P_PUTIDA/batches/tf_sigma_nucleoid_05.md): PvdS and TurB ([PR #8489](https://github.com/ai4curation/ai-gene-review/pull/8489)).
+- [ ] Complete full GO reviews for the remaining five calibration cases: RsmE/PP_3832, CheY, FlgM, KsgA/PP_0401 and XylR. Fifteen of twenty are merged and validated as of 2026-12-17.
 - [ ] Complete regulatory-system batches, followed by remaining family-based batches.
 
 The initial candidate union contains 647 proteins: 422 provisional main-TF
 candidates, 59 related regulators, 141 unresolved roles and 25 boundary cases
-excluded from the main queue by triage. Only 59 candidates have existing review
+excluded from the main queue by triage. As of the 2026-12-17 status rebuild, 64 candidates have existing review
 files; file presence is not evidence of a current or validated review. The census
 joins RegPrecise and published PRECISE321 regulator identities by accession/locus,
 with source provenance and explicit alias conflicts.
