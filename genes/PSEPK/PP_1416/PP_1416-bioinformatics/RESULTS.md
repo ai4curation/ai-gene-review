@@ -21,3 +21,7 @@ Run `python compare_subunits.py` from this directory with Biopython. The script 
 The KT2440 iJN1463 model assigns PP_0147 to citrate transport between the periplasm and cytoplasm in CITt_kt.
 It assigns PP_1416, PP_1417 and PP_1418 jointly to the inner membrane citrate uptake reaction CITt4pp_1.
 The first gene rule also allows PP_2703 or PP_2057. The second requires all three Tct components, including the receptor that captures citrate in the periplasm. The transported ions in these reactions are model assumptions. [CitN reaction and gene rule](https://biggdata.ucsd.edu/api/v2/models/iJN1463/reactions/CITt_kt), [TctABC reaction and gene rule](https://biggdata.ucsd.edu/api/v2/models/iJN1463/reactions/CITt4pp_1)
+
+## Identification of the Salmonella receptor
+
+The predicted mature STM2786 protein starts at Gln23 with QEAPSRTE, matching the first eight residues of purified Salmonella C1 in Table II. Sweet et al. also detected pyroglutamate in the blocked C2 form, consistent with cyclization of the same N-terminal glutamine. UniProt entry Q9FA46 (version 105) predicts a signal peptide at residues 1–22. The reference FASTA in this directory contains the full precursor. PP_1418 has its own predicted signal peptide at residues 1–23. [Sweet et al., Table II](https://pubmed.ncbi.nlm.nih.gov/6141166/), [STM2786 sequence and signal peptide](https://www.uniprot.org/uniprotkb/Q9FA46/entry)
