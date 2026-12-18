@@ -54,7 +54,7 @@ UniProt record (`ced-2-uniprot.txt`).
   regulator, so MODIFY to GO:0043652 and GO:0097628 (distal tip cell migration). Note: no ced-2 allele
   appears in that paper's strain list; ced-2 is mostly referenced as a comparison phenotype.
 - Programmed cell death / apoptotic process IMP (persistent-corpse phenotype): MARK_AS_OVER_ANNOTATED.
-- Signal transduction IMP: MODIFY to Rac protein signal transduction (GO:0016601).
+- Signal transduction IMP: see the December 18 review below.
 - IBA RTK binding and enzyme-linked receptor signaling: KEEP_AS_NON_CORE (inherited SH2 adaptor
   capacity; no worm RTK partner shown).
 - ced-2 itself (WBGene00000416) appears in the cell migration IBA WITH/FROM; this is expected and not circular.
@@ -62,3 +62,13 @@ UniProt record (`ced-2-uniprot.txt`).
 Round 6 of projects/INVOLVED_IN_PRECOMPOSITION.md (2026-11-10): the two GO:1902742 MODIFY replacements now use GO:0043065 positive regulation of apoptotic process instead of the precomposed GO:1904747 positive regulation of apoptotic process involved in development, with `decomposed_into.context_dropped`. The sign correction (the gene promotes death from the engulfing cell rather than taking part in the dying cell's program) is unchanged; only the developmental context is dropped. Earlier mentions of GO:1904747 above are superseded.
 
 Round 7 of projects/INVOLVED_IN_PRECOMPOSITION.md (2026-11-18) supersedes the round-6 paragraph above: a MODIFY's replacement must be a claim the review would accept, and this gene's pro-death role is non-core. The two GO:1902742 rows are MARK_AS_OVER_ANNOTATED, with no replacement; the positive-regulation reading is recorded in their reason. The sign correction (regulation from the engulfing cell, not participation) is unchanged.
+
+## 2026-12-18 small-GTPase review
+
+Reddien and Horvitz demonstrated binding of CED-2 to CED-5 (Fig. 3). Overexpression of CED-10
+rescued both the corpse-clearance and distal tip cell migration defects of ced-2(n1994) (Table 3
+and accompanying text). This supports the adaptor’s position upstream of Rac in both processes.
+WormBase and UniProt each report the two phenotypes from this paper. The signal transduction IMP
+is too general because the separately retained GO:0007167 row entails GO:0007165 through
+GO:0007166. That ontology path is independent of the two worm phenotype assignments.
+[Reddien and Horvitz](https://doi.org/10.1038/35004000) · [GO:0007167](https://www.ebi.ac.uk/QuickGO/term/GO:0007167)
