@@ -1,4 +1,4 @@
-"""Map the three proposed bacterial Cu ligand positions onto the two homologs."""
+"""Map the proposed bacterial Cu ligands and comparison residue Cys79 onto two homologs."""
 from pathlib import Path
 
 from Bio import SeqIO
@@ -12,7 +12,7 @@ aligner = PairwiseAligner(mode="global", substitution_matrix=substitution_matric
                           open_gap_score=-10, extend_gap_score=-0.5)
 for name, sequence in (("Q5CX58", parasite), ("P93009", plant)):
     alignments = aligner.align(bacterial, sequence)
-    for position in (16, 83, 84):
+    for position in (16, 79, 83, 84):
         calls = set()
         for alignment in alignments:
             indices = alignment.indices
