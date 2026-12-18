@@ -6,6 +6,8 @@ The acceptor for Tyw4 is the side chain attached to a modified guanosine at posi
 
 The mammalian pathway produces hydroxywybutosine. Noma and colleagues used human TYW5 for hydroxylation and yeast Tyw4 for the subsequent conversion of hydroxylated precursor to product. Reactome assigns that terminal reaction to human LCMT2. Chen and colleagues found lower LCMT2 and hydroxywybutosine in AML than in MDS, alongside higher precursor levels. These human measurements support the pathway assignment. Direct biochemical characterization of the two reactions cited here used yeast enzyme. [Reconstitution, Results and Experimental Procedures](https://pmc.ncbi.nlm.nih.gov/articles/PMC2966065/) · [Human reaction](https://reactome.org/content/detail/R-HSA-6783473) · [Human tRNA mass spectrometry](https://pubmed.ncbi.nlm.nih.gov/39523586/)
 
+TYW1, TYW2 and TYW3 act upstream in this pathway. The TYW2 review represents its distinct group-transfer reaction with GO:0102522. LCMT2 completes the side chain with two reactions, for which the review separately records O-methyltransferase and proposed N-methoxycarbonyltransferase activities. [Yeast pathway reconstitution](https://pubmed.ncbi.nlm.nih.gov/16642040/)
+
 ## Localization and interactions
 
 HPA039401 immunofluorescence places LCMT2 in the cytosol in A-431, U-251MG and U2OS cells. The two cytoplasm annotations describe a broader compartment. Immunostaining identifies the location of the protein without measuring turnover of its tRNA substrate there. [Human Protein Atlas](https://www.proteinatlas.org/ENSG00000168806-LCMT2/subcellular)
