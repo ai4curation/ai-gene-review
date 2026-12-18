@@ -38,3 +38,9 @@ A cyclic series of interconversions involving S-adenosyl-L-homocysteine, L-homoc
 [GO:0071267](https://www.ebi.ac.uk/QuickGO/term/GO:0071267)
 
 Any process that generates L-methionine from derivatives of it, without de novo synthesis.
+
+## MTA salvage term history
+
+OLS records the replacement for the obsolete class in its GO record. [OLS term record](https://www.ebi.ac.uk/ols4/ontologies/go/classes/GO%3A0019509)
+
+GO:0019509 | term replaced by | http://purl.obolibrary.org/obo/GO_0033353
