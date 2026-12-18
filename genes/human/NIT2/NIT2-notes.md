@@ -15,3 +15,23 @@ In human Reactome event R-HSA-6798745 the input set includes R-HSA-6800935, NIT2
 In human Reactome event R-HSA-6798749 the input set includes R-HSA-6799636, NIT2 in the specific granule lumen. The output includes the same extracellular NIT2 physical entity, R-HSA-6806297. These assignments describe the cargo released during exocytosis. [Specific granule event](https://reactome.org/content/detail/R-HSA-6798749), [input protein](https://reactome.org/content/detail/R-HSA-6799636)
 
 The authors’ urinary exosome protein table lists NIT2 as NP_064587 in study 2 (PMID:19056867), supporting recovery of human NIT2 as extracellular exosome cargo. [Protein table](https://esbl.nhlbi.nih.gov/UrinaryExosomes/), [LC-MS/MS study](https://pubmed.ncbi.nlm.nih.gov/19056867/)
+
+## MitoCoP Table S1
+
+Selected original columns from sheet B of PMID:34800366. “blank” denotes an empty workbook cell. [Original Table S1](https://pmc-oa-opendata.s3.amazonaws.com/PMC8664129.1/mmc2.xlsx)
+
+| Sheet B row | Protein Group IDs | Simplified protein IDs | Gene name | MitoCoP | MitoCoP identified | MitoCoP validated |
+| --- | --- | --- | --- | --- | --- | --- |
+| 750 | 10689 | Q9NQR4 | NIT2 | 1 | blank | 1 |
+
+Sheet A row 846 flags group 10689 for subtractive proteomics and importomics preselection. Sheet B marks it as validated. Human MitoCarta leaves the subcompartment unknown.
+
+## Methionine salvage
+
+Chien et al. distinguish the enzyme assay (α-ketoglutaramate and succinamate) from the physiological argument in their Introduction. The transaminase makes methionine. Cyclization of its ketoamide coproduct and NIT2-dependent hydrolysis of the open-chain form favor that direction of transamination. This is a contribution to the terminal coupled reaction. The repository copy of Chien et al. contains the abstract. The published Introduction and the separate cached full text of Krasnikov et al. (Discussion and Figure 4) describe the coupling. [Chien et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3406660/), [Krasnikov et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC2745200/)
+
+QuickGO exact-term queries on 2026-12-18 returned 33 human GO:0071267 rows, including human NIT2 (BHF-UCL, IDA) and MRI1. Human KYAT1 (Q16773) had no exact-term row. A query on the five omega-amidase PAINT donors returned the human row, two mouse rows (ISO and IEA), and one rat row (ISO). All three rodent transfers cite human NIT2. Arabidopsis Q8RUF8 and budding yeast P49954 had no row in that query. This sample provides no independent annotation convention for both enzymes together. The biochemical coupling is the positive evidence for retaining the human process. [Human exact-term query](https://www.ebi.ac.uk/QuickGO/services/annotation/search?goId=GO%3A0071267&goUsage=exact&taxonId=9606&limit=200), [omega-amidase comparison](https://www.ebi.ac.uk/QuickGO/services/annotation/search?goId=GO%3A0071267&goUsage=exact&geneProductId=Q9NQR4,Q9JHW2,Q497B0,Q8RUF8,P49954)
+
+## 2-Oxoglutarate metabolism
+
+Human NIT2 itself generates 2-oxoglutarate during ketoamide hydrolysis. In the exact human GO:0006103 query, IDH1 (O75874, IDA) and IDH2 (P48735, ISS) also generate this metabolite and carry the term. GO:0006103 falls under dicarboxylic acid metabolic process. The existing oxaloacetate row names a different product. The pinned GO-CAM index has no NIT2/Q9NQR4 entry. [QuickGO comparator query](https://www.ebi.ac.uk/QuickGO/services/annotation/search?goId=GO%3A0006103&goUsage=exact&taxonId=9606&limit=200)

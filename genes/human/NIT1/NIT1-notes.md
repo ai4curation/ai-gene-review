@@ -11,3 +11,19 @@ The sperm-nucleus proteomics abstract describes fraction purity but does not enu
 ## Family comparisons
 
 Pekarsky et al. cloned the mammalian genes and demonstrated ApppA hydrolysis by the fly NitFhit fusion. In humans NIT1 and FHIT are separate proteins. The mammalian NIT1 substrate was identified subsequently by Peracchi et al. [Fusion and cloning study](https://pubmed.ncbi.nlm.nih.gov/9671749/)
+
+## MitoCoP Table S1
+
+Selected original columns from sheet B of PMID:34800366. “blank” denotes an empty workbook cell. [Original Table S1](https://pmc-oa-opendata.s3.amazonaws.com/PMC8664129.1/mmc2.xlsx)
+
+| Sheet B row | Protein Group IDs | Simplified protein IDs | Gene name | MitoCoP | MitoCoP identified | MitoCoP validated |
+| --- | --- | --- | --- | --- | --- | --- |
+| 749 | 7764 | Q86X76 | NIT1 | 1 | blank | blank |
+
+Sheet A row 845 lists Q86X76-2 in group 7764 and marks spatial-proteomics preselection. The group entered the inventory without an individual mitochondrial validation flag. The protein group accession alone does not resolve which human isoform enters mitochondria.
+
+The following columns are transcribed from the human MitoCarta3.0 entry. [Broad Institute inventory](https://sites.broadinstitute.org/mitocarta/human-mitocarta30)
+
+| Symbol | Synonyms | Mitochondrial evidence | Sub-mito localization |
+| --- | --- | --- | --- |
+| NIT1 | Q86X76, gene:4817 | APEX_matrix, targetP signal, mito protein domain, coexpression, MS/MS++ | Matrix |
