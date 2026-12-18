@@ -10,6 +10,10 @@ PMID:41806828 includes assays of purified human enzyme. The crystallographic mod
 
 PMID:21492153 compared proliferating with differentiated human Caco-2 cells. The cached abstract describes a search for differentiation markers. An expression change alone cannot establish that PTER drives intestinal differentiation. [Caco-2 study](https://pubmed.ncbi.nlm.nih.gov/21492153/)
 
+Imme Lengler, a coauthor of PMID:21492153, reports the protein-level results in Table 3 of her dissertation. The PTER row below gives the gene, accession, protein name, Mascot score, sequence coverage, theoretical and experimental molecular weight/pI, and relative expression change, in that order. Differentiated cells showed a 3.01-fold increase in PTER protein. This is evidence of a change in abundance during differentiation. [Table 3, Imme Lengler, 2011](https://elib.tiho-hannover.de/servlets/MCRFileNodeServlet/etd_derivate_00001101/lengleri_ss11.pdf)
+
+> PTER Q96BW5 Phosphotriesterase-related 86 20% 39,5 / 6,1 46,4 / 6,3 3,01
+
 PMID:19056867 profiled human urinary exosomes. The accompanying NHLBI Human Urinary Exosome Protein Database lists the following identifying columns for PTER under reference 2 (Gonzales et al.). The peptide count supports detection in this preparation. [Source table](https://esbl.nhlbi.nih.gov/UrinaryExosomes/)
 
 | Protein | Gene | Peptides | RefSeq |
