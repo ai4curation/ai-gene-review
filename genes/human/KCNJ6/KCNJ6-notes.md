@@ -249,6 +249,7 @@ for the annotation decisions.
   it, and the term stays as its own annotation row.
 - Adopted from the same exchange: the core function description now says that the G beta-gamma site
   and the selectivity filter are allosterically coupled [PMID:35411015 "This study identifies an
-  allosteric connection between the SF and a crucial activator binding site"]. The paper is abstract
-  only in the cache; the coupling rests on MD simulation plus a Ba2+ block experiment as the abstract
-  states them.
+  allosteric connection between the SF and a crucial activator binding site"]. The publication cache was
+  refreshed to full text for this; the experimental half of the claim is the Ba2+ block result on
+  wild-type human GIRK2 [PMID:35411015 "In the presence of Gβγ, the affinity of block was about 2.5
+  times lower"], the other half is MD simulation.
