@@ -4,7 +4,7 @@ IspF (PF3D7_0209300, formerly PFB0420w) cyclizes CDP-ME 2-phosphate to MEcPP wit
 
 ## Which isolate supplies the evidence?
 
-Swiss-Prot and QuickGO assign Rohdich et al.’s biochemical experiment to HB3 (P62369). The 3D7 ISS row names that accession in WITH/FROM. I compared the two UniProt canonical sequences after removing FASTA headers and whitespace. The HB3 and 3D7 sequences are identical across all 240 residues. Their shared SHA-256 digest is `1721908ea6ad6f80f78907da3b2b972358fbfca4f8539d730b4ac3947ee23c2b` (no trailing newline). The HB3 activity result therefore supports transfer to 3D7. O’Rourke et al. explicitly identify the 3D7 sequence for crystallography. In the 3D7 structure, CDP and zinc occupy sites in the homotrimer. The comparison paper also describes a second CMP and bound citrate in *Burkholderia*, observations specific to the bacterial structures. [HB3 protein](https://www.uniprot.org/uniprotkb/P62369/entry) · [3D7 protein](https://www.uniprot.org/uniprotkb/P62368/entry) · [PfIspF structure 4C81](https://www.rcsb.org/structure/4C81)
+Swiss-Prot and QuickGO assign Rohdich et al.’s biochemical experiment to HB3 (P62369). The 3D7 ISS row names that accession in WITH/FROM. The version-pinned sequence comparison confirms identity over all 240 residues. The HB3 activity result therefore supports transfer to 3D7. O’Rourke et al. explicitly identify the 3D7 sequence for crystallography. In the 3D7 structure, CDP and zinc occupy sites in the homotrimer. The comparison paper also describes a second CMP and bound citrate in *Burkholderia*, observations specific to the bacterial structures. [HB3 protein](https://www.uniprot.org/uniprotkb/P62369/entry) · [3D7 protein](https://www.uniprot.org/uniprotkb/P62368/entry) · [Reproducible comparison](IspF-bioinformatics/RESULTS.md) · [PfIspF structure 4C81](https://www.rcsb.org/structure/4C81)
 
 ## Apicoplast evidence
 
@@ -13,3 +13,5 @@ Zuegge et al.’s cached abstract reports chromosome-wide targeting predictions.
 ## PAINT follow-up
 
 The catalytic IBA already reaches 3D7 leaf PTN005150036 in PTHR43181:SF1. The PTN000781796 assertion is supported by bacterial enzyme studies. HB3 provides an independent eukaryotic activity measurement for curator assessment alongside the current seeds. At the same root, PAINT separately records the broad terpenoid process. The family review leaves that placement unresolved. A candidate PAINT request is to assess the specific MEP precursor-biosynthesis process at the appropriate node. The 3D7 QuickGO terpenoid row itself comes from InterPro. [Family review](../../../interpro/panther/PTHR43181/PTHR43181-review.yaml) · [3D7 phylogenetic context](IspF-phylo.yaml)
+
+The manual literature review documents zinc availability in the crystal, the evidence for its assignment and the separate glutamate-associated site. [Literature review](IspF-deep-research-manual.md)
