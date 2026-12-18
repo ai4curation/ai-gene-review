@@ -15,3 +15,5 @@ The cytosol gain at PTN000154208 rests on *E. coli* Tdk. The reported proteobact
 ## Literature search
 
 I searched by CpTK, Q5CQ21, cgd5_4440 and *Cryptosporidium* thymidine kinase and checked the two primary studies cited above. The Falcon and Perplexity Lite research providers were unavailable on 2026-12-18.
+
+The scoped public fetch of PMID 20231284 on 2026-12-18 returned an abstract. PMC restricted XML access and the HTML fallback returned HTTP 403. The structured Table 1 verification request remains open. [Sun et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC2871459/)
