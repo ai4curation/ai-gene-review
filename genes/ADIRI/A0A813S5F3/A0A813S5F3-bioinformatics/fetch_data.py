@@ -9,6 +9,7 @@ files, so a re-run with an empty data/ reproduces the inputs.
 from __future__ import annotations
 
 import json
+from urllib.parse import quote
 import time
 from pathlib import Path
 
@@ -30,6 +31,35 @@ CLUSTER = {
 
 # UniParc entry of the single-ORF (pentafunctional AROM-like) model of the same
 # locus. Its UniProtKB accession A0A815HD89 was deleted from UniProtKB.
+# Cross-species survey (check 5). Pfam domains of the seven pathway steps.
+SURVEY_PFAM = [
+    "PF00793",   # DAHP synthase, step 1
+    "PF01761", "PF24621",            # DHQ synthase, step 2
+    "PF01487",                        # type I DHQase, step 3
+    "PF08501", "PF01488", "PF18317",  # shikimate dehydrogenase, step 4
+    "PF01202",                        # shikimate kinase, step 5 (also threonine synthase!)
+    "PF00275",                        # EPSP synthase, step 6
+    "PF01264",                        # chorismate synthase, step 7
+]
+# PANTHER families of the pathway enzymes, for the second pass. Taken from the
+# families the domain search's own hits fall in, excluding the threonine
+# synthase family (PTHR43515), whose members carry PF01202 as a false friend.
+SURVEY_PANTHER = [
+    "PTHR21090",   # pentafunctional AROM
+    "PTHR21089",   # the C-terminal half of the rotifer split model
+    "PTHR21225",   # DAHP synthase, step 1
+    "PTHR43622",   # 3-dehydroquinate synthase-like
+    "PTHR21085",   # chorismate synthase, step 7
+]
+
+# Chorismate synthase entries to compare directly (D. carnosus, A. ricciae, E. coli).
+# A0A814YPE7 is found only by the family pass: at 94 aa no Pfam model matches it.
+SURVEY_SEQS = [
+    "A0A815S5V5", "A0A815P1J2", "A0A815YX62", "A0A814YMA5", "A0A814YPE7", "A0A815HCD5",
+]
+# The two A. ricciae proteomes (same isolate, different assemblies) and D. carnosus.
+PROTEOMES = ["UP000663828", "UP000663852", "UP000663829"]
+
 AROM_UNIPARC = "UPI001A6B5B7F"
 AROM_DELETED_ACC = "A0A815HD89"
 
@@ -186,6 +216,40 @@ def main() -> None:
         fetch_uniprot(acc)
         fetch_interpro(acc)
 
+    print("Bdelloid rotifer survey (AROM domains across taxon 44578):")
+    # Search by DOMAIN, not by the AROM family signature. A split gene model
+    # fails the full-length family model by construction, so a family search
+    # would systematically miss exactly the fragments we are looking for.
+    q = "(taxonomy_id:44578) AND (" + " OR ".join(f"xref:pfam-{d}" for d in SURVEY_PFAM) + ")"
+    p = DATA / "bdelloidea-survey.json"
+    if not p.exists():
+        save(p, get(
+            "https://rest.uniprot.org/uniprotkb/search?query=" + quote(q)
+            + "&size=500&format=json&fields=accession,length,protein_name,xref_pfam,"
+              "xref_panther,xref_pirsf,organism_name,xref_proteomes"
+        ).text)
+    # Second pass, by PANTHER FAMILY. The domain search above misses entries
+    # too short for any Pfam model to match -- which is exactly the shortest
+    # fragments. Neither query alone is complete; the union is the survey.
+    q2 = "(taxonomy_id:44578) AND (" + " OR ".join(
+        f"xref:panther-{fam}" for fam in SURVEY_PANTHER
+    ) + ")"
+    p = DATA / "bdelloidea-survey-family.json"
+    if not p.exists():
+        save(p, get(
+            "https://rest.uniprot.org/uniprotkb/search?query=" + quote(q2)
+            + "&size=500&format=json&fields=accession,length,protein_name,xref_pfam,"
+              "xref_panther,xref_pirsf,organism_name,xref_proteomes"
+        ).text)
+
+    for acc in SURVEY_SEQS:
+        p = DATA / f"{acc}.fasta"
+        if not p.exists():
+            save(p, get(f"https://rest.uniprot.org/uniprotkb/{acc}.fasta").text)
+    for pid in PROTEOMES:
+        p = DATA / f"{pid}.proteome.json"
+        if not p.exists():
+            save(p, get(f"https://rest.uniprot.org/proteomes/{pid}.json").text)
     print("InterPro entry metadata (for InterPro2GO mappings):")
     wanted = set()
     for acc in list(CLUSTER) + ["P08566", "P0A6D7"]:

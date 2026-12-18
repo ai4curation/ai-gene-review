@@ -5,7 +5,7 @@
 Seven consecutive loci on contig `CAJNOR010000087` of the *Adineta ricciae*
 reference proteome (`UP000663828`, assembly `GCA_905250095.1`) encode proteins
 whose domains cover all seven steps from phosphoenolpyruvate plus erythrose
-4-phosphate to chorismate. This analysis asks four questions about those
+4-phosphate to chorismate. This analysis asks five questions about those
 protein sequences and their annotation:
 
 1. Does the locus encode a pentafunctional AROM-type protein, and does UniProt's
@@ -15,12 +15,15 @@ protein sequences and their annotation:
 3. What had UniProt already asserted about this locus, and what did the gene
    model cost the GO annotation?
 4. (Reported with 3.) Which GO terms were lost, and by which route.
+5. Is the split peculiar to this entry, or do other bdelloid rotifers show the
+   same pattern?
 
 **The pathway itself is not a finding of this analysis.** UniProt's deleted
 entry for the single ORF already named it a pentafunctional AROM polypeptide,
 gave it five EC numbers and assigned it to chorismate biosynthesis (section 3).
 What is established here is the exact relationship between that deleted model
-and the two entries that replaced it, and the annotation loss that followed.
+and the two entries that replaced it, the annotation loss that followed, and how
+far the same fragmentation extends across the rest of Bdelloidea.
 
 **It does not address whether this DNA is in the rotifer's own genome.** No
 contamination test, read-linkage check, phylogeny or horizontal-transfer
@@ -254,6 +257,148 @@ stating precisely because the completeness of this pathway is the whole point of
 interest in the locus: anyone counting annotated steps in GO today would find
 six, and conclude the pathway is incomplete.
 
+## 4. The split is not peculiar to this entry
+
+Check 5 asks whether other bdelloid rotifers show the same pattern. It surveys
+every UniProtKB entry in Bdelloidea (taxon 44578) that either carries one of the
+pathway's Pfam domains or belongs to one of the pathway's PANTHER families.
+
+**Both passes are necessary, and for opposite reasons.** A family signature is
+built on the full-length protein, so a split model fails it by construction: a
+family-only search would have missed the *A. ricciae* fragments, which is the
+pattern being looked for. But a Pfam model also fails on an entry too short to
+span it: the domain-only search returned 26 entries and missed `A0A814YPE7`, a
+94 aa chorismate synthase that only the family pass finds. Neither query is
+complete; the union, 27 entries across six species, is the survey.
+
+### One species has the protein intact, and it is not this one
+
+| Species | Entries | Steps with a domain | Steps 2–6 on one chain |
+|---|---|---|---|
+| *Didymodactylos carnosus* | 10 | 1–7 | **`A0A814M567`, 1533 aa** |
+| *Adineta ricciae* | 8 | 1–7 | none |
+| *Rotaria sordida* | 3 | 3, 4 | none |
+| *Adineta steineri* | 3 | 2 | none |
+| *Rotaria magnacalcarata* | 2 | none | none |
+| *Rotaria socialis* | 1 | none | none |
+
+`A0A814M567` of *D. carnosus* carries steps 2, 3, 4, 5 and 6 on a single 1533 aa
+chain, is named "Pentafunctional AROM polypeptide", and sits in
+`PANTHER:PTHR21090:SF5` — the same subfamily as the *A. ricciae* N-terminal
+fragment. It is active, in the reference proteome, and carries
+`GO:0004765` shikimate kinase activity. This is the control the *A. ricciae*
+locus lacked: the same protein, in a sister genus, annotated whole.
+
+**The split also splits the family assignment.** In *A. ricciae* the N-terminal
+fragment `A0A813S5F3` is in `PTHR21090` (AROM/DEHYDROQUINATE SYNTHASE) and the
+C-terminal fragment `A0A813RXU1` is in `PTHR21089` (SHIKIMATE DEHYDROGENASE).
+One protein has become two entries in two different families, which is why no
+single family review covers the locus.
+
+### *Rotaria sordida* looks like the same failure, one stage worse
+
+`A0A814RY97` (708 aa) is in `PTHR21089:SF1`, the same subfamily as the
+*A. ricciae* C-terminal fragment, and carries steps 3 and 4. *R. sordida* has no
+`PTHR21090` entry at all, and `A0A814RY97` has no `PF01202`: on this evidence the
+C-half survives as an entry, the N-half does not appear, and the shikimate kinase
+domain is absent even from the half that would carry it. Whether that reflects
+real gene loss or a second fragmented model was not determined.
+
+### No bdelloid has a standalone shikimate kinase
+
+Two short entries carry `PF01202` with no other pathway domain, and one of them,
+`A0A816AW95` (*D. carnosus*, 170 aa), is *named* "Shikimate kinase". The other,
+`A0A820TEG7` (*R. magnacalcarata*, 109 aa), is named "ATPase AAA-type core
+domain-containing protein". Neither is a shikimate kinase. `PF01202` is a domain of threonine
+synthase as well as of shikimate kinase, and both entries sit in `PTHR43515`,
+the family of the survey's eight entries that carry threonine synthase's own
+domains, seven of them full-length at 704-743 aa.
+The check flags them automatically, by that family membership rather than by a
+hardcoded list, because at these lengths the PLP-binding domain that would
+settle it is itself missing.
+
+This is worth stating plainly: **`PF01202` is a false friend, and it is the most
+likely source of the "Shikimate kinase" names on these entries.** The same
+ambiguity sits behind the name on `A0A813RXU1`, where it happens to be right.
+Discounting the false friends, the only shikimate kinase domains in Bdelloidea
+are the one inside the intact *D. carnosus* AROM and the one on the *A. ricciae*
+C-terminal fragment.
+
+### The *A. ricciae* reference proteome is the more duplicated of the two
+
+Both *A. ricciae* proteomes come from the same isolate, and UniProt gives them the
+same BUSCO score of 90:
+
+| Proteome | Assembly | Proteins | BUSCO complete | of which duplicated | Fragmented | Missing |
+|---|---|---|---|---|---|---|
+| `UP000663828` (reference) | GCA_905250095.1 | 64,111 | 839/954 | 715 (85%) | 24 | 91 |
+| `UP000663852` | GCA_905250025.1 | 49,015 | 846/954 | 386 (46%) | 18 | 90 |
+| `UP000663829` (*D. carnosus*) | GCA_905250885.1 | 46,721 | 790/954 | 183 (23%) | 42 | 122 |
+
+The summary score hides the difference that matters here. The reference proteome
+carries 15,096 more proteins than the other assembly of the same genome and has
+85% of its complete BUSCOs duplicated against 46%. That is a property of the
+assembly, not of the organism, and it is the proteome the split entries come
+from. It does not by itself show that the split model is the wrong one — the
+reference also recovers slightly fewer complete BUSCOs and slightly more
+fragmented ones, so neither assembly is uniformly better — but it is direct
+evidence that this assembly's gene models are the more redundant.
+
+### Chorismate synthase in *D. carnosus* is itself fragmented
+
+*A. ricciae* has one chorismate synthase entry; *D. carnosus* has five, which is
+the opposite pattern to the AROM and suggests fragmentation is not confined to
+one locus or one species. Aligned against *E. coli* AroC (`P12008`, 361 aa):
+
+| Entry | Length | Covers AroC | % identity over aligned columns |
+|---|---|---|---|
+| `A0A815P1J2` | 306 aa | 23–361 | 45.0 |
+| `A0A815S5V5` | 338 aa | 34–352 | 49.2 |
+| `A0A815YX62` | 235 aa | 3–250 | 40.0 |
+| `A0A814YMA5` | 143 aa | 229–361 | 39.8 |
+| `A0A814YPE7` | 94 aa | 105–184 | 27.5 |
+| `A0A815HCD5` (*A. ricciae*) | 372 aa | 3–356 | 48.0 |
+
+Two of the *D. carnosus* entries span nearly the whole reference, so the enzyme
+itself is not missing from this genome. Two more tile it: `A0A815YX62` covers the
+N-terminal two-thirds and `A0A814YMA5` the C-terminal third, meeting at about
+residue 230. The fifth, `A0A814YPE7`, is a short internal piece covering 80
+residues in the middle.
+
+Pairwise identities among the five run from 23% to 89%, and the spread is mostly
+an artefact of how little the short entries overlap. The lowest value,
+`A0A814YMA5` against `A0A814YPE7` at 23.1%, rests on 13 aligned columns between
+two entries whose reference spans do not overlap at all, and is meaningless as a
+divergence estimate. Among the pairs that do overlap substantially — 190 aligned
+columns or more — identities run from 68% to 84%. These are therefore divergent
+copies rather than near-identical haplotype duplicates, but whether
+*D. carnosus* has several real chorismate synthase genes, one gene split across
+models, or both, is not settled by protein sequence alone.
+
+### The annotation route, read on the intact ortholog
+
+The intact *D. carnosus* AROM lets the central claim of section 3 be checked
+directly rather than inferred. Reading the WITH/FROM column of its GOA file, the
+support for each activity is:
+
+| GO term | Supported by |
+|---|---|
+| `GO:0003855` 3-dehydroquinate dehydratase | `InterPro:IPR001381`, `InterPro:IPR008289`, `EC:4.2.1.10` |
+| `GO:0003856` 3-dehydroquinate synthase | `InterPro:IPR008289`, `InterPro:IPR016037`, `EC:4.2.3.4` |
+| `GO:0003866` EPSP synthase | `InterPro:IPR006264`, `InterPro:IPR008289`, `EC:2.5.1.19`, `PANTHER:PTN008574457` |
+| `GO:0004764` shikimate 3-dehydrogenase | `InterPro:IPR008289`, `InterPro:IPR013708`, `EC:1.1.1.25` |
+| **`GO:0004765` shikimate kinase** | **`InterPro:IPR008289`, `EC:2.7.1.71`** |
+
+Every other activity has at least one single-domain InterPro signature behind it
+— `IPR001381`, `IPR016037`, `IPR006264`, `IPR013708` — which a fragment inherits
+along with the domain. Shikimate kinase has none: its only two routes are
+`IPR008289`, the full-length AROM signature, and the EC number that the
+full-length family assignment confers. Both are properties of the whole protein.
+
+That is why `GO:0004765` is the one activity that cannot survive a split, and it
+is read here off UniProt's own annotation of the intact ortholog rather than
+reasoned from the InterPro entry list.
+
 ## Caveats
 
 - Nothing here tests catalytic activity. Domain presence and residue
@@ -263,8 +408,19 @@ six, and conclude the pathway is incomplete.
 - The weak alignments at steps 3–5 reflect comparison against bacterial
   standalone enzymes. They are the wrong comparators for AROM-type domains and
   the low identities should not be read as evidence of pseudogenisation.
-- `PF01488` is not detected in the rotifer protein. Whether that is a real
-  difference from the fungal AROM or a threshold effect was not determined.
+- `PF01488` is not detected in the rotifer protein. The intact *D. carnosus*
+  AROM also lacks it while carrying every other step-4 domain, which makes a
+  lineage feature more likely than a per-entry threshold effect, but neither was
+  established here.
+- `A0A814YPE7` (94 aa) has no Pfam match, so its only domain-level evidence of
+  identity is its PANTHER family. Its alignment to AroC (105–184, 27.5%) is
+  consistent with that assignment but is too short and too weak to confirm it
+  independently.
+- The survey reads UniProtKB entries, not genomes. An absence in the table is an
+  absence from the protein set of the assembly UniProt holds, which is not the
+  same as absence from the organism. *A. vaga* and *M. quadricornifera*, the two
+  species most discussed in this literature, have no UniProt proteome and so do
+  not appear at all.
 - The single-ORF model comes from a different assembly of the same clonal
   culture than the reference proteome. Which assembly's gene model is right was
   not determined here; the point is only that they disagree, and that the

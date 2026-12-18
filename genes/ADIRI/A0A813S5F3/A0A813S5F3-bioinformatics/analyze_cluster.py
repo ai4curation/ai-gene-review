@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Three checks on the Adineta ricciae shikimate-pathway locus.
+"""Five checks on the Adineta ricciae shikimate-pathway locus and its relatives.
 
 1. GENE MODEL. Does the single-ORF model of the locus (UniParc UPI001A6B5B7F,
    whose UniProtKB accession A0A815HD89 was deleted) equal the concatenation of
@@ -14,6 +14,11 @@
    assert, and which of those assertions survive on the two live fragments?
    This is the question "what did the split actually cost", answered against
    UniProt's archived record rather than inferred from InterPro entries.
+5. CROSS-SPECIES. Is the split peculiar to this entry, or do other bdelloid
+   rotifers show the same pattern? Surveys shikimate-pathway Pfam domains
+   across Bdelloidea, compares the proteome assemblies the entries come from,
+   asks whether any bdelloid entry spans full-length chorismate synthase, and
+   reads the annotation route of every GO term on the one intact AROM ortholog.
 
 Everything is computed from the files in data/ (see fetch_data.py). No result
 is written into this file. Inconclusive outcomes are reported as such.
@@ -505,6 +510,289 @@ def check_residues() -> list[ResidueResult]:
 
 # ---------------------------------------------------------------- report
 
+# ---------------------------------------------------------------- check 5
+
+# PF01202 (shikimate kinase-like P-loop) is also a domain of threonine synthase,
+# where it is a false friend: a hit is not evidence of shikimate kinase. A
+# protein carrying it together with threonine synthase's PLP-dependent-enzyme
+# domain is a threonine synthase. This is also the likely source of the
+# "Shikimate kinase" names some of these entries carry.
+THREONINE_SYNTHASE_PFAM = ["PF00291", "PF14821", "PF24857"]
+
+# Chorismate synthase (step 7) entries to compare against E. coli AroC, to ask
+# whether any single entry spans the full-length enzyme.
+CS_REFERENCE = "P12008"
+CS_QUERIES = [
+    "A0A815S5V5", "A0A815P1J2", "A0A815YX62", "A0A814YMA5", "A0A814YPE7", "A0A815HCD5",
+]
+
+# Proteomes to compare: the two assemblies of the same A. ricciae isolate, and
+# D. carnosus.
+PROTEOME_IDS = ["UP000663828", "UP000663852", "UP000663829"]
+
+# The one bdelloid entry that carries the whole AROM on a single chain.
+INTACT_ORTHOLOG = "A0A814M567"
+INTACT_ORTHOLOG_ORG = "9BILA"
+
+
+def _xrefs(rec: dict, db: str) -> list[str]:
+    return [
+        x["id"]
+        for x in rec.get("uniProtKBCrossReferences", [])
+        if x.get("database") == db
+    ]
+
+
+def _name_of(rec: dict) -> str:
+    desc = rec.get("proteinDescription", {})
+    for key in ("recommendedName", "submissionNames"):
+        v = desc.get(key)
+        if isinstance(v, dict):
+            return v["fullName"]["value"]
+        if isinstance(v, list) and v:
+            return v[0]["fullName"]["value"]
+    return rec.get("uniProtkbId", "")
+
+
+def check_cross_species() -> dict:
+    """Survey shikimate-pathway domains across Bdelloidea (taxon 44578).
+
+    The search is by Pfam DOMAIN, never by the AROM family signature: a split
+    gene model fails a full-length family model by construction, so a family
+    search would miss exactly the fragments this check looks for.
+    """
+    path = DATA / "bdelloidea-survey.json"
+    fam_path = DATA / "bdelloidea-survey-family.json"
+    if not path.exists():
+        return {"available": False, "reason": f"{path.name} not fetched"}
+    by_domain = json.loads(path.read_text()).get("results", [])
+    by_family = (
+        json.loads(fam_path.read_text()).get("results", []) if fam_path.exists() else []
+    )
+    # Union of the two passes. Neither is complete on its own: a split model
+    # fails the full-length family signature, and a short fragment matches no
+    # Pfam model at all.
+    seen = {r["primaryAccession"] for r in by_domain}
+    family_only = [r for r in by_family if r["primaryAccession"] not in seen]
+    results = by_domain + family_only
+
+    pfam_to_step = {}
+    for step, (label, fams) in STEP_PFAM.items():
+        for f in fams:
+            pfam_to_step.setdefault(f, []).append(step)
+
+    family_only_accs = {r["primaryAccession"] for r in family_only}
+    raw = []
+    for rec in results:
+        pfams = _xrefs(rec, "Pfam")
+        raw.append(
+            {
+                "rec": rec,
+                "pfam": pfams,
+                "panther": _xrefs(rec, "PANTHER"),
+                "ts_pfam": [f for f in pfams if f in THREONINE_SYNTHASE_PFAM],
+            }
+        )
+    # Families that the survey's own confirmed threonine synthases sit in. A
+    # short entry can carry PF01202 without the PLP domain that identifies the
+    # enzyme, so the family of the full-length members is what places it.
+    ts_families = sorted(
+        {
+            fam
+            for r in raw
+            if r["ts_pfam"]
+            for fam in r["panther"]
+            if ":" not in fam
+        }
+    )
+
+    per_protein = []
+    for r in raw:
+        rec, pfams = r["rec"], r["pfam"]
+        acc = rec["primaryAccession"]
+        steps = sorted({s for f in pfams for s in pfam_to_step.get(f, [])})
+        ts_pfam = r["ts_pfam"]
+        in_ts_family = [f for f in r["panther"] if f in ts_families]
+        # PF01202 is a domain of threonine synthase as well as of shikimate
+        # kinase. A hit is step 5 only if nothing else says threonine synthase.
+        false_friend = steps == [5] and bool(ts_pfam or in_ts_family)
+        if false_friend:
+            steps = []
+        per_protein.append(
+            {
+                "accession": acc,
+                "organism": rec.get("organism", {}).get("scientificName", "?"),
+                "length": rec.get("sequence", {}).get("length"),
+                "name": _name_of(rec),
+                "pfam": pfams,
+                "panther": _xrefs(rec, "PANTHER"),
+                "pirsf": _xrefs(rec, "PIRSF"),
+                "steps": steps,
+                "threonine_synthase_pfam": ts_pfam,
+                "threonine_synthase_family": in_ts_family,
+                "pf01202_false_friend": false_friend,
+                "found_only_by_family_search": acc in family_only_accs,
+            }
+        )
+
+    by_org: dict[str, dict] = {}
+    for p in per_protein:
+        o = by_org.setdefault(
+            p["organism"], {"proteins": [], "steps_covered": set(), "arom_like": []}
+        )
+        o["proteins"].append(p)
+        o["steps_covered"].update(p["steps"])
+        # An intact AROM carries steps 2-6 on one polypeptide.
+        if set(range(2, 7)) <= set(p["steps"]):
+            o["arom_like"].append(p["accession"])
+    for o in by_org.values():
+        o["steps_covered"] = sorted(o["steps_covered"])
+        o["protein_count"] = len(o["proteins"])
+
+    return {
+        "available": True,
+        "query_hits": len(results),
+        "hits_by_domain_search": len(by_domain),
+        "hits_only_by_family_search": sorted(family_only_accs),
+        "per_protein": per_protein,
+        "by_organism": by_org,
+        "threonine_synthase_families": ts_families,
+    }
+
+
+def check_chorismate_synthase_coverage() -> dict:
+    """Does any one bdelloid entry span the full length of chorismate synthase?"""
+    ref_path = DATA / f"{CS_REFERENCE}.fasta"
+    if not ref_path.exists():
+        return {"available": False, "reason": f"{CS_REFERENCE} not fetched"}
+    ref = read_fasta(ref_path)
+    al = make_aligner()
+    rows = []
+    for acc in CS_QUERIES:
+        p = DATA / f"{acc}.fasta"
+        if not p.exists():
+            rows.append({"accession": acc, "available": False})
+            continue
+        q = read_fasta(p)
+        a = al.align(ref, q)[0]
+        ref_blocks, _ = a.aligned
+        ident = sum(
+            1
+            for (rs, re_), (qs, qe) in zip(*a.aligned)
+            for i, j in zip(range(rs, re_), range(qs, qe))
+            if ref[i] == q[j]
+        )
+        aligned_cols = int(sum(re_ - rs for rs, re_ in ref_blocks))
+        rows.append(
+            {
+                "accession": acc,
+                "available": True,
+                "length": len(q),
+                "reference_span": [int(ref_blocks[0][0]) + 1, int(ref_blocks[-1][1])],
+                "reference_length": len(ref),
+                "aligned_columns": aligned_cols,
+                "identities": int(ident),
+                "percent_identity_over_aligned": round(100 * ident / aligned_cols, 1)
+                if aligned_cols
+                else None,
+            }
+        )
+    # Pairwise identity among the queries, to separate near-identical haplotype
+    # duplicates from genuinely divergent copies.
+    pairs = []
+    have = [r["accession"] for r in rows if r.get("available")]
+    for i, a1 in enumerate(have):
+        for a2 in have[i + 1 :]:
+            s1, s2 = read_fasta(DATA / f"{a1}.fasta"), read_fasta(DATA / f"{a2}.fasta")
+            a = al.align(s1, s2)[0]
+            cols = int(sum(e - s for s, e in a.aligned[0]))
+            ident = sum(
+                1
+                for (s1a, e1a), (s2a, e2a) in zip(*a.aligned)
+                for i2, j2 in zip(range(s1a, e1a), range(s2a, e2a))
+                if s1[i2] == s2[j2]
+            )
+            pairs.append(
+                {
+                    "pair": [a1, a2],
+                    "aligned_columns": cols,
+                    "percent_identity": round(100 * ident / cols, 1) if cols else None,
+                }
+            )
+    return {"available": True, "reference": CS_REFERENCE, "entries": rows, "pairwise": pairs}
+
+
+def check_proteome_quality() -> dict:
+    """Assembly/annotation quality of the proteomes these entries come from."""
+    out = {}
+    for pid in PROTEOME_IDS:
+        p = DATA / f"{pid}.proteome.json"
+        if not p.exists():
+            out[pid] = {"available": False}
+            continue
+        d = json.loads(p.read_text())
+        b = d.get("proteomeCompletenessReport", {}).get("buscoReport", {}) or {}
+        out[pid] = {
+            "available": True,
+            "organism": d.get("taxonomy", {}).get("scientificName"),
+            "strain": d.get("strain"),
+            "is_reference": d.get("proteomeType", ""),
+            "genome_assembly": (d.get("genomeAssembly") or {}).get("assemblyId"),
+            "protein_count": d.get("proteinCount"),
+            "busco": {
+                k: b.get(k)
+                for k in (
+                    "complete",
+                    "completeSingle",
+                    "completeDuplicated",
+                    "fragmented",
+                    "missing",
+                    "total",
+                    "score",
+                    "lineageDb",
+                )
+            },
+        }
+    return out
+
+
+def check_intact_ortholog_go_routes() -> dict:
+    """By which route does each GO term reach the intact AROM ortholog?
+
+    The question is which terms have a single-domain InterPro fallback and
+    which rest only on the full-length family signature or the EC number,
+    since only the latter cannot survive a split gene model. Read from the
+    WITH/FROM column of the GOA file under review, which records the support
+    of each electronic annotation.
+    """
+    f = HERE.parent.parent.parent / INTACT_ORTHOLOG_ORG / INTACT_ORTHOLOG / f"{INTACT_ORTHOLOG}-goa.tsv"
+    if not f.exists():
+        return {"available": False, "reason": f"{f} not fetched"}
+    lines = f.read_text().splitlines()
+    header = lines[0].split("\t")
+    i_term, i_name = header.index("GO TERM"), header.index("GO NAME")
+    i_with, i_code = header.index("WITH/FROM"), header.index("GO EVIDENCE CODE")
+    rows = []
+    for line in lines[1:]:
+        c = line.split("\t")
+        if len(c) <= i_with:
+            continue
+        support = [s for s in c[i_with].split("|") if s]
+        rows.append(
+            {
+                "id": c[i_term],
+                "term": c[i_name],
+                "evidence_code": c[i_code],
+                "supported_by": support,
+                # A single-domain InterPro signature survives a split model;
+                # the full-length family signature and the EC number do not.
+                "interpro_support": [s for s in support if s.startswith("InterPro:")],
+                "ec_support": [s for s in support if s.startswith("EC:")],
+            }
+        )
+    return {"available": True, "accession": INTACT_ORTHOLOG, "go": rows}
+
+
 def main() -> None:
     out: dict = {}
 
@@ -707,6 +995,116 @@ def main() -> None:
             f"  => terms the fragments now carry that the deleted entry did not:"
             f" {', '.join(gained) if gained else 'none'}"
         )
+    print()
+
+    print("=" * 78)
+    print("5. CROSS-SPECIES: is the split peculiar to this entry?")
+    print("=" * 78)
+    cross = check_cross_species()
+    out["cross_species"] = cross
+    if not cross.get("available"):
+        print(f"  survey unavailable: {cross.get('reason')}")
+    else:
+        print(
+            f"  Bdelloidea (taxon 44578) entries in the pathway's families or"
+            f" carrying one of its Pfam domains: {cross['query_hits']}"
+        )
+        print(
+            f"    {cross['hits_by_domain_search']} by domain search;"
+            f" {len(cross['hits_only_by_family_search'])} more only by family search"
+            f" ({', '.join(cross['hits_only_by_family_search']) or 'none'})"
+        )
+        print(
+            "    (both passes are needed: a split model fails the full-length"
+            " family signature,\n     and a short fragment matches no Pfam model)"
+        )
+        print()
+        for org, o in sorted(cross["by_organism"].items()):
+            arom = ", ".join(o["arom_like"]) or "none"
+            print(f"  {org}")
+            print(
+                f"    {o['protein_count']} entries; pathway steps with a domain:"
+                f" {o['steps_covered'] or 'none'}; entries carrying steps 2-6 on one"
+                f" chain: {arom}"
+            )
+            for pr in sorted(o["proteins"], key=lambda r: -(r["length"] or 0)):
+                fam = ",".join(pr["panther"]) or "-"
+                note = ""
+                if pr["pf01202_false_friend"]:
+                    why = (
+                        "carries " + ",".join(pr["threonine_synthase_pfam"])
+                        if pr["threonine_synthase_pfam"]
+                        else "in " + ",".join(pr["threonine_synthase_family"])
+                        + ", the family of this survey's threonine synthases"
+                    )
+                    note = (
+                        "  [PF01202 here is threonine synthase's, not shikimate"
+                        f" kinase's: {why}]"
+                    )
+                if pr["found_only_by_family_search"]:
+                    note += "  [no Pfam match at this length; found only by family]"
+                print(
+                    f"      {pr['accession']} {pr['length']:>5} aa  steps={pr['steps'] or '-'}"
+                    f"  {fam}  {pr['name']}{note}"
+                )
+            print()
+
+    print("  Proteome assemblies these entries come from:")
+    quality = check_proteome_quality()
+    out["proteome_quality"] = quality
+    for pid, q in quality.items():
+        if not q.get("available"):
+            print(f"    {pid}: not fetched")
+            continue
+        b = q["busco"]
+        dup = (
+            f"{round(100 * b['completeDuplicated'] / b['complete'])}% of complete"
+            if b.get("complete")
+            else "?"
+        )
+        print(
+            f"    {pid} {q['organism']} ({q['genome_assembly']}, {q['is_reference']}):"
+            f" {q['protein_count']} proteins; BUSCO complete {b['complete']}/{b['total']}"
+            f" (duplicated {b['completeDuplicated']} = {dup}),"
+            f" fragmented {b['fragmented']}, missing {b['missing']},"
+            f" score {b['score']} [{b['lineageDb']}]"
+        )
+    print()
+
+    print("  Does any bdelloid entry span full-length chorismate synthase?")
+    cs = check_chorismate_synthase_coverage()
+    out["chorismate_synthase_coverage"] = cs
+    if not cs.get("available"):
+        print(f"    unavailable: {cs.get('reason')}")
+    else:
+        for r in cs["entries"]:
+            if not r.get("available"):
+                print(f"    {r['accession']}: sequence not fetched")
+                continue
+            s, e = r["reference_span"]
+            print(
+                f"    {r['accession']} {r['length']:>4} aa covers {CS_REFERENCE}"
+                f" {s}-{e} of {r['reference_length']}"
+                f"  ({r['percent_identity_over_aligned']}% id over"
+                f" {r['aligned_columns']} aligned columns)"
+            )
+        print("    pairwise identity between these entries:")
+        for pr in cs["pairwise"]:
+            print(
+                f"      {pr['pair'][0]} vs {pr['pair'][1]}:"
+                f" {pr['percent_identity']}% over {pr['aligned_columns']} columns"
+            )
+    print()
+
+    print("  Annotation route of every GO term on the intact AROM ortholog:")
+    routes = check_intact_ortholog_go_routes()
+    out["intact_ortholog_go_routes"] = routes
+    if not routes.get("available"):
+        print(f"    unavailable: {routes.get('reason')}")
+    else:
+        for g in routes["go"]:
+            print(f"    {g['id']} {g['term']}")
+            print(f"        supported by: {', '.join(g['supported_by'])}")
     print()
 
     (HERE / "results.json").write_text(json.dumps(out, indent=2))
