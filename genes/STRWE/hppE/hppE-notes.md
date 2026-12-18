@@ -104,8 +104,10 @@ PMID:21682308 are cached with full text, the rest abstract-only.
 | GO:0051289 protein homotetramerization | IDA PMID:16015285 | KEEP_AS_NON_CORE |
 | GO:1901766 L-phosphinothricin biosynthetic process | IDA PMID:16015285 | MODIFY → GO:0017000 (lateral correction; cited paper cached abstract-only, so not removed); source defect (wrong pathway: HppE acts in fosfomycin biosynthesis, after the pathways diverge) |
 
-NEW: GO:0017000 antibiotic biosynthetic process (IC), because GO has no
-fosfomycin biosynthetic process term.
+GO:0017000 antibiotic biosynthetic process reaches the gene as the MODIFY
+replacement of the GO:1901766 row (GO has no fosfomycin biosynthetic process
+term). Revision 2026-12-18: the separate NEW IC GO:0017000 row was dropped as
+redundant once the phosphinothricin row became a MODIFY rather than a REMOVE.
 
 InterPro2GO line verified in `rules/arba/_interpro2go.txt`:
 `InterPro:IPR010982 Lambda repressor-like, DNA-binding domain superfamily >

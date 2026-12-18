@@ -100,7 +100,7 @@ primary papers, all abstract-only in the cache.
 |---|---|---|
 | GO:0005509 calcium ion binding | IEA IPR017512 | KEEP_AS_NON_CORE (PQQ-site Ca2+, by similarity) |
 | GO:0005886 plasma membrane | IEA SubCell | ACCEPT |
-| GO:0009055 electron transfer activity | IEA IPR009056/IPR036909 | KEEP_AS_NON_CORE (heme c relays electrons within the complex) |
+| GO:0009055 electron transfer activity | IEA IPR009056/IPR036909 | ACCEPT, core (revised 2026-12-18: AdhA's own subunit-level activity, since the ethanol:ubiquinone reaction needs AdhB) |
 | GO:0016020 membrane | IEA IPR017512 | MODIFY -> GO:0005886 |
 | GO:0016491 oxidoreductase activity | IEA ARBA00028747 | KEEP_AS_NON_CORE (ARBA-only; precedent ugtP/purP) |
 | GO:0016614 oxidoreductase activity, CH-OH donors | IEA IPR017512 | MODIFY -> NTR alcohol dehydrogenase (quinone) activity |
@@ -153,3 +153,13 @@ ubiquinone" (Rhea generic compound RHEA-COMP:9565/9566); EC names it ubiquinone.
 The name follows the EC name and the GO "(quinone)" acceptor pattern
 (GO:0047113, GO:0008924). The term describes the complex activity; AdhA carries
 the PQQ active site and enables it as part of the complex.
+
+## Revision 2026-12-18 (PR review)
+
+The ethanol:ubiquinone reaction (RHEA:26442) belongs to the AdhA-AdhB complex:
+the subunit I/III complex has no Q1 reductase activity and the ubiquinone site
+is in AdhB [PMID:8617755 "exhibited significant ferricyanide reductase, but no
+Q1 reductase activities"]. The core function for the proposed term now says
+AdhA contributes to it, GO:0009055 electron transfer activity is accepted as
+AdhA's subunit-level core function, and a suggested question asks for a
+proposed contributes_to slot in the schema.
