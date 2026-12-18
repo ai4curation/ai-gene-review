@@ -9,10 +9,9 @@ Q874I4: 444 residues
 306 identical residues across 423 paired positions
 ```
 
-From the repository root, run the comparison against the SC5314 record retained in the merged URA9 review. The pinned revision also works from a sparse checkout.
+From the repository root, use the project environment. Its committed `uv.lock` pins Biopython 1.85. Both input records are tracked in this checkout.
 
 ```bash
-git show 97a3eea98fa18d34fcf84df7ad7db0785b6ed7d2:genes/CANAL/URA9/URA9-uniprot.txt |
-  uv run python genes/CANAR/URA1/URA1-bioinformatics/compare_sequences.py \
-    genes/CANAR/URA1/URA1-uniprot.txt /dev/stdin
+uv run --frozen python genes/CANAR/URA1/URA1-bioinformatics/compare_sequences.py \
+  genes/CANAR/URA1/URA1-uniprot.txt genes/CANAL/URA9/URA9-uniprot.txt
 ```
