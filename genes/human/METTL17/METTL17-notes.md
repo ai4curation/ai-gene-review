@@ -8,7 +8,7 @@ The mouse Mettl17 study links SAM binding to assembly and documents loss of two 
 
 ## Locations and interaction records
 
-The MitoCoP supplement lists Q9H7H0 in Table S1B, row 511, category Unknown. The validated flag is empty. Independent structural evidence places the human assembly factor on a mitochondrial particle. HPA reports nucleoplasmic immunofluorescence with enhanced reliability, using HPA002955 and HPA059802. A nucleoplasmic function is open. The two matrix ISS annotations have the same mouse source and different dates. Both are retained. Thirty IntAct records were matched to their individual PMID, partner and isoform for the generic protein-binding rows. [MitoCoP](https://pubmed.ncbi.nlm.nih.gov/34800366/) · [HPA](https://www.proteinatlas.org/ENSG00000165792-METTL17/subcellular) · [IntAct](https://www.ebi.ac.uk/intact/search?query=Q9H7H0)
+The MitoCoP supplement lists Q9H7H0 in Table S1B, row 511, category Unknown. The validated flag is empty. Independent structural evidence places the human assembly factor on a mitochondrial particle. HPA lists nucleoplasm as its only main location and lists antibodies HPA002955 and HPA059802. Enhanced is the gene-level immunofluorescence validation grade. A nucleoplasmic function is open. The two matrix ISS annotations have the same mouse source and different dates. Both are retained. Thirty IntAct records were matched to their individual PMID, partner and isoform for the generic protein-binding rows. [MitoCoP](https://pubmed.ncbi.nlm.nih.gov/34800366/) · [HPA](https://www.proteinatlas.org/ENSG00000165792-METTL17/subcellular) · [IntAct](https://www.ebi.ac.uk/intact/search?query=Q9H7H0)
 
 ## Family assignment
 
