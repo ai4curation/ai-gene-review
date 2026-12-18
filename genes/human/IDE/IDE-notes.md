@@ -1,0 +1,5 @@
+# IDE review notes
+
+Deep research was unavailable in this lane, so this review was built from the cached UniProt record, GOA rows, PAINT extracts and the fetched primary-paper cache. IDE is the canonical human M16A insulin-degrading enzyme: the core claim is zinc-dependent degradation of insulin and other short peptide hormones from the cytosol, with a second well-supported amyloid-beta catabolic role that can occur in cytosolic, secreted and mitochondrial pools. The membrane-associated VZV receptor activity and the peroxisomal matrix pool are retained as non-core because they are experimentally supported but not the central insulin/amyloid peptide-catabolism mechanism.
+
+Rows on ATP binding, bradykinin cleavage and ubiquitin recycling were kept outside the core or marked over-annotated where the cached papers support a regulatory or in-vitro phenomenon rather than a physiological catabolic process. Nuclear IDE rows were left undecided because the fetched paper cache did not expose row-specific evidence for a nuclear pool.

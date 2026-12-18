@@ -53,3 +53,12 @@ module boundary as a feedback regulator).
   matches PAINT IBA). Open question whether this is true catalytic inhibition vs
   sequestration (GO:0140311); SOS1 arm is sequestration-like but support is co-IP only.
 - PIP2-binding / PLCgamma shielding reported only in review [PMID:38686189]; not annotated.
+
+## 2026-12-07: small-GTPase BP branch rework
+
+Under cmungall's practical option-C policy for go-ontology#20864, the retained IBA
+`GO:0046580 negative regulation of Ras protein signal transduction` row is now a
+`MODIFY` to `GO:0070373 negative regulation of ERK1 and ERK2 cascade`, the concrete
+RTK-feedback output already asserted for SPRY4 by the same PAINT node. The upstream
+Ras-loading step remains part of the mechanism in the row rationale and core-function
+prose, but the family-level Ras bucket is no longer listed as a core BP.

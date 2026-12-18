@@ -74,15 +74,68 @@ independent evidence.
 - [x] Repair and validate all 84 PRECISE321 module imports; complete [20 scoped calibration assessments](P_PUTIDA/tf_census/calibration-review.md) and [importer checks](P_PUTIDA/tf_census/imodulon/calibration-results.md).
 - [x] Complete [carbon-utilization batch 1](P_PUTIDA/batches/tf_carbon_utilization_01.md): BenR, HexR, PtxS and CbrB, with structured target evidence and pathway-regulatory context.
 - [x] Complete [signaling/RNA batch 2](P_PUTIDA/batches/tf_signaling_rna_02.md): GacA, FleQ, RpoS and Hfq, with ten target relationships and explicit regulatory levels.
-- [ ] Complete full GO reviews for the remaining 12 calibration cases.
+- [x] Complete [DNA-damage batch 3](P_PUTIDA/batches/tf_dna_damage_03.md): Ada and LexA2 ([PR #8464](https://github.com/ai4curation/ai-gene-review/pull/8464)).
+- [x] Complete [unnamed-regulator batch 4](P_PUTIDA/batches/tf_unnamed_04.md): PP_2597, PP_4754 and PP_4660 ([PR #8487](https://github.com/ai4curation/ai-gene-review/pull/8487)).
+- [x] Complete [sigma/nucleoid batch 5](P_PUTIDA/batches/tf_sigma_nucleoid_05.md): PvdS and TurB ([PR #8489](https://github.com/ai4curation/ai-gene-review/pull/8489)).
+- [ ] Complete full GO reviews for the remaining five calibration cases: RsmE/PP_3832, CheY, FlgM, KsgA/PP_0401 and XylR. Fifteen of twenty are merged and validated as of 2026-12-17.
 - [ ] Complete regulatory-system batches, followed by remaining family-based batches.
 
 The initial candidate union contains 647 proteins: 422 provisional main-TF
 candidates, 59 related regulators, 141 unresolved roles and 25 boundary cases
-excluded from the main queue by triage. Only 59 candidates have existing review
+excluded from the main queue by triage. As of the 2026-12-17 status rebuild, 64 candidates have existing review
 files; file presence is not evidence of a current or validated review. The census
 joins RegPrecise and published PRECISE321 regulator identities by accession/locus,
 with source provenance and explicit alias conflicts.
+
+### Non-enzyme, non-TF backlog
+
+This follow-on lane starts from the genome-wide partition and selects
+reference-proteome proteins that are not already in `genes/PSEPK/`, are not in
+the TF census candidate union, and do not carry an EC number, a UniProt
+catalytic `FUNCTION` statement, or a strongly enzyme-like product name. Build
+the current queue directly from the checked-in metadata and review folders:
+
+```bash
+python3 projects/P_PUTIDA/build_non_enzyme_worklist.py --format markdown
+```
+
+No generated worklist TSV is committed; rerunning the script measures progress
+from review files that actually exist. The counts below are as of 2026-12-13,
+with filters applied in table order so each row is disjoint. The enzyme-name
+filter intentionally keeps sensor histidine kinases and other enzyme-suffix
+signaling proteins out of this lane; they need a small follow-on lane rather
+than being folded into the non-enzyme backlog. The initial grouping leaves the
+largest DUF/unknown block until after named systems with experimental or
+ortholog evidence and matches transporters by gene, product, and function text
+rather than generic `Transport` or `Electron transport` keywords.
+
+| Disposition | Proteins |
+|---|---:|
+| Already in genes/PSEPK/ | 1025 |
+| TF-census candidates after existing reviews | 587 |
+| EC/catalytic/name enzyme filter after existing reviews and TFs | 1192 |
+| **Non-enzyme, non-TF worklist** | **2723** |
+| **PSEPK partition total** | **5527** |
+
+| Order | Group | Proteins |
+|---:|---|---:|
+| 10 | ABC transporters and solute-binding proteins | 165 |
+| 11 | MFS transporters | 52 |
+| 12 | TonB-dependent receptors and outer-membrane porins | 37 |
+| 13 | Other transporters and membrane carriers | 324 |
+| 20 | Chemoreceptors and chemotaxis | 59 |
+| 30 | Flagellum assembly and motility | 11 |
+| 40 | Pili, fimbriae, and twitching motility | 9 |
+| 50 | Protein secretion systems | 46 |
+| 60 | Outer-membrane and envelope proteins | 113 |
+| 70 | Ribosome and translation factors | 96 |
+| 80 | Chaperones and protein-folding factors | 19 |
+| 90 | Toxin-antitoxin systems | 21 |
+| 100 | Phage and mobile-element proteins | 100 |
+| 110 | Binding and structural proteins | 53 |
+| 800 | Other named non-enzyme proteins | 369 |
+| 900 | DUF and unknown-function proteins | 1249 |
+|  | **Total** | **2723** |
 
 ### Pathway coverage
 

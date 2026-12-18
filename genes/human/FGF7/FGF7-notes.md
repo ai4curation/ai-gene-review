@@ -44,3 +44,7 @@
   readings (marker-confirmed biosynthetic pool vs perinuclear overexpression signal, i.e.
   transit only) are set out in the row's reason. No human or endogenous FGF7 Golgi data found.
 - No sub-compartment row; no core_functions change (Golgi was not there).
+
+## 2026-12-07 LIGANDS_IN_SIGNALING batch 6: FGF ligand decision 4
+
+- Fibroblast growth factor receptor binding rows (and their type 1/type 2 children) are MODIFY to receptor ligand activity (GO:0048018), as for the VEGF family (#7720): a receptor-specific binding term describes the interaction, not the ligand's activity. Each row's evidence is receptor binding, which supports receptor ligand activity; the more specific activity is asserted on its own rows. IBA rows carry a propagation_review (term scoping, transfer sound). Protein-binding rows with an FGFR or Klotho partner now propose receptor ligand activity instead of a receptor-specific binding term. The receptor-binding core function now has growth factor activity (GO:0008083). Shared YAML anchors in this file were expanded where touched rows used them; the content of untouched rows is unchanged.
