@@ -209,7 +209,8 @@ The acceptable ones are mostly artifacts of EC cross-referencing:
 
 The CHECK entries need family knowledge. The largest, TIGR01879.1 (93458 RefSeq hits), a
 hydantoinase/carbamoylase family amidase with a linear-amidine hydrolase term, was checked
-by scoring reviewed UniProt entries against the model (`tigr01879_scan.py`). Its trusted
+by scoring reviewed UniProt entries against the model (`tigr01879_scan.py`, with the
+cutoff check's scoring: both the sequence and the domain score must reach the TC). Its trusted
 members include N-carbamoyl-L-amino-acid hydrolases (5 of 5) and ureidoglycolate
 amidohydrolases (2 of 2), which hydrolyse linear amides, beside the allantoate
 amidohydrolases (6 of 6). The term is right only for the last, so the entry is now
@@ -261,7 +262,12 @@ WRONG_REACTION, with the carbon-nitrogen (not peptide) hydrolase class as the be
 ```
 uv run python projects/ENZYME_SPECIFICITY/ncbifam-metadata/check_release_table.py   # about 1 minute cold, 20 s warm
 uv run python projects/ENZYME_SPECIFICITY/ncbifam-metadata/render_feedback.py
+uv run python projects/ENZYME_SPECIFICITY/ncbifam-metadata/tigr01879_scan.py        # needs UniProt
 ```
+
+`tigr01879_scan.py` fetches the release table and the TIGR01879.1 model into
+`.cache/ncbifam/` itself and queries the UniProt REST API, so its counts follow
+UniProt's reviewed set; `tigr01879_scan.yaml` records the release and retrieval date.
 
 The first script needs the NCBIfam release table (fetched by the cutoff check into
 `.cache/ncbifam/`), QuickGO on first run, and the semsql GO database at
