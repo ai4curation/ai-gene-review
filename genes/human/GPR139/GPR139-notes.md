@@ -201,3 +201,53 @@ Checks applied:
 - The anti-opioid activity (PMID:31416932) is attributed partly to a direct
   GPR139–MOR interaction. That is a protein-binding claim that would need
   the partner named; it is not currently in GOA for the human gene.
+
+## Review response (2026-12-18, after automated PR review)
+
+The automated reviewer on the PR raised two items; both checked out against the
+schema and the cached sources, and both are fixed.
+
+**1. The out-of-date UniProt text is a source defect, and my stated reason for
+not filing one was simply wrong about the schema.** I had written that it was
+raised in `suggested_questions` "since defects here attach to annotation rows".
+`ReferenceReview` does carry a `source_defects` slot, and its `slot_usage` names
+this exact case — "a UniProt FUNCTION or other comment cited as the
+`-uniprot.txt` file" — as does `docs/source_defects.md` under "Cited source
+text". The practical consequence was real, not cosmetic: a correction sitting
+only in `suggested_questions` never reaches `just export-source-defects`, so it
+would never have been reported to UniProt. Two `OUTDATED_STATEMENT` defects are
+now filed on the UniProt file reference:
+
+| slot | asserted_value | why superseded |
+|---|---|---|
+| `CC:FUNCTION` | "Orphan receptor. Seems to act through a G(q/11)-mediated pathway." | Two agonist classes established on the human receptor (PMID:26349500, PMID:40701991); the G(q/11) clause itself is sound and should stay |
+| `DE:RecName` | "Probable G protein-coupled receptor 139" | Cryo-EM structures with heterotrimeric G protein bound (PMID:34916631) |
+
+Both use `requested_change: CHECK`, which is what the schema prescribes for this
+defect type, leaving UniProt to choose the replacement wording. Verified after
+filing: both now appear in `reports/source-defects/UNIPROT.md`.
+
+**2. The description overstated the tryptamine evidence, against this file's own
+`reference_review`.** The top-level `description` said all three agonist classes
+were "established by direct assay on the human receptor". For L-Trp/L-Phe and
+dynorphin that is checkable and true. For tryptamine it is not: PMID:42321470 is
+marked `correctness: UNVERIFIED` here precisely because only the abstract is
+cached, and that abstract is about "nocturnal mice and diurnal pigs" with no
+human-receptor assay described. Re-read it to confirm rather than taking the
+review comment's word for it — the comment was right.
+
+Narrowed to the two classes the claim holds for, with tryptamine stated at
+rodent-brain strength. Same correction applied in three other places where the
+file asserted the stronger claim: `core_functions[0].description` (which also
+had no tryptamine quote in its `supported_by` at all — clause dropped rather
+than propped up with a rodent abstract), the `GO:0004930` `reason`, and a
+`suggested_questions` entry now reading "three reported classes".
+
+The general lesson for my own drafting: the `description` is the one field read
+without the rest of the file, so it must not assert a standard of evidence that
+the file's own `reference_review` declines to vouch for. Worth checking that
+specific direction of inconsistency before opening a PR.
+
+Items 3-7 of the review were suggestions, not change requests, and are left for
+a later pass; the `full_text_request` on the PMID:16378626 dimerisation hedge
+(item 3) is the most clearly worth doing.
