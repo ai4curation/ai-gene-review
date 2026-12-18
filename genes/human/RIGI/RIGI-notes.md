@@ -73,7 +73,7 @@
 
 ### Annotation decisions worth recording
 
-- 57 bare `protein binding` IPI rows REMOVE (uninformative, interaction not disputed); 11 UNDECIDED where the cached text does not show the interaction.
+- 56 bare `protein binding` IPI rows REMOVE (uninformative, interaction not disputed); 11 UNDECIDED where the cached text does not show the interaction. That is 67 `GO:0005515` rows in all; the 57th REMOVE in the file is the `GO:0005525` GTP-binding row below, not a protein-binding row.
 - GO:0005525 GTP binding (IMP, PMID:21233210): REMOVE with a `WRONG_GENE_PRODUCT` source defect at PROBABLE/CHECK. The GTP dependence in that paper is ARL16's
   [PMID:21233210 "ARL16 (T37N) and ARL16Δ45–54, which were restricted to the GTP-disassociated form, did not interact with RIG-I and also lost the inhibitory function."].
 - GO:0003724 RNA helicase activity (IMP and EC2GO): MARK_AS_OVER_ANNOTATED. The IMP paper measures ATPase, not unwinding
@@ -81,7 +81,7 @@
 - GO:0003690 double-stranded DNA binding (IEA from mouse): MARK_AS_OVER_ANNOTATED; DNA sensing is indirect through RNA polymerase III.
 - ssRNA binding (IBA, IEA, IMP): KEEP_AS_NON_CORE.
 - Cytokine rows from PMID:24409285 rest on ligand choice (poly(I:C)LL), with no RIG-I perturbation.
-- No NEW annotations proposed. RIG-I already carries its defining terms (GO:0038187, GO:0003725, GO:0016887, GO:0039529, GO:0140374).
+- One NEW annotation proposed: `GO:0010494` cytoplasmic stress granule, a location rather than a function. RIG-I already carries its defining activity terms (GO:0038187, GO:0003725, GO:0016887, GO:0039529, GO:0140374), so no new function is proposed.
 
 ### Family, GO-CAM and module work in the same change
 
@@ -94,3 +94,11 @@
 - The variant in the anifrolumab case report PMID:40913606 is not in the abstract; add it to `RIGI-bioinformatics/variants.yaml` when the full text is available.
 - ClinVar lists p.Leu639Pro and p.Glu330Lys as likely pathogenic from single submitters with no publication; not used as disease evidence.
 - MAVS, TRIM25, RNF135, DHX58 have no gene review in this repository yet.
+
+### 2026-12-17 -- corrections after review of PR 7281
+
+- The two lines above were wrong until today and are corrected in place; recording the corrections here as well, since the journal is where the provenance belongs.
+  - "57 bare `protein binding` IPI rows REMOVE" was off by one. There are 67 `GO:0005515` rows: 56 REMOVE and 11 UNDECIDED. The 57th REMOVE in the file is `GO:0005525` GTP binding, which the same note already describes two bullets down -- so the figure double-counted that row as a protein-binding one.
+  - "No NEW annotations proposed" predated the `GO:0010494` cytoplasmic stress granule row and was not updated when that row was added. The claim it was defending is still true and is now stated as such: no new *function* is proposed, only a location.
+- `GO:0032757` positive regulation of interleukin-8 production moved from KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED. It is IDA from PMID:24409285 with attribution resting only on the poly(I:C)LL ligand, which is the same position as the GM-CSF row from the same experiment, already marked over-annotated. Interleukin-6 is separable because PMID:21957149 knocks RIG-I down; no cached publication perturbs RIG-I and measures interleukin-8. Tallies become 81 ACCEPT / 57 REMOVE / 23 KEEP_AS_NON_CORE / 12 UNDECIDED / 9 MARK_AS_OVER_ANNOTATED / 8 TOO_GENERAL / 4 MODIFY / 1 NEW.
+- Both `GO:0003727` synthesis rows (IBA `GO_REF:0000033`, IEA `GO_REF:0000120`) now cite the positive half of their own argument. They had carried only the PMID:19576794 sentence that synthetic single-stranded 5'-triphosphate RNA "were unable to bind and activate RIG-I" -- counter-evidence -- while the reason asserted that RIG-I can bind single-stranded RNA in vitro. The PMID:19211564 motif IV/V/VI result that shows the positive half was on the IMP row only and is now on all three.
