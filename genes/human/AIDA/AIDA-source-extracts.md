@@ -1,10 +1,12 @@
 # AIDA source excerpts
 
-## Axin domain mapping and JNK assay
+## Primary figures and human tissue staining
 
-Aida interacts with a specific C-terminal domain of Axin. — Rui et al., Fig. 1E, deletion mapping. [ZFIN figure legend](https://zfin.org/ZDB-FIG-070823-8)
+Rui et al. show Aida/Axin staining and map the contact on Axin in [Fig. 1D–E](https://zfin.org/ZDB-FIG-070823-8). The JNK immunokinase assay is in [Fig. 2A and 2D](https://zfin.org/ZDB-FIG-070823-9). Zheng et al. compare Axin binding and JNK suppression by the 7A mutant in [Fig. 5A–B](https://doi.org/10.1111/febs.12966). Full-text quotations in the gene review are attributed to the respective publications.
 
-Aida inhibits Axin-mediated JNK activation. — Rui et al., Fig. 2A, immunokinase assay with tagged JNK in HEK293T cells. [ZFIN figure legend](https://zfin.org/ZDB-FIG-070823-9)
+Human Protein Atlas, AIDA (ENSG00000186063), tissue protein expression summary, accessed 2026-12-18. [Human tissue staining](https://www.proteinatlas.org/ENSG00000186063-AIDA/tissue)
+
+Cytoplasmic expression in several tissues, most abundant in muscle tissues.
 
 ## Experimental donor annotations
 
@@ -33,7 +35,3 @@ Q8C4Q6 | located_in | GO:0005737 | IDA | PMID:17681137
 ## Axin scaffold distribution
 
 PTHR28654 contains CHLRE, KLENI, MONBE and PHYRM. None of these organisms has a leaf in the Axin family PTHR46102 in PANTHER 19.0. Compared distinct leaf organism codes returned by PantherRelease.tree for the two families in PANTHER19.0.sqlite. The human AXIN1 anchor O15169 maps to PTHR46102:SF3. The comparison tests for the canonical scaffold in the sampled trees and cannot exclude an unrecognized substitute.
-
-## C2-domain mutagenesis
-
-“membrane association of Aida is required for suppression of JNK activation.” — Zheng et al., results accompanying Fig. 5B. The membrane-binding-deficient 7A protein retained Axin binding but lost JNK suppression. The 8A protein lost Axin binding. [Primary article](https://doi.org/10.1111/febs.12966)
