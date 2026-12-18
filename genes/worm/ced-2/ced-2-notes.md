@@ -69,9 +69,12 @@ Reddien and Horvitz demonstrated binding of CED-2 to CED-5 (Fig. 3). Overexpress
 rescued both the corpse-clearance and distal tip cell migration defects of ced-2(n1994) (Table 3
 and accompanying text). This supports the adaptor’s position upstream of Rac in both processes.
 WormBase and UniProt each report the two phenotypes from this paper. The signal transduction
-IMP maps to both measured processes, with CED-5 and CED-10 recorded as participants. Figure 3
-identifies the direct binding partner as CED-5. Table 3 places CED-10 downstream genetically.
-The engulfment module records the adaptor, GEF and Rac as distinct activities.
+IMP reinforces the existing annotations for both processes. The binding assay identifies CED-5
+as the direct partner. The rescue experiment places CED-10 downstream genetically. The engulfment
+module models the corresponding activities as `crk_ced2_adaptor`, `dock180_rac_gef` and
+`rac_cdc42_gtpase`. Its evidence statement citing this review still lists Rac protein signal
+transduction as a core function. After this review merges, that statement needs a module update
+to name apoptotic-cell engulfment and distal tip cell migration as the two core processes.
 [Reddien and Horvitz, Fig. 3 and Table 3](https://web.mit.edu/horvitz/www/assets/publications/reddien2000.pdf#page=4) · [Phagocytic engulfment module](../../../modules/phagocytic_engulfment.yaml)
 
 The PAINT family root supports cell migration. The two worm IMPs support distal tip cell migration.
