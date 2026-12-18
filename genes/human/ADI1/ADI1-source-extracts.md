@@ -38,3 +38,12 @@ Any process that generates L-methionine from derivatives of it, without de novo 
 OLS records the replacement for the obsolete class in its GO record. [OLS term record](https://www.ebi.ac.uk/ols4/ontologies/go/classes/GO%3A0019509)
 
 GO:0019509 | term replaced by | http://purl.obolibrary.org/obo/GO_0033353
+
+## Yeast Adi1-GFP localization
+
+Huh et al. (PMID:14562095) imaged the GFP-tagged product of YMR009W, identified as ADI1 in the Yeast Resource Center microscopy record. The first nine columns of the archived dataset are reproduced below. The localization summary refers to the visualized GFP fusion. The adjacent TAP fields refer to a separate abundance measurement. [Microscopy experiment 2338](https://yeastrc.org/pdr/viewMicroscopyExperiment.do?id=2338) · [Downloadable study data](https://gen-files.princeton.edu/sgdlite/yeast_datasets/localization/OSheaLocalization.WeissmanAbundance.tab)
+
+```tsv
+orfid	yORF	gene name	GFP tagged?	GFP visualized?	TAP visualized?	abundance	error	localization summary
+4040	YMR009W		tagged	visualized	not TAP visualized	not visualized	NA	cytoplasm,nucleus
+```
