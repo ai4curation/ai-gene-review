@@ -13,7 +13,7 @@
   - GRB2 recurs in five interactome studies without interface mapping.
   - 14-3-3 sigma (SFN) comes from proteomics.
 - **GTP binding (TAS, cloning paper) → REMOVE:** a GEF, not a GTP-binding protein.
-- **ACCEPT:** GEF activity (all rows; substrate RHOA), positive regulation of Rho signal transduction, regulation of actin cytoskeleton organization, cytoplasm/cytosol.
+- **ACCEPT/MODIFY:** accept GEF activity (all rows; substrate RHOA) and regulation of actin cytoskeleton organization; modify the Rho/small-GTPase BP branch rows to the concrete actin-cytoskeleton output.
 - **IBA nodes:** PTN002656129 (ephexin) and PTN002656143 (ARHGEF5, seeded by ARHGEF5 itself).
 - **Non-core:** nucleus/nucleoplasm, plasma membrane and cell periphery, podosome, general signalling parents.
 - Review round (PR #4171):

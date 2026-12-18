@@ -131,3 +131,18 @@ Summary:
   effect mistyped as activator).
 - UNDECIDED: SH2 domain binding (PMID:8070403; partner p130Cas lacks an SH2
   domain, abstract only).
+
+## 2026-12-07 small-GTPase BP cleanup
+
+- Kept the inherited `GO:0035022` Rac-family rows as non-core Rac1 claims. The
+  mouse Src donor directly supports laminin-induced, Src-family-dependent Rac1
+  activation, while its JNKp46 output is title-level/pan-SFK in the cached
+  abstract-only record, so the human transfers were not repointed to
+  `GO:0046330` positive regulation of JNK cascade.
+- Kept the two `GO:0051057` positive small-GTPase rows as non-core Rin-GTP
+  claims. PMID:18541665 shows that PACAP38 activates Rin downstream of Src;
+  the neurite-elongation assay used PP2 rather than a Src-specific perturbation,
+  so `GO:0010976` positive regulation of neuron projection development is left
+  as a suggested question. `GO:0046579` positive regulation of Ras protein
+  signal transduction would be the only within-branch Rin refinement, but it is
+  also in the Ras-family target branch slated for removal.
