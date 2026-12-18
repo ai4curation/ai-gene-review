@@ -20,6 +20,48 @@ review rests on literature, and nothing in it establishes catalytic activity.
 linkage check or phylogeny was run. The gene-model and annotation findings below
 hold either way; the organismal claim does not follow from them.
 
+## Background on the genus (not evidence on these proteins)
+
+Added 2026-12-18, after the review was written, at the curator's request. This
+is context on *Adineta* biology and on how foreign gene content is called in
+bdelloids. **None of it is literature on this protein**, and no review decision
+above rests on it. The statement in the header stands: there is still no
+publication on this protein and none on any bdelloid shikimate-pathway enzyme.
+
+Moris et al. 2024 (*BMC Biology* 22:11) report transcriptomes of the congener
+*Adineta vaga* under desiccation and ionizing radiation, and conclude that the
+radiation response is incidental to the desiccation response. The shared
+response is skewed to two DNA repair pathways
+[PMID:38273318 "Most genes being OE 2.5 h post-radiation belong to BER (21/53) and NHEJ (12/23) pathways, unlike genes from HR (6/40), NER (8/63), or MR (4/31)"].
+The paper does not touch this pathway: "shikimate", "chorismate" and
+"prephenate" do not occur in it.
+
+Two points bear on the conjecture that prompted this review:
+
+- **Bdelloids do carry substantial non-metazoan gene content**, which is what
+  makes a shikimate pathway in such a genome conceivable at all
+  [PMID:38273318 "Based on the 8.3% genes of non-metazoan origin (Horizontal Gene Transfer: HGTs) detected in the genome of A. vaga"].
+  That is a premise, not evidence about this locus.
+- **Such calls are explicitly provisional**
+  [PMID:38273318 "This approach only identifies putative horizontal gene transfers (HGTs) from non-metazoans (e.g., bacteria, plants or fungi)"],
+  and the paper contains a worked case where a fungal-looking best hit was *not*
+  called as a transfer
+  [PMID:38273318 "Although these genes were not predicted as acquired via HGTs in A. vaga using the Alienomics pipeline"],
+  even though "the best BLAST matches were among fungi". That is the same
+  inferential gap this review leaves open, and it cuts both ways: a fungal best
+  match -- and the pentafunctional AROM architecture is a fungal one -- neither
+  establishes that the DNA sits in the rotifer's genome nor that it does not.
+
+*A. ricciae*, the species reviewed here, appears in that paper only as a
+comparator drawn from other work
+[PMID:38273318 "The expansion of carbohydrate-related genes in A. vaga and A.ricciae genome has been attributed to adaptations to diverse food sources"].
+
+**Correction, 2026-12-18.** UniProt's deleted single-ORF entry `A0A815HD89`
+already named this locus a pentafunctional AROM (`PIRNR000514`), with five EC
+numbers and an assignment to chorismate biosynthesis. The pathway is not a
+finding of this review; the findings are the split gene model and the GO terms
+it lost. See `A0A813RXU1-notes.md`.
+
 ## What was done
 
 Reproducible analysis in

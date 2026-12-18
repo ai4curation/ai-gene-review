@@ -10,6 +10,10 @@
 3. CATALYTIC RESIDUES. For every ACT_SITE / BINDING residue that UniProt
    records on a characterised reference enzyme, is the aligned residue in the
    rotifer protein identical?
+4. PRIOR ANNOTATION. What did UniProt's own deleted entry for the single ORF
+   assert, and which of those assertions survive on the two live fragments?
+   This is the question "what did the split actually cost", answered against
+   UniProt's archived record rather than inferred from InterPro entries.
 
 Everything is computed from the files in data/ (see fetch_data.py). No result
 is written into this file. Inconclusive outcomes are reported as such.
@@ -248,6 +252,86 @@ def check_annotation_consequence() -> dict:
 
 # ---------------------------------------------------------------- check 2
 
+def check_prior_annotation() -> dict:
+    """What the deleted single-ORF entry asserted, and what survives on the halves.
+
+    The archived flat file (UniSave) holds every version of A0A815HD89. Its
+    latest version is the annotation state that the two live fragment entries
+    replaced. Read it for the protein name, EC numbers, GO cross-references and
+    pathway assignments, with the evidence source of each, then compare the GO
+    terms against those now annotated on the fragments (their committed GOA
+    files, which are the rows actually under review).
+    """
+    p = DATA / "A0A815HD89.unisave.txt"
+    if not p.exists():
+        return {"available": False, "reason": f"{p.name} not fetched"}
+
+    text = p.read_text()
+    # Versions are concatenated flat files; the first is the latest.
+    latest = text.split("\n//\n")[0]
+
+    version = None
+    m = re.search(r"^DT\s+(\S+), entry version (\d+)\.", latest, re.M)
+    if m:
+        version = {"date": m.group(1).rstrip(","), "entry_version": int(m.group(2))}
+
+    rec_name = None
+    m = re.search(r"^DE\s+RecName: Full=([^;{]+)", latest, re.M)
+    if m:
+        rec_name = m.group(1).strip()
+
+    ec_numbers = sorted(set(re.findall(r"^DE\s+EC=([0-9.-]+)", latest, re.M)))
+
+    go = []
+    for gid, aspect, name, src in re.findall(
+        r"^DR\s+GO; (GO:\d+); (\w):([^;]+); (\S+)\.", latest, re.M
+    ):
+        go.append({"id": gid, "aspect": aspect, "name": name.strip(), "source": src.rstrip(".")})
+
+    unipathway = sorted(set(re.findall(r"^DR\s+UniPathway; (\S+); (\S+)\.", latest, re.M)))
+    pathway_cc = sorted(
+        {
+            line.split("PATHWAY:", 1)[1].strip()
+            for line in latest.splitlines()
+            if "-!- PATHWAY:" in line
+        }
+    )
+    # Which rule system assigned the name/EC: PIRNR, HAMAP, RuleBase, ARBA, ProtNLM...
+    name_evidence = sorted(set(re.findall(r"ECO:\d+\|(\w+):(\S+?)[,}]", latest)))
+
+    # What the live fragments carry now, from the GOA files under review.
+    genes_dir = HERE.parent.parent
+    now: dict[str, list[str]] = {}
+    for acc in ("A0A813S5F3", "A0A813RXU1"):
+        f = genes_dir / acc / f"{acc}-goa.tsv"
+        terms = []
+        if f.exists():
+            for line in f.read_text().splitlines()[1:]:
+                cols = line.split("\t")
+                hit = [c for c in cols if c.startswith("GO:")]
+                if hit:
+                    terms.append(hit[0])
+        now[acc] = sorted(set(terms))
+    on_fragments_now = set().union(*now.values()) if now else set()
+
+    prior_ids = {g["id"] for g in go}
+    return {
+        "available": True,
+        "accession": "A0A815HD89",
+        "archived_versions": len(re.findall(r"^ID   ", text, re.M)),
+        "latest_version": version,
+        "protein_name": rec_name,
+        "ec_numbers": ec_numbers,
+        "name_evidence_systems": name_evidence,
+        "go_cross_references": go,
+        "unipathway": unipathway,
+        "pathway_comments": pathway_cc,
+        "go_on_live_fragments_now": now,
+        "prior_go_not_on_fragments_now": sorted(prior_ids - on_fragments_now),
+        "fragment_go_not_on_prior_entry": sorted(on_fragments_now - prior_ids),
+    }
+
+
 def check_architecture() -> dict:
     per_protein = {}
     for acc, orf in CLUSTER_ORDER:
@@ -340,8 +424,11 @@ def make_aligner() -> Align.PairwiseAligner:
     al.open_gap_score = -11
     al.extend_gap_score = -1
     al.mode = "global"
-    al.target_end_gap_score = 0.0
-    al.query_end_gap_score = 0.0
+    # Free end gaps on both sequences, so a domain that is shorter at one end
+    # is not penalised for it. `end_gap_score` sets target and query together;
+    # the separate `target_end_gap_score`/`query_end_gap_score` attributes this
+    # originally used were removed in Biopython 1.89.
+    al.end_gap_score = 0.0
     return al
 
 
@@ -584,6 +671,42 @@ def main() -> None:
     for acc, v in cons["shikimate_kinase_entry_go_mappings"].items():
         terms = ", ".join(f"{g['id']} {g['name']}" for g in v["go_terms"]) or "no GO mapping"
         print(f"    {acc} {v['name']}: {terms}")
+    print()
+
+    print("=" * 78)
+    print("4. PRIOR ANNOTATION: what UniProt's deleted single-ORF entry asserted")
+    print("=" * 78)
+    prior = check_prior_annotation()
+    out["prior_annotation"] = prior
+    if not prior.get("available"):
+        print(f"  archived record unavailable: {prior.get('reason')}")
+    else:
+        v = prior["latest_version"] or {}
+        print(
+            f"  {prior['accession']}: {prior['archived_versions']} archived versions;"
+            f" latest is entry version {v.get('entry_version')} ({v.get('date')})"
+        )
+        print(f"  protein name: {prior['protein_name']}")
+        print(f"  EC numbers on that entry: {', '.join(prior['ec_numbers']) or 'none'}")
+        print(f"  UniPathway: {prior['unipathway'] or 'none'}")
+        for c in prior["pathway_comments"]:
+            print(f"  CC PATHWAY: {c}")
+        print("  GO cross-references, with the route each came by:")
+        for g in prior["go_cross_references"]:
+            print(f"    {g['id']} {g['aspect']}:{g['name']}  [{g['source']}]")
+        print("  GO now on the two live fragments (from their GOA files):")
+        for acc, terms in prior["go_on_live_fragments_now"].items():
+            print(f"    {acc}: {', '.join(terms) or 'none'}")
+        gone = prior["prior_go_not_on_fragments_now"]
+        print(
+            f"  => terms the deleted entry had that neither fragment now carries:"
+            f" {', '.join(gone) if gone else 'none'}"
+        )
+        gained = prior["fragment_go_not_on_prior_entry"]
+        print(
+            f"  => terms the fragments now carry that the deleted entry did not:"
+            f" {', '.join(gained) if gained else 'none'}"
+        )
     print()
 
     (HERE / "results.json").write_text(json.dumps(out, indent=2))

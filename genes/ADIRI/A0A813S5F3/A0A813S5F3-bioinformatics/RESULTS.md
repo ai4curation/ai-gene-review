@@ -5,14 +5,22 @@
 Seven consecutive loci on contig `CAJNOR010000087` of the *Adineta ricciae*
 reference proteome (`UP000663828`, assembly `GCA_905250095.1`) encode proteins
 whose domains cover all seven steps from phosphoenolpyruvate plus erythrose
-4-phosphate to chorismate. This analysis asks three questions about those
+4-phosphate to chorismate. This analysis asks four questions about those
 protein sequences and their annotation:
 
 1. Does the locus encode a pentafunctional AROM-type protein, and does UniProt's
    current gene model represent it correctly?
 2. Are the catalytic and ligand-binding residues of each step conserved against
    characterised reference enzymes?
-3. What does the gene model cost the GO annotation?
+3. What had UniProt already asserted about this locus, and what did the gene
+   model cost the GO annotation?
+4. (Reported with 3.) Which GO terms were lost, and by which route.
+
+**The pathway itself is not a finding of this analysis.** UniProt's deleted
+entry for the single ORF already named it a pentafunctional AROM polypeptide,
+gave it five EC numbers and assigned it to chorismate biosynthesis (section 3).
+What is established here is the exact relationship between that deleted model
+and the two entries that replaced it, and the annotation loss that followed.
 
 **It does not address whether this DNA is in the rotifer's own genome.** No
 contamination test, read-linkage check, phylogeny or horizontal-transfer
@@ -28,7 +36,8 @@ uv run python fetch_data.py
 uv run python analyze_cluster.py
 ```
 
-`fetch_data.py` downloads every input from UniProt and InterPro into `data/`;
+`fetch_data.py` downloads every input from UniProt (including the archived
+flat file of the deleted entry) and InterPro into `data/`;
 `analyze_cluster.py` writes `results.json` and prints the report. No result is
 written into either script.
 
@@ -152,11 +161,51 @@ Reading of these numbers:
   dehydratase domain compared, and the remaining two did not align. No
   conclusion is drawn for either protein.
 
-## 3. What the split costs the GO annotation
+## 3. What UniProt already asserted, and what the split cost
+
+**This locus was not an undescribed pathway.** UniProt's own entry for the
+single ORF, `A0A815HD89`, already carried the whole thing. Its archived flat
+file (UniSave, 15 versions, latest entry version 15 of 28-JAN-2026, fetched by
+`fetch_data.py`) records:
+
+- `DE RecName: Full=Pentafunctional AROM polypeptide`, assigned by the curated
+  UniRule system **`PIRNR000514`**, with all five domain names and all five EC
+  numbers: `4.2.3.4`, `2.5.1.19`, `2.7.1.71`, `4.2.1.10`, `1.1.1.25`.
+- `CC -!- PATHWAY: Metabolic intermediate biosynthesis; chorismate
+  biosynthesis` and `DR UniPathway; UPA00053; UER00085`.
+- Eleven GO cross-references, **including `GO:0004765` shikimate kinase
+  activity**, which arrived by `IEA:UniProtKB-EC` from EC `2.7.1.71` — that is,
+  from the PIRNR-assigned EC number, not from InterPro2GO — and `GO:0009423`
+  chorismate biosynthetic process by `IEA:UniProtKB-UniPathway`.
+
+So the pentafunctional identification, the complete chorismate pathway and the
+shikimate kinase activity were all already asserted by UniProt. Nothing in this
+analysis discovered them. What the analysis adds is the precise correspondence
+between the deleted model and the two live entries (section 1), and the
+quantified annotation regression below.
+
+**Four GO terms that the deleted entry carried are on neither live fragment**,
+comparing the archived record against the two committed GOA files:
+
+| lost term | name | route on the deleted entry |
+|---|---|---|
+| `GO:0004765` | shikimate kinase activity | `IEA:UniProtKB-EC` (EC 2.7.1.71) |
+| `GO:0005524` | ATP binding | `IEA:UniProtKB-KW` |
+| `GO:0008652` | amino acid biosynthetic process | `IEA:UniProtKB-KW` |
+| `GO:0046872` | metal ion binding | `IEA:UniProtKB-KW` |
+
+All four trace to the same cause: the name, keywords and EC numbers came from
+`PIRNR000514`, a **full-length** rule, and neither fragment matches it. The
+C-terminal half's name is now `Shikimate kinase` from `Google:ProtNLM`, a
+machine-learning model, carrying no EC number at all — so the `UniProtKB-EC`
+route to `GO:0004765` no longer exists on it. `GO:0009423` does survive on both
+halves, by UniRule on the N-half and TreeGrafter on the C-half.
+
+### The InterPro route was also closed, independently
 
 Comparing InterPro entries on the intact yeast AROM with those on the two
 fragments, six entries are present on the intact protein and on neither
-fragment. One of them matters:
+fragment. One of them would have supplied the lost activity term:
 
 **`IPR008289` Pentafunctional AroM protein** maps to six GO terms:
 `GO:0003855`, `GO:0003856`, `GO:0003866`, `GO:0004764`, `GO:0004765` and
@@ -183,17 +232,26 @@ mapping at all:
 superfamily, 1–153), neither of which maps to a GO term. It does **not** carry
 `IPR000623` or `IPR023000`, which the intact yeast AROM does.
 
+So both available routes to `GO:0004765` are gated on the full-length protein:
+the EC route through `PIRNR000514`, which is the one that actually delivered the
+term before deletion, and the InterPro2GO route through `IPR008289`, which would
+have delivered it too. The split closes both at once, and no single-domain
+signature can substitute.
+
 The consequence is checkable in the GOA files in this directory's sibling gene
 folders: across all six annotated proteins of the locus, **26 GO annotation rows
 exist and not one of them is `GO:0004765`**. As GOA currently stands, six of the
 seven steps to chorismate are annotated on these proteins and step 5 is not —
 not because the sequence lacks a shikimate kinase domain, which Pfam and
-InterPro both detect, but because the only InterPro entry that would carry the
-term to it needs the unsplit protein.
+InterPro both detect, and not because UniProt never asserted the activity, which
+it did until the single-ORF entry was deleted, but because every route to the
+term needs the unsplit protein.
 
-This is an annotation artefact of the gene model, not a biological gap. It is
-worth stating precisely because the completeness of this pathway is the whole
-point of interest in the locus: anyone counting annotated steps in GO would find
+This is an annotation artefact of the gene model, not a biological gap, and it
+is a **regression**: the information was present in UniProt and was lost, which
+is a stronger and more actionable claim than a gap would have been. It is worth
+stating precisely because the completeness of this pathway is the whole point of
+interest in the locus: anyone counting annotated steps in GO today would find
 six, and conclude the pathway is incomplete.
 
 ## Caveats

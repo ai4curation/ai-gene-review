@@ -20,6 +20,42 @@ review rests on literature, and nothing in it establishes catalytic activity.
 linkage check or phylogeny was run. The gene-model and annotation findings below
 hold either way; the organismal claim does not follow from them.
 
+## Background on the genus (not evidence on these proteins)
+
+Added 2026-12-18, after the review was written, at the curator's request. This
+is context on *Adineta* biology and on how foreign gene content is called in
+bdelloids. **None of it is literature on this protein**, and no review decision
+above rests on it. The statement in the header stands: there is still no
+publication on this protein and none on any bdelloid shikimate-pathway enzyme.
+
+Moris et al. 2024 (*BMC Biology* 22:11) report transcriptomes of the congener
+*Adineta vaga* under desiccation and ionizing radiation, and conclude that the
+radiation response is incidental to the desiccation response. The shared
+response is skewed to two DNA repair pathways
+[PMID:38273318 "Most genes being OE 2.5 h post-radiation belong to BER (21/53) and NHEJ (12/23) pathways, unlike genes from HR (6/40), NER (8/63), or MR (4/31)"].
+The paper does not touch this pathway: "shikimate", "chorismate" and
+"prephenate" do not occur in it.
+
+Two points bear on the conjecture that prompted this review:
+
+- **Bdelloids do carry substantial non-metazoan gene content**, which is what
+  makes a shikimate pathway in such a genome conceivable at all
+  [PMID:38273318 "Based on the 8.3% genes of non-metazoan origin (Horizontal Gene Transfer: HGTs) detected in the genome of A. vaga"].
+  That is a premise, not evidence about this locus.
+- **Such calls are explicitly provisional**
+  [PMID:38273318 "This approach only identifies putative horizontal gene transfers (HGTs) from non-metazoans (e.g., bacteria, plants or fungi)"],
+  and the paper contains a worked case where a fungal-looking best hit was *not*
+  called as a transfer
+  [PMID:38273318 "Although these genes were not predicted as acquired via HGTs in A. vaga using the Alienomics pipeline"],
+  even though "the best BLAST matches were among fungi". That is the same
+  inferential gap this review leaves open, and it cuts both ways: a fungal best
+  match -- and the pentafunctional AROM architecture is a fungal one -- neither
+  establishes that the DNA sits in the rotifer's genome nor that it does not.
+
+*A. ricciae*, the species reviewed here, appears in that paper only as a
+comparator drawn from other work
+[PMID:38273318 "The expansion of carbohydrate-related genes in A. vaga and A.ricciae genome has been attributed to adaptations to diverse food sources"].
+
 ## What was done
 
 Reproducible analysis in
@@ -38,27 +74,41 @@ the single-ORF model and carries, in order, shikimate kinase (PF01202, 3-160),
 type I dehydroquinate dehydratase (PF01487, 179-403) and shikimate dehydrogenase
 (PF08501 417-502, PF18317 654-677): steps 5, 3 and 4.
 
-**The split costs a GO annotation, and the mechanism is traceable.** My first
-hypothesis - that the truncated Walker A motif stopped InterPro assigning
-shikimate kinase activity - was wrong, and checking it refuted it: *none* of the
-three single-domain shikimate-kinase InterPro entries (IPR031322, IPR000623,
-IPR023000) carries an InterPro2GO mapping at all. The real route is:
+**The split lost GO annotations that UniProt already had.** This was corrected
+on 2026-12-18 after the curator pointed out that UniProt's deleted entry already
+carried the pathway; the original version of these notes told it wrongly, and
+the sequence of mistakes is kept here on purpose.
 
-- `IPR008289` Pentafunctional AroM protein maps to six GO terms, including
-  **GO:0004765 shikimate kinase activity**.
-- Its only signatures are HAMAP `MF_03143` and PIRSF `PIRSF000514`, both
-  **full-length** models. Yeast ARO1 carries IPR008289 over 1-1588; neither
-  rotifer fragment carries it.
-- Five of those six terms survive anyway, each also carried by a single-domain
-  entry that does match a fragment (IPR016037, IPR006264, IPR001381,
-  IPR022893). GO:0004765 is the one that does not.
+- My first hypothesis - that the truncated Walker A motif stopped InterPro
+  assigning shikimate kinase activity - was wrong, and checking refuted it:
+  *none* of the three single-domain shikimate-kinase InterPro entries
+  (IPR031322, IPR000623, IPR023000) carries an InterPro2GO mapping at all.
+- My second answer, that `IPR008289` was "the real route", was **also wrong**,
+  or at least not the route that was in effect. The archived flat file of the
+  deleted entry `A0A815HD89` (UniSave, entry version 15 of 28-JAN-2026) shows
+  `GO:0004765` was annotated on it by **`IEA:UniProtKB-EC`**, from EC `2.7.1.71`,
+  which the curated UniRule system **`PIRNR000514`** assigned along with the name
+  `Pentafunctional AROM polypeptide` and four other EC numbers. The entry also
+  carried `CC PATHWAY: ... chorismate biosynthesis`, `DR UniPathway; UPA00053`
+  and `GO:0009423`. **None of that was discovered here.**
+- `IPR008289` is a second route to the same term, and it is closed for the same
+  reason: its only signatures are HAMAP `MF_03143` and PIRSF `PIRSF000514`, both
+  full-length. Both routes are gated on the unsplit protein.
+
+So the finding is a **regression, not a gap**. Four terms the deleted entry
+carried are on neither live fragment: `GO:0004765`, `GO:0005524` ATP binding,
+`GO:0008652` amino acid biosynthetic process and `GO:0046872` metal ion binding
+- all of them downstream of the full-length `PIRNR000514` match. This entry's
+name is now `Shikimate kinase` from `Google:ProtNLM`, a machine-learning model,
+with **no EC number at all**, so the EC route to the term no longer exists here.
+`GO:0009423` does survive, by TreeGrafter.
 
 Consequence, checked against the cluster's own GOA files: **26 rows across six
 proteins, none of them GO:0004765**. Six of seven steps to chorismate are
-annotated; step 5 is not - not for want of a domain, which Pfam and InterPro
-both detect, but because the entry that would carry the term needs the unsplit
-protein. Anyone counting annotated steps in GO would find the pathway
-incomplete.
+annotated; step 5 is not - not for want of a domain, which Pfam and InterPro both
+detect, and not because UniProt never asserted the activity, which it did until
+the single-ORF entry was deleted. Anyone counting annotated steps in GO today
+would find the pathway incomplete.
 
 Residue conservation is modest for all three domains (DHQase 7/10 at 19.5%, SDH
 14/23 at 26.4%, SK 8/12 vs AroL and 9/12 vs AroK at 23-24%). These comparisons

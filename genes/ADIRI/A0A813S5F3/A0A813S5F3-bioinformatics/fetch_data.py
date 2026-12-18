@@ -173,6 +173,13 @@ def main() -> None:
     p = DATA / f"{AROM_DELETED_ACC}.status.json"
     if not p.exists():
         save(p, get(f"https://rest.uniprot.org/uniprotkb/{AROM_DELETED_ACC}.json").text)
+    # The deleted entry's archived flat files. The last version before deletion
+    # carries the annotation state that the two live fragments replaced, so the
+    # "what the split costs" question is answered against UniProt's own record
+    # rather than inferred from InterPro entries alone.
+    p = DATA / f"{AROM_DELETED_ACC}.unisave.txt"
+    if not p.exists():
+        save(p, get(f"https://rest.uniprot.org/unisave/{AROM_DELETED_ACC}?format=txt").text)
 
     print("Reference enzymes:")
     for acc in REFERENCES:
