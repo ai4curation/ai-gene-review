@@ -17,3 +17,9 @@ AGMAT(1-?) [mitochondrion]
 IPR020855, “Ureohydrolase, manganese-binding site”, description. [InterPro entry](https://www.ebi.ac.uk/interpro/entry/InterPro/IPR020855/)
 
 This entry represents a conserved region that contain charged residues which are involved in the binding of the two manganese ions in the active site.
+
+## Human MitoCarta3.0
+
+Fields from the AGMAT row are Symbol, Synonyms (including UniProt accession and NCBI Gene ID), and Sub-compartment. “Matrix” is the inventory's curated assignment. [Human inventory, MitoCarta3.0](https://www.broadinstitute.org/files/shared/metabolism/mitocarta/human.mitocarta3.0.html)
+
+AGMAT | Q9BSE5, gene:79814 | Matrix
