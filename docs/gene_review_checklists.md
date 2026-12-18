@@ -1,8 +1,8 @@
 # Gene review checklists (pilot)
 
 A gene review PR can carry a filled checklist for each gene review it changes. Checklists are
-checked with [linkml-checklist-validator](https://github.com/ai4curation/linkml-checklist-validator)
-(`lcv`) against the schema `rubrics/gene_review.yaml`. Each checklist is named by the session id
+checked with [linkml-checklist-validator](https://github.com/linkml/linkml-checklist-validator)
+(`lcv`; install the PyPI release with `uv tool install 'linkml-checklist-validator>=0.1.0,<0.2'`) against the schema `rubrics/gene_review.yaml`. Each checklist is named by the session id
 of that PR's history record, mirroring the history layout but outside `history/` (whose YAML files
 are all validated as history records):
 `rubrics/checklists/genes/<org>/<GENE>/<session-id>.checklist.yaml`. Create it with
@@ -15,5 +15,5 @@ verify that evidence excerpts are verbatim, and neither does `just validate-quot
 references examined, on the curated UniProt and GOA lines, on validation and on the history
 record's model. The
 `.claude/skills/fill-gene-review-checklist` skill describes how to fill it, and
-`rubrics/examples/` holds a filled example. This is a warn-only pilot. No CI job runs `lcv` until
-LCV is public, and a PR without a checklist is not rejected.
+`rubrics/examples/` holds a filled example. This is a warn-only pilot. No CI job runs `lcv` yet, and a PR
+without a checklist is not rejected.
