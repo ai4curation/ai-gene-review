@@ -102,7 +102,7 @@ PMID:21682308 are cached with full text, the rest abstract-only.
 | GO:0016491 oxidoreductase activity | IEA ARBA00028747 | KEEP_AS_NON_CORE (ARBA class-level) |
 | GO:0016717 oxidoreductase activity ... reduction of molecular oxygen to two molecules of water | IDA PMID:16015285 | MODIFY -> NTR; source defect (EC 1.14.19.7 reclassified to EC 1.11.1.23) |
 | GO:0051289 protein homotetramerization | IDA PMID:16015285 | KEEP_AS_NON_CORE |
-| GO:1901766 L-phosphinothricin biosynthetic process | IDA PMID:16015285 | REMOVE; source defect (wrong pathway: HppE acts in fosfomycin biosynthesis, after the pathways diverge) |
+| GO:1901766 L-phosphinothricin biosynthetic process | IDA PMID:16015285 | MODIFY → GO:0017000 (lateral correction; cited paper cached abstract-only, so not removed); source defect (wrong pathway: HppE acts in fosfomycin biosynthesis, after the pathways diverge) |
 
 NEW: GO:0017000 antibiotic biosynthetic process (IC), because GO has no
 fosfomycin biosynthetic process term.
