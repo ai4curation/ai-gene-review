@@ -58,3 +58,11 @@ to stiffen over subsequent pulls. Loading also increased recovery of lamin A/C
 with the LINC complex. The nonphosphorylatable emerin Y74F/Y95F mutant
 prevented that recruitment. Baseline rigidity and adaptation can therefore be
 read out separately in this assay. [Guilluy et al., Figures 1–3](https://pubmed.ncbi.nlm.nih.gov/24609268/) · [Nuclear stiffening module](../../../modules/emerin_lamin_nuclear_stiffening.yaml)
+
+Among the human GOA records for SYNE1, SYNE2, SUN1, SUN2, LMNB1, LMNB2 and
+LBR, none carries GO:0071260 (cellular response to mechanical stimulus).
+SUN1 has the broader GO:0009612 by electronic transfer from rat. Guilluy et
+al. measured lamin recruitment and stiffening in isolated nuclei. The intact-cell
+experiments measured emerin phosphorylation during adhesion and after loading
+integrins. We therefore record the measured nuclear mechanism in the module
+and retain the existing process annotations for both genes. [Guilluy et al., Figures 2–3 and Supplementary Figure 5](https://pubmed.ncbi.nlm.nih.gov/24609268/)
