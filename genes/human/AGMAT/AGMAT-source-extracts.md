@@ -23,3 +23,7 @@ This entry represents a conserved region that contain charged residues which are
 Fields from the AGMAT row are Symbol, Synonyms (including UniProt accession and NCBI Gene ID), and Sub-compartment. “Matrix” is the inventory's curated assignment. [Human inventory, MitoCarta3.0](https://www.broadinstitute.org/files/shared/metabolism/mitocarta/human.mitocarta3.0.html)
 
 AGMAT | Q9BSE5, gene:79814 | Matrix
+
+The same inventory row gives these fields for Symbol, Evidence and Sub-compartment (spaces normalized). The evidence column concerns mitochondrial membership. MitoCarta integrates multiple sources for the sub-compartment assignment.
+
+AGMAT | literature, targetP signal, mito protein domain, MS/MS+ | Matrix
