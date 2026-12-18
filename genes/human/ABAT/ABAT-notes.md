@@ -645,3 +645,11 @@ checked against the cached sources before changing anything.
 Considered and left unchanged: GO:0006540 and GO:0009450 in the core function (ABAT performs a
 step of both; GABA clearance is what fails in the disease), GO:0032144, GO:0032145 non-core,
 GO:0051537 NEW non-core, and the module not modelling the nucleotide role.
+
+Left for separate PRs (curation gaps, not knowledge gaps): the PTHR43206 family review's
+`GO:0047298` scope reason could now cite PMID:11238307 as the human evidence for beta-alanine;
+human ALDH6A1 lacks `GO:0019484` although rat Aldh6a1 carries it by IDA. Arabidopsis POP2, used
+as a comparator for `GO:0019484`, is the pyruvate/glyoxylate-dependent GABA transaminase
+(PMID:19264755 in the gaba_shunt module), so it shares the pathway step with ABAT, not the
+exact reaction. A UniProt source defect (CHECK) asks whether the "By similarity" tag on the
+beta-alanine conversion can be upgraded to PMID:11238307.
