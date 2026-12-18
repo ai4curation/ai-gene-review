@@ -6,9 +6,23 @@ Larson et al. also resolved PvADA structures with bound adenosine and guanosine.
 
 ## Annotation snapshot
 
-On 2026-12-17, QuickGO returned 12 rows for UniProtKB:A5KE01 in taxon 126793 (Sal-1). Two IDA rows cite Ho et al., ten rows are electronic and none is IBA. The standard fetcher's display-field query returned HTTP 500. I used the same QuickGO annotation search with the accession and limit alone, supplied the missing display labels from the local GO database and the UniProt product record, and used the repository's normal TSV writer. I compared GO IDs, qualifiers, references, evidence and WITH/FROM values against the independent QuickGO download. The UniProt snapshot is Swiss-Prot entry version 97, sequence version 1. [QuickGO annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=A5KE01)
+On 2026-12-18 the repository QuickGO fetcher returned all 12 annotations for A5KE01, including the current display label for GO:0043103. The initial snapshot had used a local label fallback during a display-field outage. The GO IDs, qualifiers, evidence, references and supporting identifiers match across the two snapshots. Two rows are IDA, ten are electronic, and none is IBA. The UniProt snapshot is Swiss-Prot entry version 97, sequence version 1. [QuickGO annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=A5KE01)
 
-The GO snapshot used for display labels still calls GO:0043103 “hypoxanthine salvage.” In the GO source at commit 1eb11410aabdc8a90aeb1bfd46bda615410b9f55, its stanza has `is_obsolete: true` and `replaced_by: GO:0032264`. I retained the original accession in the reviewed row and proposed IMP salvage. This is warranted here because the two products of PvADA enter the PNP–HGXPRT pathway to IMP. The separate IPR006650 row explicitly maps to purine ribonucleoside monophosphate biosynthesis. [Pinned GO source](https://github.com/geneontology/go-ontology/blob/1eb11410aabdc8a90aeb1bfd46bda615410b9f55/src/ontology/go-edit.obo)
+The following fields are transcribed from the two indicated GO stanzas, in source order, with intervening fields omitted. [GO source at 1eb11410aabdc8a90aeb1bfd46bda615410b9f55](https://github.com/geneontology/go-ontology/blob/1eb11410aabdc8a90aeb1bfd46bda615410b9f55/src/ontology/go-edit.obo)
+
+```obo
+id: GO:0043103
+name: obsolete hypoxanthine salvage
+is_obsolete: true
+replaced_by: GO:0032264
+
+id: GO:0006166
+name: obsolete purine ribonucleoside salvage
+is_obsolete: true
+replaced_by: GO:0106380
+```
+
+GO:0046103 captures formation of inosine by ADA. GO:0032264 captures the inferred pathway to IMP through PNP and HGXPRT. GO:0006166 is obsolete, and its replacement GO:0106380 describes purine ribonucleotide salvage at a broader level than IMP salvage.
 
 ## PAINT requests
 
@@ -16,8 +30,12 @@ The GO snapshot used for display labels still calls GO:0043103 “hypoxanthine s
 - Use the direct Sal-1 MTA assay alongside the *P. berghei* result to assess a narrower GO:0090614 PAINT gain. Human ADA and the avian-parasite ADA tested by Ho et al. do not share this activity. The scope must follow substrate evidence within the tree. The ANKA review covers the *P. berghei* experiment separately. [ANKA ADA review](../../PLABA/ADA/ADA-ai-review.yaml)
 - Check the scope of GO:0009897 and GO:0060169 at PTN000150939. Its sole seed for both assertions is human P00813, 17 edges below the eukaryotic node. The node spans Unikonts and Bikonts. Placement in the same enzyme family supports conserved chemistry but does not establish external plasma-membrane localization or receptor regulation in Sal-1. Revisit the obsolete GO:0043103 root assertion and associated loss records when updating the salvage mapping. [Family node evidence](../../../interpro/panther/PTHR11409/PTHR11409-tree-nodes.yaml)
 
-The *P. berghei* ADA review asked PANTHER to check the graft PTN000892432 for obsolete GO:0043103. The Sal-1 review resolves that same query to the ancestral assertion PTN000150817: GO explicitly specifies IMP salvage (GO:0032264) as the replacement, and the primary paper establishes the route through PNP and HGXPRT. This stronger recommendation reflects the node and ontology checks, not a biochemical difference between the orthologs. Treat the older CHECK as the precursor to this single REPOINT request. GO:0032264 is a child of GO:0006188, itself a child of GO:0009168. [ANKA review](../../PLABA/ADA/ADA-ai-review.yaml)
+The human ADA review accepts GO:0043103 as live and the PTHR11409 review rates its PTN000150817 assertion SOUND. Those judgements predate the ontology correction documented above. The ANKA ADA review recognizes the obsolete term but requests a CHECK on its graft and retains the broader GO:0009168 as core. Sal-1 resolves the graft to the ancestral assertion and retains GO:0032264 for the upstream pathway contribution. That choice entails GO:0009168 via GO:0006188, so the identical IPR006650 row is TOO_GENERAL here. The difference reflects the retained pathway annotation, with no proposed biochemical difference between the orthologs. [Human ADA](../../human/ADA/ADA-ai-review.yaml) · [PTHR11409 family](../../../interpro/panther/PTHR11409/PTHR11409-review.yaml) · [ANKA ADA](../../PLABA/ADA/ADA-ai-review.yaml) · [QuickGO is_a path](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0032264/paths/GO:0009168?relations=is_a)
 
 The two losses at PTN000150819 concern a different subtree. Sal-1 is assigned to SF43, represented under PTN000150939, and the 3D7 comparator retains both cytosol and the legacy salvage term. The cytosol assignment for both Sal-1 core activities is phylogenetic. The two human ecto-ADA assertions at PTN000150939 each have seeds in just one of its two child branches. The Bikont child lacks seed support for those roles. [Node and branch evidence](../../../interpro/panther/PTHR11409/PTHR11409-tree-nodes.yaml)
 
 For taxon 126793 the ontology label is *Plasmodium vivax Sal-1*. The GOA and UniProt display label *Plasmodium vivax (strain Salvador I)* refers to the same strain.
+
+The A5KE01 feature table annotates neither a signal peptide nor a transmembrane segment. This provides no positive support for conventional surface targeting. An extracellular binding partner could in principle recruit a soluble protein, but the Sal-1 study identifies neither a surface partner nor a receptor-signaling readout. The human seed therefore gives insufficient grounds for either transfer. [Swiss-Prot A5KE01](https://www.uniprot.org/uniprotkb/A5KE01/entry)
+
+The native enzyme has a lower turnover number for MTA than for adenosine, but its lower measured Km for MTA partly offsets this difference. From the rounded Table 2 values curated in Swiss-Prot, the catalytic efficiencies are approximately 14,000 and 30,000 per molar per second, respectively. Both reactions have an identified product and a downstream purine salvage route. These observations support physiological substrate specificity while leaving their relative contributions to the cellular purine pool open. [Ho et al., Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC2771402/#T2) · [Swiss-Prot A5KE01](https://www.uniprot.org/uniprotkb/A5KE01/entry)
