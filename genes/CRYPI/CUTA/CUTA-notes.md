@@ -17,3 +17,9 @@ The 2026-08-28 PAINT IBD file records a copper-binding gain at PTN000602692 with
 ## Source search
 
 I searched by Q5CX58, cgd6_2410, Cp-CutA1 and Cryptosporidium CutA and checked the primary crystal-structure paper, deposited assembly, and ortholog studies above. Falcon and the Perplexity fallback were unavailable. QuickGO’s display-field request returned HTTP 500. Its plain search and separate TSV export agreed on both annotations, including qualifiers, evidence, source IDs and dates. I used the repository’s converter and seeder with those records and the cached GO labels.
+
+## Donor-site comparison and scope
+
+Q5CX58 and both positive donor proteins belong to PTHR23419:SF8. Iowa II lacks a PAINT reference leaf across the taxon, so absence from the tree carries no weight against family membership. The locus-specific uncertainty comes from the divergent binding results and incomplete conservation of the proposed bacterial site. Selim et al. reported no detectable Cu2+ binding in their cyanobacterial study. The Arabidopsis result shows that conservation of the three bacterial candidate ligands is unnecessary for all family members to bind copper. [Alignment results](CUTA-bioinformatics/RESULTS.md) · [Selim et al.](https://pubmed.ncbi.nlm.nih.gov/32599651/)
+
+The trimer is a structural assembly. GO:0070207 would assign its formation as a biological process. The solved assembly alone does not establish that claim. UniProt flags the older EAK90138.1 gene model, while 4E98 maps to residues 2–117 of the reviewed Q5CX58 sequence. The primary paper reports precipitation in excess Cu²⁺ in section 3.2. The publication fetcher classifies this paper as publisher-free access and returns an abstract-only cache. [4E98](https://www.rcsb.org/structure/4E98) · [Buchko et al., section 3.2](https://pmc.ncbi.nlm.nih.gov/articles/PMC4427160/)
