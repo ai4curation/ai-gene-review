@@ -80,7 +80,7 @@
   [PMID:19211564 "Point mutants to RIG-I motif V (motif V*) retained RNA-dependent ATP hydrolysis activity."]. Same conclusion as the IFIH1 review.
 - GO:0003690 double-stranded DNA binding (IEA from mouse): MARK_AS_OVER_ANNOTATED; DNA sensing is indirect through RNA polymerase III.
 - ssRNA binding (IBA, IEA, IMP): KEEP_AS_NON_CORE.
-- Cytokine rows from PMID:24409285 rest on ligand choice (poly(I:C)LL), with no RIG-I perturbation.
+- Cytokine rows from PMID:24409285 rest on ligand choice (poly(I:C)LL), with no RIG-I perturbation. They split by verdict: GM-CSF (`GO:0032725`), interleukin-8 (`GO:0032757`) and the generic gene-expression row (`GO:0010628`) are MARK_AS_OVER_ANNOTATED; interleukin-6 (`GO:0032755`) is KEEP_AS_NON_CORE, and only because PMID:21957149 knocks RIG-I down.
 - One NEW annotation proposed: `GO:0010494` cytoplasmic stress granule, a location rather than a function. RIG-I already carries its defining activity terms (GO:0038187, GO:0003725, GO:0016887, GO:0039529, GO:0140374), so no new function is proposed.
 
 ### Family, GO-CAM and module work in the same change
@@ -95,7 +95,7 @@
 - ClinVar lists p.Leu639Pro and p.Glu330Lys as likely pathogenic from single submitters with no publication; not used as disease evidence.
 - MAVS, TRIM25, RNF135, DHX58 have no gene review in this repository yet.
 
-### 2026-12-17 -- corrections after review of PR 7281
+### 2026-12-18 -- corrections after review of PR 7281
 
 - The two lines above were wrong until today and are corrected in place; recording the corrections here as well, since the journal is where the provenance belongs.
   - "57 bare `protein binding` IPI rows REMOVE" was off by one. There are 67 `GO:0005515` rows: 56 REMOVE and 11 UNDECIDED. The 57th REMOVE in the file is `GO:0005525` GTP binding, which the same note already describes two bullets down -- so the figure double-counted that row as a protein-binding one.
