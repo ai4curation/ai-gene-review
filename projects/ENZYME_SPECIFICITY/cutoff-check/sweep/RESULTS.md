@@ -12,11 +12,13 @@ complete EC number: 1306 rows on 1043 proteins, NCBIfam release 20.0. The review
 action is read afterwards and is never an input to the verdict. Proposed (`NEW`) rows
 are skipped. **No review is changed here.**
 
-Three accessions have two review folders each: Q88JG9 (`aldB-II` and `pedI`), Q88IJ7
-(`aroE` and `aroE__Q88IJ7`) and Q88JU3 (`quiC1` and `quiC1_qsuB`). The sweep merges their
-rows under the first folder in sort order. For Q88JG9 the two reviews disagree on
-`GO:0004029` and `GO:0004030`. The open question for each pair is whether both folders
-should exist, and the generated list names both.
+The first run found three accessions with two review folders each: Q88JG9 (`aldB-II` and
+`pedI`), Q88IJ7 (`aroE` and `aroE__Q88IJ7`) and Q88JU3 (`quiC1` and `quiC1_qsuB`). Each pair
+has since been merged into one folder: `aldB-II`, `aroE__Q88IJ7` and `quiC1`. The merges
+reconciled the two rows the Q88JG9 reviews disagreed on (`GO:0004029` and `GO:0004030`).
+They also corrected Q88IJ7, which its structure places in the AroE-like1 (Ael1) class
+rather than among canonical AroE enzymes. The sweep was re-run after the merges, and again after review moved the Q88JG9 `GO:0004030`
+row from `KEEP_AS_NON_CORE` to `TOO_GENERAL`, which takes it out of the kept rows.
 
 - Runner: [`run_sweep.py`](run_sweep.py), about 6 minutes once sequences and the pressed
   library are cached. `--rerender` re-derives the lists from saved scores.
@@ -30,14 +32,14 @@ should exist, and the generated list names both.
 
 | reviewer action | rows | passes a target family (ABOVE_TC) | below cutoff or other family only (BTC, SFA) | no family carries the activity (NO_MODEL) |
 |---|---|---|---|---|
-| kept (ACCEPT, KEEP_AS_NON_CORE) | 1014 | 827 (82%) | 118 | 59 |
+| kept (ACCEPT, KEEP_AS_NON_CORE) | 1013 | 827 (82%) | 117 | 59 |
 | removed (REMOVE, MARK_AS_OVER_ANNOTATED) | 169 | 80 (47%) | 67 | 19 |
 
-Excluding rows where no family carries the activity, the pass rates are 87% (827 of 955)
+Excluding rows where no family carries the activity, the pass rates are 87% (827 of 954)
 for kept rows and 53% (80 of 150) for removed rows.
 
 Kept rows also include 10 BETWEEN_NC_TC verdicts and removed rows include 3; the other
-123 rows carry another action, such as MODIFY or UNDECIDED. Most kept rows pass a family that carries the
+124 rows carry another action, such as MODIFY or UNDECIDED. Most kept rows pass a family that carries the
 activity. But nearly half of the removed rows pass one too, so passing a family is weak
 evidence that a removal was wrong. The reasons are below.
 
@@ -51,7 +53,7 @@ protein, which the lists tag:
 - `[record_ec]`: the family carries an EC number the record states;
 - `[other]`: neither.
 
-### Kept rows whose protein passes a family for another activity (41)
+### Kept rows whose protein passes a family for another activity (40)
 
 In these rows, some passing family is `[other]`, or the protein passes its own family
 (`[record_ec]`) while its UniProt record does not state the annotated EC. Read case by
@@ -62,7 +64,7 @@ case, most rows follow one of three patterns, and none is decided by the scores 
   kinase/phosphatase aceK. The passing family is the protein's own amidotransferase or
   bifunctional family.
 - **A cofactor or donor variant of the protein's own reaction.** NAD+ versus NADP+ terms
-  on sad, gdhA, gpsA and aldB-II; GDP-forming succinate-CoA ligase on sucC, which passes
+  on sad, gdhA and gpsA; GDP-forming succinate-CoA ligase on sucC, which passes
   the ADP-forming subunit beta families. Also alcohol dehydrogenase (NAD+) on the
   homoserine dehydrogenases thrA and metL, which the thrA review accepts because the
   mapped Rhea reaction is the NAD-linked homoserine reaction. HMM families rarely

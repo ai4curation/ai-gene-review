@@ -1,0 +1,7 @@
+# BANF1 notes
+
+- `just deep-research human BANF1 --provider perplexity-lite` failed in this checkout because only the `claude_code` provider was available, so this review used GOA, UniProt, PAINT, cached publication and cached Reactome evidence directly.
+- BANF1 is the well-characterized human PTHR47507 member. Its accepted core is dimeric double-stranded DNA binding: the structural paper reports that BAF bridges DNA using helix-hairpin-helix motifs on opposite faces of the dimer [PMID:16155580], and the Cell study shows BAF-mediated DNA cross-bridging forms a chromatin layer around mitotic chromosomes during nuclear reassembly [PMID:28841419].
+- Guey et al. identify BAF as a nuclear self-DNA shield that outcompetes cGAS for DNA binding after nuclear membrane disruption [PMID:32792394]. This direct cGAS antagonism fits the production GO-CAM `64c3044100001787`; the family PR adds a BANF1-scoped review of that activity only.
+- Several Reactome HIV and nuclear-envelope TAS rows assert cytosol or nucleoplasm. The local event summaries were not exact enough to verify those compartment calls row by row, so the review leaves them UNDECIDED pending participant-level Reactome inspection rather than citing broad UniProt nucleus/cytoplasm text as evidence for nucleoplasm or cytosol.
+- All root `GO:0005515` interaction rows are removed by policy only because the term is uninformative. This does not reject BANF1 interactions with EMD, LMNA, BANF2, ANKLE proteins or PARP1.

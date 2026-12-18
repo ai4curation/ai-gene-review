@@ -1,7 +1,10 @@
 """Evidence checks for PredictionReview sidecars, after LinkML shape validation.
 
 Literature titles and quotations use the shared reference validator. Local file
-excerpts allow layout whitespace and explicit ellipses. Missing source text is an
+excerpts allow layout whitespace and explicit ellipses, and are matched against the
+same renderings of a source that ``validate-quotes`` offers a gene review
+(``local_source_text.source_renderings``), so a quote of a UniProt ``CC`` paragraph
+may run across the file's line wraps. Missing source text is an
 error: an offline run must not certify evidence it cannot inspect. The CLI can
 fetch missing PMID caches using the repository's publication fetcher.
 A GOA file is never support (``goa_support``): whether a prediction is
@@ -18,6 +21,8 @@ from typing import Any, Iterable
 import yaml
 
 from ai_gene_review.validation.goa_support import validate_goa_support
+from ai_gene_review.validation.local_source_text import source_renderings
+from ai_gene_review.validation.lrv_upgrade_baseline import baseline_note, baselined_cause
 from ai_gene_review.validation.supporting_text import build_supporting_text_validator
 from ai_gene_review.validation.validation_report import ValidationReport, ValidationSeverity
 
@@ -92,23 +97,49 @@ def referenced_pmids(documents: Iterable[dict[str, Any]]) -> set[str]:
     }
 
 
-def local_quote_matches(quote: str, text: str) -> bool:
+def local_quote_matches(quote: str, text: str, path: Path | None = None) -> bool:
     r"""Match literal excerpt segments, ignoring only layout whitespace.
+
+    Segments split on ``...`` must occur in order and must not overlap, so a quote
+    can neither reorder the source nor spend the same words twice.
+
+    Giving *path* also tries the source's other renderings, from the one shared
+    definition in ``local_source_text.source_renderings``: a UniProt flat file is
+    offered with its two-letter line codes removed, and then without ``{ECO:...}``
+    tags. A ``CC`` paragraph wraps across lines, each reopened with the code, so
+    without that rendering a quote of the record's own prose looks interrupted by
+    the file's left margin. That was the one asymmetry between this check and
+    ``validate-quotes``: the same span was legal in a gene review and an error
+    here. Other sources gain no renderings, and no rendering admits text the
+    source does not contain.
 
     >>> local_quote_matches('DOMAIN 40..259 ... Binding domain.', 'DOMAIN  40..259\nBinding domain.')
     True
     >>> local_quote_matches('DOMAIN 41..260', 'DOMAIN 40..259')
     False
+    >>> flat = 'CC   -!- FUNCTION: Binds\nCC       DNA.\n'
+    >>> local_quote_matches('FUNCTION: Binds DNA.', flat)
+    False
+    >>> local_quote_matches('FUNCTION: Binds DNA.', flat, Path('X-uniprot.txt'))
+    True
     """
-    normalized = " ".join(text.split())
     parts = [" ".join(part.split()) for part in re.split(r"\.{3}|…", quote)]
+    if not any(parts):
+        return False
+    renderings = source_renderings(path, text) if path is not None else (text,)
+    return any(_segments_in_order(parts, rendering) for rendering in renderings)
+
+
+def _segments_in_order(parts: list[str], text: str) -> bool:
+    """Whether each non-empty segment occurs in *text*, in order and without overlap."""
+    normalized = " ".join(text.split())
     offset = 0
     for part in filter(None, parts):
-        match = normalized.find(part, offset)
-        if match < 0:
+        found = normalized.find(part, offset)
+        if found < 0:
             return False
-        offset = match + len(part)
-    return any(parts)
+        offset = found + len(part)
+    return True
 
 
 def validate_prediction_evidence(
@@ -127,6 +158,7 @@ def validate_prediction_evidence(
 
     references = {ref["id"]: ref for ref in data.get("references", [])}
     texts: dict[str, str] = {}
+    sources: dict[str, Path] = {}
     for ref_id, ref in references.items():
         source = source_path(ref_id, root)
         if source is None:
@@ -137,6 +169,7 @@ def validate_prediction_evidence(
                   "references")
             continue
         texts[ref_id] = source.read_text()
+        sources[ref_id] = source
         if canonical_reference_id(ref_id).startswith(("PMID:", "DOI:")):
             if validator is None:
                 error("Reference validation dependency unavailable", "references")
@@ -175,13 +208,24 @@ def validate_prediction_evidence(
             if ref_id not in texts:
                 continue  # Source availability already reported above.
             if ref_id.startswith("file:"):
-                matched = local_quote_matches(quote, texts[ref_id])
+                matched = local_quote_matches(quote, texts[ref_id], sources[ref_id])
             elif validator is not None:
                 matched = validator.validate(quote, canonical_reference_id(ref_id)).is_valid
             else:
                 matched = False
+            cause = (
+                None if matched or ref_id.startswith("file:")
+                else baselined_cause(f"{support_path}.supporting_text", ref_id, quote)
+            )
             if matched:
                 report.metadata["verified_quotes"] += 1
+            elif cause is not None:
+                # Listed in the linkml-reference-validator 0.9 upgrade baseline (shrink-only).
+                report.add_issue(
+                    ValidationSeverity.WARNING,
+                    f"Supporting text does not match source: {ref_id}{baseline_note(cause)}",
+                    path=support_path,
+                )
             else:
                 error(f"Supporting text does not match source: {ref_id}", support_path)
     validate_goa_support(data, report, path, root)
