@@ -1,12 +1,8 @@
 # AIDA source excerpts
 
-## Primary figures and human tissue staining
+## Primary figures
 
 Rui et al. show Aida/Axin staining and map the contact on Axin in [Fig. 1D–E](https://zfin.org/ZDB-FIG-070823-8). The JNK immunokinase assay is in [Fig. 2A and 2D](https://zfin.org/ZDB-FIG-070823-9). Zheng et al. compare Axin binding and JNK suppression by the 7A mutant in [Fig. 5A–B](https://doi.org/10.1111/febs.12966). Full-text quotations in the gene review are attributed to the respective publications.
-
-Human Protein Atlas, AIDA (ENSG00000186063), tissue protein expression summary, accessed 2026-12-18. [Human tissue staining](https://www.proteinatlas.org/ENSG00000186063-AIDA/tissue)
-
-Cytoplasmic expression in several tissues, most abundant in muscle tissues.
 
 ## Experimental donor annotations
 
