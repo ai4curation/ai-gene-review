@@ -51,19 +51,23 @@ Points for the nucleokinesis module:
 
 ## Load across nesprin-2G during nuclear force transmission
 
-Arsenovic et al. placed a FRET tension reporter in an engineered mini-nesprin-2G
-and compared it with a headless control at the nuclear envelope in NIH3T3
-fibroblasts. The reporter registered load across the tether that depended on
-actomyosin contractility. It also registered lower tension in fibroblasts from
-patients with Hutchinson-Gilford progeria syndrome. The human comparison
-measured the introduced reporter. It does not establish a force value for
-endogenous full-length nesprin-2G or for shorter SYNE2 isoforms. [Arsenovic et al., Figures 1–2 and the patient fibroblast comparison](https://pmc.ncbi.nlm.nih.gov/articles/PMC4805861/)
+Arsenovic et al. measured tension with a FRET biosensor for nesprin-2G.
+The abstract links that load to contractility [PMID:26745407 "the forces
+across nesprin-2G are dependent on actomyosin contractility and cell elongation"].
+The human comparison also used the reporter [PMID:26745407 "nesprin-2G tension
+is reduced in fibroblasts from Hutchinson-Gilford progeria syndrome patients"].
+These measurements characterize the reporter. The construct design, headless
+control and baseline cell line are the subjects of the full-text request.
 
-Luxton et al. tested the functional consequence of uncoupling the nucleus
-from retrograde actin flow. After nesprin-2G depletion in mouse NIH3T3 cells,
-dorsal actin cables still moved at control speed while the nucleus barely
-moved. A mini-nesprin with functional actin-binding domains restored nuclear
-positioning. Together the two studies support the existing anchor function
-(GO:0140444) and the mouse-to-human transfer of nuclear migration along
-microfilament (GO:0031022). Neither assay tests initiation of a sensory
-response by nesprin-2G. [Luxton et al., Figures 1–2](https://pmc.ncbi.nlm.nih.gov/articles/PMC3938394/)
+Luxton et al. tested the coupling in mouse NIH3T3 fibroblasts. Depleting
+nesprin-2G uncoupled rearward nuclear movement from moving dorsal actin cables
+[PMID:20724637 "nuclei in nesprin2G-depleted fibroblasts barely moved"]
+[PMID:20724637 "nesprin2G is not required for the organization or retrograde
+transport of dorsal cables"]. An actin-binding mini-nesprin restored positioning
+[PMID:20724637 "The centrosome and nuclear defects in nesprin2G-depleted
+cells were rescued by expression of GFP-mini-N2G"]. These Results support
+the mouse-to-human transfer of nuclear migration along microfilament (GO:0031022).
+Together the studies support force transmission through the cytoskeleton–nuclear
+membrane anchor (GO:0140444). The assays establish the anchor’s role in
+carrying force. Whether nesprin-2G initiates a sensory response is a separate
+question.
