@@ -63,3 +63,8 @@ nuclear strain measured from cross-sectional images [PMID:22728879]. This suppor
 through the nuclear-envelope anchor. Neither experiment measures tension on a particular splice
 isoform or establishes that nesprin-1 detects the applied force. The alignment response is a
 cell-specific consequence of the anchor activity and stays outside the core functions.
+
+The EMD review proposes the same cellular-response term from loading-induced emerin phosphorylation
+and nuclear stiffening [PMID:24609268]. The SUN1 mechanical-response projection instead rests on
+increased abundance in loaded rat tissue [PMID:24036726]. SYNE1 has its own human loss-of-function
+comparison under defined cyclic strain. The narrower claim is participation in endothelial alignment.
