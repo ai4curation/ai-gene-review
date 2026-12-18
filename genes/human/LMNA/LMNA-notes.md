@@ -63,6 +63,7 @@ Among the human GOA records for SYNE1, SYNE2, SUN1, SUN2, LMNB1, LMNB2 and
 LBR, none carries GO:0071260 (cellular response to mechanical stimulus).
 SUN1 has the broader GO:0009612 by electronic transfer from rat. Guilluy et
 al. measured lamin recruitment and stiffening in isolated nuclei. The intact-cell
-experiments measured emerin phosphorylation during adhesion and after loading
-integrins. We therefore record the measured nuclear mechanism in the module
-and retain the existing process annotations for both genes. [Guilluy et al., Figures 2–3 and Supplementary Figure 5](https://pubmed.ncbi.nlm.nih.gov/24609268/)
+experiments measured phosphorylation of emerin after loading integrins, supporting
+GO:0071260 for EMD. For LMNA, the experiments establish recruitment to the
+loaded LINC complex and the requirement for nuclear stiffening. We record
+that structural role in the module and retain the existing LMNA process annotations. [Guilluy et al., Figures 2–3 and Supplementary Figure 5](https://pubmed.ncbi.nlm.nih.gov/24609268/)

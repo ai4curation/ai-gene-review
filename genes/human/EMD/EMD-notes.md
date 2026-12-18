@@ -56,3 +56,16 @@ in the nesprin-pulling experiment but prevented further reinforcement. The
 atomic-force microscopy measurements of T24 and SHP77 cells in the NEMP study found a softer nuclear
 envelope after emerin knockdown. These experiments probe different loading
 geometries and cell types. [Guilluy et al., Figure 2c](https://pubmed.ncbi.nlm.nih.gov/24609268/) · [NEMP study, Figure 5](https://pubmed.ncbi.nlm.nih.gov/32923640/)
+
+Guilluy et al. also loaded integrins on intact cells with fibronectin-coated
+beads and measured increased emerin phosphorylation. This direct readout
+supports GO:0071260 (cellular response to mechanical stimulus, IDA). The
+Y74F/Y95F rescue experiment separately tested why the modification matters
+for nuclear stiffening. [Guilluy et al., Figure 3 and Supplementary Figure 5b](https://pubmed.ncbi.nlm.nih.gov/24609268/)
+
+Rat Rac1 provides a comparator for the IDA annotation. Stretch changed Rac
+activity, and a constitutively active mutant altered the response. Human
+PTPN11 illustrates a different experimental inference. SHP2 depletion
+diminished flow-induced Gab1 phosphorylation, supporting an upstream IMP
+annotation to the same process. The emerin IDA rests on the measurement of
+emerin phosphorylation itself. [Katsumi et al.](https://pubmed.ncbi.nlm.nih.gov/12105187/) · [Xu et al.](https://pubmed.ncbi.nlm.nih.gov/26706435/)
