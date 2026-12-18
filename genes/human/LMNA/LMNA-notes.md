@@ -48,3 +48,13 @@ Several annotations capture bona fide secondary lamina roles:
 I kept these DNA-break and nuclear-interior locations as non-core rather than
 making repair or hypoxia/senescence/migration readouts part of the core LMNA
 function.
+
+## Lamina reinforcement during repeated loading
+
+Guilluy et al. pulled on nesprin-1 with antibody-coated magnetic beads attached
+to isolated nuclei. Bead displacement decreased over successive equal force
+pulses. Nuclei depleted of lamin A/C deformed more on the first pull and failed
+to stiffen over subsequent pulls. Loading also increased recovery of lamin A/C
+with the LINC complex. The nonphosphorylatable emerin Y74F/Y95F mutant
+prevented that recruitment. Baseline rigidity and adaptation can therefore be
+read out separately in this assay. [Guilluy et al., Figures 1–3](https://pubmed.ncbi.nlm.nih.gov/24609268/) · [Nuclear stiffening module](../../../modules/emerin_lamin_nuclear_stiffening.yaml)
