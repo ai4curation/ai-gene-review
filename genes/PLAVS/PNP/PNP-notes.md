@@ -86,7 +86,7 @@ purine salvage terms are nucleotide-level rather than nucleoside-level.
 ## Purine salvage module and species-specific substrate evidence
 
 The [purine salvage and catabolism module](../../../modules/purine_salvage_and_catabolism.yaml)
-represents the Sal-1 enzyme's measured chemistry at the `pnp_step` node. Inosine
+contains the reaction measured for the Sal-1 enzyme at its `pnp_step` node. Inosine
 yields hypoxanthine and guanosine yields guanine. These free bases feed the
 module's `hprt1_step`. The crystallographic and kinetic study compared the
 vivax and falciparum enzymes and found a modest preference for guanosine over
