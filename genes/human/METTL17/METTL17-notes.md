@@ -1,0 +1,15 @@
+# Human METTL17
+
+## Small-subunit assembly and ligand binding
+
+Human METTL17 occupies the interface between the head and body of the assembling mitochondrial small ribosomal subunit. PDB 8CSP resolves METTL17 (Q9H7H0) as author chain 7. Both the SF4 cluster and SAM are assigned to that chain. The four metal links in the deposited structure connect sulfur atoms of C333, C339, C347 and C404 to four separate iron atoms. Spectroscopy on purified human protein independently supports this cluster. In the yeast structures Rsm22 and the initiation factor mtIF3 occupy mutually incompatible states, explaining how loss of an assembly factor impairs translation. [Human assembly series](https://pubmed.ncbi.nlm.nih.gov/36482135/) · [8CSP coordinates](https://www.rcsb.org/structure/8CSP) · [Spectroscopy and initiation-factor comparison](https://pubmed.ncbi.nlm.nih.gov/38199006/)
+
+The mouse Mettl17 study links SAM binding to assembly and documents loss of two nearby 12S RNA modifications after knockout. A second group examined the METTL17 contact region in mouse NIH-3T3 fibroblasts. The tested fragments from helices 31–34 had matching masses in wild-type and knockout cells. Neither assay establishes direct methyl transfer to a human substrate. The human NOT IDA points to the mouse experiment. A different substrate matters here because purified monomeric yeast Rsm22 showed activity on mitochondrial tRNAs in vitro. [Mouse knockout](https://pubmed.ncbi.nlm.nih.gov/31487196/) · [Mouse fragment assay](https://pubmed.ncbi.nlm.nih.gov/38234605/) · [Yeast tRNA assay](https://pubmed.ncbi.nlm.nih.gov/34076597/)
+
+## Locations and interaction records
+
+The MitoCoP supplement lists Q9H7H0 in Table S1B, row 511, category Unknown. The validated flag is empty. Independent structural evidence places the human assembly factor on a mitochondrial particle. HPA reports nucleoplasmic immunofluorescence with enhanced reliability, using HPA002955 and HPA059802. A nucleoplasmic function is open. The two matrix ISS annotations have the same mouse source and different dates. Both are retained. Thirty IntAct records were matched to their individual PMID, partner and isoform for the generic protein-binding rows. [MitoCoP](https://pubmed.ncbi.nlm.nih.gov/34800366/) · [HPA](https://www.proteinatlas.org/ENSG00000165792-METTL17/subcellular) · [IntAct](https://www.ebi.ac.uk/intact/search?query=Q9H7H0)
+
+## Family assignment
+
+UniProt and InterPro list human METTL17 in PTHR13184:SF5. PANTHER 19 sequence classifications place both human and mouse METTL17 in PTHR21320:SF3. Budding yeast Rsm22 and bovine METTL17 are in the pinned PTHR13184 tree. The gene review has no IBA rows. The family node assessments therefore use the actual yeast and kinetoplastid seed proteins. The automated research provider was unavailable. The primary papers and deposited structures above supplied the evidence. [InterPro family](https://www.ebi.ac.uk/interpro/entry/panther/PTHR13184/) · [PANTHER 19 classifications](https://data.pantherdb.org/ftp/sequence_classifications/19.0/PANTHER_Sequence_Classification_files/)
