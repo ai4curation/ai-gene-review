@@ -23,12 +23,6 @@ Fields are stId, displayName and compartment[0].displayName. Both the catalyst a
 
 R-HSA-1237119 | Acireductone is oxidized to MOB | cytosol
 
-## Primary localization observation
-
-PMID:11602742, Results, immunofluorescence. The following sentence is transcribed from the article and concerns only the subcellular distribution of the assayed protein. [Original article](https://pmc.ncbi.nlm.nih.gov/articles/PMC114682/)
-
-It was found that this protein is distributed evenly in both cytoplasm and nucleus in the majority of cells.
-
 ## GO process definitions
 
 [GO:0033353](https://www.ebi.ac.uk/QuickGO/term/GO:0033353)
