@@ -8,6 +8,13 @@ DPCD also binds a human RUVBL1/2 ring occupied by DNAAF19. Cryo-EM places the DP
 
 The human sperm proteome study used isolated nuclei and assessed their purity by light and electron microscopy. UniProt assigns DPCD to the resulting catalogue. The abstract does not enumerate the peptide identifications, and a full-text request records the outstanding accession check. [Sperm nuclear proteomics](https://pubmed.ncbi.nlm.nih.gov/21630459/)
 
+## RUVBL2 affinity-purification records
+
+- BioPlex interaction EBI-21705627 records DPCD and RUVBL2 in an anti-tag coimmunoprecipitation. [IntAct interaction](https://www.ebi.ac.uk/intact/interaction/EBI-21705627)
+- BioPlex interactions EBI-54636827 and EBI-54899228 each record the DPCD–RUVBL2 pair by anti-tag coimmunoprecipitation. [IntAct interaction](https://www.ebi.ac.uk/intact/interaction/EBI-54636827)
+- OpenCell affinity-capture record 3368755 identifies RUVBL2 as bait and DPCD as prey. [BioGRID OpenCell record](https://thebiogrid.org/interaction/3368755/ruvbl2-dpcd.html)
+- Edge 624926 in the U2OS AP-MS network links RUVBL2 (node 555676) to DPCD (node 599800). [Authors’ U2OS network](https://www.ndexbio.org/viewer/networks/95bc75d5-d1d1-11ee-8a40-005056ae23aa)
+
 ## PANTHER release 19.0
 
 The 37 reference tree leaves from 35 species are all in SF1. Human residues 133–140 map to alignment columns 132–139 (one-based). The exact NKKYYKKF linker occurs in 20 of 37 sequences, including human, mouse and zebrafish. All 37 retain Lys135 and Tyr136 at the homologous columns. The BATDJ sequence has NKKYFARI at those columns. Pairwise conservation establishes a plausible RUVBL-contact surface, while experiments in individual lineages are needed to determine the client and the cellular location. [Structure and comparative analysis](https://pubmed.ncbi.nlm.nih.gov/42837447/)
