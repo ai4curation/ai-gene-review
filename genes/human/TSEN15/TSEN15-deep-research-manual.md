@@ -1,0 +1,15 @@
+# TSEN15 and pre-tRNA intron excision
+
+The primary literature was checked on 2026-12-18 using TSEN15, HsSen15 and human tRNA splicing endonuclease. Human complex purification, cleavage assays, and structures address different parts of the mechanism.
+
+## Assembly and catalysis
+
+Human complex purification recovered Sen15 with Sen2, Sen34 and Sen54. Reconstitution showed that the assembled tetramer excises a pre-tRNA intron. TSEN15 pairs with TSEN34 and contacts TSEN2 across the two halves of the tetramer. TSEN34 supplies the active site for the 3′ cleavage and TSEN2 supplies the 5′ active site. The TSEN15 interfaces support structural molecule activity. An independent catalytic activity or direct tRNA-binding site on TSEN15 has not been established. The disordered RNA near the 5′ splice site limits what can be inferred from the available structures. [Complex purification](https://pubmed.ncbi.nlm.nih.gov/15109492/) · [Reconstitution](https://pubmed.ncbi.nlm.nih.gov/32476018/) · [RNA-bound structure](https://pmc.ncbi.nlm.nih.gov/articles/PMC10627149/) · [Pre- and post-catalytic states](https://pubmed.ncbi.nlm.nih.gov/37028420/)
+
+Affinity purification through TSEN15 variants recovered altered subunit ratios and less cleavage activity. Purified recombinant mutant tetramers can still cleave substrate, whereas endogenous complexes from patient-derived fibroblasts show assembly defects. These results distinguish the number of assembled complexes from the chemistry performed by an assembled enzyme. [TSEN15 variant study](https://pubmed.ncbi.nlm.nih.gov/27392077/) · [Assembly study](https://pubmed.ncbi.nlm.nih.gov/34584079/)
+
+The Human Protein Atlas detects human TSEN15 in both nucleoli and nucleoplasm. Reactome places its modeled cleavage event in nucleoplasm. Protein staining does not establish where catalysis takes place. Whether processing occurs outside the nucleus also remains under investigation. [Atlas](https://www.proteinatlas.org/ENSG00000198860-TSEN15/subcellular) · [Human pre-tRNA processing preprint](https://doi.org/10.1101/2022.04.28.489951)
+
+## Scope of PTHR28582
+
+The PANTHER 19.0 tree contains 30 leaves in 28 species, all in SF1. The root PTN002005593 splits 28 opisthokont leaves from two Dictyostelium leaves. None of the 59 tree nodes matches a PAINT gain or loss in the 2026-08-28 IBD.gaf release. The tree includes the rust fungus Puccinia graminis but does not include the experimentally studied budding yeast Sen15. Budding yeast is a functional comparator, outside the PAINT tree for this family. The family-owned UniProt table preserves the complete InterPro lists for human, mouse, the rust fungus and both Dictyostelium proteins. All five carry the Sen15-specific IPR018593 signature alongside the two more general fold assignments. [Budding yeast tetramer](https://pubmed.ncbi.nlm.nih.gov/9200603/) · [UniProt family records](https://rest.uniprot.org/uniprotkb/search?query=%28accession%3AQ8WW01+OR+accession%3AE3K2Q5+OR+accession%3AQ55DG3+OR+accession%3AF0ZSI0+OR+accession%3AQ8R3W5%29&format=tsv&fields=accession%2Cid%2Cversion%2Cxref_interpro)
