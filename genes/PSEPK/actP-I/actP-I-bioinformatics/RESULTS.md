@@ -15,3 +15,17 @@ The measurements are pooled transposon fitness scores from the aerobic potassium
 Run `python acetate_fitness.py` in this directory to reproduce the table from the pinned release. For a local copy of the same release, pass `--data-dir` with the directory containing `updated_sample_table.csv` and `rb_tn_Seq_332.csv`. The script joins samples by experiment name and genes by locus tag. [Source data at the pinned revision](https://github.com/fModules/putida-code/tree/f68ee007573255e9ef2fc63385037a79620d983d/data/raw_data)
 
 An independent KT2440 deletion series provides another comparison. At 5 g/L acetate, the single, double and triple ActP deletion strains grew similarly to wild type. The triple mutant also grew across the range examined for wild type. These individual-strain growth curves constrain how essential the carriers are under the tested conditions. They leave open transport activity at lower concentrations and the origin of the PP_1743 competitive fitness effect. [Doctoral thesis, Figure 33](https://publications.rwth-aachen.de/record/1035095/files/1035095.pdf#page=139)
+
+## PANTHER grafts
+
+Both KT2440 grafts descend from the acetate IBD node PTN000213736. In PANTHER 19.0 the path from that node is PTN000213736 → PTN000213744 → PTN000213750 (ActP-II and ActP-III) → PTN002457446 (ActP-I). The generic transport IBDs are at the root, PTN005155964. The paths identify the source of each transfer. Substrate discrimination requires evidence on the individual receiver.
+
+To reproduce from the repository root with the PANTHER 19.0 release database installed, run the following. The GOA files name the grafts in the acetate IEA rows. The standard gene phylogeny extractor only emits files for IBA rows. [Family PAINT assertions](../../../../interpro/panther/PTHR48086/PTHR48086-paint.tsv)
+
+```python
+from ai_gene_review.etl.panther_release import PantherRelease
+
+tree = PantherRelease().tree("PTHR48086")
+for graft in ("PTN000213750", "PTN002457446"):
+    print([tree.ptn_of[node] for node in tree.lineage(tree.an_of[graft])])
+```
