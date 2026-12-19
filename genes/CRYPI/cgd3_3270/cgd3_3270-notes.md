@@ -1,10 +1,18 @@
 # cgd3_3270 (Q5CUD6), Iowa II AK6/Fap7
 
-Q5CUD6 belongs to PANTHER PTHR12595:SF0 and carries the AK6-specific InterPro signature IPR020618. It is distinct from the classical AK1-like adenylate kinases. The HAMAP record assigns both AMP phosphotransfer and ATP hydrolysis and flags an unspecified exception to feature propagation. This flag does not identify a missing catalytic activity. The two reactions are predictions for Iowa II. [UniProt Q5CUD6](https://www.uniprot.org/uniprotkb/Q5CUD6/entry)
+Q5CUD6 belongs to PANTHER PTHR12595:SF0 and carries the AK6-specific InterPro signature IPR020618. It is distinct from the classical AK1-like adenylate kinases. HAMAP predicts both AMP phosphotransfer and ATP hydrolysis for the Iowa II protein. [UniProt Q5CUD6](https://www.uniprot.org/uniprotkb/Q5CUD6/entry)
+
+## What the HAMAP caution covers
+
+MF_03173 uses human Q9Y3D8 as its feature template. I compared the rule’s two region features and seven ATP-binding features with the Iowa II record. Both the NMPbind and LID regions transferred. Six ATP-binding features transferred to Q5CUD6, at residues 17, 19, 20, 21, 22 and 119. Only the ATP-binding feature at human Lys148 was withheld. It aligns to Asn158 in Q5CUD6, which fails the rule’s lysine condition. The rule defines no individual AMP-binding site. The missing ATP contact limits the prediction of binding geometry and catalytic efficiency. The other transferred features, including the P-loop contacts, still support ATP binding. [HAMAP MF_03173 feature table](https://hamap.expasy.org/rule/MF_03173.txt) · [Human Q9Y3D8](https://www.uniprot.org/uniprotkb/Q9Y3D8/entry) · [Iowa II Q5CUD6](https://www.uniprot.org/uniprotkb/Q5CUD6/entry)
+
+Human His79 aligns to His89 in Q5CUD6. I checked the two canonical sequences with a global BLOSUM62 alignment (gap opening 10, extension 0.5). BLOSUM62 with gap costs 12 and 1, and BLOSUM50 with costs 10 and 1, gave the same assignments at His79 and Lys148. Conservation of the histidine makes the human kinetic result relevant by analogy. Native Iowa II binding geometry, substrate preference and turnover remain unknown. [Human kinetic study](https://pubmed.ncbi.nlm.nih.gov/22038794/)
+
+## Experimental evidence from orthologs
 
 Ren et al. found that human AK6 had enzymatic properties similar to AK5. Their microscopy showed that the protein was “localized predominantly to the nucleus of HeLa cells”. A separate human study distinguished the kinase and ATPase activities in kinetic assays. The Q5CUD6 reaction entry identifies AMP as the predicted phosphate acceptor for the secondary kinase activity. Its contribution to adenine nucleotide supply in the parasite remains unknown. [PMID:15630091](https://pubmed.ncbi.nlm.nih.gov/15630091/) · [PMID:22038794](https://pubmed.ncbi.nlm.nih.gov/22038794/)
 
-Human hCINAP is “required for human 18S rRNA processing and 40S subunit assembly”. Yeast Fap7 is “strictly required for cleavage of the 20S pre-rRNA at site D in the cytoplasm”. The proposed Iowa II role is an assembly ATPase. The cited studies do not establish an endonuclease activity or a compartment for the parasite protein. [PMID:27477389](https://pubmed.ncbi.nlm.nih.gov/27477389/) · [PMID:16287850](https://pubmed.ncbi.nlm.nih.gov/16287850/)
+Human hCINAP is “required for human 18S rRNA processing and 40S subunit assembly”. Yeast Fap7 is “strictly required for cleavage of the 20S pre-rRNA at site D in the cytoplasm”. In yeast the protein binds transiently to Rps14 (uS11). The HAMAP model predicts that ATP hydrolysis releases uS11 during small-subunit maturation in Iowa II. The cited studies do not establish an endonuclease activity or a compartment for the parasite protein. [PMID:27477389](https://pubmed.ncbi.nlm.nih.gov/27477389/) · [PMID:16287850](https://pubmed.ncbi.nlm.nih.gov/16287850/)
 
 ## Phylogenetic evidence and coverage
 
