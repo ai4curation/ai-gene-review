@@ -61,7 +61,7 @@ These name a specific protein and a specific activity. None of the human or
 | # | Conjecture | AIGR artifact |
 |---|---|---|
 | **32** (finding) | The natural substrate of *E. coli* Ebg may be galactosyl-hydroxylysine (Gal-Hyl) from collagen; YgjK strips the glucose periplasmically, YgjI imports Gal-Hyl, Ebg releases galactose | 4 gene reviews (`ebgA`, `ebgC`, `ygjK`, `ygjI`) + a module for collagen-glycan catabolism + a likely `proposed_new_terms` entry for the Gal-Hyl β-galactosidase activity |
-| **292** | Human ERFAD / **FOXRED2** (Q8IWF2), a flavoprotein known for ER-associated degradation, may selectively brominate tryptophan | Gene review + `proposed_new_terms` (FAD-dependent tryptophan brominase); a moonlighting-vs-core judgement under `projects/ENZYME_SPECIFICITY.md` |
+| **292** | Human ERFAD / **FOXRED2** (Q8IWF2), a flavoprotein known for ER-associated degradation, may selectively brominate tryptophan | **Done** — `genes/human/FOXRED2/`, merged 2026-12-19. No halogenase term and no `proposed_new_terms`: the activity is dark rather than merely unnamed, `GO:0004497` is over-annotated, and a motif scan finds no WxWxIP in FOXRED2 while recovering it in RebH and PrnA controls |
 | **281** | A common human frameshift allele reduces and shortens long-form **sarcalumenin** (`SRL`) | Gene review + `functional_isoforms`; the reference allele frameshifting the long form is also a candidate `gene_model_issues` entry |
 | **322** | **MITD1**, an ESCRT-III-binding cytokinesis protein, may promote motif-specific mRNA excision | Gene review; the catalog itself rests this on a single knockdown, so `UNDECIDED` plus `suggested_experiments` is the honest action |
 | **25** | The "noncoding" RNA **LINC03112** may encode a 42-residue peptide unchanged from fish to human, upstream of `DHRSX` | `projects/MICROPROTEINS.md` (currently SCOPING; this locus is not in its gene list) — needs the accession-folder convention |
@@ -219,17 +219,46 @@ programmed DNA elimination, helical periodicity and GC skew, mutation spectra
 (**152**), cell-line provenance (**290**) and physical measurement (**233**) make
 no claim about what a gene product does, and AIGR has no artifact for them.
 
+## Progress
+
+- **32, the *E. coli* `ebg` locus** — done. `ebgA`, `ebgC`, `ygjI` and `ygjK`
+  reviewed. The substance is the removal of `GO:0005990` lactose catabolic
+  process from `ebgA`: the wild-type enzyme is an ineffective lactase, and the
+  IBA carries a substrate-specific process term from a LUCA-level family root
+  seeded only by LacZ. The beta-galactosidase activity from that same node is
+  kept. Nothing rests on the conjecture; its galactosyl-hydroxylysine proposal is
+  recorded only as a knowledge gap and a suggested experiment. A `ygjK` PDB
+  assembly survey additionally questions ComplexPortal CPX-2947.
+- **292, `FOXRED2`** — done, and it was **already in hand**: a concurrent session
+  curated it and it merged before this triage was acted on. Tier 1 should have
+  been checked against the corpus before being written; see the caveat below.
+- **229 and 289, `BRCA1` and `LHB`** — audited, **no annotation change
+  warranted**, neither review edited. The decisive point is the PANTHER family's
+  *leaf set*, not node depth: `PTHR13763` has no pelobatoid leaf and `PTHR11515`
+  no myctophid, muraenolepidid, regalecid, bathysaurid or ipnopid leaf. A clade
+  that lost the gene contributes no leaf, so a lineage-specific loss cannot
+  produce a spurious IBA — and PAINT has no node for those clades on which to
+  record an IRD or IKR, so this is not even a PAINT change request, which is
+  sharper than the triage anticipated. The `LHB` claim is moreover **untestable
+  this way**: Myctophidae has 180,902 annotated genes but no `lhb`, `fshb`,
+  `tshb` or `lhcgr` symbol, while the conjecture reports *TSHB* reads present, so
+  the query measures annotation coverage rather than gene loss.
+
+**Caveat this page earned.** Tier 1 was assembled from the catalog without first
+checking which genes the corpus already holds. `FOXRED2` and `TXNDC16` were
+already reviewed, and `BRCA1` and `LHB` were correctly flagged only because the
+conjectures named them. Any future tier should be filtered against
+`genes/*/<SYMBOL>/` before it is written down.
+
 ## Plan
 
-1. Fetch and review the Tier 1 genes, starting with the *E. coli* `ebg` locus
-   (`ebgA`, `ebgC`, `ygjK`, `ygjI`) and human `FOXRED2`. One PR per gene slice.
-2. Check **229** (`BRCA1`) and **289** (`LHB`) against their existing reviews and
-   `LHB-phylo.yaml` — no fetch needed; record the result here before opening any
-   content PR.
-3. Decide whether Tier 3 warrants its own page under
+1. Review the remaining Tier 1 genes: `SRL`, `MITD1`, `LINC03112` and
+   `cXnorep39` — none is in the corpus. One PR per gene slice. (`SRL` and the
+   Tier 2 cnidarian iGluR family review, **271**, are in progress.)
+2. Decide whether Tier 3 warrants its own page under
    `projects/CLAUDE_CONJECTURES/` as a loss/taxon-constraint worklist feeding
    `ORTHOLOG_CONJECTURE` and `PAINT`.
-4. Build the Tier 4 risk register as a YAML sidecar listing recoded taxa against
+3. Build the Tier 4 risk register as a YAML sidecar listing recoded taxa against
    our reviews that draw support from them.
 
 ## Provenance
