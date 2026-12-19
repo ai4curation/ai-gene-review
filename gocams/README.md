@@ -37,35 +37,45 @@ This is the canonical fetched artifact and should **not** be hand-edited.
 ## Provenance
 
 - Production model list: `https://go-public.s3.amazonaws.com/files/gocam-models.json`
-  (GO's own definition of the production GO-CAM set; it decides membership)
+  (GO's published production GO-CAM set; new models enter the cache from here)
 - Per-model JSON: `https://live-go-cam.geneontology.io/product/json/low-level/<id>.json`
   (regenerated daily from Noctua; it decides content and live state)
 
 GO republishes the production list much less often than the per-model JSON
 (the list in use on 2026-12-19 was last modified 2026-05-28), so a model made
-production after the list was published is not picked up until GO
-republishes it. Content is never taken from the list: every refresh re-fetches
-each listed model live.
+production after the list was published is not picked up from it until GO
+republishes it; such a model can be added with `just fetch-gocam`. Once cached,
+a model is refreshed whether or not it is on the list.
 
 ## Refreshing
 
 ```bash
 just cache-gocams            # refresh everything, rebuild index.tsv, report stale reviews
-just fetch-gocam gomodel:568b0f9600000284   # one model (does not touch the manifest)
+just fetch-gocam gomodel:568b0f9600000284   # add one model (the next refresh records it)
 just gocam-index             # rebuild index.tsv only
 ```
 
-`just cache-gocams` is the one command for a refresh. It re-fetches every
-model in the production list, rewrites a `-src.yaml` only when its content
-changed, and writes `manifest.tsv`. It needs the network, so it is run by hand,
-never in CI.
+`just cache-gocams` is the one command for a refresh. It re-fetches every model
+in the production list and every model already cached, rewrites a `-src.yaml`
+only when its content changed, and writes `manifest.tsv`. It needs the network,
+so it is run by hand, never in CI.
 
-A cached model is **withdrawn** when it has left the production list, has been
-deleted upstream, or its live state is no longer `production`. A withdrawn model
-that curated content references (it has a `-review.yaml`, or a module or gene
-review names it in `gocam_associations`) keeps its last snapshot, marked
-`withdrawn` in `manifest.tsv` with the date and reason. Any other withdrawn
-model's `-src.yaml` is deleted. Review files are never deleted.
+A cached model is **withdrawn** only on a live signal: upstream returns 404 for
+it on two requests, or its live state is no longer `production`. Absence from
+the production list is not a withdrawal. Any other failure (a 403, a timeout,
+a server error) leaves that model exactly as cached, and the command exits
+non-zero after listing the failures.
+
+A withdrawn model keeps its last snapshot, marked `withdrawn` in `manifest.tsv`
+with the date and reason, when anything in the repository references it: a
+file in its `gocams/<id>/` folder besides the `-src.yaml` (a review, notes), or
+any mention of its id outside the cache data and generated output (`pages/`,
+`app/`, `reports/`): a module or gene-review `gocam_associations` pin, a quote of
+the snapshot, a notes file. Otherwise its `-src.yaml` is deleted and the
+manifest keeps a `removed` row with the digest of the last snapshot. If a run
+would remove more than 25 models (`--max-removals`), it stops before writing
+anything. Withdrawn models are left out of `index.tsv`. Review files are never
+deleted.
 
 ## Stale reviews
 

@@ -28,6 +28,7 @@ import yaml
 from ai_gene_review.etl.gocam import (
     DEFAULT_CACHE_DIR,
     content_sha256,
+    model_version,
     normalize_gocam_id,
     read_manifest,
     review_path,
@@ -92,31 +93,31 @@ def classify(
 
 
 def review_freshness(
-    path: Path, cache_dir: Path = DEFAULT_CACHE_DIR
+    path: Path,
+    cache_dir: Path = DEFAULT_CACHE_DIR,
+    manifest: Optional[dict[str, dict[str, str]]] = None,
 ) -> ReviewFreshness:
     """Compute the freshness of one review file.
 
-    The manifest row is authoritative when present; without one (a cache that
-    predates the manifest) the cached ``-src.yaml`` is hashed directly.
+    The cached ``-src.yaml`` is always hashed directly, so a model rewritten
+    outside a refresh (``fetch-gocam --force``, a hand edit) is still compared
+    with the version the review read. The manifest only supplies whether the
+    model is withdrawn and why. Pass ``manifest`` (from :func:`read_manifest`)
+    when checking many reviews, to read it once.
     """
     review = yaml.safe_load(Path(path).read_text()) or {}
     mid = normalize_gocam_id(review.get("model") or Path(path).parent.name)
     pin = review.get("reviewed_version")
-    row = read_manifest(cache_dir).get(mid)
+    rows = read_manifest(cache_dir) if manifest is None else manifest
+    row = rows.get(mid, {})
     src = src_path(mid, cache_dir)
-    if row is not None:
-        current_sha: Optional[str] = row["content_sha256"]
-        current_date = row["date_modified"]
-        withdrawn = row["cache_status"] == "withdrawn"
-        reason = row.get("withdrawn_reason", "")
-    elif src.exists():
-        current_sha = content_sha256(src)
-        current_date = str(
-            (yaml.safe_load(src.read_text()) or {}).get("date_modified") or ""
-        )
-        withdrawn, reason = False, ""
-    else:
-        current_sha, current_date, withdrawn, reason = None, "", True, "not cached"
+    current_sha = content_sha256(src) if src.exists() else None
+    current_date = ""
+    if src.exists():
+        cached = yaml.safe_load(src.read_text()) or {}
+        current_date = str(cached.get("date_modified") or "")
+    withdrawn = row.get("cache_status", "current") != "current"
+    reason = row.get("withdrawn_reason") or ("" if src.exists() else "not cached")
     freshness = classify(pin, current_sha, withdrawn)
     detail = {
         Freshness.CURRENT: "",
@@ -143,32 +144,32 @@ _PIN_BLOCK = re.compile(r"^reviewed_version:\n(?:[ ]+.*\n)*", re.MULTILINE)
 _MODEL_LINE = re.compile(r"^model:.*\n", re.MULTILINE)
 
 
-def pin_text(text: str, date_modified: str, sha: str) -> str:
+def pin_text(text: str, version: dict[str, str]) -> str:
     """Insert or replace the top-level ``reviewed_version`` block in review YAML.
 
     Text-level so the rest of a hand-written review keeps its formatting. A new
-    block goes directly after the top-level ``model:`` line.
+    block goes directly after the top-level ``model:`` line. ``version`` is a
+    :func:`~ai_gene_review.etl.gocam.model_version` dict.
 
     Examples:
-        >>> print(pin_text("model: gomodel:X\\ntitle: T\\n", "2026-06-08", "ab"), end="")
+        >>> v1 = {"date_modified": "2026-06-08", "content_sha256": "ab"}
+        >>> print(pin_text("model: gomodel:X\\ntitle: T\\n", v1), end="")
         model: gomodel:X
         reviewed_version:
           date_modified: '2026-06-08'
           content_sha256: ab
         title: T
-        >>> once = pin_text("model: gomodel:X\\ntitle: T\\n", "2026-06-08", "ab")
-        >>> print(pin_text(once, "2026-07-01", "cd"), end="")
+        >>> once = pin_text("model: gomodel:X\\ntitle: T\\n", v1)
+        >>> print(pin_text(once, {"content_sha256": "cd"}), end="")
         model: gomodel:X
         reviewed_version:
-          date_modified: '2026-07-01'
           content_sha256: cd
         title: T
     """
-    block = (
-        "reviewed_version:\n"
-        f"  date_modified: '{date_modified}'\n"
-        f"  content_sha256: {sha}\n"
-    )
+    block = "reviewed_version:\n"
+    if version.get("date_modified"):
+        block += f"  date_modified: '{version['date_modified']}'\n"
+    block += f"  content_sha256: {version['content_sha256']}\n"
     if _PIN_BLOCK.search(text):
         return _PIN_BLOCK.sub(lambda _: block, text, count=1)
     match = _MODEL_LINE.search(text)
@@ -192,8 +193,7 @@ def pin_review(
     review = yaml.safe_load(text) or {}
     if review.get("reviewed_version") and not repin:
         return False
-    cached = yaml.safe_load(src.read_text()) or {}
-    new = pin_text(text, str(cached.get("date_modified") or ""), content_sha256(src))
+    new = pin_text(text, model_version(src))
     if new == text:
         return False
     path.write_text(new)

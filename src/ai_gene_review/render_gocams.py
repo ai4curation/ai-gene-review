@@ -19,6 +19,7 @@ from typing import Any, Optional
 
 import yaml
 
+from ai_gene_review.etl.gocam import read_manifest
 from ai_gene_review.gocam_review_freshness import review_freshness
 from ai_gene_review.render_modules import (
     _environment,
@@ -154,8 +155,12 @@ def build_page_context(
     modules_dir: Path,
     module_index: dict[str, list[Path]],
     pages_modules_dir: Path,
+    manifest: Optional[dict[str, dict[str, str]]] = None,
 ) -> dict[str, Any]:
-    """Assemble the template context for one review page."""
+    """Assemble the template context for one review page.
+
+    ``manifest`` is the GO-CAM cache manifest, read once by the caller.
+    """
     review = yaml.safe_load(review_path.read_text(encoding="utf-8")) or {}
     model_id = local_model_id(str(review.get("model") or review_path.parent.name))
     labels = object_labels(review_path.parent / f"{model_id}-src.yaml")
@@ -202,7 +207,9 @@ def build_page_context(
         "counts": verdict_counts(review),
         "defects": source_defects(review),
         "modules": modules,
-        "freshness": review_freshness(review_path, review_path.parent.parent),
+        "freshness": review_freshness(
+            review_path, review_path.parent.parent, manifest=manifest
+        ),
         "review_href": relative_href(output_path, review_path),
         "index_href": relative_href(output_path, output_path.parent / "index.html"),
     }
@@ -239,6 +246,7 @@ def render_all_gocams(
     page_template = env.get_template("gocam_review.html.j2")
     index_template = env.get_template("gocam_index.html.j2")
     module_index = modules_by_model(modules_dir)
+    manifest = read_manifest(gocams_dir)
     index_path = output_dir / "index.html"
 
     output_dir.mkdir(parents=True, exist_ok=True)
@@ -257,6 +265,7 @@ def render_all_gocams(
             modules_dir,
             module_index,
             pages_modules_dir,
+            manifest,
         )
         output_path.write_text(
             clean_rendered_html(page_template.render(**context)), encoding="utf-8"

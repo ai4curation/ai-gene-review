@@ -6,6 +6,7 @@ low-level Minerva JSON fixture, edited the way upstream edits a model.
 
 import copy
 import json
+import subprocess
 from pathlib import Path
 
 import pytest
@@ -14,7 +15,10 @@ from typer.testing import CliRunner
 
 from ai_gene_review.cli import app
 from ai_gene_review.etl.gocam import (
+    FetchFailure,
+    TooManyRemovalsError,
     apply_refresh,
+    build_gene_index,
     content_sha256,
     read_manifest,
     referenced_model_ids,
@@ -95,7 +99,6 @@ def test_upstream_edit_makes_review_outdated(raw, reviewed_cache):
     [
         ("deleted", "deleted upstream"),
         ("development", "live state is development"),
-        ("dropped", "not in production index"),
     ],
 )
 def test_withdrawn_reviewed_model_keeps_snapshot(
@@ -104,7 +107,6 @@ def test_withdrawn_reviewed_model_keeps_snapshot(
     fetched = {
         "deleted": {MID: None},
         "development": {MID: _with_annotation(raw, "state", "development")},
-        "dropped": {},
     }[fetched_for]
     review_before = review_path(MID, reviewed_cache).read_text()
     summary = apply_refresh(
@@ -118,6 +120,8 @@ def test_withdrawn_reviewed_model_keeps_snapshot(
     assert row["withdrawn_since"] == "2026-02-02"
     path = review_path(MID, reviewed_cache)
     assert review_freshness(path, reviewed_cache).freshness == Freshness.WITHDRAWN
+    # A withdrawn model's snapshot is not listed as a production activity.
+    assert MID not in build_gene_index(cache_dir=reviewed_cache).read_text()
     # A later refresh keeps the original withdrawal date.
     apply_refresh(
         fetched, cache_dir=reviewed_cache, referenced={MID}, today="2026-03-03"
@@ -125,28 +129,91 @@ def test_withdrawn_reviewed_model_keeps_snapshot(
     assert read_manifest(reviewed_cache)[MID]["withdrawn_since"] == "2026-02-02"
 
 
-def test_withdrawn_unreferenced_model_is_removed(raw, tmp_path):
+def test_absence_from_production_list_is_not_a_withdrawal(raw, tmp_path):
+    """The production list is republished rarely; a cached model it lacks stays."""
     apply_refresh({MID: raw}, cache_dir=tmp_path)
-    summary = apply_refresh({}, cache_dir=tmp_path, referenced=set())
+    before = read_manifest(tmp_path)[MID]
+    summary = apply_refresh({}, cache_dir=tmp_path)
+    assert not summary.withdrawn_removed and not summary.withdrawn_kept
+    assert src_path(MID, tmp_path).exists()
+    assert read_manifest(tmp_path)[MID] == before
+
+
+def test_failed_fetch_leaves_cache_untouched(raw, reviewed_cache):
+    before = src_path(MID, reviewed_cache).read_bytes()
+    row = read_manifest(reviewed_cache)[MID]
+    summary = apply_refresh(
+        {MID: FetchFailure("HTTPError: 403")}, cache_dir=reviewed_cache
+    )
+    assert summary.failed == [(MID, "HTTPError: 403")]
+    assert src_path(MID, reviewed_cache).read_bytes() == before
+    assert read_manifest(reviewed_cache)[MID] == row
+
+
+def test_withdrawn_unreferenced_model_is_removed_with_a_trail(raw, tmp_path):
+    apply_refresh({MID: raw}, cache_dir=tmp_path)
+    digest = read_manifest(tmp_path)[MID]["content_sha256"]
+    summary = apply_refresh(
+        {MID: None}, cache_dir=tmp_path, referenced=set(), today="2026-04-04"
+    )
     assert summary.withdrawn_removed == [MID]
     assert not src_path(MID, tmp_path).parent.exists()
-    assert MID not in read_manifest(tmp_path)
+    row = read_manifest(tmp_path)[MID]
+    assert (row["cache_status"], row["content_sha256"]) == ("removed", digest)
+    assert row["withdrawn_since"] == "2026-04-04"
+    # Still deleted on the next refresh: the removal row is kept as it was.
+    apply_refresh({MID: None}, cache_dir=tmp_path, today="2026-05-05")
+    assert read_manifest(tmp_path)[MID] == row
+
+
+def test_too_many_removals_writes_nothing(raw, tmp_path):
+    apply_refresh({MID: raw}, cache_dir=tmp_path)
+    manifest_before = (tmp_path / "manifest.tsv").read_text()
+    with pytest.raises(TooManyRemovalsError):
+        apply_refresh({MID: None}, cache_dir=tmp_path, max_removals=0)
+    assert src_path(MID, tmp_path).exists()
+    assert (tmp_path / "manifest.tsv").read_text() == manifest_before
 
 
 def test_referenced_model_ids(tmp_path):
-    (tmp_path / "gocams" / "R1").mkdir(parents=True)
-    (tmp_path / "gocams" / "R1" / "R1-review.yaml").write_text("model: gomodel:R1\n")
+    """Any mention outside the cache data counts, as does a non-src file in the folder."""
+    subprocess.run(["git", "init", "-q"], cwd=tmp_path, check=True)
+    cache = tmp_path / "gocams"
+    for mid in ("R1", "N1", "M1", "P1", "X1", "U1"):
+        (cache / mid).mkdir(parents=True)
+        (cache / mid / f"{mid}-src.yaml").write_text(f"id: gomodel:{mid}\n")
+    (cache / "R1" / "R1-review.yaml").write_text("model: gomodel:R1\n")
+    (cache / "N1" / "N1-notes.md").write_text("notes\n")
     (tmp_path / "modules").mkdir()
     (tmp_path / "modules" / "m.yaml").write_text(
-        "nodes:\n- id: n\n  gocam_associations:\n  - model: gomodel:M1\n"
+        "gocam_associations:\n- model: gomodel:M1\n"
     )
-    gene = tmp_path / "genes" / "human" / "G"
-    gene.mkdir(parents=True)
-    (gene / "G-ai-review.yaml").write_text(
-        "existing_annotations:\n- review:\n    decomposed_into:\n"
-        "      gocam_associations:\n      - model: G1\n"
+    (tmp_path / "genes").mkdir()
+    (tmp_path / "genes" / "G-notes.md").write_text("see GO-CAM P1 for the cascade\n")
+    (tmp_path / "pages").mkdir()
+    (tmp_path / "pages" / "x.html").write_text("U1")  # generated output: ignored
+    (cache / "index.tsv").write_text("X1\n")  # cache data: ignored
+    found = referenced_model_ids(
+        ["R1", "N1", "M1", "P1", "X1", "U1"], root=tmp_path, cache_dir=cache
     )
-    assert referenced_model_ids(tmp_path, tmp_path / "gocams") == {"R1", "M1", "G1"}
+    assert found == {"R1", "N1", "M1", "P1"}
+
+
+def test_hand_rewritten_model_is_outdated_even_if_manifest_is_stale(reviewed_cache):
+    """Freshness hashes the file on disk, not the manifest's recorded digest."""
+    src = src_path(MID, reviewed_cache)
+    src.write_text(src.read_text().replace("Antibacterial", "Antiviral", 1))
+    path = review_path(MID, reviewed_cache)
+    assert review_freshness(path, reviewed_cache).freshness == Freshness.OUTDATED
+
+
+def test_pin_omits_missing_date(raw, tmp_path):
+    undated = copy.deepcopy(raw)
+    undated["annotations"] = [a for a in undated["annotations"] if a["key"] != "date"]
+    apply_refresh({MID: undated}, cache_dir=tmp_path)
+    seed_gocam_review(MID, cache_dir=tmp_path)
+    review = yaml.safe_load(review_path(MID, tmp_path).read_text())
+    assert set(review["reviewed_version"]) == {"content_sha256"}
 
 
 def test_unpinned_review(reviewed_cache):

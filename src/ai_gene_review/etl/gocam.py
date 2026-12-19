@@ -18,13 +18,14 @@ from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from datetime import date
 from pathlib import Path
-from typing import Any, Callable, Iterator, Optional
+from typing import Any, Callable, Iterable, Iterator, Optional, Union
 
 import csv
 import hashlib
 import json
-import re
 import requests
+import subprocess
+import threading
 import yaml
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
@@ -387,10 +388,7 @@ def seed_gocam_review(
     src = src_path(mid, cache_dir)
     stub = {
         "model": stub.pop("model"),
-        "reviewed_version": {
-            "date_modified": str(model.date_modified or ""),
-            "content_sha256": content_sha256(src),
-        },
+        "reviewed_version": model_version(src),
         **stub,
     }
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -404,8 +402,8 @@ def build_gene_index(
 ) -> Path:
     """Build a TSV mapping gene products to GO-CAM activities across the cache.
 
-    Scans every ``<model>/<model>-src.yaml`` under ``cache_dir`` and writes one
-    row per activity (annoton) to ``cache_dir/index.tsv`` (or ``output``). This
+    Scans every ``<model>/<model>-src.yaml`` under ``cache_dir``, except models
+    the manifest marks withdrawn, and writes one row per activity (annoton) to ``cache_dir/index.tsv`` (or ``output``). This
     is the join key used to relate GO-CAM annotons to gene reviews and modules.
 
     Returns:
@@ -414,7 +412,11 @@ def build_gene_index(
     cache_dir = Path(cache_dir)
     out = Path(output) if output is not None else cache_dir / "index.tsv"
     rows: list[GoCamActivityRow] = []
+    manifest = read_manifest(cache_dir)
     for src in sorted(cache_dir.glob("*/*-src.yaml")):
+        status = manifest.get(src.parent.name, {}).get("cache_status", "current")
+        if status != "current":
+            continue  # a withdrawn model's kept snapshot is not production
         model = Model(**yaml.safe_load(src.read_text()))
         rows.extend(iter_activity_rows(model))
     # Deterministic global ordering so regenerating the index produces a stable
@@ -468,16 +470,30 @@ def content_sha256(path: Path) -> str:
     return content_digest(yaml.safe_load(Path(path).read_text()))
 
 
+def model_version(src: Path) -> dict[str, str]:
+    """The ``reviewed_version`` pin for a cached ``-src.yaml``.
+
+    ``date_modified`` is omitted when the model has none, so the pin stays
+    schema-valid.
+    """
+    cached = yaml.safe_load(Path(src).read_text()) or {}
+    version = {"content_sha256": content_sha256(src)}
+    if cached.get("date_modified"):
+        version = {"date_modified": str(cached["date_modified"]), **version}
+    return version
+
+
 def retrying_session(total: int = 5) -> requests.Session:
     """A requests session that retries transient HTTP failures with backoff.
 
-    404 is not retried: it is how a deleted model is detected.
+    404 is not retried here: :func:`_fetch_live` confirms it with a second
+    request. 403 is retried, since S3 also returns it for throttling.
     """
     session = requests.Session()
     retry = Retry(
         total=total,
         backoff_factor=1.0,
-        status_forcelist=(429, 500, 502, 503, 504),
+        status_forcelist=(403, 429, 500, 502, 503, 504),
         allowed_methods=("GET",),
     )
     adapter = HTTPAdapter(max_retries=retry, pool_maxsize=16)
@@ -508,55 +524,84 @@ def write_manifest(
     return path
 
 
-_GOCAM_ASSOC_MODEL = re.compile(r"gocam_associations")
-
-
-def _association_models(node: object) -> Iterator[str]:
-    """Yield model ids from every ``gocam_associations`` list in a YAML tree.
-
-    Examples:
-        >>> list(_association_models({"a": [{"gocam_associations": [{"model": "gomodel:X"}]}]}))
-        ['X']
-    """
-    if isinstance(node, dict):
-        for key, value in node.items():
-            if key == "gocam_associations" and isinstance(value, list):
-                for assoc in value:
-                    if isinstance(assoc, dict) and assoc.get("model"):
-                        yield normalize_gocam_id(assoc["model"])
-            else:
-                yield from _association_models(value)
-    elif isinstance(node, list):
-        for item in node:
-            yield from _association_models(item)
+#: Paths whose mention of a model id does not make it referenced: the cache's
+#: own generated files and rendered or derived site output.
+REFERENCE_SCAN_EXCLUDES = (
+    ":(exclude)gocams/*/*-src.yaml",
+    ":(exclude)gocams/index.tsv",
+    ":(exclude)gocams/manifest.tsv",
+    ":(exclude)pages",
+    ":(exclude)app",
+    ":(exclude)reports",
+)
 
 
 def referenced_model_ids(
-    root: Path = Path("."), cache_dir: Path = DEFAULT_CACHE_DIR
+    candidates: Iterable[str],
+    root: Path = Path("."),
+    cache_dir: Path = DEFAULT_CACHE_DIR,
 ) -> set[str]:
-    """Model ids that curated content depends on.
+    """Which of ``candidates`` something in the repository depends on.
 
-    A model is referenced when it has a ``-review.yaml``, or when a module or a
-    gene review names it in ``gocam_associations``. The snapshot of a withdrawn
-    model that is referenced is kept, so the content citing it stays
-    interpretable.
+    A model counts as referenced when its cache folder holds anything besides
+    the ``-src.yaml`` (a review, reviewer notes), or when any tracked or
+    untracked file outside the cache data and generated site output mentions
+    its id: a module or gene-review ``gocam_associations`` pin, a family review
+    quoting the snapshot, a notes file or a review summary citing it. The
+    snapshot of a referenced withdrawn model is kept so whatever cites it stays
+    interpretable. Erring towards "referenced" only ever keeps a file.
     """
-    root = Path(root)
-    ids = {p.parent.name for p in Path(cache_dir).glob("*/*-review.yaml")}
-    candidates = list((root / "modules").rglob("*.yaml")) + list(
-        (root / "genes").glob("*/*/*-ai-review.yaml")
+    ids = sorted({normalize_gocam_id(c) for c in candidates})
+    if not ids:
+        return set()
+    found = {
+        mid
+        for mid in ids
+        if any(p.name != f"{mid}-src.yaml" for p in model_dir(mid, cache_dir).glob("*"))
+    }
+    patterns = [arg for mid in ids for arg in ("-e", mid)]
+    result = subprocess.run(
+        [
+            "git",
+            "grep",
+            "--untracked",
+            "-h",
+            "-o",
+            "-F",
+            *patterns,
+            "--",
+            ".",
+            *REFERENCE_SCAN_EXCLUDES,
+        ],
+        cwd=root,
+        capture_output=True,
+        text=True,
     )
-    for path in candidates:
-        text = path.read_text()
-        if not _GOCAM_ASSOC_MODEL.search(text):
-            continue
-        ids.update(_association_models(yaml.safe_load(text)))
-    return ids
+    if result.returncode not in (0, 1):  # 1 means no match
+        raise RuntimeError(f"git grep failed: {result.stderr.strip()}")
+    found.update(line.strip() for line in result.stdout.splitlines())
+    return found & set(ids)
+
+
+@dataclass(frozen=True)
+class FetchFailure:
+    """A fetch that failed for a reason other than "deleted upstream".
+
+    A failed model's cache entry is left exactly as it was: an unknown is never
+    read as a withdrawal.
+    """
+
+    error: str
+
+
+#: Live JSON for a model, ``None`` when upstream confirms it deleted (404 on
+#: two requests), or a :class:`FetchFailure`.
+FetchResult = Union[dict, None, FetchFailure]
 
 
 @dataclass
 class RefreshSummary:
-    """What :func:`refresh_gocam_cache` changed."""
+    """What :func:`apply_refresh` changed."""
 
     snapshot_date: str
     production: int = 0
@@ -565,36 +610,62 @@ class RefreshSummary:
     unchanged: int = 0
     withdrawn_kept: list[str] = field(default_factory=list)
     withdrawn_removed: list[str] = field(default_factory=list)
+    failed: list[tuple[str, str]] = field(default_factory=list)
 
 
-def _fetch_live(mid: str, session: requests.Session) -> tuple[str, Optional[dict]]:
-    """Fetch one model's low-level JSON; ``None`` when upstream has deleted it."""
-    url = LOW_LEVEL_URL_TEMPLATE.format(model_id=mid)
-    response = session.get(url, timeout=60)
-    if response.status_code in (403, 404):  # S3 answers 403 for a missing key
-        return mid, None
-    response.raise_for_status()
-    return mid, response.json()
+class TooManyRemovalsError(RuntimeError):
+    """Raised, before anything is written, when a refresh would remove more
+    snapshots than allowed; a burst of withdrawals is more likely an upstream
+    outage than real retirements."""
+
+
+def _withdrawal(raw: FetchResult) -> Optional[tuple[str, str]]:
+    """``(reason, upstream_state)`` if the fetch shows the model withdrawn.
+
+    Examples:
+        >>> _withdrawal(None)
+        ('deleted upstream', '')
+        >>> _withdrawal({"annotations": [{"key": "state", "value": "development"}]})
+        ('live state is development', 'development')
+        >>> _withdrawal({"annotations": [{"key": "state", "value": "production"}]}) is None
+        True
+        >>> _withdrawal(FetchFailure("timeout")) is None
+        True
+    """
+    if raw is None:
+        return ("deleted upstream", "")
+    if isinstance(raw, FetchFailure):
+        return None
+    states = [a["value"] for a in raw.get("annotations", []) if a.get("key") == "state"]
+    state = states[0] if states else ""
+    if state != "production":
+        return (f"live state is {state or 'unset'}", state)
+    return None
 
 
 def apply_refresh(
-    fetched: dict[str, Optional[dict]],
+    fetched: dict[str, FetchResult],
     cache_dir: Path = DEFAULT_CACHE_DIR,
     referenced: Optional[set[str]] = None,
     today: Optional[str] = None,
+    max_removals: int = 25,
 ) -> RefreshSummary:
     """Reconcile the cache with freshly fetched models (no network).
 
-    ``fetched`` maps every model id in the production index to its live
-    low-level Minerva JSON, or ``None`` when upstream has deleted it. Cached
-    models absent from ``fetched`` have left the index.
+    ``fetched`` maps model ids (the production list plus every cached model) to
+    a :data:`FetchResult`. A production model is added or, if its content
+    changed, rewritten. A model is *withdrawn* only on a live signal: upstream
+    confirms it deleted, or its live state is no longer ``production``.
+    Absence from GO's production list is not a withdrawal, since that list is
+    republished rarely and models are also cached from elsewhere.
 
-    A model is *withdrawn* when it has left the index, has been deleted
-    upstream, or its live state is no longer ``production``. A withdrawn model
-    in ``referenced`` keeps its last snapshot; any other withdrawn model's
-    ``-src.yaml`` is deleted. Review files are never touched. Writes
-    ``manifest.tsv``, recording per model the cache status, upstream state,
-    modified date and the SHA-256 of the cached ``-src.yaml``.
+    A withdrawn model in ``referenced`` keeps its last snapshot (manifest
+    status ``withdrawn``); any other withdrawn model's ``-src.yaml`` is deleted
+    (status ``removed``, keeping the digest of the last snapshot as a trail).
+    More than ``max_removals`` deletions raises :class:`TooManyRemovalsError`
+    before anything is written. A model whose fetch failed, or that is cached
+    but was not fetched, is left untouched with its previous manifest row.
+    Review files are never touched.
     """
     cache_dir = Path(cache_dir)
     snapshot = today or date.today().isoformat()
@@ -602,18 +673,31 @@ def apply_refresh(
     summary = RefreshSummary(snapshot_date=snapshot)
     previous = read_manifest(cache_dir)
     cached_ids = {p.parent.name for p in cache_dir.glob("*/*-src.yaml")}
-    manifest: dict[str, dict[str, str]] = {}
-    withdrawn: dict[str, tuple[str, str]] = {}  # id -> (reason, upstream_state)
 
-    for mid, raw in fetched.items():
-        if raw is None:
-            withdrawn[mid] = ("deleted upstream", "")
+    withdrawn = {
+        mid: w for mid, raw in fetched.items() if (w := _withdrawal(raw)) is not None
+    }
+    to_remove = sorted(
+        mid for mid in withdrawn if mid in cached_ids and mid not in referenced
+    )
+    if len(to_remove) > max_removals:
+        raise TooManyRemovalsError(
+            f"refresh would remove {len(to_remove)} cached models (limit "
+            f"{max_removals}); check upstream, or raise --max-removals if real: "
+            + ", ".join(to_remove[:20])
+        )
+
+    # Rows not re-established below (failed or unfetched models, earlier
+    # removals) carry over unchanged.
+    manifest: dict[str, dict[str, str]] = dict(previous)
+    for mid, raw in sorted(fetched.items()):
+        if isinstance(raw, FetchFailure):
+            summary.failed.append((mid, raw.error))
             continue
+        if mid in withdrawn:
+            continue
+        assert raw is not None
         model = minerva_json_to_model(raw)
-        state = model.model_dump(mode="json").get("status") or ""
-        if state != "production":
-            withdrawn[mid] = (f"live state is {state or 'unset'}", state)
-            continue
         out = src_path(mid, cache_dir)
         text = model_to_yaml(model)
         old_digest = content_sha256(out) if out.exists() else None
@@ -630,26 +714,17 @@ def apply_refresh(
         manifest[mid] = {
             "model_id": mid,
             "cache_status": "current",
-            "upstream_state": state,
+            "upstream_state": "production",
             "date_modified": str(model.date_modified or ""),
             "content_sha256": content_sha256(out),
         }
 
-    for mid in cached_ids - set(fetched):
-        withdrawn[mid] = ("not in production index", "")
-
     for mid, (reason, state) in sorted(withdrawn.items()):
         out = src_path(mid, cache_dir)
         if not out.exists():
-            continue  # never cached, nothing to keep
-        if mid not in referenced:
-            out.unlink()
-            if not any(out.parent.iterdir()):
-                out.parent.rmdir()
-            summary.withdrawn_removed.append(mid)
-            continue
+            continue  # never cached, or removed by an earlier refresh
         cached = yaml.safe_load(out.read_text()) or {}
-        manifest[mid] = {
+        row = {
             "model_id": mid,
             "cache_status": "withdrawn",
             "upstream_state": state,
@@ -658,7 +733,15 @@ def apply_refresh(
             "withdrawn_since": previous.get(mid, {}).get("withdrawn_since") or snapshot,
             "withdrawn_reason": reason,
         }
-        summary.withdrawn_kept.append(mid)
+        if mid in to_remove:
+            out.unlink()
+            if not any(out.parent.iterdir()):
+                out.parent.rmdir()
+            row["cache_status"] = "removed"
+            summary.withdrawn_removed.append(mid)
+        else:
+            summary.withdrawn_kept.append(mid)
+        manifest[mid] = row
 
     summary.added.sort()
     summary.changed.sort()
@@ -666,34 +749,65 @@ def apply_refresh(
     return summary
 
 
+_thread_state = threading.local()
+
+
+def _thread_session() -> requests.Session:
+    """One retrying session per worker thread (``Session`` is not thread-safe)."""
+    if not hasattr(_thread_state, "session"):
+        _thread_state.session = retrying_session()
+    return _thread_state.session
+
+
+def _fetch_live(mid: str) -> tuple[str, FetchResult]:
+    """Fetch one model's low-level JSON as a :data:`FetchResult`.
+
+    Deletion needs a 404 on two separate requests; any other failure, a 403
+    included, is a :class:`FetchFailure`, so it can never remove a snapshot.
+    """
+    url = LOW_LEVEL_URL_TEMPLATE.format(model_id=mid)
+    session = _thread_session()
+    try:  # external system: record the failure, never abort the whole refresh
+        response = session.get(url, timeout=60)
+        if response.status_code == 404:
+            response = session.get(url, timeout=60)
+            if response.status_code == 404:
+                return mid, None
+        response.raise_for_status()
+        return mid, response.json()
+    except requests.RequestException as exc:
+        return mid, FetchFailure(f"{type(exc).__name__}: {exc}")
+
+
 def refresh_gocam_cache(
     cache_dir: Path = DEFAULT_CACHE_DIR,
     root: Path = Path("."),
     workers: int = 8,
-    session: Optional[requests.Session] = None,
     today: Optional[str] = None,
+    max_removals: int = 25,
     progress: Optional[Callable[[int, int], None]] = None,
 ) -> RefreshSummary:
-    """Bring the cache in line with the current production GO-CAM set.
+    """Bring the cache in line with upstream GO-CAM.
 
-    Membership comes from GO's production index (:data:`PRODUCTION_INDEX_URL`);
-    content always comes from the live per-model JSON, so a model edited
-    upstream is re-cached even when its index entry is unchanged. See
-    :func:`apply_refresh` for how withdrawn models are handled.
+    Fetches every model in GO's production list (:data:`PRODUCTION_INDEX_URL`)
+    and every model already cached, from the live per-model JSON, so edited
+    models are updated and withdrawn ones detected. See :func:`apply_refresh`.
     """
-    sess = session or retrying_session()
-    index_ids = [m["id"] for m in list_production_models(session=sess)]
-    fetched: dict[str, Optional[dict]] = {}
+    cache_dir = Path(cache_dir)
+    index_ids = {m["id"] for m in list_production_models(session=retrying_session())}
+    cached_ids = {p.parent.name for p in cache_dir.glob("*/*-src.yaml")}
+    ids = sorted(index_ids | cached_ids)
+    fetched: dict[str, FetchResult] = {}
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        for done, (mid, raw) in enumerate(
-            pool.map(lambda m: _fetch_live(m, sess), index_ids), start=1
-        ):
+        for done, (mid, raw) in enumerate(pool.map(_fetch_live, ids), start=1):
             fetched[mid] = raw
             if progress is not None:
-                progress(done, len(index_ids))
+                progress(done, len(ids))
+    withdrawn = [mid for mid, raw in fetched.items() if _withdrawal(raw) is not None]
     return apply_refresh(
         fetched,
         cache_dir=cache_dir,
-        referenced=referenced_model_ids(root=root, cache_dir=cache_dir),
+        referenced=referenced_model_ids(withdrawn, root=root, cache_dir=cache_dir),
         today=today,
+        max_removals=max_removals,
     )

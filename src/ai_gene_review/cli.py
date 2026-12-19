@@ -4331,13 +4331,22 @@ def cache_gocams(
         bool,
         typer.Option("--no-index", help="Skip rebuilding gocams/index.tsv afterwards"),
     ] = False,
+    max_removals: Annotated[
+        int,
+        typer.Option(
+            "--max-removals",
+            help="Refuse to run (writing nothing) if more cached models would be removed",
+        ),
+    ] = 25,
 ):
     """Refresh the GO-CAM cache from upstream, then rebuild the gene index.
 
-    Membership comes from GO's production index; every model's content is
+    Every model in GO's production list and every model already cached is
     re-fetched from the live per-model JSON, so edited models are updated.
-    Models that left production are withdrawn: the snapshot is kept when a
-    review, module or gene review references the model, otherwise removed.
+    A model is withdrawn only when upstream confirms it deleted or its live
+    state is no longer production; the snapshot is kept when anything in the
+    repository references the model, otherwise removed. A model that cannot
+    be fetched is left as cached and the command exits non-zero.
     gocams/manifest.tsv records each model's version and status; GO-CAM
     reviews are compared against it by `gocam-review-status`.
 
@@ -4351,7 +4360,10 @@ def cache_gocams(
             typer.echo(f"  {done}/{total}")
 
     summary = refresh_gocam_cache(
-        cache_dir=cache_dir, workers=workers, progress=progress
+        cache_dir=cache_dir,
+        workers=workers,
+        max_removals=max_removals,
+        progress=progress,
     )
     typer.echo(
         f"✓ Snapshot {summary.snapshot_date}: {summary.production} production models"
@@ -4369,6 +4381,11 @@ def cache_gocams(
         index = build_gene_index(cache_dir=cache_dir)
         n_rows = len(index.read_text().strip().splitlines()) - 1
         typer.echo(f"✓ Wrote {index} ({n_rows} activity rows)")
+    if summary.failed:
+        typer.echo(f"✗ {len(summary.failed)} models could not be fetched (left as cached):")
+        for mid, err in summary.failed:
+            typer.echo(f"  ✗ {mid}: {err}")
+        raise typer.Exit(1)
 
 
 @app.command()
@@ -4397,7 +4414,7 @@ def gocam_review_status(
     """
     from collections import Counter
 
-    from ai_gene_review.etl.gocam import review_path
+    from ai_gene_review.etl.gocam import read_manifest, review_path
     from ai_gene_review.gocam_review_freshness import iter_reviews, review_freshness
 
     paths = (
@@ -4405,7 +4422,8 @@ def gocam_review_status(
         if reviews
         else list(iter_reviews(cache_dir))
     )
-    results = [review_freshness(p, cache_dir) for p in paths]
+    manifest = read_manifest(cache_dir)
+    results = [review_freshness(p, cache_dir, manifest=manifest) for p in paths]
     for r in results:
         if r.is_warning or all_rows:
             mark = "⚠" if r.is_warning else "✓"
