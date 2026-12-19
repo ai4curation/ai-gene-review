@@ -76,3 +76,10 @@ Core CC: GO:0005764 lysosome / GO:0043202 lysosomal lumen.
 - GO:0005515 protein binding (IPI, PMID:15962010, SUMF2) — MARK_AS_OVER_ANNOTATED
   (uninformative bare protein binding).
 </content>
+
+## 2026-12-13 family review of PTHR45953
+
+The lysosome and iduronate-2-sulfatase IBAs stay ACCEPT. Both are seeded by human IDS, and IDS remains inside the tighter nodes the family review asks PAINT to use: lysosome at Euteleostomi PTN002915145, and the activity at Bilateria PTN000038318. The current PAINT node PTN000819097 is above those ancestors. Cys84, Asp45, Asp46, Asp334 and His335 were checked on sequence version 1 in the family review.
+
+Bare GO:0005515 is now REMOVE. The SUMF2 association in PMID:15962010 is real; the generic binding term is not kept.
+
