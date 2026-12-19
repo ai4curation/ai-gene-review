@@ -71,9 +71,22 @@ release 20 while this repo is pinned to 19.0, so the tree was not used.
 root IBDs for GO:0004555 and GO:0005993 as SOUND with FAMILY_WIDE scope, and places ygjK's
 subfamily (PTHR23403:SF1) alongside TreA and human TREH. That family-level judgement is about
 the trehalase clade and is not disputed here; the disagreement is confined to this one member,
-which is a GH63 enzyme sitting inside a GH37-named family. If `just validate-families` reports
-the gene/family disagreement, the correct fix is a `member_exceptions` entry for P42592 on
-those two term assessments, which is a change to a shared file and belongs in its own PR.
+which is a GH63 enzyme sitting inside a GH37-named family. `family_gene_crosscheck` did report
+the disagreement (a conflict on GO:0005993 and an unresolved GO:0004555), and the fix was made
+in this same change: a `member_exceptions` entry for P42592 on both term assessments, leaving
+the FAMILY_WIDE scopes and SOUND verdicts intact. The shared file is declared as part of this
+PR's slice, so it is delivered here rather than deferred.
+
+**The homodimer is curated, not quoted.** `GO:1902687` is accepted on Complex Portal's
+CPX-2947, which curates YgjK as a homodimer of P42592. That oligomeric state is not stated in
+anything quotable here: the cached PMID:18586271 record is abstract-only and never mentions a
+dimer, and `ygjK-uniprot.txt` has no `SUBUNIT` line, only the ComplexPortal cross-reference and
+the `DR GO; GO:1902687` line that is the row under review. Eight of the nine X-ray entries
+list two chains spanning nearly the whole mature protein (`A/B=24-783`, or `23-783` for 3D3I);
+the ninth, 6XUX, has a single chain covering only residues 5-487. Two chains is consistent with
+a dimer, but it is asymmetric-unit content rather than a solution measurement. The row therefore carries an open `full_text_request` (FIND_SUPPORT) on
+PMID:18586271 rather than a quote that would only show a structure was solved. Deferring to the
+Complex Portal curator is right; the gap is in what we can cite, not in the claim.
 
 ## Why the molecular function stays at `glucosidase activity`
 
