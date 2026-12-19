@@ -8,7 +8,7 @@ Figure 5B compares recombinant wild-type human MANBA with patient variants using
 
 ## Reactome compartments
 
-The catalyst in R-HSA-8853710 is MANBA in the lysosomal lumen. The reaction releases mannose and N-acetylglucosamine there. The repository's lysosomal glycoprotein degradation module already places MANBA immediately downstream of alpha-mannosidase trimming. [Human reaction](https://reactome.org/content/detail/R-HSA-8853710) · [Module](../../../modules/lysosomal_glycoprotein_degradation.yaml)
+Reactome R-HSA-8853710, catalystActivity 8853695: beta-mannosidase activity of MANBA [lysosomal lumen]. The reaction releases mannose and N-acetylglucosamine there. [Catalyst field in the source record](https://reactome.org/ContentService/data/query/R-HSA-8853710) The repository's lysosomal glycoprotein degradation module already places MANBA immediately downstream of alpha-mannosidase trimming. [Human reaction](https://reactome.org/content/detail/R-HSA-8853710) · [Module](../../../modules/lysosomal_glycoprotein_degradation.yaml)
 
 The exocytosis input set R-HSA-6798738 explicitly includes MANBA on the azurophil granule membrane (R-HSA-6799128). The output set R-HSA-6806267 includes MANBA on the plasma membrane (R-HSA-6806257). Both are participant assignments in the same neutrophil model. The event cites an HL-60 sorting study of NGAL. The protein records also identify the cleaved MANBA signal peptide. These sources leave membrane attachment and surface retention of endogenous MANBA unresolved. [Event](https://reactome.org/content/detail/R-HSA-6798739) · [Granule participant](https://reactome.org/content/detail/R-HSA-6799128) · [Surface participant](https://reactome.org/content/detail/R-HSA-6806257)
 
