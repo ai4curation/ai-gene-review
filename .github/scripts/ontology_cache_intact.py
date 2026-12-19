@@ -60,7 +60,10 @@ def fault(path: Path) -> str | None:
 
 def main(argv: list[str]) -> int:
     root = Path(argv[1] if len(argv) > 1 else os.path.expanduser("~/.data/oaklib"))
-    databases = sorted(root.glob("*.db"))
+    # rglob, not glob: the workflow counts with `find`, which descends, so a
+    # database in a subdirectory must be counted here too. Were it counted there
+    # and missed here, this would report none and refuse every cold resolve.
+    databases = sorted(root.rglob("*.db"))
     if not databases:
         print(f"no databases under {root}", file=sys.stderr)
         return 1
