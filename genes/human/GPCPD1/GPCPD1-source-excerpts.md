@@ -6,6 +6,9 @@ Gregor M. Leonhardt, *A role of glycerophosphodiesterase EDI3 in glycogen metabo
 - Section 3.2.2, Fig. 3.9, glycogen pulldown from HEK293T lysate. “In conclusion, this experiment provides initial evidence that EDI3 also binds glycogen, and that an intact CBM20 domain is important for this binding.”
 - Fig. 3.11, confocal microscopy of tagged EDI3 in MCF7 and HCC1954. “In contrast to the pattern seen for STBD1, EDI3 illustrated a diffuse cytosolic distribution in both cell lines (Figure 3.11, middle panel).”
 
+- Discussion 4.2, p. 92, residual signal in the glycogen pulldown control. “a weak band was also seen with the dCBM20 mutant.”
+- Fig. 3.21, human skeletal muscle immunofluorescence. “EDI3 co-localizes with glycogen synthase in human skeletal muscle.”
+
 ## IntAct interaction records
 
 Selected fields from the [IntAct interaction search for Q9NPB8](https://www.ebi.ac.uk/intact/ws/interaction/findInteractions/Q9NPB8). Columns give the interaction accession, PubMed identifier, two participant names and detection method.
