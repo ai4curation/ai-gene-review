@@ -52,19 +52,27 @@ import yaml
 
 QUICKGO = "https://www.ebi.ac.uk/QuickGO/services/annotation/search"
 
-# Terms that commit to which ion passes, or to glutamate as the gating ligand.
-# These are the ones a potassium-selective cnidarian receptor would falsify, or
-# that a wrong-branch propagation would have placed on cnidarian members.
-COMMITTED_TERMS = {
-    "GO:0008066": "glutamate receptor activity",
-    "GO:0004970": "glutamate-gated receptor activity",
+# The terms a wrong-branch propagation would have placed on cnidarian members,
+# split by what each one actually commits to. Every label below was checked
+# against cache/go/terms.csv and the live ontology service rather than written
+# from memory, and the split follows each term's ancestry, not its name:
+# GO:0005234 and GO:0004970 say "ion channel", not "cation channel", and neither
+# is under GO:0005261, so they constrain the gating ligand and not the permeant
+# ion. Only the ION_COMMITTED group is what a potassium-selective receptor would
+# falsify.
+ION_COMMITTED_TERMS = {
     "GO:0004971": "AMPA glutamate receptor activity",
     "GO:0004972": "NMDA glutamate receptor activity",
     "GO:0015277": "kainate selective glutamate receptor activity",
     "GO:0099094": "ligand-gated monoatomic cation channel activity",
-    "GO:0005234": "transmitter-gated monoatomic cation channel activity",
     "GO:0005261": "monoatomic cation channel activity",
 }
+LIGAND_COMMITTED_TERMS = {
+    "GO:0008066": "glutamate receptor activity",
+    "GO:0004970": "glutamate-gated receptor activity",
+    "GO:0005234": "extracellularly glutamate-gated ion channel activity",
+}
+COMMITTED_TERMS = {**ION_COMMITTED_TERMS, **LIGAND_COMMITTED_TERMS}
 
 CNIDARIA = "6073"
 
@@ -155,9 +163,32 @@ def main() -> int:
         )
 
     committed = {
-        term: {"label": label, "annotations_on_these_accessions": per_term.get(term, 0)}
+        term: {
+            "label": label,
+            "commits_to": "permeant ion" if term in ION_COMMITTED_TERMS else "gating ligand",
+            "annotations_on_these_accessions": per_term.get(term, 0),
+        }
         for term, label in COMMITTED_TERMS.items()
     }
+
+    # Matching exact ids leaves a hole: a descendant of an ion-committed term
+    # would not be caught. Re-ask QuickGO for each one with descendants, scoped
+    # to these accessions, so the negative covers the subtree and not just the
+    # id. The full term counter below closes the other half of the hole -- the
+    # top-N view names only part of the corpus.
+    for term, entry in committed.items():
+        entry["with_descendants_on_these_accessions"] = sum(
+            count_only(
+                {
+                    "geneProductId": ",".join(accessions[i : i + 40]),
+                    "goId": term,
+                    "goUsage": "descendants",
+                    "goUsageRelationships": "is_a,part_of",
+                }
+            )
+            for i in range(0, len(accessions), 40)
+        )
+        time.sleep(0.2)
 
     # --- taxon-level queries, each with its control --------------------
     descendants = {"goUsage": "descendants", "goUsageRelationships": "is_a,part_of"}
@@ -182,7 +213,7 @@ def main() -> int:
             "total_annotations": len(rows),
             "entries_with_any_annotation": len(annotated),
             "entries_with_no_annotation": len(accessions) - len(annotated),
-            "top_terms": [
+            "all_terms": [
                 {
                     "term": t,
                     "count": n,
@@ -190,9 +221,9 @@ def main() -> int:
                         ev: c for (tt, ev), c in per_term_evidence.items() if tt == t
                     },
                 }
-                for t, n in per_term.most_common(12)
+                for t, n in per_term.most_common()
             ],
-            "ion_or_glutamate_committed_terms": committed,
+            "committed_terms": committed,
             "iba_rows": iba_rows,
         },
         "taxon_level": {
@@ -212,7 +243,15 @@ def main() -> int:
     print(f"annotations                 {len(rows)} over {len(annotated)} entries")
     print(f"IBA rows                    {len(iba_rows)}")
     total_committed = sum(v["annotations_on_these_accessions"] for v in committed.values())
-    print(f"ion/glutamate-committed     {total_committed} (across {len(committed)} terms)")
+    ion_exact = sum(
+        committed[t]["annotations_on_these_accessions"] for t in ION_COMMITTED_TERMS
+    )
+    ion_desc = sum(
+        committed[t]["with_descendants_on_these_accessions"] for t in ION_COMMITTED_TERMS
+    )
+    print(f"distinct terms              {len(per_term)} (all listed in the output)")
+    print(f"ion-committed               {ion_exact} exact / {ion_desc} with descendants")
+    print(f"ligand-committed            {total_committed - ion_exact} exact")
     print(f"GO:0004970+desc in Cnidaria {finding}")
     for name, n in controls.items():
         print(f"  control {name:34s} {n}")

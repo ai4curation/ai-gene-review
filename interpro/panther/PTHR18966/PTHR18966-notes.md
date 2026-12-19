@@ -148,10 +148,18 @@ only terms silent about the permeant ion: `GO:0015276` and `GO:0038023` at
 GOA agrees on the ion question. Across all 338 cnidarian members (2,105 annotations over
 319 of them) the dominant terms are `GO:0015276` ligand-gated monoatomic ion channel
 activity (325), `GO:0034220` (319), `GO:0016020` (319), `GO:0005886` (242), `GO:0038023`
-(228), `GO:0005216` (222), `GO:0006811` (222), `GO:0045202` (66). There are **zero**
-annotations to `GO:0004970`, `GO:0004971`, `GO:0004972`, `GO:0015277`, `GO:0099094`,
-`GO:0005234` or `GO:0005261`, and a QuickGO query for `GO:0004970` and its descendants
-across all of Cnidaria returns zero hits.
+(228), `GO:0005216` (222), `GO:0006811` (222), `GO:0045202` (66) — 27 distinct terms in
+all, every one of them listed in `go_annotation_scan.yaml`.
+
+The five terms that commit to **which ion passes** — `GO:0004971`, `GO:0004972`,
+`GO:0015277`, `GO:0099094`, `GO:0005261` — are **zero** on these accessions, both as exact
+ids and expanded to their descendants. A QuickGO query for `GO:0004970` and its
+descendants across all of Cnidaria likewise returns zero.
+
+Three further terms commit to the **gating ligand** rather than the ion, and are listed
+separately for that reason: `GO:0004970` and `GO:0005234` (whose real label is
+*extracellularly glutamate-gated ion channel activity*, sitting under `GO:0015276` and not
+under `GO:0005261`) are also zero.
 
 `GO:0008066` glutamate receptor activity is **not** zero — four members carry it by IBA
 from the Eumetazoan node. It is defined by the gating ligand rather than the permeant ion,
@@ -181,9 +189,9 @@ from `PTN001826301` (Eumetazoa).
 This is the one PAINT change the review requests, and it is not about ion selectivity.
 
 `PTN001826301` also exports `GO:0098839` postsynaptic density membrane. PAINT stops it
-with leaf IRDs at `PTN001056293` and `PTN001056711`. But reading the PANTHER 19.0 tree,
-the family's whole cnidarian clade is `PTN008567312` — a duplication node after Eumetazoa
-before NEMVE with **four** leaves in one species:
+with leaf IRDs at `PTN001056293` and `PTN001056711`. But reading the PANTHER 19.0 tree, every cnidarian
+leaf that descends from `PTN001826301` sits in `PTN008567312` — a duplication node after
+Eumetazoa before NEMVE with **four** leaves in one species:
 
 | AN | PTN | accession | `GO:0098839` IRD? |
 |---|---|---|---|
@@ -193,7 +201,17 @@ before NEMVE with **four** leaves in one species:
 | AN1126 | PTN002317370 | A7T1G4 | no → inherits the term |
 
 All four are in the same subfamily, `PTHR18966:SF422`, so the two-of-four split is not a
-subfamily distinction — that alternative was checked and fails. And the term does
+subfamily distinction — that alternative was checked and fails.
+
+`PTN008567312` is *not* the family's whole cnidarian presence in the tree, and the
+distinction matters because this reasoning is exported to PAINT curators. PANTHER 19.0
+places **12** *Nematostella vectensis* leaves in this family; the other eight sit outside
+`PTN001826301` entirely — six in `PTHR18966:SF377` (GLUTAMATE RECEPTOR IONOTROPIC, NMDA 1)
+and two in `PTHR18966:SF598` (SUBFAMILY NOT NAMED) — so they never receive `GO:0098839`,
+nor `GO:0008066`, `GO:1904315`, `GO:0035249` or `GO:0050804`, which is exactly what their
+GOA rows show: IBA from `PTN000437926` only. That reconciliation detail strengthens the
+negative rather than weakening it. The remaining 326 of the 338 entries are not PANTHER
+tree leaves at all and receive IEA only. And the term does
 materialise: QuickGO returns `GO:0098839` IBA on exactly `A7RPU4` and `A7T1G4` and on no
 other cnidarian member of the family.
 

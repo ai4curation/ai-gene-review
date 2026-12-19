@@ -135,10 +135,17 @@ activity (325: 319 IEA + 6 IBA), `GO:0034220` monoatomic ion transmembrane trans
 monoatomic ion channel activity (222 IEA), `GO:0006811` monoatomic ion transport (222
 IEA), `GO:0045202` synapse (66 IEA).
 
-Of the terms that commit to which ion passes, **all are zero** on these accessions:
-`GO:0004970`, `GO:0004971`, `GO:0004972`, `GO:0015277`, `GO:0099094`, `GO:0005234`,
-`GO:0005261`. A QuickGO query for `GO:0004970` and its descendants across all of
-Cnidaria (taxon 6073, descendants) likewise returns 0 hits.
+Of the terms that commit to **which ion passes** — `GO:0004971`, `GO:0004972`,
+`GO:0015277`, `GO:0099094`, `GO:0005261` — **all are zero** on these accessions, both as
+exact ids and expanded to their descendants. A QuickGO query for `GO:0004970` and its
+descendants across all of Cnidaria (taxon 6073, descendants) likewise returns 0 hits. The
+scan lists all 27 distinct terms that do occur, so the negative covers the whole corpus
+rather than a top-N view.
+
+Three further terms commit to the **gating ligand** rather than the ion, and the scan
+groups them separately: `GO:0004970` and `GO:0005234` are zero too. (`GO:0005234`'s label
+is *extracellularly glutamate-gated ion channel activity*; it sits under `GO:0015276`, not
+under `GO:0005261`, so grouping it with the ion-committed terms would be wrong.)
 
 `GO:0008066` glutamate receptor activity is **not** zero: four members (`A7RPU4`,
 `A7RLA0`, `A7SFF8`, `A7T1G4`) carry it by IBA from the Eumetazoan node `PTN001826301`.
@@ -186,7 +193,10 @@ Ten of the 338 carry IBA rows, 40 in total — 22 from `PTN000437926` (Eukaryota
    leaf IRDs on two of the four cnidarian leaves. All four sit in the same subfamily
    (`PTHR18966:SF422`), the term's 21 donors are vertebrate throughout, and the other two
    leaves (`A7RPU4`, `A7T1G4`) do carry the term by IBA. The review asks for one IRD at
-   `PTN008567312`, the cnidarian branch, in place of the two leaf rows.
+   `PTN008567312`, the branch holding every cnidarian leaf below that node, in place of
+   the two leaf rows. `PTN008567312` is not the family's whole cnidarian presence in the
+   tree: of the 12 *Nematostella* leaves PANTHER 19.0 places in this family, eight sit
+   outside `PTN001826301` altogether and never receive the term.
 
 ## Limitations
 
