@@ -29,3 +29,10 @@ Reviewer: Claude (AI-assisted). Session date: 2026-11-10.
 - Core functions now cite publications/UniProt rather than a GO_REF; GO:0016887 is the first core
   function (module function), with GO:0003684 damaged DNA binding as the second.
 - Other verdicts kept, now with supporting quotes on every row.
+
+
+## 2026-12-18 NER module audit
+
+Rewrote the GO:0009381 rationale around recognition/loading, lesion positioning, and UvrC incision chemistry; the imported `enables` qualifier is not evidence. The core contribution to the assembled excinuclease remains explicit. Machine-derived annotation fields and family placements are unchanged.
+
+SOS response is UNDECIDED: PMID:17933893 was refreshed through the publication fetcher and its body read, but the extracted Table 1 omits the gene-level entries. Neither E. coli regulation nor P. aeruginosa noninduction establishes this KT2440 assignment. No negative claim is inferred from missing table data.

@@ -66,3 +66,10 @@ therefore drawn from the UniProt record and homology-based family knowledge.
   [PMID:19208636 "AFM analysis of UvrA bound to a DNA substrate containing a defined lesion revealed that ATP is not required for damage detection."];
   SOS-regulon membership by E. coli evidence
   [PMID:19183285 "The SOS regulon includes the uvrA and uvrB genes involved in the nucleotide excision repair (NER) pathway"].
+
+
+## 2026-12-18 NER module audit
+
+Rewrote the GO:0009381 rationale around recognition/loading, lesion positioning, and UvrC incision chemistry; the imported `enables` qualifier is not evidence. The core contribution to the assembled excinuclease remains explicit. Machine-derived annotation fields and family placements are unchanged.
+
+SOS response is UNDECIDED: PMID:17933893 was refreshed through the publication fetcher and its body read, but the extracted Table 1 omits the gene-level entries. Neither E. coli regulation nor P. aeruginosa noninduction establishes this KT2440 assignment. No negative claim is inferred from missing table data.

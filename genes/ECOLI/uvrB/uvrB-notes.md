@@ -46,3 +46,8 @@ PMID:24561554 (full text), PMID:19516334 (full text), PMID:19458048, PMID:277183
 - GO:0009381 excinuclease ABC activity with `enables` overstates UvrB: the hydrolysis of DNA
   ester bonds is catalysed by UvrC; UvrB contributes. Marked over-annotated.
 - Core MF: GO:0016887 ATP hydrolysis activity (module function) and GO:0003684 damaged DNA binding.
+
+
+## 2026-12-18 NER module audit
+
+Rewrote the GO:0009381 rationale around recognition/loading, lesion positioning, and UvrC incision chemistry; the imported `enables` qualifier is not evidence. The core contribution to the assembled excinuclease remains explicit. Machine-derived annotation fields and family placements are unchanged.
