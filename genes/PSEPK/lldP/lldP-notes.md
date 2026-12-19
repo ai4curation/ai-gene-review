@@ -6,4 +6,4 @@ Núñez et al. introduced either E. coli LldP or GlcA into the same carrier-defi
 
 Searches used KT2440, PP_4735 and LldP with lactate transport, glycolate and uptake. The KT2440 lactate dehydrogenase deletion study perturbed lldD. Its growth phenotype cannot distinguish substrates of the adjacent permease. [KT2440 dehydrogenase study](https://doi.org/10.1038/srep06939)
 
-Falcon and Perplexity were unavailable. The primary papers above were checked directly. The live FEBA lookup was unavailable. The two replicate scores in the pinned KT2440 fitness matrix reproduce the published mean. [Data and calculation](lldP-bioinformatics/RESULTS.md)
+Falcon and Perplexity were unavailable. The primary papers above were checked directly. The live FEBA lookup was unavailable. The two matching scores in the pinned KT2440 fitness matrix average to the published value after rounding. [Data and calculation](lldP-bioinformatics/RESULTS.md)
