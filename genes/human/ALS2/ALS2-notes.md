@@ -73,3 +73,25 @@ The second review identified the downstream IC dependency of the Rac-signaling r
 The accepted broad InterPro-derived GEF term is classified NO_FAILURE_CORE, while the source-level DH-domain caveat remains UNRESOLVED. The PMID:16049005 GEF row remains UNDECIDED because the inspected original full article's cellular Rac activation does not resolve the scientific disagreement about direct Rac exchange. Access to that article is not the limitation. The PMID:15247254 GEF replacement now explicitly recommends consolidation using the existing contributes_to qualifier; original machine-sourced qualifiers remain unchanged.
 
 Current final census: 48 source annotations; 26 ACCEPT, 10 KEEP_AS_NON_CORE, 5 MODIFY, 2 MARK_AS_OVER_ANNOTATED, 5 UNDECIDED and 0 NEW. Three alternative products, 20 reference identities, all source objects and raw caches, the single Rab5-GEF core and prior histories are unchanged. Two intentional GEF/GAP advisories remain.
+
+## 2026-12-19 Rac1-dependent neurite growth and Rab5A exchange
+
+The earlier proposal to replace GO:0043547 with GO:0035022 is superseded under the
+[small-GTPase decision](../../../projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION.md#decision).
+Figure 5 of Tudor et al. measured the longest neurite in cultured rat cortical neurons
+expressing human ALS2. Full-length ALS2 increased neurite length. The increase disappeared
+with DH-domain deletion or dominant-negative Rac1 and persisted with dominant-negative Rab5.
+This supports GO:0010976 (positive regulation of neuron projection development). The accompanying
+CHO experiments establish Rac1-GTP accumulation and a downstream PAK1 response. The Rac1
+exchange mechanism remains an open question. [Tudor et al., Figure 5](https://www.jbc.org/article/S0021925820639114/pdf)
+
+Kunita et al. measured GDP release from Rab5A in Figure 5 and tested exchange-competent and
+defective ALS2 constructs for endosome enlargement in HeLa cells in Figure 6. These assays
+support the RAB5A input and regulation of endosome size on the oligomeric GEF annotation.
+The size phenotype also has its own process row. [Kunita et al., Figures 5–6](https://mcm.h-its.org/mcm/projects/rab/literature/ALS2Activity.pdf)
+
+The full Otomo et al. article resolves the exchange question left open in September. Figure 2
+measured GDP release on Rab5A, Rab5B and Rab5C; Figure 3 measured GDP release and GTP-analogue
+loading on Rab5A. The experimental GO:0005096 row therefore maps to exchange (GO:0005085).
+The Rab5A/endosome-size extension above is specific to the substrate and phenotype assayed in
+the Kunita study. [Otomo et al., Figures 2–3](https://mcm.h-its.org/mcm/projects/rab/literature/ALS2.pdf)
