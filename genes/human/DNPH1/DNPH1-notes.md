@@ -19,3 +19,13 @@ The release 19.0 tree has 36 leaves in SF0. Human O43598 and the biochemically c
 The human substrate-bound dimer has an active site completed by a serine from the other chain. Glu104 forms the covalent glycosyl-enzyme intermediate. Tyr24, Asp80 and Glu104 are the central triad. The structural authors propose that Glu55 activates water to resolve that intermediate. A pattern matching the three central residues alone cannot distinguish hmdUMP from related substrates. [Figures 2, 3, 5 and 6](https://www.nature.com/articles/s41467-023-42544-4)
 
 The retained release 19.0 PAINT slice contains three gains and no IRD or IKR row. The gene tree places human DNPH1 inside the clade of the two mammalian seeds for each gain. Falcon and Perplexity were unavailable for this session. The evidence above comes from direct examination of the studies, records and alignment.
+
+## Follow-up evidence
+
+The reported human catalytic efficiencies are approximately 35 M⁻¹ s⁻¹ for dGMP and 52,380 M⁻¹ s⁻¹ for hmdUMP. The roughly 1,500-fold ratio compares values obtained in separate assays. Fugger et al. observed selective hmdUMP consumption during a 120-minute mixed-substrate NMR experiment. Slow dGMP turnover in a single-substrate assay is compatible with that result. [Amiable et al., Table 2](https://doi.org/10.1371/journal.pone.0080755) · [Human hmdUMP kinetics](https://pubmed.ncbi.nlm.nih.gov/37142196/) · [Competition experiment, Figure 2G](https://pmc.ncbi.nlm.nih.gov/articles/PMC7610649/)
+
+In the versioned Atlas record, the gene-level ICC/IF call is approved. HPA029675 stains the nucleoplasm in A-431, U-251MG and U2OS cells. All three observations use the same antibody, whose human cell-line validation is uncertain. Independent studies support nuclear localization. Independent confirmation at subnuclear resolution would justify a new nucleoplasm annotation. The source table extracts the gene summary and individual cell-line calls from the XML. [Human Protein Atlas v24 DNPH1 XML](https://v24.proteinatlas.org/ENSG00000112667.xml)
+
+Rat urate oxidase permits formation of allantoin downstream of purine breakdown. Human urate oxidase is inactive. Rat DNPH1 could contribute upstream in this pathway, but its human ortholog cannot acquire a role in that pathway by sequence transfer alone. [Rat and human uricase comparison](https://pubmed.ncbi.nlm.nih.gov/3192041/)
+
+GO:1901135 and GO:0009159 describe different aspects of the reaction. QuickGO and OLS both omit GO:1901135 from the ancestors of GO:0009159 and GO:0009117. The sugar-phosphate product supports peripheral carbohydrate-derivative metabolism. [QuickGO ancestor graph](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0009159/ancestors?relations=is_a%2Cpart_of)
