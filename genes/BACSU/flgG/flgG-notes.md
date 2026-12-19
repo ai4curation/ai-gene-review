@@ -98,3 +98,32 @@ Two PAINT nodes, with different seed sets, and both read correctly:
   over-annotated turns on whether the hook counts as part of the basal body
   assembly; left as over-annotated, with the precise component asserted on the
   hook row.
+
+## Additions and corrections made while reviewing flgB and flhO (same batch)
+
+Two things found after this review was first written, both recorded in the YAML.
+
+**1. The identification is fifteen years older than I had it, and UniProt has the
+paper.** Kubori *et al.* purified the *B. subtilis* hook-basal body complex in 1997
+and sequenced the N-terminus of every major component. The 29 kDa hook protein's
+N-terminus matched this protein, and the abstract says so explicitly
+[PMID:9159525 "its N-terminal sequence was identical to that of B. subtilis FIgG,
+which was previously reported as a rod protein" — the cached abstract renders FlgG as
+"FIgG"], adding that its sequence is closer to *Salmonella* FlgE than to *Salmonella*
+FlgG. UniProt cites this very paper with `ECO:0000269` on the sibling entry P24500
+(`flgB`) and does not cite it here, where the by-similarity rod description still
+stands. The `UNIPROT` source defect's confidence is raised from `PROBABLE` to
+`CONFIRMED` on that basis: two independent experimental identifications, twenty-five
+years apart, and the resource already holds the earlier one.
+
+**2. I overstated who builds the rod.** This review originally said "the rod in
+this organism is built by FlhO and FlhP". That is not what PMID:22730131 shows. The
+paper demonstrates that FlhO and FlhP are required for hook assembly and then sets out
+*two models* for why — distal rod (Fig. 6A) or extended cap with FlgD (Fig. 6B) —
+preferring the distal rod explicitly on grounds of parsimony and consistency with the
+*S. enterica* paradigm rather than on data. Separately, Calvo & Kearns assign "the rod
+(FlgB and FlgC), the hook (FlgD and FlgE)" (PMID:25313396, Discussion). Corrected in
+the description and in the source-defect explanation to say that FlgB and FlgC are the
+assigned rod and that the FlhO/FlhP distal-rod role is proposed, not established. The
+correction does not touch the verdicts: this protein is still the hook, and
+`GO:0030694` is still wrong for it.
