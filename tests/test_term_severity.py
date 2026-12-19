@@ -132,6 +132,29 @@ def test_unexplained_failures_block(output: str, returncode: int, reason: str) -
     assert verdict.unexplained is not None and reason in verdict.unexplained
 
 
+def test_unexplained_block_shows_the_validator_output(tmp_path: Path) -> None:
+    """An unexplained block must carry the lines that explain it.
+
+    ``verdict.unexplained`` has no findings by definition, so without the raw
+    output the ERROR reads only "validator exited 2 without a finding to explain
+    it" -- and ``ValidationReport.summary()`` renders the message alone, never
+    ``details``. The failing lines must reach the message itself.
+    """
+    output = "Error: No such option: --bogus\n"
+    report = ValidationReport(file_path=tmp_path / "fixture.yaml", is_valid=True)
+    _run_validation_command(
+        report,
+        "Term validation",
+        ["bash", "-c", 'printf "%s" "$0"; exit 2', output],
+        "TermValidator",
+        "linkml_term_validator",
+        PROJECT_ROOT,
+    )
+
+    assert not report.is_valid and report.error_count == 1
+    assert "No such option: --bogus" in report.summary()
+
+
 def test_extra_wrapper_warning_beyond_announced_count_is_fine() -> None:
     """run_term_validator.sh adds its own outage WARN line, which LTV did not announce."""
     verdict = judge(
@@ -307,23 +330,28 @@ def test_gene_and_family_paths_agree_on_go_label_drift(tmp_path: Path) -> None:
 # ---------------------------------------------------------------------------
 
 # Recipes that call scripts/term_validate.sh without the shared policy, each with
-# the reason. test-examples asks whether LTV *detects* a defect in a fixture
-# (tests/data/invalid/GeneReview-label_mismatch.yaml must be reported), not
-# whether CI should block on it, so any finding counts there.
-POLICY_EXEMPT = {"test-examples"}
+# the reason. test-examples is no longer among them: its *invalid* loop asks
+# whether LTV detects a defect in a fixture
+# (tests/data/invalid/GeneReview-label_mismatch.yaml must be reported), so any
+# finding counts there, but its *valid* loop is a gate like the others and now
+# judges findings with term_severity, so the recipe does reference the policy.
+POLICY_EXEMPT: set[str] = set()
 
 
 def _recipes(justfile: Path) -> dict[str, str]:
     """Split a justfile into ``{recipe name: body}``.
 
     A recipe starts at a column-0 ``name ...:`` line (not ``:=``) and its body is
-    the indented lines that follow.
+    the indented lines that follow. A blank line does **not** end the body: just
+    allows them inside a recipe, and treating one as a terminator truncated
+    ``test-examples`` at its first paragraph break, so the guard below saw only
+    the comment naming ``scripts/term_validate.sh`` and none of the calls.
     """
     recipes: dict[str, str] = {}
     current: str | None = None
     header = re.compile(r"^@?(?P<name>[A-Za-z_][\w-]*)\b[^:=]*:(?!=)")
     for line in justfile.read_text(encoding="utf-8").splitlines():
-        if line[:1] in (" ", "\t"):
+        if line[:1] in (" ", "\t") or not line.strip():
             if current is not None:
                 recipes[current] += line + "\n"
             continue

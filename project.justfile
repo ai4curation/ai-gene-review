@@ -1406,15 +1406,26 @@ test-examples:
                 echo "  ✗ $name (ontology service unavailable, strict)"; errors+=("VALID $name: service unavailable (strict)"); fail=$((fail + 1)); continue
             fi
             trc=0
-            scripts/term_validate.sh validate-data "$f" -s {{schema_path}} -t GeneReview --labels -c {{oak_config}} > /dev/null 2>&1 || trc=$?
+            tout="$(scripts/term_validate.sh validate-data "$f" -s {{schema_path}} -t GeneReview --labels -c {{oak_config}} 2>&1)" || trc=$?
             if [ "$trc" -eq 97 ]; then
                 svc_state=skip
                 echo "  ⊘ $name (term check skipped: ontology service unavailable)"; skipped=$((skipped + 1)); continue
             elif [ "$trc" -eq 96 ]; then
                 svc_state=fail
                 echo "  ✗ $name (ontology service unavailable, strict)"; errors+=("VALID $name: service unavailable (strict)"); fail=$((fail + 1)); continue
-            elif [ "$trc" -ne 0 ]; then
-                ok=false
+            else
+                # The valid half asks whether a good fixture passes, so it is a
+                # gate like validate-all/-changed/-families and judges findings
+                # by the shared policy (term_severity; docs/term_validation_severity.md).
+                # LTV exits 1 for a warning-only run, so blocking on the exit code
+                # here made GO label drift fail `just test-examples` on every
+                # merge_group -- the #8825 symptom in a third recipe. The invalid
+                # loop below still counts any finding: it asks whether LTV detects
+                # the defect, not whether CI should block on it.
+                sev_out="$(printf '%s\n' "$tout" | uv run python -m ai_gene_review.validation.term_severity --returncode "$trc" --what "term validation" 2>&1)" || {
+                    ok=false
+                    printf '%s\n' "$sev_out" | sed 's/^/      /'
+                }
             fi
         fi
         if $ok; then

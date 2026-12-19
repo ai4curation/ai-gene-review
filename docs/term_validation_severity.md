@@ -53,7 +53,7 @@ rely on someone reading the warning.
 | `just validate-prediction-terms` (`validate-predictions`, `validate-predictions-all`) | yes |
 | `just validate-families` | yes; until #8825 it blocked on any nonzero LTV exit, which made GO label drift fatal for family reviews only |
 | `just validate-terms`, `just validate-terms-all` | no: deliberately strict, any warning fails (`scripts/run_term_validator.sh`) |
-| `just test-examples` | no: asks whether LTV *detects* each defect in `tests/data/invalid/`, so any finding counts |
+| `just test-examples` | the valid half (`tests/data/valid/`): yes, it is a gate like the others, and until #8825 it blocked on any nonzero LTV exit. The invalid half (`tests/data/invalid/`): no, it asks whether LTV *detects* each defect, so any finding counts |
 | the `*2go` mapping recipes in `justfile` | no: manual QA, not run by CI |
 
 `tests/test_term_severity.py` fails if a recipe calls `scripts/term_validate.sh`

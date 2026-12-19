@@ -465,7 +465,15 @@ def _report_term_validation(
         return text if len(text) <= max_chars else text[: max_chars - 3] + "..."
 
     if verdict.blocks:
-        reasons = [verdict.unexplained] if verdict.unexplained else []
+        # An unexplained block has no findings by definition, so carry the
+        # validator's own output with it. Otherwise the message says only that
+        # the exit status was unaccounted for, and the lines explaining it reach
+        # `details`, which ValidationReport.summary() never renders.
+        reasons = (
+            [verdict.unexplained, _summarize_validator_output(output)]
+            if verdict.unexplained
+            else []
+        )
         reasons += [f.describe() for f in verdict.blocking]
         report.add_issue(
             ValidationSeverity.ERROR,

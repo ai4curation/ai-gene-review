@@ -59,7 +59,7 @@ EXIT_OUTAGE_STRICT = 96
 EXIT_OUTAGE_SKIP = 97
 
 FINDING_LINE = re.compile(
-    r"^\s*(?:❌ (?P<error>ERROR)|⚠️\s+(?P<warn>WARN)): (?P<message>.+)$"
+    r"^\s*(?:❌\s+(?P<error>ERROR)|⚠️\s+(?P<warn>WARN)): (?P<message>.+)$"
 )
 LABEL_MISMATCH = re.compile(
     r"Label mismatch for '?(?P<curie>(?P<prefix>[A-Za-z][\w.-]*):[^'\s]+)'?"
