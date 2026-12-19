@@ -23,3 +23,5 @@ IntAct EBI-24530905 records MYRIP with OIP5 (O43482) by validated two hybrid in 
 IntAct EBI-24457942 records MYRIP with RAB27A (P51159) by validated two hybrid in PMID:32296183. [Source](https://www.ebi.ac.uk/intact/interaction/EBI-24457942)
 
 IntAct EBI-24324081 records MYRIP with C1orf216 (Q8TAB5) by validated two hybrid in PMID:32296183. [Source](https://www.ebi.ac.uk/intact/interaction/EBI-24324081)
+
+Figure 4E–H shows partial overlap of MyRIP with phogrin-EGFP, and panels I–L compare MyRIP with insulin. The Figure 4M ordinate is secreted hGH divided by total hGH. The stimulated means are approximately 0.26 for control siRNA and 0.13 for MyRIP siRNA (n = 4). The chapter on results describes insulin release, while the figure and assay methods identify hGH as the measured reporter. [Goehring et al., Figure 4](https://faculty.washington.edu/scottjdw/pdfs/goehring_jbc_2007_p33155.pdf#page=8)
