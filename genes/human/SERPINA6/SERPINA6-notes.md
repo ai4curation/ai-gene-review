@@ -88,8 +88,8 @@ Biochemical hallmark: low total cortisol with usually normal free cortisol and A
 [PMID:20610591 "normal free serum and salivary cortisol and plasma ACTH"]
 [PMID:10634411 "normal plasma ACTH levels (38-49 pg/mL; normal, <50 pg/mL)"]
 ACTH is not always normal: two of three CBG Lyon homozygous brothers had a baseline value above the stated
-reference range (109 pg/mL against an upper limit of 81.74; 71.75 against 63.12), which the authors did not
-regard as significant
+reference range (109 pg/mL against an upper limit of 81.74; 71.75 against 63.12). The authors did not regard
+the proband's value as a significant elevation
 [PMID:40365551 "Baseline ACTH was mildly elevated at 109 pg/mL"]
 [PMID:40365551 "the lack of significant ACTH elevation argues against this"].
 [PMID:20610591 "All mutant homozygotes have very low total serum cortisol, but normal free serum cortisol levels"]
