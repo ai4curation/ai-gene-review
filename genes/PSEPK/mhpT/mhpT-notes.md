@@ -1,0 +1,7 @@
+# HcnK (PP_3349, mhpT) in Pseudomonas putida KT2440
+
+Wada et al. identify the KT2440 locus named mhpT as hcnK. Figure 6 shows uptake of radiolabeled 4-coumarate by cells expressing HcnK. The ferulate-responsive biosensor and a reduced capacity of the KT2440 mutant to grow on and convert ferulate independently support ferulate uptake. Unlabeled competitors establish recognition but do not by themselves demonstrate translocation. The older product name includes 3-hydroxyphenylpropionate. The paper establishes that substrate for an E. coli homolog and tests different substrates for the KT2440 protein. [Wada et al., full text](https://www.sciencedirect.com/science/article/am/pii/S1096717621000215)
+
+TreeGrafter node PTN002781836 in PANTHER release 19.0 resolves to the Pseudomonas aeruginosa PAO1 reference leaf PA2472 (Q9I110) in family PTHR23508. The PAO1 leaf establishes the family placement. Ligand assignments require evidence for the KT2440 protein. The node is reproducible with PantherRelease.tree("PTHR23508") by looking up its persistent ID in an_of and inspecting leaves_below. [PANTHER release 19.0](https://data.pantherdb.org/ftp/panther_library/19.0/)
+
+The KT2440 mhpT record contains 11 Phobius-predicted transmembrane segments. The multipass topology and aromatic acid/proton symporter family placement support a cytoplasmic membrane location. [KT2440 sequence features](mhpT-uniprot.txt) · [Wada et al., full text](https://www.sciencedirect.com/science/article/am/pii/S1096717621000215)

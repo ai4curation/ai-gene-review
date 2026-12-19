@@ -33,7 +33,7 @@ skeleton with the helper, then edit the emitted `details`:
 just new-history --kind gene --organism human --slug CFAP300 \
   --event CREATE --outcome changed \
   --summary "Create review: CFAP300" \
-  --agent-tool claude-code --model <model-id> \
+  --agent-tool claude-code --model <model-id> --reasoning-effort <effort> \
   --sections existing_annotations,core_functions \
   --pr 2500 --issue 2400 \
   --details "One-paragraph summary of what was curated and how it was validated."
@@ -43,7 +43,20 @@ just new-history --kind gene --organism human --slug CFAP300 \
 (`schema`/`other` require an explicit `--path`; `gene` requires `--organism`).
 `--event` is one of `CREATE`/`EDIT`/`REVIEW`/`AUDIT`/`GENERAL`; `--outcome` is
 `changed`/`no_change`/`needs_followup`/`blocked`. `--issue`/`--pr`/`--url`
-accept bare numbers (expanded to repo URLs) or full URLs and repeat. Run
+accept bare numbers (expanded to repo URLs) or full URLs and repeat.
+
+`--reasoning-effort` records the reasoning effort an AI agent ran with
+(`none`, `minimal`, `low`, `medium`, `high`, `xhigh`, `max`, `ultra`, or
+`unknown`), stored as `reasoning_effort` next to `model` on the actor. For an
+`ai_agent` actor it defaults from the agent's own environment, chosen by
+`--agent-tool` (or `--actor-name`): `CLAUDE_EFFORT` under Claude Code, and
+`model_reasoning_effort` (or the selected profile's value) in
+`$CODEX_HOME/config.toml`, default `~/.codex/config.toml`, under Codex. The
+Codex config is only the default, so a session launched with a different
+effort (`codex -c model_reasoning_effort=...`) must pass the flag. If nothing
+can be inferred the command stops and asks for the flag; use `unknown` only
+when the effort genuinely cannot be determined. Human and automation actors
+carry no effort. Run
 `just new-history --help` for the full option list. The command prints the
 path it created; validate it with `just validate-history <path>` and
 `git add history/`.
@@ -88,6 +101,8 @@ session:
     - type: ai_agent
       name: claude-code
       agent_tool: claude-code
+      model: claude-opus-5-5
+      reasoning_effort: xhigh
     - type: human
       name: cjm
 
@@ -238,3 +253,54 @@ just validate-history-all
 ```
 
 The schema lives at `src/ai_gene_review/schema/history.yaml`.
+
+## Backfilling reasoning effort
+
+Records written before `reasoning_effort` existed were backfilled from the
+agents' own session logs, never by assumption. The tool is
+`ai-gene-review history-effort` (`src/ai_gene_review/history_effort/`):
+
+```bash
+just history-effort-index-local mac                     # ~/.codex/sessions, ~/.claude/projects
+just history-effort-index-remote user@host rosalind     # streams the stdlib-only indexer over ssh
+just history-effort-backfill --month 2026-10 --agent codex            # dry run, prints coverage
+just history-effort-backfill --month 2026-10 --agent codex --apply    # writes reasoning_effort
+```
+
+The indexer reads each Codex rollout (`turn_context` carries `model` and
+`effort`) and Claude Code transcript (assistant messages carry `effort` in
+recent versions) and records every history path the session wrote or named,
+with the effort in force at that moment. It only reads the logs. A record is
+matched to sessions of its own agent tool:
+
+- `created`: the session wrote the file (the `new_history.py` banner, a Codex
+  `apply_patch` `Add File`, or a Claude Code `Write` call);
+- `active_mention`: otherwise, the session named the path within two hours
+  after the record's timestamp (bulk scripts followed by `git status` or
+  validation).
+
+The record gets `unknown` when no log of its tool covers it (Claude Code on
+the web, GitHub Actions, Antigravity), when matched sessions disagree, when
+the log predates the effort field, or when the record's `model` contradicts
+the log. The insertion edits one line and checks that nothing else changed.
+
+Options:
+
+- `--correct-models` sets a record's `model` to the model its matched log ran
+  when the two differ (e.g. `gpt-6` run as `gpt-6-astra`), and takes the
+  log's effort. It does so only for `created` matches whose sessions are all
+  on one host and ran one model; otherwise the record keeps its model (and,
+  for a contradicting model, stays `unknown`). A mention-only match never
+  rewrites a model, and a release-date suffix (`-20251001`) is not a
+  disagreement. Records that already have an effort are re-examined for a
+  model correction, and their effort is never changed, so the flag can be
+  used on a later run as well as on the first.
+- `--model-report FILE` lists every record whose `model` differs from its
+  matched log, with the log's models, host and the outcome.
+- `--revisit-unknown` re-matches records already marked `unknown`, for
+  example after indexing another host's logs, and changes only those the new
+  evidence resolves. `unknown` therefore means "not determined from the logs
+  indexed so far", not "unknowable".
+- The coverage summary splits records by where the log was found
+  (`by_log_source`, e.g. `codex/rosalind`, `codex/mac`, `codex/unmatched`)
+  and reports `would_change`, the number of records an `--apply` run edits.
