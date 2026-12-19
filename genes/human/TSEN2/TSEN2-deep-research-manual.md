@@ -15,3 +15,11 @@ IPR016589 identifies one of the catalytic subunits of the pre-tRNA splice-site c
 IPR006676 describes the enzyme family that cleaves the pre-tRNA splice sites and releases the intron. [InterPro IPR006676](https://www.ebi.ac.uk/interpro/entry/InterPro/IPR006676/)
 
 IPR011856 groups a structural domain shared by tRNA-intron endonucleases, Hjc resolvases and TnsA endonucleases. It does not uniquely identify a tRNA substrate. [InterPro IPR011856](https://www.ebi.ac.uk/interpro/entry/InterPro/IPR011856/)
+
+## InterPro source excerpts
+
+“one of the two catalytic subunits of the tRNA-splicing endonuclease complex” [IPR016589 entry description](https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR016589/)
+
+“This superfamily represents a structural domain found in three types of endonucleases” [IPR011856 entry description](https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR011856/)
+
+“catalyse the endonucleolytic cleavage of pre tRNA at the 5' and 3' splice sites to release the intron” [IPR006676 entry description](https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR006676/)
