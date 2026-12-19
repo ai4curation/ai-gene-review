@@ -43,8 +43,13 @@ show age-dependent sumoylation of HMGS-1 balanced by the ULP-4 SUMO protease
 and additionally find proteasomal control of HMGS-1 levels. UniProt records the
 ubiquitination and the RNAi phenotype from the same paper
 [file:worm/hmgs-1/hmgs-1-uniprot.txt "RNAi-mediated knockdown results in sterility,"].
-These are regulatory and organism-level findings; neither supports a new GO process term
-for the gene product (see the participation test in CLAUDE.md).
+HMGS-1 is also the node of the pathway that the mitochondrial unfolded protein response
+acts on: the UPRmt protects worms against statins by upregulating HMG-CoA synthase, through
+ATFS-1 and DVE-1, and leaves HMG-CoA reductase levels unchanged
+[PMID:29599115 "Instead, in C. elegans the UPRmt upregulates the first dedicated enzyme of the pathway, HMG-CoA synthase (HMGS-1)."].
+These are regulatory and organism-level findings; none of them supports a new GO process
+term for the gene product, which is the target of each response rather than a participant
+in it (see the participation test in CLAUDE.md).
 
 ## Phylogeny (PTHR43323)
 
