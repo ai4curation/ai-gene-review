@@ -17,3 +17,5 @@ In PANTHER release 19.0, node PTN002731414 is AN17 in PTHR22588. It has no place
 In PANTHER release 19.0, node PTN002770636 is AN8 in PTHR24023. It has no placement in the PTHR24020 tree.
 
 In PANTHER release 19.0, node PTN002770818 is AN1189 in PTHR24023. It has no placement in the PTHR24020 tree.
+
+The 20 PTHR24020:SF14 (MATRILIN-4) leaves in PANTHER 19.0 do not form an exclusive clade. Their smallest containing node, PTN002770402, also contains three SF49 leaves. One daughter (PTN008601234) contains 17 SF14 leaves. Its sister (PTN009074691) contains the other three SF14 leaves together with the three SF49 leaves. Neither node represents the full SF14 membership, so the SF14 entry has no clade node identifier. [PANTHER release library](https://data.pantherdb.org/ftp/panther_library/current_release/)
