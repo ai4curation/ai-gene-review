@@ -13,3 +13,7 @@ Yao et al. connected recessive human MYORG variants to familial brain calcificat
 ## Source reconciliation
 
 QuickGO has two UniProt ISS nuclear membrane rows with mouse Q69ZQ1 in WITH/FROM. Their dates are 2017-09-19 and 2025-10-27. The seeded review combined them, so the review restores both dated assertions. The gene and PAINT family sources were checked against PANTHER release 19.0. Manual literature research used the three gene papers and representative family biochemistry after Falcon and its Perplexity fallback returned credential errors.
+
+## Localization assays
+
+Yao et al. imaged GFP-tagged MYORG in COS-7 cells and primary human astrocytes. Figure 2G shows colocalization with calnexin in both cell types. Datta et al. report similar nuclear-envelope localization for wild-type human NET37 and the D462A protein in transfected mouse myoblasts. The Results excerpts for these observations and for human complementation come from the full papers. [Yao et al., Fig. 2G](https://doi.org/10.1016/j.neuron.2018.05.037) · [Datta et al., Fig. 4B–D](https://pmc.ncbi.nlm.nih.gov/articles/PMC2785598/)
