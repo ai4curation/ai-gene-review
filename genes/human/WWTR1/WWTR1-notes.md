@@ -25,6 +25,6 @@ Guo et al. tested TAZ and YAP1 in separate add-back arms after kindlin-2 depleti
 
 Human PRRG4 residues 176–207 contain eight prolines. The LPSY contact sits in that region. In DVL2 the corresponding experimentally mapped PY sequence is QPPPY (564–568). [PRRG4 sequence](https://www.uniprot.org/uniprotkb/Q9BZD6/entry) · [DVL2 sequence](https://www.uniprot.org/uniprotkb/O14641/entry)
 
-Varelas et al. detected association of all three DVL paralogs with TAZ. Figure 3D maps the PDZ and PY contacts specifically in DVL2. The DVL1 and DVL3 experiments in Figure 3A used whole proteins [PMID:20412773].
+Varelas et al. detected association of all three full-length DVL paralogs with TAZ (Fig. 3A). Figure 3C maps the TAZ side of the DVL2 interaction and Figure 3D maps the DVL2 side. The kinase and DVL experiments are indexed by panel in the [manual evidence review](WWTR1-deep-research-manual.md). [Varelas et al., 2010](https://pubmed.ncbi.nlm.nih.gov/20412773/)
 
 The human YAP1 GOA export lacks GO:0071260. Its review proposes that process on separate evidence of force-induced YAP nuclear entry. The WWTR1 proposal rests on the TAZ-specific matrix-stiffness experiment above. [Elosegui-Artola et al., 2017](https://doi.org/10.1016/j.cell.2017.10.008)
