@@ -21,6 +21,11 @@ count from the file's length, which makes the comparison an identity. Both
 hold for the builds oaklib downloads, where truncation leaves those header
 fields alone.
 
+Whole is not complete: each database found is checked, never that the set holds
+every ontology the week will need. A run that fetched GO and died before CHEBI
+leaves one whole go.db and passes, and the week's entry then lacks CHEBI, which
+is the repeated-resolve cost the workflow comment already prices.
+
 Exits 0 when every database is whole, 1 otherwise, naming what was wrong on
 stderr.
 """
