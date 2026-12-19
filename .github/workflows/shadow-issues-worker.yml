@@ -307,10 +307,14 @@ jobs:
             --title "$(head -n1 "$PR_DIR/title.txt")" --body-file "$PR_DIR/body.md"
 
       # A failed run loses its work with the runner: the shadow branch was never
-      # pushed. Save it as an artifact. To recover, download the artifact, then
+      # pushed. Save it as an artifact. To recover, download the artifact and, in
+      # a full (not shallow) clone, run
       #   git fetch origin main
       #   git fetch branch.bundle 'refs/heads/shadow/*:refs/heads/shadow/*'
-      # and push the branch and open the PR from title.txt and body.md by hand.
+      #   git log --format=%B origin/main..shadow/<name> > commit-messages.txt
+      #   just check-upstream-refs title.txt body.md commit-messages.txt
+      # A guard failure is one way the publish step fails, so never skip that
+      # check. Then push the branch and open the PR from title.txt and body.md.
       - name: Bundle unpublished work
         id: bundle
         if: ${{ failure() && !inputs.dry_run }}
@@ -323,12 +327,24 @@ jobs:
             shadow/*) ;;
             *) echo "No shadow/* branch checked out; nothing to save."; exit 0 ;;
           esac
-          if [ -z "$(git log --oneline origin/main..HEAD)" ]; then
-            echo "Branch $branch has no commits beyond main; nothing to save."; exit 0
+          # Fail safe: without origin/main, bundle the whole branch.
+          range="$branch"
+          if git rev-parse --verify -q origin/main >/dev/null; then
+            if [ -z "$(git log --oneline "origin/main..$branch")" ]; then
+              echo "Branch $branch has no commits beyond main; nothing to save."; exit 0
+            fi
+            range="origin/main..$branch"
+          else
+            echo "::warning::origin/main not found; bundling all of $branch"
           fi
           mkdir -p "$PR_DIR"
-          git bundle create "$PR_DIR/branch.bundle" "origin/main..$branch"
+          git bundle create "$PR_DIR/branch.bundle" "$range"
           echo "branch=$branch" >> "$GITHUB_OUTPUT"
+          {
+            echo "### Unpublished work saved"
+            echo "Branch \`$branch\` was not pushed. Download the \`unpublished-shadow-branch\`"
+            echo "artifact and follow the recovery steps in the workflow file."
+          } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload unpublished work
         if: ${{ failure() && steps.bundle.outputs.branch != '' }}
