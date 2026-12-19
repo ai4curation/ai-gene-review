@@ -6,7 +6,9 @@ The position-54 reaction has its own Rhea entry (RHEA:57876). QuickGO's is_a des
 
 Nuclear PUS10 has separable RNA-binding functions. Song et al. found that it directly bound primary microRNAs and associated with the microprocessor. Catalytic activity was dispensable for this processing step. Mukhopadhyay et al. found selective binding of nuclear PUS10 to unmodified tRNAs and inhibition of TRUB1-mediated U55 modification on those substrates. The assays distinguish compartment-specific protein pools without assigning separate human splice products. [Primary miRNA study](https://pubmed.ncbi.nlm.nih.gov/31819270/) · [Nuclear tRNA binding](https://pubmed.ncbi.nlm.nih.gov/33023933/)
 
-Jana et al. observed predominantly nuclear protein before TRAIL stimulation and redistribution to mitochondria during apoptosis. The mitochondrial observation is conditional and does not establish tRNA modification there. [Primary localization study](https://pubmed.ncbi.nlm.nih.gov/28981101/)
+Aza-Blanc et al. identified DOBI (PUS10) in an RNAi screen for factors required for TRAIL signaling through mitochondria. Park et al. reported that reducing DOBI expression attenuated TRAIL signaling and that caspases could cleave recombinant DOBI. They proposed cooperation with tBid as a possible mechanism. [RNAi screen](https://pubmed.ncbi.nlm.nih.gov/14527409/) · [DOBI cleavage study](https://pubmed.ncbi.nlm.nih.gov/19712588/)
+
+Jana et al. observed mitochondrial recruitment after TRAIL exposure and measured lower caspase-3 activity and less cytochrome c and SMAC release in PUS10-depleted cells. Figure 7 shows that procaspase-8 and BID were cleaved in both control and PUS10-depleted PC3 cells. The data support a contribution to amplification of apoptosis. They leave the molecular step performed by PUS10, and the requirement for its cleavage in cells, open. This mitochondrial recruitment occurs under a different condition from basal tRNA modification in cytoplasmic extracts. [Signaling and localization study](https://pubmed.ncbi.nlm.nih.gov/28981101/)
 
 ## Family and interaction evidence
 
