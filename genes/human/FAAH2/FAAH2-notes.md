@@ -20,3 +20,11 @@ I mapped UniProt Q6GMR7 Lys131, Ser206 and Ser230 to alignment columns 122, 197 
 The release 19.0 tree has 102 persistent node IDs. None has a node-level annotation in the 2026-08-28 PAINT IBD file. The human GOA table contains no IBA row.
 
 The Falcon and Perplexity research providers were unavailable. These notes draw on the primary studies and the release 19.0 alignment.
+
+### Evidence checked against the primary studies
+
+Wei et al. Figure 4B and Table 2 identify oleoylethanolamide (18:1) as the favored N-acylethanolamine in the human FAAH2 panel. Anandamide is the 20:4 comparator. The same study measured breakdown of the primary amide oleamide, a substrate for the existing GO term “fatty acid primary amide catabolic process” (GO:0062127). [Wei et al., Figure 4 and Table 2](https://doi.org/10.1074/jbc.M606646200) · [GO:0062127](https://www.ebi.ac.uk/QuickGO/term/GO:0062127)
+
+QuickGO returned no annotations to GO:0062127 across all taxa, using both exact and descendant searches. The same search returned annotations for its parent GO:0062126 and IDA annotations to GO:0070291 on the plant N-acylethanolamine hydrolases G7ISB0 and Q0JFH7. GO:0062127 therefore supplies process context for the measured oleamide reaction in the core summary. The gene review proposes a new GOA row only for GO:0070291, for which same-role comparators could be verified.
+
+The family alignment table records one row per PANTHER 19.0 leaf. For each leaf, its subfamily, species, accession and persistent node come from the release tree. The three letters are the match states in columns 122, 197 and 221 of the released PTHR43372 alignment. A hyphen denotes a gap at that column. The human sequence aligns unambiguously to Lys131, Ser206 and Ser230 in UniProt sequence version 1. The lancelet entry has KSI. The four gapped rows retain the nucleophile and have incomplete charge-relay coverage. [PANTHER 19.0 source archive](https://data.pantherdb.org/ftp/downloads/TreeGrafter/PANTHER19.0_data.tar.gz) · [PTHR43372 alignment extract](../../../interpro/panther/PTHR43372/PTHR43372-catalytic-site.tsv)
