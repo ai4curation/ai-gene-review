@@ -20,8 +20,26 @@ UniRule UR000375786 (version 16, MF_03157) still includes GO:0046496. QuickGO ma
 
 The pinned GO snapshot contains the parent GO:0110051 (metabolite repair). The structured review uses that parent. QuickGO lists GO:7770130 (NAD(P)HX repair) as its child. [Current repair term and definition](https://www.ebi.ac.uk/QuickGO/term/GO:7770130)
 
+QuickGO returned the following active term on 2026-12-19. [QuickGO record](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:7770130)
+
+> GO:7770130 — NAD(P)HX repair
+
+> A metabolite repair process in which NADHX and NADPHX, the redox-inactive hydrated derivatives of NADH and NADPH that form spontaneously or by enzymatic side reactions, are converted back to NADH and NADPH. The (R)-epimers are first converted to the (S)-epimers by NAD(P)HX epimerase, and (S)-NAD(P)HX is then dehydrated by an ATP- or ADP-dependent NAD(P)HX dehydratase.
+
+## Human targeting forms
+
+NP_001229811.1 encodes the 329-residue mitochondrial precursor (mNAXD), also represented by the unreviewed UniProtKB accession A0A7P0T9D8. Initiation at the downstream Met3 start yields the 298-residue cytosolic enzyme (cNAXD), corresponding to residues 32–329 of NP_001229811.1. The supplement to Van Bergen et al. distinguishes this internal translation start from alternative first exons. The 347-residue spNAXD precursor with a signal peptide is NP_001229810.1 (Q8IW45-1). NP_060680.2 (Q8IW45-2) shares the signal-peptide sequence but differs at its C terminus. The targeting experiment on spCARKD does not establish the localization of this extended human product. [Van Bergen et al., supplementary material, pp. 48–49](https://orbilu.uni.lu/bitstream/10993/37920/1/VanBergen%20et%20al%20-%202018%20-%20NAXD%20deficiency_authors%20post-print.pdf#page=48)
+
+The HAP1 study used the same human cDNA (NM_001242882.1) for both rescue constructs. The four named products in reviewed Q8IW45 have lengths 347, 390, 126 and 237 residues. None is the 298-residue cytosolic product. The review assigns cytosol to the functional class and leaves the UniProt isoform accession unassigned. [Human rescue study](https://pubmed.ncbi.nlm.nih.gov/39789421/) · [UniProtKB record and sequences](https://www.uniprot.org/uniprotkb/Q8IW45/entry)
+
+## Interaction evidence
+
+The gene-local interaction table extracts MITAB columns 1, 2, 9 and 14 from the IntAct Q8IW45 query. Each line is one representative interaction record for an exact NAXD–partner–publication combination, retaining partner isoform identifiers. For two GOA rows, the retrieved IntAct data identify the pair in other studies but do not establish that pair in the row's own publication. [IntAct MITAB query](https://www.ebi.ac.uk/Tools/webservices/psicquic/intact/webservices/current/search/query/id:Q8IW45?format=tab25)
+
 ## Family scope
 
 The PANTHER 19.0 tree contains 156 proteins. Matching every persistent node against the complete 2026-08-28 PAINT IBD.gaf recovers four gains at three nodes. The family-local bacterial domain table joins all 34 bacterial tree accessions to their UniProt Pfam cross-references. All 34 carry PF01256. Twenty-seven also carry PF03853 (YjeF_N), which supplies the epimerase module in bifunctional proteins. The four Bacilli below PTN001758654 have only PF01256. Three other single-domain proteins lie elsewhere in the bacterial tree. [E. coli domain biochemistry](https://pubmed.ncbi.nlm.nih.gov/21994945/) · [Bacillus enzyme and Thermotoga fusion](https://pubmed.ncbi.nlm.nih.gov/22940582/)
+
+In PANTHER 19.0, PTN001758654 is the common ancestor of Q8DQD2 on daughter PTN001758655 and P94368, Q2G2P8 and Q8Y6R2 on daughter PTN001758656. These are its only four leaves.
 
 The family release and the reviewed UniProt records were consulted directly because the InterPro PANTHER entry endpoint returned 404. Manual literature review used primary papers after the configured research provider was unavailable.
