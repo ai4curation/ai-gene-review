@@ -31,3 +31,5 @@ The pathway's hasEvent list directly contains the MCAT reaction. The catalyst ac
 | Parent stable ID | Parent display name | Child stable ID | Child display name |
 | --- | --- | --- | --- |
 | R-HSA-77289 | Mitochondrial Fatty Acid Beta-Oxidation | R-HSA-8933547 | MCAT transfers Mal from Mal-CoA to NDUFAB1 |
+
+Reactome returns one ancestor path for R-HSA-8933547, through R-HSA-77289 (Mitochondrial Fatty Acid Beta-Oxidation) to R-HSA-8978868 (Fatty acid metabolism). Reparenting the reaction directly to the latter pathway would preserve its place in lipid metabolism. [Reaction ancestors](https://reactome.org/ContentService/data/event/R-HSA-8933547/ancestors) · [Fatty acid metabolism](https://reactome.org/content/detail/R-HSA-8978868)
