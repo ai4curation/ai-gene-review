@@ -18,10 +18,11 @@ from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from datetime import date
 from pathlib import Path
-from typing import Callable, Iterator, Optional
+from typing import Any, Callable, Iterator, Optional
 
 import csv
 import hashlib
+import json
 import re
 import requests
 import yaml
@@ -197,10 +198,36 @@ def minerva_json_to_model(raw: dict) -> Model:
     return MinervaWrapper().minerva_object_to_model(raw)
 
 
+def canonical_order(value: Any) -> Any:
+    """Sort every list in a JSON-like tree, recursively; keep mapping key order.
+
+    The live Minerva JSON does not list individuals in a stable order, so the
+    same model can serialize differently from one day to the next. No list in a
+    GO-CAM model carries meaning in its order, so sorting each one (by the
+    element's canonical JSON) makes the cached YAML a function of content only.
+    A review pins the SHA-256 of this file, so stability here is what keeps an
+    unchanged model from looking changed.
+
+    Examples:
+        >>> canonical_order({"b": [{"id": "z"}, {"id": "a"}], "a": [3, 1, 2]})
+        {'b': [{'id': 'a'}, {'id': 'z'}], 'a': [1, 2, 3]}
+    """
+    if isinstance(value, dict):
+        return {key: canonical_order(item) for key, item in value.items()}
+    if isinstance(value, list):
+        items = [canonical_order(item) for item in value]
+        return sorted(items, key=lambda item: json.dumps(item, sort_keys=True))
+    return value
+
+
 def model_to_yaml(model: Model) -> str:
-    """Serialize a :class:`Model` to canonical YAML (omitting null fields)."""
+    """Serialize a :class:`Model` to canonical YAML (omitting null fields).
+
+    Lists are put in :func:`canonical_order`, so the output depends only on the
+    model's content, not on upstream ordering.
+    """
     return yaml.dump(
-        model.model_dump(exclude_none=True, mode="json"),
+        canonical_order(model.model_dump(exclude_none=True, mode="json")),
         sort_keys=False,
         allow_unicode=True,
     )
@@ -409,21 +436,36 @@ def build_gene_index(
     return out
 
 
-def content_sha256(path: Path) -> str:
-    """Return the SHA-256 hex digest of a cached file's bytes.
+def content_digest(data: Any) -> str:
+    """SHA-256 of a model's content, independent of list order and layout.
 
-    This is the version identity a GO-CAM review pins (``reviewed_version``):
-    the ``-src.yaml`` serialization is deterministic, so an unchanged model
-    always hashes the same.
+    Examples:
+        >>> content_digest({"a": [2, 1]}) == content_digest({"a": [1, 2]})
+        True
+        >>> content_digest({"a": [1]}) == content_digest({"a": [2]})
+        False
+    """
+    canonical = json.dumps(canonical_order(data), sort_keys=True, ensure_ascii=False)
+    return hashlib.sha256(canonical.encode("utf-8")).hexdigest()
+
+
+def content_sha256(path: Path) -> str:
+    """Content digest of a cached ``-src.yaml`` (see :func:`content_digest`).
+
+    This is the version identity a GO-CAM review pins (``reviewed_version``).
+    It hashes the parsed content, not the bytes, so a model that upstream
+    merely re-ordered, or a file written by an older serializer, keeps its
+    identity.
 
     Examples:
         >>> import tempfile
-        >>> p = Path(tempfile.mkdtemp()) / "m-src.yaml"
-        >>> _ = p.write_text("id: gomodel:m\\n")
-        >>> len(content_sha256(p))
-        64
+        >>> d = Path(tempfile.mkdtemp())
+        >>> _ = (d / "a.yaml").write_text("objects: [x, y]\\n")
+        >>> _ = (d / "b.yaml").write_text("objects:\\n- y\\n- x\\n")
+        >>> content_sha256(d / "a.yaml") == content_sha256(d / "b.yaml")
+        True
     """
-    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+    return content_digest(yaml.safe_load(Path(path).read_text()))
 
 
 def retrying_session(total: int = 5) -> requests.Session:
@@ -574,14 +616,14 @@ def apply_refresh(
             continue
         out = src_path(mid, cache_dir)
         text = model_to_yaml(model)
-        old = out.read_text() if out.exists() else None
-        if old is None:
+        old_digest = content_sha256(out) if out.exists() else None
+        if old_digest is None:
             summary.added.append(mid)
-        elif old != text:
+        elif old_digest != content_digest(yaml.safe_load(text)):
             summary.changed.append(mid)
         else:
-            summary.unchanged += 1
-        if old != text:
+            summary.unchanged += 1  # same content: leave the file as it is
+        if mid in summary.added or mid in summary.changed:
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_text(text)
         summary.production += 1

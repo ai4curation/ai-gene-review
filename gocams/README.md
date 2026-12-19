@@ -75,7 +75,7 @@ A GO-CAM review pins the version it assessed:
 model: gomodel:568b0f9600000284
 reviewed_version:
   date_modified: '2026-06-08'
-  content_sha256: 502cea36...   # SHA-256 of the -src.yaml the reviewer read
+  content_sha256: 95d58164...   # SHA-256 of the -src.yaml content the reviewer read
 ```
 
 `just seed-gocam-review` writes the pin; `just pin-gocam-reviews` adds it to

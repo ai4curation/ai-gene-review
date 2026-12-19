@@ -176,3 +176,16 @@ def test_cli_pin(reviewed_cache):
     )
     assert result.exit_code == 0, result.output
     assert "Pinned 0 of 1" in result.output
+
+
+def test_upstream_reordering_is_not_a_change(raw, reviewed_cache):
+    """Live JSON lists individuals in no stable order; that must not outdate a review."""
+    shuffled = copy.deepcopy(raw)
+    shuffled["individuals"] = list(reversed(shuffled["individuals"]))
+    shuffled["facts"] = list(reversed(shuffled["facts"]))
+    before = src_path(MID, reviewed_cache).read_bytes()
+    summary = apply_refresh({MID: shuffled}, cache_dir=reviewed_cache)
+    assert summary.unchanged == 1 and not summary.changed
+    assert src_path(MID, reviewed_cache).read_bytes() == before
+    path = review_path(MID, reviewed_cache)
+    assert review_freshness(path, reviewed_cache).freshness == Freshness.CURRENT

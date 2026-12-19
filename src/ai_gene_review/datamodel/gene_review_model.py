@@ -6316,12 +6316,12 @@ class GoCamReview(ConfiguredBaseModel):
 
 class GoCamModelVersion(ConfiguredBaseModel):
     """
-    Identifies one cached version of a GO-CAM model: its upstream modified date and the SHA-256 of the gocams/<model_id>/<model_id>-src.yaml the reviewer read. The hash is the identity; an earlier version can be recovered from Git history by matching it.
+    Identifies one cached version of a GO-CAM model: its upstream modified date and a SHA-256 digest of the content of the gocams/<model_id>/<model_id>-src.yaml the reviewer read. The digest is the identity; an earlier version can be recovered from Git history by matching it.
     """
     linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://ai4curation.io/ai-gene-review'})
 
     date_modified: Optional[str] = Field(default=None, description="""The model's date_modified as recorded in the cached -src.yaml.""", json_schema_extra = { "linkml_meta": {'domain_of': ['GoCamModelVersion']} })
-    content_sha256: str = Field(default=..., description="""SHA-256 hex digest of the cached -src.yaml bytes.""", json_schema_extra = { "linkml_meta": {'domain_of': ['GoCamModelVersion']} })
+    content_sha256: str = Field(default=..., description="""SHA-256 hex digest of the parsed -src.yaml content in canonical form (every list sorted, keys sorted, as JSON), so re-ordering or re-serializing an unchanged model does not change it. Computed by ai_gene_review.etl.gocam.content_sha256.""", json_schema_extra = { "linkml_meta": {'domain_of': ['GoCamModelVersion']} })
 
     @field_validator('date_modified')
     def pattern_date_modified(cls, v):
