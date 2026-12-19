@@ -8,7 +8,7 @@ Results, Figure 6C. [PMID 25970403](https://pmc.ncbi.nlm.nih.gov/articles/PMC443
 
 ## Li et al. (2024)
 
-Results, Figures S7C–E. [PMID 38742885](https://pmc.ncbi.nlm.nih.gov/articles/PMC11237595/)
+Figure S7E labels the Golgi channel “Golgi-mRuby3.” Table S2 uses the same name. Shi and Lin, cited for the marker set, identify the Golgi protein as Gmt1 (Vrg4). The overlay supports localization at the organelle level. [Li et al., supplementary Figure S7E and Table S2](https://pmc-oa-opendata.s3.amazonaws.com/PMC11237595.1/mbio.00920-24-s0001.pdf) · [Shi and Lin, Golgi marker](https://pmc.ncbi.nlm.nih.gov/articles/PMC11228865/)
 
 > most of Chs3-mNG puncta localized to Golgi
 
@@ -18,7 +18,7 @@ Results, Figures S7C–E. [PMID 38742885](https://pmc.ncbi.nlm.nih.gov/articles/
 
 Abstract. [PMID 16102007](https://pubmed.ncbi.nlm.nih.gov/16102007/)
 
-> the chitin synthase Chs3, the transcriptional coactivator Mbf1
+> the chitin synthase Chs3
 
 ## Hole et al. (2020)
 
