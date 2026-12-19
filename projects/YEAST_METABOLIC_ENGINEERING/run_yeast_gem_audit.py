@@ -132,25 +132,48 @@ def eval_gpr_ast_eflux(
     node: ast.AST | None,
     expr_map: dict[str, float],
     default_missing: float = 1.0,
+    or_reduce: str = "sum",
 ) -> float:
-    """Evaluate effective reaction capacity from a GPR AST node (And=min, Or=sum)."""
+    """Evaluate effective reaction capacity from a GPR AST node.
+
+    ``and`` is always ``min``. ``or`` is ``sum`` (isozymes add capacity) or
+    ``max`` (the best isozyme sets the bound, as in ChatGEM's E-Flux script).
+    Both are used in the E-Flux literature; neither is a parsing error.
+
+    >>> body = ast.parse("A or B", mode="eval").body
+    >>> eval_gpr_ast_eflux(body, {"A": 0.2, "B": 0.3})
+    0.5
+    >>> eval_gpr_ast_eflux(body, {"A": 0.2, "B": 0.3}, or_reduce="max")
+    0.3
+    """
     if node is None:
         return default_missing
     if isinstance(node, ast.Expression):
-        return eval_gpr_ast_eflux(node.body, expr_map, default_missing)
+        return eval_gpr_ast_eflux(node.body, expr_map, default_missing, or_reduce)
     if isinstance(node, ast.Name):
         return float(expr_map.get(node.id, default_missing))
     if isinstance(node, ast.BoolOp):
-        vals = [eval_gpr_ast_eflux(v, expr_map, default_missing) for v in node.values]
+        vals = [
+            eval_gpr_ast_eflux(v, expr_map, default_missing, or_reduce)
+            for v in node.values
+        ]
         if isinstance(node.op, ast.And):
             return min(vals)
         if isinstance(node.op, ast.Or):
-            return sum(vals)
+            return {"sum": sum, "max": max}[or_reduce](vals)
     raise ValueError(f"Unsupported GPR AST node: {ast.dump(node)}")
 
 
 def chatgem_buggy_eflux_parser(gpr_str: str, expr_map: dict[str, float]) -> float:
-    """Reproduce the regex/stack GPR evaluation bug in ChatGEM 46._automatic_E_flux.py."""
+    """Reproduce the regex/stack GPR evaluation in ChatGEM 46._automatic_E_flux.py.
+
+    ChatGEM scores ``and`` as ``min`` and ``or`` as ``max`` within each
+    parenthesis-delimited piece, then returns ``max`` over the pieces, so the
+    operator joining the pieces is lost (an outer ``and`` becomes ``or``).
+
+    >>> chatgem_buggy_eflux_parser("(A or B) and C", {"A": 0.2, "B": 0.3, "C": 0.9})
+    0.9
+    """
     if not gpr_str.strip():
         return 1.0
     tokens = [t.strip() for t in re.split(r"\(|\)", gpr_str) if t.strip()]
@@ -165,7 +188,7 @@ def chatgem_buggy_eflux_parser(gpr_str: str, expr_map: dict[str, float]) -> floa
             genes = [g.strip() for g in token.split("or") if g.strip()]
             vals = [expr_map.get(g, 0.0) for g in genes]
             if vals:
-                stack.append(sum(vals))
+                stack.append(max(vals))
         else:
             if token in expr_map:
                 stack.append(expr_map[token])
@@ -747,15 +770,21 @@ def run_ast_eflux_comparison(model: cobra.Model) -> dict[str, Any]:
     ]:
         rxn = cobra.Reaction("TEST")
         rxn.gene_reaction_rule = gpr_str
-        ast_val = eval_gpr_ast_eflux(rxn.gpr.body, test_expr, default_missing=0.0)
+        ast_max = eval_gpr_ast_eflux(
+            rxn.gpr.body, test_expr, default_missing=0.0, or_reduce="max"
+        )
+        ast_sum = eval_gpr_ast_eflux(
+            rxn.gpr.body, test_expr, default_missing=0.0, or_reduce="sum"
+        )
         buggy_val = chatgem_buggy_eflux_parser(gpr_str, test_expr)
         parser_tests.append(
             {
                 "case": label,
                 "gpr": gpr_str,
-                "correct_ast_capacity": round(ast_val, 4),
+                "ast_capacity_or_max": round(ast_max, 4),
                 "chatgem_regex_capacity": round(buggy_val, 4),
-                "discrepancy": round(abs(ast_val - buggy_val), 4),
+                "parser_error": round(buggy_val - ast_max, 4),
+                "ast_capacity_or_sum": round(ast_sum, 4),
             }
         )
 
@@ -763,6 +792,13 @@ def run_ast_eflux_comparison(model: cobra.Model) -> dict[str, Any]:
         "input_levels_note": (
             "Synthetic per-gene levels chosen to exercise the parsers; they are "
             "not measured expression data and support no biological conclusion."
+        ),
+        "comparison_note": (
+            "parser_error compares ChatGEM's regex parser with an AST evaluator "
+            "using ChatGEM's own conventions (and=min, or=max), so it isolates "
+            "the parsing bug. ast_capacity_or_sum uses the alternative or=sum "
+            "convention; differences between the two AST columns are a choice "
+            "of convention, not a bug."
         ),
         "synthetic_input_levels": test_expr,
         "gpr_parser_benchmark": parser_tests,
