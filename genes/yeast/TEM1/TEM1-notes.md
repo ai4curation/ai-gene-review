@@ -118,8 +118,8 @@ local cache and are therefore not cited in `supported_by`.
 - Comparator checks: GO:0140281 sits under GO:0032467 positive regulation of cytokinesis;
   budding-yeast genes DBF20, MNN10, BNI4, SHS1 are annotated to GO:0000917 division septum
   assembly, so the term is in use for *S. cerevisiae*.
-- No NEW terms proposed. The MEN-initiating function is fully covered by the accepted/modified
-  rows; a `positive regulation of cytokinesis` annotation would duplicate the IBA already kept.
+- The retained septum-assembly IBA already covers the cytokinesis output. See the December review
+  below for the representation of the MEN itself.
 - GO-CAM index: no production GO-CAM contains TEM1 (checked `gocams/index.tsv`).
 - Module `metaphase_anaphase_transition_and_mitotic_exit.yaml` types Tem1 as GO:0003924 with
   process GO:0007096; the core_functions here are consistent (GO:0003924; GO:0031536 is the
@@ -155,3 +155,18 @@ The authors place this step at the start of the mitotic exit network and link re
 downstream kinases to timely mitotic exit. The two replacement processes on the SGD IDA preserve
 the measured localization step and its cell-cycle outcome. Figure 6D compares exit timing in one-pole and two-pole cells. The delay measured there is a
 spindle-pole-number phenotype. The Tem1 GTPase and downstream Cdc14 release are also represented in the budding-yeast MEN module. [Campbell et al., Figure 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC7185974/#F4) · [Mitotic exit module](../../../modules/metaphase_anaphase_transition_and_mitotic_exit.yaml)
+
+QuickGO checks on 2026-12-19:
+
+- GO:0003925 (G protein activity), the proposed replacement on the Cdc15 binding row, is current
+  and has unrestricted usage. [QuickGO term record](https://www.ebi.ac.uk/QuickGO/term/GO:0003925)
+- The `is_a`/`part_of` ancestry includes GO:0031578 → GO:0000075 → GO:0035556. Both GO:0031536
+  and GO:0140281 have GO:0090068 as an ancestor. These paths support the two broad ARBA judgments.
+  [Checkpoint ancestors](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0031578/ancestors?relations=is_a,part_of) · [Cell-cycle ancestors](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0031536,GO:0140281/ancestors?relations=is_a,part_of)
+
+Searching QuickGO for “mitotic exit network” and “MEN signaling” found GO:0160065, a
+cellular component for the SIN/MEN signaling complex. The search returned no BP naming the
+budding-yeast MEN. For this gene the two BP annotations record the experimentally supported
+recruitment step and mitotic-exit outcome, and the module records how Tem1 acts within the named
+pathway. Together these capture the evidence on Tem1 without a new BP term request.
+[GO:0160065](https://www.ebi.ac.uk/QuickGO/term/GO:0160065) · [Mitotic exit module](../../../modules/metaphase_anaphase_transition_and_mitotic_exit.yaml)
