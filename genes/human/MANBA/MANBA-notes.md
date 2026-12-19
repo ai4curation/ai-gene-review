@@ -31,6 +31,8 @@ from ai_gene_review.etl.panther_release import (
 release = PantherRelease(DEFAULT_DB)
 family = "PTHR43730"
 tree = release.tree(family)
+btman2a = tree.find_leaf("UniProtKB:Q8AAK6")
+assert (btman2a, tree.subfamily_of[btman2a]) == ("AN121", "PTHR43730:SF1")
 alignment = release.alignment(family)
 human = tree.find_leaf("UniProtKB:O00462")
 sequence = release.sequences(family)[tree.nodes[human].long_id]
@@ -44,3 +46,5 @@ for leaf in tree.leaves_below(tree.root):
         print(tree.leaf(leaf), residues)
 print([col + 1 for col in columns], counts)
 ```
+
+The mature MANBA chain spans residues 18–879 after signal peptide cleavage. UniProt annotates no transmembrane or lipid anchor. The compartment fields on the Reactome input and output entities specify membranes, but the event reports no MANBA-specific membrane-binding assay. A peripheral association remains possible. Neither compartment assignment establishes azurophil granule lumen localization. [UniProt O00462](https://www.uniprot.org/uniprotkb/O00462/entry) · [Granule entity](https://reactome.org/content/detail/R-HSA-6799128) · [Plasma membrane entity](https://reactome.org/content/detail/R-HSA-6806257)
