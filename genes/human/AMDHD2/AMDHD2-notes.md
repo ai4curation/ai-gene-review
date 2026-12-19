@@ -2,7 +2,7 @@
 
 ## Substrate identity and reaction direction
 
-Bergfeld et al. tested GlcNAc-6-P and GlcNGc-6-P side by side with purified recombinant human enzyme. Figure 5 reports “Enzymatic activity of the recombinant human GlcNAc-6-P deacetylase was observed toward both tested substrates.” The products share GlcN-6-P, with release of acetate or glycolate according to the N-acyl group. In human THP-I cells, tracer from ManNGc and GlcNGc reached downstream products. The GlcNAc-6-P assay supports participation in Neu5Ac catabolism; flux from Neu5Ac itself was not measured. [Bergfeld et al., Figure 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC3436522/)
+Bergfeld et al. report that Neu5Gc degradation proceeds through GlcNGc-6-P, releasing glycolate and glucosamine 6-phosphate. They tested recombinant human enzymes and traced radiolabeled pathway intermediates in cultured human cells. The abstract does not distinguish the individual enzyme assays or quantify flux from Neu5Ac. UniProt attributes the N-acetyl-specific EC 3.5.1.25 reaction to this publication, and Kroef et al. independently establish that reaction for human AMDHD2. [Bergfeld et al., abstract](https://pubmed.ncbi.nlm.nih.gov/22692205/) · [Kroef et al.](https://elifesciences.org/articles/69223)
 
 Kroef et al. identified the catalytic zinc and a dimeric human active site. Their substrate panel tested GlcNAc-6-P against its C4 epimer and its 6-sulfated analogue. Re-expression of wild-type human protein lowered UDP-GlcNAc in knockout mouse embryonic stem cells. The D294A control failed to do so. These results distinguish the negative regulatory branch from the four forward reactions that synthesize UDP-GlcNAc. [Kroef et al., Figures 2 and 3](https://elifesciences.org/articles/69223)
 
