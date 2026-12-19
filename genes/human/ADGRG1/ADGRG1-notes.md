@@ -1,0 +1,39 @@
+# ADGRG1 curation notes
+
+## 2026-12-19
+
+ADGRG1/GPR56 is human Q9Y653 (HGNC:4512). UniProt describes five protein isoforms: canonical isoform 1, S1/isoform 2, S2/isoform 3, S3/isoform 4 and S4/isoform 5. Protein isoforms must be distinguished from alternative promoter/5-prime transcript usage. The 2022 structural study used Q9Y653-2, whereas the 2024 coupling study explicitly used full-length human variant 1.
+
+The molecular synthesis is one membrane GPCR signaling unit, prominently coupling to G12/13–Rho. Collagen III-dependent migration/Rho assays, human receptor coupling assays and human platelet data converge on that mechanism [PMID:21768377; PMID:39231834; PMID:33097663]. Gs coupling in heterologous basal assays and Gi responses in human platelets prevent an exclusive G12/13 claim; they do not require separate cores. The receptor activates heterotrimeric G proteins; downstream RhoGEFs activate Rho. Ligand recognition and the cellular contexts are summarized within that receptor activity.
+
+GAIN self-cleavage is receptor processing, not evidence for an extracellular-protease core. Cleavage, NTF dissociation and tethered-agonist sequence integrity are distinct variables. The 10C7 response persists in T383A but is lost when additional tethered-peptide residues are mutated [PMID:39231834]. In 2026 H381S mice, cerebellar development and male fertility were defective, platelet plugs were intermediate between WT and knockout, and tested P14 whole-brain MBP/PLP and unstressed adult cardiac measurements were preserved [PMID:42018412, "Gpr56 H381S mice produced intermediate-sized platelet plugs"]. This does not establish normal platelet function, complete myelin equivalence or universal peptide-independent signaling.
+
+Neural findings concern receptor-dependent tissue interfaces and precursor regulation. Mouse radial-glial endfeet and pial-basement-membrane findings explain the migration context [PMID:18509043]. Mouse OPC work identifies precursor proliferation/Rho signaling rather than direct receptor-mediated myelin synthesis [PMID:25607655]. Collagen III is a ligand in its own right. In the tested OPC response, TG2 acts with laminin, and catalytically defective TG2 fails to promote proliferation; the enzyme is TG2, not GPR56 [PMID:29809138]. This assay-specific laminin dependence is not asserted for every TG2 response in every cell type.
+
+S4/isoform 5 is retained as a distinct, bounded biological context. Isolated GAIN binds PS-exposing cells, whereas full NTF does not show the same interaction; lipid overlays also recognize several other lipids. Mouse deletion and selective S4-loss experiments support microglial engulfment/pruning [PMID:32452062; PMID:36336959]. They do not establish identical ligand recognition or signaling for every isoform. The human GO-CAM 68fac5ed00003609 already models Q9Y653-5 PS binding and synapse pruning with mouse orthology evidence (GO_REF:0000024; MGI:1340051). Absence of these two terms from the native seed does not imply a curator oversight. No extra synapse-pruning BP is added through the core section.
+
+The 17α-hydroxypregnenolone study is relevant but bounded: native PMID:39389061 is abstract-only, selected publisher Results were accessible, and PMID:42013855 is a verified published correction. The correction changes figure presentation/replacement panels and states that conclusions are unchanged; its body was inspected through official publisher-indexed text in the primary-source research, without independent raw-data reanalysis. NCBI PubMed EFetch rechecked the reciprocal ErratumIn/ErratumFor links on 2026-12-19. Neither retraction nor invalidation of the ligand result is established. Mouse liver protection is not direct evidence of normal human liver physiology. The existing human GO-CAM 67b1629100002643 represents GPCR/Rho signaling and a steroid/ferroptosis context; its ferroptosis association is explicitly mouse orthology evidence, while receptor activity cites PMID:35418682.
+
+One BIOLOGY knowledge gap concerns the activating ligand for GPR56 in Sertoli cells. The 2026 primary paper explicitly states that collagen-dependent activation in this cell type is unknown; receptor-loss and cleavage-deficient fertility phenotypes do not identify the ligand [PMID:42018412]. A targeted literature search on 2026-12-19 retrieved this explicit uncertainty and no primary evidence resolving it. The gap is a tissue-specific residual mechanism, not an unknown core activity or a missing curation step.
+
+Official QuickGO confirmed nonobsolete MF GO:0004930, BP GO:0160221 and CC GO:0005886 in the primary-source research. The direct parents of the first two are transmembrane signaling receptor activity (GO:0004888) and G protein-coupled receptor signaling pathway (GO:0007186), respectively. Both core MF/BP are already present in the native review. The GO-CAM models were read at the pinned repository revision. A Git search of modules for ADGRG1/GPR56/Q9Y653 found only prose about the COL3A1–GPR56 ligand relationship in collagen_ddr_signaling.yaml, whose activity unit concerns DDR receptors; it supplies no additional ADGRG1 core.
+
+Automated research-provider attempts failed; this synthesis uses canonical source records and inspected primary literature, with online-only versus native evidence distinguished. All 18 references in this core synthesis were checked against NCBI PubMed EFetch on 2026-12-19, including exact titles and correction/update links. Core functions summarize the receptor mechanism rather than repeating every retained tissue/process annotation. No new annotation or process assertion is introduced by this core candidate.
+
+## Annotation assessment
+
+All 93 native identities remain unchanged. No NEW or REMOVE assertion is proposed. Twenty distinct PMID36115835 partner contexts remain UNDECIDED pending verification of their exact supplementary-table cells; no absence/zero is interpreted as negative binding.
+
+Native publication caches were not changed. PMC3077623 full text was accessed through the web tool; its Fig5 supports adhesion promotion and its Fig4 discussion distinguishes mouse TG2 binding from human TG2. Native abstract-only papers and online-only evidence remain explicitly separate.
+
+PMID21349848 states that GPR56 bound mouse TG2 but not human TG2 in the reported assays (https://pmc.ncbi.nlm.nih.gov/articles/PMC3077623/, Results/Fig4). This limits universal human TG2 claims; later TG2+laminin OPC work is mouse evidence. No new canonical supporting_text was invented for this online observation.
+
+Supplement retrieval was bounded: EuropePMC PMC9482650 supplementaryFiles returned HTTP503; fullTextXML for PMC9482650/PMC3190698/PMC3077623 timed out, PMC3773505/PMC404030 returnedHTTP500; PMC9482650 and PMC404030 web views served access challenges. Main text and abstracts remained available locally. No source payload/archive was saved.
+
+## Source and phylogenetic provenance
+
+The 93 native annotation contexts and five UniProt products are preserved. Sources were fetched through the native workflow; no generated source was manually rewritten. Falcon authentication and Perplexity-lite quota failures produced no provider report; these notes document manual primary-source research.
+
+The native ADGRG1 phylogeny uses the official PANTHER 19 PTHR12011 tree, PAINT IBD records, and the retained tree-only SQLite export. It contains no alignment or residue-conservation analysis. Human self-seeding in PAINT is valid descendant evidence. The receptor, plasma-membrane and heparin inferences are judged against their ancestral nodes and the target clade, not donor counts.
+
+No new process annotation is proposed. Existing GO-CAM representations and term ancestry were inspected; physiological necessity is not treated as direct participation in every downstream outcome.
