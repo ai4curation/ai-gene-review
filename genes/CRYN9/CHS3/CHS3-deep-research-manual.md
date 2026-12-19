@@ -1,0 +1,9 @@
+# Evidence for H99 Chs3
+
+Banks et al. measured chitin and chitosan in cryptococcal cells. Loss of Chs3 reduces chitosan despite an increase in total chitin. Total chitin reflects several synthases. Baker et al. identify Cda1, Cda2 and Cda3 as the deacetylases and propose that Chs3 supplies their chitin substrate. Neither result measures turnover by purified H99 Chs3. [Banks et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC1287864/) · [Baker et al.](https://doi.org/10.1128/EC.00399-06)
+
+Santiago-Tirado et al. observed a rim of Chs3 at the cell surface and an intracellular pool. Li et al. identified most of the internal Chs3 puncta as Golgi-associated by comparison with fluorescent organelle markers. Their native-promoter control confirmed the punctate distribution in H99. These results describe localization. Only the plasma membrane is assigned as the site of wall chitin synthesis here. [Santiago-Tirado et al., Figure 6C](https://pmc.ncbi.nlm.nih.gov/articles/PMC4430228/#ppat.1004908.g006) · [Li et al., Figure 6 and Figure S7](https://pmc.ncbi.nlm.nih.gov/articles/PMC11237595/)
+
+For the septum assertion, the yeast donor and H99 evidence concern different structures and measurements. Shaw et al. assigned the chitin ring at bud emergence to yeast Chs3 and primary septum formation to yeast Chs2. The H99 Chs3 imaging resolves surface and internal pools, without assigning the protein to the septum. A division phenotype alone cannot locate the protein. [Shaw et al.](https://pubmed.ncbi.nlm.nih.gov/2050738/) · [H99 imaging](https://pmc.ncbi.nlm.nih.gov/articles/PMC4430228/) · [PANTHER comparison](CHS3-bioinformatics/RESULTS.md)
+
+A literature search for Cryptococcus neoformans, Chs3, septum, bud neck and Chs3-mCherry retrieved the H99 surface and internal-compartment imaging and comparative studies of budding yeast. The search did not identify a direct localization of H99 Chs3 to septal material.
