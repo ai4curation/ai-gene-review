@@ -86,11 +86,15 @@ PMID:23364476).
   NCKX5 and the other mouse Slc24a members. Worth a PAINT/MGI report. The phylo extract
   (2026-12-19) supports the removal rather than just failing to contradict it: PTN000090975 is
   the family root, a speciation node at LUCA with 206 leaves in 59 species and 13 subfamilies,
-  so the term is asserted family-wide. Nothing in the extract stands against the verdict —
-  `self_seed: false`, `target_in_seed_clade: false`, and by the tree the one seed is a paralog
-  (`paralogs: 1`, `one_to_one_orthologs: 0`), 15 steps below the node across 3 duplications and
-  1 horizontal-transfer node, 36% identity over 439 aligned columns. No PAINT loss is recorded
-  on any row, so the kept IBA rows are unaffected.
+  so the term is asserted family-wide. `self_seed: false` and `target_in_seed_clade: false`;
+  the only field leaning the other way is `seeds_on_target_branch: 1`, which is close to
+  vacuous because that branch holds 192 of 206 leaves. By the tree the one seed is a paralog
+  (`paralogs: 1`, `one_to_one_orthologs: 0`): slc24a5 is 15 steps below the node (3
+  duplications, 1 horizontal-transfer node), the seed leaf 21 steps, meeting at a duplication
+  node after Unikonts, with 36% identity over 439 aligned columns. The extract has
+  `paint_slice: false`, so PAINT losses were not checked for any kept IBA row; closing that
+  needs `just fetch-panther-paint PTHR10846` and a re-run of `just phylo`, which this
+  environment cannot reach.
 - NEW (both `acts_upstream_of_or_within`, IMP, PMID:16357253): GO:0048066 developmental
   pigmentation (also PMID:32274888) and GO:0032438 melanosome organization.
 - NEW (`located_in`, ISS from human NCKX5, PMID:29981211): GO:0032588 trans-Golgi network
