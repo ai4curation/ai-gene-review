@@ -17,6 +17,14 @@ GO-CAM index and the PANTHER PAINT file. No `*-deep-research-*.md` file was crea
 - Nuclear pool. CRL4-DCAF1 ubiquitylates and inhibits nuclear Lats1/2
   [PMID:25026211 "Here, we provide evidence that de-repressed CRL4DCAF1 targets Lats1 and 2 for ubiquitylation and inhibition in the nucleus and thus activates YAP-driven transcription and oncogenesis."].
 
+## Stretch, junctional tension and Hippo signaling
+
+Codelia et al. applied cyclic stretch to human MCF10A mammary epithelial cells. Stretch increased the association of LATS1 with its inhibitor LIMD1, and that change depended on JNK. Reducing LIMD1 expression suppressed the downstream YAP response. The kinase's change in binding provides a LATS1-specific readout in addition to YAP activation. [Codelia et al., 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC4160395/)
+
+Dutta et al. compared stretched and unstretched dense MCF10A monolayers. Static stretch increased recovery of LATS1 with TRIP6 (Fig. 3E) and recruitment of endogenous LATS1 to cell–cell contacts (Fig. 3F). TRIP6 depletion reduced junctional recruitment under stretch (Fig. 3G). Ibar et al. examined LATS1 and LATS2 separately and localized them to adherens junctions under tension. This pool is a site of tension-dependent kinase regulation. The studies leave open where LATS1 phosphorylates YAP during the response. [Dutta et al., 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5797958/) · [Ibar et al., 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5897721/)
+
+The human LATS1 and LATS2 GOA exports lack both cellular response to mechanical stimulus and adherens junction. For comparison, the human EMD review proposes the mechanical-response term from force-induced emerin phosphorylation, and VCL has experimental adherens-junction annotations. The LATS1 proposals rest on its own stretch-dependent binding and junctional localization. [EMD review](../EMD/EMD-ai-review.yaml) · [VCL annotations](../VCL/VCL-goa.tsv)
+
 ## Mitosis and cytokinesis (LATS1-specific literature)
 
 - Localization: centrosome in interphase, then spindle poles, spindle and midbody in mitosis
@@ -81,7 +89,7 @@ node-placement issue and does not decide the human rows.
 
 ## Decisions worth flagging
 
-- 35 `protein binding` rows. 26 were REMOVEd as uninformative. 9 were MODIFYed: kinase partners
+- 38 `protein binding` rows. 29 were REMOVEd as uninformative. 9 were MODIFYed: kinase partners
   (CDK1, CDK2, LIMK1, STK11, STK3, NUAK1) to protein kinase binding, SIAH2 to ubiquitin protein
   ligase binding, and ESR1 to nuclear receptor binding.
 - GO:0030331 obsolete nuclear estrogen receptor binding: MODIFY to GO:0016922.
