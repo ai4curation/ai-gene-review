@@ -4,7 +4,7 @@
 
 HPA048208 labels the nucleoplasm in A-431, A-549 and U2OS cells. The Human Protein Atlas rates this localization Supported. This is antibody staining of the protein. Reactome assigns the TSEN pre-tRNA cleavage event R-HSA-5696813 to nucleoplasm (GO:0005654, compartment 7660). The event record describes the reaction of the whole enzyme. [Human Protein Atlas](https://www.proteinatlas.org/ENSG00000170892-TSEN34/subcellular) · [Reactome event data](https://reactome.org/ContentService/data/query/R-HSA-5696813)
 
-Figure 3 shows GFP-HsSen34 in the nucleus of transiently transfected HeLa cells, with distinct spots in nucleoli. Paushkin and colleagues discuss possible cycling between nucleoplasm and nucleoli. Their images show localization of the tagged subunit at one time point. They do not measure trafficking rates or localize the cleavage reaction. The paper's published Figure 3 and caption were examined directly. Its repository cache contains the abstract. [Paushkin et al., Figure 3](https://doi.org/10.1016/S0092-8674(04)00342-3)
+UniProt cites PMID:15109492 for nuclear and nucleolar localization and describes the nucleolar residence as potentially transient. The repository copy of the paper contains its abstract. Neither the UniProt location nor the Human Protein Atlas staining establishes where pre-tRNA cleavage occurs. [Paushkin et al.](https://doi.org/10.1016/S0092-8674(04)00342-3)
 
 ## InterPro mappings
 
