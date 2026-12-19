@@ -1,0 +1,48 @@
+# Candidate substrate of the PP_2418–PP_2416 importer
+
+PP_2418 (binding protein), PP_2417 (permease) and PP_2416 (ATPase) are consecutive reverse-strand genes in KT2440. PP_2418 overlaps PP_2417 by four nucleotides. The arrangement matches the binding protein, permease and ATPase order of the S. meliloti cbtJKL locus. [KT2440 locus records](https://rest.kegg.jp/get/ppu:PP_2418+ppu:PP_2417+ppu:PP_2416) · [S. meliloti locus records](https://rest.kegg.jp/get/sme:SM_b20056+sme:SM_b20057+sme:SM_b20058)
+
+## Sequence comparison
+
+PP_2418 shares 172 identical residues over 333 aligned residue pairs with S. meliloti CbtJ (Q92XA6). PP_2417 shares 220 over 336 with CbtK (Q92XA5). Both proteins are closer to the corresponding CbtJKL components than to the tested E. coli cobalamin and ferric dicitrate importer components. Cheng et al. measured reduced radiocobalt accumulation in S. meliloti cbtJKL mutants. The measurement concerns the importer as a whole. It does not measure cobalt binding by isolated KT2440 PP_2418 or establish whether the imported cobalt is delivered as a complex. [Cheng et al.](https://pubmed.ncbi.nlm.nih.gov/21725018/)
+
+| Target | Comparator | Identical | Aligned residue pairs | Target length | Comparator length |
+|---|---|---:|---:|---:|---:|
+| Q88K73 | E. coli BtuF (P37028) | 70 | 247 | 364 | 266 |
+| Q88K73 | S. meliloti CbtJ (Q92XA6) | 172 | 333 | 364 | 355 |
+| Q88K73 | E. coli FecB (P15028) | 77 | 262 | 364 | 300 |
+| Q88K74 | E. coli BtuC (P06609) | 127 | 311 | 339 | 326 |
+| Q88K74 | S. meliloti CbtK (Q92XA5) | 220 | 336 | 339 | 347 |
+| Q88K74 | E. coli FecC (P15030) | 116 | 325 | 339 | 332 |
+| Q88K74 | E. coli FecD (P15029) | 123 | 309 | 339 | 318 |
+
+E. coli BtuF and BtuCD are controls for intact vitamin B12 recognition and ATP-dependent uptake. BtuF has a B12-bound structure and BtuCD-F transports cobalamin in proteoliposomes. PP_2418 also shares its PANTHER subfamily (PTHR30535:SF7) with CbtJ despite the ferric dicitrate subfamily label. The comparison supports a CbtJKL-like role by sequence and gene order, without demonstrating the native ligand. [BtuF structure](https://pubmed.ncbi.nlm.nih.gov/12475936/) · [BtuCD-F reconstitution](https://pubmed.ncbi.nlm.nih.gov/16331991/)
+
+## PANTHER graft
+
+PANTHER v20 node PTN002020428 is an internal speciation node in PTHR30472:SF67. It lists vitamin transport positively and siderophore-iron import into cell with NOT. The KT2440 TreeGrafter row assigns siderophore-iron import positively using this node. The four leaves include Shewanella BtuC and P. aeruginosa PA2914. The node's vitamin annotation is a reason to consider corrinoid uptake, but it cannot distinguish intact corrinoid from cobalt uptake in KT2440. [PANTHER treeinfo](https://pantherdb.org/services/oai/pantherdb/treeinfo?family=PTHR30472)
+
+```text
+PANTHER release 20
+PTN002020428 INTERNAL SPECIATION PTHR30472:SF67
+(REVIEWED)-GO:0033214=siderophore-iron import into cell(NOT)
+(REVIEWED)-GO:0051180=vitamin transport
+PTN002020429 SHEON|Gene_OrderedLocusName=SO_1034|UniProtKB=Q8EI19
+PTN000766026 STRCO|Gene_OrderedLocusName=SCO7216|UniProtKB=Q9K469
+PTN000766027 STRCO|Gene_OrderedLocusName=SCO0997|UniProtKB=Q9EX41
+PTN002411957 PSEAE|Gene_OrderedLocusName=PA2914|UniProtKB=Q9HZT3
+```
+
+## Reproduction
+
+Run `uv run python genes/PSEPK/PP_2417/PP_2417-bioinformatics/compare_importers.py`. It aligns the complete precursors globally using BLOSUM62 with gap opening −10 and extension −0.5. Aligned residue pairs exclude gaps. The final rows are read from the PANTHER tree. The SHA-256 values below identify the amino acid sequences used.
+
+- P06609 · `92da52f43308f0a5bb93bf07b0fa950c4b2f37edcfd2f68c5b2cddaaa20b3422`
+- P15028 · `58de62a64e7d2f0c072ae6b2802bb7221a1701fc18683d6c136355fa035f4632`
+- P15029 · `e88173aa0bea798b2734b47289db17b32432ac7c624e43bd8732cc31b937a593`
+- P15030 · `6104dd8d9ad731a64a7acb45327f5bdf0091e18de7fce54ae5673a7534677e05`
+- P37028 · `add20017390e3ba5e88a5c67a0ce84f6beba2507c9f407d0e39c9a0b5c1bf9fe`
+- Q88K73 · `ca3abab4ca74e73aeecfef691aa343b2fdb69e40fbdd909e071711d20d86d090`
+- Q88K74 · `6b9e3f753ddc38005fcd269f741be59e9672defdd80bc14e50620d50aa7f36a0`
+- Q92XA5 · `9f378dfb5947c5aea23a1bbdb40e8f1d1f1014643731bb5fbdff3e01e1dce628`
+- Q92XA6 · `d8ae4fbcb9fa8f3fa9244446e2a99c364724d17132339ef98cdf5c5f900b59bd`
