@@ -13,3 +13,7 @@ The UniProtKB query `reviewed:true AND xref:panther-PTHR35075` returned human Q8
 Mapped positions 43 and 47 of the human sequence to the PANTHER 19.0 family alignment using PantherRelease, embed_row and column_of_position. The aligned residues are L/V in human, V/V in rat and L/I in Monosiga. These observations are compatible with a hydrophobic helix in divergent members. They cannot by themselves identify its binding partner. Both PAINT gains at PTN002439917 have the same human seed. The IBA rows thus provide no second human experiment.
 
 The existing cAMP/PKA signal transduction module now includes the ciliary anchoring variant. The production GO-CAM index contained no activity for Q86UN6. Manual literature searches covered AKAP14, AKAP28 and rat TAKAP-80 with cilia, sperm, RII and kinase anchoring. The automated deep-research provider was unavailable.
+
+## Evidence from the human seed experiment
+
+Kultgen et al. report “both RII and C subunits of PKA associate with HA-AKAP28 as determined by Western blot”. Figure 4C used tagged human AKAP28 in HeLa cells. It measures association of the kinase with the anchor. [PMID:12475942, Figure 4C](https://pmc.ncbi.nlm.nih.gov/articles/PMC138623/#F4)
