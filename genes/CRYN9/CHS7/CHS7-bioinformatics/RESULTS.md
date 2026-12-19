@@ -10,17 +10,8 @@ The family root carries chitin synthase activity and chitin biosynthesis. The gr
 
 In the 931-residue J9VMX7 translation, QRRRW occupies residues 530–534, upstream of the first predicted transmembrane span at residues 573–593. This sequence observation supports identification of a chitin synthase catalytic domain. [H99 UniProt record](../CHS7-uniprot.txt)
 
-The following checks reproduce the reference path and motif coordinates using an indexed PANTHER 19.0 release and the deposited sequence.
+From the repository root, reproduce the leaf ID, ancestry and one-based motif coordinates with the existing indexed PANTHER 19.0 database.
 
-```python
-from pathlib import Path
-from ai_gene_review.etl.panther_release import PantherRelease
-
-tree = PantherRelease().tree("PTHR22914")
-leaf = tree.an_of["PTN001115710"]
-print(tree.nodes[leaf].long_id)
-print(" > ".join(tree.ptn_of[n] for n in tree.path(tree.root, leaf)))
-record = Path("genes/CRYN9/CHS7/CHS7-uniprot.txt").read_text()
-sequence = "".join(record.split("\nSQ   ")[1].split("\n", 1)[1].split("//")[0].split())
-print(len(sequence), sequence.index("QRRRW") + 1)
+```sh
+uv run python genes/CRYN9/CHS7/CHS7-bioinformatics/check_evidence.py /path/to/PANTHER19.0.sqlite
 ```
