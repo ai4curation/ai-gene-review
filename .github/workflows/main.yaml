@@ -125,7 +125,11 @@ jobs:
           fi
 
       # Cache the oaklib ontology SQLite DBs so term validation does not re-download
-      # multi-GB GO/CHEBI/etc. every run. Weekly-rotating key keeps them reasonably fresh.
+      # multi-GB GO/CHEBI/etc. every run. This step saves as well as restores, so it
+      # deliberately has no prefix fallback: a prefix restore makes the week's own key
+      # a miss, the post-step then saves the restored databases under that key, and the
+      # same build rides forward under a fresh-looking key while oaklib reuses the file
+      # it finds. The first run of each week pays a cold resolve; that is the refresh.
       - name: Compute ontology cache week
         id: ontoweek
         run: echo "week=$(date -u +%Y%U)" >> "$GITHUB_OUTPUT"
@@ -135,8 +139,6 @@ jobs:
         with:
           path: ~/.data/oaklib
           key: oaklib-${{ runner.os }}-${{ steps.ontoweek.outputs.week }}
-          restore-keys: |
-            oaklib-${{ runner.os }}-
 
       # PR runs reuse compatible generations, with the legacy cache as fallback.
       # Scheduled/manual full passes resolve cold to detect upstream sequence drift.
