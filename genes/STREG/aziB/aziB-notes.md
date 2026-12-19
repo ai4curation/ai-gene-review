@@ -155,3 +155,18 @@ is raised in `suggested_questions` for GO to decide, rather than recorded as a
 Definition written in the RHEA left-to-right direction; there is no
 PhysiologicalDirection line and the five decarboxylations make the reaction
 effectively irreversible.
+
+## Revision 2026-12-19 (PR review): cytoplasm row support
+
+The GO:0005737 cytoplasm row first quoted a KS3 domain feature and the
+phosphopantetheinylated serine, which show a working PKS but say nothing about
+location. Location inference for this row: the record has no SUBCELLULAR
+LOCATION line and no TRANSMEM, SIGNAL or LIPID feature, the protein is a single
+soluble-type multidomain PKS chain, and its substrates (acetyl-CoA,
+malonyl-CoA, NADPH) are cytoplasmic metabolites, so in this bacterium the
+cytoplasm is the expected compartment. This is an inference from the record and
+the chemistry, not an assay. A quick Kyte-Doolittle scan (window 19) was also
+tried and was inconclusive: it finds one hydrophobic stretch near residues
+200-220, inside the KS3 domain (10..433), which a hydropathy scan cannot
+distinguish from a buried domain core, so it is not used as evidence either way.
+
