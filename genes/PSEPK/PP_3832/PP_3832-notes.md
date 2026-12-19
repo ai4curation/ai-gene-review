@@ -16,7 +16,7 @@ The original RNA binding row comes from IPR003751/IPR036107. Their descriptions 
 
 IPR003751 describes a CsrA system with effects on glycogen biosynthesis, gluconeogenesis, glycogen catabolism and glycolysis; this family description does not identify a KT2440 RsmE carbohydrate target.
 
-UniRule UR000009905 / HAMAP MF_00167 in the downloaded record supports a conserved RNA regulator and possible positive or negative effects depending on binding site. Positive initiation, carbohydrate regulation and mRNA catabolism remain plausible family capacities, but their transfer to this specific paralog exceeds the target evidence reviewed here. They are marked over-annotated, not removed as disproven. The 5-prime-UTR row is retained as a family-level binding capacity; the cfcR start-spanning site is not presented as a nucleotide-resolution confirmation of that location.
+UniRule UR000009905 / HAMAP MF_00167 in the downloaded record supports a conserved RNA regulator and possible positive or negative effects depending on binding site. Positive initiation and mRNA catabolism remain plausible family capacities, but their transfer to this specific paralog exceeds the target evidence reviewed here. They are marked over-annotated, not removed as disproven. The carbohydrate-regulation assessment is corrected below using the 2016 single-mutant evidence. The 5-prime-UTR row is retained as a family-level binding capacity; the cfcR start-spanning site is not presented as a nucleotide-resolution confirmation of that location.
 
 ## Acquisition and search limits
 
@@ -26,3 +26,12 @@ Falcon generation was attempted only for this previously missing research: authe
 ## Additional primary target survey
 
 [PMID:33693029](https://pmc.ncbi.nlm.nih.gov/articles/PMC7937890/) (2021) full text was also inspected. It broadens the RNA target set beyond cfcR through affinity purification and sequencing and demonstrates RsmE binding to rsmY by EMSA (Figure 3); rsmZ is among RsmA/RsmE-associated RNAs. The broad RNA-binding GO row therefore has direct ncRNA as well as mRNA support. Metabolic RNA associations and triple-mutant nutrient-growth effects do not establish the sign of each RsmE edge or an RsmE-specific carbohydrate phenotype. They also do not measure transcript decay. Binding-only target candidates are not promoted into signed regulatory sidecar edges.
+
+
+## Final primary-text check — carbohydrate regulation retained
+
+The publisher full text of [PMID:27422830](https://journals.asm.org/doi/full/10.1128/aem.01724-16), Results “Influence of Rsm proteins on expression of structural elements of P. putida biofilms,” reports:
+
+> For Bcs, increased expression was observed in ΔE and ΔA
+
+Figure 6B tests the single PP_3832/rsmE deletion after 48 h on LB agar. qRT-PCR measures PP_2629 (Bcs) and PP_1795 (Peb). This corrects the initial overlooked evidence: GO:0006109 is ACCEPT. No direct RNA-binding or decay mechanism follows. Self-regulation reporters support negative effects, not positive translational initiation. The existing publication cache remains unchanged.
