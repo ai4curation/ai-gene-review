@@ -125,13 +125,21 @@ jobs:
           fi
 
       # Cache the oaklib ontology SQLite DBs so term validation does not re-download
-      # multi-GB GO/CHEBI/etc. every run. Restore and save are separate, as they are
-      # for UniProt sequences below, and every fallback is scoped to the week: a
-      # read-write cache with a bare prefix fallback would restore last week's
-      # databases, miss the week's own key, save them back under it, and ride one
-      # build forward for good, since oaklib reuses a database file it finds. Within
-      # the week the fallback still applies, so a run that resolves an ontology no
-      # earlier run needed saves the accumulated set for the rest of the week.
+      # multi-GB GO/CHEBI/etc. every run. One entry per week, written by the first run
+      # of the week that resolves anything, and restored by exact key only. The bare
+      # prefix fallback this replaces is why a build never aged out: the week's own key
+      # missed, the fallback restored the previous week's databases, and because the
+      # step both restored and saved, its post-step wrote them back under the new key,
+      # so one build rode forward for good while oaklib reused the file it found.
+      #
+      # Restore and save are separate steps, as they are for UniProt sequences below.
+      # A run later in the week that needs an ontology the week's first run did not
+      # fetch resolves it again and does not save it, so that resolve repeats for the
+      # rest of the week. Keying the save on a digest of the resolved set would carry it
+      # instead, but each distinct digest is another full copy of ~/.data/oaklib, about
+      # 874 MiB, and this repository's Actions cache already runs at its 10 GB limit
+      # with eviction active; the UniProt sequence cache below, which validation
+      # depends on, is what that would evict. A repeated resolve is the cheaper loss.
       - name: Compute ontology cache week
         id: ontoweek
         run: echo "week=$(date -u +%Y%U)" >> "$GITHUB_OUTPUT"
@@ -140,20 +148,20 @@ jobs:
         uses: actions/cache/restore@v6
         with:
           path: ~/.data/oaklib
-          key: oaklib-${{ runner.os }}-${{ steps.ontoweek.outputs.week }}-
-          restore-keys: |
-            oaklib-${{ runner.os }}-${{ steps.ontoweek.outputs.week }}
+          key: oaklib-${{ runner.os }}-${{ steps.ontoweek.outputs.week }}
 
-      # Names and sizes, not content hashes: two resolves of one release agree and a
-      # different release does not, which is all a cache key needs, and hashing
-      # multi-GB files on every run would not pay for itself.
+      # mkdir first: on the week's first run the directory does not exist, and this
+      # step must still report a count rather than fail, or the save below is skipped
+      # on precisely the run that has something to save. GitHub runs a step's shell as
+      # `bash -e` with no pipefail, so a bare find would be masked by the pipeline
+      # today, but a `shell:` or `defaults:` block added here later would turn that
+      # fail-open into a failure.
       - name: Snapshot restored ontology databases
         id: onto_before
         continue-on-error: true
         run: |
-          digest=$(find ~/.data/oaklib -type f -printf '%P %s\n' 2>/dev/null \
-            | LC_ALL=C sort | sha256sum | cut -c1-16)
-          echo "digest=$digest" >> "$GITHUB_OUTPUT"
+          mkdir -p ~/.data/oaklib
+          echo "restored=$(find ~/.data/oaklib -type f -name '*.db' | wc -l)" >> "$GITHUB_OUTPUT"
 
       # PR runs reuse compatible generations, with the legacy cache as fallback.
       # Scheduled/manual full passes resolve cold to detect upstream sequence drift.
@@ -408,26 +416,25 @@ jobs:
           path: .cache/uniprot_seq
           key: uniprot-seq-v2-${{ runner.os }}-${{ steps.ontoweek.outputs.week }}-${{ steps.sequence_cache_after.outputs.digest }}
 
-      # Saved even when validation failed, so a resolve is not repeated for nothing.
-      # A run that resolved only some of the databases saves only those, under its own
-      # digest; a later run restores that set and resolves what it still needs. The set
-      # can be short, never stale, because no key outlives its week.
+      # Saved even when validation failed, so a cold resolve is not repeated for
+      # nothing. Only the week's first resolving run saves: two cold runs racing will
+      # both try, and the loser's save fails on the taken key, which continue-on-error
+      # absorbs.
       - name: Inspect resolved ontology databases
         id: onto_after
         if: ${{ !cancelled() && steps.onto_before.outcome == 'success' }}
         continue-on-error: true
         run: |
-          digest=$(find ~/.data/oaklib -type f -printf '%P %s\n' 2>/dev/null \
-            | LC_ALL=C sort | sha256sum | cut -c1-16)
-          echo "digest=$digest" >> "$GITHUB_OUTPUT"
+          mkdir -p ~/.data/oaklib
+          echo "resolved=$(find ~/.data/oaklib -type f -name '*.db' | wc -l)" >> "$GITHUB_OUTPUT"
 
       - name: Save resolved ontology databases
-        if: ${{ !cancelled() && steps.onto_after.outcome == 'success' && steps.onto_after.outputs.digest != steps.onto_before.outputs.digest }}
+        if: ${{ !cancelled() && steps.onto_after.outcome == 'success' && steps.onto_before.outputs.restored == '0' && steps.onto_after.outputs.resolved != '0' }}
         continue-on-error: true
         uses: actions/cache/save@v6
         with:
           path: ~/.data/oaklib
-          key: oaklib-${{ runner.os }}-${{ steps.ontoweek.outputs.week }}-${{ steps.onto_after.outputs.digest }}
+          key: oaklib-${{ runner.os }}-${{ steps.ontoweek.outputs.week }}
 
       # PTN claims are validated against interpro/panther/*/*-paint.tsv slices
       # that curation PRs commit alongside the claim they justify, so per-PR CI
