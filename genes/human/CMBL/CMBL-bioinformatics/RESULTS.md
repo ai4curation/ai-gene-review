@@ -8,6 +8,8 @@ PANTHER 19.0 places human CMBL (Q96DG6) in PTHR46812:SF1. The human C132, D179 a
 | SF2 | 2 | S/D/H in chicken A0A8V0X0Y8 and anole A0A803TH21 |
 | SF3 | 3 | C/D/H in chicken A0A8V0X6C8 and anole A0A803TEC8 and G1KAZ5 |
 
+Chicken and green anole occur only in SF2 and SF3 in this tree. Within SF1, 29 leaves belong to 24 species in the Viridiplantae lineage. Of these, 27 retain C/D/H, including the green alga *Klebsormidium nitens* (KLENI). The other two are the SF1 exceptions listed above. The plant count uses the table’s organism codes, mapped to taxon IDs through the UniProt species list and filtered on the UniProt taxonomy lineage. [UniProt species list](https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/docs/speclist.txt) · [Viridiplantae](https://www.uniprot.org/taxonomy/33090)
+
 The dashes are gaps in the published alignment. Human C132S retained about 30% of wild-type olmesartan medoxomil hydrolysis at the low substrate concentration tested in Figure 4B. This result leaves the activity and natural substrates of the SF2 proteins open. D179 and H212 are predicted triad partners in human CMBL. [Ishizuka et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC2852926/)
 
 ## Reproduce the comparison
