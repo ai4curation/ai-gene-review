@@ -89,12 +89,15 @@ and the KT2440 compendium by [Lim et al. (2022)](https://doi.org/10.1016/j.ymben
 
 The [corrected BenR summary](../projects/P_PUTIDA/tf_census/imodulon/reports/Q88I42.md)
 has **10 published members**, at source threshold **0.12821891758582343**. The
-[historical report](../genes/PSEPK/BenR/BenR-iModulonDB-comparison.md) listed 13 genes
-above an arbitrary 0.05 cutoff. PP_3765, PP_3168 and PP_3792 are not published
-BenR members. Its mechanistic claims require separate literature checks; even
-the corrected membership set is not a direct-target list.
+[gene-folder comparison](../genes/PSEPK/BenR/BenR-iModulonDB-comparison.md) now records
+the correction to the original 13-gene list drawn at an arbitrary 0.05 cutoff.
+PP_3765, PP_3168 and PP_3792 are outside the published BenR set. Claims about
+direct BenR targets require separate promoter evidence.
 
-Next steps are full gene-level GO reviews, structured experimental regulatory
-relationships and new comparisons against those curated target sets. The
+Three follow-up batches have brought ten of the twenty cases to validated
+full GO reviews. Comparing module members against the curated regulatory
+relationships remains open. The
 [bacterial regulon workstream](../projects/TRANSCRIPTION_FACTORS/bacterial-regulon-evidence.md)
-tracks these separately from the completed membership import.
+tracks that comparison.
+The [iModulonDB project](../projects/IMODULONS.md) describes dataset access,
+an E. coli PRECISE-1K example and proposed extensions.
