@@ -4,7 +4,7 @@
 
 GeneDB cites Zuegge et al. for apicoplast localization. The available abstract describes a targeting predictor and reports its application to chromosomes 2 and 3. PF3D7_0503100 lies on chromosome 5. The abstract leaves the basis of the gene-specific IDA assignment unresolved. [Targeting study](https://pubmed.ncbi.nlm.nih.gov/11738814/)
 
-Boucher et al. measured the apicoplast proteome in Dd2-derived parasites and reported protein abundances against 3D7 identifiers. In S1 Table, ProteinAbundances row 14, PF3D7_0503100.1 was detected in four apicoplast replicates and zero ER controls. The BioIDApicoplastProteome sheet also includes it at row 14. This supports the organelle assignment without resolving a subcompartment. The downloadable workbook has SHA256 dd1a9fd34f4a4f5efa3884aadd64336560c77ff298bca2a55c3b44b8ea684c05. [S1 Table](https://doi.org/10.1371/journal.pbio.2005895.s009)
+Boucher et al. measured the apicoplast proteome in Dd2-derived parasites and reported protein abundances against 3D7 identifiers. In S1 Table, ProteinAbundances row 14, PF3D7_0503100.1 was detected in four apicoplast replicates and zero ER controls. Cells A14 and C14–D14 give the protein identifier and replicate counts. The BioIDApicoplastProteome sheet also includes it at row 14. This supports the organelle assignment without resolving a subcompartment. The downloadable workbook has SHA256 dd1a9fd34f4a4f5efa3884aadd64336560c77ff298bca2a55c3b44b8ea684c05. [Boucher et al., 2018 (PMID:30212465)](https://doi.org/10.1371/journal.pbio.2005895) · [S1 Table](https://doi.org/10.1371/journal.pbio.2005895.s009)
 
 ## PAINT and the MEP module
 
