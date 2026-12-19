@@ -1,0 +1,220 @@
+# PTHR18966 — IONOTROPIC GLUTAMATE RECEPTOR — curation notes
+
+## 2026-12-19 — Are cnidarian members ligand-gated potassium channels?
+
+### Why this was looked at
+
+An AI-generated hypothesis catalogue (Claude Conjectures 271) proposed that cnidarian
+relatives of excitatory ionotropic glutamate receptors may be ligand-gated **potassium**
+channels, on the grounds that ten cnidarian genomes each contain dozens of
+glutamate-receptor-like genes *most of which encode the complete selectivity filter motif
+that potassium channels use to exclude sodium*, with supporting single-cell expression in
+*Hydractinia* and *Hydra* neurons and mature nematocytes.
+
+That page is **not literature**: it is AI-generated and not peer reviewed, and nothing in
+it is cited as `supporting_text` anywhere in this repository. It is recorded here only as
+the provenance of the question. Everything below rests on sequences, PAINT records,
+QuickGO and primary papers.
+
+For AIGR the interest was not the biology but the propagation pattern. If the claim held,
+the family's propagated molecular function would be **wrong-branch** — a cation-channel
+activity where a potassium-channel activity belongs — rather than merely over-broad, and
+that is a different failure mode from the ones `projects/IBA_REVIEW.md` catalogues.
+
+### What the corpus already had
+
+Nothing. `genes/NEMVE/` holds three reviews (A7RHZ4 MyD88, G9JWI5 notch, G9JWI6 delta) and
+no glutamate receptor; there are no *Hydra*, *Hydractinia* or *Clytia* organism folders.
+`interpro/panther/PTHR18966/` held only the fetched `-entries.csv` and `-metadata.yaml`.
+`PTHR18966-paint.tsv` and `PTHR18966-tree-nodes.yaml` were generated in this session with
+`just fetch-panther-paint PTHR18966` and `just phylo-family PTHR18966` (PANTHER 19.0).
+
+### Establishing the family
+
+`PANTHER:PTHR18966`, official name `IONOTROPIC GLUTAMATE RECEPTOR`, read from
+`interpro/panther/panther.obo` and matching `PTHR18966-metadata.yaml`. It is the only
+top-level PANTHER family whose name denotes ionotropic glutamate receptors
+(`PTHR36687` is `GLUTAMATE RECEPTOR IONOTROPIC, DELTA-2-RELATED`, `PTHR42643` is
+`IONOTROPIC RECEPTOR 20A-RELATED`, `PTHR24060` is metabotropic). Membership is not
+sensitive to the choice of signature: Cnidaria (taxon 6073) returns 338 entries by
+PANTHER `PTHR18966`, 339 by InterPro `IPR015683`, 299 by Pfam `PF00060`.
+
+### The residue-level test
+
+Method and full results: `PTHR18966-bioinformatics/RESULTS.md`, reproducible with
+`./fetch_inputs.sh work && python3 filter_scan.py work`; per-entry output in
+`selectivity_filter_scan.yaml`.
+
+Every cnidarian member and seven references were aligned to Pfam `Lig_chan` (PF00060),
+which spans the iGluR M1–M2–M3 pore region *and* matches both GluR0 and KcsA, so one
+profile frames eukaryotic receptors, the prokaryotic glutamate-gated K⁺ channel and a
+canonical K⁺ channel together. The filter was read from HMM match-state coordinates, never
+by counting along a sequence or an alignment row. The anchor is discovered at run time and
+the script aborts if the references disagree; they agree exactly:
+
+```
+            PF00060 match states 56..59 (inserts lowercase)
+  GluA2  P19491  Q.Q..G..C   -> QQGC     Q/R site Q607
+  GluN1  P35439  N.S..G.iG   -> NSGIG    N site N616
+  GluR0  P73797  T.V..G.yG   -> TVGYG    T208, glutamate-gated and K+-selective
+  KcsA   P0A334  T.V..G.yG   -> TVGYG    T75
+```
+
+Result: of 338 cnidarian entries, 303 have the pore region covered, and **1** carries a
+complete `[ST]xG[YF]G` filter. Two carry `G[YF]G`. The modal motif is the AMPA/kainate-like
+`QQGx` (`QQGG` 46, `QQGA` 36, `QQGP` 19, `QQGS` 8; 111 entries carry `QQG`), then the
+NMDA-like `NSGIG`/`NSGVG` (16). All 32 *Nematostella* entries were inspected individually;
+none has a K⁺ filter.
+
+**The premise is false as stated.** The motif is in a small minority, not most members.
+
+The likely source of a "most" figure is a scan over whole proteins rather than the aligned
+pore position. Such scans do reach high percentages here (`GYG` anywhere: 88/338, 26%;
+`G[YF]G` anywhere: 107/338, 32%) but they are not merely noisier, they are wrong: rat and
+human GluA2 (P19491, P42262) and mouse GluA1 (P23818) each match `[ST].G[YF]G` through an
+`SKGYG` at position 750 (743 in GluA1), inside the S2 ligand-binding lobe about 140
+residues from the pore, whose own motif is `QQGC`. A whole-protein scan scores a mammalian
+AMPA receptor as having a potassium selectivity filter. This control is computed by the
+script, not asserted.
+
+### The real, much smaller finding
+
+One cnidarian protein does carry the configuration:
+
+- **UniProtKB:A0A7M5V5Q6** (*Clytia hemisphaerica*, 510 aa, sequence version 1) —
+  `TVGYG` at **246–250**, context `MLGLYWSFVTM-T246-V247-G248-Y249-G250-DIVAVSFFGRVLSVIWMFVGL`,
+  in a protein with the eukaryotic iGluR architecture: two Gene3D `3.40.190.10`
+  (Periplasmic binding protein-like II) hits, `SUPFAM SSF81324` (Voltage-gated potassium
+  channels), `Pfam PF07885` (`Ion_trans_2`), `InterPro IPR015683` + `IPR013099`, and
+  predicted transmembrane segments at 197–218, 265–285 and 431–453. The last of these is
+  an M4 *after* the S2 lobe, which rules out the two-transmembrane GluR0 arrangement. The
+  S2 lobe is recognisable, carrying `EVAVVRD` where GluR0 carries `EVAVVRD`.
+- **UniProtKB:A0A7M5WVY6** (*Clytia*, 580 aa) — `AVGYG` at **251–255**: the `GYG` is there
+  but the filter threonine is **alanine (A251)**, and that threonine's hydroxyl forms the
+  innermost K⁺ coordination site, so the filter is incomplete.
+
+Both carry the 6-residue `TXVGYG` form (`T245-T246-V-G-Y-G` and `T250-A251-V-G-Y-G`).
+Neither has a single GO annotation — *Clytia* is not in GOA.
+
+Widening to InterPro `IPR015683` **plus** the K-channel domain `IPR013099` across Cnidaria
+returns exactly three entries: those two plus `A7RKK2` (*Nematostella*, 283 aa), a partial
+gene model whose pore motif is `VRSYG` and which contains no `GYG` at all — its
+`IPR013099` hit is the generic pore-domain match that every iGluR gives.
+
+### Why the functional inference does not follow
+
+This configuration is not new and has been tested once. Janovjak, Sandoz & Isacoff reported
+AvGluR1, "an ionotropic glutamate receptor that combines the typical eukaryotic domain
+architecture with the 'TXVGYG' signature sequence of the selectivity filter found in K(+)
+channels", and found that "This receptor exhibits functional properties intermediate
+between bacterial and eukaryotic glutamate-gated ion channels" [PMID:21407198, abstract].
+Intermediate is not potassium-selective.
+
+Two 2025–2026 papers bear on the pore site directly. A placozoan epsilon receptor "bears an
+atypical serine residue in its Q/R/N site, a region in the pore that defines cation
+specificity and influences regulation by polyamines", and the measured consequence was
+graded rather than categorical: "placing a serine in the GluA2 Q/R/N site does not impose
+strong changes in monovalent ion selectivity, like GluE1αA" [PMID:40610563]. So even
+substituting the pore site does not flip Na⁺/K⁺ handling; what changes is Ca²⁺ permeation
+and polyamine block. And cnidarian receptors in this family are demonstrably
+glutamate-gated: "we observed glutamate-gated currents with Nematostella 5513056 and
+Exaiptasia 110238381" [PMID:42917139].
+
+**Caveat on PMID:21407198.** `publications/PMID_21407198.md` is abstract-only
+(`full_text_available: false`); the paper is not open access and `just fetch-pmid` found no
+PMC record. The measured permeability ratios are in the full text and have **not** been
+read here. A secondary source paraphrased them as poor K⁺ over Na⁺ selectivity similar to
+vertebrate iGluRs; that paraphrase is deliberately not quoted or relied on anywhere. Anyone
+with access should read the P_K/P_Na values before this family is revisited.
+
+### The GO answer: no wrong-branch propagation exists
+
+This is the part that matters for AIGR, and the answer is a clean negative.
+
+Reading `PTHR18966-tree-nodes.yaml`, every ion-selectivity-committed molecular function in
+this family is placed at Bilateria or deeper:
+
+| PAINT node | taxon | ion-committed MF |
+|---|---|---|
+| PTN001451205, PTN000437928, PTN002708573 | Bilateria | `GO:0004972` NMDA glutamate receptor activity |
+| PTN000438081 | Deuterostomia | `GO:0004971` AMPA glutamate receptor activity |
+| PTN001826307 | Deuterostomia | `GO:0015277` kainate selective glutamate receptor activity |
+| PTN002708879 | Endopterygota | `GO:0005272` sodium channel activity |
+
+**Not one sits at a node cnidarians descend from.** The two that they do descend from carry
+only terms silent about the permeant ion: `GO:0015276` and `GO:0038023` at
+`PTN000437926` (Eukaryota), `GO:0008066` and `GO:1904315` at `PTN001826301` (Eumetazoa).
+
+GOA agrees. Across all 338 cnidarian members (1554 annotations over 255 of them) the
+dominant terms are `GO:0015276` ligand-gated monoatomic ion channel activity (256),
+`GO:0034220` (252), `GO:0016020` (249), `GO:0005886` (168), `GO:0038023` (160),
+`GO:0005216` (159), `GO:0006811` (156). There are **zero** annotations to `GO:0008066`,
+`GO:0004970`, `GO:0004971`, `GO:0004972`, `GO:0015277`, `GO:0099094`, `GO:0005234` or
+`GO:0005261`, and a QuickGO query for `GO:0004970` and its descendants across all of
+Cnidaria returns zero hits.
+
+Per the comparator-check rule in `CLAUDE.md`, both negatives were confirmed answerable
+before being believed: the same `GO:0004970`-with-descendants query returns 11044
+annotations with no taxon filter, and the same Cnidaria taxon filter returns 1298028
+annotations overall and 14667 for `GO:0005216` with descendants. The queries can return a
+positive; the zeroes are real and not a malformed-query artifact.
+
+Only two cnidarian members carry any IBA — *Nematostella* `A7SGV8` and `A7T3J0`, both with
+pore motif `DTGN` — and all six of their IBA rows descend from `PTN000437926`, the
+Eukaryota node, carrying the ion-agnostic terms.
+
+### One node worth recording honestly
+
+`PTN001826301` / `GO:0008066` (Eumetazoa) is the only glutamate-committed MF reaching
+cnidarians, and the tree does not support its cnidarian recipients directly: "They all sit
+in one branch below the node: their common ancestor is PTN008567313, a duplication node
+after Eumetazoa before Bilateria". The only cnidarian leaves under this node are the four
+*Nematostella* leaves of the seedless sister branch `PTN008567312`. Assessed `SOUND`
+anyway, for two reasons given in `PTHR18966-review.yaml`: glutamate gating in
+*Nematostella* iGluRs is experimentally established [PMID:42917139], and `GO:0008066` is
+defined by the ligand, not the ion ("Combining with glutamate and transmitting the signal
+from one side of the membrane to the other"), so a glutamate-gated K⁺ channel like GluR0
+satisfies it. The K⁺ hypothesis would not make this term false even if it were true.
+
+PAINT did not ignore cnidarians here: `PTN001056293` and `PTN001056711` are
+*Nematostella* leaves carrying IRDs that stop this same node's `GO:0098839` postsynaptic
+density membrane assertion.
+
+### Verdict
+
+- Premise **refuted** for this entry set: 1 of 303, not most.
+- Underlying phenomenon **real but rare**, and already published (PMID:21407198).
+- Functional inference **does not follow** from the motif; electrophysiology would settle it.
+- Predicted wrong-branch propagation **absent**, because PAINT placed every ion-committed
+  term below the cnidarian split. This is a case where the resource was already right.
+
+### What was deliberately not done
+
+- **No `NEW` GO row and no gene review** for A0A7M5V5Q6 or A0A7M5WVY6. Both have zero GOA
+  rows, so a review would be entirely `NEW` assertions, and the only evidence is a sequence
+  motif whose one characterised instance behaved intermediately. The `NEW` bar in
+  `CLAUDE.md` is not met.
+- **No PAINT change request.** `proposed_action` is absent from every node assessment
+  because nothing needs changing. Asking PAINT to alter a correctly placed row would be
+  worse than silence.
+- **No *Hydractinia* analysis.** It has no UniProt proteome, so the genome the conjecture's
+  expression evidence came from is not covered here; *Hydra vulgaris* contributes only 5
+  UniProt entries, far fewer than its genome holds. A reviewer wanting to close that gap
+  would need NCBI/Ensembl Metazoa protein sets rather than UniProt. The 13 species sampled,
+  including 32 *Nematostella* and 31 *Clytia* entries, show no trace of the pattern.
+- **No expression reanalysis.** The single-cell claims were not tested. They would not
+  change the conclusion: neuronal expression is equally consistent with a conventional
+  glutamate-gated receptor, which is what the annotation already says.
+
+### If anyone picks this up
+
+1. Read the full text of PMID:21407198 and record the measured P_K/P_Na for AvGluR1.
+2. Two-electrode voltage clamp on A0A7M5V5Q6 in *Xenopus* oocytes, with reversal-potential
+   measurement under Na⁺/K⁺ substitution, is the experiment that would settle it. The Wang
+   et al. 2026 oocyte pipeline [PMID:42917139] already covers cnidarian receptors from this
+   family and would need no new method.
+3. If it does prove K⁺-selective, the annotation would be a *conjunction* — glutamate (or
+   other amino-acid) gating plus potassium selectivity — and GO has no precomposed term for
+   that. `GO:0008066` plus `GO:0005267` would cover it; whether a precomposed
+   glutamate-gated potassium channel activity term is wanted is a question for GO, and is
+   not worth raising before there is a measurement.
