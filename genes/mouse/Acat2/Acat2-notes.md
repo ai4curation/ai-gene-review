@@ -14,7 +14,7 @@ Two of them, both serious for this gene.
    intestinal cholesterol esterification, hepatic cholesteryl-ester secretion - are about
    Soat2, an ER membrane enzyme with a different reaction. Every paper cited below was checked.
 2. **Acat2 vs Acat3, and Tcp-1x.** Mouse has two tandem copies on chromosome 17, `Acat2`
-   (MGI:87871) and `Acat3` (MGI:1915102, Q80X81), 97.7% identical to each other
+   (MGI:87871) and `Acat3` (MGI:109182, Q80X81, also PTHR18919:SF107), 97.7% identical to each other
    (`Acat2-bioinformatics/RESULTS.md`). Acat2's older symbols include `Tcp-1x` and `Tcp1-rs1`,
    from the t-complex cDNA work [PMID:2055458 "Northern blotting has revealed that the Tcp-1x
    gene is expressed abundantly in liver where two transcripts are detectable and hybrid
