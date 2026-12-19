@@ -25,6 +25,13 @@ intact = load_file("ontology_cache_intact", ".github/scripts/ontology_cache_inta
 
 
 def whole_database(path: Path) -> Path:
+    """A database whose page table accounts for every byte of the file.
+
+    That identity holds in SQLite's default rollback-journal mode and not under
+    WAL, where page_count reports the logical size including frames not yet
+    checkpointed into the main file. Nothing here sets WAL; a later change that
+    did would break this helper's invariant rather than the gate's.
+    """
     con = sqlite3.connect(path)
     con.execute("create table statements (subject, predicate, object)")
     con.execute("insert into statements values ('a', 'b', 'c')")
@@ -85,6 +92,27 @@ def test_main_refuses_an_empty_directory(tmp_path):
 
 def test_main_refuses_a_missing_directory(tmp_path):
     assert intact.main(["ontology_cache_intact", str(tmp_path / "absent")]) == 1
+
+
+def test_file_that_is_not_a_database_is_refused(tmp_path):
+    """The one shape the page table cannot catch: the header is unreadable.
+
+    sqlite3.DatabaseError subclasses sqlite3.Error, which is what fault()
+    catches; narrowing that to OperationalError would let this through.
+    """
+    path = tmp_path / "go.db"
+    path.write_bytes(b"not a database" * 100)
+    reason = intact.fault(path)
+    assert reason is not None
+    assert "cannot be read" in reason
+
+
+def test_directory_named_like_a_database_is_refused(tmp_path):
+    """find -type f would skip it and rglob matches it, so this fails closed."""
+    (tmp_path / "go.db").mkdir()
+    reason = intact.fault(tmp_path / "go.db")
+    assert reason is not None
+    assert "cannot be opened" in reason
 
 
 def test_main_counts_a_database_in_a_subdirectory(tmp_path):

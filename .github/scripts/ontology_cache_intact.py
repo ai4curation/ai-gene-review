@@ -16,8 +16,9 @@ Two limits. A database corrupted in some way other than being short still
 passes. A page scan would catch that, but it is no substitute for the guards
 above: `pragma quick_check` and `pragma integrity_check` both answer ok on a
 zero-length file, since there are no pages to scan, so a scan belongs beside
-this check rather than in place of it. And
-the size test relies on the header holding a page count: SQLite uses the
+this check rather than in place of it.
+
+And the size test relies on the header holding a page count: SQLite uses the
 in-header count only while it is non-zero and the change counter at offset 24
 matches the version-valid-for number at offset 92, and otherwise derives the
 count from the file's length, which makes the comparison an identity. Both
@@ -75,7 +76,13 @@ def main(argv: list[str]) -> int:
     if not databases:
         print(f"no databases under {root}", file=sys.stderr)
         return 1
-    faults = [f"{path.name} {reason}" for path in databases if (reason := fault(path))]
+    # Relative to the root, not just the basename: the search is recursive, so
+    # two bad databases could share a name in different subdirectories.
+    faults = [
+        f"{path.relative_to(root)} {reason}"
+        for path in databases
+        if (reason := fault(path))
+    ]
     if faults:
         print("; ".join(faults), file=sys.stderr)
         return 1
