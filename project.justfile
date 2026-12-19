@@ -2779,13 +2779,19 @@ family-msa family_id:
 
 # ============== iModulonDB Integration ==============
 
-# Summarize published iModulon evidence with matched gene-review context
 # Examples:
 #   just compare-imodulondb PSEPK BenR
 #   just compare-imodulondb p_putida PP_3159
+#   just compare-imodulondb ECOLI yrhB --offline --top-activities 5 --output-dir /tmp/aigr-imodulondb
+# Summarize published iModulon evidence with matched gene-review context
 compare-imodulondb organism gene *args="":
     @echo "Comparing {{organism}}/{{gene}} with iModulonDB..."
     uv run python scripts/compare_with_imodulondb_v2.py {{organism}} {{gene}} {{args}}
+
+# Set IMODULONDB_CACHE_DIR to share the cache across checkouts. Example: just fetch-imodulondb ECOLI
+# Download and checksum every pinned source file for one dataset, so later runs can use --offline
+fetch-imodulondb organism:
+    uv run python -m ai_gene_review.imodulondb {{organism}} --fetch
 
 # List available organisms in iModulonDB
 list-imodulondb-organisms:
@@ -2795,7 +2801,7 @@ list-imodulondb-organisms:
 # Clean iModulonDB cache
 clean-imodulondb-cache:
     @echo "Cleaning iModulonDB cache..."
-    rm -rf .cache/imodulondb
+    rm -rf "${IMODULONDB_CACHE_DIR:-.cache/imodulondb}"
     @echo "✓ Cache cleaned"
 
 # ============== UniProt Rules (ARBA, UniRule) ==============

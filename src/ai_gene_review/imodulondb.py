@@ -12,6 +12,7 @@ import hashlib
 import io
 import json
 import math
+import os
 import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -25,6 +26,11 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
 CONFIG = ROOT / 'src/ai_gene_review/data/imodulondb_organisms.yaml'
+DEFAULT_LOCUS_PATTERN = r'PP_?\d{4,5}'
+# Sample-table columns carried into activity reports (all must be present).
+SAMPLE_FIELDS = ['sample', 'study', 'project', 'condition', 'Strain', 'Base Media',
+                 'Carbon Source (g/L)', 'Nitrogen Source (g/L)', 'Electron Acceptor', 'Supplement']
+ASSAY_UNITS = {'GENE_SET', 'PROMOTER', 'INDIVIDUAL_GENE'}
 
 
 class ImportErrorDetail(ValueError):
@@ -79,6 +85,67 @@ def unique_rows(rows: list[dict], key: str) -> dict[str, dict]:
             raise ImportErrorDetail(f'Empty or duplicate {key}: {value!r}')
         result[value] = row
     return result
+
+
+def locus_pattern(org: dict) -> str:
+    """Regular expression for the dataset's source locus tags.
+
+    >>> locus_pattern({'locus_pattern': r'b\\d{4}'})
+    'b\\\\d{4}'
+    >>> bool(re.fullmatch(locus_pattern({}), 'PP_3159'))
+    True
+    """
+    return org.get('locus_pattern', DEFAULT_LOCUS_PATTERN)
+
+
+def review_taxa(org: dict) -> set[str]:
+    """Taxa whose gene reviews may be joined to this dataset.
+
+    The dataset taxon itself, plus any broader taxon the reviews use (E. coli
+    reviews use K-12, NCBITaxon:83333, for an MG1655 compendium).
+
+    >>> sorted(review_taxa({'taxon_id': 'NCBITaxon:511145', 'review_taxon_ids': ['NCBITaxon:83333']}))
+    ['NCBITaxon:511145', 'NCBITaxon:83333']
+    """
+    return {org['taxon_id'], *org.get('review_taxon_ids', [])}
+
+
+def parse_uniprot_gene_names(text: str) -> list[str]:
+    """Gene name, synonyms and ordered locus names from a UniProt flat file's GN lines.
+
+    >>> parse_uniprot_gene_names('ID   X\\nGN   Name=glnG {ECO:0000303}; Synonyms=glnT, ntrC;\\nGN   OrderedLocusNames=b3868, JW3839;\\n')
+    ['glnG', 'glnT', 'ntrC', 'b3868', 'JW3839']
+    """
+    gn = ' '.join(line[5:] for line in text.splitlines() if line.startswith('GN   '))
+    names = []
+    for field in gn.split(';'):
+        key, _, values = field.partition('=')
+        if key.strip() in {'Name', 'Synonyms', 'OrderedLocusNames', 'ORFNames'}:
+            for value in re.sub(r'\{[^}]*\}', '', values).split(','):
+                if value.strip():
+                    names.append(value.strip())
+    return names
+
+
+def review_uniprot_identities(root: Path, org: dict) -> list[dict]:
+    """Accession identities from the UniProt files beside taxon-matched gene reviews.
+
+    Each row has the keys of a UniProt metadata TSV (`Entry`, `Gene Names`,
+    `Protein names`) and the path of the flat file it came from.
+    """
+    rows = []
+    for path in sorted((root / 'genes' / org['canonical_organism']).glob('*/*-ai-review.yaml')):
+        uniprot = path.with_name(path.name.replace('-ai-review.yaml', '-uniprot.txt'))
+        review = yaml.load(path.read_text(), Loader=yaml.CSafeLoader)
+        if not uniprot.exists() or (review.get('taxon') or {}).get('id') not in review_taxa(org):
+            continue
+        text = uniprot.read_text()
+        match = re.search(r'^DE   RecName: Full=([^;{]+)', text, re.M)
+        rows.append({'Entry': str(review.get('id', '')).removeprefix('UniProtKB:'),
+                     'Gene Names': ' '.join(parse_uniprot_gene_names(text)),
+                     'Protein names': match[1].strip() if match else None,
+                     'path': uniprot.relative_to(root).as_posix()})
+    return rows
 
 
 def regulator_tokens(expression: str | None) -> list[str]:
@@ -224,8 +291,87 @@ def parse_supplement(data: bytes) -> tuple[dict, list[dict], list[dict]]:
         workbook.close()
 
 
+def check_assay_records(collection: dict, org: dict, modules: dict[str, dict]) -> dict[str, list[dict]]:
+    """Check curated assay records against the dataset and group them by module ID.
+
+    >>> org = {'imodulondb_code': 'e_coli', 'dataset': 'precise1k', 'locus_pattern': r'b\\d{4}'}
+    >>> record = {'module_id': '88', 'module_name': 'Nitrogen', 'assay_unit': 'PROMOTER',
+    ...           'tested_loci': ['b3446'], 'host': 'E. coli K-12', 'measured_outcome': 'reporter',
+    ...           'reference_id': 'PMID:1', 'supporting_text': 'quote'}
+    >>> grouped = check_assay_records({'dataset': 'e_coli/precise1k', 'records': [record]}, org,
+    ...                               {'88': {'name': 'Nitrogen'}})
+    >>> [r['assay_unit'] for r in grouped['88']]
+    ['PROMOTER']
+    """
+    expected = f'{org["imodulondb_code"]}/{org["dataset"]}'
+    if collection.get('dataset') != expected:
+        raise ImportErrorDetail(f'Assay records are for {collection.get("dataset")!r}, not {expected!r}')
+    grouped: dict[str, list[dict]] = {}
+    for record in collection.get('records') or []:
+        module = modules.get(str(record['module_id']))
+        if module is None or module['name'] != record['module_name']:
+            raise ImportErrorDetail(f'Assay record names an unknown module: {record["module_id"]} {record["module_name"]}')
+        if record['assay_unit'] not in ASSAY_UNITS:
+            raise ImportErrorDetail(f'Unknown assay unit: {record["assay_unit"]}')
+        loci = record.get('tested_loci') or []
+        if record['assay_unit'] != 'GENE_SET' and not loci:
+            raise ImportErrorDetail(f'{record["assay_unit"]} assay on module {record["module_id"]} needs tested_loci')
+        if any(not re.fullmatch(locus_pattern(org), locus) for locus in loci):
+            raise ImportErrorDetail(f'Tested loci must be source locus tags: {loci}')
+        grouped.setdefault(str(record['module_id']), []).append(record)
+    return grouped
+
+
+def attach_assay_records(org: dict, modules: dict[str, dict]) -> None:
+    """Attach curated assay records; a module without one is expression association only."""
+    grouped: dict[str, list[dict]] = {}
+    if org.get('assay_records_path'):
+        path = ROOT / org['assay_records_path']
+        grouped = check_assay_records(yaml.safe_load(path.read_text()), org, modules)
+    for key, module in modules.items():
+        module['assay_records'] = grouped.get(key, [])
+        module['evidence_basis'] = 'assay_recorded' if module['assay_records'] else 'expression_association_only'
+
+
+def parse_activities(matrix: bytes, samples: bytes, module_ids: set[str]) -> dict[str, list[dict]]:
+    """Join the activity matrix (modules x samples) to sample metadata.
+
+    Returns, per module ID, every sample's activity with its metadata.
+
+    >>> header = ',' + ','.join(SAMPLE_FIELDS)
+    >>> row = 'p1,' + ','.join('glutamine(2)' if f.startswith('Nitrogen') else '' for f in SAMPLE_FIELDS)
+    >>> joined = parse_activities(b',p1\\n7,2.5\\n', f'{header}\\n{row}\\n'.encode(), {'7'})
+    >>> joined['7'][0]['activity'], joined['7'][0]['Nitrogen Source (g/L)']
+    (2.5, 'glutamine(2)')
+    """
+    sample_rows = unique_rows(csv_rows(samples, {'', *SAMPLE_FIELDS}), '')
+    reader = csv.DictReader(io.StringIO(matrix.decode('utf-8-sig')))
+    headers = reader.fieldnames or []
+    if not headers or len(set(headers)) != len(headers):
+        raise ImportErrorDetail('Activity matrix has empty or duplicate sample columns')
+    if not set(headers[1:]) <= set(sample_rows):
+        raise ImportErrorDetail(f'Activity samples missing from sample table: {sorted(set(headers[1:]) - set(sample_rows))[:5]}')
+    result: dict[str, list[dict]] = {}
+    for row in reader:
+        key = row[headers[0]]
+        if key in result or None in row:
+            raise ImportErrorDetail(f'Duplicate or malformed activity row: {key}')
+        result[key] = [{'sample_id': sample, 'activity': optional_number(row[sample]),
+                        **{field: sample_rows[sample][field] or None for field in SAMPLE_FIELDS}}
+                       for sample in headers[1:]]
+    if set(result) != module_ids:
+        raise ImportErrorDetail('Activity matrix rows do not exactly match source module IDs')
+    return result
+
+
+def default_cache_dir() -> Path:
+    """Raw-download cache: `IMODULONDB_CACHE_DIR` if set (share it across checkouts), else `.cache/imodulondb`."""
+    return Path(os.environ.get('IMODULONDB_CACHE_DIR') or '.cache/imodulondb')
+
+
 class IModulonDBClient:
-    def __init__(self, cache_dir=Path('.cache/imodulondb'), *, config=CONFIG, offline=False):
+    def __init__(self, cache_dir=None, *, config=CONFIG, offline=False):
+        cache_dir = default_cache_dir() if cache_dir is None else cache_dir
         self.cache = SourceCache(Path(cache_dir), offline)
         self.config = Path(config)
         self.organisms = yaml.safe_load(self.config.read_text())['mappings']
@@ -239,20 +385,28 @@ class IModulonDBClient:
             raise ImportErrorDetail(hits[0].get('unavailable_reason', 'Dataset not configured'))
         return hits[0]
 
+    def source_file(self, org: dict, path: str, requested: list[str] | None = None) -> bytes:
+        """Fetch one file of the pinned source directory, checking any configured SHA-256."""
+        commit = org['source_commit']
+        if not re.fullmatch('[0-9a-f]{40}', commit):
+            raise ImportErrorDetail('Source must be pinned to a full commit SHA')
+        url = f'https://raw.githubusercontent.com/{org["source_repo"]}/{commit}/{org["source_directory"]}/{path}'
+        if requested is not None:
+            requested.append(url)
+        data = self.cache.get(url)
+        expected = org.get('source_sha256', {}).get(path)
+        if expected is not None and digest(data) != expected:
+            raise ImportErrorDetail(f'Pinned checksum mismatch for {path}: expected {expected}, got {digest(data)}')
+        return data
+
     def load_dataset(self, organism_code: str) -> dict:
         org = self.get_organism_by_code(organism_code)
         key = org['canonical_organism']
         if key in self.loaded:
             return self.loaded[key]
-        commit = org['source_commit']
-        if not re.fullmatch('[0-9a-f]{40}', commit):
-            raise ImportErrorDetail('Source must be pinned to a full commit SHA')
-        prefix = f'https://raw.githubusercontent.com/{org["source_repo"]}/{commit}/{org["source_directory"]}/'
-        requested = []
+        requested: list[str] = []
         def get(path):
-            url = prefix + path
-            requested.append(url)
-            return self.cache.get(url)
+            return self.source_file(org, path, requested)
         table = get('data_files/iM_table.csv')
         modules = parse_module_table(table)
         thresholds = parse_thresholds(get('data_files/M_thresholds.csv'))
@@ -282,6 +436,7 @@ class IModulonDBClient:
                         raise ImportErrorDetail(f'Supplement/dashboard {field} mismatch: {module["name"]}')
                 module['source_reference_regulon_metrics'].update(source)
             checks['supplement_named_join_check'] = 'passed'
+        attach_assay_records(org, modules)
         data = {'organism': org, 'modules': list(modules.values()), 'checks': checks,
                 'dataset_metadata_csv': metadata.decode(), 'source_gene_identities': source_genes,
                 'source_regulator_identities': source_identities,
@@ -310,7 +465,24 @@ class IModulonDBClient:
         }))
         return data
 
-    def summarize(self, organism_code: str, query: str, *, repo_root=ROOT) -> dict:
+    def module_activities(self, organism_code: str) -> dict[str, list[dict]]:
+        """Per-module activities joined to sample metadata, fetched on demand."""
+        data = self.load_dataset(organism_code)
+        org = data['organism']
+        if not org.get('activity_matrix'):
+            raise ImportErrorDetail(f'No activity matrix configured for {org["dataset"]}')
+        key = ('activities', org['canonical_organism'])
+        if key not in self.loaded:
+            requested: list[str] = []
+            self.loaded[key] = parse_activities(self.source_file(org, org['activity_matrix'], requested),
+                                                self.source_file(org, org['sample_table'], requested),
+                                                {m['module_id'] for m in data['modules']})
+            data['source_manifest'].update({url: self.cache.records[url] for url in requested})
+        return self.loaded[key]
+
+    def summarize(self, organism_code: str, query: str, *, repo_root=ROOT, top_activities: int = 0) -> dict:
+        """Report a gene's memberships, the modules assigned to it as regulator, and optionally
+        the samples with the highest and lowest activity for each module it belongs to."""
         data = self.load_dataset(organism_code)
         identity, reviews, input_hashes, source_names = resolve_identity(data, query, Path(repo_root))
         assigned = []
@@ -321,7 +493,18 @@ class IModulonDBClient:
                     assigned.append(module)
                 for member in module['members']:
                     if normalize(member['locus']) in identity['normalized_loci']:
-                        memberships.append({'module_id': module['module_id'], 'module_name': module['name'], 'weight': member['weight']})
+                        memberships.append({'module_id': module['module_id'], 'module_name': module['name'],
+                                            'weight': member['weight'], 'threshold': module['threshold'],
+                                            'regulator_expression': module['regulator_expression'],
+                                            'evidence_basis': module['evidence_basis'],
+                                            'assay_records': module['assay_records']})
+        if top_activities > 0 and memberships:
+            activities = self.module_activities(organism_code)
+            for membership in memberships:
+                ranked = sorted((a for a in activities[membership['module_id']] if a['activity'] is not None),
+                                key=lambda a: a['activity'], reverse=True)
+                membership['highest_activity_samples'] = ranked[:top_activities]
+                membership['lowest_activity_samples'] = ranked[::-1][:top_activities]
         return {'query': query, 'identity': identity, 'review_context': reviews,
                 'assigned_modules': assigned, 'gene_memberships': memberships,
                 'assignment_status': 'assigned_modules_found' if assigned else 'no_assigned_module' if identity['status'] == 'resolved' else identity['status'],
@@ -330,8 +513,9 @@ class IModulonDBClient:
                 'input_sha256': input_hashes, 'source_manifest': data['source_manifest'],
                 'importer_sha256': data['importer_sha256']}
 
-    def compare_with_review(self, organism_code: str, gene_symbol: str, output_dir=Path('.')) -> dict:
-        result = self.summarize(organism_code, gene_symbol)
+    def compare_with_review(self, organism_code: str, gene_symbol: str, output_dir=Path('.'),
+                            top_activities: int = 0, repo_root=ROOT) -> dict:
+        result = self.summarize(organism_code, gene_symbol, repo_root=repo_root, top_activities=top_activities)
         name = result['identity'].get('report_name') or gene_symbol
         if not re.fullmatch(r'[A-Za-z0-9_.-]+', name):
             raise ImportErrorDetail('Unsafe report name')
@@ -343,7 +527,15 @@ class IModulonDBClient:
 
 
 def resolve_identity(dataset: dict, query: str, root: Path) -> tuple[dict, list[dict], dict, set[str]]:
+    """Resolve an accession, source locus or gene name to one protein in the dataset.
+
+    Identities come from a configured UniProt metadata TSV (KT2440), from the UniProt
+    files beside the organism's gene reviews (E. coli: b-numbers are OrderedLocusNames),
+    or from source loci alone. Source loci without an accession keep the locus as key.
+    """
     org = dataset['organism']
+    pattern = locus_pattern(org)
+    taxa = review_taxa(org)
     metadata_path = root / org.get('metadata_path', '')
     proteins: dict[str, dict] = {}
     loci: dict[str, set[str]] = {}
@@ -366,23 +558,35 @@ def resolve_identity(dataset: dict, query: str, root: Path) -> tuple[dict, list[
                 proteins[accession] = row
                 for name in row['Gene Names'].split():
                     add(aliases, name, accession)
-                    if re.fullmatch(r'PP_?\d{4,5}', name, re.I):
+                    if re.fullmatch(pattern, name, re.I):
                         add(loci, name, accession)
     else:
-        # Generic source-only identities use locus keys and cannot certify a
-        # reference-proteome accession join without a configured metadata table.
+        if org.get('identity_source') == 'review_uniprot_files':
+            for row in review_uniprot_identities(root, org):
+                accession = row['Entry']
+                if accession in proteins:
+                    continue  # Two review folders for one accession share an identity.
+                proteins[accession] = row
+                for name in row['Gene Names'].split():
+                    add(aliases, name, accession)
+                    if re.fullmatch(pattern, name, re.I):
+                        add(loci, name, accession)
+        # Source loci without a reviewed accession keep the locus as their key; this
+        # cannot certify a reference-proteome accession join.
         for module in dataset['modules']:
             for member in module['members']:
                 locus = member['locus']
-                proteins.setdefault(locus, {'Entry': locus, 'Gene Names': locus, 'Protein names': member['gene_product']})
-                add(loci, locus, locus)
-                add(aliases, member['gene_name'], locus)
+                key = next(iter(loci[normalize(locus)])) if len(loci.get(normalize(locus), ())) == 1 else locus
+                if key == locus:
+                    proteins.setdefault(locus, {'Entry': locus, 'Gene Names': locus, 'Protein names': member['gene_product']})
+                    add(loci, locus, locus)
+                add(aliases, member['gene_name'], key)
     for path in sorted((root / 'genes' / org['canonical_organism']).glob('*/*-ai-review.yaml')):
         review = yaml.load(path.read_text(), Loader=yaml.CSafeLoader)
         accession = str(review.get('id', '')).removeprefix('UniProtKB:')
         taxon = (review.get('taxon') or {}).get('id')
         review_data.append((path, review, accession, taxon))
-        if accession in proteins and taxon == org['taxon_id']:
+        if accession in proteins and taxon in taxa:
             add(aliases, review.get('gene_symbol'), accession)
     # Authoritative source regulator-to-locus mapping, retaining multiple loci.
     regulator_aliases: dict[str, set[str]] = {}
@@ -400,7 +604,7 @@ def resolve_identity(dataset: dict, query: str, root: Path) -> tuple[dict, list[
     query_key = normalize(query)
     if query in proteins:
         hits, method = {query}, 'accession'
-    elif re.fullmatch(r'PP_?\d{4,5}', query, re.I):
+    elif re.fullmatch(pattern, query, re.I):
         hits, method = loci.get(query_key, set()), 'locus'
     elif re.fullmatch(r'(?:[OPQ][0-9][A-Z0-9]{3}[0-9]|[A-NR-Z][0-9](?:[A-Z][A-Z0-9]{2}[0-9]){1,2})', query):
         hits, method = set(), 'accession'
@@ -417,9 +621,11 @@ def resolve_identity(dataset: dict, query: str, root: Path) -> tuple[dict, list[
     locus_set = {key for key, values in loci.items() if accession in values}
     context = []
     for path, review, review_accession, taxon in review_data:
-        if review_accession == accession and taxon == org['taxon_id']:
+        if review_accession == accession and taxon in taxa:
             relative = path.relative_to(root).as_posix()
             hashes[relative] = digest(path.read_bytes())
+            if protein.get('path'):
+                hashes[protein['path']] = digest((root / protein['path']).read_bytes())
             rows = review.get('existing_annotations') or []
             context.append({'path': relative, 'gene_symbol': review.get('gene_symbol'),
                             'declared_status': review.get('status'), 'annotation_rows': len(rows),
@@ -446,6 +652,7 @@ def write_report(result: dict, path: Path) -> None:
              'Published module membership is expression association. It does not establish direct '
              'targets, activation/repression, ligand specificity or GO annotation validity. '
              'Source overlap metrics describe the authors’ reference regulon, not this gene review.', '',
+             'A module without an assay record is expression association only.', '',
              '## Identity and review context', '',
              f'- Accession/locus key: {identity.get("accession", "unresolved")}.',
              f'- Metadata names: {identity.get("metadata_names", "unavailable")}.',
@@ -456,15 +663,18 @@ def write_report(result: dict, path: Path) -> None:
                      f'{review["annotation_rows"]} annotation rows; {review["pending_rows"]} pending; validation not run.')
     if not result['review_context']:
         lines.append('- No accession/taxon-matched review context loaded.')
+    if result['organism'].get('strain_relationship'):
+        lines.append(f'- Strain relationship: {result["organism"]["strain_relationship"]}')
     lines += ['', 'No structured curated target set was supplied, so target-overlap comparison '
               'was not performed. No GO edits are generated.', '', '## Published regulator assignments', '']
     if not result['assigned_modules']:
-        lines.append('No module assignment resolved. This is not negative evidence of TF function.')
+        lines += ['No module assignment resolved. This is not negative evidence of TF function.', '']
     for module in result['assigned_modules']:
         lines += [f'### {module["name"]} (source ID {module["module_id"]})', '',
                   f'Regulator expression: {module["regulator_expression"]}. '
                   f'Published members: **{len(module["members"])}**. Threshold: {module["threshold"]}. '
-                  f'Membership check: {module["threshold_check"]}.', '',
+                  f'Membership check: {module["threshold_check"]}. '
+                  f'Evidence basis: {module["evidence_basis"]}.', '',
                   '| Source reference-regulon metric | Value |', '|---|---:|']
         for field, value in module['source_reference_regulon_metrics'].items():
             lines.append(f'| {field} | {"unavailable" if value is None else value} |')
@@ -475,9 +685,27 @@ def write_report(result: dict, path: Path) -> None:
     lines += ['## Membership of the queried gene', '',
               'This is separate from which module(s) the regulator is assigned to.', '']
     for membership in result['gene_memberships']:
-        lines.append(f'- {membership["module_name"]} (ID {membership["module_id"]}): weight {membership["weight"]}.')
+        lines.append(f'- {membership["module_name"]} (ID {membership["module_id"]}): weight {membership["weight"]}; '
+                     f'threshold {membership["threshold"]}; regulator {membership["regulator_expression"] or "unassigned"}; '
+                     f'evidence basis {membership["evidence_basis"]}.')
+        for record in membership['assay_records']:
+            lines.append(f'  - {record["assay_unit"]} assay in {record["host"]} ({record["reference_id"]}): '
+                         f'{record["measured_outcome"]}; tested loci {", ".join(record.get("tested_loci") or []) or "not listed"}.')
     if not result['gene_memberships']:
         lines.append('- No membership resolved; this does not exclude regulatory activity.')
+    for membership in result['gene_memberships']:
+        if 'highest_activity_samples' not in membership:
+            continue
+        lines += ['', f'### Activity of {membership["module_name"]} (ID {membership["module_id"]})', '',
+                  'Activity is in the fitted model\'s units. Read the condition against its study control '
+                  'before drawing a conclusion.', '',
+                  '| Rank | Sample | Activity | Study | Condition | Strain | Carbon | Nitrogen | Supplement |',
+                  '|---|---|---:|---|---|---|---|---|---|']
+        for rank, samples in (('highest', membership['highest_activity_samples']), ('lowest', membership['lowest_activity_samples'])):
+            for sample in samples:
+                lines.append(f'| {rank} | {sample["sample_id"]} | {sample["activity"]:.2f} | {sample["study"] or ""} | '
+                             f'{sample["condition"] or ""} | {sample["Strain"] or ""} | {sample["Carbon Source (g/L)"] or ""} | '
+                             f'{sample["Nitrogen Source (g/L)"] or ""} | {sample["Supplement"] or ""} |')
     lines += ['', '## Provenance', '',
               f'- Source commit: `{result["organism"]["source_commit"]}`.',
               f'- Source publication: https://doi.org/{result["organism"]["doi"]}',
@@ -490,25 +718,39 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('organism', nargs='?')
     parser.add_argument('gene', nargs='?')
-    parser.add_argument('--cache-dir', type=Path, default=Path('.cache/imodulondb'))
+    parser.add_argument('--cache-dir', type=Path, default=None,
+                        help='Raw-download cache (default: $IMODULONDB_CACHE_DIR or .cache/imodulondb)')
     parser.add_argument('--output-dir', type=Path, default=Path('.'))
     parser.add_argument('--export-dataset', type=Path, help='Write all source modules and membership records')
     parser.add_argument('--offline', action='store_true')
+    parser.add_argument('--config', type=Path, default=CONFIG, help='Dataset configuration YAML')
+    parser.add_argument('--repo-root', type=Path, default=ROOT, help='Repository whose genes/ reviews give context')
+    parser.add_argument('--fetch', action='store_true',
+                        help='Download and check every pinned source file, including activities, then stop')
+    parser.add_argument('--top-activities', type=int, default=0,
+                        help='For each module the gene belongs to, list the N highest- and lowest-activity samples')
     parser.add_argument('--list-organisms', action='store_true')
     args = parser.parse_args()
     try:
-        client = IModulonDBClient(args.cache_dir, offline=args.offline)
+        client = IModulonDBClient(args.cache_dir, config=args.config, offline=args.offline)
         if args.list_organisms:
             for org in client.organisms:
                 print(f'{org["canonical_organism"]}: {org["dataset"]} ({"available" if org["available"] else "not configured"})')
             return
-        if not args.organism or not (args.gene or args.export_dataset):
-            parser.error('Provide organism and gene, or organism with --export-dataset')
+        if not args.organism or not (args.gene or args.export_dataset or args.fetch):
+            parser.error('Provide organism and gene, or organism with --export-dataset or --fetch')
+        if args.fetch:
+            data = client.load_dataset(args.organism)
+            if data['organism'].get('activity_matrix'):
+                client.module_activities(args.organism)
+            print(f'Cached and checked {len(data["source_manifest"])} source files for '
+                  f'{data["organism"]["dataset"]} in {client.cache.directory}')
         if args.export_dataset:
             data = client.export_dataset(args.organism, args.export_dataset)
             print(f'Exported {len(data["modules"])} modules; source membership checks passed')
         if args.gene:
-            result = client.compare_with_review(args.organism, args.gene, args.output_dir)
+            result = client.compare_with_review(args.organism, args.gene, args.output_dir, args.top_activities,
+                                                args.repo_root)
             print(f'{result["query"]}: {result["assignment_status"]}; {len(result["assigned_modules"])} assigned modules')
     except (ImportErrorDetail, requests.RequestException, OSError) as exc:
         print(f'iModulon import failed: {exc}', file=sys.stderr)

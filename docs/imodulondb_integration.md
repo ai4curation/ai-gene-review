@@ -28,10 +28,11 @@ precision/recall consistency checks. The
 [export manifest](../projects/P_PUTIDA/tf_census/imodulon/manifest.json) records
 exact URLs, retrieval times, SHA-256 hashes, importer hash and validation results.
 
-Legacy E. coli and B. subtilis configuration entries are explicitly unavailable:
-their dataset labels and download routes were not verified to describe matching
-datasets. They require separately versioned adapters before use; the command
-returns an error rather than substituting a differently sized compendium.
+*E. coli* uses PRECISE-1K from the same repository and commit, with checksums
+pinned per file; see [E. coli iModulons from PRECISE-1K](imodulondb_precise1k.md).
+The *B. subtilis* entry is unavailable: its dataset label and download route were
+not verified. Requesting it returns an error rather than substituting another
+compendium.
 
 ## Commands and outputs
 
@@ -42,12 +43,15 @@ uv run python scripts/compare_with_imodulondb_v2.py PSEPK \
   --cache-dir .cache/imodulondb-repaired \
   --export-dataset projects/P_PUTIDA/tf_census/imodulon
 uv run python projects/P_PUTIDA/calibrate_tf_imodulons.py
-uv run pytest -q tests/test_imodulondb.py tests/test_putida_tf_census.py
+just fetch-imodulondb ECOLI
+just compare-imodulondb ECOLI yrhB --offline --top-activities 5 --output-dir /tmp/aigr-imodulondb
+uv run pytest -q tests/test_imodulondb.py tests/test_imodulondb_precise1k.py tests/test_putida_tf_census.py
 ```
 
 Add `--offline` to reuse checked raw downloads without network requests. Cache
 entries are keyed by URL and paired with checksum provenance; missing, incomplete
-or altered entries fail explicitly. Cache location is controlled by `--cache-dir`.
+or altered entries fail explicitly. Cache location is controlled by `--cache-dir`,
+or by `IMODULONDB_CACHE_DIR` to share one cache across checkouts.
 The calibration command works entirely from the committed normalized export and
 local review/metadata inputs; re-export if importer code has changed.
 
