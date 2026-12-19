@@ -10,7 +10,7 @@ The IPR017117 entry describes cleavage of the yeast 20S precursor to produce mat
 
 ## Particle membership and location
 
-In yeast, Fatica et al. detected Nob1 in pre-40S particles. Their Figure 8 microscopy resolves nuclear and cytoplasmic pools, including nucleolar and nucleoplasmic staining. The authors placed the processing event after nuclear export. In human cells, hNOB1 and hDIM2 were recovered on cytoplasmic pre-40S particles. These findings support a pre-40S-associated enzyme acting in the cytosol and a nuclear pool earlier in assembly. They do not measure the distribution of Q5CYP5 in Iowa II. [Yeast NOB1, Figure 8](https://pmc.ncbi.nlm.nih.gov/articles/PMC151717/#f8) · [Human pre-40S study](https://pubmed.ncbi.nlm.nih.gov/22072790/)
+In yeast, Fatica et al. detected Nob1 in pre-40S particles. Their Figure 8 microscopy resolves nuclear and cytoplasmic pools, including nucleolar and nucleoplasmic staining. The authors placed the processing event after nuclear export. In human cells, hNOB1 and hDIM2 were recovered on cytoplasmic pre-40S particles. These studies support a pre-40S-associated enzyme and a nuclear pool earlier in assembly. The precise site within the cytoplasm and the distribution of Q5CYP5 in Iowa II remain unmeasured. [Yeast NOB1, Figure 8 and Results](https://www.pure.ed.ac.uk/ws/portalfiles/portal/7688682/MACB_2003_2_Tollervey.pdf#page=8) · [Human pre-40S study](https://pubmed.ncbi.nlm.nih.gov/22072790/)
 
 ## PAINT coverage and primary literature
 
