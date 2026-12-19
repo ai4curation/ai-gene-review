@@ -18,8 +18,10 @@ Mouse β2 loss abolishes the daily difference in BK current and firing of suprac
 
 IPR003930 describes the pore-forming α and accessory β subunits separately and attributes altered BK calcium sensitivity to an accessory subunit. This family description supports a regulatory activity at the β-subunit level. [InterPro IPR003930](https://www.ebi.ac.uk/interpro/entry/InterPro/IPR003930/)
 
-QuickGO also lists the BK-specific inhibitor term GO:7770089. The repository ontology used for validation contains its broader potassium channel inhibitor term GO:0019870. The human β2 experiments resolve BK as the target. [QuickGO](https://www.ebi.ac.uk/QuickGO/term/GO:7770089)
+QuickGO records GO:7770089, large conductance calcium-activated potassium channel inhibitor activity, as added on 2026-07-30 and current. FlyBase independently lists the same identifier and label. The repository snapshot validates the broader GO:0019870 used in the review. [QuickGO term history](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:7770089/history) · [FlyBase term report](https://flybase.org/cgi-bin/cvreport.pl?cvterm=GO%3A7770089)
 
 IntAct records three two-hybrid observations for Q9Y691 and O76024 from PMID:32814053, including the validated pair EBI-26207251. The IMEx records are IM-28217-44835, IM-28217-77067, IM-28217-931. [Validated interaction](https://www.ebi.ac.uk/intact/interaction/EBI-26207251)
 
 IntAct records three two-hybrid observations for Q9Y691 and P42858 from PMID:32814053, including the validated pair EBI-26266765. The IMEx records are IM-28217-22459, IM-28217-50671, IM-28217-7027. [Validated interaction](https://www.ebi.ac.uk/intact/interaction/EBI-26266765)
+
+One complete ARBA00026610 condition set contains only FunFam 4.10.81.20:FF:000001. Human KCNMB2 carries that exact signature, which is named Calcium-activated potassium channel beta 2 subunit. The rule emits GO:0005267 for this regulatory-subunit match. [UniProt rule](https://rest.uniprot.org/arba/ARBA00026610.json) · [Human KCNMB2](https://www.uniprot.org/uniprotkb/Q9Y691/entry)
