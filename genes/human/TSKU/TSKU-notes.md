@@ -255,3 +255,18 @@ Applied after an independent review of this file (2026-12-14):
 - **Duplicate extracellular-region ISS rows:** GOA carries two identical
   `located_in GO:0005576 ISS GO_REF:0000024 UniProtKB:Q8CBR6` rows, dated 20201117 and
   20210128. The review collapses them into one ISS row.
+
+### Second-round review fixes (PR 8914 bot findings)
+
+- **Duplicate extracellular-region ISS rows (finding 3):** the bullet above is now backed by a
+  structured defect rather than prose alone. The ISS row carries a `DUPLICATE_ASSERTION` source
+  defect (UNIPROT, slot Date, `requested_change: CHECK`, confidence SUSPECTED, no deletion
+  requested), matching the pattern used on GABRA6, and the row's reason now says explicitly that
+  the review collapses the GOA pair (20210128, 20201117) into one row. QuickGO for the mouse donor
+  Q8CBR6 shows several UniProt-assigned extracellular-region rows of its own (IDA PMID:31391339,
+  IDA PMID:31535079, EXP PMID:30595550, and a NOT|located_in IMP from PMID:31767170), one of them
+  dated 20201117, so one transfer per donor annotation is a live explanation and no CONFIRMED
+  defect is filed.
+- **record_section (finding 4):** backfilled with `ai-gene-review backfill-record-sections`; the
+  two annotation-level UniProt quotes now carry their sections (CC:SUBCELLULAR LOCATION,
+  FT:SIGNAL), alongside the reference-level ones that already had them.

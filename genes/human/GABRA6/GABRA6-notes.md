@@ -242,3 +242,26 @@ Applied after an independent review of this file (2026-12-14):
   UniProt FUNCTION).
 - **GO:0160001 (NAS, PMID:35355020):** added a RESULTS-section quote from PMID:35355020 naming
   extrasynaptic alpha-4/6-beta-3-delta receptors, beside the existing INTRODUCTION quote.
+
+### Second-round review fixes (PR 8914 bot findings)
+
+- **NEW GO:0022851 (IDA kept, finding 5):** the methods of PMID:27622563 were read. The whole-cell
+  recordings are chloride-based on both sides (external 142 NaCl, 8 KCl, 6 MgCl2, 1 CaCl2;
+  internal 153 KCl, 1 MgCl2), the authors state that "The Cl- reversal potential was near 0 mV,
+  and cells were voltage clamped at -20 mV", so the GABA-evoked current recorded from the human
+  alpha-6-beta-2-gamma-2 receptor is carried by chloride. That quote was added to `supported_by`
+  (METHODS) and the reason now distinguishes the two things: the ion carrying the measured current
+  is shown by the paper, while selectivity for chloride - that the pore prefers it, rather than
+  that these solutions offered it - is still inferred from the family (no ion-substitution or
+  reversal-potential series was run). IDA kept; IC was not needed. **This supersedes** the bullet
+  in the first-round section above which says only that chloride selectivity is inferred from the
+  family, and the earlier wording of the row's reason to the same effect.
+- **GO:0007165 TAS (finding 7):** the row had no `supported_by`. Added two: the author statement
+  in its own reference PMID:8632757 that compounds at the benzodiazepine site potentiated the GABA
+  response of alpha-6-beta-2-gamma-2 receptors (ABSTRACT), and the UniProt CC:FUNCTION statement
+  that GABA binding opens a chloride conductance. The QuickGO ancestor check in the reason stays,
+  and the verdict is unchanged (KEEP_AS_NON_CORE).
+- **Findings 3 and 4** named GABRA6 as the model the other three genes were brought into line with
+  (the `DUPLICATE_ASSERTION` defect on the duplicate plasma-membrane ISS rows, and complete
+  `record_section` coverage); no change was needed here beyond the one section added by
+  `backfill-record-sections` for the new UniProt quote on GO:0007165.

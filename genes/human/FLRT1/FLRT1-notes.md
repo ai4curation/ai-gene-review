@@ -153,3 +153,26 @@ Narrative broadly correct; citations resolve to the stated papers. Defects:
   suggested PMID:20421966 has no shedding or ectodomain data in its full text, checked by
   search), so the reasons now say plainly that the quote is paralog evidence and that the
   FLRT1-specific support is the UniProt PTM statement transferred from mouse Flrt1.
+
+### Second-round review fixes (PR 8914 bot findings)
+
+- **GO:0005886 ISS duplicate (finding 3):** the "GOA duplicate" bullet above is now backed by a
+  structured defect rather than prose alone. The ISS row carries a `DUPLICATE_ASSERTION` source
+  defect (UNIPROT, slot Date, `requested_change: CHECK`, confidence SUSPECTED, no deletion
+  requested), matching the pattern used on GABRA6, and the row's reason now says explicitly that
+  the review collapses the GOA pair into one row. QuickGO for the mouse donor Q6RKD8 shows
+  several UniProt-assigned plasma-membrane rows of its own (IDA PMID:16872596 dated 20150824; EXP
+  PMID:20421966 and PMID:22405201 both dated 20231105), whose dates line up with the two human
+  ISS dates (20150831, 20231105), so one transfer per donor annotation is the likely explanation
+  and no CONFIRMED defect is filed.
+- **record_section (finding 4):** the ER-membrane UniProt quote could not be placed by
+  `backfill-record-sections` because "Endoplasmic reticulum membrane" also occurs in the record's
+  `DR GO;` and `KW` lines, so the tool left it blank (it declines an ambiguous quote by design).
+  The quote was extended by the adjacent statement in the same comment ("... Cytoplasmic vesicle
+  membrane {ECO:0000250|UniProtKB:Q6RKD8}."), which anchors it, and the tool then derived
+  `record_section: ["CC:SUBCELLULAR LOCATION"]`. All UniProt quotes in the file now carry a
+  section.
+- **GO:0005576 IBA (finding 6, suggestion the bot itself expected to be declined):** verdict and
+  `is_active_in` qualifier unchanged; one clause added to the reason saying the qualifier is kept
+  on the conservative reading because the evidence for activity of the shed ectodomain is absent
+  rather than contrary, and overruling it would need the tree extract that cannot be fetched here.

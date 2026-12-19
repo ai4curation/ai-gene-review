@@ -136,3 +136,28 @@ for the human protein.
   the plasma membrane of transfected COS-7 cells). The cached entries hold summaries only, so
   how CACNG3 enters each event (participant set) is not visible; this replaces the "cannot
   verify offline" wording in the Reactome section above.
+
+### Second-round review fixes (PR 8914 bot findings)
+
+- **GO:0005245 IBA (REMOVE kept, finding 1):** the PANTHER tree is still unavailable, so an
+  offline substitute was added to the reason and to the `PANTHER:PTN000251098` entry of
+  `propagation_review.source_entities`: `interpro/panther/PTHR12107/PTHR12107-entries.csv` lists
+  21 member proteins covering gamma-2, gamma-3, gamma-4, gamma-5, gamma-7 and gamma-8 and no
+  CACNG1 (gamma-1), the family's one established voltage-gated calcium channel subunit (the gamma
+  subunit of the skeletal-muscle dihydropyridine receptor). The
+  seed `UniProtKB:P62955` on the sibling GO:0016247 row for the same node is human CACNG7
+  (gamma-7), not gamma-1, so the obvious counter-argument - that a real calcium-channel gamma
+  subunit in the family could legitimately seed channel activity - does not appear to hold. On
+  this reading the node's channel-activity IBD may have no genuine channel-subunit seed at all,
+  only the mouse Cacng2 IMP. Stated as a lead, not a demonstration: entries.csv is a
+  representative-entry subset, so gamma-1's absence from it does not show its absence from the
+  tree. The file is cited with a verbatim row as `supporting_text` and added to
+  `additional_reference_ids` and to `references`, following the practice in genes/human/KAT2A,
+  genes/EMENI/sec11 and genes/CANAL/LYS1. The `missing_tree_evidence` validation warning stays.
+- **GO:0005891 NAS (finding 2):** added a `WRONG_REFERENCE` source defect (UNIPROT, slot
+  DB:Reference, `requested_change: CHECK`, confidence PROBABLE) repointing the row from
+  PMID:10221464 to PMID:11441000, so the row and the `reference_review` for PMID:10221464
+  (correctness: MISCITED) agree: the row is kept only on the rabbit co-IP in PMID:11441000, while
+  the reference it is keyed to reports no biochemistry. Verdict unchanged (KEEP_AS_NON_CORE).
+- **record_section (finding 4):** backfilled with `ai-gene-review backfill-record-sections`; three
+  UniProt quotes now carry their section (CC:SUBCELLULAR LOCATION x2, CC:FUNCTION).
