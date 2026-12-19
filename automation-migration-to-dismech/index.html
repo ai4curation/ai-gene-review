@@ -1198,6 +1198,15 @@ steps:
 <p><code>timeout-minutes: 55</code> goes with it: an App installation token expires 60 minutes
 after minting and does not refresh, so a longer job can finish its analysis and
 then 401 on every push.</p>
+<p>A job that needs longer, such as <code>shadow-issues-worker</code>, has the agent commit
+locally only, then mints a second token in a later step to push and open the PR.
+One trap there: <code>claude-code-action</code> rewrites <code>origin</code>'s URL to embed the token it
+was given, and a token in the URL takes precedence over the credential helper. A
+later push therefore still uses the agent step's token, expired or not, whatever
+<code>GH_TOKEN</code> holds. Reset the URL first
+(<code>git remote set-url origin "${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}.git"</code>) so
+the push goes through <code>gh auth setup-git</code>'s helper, which reads the step's fresh
+<code>GH_TOKEN</code>. A run on 2026-12-17 lost an hour's work to this before #8806.</p>
 <hr />
 <h2 id="a-green-main-is-not-a-green-suite">A green <code>main</code> is not a green suite</h2>
 <p>Worth knowing before you start, because it will look like your fault: <code>main.yaml</code>
