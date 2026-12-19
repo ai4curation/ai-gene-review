@@ -35,7 +35,24 @@ interaction partners of ERFAD."], and the PDI-family protein ERp90/TXNDC16
 ERFAD, a flavoprotein involved in ER-associated degradation (ERAD), through what
 is most likely a direct interaction."]. SEL1L recurs in three large-scale
 interactome studies (PMID:22119785, PMID:28514442, PMID:33961781), so the
-interaction is well replicated.
+interaction is well replicated. The first of those also replicates the ERp90
+interaction, in the same cluster [PMID:22119785 "In addition to confirming the
+ERFAD-SEL1L interaction30, cluster 5D validated the recently reported
+interaction of ERFAD with TXD16/ERp9024, reinforcing the connection between ERAD
+and oxidative protein folding/unfolding."], so two of the four recorded partners
+rest on more than one study.
+
+**Isoform 2 is unlikely to be the functional form.** UniProt records two
+isoforms. Isoform 2 (`Q8IWF2-2`, `VSP_033997`) is missing residues 1 to 327 of
+the 684-residue displayed sequence, so it lacks both the predicted signal peptide
+(1 to 26) and the FAD-binding Rossmann motif at residue 37 found by the motif
+scan. A protein without the signal peptide is not made into the ER lumen, and one
+without the dinucleotide-binding motif is not expected to bind FAD. Every
+functional observation in the literature is on the full-length protein, so all
+the annotations in this review are read as applying to isoform 1, and none are
+marked isoform-specific. Isoform 2 is supported only by the cDNA sequencing
+project that reported it (`ECO:0000303|PubMed:14702039`); whether it is
+translated at all is unknown.
 
 ## What is not established: the catalytic activity
 
@@ -110,9 +127,13 @@ supplies electrons or peroxide to a separate halogenating enzyme.
 The premise behind it is real and predates the conjecture by two decades: a
 bovine hypothalamic neuropeptide was purified and found to carry a bromine
 [PMID:12118011 "we found that the purified endogenous ligand was a peptide with
-29 amino acid residues and that it was uniquely modified with"], and no
-mammalian enzyme has ever been shown to install it. So the question the
-conjecture asks is a genuine one, whatever becomes of its proposed answer.
+29 amino acid residues and that it was uniquely modified with bromine. We
+subsequently determined that the C-6 position of the indole moiety in the
+N-terminal Trp was brominated."], and no mammalian enzyme has ever been shown to
+install it. The position matters: the brominated residue in neuropeptide B is a
+tryptophan brominated on C-6 of the indole, which is the same regiochemistry as
+the 6-bromotryptophan the conjecture builds on. So the question the conjecture
+asks is a genuine one, whatever becomes of its proposed answer.
 
 **The conjecture itself is recorded as a hypothesis and is used nowhere as
 evidence.** It is not
@@ -155,10 +176,16 @@ experiment, not a reason to annotate.
   protein. Not REMOVE: the family is genuinely an FAD-dependent oxidoreductase
   family and the gene does sit inside the seeds' clade, so the row is
   over-reaching rather than false.
-- Ten bare `GO:0005515` protein binding rows — REMOVE per the project's
+- Eight bare `GO:0005515` protein binding rows — REMOVE per the project's
   protein-binding policy. The interactions themselves (SEL1L, OS-9, DNAJC10,
   TXNDC16) are real and well replicated; the term carries no functional
-  information.
+  information. `FOXRED2-goa.tsv` lists ten such rows, not eight. Two
+  observations from PMID:19706418 are each recorded twice, once by IntAct and
+  once by UniProt: the DNAJC10/ERdj5 interaction (`UniProtKB:Q8IXB1`) and the
+  SEL1L interaction (`UniProtKB:Q9UBV2`). The review carries one row per
+  observation rather than one per assigner, so it has eight. The two OS-9 rows,
+  `UniProtKB:Q13438-1` and `-2`, are not duplicates: they are the two OS-9
+  isoforms, both tested in that paper, and both are kept as separate rows.
 - No `NEW` molecular function is proposed. Nothing reported for this protein
   identifies a physiological substrate or reaction, and the prodrug-reduction and
   overexpression phenotypes do not meet the bar.
