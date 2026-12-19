@@ -96,3 +96,138 @@ The resection-stimulation experiments in [PMID:39261729](https://pubmed.ncbi.nlm
 The earlier description of [PMID:37797621](https://pubmed.ncbi.nlm.nih.gov/37797621/) as the appropriate replacement for the erroneous inline PMID:23007347 should be read more cautiously: it is a candidate corrected citation for the modern ligase separation-of-function claim. Its official identity, abstract and selected indexed Results were read, but its complete paper was not verified and no normal canonical cache was obtained. It is not added to YAML references or quoted support. The verified wrong-identifier finding for PMID:23007347 remains independent of whether this candidate replacement ultimately supports every detail of the old claim.
 
 All annotation actions, 275 machine source objects, 178 reference identities, eight existing short quotations and three core term identities remain unchanged. No new source retrieval, interaction claim or isoform equivalence was introduced. Validation and application outcomes are recorded separately when completed; prior journal entries are preserved.
+
+## 2026-12-19 — audit against a conjectured anuran BRCA1 loss (no annotation change)
+
+**Outcome: no change to `BRCA1-ai-review.yaml` is warranted.** The review YAML was not edited. This
+entry records the audit and its reasoning, which is the deliverable.
+
+### The lead
+
+A lead from the Claude Conjectures catalog (conjecture 229) proposes that three anuran lineages —
+American spadefoots (Scaphiopodidae), European spadefoots (Pelobatidae) and mustache toads and kin
+(Megophryidae) — have lost *BRCA1*, on the basis that frog *BRCA1* mRNA was absent from 84 sequencing
+runs from those lineages while other repair-gene transcripts were present and *BRCA1* appeared in all
+nine comparable runs from outgroup frogs; that genome searches found an intact gene in the parsley frog
+(Pelodytidae) but not in the three lineages; and that European spadefoots still transcribe *BARD1* with
+an intact RING domain. A supporting remark notes that zebrafish retain only *BARD1* and that its
+annotated protein lacks the RING domain.
+
+**A conjecture page is not literature.** It is AI-generated and not peer reviewed. Nothing from it is
+quoted anywhere in the review, and no `supporting_text`, `source_defects` or reference entry derives
+from it. Everything below rests on the PANTHER 19.0 release tree, `BRCA1-goa.tsv`, `BRCA1-phylo.yaml`
+and NCBI queries run for this audit.
+
+### Does the review, or the annotation set, assert a conservation the lead disputes?
+
+No. `just phylo human BRCA1` was run for this audit (new file `BRCA1-phylo.yaml`, PANTHER 19.0,
+`panther_source_last_modified` 2026-03-25). It resolves all seven IBA rows:
+
+| term | IBD node | node taxon | leaves / species |
+|---|---|---|---|
+| GO:0007095 mitotic G2 DNA damage checkpoint signaling | PTN000349142 | Chordata | 25 / 20 |
+| GO:0043009 chordate embryonic development | PTN000349142 | Chordata | 25 / 20 |
+| GO:0000724 DSB repair via homologous recombination | PTN000349139 | Eukaryota | 155 / 73 |
+| GO:0004842 ubiquitin-protein transferase activity | PTN000349139 | Eukaryota | 155 / 73 |
+| GO:0031436 BRCA1-BARD1 complex | PTN000349139 | Eukaryota | 155 / 73 |
+| GO:0045944 positive regulation of transcription by RNA Pol II | PTN000349139 | Eukaryota | 155 / 73 |
+| GO:0070531 BRCA1-A complex | PTN000349139 | Eukaryota | 155 / 73 |
+
+The decisive observation is about the tree's membership, not about node depth. The leaves of PTHR13763
+were read directly out of the PANTHER 19.0 release bundle
+(`.cache/panther_release/PANTHER19.0.sqlite`, `family.tree` for `PTHR13763`, 158 leaves). **Its only
+amphibian leaves are *Xenopus laevis* (Q90X96) and *Xenopus tropicalis* (A0A6I8PS34).** There is no
+Scaphiopodidae, Pelobatidae, Megophryidae or Pelodytidae leaf — no pelobatoid of any kind, and indeed
+no anuran outside Pipidae.
+
+Two consequences follow, and the second is sharper than the audit brief anticipated:
+
+1. **No IBA row on human BRCA1 is affected.** An IBA propagates a node's assertion to the descendant
+   *leaves of that tree*. A clade that lost the gene contributes no leaf, so a lineage-specific loss
+   cannot produce a spurious IBA anywhere, on this gene or on any other. The human rows are reached by
+   the path Eukaryota → Unikonts → Metazoa-Choanoflagellida → Eumetazoa → Bilateria → Deuterostomia →
+   Chordata → Euteleostomi → Tetrapoda → Amniota → Mammalia → …, which never enters Amphibia at all.
+   `paint_losses_on_path: []` is therefore correct and complete for every row: there is no missing loss
+   on the human path, and none could be expected.
+2. **This is not even a PAINT change request.** PAINT records a loss (IRD/IKR) *on a node of the tree*.
+   Where a clade contributes no leaves there is no node to carry the annotation, so there is nothing in
+   PAINT for the lead to correct. The usual honest finding — "the human annotation is unaffected; what
+   this bears on is whether PAINT has recorded the loss" — does not apply here. It would only begin to
+   apply if PANTHER added a pelobatoid proteome in a future release, and even then only if that
+   proteome contributed a residual or pseudogenised BRCA1 sequence that the family HMM still matched.
+
+No family-level node assessment is therefore proposed in `interpro/panther/PTHR13763/`, and no such
+file is created.
+
+### Orthology transfers (ISO / ISS / IEA)
+
+Checked, and none spans a disputed clade. In `BRCA1-goa.tsv` the only ISS row (`GO:0005694` chromosome,
+GO_REF:0000024) and the entire GO_REF:0000107 Ensembl-Compara IEA block (14 rows, including
+`GO:0043009`, `GO:0001741` XY body, `GO:0060816`) transfer from a single donor, mouse
+UniProtKB:P48754 / ENSMUSP00000017290. The donor set is *Mus musculus* alone. The remaining IEA rows
+are InterPro2GO (IPR011364, IPR031099, IPR018957), UniProt keyword and ARBA mappings, and a
+UniPathway/EC mapping, none of which is an orthology transfer with a donor clade.
+
+### The review's own handling
+
+All seven IBA rows carry `ACCEPT` or `KEEP_AS_NON_CORE`, so the tree-evidence requirement
+(`missing_tree_evidence`, which fires on `REMOVE` and `MARK_AS_OVER_ANNOTATED`) does not apply, and no
+`file:human/BRCA1/BRCA1-phylo.yaml` quotation is owed. The two conservation phrasings in the review —
+"the conserved core function" and "the conserved and central function" on the `GO:0000724` IBA row —
+are not disputed by the lead. A derived loss in three anuran lineages is entirely compatible with
+ancestral conservation; the IBD node for that row is seeded by human BRCA1 itself together with
+Arabidopsis AtBRCA1 (TAIR:locus:2133109, Q8RXD4, 17% identity over 815 aligned columns), and the lead
+says nothing against a eukaryote-wide HR function. The review's existing caveats that the PAINT
+ancestral-node placement "[was] not independently reconstructed" are now partly discharged by
+`BRCA1-phylo.yaml` for the purposes of this audit, but no row's action turned on that, so no `reason`
+text was rewritten.
+
+### One observation noticed and deliberately not acted on
+
+PTHR13763 is a single family containing **both** BRCA1 (`PTHR13763:SF0`, 91 leaves) and BARD1
+(`PTHR13763:SF9` 44 leaves plus `PTHR13763:SF7` 4 leaves), with the root PTN008551204 a duplication
+before Eukaryota. Five of the seven IBA rows, including `GO:0070531` BRCA1-A complex and `GO:0031436`
+BRCA1-BARD1 complex, are asserted at PTN000349139, a Eukaryota speciation node covering 155 leaves in
+73 species and 5 subfamilies — i.e. a node ancestral to both paralogues and spanning Unikonts and
+Bikonts. For `GO:0031436` that is coherent (BARD1 is the other half of the complex). For `GO:0070531`
+the BRCA1-A complex (ABRAXAS1–UIMC1/RAP80–BRCC3–BABAM1/2) is characterised in vertebrates, so a
+Eukaryota-level placement is worth a look. That is a node-depth question about PAINT, wholly
+independent of this lead, and settling it would need `just phylo-family PTHR13763` plus a judgement
+across all 155 leaves. It is recorded here as a lead, not as a finding, and nothing was changed on
+its account. The row is correct for human BRCA1 either way.
+
+### Independent check of the lineage claim: consistent with, not confirmation of
+
+NCBI Gene and Assembly were queried directly (E-utilities, 2026-12-19). Positive controls confirm the
+queries return hits, which matters because a malformed query returns a confident false absence:
+
+- `BRCA1[gene] AND Anura[orgn]` → **30** records, one each across 30 species including *Ascaphus truei*
+  (sister lineage to all other frogs), *Bombina bombina*, both *Xenopus*, and many neobatrachians.
+  BRCA1 was therefore present in the anuran ancestor, so any pelobatoid absence is a derived loss —
+  the direction the lead claims.
+- *Spea bombifrons* (Scaphiopodidae): 42,959 annotated genes, **0** BRCA1 records.
+- *Pelobates fuscus* (Pelobatidae): ~50,000 annotated genes and ~35,000 proteins, **0** BRCA1 records
+  but a BARD1 record (GeneID 134571577, "BRCA1 associated RING domain 1"). This matches the lead's
+  BARD1-without-BRCA1 pattern for European spadefoots.
+- *Danio rerio*: **2** bard1 records, **0** brca1 — matching the lead's zebrafish remark. Consistent
+  with this, PTHR13763 contains **no zebrafish leaf at all**, neither brca1 nor bard1; a bard1 whose
+  annotated protein lacks the RING domain would plausibly fall below the family HMM threshold, though
+  this audit cannot show that is the reason.
+
+**But the check cannot carry the claim.** NCBI Gene symbol presence measures annotation and
+nomenclature coverage, not gene presence. *Spea bombifrons* also has 0 *bard1* records despite having
+43,000 annotated genes, and *Pelodytes punctatus* — the parsley frog, which the lead says retains an
+intact gene — has no NCBI Gene records whatever, so the query cannot even test the lead's own internal
+control. A fast-evolving gene missed by an annotation pipeline is a well-known failure mode and would
+look identical. Verdict: **directionally consistent, unverified.** Confirming it would need direct
+tblastn of the human and *Xenopus* BRCA1 proteins against the pelobatoid assemblies (30 are available
+for Pelobatoidea) plus synteny around the expected locus, which this audit did not do and which no
+annotation in this review depends on.
+
+### What would change the verdict
+
+Only two things. (a) PANTHER adding a pelobatoid proteome in a future release *and* that proteome
+contributing a BRCA1-family leaf — then a PAINT IRD/IKR request would become the right mechanism, in
+`interpro/panther/PTHR13763/PTHR13763-review.yaml` with `proposed_action: ADD_IRD` or `ADD_IKR`. (b) A
+peer-reviewed genome paper establishing the loss, which would belong in this gene's references only if
+it bore on human BRCA1 function, which a frog gene loss does not. Neither is the case today.

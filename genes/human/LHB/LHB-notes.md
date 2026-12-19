@@ -178,3 +178,132 @@ GO-CAM reviews were read for term choice only:
   LHB; nothing in it bears on an LHB term.
 
 No disagreement was found.
+
+## 2026-12-19 — audit against a conjectured fish LHB loss (no annotation change)
+
+**Outcome: no change to `LHB-ai-review.yaml` is warranted.** The review YAML was not edited. This entry
+records the audit and its reasoning, which is the deliverable.
+
+### The lead
+
+A lead from the Claude Conjectures catalog (conjecture 289) proposes that four fish lineages lack
+*LHB*: disrupted in moray cods (Muraenolepididae) and possibly the giant oarfish (Regalecidae), and
+undetected in lanternfishes (Myctophidae) and deep-sea lizardfishes. It reports that *LHB* was not
+detected in raw DNA reads pooled from 22 lanternfish genera although 184 reads matched the control gene
+*TSHB*, and that the two coelacanths instead share an apparent truncation of *FSHB*.
+
+**A conjecture page is not literature.** It is AI-generated and not peer reviewed. Nothing from it is
+quoted anywhere in the review, and no `supporting_text`, `source_defects` or reference entry derives
+from it. Everything below rests on `LHB-phylo.yaml`, the PANTHER 19.0 release tree, `LHB-goa.tsv` and
+NCBI queries run for this audit.
+
+### Does the review, or the annotation set, assert a conservation the lead disputes?
+
+No. `LHB-phylo.yaml` (PANTHER 19.0, already present) resolves all four IBA rows:
+
+| term | IBD node | node taxon | leaves / species | reaches fish? |
+|---|---|---|---|---|
+| GO:0005179 hormone activity | PTN000162063 | Bilateria (family root) | 120 / 30 | yes |
+| GO:0005576 extracellular region | PTN000162063 | Bilateria (family root) | 120 / 30 | yes |
+| GO:0001541 ovarian follicle development | PTN002609050 | Euteleostomi | 58 / 20 | yes |
+| GO:0042700 luteinizing hormone signaling pathway | PTN008972000 | Tetrapoda | 34 / 16 | no |
+
+The first three do sit at a depth that spans the actinopterygian branch (PTN002609072, Neopterygii, 4
+leaves in 3 species). `GO:0042700` sits at Tetrapoda and does not reach fish at all. But node depth
+turns out not to be the operative question. The leaves of PTHR11515 were read directly out of the
+PANTHER 19.0 release bundle (`.cache/panther_release/PANTHER19.0.sqlite`, `family.tree` for
+`PTHR11515`, 120 leaves). **Its only ray-finned-fish leaves are *Danio rerio*, *Oryzias latipes* and
+*Lepisosteus oculatus*.** There is no Myctophidae, Muraenolepididae, Regalecidae, Bathysauridae or
+Ipnopidae leaf, and no coelacanth (LATCH) leaf either, so the *FSHB*-truncation remark has no PANTHER
+counterpart in this family.
+
+Two consequences follow, and the second is sharper than the audit brief anticipated:
+
+1. **No IBA row on human LHB is affected.** An IBA propagates a node's assertion to the descendant
+   *leaves of that tree*. A clade that lost the gene contributes no leaf, so a lineage-specific loss
+   cannot produce a spurious IBA. The human rows are reached along Bilateria → Deuterostomia →
+   Chordata → Craniata-Tunicata → Euteleostomi → Tetrapoda → Amniota → Mammalia → Theria → Eutheria →
+   …, which never enters any of the disputed clades. `paint_losses_on_path: []` is correct and complete
+   on all four rows, and no loss is missing where the lead would predict one.
+2. **This is not even a PAINT change request.** PAINT records a loss (IRD/IKR) *on a node of the tree*.
+   Where a clade contributes no leaves there is no node to carry the annotation, so there is nothing in
+   PAINT for the lead to correct. It would only begin to apply if PANTHER added a myctophid or
+   muraenolepidid proteome in a future release *and* that proteome contributed a residual
+   glycoprotein-hormone-beta sequence the family HMM still matched.
+
+No family-level node assessment is therefore proposed in `interpro/panther/PTHR11515/`, and no such
+file is created.
+
+### Orthology transfers (ISO / ISS / IEA)
+
+Checked, and there are none to worry about. `LHB-goa.tsv` carries **no ISO and no ISS row at all**. Its
+four IEA rows are InterPro2GO (IPR001545, IPR018245 → `GO:0005179`, `GO:0005576`), a
+UniProtKB-SubCell mapping and two ARBA associations (`GO:0007154`, `GO:0023052`). None is an orthology
+transfer, so no donor set can span a clade that may lack the gene. The remaining rows are IPI, NAS and
+Reactome TAS on the human gene itself.
+
+### The review's own handling
+
+Already correct and conservative; the lead gives no reason to revisit any action.
+
+- `GO:0001541` is `KEEP_AS_NON_CORE`, and its `reason` already reads the tree: it names PTN002609050 as
+  a Euteleostomi speciation node covering both gonadotropin beta clades, identifies the single seed
+  (mouse Fshb, MGI:95582) as a paralogue joined at a later duplication, and states that the placement
+  is not disputed.
+- `GO:0042700` is `ACCEPT`, naming PTN008972000 as a Tetrapoda speciation node with mouse Lhb
+  (MGI:96782) as an ortholog seed across later primate CGB duplications.
+- `GO:0005179` and `GO:0005576` are `ACCEPT` at the family root, with the four human and bovine
+  paralogue seeds named.
+
+All four are `ACCEPT` or `KEEP_AS_NON_CORE`, so the tree-evidence requirement (`missing_tree_evidence`,
+which fires on `REMOVE` and `MARK_AS_OVER_ANNOTATED`) does not apply and no additional
+`file:human/LHB/LHB-phylo.yaml` quotation is owed.
+
+### Independent check of the lineage claim: not testable this way
+
+NCBI Gene was queried directly (E-utilities, 2026-12-19). Positive controls confirm the queries work,
+which matters because a malformed query returns a confident false absence:
+`lhb[gene] AND Actinopterygii[orgn]` → **230** records; `fshb[gene] AND Actinopterygii[orgn]` → **162**.
+
+Against the disputed clades the result is a clean absence — and that absence is uninformative:
+
+- Myctophidae: 180,902 annotated genes across the family and 24 assemblies, but **0** *lhb* records.
+  Also **0** *fshb*, **0** *tshb* and **0** *lhcgr*. The lead itself reports 184 lanternfish reads
+  matching *TSHB*, so *TSHB* is present in these genomes while NCBI Gene carries no *tshb* symbol for
+  the family. That settles it: the query is measuring symbol-level annotation coverage in myctophid
+  genome annotation, not gene presence, and it cannot test the claim either way. (*Benthosema
+  glaciale*, the species with the published genome, has no NCBI Gene records at all.)
+- Muraenolepididae, Bathysauridae, Ipnopidae, Regalecidae: essentially no gene-level annotation; 2
+  assemblies each for Muraenolepididae and Ipnopidae.
+- Coelacanthiformes: 37,070 annotated genes, **1** *lhb* record and **0** *fshb* — directionally
+  consistent with an *FSHB* disruption and an intact *LHB*, but on the same weak footing.
+
+Verdict: **unverified — neither supported nor refuted.** The lead's own read-level test against a
+control gene is a better-designed check than anything NCBI Gene symbols can supply here. Confirming it
+would need tblastn of a known teleost LHB against the myctophid and muraenolepidid assemblies plus
+synteny around the expected locus, which this audit did not do and which no annotation in this review
+depends on.
+
+### Is a natural teleost LHB loss biologically plausible? (context only, no annotation follows)
+
+Worth recording because it bears on how surprising the lead is, not on any human annotation. Targeted
+disruption in zebrafish shows LH is dispensable for gonadal growth and gametogenesis: `lhb`-null
+females develop normal ovaries but fail to spawn, and only the *fshb* mutant delays puberty onset
+[PMID:25396299 "Genetic analysis of zebrafish gonadotropin (FSH and LH) functions by TALEN-mediated
+gene disruption"]. So in a teleost the fitness cost of losing *lhb* falls mainly on ovulation and
+spawning, not on gamete production — a narrower target for relaxed selection than the mammalian
+phenotype would suggest, where biallelic LHB loss causes hypogonadotropic hypogonadism 23. Independent
+large-scale gene loss is documented in a lanternfish genome, which lost classical MHC class I and II
+function [PMID:42340168 "Loss of Major Histocompatibility Complex I and II Function in the Genome of
+Glacier Lanternfish Provides Insight Into Evolution of Vertebrate Immune Systems"], so the clade is one
+where gene loss has been found before. Neither point is evidence for or against the *LHB* claim, and
+neither changes a row in this review; they are recorded so a later reader does not have to rediscover
+them.
+
+### What would change the verdict
+
+Only PANTHER adding one of these proteomes in a future release *and* that proteome contributing a
+PTHR11515 leaf, which would make a PAINT IRD/IKR request the right mechanism, in
+`interpro/panther/PTHR11515/PTHR11515-review.yaml` with `proposed_action: ADD_IRD` or `ADD_IKR`. A
+peer-reviewed genome paper establishing the loss would not by itself belong in this gene's references:
+a fish gene loss bears on no human LHB annotation.
