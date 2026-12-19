@@ -11,3 +11,9 @@ The completed review keeps ROCK2's serine/threonine kinase rows, Rho-dependent k
 ## 2026-11-28 follow-up
 
 - PMID:24305806 full text from PMC3850036 contains the BACE1 peptide kinase assay that is missing from the local abstract-only cache: "synthetic peptides comprising BACE1 amino acids 485-501 were incubated in the presence or absence of recombinant ROCK2 protein"; LC-MS/MS then "indicated that ROCK2 can phosphorylate BACE1 S498." This supports retaining the BACE1 `GO:0002020` IPI row as a non-core protease-substrate contact.
+
+## Matrix stiffness and ROCK2
+
+Htwe et al. depleted ROCK2 in human lung fibroblasts cultured on soft (5%) and stiff (15%) gelatin methacryloyl hydrogels. Single depletion reduced αSMA expression on the soft substrate. On the stiff substrate single depletion permitted thick fibers, while combined depletion abolished assembly (Figures 4–6) [PMID:28225294 "complete loss of αSMA fiber assembly was seen only in the absence of both ROCK isoforms"]. This comparison supports GO:0071260 for a downstream kinase in the response to matrix stiffness.
+
+In SCC-61 carcinoma cells, Jerrell and Parekh varied gel stiffness and measured two phosphorylation readouts (Figure 3) [PMID:26826790 "both pMLC and pLIMK levels increased with matrix rigidity"]. ROCK2 depletion preserved traction on soft gel (Figure 1) but reduced LIM kinase phosphorylation on glass (Figure 4D) [PMID:26826790 "pLIMK average intensity levels were significantly decreased with ROCK2 but not ROCK1 KD in SCC-61 cells"]. The kinase-depletion assays used fixed substrates, so they leave open how the size of the ROCK2 effect changes across stiffnesses.
