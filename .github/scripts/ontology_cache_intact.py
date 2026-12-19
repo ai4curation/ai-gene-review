@@ -68,6 +68,8 @@ def fault(path: Path) -> str | None:
 
 
 def main(argv: list[str]) -> int:
+    # The workflow passes the path it just counted, so the two cannot drift apart.
+    # The default is for running this by hand.
     root = Path(argv[1] if len(argv) > 1 else os.path.expanduser("~/.data/oaklib"))
     # rglob, not glob: the workflow counts with `find`, which descends, so a
     # database in a subdirectory must be counted here too. Were it counted there
