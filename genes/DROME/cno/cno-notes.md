@@ -20,3 +20,17 @@
   dorsal closure (all is_a/part_of descendants of GO:0048598 per QuickGO).
 - Did not add NEW BP rows for apical-basal polarity or germband extension (mutant phenotype
   evidence only).
+
+## Rap1 and Ran binding in the fly embryo and S2 cells
+
+The IPR000159 mapping assigns signal transduction (GO:0007165). The partner and process
+come from experiments on Canoe. Boettner et al. showed that Canoe binds active Rap1 and
+that dorsal closure requires their interaction. The JNK effect in that paper was
+Rap1-independent. [Boettner et al., 2003](https://pubmed.ncbi.nlm.nih.gov/14504224/)
+
+Sawyer et al. found that Rap1 is required for junctional recruitment of Canoe and that
+loss of Canoe disrupts coupling of actomyosin to junctions during ventral furrow formation.
+Wee et al. identified a distinct RanGTP interaction required for recruitment of Mud and
+spindle orientation in polarized S2 cells. The two small GTPase binding entries pair
+each partner with the output tested in its own experiment.
+[Sawyer et al., 2009](https://pubmed.ncbi.nlm.nih.gov/19596848/) and [Wee et al., 2011](https://pubmed.ncbi.nlm.nih.gov/22024168/)
