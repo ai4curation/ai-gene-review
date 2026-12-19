@@ -40,8 +40,8 @@ The source_defects entry on the GO:0032794 GTPase activating protein binding row
 ## 2026-12-19 small-GTPase review
 
 PAINT places signal transduction (GO:0007165) at the PTHR24072 family root. Its loss on
-PTN000633534 affects a different branch from RHO-1. The IBA is retained as a conserved
-function. The family-level Rho signaling replacement and core process have been withdrawn.
+PTN000633534 affects a different branch from RHO-1. The IBA is retained as non-core context for the conserved
+molecular switch. The family-level Rho signaling replacement and core process have been withdrawn.
 [Gene tree and seed placement](rho-1-phylo.yaml) · [Family PAINT assertions](../../../interpro/panther/PTHR24072/PTHR24072-paint.tsv)
 
 In the early embryo, asymmetric RHO-1 drives actomyosin flow that moves PAR proteins to
