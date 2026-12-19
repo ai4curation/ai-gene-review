@@ -13,3 +13,9 @@ Live QuickGO checks establish that GO:0016987 sigma factor activity is an `is_a`
 Checked endpoints: https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0016987/ancestors?relations=is_a ; https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0043565/ancestors?relations=is_a ; https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:2000142/ancestors?relations=is_a .
 
 The existing UniProt, GOA and genuine Falcon reports/artifacts were reused verbatim. No provider regeneration was attempted. FEBA was attempted for this gene but neither local nor remote data was reachable, so no artifact was created and no negative phenotype result is inferred. The annotation-reviewer consultant independently checked the biology, ontology relationships and primary evidence. All original GOA row payloads are preserved. Historical authored NEW proposals are assessed separately.
+
+## 2026-12-18 PR review follow-up
+
+The binding refinement is now GO:0001046 core promoter sequence-specific DNA binding. QuickGO confirms it is an `is_a` descendant of both GO:0043565 and GO:0003677; the earlier broader replacement is superseded. The row's UniRule UR000184638 maps to HAMAP MF_00963 (`information.oldRuleNum`), independently confirming the source chain. The initiation-site function and sigma-family recognition features support core-promoter recognition within holoenzyme, without claiming autonomous sigma binding. Gene-specific function support is retained alongside the generic sigma mechanism.
+
+Checked: https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0001046/ancestors?relations=is_a and https://rest.uniprot.org/unirule/UR000184638.json .
