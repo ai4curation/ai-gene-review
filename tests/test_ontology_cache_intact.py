@@ -108,11 +108,16 @@ def test_file_that_is_not_a_database_is_refused(tmp_path):
 
 
 def test_directory_named_like_a_database_is_refused(tmp_path):
-    """find -type f would skip it and rglob matches it, so this fails closed."""
+    """find -type f would skip it and rglob matches it, so this fails closed.
+
+    Which branch of fault() catches it is a detail of SQLite's unix VFS, not a
+    property of this script: opening a directory read-only raised at connect
+    here (3.45.1, 'cannot be opened (disk I/O error)') and can instead succeed
+    and fail on the first pragma, giving 'cannot be read'. Either refusal is
+    correct, so the assertion stays on the refusal rather than its wording.
+    """
     (tmp_path / "go.db").mkdir()
-    reason = intact.fault(tmp_path / "go.db")
-    assert reason is not None
-    assert "cannot be opened" in reason
+    assert intact.fault(tmp_path / "go.db") is not None
 
 
 def test_main_counts_a_database_in_a_subdirectory(tmp_path):
