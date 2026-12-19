@@ -1,3 +1,7 @@
+---
+title: "GO-CAM review batch plan"
+---
+
 # GO-CAM review batch plan
 
 Supporting page for [GOCAM_MODULE_ALIGNMENT](../GOCAM_MODULE_ALIGNMENT.md). The machine-readable plan
@@ -35,7 +39,7 @@ is [`gocam_batches.yaml`](gocam_batches.yaml).
    only, its owner. Wave-1 batches own first, then batches in alphabetical order. A batch
    whose models contain genes owned elsewhere lists them under `depends_on_batches_for_genes`.
 
-## Themes
+## Themes (as of 2026-12-08)
 
 | Theme | Batches | Models | Genes to review | Taxa |
 | --- | --- | --- | --- | --- |
@@ -98,7 +102,7 @@ is [`gocam_batches.yaml`](gocam_batches.yaml).
 | Olfactory and TAAR GPCR signalling (`gpcr_olfactory`) | 1 | 10 | 8 | human |
 | Opsin photoreception (`gpcr_opsins_visual`) | 1 | 5 | 3 | human |
 
-## Wave 1 (10 concurrent sessions)
+## Wave 1 (10 concurrent sessions, planned 2026-12-08)
 
 Wave 1 is human-centred, with heavy duplication, which gives the most module value per
 session. No two wave-1 batches review the same gene. Three of them (`hedgehog`,
@@ -118,8 +122,8 @@ by another wave-1 batch. They leave those gene reviews to the owner.
 | `hedgehog` | 16 | 8 | SHH/IHH/DHH to PTCH1 to SMO to GLI, GPR161. `hedgehog_signaling` module exists |
 | `purine_metabolism-01` | 19 | 27 | mouse purine catabolism and salvage, one model per substrate |
 
-Later waves take the remaining batches in order, at most 10 open at a time. Each
-session's PR must merge before its slot is reused.
+Later waves take the remaining batches in order. Each session's PR must merge before its
+slot is reused. Since 2026-12-19 batches run in the smaller groups described below.
 
 ## Refresh and restart (2026-12-19)
 
@@ -127,23 +131,45 @@ session's PR must merge before its slot is reused.
   20 minutes when the account reached its 5-hour usage limit. Each was running four or five
   background helpers. None pushed a branch, so nothing from wave 1 is on GitHub, and every
   wave-1 batch starts again from `main`.
-- **Plan refreshed.** `gocam_batches.yaml` was checked against `main` and the open PRs on
-  2026-12-19. 87 models and 66 genes reviewed since 2026-12-08 (mostly by the single-model
-  GO-CAM review lane) were removed from their batches and listed under each batch's
-  `dropped_since_plan`. The plan now holds 1,548 models and 3,193 genes to review. Batch
-  names and gene ownership are unchanged.
-- **Smaller groups.** Batches restart three sessions at a time, with at most two helpers per
-  session, so a group cannot exhaust the usage limit before it opens its PRs. The next group
-  starts once the previous group's PRs are open.
+- **Plan refreshed.** `gocam_batches.yaml` was regenerated from the 2026-12-08 plan with
+  [`refresh_gocam_batches.py`](refresh_gocam_batches.py), against `main` at `d28c6cea` and the
+  files changed by open PRs. 91 models and 71 genes reviewed since 2026-12-08 moved to each
+  batch's `dropped_since_plan`, leaving 1,544 models and 3,171 genes to review. The tables
+  above keep their 2026-12-08 numbers; the YAML and the table below are current.
+- **Gene entries cleaned.** Isoforms, cleavage chains (`-PRO_`) and Protein Ontology forms
+  now point at the host gene folder they are reviewed in, with the original id kept as
+  `resolved_from`. The Protein Ontology root (`PR:000000001`) and ComplexPortal complexes moved
+  to `not_gene_reviewable`. `n_gene_products` is recomputed as the distinct `enabled_by` gene
+  products in `gocams/index.tsv` for each batch's current models.
+- **Ownership.** BTRC (`UniProtKB:Q9Y297`) moved from `t_cell_costim_checkpoint-01` to
+  `hedgehog`, so group 1 does not wait on a gene owned by a later group.
+  `depends_on_batches_for_genes` is recomputed from the current models.
+- **Smaller groups.** Batches restart up to three sessions at a time, with at most two helpers
+  per session, so a group cannot exhaust the usage limit before it opens its PRs. A group starts
+  once the previous group's PRs are open. Groups are ordered so that a batch never runs before
+  a batch that owns genes in its models.
 
-| Group | Batches | Models left | Genes left |
-| --- | --- | --- | --- |
-| 1 | `hedgehog`, `gpcr_melanocortin`, `nachr` | 4 + 27 + 40 | 8 + 6 + 7 |
-| 2 | `complement_coagulation_ras-02`, `cytokine_gp130`, `gpcr_aminergic-01` | | |
-| 3 | `mtorc1-01`, `inflammasome_pyroptosis-01` | | |
-| 4 | `t_cell_costim_checkpoint-01`, `purine_metabolism-01` | | |
+| Group | Batch | Models left | Genes left | Genes owned by |
+| --- | --- | --- | --- | --- |
+| 1 | `hedgehog` | 4 | 9 | |
+| 1 | `gpcr_melanocortin` | 27 | 6 | |
+| 1 | `nachr` | 40 | 7 | |
+| 2 | `complement_coagulation_ras-02` | 8 | 14 | |
+| 2 | `cytokine_gp130` | 15 | 16 | |
+| 2 | `gpcr_aminergic-01` | 34 | 18 | |
+| 3 | `mtorc1-01` | 25 | 24 | |
+| 3 | `t_cell_costim_checkpoint-01` | 25 | 24 | `cytokine_gp130`, `hedgehog` |
+| 4 | `inflammasome_pyroptosis-01` | 30 | 24 | `mtorc1-01`, `t_cell_costim_checkpoint-01` |
+| 4 | `purine_metabolism-01` | 19 | 27 | |
 
-Groups 2 to 4 get their counts when the plan is refreshed again before they start.
+To refresh again before a group starts, from the repository root:
+
+```bash
+python projects/GOCAM_MODULE_ALIGNMENT/refresh_gocam_batches.py --ref origin/main \
+    --open-pr-files open_pr_files.tsv
+```
+
+`open_pr_files.tsv` holds one `<PR number>\t<path>` line per file changed by an open PR.
 
 ## Per-batch protocol
 
