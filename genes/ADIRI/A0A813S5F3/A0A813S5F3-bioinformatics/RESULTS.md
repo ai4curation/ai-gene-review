@@ -164,6 +164,60 @@ Reading of these numbers:
   dehydratase domain compared, and the remaining two did not align. No
   conclusion is drawn for either protein.
 
+### Per-site detail for the two residue-level claims
+
+Two of the gene reviews argue from individual sites rather than from the totals
+above, so those sites are listed in full here. Both tables are the per-site
+output of `analyze_cluster.py` (`results.json`, `residues[]`), regenerated
+2026-12-19; the totals agree with the table above.
+
+**Chorismate synthase, `A0A815HCD5` vs *E. coli* AroC `P12008`.** UniProt records
+fourteen binding sites inside the compared domain, twelve for FMN and two for
+NADP(+). Nine are conserved: eight of the twelve FMN contacts and one of the two
+NADP(+) contacts.
+
+| AroC site | ligand | rotifer residue | conserved |
+|---|---|---|---|
+| Arg48 | NADP(+) | Arg46 | yes |
+| Arg54 | NADP(+) | Lys52 | no |
+| Arg125 | FMN | Arg123 | yes |
+| Ser126 | FMN | Ser124 | yes |
+| Ser127 | FMN | Ser125 | yes |
+| Asn238 | FMN | Pro246 | no |
+| Ala239 | FMN | Ala247 | yes |
+| Gly278 | FMN | Gly294 | yes |
+| Lys293 | FMN | Lys309 | yes |
+| Pro294 | FMN | Pro310 | yes |
+| Thr295 | FMN | Pro311 | no |
+| Ser296 | FMN | Ala312 | no |
+| Ser297 | FMN | Thr313 | no |
+| Arg319 | FMN | Arg335 | yes |
+
+The four FMN mismatches fall in two stretches, Asn238 and
+Thr295-Ser296-Ser297, while the Arg125-Ser126-Ser127 triad, Ala239, Gly278,
+Lys293-Pro294 and the C-terminal Arg319 are retained.
+
+**Chorismate mutase, `A0A813S7I5` vs yeast Aro7 `P32178`.** This alignment is
+weak — 120 aligned columns, 26.7% identity, score 12 — and every site it tests
+is an effector contact rather than a catalytic residue, because UniProt records
+no `ACT_SITE` on Aro7 at all: its seven annotated positions are all `BINDING`.
+Aro7's two L-tyrosine sites Arg75 and Arg76 fall outside the compared domain and
+were not tested; of the five inside it, four are L-tryptophan contacts and one
+is the L-tyrosine contact Thr145.
+
+| Aro7 site | ligand | rotifer residue | conserved |
+|---|---|---|---|
+| Asn138 | L-tryptophan | Arg28 | no |
+| Asn139 | L-tryptophan | Asn29 | yes |
+| Gly141 | L-tryptophan | Ser31 | no |
+| Ser142 | L-tryptophan | Asp32 | no |
+| Thr145 | L-tyrosine | Thr39 | yes |
+
+So the three sites that differ are all L-tryptophan effector contacts, and one
+of the two retained is the L-tyrosine contact Thr145. The comparison therefore
+sampled Aro7's allosteric regulatory site, which a minimal AroQ domain is not
+expected to have, and says nothing either way about catalysis.
+
 ## 3. What UniProt already asserted, and what the split cost
 
 **This locus was not an undescribed pathway.** UniProt's own entry for the
@@ -324,6 +378,19 @@ Discounting the false friends, the only shikimate kinase domains in Bdelloidea
 are the one inside the intact *D. carnosus* AROM and the one on the *A. ricciae*
 C-terminal fragment.
 
+The survey's own PANTHER pass does not reach the shikimate kinase family. That
+pass was seeded from the families the domain hits themselves fall in, and no
+bdelloid entry falls in `PTHR21087` ("SHIKIMATE KINASE"), so the family is not in
+the list. Queried on its own, `xref:panther-PTHR21087 AND taxonomy_id:44578`
+returns 0 UniProtKB entries (checked 2026-12-19). The same query shape returns 5
+for *E. coli* K-12 (`taxonomy_id:83333`), 18820 for Bacteria (`2`) and 2353 for
+Eukaryota (`2759`), so the zero is a real absence rather than a malformed query;
+the species taxon for *E. coli* (`562`, every strain) returns 37, so the 5 is the
+K-12 figure alone. The negative is narrower than it looks: it is an absence from
+UniProt's PANTHER cross-references across the six annotated bdelloid proteomes,
+which rests on those proteomes' gene models, so it cannot separate a gene that is
+absent from one that is split or missed - the failure this analysis is about.
+
 ### The *A. ricciae* reference proteome is the more duplicated of the two
 
 Both *A. ricciae* proteomes come from the same isolate, and UniProt gives them the
@@ -422,6 +489,9 @@ reasoned from the InterPro entry list.
   species most discussed in this literature, have no UniProt proteome and so do
   not appear at all.
 - The single-ORF model comes from a different assembly of the same clonal
-  culture than the reference proteome. Which assembly's gene model is right was
-  not determined here; the point is only that they disagree, and that the
-  disagreement has an annotation consequence.
+  culture than the reference proteome: it is `CAF1349967.1` on contig
+  `CAJNOJ010000263` of `UP000663852` (GCA_905250025.1), while the two-protein
+  model is `CAF0791179.1` and `CAF0791160.1` on contig `CAJNOR010000087` of the
+  reference proteome `UP000663828` (GCA_905250095.1). Which assembly's gene
+  model is right was not determined here; the point is only that they disagree,
+  and that the disagreement has an annotation consequence.
