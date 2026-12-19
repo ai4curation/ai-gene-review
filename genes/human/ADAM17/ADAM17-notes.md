@@ -217,3 +217,59 @@ activate Notch signaling under nonphysiological conditions in vitro (62–66)."]
   comparator check (other sheddases such as ADAM10, BACE1 and MMP14 are likewise not
   annotated to the downstream immune-activation terms their products drive) indicates a
   convention rather than a gap.
+
+## 2026-12-08 — regulation, binding and core-function follow-up
+
+This entry supersedes the earlier exclusion arguments that treated an upstream regulatory contribution as incompatible with a regulation term. All 172 native annotation contexts and both alternative products are preserved. The requested Falcon research attempt failed authentication and the Perplexity-lite fallback reported insufficient quota; no provider report was produced. The evidence below comes from manual primary-source checks and retained native caches.
+
+ADAM17-dependent shedding can regulate proliferation, migration and cell-cycle signaling without ADAM17 being part of the terminal cell-cycle or motility machinery. In [PMID:18483258](https://pubmed.ncbi.nlm.nih.gov/18483258/), original Figure6 links ADAM17 knockdown to reduced EGFR phosphorylation and S-phase progression in UVA-treated human HaCaT cells. The ADAM17-specific panel did not directly measure AKT phosphorylation, and the inhibition was incomplete. The PI3K/AKT assertion is refined to positive regulation of the signaling cassette; the contextual G1/S effect is retained as non-core. The retained cache contains partial full text but omits the original Results and figure legends; those sections were checked separately in indexed primary text.
+
+The primary abstract of [PMID:18373975](https://pubmed.ncbi.nlm.nih.gov/18373975/) supports mesangial-cell proliferation and migration after ADAM17 inhibition. It does not resolve increased individual-cell size or mass, so the distinct cell-growth annotation remains undecided. [PMID:24813629](https://www.sciencedirect.com/science/article/pii/S0014579314003238), Results3.3/Figure3, includes ADAM17 siRNA and partial expression rescue in HUVECs, beyond microRNA perturbation alone. MTS remains a metabolic proxy for cell accumulation. Both native caches remain abstract-only; the latter experimental sections were checked in indexed publisher text.
+
+The mouse donor for germinal-center and spleen annotations was traced to [PMID:17371977](https://pubmed.ncbi.nlm.nih.gov/17371977/), whose abstract reports deficient lymphoid structure and development. The source remains abstract-only, and no precise substrate mechanism is assigned. The mouse motility donor points to [PMID:18625725](https://pmc.ncbi.nlm.nih.gov/articles/PMC2546920/), where original Figure5A/B includes human TACE knockdown and full-length mouse TACE rescue. These observations support positive regulation of migration. They do not justify claims that the unseen full text of the original orthology reference PMID:10433800 contains no phenotype data.
+
+Full Methods/Results of [PMID:18687778](https://pmc.ncbi.nlm.nih.gov/articles/PMC2734496/) establish hypermetabolism and increased brown-adipose UCP1, including elevated expenditure near thermoneutrality. They do not isolate the genotype effect on cold-induced heat production. The two cold-specific assertions remain undecided; the broader murine energy-homeostasis phenotype is retained. The neutrophil-effector extension in PMID:16034137 remains over-specific after inspecting its actual epithelial receptor-shedding and chemokine assays, rather than because the mechanism is upstream.
+
+The 13 generic-binding removals are re-adjudicated under the campaign instruction: nine supported associations are retained as non-core, three have supported specific binding replacements, and the exact MAD2L2 pair remains undecided. TGFBR1/ALK5 (P36897) and RHBDF2/iRhom2 (Q9BZ67) replace incorrect partner names in the narrative; the native partner identifiers were already correct and are unchanged. FRMD8 association is mediated through the iRhom complex, not established as a direct binary contact. SH3D19 isoforms identify tested partners without implying ADAM17 isoform exclusivity.
+
+[PMID:16923819](https://doi.org/10.1074/jbc.M601316200), Figures4–5, independently verifies NRDC–TACE association in cells and with recombinant proteins; its native cache is abstract-only. The primary article was inspected in an indexed government-hosted author report. ALK5 Figure5E in PMID:18625725 and GPR50 Figure6C in PMID:32405532 support the other specific binding classes. Association with a protease, kinase receptor or GPCR does not assign that partner's catalytic or signaling activity to ADAM17.
+
+Five overlapping protease summaries are consolidated into a sheddase core, with a distinct integrin alpha5beta1-binding core supported by PMID:14970227 and PMID:30455686. The two direct processing terms avoid redundant cytokine-precursor/ligand-precursor ancestry. NOTCH1 synthetic-peptide processing and mouse/Drosophila commissural development are retained as non-core on their actual assay and developmental scope; stimulated APP cleavage and vasorin processing remain accepted. No new annotation rows are introduced. All inherited unique quotations remain in evidence or, for the superseded secondary TREM2 summary below, in this explicitly qualified journal entry.
+
+The comparative MMP-8 paper PMID:25049354 does include separate recombinant human TACE assays in its original Methods/Figure3F. Its MMP-8-focused abstract excerpt therefore does not establish a wrong-gene citation. Founding ADAM17 studies supply independent evidence for TNF processing.
+
+## TREM2 attribution correction
+
+The prior WRONG_GENE_PRODUCT assertions for PMID:24990881 are withdrawn after checking the original experiments. Figure4C and its legend (journal page5; linked primary copy, PDF page6) include GL506-3 treatment in BV2 cells. This supersedes the absence-of-ADAM17 and curator-intent claims. Native identities and existing activity/process decisions are retained.
+
+PMID:28855300 stated: “So far ADAM10 has been described as the sole sheddase of TREM2 (Kleinberger et al, 2014)”. Preserve this as a historical summary of the literature, not an exclusion of the original BV2 result. The 2014 study distinguishes HEK293 and BV2 findings. The present correction does not upgrade inhibitor sensitivity to gene-specific proof.
+
+Original primary evidence: [publisher](https://www.science.org/doi/10.1126/scitranslmed.3009093); [indexed original Figure4C, PDF page6](https://behavioralhealth2000.com/wp-content/uploads/2017/02/TREM2-mutations-implicated-in-neurodegeneration-impair-cell-surface-transport-and-phagocytosis.pdf#page=6). BV2 is a murine microglial model expressing human TREM2 here, whereas HEK293 is human. The authors describe GL506-3 as ADAM17-specific; this review verifies its use rather than independently establishing selectivity. Pharmacological sensitivity is not an ADAM17-specific knockout or purified-human-enzyme experiment. The native PMID:24990881 cache remains abstract-only.
+
+Action policy: refinements use the current user instruction to replace overly general terms with more specific, independently supported terms. Original source identities are preserved; independent corroboration is named rather than attributed to the original mapping. The native caches are unchanged.
+
+Independent final QA aligned both Notch-binding rows with the non-core NOTCH1 peptide-processing decision. Recombinant peptide cleavage supports limited enzyme-substrate recognition, not a separately measured affinity, stable receptor complex or full-length physiological ligand function. The signaling endpoints in PMID:38771644 remain distinct from the independent peptide assay in PMID:24226769; the source-specific limitation does not negate the independently supported gene-level capacity.
+
+## 2026-12-08 — exact evidence excerpts and core specificity
+
+### ADAM17 PR7970 feedback evidence follow-up
+
+Supersedes prior notes that online-only evidence could only be represented by a bare reference: the schema permits `supporting_text_fulltext` for exact full-text excerpts absent from immutable native caches. It is not validated against the cache, so the original figure/section and access route are recorded explicitly. `record_section` is reserved for UniProt section codes and is not used for article locators.
+
+The core retains two mechanistic units: ectodomain proteolysis and the distinct integrin-binding activity. Cytokine precursor processing (GO:0140447) is the specific child of GO:0140448 and makes the defining TNF-processing role explicit without adding an overlapping core unit. VASN-dependent TGF-beta inhibition and stimulated APP alpha-cleavage remain supported but are designated context-dependent non-core outputs. Substrate count alone does not justify additional core units.
+
+Rows164/165 retain UNDECIDED because the specific cold-induced thermogenesis interpretation remains unresolved after reading the full mouse paper. Standing instructions permit scientific uncertainty as well as inaccessible evidence; availability alone is not a reason to force MARK_AS_OVER_ANNOTATED.
+
+TREM2 source locator: Kleinberger et al., DOI10.1126/scitranslmed.3009093, Fig.4C, journal p.5, original figure uploaded by coauthor Christine Van Broeckhoven at https://www.researchgate.net/figure/Altered-localization-and-reduced-shedding-of-mutant-TREM2-in-BV2-microglial-cells-A_fig4_263601674. Publisher URL: https://www.science.org/doi/10.1126/scitranslmed.3009093 (direct full text currently cookie-blocked). The BV2 experiment is in mouse cells expressing human TREM2, with pharmacological GL506-3 attribution; the HEK293 Fig.1B context differs. The inherited sole-sheddase wording in PMID:28855300 remains a historical summary, not evidence excluding all ADAM17 involvement.
+
+The specificity instruction used here was supplied directly by the user in this session as AGENTS.md instructions. Its authority is that direct message, not discovery of a checkout file or symlink. It supports an evidence-backed more-specific replacement for an overly general term, with independent corroboration named separately from the native source. This is a scoped application to the documented refinements, not a repository-wide policy amendment.
+
+Inherited excerpts relocated from revised evidence nodes are retained below as source context. The mesangial-cell result concerns proliferation and migration, the mouse phenotype concerns broad energy balance, and the TREM2 mutation result concerns ADAM-family shedding without identifying ADAM17 by itself. None substitutes for the more specific assay evidence above.
+
+[PMID:18373975] "Finally, we could show that the inhibition of CXCL16, ADAM10, and ADAM17 led to a strong reduction of cell proliferation and migration of hMCs."
+
+[PMID:18687778] "Because this effect is not matched by increased food intake, mice lacking TACE exhibit a lean phenotype."
+
+[PMID:18687778] "Elevated levels of uncoupling protein-1 in brown adipose tissue from Tace Δ Zn /Δ Zn mice when compared with weight-matched controls suggest that deficient TACE activity is linked to increased sympathetic outflow."
+
+[PMID:24990881] "missense mutations associated with FTD and FTD-like syndrome reduce TREM2 maturation, abolish shedding by ADAM proteases, and impair the phagocytic activity of TREM2-expressing cells"

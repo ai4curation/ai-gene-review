@@ -27,3 +27,11 @@
   colocalization with a lysosomal-membrane marker.
 - No NEW developmental / lifespan process terms: these are TORC1 downstream outcomes
   (necessity evidence, not participation).
+
+## 2026-12-10 small-GTPase branch follow-up
+
+- The GO:0007165 signal transduction InterPro row now modifies directly to GO:1904263
+  positive regulation of TORC1 signaling rather than to the interim small-GTPase branch term.
+- The GO:0007264 small GTPase-mediated signal transduction IBA row was changed from `ACCEPT`
+  to `MODIFY` with the same GO:1904263 replacement under the project-local go-ontology 20864
+  option-C cleanup.

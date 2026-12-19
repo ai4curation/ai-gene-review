@@ -10,3 +10,23 @@
 - NEW: GO:0001764 neuron migration (mouse Myh10 carries it by IMP; human lacks it because acts_upstream_of_or_within rodent rows are not propagated).
 - Module check: GO:0000146 microfilament motor activity agrees. Paralog assignment for nucleokinesis rear contraction (IIA vs IIB) is not resolved by the pharmacological studies.
 - Deep research (falcon) arrived later and was incorporated: consistent (tension-bearing NM2-B motor; neuronal soma/nuclear translocation).
+
+## 2026-12-13 mechanobiology force-generation pass
+
+- MYH10 fits the Cytoskeletal force transmission module of the mechanobiology project as
+  a force-transducing component. The review already records NM IIB as a high-duty-ratio myosin II heavy chain whose RLC-phosphorylated
+  filaments translocate actin, generate cortical and stress-fiber tension, and provide
+  contractile force for cytokinesis, cell-shape control, and neuronal migration/nucleokinesis
+  contexts.
+- No `GO:0050982` detection of mechanical stimulus or `GO:0009612` response to mechanical
+  stimulus row was added. MYH10 is a downstream force-producing motor in mechanically
+  responsive actomyosin networks: mechanochemical inputs converge through Rho-family and
+  myosin light-chain regulators to bipolar NM IIB filaments, whose actin-based tension
+  maintains cell shape and powers cytokinetic or neuronal nucleokinetic movements. The cached
+  evidence supports microfilament motor activity, actomyosin structure organization, cell-shape
+  control, and neuron migration rather than direct sensing of stretch, shear, stiffness, or
+  membrane tension.
+- The Falcon report calls NM2-B a "strongly mechanosensitive motor" and notes that "Resisting
+  load alters NM2-B ADP release about 12-fold"; that describes load-dependent product release
+  during the myosin motor cycle, making NM IIB a tension-maintaining mechanochemical endpoint
+  rather than a stimulus-detection channel, receptor, or sensory transducer.
