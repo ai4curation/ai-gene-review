@@ -34,9 +34,18 @@ propagation, so this review is an audit of that propagation.
 
 `just deep-research AMPQE A0A1X7V7N8 --provider perplexity` failed with
 `Provider 'perplexity' not available. Available: openscientist, claude_code`.
-No file named `-deep-research-<provider>.md` was written. The hypothesis work
-was run through OpenScientist instead and is recorded under
-`A0A1X7V7N8-hypotheses/`.
+No file named `-deep-research-<provider>.md` was written.
+
+An OpenScientist hypothesis run was then attempted as an independent check on
+the `GO:0004497` row, in the neutral function-assignment mode
+(`just gene-hypothesis-research openscientist AMPQE A0A1X7V7N8
+--annotation-term-id GO:0004497 --as-function-hypothesis`, job
+`2443407d-7504-43a1-8fa1-9d9977a41748`). It returned no report: the job was
+still at iteration 1 after the client's two-hour wall and was cancelled, having
+produced no `result_summary`. No `A0A1X7V7N8-hypotheses/` directory is therefore
+retained, and **no conclusion here rests on OpenScientist**. Every verdict below
+rests on the motif scan in `A0A1X7V7N8-bioinformatics/`, the primary literature,
+the PANTHER placement and the UniProt record.
 
 ## Family context: a characterised relative does halogen chemistry, not monooxygenation
 

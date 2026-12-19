@@ -242,6 +242,24 @@ the experiment, not a reason to annotate.
   identifies a physiological substrate or reaction, and the prodrug-reduction and
   overexpression phenotypes do not meet the bar.
 
+## Attempted independent hypothesis test (no result)
+
+An OpenScientist run was launched to test the halogenation hypothesis
+independently, deliberately without being told about OroF or the `WxWxIP` result
+so that its read would not be anchored on the analysis above
+(`just gene-hypothesis-research openscientist human FOXRED2 --focus-type
+free-text --slug fad-halogenase-activity`, job
+`eee7fd6f-0970-405c-a18f-09b99d0b4617`). It produced nothing: still at iteration
+1 when the client's two-hour wall expired, cancelled, no `result_summary`. The
+directory was removed so that a failed attempt is not mistaken for a completed
+one. **No statement in this review or in these notes rests on OpenScientist.**
+
+The wall, not the question, is the likely cause: this account's jobs that did
+complete took between 1h50m and 5h23m from submission to completion, which the
+recipe's two-hour client wall cannot collect, and that wall counts queue time.
+A retry belongs on the `scripts/openscientist_attach_job.py submit` path, whose
+bound is six hours and which never cancels the job.
+
 ## Open questions
 
 - What does ERFAD reduce? Is ERdj5 the physiological acceptor, as PMID:19706418
