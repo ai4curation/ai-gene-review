@@ -145,23 +145,81 @@ this family is placed at Bilateria or deeper:
 only terms silent about the permeant ion: `GO:0015276` and `GO:0038023` at
 `PTN000437926` (Eukaryota), `GO:0008066` and `GO:1904315` at `PTN001826301` (Eumetazoa).
 
-GOA agrees. Across all 338 cnidarian members (1554 annotations over 255 of them) the
-dominant terms are `GO:0015276` ligand-gated monoatomic ion channel activity (256),
-`GO:0034220` (252), `GO:0016020` (249), `GO:0005886` (168), `GO:0038023` (160),
-`GO:0005216` (159), `GO:0006811` (156). There are **zero** annotations to `GO:0008066`,
-`GO:0004970`, `GO:0004971`, `GO:0004972`, `GO:0015277`, `GO:0099094`, `GO:0005234` or
-`GO:0005261`, and a QuickGO query for `GO:0004970` and its descendants across all of
-Cnidaria returns zero hits.
+GOA agrees on the ion question. Across all 338 cnidarian members (2,105 annotations over
+319 of them) the dominant terms are `GO:0015276` ligand-gated monoatomic ion channel
+activity (325), `GO:0034220` (319), `GO:0016020` (319), `GO:0005886` (242), `GO:0038023`
+(228), `GO:0005216` (222), `GO:0006811` (222), `GO:0045202` (66). There are **zero**
+annotations to `GO:0004970`, `GO:0004971`, `GO:0004972`, `GO:0015277`, `GO:0099094`,
+`GO:0005234` or `GO:0005261`, and a QuickGO query for `GO:0004970` and its descendants
+across all of Cnidaria returns zero hits.
+
+`GO:0008066` glutamate receptor activity is **not** zero — four members carry it by IBA
+from the Eumetazoan node. It is defined by the gating ligand rather than the permeant ion,
+so it does not bear on the selectivity question, and it is assessed `SOUND` in the review.
 
 Per the comparator-check rule in `CLAUDE.md`, both negatives were confirmed answerable
-before being believed: the same `GO:0004970`-with-descendants query returns 11044
-annotations with no taxon filter, and the same Cnidaria taxon filter returns 1298028
-annotations overall and 14667 for `GO:0005216` with descendants. The queries can return a
-positive; the zeroes are real and not a malformed-query artifact.
+before being believed: the same `GO:0004970`-with-descendants query returns 11,044
+annotations with no taxon filter, and the same Cnidaria taxon filter returns 1,298,028
+annotations overall and 14,667 for `GO:0005216` with descendants. The queries can return a
+positive; the zeroes are real. `PTHR18966-bioinformatics/go_annotation_scan.py` re-derives
+every figure in this section and **fails** if any control comes back zero.
 
-Only two cnidarian members carry any IBA — *Nematostella* `A7SGV8` and `A7T3J0`, both with
-pore motif `DTGN` — and all six of their IBA rows descend from `PTN000437926`, the
-Eukaryota node, carrying the ion-agnostic terms.
+Ten cnidarian members carry IBA rows, 40 in all: 22 from `PTN000437926` (Eukaryota) and 18
+from `PTN001826301` (Eumetazoa).
+
+> **Correction, 2026-12-19.** This section first reported 1,554 annotations over 255
+> entries, 6 IBA rows, and zero for all eight committed terms including `GO:0008066`. That
+> came from an unpaginated QuickGO read which stopped silently at 200 rows per batch — a
+> confident, wrong negative of exactly the kind `CLAUDE.md` warns about, produced by the
+> half of this analysis that had no committed script. The conclusion about ion selectivity
+> survives unchanged; the count did not. Writing `go_annotation_scan.py` in response to
+> review is what surfaced it, which is the argument for holding the GO half of an analysis
+> to the same reproducibility bar as the sequence half.
+
+### The postsynaptic density term is pruned inconsistently
+
+This is the one PAINT change the review requests, and it is not about ion selectivity.
+
+`PTN001826301` also exports `GO:0098839` postsynaptic density membrane. PAINT stops it
+with leaf IRDs at `PTN001056293` and `PTN001056711`. But reading the PANTHER 19.0 tree,
+the family's whole cnidarian clade is `PTN008567312` — a duplication node after Eumetazoa
+before NEMVE with **four** leaves in one species:
+
+| AN | PTN | accession | `GO:0098839` IRD? |
+|---|---|---|---|
+| AN1123 | PTN001056668 | A7RPU4 | no → inherits the term |
+| AN1124 | PTN001056711 | A7RLA0 | yes |
+| AN1125 | PTN001056293 | A7SFF8 | yes |
+| AN1126 | PTN002317370 | A7T1G4 | no → inherits the term |
+
+All four are in the same subfamily, `PTHR18966:SF422`, so the two-of-four split is not a
+subfamily distinction — that alternative was checked and fails. And the term does
+materialise: QuickGO returns `GO:0098839` IBA on exactly `A7RPU4` and `A7T1G4` and on no
+other cnidarian member of the family.
+
+So the argument given for the two existing IRDs — the postsynaptic density is a bilaterian
+structure, and the term's 21 donors at `PTN001826301` are vertebrate throughout (10 MGI,
+10 RGD, human GRID2 `O43424`; **no** invertebrate donor) — either holds for the clade or
+does not hold at all. The review therefore adds a `NEEDS_PRUNING` assessment at
+`PTN001826301` with `paint_action: ADD_IRD` and `target_node_id: PANTHER:PTN008567312`:
+one IRD at the branch, replacing the two leaf rows.
+
+This is a parsimony and consistency request about PAINT's own judgement, not a new
+biological claim. No cnidarian postsynaptic density has been assayed either way.
+
+The tree placement was checked offline against the pinned `.cache/panther_release/`
+PANTHER 19.0 tree (`PTN008567312` = `AN1122`, a direct child of `PTN001826301` = `AN72`).
+`family_residue_validator` reports this target as unresolved rather than confirmed,
+because the live PANTHER API now serves release 20 while this repo is pinned to 19.0.
+
+### Terms the review did not assess
+
+"The two nodes cnidarians descend from carry only terms silent about the permeant ion" is
+a statement about the **molecular function** aspect only, and a reader could take it for
+more. The Eumetazoan node also exports `GO:0035249` synaptic transmission, glutamatergic
+and `GO:0050804` modulation of chemical synaptic transmission, each reaching four
+cnidarian members by IBA. Both are outside the ion-selectivity question this review
+scoped itself to, and neither was assessed.
 
 ### One node worth recording honestly
 
@@ -186,7 +244,12 @@ density membrane assertion.
 - Underlying phenomenon **real but rare**, and already published (PMID:21407198).
 - Functional inference **does not follow** from the motif; electrophysiology would settle it.
 - Predicted wrong-branch propagation **absent**, because PAINT placed every ion-committed
-  term below the cnidarian split. This is a case where the resource was already right.
+  term below the cnidarian split. On the question the conjecture asked, the resource was
+  already right.
+- One **unrelated** PAINT inconsistency found along the way: `GO:0098839` postsynaptic
+  density membrane is pruned on two of the four cnidarian leaves and not the other two,
+  which the review asks to fix with a single IRD at the branch. Gap-finding of this kind
+  is what the conjecture was actually worth here.
 
 ### What was deliberately not done
 
@@ -194,9 +257,11 @@ density membrane assertion.
   rows, so a review would be entirely `NEW` assertions, and the only evidence is a sequence
   motif whose one characterised instance behaved intermediately. The `NEW` bar in
   `CLAUDE.md` is not met.
-- **No PAINT change request.** `proposed_action` is absent from every node assessment
-  because nothing needs changing. Asking PAINT to alter a correctly placed row would be
-  worse than silence.
+- **No PAINT change request on any ion-selectivity row.** `proposed_action` is absent
+  from every molecular-function assessment, because none of them needs changing; asking
+  PAINT to alter a correctly placed row would be worse than silence. The one
+  `proposed_action` in the review is the `GO:0098839` pruning above, which is a cellular
+  component and has nothing to do with the conjecture.
 - **No *Hydractinia* analysis.** It has no UniProt proteome, so the genome the conjecture's
   expression evidence came from is not covered here; *Hydra vulgaris* contributes only 5
   UniProt entries, far fewer than its genome holds. A reviewer wanting to close that gap

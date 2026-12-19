@@ -5,7 +5,9 @@
 # API payloads are not retained in the repository):
 #   cnidarian.fasta   every UniProtKB entry in Cnidaria (taxon 6073) cross-referenced
 #                     to PANTHER family PTHR18966 (IONOTROPIC GLUTAMATE RECEPTOR)
-#   cnidarian.tsv     the same set with organism/length metadata
+#   cnidarian.tsv     the same set with organism, length, transmembrane features and
+#                     Pfam/InterPro/Gene3D/SUPFAM cross-references, so the domain and
+#                     topology claims in RESULTS.md are re-derivable too
 #   references.fasta  pore-region reference proteins (see below)
 #   PF00060.hmm       Pfam Lig_chan HMM, which spans the iGluR M1-M2-M3 pore region
 #                     and also matches GluR0 and KcsA, so one profile aligns all of them
@@ -28,9 +30,12 @@ curl -fsS --retry 3 --max-time 300 -G "$UP/stream" \
   --data-urlencode "query=$QUERY" --data-urlencode 'format=fasta' \
   -o "$WORK/cnidarian.fasta"
 
-curl -fsS --retry 3 --max-time 300 -G "$UP/search" \
-  --data-urlencode "query=$QUERY" --data-urlencode 'format=tsv' --data-urlencode 'size=500' \
-  --data-urlencode 'fields=accession,id,protein_name,organism_name,organism_id,length,xref_panther' \
+# /stream, not /search: /search caps at `size` and would silently truncate the
+# TSV while the FASTA stayed complete, so the two inputs would disagree past 500
+# entries. filter_scan.py also checks the two counts match.
+curl -fsS --retry 3 --max-time 300 -G "$UP/stream" \
+  --data-urlencode "query=$QUERY" --data-urlencode 'format=tsv' \
+  --data-urlencode 'fields=accession,id,protein_name,organism_name,organism_id,length,xref_panther,ft_transmem,xref_pfam,xref_interpro,xref_gene3d,xref_supfam' \
   -o "$WORK/cnidarian.tsv"
 
 : > "$WORK/references.fasta"
@@ -43,5 +48,11 @@ curl -fsS --retry 3 --max-time 300 -L \
   -o "$WORK/PF00060.hmm.gz"
 gunzip -f "$WORK/PF00060.hmm.gz"
 
-printf 'cnidarian entries: %s\n' "$(grep -c '^>' "$WORK/cnidarian.fasta")"
+fasta_n=$(grep -c '^>' "$WORK/cnidarian.fasta")
+tsv_n=$(($(wc -l < "$WORK/cnidarian.tsv") - 1))
+printf 'cnidarian entries: %s (fasta) / %s (tsv)\n' "$fasta_n" "$tsv_n"
 printf 'reference entries: %s\n' "$(grep -c '^>' "$WORK/references.fasta")"
+if [ "$fasta_n" -ne "$tsv_n" ]; then
+  echo "ERROR: fasta and tsv record counts disagree; one of them truncated" >&2
+  exit 1
+fi

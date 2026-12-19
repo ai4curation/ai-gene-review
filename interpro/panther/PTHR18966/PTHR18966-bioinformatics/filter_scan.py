@@ -157,6 +157,18 @@ def main() -> int:
         f = line.split("\t")
         meta[f[0]] = {"organism": f[3], "length": int(f[5])}
 
+    # The FASTA and the TSV are separate downloads; if one were truncated the
+    # scan would either crash on a missing key or, worse, silently report a
+    # short set as the whole family.
+    fasta_accs = {accession(n) for n in read_fasta(work / "cnidarian.fasta")}
+    if fasta_accs != cnidarian_accs or fasta_accs != set(meta):
+        print(
+            f"ERROR: input sets disagree -- {len(fasta_accs)} in the FASTA, "
+            f"{len(cnidarian_accs)} in the TSV; re-run ./fetch_inputs.sh",
+            file=sys.stderr,
+        )
+        return 1
+
     records, counts = [], collections.Counter()
     for name, aligned in aln.items():
         acc = accession(name)

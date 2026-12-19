@@ -46,9 +46,11 @@ Reproduce with:
 ```bash
 ./fetch_inputs.sh work
 python3 filter_scan.py work        # needs hmmer (hmmalign) and PyYAML
+python3 go_annotation_scan.py work # the GO half; needs PyYAML and network
 ```
 
-Full per-entry output is in `selectivity_filter_scan.yaml`.
+Full per-entry output is in `selectivity_filter_scan.yaml` and
+`go_annotation_scan.yaml`.
 
 ## Results
 
@@ -122,29 +124,45 @@ Neither has any GO annotation: QuickGO returns 0 annotations for both accessions
 
 ### What the family's cnidarian members actually have annotated
 
-GO annotations for all 338 accessions (QuickGO, 1554 annotations over 255 of them) are
-dominated by ion-agnostic terms: `GO:0015276` ligand-gated monoatomic ion channel
-activity (256: 254 IEA + 2 IBA), `GO:0034220` monoatomic ion transmembrane transport
-(252 IEA), `GO:0016020` membrane (249 IEA), `GO:0005886` plasma membrane (168: 166 IEA
-+ 2 IBA), `GO:0038023` signaling receptor activity (160: 158 IEA + 2 IBA), `GO:0005216`
-monoatomic ion channel activity (159 IEA), `GO:0006811` monoatomic ion transport
-(156 IEA), `GO:0045202` synapse (51 IEA).
+Re-derive this section with `python3 go_annotation_scan.py work`, which writes
+`go_annotation_scan.yaml`; every figure below comes from that file.
 
-There are **zero** cnidarian annotations to any ion-committed or glutamate-committed
-molecular function: `GO:0008066`, `GO:0004970`, `GO:0004971`, `GO:0004972`,
-`GO:0015277`, `GO:0099094`, `GO:0005234`, `GO:0005261` all return 0 for these
-accessions, and a QuickGO query for `GO:0004970` and its descendants across all of
-Cnidaria (taxon 6073, descendants) returns 0 hits.
+GO annotations for all 338 accessions (QuickGO: 2,105 annotations over 319 of them) are
+dominated by ion-agnostic terms: `GO:0015276` ligand-gated monoatomic ion channel
+activity (325: 319 IEA + 6 IBA), `GO:0034220` monoatomic ion transmembrane transport
+(319 IEA), `GO:0016020` membrane (319 IEA), `GO:0005886` plasma membrane (242: 232 IEA
++ 10 IBA), `GO:0038023` signaling receptor activity (228: 222 IEA + 6 IBA), `GO:0005216`
+monoatomic ion channel activity (222 IEA), `GO:0006811` monoatomic ion transport (222
+IEA), `GO:0045202` synapse (66 IEA).
+
+Of the terms that commit to which ion passes, **all are zero** on these accessions:
+`GO:0004970`, `GO:0004971`, `GO:0004972`, `GO:0015277`, `GO:0099094`, `GO:0005234`,
+`GO:0005261`. A QuickGO query for `GO:0004970` and its descendants across all of
+Cnidaria (taxon 6073, descendants) likewise returns 0 hits.
+
+`GO:0008066` glutamate receptor activity is **not** zero: four members (`A7RPU4`,
+`A7RLA0`, `A7SFF8`, `A7T1G4`) carry it by IBA from the Eumetazoan node `PTN001826301`.
+It is ion-agnostic — defined by the gating ligand, not the permeant ion — so it does not
+bear on the selectivity question, and the family review assesses it `SOUND`.
 
 Both negatives were checked against positive controls before being believed, as
-`CLAUDE.md` requires: the same `GO:0004970`-with-descendants query returns 11044
-annotations with no taxon filter, and the same taxon filter returns 1298028 annotations
-for Cnidaria overall and 14667 for `GO:0005216` (monoatomic ion channel activity) with
-descendants in Cnidaria. The queries can return a positive; the absence is real.
+`CLAUDE.md` requires, and `go_annotation_scan.py` fails if any control returns zero: the
+same `GO:0004970`-with-descendants query returns 11,044 annotations with no taxon filter,
+the same taxon filter returns 1,298,028 annotations for Cnidaria overall, and 14,667 for
+`GO:0005216` (monoatomic ion channel activity) with descendants in Cnidaria.
 
-Only 2 of the 338 carry any IBA at all — *Nematostella* A7SGV8 and A7T3J0, both with
-pore motif `DTGN` — and all six of their IBA rows come from `PTN000437926`, the
-Eukaryota-level node, carrying `GO:0015276`, `GO:0038023` and `GO:0005886`.
+Ten of the 338 carry IBA rows, 40 in total — 22 from `PTN000437926` (Eukaryota:
+`GO:0015276`, `GO:0038023`, `GO:0005886`) and 18 from `PTN001826301` (Eumetazoa:
+`GO:0008066`, `GO:1904315`, `GO:0035249`, `GO:0050804`, and `GO:0098839` on two members).
+
+> **Correction, 2026-12-19.** An earlier version of this section reported 1,554
+> annotations over 255 entries, 6 IBA rows, and zero for all eight committed terms
+> including `GO:0008066`. Those figures came from an unpaginated QuickGO read that
+> stopped silently at 200 rows per batch. The ion-selectivity conclusion is unchanged —
+> the seven ion-committed terms really are zero — but the original count was an artifact
+> of exactly the kind this analysis was supposed to guard against. `go_annotation_scan.py`
+> now paginates to exhaustion and aborts if a batch's row count disagrees with its
+> reported hit count.
 
 ## Conclusion
 
@@ -161,8 +179,14 @@ Eukaryota-level node, carrying `GO:0015276`, `GO:0038023` and `GO:0005886`.
    abstract). Only electrophysiology on A0A7M5V5Q6 itself would settle its selectivity.
 4. There is no wrong-branch GO propagation to correct. See `../PTHR18966-review.yaml`
    for the PAINT node analysis: every ion-committed molecular function in this family is
-   placed at Bilateria or deeper, and the nodes cnidarians descend from carry only
-   ion-agnostic terms.
+   placed at Bilateria or deeper, and the molecular functions the nodes cnidarians
+   descend from carry are all ion-agnostic.
+5. One PAINT change *is* requested, and it is not about ion selectivity. The Eumetazoan
+   node also exports `GO:0098839` postsynaptic density membrane, which PAINT stops with
+   leaf IRDs on two of the four cnidarian leaves. All four sit in the same subfamily
+   (`PTHR18966:SF422`), the term's 21 donors are vertebrate throughout, and the other two
+   leaves (`A7RPU4`, `A7T1G4`) do carry the term by IBA. The review asks for one IRD at
+   `PTN008567312`, the cnidarian branch, in place of the two leaf rows.
 
 ## Limitations
 
