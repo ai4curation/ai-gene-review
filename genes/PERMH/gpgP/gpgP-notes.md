@@ -66,7 +66,7 @@ mannosyl-3-phosphoglycerate (grep 2026-12-19). No shared terms to align.
 |---|---|---|
 | GO:0000287 magnesium ion binding | IDA PMID:17189358 | KEEP_AS_NON_CORE (cofactor) |
 | GO:0000287 magnesium ion binding | IEA TreeGrafter | KEEP_AS_NON_CORE |
-| GO:0005737 cytoplasm | IEA InterPro IPR006381 | TOO_GENERAL (cytosol row accepted) |
+| GO:0005737 cytoplasm | IEA InterPro IPR006381 | ACCEPT (prokaryote: cytoplasm is informative, kept beside cytosol; see revision below) |
 | GO:0005829 cytosol | IEA TreeGrafter | ACCEPT |
 | GO:0016791 phosphatase activity | IDA PMID:17189358 | MODIFY -> NTR glucosyl-3-phosphoglycerate phosphatase activity + GO:0050531 |
 | GO:0016791 phosphatase activity | IEA ARBA00026393 + PTN | TOO_GENERAL (entailed by kept GO:0050531) |
@@ -115,3 +115,7 @@ phosphatase activity (is_a chain in the snapshot: GO:0042578 -> GO:0016788 ->
 GO:0016787 -> GO:0003824; nothing wrongly inherited), beside the sibling
 GO:0050531. exactMatch RHEA:31343 and EC:3.1.3.85. GPG and MPG are distinct
 glycosides; neither is_a the other, so siblings. Matches the SSSOM staged name.
+
+## Revision 2026-12-19 (PR review)
+
+The GO:0005737 cytoplasm row was first marked TOO_GENERAL as entailed by the cytosol row. Persephonella marina is a bacterium, and projects/CYTOPLASM.md treats cytoplasm in prokaryotes as informative (the main contrast with membrane, periplasm and outside), never TOO_GENERAL. The row is now ACCEPT, matching the cytosol row and the cytoplasm rows in the sauS and BT_1033 reviews of the same batch.
