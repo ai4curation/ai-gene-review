@@ -236,11 +236,13 @@ cached, and that abstract is about "nocturnal mice and diurnal pigs" with no
 human-receptor assay described. Re-read it to confirm rather than taking the
 review comment's word for it — the comment was right.
 
-Narrowed to the two classes the claim holds for, with tryptamine stated at
-rodent-brain strength. Same correction applied in three other places where the
+Narrowed to the two classes the claim holds for, with tryptamine stated at the
+strength the abstract supports - reported in mammalian brain, in mice and pigs,
+with no receptor species named. Same correction applied in three other places where the
 file asserted the stronger claim: `core_functions[0].description` (which also
 had no tryptamine quote in its `supported_by` at all — clause dropped rather
-than propped up with a rodent abstract), the `GO:0004930` `reason`, and a
+than propped up with an abstract that names no receptor species), the
+`GO:0004930` `reason`, and a
 `suggested_questions` entry now reading "three reported classes".
 
 The general lesson for my own drafting: the `description` is the one field read
@@ -248,6 +250,125 @@ without the rest of the file, so it must not assert a standard of evidence that
 the file's own `reference_review` declines to vouch for. Worth checking that
 specific direction of inconsistency before opening a PR.
 
-Items 3-7 of the review were suggestions, not change requests, and are left for
-a later pass; the `full_text_request` on the PMID:16378626 dimerisation hedge
-(item 3) is the most clearly worth doing.
+Items 3-7 of the review were suggestions, not change requests. Item 3, the
+`full_text_request` on the PMID:16378626 dimerisation hedge, landed in
+22c4595961 before the PR merged. Item 7, the IPR052477 description, is recorded
+in this follow-up as two `WRONG_STATEMENT` defects against InterPro (below).
+Items 4, 5 and 6 are still open: 4 (a cross-reference from an opioid module) and
+6 belong to slices this PR does not own, and 5 (a `WRONG_QUALIFIER` claim
+against MGI on the 2005 IDA) is declined for now because the full text is
+unread, which is exactly the depth the wrong-gene ruling asks for.
+
+## Follow-up (2026-12-19)
+
+### InterPro IPR052477: the family description is machine-generated and wrong
+
+Item 7 of the review. GPR139's InterPro family entry is IPR052477 "Orphan
+G-protein coupled receptor 1", which integrates PANTHER PTHR46272. Fetched from
+the InterPro entry API on 2026-12-19 and cached verbatim as
+`GPR139-InterPro-IPR052477.md`, because the API text is the thing being faulted
+and a defect whose `asserted_value` cannot be checked against a source is not
+worth filing.
+
+The entry reports `is_llm: true`, `is_reviewed_llm: false`,
+`is_updated_llm: false`, and its single description block carries
+`llm: true, checked: false`. So this is a generated description that no curator
+has signed off. Its first sentence says the members are "classified as orphan
+receptors, which means their endogenous ligands have not been identified". For
+this family that is false, and falsified by the same evidence that drives this
+whole review: L-Trp and L-Phe activate GPR139 at physiological concentrations
+(PMID:26349500), prodynorphin peptides compete at the orthosteric site of the
+human receptor (PMID:40701991), and there are cryo-EM structures of the
+agonist-bound receptor (PMID:34916631).
+
+Filed as two entries under
+`references[].reference_review.source_defects`, which is the right home for a
+defect in a *cited source's own text* (`docs/source_defects.md`, "Cited source
+text") and is the slot `export_source_defects.py` actually traverses:
+
+| slot | asserted value | why it is wrong |
+|---|---|---|
+| `description` | "classified as orphan receptors, which means their endogenous ligands have not been identified" | three agonist classes reported; two verified here on the human receptor |
+| `entry name` | "Orphan G-protein coupled receptor 1" | both Swiss-Prot gene products in the family (GPR139, GPR142) have reported endogenous agonists |
+
+Both are `WRONG_STATEMENT` / `resource: INTERPRO` / `requested_change: CHECK`.
+CHECK rather than a proposed replacement sentence because the G(q/11) clause of
+the description is sound and should survive, and because renaming a family is
+InterPro's call, not ours. Recorded as two entries rather than one because they
+are different fields of the record.
+
+Note on scope: the `is_llm` flags say this may be one of a cohort rather than a
+one-off, so a sweep of LLM-generated InterPro descriptions over families whose
+members we have reviewed would be a reasonable separate project. Not attempted
+here.
+
+### The chondrichthyan question: what PTHR46272 does and does not show
+
+This review started from a Claude Conjectures page
+(`https://conjectures.claude.com/genome-gazing/22`) proposing that "most
+olfactory receptors in sharks may belong to a largely overlooked GPR139-like
+family". That is a claim about sharks, not about human GPR139, so none of it
+entered the review file. It is recorded here because the family-level question
+is a fair one and because the numbers turn out to answer it.
+
+Nothing in this repository bears on it: `PTHR46272-entries.csv` holds five rows,
+all Swiss-Prot, all mammalian (human/mouse/rat GPR139 in SF3, human/mouse GPR142
+in SF1). Re-derived on 2026-12-19 from the InterPro API, taxon 7777
+(Chondrichthyes):
+
+`protein/uniprot/entry/panther/PTHR46272/taxonomy/uniprot/7777/`
+
+- **69 proteins**, all three from UniProtKB/TrEMBL (`source_database:
+  unreviewed`) — i.e. automatic gene models, none curated.
+- Three proteomes only: *Callorhinchus milii* (ghost shark) 48,
+  *Scyliorhinus torazame* (cloudy catshark) 11, *Chiloscyllium punctatum*
+  (brownbanded bambooshark) 10.
+- Subfamilies: SF6 58 (GPR139-related), SF5 4, SF1 3 (GPR142-related), SF3 2,
+  SF4 2. The expansion is almost entirely SF6, and almost entirely *C. milii*
+  (45 of its 48).
+
+**"Largely overlooked" is well supported.** Sixty-nine members, zero curated
+entries, zero literature cross-references on the InterPro entry, and a family
+description that a language model wrote and nobody checked. That is the state of
+a family nobody has looked at.
+
+**"Most olfactory receptors" is contradicted.** Counting the chemosensory
+receptor families in the same three proteomes by the same method:
+
+| family | InterPro/PANTHER | chondrichthyan proteins |
+|---|---|---|
+| V2R / OlfC (family 3 GPCR) | IPR004073 | **103** |
+| GPR139-like | PTHR46272 | 69 |
+| canonical olfactory receptor | IPR000725 | 4 |
+| V1R | IPR004072 | 3 |
+
+The V2R/OlfC repertoire is about 1.5x the size of PTHR46272, so even granting
+the conjecture's premise that PTHR46272 members are olfactory, they would not be
+"most". The canonical OR count of 4 is real and not a broken query: the same
+query shape returns 604 for human and 164 for zebrafish, which is the check
+CLAUDE.md asks for before trusting a conspicuously clean negative. (I did get a
+genuine false zero earlier in this session from a PANTHER-path URL that failed
+at the HTTP layer and parsed as empty; an `ERR` is not a zero, and the fix was
+to re-run, not to believe it.)
+
+**And the functional premise is unsupported in either direction.** Being large
+is not being olfactory. None of the 69 carries an olfactory annotation of any
+kind - 67 are named "G-protein coupled receptors family 1 profile
+domain-containing protein" and the remaining 2 "Uncharacterized protein", with no
+name in the set containing "olfactory" or "odorant" - I found no
+olfactory-epithelium expression evidence for any of them, and the one member
+whose expression this review did establish, human GPR139, is a brain and
+pituitary receptor (see "Expression" above), not an olfactory one. The strongest argument
+for the conjecture is mechanistic and is a prior, not evidence: fish olfaction is
+heavily amino-acid driven, and this family senses free aromatic amino acids. That
+is a reason to test it, not a reason to believe it.
+
+Caveats that matter for anyone picking this up. *C. milii* is a chimaera
+(Holocephali), not a true shark (Elasmobranchii), and it contributes 48 of the
+69, so the "shark" framing rests mostly on a non-shark. Signature-match counts
+over three draft proteomes are not gene counts: fragments, allelic variants and
+mispredictions all inflate them, which also applies to the 103. What would
+actually test the conjecture is olfactory-epithelium expression — bulk or
+single-cell RNA-seq from any one of the three species — and a deorphanisation
+screen of one or two SF6 members against the amino-acid panel from
+PMID:26349500. Neither is something this repository can do.
