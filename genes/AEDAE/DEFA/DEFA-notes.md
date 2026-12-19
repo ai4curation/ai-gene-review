@@ -1,0 +1,13 @@
+# Aedes aegypti Defensin-A
+
+## Identity of the assayed peptide
+
+The VectorBase locus AAEL003841 encodes P91793 (DEFA). Two papers used different letters for the same mature peptide. Cho et al. matched the translated mature sequence to Lowenberger's defensin **A** and Chalk's defensin **B**. This reconciles the measurements without treating all Aedes defensins as products of this locus. [Cho et al.](https://pubmed.ncbi.nlm.nih.gov/8814787/)
+
+Chalk et al. identified antibacterial activity against *Micrococcus luteus* for both peptides they isolated. Their B peptide provides evidence for P91793. Lowenberger et al. recovered the induced peptides from hemolymph and measured the spectrum of the predominant defensin. Activity extended to one of the Gram-negative bacteria tested. Those data support a limited Gram-negative defense annotation. They do not establish broad activity across that group. [Chalk et al.](https://pubmed.ncbi.nlm.nih.gov/7568275/) [Lowenberger et al.](https://pubmed.ncbi.nlm.nih.gov/7633471/)
+
+Cho et al. connect the precursor to the assayed hemolymph peptide and show induction of its transcript after bacterial challenge. The sequence match supports attribution of the peptide experiments. The induction result is evidence for participation in innate immunity. Neither observation alone establishes a molecular target or pore-forming mechanism. The reviewed cellular component is the extracellular location of the mature peptide in hemolymph. [Cho et al.](https://pubmed.ncbi.nlm.nih.gov/8814787/) [Lowenberger et al.](https://pubmed.ncbi.nlm.nih.gov/7633471/)
+
+## Candidate PAINT request
+
+The project diagnosis places Aedes aegypti outside the PAINT reference leaf set. P91793 nevertheless belongs to PTHR13645:SF0, the same subfamily as Anopheles Def1 (Q17027). In QuickGO, the Anopheles protein receives IBA annotations for humoral immune response (GO:0006959) and defense response to bacterium (GO:0042742) through PTN001007287, and extracellular region (GO:0005576) through PTN000342060. All three cite fly defensin FBgn0010385. The Aedes record has two TreeGrafter IEAs via PTN001414739, plus independent experimental evidence for antibacterial defense and extracellular location. If Aedes coverage is extended, check the Aedes leaf placement and inheritance of those three terms. The assay spectrum of P91793 does not justify transferring its finer specificity throughout the family. [Anopheles Def1 annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=Q17027) [Aedes DEFA annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=P91793)
