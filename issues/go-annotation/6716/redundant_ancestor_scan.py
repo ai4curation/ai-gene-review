@@ -43,7 +43,14 @@ from pathlib import Path
 INTERPRO2GO_URL = "https://current.geneontology.org/ontology/external2go/interpro2go"
 IS_A = "rdfs:subClassOf"
 PART_OF = "BFO:0000050"
-ASPECT_ROOTS = {"GO:0003674": "MF", "GO:0008150": "BP", "GO:0005575": "CC"}
+# Checked in this order, and the order is a rule, not an accident: the closure used by
+# ``aspect()`` follows part_of as well as is_a, so an MF term that is part_of a BP term
+# has both roots in it and must still count as MF (MF wins over BP wins over CC).
+ASPECT_ROOTS: tuple[tuple[str, str], ...] = (
+    ("GO:0003674", "MF"),
+    ("GO:0008150", "BP"),
+    ("GO:0005575", "CC"),
+)
 
 ROW = re.compile(r"^InterPro:(IPR\d+) (.*?) > GO:(?P<label>.*?) ; (GO:\d+)$")
 
@@ -109,7 +116,7 @@ class Hierarchy:
         if term not in self._aspect:
             closure = self.ancestors(term) | {term}
             self._aspect[term] = next(
-                (a for root, a in ASPECT_ROOTS.items() if root in closure), "?"
+                (a for root, a in ASPECT_ROOTS if root in closure), "?"
             )
         return self._aspect[term]
 
@@ -157,7 +164,9 @@ def main(argv: list[str] | None = None) -> int:
 
     print(f"source: {source}")
     print(f"interpro2go version date: {version}")
-    print(f"entries: {len(entries)}  mapping rows: {sum(len(v) for v in entries.values())}")
+    print(
+        f"entries: {len(entries)}  mapping rows: {sum(len(v) for v in entries.values())}"
+    )
     for cls in ("same-aspect-isa", "same-aspect-partof", "cross-aspect"):
         subset = [h for h in hits if h[0] == cls]
         print(
