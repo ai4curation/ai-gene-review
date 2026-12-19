@@ -13,7 +13,10 @@ SQLite reads a zero-length file as a valid empty database and would otherwise
 report it as whole.
 
 Two limits. A database corrupted in some way other than being short still
-passes, which a page scan would catch at the cost of reading every byte. And
+passes. A page scan would catch that, but it is no substitute for the guards
+above: `pragma quick_check` and `pragma integrity_check` both answer ok on a
+zero-length file, since there are no pages to scan, so a scan belongs beside
+this check rather than in place of it. And
 the size test relies on the header holding a page count: SQLite uses the
 in-header count only while it is non-zero and the change counter at offset 24
 matches the version-valid-for number at offset 92, and otherwise derives the
