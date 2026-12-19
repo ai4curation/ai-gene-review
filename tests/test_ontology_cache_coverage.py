@@ -81,7 +81,7 @@ def test_wrong_label_is_a_label_mismatch_not_a_cache_miss(tmp_path: Path) -> Non
     [(path, message)] = report.label_mismatches
     assert path == review.resolve().as_posix()
     assert "Label mismatch" in message
-    # CI blocks on NCBITaxon label mismatches (cli.BLOCKING_LABEL_MISMATCH).
+    # CI blocks on NCBITaxon label mismatches (term_severity.label_mismatch_blocks).
     assert report.blocking_mismatch_count() == 1
     assert len(report.to_dict()["blocking_label_mismatches"]) == 1
 

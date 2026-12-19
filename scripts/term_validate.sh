@@ -14,12 +14,14 @@
 # the banner text, never on the code alone.
 #
 # This wrapper normalizes only that one case and passes everything else through
-# unchanged, so each caller's own output grep (which classifies ❌ ERROR vs
-# advisory ⚠️ WARN -- validate-data exits 1 for both) keeps working. It reports
+# unchanged. validate-data exits 1 for a warning-only run and for real errors
+# alike, so callers judge the output with ai_gene_review.validation.term_severity,
+# the one severity policy shared by every gating caller
+# (docs/term_validation_severity.md), rather than by the exit code. It reports
 # an outage with exit codes linkml-term-validator itself never returns (it exits
 # 0/1/2), so a real LTV status can never be mistaken for the outage sentinel:
 #   exit 0      -> validated, no issues
-#   exit 1      -> validate-data reported issues (caller greps to classify)
+#   exit 1      -> validate-data reported issues (term_severity classifies them)
 #   exit 96     -> ontology-service outage, STRICT: caller must block
 #   exit 97     -> ontology-service outage, skipped (non-strict)
 #   other       -> linkml-term-validator's own status, passed through unchanged
