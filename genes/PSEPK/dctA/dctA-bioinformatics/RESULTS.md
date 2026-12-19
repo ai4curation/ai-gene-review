@@ -28,9 +28,16 @@ The two L-aspartate nitrogen-source scores for PP_1188 were −0.240 and −0.22
 
 ## Substrate-pocket comparison
 
-All three KT2440 carriers match NCBIfam NF002461 (dctA), PRINTS PR00173 and the C4-dicarboxylate FunFam 1.10.3860.10:FF:000001. PP_1188 and PP_2255 also match NF009587 (dctA). Of the KT2440 proteins, only PP_1188 matches IPR023954 and HAMAP MF_01300. PP_2255 alone lacks both PROSITE conserved-site matches PS00713 and PS00714. The family assignments support a shared DctA role. The three characterized controls all match NF002461, PR00173, the same FunFam, IPR023954 and MF_01300. E. coli P0A830 has NF009587 and both PROSITE sites. B. subtilis P96603 has both sites but lacks NF009587. PA1183 (Q9I4F5) has NF009587 and PS00714 alone. The PA1183 growth phenotype links it to utilization of succinate, fumarate and malate despite the missing PS00713 match. [Valentini et al.](https://doi.org/10.1128/JB.05074-11)
+All three KT2440 carriers match NCBIfam NF002461 (dctA), PRINTS PR00173 and the C4-dicarboxylate FunFam 1.10.3860.10:FF:000001. PP_1188 and PP_2255 also match NF009587 (dctA). Of the KT2440 proteins, only PP_1188 matches IPR023954 and HAMAP MF_01300. Among the three KT2440 carriers, PP_2255 is the only one lacking both PS00713 and PS00714. The family assignments support a shared DctA role. The three characterized controls all match NF002461, PR00173, the same FunFam, IPR023954 and MF_01300. E. coli P0A830 has NF009587 and both PROSITE sites. B. subtilis P96603 has both sites but lacks NF009587. PA1183 (Q9I4F5) has NF009587 and PS00714 alone. The PA1183 growth phenotype links it to utilization of succinate, fumarate and malate despite the missing PS00713 match. [Valentini et al.](https://doi.org/10.1128/JB.05074-11)
 
 The two PROSITE patterns cover separate regions. Matching their published version 1 patterns to E. coli P0A830 gives residues 36–51 for PS00713 and 295–318 for PS00714. These align to PP_2255 residues 36–51 and 296–319, respectively. F306 is at position 11 of the second pattern, which allows phenylalanine. The terminal N319 falls outside its required Q/H. In the first pattern the terminal L51 falls outside P/S. Thus neither missing match identifies an effect of F306. Substrate-specific judgments below use the aligned pocket and growth evidence. [PS00713](https://prosite.expasy.org/PS00713.txt) · [PS00714](https://prosite.expasy.org/PS00714.txt)
+
+The PROSITE records give the following version 1 patterns.
+
+| Signature | Pattern |
+| --- | --- |
+| PS00713 | `P-x(0,1)-[GP]-[DES]-x-[LIVMF](2)-x-[LIVMA]-[LIVM]-[KREQS]-[LIVMG]-[LIVM]-[LIVMF]-x-[PS].` |
+| PS00714 | `P-x-G-x-[STA]-x-[NT]-[LIVMCP]-D-[GA]-[STANQF]-x-[LIVM]-[FY]-x(2)-[LIVM]-x(2)-[LIVM]-[FY]-[LIV]-[SA]-[QH].` |
 
 The columns below use native GltPh (O59010, sequence version 1) numbering for the aspartate-binding pocket in PDB 2NWX. The script projects each position onto each sequence with the same global alignment used above. Entries give the residue and its one-based position. HP1 and HP2 are re-entrant hairpins. [Boudker et al., structure with aspartate](https://www.rcsb.org/structure/2NWX)
 
