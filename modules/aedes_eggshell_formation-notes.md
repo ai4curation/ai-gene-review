@@ -1,0 +1,15 @@
+# Aedes aegypti eggshell formation
+
+## Which layer do the 15a proteins support?
+
+Edwards et al. isolated three genes. In situ hybridization placed 15a-1 and 15a-3 transcripts in the middle and posterior follicle. The 15a-2 expression domain also extended anteriorly. Marinotti et al. subsequently detected all three proteins in isolated eggshells. In their Results section on vitelline membrane proteins, they report 15a-1, 15a-2 and 15a-3 in gel slices A and B and both 15a-1 and 15a-3 in C and D. The gel establishes eggshell composition. Assignment to the inner vitelline envelope additionally uses their membership in the vitelline membrane protein family. The measurements leave the individual proteins’ contributions to mechanical strength open. [Follicle expression](https://pubmed.ncbi.nlm.nih.gov/9887508/) · [Eggshell proteome, Figure 1 and Additional file 1](https://doi.org/10.1186/1471-213X-14-15)
+
+The merged reviews of 15a-1 and 15a-3 assign structural constituent activity to the two proteins. Their accession-specific extracts of Additional file 1 identify Q16KE2 and Q16G12. For 15a-2, the review assigns hormone activity to the mature oostatic peptide and asks whether the longer VM-domain product contributes to the matrix. Marinotti et al. identify 15a-2 in the eggshell fraction. Its detection alone does not establish the structural activity of that particular product. The module records its presence and leaves that molecular function open. [15a-1 review](../genes/AEDAE/15a-1/15a-1-ai-review.yaml) · [15a-2 review](../genes/AEDAE/15a-2/15a-2-ai-review.yaml) · [15a-3 review](../genes/AEDAE/15a-3/15a-3-ai-review.yaml)
+
+## What does the chorion peroxidase cross-link?
+
+Li, Hodgeman and Christensen detected dityrosine and trityrosine in hydrolysates of hardened chorion. Han, Li and Li purified the chorion peroxidase and showed that it catalyzes cross-linking of chorion proteins through dityrosine formation in vitro. Li, Kim and Li later sequenced peptides from the active fraction, cloned the corresponding cDNA and localized the enzyme histochemically to the chorion. Marinotti et al. identify this enzyme as HPX8C (AAEL004386) in their eggshell proteome. UniProt maps AAEL004386 and cDNA AY547316 to P82600. These studies establish an enzymatic role in the chorion. The assays do not identify any of the 15a products as substrates of HPX8C. [Chorion cross-links](https://pubmed.ncbi.nlm.nih.gov/8900599/) · [Purified enzyme](https://pubmed.ncbi.nlm.nih.gov/10871050/) · [Cloning and histochemistry](https://pubmed.ncbi.nlm.nih.gov/15522615/) · [Proteomic identification](https://doi.org/10.1186/1471-213X-14-15) · [P82600](https://www.uniprot.org/uniprotkb/P82600/entry)
+
+Han et al. reported the following result. “Chorion peroxidase is also capable of catalyzing polypeptide and chorion protein crosslinking through dityrosine formation during in vitro assays.” [Primary paper](https://pubmed.ncbi.nlm.nih.gov/10871050/)
+
+I checked the primary literature and the gene reviews manually. The module research provider did not return a report.
