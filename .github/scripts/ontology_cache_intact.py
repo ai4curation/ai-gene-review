@@ -8,8 +8,21 @@ runs before the save and refuses a set that is not whole.
 
 Truncation is the failure mode to catch: a half-written or half-decompressed
 database is shorter than its own page table says it should be, which costs
-nothing to test. Exits 0 when every database is whole, 1 otherwise, naming
-what was wrong on stderr.
+nothing to test. A database of no pages or no schema is rejected too, since
+SQLite reads a zero-length file as a valid empty database and would otherwise
+report it as whole.
+
+Two limits. A database corrupted in some way other than being short still
+passes, which a page scan would catch at the cost of reading every byte. And
+the size test relies on the header holding a page count: SQLite uses the
+in-header count only while it is non-zero and the change counter at offset 24
+matches the version-valid-for number at offset 92, and otherwise derives the
+count from the file's length, which makes the comparison an identity. Both
+hold for the builds oaklib downloads, where truncation leaves those header
+fields alone.
+
+Exits 0 when every database is whole, 1 otherwise, naming what was wrong on
+stderr.
 """
 
 from __future__ import annotations
@@ -29,11 +42,15 @@ def fault(path: Path) -> str | None:
     try:
         pages = con.execute("pragma page_count").fetchone()[0]
         page_size = con.execute("pragma page_size").fetchone()[0]
-        con.execute("select count(*) from sqlite_master").fetchone()
+        tables = con.execute("select count(*) from sqlite_master").fetchone()[0]
     except sqlite3.Error as exc:
         return f"cannot be read ({exc})"
     finally:
         con.close()
+    if not pages:
+        return "is an empty database of 0 pages"
+    if not tables:
+        return "holds no schema"
     expected = pages * page_size
     actual = path.stat().st_size
     if expected != actual:
