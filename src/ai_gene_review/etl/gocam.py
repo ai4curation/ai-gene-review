@@ -14,13 +14,19 @@ reactome caching conventions). ``-src.yaml`` is the canonical fetched artifact
 and should not be hand-edited.
 """
 
-from dataclasses import dataclass
+from concurrent.futures import ThreadPoolExecutor
+from dataclasses import dataclass, field
+from datetime import date
 from pathlib import Path
 from typing import Callable, Iterator, Optional
 
 import csv
+import hashlib
+import re
 import requests
 import yaml
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 from gocam.datamodel import Model
 from gocam.translation.minerva_wrapper import MinervaWrapper
@@ -35,6 +41,20 @@ LOW_LEVEL_URL_TEMPLATE = (
 
 #: Default top-level cache directory.
 DEFAULT_CACHE_DIR = Path("gocams")
+
+#: Per-model refresh state written by :func:`refresh_gocam_cache`.
+MANIFEST_NAME = "manifest.tsv"
+
+#: Columns of the manifest TSV.
+MANIFEST_COLUMNS = [
+    "model_id",
+    "cache_status",
+    "upstream_state",
+    "date_modified",
+    "content_sha256",
+    "withdrawn_since",
+    "withdrawn_reason",
+]
 
 #: Columns of the generated gene/activity index TSV.
 INDEX_COLUMNS = [
@@ -225,47 +245,6 @@ def cache_gocam_model(
     return out
 
 
-def cache_all_production_models(
-    cache_dir: Path = DEFAULT_CACHE_DIR,
-    force: bool = False,
-    limit: Optional[int] = None,
-    progress: Optional[Callable[[int, int, int, int], None]] = None,
-    session: Optional[requests.Session] = None,
-) -> dict:
-    """Cache every production GO-CAM model.
-
-    Args:
-        cache_dir: Top-level cache directory.
-        force: Re-fetch models already cached.
-        limit: Only process the first ``limit`` models (for testing).
-        progress: Optional callback ``(done, total, ok, failed)``.
-        session: Optional requests session (one is created if omitted).
-
-    Returns:
-        Summary dict with ``total``, ``ok``, ``failed``, and ``failures``
-        (a list of ``(model_id, error)`` tuples).
-    """
-    sess = session or requests.Session()
-    models = list_production_models(session=sess)
-    if limit is not None:
-        models = models[:limit]
-    total = len(models)
-    ok = 0
-    failed = 0
-    failures: list[tuple[str, str]] = []
-    for index, entry in enumerate(models):
-        mid = entry["id"]
-        try:
-            cache_gocam_model(mid, cache_dir=cache_dir, force=force, session=sess)
-            ok += 1
-        except Exception as exc:  # external systems: don't abort the whole batch
-            failed += 1
-            failures.append((mid, str(exc)))
-        if progress is not None:
-            progress(index + 1, total, ok, failed)
-    return {"total": total, "ok": ok, "failed": failed, "failures": failures}
-
-
 def _clean_field(value: Optional[str]) -> str:
     """Collapse internal whitespace so a field stays on one TSV line.
 
@@ -377,10 +356,18 @@ def seed_gocam_review(
         raise FileNotFoundError(
             f"GO-CAM {mid} is not cached; run `fetch-gocam {mid}` first."
         )
+    stub = build_review_stub(model)
+    src = src_path(mid, cache_dir)
+    stub = {
+        "model": stub.pop("model"),
+        "reviewed_version": {
+            "date_modified": str(model.date_modified or ""),
+            "content_sha256": content_sha256(src),
+        },
+        **stub,
+    }
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(
-        yaml.dump(build_review_stub(model), sort_keys=False, allow_unicode=True)
-    )
+    out.write_text(yaml.dump(stub, sort_keys=False, allow_unicode=True))
     return out
 
 
@@ -420,3 +407,251 @@ def build_gene_index(
         writer.writerow(INDEX_COLUMNS)
         writer.writerows(table)
     return out
+
+
+def content_sha256(path: Path) -> str:
+    """Return the SHA-256 hex digest of a cached file's bytes.
+
+    This is the version identity a GO-CAM review pins (``reviewed_version``):
+    the ``-src.yaml`` serialization is deterministic, so an unchanged model
+    always hashes the same.
+
+    Examples:
+        >>> import tempfile
+        >>> p = Path(tempfile.mkdtemp()) / "m-src.yaml"
+        >>> _ = p.write_text("id: gomodel:m\\n")
+        >>> len(content_sha256(p))
+        64
+    """
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def retrying_session(total: int = 5) -> requests.Session:
+    """A requests session that retries transient HTTP failures with backoff.
+
+    404 is not retried: it is how a deleted model is detected.
+    """
+    session = requests.Session()
+    retry = Retry(
+        total=total,
+        backoff_factor=1.0,
+        status_forcelist=(429, 500, 502, 503, 504),
+        allowed_methods=("GET",),
+    )
+    adapter = HTTPAdapter(max_retries=retry, pool_maxsize=16)
+    session.mount("https://", adapter)
+    session.mount("http://", adapter)
+    return session
+
+
+def read_manifest(cache_dir: Path = DEFAULT_CACHE_DIR) -> dict[str, dict[str, str]]:
+    """Read ``manifest.tsv`` into ``{model_id: row}`` (empty if absent)."""
+    path = Path(cache_dir) / MANIFEST_NAME
+    if not path.exists():
+        return {}
+    with path.open(newline="") as handle:
+        return {row["model_id"]: row for row in csv.DictReader(handle, delimiter="\t")}
+
+
+def write_manifest(
+    rows: dict[str, dict[str, str]], cache_dir: Path = DEFAULT_CACHE_DIR
+) -> Path:
+    """Write ``manifest.tsv`` sorted by model id, LF line endings."""
+    path = Path(cache_dir) / MANIFEST_NAME
+    with path.open("w", newline="") as handle:
+        writer = csv.writer(handle, delimiter="\t", lineterminator="\n")
+        writer.writerow(MANIFEST_COLUMNS)
+        for mid in sorted(rows):
+            writer.writerow([rows[mid].get(col, "") for col in MANIFEST_COLUMNS])
+    return path
+
+
+_GOCAM_ASSOC_MODEL = re.compile(r"gocam_associations")
+
+
+def _association_models(node: object) -> Iterator[str]:
+    """Yield model ids from every ``gocam_associations`` list in a YAML tree.
+
+    Examples:
+        >>> list(_association_models({"a": [{"gocam_associations": [{"model": "gomodel:X"}]}]}))
+        ['X']
+    """
+    if isinstance(node, dict):
+        for key, value in node.items():
+            if key == "gocam_associations" and isinstance(value, list):
+                for assoc in value:
+                    if isinstance(assoc, dict) and assoc.get("model"):
+                        yield normalize_gocam_id(assoc["model"])
+            else:
+                yield from _association_models(value)
+    elif isinstance(node, list):
+        for item in node:
+            yield from _association_models(item)
+
+
+def referenced_model_ids(
+    root: Path = Path("."), cache_dir: Path = DEFAULT_CACHE_DIR
+) -> set[str]:
+    """Model ids that curated content depends on.
+
+    A model is referenced when it has a ``-review.yaml``, or when a module or a
+    gene review names it in ``gocam_associations``. The snapshot of a withdrawn
+    model that is referenced is kept, so the content citing it stays
+    interpretable.
+    """
+    root = Path(root)
+    ids = {p.parent.name for p in Path(cache_dir).glob("*/*-review.yaml")}
+    candidates = list((root / "modules").rglob("*.yaml")) + list(
+        (root / "genes").glob("*/*/*-ai-review.yaml")
+    )
+    for path in candidates:
+        text = path.read_text()
+        if not _GOCAM_ASSOC_MODEL.search(text):
+            continue
+        ids.update(_association_models(yaml.safe_load(text)))
+    return ids
+
+
+@dataclass
+class RefreshSummary:
+    """What :func:`refresh_gocam_cache` changed."""
+
+    snapshot_date: str
+    production: int = 0
+    added: list[str] = field(default_factory=list)
+    changed: list[str] = field(default_factory=list)
+    unchanged: int = 0
+    withdrawn_kept: list[str] = field(default_factory=list)
+    withdrawn_removed: list[str] = field(default_factory=list)
+
+
+def _fetch_live(mid: str, session: requests.Session) -> tuple[str, Optional[dict]]:
+    """Fetch one model's low-level JSON; ``None`` when upstream has deleted it."""
+    url = LOW_LEVEL_URL_TEMPLATE.format(model_id=mid)
+    response = session.get(url, timeout=60)
+    if response.status_code in (403, 404):  # S3 answers 403 for a missing key
+        return mid, None
+    response.raise_for_status()
+    return mid, response.json()
+
+
+def apply_refresh(
+    fetched: dict[str, Optional[dict]],
+    cache_dir: Path = DEFAULT_CACHE_DIR,
+    referenced: Optional[set[str]] = None,
+    today: Optional[str] = None,
+) -> RefreshSummary:
+    """Reconcile the cache with freshly fetched models (no network).
+
+    ``fetched`` maps every model id in the production index to its live
+    low-level Minerva JSON, or ``None`` when upstream has deleted it. Cached
+    models absent from ``fetched`` have left the index.
+
+    A model is *withdrawn* when it has left the index, has been deleted
+    upstream, or its live state is no longer ``production``. A withdrawn model
+    in ``referenced`` keeps its last snapshot; any other withdrawn model's
+    ``-src.yaml`` is deleted. Review files are never touched. Writes
+    ``manifest.tsv``, recording per model the cache status, upstream state,
+    modified date and the SHA-256 of the cached ``-src.yaml``.
+    """
+    cache_dir = Path(cache_dir)
+    snapshot = today or date.today().isoformat()
+    referenced = referenced or set()
+    summary = RefreshSummary(snapshot_date=snapshot)
+    previous = read_manifest(cache_dir)
+    cached_ids = {p.parent.name for p in cache_dir.glob("*/*-src.yaml")}
+    manifest: dict[str, dict[str, str]] = {}
+    withdrawn: dict[str, tuple[str, str]] = {}  # id -> (reason, upstream_state)
+
+    for mid, raw in fetched.items():
+        if raw is None:
+            withdrawn[mid] = ("deleted upstream", "")
+            continue
+        model = minerva_json_to_model(raw)
+        state = model.model_dump(mode="json").get("status") or ""
+        if state != "production":
+            withdrawn[mid] = (f"live state is {state or 'unset'}", state)
+            continue
+        out = src_path(mid, cache_dir)
+        text = model_to_yaml(model)
+        old = out.read_text() if out.exists() else None
+        if old is None:
+            summary.added.append(mid)
+        elif old != text:
+            summary.changed.append(mid)
+        else:
+            summary.unchanged += 1
+        if old != text:
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_text(text)
+        summary.production += 1
+        manifest[mid] = {
+            "model_id": mid,
+            "cache_status": "current",
+            "upstream_state": state,
+            "date_modified": str(model.date_modified or ""),
+            "content_sha256": content_sha256(out),
+        }
+
+    for mid in cached_ids - set(fetched):
+        withdrawn[mid] = ("not in production index", "")
+
+    for mid, (reason, state) in sorted(withdrawn.items()):
+        out = src_path(mid, cache_dir)
+        if not out.exists():
+            continue  # never cached, nothing to keep
+        if mid not in referenced:
+            out.unlink()
+            if not any(out.parent.iterdir()):
+                out.parent.rmdir()
+            summary.withdrawn_removed.append(mid)
+            continue
+        cached = yaml.safe_load(out.read_text()) or {}
+        manifest[mid] = {
+            "model_id": mid,
+            "cache_status": "withdrawn",
+            "upstream_state": state,
+            "date_modified": str(cached.get("date_modified") or ""),
+            "content_sha256": content_sha256(out),
+            "withdrawn_since": previous.get(mid, {}).get("withdrawn_since") or snapshot,
+            "withdrawn_reason": reason,
+        }
+        summary.withdrawn_kept.append(mid)
+
+    summary.added.sort()
+    summary.changed.sort()
+    write_manifest(manifest, cache_dir)
+    return summary
+
+
+def refresh_gocam_cache(
+    cache_dir: Path = DEFAULT_CACHE_DIR,
+    root: Path = Path("."),
+    workers: int = 8,
+    session: Optional[requests.Session] = None,
+    today: Optional[str] = None,
+    progress: Optional[Callable[[int, int], None]] = None,
+) -> RefreshSummary:
+    """Bring the cache in line with the current production GO-CAM set.
+
+    Membership comes from GO's production index (:data:`PRODUCTION_INDEX_URL`);
+    content always comes from the live per-model JSON, so a model edited
+    upstream is re-cached even when its index entry is unchanged. See
+    :func:`apply_refresh` for how withdrawn models are handled.
+    """
+    sess = session or retrying_session()
+    index_ids = [m["id"] for m in list_production_models(session=sess)]
+    fetched: dict[str, Optional[dict]] = {}
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        for done, (mid, raw) in enumerate(
+            pool.map(lambda m: _fetch_live(m, sess), index_ids), start=1
+        ):
+            fetched[mid] = raw
+            if progress is not None:
+                progress(done, len(index_ids))
+    return apply_refresh(
+        fetched,
+        cache_dir=cache_dir,
+        referenced=referenced_model_ids(root=root, cache_dir=cache_dir),
+        today=today,
+    )

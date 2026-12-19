@@ -19,6 +19,7 @@ from typing import Any, Optional
 
 import yaml
 
+from ai_gene_review.gocam_review_freshness import review_freshness
 from ai_gene_review.render_modules import (
     _environment,
     clean_rendered_html,
@@ -201,6 +202,7 @@ def build_page_context(
         "counts": verdict_counts(review),
         "defects": source_defects(review),
         "modules": modules,
+        "freshness": review_freshness(review_path, review_path.parent.parent),
         "review_href": relative_href(output_path, review_path),
         "index_href": relative_href(output_path, output_path.parent / "index.html"),
     }
@@ -215,6 +217,7 @@ def index_row(context: dict[str, Any], page_href: str) -> dict[str, Any]:
         "title": review.get("title") or context["model_id"],
         "taxon": review.get("taxon") or "",
         "status": review.get("status") or "",
+        "freshness": context["freshness"].freshness.value,
         "href": page_href,
         "activities": len(activities),
         "counts": context["counts"],

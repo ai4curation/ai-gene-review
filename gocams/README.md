@@ -13,6 +13,7 @@ gocams/
     <model_id>-review.yaml   # (optional) reviewer assessment (GoCamReview)
     <model_id>-notes.md      # (optional) reviewer notes
   index.tsv                  # gene_product -> GO-CAM activity (annoton) index
+  manifest.tsv               # per-model version (date, SHA-256) and current/withdrawn status
   BEST_PRACTICE.md           # rubric for reading/reviewing GO-CAM activities
   README.md
 ```
@@ -36,16 +37,66 @@ This is the canonical fetched artifact and should **not** be hand-edited.
 ## Provenance
 
 - Production model list: `https://go-public.s3.amazonaws.com/files/gocam-models.json`
+  (GO's own definition of the production GO-CAM set; it decides membership)
 - Per-model JSON: `https://live-go-cam.geneontology.io/product/json/low-level/<id>.json`
+  (regenerated daily from Noctua; it decides content and live state)
 
-## Regenerating
+GO republishes the production list much less often than the per-model JSON
+(the list in use on 2026-12-19 was last modified 2026-05-28), so a model made
+production after the list was published is not picked up until GO
+republishes it. Content is never taken from the list: every refresh re-fetches
+each listed model live.
+
+## Refreshing
 
 ```bash
-just fetch-gocam gomodel:568b0f9600000284   # one model
-just cache-gocams                           # all production models + index
-just cache-gocams --limit 50                # first 50 (for testing)
-just gocam-index                            # rebuild index.tsv only
+just cache-gocams            # refresh everything, rebuild index.tsv, report stale reviews
+just fetch-gocam gomodel:568b0f9600000284   # one model (does not touch the manifest)
+just gocam-index             # rebuild index.tsv only
 ```
+
+`just cache-gocams` is the one command for a refresh. It re-fetches every
+model in the production list, rewrites a `-src.yaml` only when its content
+changed, and writes `manifest.tsv`. It needs the network, so it is run by hand,
+never in CI.
+
+A cached model is **withdrawn** when it has left the production list, has been
+deleted upstream, or its live state is no longer `production`. A withdrawn model
+that curated content references (it has a `-review.yaml`, or a module or gene
+review names it in `gocam_associations`) keeps its last snapshot, marked
+`withdrawn` in `manifest.tsv` with the date and reason. Any other withdrawn
+model's `-src.yaml` is deleted. Review files are never deleted.
+
+## Stale reviews
+
+A GO-CAM review pins the version it assessed:
+
+```yaml
+model: gomodel:568b0f9600000284
+reviewed_version:
+  date_modified: '2026-06-08'
+  content_sha256: 502cea36...   # SHA-256 of the -src.yaml the reviewer read
+```
+
+`just seed-gocam-review` writes the pin; `just pin-gocam-reviews` adds it to
+reviews that lack one. Freshness is computed, never stored, by comparing the
+pin with `manifest.tsv` (`just gocam-review-status`):
+
+| freshness | meaning | what to do |
+|-----------|---------|------------|
+| `CURRENT` | the cached model is the version reviewed | nothing |
+| `OUTDATED` | the model changed upstream after the review | re-review when convenient |
+| `WITHDRAWN` | the model was deleted, dropped or demoted | keep the review for the record |
+| `UNPINNED` | the review has no `reviewed_version` | `just pin-gocam-reviews` |
+
+These are warnings: `just validate-gocam-review` reports them and never fails
+on them, and rendered review pages show a badge. An outdated review is not
+rewritten by the refresh. The version it read stays recoverable from Git by its
+hash (`git log -- gocams/<id>/<id>-src.yaml`). To record a re-review, edit the
+review against the current `-src.yaml`, then re-pin it with
+`just pin-gocam-reviews <id> --repin` and add a `history/gocams/<id>/` record
+(`just new-history --kind gocam`). The previous review stays in Git history and
+its history record.
 
 ## `index.tsv`
 
