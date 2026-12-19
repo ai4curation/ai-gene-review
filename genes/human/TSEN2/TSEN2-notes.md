@@ -2,7 +2,7 @@
 
 ## Human localization
 
-HPA027120 and HPA027268 each stained the nucleoplasm and cytosol in A-431, U-251MG and U2OS cells. HPA027120 also stained the centrosome in A-431 and U-251MG cells. The Human Protein Atlas rates nucleoplasm enhanced, cytosol and centrosome approved. These assays detect protein. Reactome assigns the human TSEN intron-cleavage event R-HSA-5696813 to the nucleoplasm. [Human Protein Atlas](https://www.proteinatlas.org/ENSG00000154743-TSEN2/subcellular) · [Reactome event](https://reactome.org/ContentService/data/query/R-HSA-5696813)
+HPA027120 and HPA027268 each stained the nucleoplasm and cytosol in A-431, U-251MG and U2OS cells. HPA027120 also stained the centrosome in A-431 and U-251MG cells. The Human Protein Atlas rates nucleoplasm enhanced, cytosol and centrosome approved. HPA submitted nucleoplasm alone to GOA. Two antibodies support adding cytosol as a location. Only one showed centrosome staining, so that observation remains in these notes. These assays detect protein. Reactome assigns the human TSEN intron-cleavage event R-HSA-5696813 to the nucleoplasm. [Human Protein Atlas](https://www.proteinatlas.org/ENSG00000154743-TSEN2/subcellular) · [Reactome event](https://reactome.org/ContentService/data/query/R-HSA-5696813)
 
 Paushkin and colleagues report punctate nucleolar signal from tagged catalytic subunits in Figure 3. They describe possible transient residence. The paper also describes diffuse nuclear staining after actinomycin D treatment. Figure 3 addresses protein distribution. It does not demonstrate cleavage inside nucleoli. [Primary paper, Figure 3 and discussion](https://doi.org/10.1016/S0092-8674(04)00342-3)
 
