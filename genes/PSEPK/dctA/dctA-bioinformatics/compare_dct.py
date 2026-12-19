@@ -64,6 +64,20 @@ def protein_comparisons():
         open_gap_score=-10,
         extend_gap_score=-0.5,
     )
+    structural_reference = SeqIO.read(HERE / "O59010-sv1.fasta", "fasta")
+    # Native GltPh numbering for the aspartate pocket in PDB 2NWX.
+    sites = (276, 278, 314, 355, 359, 394, 397, 398, 401)
+    controls = [SeqIO.read(HERE / f"{donor}-uniprot.txt", "swiss") for donor in DONORS]
+    targets = [SeqIO.read(HERE.parents[1] / g / f"{g}-uniprot.txt", "swiss") for g in GENES.values()]
+    print("Accession", *(f"{structural_reference.seq[i-1]}{i}" for i in sites), sep="\t")
+    for protein in [*controls, *targets]:
+        aln = aligner.align(structural_reference.seq, protein.seq)[0]
+        mapped = []
+        for site in sites:
+            column = aln.inverse_indices[0][site - 1]
+            index = aln.indices[1, column]
+            mapped.append("-" if index < 0 else f"{protein.seq[index]}{index + 1}")
+        print(protein.id, *mapped, sep="\t")
     for locus, gene in GENES.items():
         target = SeqIO.read(HERE.parents[1] / gene / f"{gene}-uniprot.txt", "swiss")
         for donor in DONORS:

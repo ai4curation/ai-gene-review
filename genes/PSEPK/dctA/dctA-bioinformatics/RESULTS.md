@@ -25,3 +25,22 @@ All three grafts inherit the fumarate, succinate, malate:proton and L-aspartate 
 Run `python compare_dct.py` in this directory for the fitness and alignment tables. The script matches experiments by nutrient, oxygen and nutritional role, then selects genes by locus tag. Use `--data-dir` to read local copies of the two release CSVs. From the project environment, add `--panther-db PATH --ibd-gaf PATH` to print each graft, ancestral path and original assertions using the repository's PANTHER 19.0 release database and the 2026-08-28 PAINT snapshot. The three versioned UniProt flat files supply the homolog sequences. [Pinned fitness data](https://github.com/fModules/putida-code/tree/f68ee007573255e9ef2fc63385037a79620d983d/data/raw_data)
 
 The two L-aspartate nitrogen-source scores for PP_1188 were −0.240 and −0.221. PP_2056 scored −0.048 and +0.028, and PP_2255 scored −0.223 and −0.331. These conditions do not assign aspartate uptake to an individual DctA carrier.
+
+## Substrate-pocket comparison
+
+All three KT2440 carriers match NCBIfam NF002461 (dctA), PRINTS PR00173 and the C4-dicarboxylate FunFam 1.10.3860.10:FF:000001. PP_1188 and PP_2255 also match NF009587 (dctA). Only PP_1188 matches IPR023954 and HAMAP MF_01300. PP_2255 alone lacks both PROSITE conserved-site matches PS00713 and PS00714. The family assignments support a shared DctA role. A missing signature is not evidence that a particular substrate cannot be transported.
+
+The columns below use native GltPh (O59010, sequence version 1) numbering for the aspartate-binding pocket in PDB 2NWX. The script projects each position onto each sequence with the same global alignment used above. Entries give the residue and its one-based position. HP1 and HP2 are re-entrant hairpins. [Boudker et al., structure with aspartate](https://www.rcsb.org/structure/2NWX)
+
+| Accession | R276 | S278 | T314 | V355 | G359 | D394 | R397 | T398 | N401 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Q9I4F5 | S268 | S270 | T306 | V347 | G351 | S381 | R384 | A385 | N388 |
+| P0A830 | S267 | S269 | T305 | V346 | G350 | S380 | R383 | A384 | N387 |
+| P96603 | S264 | S266 | T302 | V343 | G347 | S377 | R380 | A381 | N384 |
+| Q88NL9 | S269 | S271 | T307 | V348 | G352 | S382 | R385 | A386 | N389 |
+| Q88L79 | S265 | T267 | T303 | V344 | G348 | S378 | R381 | A382 | S385 |
+| Q88KN5 | A268 | S270 | F306 | I347 | A351 | G381 | R384 | A385 | N388 |
+
+PP_1188 matches all three DctA controls at all nine positions. The arginine corresponding to GltPh R397 is conserved in every sequence compared. In E. coli DctA, S380 aligns to GltPh D394 and R383 aligns to R397. The published S380D substitution impaired C4-dicarboxylate transport. [E. coli DctA mutagenesis](https://pubmed.ncbi.nlm.nih.gov/25135747/)
+
+PP_2056 has T267 and S385 at the aligned GltPh S278 (HP1) and N401 (TM8) positions. All three DctA controls have serine and asparagine there. PP_2255 has F306, A351 and G381 at the aligned GltPh T314 (TM7), G359 (HP2) and D394 (TM8) positions. The three DctA controls have threonine, glycine and serine there. These changes identify differences within the substrate pocket of descendants of PTN000238506. Their effects on substrate range or coupling have not been measured. E. coli and B. subtilis DctA agree at all nine positions despite different aspartate assay outcomes, so the alignment does not resolve aspartate transport.
