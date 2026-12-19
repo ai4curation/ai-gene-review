@@ -52,3 +52,8 @@ The suspected `WRONG_REFERENCE` defect on the UvrA-UvrB protein binding IPI row 
 ## 2026-12-18 NER module audit
 
 Rewrote the GO:0009381 rationale around recognition/loading, lesion positioning, and UvrC incision chemistry; the imported `enables` qualifier is not evidence. The core contribution to the assembled excinuclease remains explicit. Machine-derived annotation fields and family placements are unchanged.
+
+
+## 2026-12-19 PR #8913 review follow-up
+
+Removed the contradictory qualifier disclaimer from the GO:0009381 rationale; the biochemical division of labor and retained core contribution remain unchanged.
