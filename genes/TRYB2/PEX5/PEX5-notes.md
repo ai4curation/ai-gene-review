@@ -1,0 +1,7 @@
+# Tb927.5.1100 (PEX5)
+
+The substrate recognized directly by TbPEX5 is a C-terminal PTS1 on a matrix cargo. Its interaction with PEX14 explains docking to the import machinery. Loss of PEX5 affects the destination of a broader set of cargoes than it binds directly. [PGK-C binding](https://pubmed.ncbi.nlm.nih.gov/10589985/) · [Receptor depletion](https://pubmed.ncbi.nlm.nih.gov/17320990/)
+
+For GO:0034468, check the results on the receptor itself. Section 3.5 and Fig. 7 of the original localization paper resolve cytosol and a minor glycosome-associated fraction. The authors explicitly leave the side of the membrane unresolved. Fig. 3 of the subsequent study detected protease-accessible PEX5 in intact glycosomes. The curated UniProt matrix location cites both papers. The two lumen rows raise the same question about the underlying location call. [de Walque et al.](https://pure.rug.nl/ws/portalfiles/portal/14671791/1999MolBiochemParasitoldeWalque.pdf) · [Gualdrón-López et al.](https://doi.org/10.1016/j.bbamcr.2013.08.008)
+
+PANTHER 19 places Q57W55 at PTN002227851 in PTHR10130:SF0. All five GO-Central IBA rows descend from PTN000014838 without an intervening duplication. For cytosol, Q57W55 itself contributes experimental evidence at the ancestral node. The generated phylogeny records the seeds and branch coverage separately for each term. The zero-IBA diagnosis for other kinetoplastids does not apply to this taxon.

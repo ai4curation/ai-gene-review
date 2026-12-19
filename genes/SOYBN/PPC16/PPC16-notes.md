@@ -192,3 +192,10 @@ the housekeeping C3 isozymes that do none of those things. GOA's retirement of t
 "photosynthesis" annotation correctly removed one instance of this pattern; the surviving
 IEA "carbon fixation" and "tricarboxylic acid cycle" annotations are the same error class
 and should be modified to the anaplerotic-accurate term GO:0006107.
+
+
+## 2026-12-13 IBA propagation audit (Batch M)
+- Generated `PPC16-phylo.yaml` (PANTHER 19.0, `PTHR30523`, LUCA root `PTN000776118`, 252 leaves) and synced `supporting_entities` from `PPC16-goa.tsv`.
+- Audited single-seed `GO:0005829` (`cytosol`, `IBA`) from *E. coli* `Ppc` (`P00864`, joined via horizontal-transfer node `PTN004742401` at tree distance 2.07 with 42.7% identity over 878 aligned columns); retained `ACCEPT` (`NO_FAILURE_CORE`).
+- Reclassified `GO:0005737` (`cytoplasm`, `IEA` `SL-0086`) from `ACCEPT` to `TOO_GENERAL` (`cytoplasm_policy`), given accepted `GO:0005829`.
+- Corrected the misattributed UniProt `CC:FUNCTION` snippet on `GO:0006099` (`PMID:1450389` -> `file:SOYBN/PPC16/PPC16-uniprot.txt`) and added `reference_review` for `PPC16-deep-research-falcon.md`.
