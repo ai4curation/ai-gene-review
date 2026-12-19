@@ -4,7 +4,7 @@
 
 PVX_082790 encodes DXS (UniProtKB A5K817). Handa et al. identify Sal-1 as the source of the parasite gene. In the abstract they report an “active, and soluble form of Plasmodium vivax DXS, the DXS catalytic core”. The abstract incorrectly attributes formation of the downstream isoprenoid precursors to DXS. The introduction gives the reaction correctly: pyruvate and D-glyceraldehyde 3-phosphate yield 1-deoxy-D-xylulose 5-phosphate (DXP) and carbon dioxide. [Handa et al., PMID:23772383](https://doi.org/10.1016/j.fob.2013.01.007)
 
-Battistini et al. studied both the P. vivax and P. falciparum enzymes. Their abstract reports “Both enzymes adhere to a random sequential mechanism with respect to binding of both substrates: pyruvate and D-glyceraldehyde-3-phosphate.” Thus either substrate can bind first. The study calls both enzymes ThDP-dependent. These are measurements on purified enzymes. The papers provide no native Sal-1 localization measurement for this review. [Battistini et al., PMID:26699947](https://doi.org/10.1016/j.pep.2015.12.003)
+Battistini et al. studied both the P. vivax and P. falciparum enzymes. Their abstract reports “Both enzymes adhere to a random sequential mechanism with respect to binding of both substrates: pyruvate and D-glyceraldehyde-3-phosphate.” Thus either substrate can bind first. The study calls both enzymes ThDP-dependent. These are measurements on purified enzymes. The UniProt record reports a SignalP prediction consistent with the first part of an apicoplast targeting signal. This prediction alone cannot establish the destination, and neither enzyme study measures native Sal-1 localization. [Battistini et al., PMID:26699947](https://doi.org/10.1016/j.pep.2015.12.003)
 
 ## Family placement and PAINT request
 
