@@ -1,0 +1,15 @@
+# MYORG
+
+## Catalysis and topology
+
+Human MYORG is a type II membrane protein of the ER and nuclear envelope. Its glycosidase domain faces the lumen. Meek et al. purified the human luminal region and found that it hydrolyzed Galα1–4Glc most efficiently among the tested disaccharides. The structure explains how the pocket accommodates both sugars. The identity of the substrate in human cells remains open. The paper supports alpha-galactosidase activity, while its discussion of ER membrane location draws on earlier localization experiments. [Enzymology and structures, PMID:36129849](https://doi.org/10.1371/journal.pbio.3001764)
+
+## Muscle and brain evidence
+
+Datta et al. depleted endogenous mouse Net37 in C2C12 myoblasts. Wild-type human NET37 restored differentiation in depleted mouse cells. Figure 4B also places tagged human NET37 at the nuclear envelope in these cells. The protease-protection experiment placed the mouse glycosidase domain in the ER/nuclear-envelope lumen. Reduced extracellular IGF-II and reduced Akt activation after depletion place NET37 upstream of the autocrine signal in that model. The study leaves the glycan substrate and any direct role in processing pro-IGF-II unresolved. Human complementation supports a role in muscle differentiation. The mouse tissue context limits extrapolation to IGF receptor signaling in other cell types. [Full text and human rescue, PMID:19706595](https://pmc.ncbi.nlm.nih.gov/articles/PMC2785598/)
+
+Yao et al. connected recessive human MYORG variants to familial brain calcification. Their astrocyte expression and brain calcification experiments used mice. The genetic association does not identify a calcium-handling reaction catalyzed by MYORG. [Human pedigrees and mouse experiments, PMID:29910000](https://pubmed.ncbi.nlm.nih.gov/29910000/)
+
+## Source reconciliation
+
+QuickGO has two UniProt ISS nuclear membrane rows with mouse Q69ZQ1 in WITH/FROM. Their dates are 2017-09-19 and 2025-10-27. The seeded review combined them, so the review restores both dated assertions. The gene and PAINT family sources were checked against PANTHER release 19.0. Manual literature research used the three gene papers and representative family biochemistry after Falcon and its Perplexity fallback returned credential errors.
