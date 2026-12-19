@@ -13,3 +13,7 @@ The interaction table preserves the partner accession, isoform, study and assay 
 ## Pre-mRNA processing evidence
 
 Paushkin and colleagues recovered pre-mRNA 3′-end processing factors with both human endonuclease complexes. Depletion of SEN2 affected maturation of pre-mRNA as well as pre-tRNA. These results connect the complexes to the mRNA-processing machinery. The perturbation targeted SEN2, and the experiment does not identify a step of pre-mRNA 3′-end formation performed by TSEN54. A separate TSEN54 process annotation would require evidence for that step. [Primary study](https://pubmed.ncbi.nlm.nih.gov/15109492/)
+
+## Clinical evidence
+
+The original PCH2 and PCH4 study identified variants in the tRNA splicing endonuclease genes. Sequencing in the reported PCH5 family identified compound heterozygous TSEN54 variants. The three clinical subtypes describe the consequence of impaired TSEN54 function. In patient-derived fibroblasts, a separate study measured defective TSEN assembly and reduced pre-tRNA cleavage. [PCH2 and PCH4 study](https://pubmed.ncbi.nlm.nih.gov/18711368/) · [PCH5 family](https://pubmed.ncbi.nlm.nih.gov/21368912/) · [Assembly study](https://pubmed.ncbi.nlm.nih.gov/34584079/)
