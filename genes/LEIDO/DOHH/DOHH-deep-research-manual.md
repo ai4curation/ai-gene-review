@@ -1,0 +1,9 @@
+# DOHH manual deep-research fallback
+
+`just deep-research-falcon LEIDO DOHH --fallback perplexity-lite` did not produce a provider report because neither the Falcon nor the fallback Perplexity provider was available in this checkout. This file records the manual literature synthesis used for the review rather than overwriting or inventing a provider-authored `DOHH-deep-research-*.md` file.
+
+Chawla et al. 2012 (PMID:22438895) is the defining functional study for L. donovani deoxyhypusine hydroxylase. The authors cloned and purified recombinant LdDOHH, showed that it catalyzes conversion of eIF5A-deoxyhypusine to eIF5A-hypusine in vitro, identified iron as the major metal in the purified enzyme, and rescued the activity lost during EDTA-containing purification by adding ferrous ion back to the assay. That paper supports the existing `GO:0019135` deoxyhypusine monooxygenase activity, `GO:0008612` peptidyl-hypusine biosynthetic process, and `GO:0005506` iron ion binding rows.
+
+The same study found that a L. donovani insertion between the two catalytic HEAT-repeat domains is also present in several other kinetoplastids and Plasmodium but absent from human DOHH. Removing that insertion left the recombinant enzyme with only low residual activity, which suggests that the insert contributes to catalysis or substrate positioning. Chawla et al. also reported stronger inhibition of LdDOHH than human DOHH by mimosine and ciclopirox in the purified-enzyme assay, leaving DOHH as a candidate parasite-selective drug target.
+
+D9IFD5 belongs to PANTHER subfamily PTHR12697:SF5, named deoxyhypusine hydroxylase. The local PTHR12697 cache includes metadata and a reviewed-entry inventory but no `PTHR12697-paint.tsv` snapshot, so this review did not identify a concrete PAINT IBD node that should have generated a missing GO-Central IBA row in the L. donovani snapshot.

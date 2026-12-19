@@ -58,6 +58,11 @@ def row(**fields: Any) -> dict[str, Any]:
     return {**base, **fields}
 
 
+def row_key(entry: dict[str, Any]) -> tuple[Any, ...]:
+    """Which row of which review a work-list entry is about."""
+    return tuple(entry.get(field) for field in ("batch", "gene", "family", "node", "term", "negated"))
+
+
 REVIEW_ROW = {"action": "REMOVE", "reason": "The seeds are splicing factors and the gene is not."}
 AGREED = {"agrees": True}
 
@@ -351,8 +356,8 @@ def test_the_worklist_marks_and_counts_both_kinds_of_contradiction(tmp_path: Pat
 
     assert worklist["counts"] == {
         "adjudicate": 4, "not_read": 0, "applied_with_note": 1, "contradicted_and_left": 1, "contradiction_disputed": 1,
-        "needs_new_reading": 2, "kept_over_main_change": 0, "main_text_unread": 1, "main_text_silent": 1,
-        "main_text_contradicted": 0, "tree_file_not_listed": 0,
+        "needs_new_reading": 2, "kept_over_main_change": 0, "kept_with_note": 0, "main_text_unread": 1,
+        "main_text_silent": 1, "main_text_contradicted": 0, "tree_file_not_listed": 0,
     }
     by_term = {entry["term"]: entry for entry in worklist["adjudicate"]}
     assert by_term["GO:0000398"]["contradicted_and_left"] is True and "contradiction_disputed" not in by_term["GO:0000398"]
@@ -393,6 +398,16 @@ def test_the_committed_worklist_agrees_with_its_own_counts() -> None:
     # against the tree file
     assert worklist["counts"]["main_text_unread"] == 0
     assert all(tr.main_text_finding(entry) for entry in moved)
+    # every row kept over a change of main's is named, with what main changed and the reading of main's text
+    kept = worklist["kept_over_main_change"]
+    assert worklist["counts"]["kept_over_main_change"] == len(kept)
+    assert all(entry["changed_on_main"] and tr.main_text_finding(entry) for entry in kept)
+    # a kept row on which the reader left a note is under applied_with_note as well: the count says how many
+    # are, and the description gives the count's name and no figure of its own, which nothing would hold
+    noted = [entry for entry in worklist["applied_with_note"] if entry.get("changed_on_main")]
+    assert worklist["counts"]["kept_with_note"] == len(noted)
+    assert {row_key(entry) for entry in noted} <= {row_key(entry) for entry in kept}
+    assert "kept_with_note" in worklist["about"]
     for finding in ("silent", "contradicted"):
         marked = [entry for entry in moved if entry.get(f"main_text_{finding}")]
         assert worklist["counts"][f"main_text_{finding}"] == len(marked)
@@ -626,15 +641,35 @@ def test_a_kept_row_that_main_changed_needs_a_reading_of_mains_text_too(tmp_path
         changed_on_main="2026-11-23: main rewrote the reason and named a target node; the sentence was kept after it",
     )
     read = {**kept, "term": "GO:0005687", "main_text_read": "2026-11-27: agrees: the node main names is the three-leaf clade the sentence counts"}
+    noted = {**read, "term": "GO:0005689", "note": "The verdict no longer fits the reason."}
     untouched = row(term="GO:0005688", outcome="applied")
-    (tmp_path / "g901.yaml").write_text(tr.dump({"batch": "g901", "rows": [kept, read, untouched]}), encoding="utf-8")
+    (tmp_path / "g901.yaml").write_text(
+        tr.dump({"batch": "g901", "rows": [kept, read, noted, untouched]}), encoding="utf-8"
+    )
 
-    counts = tr.worklist(tmp_path)["counts"]
+    worklist = tr.worklist(tmp_path)
+    counts = worklist["counts"]
 
-    assert counts["kept_over_main_change"] == 2
+    assert counts["kept_over_main_change"] == 3
     assert counts["main_text_unread"] == 1
     # neither is a row for a curator: the edit stands, and the reading says so
     assert counts["adjudicate"] == 0 and counts["needs_new_reading"] == 0
+    # a count would not say which rows hold main's text and the re-read's sentence in one reason: each is
+    # named, with what main changed and what the reading of main's text found, or that it has not been read
+    assert worklist["kept_over_main_change"] == [
+        {"batch": "g901", "gene": "human/TEST", "term": "GO:0005686", "changed_on_main": kept["changed_on_main"],
+         "main_text_unread": True},
+        {"batch": "g901", "gene": "human/TEST", "term": "GO:0005687", "changed_on_main": kept["changed_on_main"],
+         "main_text_read": read["main_text_read"]},
+        {"batch": "g901", "gene": "human/TEST", "term": "GO:0005689", "changed_on_main": kept["changed_on_main"],
+         "main_text_read": read["main_text_read"]},
+    ]
+    # the first two have no reader's note, so this list is the only place in the work list that names them;
+    # the third has one and is a row for a curator as well, so it is in both lists, and the count says so
+    assert counts["kept_with_note"] == 1
+    assert [row_key(entry) for entry in worklist["applied_with_note"]] == [row_key(worklist["kept_over_main_change"][2])]
+    assert worklist["applied_with_note"][0]["note"] == noted["note"]
+    assert worklist["applied_with_note"][0]["changed_on_main"] == kept["changed_on_main"]
 
 
 def test_a_family_reviews_history_goes_to_the_folder_that_already_holds_it(tmp_path: Path) -> None:

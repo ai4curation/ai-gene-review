@@ -96,3 +96,10 @@ Multiple mapped phosphoserine/phosphothreonine sites in the N-terminal cytosolic
 - regulation of keratinocyte differentiation & regulation of epidermis development
   (ISS + IEA from mouse Q9JI99) → KEEP_AS_NON_CORE (ortholog-transferred developmental role,
   not the core enzymatic function).
+
+
+## Batch I IBA distance & sibling harmonization with SGPP2 (2026-12)
+
+- Generated `SGPP1-phylo.yaml` (`PTHR14969`, 4 IBA rows) and promoted `SGPP1-ai-review.yaml` from `INITIALIZED` to `COMPLETE`.
+- **`GO:0046839` (`phospholipid dephosphorylation`, `R1` Tier 5 on `PTN000384324`)**: harmonized with human paralog `SGPP2` (`Q8IWX5`) by changing `KEEP_AS_NON_CORE` -> `MODIFY` (`proposed_replacement_terms: [{id: NTR, label: sphingoid base-1-phosphate dephosphorylation}]`, `TERM_SCOPING_PROBLEM` / `GRANULARITY_MISMATCH`), seeded solely by *S. cerevisiae* `LCB3` (`SGD:S000001761`, 10 steps below `PTN000384324`, `21%` identity). Human `SGPP1` strictly dephosphorylates sphingoid-base 1-phosphates (`S1P`, `dihydro-S1P`, `phyto-S1P`) and does not act on glycerophospholipids (`LPA`, `PA`) or `ceramide 1-phosphate` (`PMID:16782891`; `SGPP1-uniprot.txt` `CC:FUNCTION`).
+- Synced `supporting_entities` and added `propagation_review` and verbatim `SGPP1-phylo.yaml` tree summaries across all 4 IBAs (`GO:0005789`, `GO:0046839`, `GO:0042392`, `GO:0006670`).
