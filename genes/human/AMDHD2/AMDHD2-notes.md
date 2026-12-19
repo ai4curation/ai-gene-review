@@ -1,0 +1,23 @@
+# Human AMDHD2
+
+## Substrate identity and reaction direction
+
+Bergfeld et al. tested GlcNAc-6-P and GlcNGc-6-P side by side with purified recombinant human enzyme. Figure 5 reports “Enzymatic activity of the recombinant human GlcNAc-6-P deacetylase was observed toward both tested substrates.” The products share GlcN-6-P, with release of acetate or glycolate according to the N-acyl group. The tracer experiments followed Neu5Gc turnover in human cells. Whether the enzyme contributes appreciably to flux from Neu5Ac in these cells was not resolved. [Bergfeld et al., Figure 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC3436522/)
+
+Kroef et al. identified the catalytic zinc and a dimeric human active site. Their substrate panel tested GlcNAc-6-P against its C4 epimer and its 6-sulfated analogue. Re-expression of wild-type human protein lowered UDP-GlcNAc in knockout mouse embryonic stem cells. The D294A control failed to do so. These results distinguish the negative regulatory branch from the four forward reactions that synthesize UDP-GlcNAc. [Kroef et al., Figures 2 and 3](https://elifesciences.org/articles/69223)
+
+## Compartment and family evidence
+
+The Reactome ContentService record R-HSA-6803789 names its catalyst “N-acetylglucosamine-6-phosphate deacetylase activity of AMDHD2 [cytosol]”. The separate human sperm-nucleus study describes the purified nuclear fraction in its abstract. Confirming AMDHD2 in the peptide list requires gene-specific identification. [Reactome reaction](https://reactome.org/content/detail/R-HSA-6803789) · [Human sperm proteomics](https://pubmed.ncbi.nlm.nih.gov/21630459/)
+
+The reviewed InterPro member file and UniProt query returned one human member, Q9Y303, in SF14. The family includes bacterial sugar deacetylases and adenine deaminases. A family-wide metal-dependent hydrolase fold therefore does not determine which substrate is recognized. The local production GO-CAM index has no Q9Y303 entry. The existing hexosamine biosynthesis module describes the forward reactions and now includes the optional AMDHD2 branch.
+
+Manual literature searches covered AMDHD2, NagA, GFPT2, GlcNAc-6-P, Neu5Gc and human sperm proteomics. The automated research provider was unavailable.
+
+## Subfamily and residue comparison
+
+Column 290 of the PANTHER 19.0 alignment contains human Asp294, E. coli NagA Asp273, and E. coli adenine deaminase Asp284. Ninety-five of the 96 leaves have aspartate at this column. The exception is a tyrosine in SF14. The residue is shared across enzymes that act on different substrates, so its presence cannot identify the substrate. Positions were mapped by embedding the release alignment rows into their full sequences with the repository's PantherRelease, FamilyAlignment and column_of_position functions. The human D294A complementation result and the experimentally annotated NagA Asp273 provide independent functional anchors. [Human enzyme](https://elifesciences.org/articles/69223) · [E. coli NagA](https://www.uniprot.org/uniprotkb/P0AF18/entry)
+
+The SF14 member AgaAII from Shewanella sp. ANA-3 can deacetylate GalNAc-6-P and GlcNAc-6-P. This substrate range differs from that of human AMDHD2. The SF2 representative E. coli Ade hydrolyses adenine to hypoxanthine. [AgaAII specificity](https://pubmed.ncbi.nlm.nih.gov/22711537/) · [Adenine deaminase](https://pubmed.ncbi.nlm.nih.gov/11440125/)
+
+The structured output “CCA [cytosol]” of R-HSA-6803789 points to R-ALL-193473, whose reference entity is cholate (CHEBI:29747). The reaction summary and Bergfeld et al. identify glycolate (CHEBI:29805). The correction applies to this reaction’s output. [Reactome output](https://reactome.org/content/detail/R-ALL-193473) · [Glycolate](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29805) · [Bergfeld et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3436522/)
