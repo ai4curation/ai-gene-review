@@ -8,6 +8,8 @@ Key direct VAV1 evidence is the phosphotyrosine activation of Rac exchange activ
 
 The many `protein binding` IPI rows are true as interaction edges but uninformative as molecular-function annotations, because the GO term does not identify VAV1's SH2/SH3 recruitment specificity or the catalytic activity downstream of these interactions. They are removed under the project protein-binding policy, not because the individual IntAct or UniProt interaction reports are false.
 
-Reactome models VAV1 in many receptor contexts, including KIT, BCR, TCR/CD28, FCERI, FCGR3A and VEGF signalling. These are context-specific routes to the same core GEF output, so the generic GEF and small-GTPase signalling rows are core, while platelet, VEGF, Fc receptor, T cell and NK-cell process rows are kept as non-core signalling contexts.
+Reactome models VAV1 in many receptor contexts, including KIT, BCR, TCR/CD28, FCERI, FCGR3A and VEGF signalling. These are context-specific routes to the same core GEF output, so the generic GEF rows are core, while platelet, VEGF, Fc receptor, T cell and NK-cell process rows are kept as non-core signalling contexts.
+
+The `GO:0007264` and `GO:0051056` branch rows verify VAV1's Rho/Rac exchange biochemistry but do not by themselves identify a single concrete downstream actin, polarity or receptor-output process to substitute under the small-GTPase policy; keep the GEF activity and the already retained receptor and migration contexts instead of these family-level buckets.
 
 The azathioprine `R-HSA-9751201` event is a special case: its own summary says 6-thio-GTP incorporation into RAC1 is "presumably mediated by VAV proteins" [Reactome:R-HSA-9751201, "can block RAC1 activity by binding to it instead of GTP (presumably mediated by VAV proteins)"]. That is a drug-action model rather than a native VAV1 biological process, so the generic GEF row is retained as GEF evidence but the xenobiotic-response rows are marked as over-annotated.

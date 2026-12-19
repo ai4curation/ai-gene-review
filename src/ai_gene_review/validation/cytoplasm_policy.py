@@ -16,7 +16,8 @@ policy is ``projects/CYTOPLASM.md``. In short:
   evidence resolves a sub-location is ``MODIFY``. Otherwise it is ``KEEP_AS_NON_CORE``.
   A ``NEW`` cytoplasm row adds a claim that carries almost no information, and so does
   a ``MODIFY`` whose replacement is cytoplasm: a wrong specific location is corrected
-  laterally, to the location that is right, not up to cytoplasm.
+  laterally, to the location that is right, not up to cytoplasm, and a location the
+  row's own evidence does not establish is ``MARK_AS_OVER_ANNOTATED``.
 * **Prokaryotes.** With no organelles, cytoplasm is the main localisation contrast
   (with membrane, periplasm and the outside) and is informative. The normal rules
   apply, and like a root organelle term it is never ``TOO_GENERAL``.
@@ -28,7 +29,15 @@ only, judged from the ``OC`` lineage of the UniProt record beside the review:
 * an ``ACCEPT`` or ``NEW`` row on ``GO:0005737`` that is not ``NOT``-qualified;
 * a ``MODIFY`` row whose ``proposed_replacement_terms`` names ``GO:0005737``, which
   is as much an author-supplied cytoplasm assertion as a ``NEW`` row;
-* ``GO:0005737`` in ``core_functions[].locations``.
+* ``GO:0005737`` in ``core_functions[].locations``;
+* ``GO:0005737`` in ``functional_isoforms[].isoform_specific_terms``. An isoform-specific
+  location usually says that one form is outside an organelle the others are in
+  (MECR's cMECR is not mitochondrial), and cytoplasm, which contains the organelle,
+  cannot say that;
+* a ``TOO_GENERAL`` row on ``GO:0005737`` whose more specific locations are asserted
+  only with a weaker qualifier (an ``is_active_in`` row beside ``located_in``
+  cytosol), so nothing in the review entails it. The policy's first release gave
+  qualifier-blind advice that produced rows like this.
 
 Severity is WARNING. Thousands of merged rows predate the policy, and it applies to
 new and revisited reviews rather than condemning those. ``just validate`` runs per
@@ -38,11 +47,16 @@ The audit entry point (``python -m ai_gene_review.validation.cytoplasm_policy``,
 ``just cytoplasm-audit``) lists every row the policy would change across the corpus,
 including three categories the validator leaves alone because they need judgement:
 ``MODIFY`` on a propagated eukaryotic row, whose evidence stops at cytoplasm by
-construction; eukaryotic ``TOO_GENERAL`` rows that nothing in the review entails;
-and prokaryotic ``TOO_GENERAL`` rows, since cytoplasm is informative there.
+construction; eukaryotic ``TOO_GENERAL`` rows with nothing under cytoplasm asserted
+at all, which ``action_consistency`` already warns on; and prokaryotic
+``TOO_GENERAL`` rows, since cytoplasm is informative there.
 
-Entailment follows the convention of ``action_consistency``: a row on one isoform is
-not made ``TOO_GENERAL`` by a row on a different isoform.
+Entailment follows the conventions of ``action_consistency``. A row on one isoform is
+not made ``TOO_GENERAL`` by a row on a different isoform. A qualifier must be entailed
+as well as the term: ``is_active_in`` and ``part_of`` entail ``located_in``, but
+``located_in`` cytosol does not entail ``is_active_in`` cytoplasm. A core-function
+location counts as ``is_active_in``, since the schema defines it as where the gene
+product functions.
 """
 
 from __future__ import annotations
@@ -52,7 +66,9 @@ import sys
 from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Any, Callable, Dict, FrozenSet, Iterator, List, Optional
+from typing import Any, Callable, Dict, FrozenSet, Iterator, List, Optional, Tuple
+
+from ai_gene_review.validation.action_consistency import _qualifier_entails
 
 CYTOPLASM = "GO:0005737"
 CYTOPLASM_LABEL = "cytoplasm"
@@ -70,6 +86,14 @@ PROPAGATED_EVIDENCE = frozenset(
 
 #: Actions under which a row's term stays asserted as true.
 ASSERTING_ACTIONS = frozenset({"ACCEPT", "KEEP_AS_NON_CORE", "NEW", "TOO_GENERAL"})
+
+#: The qualifier a core-function location carries. The schema defines
+#: ``CoreFunction.locations`` as where the gene product functions, which is
+#: ``is_active_in`` (and so also ``located_in``).
+CORE_LOCATION_QUALIFIER = "is_active_in"
+
+#: An asserted location: ``(term id, qualifier or None)``.
+Assertion = Tuple[str, Optional[str]]
 
 #: Maps a term id to its strict is_a/part_of ancestors.
 Ancestors = Callable[[str], FrozenSet[str]]
@@ -163,27 +187,48 @@ def _comparable(isoform: Optional[str], annotation: Dict[str, Any]) -> bool:
     return not (isoform and other and isoform != other)
 
 
-def asserted_terms(
+def _isoform_term_ids(data: Dict[str, Any]) -> List[Tuple[int, int, str]]:
+    """``(isoform index, term index, id)`` for every ``isoform_specific_terms`` entry."""
+    isoforms = data.get("functional_isoforms")
+    if not isinstance(isoforms, list):
+        return []
+    found = []
+    for iso_index, isoform in enumerate(isoforms):
+        terms = (
+            isoform.get("isoform_specific_terms") if isinstance(isoform, dict) else None
+        )
+        if not isinstance(terms, list):
+            continue
+        for term_index, term in enumerate(terms):
+            if isinstance(term, dict) and isinstance(term.get("id"), str):
+                found.append((iso_index, term_index, str(term["id"])))
+    return found
+
+
+def asserted_locations(
     data: Dict[str, Any],
     skip_index: Optional[int] = None,
     isoform: Optional[str] = None,
-) -> set[str]:
-    """Term ids the review asserts as true, besides row *skip_index*.
+) -> List[Assertion]:
+    """``(term id, qualifier)`` pairs the review asserts as true, besides row *skip_index*.
 
-    Rows kept under an asserting action, the replacements a MODIFY proposes, and the
-    core-function locations. ``NOT`` rows assert nothing positive, and with *isoform*
-    set, rows on a different isoform are left out.
+    Rows kept under an asserting action, with their qualifier; the replacements a
+    MODIFY proposes, which keep the row's qualifier; and the core-function locations,
+    as :data:`CORE_LOCATION_QUALIFIER`. ``NOT`` rows assert nothing positive, and with
+    *isoform* set, rows on a different isoform are left out.
 
     >>> doc = {"existing_annotations": [
-    ...     {"term": {"id": "GO:0005737"}, "review": {"action": "ACCEPT"}},
+    ...     {"term": {"id": "GO:0005737"}, "qualifier": "located_in",
+    ...      "review": {"action": "ACCEPT"}},
     ...     {"term": {"id": "GO:0005634"}, "review": {"action": "REMOVE"}},
-    ...     {"term": {"id": "GO:0005739"}, "review": {"action": "MODIFY",
-    ...      "proposed_replacement_terms": [{"id": "GO:0005759"}]}}],
+    ...     {"term": {"id": "GO:0005739"}, "qualifier": "located_in",
+    ...      "review": {"action": "MODIFY",
+    ...                 "proposed_replacement_terms": [{"id": "GO:0005759"}]}}],
     ...  "core_functions": [{"locations": [{"id": "GO:0005829"}]}]}
-    >>> sorted(asserted_terms(doc, skip_index=0))
-    ['GO:0005759', 'GO:0005829']
+    >>> asserted_locations(doc, skip_index=0)
+    [('GO:0005759', 'located_in'), ('GO:0005829', 'is_active_in')]
     """
-    found: set[str] = set()
+    found: List[Assertion] = []
     for index, annotation in enumerate(_annotations(data)):
         if (
             index == skip_index
@@ -191,13 +236,63 @@ def asserted_terms(
             or not _comparable(isoform, annotation)
         ):
             continue
+        qualifier = annotation.get("qualifier")
         term_id = _term_id(annotation)
         if _action(annotation) in ASSERTING_ACTIONS and term_id:
-            found.add(term_id)
-        found.update(_replacement_ids(annotation))
+            found.append((term_id, qualifier))
+        found.extend((repl, qualifier) for repl in _replacement_ids(annotation))
     for core_function in _core_functions(data):
-        found.update(_location_ids(core_function))
+        found.extend(
+            (loc, CORE_LOCATION_QUALIFIER) for loc in _location_ids(core_function)
+        )
     return found
+
+
+def asserted_terms(
+    data: Dict[str, Any],
+    skip_index: Optional[int] = None,
+    isoform: Optional[str] = None,
+) -> set[str]:
+    """Term ids of :func:`asserted_locations`, whatever their qualifier."""
+    return {term for term, _ in asserted_locations(data, skip_index, isoform)}
+
+
+def split_entailing(
+    data: Dict[str, Any],
+    skip_index: Optional[int],
+    ancestors: Ancestors,
+    isoform: Optional[str] = None,
+    qualifier: Optional[str] = None,
+) -> Tuple[List[str], List[str]]:
+    """Asserted locations under cytoplasm, split by whether they entail the row.
+
+    Returns ``(entailing, weaker)``. A term entails a cytoplasm row with *qualifier*
+    when some assertion of it carries a qualifier that entails *qualifier*
+    (``action_consistency._qualifier_entails``); a term asserted under cytoplasm only
+    with weaker qualifiers is in ``weaker``. Cytoskeleton, microtubule, centrosome,
+    ribosome and nucleoid are in neither: GO does not place them under cytoplasm,
+    because they also occur in the nucleus or in organelles.
+
+    >>> parents = {"GO:0005829": frozenset({"GO:0005737"})}
+    >>> lookup = lambda t: parents.get(t, frozenset())
+    >>> doc = {"existing_annotations": [
+    ...     {"term": {"id": "GO:0005829"}, "qualifier": "located_in",
+    ...      "review": {"action": "ACCEPT"}}]}
+    >>> split_entailing(doc, None, lookup, qualifier="located_in")
+    (['GO:0005829'], [])
+    >>> split_entailing(doc, None, lookup, qualifier="is_active_in")
+    ([], ['GO:0005829'])
+    """
+    entailing: set[str] = set()
+    under: set[str] = set()
+    target = {"qualifier": qualifier}
+    for term, term_qualifier in asserted_locations(data, skip_index, isoform):
+        if term == CYTOPLASM or CYTOPLASM not in ancestors(term):
+            continue
+        under.add(term)
+        if _qualifier_entails({"qualifier": term_qualifier}, target):
+            entailing.add(term)
+    return sorted(entailing), sorted(under - entailing)
 
 
 def entailing_terms(
@@ -205,18 +300,10 @@ def entailing_terms(
     skip_index: Optional[int],
     ancestors: Ancestors,
     isoform: Optional[str] = None,
+    qualifier: Optional[str] = None,
 ) -> List[str]:
-    """Asserted terms that have cytoplasm as an is_a/part_of ancestor.
-
-    These are what make a cytoplasm row ``TOO_GENERAL``. Cytoskeleton, microtubule,
-    centrosome, ribosome and nucleoid are not among them: GO does not place them
-    under cytoplasm, because they also occur in the nucleus or in organelles.
-    """
-    return sorted(
-        t
-        for t in asserted_terms(data, skip_index, isoform)
-        if t != CYTOPLASM and CYTOPLASM in ancestors(t)
-    )
+    """Asserted terms that make a cytoplasm row ``TOO_GENERAL`` (see :func:`split_entailing`)."""
+    return split_entailing(data, skip_index, ancestors, isoform, qualifier)[0]
 
 
 @dataclass(frozen=True)
@@ -230,11 +317,20 @@ class CytoplasmFinding:
     reference: str
     entailing: tuple[str, ...]
     term_id: str = CYTOPLASM
+    qualifier: str = ""
+    weaker: tuple[str, ...] = ()
 
 
 #: Categories that ``just validate`` reports; the rest are audit-only.
 WARNED_CATEGORIES = frozenset(
-    {"EUK_ACCEPT", "EUK_NEW", "EUK_MODIFY_TO_CYTOPLASM", "EUK_CORE_LOCATION"}
+    {
+        "EUK_ACCEPT",
+        "EUK_NEW",
+        "EUK_MODIFY_TO_CYTOPLASM",
+        "EUK_CORE_LOCATION",
+        "EUK_ISOFORM_TERM",
+        "EUK_TOO_GENERAL_WEAKER",
+    }
 )
 
 
@@ -250,11 +346,14 @@ def find_cytoplasm_findings(
     * ``EUK_ACCEPT``, ``EUK_NEW``: an ACCEPT or NEW cytoplasm row (warned);
     * ``EUK_MODIFY_TO_CYTOPLASM``: a MODIFY whose replacement is cytoplasm (warned);
     * ``EUK_CORE_LOCATION``: cytoplasm in ``core_functions.locations`` (warned);
+    * ``EUK_ISOFORM_TERM``: cytoplasm in ``isoform_specific_terms`` (warned);
     * ``EUK_MODIFY_PROPAGATED``: MODIFY on a propagated row, whose evidence stops at
       cytoplasm (use TOO_GENERAL, or KEEP_AS_NON_CORE plus a NEW row for the
       specific location on its own evidence);
-    * ``EUK_TOO_GENERAL_UNENTAILED``: TOO_GENERAL, but nothing the review asserts
-      entails cytoplasm (needs *ancestors*).
+    * ``EUK_TOO_GENERAL_WEAKER``: TOO_GENERAL, but the locations under cytoplasm are
+      asserted only with a weaker qualifier (warned; needs *ancestors*);
+    * ``EUK_TOO_GENERAL_UNENTAILED``: TOO_GENERAL with nothing under cytoplasm
+      asserted at all (needs *ancestors*).
 
     Prokaryotes: ``PROK_TOO_GENERAL``, since cytoplasm is informative there.
 
@@ -277,12 +376,15 @@ def find_cytoplasm_findings(
         evidence = str(annotation.get("evidence_type") or "")
         reference = str(annotation.get("original_reference_id") or "")
         path = f"existing_annotations[{index}]"
+        qualifier = str(annotation.get("qualifier") or "")
         category: Optional[str] = None
         entailing: tuple[str, ...] = ()
+        weaker: tuple[str, ...] = ()
         if ancestors is not None and (eukaryote or action == "TOO_GENERAL"):
-            entailing = tuple(
-                entailing_terms(data, index, ancestors, annotation.get("isoform"))
+            found, below = split_entailing(
+                data, index, ancestors, annotation.get("isoform"), qualifier or None
             )
+            entailing, weaker = tuple(found), tuple(below)
         if prokaryote:
             if action == "TOO_GENERAL":
                 category = "PROK_TOO_GENERAL"
@@ -293,7 +395,9 @@ def find_cytoplasm_findings(
         elif action == "MODIFY" and evidence in PROPAGATED_EVIDENCE:
             category = "EUK_MODIFY_PROPAGATED"
         elif action == "TOO_GENERAL" and ancestors is not None and not entailing:
-            category = "EUK_TOO_GENERAL_UNENTAILED"
+            category = (
+                "EUK_TOO_GENERAL_WEAKER" if weaker else "EUK_TOO_GENERAL_UNENTAILED"
+            )
         if category:
             yield CytoplasmFinding(
                 category,
@@ -302,6 +406,8 @@ def find_cytoplasm_findings(
                 evidence,
                 reference,
                 entailing,
+                qualifier=qualifier,
+                weaker=weaker,
             )
     if not eukaryote:
         return
@@ -309,17 +415,41 @@ def find_cytoplasm_findings(
         if annotation.get("negated"):
             continue
         for repl_index, repl_id in enumerate(_replacement_ids(annotation)):
-            if repl_id == CYTOPLASM:
-                yield CytoplasmFinding(
-                    "EUK_MODIFY_TO_CYTOPLASM",
-                    f"existing_annotations[{index}].review"
-                    f".proposed_replacement_terms[{repl_index}]",
-                    "MODIFY",
-                    str(annotation.get("evidence_type") or ""),
-                    str(annotation.get("original_reference_id") or ""),
-                    (),
-                    _term_id(annotation) or "",
+            if repl_id != CYTOPLASM:
+                continue
+            qualifier = str(annotation.get("qualifier") or "")
+            entailing = ()
+            if ancestors is not None:
+                entailing = tuple(
+                    entailing_terms(
+                        data,
+                        index,
+                        ancestors,
+                        annotation.get("isoform"),
+                        qualifier or None,
+                    )
                 )
+            yield CytoplasmFinding(
+                "EUK_MODIFY_TO_CYTOPLASM",
+                f"existing_annotations[{index}].review"
+                f".proposed_replacement_terms[{repl_index}]",
+                "MODIFY",
+                str(annotation.get("evidence_type") or ""),
+                str(annotation.get("original_reference_id") or ""),
+                entailing,
+                _term_id(annotation) or "",
+                qualifier,
+            )
+    for iso_index, term_index, term_id in _isoform_term_ids(data):
+        if term_id == CYTOPLASM:
+            yield CytoplasmFinding(
+                "EUK_ISOFORM_TERM",
+                f"functional_isoforms[{iso_index}].isoform_specific_terms[{term_index}]",
+                "ISOFORM_SPECIFIC",
+                "",
+                "",
+                (),
+            )
     for index, core_function in enumerate(_core_functions(data)):
         for loc_index, term_id in enumerate(_location_ids(core_function)):
             if term_id == CYTOPLASM:
@@ -334,7 +464,7 @@ def find_cytoplasm_findings(
 
 
 def mentions_cytoplasm(data: Dict[str, Any]) -> bool:
-    """Whether any row, MODIFY replacement or core-function location uses cytoplasm.
+    """Whether any row, replacement, core location or isoform term uses cytoplasm.
 
     Lets the validator skip reading the UniProt record for most reviews.
 
@@ -351,6 +481,7 @@ def mentions_cytoplasm(data: Dict[str, Any]) -> bool:
         any(_term_id(a) == CYTOPLASM for a in _annotations(data))
         or any(CYTOPLASM in _replacement_ids(a) for a in _annotations(data))
         or any(CYTOPLASM in _location_ids(c) for c in _core_functions(data))
+        or any(term_id == CYTOPLASM for _, _, term_id in _isoform_term_ids(data))
     )
 
 
@@ -366,9 +497,16 @@ def _row_advice(finding: CytoplasmFinding, ontology_checked: bool) -> str:
         if ontology_checked
         else "Otherwise"
     )
+    weaker = ""
+    if finding.weaker:
+        weaker = (
+            f"The review asserts {', '.join(finding.weaker)}, but not with a qualifier "
+            f"that entails this row's {finding.qualifier}, so that does not make it "
+            "TOO_GENERAL. "
+        )
     return (
-        "Use MODIFY if this row's own evidence resolves where in the cytoplasm the "
-        "protein is (cytosol for diffuse staining or a high-speed supernatant; the "
+        f"{weaker}Use MODIFY if this row's own evidence resolves where in the cytoplasm "
+        "the protein is (cytosol for diffuse staining or a high-speed supernatant; the "
         f"organelle or granule a marker identifies). {tail} use KEEP_AS_NON_CORE, and "
         "add a NEW row for a specific location only on evidence of its own."
     )
@@ -393,14 +531,39 @@ def _message(finding: CytoplasmFinding, ontology_checked: bool) -> tuple[str, st
             "an organelle, a granule), or drop the row. See projects/CYTOPLASM.md.",
         )
     if finding.category == "EUK_MODIFY_TO_CYTOPLASM":
+        already = ""
+        if finding.entailing:
+            already = (
+                f"The review already asserts {', '.join(finding.entailing)}, so the "
+                "cytoplasm replacement adds nothing. "
+            )
         return (
             f"MODIFY replaces {finding.term_id} with GO:0005737 cytoplasm on a "
             "eukaryotic protein: the replacement asserts cytoplasm just as a NEW row "
             "would, and the term includes every organelle",
-            "If the specific location is wrong, correct it laterally to the location "
-            "that is right (a membrane, the organelle, cytosol), not up to cytoplasm. If "
-            "it is right but peripheral, keep the original term as KEEP_AS_NON_CORE. See "
-            "projects/CYTOPLASM.md.",
+            f"{already}If the specific location is wrong, correct it laterally to the "
+            "location that is right (a membrane, the organelle, cytosol), not up to "
+            "cytoplasm. If it is right but peripheral, keep the original term as "
+            "KEEP_AS_NON_CORE. If this row's own evidence does not establish it, use "
+            "MARK_AS_OVER_ANNOTATED. See projects/CYTOPLASM.md.",
+        )
+    if finding.category == "EUK_ISOFORM_TERM":
+        return (
+            "functional_isoforms names GO:0005737 cytoplasm as an isoform-specific term "
+            "on a eukaryotic protein: cytoplasm contains every organelle, so it cannot "
+            "say that this form is outside one",
+            "Name the compartment the evidence supports for this form (GO:0005829 "
+            "cytosol for diffuse staining or a high-speed supernatant), or omit the "
+            "term. See projects/CYTOPLASM.md.",
+        )
+    if finding.category == "EUK_TOO_GENERAL_WEAKER":
+        return (
+            f"GO:0005737 cytoplasm ({finding.qualifier}) is TOO_GENERAL, but the review "
+            f"asserts {', '.join(finding.weaker)} only with a qualifier that does not "
+            f"entail {finding.qualifier}, so nothing makes this row redundant",
+            "Use KEEP_AS_NON_CORE, or MODIFY to the specific location with this row's "
+            "qualifier if the row's own evidence supports it (a propagated row's does "
+            "not). See projects/CYTOPLASM.md.",
         )
     return (
         "GO:0005737 cytoplasm is ACCEPTed (core) on a eukaryotic protein: cytoplasm "
@@ -452,7 +615,9 @@ AUDIT_HEADER = [
     "action",
     "evidence_type",
     "original_reference_id",
+    "qualifier",
     "entailing_terms",
+    "weaker_qualifier_terms",
 ]
 
 
@@ -489,7 +654,9 @@ def audit(
                     f.action,
                     f.evidence_type,
                     f.reference,
+                    f.qualifier,
                     ",".join(f.entailing),
+                    ",".join(f.weaker),
                 ]
             )
     return rows, by_action, by_category
