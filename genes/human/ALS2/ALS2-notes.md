@@ -95,3 +95,16 @@ measured GDP release on Rab5A, Rab5B and Rab5C; Figure 3 measured GDP release an
 loading on Rab5A. The experimental GO:0005096 row therefore maps to exchange (GO:0005085).
 The Rab5A/endosome-size extension above is specific to the substrate and phenotype assayed in
 the Kunita study. [Otomo et al., Figures 2–3](https://mcm.h-its.org/mcm/projects/rab/literature/ALS2.pdf)
+
+## 2026-12-19 ALS2 review decisions after checking the assay readouts
+
+The neurite-length result is represented once, on GO:0048812. The CHO Rac1-GTP
+experiment leaves hydrolysis unmeasured, so GO:0043547 is over-annotated. The PAK1
+response remains on GO:0045860. All five broad GEF rows are accepted on the strength
+of the Rab5 exchange assays. Direct exchange on Rac1 remains an open question.
+The two cytosol IDAs and the Reactome TAS describe the recruitment pool and are
+non-core. The core exchange location is the early endosome.
+
+The review now accounts for all 50 GOA rows, including both source copies of the
+early-endosome and cytosol IDAs. The actions are 24 ACCEPT, 13 KEEP_AS_NON_CORE,
+5 MODIFY, 3 MARK_AS_OVER_ANNOTATED, 3 UNDECIDED and 2 TOO_GENERAL.
