@@ -2793,6 +2793,10 @@ compare-imodulondb organism gene *args="":
 fetch-imodulondb organism:
     uv run python -m ai_gene_review.imodulondb {{organism}} --fetch
 
+# Check curated iModulon assay records against their LinkML schema (the importer also checks module IDs/names)
+validate-imodulon-assays:
+    for f in src/ai_gene_review/data/imodulon_assays/*.yaml; do uv run linkml-validate -s src/ai_gene_review/schema/imodulon_assay.yaml -C ModuleAssayCollection "$f" || exit 1; done
+
 # List available organisms in iModulonDB
 list-imodulondb-organisms:
     @echo "Available iModulonDB organisms:"

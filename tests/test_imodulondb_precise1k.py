@@ -135,6 +135,7 @@ def test_regulator_synonym_assigns_ntrc_module(setup, query):
     result = client_for(setup).summarize('ECOLI', query, repo_root=REPO)
     assert result['identity']['accession'] == 'P0AFB8'
     assert [m['name'] for m in result['assigned_modules']] == ['NtrC-3']
+    assert result['assigned_modules'][0]['matched_regulator_tokens'] == ['NtrC']
 
 
 def test_unreviewed_gene_keeps_source_locus_as_identity(setup):
@@ -157,7 +158,12 @@ def test_assay_records_attach_to_their_module(setup):
 @pytest.mark.parametrize('collection,message', [
     ({'dataset': 'p_putida/precise321', 'records': []}, 'not'),
     ({'dataset': 'e_coli/precise1k', 'records': [assay_record(module_name='NtrC-3')]}, 'unknown module'),
-    ({'dataset': 'e_coli/precise1k', 'records': [assay_record(assay_unit='OPERON')]}, 'Unknown assay unit'),
+    ({'dataset': 'e_coli/precise1k', 'records': [assay_record(assay_unit='OPERON')]}, 'not a AssayUnitEnum value'),
+    ({'dataset': 'e_coli/precise1k', 'records': [assay_record(host=None)]}, 'missing required host'),
+    ({'dataset': 'e_coli/precise1k', 'records': [assay_record(supporting_text='')]}, 'missing required supporting_text'),
+    ({'dataset': 'e_coli/precise1k', 'records': [assay_record(module_id=88)]}, 'expected a string'),
+    ({'dataset': 'e_coli/precise1k', 'records': [assay_record(reference_id='38490991')]}, 'does not match'),
+    ({'dataset': 'e_coli/precise1k', 'records': [assay_record(notes='x')]}, 'unknown slot'),
     ({'dataset': 'e_coli/precise1k', 'records': [assay_record(assay_unit='INDIVIDUAL_GENE', tested_loci=[])]}, 'needs tested_loci'),
     ({'dataset': 'e_coli/precise1k', 'records': [assay_record(tested_loci=['yrhB'])]}, 'source locus tags'),
 ])
@@ -200,6 +206,18 @@ def test_cli_writes_report_offline(setup, tmp_path):
     assert 'expression_association_only' in report and 'NCBITaxon:83333' in report
     data = json.loads((out / 'genes/ECOLI/yrhB/yrhB-imodulondb-comparison.json').read_text())
     assert data['identity']['accession'] == 'P46857'
+
+
+def test_cli_reports_invalid_assay_file_without_traceback(setup, tmp_path):
+    config, cache, assays = setup
+    assays.write_text(yaml.safe_dump({'dataset': 'e_coli/precise1k', 'records': [assay_record(host=None)]}))
+    completed = subprocess.run(
+        [sys.executable, '-m', 'ai_gene_review.imodulondb', 'ECOLI', 'yrhB', '--offline', '--config', str(config),
+         '--cache-dir', str(cache), '--repo-root', str(REPO), '--output-dir', str(tmp_path / 'out')],
+        capture_output=True, text=True)
+    assert completed.returncode == 2
+    assert 'iModulon import failed: Invalid assay records' in completed.stderr
+    assert 'Traceback' not in completed.stderr
 
 
 def test_cli_offline_without_cache_fails_cleanly(tmp_path):

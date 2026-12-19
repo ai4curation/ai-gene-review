@@ -30,13 +30,14 @@ can be a UniProt accession (`P46857`), a b-number (`b3446`) or a gene name or sy
   b-number, using the gene name from the source table.
 - **Regulator assignments.** Modules whose regulator expression names the gene's product,
   matched on gene names and UniProt synonyms (so `glnG` and `ntrC` both find the NtrC
-  modules). The full member list, threshold and the authors' reference-regulon statistics
+  modules). The report shows which regulator name matched. The full member list, threshold and the authors' reference-regulon statistics
   are shown for each.
 - **Memberships.** Each module the gene belongs to, with its weight and the module's
   published threshold, kept separate from the regulator assignments.
 - **Activities** (with `--top-activities N`). For each module the gene belongs to, the N
-  samples with the highest and the N with the lowest activity, joined to the sample table:
-  study, condition, strain, carbon and nitrogen source, supplement.
+  samples with the highest and the N with the lowest activity, joined to the sample table
+  columns listed under `sample_fields` in the configuration (study, condition, strain,
+  carbon and nitrogen source, supplement and others).
 - **Evidence basis.** For every module, `assay_recorded` if a curated assay record exists
   (below), otherwise `expression_association_only`.
 
@@ -87,9 +88,10 @@ Choose `assay_unit` by what the experiment can distinguish:
 | `PROMOTER` | reporter fusion, ChIP, in vitro binding to one regulatory region | regulation of that transcription unit |
 | `INDIVIDUAL_GENE` | a single deletion, a purified enzyme | a role for that gene |
 
-The importer rejects a record whose module ID and name do not match the dataset, whose unit
-is unknown, or whose loci are not b-numbers. `just validate-quotes` checks each
-`supporting_text` against the cited paper.
+Quote `module_id` (`'88'`, not `88`). `just validate-imodulon-assays` checks the file
+against the schema. On every run the importer also applies the schema, and rejects a record
+whose module ID and name do not match the dataset or whose loci are not b-numbers.
+`just validate-quotes` checks each `supporting_text` against the cited paper.
 
 ## Source and reproducibility
 

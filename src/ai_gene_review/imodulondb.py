@@ -23,14 +23,12 @@ from urllib.parse import unquote
 import openpyxl  # type: ignore[import-untyped]  # Upstream package has no bundled stubs.
 import requests
 import yaml
+from linkml_runtime.utils.schemaview import SchemaView
 
 ROOT = Path(__file__).resolve().parents[2]
 CONFIG = ROOT / 'src/ai_gene_review/data/imodulondb_organisms.yaml'
 DEFAULT_LOCUS_PATTERN = r'PP_?\d{4,5}'
-# Sample-table columns carried into activity reports (all must be present).
-SAMPLE_FIELDS = ['sample', 'study', 'project', 'condition', 'Strain', 'Base Media',
-                 'Carbon Source (g/L)', 'Nitrogen Source (g/L)', 'Electron Acceptor', 'Supplement']
-ASSAY_UNITS = {'GENE_SET', 'PROMOTER', 'INDIVIDUAL_GENE'}
+ASSAY_SCHEMA = ROOT / 'src/ai_gene_review/schema/imodulon_assay.yaml'
 
 
 class ImportErrorDetail(ValueError):
@@ -127,21 +125,30 @@ def parse_uniprot_gene_names(text: str) -> list[str]:
     return names
 
 
-def review_uniprot_identities(root: Path, org: dict) -> list[dict]:
+def load_reviews(root: Path, org: dict) -> list[tuple[Path, dict, str, str | None]]:
+    """(path, review, accession, taxon) for every gene review of the dataset's organism."""
+    result = []
+    for path in sorted((root / 'genes' / org['canonical_organism']).glob('*/*-ai-review.yaml')):
+        review = yaml.load(path.read_text(), Loader=yaml.CSafeLoader)
+        result.append((path, review, str(review.get('id', '')).removeprefix('UniProtKB:'),
+                       (review.get('taxon') or {}).get('id')))
+    return result
+
+
+def review_uniprot_identities(root: Path, org: dict, reviews: list[tuple[Path, dict, str, str | None]]) -> list[dict]:
     """Accession identities from the UniProt files beside taxon-matched gene reviews.
 
     Each row has the keys of a UniProt metadata TSV (`Entry`, `Gene Names`,
     `Protein names`) and the path of the flat file it came from.
     """
     rows = []
-    for path in sorted((root / 'genes' / org['canonical_organism']).glob('*/*-ai-review.yaml')):
+    for path, _, accession, taxon in reviews:
         uniprot = path.with_name(path.name.replace('-ai-review.yaml', '-uniprot.txt'))
-        review = yaml.load(path.read_text(), Loader=yaml.CSafeLoader)
-        if not uniprot.exists() or (review.get('taxon') or {}).get('id') not in review_taxa(org):
+        if not uniprot.exists() or taxon not in review_taxa(org):
             continue
         text = uniprot.read_text()
         match = re.search(r'^DE   RecName: Full=([^;{]+)', text, re.M)
-        rows.append({'Entry': str(review.get('id', '')).removeprefix('UniProtKB:'),
+        rows.append({'Entry': accession,
                      'Gene Names': ' '.join(parse_uniprot_gene_names(text)),
                      'Protein names': match[1].strip() if match else None,
                      'path': uniprot.relative_to(root).as_posix()})
@@ -291,6 +298,41 @@ def parse_supplement(data: bytes) -> tuple[dict, list[dict], list[dict]]:
         workbook.close()
 
 
+def schema_errors(value, schema: SchemaView, class_name: str, where: str = '') -> list[str]:
+    """Check a YAML object against a LinkML class: required, unknown and string-typed
+    slots, enum values, patterns and nested classes. Uses only linkml-runtime.
+
+    >>> schema = SchemaView(str(ASSAY_SCHEMA))
+    >>> schema_errors({'dataset': 'e_coli/precise1k', 'records': [{'module_id': 88}]}, schema, 'ModuleAssayCollection')[:2]
+    ['records[0].module_id: expected a string, got 88', 'records[0]: missing required module_name']
+    """
+    if not isinstance(value, dict):
+        return [f'{where or class_name}: expected a mapping']
+    slots = {s.name: s for s in schema.class_induced_slots(class_name)}
+    errors = [f'{where}{key}: unknown slot' for key in value if key not in slots]
+    for name, slot in slots.items():
+        path = f'{where}{name}'
+        if value.get(name) in (None, '', []):
+            if slot.required:
+                errors.append(f'{where.rstrip(".") or class_name}: missing required {name}')
+            continue
+        items = value[name] if slot.multivalued else [value[name]]
+        if slot.multivalued and not isinstance(items, list):
+            errors.append(f'{path}: expected a list')
+            continue
+        for index, item in enumerate(items):
+            label = f'{path}[{index}]' if slot.multivalued else path
+            if slot.range in schema.all_classes():
+                errors += schema_errors(item, schema, slot.range, f'{label}.')
+            elif not isinstance(item, str):
+                errors.append(f'{label}: expected a string, got {item!r}')
+            elif slot.range in schema.all_enums() and item not in schema.get_enum(slot.range).permissible_values:
+                errors.append(f'{label}: {item!r} is not a {slot.range} value')
+            elif slot.pattern and not re.search(slot.pattern, item):
+                errors.append(f'{label}: {item!r} does not match {slot.pattern}')
+    return errors
+
+
 def check_assay_records(collection: dict, org: dict, modules: dict[str, dict]) -> dict[str, list[dict]]:
     """Check curated assay records against the dataset and group them by module ID.
 
@@ -303,22 +345,23 @@ def check_assay_records(collection: dict, org: dict, modules: dict[str, dict]) -
     >>> [r['assay_unit'] for r in grouped['88']]
     ['PROMOTER']
     """
+    errors = schema_errors(collection, SchemaView(str(ASSAY_SCHEMA)), 'ModuleAssayCollection')
+    if errors:
+        raise ImportErrorDetail('Invalid assay records: ' + '; '.join(errors))
     expected = f'{org["imodulondb_code"]}/{org["dataset"]}'
     if collection.get('dataset') != expected:
         raise ImportErrorDetail(f'Assay records are for {collection.get("dataset")!r}, not {expected!r}')
     grouped: dict[str, list[dict]] = {}
     for record in collection.get('records') or []:
-        module = modules.get(str(record['module_id']))
+        module = modules.get(record['module_id'])
         if module is None or module['name'] != record['module_name']:
             raise ImportErrorDetail(f'Assay record names an unknown module: {record["module_id"]} {record["module_name"]}')
-        if record['assay_unit'] not in ASSAY_UNITS:
-            raise ImportErrorDetail(f'Unknown assay unit: {record["assay_unit"]}')
         loci = record.get('tested_loci') or []
         if record['assay_unit'] != 'GENE_SET' and not loci:
             raise ImportErrorDetail(f'{record["assay_unit"]} assay on module {record["module_id"]} needs tested_loci')
         if any(not re.fullmatch(locus_pattern(org), locus) for locus in loci):
             raise ImportErrorDetail(f'Tested loci must be source locus tags: {loci}')
-        grouped.setdefault(str(record['module_id']), []).append(record)
+        grouped.setdefault(record['module_id'], []).append(record)
     return grouped
 
 
@@ -333,35 +376,43 @@ def attach_assay_records(org: dict, modules: dict[str, dict]) -> None:
         module['evidence_basis'] = 'assay_recorded' if module['assay_records'] else 'expression_association_only'
 
 
-def parse_activities(matrix: bytes, samples: bytes, module_ids: set[str]) -> dict[str, list[dict]]:
-    """Join the activity matrix (modules x samples) to sample metadata.
+def parse_activities(matrix: bytes, samples: bytes, module_ids: set[str], sample_fields: list[str]) -> dict:
+    """Check the activity matrix (modules x samples) against the module and sample tables.
 
-    Returns, per module ID, every sample's activity with its metadata.
+    Returns `{'samples': {sample_id: metadata}, 'activities': {module_id: {sample_id: value}}}`;
+    only the configured `sample_fields` are kept.
 
-    >>> header = ',' + ','.join(SAMPLE_FIELDS)
-    >>> row = 'p1,' + ','.join('glutamine(2)' if f.startswith('Nitrogen') else '' for f in SAMPLE_FIELDS)
-    >>> joined = parse_activities(b',p1\\n7,2.5\\n', f'{header}\\n{row}\\n'.encode(), {'7'})
-    >>> joined['7'][0]['activity'], joined['7'][0]['Nitrogen Source (g/L)']
-    (2.5, 'glutamine(2)')
+    >>> fields = ['condition', 'Strain']
+    >>> table = parse_activities(b',p1,p2\\n7,2.5,-1\\n', b',condition,Strain\\np1,wt_gln,MG1655\\np2,wt_glc,MG1655\\n',
+    ...                          {'7'}, fields)
+    >>> [(s['sample_id'], s['activity'], s['condition']) for s in ranked_activities(table, '7')]
+    [('p1', 2.5, 'wt_gln'), ('p2', -1.0, 'wt_glc')]
     """
-    sample_rows = unique_rows(csv_rows(samples, {'', *SAMPLE_FIELDS}), '')
+    sample_rows = unique_rows(csv_rows(samples, {'', *sample_fields}), '')
     reader = csv.DictReader(io.StringIO(matrix.decode('utf-8-sig')))
     headers = reader.fieldnames or []
     if not headers or len(set(headers)) != len(headers):
         raise ImportErrorDetail('Activity matrix has empty or duplicate sample columns')
     if not set(headers[1:]) <= set(sample_rows):
         raise ImportErrorDetail(f'Activity samples missing from sample table: {sorted(set(headers[1:]) - set(sample_rows))[:5]}')
-    result: dict[str, list[dict]] = {}
+    activities: dict[str, dict[str, float | None]] = {}
     for row in reader:
         key = row[headers[0]]
-        if key in result or None in row:
+        if key in activities or None in row:
             raise ImportErrorDetail(f'Duplicate or malformed activity row: {key}')
-        result[key] = [{'sample_id': sample, 'activity': optional_number(row[sample]),
-                        **{field: sample_rows[sample][field] or None for field in SAMPLE_FIELDS}}
-                       for sample in headers[1:]]
-    if set(result) != module_ids:
+        activities[key] = {sample: optional_number(row[sample]) for sample in headers[1:]}
+    if set(activities) != module_ids:
         raise ImportErrorDetail('Activity matrix rows do not exactly match source module IDs')
-    return result
+    return {'samples': {sample: {field: sample_rows[sample][field] or None for field in sample_fields}
+                        for sample in headers[1:]},
+            'activities': activities}
+
+
+def ranked_activities(table: dict, module_id: str) -> list[dict]:
+    """One module's measured activities joined to sample metadata, highest first."""
+    measured = [(sample, value) for sample, value in table['activities'][module_id].items() if value is not None]
+    return [{'sample_id': sample, 'activity': value, **table['samples'][sample]}
+            for sample, value in sorted(measured, key=lambda item: item[1], reverse=True)]
 
 
 def default_cache_dir() -> Path:
@@ -465,8 +516,8 @@ class IModulonDBClient:
         }))
         return data
 
-    def module_activities(self, organism_code: str) -> dict[str, list[dict]]:
-        """Per-module activities joined to sample metadata, fetched on demand."""
+    def activity_table(self, organism_code: str) -> dict:
+        """Checked activity matrix and sample metadata, fetched on demand (see `parse_activities`)."""
         data = self.load_dataset(organism_code)
         org = data['organism']
         if not org.get('activity_matrix'):
@@ -476,7 +527,7 @@ class IModulonDBClient:
             requested: list[str] = []
             self.loaded[key] = parse_activities(self.source_file(org, org['activity_matrix'], requested),
                                                 self.source_file(org, org['sample_table'], requested),
-                                                {m['module_id'] for m in data['modules']})
+                                                {m['module_id'] for m in data['modules']}, org['sample_fields'])
             data['source_manifest'].update({url: self.cache.records[url] for url in requested})
         return self.loaded[key]
 
@@ -489,8 +540,9 @@ class IModulonDBClient:
         memberships = []
         if identity['status'] == 'resolved':
             for module in data['modules']:
-                if {normalize(n) for n in module['regulator_tokens']} & source_names:
-                    assigned.append(module)
+                matched = sorted(n for n in module['regulator_tokens'] if normalize(n) in source_names)
+                if matched:
+                    assigned.append({**module, 'matched_regulator_tokens': matched})
                 for member in module['members']:
                     if normalize(member['locus']) in identity['normalized_loci']:
                         memberships.append({'module_id': module['module_id'], 'module_name': module['name'],
@@ -499,10 +551,9 @@ class IModulonDBClient:
                                             'evidence_basis': module['evidence_basis'],
                                             'assay_records': module['assay_records']})
         if top_activities > 0 and memberships:
-            activities = self.module_activities(organism_code)
+            table = self.activity_table(organism_code)
             for membership in memberships:
-                ranked = sorted((a for a in activities[membership['module_id']] if a['activity'] is not None),
-                                key=lambda a: a['activity'], reverse=True)
+                ranked = ranked_activities(table, membership['module_id'])
                 membership['highest_activity_samples'] = ranked[:top_activities]
                 membership['lowest_activity_samples'] = ranked[::-1][:top_activities]
         return {'query': query, 'identity': identity, 'review_context': reviews,
@@ -540,7 +591,7 @@ def resolve_identity(dataset: dict, query: str, root: Path) -> tuple[dict, list[
     proteins: dict[str, dict] = {}
     loci: dict[str, set[str]] = {}
     aliases: dict[str, set[str]] = {}
-    review_data = []
+    review_data = load_reviews(root, org)
     hashes = {}
     def add(index, key, accession):
         if key:
@@ -562,7 +613,7 @@ def resolve_identity(dataset: dict, query: str, root: Path) -> tuple[dict, list[
                         add(loci, name, accession)
     else:
         if org.get('identity_source') == 'review_uniprot_files':
-            for row in review_uniprot_identities(root, org):
+            for row in review_uniprot_identities(root, org, review_data):
                 accession = row['Entry']
                 if accession in proteins:
                     continue  # Two review folders for one accession share an identity.
@@ -581,11 +632,7 @@ def resolve_identity(dataset: dict, query: str, root: Path) -> tuple[dict, list[
                     proteins.setdefault(locus, {'Entry': locus, 'Gene Names': locus, 'Protein names': member['gene_product']})
                     add(loci, locus, locus)
                 add(aliases, member['gene_name'], key)
-    for path in sorted((root / 'genes' / org['canonical_organism']).glob('*/*-ai-review.yaml')):
-        review = yaml.load(path.read_text(), Loader=yaml.CSafeLoader)
-        accession = str(review.get('id', '')).removeprefix('UniProtKB:')
-        taxon = (review.get('taxon') or {}).get('id')
-        review_data.append((path, review, accession, taxon))
+    for path, review, accession, taxon in review_data:
         if accession in proteins and taxon in taxa:
             add(aliases, review.get('gene_symbol'), accession)
     # Authoritative source regulator-to-locus mapping, retaining multiple loci.
@@ -671,7 +718,8 @@ def write_report(result: dict, path: Path) -> None:
         lines += ['No module assignment resolved. This is not negative evidence of TF function.', '']
     for module in result['assigned_modules']:
         lines += [f'### {module["name"]} (source ID {module["module_id"]})', '',
-                  f'Regulator expression: {module["regulator_expression"]}. '
+                  f'Regulator expression: {module["regulator_expression"]} '
+                  f'(matched on {", ".join(module["matched_regulator_tokens"])}). '
                   f'Published members: **{len(module["members"])}**. Threshold: {module["threshold"]}. '
                   f'Membership check: {module["threshold_check"]}. '
                   f'Evidence basis: {module["evidence_basis"]}.', '',
@@ -742,7 +790,7 @@ def main() -> None:
         if args.fetch:
             data = client.load_dataset(args.organism)
             if data['organism'].get('activity_matrix'):
-                client.module_activities(args.organism)
+                client.activity_table(args.organism)
             print(f'Cached and checked {len(data["source_manifest"])} source files for '
                   f'{data["organism"]["dataset"]} in {client.cache.directory}')
         if args.export_dataset:
