@@ -8,7 +8,7 @@
 
 - WWTR1/TAZ is the YAP1 paralog in the Hippo output tier. Lei et al. connected TAZ to the MST/LATS Hippo kinase cascade by showing that LATS2 directly phosphorylates TAZ, that LATS/MST phosphorylation promotes TAZ binding to 14-3-3 epsilon, and that this shifts TAZ from the nucleus to the cytoplasm to inhibit its transcriptional coactivator output [PMID:18227151].
 - Nuclear TAZ coactivates sequence-specific transcription factors rather than binding DNA itself. Focused papers show direct activation with PAX8/NKX2-1 [PMID:19010321], TEAD1-4 as the major Hippo transcription-factor partners for proliferation and EMT programs [PMID:19324877], and SMAD2/3-SMAD4 coupling in TGF-beta-stimulated human embryonic stem cells [PMID:18568018].
-- The WW domain mediates PPxY/proline-rich-region binding to regulatory partners. Focused examples include WBP2, for which the PPXY-containing C terminus binds the TAZ WW domain [PMID:20972459], AMOT family proteins that sequester YAP/TAZ [PMID:21205866, PMID:23911299], and DVL2 [PMID:20412773]. For PRRG4, mutagenesis mapped the principal TAZ contact to LPSY [PMID:23873930].
+- The WW domain mediates PPxY/proline-rich-region binding to regulatory partners. Focused examples include WBP2, for which the PPXY-containing C terminus binds the TAZ WW domain [PMID:20972459], AMOT family proteins that sequester YAP/TAZ [PMID:21205866, PMID:23911299], and DVL2 [PMID:20412773]. In the proline-rich PRRG4 cytosolic tail, ligand mutagenesis maps the principal TAZ contact to LPSY (Fig. 2), and deletion of the TAZ WW domain reduces binding (Fig. 3D) [PMID:23873930].
 - The TAZ C-terminal PDZ-binding motif is a second regulatory binding module. Kanai et al. reported that it localizes TAZ to discrete nuclear foci and suggested that TAZ links plasma-membrane and cytoskeletal events to nuclear transcription [PMID:11118213]; UniProt separately curates cell membrane localization from that paper and a by-similarity PDZ-motif interaction at the plasma membrane with SLC9A3R2. Remue et al. showed that the first PDZ domains of ZO-1 and ZO-2 bind the TAZ C-terminal motif [PMID:20850437].
 - Beta-catenin binding and SMAD-mediated TGF-beta signaling connect Hippo to Wnt and TGF-beta pathways, but these are treated as context-specific outputs rather than the core WWTR1 molecular role [PMID:20412773, PMID:22234184, PMID:18568018].
 - Protein-interaction rows from BioPlex, fragmentomic, multimodal cell-map, and other proteome-scale screens were not upgraded on their own. They either remain useful only as bare interaction observations or duplicate more interpretable binding modes already supported by focused TAZ papers.
@@ -17,8 +17,14 @@
 
 ## Matrix stiffness and mesenchymal lineage choice
 
+Dupont et al. observed nuclear YAP/TAZ on hard substrates and predominantly cytoplasmic YAP/TAZ on softer substrates (Fig. 1B). [Dupont et al., 2011](https://doi.org/10.1038/nature10137)
+
 Hwang et al. compared human mesenchymal stem cells on two-dimensional hydrogels of defined stiffness. Immunostaining showed increased nuclear TAZ on the stiffer substrate (Fig. 1B, Fig. S1). TAZ knockdown diminished stiffness-induced osteoblast marker expression (Fig. S3). The measured stiffness range belongs to that culture system. Nuclear accumulation supports a cellular response to mechanical stimulus, with TAZ acting as a downstream transcriptional coactivator [PMID:26262877].
 
 Guo et al. tested TAZ and YAP1 in separate add-back arms after kindlin-2 depletion. TAZ rescued osteogenic differentiation and reversed the adipogenic shift (Fig. 4G–K). The spontaneous adipogenic response to single-gene knockdown in Fig. 4A–D was measured for YAP1. The TAZ rescue establishes sufficiency in the kindlin-2-deficient cells [PMID:29496737].
 
+Human PRRG4 residues 176–207 contain eight prolines. The LPSY contact sits in that region. In DVL2 the corresponding experimentally mapped PY sequence is QPPPY (564–568). [PRRG4 sequence](https://www.uniprot.org/uniprotkb/Q9BZD6/entry) · [DVL2 sequence](https://www.uniprot.org/uniprotkb/O14641/entry)
+
 Varelas et al. detected association of all three DVL paralogs with TAZ. Figure 3D maps the PDZ and PY contacts specifically in DVL2. The DVL1 and DVL3 experiments in Figure 3A used whole proteins [PMID:20412773].
+
+The human YAP1 GOA export lacks GO:0071260. Its review proposes that process on separate evidence of force-induced YAP nuclear entry. The WWTR1 proposal rests on the TAZ-specific matrix-stiffness experiment above. [Elosegui-Artola et al., 2017](https://doi.org/10.1016/j.cell.2017.10.008)
