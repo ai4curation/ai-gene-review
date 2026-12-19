@@ -23,3 +23,21 @@ The InterPro2GO row for MATN2 derives calcium binding from the EGF-like signatur
 IntAct EBI-3868562 records a pull-down involving human MATN2 (O00339) and O00555 from PMID:21078624. [IntAct record](https://www.ebi.ac.uk/intact/interaction/EBI-3868562)
 
 IntAct EBI-3868202 records a pull-down involving human MATN2 (O00339) and O15265 from PMID:21078624. [IntAct record](https://www.ebi.ac.uk/intact/interaction/EBI-3868202)
+
+## Deposited saphenous vein search
+
+The original file is [Normal_GU_6.msf in PRIDE PXD002555](https://ftp.pride.ebi.ac.uk/pride/data/archive/2016/05/PXD002555/Normal_GU_6.msf). Its SHA-256 digest is `0f959155f1a91e13fae3a590ef2a9606eb718888c021e1eaa3baacd1b0be37d8`. In the deposited SQLite database, `SELECT ProteinID, Description FROM ProteinAnnotations WHERE ProteinID = 187856` returns the following identification.
+
+```text
+187856  >sp|O00339|MATN2_HUMAN Matrilin-2 OS=Homo sapiens GN=MATN2 PE=1 SV=4
+```
+
+Filtering PeptidesProteins on this ProteinID and joining Peptides on PeptideID and ProcessingNodeNumber gives the five peptide-spectrum matches below. FirstScan is from SpectrumHeaders, joined on SpectrumID.
+
+| PeptideID | SpectrumID | FirstScan | SearchEngineRank | Sequence |
+| ---: | ---: | ---: | ---: | --- |
+| 6574 | 28309 | 38006 | 1 | VGLLQYGSTVK |
+| 30279 | 45313 | 59102 | 1 | AIEEELQEIASEPTNK |
+| 30285 | 45328 | 59121 | 1 | AIEEELQEIASEPTNK |
+| 41131 | 38004 | 50098 | 1 | VIMIVTDGRPQDSVAEVAAK |
+| 50422 | 33133 | 44096 | 1 | GICEALEDSDGRQDSPAGELPK |
