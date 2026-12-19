@@ -1,0 +1,130 @@
+# A0A1X7V7N8 — *Amphimedon queenslandica* ERFAD-family flavoprotein
+
+## What this entry is
+
+`A0A1X7V7N8` is a 618-residue TrEMBL entry from the *Amphimedon queenslandica*
+reference proteome (`UP000007879`), gene `LOC100632871`, model `XP_003385457.1`.
+It has no gene symbol; the folder is named after the accession, per the project
+convention for entries without one.
+
+Three things about the entry matter for how much weight it can carry:
+
+- **It is a prediction, not a characterised protein.** `PE 4: Predicted`. Its
+  only literature reference is the genome paper itself [PMID:20686567 "Here we
+  present the draft genome sequence of Amphimedon queenslandica, a demosponge
+  from the Great Barrier Reef"], a large-scale sequencing deposit that says
+  nothing about this gene.
+- **Its name is machine generated.** `DE RecName: Full=FAD/NAD(P)-binding
+  domain-containing protein {ECO:0008006|Google:ProtNLM}`. Under the project's
+  rules a ProtNLM name is an unvetted prediction and is not evidence of anything.
+- **It is in human FOXRED2's subfamily.** `DR PANTHER; PTHR43539:SF23;` and
+  `DR Pfam; PF13738; Pyr_redox_3;` — the same subfamily and the same Pfam as
+  `Q8IWF2`. `FT SIGNAL 1..20` (SignalP) puts it in the secretory pathway.
+
+## The annotations under review
+
+All four GOA rows are IEA from a single TreeGrafter graft (`GO_REF:0000118`,
+node `PTN000545585`): `GO:0004497` monooxygenase activity, `GO:0050660` FAD
+binding, `GO:0036503` ERAD quality control pathway, `GO:0005788` endoplasmic
+reticulum lumen. There is no experimental annotation, in any aspect, from any
+source. The entire functional record for this protein is one automated
+propagation, so this review is an audit of that propagation.
+
+## No provider deep research
+
+`just deep-research AMPQE A0A1X7V7N8 --provider perplexity` failed with
+`Provider 'perplexity' not available. Available: openscientist, claude_code`.
+No file named `-deep-research-<provider>.md` was written. The hypothesis work
+was run through OpenScientist instead and is recorded under
+`A0A1X7V7N8-hypotheses/`.
+
+## Family context: a characterised relative does halogen chemistry, not monooxygenation
+
+The decisive new context is the oroidin pathway [PMID:41506867]. Working in
+*Axinella corrugata*, the authors found a biosynthetic cluster (GenBank
+`PX316405`) for pyrrole-imidazole alkaloids, and characterised **OroF**
+(`YHI42577.1`) as a brominating enzyme:
+
+> "Nonetheless, when OroF was incubated with pyrrole-2-carboxylic acid, FAD,
+> NADPH, and KBr, with or without E. coli flavin reductase SsuE, both mono- and
+> dibromopyrrole-2-carboxylic acid were detected"
+
+OroF is not a distant relative of the protein reviewed here. It is in the same
+family, and the authors place it in the same family as human ERFAD explicitly
+[PMID:41506867 "Instead, OroF belongs to the endoplasmic reticulum flavoprotein
+associated with degradation- (ERFAD)-like family of FMO proteins, distributed
+throughout the animal kingdom."], at [PMID:41506867 "OroF shares 43% amino acid
+sequence identity with human ERFAD (NP_001095841.1), which facilitates
+dislocation of certain endoplasmic reticulum-associated degradation (ERAD)
+substrates to the cytosol, potentially via a redox-based mechanism."] and an
+AlphaFold3 TM-score of 0.85 against it.
+
+Two consequences follow for the rows under review.
+
+1. **The family is functionally heterogeneous.** One member is an ERAD component
+   (human ERFAD, by IMP) and another is a secondary-metabolite halogenase. The
+   authors are explicit that the family's chemistry is unsolved
+   [PMID:41506867 "class of halogenase that is related to ERFAD, an essential
+   enzyme but for which no enzymatic reaction has been characterized."]. A graft
+   that assigns a specific catalytic activity anywhere in this family is
+   therefore assigning something nobody has established.
+2. **Monooxygenase is the wrong specific activity even for the one member whose
+   chemistry is known.** The family name PANTHER carries ("FLAVIN-BINDING
+   MONOOXYGENASE-LIKE PROTEIN") describes a fold, not a demonstrated reaction.
+
+The paper also reports the gene-copy pattern [PMID:41506867 "At least two
+versions of ERFAD-like genes were detected in PIA-producing sponges, while only
+one was found non-PIA producers,"]. *A. queenslandica* was not one of the eight
+species examined, so it is **not** a tested non-producer; it simply has a single
+copy in UniProt. I have not tried to place it in that scheme.
+
+## What the sequence can and cannot support
+
+See `A0A1X7V7N8-bioinformatics/RESULTS.md` for the reproducible scan. Three
+results bear on the rows.
+
+**ER-lumen residence is not supported.** The protein has a signal peptide but
+lacks the C-terminal ER-retention signal (PROSITE `PS00014`). Human FOXRED2 is
+the only one of the four family members scanned that carries it (`KEEL`,
+`FT MOTIF 681..684` "Prevents secretion from ER"); both *Axinella* proteins lack
+it too, which the primary authors also note [PMID:41506867 "However, OroF lacks
+the canonical KEEL/KDEL motif required for endoplasmic reticulum retention,
+suggesting possible secretion or divergent subcellular localization."]. A signal
+peptide gives transit through the ER; residence in the lumen needs retention.
+The caveat is that this is read off an automated gene model, so a truncated
+C-terminus would look the same — but two independently deposited *Axinella*
+proteins agree, which makes a shared artefact less likely.
+
+**FAD binding is supported.** The N-terminal Rossmann motif is present at
+residue 27, at a position consistent across all four family members, and FAD
+binding is experimentally demonstrated for the human member [PMID:19706418 "Our
+studies show that ERFAD is a flavoprotein."].
+
+**The group-A halogenase test is uninformative in this family, and that is a
+real result rather than a caveat.** OroF, a demonstrated FAD-dependent
+brominase, carries no `WxWxIP` and no `WxW` at all, so it fails the group-A
+discriminator exactly as FOXRED2 and this sponge protein do. The authors say the
+same from structure [PMID:41506867 "In contrast, OroF shows no structural
+similarity with known FAD-dependent halogenases and lacks the conserved
+halide-binding motifs characteristic of this enzyme class, suggesting a novel
+catalytic mechanism that remains to be elucidated."]. Any argument of the form
+"this protein lacks the halogenase motif, therefore it is not a halogenase" is
+invalid for this family.
+
+## Curation decisions
+
+- `GO:0050660` FAD binding — **ACCEPT**. Family-defining, motif present,
+  experimentally demonstrated for the human member.
+- `GO:0004497` monooxygenase activity — **MARK_AS_OVER_ANNOTATED**. A specific
+  catalytic claim that no member has been shown to perform, in a family whose one
+  characterised reaction is halogenation.
+- `GO:0005788` ER lumen — **MARK_AS_OVER_ANNOTATED**. Transit is not residence;
+  the retention signal is absent.
+- `GO:0036503` ERAD — **UNDECIDED**. Plausible by descent from the human IMP, but
+  resting entirely on a graft, with no data on this protein and a functionally
+  heterogeneous family.
+
+No `NEW` rows are proposed. Nothing here identifies an activity for this protein,
+and proposing a halogenase term on the strength of a 43%-identical relative in
+another sponge would be exactly the substrate-style over-reach the project's
+rules on `NEW` warn against.
