@@ -9,3 +9,19 @@
   - `gocams/68b0f0d000003631/68b0f0d000003631-src.yaml` models ADK phosphorylation of N(6)-methyladenosine upstream of MAPDA/ADAL deamination.
   - `gocams/68b0f0d000003705/68b0f0d000003705-src.yaml` reuses the same ADK activity and links the N(6)-methyl-AMP product to PRKAA1 inhibition.
 - The ADK family does not need a module in this PR: the multi-enzyme toxic-metabolite-repair unit is ADK plus MAPDA/ADAL, whose family is outside this A-F lane, and the two production GO-CAMs already cover the concrete human process.
+
+## 2026-12-19: RNA-binding evidence correction
+
+Changed the RNA-binding HDA annotation (GO:0003723, PMID:22658674) from MARK_AS_OVER_ANNOTATED to KEEP_AS_NON_CORE. The original [Castello et al. primary paper](https://www.huber.embl.de/pub/pdf/Castello-Fischer-Cell2012.pdf), Table 1 on printed page 1404 (PDF page 12), explicitly places ADK in the mRNA-interactome class, separate from the candidate-RBP class. Its UV-crosslinking, stringent oligo(dT) purification and comparison with noncrosslinked controls support RNA contact. A mapped binding site or an RNA-regulatory phenotype is not required by the RNA-binding term.
+
+This preserves a supported experimental observation while leaving ADK's RNA-dependent physiological role unresolved. The table names ADK but provides no accession or isoform assignment. The numerical supplementary Table S1 was not recovered, so no ADK-specific replicate count, false-discovery rate, peptide mapping or follow-up validation is claimed. The authors' cohort-level methods do not supply those gene-specific details. Both kinase core functions and all other annotation decisions remain unchanged.
+
+The native PMID:22658674 cache remains abstract-only and was not edited. The short abstract quotation is cache-verifiable; the separate table excerpt is online-only. The primary PDF was inspected in memory without retaining the file (1,456,785 bytes; SHA-256 3956881ccefc307f057b9b269ad8a9e16c188c1950b57d2fe4c1bcc92b9b6c18). A [second institutional copy](https://rnajc.ucsf.edu/sites/rnajc.ucsf.edu/files/CastelloArticlePlusSupplementalJune2012.pdf) provided extended methods but not the numerical supplementary tables. This is a focused evidence correction to the existing review, not a new review or a new campaign completion credit.
+
+## 2026-12-19: inherited salvage-process term refinement
+
+The final validation review also revisited the IBA GO:0006144 row. Changed its disposition from MARK_AS_OVER_ANNOTATED to MODIFY with the existing GO:0044209 AMP salvage as the replacement. The native ADK phylogeny places human ADK inside the experimentally seeded Opisthokont clade, with no intervening duplication or PAINT loss. The human self-seed is legitimate evidence, alongside the yeast ortholog; this is not a phylogenetic propagation failure. The existing human enzyme evidence establishes adenosine-to-AMP phosphorylation, supporting the positive AMP-salvage replacement already recommended for the direct-assay rows.
+
+The distinction is chemical scope: [GO:0006144](https://www.ebi.ac.uk/QuickGO/term/GO:0006144) describes purine nucleobases, while ADK phosphorylates the nucleoside adenosine. This refinement is justified by that reaction and the retained UniProt pathway, independently of the validator's action-consistency advisory. It preserves the native IBA identity and does not add a duplicate annotation or infer a new ancestral PAINT assertion. Any family-wide IBD change requires its own assessment.
+
+This extends the preceding RNA-only scope by one annotation decision and adds the existing native phylogeny to the references. The final change preserves the other 31 annotation decisions, all 33 native annotation identities, all four products, both kinase cores, older history records and every machine-fetched source byte.
