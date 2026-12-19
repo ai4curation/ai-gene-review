@@ -1,4 +1,4 @@
-"""Read the two PP_4735 propanediol replicates from the pinned KT2440 data release."""
+"""Read PP_4735 fitness scores for matching propanediol experiments from the pinned KT2440 data release."""
 import argparse
 import csv
 from pathlib import Path
