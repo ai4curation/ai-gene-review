@@ -51,15 +51,17 @@ from __future__ import annotations
 
 import ast
 import csv
+import hashlib
 import json
 import re
 import sys
 import urllib.parse
 import urllib.request
-from collections import Counter, defaultdict
+from collections import ChainMap, Counter, defaultdict
 from dataclasses import dataclass, field
+from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any, Iterable
+from typing import Any, Iterable, MutableMapping
 
 import typer
 import yaml
@@ -155,50 +157,126 @@ class NoAliasDumper(yaml.SafeDumper):
 # Downloads
 
 
-def fetch(url: str, dest: Path) -> Path:
-    """Download ``url`` to ``dest`` once; later calls reuse the file."""
-    if dest.exists() and dest.stat().st_size > 0:
+# Files used in this run: path -> source URL. Reported in summary.yaml.
+FETCHED: dict[Path, str] = {}
+# Re-download even when a cached copy exists (``--refresh``).
+REFRESH = False
+RECORDED_HEADERS = (
+    "Last-Modified",
+    "ETag",
+    "X-UniProt-Release",
+    "X-UniProt-Release-Date",
+)
+
+
+def sidecar(dest: Path) -> Path:
+    """Where the provenance of a downloaded file is kept.
+
+    >>> sidecar(Path("/c/rhea2go.tsv")).name
+    'rhea2go.tsv.source.yaml'
+    """
+    return dest.with_name(dest.name + ".source.yaml")
+
+
+def download(
+    url: str,
+    dest: Path,
+    keep_line: Any = None,
+    headers: dict[str, str] | None = None,
+) -> Path:
+    """Download ``url`` to ``dest`` unless a cached copy exists.
+
+    The file is written under a temporary name and renamed only when complete,
+    so an interrupted download is never mistaken for a cached file. The URL,
+    retrieval time, size, SHA-256 and the server's release headers are written
+    to a ``.source.yaml`` sidecar. ``keep_line`` optionally filters and rewrites
+    text lines (used to slim the MetaNetX tables).
+    """
+    FETCHED[dest] = url
+    if dest.exists() and dest.stat().st_size > 0 and not REFRESH:
         return dest
     dest.parent.mkdir(parents=True, exist_ok=True)
     print(f"downloading {url}", file=sys.stderr)
-    req = urllib.request.Request(url, headers={"User-Agent": "gem-reaction-alignment"})
-    with urllib.request.urlopen(req) as resp, dest.open("wb") as out:
-        while chunk := resp.read(1 << 20):
-            out.write(chunk)
+    req = urllib.request.Request(
+        url, headers={"User-Agent": "gem-reaction-alignment", **(headers or {})}
+    )
+    part = dest.with_name(dest.name + ".part")
+    digest = hashlib.sha256()
+    with urllib.request.urlopen(req) as resp, part.open("wb") as out:
+        meta = {h: resp.headers[h] for h in RECORDED_HEADERS if resp.headers.get(h)}
+        if keep_line is None:
+            while chunk := resp.read(1 << 20):
+                digest.update(chunk)
+                out.write(chunk)
+        else:
+            for raw in resp:
+                line = keep_line(raw.decode("utf-8"))
+                if line is not None:
+                    data = line.encode("utf-8")
+                    digest.update(data)
+                    out.write(data)
+    part.replace(dest)
+    record = {
+        "url": url,
+        "retrieved": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "bytes": dest.stat().st_size,
+        "sha256": digest.hexdigest(),
+        **({"filtered": True} if keep_line is not None else {}),
+        **({"headers": meta} if meta else {}),
+    }
+    sidecar(dest).write_text(yaml.safe_dump(record, sort_keys=False))
     return dest
+
+
+def file_provenance(path: Path, url: str) -> dict[str, Any]:
+    """The sidecar record of a cached file, or what can be read from the file."""
+    side = sidecar(path)
+    if side.exists():
+        return {"file": path.name, **yaml.safe_load(side.read_text())}
+    mtime = datetime.fromtimestamp(path.stat().st_mtime, timezone.utc)
+    record = {
+        "url": url,
+        "retrieved": "unrecorded; cached before provenance was kept "
+        f"(file modified {mtime.strftime('%Y-%m-%dT%H:%M:%SZ')})",
+        "bytes": path.stat().st_size,
+        "sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+    }
+    side.write_text(yaml.safe_dump(record, sort_keys=False))
+    return {"file": path.name, **record}
+
+
+def fetch(url: str, dest: Path) -> Path:
+    """Download ``url`` to ``dest`` once; later calls reuse the file."""
+    return download(url, dest)
 
 
 def fetch_chem_xref_slim(cache: Path) -> Path:
     """Keep only the ChEBI, KEGG compound and BiGG rows of MetaNetX chem_xref."""
-    dest = cache / "mnx45_chem_xref_slim.tsv"
-    if dest.exists() and dest.stat().st_size > 0:
-        return dest
     keep = ("chebi:", "kegg.compound:", "bigg.metabolite:", "rheaG:", "rheaP:")
-    print(f"downloading {MNX_BASE}/chem_xref.tsv (filtered)", file=sys.stderr)
-    req = urllib.request.Request(f"{MNX_BASE}/chem_xref.tsv")
-    with urllib.request.urlopen(req) as resp, dest.open("w") as out:
-        for raw in resp:
-            line = raw.decode("utf-8")
-            if line.startswith(keep):
-                cols = line.split("\t")
-                out.write(f"{cols[0]}\t{cols[1]}\n")
-    return dest
+
+    def slim(line: str) -> str | None:
+        if not line.startswith(keep):
+            return None
+        cols = line.split("\t")
+        return f"{cols[0]}\t{cols[1]}\n"
+
+    return download(
+        f"{MNX_BASE}/chem_xref.tsv", cache / "mnx45_chem_xref_slim.tsv", slim
+    )
 
 
 def fetch_chem_prop_slim(cache: Path) -> Path:
     """Keep id, formula and charge from MetaNetX chem_prop."""
-    dest = cache / "mnx45_chem_prop_slim.tsv"
-    if dest.exists() and dest.stat().st_size > 0:
-        return dest
-    print(f"downloading {MNX_BASE}/chem_prop.tsv (filtered)", file=sys.stderr)
-    req = urllib.request.Request(f"{MNX_BASE}/chem_prop.tsv")
-    with urllib.request.urlopen(req) as resp, dest.open("w") as out:
-        for raw in resp:
-            line = raw.decode("utf-8")
-            if not line.startswith("#"):
-                cols = line.split("\t")
-                out.write(f"{cols[0]}\t{cols[3]}\t{cols[4]}\n")
-    return dest
+
+    def slim(line: str) -> str | None:
+        if line.startswith("#"):
+            return None
+        cols = line.split("\t")
+        return f"{cols[0]}\t{cols[3]}\t{cols[4]}\n"
+
+    return download(
+        f"{MNX_BASE}/chem_prop.tsv", cache / "mnx45_chem_prop_slim.tsv", slim
+    )
 
 
 def fetch_uniprot(cache: Path, cfg: OrganismConfig) -> Path:
@@ -229,18 +307,11 @@ def fetch_goa(cache: Path, cfg: OrganismConfig) -> Path:
             "downloadLimit": 2000000,
         }
     )
-    dest = cache / f"goa_{cfg.taxon}_mf.tsv"
-    if dest.exists() and dest.stat().st_size > 0:
-        return dest
-    print(f"downloading QuickGO MF annotations for taxon {cfg.taxon}", file=sys.stderr)
-    req = urllib.request.Request(
+    return download(
         f"https://www.ebi.ac.uk/QuickGO/services/annotation/downloadSearch?{params}",
+        cache / f"goa_{cfg.taxon}_mf.tsv",
         headers={"Accept": "text/tsv"},
     )
-    with urllib.request.urlopen(req) as resp, dest.open("wb") as out:
-        while chunk := resp.read(1 << 20):
-            out.write(chunk)
-    return dest
 
 
 # ---------------------------------------------------------------------------
@@ -470,6 +541,85 @@ def load_chebi(path: Path) -> tuple[dict[str, set[str]], dict[str, set[str]]]:
     return parents, lateral
 
 
+def pair_sides(xs: Iterable[str], ys: Iterable[str], relation: Any) -> set[str] | None:
+    """Pair the compounds of two reaction sides one to one.
+
+    Compounds on one side that are forms of each other (SAME or ISOMER: anomers,
+    protonation states) are grouped first, because coefficients are not kept: a
+    trehalase writes "2 glucose" where Rhea writes alpha- plus beta-D-glucose.
+    The groups must then pair one to one. Returns the relations used by such a
+    pairing, preferring the strongest relations, or None. Two different
+    specific compounds can therefore never both pair with one generic compound.
+
+    >>> def rel(a, b):
+    ...     if a == b:
+    ...         return "SAME"
+    ...     if a == "glc" and b in ("a-glc", "b-glc") or b == "glc" and a in ("a-glc", "b-glc"):
+    ...         return "ISOMER"
+    ...     return "CLASS" if b == "lipid" else None
+    >>> sorted(pair_sides({"A", "PA16"}, {"A", "lipid"}, rel))
+    ['CLASS', 'SAME']
+    >>> pair_sides({"PA16", "PA18"}, {"lipid"}, rel) is None
+    True
+    >>> pair_sides({"PA16", "PA18"}, {"lipid", "B"}, rel) is None
+    True
+    >>> sorted(pair_sides({"glc"}, {"a-glc", "b-glc"}, rel))
+    ['ISOMER']
+    """
+
+    forms = ("SAME", "ISOMER")
+
+    def groups(items: Iterable[str], other: Iterable[str]) -> list[list[str]]:
+        # Two compounds are one group if they are forms of each other, or both
+        # forms of one compound on the other side (alpha- and beta-glucose
+        # against glucose).
+        other = list(other)
+
+        def together(a: str, b: str) -> bool:
+            return relation(a, b) in forms or any(
+                relation(a, o) in forms and relation(b, o) in forms for o in other
+            )
+
+        out: list[list[str]] = []
+        for x in sorted(items):
+            for g in out:
+                if any(together(x, y) for y in g):
+                    g.append(x)
+                    break
+            else:
+                out.append([x])
+        return out
+
+    xs, ys = list(xs), list(ys)
+    gx, gy = groups(xs, ys), groups(ys, xs)
+    if len(gx) != len(gy):
+        return None
+    rels: dict[tuple[int, int], list[str]] = {
+        (i, j): [r for r in (relation(x, y) for x in a for y in b) if r]
+        for i, a in enumerate(gx)
+        for j, b in enumerate(gy)
+    }
+    for limit in range(len(RELATIONS)):
+        allowed = set(RELATIONS[: limit + 1])
+        partner: dict[int, int] = {}  # group in ys -> group in xs
+
+        def augment(i: int, seen: set[int]) -> bool:
+            for j in range(len(gy)):
+                if j not in seen and allowed & set(rels[(i, j)]):
+                    seen.add(j)
+                    if j not in partner or augment(partner[j], seen):
+                        partner[j] = i
+                        return True
+            return False
+
+        if all(augment(i, set()) for i in range(len(gx))):
+            return {
+                min((r for r in rels[(i, j)] if r in allowed), key=RELATIONS.index)
+                for j, i in partner.items()
+            }
+    return None
+
+
 class Reference:
     """MetaNetX and Rhea lookups shared by all models."""
 
@@ -490,13 +640,13 @@ class Reference:
             for line in fh:
                 src, mnxm = line.rstrip("\n").split("\t")
                 self.chem[src] = mnxm
-        self.formula: dict[str, str] = {}
+        base_formula: dict[str, str] = {}
         with fetch_chem_prop_slim(cache).open() as fh:
             for line in fh:
                 mnxm, formula, charge = (line.rstrip("\n").split("\t") + ["", ""])[:3]
                 nf = neutral_formula(formula, charge)
                 if nf:
-                    self.formula[mnxm] = nf
+                    base_formula[mnxm] = nf
         isom = fetch(f"{MNX_BASE}/chem_isom.tsv", cache / "mnx45_chem_isom.tsv")
         isom_parents: dict[str, set[str]] = defaultdict(set)
         with isom.open() as fh:
@@ -517,10 +667,16 @@ class Reference:
             for p in seen:
                 self.isom_related[child].add(p)
                 self.isom_related[p].add(child)
-        self.mnx_chebi: dict[str, set[str]] = defaultdict(set)
+        base_chebi: dict[str, set[str]] = defaultdict(set)
         for src, mnxm in self.chem.items():
             if src.startswith("chebi:"):
-                self.mnx_chebi[mnxm].add("CHEBI:" + src.split(":", 1)[1])
+                base_chebi[mnxm].add("CHEBI:" + src.split(":", 1)[1])
+        # Formulas and ChEBI ids from MetaNetX, plus a per-model layer for what a
+        # model adds for its own compounds (see ``start_model``).
+        self._base_formula = base_formula
+        self._base_chebi = dict(base_chebi)
+        self.formula: MutableMapping[str, str] = ChainMap({}, self._base_formula)
+        self.mnx_chebi: MutableMapping[str, set[str]] = ChainMap({}, self._base_chebi)
         self.chebi_parents, self.chebi_lateral = load_chebi(
             fetch(CHEBI_URL, cache / "chebi_core.obo.gz")
         )
@@ -591,6 +747,14 @@ class Reference:
                 self.rhea_related[p].add(child)
 
         self._rhea_sig: dict[str, Signature] = {}
+
+    def start_model(self) -> None:
+        """Discard what the previous model added, so results do not depend on
+        the order in which models are aligned."""
+        self.formula = ChainMap({}, self._base_formula)
+        self.mnx_chebi = ChainMap({}, self._base_chebi)
+        self._eq.clear()
+        self._up.clear()
 
     def chebi_by_name(self, name: str) -> set[str]:
         """ChEBI ids whose name or synonym equals ``name``.
@@ -668,7 +832,7 @@ class Reference:
             mnxm, set()
         )
         if new:
-            self.mnx_chebi[mnxm] |= new
+            self.mnx_chebi[mnxm] = set(self.mnx_chebi.get(mnxm, set())) | new
             self._eq.pop(mnxm, None)
             self._up.pop(mnxm, None)
 
@@ -731,16 +895,8 @@ class Reference:
         return None
 
     def _sides_match(self, xs: frozenset[str], ys: frozenset[str]) -> set[str] | None:
-        """Relations used if every compound on each side has a partner on the other."""
-        used: set[str] = set()
-        for src, dst in ((xs, ys), (ys, xs)):
-            for x in src:
-                rels = [self.relation(x, y) for y in dst]
-                rels = [r for r in rels if r]
-                if not rels:
-                    return None
-                used.add(min(rels, key=RELATIONS.index))
-        return used
+        """Relations used if the two sides pair compound for compound."""
+        return pair_sides(xs, ys, self.relation)
 
     def chem_match(self, a: Signature, b: Signature) -> str | None:
         """Compare two reactions compound by compound, in either direction.
@@ -786,6 +942,12 @@ class Reference:
     def norm_rhea(self, rid: str) -> str:
         rid = rid.replace("RHEA:", "").strip()
         return self.master.get(rid, rid)
+
+    def comparable_rhea(self, rid: str) -> bool:
+        """Whether a Rhea reaction can be compared other than by cross-reference:
+        it has a MetaNetX reaction or an equation whose compounds all map."""
+        sig = self.rhea_signature(rid)
+        return bool(self.rhea_mnxr.get(rid)) or (sig is not None and sig.complete)
 
     def rhea_signature(self, rid: str) -> Signature | None:
         if rid in self._rhea_sig:
@@ -938,6 +1100,18 @@ def parse_irp911_equation(
 
 
 MAPPING: dict[str, Counter[str]] = defaultdict(Counter)
+# How model compounds were resolved (``Reference.resolve_compound``). Every
+# route is reported, including those no compound took: a model whose
+# compounds all resolve through MetaNetX or carry a formula has no reaction
+# that can be UNMAPPED.
+RESOLUTIONS = [
+    "xref",
+    "name",
+    "xref_without_structure",
+    "xref_without_structure_with_formula",
+    "model_only",
+    "model_only_with_formula",
+]
 
 
 def load_irp911(cache: Path, ref: Reference) -> list[ModelReaction]:
@@ -1098,8 +1272,14 @@ def review_terms(doc: dict[str, Any]) -> set[str]:
     ...   {"term": {"id": "GO:3"}, "review": {"action": "MODIFY",
     ...        "proposed_replacement_terms": [{"id": "GO:4"}]}},
     ...   {"term": {"id": "GO:5"}, "negated": True, "review": {"action": "ACCEPT"}}],
-    ...  "core_functions": [{"molecular_function": {"id": "GO:6"}}]}))
-    ['GO:1', 'GO:4', 'GO:6']
+    ...  "core_functions": [{"molecular_function": {"id": "GO:6"}},
+    ...                     {"contributes_to_molecular_function": {"id": "GO:7"}}]}))
+    ['GO:1', 'GO:4', 'GO:6', 'GO:7']
+
+    A subunit that contributes to a complex's activity without enabling it on
+    its own (``contributes_to_molecular_function``) is credited with the
+    activity, as a model's ``and`` rule credits every subunit with the
+    complex's reaction.
     """
     terms: set[str] = set()
     for row in doc.get("existing_annotations") or []:
@@ -1116,9 +1296,10 @@ def review_terms(doc: dict[str, Any]) -> set[str]:
                 if t.get("id"):
                     terms.add(t["id"])
     for cf in doc.get("core_functions") or []:
-        mf = cf.get("molecular_function") or {}
-        if mf.get("id"):
-            terms.add(mf["id"])
+        for slot in ("molecular_function", "contributes_to_molecular_function"):
+            mf = cf.get(slot) or {}
+            if mf.get("id"):
+                terms.add(mf["id"])
     return terms
 
 
@@ -1365,7 +1546,13 @@ def classify_gene(
         or x["complex_partial_reactions"]
         for x in reactions
     )
-    if unmapped and not unexplained and not explained_any:
+    # Annotated reactions with neither a MetaNetX reaction nor a parsable
+    # equation (respiratory complexes, reactions on proteins) cannot be compared
+    # except through a model cross-reference.
+    comparable_annotation = any(ref.comparable_rhea(r) for r in rheas)
+    if (unmapped and not unexplained and not explained_any) or (
+        not explained_any and not comparable_annotation
+    ):
         category = "UNCOMPARABLE"
     elif not explained_any:
         # no reaction in common; EC_ONLY when an EC number still agrees
@@ -1453,6 +1640,7 @@ def index_model_by_rhea(
 
 
 def align_model(model_id: str, cache: Path, ref: Reference) -> dict[str, Any]:
+    ref.start_model()
     rxns = (
         load_irp911(cache, ref)
         if model_id == "iRP911"
@@ -1474,7 +1662,7 @@ def align_model(model_id: str, cache: Path, ref: Reference) -> dict[str, Any]:
         "reactions_with_all_compounds_mapped": sig_complete,
         "reactions_with_rhea_xref": sum(bool(r.rheas) for r in rxns),
         "reactions_with_mnxr": sum(bool(r.mnxr) for r in rxns),
-        "compound_mapping": dict(sorted(MAPPING[model_id].items())),
+        "compound_mapping": {k: MAPPING[model_id][k] for k in RESOLUTIONS},
         "genes": len(genes),
         "genes_mapped_to_uniprot": sum(bool(a.accessions) for a in ann.values()),
         "genes_with_review": sum(bool(a.review) for a in ann.values()),
@@ -1544,6 +1732,20 @@ def compact(res: dict[str, Any], rxns: list[ModelReaction]) -> dict[str, Any]:
     names = {r.id: r for r in rxns}
     levels = Counter(x["level"] for x in res["reactions"])
     out["model_reaction_levels"] = {k: levels[k] for k in MATCH_LEVELS if levels[k]}
+    # The annotated reaction each matched model reaction paired with, so that a
+    # chemical or class-level pairing can be inspected.
+    matched = {
+        x["id"]: f"{x['level']} RHEA:{x['via_rhea']}"
+        for x in res["reactions"]
+        if x["level"] in MATCHED
+    }
+    if matched:
+        out["matched_reactions"] = matched
+    partners = {
+        x["id"]: x["complex_partner_match"]
+        for x in res["reactions"]
+        if x["complex_partner_match"]
+    }
     unsupported = [
         {
             "id": x["id"],
@@ -1560,13 +1762,11 @@ def compact(res: dict[str, Any], rxns: list[ModelReaction]) -> dict[str, Any]:
     ]
     if unsupported:
         out["unsupported_model_reactions"] = unsupported
-    complex_explained = [
-        x["id"]
-        for x in res["reactions"]
-        if x["complex_partner_match"] or x["complex_partial_reactions"]
-    ]
-    if complex_explained:
-        out["explained_by_complex_partners"] = complex_explained
+    if partners:
+        out["explained_by_complex_partner"] = partners
+    parts = [x["id"] for x in res["reactions"] if x["complex_partial_reactions"]]
+    if parts:
+        out["explained_as_complex_partial_reactions"] = parts
     annotated = Counter(res["annotated"].values())
     out["annotated_reactions"] = dict(sorted(annotated.items()))
     elsewhere = sorted(
@@ -1639,8 +1839,13 @@ def main(
         REPO / ".cache" / "gem-reaction-alignment", help="Download cache."
     ),
     out_dir: Path = typer.Option(HERE / "out", help="Output directory."),
+    refresh: bool = typer.Option(
+        False, help="Re-download every source instead of reusing cached copies."
+    ),
 ) -> None:
     """Align model reactions with UniProt, GO and AI Gene Review annotations."""
+    global REFRESH
+    REFRESH = refresh
     cache_dir = cache_dir.expanduser()
     out_dir.mkdir(parents=True, exist_ok=True)
     ref = Reference(cache_dir)
@@ -1659,6 +1864,10 @@ def main(
         "uniprot": "rest.uniprot.org stream, fields accession,gene_oln,gene_primary,xref_geneid,ec,rhea",
         "goa": "QuickGO downloadSearch, molecular_function, exact taxon",
         "derived_go_refs_excluded_in_go_independent": sorted(DERIVED_GO_REFS),
+        "files": [
+            file_provenance(path, url)
+            for path, url in sorted(FETCHED.items(), key=lambda kv: kv[0].name)
+        ],
     }
     with (out_dir / "summary.yaml").open("w") as fh:
         yaml.dump(
