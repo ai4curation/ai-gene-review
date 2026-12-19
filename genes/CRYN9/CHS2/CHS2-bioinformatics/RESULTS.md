@@ -24,3 +24,5 @@ for leaf in ("PTN001115697", "PTN002340795"):
     print(" > ".join(tree.ptn_of[n] for n in tree.path(tree.root, node)))
     print(tree.nodes[node].long_id)
 ```
+
+In the 942-residue H99 J9VQ06 sequence, positions 581–585 read QRRRW. The first predicted transmembrane segment begins at residue 590. Conservation of this chitin synthase motif supports the catalytic assignment by homology. Turnover by H99 Chs2 remains unmeasured in the cited studies. [J9VQ06 sequence and topology](../CHS2-uniprot.txt)
