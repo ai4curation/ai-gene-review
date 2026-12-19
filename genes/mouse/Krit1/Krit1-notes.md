@@ -74,10 +74,16 @@ background only) the completed human KRIT1 review.
   phenotype, an organismal consequence, not axis patterning.
 - Angiogenesis/proliferation/migration/apoptosis/polarity/redox: KEEP_AS_NON_CORE (true
   downstream outputs of the junctional adaptor role).
-- NEW: negative regulation of Rho protein signal transduction (GO:0035024) from mouse
-  Krit1+/- ECs (PMID:20308363). Krit1 does part of this work: it is a junctional component
-  of the complex that holds RhoA/ROCK down, not only a substrate or a read-out.
-  The comparator check is consistent with this: the human KRIT1 review proposes the same
-  term from PMID:21633110.
+- The October review proposed negative regulation of Rho protein signal transduction
+  (GO:0035024) from the Krit1 heterozygote experiments. The December follow-up below
+  revises that proposal.
 - No vasculogenesis / blood vessel development term was added: the Krit1-/- phenotype
   shows the gene is necessary, which does not say which step Krit1 itself performs.
+
+## 2026-12-18 — Vascular permeability in Krit1 heterozygotes
+
+Propose negative regulation of vascular permeability (GO:0043116). Reduced Krit1 dosage
+increased tracer leakage from mouse brain and lung vessels and doubled permeability in
+isolated pulmonary endothelial monolayers. ROCK inhibition reduced leakage. In human
+endothelial cells, the study traced the barrier effect to KRIT1–CCM2 binding and
+suppression of RhoA and ROCK. [Stockton et al., Figs. 2, 3 and 8](https://pubmed.ncbi.nlm.nih.gov/20308363/)

@@ -124,7 +124,12 @@ per target, kept outside the curated files themselves (mechanism ported from
 dismech). When a PR creates or edits curated content (a gene review, module,
 GO-CAM review, or project page), add a matching record — scaffold it with
 `just new-history` (never hand-write the filename/session id), edit the
-emitted `details`, then check it with `just validate-history <path>`. Records
+emitted `details`, then check it with `just validate-history <path>`. An AI
+agent records its `--agent-tool`, `--model` and `--reasoning-effort` (the effort
+level it runs with: `low`, `medium`, `high`, `xhigh`, `max`, ...). Under Claude
+Code the effort defaults from `CLAUDE_EFFORT`, under Codex from
+`model_reasoning_effort` in `~/.codex/config.toml`; pass it explicitly when you
+were launched with a different effort, and `unknown` only when you cannot tell. Records
 are append-only: never rewrite an existing record's `target.slug`/`target.path`;
 use `target.superseded_by` for renames. See `docs/history.md` for the format
 and `just backfill-history` for retrospectively generating records from PRs.
@@ -932,6 +937,14 @@ lines) is an **error** (`uniprot_quote_dr_go_only`), in gene reviews and in
 behind it instead. Only `DR   InterPro`/`DR   PANTHER` lines, cited for an
 ACCEPT or NEW row or a core function, warn (`uniprot_quote_dr_family_only`);
 they remain fair support for family membership.
+A claim whose **every** `supported_by` quote is a label or an unvetted
+prediction (an annotation row other than ND, or a core function) is an
+**error** (`uniprot_quote_label_only_support`), whatever the row's action: it
+has no evidence behind it. A `PE` quote counts here when it supports an ACCEPT,
+a NEW or a core function, and a baselined quote counts like any other. One real item clears it, and the flagged quotes
+beside it stay warnings. Follow the record to the paper behind the label (its
+`RP` lines and the PubMed ids in its evidence tags), or drop the label quotes
+and say in `reason` that no evidence was found.
 
 **Record which section a UniProt quote comes from.** A UniProt quote's
 `supporting_text` item carries `record_section`, the section(s) of the record

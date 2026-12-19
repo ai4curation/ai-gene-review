@@ -49,3 +49,11 @@ the UniProt record and the human GALM review for family context.
 - No NEW lactose catabolic process row was added. Bouffard show that lactose
   metabolism needs GalM, but the step GalM performs is on free galactose after LacZ
   has cleaved the lactose. That step is captured by GO:0033499.
+
+
+## PANTHER 19.0 IBA phylogenetic audit (2026-12-15)
+- Generated `galM-phylo.yaml`: `ECOLI/galM` (`PTN000009660`, `PTHR10091:SF0`, 346 aa) sits 6 steps below family-root `PTN000009552` (`SPECIATION` at `LUCA`, 351 leaves in 108 species across 26 subfamilies) across 1 duplication (`PTN000009658`), path length 1.982, and 4 speciation steps below `PTN000009643` (`SPECIATION` at `Eubacteria`, 23 leaves, path length 1.072).
+- `GO:0004034` (`aldose 1-epimerase activity`, `ACCEPT`, `NO_FAILURE_CORE` at `PTN000009552`): 2/2 seeds resolved (`UniProtKB:P0A9C3` `SELF` and `UniProtKB:Q96C23` `HUMAN GALM`, ortholog across 1 duplication at 39% identity over 314 aligned cols, 91% target coverage); `SOUND` in `PTHR10091-review.yaml`.
+- `GO:0005737` (`cytoplasm`, `ACCEPT`, `NO_FAILURE_CORE` at `PTN000009643`): sole resolved seed `UniProtKB:P0A9C3` (`SELF` from `PMID:5337146` `IDA`).
+- `GO:0006006` (`glucose metabolic process`, `KEEP_AS_NON_CORE`, `NO_FAILURE_NON_CORE` at `PTN000009552`): sole resolved seed `UniProtKB:Q96C23` (`HUMAN GALM`, ortholog across 1 duplication, 39% identity over 314 cols); `SOUND` in `PTHR10091-review.yaml`.
+- `GO:0033499` (`beta-D-galactose catabolic process via UDP-galactose, Leloir pathway`, `ACCEPT`, `NO_FAILURE_CORE` at `PTN000009552`): 2/2 seeds resolved (`P0A9C3` `SELF` from `PMID:7966338` `IMP`, plus `Q96C23` `HUMAN GALM` at 39% identity); although `PTHR10091-review.yaml` marks `PTN000009552` `UNRESOLVED` for uncharacterized paralogs (`YihR`, yeast `YHR210C`/`YNR071C`) and maltose epimerases, *E. coli* `galM` is one of the two founding Leloir-pathway seeds.

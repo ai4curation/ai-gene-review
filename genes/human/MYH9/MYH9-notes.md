@@ -53,3 +53,24 @@ Decisions summary
 - Action kept KEEP_AS_NON_CORE (recruited motor; core is actin-based contraction elsewhere), reason
   rewritten. No sub-compartment row: one unreadable TGN line versus a stack-boundary line.
 - Neither new reference is cited for any other row.
+
+## 2026-12-13 mechanobiology force-generation pass
+
+- MYH9 sits in the Cytoskeletal force transmission module of the mechanobiology project as
+  a force-transducing component, not a direct mechanosensor. The review already captures
+  the core chain as regulatory light-chain phosphorylation by ROCK/MLCK followed by NMIIA
+  filament assembly, actin-activated ATPase activity, stress-fiber/cortex/contractile-ring
+  contraction, and force-dependent leukocyte rear retraction or amoeboid nuclear
+  repositioning.
+- No `GO:0050982` detection of mechanical stimulus or `GO:0009612` response to mechanical
+  stimulus row was added. In the inspected evidence, MYH9 generates and transmits contractile
+  force downstream of ECM rigidity or blood-flow shear and RhoA/ROCK and adhesion/cortical
+  systems; the supported molecular functions are the myosin motor and actin-filament-binding
+  activities already present in `core_functions`, rather than a direct mechanical-stimulus
+  detection activity.
+- The Falcon report's "Adhesion and mechanosensing" section says "NMIIA contracts stress
+  fibers and loads integrin-associated adhesions" to support "extracellular-matrix rigidity
+  sensing", and its hematopoiesis section says "localized NMIIA constriction and blood-flow
+  shear partition proplatelet extensions into platelets". These passages put NMIIA-generated
+  force in mechanosensitive adhesion and shear contexts, but do not make MYH9 the upstream
+  ECM-rigidity or shear detector.
