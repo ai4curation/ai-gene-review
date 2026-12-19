@@ -309,7 +309,9 @@ This review started from a Claude Conjectures page
 olfactory receptors in sharks may belong to a largely overlooked GPR139-like
 family". That is a claim about sharks, not about human GPR139, so none of it
 entered the review file. It is recorded here because the family-level question
-is a fair one and because the numbers turn out to answer it.
+is a fair one, and because what this repository can and cannot say about it
+divides sharply - which is the distinction `projects/CLAUDE_CONJECTURES.md` was
+written to keep straight.
 
 Nothing in this repository bears on it: `PTHR46272-entries.csv` holds five rows,
 all Swiss-Prot, all mammalian (human/mouse/rat GPR139 in SF3, human/mouse GPR142
@@ -332,43 +334,85 @@ entries, zero literature cross-references on the InterPro entry, and a family
 description that a language model wrote and nobody checked. That is the state of
 a family nobody has looked at.
 
-**"Most olfactory receptors" is contradicted.** Counting the chemosensory
-receptor families in the same three proteomes by the same method:
+**"Most olfactory receptors" is not adjudicated here, and an earlier draft of
+this section got that wrong.** For the record, because the mistake is
+instructive. I first counted the other chemosensory families in the same three
+proteomes and read the result as a refutation:
 
-| family | InterPro/PANTHER | chondrichthyan proteins |
+| family | InterPro/PANTHER | proteins in the 3 UniProt chondrichthyan proteomes |
 |---|---|---|
-| V2R / OlfC (family 3 GPCR) | IPR004073 | **103** |
+| V2R / OlfC (family 3 GPCR) | IPR004073 | 103 |
 | GPR139-like | PTHR46272 | 69 |
 | canonical olfactory receptor | IPR000725 | 4 |
 | V1R | IPR004072 | 3 |
 
-The V2R/OlfC repertoire is about 1.5x the size of PTHR46272, so even granting
-the conjecture's premise that PTHR46272 members are olfactory, they would not be
-"most". The canonical OR count of 4 is real and not a broken query: the same
-query shape returns 604 for human and 164 for zebrafish, which is the check
-CLAUDE.md asks for before trusting a conspicuously clean negative. (I did get a
-genuine false zero earlier in this session from a PANTHER-path URL that failed
-at the HTTP layer and parsed as empty; an `ERR` is not a zero, and the fix was
-to re-run, not to believe it.)
+The numbers are right; the inference from them was not. These are counts of what
+UniProt has **catalogued**, and the conjecture's claim is about what the genomes
+**contain** - which it establishes by annotation-independent HMM search of
+assemblies, not from any database. Its figures are 1,270 intact GPR139-like
+genes per haploid genome in the zebra shark, about 5,200 in the Niger stingray,
+about 300 in the elephant shark, and 368-7,781 uninterrupted main-exon copies in
+35 of 36 species against at most about 138 classical olfactory receptor genes in
+any of them. And it states the cataloguing gap directly: in RefSeq these entries
+"amounted to only 8-43% of the intact genes in six species (60% in a seventh
+species). Most of the family is therefore missing from the catalogs."
 
-**And the functional premise is unsupported in either direction.** Being large
-is not being olfactory. None of the 69 carries an olfactory annotation of any
-kind - 67 are named "G-protein coupled receptors family 1 profile
-domain-containing protein" and the remaining 2 "Uncharacterized protein", with no
-name in the set containing "olfactory" or "odorant" - I found no
-olfactory-epithelium expression evidence for any of them, and the one member
-whose expression this review did establish, human GPR139, is a brain and
-pituitary receptor (see "Expression" above), not an olfactory one. The strongest argument
-for the conjecture is mechanistic and is a prior, not evidence: fish olfaction is
-heavily amino-acid driven, and this family senses free aromatic amino acids. That
-is a reason to test it, not a reason to believe it.
+So a thin UniProt count is what the conjecture **predicts**, not what it has to
+survive. Comparing 69 against 103 compares the coverage of two families that are
+catalogued to very different depths; it is not a comparison of repertoire sizes,
+and treating it as one was a category error. Nothing available here tests the
+organismal claim: that needs assembly search, nose RNA-seq and deorphanisation,
+none of which this repository does.
 
-Caveats that matter for anyone picking this up. *C. milii* is a chimaera
-(Holocephali), not a true shark (Elasmobranchii), and it contributes 48 of the
-69, so the "shark" framing rests mostly on a non-shark. Signature-match counts
-over three draft proteomes are not gene counts: fragments, allelic variants and
-mispredictions all inflate them, which also applies to the 103. What would
-actually test the conjecture is olfactory-epithelium expression — bulk or
-single-cell RNA-seq from any one of the three species — and a deorphanisation
-screen of one or two SF6 members against the amino-acid panel from
-PMID:26349500. Neither is something this repository can do.
+The one thing worth keeping from that detour is the query check. The canonical OR
+count of 4 is a real count and not a broken query - the same shape returns 604
+for human and 164 for zebrafish, which is the positive control CLAUDE.md asks for
+before trusting a conspicuously clean negative. I did get a genuine false zero
+earlier in the session from a PANTHER-path URL that failed at the HTTP layer and
+parsed as empty; an `ERR` is not a zero, and it only surfaced because the
+subfamily totals stopped summing to 69.
+
+**On the functional premise, this repository is silent rather than negative.**
+None of the 69 carries an olfactory annotation of any kind - 67 are named
+"G-protein coupled receptors family 1 profile domain-containing protein" and the
+remaining 2 "Uncharacterized protein", with no name in the set containing
+"olfactory" or "odorant" - and the one member whose expression this review did
+establish, human GPR139, is a brain and pituitary receptor (see "Expression"
+above). But absence of annotation in a family nobody has curated is not evidence
+against function, which is the same trap in a different costume. The conjecture
+offers real evidence on this point that is simply out of this repository's
+reach: nose transcript share of 92-98% across eight samples from four species
+with a blind test at about 97% in the Greenland shark, 16-23x enrichment over
+brain tissue from the same animals, and co-variation with the olfactory-neuron
+marker TRPC2 within a pre-specified window. It also states its own limitations,
+including that counting two nose-enriched MS4A-like genes as receptors drops the
+share below half in three of six species, and that supporting cells rather than
+neurons could be the source.
+
+Two points of contact worth noting. The mechanistic prior that makes the
+conjecture plausible - fish olfaction is heavily amino-acid driven and this
+family senses free aromatic amino acids - is a prior, not evidence, but it is the
+same ligand chemistry this review spent its time on. And GPRC6A, which the
+conjecture includes in one of its sensitivity analyses because its fish relatives
+are olfactory receptors, is the comparator this review used to justify leaving
+`GO:0004930` unrefined.
+
+Caveats that matter for anyone picking this up. The three proteomes are a thin
+and skewed sample: *C. milii* is a chimaera (Holocephali) rather than a true
+shark (Elasmobranchii) and contributes 48 of the 69, so this set says little
+about sharks specifically. That is a limitation of the sample, not of the
+conjecture, which addresses sharks, rays and chimaeras together and reports the
+elephant shark as the *smallest* repertoire of the three it counted. Note also
+that signature-match counts over draft proteomes are not gene counts in either
+direction: fragments, allelic variants and mispredictions inflate them, while
+uncatalogued genes are missing from them entirely.
+
+The useful contribution from here is narrower than a verdict and more specific
+than agreement. The conjecture says the family is missing from the catalogs; this
+review can add that where it *is* catalogued, it is catalogued wrongly - InterPro
+names the family "Orphan G-protein coupled receptor 1" and its generated
+description asserts that the members' endogenous ligands are unidentified, when
+two agonist classes are established on the human member. A deorphanisation screen
+of one or two SF6 members against the amino-acid panel from PMID:26349500 would
+be the natural bridge between the two halves, and is the one experiment this
+review would actually ask for.
