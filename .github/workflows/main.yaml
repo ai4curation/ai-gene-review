@@ -125,8 +125,11 @@ jobs:
           fi
 
       # Cache the oaklib ontology SQLite DBs so term validation does not re-download
-      # multi-GB GO/CHEBI/etc. every run. One entry per week, written by the first run
-      # of the week that resolves anything, and restored by exact key only. The bare
+      # multi-GB GO/CHEBI/etc. every run. One entry per week per cache scope, written
+      # by the first run of the week that resolves anything, and restored by exact key
+      # only. Per scope, not per repository: Actions caches belong to the branch that
+      # wrote them, so a PR branch first to resolve in a new week stores its own copy,
+      # invisible to main. That was true before this change too. The bare
       # prefix fallback this replaces is why a build never aged out: the week's own key
       # missed, the fallback restored the previous week's databases, and because the
       # step both restored and saved, its post-step wrote them back under the new key,
@@ -161,7 +164,8 @@ jobs:
         continue-on-error: true
         run: |
           mkdir -p ~/.data/oaklib
-          echo "restored=$(find ~/.data/oaklib -type f -name '*.db' | wc -l)" >> "$GITHUB_OUTPUT"
+          restored=$(find ~/.data/oaklib -type f -name '*.db' | wc -l | tr -d '[:space:]')
+          echo "restored=$restored" >> "$GITHUB_OUTPUT"
 
       # PR runs reuse compatible generations, with the legacy cache as fallback.
       # Scheduled/manual full passes resolve cold to detect upstream sequence drift.
@@ -420,13 +424,29 @@ jobs:
       # nothing. Only the week's first resolving run saves: two cold runs racing will
       # both try, and the loser's save fails on the taken key, which continue-on-error
       # absorbs.
+      #
+      # A set resolved from empty is checked before it can be stored. Nothing replaces
+      # the week's entry once written, and oaklib reuses a database file it finds, so a
+      # run that died partway through a download would otherwise bake a truncated
+      # database into the week with no fallback to escape to and manual-only recovery.
+      # The check only runs when this run resolved from empty, which is the only case
+      # that can write.
+      #
+      # The notice is here because this gate's ordinary behaviour is to do nothing: a
+      # week of silent cold resolves, from oaklib moving its path or a `shell:` block
+      # turning pipefail on, would otherwise look exactly like a normal week.
       - name: Inspect resolved ontology databases
         id: onto_after
         if: ${{ !cancelled() && steps.onto_before.outcome == 'success' }}
         continue-on-error: true
         run: |
           mkdir -p ~/.data/oaklib
-          echo "resolved=$(find ~/.data/oaklib -type f -name '*.db' | wc -l)" >> "$GITHUB_OUTPUT"
+          resolved=$(find ~/.data/oaklib -type f -name '*.db' | wc -l | tr -d '[:space:]')
+          if [ "${{ steps.onto_before.outputs.restored }}" = "0" ] && [ "$resolved" != "0" ]; then
+            python3 .github/scripts/ontology_cache_intact.py || resolved=0
+          fi
+          echo "resolved=$resolved" >> "$GITHUB_OUTPUT"
+          echo "::notice title=Ontology cache::restored=${{ steps.onto_before.outputs.restored }} resolved=$resolved"
 
       - name: Save resolved ontology databases
         if: ${{ !cancelled() && steps.onto_after.outcome == 'success' && steps.onto_before.outputs.restored == '0' && steps.onto_after.outputs.resolved != '0' }}
