@@ -32,11 +32,12 @@ binding is end-dependent rather than sequence-dependent, but GO:0042162 is not a
 end-binding term: GO defines it as any molecular function by which a gene product
 interacts selectively and non-covalently with a telomeric DNA repeat sequence, and files
 it under sequence-specific DNA binding (QuickGO and OLS, both consulted 2026-12-17; GO's
-term history dates the definition rewrite and the rename from telomeric DNA binding to
-2026-02-24, a change the repo's committed GO caches have not picked up). That distinction
-decides the one species the whole PAINT dispute turns on, because *Drosophila* telomeres
-are HeT-A and TART retrotransposon arrays with no telomere repeat, so the term does not
-follow Ku into the fly on the end-binding argument alone.
+term history dates both the definition rewrite and the new name to 2026-02-24, replacing
+telomeric DNA binding; OLS serves that name under GO release 2026-07-26, which the repo's
+committed GO caches predate). That distinction decides the one species the whole PAINT
+dispute turns on, because *Drosophila* telomeres are HeT-A and TART retrotransposon arrays
+with no telomere repeat, so the term does not follow Ku into the fly on the end-binding
+argument alone.
 
 Note the PANTHER family name is misleading. "KU AUTOANTIGEN DNA HELICASE" preserves an
 early assignment of helicase activity to the Ku complex; the DNA-dependent ATPase and
