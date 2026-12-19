@@ -12,6 +12,8 @@ Li, Hodgeman and Christensen found peroxidase in the mature egg chorion and dete
 
 Han, Li and Li purified the chorion enzyme. Its Soret spectrum identified a heme prosthetic group. Guaiacol and tyrosine supplied phenolic donors for peroxide-dependent oxidation. The purified enzyme formed dityrosine from polypeptide and chorion-protein substrates. This reaction matches the chemical definition of GO:0140825 (RHEA:56136). The enzyme oxidizes tyrosyl residues and the radicals couple to form the cross-link. The authors did not identify individual endogenous substrate proteins. [PMID:10871050, full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC2880325/)
 
+Li and Li subsequently identified three major low-molecular-weight endochorion proteins and attributed their irreversible insolubilization after oviposition to peroxidase-mediated cross-linking. These are candidate endogenous substrates. The remaining question concerns the individual tyrosyl cross-links attributable to HPX8C in the intact chorion. [PMID:17098170](https://pubmed.ncbi.nlm.nih.gov/17098170/)
+
 The same enzyme can also generate peroxide during NADH oxidation in vitro. Han and colleagues proposed that this reaction might supply peroxide locally for hardening. Their experiments do not establish its contribution to peroxide production in intact eggs. The native chorion and purified-enzyme studies establish shell biochemistry. They do not demonstrate a cellular response to oxidative stress or a protective detoxification function. [PMID:11042391](https://pubmed.ncbi.nlm.nih.gov/11042391/)
 
 ## Electronic mappings
