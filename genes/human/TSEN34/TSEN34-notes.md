@@ -1,0 +1,11 @@
+# Human TSEN34 evidence notes
+
+## Compartment evidence
+
+HPA048208 labels the nucleoplasm in A-431, A-549 and U2OS cells. The Human Protein Atlas rates this localization Supported. This is antibody staining of the protein. Reactome assigns the TSEN pre-tRNA cleavage event R-HSA-5696813 to nucleoplasm (GO:0005654, compartment 7660). The event record describes the reaction of the whole enzyme. [Human Protein Atlas](https://www.proteinatlas.org/ENSG00000170892-TSEN34/subcellular) · [Reactome event data](https://reactome.org/ContentService/data/query/R-HSA-5696813)
+
+Figure 3 shows GFP-HsSen34 in the nucleus of transiently transfected HeLa cells, with distinct spots in nucleoli. Paushkin and colleagues discuss possible cycling between nucleoplasm and nucleoli. Their images show localization of the tagged subunit at one time point. They do not measure trafficking rates or localize the cleavage reaction. The paper's published Figure 3 and caption were examined directly. Its repository cache contains the abstract. [Paushkin et al., Figure 3](https://doi.org/10.1016/S0092-8674(04)00342-3)
+
+## InterPro mappings
+
+The Sen34-specific IPR016690 description states “TSEN34 constitutes one of the two catalytic subunits of the tRNA-splicing endonuclease complex, a complex responsible for identification and cleavage of the splice sites in pre-tRNA”. IPR006676 describes excision of the intron. IPR006677 and its superfamily IPR036167 describe the nuclease domain. IPR036167 explicitly says these enzymes “remove tRNA introns by cleaving pre-tRNA at the 5'- and 3'-splice sites to release the intron.” This supports narrowing the pathway row to intron recognition and cleavage. IPR011856 is broader. Its description begins “This superfamily represents a structural domain found in three types of endonucleases” and includes both DNA- and RNA-processing enzymes. Its fold-level mapping cannot distinguish their substrates. [IPR016690](https://www.ebi.ac.uk/interpro/entry/InterPro/IPR016690/) · [IPR006676](https://www.ebi.ac.uk/interpro/entry/InterPro/IPR006676/) · [IPR006677](https://www.ebi.ac.uk/interpro/entry/InterPro/IPR006677/) · [IPR036167](https://www.ebi.ac.uk/interpro/entry/InterPro/IPR036167/) · [IPR011856](https://www.ebi.ac.uk/interpro/entry/InterPro/IPR011856/)
