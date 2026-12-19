@@ -24,6 +24,11 @@ issue or PR mentions it (GitHub search for `slc24a5`, 2026-12-12).
 Re-run `just fetch-gene DANRE slc24a5 --force` before merging so both files come from the
 standard path; then re-run `just validate DANRE slc24a5`.
 
+Done on 2026-12-19. `slc24a5-goa.tsv` came back byte-identical, so no annotation row changed.
+`slc24a5-uniprot.txt` changed in two places only: the sequence-version line is now the real
+`13-SEP-2005` instead of the `12-DEC-2026` the EBI Proteins API path had put there, and a
+trailing blank line is gone. No quoted text moved, and `just validate DANRE slc24a5` passes.
+
 Done on 2026-12-12 with the repo environment (`uv sync --frozen`): publication caches for
 all nine PMIDs (`fetch-gene-pmids`), `backfill-record-sections` (nothing to change) and a
 history record. Not done, because this environment could not reach the hosts: `just phylo`
@@ -31,6 +36,11 @@ history record. Not done, because this environment could not reach the hosts: `j
 go.db from semanticsql.berkeleybop.io). GO ids and labels were checked against QuickGO
 instead; all 13 match and none is obsolete. No deep-research provider file exists; this
 notes file is not one.
+
+Done on 2026-12-19 on a networked machine: `just fetch-panther-release` (PANTHER 19.0) and
+`just phylo DANRE slc24a5`, which wrote `slc24a5-phylo.yaml`. What the extract says about the
+removed GO:0005262 IBA is recorded below; the two "not generated for this draft" caveats have
+been dropped from the review and `status` is now `COMPLETE`.
 
 ### Literature
 
@@ -73,8 +83,14 @@ PMID:23364476).
 - REMOVE: GO:0005262 calcium channel activity (IBA). NCKX proteins are antiporters, not
   channels. The PAINT node PTN000090975's only seed for this term is mouse Slc24a2 (MGI IDA,
   PMID:16407245, reduced Ca2+ flux in knockout neurons); the same IBA is on human and mouse
-  NCKX5 and the other mouse Slc24a members. Worth a PAINT/MGI report. The phylo extract was
-  not generated, so the `missing_tree_evidence` warning is expected until `just phylo` runs.
+  NCKX5 and the other mouse Slc24a members. Worth a PAINT/MGI report. The phylo extract
+  (2026-12-19) supports the removal rather than just failing to contradict it: PTN000090975 is
+  the family root, a speciation node at LUCA with 206 leaves in 59 species and 13 subfamilies,
+  so the term is asserted family-wide. Nothing in the extract stands against the verdict —
+  `self_seed: false`, `target_in_seed_clade: false`, and by the tree the one seed is a paralog
+  (`paralogs: 1`, `one_to_one_orthologs: 0`), 15 steps below the node across 3 duplications and
+  1 horizontal-transfer node, 36% identity over 439 aligned columns. No PAINT loss is recorded
+  on any row, so the kept IBA rows are unaffected.
 - NEW (both `acts_upstream_of_or_within`, IMP, PMID:16357253): GO:0048066 developmental
   pigmentation (also PMID:32274888) and GO:0032438 melanosome organization.
 - NEW (`located_in`, ISS from human NCKX5, PMID:29981211): GO:0032588 trans-Golgi network
@@ -97,6 +113,7 @@ regulation of melanin biosynthesis, which is outside this gene's rows.
 
 ### Quote check
 
-`uv run ai-gene-review validate --verbose` (without `--terms`) passes with one expected
-warning: `missing_tree_evidence` on the removed GO:0005262 IBA, which clears once `just phylo`
-runs and its row summary is quoted.
+`uv run ai-gene-review validate --verbose` (without `--terms`) passed on 2026-12-12 with one
+expected warning: `missing_tree_evidence` on the removed GO:0005262 IBA. That warning is
+cleared as of 2026-12-19, now that `just phylo DANRE slc24a5` has run and the GO:0005262 row's
+`summary` is quoted in the REMOVE's `supported_by`.
