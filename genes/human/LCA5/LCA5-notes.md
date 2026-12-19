@@ -8,6 +8,8 @@ Mouse Lca5 (Q80ST9) supplies the PAINT transport inference through the loss-of-f
 
 LC8 binds two motifs in human LCA5 and promotes higher-order oligomerization. LCA5 already dimerizes without LC8. These assays do not establish movement with dynein or a requirement for LC8 binding in IFT. [Primary biophysical study](https://pubmed.ncbi.nlm.nih.gov/36114230/)
 
+Figures 3d–f of den Hollander et al. distinguish connecting-cilium and basal-body labeling in mouse and rat retinae. Figure 4e shows centrosome-associated microtubules labeled by a lebercilin fusion in COS-1 cells. More strongly expressing cells also displayed wavy, bundled microtubules. Endogenous retinal immunolocalization and fusion-protein distribution are assessed separately. [Original figures and Results](https://www.ag-wolfrum.bio.uni-mainz.de/files/2019/01/den_Hollander_et_al._2007_Lebercilin_NatGenetics.pdf)
+
 ## Physical interaction evidence
 
 OFD1 was identified as a lebercilin interactor in a targeted ciliary protein study. [Primary study](https://pubmed.ncbi.nlm.nih.gov/19800048/)
