@@ -96,8 +96,10 @@ with quotable cached text, and four action changes were made:
 - **GO:0003824** catalytic activity and **GO:0008318** protein prenyltransferase activity are
   now **TOO_GENERAL** rather than `MARK_AS_OVER_ANNOTATED`. Both claims are true and the
   InterPro signature behind them genuinely supports them, so nothing exceeds the evidence;
-  they are simply entailed by `GO:0004662`, which this review accepts on IDA, TAS, ISS and IBA
-  rows. Neither is `MODIFY`, because an InterPro2GO mapping from a family signature shared
+  they are simply entailed by `GO:0004662`, which this review accepts on TAS, ISS, IBA and IEA
+  rows, with direct IDA support (PMID:16893176) on the parent `GO:0004661` — the GOA file has no
+  IDA row for `GO:0004662` itself.
+  Neither is `MODIFY`, because an InterPro2GO mapping from a family signature shared
   with FNTB and RABGGTB supplies no evidence of its own for the isoprenoid preference.
 - The two Reactome **GO:0005829** cytosol TAS rows moved from `KEEP_AS_NON_CORE` to **ACCEPT**,
   so that they agree with each other and with `core_functions.locations`. GGTase-I has no TM
