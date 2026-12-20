@@ -102,3 +102,14 @@ reaction is correct.
 The cyberian fallback (`just deep-research ECOLI yqhD --provider cyberian`) also failed:
 "Cyberian workflow failed: Agent did not complete within 1800s". No deep-research file
 exists for this gene. The review rests on the cached publications listed above.
+
+## 2026-12-19: review of PR 8086
+
+- The GO:1990362 REMOVE now records an INTERPRO source defect against the IPR044731 to
+  GO:1990362 InterPro2GO mapping (rules/arba/_interpro2go.txt line 29065), as PROBABLE. The
+  NADH dependence of the clostridial BdhA/BdhB and Bacillus yugJ/yugK members comes from their
+  UniProt names in `interpro/panther/PTHR43633/PTHR43633-entries.csv`, not from their papers.
+- Glyceraldehyde (UniProt: "KM=1.36 mM for glyceraldehyde", PMID:20543070) and glutaraldehyde
+  (PMID:34248896 "KM of YqhD for glutaraldehyde was calculated to be 0.55 ± 0.09 mM") were
+  added to the substrate lists. The glutaraldehyde reduction product was not measured.
+- Added a BIOLOGY knowledge gap for the physiological substrates.
