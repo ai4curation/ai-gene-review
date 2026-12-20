@@ -185,12 +185,14 @@ reaction is a question for Rhea, not something we can settle here.
   staged broader rows (GO:0022857, GO:0022857, GO:0005215) remain the honest mapping until the
   reactions are split or scoped.
 - RHEA:28747 does have function-bearing carriers. An Rh-protein review (RHCG or RHBG) is the right
-  place to decide whether the reaction is covered by GO:0008519 ammonium channel activity, which
-  carries the former ammonium transmembrane transporter term (GO:0015251) as an alt_id and BROAD
-  synonym, or needs a new term with a `narrowMatch` rather than an `exactMatch`.
+  place to decide whether the reaction is covered by GO:0008519 ammonium channel activity, or needs
+  a new term with a `narrowMatch` rather than an `exactMatch`. GO:0008519 was itself named "ammonium
+  transmembrane transporter activity" until GO renamed it and narrowed its definition to channels on
+  2024-05-01 (QuickGO term history); the old name survives as a BROAD synonym, so the generic
+  transporter term the staged proposal asks for is in effect what GO:0008519 meant before 2024.
 - The fourth reaction held back for a decision, RHEA:77711 (heme-protein nitrite reductase), has no
-  such problem: its carriers are globins that perform the reaction. A new MB (myoglobin) review
-  backing it is in progress.
+  such problem: its carriers are globins that perform the reaction. It is backed by a new MB
+  (myoglobin) review.
 
 **Feedback worth sending upstream** (not sent; recorded for the project lead):
 
