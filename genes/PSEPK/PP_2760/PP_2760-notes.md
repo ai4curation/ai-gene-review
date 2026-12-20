@@ -17,3 +17,5 @@ Wu et al. describe PP_2757–PP_2761 as sugar transport genes in KT2440 region 3
 The ribose name in the UniProt SubName is an EMBL submitter assignment (ECO:0000313). It supplies no substrate measurement.
 
 PTHR32196 supports inner-membrane localization family-wide. Its ribose-transporter assessment leaves specificity unresolved across the permease subfamilies. [Family assessment](../../../interpro/panther/PTHR32196/PTHR32196-review.yaml)
+
+PP_2760 has 9 predicted transmembrane segments. Its plasma-membrane row carries PANTHER:PTN002083610. The other permease has a different graft and topology, consistent with a possible asymmetric membrane pathway. The nucleotide-binding partner PP_2759 (Q88J90) warrants a separate ATPase review.
