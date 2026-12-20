@@ -41,3 +41,7 @@ The local Batch E chain is altered DCN abundance or loss -> altered collagen
 fibril architecture and TGF-beta availability in the ECM -> changed matrix
 tensile properties plus fibrotic signaling tone -> tissue fragility or
 fibrosis-linked remodeling phenotypes.
+
+## Mature tendon and collagen fibril diameter
+
+Beach et al. induced decorin or biglycan knockdown separately in mature mice and compared the patellar tendons with wild-type controls. Fibril diameter increased in both knockdown groups. The mechanical readouts distinguished the two groups [PMID:35171523 "knockdown of decorin resulted in minor alterations to tendon structure and no changes to mechanics"]. The reductions in insertion modulus and maximum stress occurred after biglycan knockdown. The adult tendon experiment supports a role for decorin in fibril organization and limits how far the tensile-strength result from constitutive knockout skin can be generalized. The authors also caution that pre-existing decorin protein could persist over the 30-day observation period.
