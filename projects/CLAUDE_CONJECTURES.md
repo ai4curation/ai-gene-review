@@ -4,6 +4,8 @@ description: Machine-generated conjectures taken up as curation leads, and a reg
 index_group: CROSS_CUTTING
 maturity: SCOPING
 tags: [EVALUATION]
+# "mod" (as in "1378 mod 3") is a Drosophila gene symbol; keep it as prose.
+autolink_exclude: [mod]
 ---
 
 # Claude Conjectures as Curation Leads
@@ -112,6 +114,87 @@ the gene's PANTHER tree placement (ECOLI/aroD on `GO:0046279`, MYCTU/aroQ on
 of the pattern: a conjecture's main value here was as a traversal order through
 a part of the corpus nobody had re-read.
 
+### 2. Sarcalumenin long-form reading frame
+
+| | |
+|---|---|
+| **Source** | [conjectures.claude.com/genome-gazing/281](https://conjectures.claude.com/genome-gazing/281) |
+| **Claim** | In SRL, the GRCh38 reference allele is frameshifted by an extra base in an exon unique to the long form; only the deletion allele encodes the full-length long form, yet the reference allele is common |
+| **Taken up** | 2026-12 |
+| **Maturity** | Review delivered; quantitative and organismal claims untested |
+
+**Adjudicated.** The exon arithmetic, exactly. The long-form cassette exon
+`chr16:4,206,727-4,208,104` is **1378 bp**, and 1378 mod 3 = 1, so splicing it in
+shifts the frame of everything downstream. `rs58255304` is a five-C homopolymer at
+`chr16:4,206,755-4,206,759` **inside that exon**, 28 bp from its donor end; removing
+one C gives 1377 bp = **459 codons**, which is exactly the length of UniProt's
+long-form insert `VSP_060763`, and the 932-residue isoform `Q86TD4-1` is
+20 + 459 + 453. Translating GRCh38 directly, the reference allele yields a
+**486-residue** product that holds frame for 470 residues and then stops, losing the
+**entire 453-residue C-terminal domain**; the deletion allele yields the full 932.
+The control for the method is the short form: assembling the exons that skip the
+cassette reproduces `Q86TD4-2` residue for residue. Scripts and cached records are in
+`genes/human/SRL/SRL-bioinformatics/`.
+
+**The prior-art check changed the framing**, which is the novelty trap above working
+as intended. The databases already carry the *consequence* in three places, none of
+which names the cause: UniProt's `SEQUENCE CAUTION ... Type=Frameshift` on
+`CAD89901.1`, the entry's only long-form cDNA clone; Ensembl's
+`nonsense_mediated_decay` biotype, with 486-residue translations, on the two
+transcripts that splice in the whole exon; and the fact that every *protein-coding*
+long-form transcript uses an alternative 5' donor (`4,206,953` or `4,206,989`) that
+skips the homopolymer, giving in-frame 857- and 845-residue proteins. So the
+conjecture was not telling the records something they had no trace of. The statement
+that is actually new is narrower and more useful: **no RefSeq or Ensembl transcript
+encodes the 932-residue protein**, and MANE Select is the short form, which binds no
+calcium. Recorded as a `gene_model_issues` entry (`OTHER` / `CONFIRMED`) and two
+`functional_isoforms`.
+
+**Two findings the conjecture did not make**, both of which strengthen it. First, the
+reference allele is not merely common but the **minor** allele: in gnomAD v4 genomes
+the frame-restoring deletion is at AF 0.545 (AN 151,968), and it is also the
+**ancestral** state, since human GRCh38 has five C where **all eighteen other rows**
+of the Ensembl Compara EPO primate alignment have four, every reconstructed ancestral
+node included — consistent with the rabbit insert having been reported in frame at
+1308 nt (PMID:2762314). Second, the computed 932-residue product differs from
+`Q86TD4-1` at exactly two residues, Asn294Ser (`rs9924822`) and Ser296Ala
+(`rs9922726`), both common coding variants in the same exon whose non-reference
+alleles are likewise the major ones (AF 0.543, 0.610). UniProt's long form therefore
+rests on the common haplotype at all three sites without declaring that it does.
+
+**Left open.** Which long form human muscle actually makes. Four outcomes are
+available per chromosome — 932, 857, 845 or 486 residues — and they differ in how
+many calcium sites the protein carries; no mass spectrometry identifying
+long-form-specific peptides in human muscle has been reported, let alone sorted by
+`rs58255304` genotype. Whether the extra C is a derived insertion in the human lineage
+or a single-base error in GRCh38: a one-base indel in a homopolymer is the least
+reliably called class of variant, the primate alignment cannot separate the two
+explanations, and the curation conclusion is the same either way. The conjecture's
+quantitative claims were **not** reproduced here — the 0.39× allelic read ratio, the
+plasma long-form peptide effect attributed to `rs9924822`, and the contested larger
+affinity studies; no SRL pQTL appears in Open Targets for either linked variant, the
+only plasma-protein signal at the locus being for a different gene, and `rs9924822` is
+itself a missense change in the exon, so a peptide-level effect there could reflect an
+altered peptide escaping detection rather than less protein. And which of the 13–20
+tightly linked variants is causal: all three discussed here sit within a 531 bp window
+in the same exon.
+
+**Side effects.** As in entry 1, much of the lead's value was as a traversal order
+through a part of the corpus nobody had re-read. SRL carried six GO rows, none
+experimental and nothing at all in the molecular function aspect. Reviewing them
+turned up three things. `GO:0005525` GTP binding is an InterPro2GO call whose
+dynamin-type G motifs are genuinely intact (`GPWSVGKS`, `DTPG`, `NKAD`), so the
+mapping is not a mis-assignment — but the domain faces the sarcoplasmic reticulum
+lumen, where cytosolic GTP is unavailable, and nucleotide binding has never been
+assayed; marked over-annotated. `GO:0002115` store-operated calcium entry is a
+phylogenetically sound transfer from a one-to-one mouse ortholog of a claim the source
+authors themselves attribute to compensatory upregulation of mitsugumin 29, placed at
+a PAINT node at Unikonts; also over-annotated, and the mouse row's
+`acts_upstream_of_or_within` became `involved_in` in propagation. Third, a molecular
+function gap: CASQ1, CASQ2 and HRC all carry `GO:0140314` calcium ion sequestering
+activity, some by direct assay, while sarcalumenin carried nothing, and that positive
+comparator result is what licensed proposing it.
+
 ## Adding an entry
 
 1. Review the genes the conjecture implicates in the ordinary way. The
@@ -128,6 +211,8 @@ a part of the corpus nobody had re-read.
 
 - `projects/IBA_REVIEW.md` — the propagation taxonomy the side-effect findings used.
 - `projects/GENE_MODEL_ERRORS.md` — how a split or fused model is recorded.
+- `projects/ISOFORMS.md` — genes whose isoforms differ in function, which is
+  what entry 2 turns on.
 - `projects/MICROPROTEINS.md` — the folder convention for an entry that is not a
   conventional gene product.
 - `docs/source_defects.md` — how a lost or wrong upstream statement is filed.
