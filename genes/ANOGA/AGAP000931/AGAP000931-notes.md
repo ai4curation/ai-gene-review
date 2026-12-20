@@ -1,0 +1,9 @@
+# AGAP000931 in Anopheles gambiae
+
+The mosquito Q7PSY2 and human Q8TCD1 sequences begin with a hydrophobic stretch and belong to PTHR13456:SF0. Eleven of the first 20 residues are identical in an ungapped end-to-end comparison of those stretches, including the initial MVC and a VLL stretch. The target is 96 residues long with a predicted disordered region from 65 to 96. The human protein is 76 residues long. Comparative evidence is strongest for its amino-terminal targeting sequence. A Europe PMC title/abstract search for AGAP000931 or Q7PSY2 returned no locus-specific publication.
+
+In human cells immunostaining placed endogenous C18orf32 at the periphery of lipid droplets. RNA interference abolished the puncta. Truncation and fusion experiments assigned ER and lipid-droplet targeting to the hydrophobic N terminus. These findings support ER and droplet localization in the mosquito by homology. Neither an ER leaflet nor an intrinsic enzymatic activity can be inferred from these experiments. [Bersuker et al., PMID:29275994](https://pubmed.ncbi.nlm.nih.gov/29275994/).
+
+The human protein participates in lipid droplet secretion. A C-terminal interaction with SEC22B was identified in the mammalian system. The different length and low complexity of the mosquito tail leave conservation of this particular interaction open. A mosquito secretory-autophagy annotation would require more evidence. [Kumar et al., PMID:41351175](https://pubmed.ncbi.nlm.nih.gov/41351175/).
+
+QuickGO reports IDA for ER and lipid droplet localization of human C18ORF32 under PMID:29275994. The mosquito GOA snapshot is empty. PAINT could evaluate these two specific locations for the UPF0729 ortholog branch, provided the ancestral node retains the targeting region. The absence of rows for this gene alone says nothing about taxon-wide coverage.
