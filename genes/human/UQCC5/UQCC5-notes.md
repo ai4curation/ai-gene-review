@@ -1,0 +1,7 @@
+# Human UQCC5 (SMIM4)
+
+The tagged mL62 immunoisolation recovers SMIM4 with mitochondrial ribosomal proteins (Fig. 1D). Carbonate extraction and accessibility of its C-terminal tag after outer membrane rupture establish inner membrane residence and IMS-facing topology (Fig. 4). In the SMIM4 depletion arm of Fig. 5D, cytochrome c reductase falls to 62%; the other major assembly phenotype assigned to complex IV in this paper is that of TMEM223. Figure 6D recovers newly labeled cytochrome b in SMIM4 immunoisolations. Together these results identify a ribosome-associated complex III assembly intermediate. [Primary study, PMID:34969438](https://elifesciences.org/articles/68213)
+
+The distinction matters for the human complex IV annotation. The mitochondrial localization does not by itself choose the client complex, whereas the pulse labeling and native-gel experiments do. A direct SMIM4 contact on a particular ribosomal protein has not been mapped in these assays.
+
+The SMIM4 knockdown in Fig. 5D reduced complex III to 62% of control. TMEM223 is the separate complex IV factor assayed in this study. In the mammalian COM pathway, SMIM4 (UQCC5) and BRAWNIN (UQCC6) join COMA to stabilize nascent CYTB in COMB. Attribution of the holdase activity to UQCC5 is a contribution to the complex. [Human depletion and binding experiments](https://pubmed.ncbi.nlm.nih.gov/34969438/) · [COMB study](https://pubmed.ncbi.nlm.nih.gov/35977508/)
