@@ -10,3 +10,5 @@ PTN008347844 (SAR/HA_supergroup): HH in 48, H- in 1, -H in 1, Q- in 1, LH in 1 o
 - PTN007616445 CAPAN A0A2G2ZWK1: -H
 - PTN004424081 GOSHI A0A1U8JRS2: Q-
 - PTN004424095 PRUPE A0A251PK07: LH
+
+From the repository root, run `uv run python interpro/panther/PTHR13522/check_histidines.py` with the local PANTHER 19.0 release database. The script maps the two human residues to alignment columns and prints the residue pairs for each root branch.
