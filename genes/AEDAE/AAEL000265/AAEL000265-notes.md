@@ -1,0 +1,7 @@
+# AAEL000265 in Aedes aegypti
+
+Q17PP1 is a member of the FTS subfamily of E2-like proteins. UniProt records the absence of the catalytic cysteine and explicitly cautions against assigning E2 activity. The mosquito GOA file has no rows. A Europe PMC title/abstract search for AAEL000265 or Q17PP1 found no target-specific study. The large PANTHER family PTHR24067 includes active ubiquitin-conjugating enzymes, so transfer of FTS functions requires subfamily evidence.
+
+Xu et al. purified the human FTS–Hook–FHIP complex and found a Hook C-terminal region that interacts with FTS [PMID:18799622](https://pubmed.ncbi.nlm.nih.gov/18799622/). Later reconstitution connected the intact complex to dynein–dynactin motility and showed that Hook and FHIP combinations can select different cargos [PMID:34882091](https://pubmed.ncbi.nlm.nih.gov/34882091/). The experiments support an FHF-complex and transport-process assignment by homology. They do not establish that mosquito FTS is a motor, directly recognizes any particular Rab or cargo, or catalyzes ubiquitin transfer.
+
+QuickGO records human FHF membership with IDA and the transport process with NAS. The proposed rows use the human protein Q9H8T0 as the comparison. If PAINT evaluates this family, the inactive FTS lineage offers a candidate for the complex term. The project inventory found no Aedes PAINT leaf. Consider the inactive FTS lineage for a future FHF-membership transfer once that taxon is represented; the broad E2 family is insufficient.
