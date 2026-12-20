@@ -416,3 +416,52 @@ two agonist classes are established on the human member. A deorphanisation scree
 of one or two SF6 members against the amino-acid panel from PMID:26349500 would
 be the natural bridge between the two halves, and is the one experiment this
 review would actually ask for.
+
+### OpenScientist check of the GO:0004985 proposal (2026-12-20)
+
+The proposed opioid-receptor annotation was put to OpenScientist as a
+function-assignment hypothesis, blind to this file and to the review's own
+reasoning. Report:
+`genes/human/GPR139/GPR139-hypotheses/function-hypothesis-go-0004985/openscientist.md`.
+It was queued for about nine hours before the provider dispatched it, which is
+why it lands after the review rather than before.
+
+**Verdict: partially supported — the claim holds, the term was one level too
+broad.** The run agreed that PMID:40701991 establishes the activity (binding
+plus ligand-dependent Gq/11 activation plus knockout validation, so IDA is the
+right code) and that `GO:0004985` is not disqualified by family or coupling,
+since the term is defined by ligand class and GO already applies it outside the
+OPR family. What it caught is that the term asserts responsiveness to opioids
+generally, while [file:human/GPR139/GPR139-hypotheses/function-hypothesis-go-0004985/openscientist.md
+"Every demonstrated GPR139 ligand is prodynorphin-derived."] — Leu-enkephalin
+did not compete, and beta-endorphin, morphine and nociceptin were never tested.
+
+The row therefore now proposes `GO:0038048` dynorphin receptor activity, a
+direct `is_a` child that matches the measured ligand set and still carries the
+opioid-receptor assertion through the ontology. Both terms were confirmed
+current and the ancestry confirmed against QuickGO on 2026-12-20, rather than
+taken from the report.
+
+What the term change does **not** rest on: the report's two structural analyses,
+which were not reproduced here. They transfer a canonical dynorphin pose from
+the KOR complex onto both solved GPR139 structures and report 66.7% and 73.9%
+heavy-atom clash against 2.9-29.0% in four opioid peptide receptors, and find
+zero acidic residues in the GPR139 orthosteric shell where all six comparators
+carry the position 3.32 carboxylate that anchors the opioid message residue.
+If they hold they are a good argument that
+[file:human/GPR139/GPR139-hypotheses/function-hypothesis-go-0004985/openscientist.md
+"GPR139 therefore cannot recognise dynorphin the way OPRM1, OPRD1, OPRK1 and OPRL1
+do."], and so against propagating this annotation by ISS or IBA in either
+direction. That is recorded in the row's reason as an argument, not asserted as
+a finding.
+
+Caveats the run raised that were already on the record: one group, one 2025
+paper; a 100-1000 fold gap between Ki (12-85 nM) and functional potency, with
+the transducer assays at 40 uM and the calcium puff at 160 uM, leaving the
+500 nM slice-firing experiment as the only one near a plausible concentration;
+and `[3H]-JNJ-63533054` binding "not completely abolished" in Gpr139 knockout
+membranes. It also noted that L-Trp and L-Phe were never tested head to head
+against dynorphin, which is the open question this review already asks.
+
+The run did not change the core function, which stays at `GO:0004930`: the
+dynorphin activity is not claimed as core, pending replication.
