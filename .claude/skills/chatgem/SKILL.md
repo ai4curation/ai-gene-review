@@ -43,25 +43,37 @@ When integrating transcriptomics/proteomics or condition-specific expression wei
 
 ```python
 import ast
+from typing import Literal
 
 def eval_gpr_ast_eflux(
     node: ast.AST | None,
     expr_map: dict[str, float],
     default_missing: float = 1.0,
+    or_reduce: Literal["sum", "max"] = "sum",
 ) -> float:
-    """Evaluate effective reaction capacity from a GPR AST node (And=min, Or=sum)."""
+    """Evaluate effective reaction capacity from a GPR AST node.
+
+    And is min. Or is sum (isozymes add capacity) or max (the best isozyme
+    sets the bound, as in ChatGEM's E-Flux script); both conventions appear
+    in the E-Flux literature, so choose one and state it.
+    """
+    if or_reduce not in ("sum", "max"):
+        raise ValueError(f"or_reduce must be 'sum' or 'max', not {or_reduce!r}")
     if node is None:
         return default_missing
     if isinstance(node, ast.Expression):
-        return eval_gpr_ast_eflux(node.body, expr_map, default_missing)
+        return eval_gpr_ast_eflux(node.body, expr_map, default_missing, or_reduce)
     if isinstance(node, ast.Name):
         return float(expr_map.get(node.id, default_missing))
     if isinstance(node, ast.BoolOp):
-        vals = [eval_gpr_ast_eflux(v, expr_map, default_missing) for v in node.values]
+        vals = [
+            eval_gpr_ast_eflux(v, expr_map, default_missing, or_reduce)
+            for v in node.values
+        ]
         if isinstance(node.op, ast.And):
             return min(vals)
         if isinstance(node.op, ast.Or):
-            return sum(vals)
+            return sum(vals) if or_reduce == "sum" else max(vals)
     raise ValueError(f"Unsupported GPR AST node: {ast.dump(node)}")
 ```
 

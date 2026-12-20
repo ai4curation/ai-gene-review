@@ -72,7 +72,7 @@ style: |
 - **56.7% of reviewed yeast enzymes (`306 / 540`) in `iMM904` disagree with UniProt EC annotations** on raw comparison—and **42%–61% disagree** across *M. extorquens* `iRP911`, *E. coli* `iML1515`, and human `Recon3D`.
 - **Structural GPR AST filtering separates convention from error:** parsing `AND`/`OR` Gene-Protein-Reaction trees removes complex-subunit EC propagation (`CAT5`, `COQ4`, `ETR1`, `LYS5`, `lpd`) and post-2018 EC class 7 translocase reclassifications (`PMA1`, `ATP1`), isolating **26 true top-level EC class conflicts (`4.8%`)** in yeast.
 - **What we found in GO, UniProt & Pathway DBs:** obsolete pathway `RCA` propagation (`BNA3` vs. `BNA7`), paralog localization over-propagation (`GPD1` → `GPD2` nuclear `IBA`), wrong reaction classes (`rbsD` lyase vs. transferase, `mdcD` carboxylase vs. decarboxylase), enantiomeric mislabeling (`GPP1`/`GPP2` glycerol-1-P), and unseparated moonlighting RNA-binding annotations (`PFK1`, `HXK2`, `TDH3`).
-- **What we found in GEMs & ChatGEM:** broken knockout phenotypes in `iMM904` (`GPD2` stranded in mitochondria + 3 anaerobic redox loops, bacterial `DAL3` masking `dur1,2Δ` lethality, prokaryotic `ASPOcm`/`QULNS` bypassing `BNA` genes), central-carbon flux detours (`PFK_3`/`FBA3`/`GLUK`), and a regex operator-precedence bug in ChatGEM's E-Flux parser (`+400%` error on nested complexes).
+- **What we found in GEMs & ChatGEM:** broken knockout phenotypes in `iMM904` (`GPD2` stranded in mitochondria + 3 anaerobic redox loops, bacterial `DAL3` masking `dur1,2Δ` lethality, prokaryotic `ASPOcm`/`QULNS` bypassing `BNA` genes), central-carbon flux detours (`PFK_3`/`FBA3`/`GLUK`), and a regex operator-precedence bug in ChatGEM's E-Flux parser (`+350%` error on nested complexes).
 
 ---
 
@@ -195,21 +195,21 @@ Parsing <code>cobra.core.gene.parse_gpr()</code> ASTs separates <code>BoolOp(And
 <div>
 
 ## Why ChatGEM `46._automatic_E_flux.py` Fails
-PNNL ChatGEM's E-Flux script splits GPR strings with regex `re.split(r'(\band\b|\bor\b|\(|\))')` and returns `max(stack)` without operator precedence:
+PNNL ChatGEM's E-Flux script (`pnnl/ChatGEM` commit `b347e47`) rewrites `and`/`or` to `&&`/`||`, splits GPR strings on parentheses with `re.split(r"\(|\)", gpr)`, scores each piece (`&&` → `min`, `||` → `max`) and returns `max(stack)`:
 
-| Nested GPR Expression | True AST | ChatGEM Regex | Error |
-|---|---:|---:|---:|
-| `(HXK1 or HXK2) and PFK2` | `0.20` | `1.00` | **`+0.80` (+400%)** |
-| `(PFK1 and PFK2) or (GPD1 and GPD2)` | `0.35` | `0.20` | **`-0.15` (-43%)** |
+| Nested GPR Expression | AST (`OR`=`max`) | ChatGEM Regex | Parser Error | AST (`OR`=`sum`) |
+|---|---:|---:|---:|---:|
+| `(HXK1 or HXK2) and PFK2` | `0.20` | `0.90` | **`+0.70` (+350%)** | `0.20` |
+| `(PFK1 and PFK2) or (GPD1 and GPD2)` | `0.20` | `0.20` | `0.00` | `0.35` |
 
-- **Bug 1:** `and` pops only the immediately preceding token instead of the parenthesized `(HXK1 or HXK2)` group.
-- **Bug 2:** `max(stack)` replaces additive isozyme `OR` (`sum`) with `max` whenever two complexes act in parallel.
+- **The bug:** the operator joining the parenthesised pieces is lost, so an outer `and` is scored as `max` instead of `min`.
+- **Not a bug:** isozyme `OR` as `max` (ChatGEM) or `sum` is a convention choice; both appear in the E-Flux literature.
 
 </div>
 <div>
 
 ## What the Benchmark Does and Does Not Show
-Replacing regex parsing with `ast.BoolOp` (`And` → min, `Or` → sum) gives the intended capacity on every nested rule tested.
+Evaluating the parsed `ast.BoolOp` tree (`And` → min, `Or` → max or sum) gives the intended capacity on every nested rule tested, under either `OR` convention.
 
 - The per-gene levels in the benchmark are **synthetic inputs** chosen to expose the bug, not measured expression.
 - So it says nothing about which isozyme (`HXK1`/`HXK2`, `GPD1`/`GPD2`, `ADH1`/`ADH2`) dominates in a given condition.

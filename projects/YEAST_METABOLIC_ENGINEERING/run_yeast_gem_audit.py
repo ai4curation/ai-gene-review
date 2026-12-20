@@ -24,7 +24,7 @@ import re
 import urllib.request
 from collections import Counter
 from pathlib import Path
-from typing import Any
+from typing import Any, Literal
 
 import cobra
 from cobra.flux_analysis import pfba
@@ -132,7 +132,7 @@ def eval_gpr_ast_eflux(
     node: ast.AST | None,
     expr_map: dict[str, float],
     default_missing: float = 1.0,
-    or_reduce: str = "sum",
+    or_reduce: Literal["sum", "max"] = "sum",
 ) -> float:
     """Evaluate effective reaction capacity from a GPR AST node.
 
@@ -145,7 +145,13 @@ def eval_gpr_ast_eflux(
     0.5
     >>> eval_gpr_ast_eflux(body, {"A": 0.2, "B": 0.3}, or_reduce="max")
     0.3
+    >>> eval_gpr_ast_eflux(body, {"A": 0.2, "B": 0.3}, or_reduce="maximum")
+    Traceback (most recent call last):
+    ...
+    ValueError: or_reduce must be 'sum' or 'max', not 'maximum'
     """
+    if or_reduce not in ("sum", "max"):
+        raise ValueError(f"or_reduce must be 'sum' or 'max', not {or_reduce!r}")
     if node is None:
         return default_missing
     if isinstance(node, ast.Expression):
@@ -160,39 +166,58 @@ def eval_gpr_ast_eflux(
         if isinstance(node.op, ast.And):
             return min(vals)
         if isinstance(node.op, ast.Or):
-            return {"sum": sum, "max": max}[or_reduce](vals)
+            return sum(vals) if or_reduce == "sum" else max(vals)
     raise ValueError(f"Unsupported GPR AST node: {ast.dump(node)}")
 
 
 def chatgem_buggy_eflux_parser(gpr_str: str, expr_map: dict[str, float]) -> float:
-    """Reproduce the regex/stack GPR evaluation in ChatGEM 46._automatic_E_flux.py.
+    r"""Port of ``evaluate_gpr`` from ChatGEM's ``46._automatic_E_flux.py``.
 
-    ChatGEM scores ``and`` as ``min`` and ``or`` as ``max`` within each
-    parenthesis-delimited piece, then returns ``max`` over the pieces, so the
-    operator joining the pieces is lost (an outer ``and`` becomes ``or``).
+    Ported line for line from ``pnnl/ChatGEM`` at commit
+    ``b347e478628e841143cdbb2e50ae4927248ee5bc`` (retrieved 2026-12-19;
+    ``RAG_COBRApy_codes/`` and ``skills/chatgem/references/`` copies have the
+    same function), for one condition. The upstream code:
+
+    1. returns the level of a rule that is a single known gene;
+    2. rewrites every substring ``and``/``or`` (also inside gene identifiers)
+       to ``&&``/``||``, splits the rule
+       with ``re.split(r"\(|\)", gpr)`` and splits each piece again on
+       ``&&``/``||``; unknown gene names score 0;
+    3. scores a piece containing ``&&`` as the ``min`` of its genes (also when
+       it contains ``||`` too), otherwise a piece containing ``||`` as their
+       ``max``; a piece with no operator adds nothing;
+    4. returns ``max`` over the piece scores, or 1 when no piece scored.
+
+    The operator that joins the pieces is therefore lost: an outer ``and``
+    becomes ``max``.
 
     >>> chatgem_buggy_eflux_parser("(A or B) and C", {"A": 0.2, "B": 0.3, "C": 0.9})
     0.9
+    >>> chatgem_buggy_eflux_parser("A and B or C", {"A": 0.2, "B": 0.3, "C": 0.9})
+    0.2
+    >>> chatgem_buggy_eflux_parser("X", {"A": 0.2})
+    1.0
     """
-    if not gpr_str.strip():
+    genes = re.findall(r"[\w]+", gpr_str)
+    if len(genes) == 1 and genes[0] in expr_map:
+        return float(expr_map[genes[0]])
+    if not gpr_str:
         return 1.0
-    tokens = [t.strip() for t in re.split(r"\(|\)", gpr_str) if t.strip()]
+    gpr = gpr_str.replace("and", "&&").replace("or", "||")
     stack: list[float] = []
-    for token in tokens:
-        if "and" in token and "or" not in token:
-            genes = [g.strip() for g in token.split("and") if g.strip()]
-            vals = [expr_map.get(g, 0.0) for g in genes]
-            if vals:
-                stack.append(min(vals))
-        elif "or" in token and "and" not in token:
-            genes = [g.strip() for g in token.split("or") if g.strip()]
-            vals = [expr_map.get(g, 0.0) for g in genes]
-            if vals:
-                stack.append(max(vals))
-        else:
-            if token in expr_map:
-                stack.append(expr_map[token])
-    return max(stack) if stack else 0.0
+    for part in re.split(r"\(|\)", gpr):
+        values: list[float] = []
+        for sub_expr in re.split(r"&&|\|\|", part):
+            sub_expr = sub_expr.strip()
+            if sub_expr in expr_map:
+                values.append(float(expr_map[sub_expr]))
+            elif re.findall(r"[\w]+", sub_expr):
+                values.append(0.0)
+        if "&&" in part and values:
+            stack.append(min(values))
+        elif "||" in part and values:
+            stack.append(max(values))
+    return max(stack) if stack else 1.0
 
 
 def audit_proteome_alignment(
