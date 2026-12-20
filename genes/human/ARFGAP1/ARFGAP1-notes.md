@@ -19,3 +19,11 @@ Exact-term QuickGO searches for GO:0035964 returned zero rows on human Q8N6T3, r
 The existing golgi_copi_vesicle_coat module describes assembly across eukaryotes. The accompanying human module distinguishes ARF1-dependent coat recruitment from ARFGAP1-dependent cargo sorting and GTP hydrolysis. Reactome releases ARF:GDP and the cytosolic GAP set while coatomer remains on a transport-vesicle product, so the model does not require synchronous loss of the entire coat.
 
 Manual research used the primary studies, GOA, Swiss-Prot, Reactome participant records and PANTHER above. The Falcon provider was unavailable.
+
+## SynGO assay, COPI comparators and release checks
+
+All three synapse rows cite Figure 1F. Qualitative immunoblotting ECO:0000279 projects to IEP in GAF, and the two IDAs encode the same fractionation separately. The tissue and species follow the SynGO convention. The blot localizes ArfGAP1 to synaptic fractions without assaying activity there.
+
+Production model 69d8496c00002213 assigns the ARF1 G protein activity to COPI-coated vesicle budding, and places the ARFGAP2 activity in retrograde Golgi-to-ER transport. Human TMED10 carries a GO:0035964 IDA from PMID:10052452. ARFGAP1 has independent cargo-sorting and vesicle-formation evidence with purified components (PMID:12379802), so its assignment here does not depend on transferring the process annotation of ARFGAP2. PMID:21499258 supports a positive effect on transferrin uptake. The paper directly places ARFGAP1 in the AP-2 endocytic machinery. The unsigned IBA and the AP-2 core-function description are retained without creating a separate upstream regulatory claim.
+
+The PANTHER 19.0 budding-yeast classification row for P35197 (SGD:S000002385) and fission-yeast row for O94601 (PomBase:SPCC622.14) each give PTHR45686:SF18. The InterPro inventory includes P35197 in PTHR46395:SF1. The release and inventory disagree. Root placement was assessed using the pinned release classification.
