@@ -1,0 +1,11 @@
+# Anopheles gambiae Hook (Q7PWT9, AGAP008854)
+
+A Europe PMC title/abstract search for AGAP008854 or Q7PWT9 returned no locus-specific study. The reviewed mosquito sequence belongs to Hook subfamily PTHR18947:SF39. Fly Hook is a one-to-one dipteran ortholog with 55% identity over 517 aligned columns. Both accessions and their experimentally tested relatives are distinguished below.
+
+Fly cytosolic Hook co-sediments with microtubules. The mosquito family-domain mapping uses a C-terminal signature to recognize a protein whose N terminus mediates microtubule attachment. In fly eye tissue the Boss reporter still enters cells in hook mutants, but its subsequent trafficking through multivesicular bodies changes. This supports endosomal transport and corrects the uptake-stage inference in the GOA endocytosis row. [Walenta et al., PMID:11238449](https://pubmed.ncbi.nlm.nih.gov/11238449/) and [Sunio et al., PMID:10198042](https://pubmed.ncbi.nlm.nih.gov/10198042/).
+
+C. elegans ZYG-12 binds DLI-1 and localizes to centrosomes. Purified human Hook3 binds the dynein light intermediate chain directly. FTS complex purification identified Hook and FHIP; reconstituted human complexes move with dynein/dynactin. These support a predicted FHF cargo adaptor function without specifying a mosquito cargo or human paralog-specific route. [Malone et al., PMID:14697201](https://pubmed.ncbi.nlm.nih.gov/14697201/), [Schroeder and Vale, PMID:27482052](https://pubmed.ncbi.nlm.nih.gov/27482052/), [Xu et al., PMID:18799622](https://pubmed.ncbi.nlm.nih.gov/18799622/) and [Christensen et al., PMID:34882091](https://pubmed.ncbi.nlm.nih.gov/34882091/).
+
+Six PAINT rows already propagate to Q7PWT9. The Hook alignment and the August 2026 PANTHER 19.0 IBD/IRD/IKR records identify no loss on the path from any of those six nodes to this mosquito protein. The experimental transport seed is the fly one-to-one ortholog. The cytoplasmic microtubule organization seeds instead cluster after a vertebrate duplication. The centrosome inference has worm and vertebrate evidence but no fly seed. Both secondary roles are distinguished from the conserved endosomal cargo-adaptor function.
+
+All 17 source rows are represented, including both ISS endosome rows attributed to the same fly donor on different dates. The FHF complex membership proposal is additional.
