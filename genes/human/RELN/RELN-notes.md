@@ -32,3 +32,7 @@ PMID:20809939 was read in full because it anchors RELN in the slide-driven cereb
 - `UNDECIDED` (2): serine-type peptidase activity because direct primary studies conflict.
 
 No GOA row was deleted, merged, or reordered; duplicate evidence rows were preserved. No isoform-specific or negated annotations were present in the seeded set.
+
+## 2026-12-20 · Mouse evidence behind the human small-GTPase ISS
+
+MGI assigns the donor Q60841 an IDA to GO:0051057 from Ballif et al. Reelin stimulated a Dab1/CrkL/C3G/Rap1 response in embryonic cortical neurons. Sekine et al. subsequently related this switch to terminal translocation in cortex. In their words, reelin activates the integrin “through the intracellular Dab1-Crk/CrkL-C3G-Rap1 pathway” and “the activation of Reelin signaling promotes neuronal adhesion to fibronectin through integrin α5β1”. The human neuron migration ISS uses the same mouse donor. [Donor GO annotation](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=Q60841&goId=GO%3A0051057&goUsage=exact) · [Ballif et al.](https://pubmed.ncbi.nlm.nih.gov/15062102/) · [Sekine et al.](https://pubmed.ncbi.nlm.nih.gov/23083738/)
