@@ -29,3 +29,13 @@ The Borchert et al. KT2440 fitness dataset has 332 sample records. Neither condi
 ## Permease localization
 
 ProRule PRU00441 is UniRule UR000414660. In version 13 its bacterial two-membrane condition assigns KW-0997, “Cell inner membrane.” The main rule also assigns membership in an ABC transporter complex. The two KT2440 UniProt records attribute the inner-membrane keyword to PRU00441 and predict six transmembrane helices each. The periplasmic receptor and cytoplasmic ATPases support this orientation independently of the keyword. [UniRule source](https://rest.uniprot.org/unirule/UR000414660) · [Version 13 snapshot](UR000414660-v13.json)
+
+## Alternative assignments in the native records
+
+PP_2262 is deposited as a sugar ABC permease. IPR052730 names a sugar ABC transporter and PTHR43759:SF1 names a glucose permease. [UniProtKB Q88KM8](https://www.uniprot.org/uniprotkb/Q88KM8/entry)
+
+PP_2263 is deposited as a sugar ABC permease. IPR050901 names a binding-protein-dependent permease and PTHR32243 names a maltose permease family. [UniProtKB Q88KM7](https://www.uniprot.org/uniprotkb/Q88KM7/entry)
+
+PP_2264 is deposited as a periplasmic sugar-binding protein. IPR050490 names a solute-binding family and PTHR43649:SF33 names the YtcQ polysaccharide-binding subfamily. [UniProtKB Q88KM6](https://www.uniprot.org/uniprotkb/Q88KM6/entry)
+
+The classifier names motivate a sugar alternative. The GlpV, YtcQ and UgpB comparisons above distinguish the experimentally supported glycerol-system match from family membership.
