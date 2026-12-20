@@ -11,3 +11,5 @@ Rat PC12 Glce perturbation and rescue support a cell-specific role in SMAD signa
 The family alignment places both human catalytic residues at conserved positions in the archaeal MJ1128 sequence. Its physiological substrate remains unknown. In Helobdella the two paralogs differ at these positions. The PANTHER review records the distinction between a conserved catalytic motif and a demonstrated pathway or substrate.
 
 The Perplexity provider was unavailable. This review uses the cited primary papers, the authors’ deposited structure 6HZZ, the curated UniProt record and the PANTHER release 19.0 alignment.
+
+The mouse GO-CAM 6258b8f300000398 models Glce-catalyzed epimerization in the Golgi during heparan sulfate proteoglycan synthesis. The mapped protein is the mouse ortholog. For MJ1128 the alignment supports conservation of two catalytic residues, while the glycan required by GO:0047464 remains unverified. Both the substrate-specific activity and its proteoglycan pathway are therefore restricted to the animal branch in PTHR13174. [Mouse GO-CAM](https://amigo.geneontology.org/amigo/model/6258b8f300000398)
