@@ -11,3 +11,9 @@ Clifton et al. reassembled the E. coli RbsABC system and recovered complexes con
 The separate PP_2454–PP_2459 locus includes ribokinase and is the candidate assigned to the D-ribose uptake module. No substrate-specific assay on the PP_2757–PP_2761 system was located. Searches by locus tags, UniProt accessions, rbsA-II, ribose, binding and transport found genome assignments and homolog studies. The published KT2440 fitness sample table contains no ribose or allose condition. [KT2440 ribose module](../../../modules/bacterial_ribose_uptake_and_entry.yaml) · [Borchert et al. sample table](https://github.com/fModules/putida-code/blob/f68ee007573255e9ef2fc63385037a79620d983d/data/raw_data/updated_sample_table.csv)
 
 Falcon and its Perplexity fallback were unavailable. The FEBA service returned no locus report. The literature and the deposited Borchert sample metadata were checked directly.
+
+Wu et al. describe PP_2757–PP_2761 as sugar transport genes in KT2440 region 31, which lacks synteny with W619 and GB-1. This is a comparative-genome assignment. The paper reports no ligand or uptake assay on this locus. [Wu et al.](https://pubmed.ncbi.nlm.nih.gov/20796030/)
+
+The ribose name in the UniProt SubName is an EMBL submitter assignment (ECO:0000313). It supplies no substrate measurement.
+
+PTHR32196 supports inner-membrane localization family-wide. Its ribose-transporter assessment leaves specificity unresolved across the permease subfamilies. [Family assessment](../../../interpro/panther/PTHR32196/PTHR32196-review.yaml)
