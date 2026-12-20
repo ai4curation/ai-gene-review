@@ -11,3 +11,11 @@ A search for Cryptococcus neoformans with ERG2, CNAG_00854, or sterol delta 8–
 ERG2 is a published alias. Bosch et al. use it for locus CNAG_00854 in their H99 transcript table. The transcript measurement supplies nomenclature and expression evidence only. NCBI Gene 23884630 and the archived H99 UniProt entry identify the gene by the systematic locus name; this review retains that stable key. The FungiDB API required credentials to verify its preferred display name. [Bosch et al., 2021](https://doi.org/10.1093/femsyr/foab028) and [NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/23884630)
 
 The H99 sequence supports a membrane location. The organelle assignment in the two CC rows relies on the fungal ortholog and PANTHER evidence; native localization and direct fecosterol turnover by H99 Erg2 remain open. The fungal MF IBD precedes the GOA snapshot, but a missing transfer alone does not establish a fault in the TreeGrafter pipeline. For the UniPathway row, UPA00768 justifies refinement on this gene; determining a global mapping fault requires inspecting the mapping policy.
+
+### Published alias in Table 2
+
+Bosch et al., Table 2, identifying columns from the H99 transcript entry. [Publisher’s table](https://academic.oup.com/femsyr/article/21/4/foab028/6249451)
+
+| Locus | Gene | Description |
+| --- | --- | --- |
+| CNAG_00854 | ERG2 | C-8 sterol isomerase |
