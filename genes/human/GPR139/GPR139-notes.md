@@ -320,7 +320,7 @@ in SF1). Re-derived on 2026-12-19 from the InterPro API, taxon 7777
 
 `protein/uniprot/entry/panther/PTHR46272/taxonomy/uniprot/7777/`
 
-- **69 proteins**, all three from UniProtKB/TrEMBL (`source_database:
+- **69 proteins**, all of them from UniProtKB/TrEMBL (`source_database:
   unreviewed`) — i.e. automatic gene models, none curated.
 - Three proteomes only: *Callorhinchus milii* (ghost shark) 48,
   *Scyliorhinus torazame* (cloudy catshark) 11, *Chiloscyllium punctatum*

@@ -16,6 +16,8 @@ description as machine-generated and not yet checked by a curator: `is_llm: true
 
 The family's five UniProtKB/Swiss-Prot members are GPR139 (human Q6DWJ6, mouse Q80UC8, rat
 P0C0W8; subfamily PTHR46272:SF3) and GPR142 (human Q7Z601, mouse Q7TQN9; subfamily
-PTHR46272:SF1). PANTHER reports 1701 matching proteins across 2333 taxa in six subfamilies.
+PTHR46272:SF1). PANTHER divides the family into six subfamilies, SF1 to SF6 (panther.obo). The
+InterPro entry's own `counters` block reports `proteins: 1701`, `proteomes: 750` and `taxa: 2333`;
+`taxa` exceeds `proteins`, so it is not a count of the species the 1701 proteins come from.
 
 [InterPro entry API](https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR052477/?format=json) (retrieved 2026-12-19).
