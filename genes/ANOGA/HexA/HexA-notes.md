@@ -1,0 +1,7 @@
+# HexA in Anopheles gambiae
+
+Zakharkin et al. linked a full-length cDNA to AgHex-1.1, an LSP-1-like homohexamer. The measured subunit composition (21% phenylalanine plus tyrosine) and its accumulation as a major pupal protein support an amino acid reservoir. Its potential contribution to adult protein synthesis is an inference. PMID:9219531 documents neither food intake nor energy expenditure. These measurements distinguish nutrient storage from the ARBA energy-homeostasis assignment.
+
+The authors localized HexA RNA to the larval fat body and detected the protein in late larval hemolymph. Transcript abundance falls in early pupae while pupae contain abundant hexamerin protein. Fat-body transcription alone does not locate the stored protein in intracellular granules. [PMID:9219531](https://pubmed.ncbi.nlm.nih.gov/9219531/)
+
+Q17020 is assigned to PTHR11511:SF5 within a family that also includes phenoloxidases. The AgHex-1.1 measurements support a storage protein. The Drosophila Lsp1 complex mixes chains, so its stoichiometry should not be transferred to the Anopheles homohexamer. QuickGO lists no IBA for Q17020. The fly Lsp1 chains P11995, P11996 and P11997 share SF5 and each carries experimental IMP support for GO:0045735 in QuickGO. They are candidates for a restricted PAINT gain. The comparison did not identify an existing ancestral IBA assignment missing only at the mosquito leaf.
