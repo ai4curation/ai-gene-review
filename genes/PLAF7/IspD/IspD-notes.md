@@ -21,3 +21,11 @@ PF3D7_0106900.1 also appears at row 163 of BioIDApicoplastProteome. Its enrichme
 ## PAINT
 
 The PANTHER 19.0 tree places Q8I273 at PTN001594058 in SF4. The substrate-specific IBD is at PTN000781812. One of its three SF4 seeds, Arabidopsis ISPD, shares the target's branch below that root. The two bacterial seeds lie on the other branch. The family review recommends pruning the separate Bacilli SF8 TarI branch because its enzymes use ribitol 5-phosphate. The specific IBA already reaches 3D7, so this gene requires no new ancestral assertion. The existing family-level pruning request preserves its coverage. [Gene phylogeny](IspD-phylo.yaml) · [PTHR32125 assessment](../../../interpro/panther/PTHR32125/PTHR32125-review.yaml)
+
+## Evidence limits
+
+The PANTHER alignment has 241 columns. PfIspD occupies 231 of them despite its 734-residue length. The three seed proteins are 231–302 residues long and align across 30–31% of the full parasite sequence. This supports a conserved catalytic core. UniProt predicts disorder at residues 365–402 and compositional bias at 365–390. These features account for only part of the additional sequence. [Gene alignment](IspD-phylo.yaml) · [UniProt record](IspD-uniprot.txt)
+
+PATS evaluates the features of bipartite apicoplast targeting signals. A locus-specific prediction for the chromosome 1 precursor remains unverified. The Boucher proteome is the independent experimental basis for the organelle assignment. [PATS study](https://pubmed.ncbi.nlm.nih.gov/11738814/) · [Apicoplast proteome](https://pubmed.ncbi.nlm.nih.gov/30212465/)
+
+For the biochemical evidence, I checked the complete PubMed abstracts of Wu et al. and Ghavami et al. The former reports an assay on PfIspD itself. The latter identifies the donor, acceptor and reaction products. Inhibition supports target engagement. A role mediating a cellular xenobiotic response would need separate evidence. [Wu et al.](https://pubmed.ncbi.nlm.nih.gov/25367906/) · [Ghavami et al.](https://pubmed.ncbi.nlm.nih.gov/29072835/)
