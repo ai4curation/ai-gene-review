@@ -1,0 +1,7 @@
+# PXMP2 literature notes
+
+Brosius et al. demonstrated targeting of the human 22-kDa peroxisomal membrane protein to peroxisomes. They identified two independent targeting regions that interact with PEX19. Rokka et al. separately tested channel activity of purified mouse liver Pxmp2. The human localization experiment and the mouse channel assay support different claims. [Human targeting study](https://pubmed.ncbi.nlm.nih.gov/11590176/) · [Mouse channel experiments](https://doi.org/10.1371/journal.pone.0005090)
+
+QuickGO record UniProtKB:Q9NR77!238451588 lists three alternative cellular contexts for the cytoplasm observation. Its source expression is part_of(CL:0000182)|part_of(CL:0000121)|part_of(CL:0002306), corresponding to hepatocyte, Purkinje cell and epithelial cell of proximal tubule, respectively. These are alternatives in a single annotation. The LinkML extensions list retains each predicate and filler.
+
+The three Reactome reactions R-HSA-9603804, R-HSA-9603784 and R-HSA-9603775 include Q9NR77 as class I peroxisomal membrane-protein cargo. Their participants trace PXMP2 from the cytosolic precursor pool through PEX19 binding and PEX3 docking to the inserted protein. These are successive sorting intermediates for the same protein. [Cargo binding](https://reactome.org/content/detail/R-HSA-9603804) · [Docking](https://reactome.org/content/detail/R-HSA-9603784) · [Membrane insertion](https://reactome.org/content/detail/R-HSA-9603775)
