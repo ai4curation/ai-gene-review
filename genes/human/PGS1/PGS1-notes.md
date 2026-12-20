@@ -1,0 +1,19 @@
+# Human PGS1
+
+PGS1 transfers a phosphatidyl group from CDP-diacylglycerol to glycerol 3-phosphate. The resulting phosphatidylglycerophosphate is dephosphorylated by a second enzyme. Hamster complementation and purification resolve the reaction and the role of PGS1 in phosphatidylglycerol and cardiolipin production. The ortholog used in the six GOA similarity transfers, Q9Z2Z7, is Chinese hamster PGS1. [CHO complementation](https://pubmed.ncbi.nlm.nih.gov/9880566/) · [Purified enzyme](https://pubmed.ncbi.nlm.nih.gov/11171073/)
+
+Human A549 cells incorporate fluorescent PGS1 into Mieap condensates associated with mitochondria. The imaging study assigns PGS1 to cardiolipin biosynthesis. Inside the mitochondrion, MitoCarta assigns the human protein to the inner membrane (MIM). Its human inventory, sheet A, supplies the following fields in the order Symbol, MitoCarta3.0_SubMitoLocalization and UniProt. [Human cell imaging](https://pubmed.ncbi.nlm.nih.gov/38322995/) · [MitoCarta 3.0 human inventory](https://sites.broadinstitute.org/files/mitocarta/files/documents/human.mitocarta3.0.xls)
+
+    PGS1 | MIM | Q32NB8
+
+The human MitoCoP workbook, Table S1B, row 826, identifies PGS1 by accession. The following are its Protein Group IDs, Simplified protein IDs, Gene name and MitoCoP fields. A value of 1 indicates inclusion in the mitochondrial inventory. [Table S1, PMID 34800366](https://ars.els-cdn.com/content/image/1-s2.0-S1550413121005295-mmc2.xlsx)
+
+    6531 | Q32NB8 | PGS1 | 1
+
+The CHO purification paper reports mitochondrial enrichment in Figure 7. Its discussion treats the matrix as a proposed site of precursor processing and suggests exposure of the mature enzyme to the intermembrane space. It does not localize catalysis to the soluble matrix. Stimulation by calcium or magnesium during a reaction is a different measurement from binding calcium to purified PGS1. [Kawasaki et al., discussion, pages 14–15](https://portlandpress.com/biochemj/article-pdf/354/1/9/705831/bj3540009.pdf)
+
+The LIFEdb ER assignment derives from a fluorescent fusion screen. The original image and terminal tag for this clone could not be verified. The method reference describes proteins being classified from tagged cDNAs. Current Human Protein Atlas imaging gives vesicles as its main location. [LIFEdb method](https://geneontology.org/GO_REF/0000054) · [Human Protein Atlas](https://www.proteinatlas.org/ENSG00000087157.json)
+
+    "Subcellular main location": ["Vesicles"]
+
+The human studies and primary ortholog papers were reviewed manually. The Perplexity provider was unavailable.
