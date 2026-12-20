@@ -1,0 +1,9 @@
+# PP_4748 in the KT2440 amino acid ABC importer
+
+The four consecutive reverse-strand genes PP_4751, PP_4750, PP_4749 and PP_4748 encode a predicted ATP-binding subunit (K02028), two permeases (K02029) and a polar amino acid receptor (K02030), respectively. PP_4748 carries the YxeM-related PTHR35936:SF19 receptor signature. Both permeases carry IPR010065, the amino acid ABC transporter permease signature. [Native sequence, locus and fitness comparisons](PP_4748-bioinformatics/RESULTS.md)
+
+Burguière et al. placed Bacillus subtilis YxeMNO in the polar amino acid transporter family. Their cystine experiments implicated other systems. Niehaus et al. found that yxeM, yxeN and yxeO mutants still grew on S-(2-succino)cysteine (Fig. 3A), with small fitness effects in the pooled screen (Fig. 2). They proposed possible redundancy. Neither study established a substrate for the KT2440 proteins. [Burguière et al., PMID 15262924](https://doi.org/10.1128/JB.186.15.4875-4884.2004) and [Niehaus et al., PMID 29626092, Figs. 2 and 3A](https://pmc.ncbi.nlm.nih.gov/articles/PMC5971453/)
+
+A Europe PMC search for PP_4748, PP4748, PP_4749, PP_4750 and their UniProt accessions with either Pseudomonas putida or Pseudomonas alloputida returned no indexed locus-specific paper. The published KT2440 mutant fitness matrix contains a row for each gene. PP_4748: 332 scores, range -0.524 to 0.570. Fitness is an indirect readout. A native ligand-binding or uptake measurement would be needed to name the physiological substrate. [Borchert et al., PMID 38323821](https://pubmed.ncbi.nlm.nih.gov/38323821/)
+
+A 33-base upstream extension of the KT2440 coding sequence translates to an 11-residue extension of Q88DS5 and gives a 277-residue protein identical to Pa_12 A0ACN4WU91, which has a SignalP prediction at residues 1–26. The apparent signal-peptide difference can arise from the annotated start. No native N-terminal peptide was identified in the sources examined.
