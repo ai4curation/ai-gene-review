@@ -34,6 +34,8 @@ Q92XA4	Q88K75:666	Q88DY1:426.5	Q88JQ7:364.5
 
 Run the comparison script with `--rank-proteome KT2440.fasta.gz`. It scores complete donor sequences against every entry by local alignment using BLOSUM62, gap opening −10 and extension −0.5. The SHA-256 of the decompressed FASTA was `06c052069cbf914a93494ef6e144ab72266df002fa892ceec88de2b030999bb3`. [UniProt reference proteome UP000000556](https://rest.uniprot.org/uniprotkb/stream?query=proteome%3AUP000000556&format=fasta&compressed=true)
 
+The second-ranked candidates form another KT2440 locus. Q88DX9 (PP_4689) is annotated as a heme-binding receptor, Q88DY0 (PP_4688) as its permease and Q88DY1 (PP_4687, HmuV) as its ATPase. These raw local alignment scores depend on alignment length. The donor-to-proteome ranking does not test reciprocal best hits in the donor proteome. [KT2440 locus records](https://rest.kegg.jp/get/ppu:PP_4689+ppu:PP_4688+ppu:PP_4687)
+
 ## PANTHER graft
 
 PANTHER v20 node PTN002020428 is an internal speciation node in PTHR30472:SF67. It lists vitamin transport positively and siderophore-iron import into cell with NOT. The KT2440 TreeGrafter row assigns siderophore-iron import positively using this node. The four leaves include Shewanella BtuC and P. aeruginosa PA2914. The node's vitamin annotation is a reason to consider corrinoid uptake, but it cannot distinguish intact corrinoid from cobalt uptake in KT2440. [PANTHER treeinfo](https://pantherdb.org/services/oai/pantherdb/treeinfo?family=PTHR30472)
