@@ -8,3 +8,9 @@
 - GFP: cytoplasm + nucleus [PMID:14562095].
 - Legacy IMP "adenine biosynthetic process" (PMID:17247984, 1960 mapping paper): adenine auxotrophy reflects a block in IMP synthesis, not free-base synthesis -> MODIFY to de novo IMP biosynthetic process.
 - Salvage RCA (PWY3O-285) removed: de novo-only step.
+
+
+## 2026-12-13 Single-organism IBA distance review (Batch K)
+
+- Generated `ADE8-phylo.yaml` (`PANTHER 19.0`, `PTHR43369:SF2`), added `propagation_review` and tree summaries across all three GOA `IBA` rows (`GO:0004644`, `GO:0005737`, `GO:0006189`), and added `ADE8-deep-research-sgd.md` with `reference_review`.
+- Updated both `GO:0005737` (`cytoplasm`) rows (`HDA` `PMID:14562095` and single-seed `R1` Tier 7 LUCA `IBA` at `PTN000055290` from *E. coli* `PurN`/`UniProtKB:P08179`, 31% identity, 0 duplications) from `ACCEPT` to `TOO_GENERAL` (`TERM_SCOPING_PROBLEM` / `GRANULARITY_MISMATCH`), since `GO:0005829` (`cytosol`) is already accepted on five YeastPathways `RCA` rows and in `core_functions` (`cytoplasm_policy`).

@@ -1,0 +1,7 @@
+# VanK (PP_3740) in Pseudomonas putida KT2440
+
+Wada et al. identify PP_3740 as vanK. Figure 6 shows radiolabeled vanillate and protocatechuate uptake by cells expressing VanK. Protonophore treatment inhibited both activities. Native-strain vanillate conversion depended most strongly on VanK at alkaline pH. The earlier ferulate growth phenotype and partial conversion defect leave a possible accessory role for VanK on ferulate. Direct transport was demonstrated for vanillate and protocatechuate. [Wada et al., full text](https://www.sciencedirect.com/science/article/am/pii/S1096717621000215) · [D’Arrigo et al., Figure 2](https://doi.org/10.1111/1758-2229.12704)
+
+TreeGrafter node PTN002362870 in PANTHER release 19.0 resolves to the Pseudomonas aeruginosa PAO1 reference leaf PA4903 (Q9HUR0) in family PTHR23508. The PAO1 leaf establishes the family placement. Ligand assignments require evidence for the KT2440 protein. The node is reproducible with PantherRelease.tree("PTHR23508") by looking up its persistent ID in an_of and inspecting leaves_below. [PANTHER release 19.0](https://data.pantherdb.org/ftp/panther_library/19.0/)
+
+The KT2440 PP_3740 record contains 12 Phobius-predicted transmembrane segments. The multipass topology and aromatic acid/proton symporter family placement support a cytoplasmic membrane location. [KT2440 sequence features](PP_3740-uniprot.txt) · [Wada et al., full text](https://www.sciencedirect.com/science/article/am/pii/S1096717621000215)
