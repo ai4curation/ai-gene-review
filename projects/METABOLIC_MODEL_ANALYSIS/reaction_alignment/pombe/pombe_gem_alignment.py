@@ -30,6 +30,8 @@ from __future__ import annotations
 import csv
 import gzip
 import hashlib
+import json
+import random
 import re
 import sqlite3
 import sys
@@ -60,6 +62,11 @@ POMGEM_MEMBER = "models/pomGEM.xml"
 POMBASE_RELEASE = "pombase-2026-12-01"
 POMBASE_BASE = f"https://www.pombase.org/data/releases/{POMBASE_RELEASE}"
 GO_DB = Path("~/.data/oaklib/go.db").expanduser()
+# The GO production list the repo's gocams/ cache is filled from
+# (ai_gene_review.etl.gocam.PRODUCTION_INDEX_URL).
+GO_PRODUCTION_INDEX = "https://go-public.s3.amazonaws.com/files/gocam-models.json"
+HAND_CHECK_SEED = 20261219
+HAND_CHECK_SIZE = 12
 
 NS = {
     "s": "http://www.sbml.org/sbml/level3/version1/core",
@@ -419,15 +426,129 @@ class Activity:
     )  # (predicate, activity)
 
 
+def gocam_ids(listing: str) -> list[str]:
+    """Model ids linked from a PomBase ``web-json/go-cam/`` directory listing.
+
+    >>> gocam_ids('<a href="66187e4700001573.yaml">x</a> <a href="index.html">')
+    ['66187e4700001573']
+    """
+    return sorted(set(re.findall(r'href="([0-9a-f]{16})\.yaml"', listing)))
+
+
 def fetch_gocams(cache: Path) -> Path:
     """Every GO-CAM model of the PomBase release, as gocam-py YAML."""
     folder = cache / f"pombase_gocam_{POMBASE_RELEASE.split('-', 1)[1]}"
     listing = gra.fetch(f"{POMBASE_BASE}/web-json/go-cam/", folder / "index.html")
-    for mid in sorted(
-        set(re.findall(r'href="([0-9a-f]{16})\.yaml"', listing.read_text()))
-    ):
+    ids = gocam_ids(listing.read_text())
+    if not ids:
+        raise ValueError(
+            f"no GO-CAM model ids in {listing}; delete it and its .source.yaml "
+            "sidecar so that the listing is fetched again"
+        )
+    for mid in ids:
         gra.fetch(f"{POMBASE_BASE}/web-json/go-cam/{mid}.yaml", folder / f"{mid}.yaml")
     return folder
+
+
+def date_modified(path: Path) -> str:
+    """The ``date_modified`` of a gocam-py YAML file, read from its header."""
+    with path.open() as fh:
+        for line in fh:
+            if line.startswith("date_modified:"):
+                return line.split(":", 1)[1].strip().strip("'\"")
+            if line.startswith("activities:"):
+                break
+    return ""
+
+
+def gocam_cache_comparison(cache: Path, release: Path) -> dict[str, Any]:
+    """How the repo's ``gocams/`` cache compares with the PomBase release.
+
+    Counts the PomBase models in the GO production list (the repo cache's
+    source) and, for each model in the release, whether the repo cache has it
+    and whether the release copy has a later ``date_modified``.
+    """
+    index = gra.download(GO_PRODUCTION_INDEX, cache / "go-production-gocam-models.json")
+    go_ids = {
+        e["gocam"].rsplit("/", 1)[-1]
+        for e in json.loads(index.read_text())
+        if "PomBase" in (e.get("groupnames") or [])
+    }
+    rel_ids = {p.stem for p in release.glob("*.yaml")}
+    status: Counter[str] = Counter()
+    for mid in sorted(rel_ids):
+        src = gra.REPO / "gocams" / mid / f"{mid}-src.yaml"
+        if not src.exists():
+            status["missing_from_repo_cache"] += 1
+            continue
+        a, b = date_modified(release / f"{mid}.yaml"), date_modified(src)
+        key = (
+            "newer_in_release"
+            if a > b
+            else "same_date"
+            if a == b
+            else "older_in_release"
+        )
+        status[key] += 1
+    return {
+        "go_production_list": GO_PRODUCTION_INDEX,
+        "pombase_models_in_go_production_list": len(go_ids),
+        "pombase_release": POMBASE_RELEASE,
+        "models_in_pombase_release": len(rel_ids),
+        "in_go_list_not_in_release": sorted(go_ids - rel_ids),
+        "release_models_against_repo_gocams": dict(sorted(status.items())),
+    }
+
+
+def ortholog_tally(genes_out: dict[str, Any]) -> dict[str, int]:
+    """How the iMM904 orthologs of UniProt-DISJOINT pombe genes fare in iMM904.
+
+    >>> ortholog_tally({"A": {"sources": {"uniprot": {"category": "DISJOINT"}},
+    ...   "imm904_orthologs": [{"imm904_uniprot": "EC_ONLY"}]}})
+    {'ortholog_disjoint_or_ec_only_in_imm904': 1}
+    """
+    out: Counter[str] = Counter()
+    for v in genes_out.values():
+        if v["sources"].get("uniprot", {}).get("category") != "DISJOINT":
+            continue
+        cats = {o["imm904_uniprot"] for o in v.get("imm904_orthologs", [])}
+        if not cats:
+            out["no_ortholog"] += 1
+        elif cats == {"NOT_IN_IMM904"}:
+            out["orthologs_not_in_imm904"] += 1
+        elif cats & {"DISJOINT", "EC_ONLY"}:
+            out["ortholog_disjoint_or_ec_only_in_imm904"] += 1
+        else:
+            out["ortholog_otherwise_in_imm904"] += 1
+    return dict(sorted(out.items()))
+
+
+def hand_check_sample(
+    genes_out: dict[str, Any],
+    seed: int = HAND_CHECK_SEED,
+    size: int = HAND_CHECK_SIZE,
+) -> dict[str, Any]:
+    """A seeded random sample of UniProt-DISJOINT genes for the hand check.
+
+    >>> g = {f"G{i}": {"symbol": None, "sources": {"uniprot": {"category": "DISJOINT"}}}
+    ...      for i in range(5)}
+    >>> len(hand_check_sample(g, seed=1, size=2)["genes"])
+    2
+    """
+    population = sorted(
+        g
+        for g, v in genes_out.items()
+        if v["sources"].get("uniprot", {}).get("category") == "DISJOINT"
+    )
+    genes = random.Random(seed).sample(population, min(size, len(population)))
+    return {
+        "source": "uniprot",
+        "category": "DISJOINT",
+        "seed": seed,
+        "population": len(population),
+        "genes": genes,
+        "symbols": [genes_out[g]["symbol"] for g in genes],
+    }
 
 
 def load_gocams(folder: Path) -> tuple[dict[str, Activity], dict[str, Any]]:
@@ -949,6 +1070,7 @@ def imm904_context(
 
 
 def align(cache: Path, ref: gra.Reference) -> dict[str, Any]:
+    ref.start_model()
     data = load_pomgem(fetch_pomgem(cache), ref, cache)
     rxns = data.reactions
     by_gene: dict[str, list[gra.ModelReaction]] = defaultdict(list)
@@ -957,7 +1079,8 @@ def align(cache: Path, ref: gra.Reference) -> dict[str, Any]:
             by_gene[g].append(rxn)
     genes = set(by_gene)
     ann = gene_annotations(genes, cache, ref)
-    acts, gocam_meta = load_gocams(fetch_gocams(cache))
+    release = fetch_gocams(cache)
+    acts, gocam_meta = load_gocams(release)
     for g in genes:
         mfs = {a.mf for a in acts.values() if g in a.genes}
         if mfs:
@@ -1056,6 +1179,9 @@ def align(cache: Path, ref: gra.Reference) -> dict[str, Any]:
     for g in disjoint:
         genes_out[g]["imm904_orthologs"] = ctx[g]
     summary["reviewed_genes"] = reviewed_comparison(genes_out)
+    summary["gocam_cache_comparison"] = gocam_cache_comparison(cache, release)
+    summary["hand_check_sample"] = hand_check_sample(genes_out)
+    summary["imm904_orthologs_of_uniprot_disjoint"] = ortholog_tally(genes_out)
     return {
         "summary": summary,
         "genes": genes_out,
@@ -1111,6 +1237,11 @@ def main(
         "metanetx_version": gra.MNX_VERSION,
         "uniprot": f"rest.uniprot.org stream organism_id:{CFG.taxon}, fields accession,gene_orf,gene_primary,ec,rhea",
         "goa": f"QuickGO downloadSearch, molecular_function, taxon {CFG.taxon} exact",
+        "files": [
+            gra.file_provenance(path, url)
+            for path, url in sorted(gra.FETCHED.items(), key=lambda kv: kv[0].name)
+            if not re.fullmatch(r"[0-9a-f]{16}\.yaml", path.name)
+        ],
     }
     with (out_dir / "summary.yaml").open("w") as fh:
         yaml.dump({"provenance": provenance, "model": result["summary"]}, fh, **dump)

@@ -21,6 +21,10 @@ in chemistry but wrong in compartment, cofactor or gene.
   given hexaprenyl diphosphate synthesis (PPTTm) where UniProt has
   decaprenyl diphosphate synthase (RHEA:27802), and coq4, coq6 and coq7 are
   DISJOINT against UniProt.
+- Further budding-yeast assignments that do not hold in fission yeast:
+  glutathione peroxidase on gpx1, which PomBase annotates NOT glutathione
+  peroxidase activity; ureidoglycolate hydrolase on the DAL3 ortholog
+  SPAC19G12.04, which is a lyase; and 4-nitrophenyl phosphatase on pho2.
 - As in the parent analysis, most DISJOINT genes are representation
   differences or matching failures, not errors.
 
@@ -62,13 +66,17 @@ id when MetaNetX 4.5 still has it, else from KEGG reaction, else from the
 BiGG id. pomGEM has no Rhea cross-references.
 
 **GO-CAM.** The repo's GO-CAM cache (`gocams/`, filled from the GO
-production list) is stale for PomBase. The GO list, last modified 2026-05-28,
-has 132 PomBase models. The PomBase release of 2026-12-01 has 152. Of these,
-21 are missing from the repo cache and 77 have a later `date_modified`. The
-script therefore reads the release's own gocam-py YAML
+production list) is stale for PomBase. The script measures this and writes it
+to `gocam_cache_comparison` in `summary.yaml`. The GO list has 132 PomBase
+models and the PomBase release of 2026-12-01 has 152. Of the release models,
+21 are missing from the repo cache and 77 have a later `date_modified` there;
+one model in the GO list (67369e7600004023) is not in the release. PR #9038
+adds the 21 missing models to `gocams/`; until it merges and is refreshed,
+the script reads the release's own gocam-py YAML
 (`pombase-2026-12-01/web-json/go-cam/*.yaml`, the same format as the repo
-cache) into `~/.cache/gem-reaction-alignment/pombase_gocam_2026-12-01/`; it
-does not refresh `gocams/`. An activity belongs to its enabling gene, or to
+cache) into `~/.cache/gem-reaction-alignment/pombase_gocam_2026-12-01/`. It
+does not write to `gocams/`, and it stops with an error if the cached
+directory listing names no models. An activity belongs to its enabling gene, or to
 each PomBase member of an enabling complex (149 of 2,058 activities). Four
 comparisons follow:
 
@@ -102,22 +110,22 @@ looked up in `../out/iMM904_genes.yaml`.
 Genes agreeing, as a share of genes whose source names at least one reaction
 (the parent's convention):
 
-| Source | AGREE | DISJOINT | EC_ONLY | MODEL_EXTRA |
-|---|---|---|---|---|
-| UniProt | 277/535 (52%) | 61 | 118 | 75 |
-| GO | 290/607 (48%) | 89 | 105 | 77 |
-| GO independent | 290/606 (48%) | 89 | 105 | 77 |
-| Review | 207/343 (60%) | 24 | 44 | 58 |
-| GO-CAM MF (`gocam_mf`) | 222/443 (50%) | 64 | 73 | 75 |
-| GO-CAM combined (`gocam`) | 296/478 (62%) | 100 | n/a | 79 |
+| Source | AGREE | DISJOINT | UNCOMPARABLE | EC_ONLY | MODEL_EXTRA |
+|---|---|---|---|---|---|
+| UniProt | 277/535 (52%) | 49 | 14 | 116 | 75 |
+| GO | 290/607 (48%) | 80 | 10 | 104 | 77 |
+| GO independent | 290/606 (48%) | 80 | 10 | 104 | 77 |
+| Review | 209/345 (61%) | 24 | 0 | 44 | 58 |
+| GO-CAM MF (`gocam_mf`) | 222/443 (50%) | 44 | 21 | 72 | 75 |
+| GO-CAM combined (`gocam`) | 296/478 (62%) | 100 | n/a | n/a | 79 |
 
-iMM904 scored 52% (UniProt) and 50% (GO) in the parent analysis. The
-combined GO-CAM count has no EC level, so its DISJOINT absorbs what other
-sources call EC_ONLY. Of the 529 activities that support a model reaction,
-382 do so through the MF term alone, 130 through chemicals alone, and 17
-through both. On the 366 reviewed genes, 8 move from agreeing under GO to
-disagreeing under the review, and 10 move the other way (listed in
-`summary.yaml`).
+As in the parent, the denominators include UNCOMPARABLE genes. iMM904 scored
+52% (UniProt) and 49% (GO) there. The combined GO-CAM count has neither an EC
+level nor an UNCOMPARABLE category, so its DISJOINT absorbs both. Of the 529
+activities that support a model reaction, 382 do so through the MF term
+alone, 130 through chemicals alone, and 17 through both. On the 366 reviewed
+genes, 8 move from agreeing under GO to disagreeing under the review, and 12
+move the other way (listed in `summary.yaml`).
 
 **GO-CAM coverage.** 504 of 724 model genes (70%) enable at least one
 activity in the 152 PomBase models; 750 activity-gene pairs. Of these, 529
@@ -156,40 +164,51 @@ The real cases are below.
 
 ## Hand check
 
-Twelve UniProt-DISJOINT genes, drawn at random (seed 20261219) from the 61,
-and six genes chosen from GO-CAM disagreements. Rhea equations are from
-rhea-db.org, and UniProt text from the current entries.
+The sample is `hand_check_sample` in `summary.yaml`: twelve genes drawn from
+the 49 UniProt-DISJOINT genes by `hand_check_sample()` (Python
+`random.Random(20261219).sample` over the sorted gene ids). Below them are
+four rows chosen from GO-CAM disagreements and three genes kept from a
+pre-merge run of the sample. Rhea equations are from rhea-db.org, and UniProt
+text from the current entries.
 
 | Gene | Model reaction | Annotation | Class | Note |
 |---|---|---|---|---|
-| rip1 | r_0439 (ubiquinol-6:cytochrome c) | RHEA:11484 | matching failure | cytochrome c carrier unresolved; ubiquinol-6 is the Q6 carry-over |
-| grs1 | GLYTRSm | RHEA:16013 | matching failure | model tRNA species have no ChEBI |
-| tum1 | CYANSTm (thiosulfate:cyanide sulfurtransferase) | RHEA:21740 (3-mercaptopyruvate sulfurtransferase) | real, uncertain | UniProt function is by similarity (ECO:0000250) |
-| bcp1 | THIORDXni | RHEA:62620 | representation | thioredoxin as protein carrier |
+| *Seeded sample* | | | | |
 | SPBC646.03 (GatA) | AMID, GLNTRSm | RHEA:15889 | AMID real; GLNTRSm representation | AMID (4-guanidinobutanamide amidase) is iMM904's AMID on HER2/YDR242W carried over; UniProt: Glu-tRNA(Gln) amidotransferase subunit A |
-| pho2 | r_4220 (4-nitrophenyl phosphate phosphatase) | RHEA:14369 (phosphoglycolate) | real, budding-yeast carry-over | p-nitrophenyl phosphate is an assay substrate; UniProt describes a metabolite-repair phosphatase. Ortholog PHO13 (YDL236W) |
-| coq6 | r_0532, 2HPMBQMTm, 3DH5HPBMTm, 2HP6MPMOm, r_0963 | RHEA:81259, RHEA:81295 | real, budding-yeast carry-over | all hexaprenyl (Q6); UniProt: "4-hydroxy-3-(all-trans-decaprenyl)benzoic acid". All five reactions sit on one 7-gene `and` rule (coq3–coq9) |
-| vma1 | r_1085, r_1086 (V-ATPase) | RHEA:57720 | matching failure | proton transport; H+ is ignored |
-| frp1 | r_4275 (Fe3+ to Fe2+, NADPH) | RHEA:28795 (Fe-siderophore) | representation | free iron against siderophore |
-| hst4 | r_0767 (NAD nucleosidase) | RHEA:43636 (protein deacetylation) | representation | sirtuin modelled as NAD hydrolysis |
-| gpx1 | GTHPi (glutathione peroxidase) | RHEA:62620 (thioredoxin) | real, budding-yeast carry-over | iMM904's GTHPi includes YKL026C (GPX1); PomBase has NOT glutathione peroxidase activity (PMID:18162174): "preferred thioredoxin to glutathione as an electron donor" |
+| erg25 | r_0238, r_0240, r_0241, HMR_1503 (NADPH) | RHEA:47056, RHEA:55244 (cytochrome b5) | representation | electron donor |
+| erg1 | SQLEr, SQLErx (NAD(P)H) | RHEA:25282 (NADPH-hemoprotein reductase) | representation | electron carrier |
+| set1 | r_4193 (histone lysine monomethylation) | RHEA:60260 and others (H3K4 trimethylation) | representation | protein substrate and degree of methylation |
 | thi2 | r_4252 | RHEA:55708 | representation | suicide enzyme's own cysteine as sulfur donor |
+| bcp1 | THIORDXni | RHEA:62620 | representation | thioredoxin as protein carrier |
+| SPAC4D7.02c | r_3098–r_3103 (PG phospholipase C, species) | RHEA:32927 | matching failure | same chemistry; lipid species did not pair with the generic Rhea compounds |
+| cyt1 | r_0439 (ubiquinol-6:cytochrome c) | RHEA:11484 | matching failure | cytochrome c carrier unresolved; ubiquinol-6 is the Q6 carry-over |
+| stm1 | HISt6, LYSt6, ARGt6 (vacuolar H+ antiport) | RHEA:71063 (His/Arg exchange) | representation | transport mechanism |
+| dps1 | PPTTm (hexaprenyl diphosphate) | RHEA:27802 (decaprenyl diphosphate) | real, budding-yeast carry-over | Q6 against Q10 |
+| SPAC18B11.02c | DRTPPD (riboflavin-pathway deaminase) | RHEA:48348 (RNA pseudouridine synthase) | real, uncertain | ortholog is PUS9 (YDL036C); UniProt function by similarity (ECO:0000250) |
+| SPAC19G12.04 | UGLYCH (ureidoglycolate to CO2 + NH4+ + glyoxylate) | RHEA:11304 (ureidoglycolate lyase, to urea) | real, budding-yeast carry-over | DAL3 ortholog (YIR032C); the parent lists DAL3 as DISJOINT in iMM904; GO-CAM's link to urease (ure1) through urea is NOT_CONNECTED |
+| *From GO-CAM disagreements* | | | | |
 | ura3 | DHORDfum (dihydroorotate + fumarate) | GO-CAM gomodel:69a0c46f00003691, ubiquinone in, ubiquinol out | real, budding-yeast carry-over | the model's only DHODH reaction, iMM904's DHORDfum on URA1 (YKL216W); UniProt P32747: "Does not use fumarate and NAD as electron acceptors" |
 | arg3, arg4, arg5 | OCBT, CBPS (cytosol) | GO-CAM gomodel:665912ed00002626, mitochondrial matrix | real (location), budding-yeast carry-over | iMM904's OCBT (ARG3, YJL088W) and CBPS (CPA1/CPA2) are cytosolic; UniProt P31317 "Ornithine carbamoyltransferase, mitochondrial", O94313 mitochondrion (PMID:200419) |
 | pdc101 | RXN00215 (4-methyl-2-oxopentanoate decarboxylation) only | GO-CAM gomodel:678073a900000393, pyruvate decarboxylase | real (gene rule) | the model's PYRDC is on pdc201 (SPAC3G9.11c) alone; PMID:25102102: "Pdc101 is most likely the primary pyruvate decarboxylase that supports exponential growth" |
 | urg2 | RXN01592, RXN01593 (thymidine phosphorylase) | GO-CAM gomodel:69a0c46f00003691 and UniProt Q9US43, uracil phosphoribosyltransferase | real, uncertain | uracil phosphoribosyltransferase is on SPAC1B3.01c only; UniProt function is ECO:0000305 |
+| *From a pre-merge sample (still DISJOINT)* | | | | |
+| coq6 | r_0532, 2HPMBQMTm, 3DH5HPBMTm, 2HP6MPMOm, r_0963 | RHEA:81259, RHEA:81295 | real, budding-yeast carry-over | all hexaprenyl (Q6); UniProt: "4-hydroxy-3-(all-trans-decaprenyl)benzoic acid". All five reactions sit on one 7-gene `and` rule (coq3–coq9) |
+| gpx1 | GTHPi (glutathione peroxidase) | RHEA:62620 (thioredoxin) | real, budding-yeast carry-over | iMM904's GTHPi includes YKL026C (GPX1); PomBase has NOT glutathione peroxidase activity (PMID:18162174): "preferred thioredoxin to glutathione as an electron donor" |
+| pho2 | r_4220 (4-nitrophenyl phosphate phosphatase) | RHEA:14369 (phosphoglycolate) | real, budding-yeast carry-over | p-nitrophenyl phosphate is an assay substrate; UniProt describes a metabolite-repair phosphatase. Ortholog PHO13 (YDL236W) |
 
-Totals over the 16 rows (18 genes): 9 real (2 uncertain; 6 budding-yeast
-carry-overs), 4 representation, 3 matching failures. The last four rows were
-chosen from GO-CAM disagreements, not sampled. Outside the table, dps1's
-PPTTm (hexaprenyl diphosphate) against RHEA:27802 (decaprenyl diphosphate)
-belongs with coq6.
+The seeded sample of 12 gives 4 real discrepancies (1 uncertain, 3
+budding-yeast carry-overs), 6 representation differences and 2 matching
+failures. The other seven rows are not random. Before the merge with the
+current parent script, the same seed drew from 61 DISJOINT genes. The parent's
+new UNCOMPARABLE category has since taken some of them (vma1's proton pump,
+for example), so the population, and with it the sample, changed. That earlier sample also found
+rip1 and grs1 (matching failures), frp1 and hst4 (representation), and tum1
+(CYANSTm against RHEA:21740, real but uncertain).
 
-**iMM904 orthologs of the 61 UniProt-DISJOINT genes:** 24 have an ortholog
-that is also DISJOINT or EC_ONLY in iMM904, 8 an ortholog that agrees there,
-27 orthologs absent from iMM904, and 2 no ortholog. Disagreements shared with
-iMM904 are consistent with reactions carried over from budding-yeast models,
-but they are not proof of it.
+**iMM904 orthologs of the 49 UniProt-DISJOINT genes**
+(`imm904_orthologs_of_uniprot_disjoint` in `summary.yaml`): 18 have an ortholog that is also DISJOINT or EC_ONLY in iMM904, 8 an ortholog that fares otherwise there, 21 orthologs absent from iMM904, and 2 no ortholog.
+Disagreements shared with iMM904 are consistent with reactions carried over
+from budding-yeast models, but they are not proof of it.
 
 ## Limitations
 
@@ -201,4 +220,5 @@ but they are not proof of it.
 - Wiring tests only adjacency through a shared compound, not flux.
 - GO-CAM chemicals are often generic ("a 2-oxocarboxylate"), and CLASS
   pairing then accepts any member.
-- `gocams/` in the repo was not refreshed; that belongs in a cache-refresh PR.
+- `gocams/` in the repo was not refreshed; PR #9038 adds the missing PomBase
+  models.
