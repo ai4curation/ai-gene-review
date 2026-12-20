@@ -33,10 +33,7 @@ internalization of WNT5A-bound receptors rather than an intrinsic WNT5A
 location, so those component rows should be marked as trafficking-context
 over-annotations.
 
-The inherited `GO:0035022` and `GO:0051057` Rac/small-GTPase branch rows are
-kept as non-core WNT5A contexts in this review. They should not be collapsed
-onto the already accepted JNK-cascade rows: the mouse transfer evidence names a
-Rac arm of noncanonical Wnt signaling, while JNK is a separate annotated output.
+The mouse donor links Wnt5a to Rac1-dependent differentiation of midbrain dopaminergic neurons. The two transferred family terms map to this downstream process, with RAC1 recorded as a participant. The JNK annotation describes a separate WNT5A response.
 
 ## 2026-12-20 · Rac1 and dopaminergic differentiation
 
