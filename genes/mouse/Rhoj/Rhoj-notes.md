@@ -80,3 +80,7 @@ Shown with human RHOJ/TCL in human cells (transferred to mouse by orthology):
   regulation of cell shape and retina vasculature morphogenesis are KEEP_AS_NON_CORE.
 - No NEW annotations are proposed. Early/sorting endosome and focal adhesion have only
   human-cell evidence, so they are raised as questions instead.
+
+## 2026-12-20 · Mouse TCL and dorsal actin ruffles
+
+The family-level Rho IDA is superseded by the two actin cytoskeleton organization IDAs from the same experiment. The first IDA records both dorsal ruffling and its dependence on Rac1 and Cdc42. The broader PAINT signal-transduction annotation still describes the switch and its effector interactions. [Mouse TCL study](https://pubmed.ncbi.nlm.nih.gov/10967094/)
