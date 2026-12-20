@@ -1,0 +1,7 @@
+# Aedes aegypti NNRE (AAEL002874)
+
+The UniProtKB entry Q17GW6 belongs to PTHR13232:SF10. A Europe PMC title and abstract search for Aedes or Anopheles combined with NNRD, NNRE, NAXD, NAXE, NADHX, NADPHX or the mosquito locus names located no primary assay of these mosquito enzymes. Mammalian and yeast enzymes distinguish the two biochemical steps. The dehydratase consumes ATP to remove water from the S hydrate. The epimerase replenishes that substrate by converting the R form [PMID:21994945]. Mammalian tissue fractionation recovered both mitochondrial and cytosolic epimerase activity [PMID:24611804]. No compartment is assigned to the core mosquito reaction from those experiments alone.
+
+## PANTHER coverage
+
+Release 19 has no leaf indexed by Q17GW6. TreeGrafter uses PTN001408856, the Anopheles gambiae reference protein Q7Q0G5. The Anopheles ortholog receives IBA for GO:0052856 and GO:0005739 at PTN000325829. Request PAINT coverage review for Q17GW6, including confirmation of subfamily placement before transfer.
