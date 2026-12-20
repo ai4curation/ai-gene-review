@@ -17,3 +17,15 @@ The deposited 60S structure independently supports that assignment in this speci
 PTHR10544 carries a root assertion for GO:0022625 at PTN000057380 in the PANTHER 19.0 PAINT snapshot of 2026-08-28. The T. brucei (Q385E9) and L. major (Q4QGW7) eL28 leaves both descend from this node via PTN000830407. QuickGO exports GO:0022625 with IBA from PTN000057380 for both reference proteins. O00822 has the PTHR10544 classification but no leaf in the release 19 tree. The project's zero-IBA diagnosis also finds no T. cruzi reference proteome in this release and no species-or-descendant IBA export.
 
 Request that PAINT consider T. cruzi terminal coverage for this existing ancestral large-subunit annotation. Curators can check the prospective leaf against the deposited chain. The current O00822 snapshot has three InterPro annotations. An IBA row would require an eligible T. cruzi leaf. [PANTHER PAINT release](https://data.pantherdb.org/ftp/downloads/paint/19.0/2026-08-28/IBD.gaf) · [QuickGO for the two relatives](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=UniProtKB%3AQ385E9%2CUniProtKB%3AQ4QGW7&goId=GO%3A0022625) · [Project diagnosis](../../../projects/EUKARYOTIC_PATHOGENS/iba_zero_diagnosis.md)
+
+## PAINT evidence retained from the source check
+
+Selected fields from the dated IBD.gaf and the two QuickGO reference rows linked above. The numbering in the gene notes refers to PANTHER release 19.0.
+
+| Ancestral node | Term | Evidence | Donors |
+| --- | --- | --- | --- |
+| PTN000057380 | GO:0022625 | IBD | UniProtKB:Q8IHU0, UniProtKB:P46779, RGD:621193, RGD:15014090, PomBase:SPAC1687.06c, MGI:MGI:101839 |
+
+UniProtKB:Q385E9 carries part_of GO:0022625 (IBA). Its WITH/FROM includes PTN000057380.
+
+UniProtKB:Q4QGW7 carries part_of GO:0022625 (IBA). Its WITH/FROM includes PTN000057380.
