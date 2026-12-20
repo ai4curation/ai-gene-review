@@ -1,0 +1,7 @@
+# Anopheles gambiae Cbp80 (Q7PX35)
+
+A Europe PMC search for Ixodes, Anopheles or Aedes with NCBP1, CBP80 or the corresponding locus identifiers did not retrieve a direct study of Cbp80 in these species. The cross-species nuclear CBC model follows primary mammalian structural and biochemical evidence [PMID:12374755; PMID:8069914]. CBP20 surrounds the cap, whereas CBP80 stabilizes that state [PMID:23793891]. A protein that associates with capped mRNA need not contact the cap itself. The GO review therefore distinguishes general RNA association from a contribution to cap binding by the assembled complex.
+
+Human Q09161 has a GO:0003723 HDA row to the mRNA interactome study [PMID:22681889]. Immunopurification of CBP80-associated mRNPs links the complex to NMD [PMID:11551508]. In dipteran cells CBP20 remains on the exporting mRNP [PMID:8601613]. Primary miRNA processing is supported by worm loss-of-function evidence for both CBC subunits [PMID:20436454].
+
+The Anopheles release-19 leaf PTN001391900 (Q7PX35) receives five IBA rows from PTN000275634. The gene phylogeny file records donor relationships and path geometry. The RNA cap binding claim requires a qualifier review because the small partner binds the cap directly. The pertinent ancestral terms are GO:0000339, GO:0003729, GO:0000184, GO:0005634 and GO:0005846. For GO:0000339 the subunit qualifier warrants review regardless of accession mapping.
