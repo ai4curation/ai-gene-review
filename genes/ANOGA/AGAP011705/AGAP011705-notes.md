@@ -1,0 +1,5 @@
+# AGAP011705 in Anopheles gambiae
+
+Q7PZ36 belongs to the FHIP family with both the FHIP C-terminal and KELAA signatures. PANTHER places it with Drosophila CG3558 (Q9VQK0) in PTHR21705:SF11. The human FHIP1B and FHIP2A proteins lie in SF4 and SF10 respectively. Family comparison supports a shared assembly more strongly than it supports transfer of substrate specificity. The mosquito GOA export is empty. A search for AGAP011705 in publication titles and abstracts found no AGAP011705-specific assay.
+
+Xu et al. recovered a human FTS–Hook complex containing FHIP [PMID:18799622](https://pubmed.ncbi.nlm.nih.gov/18799622/). Christensen et al. identified FTS and Hook proteins across the four human FHIP proximity datasets, and reconstituted dynein-driven movement with distinct FHIP–Hook combinations. Rab5 binding was demonstrated for FHIP1B. FHIP2A instead associated with a Rab1A-marked cargo population [PMID:34882091](https://pubmed.ncbi.nlm.nih.gov/34882091/). The proposed mosquito annotations are restricted to FHF membership and transport. A specific Rab-binding activity, cargo destination or motor activity would exceed this evidence.
