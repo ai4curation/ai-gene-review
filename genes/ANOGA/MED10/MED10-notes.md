@@ -1,0 +1,7 @@
+# MED10 in Anopheles gambiae
+
+AGAP006248 encodes Q7Q5R5, a member of the Med10 family (IPR019145, PTHR13345:SF13). The InterPro2GO file maps that family to Mediator membership, transcription coregulation and regulation of RNA polymerase II transcription. The mosquito nuclear location comes from the UniProt record. The retrieved PTHR13345 family assignments place mosquito Q7Q5R5, yeast Q06213, fly Q9GYU7 and human Q9BTT4 in SF13. No direct localization or transcription assay on AGAP006248 was identified in a literature search for Anopheles MED10 and AGAP006248.
+
+Two experiments address different parts of the orthology inference. Purified yeast middle module contains Med10, and interaction assays place it in contact with Med7 and Med4 [PMID:20123732](https://pubmed.ncbi.nlm.nih.gov/20123732/). Mutation of yeast Med10 affects preinitiation complex assembly and the interaction of Mediator with TFIIB [PMID:27688401](https://pubmed.ncbi.nlm.nih.gov/27688401/). Together, they support the mosquito protein's predicted contribution to the coregulator activity of Mediator. Neither experiment demonstrates that free MED10 binds a sequence-specific transcription factor or acts independently at mosquito promoters.
+
+The mosquito source rows contain no IBA. Yeast and human Med10 also carry InterPro-derived coregulator annotations. Family membership and a biochemical role in yeast alone do not establish a missing mosquito terminal export.
