@@ -13,3 +13,7 @@ HPA042440 stained U2OS cytosol and plasma membrane in the Human Protein Atlas. T
 ## Evidence records
 
 FAIM-mapping-evidence.yaml extracts the matching FunFam condition set of UniProt ARBA00027204 and the IPR010695 description from the InterPro API. The human UniProt entry lists both FunFams. GO:1902042 is a descendant of GO:0009966 in QuickGO. FAIM-IntAct-interactions.tsv retains the FAIM–SPRY2 two-hybrid and FAIM–WDR47 coimmunoprecipitation records from the two source publications. These experiments report interactions without defining a specific binding activity. Primary articles were checked directly after the external research providers were unavailable.
+
+## Exon-2a mapping and compartment evidence
+
+NM_001033030.1 translates to NP_001028202.1 (213 residues). Its complete sequence matches Q9NVQ4-2 after applying VSP_008991 to the canonical sequence. XM_011512950.2 translates to XP_011511252.1 (233 residues) and contains both N-terminal extensions. None of the three reviewed products matches it. The paper validates both transcripts and detects the short exon-2a form at the endogenous protein level. Figure 8B examines GFP fusions in Vero cells. The U2OS antibody staining is the endogenous human cytosol observation. [PMID:28981531](https://pubmed.ncbi.nlm.nih.gov/28981531/) · [short transcript](https://www.ncbi.nlm.nih.gov/nuccore/NM_001033030.1) · [long transcript](https://www.ncbi.nlm.nih.gov/nuccore/XM_011512950.2)
