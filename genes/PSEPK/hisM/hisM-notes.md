@@ -1,0 +1,9 @@
+# HisM in KT2440 arginine uptake
+
+In KT2440, ArgT (PP_4486), HisQ (PP_4485), HisM (PP_4484) and HisP (PP_4483) occupy one reverse-strand neighborhood in that order. Their KEGG orthologs are K10022, K10024, K10023 and K10025. The homologous PAO1 set contains AotJ, AotQ, AotM and AotP, with the additional AotO between AotM and AotP. The ABC-membrane domain of HisM is distinct from the nucleotide-binding domain supplied by HisP. [KT2440 locus](https://rest.kegg.jp/get/ppu:PP_4483+ppu:PP_4484+ppu:PP_4485+ppu:PP_4486) and [PAO1 locus](https://rest.kegg.jp/get/pae:PA0888+pae:PA0889+pae:PA0890+pae:PA0891+pae:PA0892)
+
+PANTHER v20 places KT2440 HisM on the P. aeruginosa AotM leaf PTN002411752 (PA0890, G3XCZ5) in PTHR30450:SF2. That leaf lists plasma membrane and amino acid transport. The donor is the experimentally studied system's membrane protein. [Tree](https://www.pantherdb.org/services/oai/pantherdb/treeinfo?family=PTHR30450)
+
+In KT2440, deletion of argT impaired growth with L-arginine as the nitrogen source (Figure 7a). Removing artJ as well accentuated that defect. These experiments concern the receptor. They do not isolate HisM or measure transport kinetics. [Native growth experiment](https://pubmed.ncbi.nlm.nih.gov/32788689/)
+
+Nishijyo et al. compared uptake in P. aeruginosa derivatives with and without the aot genes. The system supplied arginine-inducible uptake of arginine and ornithine, without a corresponding contribution to lysine uptake. The HisM family name also lists histidine and lysine. The available experiments leave either activity in the KT2440 HisM system unresolved. The direct KT2440 evidence is a receptor-deletion growth phenotype. The assayed PAO1 transporter supports ornithine as a second candidate substrate in KT2440. [PAO1 transport study](https://pubmed.ncbi.nlm.nih.gov/9791103/)
