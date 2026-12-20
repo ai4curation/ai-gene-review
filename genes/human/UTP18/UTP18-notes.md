@@ -1,0 +1,7 @@
+# Human UTP18
+
+The human post-A1 structure (chain LS) places UTP18 beside UTP6. Four U3 snoRNA residues and four 5′ external transcribed spacer residues contact UTP18 within 4.0 Å. The nearest modeled 18S rRNA atom is 42.44 Å away. This distinguishes the two RNA contacts from the broader inference that a processome component binds 18S. [Human structure study](https://pubmed.ncbi.nlm.nih.gov/34516797/) · [Coordinate measurements](UTP18-structure.md)
+
+In budding yeast, depletion of Utp18 disrupted early pre-rRNA processing. Figure 5 shows accumulation of 35S and 23S precursors and loss of 20S and mature 18S rRNA. The phenotype and the human UTP18–spacer interface support participation in early cleavage as an assembly component. Neither experiment identifies Utp18 as the nuclease. Pwp2 purification recovered Utp18 together with Dip2, Utp6, Utp13 and Utp21. [Depletion and particle isolation](https://pmc.ncbi.nlm.nih.gov/articles/PMC539036/) · [Pwp2 subcomplex](https://pubmed.ncbi.nlm.nih.gov/15231838/)
+
+Two human screens selected mRNA-bound proteins after crosslinking. Poly(A) selection does not identify an individual messenger bound by UTP18 or exclude polyadenylated processing intermediates. The deposited complex independently resolves direct contact with U3. HPA imaging reports both nucleolar and nucleoplasmic pools. [HeLa mRNA interactome](https://pubmed.ncbi.nlm.nih.gov/22658674/) · [Kidney-cell mRNA interactome](https://pubmed.ncbi.nlm.nih.gov/22681889/) · [Localization records](UTP18-database-excerpts.md)
