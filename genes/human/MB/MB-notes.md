@@ -220,3 +220,10 @@ missing fifth.
 
 No `source_defects` recorded: both InterPro2GO lines used here are correct for the myoglobin
 family, and no upstream record was found to be wrong.
+
+## Revision 2026-12-20 (PR review)
+
+- GO:0006809 NEW row: comparator check recorded. CYB5R3, NQO1 and GCH1 carry GO:0006809 in GOA; HBB and HBA1 do not. MB differs as the demonstrated in vivo nitrite-reducing source (Mb-null mice; ~36-fold faster than deoxyhemoglobin, PMID:17293481).
+- GO:0141118 NEW row: reason now states that all support is from mouse or a review, so the main inferential step is the species transfer.
+- Proposed definition notes that "heme protein as donor" names the physiological direction; curation sentence removed from the nitrite-reductase core-function description.
+- PMID:34679218 superoxide quote relabelled INTRODUCTION (it is in the Introduction).
