@@ -37,3 +37,7 @@ The inherited `GO:0035022` and `GO:0051057` Rac/small-GTPase branch rows are
 kept as non-core WNT5A contexts in this review. They should not be collapsed
 onto the already accepted JNK-cascade rows: the mouse transfer evidence names a
 Rac arm of noncanonical Wnt signaling, while JNK is a separate annotated output.
+
+## 2026-12-20 · Rac1 and dopaminergic differentiation
+
+For the mouse donor P22725, QuickGO traces the Rac-family IDA to Andersson et al. and the small-GTPase IDA to the Tiam1 study. Andersson et al. report that “Rac1 inhibitors blocked the Wnt5a-induced DA neuron differentiation of ventral midbrain (VM) precursor cultures”. Tiam1 couples Dishevelled to Rac1 in this developmental response. The human midbrain dopaminergic differentiation IEA uses the same donor. [Mouse annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=P22725&goId=GO%3A0035022%2CGO%3A0051057&goUsage=exact) · [Andersson et al.](https://pubmed.ncbi.nlm.nih.gov/18953410/) · [Tiam1 study](https://pubmed.ncbi.nlm.nih.gov/23109420/)
