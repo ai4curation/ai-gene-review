@@ -10,7 +10,7 @@ The human MitoCoP workbook, Table S1B, row 826, identifies PGS1 by accession. Th
 
     6531 | Q32NB8 | PGS1 | 1
 
-The CHO purification paper reports mitochondrial enrichment in Figure 7. Its discussion treats the matrix as a proposed site of precursor processing and suggests exposure of the mature enzyme to the intermembrane space. It does not localize catalysis to the soluble matrix. Stimulation by calcium or magnesium during a reaction is a different measurement from binding calcium to purified PGS1. [Kawasaki et al., discussion, pages 14–15](https://portlandpress.com/biochemj/article-pdf/354/1/9/705831/bj3540009.pdf)
+The CHO study purified PGS1 from a mitochondrial fraction. The cached abstract does not resolve which membrane carries the enzyme or its catalytic side. The human inner-membrane assignment comes from MitoCarta. Stimulation by calcium or magnesium during a reaction is a different measurement from binding calcium to purified PGS1. [CHO purification study](https://portlandpress.com/biochemj/article-pdf/354/1/9/705831/bj3540009.pdf)
 
 The LIFEdb ER assignment derives from a fluorescent fusion screen. The original image and terminal tag for this clone could not be verified. The method reference describes proteins being classified from tagged cDNAs. Current Human Protein Atlas imaging gives vesicles as its main location. [LIFEdb method](https://geneontology.org/GO_REF/0000054) · [Human Protein Atlas](https://www.proteinatlas.org/ENSG00000087157.json)
 
