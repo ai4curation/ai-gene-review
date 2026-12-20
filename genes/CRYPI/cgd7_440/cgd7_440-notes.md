@@ -1,0 +1,17 @@
+# RIO2 (cgd7_440) and late small-subunit maturation
+
+## Evidence for the Iowa II assignment
+
+The C. parvum kinome survey identifies cgd7_440 and cgd5_2000 as RIO family members by sequence. Q5CYZ6 specifically matches the Rio2 catalytic domain IPR030484, the Rio2 winged helix IPR015285 and the eukaryotic RIO2 subfamily PTHR45852:SF1. A Europe PMC search on 20 December 2026 for `"cgd7_440" OR "Q5CYZ6" OR (TITLE_ABS:Cryptosporidium AND TITLE_ABS:Rio2)` returned the kinome survey. That study supports the family assignment. ATP turnover, protein phosphorylation and subcellular localization of the Iowa II protein remain inferred. [PMID:21962082](https://pubmed.ncbi.nlm.nih.gov/21962082/) · [InterPro IPR030484](https://www.ebi.ac.uk/interpro/entry/InterPro/IPR030484/)
+
+## Which reaction explains the assembly role?
+
+Ferreira-Cerca and colleagues detected an aspartyl-phosphate intermediate in fungal Rio2 and measured ATP hydrolysis. The active site was occluded in the particle-bound model, and loss of catalysis impaired release from the precursor. This combination supports ATP hydrolysis as the conserved activity for the late cytoplasmic maturation step. A phosphoaspartate intermediate in an ATPase cycle is distinct from phosphoryl transfer to a serine or threonine in a protein substrate. [PMID:23104056](https://pubmed.ncbi.nlm.nih.gov/23104056/)
+
+Human Rio2 shows in vitro autophosphorylation (Zemp et al., Fig. 2F), and archaeal Rio2 autophosphorylates a serine in a flexible loop. These observations support phosphate transfer under assay conditions. They do not identify a physiological protein substrate for the Iowa II homolog. In particular, the fungal and human studies used catalytic mutants that affect nucleotide chemistry. A phenotype in one of those mutants cannot by itself identify a trans-phosphorylation reaction. [PMID:19564402](https://pubmed.ncbi.nlm.nih.gov/19564402/) · [PMID:15943813](https://pubmed.ncbi.nlm.nih.gov/15943813/)
+
+Human hRio2 associates with late 40S precursor particles and participates in recycling their assembly factors. It also passes through the nucleus and is exported by CRM1. The cytosolic precursor is the supported site of the ATPase role. The human nuclear pool helps explain the nuclear annotation without placing catalysis there. [PMID:19564402](https://pubmed.ncbi.nlm.nih.gov/19564402/) · [PMID:23104056](https://pubmed.ncbi.nlm.nih.gov/23104056/)
+
+## Phylogenetic assignment
+
+The TreeGrafter match PTN000063655 is the Alveolata speciation node within eukaryotic RIO2. The displayed leaves are Plasmodium falciparum and Paramecium tetraurelia. The reference tree contains no Cryptosporidium leaf. The August 2026 PAINT 19 file gives PTN001634686 gains for SSU-rRNA maturation (budding yeast and human), pre-40S membership (human), cytosol (budding yeast) and protein kinase activity (budding yeast and human). A nucleus gain with a budding yeast seed lies at PTN000063600, the eukaryotic ancestor. The assembly, cytosol and shuttling assignments have independent support within this eukaryotic branch. The kinase gain describes real ortholog assay activity, while its physiological significance on the pre-40S particle is unresolved. A PAINT placement request can distinguish these claims. [PANTHER family topology](https://www.pantherdb.org/services/oai/pantherdb/treeinfo?family=PTHR45852) · [PAINT IBD snapshot](https://data.pantherdb.org/ftp/downloads/paint/19.0/2026-08-28/IBD.gaf)
