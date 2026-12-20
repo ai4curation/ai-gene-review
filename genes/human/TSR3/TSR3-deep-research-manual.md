@@ -1,0 +1,11 @@
+# Human TSR3 and the order of 18S rRNA modification
+
+Meyer and colleagues separated three reactions at the conserved small-subunit rRNA site. A guide-dependent H/ACA snoRNP forms pseudouridine, Nep1/EMG1 methylates N1, and Tsr3 transfers the aminocarboxypropyl group from SAM. In HCT116 cells, depletion of TSR3 reduced the primer-extension arrest at the human modification site and caused accumulation of the 18S-E precursor. The GFP localization experiment used yeast Tsr3. The archaeal crystal structures explain how the donor exposes its aminocarboxypropyl group. These experiments distinguish the human genetic evidence from the ortholog experiments on localization and structure. [Meyer et al., figures 1, 2 and 4](https://pubmed.ncbi.nlm.nih.gov/27084949/)
+
+Dalhat and colleagues measured the modified nucleotide in human Hep3B cells. TSR3 knockout abolished the modification signal in their restriction assay and overexpression increased it. Their fractionation experiment measured the cytoplasmic rRNA product. [Dalhat et al., figure 7e](https://pubmed.ncbi.nlm.nih.gov/42702606/)
+
+The Human Protein Atlas lists cytosol as the main location of human TSR3 and Golgi apparatus as an additional location. The cytosolic observation agrees with Reactome's placement of the late reaction on exported pre-40S particles. The Golgi observation does not locate the rRNA reaction there. [Human Protein Atlas](https://www.proteinatlas.org/ENSG00000007520-TSR3/subcellular) · [Reactome event](https://reactome.org/content/detail/R-HSA-8868783)
+
+QuickGO records nuclear lumen localization of the Trypanosoma brucei ortholog Q381R8 under GO_REF:0000109 (IDA) and PMID:36804636 (HTP). These annotations use located_in. Imaging a nuclear pool in the trypanosome does not establish a nuclear reaction there or in human cells. [QuickGO donor annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=UniProtKB%3AQ381R8&goId=GO%3A0031981)
+
+PANTHER 19.0 places all 112 leaves in SF0. The family PAINT slice was derived by intersecting every node identifier of the release tree with the pinned PAINT IBD GAF. The four matching assertions are at the archaeal–eukaryotic root and the eukaryotic node. The pinned tree and GAF provide the family inputs because the InterPro family metadata endpoint returned HTTP 404.

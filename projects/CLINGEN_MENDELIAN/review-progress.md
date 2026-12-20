@@ -8397,3 +8397,82 @@ All 235 original queue records, 190 prior completion updates, other queue metada
 | Tracker774 delivery | `f2c16646ea09978310b878aac59ec78e1e6a694127bef1661af9625b6db35ed9` |
 
 [Native project history](https://github.com/ai4curation/ai-gene-review/blob/main/history/projects/CLINGEN_MENDELIAN/2026-12-09T212104Z-codex-d465ea.yaml).
+
+## Completion checkpoint 778 (2026-12-10 00:52:50 UTC)
+
+778 complete; 2,098 of 2,876 remain. This publishes ROOT's existing acceptances of ADAMTS18 (776), ADAMTS19 (777), and ADAMTS9 (778). Public progress remains 775 until this tracker PR merges. This reconciliation grants zero additional acceptance credit, creates no gene review, and retires no workspace. ADAR, ADCY5, and all other genes receive no credit here.
+
+The frozen cutoff is [`e3590489e7584fd99157cad520f4d18d0278819f`](https://github.com/ai4curation/ai-gene-review/commit/e3590489e7584fd99157cad520f4d18d0278819f). Delivered predecessor tracker775 is [PR #8043](https://github.com/ai4curation/ai-gene-review/pull/8043), actual merge [`6f61272f192b`](https://github.com/ai4curation/ai-gene-review/commit/6f61272f192bb87bc7d29dc77bf1d5e3880af217), effective [approval6270134920](https://github.com/ai4curation/ai-gene-review/pull/8043#pullrequestreview-6270134920), and [integration48428926666, attempt1](https://github.com/ai4curation/ai-gene-review/actions/runs/48428926666/attempts/1). This predecessor and all three gene merges are ancestors of the cutoff; ADAMTS9's merge is the cutoff itself.
+
+| Ordinal | Gene | PR / actual merge | Approval | Integration | Native / products / cores / status |
+|---|---|---|---|---|---|
+| 776 | ADAMTS18 (HGNC:17110; Q8TE60) | [#7992](https://github.com/ai4curation/ai-gene-review/pull/7992) / [`a1e27a40ef2a`](https://github.com/ai4curation/ai-gene-review/commit/a1e27a40ef2ae16e8040da7912dc2c3fc3c624cf) | [6269459345](https://github.com/ai4curation/ai-gene-review/pull/7992#pullrequestreview-6269459345) | [48414327892, attempt 1](https://github.com/ai4curation/ai-gene-review/actions/runs/48414327892/attempts/1) | 11 / 2 / 1 / COMPLETE |
+| 777 | ADAMTS19 (HGNC:17111; Q8TE59) | [#7993](https://github.com/ai4curation/ai-gene-review/pull/7993) / [`bc6f29c825ab`](https://github.com/ai4curation/ai-gene-review/commit/bc6f29c825ab99c76b547b5a61507428703eec6f) | [6269513756](https://github.com/ai4curation/ai-gene-review/pull/7993#pullrequestreview-6269513756) | [48414333971, attempt 1](https://github.com/ai4curation/ai-gene-review/actions/runs/48414333971/attempts/1) | 17 / 0 / 1 / COMPLETE |
+| 778 | ADAMTS9 (HGNC:13202; Q9P2N4) | [#8041](https://github.com/ai4curation/ai-gene-review/pull/8041) / [`e3590489e758`](https://github.com/ai4curation/ai-gene-review/commit/e3590489e7584fd99157cad520f4d18d0278819f) | [6270045318](https://github.com/ai4curation/ai-gene-review/pull/8041#pullrequestreview-6270045318) | [48430019808, attempt 1](https://github.com/ai4curation/ai-gene-review/actions/runs/48430019808/attempts/1) | 35 / 4 / 2 / DRAFT |
+
+The historical reviewed heads, action counts, actual-merge jobs, bounded executed target output, raw-log hashes, and retained source identities are embedded in the checkpoint778 update in [publication-queue.json](publication-queue.json). Public reproduction uses main-reachable actual merge and cutoff revisions. Receipt names/hashes are supplementary provenance, not a dependency on private filesystem paths.
+
+Acceptance means the review and delivery audit finished, not that every annotation became certain. ADAMTS18 and ADAMTS19 retain COMPLETE status; ADAMTS9 retains DRAFT. ADAMTS9's two target-validation advisories remain: the ER term differs between IDA non-core retention and IEA over-annotation, and the broad metallopeptidase term differs between IDA refinement and IEA/TAS generality. No core, annotation, alternative product or access limitation is changed by the tracker. There are no NEW contexts in these accepted reviews.
+
+The retained direct gene audits verified 27, 40 and 63 canonical supporting_text occurrences respectively (130 total), against 14, 7 and 16 input records including each review. Parsed occurrence counts and literal supporting_text field counts agree for each review; all three have zero unchecked, blocking, baselined or supporting_text_fulltext occurrences. This establishes correspondence to retained source bytes, not biological entailment or complete full-text access. The per-gene unions of manifest and quotation inputs contain 17, 10 and 20 records; checking each at actual merge and cutoff gives 94 file-revision comparisons.
+
+Integration passed on each actual merge. Target wrapper execution is separately evidenced; ADAMTS9 passed with the two advisories above. These facts do not convert the default whole-repository quotation check (which excludes ordinary gene reviews) into the direct gene audit. Existing corpus baselines, skipped/unchecked sources, family uncertainties, and remote step scope limits remain. Test counts from overlapping scopes are not added. The exact historical scope limitations remain in each portable evidence entry.
+
+Read-only reproduction from a clone containing the public revisions and project Python dependencies:
+
+```bash
+PYTHONDONTWRITEBYTECODE=1 python - <<'PYCOUNT'
+import hashlib, json, re, subprocess, yaml
+from collections import Counter
+def git(*args):
+    return subprocess.check_output(["git", "--no-optional-locks", *args])
+def occurrences(x, key):
+    if isinstance(x, dict):
+        for k, v in x.items():
+            if k == key:
+                yield v
+            yield from occurrences(v, key)
+    elif isinstance(x, list):
+        for v in x:
+            yield from occurrences(v, key)
+queue = json.loads(git("show", "HEAD:projects/CLINGEN_MENDELIAN/publication-queue.json"))
+update, = [u for u in queue["completion_updates"] if u.get("counts", {}).get("completed") == 778]
+assert [x["gene"] for x in update["new_completed_genes"]] == ["ADAMTS18", "ADAMTS19", "ADAMTS9"]
+comparisons = canonical_total = online_total = 0
+for entry in update["new_completed_genes"]:
+    e = entry["durable_merge_evidence"]
+    for rev in (e["actual_merge"], update["completion_cutoff_main"]):
+        for record in e["retained_inputs"]:
+            metadata, path = git("ls-tree", rev, "--", record["path"]).decode().strip().split("\t")
+            mode, kind, blob = metadata.split()
+            data = git("cat-file", "blob", blob)
+            assert (path, mode, kind, blob, len(data), hashlib.sha256(data).hexdigest()) == (
+                record["path"], record["mode"], record["type"], record["git_blob"], record["bytes"], record["sha256"])
+            comparisons += 1
+    raw = git("show", e["actual_merge"] + ":" + e["review_path"])
+    doc = yaml.safe_load(raw)
+    assert (doc["gene_symbol"], doc["id"], doc["status"]) == (e["gene"], e["uniprot"], e["review_status"])
+    assert dict(Counter(r["review"]["action"] for r in doc["existing_annotations"])) == e["actions"]
+    canonical = list(occurrences(doc, "supporting_text"))
+    online = list(occurrences(doc, "supporting_text_fulltext"))
+    assert len(canonical) == e["direct_gene_quotes"]["verified_occurrences"]
+    assert len(re.findall(rb"^\s*supporting_text:", raw, re.M)) == e["direct_gene_quotes"]["literal_supporting_text_fields"]
+    assert (len(online), len(set(online))) == (e["online_only_quotes"]["occurrences"], e["online_only_quotes"]["distinct_excerpts"])
+    canonical_total += len(canonical)
+    online_total += len(online)
+    print(e["gene"], len(canonical), "canonical occurrences;", len(online), "online-only; status", doc["status"])
+assert (comparisons, canonical_total, online_total) == (94, 130, 0)
+print(comparisons, "retained-file comparisons;", canonical_total, "canonical occurrences;", online_total, "online-only")
+PYCOUNT
+```
+
+This check reproduces retained identities, action/status and quotation occurrence counts; it does not rerun source matching or biological review. All 235 original queue records, 191 prior completion updates, other queue metadata, existing checkboxes, and every previous journal byte are preserved. Only the three named HGNC loci become checked. None has earlier completion credit by gene symbol, HGNC or UniProt identity.
+
+| Retained ROOT acceptance | SHA256 |
+|---|---|
+| ADAMTS18, ordinal 776 | `e85b67c4646678ed54236fc479ac45840eac1ccdbf029ead2495157dd798ef03` |
+| ADAMTS19, ordinal 777 | `69b6707c0fbce3b3a8662e667d3af4992512ad2b2029c4b67b17cbb72ff76bea` |
+| ADAMTS9, ordinal 778 | `d395890ed0819f2195fa5344646e86fdeea7b006d9fe8d5777777c475a4765e1` |
+| Tracker775 delivery | `89c70221292dde143ca545647f06051e012e2ed1cba571773e75395ef514b88e` |
+
+[Native project history](https://github.com/ai4curation/ai-gene-review/blob/main/history/projects/CLINGEN_MENDELIAN/2026-12-10T005250Z-codex-859091.yaml).

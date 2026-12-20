@@ -104,3 +104,11 @@ negative regulation of stress fiber assembly. The Rho/Rac-regulatory BP claim
 from PAINT and InterPro is dropped with no replacement. The only concrete BP
 retained from the same switch biology is the PMID:24554735 trophoblast
 cell-migration row.
+
+## 2026-12-17 follow-up on the two experimental Rho regulation rows
+
+Adra et al. measured GDI activity of human D4 against CDC42 and RAC1. The accepted activity row and its core substrates capture the result. The family-level BP inference is over-annotated under option C. The cellular process served by either switch in this experiment remains open. [Adra et al.](https://pubmed.ncbi.nlm.nih.gov/7512369/)
+
+The December 5 decision ruled out negative regulation of stress fiber assembly and also dismissed any common downstream process. Phalloidin staining provides the missing distinction. Stress fibers and adhesion belts are both actin structures, and both were disrupted in keratinocytes overexpressing a GDI. This justifies regulation of actin cytoskeleton organization (GO:0032956). Endpoint images leave assembly and disassembly unresolved, and overexpression does not establish the sign of an endogenous loss-of-function effect. The authors’ interpretation of Rho inhibition is retained on the GDI activity TAS. [Leffers et al.](https://pubmed.ncbi.nlm.nih.gov/8262133/)
+
+The substrate list records direct assays of GDI activity. The evidence for GDP-bound RAC2 is a crystal structure, and LyGDI was recovered in a two-hybrid screen for RHOG partners. [Scherle et al.](https://pubmed.ncbi.nlm.nih.gov/8356058/) · [Scheffzek et al.](https://pubmed.ncbi.nlm.nih.gov/10655614/) · [Vignal et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC99969/)

@@ -84,7 +84,11 @@ which is a gene-dosage (haploinsufficiency) effect on the carrier pool. Inherita
 as semidominant/codominant for the biochemical trait
 [PMID:6499234 "CBG deficiency, a benign condition, is compatible with a codominant or recessive autosomal trait inheritance"].
 
-Biochemical hallmark: low total cortisol with normal free cortisol and ACTH.
+Biochemical hallmark: low total cortisol with usually normal free cortisol and ACTH.
+[PMID:20610591 "normal free serum and salivary cortisol and plasma ACTH"]
+[PMID:10634411 "normal plasma ACTH levels (38-49 pg/mL; normal, <50 pg/mL)"]
+ACTH is not always normal: one CBG Lyon homozygote had a mildly raised baseline value
+[PMID:40365551 "Baseline ACTH was mildly elevated at 109 pg/mL"].
 [PMID:20610591 "All mutant homozygotes have very low total serum cortisol, but normal free serum cortisol levels"]
 [PMID:10634411 "an increase in the percentage of nonprotein-bound cortisol offsets the low cortisol levels to give approximately normal concentrations of free cortisol in serum"]
 Clinical picture: fatigue, chronic pain, relative hypotension, with incomplete penetrance.
@@ -288,3 +292,14 @@ of direct activity, which matches the REMOVE on the three rows.
   IBA, including SERPINA7, AGT, SERPINB11, SERPINF1 and SERPINH1; the reactive-bond residue is conserved
   in only 12 of 22 SERPINA6 species. It also warns that rat CBG behaves differently (PMID:23300763), so
   the human result should not be transferred across species without checking.
+
+## Reconciliation with the dismech entry (2026-12-18)
+
+Compared with `kb/disorders/Corticosteroid-Binding_Globulin_Deficiency.yaml` in dismech. Core function kept.
+The free cortisol response to stress or ACTH has been measured only in single patients and differs between them:
+high in a symptomatic Lyon heterozygote [PMID:17245537 "abnormal high saliva cortisol levels following a
+standardized stress test"], and in three Lyon homozygous brothers low in the proband, high in an asymptomatic
+sibling [PMID:40365551 "low baseline and stimulated serum cortisol and high baseline and stimulated salivary
+cortisol"] and normal in a symptomatic sibling [PMID:40365551 "high baseline and normal stimulated salivary
+cortisol"]. The abstract of PMID:40365551 describes both siblings as asymptomatic with normal values; its
+Results do not, and the Results are followed.
