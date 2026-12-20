@@ -4,7 +4,12 @@ Biopython global pairwise alignment of the UniProt protein sequences, using BLOS
 
 The B8441 GOA rows use PTN001288336 as a TreeGrafter reference. PANTHER release 19.0 places that reference within the fungal Erg7 lineage, with three leaves including the experimentally studied C. albicans enzyme Q04782. The lanosterol synthase and lipid droplet IBDs lie at PTN000792579; the ergosterol process IBD lies at PTN001288334. The reference leaves and root-to-graft path below come from the PTHR11764 release tree. The B8441 query is not itself one of these leaves.
 
-To reproduce, load PTHR11764 with the repository PantherRelease reader. Resolve PTN001288336 with an_of, then inspect lineage and leaves_below. The matching annotations are in the repository PTHR11764-paint.tsv.
+From the repository root, run the script with Biopython (results checked with 1.85) and the local PANTHER 19.0 release index. It reads the three checked-in UniProt records, reports their lengths and the first optimal global alignment to each donor, and prints the following lineage and descendant leaves. The corresponding ancestral annotations are in [the family PAINT table](../../../../interpro/panther/PTHR11764/PTHR11764-paint.tsv).
+
+```sh
+PYTHONPATH=src python genes/CANAR/ERG7/ERG7-bioinformatics/compare_erg7.py \
+  --panther-db /path/to/PANTHER19.0.sqlite
+```
 
 ```
 AN0 PTN000205325 LUCA SPECIATION
