@@ -12,6 +12,7 @@ Draft for the geneontology/go-ontology new-term-request template. **Not filed.**
 - **Parent(s) (is_a):** GO:0016413 O-acetyltransferase activity
 - **Synonyms:** virginiamycin acetyltransferase activity (EXACT); Vat activity (NARROW)
 - **Cross-references:** EC:2.3.1.- (UniProt P26839 Vat and P50870 Vat(D) carry EC 2.3.1.-; no full EC number); no Rhea reaction found (Rhea searched for virginiamycin, 2026-11-27)
+- **Rhea and rhea2go (2026-12-14):** no Rhea reaction; UniProt has only EC 2.3.1.- on Vat(D) P50870 and Vat(A) P26839 (both reviewed). A Rhea reaction is needed as well as the GO term. Vat(D) is reviewed in `genes/ENTFC/vatD`.
 - **ARO terms that would map to it:** ARO:3000453 streptogramin vat acetyltransferase
 - **Example gene products:** UniProtKB:P50870 (Vat(D), Enterococcus faecium); UniProtKB:P26839 (Vat(A), Staphylococcus aureus)
 

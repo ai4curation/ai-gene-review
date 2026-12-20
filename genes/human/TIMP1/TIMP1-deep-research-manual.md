@@ -1,0 +1,9 @@
+# TIMP1 manual literature synthesis
+
+The automated Perplexity research provider was unavailable in this checkout, so this pass used the GOA-seeded PMID set, the Swiss-Prot record, and the PANTHER PAINT slice.
+
+Human TIMP1 is a secreted metalloproteinase inhibitor. The mature fibroblast collagenase inhibitor was purified as a secreted glycoprotein and cloned in PMID:3010309, and PMID:3903517 identified the same protein as tissue inhibitor of metalloproteinases, "which irreversibly forms inactive complexes with metalloproteinases." TIMP1 has direct biochemical support for MMP inhibition from older metalloproteinase assays and a modern MMP10 structural/kinetic study in PMID:22427646.
+
+TIMP1 also has MMP-independent growth-factor-like activities. The original erythroid-potentiating activity paper reports that "Purified EPA specifically stimulates human and murine cells of the erythroid lineage" [PMID:3839290]. PMID:16917503 identified CD63 as a TIMP1 cell-surface binding partner and showed that CD63 knockdown reduced TIMP1 cell-surface binding, integrin beta1 activation, and TIMP1-mediated survival signaling, supporting the CD63/ITGB1 integrin-signaling branch.
+
+Several GOA rows come from contexts that regulate TIMP1 expression or from Reactome secretory events rather than direct TIMP1 activities. The rat/human PAINT and Compara rows for response to cytokine, response to hormone, response to peptide hormone, cartilage development, UV-A response, and acetaldehyde response were treated as over-annotation when the cached evidence reached only TIMP1 induction as part of a stress or cytokine program. The Nodal/trophoblast IMP row is a direct perturbation context in which TIMP1 secretion mediates reduced MMP2/MMP9 activity and trophoblast migration [PMID:21356369], so it was retained as non-core rather than elevated into the main extracellular-matrix function.

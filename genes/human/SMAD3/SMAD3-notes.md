@@ -31,6 +31,12 @@ Final actions: ACCEPT 167, KEEP_AS_NON_CORE 69, MODIFY 43, REMOVE 54, UNDECIDED 
 
 All original row fields other than review were compared programmatically before writing. The final validation and history validation results are recorded below.
 
+## Mechanobiology pass, 2026-12-13
+
+SMAD3 belongs to the downstream-effector slice of the mechanobiology project. Its fibrosis and EMT annotations reflect target-gene programs downstream of TGF-beta receptor signaling, RGC-32 cooperation or Ang-II/TGFBR3 crosstalk rather than force detection by SMAD3 itself. PMID:30729664 supports an atrial-fibroblast Ang-II/SMAD3 route to COL1A1 and COL3A1 induction, while the abstract-only PMID:21307346 and PMID:18505915 records support EMT and junction-remodeling outputs only at the level stated in their abstracts. The cell-cell junction organization row from PMID:18505915 now carries a `full_text_request` to check the exact SMAD3-dependent junction phenotype behind the IMP annotation.
+
+The review therefore keeps the existing extracellular-matrix and EMT rows as non-core contextual outputs and adds no direct `detection of mechanical stimulus` or mechanosensitive-channel-style term for SMAD3. A stronger matrix-stiffness annotation would need a paper that perturbs SMAD3 in a defined mechanical assay, rather than a fibrotic or TGF-beta ligand-addition system alone.
+
 ## Annotation audit ledger
 
 Row numbers are one-based YAML order. The ledger makes the review coverage and source choices inspectable.

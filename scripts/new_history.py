@@ -29,7 +29,7 @@ Record creation of a new gene review (AI-assisted)::
         --event CREATE --outcome changed \
         --summary "Create review: CFAP300" \
         --actor-name claude-code --actor-type ai_agent \
-        --agent-tool claude-code \
+        --agent-tool claude-code --model claude-opus-5-5 --reasoning-effort xhigh \
         --sections existing_annotations,core_functions \
         --pr 2500 --details "De-novo review from falcon deep research."
 
@@ -49,9 +49,12 @@ can capture it.
 from __future__ import annotations
 
 import argparse
+import os
 import re
 import secrets
 import sys
+import tomllib
+from collections.abc import Mapping
 from datetime import UTC, datetime
 from pathlib import Path
 
@@ -77,6 +80,80 @@ KIND_SUBDIRS = {
 EVENTS = ["GENERAL", "CREATE", "EDIT", "REVIEW", "AUDIT"]
 OUTCOMES = ["changed", "no_change", "needs_followup", "blocked"]
 ACTOR_TYPES = ["human", "ai_agent", "automation", "other"]
+# Must match HistoryReasoningEffortEnum in src/ai_gene_review/schema/history.yaml
+# (pinned by tests/test_history_schema.py).
+REASONING_EFFORTS = ["none", "minimal", "low", "medium", "high", "xhigh", "max", "ultra", "unknown"]
+
+
+def codex_config_effort(config_path: Path) -> str | None:
+    """Read ``model_reasoning_effort`` from a Codex ``config.toml``.
+
+    A selected ``profile`` overrides the top-level value, as in Codex itself.
+    Returns None when the file or the key is absent.
+    """
+    if not config_path.exists():
+        return None
+    try:
+        config = tomllib.loads(config_path.read_text(encoding="utf-8"))
+    except tomllib.TOMLDecodeError as e:  # user's config file, not ours: say so plainly
+        sys.exit(f"error: cannot read {config_path} ({e}); pass --reasoning-effort explicitly")
+    profile = config.get("profile")
+    if profile:
+        value = config.get("profiles", {}).get(profile, {}).get("model_reasoning_effort")
+        if value:
+            return value
+    return config.get("model_reasoning_effort")
+
+
+def default_reasoning_effort(
+    agent: str | None, env: Mapping[str, str], home: Path
+) -> str | None:
+    """Infer the reasoning effort from the running agent's own environment.
+
+    Claude Code exports ``CLAUDE_EFFORT`` to its tool subprocesses; Codex keeps
+    the default in ``$CODEX_HOME/config.toml`` (``~/.codex/config.toml``). The
+    source is chosen by the agent tool, so one tool's setting never leaks into
+    another's record. Returns None when nothing can be inferred.
+
+    >>> default_reasoning_effort("claude-code", {"CLAUDE_EFFORT": "xhigh"}, Path("/nonexistent"))
+    'xhigh'
+    >>> default_reasoning_effort("codex", {"CLAUDE_EFFORT": "xhigh"}, Path("/nonexistent")) is None
+    True
+    >>> default_reasoning_effort("antigravity", {}, Path("/nonexistent")) is None
+    True
+    """
+    token = (agent or "").lower()
+    if "claude" in token:
+        return env.get("CLAUDE_EFFORT") or None
+    if "codex" in token:
+        codex_home = Path(env["CODEX_HOME"]) if env.get("CODEX_HOME") else home / ".codex"
+        return codex_config_effort(codex_home / "config.toml")
+    return None
+
+
+def resolve_reasoning_effort(args: argparse.Namespace) -> str | None:
+    """Explicit ``--reasoning-effort`` wins; otherwise infer it for AI agents.
+
+    Non-agent actors (humans, automation) carry no effort. An AI agent whose
+    effort cannot be inferred must pass ``--reasoning-effort`` (``unknown`` is
+    allowed when it genuinely cannot tell).
+    """
+    if args.reasoning_effort:
+        return args.reasoning_effort
+    if args.actor_type != "ai_agent":
+        return None
+    agent = args.agent_tool or args.actor_name
+    effort = default_reasoning_effort(agent, os.environ, Path.home())
+    if effort is None:
+        sys.exit(
+            "error: --reasoning-effort is required for AI agents when it cannot be "
+            f"read from the environment (agent {agent!r}). Pass one of: "
+            + ", ".join(REASONING_EFFORTS)
+        )
+    effort = effort.strip().lower()
+    if effort not in REASONING_EFFORTS:
+        sys.exit(f"error: inferred reasoning effort {effort!r} is not one of {REASONING_EFFORTS}")
+    return effort
 
 
 class _LiteralStr(str):
@@ -164,6 +241,9 @@ def build_record(args: argparse.Namespace) -> tuple[dict, Path]:
         actor["agent_tool"] = args.agent_tool
     if args.agent_version:
         actor["agent_version"] = args.agent_version
+    effort = resolve_reasoning_effort(args)
+    if effort:
+        actor["reasoning_effort"] = effort
 
     target: dict = {"kind": args.kind}
     if slug:
@@ -240,6 +320,15 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
     p.add_argument("--model", help="Model id for AI-assisted curation.")
     p.add_argument("--agent-tool", help="Agent tool/client (e.g. claude-code, codex).")
     p.add_argument("--agent-version", help="Agent tool/client version.")
+    p.add_argument(
+        "--reasoning-effort",
+        choices=REASONING_EFFORTS,
+        help=(
+            "Reasoning effort the agent ran with. Defaults to CLAUDE_EFFORT under Claude Code "
+            "and to model_reasoning_effort in $CODEX_HOME/config.toml under Codex; required "
+            "for other AI agents. Use 'unknown' only when it cannot be determined."
+        ),
+    )
     p.add_argument("--issue", action="append", default=[], help="Issue number or URL (repeatable).")
     p.add_argument("--pr", action="append", default=[], help="PR number or URL (repeatable).")
     p.add_argument("--url", action="append", default=[], help="Other relevant URL (repeatable).")
