@@ -50,8 +50,10 @@ claim could not be traced).
 
 ## Metabolic model (iMM904) assignment
 
-**Model reaction.** In the BiGG iMM904 JSON (`~/.cache/gem-reaction-alignment/iMM904.json`,
-used by the reaction alignment), YGL063W is assigned only to `YUMPS` "YUMP synthetase":
+**Model reaction.** In the BiGG iMM904 model (reaction `YUMPS`; JSON from
+http://bigg.ucsd.edu/static/models/iMM904.json, sha256
+1f7c573c2cf3da104fe48c49d6ae8e5a4a3472e7dc03c173c660e8bd9bb2557f, the copy used by the
+reaction alignment), YGL063W is assigned only to `YUMPS` "YUMP synthetase":
 `r5p_c + ura_c <=> psd5p_c + h2o_c` (reversible, cytosol), GPR
 `YFL001W or YPL212C or YGL063W or YNL292W` (DEG1/PUS3, PUS1, PUS2, PUS4). In the same
 JSON, `psd5p_c` takes part in no other reaction, so it is a dead-end metabolite and
@@ -143,3 +145,33 @@ that no other yeast protein can catalyse the reaction.
 - It notes that the SGD nucleus annotation for Pus2 is phylogenetically inferred and
   that no experimental evidence for a nuclear pool of Pus2 was found, in agreement with
   the MARK_AS_OVER_ANNOTATED verdict on that IBA row.
+
+## 2026-12-19 update after PR review
+
+- The PMC full text of PMID:17684231 (PMC1986808) is now cached, which closes the three
+  points left open above as "abstract-only":
+  - Position 72: [PMID:17684231 "The data presented demonstrate that Pus2p is a yeast
+    mitochondrial RNA:Ψ-synthase acting at positions 27 and 28, but not at position 72."]
+    The SGD description is now VERIFIED on that clause.
+  - Localization assay: [PMID:17684231 "we showed by Western Blot analysis that the S10
+    cell-free soluble extract is devoid of HA-tagged Pus2p"]. This is a soluble/insoluble
+    fractionation, so it does not resolve a submitochondrial compartment.
+  - Compartment partition with Pus1: [PMID:17684231 "However, it has a strict
+    cytoplasmic/nuclear localization and therefore only modifies cytoplasmic tRNAs in vivo.
+    In contrast, Pus2p is very rapidly targeted to mitochondria and is not present in a
+    yeast soluble cell fraction."]
+- Nucleus IBA row: the failure mode is now COMPARTMENT_OR_COMPLEX_MISMATCH. By the tree
+  four of the five seeds are SF4 orthologs of PUS2 and only Pus1 is a paralog; the
+  objection is that the ancestral dual localization was partitioned after the
+  Saccharomycetaceae duplication, not that the donors are the wrong kind of homolog.
+- Mitochondrial matrix (GO:0005759): not added. Only one positive line (the substrates,
+  mitochondrial tRNAs, are matrix species). Pus2 has no presequence [PMID:17684231 "no
+  clear mitochondrial signal peptide was found at the N-terminus of Pus2p"], the
+  fractionation does not resolve the sub-compartment, and the cyberian report says
+  organellar proteomics placed Pus2 in an "ambiguous" submitochondrial class. That falls
+  short of the two independent lines `projects/ORGANELLES.md` asks for.
+- Added a BIOLOGY knowledge gap for the unknown import route, which the paper itself
+  leaves open [PMID:17684231 "This indicates that Pus2p probably uses another mechanism
+  for efficient transport into mitochondria."].
+- The iMM904 citation above now names the BiGG model URL and file hash instead of a
+  user-local cache path.
