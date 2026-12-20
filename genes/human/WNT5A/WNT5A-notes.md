@@ -33,7 +33,7 @@ internalization of WNT5A-bound receptors rather than an intrinsic WNT5A
 location, so those component rows should be marked as trafficking-context
 over-annotations.
 
-The mouse donor links Wnt5a to Rac1-dependent differentiation of midbrain dopaminergic neurons. The two transferred family terms map to this downstream process, with RAC1 recorded as a participant. The JNK annotation describes a separate WNT5A response.
+The mouse donor links Wnt5a to Rac1-dependent differentiation of midbrain dopaminergic neurons. The two transferred family terms map to this downstream process. Dishevelled and the exchange factor Tiam1 link extracellular Wnt5a to Rac1 activation in the responding cell. The JNK annotation describes a separate WNT5A response.
 
 ## 2026-12-20 · Rac1 and dopaminergic differentiation
 
