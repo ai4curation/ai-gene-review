@@ -9,3 +9,7 @@ Reactome includes cytosolic ARHGAP39 in both its RAC1 and CDC42 GAP catalyst set
 The Swiss-Prot human inventory has one reviewed PTHR45876 protein, Q9C0H5 (SF1). No production GO-CAM annoton for Q9C0H5 was found in the repository index. The hippocampal scaffold and GAP experiments provide a mechanism for the accompanying module. The Falcon and Perplexity providers were unavailable. Manual research used the two primary neuronal studies, the original biochemical comparison, the GOA file, Swiss-Prot and the named Reactome catalyst sets.
 
 The Dictyostelium double mutant implicates MEGAP1 and MEGAP2 in vacuole emptying. The GFP protein visualized in cytosol and at vacuoles was MEGAP1. That image cannot independently establish the location of MEGAP2, the SF7 member Q55CK2. [PMID:18334553](https://pubmed.ncbi.nlm.nih.gov/18334553/)
+
+## Localization and catalytic-site follow-up
+
+The nuclear localization has an inference code without a gene-specific experiment. The rat P18890 caution concerns an earlier peptide-precursor interpretation. Its relationship to the human nuclear statement is unknown. The primary MyTH4-FERM experiment used Xenopus myosin-10 (PMID:15372037). No Vilse cytoskeletal association follows from that measurement. The family alignment and single-residue exceptions are recorded in ARHGAP39-bioinformatics/RESULTS.md.
