@@ -1,6 +1,6 @@
 # Candidate substrate of the PP_2418–PP_2416 importer
 
-PP_2418 (binding protein), PP_2417 (permease) and PP_2416 (ATPase) are consecutive reverse-strand genes in KT2440. PP_2418 overlaps PP_2417 by four nucleotides. The arrangement matches the binding protein, permease and ATPase order of the S. meliloti cbtJKL locus. [KT2440 locus records](https://rest.kegg.jp/get/ppu:PP_2418+ppu:PP_2417+ppu:PP_2416) · [S. meliloti locus records](https://rest.kegg.jp/get/sme:SM_b20056+sme:SM_b20057+sme:SM_b20058)
+PP_2418 (binding protein), PP_2417 (permease) and PP_2416 (ATPase) are consecutive reverse-strand genes in KT2440. PP_2418 overlaps PP_2417 by four nucleotides. PP_2416 shares 141 identical residues over 252 aligned residue pairs with S. meliloti CbtL (Q92XA4). Both ATPases carry the PF00005 ABC ATPase domain. The arrangement matches the binding protein, permease and ATPase order of the S. meliloti cbtJKL locus. [KT2440 locus records](https://rest.kegg.jp/get/ppu:PP_2418+ppu:PP_2417+ppu:PP_2416) · [S. meliloti locus records](https://rest.kegg.jp/get/sme:SM_b20056+sme:SM_b20057+sme:SM_b20058)
 
 ## Sequence comparison
 
@@ -15,8 +15,9 @@ PP_2418 shares 172 identical residues over 333 aligned residue pairs with S. mel
 | Q88K74 | S. meliloti CbtK (Q92XA5) | 220 | 336 | 339 | 347 |
 | Q88K74 | E. coli FecC (P15030) | 116 | 325 | 339 | 332 |
 | Q88K74 | E. coli FecD (P15029) | 123 | 309 | 339 | 318 |
+| Q88K75 | S. meliloti CbtL (Q92XA4) | 141 | 252 | 262 | 266 |
 
-E. coli BtuF and BtuCD are controls for intact vitamin B12 recognition and ATP-dependent uptake. BtuF has a B12-bound structure and BtuCD-F transports cobalamin in proteoliposomes. PP_2418 also shares its PANTHER subfamily (PTHR30535:SF7) with CbtJ despite the ferric dicitrate subfamily label. The comparison supports a CbtJKL-like role by sequence and gene order, without demonstrating the native ligand. [BtuF structure](https://pubmed.ncbi.nlm.nih.gov/12475936/) · [BtuCD-F reconstitution](https://pubmed.ncbi.nlm.nih.gov/16331991/)
+E. coli BtuF and BtuCD are controls for intact vitamin B12 recognition and ATP-dependent uptake. BtuF has a B12-bound structure and BtuCD-F transports cobalamin in proteoliposomes. The comparison supports a CbtJKL-like role by sequence and gene order, without demonstrating the native ligand. [BtuF structure](https://pubmed.ncbi.nlm.nih.gov/12475936/) · [BtuCD-F reconstitution](https://pubmed.ncbi.nlm.nih.gov/16331991/)
 
 ## PANTHER graft
 
@@ -25,13 +26,45 @@ PANTHER v20 node PTN002020428 is an internal speciation node in PTHR30472:SF67. 
 ```text
 PANTHER release 20
 PTN002020428 INTERNAL SPECIATION PTHR30472:SF67
+(REVIEWED)-GO:0006826=iron ion transport(NOT)
+(REVIEWED)-GO:0051641=cellular localization(NOT)
+(REVIEWED)-GO:0009987=cellular process(NOT)
+(REVIEWED)-GO:0098771=inorganic ion homeostasis(NOT)
+(REVIEWED)-GO:0051179=localization(NOT)
+(REVIEWED)-GO:0180060=siderophore-dependent iron import pathway(NOT)
+(REVIEWED)-GO:1901678=iron coordination entity transport(NOT)
+(REVIEWED)-GO:0051234=establishment of localization(NOT)
+(REVIEWED)-GO:0048878=chemical homeostasis(NOT)
+(REVIEWED)-GO:0000041=transition metal ion transport(NOT)
+(REVIEWED)-GO:0019725=cellular homeostasis(NOT)
+(REVIEWED)-GO:0050801=monoatomic ion homeostasis(NOT)
+(REVIEWED)-GO:0055082=intracellular chemical homeostasis(NOT)
+(REVIEWED)-GO:0006879=intracellular iron ion homeostasis(NOT)
+(REVIEWED)-GO:0055080=monoatomic cation homeostasis(NOT)
+(REVIEWED)-GO:0042592=homeostatic process(NOT)
+(REVIEWED)-GO:0006812=monoatomic cation transport(NOT)
+(REVIEWED)-GO:0098657=import into cell(NOT)
+(REVIEWED)-GO:0006811=monoatomic ion transport(NOT)
+(REVIEWED)-GO:0006873=intracellular monoatomic ion homeostasis(NOT)
+(REVIEWED)-GO:0006810=transport(NOT)
 (REVIEWED)-GO:0033214=siderophore-iron import into cell(NOT)
+(REVIEWED)-GO:0033212=iron import into cell(NOT)
+(REVIEWED)-GO:0051649=establishment of localization in cell(NOT)
+(REVIEWED)-GO:0030003=intracellular monoatomic cation homeostasis(NOT)
+(REVIEWED)-GO:0030001=metal ion transport(NOT)
+(REVIEWED)-GO:0071705=nitrogen compound transport
 (REVIEWED)-GO:0051180=vitamin transport
 PTN002020429 SHEON|Gene_OrderedLocusName=SO_1034|UniProtKB=Q8EI19
 PTN000766026 STRCO|Gene_OrderedLocusName=SCO7216|UniProtKB=Q9K469
 PTN000766027 STRCO|Gene_OrderedLocusName=SCO0997|UniProtKB=Q9EX41
 PTN002411957 PSEAE|Gene_OrderedLocusName=PA2914|UniProtKB=Q9HZT3
 ```
+
+The full node export includes negative labels on transition metal ion transport and import into cell as well as positive vitamin transport. These point away from a cobalt importer at this graft. The cobalt assignment to KT2440 instead rests on the closer CbtJ/K matches, the three-subunit gene order and Cheng et al.’s uptake phenotype in S. meliloti. The node has no cobalt-specific assay. [Cheng et al., Fig. 7](https://pmc.ncbi.nlm.nih.gov/articles/PMC3165532/#F7)
+
+## Biological process terms
+
+QuickGO gives an is_a path from cobalt ion transport (GO:0006824) through GO:0098655 and GO:0034220 to transmembrane transport (GO:0055085). The cobalt term leaves direction open and the search found no cobalt-specific import process. Import across plasma membrane (GO:0098739) describes the direction supported by the periplasmic receptor, membrane pathway and donor uptake assay. The two terms preserve both the cobalt inference and the import direction while the molecular form of the transported substrate remains open. [QuickGO path](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO%3A0006824/paths/GO%3A0055085?relations=is_a) · [Cobalt descendants](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO%3A0006824/descendants?relations=is_a,part_of) · [Import across plasma membrane](https://www.ebi.ac.uk/QuickGO/term/GO:0098739)
 
 ## Reproduction
 
@@ -46,3 +79,5 @@ Run `uv run python genes/PSEPK/PP_2417/PP_2417-bioinformatics/compare_importers.
 - Q88K74 · `6b9e3f753ddc38005fcd269f741be59e9672defdd80bc14e50620d50aa7f36a0`
 - Q92XA5 · `9f378dfb5947c5aea23a1bbdb40e8f1d1f1014643731bb5fbdff3e01e1dce628`
 - Q92XA6 · `d8ae4fbcb9fa8f3fa9244446e2a99c364724d17132339ef98cdf5c5f900b59bd`
+- Q88K75 · `8c2c28b8e18e04dd8a242275e69e7dc9337f7c620eff106c9840d4d493057804`
+- Q92XA4 · `97fd42c68507befe77c2e9b9c186dae8511028d161034d58cbe397fff25cfa82`

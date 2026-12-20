@@ -1,4 +1,4 @@
-"""Compare KT2440 binding proteins and permeases with experimentally studied systems."""
+"""Compare KT2440 binding proteins, permeases and ATPases with experimentally studied systems."""
 
 import argparse
 import json
@@ -13,6 +13,7 @@ NODE = "PTN002020428"
 COMPARISONS = {
     "Q88K73": ["P37028", "Q92XA6", "P15028"],
     "Q88K74": ["P06609", "Q92XA5", "P15030", "P15029"],
+    "Q88K75": ["Q92XA4"],
 }
 
 
@@ -61,7 +62,7 @@ def main():
     graft = next(n for n in walk(tree["tree_topology"]["annotation_node"]) if n["persistent_id"] == NODE)
     print(NODE, graft["tree_node_type"], graft["event_type"], graft["sf_id"])
     for annotation in graft["PANTHER_GO_SLIM_BP"].split(";"):
-        if "GO:0033214=" in annotation or "GO:0051180=" in annotation:
+        if annotation:
             print(annotation)
     for leaf in walk(graft):
         if "node_name" in leaf:
