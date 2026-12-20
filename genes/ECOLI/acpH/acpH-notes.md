@@ -74,6 +74,19 @@ gem-reaction-alignment cache.)
 - GO:0006633 rows (IBA, IDA, IEA): KEEP_AS_NON_CORE. AcpH works on the pathway's carrier
   rather than catalysing a step, and the deletion has no growth phenotype. GO has no term
   for ACP prosthetic group turnover.
+- 2026-12-19, after review of PR 8084: the absence of a process term was checked by walking
+  the GO branch in OLS, not by keyword search. GO:0018215 protein phosphopantetheinylation
+  (child GO:0018070) is the attaching direction only. None of the 48 children of GO:0036211
+  protein modification process, and none of the children of GO:0035601 protein deacylation or
+  GO:0051697 protein delipidation, covers removal of phosphopantetheine. GO:0031108
+  holo-[acyl-carrier-protein] biosynthetic process (the AcpS half) has no catabolic
+  counterpart, and GO:0051190 prosthetic group catabolic process means breakdown of the
+  group, whereas AcpH releases 4'-phosphopantetheine intact. "protein dephosphopantetheinylation"
+  is now a proposed_new_terms entry in the review. PMID:2168383 is now cited for the non-core
+  call ["Although it has been postulated to play a role in the regulation of fatty acid
+  synthesis, presently available evidence makes this unlikely"].
+- No cellular component row was added. PMID:16107329 calls purified AcpH a soluble protein,
+  which on its own is too thin to propose a NEW cytoplasm row.
 
 ## Deep research outcome
 
