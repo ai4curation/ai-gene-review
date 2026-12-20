@@ -57,3 +57,7 @@ per-PMID publication caches and history record.
   with the mechanobiology project's Hippo/YAP/TAZ output branch. Those axes are
   downstream outputs of mechanosensing rather than evidence for adding
   `detection of mechanical stimulus` to CCN2 itself.
+
+## Cyclic stretch and CCN2 expression
+
+Kanazawa et al. cultured skin-derived fibroblasts in collagen-coated elastic chambers. After 24 hours of cyclic stretch, CCN2 transcript and protein had both fallen [PMID:19863391 "Specifically, the CTGF mRNA and protein levels were 50% and 48% of the control levels, respectively."]. Thus, in this assay the mechanical stimulus decreased the amount of the matricellular protein. The readout was CCN2 production. The experiment leaves open whether CCN2 activity contributes to the cellular response and which upstream pathway controls its expression under this loading regimen.
