@@ -1,6 +1,6 @@
 # KT2440 LivH, LivM and LivK
 
-Sonawane et al. identify the KT2440 BraDEFG locus as PP_1140–PP_1137. PP_1141 is the adjacent solute-binding protein. Schmidt et al. found mutant fitness phenotypes at PP_1137–PP_1141 and at a second transporter locus in L-isoleucine and L-leucine conditions. These are growth measurements on the native strain. The transport and binding experiments cited below were performed with homologs. [Sonawane et al.](https://pubmed.ncbi.nlm.nih.gov/17021207/) · [Schmidt et al.](https://pubmed.ncbi.nlm.nih.gov/40248344/)
+Sonawane et al. measured expression of the KT2440 locus PP_1140–PP_1137 and assigned the BraDEFG names by genome annotation. PP_1141 is the adjacent solute-binding protein. Schmidt et al. found mutant fitness phenotypes at PP_1137–PP_1141 and at a second transporter locus in L-isoleucine and L-leucine conditions. These are growth measurements on the native strain. The transport and binding experiments cited below were performed with homologs. [Sonawane et al.](https://pubmed.ncbi.nlm.nih.gov/17021207/) · [Schmidt et al.](https://pubmed.ncbi.nlm.nih.gov/40248344/)
 
 ## Assignment of the three subunits
 
@@ -28,3 +28,5 @@ Borchert et al. published matched experiment and gene-fitness tables for KT2440.
 | set27IT069 | L-Leucine | -0.67 | -0.57 | -0.47 |
 
 Run `python compare_evidence.py` to reproduce the table and the two donor assignments. The script also accepts local copies of the pinned fitness files and the PANTHER family responses. Hoshino, Kose-Terai and Sato reconstituted ATP-dependent uptake with the five Bra components. Fernández et al. directly measured binding by BraC. Those experiments support transfer of the branched-chain amino acid specificity. An additional ligand of the reference receptor or a growth phenotype alone does not establish uptake of that ligand in KT2440. [Reconstitution](https://pubmed.ncbi.nlm.nih.gov/1400443/) · [Binding assays](https://pubmed.ncbi.nlm.nih.gov/31627455/)
+
+The reviewed P. aeruginosa BraE record (P21628) assigns the protein to the cell inner membrane and identifies it as a multipass membrane protein. [BraE location record](https://www.uniprot.org/uniprotkb/P21628/entry)
