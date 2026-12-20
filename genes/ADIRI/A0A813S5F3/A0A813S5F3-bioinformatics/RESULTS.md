@@ -159,7 +159,10 @@ Reading of these numbers:
   *E. coli* EntC conserves 5/14 sites at 27.9% identity and mismatches the
   annotated active site (E197 → S465), which would argue against isochorismate
   synthase activity if the alignment were trustworthy at that identity; it is
-  not. `A0A815H5U2` against PheA is uninformative: five of PheA's seven recorded
+  not. Against yeast Aro7 the same protein conserves 2 of the 5 annotated sites
+  that fall inside the compared domain, at 26.7% identity over 120 columns - a
+  separate and equally weak comparison, tabulated per site below.
+  `A0A815H5U2` against PheA is uninformative: five of PheA's seven recorded
   binding residues sit in its chorismate mutase domain, outside the prephenate
   dehydratase domain compared, and the remaining two did not align. No
   conclusion is drawn for either protein.

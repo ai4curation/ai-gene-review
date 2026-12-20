@@ -80,18 +80,22 @@ the conserved-site entry IPR020541 matching.
 
 9 of 14 annotated sites conserved vs *E. coli* AroC at 48.0% identity, the
 highest identity in the cluster. Reading the FMN contacts specifically: **8 of
-11 retained**, including the Arg125-Ser126-Ser127 flavin triad, Gly278,
-Lys293-Pro294 and the C-terminal Arg319. The three differences are Asn238 and
-the Thr295-Ser296-Ser297 stretch, two loops rather than the flavin site as a
-whole. The remaining mismatch, Arg54, is an NADP(+) contact.
+12 retained**, including the Arg125-Ser126-Ser127 flavin triad, Ala239, Gly278,
+Lys293-Pro294 and the C-terminal Arg319. The four differences are Asn238 and
+the Thr295-Ser296-Ser297 stretch, two stretches rather than the flavin site as a
+whole. The fifth mismatch, Arg54, is an NADP(+) contact; the other NADP(+)
+contact, Arg48, is conserved, so nine conserved and five mismatched sites sum to
+the fourteen. Corrected 2026-12-19: this paragraph read "8 of 11" with three
+differences, which could not sum to 14 alongside Arg54. The per-site table is in
+section 2 of `A0A813S5F3-bioinformatics/RESULTS.md`.
 
 ## Review decisions (5 rows)
 
 | term | action | note |
 |---|---|---|
 | GO:0004107 chorismate synthase activity | ACCEPT | full-length domain, 48% identity; core |
-| GO:0010181 FMN binding | ACCEPT | 8/11 FMN contacts including the RSS triad; cofactor is definitional |
-| GO:0009073 aromatic amino acid family biosynthetic process | ACCEPT | |
+| GO:0010181 FMN binding | ACCEPT | 8/12 FMN contacts including the RSS triad; cofactor is definitional |
+| GO:0009073 aromatic amino acid biosynthetic process | ACCEPT | |
 | GO:0009423 chorismate biosynthetic process | ACCEPT | the step that names the process |
 | GO:0005829 cytosol | KEEP_AS_NON_CORE | PANTHER propagation only; specific enough not to be TOO_GENERAL, but untested |
 

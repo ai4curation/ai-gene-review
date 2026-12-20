@@ -87,7 +87,7 @@ different kingdoms, so the result does not depend on one alignment.
 | term | action | note |
 |---|---|---|
 | GO:0003849 DAHP synthase activity | ACCEPT | complete residue conservation vs two references; core function |
-| GO:0009073 aromatic amino acid family biosynthetic process | ACCEPT | supported by the chorismate mutase and prephenate dehydratase in the same cluster |
+| GO:0009073 aromatic amino acid biosynthetic process | ACCEPT | supported by the chorismate mutase and prephenate dehydratase in the same cluster |
 | GO:0005737 cytoplasm | KEEP_AS_NON_CORE | propagated row; cytoplasm policy forbids ACCEPT and forbids MODIFY on a propagated row |
 
 Checked while reviewing: GO:0009423 chorismate biosynthetic process, which

@@ -81,9 +81,13 @@ split lost.
 **What this review does establish is that the entry is the N-terminal half of
 that AROM**, and exactly where the cut falls:
 
-- UniParc `UPI001A6B5B7F` is a 1532 aa single-ORF model of the same locus. Its
-  UniProtKB accession `A0A815HD89` is **deleted** ("Not part of a reference
-  proteome").
+- UniParc `UPI001A6B5B7F` is a 1532 aa single-ORF model of the same locus, in
+  proteome `UP000663852` (GCA_905250025.1) on contig `CAJNOJ010000263`, protein
+  ID `CAF1349967.1`. Its UniProtKB accession `A0A815HD89` is **deleted** ("Not
+  part of a reference proteome"). This entry and `A0A813RXU1` are the
+  two-protein model, in `UP000663828` (GCA_905250095.1, the reference proteome)
+  on contig `CAJNOR010000087`, protein IDs `CAF0791179.1` and `CAF0791160.1`.
+  The two assemblies are of the same isolate.
 - Residues 1-825 of this entry are **identical** to residues 1-825 of that
   model. Its last two residues, `SK`, are not in the model at all.
 - `A0A813RXU1` is identical to residues 837-1532 of the model, exactly.
@@ -113,7 +117,7 @@ contacts rather than catalytic residues.
 | GO:0003856 3-dehydroquinate synthase activity | ACCEPT | 16/22, mismatches are NAD contacts; core |
 | GO:0003824 catalytic activity | TOO_GENERAL | entailed by both specific activities asserted here |
 | GO:0016765 transferase activity, transferring alkyl or aryl groups | TOO_GENERAL | parent of GO:0003866 |
-| GO:0009073 aromatic amino acid family biosynthetic process | ACCEPT | |
+| GO:0009073 aromatic amino acid biosynthetic process | ACCEPT | |
 | GO:0009423 chorismate biosynthetic process | ACCEPT | separate branch from GO:0009073, not redundant |
 | GO:0005737 cytoplasm | KEEP_AS_NON_CORE | propagated row |
 
