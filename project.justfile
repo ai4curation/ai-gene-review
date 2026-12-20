@@ -336,6 +336,21 @@ gocam-index *args="":
 export-annotation-review-sheet *args="":
     uv run ai-gene-review export-annotation-review-sheet {{args}}
 
+# Check GO's live annotation-review template (Google Sheet) against the exporter's
+# column order and dropdowns; needs gog signed in. Exits 1 on drift.
+check-annotation-review-template:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    tmp=$(mktemp -d)
+    trap 'rm -rf "$tmp"' EXIT
+    gog sheets export 1z496xuif_6RrooHLW4kKl0ob-GiZ_JPc0qd7Vv19RyE --format xlsx --out "$tmp/template.xlsx" >/dev/null
+    uv run ai-gene-review check-annotation-review-template "$tmp/template.xlsx"
+
+# Upload an exported .xlsx sheet to a Google Drive folder as a native Google Sheet
+# (keeps the dropdowns); needs gog signed in. The sheet stays private to your account.
+upload-annotation-review-sheet file folder name="":
+    gog drive upload "{{file}}" --parent "{{folder}}" --convert {{ if name != "" { "--name '" + name + "'" } else { "" } }}
+
 # Collect structured source-database defects (review.source_defects and GO-CAM
 # activity_reviews[].source_defects) into reports/source-defects.tsv plus one
 # Markdown report per upstream resource in reports/source-defects/. See docs/source_defects.md.

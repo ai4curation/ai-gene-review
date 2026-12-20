@@ -48,3 +48,26 @@ Points for the nucleokinesis module:
   disruption weakening fibroblast mechanical stiffness. Treat ESCRT-mediated counteraction of nesprin-2G
   mechanical force during nuclear-envelope repair (PMID:34818527) as a peripheral interaction context unless
   a row specifically addresses nuclear-envelope repair.
+
+## Load across nesprin-2G during nuclear force transmission
+
+Arsenovic et al. measured tension with a FRET biosensor for nesprin-2G.
+The abstract links that load to contractility [PMID:26745407 "the forces
+across nesprin-2G are dependent on actomyosin contractility and cell elongation"].
+The human comparison also used the reporter [PMID:26745407 "nesprin-2G tension
+is reduced in fibroblasts from Hutchinson-Gilford progeria syndrome patients"].
+These measurements characterize the reporter. The construct design, headless
+control and baseline cell line are the subjects of the full-text request.
+
+Luxton et al. tested the coupling in mouse NIH3T3 fibroblasts. Depleting
+nesprin-2G uncoupled rearward nuclear movement from moving dorsal actin cables
+[PMID:20724637 "nuclei in nesprin2G-depleted fibroblasts barely moved"]
+[PMID:20724637 "nesprin2G is not required for the organization or retrograde
+transport of dorsal cables"]. An actin-binding mini-nesprin restored positioning
+[PMID:20724637 "The centrosome and nuclear defects in nesprin2G-depleted
+cells were rescued by expression of GFP-mini-N2G"]. These Results support
+the mouse-to-human transfer of nuclear migration along microfilament (GO:0031022).
+Together the studies support force transmission through the cytoskeleton–nuclear
+membrane anchor (GO:0140444). The assays establish the anchor’s role in
+carrying force. Whether nesprin-2G initiates a sensory response is a separate
+question.
