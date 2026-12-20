@@ -1,0 +1,15 @@
+# Aspartate carbamoyltransferase in Plasmodium falciparum 3D7
+
+PF3D7_1344800 encodes the aspartate carbamoyltransferase in the second step of de novo pyrimidine biosynthesis. Carbamoyl phosphate donates the carbamoyl group to L-aspartate. The resulting N-carbamoyl-L-aspartate supplies dihydroorotase. This is the same reaction represented by the aspartate carbamoyltransferase element of the pyrimidine module. [3D7 protein record](https://www.uniprot.org/uniprotkb/A0A5K1K910/entry) · [Pyrimidine module](../../../modules/de_novo_pyrimidine_synthesis.yaml)
+
+Lunev et al. report the reaction, the 2.5 Å structure and a catalytic interface between adjacent chains of the crystallized homotrimer. The structure is of a truncated protein. The authors describe a lack of evidence for a regulatory domain. The structures and the reaction support a catalytic oligomer. They do not identify an additional regulatory subunit or establish the composition or location of the native assembly in parasites. [Primary study, PMID:27380369](https://pubmed.ncbi.nlm.nih.gov/27380369/) · [PDB 5ILQ](https://www.rcsb.org/structure/5ILQ)
+
+## What the six electronic rows support
+
+QuickGO returned six IEA rows on 20 December 2026. IPR002082, EC 2.1.3.2 and RHEA:20013 identify the aspartate-specific reaction. The other InterPro entries cover carbamoyltransferases that use different amino acids. Binding aspartate is part of catalysis. Supplying a precursor for pyrimidine biosynthesis is the demonstrated process. [GOA snapshot](ATC-goa.tsv) · [InterPro2GO mappings](../../../rules/arba/_interpro2go.txt)
+
+The bacterial PyrB review also retains the ring-synthesis and UMP pathways and questions a separate amino-acid-binding or amino acid metabolism role. It marks GO:0016743 TOO_GENERAL. Here I retain the chemical class because the shared-domain mapping identifies the type of group transferred, while the acceptor-specific evidence is on a different row. [Pseudomonas PyrB](../../PSEPK/pyrB/pyrB-ai-review.yaml)
+
+## PAINT coverage
+
+PANTHER 19.0 locates both the accession and the 3D7 locus at leaf PTN000892074 in PTHR45753:SF6. The 41 leaves below PTN008697432 all belong to SF6. The path from that node passes through PTN008697433, PTN008697434 and PTN009184943 to the target. None of the eight IBD rows in the family snapshot lies on that path or its family root. None assigns GO:0004070. The family review scopes the aspartate activity to SF6. A candidate PAINT request is to evaluate an IBD for GO:0004070 at PTN008697432 using characterized aspartate enzymes, including PfATC, and to assess the UMP process independently. [PAINT snapshot](../../../interpro/panther/PTHR45753/PTHR45753-paint.tsv) · [Family review](../../../interpro/panther/PTHR45753/PTHR45753-review.yaml)
