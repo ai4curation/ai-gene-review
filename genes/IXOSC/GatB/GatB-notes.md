@@ -7,3 +7,10 @@ The phosphorylation substrate is the side chain of the amino acid on tRNA. The t
 ## Candidate PAINT request
 
 Release 19 has no leaf for A0ACM8E4S4 or other Ixodes scapularis member in this family. The QuickGO TreeGrafter source PTN000910252 is a Hexapoda-Crustacea internal node. It cannot establish the tick's precise placement. On the path to that node, the 2026-08-28 IBD GAF has gains at PTN000183793 for GO:0050567 (contributes_to) and the now-obsolete GO:0070681, and at the eukaryotic node PTN008523158 for mitochondrion, mitochondrial translation and the GatCAB complex. Ask PAINT to reconcile the chelicerate sequence, reassess the obsolete biological process, and check the missing qualifier before applying any gains.
+
+
+## Comparison with human GATB
+
+The human and tick reviews both accept the subunit contribution to GO:0050567. For the tick, the general catalytic and ligase rows come from individual InterPro mappings that stop at the general terms. The more informative GO:0016884 row combines domain mappings with a GatB-specific UniRule, which supports refinement to the complex activity. RHEA:57908 in the tick record describes a partial reaction and supports the separate kinase inference.
+
+The Perplexity provider was unavailable on 2026-12-20. The Europe PMC search and the ortholog papers cited above provide the literature basis.
