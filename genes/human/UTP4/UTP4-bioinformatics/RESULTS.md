@@ -11,3 +11,7 @@ The UTP4 chain contacts 12 5′ external transcribed spacer residues within 4.0 
 No modeled 18S rRNA atom lies within 4.0 Å of UTP4. The closest pair is LN LYS193 CE and L1 C1542 OP1, separated by 53.94 Å.
 
 No modeled U3 snoRNA atom lies within 4.0 Å of UTP4. The closest pair is LN SER177 CB and L2 G82 O6, separated by 23.87 Å.
+
+## Reproduction
+
+Download [7MQA.cif.gz](https://files.rcsb.org/download/7MQA.cif.gz) and run `python contacts.py 7MQA.cif.gz` in this directory with Biopython, NumPy and SciPy installed. The output gives the RNA, the number of contacting residues, the closest protein and RNA atoms, and their separation in ångströms.
