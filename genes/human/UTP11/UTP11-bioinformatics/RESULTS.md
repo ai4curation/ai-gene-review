@@ -11,3 +11,7 @@ No modeled 5′ external transcribed spacer atom lies within 4.0 Å of UTP11. Th
 The UTP11 chain contacts 20 18S rRNA residues within 4.0 Å. The closest pair is SY ARG12 NH2 and L1 OMC621 O4', separated by 2.34 Å.
 
 The UTP11 chain contacts 11 U3 snoRNA residues within 4.0 Å. The closest pair is SY LYS103 NZ and L2 C209 OP1, separated by 2.71 Å.
+
+## Reproduction
+
+Download [7MQA.cif.gz](https://files.rcsb.org/download/7MQA.cif.gz) and run `python contacts.py 7MQA.cif.gz` in this directory with Biopython, NumPy and SciPy installed. The output gives the RNA, the number of contacting residues, the closest protein and RNA atoms, and their separation in ångströms.

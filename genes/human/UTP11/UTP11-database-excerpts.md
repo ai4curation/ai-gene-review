@@ -61,3 +61,9 @@ Verbatim fields used to identify annotation sources and compartments.
 [hasComponent.displayName](https://reactome.org/ContentService/data/query/R-HSA-6790891)
 
 > UTP11L [nucleoplasm]
+
+## HPA subcellular location dataset
+
+Gene name, reliability and main location from the [download](https://www.proteinatlas.org/download/subcellular_location.tsv.zip).
+
+UTP11	Supported	Nucleoli

@@ -2,7 +2,7 @@
 
 ## Nucleolar function
 
-Human UTP11 (also CGI-94 and UTP11L) is the polypeptide assigned to author chain SY of the human SSU processome in PDB 7MQA. [PMID:34516797](https://pubmed.ncbi.nlm.nih.gov/34516797/) describes maturation of the particle. The deposited coordinates show contacts to both U3 and 18S rRNA; the chain identifiers, contact distances and method are in [the structure analysis](UTP11-structure.md). A biochemical study found UTP11 associated with MPP10 in human cells and loss of 18S production after UTP11 depletion [PMID:37087976]. Yeast processome isolation provides independent support for the ancestral complex [PMID:12068309].
+Human UTP11 (also CGI-94 and UTP11L) is the polypeptide assigned to author chain SY of the human SSU processome in PDB 7MQA. [PMID:34516797](https://pubmed.ncbi.nlm.nih.gov/34516797/) describes maturation of the particle. The deposited coordinates show contacts to both U3 and 18S rRNA; the chain identifiers, contact distances and method are in [the structure analysis](UTP11-bioinformatics/RESULTS.md). A biochemical study found UTP11 associated with MPP10 in human cells and loss of 18S production after UTP11 depletion [PMID:37087976]. Yeast processome isolation provides independent support for the ancestral complex [PMID:12068309].
 
 ## Other RNA and cellular readouts
 
