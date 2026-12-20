@@ -1,3 +1,12 @@
+---
+title: Reaction-level alignment of four metabolic models with gene annotations
+species:
+- ECOLI
+- yeast
+- human
+- METEA
+---
+
 # Reaction-level alignment of four metabolic models with gene annotations
 
 **Bottom line.** Earlier audits compared EC numbers: the EC cross-references
@@ -22,11 +31,14 @@ reactions and, failing those, compound-by-compound chemistry with ChEBI.
   review removed BNA3's formamidase annotation, so the model's formamidase
   reaction on BNA3 is no longer supported); others are reviews whose terms have
   no Rhea mapping.
-- A hand check of 30 genes classed as DISJOINT (no reaction in common) found
+- A hand check of 42 genes classed as DISJOINT (no reaction in common) found
   about a quarter to be real discrepancies; the rest were representation
-  differences (lumped reactions, protein carriers, electron donors) or
-  compounds that could not be matched. DISJOINT is a review queue, not a list
-  of errors.
+  differences (lumped reactions, protein carriers, electron donors, revised
+  chemistry) or compounds that could not be matched. DISJOINT is a review
+  queue, not a list of errors.
+- Genes whose annotated reactions cannot be compared at all (Rhea reactions
+  with protein participants or no MetaNetX equation: respiratory complexes, ATP
+  synthase, ABC transporters, PTS) are UNCOMPARABLE, not DISJOINT.
 
 ## Method
 
@@ -80,12 +92,32 @@ same kind (transport or not). This is the reaction-level form of the
 complex-subunit EC convention, and it is constrained so that rbsD's pyranase
 does not explain the ribose ABC transporter.
 
+**Pairing compounds.** The two sides of a reaction must pair compound for
+compound: compounds that are forms of each other (or both forms of one
+compound on the other side, as alpha- and beta-glucose against glucose) are
+grouped, and the groups must pair one to one, so that two different specific
+lipids cannot both pair with one generic Rhea lipid.
+
+**Reviews.** A review contributes its accepted and kept terms, MODIFY
+replacements, NEW terms and the `molecular_function` and
+`contributes_to_molecular_function` of its core functions. A subunit that
+contributes to a complex's activity is credited with it, as a model's `and`
+rule credits every subunit with the complex's reaction.
+
+**Provenance.** Each download is written under a temporary name and renamed
+when complete, with a `.source.yaml` sidecar recording URL, retrieval time,
+size, SHA-256 and the server's release headers; `summary.yaml` lists every
+file used. Files cached before sidecars were kept are reported with their
+modification time and checksum. `--refresh` re-downloads everything.
+
 **Gene categories.** AGREE: every model reaction supported, and no annotated
 reaction sits on other genes in the model. MODEL_EXTRA: some model reactions
 unsupported. ANNOTATION_ON_OTHER_GENES: an annotated reaction is in the model
 under other genes (a candidate gene-rule error). PARTIAL_OVERLAP: both.
 EC_ONLY: no reaction in common but an EC number agrees. DISJOINT: nothing in
-common. Annotated reactions absent from the model are counted but do not set
+common. UNCOMPARABLE: nothing in common, and either no model reaction or no
+annotated reaction can be compared (every annotated Rhea reaction lacks both
+a MetaNetX reaction and an equation whose compounds all map). Annotated reactions absent from the model are counted but do not set
 the category, because they are outside the model's scope rather than
 contradicting it.
 
@@ -95,40 +127,44 @@ Genes agreeing, as a share of genes whose source names at least one reaction:
 
 | Model | Genes | UniProt | GO | GO independent | Review |
 |---|---|---|---|---|---|
-| iML1515 | 1,516 | 650/1,059 (61%) | 541/1,073 (50%) | 537/1,067 (50%) | 190/324 (59%) |
-| iMM904 | 905 | 348/668 (52%) | 354/715 (50%) | 351/713 (49%) | 295/510 (58%) |
-| Recon3D | 1,884 | 435/1,575 (28%) | 397/1,516 (26%) | 396/1,513 (26%) | 278/778 (36%) |
+| iML1515 | 1,516 | 650/1,059 (61%) | 541/1,073 (50%) | 537/1,067 (50%) | 196/333 (59%) |
+| iMM904 | 905 | 349/668 (52%) | 351/715 (49%) | 348/713 (49%) | 295/511 (58%) |
+| Recon3D | 1,884 | 435/1,575 (28%) | 396/1,516 (26%) | 395/1,513 (26%) | 278/806 (34%) |
 | iRP911 | 912 | 260/470 (55%) | 359/694 (52%) | 314/620 (51%) | 13/21 |
 
 The review column covers only reviewed genes, so it is not comparable with the
 others; the like-for-like comparison is below. Recon3D agrees least because it
 gives many genes long lists of chain-length and compartment variants of a
-reaction, most of which UniProt does not enumerate (339 MODEL_EXTRA genes).
+reaction, most of which UniProt does not enumerate (341 MODEL_EXTRA genes).
+The denominators include UNCOMPARABLE genes (75, 11, 72 and 30 against
+UniProt).
 
 **EC comparison against reaction comparison** (UniProt; genes per EC category
 that agree at the reaction level):
 
 | EC category | iML1515 | iMM904 | Recon3D | iRP911 |
 |---|---|---|---|---|
-| EXACT | 480/652 | 312/471 | 327/696 | 224/511 |
+| EXACT | 480/652 | 313/471 | 327/696 | 224/511 |
 | SAME_CLASS_EC_DIFF | 9/52 | 9/36 | 5/82 | 11/53 |
 | CLASS_CHANGE | 7/46 | 0/14 | 0/14 | 4/24 |
-| GEM_MISSING_EC | 74/205 | 13/127 | 35/511 | 11/50 |
+| GEM_MISSING_EC | 74/205 | 13/127 | 36/511 | 11/50 |
 
 **Reviewed genes, same gene set for each source:**
 
 | Model | Reviewed genes | GO agrees, review disagrees | GO disagrees, review agrees |
 |---|---|---|---|
-| iML1515 | 391 | 11 | 18 |
+| iML1515 | 391 | 5 | 18 |
 | iMM904 | 539 | 9 | 11 |
-| Recon3D | 980 | 9 | 16 |
+| Recon3D | 980 | 8 | 16 |
 | iRP911 | 27 | 2 | 1 |
 
 The genes are listed in `out/summary.yaml` (`reviewed_genes`). BNA3 is the
 clearest model error exposed this way. Several of the other "review disagrees"
-cases are reviews whose accepted terms have no rhea2go mapping (accA–D, NIT1)
-or name a more specific substrate than the model (metE: the triglutamate
-folate), and need reading before any conclusion.
+cases are reviews whose accepted terms have no rhea2go mapping (NIT1) or name a
+more specific substrate than the model (metE: the triglutamate folate), and
+need reading before any conclusion. accA–D, earlier in this list, now agree:
+their reviews record acetyl-CoA carboxylase activity as
+`contributes_to_molecular_function`, which is now read.
 
 **Known cases.** rbsD, pflC, DAL3, CPT1C and BNA3 (against the review) are
 DISJOINT; acpH and yqhD are new DISJOINT cases in the hand check (below).
@@ -137,26 +173,30 @@ compartment, which this comparison ignores by design.
 
 ## Hand check of DISJOINT genes
 
-Thirty DISJOINT genes against UniProt, ten per model, sampled at random from
-those with at least one non-transport reaction, were read against their model
-reactions and Rhea reactions. The samples were drawn from intermediate runs;
-later changes moved some of them. In the final run yihV, rhmA, phnG and mnaT
-(compounds now matched by name), accA (now explained by its complex
-partners' partial reactions) and CDIPT agree, and PLCH2 and B3GALT4 are
-MODEL_EXTRA. The other 22 are still DISJOINT.
+DISJOINT genes against UniProt were read against their model reactions and
+Rhea reactions: 32 drawn at random from intermediate runs of iML1515 (12),
+iMM904 (10) and Recon3D (10), from genes with at least one non-transport
+reaction, and 10 from the final run of iRP911 (`random.Random(20261219).sample`
+over the sorted DISJOINT gene ids; all ten have non-transport reactions). Later changes moved some of the first 32:
+in the final run yihV, rhmA, phnG and mnaT (compounds now matched by name),
+accA (now explained by its complex partners' partial reactions) and CDIPT
+agree, and PLCH2 and B3GALT4 are MODEL_EXTRA. The other 24 are still DISJOINT.
 
 | Model | Real discrepancy | Representation | Matching failure |
 |---|---|---|---|
 | iML1515 | acpH (model: acyl-ACP thioesterase; UniProt: ACP phosphodiesterase), yqhD (model: aldehyde dehydrogenase; UniProt: NADPH aldehyde reductase) | thiF, accA, trxC, dmsA, glcE | yihV, rhmA, phnG, mnaT, nhoA |
 | iMM904 | PUS2, PUS4 (tRNA pseudouridine synthases given free pseudouridine 5'-phosphate synthesis), POS5 (NADH kinase modelled as NAD kinase), SAC1 (PI 3- and 4-phosphatase modelled as a 5-phosphatase), RIB2 (ribityl or ribosyl substrate; uncertain) | PPT2, OLE1 | LRO1, INP53, DLD1 |
 | Recon3D | BHMT2 (S-methylmethionine, not betaine, methyltransferase) | GALNT9, NSD1, SC5D | SELENOI, PLCH2, ST6GALNAC1, CDIPT, B3GALT4, ABHD5 |
+| iRP911 | pyrD (model: O2-dependent dihydroorotate oxidase, `R-0478`, EC 1.3.3.1; UniProt: type 2 quinone-dependent dehydrogenase, RHEA:30187, NCBIfam TIGR01036), META1_1485 (model: arogenate dehydrogenase, `R-0192`; UniProt: prephenate dehydrogenase, RHEA:13869, by ARBA only; uncertain, as the family contains both) | gatA (lumped GatCAB amidotransferase against the subunit's glutaminase step), lpd (lumped pyruvate dehydrogenase against the lipoyl-protein step), dapA and dapB (dihydrodipicolinate chemistry against Rhea's revised 4-hydroxy-tetrahydrodipicolinate intermediate) | nahD (compounds not mapped), etfD (generic ETF and ubiquinone), lpxC (3-hydroxymyristoyl against Rhea's generic 3-hydroxyacyl), sdhA/B (UQ against Rhea's generic quinone) |
+
+Across the 34 genes still DISJOINT (24 + 10), 10 are real discrepancies (two
+of them uncertain), 13 representation differences and 11 matching failures.
 
 Representation differences: a lumped reaction against a partial one, a protein
 carrier (ACP, thioredoxin, cytochrome c) omitted on one side, or a different
 electron donor (NADPH against cytochrome b5). The remaining Recon3D failures
 are mostly lipid pools ("1,2-Diacylglycerol-Ld-Pe-Pool") and glycan antigens
-with no ChEBI counterpart. None of the real-discrepancy candidates has been
-reviewed yet.
+with no ChEBI counterpart.
 
 ## Follow-up of the candidates
 
@@ -170,8 +210,7 @@ with UniProt against the model:
 - **SAC1** (iMM904 assigns it the PI(3,5)P2 5-phosphatase reaction). The
   review marks the PI(3,5)P2 5-phosphatase annotation as over-annotated: Sac1
   dephosphorylates PtdIns4P and PtdIns3P, has low activity on PtdIns(3,5)P2,
-  and Fig4 is the physiological 5-phosphatase
-  ([SAC1 review](../../../genes/yeast/SAC1/SAC1-ai-review.yaml)).
+  and Fig4 is the physiological 5-phosphatase (SAC1 review).
 
 The other five were reviewed in separate pull requests (#8084, #8086, #8088,
 #8092, #8089); each review's notes file has a section on the model assignment
@@ -179,13 +218,13 @@ with quotes. All five side with the annotation:
 
 | Gene | Model | Model assignment | Verdict |
 |---|---|---|---|
-| acpH | iML1515 | seven fatty-acyl-ACP hydrolase reactions (FA*ACPHi) | Not supported. AcpH cleaves the phosphopantetheine phosphodiester of holo-ACP (RHEA:20537), releasing acyl groups still attached to phosphopantetheine (PMID:16107329); the model has no reaction for it. |
-| yqhD | iML1515 | ALDD2y, ALDD3y (aldehyde to acid, NADP), 13PPDH2 | ALDD2y and ALDD3y not supported: YqhD is an NADPH aldehyde reductase (PMID:18211903). 13PPDH2 is supported, though 3-hydroxypropanal is not made by wild-type K-12. |
-| PUS2 | iMM904 | YUMPS (uracil + ribose 5-phosphate to pseudouridine 5'-phosphate) | Not supported. Pus2 modifies U27/28 in mitochondrial tRNAs (PMID:17684231). Pseudouridine 5'-phosphate is used by no other model reaction. |
-| PUS4 | iMM904 | YUMPS | Not supported. Pus4 modifies U55 in tRNAs (PMID:9358157). |
-| POS5 | iMM904 | NADK (cytosol), NADKm | NADK not supported (Pos5 is mitochondrial). NADKm partly supported: Pos5 prefers NADH by roughly 2- to 120-fold depending on the study (PMID:12727869, PMID:19158096). The mitochondrial NADH kinase reaction (RHEA:12260) is missing from the model. |
+| acpH | iML1515 | seven fatty-acyl-ACP hydrolase reactions (`FA*ACPHi`) | Not supported. AcpH cleaves the phosphopantetheine phosphodiester of holo-ACP (RHEA:20537), releasing acyl groups still attached to phosphopantetheine (PMID:16107329); the model has no reaction for it. |
+| yqhD | iML1515 | `ALDD2y`, `ALDD3y` (aldehyde to acid, NADP), `13PPDH2` | `ALDD2y` and `ALDD3y` not supported: YqhD is an NADPH aldehyde reductase (PMID:18211903). `13PPDH2` is supported, though 3-hydroxypropanal is not made by wild-type K-12. |
+| PUS2 | iMM904 | `YUMPS` (uracil + ribose 5-phosphate to pseudouridine 5'-phosphate) | Not supported. Pus2 modifies U27/28 in mitochondrial tRNAs (PMID:17684231). Pseudouridine 5'-phosphate is used by no other model reaction. |
+| PUS4 | iMM904 | `YUMPS` | Not supported. Pus4 modifies U55 in tRNAs (PMID:9358157). |
+| POS5 | iMM904 | `NADK` (cytosol), `NADKm` | `NADK` not supported (Pos5 is mitochondrial). `NADKm` partly supported: Pos5's NAD+ kinase activity is real but minor, with a preference for NADH of about twofold (PMID:12912900), about 50-fold (PMID:12727869) and about 120-fold (PMID:19158096) in different studies; PMID:19158096 argues that the mitochondrial NAD+ kinase reaction is nevertheless physiologically functional. The mitochondrial NADH kinase reaction (RHEA:12260) is missing from the model. |
 
-Who, if anyone, should carry the FA*ACPHi and YUMPS reactions was not
+Who, if anyone, should carry the `FA*ACPHi` and `YUMPS` reactions was not
 investigated.
 
 ## Limitations
