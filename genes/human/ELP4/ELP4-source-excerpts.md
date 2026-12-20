@@ -18,4 +18,4 @@ Schizosaccharomyces pombe Q9USP1 | GO:0002098 | NAS | PMID:22768388
 
 [QuickGO, budding yeast Elp4](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=Q02884) and [QuickGO, fission yeast Elp4](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=Q9USP1)
 
-Nakayama et al., Figure 2, examined a downstream modification in Arabidopsis. Mutations affecting individual Elongator subunits, including ELP4/ELO1, reduced the sulfur modification of cytosolic tRNAs. The readout measures the downstream sulfur modification. [PMID:31076779, full text](https://academic.oup.com/pcp/article/60/9/2026/5488002)
+Nakai et al., discussion of the Figure 2 tRNA thiolation assay, report that “sulfur modifications were mostly impaired also in single mutants lacking the Elongator components, including elp1/elo2/abo1, elp2, elp3/elo3 and elp4/elo1”. The assay measures thiolation downstream of the Elongator reaction. [PMID:31076779, Fig. 2 and Discussion](https://doi.org/10.1093/pcp/pcz064)
