@@ -98,3 +98,5 @@ Run `uv run python genes/PSEPK/PP_2417/PP_2417-bioinformatics/compare_importers.
 - Q92XA6 · `d8ae4fbcb9fa8f3fa9244446e2a99c364724d17132339ef98cdf5c5f900b59bd`
 - Q88K75 · `8c2c28b8e18e04dd8a242275e69e7dc9337f7c620eff106c9840d4d493057804`
 - Q92XA4 · `97fd42c68507befe77c2e9b9c186dae8511028d161034d58cbe397fff25cfa82`
+
+KEGG links KT2440 to the late cobalamin pathway M00122. The organism-to-module export does not list complete corrin-ring modules M00924 or M00925, although individual early-pathway orthologs include PP_4829 (K02229) and PP_3763 (K02228). The leader by itself does not identify the substrate or its chemical form. [KT2440 module links](https://rest.kegg.jp/link/module/ppu) and [KO assignments](https://rest.kegg.jp/link/ko/ppu)
