@@ -19,3 +19,17 @@ The UniProt record reports an Sm-like domain (IPR010920). Searches of the releas
 ## Literature search
 
 The Falcon and Perplexity providers were unavailable. I searched PubMed and Europe PMC using the Friedlin locus, the annotated donor Tb927.7.7380, and Lsm3 with U6 or trans-splicing. The evidence above comes from the primary publications and their tables.
+
+## Donor identity, cis-splicing and the U6 pocket
+
+Liu et al. identify the protein they studied as Lsm3p. The link to Tb927.7.7380 is inferred from the later Tkacz Table 2 ortholog row, which names Lsm3 and gives both systematic identifiers. Liu et al. report inhibition of both splicing modes and changes in U4/U6 and U4/U6.U5 particles. The particle measurements support a U6 defect shared by the two reactions. Inhibition of cis-splicing itself supports the separate cis-splicing inference. QuickGO places GO:0045292 (cis) and GO:0045291 (SL trans) under GO:0000398. The gene review retains the two distinct terms. [Liu et al.](https://pubmed.ncbi.nlm.nih.gov/14990572/) · [Tkacz et al., Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC2934664/) · [QuickGO](https://www.ebi.ac.uk/QuickGO/term/GO:0045292)
+
+Zhou et al. identify direct recognition of a terminal U6 uridine by yeast Lsm3. To check whether the same pocket is conserved, I aligned the deposited yeast Lsm3 sequence (UniProt P57743) to the Friedlin sequence (Q4QJE8), using global BLOSUM62 alignment, a gap-extension cost of 0.5 and gap-opening costs of 8, 10 and 12. All optimal alignments at all three costs gave the following 1-based correspondence.
+
+| Yeast Lsm3 | Friedlin Lsm3 | Interpretation |
+| --- | --- | --- |
+| His36 | Leu72 | The histidine at the yeast stacking site is absent. |
+| Asn38 | Asn74 | The uracil-recognition asparagine is conserved. |
+| Arg69 | Arg123 | The arginine at the yeast contact site is conserved. |
+
+This supports a conserved subunit-level binding role, with uncertainty about the local contact geometry. The yeast structure resolves the contacts. The Friedlin assay establishes association with U6 at the particle level. [Zhou et al.](https://pubmed.ncbi.nlm.nih.gov/24240276/) · [Yeast pocket analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC5959253/) · [Yeast Lsm3 sequence](https://www.uniprot.org/uniprotkb/P57743/entry)
