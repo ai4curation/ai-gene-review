@@ -8,7 +8,12 @@ SARAF co-immunoprecipitates with STIM1. EFHB depletion changes the timing of the
 
 ## ITCH association
 
-The three interaction surveys identify a SARAF association with ITCH in IntAct. Affinity isolation can recover a co-complex. Independent work found that coexpression of ITCH increases SARAF ubiquitination, consistent with capture of an E3 and its substrate. This supports naming the ligase partner without assigning ubiquitin transfer or ligase regulation to SARAF. [BioPlex 2.0](https://pubmed.ncbi.nlm.nih.gov/28514442/) · [BioPlex 3.0](https://pubmed.ncbi.nlm.nih.gov/33961781/) · [Multimodal cell maps](https://pubmed.ncbi.nlm.nih.gov/40205054/) · [SARAF ubiquitination](https://pubmed.ncbi.nlm.nih.gov/32878247/)
+The IntAct pair search returned a BioPlex 2.0 entry and a BioPlex 3.0 entry. For the U2OS publication, the retrieved evidence establishes the screening method and the pooled record establishes the association; a pair entry tied to that PMID was not recovered. Affinity isolation can recover a co-complex. Independent work found that coexpression of ITCH increases SARAF ubiquitination, consistent with capture of an E3 and its substrate. This supports naming the ligase partner without assigning ubiquitin transfer or ligase regulation to SARAF. [BioPlex 2.0](https://pubmed.ncbi.nlm.nih.gov/28514442/) · [BioPlex 3.0](https://pubmed.ncbi.nlm.nih.gov/33961781/) · [Multimodal cell maps](https://pubmed.ncbi.nlm.nih.gov/40205054/) · [SARAF ubiquitination](https://pubmed.ncbi.nlm.nih.gov/32878247/)
+
+The lines below reproduce the two accessions, publication identifiers, interaction type and interaction identifiers from the IntAct MITAB results for Q96BY9 and Q96J02, retrieved on 2026-12-20. [IntAct pair query](https://www.ebi.ac.uk/Tools/webservices/psicquic/intact/webservices/current/search/query/identifier%3AQ96BY9%20AND%20identifier%3AQ96J02?format=tab25)
+
+    uniprotkb:Q96BY9 | uniprotkb:Q96J02 | pubmed:28514442|doi:10.1038/nature22366|imex:IM-25778 | psi-mi:"MI:0914"(association) | intact:EBI-21898283|imex:IM-25778-7085
+    uniprotkb:Q96BY9 | uniprotkb:Q96J02 | pubmed:33961781|imex:IM-29278|doi:10.1016/j.cell.2021.04.011 | psi-mi:"MI:0915"(physical association) | intact:EBI-54798973|imex:IM-29278-17123
 
 ## Localization and family scope
 
