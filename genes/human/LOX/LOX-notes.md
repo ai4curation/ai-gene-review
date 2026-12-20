@@ -112,3 +112,15 @@ LOX fits Batch E as a matrix-mechanics modifier. It is not a direct sensor of st
 The mechanical consequence is material remodeling of the fibrous extracellular matrix: collagen and elastin cross-links stabilize fibrils and elastic fibers, and loss of LOX activity compromises aortic-wall matrix integrity. That downstream mechanics should be represented through the cross-linking mechanism here, not by adding a generic response-to-mechanical-stimulus or fibrosis annotation to LOX.
 
 I added a stiffness-focused suggested question to separate site-resolved LOX biochemistry from the tissue-scale mechanical phenotypes that also depend on substrate abundance, LOXL paralogs, collagen/elastin composition, and remodeling by other matrix enzymes.
+
+## Regional stiffness of the newborn mouse aorta
+
+Staiculescu et al. compared the ascending and descending thoracic aorta of newborn
+Lox-null and wild-type mice by pressure myography. The tangent modulus measures how
+much additional circumferential stress is needed for a small further stretch of the
+wall at a given pressure. The knockout increased this measure of stiffness in the
+ascending aorta, while the descending aorta showed no significant difference
+(Figure 6D) [PMID:28550176 "only Lox-/- AAs have increased pressurized diameters and tangent moduli."].
+Both segments showed disrupted elastic laminae. Lamellar damage alone therefore
+does not predict how the wall will respond to load. This mouse experiment leaves
+open which cross-links account for regional stiffness in human aorta.
