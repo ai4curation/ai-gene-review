@@ -61,8 +61,7 @@ kinase) activity:
   positive regulation of Rac protein signal transduction.
 - 68d5ebd600001504 KISS1/KISS1R and osteoclasts: GO:0004672 -> osteoclast
   differentiation, cytoplasm.
-These are consistent with the core kinase function; the corresponding process
-rows were kept as non-core context-specific roles.
+These models support the core kinase function in distinct signaling contexts. The laminin model preserves the SRC–syntrophin–Grb2–SOS1–Rac1 route on the human SRC activity 6870555700001605. The December 3 option-C decision for go-ontology#20864 drops the separate family-level Rac BP rows. The JNK experiment does not distinguish c-Src from other Src-family kinases at the downstream step.
 
 ## Premetazoan evidence: ancestral versus animal-specific
 
@@ -146,3 +145,5 @@ Summary:
   as a suggested question. `GO:0046579` positive regulation of Ras protein
   signal transduction would be the only within-branch Rin refinement, but it is
   also in the Ras-family target branch slated for removal.
+
+The [UniProt ARBA00088034 rule](https://rest.uniprot.org/arba/ARBA00088034) has the GO consequence `"database":"GO","id":"GO:0051057"`. It names neither Rin nor a neurite outcome. In the PACAP38 experiment the Src-specific constructs tested the Rin response, while the neurite assay used PP2 [PMID:18541665 "expression of activated Src was sufficient to induce Rin activation"].
