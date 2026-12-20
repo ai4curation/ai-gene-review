@@ -17,3 +17,5 @@ The LIFEdb ER assignment derives from a fluorescent fusion screen. The original 
     "Subcellular main location": ["Vesicles"]
 
 The human studies and primary ortholog papers were reviewed manually. The Perplexity provider was unavailable.
+
+In Kawasaki et al., Figure 4C measures metal-dependent activity of purified hamster PGS1. Figure 7 compares crude and purified mitochondria with cytosol and microsomes. The authors infer possible exposure of the mature protein to the intermembrane space from its bipartite targeting sequence and two processed forms. Neither experiment measures the side of the human catalytic site. [Kawasaki et al., full text, pp. 12–14](https://europepmc.org/api/getPdf?pmcid=PMC1221622)
