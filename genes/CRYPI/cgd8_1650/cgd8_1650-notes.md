@@ -1,0 +1,17 @@
+# Iowa II PNO1 (cgd8_1650)
+
+The Iowa II locus encodes Q5CW47, RefSeq XP_627072.1. UniProt places it in the PNO1 family and lists separate signatures for the first and second PNO1 KH domains (IPR055212 and IPR055211). InterPro maps the first PNO1 KH domain to residues 35–113 (IPR055212) and the second to 115–210 (IPR055211) in Q5CW47. The PANTHER subfamily is PTHR12826:SF13, RNA-binding protein PNO1. The broader family also contains bacterial RNase Y. The eukaryotic subfamily supports an RNA-binding assembly factor assignment. NOB1, the endonuclease, is a distinct Iowa II protein encoded by cgd7_1530. [Iowa II locus](https://www.ncbi.nlm.nih.gov/gene/3374600) · [UniProt Q5CW47](https://www.uniprot.org/uniprotkb/Q5CW47/entry) · [InterPro domain matches](https://www.ebi.ac.uk/interpro/protein/UniProt/Q5CW47/)
+
+## Substrate and assembly stage
+
+Vanrobays et al. measured direct binding of budding yeast Dim2 to the ITS1 spacer at the 18S boundary and linked it to cotranscriptional assembly. In human experiments Sloan et al. detected PNO1 binding to an RNA spanning the 18S–ITS1 junction. These results identify precursor rRNA as the ligand. GO:0042134 describes binding to the unprocessed transcript during early assembly. Later pre-40S particles contain a processed precursor. The generic KH signatures behind the Iowa II QuickGO binding rows do not identify which RNA is bound. [Yeast pre-rRNA binding](https://pubmed.ncbi.nlm.nih.gov/18755838/) · [Human RNA-binding study](https://pubmed.ncbi.nlm.nih.gov/30638116/)
+
+Sturm et al. traced yeast Dim2 from the early 90S preribosome to the platform of the pre-40S particle. Vanrobays et al. followed yeast Dim2 between the nucleus and cytoplasm. Widmann et al. identified human hDim2/PNO1 on cytoplasmic pre-40S particles. These are successive assembly intermediates. PNO1 binds RNA during small-subunit maturation. Its partner NOB1 supplies the cleavage activity. The evidence supports a nucleolar role early in assembly and a cytoplasmic pool after export. The subcompartment of that cytoplasmic pool in Iowa II is unresolved. [Yeast 90S and pre-40S particles](https://pubmed.ncbi.nlm.nih.gov/29263326/) · [Yeast Dim2 localization](https://pubmed.ncbi.nlm.nih.gov/15037774/) · [Human pre-40S particles](https://pubmed.ncbi.nlm.nih.gov/22072790/)
+
+## PAINT placement
+
+PTN000981856 is the Alveolata–Stramenopiles speciation node within the eukaryotic PNO1 subfamily. Its five reference leaves include P. falciparum Q8IKE4, two Paramecium proteins, a diatom and an oomycete. The nucleus gain is at the ancestral eukaryotic PNO1 node PTN000302633. The PAINT seeds are fission yeast SPAC2C4.11c, budding yeast S000005671, trypanosome Q38DL0 and human Q9NRX1. The family PAINT table contains no intervening loss. The v20 tree contains no Cryptosporidium leaf. The Iowa II row comes from TreeGrafter. A candidate PAINT coverage request is to check inheritance of the nuclear-location gain when Q5CW47 can be placed in the curated tree. [Family PAINT table](../../../interpro/panther/PTHR12826/PTHR12826-paint.tsv) · [PANTHER v20 tree](https://www.pantherdb.org/services/oai/pantherdb/treeinfo?family=PTHR12826)
+
+Europe PMC searches on 2026-12-20 for Q5CW47, cgd8_1650 or XP_627072.1, and for Cryptosporidium with PNO1 or “partner of Nob1” in titles or abstracts, returned no records. The binding and particle assignments in Iowa II are inferred from homologs.
+
+Falcon and Perplexity were unavailable. The literature search, primary-paper checks and PAINT assessment above were completed manually.
