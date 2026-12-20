@@ -156,6 +156,11 @@ The five terms that commit to **which ion passes** — `GO:0004971`, `GO:0004972
 ids and expanded to their descendants. A QuickGO query for `GO:0004970` and its
 descendants across all of Cnidaria likewise returns zero.
 
+That taxon-level query transitively covers three of the five ion-committed terms —
+`GO:0004971`, `GO:0004972` and `GO:0015277` are descendants of `GO:0004970`, as is
+`GO:0022849` glutamate-gated calcium ion channel activity — while `GO:0099094` and
+`GO:0005261` are not in that subtree and are covered at accession level only.
+
 Three further terms commit to the **gating ligand** rather than the ion, and are listed
 separately for that reason: `GO:0004970` and `GO:0005234` (whose real label is
 *extracellularly glutamate-gated ion channel activity*, sitting under `GO:0015276` and not
@@ -174,6 +179,17 @@ every figure in this section and **fails** if any control comes back zero.
 
 Ten cnidarian members carry IBA rows, 40 in all: 22 from `PTN000437926` (Eukaryota) and 18
 from `PTN001826301` (Eumetazoa).
+
+**The term tail, and a lead it holds.** Emitting all 27 terms rather than a top-N view
+surfaces rows that bear on nothing claimed here: `GO:0004930` G protein-coupled receptor
+activity and `GO:0007186` on 4 members each, `GO:0046556` alpha-L-arabinofuranosidase
+activity and `GO:0046373` on 4 each, plus `GO:0003676`, `GO:0008168`, `GO:0005789` and
+`GO:0034702`. **All are IEA; none is IBA.** They are therefore InterPro2GO-class
+electronic mappings rather than PAINT propagation, which is what the heading above is
+about, so they falsify nothing stated here. A *metabotropic* molecular function on members
+of an *ionotropic* family is nonetheless prima facie wrong-branch, and an
+arabinofuranosidase activity on a receptor family is odder still: both are recorded as a
+lead for a separate pass rather than left for a reader to find in the scan file.
 
 > **Correction, 2026-12-19.** This section first reported 1,554 annotations over 255
 > entries, 6 IBA rows, and zero for all eight committed terms including `GO:0008066`. That
@@ -211,7 +227,18 @@ and two in `PTHR18966:SF598` (SUBFAMILY NOT NAMED) — so they never receive `GO
 nor `GO:0008066`, `GO:1904315`, `GO:0035249` or `GO:0050804`, which is exactly what their
 GOA rows show: IBA from `PTN000437926` only. That reconciliation detail strengthens the
 negative rather than weakening it. The remaining 326 of the 338 entries are not PANTHER
-tree leaves at all and receive IEA only. And the term does
+tree leaves at all and receive IEA only.
+
+**What this rests on.** The 12-leaf breakdown is read from the PANTHER release tree, which
+is git-ignored here (~1.3 GB). It is re-derivable with
+`PTHR18966-bioinformatics/tree_leaf_scan.py` after `just fetch-panther-release`, and that
+script aborts unless the leaf counts it parses match the committed
+`PTHR18966-tree-nodes.yaml` (576 under the Eumetazoan node, 4 under the cnidarian branch)
+— the guard exists because the first version of this query returned "not under this node"
+for all ten accessions, columns inverted, and only the leaf count gave it away. Six of the
+eight out-of-clade leaves are independently corroborated by committed data; the `SF598`
+pair rests on the tree read alone, since neither accession carries any annotation to
+corroborate it with. And the term does
 materialise: QuickGO returns `GO:0098839` IBA on exactly `A7RPU4` and `A7T1G4` and on no
 other cnidarian member of the family.
 

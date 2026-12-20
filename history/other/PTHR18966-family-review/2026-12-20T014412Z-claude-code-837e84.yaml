@@ -1,0 +1,39 @@
+history_version: 1
+target:
+  kind: other
+  slug: PTHR18966-family-review
+  path: interpro/panther/PTHR18966/PTHR18966-review.yaml
+session:
+  id: 2026-12-20T014412Z-claude-code-837e84
+  timestamp: '2026-12-20T01:44:12Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+    reasoning_effort: high
+links:
+  issues: []
+  prs:
+  - https://github.com/ai4curation/ai-gene-review/pull/8929
+  urls: []
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - node_assessments
+  - notes
+  summary: Make the tree claim re-derivable, record the IEA term tail, name the taxon
+    query's subtree
+  details: |
+    Fourth pass on PR #8929, taking the four non-blocking suggestions from the approving re-review at the user's request.
+
+    1. The tree claim is now re-derivable. The 12-leaf breakdown (4 under PTN008567312, 6 in PTHR18966:SF377, 2 in PTHR18966:SF598, 326 of 338 entries not tree leaves at all) rested on an ad-hoc query against the git-ignored .cache/panther_release/PANTHER19.0.sqlite - the same shape of evidence this PR had just finished removing from the GO half. Added PTHR18966-bioinformatics/tree_leaf_scan.py, which reads the family tree and leaf map from that release bundle (regenerable with just fetch-panther-release), takes each node's subtree by matching its ID=AN... NHX annotation and walking back to the balanced parenthesis rather than trusting node depth or id ordering, and writes tree_leaf_scan.yaml. It carries two guards, both of which exist because the first version of this query returned 'not under this node' for all ten accessions - the select columns were inverted and the only symptom was a leaf count of 0: it aborts unless the leaves it parses under PTN001826301 match the 576 declared in the committed PTHR18966-tree-nodes.yaml, and unless the leaves under PTN008567312 match the 4 declared for that branch. Both pass. The review, notes and RESULTS.md now say which half of the claim rests on the uncommitted tree: six of the eight out-of-clade leaves are independently corroborated by committed data (IBA from PTN000437926 only, with no cnidarian IRD in paint.tsv that could otherwise produce that pattern), while the SF598 pair rests on the tree read alone because neither accession carries any annotation.
+
+    2. The term tail is recorded rather than left in the scan file. Emitting all 27 terms surfaced GO:0004930 G protein-coupled receptor activity and GO:0007186 on 4 members each, GO:0046556 alpha-L-arabinofuranosidase activity and GO:0046373 on 4 each, plus GO:0003676, GO:0008168, GO:0005789 and GO:0034702. All are IEA and none is IBA, so they are InterPro2GO-class electronic mappings rather than PAINT propagation and falsify nothing this review states - but a metabotropic MF on members of an ionotropic family is prima facie wrong-branch, and the notes section is headed 'no wrong-branch propagation exists', so a reader should not find them first. Recorded in the review notes and the family notes as a lead for a separate pass.
+
+    3. The taxon-level query's reach is now named. GO:0004970 + descendants transitively covers three of the five ion-committed terms - GO:0004971, GO:0004972 and GO:0015277, plus GO:0022849 glutamate-gated calcium ion channel activity - while GO:0099094 and GO:0005261 are not in that subtree and are covered at accession level only. Verified against the live ontology service; GO:0022849's label checked against cache/go/terms.csv and the service rather than written from memory.
+
+    4. Two over-long lines from earlier edit seams rewrapped, including the tree-nodes supporting_text, which re-validates verbatim because a folded scalar rejoins on spaces.
+
+    Validation after the changes: schema, GO terms, reference validator, quote_check (20/20 verbatim), family_residue_validator (35 pass, 0 fail, 1 unresolved - the live PANTHER API serves release 20 against this repo's pinned 19.0), and just export-paint-change-requests all pass. The new scan was also exercised in its failure mode: pointed at an empty tree-nodes file it exits 1 with a message instead of a traceback.

@@ -47,10 +47,11 @@ Reproduce with:
 ./fetch_inputs.sh work
 python3 filter_scan.py work        # needs hmmer (hmmalign) and PyYAML
 python3 go_annotation_scan.py work # the GO half; needs PyYAML and network
+python3 tree_leaf_scan.py work     # tree membership; needs `just fetch-panther-release`
 ```
 
-Full per-entry output is in `selectivity_filter_scan.yaml` and
-`go_annotation_scan.yaml`.
+Full per-entry output is in `selectivity_filter_scan.yaml`, `go_annotation_scan.yaml` and
+`tree_leaf_scan.yaml`.
 
 ## Results
 
@@ -142,6 +143,11 @@ descendants across all of Cnidaria (taxon 6073, descendants) likewise returns 0 
 scan lists all 27 distinct terms that do occur, so the negative covers the whole corpus
 rather than a top-N view.
 
+That taxon-level query transitively covers three of the five ion-committed terms —
+`GO:0004971`, `GO:0004972` and `GO:0015277` are descendants of `GO:0004970`, as is
+`GO:0022849` — while `GO:0099094` and `GO:0005261` are not in that subtree and are covered
+at accession level only.
+
 Three further terms commit to the **gating ligand** rather than the ion, and the scan
 groups them separately: `GO:0004970` and `GO:0005234` are zero too. (`GO:0005234`'s label
 is *extracellularly glutamate-gated ion channel activity*; it sits under `GO:0015276`, not
@@ -196,7 +202,9 @@ Ten of the 338 carry IBA rows, 40 in total — 22 from `PTN000437926` (Eukaryota
    `PTN008567312`, the branch holding every cnidarian leaf below that node, in place of
    the two leaf rows. `PTN008567312` is not the family's whole cnidarian presence in the
    tree: of the 12 *Nematostella* leaves PANTHER 19.0 places in this family, eight sit
-   outside `PTN001826301` altogether and never receive the term.
+   outside `PTN001826301` altogether and never receive the term. That breakdown comes from
+   `tree_leaf_scan.py`, which reads the git-ignored PANTHER release tree and aborts unless
+   its leaf counts match the committed `PTHR18966-tree-nodes.yaml`.
 
 ## Limitations
 
