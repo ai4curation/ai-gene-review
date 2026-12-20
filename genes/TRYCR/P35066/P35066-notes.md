@@ -14,3 +14,14 @@ The H2A root also carries GO:0031507. The evidence reviewed for this T. cruzi se
 
 I searched the primary sequence identifiers and the literature on T. cruzi histones and kinetoplastid nucleosome structures. Direct sequence evidence, comparative structural evidence and ancestral assertions are distinguished above.
 Falcon and Perplexity were unavailable. The source checks above were performed manually.
+
+## Ancestral assertion evidence
+
+Selected fields from the 2026-08-28 IBD.gaf snapshot linked above. Each line preserves the node, term, evidence code and donor identifiers from one root assertion.
+
+```tsv
+PTN000604564	GO:0031507	IBD	SGD:S000005372|UniProtKB:O75367|UniProtKB:Q9P0M6
+PTN000604564	GO:0030527	IBD	UniProtKB:P04908|UniProtKB:P06897|dictyBase:DDB_G0279667|UniProtKB:O75367
+PTN000604564	GO:0000786	IBD	RGD:621462|UniProtKB:Q7L7L0|UniProtKB:P0C0S5|MGI:MGI:1915481|UniProtKB:P06897|FB:FBgn0001197|UniProtKB:P0C5Z0|UniProtKB:P0C5Y9|SGD:S000002633|UniProtKB:P04908|UniProtKB:Q71UI9|UniProtKB:P0C0S8|UniProtKB:O97320
+PTN000604564	GO:0005634	IBD	UniProtKB:Q582M3|UniProtKB:O75367|UniProtKB:P0C0S8|UniProtKB:Q6FI13|UniProtKB:Q8IUE6|UniProtKB:P20671|UniProtKB:Q9P0M6|MGI:MGI:1349392|UniProtKB:P0C5Y9|UniProtKB:P0C5Z0|FB:FBgn0001197|PomBase:SPCC622.08c|MGI:MGI:2448285|AGI_LocusCode:AT4G27230|UniProtKB:P0C0S5|UniProtKB:Q99878|UniProtKB:Q7L7L0|UniProtKB:C6KT18|MGI:MGI:1888388|MGI:MGI:102688|UniProtKB:Q96KK5|UniProtKB:P04908|UniProtKB:Q71UI9|WB:WBGene00019947|PomBase:SPAC19G12.06c|UniProtKB:Q57YA3|UniProtKB:Q96QV6|UniProtKB:P16104|MGI:MGI:3649874|FB:FBgn0001196|UniProtKB:P08844|UniProtKB:Q93077|MGI:MGI:1915481|UniProtKB:Q16777|AGI_LocusCode:AT1G54690|AGI_LocusCode:AT1G08880
+```
