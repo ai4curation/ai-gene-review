@@ -1,0 +1,15 @@
+# RNA cytidine acetyltransferase NAT10 (cgd8_2000)
+
+## Evidence for the Iowa II assignment
+
+Q5CW15 matches the eukaryotic NAT10 subfamily PTHR10925:SF5 and InterPro IPR033688. IPR033688 describes acetylation of cytidine in both 18S rRNA and tRNAs. The Q5CW15 record assigns the two ATP-dependent reactions by HAMAP MF_03211. The linked UniRule UR000239468 distinguishes Rhea 51424 (18S rRNA substrate) from Rhea 53876 (tRNA substrate). A Europe PMC search on 20 December 2026 for `"cgd8_2000" OR "Q5CW15" OR (TITLE_ABS:Cryptosporidium AND (TITLE_ABS:NAT10 OR TITLE_ABS:Kre33))` returned zero records. RNA targets, subcellular location and particle association in Iowa II are inferred. The evidence does not establish Iowa II nucleotide numbering or a named guide or adaptor in this species. [InterPro IPR033688](https://www.ebi.ac.uk/interpro/entry/InterPro/IPR033688/) · [UniRule UR000239468](https://www.uniprot.org/unirule/UR000239468)
+
+## Two substrate classes
+
+Sharma and colleagues identified yeast Kre33 and human NAT10 as the enzymes that install N4-acetylcytidine in both 18S rRNA and tRNAs. The Tan1/THUMPD1 adaptor supports the tRNA reaction. Yeast Kre33 co-sediments with early preribosomal particles. Human NAT10 was observed in the interphase nucleolus in an independent localization study. The loss of precursor processing after protein depletion and the effects of disrupting acetyl transfer are distinct observations. In particular, a requirement for the protein in assembly does not establish that acetylation is necessary for every processing step. [PMID:25653167](https://pubmed.ncbi.nlm.nih.gov/25653167/) · [PMID:19303003](https://pubmed.ncbi.nlm.nih.gov/19303003/)
+
+Ito and colleagues identified ATP-dependent N4-acetylcytidine formation in mammalian 18S rRNA and observed accumulation of a 30S precursor after human NAT10 depletion. ATP serves the acetyltransferase reaction. Specific yeast Kre33 crosslinks to serine and leucine tRNAs support physical substrate binding as well as the enzyme assignment. [PMID:25411247](https://pubmed.ncbi.nlm.nih.gov/25411247/) · [PMID:28542199](https://pubmed.ncbi.nlm.nih.gov/28542199/)
+
+## TreeGrafter and PAINT
+
+PTN001332892 is the Alveolata speciation node within the eukaryotic NAT10 subfamily. It contains one Plasmodium falciparum and one Paramecium tetraurelia reference leaf. The family tree returned by PANTHER contains no Cryptosporidium leaf. In the August 2026 PAINT 19 IBD file, PTN000100786 has gains for the rRNA and tRNA acetyltransferase activities. The 18S activity has seed proteins from budding yeast, fission yeast, human and an archaeon. A separate gain for the small-subunit processome sits on the eukaryotic node PTN000100787 with budding yeast and human seeds. These annotations support a PAINT placement request focused on the eukaryotic subfamily. The TreeGrafter rows identify PTN001332892 as the matched node. They do not establish an independent alveolate experimental observation. [PANTHER topology](https://www.pantherdb.org/services/oai/pantherdb/treeinfo?family=PTHR10925) · [PAINT IBD snapshot](https://data.pantherdb.org/ftp/downloads/paint/19.0/2026-08-28/IBD.gaf)
