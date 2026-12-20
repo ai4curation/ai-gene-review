@@ -7,3 +7,5 @@ INTS14 depletion in human cells increased misprocessed endogenous U1 snRNA 3.7-f
 The four Reactome cellular-component annotations assign the nucleoplasmic location through the Integrator-containing reaction participant. Reactome identifies the VWA9 component as Q96SY0. The capping and cap-binding event names describe other participants' activities. [Integrator component record](https://reactome.org/content/detail/R-HSA-6807412) · [Human Protein Atlas](https://www.proteinatlas.org/ENSG00000138614-INTS14/subcellular)
 
 The Perplexity provider was unavailable. I checked the primary studies, the curated UniProt record, Reactome participants, HPA and the release 19.0 PAINT tree directly. The original fly PMID cache request returned HTTP 429; its abstract was retrieved from Europe PMC.
+
+The single-antibody HPA nuclear-body signal remains a lead. The nucleoplasm assignment has independent support from the Reactome VWA9 participant record. The processing assay establishes a nuclear role without resolving the reaction to nuclear bodies.
