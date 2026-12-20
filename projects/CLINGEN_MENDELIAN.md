@@ -2993,9 +2993,9 @@ records that review’s scoped use of supported, non-core interaction annotation
 and its evidence limits. It is a gene-specific exception to the general
 generic-binding guidance.
 
-**775 of 2,876 genes are complete; 2,101 remain.**
-This checkpoint records the accepted human ADAMTS13 actual merge and merge-group checks.
-[Review progress](CLINGEN_MENDELIAN/review-progress.md#completion-checkpoint-775-2026-12-09-212104-utc) records the evidence and retained uncertainties.
+**778 of 2,876 genes are complete; 2,098 remain.**
+This checkpoint records the accepted human ADAMTS18, ADAMTS19 and ADAMTS9 actual merges and merge-group checks.
+[Review progress](CLINGEN_MENDELIAN/review-progress.md#completion-checkpoint-778-2026-12-10-005250-utc) records the evidence and retained uncertainties.
 
 Completion records accepted merged work; it does not resolve every biological
 uncertainty or change the reviews' computed statuses. Catalogue identities,
@@ -3124,7 +3124,7 @@ MONDO ID, inheritance mode, and association-specific evidence classification.
 - [x] **ADAM22** — HGNC:201; [developmental and epileptic encephalopathy](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_56fddd27-a06e-4a89-87f9-653731f7edb0-2026-04-07T160000.000Z) (MONDO:0100620; AR; Definitive).
 - [x] **ADAM9** — HGNC:216; [ADAM9-related retinopathy](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_c648ec73-186d-4680-93ea-29f5fdf91812-2022-09-01T160000.000Z) (MONDO:0800398; AR; Definitive).
 - [x] **ADAMTS13** — HGNC:1366; [congenital thrombotic thrombocytopenic purpura](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_6442c328-21be-482d-9ea9-ce694c1a5dd9-2020-03-25T160000.000Z) (MONDO:0010122; AR; Definitive).
-- [ ] **ADAMTS18** — HGNC:17110; [microcornea-myopic chorioretinal atrophy](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_95caeabe-f92c-4884-87b4-ed97f15769f3-2022-03-02T212447.170Z) (MONDO:0014195; AR; Definitive).
+- [x] **ADAMTS18** — HGNC:17110; [microcornea-myopic chorioretinal atrophy](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_95caeabe-f92c-4884-87b4-ed97f15769f3-2022-03-02T212447.170Z) (MONDO:0014195; AR; Definitive).
 - [ ] **ADAR** — HGNC:225; [ADAR-related type 1 interferonopathy](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_c6e83262-29db-4535-a41b-8cb8549009bf-2024-10-21T160000.000Z) (MONDO:0700261; AD; Definitive); [ADAR-related type 1 interferonopathy](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_9cf90ec8-f2fd-4b93-89ca-d20e628a6109-2024-10-31T160000.000Z) (MONDO:0700261; AR; Definitive); [Leigh syndrome](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_03f538b5-43af-4699-9ddb-264077de21c9-2020-08-27T164642.352Z) (MONDO:0009723; AR; Limited).
 - [ ] **ADCY5** — HGNC:236; [dyskinesia with orofacial involvement](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_ec58d44e-b258-4ca1-b678-102a9a90678b-2024-09-05T160000.000Z) (MONDO:0031115; SD; Definitive).
 - [ ] **ADGRG1** — HGNC:4512; [bilateral frontoparietal polymicrogyria](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_00a967bf-7f3a-4305-8210-7787f257a836-2023-10-24T170000.000Z) (MONDO:0011738; AR; Definitive).
@@ -5549,8 +5549,8 @@ MONDO ID, inheritance mode, and association-specific evidence classification.
 
 - [ ] **ABCC1** — HGNC:51; [autosomal dominant nonsyndromic hearing loss](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_cdf6b5bc-f8f6-46f5-abc1-c336cd9121be-2025-10-08T160000.000Z) (MONDO:0019587; AD; Limited).
 - [ ] **ABCD3** — HGNC:67; [congenital bile acid synthesis defect 5](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_f8d82e6f-8ee8-4944-898b-165916c13cac-2025-07-08T160000.000Z) (MONDO:0014564; AR; Limited).
-- [ ] **ADAMTS19** — HGNC:17111; [congenital heart disease](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_b850ff44-cec0-4afd-a3d8-0779b336f972-2024-07-08T160000.000Z) (MONDO:0005453; AR; Limited).
-- [ ] **ADAMTS9** — HGNC:13202; [ciliopathy](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_a31b47e0-c9a5-4bdd-99d7-2d7f0d2a3bc8-2022-05-11T160000.000Z) (MONDO:0005308; AR; Limited).
+- [x] **ADAMTS19** — HGNC:17111; [congenital heart disease](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_b850ff44-cec0-4afd-a3d8-0779b336f972-2024-07-08T160000.000Z) (MONDO:0005453; AR; Limited).
+- [x] **ADAMTS9** — HGNC:13202; [ciliopathy](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_a31b47e0-c9a5-4bdd-99d7-2d7f0d2a3bc8-2022-05-11T160000.000Z) (MONDO:0005308; AR; Limited).
 - [ ] **ADCY1** — HGNC:232; [nonsyndromic genetic hearing loss](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_8dc7be09-eeed-4bd3-8a00-ab4e89af3bae-2024-10-31T160000.000Z) (MONDO:0019497; AR; Limited).
 - [ ] **AFG2B** — HGNC:28762; [hearing loss, autosomal recessive 119](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_e11de007-664f-4359-830e-fcb94ca09474-2024-02-21T170000.000Z) (MONDO:0030480; AR; Limited).
 - [ ] **AK7** — HGNC:20091; [spermatogenic failure](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_54a1d538-0afb-47b9-a7b2-e1f8b0afbcc8-2023-03-09T170000.000Z) (MONDO:0004983; AR; Limited).

@@ -54,3 +54,20 @@ The Human Protein Atlas PXN subcellular profile
 (https://www.proteinatlas.org/ENSG00000089159-PXN/subcellular) reports that
 paxillin is "Mainly localized to the focal adhesion sites. In addition
 localized to the cytosol and centrosome."
+
+## Paxillin in migration toward stiffer matrix
+
+In lung fibroblasts on stiffness gradients, Al-Hilal et al. detected FAK near
+Tyr31-phosphorylated paxillin at the leading edge by proximity ligation. They
+tested function separately. Expressing either a phosphomimetic (Y31/118E) or
+a nonphosphorylatable mutant (Y31/118F) impaired durotaxis, as did E151Q,
+which impairs vinculin binding. Mutant-expressing fibroblasts retained directional responses
+to soluble lysophosphatidic acid and to a fibronectin gradient in the control
+assays. E151Q tests the vinculin interaction. The separate FAK L994E assay
+maps the FAK–paxillin contact. [Al-Hilal et al., Figures 3–4](https://pubmed.ncbi.nlm.nih.gov/40925952/)
+
+Plotnikov et al. supplied a mechanical readout in mouse embryonic fibroblasts.
+Both Tyr31/Tyr118 substitutions reduced force transmission on an 8.6 kPa
+fibronectin-coated gel. Fluctuating traction remained possible on softer
+matrix. Together the assays place the paxillin adaptor at the adhesion that
+regulates traction and biases cell movement along the gradient. [Plotnikov et al., Figures 4 and 6](https://pubmed.ncbi.nlm.nih.gov/23260139/) · [Integrin–FAK–SRC module](../../../modules/integrin_fak_src_signaling.yaml)
