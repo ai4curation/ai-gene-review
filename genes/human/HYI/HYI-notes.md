@@ -1,0 +1,9 @@
+# Human HYI
+
+The hydroxypyruvate isomerase assay was performed on purified E. coli Hyi. Human HYI falls in SF6, whereas the assayed protein is an SF13 seed. Their 256-column alignment establishes homology, but SF6 also includes enzymes that use oxo-tetronate. Human UniProt cites the same E. coli accession for its inferred reaction. Neither source independently identifies the human substrate or a step in human glyoxylate metabolism. [Bacterial enzyme assay](https://pubmed.ncbi.nlm.nih.gov/10561547/) · [Human UniProt record](https://www.uniprot.org/uniprotkb/Q5T013/entry)
+
+The proteomics study of human amniotic epithelial cells identified the HYI homolog among spots increased in conditioned medium. It measured protein abundance. It did not assay a substrate or demonstrate a constitutive secretory function. Human Protein Atlas reports cytosol and plasma membrane as its Approved main locations. [Proteomics experiment](https://pubmed.ncbi.nlm.nih.gov/19722193/) · [Human Protein Atlas](https://www.proteinatlas.org/ENSG00000178922-HYI/subcellular)
+
+The four protein-binding rows cover three partners. HYI-intact.tsv retains the experiment identifiers, assay types, referenced publications and paired human accessions from IntAct for those rows. TEX11 appears in two independent interaction maps. The DDAH2 records are coimmunoprecipitations, which establish association and can include indirect partners. [IntAct records for HYI](https://www.ebi.ac.uk/intact/interactors/id:Q5T013) · [Rual et al.](https://pubmed.ncbi.nlm.nih.gov/16189514/) · [Rolland et al.](https://pubmed.ncbi.nlm.nih.gov/25416956/) · [Huttlin et al.](https://pubmed.ncbi.nlm.nih.gov/33961781/)
+
+The deep-research provider was unavailable. Manual searches for human HYI, E-CE1, hydroxypyruvate isomerization, glyoxylate metabolism and substrate assays identified interaction and expression studies; the biochemical assay retrieved was bacterial.
