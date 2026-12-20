@@ -7,3 +7,11 @@
 - loechrig isoform: [PMID:12456644 "loe affects a specific isoform of the gamma-subunit of AMP-activated protein kinase (AMPK)"].
 - Cell cycle IGI (PMID:16326395): abstract describes AMPK-p53 driven arrest ("causes elimination of Cyclin E, resulting in cell cycle arrest") -> positive regulation of cell cycle left UNDECIDED.
 - Deep research: first falcon run killed (exit 137, memory pressure); a retry produced SNF4Agamma-deep-research-falcon.md, which agrees [file:DROME/SNF4Agamma/SNF4Agamma-deep-research-falcon.md "SNF4Aγ contributes the adenine-nucleotide-sensing component of an αβγ AMPK heterotrimer"].
+
+
+## Batch I IBA distance & cytoplasm curation (2026-12)
+
+- Generated `SNF4Agamma-phylo.yaml` (`PTHR13780`, 9 IBA rows across `PTN008551371` and `PTN000350001`).
+- **`GO:0045722` (`positive regulation of gluconeogenesis`, `R1` Tier 5)**: changed `KEEP_AS_NON_CORE` -> `MARK_AS_OVER_ANNOTATED` (`PROPAGATION_BAD`: `FUNCTIONAL_DIVERGENCE`, `LINEAGE_OR_TAXON_MISMATCH`, `REGULATORY_SIGN_INVERSION`). Seeded solely by *S. cerevisiae* `SNF4` (`SGD:S000003083`, 9 steps below `PTN008551371`, `36%` CBS-core identity); although a 1:1 ortholog across Opisthokonts, yeast Snf1/Snf4 derepresses gluconeogenic genes during the diauxic shift whereas metazoan AMPK is an ATP-conserving catabolic sensor (`PMID:20862213`) that inhibits ATP-consuming anabolic pathways including gluconeogenesis, and no *Drosophila* evidence links `SNF4Agamma` to positive regulation of gluconeogenesis.
+- **`GO:0005737` (`cytoplasm`, `IBA` `is_active_in`)**: changed `ACCEPT` -> `TOO_GENERAL` (`TERM_SCOPING_PROBLEM` / `GRANULARITY_MISMATCH`) per `projects/CYTOPLASM.md`, entailed by `GO:0005829` (`cytosol`) in `core_functions.locations` (`PMID:18285699`).
+- Reviewed `SNF4Agamma-deep-research-flybase.md` (`VERIFIED`, concise summary of `PMID:18285699` and `PMID:20862213`) and added `propagation_review` + tree-evidence quotes across all 9 IBAs.
