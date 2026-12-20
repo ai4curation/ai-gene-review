@@ -135,3 +135,7 @@ acceptor-unspecified subclass and this enzyme's physiological acceptor is
 unknown; the new term sits beside those groupings, directly under the class
 term. Definition written in the RHEA left-to-right direction, the direction
 assayed; the entry has no PhysiologicalDirection line.
+
+## Revision 2026-12-20 (CI family cross-check)
+
+The family/gene cross-check flagged the accepted GO:0005886 plasma membrane row as a SCOPE_VIOLATION: the PTHR13847 family review had scoped plasma membrane to SF280 only, a scope derived mechanically from the PAINT IBD at the Pseudomonadota node. dpdh is in SF286 and its membrane location is experimental (ECO:0000269, PubMed:11823469), so the row stays ACCEPT and the family term assessment was changed to UNRESOLVED with this evidence cited (history/other/PTHR13847).
