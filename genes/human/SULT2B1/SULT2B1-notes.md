@@ -1,0 +1,5 @@
+# SULT2B1 in sterol metabolism
+
+Alternative first exons distinguish SULT2B1b (O00204-1), which preferentially sulfates cholesterol, from SULT2B1a (O00204-2), which preferentially sulfates pregnenolone [PMID:12145317]. The structural study resolved PAP and pregnenolone and explains acceptor recognition [PMID:12923182]. A mononucleotide cofactor does not demonstrate nucleic-acid polymer binding. In organotypic human skin, loss of SULT2B1 led to loss of cholesterol sulfate and accumulation of cholesterol, with increased keratinocyte proliferation [PMID:28575648]. Human epidermal keratinocytes express SULT2B1b during terminal differentiation [PMID:15140224]. Nuclear localization of the b isoform has separate evidence linked to its C-terminal segment and Ser348 [PMID:16855051, PMID:21855633].
+
+The interaction screens identify individual partners without showing an additional binding-specific function. The reference for the exosome row is a human proteomic survey [PMID:23533145]. Literature and protein records were reviewed manually because the Perplexity provider was unavailable.
