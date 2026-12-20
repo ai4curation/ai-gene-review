@@ -52,8 +52,10 @@ pseudouridine in RNA), not a factual error. The description omits the [BIG+] pri
 
 ## Metabolic model (iMM904) assignment
 
-**Model reaction.** In the BiGG iMM904 JSON (`~/.cache/gem-reaction-alignment/iMM904.json`,
-used by the reaction alignment), YNL292W is assigned only to `YUMPS` "YUMP synthetase":
+**Model reaction.** In the BiGG iMM904 model (reaction `YUMPS`; JSON from
+http://bigg.ucsd.edu/static/models/iMM904.json, sha256
+1f7c573c2cf3da104fe48c49d6ae8e5a4a3472e7dc03c173c660e8bd9bb2557f, the copy used by the
+reaction alignment), YNL292W is assigned only to `YUMPS` "YUMP synthetase":
 `r5p_c + ura_c <=> psd5p_c + h2o_c` (reversible, cytosol), GPR
 `YFL001W or YPL212C or YGL063W or YNL292W` (DEG1/PUS3, PUS1, PUS2, PUS4). In the same
 JSON, `psd5p_c` takes part in no other reaction, so it is a dead-end metabolite and
@@ -143,3 +145,26 @@ that no other yeast protein can catalyse the reaction.
   annotation decision.
 - Nothing in the report addresses free pseudouridine or pseudouridine 5'-phosphate
   metabolism, so it does not bear on the iMM904 verdict above.
+
+## 2026-12-19 update after PR review
+
+- Mitochondrial tRNA pseudouridine synthesis (GO:0070902): added as a NEW IMP row and
+  as a second core process. The earlier note that the nanopore papers would not change an
+  annotation decision was wrong. The peer-reviewed study is now cached with full text
+  [PMID:42500817 "Out of the 24 yeast mt-tRNAs, we found that 23 were modified at position
+  55 by Pus4 (Supplementary Table S9). The exception was mt-tRNAAsp(GUC), which has a
+  guanosine at position 55 and therefore cannot be pseudouridylated."]. GO:0031119 stays
+  for the cytoplasmic half, since GO has no cytoplasmic-tRNA child.
+- GO_REF:0000120 GO:0009982 row (WITH/FROM includes RHEA:56644, mRNA): the MODIFY now
+  lists both GO:0160148 and an NTR for mRNA pseudouridine synthase activity. Walking the
+  GO:0009982 branch in OLS returned 19 descendants (tRNA, rRNA and snRNA terms only), so
+  there is no mRNA MF term; the proposal is in `proposed_new_terms`.
+- GO:1990481 IBA row: the node is the family root PTN000349172 at LUCA, not an
+  opisthokont node; the seeds' common ancestor PTN000349174 (Opisthokonts) is 3 steps
+  below it. Recorded a propagation_review: the transfer to Pus4 is sound (Pus4 is a seed),
+  but the placement is a TOO_DEEP candidate for the family.
+- Nucleolus (GO:0005730): added as a NEW IDA row from the endogenous-locus GFP imaging in
+  PMID:34545808, beside the nucleus rows. My earlier reason for declining it applied the
+  NEW-process redundancy rule to a location, which is not what that rule covers. It is not
+  a core location.
+- Added a BIOLOGY knowledge gap for the unknown mitochondrial import route.
