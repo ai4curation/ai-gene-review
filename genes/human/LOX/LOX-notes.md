@@ -116,10 +116,12 @@ I added a stiffness-focused suggested question to separate site-resolved LOX bio
 ## Regional stiffness of the newborn mouse aorta
 
 Staiculescu et al. compared the ascending and descending thoracic aorta of newborn
-Lox-null and wild-type mice by pressure myography. The tangent modulus measures how
-much additional circumferential stress is needed for a small further stretch of the
-wall at a given pressure. Of the two segments examined, only the ascending aorta
-showed an increase in this measure of stiffness in knockout mice (Figure 6D) [PMID:28550176 "only Lox-/- AAs have increased pressurized diameters and tangent moduli."].
-Both segments showed disrupted elastic laminae. Lamellar damage alone therefore
-does not predict how the wall will respond to load. This mouse experiment leaves
-open which cross-links account for regional stiffness in human aorta.
+Lox-null and wild-type mice by pressure myography. Both knockout segments had
+fragmented elastic laminae, disorganized smooth muscle cells, and changes in opening
+angle, circumferential stress and circumferential stretch. Only the ascending aorta
+showed increased diameter under pressure and an increased tangent modulus. Lamellar
+fragmentation was common to both segments and did not distinguish which one stiffened.
+[PMID:28550176 "Lox-/- AAs and DAs have altered opening angles, circumferential stresses, and circumferential stretch ratios; however, only Lox-/- AAs have increased pressurized diameters and tangent moduli."]
+
+The study leaves open which collagen or elastin cross-links account for regional
+differences in human aortic stiffness.
