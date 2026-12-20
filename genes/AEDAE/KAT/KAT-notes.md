@@ -11,3 +11,7 @@ The authors predicted a mitochondrial targeting sequence at the N-terminus. The 
 ## Candidate PAINT request
 
 The nine Aedes GOA records lack IBA evidence. Aedes KAT and yeast Bna3 (P47039) both map to PTHR43807:SF20. Bna3 carries IBA for GO:0016212 from PTN000203188 and for mitochondrion from PTN000203187. Ask PAINT to check the mosquito placement relative to those nodes. The acceptor-specific mosquito biochemistry and targeting prediction can be evaluated separately. [PTHR43807 entries](../../../interpro/panther/PTHR43807/PTHR43807-entries.csv) · [Bna3 GO annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=P47039)
+
+## Comparing acceptor assays
+
+Pyruvate was the reference condition for the 2002 comparison. Han and Li varied the concentration of each acceptor and observed inhibition with several, including glyoxylate. The two assays do not establish the most important acceptor in vivo. Figure 1 of the 2004 study reports this acceptor series. Its Table 1 measures amino-acid donors, generally with 2-oxobutanoate, a separate screen of substrate range. The pyruvate reaction is RHEA:65916 and has a proposed GO term in the review. [Fang et al., Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC2855842/) · [Han and Li, Figure 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC2855840/) · [Rhea 65916](https://www.rhea-db.org/rhea/65916)
