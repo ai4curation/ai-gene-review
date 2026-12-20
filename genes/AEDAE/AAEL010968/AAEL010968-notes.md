@@ -1,0 +1,7 @@
+# AAEL010968 in Aedes aegypti
+
+Q16RF5 carries the QTRT2-specific HAMAP profile MF_03043 and PANTHER PTHR46064:SF1. The local UniRule UR000106225 function text identifies a noncatalytic subunit, but the resulting GOA annotation assigns standalone catalytic activity. The two generic InterPro2GO mappings provide process evidence only.
+
+Human QTRT1 and QTRT2 (then called QTRTD1) copurified as a heterodimer. QTRT1 mutagenesis identified the catalytic subunit [PMID:20354154](https://pubmed.ncbi.nlm.nih.gov/20354154/). The later human structure and RNA crosslinking identify substrate contact on QTRT2 [PMID:34241577](https://pubmed.ncbi.nlm.nih.gov/34241577/). These studies support an accessory substrate-binding function for the mosquito ortholog. No direct assay of the mosquito subunit was identified by a search for AAEL010968 or Q16RF5 in Europe PMC titles and abstracts.
+
+The mosquito UniProt entry gives cytoplasm. Neither the mammalian localization literature nor a predicted heterodimer specifies where within mosquito cells AAEL010968 acts. All four source annotations are electronic. Human Q9H974 has experimental IPI evidence for GO:0120507 with QTRT1 (Q9BXR0), which supports a candidate PAINT review within PTHR46064:SF1. The project inventory identifies Aedes as absent from the PAINT leaf set. The request concerns a gain to evaluate once this taxon is represented; no missing pre-existing ancestral gain was established.
