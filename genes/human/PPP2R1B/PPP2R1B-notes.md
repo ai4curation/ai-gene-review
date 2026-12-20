@@ -72,3 +72,11 @@ Multiple high-throughput studies confirm PPP2R1B interactions:
 - Spindle assembly and meiotic sister chromatid cohesion IBAs are appropriate -- PP2A-B56 is well-known to protect centromeric cohesion via Shugoshin, and PPP2R1B interacts with SGO1 (UniProt).
 - The apoptosis annotations from PMID:21172653 specifically name PR65-beta but represent a specialized pathway rather than a core evolved function.
 - PMID:8392071 (Hendrix et al.) is about PR72 regulatory subunit characterization but PPP2R1B (PP2A C subunit) was co-purified showing interaction.
+
+## Mouse synapse donors
+
+SynGO records UniProtKB:Q7TNP2!118813761 and UniProtKB:Q7TNP2!118813762 assign GO:0045202 to mouse Q7TNP2 using PMID:24413018.
+
+SynGO records UniProtKB:Q7TNP2!118813763 and UniProtKB:Q7TNP2!118813764 assign GO:0098978 to mouse Q7TNP2 using PMID:24413018.
+
+[Mouse QuickGO records](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=Q7TNP2&goId=GO%3A0045202%2CGO%3A0098978&goUsage=exact) · [Proteomics study](https://pubmed.ncbi.nlm.nih.gov/24413018/)
