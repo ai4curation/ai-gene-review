@@ -19,6 +19,21 @@ PP_2418 shares 172 identical residues over 333 aligned residue pairs with S. mel
 
 E. coli BtuF and BtuCD are controls for intact vitamin B12 recognition and ATP-dependent uptake. BtuF has a B12-bound structure and BtuCD-F transports cobalamin in proteoliposomes. The comparison supports a CbtJKL-like role by sequence and gene order, without demonstrating the native ligand. [BtuF structure](https://pubmed.ncbi.nlm.nih.gov/12475936/) · [BtuCD-F reconstitution](https://pubmed.ncbi.nlm.nih.gov/16331991/)
 
+## Proteome-wide comparison
+
+Cheng et al. name the S. meliloti genes smb20056, smb20057 and smb20058 cbtJ, cbtK and cbtL, respectively. The strain 1021 locus records map SM_b20056 to Q92XA6, SM_b20057 to Q92XA5 and SM_b20058 to Q92XA4. [Cheng et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3165532/) · [Locus records and UniProt cross-references](https://rest.kegg.jp/get/sme:SM_b20056+sme:SM_b20057+sme:SM_b20058)
+
+Searching all 5,527 KT2440 proteome sequences with CbtJ, CbtK and CbtL ranked PP_2418, PP_2417 and PP_2416 first, respectively. The first three matches per donor are shown below with local BLOSUM62 alignment scores. The reverse search tests competing candidates across KT2440. It does not prove one-to-one orthology or identify the substrate in KT2440. PP_2418 also matches PTHR30535:SF7, named iron(III) dicitrate-binding protein. Its own FecB-family domain and the discrepant label keep an iron chelate among the alternatives.
+
+```text
+Native proteome: 5527 sequences
+Q92XA6	Q88K73:868	Q88DX9:148.5	Q88QG7:120
+Q92XA5	Q88K74:1095.5	Q88DY0:490	Q88JQ5:280
+Q92XA4	Q88K75:666	Q88DY1:426.5	Q88JQ7:364.5
+```
+
+Run the comparison script with `--rank-proteome KT2440.fasta.gz`. It scores complete donor sequences against every entry by local alignment using BLOSUM62, gap opening −10 and extension −0.5. The SHA-256 of the decompressed FASTA was `06c052069cbf914a93494ef6e144ab72266df002fa892ceec88de2b030999bb3`. [UniProt reference proteome UP000000556](https://rest.uniprot.org/uniprotkb/stream?query=proteome%3AUP000000556&format=fasta&compressed=true)
+
 ## PANTHER graft
 
 PANTHER v20 node PTN002020428 is an internal speciation node in PTHR30472:SF67. It lists vitamin transport positively and siderophore-iron import into cell with NOT. The KT2440 TreeGrafter row assigns siderophore-iron import positively using this node. The four leaves include Shewanella BtuC and P. aeruginosa PA2914. The node's vitamin annotation is a reason to consider corrinoid uptake, but it cannot distinguish intact corrinoid from cobalt uptake in KT2440. [PANTHER treeinfo](https://pantherdb.org/services/oai/pantherdb/treeinfo?family=PTHR30472)
@@ -60,7 +75,7 @@ PTN000766027 STRCO|Gene_OrderedLocusName=SCO0997|UniProtKB=Q9EX41
 PTN002411957 PSEAE|Gene_OrderedLocusName=PA2914|UniProtKB=Q9HZT3
 ```
 
-The full node export includes negative labels on transition metal ion transport and import into cell as well as positive vitamin transport. These point away from a cobalt importer at this graft. The cobalt assignment to KT2440 instead rests on the closer CbtJ/K matches, the three-subunit gene order and Cheng et al.’s uptake phenotype in S. meliloti. The node has no cobalt-specific assay. [Cheng et al., Fig. 7](https://pmc.ncbi.nlm.nih.gov/articles/PMC3165532/#F7)
+The full node export includes negative labels on transition metal ion transport and import into cell as well as positive vitamin transport. PTN002020428 lists transport with NOT alongside positive vitamin transport and nitrogen compound transport. Both positive terms entail transport. The GO-slim field may include inherited or propagated labels and does not identify the original loss assertion. This field cannot settle the substrate or justify propagating a NOT annotation to KT2440. The cobalt assignment to KT2440 instead rests on the closer CbtJ/K matches, the three-subunit gene order and Cheng et al.’s uptake phenotype in S. meliloti. The node has no cobalt-specific assay. [Cheng et al., Fig. 7](https://pmc.ncbi.nlm.nih.gov/articles/PMC3165532/#F7)
 
 ## Biological process terms
 
