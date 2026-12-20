@@ -42,8 +42,9 @@ and PKC, enabled_by GO:0022848 at GO:0005886). The review's three core functions
   GO_REF:0000096 rows. Found: adenylate cyclase binding = rat IPI PMID:12748066; protein kinase binding = rat
   IPI PMID:12244045; ATPase binding and scaffold protein binding = rat IDA PMID:22593058; negative regulation
   of ERK1/2 = rat IMP PMID:20505147; glycinergic synapse = SynGO IDA PMID:21762741; spine apparatus membrane =
-  SynGO IDA PMID:11588172. None of these six papers is in `publications/`, so none is quoted and none is
-  claimed to have been read.
+  SynGO IDA PMID:11588172. ~~None of these six papers is in `publications/`, so none is quoted and none is
+  claimed to have been read.~~ [Correction, PR review: all six are cached. PMID:20505147 and PMID:11588172 are
+  full text, the other four abstract-only; they were read and the rows updated, see below.]
 - `annotation/search?geneProductId=RGD:2348` returns HTTP 400 (QuickGO does not accept RGD gene ids); the
   UniProt accession query above was used instead.
 
@@ -66,8 +67,9 @@ publication file was added.
 - **No other hosts probed.** UniProt, QuickGO/EBI, PubMed eutils and semanticsql.berkeleybop.io are the only
   reachable services; only QuickGO was actually queried.
 - **Abstract-only cache for most papers.** Where a curator read a full text we could not, the row is deferred
-  to rather than overruled (CLAUDE.md "Do not overrule curators from incomplete evidence"). Five rows are
-  UNDECIDED for exactly this reason.
+  to rather than overruled (CLAUDE.md "Do not overrule curators from incomplete evidence"). One row
+  (`GO:1990051`) is UNDECIDED; four rat-sourced rows first left UNDECIDED as "not cached" were re-read from the
+  cache and are now KEEP_AS_NON_CORE.
 - Rat Chrna7 is being reviewed in parallel by another worker; `genes/rat/` was not touched.
 
 ## Action summary
@@ -75,10 +77,10 @@ publication file was added.
 | Action | Rows |
 |---|---|
 | ACCEPT | 118 |
-| KEEP_AS_NON_CORE | 56 |
+| KEEP_AS_NON_CORE | 60 |
 | TOO_GENERAL | 14 |
 | MARK_AS_OVER_ANNOTATED | 11 |
-| UNDECIDED | 5 |
+| UNDECIDED | 1 |
 | MODIFY | 2 |
 | REMOVE | 1 |
 
@@ -115,11 +117,20 @@ publication file was added.
   - *Ortholog transfer against the biology.* `GO:0017081` chloride channel regulator activity (2 rows) for a
     cation-selective channel; `GO:0008284` positive regulation of cell population proliferation with no mouse
     evidence. Not removed, because the human source could not be read.
-- **UNDECIDED (5 rows).** `GO:0008179` adenylate cyclase binding, `GO:0051117` ATPase binding, `GO:0097110`
-  scaffold protein binding, `GO:0070373` negative regulation of ERK1/2 (all rat ISO whose source papers are not
-  cached — PMIDs named in each `reason` and in `propagation_review`), and `GO:1990051` activation of protein
-  kinase C activity, where the claim is curated in a mouse GO-CAM but the cited reference does not support it
-  (below).
+- **UNDECIDED (1 row).** `GO:1990051` activation of protein kinase C activity, where the claim is curated in a
+  mouse GO-CAM but the cited reference does not support it (below).
+- **Rat ISO rows read from the cache (PR review).** These were first left UNDECIDED as "not cached", which was
+  wrong: the papers are cached. Each source supports its row, and each is kept as non-core (a partner or
+  downstream signal, not the receptor's own activity, and untested in mouse). `GO:0008179` adenylate cyclase
+  binding: AC6 co-immunoprecipitates with alpha7 in PC-12 cells (PMID:12748066). `GO:0051117` ATPase binding
+  and `GO:0097110` scaffold protein binding: alpha7-nAChRs associate with PMCA2 and with PSD-95 in rat brain
+  (PMID:22593058). `GO:0070373` negative regulation of ERK1/2: in rat RBL mast cells alpha7/alpha9 antagonists,
+  and knockdown of alpha7, alpha9 or alpha10, abolish nicotine's inhibition of ERK1/2 phosphorylation
+  (PMID:20505147, full text). That is the opposite sign to the neuronal potentiation in PMID:17898229, a
+  cell-type difference rather than a conflict, so both ERK rows stand. The SynGO glycinergic synapse
+  (PMID:21762741) and spine apparatus membrane (PMID:11588172, full text) rows keep KEEP_AS_NON_CORE; their
+  reasons now quote the cached papers. The rat protein kinase binding source (PMID:12244045, abstract) shows
+  JAK2 activation downstream of alpha7, which does not change that row's mouse-supported KEEP_AS_NON_CORE.
 
 ### Source defects filed
 
@@ -141,8 +152,9 @@ publication file was added.
 
 1. `GO:0022848` acetylcholine-gated monoatomic cation-selective channel activity — presynaptic membrane,
    postsynaptic membrane, axolemma; part_of `GO:0005892`; involved in cholinergic transmission, calcium
-   transport, ion transmembrane transport, regulation of membrane potential, presynaptic modulation of
-   transmission.
+   transport, regulation of membrane potential, presynaptic modulation of transmission. (`GO:0034220` ion
+   transmembrane transport was dropped from the core function in PR review: the channel activity is part_of
+   it in GO, and `GO:0006816` carries the calcium point; its rows stay ACCEPT.)
 2. `GO:0042166` acetylcholine binding — the ligand-recognition step, at the plasma membrane, in the
    acetylcholine receptor signaling pathway.
 3. `GO:0004888` transmembrane signaling receptor activity — the macrophage cholinergic anti-inflammatory
@@ -176,5 +188,7 @@ No `NEW` rows were added. Candidates considered and rejected:
 - PMID:19587288 (alpha-7 deletion protects APP mice) and PMID:20164328 (alpha-7 deletion worsens them) are in
   direct conflict about whether alpha-7 is protective or permissive in amyloid pathology. Both are recorded in
   `reference_review`; the amyloid rows are kept non-core or marked over-annotated rather than resolved here.
-- The six rat-sourced rows listed above need someone with access to PMID:12748066, PMID:22593058,
-  PMID:20505147, PMID:21762741 and PMID:11588172.
+- ~~The six rat-sourced rows listed above need someone with access to PMID:12748066, PMID:22593058,
+  PMID:20505147, PMID:21762741 and PMID:11588172.~~ [Correction, PR review: these papers, and PMID:12244045,
+  are cached and were read; see "Rat ISO rows read from the cache" above. The four abstract-only
+  sources (PMID:12748066, PMID:22593058, PMID:21762741, PMID:12244045) could still be read in full.]
