@@ -26,4 +26,4 @@
 
 ## 2026-12-20 · Mouse orthology evidence for endothelial migration
 
-Gratzinger and colleagues tested loss of Pecam1 in endothelial cells. Rho-GTP loading was impaired, and inhibiting Rho reproduced the altered cell behavior. The authors describe “increased chemokinetic single cell motility at the expense of coordinated wound healing migration”. The rat ISO transfers this endothelial phenotype from mouse. In rat RBE4 cells the ICAM-1 cross-linking experiment measured a distinct RhoA and stress-fiber response. [Mouse study](https://pubmed.ncbi.nlm.nih.gov/12890700/) · [Rat RBE4 study](https://pubmed.ncbi.nlm.nih.gov/17662049/)
+In mouse endothelial cells, Pecam1 loss impaired Rho loading and had opposite effects on individual and collective motility [PMID:12890700 "endothelial cells lacking PECAM-1 exhibit increased single cell motility and extension formation but poor wound healing migration"]. The rat ISO transfers this migration phenotype. The rat RBE4 cross-linking experiment tested a different stimulus [PMID:17662049 "PECAM-1 cross-linking per se did not activate RhoA (Fig. 1f, lane c), but completely inhibited ICAM-1-induced RhoA activation"].
