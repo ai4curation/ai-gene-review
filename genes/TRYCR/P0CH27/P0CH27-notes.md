@@ -13,3 +13,5 @@ The sampled T. cruzi taxon has no terminal PAINT export. The PANTHER 20 PTHR1066
 ARBA00028398 contains a condition set combining Eukaryota and FunFam 3.10.20.90:FF:000016. UniProt labels this feature Polyubiquitin 3 in P0CH27. The other precursor has the same eL40 sequence and lacks this particular FunFam match. [ARBA rule](https://rest.uniprot.org/arba/ARBA00028398)
 
 Falcon and Perplexity were unavailable. Manual searches covered the UniProt accession, the cDNA and genomic records, ubiquitin fusion genes in T. cruzi, and eL40 cleavage and cytosolic ribosome function.
+
+FUS1 and P0CH27 encode distinct precursor architectures: one and four tandem ubiquitins, respectively, before the eL40 chain. Separate accession-level reviews preserve those sequence and chain boundaries. [Primary locus study](https://pubmed.ncbi.nlm.nih.gov/2841110/)
