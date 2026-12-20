@@ -24,8 +24,8 @@
 - PMID:20696765 abstract/title say human glioma cells; RGD/UniProt annotate rat. Protein is
   identical, claims are true for Rac1, but the taxon of the experiment should be checked; raised
   as a suggested question rather than as a defect because the full text is not available.
-- Developmental/organismal ISO phenotype rows from MGI marked over-annotated (downstream
-  consequences of Rac1 loss); cytoskeletal/migratory ones kept as non-core.
+- The MGI differentiation assignment retains the upstream dopaminergic precursor phenotype. The agrin/MuSK observation describes a separate muscle context. See the donor evidence below.
+
 - No NEW rows proposed: the core terms are already present in GOA.
 
 ## 2026-12-20 · Mouse donor experiments
