@@ -30,3 +30,7 @@ Before intake, two merged workspaces were retired after ancestry, source-retenti
 The final primary-text follow-up restored RsmE carbohydrate regulation to ACCEPT using the 2016 single-mutant evidence, preserving the assay’s mechanistic limits. Earlier reviewer clearance had overlooked this result; the updated row and notes supersede that initial assessment.
 
 The expanded storage audit also counts four retained research-client cache environments (1,168,864 KiB total, shared stores counted once). Including these raises measured campaign allocation to approximately **22.00 GB**, still across three unfinished workstreams; no cache environment was deleted.
+
+## 2026-12-21 review follow-up
+
+Retained bacterial cytoplasm as core for RsmE and KsgA. RsmE carbohydrate regulation remains supported but is now non-core, superseding the earlier ACCEPT decision above. The Figure 6B excerpt cites PMID:27422830 directly as uncached full text; automatic cached-quote validation cannot verify that excerpt. Named the existing binding and repression GO annotations underlying the RsmE IC proposal and removed curation framing from the KsgA description.

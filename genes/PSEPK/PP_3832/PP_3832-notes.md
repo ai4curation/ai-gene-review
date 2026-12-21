@@ -35,3 +35,8 @@ The publisher full text of [PMID:27422830](https://journals.asm.org/doi/full/10.
 > For Bcs, increased expression was observed in ΔE and ΔA
 
 Figure 6B tests the single PP_3832/rsmE deletion after 48 h on LB agar. qRT-PCR measures PP_2629 (Bcs) and PP_1795 (Peb). This corrects the initial overlooked evidence: GO:0006109 is ACCEPT. No direct RNA-binding or decay mechanism follows. Self-regulation reporters support negative effects, not positive translational initiation. The existing publication cache remains unchanged.
+
+## 2026-12-21 — PR review follow-up
+
+Bacterial cytoplasm is retained as ACCEPT because it is the functional intracellular compartment; it is not subject to the eukaryotic TOO_GENERAL rule. The compatible cytosol row remains.
+The Figure 6B carbohydrate-regulation result is retained as KEEP_AS_NON_CORE: the downstream expression phenotype is supported, but is not the established core molecular mechanism. Its exact excerpt now cites PMID:27422830 directly through supporting_text_fulltext, whose uncached status is explicit. GO:0000900 IC names the two existing GO annotations being combined.

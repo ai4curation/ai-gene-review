@@ -19,3 +19,8 @@ IPR020596 and IPR020598 describe the conserved site and N-terminal domain of thi
 ## Acquisition limits
 
 Falcon generation was attempted only for this previously missing research: authentication failed (403). The perplexity-lite fallback failed with insufficient quota (401). No provider report was produced and no existing provider output was edited or refreshed. Manual source research is recorded here. GOA publication caching found no PMID rows. FEBA could not reach a local or remote data source and wrote no artifact; this is a data-access limit, not evidence of no phenotype. MOD description acquisition correctly skipped PSEPK. The PTHR11727 metadata endpoint returned 404 during fetch; no PAINT or family-wide loss conclusion follows. All seed rows are IEA, not IBA. Conserved enzyme function can be assessed from the downloaded record and original mapping sources despite the missing family metadata.
+
+## 2026-12-21 — PR review follow-up
+
+Bacterial cytoplasm is retained as ACCEPT because it is the functional intracellular compartment; it is not subject to the eukaryotic TOO_GENERAL rule. The compatible cytosol row remains.
+Removed evidence-assessment wording from the biological description.
