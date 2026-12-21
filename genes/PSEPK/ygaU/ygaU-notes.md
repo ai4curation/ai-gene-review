@@ -1,0 +1,9 @@
+# YgaU (PP_0258)
+
+I searched PubMed and Europe PMC for PP_0258, Q88R76, YgaU and Kbp with KT2440 and Pseudomonas putida, and checked the assay species in the potassium-binding studies. KT2440 proteomics identified the native protein. Table 1 of the filamentation study reports a 50 rpm/150 rpm abundance ratio of 0.21 for PP_0258. Roma-Rodrigues et al. also detected PP_0258 in a membrane-proteome experiment (Table 2). Recovery in that fraction is compatible with a peripheral association. Neither experiment resolves a stable membrane attachment or tests ion binding. [KT2440 comparative proteomics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3538555/) · [KT2440 membrane proteomics](https://doi.org/10.1016/j.jprot.2010.02.003)
+
+Ashraf et al. assayed purified E. coli Kbp, also called YgaU. Potassium bound to one site. Sodium produced no detectable heat of binding, and rubidium and cesium also bound. The reported affinity and the growth phenotype belong to the E. coli protein and strain. KT2440 YgaU retains both domains and the two binding-site loops mapped in native E. coli Kbp. I found no direct binding measurement for KT2440 YgaU or experimentally identified downstream partner in KT2440. [Potassium binding](https://doi.org/10.1016/j.str.2016.03.017) · [Native Kbp structure, Figure 2](https://doi.org/10.1021/acssensors.1c02201) · [Sequence comparison and native growth data](ygaU-bioinformatics/RESULTS.md)
+
+The BON and LysM domains together support comparison to the assayed Kbp. The occurrence of LysM alone does not identify a peptidoglycan ligand for YgaU. The biochemical and structural evidence supports potassium binding, while a cellular output for that binding in KT2440 remains open.
+
+The Perplexity research provider and FEBA endpoint were unavailable. I checked the primary papers manually and read the archived KT2440 fitness matrix directly.
