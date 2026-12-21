@@ -1,0 +1,9 @@
+# Human HEATR6
+
+Baltz et al. used UV crosslinking and oligo(dT) capture to recover mRNA-bound proteins from human embryonic kidney cells. HEATR6 (ENSG00000068097) is a positive hit in the study-specific HEK293 column of RBPbase. The assay identifies the class of RNA contacted, justifying refinement of the single GOA row to mRNA binding. The site of contact, target transcripts and downstream effect remain open. The primary article is cached at abstract depth. The original supplement was inaccessible, so the protein identification was checked in the indexed experiment. [PMID:22681889](https://pubmed.ncbi.nlm.nih.gov/22681889/) · [Study-specific data excerpts](HEATR6-source-excerpts.md)
+
+Separate capture experiments recovered mouse Heatr6 in HL-1 cardiomyocytes and fly CG16989 in early embryos. These observations support a conserved activity in animals. The reviewed PANTHER inventory also includes an amoebal protein whose RNA-binding activity remains unresolved. [PMID:27452465](https://pubmed.ncbi.nlm.nih.gov/27452465/) · [PMID:27197210](https://pubmed.ncbi.nlm.nih.gov/27197210/)
+
+UniProt records amplification in MCF-7 and BT-474. Wu et al. describe the genes identified by amplification and overexpression as candidates. In MCF7 cells, depleting the nearby lncRNA LOC105371849 lowered HEATR6 mRNA. This experiment measured transcript abundance. Whether HEATR6 protein binds that lncRNA or contributes to transformation remains open. [PMID:11431322](https://pubmed.ncbi.nlm.nih.gov/11431322/) · [PMID:30953646](https://pubmed.ncbi.nlm.nih.gov/30953646/)
+
+The HPA localization table lists mitochondria with Approved reliability. An independent localization measurement would be needed to place the mRNA-binding activity there. The configured Perplexity deep-research provider was unavailable. Literature and study-specific tables were checked manually.

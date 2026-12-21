@@ -1,0 +1,27 @@
+# HEATR6 in RNA interactome capture experiments
+
+The three excerpts below reproduce columns A (symbol), B (gene ID) and the indicated study column from worksheet 1 of each RBPbase workbook. Each uses the experiment performed in that species. Study identifiers and short names were checked against the [RBPbase study index](https://apps.embl.de/rbpbase/data/RIC_STUDIES.Rda) (SHA-256 `9b84664f080b9cf5a3128c48a05e2e078605829ac174872c1e08985422f6398a`). These entries index the published experiments and do not constitute independent replication of them.
+
+### Human HEK293
+
+Baltz et al., PMID:22681889. Row 15814, column D, `Hs_HEK293-RIC` (`RBPBASE000000007.1`, Hs_Baltz2012). [Human workbook](https://apps.embl.de/rbpbase/data/RBPbase_Hs_DescriptiveID.xlsx). SHA-256 `59822792d71641b1b5baccf0cf572f4752c599ce1baa0288431264f5a1b1bd46`.
+
+```tsv
+HEATR6	ENSG00000068097	YES
+```
+
+### Mouse HL-1 cardiomyocytes
+
+Liao et al., PMID:27452465. Row 31704, column G, `Mm_HL-1-RIC` (`RBPBASE000000017.1`, Mm_Liao2016_IC). [Mouse workbook](https://apps.embl.de/rbpbase/data/RBPbase_Mm_DescriptiveID.xlsx). SHA-256 `cac4e1ea6b7d3f35086f4b3350868005b0d2f21ea4b24d2ce9da6446ab085462`.
+
+```tsv
+Heatr6	ENSMUSG00000000976	YES
+```
+
+### Drosophila embryos
+
+Wessels et al., PMID:27197210. Row 2946, column E, `Dm_embryos-RIC` (`RBPBASE000000006.1`, Dm_Wessels2016). [Fly workbook](https://apps.embl.de/rbpbase/data/RBPbase_Dm_DescriptiveID.xlsx). SHA-256 `9743c5d890fb3394be206449e74e1bfd092944b0213d5dbe15c536732f14b74f`.
+
+```tsv
+CG16989	FBgn0025621	YES
+```
