@@ -18,11 +18,17 @@ annotations (through rhea2go), and the AI Gene Review assessment of the gene
 where one exists. Matching goes through Rhea cross-references, MetaNetX
 reactions and, failing those, compound-by-compound chemistry with ChEBI.
 
-- Reaction matching resolves most of what EC comparison called disagreement.
-  In iML1515, 74 of 205 genes whose model reactions carry no EC number match
-  UniProt at the reaction level. The genes EC comparison flagged as class
-  changes mostly stay unmatched (34 of 46 in iML1515, 10 of 14 in iMM904, 11 of
-  14 in Recon3D, 17 of 24 in iRP911), so that category was a good filter.
+- Reaction matching rescues a sizeable share of what EC comparison called
+  disagreement, though not most of it. In iML1515, 100 of the 474 genes with an
+  EC disagreement agree at the reaction level, including 74 of the 205 whose
+  model reactions carry no EC number (74 of the 158 that can be compared).
+- Most genes EC comparison flags as class changes are translocases: transporters
+  and pumps that the models number EC 3.6.3.x and UniProt numbers in class 7,
+  created in 2018. They are class changes by nomenclature, and their Rhea
+  reactions cannot be compared (28 of 46 in iML1515, 4 of 14 in iMM904, 6 of 14
+  in Recon3D, 11 of 24 in iRP911). Among class changes that can be compared,
+  7 of 14 agree in iML1515, 0 of 10 in iMM904, 0 of 7 in Recon3D and 4 of 10 in
+  iRP911, so the category is a useful but not decisive filter.
 - The three annotation sources agree with the models at similar rates (table
   below). Dropping the GO annotations that are derived from UniProt's own EC
   and Rhea annotations (GO_REF:0000003, GO_REF:0000116) changes almost nothing.
@@ -115,9 +121,11 @@ reaction sits on other genes in the model. MODEL_EXTRA: some model reactions
 unsupported. ANNOTATION_ON_OTHER_GENES: an annotated reaction is in the model
 under other genes (a candidate gene-rule error). PARTIAL_OVERLAP: both.
 EC_ONLY: no reaction in common but an EC number agrees. DISJOINT: nothing in
-common. UNCOMPARABLE: nothing in common, and either no model reaction or no
-annotated reaction can be compared (every annotated Rhea reaction lacks both
-a MetaNetX reaction and an equation whose compounds all map). Annotated reactions absent from the model are counted but do not set
+common. UNCOMPARABLE: nothing in common, and nothing can be compared, either
+from the model side (every unmatched model reaction is UNMAPPED: it has a
+compound with neither a MetaNetX match nor a formula, and no Rhea or MetaNetX
+cross-reference) or from the annotation side (every annotated Rhea reaction
+lacks both a MetaNetX reaction and an equation whose compounds all map). Annotated reactions absent from the model are counted but do not set
 the category, because they are outside the model's scope rather than
 contradicting it.
 
@@ -139,18 +147,31 @@ reaction, most of which UniProt does not enumerate (341 MODEL_EXTRA genes).
 The denominators include UNCOMPARABLE genes (75, 11, 72 and 30 against
 UniProt); excluding them, agreement is 66%, 53%, 29% and 59%.
 NO_ANNOTATED_REACTION genes (the source names no Rhea reaction for the gene)
-are outside the denominators. AGREE_WHERE_COMPARABLE and UNMAPPED apply only
-when a model compound cannot be mapped, which does not occur in these runs.
+are outside the denominators. AGREE_WHERE_COMPARABLE does not occur in these
+runs. UNMAPPED occurs only in iRP911, whose 25 `model_only` compounds have
+no formula: it affects 4 genes, making thiG (META1_0428), mgtA (META1_2497)
+and iscS (META1_4360) UNCOMPARABLE from the model side and leaving glgP
+(META1_2008) EC_ONLY. The other 27 of iRP911's 30 UNCOMPARABLE genes are
+UNCOMPARABLE from the annotation side.
 
-**EC comparison against reaction comparison** (UniProt; genes per EC category
-that agree at the reaction level):
+**EC comparison against reaction comparison** (UniProt). Each cell is the genes
+that agree at the reaction level out of the genes that can be compared; in
+brackets, UNCOMPARABLE genes and genes with no annotated Rhea reaction, which
+are outside the fraction.
 
 | EC category | iML1515 | iMM904 | Recon3D | iRP911 |
 |---|---|---|---|---|
-| EXACT | 480/652 | 313/471 | 327/696 | 224/511 |
-| SAME_CLASS_EC_DIFF | 9/52 | 9/36 | 5/82 | 11/53 |
-| CLASS_CHANGE | 7/46 | 0/14 | 0/14 | 4/24 |
-| GEM_MISSING_EC | 74/205 | 13/127 | 36/511 | 11/50 |
+| EXACT | 480/639 (0; 13) | 313/468 (0; 3) | 327/692 (0; 4) | 224/342 (2; 167) |
+| SAME_CLASS_EC_DIFF | 9/47 (1; 4) | 9/32 (0; 4) | 5/76 (0; 6) | 11/46 (1; 6) |
+| CLASS_CHANGE | 7/14 (28; 4) | 0/10 (4; 0) | 0/7 (6; 1) | 4/10 (11; 3) |
+| GEM_MISSING_EC | 74/158 (30; 17) | 13/113 (6; 8) | 36/435 (49; 27) | 11/28 (4; 18) |
+
+`ec_category` compares first EC digits as written, so it keeps the pre-2018
+numbering of the models. Every named UNCOMPARABLE class change is a translocase
+(iML1515: ABC importer ATPases, P-type pumps, F1-ATPase subunits and the
+transhydrogenase; iMM904: VMA1, PMA1, PMA2, ATP2; Recon3D: NNT, ATP1A1-4,
+ATP4A; iRP911: coxA, coxB, kdpB, atpA, atpD, pntAA, pntAB, pntB, hppa and one
+unnamed locus).
 
 **Reviewed genes, same gene set for each source:**
 
