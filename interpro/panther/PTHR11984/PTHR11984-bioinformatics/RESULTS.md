@@ -91,7 +91,9 @@ human `A6NN92`, mouse `Q9CX92`, rat `G3V7K4`, dog `A0A8I3NT53`, cattle
 (`gje1.L`), zebrafish `A0A8M9P965` and `U3JA75`, medaka `A0A3B3HZS4` and gar
 `W5LW25`. Human `A6NN92` has only seven cysteines in all (13, 53, 64, 98, 105,
 148, 161): two sit at the E1 loop, 11 residues apart, where the other connexins
-have three within 12. The consistent length and the consistent cysteine
+have three within 12. The TSV records the cysteine count rather than the
+positions; these are read off the PANTHER 19.0 sequence for `A6NN92` (205 aa),
+the same sequence the script scores. The consistent length and the consistent cysteine
 complement across 19 species make this an ancestral feature of the subfamily
 rather than a set of truncated models.
 
@@ -100,9 +102,11 @@ members of otherwise complete subfamilies.** Twenty-nine sequences lack both
 triplets: 19 are the `SF1` subfamily of finding 3 and 7 are the *Ciona* proteins
 of finding 2, leaving `H2R0Q7` (chimpanzee `SF23`, 228 aa against 12 complete
 sibling beta-6 proteins), `W5NL32` (gar `SF105`, 237 aa) and `A0A3B3H5Y2`
-(medaka `SF109`, 223 aa, 6 cysteines in all). Each has a canonical E1 and no E2
-triplet, and each has complete siblings in its own subfamily, so none is evidence
-of a clade-level loss.
+(medaka `SF109`, 223 aa, 6 cysteines in all). `H2R0Q7` and `A0A3B3H5Y2` have a
+canonical E1 triplet and no E2 triplet; `W5NL32` carries its only triplet at 156,
+161 and 167, outside the canonical E1 window, so its E1 is non-canonical as well.
+Each has complete siblings in its own subfamily, so none is evidence of a
+clade-level loss.
 
 ## What this does and does not show
 
