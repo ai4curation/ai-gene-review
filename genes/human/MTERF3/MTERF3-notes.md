@@ -1,0 +1,3 @@
+# MTERF3 curation notes
+
+Human MTERF3 binds mitochondrial 16S rRNA in the mobility shift assay in Figure S8C. Mouse and fly immunoprecipitations identify this RNA in organelles. The human promoter experiment supports occupancy and repression, but purified protein did not recognize a specific DNA fragment. Nine mitophagy event references route to modified MTERFD1 through Reactome sets. A transient state during mitochondrial damage remains possible. Its submitochondrial topology is unresolved. [RNA assays](https://pubmed.ncbi.nlm.nih.gov/23300484/) · [Promoter assay](https://pubmed.ncbi.nlm.nih.gov/17662942/) · [Mitophagy participants](https://reactome.org/content/detail/R-HSA-9834070)
