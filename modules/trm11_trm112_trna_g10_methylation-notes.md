@@ -28,8 +28,16 @@ DT   03-APR-2007, sequence version 1.
 DT   04-NOV-2026, entry version 56.
 GN   ORFNames=cgd2_2440 {ECO:0000313|EMBL:EAZ51394.1};
 OS   Cryptosporidium parvum (strain Iowa II).
+DE   Flags: Fragment;
 DR   InterPro; IPR039127; Trm112.
 DR   PANTHER; PTHR12773:SF0; MULTIFUNCTIONAL METHYLTRANSFERASE SUBUNIT TRM112-LIKE PROTEIN; 1.
+FT   NON_TER         1
 ```
 
-QuickGO lists PTN001001184 as the TreeGrafter match for Q5CQ23. In the PTHR13370 tree this leaf descends from the alveolate node PTN000332402 and the eukaryotic node PTN000332343. That placement and the Trm11-specific N-terminal domain support comparison with the yeast and human enzymes. The broader PTHR13370:SF3 grouping also contains DNA methyltransferases. A3FQ85 matches the Trm112 family. The two sequence assignments support a candidate Iowa II complex. Neither record documents a physical interaction or a site-specific measurement of m2G10 in Iowa II. [PTHR13370 family assessment](../interpro/panther/PTHR13370/PTHR13370-review.yaml) [PANTHER topology](https://www.pantherdb.org/services/oai/pantherdb/treeinfo?family=PTHR13370) · [QuickGO annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=Q5CQ23)
+QuickGO lists PTN001001184 as the TreeGrafter match for Q5CQ23. In the PANTHER v20 PTHR13370 tree this leaf descends from the alveolate node PTN000332402 and the eukaryotic node PTN000332343. That placement and the Trm11-specific N-terminal domain support comparison with the yeast and human enzymes. The broader PTHR13370:SF3 grouping also contains DNA methyltransferases. A3FQ85 matches the Trm112 family. The two sequence assignments support a candidate Iowa II complex. Neither record documents a physical interaction or a site-specific measurement of m2G10 in Iowa II. [PTHR13370 family assessment](../interpro/panther/PTHR13370/PTHR13370-review.yaml) [PANTHER topology](https://www.pantherdb.org/services/oai/pantherdb/treeinfo?family=PTHR13370) · [QuickGO annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=Q5CQ23)
+
+## Evidence for the candidate complex
+
+InterPro places the Trm11 N-terminal domain at residues 59–180 of Q5CQ23 and the Trm112 Pfam domain at residues 55–117 of A3FQ85. The PANTHER Trm112 subfamily match spans residues 7–124 of the 130-residue A3FQ85 record. Its first residue is flagged as nonterminal. These matches support the subunit assignments. The native interface and the complete N terminus of the cofactor have yet to be established. [InterPro match coordinates](trm11_trm112_trna_g10_methylation-domain-matches.tsv)
+
+A Europe PMC title and abstract search on 21 December 2026 found no Iowa II study of the interaction or the tRNA G10 product for these two loci. The search covered cgd5_4420, cgd2_2440, Q5CQ23, A3FQ85 and the names Trm11, Trm112, TRMT11 or TRMT112 together with Cryptosporidium. The interaction and G10 modification observed in human cells and budding yeast support the Iowa II prediction. [Human G10 study](https://pubmed.ncbi.nlm.nih.gov/37283053/) and [yeast complex study](https://pubmed.ncbi.nlm.nih.gov/19749381/)
