@@ -12,4 +12,12 @@ White and colleagues showed that loss of yeast Bud23 eliminates the modification
 
 TreeGrafter assigns Q5CSH5 to PTN000977953, the Plasmodium falciparum PF3D7_0522300 reference leaf in PTHR12734:SF0. Its ancestors include the alveolate node PTN001399188 and the eukaryotic node PTN000296553. The family tree contains no Cryptosporidium leaf. The August 2026 PAINT IBD file places rRNA guanine methyltransferase activity, rRNA processing and nucleolus gains at PTN000296553. The nucleolus gain has budding yeast, plant, human and kinetoplastid seeds (SGD:S000000643, AGI_LocusCode:AT5G57280, UniProtKB:O43709 and UniProtKB:Q583K3). This is evidence for an ancestral nucleolar association independent of the ARBA label. [PANTHER reference topology](https://www.pantherdb.org/services/oai/pantherdb/treeinfo?family=PTHR12734), [PAINT IBD assertions](https://data.pantherdb.org/ftp/downloads/paint/19.0/2026-08-28/IBD.gaf)
 
+The direct root-to-leaf path in the PANTHER 20 reference tree is PTN000296553 (Eukaryota) → PTN007588823 (Bikonts) → PTN008342634 (SAR/HA_supergroup) → PTN000977952 (Alveolata-Stramenopiles) → PTN001399188 (Alveolata) → PTN000977953 (PLAF7|Gene_ORFName=PF3D7_0522300|UniProtKB=C0H4F7). [PTHR12734 tree](https://www.pantherdb.org/services/oai/pantherdb/treeinfo?family=PTHR12734)
+
+The GO_Central record for the nucleolus gain at the root is reproduced below through the assigning group. [PAINT IBD GAF, 28 August 2026](https://data.pantherdb.org/ftp/downloads/paint/19.0/2026-08-28/IBD.gaf)
+
+```text
+PANTHER	PTN000296553	PTN000296553		GO:0005730	GO_REF:0000033	IBD	AGI_LocusCode:AT5G57280|UniProtKB:O43709|SGD:S000000643|UniProtKB:Q583K3	C			protein	taxon:2759	20170228	GO_Central
+```
+
 Budding yeast Bud23 localizes to the nucleolus, whereas immunofluorescence of endogenous human WBSCR22 showed a diffuse nuclear signal. Nuclear location is supported across these species. The ancestral PAINT gain supports possible nucleolar residence or passage in Iowa II, but the location of its methylation reaction is resolved only to the nucleus by comparison. Zorbas et al. reported a nucleocytoplasmic distribution for human WBSCR22 and TRMT112 (Figure 2). The Iowa II cytoplasm row derives from the UniProt subcellular-location vocabulary. Its source makes no finer cytoplasmic assignment. [PMID:18332120](https://pubmed.ncbi.nlm.nih.gov/18332120/), [PMID:24086612](https://pubmed.ncbi.nlm.nih.gov/24086612/), [Zorbas et al., Figure 2](https://www.lafontainelab.com/wp-content/uploads/Zorbas2015s.pdf#page=3)
