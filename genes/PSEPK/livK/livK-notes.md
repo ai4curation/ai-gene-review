@@ -9,3 +9,5 @@ Hoshino, Kose-Terai and Sato tested the five-component Bra system by reconstitut
 Native fitness measurements support a role in leucine and isoleucine utilization. Direct ligand binding, uptake rates and the substrate range of the assembled KT2440 transporter remain unmeasured.
 
 LivK matches the LIVAT receptor BraC. Purified BraC binds leucine, isoleucine and valine. Its ligand profile is broader than the SF3 subfamily name. [PMID:6767701, “The protein also bound alanine and threonine with lower affinity.”]
+
+The Bra complex also transports L-alanine and L-threonine. Native substrate-specific uptake has not been measured for this KT2440 subunit, so new process annotations are confined to the established branched-chain class. The existing LivH L-alanine process is retained as secondary by homology. [Reconstituted donor](https://pubmed.ncbi.nlm.nih.gov/1400443/)
