@@ -4,6 +4,8 @@
 
 Q5CXI8 is an Iowa II protein in the KsgA/Dim1 family of small-subunit rRNA adenine dimethylases. Its UniProt entry records the dimethylase family IPR011530, the rRNA adenine methylase N-terminal domain IPR020598 and PROSITE profile PS51689. The broader KsgA/Erm match alone would not identify the ribosomal subunit. [UniProt Q5CXI8](https://www.uniprot.org/uniprotkb/Q5CXI8/entry), [InterPro IPR011530](https://www.ebi.ac.uk/interpro/entry/InterPro/IPR011530/), [InterPro IPR020598](https://www.ebi.ac.uk/interpro/entry/InterPro/IPR020598/)
 
+UniProt flags the source whole-genome shotgun entry EAK89780.1 as preliminary. The binding-site coordinates refer to that deposited sequence. [UniProt Q5CXI8](https://www.uniprot.org/uniprotkb/Q5CXI8/entry)
+
 UniRule UR000413377 uses PS51689 to recognize the ribosomal RNA adenine N6-methyltransferase family and assigns rRNA adenine dimethylase activity as well as RNA binding. The binding consequent is GO:0003723 RNA binding. The methyltransferase consequent specifies the substrate of the chemical reaction. IPR020598 identifies the N-terminal domain of rRNA adenine methylases, and IPR011530 identifies the ribosomal RNA adenine dimethylase family. Both signatures support methylation as the relevant rRNA modification. [UniRule UR000413377](https://www.uniprot.org/unirule/UR000413377), [PROSITE PS51689](https://prosite.expasy.org/PS51689)
 
 ## Phylogenetic placement
