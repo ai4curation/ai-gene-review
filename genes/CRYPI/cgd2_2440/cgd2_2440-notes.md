@@ -6,6 +6,17 @@ A3FQ85 carries the Trm112 family signature IPR039127, the Trm112-like fold IPR00
 
 The TreeGrafter assignment PTN000299385 is the eukaryotic speciation node in PTHR12773:SF0. It contains human TRMT112, budding yeast Trm112 and alveolate homologs, including Plasmodium PF3D7_1407500. The reference tree contains no Cryptosporidium leaf. In the August 2026 PAINT IBD file, tRNA methyltransferase activator activity is gained at the parent node PTN000299384 with human Q9UI30 as the experimental seed. The snapshot records methyltransferase activator activity but has no IBD entry for either of the two RNA methylation process terms. The two Iowa II process rows cite TreeGrafter and can be checked against independent partner assays. [PANTHER family topology](https://www.pantherdb.org/services/oai/pantherdb/treeinfo?family=PTHR12773), [PAINT IBD assertions](https://data.pantherdb.org/ftp/downloads/paint/19.0/2026-08-28/IBD.gaf)
 
+The PF03966 model (Trm112p-like protein) matches residues 55–117 of the 130-residue A3FQ85 fragment. [InterPro alignment for A3FQ85](https://www.ebi.ac.uk/interpro/api/entry/pfam/PF03966/protein/uniprot/A3FQ85)
+
+In PANTHER 20, the Eukaryota speciation node PTN000299385 (PTHR12773:SF0) is a direct child of PTN000299384 (Archaea-Eukaryota). [PANTHER family tree](https://www.pantherdb.org/services/oai/pantherdb/treeinfo?family=PTHR12773)
+
+The PAINT records identify different donors for activator activity and complex membership. The source fields below run through the assigning group. [PAINT IBD GAF, 28 August 2026](https://data.pantherdb.org/ftp/downloads/paint/19.0/2026-08-28/IBD.gaf)
+
+```text
+PANTHER	PTN000299384	PTN000299384		GO:0141106	GO_REF:0000033	IBD	UniProtKB:Q9UI30	F			protein	taxon:	20240613	GO_Central
+PANTHER	PTN000299384	PTN000299384		GO:0043528	GO_REF:0000033	IBD	SGD:S000005329	C			protein	taxon:	20240613	GO_Central
+```
+
 ## What travels with the ortholog assignment
 
 In budding yeast, Trm112 binds Bud23 directly and stabilizes it. Loss of Trm112 impairs installation of m7G1575 in 18S rRNA. Crystal structures show the interface between coactivator and enzyme. The methyltransferase active site belongs to Bud23. The homologous human WBSCR22–TRMT112 complex supports conservation beyond yeast. Iowa II has a Bud23-family protein (Q5CSH5, cgd1_2680). This is a plausible partner for A3FQ85, although neither the interaction nor the Iowa II nucleotide position has been measured. [PMID:22493060](https://pubmed.ncbi.nlm.nih.gov/22493060/), [PMID:25489090](https://pubmed.ncbi.nlm.nih.gov/25489090/), [PMID:25851604](https://pubmed.ncbi.nlm.nih.gov/25851604/), [UniProt Q5CSH5](https://www.uniprot.org/uniprotkb/Q5CSH5/entry)
