@@ -7,3 +7,5 @@ Aleman's 2025 doctoral thesis abstract reports that purified PedA1 forms a dimer
 The export signal and the mature periplasmic binding-protein fold agree with the periplasmic assignment in both primary sources. Searches by PP_5538, A0A140FW92, PedA1 and PedA1A2BC identified these studies. The adjacent PQQ alcohol-oxidation module explicitly excludes lanthanide uptake. [Module scope](../../../modules/pseudomonad_lanthanide_switch_pqq_alcohol_oxidation.yaml)
 
 The metal-bound PedA1–PedA2 complex was observed in solution and crystals. No assay in the sources examined demonstrated that either periplasmic protein forms a stable complex with PedC. The importer architecture is a working hypothesis.
+
+The TIGR03863 signature places PedA1 in the PQQ-associated ABC substrate-binding protein family IPR022478. This adds sequence support for the proposed receptor role in the Ped system. Direct PQQ binding by PedA1 remains untested. [InterPro IPR022478](https://www.ebi.ac.uk/interpro/entry/InterPro/IPR022478/)
