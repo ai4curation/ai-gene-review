@@ -33,3 +33,7 @@ The primary studies and source datasets were examined manually. The Perplexity p
 The release-19 eukaryotic node contains 33 leaves. Of 29 current canonical sequences recovered, the following nonmammalian members retain SKL. ORYLA A0A3B3HAD6 SKL; DANRE Q567C7 SKL; CIOIN F6WJS0 SKL; NEMVE A7S1C8 SKL. Divergent termini include CHICK A0A8V0ZIT7 VLS and STRPU A0A7M7G9H7 TVQ. Four accessions did not resolve. The survey does not support narrowing the gain to mammals or a specific loss in the stramenopile branch.
 
 R-HSA-6809810 cites Das et al. for membrane association. This is the same guinea-pig fractionation used for the ortholog transfer. The import event places cargo in the matrix. No cited measurement establishes where within a human peroxisome the reductase reaction occurs.
+
+BOVIN G3X6L7 AKL. Of 29 resolved termini, 19 ended in AKL, SKL or ARL, one ended in PKL, and nine had other tripeptides. [Bovine PECR sequence](https://www.uniprot.org/uniprotkb/G3X6L7/entry)
+
+The aligned segments corresponding to the human dinucleotide-binding loop and catalytic Tyr–Lys region are GGATGIG / YNLTK in Q9BY49, GGLTGIG / QSLTQ in Q5A1C0, GGGTGIG / ENMSI in B8BZU4 and GGGTGIG / ENLGK in H3G759. PANTHER 19.0 alignment for PTHR24317, columns 25–31 and 179–183. These distant sequences preserve the glycine-rich loop but substitute at the position of the human catalytic tyrosine. Substrate specificity remains untested.
