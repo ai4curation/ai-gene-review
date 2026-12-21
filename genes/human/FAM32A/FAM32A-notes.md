@@ -21,3 +21,5 @@ The structural work identifies full-length OTAG-12b in P. In a separate study, e
 Human Q9Y421 is the experimental seed of both root gains. The PANTHER 19.0 tree and organism classification put it in SF10. The reviewed entries CSV and UniProt DR line assign the same accession to SF6. The family review identifies these source versions explicitly and assesses the human protein by accession. A splice-site phenotype in a fungal ortholog supports conservation outside animals. The opposite root branch contains several plant expansions. QuickGO records for Arabidopsis Q9SL91 and Q9FZ43 and poplar B9H7C0 inherit the two ancestral calls. They do not independently test spliceosome membership or nucleolar activity. [PMID:34555349](https://pubmed.ncbi.nlm.nih.gov/34555349/)
 
 The Falcon and Perplexity providers were unavailable. These notes document the manual primary-source review.
+
+Chen et al. (PMID:21339736) attribute growth suppression and apoptosis to hOTAG-12b in the isoform comparison but name hOTAG-12a in the inducible G2-arrest sentence. The growth finding records the comparative experiment. The G2 assignment remains ambiguous in the abstract.
