@@ -162,8 +162,9 @@ validate-rgd-mappings:
 	uv run linkml-validate -s "$(uv run python -c 'import sssom_schema,os;print(os.path.join(os.path.dirname(sssom_schema.__file__),"schema","sssom_schema.yaml"))')" -C "mapping set" projects/RGD_PATHWAY_ONTOLOGY/data/pw_go_curated.sssom.yaml projects/RGD_PATHWAY_ONTOLOGY/data/pw_go_mappings.sssom.yaml
 
 # Rhea-derived GOA rows (WITH/FROM names a RHEA id) that gene reviews override: writes
-# projects/RHEA/overrides/{rhea_overrides.tsv,RHEA-OVERRIDES-SUMMARY.md}. Needs OAK's GO SQLite
-# (~/.data/oaklib/go.db, fetched by `runoak -i sqlite:obo:go`) to split MODIFY rows by lineage.
+# projects/RHEA/overrides/{rhea_overrides.tsv,RHEA-OVERRIDES-SUMMARY.md}. Reads GO through OAK
+# (sqlite:obo:go) to split MODIFY rows by lineage, and fails rather than write a degraded report.
+# Regenerate in a dedicated refresh PR: the outputs depend on the whole review corpus.
 rhea-overrides *ARGS:
 	uv run python projects/RHEA/rhea_overrides.py {{ARGS}}
 
