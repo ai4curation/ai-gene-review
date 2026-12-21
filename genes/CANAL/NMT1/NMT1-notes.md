@@ -4,7 +4,7 @@ P30418 is the reviewed 451-residue SC5314 N-myristoyltransferase. The GOA extrac
 
 ## Native enzyme localization
 
-Search terms included Candida albicans NMT1, N-myristoyltransferase, native enzyme, cellular localization, cytosol and fractionation. Wiegand et al. purified Candida enzyme from clarified lysate (PMID:1569105). Removing cell debris does not separate cytosol from material released during lysis. The compartmentalization study specifically names S. cerevisiae (PMID:1544917). The Candida albicans NMT1 localization search recovered substrate-localization experiments and a Saccharomyces enzyme-localization study, but no measurement assigning endogenous Candida Nmt1 to a compartment.
+Search terms included Candida albicans NMT1, N-myristoyltransferase, native enzyme, cellular localization, cytosol and fractionation. Wiegand et al. produced the Candida enzyme in E. coli and purified the recombinant protein (PMID:1569105). That preparation establishes enzyme activity but cannot localize endogenous Candida Nmt1. The compartmentalization study specifically names S. cerevisiae (PMID:1544917). The Candida albicans NMT1 localization search recovered substrate-localization experiments and a Saccharomyces enzyme-localization study, but no measurement assigning endogenous Candida Nmt1 to a compartment.
 
 ## Protein targeting and structural evidence
 
