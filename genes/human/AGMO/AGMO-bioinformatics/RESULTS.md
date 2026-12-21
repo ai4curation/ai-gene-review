@@ -7,3 +7,5 @@ Run from the repository root against the retained PANTHER 19.0 release.
 ```sh
 uv run python genes/human/AGMO/AGMO-bioinformatics/histidine_columns.py
 ```
+
+Release-19 placement, from the two accession-matched leaves and their most recent common ancestor. Human Q6ZNB7 (PTN002502522, SF1) and C. elegans O17554 (PTN000492832, SF4) meet at PTN000492799 (Bilateria).
