@@ -14,4 +14,11 @@ The nine Aedes GOA records lack IBA evidence. Aedes KAT and yeast Bna3 (P47039) 
 
 ## Comparing acceptor assays
 
-Pyruvate was the reference condition for the 2002 comparison. Han and Li varied the concentration of each acceptor and observed inhibition with several, including glyoxylate. The two assays do not establish the most important acceptor in vivo. Figure 1 of the 2004 study reports this acceptor series. Its Table 1 measures amino-acid donors, generally with 2-oxobutanoate, a separate screen of substrate range. The pyruvate reaction is RHEA:65916 and has a proposed GO term in the review. [Fang et al., Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC2855842/) · [Han and Li, Figure 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC2855840/) · [Rhea 65916](https://www.rhea-db.org/rhea/65916)
+Pyruvate was the reference condition for the 2002 comparison. Han and Li varied the concentration of each acceptor and observed inhibition with several, including glyoxylate. The two assays do not establish the most important acceptor in vivo. Figure 1 of the 2004 study reports this acceptor series. Its Table 1 measures amino-acid donors, generally with 2-oxobutanoate, a separate screen of substrate range. The pyruvate reaction is RHEA:65916, one member of the acceptor series. [Fang et al., Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC2855842/) · [Han and Li, Figure 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC2855840/) · [Rhea 65916](https://www.rhea-db.org/rhea/65916)
+
+
+## Donor range and ontology scope
+
+The 2004 enzyme work reported amino-acid donor turnover, including cysteine, tyrosine, glutamine and methionine. The kinetic measurements establish activity in vitro. They do not identify a physiological role for each donor. The review therefore treats this range as in vitro substrate promiscuity and retains kynurenine conversion as the core. Glutamine, methionine and histidine compete with kynurenine, and cysteine changes from stimulation to inhibition with increasing concentration. [Han and Li](https://pubmed.ncbi.nlm.nih.gov/15556614/)
+
+On 2026-12-21 QuickGO searches for both “kynurenine aminotransferase” and “kynurenine transaminase” returned GO:0016212 and GO:0047315. Neither search identified a class for L-kynurenine with the full series of 2-oxo acid acceptors. GO:0140385 provides an amino-acid-specific parent for the proposed grouping. The pyruvate normalization point in Fang et al. does not establish a preferred acceptor in vivo. [Amino acid transaminase activity](https://www.ebi.ac.uk/QuickGO/term/GO:0140385)
