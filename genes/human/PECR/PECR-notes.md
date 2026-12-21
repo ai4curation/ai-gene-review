@@ -36,4 +36,11 @@ R-HSA-6809810 cites Das et al. for membrane association. This is the same guinea
 
 BOVIN G3X6L7 AKL. Of 29 resolved termini, 19 ended in AKL, SKL or ARL, one ended in PKL, and nine had other tripeptides. [Bovine PECR sequence](https://www.uniprot.org/uniprotkb/G3X6L7/entry)
 
-The aligned segments corresponding to the human dinucleotide-binding loop and catalytic Tyr–Lys region are GGATGIG / YNLTK in Q9BY49, GGLTGIG / QSLTQ in Q5A1C0, GGGTGIG / ENMSI in B8BZU4 and GGGTGIG / ENLGK in H3G759. PANTHER 19.0 alignment for PTHR24317, columns 25–31 and 179–183. These distant sequences preserve the glycine-rich loop but substitute at the position of the human catalytic tyrosine. Substrate specificity remains untested.
+PANTHER 19.0 coordinate check using the PTHR24317 release alignment and full leaf sequences. FamilyAlignment.embedding maps each match column onto its full sequence. column_of_position maps the human ranges 25–31 and 179–183 to one-based columns 25–31 and 179–183. This numerical coincidence holds for the human anchor. Each line below gives the native coordinates in its own release sequence. All reported mappings were unambiguous.
+
+    Q9BY49 | GGATGIG at 25,26,27,28,29,30,31 | YNLTK at 179,180,181,182,183
+    Q5A1C0 | GGLTGIG at 14,15,16,17,18,19,20 | QSLTQ at 173,174,175,176,177
+    B8BZU4 | GGGTGIG at 12,15,16,17,18,19,20 | ENMSI at 166,167,168,169,170
+    H3G759 | GGGTGIG at 5,6,7,8,9,10,11 | ENLGK at 162,163,164,165,166
+
+The column corresponding to Q9BY49 Tyr179 contains Tyr in 11 of 33 eukaryotic leaves. All 11 belong to Eutheria (PTN000672865), which also contains a pig sequence with Cys at that position. The diatom has two unaligned native residues between positions 12 and 15. UniProt assigns the human proton-acceptor role by similarity (ECO:0000250). Substitution at this site informs the depth of the transfer but does not establish inactivity of an individual homolog.
