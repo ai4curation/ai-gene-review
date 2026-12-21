@@ -11,3 +11,7 @@ Manual literature searches in Europe PMC for alkylglycerol monooxygenase, TMEM19
 QuickGO comparator check for GO:0044269 (exact GO ID): zero records globally or for mouse Q8BS35 and rat A0JPQ8. The same query returned two human AGMO annotations for GO:0046485 as a positive control. The proposed glycerol ether catabolism annotation rests on direct substrate cleavage and the GO definition, independently of this term’s current usage.
 
 The mouse IMP study measured changes in molecular species. Its data do not establish triglyceride synthesis flux. Reactome places the ether-cleavage event within a larger pathway, but the human enzyme catalyzes cleavage. Both triglyceride biosynthesis rows are over-annotated. The E137A kinetic result in PMID:22220568 supports an interaction with the BH4 cofactor. An independent binding function was not measured, so BH4 dependence remains part of the catalytic reaction.
+
+On 2026-12-21 the QuickGO ontology term endpoint returned GO:0044269 itself, named glycerol ether catabolic process, with isObsolete=false. In the release-19 tree the human and nematode AGMO orthologs meet at PTN000492799 (Bilateria). The two lipid phenotypes support placement of the process there. The molecular reaction remains unresolved at the root.
+
+The Results of PMC2922233 describe individually substituted histidines and comparable expression in the mutant series (Fig. S6B–C). Swiss-Prot Q6ZNB7 attaches a combined-mutant qualifier to each feature. The gene review records the requested record-level correction.
