@@ -13,3 +13,5 @@ PP_2418 is the first native sequence recovered with CbtJ when all KT2440 protein
 The long predicted export signal includes an internal methionine before the hydrophobic segment. The transcription start mapped by D’Arrigo et al. does not identify the translated start codon. Both candidate starts preserve the signal sequence.
 
 KEGG links KT2440 to the late cobalamin pathway M00122. The organism-to-module export does not list complete corrin-ring modules M00924 or M00925, although individual early-pathway orthologs include PP_4829 (K02229) and PP_3763 (K02228). These assignments do not establish de novo synthesis or obligate salvage. The B12 leader is compatible with more than one cargo. [KEGG module links](https://rest.kegg.jp/link/module/ppu) and [KT2440 ortholog assignments](https://rest.kegg.jp/link/ko/ppu)
+
+The PP_2418 review cites locus, alignment and PAINT observations from the [shared PP_2417–PP_2418 analysis](../PP_2417/PP_2417-bioinformatics/RESULTS.md).
