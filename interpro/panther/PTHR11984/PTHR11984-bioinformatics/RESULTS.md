@@ -51,14 +51,17 @@ window is residues 48-59.
 ## Findings (`docking_cysteines.tsv`)
 
 **1. The docking architecture is family-wide: 468 of 497 sequences (94.2%) carry
-both extracellular cysteine triplets.** Twenty-six of the 37 subfamilies are at
-100%, including every subfamily carrying a PAINT assertion at a descendant node:
-`SF33` GAP JUNCTION ALPHA-1 PROTEIN (27/27), `SF46` GAP JUNCTION BETA-2 PROTEIN
-(26/26), `SF13` GAP JUNCTION ALPHA-5 PROTEIN (23/23), `SF19` GAP JUNCTION
-ALPHA-8 PROTEIN (23/23), `SF65` GAP JUNCTION BETA-3 PROTEIN (18/18), `SF5` GAP
-JUNCTION DELTA-3 PROTEIN (16/16), `SF23` GAP JUNCTION BETA-6 PROTEIN (12/13),
-`SF42` GAP JUNCTION ALPHA-6 PROTEIN (2/2) and `SF113` GAP JUNCTION PROTEIN
-(2/2).
+both extracellular cysteine triplets.** Thirty-two of the 37 subfamilies are at
+100%, and seven of the eight subfamilies that sit below a descendant PAINT node
+are among them: `SF33` GAP JUNCTION ALPHA-1 PROTEIN (27/27), `SF46` GAP
+JUNCTION BETA-2 PROTEIN (26/26), `SF13` GAP JUNCTION ALPHA-5 PROTEIN (23/23),
+`SF19` GAP JUNCTION ALPHA-8 PROTEIN (23/23), `SF5` GAP JUNCTION DELTA-3 PROTEIN
+(16/16), `SF42` GAP JUNCTION ALPHA-6 PROTEIN (2/2) and `SF113` GAP JUNCTION
+PROTEIN (2/2). The eighth is `SF23` GAP JUNCTION BETA-6 PROTEIN at 12/13, whose
+single exception is the chimpanzee `H2R0Q7`. The eight are the subfamilies named
+in the `top_subfamilies` lists of the six non-root PAINT nodes in
+`PTHR11984-tree-nodes.yaml`; `SF65` GAP JUNCTION BETA-3 PROTEIN is at 100%
+(18/18) but carries no assertion at a descendant node.
 
 **2. The tunicate branch retains the docking cysteines, so the root placement is
 supported by sequence and not only by its vertebrate seeds.** Of the 17 *Ciona*
