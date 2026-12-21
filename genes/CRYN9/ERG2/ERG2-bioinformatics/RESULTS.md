@@ -17,3 +17,5 @@ leaves
 PTN001280229 CRYNJ|EnsemblGenome=CNA08290|UniProtKB=Q5KMZ5
 
 ```
+
+The Dikarya GO:0000247 IBD is dated 20251127. The H99 GOA extract includes a TreeGrafter GO:0006696 row dated 20260727 with the descendant PTN001280229 as its WITH value. Neither the four GOA rows nor the two UniProt GO cross-references include GO:0000247.
