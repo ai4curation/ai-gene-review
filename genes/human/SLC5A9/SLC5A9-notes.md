@@ -35,39 +35,49 @@ SGLT4 is an electrogenic Na+-coupled sugar symporter whose defining substrate is
   core-function support here is quoted from the curated UniProt FUNCTION/CATALYTIC
   text (which carries ECO:0000269|PubMed:15607332), not invented.
 
-## Annotation decisions (14 GOA rows)
+## Annotation decisions (14 GOA rows + 2 NEW)
 
-- **Core MF — ACCEPT**: GO:0005402 carbohydrate:monoatomic cation symporter
-  activity (IEA ARBA; the Na+/sugar symport mechanism, substrate-agnostic, the
-  best-fitting core term since there is no mannose:Na+ symporter term),
-  GO:0015149 hexose transmembrane transporter activity (IEA; correct hexose
-  substrate class, complementary substrate-specificity axis).
+- **Core MF — NEW**: GO:0140929 mannose:sodium symporter activity. D-mannose is
+  SGLT4's primary, defining substrate, and the entry carries a curated experimental
+  catalytic activity for Na+/D-mannose symport (RHEA:75475,
+  ECO:0000269|PubMed:15607332). GO:0140929 is the exact substrate-specific term —
+  the same one GOA already carries for the paralogous SGLT5 (SLC5A10) — so it is
+  asserted as a NEW IC row and used as the core MF, rather than stopping at the
+  generic GO:0005402. (The GOA GO:0005402 ARBA row's own evidence stops at the
+  generic term, so it is not MODIFYed; the specific term is added as NEW.)
+- **Core BP — NEW**: GO:0015761 mannose transmembrane transport (IC), matching the
+  mannose symport activity.
+- **MF — ACCEPT**: GO:0015149 hexose transmembrane transporter activity (IEA;
+  correct hexose substrate class, complementary substrate-specificity axis covering
+  the fructose/glucose secondary substrates too).
 - **CC — ACCEPT**: GO:0005886 plasma membrane (IBA/IEA/TAS).
-- **BP — ACCEPT**: GO:0008645 hexose transmembrane transport (TAS; the core
-  hexose/mannose transport process), GO:0035725 sodium ion transmembrane transport
-  (IEA; the Na+ leg of symport).
+- **BP — ACCEPT**: GO:0035725 sodium ion transmembrane transport (IEA; the Na+ leg
+  of symport).
 - **KEEP_AS_NON_CORE**: GO:0005362 low-affinity D-glucose:sodium symporter activity
   (TAS Reactome). D-glucose is only a weak/"possibly" secondary substrate; mannose
   is primary, so glucose-specific symport is a genuine but peripheral activity.
-- **TOO_GENERAL**: GO:0015370 solute:sodium symporter activity (parent of the
-  asserted GO:0005402/GO:0005362 symporter branch), GO:0022857 transmembrane
-  transporter activity (IBA + IEA), GO:0016020 membrane (IEA), GO:0055085
-  transmembrane transport (IEA).
+- **TOO_GENERAL**: GO:0005402 carbohydrate:monoatomic cation symporter activity
+  (IEA ARBA; generic parent of the asserted GO:0140929), GO:0008645 hexose
+  transmembrane transport (TAS; parent of the asserted GO:0015761), GO:0015370
+  solute:sodium symporter activity, GO:0022857 transmembrane transporter activity
+  (IBA + IEA), GO:0016020 membrane (IEA), GO:0055085 transmembrane transport (IEA).
 - **MARK_AS_OVER_ANNOTATED**: GO:0070062 extracellular exosome (HDA urinary-exosome
   MS dragnet; same rationale as SGLT2/SGLT5).
 
 ## Ontology checks (OLS, 2026-12-21)
 
-- GO:0005402 carbohydrate:monoatomic cation symporter activity ancestors:
-  carbohydrate transmembrane transporter (GO:0015144), solute:monoatomic cation
-  symporter (GO:0015294), symporter activity (GO:0015293), secondary active /
-  active transmembrane transporter, transmembrane transporter activity (GO:0022857).
-  It is NOT under GO:0015370 solute:sodium symporter — so GO:0015370 is TOO_GENERAL
-  via the separately-asserted GO:0005362 (low-affinity glucose:Na+ symporter), which
-  IS in the sodium-symporter branch, not via GO:0005402.
+- GO:0140929 mannose:sodium symporter activity is a descendant of GO:0005402
+  carbohydrate:monoatomic cation symporter activity AND of GO:0015370 solute:sodium
+  symporter activity (same ancestry confirmed for SGLT5). So asserting GO:0140929:
+  (i) makes GO:0005402 TOO_GENERAL (its generic parent), and (ii) makes GO:0015370
+  TOO_GENERAL via a Na+-specific descendant (together with GO:0005362, also under
+  GO:0015370).
+- GO:0005402 itself is NOT under GO:0015370 (it sits under carbohydrate transporter
+  GO:0015144 and solute:cation symporter GO:0015294, not the Na+-specific branch);
+  the GO:0015370 TOO_GENERAL verdict therefore rests on GO:0140929 and GO:0005362,
+  not on GO:0005402.
 
 ## core_functions
 
-MF GO:0005402 carbohydrate:monoatomic cation symporter activity; location
-GO:0005886 plasma membrane; directly_involved_in GO:0008645 hexose transmembrane
-transport.
+MF GO:0140929 mannose:sodium symporter activity; location GO:0005886 plasma
+membrane; directly_involved_in GO:0015761 mannose transmembrane transport.

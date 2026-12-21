@@ -37,6 +37,19 @@ substrates are **D-mannose and D-fructose** (not glucose).
   **not** cited by any GOA row; core-function support here is quoted from the
   curated UniProt FUNCTION/CATALYTIC text (which carries their ECO:0000269 tags).
 
+### Isoform caveat (dominant renal isoform is transport-dead)
+
+UniProt curates FUNCTION/CATALYTIC/kinetics explicitly as "[Isoform 1]" — the
+displayed canonical isoform A0PJK1-1 (synonym IF2), which is the transport-active
+form. Isoform 2 (A0PJK1-2, synonym IF3) lacks residues 187-213 (VSP_029417) and
+"[Isoform 2]: Appears to have no transporter activity" (ECO:0000269|PubMed:22212718),
+yet is "The most abundant isoform expressed in kidney" (PubMed:22212718). So the
+single most abundant renal splice form does NOT carry the sugar-transport function;
+organ-level transport depends on the relative abundance of the minor isoform 1.
+Captured in `functional_isoforms` (SLC5A10_TRANSPORT_ACTIVE / _TRANSPORT_DEAD) and
+summarised in the top-level description. All transport/MF rows reviewed below
+describe the active isoform 1.
+
 ## Annotation decisions (18 GOA rows)
 
 - **Core MF — ACCEPT**: GO:0140929 mannose:sodium symporter activity (IBA + IEA;
