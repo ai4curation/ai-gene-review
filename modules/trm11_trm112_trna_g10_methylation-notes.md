@@ -38,6 +38,12 @@ QuickGO lists PTN001001184 as the TreeGrafter match for Q5CQ23. In the PANTHER v
 
 ## Evidence for the candidate complex
 
-InterPro places the Trm11 N-terminal domain at residues 59–180 of Q5CQ23 and the Trm112 Pfam domain at residues 55–117 of A3FQ85. The PANTHER Trm112 subfamily match spans residues 7–124 of the 130-residue A3FQ85 record. Its first residue is flagged as nonterminal. These matches support the subunit assignments. The native interface and the complete N terminus of the cofactor have yet to be established. [InterPro match coordinates](trm11_trm112_trna_g10_methylation-domain-matches.tsv)
+InterPro reports a PF25904 match at residues 59–180 of the 501-residue Q5CQ23 sequence. [InterPro match](https://www.ebi.ac.uk/interpro/api/entry/pfam/PF25904/protein/uniprot/Q5CQ23)
+
+InterPro reports a PF03966 match at residues 55–117 of the 130-residue A3FQ85 sequence. [InterPro match](https://www.ebi.ac.uk/interpro/api/entry/pfam/PF03966/protein/uniprot/A3FQ85)
+
+InterPro reports a PTHR12773:SF0 match at residues 7–124 of the 130-residue A3FQ85 sequence. [InterPro match](https://www.ebi.ac.uk/interpro/api/entry/panther/PTHR12773/protein/uniprot/A3FQ85)
+
+The N terminus of A3FQ85 is flagged as incomplete. The matches support the two subunit assignments. The interface between the Iowa II proteins remains unmeasured.
 
 A Europe PMC title and abstract search on 21 December 2026 found no Iowa II study of the interaction or the tRNA G10 product for these two loci. The search covered cgd5_4420, cgd2_2440, Q5CQ23, A3FQ85 and the names Trm11, Trm112, TRMT11 or TRMT112 together with Cryptosporidium. The interaction and G10 modification observed in human cells and budding yeast support the Iowa II prediction. [Human G10 study](https://pubmed.ncbi.nlm.nih.gov/37283053/) and [yeast complex study](https://pubmed.ncbi.nlm.nih.gov/19749381/)
