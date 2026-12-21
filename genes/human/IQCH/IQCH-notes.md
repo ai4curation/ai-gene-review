@@ -1,0 +1,7 @@
+# IQCH
+
+Two human studies separate partner identity from the sperm phenotype. Proximity ligation detects IQCH near calmodulin in human sperm. Super-resolution microscopy places IQCH around the flagellar axoneme. Thermophoresis and motif deletion test binding directly. The first patient carried variants in both IQCH and MAP7D3. A second family with IQCH loss and a mouse knockout support an independent contribution to sperm function. Neither the human phenotype nor the flagellar localization identifies a motor activity. [PMID:37520705](https://pubmed.ncbi.nlm.nih.gov/37520705/) · [PMID:39028117](https://pubmed.ncbi.nlm.nih.gov/39028117/)
+
+The mouse speckle study concerns developing spermatocytes and spermatids. The Ensembl transfer traces to the mouse IDA for Q9D2K4, whereas the human helical flagellar signal is from mature sperm. Changes in transcript isoforms do not establish IQCH as a catalytic splicing factor. The original NYD-SP5 expression paper proposed several domains and did not assay their predicted reactions. [PMID:36975404](https://pubmed.ncbi.nlm.nih.gov/36975404/) · [PMID:15897968](https://pubmed.ncbi.nlm.nih.gov/15897968/)
+
+The configured gene deep-research provider was unavailable. Manual searches used IQCH, NYD-SP5, calmodulin, sperm flagellum and nuclear speckles. The PANTHER 19.0 family has no committed PAINT slice, and the phylogeny generator returned no assertion nodes.
