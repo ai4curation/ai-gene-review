@@ -30,3 +30,8 @@ Existing Falcon research, figures and publication caches remain unedited. Self-a
 Original InterPro signature text checked on 2026-12-19 at https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR007046/: "binds and makes a direct interaction with the core RNA polymerase"
 
 FEBA retrieval failed because neither a local database nor the remote data source was reachable; no fitness artifact was written. This is not evidence of no fitness phenotype.
+
+## 2026-12-21 — review follow-up
+
+Database quotations now cite GO:0032993 and InterPro directly rather than mutable notes. The sources are https://www.ebi.ac.uk/QuickGO/term/GO:0032993 and https://www.ebi.ac.uk/interpro/entry/InterPro/IPR007046/. These externally checked database excerpts are not certified by cached-publication quote matching.
+The inherited core-RNAP-binding NEW row is IDA, superseding the earlier IC decision: PMID:19570137 directly reconstitutes functional holoenzyme, and Table 2 identifies pVI903 as encoding KT2440 sigmaN. The uncached primary excerpt uses supporting_text_fulltext on that PMID. The closed-complex mechanism and broader outputs are restored to the description. [PMID:34859548](https://enviromicro-journals.onlinelibrary.wiley.com/doi/full/10.1111/1462-2920.15857) tests KT2442 and its rpoN deletion derivative MRB149 in FleQ-dependent flagellar regulation; this is lineage evidence, not an occupancy map. TOL-plasmid-associated aromatic regulation remains explicitly bounded. No confirmed defect is asserted for IPR007046: InterPro2GO annotates whole proteins using diagnostic signatures, so a domain name alone does not invalidate a whole-protein DNA-binding mapping.

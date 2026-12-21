@@ -26,3 +26,11 @@ An independent annotation-reviewer consultation checked both genes and corrected
 The merged batch-6 checkout was verified and retired through Orca before intake. Allocation before this batch was approximately **20.58 GB**, with two unfinished workstreams. This batch uses one new Orca-managed sparse checkout based on `b8ff6e9f12dc20ae01bb3e74d8ed6a018661f3ed`, bringing the count to **three** (coordinator, calibration PR, nitrogen batch). Shared Git and the retained runtime are counted once; these are allocated-file measurements, not APFS physical free-space recovery.
 
 At delivery, allocation is **22,457,272 KiB (23.00 GB)** across those three workstreams, including the complete research-client checkout and four retained uvx client environments as a conservative accounting boundary.
+
+## 2026-12-21 review follow-up
+
+The RpoN core-RNAP-binding proposal now uses IDA, superseding the IC decision above: purified KT2440-sequence sigmaN and core RNAP reconstitute functional holoenzyme. Its full-text excerpt cites PMID:19570137 directly. Database excerpts cite InterPro/GO directly; cached-quote validation no longer treats locally copied notes as source verification. Restored the closed-complex mechanism and broader lineage-bounded flagellar and plasmid-associated aromatic outputs. Added nitrogen acquisition/assimilation pathway context to the NtrC sidecar and corrected the RpoN history sections list, which never represented a sidecar edit.
+
+The ACCEPT/MODIFY advisory comes from the `inconsistent_review_actions` check in `src/ai_gene_review/validation/validator.py`, not the declarative action-consistency YAML. Original evidence-source specificity remains the reason for the differing actions. Generic DNA-complex assignments remain over-annotated rather than removed; no wrong-gene allegation follows. The IPR007046 mapping is not declared defective merely because its diagnostic domain binds RNAP.
+
+Revalidation: both genes and the expanded sidecar pass; 69 cached quotations verify, with seven externally checked GO/InterPro excerpts reported unchecked and no failed or missing-source quotes. The uncached PMID:19570137 full-text excerpt is separately marked and not included in that automated count.

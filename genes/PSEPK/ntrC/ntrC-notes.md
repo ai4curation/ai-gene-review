@@ -27,3 +27,8 @@ Existing Falcon research and downloaded publications are preserved verbatim. The
 Original InterPro signature text checked on 2026-12-19 at https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR002078/: "This entry represents the whole ATP-binding domain, including the ATP-binding motif A and the motif B."
 
 FEBA retrieval failed because neither a local database nor the remote data source was reachable; no fitness artifact was written. This is not evidence of no fitness phenotype.
+
+## 2026-12-21 — review follow-up
+
+Database quotations now cite GO:0032993 and InterPro directly rather than mutable notes. The sources are https://www.ebi.ac.uk/QuickGO/term/GO:0032993 and https://www.ebi.ac.uk/interpro/entry/InterPro/IPR002078/. These externally checked database excerpts are not certified by cached-publication quote matching.
+Annotation summaries now state biological claims; source-specific rationale remains in reason. The sidecar records nitrogen acquisition and assimilation as regulated pathway context.
