@@ -84,3 +84,11 @@ hUTP5 | WDR43 | Q15061 | 13 | 11
 NOL11 | Q9H8H0 | 8 | 4
 
 hUTP15 | Q8TED0 | 7 | 3
+
+## Prieto and McStay, human UTP4
+
+[Primary article, Figure 4C and Discussion](https://pmc.ncbi.nlm.nih.gov/articles/PMC1948859/)
+
+> Depletion of UTP4 has no negative effect on transcription
+
+> Antibodies against two of them (UTP4 and UTP10) demonstrate that the endogenous proteins colocalize within the FC/DFC
