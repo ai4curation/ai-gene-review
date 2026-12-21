@@ -68,10 +68,16 @@ GO:0016324 (apical) are therefore legitimately supported.
   by human ENT2 was quite efficient at an acidic pH of 5.5"]. KEEP_AS_NON_CORE — a
   genuine but peripheral, pH-dependent extension of the substrate range (the N68K
   variant reduces urate uptake while leaving nucleoside/nucleobase transport intact).
-- **Nicotinamide** has been reported as an ENT-family transported substrate in recent
-  literature (for ENT1, Rhea:RHEA:86679 / PubMed:39885119); an ENT2-specific source was
-  not independently verified here, so this is noted only as a possible substrate
-  extension and is not asserted as an annotation or core function.
+- **Nicotinamide** is a genuine curated ENT2 substrate: UniProt (Q14542) records
+  "Also mediates nicotinamide uptake supporting homeostasis and modulating its
+  biological activities (PubMed:39885119)" (ECO:0000269|PubMed:39885119) and a
+  curated catalytic activity nicotinamide(out) = nicotinamide(in) (Rhea:RHEA:86679,
+  ECO:0000269|PubMed:39885119). It is a genuine but peripheral substrate-range
+  extension, not a core function. The paralogous ENT1 (SLC29A1) review proposes a
+  free-nicotinamide transporter term (`proposed_new_terms`: "nicotinamide
+  transmembrane transporter activity") from the identical curated evidence; ENT2
+  carries the same RHEA:86679 / PubMed:39885119 support and is a second supporting
+  member for that term request, so it is not re-proposed here.
 
 ## HNP36 nucleolar splice form (isoform Q14542-2)
 
