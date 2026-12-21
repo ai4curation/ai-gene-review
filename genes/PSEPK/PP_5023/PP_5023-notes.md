@@ -1,0 +1,5 @@
+# PP_5023 in KT2440
+
+The PP_5023 TreeGrafter graft PTN002413074 is the PA5075 leaf (Q9HUA8). Its GO-slim fields include amino acid transport, neutral amino acid transporter activity and plasma membrane. The five native membrane helices and adjacent receptor and ATPase fit the GlnP-like permease assignment. [PMID:3027504, “periplasmic glutamine-binding protein”]
+
+Seven of 13 GlnH residues within 4 Å of glutamine in 1WDN are identical in PP_5024. H156 aligns to Y191, G119 to T154 and Y185 to L220. [PMID:9571045, “glutamine ligand is located in the cleft between the two domains”] On glutamine as sole nitrogen source, the PP_5024 scores were +0.175 and +0.097 and the PP_5023 scores were −0.065 and +0.020. Searches by PP_5023, PP_5024, Q88D05, Q88D06, KT2440, glutamine binding and uptake identified no direct native binding or uptake measurement. Perplexity was unavailable. The [locus analysis](../PP_5024/PP_5024-bioinformatics/RESULTS.md) records the manual literature, structure and fitness checks.
