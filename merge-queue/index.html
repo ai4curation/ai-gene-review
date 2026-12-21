@@ -791,22 +791,26 @@ applies. Existing approval and <code>test (3.12)</code> branch protection remain
 <p><code>Build and test</code> handles <code>merge_group</code> with the same required check name. The paths
 filter understands the merge group, so changed-gene, prediction and reference
 checks use integration changes. Every group also runs the complete test suite,
-example tests, automation checks, all gene schemas, module/family checks and history
-validation. Validation-infrastructure changes retain full gene validation.
-Repo-wide literature/ontology revalidation and upstream PAINT verification retain
-their scheduled/manual coverage. This avoids refetching all literature per merge.</p>
-<p>Validation and tests run concurrently in the <code>validation (3.12)</code> and
-<code>suite (3.12)</code> jobs, each with its own checkout. Both use the same path rules in
-<code>.github/ci-path-filters.yaml</code>. The test job skips dependency setup when no tests
-are selected; merge groups always run the full suite. Only the validation job
-saves ontology, PANTHER and UniProt data caches; the test job can restore them
-but cannot publish data modified by fixtures.</p>
-<p>The final <code>test (3.12)</code> job retains the existing branch-protection context and
-requires <strong>both</strong> jobs to succeed. It runs even if a worker fails, is cancelled,
-or is skipped, and rejects all those outcomes. No branch-protection setting
-needs to change. Splitting adds a second checkout and runner, trading some
-Actions minutes for a shorter critical path; compare merge-group wall time
-before and after rollout rather than adding the two job durations.</p>
+example tests, automation checks, all gene schemas and history validation.
+Module and family checks are scoped to what the integration diff can break
+(<code>just validate-modules-changed</code> and <code>just validate-families-changed</code>, selected by
+<code>src/ai_gene_review/validation/ci_scope.py</code>): changed modules and modules that
+mention a changed module, gene, family, PTN, reference or file; every stage for
+families whose own folder or cited PTN nodes changed; and, for changed genes, the
+family/gene cross-check of their families plus their residue checks. Code,
+configuration, dependency and PANTHER-artifact changes select everything.
+Validation-infrastructure changes retain full gene, module and family validation.
+Repo-wide literature/ontology revalidation, full module and family validation and
+upstream PAINT verification retain their scheduled/manual coverage. This avoids
+refetching all literature per merge.</p>
+<p>Validation and tests run in one job, <code>test (3.12)</code>, as in dismech: one runner and
+one checkout, validation steps first, then the test suite. Its matrix keeps the
+existing branch-protection context, so no branch-protection setting needs to
+change. The path rules in <code>.github/ci-path-filters.yaml</code> are read once. Ontology,
+PANTHER and UniProt caches are restored with <code>actions/cache/restore</code> and saved
+explicitly, once per key, after validation and before the test suite, so fixtures
+cannot publish modified data. A failing validation step skips the test suite of
+that run.</p>
 <p>Superseded PR and main-push runs are cancelled. Integration, scheduled and manual
 runs have unique concurrency groups. Queue CI failure is blocking; GitHub removes
 the failing entry.</p>
@@ -845,11 +849,9 @@ earn review/check approval again. Already queued PRs are left alone by the agent
    Before creating it, check for an existing <code>merge-queue-main</code> rule to avoid duplicates.</li>
 <li>Verify an approved PR enters the queue, receives <code>test (3.12)</code> on its merge-group
    SHA, and merges after success. Watch queue-build duration, ejections and Actions
-   backlog when tuning concurrency. Eight groups can use up to sixteen runners
-   for <code>validation (3.12)</code> and <code>suite (3.12)</code>. Each short-lived <code>test (3.12)</code>
-   gate starts only after both workers finish, so it does not add a third
-   simultaneous runner per group. Superseded builds still finishing and other
-   Actions workloads can consume additional runners.
+   backlog when tuning concurrency. Eight groups can use up to eight runners for
+   <code>test (3.12)</code>. Superseded builds still finishing and other Actions workloads
+   can consume additional runners.
    Earlier failures or queue jumps can require rebuilding later speculative groups.</li>
 </ol>
 <p>The eight-build rollout relies on GitHub's native merge-queue checks:
