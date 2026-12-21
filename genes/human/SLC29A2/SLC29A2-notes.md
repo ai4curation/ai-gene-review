@@ -68,8 +68,10 @@ GO:0016324 (apical) are therefore legitimately supported.
   by human ENT2 was quite efficient at an acidic pH of 5.5"]. KEEP_AS_NON_CORE — a
   genuine but peripheral, pH-dependent extension of the substrate range (the N68K
   variant reduces urate uptake while leaving nucleoside/nucleobase transport intact).
-- **Nicotinamide** is also reported as a transported substrate in recent literature;
-  noted here as a substrate extension, not asserted as a core function.
+- **Nicotinamide** has been reported as an ENT-family transported substrate in recent
+  literature (for ENT1, Rhea:RHEA:86679 / PubMed:39885119); an ENT2-specific source was
+  not independently verified here, so this is noted only as a possible substrate
+  extension and is not asserted as an annotation or core function.
 
 ## HNP36 nucleolar splice form (isoform Q14542-2)
 
@@ -97,9 +99,15 @@ neurotransmitter MF/BP terms are ACCEPT.)
 
 ## Ontology note (GO:0015395)
 
-For the paralog reviews (SLC29A1/ENT1 and SLC29A4/PMAT) the equilibrative core MF is
-asserted as GO:0015395 "nucleoside transmembrane transporter activity, down a
-concentration gradient". I confirmed via OLS (2026-12-20) that GO:0015395 is a live,
-non-obsolete term with that exact label. SLC29A2's equilibrative activity is here
-carried at the GO:0005337 rows already present in GOA rather than re-asserted as a
-NEW GO:0015395 row, since the GO:0005337 evidence for ENT2 is abundant and direct.
+GO:0015395 "nucleoside transmembrane transporter activity, down a concentration
+gradient" was confirmed via OLS (2026-12-20) to be a live, non-obsolete term with that
+exact label. This ENT2 review asserts GO:0015395 as a `NEW` IC row (the inference that
+ENT2's defining equilibrative, Na+-independent, down-concentration-gradient mechanism is
+the specific refinement of the abundant GO:0005337 nucleoside-transporter-activity
+evidence) and uses GO:0015395 as the core molecular function in `core_functions`. The
+parallel ENT1 review (SLC29A1) likewise asserts GO:0015395 as a NEW IC core MF.
+
+PMAT (SLC29A4) is the contrasting case: it is a monoamine/organic-cation transporter
+whose core MFs are GO:0008504 (monoamine transmembrane transporter activity) and
+GO:0015651 (quaternary ammonium group transmembrane transporter activity), with only a
+non-core adenosine activity (GO:0015211); GO:0015395 is not asserted for PMAT.
