@@ -82,4 +82,4 @@ UniProt P04049, human. HGNC:9829. RAF-family (TKL) Ser/Thr kinase; paralogs BRAF
 
 ## 2026-12-20 · ROCK2 and cell migration
 
-Ehrenreiter et al. tested Raf1-deficient mouse keratinocytes and fibroblasts. ROCK2 was hyperactive and mislocalized. The rescue separates RAF1's role in migration from its kinase activity. The authors report that “reintroduction of either WT or kinase-dead Raf-1 in knockout fibroblasts rescues their defects in shape and migration.” The human TAS is a synthesis of this evidence. [Ehrenreiter et al., 2005](https://pmc.ncbi.nlm.nih.gov/articles/PMC2171799/)
+Raf-1 loss impaired mouse fibroblast migration and altered ROCK2 localization. Kinase-dead rescue supports a binding-dependent motility role [PMID:15753127 "reintroduction of either WT or kinase-dead Raf-1 in knockout fibroblasts rescues their defects in shape and migration"]. Matallanas et al. identify the motility function in their synthesis [PMID:21779496 "the regulation of cell motility and differentiation by controlling the activity of Rok-α"]. The attribution to PMID:16649144 remains open.
