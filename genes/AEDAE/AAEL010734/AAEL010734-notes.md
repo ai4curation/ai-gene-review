@@ -16,8 +16,15 @@ The Q16S21 GOA export contains ten annotations and no IBA. The two TreeGrafter r
 
 ## Accession and cuticle evidence on re-review
 
-The 2011 Introduction names EAT37247 as the investigated protein. Figures 3–5 and the accompanying Results assign the aldehyde identification to EAT37246 and infer EAT37247 activity. UniProt's experimental attribution therefore needs confirmation against the expressed construct. The two proteins differ at residue 235. [Vavricka et al.](https://pubmed.ncbi.nlm.nih.gov/21283636/)
+The 2011 Introduction names EAT37247 as the investigated protein. Figures 3–5 and the accompanying Results assign the aldehyde identification to EAT37246 and infer EAT37247 activity. UniProt's experimental attribution therefore needs confirmation against the expressed construct. The paper reports an Asn/Tyr difference at position 235 in its historical protein sequences. [Vavricka et al.](https://pubmed.ncbi.nlm.nih.gov/21283636/)
 
 The larval paper ties XM_001661007 to its qPCR assay. It gives no accession for the dsRNA fragment, leaving paralog specificity open. Its description of cuticle composition and layer defects supports chitin-based cuticle development. The later adult TEM result also shows a thinner endocuticle after AeDHPAAS knockdown. [Chen et al., 2019](https://pubmed.ncbi.nlm.nih.gov/31234914/) · [Chen et al., 2025](https://pubmed.ncbi.nlm.nih.gov/40368886/) · [Archived RefSeq](https://www.ncbi.nlm.nih.gov/nuccore/XM_001661007.2)
 
 The PANTHER entries place Q16S21 and the Drosophila amd seed P18486 in SF60. That supports the placement query while the Aedes leaf is absent from the PAINT export. [PTHR11999 entries](../../../interpro/panther/PTHR11999/PTHR11999-entries.csv)
+
+
+## Mapping the reported isolates to Q16S21
+
+In the deposited Q16S21 sequence, residues 82, 83 and 195 are Phe, Tyr and Asn, respectively. Position 235 is Asn. These positions use one-based numbering in the gene-folder UniProt sequence. PMID:40368886 distinguishes the synthase from the conventional decarboxylase at the first three positions. This supports the synthase annotation independently of the 2011 construct label.
+
+In the 2011 Results, both EAT37246 and EAT37247 are mapped to AAEL010735 in the same sentence. The authors describe Asn235 for EAT37246 and Tyr235 for EAT37247, yet Q16S21 carries Asn235 and has an EAT37247.1 cross-reference. Sequence identity at that position alone cannot identify the expressed construct. Checking the original accession versions and construct record would clarify the experimental evidence code. [2011 product study](https://pubmed.ncbi.nlm.nih.gov/21283636/) [2025 comparison](https://pubmed.ncbi.nlm.nih.gov/40368886/)
