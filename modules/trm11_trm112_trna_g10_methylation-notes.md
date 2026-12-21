@@ -38,6 +38,8 @@ QuickGO lists PTN001001184 as the TreeGrafter match for Q5CQ23. In the PANTHER v
 
 ## Evidence for the candidate complex
 
+In human cells, the TRMT11 interface variant was less abundant than wild-type TRMT11. Its methylation phenotype therefore includes a possible effect on protein stability. The independent TRMT112 depletion experiment supports a cofactor requirement for the mitochondrial tRNA-Trp substrate. Both experiments concern the human complex. [Primary study, Figure 4](https://pubmed.ncbi.nlm.nih.gov/42689413/)
+
 InterPro reports a PF25904 match at residues 59–180 of the 501-residue Q5CQ23 sequence. [InterPro match](https://www.ebi.ac.uk/interpro/api/entry/pfam/PF25904/protein/uniprot/Q5CQ23)
 
 InterPro reports a PF03966 match at residues 55–117 of the 130-residue A3FQ85 sequence. [InterPro match](https://www.ebi.ac.uk/interpro/api/entry/pfam/PF03966/protein/uniprot/A3FQ85)
