@@ -161,6 +161,12 @@ _ensure-aro:
 validate-rgd-mappings:
 	uv run linkml-validate -s "$(uv run python -c 'import sssom_schema,os;print(os.path.join(os.path.dirname(sssom_schema.__file__),"schema","sssom_schema.yaml"))')" -C "mapping set" projects/RGD_PATHWAY_ONTOLOGY/data/pw_go_curated.sssom.yaml projects/RGD_PATHWAY_ONTOLOGY/data/pw_go_mappings.sssom.yaml
 
+# Rhea-derived GOA rows (WITH/FROM names a RHEA id) that gene reviews override: writes
+# projects/RHEA/overrides/{rhea_overrides.tsv,RHEA-OVERRIDES-SUMMARY.md}. Needs OAK's GO SQLite
+# (~/.data/oaklib/go.db, fetched by `runoak -i sqlite:obo:go`) to split MODIFY rows by lineage.
+rhea-overrides *ARGS:
+	uv run python projects/RHEA/rhea_overrides.py {{ARGS}}
+
 # Validate the curated RHEA->GO gap-fill mapping set (projects/RHEA/rhea2go.sssom.yaml):
 # (1) SSSOM structural validation, then (2) GO term/label validation on the regenerated nested file.
 validate-rhea-mappings:
