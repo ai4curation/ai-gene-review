@@ -1,0 +1,5 @@
+# PP_4302 in Pseudomonas putida KT2440
+
+PP_4302 carries the UT-family signature and a multipass membrane topology. Levin et al. measured urea permeation and solved the structure of the D. vulgaris homolog. Their screen included a P. putida homolog, but the functional measurements in Figure 1 were on dvUT. The KT2440 protein retains both threonines in the central constriction. [PMID:19865084, “each subunit contains a continuous membrane-spanning pore”] [Filter alignment and fitness results](PP_4302-bioinformatics/RESULTS.md)
+
+Searches for PP_4302, Q88EZ8 and KT2440 with urea, transport and permeability identified an expression screen and genome-wide growth data. I found no assay measuring native PP_4302 flux. PP_4302 has near-zero fitness scores in both published urea-nitrogen samples. The native contribution to urea uptake in the presence of the separate UrtABCDE importer remains uncertain. [PMID:38323821] [Published fitness tables](https://github.com/fModules/putida-code/tree/f68ee007573255e9ef2fc63385037a79620d983d/data/raw_data)
