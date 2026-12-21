@@ -1,0 +1,5 @@
+# KT2440 PP_2955
+
+The two C-terminal helices and CorA-like cytoplasmic domain support a predicted inner-membrane metal transporter. On 2026-12-21 the Europe PMC query `("PP_2955" OR Q88IP4) AND (metal OR magnesium OR cobalt OR transport)` returned no records. I found no assay on the KT2440 protein that identified a substrate, a direction of transport or a coupling ion. The native fitness screen measures growth. [Sequence, topology and fitness comparison](PP_2955-bioinformatics/RESULTS.md)
+
+Salmonella CorA mediated magnesium influx and efflux when tested independently of MgtA and MgtB. [PMID:2670893, “mediating both efflux and influx of Mg2+”] Dalmas et al. located the selectivity site on the extracellular side in T. maritima CorA. The aligned PP_2955 tripeptide is GMS, despite a GMN elsewhere in its sequence. [PMID:24516146, “Gly312 and Asn314”] In P. aeruginosa, CmaX retained broad divalent-metal transport with a GIN filter. [PMID:34175341, “CmaX readily transports Zn2+, Mg2+, Cd2+, Ni2+ and Co2+ ions”] These measurements make magnesium a candidate but do not establish the physiological substrate of PP_2955 or exclude cobalt and zinc.
