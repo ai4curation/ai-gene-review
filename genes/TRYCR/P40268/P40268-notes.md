@@ -22,4 +22,4 @@ The UniProt record carries an InterPro H1/H5 classification and a PRINTS signatu
 
 Falcon and Perplexity were unavailable. I searched PubMed and Europe PMC by the C2 accession and by T. cruzi histone H1 with chromatin, nucleosome or nuclear localization. The sequence, reconstitution and microscopy papers above answer different parts of the annotation question.
 
-The kept nucleosome assembly term (GO:0006334) already entails chromatin organization through nucleosome organization (GO:0034728). The functional summary retains the observed packing of existing filaments. Chromosome organization (GO:0006323, alternate identifier) and mitotic chromosome condensation (GO:0030261) would extend the species-level reconstitution result to whole chromosomes.
+The kept nucleosome assembly term (GO:0006334) already entails chromatin organization through nucleosome organization (GO:0034728). The functional summary retains the observed packing of existing filaments. Chromosome organization (GO:0006323, alternate identifier) and chromosome condensation (GO:0030261) would extend the species-level reconstitution result to whole chromosomes.
