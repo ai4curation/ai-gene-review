@@ -1,0 +1,18 @@
+# PP_1843 and experimentally studied CorA channels
+
+PP_1843 is a 323-residue KT2440 protein with two predicted C-terminal membrane helices at 266–285 and 297–317. A global alignment with Thermotoga maritima CorA (Q9WZ31) places the GMN pore motif at PP_1843 residues 284–286. The T. maritima M1 magnesium-site residues D89 and D253 align to PP_1843 D63 and D225. In the homolog these aspartates come from neighboring subunits. Their conservation supports an intersubunit metal-binding site in PP_1843. The native oligomeric state, metal occupancy and gating transitions have not been measured. [Target sequence](https://www.uniprot.org/uniprotkb/Q88LT4/entry) · [CorA structure](https://pubmed.ncbi.nlm.nih.gov/16598263/) · [M1 site](https://pubmed.ncbi.nlm.nih.gov/30293964/)
+
+| Comparator | Identical/aligned residue pairs with PP_1843 |
+| --- | ---: |
+| T. maritima CorA (Q9WZ31) | 112/316 |
+| S. Typhimurium CorA (P0A2R8) | 81/283 |
+| KT2440 PP_2955 (Q88IP4) | 56/274 |
+| KT2440 CmaX (Q88L50) | 79/293 |
+
+PTN008207578 is an internal horizontal-transfer node in PTHR46494:SF1. Its four descendant accessions are Q9ADA0, Q9FBK1, O50455 and Q8P8A8. The node's GO-slim display includes magnesium binding, magnesium transport and plasma membrane. The GOA rows identify this node as the TreeGrafter source of the cobalt claims as well. That placement is evidence of family membership. The experimental evidence for the two metals comes from the CorA homologs compared above. [PANTHER tree](https://www.pantherdb.org/services/oai/pantherdb/treeinfo?family=PTHR46494)
+
+In S. Typhimurium, Snavely et al. measured magnesium influx and efflux through CorA. Eshaghi et al. found sites for magnesium and cobalt in the cytoplasmic domain of T. maritima CorA. Xia et al. reported preferential cobalt uptake in their assay. A later study of the same T. maritima protein argued that cobalt permeability could be incidental to magnesium transport. The studies agree that a CorA pore can accommodate cobalt. They do not establish cobalt as the normal substrate of PP_1843. Magnesium transport is the strongest physiological inference. [Native Salmonella transport](https://pubmed.ncbi.nlm.nih.gov/2670893/) · [Metal-bound structure](https://pubmed.ncbi.nlm.nih.gov/16857941/) · [Cobalt-selectivity study](https://pubmed.ncbi.nlm.nih.gov/21454699/) · [Subsequent magnesium-channel study](https://pubmed.ncbi.nlm.nih.gov/30293964/)
+
+The Borchert et al. dataset contains 332 growth-fitness measurements for PP_1843. The extremes were −1.016 with propanediamine as nitrogen source (set29IT004) and +0.382 with glucose and p-coumaric acid (set100IT012). These are growth measurements. Neither extreme identifies the metal that crosses the membrane or a binding constant. [Primary study](https://pubmed.ncbi.nlm.nih.gov/38323821/) · [Dataset revision f68ee00](https://github.com/fModules/putida-code/tree/f68ee007573255e9ef2fc63385037a79620d983d/data/raw_data)
+
+Run `python compare_cora.py records/ treeinfo.json raw_data/` using Biopython. Supply the four UniSave flat files named by accession, the PANTHER tree linked above and the two CSV files from the linked data revision. The script reads the target from its own gene folder. It uses global BLOSUM62 alignments with gap opening −10 and extension −0.5. [Q9WZ31 v152](https://rest.uniprot.org/unisave/Q9WZ31?versions=152&format=txt) · [P0A2R8 v116](https://rest.uniprot.org/unisave/P0A2R8?versions=116&format=txt) · [Q88IP4 v101](https://rest.uniprot.org/unisave/Q88IP4?versions=101&format=txt) · [Q88L50 v108](https://rest.uniprot.org/unisave/Q88L50?versions=108&format=txt)
