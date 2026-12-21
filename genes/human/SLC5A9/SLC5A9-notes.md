@@ -31,9 +31,12 @@ SGLT4 is an electrogenic Na+-coupled sugar symporter whose defining substrate is
   plasma membrane, not apical PM — contrast SGLT2).
 - Tissue: small intestine, kidney and liver.
 - Key functional paper is PubMed:15607332 (Tazawa et al. 2005, SGLT4
-  characterisation); it is **not** cached and **not** cited by any GOA row, so the
-  core-function support here is quoted from the curated UniProt FUNCTION/CATALYTIC
-  text (which carries ECO:0000269|PubMed:15607332), not invented.
+  characterisation); it is cached **abstract-only** (publications/PMID_15607332.md)
+  and **not** cited by any GOA row. The abstract gives the substrate rank order
+  (D-mannose >> glucose > fructose = 1,5AG > galactose) and confirms direct mannose
+  uptake; it is quoted directly on the NEW GO:0140929 / GO:0015761 rows and the
+  core function, alongside the curated UniProt FUNCTION/CATALYTIC text (which
+  carries ECO:0000269|PubMed:15607332).
 
 ## Annotation decisions (14 GOA rows + 2 NEW)
 
