@@ -8,4 +8,4 @@ Che et al. detected PP_2264 by proteomics and reported increased abundance in Cr
 
 Glycerol is the leading substrate prediction. The contribution of the native ABC system to glycerol uptake and the ligand specificity of PP_2264 have not been measured.
 
-PP_2264 supplies substrate recognition. The PP_2262–PP_2263 permeases and adjacent ATPases perform ATP-coupled translocation. Glycerol specificity remains a comparative prediction, so separate substrate and mechanism terms suffice until native measurements establish their combination.
+PP_2264 supplies substrate recognition. The PP_2262–PP_2263 permeases and adjacent ATPases perform ATP-coupled translocation. Glycerol specificity remains a comparative prediction, so the annotations retain the existing substrate and mechanism terms. The proposed ABC-type glycerol activity names the combined reaction demonstrated in the VF39SM donor.

@@ -39,3 +39,5 @@ PP_2263 is deposited as a sugar ABC permease. IPR050901 names a binding-protein-
 PP_2264 is deposited as a periplasmic sugar-binding protein. IPR050490 names a solute-binding family and PTHR43649:SF33 names the YtcQ polysaccharide-binding subfamily. [UniProtKB Q88KM6](https://www.uniprot.org/uniprotkb/Q88KM6/entry)
 
 The classifier names motivate a sugar alternative. The GlpV, YtcQ and UgpB comparisons above distinguish the experimentally supported glycerol-system match from family membership.
+
+The glycerol assignment transfers at the level of the assembled importer: both permeases and the receptor match the corresponding VF39SM proteins in conserved order, and the donor system has measured glycerol uptake. These are whole-protein comparisons. Neither the GlpV ligand pocket nor binding by isolated KT2440 PP_2264 was tested. In KT2440, GlpF already supports glycerol uptake, and the neighboring glycerol catabolic genes of the donor are absent. The contribution of this locus across glycerol concentrations remains unknown. [Ding et al.](https://pubmed.ncbi.nlm.nih.gov/22343359/)
