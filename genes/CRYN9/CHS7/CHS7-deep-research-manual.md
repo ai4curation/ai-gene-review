@@ -1,0 +1,7 @@
+# H99 Chs7 evidence
+
+Banks et al. grouped Chs7 and Chs2 in class III by conserved catalytic-domain sequence. Their results attribute the major vegetative chitosan phenotype to Chs3 and Csr2. The sequence-based transfer from H99 Chs3 concerns synthesis of the chitin precursor. Direct turnover by isolated H99 Chs7 remains unmeasured in these reports. Lenardon et al. reproduce the class assignments in Table 1. [Banks et al.](https://doi.org/10.1128/EC.4.11.1902-1912.2005) · [Lenardon et al.](https://doi.org/10.1016/j.mib.2010.05.002)
+
+Rodrigues et al. compared capsule measurements with scanning electron micrographs. Across their panel of eight synthase mutants, capsule size changed, but Chs7 was the exception to the conspicuous changes in surface architecture. These observations concern the consequences of altered wall synthesis. They do not identify the site of Chs7 catalysis. [Rodrigues et al.](https://doi.org/10.1016/j.tcsw.2018.05.002)
+
+H99 Chs7 belongs to the same subfamily as the A. nidulans ChsB protein that Fukuda et al. observed at forming septa. The PAINT septum node includes that protein among its experimental seeds. Searches using CNAG_02217, CHS7, Cryptococcus, localization and septum found comparative localization evidence but no direct imaging of native H99 Chs7. [Fukuda et al.](https://pubmed.ncbi.nlm.nih.gov/19411617/) · [PANTHER evidence](CHS7-bioinformatics/RESULTS.md)

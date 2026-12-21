@@ -1,0 +1,5 @@
+# ActP-II (PP_2797)
+
+Henríquez et al. report 68% identity to E. coli ActP and propose a longer-chain acid or related derivative as another possible substrate. Acetate did not preferentially induce PP_2797 relative to succinate. Its pooled acetate fitness scores remained near zero at both 5 and 20 mM. These observations leave the physiological substrate unresolved. The data support a membrane carrier for carboxylates. [KT2440 expression and sequence comparisons](https://doi.org/10.3390/microorganisms9081558), [E. coli acetate uptake assay](https://pubmed.ncbi.nlm.nih.gov/14563880/), [KT2440 pooled fitness](../actP-I/actP-I-bioinformatics/RESULTS.md)
+
+TreeGrafter cites PTN000213750 for both this paralog and PP_3272. The PTHR48086 PAINT table gives P32705 as the acetate donor at the annotated ancestral node PTN000213736. The two KT2440 proteins can differ in substrate specificity despite sharing a graft. The PP_3272 phenylacetate phenotype does not identify the substrate of PP_2797. [PAINT snapshot](../../../interpro/panther/PTHR48086/PTHR48086-paint.tsv), [PP_3272 experiment](https://doi.org/10.1016/j.mec.2019.e00119)

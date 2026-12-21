@@ -116,7 +116,7 @@ def test_github_warning_property_escape_includes_commas_and_colons():
 
 def test_workflow_runs_warning_as_advisory_pr_check():
     workflow = yaml.safe_load((ROOT / ".github/workflows/main.yaml").read_text())
-    steps = workflow["jobs"]["validation"]["steps"]
+    steps = workflow["jobs"]["test"]["steps"]
     step = next(s for s in steps if s.get("name") == "Warn about shared files")
 
     assert "github.event_name == 'pull_request'" in step["if"]
