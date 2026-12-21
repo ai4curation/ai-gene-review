@@ -2,7 +2,9 @@
 
 PF3D7_1344800 encodes the aspartate carbamoyltransferase in the second step of de novo pyrimidine biosynthesis. Carbamoyl phosphate donates the carbamoyl group to L-aspartate. The resulting N-carbamoyl-L-aspartate supplies dihydroorotase. This is the same reaction represented by the aspartate carbamoyltransferase element of the pyrimidine module. [3D7 protein record](https://www.uniprot.org/uniprotkb/A0A5K1K910/entry) · [Pyrimidine module](../../../modules/de_novo_pyrimidine_synthesis.yaml)
 
-Lunev et al. report the reaction, the 2.5 Å structure and a catalytic interface between adjacent chains of the crystallized homotrimer. The structure is of a truncated protein. The authors describe a lack of evidence for a regulatory domain. The structures and the reaction support a catalytic oligomer. They do not identify an additional regulatory subunit or establish the composition or location of the native assembly in parasites. [Primary study, PMID:27380369](https://pubmed.ncbi.nlm.nih.gov/27380369/) · [PDB 5ILQ](https://www.rcsb.org/structure/5ILQ)
+In 2016, Lunev et al. modeled the truncated PfATC as a homotrimer. They measured reduced catalytic activity after changing active-site residues. Native electrophoresis and light scattering also supported oligomerization of the recombinant construct in solution. The authors had no evidence at that time for a separate regulatory domain. The oligomeric state of endogenous full-length PfATC remains unresolved. [Lunev et al., PMID:27380369](https://pmc.ncbi.nlm.nih.gov/articles/PMC4933002/) · [PDB 5ILQ](https://www.rcsb.org/structure/5ILQ)
+
+In 2022, Wang et al. measured carbamoyl-aspartate production by PfATC. Enzyme inhibition and ligand-bound structures identified an allosteric pocket on PfATC itself. This is evidence for allosteric inhibition of the enzyme in vitro. The experiments do not identify a physiological ligand or an accessory regulatory subunit. [Wang et al., PMID:36195578](https://pmc.ncbi.nlm.nih.gov/articles/PMC9585585/)
 
 ## What the six electronic rows support
 
@@ -12,7 +14,7 @@ The 3D7 protein record assigns PF3D7_1344800 to UniPathway UPA00070 at reaction 
 
 > UniPathway:UPA00070 UMP biosynthesis via de novo pathway > GO:'de novo' UMP biosynthetic process ; GO:0044205
 
-[GOA UniPathway mapping](https://ftp.ebi.ac.uk/pub/databases/GO/goa/external2go/unipathway2go) · [3D7 protein record](ATC-uniprot.txt)
+[Verbatim source row used for the annotation](ATC-unipathway2go.txt) · [GOA UniPathway mapping](https://ftp.ebi.ac.uk/pub/databases/GO/goa/external2go/unipathway2go) · [3D7 protein record](ATC-uniprot.txt)
 
 The bacterial PyrB review also retains the ring-synthesis and UMP pathways and questions a separate amino-acid-binding or amino acid metabolism role. It marks GO:0016743 TOO_GENERAL. Here I retain the chemical class because the shared-domain mapping identifies the type of group transferred, while the acceptor-specific evidence is on a different row. [Pseudomonas PyrB](../../PSEPK/pyrB/pyrB-ai-review.yaml)
 
