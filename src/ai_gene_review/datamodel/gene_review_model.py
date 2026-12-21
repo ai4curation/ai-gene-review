@@ -1372,7 +1372,7 @@ class GOBiologicalProcessEnum(str):
 
 class GOCellularLocationEnum(str):
     """
-    A cellular location term in the GO ontology (excludes protein-containing complexes)
+    A cellular location term in the GO ontology: a descendant of GO:0110165 cellular anatomical entity or of GO:0044423 virion component, the two branches GORULE:0000061 allows with located_in / is_active_in / colocalizes_with. Excludes protein-containing complexes (GO:0032991), which take part_of.
     """
     pass
 
