@@ -3,7 +3,7 @@
 
 Connexin hemichannel docking depends on six invariant extracellular cysteines,
 three in the first extracellular loop (E1) and three in the second (E2), which
-form three inter-hemichannel disulfide bonds. Their canonical spacing is
+form three intrachain E1-E2 disulfide bonds that brace the docking surface. Their canonical spacing is
 three spaced cysteines clustered within a short span of each loop; the exact
 spacing differs between subfamilies, so this script clusters rather than
 pattern-matches and reports the spacing it observes.

@@ -64,7 +64,9 @@ JUNCTION DELTA-3 PROTEIN (16/16), `SF23` GAP JUNCTION BETA-6 PROTEIN (12/13),
 supported by sequence and not only by its vertebrate seeds.** Of the 17 *Ciona*
 proteins in `PTHR11984:SF53` GAP JUNCTION PROTEIN, **15 carry an E1 triplet
 inside the canonical window and 10 carry both triplets**. The retained E1
-triplets sit at the same positions as the human references, residue for residue:
+triplets sit at the same positions as the human references, residue for residue
+(`H2XQL4` is the member carrying both triplets, at 53, 60 and 64 in E1 and 169,
+174 and 180 in E2, and is the exemplar the family review cites):
 `F7AX69` and `H2XJX2` at 53, 60, 64 (identical to GJB2 and GJB3), `F6QCF4`,
 `F6WH66` and `H2XK19` at 52, 59, 63. Of the seven *Ciona* proteins without both
 triplets, five have the canonical E1 and no E2 triplet, one (`H2XKC5`, 190 aa)
