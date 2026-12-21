@@ -33,3 +33,5 @@ The reviewed Dictyostelium discoideum homolog Q54P59 has a predicted signal pept
     FT   TRANSMEM        158..178
 
 Primary studies were examined manually. The Perplexity research provider was unavailable.
+
+PMID:32878247 reports calcium-dependent ALG-2 binding to SARAF and suppression of its ubiquitination in transfected cells. The BioPlex association cited in its introduction is the same screen as the underlying association rows. PMID:22464749 assigns a regulatory role to the luminal domain, while PMID:34705029 describes the cytosol-facing domain in slow inactivation through STIM1. These results distinguish a role in regulation from the physical site of STIM1 engagement.
