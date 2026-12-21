@@ -21,3 +21,5 @@ ELP5 was recovered with ELP4 in both the targeted co-immunoprecipitation and the
 The PANTHER 19.0 tree has 110 leaves in one subfamily. Four seeds bracket the root for holoenzyme membership. The two wobble-modification seeds are fungal, but independent measurements in human ELP4-variant fibroblasts and Arabidopsis Elongator mutants support the broader placement. The plant sulfur-modification readout is downstream of Elongator’s own reaction. For the cytoplasm gain the human protein is itself the seed. Human localization is well supported; the site-of-activity claim across the entire family is unresolved. [PMID:20080602](https://pubmed.ncbi.nlm.nih.gov/20080602/), [PMID:31076779](https://pubmed.ncbi.nlm.nih.gov/31076779/) and [PMID:35698786](https://pubmed.ncbi.nlm.nih.gov/35698786/)
 
 Falcon and Perplexity were unavailable. These notes record the manual primary-source review.
+
+Glatt et al. described ATP-dependent tRNA binding by the yeast Elp456 ring. Mammalian binding measurements support a nucleotide-dependent change in affinity. Coupling that change to tRNA release from Elp123 remains a mechanistic model (PMID:22343726, PMID:36617428).
