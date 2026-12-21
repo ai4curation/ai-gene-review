@@ -1,0 +1,7 @@
+# LTV1 curation notes
+
+Two human cryo-EM models resolve the interface between LTV1 and the 18S portion of pre-rRNA. This is the basis for the proposed small ribosomal subunit rRNA binding activity. Earlier LTV1 affinity purifications on their own establish particle membership. The 12 partner-specific GOA rows remain separate, including a proximity experiment with RPS3 and a kinase-substrate assay with CSNK2A1. [Nucleoplasmic structures](https://pubmed.ncbi.nlm.nih.gov/36321656/) · [LTV1-tagged particles](https://pubmed.ncbi.nlm.nih.gov/27530427/) · [Human IntAct interactions](https://www.ebi.ac.uk/intact/interactions?query=Q96GA3)
+
+The generic consistency check flags the two cytoplasm rows. Both observations are retained biologically: microscopy resolves the diffuse component to cytosol, while the SL-0086 mapping itself stops at cytoplasm. This documented difference accounts for the draft status.
+
+Two broad annotations can be refined using their original evidence. Human control epidermis shows a diffuse cytosolic component alongside unresolved granules. The zebrafish ortholog used for the ISS directly affects 18S processing and the abundance of the 40S subunit. Nuclear export remains a supported contribution, although experiments separating Ltv1 export from pre-40S export leave a dedicated receptor role open. [Human Figure 4](https://pubmed.ncbi.nlm.nih.gov/34999892/) · [Zebrafish Figure 6](https://pubmed.ncbi.nlm.nih.gov/34692673/) · [Yeast export-signal study](https://pubmed.ncbi.nlm.nih.gov/25213169/)
