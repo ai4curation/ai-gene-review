@@ -167,3 +167,37 @@ empty and has been removed. Not relaunched a third time. No OpenScientist hypoth
 exists for this gene; only the gene deep research completed. p.Pro87Leu, p.Ala107Thr and
 p.His275Asp remain unexplained by the structural analysis, as stated in RESULTS.md, and no
 annotation action depends on them.
+
+## 2026-12-18: reconciliation with the merged dismech entry
+
+The dismech session re-read the merged review against its merged disease entry and raised four
+points. All four were checked against the cached papers and adopted.
+
+- Mitochondrial result. The description said cells lacking PLPHP "show reduced activity of
+  PLP-dependent enzymes, including mitochondrial transaminases". That was not measured. The
+  measured result is [PMID:37451483 "in the mitochondrial fraction, PLP tended to be higher (lower in cytosolic fraction and total cell lysate), while PMP was strongly decreased"],
+  and the transaminase effect is the authors' inference
+  [PMID:37451483 "suggesting impaired activity of mitochondrial"]. The description now says so,
+  and also carries the 2016 counter-result on fibroblasts
+  [PMID:27912044 "fibroblasts showed excessive PLP accumulation"].
+- PDXP epistasis. The knowledge gap listed shielding, delivery, PNPO regulation and RNA binding
+  as equally open. They are not: in human cells without PLPHP, PLP hydrolysis to pyridoxal is
+  increased and lowering PDXP reverses the PLP loss
+  [PMID:37451483 "PDXP knockdown using siRNA for 48 h (Fig. 6B) had an effect comparable to PDXP inhibition, that is, cellular PLP concentration was increased to values similar to the control cells"].
+  The gap boundary now puts "the cell needs PLPHP to keep PLP from PDXP-dependent hydrolysis" on
+  the established side. My reading: this shows the requirement, not that bound PLP is shielded
+  directly, so direct shielding stays open. Delivery stays open and is weakened for the human
+  protein by [PMID:31825581 "We did not observe an over-representation of PLP-DEs among the PLPBP-binding proteins"].
+- p.Tyr69Cys. A disease allele that was PLP-saturated and thermally stable in one study
+  [PMID:31825581 "Y69C and R41Q mutants are fully saturated with PLP after purification"], against
+  less PLP in the other (PMID:29689137). If the first is right, PLP binding is not sufficient
+  for function. Recorded in the gap as a lead and added to the reconstitution experiment.
+- Module note. It said the family has no known catalytic or carrier activity. In vitro PLP
+  transfer is reported for E. coli, Salmonella and Arabidopsis members (PMID:36218140,
+  PMID:42045118, PMID:38954500), so the note now says that, and says why no carrier activity is
+  put on the annoton. The PLPHP-PDXP epistasis is noted there too, with no causal edge.
+
+No molecular function, process or core location changed. Separately, a rule added to the
+repository after this review merged (projects/CYTOPLASM.md) makes cytoplasm never ACCEPT on a
+eukaryotic protein; the three GO:0005737 rows are now TOO_GENERAL because cytosol and
+mitochondrion are asserted on their own rows.
