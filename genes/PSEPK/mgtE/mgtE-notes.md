@@ -1,0 +1,5 @@
+# mgtE (PP_4471), Pseudomonas putida KT2440
+
+The 480-residue protein carries a bacterial MgtE signature, two CBS domains and a five-helix membrane region. In the HB8 homolog, Hattori et al. resolved a dimer and a pore containing Asp432. Their later electrophysiology identified magnesium as the permeant ion. The alignment places Asp464 in the last KT2440 membrane helix at the corresponding position. [PMID:17700703, “conserved Asp 432 within the pore”] [PMID:19798051, “highly Mg(2+)-selective channel gated by Mg(2+)”] [Sequence comparison](mgtE-bioinformatics/RESULTS.md)
+
+I searched Europe PMC for PP_4471 and for mgtE with KT2440, and checked locus-specific searches for magnesium transport. The iJN1463 reconstruction assigns magnesium diffusion to PP_4471 or PP_1843. This is a gene–reaction rule, so it cannot distinguish the two proteins experimentally. I found no KT2440 PP_4471 single-channel recording or magnesium-uptake assay in those sources. The direction and threshold of magnesium-dependent regulation in this strain remain inferences from the HB8 homolog. [KT2440 model reaction MG2tpp](https://biggdata.ucsd.edu/models/iJN1463/reactions/MG2tpp)
