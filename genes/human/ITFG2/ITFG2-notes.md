@@ -6,7 +6,7 @@ Wolfson and colleagues detected ITFG2 in the four-protein KICSTOR complex and sh
 
 The nucleoplasm and cytosol projections use mouse Itfg2 as the donor (Q91WI7, PMID:23997217). The available abstract documents intracellular localization. The human atlas dataset reports vesicles as the main location and scores the additional Golgi call as uncertain. Human nucleoplasmic and soluble cytosolic pools are unresolved. [PMID:23997217; HPA ENSG00000111203]
 
-Two independent coimmunoprecipitation studies associated ITFG2 and OTUD3. In Li et al., Fig. 1F includes ITFG2 and Fig. 2A distinguishes it from KPTN, the substrate whose ubiquitination responds to OTUD3. The interaction identity is retained here and in the row reviews. [PMID:33961781; PMID:38288086]
+UniProt records OTUD3 as a physical partner of ITFG2. Li et al. identify KPTN as the substrate for OTUD3. The interaction record does not assign that substrate role to ITFG2. [PMID:38288086, "OTUD3 serves as a deubiquitinase for KPTN."]
 
 The two IMP records for negative regulation of TORC1 signaling both cite Wolfson et al. UniProt and ComplexPortal assigned them separately. The gene review preserves both entries.
 
