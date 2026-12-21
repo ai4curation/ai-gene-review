@@ -10,11 +10,13 @@ Jaciuk et al. measured binding of purified human and mouse ELP456 to mouse alani
 
 An exact-term QuickGO search for GO:0000049 retrieved a human ELP5 IBA (Q8TE02), no human ELP4 row (Q96EB1), and a yeast Elp6 IDA (Q04868, PMID:22343726). The human proposal rests on the mammalian binding assay. GO places the term under RNA binding. The production GO-CAM index had no ELP6 entry.
 
+Glatt et al. also measured basal ATP hydrolysis by the yeast ring. Mutations in yeast Elp5 or Elp6 reduced that activity. The mammalian binding experiments measure ATP-dependent affinity, leaving the human subunit contributions to hydrolysis unresolved. [Glatt et al., Fig. 3, PMID:22343726](https://doi.org/10.1038/nsmb.2234)
+
 ## Localization and cell migration
 
-Bolukbasi et al. studied the fly protein Poly and also imaged endogenous human HsPoly in HeLa cells. Figure 7 shows insulin-dependent enrichment around the nucleus. The authors describe rapamycin-sensitive nuclear relocalization. Human Protein Atlas antibody HPA064545 independently identifies nucleoplasm and cytosol in PC-3, SH-SY5Y and U2OS cells. Nuclear localization alone does not establish nuclear tRNA modification. [Bolukbasi et al., PMID:22645656](https://pmc.ncbi.nlm.nih.gov/articles/PMC3352090/) and [Human Protein Atlas ELP6 imaging](https://v26.proteinatlas.org/ENSG00000163832-ELP6/subcellular)
+Bolukbasi et al. used rabbit antiserum against recombinant Drosophila Poly for their HeLa experiment. Insulin elicited perinuclear staining (Fig. 7). The paper supplies no human-target specificity control for the antiserum, leaving redistribution of human ELP6 uncertain. Human Protein Atlas antibody HPA064545 independently identifies nucleoplasm and cytosol in PC-3, SH-SY5Y and U2OS cells. Nuclear localization alone does not establish nuclear tRNA modification. [Bolukbasi et al., PMID:22645656](https://pmc.ncbi.nlm.nih.gov/articles/PMC3352090/) and [Human Protein Atlas ELP6 imaging](https://v26.proteinatlas.org/ENSG00000163832-ELP6/subcellular)
 
-The migration donor is mouse Elp6 (Q8BK75), annotated by IMP to GO:0030335 with PMID:22854966. Close et al. measured delayed wound closure after Elp6 depletion in B16-F10 mouse melanoma cells (Fig. 5C–D). Both human transfer rows refer to that donor. The human complex was characterized biochemically in the same paper. The mouse phenotype supports a secondary role in migration, distinct from the ring’s molecular activity. [Close et al., PMID:22854966](https://pmc.ncbi.nlm.nih.gov/articles/PMC3463322/)
+The migration donor is mouse Elp6 (Q8BK75), annotated by IMP to GO:0030335 with PMID:22854966. Close et al. measured delayed wound closure after Elp6 depletion in B16-F10 mouse melanoma cells (Fig. 5C–D). Both human transfer rows refer to that donor. The human complex was characterized biochemically in the same paper. The mouse wound-closure phenotype does not establish that human ELP6 regulates migration directly. [Close et al., PMID:22854966](https://pmc.ncbi.nlm.nih.gov/articles/PMC3463322/)
 
 ## Family scope and sources
 
