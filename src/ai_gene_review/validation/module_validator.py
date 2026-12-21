@@ -1664,11 +1664,12 @@ def validate_go_branches(
             )
             continue
 
-        statuses = [
-            branch_resolver(term.curie, root_id)
-            for root_id in term.constraint.root_ids
-        ]
-        if "ok" in statuses:
+        statuses: List[str] = []
+        for root_id in term.constraint.root_ids:
+            statuses.append(branch_resolver(term.curie, root_id))
+            if statuses[-1] == "ok":
+                break
+        if statuses[-1] == "ok":
             continue
         if "unavailable" in statuses:
             warnings.append(

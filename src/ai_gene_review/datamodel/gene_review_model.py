@@ -6953,7 +6953,7 @@ class CoreFunction(ConfiguredBaseModel):
                        'obligation_level': 'REQUIRED',
                        'range': 'GOBiologicalProcessEnum'}],
          'domain_of': ['CoreFunction']} })
-    locations: Optional[list[Term]] = Field(default=None, description="""Cellular anatomical entities (e.g. membranes, nucleus, cytosol, organelle parts) where the gene product functions. Do NOT use this for protein-containing complexes (GO:0032991 and its descendants) — record complex membership in in_complex instead.""", json_schema_extra = { "linkml_meta": {'bindings': [{'binds_value_of': 'id',
+    locations: Optional[list[Term]] = Field(default=None, description="""Cellular anatomical entities (e.g. membranes, nucleus, cytosol, organelle parts) or virion components (e.g. virion membrane, for a viral protein) where the gene product functions: descendants of GO:0110165 or GO:0044423, per GORULE:0000061. Do NOT use this for protein-containing complexes (GO:0032991 and its descendants) — record complex membership in in_complex instead.""", json_schema_extra = { "linkml_meta": {'bindings': [{'binds_value_of': 'id',
                        'obligation_level': 'REQUIRED',
                        'range': 'GOCellularLocationEnum'}],
          'domain_of': ['ModuleAnnoton', 'CoreFunction']} })
