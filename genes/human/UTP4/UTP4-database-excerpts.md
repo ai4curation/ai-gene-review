@@ -59,28 +59,3 @@
 [Source](https://reactome.org/ContentService/data/query/R-HSA-6790880)
 
 > CIRH1A [nucleoplasm]
-## Freed et al., Figure 4
-
-[NOL11 is required for pre-rRNA processing in HeLa cells.](https://doi.org/10.1371/journal.pgen.1002892.g004)
-
-Panel A labels the 47S precursor with 18S, 5.8S and 28S segments. In panel C the hUTP4/Cirhin depletion lane accumulates 30S+1 (lane 4) and shows a weaker 21S band (lane 9) than the corresponding non-targeting controls (lanes 3 and 8).
-
-## Freed et al., Figure 5
-
-[NOL11 is required for optimal rDNA transcription.](https://doi.org/10.1371/journal.pgen.1002892.g005)
-
-The hUTP4/Cirhin depletion and mock bars both lie near 1.0 relative luciferase activity. The NOL11 depletion bar lies near 0.65. The plotted significance marker is on the NOL11 comparison.
-
-## Freed et al., Table 1
-
-[Proteins that co-purify with hUTP4/Cirhin identified by mass spectrometry.](https://doi.org/10.1371/journal.pgen.1002892.t001)
-
-Co-purifying proteins, with the accession and unique peptide counts from the two biological replicates.
-
-hUTP4/Cirhin+ | CIRH1A | Q969X6 | 44 | 40
-
-hUTP5 | WDR43 | Q15061 | 13 | 11
-
-NOL11 | Q9H8H0 | 8 | 4
-
-hUTP15 | Q8TED0 | 7 | 3
