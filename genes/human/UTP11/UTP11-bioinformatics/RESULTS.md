@@ -2,6 +2,8 @@
 
 The authors deposited 7MQA with the title “Cryo-EM structure of the human SSU processome, state post-A1”. Entity 67 is “Probable U3 small nucleolar RNA-associated protein 11”, UniProt Q9Y3A2, author chain SY. The coordinates describe one post-A1 particle. [Structure](https://www.rcsb.org/structure/7MQA) · [Polymer entity 67](https://data.rcsb.org/rest/v1/core/polymer_entity/7MQA/67) · [Primary paper](https://pubmed.ncbi.nlm.nih.gov/34516797/)
 
+The deposited `_entity.pdbx_description` values for entities 1, 2 and 3 are “5'ETS rRNA”, “18S rRNA” and “U3 snoRNA”. The analysis looks up each entity by its deposited description.
+
 ## Coordinate contacts
 
 For model 1, select the non-hydrogen atoms of entity 67 and, separately, each RNA entity in the deposited mmCIF. For each RNA atom compute its nearest Euclidean distance to any selected UTP11 atom. Count RNA residues (author numbering within chain) having any atom within 4.0 Å. The contact counts describe the modeled portions of this particle. [Deposited coordinates](https://files.rcsb.org/download/7MQA.cif.gz)

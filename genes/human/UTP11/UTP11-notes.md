@@ -6,7 +6,7 @@ Human UTP11 (also CGI-94 and UTP11L) is the polypeptide assigned to author chain
 
 ## Other RNA and cellular readouts
 
-Two human mRNA-capture experiments selected polyadenylated RNA rather than pre-ribosomes [PMID:22658674; PMID:22681889]. A separate study detected association with NRF2 mRNA and reduced RNA stability after UTP11 depletion [PMID:37087976]. An independent transcription-shutoff experiment implicated UTP11 in OCT4 mRNA stability in hepatocellular carcinoma cells [PMID:38233795]. This assay did not establish direct binding to OCT4. The neuronal-expression experiment measured cell death and neurite outgrowth [PMID:12559088]. These observations concern distinct RNA populations and cell types.
+Two human mRNA-capture experiments selected polyadenylated RNA. This selection can also recover polyadenylated pre-rRNA turnover intermediates [PMID:22658674; PMID:22681889]. A separate study used RIP of ectopic UTP11 to detect association with NRF2 mRNA and reduced RNA stability after UTP11 depletion [PMID:37087976]. An independent transcription-shutoff experiment implicated UTP11 in OCT4 mRNA stability in hepatocellular carcinoma cells [PMID:38233795]. This assay did not establish direct binding to OCT4. The neuronal-expression experiment measured cell death and neurite outgrowth [PMID:12559088]. These observations concern distinct RNA populations and cell types.
 
 ## Location
 
