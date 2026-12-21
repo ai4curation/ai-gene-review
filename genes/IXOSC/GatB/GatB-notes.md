@@ -11,6 +11,12 @@ Release 19 has no leaf for A0ACM8E4S4 or other Ixodes scapularis member in this 
 
 ## Comparison with human GATB
 
-The human and tick reviews both accept the subunit contribution to GO:0050567. For the tick, the general catalytic and ligase rows come from individual InterPro mappings that stop at the general terms. The more informative GO:0016884 row combines domain mappings with a GatB-specific UniRule, which supports refinement to the complex activity. RHEA:57908 in the tick record describes a partial reaction and supports the separate kinase inference.
+The human and tick reviews both accept the subunit contribution to GO:0050567. For the tick, InterPro2GO maps the broad catalytic domain IPR014746 to catalytic activity and the specific B/E-subunit catalytic domain IPR006075 to ligase activity. The latter mapping stops at the general GO term even though its signature identifies the subunit family. The more informative GO:0016884 row combines domain mappings with a GatB-specific UniRule, which supports refinement to the complex activity. RHEA:57908 in the tick record describes a partial reaction and supports the separate kinase inference.
 
 The Perplexity provider was unavailable on 2026-12-20. The Europe PMC search and the ortholog papers cited above provide the literature basis.
+
+## HAMAP feature check
+
+The A0ACM8E4S4 record flags a conserved residue missing for feature propagation without naming the residue or feature. A global protein alignment against human GatB (O75879) pairs every tick ATP/Mg²⁺ binding residue with an identical human residue annotated for the same ligand. The tick positions 45, 47, 165, 193, 235, 239, 248, 250 and 252 correspond to human positions 70, 72, 191, 219, 261, 265, 274, 276 and 278, respectively. The tick EVHVQ segment starts at position 45 (one-based). These checks support the inferred kinase activity while leaving the subject of the HAMAP caution unresolved.
+
+The molecular-function field represents the phosphorylation step (RHEA:57908). The record also assigns subsequent aminolysis (RHEA:57912) to GatB. The review records that second step in the reaction description and the subunit contribution to the overall GatCAB activity.
