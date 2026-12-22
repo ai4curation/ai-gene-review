@@ -104,3 +104,21 @@ reviewed accessions, and neither of which is currently reviewed in this reposito
    biosynthetic process annotation and the vacuole annotation are not.
 4. The *N. attenuata* nicotine-BBL candidates worth reviewing are A0A1J6IV92 and
    A0A1J6IW50.
+
+## Caveats, and why they do not change the conclusion
+
+- **The five sequences are WGS-preliminary.** Every entry carries UniProt's caution
+  that it derives from a whole-genome-shotgun entry which is preliminary data, so a
+  gene model could be partly wrong. A model error changes identities by a few percent
+  at the margins; it cannot move a protein from 39% to the 88-93% range that the two
+  genuine orthologs occupy.
+- **The inventory sweep is not the whole proteome.** `nicat_bbl_search.py` queries
+  `taxonomy_id:49451 AND xref:interpro-IPR012951` and skips entries under 400 aa, which
+  excluded three fragments (145, 108 and 387 aa). A BBL ortholog missing from that set
+  would be an additional candidate; it would not make any of the five one. The sweep's
+  negative result is also not a bare absence: the same query returned the two
+  high-identity orthologs at the top of its own ranking, so it demonstrably can return
+  a positive.
+- **The comparison set is 19 proteins, not 12680.** The statement that nothing outside
+  the nicotine clade comes near it is a statement about the characterised members and
+  the N. attenuata entries actually compared here, not a survey of the whole family.
