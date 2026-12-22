@@ -107,3 +107,8 @@ phosphate-starvation regulon**."]. The annotation says phoA participates in the 
 response, not that it detects phosphate. IEP is the right code: the evidence is the
 expression response, not a direct assay of the protein. Precedent in the same organism is
 good — phoR carries GO:0016036 with IEP, appA with IDA.
+
+
+## 2026-12-22 — Periplasmic phosphate-scavenging audit
+
+Reviewed all 22 rows. Corrected phosphite physiology, core dephosphorylation, periplasm refinement, shared-regulon and citation-provenance assertions. Preserved unresolved actions with FIND_SUPPORT requests; replaced answered phosphite questions with a relative ecological contribution question. Original annotation payloads and core functions were preserved.
