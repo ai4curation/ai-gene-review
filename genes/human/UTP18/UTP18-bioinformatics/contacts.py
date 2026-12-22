@@ -48,7 +48,7 @@ def report(data):
     yield f"# {GENE} in the human small-subunit processome"
     yield (f"The deposited human post-A1 SSU processome structure assigns entity {target} to {GENE} "
            f"(UniProt {ACCESSION}, author chain {target_key[1]}). [PDB 7MQA](https://www.rcsb.org/structure/7MQA)")
-    yield (f"Reproduce with `uv run contacts.py` or supply the downloaded 7MQA.cif.gz as its argument. "
+    yield (f"Reproduce with `uv run contacts.py > RESULTS.md` or supply the downloaded 7MQA.cif.gz as its argument. "
            f"Distances use model 1, deposited Cartesian coordinates and non-hydrogen atoms. Each partner "
            f"residue is counted once per chain using its polymer sequence ID. All contacting polymer chains "
            f"and all RNA chains are reported. [Coordinates]({URL})")
@@ -61,8 +61,6 @@ def report(data):
         touching = np.asarray(residues[key])[distances <= CUTOFF]
         count = len(set(touching))
         name = names[entity].strip()
-        if name == "5'ETS rRNA":
-            name = "5′ external transcribed spacer"
         if count:
             unit = "residue" if count == 1 else "residues"
             yield f"{GENE} contacts {count} {unit} of {name} within {CUTOFF:.1f} Å. Author chain {chain}."

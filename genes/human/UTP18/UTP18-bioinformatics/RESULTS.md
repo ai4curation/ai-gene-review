@@ -2,11 +2,11 @@
 
 The deposited human post-A1 SSU processome structure assigns entity 26 to UTP18 (UniProt Q9Y5J1, author chain LS). [PDB 7MQA](https://www.rcsb.org/structure/7MQA)
 
-Reproduce with `uv run contacts.py` or supply the downloaded 7MQA.cif.gz as its argument. Distances use model 1, deposited Cartesian coordinates and non-hydrogen atoms. Each partner residue is counted once per chain using its polymer sequence ID. All contacting polymer chains and all RNA chains are reported. [Coordinates](https://files.rcsb.org/download/7MQA.cif.gz)
+Reproduce with `uv run contacts.py > RESULTS.md` or supply the downloaded 7MQA.cif.gz as its argument. Distances use model 1, deposited Cartesian coordinates and non-hydrogen atoms. Each partner residue is counted once per chain using its polymer sequence ID. All contacting polymer chains and all RNA chains are reported. [Coordinates](https://files.rcsb.org/download/7MQA.cif.gz)
 
 Input mmCIF SHA-256 (uncompressed) `ce534a5c1689f81e654265734292aa82564c18864ab1874b446ebcc031350ce6`.
 
-UTP18 contacts 4 residues of 5′ external transcribed spacer within 4.0 Å. Author chain L0.
+UTP18 contacts 4 residues of 5'ETS rRNA within 4.0 Å. Author chain L0.
 
 The nearest modeled 18S rRNA atom is 42.44 Å from UTP18. Author chain L1.
 

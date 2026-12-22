@@ -59,9 +59,3 @@
 [hasComponent.displayName](https://reactome.org/ContentService/data/query/R-HSA-6790878)
 
 > UTP18 [nucleoplasm]
-
-## Bernstein et al., Figure 5
-
-[PMID:15590835, published Results, page 1623](https://www.pure.ed.ac.uk/ws/portalfiles/portal/10064923/EC_2004.pdf)
-
-> Upon RNA analysis by Northern blotting, Utp1, Utp7, Utp18, Noc4, Utp20, and Emg1 revealed similar pre-rRNA processing defects (Fig. 5). In all of these strains, 35S and 23S pre-rRNAs accumulated, and 27SA2, 20S, and 18S rRNAs were no longer present.
