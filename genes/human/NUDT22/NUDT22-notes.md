@@ -6,6 +6,10 @@ Production of UMP from UDP-glucose contributes to pyrimidine salvage in human ce
 
 Arabidopsis AtNUDX9 hydrolyzes GDP-mannose. The plant study also reports earlier tests in which UDP-glucose activity was undetectable. The human assays establish UDP-sugar hydrolysis. They do not establish the fate of GDP-mannose in human cells. The restricted node below contains the donor and its closest release-tree relative. [Plant substrate assays](https://pubmed.ncbi.nlm.nih.gov/26049160/)
 
+The PANTHER 19.0 TreeGrafter bundle supplies the node map and topology. In `PAINT_Annotations/PAINT_Annotatations_TOTAL.txt`, the PTHR31835 persistent ID PTN004887786 maps to AN110. In `Tree_MSF/PTHR31835.tree`, the corresponding Newick subtree is `(AN111:0.120,AN112:0.072):0.200[&&NHX:Ev=0>1:S=Brassicaceae:ID=AN110]`. The leaf records following the tree give the organisms and accessions. [PANTHER 19.0 TreeGrafter bundle](https://data.pantherdb.org/ftp/downloads/TreeGrafter/PANTHER19.0_data.tar.gz)
+
+PTN004887786 maps to AN110 (Brassicaceae). Its two immediate children are AN111 (BRACM, M4DNY1) and AN112 (ARATH, Q8VYR2).
+
 PTN004887786 | Brassicaceae | ARATH, BRACM
 
 The Human Protein Atlas localization record for ENSG00000149761 gives the following result. The imaging experiment does not localize UDP-sugar hydrolysis. [HPA subcellular data](https://www.proteinatlas.org/ENSG00000149761-NUDT22/subcellular)
