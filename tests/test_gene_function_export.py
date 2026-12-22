@@ -362,3 +362,21 @@ def test_cli_rejects_unknown_taxon(tmp_path: Path) -> None:
         ["export-gene-functions", "--taxon", "424242", "-o", str(tmp_path / "x.yaml")],
     )
     assert result.exit_code == 1
+
+
+@pytest.mark.parametrize(
+    "reference,with_from,derived",
+    [
+        ("GO_REF:0000120", "RHEA:24902|EC:3.1.4.52", True),
+        ("GO_REF:0000120", "UniProtKB-SubCell:SL-0086|UniProtKB-KW:KW-0963", True),
+        ("GO_REF:0000120", "UniProtKB-SubCell:SL-0086|ensembl:ENSP01", False),
+        ("GO_REF:0000120", "ARBA:ARBA00087628|RHEA:10840|EC:4.2.3.1", False),
+        ("GO_REF:0000044", "", True),
+        ("PMID:1", "", False),
+    ],
+)
+def test_merged_rows_derived_from_uniprot(
+    reference: str, with_from: str, derived: bool
+) -> None:
+    """A merged row (GO_REF:0000120) is derived when all its sources are UniProt's own."""
+    assert gfe.derived_from_uniprot(reference, with_from) is derived

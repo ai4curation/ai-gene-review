@@ -86,6 +86,35 @@ FLYBASE_UNIPROT_URL = (
 DERIVED_GO_REFS = frozenset(
     {"GO_REF:0000003", "GO_REF:0000043", "GO_REF:0000044", "GO_REF:0000116"}
 )
+# Electronic annotations merged from several pipelines (GO_REF:0000120). The
+# with/from column names each row's sources; a row whose sources are all
+# UniProt's own EC numbers, Rhea reactions, subcellular locations or keywords
+# is derived from UniProt too. Same rule as gemgo (issue 5 there).
+MERGED_GO_REF = "GO_REF:0000120"
+UNIPROT_OWN_SOURCES = ("EC:", "RHEA:", "UniProtKB-SubCell:", "UniProtKB-KW:")
+
+
+def derived_from_uniprot(reference: str, with_from: str) -> bool:
+    """Whether a GO annotation rests only on UniProt's own annotations.
+
+    >>> derived_from_uniprot("GO_REF:0000003", "EC:4.2.3.1")
+    True
+    >>> derived_from_uniprot("GO_REF:0000120", "RHEA:24902|EC:3.1.4.52")
+    True
+    >>> derived_from_uniprot("GO_REF:0000120", "UniProtKB-SubCell:SL-0086")
+    True
+    >>> derived_from_uniprot("GO_REF:0000120", "ARBA:ARBA00087628|RHEA:10840|EC:4.2.3.1")
+    False
+    >>> derived_from_uniprot("GO_REF:0000120", "")
+    False
+    >>> derived_from_uniprot("PMID:6316258", "")
+    False
+    """
+    if reference == MERGED_GO_REF and with_from:
+        sources = re.split(r"[|,]", with_from)
+        return all(x.startswith(UNIPROT_OWN_SOURCES) for x in sources)
+    return reference in DERIVED_GO_REFS
+
 
 KEPT_ACTIONS = {"ACCEPT", "KEEP_AS_NON_CORE", "TOO_GENERAL"}
 ACTION_STATUS = {
@@ -1045,7 +1074,7 @@ class GeneBuilder:
             evidence_code=row.evidence,
             reference=row.reference,
             record=row.record,
-            derived_from_uniprot=row.reference in DERIVED_GO_REFS,
+            derived_from_uniprot=derived_from_uniprot(row.reference, row.with_from),
             review_action=action,
         )
         if row.aspect == "F":
