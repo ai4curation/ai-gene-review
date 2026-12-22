@@ -6,20 +6,24 @@ Rows annotating a root organelle term from synthesis evidence
 (IBA, IBD, IC, IEA, IGC, IKR, IRD, ISA, ISM, ISO, ISS, RCA), for the first-pass organelles. Rows that
 were already REMOVEd are left out. *Root only* means the review gives the
 gene no sub-compartment of that organelle: these are the strongest
-candidates for a bold MODIFY to a membrane, lumen or matrix term.
+candidates for a NEW membrane, lumen, matrix or (endosome) stage row
+beside the root, which is kept.
 
 | organelle | synthesis rows | root only | with sub-compartment |
 |---|---|---|---|
-| mitochondrion (GO:0005739) | 1333 | 355 | 978 |
-| endoplasmic reticulum (GO:0005783) | 607 | 207 | 400 |
-| Golgi apparatus (GO:0005794) | 320 | 128 | 192 |
-| peroxisome (GO:0005777) | 149 | 75 | 74 |
-| lysosome (GO:0005764) | 150 | 50 | 100 |
+| mitochondrion (GO:0005739) | 1701 | 475 | 1226 |
+| endoplasmic reticulum (GO:0005783) | 823 | 246 | 577 |
+| Golgi apparatus (GO:0005794) | 454 | 183 | 271 |
+| peroxisome (GO:0005777) | 200 | 94 | 106 |
+| lysosome (GO:0005764) | 211 | 85 | 126 |
+| endosome (GO:0005768) | 202 | 73 | 129 |
 
 ## mitochondrion (GO:0005739): root only
 
 | gene | evidence | action | sub-compartments in review |
 |---|---|---|---|
+| 9FUNG/SUCLG2__A0A9P6TY68 | IEA | ACCEPT |  |
+| AEDAE/KAT | IEA | ACCEPT |  |
 | ARATH/ABCG36 | ISM | MARK_AS_OVER_ANNOTATED |  |
 | ARATH/ALAAT1 | IEA | ACCEPT |  |
 | ARATH/ALAAT1 | ISM | ACCEPT |  |
@@ -49,14 +53,24 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | ARATH/LPXK | IEA | ACCEPT |  |
 | ARATH/MKK5 | ISM | MARK_AS_OVER_ANNOTATED |  |
 | ARATH/WHY3 | IBA | KEEP_AS_NON_CORE |  |
-| ARATH/WIN1 | IEA | UNDECIDED |  |
+| ARATH/WIN1 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| ASPFU/Q4WC63 | IBA | ACCEPT |  |
+| ASPFU/Q4WC63 | IEA | ACCEPT |  |
+| ASPFU/pptB | IEA | ACCEPT |  |
+| BLAHN/SCSa | IEA | MARK_AS_OVER_ANNOTATED |  |
+| BLAHN/SCSb | IEA | MARK_AS_OVER_ANNOTATED |  |
 | CANAL/ACH1 | IBA | ACCEPT |  |
 | CANAL/ACH1 | IEA | ACCEPT |  |
 | CANAL/ACH1 | ISA | ACCEPT |  |
+| CANGA/ACH1 | IEA | ACCEPT |  |
 | CARAX/A0A288DUG2 | IEA | ACCEPT |  |
 | CHICK/GLDC | IBA | ACCEPT |  |
 | CHICK/GLDC | IEA | ACCEPT |  |
 | CHICK/GLDC | ISS | ACCEPT |  |
+| CRYPI/FEN1 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| DANRE/abhd10a | IEA | ACCEPT |  |
+| DANRE/abhd10b | IBA | ACCEPT |  |
+| DANRE/abhd10b | IEA | ACCEPT |  |
 | DANRE/agxtb | ISS | ACCEPT |  |
 | DANRE/asah2 | IEA | MARK_AS_OVER_ANNOTATED |  |
 | DANRE/asah2 | ISS | MARK_AS_OVER_ANNOTATED |  |
@@ -77,6 +91,8 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | DROME/CG18528 | IBA | ACCEPT |  |
 | DROME/CG18528 | IEA | ACCEPT |  |
 | DROME/CG18528 | ISS | ACCEPT |  |
+| DROME/CG30022 | IEA | ACCEPT |  |
+| DROME/CG30022 | ISS | ACCEPT |  |
 | DROME/CG4610 | IBA | ACCEPT |  |
 | DROME/CG4610 | ISS | ACCEPT |  |
 | DROME/CG4860 | IBA | ACCEPT |  |
@@ -92,21 +108,42 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | DROME/Got2 | IBA | ACCEPT |  |
 | DROME/Hsp83 | ISS | KEEP_AS_NON_CORE |  |
 | DROME/Nmnat | ISS | UNDECIDED |  |
+| DROME/Sqor | IBA | ACCEPT |  |
+| DROME/Sqor | IEA | ACCEPT |  |
 | DROME/Tdh | ISS | ACCEPT |  |
 | DROME/awd__P08879 | IBA | KEEP_AS_NON_CORE |  |
 | DROME/awd__P08879 | ISS | KEEP_AS_NON_CORE |  |
 | DROME/park | IEA | ACCEPT |  |
+| EMENI/Q5BD33 | IBA | ACCEPT |  |
+| EMENI/Q5BD33 | IEA | ACCEPT |  |
+| EMENI/bioB | IEA | ACCEPT |  |
 | EMENI/maiA | IBA | MARK_AS_OVER_ANNOTATED |  |
 | HORSE/ALDH7A1 | IEA | ACCEPT |  |
 | HORSE/BCAT2 | IEA | ACCEPT |  |
 | HORSE/MAP2K2 | IEA | UNDECIDED |  |
 | HORSE/MYL10 | IBA | KEEP_AS_NON_CORE |  |
 | HORSE/MYL10 | IEA | KEEP_AS_NON_CORE |  |
+| IXOSC/B7PDC5 | IBA | ACCEPT |  |
+| IXOSC/B7PDC5 | IEA | ACCEPT |  |
+| IXOSC/B7PZ18 | IBA | ACCEPT |  |
+| IXOSC/B7PZ18 | IEA | ACCEPT |  |
+| IXOSC/B7QDG3 | IBA | ACCEPT |  |
+| IXOSC/B7QDG3 | IEA | ACCEPT |  |
+| IXOSC/GatB | IEA | ACCEPT |  |
+| LEIDO/A0A3Q8ICM4 | IEA | ACCEPT |  |
+| LEIDO/P39050 | IEA | UNDECIDED |  |
+| LEIMA/Q4FXY8 | IBA | ACCEPT |  |
+| LEIMA/Q4FXY8 | IEA | ACCEPT |  |
 | NEUCR/NCU06005 | IBA | KEEP_AS_NON_CORE |  |
 | NEUCR/acu-8 | IBA | ACCEPT |  |
 | NEUCR/acu-8 | IEA | ACCEPT |  |
 | NEUCR/cia30 | IBA | ACCEPT |  |
 | NEUCR/cia30 | IEA | ACCEPT |  |
+| PLABA/APE1 | IEA | ACCEPT |  |
+| PLABA/APE1 | ISS | ACCEPT |  |
+| PLABA/APN1 | IEA | ACCEPT |  |
+| PLAF7/DHFS-FPGS | IBA | MARK_AS_OVER_ANNOTATED |  |
+| PLAF7/LipL2 | IEA | ACCEPT |  |
 | POPTR/ALARS | IEA | ACCEPT |  |
 | POPTR/GATC | IBA | ACCEPT |  |
 | POPTR/GATC | IEA | ACCEPT |  |
@@ -114,6 +151,10 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | RAMVA/MAHS | IEA | ACCEPT |  |
 | RAMVA/RvY_01767 | IEA | ACCEPT |  |
 | SCHPO/SPAC1093.02 | IBA | KEEP_AS_NON_CORE |  |
+| SCHPO/SPAC22H12.03 | IBA | ACCEPT |  |
+| SCHPO/SPAC22H12.03 | IEA | ACCEPT |  |
+| SCHPO/SPBC1703.08c | IBA | ACCEPT |  |
+| SCHPO/ade9 | IEA | ACCEPT |  |
 | SCHPO/car2 | IBA | UNDECIDED |  |
 | SCHPO/cem1 | IBA | ACCEPT |  |
 | SCHPO/cem1 | IEA | ACCEPT |  |
@@ -150,10 +191,15 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/ABL1 | IEA | KEEP_AS_NON_CORE |  |
 | human/ACACA | IBA | MARK_AS_OVER_ANNOTATED |  |
 | human/ACBD3 | IEA | KEEP_AS_NON_CORE |  |
+| human/ACOD1 | IBA | ACCEPT |  |
+| human/ACOD1 | IEA | ACCEPT |  |
+| human/ACOD1 | ISS | ACCEPT |  |
+| human/ACOD1 | ISS | ACCEPT |  |
 | human/ADO | IBA | KEEP_AS_NON_CORE |  |
 | human/ADO | IEA | KEEP_AS_NON_CORE |  |
 | human/AKAP10 | IBA | ACCEPT |  |
 | human/AKAP10 | IEA | ACCEPT |  |
+| human/ALDH1L1 | IBA | MARK_AS_OVER_ANNOTATED |  |
 | human/ANK2 | IEA | ACCEPT |  |
 | human/ANK2 | ISS | ACCEPT |  |
 | human/ARAF | IBA | KEEP_AS_NON_CORE |  |
@@ -161,14 +207,19 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/ARL16 | IEA | KEEP_AS_NON_CORE |  |
 | human/ASAH2 | IEA | MARK_AS_OVER_ANNOTATED |  |
 | human/ASB9 | IEA | ACCEPT |  |
+| human/ATG4B | IEA | KEEP_AS_NON_CORE |  |
 | human/ATP7B | IEA | KEEP_AS_NON_CORE |  |
 | human/AZIN2 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/BCAT1 | IBA | MARK_AS_OVER_ANNOTATED |  |
 | human/BRAF | IBA | KEEP_AS_NON_CORE |  |
 | human/BRAF | IEA | KEEP_AS_NON_CORE |  |
 | human/C0HM83 | IEA | ACCEPT |  |
 | human/CALR | IEA | MARK_AS_OVER_ANNOTATED |  |
 | human/CAMK2A | ISS | MARK_AS_OVER_ANNOTATED |  |
+| human/CARS2 | IBA | ACCEPT |  |
+| human/CARS2 | IEA | ACCEPT |  |
 | human/CASP4 | IEA | KEEP_AS_NON_CORE |  |
+| human/CAT | IBA | MARK_AS_OVER_ANNOTATED |  |
 | human/CAVIN1 | IEA | UNDECIDED |  |
 | human/CCN6 | IEA | KEEP_AS_NON_CORE |  |
 | human/CFAP410 | IEA | KEEP_AS_NON_CORE |  |
@@ -176,22 +227,35 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/CKB | IEA | KEEP_AS_NON_CORE |  |
 | human/CKB | ISS | KEEP_AS_NON_CORE |  |
 | human/CKB | ISS | KEEP_AS_NON_CORE |  |
+| human/CMPK2 | IBA | ACCEPT |  |
+| human/CMPK2 | IEA | ACCEPT |  |
+| human/CRY1 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/CRY2 | IEA | MARK_AS_OVER_ANNOTATED |  |
 | human/CRYAB | IEA | KEEP_AS_NON_CORE |  |
 | human/CYP1B1 | IBA | KEEP_AS_NON_CORE |  |
 | human/CYP1B1 | IEA | KEEP_AS_NON_CORE |  |
 | human/CYP1B1 | ISS | KEEP_AS_NON_CORE |  |
+| human/DCK | IBA | MARK_AS_OVER_ANNOTATED |  |
+| human/DCTPP1 | IEA | ACCEPT |  |
+| human/DDAH2 | IBA | ACCEPT |  |
+| human/DDAH2 | IEA | ACCEPT |  |
 | human/DGAT2 | IEA | KEEP_AS_NON_CORE |  |
 | human/DGAT2 | ISS | KEEP_AS_NON_CORE |  |
 | human/DHFR | IBA | ACCEPT |  |
 | human/DHFR | IEA | ACCEPT |  |
 | human/DHFR | ISS | ACCEPT |  |
 | human/DTYMK | IBA | KEEP_AS_NON_CORE |  |
+| human/DYNLL1 | IEA | UNDECIDED |  |
+| human/EIF2S1 | IEA | KEEP_AS_NON_CORE |  |
+| human/ENOSF1 | IEA | ACCEPT |  |
 | human/ERCC6L2 | IEA | KEEP_AS_NON_CORE |  |
 | human/ERN1 | IEA | MARK_AS_OVER_ANNOTATED |  |
 | human/FADS1 | IEA | KEEP_AS_NON_CORE |  |
 | human/FADS1 | ISS | KEEP_AS_NON_CORE |  |
 | human/FANCD2 | ISO | NEW |  |
 | human/FBXO7 | IEA | ACCEPT |  |
+| human/FEM1A | IEA | KEEP_AS_NON_CORE |  |
+| human/FHIT | IEA | KEEP_AS_NON_CORE |  |
 | human/FKBP4 | IEA | MARK_AS_OVER_ANNOTATED |  |
 | human/FMC1 | IBA | ACCEPT |  |
 | human/FMC1 | IEA | ACCEPT |  |
@@ -200,26 +264,46 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/GATB | IEA | ACCEPT |  |
 | human/GATC | IBA | ACCEPT |  |
 | human/GATC | IEA | ACCEPT |  |
+| human/GCKR | IEA | KEEP_AS_NON_CORE |  |
+| human/GCKR | ISS | KEEP_AS_NON_CORE |  |
+| human/GK5 | IBA | KEEP_AS_NON_CORE |  |
 | human/GLOD4 | IEA | ACCEPT |  |
 | human/GLUL | IEA | MARK_AS_OVER_ANNOTATED |  |
 | human/GLUL | ISS | MARK_AS_OVER_ANNOTATED |  |
 | human/GLYCTK | IEA | KEEP_AS_NON_CORE |  |
 | human/GTPBP3 | IBA | ACCEPT |  |
 | human/GTPBP3 | IEA | ACCEPT |  |
+| human/HIF3A | IEA | KEEP_AS_NON_CORE |  |
+| human/HIF3A | ISS | KEEP_AS_NON_CORE |  |
 | human/HLCS | IEA | ACCEPT |  |
 | human/HSP90AA1 | IEA | KEEP_AS_NON_CORE |  |
+| human/IDE | IBA | KEEP_AS_NON_CORE |  |
+| human/IDE | IEA | KEEP_AS_NON_CORE |  |
 | human/IFIH1 | IEA | KEEP_AS_NON_CORE |  |
 | human/IFIT3 | IEA | ACCEPT |  |
 | human/IRF3 | IEA | KEEP_AS_NON_CORE |  |
+| human/KANK2 | IEA | ACCEPT |  |
+| human/KAT8 | IEA | KEEP_AS_NON_CORE |  |
 | human/KIF5B | IEA | KEEP_AS_NON_CORE |  |
 | human/KYNU | IBA | UNDECIDED |  |
 | human/LDHA | IBA | MARK_AS_OVER_ANNOTATED |  |
 | human/MAP2K1 | IEA | KEEP_AS_NON_CORE |  |
 | human/MAP2K2 | IEA | KEEP_AS_NON_CORE |  |
 | human/MAPK1 | IEA | KEEP_AS_NON_CORE |  |
+| human/MAPK10 | IEA | KEEP_AS_NON_CORE |  |
+| human/MAPK10 | ISS | KEEP_AS_NON_CORE |  |
 | human/MAPK3 | IEA | KEEP_AS_NON_CORE |  |
+| human/MAPK9 | IEA | UNDECIDED |  |
 | human/MBTPS1 | IEA | KEEP_AS_NON_CORE |  |
+| human/METTL9 | IBA | ACCEPT |  |
+| human/METTL9 | IEA | ACCEPT |  |
 | human/MLDHR | IEA | ACCEPT |  |
+| human/MMP2 | IEA | KEEP_AS_NON_CORE |  |
+| human/MMP3 | IEA | KEEP_AS_NON_CORE |  |
+| human/MOBP | IEA | UNDECIDED |  |
+| human/MSRB2 | IEA | ACCEPT |  |
+| human/MSRB2 | ISS | ACCEPT |  |
+| human/MSRB3 | IEA | ACCEPT |  |
 | human/MT-RNR1__A0A0C5B5G6 | IEA | KEEP_AS_NON_CORE |  |
 | human/MT-RNR2__Q8IVG9 | IEA | KEEP_AS_NON_CORE |  |
 | human/MTO1 | IBA | ACCEPT |  |
@@ -228,10 +312,21 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/MYL10 | IBA | KEEP_AS_NON_CORE |  |
 | human/NENF | IEA | KEEP_AS_NON_CORE |  |
 | human/NLRP3 | IEA | KEEP_AS_NON_CORE |  |
+| human/NME1 | IBA | MARK_AS_OVER_ANNOTATED |  |
+| human/NOS1 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/NOS1 | ISS | MARK_AS_OVER_ANNOTATED |  |
+| human/NR4A1 | IEA | KEEP_AS_NON_CORE |  |
+| human/NTRK1 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/OAS1 | IEA | KEEP_AS_NON_CORE |  |
+| human/PAK5 | IEA | ACCEPT |  |
+| human/PECR | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/PET117 | IBA | ACCEPT |  |
+| human/PET117 | IEA | ACCEPT |  |
 | human/PFDN2 | IEA | KEEP_AS_NON_CORE |  |
 | human/PFDN4 | IEA | KEEP_AS_NON_CORE |  |
 | human/PNPO | IBA | KEEP_AS_NON_CORE |  |
 | human/PTS | IBA | UNDECIDED |  |
+| human/PUS10 | IEA | KEEP_AS_NON_CORE |  |
 | human/PYCARD | IEA | KEEP_AS_NON_CORE |  |
 | human/PYCR2 | IEA | ACCEPT |  |
 | human/QRSL1 | IBA | ACCEPT |  |
@@ -242,11 +337,14 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/RSAD1 | IEA | ACCEPT |  |
 | human/RTL10 | IBA | ACCEPT |  |
 | human/RTL10 | IEA | ACCEPT |  |
+| human/RXRA | IEA | KEEP_AS_NON_CORE |  |
 | human/SCP2 | IEA | KEEP_AS_NON_CORE |  |
 | human/SCP2 | ISS | KEEP_AS_NON_CORE |  |
 | human/SECISBP2 | IBA | KEEP_AS_NON_CORE |  |
 | human/SECISBP2 | IEA | KEEP_AS_NON_CORE |  |
 | human/SHMT1 | IBA | MARK_AS_OVER_ANNOTATED |  |
+| human/SIRT2 | IEA | KEEP_AS_NON_CORE |  |
+| human/SMAD5 | IEA | KEEP_AS_NON_CORE |  |
 | human/SQSTM1 | IEA | KEEP_AS_NON_CORE |  |
 | human/STOM | IEA | MARK_AS_OVER_ANNOTATED |  |
 | human/STUB1 | IEA | KEEP_AS_NON_CORE |  |
@@ -254,11 +352,22 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/SYNE2 | IEA | KEEP_AS_NON_CORE |  |
 | human/TARDBP | IEA | KEEP_AS_NON_CORE |  |
 | human/TAX1BP1 | IEA | KEEP_AS_NON_CORE |  |
+| human/TGM2 | IBA | ACCEPT |  |
+| human/TGM2 | IEA | ACCEPT |  |
 | human/TICAM1 | IEA | KEEP_AS_NON_CORE |  |
 | human/TICAM1 | ISS | KEEP_AS_NON_CORE |  |
 | human/TRAF3 | IC | ACCEPT |  |
 | human/TRAF3 | IEA | ACCEPT |  |
+| human/TRIM32 | IEA | KEEP_AS_NON_CORE |  |
+| human/TRMT1 | IEA | ACCEPT |  |
+| human/TXNRD1 | IBA | MARK_AS_OVER_ANNOTATED |  |
+| human/TXNRD3 | IBA | MARK_AS_OVER_ANNOTATED |  |
 | mouse/App | ISO | ACCEPT |  |
+| mouse/Atg13 | IEA | KEEP_AS_NON_CORE |  |
+| mouse/Atg13 | ISO | KEEP_AS_NON_CORE |  |
+| mouse/Atg4b | IEA | KEEP_AS_NON_CORE |  |
+| mouse/Atg4b | ISO | KEEP_AS_NON_CORE |  |
+| mouse/Atg4b | ISS | KEEP_AS_NON_CORE |  |
 | mouse/Casp9 | IEA | KEEP_AS_NON_CORE |  |
 | mouse/Casp9 | ISO | KEEP_AS_NON_CORE |  |
 | mouse/Fkbp4 | IEA | KEEP_AS_NON_CORE |  |
@@ -297,6 +406,8 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | rat/Tardbp | ISO | KEEP_AS_NON_CORE |  |
 | worm/J7SF87 | IBA | ACCEPT |  |
 | worm/J7SF87 | IEA | ACCEPT |  |
+| worm/abhd-11.1 | IBA | ACCEPT |  |
+| worm/abhd-11.2 | IBA | ACCEPT |  |
 | worm/ced-3 | IEA | KEEP_AS_NON_CORE |  |
 | worm/ced-4 | IEA | ACCEPT |  |
 | worm/glo-1 | IBA | MARK_AS_OVER_ANNOTATED |  |
@@ -313,6 +424,8 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | yeast/AHP1 | IBA | MARK_AS_OVER_ANNOTATED |  |
 | yeast/ALD6 | IBA | MARK_AS_OVER_ANNOTATED |  |
 | yeast/APN1 | IBA | KEEP_AS_NON_CORE |  |
+| yeast/ATG3 | IEA | KEEP_AS_NON_CORE |  |
+| yeast/ATG4 | IEA | KEEP_AS_NON_CORE |  |
 | yeast/BIO2 | IEA | ACCEPT |  |
 | yeast/BIO3 | IBA | MARK_AS_OVER_ANNOTATED |  |
 | yeast/BNA3 | IBA | ACCEPT |  |
@@ -322,6 +435,8 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | yeast/CEM1 | IEA | ACCEPT |  |
 | yeast/DFR1 | IBA | ACCEPT |  |
 | yeast/DUG1 | IEA | KEEP_AS_NON_CORE |  |
+| yeast/EAT1 | IBA | ACCEPT |  |
+| yeast/EAT1 | IEA | ACCEPT |  |
 | yeast/ECM31 | IBA | ACCEPT |  |
 | yeast/FAD1 | IEA | ACCEPT |  |
 | yeast/FAU1 | IBA | ACCEPT |  |
@@ -334,6 +449,7 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | yeast/GCV3 | IBA | ACCEPT |  |
 | yeast/GCV3 | IEA | ACCEPT |  |
 | yeast/GDB1 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| yeast/GDH2 | IBA | MARK_AS_OVER_ANNOTATED |  |
 | yeast/GLR1 | IBA | ACCEPT |  |
 | yeast/GLR1 | IEA | ACCEPT |  |
 | yeast/GPD2 | IEA | ACCEPT |  |
@@ -344,6 +460,7 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | yeast/HSC82 | IEA | MARK_AS_OVER_ANNOTATED |  |
 | yeast/HTD2 | IBA | ACCEPT |  |
 | yeast/HTD2 | IEA | ACCEPT |  |
+| yeast/IDP3 | IBA | MARK_AS_OVER_ANNOTATED |  |
 | yeast/ILV1 | IEA | ACCEPT |  |
 | yeast/ILV2 | IEA | ACCEPT |  |
 | yeast/ILV3 | IBA | ACCEPT |  |
@@ -354,9 +471,10 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | yeast/LEU4 | IEA | ACCEPT |  |
 | yeast/LEU9 | IBA | ACCEPT |  |
 | yeast/LEU9 | IEA | ACCEPT |  |
-| yeast/LSC2 | IBA | ACCEPT |  |
-| yeast/LSC2 | IEA | ACCEPT |  |
-| yeast/LSC2 | RCA | ACCEPT |  |
+| yeast/LIP2 | IBA | ACCEPT |  |
+| yeast/LIP2 | IEA | ACCEPT |  |
+| yeast/LIP5 | IBA | ACCEPT |  |
+| yeast/LIP5 | IEA | ACCEPT |  |
 | yeast/LYS12 | IBA | ACCEPT |  |
 | yeast/LYS12 | IEA | ACCEPT |  |
 | yeast/LYS21 | IEA | MARK_AS_OVER_ANNOTATED |  |
@@ -367,7 +485,11 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | yeast/MIS1 | IEA | ACCEPT |  |
 | yeast/OAR1 | IEA | ACCEPT |  |
 | yeast/PGK1 | IEA | KEEP_AS_NON_CORE |  |
+| yeast/PUS2 | IEA | ACCEPT |  |
+| yeast/PUS4 | IEA | ACCEPT |  |
 | yeast/RAD27 | IEA | ACCEPT |  |
+| yeast/RMA1 | IBA | ACCEPT |  |
+| yeast/RMA1 | IEA | ACCEPT |  |
 | yeast/SFA1 | IEA | KEEP_AS_NON_CORE |  |
 | yeast/SHM1 | IBA | ACCEPT |  |
 | yeast/SHM1 | IEA | ACCEPT |  |
@@ -409,23 +531,40 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | ARATH/mtLPD1 | ISM | ACCEPT | GO:0005759 |
 | ARATH/mtLPD2 | IBA | ACCEPT | GO:0005759 |
 | ARATH/mtLPD2 | ISM | ACCEPT | GO:0005759 |
+| ASPFU/erg10A | IBA | ACCEPT | GO:0005759 |
+| ASPFU/erg10A | IEA | ACCEPT | GO:0005759 |
 | ASPFU/mcr1 | IBA | ACCEPT | GO:0005741 |
 | CANAL/ALO1 | IBA | ACCEPT | GO:0005741, GO:0031966, GO:0032473 |
 | CANAL/ALO1 | IEA | ACCEPT | GO:0005741, GO:0031966, GO:0032473 |
 | CANAL/MCR1 | IBA | ACCEPT | GO:0005741 |
+| CANAL/URA9 | IEA | ACCEPT | GO:0005743 |
+| CANGA/URA9 | IEA | ACCEPT | GO:0005743 |
 | CONPW/A0A5M3MRX5 | IEA | ACCEPT | GO:0005759 |
+| DANRE/abhd11 | IBA | ACCEPT | GO:0005759 |
+| DANRE/abhd11 | IEA | ACCEPT | GO:0005759 |
+| DANRE/abhd11 | ISS | ACCEPT | GO:0005759 |
+| DANRE/abhd11 | ISS | ACCEPT | GO:0005759 |
 | DANRE/ak2 | IBA | ACCEPT | GO:0005758 |
 | DANRE/coq8a | ISS | ACCEPT | GO:0031966 |
 | DANRE/cpt2 | IBA | KEEP_AS_NON_CORE | GO:0005743 |
 | DANRE/cpt2 | IEA | KEEP_AS_NON_CORE | GO:0005743 |
 | DANRE/cyp11a1.1 | ISS | MODIFY | GO:0005743, GO:0031966 |
+| DICDI/scsA | IBA | ACCEPT | GO:0005759 |
+| DICDI/scsA | IEA | ACCEPT | GO:0005759 |
+| DICDI/scsB | IBA | ACCEPT | GO:0005759 |
+| DICDI/scsB | IEA | ACCEPT | GO:0005759 |
+| DICDI/scsB | ISS | ACCEPT | GO:0005759 |
+| DICDI/scsC | IBA | ACCEPT | GO:0005759 |
+| DICDI/scsC | IEA | ACCEPT | GO:0005759 |
+| DICDI/scsC | ISS | ACCEPT | GO:0005759 |
+| DROME/ATPsyndelta | IEA | ACCEPT | GO:0005743 |
 | DROME/Acaa | IBA | KEEP_AS_NON_CORE | GO:0005759 |
 | DROME/Acaa | ISM | KEEP_AS_NON_CORE | GO:0005759 |
 | DROME/Acadvl | ISS | KEEP_AS_NON_CORE | GO:0005743 |
 | DROME/Arc42 | IBA | ACCEPT | GO:0005759 |
 | DROME/BNIP3 | IEA | ACCEPT | GO:0005740, GO:0005741, GO:0031966 |
-| DROME/CG30022 | IEA | MODIFY | GO:0005759 |
-| DROME/CG30022 | ISS | MODIFY | GO:0005759 |
+| DROME/CG14717 | IBA | ACCEPT | GO:0005759 |
+| DROME/CG2059 | IBA | ACCEPT | GO:0005759 |
 | DROME/CG34117 | IBA | ACCEPT | GO:0005759 |
 | DROME/CG4594 | IBA | KEEP_AS_NON_CORE | GO:0005759 |
 | DROME/CG4598 | IBA | KEEP_AS_NON_CORE | GO:0005759 |
@@ -454,8 +593,6 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | DROME/PolG1 | IEA | ACCEPT | GO:0005759, GO:0005760, GO:0042645 |
 | DROME/PolG2 | IEA | ACCEPT | GO:0005759, GO:0005760 |
 | DROME/Shmt | IBA | ACCEPT | GO:0005759 |
-| DROME/Sqor | IBA | MODIFY | GO:0005743 |
-| DROME/Sqor | IEA | MODIFY | GO:0005743 |
 | DROME/Suv3 | IEA | ACCEPT | GO:0005759, GO:0045025 |
 | DROME/Tmlh | IBA | MODIFY | GO:0005759 |
 | DROME/mtDNA-helicase | IBA | ACCEPT | GO:0000262, GO:0005743, GO:0042645 |
@@ -468,6 +605,7 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | DROME/sea | IBA | ACCEPT | GO:0005743, GO:0031966 |
 | DROME/shop | IBA | MODIFY | GO:0005758 |
 | DROME/shop | IEA | MODIFY | GO:0005758 |
+| EMENI/bioDA | IBA | ACCEPT | GO:0005759 |
 | EMENI/mcr1 | IBA | ACCEPT | GO:0005741 |
 | EQUAS/GPAT2__A0A8C4KXU5 | IEA | MODIFY | GO:0005741, GO:0031966 |
 | EQUAS/NADK2 | IEA | ACCEPT | GO:0005759 |
@@ -482,7 +620,13 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | HORSE/SAT1 | IEA | MODIFY | GO:0005743, GO:0031966, GO:0044284, GO:0061617 |
 | HORSE/SIRT5__A0A9L0T9B1 | IBA | MODIFY | GO:0005759 |
 | HORSE/SIRT5__A0A9L0T9B1 | IEA | MODIFY | GO:0005759 |
-| MISSI/MnSOD | IEA | KEEP_AS_NON_CORE | GO:0005759 |
+| IXOSC/GUF1 | IBA | ACCEPT | GO:0005743, GO:0005759 |
+| IXOSC/GUF1 | IEA | ACCEPT | GO:0005743, GO:0005759 |
+| LEIDO/FRDA | IEA | ACCEPT | GO:0005759 |
+| LEIMA/P12076 | IEA | ACCEPT | GO:0005759 |
+| MISSI/MnSOD | IEA | ACCEPT | GO:0005759 |
+| NEUCR/NCU02305 | IBA | ACCEPT | GO:0032478 |
+| NEUCR/NCU02305 | IEA | ACCEPT | GO:0032478 |
 | NEUCR/alo-1 | IBA | ACCEPT | GO:0005741, GO:0031966, GO:0032473 |
 | NEUCR/alo-1 | IEA | ACCEPT | GO:0005741, GO:0031966, GO:0032473 |
 | NEUCR/mcr-1 | IBA | ACCEPT | GO:0005741 |
@@ -495,6 +639,7 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | SCHPO/SPAC3A11.07 | IEA | ACCEPT | GO:0005743 |
 | SCHPO/SPAC4H3.09 | IBA | ACCEPT | GO:0005759, GO:0099128 |
 | SCHPO/SPAC4H3.09 | IEA | ACCEPT | GO:0005759, GO:0099128 |
+| SCHPO/SPBC27B12.09c | IBA | ACCEPT | GO:0005743 |
 | SCHPO/SPBC3H7.04 | IEA | KEEP_AS_NON_CORE | GO:0005763 |
 | SCHPO/SPBC3H7.04 | ISS | KEEP_AS_NON_CORE | GO:0005763 |
 | SCHPO/SPBC947.15c | IBA | ACCEPT | GO:0005759 |
@@ -550,6 +695,9 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | SCHPO/hem1 | IBA | ACCEPT | GO:0005759 |
 | SCHPO/hem14 | IEA | ACCEPT | GO:0005743, GO:0099617 |
 | SCHPO/hem15 | IBA | ACCEPT | GO:0005743, GO:0099617 |
+| SCHPO/hsp10 | IBA | ACCEPT | GO:0005759 |
+| SCHPO/hsp10 | IEA | ACCEPT | GO:0005759 |
+| SCHPO/icp55 | IBA | ACCEPT | GO:0005743, GO:0005759, GO:0099617 |
 | SCHPO/idh1 | IBA | ACCEPT | GO:0005759 |
 | SCHPO/idh1 | IEA | ACCEPT | GO:0005759 |
 | SCHPO/idh2 | IBA | ACCEPT | GO:0005759 |
@@ -572,12 +720,15 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | SCHPO/lys4 | IEA | ACCEPT | GO:0005759 |
 | SCHPO/maa1 | IBA | ACCEPT | GO:0005759 |
 | SCHPO/maa1 | ISS | ACCEPT | GO:0005759 |
+| SCHPO/mcp60 | IEA | ACCEPT | GO:0005743, GO:0005758, GO:0005759, GO:0042645 |
 | SCHPO/mdh1 | IBA | ACCEPT | GO:0005759 |
 | SCHPO/met7 | IBA | ACCEPT | GO:0005743, GO:0005759 |
 | SCHPO/mmf2 | IBA | ACCEPT | GO:0005759 |
 | SCHPO/mmf2 | IEA | ACCEPT | GO:0005759 |
 | SCHPO/mss116 | IBA | ACCEPT | GO:0005759 |
 | SCHPO/ndk1 | IBA | KEEP_AS_NON_CORE | GO:0005758 |
+| SCHPO/oct1 | IEA | ACCEPT | GO:0005759 |
+| SCHPO/pam16 | IEA | ACCEPT | GO:0001405, GO:0005743, GO:0005744 |
 | SCHPO/pfk1 | IBA | KEEP_AS_NON_CORE | GO:0032473 |
 | SCHPO/pgs1 | IBA | ACCEPT | GO:0005743, GO:0005759, GO:0031966 |
 | SCHPO/pgs1 | IEA | ACCEPT | GO:0005743, GO:0005759, GO:0031966 |
@@ -587,21 +738,29 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | SCHPO/psd1 | IEA | ACCEPT | GO:0005743 |
 | SCHPO/put1 | IBA | ACCEPT | GO:0005759 |
 | SCHPO/put1 | IEA | ACCEPT | GO:0005759 |
+| SCHPO/qcr1 | IEA | ACCEPT | GO:0005743, GO:0005759, GO:0017087 |
 | SCHPO/rpo41 | IEA | ACCEPT | GO:0005759, GO:0034245 |
 | SCHPO/sdh1 | IBA | ACCEPT | GO:0005743, GO:0099617 |
+| SCHPO/shm2 | IBA | ACCEPT | GO:0005759 |
+| SCHPO/shm2 | IEA | ACCEPT | GO:0005759 |
 | SCHPO/sod2 | IBA | ACCEPT | GO:0005759 |
 | SCHPO/sod2 | IEA | ACCEPT | GO:0005759 |
+| SCHPO/ssc1 | IBA | ACCEPT | GO:0001405, GO:0005759 |
 | SCHPO/sws2 | IBA | ACCEPT | GO:0005763 |
 | SCHPO/sws2 | IEA | ACCEPT | GO:0005763 |
 | SCHPO/tam41 | IBA | ACCEPT | GO:0005743, GO:0005759, GO:0031314 |
 | SCHPO/tda1 | IEA | ACCEPT | GO:0005759 |
 | SCHPO/tda1 | ISS | ACCEPT | GO:0005759 |
+| SCHPO/uga1 | IBA | UNDECIDED | GO:0005759 |
 | SCHPO/vms1 | IEA | KEEP_AS_NON_CORE | GO:0032473, GO:0036266 |
 | SCHPO/vms1 | ISS | KEEP_AS_NON_CORE | GO:0032473, GO:0036266 |
 | SCHPO/yml6 | IEA | ACCEPT | GO:0005762 |
+| SCHPO/zim17 | IBA | ACCEPT | GO:0005759 |
 | TRYB2/REL1 | IEA | ACCEPT | GO:0020023, GO:0031019 |
 | TRYB2/REL1 | ISS | ACCEPT | GO:0020023, GO:0031019 |
 | TRYB2/REL1 | RCA | ACCEPT | GO:0020023, GO:0031019 |
+| TRYB2/REL2 | IEA | ACCEPT | GO:0020023, GO:0031019 |
+| TRYB2/REL2 | RCA | ACCEPT | GO:0020023, GO:0031019 |
 | human/AADAT | IBA | ACCEPT | GO:0005759 |
 | human/AADAT | IEA | ACCEPT | GO:0005759 |
 | human/AARS2 | IBA | ACCEPT | GO:0005759 |
@@ -610,6 +769,10 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/ABAT | IBA | ACCEPT | GO:0005759 |
 | human/ABAT | ISS | ACCEPT | GO:0005759 |
 | human/ABCE1 | IEA | KEEP_AS_NON_CORE | GO:0005759 |
+| human/ABHD10 | IBA | ACCEPT | GO:0005759 |
+| human/ABHD10 | IEA | ACCEPT | GO:0005759 |
+| human/ABHD11 | IBA | ACCEPT | GO:0005759 |
+| human/ABHD11 | IEA | ACCEPT | GO:0005759 |
 | human/ABHD18 | IEA | ACCEPT | GO:0005743 |
 | human/ACAA2 | IBA | KEEP_AS_NON_CORE | GO:0005759 |
 | human/ACAA2 | IEA | KEEP_AS_NON_CORE | GO:0005759 |
@@ -626,14 +789,31 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/ACADVL | ISS | ACCEPT | GO:0005743, GO:0005759, GO:0031966, GO:0042645 |
 | human/ACAT1 | IBA | ACCEPT | GO:0005759 |
 | human/ACAT1 | IEA | ACCEPT | GO:0005759 |
+| human/ACO2 | IBA | ACCEPT | GO:0005759 |
+| human/ACO2 | IEA | ACCEPT | GO:0005759 |
+| human/ACOT9 | IBA | ACCEPT | GO:0005743, GO:0005759 |
+| human/ACOT9 | IEA | ACCEPT | GO:0005743, GO:0005759 |
+| human/ACOT9 | ISS | ACCEPT | GO:0005743, GO:0005759 |
+| human/ACOT9 | ISS | ACCEPT | GO:0005743, GO:0005759 |
+| human/ACP6 | IBA | ACCEPT | GO:0005759 |
+| human/ACP6 | IEA | ACCEPT | GO:0005759 |
+| human/ACSF3 | IBA | ACCEPT | GO:0005759 |
+| human/ACSF3 | IEA | ACCEPT | GO:0005759 |
 | human/ACSL1 | IEA | ACCEPT | GO:0005741 |
 | human/ACSL1 | ISS | ACCEPT | GO:0005741 |
 | human/ACSL4 | IEA | ACCEPT | GO:0005741 |
+| human/ACSM4 | IEA | ACCEPT | GO:0005759 |
+| human/ACSM4 | ISS | ACCEPT | GO:0005759 |
+| human/ACSS1 | IBA | ACCEPT | GO:0005759 |
 | human/ADCK1 | IEA | ACCEPT | GO:0005743 |
 | human/ADCK2 | IBA | ACCEPT | GO:0005743 |
 | human/ADCK2 | IEA | ACCEPT | GO:0005743 |
+| human/ADHFE1 | IBA | ACCEPT | GO:0005759 |
+| human/ADHFE1 | IEA | ACCEPT | GO:0005759 |
+| human/ADHFE1 | ISS | ACCEPT | GO:0005759 |
 | human/ADPRS | IBA | ACCEPT | GO:0005759 |
 | human/AGK | IBA | ACCEPT | GO:0005741, GO:0005743, GO:0005758, GO:0031966, GO:0042721 |
+| human/AGMAT | IEA | ACCEPT | GO:0005759 |
 | human/AGTPBP1 | IEA | KEEP_AS_NON_CORE | GO:0005741 |
 | human/AGTPBP1 | ISS | KEEP_AS_NON_CORE | GO:0005741 |
 | human/AGXT2 | IBA | ACCEPT | GO:0005759 |
@@ -643,10 +823,14 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/AK2 | IBA | ACCEPT | GO:0005758 |
 | human/AK4P3 | IEA | ACCEPT | GO:0005759 |
 | human/AKT1 | IEA | KEEP_AS_NON_CORE | GO:0005758 |
+| human/ALAS1 | IBA | ACCEPT | GO:0005743, GO:0005759 |
 | human/ALAS2 | IBA | ACCEPT | GO:0005743, GO:0005759 |
 | human/ALAS2 | IEA | ACCEPT | GO:0005743, GO:0005759 |
 | human/ALDH18A1 | IBA | ACCEPT | GO:0005743, GO:0005759, GO:0031966 |
 | human/ALDH18A1 | IEA | ACCEPT | GO:0005743, GO:0005759, GO:0031966 |
+| human/ALDH2 | IBA | ACCEPT | GO:0005759 |
+| human/ALDH2 | IEA | ACCEPT | GO:0005759 |
+| human/ALDH2 | ISS | ACCEPT | GO:0005759 |
 | human/ALDH5A1 | IBA | ACCEPT | GO:0005759 |
 | human/ALDH5A1 | IEA | ACCEPT | GO:0005759 |
 | human/ALDH5A1 | ISS | ACCEPT | GO:0005759 |
@@ -701,6 +885,8 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/ATP5ME | IBA | ACCEPT | GO:0005743 |
 | human/ATP5ME | IC | ACCEPT | GO:0005743 |
 | human/ATP5ME | IEA | ACCEPT | GO:0005743 |
+| human/ATP5MF | IC | ACCEPT | GO:0005743 |
+| human/ATP5MF | IEA | ACCEPT | GO:0005743 |
 | human/ATP5MJ | IEA | ACCEPT | GO:0005743, GO:0031966 |
 | human/ATP5PF | IC | ACCEPT | GO:0005743 |
 | human/ATP5PF | IEA | ACCEPT | GO:0005743 |
@@ -726,6 +912,10 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/BCL2L11 | IEA | ACCEPT | GO:0005741 |
 | human/BCL2L13 | IBA | ACCEPT | GO:0031966 |
 | human/BCL2L13 | IEA | ACCEPT | GO:0031966 |
+| human/BCO2 | IBA | ACCEPT | GO:0005759 |
+| human/BCO2 | IEA | ACCEPT | GO:0005759 |
+| human/BCO2 | ISS | ACCEPT | GO:0005759 |
+| human/BCO2 | ISS | ACCEPT | GO:0005759 |
 | human/BCS1L | IEA | ACCEPT | GO:0005743 |
 | human/BECN1 | IEA | ACCEPT | GO:0031966, GO:0032473 |
 | human/BID | IBA | ACCEPT | GO:0005741, GO:0031966 |
@@ -743,18 +933,22 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/CHCHD10 | IBA | ACCEPT | GO:0005758, GO:0061617 |
 | human/CHCHD10 | IEA | ACCEPT | GO:0005758, GO:0061617 |
 | human/CHCHD4 | IEA | MARK_AS_OVER_ANNOTATED | GO:0005758 |
+| human/CHCHD7 | IBA | ACCEPT | GO:0005758 |
 | human/CKMT1A | IBA | KEEP_AS_NON_CORE | GO:0005743, GO:0005758 |
 | human/CKMT2 | IBA | KEEP_AS_NON_CORE | GO:0005743, GO:0005758 |
+| human/CLPB | IBA | ACCEPT | GO:0005758 |
 | human/CLPP | IEA | ACCEPT | GO:0005759, GO:0009841 |
 | human/CLPX | IEA | KEEP_AS_NON_CORE | GO:0005743, GO:0005759, GO:0009841, GO:0042645 |
 | human/CLU | IEA | KEEP_AS_NON_CORE | GO:0005743, GO:0031966 |
 | human/CLYBL | IEA | ACCEPT | GO:0005759 |
+| human/CNP | IEA | ACCEPT | GO:0005743 |
 | human/COA4 | IEA | KEEP_AS_NON_CORE | GO:0005758 |
 | human/COA5 | IBA | ACCEPT | GO:0005743, GO:0005758 |
 | human/COA6 | IBA | MODIFY | GO:0005758 |
 | human/COA6 | IEA | MODIFY | GO:0005758 |
 | human/COA6 | ISS | ACCEPT | GO:0005758 |
 | human/COA8 | IBA | ACCEPT | GO:0005743, GO:0099617 |
+| human/COQ3 | IBA | ACCEPT | GO:0005743, GO:0005759, GO:0031314 |
 | human/COQ4 | IBA | KEEP_AS_NON_CORE | GO:0005743, GO:0031314 |
 | human/COQ6 | IBA | KEEP_AS_NON_CORE | GO:0005743, GO:0031314 |
 | human/COQ7 | IEA | KEEP_AS_NON_CORE | GO:0005743, GO:0031314 |
@@ -768,6 +962,8 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/COX5B | IBA | ACCEPT | GO:0005740, GO:0005743, GO:0031966 |
 | human/COX6B1 | IBA | ACCEPT | GO:0005743, GO:0031966 |
 | human/COX6B1 | IEA | ACCEPT | GO:0005743, GO:0031966 |
+| human/COX6B2 | IBA | ACCEPT | GO:0005743, GO:0005758, GO:0030061 |
+| human/COX6B2 | IEA | ACCEPT | GO:0005743, GO:0005758, GO:0030061 |
 | human/COX7B | IBA | ACCEPT | GO:0005743, GO:0031966 |
 | human/COX8A | IBA | ACCEPT | GO:0005743, GO:0031966 |
 | human/COXFA4 | IBA | ACCEPT | GO:0005743, GO:0031966 |
@@ -783,6 +979,7 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/CYP11A1 | ISS | ACCEPT | GO:0005743, GO:0005759 |
 | human/CYP11B1 | IEA | ACCEPT | GO:0005743 |
 | human/CYP11B2 | IEA | ACCEPT | GO:0005743 |
+| human/CYP1A1 | IBA | KEEP_AS_NON_CORE | GO:0005743 |
 | human/CYP27A1 | IBA | TOO_GENERAL | GO:0005743, GO:0005759 |
 | human/CYP27A1 | IEA | TOO_GENERAL | GO:0005743, GO:0005759 |
 | human/CYP27B1 | IBA | ACCEPT | GO:0005741, GO:0005743, GO:0031966 |
@@ -792,7 +989,7 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/D2HGDH | IEA | TOO_GENERAL | GO:0005759 |
 | human/D2HGDH | ISS | TOO_GENERAL | GO:0005759 |
 | human/DARS2 | IBA | ACCEPT | GO:0005759, GO:0031966 |
-| human/DBT | IBA | TOO_GENERAL | GO:0005759, GO:0042645 |
+| human/DBT | IBA | ACCEPT | GO:0005759, GO:0042645 |
 | human/DELE1 | IBA | ACCEPT | GO:0005741, GO:0005743 |
 | human/DELE1 | IEA | ACCEPT | GO:0005741, GO:0005743 |
 | human/DGUOK | IBA | MODIFY | GO:0005759 |
@@ -803,8 +1000,8 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/DIABLO | IBA | ACCEPT | GO:0005758 |
 | human/DIABLO | IEA | ACCEPT | GO:0005758 |
 | human/DLAT | IBA | KEEP_AS_NON_CORE | GO:0005759 |
-| human/DLD | IBA | MODIFY | GO:0005759 |
-| human/DLD | IEA | MODIFY | GO:0005759 |
+| human/DLD | IBA | ACCEPT | GO:0005759 |
+| human/DLD | IEA | ACCEPT | GO:0005759 |
 | human/DLST | IBA | ACCEPT | GO:0005759 |
 | human/DNAJC11 | IEA | ACCEPT | GO:0005741, GO:0140275 |
 | human/DNAJC15 | IEA | KEEP_AS_NON_CORE | GO:0001405, GO:0005743, GO:0005744 |
@@ -813,22 +1010,32 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/DUT | IEA | ACCEPT | GO:0005759 |
 | human/EARS2 | IBA | MODIFY | GO:0005759 |
 | human/EARS2 | IEA | MODIFY | GO:0005759 |
+| human/ECH1 | IBA | ACCEPT | GO:0005759 |
+| human/ECH1 | IEA | ACCEPT | GO:0005759 |
 | human/ECHS1 | IBA | ACCEPT | GO:0005759 |
 | human/ELAC2 | IBA | ACCEPT | GO:0005759, GO:0042645 |
 | human/ELAC2 | IEA | ACCEPT | GO:0005759, GO:0042645 |
 | human/ENDOG | IEA | ACCEPT | GO:0005743 |
-| human/ETFA | IBA | MODIFY | GO:0005759 |
-| human/ETFA | IEA | MODIFY | GO:0005759 |
-| human/ETFB | IBA | MODIFY | GO:0005759 |
-| human/ETFB | IEA | MODIFY | GO:0005759 |
+| human/ERBB4 | IEA | KEEP_AS_NON_CORE | GO:0005759 |
+| human/ETFA | IBA | ACCEPT | GO:0005759 |
+| human/ETFA | IEA | ACCEPT | GO:0005759 |
+| human/ETFB | IBA | ACCEPT | GO:0005759 |
+| human/ETFB | IEA | ACCEPT | GO:0005759 |
 | human/ETFDH | IEA | MODIFY | GO:0005743, GO:0031966 |
+| human/ETFRF1 | IBA | ACCEPT | GO:0005759 |
+| human/ETFRF1 | IEA | ACCEPT | GO:0005759 |
 | human/ETHE1 | IBA | MODIFY | GO:0005759 |
 | human/ETHE1 | IEA | MODIFY | GO:0005759 |
 | human/ETNPPL | IEA | UNDECIDED | GO:0005759 |
+| human/FAHD1 | IBA | ACCEPT | GO:0005759 |
+| human/FAHD1 | IEA | ACCEPT | GO:0005759 |
 | human/FARS2 | IBA | ACCEPT | GO:0005759 |
 | human/FARS2 | IEA | ACCEPT | GO:0005759 |
 | human/FARS2 | ISS | ACCEPT | GO:0005759 |
 | human/FASTKD2 | IEA | ACCEPT | GO:0005759, GO:0042645 |
+| human/FDX1 | IBA | ACCEPT | GO:0005759 |
+| human/FDX2 | IBA | ACCEPT | GO:0005759 |
+| human/FDX2 | IEA | ACCEPT | GO:0005759 |
 | human/FDXR | IBA | ACCEPT | GO:0005743, GO:0005759 |
 | human/FDXR | IEA | ACCEPT | GO:0005743, GO:0005759 |
 | human/FECH | IBA | ACCEPT | GO:0005743, GO:0031966 |
@@ -837,20 +1044,24 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/FH | IEA | ACCEPT | GO:0005759 |
 | human/FKBP8 | IEA | ACCEPT | GO:0005740, GO:0031966 |
 | human/FLVCR1 | IBA | KEEP_AS_NON_CORE | GO:0005743, GO:0031966 |
+| human/FOXO3 | IEA | ACCEPT | GO:0005741, GO:0005759 |
+| human/FPGS | IBA | ACCEPT | GO:0005743, GO:0005759 |
 | human/FXN | IBA | ACCEPT | GO:0005759, GO:0099128 |
 | human/FXN | IEA | ACCEPT | GO:0005759, GO:0099128 |
 | human/GARS1 | IBA | ACCEPT | GO:0005759 |
 | human/GARS1 | IEA | ACCEPT | GO:0005759 |
 | human/GATD3 | IBA | MODIFY | GO:0005759 |
 | human/GATD3 | IEA | MODIFY | GO:0005759 |
-| human/GCDH | IEA | ACCEPT | GO:0005759 |
 | human/GCK | IEA | KEEP_AS_NON_CORE | GO:0032473 |
 | human/GCK | ISS | KEEP_AS_NON_CORE | GO:0032473 |
 | human/GCSH | IBA | ACCEPT | GO:0005759 |
 | human/GCSH | IEA | ACCEPT | GO:0005759 |
-| human/GFER | IEA | MARK_AS_OVER_ANNOTATED | GO:0005758 |
+| human/GFER | IBA | ACCEPT | GO:0005758 |
+| human/GFER | IEA | ACCEPT | GO:0005758 |
 | human/GFM1 | IBA | ACCEPT | GO:0005759 |
 | human/GFM1 | IEA | ACCEPT | GO:0005759 |
+| human/GFM2 | IEA | ACCEPT | GO:0005759 |
+| human/GK | IBA | ACCEPT | GO:0005741 |
 | human/GLDC | IBA | ACCEPT | GO:0005759 |
 | human/GLDC | IEA | ACCEPT | GO:0005759 |
 | human/GLRX5 | IEA | KEEP_AS_NON_CORE | GO:0005759 |
@@ -869,16 +1080,22 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/GPAM | IBA | MODIFY | GO:0005741 |
 | human/GPD2 | IBA | KEEP_AS_NON_CORE | GO:0005743 |
 | human/GPD2 | IEA | KEEP_AS_NON_CORE | GO:0005743 |
+| human/GPX1 | IBA | ACCEPT | GO:0005759 |
+| human/GPX1 | IEA | ACCEPT | GO:0005759 |
+| human/GPX1 | ISS | ACCEPT | GO:0005759 |
 | human/GPX4 | IBA | ACCEPT | GO:0005743 |
 | human/GPX4 | IEA | ACCEPT | GO:0005743 |
 | human/GSR | IBA | ACCEPT | GO:0005759 |
 | human/GSR | IEA | ACCEPT | GO:0005759 |
 | human/GSTZ1 | IBA | KEEP_AS_NON_CORE | GO:0005759 |
 | human/GSTZ1 | ISS | KEEP_AS_NON_CORE | GO:0005759 |
-| human/HADH | IBA | KEEP_AS_NON_CORE | GO:0005759 |
-| human/HADH | IEA | KEEP_AS_NON_CORE | GO:0005759 |
-| human/HADHA | IEA | KEEP_AS_NON_CORE | GO:0005743, GO:0016507, GO:0042645 |
-| human/HADHB | IEA | KEEP_AS_NON_CORE | GO:0005740, GO:0005741, GO:0005743, GO:0016507, GO:0042645 |
+| human/HADH | IBA | ACCEPT | GO:0005759 |
+| human/HADH | IEA | ACCEPT | GO:0005759 |
+| human/HADHA | IEA | ACCEPT | GO:0005743, GO:0016507, GO:0042645 |
+| human/HADHB | IEA | ACCEPT | GO:0005740, GO:0005741, GO:0005743, GO:0016507, GO:0042645 |
+| human/HAGH | IBA | ACCEPT | GO:0005759 |
+| human/HAX1 | IBA | ACCEPT | GO:0005741, GO:0005758, GO:0005759 |
+| human/HAX1 | IEA | ACCEPT | GO:0005741, GO:0005758, GO:0005759 |
 | human/HIBADH | IBA | KEEP_AS_NON_CORE | GO:0005759 |
 | human/HIBADH | IEA | KEEP_AS_NON_CORE | GO:0005759 |
 | human/HIBCH | IBA | KEEP_AS_NON_CORE | GO:0005759 |
@@ -904,9 +1121,21 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/HSPA9 | IBA | ACCEPT | GO:0001401, GO:0005743, GO:0005759, GO:0042645, GO:0140275 |
 | human/HSPA9 | IEA | ACCEPT | GO:0001401, GO:0005743, GO:0005759, GO:0042645, GO:0140275 |
 | human/HSPD1 | IEA | MODIFY | GO:0005743, GO:0005759 |
+| human/HTD2 | IBA | ACCEPT | GO:0005759 |
+| human/HTD2 | IEA | ACCEPT | GO:0005759 |
+| human/HTRA2 | IBA | ACCEPT | GO:0005758, GO:0031966 |
+| human/HTRA2 | IEA | ACCEPT | GO:0005758, GO:0031966 |
 | human/IBA57 | IEA | ACCEPT | GO:0005759, GO:0120510 |
+| human/IDH2 | IBA | ACCEPT | GO:0005759 |
+| human/IDH2 | IEA | ACCEPT | GO:0005759 |
+| human/IDH2 | ISS | ACCEPT | GO:0005759 |
+| human/IDH3A | IBA | ACCEPT | GO:0005759 |
+| human/IDH3A | IEA | ACCEPT | GO:0005759 |
 | human/IDH3B | IBA | ACCEPT | GO:0005759 |
 | human/IDH3B | IEA | ACCEPT | GO:0005759 |
+| human/IDH3G | IBA | ACCEPT | GO:0005759 |
+| human/IDH3G | IEA | ACCEPT | GO:0005759 |
+| human/IDH3G | ISS | ACCEPT | GO:0005759 |
 | human/ISCA1 | IBA | ACCEPT | GO:0005759, GO:0120510 |
 | human/ISCA1 | IEA | ACCEPT | GO:0005759, GO:0120510 |
 | human/ISCA2 | IBA | ACCEPT | GO:0005759, GO:0120510 |
@@ -915,36 +1144,63 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/IVD | IBA | ACCEPT | GO:0005759 |
 | human/IVD | IEA | ACCEPT | GO:0005759 |
 | human/LDHB | IBA | KEEP_AS_NON_CORE | GO:0005743 |
+| human/LDHD | IBA | ACCEPT | GO:0005743 |
+| human/LDHD | IEA | ACCEPT | GO:0005743 |
+| human/LDHD | ISS | ACCEPT | GO:0005743 |
 | human/LETM1 | IBA | ACCEPT | GO:0005743 |
 | human/LETM1 | IEA | ACCEPT | GO:0005743 |
 | human/LIAS | IBA | ACCEPT | GO:0005759 |
 | human/LIAS | IEA | ACCEPT | GO:0005759 |
 | human/LIAS | ISS | ACCEPT | GO:0005759 |
+| human/LIG3 | IEA | ACCEPT | GO:0005759 |
+| human/LIPT1 | IBA | ACCEPT | GO:0005759 |
+| human/LIPT1 | IEA | ACCEPT | GO:0005759 |
+| human/LIPT1 | ISS | ACCEPT | GO:0005759 |
+| human/LIPT2 | IBA | ACCEPT | GO:0005759 |
+| human/LIPT2 | IEA | ACCEPT | GO:0005759 |
 | human/LONP1 | IEA | KEEP_AS_NON_CORE | GO:0005759, GO:0042645 |
 | human/LRPPRC | IBA | ACCEPT | GO:0005759, GO:0042645 |
 | human/LRPPRC | IEA | ACCEPT | GO:0005759, GO:0042645 |
 | human/LYRM4 | IBA | ACCEPT | GO:0005759, GO:0099128 |
 | human/LYRM4 | IEA | ACCEPT | GO:0005759, GO:0099128 |
 | human/LYRM7 | IEA | ACCEPT | GO:0005759, GO:0031966 |
+| human/MCAT | IBA | ACCEPT | GO:0005759 |
+| human/MCAT | IEA | ACCEPT | GO:0005759 |
 | human/MCCC1 | IBA | ACCEPT | GO:0005759 |
 | human/MCCC2 | IBA | ACCEPT | GO:0005759 |
 | human/MCEE | IEA | ACCEPT | GO:0005759 |
 | human/MCL1 | IEA | ACCEPT | GO:0005741 |
+| human/MCUB | ISS | ACCEPT | GO:0005743, GO:1990246 |
 | human/MDH2 | IBA | KEEP_AS_NON_CORE | GO:0005759 |
+| human/ME2 | IBA | ACCEPT | GO:0005759 |
+| human/ME3 | IBA | ACCEPT | GO:0005759 |
+| human/MECR | IBA | ACCEPT | GO:0005759 |
+| human/MECR | IEA | ACCEPT | GO:0005759 |
+| human/MFN1 | IEA | ACCEPT | GO:0005741, GO:0098799 |
 | human/MFN2 | IEA | ACCEPT | GO:0005741 |
+| human/MGST1 | IBA | ACCEPT | GO:0005741 |
 | human/MICOS10 | IBA | ACCEPT | GO:0005743, GO:0044284, GO:0061617, GO:0140275 |
+| human/MICU2 | IEA | ACCEPT | GO:0005743, GO:0005758, GO:1990246 |
+| human/MICU2 | ISS | ACCEPT | GO:0005743, GO:0005758, GO:1990246 |
+| human/MICU3 | IEA | ACCEPT | GO:0005743, GO:0005758, GO:1990246 |
 | human/MIEF1__L0R8F8 | IEA | ACCEPT | GO:0005759 |
+| human/MLYCD | IEA | ACCEPT | GO:0005759 |
 | human/MMAA | IEA | ACCEPT | GO:0005759 |
 | human/MMAB | IEA | ACCEPT | GO:0005759 |
 | human/MMADHC | IBA | KEEP_AS_NON_CORE | GO:0005759 |
 | human/MMADHC | IEA | KEEP_AS_NON_CORE | GO:0005759 |
 | human/MMUT | IBA | ACCEPT | GO:0005759 |
 | human/MMUT | IEA | ACCEPT | GO:0005759 |
+| human/MPC2 | IEA | ACCEPT | GO:0005743, GO:0098800, GO:7770001 |
+| human/MPST | IBA | ACCEPT | GO:0005759 |
+| human/MPST | IEA | ACCEPT | GO:0005759 |
+| human/MPST | ISS | ACCEPT | GO:0005759 |
 | human/MRM2 | IBA | MODIFY | GO:0005759 |
 | human/MRM2 | IEA | MODIFY | GO:0005759 |
 | human/MRM2 | ISS | MODIFY | GO:0005759 |
 | human/MRPS22 | IEA | ACCEPT | GO:0005743, GO:0005761, GO:0005763 |
 | human/MRPS7 | IEA | ACCEPT | GO:0005743, GO:0005763 |
+| human/MSTO1 | IBA | UNDECIDED | GO:0005741 |
 | human/MT-ND6 | IBA | ACCEPT | GO:0005743 |
 | human/MTCH1 | IBA | ACCEPT | GO:0005741 |
 | human/MTCH2 | IBA | MARK_AS_OVER_ANNOTATED | GO:0005741 |
@@ -956,6 +1212,7 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/MTHFD2 | IBA | ACCEPT | GO:0005759 |
 | human/MTHFD2 | IEA | ACCEPT | GO:0005759 |
 | human/MTHFD2 | ISS | ACCEPT | GO:0005759 |
+| human/MTHFS | IBA | ACCEPT | GO:0005759 |
 | human/MTIF2 | IBA | ACCEPT | GO:0005759 |
 | human/MTIF2 | IEA | ACCEPT | GO:0005759 |
 | human/MTIF3 | IBA | ACCEPT | GO:0005759 |
@@ -966,6 +1223,7 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/MTX2 | IEA | MARK_AS_OVER_ANNOTATED | GO:0001401, GO:0005741, GO:0140275 |
 | human/NADK2 | IBA | ACCEPT | GO:0005759 |
 | human/NADK2 | IEA | ACCEPT | GO:0005759 |
+| human/NAXD | IEA | ACCEPT | GO:0005759 |
 | human/NDUFA11 | ISS | KEEP_AS_NON_CORE | GO:0005743 |
 | human/NDUFA12 | IEA | KEEP_AS_NON_CORE | GO:0005743 |
 | human/NDUFA13 | IEA | ACCEPT | GO:0005743, GO:0031966 |
@@ -997,18 +1255,25 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/NFS1 | IEA | ACCEPT | GO:0005759, GO:0099128 |
 | human/NFU1 | IBA | ACCEPT | GO:0005759 |
 | human/NFU1 | IEA | ACCEPT | GO:0005759 |
+| human/NIT1 | IEA | ACCEPT | GO:0005759 |
+| human/NIT1 | ISS | ACCEPT | GO:0005759 |
 | human/NLRX1 | IBA | ACCEPT | GO:0005741 |
+| human/NME3 | IBA | ACCEPT | GO:0005741 |
+| human/NME4 | IBA | ACCEPT | GO:0005741, GO:0005743, GO:0005758, GO:0005759 |
 | human/NMNAT3 | IBA | ACCEPT | GO:0005759 |
 | human/NMNAT3 | IEA | ACCEPT | GO:0005759 |
+| human/NR3C1 | IEA | KEEP_AS_NON_CORE | GO:0005759 |
+| human/NRDC | IEA | ACCEPT | GO:0005759 |
 | human/NSUN2 | IEA | ACCEPT | GO:0005759 |
 | human/NUBPL | IBA | KEEP_AS_NON_CORE | GO:0005759 |
 | human/NUBPL | IEA | KEEP_AS_NON_CORE | GO:0005759 |
 | human/OAT | IBA | ACCEPT | GO:0005759 |
 | human/OAT | IEA | ACCEPT | GO:0005759 |
+| human/OGG1 | IEA | KEEP_AS_NON_CORE | GO:0005759 |
 | human/OMA1 | IEA | MODIFY | GO:0005743, GO:0005758, GO:0031966 |
 | human/OPA1 | IEA | ACCEPT | GO:0005741, GO:0005743, GO:0005758, GO:0030061, GO:0031966 |
-| human/OTC | IBA | ACCEPT | GO:0005759 |
-| human/OTC | IEA | ACCEPT | GO:0005759 |
+| human/OTC | IBA | ACCEPT | GO:0005743, GO:0005759 |
+| human/OTC | IEA | ACCEPT | GO:0005743, GO:0005759 |
 | human/OXCT1 | IBA | ACCEPT | GO:0005759 |
 | human/OXCT1 | IEA | ACCEPT | GO:0005759 |
 | human/PANK2 | IEA | ACCEPT | GO:0005758 |
@@ -1017,36 +1282,67 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/PC | IBA | ACCEPT | GO:0005759 |
 | human/PCCA | IBA | ACCEPT | GO:0005759 |
 | human/PCCB | IBA | ACCEPT | GO:0005759 |
+| human/PCK2 | IBA | ACCEPT | GO:0005759 |
+| human/PCK2 | IEA | ACCEPT | GO:0005759 |
 | human/PDHA1 | IEA | KEEP_AS_NON_CORE | GO:0005759 |
 | human/PDHA1 | ISS | KEEP_AS_NON_CORE | GO:0005759 |
 | human/PDHX | IBA | ACCEPT | GO:0005759 |
+| human/PDK1 | IBA | ACCEPT | GO:0005759 |
+| human/PDK2 | IBA | ACCEPT | GO:0005759 |
+| human/PDK2 | IEA | ACCEPT | GO:0005759 |
+| human/PDK3 | IBA | ACCEPT | GO:0005759 |
+| human/PDK4 | IBA | ACCEPT | GO:0005759 |
 | human/PDSS1 | IBA | ACCEPT | GO:0005759, GO:0032478 |
 | human/PDSS1 | IEA | ACCEPT | GO:0005759, GO:0032478 |
 | human/PDSS2 | IBA | ACCEPT | GO:0005759, GO:0032478 |
 | human/PDSS2 | IEA | ACCEPT | GO:0005759, GO:0032478 |
 | human/PET100 | IEA | ACCEPT | GO:0005743 |
-| human/PET117 | IBA | ACCEPT | GO:0005743 |
-| human/PET117 | IEA | ACCEPT | GO:0005743 |
+| human/PGAM5 | IBA | ACCEPT | GO:0005741, GO:0005743, GO:0031966 |
+| human/PGS1 | IBA | ACCEPT | GO:0005743, GO:0005759 |
+| human/PGS1 | IEA | ACCEPT | GO:0005743, GO:0005759 |
+| human/PGS1 | ISS | ACCEPT | GO:0005743, GO:0005759 |
+| human/PHB1 | IBA | ACCEPT | GO:0005743, GO:0035632 |
+| human/PHB1 | IEA | ACCEPT | GO:0005743, GO:0035632 |
+| human/PHB2 | IBA | ACCEPT | GO:0005741, GO:0005743, GO:0035632, GO:0098800 |
+| human/PHB2 | IEA | ACCEPT | GO:0005741, GO:0005743, GO:0035632, GO:0098800 |
 | human/PHYKPL | IEA | ACCEPT | GO:0005759 |
 | human/PINK1 | IBA | ACCEPT | GO:0005741, GO:0005743, GO:0005758 |
 | human/PINK1 | IEA | ACCEPT | GO:0005741, GO:0005743, GO:0005758 |
+| human/PISD | IBA | ACCEPT | GO:0005743 |
+| human/PISD | IEA | ACCEPT | GO:0005743 |
 | human/PMAIP1 | IBA | ACCEPT | GO:0005741 |
 | human/PMAIP1 | IEA | ACCEPT | GO:0005741 |
 | human/PNPT1 | IBA | ACCEPT | GO:0005758, GO:0005759, GO:0045025 |
 | human/PNPT1 | IEA | ACCEPT | GO:0005758, GO:0005759, GO:0045025 |
 | human/POLDIP2 | IEA | ACCEPT | GO:0005759, GO:0042645 |
+| human/PPA2 | IBA | ACCEPT | GO:0005759 |
+| human/PPA2 | IEA | ACCEPT | GO:0005759 |
+| human/PRDX3 | IBA | ACCEPT | GO:0005759 |
+| human/PRDX3 | IEA | ACCEPT | GO:0005759 |
+| human/PRDX5 | IBA | ACCEPT | GO:0005759 |
+| human/PRDX5 | IEA | ACCEPT | GO:0005759 |
+| human/PRKACA | IEA | KEEP_AS_NON_CORE | GO:0005759 |
+| human/PRKACA | ISS | KEEP_AS_NON_CORE | GO:0005759 |
 | human/PRKN | IEA | ACCEPT | GO:0005741 |
 | human/PRODH | IBA | ACCEPT | GO:0005743, GO:0005759 |
 | human/PRODH | IEA | ACCEPT | GO:0005743, GO:0005759 |
 | human/PTCD3 | IBA | ACCEPT | GO:0005743, GO:0005759, GO:0005763 |
 | human/PTCD3 | IEA | ACCEPT | GO:0005743, GO:0005759, GO:0005763 |
 | human/PYCR1 | IEA | ACCEPT | GO:0005759 |
+| human/QTRT1 | IEA | ACCEPT | GO:0005741, GO:0032473 |
 | human/RAD51C | IEA | ACCEPT | GO:0042645 |
 | human/RAF1 | IBA | KEEP_AS_NON_CORE | GO:0005741 |
 | human/RAF1 | IEA | KEEP_AS_NON_CORE | GO:0005741 |
+| human/RIDA | IBA | ACCEPT | GO:0005759 |
+| human/RIDA | IEA | ACCEPT | GO:0005759 |
+| human/RIDA | ISS | ACCEPT | GO:0005759 |
+| human/RNASEL | IEA | KEEP_AS_NON_CORE | GO:0005759 |
+| human/RPS6KB1 | IEA | KEEP_AS_NON_CORE | GO:0005741 |
 | human/RSAD2 | IBA | KEEP_AS_NON_CORE | GO:0005741, GO:0005743 |
 | human/RSAD2 | IEA | KEEP_AS_NON_CORE | GO:0005741, GO:0005743 |
 | human/SAMM50 | IEA | MODIFY | GO:0001401, GO:0005741, GO:0140275 |
+| human/SARM1 | IBA | KEEP_AS_NON_CORE | GO:0005741 |
+| human/SARM1 | IEA | KEEP_AS_NON_CORE | GO:0005741 |
 | human/SCO1 | IEA | ACCEPT | GO:0005743 |
 | human/SCO2 | IEA | ACCEPT | GO:0005743 |
 | human/SDHA | IEA | ACCEPT | GO:0005743, GO:0005759 |
@@ -1060,8 +1356,10 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/SHC1 | IEA | KEEP_AS_NON_CORE | GO:0005759 |
 | human/SHMT2 | IBA | ACCEPT | GO:0005743, GO:0005759, GO:0042645 |
 | human/SHMT2 | IEA | ACCEPT | GO:0005743, GO:0005759, GO:0042645 |
+| human/SIRT4 | IEA | ACCEPT | GO:0005759 |
 | human/SIRT5 | IBA | MODIFY | GO:0005743, GO:0005758, GO:0005759 |
 | human/SIRT5 | IEA | MODIFY | GO:0005743, GO:0005758, GO:0005759 |
+| human/SLC22A4 | IEA | KEEP_AS_NON_CORE | GO:0005741, GO:0031966 |
 | human/SLC25A1 | IBA | MARK_AS_OVER_ANNOTATED | GO:0005743, GO:0031966 |
 | human/SLC25A13 | IEA | KEEP_AS_NON_CORE | GO:0005743 |
 | human/SLC25A15 | IBA | KEEP_AS_NON_CORE | GO:0005743, GO:0031966 |
@@ -1071,25 +1369,37 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/SLC25A24 | IEA | KEEP_AS_NON_CORE | GO:0005743 |
 | human/SLC25A26 | IEA | KEEP_AS_NON_CORE | GO:0005743 |
 | human/SLC25A3 | IEA | KEEP_AS_NON_CORE | GO:0005743 |
-| human/SLC25A32 | IBA | KEEP_AS_NON_CORE | GO:0005743 |
-| human/SLC25A32 | IEA | KEEP_AS_NON_CORE | GO:0005743 |
-| human/SLC25A36 | IBA | KEEP_AS_NON_CORE | GO:0005743 |
+| human/SLC25A32 | IBA | ACCEPT | GO:0005743 |
+| human/SLC25A32 | IEA | ACCEPT | GO:0005743 |
+| human/SLC25A36 | IBA | ACCEPT | GO:0005743 |
 | human/SLC25A38 | IBA | KEEP_AS_NON_CORE | GO:0005743 |
 | human/SLC25A4 | IEA | KEEP_AS_NON_CORE | GO:0005743, GO:0005757, GO:0031966 |
 | human/SLC25A42 | IBA | KEEP_AS_NON_CORE | GO:0005743 |
 | human/SLC25A42 | IEA | KEEP_AS_NON_CORE | GO:0005743 |
+| human/SLC25A45 | IBA | ACCEPT | GO:0005743, GO:0031966 |
+| human/SLC25A45 | IEA | ACCEPT | GO:0005743, GO:0031966 |
 | human/SLC25A5 | IEA | ACCEPT | GO:0005743, GO:0005757, GO:0042645 |
-| human/SLC25A6 | IEA | KEEP_AS_NON_CORE | GO:0005743, GO:0005744, GO:0005757 |
+| human/SLC25A6 | IEA | ACCEPT | GO:0005743, GO:0005744, GO:0005757 |
 | human/SLC8B1 | IEA | ACCEPT | GO:0005743, GO:0030061, GO:0031966 |
 | human/SMIM26 | IBA | ACCEPT | GO:0005741, GO:0005743, GO:0005758 |
 | human/SNCA | IEA | MARK_AS_OVER_ANNOTATED | GO:0005741, GO:0005743, GO:0005759 |
 | human/SOD1 | IBA | KEEP_AS_NON_CORE | GO:0005758 |
+| human/SOD2 | IBA | ACCEPT | GO:0005759, GO:0042645 |
+| human/SOD2 | IEA | ACCEPT | GO:0005759, GO:0042645 |
 | human/SPHK2 | IEA | KEEP_AS_NON_CORE | GO:0005743 |
 | human/SPHK2 | ISS | KEEP_AS_NON_CORE | GO:0005743 |
 | human/SRC | IEA | KEEP_AS_NON_CORE | GO:0005743 |
+| human/SSBP1 | IEA | ACCEPT | GO:0005759, GO:0042645 |
+| human/SSBP1 | IEA | ACCEPT | GO:0005759, GO:0042645 |
 | human/STAR | IEA | ACCEPT | GO:0005741, GO:0005758, GO:0005759 |
 | human/SUCLA2 | IBA | ACCEPT | GO:0005759 |
 | human/SUCLA2 | IEA | ACCEPT | GO:0005759 |
+| human/SUCLG1 | IBA | ACCEPT | GO:0005759 |
+| human/SUCLG1 | IEA | ACCEPT | GO:0005759 |
+| human/SUCLG2 | IBA | ACCEPT | GO:0005759 |
+| human/SUCLG2 | IEA | ACCEPT | GO:0005759 |
+| human/SUGCT | IBA | ACCEPT | GO:0005759 |
+| human/SUGCT | IEA | ACCEPT | GO:0005759 |
 | human/SUOX | IBA | KEEP_AS_NON_CORE | GO:0005743, GO:0005758, GO:0005759 |
 | human/SURF1 | IBA | ACCEPT | GO:0005743, GO:0062011 |
 | human/TACO1 | IBA | ACCEPT | GO:0005759 |
@@ -1099,19 +1409,35 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/TK2 | IBA | ACCEPT | GO:0005759 |
 | human/TK2 | IEA | ACCEPT | GO:0005759 |
 | human/TMEM65 | IBA | ACCEPT | GO:0005743 |
+| human/TMLHE | IBA | ACCEPT | GO:0005759 |
+| human/TMLHE | IEA | ACCEPT | GO:0005759 |
 | human/TOMM20 | IEA | ACCEPT | GO:0005740, GO:0005741, GO:0005742 |
 | human/TOMM6 | IBA | MARK_AS_OVER_ANNOTATED | GO:0005741, GO:0005742, GO:0140596 |
 | human/TOMM70 | IEA | MARK_AS_OVER_ANNOTATED | GO:0005741, GO:0005742, GO:0031966, GO:0140596 |
+| human/TOP1MT | IEA | ACCEPT | GO:0000262, GO:0042645 |
 | human/TP53 | IEA | ACCEPT | GO:0005759 |
+| human/TRAP1 | IEA | ACCEPT | GO:0005743, GO:0005758, GO:0005759 |
 | human/TRIT1 | IBA | ACCEPT | GO:0005759 |
 | human/TRIT1 | IEA | ACCEPT | GO:0005759 |
 | human/TRMT10C | IBA | ACCEPT | GO:0005759, GO:0030678, GO:0042645 |
 | human/TRMT10C | IEA | ACCEPT | GO:0005759, GO:0030678, GO:0042645 |
+| human/TRMT2B | IEA | ACCEPT | GO:0005759 |
+| human/TRMT61B | IBA | ACCEPT | GO:0005759 |
+| human/TRMU | IBA | ACCEPT | GO:0005759 |
+| human/TRMU | IEA | ACCEPT | GO:0005759 |
+| human/TRMU | ISS | ACCEPT | GO:0005759 |
+| human/TRNT1 | IBA | ACCEPT | GO:0005759 |
+| human/TRNT1 | IEA | ACCEPT | GO:0005759 |
 | human/TSFM | IBA | ACCEPT | GO:0005759 |
 | human/TSFM | IEA | ACCEPT | GO:0005759 |
+| human/TSPO | IEA | ACCEPT | GO:0005741, GO:0031966 |
+| human/TST | IBA | ACCEPT | GO:0005759 |
+| human/TST | IEA | ACCEPT | GO:0005759 |
 | human/TUFM | IBA | ACCEPT | GO:0005741, GO:0005759, GO:0042645 |
 | human/TWNK | IBA | ACCEPT | GO:0000262, GO:0005743, GO:0005759, GO:0042645 |
 | human/TWNK | IEA | ACCEPT | GO:0000262, GO:0005743, GO:0005759, GO:0042645 |
+| human/TXNRD2 | IBA | ACCEPT | GO:0005759 |
+| human/TXNRD2 | IEA | ACCEPT | GO:0005759 |
 | human/TYMS | IBA | KEEP_AS_NON_CORE | GO:0005743, GO:0005759 |
 | human/TYMS | IEA | KEEP_AS_NON_CORE | GO:0005743, GO:0005759 |
 | human/UQCC2 | IEA | ACCEPT | GO:0005743, GO:0005758, GO:0005759, GO:0042645 |
@@ -1119,14 +1445,33 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/UQCRC1 | IEA | ACCEPT | GO:0005743 |
 | human/UQCRC2 | IBA | ACCEPT | GO:0005743 |
 | human/UQCRC2 | IEA | ACCEPT | GO:0005743 |
+| human/VDAC1 | IEA | MODIFY | GO:0005741, GO:0005757, GO:0031966, GO:0042645 |
+| human/WASF1 | IEA | KEEP_AS_NON_CORE | GO:0005741 |
 | human/XRCC3 | IEA | ACCEPT | GO:0042645 |
+| mouse/Abhd10 | IBA | ACCEPT | GO:0005759 |
+| mouse/Abhd10 | IEA | ACCEPT | GO:0005759 |
+| mouse/Abhd10 | ISO | ACCEPT | GO:0005759 |
+| mouse/Abhd10 | ISS | ACCEPT | GO:0005759 |
+| mouse/Abhd11 | IBA | ACCEPT | GO:0005759 |
+| mouse/Abhd11 | IEA | ACCEPT | GO:0005759 |
+| mouse/Abhd11 | ISO | ACCEPT | GO:0005759 |
 | mouse/Acadl | IBA | KEEP_AS_NON_CORE | GO:0005759, GO:0031966 |
 | mouse/Acadl | IEA | KEEP_AS_NON_CORE | GO:0005759, GO:0031966 |
+| mouse/Acsm4 | IEA | ACCEPT | GO:0005759 |
+| mouse/Acsm4 | ISO | ACCEPT | GO:0005759 |
+| mouse/Acsm4 | ISS | ACCEPT | GO:0005759 |
 | mouse/Akt1 | ISO | KEEP_AS_NON_CORE | GO:0005758 |
 | mouse/Aldh2 | IBA | ACCEPT | GO:0005759 |
 | mouse/Aldh7a1 | IEA | ACCEPT | GO:0005759 |
 | mouse/Aldh7a1 | ISO | ACCEPT | GO:0005759 |
 | mouse/Aldh7a1 | ISS | ACCEPT | GO:0005759 |
+| mouse/Atg9a | IEA | MARK_AS_OVER_ANNOTATED | GO:0031966 |
+| mouse/Atg9a | ISO | MARK_AS_OVER_ANNOTATED | GO:0031966 |
+| mouse/Atg9a | ISS | MARK_AS_OVER_ANNOTATED | GO:0031966 |
+| mouse/Atp5f1d | IEA | ACCEPT | GO:0005740, GO:0005743 |
+| mouse/Atp5f1d | ISO | ACCEPT | GO:0005740, GO:0005743 |
+| mouse/Atp5mf | IEA | ACCEPT | GO:0005743 |
+| mouse/Atp5mf | ISO | ACCEPT | GO:0005743 |
 | mouse/Bcat2 | IBA | ACCEPT | GO:0005759 |
 | mouse/Bcat2 | IEA | ACCEPT | GO:0005759 |
 | mouse/Bcat2 | ISO | ACCEPT | GO:0005759 |
@@ -1161,8 +1506,13 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | mouse/Grpel2 | ISO | ACCEPT | GO:0001405, GO:0005743, GO:0005759 |
 | mouse/Hspd1 | IEA | MODIFY | GO:0005743, GO:0005759, GO:0030061 |
 | mouse/Hspd1 | ISO | MODIFY | GO:0005743, GO:0005759, GO:0030061 |
+| mouse/Mdh2 | IBA | ACCEPT | GO:0005743, GO:0005759 |
+| mouse/Mdh2 | IEA | ACCEPT | GO:0005743, GO:0005759 |
+| mouse/Mdh2 | ISA | ACCEPT | GO:0005743, GO:0005759 |
+| mouse/Mdh2 | ISO | ACCEPT | GO:0005743, GO:0005759 |
 | mouse/Ndufb1 | IEA | KEEP_AS_NON_CORE | GO:0005743 |
 | mouse/Ndufb1 | ISO | KEEP_AS_NON_CORE | GO:0005743 |
+| mouse/Pcx | IEA | ACCEPT | GO:0005759 |
 | mouse/Rab7 | ISO | KEEP_AS_NON_CORE | GO:0031966 |
 | mouse/Rab7 | ISS | KEEP_AS_NON_CORE | GO:0031966 |
 | mouse/Sdhaf2__Q8C6I2 | IBA | MODIFY | GO:0005759 |
@@ -1173,6 +1523,8 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | mouse/Sirt5 | IEA | MODIFY | GO:0005743, GO:0005758, GO:0005759 |
 | mouse/Sirt5 | ISO | MODIFY | GO:0005743, GO:0005758, GO:0005759 |
 | mouse/Sirt5 | ISS | MODIFY | GO:0005743, GO:0005758, GO:0005759 |
+| mouse/Slc25a10 | IEA | ACCEPT | GO:0005740, GO:0005743 |
+| mouse/Slc25a10 | ISO | ACCEPT | GO:0005740, GO:0005743 |
 | mouse/Src | IEA | KEEP_AS_NON_CORE | GO:0005743 |
 | mouse/Src | ISO | KEEP_AS_NON_CORE | GO:0005743 |
 | mouse/Surf1 | IBA | ACCEPT | GO:0005743, GO:0031966, GO:0062011 |
@@ -1180,7 +1532,18 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | mouse/Tert | ISO | KEEP_AS_NON_CORE | GO:0042645 |
 | mouse/Trp53 | IEA | KEEP_AS_NON_CORE | GO:0005759 |
 | mouse/Trp53 | ISS | KEEP_AS_NON_CORE | GO:0005759 |
+| rat/Abhd10 | IBA | ACCEPT | GO:0005759 |
+| rat/Abhd10 | IEA | ACCEPT | GO:0005759 |
+| rat/Abhd10 | ISO | ACCEPT | GO:0005759 |
+| rat/Abhd10 | ISS | ACCEPT | GO:0005759 |
+| rat/Abhd11 | IBA | ACCEPT | GO:0005759 |
+| rat/Abhd11 | IEA | ACCEPT | GO:0005759 |
+| rat/Abhd11 | ISO | ACCEPT | GO:0005759 |
+| rat/Abhd11 | ISO | ACCEPT | GO:0005759 |
+| rat/Acsm4 | IEA | ACCEPT | GO:0005759 |
 | rat/Akt1 | ISO | KEEP_AS_NON_CORE | GO:0005758 |
+| rat/Atp5mf | IEA | ACCEPT | GO:0005743 |
+| rat/Atp5mf | ISO | ACCEPT | GO:0005743 |
 | rat/Ckmt2 | IBA | KEEP_AS_NON_CORE | GO:0005743 |
 | rat/Cpt1a | IBA | ACCEPT | GO:0005741 |
 | rat/Cpt1a | IEA | ACCEPT | GO:0005741 |
@@ -1251,6 +1614,7 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | yeast/ARH1 | IBA | ACCEPT | GO:0005743 |
 | yeast/ATP11 | IBA | ACCEPT | GO:0005759 |
 | yeast/ATP11 | IEA | ACCEPT | GO:0005759 |
+| yeast/ATP16 | IEA | ACCEPT | GO:0005743 |
 | yeast/BAT1 | IBA | ACCEPT | GO:0005759 |
 | yeast/CAB5 | IEA | ACCEPT | GO:0031315 |
 | yeast/CAT2 | IBA | ACCEPT | GO:0005743 |
@@ -1272,6 +1636,7 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | yeast/DNM1 | IBA | ACCEPT | GO:0005741 |
 | yeast/ERG6 | IEA | MARK_AS_OVER_ANNOTATED | GO:0005741 |
 | yeast/ETR1 | IBA | ACCEPT | GO:0005759 |
+| yeast/FLX1 | IBA | ACCEPT | GO:0005743 |
 | yeast/FMN1 | IBA | ACCEPT | GO:0005743 |
 | yeast/FUM1 | IBA | ACCEPT | GO:0005759 |
 | yeast/FUM1 | RCA | ACCEPT | GO:0005759 |
@@ -1293,6 +1658,8 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | yeast/ILV5 | IBA | ACCEPT | GO:0005759, GO:0042645 |
 | yeast/ILV5 | IEA | ACCEPT | GO:0005759, GO:0042645 |
 | yeast/ILV6 | IEA | ACCEPT | GO:0042645 |
+| yeast/IMO32 | IBA | ACCEPT | GO:0005759 |
+| yeast/IMO32 | IEA | ACCEPT | GO:0005759 |
 | yeast/KGD1 | IBA | ACCEPT | GO:0005759, GO:0042645 |
 | yeast/KGD1 | IEA | ACCEPT | GO:0005759, GO:0042645 |
 | yeast/KGD1 | RCA | ACCEPT | GO:0005759, GO:0042645 |
@@ -1305,9 +1672,12 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | yeast/LPD1 | IBA | ACCEPT | GO:0005759, GO:0042645 |
 | yeast/LPD1 | RCA | ACCEPT | GO:0005759, GO:0042645 |
 | yeast/LPD1 | RCA | ACCEPT | GO:0005759, GO:0042645 |
-| yeast/LSC1 | IBA | ACCEPT | GO:0042645 |
-| yeast/LSC1 | IEA | ACCEPT | GO:0042645 |
-| yeast/LSC1 | RCA | ACCEPT | GO:0042645 |
+| yeast/LSC1 | IBA | ACCEPT | GO:0005759, GO:0042645 |
+| yeast/LSC1 | IEA | ACCEPT | GO:0005759, GO:0042645 |
+| yeast/LSC1 | RCA | ACCEPT | GO:0005759, GO:0042645 |
+| yeast/LSC2 | IBA | ACCEPT | GO:0005759 |
+| yeast/LSC2 | IEA | ACCEPT | GO:0005759 |
+| yeast/LSC2 | RCA | ACCEPT | GO:0005759 |
 | yeast/MAE1 | RCA | ACCEPT | GO:0005759 |
 | yeast/MAE1 | RCA | ACCEPT | GO:0005759 |
 | yeast/MCR1 | IBA | ACCEPT | GO:0005741, GO:0005758 |
@@ -1363,6 +1733,7 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 
 | gene | evidence | action | sub-compartments in review |
 |---|---|---|---|
+| AEDAE/CPB1 | IEA | KEEP_AS_NON_CORE |  |
 | ARATH/FAE1 | IEA | ACCEPT |  |
 | ARATH/FKBP42 | IEA | ACCEPT |  |
 | ARATH/FT | IEA | KEEP_AS_NON_CORE |  |
@@ -1370,12 +1741,17 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | ARATH/MVP1 | IEA | ACCEPT |  |
 | ARATH/PIN2 | IBA | UNDECIDED |  |
 | ARATH/PIN3 | IBA | UNDECIDED |  |
+| ASPFU/erg6 | IBA | ACCEPT |  |
+| ASPFU/erg6 | IEA | ACCEPT |  |
 | ASPRC/fogD | IEA | KEEP_AS_NON_CORE |  |
 | CANAL/ERG6 | IBA | ACCEPT |  |
 | CANAL/ERG6 | IEA | ACCEPT |  |
 | CANAL/JEM1 | IBA | ACCEPT |  |
 | CANAL/JEM1 | IEA | ACCEPT |  |
 | CANAL/JEM1 | ISS | ACCEPT |  |
+| CANAR/ERG6 | IEA | ACCEPT |  |
+| CANGA/ERG6 | IEA | ACCEPT |  |
+| CRYN9/ERG6 | IEA | ACCEPT |  |
 | DANRE/prom1a | IEA | MARK_AS_OVER_ANNOTATED |  |
 | DANRE/prom1a | ISS | MARK_AS_OVER_ANNOTATED |  |
 | DANRE/tomt | IEA | ACCEPT |  |
@@ -1383,7 +1759,7 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | DANRE/ufsp2 | IEA | ACCEPT |  |
 | DANRE/ufsp2 | ISS | ACCEPT |  |
 | DERPT/Derp23 | IEA | KEEP_AS_NON_CORE |  |
-| DESRO/K9J287 | IEA | ACCEPT |  |
+| DESRO/K9J287 | IEA | MARK_AS_OVER_ANNOTATED |  |
 | DICDI/tlcd4b | IBA | ACCEPT |  |
 | DROME/CG3631 | IEA | ACCEPT |  |
 | DROME/P58IPK | IBA | ACCEPT |  |
@@ -1406,120 +1782,152 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | PHYPA/PINA | IBA | UNDECIDED |  |
 | PHYPA/PINB | IBA | UNDECIDED |  |
 | PLAF7/HAP2 | IBA | KEEP_AS_NON_CORE |  |
+| PLAVS/POFUT2 | IEA | ACCEPT |  |
+| PLAVS/POFUT2 | ISS | ACCEPT |  |
 | SCHPO/adg2 | IEA | KEEP_AS_NON_CORE |  |
 | SCHPO/ayr1 | IBA | ACCEPT |  |
 | SCHPO/ayr1 | IEA | ACCEPT |  |
 | SCHPO/erg6 | IBA | ACCEPT |  |
 | SCHPO/erg6 | IEA | ACCEPT |  |
 | SCHPO/fps1 | ISO | KEEP_AS_NON_CORE |  |
-| SCHPO/hcs1 | IC | KEEP_AS_NON_CORE |  |
+| SCHPO/hcs1 | IC | MARK_AS_OVER_ANNOTATED |  |
 | SCHPO/hpt1 | IEA | KEEP_AS_NON_CORE |  |
-| SCHPO/lcb1 | IBA | ACCEPT |  |
-| SCHPO/lcb1 | IEA | ACCEPT |  |
-| SCHPO/lcb2 | IEA | ACCEPT |  |
-| SCHPO/mtl3 | IEA | KEEP_AS_NON_CORE |  |
+| SCHPO/mtl3 | IEA | MARK_AS_OVER_ANNOTATED |  |
 | SCHPO/sil1 | IBA | ACCEPT |  |
 | SCHPO/spo9 | ISO | KEEP_AS_NON_CORE |  |
 | human/A1CF | IEA | KEEP_AS_NON_CORE |  |
 | human/ABCA4 | IEA | KEEP_AS_NON_CORE |  |
 | human/ABCA7 | IEA | KEEP_AS_NON_CORE |  |
+| human/ADAMTS9 | IEA | MARK_AS_OVER_ANNOTATED |  |
 | human/ADIPOQ | ISS | KEEP_AS_NON_CORE |  |
-| human/AGR3 | IBA | ACCEPT |  |
-| human/AGR3 | IEA | ACCEPT |  |
 | human/AHCY | IEA | KEEP_AS_NON_CORE |  |
 | human/AHSA1 | IEA | KEEP_AS_NON_CORE |  |
 | human/AIMP1 | IEA | KEEP_AS_NON_CORE |  |
 | human/AMBRA1 | IEA | ACCEPT |  |
 | human/APEX1 | IEA | KEEP_AS_NON_CORE |  |
 | human/ASB11 | IEA | ACCEPT |  |
-| human/ATP1A1 | ISS | KEEP_AS_NON_CORE |  |
-| human/ATP1A2 | IEA | KEEP_AS_NON_CORE |  |
-| human/ATP2B2 | IEA | UNDECIDED |  |
+| human/ATG4B | IEA | KEEP_AS_NON_CORE |  |
+| human/ATP1A1 | ISS | MARK_AS_OVER_ANNOTATED |  |
+| human/ATP1A2 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/ATP2B2 | IEA | MARK_AS_OVER_ANNOTATED |  |
 | human/ATP7A | IEA | KEEP_AS_NON_CORE |  |
+| human/ATP8B1 | IEA | MARK_AS_OVER_ANNOTATED |  |
 | human/BACE2 | IEA | KEEP_AS_NON_CORE |  |
-| human/BAK1 | IEA | KEEP_AS_NON_CORE |  |
-| human/BCL2L1 | IEA | ACCEPT |  |
-| human/BNIP3L | IBA | KEEP_AS_NON_CORE |  |
-| human/BNIP3L | IEA | KEEP_AS_NON_CORE |  |
 | human/BRSK2 | IEA | KEEP_AS_NON_CORE |  |
-| human/C18orf32 | IEA | ACCEPT |  |
-| human/C19orf12 | IEA | ACCEPT |  |
 | human/CAVIN1 | IEA | UNDECIDED |  |
+| human/CDC50A | IBA | ACCEPT |  |
 | human/CERKL | IEA | KEEP_AS_NON_CORE |  |
 | human/CGRRF1 | IEA | ACCEPT |  |
-| human/CHRNA3 | IEA | ACCEPT |  |
-| human/CHRNA3 | ISS | ACCEPT |  |
+| human/CHP1 | IEA | ACCEPT |  |
+| human/CHP1 | ISS | ACCEPT |  |
+| human/CHP1 | ISS | ACCEPT |  |
+| human/CHRNA3 | IEA | KEEP_AS_NON_CORE |  |
+| human/CHRNA3 | ISS | KEEP_AS_NON_CORE |  |
 | human/DDX41 | IEA | KEEP_AS_NON_CORE |  |
 | human/DLG4 | IEA | UNDECIDED |  |
 | human/DLG4 | ISS | UNDECIDED |  |
+| human/DNASE1L1 | IEA | MARK_AS_OVER_ANNOTATED |  |
 | human/DNASE1L3 | IEA | KEEP_AS_NON_CORE |  |
+| human/ELAVL1 | IEA | MARK_AS_OVER_ANNOTATED |  |
 | human/FGFR3 | IEA | KEEP_AS_NON_CORE |  |
 | human/FGFR4 | IEA | KEEP_AS_NON_CORE |  |
-| human/GBA | IEA | KEEP_AS_NON_CORE |  |
-| human/GBA | ISS | KEEP_AS_NON_CORE |  |
+| human/FIBIN | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/FOS | IEA | ACCEPT |  |
 | human/GBA1 | IEA | KEEP_AS_NON_CORE |  |
 | human/GBA1 | ISS | KEEP_AS_NON_CORE |  |
 | human/GLUD1 | IEA | KEEP_AS_NON_CORE |  |
-| human/HADHB | IEA | KEEP_AS_NON_CORE |  |
-| human/HMGB1 | IEA | ACCEPT |  |
+| human/HADHB | IEA | UNDECIDED |  |
+| human/HMGB1 | IEA | KEEP_AS_NON_CORE |  |
 | human/HSPA13 | IEA | ACCEPT |  |
+| human/HYAL3 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/HYAL3 | ISS | MARK_AS_OVER_ANNOTATED |  |
+| human/HYAL3 | ISS | MARK_AS_OVER_ANNOTATED |  |
 | human/IFIT2 | IEA | KEEP_AS_NON_CORE |  |
+| human/INPP5K | IBA | ACCEPT |  |
+| human/INPP5K | IEA | ACCEPT |  |
+| human/ITGA5 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/KCNQ1 | IEA | MARK_AS_OVER_ANNOTATED |  |
 | human/KCNRG | IBA | ACCEPT |  |
 | human/KCNRG | IEA | ACCEPT |  |
-| human/KEAP1 | IEA | KEEP_AS_NON_CORE |  |
+| human/KDR | IEA | KEEP_AS_NON_CORE |  |
+| human/KEAP1 | IEA | UNDECIDED |  |
 | human/KIFAP3 | IEA | KEEP_AS_NON_CORE |  |
 | human/LOXL2 | IEA | KEEP_AS_NON_CORE |  |
-| human/LRP2 | IEA | KEEP_AS_NON_CORE |  |
+| human/LRP2 | IEA | UNDECIDED |  |
 | human/LRP5 | IEA | KEEP_AS_NON_CORE |  |
 | human/LRP6 | IEA | KEEP_AS_NON_CORE |  |
+| human/METTL9 | IBA | ACCEPT |  |
+| human/METTL9 | IEA | ACCEPT |  |
+| human/MLC1 | IBA | UNDECIDED |  |
+| human/MLC1 | IEA | KEEP_AS_NON_CORE |  |
 | human/MTMR9 | IEA | KEEP_AS_NON_CORE |  |
-| human/NENF | IBA | ACCEPT |  |
-| human/NENF | IEA | ACCEPT |  |
+| human/NENF | IBA | KEEP_AS_NON_CORE |  |
+| human/NENF | IEA | KEEP_AS_NON_CORE |  |
 | human/NLRP3 | IEA | KEEP_AS_NON_CORE |  |
 | human/NLRP3 | ISS | KEEP_AS_NON_CORE |  |
 | human/NPHS2 | IEA | KEEP_AS_NON_CORE |  |
 | human/NRXN1 | ISS | MARK_AS_OVER_ANNOTATED |  |
 | human/NT5C3A | IEA | KEEP_AS_NON_CORE |  |
-| human/PARK7 | IEA | ACCEPT |  |
+| human/PARK7 | IEA | KEEP_AS_NON_CORE |  |
 | human/PCK1 | IEA | KEEP_AS_NON_CORE |  |
-| human/PGRMC2 | IBA | ACCEPT |  |
-| human/PGRMC2 | IEA | ACCEPT |  |
 | human/PINK1 | IEA | KEEP_AS_NON_CORE |  |
-| human/POFUT1 | IBA | ACCEPT |  |
-| human/POFUT1 | IEA | ACCEPT |  |
-| human/POFUT1 | ISS | ACCEPT |  |
-| human/PRDX4 | IBA | ACCEPT |  |
-| human/PRDX4 | IEA | ACCEPT |  |
+| human/PIP4K2C | IEA | KEEP_AS_NON_CORE |  |
+| human/PIP4K2C | ISS | KEEP_AS_NON_CORE |  |
+| human/PKD1 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/PKD1 | ISS | MARK_AS_OVER_ANNOTATED |  |
+| human/PKD1 | ISS | MARK_AS_OVER_ANNOTATED |  |
+| human/PKD2L1 | IEA | KEEP_AS_NON_CORE |  |
+| human/PKD2L1 | ISS | KEEP_AS_NON_CORE |  |
+| human/PPP1R15B | IBA | KEEP_AS_NON_CORE |  |
+| human/PRNP | IEA | KEEP_AS_NON_CORE |  |
+| human/PRNP | ISS | KEEP_AS_NON_CORE |  |
+| human/PTPN2 | IEA | ACCEPT |  |
 | human/PYCARD | IEA | KEEP_AS_NON_CORE |  |
-| human/RIPK2 | IEA | ACCEPT |  |
+| human/RAB1A | IBA | ACCEPT |  |
+| human/RAB1A | IEA | ACCEPT |  |
+| human/RIPK2 | IEA | KEEP_AS_NON_CORE |  |
+| human/RNF115 | IBA | ACCEPT |  |
+| human/RNF115 | IEA | ACCEPT |  |
 | human/SCP2 | IEA | KEEP_AS_NON_CORE |  |
 | human/SCP2 | ISS | KEEP_AS_NON_CORE |  |
+| human/SEZ6 | IBA | KEEP_AS_NON_CORE |  |
+| human/SEZ6 | IEA | KEEP_AS_NON_CORE |  |
+| human/SIRT6 | IEA | ACCEPT |  |
 | human/SLC22A5 | IEA | KEEP_AS_NON_CORE |  |
-| human/SMPD2 | IBA | ACCEPT |  |
+| human/SLC39A6 | IEA | MARK_AS_OVER_ANNOTATED |  |
 | human/SPG11 | IEA | ACCEPT |  |
 | human/SPHK2 | IEA | KEEP_AS_NON_CORE |  |
 | human/SPHK2 | ISS | KEEP_AS_NON_CORE |  |
 | human/SQSTM1 | IEA | KEEP_AS_NON_CORE |  |
 | human/SRP68 | IEA | ACCEPT |  |
 | human/SRP72 | IEA | ACCEPT |  |
-| human/STAU2 | IEA | KEEP_AS_NON_CORE |  |
+| human/STAU2 | IEA | UNDECIDED |  |
 | human/TMF1 | IBA | MARK_AS_OVER_ANNOTATED |  |
 | human/TMF1 | IEA | MARK_AS_OVER_ANNOTATED |  |
-| human/TP53 | IEA | ACCEPT |  |
+| human/TP53 | IEA | KEEP_AS_NON_CORE |  |
 | human/TRAPPC1 | IEA | ACCEPT |  |
-| human/TRAPPC3 | IEA | ACCEPT |  |
-| human/TRAPPC4 | IEA | ACCEPT |  |
-| human/TRAPPC4 | ISS | ACCEPT |  |
+| human/TRAPPC4 | IEA | KEEP_AS_NON_CORE |  |
+| human/TRAPPC4 | ISS | KEEP_AS_NON_CORE |  |
 | human/TRAPPC5 | IEA | ACCEPT |  |
-| human/UFM1 | IEA | KEEP_AS_NON_CORE |  |
-| human/UFM1 | ISS | KEEP_AS_NON_CORE |  |
-| human/UFSP2 | IBA | ACCEPT |  |
-| human/UFSP2 | IEA | ACCEPT |  |
+| human/TRIM32 | IEA | KEEP_AS_NON_CORE |  |
+| human/TRPV4 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/TXNRD3 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/UFM1 | IEA | ACCEPT |  |
+| human/UFM1 | ISS | ACCEPT |  |
 | human/USO1 | IBA | KEEP_AS_NON_CORE |  |
 | human/UVRAG | IEA | KEEP_AS_NON_CORE |  |
 | human/VEGFA | IEA | KEEP_AS_NON_CORE |  |
+| human/VHL | IEA | MARK_AS_OVER_ANNOTATED |  |
 | human/ZDHHC23 | IBA | MARK_AS_OVER_ANNOTATED |  |
+| human/ZP2 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/ZP2 | ISS | MARK_AS_OVER_ANNOTATED |  |
 | mouse/Akt1 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| mouse/Arsg | IEA | KEEP_AS_NON_CORE |  |
+| mouse/Arsg | ISO | KEEP_AS_NON_CORE |  |
+| mouse/Arsg | ISS | KEEP_AS_NON_CORE |  |
+| mouse/Atg4b | IEA | KEEP_AS_NON_CORE |  |
+| mouse/Atg4b | ISO | KEEP_AS_NON_CORE |  |
+| mouse/Atg4b | ISS | KEEP_AS_NON_CORE |  |
 | mouse/Bnip3l | IBA | KEEP_AS_NON_CORE |  |
 | mouse/Bnip3l | IEA | KEEP_AS_NON_CORE |  |
 | mouse/Bnip3l | ISO | KEEP_AS_NON_CORE |  |
@@ -1537,6 +1945,7 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | mouse/Pck1 | ISO | KEEP_AS_NON_CORE |  |
 | mouse/Pck1 | ISS | KEEP_AS_NON_CORE |  |
 | mouse/Pnkd | ISO | KEEP_AS_NON_CORE |  |
+| mouse/Prkca | ISO | PENDING |  |
 | mouse/Trp53 | IEA | KEEP_AS_NON_CORE |  |
 | mouse/Zdhhc23 | IBA | MARK_AS_OVER_ANNOTATED |  |
 | rat/Aga | ISO | KEEP_AS_NON_CORE |  |
@@ -1557,7 +1966,7 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | rat/Tp53 | ISS | MARK_AS_OVER_ANNOTATED |  |
 | rat/Trpv4 | ISO | KEEP_AS_NON_CORE |  |
 | rat/Vegfa | ISO | KEEP_AS_NON_CORE |  |
-| worm/pdr-1 | IBA | UNDECIDED |  |
+| worm/pdr-1 | IBA | MARK_AS_OVER_ANNOTATED |  |
 | worm/sptl-1 | IBA | ACCEPT |  |
 | yeast/AVT2 | IBA | ACCEPT |  |
 | yeast/AYR1 | IBA | ACCEPT |  |
@@ -1593,14 +2002,55 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | ARATH/KAO2 | IEA | ACCEPT | GO:0005789 |
 | ARATH/KCR1 | IBA | ACCEPT | GO:0005789 |
 | ARATH/KCR1 | IEA | ACCEPT | GO:0005789 |
+| ASPFU/AFUA_2G11550 | IBA | ACCEPT | GO:0005789 |
+| ASPFU/alg10 | IBA | ACCEPT | GO:0005789 |
+| ASPFU/alg3 | IBA | ACCEPT | GO:0005789 |
+| ASPFU/alg3 | IEA | ACCEPT | GO:0005789 |
+| ASPFU/erg1 | IBA | ACCEPT | GO:0005789 |
+| ASPFU/erg2 | IBA | ACCEPT | GO:0005789 |
+| ASPFU/erg26 | IBA | ACCEPT | GO:0005789 |
+| ASPFU/gwt1 | IBA | ACCEPT | GO:0005789 |
 | ASPFU/sec11 | IEA | ACCEPT | GO:0005787, GO:0005789 |
 | ASPNG/tigA | IEA | ACCEPT | GO:0005788 |
+| BOVIN/ASPH | IBA | ACCEPT | GO:0005788, GO:0005789 |
+| BOVIN/ASPH | IEA | ACCEPT | GO:0005788, GO:0005789 |
+| BRUMA/bma-dpy-18.1 | IEA | ACCEPT | GO:0005788, GO:0016222 |
+| BRUMA/bma-dpy-18.2 | IEA | ACCEPT | GO:0005788, GO:0016222 |
+| CANAL/DIE2 | IBA | ACCEPT | GO:0005789 |
 | CANAL/ERG1 | IBA | ACCEPT | GO:0005789 |
 | CANAL/ERG1 | IEA | ACCEPT | GO:0005789 |
 | CANAL/ERG2 | IBA | ACCEPT | GO:0005789 |
-| CANAL/ERG9 | IEA | MODIFY | GO:0005789 |
-| CANAL/ERG9 | ISS | MODIFY | GO:0005789 |
+| CANAL/ERG25 | ISS | ACCEPT | GO:0005789 |
+| CANAL/ERG26 | IBA | ACCEPT | GO:0005789 |
+| CANAL/ERG27 | IEA | ACCEPT | GO:0005789 |
+| CANAL/ERG28 | IBA | ACCEPT | GO:0005789 |
+| CANAL/ERG4 | IEA | ACCEPT | GO:0005789 |
+| CANAL/ERG5 | ISS | ACCEPT | GO:0005789 |
+| CANAL/ERG9 | IEA | ACCEPT | GO:0005789 |
+| CANAL/ERG9 | ISS | ACCEPT | GO:0005789 |
+| CANAL/GWT1 | IBA | ACCEPT | GO:0005789 |
+| CANAL/ROT1 | IEA | ACCEPT | GO:0005789 |
 | CANAL/SEC11 | IEA | MODIFY | GO:0005787, GO:0005789 |
+| CANAR/ERG1 | IEA | ACCEPT | GO:0005789 |
+| CANAR/ERG2 | IEA | ACCEPT | GO:0005789 |
+| CANAR/GWT1 | IEA | ACCEPT | GO:0005789 |
+| CANGA/ERG1 | IEA | ACCEPT | GO:0005789 |
+| CANGA/ERG11 | IEA | ACCEPT | GO:0005789, GO:0032541, GO:0097038 |
+| CANGA/ERG2 | IEA | ACCEPT | GO:0005789 |
+| CANGA/ERG25 | IEA | ACCEPT | GO:0005789 |
+| CANGA/ERG26 | IEA | ACCEPT | GO:0005789 |
+| CANGA/ERG27 | IEA | ACCEPT | GO:0005789 |
+| CANGA/ERG28 | IEA | ACCEPT | GO:0005789 |
+| CANGA/ERG4 | IEA | ACCEPT | GO:0005789 |
+| CANGA/ERG9 | IEA | ACCEPT | GO:0005789 |
+| CANGA/GWT1 | IEA | ACCEPT | GO:0005789 |
+| CANGA/MCD4 | IEA | ACCEPT | GO:0005789 |
+| CANGA/ROT1 | IEA | ACCEPT | GO:0005789 |
+| CRYN9/ERG1 | IEA | ACCEPT | GO:0005789 |
+| CRYN9/ERG2 | IEA | KEEP_AS_NON_CORE | GO:0005789 |
+| CRYN9/GWT1 | IEA | ACCEPT | GO:0005789 |
+| CRYPI/ASNA1 | IEA | KEEP_AS_NON_CORE | GO:0043529 |
+| DANRE/asph | IBA | ACCEPT | GO:0005789 |
 | DANRE/gpat3 | IBA | ACCEPT | GO:0005789 |
 | DANRE/gpat3 | ISS | ACCEPT | GO:0005789 |
 | DANRE/hsd17b3 | IBA | ACCEPT | GO:0005789 |
@@ -1608,6 +2058,7 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | DANRE/pomt2 | IBA | ACCEPT | GO:0005789 |
 | DANRE/shha | ISS | ACCEPT | GO:0005789 |
 | DICDI/iplA | IEA | ACCEPT | GO:0005789 |
+| DROME/Asph | IBA | ACCEPT | GO:0005789 |
 | DROME/Edem2 | IBA | ACCEPT | GO:0044322 |
 | DROME/Edem2 | IEA | ACCEPT | GO:0044322 |
 | DROME/O-fut1 | ISS | ACCEPT | GO:0005788 |
@@ -1621,15 +2072,25 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | DROME/Zw10 | ISS | ACCEPT | GO:0070939 |
 | DROME/rasp | IBA | ACCEPT | GO:0005789 |
 | DROME/sws | IBA | ACCEPT | GO:0005789 |
-| DROME/twr | ISS | MODIFY | GO:0005787, GO:0005789 |
+| DROME/twr | ISS | ACCEPT | GO:0005787, GO:0005789 |
+| EMENI/alg10 | IBA | ACCEPT | GO:0005789 |
 | EMENI/sec11 | IEA | TOO_GENERAL | GO:0005787, GO:0005789 |
 | EQUAS/PDIA4 | IEA | TOO_GENERAL | GO:0005788 |
 | EQUAS/SLC27A5 | IEA | TOO_GENERAL | GO:0005789 |
 | HORSE/PDIA4 | IBA | MODIFY | GO:0005788 |
 | HORSE/PDIA4 | IEA | MODIFY | GO:0005788 |
 | HORSE/SLC27A5__A0A5F5PXH2 | IEA | MODIFY | GO:0005789 |
+| LEIDO/LPG3 | IEA | ACCEPT | GO:0005788 |
+| NEUCR/NCU02693 | IBA | ACCEPT | GO:0005789 |
+| NEUCR/NCU04461 | IBA | ACCEPT | GO:0005789 |
+| NEUCR/alg-10 | IBA | ACCEPT | GO:0005789 |
+| NEUCR/alg-3 | IBA | ACCEPT | GO:0005789 |
+| NEUCR/alg-3 | IEA | ACCEPT | GO:0005789 |
 | NEUCR/erg-1 | IBA | ACCEPT | GO:0005789 |
 | NEUCR/sec11 | IEA | TOO_GENERAL | GO:0005787, GO:0005789 |
+| PLABA/BIP | IEA | ACCEPT | GO:0005788, GO:0005789 |
+| PLABA/SEY1 | IEA | ACCEPT | GO:0005789 |
+| PLAF7/ERC | IEA | ACCEPT | GO:0005788 |
 | SCHPO/SPAC1851.02 | IBA | ACCEPT | GO:0005789 |
 | SCHPO/SPBC1718.04 | IBA | ACCEPT | GO:0005789 |
 | SCHPO/ale1 | IBA | ACCEPT | GO:0005789 |
@@ -1645,32 +2106,44 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | SCHPO/dpm2 | IBA | ACCEPT | GO:0005789 |
 | SCHPO/elo1 | IEA | ACCEPT | GO:0005789 |
 | SCHPO/elo2 | IEA | ACCEPT | GO:0005789 |
+| SCHPO/emp43 | IEA | ACCEPT | GO:0005789 |
 | SCHPO/erg1 | IBA | ACCEPT | GO:0005789 |
 | SCHPO/erg11 | IEA | ACCEPT | GO:0005789, GO:0032541, GO:0097038 |
 | SCHPO/erg2 | IBA | ACCEPT | GO:0005789 |
 | SCHPO/erg26 | IBA | ACCEPT | GO:0005789 |
 | SCHPO/erg28 | IBA | ACCEPT | GO:0005789 |
 | SCHPO/erg5 | ISO | ACCEPT | GO:0005789 |
+| SCHPO/erv14 | IEA | ACCEPT | GO:0005789 |
 | SCHPO/ifa38 | IBA | ACCEPT | GO:0005789 |
 | SCHPO/ifa38 | IEA | ACCEPT | GO:0005789 |
 | SCHPO/lac1 | IBA | ACCEPT | GO:0005789 |
 | SCHPO/lag1 | IBA | ACCEPT | GO:0005789 |
+| SCHPO/lcb1 | IBA | ACCEPT | GO:0005789 |
+| SCHPO/lcb1 | IEA | ACCEPT | GO:0005789 |
+| SCHPO/lcb2 | IEA | ACCEPT | GO:0005789 |
+| SCHPO/rot1 | IEA | ACCEPT | GO:0005789 |
 | SCHPO/scs7 | IBA | ACCEPT | GO:0005789 |
 | SCHPO/tam14 | IEA | KEEP_AS_NON_CORE | GO:0005789 |
 | SCHPO/tsc13 | IBA | ACCEPT | GO:0005789 |
 | THLAR/FAE1 | IEA | ACCEPT | GO:0005789 |
+| TOXGM/PDI8 | IEA | ACCEPT | GO:0005788 |
 | human/ACER1 | IBA | KEEP_AS_NON_CORE | GO:0005789 |
 | human/ACSL1 | IBA | ACCEPT | GO:0005789 |
 | human/ACSL4 | IBA | ACCEPT | GO:0005789 |
+| human/ADPGK | IBA | ACCEPT | GO:0005788, GO:0005789 |
+| human/AGPAT1 | IBA | ACCEPT | GO:0005789 |
 | human/AGPAT2 | IBA | ACCEPT | GO:0005789 |
 | human/AGPAT2 | IEA | ACCEPT | GO:0005789 |
 | human/AGPAT2 | ISS | ACCEPT | GO:0005789 |
 | human/AGR2 | IBA | ACCEPT | GO:0005788 |
 | human/AGR2 | IEA | ACCEPT | GO:0005788 |
 | human/AGR2 | ISS | ACCEPT | GO:0005788 |
+| human/AGR3 | IBA | ACCEPT | GO:0005788 |
+| human/AGR3 | IEA | ACCEPT | GO:0005788 |
 | human/ALG1 | IBA | ACCEPT | GO:0005789, GO:0098554 |
 | human/ALG10 | IBA | ACCEPT | GO:0005789 |
 | human/ALG3 | IBA | ACCEPT | GO:0005789, GO:0098553 |
+| human/ALOX5AP | IBA | ACCEPT | GO:0005789 |
 | human/APOB | IEA | ACCEPT | GO:0005788, GO:0005789, GO:0005790, GO:0070971 |
 | human/APP | IEA | ACCEPT | GO:0005788 |
 | human/ARCN1 | IEA | MODIFY | GO:0005789 |
@@ -1679,20 +2152,36 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/ARSI | IEA | KEEP_AS_NON_CORE | GO:0005788 |
 | human/ARV1 | IBA | ACCEPT | GO:0000506, GO:0005789 |
 | human/ARV1 | IEA | ACCEPT | GO:0000506, GO:0005789 |
+| human/ASPH | IBA | ACCEPT | GO:0005789, GO:0032541, GO:0033017 |
+| human/ATP11C | IBA | MARK_AS_OVER_ANNOTATED | GO:0005789 |
+| human/ATP13A4 | IEA | MARK_AS_OVER_ANNOTATED | GO:0005789 |
+| human/ATP2A1 | IEA | ACCEPT | GO:0005789, GO:0016529, GO:0033017 |
+| human/ATP2A2 | IEA | ACCEPT | GO:0005789, GO:0016529, GO:0033017 |
+| human/ATP2A3 | IEA | ACCEPT | GO:0005789, GO:0016529, GO:0033017 |
 | human/B2M | IC | ACCEPT | GO:0005788, GO:0042824 |
 | human/B3GALNT2 | IEA | ACCEPT | GO:0005789 |
 | human/BACE1 | IEA | ACCEPT | GO:0005788 |
+| human/BAK1 | IEA | KEEP_AS_NON_CORE | GO:0005789 |
 | human/BAX | IEA | KEEP_AS_NON_CORE | GO:0005789 |
 | human/BCAP31 | IEA | ACCEPT | GO:0005789, GO:0097038, GO:0098553 |
 | human/BCL2 | IEA | ACCEPT | GO:0005789 |
+| human/BCL2L1 | IEA | KEEP_AS_NON_CORE | GO:0005789 |
 | human/BNIP3 | IBA | ACCEPT | GO:0005789 |
+| human/BNIP3L | IBA | KEEP_AS_NON_CORE | GO:0005789 |
+| human/BNIP3L | IEA | KEEP_AS_NON_CORE | GO:0005789 |
+| human/C18orf32 | IEA | ACCEPT | GO:0005789 |
+| human/C19orf12 | IEA | ACCEPT | GO:0005789 |
 | human/CALR | IEA | ACCEPT | GO:0005788, GO:0005790, GO:0016529, GO:0033018, GO:0042824, GO:0044322, GO:0098553 |
 | human/CALR3 | IEA | KEEP_AS_NON_CORE | GO:0005788 |
 | human/CANX | IEA | ACCEPT | GO:0005788, GO:0005789, GO:0044322, GO:0098553 |
+| human/CASQ1 | IBA | ACCEPT | GO:0005790, GO:0014701, GO:0014802, GO:0014804, GO:0016529, GO:0033017, GO:0033018 |
+| human/CASQ1 | IEA | ACCEPT | GO:0005790, GO:0014701, GO:0014802, GO:0014804, GO:0016529, GO:0033017, GO:0033018 |
 | human/CASQ2 | IBA | ACCEPT | GO:0014701, GO:0014802, GO:0016529, GO:0033017, GO:0033018 |
 | human/CAV1 | IEA | KEEP_AS_NON_CORE | GO:0005789 |
 | human/CCDC47 | IBA | ACCEPT | GO:0005789, GO:0005791, GO:0030867, GO:0160005 |
 | human/CCDC47 | IEA | ACCEPT | GO:0005789, GO:0005791, GO:0030867, GO:0160005 |
+| human/CD74 | IEA | ACCEPT | GO:0005789, GO:0098553 |
+| human/CDC50B | IBA | ACCEPT | GO:0005789 |
 | human/CDKAL1 | IBA | MODIFY | GO:0005789, GO:0005791 |
 | human/CDKAL1 | IEA | MODIFY | GO:0005789, GO:0005791 |
 | human/CERS1 | IBA | ACCEPT | GO:0005789, GO:0098554 |
@@ -1701,6 +2190,7 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/CERS3 | IBA | ACCEPT | GO:0005789 |
 | human/CERS3 | IEA | ACCEPT | GO:0005789 |
 | human/CERS3 | ISS | ACCEPT | GO:0005789 |
+| human/CERT1 | IEA | ACCEPT | GO:0005789, GO:0098554 |
 | human/CLGN | IEA | KEEP_AS_NON_CORE | GO:0005789 |
 | human/CLN6 | IEA | ACCEPT | GO:0005788, GO:0005789 |
 | human/CLN8 | IBA | ACCEPT | GO:0005789 |
@@ -1718,7 +2208,10 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/CYB5R4 | IBA | ACCEPT | GO:0005789 |
 | human/CYB5R4 | IEA | ACCEPT | GO:0005789 |
 | human/CYP19A1 | IBA | ACCEPT | GO:0005789 |
+| human/DBI | IEA | KEEP_AS_NON_CORE | GO:0005788 |
 | human/DDRGK1 | IEA | ACCEPT | GO:0005789 |
+| human/DERL1 | IEA | ACCEPT | GO:0005789, GO:0036502, GO:0036513, GO:0044322 |
+| human/DERL2 | IEA | ACCEPT | GO:0005789 |
 | human/DGAT2 | IEA | ACCEPT | GO:0005789, GO:1990578 |
 | human/DHDDS | IBA | MODIFY | GO:0005789 |
 | human/DNAJB11 | IBA | ACCEPT | GO:0005788, GO:0034663 |
@@ -1738,13 +2231,17 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/EIF2AK3 | ISS | MODIFY | GO:0005789 |
 | human/ELOVL1 | IEA | MARK_AS_OVER_ANNOTATED | GO:0005789 |
 | human/ELOVL2 | IEA | ACCEPT | GO:0005789 |
-| human/ELOVL3 | IEA | KEEP_AS_NON_CORE | GO:0005789 |
+| human/ELOVL3 | IEA | ACCEPT | GO:0005789 |
 | human/ELOVL4 | IEA | MODIFY | GO:0005789 |
 | human/ELOVL5 | IEA | ACCEPT | GO:0005789 |
 | human/ELOVL6 | IEA | ACCEPT | GO:0005789, GO:0009923 |
 | human/ELOVL7 | IEA | KEEP_AS_NON_CORE | GO:0005789 |
 | human/EMC1 | IEA | ACCEPT | GO:0005789, GO:0072546 |
 | human/EMC6 | IEA | KEEP_AS_NON_CORE | GO:0005789, GO:0072546 |
+| human/ERG28 | IBA | ACCEPT | GO:0005789 |
+| human/ERGIC1 | IBA | ACCEPT | GO:0005789 |
+| human/ERGIC2 | IBA | ACCEPT | GO:0005789 |
+| human/ERGIC3 | IBA | ACCEPT | GO:0005789 |
 | human/ERLEC1 | IEA | ACCEPT | GO:0005788, GO:0044322 |
 | human/ERLIN1 | IEA | MODIFY | GO:0005789, GO:0140534 |
 | human/ERLIN2 | IEA | MODIFY | GO:0005789, GO:0140534 |
@@ -1764,10 +2261,20 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/FTCD | ISS | KEEP_AS_NON_CORE | GO:0030868 |
 | human/G6PC1 | IBA | ACCEPT | GO:0005789 |
 | human/G6PC1 | IEA | ACCEPT | GO:0005789 |
+| human/G6PC2 | IBA | ACCEPT | GO:0005789 |
+| human/G6PC2 | IEA | ACCEPT | GO:0005789 |
 | human/G6PC3 | IBA | ACCEPT | GO:0005789 |
 | human/G6PC3 | IEA | ACCEPT | GO:0005789 |
 | human/GANAB | IEA | ACCEPT | GO:0005788, GO:0017177 |
+| human/GBA2 | IEA | ACCEPT | GO:0005789, GO:0005790 |
 | human/GET3 | IEA | ACCEPT | GO:0005789, GO:0043529 |
+| human/GJA1 | IEA | MARK_AS_OVER_ANNOTATED | GO:0005789 |
+| human/GJA1 | ISS | MARK_AS_OVER_ANNOTATED | GO:0005789 |
+| human/GRIN2A | IEA | MARK_AS_OVER_ANNOTATED | GO:0005789 |
+| human/H6PD | IBA | ACCEPT | GO:0005788, GO:0016529 |
+| human/H6PD | IEA | ACCEPT | GO:0005788, GO:0016529 |
+| human/HAX1 | IEA | KEEP_AS_NON_CORE | GO:0016529 |
+| human/HAX1 | ISS | KEEP_AS_NON_CORE | GO:0016529 |
 | human/HHAT | IBA | ACCEPT | GO:0005789 |
 | human/HMOX1 | IBA | KEEP_AS_NON_CORE | GO:0005789 |
 | human/HMOX1 | ISS | KEEP_AS_NON_CORE | GO:0005789 |
@@ -1776,11 +2283,19 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/HSD17B12 | IEA | MARK_AS_OVER_ANNOTATED | GO:0005789, GO:0009923 |
 | human/HSD17B3 | IBA | ACCEPT | GO:0005789 |
 | human/HSD17B3 | IEA | ACCEPT | GO:0005789 |
+| human/HSP90B1 | IBA | ACCEPT | GO:0005788, GO:0005789, GO:0005790, GO:0033018, GO:0034663 |
+| human/HSP90B1 | IEA | ACCEPT | GO:0005788, GO:0005789, GO:0005790, GO:0033018, GO:0034663 |
 | human/HSPA5 | IEA | ACCEPT | GO:0005788, GO:0005789, GO:0034663 |
+| human/HTRA2 | IEA | KEEP_AS_NON_CORE | GO:0005789 |
 | human/ICMT | IBA | KEEP_AS_NON_CORE | GO:0005789 |
 | human/ICMT | IEA | KEEP_AS_NON_CORE | GO:0005789 |
 | human/INSIG1 | IBA | MODIFY | GO:0005789, GO:0032937 |
 | human/INSIG2 | IBA | MODIFY | GO:0005789, GO:0032937 |
+| human/ITPR1 | IEA | TOO_GENERAL | GO:0005789, GO:0016529 |
+| human/ITPR1 | ISS | TOO_GENERAL | GO:0005789, GO:0016529 |
+| human/ITPR2 | IEA | ACCEPT | GO:0005789, GO:0016529, GO:0033017 |
+| human/ITPR3 | IEA | TOO_GENERAL | GO:0005789, GO:0016529, GO:0098554 |
+| human/ITPR3 | ISS | TOO_GENERAL | GO:0005789, GO:0016529, GO:0098554 |
 | human/LPCAT1 | IBA | ACCEPT | GO:0005789 |
 | human/LPCAT1 | IEA | ACCEPT | GO:0005789 |
 | human/LPCAT1 | ISS | ACCEPT | GO:0005789 |
@@ -1793,18 +2308,32 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/LRAT | ISS | KEEP_AS_NON_CORE | GO:0005789, GO:0005791 |
 | human/LRRK2 | IEA | ACCEPT | GO:0005789, GO:0070971 |
 | human/LRRK2 | ISS | ACCEPT | GO:0005789, GO:0070971 |
+| human/LTC4S | IBA | ACCEPT | GO:0005789 |
 | human/MAGT1 | IEA | ACCEPT | GO:0005789, GO:0008250, GO:0160227 |
 | human/MAN1B1 | IBA | ACCEPT | GO:0005789, GO:0044322 |
 | human/MAP3K5 | IEA | ACCEPT | GO:1990604 |
+| human/MESD | IEA | ACCEPT | GO:0005788 |
+| human/MGAT4D | IBA | MARK_AS_OVER_ANNOTATED | GO:0005789 |
+| human/MGAT4D | IEA | MARK_AS_OVER_ANNOTATED | GO:0005789 |
+| human/MGST1 | ISS | ACCEPT | GO:0005789 |
+| human/MGST2 | IBA | ACCEPT | GO:0005789 |
+| human/MGST3 | IBA | MARK_AS_OVER_ANNOTATED | GO:0005789 |
 | human/MLEC | IEA | ACCEPT | GO:0005789 |
 | human/MLEC | ISS | ACCEPT | GO:0005789 |
+| human/MSRB3 | IEA | ACCEPT | GO:0005788 |
+| human/MTTP | IBA | ACCEPT | GO:0005788 |
+| human/MTTP | IEA | ACCEPT | GO:0005788 |
 | human/NCSTN | IEA | ACCEPT | GO:0005789 |
+| human/NFE2L1 | IEA | ACCEPT | GO:0005789 |
 | human/NOTCH1 | IEA | ACCEPT | GO:0005789 |
 | human/NPLOC4 | IEA | ACCEPT | GO:0034098 |
 | human/NPLOC4 | ISS | ACCEPT | GO:0034098 |
 | human/NPLOC4 | ISS | ACCEPT | GO:0034098 |
+| human/NRROS | IEA | MODIFY | GO:0005789 |
+| human/NRROS | ISS | MODIFY | GO:0005789 |
 | human/NSDHL | IBA | ACCEPT | GO:0005789 |
 | human/NSDHL | IEA | ACCEPT | GO:0005789 |
+| human/OAS1 | IEA | KEEP_AS_NON_CORE | GO:0098554 |
 | human/OSTC | IEA | ACCEPT | GO:0005789, GO:0008250, GO:0160226 |
 | human/P3H1 | IBA | ACCEPT | GO:0005788 |
 | human/P3H1 | IEA | ACCEPT | GO:0005788 |
@@ -1823,18 +2352,34 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/PEMT | IEA | ACCEPT | GO:0005789 |
 | human/PGAP1 | IBA | ACCEPT | GO:0005789 |
 | human/PGRMC1 | IBA | ACCEPT | GO:0005789, GO:0030868 |
+| human/PGRMC2 | IBA | ACCEPT | GO:0005789 |
+| human/PGRMC2 | IEA | ACCEPT | GO:0005789 |
 | human/PHTF1 | IEA | MODIFY | GO:0005789 |
 | human/PIGL | IBA | KEEP_AS_NON_CORE | GO:0005789 |
 | human/PIGP | IBA | ACCEPT | GO:0000506, GO:0005789 |
 | human/PIGQ | IBA | ACCEPT | GO:0000506, GO:0005789 |
 | human/PIGW | IBA | ACCEPT | GO:0005789 |
+| human/PKD2 | IEA | ACCEPT | GO:0005789, GO:0098553, GO:0098554 |
 | human/PLD4 | IEA | ACCEPT | GO:0005789 |
 | human/PLN | ISS | ACCEPT | GO:0005789, GO:0016529, GO:0033017, GO:1990629 |
+| human/POFUT1 | IBA | ACCEPT | GO:0005788 |
+| human/POFUT1 | IEA | ACCEPT | GO:0005788 |
+| human/POFUT1 | ISS | ACCEPT | GO:0005788 |
 | human/POMT1 | IBA | ACCEPT | GO:0005789, GO:0016529, GO:0031502 |
+| human/POMT2 | IBA | ACCEPT | GO:0005789, GO:0031502 |
+| human/PPP1R15A | IBA | ACCEPT | GO:0005789 |
+| human/PRDX4 | IBA | ACCEPT | GO:0005788 |
+| human/PRDX4 | IEA | ACCEPT | GO:0005788 |
 | human/PRKN | IBA | KEEP_AS_NON_CORE | GO:0005789 |
 | human/PRKN | IEA | KEEP_AS_NON_CORE | GO:0005789 |
+| human/PROC | IEA | MARK_AS_OVER_ANNOTATED | GO:0005788 |
+| human/PROS1 | IEA | MARK_AS_OVER_ANNOTATED | GO:0005789 |
 | human/PSEN1 | IEA | ACCEPT | GO:0005789, GO:0005790, GO:0005791 |
+| human/PSMG1 | IBA | KEEP_AS_NON_CORE | GO:0098554 |
+| human/PSMG1 | IEA | KEEP_AS_NON_CORE | GO:0098554 |
+| human/PTPN1 | IBA | ACCEPT | GO:0005789, GO:0098554 |
 | human/RAB1B | IBA | KEEP_AS_NON_CORE | GO:0005789 |
+| human/RETREG1 | IEA | ACCEPT | GO:0005789 |
 | human/RETREG2 | IEA | KEEP_AS_NON_CORE | GO:0005789 |
 | human/RNF185 | IEA | ACCEPT | GO:0005789, GO:0044322 |
 | human/RNF5 | IEA | ACCEPT | GO:0005789, GO:0044322 |
@@ -1843,6 +2388,8 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/RPN2 | ISS | KEEP_AS_NON_CORE | GO:0005789, GO:0008250, GO:0160226, GO:0160227 |
 | human/RSAD2 | IBA | ACCEPT | GO:0005789 |
 | human/RSAD2 | IEA | ACCEPT | GO:0005789 |
+| human/SDF2 | IEA | ACCEPT | GO:0005788 |
+| human/SDF2L1 | IEA | ACCEPT | GO:0005788, GO:0034663 |
 | human/SERP1 | IBA | ACCEPT | GO:0005789 |
 | human/SERP1 | IEA | ACCEPT | GO:0005789 |
 | human/SERP2 | IBA | ACCEPT | GO:0005789 |
@@ -1851,7 +2398,9 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/SERPINH1 | IEA | ACCEPT | GO:0005788 |
 | human/SGPL1 | IBA | ACCEPT | GO:0005789 |
 | human/SGPL1 | IEA | ACCEPT | GO:0005789 |
+| human/SLC30A1 | IBA | KEEP_AS_NON_CORE | GO:0005789 |
 | human/SMIM14 | IBA | ACCEPT | GO:0005789 |
+| human/SMPD2 | IBA | ACCEPT | GO:0005789 |
 | human/SPCS3 | IEA | ACCEPT | GO:0005787, GO:0005789 |
 | human/SPTLC1 | IBA | ACCEPT | GO:0005789, GO:0098554 |
 | human/SQLE | IBA | ACCEPT | GO:0005789 |
@@ -1860,11 +2409,13 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/SSR1 | IEA | ACCEPT | GO:0005789 |
 | human/SSR2 | IEA | ACCEPT | GO:0005789 |
 | human/STC2 | IEA | ACCEPT | GO:0005788 |
+| human/STIM1 | IBA | ACCEPT | GO:0005789, GO:0016529, GO:0032541, GO:0033017 |
 | human/STING1 | IEA | MODIFY | GO:0005789 |
 | human/STT3A | IEA | KEEP_AS_NON_CORE | GO:0005789, GO:0008250, GO:0160226 |
 | human/STT3B | IEA | ACCEPT | GO:0005789, GO:0008250, GO:0160227 |
 | human/SUMF2 | IBA | ACCEPT | GO:0005788 |
 | human/TECR | IBA | KEEP_AS_NON_CORE | GO:0005789 |
+| human/TEX264 | IEA | ACCEPT | GO:0005789 |
 | human/THBS1 | IEA | ACCEPT | GO:0005788, GO:0016529 |
 | human/THBS1 | ISS | ACCEPT | GO:0005788, GO:0016529 |
 | human/THBS4 | IEA | ACCEPT | GO:0016529 |
@@ -1873,10 +2424,17 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/TLR7 | ISS | ACCEPT | GO:0005789 |
 | human/TLR9 | IEA | ACCEPT | GO:0005789 |
 | human/TLR9 | ISS | ACCEPT | GO:0005789 |
+| human/TMED10 | IBA | ACCEPT | GO:0005789 |
+| human/TMED9 | IBA | MODIFY | GO:0005789 |
 | human/TMEM120A | IEA | ACCEPT | GO:0005789 |
+| human/TRAPPC3 | IEA | ACCEPT | GO:0070971 |
+| human/TSPO2 | IEA | ACCEPT | GO:0005789 |
+| human/TSPO2 | ISS | ACCEPT | GO:0005789 |
 | human/TUNAR | ISS | ACCEPT | GO:0005789 |
 | human/TXNDC12 | IBA | ACCEPT | GO:0005788 |
 | human/TXNDC12 | IEA | ACCEPT | GO:0005788 |
+| human/UFSP2 | IBA | ACCEPT | GO:0098554 |
+| human/UFSP2 | IEA | ACCEPT | GO:0098554 |
 | human/UGGT1 | IBA | ACCEPT | GO:0005788, GO:0044322 |
 | human/UGT8 | IBA | ACCEPT | GO:0005789, GO:0098553 |
 | human/UGT8 | IEA | ACCEPT | GO:0005789, GO:0098553 |
@@ -1888,16 +2446,36 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/VMP1 | IBA | ACCEPT | GO:0005789 |
 | human/WFS1 | IEA | ACCEPT | GO:0005788, GO:0005789 |
 | human/WFS1 | ISS | ACCEPT | GO:0005788, GO:0005789 |
+| human/WNT3 | IEA | MARK_AS_OVER_ANNOTATED | GO:0005788 |
 | human/XBP1 | IEA | KEEP_AS_NON_CORE | GO:0005789 |
+| human/ZDHHC4 | IBA | ACCEPT | GO:0005789 |
 | mouse/App | IEA | ACCEPT | GO:0005790 |
 | mouse/App | ISO | ACCEPT | GO:0005790 |
 | mouse/App | ISS | ACCEPT | GO:0005790 |
+| mouse/Asph | IBA | ACCEPT | GO:0005789, GO:0032541, GO:0033017 |
+| mouse/Asph | IEA | ACCEPT | GO:0005789, GO:0032541, GO:0033017 |
+| mouse/Asph | ISO | ACCEPT | GO:0005789, GO:0032541, GO:0033017 |
+| mouse/Atf6 | IEA | ACCEPT | GO:0005789 |
+| mouse/Atf6 | ISO | ACCEPT | GO:0005789 |
 | mouse/Bcl2 | IEA | ACCEPT | GO:0005789 |
 | mouse/Bcl2 | ISO | ACCEPT | GO:0005789 |
 | mouse/Bnip3 | IBA | ACCEPT | GO:0005789 |
 | mouse/Dnajb11 | IBA | ACCEPT | GO:0005788, GO:0034663 |
 | mouse/Dnajb11 | IEA | ACCEPT | GO:0005788, GO:0034663 |
 | mouse/Dnajb11 | ISO | ACCEPT | GO:0005788, GO:0034663 |
+| mouse/G6pc1 | IBA | ACCEPT | GO:0005789 |
+| mouse/G6pc2 | IBA | ACCEPT | GO:0005789 |
+| mouse/G6pc2 | IEA | ACCEPT | GO:0005789 |
+| mouse/G6pc3 | IBA | ACCEPT | GO:0005789 |
+| mouse/G6pc3 | IEA | ACCEPT | GO:0005789 |
+| mouse/G6pc3 | ISO | ACCEPT | GO:0005789 |
+| mouse/Hmox1 | IBA | ACCEPT | GO:0005789 |
+| mouse/Hmox1 | IEA | ACCEPT | GO:0005789 |
+| mouse/Hmox1 | ISO | ACCEPT | GO:0005789 |
+| mouse/Hmox1 | ISO | ACCEPT | GO:0005789 |
+| mouse/Mtdh | IEA | ACCEPT | GO:0005789 |
+| mouse/Mtdh | ISO | ACCEPT | GO:0005789 |
+| mouse/Mtdh | ISS | ACCEPT | GO:0005789 |
 | mouse/Mtor | IEA | KEEP_AS_NON_CORE | GO:0005789 |
 | mouse/Mtor | ISO | KEEP_AS_NON_CORE | GO:0005789 |
 | mouse/Mtor | ISS | KEEP_AS_NON_CORE | GO:0005789 |
@@ -1927,11 +2505,19 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | rat/Vcp | IEA | ACCEPT | GO:0005789, GO:0034098, GO:0036513 |
 | rat/Vcp | ISO | ACCEPT | GO:0005789, GO:0034098, GO:0036513 |
 | rat/Vcp | ISS | ACCEPT | GO:0005789, GO:0034098, GO:0036513 |
+| worm/K09A9.6 | IBA | ACCEPT | GO:0005789 |
 | worm/asna-1 | IEA | ACCEPT | GO:0043529 |
 | worm/dpm-1__Q9TYJ7 | IEA | MODIFY | GO:0005789 |
+| worm/dpy-18 | IEA | ACCEPT | GO:0005788, GO:0016222 |
 | worm/fath-1 | IBA | ACCEPT | GO:0005789 |
 | worm/ire-1 | IBA | ACCEPT | GO:0005789 |
+| worm/pdi-2 | IBA | ACCEPT | GO:0005788, GO:0016222 |
+| worm/pdi-2 | IEA | ACCEPT | GO:0005788, GO:0016222 |
+| worm/phy-2 | IEA | ACCEPT | GO:0005788, GO:0016222 |
+| worm/ric-3 | IBA | ACCEPT | GO:0005789 |
+| worm/ric-3 | ISS | ACCEPT | GO:0005789 |
 | worm/sec-16A.1 | IEA | ACCEPT | GO:0070971 |
+| worm/unc-74 | IBA | ACCEPT | GO:0005789 |
 | yeast/ALE1 | IBA | ACCEPT | GO:0005789 |
 | yeast/ALG1 | IBA | ACCEPT | GO:0005789, GO:0098554 |
 | yeast/ALG13 | IEA | ACCEPT | GO:0043541, GO:0098554 |
@@ -1982,6 +2568,7 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 |---|---|---|---|
 | DANRE/tomt | IEA | ACCEPT |  |
 | DORPE/AP180 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| DROME/Atf6 | IC | NEW |  |
 | DROME/BicD | IBA | ACCEPT |  |
 | DROME/CG3631 | IEA | ACCEPT |  |
 | DROME/Fer1HCH | IEA | ACCEPT |  |
@@ -1999,75 +2586,122 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/ACTL7A | IEA | KEEP_AS_NON_CORE |  |
 | human/ACTL7A | ISS | KEEP_AS_NON_CORE |  |
 | human/ACTL7A | ISS | KEEP_AS_NON_CORE |  |
+| human/ADCY3 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/ADCY3 | ISS | MARK_AS_OVER_ANNOTATED |  |
 | human/ADRB2 | IEA | KEEP_AS_NON_CORE |  |
+| human/AGBL4 | IEA | KEEP_AS_NON_CORE |  |
 | human/AIMP1 | IEA | KEEP_AS_NON_CORE |  |
 | human/ANGPTL3 | IEA | KEEP_AS_NON_CORE |  |
-| human/AP3B1 | IEA | ACCEPT |  |
-| human/AP3B2 | IEA | ACCEPT |  |
+| human/AP3B1 | IEA | KEEP_AS_NON_CORE |  |
+| human/AP3B2 | IEA | KEEP_AS_NON_CORE |  |
 | human/AP3S1 | IEA | KEEP_AS_NON_CORE |  |
-| human/AP3S2 | IEA | ACCEPT |  |
+| human/AP3S2 | IEA | KEEP_AS_NON_CORE |  |
 | human/APC2 | IEA | KEEP_AS_NON_CORE |  |
 | human/APLP1 | IBA | KEEP_AS_NON_CORE |  |
 | human/APLP1 | IEA | KEEP_AS_NON_CORE |  |
-| human/ATP1A1 | ISS | KEEP_AS_NON_CORE |  |
+| human/ARHGEF2 | IEA | KEEP_AS_NON_CORE |  |
+| human/ATP1A1 | ISS | MARK_AS_OVER_ANNOTATED |  |
+| human/ATP8B1 | IEA | KEEP_AS_NON_CORE |  |
+| human/BEND5 | IEA | UNDECIDED |  |
 | human/BICD2 | IBA | ACCEPT |  |
 | human/BICD2 | IEA | ACCEPT |  |
-| human/CABP2 | IEA | KEEP_AS_NON_CORE |  |
+| human/BIRC7 | IEA | KEEP_AS_NON_CORE |  |
+| human/BST2 | IEA | KEEP_AS_NON_CORE |  |
+| human/CABP2 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/CAMKMT | IEA | KEEP_AS_NON_CORE |  |
 | human/CBL | IEA | KEEP_AS_NON_CORE |  |
 | human/CD14 | IEA | KEEP_AS_NON_CORE |  |
 | human/CD247 | IEA | UNDECIDED |  |
+| human/CD36 | IEA | KEEP_AS_NON_CORE |  |
+| human/CDC50A | IBA | ACCEPT |  |
+| human/CDC50A | IEA | ACCEPT |  |
+| human/CDC50B | IBA | KEEP_AS_NON_CORE |  |
 | human/CEP83 | IBA | KEEP_AS_NON_CORE |  |
-| human/CEPT1 | IBA | KEEP_AS_NON_CORE |  |
-| human/CERKL | IEA | KEEP_AS_NON_CORE |  |
-| human/CHIC2 | IEA | KEEP_AS_NON_CORE |  |
-| human/CHRNA3 | IEA | ACCEPT |  |
-| human/CHRNA3 | ISS | ACCEPT |  |
-| human/CLU | ISS | ACCEPT |  |
+| human/CEPT1 | IBA | MARK_AS_OVER_ANNOTATED |  |
+| human/CERKL | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/CERT1 | IBA | ACCEPT |  |
+| human/CERT1 | IEA | ACCEPT |  |
+| human/CHIC2 | IEA | UNDECIDED |  |
+| human/CHRNA3 | IEA | UNDECIDED |  |
+| human/CHRNA3 | ISS | UNDECIDED |  |
+| human/CIB1 | IEA | KEEP_AS_NON_CORE |  |
+| human/CLASP1 | IEA | KEEP_AS_NON_CORE |  |
+| human/CLU | ISS | UNDECIDED |  |
 | human/COQ6 | IEA | MARK_AS_OVER_ANNOTATED |  |
 | human/CSNK1D | IEA | ACCEPT |  |
 | human/CUL3 | IEA | KEEP_AS_NON_CORE |  |
+| human/DBI | IEA | KEEP_AS_NON_CORE |  |
 | human/DNM1L | IEA | KEEP_AS_NON_CORE |  |
-| human/DPAGT1 | IEA | UNDECIDED |  |
+| human/DPAGT1 | IEA | MARK_AS_OVER_ANNOTATED |  |
 | human/DRC4 | IBA | KEEP_AS_NON_CORE |  |
 | human/DRC4 | IEA | KEEP_AS_NON_CORE |  |
 | human/DYNC2LI1 | IEA | KEEP_AS_NON_CORE |  |
 | human/DYNLT1 | IEA | KEEP_AS_NON_CORE |  |
+| human/ERGIC2 | IEA | ACCEPT |  |
+| human/ESR1 | IEA | KEEP_AS_NON_CORE |  |
 | human/FBXW8 | IEA | ACCEPT |  |
 | human/FGD1 | IEA | KEEP_AS_NON_CORE |  |
 | human/FGD1 | ISS | KEEP_AS_NON_CORE |  |
-| human/FGD4 | ISS | UNDECIDED |  |
-| human/FGF7 | IEA | KEEP_AS_NON_CORE |  |
-| human/FGFR2 | IEA | KEEP_AS_NON_CORE |  |
+| human/FGD4 | ISS | MARK_AS_OVER_ANNOTATED |  |
+| human/FGF7 | IEA | UNDECIDED |  |
+| human/FGFR2 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/FIBIN | IEA | MARK_AS_OVER_ANNOTATED |  |
 | human/GANAB | IEA | KEEP_AS_NON_CORE |  |
 | human/GANAB | ISS | KEEP_AS_NON_CORE |  |
+| human/GDI1 | IEA | ACCEPT |  |
+| human/GFRA1 | IEA | UNDECIDED |  |
+| human/GLT6D1 | IBA | KEEP_AS_NON_CORE |  |
 | human/GNAQ | IEA | KEEP_AS_NON_CORE |  |
-| human/GRB2 | IEA | KEEP_AS_NON_CORE |  |
-| human/GRB2 | ISS | KEEP_AS_NON_CORE |  |
+| human/GRB2 | IEA | UNDECIDED |  |
+| human/GRB2 | ISS | UNDECIDED |  |
+| human/HCK | IEA | KEEP_AS_NON_CORE |  |
+| human/INPP5B | IEA | ACCEPT |  |
+| human/ITGA5 | IEA | MARK_AS_OVER_ANNOTATED |  |
 | human/KIFAP3 | IEA | KEEP_AS_NON_CORE |  |
 | human/LDLR | IEA | KEEP_AS_NON_CORE |  |
-| human/LRP2 | IEA | KEEP_AS_NON_CORE |  |
-| human/LYN | IEA | ACCEPT |  |
+| human/LRP2 | IEA | UNDECIDED |  |
+| human/LYN | IEA | KEEP_AS_NON_CORE |  |
 | human/MAPK1 | IEA | MARK_AS_OVER_ANNOTATED |  |
-| human/MAPK3 | IEA | MARK_AS_OVER_ANNOTATED |  |
-| human/MS4A4A | IBA | ACCEPT |  |
+| human/MAPK3 | IEA | KEEP_AS_NON_CORE |  |
+| human/MS4A4A | IBA | MARK_AS_OVER_ANNOTATED |  |
+| human/MSLN | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/MTTP | IBA | KEEP_AS_NON_CORE |  |
+| human/MTTP | IEA | KEEP_AS_NON_CORE |  |
 | human/MYH9 | IEA | KEEP_AS_NON_CORE |  |
+| human/NEDD4L | IEA | KEEP_AS_NON_CORE |  |
 | human/NEDD9 | IEA | KEEP_AS_NON_CORE |  |
-| human/NTN3 | IEA | KEEP_AS_NON_CORE |  |
+| human/NLGN1 | ISS | MARK_AS_OVER_ANNOTATED |  |
+| human/NTN3 | IEA | UNDECIDED |  |
 | human/P3H2 | IEA | KEEP_AS_NON_CORE |  |
-| human/PCSK9 | IEA | ACCEPT |  |
-| human/PICALM | IEA | ACCEPT |  |
+| human/PCSK9 | IEA | KEEP_AS_NON_CORE |  |
+| human/PDGFRA | IEA | KEEP_AS_NON_CORE |  |
+| human/PDGFRA | ISS | KEEP_AS_NON_CORE |  |
+| human/PICALM | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/PKD2 | IEA | KEEP_AS_NON_CORE |  |
+| human/PKD2 | ISS | KEEP_AS_NON_CORE |  |
+| human/PKD2 | ISS | KEEP_AS_NON_CORE |  |
+| human/PLD6 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/PRAME | IEA | KEEP_AS_NON_CORE |  |
+| human/PRNP | IEA | KEEP_AS_NON_CORE |  |
+| human/PRNP | ISS | KEEP_AS_NON_CORE |  |
+| human/PSMG1 | IBA | MARK_AS_OVER_ANNOTATED |  |
+| human/RNF115 | IEA | ACCEPT |  |
 | human/RP2 | IEA | KEEP_AS_NON_CORE |  |
 | human/RSAD2 | IEA | KEEP_AS_NON_CORE |  |
-| human/SELENOI | IBA | MARK_AS_OVER_ANNOTATED |  |
-| human/SFT2D3 | ISS | NEW |  |
-| human/SPG21 | IEA | KEEP_AS_NON_CORE |  |
-| human/STC2 | IEA | ACCEPT |  |
+| human/SELENOI | IBA | KEEP_AS_NON_CORE |  |
+| human/SFT2D3 | IC | NEW |  |
+| human/SLC11A2 | IEA | UNDECIDED |  |
+| human/SPEF2 | IEA | KEEP_AS_NON_CORE |  |
+| human/SPEF2 | ISS | KEEP_AS_NON_CORE |  |
+| human/SPEF2 | ISS | KEEP_AS_NON_CORE |  |
+| human/SPG21 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/STC2 | IEA | UNDECIDED |  |
 | human/SUN5 | IEA | KEEP_AS_NON_CORE |  |
 | human/SUN5 | ISS | KEEP_AS_NON_CORE |  |
-| human/SYN1 | IEA | KEEP_AS_NON_CORE |  |
+| human/SYN1 | IEA | UNDECIDED |  |
 | human/SYNE1 | IEA | KEEP_AS_NON_CORE |  |
 | human/TBC1D14 | IEA | ACCEPT |  |
-| human/TCP1 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/TCP1 | IEA | UNDECIDED |  |
 | human/TLR1 | IEA | KEEP_AS_NON_CORE |  |
 | human/TLR6 | IEA | KEEP_AS_NON_CORE |  |
 | human/UBA5 | IEA | KEEP_AS_NON_CORE |  |
@@ -2077,9 +2711,13 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | mouse/App | IBA | ACCEPT |  |
 | mouse/App | IEA | ACCEPT |  |
 | mouse/App | ISO | ACCEPT |  |
+| mouse/Arhgef2 | IEA | KEEP_AS_NON_CORE |  |
+| mouse/Arhgef2 | ISO | KEEP_AS_NON_CORE |  |
 | mouse/Cbl | IEA | KEEP_AS_NON_CORE |  |
 | mouse/Cbl | ISO | KEEP_AS_NON_CORE |  |
 | mouse/Chrm2 | ISO | UNDECIDED |  |
+| mouse/Fgfrl1 | IEA | KEEP_AS_NON_CORE |  |
+| mouse/Fgfrl1 | ISO | KEEP_AS_NON_CORE |  |
 | mouse/Grb2 | IEA | KEEP_AS_NON_CORE |  |
 | mouse/Map2k2 | ISO | UNDECIDED |  |
 | mouse/Mapk1 | IEA | KEEP_AS_NON_CORE |  |
@@ -2091,6 +2729,8 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | rat/Actl7a | ISS | KEEP_AS_NON_CORE |  |
 | rat/Actl7a | ISS | KEEP_AS_NON_CORE |  |
 | rat/Aph1a | ISO | KEEP_AS_NON_CORE |  |
+| rat/Arhgef2 | IEA | KEEP_AS_NON_CORE |  |
+| rat/Arhgef2 | ISO | KEEP_AS_NON_CORE |  |
 | rat/Kdr | ISO | KEEP_AS_NON_CORE |  |
 | rat/Mapk1 | IEA | KEEP_AS_NON_CORE |  |
 | rat/Masp2 | ISO | MARK_AS_OVER_ANNOTATED |  |
@@ -2102,8 +2742,9 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | rat/Syt4 | IEA | KEEP_AS_NON_CORE |  |
 | rat/Syt4 | ISO | KEEP_AS_NON_CORE |  |
 | rat/Vegfa | ISO | KEEP_AS_NON_CORE |  |
+| worm/Y54E10BR.2 | IBA | ACCEPT |  |
 | worm/che-13 | IBA | MARK_AS_OVER_ANNOTATED |  |
-| worm/pdr-1 | IBA | UNDECIDED |  |
+| worm/pdr-1 | IBA | MARK_AS_OVER_ANNOTATED |  |
 | worm/unc-11 | IEA | KEEP_AS_NON_CORE |  |
 | yeast/GET3 | IEA | KEEP_AS_NON_CORE |  |
 | yeast/MNT4 | IBA | KEEP_AS_NON_CORE |  |
@@ -2123,13 +2764,15 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | DANRE/gnptab | IBA | ACCEPT | GO:0000139 |
 | DANRE/gnptab | ISS | ACCEPT | GO:0000139 |
 | DANRE/shha | ISS | KEEP_AS_NON_CORE | GO:0000139 |
+| DROME/Arfrp1 | IBA | ACCEPT | GO:0000139 |
+| DROME/Arfrp1 | IEA | ACCEPT | GO:0000139 |
 | DROME/Arl1 | IBA | ACCEPT | GO:0000139, GO:0005802 |
 | DROME/CG8841 | ISS | MODIFY | GO:0000138, GO:0000139, GO:0005797 |
 | DROME/Sec71 | IEA | ACCEPT | GO:0005802, GO:0032588 |
 | DROME/Vps52 | IEA | MODIFY | GO:0000938, GO:0005802 |
 | DROME/Vps52 | ISS | MODIFY | GO:0000938, GO:0005802 |
-| DROME/Vps53 | IEA | MODIFY | GO:0000938, GO:0005802 |
-| DROME/Vps53 | ISS | MODIFY | GO:0000938, GO:0005802 |
+| DROME/Vps53 | IEA | ACCEPT | GO:0000938 |
+| DROME/Vps53 | ISS | ACCEPT | GO:0000938 |
 | DROME/Zw10 | IEA | ACCEPT | GO:0005795, GO:0036063 |
 | DROME/scat | IEA | MODIFY | GO:0000138, GO:0000938 |
 | DROME/scat | ISS | MODIFY | GO:0000138, GO:0000938 |
@@ -2142,11 +2785,13 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | SCHPO/SPCC4F11.04c | IEA | ACCEPT | GO:0005802, GO:0032588, GO:0033106 |
 | SCHPO/cis4 | IBA | MODIFY | GO:0000139, GO:1990674 |
 | SCHPO/cis4 | IEA | MODIFY | GO:0000139, GO:1990674 |
+| SCHPO/emp43 | IEA | ACCEPT | GO:0000139 |
 | SCHPO/imt1 | IEA | ACCEPT | GO:0005802, GO:0032588, GO:0033106 |
 | SCHPO/pik1 | IEA | ACCEPT | GO:0032588 |
 | SCHPO/pis1 | IBA | KEEP_AS_NON_CORE | GO:0000139 |
 | SCHPO/vas2 | IEA | ACCEPT | GO:0030121 |
 | human/A3GALT2 | IBA | KEEP_AS_NON_CORE | GO:0032580 |
+| human/ABO | IBA | ACCEPT | GO:0000139, GO:0032580 |
 | human/AP1B1 | IEA | MODIFY | GO:0000139, GO:0030121, GO:0032588 |
 | human/AP1G1 | IEA | ACCEPT | GO:0000139, GO:0005802, GO:0030121, GO:0032588 |
 | human/AP1S1 | IEA | ACCEPT | GO:0000139, GO:0030121, GO:0032588 |
@@ -2159,20 +2804,28 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/AP4E1 | IEA | MODIFY | GO:0005802, GO:0032588 |
 | human/AP4M1 | IEA | KEEP_AS_NON_CORE | GO:0005802, GO:0032588 |
 | human/AP4S1 | IEA | ACCEPT | GO:0005802, GO:0032588 |
+| human/APOA5 | IEA | KEEP_AS_NON_CORE | GO:0005802 |
 | human/APP | IBA | ACCEPT | GO:0005796, GO:0032588 |
 | human/APP | IEA | ACCEPT | GO:0005796, GO:0032588 |
 | human/APP | ISS | ACCEPT | GO:0005796, GO:0032588 |
 | human/ARCN1 | IEA | MODIFY | GO:0000139, GO:0030126 |
 | human/ARF1 | IEA | ACCEPT | GO:0000139, GO:0160281 |
+| human/ARFGAP1 | IEA | ACCEPT | GO:0000139 |
 | human/ARFGEF1 | IEA | ACCEPT | GO:0000139, GO:0005802 |
 | human/ARFGEF2 | IEA | ACCEPT | GO:0000139, GO:0005802 |
+| human/ARFRP1 | IBA | ACCEPT | GO:0005802, GO:0032588, GO:0160281 |
+| human/ARFRP1 | IEA | ACCEPT | GO:0005802, GO:0032588, GO:0160281 |
 | human/ARHGAP21 | IBA | ACCEPT | GO:0000139 |
 | human/ARMH3 | IEA | ACCEPT | GO:0000139 |
+| human/ASAP1 | IEA | ACCEPT | GO:0000139, GO:0032588 |
 | human/ATG9A | IEA | KEEP_AS_NON_CORE | GO:0000139, GO:0005802 |
 | human/ATL1 | ISS | KEEP_AS_NON_CORE | GO:0000139, GO:1990674 |
+| human/ATP2C1 | IEA | ACCEPT | GO:0000139, GO:0005802, GO:0032580, GO:0033106 |
+| human/ATP2C2 | IEA | ACCEPT | GO:0000139, GO:0032588 |
 | human/ATP7A | IEA | ACCEPT | GO:0005802, GO:0032588 |
 | human/ATP7B | IEA | ACCEPT | GO:0000139, GO:0005802, GO:0032588 |
-| human/ATP8A2 | IEA | MODIFY | GO:0000139, GO:0005802 |
+| human/ATP8A2 | IEA | ACCEPT | GO:0000139, GO:0005802 |
+| human/ATP9A | IEA | ACCEPT | GO:0005802, GO:0032588 |
 | human/AZIN2 | IEA | KEEP_AS_NON_CORE | GO:0005801, GO:0005802 |
 | human/B3GALT6 | IEA | ACCEPT | GO:0000139, GO:0005797, GO:0032580 |
 | human/B4GALNT1 | ISS | MODIFY | GO:0000139 |
@@ -2183,13 +2836,20 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/B4GALT5 | ISS | ACCEPT | GO:0000139, GO:0005802, GO:0032580 |
 | human/B4GALT6 | IBA | KEEP_AS_NON_CORE | GO:0000139, GO:0032580 |
 | human/B4GALT7 | IBA | ACCEPT | GO:0000139, GO:0032580 |
+| human/B4GAT1 | IBA | ACCEPT | GO:0000139 |
 | human/BACE1 | IEA | ACCEPT | GO:0005802, GO:0070931 |
 | human/BACE2 | IEA | ACCEPT | GO:0005802 |
 | human/BECN1 | IEA | ACCEPT | GO:0005802 |
+| human/BICD1 | IBA | ACCEPT | GO:0000139, GO:0005802 |
+| human/BICD1 | IEA | ACCEPT | GO:0000139, GO:0005802 |
 | human/BIRC6 | IEA | ACCEPT | GO:0005802 |
 | human/CAV1 | IBA | KEEP_AS_NON_CORE | GO:0000139 |
 | human/CAV1 | IEA | KEEP_AS_NON_CORE | GO:0000139 |
+| human/CAV2 | IBA | KEEP_AS_NON_CORE | GO:0000139 |
+| human/CAV2 | ISS | KEEP_AS_NON_CORE | GO:0000139 |
+| human/CD74 | IEA | ACCEPT | GO:0000139, GO:0032588 |
 | human/CDH1 | IEA | KEEP_AS_NON_CORE | GO:0000139, GO:0005796, GO:0005802 |
+| human/CERK | IEA | ACCEPT | GO:0160281 |
 | human/CHAC1 | IEA | MARK_AS_OVER_ANNOTATED | GO:0005802 |
 | human/CHPT1 | IBA | ACCEPT | GO:0000139 |
 | human/CHST14 | IEA | ACCEPT | GO:0000139 |
@@ -2197,14 +2857,18 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/CHSY1 | IBA | ACCEPT | GO:0000139, GO:0032580 |
 | human/CHSY1 | IEA | ACCEPT | GO:0000139, GO:0032580 |
 | human/CIMAP3 | IEA | ACCEPT | GO:0005802 |
+| human/CLASP2 | IEA | KEEP_AS_NON_CORE | GO:0005802 |
 | human/CLCN5 | IBA | KEEP_AS_NON_CORE | GO:0000139 |
 | human/CLN3 | IBA | KEEP_AS_NON_CORE | GO:0000139, GO:0005795, GO:0005802 |
 | human/CLN3 | IEA | KEEP_AS_NON_CORE | GO:0000139, GO:0005795, GO:0005802 |
+| human/COPB1 | IEA | ACCEPT | GO:0000139, GO:0030126 |
 | human/COPG1 | IEA | ACCEPT | GO:0000139, GO:0030126 |
 | human/COPG2 | IEA | ACCEPT | GO:0000139, GO:0030126 |
+| human/CPTP | IEA | ACCEPT | GO:0032588 |
 | human/CSGALNACT1 | IBA | ACCEPT | GO:0000139, GO:0032580 |
 | human/CSGALNACT1 | IEA | ACCEPT | GO:0000139, GO:0032580 |
 | human/DNAAF6 | IEA | MODIFY | GO:0005802 |
+| human/ERGIC3 | IEA | ACCEPT | GO:0000139, GO:0033106 |
 | human/EXT1 | IBA | MODIFY | GO:0000139 |
 | human/EXT1 | IEA | MODIFY | GO:0000139 |
 | human/EXT2 | IBA | MODIFY | GO:0000139 |
@@ -2215,24 +2879,32 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/FKTN | IEA | ACCEPT | GO:0000139, GO:0005801 |
 | human/FTCD | IEA | KEEP_AS_NON_CORE | GO:0000139 |
 | human/FTCD | ISS | KEEP_AS_NON_CORE | GO:0000139 |
+| human/FURIN | IEA | ACCEPT | GO:0000139, GO:0005796, GO:0005802 |
+| human/FZD5 | IEA | KEEP_AS_NON_CORE | GO:0000139 |
 | human/GABARAP | IEA | KEEP_AS_NON_CORE | GO:0000139 |
 | human/GALNT3 | IBA | ACCEPT | GO:0000139, GO:0032580 |
-| human/GBA | IEA | KEEP_AS_NON_CORE | GO:0005802 |
-| human/GBA | ISS | KEEP_AS_NON_CORE | GO:0005802 |
 | human/GBA1 | IEA | KEEP_AS_NON_CORE | GO:0005802 |
 | human/GBA1 | ISS | KEEP_AS_NON_CORE | GO:0005802 |
+| human/GBGT1 | IBA | KEEP_AS_NON_CORE | GO:0000139 |
+| human/GJA1 | IEA | MARK_AS_OVER_ANNOTATED | GO:0000139 |
+| human/GJA1 | ISS | MARK_AS_OVER_ANNOTATED | GO:0000139 |
+| human/GLCE | IBA | ACCEPT | GO:0000139 |
+| human/GLCE | IEA | ACCEPT | GO:0000139 |
+| human/GLCE | ISS | ACCEPT | GO:0000139 |
+| human/GLT8D1 | IBA | ACCEPT | GO:0000139 |
 | human/GNAI3 | IEA | KEEP_AS_NON_CORE | GO:0000139 |
 | human/GNPTAB | IBA | ACCEPT | GO:0000139 |
 | human/GOLGA8K | IEA | ACCEPT | GO:0000137, GO:0005801, GO:0032580 |
 | human/GPER1 | IBA | KEEP_AS_NON_CORE | GO:0000139, GO:0005802 |
 | human/GPER1 | IEA | KEEP_AS_NON_CORE | GO:0000139, GO:0005802 |
+| human/HAS3 | IEA | KEEP_AS_NON_CORE | GO:0000139 |
 | human/HID1 | IEA | MODIFY | GO:0000138, GO:0005797, GO:0032588, GO:0098548 |
 | human/HLA-DPA1 | IEA | KEEP_AS_NON_CORE | GO:0000139, GO:0032588 |
 | human/HRAS | IEA | ACCEPT | GO:0000139 |
-| human/ICA1L | IBA | NEW | GO:0000139 |
 | human/INPP5E | IBA | KEEP_AS_NON_CORE | GO:0000139, GO:0032580 |
 | human/LFNG | IEA | ACCEPT | GO:0000139 |
 | human/LFNG | ISS | ACCEPT | GO:0000139 |
+| human/LGR5 | IEA | MODIFY | GO:0032588 |
 | human/LMAN1 | IEA | ACCEPT | GO:0000139 |
 | human/LPCAT1 | IEA | ACCEPT | GO:0000139 |
 | human/LPCAT1 | ISS | ACCEPT | GO:0000139 |
@@ -2245,45 +2917,84 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/MMGT1 | IBA | KEEP_AS_NON_CORE | GO:0000139 |
 | human/MMGT1 | IEA | KEEP_AS_NON_CORE | GO:0000139 |
 | human/MMGT1 | ISS | KEEP_AS_NON_CORE | GO:0000139 |
+| human/NAGPA | IEA | ACCEPT | GO:0032580, GO:0032588 |
 | human/NCSTN | IEA | ACCEPT | GO:0000139 |
 | human/NMNAT2 | IBA | ACCEPT | GO:0000139 |
+| human/NOS3 | IEA | ACCEPT | GO:0000139 |
 | human/OPTN | IBA | KEEP_AS_NON_CORE | GO:0000139, GO:0005802 |
 | human/OPTN | IEA | KEEP_AS_NON_CORE | GO:0000139, GO:0005802 |
 | human/PCSK1N | IEA | ACCEPT | GO:0005802 |
 | human/PHTF1 | IEA | MODIFY | GO:0033106 |
 | human/PICK1 | ISS | KEEP_AS_NON_CORE | GO:0032588 |
+| human/PKD1 | IEA | KEEP_AS_NON_CORE | GO:0000139 |
+| human/PKD1 | ISS | KEEP_AS_NON_CORE | GO:0000139 |
+| human/PKD1 | ISS | KEEP_AS_NON_CORE | GO:0000139 |
 | human/PLD4 | IEA | ACCEPT | GO:0032588 |
+| human/PLK3 | IEA | ACCEPT | GO:0005795 |
+| human/PLPP3 | IEA | ACCEPT | GO:0000139, GO:0005802 |
+| human/PMEL | IEA | KEEP_AS_NON_CORE | GO:0033106 |
 | human/PRKN | IBA | KEEP_AS_NON_CORE | GO:0000139 |
+| human/PROC | IEA | MARK_AS_OVER_ANNOTATED | GO:0005796 |
 | human/PSEN1 | IEA | ACCEPT | GO:0000139 |
+| human/PXYLP1 | IBA | ACCEPT | GO:0000139 |
+| human/RAB1A | IBA | ACCEPT | GO:0000139 |
+| human/RAB1A | IEA | ACCEPT | GO:0000139 |
 | human/RAB1B | IBA | KEEP_AS_NON_CORE | GO:0000139 |
 | human/RAB7B | IEA | ACCEPT | GO:0005802 |
 | human/RAB8A | IBA | ACCEPT | GO:0000139, GO:0032588 |
 | human/RAB8A | IEA | ACCEPT | GO:0000139, GO:0032588 |
+| human/RETREG1 | IEA | MARK_AS_OVER_ANNOTATED | GO:0005801 |
+| human/RHBDD2 | IEA | ACCEPT | GO:0000139 |
 | human/SCAMP1 | IEA | ACCEPT | GO:0005802, GO:0032588 |
 | human/SCAMP2 | IEA | ACCEPT | GO:0032588 |
 | human/SCAMP5 | IEA | ACCEPT | GO:0000139, GO:0032588 |
 | human/SGCE | IEA | KEEP_AS_NON_CORE | GO:0000139 |
 | human/SGCE | ISS | KEEP_AS_NON_CORE | GO:0000139 |
+| human/SLC30A1 | IBA | KEEP_AS_NON_CORE | GO:0000139 |
 | human/SLC35A1 | IEA | ACCEPT | GO:0000139 |
+| human/SNX32 | IEA | ACCEPT | GO:0005802 |
+| human/SOD3 | IEA | KEEP_AS_NON_CORE | GO:0005796 |
 | human/SORL1 | IBA | ACCEPT | GO:0000139, GO:0005802, GO:0031985 |
 | human/SORL1 | IEA | ACCEPT | GO:0000139, GO:0005802, GO:0031985 |
 | human/ST6GAL1 | IBA | ACCEPT | GO:0000139, GO:0032580 |
 | human/STING1 | IEA | MODIFY | GO:0000139, GO:0032588 |
 | human/TGOLN2 | IEA | MODIFY | GO:0005802 |
+| human/TMED10 | IBA | ACCEPT | GO:0000139, GO:0005801 |
+| human/TMED10 | IEA | ACCEPT | GO:0000139, GO:0005801 |
+| human/TMED9 | IBA | MODIFY | GO:0000139 |
+| human/TMED9 | IEA | MODIFY | GO:0000139 |
 | human/TMF1 | IBA | ACCEPT | GO:0000139 |
 | human/TMF1 | IEA | ACCEPT | GO:0000139 |
+| human/TPST1 | IBA | ACCEPT | GO:0000139 |
+| human/TPST2 | IBA | ACCEPT | GO:0000139, GO:0005796, GO:0005802 |
 | human/TRAPPC1 | IEA | ACCEPT | GO:1990071, GO:1990072 |
 | human/TRAPPC11 | IEA | ACCEPT | GO:1990072 |
 | human/TRAPPC12 | IBA | ACCEPT | GO:1990072 |
 | human/TRAPPC3 | IEA | ACCEPT | GO:0000139, GO:0033106, GO:1990071, GO:1990072 |
 | human/TRAPPC5 | IEA | ACCEPT | GO:1990071, GO:1990072 |
 | human/TRAPPC8 | IEA | ACCEPT | GO:1990072 |
+| human/VAMP7 | IBA | KEEP_AS_NON_CORE | GO:0005802 |
+| human/VAMP7 | IEA | KEEP_AS_NON_CORE | GO:0005802 |
 | human/VTI1A | IEA | ACCEPT | GO:0000139, GO:0032588 |
+| human/WIPI1 | IEA | KEEP_AS_NON_CORE | GO:0000139, GO:0005802 |
+| human/YKT6 | IBA | ACCEPT | GO:0000139 |
 | human/ZDHHC23 | IBA | MODIFY | GO:0000139 |
 | human/ZDHHC23 | IEA | MODIFY | GO:0000139 |
+| human/ZDHHC4 | IBA | ACCEPT | GO:0000139 |
+| mouse/Arfrp1 | IBA | ACCEPT | GO:0005802, GO:0032588, GO:0160281 |
+| mouse/Arfrp1 | IEA | ACCEPT | GO:0005802, GO:0032588, GO:0160281 |
+| mouse/Arfrp1 | ISO | ACCEPT | GO:0005802, GO:0032588, GO:0160281 |
+| mouse/Asap1 | IEA | ACCEPT | GO:0000139, GO:0032588 |
+| mouse/Asap1 | ISO | ACCEPT | GO:0000139, GO:0032588 |
+| mouse/Asap1 | ISS | ACCEPT | GO:0000139, GO:0032588 |
+| mouse/Atf6 | IEA | ACCEPT | GO:0000139 |
+| mouse/Atf6 | ISO | ACCEPT | GO:0000139 |
+| mouse/Atg9a | IEA | KEEP_AS_NON_CORE | GO:0000139, GO:0005802 |
+| mouse/Atg9a | ISO | KEEP_AS_NON_CORE | GO:0000139, GO:0005802 |
 | mouse/Egfr | IEA | KEEP_AS_NON_CORE | GO:0000139 |
 | mouse/Egfr | ISO | KEEP_AS_NON_CORE | GO:0000139 |
 | mouse/Hras | IEA | ACCEPT | GO:0000139 |
+| mouse/Hras | ISO | ACCEPT | GO:0000139 |
 | mouse/Hras | ISO | ACCEPT | GO:0000139 |
 | mouse/Hras | ISS | ACCEPT | GO:0000139 |
 | mouse/Mtor | IEA | KEEP_AS_NON_CORE | GO:0000139 |
@@ -2291,6 +3002,9 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | mouse/Pld4 | IEA | ACCEPT | GO:0032588 |
 | mouse/Zdhhc23 | IBA | MODIFY | GO:0000139 |
 | mouse/Zdhhc23 | IEA | MODIFY | GO:0000139 |
+| rat/Arfrp1 | IBA | ACCEPT | GO:0005802, GO:0032588 |
+| rat/Arfrp1 | IEA | ACCEPT | GO:0005802, GO:0032588 |
+| rat/Arfrp1 | ISO | ACCEPT | GO:0005802, GO:0032588 |
 | rat/Pik3c2a | IEA | ACCEPT | GO:0005802 |
 | worm/agef-1 | IEA | ACCEPT | GO:0005802, GO:0032588 |
 | worm/gbf-1 | IEA | ACCEPT | GO:0000137 |
@@ -2298,7 +3012,13 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | worm/rab-11.1 | IBA | ACCEPT | GO:0000139, GO:1990676 |
 | yeast/APS1 | IEA | ACCEPT | GO:0030121 |
 | yeast/APS1 | ISS | ACCEPT | GO:0030121 |
+| yeast/ARL3 | IBA | ACCEPT | GO:0098548 |
+| yeast/ARL3 | IEA | ACCEPT | GO:0098548 |
+| yeast/DRS2 | IEA | KEEP_AS_NON_CORE | GO:0005802 |
+| yeast/LDB19 | IEA | ACCEPT | GO:0000138 |
 | yeast/MSC2 | IBA | MARK_AS_OVER_ANNOTATED | GO:1990674 |
+| yeast/PEP1 | IBA | ACCEPT | GO:0032588 |
+| yeast/PEP1 | IEA | ACCEPT | GO:0032588 |
 | yeast/PIK1 | IEA | ACCEPT | GO:0005802 |
 | yeast/PIS1 | IBA | ACCEPT | GO:0000139 |
 | yeast/PTM1 | IBA | ACCEPT | GO:0000139 |
@@ -2310,6 +3030,11 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 
 | gene | evidence | action | sub-compartments in review |
 |---|---|---|---|
+| AEDAE/AGT | IEA | KEEP_AS_NON_CORE |  |
+| AEDAE/AGT | ISS | KEEP_AS_NON_CORE |  |
+| AEDAE/HKT | IEA | MARK_AS_OVER_ANNOTATED |  |
+| AEDAE/HKT | ISS | MARK_AS_OVER_ANNOTATED |  |
+| AEDAE/UO | IEA | ACCEPT |  |
 | ARATH/AGT1 | IBA | ACCEPT |  |
 | ARATH/AGT1 | IEA | ACCEPT |  |
 | ARATH/GGAT1 | IEA | ACCEPT |  |
@@ -2320,6 +3045,11 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | ARATH/GLO2 | IBA | ACCEPT |  |
 | ARATH/GLO2 | IEA | ACCEPT |  |
 | ARATH/HPR | IEA | ACCEPT |  |
+| ARATH/MVD1 | IEA | ACCEPT |  |
+| ARATH/MVD2 | IEA | ACCEPT |  |
+| ARATH/MVD2 | ISS | ACCEPT |  |
+| ARATH/PMK | IBA | ACCEPT |  |
+| ARATH/PMK | IEA | ACCEPT |  |
 | DANRE/agxta | IBA | ACCEPT |  |
 | DANRE/agxtb | IBA | MARK_AS_OVER_ANNOTATED |  |
 | DANRE/agxtb | ISS | MARK_AS_OVER_ANNOTATED |  |
@@ -2339,25 +3069,33 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | NICAT/NaMPO1_candidate_AMO_3 | IEA | KEEP_AS_NON_CORE |  |
 | SCHPO/SPCC1223.09 | IBA | KEEP_AS_NON_CORE |  |
 | SCHPO/SPCC1223.09 | IEA | KEEP_AS_NON_CORE |  |
-| SCHPO/cbl1 | ISS | UNDECIDED |  |
-| SCHPO/pik3 | IBA | KEEP_AS_NON_CORE |  |
+| SCHPO/cbl1 | ISS | MARK_AS_OVER_ANNOTATED |  |
+| SCHPO/pik3 | IBA | MARK_AS_OVER_ANNOTATED |  |
 | SCHPO/pmp20 | IBA | MARK_AS_OVER_ANNOTATED |  |
 | SCHPO/pnc1 | IEA | KEEP_AS_NON_CORE |  |
 | SCHPO/pnc1 | ISS | KEEP_AS_NON_CORE |  |
 | human/CD33 | IEA | KEEP_AS_NON_CORE |  |
-| human/IDI1 | IBA | ACCEPT |  |
-| human/IDI1 | IEA | ACCEPT |  |
-| human/IDI1 | ISS | ACCEPT |  |
-| human/IDI2 | IBA | ACCEPT |  |
-| human/IDI2 | IEA | ACCEPT |  |
+| human/IDI1 | IBA | KEEP_AS_NON_CORE |  |
+| human/IDI1 | IEA | KEEP_AS_NON_CORE |  |
+| human/IDI1 | ISS | KEEP_AS_NON_CORE |  |
+| human/IDI2 | IBA | KEEP_AS_NON_CORE |  |
+| human/IDI2 | IEA | KEEP_AS_NON_CORE |  |
 | human/MFF | IBA | ACCEPT |  |
 | human/MFF | IEA | ACCEPT |  |
-| human/PIK3C3 | IBA | UNDECIDED |  |
-| human/SOD1 | IBA | MARK_AS_OVER_ANNOTATED |  |
-| human/SOD1 | IEA | MARK_AS_OVER_ANNOTATED |  |
-| human/SOD1 | ISS | MARK_AS_OVER_ANNOTATED |  |
-| human/TKT | ISS | MARK_AS_OVER_ANNOTATED |  |
+| human/PIK3C3 | IBA | KEEP_AS_NON_CORE |  |
+| human/RIDA | IEA | KEEP_AS_NON_CORE |  |
+| human/RIDA | ISS | KEEP_AS_NON_CORE |  |
+| human/RIDA | ISS | KEEP_AS_NON_CORE |  |
+| human/SOD1 | IBA | KEEP_AS_NON_CORE |  |
+| human/SOD1 | IEA | KEEP_AS_NON_CORE |  |
+| human/SOD1 | ISS | KEEP_AS_NON_CORE |  |
+| human/STING1 | IEA | UNDECIDED |  |
+| human/TKT | ISS | KEEP_AS_NON_CORE |  |
 | human/XDH | IEA | MARK_AS_OVER_ANNOTATED |  |
+| mouse/Mvk | IEA | MARK_AS_OVER_ANNOTATED |  |
+| mouse/Mvk | ISO | MARK_AS_OVER_ANNOTATED |  |
+| mouse/Mvk | ISS | MARK_AS_OVER_ANNOTATED |  |
+| mouse/Pmvk | ISO | KEEP_AS_NON_CORE |  |
 | mouse/Uox | IBA | ACCEPT |  |
 | mouse/Uox | IEA | ACCEPT |  |
 | mouse/Uox | ISO | ACCEPT |  |
@@ -2373,7 +3111,7 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | worm/mff-2 | IEA | ACCEPT |  |
 | worm/vps-34 | IBA | MARK_AS_OVER_ANNOTATED |  |
 | yeast/AAT2 | IEA | ACCEPT |  |
-| yeast/AHP1 | IBA | KEEP_AS_NON_CORE |  |
+| yeast/AHP1 | IBA | MARK_AS_OVER_ANNOTATED |  |
 | yeast/CAT2 | IBA | ACCEPT |  |
 | yeast/CAT2 | IEA | ACCEPT |  |
 | yeast/CIT2 | IEA | ACCEPT |  |
@@ -2384,6 +3122,7 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | yeast/GLR1 | IEA | KEEP_AS_NON_CORE |  |
 | yeast/GPD1 | IEA | ACCEPT |  |
 | yeast/PNC1 | IEA | ACCEPT |  |
+| yeast/VPS1 | IBA | ACCEPT |  |
 | yeast/VPS34 | IBA | KEEP_AS_NON_CORE |  |
 
 ## peroxisome (GO:0005777): with sub-compartment
@@ -2395,13 +3134,20 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | DROME/Dci | IEA | ACCEPT | GO:0005782 |
 | DROME/Dci | ISM | ACCEPT | GO:0005782 |
 | DROME/Dci | ISS | ACCEPT | GO:0005782 |
+| LEIDO/PEX14 | IEA | ACCEPT | GO:0005778, GO:0046860 |
+| LEIDO/PEX5 | IEA | ACCEPT | GO:0005778, GO:0020015, GO:0034468, GO:0046860 |
 | PENCH/aatA | IEA | ACCEPT | GO:0005782 |
 | PICAN/AMO | IEA | MODIFY | GO:0005782 |
 | SCHPO/cta1 | IBA | KEEP_AS_NON_CORE | GO:0005782 |
+| TRYB2/PEX1 | IEA | ACCEPT | GO:0005778, GO:0020015, GO:0046860 |
+| TRYB2/PEX14 | IEA | ACCEPT | GO:0005778, GO:0020015, GO:0046860 |
+| TRYB2/PEX4 | IBA | ACCEPT | GO:0005778, GO:0046860 |
 | human/ABCD1 | IEA | MODIFY | GO:0005778 |
+| human/ABCD2 | IEA | ACCEPT | GO:0005778 |
 | human/ABCD3 | IEA | ACCEPT | GO:0005778 |
 | human/ACAA1 | IBA | ACCEPT | GO:0005782 |
 | human/ACAA1 | IEA | ACCEPT | GO:0005782 |
+| human/ACBD5 | IBA | ACCEPT | GO:0005778 |
 | human/ACOX1 | IBA | ACCEPT | GO:0005782 |
 | human/ACOX1 | IEA | ACCEPT | GO:0005782 |
 | human/ACOX2 | IBA | ACCEPT | GO:0005782 |
@@ -2418,7 +3164,14 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/BAAT | IBA | ACCEPT | GO:0005782 |
 | human/BAAT | IEA | ACCEPT | GO:0005782 |
 | human/BAAT | ISS | ACCEPT | GO:0005782 |
+| human/CAT | IBA | ACCEPT | GO:0005782 |
+| human/CAT | IEA | ACCEPT | GO:0005782 |
+| human/DDO | IEA | ACCEPT | GO:0005782 |
+| human/DECR2 | IBA | ACCEPT | GO:0005778, GO:0005782 |
+| human/DECR2 | IEA | ACCEPT | GO:0005778, GO:0005782 |
+| human/DECR2 | ISS | ACCEPT | GO:0005778, GO:0005782 |
 | human/DNM1L | IEA | MODIFY | GO:0005778 |
+| human/ECH1 | IEA | ACCEPT | GO:0005782 |
 | human/EHHADH | IBA | ACCEPT | GO:0005782 |
 | human/EHHADH | IEA | ACCEPT | GO:0005782 |
 | human/EHHADH | ISS | ACCEPT | GO:0005782 |
@@ -2426,13 +3179,24 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/FAR2 | IEA | ACCEPT | GO:0005778 |
 | human/FAR2 | ISS | ACCEPT | GO:0005778 |
 | human/GNPAT | IEA | ACCEPT | GO:0005778, GO:0005782 |
+| human/HACL1 | IBA | ACCEPT | GO:0005782 |
+| human/HACL1 | IEA | ACCEPT | GO:0005782 |
 | human/HAO1 | IEA | ACCEPT | GO:0005782 |
+| human/HAO2 | IEA | ACCEPT | GO:0005782 |
 | human/HMGCL | IEA | KEEP_AS_NON_CORE | GO:0005782 |
 | human/HMGCL | ISS | KEEP_AS_NON_CORE | GO:0005782 |
 | human/HSD17B4 | IBA | ACCEPT | GO:0005778, GO:0005782 |
 | human/HSD17B4 | IEA | ACCEPT | GO:0005778, GO:0005782 |
+| human/IDH1 | IBA | ACCEPT | GO:0005782 |
+| human/IDH1 | IEA | ACCEPT | GO:0005782 |
 | human/LONP2 | IEA | ACCEPT | GO:0005782 |
+| human/MLYCD | IEA | ACCEPT | GO:0005782 |
+| human/NUDT7 | IBA | ACCEPT | GO:0005782 |
+| human/NUDT7 | IEA | ACCEPT | GO:0005782 |
+| human/NUDT7 | ISS | ACCEPT | GO:0005782 |
 | human/PAOX | IEA | ACCEPT | GO:0005782 |
+| human/PECR | IBA | ACCEPT | GO:0005778, GO:0005782 |
+| human/PECR | IEA | ACCEPT | GO:0005778, GO:0005782 |
 | human/PEX1 | IEA | ACCEPT | GO:0005778 |
 | human/PEX13 | IEA | ACCEPT | GO:0005778 |
 | human/PEX14 | IEA | ACCEPT | GO:0005778 |
@@ -2440,9 +3204,16 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/PEX19 | ISS | ACCEPT | GO:0005778 |
 | human/PEX2 | IEA | ACCEPT | GO:0005778 |
 | human/PEX26 | IBA | ACCEPT | GO:0005778 |
+| human/PHYH | IBA | ACCEPT | GO:0005782 |
+| human/PHYH | IEA | ACCEPT | GO:0005782 |
+| human/PIPOX | IBA | ACCEPT | GO:0005782 |
+| human/PIPOX | IEA | ACCEPT | GO:0005782 |
+| human/PRDX5 | IBA | ACCEPT | GO:0005782 |
 | human/SCP2 | IBA | ACCEPT | GO:0005782 |
 | human/SCP2 | IEA | ACCEPT | GO:0005782 |
 | human/SCP2 | ISS | ACCEPT | GO:0005782 |
+| human/TYSND1 | IBA | ACCEPT | GO:0005782 |
+| human/TYSND1 | IEA | ACCEPT | GO:0005782 |
 | rat/Ddo | IEA | KEEP_AS_NON_CORE | GO:0005782 |
 | rat/Ddo | ISO | KEEP_AS_NON_CORE | GO:0005782 |
 | rat/Ddo | ISO | KEEP_AS_NON_CORE | GO:0005782 |
@@ -2471,43 +3242,75 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 |---|---|---|---|
 | ANOGA/psidin | IEA | KEEP_AS_NON_CORE |  |
 | ANOGA/psidin | ISS | KEEP_AS_NON_CORE |  |
+| DANRE/arsk | IEA | ACCEPT |  |
+| DANRE/arsk | ISS | ACCEPT |  |
 | DANRE/tpp1 | IBA | ACCEPT |  |
 | DANRE/tpp1 | IEA | ACCEPT |  |
 | DANRE/tpp1 | ISS | ACCEPT |  |
 | HETGA/Has2 | IEA | KEEP_AS_NON_CORE |  |
 | HETGA/Has2 | ISS | KEEP_AS_NON_CORE |  |
 | HETGA/Hyal2 | IEA | KEEP_AS_NON_CORE |  |
+| IXOSC/LTOR5 | IEA | ACCEPT |  |
+| IXOSC/LTOR5 | ISS | ACCEPT |  |
+| human/ACP5 | IEA | ACCEPT |  |
 | human/ADA | IEA | KEEP_AS_NON_CORE |  |
 | human/ANK2 | IEA | ACCEPT |  |
 | human/ANK2 | ISS | ACCEPT |  |
 | human/ARRDC3 | IEA | KEEP_AS_NON_CORE |  |
-| human/BACE1 | IEA | ACCEPT |  |
-| human/CRYAB | IEA | ACCEPT |  |
+| human/ARSD | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/BACE1 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/CRYAB | IEA | KEEP_AS_NON_CORE |  |
 | human/CXCR4 | IEA | KEEP_AS_NON_CORE |  |
 | human/GABARAP | IEA | KEEP_AS_NON_CORE |  |
-| human/IL4I1 | IEA | ACCEPT |  |
-| human/NBR1 | IEA | KEEP_AS_NON_CORE |  |
+| human/GRIN2B | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/GRIN2B | ISS | MARK_AS_OVER_ANNOTATED |  |
+| human/HAS2 | IEA | KEEP_AS_NON_CORE |  |
+| human/HCK | IEA | KEEP_AS_NON_CORE |  |
+| human/IL1B | IEA | KEEP_AS_NON_CORE |  |
+| human/IL4I1 | IEA | UNDECIDED |  |
+| human/INSR | IEA | KEEP_AS_NON_CORE |  |
+| human/INSR | ISS | KEEP_AS_NON_CORE |  |
+| human/MLC1 | IEA | KEEP_AS_NON_CORE |  |
+| human/MLC1 | ISS | KEEP_AS_NON_CORE |  |
+| human/NBR1 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/PIP4K2A | IEA | KEEP_AS_NON_CORE |  |
+| human/PIP4K2A | ISS | KEEP_AS_NON_CORE |  |
+| human/PIP4K2A | ISS | KEEP_AS_NON_CORE |  |
+| human/PLA2G15 | IBA | ACCEPT |  |
+| human/PLA2G15 | IEA | ACCEPT |  |
+| human/PLA2G15 | ISS | ACCEPT |  |
 | human/PLD4 | IEA | ACCEPT |  |
-| human/RAB7B | IBA | ACCEPT |  |
-| human/RAB7B | IEA | ACCEPT |  |
+| human/RAB7B | IBA | KEEP_AS_NON_CORE |  |
+| human/RAB7B | IEA | KEEP_AS_NON_CORE |  |
 | human/RAB8A | IEA | KEEP_AS_NON_CORE |  |
-| human/RAB9A | IBA | ACCEPT |  |
-| human/RAB9B | IBA | ACCEPT |  |
+| human/RAB9A | IBA | KEEP_AS_NON_CORE |  |
+| human/RAB9B | IBA | KEEP_AS_NON_CORE |  |
 | human/RTL9 | ISS | NEW |  |
-| human/RUBCN | IEA | ACCEPT |  |
-| human/SOD1 | IEA | KEEP_AS_NON_CORE |  |
-| human/SORL1 | IEA | KEEP_AS_NON_CORE |  |
-| human/TNFAIP3 | IEA | ACCEPT |  |
-| human/TRIM17 | IEA | ACCEPT |  |
-| human/UNC93B1 | IBA | ACCEPT |  |
-| human/UNC93B1 | IEA | ACCEPT |  |
-| human/UNC93B1 | ISS | ACCEPT |  |
-| human/UVRAG | IEA | ACCEPT |  |
+| human/RUBCN | IEA | KEEP_AS_NON_CORE |  |
+| human/SLCO2A1 | IEA | KEEP_AS_NON_CORE |  |
+| human/SLCO2A1 | ISS | KEEP_AS_NON_CORE |  |
+| human/SMURF1 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/SMURF2 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/SOD1 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/SORL1 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/TNFAIP3 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/TRIM17 | IEA | KEEP_AS_NON_CORE |  |
+| human/TRPV3 | IEA | KEEP_AS_NON_CORE |  |
+| human/UBE2A | IEA | KEEP_AS_NON_CORE |  |
+| human/UNC93B1 | IBA | KEEP_AS_NON_CORE |  |
+| human/UNC93B1 | IEA | KEEP_AS_NON_CORE |  |
+| human/UNC93B1 | ISS | KEEP_AS_NON_CORE |  |
+| human/UVRAG | IEA | KEEP_AS_NON_CORE |  |
+| human/WDR45B | IEA | ACCEPT |  |
 | mouse/App | ISO | ACCEPT |  |
+| mouse/Arsk | IEA | ACCEPT |  |
+| mouse/Arsk | ISO | ACCEPT |  |
+| mouse/Arsk | ISS | ACCEPT |  |
+| mouse/Insr | IEA | KEEP_AS_NON_CORE |  |
 | mouse/Rubcn | IEA | ACCEPT |  |
 | mouse/Rubcn | ISO | ACCEPT |  |
-| mouse/Src | IEA | KEEP_AS_NON_CORE |  |
-| mouse/Src | ISO | KEEP_AS_NON_CORE |  |
+| mouse/Src | IEA | UNDECIDED |  |
+| mouse/Src | ISO | UNDECIDED |  |
 | rat/Ace | ISO | UNDECIDED |  |
 | rat/Aga | IBA | KEEP_AS_NON_CORE |  |
 | rat/Aga | IEA | KEEP_AS_NON_CORE |  |
@@ -2516,6 +3319,9 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | rat/Arsb | IEA | ACCEPT |  |
 | rat/Arsb | ISO | ACCEPT |  |
 | rat/Arsb | ISO | ACCEPT |  |
+| rat/Arsk | IEA | ACCEPT |  |
+| rat/Arsk | ISO | ACCEPT |  |
+| rat/Arsk | ISS | ACCEPT |  |
 | rat/Src | ISO | KEEP_AS_NON_CORE |  |
 | worm/lbp-8 | IEA | ACCEPT |  |
 | worm/raga-1 | IBA | ACCEPT |  |
@@ -2527,6 +3333,8 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | DROME/Nprl2 | IEA | KEEP_AS_NON_CORE | GO:0044754 |
 | DROME/Nprl3 | IEA | KEEP_AS_NON_CORE | GO:0044754 |
 | PLAF7/PMII | IBA | MODIFY | GO:0020020 |
+| human/ACP2 | IBA | ACCEPT | GO:0005765, GO:0043202 |
+| human/ACP2 | IEA | ACCEPT | GO:0005765, GO:0043202 |
 | human/AGA | IBA | ACCEPT | GO:0035578, GO:0043202 |
 | human/AGA | IEA | ACCEPT | GO:0035578, GO:0043202 |
 | human/AP5M1 | IBA | ACCEPT | GO:0005765 |
@@ -2534,9 +3342,16 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/ARL8B | IEA | ACCEPT | GO:0005765, GO:0101004 |
 | human/ARSA | IEA | ACCEPT | GO:0035578, GO:0036021, GO:0043202 |
 | human/ARSB | IEA | ACCEPT | GO:0035578, GO:0043202 |
+| human/ARSG | IEA | ACCEPT | GO:0043202 |
+| human/ARSK | IEA | ACCEPT | GO:0043202 |
 | human/ASAH1 | IEA | ACCEPT | GO:0036021, GO:0043202 |
 | human/ATP6V1A | ISS | ACCEPT | GO:0005765, GO:0046611 |
 | human/C9orf72 | IEA | ACCEPT | GO:0044754 |
+| human/CD63 | IEA | MODIFY | GO:0005765, GO:0035577 |
+| human/CD68 | IEA | MODIFY | GO:0005765, GO:0035577 |
+| human/CD68 | ISS | MODIFY | GO:0005765, GO:0035577 |
+| human/CD74 | IEA | MODIFY | GO:0005765, GO:0043202 |
+| human/CD74 | ISS | MODIFY | GO:0005765, GO:0043202 |
 | human/CLN3 | IBA | ACCEPT | GO:0005765, GO:0044754 |
 | human/CLN3 | IEA | ACCEPT | GO:0005765, GO:0044754 |
 | human/CLN5 | IEA | ACCEPT | GO:0005765, GO:0043202 |
@@ -2547,6 +3362,7 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/CTSD | IEA | ACCEPT | GO:0005765, GO:0043202 |
 | human/CTSF | IEA | ACCEPT | GO:0043202 |
 | human/CTSK | IEA | ACCEPT | GO:0036021, GO:0043202 |
+| human/CYB561A3 | IEA | ACCEPT | GO:0005765 |
 | human/DNASE2 | IEA | ACCEPT | GO:0032010, GO:0043202 |
 | human/DRAM1 | IBA | ACCEPT | GO:0005765 |
 | human/DRAM2 | IBA | ACCEPT | GO:0005765 |
@@ -2559,8 +3375,9 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/GALC | IBA | ACCEPT | GO:0036021, GO:0043202 |
 | human/GALC | IEA | ACCEPT | GO:0036021, GO:0043202 |
 | human/GALNS | IEA | ACCEPT | GO:0035578, GO:0043202 |
-| human/GBA | IEA | ACCEPT | GO:0005765, GO:0043202 |
 | human/GBA1 | IEA | ACCEPT | GO:0005765, GO:0043202 |
+| human/GFAP | ISS | KEEP_AS_NON_CORE | GO:0098574 |
+| human/GGH | IEA | ACCEPT | GO:0035578 |
 | human/GLA | IEA | ACCEPT | GO:0035578, GO:0043202 |
 | human/GLB1 | IBA | ACCEPT | GO:0035578, GO:0043202 |
 | human/GLB1 | IEA | ACCEPT | GO:0035578, GO:0043202 |
@@ -2573,17 +3390,20 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/HEXA | IEA | ACCEPT | GO:0036021, GO:0042582, GO:0043202 |
 | human/HEXB | IBA | ACCEPT | GO:0035578, GO:0042582, GO:0043202 |
 | human/HEXB | IEA | ACCEPT | GO:0035578, GO:0042582, GO:0043202 |
+| human/HYAL1 | IEA | ACCEPT | GO:0043202 |
 | human/IDS | IBA | ACCEPT | GO:0043202 |
 | human/IDS | IEA | ACCEPT | GO:0043202 |
 | human/IDUA | IEA | ACCEPT | GO:0043202 |
 | human/IFI30 | IBA | ACCEPT | GO:0043202 |
 | human/IFI30 | IEA | ACCEPT | GO:0043202 |
 | human/LAMP1 | IEA | MODIFY | GO:0005765, GO:0035577, GO:0044194, GO:0044754, GO:0061474, GO:0101004 |
+| human/LAMP2 | IEA | MODIFY | GO:0005765, GO:0035577, GO:0043202, GO:0044754, GO:0061742 |
 | human/LDLR | IEA | KEEP_AS_NON_CORE | GO:0036020 |
 | human/LIPA | IEA | ACCEPT | GO:0043202 |
 | human/LIPA | ISS | ACCEPT | GO:0043202 |
 | human/LRRK2 | IEA | ACCEPT | GO:0044754 |
 | human/LRRK2 | ISS | ACCEPT | GO:0044754 |
+| human/MANBA | IEA | ACCEPT | GO:0035577, GO:0043202 |
 | human/NAGA | IEA | ACCEPT | GO:0043202 |
 | human/NAGLU | IEA | ACCEPT | GO:0043202 |
 | human/NCSTN | IEA | ACCEPT | GO:0005765, GO:0035577 |
@@ -2592,8 +3412,17 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/PSAP | IBA | ACCEPT | GO:0005765, GO:0035577, GO:0043202 |
 | human/PSAP | IEA | ACCEPT | GO:0005765, GO:0035577, GO:0043202 |
 | human/RAB7A | IBA | ACCEPT | GO:0005765 |
+| human/RNF152 | IEA | ACCEPT | GO:0005765 |
+| human/RRAGA | IBA | ACCEPT | GO:0005765 |
+| human/RRAGB | IBA | ACCEPT | GO:0005765 |
+| human/RRAGC | IBA | ACCEPT | GO:0005765 |
+| human/RRAGD | IBA | ACCEPT | GO:0005765 |
+| human/SCARB2 | IEA | TOO_GENERAL | GO:0005765, GO:0043202 |
 | human/SGSH | IBA | ACCEPT | GO:0043202 |
 | human/SGSH | IEA | ACCEPT | GO:0043202 |
+| human/SLC11A1 | IEA | KEEP_AS_NON_CORE | GO:0005765 |
+| human/SLC11A1 | ISS | KEEP_AS_NON_CORE | GO:0005765 |
+| human/SLC36A1 | IEA | ACCEPT | GO:0005765 |
 | human/SLC48A1 | IEA | ACCEPT | GO:0005765, GO:0061474 |
 | human/SMPD1 | IBA | ACCEPT | GO:0036019, GO:0036021, GO:0043202 |
 | human/SMPD1 | IEA | ACCEPT | GO:0036019, GO:0036021, GO:0043202 |
@@ -2604,6 +3433,9 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | human/TLR9 | IEA | ACCEPT | GO:0036019, GO:0036020 |
 | human/TLR9 | ISS | ACCEPT | GO:0036019, GO:0036020 |
 | human/TMEM175 | IBA | ACCEPT | GO:0005765 |
+| mouse/Arsg | IEA | ACCEPT | GO:0043202 |
+| mouse/Arsg | ISO | ACCEPT | GO:0043202 |
+| mouse/Arsg | ISS | ACCEPT | GO:0043202 |
 | mouse/Lamp1 | IEA | ACCEPT | GO:0005765, GO:0044194, GO:0044754, GO:0061474, GO:0101004 |
 | mouse/Lamp1 | ISO | ACCEPT | GO:0005765, GO:0044194, GO:0044754, GO:0061474, GO:0101004 |
 | mouse/Lamp1 | ISO | ACCEPT | GO:0005765, GO:0044194, GO:0044754, GO:0061474, GO:0101004 |
@@ -2624,3 +3456,215 @@ candidates for a bold MODIFY to a membrane, lumen or matrix term.
 | mouse/Rab7 | ISO | ACCEPT | GO:0005765 |
 | worm/lmp-1 | IEA | ACCEPT | GO:0005765 |
 | worm/rab-7 | IBA | ACCEPT | GO:0005765 |
+
+## endosome (GO:0005768): root only
+
+| gene | evidence | action | sub-compartments in review |
+|---|---|---|---|
+| ARATH/CBL10 | IEA | KEEP_AS_NON_CORE |  |
+| ARATH/STM | IEA | KEEP_AS_NON_CORE |  |
+| CANGA/ATG21 | IEA | ACCEPT |  |
+| CANGA/HSV2 | IEA | ACCEPT |  |
+| DANRE/astn1 | IBA | MARK_AS_OVER_ANNOTATED |  |
+| DROME/Vps26 | IBA | ACCEPT |  |
+| DROME/Vps26 | ISS | ACCEPT |  |
+| SCHPO/lsb6 | IBA | KEEP_AS_NON_CORE |  |
+| SCHPO/pik3 | IBA | ACCEPT |  |
+| SCHPO/vas2 | IEA | ACCEPT |  |
+| XENTR/astn1 | IBA | MARK_AS_OVER_ANNOTATED |  |
+| XENTR/astn2 | IBA | ACCEPT |  |
+| human/ABCA1 | IEA | KEEP_AS_NON_CORE |  |
+| human/ANKRD50 | IEA | ACCEPT |  |
+| human/AP4E1 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/ARRDC5 | IBA | UNDECIDED |  |
+| human/ASTN1 | IBA | MARK_AS_OVER_ANNOTATED |  |
+| human/ASTN1 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/ATP1A2 | IEA | KEEP_AS_NON_CORE |  |
+| human/ATP6V1E1 | ISS | ACCEPT |  |
+| human/BACE2 | IBA | ACCEPT |  |
+| human/BACE2 | IEA | ACCEPT |  |
+| human/BIN1 | IEA | KEEP_AS_NON_CORE |  |
+| human/BIN1 | ISS | KEEP_AS_NON_CORE |  |
+| human/BIRC6 | IEA | KEEP_AS_NON_CORE |  |
+| human/C9orf72 | IBA | KEEP_AS_NON_CORE |  |
+| human/C9orf72 | IEA | KEEP_AS_NON_CORE |  |
+| human/CDK2 | IEA | KEEP_AS_NON_CORE |  |
+| human/CDKN1B | IEA | KEEP_AS_NON_CORE |  |
+| human/CUBN | IEA | ACCEPT |  |
+| human/FGFR4 | IEA | KEEP_AS_NON_CORE |  |
+| human/FLOT2 | IEA | ACCEPT |  |
+| human/FLT1 | IEA | KEEP_AS_NON_CORE |  |
+| human/FSHR | IEA | KEEP_AS_NON_CORE |  |
+| human/GIT1 | IEA | UNDECIDED |  |
+| human/GRAP2 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/GRB2 | IEA | KEEP_AS_NON_CORE |  |
+| human/JAK1 | IEA | KEEP_AS_NON_CORE |  |
+| human/JAK2 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| human/JAK3 | IEA | KEEP_AS_NON_CORE |  |
+| human/OPRM1 | IEA | KEEP_AS_NON_CORE |  |
+| human/OPRM1 | ISS | KEEP_AS_NON_CORE |  |
+| human/SLC34A1 | IEA | KEEP_AS_NON_CORE |  |
+| human/SLC6A5 | ISS | KEEP_AS_NON_CORE |  |
+| human/SLC6A9 | IEA | KEEP_AS_NON_CORE |  |
+| human/SLC6A9 | ISS | KEEP_AS_NON_CORE |  |
+| human/TGFBR1 | IEA | UNDECIDED |  |
+| human/UNC93B1 | IBA | ACCEPT |  |
+| human/UNC93B1 | IEA | ACCEPT |  |
+| human/UNC93B1 | ISS | ACCEPT |  |
+| mouse/Arpc5 | ISO | KEEP_AS_NON_CORE |  |
+| mouse/Astn1 | IBA | MARK_AS_OVER_ANNOTATED |  |
+| mouse/Astn1 | IEA | MARK_AS_OVER_ANNOTATED |  |
+| mouse/Fyn | IEA | KEEP_AS_NON_CORE |  |
+| mouse/Fyn | ISO | KEEP_AS_NON_CORE |  |
+| mouse/Grb2 | IEA | KEEP_AS_NON_CORE |  |
+| mouse/Grb2 | ISO | KEEP_AS_NON_CORE |  |
+| mouse/Grb2 | ISS | KEEP_AS_NON_CORE |  |
+| rat/Ace | ISO | KEEP_AS_NON_CORE |  |
+| rat/Cdkn1b | IEA | KEEP_AS_NON_CORE |  |
+| rat/Cdkn1b | ISO | KEEP_AS_NON_CORE |  |
+| rat/Prkcz | IEA | KEEP_AS_NON_CORE |  |
+| rat/Prkcz | ISO | KEEP_AS_NON_CORE |  |
+| rat/Rhoa | ISO | KEEP_AS_NON_CORE |  |
+| rat/Syt3 | ISO | KEEP_AS_NON_CORE |  |
+| worm/bec-1 | IEA | ACCEPT |  |
+| worm/rab-3 | IBA | MARK_AS_OVER_ANNOTATED |  |
+| worm/vps-34 | IBA | ACCEPT |  |
+| yeast/APS1 | IEA | ACCEPT |  |
+| yeast/APS1 | ISS | ACCEPT |  |
+| yeast/COS9 | ISS | KEEP_AS_NON_CORE |  |
+| yeast/LSB6 | IBA | KEEP_AS_NON_CORE |  |
+| yeast/RRT2 | IEA | KEEP_AS_NON_CORE |  |
+
+## endosome (GO:0005768): with sub-compartment
+
+| gene | evidence | action | sub-compartments in review |
+|---|---|---|---|
+| CANAL/ATG18 | IEA | MODIFY | GO:0010008 |
+| CANGA/ATG18 | IEA | MODIFY | GO:0010008 |
+| CANGA/MON1 | IEA | KEEP_AS_NON_CORE | GO:0032585, GO:0035658 |
+| DROME/N | IEA | KEEP_AS_NON_CORE | GO:0005769, GO:0005770, GO:0005771 |
+| DROME/SWIP | IBA | ACCEPT | GO:0005769, GO:0031901 |
+| DROME/Snx1 | ISS | MODIFY | GO:0010008, GO:0031901 |
+| DROME/Snx6 | ISS | MODIFY | GO:0005769 |
+| DROME/Strump | IBA | ACCEPT | GO:0005769, GO:0031901 |
+| DROME/Vps29 | IBA | ACCEPT | GO:0010008, GO:0031902 |
+| DROME/Vps29 | IEA | ACCEPT | GO:0010008, GO:0031902 |
+| DROME/Vps29 | ISS | ACCEPT | GO:0010008, GO:0031902 |
+| DROME/Vps35 | ISS | ACCEPT | GO:0005769, GO:0005770 |
+| EQUAS/APP | IEA | ACCEPT | GO:0005769, GO:0031901 |
+| HORSE/APP | IEA | ACCEPT | GO:0005769, GO:0031901 |
+| HORSE/ENTR1 | IEA | MODIFY | GO:0005769, GO:0055037 |
+| SCHPO/psd3 | IEA | ACCEPT | GO:0010008 |
+| SCHPO/psd3 | ISO | ACCEPT | GO:0010008 |
+| SCHPO/snx41 | ISO | ACCEPT | GO:0010008 |
+| human/ABCB6 | IEA | MODIFY | GO:0010008, GO:0031901, GO:0031902, GO:0032585, GO:0036020 |
+| human/ABCB6 | ISS | MODIFY | GO:0010008, GO:0031901, GO:0031902, GO:0032585, GO:0036020 |
+| human/ANKFY1 | IEA | ACCEPT | GO:0005769, GO:0010008, GO:0044354 |
+| human/AP1G1 | IEA | ACCEPT | GO:0005769, GO:0055037 |
+| human/APPL1 | IEA | MODIFY | GO:0005769, GO:0010008, GO:0031901, GO:0044354 |
+| human/APPL2 | IEA | ACCEPT | GO:0010008, GO:0031901, GO:0044354 |
+| human/ARFGEF2 | IEA | ACCEPT | GO:0055037 |
+| human/ARRDC3 | IBA | ACCEPT | GO:0005769 |
+| human/ARRDC3 | IEA | ACCEPT | GO:0005769 |
+| human/ASTN2 | IBA | ACCEPT | GO:0005769, GO:0005770, GO:0010008 |
+| human/ASTN2 | IEA | ACCEPT | GO:0005769, GO:0005770, GO:0010008 |
+| human/ATP6V0A4 | IEA | KEEP_AS_NON_CORE | GO:0010008 |
+| human/ATP6V0A4 | ISS | KEEP_AS_NON_CORE | GO:0010008 |
+| human/ATP6V0B | IEA | ACCEPT | GO:0010008 |
+| human/ATP6V0D2 | IEA | KEEP_AS_NON_CORE | GO:0005769, GO:0010008 |
+| human/ATP7A | IEA | KEEP_AS_NON_CORE | GO:0005770, GO:0031901 |
+| human/ATP8A2 | IEA | KEEP_AS_NON_CORE | GO:0010008 |
+| human/ATP9A | IBA | ACCEPT | GO:0005769, GO:0005770, GO:0031901, GO:0031902, GO:0055037, GO:0055038 |
+| human/BACE1 | IBA | ACCEPT | GO:0005769, GO:0005770, GO:0005771, GO:0010008, GO:0055037 |
+| human/BACE1 | IEA | ACCEPT | GO:0005769, GO:0005770, GO:0005771, GO:0010008, GO:0055037 |
+| human/BECN1 | IEA | ACCEPT | GO:0010008 |
+| human/BLOC1S6 | IEA | ACCEPT | GO:0097487 |
+| human/CD74 | IEA | ACCEPT | GO:0005770, GO:0005771 |
+| human/CDH1 | IEA | KEEP_AS_NON_CORE | GO:0031901 |
+| human/CHMP1B | IEA | MODIFY | GO:0000815, GO:0005771, GO:0010008, GO:0031902, GO:0032585 |
+| human/CHMP3 | IEA | ACCEPT | GO:0000815, GO:0005769, GO:0005770, GO:0005771, GO:0031902, GO:0032585 |
+| human/CLCN5 | IEA | MODIFY | GO:0010008 |
+| human/DNM2 | IEA | MODIFY | GO:0055037, GO:0055038 |
+| human/EGFR | IEA | MODIFY | GO:0010008, GO:0031901, GO:0097488, GO:0097489 |
+| human/EHD1 | IEA | ACCEPT | GO:0005769, GO:0010008, GO:0031901, GO:0055038 |
+| human/ENTR1 | IEA | ACCEPT | GO:0005769, GO:0055037 |
+| human/FLOT1 | IEA | ACCEPT | GO:0005769 |
+| human/FOLR1 | IEA | ACCEPT | GO:0010008 |
+| human/GFRA1 | IEA | KEEP_AS_NON_CORE | GO:0005771 |
+| human/GFRA1 | ISS | KEEP_AS_NON_CORE | GO:0005771 |
+| human/HMGB1 | IEA | ACCEPT | GO:0005769 |
+| human/INSR | IEA | KEEP_AS_NON_CORE | GO:0005770, GO:0010008 |
+| human/LAMP1 | IEA | MODIFY | GO:0005770, GO:0005771, GO:0010008, GO:0031902 |
+| human/LDLR | IEA | ACCEPT | GO:0005769, GO:0005770, GO:0010008, GO:0036020, GO:0097443 |
+| human/LPAR1 | IEA | KEEP_AS_NON_CORE | GO:0005769 |
+| human/LRP2 | IEA | ACCEPT | GO:0031904 |
+| human/LRRK2 | IEA | ACCEPT | GO:0097487 |
+| human/LRRK2 | ISS | ACCEPT | GO:0097487 |
+| human/MVB12A | IEA | ACCEPT | GO:0000813, GO:0010008, GO:0031902 |
+| human/MVB12B | IEA | ACCEPT | GO:0000813, GO:0005769, GO:0005770, GO:0010008, GO:0031902 |
+| human/NTRK2 | IEA | ACCEPT | GO:0005769, GO:0010008, GO:0031901 |
+| human/PCSK9 | IEA | ACCEPT | GO:0005769, GO:0005770, GO:0036020 |
+| human/PIK3C3 | IBA | ACCEPT | GO:0005770, GO:0098830, GO:0098845 |
+| human/PLD3 | IEA | ACCEPT | GO:0010008, GO:0031901, GO:0031902 |
+| human/PLD4 | IEA | ACCEPT | GO:0005769 |
+| human/RAB13 | IBA | TOO_GENERAL | GO:0055037, GO:0055038 |
+| human/RAB8A | IBA | ACCEPT | GO:0010008, GO:0055037, GO:0055038 |
+| human/RNF112 | IEA | ACCEPT | GO:0010008 |
+| human/RNF112 | ISS | ACCEPT | GO:0010008 |
+| human/SLC11A2 | IEA | TOO_GENERAL | GO:0005769, GO:0010008, GO:0031901, GO:0031902, GO:0055037, GO:0055038 |
+| human/SNX32 | IBA | ACCEPT | GO:0005769, GO:0005770, GO:0055037 |
+| human/SNX5 | IBA | ACCEPT | GO:0005769, GO:0010008, GO:0031901, GO:0097422, GO:0098559 |
+| human/SNX5 | IEA | ACCEPT | GO:0005769, GO:0010008, GO:0031901, GO:0097422, GO:0098559 |
+| human/SNX6 | IBA | ACCEPT | GO:0005769, GO:0031901, GO:0097422, GO:0098842 |
+| human/SNX6 | IEA | ACCEPT | GO:0005769, GO:0031901, GO:0097422, GO:0098842 |
+| human/STEAP1 | IBA | KEEP_AS_NON_CORE | GO:0010008 |
+| human/STEAP2 | IBA | MODIFY | GO:0005769, GO:0010008 |
+| human/STEAP2 | IEA | MODIFY | GO:0005769, GO:0010008 |
+| human/TBC1D14 | IEA | ACCEPT | GO:0055037 |
+| human/TF | IEA | MODIFY | GO:0005769, GO:0005770, GO:0010008, GO:0055037 |
+| human/TFRC | IEA | ACCEPT | GO:0005769, GO:0010008, GO:0055037, GO:0055038, GO:0098944 |
+| human/TICAM1 | IBA | ACCEPT | GO:0005769, GO:0010008 |
+| human/TLR7 | IEA | ACCEPT | GO:0010008, GO:0036020 |
+| human/TLR7 | ISS | ACCEPT | GO:0010008, GO:0036020 |
+| human/TLR9 | IEA | ACCEPT | GO:0010008, GO:0031901, GO:0036019, GO:0036020 |
+| human/TLR9 | ISS | ACCEPT | GO:0010008, GO:0031901, GO:0036019, GO:0036020 |
+| human/TMEM175 | IBA | ACCEPT | GO:0010008 |
+| human/TOLLIP | IEA | ACCEPT | GO:0005769 |
+| human/TOM1 | IBA | ACCEPT | GO:0005769, GO:0010008, GO:0031901 |
+| human/TOM1L1 | IBA | ACCEPT | GO:0010008 |
+| human/TOM1L2 | IBA | ACCEPT | GO:0010008 |
+| human/TRAF3 | IEA | ACCEPT | GO:0010008 |
+| human/TRAF3 | ISS | ACCEPT | GO:0010008 |
+| human/UBAP1 | IEA | ACCEPT | GO:0000813, GO:0010008 |
+| human/USP8 | IEA | ACCEPT | GO:0005769, GO:0010008 |
+| human/VAMP7 | IBA | TOO_GENERAL | GO:0031902 |
+| human/VPS26A | IBA | ACCEPT | GO:0005769, GO:0010008, GO:0097422 |
+| human/VPS26A | IEA | ACCEPT | GO:0005769, GO:0010008, GO:0097422 |
+| human/VPS29 | IBA | ACCEPT | GO:0005769, GO:0005770, GO:0010008, GO:0097422 |
+| human/VPS29 | IEA | ACCEPT | GO:0005769, GO:0005770, GO:0010008, GO:0097422 |
+| human/VPS35 | IEA | ACCEPT | GO:0005769, GO:0005770, GO:0010008, GO:0097422 |
+| human/VTI1A | ISS | ACCEPT | GO:0031902 |
+| human/WIPI1 | IEA | TOO_GENERAL | GO:0010008, GO:0031901, GO:0055038 |
+| mouse/App | ISO | ACCEPT | GO:0005769, GO:0031901, GO:0055037 |
+| mouse/Astn2 | IBA | ACCEPT | GO:0005769, GO:0005770, GO:0010008 |
+| mouse/Atg9a | IEA | KEEP_AS_NON_CORE | GO:0005770, GO:0031902, GO:0055037, GO:0055038 |
+| mouse/Atg9a | ISO | KEEP_AS_NON_CORE | GO:0005770, GO:0031902, GO:0055037, GO:0055038 |
+| mouse/Egfr | IEA | KEEP_AS_NON_CORE | GO:0010008, GO:0031901, GO:0097489 |
+| mouse/Egfr | ISO | KEEP_AS_NON_CORE | GO:0010008, GO:0031901, GO:0097489 |
+| mouse/Egfr | ISO | KEEP_AS_NON_CORE | GO:0010008, GO:0031901, GO:0097489 |
+| mouse/Egfr | ISS | KEEP_AS_NON_CORE | GO:0010008, GO:0031901, GO:0097489 |
+| mouse/Insr | IEA | KEEP_AS_NON_CORE | GO:0005770, GO:0055038 |
+| mouse/Insr | ISO | KEEP_AS_NON_CORE | GO:0005770, GO:0055038 |
+| mouse/Pld4 | IEA | ACCEPT | GO:0005769, GO:0036019 |
+| rat/Anxa2 | ISO | ACCEPT | GO:0005769, GO:0031902, GO:0044354, GO:0055037 |
+| rat/Kdr | ISO | KEEP_AS_NON_CORE | GO:0005769, GO:0097443 |
+| worm/alx-1 | IBA | ACCEPT | GO:0005771, GO:0055037 |
+| worm/rab-11.1 | IEA | MODIFY | GO:0055037, GO:0055038 |
+| worm/sdpn-1 | IBA | ACCEPT | GO:0005769, GO:0055037, GO:0055038 |
+| yeast/MVP1 | IBA | ACCEPT | GO:0010008 |
+| yeast/PEP8 | IBA | ACCEPT | GO:0010008 |
+| yeast/PSD2 | IEA | ACCEPT | GO:0010008 |
+| yeast/VPS17 | IBA | ACCEPT | GO:0010008 |
+| yeast/VPS29 | IBA | ACCEPT | GO:0010008 |
+| yeast/VPS34 | IBA | ACCEPT | GO:0010008 |
+| yeast/VPS5 | IEA | ACCEPT | GO:0010008 |

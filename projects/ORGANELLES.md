@@ -543,9 +543,9 @@ plastids come later.
     - **`core_functions` with no root row.** Naming `GO:0005768` in `core_functions` warns
       unless an accepted row, a `NEW` row or a `MODIFY` replacement carries it, and is an
       error if the core function also lacks `supported_by`; a non-core root row does not
-      silence it. A `NEW` root row would be an ancestor of kept stage rows,
-      so a gene whose stage rows are all non-core is left with no endosome location there
-      (RUBCN). Whether to name the root in that case, and how, is open.
+      silence it. A `NEW` root row would be an ancestor of kept stage rows, so a gene whose
+      stage rows are all non-core is left with no endosome location there (RUBCN). Whether
+      to name the root in that case, and how, is open.
 
 ## Survey under this policy
 
@@ -681,13 +681,17 @@ From the 2026-10-18 run, mitochondrion only, leaving out REMOVEd rows:
         genes have an endosome row, 74 already with a stage or sub-compartment); the
         maintainer extended CLAUDE.md's root-organelle exception to the endosome first
   - [x] Endosome rule written as rule 11 (2026-11-23)
-  - [ ] Propose CLAUDE.md wording that adds the endosome to the root-organelle
+  - [x] Propose CLAUDE.md wording that adds the endosome to the root-organelle
         exception (the maintainer decision is recorded in rule 11; CLAUDE.md still
         lists the endosome as not covered, so a reviewer reading CLAUDE.md alone would
         MODIFY an endosome root row). Endosome batch 2 went ahead on the brief, which
-        carried the decision; the wording is still owed
-  - [ ] Add GO:0005768 to FIRST_PASS in `ORGANELLES/scripts/root_organelle_usage.py` so
-        the red-flags page lists endosome rows, ahead of the 74-gene sweep
+        carried the decision. Done 2026-12-22: CLAUDE.md now lists `GO:0005768` with the
+        five roots and summarises rule 11 in one bullet
+  - [x] Add GO:0005768 to FIRST_PASS in `ORGANELLES/scripts/root_organelle_usage.py` so
+        the red-flags page lists endosome rows, ahead of the 74-gene sweep. Done
+        2026-12-22: the regenerated page lists 202 endosome rows from synthesis
+        evidence; 73 of those rows are on genes the review gives no stage, membrane or
+        lumen row
   - [x] Endosome batch 2 (2026-11-28, #7268; review follow-ups in #7306): the 5
         stage-row genes (BACE1, GRIN2B, RUBCN, RAB9A, UVRAG) and the 8 root-only
         direct-evidence genes (ACE, AVPR1A, CBLIF, EZR, GIGYF2, IL15, LRBA, RHOA); no NEW
