@@ -22,8 +22,8 @@ reactions and, failing those, compound-by-compound chemistry with ChEBI.
   disagreement, though not most of it. In iML1515, 100 of the 474 genes with an
   EC disagreement agree at the reaction level, including 74 of the 205 whose
   model reactions carry no EC number (74 of the 158 that can be compared).
-- Most genes EC comparison flags as class changes are translocases: transporters
-  and pumps that the models number EC 3.6.3.x and UniProt numbers in class 7,
+- About half of the genes EC comparison flags as class changes are translocases
+  (49 of 98; a majority only in iML1515): transporters and pumps that the models number EC 3.6.3.x and UniProt numbers in class 7,
   created in 2018. They are class changes by nomenclature, and their Rhea
   reactions cannot be compared (28 of 46 in iML1515, 4 of 14 in iMM904, 6 of 14
   in Recon3D, 11 of 24 in iRP911). Among class changes that can be compared,
@@ -156,8 +156,8 @@ UniProt); excluding them, agreement is 66%, 53%, 29% and 59%.
 NO_ANNOTATED_REACTION genes (the source names no Rhea reaction for the gene)
 are outside the denominators. AGREE_WHERE_COMPARABLE does not occur in these
 runs. UNMAPPED occurs only in iRP911, whose 25 `model_only` compounds have
-no formula: it affects 4 genes, making thiG (META1_0428), mgtA (META1_2497)
-and iscS (META1_4360) UNCOMPARABLE from the model side and leaving glgP
+no formula: it affects 4 genes, making `thiG` (META1_0428), `mgtA` (META1_2497)
+and `iscS` (META1_4360) UNCOMPARABLE from the model side and leaving `glgP`
 (META1_2008) EC_ONLY. The other 27 of iRP911's 30 UNCOMPARABLE genes are
 UNCOMPARABLE from the annotation side.
 
@@ -177,8 +177,8 @@ are outside the fraction.
 numbering of the models. Every named UNCOMPARABLE class change is a translocase
 (iML1515: ABC importer ATPases, P-type pumps, F1-ATPase subunits and the
 transhydrogenase; iMM904: VMA1, PMA1, PMA2, ATP2; Recon3D: NNT, ATP1A1-4,
-ATP4A; iRP911: coxA, coxB, kdpB, atpA, atpD, pntAA, pntAB, pntB, hppa and one
-unnamed locus).
+ATP4A; iRP911: `coxA` (META1_0115 and META1_3473), `coxB`, `kdpB`, `atpA`,
+`atpD`, `pntAA`, `pntAB`, `pntB`, `hppa` and one unnamed locus, META1_0114).
 
 **Reviewed genes, same gene set for each source:**
 

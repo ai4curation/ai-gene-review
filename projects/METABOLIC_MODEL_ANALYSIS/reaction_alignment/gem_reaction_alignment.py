@@ -1617,6 +1617,10 @@ def index_model_by_rhea(
                 hits += by_mnxr.get(m, [])
             sig = ref.rhea_signature(r)
             if sig is not None and sig.complete:
+                # own_keys() returns a set, so the candidate order below varies
+                # with PYTHONHASHSEED. That is harmless only because every
+                # candidate is tested, duplicates are dropped by id() and the
+                # caller tests truthiness; sort before any first-wins choice.
                 seen = {id(x) for x in hits}
                 own = own_keys(sig)
                 candidates = [x for k in own for x in by_compound.get(k, [])]
