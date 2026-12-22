@@ -103,11 +103,14 @@ Re-run `just fetch-gene mouse Slc24a2 --force` on a networked machine before mer
 
 ### Not done here
 
-- `just phylo mouse Slc24a2` and `just paint-losses` need data.pantherdb.org, which is
-  blocked. The three overruled IBA rows (GO:0005262, GO:0060291, GO:0060292) carry a "phylo
-  extract was not generated for this draft" note and give `missing_tree_evidence` warnings.
-  No tree fact is quoted from another gene's extract. Status stays DRAFT.
-  PAINT losses on the path were not checked.
+- Update 2026-12-22: `just phylo mouse Slc24a2` has since been run on a networked runner, and
+  the three overruled IBA rows (GO:0005262, GO:0060291, GO:0060292) now quote its summaries, so
+  their `missing_tree_evidence` warnings are gone. That extract was generated before
+  `interpro/panther/PTHR10846/PTHR10846-paint.tsv` existed, so it records `paint_slice: false`
+  and PAINT losses on the path are still unchecked. Re-running `just phylo mouse Slc24a2` with
+  the slice present fills them in; the slice's only two losses (plasma membrane at PTN002586309
+  and at PTN000851844) are off the Slc24a2 path, so no verdict is expected to move. Status stays
+  DRAFT.
 - `--terms` validation needs semanticsql, which is blocked. GO ids and labels were checked
   against the QuickGO ontology API instead.
 - Full text of PMID:16407245 could not be read, so the IDA-to-IMP call and the direction of
