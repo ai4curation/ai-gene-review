@@ -26,6 +26,12 @@ Two checks, deliberately separated by cost:
     its own numbering, so no alignment is needed; a control that states none is reported
     UNRESOLVED rather than silently accepted.
 
+The same run checks the family review's structural links to the PANTHER tree:
+``check_clade_nodes`` confirms that each subfamily's ``clade_node_id`` is the node at the
+root of that subfamily in the PANTHER release tree (``just fetch-panther-release``). Its
+failures are reported without failing the run (``NON_BLOCKING_KINDS``) until the
+reviews merged before the check are corrected.
+
 Known limitation
 ----------------
 Residue-identity checking cannot detect an off-by-one *inside a run of the same amino
@@ -38,6 +44,7 @@ tandem repeat needs alignment- or structure-level checking. See
 
 from __future__ import annotations
 
+import functools
 import http.client
 import json
 import ssl
@@ -60,6 +67,7 @@ from ai_gene_review.etl.panther_families import (
 
 if TYPE_CHECKING:
     from ai_gene_review.etl.panther_families import MemberIndexGaps
+    from ai_gene_review.etl.panther_release import FamilyTree, PantherRelease
 
 UNIPROT_JSON = "https://rest.uniprot.org/uniprotkb/{acc}.json"
 
@@ -1101,6 +1109,164 @@ def check_node_tree_evidence(review: dict) -> list[ResidueCheck]:
     return results
 
 
+#: Check kinds whose FAIL is reported but does not fail the run. ``CLADE_NODE`` joined
+#: with wrong clade nodes already merged in many reviews; listing them, rather than
+#: blocking every later family PR on content it did not touch, lets them be fixed in
+#: content PRs. Remove a kind from here once the corpus is clean of it.
+NON_BLOCKING_KINDS = frozenset({"CLADE_NODE"})
+
+
+def blocking_failures(results: Iterable[ResidueCheck]) -> list[ResidueCheck]:
+    """FAIL results whose kind blocks the run (every kind not in ``NON_BLOCKING_KINDS``).
+
+    >>> fail = ResidueCheck("F", "s", "-", 0, [], None, Outcome.FAIL, "m", kind="CLADE_NODE")
+    >>> blocking_failures([fail])
+    []
+    """
+    return [
+        r for r in results if r.outcome is Outcome.FAIL and r.kind not in NON_BLOCKING_KINDS
+    ]
+
+
+def _subfamily_roots(tree: "FamilyTree", subfamily: str) -> list[str]:
+    """Nodes PANTHER labels ``subfamily`` whose parent carries another label.
+
+    PAINT labels every node of the tree, internal ones included, with a subfamily, so a
+    subfamily's root is the topmost node carrying its label. A subfamily nested inside
+    another relabels its own clade, which is why leaves below a root can belong to other
+    subfamilies. Two or more roots mean PANTHER splits the subfamily across the tree.
+    """
+    labels = tree.subfamily_of
+    return [
+        an
+        for an, node in tree.nodes.items()
+        if labels.get(an) == subfamily
+        and (node.parent is None or labels.get(node.parent) != subfamily)
+    ]
+
+
+def check_clade_nodes(
+    review: dict,
+    tree: "FamilyTree | None",
+    locate: Callable[[str], tuple[str, str] | None] | None = None,
+) -> list[ResidueCheck]:
+    """Check that each subfamily's ``clade_node_id`` is that subfamily's clade root.
+
+    The root is read from the PANTHER release tree: the topmost node whose PAINT
+    subfamily label is the subfamily (see :func:`_subfamily_roots`). With ``S`` the leaves
+    labelled with the subfamily and ``R`` the root:
+
+    * FAIL when the node is not in the family's tree (``locate`` names the family that
+      does hold it), when no leaf of ``S`` sits below it, when it misses part of ``S``,
+      or when it is above ``R`` and takes in leaves of other subfamilies;
+    * PASS when it is ``R``, a node with the same leaves as ``R`` (a single-child chain),
+      or a node below ``R`` that still covers all of ``S`` (only nested subfamilies are
+      left out);
+    * UNRESOLVED when the tree is unavailable, when the tree labels no node with the
+      subfamily, or when PANTHER splits the subfamily across several roots, giving the
+      counts.
+
+    A subfamily entry without ``subfamily_id`` is only checked for the node being in the
+    tree; one without ``clade_node_id`` is skipped.
+
+    >>> check_clade_nodes({"subfamilies": [{"subfamily_id": "PANTHER:PTHR1:SF1"}]}, None)
+    []
+    >>> review = {"family_id": "PANTHER:PTHR1", "subfamilies": [
+    ...     {"subfamily_id": "PANTHER:PTHR1:SF1", "clade_node_id": "PANTHER:PTN1"}]}
+    >>> [r.outcome.value for r in check_clade_nodes(review, None)]
+    ['UNRESOLVED']
+    """
+    family = str(review.get("family_id", "?"))
+    results: list[ResidueCheck] = []
+
+    def result(entry: dict, outcome: Outcome, message: str) -> ResidueCheck:
+        return ResidueCheck(
+            family, str(entry.get("subfamily_id") or "-"), str(entry["clade_node_id"]),
+            0, [], None, outcome, message, kind="CLADE_NODE",
+        )
+
+    for entry in review.get("subfamilies") or []:
+        node_id = entry.get("clade_node_id")
+        if not node_id:
+            continue
+        if tree is None:
+            results.append(result(
+                entry, Outcome.UNRESOLVED,
+                f"the PANTHER release tree for {family} is unavailable (run `just "
+                "fetch-panther-release`), so the clade node was not checked",
+            ))
+            continue
+        ptn = str(node_id).removeprefix("PANTHER:")
+        an = tree.an_of.get(ptn)
+        if an is None:
+            where = locate(ptn) if locate else None
+            elsewhere = f"; it sits in {where[0]}" if where else ""
+            results.append(result(
+                entry, Outcome.FAIL, f"{node_id} is not a node of the {tree.family} tree{elsewhere}",
+            ))
+            continue
+        below = set(tree.leaves_below(an))
+        subfamily_id = entry.get("subfamily_id")
+        if not subfamily_id:
+            results.append(result(
+                entry, Outcome.PASS,
+                f"{node_id} is in the {tree.family} tree ({len(below)} leaves); no "
+                "subfamily_id, so which subfamily it roots was not checked",
+            ))
+            continue
+        subfamily = str(subfamily_id).removeprefix("PANTHER:")
+        roots = _subfamily_roots(tree, subfamily)
+        members = {
+            leaf for leaf in tree.leaves_below(tree.root) if tree.subfamily_of.get(leaf) == subfamily
+        }
+        covered = below & members
+        if not roots or not members:
+            results.append(result(
+                entry, Outcome.UNRESOLVED,
+                f"the release tree labels no node {subfamily}, so its root cannot be found",
+            ))
+            continue
+        coverage = f"{node_id} covers {len(covered)} of the subfamily's {len(members)} leaves"
+        if not covered:
+            results.append(result(
+                entry, Outcome.FAIL,
+                f"{node_id} has none of the {len(members)} leaves of {subfamily} below it",
+            ))
+            continue
+        if len(roots) > 1:
+            root_ids = ", ".join(sorted(f"PANTHER:{tree.ptn_of.get(r, r)}" for r in roots))
+            results.append(result(
+                entry, Outcome.UNRESOLVED,
+                f"PANTHER places {subfamily} at {len(roots)} separate roots ({root_ids}), so "
+                f"it has no single clade root; {coverage}, with {len(below - members)} "
+                "leaves of other subfamilies",
+            ))
+            continue
+        root = roots[0]
+        expected = f"PANTHER:{tree.ptn_of.get(root, root)}"
+        root_leaves = set(tree.leaves_below(root))
+        if below == root_leaves or (below < root_leaves and covered == members):
+            nested = len(below - members)
+            results.append(result(
+                entry, Outcome.PASS,
+                f"{node_id} is the root of {subfamily}: it covers all {len(members)} of its "
+                f"leaves" + (f" and {nested} leaves of nested subfamilies" if nested else ""),
+            ))
+        elif below < root_leaves:
+            results.append(result(
+                entry, Outcome.FAIL,
+                f"{coverage}; it sits below the subfamily's root {expected}",
+            ))
+        else:
+            results.append(result(
+                entry, Outcome.FAIL,
+                f"{node_id} sits above the subfamily's root {expected} and takes in "
+                f"{len(below - root_leaves)} leaves of other subfamilies beside the "
+                f"{len(members)} of {subfamily}",
+            ))
+    return results
+
+
 def check_controls(review: dict, cache: SequenceCache) -> list[ResidueCheck]:
     """Validate the declared positive and negative controls.
 
@@ -1270,8 +1436,13 @@ def validate_family_review(
     cache_dir: Path,
     panther_dir: Path = Path("interpro/panther"),
     tree_cache_dir: Path = Path(".cache/panther_trees"),
+    release_db: Path | None = None,
 ) -> list[ResidueCheck]:
     """Run all residue checks for one family review file.
+
+    ``release_db`` is the PANTHER release database the clade-node check reads (default
+    ``.cache/panther_release/PANTHER<release>.sqlite``); without it that check is
+    UNRESOLVED.
 
     >>> from pathlib import Path
     >>> results = validate_family_review(
@@ -1289,6 +1460,9 @@ def validate_family_review(
     paint_index = load_paint_index(panther_dir)
     labels, members, gaps, alternates = panther_artifacts(panther_dir)
     previous = previous_release(panther_dir)
+    release = open_release(release_db)
+    family = str(review.get("family_id", "")).removeprefix("PANTHER:")
+    clade_tree = release.tree(family) if release is not None else None
     return (
         check_anchor_residues(review, cache)
         + check_controls(review, cache)
@@ -1297,7 +1471,23 @@ def validate_family_review(
         + check_proposed_actions(review, lambda fam: load_family(fam, tree_cache_dir))
         + check_term_assessment_site_refs(review)
         + check_panther_ids(review, labels, members, gaps, alternates, previous)
+        + check_clade_nodes(
+            review, clade_tree, release.locate_node if release is not None else None
+        )
     )
+
+
+@functools.cache
+def open_release(db_path: Path | None = None) -> "PantherRelease | None":
+    """The PANTHER release database, opened once per path, or None when not fetched.
+
+    >>> open_release(Path("/nonexistent/release.sqlite")) is None
+    True
+    """
+    from ai_gene_review.etl.panther_release import DEFAULT_DB, PantherRelease
+
+    path = db_path or DEFAULT_DB
+    return PantherRelease(path) if path.exists() else None
 
 
 def summarize(results: Iterable[ResidueCheck]) -> dict[str, int]:
@@ -1330,6 +1520,11 @@ def main(argv: list[str] | None = None) -> int:
         "--tree-cache-dir", type=Path, default=Path(".cache/panther_trees"),
         help="Where PANTHER family trees (for proposed_action checks) are cached.",
     )
+    parser.add_argument(
+        "--release-db", type=Path, default=None,
+        help="PANTHER release database for the clade-node check "
+        "(default .cache/panther_release/PANTHER<release>.sqlite).",
+    )
     args = parser.parse_args(argv)
 
     paths = args.paths or sorted(Path("interpro/panther").glob("PTHR*/PTHR*-review.yaml"))
@@ -1340,7 +1535,8 @@ def main(argv: list[str] | None = None) -> int:
     all_results: list[ResidueCheck] = []
     for path in paths:
         results = validate_family_review(
-            path, args.cache_dir, tree_cache_dir=args.tree_cache_dir
+            path, args.cache_dir, tree_cache_dir=args.tree_cache_dir,
+            release_db=args.release_db,
         )
         all_results.extend(results)
         for r in results:
@@ -1362,7 +1558,27 @@ def main(argv: list[str] | None = None) -> int:
             "the PANTHER tree (tree unavailable or single-child chain); see UNRESOLVED "
             "NODE_PROPOSED_ACTION lines above."
         )
-    return 1 if counts["FAIL"] else 0
+    advisory = [
+        r for r in all_results
+        if r.outcome is Outcome.FAIL and r.kind in NON_BLOCKING_KINDS
+    ]
+    if advisory:
+        print(
+            f"WARNING: {len(advisory)} non-blocking failure(s) "
+            f"({', '.join(sorted({r.kind for r in advisory}))}); see FAIL lines above. "
+            "They do not fail this run."
+        )
+    unchecked_clades = [
+        r for r in all_results
+        if r.kind == "CLADE_NODE" and r.outcome is Outcome.UNRESOLVED
+    ]
+    if unchecked_clades:
+        print(
+            f"WARNING: {len(unchecked_clades)} subfamily clade node(s) could not be "
+            "checked (release tree unavailable, subfamily absent or split); see "
+            "UNRESOLVED CLADE_NODE lines above."
+        )
+    return 1 if blocking_failures(all_results) else 0
 
 
 if __name__ == "__main__":
