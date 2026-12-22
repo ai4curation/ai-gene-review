@@ -194,8 +194,11 @@ def main() -> None:
 
     out.append("")
     out.append("All internal nodes (depth; node; event and taxon; leaves; species; subfamily label):")
-    for an in sorted(internal, key=lambda a: [nodes[x].parent and nodes[nodes[x].parent].children.index(x) or 0
-                                              for x in tree.lineage(a)]):
+    def child_index(x: str) -> int:
+        parent = nodes[x].parent
+        return 0 if parent is None else nodes[parent].children.index(x)
+
+    for an in sorted(internal, key=lambda a: [child_index(x) for x in tree.lineage(a)]):
         out.append(f"  {tree.depth(an):2d} {describe(an)} {subfamily(an)}")
 
     # ---- 2. alignment ----
