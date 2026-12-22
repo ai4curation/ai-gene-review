@@ -1,3 +1,7 @@
+# /// script
+# requires-python = ">=3.10"
+# dependencies = ["biopython==1.85"]
+# ///
 """Compare the KT2440 proteins with the biochemically studied E. coli system.
 
 Run with Biopython. The optional directory contains UniProt text records named
