@@ -18,11 +18,14 @@ from ai_gene_review.etl.panther_release import (
     parse_tree,
 )
 from ai_gene_review.validation.family_residue_validator import (
-    NON_BLOCKING_KINDS,
     Outcome,
     ResidueCheck,
+    baseline_key,
     blocking_failures,
     check_clade_nodes,
+    load_clade_node_baseline,
+    main,
+    write_clade_node_baseline,
 )
 
 # AN0 (unassigned root)
@@ -118,13 +121,47 @@ def test_missing_tree_is_unresolved_and_absent_node_is_skipped() -> None:
     assert check_clade_nodes(_review("SF1", None), _tree()) == []
 
 
-def test_clade_node_failures_do_not_block() -> None:
-    """Existing reviews carry wrong clade nodes, so these failures warn without blocking."""
-    assert "CLADE_NODE" in NON_BLOCKING_KINDS
+def test_only_baselined_clade_node_failures_do_not_block() -> None:
+    """A CLADE_NODE failure blocks unless that exact entry is in the baseline."""
     [fail] = check_clade_nodes(_review("SF1", "PTN2"), _tree())
     other = ResidueCheck("F", "s", "P1", 1, [], None, Outcome.FAIL, "m")
-    assert blocking_failures([fail]) == []
-    assert blocking_failures([fail, other]) == [other]
+    assert blocking_failures([fail]) == [fail]
+    baseline = frozenset({baseline_key(fail)})
+    assert blocking_failures([fail, other], baseline) == [other]
+    # The same family and subfamily with a different wrong node is a new failure.
+    [moved] = check_clade_nodes(_review("SF1", "PTN0"), _tree())
+    assert moved.outcome is Outcome.FAIL
+    assert blocking_failures([moved], baseline) == [moved]
+
+
+def test_baseline_round_trip(tmp_path: Path) -> None:
+    path = tmp_path / "baseline.yaml"
+    keys = {("PANTHER:PTHR1", "PANTHER:PTHR1:SF1", "PANTHER:PTN2")}
+    write_clade_node_baseline(keys, path)
+    assert load_clade_node_baseline(path) == frozenset(keys)
+    assert path.read_text().startswith("# ")
+
+
+def test_main_without_release_is_quiet_and_passes(tmp_path: Path, capsys) -> None:
+    """With no release tree, clade nodes are UNRESOLVED: one summary line, exit 0."""
+    review = tmp_path / "PTHR11309-review.yaml"
+    review.write_text(
+        "family_id: PANTHER:PTHR11309\nsubfamilies:\n"
+        "- subfamily_id: PANTHER:PTHR11309:SF23\n  clade_node_id: PANTHER:PTN1\n"
+    )
+    code = main(
+        [
+            str(review),
+            "--release-db",
+            str(tmp_path / "missing.sqlite"),
+            "--baseline",
+            str(tmp_path / "none.yaml"),
+        ]
+    )
+    out = capsys.readouterr()
+    assert code == 0
+    assert "CLADE_NODE" not in out.err
+    assert "1 subfamily clade node(s) were not checked" in out.out
 
 
 RELEASE_DB = Path(__file__).resolve().parents[1] / DEFAULT_DB
