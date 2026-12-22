@@ -1,0 +1,74 @@
+history_version: 1
+target:
+  kind: module
+  slug: bacterial_shikimate_chorismate_biosynthesis
+  path: modules/bacterial_shikimate_chorismate_biosynthesis.yaml
+session:
+  id: 2026-12-18T225852Z-claude-code-f0afc6
+  timestamp: '2026-12-18T22:58:52Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5
+    agent_tool: claude-code
+    reasoning_effort: xhigh
+links:
+  issues: []
+  prs:
+  - https://github.com/ai4curation/ai-gene-review/pull/8826
+  urls: []
+events:
+- type: AUDIT
+  outcome: needs_followup
+  sections:
+  - notes
+  summary: Audit the status of all 31 grounded accessions and correct the note's counts
+  details: |
+    Follow-up to the grounding commit, which reported that the module's 31
+    grounded accessions carry 12 COMPLETE and 19 DRAFT gene reviews. Those were
+    the stored status fields. Recomputing the status of all 31 with
+    status_manager.compute_status_from_file gives 7 COMPLETE and 24 DRAFT, and
+    shows the stored field disagrees on 7 of them, in both directions: E. coli
+    aroB (P07639), aroD (P05194) and aroE (P15770), M. tuberculosis aroQ
+    (P9WPX7), P. putida aroA (Q88M05) and the Arabidopsis DHQ-SDH (Q9SQT8) all
+    say COMPLETE and compute DRAFT, while S. pombe aro2 (O74413) says DRAFT and
+    computes COMPLETE. The field drifts because nothing recomputes it:
+    `ai-gene-review update-status` writes only when it is absent, and on a
+    mismatch reports and exits 1 for a curator to settle. The note now gives both
+    figures and says which is which.
+
+    The 31 reviews carry 38 validation warnings between them, in six kinds, and
+    none is a wrong biological claim:
+
+    - 13 cytoplasm-policy warnings over 5 reviews, all eukaryotic (yeast ARO1,
+      ARO2, ARO4; S. pombe aro1, aro4): GO:0005737 ACCEPTed as core.
+      projects/CYTOPLASM.md states that existing rows change only when a review
+      is revisited, that there is no bulk migration, and that reviews merged
+      before the policy are not retroactively defective. Expected, not a defect.
+    - 11 'no annotations reference available deep research files' over 11
+      P. putida reviews, naming -deep-research-asta.md and -falcon.md files that
+      exist but that no annotation cites. A curation-completeness nudge.
+    - 7 uniprot_quote_dr_family_only over 6 reviews. CLAUDE.md keeps these as
+      fair support for family membership; they warn and do not block.
+    - 4 quotes already listed in the shrink-only quote baselines, i.e. known and
+      tracked (P. putida aroA, aroC, aroH).
+    - 1 process-term warning: P. putida aroH claims GO:0009423 without a matching
+      existing_annotations entry.
+    - 2 missing_tree_evidence, the only genuinely actionable findings. E. coli
+      aroD overrules an IBA on GO:0046279 (MARK_AS_OVER_ANNOTATED) and
+      M. tuberculosis aroQ overrules one on GO:0019631 (REMOVE), neither citing
+      the gene's PANTHER tree placement as the IBA rule requires. Both verdicts
+      are argued in full - aroD on E. coli K-12 encoding no 3-dehydroshikimate
+      dehydratase, aroQ on the PTHR21272 review's TOO_DEEP assessment scoping
+      quinate catabolism to SF5 while AroQ is in SF3 - and both genes already
+      have a GENE-phylo.yaml to quote, so the fix is to add the citation, not to
+      revisit the call.
+
+    Outcome is needs_followup rather than changed because the two tree-evidence
+    citations and the seven stale status fields are in other genes' reviews,
+    outside this PR's slice, and belong in a separate PR. Nothing in those files
+    was touched here; the only change is to this module's note.
+
+    Checks: the module validator passes the file with its five pre-existing
+    FAMILY_FUNCTION_UNREVIEWED warnings, and quote_check reports 13 verified,
+    0 blocking.
