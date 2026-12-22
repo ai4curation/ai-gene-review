@@ -4,10 +4,10 @@ Mio et al. measured phosphoacetylglucosamine mutase activity in the recombinant 
 
 The species-level structural record Q9P4V2 and the SC5314 record Q5AKW4 both encode 544 amino acids. Comparing their canonical UniProt sequences in order gives 543 identities. The species-level structures provide evidence for the reaction, while their sequence differs from the exact SC5314 product. [Q9P4V2](https://www.uniprot.org/uniprotkb/Q9P4V2/entry) · [Q5AKW4](https://www.uniprot.org/uniprotkb/Q5AKW4/entry)
 
-A Europe PMC search for Candida albicans with AGM1, phosphoacetylglucosamine mutase, orf19.12480 or CAL0000181233 and localization, cytosol or proteome led to a species-specific localization observation. Gil-Bona et al., Table 3, identify Agm1 in the cell-shaving proteome of strain SC5314. The published table gives the following identifying excerpt.
+A Europe PMC search combined Candida albicans with AGM1, phosphoacetylglucosamine mutase, orf19.12480 or CAL0000181233 and localization, cytosol or proteome. The localization search identified the SC5314 survey but no independent assignment of a native Agm1 compartment.
 
-| Table 3 column | Excerpt from the protein list |
-| --- | --- |
-| Common in Yeast and Hypha | Act1, Agm1, Bgl2 |
+| Table 3 category | Morphology column | Excerpt from the protein list |
+| --- | --- | --- |
+| Cell wall organization or biogenesis | Common in Yeast and Hypha | Act1, Agm1, Bgl2 |
 
-The authors detected surface-accessible peptides. This measurement leaves the intracellular site of nucleotide-sugar synthesis unresolved. The available local publication text omits the Table 3 protein list. [Gil-Bona et al., Table 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC4721921/#T3)
+Gil-Bona et al. classified the detected proteins by function as well as location. The Agm1 entry belongs to the cell-wall functional category. The separate cell-surface group starts with Adh1. Detection in the SC5314 survey leaves the native compartment and the site of catalysis open. The local text extraction omits the table body. [Gil-Bona et al., Table 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC4721921/#T3)
