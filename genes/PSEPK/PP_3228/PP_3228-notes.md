@@ -10,4 +10,4 @@ PP_3228 is absent from the differential protein lists in Tables S4 and S6. Table
 
 The [bacterial alkanesulfonate uptake module](../../../modules/bacterial_alkanesulfonate_uptake_desulfonation.yaml) models the KT2440 receptor PP_0237 (Q88R96). The model provides a comparison for PP_3228, whose partner remains unassigned.
 
-The IPR010067 mappings ascribe membrane localization and ATPase-coupled transporter activity to a substrate-binding signature. The exported mature protein binds solute in the periplasm. ATP hydrolysis and membrane translocation require other components of an assembled importer. [InterPro2GO](https://current.geneontology.org/ontology/external2go/interpro2go)
+The IPR010067 mappings ascribe membrane localization and ATPase-coupled transporter activity to a substrate-binding signature. The SF48 placement supports a periplasmic ABC substrate receptor with an unresolved ligand. The SF42 SsuA cargo assignment does not transfer to this branch. ATP hydrolysis and membrane translocation require other components of an assembled importer. [InterPro2GO](https://current.geneontology.org/ontology/external2go/interpro2go)
