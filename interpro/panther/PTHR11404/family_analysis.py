@@ -71,6 +71,39 @@ FE_TYPE_GLN_OFFSET = -4
 EXPERIMENTAL = ("EXP", "IDA", "IPI", "IMP", "IGI", "IEP", "HTP", "HDA", "HMP", "HGI", "HEP")
 # Terms of the family's PAINT rows and their relatives, flagged in the annotation listing.
 POSITIVE_CONTROL = ("P04179", "GO:0004784")
+# Fe/Mn-SOD-fold proteins a reader might expect in this tree; the script reports which
+# family of the pinned release each is a leaf of (inputs, not results).
+RELATED: dict[str, str] = {
+    "P00448": "E. coli SodA (Mn-SOD)",
+    "P0AGD3": "E. coli SodB (Fe-SOD)",
+    "P21276": "Arabidopsis FSD1 (chloroplast Fe-SOD)",
+    "Q9LU64": "Arabidopsis FSD2 (chloroplast Fe-SOD)",
+    "Q9FMX0": "Arabidopsis FSD3 (chloroplast Fe-SOD)",
+    "P10662": "S. cerevisiae MRP1 (mitoribosomal mS43)",
+    "P47141": "S. cerevisiae RSM26 (mitoribosomal mS42)",
+}
+OBO = Path("interpro/panther/panther.obo")
+
+
+def family_names() -> dict[str, str]:
+    """PANTHER family names from the committed panther.obo."""
+    names: dict[str, str] = {}
+    current = ""
+    for line in OBO.read_text().splitlines():
+        if line.startswith("id: PANTHER:"):
+            current = line.removeprefix("id: PANTHER:")
+        elif line.startswith("name: ") and current:
+            names[current] = line.removeprefix("name: ")
+            current = ""
+    return names
+
+
+def sgd_accession(sgd_id: str) -> tuple[str, str]:
+    """UniProt accession and gene name carrying an SGD cross-reference."""
+    data = cached_json(f"uniprot-sgd-{sgd_id}.json", f"{UNIPROT}/search",
+                       {"query": f"xref:sgd-{sgd_id}", "fields": "accession,gene_names"})
+    hit = data["results"][0]
+    return hit["primaryAccession"], hit["genes"][0]["geneName"]["value"]
 
 
 def cached_json(name: str, url: str, params: dict | None = None) -> dict:
@@ -234,6 +267,13 @@ def main() -> None:
               + " | ".join(label(tree, k) for k in node.children))
     w("")
 
+    fam_names = family_names()
+    w("related Fe/Mn-SOD-fold proteins and the pinned-release family each is a leaf of:")
+    for acc, what in RELATED.items():
+        hits = sorted({fam for fam, _ in release.locate_accession(acc)})
+        w(f"  UniProtKB:{acc} {what}: " + (", ".join(f"{f} ({fam_names.get(f, '?')})" for f in hits) or "no family"))
+    w("")
+
     # ---- 2. PAINT rows -------------------------------------------------------------------
     w("## 2. PAINT rows mapped onto the pinned tree")
     with (HERE / f"{FAMILY}-paint.tsv").open() as fh:
@@ -248,8 +288,12 @@ def main() -> None:
               f"{' as that family root' if where and release.tree(where[0]).root == where[1] else ''}; "
               f"present in the live release-{live_version} {FAMILY} tree: {node in live_ptns}")
             for seed in filter(None, seeds.split("|")):
-                hits = release.locate_accession(seed.split(":")[-1]) if seed.startswith("UniProtKB:") else []
-                w(f"    seed {seed}: " + (f"pinned-release leaf of {hits[0][0]}" if hits else
+                acc, gene = (seed.split(":")[-1], "") if seed.startswith("UniProtKB:") else ("", "")
+                if seed.startswith("SGD:"):
+                    acc, gene = sgd_accession(seed.split(":")[-1])
+                hits = release.locate_accession(acc) if acc else []
+                who = f" = UniProtKB:{acc} {gene}".rstrip() if gene else ""
+                w(f"    seed {seed}{who}: " + (f"pinned-release leaf of {hits[0][0]} ({fam_names.get(hits[0][0], '?')})" if hits else
                                           f"{'not a leaf' if tree.find_leaf(seed) is None else 'a leaf'} of the pinned {FAMILY} tree"))
             continue
         sf = Counter(tree.subfamily_of.get(x, "-") for x in tree.leaves_below(an))
@@ -480,6 +524,21 @@ def main() -> None:
             sfc = Counter(tree.subfamily_of.get(x, "-") for x in lv)
             w(f"{why}: {label(tree, an)}; subfamilies " + ", ".join(f"{k}={v}" for k, v in sorted(sfc.items()))
               + "; leaves: " + " ".join(f"{tree.leaf(x).organism}:{acc_of[x]}" for x in lv))
+        w("")
+        w("N-terminal 60 residues (full-length PANTHER sequence) of every leaf under the parent of each "
+          "proposed-action target; * marks leaves inside the target")
+        for why, curie in named:
+            if not why.startswith("proposed_action"):
+                continue
+            an = tree.an_of.get(curie.removeprefix("PANTHER:"))
+            if an is None or tree.nodes[an].parent is None:
+                continue
+            parent = tree.nodes[an].parent
+            w(f"{why}; parent {label(tree, parent)}")
+            inside = set(tree.leaves_below(an))
+            for x in tree.leaves_below(parent):
+                w(f"  {'*' if x in inside else ' '} {tree.leaf(x).organism:6s} {acc_of[x]:11s} "
+                  f"{tree.subfamily_of.get(x, '-'):15s} {full[x][:60]}")
     else:
         w("no review file")
 
