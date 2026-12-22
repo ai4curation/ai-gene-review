@@ -10,6 +10,7 @@ from __future__ import annotations
 from pathlib import Path
 
 import pytest
+import yaml
 
 from ai_gene_review.etl.panther_release import (
     DEFAULT_DB,
@@ -18,6 +19,7 @@ from ai_gene_review.etl.panther_release import (
     parse_tree,
 )
 from ai_gene_review.validation.family_residue_validator import (
+    CLADE_NODE_BASELINE,
     Outcome,
     ResidueCheck,
     baseline_key,
@@ -124,7 +126,10 @@ def test_missing_tree_is_unresolved_and_absent_node_is_skipped() -> None:
 def test_only_baselined_clade_node_failures_do_not_block() -> None:
     """A CLADE_NODE failure blocks unless that exact entry is in the baseline."""
     [fail] = check_clade_nodes(_review("SF1", "PTN2"), _tree())
-    other = ResidueCheck("F", "s", "P1", 1, [], None, Outcome.FAIL, "m")
+    # A kind no real check emits, so this hand-made FAIL is not booked as coverage.
+    other = ResidueCheck(
+        "F", "s", "P1", 1, [], None, Outcome.FAIL, "m", kind="TEST_ONLY"
+    )
     assert blocking_failures([fail]) == [fail]
     baseline = frozenset({baseline_key(fail)})
     assert blocking_failures([fail, other], baseline) == [other]
@@ -132,6 +137,14 @@ def test_only_baselined_clade_node_failures_do_not_block() -> None:
     [moved] = check_clade_nodes(_review("SF1", "PTN0"), _tree())
     assert moved.outcome is Outcome.FAIL
     assert blocking_failures([moved], baseline) == [moved]
+
+
+def test_committed_baseline_is_well_formed() -> None:
+    """The committed baseline parses, and every entry has the three keys exactly once."""
+    path = CLADE_NODE_BASELINE
+    entries = yaml.safe_load(path.read_text())["entries"]
+    assert all(set(e) == {"family", "subfamily", "clade_node_id"} for e in entries)
+    assert len(load_clade_node_baseline(path)) == len(entries)
 
 
 def test_baseline_round_trip(tmp_path: Path) -> None:

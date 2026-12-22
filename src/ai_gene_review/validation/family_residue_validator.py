@@ -60,6 +60,7 @@ from typing import Iterable, Mapping
 
 import yaml
 
+from ai_gene_review.validation.local_source_text import PROJECT_ROOT
 from ai_gene_review.etl.panther_families import (
     PreviousRelease,
     panther_artifacts,
@@ -1115,7 +1116,9 @@ def check_node_tree_evidence(review: dict) -> list[ResidueCheck]:
 #: failure is reported but does not fail the run, so the corpus can be fixed in content
 #: PRs; any other CLADE_NODE failure, including a new review's, blocks. The file only
 #: shrinks: fix an entry, then run with ``--prune-baseline``. Never add to it by hand.
-CLADE_NODE_BASELINE = Path("conf/clade_node_baseline.yaml")
+# Anchored to the project root, like the other conf/*_baseline.yaml files, so the
+# baseline is found (and pruned in place) from any working directory.
+CLADE_NODE_BASELINE = PROJECT_ROOT / "conf" / "clade_node_baseline.yaml"
 
 BaselineKey = tuple[str, str, str]
 
@@ -1631,7 +1634,7 @@ def main(argv: list[str] | None = None) -> int:
     blocking = blocking_failures(all_results, baseline)
     baselined = [
         r for r in all_results
-        if r.outcome is Outcome.FAIL and r not in blocking
+        if r.outcome is Outcome.FAIL and r.kind == "CLADE_NODE" and baseline_key(r) in baseline
     ]
     if baselined:
         print(
@@ -1657,14 +1660,17 @@ def main(argv: list[str] | None = None) -> int:
             "(subfamily absent from the release or split); see UNRESOLVED CLADE_NODE lines "
             "above."
         )
-    # A baseline entry is stale when its family was checked against the tree and the
-    # entry no longer fails.
+    # A baseline entry is stale only when its subfamily was actually checked against the
+    # tree (PASS or FAIL, never UNRESOLVED) and that exact entry no longer fails.
     checked = {
-        r.family for r in all_results
-        if r.kind == "CLADE_NODE" and not r.message.startswith(RELEASE_UNAVAILABLE)
+        (r.family, r.site_id) for r in all_results
+        if r.kind == "CLADE_NODE" and r.outcome is not Outcome.UNRESOLVED
     }
-    failing = {baseline_key(r) for r in all_results if r.kind == "CLADE_NODE" and r.outcome is Outcome.FAIL}
-    stale = {k for k in baseline if k[0] in checked and k not in failing}
+    failing = {
+        baseline_key(r) for r in all_results
+        if r.kind == "CLADE_NODE" and r.outcome is Outcome.FAIL
+    }
+    stale = {k for k in baseline if (k[0], k[1]) in checked and k not in failing}
     if stale and args.prune_baseline:
         write_clade_node_baseline(baseline - stale, args.baseline)
         print(f"Pruned {len(stale)} entr(y/ies) from {args.baseline}.")
