@@ -9,3 +9,9 @@ The HFF1 focal-adhesion workbook names LMO7 in Supplemental Table 1, row 355, an
 MitoCoP Table S1 includes Q8WWI1, protein group 8706, in row 477 of its high-confidence list. This is protein-specific evidence for the mitochondrial annotation. It does not resolve a mitochondrial subcompartment or establish where the known functions occur. Two separate human interaction records pair LMO7 with 14-3-3 zeta (YWHAZ), one from a pull-down and one from OpenCell affinity capture. [MitoCoP workbook](https://pmc-oa-opendata.s3.amazonaws.com/PMC8664129.1/mmc2.xlsx), [14-3-3 proteomics](https://pubmed.ncbi.nlm.nih.gov/15161933/), [OpenCell](https://pubmed.ncbi.nlm.nih.gov/35271311/).
 
 Each of the ten Reactome cytosol records has an input or product whose expanded participants include Q8WWI1. For R-HSA-8956200 the model moves a cytosolic CRL1-containing input to a plasma-membrane-associated product. The starting complex supports the cytosol row even though the reaction itself is assigned to the plasma membrane. The excerpts record the stable entity identifiers and compartments for each event. [Reactome recruitment event](https://reactome.org/content/detail/R-HSA-8956200).
+
+## Nuclear-envelope imaging and junction integrity
+
+Figure 3E of Holaska et al. shows nuclear-envelope staining of endogenous Lmo7 with anti-Lmo7 NO2 in HeLa cells. CO5 preferentially detects a more diffuse intranuclear pool. The authors conclude, “We therefore concluded that the nuclear envelope and cell-surface localization results for Lmo7 are both valid.” [Holaska et al., Results and Figure 3E](https://doi.org/10.1093/hmg/ddl423).
+
+In rat NRK-52E epithelial sheets, junctions lost integrity after LMO7 depletion during alternating osmotic stress. This provides perturbation evidence for junction maintenance in this setting. [Zhen et al., Figure 3 and Supplementary Figure S6](https://pubmed.ncbi.nlm.nih.gov/36497072/).
