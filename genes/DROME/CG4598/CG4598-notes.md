@@ -7,4 +7,4 @@
 
 ### Literature search
 
-Europe PMC full-text query for "CG4598" on 2026-12-22 found only screens, expression and proteomics papers; none reports an assay, localization or mutant of CG4598 on its own. FlyBase has no hand-written description for it. The Drosophila muscle matrix proteome (PMID:26362788) could show matrix location directly, but its supplementary tables could not be downloaded, so it is not used.
+Europe PMC full-text query for "CG4598" on 2026-12-22 found only what look like screens, expression and proteomics papers from their titles. Three were read in full text (PMID:38968125, PMID:31794428, PMID:42904177); none of those assays, localizes or mutates CG4598 itself. FlyBase has no hand-written description for it. The Drosophila muscle matrix proteome (PMID:26362788) could show matrix location directly, but its supplementary tables could not be downloaded, so it is not used.
