@@ -81,6 +81,8 @@ an unversioned cache. Once PAINT moved to 20, a family review could have combine
 First run (2026-11-15): "PANTHER 20.0 family classifications are published; PAINT
 and the tree API may not serve it yet". No stale pins.
 
+After PANTHER 20.0 (2026-12-15) the live API serves 20, and `archive.pantherdb.org` serves 19. `PANTHER_API_ROOT` (in `etl/panther_families.py`) points the tree API and the version probe at the archive host until the bump; point it back at `LIVE_API_ROOT` in item 2.1. PAINT's `20.0/2026-12-15/` folder is interim (a TreeGrafter file forwarded from 19.0, no `IBD.gaf`), and `check-panther-release` says so. The PAINT-19 state of the gene reviews' IBA rows is tagged `panther19-baseline` (#9360).
+
 ## Phase 1: prefer PTNs for new claims
 
 Modules can cite PTNs today only through `FamilyDescriptor.ancestral_nodes`. That

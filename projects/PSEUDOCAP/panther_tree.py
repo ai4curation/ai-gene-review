@@ -35,7 +35,8 @@ ROOT = Path(__file__).resolve().parents[2]
 CACHE = ROOT / ".cache" / "paint" / "trees"
 IBD = ROOT / ".cache" / "paint" / "IBD.gaf"
 MAP = CACHE / "ptn_family.json"
-API = "https://pantherdb.org/services/oai/pantherdb"
+# PANTHER 19.0 (the repo's pinned release) is served from the archive host since 20.0.
+API = "https://archive.pantherdb.org/services/oai/pantherdb"
 
 
 def _get(url: str, params: dict) -> dict:

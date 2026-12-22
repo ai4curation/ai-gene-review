@@ -23,7 +23,7 @@ PAINT_SNAPSHOT = "2026-08-28"
 GO_RELEASE = "2026-08-05"
 
 PANTHER_SUPPORTED_GENOMES_URL = (
-    "https://pantherdb.org/services/oai/pantherdb/supportedgenomes"
+    "https://archive.pantherdb.org/services/oai/pantherdb/supportedgenomes"
 )
 PANTHER_SEQUENCE_BASE = (
     "https://data.pantherdb.org/ftp/sequence_classifications/"

@@ -315,6 +315,15 @@ check-panther-release:
 panther-release-diff target_release *args="":
     uv run ai-gene-review panther-release-diff {{target_release}} --output-dir . {{args}}
 
+# Score reviewed IBA rows against what PAINT did between two snapshots (RELEASE/DATE),
+# with dependence (our PAINT feedback) and timing (review predates the new snapshot)
+# filters. Downloads both leaf GAFs (~400 MB each) into .cache/panther; writes
+# reports/panther-iba-eval-<old>-to-<new>.yaml and .md (git-ignored).
+# Example: just panther-iba-eval 19.0/2025-10-01 19.0/2026-08-28
+[group('QC')]
+panther-iba-eval old new *args="":
+    uv run ai-gene-review panther-iba-eval {{old}} {{new}} --output-dir . {{args}}
+
 # Fetch and cache a single GO-CAM model to gocams/<id>/<id>-src.yaml
 # Example: just fetch-gocam gomodel:568b0f9600000284
 fetch-gocam model_id *args="":

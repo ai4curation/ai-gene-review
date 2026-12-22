@@ -677,6 +677,8 @@ PAINT losses on the path, and the family's curated residue sites read off the al
 
 See `docs/phylo.md` for the file format.
 
+**PANTHER 20 transition (#9360).** Until `just check-panther-release` reports a PAINT 20.0 snapshot with `IBD.gaf`, do not bulk-refresh `GENE-goa.tsv` files (single-gene `just fetch-gene` for a review is fine): the committed IBA rows at tag `panther19-baseline` are the baseline for `just panther-iba-eval`.
+
 See `projects/IBA_REVIEW.md` for the full propagation taxonomy and catalogued failure
 patterns.
 
