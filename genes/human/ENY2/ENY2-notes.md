@@ -14,6 +14,6 @@ The interaction inventory preserves ATXN7L3, ATXN7L3B, HNRNPA2B1, CSTPP1 and the
 
 ## Family placement
 
-Human Q9NPA8 maps to leaf PTN002488430 in PTHR12514:SF1. The path from the eukaryotic family root contains no duplication. Human ENY2 is an experimental seed for all six IBDs, so agreement with its own IBA is not independent confirmation. Yeast and fly provide additional support for SAGA, TREX-2, Pol II regulation and polyadenylated RNA export. The Arabidopsis DUB module seed extends that assignment across the other major root branch. The coactivator IBD has only the human seed. See ENY2-phylo.yaml and the PTHR12514 PAINT table.
+Human Q9NPA8 maps to leaf PTN002488430 in PTHR12514:SF1. The path from the eukaryotic family root contains no duplication. Experimental observations on human ENY2 anchor all six PAINT gains to a characterized descendant. Yeast and fly provide additional support for SAGA, TREX-2, Pol II regulation and polyadenylated RNA export. The Arabidopsis DUB module seed extends that assignment across the other major root branch. The coactivator IBD has only the human seed. See ENY2-phylo.yaml and the PTHR12514 PAINT table.
 
 The automated deep-research providers were unavailable. The assessment draws on the primary publications, release-19 tree, experimental interaction records and mammalian UniRule text.
