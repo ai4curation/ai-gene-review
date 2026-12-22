@@ -96,3 +96,37 @@ PR.
   `PMID:40902971` adds a phosphosite-mutant Cdc37 code collection and stress
   phenotyping resource but does not require a new GO assertion beyond the
   existing stress-response pathway rows.
+
+## 2026-12-22 — PR review follow-up (shepherd)
+
+- **`GO:0140597` over `GO:0044183`/`GO:0140309`, argued explicitly.** Both
+  `GO:0051082` MODIFY reasons now say why the replacement is better and not only
+  that SGD uses it. The short version: SGD repointed the identical `PMID:9242486`
+  IDA to `GO:0140597` on 2026-05-06 (`CDC37-goa.tsv`), postdating the
+  `projects/UNFOLDED_PROTEIN_BINDING.md` audit; `GO:0044183` protein folding
+  chaperone asserts foldase activity that this very experiment excludes (Cdc37
+  holds denatured beta-galactosidase "without reactivating it"), and the project
+  page's `GO:0044183` carve-out is conditioned on a curator-asserted `GO:0042026`
+  protein refolding IDA that CDC37 does not carry (0 occurrences in
+  `CDC37-goa.tsv`); `GO:0140309` unfolded protein holdase activity fits the holding
+  behaviour but not the kinase-specific hand-off to Hsp90.
+- **Follow-up for a status PR (do not fix from a content PR).**
+  `projects/UNFOLDED_PROTEIN_BINDING.md:591` still records
+  `| CDC37 | S. cerevisiae | P06101 | 23 | OVER_ANNOTATED | HSP90 co-chaperone |`.
+  That verdict predates SGD's repointing and now contradicts this review and live
+  GOA. It should become `MODIFY → GO:0140597` in a separate status PR, with a note
+  that the HSP90-co-chaperone decision rule at `:116-117` has a third outcome
+  (carrier activity) besides OVER_ANNOTATED and the `GO:0044183` carve-out.
+- **`GO:0031072` is not a descendant of `GO:0051087`.** Checked live (QuickGO):
+  `GO:0031072` ancestors are `GO:0005515`, `GO:0005488`, `GO:0003674` only, so the
+  two are siblings under protein binding. The "more specific" wording in the
+  `GO:0051087` MODIFY reason is dropped and the replacement is stated as the lateral
+  correction it is; the PAINT-based rationale is unchanged and still carries the row.
+- **`GO:0140597` label settled against a live service.** QuickGO and OLS both return
+  **protein carrier activity**, non-obsolete, molecular_function. So
+  `cache/ontologies/go.tsv` is right and `cache/go/terms.csv` ("protein carrier
+  chaperone", fetched 2026-05-08) is the stale one. The labels in this review are
+  correct as written; the cache split is corpus-wide and belongs to a cache refresh
+  PR, not here.
+- **`CDC37-ai-review.html` restored from `main`** and dropped from the diff, per the
+  rule against staging re-rendered copies of still-tracked HTML.
