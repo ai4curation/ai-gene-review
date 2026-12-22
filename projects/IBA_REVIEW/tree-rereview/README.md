@@ -28,24 +28,35 @@ are read against the family's node listing (`<PTHR>-tree-nodes.yaml`) in the sam
 with two additions from the release tree: where each seed sits, and how many leaves of
 each subfamily the review names as affected lie below the node.
 
-## Status (2026-12-08)
+## Status (2026-12-22)
 
 | | Batches | Rows read | Applied | Left for adjudication |
 |---|---:|---:|---:|---:|
 | Gene reviews, candidate genes (`g001` to `g012`) | 12 of 73 | 278 | 215 | 61, and 2 not read |
 | Gene reviews, pilot of the corrected rules (`g013`, `g014`) | 2 of 73 | 47 | 41 | 6 |
-| Gene reviews, the rest (`g015` to `g073`) | 0 of 59 | 0 | | |
-| Family reviews (`f001` to `f018`) | 18 of 18 | 386 | 307, three of them by hand | 79 |
+| Gene reviews, the next sixteen batches (`g015` to `g030`) | 16 of 73 | 359 | 325, 13 of them by hand | 17, and 17 not read |
+| Gene reviews, the rest (`g031` to `g073`) | 0 of 43 | 0 | | |
+| Family reviews (`f001` to `f018`) | 18 of 18 | 386 | 306, three of them by hand | 80 |
 
 `tree_rereview.py status` prints the current counts. Results and what they show are in
 [tree-evidence.md](../tree-evidence.md#the-re-read). What is left for a curator is in
 [`needs-curator.yaml`](needs-curator.yaml).
 
-The re-read landed on main on 2026-12-01. Main has since changed eight of its applied
-rows, which is why the applied rows are six fewer than on that day: five family rows and
-one gene row (see "A row main changed after it was read", below).
+The re-read landed on main on 2026-12-01. Main has since changed 19 of the rows applied
+by then, which is why seven of them are no longer applied: six family rows and one gene
+row (see "A row main changed after it was read", below). The other twelve keep the
+re-read's sentence.
 
-The 59 unread gene batches hold 1,349 rows in 918 genes that are still overruled. Since
+Batches `g015` to `g030` were read on 2026-12-22, reader and verifier both on Opus, in
+runs of four batches. Of their 359 rows, 198 rest on something the tree cannot settle,
+in 118 the tree agrees with the review's placement argument, and in 26 the review states
+something the tree contradicts. Twenty of those 26 are corrected, 13 of them by hand
+(below), and the verifier faulted the other six readings. In `g029` the reader's answer
+for the whole batch was stopped by a safety classifier. The batch's four plant genes
+were then read on their own (6 rows); the 17 rows of its ten *Pseudomonas aeruginosa*
+genes and one *Salmonella* gene were not sent again and are recorded as `not_read`.
+
+The 43 unread gene batches hold 962 rows in 651 genes that are still overruled. Since
 the plans were made, reviews merged on main have added 575 overruled IBA rows in 374
 genes and 411 disputed node assessments: 391 in 204 families the plan does not cover, and
 20 new ones in 12 families it had read (as of the thirteenth merge, 2026-11-29). Those have
@@ -54,8 +65,9 @@ extend it, so they need batches of their own.
 
 Main has also re-reviewed every IBA row marked `REMOVE` against the PAINT tree
 ([rereview-2026-11-21](../rereview-2026-11-21/README.md)). It judged 654 of the 1,698
-unread gene rows; the other 1,044, nearly all `MARK_AS_OVER_ANNOTATED`, have been read
-against the tree by nobody.
+unread gene rows; the other 1,044, nearly all `MARK_AS_OVER_ANNOTATED`, had then been
+read against the tree by nobody. Batches `g015` to `g030` have since read 342 rows, 227
+of them `MARK_AS_OVER_ANNOTATED`.
 
 The plan is fixed in its batches, not in its rows. A batch names genes or families; its
 rows are looked up when the batch is read, so a review that another change has edited in
@@ -124,14 +136,32 @@ is left for a curator, with the reason in the run record:
   both agents found false, and what the script may rewrite does not decide whether that
   statement stays. `finish` names these rows, `needs-curator.yaml` marks them
   `contradicted_and_left` and counts them (0 today), and the run record's `correction`
-  says what was done. Three rows so far: ARATH MNS1 `GO:0036503`, and the family
-  assessments PTHR10048 `GO:0005944` and PTHR16675 `GO:0002476`, each checked against the
-  release tree before the edit.
+  says what was done. Sixteen rows so far, each checked against the release tree before
+  the edit: ARATH MNS1 `GO:0036503`, the family assessments PTHR10048 `GO:0005944` and
+  PTHR16675 `GO:0002476`, and thirteen rows of `g015` to `g030`. In nine of the thirteen
+  the review had a wrong label for the node or for a seed, and the verdict does not rest
+  on it: a family root at Eumetazoa called the bilaterian node (DROME BNIP3
+  `GO:0043065` and `GO:0043653`), a node below the root called the family root (DROME
+  loqs `GO:0005634`, HORSE CH25H `GO:0000254`), a Eumetazoa node called an insect node
+  (DROME NtR `GO:0007271`), mouse Nde1 and Ndel1 named the other way round (DROME nudE
+  `GO:0005813` and `GO:0007020`, EMENI nudE `GO:0007020`), and a *Mycobacterium* seed
+  called a second *Pseudomonas* one (DANRE asah2 `GO:0042759`). In DANRE naa50
+  `GO:0061733` the review named the wrong node and only one of the two seeds. In the other
+  three the review had argued that the seeds are relatives of another kind, and one seed
+  on the gene's own branch says otherwise: DROME CycA `GO:0005815` (a seed in the cyclin
+  A subfamily), DROME Rheb `GO:0005886` (yeast RHB1, a one-to-one ortholog) and DROME
+  park `GO:0000151` (C. elegans pdr-1, a one-to-one ortholog, and human PRKN). Their
+  verdicts are unchanged and now rest on the evidence for the gene itself; each has a
+  reader's note in the work list asking a curator to look at the seed. Seed names were
+  checked against the leaf ids of the release tree and UniProt. Where the same wrong label
+  stood in other rows of the same
+  review (BNIP3, nudE, CycA), it was corrected there too, and `correction` says so.
 - **A contradiction whose draft the verifier faulted is not applied either.** Here no
   agreed correction exists, so there is nothing to apply by hand. Often the verifier
   accepted the finding and faulted only the drafted text, and then the review may still
   state something the tree contradicts. `needs-curator.yaml` marks these rows
-  `contradiction_disputed` and counts them apart (12 today), with the verifier's objection;
+  `contradiction_disputed` and counts them apart (16 today, six of them from `g015` to
+  `g030`), with the verifier's objection;
   they need a new reading, and `finish` prints how many a batch leaves. A contradiction
   the verifier never saw would be counted here too; there is none today.
 - **A row main changed after it was read is read again before a merge is pushed.** At a
@@ -145,15 +175,15 @@ is left for a curator, with the reason in the run record:
     text, it goes back under main's text word for word, with its quotes, through the
     script's editor. The row stays `applied`. Its record says what main changed
     (`changed_on_main`) and what the reading found (`main_text_read`); `vouch` writes
-    both and renews the row's digest (below). 18 rows today.
+    both and renews the row's digest (below). 28 rows today.
   - **Given up.** Where main's text now says the same itself, or the sentence no longer
     describes the row, the row stays main's. So does a row main has split into two
     assessments or given another verdict: the script's edit has to reach exactly one
     row, and a reading was of one verdict. The work list marks it `needs_new_reading`
-    (67 today): its `action`, `tree_reading` and `note` describe the review as it was
+    (73 today): its `action`, `tree_reading` and `note` describe the review as it was
     read and may no longer describe the committed one. A row that was already waiting
     for a curator when main rewrote it gets the same mark: its record keeps why it was
-    left (`outcome_detail`) and says what main changed. Five of the 67 are of this kind.
+    left (`outcome_detail`) and says what main changed. Ten of the 73 are of this kind.
   - **A sentence is never reworded at a merge.** New wording is a new reading. It is
     made by hand, checked against the tree file and recorded in `correction`.
 
@@ -188,7 +218,19 @@ is left for a curator, with the reason in the run record:
   `GO:0001664` to `MODIFY`; those six were given up. In human HSD17B12 and in PTHR42940
   it completed a truncated UniProt quote, and those two rows are vouched for again. It
   also changed the quotes of a row given up earlier (ANOGA PGRPS1), whose text was read
-  again.
+  again. By 2026-12-22 it had changed 19 more recorded rows. Eleven were applied. One
+  was given up: for PTHR11610 `GO:0004465` main's family review now states the tree
+  facts itself, in the sentence's own figures, and asks for the IBD to move to the node
+  the sentence names. Ten are vouched for again: in four main changed only a quote
+  (ARATH LHP1, worm pnk-1, yeast THI22 twice), and in six it added to the row beside the
+  sentence (PTHR10430 twice, PTHR11610 `GO:0006633`, PTHR11707, human CFLAR, ARATH
+  CRY2). The other eight were waiting for a curator, three of them given up or rewritten
+  before (PTHR31814, worm gpa-12 twice); each records what main changed and what its
+  text says against the tree. All 19 texts read `agrees`. Where a text names a node its
+  tree file does not describe, the release tree was read too: it bears out the two
+  moves main asks for (PTHR10202 to the Eumetazoa node, PTHR31814 to the Streptophyta
+  node) and the leaves main's text says it could not read. Three slips that do not bear
+  on a verdict are noted in the records (human CFLAR, human GRB2, mouse Grb2).
 - **Every applied row is vouched for.** The record of an applied row carries a digest of
   the review row as the edit left it (`row_digest`): the verdict, the reason and the
   other fields a reading depends on (the summary, failure modes and source notes of a
