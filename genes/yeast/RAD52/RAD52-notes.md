@@ -141,7 +141,7 @@ This is the "real in vitro activity of unknown in vivo relevance" tier, so
 **Eleven bare `GO:0005515` rows are removed** under the project's protein-binding
 policy. The interactions are real and every one of them is captured by a more
 informative annotation or is itself a regulatory story: Rad51 (P25454) and RFA2
-(P26754) are the mediator reaction (`GO:0030674`, `GO:0000730`); Rad59 (Q12223) is the
+(P26754) are the mediator reaction (`GO:0140619`, `GO:0000730`); Rad59 (Q12223) is the
 annealing partner; SMT3 (Q12306) is Rad52 SUMOylation; CDC48 (P25694) and UFD1
 (P53044) are the segregase that limits the Rad52–Rad51 interaction
 [PMID:23624404 "By acting on the Rad52-Rad51 complex, Cdc48 curbs their physical interaction and displaces the proteins from DNA."].
@@ -179,6 +179,14 @@ things I considered and rejected:
   but the term's own comment frames it around Rad51 paralogs ("Many paralogs of Rad51
   act as recombinase mediators"), and no cached paper here asserts the Rad52
   complex is that complex. Raised as a question instead.
-- A molecular-function term for recombinase loading does not exist; GO offers only
-  the complex above and the generic `GO:0030674`. Also raised as a question rather
-  than proposed, since naming a new MF class for one family is an ontology decision.
+- **Correction (2026-12-22, PR review follow-up).** An earlier draft of this review
+  claimed GO has no molecular-function term for recombinase loading and raised minting
+  one as a question. That was wrong: `GO:0140619` **DNA strand exchange activator
+  activity** ("Binds to and increases a DNA strand exchange activity") already exists,
+  is not obsolete, and is what this repository uses for the same RAD51-mediator role in
+  human BRCA2, XRCC3, RAD51B and RAD51D. Checked against the live ontology, it sits
+  under `GO:0098772` molecular function regulator activity / `GO:0008047` enzyme
+  activator activity, i.e. a sibling branch of `GO:0030674` (`GO:0060090` molecular
+  adaptor activity) rather than a descendant, so the `GO:0030674` IBA row is a lateral
+  MODIFY to `GO:0140619` and `core_functions[1]` now carries `GO:0140619` directly. The
+  ontology question has been dropped; the `GO:0033061` complex question above stands.
