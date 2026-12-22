@@ -8476,3 +8476,161 @@ This check reproduces retained identities, action/status and quotation occurrenc
 | Tracker775 delivery | `89c70221292dde143ca545647f06051e012e2ed1cba571773e75395ef514b88e` |
 
 [Native project history](https://github.com/ai4curation/ai-gene-review/blob/main/history/projects/CLINGEN_MENDELIAN/2026-12-10T005250Z-codex-859091.yaml).
+
+
+## Completion checkpoint 780 (2026-12-19 19:14:05 UTC)
+
+780 complete; 2,096 of 2,876 remain. This publishes ROOT's existing acceptances of ADAR (779) and ADCY5 (780). Public progress remains 778 until this tracker PR merges. This reconciliation grants zero additional acceptance credit, creates no gene review, and retires no workspace. ADGRG1 and all other genes receive no credit here.
+
+The frozen cutoff is [`b8ff6e9f12dc20ae01bb3e74d8ed6a018661f3ed`](https://github.com/ai4curation/ai-gene-review/commit/b8ff6e9f12dc20ae01bb3e74d8ed6a018661f3ed). Delivered predecessor tracker778 is [PR #8061](https://github.com/ai4curation/ai-gene-review/pull/8061), actual merge [`500539b6def5`](https://github.com/ai4curation/ai-gene-review/commit/500539b6def51edcb02c74996cb570a599e98fe6), [approval 6272368944](https://github.com/ai4curation/ai-gene-review/pull/8061#pullrequestreview-6272368944), and [integration 48481230800, attempt 1](https://github.com/ai4curation/ai-gene-review/actions/runs/48481230800/attempts/1). This predecessor and both gene merges are ancestors of the cutoff.
+
+| Ordinal | Gene | PR / actual merge | Approval | Integration | Native + NEW / products / cores / status |
+|---|---|---|---|---|---|
+| 779 | ADAR (HGNC:225; P55265) | [#8048](https://github.com/ai4curation/ai-gene-review/pull/8048) / [`1869a28bd77c`](https://github.com/ai4curation/ai-gene-review/commit/1869a28bd77c60e6d737276396bdb92f2c9c593d) | [6271742422](https://github.com/ai4curation/ai-gene-review/pull/8048#pullrequestreview-6271742422) | [48462136763, attempt 1](https://github.com/ai4curation/ai-gene-review/actions/runs/48462136763/attempts/1) | 67 + 2 / 5 / 2 / DRAFT |
+| 780 | ADCY5 (HGNC:236; O95622) | [#8055](https://github.com/ai4curation/ai-gene-review/pull/8055) / [`c6c96128b91d`](https://github.com/ai4curation/ai-gene-review/commit/c6c96128b91d8817bff2bc024abce60040955df4) | [6272027981](https://github.com/ai4curation/ai-gene-review/pull/8055#pullrequestreview-6272027981) | [48462150529, attempt 1](https://github.com/ai4curation/ai-gene-review/actions/runs/48462150529/attempts/1) | 49 + 0 / 2 / 1 / COMPLETE |
+
+ADAR remains DRAFT: six UNDECIDED contexts and four generic-protein-binding advisories remain recorded. Its 67 native contexts and two evidence-backed NEW annotations total 69. ADCY5 remains COMPLETE with 49 native contexts and no NEW annotations. These scientific statuses and uncertainties are preserved; campaign completion records delivered curation rather than resolving every biological question.
+
+The direct input-bound native audits verified 222 canonical supporting_text occurrences: ADAR 118 and ADCY5 104, each with an empty baseline and no blocking or unchecked canonical quotations. Four online-only occurrences (ADAR one distinct excerpt; ADCY5 three occurrences of two distinct excerpts) are excluded from those cached-source counts. Source correspondence does not establish biological entailment.
+
+The portable evidence records 51 ADAR and 35 ADCY5 per-gene retained input paths. Actual-merge bytes match the reviewed manifests and quote inputs. At the frozen cutoff, 79 of those 86 per-gene path instances remain byte-identical; the seven exceptions are explicit metadata migrations: the two reviews lose only references[].full_text_unavailable in [schema migration #8141](https://github.com/ai4curation/ai-gene-review/pull/8141), and five histories gain only actor reasoning_effort in [history backfill #8576](https://github.com/ai4curation/ai-gene-review/pull/8576). Both delivered and cutoff hashes are retained. The predecessor tracker history has the same effort backfill and remains pinned to its original merge. No prior history is rewritten here.
+
+Integration executed successfully on each actual merge. ADAR's scoped target validation retained four advisories; ADCY5's was clean. The scoped recipe uses --verbose --terms without --strict despite its printed banner, and TERM_VALIDATION_STRICT is unset for merge_group. Default whole-repository quotation checks exclude ordinary gene reviews, so they do not replace the separate direct audits. Existing corpus baselines, unreadable sources, skipped checks and unresolved family cases remain documented in each evidence entry. Test counts from overlapping scopes are not added.
+
+Read-only reproduction of the committed file identities, explicit migrations and counts, using a clone containing the public revisions and PyYAML. This does not rerun quotation matching or biological review. Run it with HEAD at this checkpoint's tracker commit; later tracker commits may report a higher total:
+
+```bash
+PYTHONDONTWRITEBYTECODE=1 python - <<'PYCOUNT'
+"""Read-only checkpoint780 reproduction; no network, source fetch or writes."""
+import copy
+import hashlib
+import json
+import re
+import subprocess
+import sys
+from collections import Counter
+import yaml
+
+
+if sys.flags.optimize:
+    raise RuntimeError("Run without Python optimization; this reproduction uses assertions.")
+
+def git(*args):
+    return subprocess.check_output(['git', '--no-optional-locks', *args])
+
+
+def pin(revision, record):
+    metadata, path = git('ls-tree', revision, '--', record['path']).decode().strip().split('\t')
+    mode, kind, blob = metadata.split()
+    raw = git('cat-file', 'blob', blob)
+    assert (path, mode, kind, blob, len(raw), hashlib.sha256(raw).hexdigest()) == (
+        record['path'], record['mode'], record['type'], record['git_blob'],
+        record['bytes'], record['sha256'])
+    return raw
+
+
+def occurrences(value, key):
+    if isinstance(value, dict):
+        for name, child in value.items():
+            if name == key:
+                yield child
+            yield from occurrences(child, key)
+    elif isinstance(value, list):
+        for child in value:
+            yield from occurrences(child, key)
+
+
+def verify_update(queue, project):
+    update, = [u for u in queue['completion_updates'] if u.get('counts', {}).get('completed') == 780]
+    assert update['logical_predecessor_checkpoint'] == 778
+    assert update['completion_credit'] is False and update['new_gene_acceptances'] == 0
+    assert update['counts']['remaining'] == 2096
+    identities = [('ADAR', 'HGNC:225', 'P55265', 779), ('ADCY5', 'HGNC:236', 'O95622', 780)]
+    assert [x['gene'] for x in update['new_completed_genes']] == [x[0] for x in identities]
+    rows = re.findall(r'^- \[([ x])\] \*\*([^*]+)\*\*.*?\b(HGNC:\d+)\b', project, re.M)
+    assert len(rows) == len({r[1] for r in rows}) == len({r[2] for r in rows}) == 2876
+    assert sum(r[0] == 'x' for r in rows) == 780
+    cutoff = update['completion_cutoff_main']
+    comparisons = exact = migrations = canonical = online = 0
+    per_gene = []
+    for identity, entry in zip(identities, update['new_completed_genes']):
+        e = entry['durable_merge_evidence']
+        gene, hgnc, accession, ordinal = identity
+        assert (e['gene'], e['hgnc'], e['uniprot'], e['accepted_ordinal']) == identity
+        assert ('x', gene, hgnc) in rows
+        assert subprocess.run(['git', '--no-optional-locks', 'merge-base', '--is-ancestor',
+                               e['actual_merge'], cutoff]).returncode == 0
+        changes = {c['path']: c for c in e['post_delivery_continuity']}
+        assert len(changes) == len(e['post_delivery_continuity'])
+        records = {p['path']: p for p in e['retained_inputs']}
+        assert len(records) == len(e['retained_inputs'])
+        assert set(changes) <= set(records)
+        for path, record in records.items():
+            before = pin(e['actual_merge'], record)
+            comparisons += 1
+            exact += 1
+            if path not in changes:
+                assert pin(cutoff, record) == before
+                exact += 1
+            else:
+                change = changes[path]
+                after = pin(cutoff, change['cutoff_record'])
+                assert change['delivered_sha256'] == record['sha256']
+                commits = git('log', '--format=%H', e['actual_merge'] + '..' + cutoff,
+                              '--', path).decode().splitlines()
+                assert commits == change['migration_commits']
+                old, new = yaml.safe_load(before), yaml.safe_load(after)
+                if path == e['review_path']:
+                    assert commits == ['aa35fcfad74b058d3b2336c49925c99c2f90f545']
+                    normalized = copy.deepcopy(old)
+                    for ref in normalized['references']:
+                        ref.pop('full_text_unavailable', None)
+                    assert normalized == new
+                else:
+                    assert path.startswith('history/genes/human/' + gene + '/')
+                    assert commits == ['bc904512b4452371a1ec7dea958f8e181c38bd40']
+                    normalized = copy.deepcopy(new)
+                    assert len(old['session']['actors']) == len(normalized['session']['actors'])
+                    for prior, current in zip(old['session']['actors'], normalized['session']['actors']):
+                        assert 'reasoning_effort' not in prior
+                        expected = 'unknown' if path.endswith('2026-12-10T000945Z-codex-22fb07.yaml') else 'ultra'
+                        assert current.pop('reasoning_effort') == expected
+                    assert old == normalized
+                migrations += 1
+            comparisons += 1
+        raw = git('show', e['actual_merge'] + ':' + e['review_path'])
+        current_raw = git('show', cutoff + ':' + e['review_path'])
+        assert hashlib.sha256(raw).hexdigest() == e['delivered_review_sha256']
+        assert hashlib.sha256(current_raw).hexdigest() == e['cutoff_review_sha256']
+        assert hashlib.sha256(git('show', e['reviewed_head'] + ':' + e['review_path'])).hexdigest() == e['delivered_review_sha256']
+        doc = yaml.safe_load(raw)
+        actions = dict(Counter(x['review']['action'] for x in doc['existing_annotations']))
+        assert (doc['gene_symbol'], doc['id'], doc['status']) == (gene, accession, e['review_status'])
+        assert actions == e['actions'] and actions.get('NEW', 0) == e['new_annotations']
+        assert len(doc['existing_annotations']) == e['total_contexts'] == e['native_contexts'] + e['new_annotations']
+        assert len(doc.get('alternative_products', [])) == e['alternative_products']
+        assert len(doc['core_functions']) == e['core_functions']
+        quotes = list(occurrences(doc, 'supporting_text'))
+        fulltext = list(occurrences(doc, 'supporting_text_fulltext'))
+        assert len(quotes) == e['direct_gene_quotes']['verified_occurrences']
+        assert len(re.findall(rb'^\s*supporting_text:', raw, re.M)) == e['direct_gene_quotes']['literal_fields']
+        assert (len(fulltext), len(set(fulltext))) == (e['online_only_quotes']['occurrences'], e['online_only_quotes']['distinct_excerpts'])
+        canonical += len(quotes)
+        online += len(fulltext)
+        per_gene.append({'gene': gene, 'native': e['native_contexts'], 'new': e['new_annotations'],
+                         'total': e['total_contexts'], 'status': e['review_status'],
+                         'canonical_quotes': len(quotes), 'online_only': len(fulltext)})
+    assert (comparisons, exact, migrations, canonical, online) == (172, 165, 7, 222, 4)
+    return {'checkpoint': 780, 'remaining': 2096, 'path_revision_comparisons': comparisons,
+            'exact_byte_comparisons': exact, 'explicit_metadata_continuity_comparisons': migrations,
+            'canonical_quote_occurrences': canonical, 'online_only_occurrences': online,
+            'genes': per_gene, 'new_gene_acceptances': 0,
+            'limit': 'Counts and file identity reproduce retained evidence. This does not rerun the native quotation matcher or prove biological entailment; online-only excerpts are outside cached-quote verification.'}
+
+
+if __name__ == '__main__':
+    queue = json.loads(git('show', 'HEAD:projects/CLINGEN_MENDELIAN/publication-queue.json'))
+    project = git('show', 'HEAD:projects/CLINGEN_MENDELIAN.md').decode()
+    print(json.dumps(verify_update(queue, project), indent=2))
+PYCOUNT
+```
