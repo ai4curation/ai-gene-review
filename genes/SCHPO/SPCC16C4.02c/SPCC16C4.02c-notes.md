@@ -9,3 +9,12 @@
 - 2026-12-22 (review of PR 9255): the MF and BP ND rows are `nd_case: TRUE_GAP`, not INFERABLE. GOA carries no IBA/ISO/ISS/IEA row in either aspect, so nothing is inferred from orthologs, and the gene is a genuinely dark neurochondrin-family protein. A WHOLLY_DARK BIOLOGY knowledge gap now records it.
 
 - 2026-12-22 (second review round): the knowledge gap now states that the gene is essential, since PomBase records the deletion as inviable. Its resolution proposes conditional depletion instead of a deletion.
+
+## Viability check (2026-12-22)
+
+PomBase's phenotype annotation file (phenotype_annotations.pombase.phaf, downloaded 2026-12-22 from pombase.org/data/annotations/Phenotype_annotations/) records the SPCC16C4.02c deletion as inviable:
+
+- PomBase SPCC16C4.02c FYPO:0002061 asi1delta deletion, microscopy evidence, PMID:20473289 (2010-04-06)
+- PomBase SPCC16C4.02c FYPO:0002061 asi1delta deletion, microscopy evidence, PMID:23697806 (2012-01-01)
+
+FYPO:0002061 is inviable vegetative cell population. PomBase's gene_IDs_names_products.tsv (same date) confirms that the standard name asi1 and the synonym ceo6 belong to SPCC16C4.02c (UniProt O74447). Three 2023 CRISPRi knockdown phenotypes (PMID:37162093) are also recorded. So the OpenAI deep-research statement that the gene is "non-essential for viability" is outdated. PomBase's current GO file still has only the two ND rows and the three HDA location rows for this gene, so its "implicated in calcium mediated signalling" product wording is not backed by a GO annotation from a paper.
