@@ -49,3 +49,13 @@ cannot be attached to A9PDZ7; the description now says so. The falcon claim that
 nuclear as well as cytoplasmic is not used: it traces to a secondary review and no poplar data
 support it. Because neither claim is now cited from the report itself, `just validate` warns that no
 annotation references the deep-research file; that is deliberate.
+
+### PR review follow-up (2026-12-22): identity figure now has provenance
+
+The ISS row's reason quoted a percent identity to Q96551 that no committed analysis produced. Added
+`pairwise_identity.py` to `genes/POPTR/METK5/METK5-bioinformatics/`, which globally aligns the five
+poplar proteins, the ISS donor and the four Arabidopsis MATs (standard library, sequences fetched at
+run time), and the row now cites the result table: METK2 is **94.7%** identical to Q96551 over the
+length of the longer sequence. The reason also now leads with the real evidence for the transfer,
+which is the `ECO:0000250|UniProtKB:Q96551` tags on this record's own FUNCTION, CATALYTIC ACTIVITY
+and COFACTOR lines, rather than with the number.

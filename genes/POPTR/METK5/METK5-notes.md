@@ -47,3 +47,18 @@ positions where the cDNAs differ and the METK3 base at two — one heterozygous 
 See `genes/POPTR/METK5/METK5-bioinformatics/RESULTS.md`. Recorded as a SUSPECTED gene-model issue in
 both reviews rather than acted on: exact-match mapping cannot exclude a tandem duplication that this
 assembly collapsed.
+
+### PR review follow-up (2026-12-22): identity figure now has provenance
+
+The ISS row's reason quoted a percent identity to Q96551 that no committed analysis produced. Added
+`pairwise_identity.py` to `genes/POPTR/METK5/METK5-bioinformatics/`, which globally aligns the five
+poplar proteins, the ISS donor and the four Arabidopsis MATs (standard library, sequences fetched at
+run time), and the row now cites the result table: METK5 is **92.9%** identical to Q96551 over the
+length of the longer sequence. The reason also now leads with the real evidence for the transfer,
+which is the `ECO:0000250|UniProtKB:Q96551` tags on this record's own FUNCTION, CATALYTIC ACTIVITY
+and COFACTOR lines, rather than with the number.
+
+The calculation also settles the identity question the locus analysis raised: METK5 and METK3 are
+99.5% identical (393 of 395), which is their two-residue difference and nothing else, while the next
+closest pair of poplar paralogues is 94.4% and the two genuinely distinct Arabidopsis type I
+paralogues SAM1 and SAM2 are 96.4%.

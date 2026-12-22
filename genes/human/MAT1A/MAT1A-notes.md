@@ -144,3 +144,16 @@ evidence on the endogenous human liver protein, so it is a suggested question in
 LUCA; MAT1A is itself a seed for two of them, the seeds bracket the node, and there is no PAINT loss
 on the path — so the rows are sound and no tree-evidence quote is needed (none is required for a
 kept row).
+
+### Microsomal / ER fraction in PMID:31077594 — checked, no row added
+
+The same paper that grounds the matrix row also reports MATα1 in a microsomal fraction: "Upon
+isolation of microsomes from mouse liver, the presence MATα1 could be seen via Western blot, along
+with calnexin, a marker of the endoplasmic reticulum, and absence of tubulin, a marker of the
+cytosol, to show the purity of the isolation (Fig 7D)." No ER row is proposed. Under rule 7 of
+`projects/ORGANELLES.md` a crude fraction is not enough: a `GO:0005789` ER membrane row would need a
+TM or tail anchor, which MATα1 does not have, plus an ER-specific assay on the endogenous protein,
+and a `GO:0098554` cytoplasmic-side row would need a named integral partner whose loss releases it.
+The microsomal signal here is explained by the CYP2E1 interaction the paper is about, and a
+microsomal fraction is not resolved from other membranes. Recorded so the next reviewer does not
+repeat the check.

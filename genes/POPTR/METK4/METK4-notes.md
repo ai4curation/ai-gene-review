@@ -40,3 +40,13 @@ labour is unknown.
 All five poplar reviews were rewritten from one template in the same pass, so their actions, reasons
 and evidence are now consistent; before this they ranged from a 326-line review with retrospective
 SPKW analysis to a 146-line stub, with different actions on the same rows.
+
+### PR review follow-up (2026-12-22): identity figure now has provenance
+
+The ISS row's reason quoted a percent identity to Q96551 that no committed analysis produced. Added
+`pairwise_identity.py` to `genes/POPTR/METK5/METK5-bioinformatics/`, which globally aligns the five
+poplar proteins, the ISS donor and the four Arabidopsis MATs (standard library, sequences fetched at
+run time), and the row now cites the result table: METK4 is **88.0%** identical to Q96551 over the
+length of the longer sequence. The reason also now leads with the real evidence for the transfer,
+which is the `ECO:0000250|UniProtKB:Q96551` tags on this record's own FUNCTION, CATALYTIC ACTIVITY
+and COFACTOR lines, rather than with the number.

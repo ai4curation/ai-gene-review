@@ -1,4 +1,9 @@
-# Do the five Populus trichocarpa METK entries correspond to five genes?
+# The five Populus trichocarpa METK entries: loci, and identity to the ISS donor
+
+Two questions, two scripts. Part A asks whether the five entries correspond to five genes.
+Part B measures how close each is to the entry its ISS annotation was transferred from.
+
+# Part A. Do the five entries correspond to five genes?
 
 Analysis: `map_metk_loci.py`, run on 2026-12-22 against the ENA copy of the
 Nisqually-1 assembly (chromosomes CM009290-CM009308, version .2) and the five
@@ -74,3 +79,59 @@ would settle it. The other three entries are three separate genes.
 - Only chromosomes are searched, not unplaced scaffolds.
 - The assembly is one individual's; heterozygosity is inferred from which version
   the consensus carries, not observed as two alleles.
+
+# Part B. Identity to the ISS donor and to each other
+
+Analysis: `pairwise_identity.py`, run on 2026-12-22. Output: `identity.tsv`.
+
+## Why
+
+Each of the five reviews accepts an ISS row (GO_REF:0000024) transferred from *Catharanthus
+roseus* SAMS1 (Q96551), and states in its `reason` how close the protein is to that donor. Those
+numbers need provenance: this is where they come from. Q96551 is also the entry UniProt cites on
+the FUNCTION, CATALYTIC ACTIVITY and COFACTOR lines of all five records.
+
+## What was done
+
+Global Needleman-Wunsch alignment of every pair among the five poplar proteins, the ISS donor, and
+the four Arabidopsis MATs (BLOSUM62, gap open -11, gap extend -1, end gaps free; standard library
+only, sequences fetched from UniProt at run time). Identity is identical columns over the length
+of the **longer** sequence, so a short alignment cannot inflate it. The BLOSUM62 matrix embedded in
+the script is checked for symmetry and against known values at import.
+
+This is a pairwise measure, not a phylogeny; the tree placements are in each gene's `-phylo.yaml`.
+
+## Results
+
+### Identity to the ISS donor Q96551
+
+| protein | identities / longer length | identity |
+|---|---|---|
+| METK1 | 374 / 392 | 95.2% |
+| METK2 | 372 / 393 | 94.7% |
+| METK3 | 369 / 393 | 93.4% |
+| METK4 | 346 / 390 | 88.0% |
+| METK5 | 367 / 393 | 92.9% |
+
+All five are far above any threshold at which a curator transfer of the catalytic activity would be
+in doubt, and the catalytic residues are conserved in each (UniProt annotates the Mg2+, K+, ATP and
+L-methionine positions). METK4 is the most distant from the donor, consistent with its placement in
+the type II rather than the type I plant MAT group.
+
+### The paralogues
+
+METK3 and METK5 are 99.5% identical (393 / 395), which is the two-residue difference reported in
+Part A and nothing else. The next closest pair is METK1/METK3 at 94.4%, and METK4 is 87.5-88.8%
+from each of the other four. So the five entries are four clearly distinct proteins plus one
+near-duplicate pair, which is the pattern Part A explains as one locus sequenced twice.
+
+For comparison, the two Arabidopsis type I paralogues SAM1 and SAM2, which are separate genes, are
+96.4% identical — closer to each other than any genuinely distinct poplar pair, but still well
+short of the METK3/METK5 99.5%.
+
+## Limitations
+
+- Pairwise identity says nothing about orthology; two proteins can be highly identical and still
+  sit either side of a duplication.
+- The alignment is global with free end gaps, which suits full-length proteins of near-equal
+  length; it would not suit a fragment.
