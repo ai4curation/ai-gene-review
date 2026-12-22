@@ -9,7 +9,13 @@
 
 Each predicted mature chain starts with a residue other than cysteine and lacks an annotated transmembrane segment. The export signals, mature N-termini and binding-protein folds support a soluble periplasmic location. SF6 predicts a receptor of a polar amino acid transport system; SF25 identifies a more general ABC substrate-binding protein family. KEGG assigns K02030 to PP_4270 and PP_0521. The PP_4200 and PP_4246 entries carry no KO assignment. Neither the family names nor the flanking genes identify a specific ligand or an interacting transporter. [PP_4200](https://www.kegg.jp/entry/ppu:PP_4200) · [PP_4270](https://www.kegg.jp/entry/ppu:PP_4270) · [PP_0521](https://www.kegg.jp/entry/ppu:PP_0521) · [PP_4246](https://www.kegg.jp/entry/ppu:PP_4246)
 
+PP_4200 residues 24–27 are Ala-Gly-Lys-Cys. Cleavage before Cys27 would place lysine at position -1, outside the canonical Gram-negative lipobox. Juncker et al. found glycine or alanine predominated at this position in Gram-negative lipoproteins (Figure 3B). Together with the predicted mature Ala24, the local sequence favors a soluble protein. [PP_4200 sequence](https://www.uniprot.org/uniprotkb/Q88F98/entry) · [Juncker et al., Figure 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC2323952/)
+
+E. coli MltF has an N-terminal substrate-binding-protein-like domain followed by a C-terminal lytic transglycosylase domain. All four KT2440 proteins have the binding-protein fold, and none of their 247–273-residue sequences carries an annotated catalytic domain. The shared PTHR35936 family name therefore provides no evidence of lytic activity in these four proteins. [E. coli MltF domain characterization](https://pubmed.ncbi.nlm.nih.gov/20445253/)
+
 The ARBA00027128 branch that matches PP_4200, PP_4270 and PP_4246 requires IPR001638, PTHR35936 and Pseudomonadati. It assigns extracellular region. GO:0005576 is an is_a/part_of ancestor of GO:0030288 in QuickGO. This family-and-taxon rule cannot identify which exported compartment contains the mature protein. PP_0521 has the fold prediction and lacks the IPR001638 call. [UniProt ARBA rule](https://rest.uniprot.org/arba/ARBA00027128?format=json) · [QuickGO ancestry](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO%3A0030288/ancestors?relations=is_a,part_of)
+
+QuickGO returns the path GO:0030288 (outer membrane-bounded periplasmic space) `is_a` GO:0042597 (periplasmic space), which is `part_of` GO:0005576 (extracellular region). The three ARBA rows retain that broad claim. Each more specific periplasmic assignment rests on a separate assessment of the precursor sequence. [QuickGO path](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO%3A0030288/paths/GO%3A0005576?relations=is_a,part_of)
 
 ## Native fitness evidence
 
