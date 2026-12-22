@@ -16,5 +16,6 @@
 - `GO:0005743` (`mitochondrial inner membrane`, `HDA` `PMID:12865426`): `ACCEPT`.
 - `GO:0005739` (`mitochondrion`, 5 rows: `IEA`, `ISO`, `HDA` x2, `IDA`): `ACCEPT` per Root Organelle Policy.
 - `GO:0031966` (`mitochondrial membrane`, 3 rows: `IEA`, `ISO`, `ISS`): `TOO_GENERAL` (subsumed by mouse `HDA` `GO:0005743` `mitochondrial inner membrane`).
-- `GO:0003674` (`ND`) and `GO:0008150` (`ND`): `ACCEPT` (`nd_case: INFERABLE`).
+- `GO:0003674` (`ND`) and `GO:0008150` (`ND`): `ACCEPT` (`nd_case: INFERABLE`; note that MGI will need to retire both `ND` rows once the proposed `ISS` rows for `GO:0005198`, `contributes_to` `GO:0046933`, and `GO:0042776` are instantiated).
+- `NEW` `ISS` (`GO_REF:0000024` from `UniProtKB:Q96IX5`): `GO:0005198` (`structural molecule activity`, `enables`), `GO:0046933` (`proton-transporting ATP synthase activity, rotational mechanism`, `contributes_to`), and `GO:0042776` (`proton motive force-driven mitochondrial ATP synthesis`, `involved_in`).
 - UniProt `CC:FUNCTION` typo noted: `Atp5mk-uniprot.txt` line 56 carries the Swiss-Prot boilerplate typographical error `"and a membrane F(1) domain - the membrane proton channel"` for `F(0)`, recorded as `WRONG_STATEMENT` in `reference_review.source_defects`.

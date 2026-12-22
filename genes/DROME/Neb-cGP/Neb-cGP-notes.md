@@ -20,6 +20,7 @@
 ## Annotation Review Decisions
 - `GO:0045259` (`IBA` `GO_REF:0000033`, `ISS` `GO_REF:0000024` from `Q3ZBI7`, `NAS` `PMID:25550160`): **ACCEPT** (`propagation_review` + 5 `residue_claims` on `IBA`).
 - `GO:0005743` (`IC` `GO_REF:0000111`, `NAS` `PMID:15693940`, `NAS` `PMID:25550160`): **ACCEPT**.
-- `GO:0015986` (`IC` `GO_REF:0000111`, `NAS` `PMID:15693940`): **ACCEPT** (true broader parent process of `GO:0042776`).
+- `GO:0015986` (`IC` `GO_REF:0000111`, `NAS` `PMID:15693940`): **MODIFY** -> `GO:0042776` (`proton motive force-driven mitochondrial ATP synthesis`), as both rows' own evidence resolves mitochondrial Complex V (`CPX-8618`, `PMID:15693940`).
 - `GO:0046933` (`contributes_to`, `IC` `GO_REF:0000111`, `NAS` `PMID:15693940`): **ACCEPT** (correct `contributes_to` qualifier for a non-catalytic structural Fo subunit).
 - `GO:0031966` (`mitochondrial membrane`, `IEA`, `GO_REF:0000044`, `UniProtKB-SubCell:SL-0171`): **TOO_GENERAL** (electronic SubCell mapping stops at generic `mitochondrial membrane`, which is subsumed by `GO:0005743` `mitochondrial inner membrane` accepted in this review).
+- `NEW` `GO:0005198` (`structural molecule activity`, `enables`, `ISS` `GO_REF:0000024` from `UniProtKB:Q96IX5`): **NEW** (aligning with `FAMILY_WIDE` structural molecule activity across intact `PTHR34038` Fo subunit k orthologs).
