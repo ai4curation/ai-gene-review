@@ -7,3 +7,5 @@
 - existing_annotations[0], GO:0003674 molecular_function: cited to SPCC16C4.02c-deep-research-falcon.md, which states that no direct biochemical activity is supported.
 
 - 2026-12-22 (review of PR 9255): the MF and BP ND rows are `nd_case: TRUE_GAP`, not INFERABLE. GOA carries no IBA/ISO/ISS/IEA row in either aspect, so nothing is inferred from orthologs, and the gene is a genuinely dark neurochondrin-family protein. A WHOLLY_DARK BIOLOGY knowledge gap now records it.
+
+- 2026-12-22 (second review round): the knowledge gap now states that the gene is essential, since PomBase records the deletion as inviable. Its resolution proposes conditional depletion instead of a deletion.
