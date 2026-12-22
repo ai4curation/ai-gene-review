@@ -39,9 +39,3 @@
 [hasComponent.displayName](https://reactome.org/ContentService/data/query/R-HSA-6790891)
 
 > UTP20 [nucleoplasm]
-
-
-## mRNA capture in the kinetoplastid ortholog
-[QuickGO donor annotations for Q38BM0](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=UniProtKB%3AQ38BM0&goId=GO%3A0003729)
-
-> Q38BM0 | GO:0003729 | IDA | PMID:26784394
