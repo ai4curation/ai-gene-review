@@ -35,11 +35,16 @@ by changing the term.
 |---|---|---|
 | Gene–term pairs | 3,486 | 3,412 |
 | Pairs that are new to GOA | 651 | 588 |
-| Pairs that disagree with a gene review | 71 | 37 |
+| Pairs that disagree with a gene review | 71 | 35 |
 
-Of the 37 that remain, 35 are cases where the review uses a more specific term, so nothing
-needs fixing. The other two are HYAL2 and HYAL3, where the review and the PN placement
-conflict. To repeat the comparison:
+In the 35 that remain, the review uses a more specific term, so nothing needs fixing.
+
+HYAL2 and HYAL3 have NOT rows for the projected term, but neither contradicts the mapping.
+The HYAL3 row covers only an inactive splice form (O43820-2). The HYAL2 row is undecided,
+because only the abstract of its paper is available. The "before" count of 71 included both.
+One more pair, ACBD5 and pexophagy, rests on a review row that is still undecided.
+
+To repeat the comparison:
 
 ```bash
 uv run python projects/PROTEOSTASIS/scripts/pn_projection_review_check.py

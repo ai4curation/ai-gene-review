@@ -30,10 +30,15 @@ DEFAULT_REVIEW_ROOT = Path("genes/human")
 CLASSIC_ACCESSION = re.compile(r"[OPQ]\d[A-Z0-9]{3}\d$")
 
 REJECTING = {"REMOVE", "MARK_AS_OVER_ANNOTATED"}
+UNJUDGED = {"UNDECIDED", "PENDING"}
 
 
 def verdict(rows: Iterable[dict[str, Any]]) -> str:
     """Summarise review rows that carry exactly the projected term.
+
+    A NOT row contradicts the projection only if the review keeps it for the
+    gene as a whole. One that is undecided, that names a single isoform, or that
+    has a ``consistency_exception`` says nothing against the gene-level claim.
 
     >>> verdict([])
     'absent'
@@ -49,23 +54,37 @@ def verdict(rows: Iterable[dict[str, Any]]) -> str:
     'absent'
     >>> verdict([{"review": {"action": "ACCEPT"}}, {"negated": True, "review": {"action": "ACCEPT"}}])
     'conflicting'
+    >>> accepted = {"review": {"action": "ACCEPT"}}
+    >>> verdict([accepted, {"negated": True, "isoform": "O43820-2", "review": {"action": "ACCEPT"}}])
+    'supported'
+    >>> excepted = {"action": "ACCEPT", "consistency_exception": {"reason": "assay context"}}
+    >>> verdict([accepted, {"negated": True, "review": excepted}])
+    'supported'
+    >>> verdict([accepted, {"negated": True, "review": {"action": "UNDECIDED"}}])
+    'supported'
+    >>> verdict([{"review": {"action": "UNDECIDED"}}])
+    'undecided'
     """
     positive: set[str] = set()
     kept_not = False
     for row in rows:
-        action = (row.get("review") or {}).get("action") or "PENDING"
+        review = row.get("review") or {}
+        action = review.get("action") or "PENDING"
         if row.get("negated"):
-            kept_not = kept_not or action not in REJECTING
+            scoped = row.get("isoform") or review.get("consistency_exception")
+            kept_not = kept_not or not (scoped or action in REJECTING | UNJUDGED)
         else:
             positive.add(action)
-    keeps = bool(positive - REJECTING - {"MODIFY"})
+    keeps = bool(positive - REJECTING - UNJUDGED - {"MODIFY"})
     if kept_not:
         return "conflicting" if keeps else "rejected"
     if not positive:
         return "absent"
     if keeps:
         return "supported"
-    return "refined" if "MODIFY" in positive else "rejected"
+    if "MODIFY" in positive:
+        return "refined"
+    return "undecided" if positive & UNJUDGED else "rejected"
 
 
 def review_path(root: Path, gene: str) -> Path | None:

@@ -51,3 +51,11 @@ comes from cached publications, PubMed abstracts and PMC full text.
   (GO:0006493, GO:0097363) sit at the family root with OGT itself among the seeds, so neither is disputed.
 - Full text was not available for PMID:18288188, PMID:34074792, PMID:23352454, PMID:26369908, PMID:31527085,
   PMID:33406421, PMID:28637651, PMID:21295698, PMID:15361863, PMID:24563466 and PMID:20018852.
+
+## HCF-1 cleavage: which molecular function (2026-12-22)
+
+The cleaving activity has no GO term, so the core function uses `proposed_molecular_function`. OGT does not
+hydrolyse the peptide bond itself [PMID:27618188 "Here we show that HCF-1 cleavage occurs via glycosylation of a
+glutamate side chain followed by on-enzyme formation of an internal pyroglutamate, which undergoes spontaneous
+backbone hydrolysis"], so a peptidase term does not fit. GO:0097363 is defined on serine and threonine, so it
+does not cover the glutamate step.
