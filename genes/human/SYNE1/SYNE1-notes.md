@@ -46,3 +46,25 @@
   or mechanosensitive ion-channel activity row is present for SYNE1, and none should be added from the
   current evidence. The neuronal and muscle phenotypes are consequences of KASH-mediated nuclear
   anchorage and nuclear movement, not first-step mechanical detection.
+
+## 2026-12-18 Endothelial alignment under cyclic strain
+
+The December 12 assessment used a perturbation that disrupted several SUN–KASH links. A gene-specific
+knockdown now supports a proposed GO:0071260 cellular response to mechanical stimulus. Chancellor et al.
+observed that depleting nesprin-1 abolished endothelial reorientation during cyclic stretch
+[PMID:20655839]. They later identified possible contamination of the original cell line and repeated
+the alignment assay in primary human umbilical vein endothelial cells. After 18 hours of 10% uniaxial
+strain at 0.5 Hz, both control groups aligned perpendicular to the strain axis. The SYNE1-siRNA group
+lost that preference. The correction documents this repeat for alignment. The original traction and
+focal adhesion measurements have a different evidential status. [Author correction and figure](https://pmc.ncbi.nlm.nih.gov/articles/PMC3353004/)
+
+Anno et al. measured a different endpoint in stretched endothelial cells. Nesprin-1 depletion increased
+nuclear strain measured from cross-sectional images [PMID:22728879]. This supports load transmission
+through the nuclear-envelope anchor. Neither experiment measures tension on a particular splice
+isoform or establishes that nesprin-1 detects the applied force. The alignment response is a
+cell-specific consequence of the anchor activity and stays outside the core functions.
+
+The EMD review proposes the same cellular-response term from loading-induced emerin phosphorylation
+and nuclear stiffening [PMID:24609268]. The SUN1 mechanical-response projection instead rests on
+increased abundance in loaded rat tissue [PMID:24036726]. SYNE1 has its own human loss-of-function
+comparison under defined cyclic strain. The narrower claim is participation in endothelial alignment.

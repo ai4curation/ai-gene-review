@@ -9,7 +9,7 @@ verdict.
 
 Rows are then sorted into the disagreements worth a curator's time:
 
-* ``kept_but_fits_other``: the row is kept (ACCEPT or KEEP_AS_NON_CORE), the protein
+* ``kept_but_fits_other``: the row is kept (ACCEPT, KEEP_AS_NON_CORE or TOO_GENERAL), the protein
   fails its target families, and it passes a function-level family that is neither
   named for it nor carries an EC its UniProt record states, or one that carries a record
   EC while the record does not state the annotated EC.
@@ -61,7 +61,8 @@ REPO = HERE.parents[3]
 CACHE = Path(".cache")
 ORGANISMS = ["PSEPK", "ECOLI"]
 ELECTRONIC = {"IEA", "IBA"}
-KEPT = {"ACCEPT", "KEEP_AS_NON_CORE"}
+# TOO_GENERAL judges the term, never the claim (ActionEnum), so its rows are kept claims.
+KEPT = {"ACCEPT", "KEEP_AS_NON_CORE", "TOO_GENERAL"}
 REMOVED = {"REMOVE", "MARK_AS_OVER_ANNOTATED"}
 NAME_RE = re.compile(
     r"^DE\s+(?:RecName|AltName|SubName|Contains|Includes)?:?\s*Full=([^{;]+?)\s*[{;]",
