@@ -14,8 +14,14 @@ Re-review, December 2026 (second look; the earlier review had no history record)
 - `GO:0005975` carbohydrate metabolic process: the previous version proposed MODIFY to
   chitin catabolic process, which is already a row of its own. GO does not place chitin
   catabolism under `GO:0005975` at all (chitin is a carbohydrate *derivative*), so the
-  row is an over-reach of the InterPro family mapping, not a parent of the gene's
-  process.
+  specific row does not entail this one and TOO_GENERAL misfires; it is kept as
+  KEEP_AS_NON_CORE. (A draft of this re-review called it MARK_AS_OVER_ANNOTATED; that
+  cannot stand alongside keeping `GO:0000272`, which GO does place under `GO:0005975`.)
+- `GO:0004568`: the previous version's MODIFY to endochitinase activity is also dropped,
+  on both the InterPro and the new IBA row. InterPro2GO maps both GH19 signatures to
+  `GO:0004568` rather than to the child, and the PAINT node's term stops there as well, so
+  the endo claim would rest on the EC line — its own accepted row — rather than on this
+  row's evidence.
 
 ## Evidence state
 

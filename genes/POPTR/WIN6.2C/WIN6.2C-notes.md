@@ -44,7 +44,11 @@ while CHIB, WIN8 and WIN6.2B do. The GOA files and the tree agree.
 - `GO:0016787` and `GO:0016798` → TOO_GENERAL (were KEEP_AS_NON_CORE). Both are ancestors
   of the accepted `GO:0008843`.
 - `GO:0000272` stays KEEP_AS_NON_CORE rather than TOO_GENERAL: GO does not place chitin
-  catabolic process under it, so the specific row does not formally entail it.
+  catabolic process under it, so the specific row does not formally entail it. It is itself
+  under `GO:0005975`, which is why the sibling reviews keep that term as non-core too.
+- `GO:0004568` stays ACCEPT. A draft of this re-review modified it to endochitinase
+  activity; InterPro2GO maps IPR000726 to `GO:0004568` and not to the child, so the endo
+  claim belongs on the EC row, which this review accepts.
 
 ## Not touched
 

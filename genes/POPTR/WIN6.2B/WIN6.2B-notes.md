@@ -33,9 +33,15 @@ marks a genuine pseudoenzyme (At2g43600). It is not one.
   three reviews in this batch. Substrate engagement by a dedicated hevein domain is part
   of how a chitinase works on insoluble chitin, not a peripheral property.
 - `GO:0016998`: ACCEPT → KEEP_AS_NON_CORE, same consistency argument from the other side.
-- `GO:0005975`: KEEP_AS_NON_CORE → MARK_AS_OVER_ANNOTATED. GO does not place chitin
-  catabolism under carbohydrate metabolic process, so the row is not redundant with the
-  chitin term as the old reason claimed; it is a family-signature over-reach.
+- `GO:0005975`: kept at KEEP_AS_NON_CORE, with a corrected reason. GO does not place
+  chitin catabolism under carbohydrate metabolic process, so the row is not redundant with
+  the chitin term as the old reason claimed; but it is still true of the chemistry, and
+  `GO:0000272`, which GO does place under it, is kept elsewhere in this batch, so faulting
+  it as an over-annotation (as a draft of this re-review did) would be incoherent.
+- `GO:0004568`: MODIFY to endochitinase activity dropped on both the InterPro and the new
+  IBA row. InterPro2GO maps both GH19 signatures to `GO:0004568`, and the PAINT node's term
+  stops there too, so the deeper term would rest on the EC line, which has its own accepted
+  row.
 - The quotes taken from `WIN6.2B-deep-research-openai.md` were replaced. That file is a
   short curation-advice note with no primary data about this protein; it is retained
   verbatim, and its nature is recorded in its `reference_review`.

@@ -49,12 +49,18 @@ inferred rather than read from a curation note. No annotation depends on it.
 
 ## Smaller changes
 
-- `GO:0004568` ACCEPT → MODIFY to endochitinase activity, matching the three poplar
-  reviews in this batch; the new IBA row for the same term is treated the same way.
-- `GO:0005975` stays MARK_AS_OVER_ANNOTATED, but for a checked reason: GO does not place
-  chitin catabolism under carbohydrate metabolic process (chitin is a carbohydrate
-  *derivative*), so the row is a family-signature over-reach, not a true parent.
-- `GO:0000272` MODIFY → KEEP_AS_NON_CORE, for the same hierarchy reason.
+- `GO:0004568` stays ACCEPT on both rows (the InterPro row and the new IBA row). An
+  earlier draft of this re-review modified them to endochitinase activity; InterPro2GO
+  maps both GH19 signatures to `GO:0004568` and not to the child, and the PAINT node's own
+  term stops there too, so the deeper term would have rested on evidence from the EC line
+  and the assay — which is its own accepted row. The 2026-11-14 maintainer ruling excludes
+  that use of MODIFY.
+- `GO:0005975` MARK_AS_OVER_ANNOTATED → KEEP_AS_NON_CORE, and `GO:0000272` stays
+  KEEP_AS_NON_CORE. GO does not place chitin catabolism under either (chitin is a
+  carbohydrate *derivative*), so neither is entailed by the accepted chitin row and
+  TOO_GENERAL misfires — but `GO:0000272` **is** under `GO:0005975`, so keeping the child
+  while faulting the parent was incoherent. Both are true of the enzyme's chemistry and
+  both are kept as non-core.
 - The gene model identifier in the description is updated to Zm00001eb425600 (Ctb1).
 
 ## Residues
