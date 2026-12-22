@@ -1,6 +1,6 @@
-# Vendored, unmodified copy of the gemgo GeneFunctionSet schema.
-# Source: https://github.com/cmungall/gemgo src/gemgo/schema/gene_function.yaml
-# gemgo commit: e6e4b6546678f2b232405c3c5f908eb45e60b814
+# Vendored, unmodified copy of the gemgo GeneFunctionSet schema (version 0.2.0).
+# Source: https://github.com/ai4curation/gemgo src/gemgo/schema/gene_function.yaml
+# gemgo commit: bc0b28c13f1c2e45808cabb7791be10d1911a2aa
 # Do not edit here: change the schema in gemgo and re-vendor it.
 id: https://github.com/cmungall/gemgo/schema/gene_function
 name: gene_function
@@ -16,7 +16,7 @@ description: >-
   consumer can select one source (for example UniProt alone) or the
   reconciled view.
 license: MIT
-version: 0.1.0
+version: 0.2.0
 prefixes:
   linkml: https://w3id.org/linkml/
   gemgo: https://github.com/cmungall/gemgo/schema/
@@ -77,11 +77,20 @@ classes:
       symbol: {}
       gene_ids:
         multivalued: true
+        pattern: "^(OLN|ORF|NCBIGene|FlyBase|ENSEMBL|SGD|PomBase|symbol):.+$"
         description: >-
-          Other identifiers that metabolic models use for this gene, as CURIEs
-          (ordered locus names, systematic names, NCBIGene, FlyBase, Ensembl).
+          Identifiers that metabolic models use for this gene, as CURIEs:
+          OLN (UniProt ordered locus name, such as b0004 or YGR240C), ORF
+          (UniProt ORF name, such as PomBase systematic ids and fly CG
+          numbers), NCBIGene, FlyBase, ENSEMBL (gene id, version stripped),
+          SGD, PomBase, symbol (the gene symbol).
       review:
         description: Path or URL of the gene review this record draws on, if any.
+      reviewed:
+        range: boolean
+        description: >-
+          True when a gene review contributed to the record, so that statuses
+          other than UNREVIEWED are meaningful.
       activities:
         range: Activity
         multivalued: true
@@ -102,9 +111,15 @@ classes:
         description: GO molecular function term.
       reactions:
         multivalued: true
-        description: Rhea reaction CURIEs, as master (undirected) identifiers.
+        pattern: "^RHEA:[0-9]+$"
+        description: >-
+          Rhea reaction CURIEs, as master (undirected) identifiers. Rhea
+          compound identifiers (RHEA-COMP) are not reactions and never belong
+          here.
       ec_numbers:
         multivalued: true
+        pattern: "^EC:[0-9]+\\.([0-9]+|-)\\.([0-9]+|-)\\.(n?[0-9]+|-)$"
+        description: EC numbers as CURIEs, such as EC:4.2.3.1 or EC:4.1.1.-.
       qualifier:
         range: ActivityQualifierEnum
         description: >-
@@ -145,6 +160,11 @@ classes:
       term:
         range: Term
         required: true
+      qualifier:
+        range: LocationQualifierEnum
+        description: >-
+          The relation of the annotation. Consumers that compare locations
+          usually leave out COLOCALIZES_WITH.
       status:
         range: CurationStatusEnum
       support:
@@ -159,7 +179,9 @@ classes:
         range: SourceEnum
         required: true
       evidence_code:
-        description: GO evidence code or ECO CURIE.
+        description: >-
+          GO evidence code (IDA, IEA, ...) or ECO CURIE, as the source gives it.
+          Consumers that select experimental evidence must accept both forms.
       reference:
         description: Reference CURIE (PMID, GO_REF, DOI).
       record:
@@ -187,6 +209,12 @@ enums:
       ENABLES: {}
       CONTRIBUTES_TO:
         description: Part of a complex that has the activity.
+  LocationQualifierEnum:
+    permissible_values:
+      LOCATED_IN: {}
+      PART_OF: {}
+      IS_ACTIVE_IN: {}
+      COLOCALIZES_WITH: {}
   ParticipantRoleEnum:
     permissible_values:
       INPUT: {}

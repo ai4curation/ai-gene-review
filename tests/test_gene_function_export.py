@@ -138,12 +138,23 @@ def test_core_function_maps_through_rhea2go(genes: dict) -> None:
 
 def test_locations_and_modify(genes: dict) -> None:
     gene = genes["UniProtKB:P00001"]
-    locs = {loc["term"]["id"]: loc for loc in gene["locations"]}
-    assert sources(locs["GO:0005737"]) == ["GOA", "UNIPROT_SUBCELLULAR_LOCATION"]
-    assert locs["GO:0005737"]["status"] == "REMOVED"
-    assert sources(locs["GO:0005829"]) == ["AIGR_REVIEW"]
-    assert locs["GO:0005829"]["status"] == "ASSERTED"
+    locs = {(loc["term"]["id"], loc["qualifier"]): loc for loc in gene["locations"]}
+    assert set(locs) == {
+        ("GO:0005737", "LOCATED_IN"),
+        ("GO:0005829", "LOCATED_IN"),
+        ("GO:0005829", "COLOCALIZES_WITH"),
+    }
+    cytoplasm = locs[("GO:0005737", "LOCATED_IN")]
+    assert sources(cytoplasm) == ["GOA", "UNIPROT_SUBCELLULAR_LOCATION"]
+    assert cytoplasm["status"] == "REMOVED"
+    cytosol = locs[("GO:0005829", "LOCATED_IN")]
+    assert sources(cytosol) == ["AIGR_REVIEW"]
+    assert cytosol["status"] == "ASSERTED"
+    # A colocalizes_with GOA row is kept, tagged, and not merged with located_in.
+    coloc = locs[("GO:0005829", "COLOCALIZES_WITH")]
+    assert sources(coloc) == ["GOA"]
     assert gene["review"] == "genes/TEST/abc/abc-ai-review.yaml"
+    assert gene["reviewed"] is True
 
 
 def test_gocam_activity(genes: dict) -> None:
@@ -163,6 +174,7 @@ def test_gocam_activity(genes: dict) -> None:
     ]
     assert act["status"] == "UNREVIEWED"
     assert "review" not in gene
+    assert gene["reviewed"] is False
 
 
 def test_summary(gfs: dict) -> None:

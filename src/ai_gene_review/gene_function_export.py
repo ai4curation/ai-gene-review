@@ -805,6 +805,26 @@ def qualifier_enum(q: str) -> str:
     return "CONTRIBUTES_TO" if q == "contributes_to" else "ENABLES"
 
 
+LOCATION_QUALIFIERS = {
+    "located_in": "LOCATED_IN",
+    "part_of": "PART_OF",
+    "is_active_in": "IS_ACTIVE_IN",
+    "colocalizes_with": "COLOCALIZES_WITH",
+}
+
+
+def location_qualifier(q: Optional[str]) -> str:
+    """Map a GO cellular-component qualifier to the location qualifier.
+
+    Sources that state no relation (UniProt subcellular location, core-function
+    locations) are ``LOCATED_IN``.
+
+    >>> location_qualifier("colocalizes_with"), location_qualifier(None)
+    ('COLOCALIZES_WITH', 'LOCATED_IN')
+    """
+    return LOCATION_QUALIFIERS.get(q or "", "LOCATED_IN")
+
+
 class GeneBuilder:
     """Accumulates the activities and locations of one gene product."""
 
@@ -813,7 +833,7 @@ class GeneBuilder:
         self.go = go
         self.rhea = rhea
         self.activities: dict[tuple[Any, ...], dict[str, Any]] = {}
-        self.locations: dict[str, dict[str, Any]] = {}
+        self.locations: dict[tuple[str, str], dict[str, Any]] = {}
         self.review: Optional[str] = None
         self.mf_status: dict[str, Optional[str]] = {}
         self.cc_status: dict[str, Optional[str]] = {}
@@ -837,10 +857,13 @@ class GeneBuilder:
             self.activities[key] = act
         return self.activities[key]
 
-    def location(self, tid: str) -> dict[str, Any]:
-        if tid not in self.locations:
-            self.locations[tid] = {"term": term(tid, self.go), "support": []}
-        return self.locations[tid]
+    def location(self, tid: str, qualifier: str = "LOCATED_IN") -> dict[str, Any]:
+        """The location for a term and qualifier; locations with different
+        qualifiers are kept apart, as activities are."""
+        key = (tid, qualifier)
+        if key not in self.locations:
+            self.locations[key] = {"term": term(tid, self.go), "support": []}
+        return self.locations[key]
 
     def add_uniprot(self, locations_go: dict[str, list[str]]) -> None:
         acc = self.entry.accession
@@ -907,7 +930,8 @@ class GeneBuilder:
             )
             _add_support(act["support"], sup)
         elif row.aspect == "C":
-            _add_support(self.location(row.term)["support"], sup)
+            loc = self.location(row.term, location_qualifier(row.qualifier))
+            _add_support(loc["support"], sup)
 
     def add_gocam(self, ga: GoCamActivity) -> None:
         act = self.activity(
@@ -955,7 +979,8 @@ class GeneBuilder:
                 )
                 _add_support(act["support"], sup)
             else:
-                _add_support(self.location(st.term)["support"], sup)
+                loc = self.location(st.term, location_qualifier(st.qualifier))
+                _add_support(loc["support"], sup)
         self.mf_status = {t: best_status(s) for t, s in mf.items()}
         self.cc_status = {t: best_status(s) for t, s in cc.items()}
 
@@ -977,12 +1002,12 @@ class GeneBuilder:
             act["status"] = self.status(tid, self.mf_status)
             acts.append({k: v for k, v in act.items() if v not in ([], None)})
         locs = []
-        for tid, loc in self.locations.items():
-            loc["status"] = self.status(tid, self.cc_status)
+        for (tid, qualifier), loc in self.locations.items():
             locs.append(
                 {
                     "term": loc["term"],
-                    "status": loc["status"],
+                    "qualifier": qualifier,
+                    "status": self.status(tid, self.cc_status),
                     "support": loc["support"],
                 }
             )
@@ -993,6 +1018,7 @@ class GeneBuilder:
             rec["gene_ids"] = self.entry.gene_ids
         if self.review:
             rec["review"] = self.review
+        rec["reviewed"] = self.review is not None
         if acts:
             rec["activities"] = acts
         if locs:
