@@ -504,6 +504,13 @@ def main() -> None:
         )
         return e.get("sequence", {}).get("value") == full[an]
 
+    def entry_type(an: str) -> str:
+        """UniProt entry type as served (``Inactive`` for a deleted entry)."""
+        e = get_json(
+            f"{UNIPROT}/{acc[an]}.json", f"uniprot-{acc[an]}.json", ok_missing=True
+        )
+        return e.get("entryType", "not found")
+
     def pairwise_agrees(an: str) -> bool:
         fam = " ".join(own(an, col) for _, col in strict).replace("?", "")
         return pairwise_site(an) == fam
@@ -533,7 +540,8 @@ def main() -> None:
             candidates.append(an)
         w(
             f"  {ptn[an]} {org[an]} UniProtKB:{acc[an]} {sf[an]}: lost {' '.join(all_lost)}; metal ligands "
-            f"lost {len(m_lost)}; current UniProt sequence {c2}; pairwise agrees {c3}: {verdict}"
+            f"lost {len(m_lost)}; UniProt entry type {entry_type(an)}; current UniProt sequence {c2}; "
+            f"pairwise agrees {c3}: {verdict}"
         )
     w(
         f"candidates: {len(candidates)}: "
