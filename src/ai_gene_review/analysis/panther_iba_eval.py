@@ -102,6 +102,10 @@ NOTES = [
     "reviewed_on is the date a review file was first committed; its actions may have "
     "changed later.",
     "A row PAINT kept after we flagged it is no evidence either way.",
+    "REMOVED includes terms absent from the whole new GAF that GO reports live; a merged "
+    "GO id that resolves to its successor's live label lands there too.",
+    "drop_events keys on the full set of old PTN nodes, so it is an upper bound on the "
+    "number of PAINT changes.",
 ]
 BASELINE_GROUP = "ACCEPT"
 FLAG_GROUPS = ("REMOVE", "MARK_AS_OVER_ANNOTATED")
@@ -569,7 +573,7 @@ def score(rows: List[ReviewedRow]) -> Dict[str, Any]:
             "drop_rate": round(rate, 4),
             "excluded": dict(excluded.get(group, {})),
         }
-        if group != BASELINE_GROUP and base_n:
+        if group != BASELINE_GROUP and base_n and n:
             entry["rate_difference_vs_accept"] = round(rate - dropped(base) / base_n, 4)
             entry["relative_risk_vs_accept"] = relative_risk(
                 dropped(c), n, dropped(base), base_n
@@ -664,15 +668,13 @@ def summary_table(report: Mapping) -> str:
                 cells.append("—")
                 continue
             rr = e.get("relative_risk_vs_accept")
-            rr_txt = (
-                ""
-                if g == BASELINE_GROUP
-                else (
-                    f", RR {rr['rr']} [{rr['ci_low']}–{rr['ci_high']}]"
-                    if rr
-                    else ", RR n/a"
-                )
-            )
+            diff = e.get("rate_difference_vs_accept")
+            if rr:
+                rr_txt = f", RR {rr['rr']} [{rr['ci_low']}–{rr['ci_high']}]"
+            elif diff is not None:
+                rr_txt = f", RR n/a, {100 * diff:+.2f} pts vs ACCEPT"
+            else:
+                rr_txt = ""
             cells.append(
                 f"{e['dropped']}/{e['scored']} ({100 * e['drop_rate']:.2f}%{rr_txt};"
                 f" {e['drop_events']} events)"

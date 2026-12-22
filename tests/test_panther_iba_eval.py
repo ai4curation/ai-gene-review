@@ -271,7 +271,10 @@ def test_cli_writes_reports(repo: Path) -> None:
     }
     assert len(report["flagged_rows_dropped_by_paint"]) == 3
     assert report["notes"]
-    assert "| REMOVE |" in Path(f"{stem}.md").read_text()
+    md = Path(f"{stem}.md").read_text()
+    assert "| REMOVE |" in md
+    # No ACCEPT row was dropped, so the table falls back to the rate difference.
+    assert "RR n/a, +100.00 pts vs ACCEPT" in md
 
 
 @pytest.mark.parametrize(

@@ -5394,7 +5394,10 @@ def panther_iba_eval(
 
     repo_root = output_dir or Path.cwd()
     snapshots = [Snapshot.parse(old), Snapshot.parse(new)]
-    if snapshots[0].date >= snapshots[1].date:
+    if (snapshots[0].date, float(snapshots[0].release)) >= (
+        snapshots[1].date,
+        float(snapshots[1].release),
+    ):
         raise typer.BadParameter(f"OLD ({old}) must be an earlier snapshot than NEW ({new})")
     cache = repo_root / ".cache" / "panther"
     rows = load_reviewed_rows(repo_root)
