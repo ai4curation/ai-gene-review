@@ -706,6 +706,9 @@ Validation deliberately treats the two sources of GO term ids differently:
   `molecular_function`, `contributes_to_molecular_function`, `locations`, and `in_complex`
   slots are bound to dynamic enums (branch-reachability). A wrong-branch term — e.g. a
   cellular-component term placed in `molecular_function` — is a blocking `❌ ERROR`.
+  `locations` takes descendants of `GO:0110165` cellular anatomical entity or `GO:0044423`
+  virion component (GORULE:0000061: both take located_in/is_active_in), never a complex
+  (`GO:0032991`, which goes in `in_complex`).
 
 Rule of thumb: machine-sourced ids are trusted (other deterministic steps guarantee they
 are real GOA terms); author-supplied ids are checked hard.
