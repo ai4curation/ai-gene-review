@@ -124,8 +124,8 @@ except the two generic protein-binding rows:
   Both are cDNA-derived (PubMed:14702039) with no measured activity, so neither
   carries an annotation.
 - **4 `suggested_questions` and 3 `suggested_experiments` added** (previously
-  absent). All are genuine wet-lab gaps: are T637/S648 (by-similarity phospho
-  sites) real in human tissue; are the hepatic and epidermal enzyme pools
+  absent). All are genuine wet-lab gaps: are the by-similarity phospho sites real
+  in human tissue; are the hepatic and epidermal enzyme pools
   regulated separately; are isoforms 2/3 inert or dominant-negative; and is the
   RPS19BP1 interaction reproducible by low-throughput methods.
 
