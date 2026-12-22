@@ -10,7 +10,7 @@ Reactome includes human kinectin by accession in both substrate sets of its FAM2
 
 ## Plasma membrane annotation
 
-The localization figure uses endogenous mouse NIH3T3 cells and COS cells expressing full-length or truncated human kinectin. The authors report on page 165, “As shown in Figure 8, a perinuclear, ER-like immunofluorescence pattern can be detected.” On page 168 they describe the 160-kDa human and chicken kinectins as appearing restricted to the ER. Figure 8 provides evidence for the ER location. Contact between peripheral ER and a focal adhesion in later work does not establish insertion of KTN1 into the plasma membrane. [Fütterer et al., pp. 165–168](https://pmc.ncbi.nlm.nih.gov/articles/PMC275826/?page=6)
+The localization figure uses endogenous mouse NIH3T3 cells and COS cells expressing full-length or truncated human kinectin. The authors report on page 165, “As shown in Figure 8, a perinuclear, ER-like immunofluorescence pattern can be detected.” On page 168 they describe the 160-kDa human and chicken kinectins as appearing restricted to the ER. Figure 8 provides evidence for the ER location. Contact between peripheral ER and a focal adhesion in later work does not establish insertion of KTN1 into the plasma membrane. [Fütterer et al., pp. 165–168](https://pmc.ncbi.nlm.nih.gov/articles/PMC275826/?page=5)
 
 ## Splice forms and motor recruitment
 
