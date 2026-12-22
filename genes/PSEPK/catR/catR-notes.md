@@ -19,3 +19,13 @@ The [GO:0032993 comment](https://www.ebi.ac.uk/QuickGO/term/GO:0032993), checked
 ## Acquisition and limits
 
 Existing provider output was reused, not regenerated. FEBA retrieval was unavailable and produced no artifact; this is not evidence of no fitness phenotype. No IBA rows are present. No additional ligand-binding, dimerization, autorepression or pathway-execution annotation is proposed. Unresolved provider claims remain explicitly bounded in reference_review.
+
+## PR #9223 follow-up — ontology scope query
+
+The GO:0032993 comment retrieved from [QuickGO](https://www.ebi.ac.uk/QuickGO/term/GO:0032993) on 2026-12-21 is:
+
+> Note that this term is intended to classify complexes that have DNA as one of the members of the complex, that is, the complex does not exist if DNA is not present. Protein complexes that interact with DNA e.g. transcription factor complexes should not be classified here.
+
+The three CollecTF rows now carry WRONG_TERM / PROBABLE / CHECK queries addressed to CollecTF (resource OTHER because the current enum has no dedicated CollecTF value). The TreeGrafter row carries a separate PANTHER query. These are unreported scope questions, not confirmed correction notices. CollecTF's bundled binding-site annotations are deliberate practice; the proposed CC interpretation should be considered across sources and sibling reviews. The same issue is relevant to the COLLECTF_EVALUATION project and is recorded in this batch page rather than silently changing other genes.
+
+No new cytoplasm annotation is added simply to fill an aspect. The sources reviewed establish DNA-binding regulation, but no independent localization assay for native KT2440 CatR was verified. A cellular-component gap does not undermine the supported molecular function. The 1997 binding row now quotes the footprint caption alone; the activation excerpt remains on activation claims.
