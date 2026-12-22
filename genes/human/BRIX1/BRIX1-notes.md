@@ -15,3 +15,9 @@ The cellular BRIX1 study links pre-rRNA processing to formation of PeBoW (PMID:3
 ## PAINT transfer
 
 The root gains for large-subunit assembly and nucleolus each have seeds in both daughter branches. Arabidopsis BRX1-1 and BRX1-2 both participate in pre-60S maturation (PMID:25605960). The RNA-binding gain has a single yeast seed. The frog and human results independently support transfer to human, while the plant pre-60S association does not resolve a direct RNA interface. The family review leaves the root placement open. No PAINT edit is requested.
+
+## RNA-binding screens and the p53 response
+
+The GOA curators assign BRIX1 to the HeLa and embryonic kidney RNA capture screens. The available abstracts do not identify its RNA ligand. Model 8FKP independently places human BRIX1 against 28S rRNA. The generic RNA-binding rows therefore add no substrate information beyond rRNA binding. [PMID:22658674; PMID:22681889; PMID:37410842]
+
+In the cancer-cell study, BRIX1 depletion impaired pre-rRNA processing, increased binding of RPL5/RPL11 to MDM2 and activated p53 during nucleolar stress. This is a downstream response to impaired ribosome biogenesis in the tested cells. It does not establish a direct p53-regulatory activity for BRIX1, so no additional core function is proposed. [PMID:39475053]

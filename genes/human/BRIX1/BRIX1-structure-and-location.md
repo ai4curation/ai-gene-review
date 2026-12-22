@@ -12,9 +12,17 @@ Ribosome biogenesis protein BRX1 homolog | SO | 41
 
 BRIX1 chain SO contacts 28S rRNA chain L3 across 60 residue–nucleotide pairs and EBP2 chain SN across 101 residue pairs. The same cutoff gives 0 pairs with 5.8S chain L1. Counts use unique author-residue pairs with at least one pair of modeled non-hydrogen ATOM coordinates within 4.0 angstroms, positive occupancy, model 1. These counts describe the deposited structure; they do not measure affinity.
 
+To reproduce these counts, run the following from the repository root on the downloaded, checksum-verified mmCIF file.
+
+```bash
+python genes/human/BRIX1/BRIX1-bioinformatics/contacts.py 8FKP.cif.gz
+```
+
 Human Protein Atlas ENSG00000113460, cellExpression summary, https://www.proteinatlas.org/ENSG00000113460.xml.
 
 Mainly localized to the nucleoli. In addition localized to the mitotic chromosome.
+
+HPA039614 is the antibody listed for BRIX1 cellular immunofluorescence. Its RRID in the Human Protein Atlas XML record is AB_10963698.
 
 Checked by codex on 2026-12-20.
 
