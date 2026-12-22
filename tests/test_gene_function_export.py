@@ -1,0 +1,204 @@
+"""Tests for the gemgo GeneFunctionSet exporter, on a small fixture."""
+
+import shutil
+from pathlib import Path
+
+import pytest
+import yaml
+from linkml.validator import validate
+from typer.testing import CliRunner
+
+from ai_gene_review import gene_function_export as gfe
+from ai_gene_review.cli import app
+
+DATA = Path(__file__).parent / "data" / "gene_function_export"
+CFG = gfe.TaxonConfig(1, "Test organism", "TEST")
+CACHE_NAMES = {
+    "uniprot": "uniprot_1.json",
+    "uniprot_locations": "uniprot_locations.tsv",
+    "goa": "goa_1_mf_cc.tsv",
+    "rhea_directions": "rhea-directions.tsv",
+    "rhea2go": "rhea2go.tsv",
+    "rhea2ec": "rhea2ec.tsv",
+    "go": "go-basic.obo",
+}
+
+
+def fixture_inputs() -> gfe.InputFiles:
+    return gfe.InputFiles(
+        uniprot=DATA / "uniprot.json",
+        uniprot_locations=DATA / "uniprot_locations.tsv",
+        goa=DATA / "goa.tsv",
+        rhea_directions=DATA / "rhea-directions.tsv",
+        rhea2go=DATA / "rhea2go.tsv",
+        rhea2ec=DATA / "rhea2ec.tsv",
+        go=DATA / "go.obo",
+    )
+
+
+@pytest.fixture(scope="module")
+def gfs() -> dict:
+    return gfe.build_gene_function_set(
+        CFG,
+        fixture_inputs(),
+        DATA / "genes" / "TEST",
+        DATA / "gocams",
+        repo_root=DATA,
+    )
+
+
+@pytest.fixture(scope="module")
+def genes(gfs: dict) -> dict:
+    return {g["id"]: g for g in gfs["genes"]}
+
+
+def activity(gene: dict, mf: str | None, qualifier: str = "ENABLES") -> dict:
+    hits = [
+        a
+        for a in gene.get("activities", [])
+        if (a.get("molecular_function") or {}).get("id") == mf
+        and a["qualifier"] == qualifier
+    ]
+    assert len(hits) == 1, hits
+    return hits[0]
+
+
+def sources(item: dict) -> list[str]:
+    return sorted(s["source"] for s in item["support"])
+
+
+def test_conforms_to_schema(gfs: dict) -> None:
+    report = validate(gfs, str(gfe.SCHEMA_PATH), "GeneFunctionSet")
+    assert not report.results, [r.message for r in report.results]
+
+
+def test_gene_ids(genes: dict) -> None:
+    assert genes["UniProtKB:P00001"]["gene_ids"] == [
+        "OLN:b0001",
+        "NCBIGene:100",
+        "symbol:abc",
+    ]
+    assert genes["UniProtKB:Q00002"]["gene_ids"] == [
+        "ORF:CG0002",
+        "FlyBase:FBgn0000002",
+        "ENSEMBL:ENSG01",
+        "symbol:xyz",
+    ]
+
+
+def test_uniprot_and_goa_merge_on_same_reactions_and_term(genes: dict) -> None:
+    act = activity(genes["UniProtKB:P00001"], "GO:0000001")
+    assert act["reactions"] == ["RHEA:10000"]  # directional 10001 -> master
+    assert act["ec_numbers"] == ["EC:1.1.1.1"]
+    assert sources(act) == ["AIGR_REVIEW", "GOA", "GOA", "UNIPROT_CATALYTIC_ACTIVITY"]
+    goa = {s["reference"]: s for s in act["support"] if s["source"] == "GOA"}
+    assert goa["GO_REF:0000003"]["derived_from_uniprot"] is True
+    assert goa["PMID:1"]["derived_from_uniprot"] is False
+    assert goa["PMID:1"]["review_action"] == "ACCEPT"
+    assert "review_action" not in goa["GO_REF:0000003"]
+    assert act["status"] == "ASSERTED"
+
+
+def test_protein_name_ec_without_catalytic_activity(genes: dict) -> None:
+    act = activity(genes["UniProtKB:P00001"], None)
+    assert act["ec_numbers"] == ["EC:3.3.3.3"]
+    assert "reactions" not in act
+    assert sources(act) == ["UNIPROT_CATALYTIC_ACTIVITY"]
+
+
+def test_goa_qualifiers_not_rows_and_removed(genes: dict) -> None:
+    gene = genes["UniProtKB:P00001"]
+    terms = {(a.get("molecular_function") or {}).get("id") for a in gene["activities"]}
+    assert "GO:0000002" not in terms  # NOT row dropped, negated review row skipped
+    contrib = activity(gene, "GO:0000003", "CONTRIBUTES_TO")
+    assert contrib["status"] == "UNREVIEWED"
+    removed = activity(gene, "GO:0000004")
+    assert removed["status"] == "REMOVED"
+    assert removed["support"][0]["review_action"] == "REMOVE"
+
+
+def test_core_function_maps_through_rhea2go(genes: dict) -> None:
+    act = activity(genes["UniProtKB:P00001"], "GO:0000005")
+    assert act["reactions"] == ["RHEA:20000"]
+    assert act["ec_numbers"] == ["EC:2.2.2.2"]
+    assert act["support"][0]["review_action"] == "CORE_FUNCTION"
+    assert act["status"] == "ASSERTED"
+
+
+def test_locations_and_modify(genes: dict) -> None:
+    gene = genes["UniProtKB:P00001"]
+    locs = {loc["term"]["id"]: loc for loc in gene["locations"]}
+    assert sources(locs["GO:0005737"]) == ["GOA", "UNIPROT_SUBCELLULAR_LOCATION"]
+    assert locs["GO:0005737"]["status"] == "REMOVED"
+    assert sources(locs["GO:0005829"]) == ["AIGR_REVIEW"]
+    assert locs["GO:0005829"]["status"] == "ASSERTED"
+    assert gene["review"] == "genes/TEST/abc/abc-ai-review.yaml"
+
+
+def test_gocam_activity(genes: dict) -> None:
+    gene = genes["UniProtKB:Q00002"]
+    act = activity(gene, "GO:0000005")
+    assert act["participants"] == [
+        {"chemical": "CHEBI:15377", "label": "water", "role": "INPUT"}
+    ]
+    assert act["occurs_in"] == [{"id": "GO:0005829", "label": "cytosol"}]
+    assert act["support"] == [
+        {
+            "source": "GOCAM",
+            "evidence_code": "ECO:0000314",
+            "reference": "PMID:3",
+            "record": "gomodel:m1|gomodel:m1/a1",
+        }
+    ]
+    assert act["status"] == "UNREVIEWED"
+    assert "review" not in gene
+
+
+def test_summary(gfs: dict) -> None:
+    summary = gfe.summarize(gfs)
+    assert summary["genes"] == 2
+    assert summary["genes_reviewed"] == 1
+    assert summary["activity_supports"]["GOCAM"] == 1
+
+
+def test_cli_uses_cached_inputs(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    cache = tmp_path / "cache"
+    cache.mkdir()
+    for key, name in CACHE_NAMES.items():
+        shutil.copy(getattr(fixture_inputs(), key), cache / name)
+    monkeypatch.setitem(gfe.TAXA, 1, CFG)
+    out = tmp_path / "1.yaml"
+    result = CliRunner().invoke(
+        app,
+        [
+            "export-gene-functions",
+            "--taxon",
+            "1",
+            "-o",
+            str(out),
+            "--cache-dir",
+            str(cache),
+            "--genes-root",
+            str(DATA / "genes"),
+            "--gocam-dir",
+            str(DATA / "gocams"),
+        ],
+    )
+    assert result.exit_code == 0, result.output
+    written = yaml.safe_load(out.read_text())
+    assert len(written["genes"]) == 2
+    names = {s["name"] for s in written["sources"]}
+    assert {"UniProtKB", "GOA (QuickGO)", "GO go-basic"} <= names
+    go_source = next(s for s in written["sources"] if s["name"] == "GO go-basic")
+    assert go_source["version"] == "releases/2026-01-01"
+    assert len(go_source["sha256"]) == 64
+
+
+def test_cli_rejects_unknown_taxon(tmp_path: Path) -> None:
+    result = CliRunner().invoke(
+        app,
+        ["export-gene-functions", "--taxon", "424242", "-o", str(tmp_path / "x.yaml")],
+    )
+    assert result.exit_code == 1
