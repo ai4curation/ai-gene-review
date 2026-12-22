@@ -118,7 +118,7 @@ def test_flybase_table_adds_missing_flybase_ids(tmp_path: Path) -> None:
         fh.write((DATA / "fbgn_NAseq_Uniprot.tsv").read_text())
     assert gfe.load_flybase_uniprot(table) == {
         "P00001": ["FlyBase:FBgn0000001"],  # the Dsim row is ignored
-        "Q00002": ["FlyBase:FBgn0000002"],
+        "Q00002": ["FlyBase:FBgn0000002", "FlyBase:FBgn0000003"],
     }
     inputs = fixture_inputs()
     inputs.flybase_uniprot = table
@@ -138,8 +138,74 @@ def test_flybase_table_adds_missing_flybase_ids(tmp_path: Path) -> None:
         "FlyBase:FBgn0000001",
         "symbol:abc",
     ]
-    assert ids["UniProtKB:Q00002"].count("FlyBase:FBgn0000002") == 1
-    assert stats.flybase_ids_added == 1
+    # FlyBase also maps Q00002 to a second gene: both kept, UniProt's first.
+    assert ids["UniProtKB:Q00002"] == [
+        "ORF:CG0002",
+        "FlyBase:FBgn0000002",
+        "ENSEMBL:ENSG01",
+        "FlyBase:FBgn0000003",
+        "symbol:xyz",
+    ]
+    assert stats.flybase_ids_added == 2
+    assert stats.flybase_uniprot_disagreements == 1
+    # The added FBgn joins the GO-CAM activity enabled by FB:FBgn0000001
+    # (as for ArgRS-m, A0A0B4KFA0 / FBgn0037526, which UniProt does not link).
+    gene = {g["id"]: g for g in built["genes"]}["UniProtKB:P00001"]
+    gocam = [
+        s for s in activity(gene, "GO:0000001")["support"] if s["source"] == "GOCAM"
+    ]
+    assert [s["record"] for s in gocam] == ["gomodel:m1|gomodel:m1/a3"]
+
+
+def test_flybase_table_without_table_misses_gocam(genes: dict) -> None:
+    """Without the table, P00001 has no FlyBase id and the a3 join is absent."""
+    act = activity(genes["UniProtKB:P00001"], "GO:0000001")
+    assert "GOCAM" not in sources(act)
+
+
+def write_gz(path: Path, text: str) -> Path:
+    with gzip.open(path, "wt") as fh:
+        fh.write(text)
+    return path
+
+
+def test_flybase_table_columns_found_by_header(tmp_path: Path) -> None:
+    header = (
+        "## UniprotKB/Swiss-Prot/TrEMBL_accession\tprimary_FBgn#\torganism_abbreviation"
+    )
+    text = "## gene_symbol\t" + header[3:] + "\nabc\tP1\tFBgn1\tDmel\n"
+    table = write_gz(tmp_path / "reordered.tsv.gz", text)
+    assert gfe.load_flybase_uniprot(table) == {"P1": ["FlyBase:FBgn1"]}
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "## gene_symbol\torganism_abbreviation\tFBgn\tuniprot\nabc\tDmel\tFBgn1\tP1\n",
+        "abc\tDmel\tFBgn1\tX\tY\tP1\n",
+    ],
+    ids=["renamed-columns", "no-header"],
+)
+def test_flybase_table_layout_change_fails(tmp_path: Path, text: str) -> None:
+    table = write_gz(tmp_path / "bad.tsv.gz", text)
+    with pytest.raises(ValueError):
+        gfe.load_flybase_uniprot(table)
+
+
+def test_flybase_table_wiring(tmp_path: Path) -> None:
+    """Only the fly uses the table; fetch_inputs records its release."""
+    assert [t for t, c in gfe.TAXA.items() if c.flybase_table] == [7227]
+    for key, name in CACHE_NAMES.items():
+        shutil.copy(getattr(fixture_inputs(), key), tmp_path / name)
+    fname = f"fbgn_NAseq_Uniprot_fb_{gfe.FLYBASE_RELEASE}.tsv.gz"
+    write_gz(tmp_path / fname, (DATA / "fbgn_NAseq_Uniprot.tsv").read_text())
+    cfg = gfe.TaxonConfig(1, "Test organism", "TEST", flybase_table=True)
+    inputs, srcs = gfe.fetch_inputs(cfg, tmp_path)
+    assert inputs.flybase_uniprot == tmp_path / fname
+    fb = next(s for s in srcs if s["name"] == "FlyBase fbgn_NAseq_Uniprot")
+    assert fb["version"] == f"FB{gfe.FLYBASE_RELEASE}"
+    side = yaml.safe_load(gfe.sidecar(tmp_path / fname).read_text())
+    assert side["version"] == f"FB{gfe.FLYBASE_RELEASE}"
 
 
 def test_protein_name_ec_without_catalytic_activity(genes: dict) -> None:
@@ -155,6 +221,9 @@ def test_goa_qualifiers_not_rows_and_removed(genes: dict) -> None:
     assert "GO:0000002" not in terms  # NOT row dropped, negated review row skipped
     contrib = activity(gene, "GO:0000003", "CONTRIBUTES_TO")
     assert contrib["status"] == "UNREVIEWED"
+    # A review judges a term under its own qualifier only.
+    other_qualifier = activity(gene, "GO:0000001", "CONTRIBUTES_TO")
+    assert other_qualifier["status"] == "UNREVIEWED"
     removed = activity(gene, "GO:0000004")
     assert removed["status"] == "REMOVED"
     assert removed["support"][0]["review_action"] == "REMOVE"
@@ -177,14 +246,16 @@ def test_locations_and_modify(genes: dict) -> None:
         ("GO:0005829", "COLOCALIZES_WITH"),
     }
     cytoplasm = locs[("GO:0005737", "LOCATED_IN")]
-    assert sources(cytoplasm) == ["GOA", "UNIPROT_SUBCELLULAR_LOCATION"]
-    assert cytoplasm["status"] == "REMOVED"
+    assert sources(cytoplasm) == ["GOA", "GOA", "UNIPROT_SUBCELLULAR_LOCATION"]
+    # MODIFY: the original term is over-annotated, the replacement asserted.
+    assert cytoplasm["status"] == "OVER_ANNOTATED"
     cytosol = locs[("GO:0005829", "LOCATED_IN")]
     assert sources(cytosol) == ["AIGR_REVIEW"]
     assert cytosol["status"] == "ASSERTED"
     # A colocalizes_with GOA row is kept, tagged, and not merged with located_in.
     coloc = locs[("GO:0005829", "COLOCALIZES_WITH")]
     assert sources(coloc) == ["GOA"]
+    assert coloc["status"] == "UNREVIEWED"  # the review judged located_in only
     assert gene["review"] == "genes/TEST/abc/abc-ai-review.yaml"
     assert gene["reviewed"] is True
 
@@ -209,11 +280,45 @@ def test_gocam_activity(genes: dict) -> None:
     assert gene["reviewed"] is False
 
 
+def test_gocam_isoform_folds_to_entry(genes: dict) -> None:
+    """A GO-CAM activity enabled by an isoform (P00001-2) joins the entry."""
+    act = activity(genes["UniProtKB:P00001"], "GO:0000005")
+    gocam = [s for s in act["support"] if s["source"] == "GOCAM"]
+    assert gocam == [
+        {
+            "source": "GOCAM",
+            "evidence_code": "ECO:0000314",
+            "reference": "PMID:6",
+            "record": "gomodel:m1|gomodel:m1/a4",
+        }
+    ]
+
+
+def test_subcell_go_ref_flagged_as_derived(genes: dict) -> None:
+    """GO_REF:0000044 (UniProtKB SubCell mapping) rows restate UniProt."""
+    loc = next(
+        loc
+        for loc in genes["UniProtKB:P00001"]["locations"]
+        if loc["term"]["id"] == "GO:0005737"
+    )
+    flags = {
+        s["reference"]: s["derived_from_uniprot"]
+        for s in loc["support"]
+        if s["source"] == "GOA"
+    }
+    assert flags == {"PMID:1": False, "GO_REF:0000044": True}
+    assert "GO_REF:0000043" in gfe.DERIVED_GO_REFS
+
+
+def test_generated_by_names_repository_version(gfs: dict) -> None:
+    assert not gfs["generated_by"].endswith(" 0.0.0")
+
+
 def test_summary(gfs: dict) -> None:
     summary = gfe.summarize(gfs)
     assert summary["genes"] == 2
     assert summary["genes_reviewed"] == 1
-    assert summary["activity_supports"]["GOCAM"] == 1
+    assert summary["activity_supports"]["GOCAM"] == 2
 
 
 def test_cli_uses_cached_inputs(

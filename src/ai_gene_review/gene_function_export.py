@@ -15,10 +15,24 @@ distinct combination of Rhea reaction set, GO molecular-function term and
 qualifier; activities from different sources merge only when all three agree,
 so a source view never picks up a reaction its source did not state.
 
-The reviews are read exactly as the ``aigr`` source of
-``projects/METABOLIC_MODEL_ANALYSIS/reaction_alignment/gem_reaction_alignment.py``
-read them: kept rows (ACCEPT, KEEP_AS_NON_CORE, TOO_GENERAL), NEW rows, MODIFY
-replacement terms and core functions each get an ``AIGR_REVIEW`` support.
+The reviews are read with the view logic of the ``aigr`` source of the
+reaction-alignment script ``gem_reaction_alignment.py``, which is not in this
+tree: it is added by PR #8081 (branch ``cmungall/gem-reaction-alignment``) under
+``projects/METABOLIC_MODEL_ANALYSIS/reaction_alignment/``. Kept rows (ACCEPT,
+KEEP_AS_NON_CORE, TOO_GENERAL), NEW rows, MODIFY replacement terms and core
+functions each get an ``AIGR_REVIEW`` support.
+
+Statuses are keyed the way statements are: an activity's status comes from
+review rows on the same term and activity qualifier, a location's from review
+rows on the same term and location qualifier. A review row that states no
+qualifier judges the term under every qualifier.
+
+For the fly, FlyBase's own UniProt table adds ``FlyBase:`` gene ids that UniProt
+does not cross-reference. Those ids are used for the GO-CAM join as well. The
+table is many-to-many, so when one FBgn reaches several entries the reviewed
+ones are preferred, as for every GO-CAM id. Where FlyBase and UniProt map an
+entry to different FBgns both are kept, UniProt's first; the export counts
+these entries (``flybase_uniprot_disagreements``).
 """
 
 from __future__ import annotations
@@ -65,7 +79,13 @@ FLYBASE_UNIPROT_URL = (
     f"https://s3ftp.flybase.org/releases/FB{FLYBASE_RELEASE}/precomputed_files/"
     f"genes/fbgn_NAseq_Uniprot_fb_{FLYBASE_RELEASE}.tsv.gz"
 )
-DERIVED_GO_REFS = frozenset({"GO_REF:0000003", "GO_REF:0000116"})
+# GO_REFs whose annotations are derived from UniProt's own records: EC2GO
+# (GO_REF:0000003) and Rhea2GO (GO_REF:0000116) for activities, UniProtKB
+# keyword mapping (GO_REF:0000043) and UniProtKB subcellular-location mapping
+# (GO_REF:0000044) for locations and keywords.
+DERIVED_GO_REFS = frozenset(
+    {"GO_REF:0000003", "GO_REF:0000043", "GO_REF:0000044", "GO_REF:0000116"}
+)
 
 KEPT_ACTIONS = {"ACCEPT", "KEEP_AS_NON_CORE", "TOO_GENERAL"}
 ACTION_STATUS = {
@@ -75,7 +95,10 @@ ACTION_STATUS = {
     "NEW": "ASSERTED",
     "MARK_AS_OVER_ANNOTATED": "OVER_ANNOTATED",
     "REMOVE": "REMOVED",
-    "MODIFY": "REMOVED",
+    # The essence of a MODIFYed term is sound but a better term exists, so the
+    # term itself is "real in some sense but an over-annotation"; the
+    # replacement terms are ASSERTED.
+    "MODIFY": "OVER_ANNOTATED",
 }
 # When several review rows judge the same term, the most favourable wins, so
 # that the ASSERTED and NON_CORE terms are exactly the terms the aigr view used.
@@ -140,12 +163,14 @@ def fetch(
     dest: Path,
     headers: Optional[dict[str, str]] = None,
     refresh: bool = False,
+    version: Optional[str] = None,
 ) -> tuple[Path, dict[str, Any]]:
     """Download ``url`` to ``dest`` once and return it with its source record.
 
     The file is written under a temporary name and renamed when complete. The
-    URL, retrieval date, SHA-256 and UniProt release are kept in a sidecar;
-    a file placed in the cache by hand gets a sidecar on first use.
+    URL, retrieval date, SHA-256 and release (UniProt's response header, or
+    ``version`` for a pinned release) are kept in a sidecar; a file placed in
+    the cache by hand gets a sidecar on first use.
     """
     if refresh or not dest.exists() or dest.stat().st_size == 0:
         dest.parent.mkdir(parents=True, exist_ok=True)
@@ -164,8 +189,8 @@ def fetch(
             "retrieved": datetime.now(timezone.utc).date().isoformat(),
             "sha256": sha256_file(dest),
         }
-        if release:
-            meta["version"] = release
+        if release or version:
+            meta["version"] = release or version
         sidecar(dest).write_text(yaml.safe_dump(meta, sort_keys=False))
     side = sidecar(dest)
     if side.exists():
@@ -177,6 +202,9 @@ def fetch(
             "retrieved": mtime.date().isoformat(),
             "sha256": sha256_file(dest),
         }
+    if version and "version" not in meta:
+        meta["version"] = version
+    if not side.exists() or yaml.safe_load(side.read_text()) != meta:
         side.write_text(yaml.safe_dump(meta, sort_keys=False))
     record = {"name": name, **meta}
     if dest.name.endswith(".obo") and "version" not in record:
@@ -248,43 +276,70 @@ def fetch_inputs(
             cache / f"fbgn_NAseq_Uniprot_fb_{FLYBASE_RELEASE}.tsv.gz",
             None,
             refresh,
+            version=f"FB{FLYBASE_RELEASE}",
         )
         paths["flybase_uniprot"] = path
-        sources.append({**record, "version": f"FB{FLYBASE_RELEASE}"})
+        sources.append(record)
     return InputFiles(**paths), sources
+
+
+FLYBASE_COLUMNS = (
+    "organism_abbreviation",
+    "primary_FBgn#",
+    "UniprotKB/Swiss-Prot/TrEMBL_accession",
+)
 
 
 def load_flybase_uniprot(path: Path) -> dict[str, list[str]]:
     """UniProt accession -> ``FlyBase:`` gene ids, from FlyBase's table.
 
-    Columns: gene symbol, organism, FBgn, nucleotide accession, protein
-    accession, UniProt accession, ...; only ``Dmel`` rows are read.
+    Columns are found by name in the ``## gene_symbol ...`` header line, which
+    must name every column in ``FLYBASE_COLUMNS``; only ``Dmel`` rows are read.
     """
     out: dict[str, set[str]] = defaultdict(set)
+    index: Optional[dict[str, int]] = None
     with gzip.open(path, "rt") as fh:
         for line in fh:
+            if line.startswith("## gene_symbol\t"):
+                header = line[3:].rstrip("\n").split("\t")
+                missing = [c for c in FLYBASE_COLUMNS if c not in header]
+                if missing:
+                    raise ValueError(f"{path}: header lacks columns {missing}")
+                index = {c: header.index(c) for c in FLYBASE_COLUMNS}
+                continue
             if line.startswith("#"):
                 continue
+            if index is None:
+                raise ValueError(f"{path}: data before the column header line")
             cols = line.rstrip("\n").split("\t")
-            if len(cols) > 5 and cols[1] == "Dmel" and cols[5]:
-                out[cols[5]].add(f"FlyBase:{cols[2]}")
+            org, fbgn, acc = (cols[index[c]] for c in FLYBASE_COLUMNS)
+            if org == "Dmel" and acc:
+                out[acc].add(f"FlyBase:{fbgn}")
+    if index is None:
+        raise ValueError(f"{path}: no column header line")
     return {acc: sorted(ids) for acc, ids in out.items()}
 
 
-def add_gene_ids(entries: list["UniProtEntry"], extra: dict[str, list[str]]) -> int:
-    """Append ids from ``extra`` that an entry lacks; return entries changed.
+def add_gene_ids(
+    entries: list["UniProtEntry"], extra: dict[str, list[str]]
+) -> tuple[int, int]:
+    """Append ids from ``extra`` that an entry lacks.
 
     New ids go after the entry's own cross-references and before its symbol.
+    Returns the number of entries changed, and of those, how many already had
+    an id with the same prefix (the two sources disagree).
     """
-    changed = 0
+    changed = disagree = 0
     for e in entries:
         new = [i for i in extra.get(e.accession, []) if i not in e.gene_ids]
         if new:
+            prefixes = {i.split(":", 1)[0] for i in new}
+            disagree += any(i.split(":", 1)[0] in prefixes for i in e.gene_ids)
             symbols = [i for i in e.gene_ids if i.startswith("symbol:")]
             rest = [i for i in e.gene_ids if not i.startswith("symbol:")]
             e.gene_ids = rest + new + symbols
             changed += 1
-    return changed
+    return changed, disagree
 
 
 @dataclass
@@ -666,7 +721,7 @@ def review_statements(
     >>> sorted(s.term for s in st if s.kept)
     ['GO:1', 'GO:4', 'GO:6', 'GO:7']
     >>> [(s.term, s.status) for s in st if not s.kept]
-    [('GO:2', 'REMOVED'), ('GO:3', 'REMOVED')]
+    [('GO:2', 'REMOVED'), ('GO:3', 'OVER_ANNOTATED')]
     """
     out: list[ReviewStatement] = []
     for i, row in enumerate(doc.get("existing_annotations") or []):
@@ -784,17 +839,29 @@ class GoCamActivity:
     evidence: list[tuple[Optional[str], Optional[str]]]
 
 
+def fold_isoform(curie: str) -> str:
+    """A UniProtKB isoform id folded to its entry; other ids unchanged.
+
+    >>> fold_isoform("UniProtKB:P14618-1"), fold_isoform("FB:FBgn0037526")
+    ('UniProtKB:P14618', 'FB:FBgn0037526')
+    """
+    return curie.split("-")[0] if curie.startswith("UniProtKB:") else curie
+
+
 def iter_gocam_activities(gocam_dir: Path, wanted: set[str]) -> Iterator[GoCamActivity]:
     """Activities enabled by a gene product in ``wanted``, or by a complex
     with such a member (qualifier ``contributes_to``).
 
-    Models are read only when their text mentions a wanted id.
+    UniProtKB isoform ids are folded to their entry before matching, and the
+    activity names the entry. Models are read only when their text mentions a
+    wanted id.
     """
     from ai_gene_review.etl.gocam import load_cached_model
 
     term_re = re.compile(r"term: (\S+)")
     for path in sorted(gocam_dir.glob("*/*-src.yaml")):
-        if not wanted.intersection(term_re.findall(path.read_text())):
+        mentioned = {fold_isoform(t) for t in term_re.findall(path.read_text())}
+        if not wanted.intersection(mentioned):
             continue
         model = load_cached_model(path.parent.name, gocam_dir)
         if model is None:
@@ -809,11 +876,11 @@ def iter_gocam_activities(gocam_dir: Path, wanted: set[str]) -> Iterator[GoCamAc
             if not mf:
                 continue
             products: list[tuple[str, str]] = []
-            if eb.term in wanted:
-                products.append((eb.term, "enables"))
+            if eb.term and fold_isoform(eb.term) in wanted:
+                products.append((fold_isoform(eb.term), "enables"))
             for part in getattr(eb, "has_part", None) or []:
-                if part.term in wanted:
-                    products.append((part.term, "contributes_to"))
+                if part.term and fold_isoform(part.term) in wanted:
+                    products.append((fold_isoform(part.term), "contributes_to"))
             if not products:
                 continue
             participants = []
@@ -879,6 +946,9 @@ def location_qualifier(q: Optional[str]) -> str:
     return LOCATION_QUALIFIERS.get(q or "", "LOCATED_IN")
 
 
+StatusTable = dict[tuple[str, Optional[str]], Optional[str]]
+
+
 class GeneBuilder:
     """Accumulates the activities and locations of one gene product."""
 
@@ -889,8 +959,10 @@ class GeneBuilder:
         self.activities: dict[tuple[Any, ...], dict[str, Any]] = {}
         self.locations: dict[tuple[str, str], dict[str, Any]] = {}
         self.review: Optional[str] = None
-        self.mf_status: dict[str, Optional[str]] = {}
-        self.cc_status: dict[str, Optional[str]] = {}
+        # (term, qualifier) -> status; qualifier None for review rows that
+        # state no qualifier, which judge the term under every qualifier.
+        self.mf_status: StatusTable = {}
+        self.cc_status: StatusTable = {}
 
     def activity(
         self,
@@ -1012,10 +1084,15 @@ class GeneBuilder:
 
     def add_review(self, path: str, statements: list[ReviewStatement]) -> None:
         self.review = path
-        mf: dict[str, list[Optional[str]]] = defaultdict(list)
-        cc: dict[str, list[Optional[str]]] = defaultdict(list)
+        mf: dict[tuple[str, Optional[str]], list[Optional[str]]] = defaultdict(list)
+        cc: dict[tuple[str, Optional[str]], list[Optional[str]]] = defaultdict(list)
         for st in statements:
-            (mf if st.aspect == "F" else cc)[st.term].append(st.status)
+            if st.aspect == "F":
+                q = qualifier_enum(st.qualifier) if st.qualifier else None
+                mf[(st.term, q)].append(st.status)
+            else:
+                q = location_qualifier(st.qualifier) if st.qualifier else None
+                cc[(st.term, q)].append(st.status)
             if not st.kept:
                 continue
             sup = _support(
@@ -1038,10 +1115,12 @@ class GeneBuilder:
         self.mf_status = {t: best_status(s) for t, s in mf.items()}
         self.cc_status = {t: best_status(s) for t, s in cc.items()}
 
-    def status(self, tid: Optional[str], table: dict[str, Optional[str]]) -> str:
+    def status(self, tid: Optional[str], qualifier: str, table: StatusTable) -> str:
+        """The review status of a term under a qualifier."""
         if self.review is None or not tid:
             return "UNREVIEWED"
-        return table.get(tid) or "UNREVIEWED"
+        judged = [table.get((tid, qualifier)), table.get((tid, None))]
+        return best_status(judged) or "UNREVIEWED"
 
     def build(self) -> dict[str, Any]:
         acts = []
@@ -1053,7 +1132,7 @@ class GeneBuilder:
                 else self.rhea.ecs(act["reactions"])
             )
             tid = (act.get("molecular_function") or {}).get("id")
-            act["status"] = self.status(tid, self.mf_status)
+            act["status"] = self.status(tid, act["qualifier"], self.mf_status)
             acts.append({k: v for k, v in act.items() if v not in ([], None)})
         locs = []
         for (tid, qualifier), loc in self.locations.items():
@@ -1061,7 +1140,7 @@ class GeneBuilder:
                 {
                     "term": loc["term"],
                     "qualifier": qualifier,
-                    "status": self.status(tid, self.cc_status),
+                    "status": self.status(tid, qualifier, self.cc_status),
                     "support": loc["support"],
                 }
             )
@@ -1080,19 +1159,37 @@ class GeneBuilder:
         return rec
 
 
+GOCAM_PREFIXES = {"FlyBase": "FB", "SGD": "SGD", "PomBase": "PomBase"}
+
+
 def gocam_product_ids(entry: UniProtEntry) -> list[str]:
-    """Ids by which GO-CAM models name this entry's gene product."""
+    """Ids by which GO-CAM models name this entry's gene product.
+
+    Read from ``gene_ids``, so FlyBase ids added from FlyBase's table count.
+    """
     ids = [f"UniProtKB:{entry.accession}"]
-    for db, prefix in (("FlyBase", "FB"), ("SGD", "SGD"), ("PomBase", "PomBase")):
-        ids += [f"{prefix}:{i}" for i in entry.xrefs.get(db, [])]
+    for gid in entry.gene_ids:
+        prefix, local = gid.split(":", 1)
+        if prefix in GOCAM_PREFIXES:
+            ids.append(f"{GOCAM_PREFIXES[prefix]}:{local}")
     return ids
 
 
-def git_commit(repo: Path) -> Optional[str]:
+def _git(repo: Path, *args: str) -> Optional[str]:
     res = subprocess.run(
-        ["git", "-C", str(repo), "rev-parse", "HEAD"], capture_output=True, text=True
+        ["git", "-C", str(repo), *args], capture_output=True, text=True
     )
     return res.stdout.strip() if res.returncode == 0 else None
+
+
+def git_commit(repo: Path) -> Optional[str]:
+    return _git(repo, "rev-parse", "HEAD")
+
+
+def git_describe(repo: Path) -> Optional[str]:
+    """The repository version, e.g. ``v0.1.1-9108-geec1093c8d36`` (``-dirty``
+    when the tree has local changes)."""
+    return _git(repo, "describe", "--tags", "--always", "--dirty", "--abbrev=12")
 
 
 @dataclass
@@ -1101,6 +1198,7 @@ class ExportStats:
     reviews_unmatched_accession: list[str] = field(default_factory=list)
     gocam_activities: int = 0
     flybase_ids_added: int = 0
+    flybase_uniprot_disagreements: int = 0
 
 
 def build_gene_function_set(
@@ -1119,7 +1217,7 @@ def build_gene_function_set(
     sl_go = load_uniprot_locations(inputs.uniprot_locations)
     entries = load_uniprot(inputs.uniprot, rhea)
     if inputs.flybase_uniprot is not None:
-        stats.flybase_ids_added = add_gene_ids(
+        stats.flybase_ids_added, stats.flybase_uniprot_disagreements = add_gene_ids(
             entries, load_flybase_uniprot(inputs.flybase_uniprot)
         )
     builders = {e.accession: GeneBuilder(e, go, rhea) for e in entries}
@@ -1166,10 +1264,7 @@ def build_gene_function_set(
         if len(es) > 1 and any(e.reviewed for e in es):
             by_id[gid] = [e for e in es if e.reviewed]
     for ga in iter_gocam_activities(gocam_dir, set(by_id)):
-        pid = ga.gene_product
-        if pid.startswith("UniProtKB:"):
-            pid = pid.split("-")[0]
-        for e in by_id.get(pid, []):
+        for e in by_id.get(ga.gene_product, []):
             builders[e.accession].add_gocam(ga)
             stats.gocam_activities += 1
 
@@ -1185,9 +1280,11 @@ def build_gene_function_set(
         srcs.append(rec)
     from ai_gene_review._version import __version__
 
+    described = git_describe(root) if root else None
     return {
         "taxon": {"id": f"NCBITaxon:{cfg.taxon}", "label": cfg.label},
-        "generated_by": f"ai-gene-review export-gene-functions {__version__}",
+        "generated_by": "ai-gene-review export-gene-functions "
+        + (described or __version__),
         "generated_on": date.today().isoformat(),
         "sources": srcs,
         "genes": [builders[a].build() for a in sorted(builders)],
@@ -1273,4 +1370,5 @@ def export_gene_functions(
     summary["gocam_activity_assignments"] = stats.gocam_activities
     if cfg.flybase_table:
         summary["genes_gaining_flybase_id"] = stats.flybase_ids_added
+        summary["flybase_uniprot_disagreements"] = stats.flybase_uniprot_disagreements
     return summary
