@@ -15,3 +15,7 @@ QuickGO returned three human annotations for PMID:34999892. UniProt assigned the
 Human HYDIN carries the central pair projection term GO:1990718 (IEA). CCDC40 has an experimental GO:0003351 annotation from PMID:21131974 for movement of extracellular fluid by epithelial cilia. The source GOA file has eight rows and none describes C1d or epithelial fluid transport. No CFAP74 activity occurs in the production GO-CAM index. The Perplexity provider was unavailable. Primary papers were read manually using CFAP74, FAP74, the donor accession and the source PMIDs.
 
 Release 19.0 contains 88 nodes and 54 leaves in PTHR22538. Of 54 leaves, 32 are SF0 and 22 are SF1. The PAINT fetch reported no node-level annotations; phylo-family therefore emitted no node file. The human input has no IBA rows.
+
+## Structural check of the ISS donor
+
+In the algal C1 central-pair structure, polymer entity 26 is FAP74 and maps to D4P3R7, the accession used in both human ISS annotations. Its label-asym chain IDs are WF, XF and YF. This identifies the experimental donor in an assembled C1 microtubule. The human C1d placement still relies on the ortholog comparison and the airway axoneme data; the algal model does not resolve the disputed nuclear localization in humans. [Deposited structure 7SQC, entity 26](https://www.rcsb.org/structure/7SQC) · [Gui et al., PMID:35578023](https://pubmed.ncbi.nlm.nih.gov/35578023/).
