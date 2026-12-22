@@ -31,10 +31,3 @@
 - For mouse review purposes, nucleus/chromatin and stem-cell maintenance should
   remain the core picture, while cytoplasmic/stress/fibrosis terms are better
   treated as non-core or over-annotated context-specific states.
-
-## Evidence from the ortholog studies
-
-- [PMID:20869108](https://pubmed.ncbi.nlm.nih.gov/20869108/), EphB signaling directs peripheral nerve regeneration through Sox2-dependent Schwann cell sorting. “Mechanistically, we find that cell-sorting downstream of EphB2 is mediated by the stemness factor Sox2 through N-cadherin relocalization to Schwann cell-cell contacts.”
-- [PMID:19161985](https://pubmed.ncbi.nlm.nih.gov/19161985/), A role for SOX2 in the generation of microtubule-associated protein 2-positive cells from microglia. “These assays also showed that Sox2 siRNA inhibited the generation of MAP2-positive and GFAP-positive cells from microglia.”
-- [PMID:34321385](https://pubmed.ncbi.nlm.nih.gov/34321385/), Long Non-Coding RNA SOX2 Overlapping Transcript Aggravates H9c2 Cell Injury via the miR-215-5p/ZEB2 Axis and Promotes Ischemic Heart Failure in a Rat Model. “We found out that SOX2-OT level was increased by oxygen glucose deprivation/reoxygenation treatment in H9c2 cells.”
-- [PMID:34321385](https://pubmed.ncbi.nlm.nih.gov/34321385/), Long Non-Coding RNA SOX2 Overlapping Transcript Aggravates H9c2 Cell Injury via the miR-215-5p/ZEB2 Axis and Promotes Ischemic Heart Failure in a Rat Model. “Silencing of SOX2-OT ameliorated cell injury by promoting cell viability, inhibiting cell apoptosis and reducing productions of collagens.”
