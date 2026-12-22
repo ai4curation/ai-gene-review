@@ -11,3 +11,5 @@ The IntAct extract lists the experiment, partner accession and interaction ident
 The PANTHER family name KLIP1 derives from YIPF3. Release-19 node PTN004480190 contains 28 SF14 leaves and uses human YIPF3 as its Golgi seed. The tRNA-modifying DTWD1 branch has a different gain and domain architecture.
 
 Primary papers and interaction records were reviewed manually after the automated research providers were unavailable.
+
+The HeLa Golgi reporter in Kitta et al. Fig. 8A,B distinguishes wild-type rescue from the defective YIPF3 LIR mutant. Macroautophagy (GO:0016236) captures this cargo-recruitment step. A QuickGO search for Golgiphagy returned no term. The reporter assays resolve activity on Golgi membranes without assigning the turnover step to a particular cisterna. Recurring keratin-associated prey and NOTCH2NLA in two-hybrid screens may reflect assay-specific binding. They lack the independent functional evidence available for YIPF4. [PMID:38822137, PMID:37757899]
