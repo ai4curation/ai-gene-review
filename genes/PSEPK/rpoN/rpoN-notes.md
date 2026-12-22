@@ -42,3 +42,9 @@ The inherited core-RNAP-binding NEW row is IDA, superseding the earlier IC decis
 The earlier scope exclusion is withdrawn after distinguishing a protein-only TF complex from a functional assembly containing promoter DNA. GO:0032993 includes DNA as a constituent; its is_a child GO:0034206 (enhanceosome) explicitly contains transcription factors and enhancer DNA. This ontology example establishes that functional TF–DNA assemblies are not categorically excluded; it does not assign an enhanceosome to this bacterial protein. The primary promoter-binding evidence supports the DNA-containing assembly as core. This is consistent with the HexR/PtxS control interpretation in COLLECTF_EVALUATION. It is not evidence of a CollecTF or PANTHER source error. Existing provider and publication files remain unchanged.
 
 Ontology checked: [GO:0032993](https://www.ebi.ac.uk/QuickGO/term/GO:0032993) and its [GO:0034206 child](https://www.ebi.ac.uk/QuickGO/term/GO:0034206). This supersedes the earlier categorical over-annotation decision and any corresponding unreported source query. All original annotation payloads and experimental strain limits are preserved.
+
+## 2026-12-22 — review provenance follow-up
+
+The authored GO:0001000 proposal now states the enables qualifier. Its PMID:19570137 full-text evidence has a CHECK_FIGURES_TABLES request for independently checking Table 2 (pVI903/KT2440 sigmaN identity) and the Methods reconstitution assay. The existing manual inspection remains the evidence basis; the request makes the abstract-only cache limitation and exact verification targets explicit. No publication cache was edited.
+
+Removed the erroneous regulatory_evidence section from the earlier 04:36 history record: no RpoN sidecar exists and that session did not edit one. Target and session identifiers are preserved.

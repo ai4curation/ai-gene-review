@@ -39,3 +39,11 @@ Annotation summaries now state biological claims; source-specific rationale rema
 The earlier scope exclusion is withdrawn after distinguishing a protein-only TF complex from a functional assembly containing promoter DNA. GO:0032993 includes DNA as a constituent; its is_a child GO:0034206 (enhanceosome) explicitly contains transcription factors and enhancer DNA. This ontology example establishes that functional TF–DNA assemblies are not categorically excluded; it does not assign an enhanceosome to this bacterial protein. The primary promoter-binding evidence supports the DNA-containing assembly as core. This is consistent with the HexR/PtxS control interpretation in COLLECTF_EVALUATION. It is not evidence of a CollecTF or PANTHER source error. Existing provider and publication files remain unchanged.
 
 Ontology checked: [GO:0032993](https://www.ebi.ac.uk/QuickGO/term/GO:0032993) and its [GO:0034206 child](https://www.ebi.ac.uk/QuickGO/term/GO:0034206). This supersedes the earlier categorical over-annotation decision and any corresponding unreported source query. All original annotation payloads and experimental strain limits are preserved.
+
+## 2026-12-22 — review provenance and pathway identifiers
+
+Replaced a protein-name label in core-function support with the UniProt CC:FUNCTION statement identifying the NtrB/NtrC system, explicitly tagged as CC:FUNCTION; the primary PMID:17965157 evidence remains alongside it. This is an inferred functional statement, not a new experimental claim.
+
+The sidecar process now names GO:0019740 nitrogen utilization, the process being regulated; GO:0006808 regulation of nitrogen utilization remains the regulator's own process annotation. QuickGO confirms that GO:0006808 regulates GO:0019740 (checked 2026-12-22). No new direct-participation annotation is proposed. A suggested question records the remaining ontology-comment ambiguity about operator-bound assemblies; it is not a source defect or an upstream notification.
+
+Corrected the earlier 04:36 history record's section list in place because that session did not edit a sidecar. This follow-up does edit the NtrC sidecar, and its own new history record lists it.
