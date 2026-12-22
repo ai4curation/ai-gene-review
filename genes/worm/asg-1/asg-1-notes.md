@@ -23,11 +23,12 @@
 - **UniProtKB `P90921` (`file:worm/asg-1/asg-1-uniprot.txt`)**:
   - Retains `PE   3: Inferred from homology;` and `RecName: Full=Probable ATP synthase subunit g 1, mitochondrial;` because it has not yet integrated PeptideAtlas / `PMID:38164968` mass-spectrometric detection, and retains legacy chloroplast-style `CF(1)` / `CF(0)` wording in `CC:SUBUNIT`.
 
-## 4. GOA Review Summary (8 Existing Rows: 4 `ACCEPT`, 1 `MODIFY`, 1 `TOO_GENERAL`, 2 `REMOVE` + 2 `NEW` Rows)
+## 4. GOA Review Summary (8 Existing Rows: 4 `ACCEPT`, 1 `MODIFY`, 1 `MARK_AS_OVER_ANNOTATED`, 1 `TOO_GENERAL`, 1 `REMOVE` + 2 `NEW` Rows)
 - **4 `ACCEPT`**: `GO:0005739` (`IBA`), `GO:0042776` (`IBA`), `GO:0045259` (`IBA`), `GO:0046933` (`contributes_to` `IBA`).
 - **1 `MODIFY`**: `GO:0015986` (`IEA` `InterPro:IPR006808`) -> `MODIFY` to `GO:0042776` (`proton motive force-driven mitochondrial ATP synthesis`).
+- **1 `MARK_AS_OVER_ANNOTATED`**: `GO:1902600` (`IEA` `GO_REF:0000108` `proton transmembrane transport`), preserving ontology entailment from accepted `contributes_to` `GO:0046933` while flagging over-attribution of direct proton translocation to non-channel subunit g.
 - **1 `TOO_GENERAL`**: `GO:0031966` (`IEA` `SL-0171` `mitochondrial membrane`), subsumed by paired `NEW` `IC` `GO:0005743` (`mitochondrial inner membrane`).
-- **2 `REMOVE`**: `GO:0015078` (`IEA` `InterPro:IPR006808` -> `INTERPRO` `WRONG_TERM`) and `GO:1902600` (`IEA` `GO_REF:0000108`).
+- **1 `REMOVE`**: `GO:0015078` (`IEA` `InterPro:IPR006808` -> `INTERPRO` `WRONG_TERM`).
 - **2 `NEW`**:
   - `GO:0005743` (`mitochondrial inner membrane`, `IC` `GO_REF:0000036` from `GO:0045259`, `located_in`): inferred from accepted inner-membrane Complex V Fo membership and corroborated at the complex level by *C. elegans* crista-membrane cryo-ET (`PMID:38164968`), with `CHECK_FIGURES_TABLES` `full_text_request` on Supplementary Figures S4/S5 because the cached main text does not distinguish `asg-1` (`P90921`) from 76%-identical paralog `asg-2` (`Q18803`).
   - `GO:0042407` (`cristae formation`, `ISS` `GO_REF:0000024` from *S. cerevisiae* `UniProtKB:Q12233`, `involved_in`): grounded in conservation of transmembrane `GEMIG(94-98)` with yeast `Atp20p` `GxxxG` mutagenesis (`PMID:15970598`) alongside hedged *C. elegans* cryo-ET + AlphaFold modeling (`PMID:38164968`: *"appear to induce"*, *"could be key"*).

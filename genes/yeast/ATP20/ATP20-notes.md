@@ -29,10 +29,11 @@
 - **UniProtKB `Q12233` `FT:MUTAGEN` Citation Defect (`file:yeast/ATP20/ATP20-uniprot.txt`)**:
   - Lines 159-164 of `ATP20-uniprot.txt` record `MUTAGEN 62` (`S->A: No effect on ATP synthase dimerization.` and `S->E: Inhibits ATP synthase dimerization.`) with `/evidence="ECO:0000269|PubMed:9857174"` (Arnold et al. 1998)! In reality, Arnold et al. 1998 (`PMID:9857174`) identified subunit g by N-terminal Edman sequencing (residues 1-13) and `atp20Δ` deletion, whereas `Ser62` phosphorylation and `S62A`/`S62E` mutagenesis were discovered 9 years later by Reinders et al. 2007 (`PMID:17761666`, already cited on `MOD_RES 62` right above!). Recorded as `UNIPROT` `WRONG_REFERENCE` (`REPOINT` `PubMed:9857174` -> `PubMed:17761666`).
 
-## 4. GOA Review Summary (24 Rows: 14 `ACCEPT`, 7 `MODIFY`, 1 `TOO_GENERAL`, 2 `REMOVE`)
+## 4. GOA Review Summary (25 Rows: 14 `ACCEPT`, 8 `MODIFY`, 1 `MARK_AS_OVER_ANNOTATED`, 1 `TOO_GENERAL`, 1 `REMOVE`)
 - **14 `ACCEPT`**: `GO:0005739` (6 rows: `HDA` `PMID:16823961`, `HDA` `PMID:24769239`, `IBA`, `IMP` `PMID:16551625`, `IMP` `PMID:17761666`, `IMP` `PMID:20219971`), `GO:0005743` (`IDA` `PMID:4256832`), `GO:0042407` (`IMP` `PMID:19528297`), `GO:0042776` (`IBA`), `GO:0045259` (`IBA`, `IMP` `PMID:10336613`, `NAS` `PMID:20691145`), `GO:0046933` (`contributes_to`: `IBA`, `IDA` `PMID:20691145`).
-- **7 `MODIFY`**:
-  - 4 rows on compartment-neutral `GO:0015986` (`IDA` `PMID:20691145`, `IEA` `GO_REF:0000002`, `IMP` `PMID:10336613`, `IMP` `PMID:9857174`) -> `MODIFY` to `GO:0042776` (`proton motive force-driven mitochondrial ATP synthesis`).
+- **8 `MODIFY`**:
+  - 5 rows on compartment-neutral `GO:0015986` (both duplicate `IDA` `PMID:20691145` rows assigned by `ComplexPortal` and `SGD`, plus `IEA` `GO_REF:0000002`, `IMP` `PMID:10336613`, `IMP` `PMID:9857174`) -> `MODIFY` to `GO:0042776` (`proton motive force-driven mitochondrial ATP synthesis`).
   - 3 `IMP` rows on overly general `GO:0065003` (`protein-containing complex assembly`, citing `PMID:16551625`, `PMID:17761666`, `PMID:20219971`) -> `MODIFY` to `GO:0033615` (`mitochondrial proton-transporting ATP synthase complex assembly`), because each cited paper specifically assayed assembly of dimeric/oligomeric mitochondrial F1Fo-ATP synthase complexes.
+- **1 `MARK_AS_OVER_ANNOTATED`**: `GO:1902600` (`IEA` `GO_REF:0000108` `proton transmembrane transport`), preserving ontology entailment from accepted `contributes_to` `GO:0046933` while flagging over-attribution of direct proton translocation to non-channel subunit g.
 - **1 `TOO_GENERAL`**: `GO:0031966` (`IEA` `SL-0171` `mitochondrial membrane`), subsumed by `GO:0005743` (`mitochondrial inner membrane`).
-- **2 `REMOVE`**: `GO:0015078` (`IEA` `InterPro:IPR006808`) and `GO:1902600` (`IEA` `GO_REF:0000108`).
+- **1 `REMOVE`**: `GO:0015078` (`IEA` `InterPro:IPR006808` `proton transmembrane transporter activity`).

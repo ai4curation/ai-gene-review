@@ -18,13 +18,14 @@
   - Verbatim text: `"ATP synthase, subunit G (ATPsynG) encodes a subunit in the F0 portion of mitochondrial ATP synthase (Complex V). ATP synthase catalyzes the formation of ATP using energy from a proton gradient across the inner mitochondrial membrane after electron transport."`
   - **Audit**: `relevance: MEDIUM`, `correctness: VERIFIED`. Concise, accurate curator summary that properly attributes rotary proton-driven ATP synthesis to the Complex V holoenzyme rather than claiming direct catalysis or channel activity for `ATPsynG` itself; no `source_defects`.
 
-## 3. GOA Review Summary (19 Rows: 13 `ACCEPT`, 3 `MODIFY`, 1 `TOO_GENERAL`, 2 `REMOVE`)
+## 3. GOA Review Summary (19 Rows: 13 `ACCEPT`, 3 `MODIFY`, 1 `MARK_AS_OVER_ANNOTATED`, 1 `TOO_GENERAL`, 1 `REMOVE`)
 - **13 `ACCEPT`**:
   - `GO:0005739` (`IBA` `GO_REF:0000033`), `GO:0005743` (`IC` `GO_REF:0000111` from `GO:0045259`, `NAS` `PMID:15693940`, `NAS` `PMID:25550160`), `GO:0042776` (`IBA` `GO_REF:0000033`), `GO:0045259` (`IBA`, `ISS` `UniProtKB:Q6PDU7`, `NAS` `PMID:15693940`, `NAS` `PMID:18315839`, `NAS` `PMID:25550160`), and `GO:0046933` (`contributes_to`: `IBA`, `ISS` `UniProtKB:Q12233`, `NAS` `PMID:15693940`).
 - **3 `MODIFY`**:
   - `GO:0015986` (`IEA` `GO_REF:0000120`, `ISS` `SGD:S000006224`, `NAS` `PMID:15693940`) -> `MODIFY` to `GO:0042776` (`proton motive force-driven mitochondrial ATP synthesis`).
+- **1 `MARK_AS_OVER_ANNOTATED`**:
+  - `GO:1902600` (`proton transmembrane transport`, `ISS` `GO_REF:0000110` `UniProtKB:O75964`): over-propagated FlyBase `GO_REF:0000110` sequence-similarity transfer from human `O75964` (`O75964` itself only had an automated `GO_REF:0000108` IEA row from `GO:0015078`, and subunit g does not directly translocate protons across the inner membrane); marked `MARK_AS_OVER_ANNOTATED` to preserve ontology entailment with accepted `contributes_to` `GO:0046933` (`FLYBASE` `WRONG_TERM`, `FB:FBgn0010612`, `CHECK`, `PROBABLE`).
 - **1 `TOO_GENERAL`**:
   - `GO:0031966` (`IEA` `SL-0171` `mitochondrial membrane`), subsumed by `GO:0005743` (`mitochondrial inner membrane`).
-- **2 `REMOVE`**:
+- **1 `REMOVE`**:
   - `GO:0015078` (`proton transmembrane transporter activity`, `IEA` `GO_REF:0000120` `[InterPro:IPR006808, UniRule:UR000977770]`): non-channel Fo dimerization/wedge subunit (`INTERPRO` `WRONG_TERM`).
-  - `GO:1902600` (`proton transmembrane transport`, `ISS` `GO_REF:0000110` `UniProtKB:O75964`): erroneous FlyBase `GO_REF:0000110` sequence-similarity transfer from human `O75964` (`O75964` itself only had an automated `GO_REF:0000108` IEA row from `GO:0015078`, and subunit g does not translocate protons across the inner membrane) -> `FLYBASE` `WRONG_TERM` (`FB:FBgn0010612`, `DELETE_ROW`, `OVER_PROPAGATION`).
