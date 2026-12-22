@@ -46,6 +46,7 @@ SCHEMA_PATH = (
 DEFAULT_CACHE_DIR = Path.home() / ".cache" / "gem-reaction-alignment" / "aigr-export"
 
 RHEA_BASE = "https://ftp.expasy.org/databases/rhea/tsv"
+RHEA_REACTION = re.compile(r"RHEA:\d+")
 GO_OBO_URL = "https://purl.obolibrary.org/obo/go/go-basic.obo"
 UNIPROT_LOCATIONS_URL = (
     "https://rest.uniprot.org/locations/stream?"
@@ -411,6 +412,20 @@ def _ec_numbers(desc: Any) -> Iterator[str]:
             yield from _ec_numbers(item)
 
 
+def is_rhea_reaction(xref: dict[str, Any]) -> bool:
+    """Whether a catalytic-activity cross-reference is a Rhea reaction.
+
+    UniProt lists Rhea compound ids (``RHEA-COMP:``) under database ``Rhea``
+    too; they are participants, not reactions.
+
+    >>> is_rhea_reaction({"database": "Rhea", "id": "RHEA:10116"})
+    True
+    >>> is_rhea_reaction({"database": "Rhea", "id": "RHEA-COMP:9566"})
+    False
+    """
+    return xref["database"] == "Rhea" and bool(RHEA_REACTION.fullmatch(xref["id"]))
+
+
 def parse_uniprot_entry(raw: dict[str, Any], rhea: Rhea) -> UniProtEntry:
     """Read the fields used here from one UniProt JSON entry."""
     genes = raw.get("genes") or []
@@ -449,7 +464,7 @@ def parse_uniprot_entry(raw: dict[str, Any], rhea: Rhea) -> UniProtEntry:
                 {
                     rhea.norm(x["id"])
                     for x in r.get("reactionCrossReferences", [])
-                    if x["database"] == "Rhea"
+                    if is_rhea_reaction(x)
                 }
             )
             activities.append(

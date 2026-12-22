@@ -99,6 +99,17 @@ def test_uniprot_and_goa_merge_on_same_reactions_and_term(genes: dict) -> None:
     assert act["status"] == "ASSERTED"
 
 
+def test_rhea_compound_ids_are_not_reactions(gfs: dict) -> None:
+    """Regression: RHEA-COMP ids listed under database Rhea are not reactions."""
+    reactions = {
+        r
+        for g in gfs["genes"]
+        for a in g.get("activities", [])
+        for r in a.get("reactions", [])
+    }
+    assert reactions == {"RHEA:10000", "RHEA:20000"}
+
+
 def test_protein_name_ec_without_catalytic_activity(genes: dict) -> None:
     act = activity(genes["UniProtKB:P00001"], None)
     assert act["ec_numbers"] == ["EC:3.3.3.3"]
