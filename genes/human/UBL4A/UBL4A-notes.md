@@ -102,7 +102,12 @@ follows from the family.
 
 ## Phylogeny
 
-`just phylo human UBL4A` was run. PANTHER's API serves release 20 while this repository
-is pinned to 19.0, so the tree for PTHR46555 could not be used and
-`UBL4A-phylo.yaml` holds no node placement; `just paint-losses` reports no IRD/IKR on the
-lineage. No IBA row is overruled in this review, so no tree evidence is required.
+`just phylo human UBL4A` wrote `UBL4A-phylo.yaml` from the pinned PANTHER 19.0 release:
+family PTHR46555, subfamily PTHR46555:SF1, 32 leaves. All four IBA rows (`GO:0006620`,
+`GO:0051087`, `GO:0071816`, `GO:0071818`) descend from `PTN000839430`, a Eumetazoa
+speciation node 13 steps above UBL4A with no duplication on the path, and UBL4A is itself
+the single seed of each: the node rests on this gene's own experimental annotations, so the
+IBA adds the claim that the function is inherited rather than human-specific. All four are
+accepted. (An earlier draft of these notes said the tree could not be used because
+PANTHER's API serves release 20; that was wrong — the message came from `just paint-losses`,
+which did not check losses. PAINT losses on the lineage therefore remain unverified.)
