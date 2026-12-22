@@ -4,3 +4,39 @@
 - Curated as a cytosolic S-adenosylmethionine synthase. The core function is methionine adenosyltransferase activity in S-adenosylmethionine biosynthesis; ATP binding is retained as non-core co-substrate binding.
 
 - Addressed PR #469 review on 2026-05-10: replaced the uninformative catalytic-activity section header with the full UniProt reaction string: `Reaction=L-methionine + ATP + H2O = S-adenosyl-L-methionine + phosphate`.
+
+## Re-review 2026-12-22 (second look, no history record existed)
+
+Refetched UniProt and GOA. GOA had **two new rows** since the first review: an IBA for
+`GO:0004478` methionine adenosyltransferase activity and an IBA `is_active_in` `GO:0005829`
+cytosol, both from GO_REF:0000033. Both reviewed (ACCEPT) and no PENDING left. The earlier review
+had no tree evidence at all; `just phylo POPTR METK4` was run and the three IBA rows now cite the
+extract.
+
+Changes to earlier actions:
+
+- **`GO:0005737` cytoplasm: ACCEPT → TOO_GENERAL.** `projects/CYTOPLASM.md` forbids accepting a
+  cytoplasm row in a eukaryote, and the review now asserts cytosol (which GO places under cytoplasm)
+  with the stronger `is_active_in` qualifier. The row is a keyword mapping with no evidence of its
+  own that could resolve the location, so it is not MODIFYed.
+- **`core_functions.locations`: cytoplasm → cytosol**, for the same reason; the new IBA row
+  supports it.
+- **ATP binding** stays KEEP_AS_NON_CORE, with its reason reworded to say it is part of the catalytic
+  activity rather than a separate function.
+
+Quote problems fixed. The ISS row was supported by the UniProt `EC=2.5.1.6` line, a label rather
+than evidence; it now cites the FUNCTION and SIMILARITY text, and names the actual ISS donor
+(Catharanthus roseus Q96551), which the earlier review did not mention even though it is the entry
+every by-similarity line in this record points to.
+
+The description was rewritten to say what is and is not known for the poplar protein: the enzyme has
+not been assayed, and its function rests on family inference plus a curator ISS. Added
+[PMID:32057875], a structural paper on Arabidopsis and Medicago MATs, which establishes that plant
+MATs are dimers (not the tetramers of the bacterial and animal enzymes), that plants have type I and
+type II MATs, and that plants lack the MAT regulatory subunit — none of which was in the earlier
+review. A knowledge gap records that no poplar paralogue has been perturbed, so their division of
+labour is unknown.
+
+All five poplar reviews were rewritten from one template in the same pass, so their actions, reasons
+and evidence are now consistent; before this they ranged from a 326-line review with retrospective
+SPKW analysis to a 146-line stub, with different actions on the same rows.

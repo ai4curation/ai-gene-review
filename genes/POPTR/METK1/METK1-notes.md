@@ -14,3 +14,42 @@ Reviewed two retired SwissProt-keyword-mapping (SPKW, `GO_REF:0000043`) annotati
 - **one-carbon metabolic process (GO:0006730)** — derived from UniProt `One-carbon metabolism` keyword. Defensible: SAM is the universal activated methyl donor feeding methyl-transfer (one-carbon) metabolism. But it is a broad parent and coarse/redundant relative to the precise child `GO:0006556` (S-adenosylmethionine biosynthetic process), already annotated via IBA and IEA. METK1 synthesizes the methyl-donor cofactor but does not itself transfer one-carbon units. Action: **KEEP_AS_NON_CORE**. GOA removal is a minor loss at most since the specific child term remains.
 
 Conclusion: METK1 exemplifies the "unique-but-legitimate, low-information" SPKW category. Both retired terms are correct but coarse; their removal pruned redundant/uninformative annotation rather than losing real biology. Core function (methionine adenosyltransferase activity, SAM biosynthesis) is unaffected and remains fully captured by current GOA.
+
+## Re-review 2026-12-22 (second look, no history record existed)
+
+Refetched UniProt and GOA. GOA had **two new rows** since the first review: an IBA for
+`GO:0004478` methionine adenosyltransferase activity and an IBA `is_active_in` `GO:0005829`
+cytosol, both from GO_REF:0000033. Both reviewed (ACCEPT) and no PENDING left. The earlier review
+had no tree evidence at all; `just phylo POPTR METK1` was run and the three IBA rows now cite the
+extract.
+
+Changes to earlier actions:
+
+- **`GO:0005737` cytoplasm: ACCEPT → TOO_GENERAL.** `projects/CYTOPLASM.md` forbids accepting a
+  cytoplasm row in a eukaryote, and the review now asserts cytosol (which GO places under cytoplasm)
+  with the stronger `is_active_in` qualifier. The row is a keyword mapping with no evidence of its
+  own that could resolve the location, so it is not MODIFYed.
+- **`core_functions.locations`: cytoplasm → cytosol**, for the same reason; the new IBA row
+  supports it.
+- **ATP binding** stays KEEP_AS_NON_CORE, with its reason reworded to say it is part of the catalytic
+  activity rather than a separate function.
+
+Quote problems fixed. The ISS row was supported by the UniProt `EC=2.5.1.6` line, a label rather
+than evidence; it now cites the FUNCTION and SIMILARITY text, and names the actual ISS donor
+(Catharanthus roseus Q96551), which the earlier review did not mention even though it is the entry
+every by-similarity line in this record points to.
+
+The description was rewritten to say what is and is not known for the poplar protein: the enzyme has
+not been assayed, and its function rests on family inference plus a curator ISS. Added
+[PMID:32057875], a structural paper on Arabidopsis and Medicago MATs, which establishes that plant
+MATs are dimers (not the tetramers of the bacterial and animal enzymes), that plants have type I and
+type II MATs, and that plants lack the MAT regulatory subunit — none of which was in the earlier
+review. A knowledge gap records that no poplar paralogue has been perturbed, so their division of
+labour is unknown.
+
+All five poplar reviews were rewritten from one template in the same pass, so their actions, reasons
+and evidence are now consistent; before this they ranged from a 326-line review with retrospective
+SPKW analysis to a 146-line stub, with different actions on the same rows.
+
+The two retired SPKW rows (metal ion binding, one-carbon metabolic process) and their verdicts are
+kept verbatim; that analysis is cited by `projects/SPKW/SPKW-PLANTS.md` as its Tier B exemplar.
