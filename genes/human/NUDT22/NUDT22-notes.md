@@ -10,8 +10,6 @@ The PANTHER 19.0 TreeGrafter bundle supplies the node map and topology. In `PAIN
 
 PTN004887786 maps to AN110 (Brassicaceae). Its two immediate children are AN111 (BRACM, M4DNY1) and AN112 (ARATH, Q8VYR2).
 
-PTN004887786 | Brassicaceae | ARATH, BRACM
-
 The Human Protein Atlas localization record for ENSG00000149761 gives the following result. The imaging experiment does not localize UDP-sugar hydrolysis. [HPA subcellular data](https://www.proteinatlas.org/ENSG00000149761-NUDT22/subcellular)
 
 NUDT22 | Subcellular main location: Nucleoplasm | Reliability (IF): Enhanced
