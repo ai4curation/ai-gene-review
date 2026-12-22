@@ -6,3 +6,5 @@ Surface biotinylation in the neuronal cell-line study distinguishes surface disp
 
 The worm PAINT seed WBGene00003558 resolves to nca-2, G5EDM1. The original WormBase annotations to cholinergic and GABAergic transmission are genetic interactions with nca-1, WBGene00006809. In the primary study, single mutants have normal locomotion and double mutants fail to sustain it. Axonal excitability links channel activity to synaptic release at both types of junction [PMID:18336069]. These experiments give no transmitter-specific mechanism for the single human paralog.
 The primary studies and ortholog records were reviewed manually. The Perplexity provider was unavailable.
+
+The nca-1;nca-2 postsynaptic current phenotype supports a role in worm transmission. The two human transmitter-specific rows remain undecided for the same reason their ancestral placements remain unresolved. Whole-cell current persists across the tested voltage range (PMID:32494638), whereas single-channel measurements gave a low open probability (PMID:34929720). The gene review asks how GO represents these observations together.
