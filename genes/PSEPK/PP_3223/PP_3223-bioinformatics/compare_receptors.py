@@ -1,3 +1,7 @@
+# /// script
+# requires-python = ">=3.10"
+# dependencies = ["biopython==1.85"]
+# ///
 """Compare KT2440 PP_3223 with two ligand-characterized E. coli receptors."""
 import argparse
 from pathlib import Path
@@ -28,6 +32,17 @@ def main():
         ]
         print(accession, f"{alignment.counts().identities}/{alignment.shape[1]}",
               *spans, f"{alignment.score:g}", sep="\t")
+        if accession == "P33590":
+            # PDB 4I8C chain A His416 maps to His438 in the UniProt precursor.
+            donor_index = 438 - 1
+            assert donor.seq[donor_index] == "H"
+            positions = alignment.indices
+            target_indices = positions[0, positions[1] == donor_index]
+            if len(target_indices) and target_indices[0] >= 0:
+                i = target_indices[0]
+                print(f"NikA His438 aligns to PP_3223 {target.seq[i]}{i + 1}")
+            else:
+                print("NikA His438 has no aligned PP_3223 residue")
 
 
 if __name__ == "__main__":
