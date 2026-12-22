@@ -9,3 +9,11 @@ Sigg et al. tested tagged human candidates in IMCD3 cells. Figure S1B labels CCD
 The mouse study found γ-tubulin colocalization, defective elongating spermatids and distortion of the manchette. The distinction between mouse protein and host cell matters for interpreting both ISS rows. The knockout affects head shape from step 11 and the assembly and removal of manchette-associated proteins. Coimmunoprecipitation does not establish a direct interaction surface or motor activity. [PMID:39157459]
 
 The conserved human process assignment rests on orthology. The module records the Ccdc178/Cfap53 relationship using mouse participants. There was no Q5BJE1 activity in the production GO-CAM index. A Europe PMC search for CCDC178 in human and sperm literature also located PMID:38358459 on gastric carcinoma; its cell-line results do not test the manchette mechanism. Falcon was unavailable; sources for the manual review were the two primary articles, the supplemental figure and Table S5.
+
+## Supplementary evidence checked 2026-12-22
+
+Sigg et al. Figure S1B shows the tagged human construct in a mouse host cell. The CCDC178 tile supplies the observation, the legend identifies the markers, and Table S5 identifies the screened protein as C18orf34. Dong et al. used a different design: the “Plasmids” paragraph identifies both Ccdc178 and Cfap53 as derived from mouse testis cDNA, despite expression in human host cells. [PMID:29257953, Figure S1B and Table S5] [PMID:39157459, Supplementary Materials and Methods]
+
+In Dong et al. Figure 1J, the authors identify missing manchette microtubules in knockout sections. Figure 1I also shows retained bundles with abnormal length and attachment. This supports normal manchette assembly as a core process by orthology without implying the complete absence of a manchette in every cell. The axonemal 9 + 2 phenotype concerns a different structure. For comparison, the AXDND1 review describes an initially formed manchette that persists abnormally late. [PMID:39157459, Figure 1I–J]
+
+The Perplexity fallback was attempted on 2026-12-22 and returned a provider-unavailable error. Both primary papers and the two sets of supplementary materials were checked directly.
