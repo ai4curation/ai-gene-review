@@ -1,0 +1,69 @@
+history_version: 1
+target:
+  kind: gene
+  slug: CCT7
+  organism: yeast
+  path: genes/yeast/CCT7/CCT7-ai-review.yaml
+session:
+  id: 2026-12-22T151111Z-pr-shepherd-e7a0a0
+  timestamp: '2026-12-22T15:11:11Z'
+  actors:
+  - type: ai_agent
+    name: pr-shepherd
+    model: claude-opus-5
+    agent_tool: claude-code
+links:
+  issues: []
+  prs:
+  - https://github.com/ai4curation/ai-gene-review/pull/3682
+  urls: []
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - existing_annotations
+  summary: 'CCT7: split the duplicated GO:0006457 IDA pair into one decision per source
+    row'
+  details: |
+    Addressed the blocking item raised twice on PR 3682 (the maintainer's
+    2026-12-18 pre-review and the re-review of head b57c91b): one
+    existing_annotations decision was covering two source rows.
+
+    CCT7-goa.tsv:11 (ComplexPortal, 2025-09-18) and :15 (SGD, 2013-08-07) are both
+    `involved_in GO:0006457 ECO:0000314 IDA PMID:16762366` with empty WITH/FROM and
+    differ only in Assigned By, which is not part of an existing_annotation source
+    assertion. The single ACCEPT entry at CCT7-ai-review.yaml:276 has been split
+    into two ACCEPT entries, one per source row, each naming the group whose row it
+    decides and reusing the same rationale and the same verbatim PMID:16762366
+    quote. The action is unchanged on both: the claim is the same and the direct
+    evidence is the same, so this is coverage of the source rows, not a change of
+    verdict. The two entries carry distinguishing summary/reason text because the
+    stub seeder's key omits Assigned By (goa_validator.py seeding_key), so a later
+    `just fetch-gene` will not regenerate the second entry and the pair has to be
+    hand-maintained.
+
+    Knock-on bookkeeping in the campaign audit record
+    (projects/IBA_REVIEW/rereview-2026-09-20/cct7-tric-eta-current-goa.yaml): the
+    `duplicate_live_rows_collapsed` clause no longer describes the review, so it is
+    replaced by `duplicate_live_rows_reviewed_separately`; counts move to
+    final_rows 19, final_active_rows 14, final_retired_rows 5, ACCEPT 12 (MODIFY 5
+    and TOO_GENERAL 2 unchanged), each recounted directly from the review file; and
+    the outcome gained a clause recording the split.
+
+    Verification: `just validate yeast CCT7` is Valid with the one pre-existing
+    core_functions[0].locations GO:0005829 warning, untouched here.
+    verify_sources.py was re-run as the re-review asked: CCT7's entry still reports
+    `missing_source_assertions: {}` against 16 original non-new annotations, so the
+    extra current-side entry creates surplus rather than a missing assertion. The
+    regenerated source-preservation-check.json was reverted rather than committed,
+    because re-running it rewrites all 243 gene entries in that shared file from a
+    newer baseline, which is outside this PR's slice.
+
+    Not addressed here: progress.json's two-row offset against progress.tsv (179 vs
+    181 reviewed). One unit is CCT7 and the other is main's pre-existing drift, and
+    the two options the reviewer set out differ in what they claim about that
+    drift, so it is left as an author call.
+
+    This session ran at reasoning_effort high; the slot is absent from this
+    branch's src/ai_gene_review/schema/history.yaml, which predates it on main, so
+    it is recorded here in prose instead.
