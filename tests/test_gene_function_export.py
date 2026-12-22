@@ -1,5 +1,6 @@
 """Tests for the gemgo GeneFunctionSet exporter, on a small fixture."""
 
+import gzip
 import shutil
 from pathlib import Path
 
@@ -108,6 +109,37 @@ def test_rhea_compound_ids_are_not_reactions(gfs: dict) -> None:
         for r in a.get("reactions", [])
     }
     assert reactions == {"RHEA:10000", "RHEA:20000"}
+
+
+def test_flybase_table_adds_missing_flybase_ids(tmp_path: Path) -> None:
+    """Entries without a FlyBase xref get one from FlyBase's UniProt table."""
+    table = tmp_path / "fbgn_NAseq_Uniprot.tsv.gz"
+    with gzip.open(table, "wt") as fh:
+        fh.write((DATA / "fbgn_NAseq_Uniprot.tsv").read_text())
+    assert gfe.load_flybase_uniprot(table) == {
+        "P00001": ["FlyBase:FBgn0000001"],  # the Dsim row is ignored
+        "Q00002": ["FlyBase:FBgn0000002"],
+    }
+    inputs = fixture_inputs()
+    inputs.flybase_uniprot = table
+    stats = gfe.ExportStats()
+    built = gfe.build_gene_function_set(
+        CFG,
+        inputs,
+        DATA / "genes" / "TEST",
+        DATA / "gocams",
+        repo_root=DATA,
+        stats=stats,
+    )
+    ids = {g["id"]: g["gene_ids"] for g in built["genes"]}
+    assert ids["UniProtKB:P00001"] == [
+        "OLN:b0001",
+        "NCBIGene:100",
+        "FlyBase:FBgn0000001",
+        "symbol:abc",
+    ]
+    assert ids["UniProtKB:Q00002"].count("FlyBase:FBgn0000002") == 1
+    assert stats.flybase_ids_added == 1
 
 
 def test_protein_name_ec_without_catalytic_activity(genes: dict) -> None:

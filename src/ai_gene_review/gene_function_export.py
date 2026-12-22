@@ -24,6 +24,7 @@ replacement terms and core functions each get an ``AIGR_REVIEW`` support.
 from __future__ import annotations
 
 import csv
+import gzip
 import hashlib
 import json
 import re
@@ -58,6 +59,12 @@ UNIPROT_FIELDS = (
     "accession,gene_names,xref_geneid,xref_flybase,xref_ensembl,xref_sgd,"
     "xref_pombase,ec,rhea,cc_catalytic_activity,cc_subcellular_location"
 )
+# FlyBase's own UniProt table, pinned to a release so the export is reproducible.
+FLYBASE_RELEASE = "2026_04"
+FLYBASE_UNIPROT_URL = (
+    f"https://s3ftp.flybase.org/releases/FB{FLYBASE_RELEASE}/precomputed_files/"
+    f"genes/fbgn_NAseq_Uniprot_fb_{FLYBASE_RELEASE}.tsv.gz"
+)
 DERIVED_GO_REFS = frozenset({"GO_REF:0000003", "GO_REF:0000116"})
 
 KEPT_ACTIONS = {"ACCEPT", "KEEP_AS_NON_CORE", "TOO_GENERAL"}
@@ -88,6 +95,9 @@ class TaxonConfig:
     label: str
     genes_dir: str
     reviewed_only: bool = False
+    # Add FlyBase genes from FlyBase's UniProt table, since some fly entries
+    # carry no FlyBase cross-reference.
+    flybase_table: bool = False
 
 
 TAXA: dict[int, TaxonConfig] = {
@@ -98,7 +108,7 @@ TAXA: dict[int, TaxonConfig] = {
         TaxonConfig(9606, "Homo sapiens", "human", reviewed_only=True),
         TaxonConfig(272630, "Methylorubrum extorquens AM1", "METEA"),
         TaxonConfig(284812, "Schizosaccharomyces pombe 972h-", "SCHPO"),
-        TaxonConfig(7227, "Drosophila melanogaster", "DROME"),
+        TaxonConfig(7227, "Drosophila melanogaster", "DROME", flybase_table=True),
     )
 }
 
@@ -231,7 +241,50 @@ def fetch_inputs(
         path, record = fetch(name, url, cache / fname, headers, refresh)
         paths[key] = path
         sources.append(record)
+    if cfg.flybase_table:
+        path, record = fetch(
+            "FlyBase fbgn_NAseq_Uniprot",
+            FLYBASE_UNIPROT_URL,
+            cache / f"fbgn_NAseq_Uniprot_fb_{FLYBASE_RELEASE}.tsv.gz",
+            None,
+            refresh,
+        )
+        paths["flybase_uniprot"] = path
+        sources.append({**record, "version": f"FB{FLYBASE_RELEASE}"})
     return InputFiles(**paths), sources
+
+
+def load_flybase_uniprot(path: Path) -> dict[str, list[str]]:
+    """UniProt accession -> ``FlyBase:`` gene ids, from FlyBase's table.
+
+    Columns: gene symbol, organism, FBgn, nucleotide accession, protein
+    accession, UniProt accession, ...; only ``Dmel`` rows are read.
+    """
+    out: dict[str, set[str]] = defaultdict(set)
+    with gzip.open(path, "rt") as fh:
+        for line in fh:
+            if line.startswith("#"):
+                continue
+            cols = line.rstrip("\n").split("\t")
+            if len(cols) > 5 and cols[1] == "Dmel" and cols[5]:
+                out[cols[5]].add(f"FlyBase:{cols[2]}")
+    return {acc: sorted(ids) for acc, ids in out.items()}
+
+
+def add_gene_ids(entries: list["UniProtEntry"], extra: dict[str, list[str]]) -> int:
+    """Append ids from ``extra`` that an entry lacks; return entries changed.
+
+    New ids go after the entry's own cross-references and before its symbol.
+    """
+    changed = 0
+    for e in entries:
+        new = [i for i in extra.get(e.accession, []) if i not in e.gene_ids]
+        if new:
+            symbols = [i for i in e.gene_ids if i.startswith("symbol:")]
+            rest = [i for i in e.gene_ids if not i.startswith("symbol:")]
+            e.gene_ids = rest + new + symbols
+            changed += 1
+    return changed
 
 
 @dataclass
@@ -245,6 +298,7 @@ class InputFiles:
     rhea2go: Path
     rhea2ec: Path
     go: Path
+    flybase_uniprot: Optional[Path] = None
 
 
 # ---------------------------------------------------------------------------
@@ -1046,6 +1100,7 @@ class ExportStats:
     goa_rows_unmatched_accession: int = 0
     reviews_unmatched_accession: list[str] = field(default_factory=list)
     gocam_activities: int = 0
+    flybase_ids_added: int = 0
 
 
 def build_gene_function_set(
@@ -1063,6 +1118,10 @@ def build_gene_function_set(
     go = load_go_terms(inputs.go)
     sl_go = load_uniprot_locations(inputs.uniprot_locations)
     entries = load_uniprot(inputs.uniprot, rhea)
+    if inputs.flybase_uniprot is not None:
+        stats.flybase_ids_added = add_gene_ids(
+            entries, load_flybase_uniprot(inputs.flybase_uniprot)
+        )
     builders = {e.accession: GeneBuilder(e, go, rhea) for e in entries}
     for b in builders.values():
         b.add_uniprot(sl_go)
@@ -1212,4 +1271,6 @@ def export_gene_functions(
     summary["goa_rows_skipped_no_uniprot_entry"] = stats.goa_rows_unmatched_accession
     summary["reviews_skipped_no_uniprot_entry"] = len(stats.reviews_unmatched_accession)
     summary["gocam_activity_assignments"] = stats.gocam_activities
+    if cfg.flybase_table:
+        summary["genes_gaining_flybase_id"] = stats.flybase_ids_added
     return summary
