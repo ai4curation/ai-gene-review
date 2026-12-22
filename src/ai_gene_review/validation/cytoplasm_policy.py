@@ -21,7 +21,9 @@ policy is ``projects/CYTOPLASM.md``. In short:
 * **Prokaryotes.** With no organelles, cytoplasm is the main localisation contrast
   (with membrane, periplasm and the outside) and is informative. The normal rules
   apply, and like a root organelle term it is never ``TOO_GENERAL``.
-* **Viruses** and entries whose lineage cannot be read are out of scope.
+* **Viruses** are covered by ``viral_host_terms``: GO restricts cytoplasm to cellular
+  organisms, so a viral protein's location is ``GO:0030430`` host cell cytoplasm.
+  Entries whose lineage cannot be read are out of scope.
 
 What is flagged (WARNING, ``check_type: cytoplasm_policy``), for eukaryotic entries
 only, judged from the ``OC`` lineage of the UniProt record beside the review:
@@ -116,11 +118,21 @@ def uniprot_domain(uniprot_text: str) -> Optional[str]:
 
 
 def domain_for_review(yaml_file: Path) -> Optional[str]:
-    """Lineage domain from the UniProt record beside a review (None if none)."""
+    """Lineage domain from the UniProt record beside a review (None if none).
+
+    Reads only up to the first ``OC`` line, which comes near the top of the record,
+    so a corpus-wide pass does not read every record in full.
+    """
     records = sorted(Path(yaml_file).parent.glob("*-uniprot.txt"))
     if not records:
         return None
-    return uniprot_domain(records[0].read_text(errors="replace"))
+    with records[0].open(errors="replace") as fh:
+        for line in fh:
+            if line.startswith("OC   "):
+                return uniprot_domain(line)
+            if line.startswith("SQ   "):
+                break
+    return None
 
 
 def _term_id(annotation: Dict[str, Any]) -> Optional[str]:
