@@ -12,6 +12,6 @@ In human mitochondria, He and colleagues identified an assembly intermediate tha
 
 ## Annotation and phylogeny
 
-Three of the four imported annotations can retain their terms and relations. The transporter row keeps GO:0015078 and proposes changing its relation from enables to contributes_to. The membrane-sector membership, inner-membrane location and contribution to rotary ATP synthase activity each have a separate curator-inference row.
+The two biological-process rows retain their terms and relations. The mitochondrial membrane location is too general once the separate inner-membrane inference is included. The transporter row keeps GO:0015078 and proposes changing its relation from enables to contributes_to. The membrane-sector membership, inner-membrane location and contribution to rotary ATP synthase activity each have a separate curator-inference row.
 
 The Aedes record identifies the metazoan ATP8 family (InterPro IPR001421, Pfam PF00895). The retrieved record has no PANTHER family and none of the four GOA rows is IBA. These sources identify no ancestral PANTHER node for a PAINT request. [InterPro IPR001421](https://www.ebi.ac.uk/interpro/entry/InterPro/IPR001421/) · [UniProt B0FWC9](https://www.uniprot.org/uniprotkb/B0FWC9/entry)
