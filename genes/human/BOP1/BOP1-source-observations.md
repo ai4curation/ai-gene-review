@@ -27,7 +27,7 @@ Counts are unique author-residue pairs across positive-occupancy non-hydrogen AT
 Reproduce the three 8FKP counts from the repository root using the compressed model identified above.
 
 ```bash
-python genes/human/BOP1/BOP1-bioinformatics/contacts.py 8FKP.cif.gz
+curl --fail --location --output 8FKP.cif.gz https://files.rcsb.org/download/8FKP.cif.gz && python genes/human/BOP1/BOP1-bioinformatics/contacts.py 8FKP.cif.gz
 ```
 
 PANTHER 19.0 leaf PTN000426833 is ARATH|TAIR=locus=2063099|UniProtKB=F4IH25 in PTHR17605:SF0. The Arabidopsis BOP1 experiment (PMID:27440937) therefore samples the plant side of the eukaryotic gain.
@@ -41,3 +41,11 @@ InterPro IPR028598, WD repeat BOP1/Erb1. Source https://www.ebi.ac.uk/interpro/a
 This entry represents the WD repeat BOP1/Erb1 family. Members of this family are ribosome biogenesis proteins.
 
 In humans and mice, BOP1 is a component of the PeBoW complex (composed of BOP1, PES1 and WDR12), which is required for maturation of 28S and 5.8S ribosomal RNAs and formation of the 60S ribosome [[cite:PUB00043630]].
+
+## HeLa mRNA interactome
+
+Castello et al., Table S1, worksheet 1 (`HeLa mRNA interactome.txt`), Excel row 691. Selected columns in worksheet order (A–E and H). SHA-256 of the workbook: `5597b8c3690f652d31f419df9e0c4866d08ab8680526425f9768bfb53bc83a3b`. [Table S1](https://ars.els-cdn.com/content/image/1-s2.0-S0092867412005764-mmc1.xls)
+
+ENSEMBLID | Symbol | mRNAbinding | IdentifiedCL | IdentifiedControl | RefSeq
+
+ENSG00000170727 | BOP1 | mRNA-interactome | identified | not identified | NP_056016

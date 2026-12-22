@@ -11,3 +11,9 @@ HPA identifies mitotic chromosomes alongside the predominant nucleolar staining 
 ## Complex and family scope
 
 The existing human ribosome_biogenesis module models BOP1 in its PeBoW node alongside PES1 and WDR12. There is no Q14137 BOP1 annoton in the production GO-CAM index checked for this review. The Arabidopsis BOP1 ortholog is in the plant daughter of the eukaryotic root and participates in the large-subunit biogenesis machinery (PMID:27440937). Plant particle association does not demonstrate direct contact to a particular rRNA or identify a specific precursor stage.
+
+## RNA binding, PeBoW assembly and precursor processing
+
+The HeLa capture result maps BOP1 to poly(A) RNA (PMID:22658674, Table S1). In 8FKP, the 28S contact and the lack of a 5.8S contact within 4 Å apply to state A1 alone. Loss of BOP1 also disrupts PES1–WDR12 copurification (PMID:17353269), establishing a protein adaptor role.
+
+Mouse Bop1 is needed at sites in ITS1, ITS2 and the 3′ external spacer (PMID:12048210). Human depletion affects ITS1 site 2a (PMID:23439679). The external-spacer result is from mouse and is not proposed as a separate human annotation. QuickGO returned zero exact GO:0000447 annotations for human BOP1 and a human UTP20 annotation to this process (PMID:15590835). GO:0000447 describes participation in an ITS1 processing step. It does not confer nuclease molecular function. The existing ribosome biogenesis module discusses BOP1 at that step. The accepted ITS2 row concerns a different spacer.
