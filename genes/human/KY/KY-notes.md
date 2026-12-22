@@ -1,0 +1,15 @@
+# Human kyphoscoliosis protein
+
+## Skeletal muscle evidence
+
+Human muscle with biallelic KY loss shows disrupted filamin C and Xin distribution. In the original case, staining of longitudinal muscle sections identified focal sarcomeric remodeling. Mouse Ky-deficient muscle has a similar distribution of filamin C. This gives cross-species evidence for maintenance of the organization of muscle fibers. The human biopsy measured the disposition of partner proteins. Endogenous KY localization at Z-discs was tested separately in mouse C2C12-derived myotubes. [Human histopathology, PMID:27485408](https://pmc.ncbi.nlm.nih.gov/articles/PMC5117942/) and [Z-band complex, PMID:20206623](https://pubmed.ncbi.nlm.nih.gov/20206623/)
+
+Beatham and colleagues screened a human muscle cDNA library with mouse KY. They confirmed interactions with filamin C and other sarcomeric proteins. Mouse KY preparations were active on fluorescent substrates. The group also observed filamin C degradation in transfected COS-7 cells. In a later study, Baker and colleagues reported that they had not reproduced enzymatic activity on the candidate partners using muscle extracts or defined buffers. Their interaction and localization data instead supported a Z-band assembly containing KY, filamin C and IGFN1. Endogenous cleavage of filamin C by human KY remains unresolved. [Mouse biochemical study, PMID:15385448](https://doi.org/10.1093/hmg/ddh308) and [follow-up study, PMID:20206623](https://www.sciencedirect.com/science/article/abs/pii/S0014482710000893)
+
+Mouse loss of Ky impairs the hypertrophic response of skeletal muscle. The human loss-of-function studies provide independent evidence for a muscular role. In zebrafish, ky deficiency altered expression of bag3 and filamin C genes while muscle morphology was relatively preserved. Mammalian muscle pathology and the measured response to mechanical loading in fish support different levels of inference. [Mouse muscle study, PMID:11136708](https://pubmed.ncbi.nlm.nih.gov/11136708/), [human congenital myopathy, PMID:27484770](https://pubmed.ncbi.nlm.nih.gov/27484770/) and [zebrafish and mouse comparison, PMID:29914939](https://pmc.ncbi.nlm.nih.gov/articles/PMC6078408/)
+
+Manual primary-literature review, 22 December 2026. The configured Perplexity provider was unavailable.
+
+Two later human biopsy cases linked KY variants to reduced KY protein abundance by immunoblotting and to myofibrillar degeneration. Patient muscle contained inclusions positive for KY and filamin C. These observations support loss of muscle fiber organization. Inclusion staining measures an abnormal distribution and does not establish the physiological site of the wild-type protein. [Human muscle tissue and immunoblot study, PMID:41223033](https://doi.org/10.1177/22143602251387026)
+
+The displayed human sequence is Q8NBH2-4. Isoform Q8NBH2-3 lacks canonical residues 67–87. The muscle localization and interaction experiments cited here do not resolve the roles of these two human products. [Reviewed human UniProt record](https://www.uniprot.org/uniprotkb/Q8NBH2/entry)
