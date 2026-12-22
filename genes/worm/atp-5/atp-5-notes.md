@@ -28,6 +28,6 @@
   - `GO:0015078` (`enables` `proton transmembrane transporter activity`, `IEA` `InterPro:IPR008689`/`IPR036228`): `REMOVE` + `source_defects` (`WRONG_TERM` on `INTERPRO` `InterPro:IPR008689`); `Q17763` has zero transmembrane helices (`max KD18 = 0.750`) and resides on the matrix face of the peripheral stalk, whereas transmembrane proton conduction occurs at the Fo subunit a / c8-ring interface (`PMID:29074581`, `PMID:38164968`).
   - `GO:1902600` (`involved_in` `proton transmembrane transport`, `IEA` `GO_REF:0000108` from `GO:0015078`): `MARK_AS_OVER_ANNOTATED`.
 - **Proposed `NEW` Direct Molecular Function**:
-  - `enables` `GO:0005198` (`structural molecule activity`, `IDA` `PMID:38164968`), capturing the direct non-catalytic peripheral-stalk structural-clamp role of *C. elegans* `ATP-5` resolved by cryo-ET sub-tomogram averaging, mass spectrometry, and peripheral-stalk modeling (`PMID:38164968`).
+  - `enables` `GO:0005198` (`structural molecule activity`, `IC` `GO_REF:0000036` from `GO:0045259`), capturing the direct non-catalytic peripheral-stalk structural-clamp role of *C. elegans* `ATP-5` established by Nano-LC mass spectrometry of purified dimers, cryo-ET sub-tomogram averaging, and peripheral-stalk modeling (`PMID:38164968`).
 - **UniProt TrEMBL `ARBA` Keyword Note**:
   - `UniProtKB:Q17763` carries automated ARBA keyword `KW   CF(0)` (chloroplast Fo nomenclature) and `Hydrogen ion transport`; documented in `references[].reference_review` and `source_defects`.
