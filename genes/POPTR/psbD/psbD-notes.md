@@ -14,3 +14,4 @@
 - **GOA and UniProt were refreshed.** The 12 GOA rows are the same terms as before; only dates changed.
 - **Comparator check for the NEW binding rows.** QuickGO has no GO:0048038 (quinone binding) or GO:0030145 (manganese ion binding) row on P83755, P56761, P0A444, P09192 or D0VWR8. The same query returns GO:0030145 for E. coli sodA, so it can find a positive. The only binding terms the HAMAP rules for D1 and D2 emit are iron and chlorophyll binding. The rows are proposed because the subunit itself binds the ligand in the structure [PMID:36826741, PMID:24678671].
 - **No GO-CAM applies.** A search of `gocams/` for the Arabidopsis accessions and locus codes (P83755, P56761, AtCg00020, AtCg00270) and for the photosystem II terms found no model.
+- **The NEW rows are IC, not ISS.** Synechocystis D2 (P09192) has GO:0010242 only as an electronic row and has no GO:0048038 row, so there is no experimental annotation to transfer.
