@@ -7,7 +7,7 @@
 
 ## 2026-12-22 re-review
 
-- **Why GOA is empty.** The empty GOA file is correct. UniProt has deleted Q70ZL7 (UniProt REST: `inactiveReasonType: DELETED`, `deletedReason: Not part of a reference proteome`), and QuickGO returns 0 rows for Q70ZL7, Q70ZL7, Q70Z31, Q70Z32 and Q70Z33. As a positive control the same query returns 6 rows for Q70ZL8 and 765 rows for taxon 62337. The six electronic GO lines in the committed UniProt file (entry of 28-JAN-2026) date from before the deletion.
+- **Why GOA is empty.** The empty GOA file is correct. UniProt has deleted Q70ZL7 (UniProt REST: `inactiveReasonType: DELETED`, `deletedReason: Not part of a reference proteome`), and QuickGO returns 0 rows for each of the four TUA accessions (Q70ZL7, Q70Z31, Q70Z32 and Q70Z33). As a positive control the same query returns 6 rows for Q70ZL8 and 765 rows for taxon 62337. The six electronic GO lines in the committed UniProt file (entry of 28-JAN-2026) date from before the deletion.
 - No `NEW` rows are proposed: there is no live UniProt entry for GOA to attach them to. The function is recorded in `core_functions`.
 - **Not four paralogs.** The four TUA records come from different plants and taxa (AJ431262 here is Miscanthus sinensis isolate ms 1 from China). The paper behind them reports one group homologous to the maize tua5 locus with "a likely allelic relationship between the Miscanthus clusters" [PMID:21659104]. The earlier review asked how these "paralogs" are specialised; that question had no basis and was replaced.
 - The paper cited in the UniProt record as "Molecular cloning and evolutionary analysis of Miscanthus alpha-tubulin genes" is PMID:21659104, published under a different title (same journal, volume and pages).

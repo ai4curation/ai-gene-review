@@ -1,7 +1,7 @@
 """Compare the four Miscanthus TUA alpha-tubulin records (standard library only).
 
 Reads the ENA flat files in data/ and the UniProt flat files of the four reviews
-(plus mouse Tuba1a) and writes RESULTS.md:
+and writes RESULTS.md:
 
 1. source organism, variety and country of each genomic clone;
 2. pairwise protein differences between the four records;
@@ -97,7 +97,6 @@ def main() -> None:
         d = diffs(prot[g], insert)
         out.append(f"- {g} vs corrected TUA3: {len(d)} differences ({', '.join(d)})")
     out += ["", "## 4. GTP-hydrolysis glutamate (alpha-tubulin E254)", ""]
-    prot["mouse Tuba1a"] = uniprot_seq(GENES / "mouse/Tuba1a/Tuba1a-uniprot.txt")
     for g, s in prot.items():
         out.append(f"- {g}: residue 254 is {s[253]} (context {s[246:261]}, starting at 247)")
     (HERE / "RESULTS.md").write_text("\n".join(out) + "\n")

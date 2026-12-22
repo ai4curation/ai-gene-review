@@ -43,4 +43,3 @@ Corrected TUA3 against the others:
 - TUA2: residue 254 is E (context AINVDVTEFQTNLVP, starting at 247)
 - TUA3: residue 254 is E (context AINVDVTEFQTNLVP, starting at 247)
 - TUA6: residue 254 is E (context AINVDVTEFQTNLVP, starting at 247)
-- mouse Tuba1a: residue 254 is E (context ALNVDLTEFQTNLVP, starting at 247)
