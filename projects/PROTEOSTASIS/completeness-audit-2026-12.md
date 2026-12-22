@@ -1,6 +1,7 @@
 ---
 title: "Proteostasis completeness audit, December 2026"
-autolink_exclude: [ATM]
+species: [human]
+autolink_exclude: [HSP70, HSP90, RPS7]
 ---
 
 # Proteostasis completeness audit, December 2026
