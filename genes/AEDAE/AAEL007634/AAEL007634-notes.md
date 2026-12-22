@@ -11,3 +11,7 @@ The human KRTCAP2 homolog is an integral ER protein. Roboti and High localized i
 ## Candidate PAINT request
 
 Both Aedes Q1HQF8 and human Q8N6L1 map to PTHR32001:SF1. The tick Q5Q995 phylogeny traces GO:0006487 to node PTN001278656 at the family root and identifies Q8N6L1 as its experimental seed. The two Aedes GOA records contain no IBA. Ask PAINT to verify the Aedes placement and check for an intervening loss before exporting protein N-linked glycosylation. The human experimental annotations independently support the functional inferences in this review. [UniProt Q1HQF8](https://www.uniprot.org/uniprotkb/Q1HQF8/entry) · [Q5Q995 phylogenetic evidence](../../IXOSC/Q5Q995/Q5Q995-phylo.yaml) · [Human KRTCAP2 GO annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=Q8N6L1)
+
+## OST module follow-up
+
+The oligosaccharyltransferase complex module names OSTC/DC2 as the OST-A translocon adaptor. It should also record the evidence for KCP2's contribution with DC2, while keeping the evidence for the individual roles distinct. [Shrimal et al., human OST-A experiments](https://pubmed.ncbi.nlm.nih.gov/28860277/)
