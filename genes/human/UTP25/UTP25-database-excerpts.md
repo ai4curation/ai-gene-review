@@ -29,3 +29,11 @@
 [hasComponent.displayName](https://reactome.org/ContentService/data/query/R-HSA-6790891)
 
 > DIEXF [nucleoplasm]
+
+## Castello et al., Table S1 (PMID:22658674)
+
+Sheet `HeLa mRNA interactome.txt`, row 312, columns A–E in workbook order. The crosslinked and control calls are separate columns. The workbook SHA-256 is `5597b8c3690f652d31f419df9e0c4866d08ab8680526425f9768bfb53bc83a3b`. [Authors’ Table S1](https://ars.els-cdn.com/content/image/1-s2.0-S0092867412005764-mmc1.xls)
+
+ENSEMBLID | Symbol | mRNAbinding | IdentifiedCL | IdentifiedControl
+
+ENSG00000117597 | DIEXF | mRNA-interactome | identified | not identified
