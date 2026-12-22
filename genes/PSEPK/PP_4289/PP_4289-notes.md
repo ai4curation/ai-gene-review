@@ -30,9 +30,15 @@
 - GO:0016661 is used as the core MF because it captures oxidation of a
   nitrogenous donor without inventing an electron acceptor; GO:0009055 remains
   accepted as the electron-transfer component. Eight predicted transmembrane
-  helices support plasma-membrane localization with ISM evidence. GO:0005887
-  cannot be used for the stronger wording because it is obsolete and replaced
-  by GO:0005886.
+  helices establish membrane insertion; which membrane is an inference, not a
+  measurement on Q88F11, and it comes from the family-level topology in
+  [PMID:26349049 "Cleavable signal peptides are not identified in PuuD
+  sequences, so in these proteins helix I is assumed to function as a signal
+  anchor for the targeting to the plasma membrane"], with the C-terminal
+  cytochrome c-like domain on the periplasmic face [PMID:26349049 "the Cyt_c
+  domain is located outside the plasma membrane"]. The GO:0005886 row is
+  therefore ISM and carries that hedge. GO:0005887 cannot be used for the
+  stronger wording because it is obsolete and replaced by GO:0005886.
 - The OpenScientist report correctly recovered the PuuD architecture and states
   both `No direct biochemistry on PP_4289 itself.` and `Electron acceptor
   unidentified.` It nevertheless depicts the Q88F11 reaction as urate + O2 ->
