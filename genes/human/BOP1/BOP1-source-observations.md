@@ -24,6 +24,12 @@ Chain SS (Ribosome biogenesis protein BOP1) forms 106 residue pairs within 4.0 a
 
 Counts are unique author-residue pairs across positive-occupancy non-hydrogen ATOM coordinates. They describe contacts in the deposited particle; they do not measure binding affinity.
 
+Reproduce the three 8FKP counts from the repository root using the compressed model identified above.
+
+```bash
+python genes/human/BOP1/BOP1-bioinformatics/contacts.py 8FKP.cif.gz
+```
+
 PANTHER 19.0 leaf PTN000426833 is ARATH|TAIR=locus=2063099|UniProtKB=F4IH25 in PTHR17605:SF0. The Arabidopsis BOP1 experiment (PMID:27440937) therefore samples the plant side of the eukaryotic gain.
 
 InterPro IPR012953, BOP1, N-terminal domain. Source https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR012953/
