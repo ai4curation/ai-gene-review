@@ -1,0 +1,17 @@
+# Human MRPL53
+
+Human mL53 connects the uL10m stalk protein to bS18a in the body of the mitochondrial large ribosomal subunit. Brown and colleagues assigned mL53 in the human 39S map and described this bridge in their analysis of the L7/L12 stalk. Their preparation contained the isolated large subunit. The bridge is also visible in a later human mitoribosome model. [Brown et al., PMID:25278503](https://pmc.ncbi.nlm.nih.gov/articles/PMC4246062/) · [PDB 3J7Y](https://www.rcsb.org/structure/3J7Y) · [PDB 7QI4](https://www.rcsb.org/structure/7QI4)
+
+## Contacts at the stalk
+
+I compared model 1 heavy atoms in author chain k, counting pairs of residues with at least one interatomic distance of 4 Å or less. The modeled mL53 residues matched the Q96EL3 sequence after accounting for modified residues. In 3J7Y, 32 residue pairs contact uL10m and 16 contact bS18a. In 7QI4, the corresponding counts are 38 and 24. In both structures the guanidinium group of mL53 Arg31 approaches a backbone carbonyl of uL10m. The 7QI4 model also resolves seven residue pairs in contact with bL12m. Counts refer to the coordinates deposited for each particle. [3J7Y](https://www.rcsb.org/structure/3J7Y) · [7QI4](https://www.rcsb.org/structure/7QI4)
+
+The RNA interface is smaller than either main protein interface. Three mL53–16S rRNA residue pairs lie within 4 Å in 3J7Y and four in 7QI4. The closest 7QI4 pair is Lys41 NZ and the OP2 phosphate oxygen of C2166, separated by 3.18 Å. These observations locate mL53 on the stalk and establish direct contact with both ribosomal protein and RNA. [3J7Y](https://www.rcsb.org/structure/3J7Y) · [7QI4](https://www.rcsb.org/structure/7QI4)
+
+## Localization and interaction evidence
+
+MitoCoP supplementary Table S1 lists MRPL53 in protein group 9143 with representative Q96EL3 (protein-group sheet row 677 and gene sheet row 598). The Human Protein Atlas records mitochondrial staining. The MitoCarta3.0 inventory places MRPL53 in the matrix and lists APEX_matrix among the supporting assays. This is consistent with its position on the matrix-facing ribosome. [MitoCoP, PMID:34800366](https://pubmed.ncbi.nlm.nih.gov/34800366/) · [Human Protein Atlas](https://www.proteinatlas.org/ENSG00000204822-MRPL53/subcellular) · [MitoCarta3.0](https://www.broadinstitute.org/files/shared/metabolism/mitocarta/human.mitocarta3.0.html)
+
+The 15 protein-binding records report four reference/partner pairs in the 2014 interactome, ten in HuRI, and one in OpenCell. I matched each pair to the positive IntAct records by both protein accessions and PMID. The OpenCell association with hnRNP H (P31943) was recovered by anti-tag coimmunoprecipitation and expanded from a complex. The paired records, detection methods, expansion method and interaction accessions are in MRPL53-intact-records.tsv. [Rolland et al., PMID:25416956](https://pubmed.ncbi.nlm.nih.gov/25416956/) · [Luck et al., PMID:32296183](https://pubmed.ncbi.nlm.nih.gov/32296183/) · [OpenCell, PMID:35271311](https://pubmed.ncbi.nlm.nih.gov/35271311/)
+
+Each of the thirteen Reactome mitochondrial-inner-membrane rows includes Q96EL3 as a component of a mitoribosomal particle. The pathway compartment describes the membrane-associated translation machinery. The structures locate mL53 at its stalk, on the matrix side. [Reactome event R-HSA-5419277](https://reactome.org/content/detail/R-HSA-5419277) · [3J7Y](https://www.rcsb.org/structure/3J7Y)
