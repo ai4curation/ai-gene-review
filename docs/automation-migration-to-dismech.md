@@ -154,6 +154,16 @@ steps:
 after minting and does not refresh, so a longer job can finish its analysis and
 then 401 on every push.
 
+A job that needs longer, such as `shadow-issues-worker`, has the agent commit
+locally only, then mints a second token in a later step to push and open the PR.
+One trap there: `claude-code-action` rewrites `origin`'s URL to embed the token it
+was given, and a token in the URL takes precedence over the credential helper. A
+later push therefore still uses the agent step's token, expired or not, whatever
+`GH_TOKEN` holds. Reset the URL first
+(`git remote set-url origin "${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}.git"`) so
+the push goes through `gh auth setup-git`'s helper, which reads the step's fresh
+`GH_TOKEN`. A run on 2026-12-17 lost an hour's work to this before #8806.
+
 ---
 
 ## A green `main` is not a green suite

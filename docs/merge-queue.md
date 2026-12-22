@@ -22,24 +22,27 @@ applies. Existing approval and `test (3.12)` branch protection remain in force.
 `Build and test` handles `merge_group` with the same required check name. The paths
 filter understands the merge group, so changed-gene, prediction and reference
 checks use integration changes. Every group also runs the complete test suite,
-example tests, automation checks, all gene schemas, module/family checks and history
-validation. Validation-infrastructure changes retain full gene validation.
-Repo-wide literature/ontology revalidation and upstream PAINT verification retain
-their scheduled/manual coverage. This avoids refetching all literature per merge.
+example tests, automation checks, all gene schemas and history validation.
+Module and family checks are scoped to what the integration diff can break
+(`just validate-modules-changed` and `just validate-families-changed`, selected by
+`src/ai_gene_review/validation/ci_scope.py`): changed modules and modules that
+mention a changed module, gene, family, PTN, reference or file; every stage for
+families whose own folder or cited PTN nodes changed; and, for changed genes, the
+family/gene cross-check of their families plus their residue checks. Code,
+configuration, dependency and PANTHER-artifact changes select everything.
+Validation-infrastructure changes retain full gene, module and family validation.
+Repo-wide literature/ontology revalidation, full module and family validation and
+upstream PAINT verification retain their scheduled/manual coverage. This avoids
+refetching all literature per merge.
 
-Validation and tests run concurrently in the `validation (3.12)` and
-`suite (3.12)` jobs, each with its own checkout. Both use the same path rules in
-`.github/ci-path-filters.yaml`. The test job skips dependency setup when no tests
-are selected; merge groups always run the full suite. Only the validation job
-saves ontology, PANTHER and UniProt data caches; the test job can restore them
-but cannot publish data modified by fixtures.
-
-The final `test (3.12)` job retains the existing branch-protection context and
-requires **both** jobs to succeed. It runs even if a worker fails, is cancelled,
-or is skipped, and rejects all those outcomes. No branch-protection setting
-needs to change. Splitting adds a second checkout and runner, trading some
-Actions minutes for a shorter critical path; compare merge-group wall time
-before and after rollout rather than adding the two job durations.
+Validation and tests run in one job, `test (3.12)`, as in dismech: one runner and
+one checkout, validation steps first, then the test suite. Its matrix keeps the
+existing branch-protection context, so no branch-protection setting needs to
+change. The path rules in `.github/ci-path-filters.yaml` are read once. Ontology,
+PANTHER and UniProt caches are restored with `actions/cache/restore` and saved
+explicitly, once per key, after validation and before the test suite, so fixtures
+cannot publish modified data. A failing validation step skips the test suite of
+that run.
 
 Superseded PR and main-push runs are cancelled. Integration, scheduled and manual
 runs have unique concurrency groups. Queue CI failure is blocking; GitHub removes
@@ -84,11 +87,9 @@ earn review/check approval again. Already queued PRs are left alone by the agent
    Before creating it, check for an existing `merge-queue-main` rule to avoid duplicates.
 4. Verify an approved PR enters the queue, receives `test (3.12)` on its merge-group
    SHA, and merges after success. Watch queue-build duration, ejections and Actions
-   backlog when tuning concurrency. Eight groups can use up to sixteen runners
-   for `validation (3.12)` and `suite (3.12)`. Each short-lived `test (3.12)`
-   gate starts only after both workers finish, so it does not add a third
-   simultaneous runner per group. Superseded builds still finishing and other
-   Actions workloads can consume additional runners.
+   backlog when tuning concurrency. Eight groups can use up to eight runners for
+   `test (3.12)`. Superseded builds still finishing and other Actions workloads
+   can consume additional runners.
    Earlier failures or queue jumps can require rebuilding later speculative groups.
 
 The eight-build rollout relies on GitHub's native merge-queue checks:
