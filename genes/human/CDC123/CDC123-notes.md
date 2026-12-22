@@ -17,3 +17,9 @@ The human production GO-CAM index contains no O75794 activity. Q62834 is the rat
 GO:0005829 falls under GO:0005737. Exact QuickGO rows for human, rat and budding yeast CDC123 respectively: 0, 0, 0.
 
 GO:0016887 falls under GO:0016787. Exact QuickGO rows for human, rat and budding yeast CDC123 respectively: 0, 0, 0.
+
+## Human localization and nucleotide turnover
+
+HPA v26 gives one approved ICC/IF assessment for the three compartments. Nucleoplasm and Golgi are its main calls; cytosol is additional. All three are proposed as physical locations. Golgi and cytosol fall within cytoplasm, whereas nucleoplasm does not. None is assigned as the site of eIF2 assembly. The HPA accession, antibody and cell lines are recorded in the source observations. The survey abstract in PMID:10942595 does not identify which fusion produced cytoplasmic foci.
+
+Exact QuickGO comparators (human O75794, rat Q62834, yeast Q05791, respectively) returned 0, 0, 0 for GO:0005654 and 0, 0, 0 for GO:0005794. The human proposals use direct imaging of the named protein across three cell lines. Antibody evidence is shared among the locations. Independent confirmation would strengthen all three.

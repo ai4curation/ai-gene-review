@@ -33,3 +33,7 @@ PTN007647236 is WHEAT|EnsemblGenome=TraesCS7A02G047200|UniProtKB=A0A3B6R817 in P
 PTN007647234 is WHEAT|EnsemblGenome=TraesCS4A02G393400|UniProtKB=A0A3B6I2F1 in PTHR15323:SF8.
 
 PTN000393574 is ARATH|TAIR=locus=2115929|UniProtKB=Q9M0V1 in PTHR15323:SF6.
+
+## Antibody and cell-line evidence
+
+https://v26.proteinatlas.org/ENSG00000151465 (cellExpression, ICC/IF). HPA037830 stained nucleoplasm, Golgi apparatus and cytosol in A-431, U-251MG and U2OS cells. HPA v26 rates the cell-expression record approved. The HPA record designates nucleoplasm and Golgi apparatus as main locations and cytosol as additional.
