@@ -68,3 +68,10 @@ genetics shows LRIG3 opposing LRIG1 on EGFR in intestinal epithelium
 [PMID:42674110 "LRIG3 and LRIG1 oppose one another to balance EGFR signaling"], which is
 stronger support for the receptor-regulator core function than the abstract-only
 PMID:23723069 it previously rested on.
+
+### Review response (PR 9264)
+
+The BMP finding now reaches the description and a core function, which it did not in the
+first push while LRIG1 and LRIG2 both carried it in prose. No receptor-binding term is
+claimed for LRIG3: the co-immunoprecipitation experiments behind the LRIG1 and SMA-10
+receptor-binding rows did not test LRIG3, so its interface is inferred from the paralogs.

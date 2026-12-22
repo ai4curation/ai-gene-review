@@ -58,3 +58,17 @@ The direction is ligand-specific: GDF7 is suppressed by LRIG1 and enhanced by LR
 **Protein-binding policy.** Both LRIG3-partner GO:0005515 rows moved from
 MARK_AS_OVER_ANNOTATED to REMOVE. The relationship itself is now better recorded by
 PMID:42674110 [PMID:42674110 "LRIG3 and LRIG1 oppose one another to balance EGFR signaling"].
+
+### Review response (PR 9264)
+
+The `GO:0070700` row is coded ISO from mouse Lrig1, not IDA: the direct binding assays
+used overexpressed mouse LRIG1 in mouse N2a cells
+[PMID:38987622 "LRIG1 interacts directly with TGFβRI, TGFβRII, BMPRI and TGFβ1 in vitro."],
+and PMID:20502686 names no species for its constructs ("the mammalian ortholog LRIG1 and
+mammalian BMP receptors"), though its Figure 2 diagrams the human proteins. The TGF-beta
+receptor terms that the worm ortholog carries are deliberately not asserted here: the two
+studies disagree on whether the TGF-beta branch is LRIG-dependent at all
+[PMID:33469151 "receptor tyrosine kinase (RTK) signaling appeared unaltered in Lrig-null cells"]
+versus impaired TGF-beta activation in LRIG1-null neural stem cells. The `GO:0038023` row
+stays KEEP_AS_NON_CORE rather than MODIFY to `GO:0004888`: the deeper term would need this
+row's own evidence, and this row is an IBA from a pan-LRR-receptor root.
