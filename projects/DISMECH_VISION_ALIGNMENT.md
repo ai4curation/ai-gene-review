@@ -4,18 +4,18 @@ maturity: IN_PROGRESS
 description: Per-entry check that dismech's Mendelian non-syndromic vision disorders agree with the gene reviews, PANTHER family reviews, modules and GO-CAMs held here
 species: [human]
 index_group: CROSS_CUTTING
-genes: [ABCA4, ABCB6, AIPL1, ARL2BP, ARL6, ATF6, BBS1, BBS2, BBS9, BEST1, CABP4, CACNA1F, CACNA2D4, CAPN5, CEP290, CERKL, CFAP418, CHM, CHMP4B, CHST6, CNGA1, CNGA3, CNGB1, CNGB3, COL2A1, COL4A1, CRB1, CRX, CRYAA, CTNNB1, CYP1B1, CYP4V2, DCN, DHDDS, DNAJC30, EFEMP1, ELOVL4, EYS, FBN1, FBN2, FLVCR1, FOXC1, FOXE3, FTL, FZD4, GNAT1, GNAT2, GNB3, GPR179, GRK1, GRM6, GUCA1A, GUCY2D, IDH3B, IMPDH1, KCNV2, LRIT3, LRP5, MAF, MAK, MT-ND1, MT-ND6, NMNAT1, NYX, OAT, OPA1, OPN1LW, OPN1MW, OPN1SW, OPTN, OTX2, PAX6, PDE6A, PDE6B, PDE6C, PDE6G, PDE6H, PRPH2, RBP4, RD3, RDH12, RDH5, RHO, RLBP1, RP2, RPE65, SAG, SLC24A1, SOX2, SSBP1, TRPM1, TTC8, TULP1, WT1, ZEB1]
+genes: [ABCA4, ABCB6, ADAM9, AIPL1, ARL2BP, ARL6, ATF6, BBS1, BBS2, BBS9, BEST1, CABP4, CACNA1F, CACNA2D4, CAPN5, CEP290, CERKL, CFAP418, CHM, CHMP4B, CHST6, CNGA1, CNGA3, CNGB1, CNGB3, COL2A1, COL4A1, CRB1, CRX, CRYAA, CTNNB1, CYP1B1, CYP4V2, DCN, DHDDS, DNAJC30, EFEMP1, ELOVL4, EYS, FBN1, FBN2, FLVCR1, FOXC1, FOXE3, FTL, FZD4, FZD5, GNAT1, GNAT2, GNB3, GPR179, GRK1, GRM6, GUCA1A, GUCY2D, IDH3B, IHH, IMPDH1, KCNV2, LCA5, LRIT3, LRP5, MAF, MAK, MCAT, MT-ND1, MT-ND6, NMNAT1, NYX, OAT, OPA1, OPN1LW, OPN1MW, OPN1SW, OPTN, OTX2, PAX6, PDE6A, PDE6B, PDE6C, PDE6G, PDE6H, PRPH2, RBP4, RD3, RDH12, RDH5, RHO, RLBP1, RNU4-2, RP2, RPE65, SAG, SLC24A1, SOX2, SSBP1, TEK, TIMP3, TRPM1, TTC8, TULP1, WT1, ZEB1]
 ---
 
 # dismech vision disorders aligned with ai-gene-review
 
-**Bottom line (2026-12-01, work in progress):** dismech holds 126 entries for Mendelian,
+**Bottom line (2026-12-22, work in progress):** dismech holds 126 entries for Mendelian,
 eye-restricted vision disorders, caused by 171 genes. When this project started, 104 of
 those genes had no review here, none of the 23 GO-CAM models that contain them had been
 reviewed, and the PANTHER families of only 28 of them had a family review, so for most
 of these diseases the two resources could not be compared at all. The first tranche, the
 phototransduction cascade and the photoreceptor-to-bipolar-cell synapse, is now largely
-done: 24 genes have a new complete review (842 annotation rows), seven GO-CAM models and
+done: 23 genes have a new complete review (820 annotation rows), seven GO-CAM models and
 13 PANTHER families are reviewed, the phototransduction module is reconciled with the
 gene reviews, and 20 dismech entries carry their gene on a mechanism node with a
 molecular function that agrees with the gene review. Comparing the two resources found
@@ -23,7 +23,8 @@ real errors on both sides and upstream: dismech entries that bound the wrong act
 the wrong cell to a disease node, GO-CAM causal edges that cite papers about other
 genes, PAINT nodes placed so deep that unrelated proteins inherit a function, and
 annotations made from a paper about a different gene. They are listed under Findings.
-Seven more tranches (about 110 genes) are barely started.
+Seven more tranches are barely started: 106 of the 171 genes still have no complete
+review here, and 68 of them have none at all.
 
 ## Question
 
@@ -132,19 +133,19 @@ carry the gene on a mechanism node with a molecular function that agrees with th
 ## The gene side
 
 <!-- BEGIN GENERATED: genes -->
-171 genes. Gene reviews: 76 NONE, 61 COMPLETE, 28 DRAFT, 5 INITIALIZED, 1 IN_PROGRESS. 140 PANTHER families, of which the families of 54 genes have a family review. 60 genes are a part of at least one module. 21 genes appear in 23 GO-CAM models, 7 of them reviewed here. 37 genes have at least one reviewed orthologue.
+171 genes. Gene reviews: 68 NONE, 65 COMPLETE, 33 DRAFT, 4 INITIALIZED, 1 IN_PROGRESS. 140 PANTHER families, of which the families of 60 genes have a family review. 60 genes are a part of at least one module. 21 genes appear in 23 GO-CAM models, 8 of them reviewed here. 38 genes have at least one reviewed orthologue.
 
 | Gene | Entries | Review | Core molecular function | Family (review) | Modules | GO-CAMs reviewed / all | Reviewed orthologues |
 |---|---|---|---|---|---|---|---|
 | ABCA4 | 1 | DRAFT | GO:0140347 N-retinylidene-phosphatidylethanolamine flippase activity; GO:0090555 phosphatidylethanolamine flippase activity | PTHR19229 (none) | - | - | - |
 | ABCB6 | 1 | COMPLETE | GO:0015439 ABC-type heme transporter activity; GO:0140359 ABC-type transporter activity | PTHR24221 (COMPLETE) | - | - | DROME/Hmt-1 (DRAFT) |
-| ADAM9 | 1 | - | - | PTHR11905 (none) | - | - | - |
+| ADAM9 | 1 | DRAFT | GO:0004222 metalloendopeptidase activity; GO:0005178 integrin binding | PTHR11905 (none) | - | - | - |
 | AIPL1 | 1 | DRAFT | GO:0051879 Hsp90 protein binding; GO:0001918 farnesylated protein binding | PTHR11242 (none) | - | - | - |
 | ALDH1A3 | 2 | - | - | PTHR11699 (COMPLETE) | retinoic_acid_metabolism | - | yeast/ALD6 (COMPLETE), yeast/ALD4 (COMPLETE), yeast/ALD5 (COMPLETE) |
-| ANGPT1 | 1 | - | - | PTHR47221 (none) | - | 0 / 1 | DROME/CG10359 (COMPLETE) |
+| ANGPT1 | 1 | - | - | PTHR47221 (none) | - | 1 / 1 | DROME/CG10359 (COMPLETE) |
 | ARL2BP | 1 | COMPLETE | GO:0030695 GTPase regulator activity; GO:0140297 DNA-binding transcription factor binding | PTHR15487 (none) | - | - | - |
 | ARL6 | 1 | COMPLETE | GO:0005525 GTP binding; GO:0003924 GTPase activity | PTHR11711 (COMPLETE) | bbsome | - | - |
-| ATF6 | 2 | COMPLETE | GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific | PTHR46164 (none) | er_unfolded_protein_response | - | worm/atf-6 (COMPLETE) |
+| ATF6 | 2 | COMPLETE | GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific | PTHR46164 (COMPLETE) | er_unfolded_protein_response | - | mouse/Atf6 (COMPLETE), worm/atf-6 (COMPLETE), DROME/Atf6 (COMPLETE) |
 | BBS1 | 1 | COMPLETE | GO:0031267 small GTPase binding; GO:0005102 signaling receptor binding | PTHR20870 (none) | bbsome | - | worm/bbs-1 (COMPLETE) |
 | BBS2 | 1 | COMPLETE | GO:0140378 protein complex scaffold activity | PTHR32465 (none) | bbsome | - | worm/bbs-2 (COMPLETE) |
 | BBS9 | 1 | COMPLETE | GO:0140378 protein complex scaffold activity | PTHR20991 (none) | bbsome | - | worm/bbs-9 (COMPLETE) |
@@ -165,8 +166,8 @@ carry the gene on a mechanism node with a molecular function that agrees with th
 | CNGA3 | 3 | DRAFT | GO:0005223 intracellularly cGMP-activated cation channel activity (contributes) | PTHR45638 (none) | cyclic_nucleotide_gated_channels, visual_phototransduction | - | worm/tax-4 (COMPLETE) |
 | CNGB1 | 1 | DRAFT | GO:0005221 intracellularly cyclic nucleotide-activated monoatomic cation channel activity (contributes); GO:0004857 enzyme inhibitor activity | PTHR45638 (none) | cyclic_nucleotide_gated_channels, visual_phototransduction | - | worm/tax-2 (COMPLETE) |
 | CNGB3 | 3 | COMPLETE | GO:0005223 intracellularly cGMP-activated cation channel activity (contributes) | PTHR45638 (none) | cyclic_nucleotide_gated_channels, visual_phototransduction | - | worm/tax-2 (COMPLETE) |
-| COL2A1 | 1 | DRAFT | GO:0030020 extracellular matrix structural constituent conferring tensile strength | PTHR24023 (COMPLETE) | collagen_ddr_signaling | 0 / 1 | - |
-| COL4A1 | 1 | COMPLETE | GO:0030020 extracellular matrix structural constituent conferring tensile strength; GO:0005178 integrin binding | PTHR24023 (COMPLETE) | collagen_ddr_signaling | - | - |
+| COL2A1 | 1 | DRAFT | GO:0030020 extracellular matrix structural constituent conferring tensile strength; GO:0048018 receptor ligand activity | PTHR24023 (COMPLETE) | collagen_ddr_signaling | 0 / 1 | - |
+| COL4A1 | 1 | COMPLETE | GO:0030020 extracellular matrix structural constituent conferring tensile strength; GO:0005178 integrin binding; GO:0048018 receptor ligand activity (contributes) | PTHR24023 (COMPLETE) | collagen_ddr_signaling | - | - |
 | CRB1 | 1 | DRAFT | GO:0030165 PDZ domain binding | PTHR12916 (none) | - | - | - |
 | CRX | 1 | DRAFT | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific | PTHR45793 (none) | - | - | - |
 | CRYAA | 1 | COMPLETE | proposed: holdase chaperone activity; GO:0005212 structural constituent of eye lens | PTHR45640 (none) | - | - | BOVIN/CRYAA (IN_PROGRESS), DANRE/cryaa (COMPLETE), worm/hsp-12.3 (IN_PROGRESS), worm/hsp-12.6 (IN_PROGRESS), worm/hsp-16.1 (DRAFT), worm/hsp-16.2 (COMPLETE), worm/hsp-16.41 (DRAFT), worm/hsp-16.48 (DRAFT), DROME/Hsp26 (DRAFT), DROME/Hsp27 (DRAFT), DROME/Hsp22 (DRAFT), DROME/Hsp23 (DRAFT) |
@@ -191,7 +192,7 @@ carry the gene on a mechanism node with a molecular function that agrees with th
 | FOXE3 | 3 | COMPLETE | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific | PTHR11829 (none) | - | - | - |
 | FTL | 1 | DRAFT | GO:0008199 ferric iron binding; GO:0005198 structural molecule activity; GO:0008198 ferrous iron binding | PTHR11431 (none) | - | - | DROME/Fer3HCH (COMPLETE) |
 | FZD4 | 1 | DRAFT | GO:0042813 Wnt receptor activity; GO:0004896 cytokine receptor activity | PTHR11309 (NEEDS_REVIEW) | - | - | - |
-| FZD5 | 1 | - | - | PTHR11309 (NEEDS_REVIEW) | - | - | DROME/fz2 (COMPLETE) |
+| FZD5 | 1 | DRAFT | GO:0042813 Wnt receptor activity | PTHR11309 (NEEDS_REVIEW) | - | - | DROME/fz2 (COMPLETE) |
 | GCNT2 | 1 | - | - | PTHR19297 (none) | - | - | - |
 | GDF3 | 1 | - | - | PTHR11848 (none) | - | - | - |
 | GDF6 | 1 | - | - | PTHR11848 (none) | - | - | - |
@@ -207,7 +208,7 @@ carry the gene on a mechanism node with a molecular function that agrees with th
 | GUCY2D | 4 | DRAFT | GO:0004383 guanylate cyclase activity | PTHR11920 (none) | visual_phototransduction | - | - |
 | HSF4 | 1 | - | - | PTHR10015 (none) | - | - | worm/hsf-1 (COMPLETE), yeast/HSF1 (COMPLETE) |
 | IDH3B | 1 | COMPLETE | GO:0005198 structural molecule activity | PTHR11835 (COMPLETE) | - | - | yeast/IDH1 (COMPLETE), SCHPO/idh1 (COMPLETE) |
-| IHH | 1 | - | - | PTHR11889 (NEEDS_REVIEW) | hedgehog_signaling | - | DROME/hh (DRAFT) |
+| IHH | 1 | DRAFT | GO:0005113 patched binding; GO:0016015 morphogen activity; GO:0039706 co-receptor binding | PTHR11889 (NEEDS_REVIEW) | hedgehog_signaling | - | DROME/hh (DRAFT) |
 | IMPDH1 | 1 | INITIALIZED | GO:0003938 IMP dehydrogenase activity | PTHR11911 (COMPLETE) | purine_nucleotide_interconversion | - | yeast/IMD2 (COMPLETE), yeast/IMD4 (COMPLETE), yeast/IMD3 (COMPLETE) |
 | IMPG1 | 2 | - | - | PTHR12199 (none) | - | - | - |
 | IMPG2 | 1 | - | - | PTHR12199 (none) | - | - | - |
@@ -216,18 +217,18 @@ carry the gene on a mechanism node with a molecular function that agrees with th
 | KCNV2 | 1 | COMPLETE | GO:0005249 voltage-gated potassium channel activity (contributes) | PTHR11537 (COMPLETE) | - | - | - |
 | KIF11 | 1 | - | - | PTHR47970 (none) | - | 0 / 1 | SCHPO/cut7 (DRAFT) |
 | KIZ | 1 | - | - | PTHR16299 (none) | - | - | - |
-| LCA5 | 1 | - | - | PTHR16650 (none) | - | - | - |
+| LCA5 | 1 | COMPLETE | GO:0044877 protein-containing complex binding; GO:0045503 dynein light chain binding | PTHR16650 (COMPLETE) | - | - | - |
 | LRIT3 | 1 | COMPLETE | - | PTHR45842 (none) | - | - | - |
 | LRP5 | 1 | COMPLETE | GO:0042813 Wnt receptor activity; GO:0015026 coreceptor activity | PTHR46513 (none) | - | - | - |
 | LTBP2 | 1 | - | - | PTHR24034 (none) | - | - | - |
 | MAB21L2 | 2 | - | - | PTHR10656 (none) | - | - | - |
 | MAF | 1 | COMPLETE | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific; GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific | PTHR10129 (none) | efferocytosis_induced_macrophage_proliferation | - | - |
 | MAK | 1 | DRAFT | GO:0004674 protein serine/threonine kinase activity | PTHR24055 (COMPLETE) | primary_cilium_life_cycle | - | worm/dyf-5 (DRAFT) |
-| MCAT | 1 | - | - | PTHR47170 (none) | - | - | yeast/MCT1 (COMPLETE), SCHPO/mct1 (DRAFT) |
+| MCAT | 1 | COMPLETE | GO:0004314 [acyl-carrier-protein] S-malonyltransferase activity; GO:0140691 RNA folding chaperone | PTHR47170 (COMPLETE) | - | - | yeast/MCT1 (COMPLETE), SCHPO/mct1 (DRAFT) |
 | MERTK | 1 | - | - | PTHR24416 (IN_PROGRESS) | efferocytosis_induced_anti_inflammatory_programme, efferocytosis_induced_macrophage_proliferation, phagocytic_engulfment | - | - |
 | MFRP | 1 | - | - | PTHR24251 (COMPLETE) | - | - | - |
 | MIEF1 | 1 | - | - | PTHR16451 (none) | - | - | - |
-| MIP | 1 | - | - | PTHR19139 (IN_PROGRESS) | - | - | - |
+| MIP | 1 | - | - | PTHR19139 (NEEDS_REVIEW) | - | - | - |
 | MIR204 | 1 | - | - | - | - | - | - |
 | MT-ND1 | 1 | COMPLETE | GO:0048039 ubiquinone binding; GO:0008137 NADH dehydrogenase (ubiquinone) activity (contributes) | PTHR11432 (COMPLETE) | mitochondrial_complex_i_core | - | - |
 | MT-ND4 | 1 | - | - | PTHR43507 (COMPLETE) | - | - | - |
@@ -236,7 +237,7 @@ carry the gene on a mechanism node with a molecular function that agrees with th
 | MYRF | 1 | - | - | PTHR13029 (none) | - | - | - |
 | NDP | 2 | - | - | PTHR28611 (none) | - | - | - |
 | NHS | 1 | - | - | PTHR23039 (none) | - | - | - |
-| NMNAT1 | 1 | INITIALIZED | GO:0000309 nicotinamide-nucleotide adenylyltransferase activity; GO:0004515 nicotinate-nucleotide adenylyltransferase activity | PTHR12039 (COMPLETE) | nad_biosynthesis_salvage | 0 / 1 | DROME/Nmnat (DRAFT), yeast/NMA2 (COMPLETE), yeast/NMA1 (COMPLETE), SCHPO/SPAC806.06c (DRAFT) |
+| NMNAT1 | 1 | DRAFT | GO:0000309 nicotinamide-nucleotide adenylyltransferase activity; GO:0004515 nicotinate-nucleotide adenylyltransferase activity | PTHR12039 (COMPLETE) | nad_biosynthesis_salvage | 0 / 1 | DROME/Nmnat (DRAFT), yeast/NMA2 (COMPLETE), yeast/NMA1 (COMPLETE), SCHPO/SPAC806.06c (DRAFT) |
 | NR2E3 | 1 | - | - | PTHR24083 (none) | - | - | - |
 | NYX | 1 | COMPLETE | - | PTHR24369 (none) | - | - | - |
 | OAT | 1 | COMPLETE | GO:0004587 L-ornithine transaminase activity | PTHR11986 (COMPLETE) | arginine_catabolism_arginase_pathway, proline_metabolism | - | yeast/CAR2 (COMPLETE), SCHPO/car2 (COMPLETE) |
@@ -245,7 +246,7 @@ carry the gene on a mechanism node with a molecular function that agrees with th
 | OPN1LW | 2 | COMPLETE | GO:0008020 G protein-coupled photoreceptor activity; GO:0005502 11-cis retinal binding | PTHR24240 (COMPLETE) | visual_phototransduction | 1 / 1 | - |
 | OPN1MW | 1 | COMPLETE | GO:0008020 G protein-coupled photoreceptor activity; GO:0005502 11-cis retinal binding | PTHR24240 (COMPLETE) | visual_phototransduction | 1 / 1 | - |
 | OPN1SW | 1 | COMPLETE | GO:0008020 G protein-coupled photoreceptor activity; GO:0005502 11-cis retinal binding | PTHR24240 (COMPLETE) | visual_phototransduction | 1 / 1 | - |
-| OPTN | 1 | COMPLETE | GO:0030674 protein-macromolecule adaptor activity; GO:0070530 K63-linked polyubiquitin modification-dependent protein binding | PTHR31553 (none) | mitophagy | - | - |
+| OPTN | 1 | COMPLETE | GO:0030674 protein-macromolecule adaptor activity; GO:0070530 K63-linked polyubiquitin modification-dependent protein binding | PTHR31553 (COMPLETE) | mitophagy | - | DROME/key (COMPLETE) |
 | OTX2 | 2 | DRAFT | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific; GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific | PTHR45793 (none) | body_axis_specification, neural_ectoderm_anteroposterior_specification | - | - |
 | OVOL2 | 1 | - | - | PTHR10032 (none) | - | 0 / 1 | - |
 | PAX6 | 4 | COMPLETE | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific; GO:0000978 RNA polymerase II cis-regulatory region sequence-specific DNA binding; GO:0001221 transcription coregulator binding | PTHR45636 (none) | retinal_determination_network | - | mouse/Pax6 (COMPLETE), DANRE/pax6a (COMPLETE), DROME/ey (COMPLETE) |
@@ -272,7 +273,7 @@ carry the gene on a mechanism node with a molecular function that agrees with th
 | RDH5 | 1 | INITIALIZED | GO:0106429 11-cis-retinol dehydrogenase (NAD+) activity; GO:0047044 androstan-3-alpha,17-beta-diol dehydrogenase (NAD+) activity | PTHR43313 (COMPLETE) | retinoid_visual_cycle | - | - |
 | RHO | 2 | COMPLETE | GO:0008020 G protein-coupled photoreceptor activity; GO:0005502 11-cis retinal binding | PTHR24240 (COMPLETE) | visual_phototransduction | 1 / 1 | - |
 | RLBP1 | 1 | COMPLETE | GO:0005502 11-cis retinal binding; GO:0019841 retinol binding | PTHR10174 (none) | retinoid_visual_cycle | - | - |
-| RNU4-2 | 1 | - | - | - | - | - | - |
+| RNU4-2 | 1 | COMPLETE | GO:0017070 U6 snRNA binding | - | - | - | - |
 | RNU6-1 | 1 | - | - | - | - | - | - |
 | RNU6-2 | 1 | - | - | - | - | - | - |
 | RNU6-8 | 1 | - | - | - | - | - | - |
@@ -288,12 +289,12 @@ carry the gene on a mechanism node with a molecular function that agrees with th
 | SLC24A1 | 1 | COMPLETE | GO:0008273 calcium, potassium:sodium antiporter activity | PTHR10846 (COMPLETE) | plasma_membrane_calcium_extrusion, visual_phototransduction | - | - |
 | SLC39A5 | 1 | - | - | PTHR12191 (none) | - | - | - |
 | SNRNP200 | 1 | - | - | PTHR47961 (none) | major_spliceosome_cycle | - | - |
-| SOX2 | 2 | COMPLETE | GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific | PTHR10270 (none) | germ_layer_specification, maternal_to_zygotic_transition, neural_ectoderm_anteroposterior_specification | - | mouse/Sox2 (COMPLETE) |
+| SOX2 | 2 | COMPLETE | GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific | PTHR10270 (none) | germ_layer_specification, maternal_to_zygotic_transition, neural_ectoderm_anteroposterior_specification | - | mouse/Sox2 (COMPLETE), DANRE/sox2 (COMPLETE) |
 | SSBP1 | 1 | COMPLETE | GO:0003697 single-stranded DNA binding; GO:0008047 enzyme activator activity | PTHR10302 (COMPLETE) | - | - | DROME/mtSSB (COMPLETE) |
-| TEK | 1 | - | - | PTHR24416 (IN_PROGRESS) | - | 0 / 5 | - |
+| TEK | 1 | DRAFT | GO:0004714 transmembrane receptor protein tyrosine kinase activity | PTHR24416 (IN_PROGRESS) | - | 0 / 5 | - |
 | TENM3 | 1 | - | - | PTHR11219 (none) | - | - | - |
 | TGFBI | 2 | - | - | PTHR10900 (none) | - | - | - |
-| TIMP3 | 1 | - | - | PTHR11844 (none) | - | - | - |
+| TIMP3 | 1 | COMPLETE | GO:0008191 metalloendopeptidase inhibitor activity; GO:0005172 vascular endothelial growth factor receptor binding | PTHR11844 (COMPLETE) | - | - | - |
 | TMEM126A | 1 | - | - | PTHR16296 (none) | - | - | - |
 | TMEM98 | 1 | - | - | PTHR32510 (none) | - | - | - |
 | TOPORS | 1 | - | - | PTHR46077 (none) | - | - | - |
@@ -301,7 +302,7 @@ carry the gene on a mechanism node with a molecular function that agrees with th
 | TSPAN12 | 1 | - | - | PTHR19282 (none) | - | - | - |
 | TTC8 | 1 | COMPLETE | - | PTHR44177 (none) | bbsome | - | worm/bbs-8 (COMPLETE) |
 | TTLL5 | 2 | - | - | PTHR12241 (none) | - | - | - |
-| TULP1 | 1 | COMPLETE | GO:0005546 phosphatidylinositol-4,5-bisphosphate binding; GO:0051015 actin filament binding | PTHR16517 (none) | - | - | - |
+| TULP1 | 1 | COMPLETE | GO:0051015 actin filament binding; GO:0005546 phosphatidylinositol-4,5-bisphosphate binding | PTHR16517 (COMPLETE) | - | - | - |
 | UBIAD1 | 2 | - | - | PTHR13929 (none) | - | - | - |
 | VSX2 | 1 | - | - | PTHR46892 (none) | - | - | - |
 | WT1 | 1 | IN_PROGRESS | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific; GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific; GO:0003723 RNA binding | PTHR23235 (none) | - | - | - |
@@ -312,7 +313,7 @@ carry the gene on a mechanism node with a molecular function that agrees with th
 ## Orthologues
 
 <!-- BEGIN GENERATED: orthologs -->
-37 genes have at least one reviewed orthologue. The human rows of the reviewed genes were transferred (ISS, ISO, or the Ensembl Compara route) from 105 proteins of other species, of which 2 have a review here.
+38 genes have at least one reviewed orthologue. The human rows of the reviewed genes were transferred (ISS, ISO, or the Ensembl Compara route) from 118 proteins of other species, of which 2 have a review here.
 
 Reviewed orthologues, with the core molecular function on each side. "Same term" compares GO ids only; a different term can still be the same biology at another level of the ontology.
 
@@ -323,7 +324,9 @@ Reviewed orthologues, with the core molecular function on each side. "Same term"
 | ALDH1A3 | - | yeast/ALD4 (COMPLETE, other) | GO:0004030 aldehyde dehydrogenase [NAD(P)+] activity; GO:0140088 acetaldehyde dehydrogenase (NADP+) activity | - |
 | ALDH1A3 | - | yeast/ALD5 (COMPLETE, other) | GO:0004030 aldehyde dehydrogenase [NAD(P)+] activity | - |
 | ANGPT1 | - | DROME/CG10359 (COMPLETE, other) | - | - |
+| ATF6 | GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific | mouse/Atf6 (COMPLETE, least diverged) | GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific | yes |
 | ATF6 | GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific | worm/atf-6 (COMPLETE, other) | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific | no |
+| ATF6 | GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific | DROME/Atf6 (COMPLETE, other) | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific | no |
 | BBS1 | GO:0031267 small GTPase binding; GO:0005102 signaling receptor binding | worm/bbs-1 (COMPLETE, least diverged) | GO:0005198 structural molecule activity | no |
 | BBS2 | GO:0140378 protein complex scaffold activity | worm/bbs-2 (COMPLETE, least diverged) | GO:0005198 structural molecule activity | no |
 | BBS9 | GO:0140378 protein complex scaffold activity | worm/bbs-9 (COMPLETE, least diverged) | GO:0030674 protein-macromolecule adaptor activity | no |
@@ -350,19 +353,19 @@ Reviewed orthologues, with the core molecular function on each side. "Same term"
 | FBN1 | GO:0005201 extracellular matrix structural constituent; GO:0042802 identical protein binding; GO:0005509 calcium ion binding; GO:0005178 integrin binding; GO:0005179 hormone activity | worm/mup-4 (COMPLETE, other) | GO:0098631 cell adhesion mediator activity; GO:0140311 protein sequestering activity | no |
 | FBN2 | GO:0005201 extracellular matrix structural constituent; GO:0005509 calcium ion binding; GO:0005179 hormone activity | worm/mup-4 (COMPLETE, other) | GO:0098631 cell adhesion mediator activity; GO:0140311 protein sequestering activity | no |
 | FTL | GO:0008199 ferric iron binding; GO:0005198 structural molecule activity; GO:0008198 ferrous iron binding | DROME/Fer3HCH (COMPLETE, other) | GO:0004322 ferroxidase activity; GO:0140315 iron ion sequestering activity | no |
-| FZD5 | - | DROME/fz2 (COMPLETE, least diverged) | GO:0042813 Wnt receptor activity | - |
+| FZD5 | GO:0042813 Wnt receptor activity | DROME/fz2 (COMPLETE, least diverged) | GO:0042813 Wnt receptor activity | yes |
 | HSF4 | - | worm/hsf-1 (COMPLETE, other) | GO:0003700 DNA-binding transcription factor activity; GO:0043565 sequence-specific DNA binding; GO:0042802 identical protein binding | - |
 | HSF4 | - | yeast/HSF1 (COMPLETE, other) | GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific | - |
 | IDH3B | GO:0005198 structural molecule activity | yeast/IDH1 (COMPLETE, least diverged) | GO:0004449 isocitrate dehydrogenase (NAD+) activity (contributes) | no |
 | IDH3B | GO:0005198 structural molecule activity | SCHPO/idh1 (COMPLETE, least diverged) | GO:0004449 isocitrate dehydrogenase (NAD+) activity (contributes) | no |
-| IHH | - | DROME/hh (DRAFT, other) | GO:0005113 patched binding; GO:0016015 morphogen activity; GO:0140853 cholesterol-protein transferase activity | - |
+| IHH | GO:0005113 patched binding; GO:0016015 morphogen activity; GO:0039706 co-receptor binding | DROME/hh (DRAFT, other) | GO:0005113 patched binding; GO:0016015 morphogen activity; GO:0140853 cholesterol-protein transferase activity | yes |
 | IMPDH1 | GO:0003938 IMP dehydrogenase activity | yeast/IMD2 (COMPLETE, other) | GO:0003938 IMP dehydrogenase activity | yes |
 | IMPDH1 | GO:0003938 IMP dehydrogenase activity | yeast/IMD4 (COMPLETE, other) | GO:0003938 IMP dehydrogenase activity | yes |
 | IMPDH1 | GO:0003938 IMP dehydrogenase activity | yeast/IMD3 (COMPLETE, other) | GO:0003938 IMP dehydrogenase activity | yes |
 | KIF11 | - | SCHPO/cut7 (DRAFT, least diverged) | GO:0008574 plus-end-directed microtubule motor activity; GO:0008017 microtubule binding | - |
 | MAK | GO:0004674 protein serine/threonine kinase activity | worm/dyf-5 (DRAFT, other) | GO:0004674 protein serine/threonine kinase activity | yes |
-| MCAT | - | yeast/MCT1 (COMPLETE, least diverged) | GO:0004314 [acyl-carrier-protein] S-malonyltransferase activity | - |
-| MCAT | - | SCHPO/mct1 (DRAFT, least diverged) | GO:0004314 [acyl-carrier-protein] S-malonyltransferase activity | - |
+| MCAT | GO:0004314 [acyl-carrier-protein] S-malonyltransferase activity; GO:0140691 RNA folding chaperone | yeast/MCT1 (COMPLETE, least diverged) | GO:0004314 [acyl-carrier-protein] S-malonyltransferase activity | yes |
+| MCAT | GO:0004314 [acyl-carrier-protein] S-malonyltransferase activity; GO:0140691 RNA folding chaperone | SCHPO/mct1 (DRAFT, least diverged) | GO:0004314 [acyl-carrier-protein] S-malonyltransferase activity | yes |
 | NMNAT1 | GO:0000309 nicotinamide-nucleotide adenylyltransferase activity; GO:0004515 nicotinate-nucleotide adenylyltransferase activity | DROME/Nmnat (DRAFT, other) | GO:0000309 nicotinamide-nucleotide adenylyltransferase activity; GO:0004515 nicotinate-nucleotide adenylyltransferase activity; GO:0051787 misfolded protein binding | yes |
 | NMNAT1 | GO:0000309 nicotinamide-nucleotide adenylyltransferase activity; GO:0004515 nicotinate-nucleotide adenylyltransferase activity | yeast/NMA2 (COMPLETE, other) | GO:0000309 nicotinamide-nucleotide adenylyltransferase activity; GO:0004515 nicotinate-nucleotide adenylyltransferase activity | yes |
 | NMNAT1 | GO:0000309 nicotinamide-nucleotide adenylyltransferase activity; GO:0004515 nicotinate-nucleotide adenylyltransferase activity | yeast/NMA1 (COMPLETE, other) | GO:0000309 nicotinamide-nucleotide adenylyltransferase activity; GO:0004515 nicotinate-nucleotide adenylyltransferase activity | yes |
@@ -373,6 +376,7 @@ Reviewed orthologues, with the core molecular function on each side. "Same term"
 | OPA1 | GO:0140523 GTPase-dependent fusogenic activity; GO:0180020 membrane bending activity | worm/eat-3 (IN_PROGRESS, least diverged) | GO:0003924 GTPase activity | no |
 | OPA1 | GO:0140523 GTPase-dependent fusogenic activity; GO:0180020 membrane bending activity | yeast/VPS1 (DRAFT, other) | GO:1990606 membrane scission GTPase motor activity; GO:0003924 GTPase activity | no |
 | OPA1 | GO:0140523 GTPase-dependent fusogenic activity; GO:0180020 membrane bending activity | yeast/DNM1 (COMPLETE, other) | GO:0003924 GTPase activity | no |
+| OPTN | GO:0030674 protein-macromolecule adaptor activity; GO:0070530 K63-linked polyubiquitin modification-dependent protein binding | DROME/key (COMPLETE, other) | GO:0035591 signaling adaptor activity; GO:0160247 autophagy cargo adaptor activity | no |
 | PAX6 | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific; GO:0000978 RNA polymerase II cis-regulatory region sequence-specific DNA binding; GO:0001221 transcription coregulator binding | mouse/Pax6 (COMPLETE, least diverged) | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific; GO:0001227 DNA-binding transcription repressor activity, RNA polymerase II-specific; GO:0001221 transcription coregulator binding | yes |
 | PAX6 | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific; GO:0000978 RNA polymerase II cis-regulatory region sequence-specific DNA binding; GO:0001221 transcription coregulator binding | DANRE/pax6a (COMPLETE, least diverged) | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific | yes |
 | PAX6 | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific; GO:0000978 RNA polymerase II cis-regulatory region sequence-specific DNA binding; GO:0001221 transcription coregulator binding | DROME/ey (COMPLETE, other) | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific; GO:0000978 RNA polymerase II cis-regulatory region sequence-specific DNA binding | yes |
@@ -382,6 +386,7 @@ Reviewed orthologues, with the core molecular function on each side. "Same term"
 | SAG | GO:0002046 opsin binding | DROME/Arr1 (COMPLETE, other) | GO:0002046 opsin binding | yes |
 | SAG | GO:0002046 opsin binding | DROME/krz (DRAFT, other) | GO:0001664 G protein-coupled receptor binding; GO:0051019 mitogen-activated protein kinase binding | no |
 | SOX2 | GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific | mouse/Sox2 (COMPLETE, least diverged) | GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific | yes |
+| SOX2 | GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific | DANRE/sox2 (COMPLETE, least diverged) | GO:0001228 DNA-binding transcription activator activity, RNA polymerase II-specific | yes |
 | SSBP1 | GO:0003697 single-stranded DNA binding; GO:0008047 enzyme activator activity | DROME/mtSSB (COMPLETE, least diverged) | GO:0003697 single-stranded DNA binding | yes |
 | TRPM1 | GO:0005261 monoatomic cation channel activity | worm/gtl-2 (COMPLETE, other) | GO:0005261 monoatomic cation channel activity | yes |
 | TRPM1 | GO:0005261 monoatomic cation channel activity | worm/gtl-1 (COMPLETE, other) | GO:0005262 calcium channel activity | no |
@@ -392,6 +397,7 @@ Proteins that most human rows were transferred from, for genes with a review (ro
 
 - ABCA4: UniProtKB:F1MWM0 (8 rows, no review), UniProtKB:O35600 (1 rows, no review)
 - ABCB6: UniProtKB:Q9DC29 (5 rows, no review), UniProtKB:O70595 (5 rows, no review)
+- ADAM9: UniProtKB:Q61072 (10 rows, no review)
 - BBS1: UniProtKB:Q3V3N7 (6 rows, no review)
 - BBS2: UniProtKB:Q9CWF6 (21 rows, no review), UniProtKB:Q98SP7 (1 rows, no review)
 - BBS9: UniProtKB:Q811G0 (4 rows, no review)
@@ -418,6 +424,7 @@ Proteins that most human rows were transferred from, for genes with a review (ro
 - FOXE3: UniProtKB:Q9QY14 (15 rows, no review)
 - FTL: UniProtKB:P29391 (2 rows, no review)
 - FZD4: UniProtKB:Q61088 (15 rows, no review), UniProtKB:P56706 (2 rows, no review), UniProtKB:Q9QZH0 (1 rows, no review)
+- FZD5: UniProtKB:Q9EQD0 (11 rows, no review), UniProtKB:Q8CHL0 (2 rows, no review), UniProtKB:P56706 (1 rows, no review)
 - GNAT1: UniProtKB:P04695 (11 rows, no review), UniProtKB:D3ZSS5 (7 rows, no review), UniProtKB:P20612 (2 rows, no review), UniProtKB:Q9DG28 (2 rows, no review)
 - GNAT2: UniProtKB:D4AA42 (3 rows, no review), UniProtKB:P04696 (2 rows, no review), UniProtKB:P50149 (2 rows, no review)
 - GNB3: UniProtKB:Q61011 (2 rows, no review), UniProtKB:P52287 (2 rows, no review)
@@ -426,6 +433,8 @@ Proteins that most human rows were transferred from, for genes with a review (ro
 - GRM6: UniProtKB:Q5NCH9 (4 rows, no review), UniProtKB:P35349 (3 rows, no review)
 - GUCA1A: UniProtKB:P46065 (5 rows, no review), UniProtKB:P43081 (3 rows, no review)
 - GUCY2D: UniProtKB:P51840 (7 rows, no review)
+- IHH: UniProtKB:P97812 (17 rows, no review), UniProtKB:F1LP42 (6 rows, no review), UniProtKB:Q62226 (3 rows, no review), UniProtKB:Q15465 (2 rows, no review)
+- LCA5: UniProtKB:Q80ST9 (3 rows, no review), UniProtKB:Q5U2Y9 (2 rows, no review)
 - LRIT3: UniProtKB:W8DXL4 (5 rows, no review)
 - LRP5: UniProtKB:Q91VN0 (6 rows, no review), UniProtKB:F1MAD0 (2 rows, no review)
 - MAF: UniProtKB:P54843 (3 rows, no review)
@@ -449,6 +458,8 @@ Proteins that most human rows were transferred from, for genes with a review (ro
 - RP2: UniProtKB:Q9EPK2 (3 rows, no review)
 - SAG: UniProtKB:P20443 (3 rows, no review), UniProtKB:P15887 (1 rows, no review)
 - SLC24A1: UniProtKB:Q9IAL8 (3 rows, no review), UniProtKB:Q91WD8 (2 rows, no review)
+- TEK: UniProtKB:Q02858 (5 rows, no review), UniProtKB:D3ZCD0 (1 rows, no review)
+- TIMP3: UniProtKB:P39876 (3 rows, no review)
 - TULP1: UniProtKB:Q9Z273 (6 rows, no review)
 - ZEB1: UniProtKB:Q64318 (7 rows, no review)
 <!-- END GENERATED: orthologs -->
@@ -464,13 +475,13 @@ disagreement: the gene's nodes carry GO terms and none of them relates to a core
 function in the review.
 
 <!-- BEGIN GENERATED: audit -->
-Audit run 2026-12-01T07:54:29Z over dismech `2c2296aa0` and ai-gene-review `404864aab` (GO adapter `sqlite:obo:go`, ai-gene-review tree had uncommitted changes). 126 entries, 225 gene rows, 215 of them causal or untyped.
+Audit run 2026-12-22T01:18:07Z over dismech `c3768a2d3` and ai-gene-review `b4c1377cf` (GO adapter `sqlite:obo:go`). 126 entries, 225 gene rows, 215 of them causal or untyped.
 
-Flag counts on causal and untyped rows: `NO_ORIGIN` 93, `NO_AIGR_REVIEW` 83, `NO_MODULE_MEMBERSHIP` 48, `UNTYPED` 45, `AIGR_NOT_COMPLETE` 45, `NO_GO_ON_GENE_NODES` 31, `PARTIAL_ALIGNMENT` 29, `ALIGNED_ON_SHARED_NODE_ONLY` 25, `GENE_ON_NO_NODE` 16, `NO_GO_ALIGNMENT` 15, `ALIGNED_NONCORE` 8, `ALIGNED_CONTRIBUTES_ONLY` 1, `MODULE_NOT_COVERING` 1, `PARTIAL_COVERAGE` 1.
+Flag counts on causal and untyped rows: `NO_ORIGIN` 93, `NO_AIGR_REVIEW` 76, `NO_MODULE_MEMBERSHIP` 54, `AIGR_NOT_COMPLETE` 49, `UNTYPED` 45, `NO_GO_ON_GENE_NODES` 31, `PARTIAL_ALIGNMENT` 29, `ALIGNED_ON_SHARED_NODE_ONLY` 26, `NO_GO_ALIGNMENT` 16, `GENE_ON_NO_NODE` 16, `ALIGNED_NONCORE` 8, `ALIGNED_CONTRIBUTES_ONLY` 1, `MODULE_NOT_COVERING` 1, `PARTIAL_COVERAGE` 1.
 
 | Entry | Gene | Relationship | Nodes | Review | Aligned node terms (node->core) | Unaligned node terms | Flags |
 |---|---|---|---|---|---|---|---|
-| ADAM9-Related_Retinopathy | ADAM9 | CAUSATIVE | 1 | - | - | - | NO_AIGR_REVIEW |
+| ADAM9-Related_Retinopathy | ADAM9 | CAUSATIVE | 1 | DRAFT | GO:0004222 | - | AIGR_NOT_COMPLETE, NO_MODULE_MEMBERSHIP |
 | AIPL1-Related_Retinopathy | AIPL1 | untyped | 1 | DRAFT | - | GO:0051087 | UNTYPED, NO_ORIGIN, AIGR_NOT_COMPLETE, NO_GO_ALIGNMENT, NO_MODULE_MEMBERSHIP |
 | ATF6-Related_Retinopathy | ATF6 | CAUSATIVE | 1 | COMPLETE | GO:0001228 GO:0036500 | - | ok |
 | Achromatopsia | CNGA3 | CAUSATIVE | 1 | DRAFT | GO:0005223->GO:0098655 GO:0007603->GO:0007602 | - | AIGR_NOT_COMPLETE, ALIGNED_ON_SHARED_NODE_ONLY |
@@ -544,7 +555,7 @@ Flag counts on causal and untyped rows: `NO_ORIGIN` 93, `NO_AIGR_REVIEW` 83, `NO
 | Cone_Dystrophy | CNGB3 | CAUSATIVE | 1 | COMPLETE | GO:0005223->GO:0098655 GO:0007602 | - | ALIGNED_ON_SHARED_NODE_ONLY |
 | Congenital_Glaucoma | CYP1B1 | CAUSATIVE | 1 | COMPLETE | GO:0001523->GO:0042572/GO:0042574 GO:0004497->GO:0008395/GO:0016712 | - | NO_MODULE_MEMBERSHIP |
 | Congenital_Glaucoma | LTBP2 | CAUSATIVE | 1 | - | - | - | NO_AIGR_REVIEW |
-| Congenital_Glaucoma | TEK | CAUSATIVE | 1 | - | - | - | NO_AIGR_REVIEW |
+| Congenital_Glaucoma | TEK | CAUSATIVE | 1 | DRAFT | GO:0001944->GO:0001525 GO:0048014 | - | AIGR_NOT_COMPLETE, ALIGNED_ON_SHARED_NODE_ONLY, NO_MODULE_MEMBERSHIP |
 | Congenital_Glaucoma | ANGPT1 | CAUSATIVE | 1 | - | - | - | NO_AIGR_REVIEW |
 | Congenital_Glaucoma | FOXC1 | CAUSATIVE | 1 | DRAFT | - | GO:0001755 GO:0002930 | AIGR_NOT_COMPLETE, ALIGNED_NONCORE, NO_MODULE_MEMBERSHIP |
 | Congenital_Glaucoma | PITX2 | CAUSATIVE | 1 | - | - | - | NO_AIGR_REVIEW |
@@ -606,12 +617,12 @@ Flag counts on causal and untyped rows: `NO_ORIGIN` 93, `NO_AIGR_REVIEW` 83, `NO
 | Juvenile_Open_Angle_Glaucoma | CYP1B1 | CAUSATIVE | 1 | COMPLETE | GO:0004497->GO:0008395/GO:0016712 | - | NO_MODULE_MEMBERSHIP |
 | KCNV2_Related_Retinopathy | KCNV2 | CAUSATIVE | 1 | COMPLETE | GO:0005249->GO:0071805 GO:0071805 | - | NO_MODULE_MEMBERSHIP |
 | KIZ-related_Retinopathy | KIZ | CAUSATIVE | 1 | - | - | - | NO_AIGR_REVIEW |
-| LCA5-Related_Retinopathy | LCA5 | untyped | 1 | - | - | - | UNTYPED, NO_ORIGIN, NO_AIGR_REVIEW |
+| LCA5-Related_Retinopathy | LCA5 | untyped | 1 | COMPLETE | - | GO:0060271 | UNTYPED, NO_ORIGIN, NO_GO_ALIGNMENT, NO_MODULE_MEMBERSHIP |
 | Leber-like_Hereditary_Optic_Neuropathy_Autosomal_Recessive_1 | DNAJC30 | CAUSATIVE | 1 | DRAFT | GO:0034367 | GO:0019899 | AIGR_NOT_COMPLETE, PARTIAL_ALIGNMENT, NO_MODULE_MEMBERSHIP |
 | Leber_Congenital_Amaurosis_10 | CEP290 | untyped | 0 | DRAFT | - | - | UNTYPED, NO_ORIGIN, GENE_ON_NO_NODE, NO_GO_ON_GENE_NODES, AIGR_NOT_COMPLETE |
 | Leber_Congenital_Amaurosis_13 | RDH12 | CAUSATIVE | 1 | INITIALIZED | GO:0052650->GO:0001523/GO:0042572/GO:0052650 | - | AIGR_NOT_COMPLETE |
 | Leber_Congenital_Amaurosis_16 | KCNJ13 | CAUSATIVE | 1 | - | - | - | NO_AIGR_REVIEW |
-| Leber_Congenital_Amaurosis_9 | NMNAT1 | CAUSATIVE | 1 | INITIALIZED | GO:0000309 | - | AIGR_NOT_COMPLETE |
+| Leber_Congenital_Amaurosis_9 | NMNAT1 | CAUSATIVE | 1 | DRAFT | GO:0000309 | - | AIGR_NOT_COMPLETE |
 | Leber_Hereditary_Optic_Neuropathy | MT-ND4 | CAUSATIVE | 1 | - | - | - | NO_AIGR_REVIEW |
 | Leber_Hereditary_Optic_Neuropathy | MT-ND1 | CAUSATIVE | 1 | COMPLETE | GO:0008137->GO:1902600 | - | ALIGNED_ON_SHARED_NODE_ONLY |
 | Leber_Hereditary_Optic_Neuropathy | MT-ND6 | CAUSATIVE | 1 | COMPLETE | GO:0008137->GO:0015078/GO:1902600 | - | ALIGNED_ON_SHARED_NODE_ONLY |
@@ -625,13 +636,13 @@ Flag counts on causal and untyped rows: `NO_ORIGIN` 93, `NO_AIGR_REVIEW` 83, `NO
 | Microphthalmia_with_Coloboma | OTX2 | untyped | 2 | DRAFT | - | GO:0001654 GO:0048592 GO:0048593 | UNTYPED, NO_ORIGIN, AIGR_NOT_COMPLETE, NO_GO_ALIGNMENT |
 | Microphthalmia_with_Coloboma | PAX6 | untyped | 1 | COMPLETE | - | GO:0001654 GO:0048592 GO:0048593 | UNTYPED, NO_ORIGIN, ALIGNED_NONCORE |
 | Microphthalmia_with_Coloboma | MAB21L2 | untyped | 2 | - | - | - | UNTYPED, NO_ORIGIN, NO_AIGR_REVIEW |
-| Microphthalmia_with_Coloboma | FZD5 | untyped | 1 | - | - | - | UNTYPED, NO_ORIGIN, NO_AIGR_REVIEW |
+| Microphthalmia_with_Coloboma | FZD5 | untyped | 1 | DRAFT | GO:0016055->GO:0035567/GO:0042813/GO:0060070 GO:0042813 | - | UNTYPED, NO_ORIGIN, AIGR_NOT_COMPLETE, NO_MODULE_MEMBERSHIP |
 | Microphthalmia_with_Coloboma | FOXE3 | untyped | 1 | COMPLETE | - | GO:0001654 GO:0048592 GO:0048593 | UNTYPED, NO_ORIGIN, ALIGNED_NONCORE, NO_MODULE_MEMBERSHIP |
 | Microphthalmia_with_Coloboma | ALDH1A3 | untyped | 1 | - | - | - | UNTYPED, NO_ORIGIN, NO_AIGR_REVIEW |
 | Microphthalmia_with_Coloboma | ABCB6 | CAUSATIVE | 1 | COMPLETE | - | GO:0048593 GO:0061386 | NO_ORIGIN, NO_GO_ALIGNMENT, NO_MODULE_MEMBERSHIP |
 | Microphthalmia_with_Coloboma | TENM3 | CAUSATIVE | 1 | - | - | - | NO_ORIGIN, NO_AIGR_REVIEW |
 | Microphthalmia_with_Coloboma | RBP4 | CAUSATIVE | 1 | COMPLETE | - | GO:0048384 | NO_ORIGIN, NO_GO_ALIGNMENT |
-| Microphthalmia_with_Coloboma | IHH | CAUSATIVE | 1 | - | - | - | NO_GO_ON_GENE_NODES, NO_AIGR_REVIEW |
+| Microphthalmia_with_Coloboma | IHH | CAUSATIVE | 1 | DRAFT | - | - | NO_GO_ON_GENE_NODES, AIGR_NOT_COMPLETE |
 | Myopia_24_Autosomal_Dominant | SLC39A5 | CAUSATIVE | 1 | - | - | - | NO_AIGR_REVIEW |
 | NDP_Related_Vitreoretinopathy | NDP | untyped | 0 | - | - | - | UNTYPED, NO_ORIGIN, GENE_ON_NO_NODE, NO_GO_ON_GENE_NODES, NO_AIGR_REVIEW |
 | North_Carolina_Macular_Dystrophy | PRDM13 | untyped | 1 | - | - | - | UNTYPED, NO_ORIGIN, NO_AIGR_REVIEW |
@@ -640,7 +651,7 @@ Flag counts on causal and untyped rows: `NO_ORIGIN` 93, `NO_AIGR_REVIEW` 83, `NO
 | OPTN-related_Open_Angle_Glaucoma | OPTN | SUSCEPTIBILITY | 0 | COMPLETE | - | - | NO_ORIGIN, GENE_ON_NO_NODE, NO_GO_ON_GENE_NODES |
 | Optic_Atrophy_13_With_Retinal_And_Foveal_Abnormalities | SSBP1 | CAUSATIVE | 1 | COMPLETE | - | - | NO_ORIGIN, NO_GO_ON_GENE_NODES, NO_MODULE_MEMBERSHIP |
 | Optic_Atrophy_14 | MIEF1 | CAUSATIVE | 1 | - | - | - | NO_GO_ON_GENE_NODES, NO_AIGR_REVIEW |
-| Optic_Atrophy_15 | MCAT | UNKNOWN | 1 | - | - | - | NO_AIGR_REVIEW |
+| Optic_Atrophy_15 | MCAT | UNKNOWN | 1 | COMPLETE | GO:0004314 | - | NO_MODULE_MEMBERSHIP |
 | Optic_Atrophy_3 | OPA3 | CAUSATIVE | 1 | - | - | - | NO_GO_ON_GENE_NODES, NO_AIGR_REVIEW |
 | PDE6A-Related_Retinopathy | PDE6A | CAUSATIVE | 1 | COMPLETE | GO:0047555 | - | ok |
 | PDE6C-Related_Retinopathy | PDE6C | CAUSATIVE | 1 | COMPLETE | GO:0007603->GO:0141190 GO:0047555 | - | ok |
@@ -673,7 +684,7 @@ Flag counts on causal and untyped rows: `NO_ORIGIN` 93, `NO_AIGR_REVIEW` 83, `NO
 | Retinitis_Pigmentosa_With_or_Without_Situs_Inversus | ARL2BP | CAUSATIVE | 1 | COMPLETE | - | - | NO_ORIGIN, NO_GO_ON_GENE_NODES, NO_MODULE_MEMBERSHIP |
 | SNRNP200-Related_Dominant_Retinopathy | SNRNP200 | CAUSATIVE | 1 | - | - | - | NO_AIGR_REVIEW |
 | Schnyder_Corneal_Dystrophy | UBIAD1 | CAUSATIVE | 1 | - | - | - | NO_AIGR_REVIEW |
-| Sorsby_Fundus_Dystrophy | TIMP3 | CAUSATIVE | 1 | - | - | - | NO_AIGR_REVIEW |
+| Sorsby_Fundus_Dystrophy | TIMP3 | CAUSATIVE | 1 | COMPLETE | GO:0008191 | - | NO_MODULE_MEMBERSHIP |
 | Stargardt_Disease | ABCA4 | untyped | 1 | DRAFT | GO:0006869->GO:0045332/GO:0090555/GO:0140347 GO:0140327->GO:0090555/GO:0140347 | - | UNTYPED, NO_ORIGIN, AIGR_NOT_COMPLETE, NO_MODULE_MEMBERSHIP |
 | Stargardt_Disease | ELOVL4 | untyped | 1 | DRAFT | GO:0009922 | - | UNTYPED, NO_ORIGIN, AIGR_NOT_COMPLETE |
 | Stargardt_Disease | PROM1 | untyped | 0 | - | - | - | UNTYPED, NO_ORIGIN, GENE_ON_NO_NODE, NO_GO_ON_GENE_NODES, NO_AIGR_REVIEW |
@@ -688,7 +699,7 @@ Flag counts on causal and untyped rows: `NO_ORIGIN` 93, `NO_AIGR_REVIEW` 83, `NO
 | TTLL5-Related_Retinopathy | TTLL5 | CAUSATIVE | 1 | - | - | - | NO_ORIGIN, NO_AIGR_REVIEW |
 | TULP1-Related_Retinopathy | TULP1 | CAUSATIVE | 3 | COMPLETE | GO:0003779->GO:0051015 GO:0045494 | - | NO_ORIGIN, NO_MODULE_MEMBERSHIP |
 | Tritan_Color_Vision_Deficiency | OPN1SW | CAUSATIVE | 3 | COMPLETE | GO:0008020 | GO:0000398 GO:0006457 | PARTIAL_ALIGNMENT |
-| U4_and_U6_snRNA_Gene-Related_Retinitis_Pigmentosa | RNU4-2 | CAUSATIVE | 1 | - | - | - | NO_GO_ON_GENE_NODES, NO_AIGR_REVIEW |
+| U4_and_U6_snRNA_Gene-Related_Retinitis_Pigmentosa | RNU4-2 | CAUSATIVE | 1 | COMPLETE | - | - | NO_GO_ON_GENE_NODES, NO_MODULE_MEMBERSHIP |
 | U4_and_U6_snRNA_Gene-Related_Retinitis_Pigmentosa | RNU6-1 | CAUSATIVE | 1 | - | - | - | NO_GO_ON_GENE_NODES, NO_AIGR_REVIEW |
 | U4_and_U6_snRNA_Gene-Related_Retinitis_Pigmentosa | RNU6-2 | CAUSATIVE | 1 | - | - | - | NO_GO_ON_GENE_NODES, NO_AIGR_REVIEW |
 | U4_and_U6_snRNA_Gene-Related_Retinitis_Pigmentosa | RNU6-8 | CAUSATIVE | 1 | - | - | - | NO_GO_ON_GENE_NODES, NO_AIGR_REVIEW |
@@ -701,15 +712,16 @@ Flag counts on causal and untyped rows: `NO_ORIGIN` 93, `NO_AIGR_REVIEW` 83, `NO
 
 Dated 2026-11-27. Each item is recorded, with quotes, in the review file named.
 
-### The 24 new gene reviews
+### The 23 new gene reviews
 
-842 rows were reviewed (827 from GOA, 15 proposed as NEW): 406 ACCEPT, 114 KEEP_AS_NON_CORE,
-93 MARK_AS_OVER_ANNOTATED, 85 REMOVE, 78 MODIFY, 45 TOO_GENERAL, 6 UNDECIDED. Most
+820 rows were reviewed (805 from GOA, 15 proposed as NEW): 401 ACCEPT, 106 KEEP_AS_NON_CORE,
+92 MARK_AS_OVER_ANNOTATED, 83 REMOVE, 73 MODIFY, 45 TOO_GENERAL, 5 UNDECIDED. Most
 removals are bare `protein binding` rows from interaction screens. A row is marked MODIFY
 only where its own source supports the more specific term, or where the term is changed
 to a different one; a true general term on a propagated row is kept, or marked too general
-when it is imprecise on its own, such as `membrane`. SAG was also in this tranche, but a
-review of it landed on `main` first and is the one kept. The patterns:
+when it is imprecise on its own, such as `membrane`. SAG and TULP1 were also reviewed
+for this project, but reviews of both landed on `main` first and are the ones kept. The
+patterns:
 
 - **Whole-family terms that do not fit the photoreceptor member.** Adenylate
   cyclase-modulating signalling on the transducins GNAT1 and GNAT2, whose effector is the
@@ -725,8 +737,7 @@ review of it landed on `main` first and is the one kept. The patterns:
   holding the TRPM1 channel in place.
 - **Phenotypes read as functions.** A third of the RBP4 rows are organ-development and
   metabolic terms taken from knockout and overexpression studies of a plasma retinol
-  carrier. The outer-segment location of TULP1 was transferred from mouse although
-  immunoelectron microscopy excludes the protein from the outer segment.
+  carrier.
 - **Species.** Much of the evidence is on bovine or mouse protein. The human rows were
   transferred from proteins of other species, few of which have a review here (see
   Orthologues). The reviews say which species was assayed.
@@ -747,43 +758,80 @@ reported in the review's notes as a lead.
 - PDE6C: a row for no-go mRNA decay, which matches a term error in four GO-CAM models.
 - PDE6A and PDE6B: the two visual perception rows appear to cite each other's paper.
   Neither full text was available, so this is a lead, not a recorded defect.
+- TULP1 (a lead for the review on `main`, which leaves the row undecided): the
+  photoreceptor outer segment row transferred from mouse is contradicted by two mouse
+  localization studies, PMID:11481257 ("excluded from the outer segments and the nuclei")
+  and PMID:19218615 ("absent in the OS").
 
 ### PANTHER families
 
-Thirteen family reviews were written. Where a verdict asks for a change that needs no
-target node, it is recorded as a structured PAINT change request.
+Thirteen family reviews were written. Each of the 25 verdicts that disputes a PAINT
+placement is recorded as a structured change request. Where the request needs a node (a
+move of the assertion, or an added loss), the node was read from the PANTHER 19.0 tree
+(`<PTHR>-tree-nodes.yaml` beside each review, written by `just phylo-family`).
 
 - **Opsins (PTHR24240).** G protein-coupled photoreceptor activity, phototransduction
-  and cellular response to light stimulus are placed at the family root (PTN008398221),
-  so the orphan receptors GPR52 and GPR88 inherit them. Photoreceptor outer segment
-  (PTN000662150) reaches OPN3, OPN5 and arthropod pteropsins. Both are judged too deep.
+  and cellular response to light stimulus are placed just below the family root
+  (PTN008398221), so the orphan receptors GPR52 and GPR88 inherit them. All seeds are
+  opsins, and the family alignment shows the retinal-binding lysine in the opsin clade
+  and almost nowhere in the two orphan clades; the request is to move the three rows to
+  the opsin clade PTN001202194. Photoreceptor outer segment (PTN000662150) reaches OPN3,
+  OPN5 and arthropod opsins; fourteen of its fifteen seeds are vertebrate rod and cone
+  pigments, and the request is to move it to their common ancestor PTN000662181. The
+  fifteenth seed, chicken Opn5, cites a paper whose abstract places that protein in
+  amacrine, ganglion-layer and pineal cells.
 - **G alpha (PTHR10218).** Adenylate cyclase-modulating signalling at the family root
-  needs pruning for the transducins. The bitter-taste node on GNAT2 rests on one chimera
-  experiment in cultured cells and should be removed.
+  needs a loss for the transducins, whose effector is the cGMP phosphodiesterase. They
+  are not one clade, so two losses are requested: at cone transducin (PTN002566474) and
+  at rod transducin with gustducin (PTN002566486). The node PAINT uses for rod
+  transducin also covers gustducin, the taste-cell G protein, so human GNAT3 inherits
+  photoreceptor outer segment, phototransduction and detection of light for vision; a
+  loss is requested for the mammalian gustducin clade (PTN000026547). The bitter-taste
+  row on cone transducin rests on one chimera experiment in cultured cells and should be
+  removed.
 - **Sodium/potassium/calcium exchangers (PTHR10846).** The potassium-dependent antiporter
   term at the family root reaches a prokaryotic branch whose one characterized member is
-  potassium-independent. Calcium channel activity at the root rests on a flux
-  measurement; no member is a channel. Synaptic potentiation and depression, seeded by
-  the neuronal NCKX2 knockout, reach the rod exchanger.
+  potassium-independent; the request is to move it to the animal clade PTN000851899.
+  Calcium channel activity at the root rests on a flux measurement, and no member is a
+  channel, so it should be removed. Synaptic potentiation and depression, seeded by the
+  neuronal NCKX2 knockout, reach the rod exchanger; the request is to move both to the
+  NCKX2 clade PTN002586362.
 - **Metabotropic glutamate receptors (PTHR24060).** Adenylate cyclase-inhibiting receptor
   activity is placed at Eukaryota, so the Gq-coupled GRM1 and GRM5 and fly bride of
-  sevenless inherit it (confirmed in QuickGO).
+  sevenless inherit it (confirmed in QuickGO). The Gq-coupled receptors lie inside the
+  clade the seeds span, so no move can exclude them; a loss is requested for them
+  (PTN000625082) and for bride of sevenless (PTN000625071).
 - **Phosphodiesterases (PTHR11347), RD3 (PTHR28489).** Retina development on PDE6A,
-  PDE6B and RD3 is seeded by degeneration phenotypes: the retina forms and then dies. The
-  cAMP-directed terms at the phosphodiesterase root need pruning for the cGMP-specific
-  PDE6 subfamilies.
+  PDE6B and RD3 is seeded by degeneration phenotypes: the retina forms and then dies, so
+  the three rows should be removed. The two cAMP-directed terms at the phosphodiesterase
+  root need a loss at the vertebrate PDE6 clade (PTN008965928), which holds exactly the
+  three PDE6 catalytic subfamilies. The sources show that PDE6 prefers cGMP, not that it
+  cannot hydrolyse cAMP, and the request says so.
 - **Voltage-gated potassium channels (PTHR11537).** Action potential at the family root
-  reaches prokaryotic channels. Potassium channel regulator activity, seeded only by
-  silent subunits, also covers the conducting Kv2 channels.
+  reaches prokaryotic channels; all seeds lie in the metazoan clade PTN001355853, and the
+  request is to move it there. Potassium channel regulator activity, seeded only by
+  silent subunits, also covers invertebrate channels and the conducting Kv2 channels;
+  the request is to move it to the common ancestor of the seeds (PTN000899103). The two
+  conducting Kv2 clades are children of that node, so each would still need a loss.
 - **Calcium-binding proteins (PTHR45917).** Phototransduction on CaBP4 is seeded by a
-  synaptic phenotype. Hearing, seeded by CaBP2, needs pruning for CaBP4.
+  synaptic phenotype and should be removed. Hearing is seeded only by mouse Cabp2. In the
+  tree CaBP2 is nested inside the CaBP4 lineage, so the request is to move the row to
+  the CaBP2 clade (PTN001495949); Cabp4-deficient mice are not hearing-impaired.
+- **PDE6 gamma (PTHR12122) and the rod PDE6 subunits.** The outer segment membrane row
+  is sound as a propagation, but the term is the wrong one for rods: GO defines it as
+  the membrane surrounding the outer segment, and rod discs are closed off from that
+  membrane while cone discs stay continuous with it. The gene reviews replace it with
+  rod photoreceptor disc membrane; nothing is asked of PAINT.
 - **Receptor kinases (PTHR24355), G beta (PTHR19850), TRPM channels (PTHR13800),
-  PDE6 gamma (PTHR12122), GPR158/GPR179 (PTHR32546).** No placement is disputed; in the
-  TRPM family the losses PAINT records for TRPM4 and TRPM5 are supported.
+  GPR158/GPR179 (PTHR32546).** No placement is disputed; in the TRPM family the losses
+  PAINT records for TRPM4 and TRPM5 are supported.
 - **Arrestins (PTHR11792).** Reviewed independently on `main`. That review reaches the
   two conclusions this project had drawn for the visual arrestins: receptor
   internalization needs pruning for them, and the loss of cytoplasm recorded for the
   S-arrestin clade is contradicted.
+
+Thirteen further rows are left unresolved: ten losses that PAINT already records on
+branches with no reviewed member, and three assertions whose scope could not be settled.
 
 ### GO-CAM models
 
@@ -885,25 +933,27 @@ Tranches follow mechanism, so that each one can be closed against a module:
 ---
 # STATUS
 
-Updated 2026-12-01.
+Updated 2026-12-22.
 
 - [x] Scope: 126 dismech entries, 171 causal genes, every inclusion and exclusion recorded
 - [x] Gene-side inventory, orthologue table and entry-by-entry audit, all regenerable
 - [x] Tranche 1 gene reviews, COMPLETE: RHO, OPN1LW, OPN1MW, OPN1SW, GNAT1, GNAT2, GNB3,
       PDE6A, PDE6B, PDE6C, PDE6G, PDE6H, RD3, GRK1, SLC24A1, KCNV2, CABP4, GRM6, TRPM1,
       NYX, GPR179. SAG was reviewed on `main` by another project
-- [x] First reviews of later tranches, COMPLETE: RBP4, TULP1, PRPH2
+- [x] First reviews of later tranches, COMPLETE: RBP4, PRPH2. TULP1 was reviewed on
+      `main` by another project
 - [x] Rows marked MODIFY for a more specific term without support from their own source
-      re-graded under the 2026-11-14 ruling (184 rows in 23 reviews)
+      re-graded under the 2026-11-14 ruling (181 rows in 22 reviews)
 - [ ] Tranche 1 drafts written in other projects, left as they are: CNGA3, CNGB1,
       GUCY2D, GUCA1A, AIPL1
 - [x] GO-CAM reviews: the six visual-pigment models and the pikachurin/GPR179 model
 - [x] Family reviews: PTHR24240, PTHR24355, PTHR10218, PTHR19850, PTHR10846, PTHR13800,
       PTHR24060, PTHR32546, PTHR12122, PTHR28489, PTHR11347 (extended), PTHR11537,
       PTHR45917
-- [ ] Family reviews: name the target node for the too-deep and needs-pruning verdicts;
-      finish PTHR24369 and PTHR45842; start PTHR45638, PTHR11920, PTHR23055, PTHR11242,
-      PTHR46164, PTHR45628, PTHR10166
+- [x] Family reviews: every disputed placement carries a PAINT change request, with
+      target nodes read from the PANTHER 19.0 tree (10 moves, 9 added losses, 6 removals)
+- [ ] Family reviews: finish PTHR24369 and PTHR45842; start PTHR45638, PTHR11920,
+      PTHR23055, PTHR11242, PTHR46164, PTHR45628, PTHR10166
 - [x] Module `visual_phototransduction` reconciled with the gene and GO-CAM reviews. It
       stays DRAFT: GNGT1, GNGT2, SLC24A2, GRK7, RCVRN, RGS9, RGS9BP, GUCY2F and GUCA1B
       have no gene review
@@ -922,7 +972,7 @@ Updated 2026-12-01.
       have no review
 - [ ] Report the upstream findings (PAINT nodes, GO-CAM references and term, the GO
       definition, the mouse and UniProt annotations); nothing has been sent
-- [ ] Tranches 2 to 8 (about 110 genes without a complete review)
+- [ ] Tranches 2 to 8 (106 genes without a complete review, 68 of them with none)
 
 # NOTES
 
@@ -950,3 +1000,29 @@ this period. QuickGO answers HTTP 500 to annotation searches that request the ta
 and `fetch-gene` then writes an empty annotation file without an error; the 17 genes
 fetched in this period were fetched with that field left out. OpenScientist stopped
 returning reports, so RBP4, TULP1 and PRPH2 were reviewed without a provider report.
+
+## 2026-12-22
+
+Merged with `main` twice more (2026-12-14 and today). `main` had gained its own TULP1
+review, with a review of the Tubby-related family (PTHR16517), and the family files of
+the metalloproteinase inhibitors (PTHR11844). Those are kept and this project's TULP1
+review is dropped, as with SAG earlier. The generated tables were rebuilt afterwards,
+so the gene table now also counts reviews written by other projects in the meantime.
+
+The family and GO-CAM reviews no longer quote the prose of gene reviews as evidence;
+those quotes were replaced by quotes of the papers, UniProt records and tree extracts
+behind them, and quotes that were sentence fragments were extended to the full source
+sentence. One fragment had dropped a negation from its source.
+
+The family reviews were re-read against the PANTHER 19.0 tree. That changed several
+verdicts: the rod transducin node also covers gustducin; CaBP2 sits inside the CaBP4
+lineage; the node called the root of the CaBP family is one step below it; and in the
+potassium channel family 23 leaves of protists, algae, a fungus and an archaeon, not
+only the prokaryotic clade, lie outside the animal clade. The CABP4 review's hearing
+row moved from undecided to over-annotated on a cached abstract that had not been used
+for it.
+
+The PANTHER web service now serves release 20, which the validator refuses because the
+repository is pinned to 19.0, so `family_residue_validator` reports the targets of the
+change requests as unchecked. They were checked here against trees built from the local
+19.0 release files; all pass.
