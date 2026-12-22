@@ -6,7 +6,7 @@ KEGG assigns PP_3228 to K15553, the SsuA sulfonate transport system substrate-bi
 
 PP_3228 and experimentally studied E. coli SsuA share CATH FunFam 3.40.190.10:FF:000050. PANTHER assigns the KT2440 sequence to PTHR30024:SF48 and E. coli SsuA to SF42. Both sequences also match the TIGR01728 SsuA model. The 1.75 Å E. coli SsuA structure shows the substrate-free binding cleft. [Beale et al., PDB 2X26](https://www.rcsb.org/structure/2X26) The E. coli Ssu and Tau systems differ in the substrates that support growth of transporter mutants, leaving the native ligand spectrum open. [Eichhorn et al.](https://pubmed.ncbi.nlm.nih.gov/10781534/)
 
-PP_3228 is absent from the differential protein lists in Tables S4 and S6. Table S4 measures the adjacent PP_3229. This measurement does not establish a response for PP_3228. The proteomics experiment measured abundance and did not determine the molecular ligand. [O’Connell, Tables S4 and S6](https://backend.orbit.dtu.dk/ws/files/406857921/PhD_Thesis_-_Garret_William_O_Connell.pdf#page=146)
+PP_3228 is absent from the differential protein lists in Tables S4, S6 and S11. Table S4 measures the adjacent PP_3229. This measurement does not establish a response for PP_3228. The proteomics experiment measured abundance and did not determine the molecular ligand. [O’Connell, Tables S4, S6 and S11](https://backend.orbit.dtu.dk/ws/files/406857921/PhD_Thesis_-_Garret_William_O_Connell.pdf#page=146)
 
 The [bacterial alkanesulfonate uptake module](../../../modules/bacterial_alkanesulfonate_uptake_desulfonation.yaml) models the KT2440 receptor PP_0237 (Q88R96). The model provides a comparison for PP_3228, whose partner remains unassigned.
 
