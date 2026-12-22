@@ -86,10 +86,11 @@ print(f"Residues {pre+1} onward of the re-spliced protein: {best[1][pre:pre+45]}
 
 # --- WIN6.2C fragment -----------------------------------------------------
 print("\n## WIN6.2C fragment\n")
-for acc, label in {"B9HQY4": "POPTR_009G141800", "P16579": "WIN6", MODEL: MODEL}.items():
+for acc, label in {"B9HQY4": "POPTR_009G141800 model v4", "B9HQZ1": "POPTR_009G141800 model",
+                   "P16579": "WIN6", MODEL: "re-spliced WIN6.2B"}.items():
     s = SEQS[acc]
     frag = SEQS["P29032"]
-    print(f"P29032 residues 1-121 versus {label} {acc}: {identity(frag, s[:130])}; "
+    print(f"P29032 residues 1-121 versus {label} ({acc}, {len(s)} aa): {identity(frag, s[:130])}; "
           f"exact prefix: {'yes' if s.startswith(frag) else 'no'}.")
 
 # --- Catalytic residues ---------------------------------------------------

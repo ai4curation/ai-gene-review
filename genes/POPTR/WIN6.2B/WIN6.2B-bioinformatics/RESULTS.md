@@ -143,9 +143,10 @@ residue-level claim in any review is read off P29031's sequence.
 
 ## WIN6.2C fragment
 
-P29032 residues 1-121 versus POPTR_009G141800 B9HQY4: 121/121 aligned residues identical (121 and 130 aa); exact prefix: yes.
-P29032 residues 1-121 versus WIN6 P16579: 111/121 aligned residues identical (121 and 130 aa); exact prefix: no.
-P29032 residues 1-121 versus WIN6.2B re-spliced WIN6.2B re-spliced: 104/120 aligned residues identical (121 and 130 aa); exact prefix: no.
+P29032 residues 1-121 versus POPTR_009G141800 model v4 (B9HQY4, 333 aa): 121/121 aligned residues identical (121 and 130 aa); exact prefix: yes.
+P29032 residues 1-121 versus POPTR_009G141800 model (B9HQZ1, 334 aa): 121/121 aligned residues identical (121 and 130 aa); exact prefix: yes.
+P29032 residues 1-121 versus WIN6 (P16579, 340 aa): 111/121 aligned residues identical (121 and 130 aa); exact prefix: no.
+P29032 residues 1-121 versus re-spliced WIN6.2B (WIN6.2B re-spliced, 336 aa): 104/120 aligned residues identical (121 and 130 aa); exact prefix: no.
 
 Reading: P29032 is an exact 121-residue prefix of the full-length model at
 POPTR_009G141800, which is consistent with its being the 5' part of that locus — the
