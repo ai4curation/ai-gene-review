@@ -518,7 +518,10 @@ def main() -> None:
         window = seq[max(0, pos - 6) : pos + 5] if pos else "(nucleophile column is a gap)"
         w(
             f"  {ptn[an]} {org_of[an]} {acc_of[an]}: family alignment {own(an, core_cols)} | pairwise "
-            f"{pairwise_read(seq, core_pos)} | 11-residue window centred on the nucleophile-column residue: {window}"
+            f"{pairwise_read(seq, core_pos)} | 11-residue window centred on the nucleophile-column residue: {window} | "
+            f"Asp-Ser dipeptides within 30 residues of that position: "
+            + (", ".join(f"DS@{i + 1}" for i in range(max(0, pos - 31), min(len(seq) - 1, pos + 30)) if seq[i : i + 2] == "DS") if pos else "n/a")
+            + ("" if not pos or any(seq[i : i + 2] == "DS" for i in range(max(0, pos - 31), min(len(seq) - 1, pos + 30))) else "none")
         )
     w(f"  anchor {primary} window: {ref_seq0[core_pos[1] - 6 : core_pos[1] + 5]}")
     nuc_pos = next(p_ for p_, c_ in anchor_cols[primary].items() if c_ == nucleophile_cols[0])
