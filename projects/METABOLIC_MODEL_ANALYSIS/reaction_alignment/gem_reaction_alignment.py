@@ -809,9 +809,11 @@ class Reference:
         if mnxm is None and name:
             chebis = self.chebi_by_name(name)
             if chebis:
+                # sorted: a set's order follows PYTHONHASHSEED, which made the
+                # choice (and Recon3D's results) vary from run to run
                 named = [
                     self.chem[f"chebi:{c.split(':')[1]}"]
-                    for c in chebis
+                    for c in sorted(chebis)
                     if f"chebi:{c.split(':')[1]}" in self.chem
                 ]
                 mnxm = named[0] if named else (hits[0] if hits else fallback_id)
@@ -1366,7 +1368,7 @@ def match_reaction(
     """Best match level of a model reaction against annotated Rhea reactions."""
     if not rheas and not ecs:
         return "NONE", None
-    for r in rxn.rheas:
+    for r in sorted(rxn.rheas):
         if r in rheas:
             return "RHEA", r
         hit = ref.rhea_related.get(r, set()) & rheas

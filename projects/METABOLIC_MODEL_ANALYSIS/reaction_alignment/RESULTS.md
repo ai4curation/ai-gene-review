@@ -110,6 +110,13 @@ replacements, NEW terms and the `molecular_function` and
 contributes to a complex's activity is credited with it, as a model's `and`
 rule credits every subunit with the complex's reaction.
 
+**Determinism.** When a compound name matches several ChEBI ids, the lowest
+id (in string order) is taken, and a model reaction's Rhea cross-references
+are tried in sorted order. Earlier runs iterated Python sets here, so
+Recon3D's results varied slightly with `PYTHONHASHSEED` (435 to 437 genes
+agreeing with UniProt); the output is now byte-identical across seeds and
+across the order in which models are aligned.
+
 **Provenance.** Each download is written under a temporary name and renamed
 when complete, with a `.source.yaml` sidecar recording URL, retrieval time,
 size, SHA-256 and the server's release headers; `summary.yaml` lists every
@@ -137,7 +144,7 @@ Genes agreeing, as a share of genes whose source names at least one reaction:
 |---|---|---|---|---|---|
 | iML1515 | 1,516 | 650/1,059 (61%) | 541/1,073 (50%) | 537/1,067 (50%) | 196/333 (59%) |
 | iMM904 | 905 | 349/668 (52%) | 351/715 (49%) | 348/713 (49%) | 295/511 (58%) |
-| Recon3D | 1,884 | 435/1,575 (28%) | 396/1,516 (26%) | 395/1,513 (26%) | 278/806 (34%) |
+| Recon3D | 1,884 | 437/1,575 (28%) | 398/1,516 (26%) | 397/1,513 (26%) | 278/806 (34%) |
 | iRP911 | 912 | 260/470 (55%) | 359/694 (52%) | 314/620 (51%) | 13/21 |
 
 The review column covers only reviewed genes, so it is not comparable with the
@@ -164,7 +171,7 @@ are outside the fraction.
 | EXACT | 480/639 (0; 13) | 313/468 (0; 3) | 327/692 (0; 4) | 224/342 (2; 167) |
 | SAME_CLASS_EC_DIFF | 9/47 (1; 4) | 9/32 (0; 4) | 5/76 (0; 6) | 11/46 (1; 6) |
 | CLASS_CHANGE | 7/14 (28; 4) | 0/10 (4; 0) | 0/7 (6; 1) | 4/10 (11; 3) |
-| GEM_MISSING_EC | 74/158 (30; 17) | 13/113 (6; 8) | 36/435 (49; 27) | 11/28 (4; 18) |
+| GEM_MISSING_EC | 74/158 (30; 17) | 13/113 (6; 8) | 38/435 (49; 27) | 11/28 (4; 18) |
 
 `ec_category` compares first EC digits as written, so it keeps the pre-2018
 numbering of the models. Every named UNCOMPARABLE class change is a translocase
@@ -179,7 +186,7 @@ unnamed locus).
 |---|---|---|---|
 | iML1515 | 391 | 5 | 18 |
 | iMM904 | 539 | 9 | 11 |
-| Recon3D | 980 | 8 | 16 |
+| Recon3D | 980 | 8 | 14 |
 | iRP911 | 27 | 2 | 1 |
 
 The genes are listed in `out/summary.yaml` (`reviewed_genes`). BNA3 is the
