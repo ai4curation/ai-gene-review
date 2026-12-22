@@ -67,9 +67,14 @@ Na+-monocarboxylate cotransporter." ([DOI](https://doi.org/10.1113/jphysiol.2004
 - Substrate transport BP (acetate GO:0006846, pyruvate GO:0006848, lactate
   GO:0015727, propanoate GO:0015730, nicotinate GO:2001142, lactate transmembrane
   transport GO:0035873) — ACCEPT (IDA/IBA).
-- Iodide (GO:0015705, GO:0160081), chloride (GO:0006821), nitrate (GO:0015706),
-  Na+ (GO:0006814, GO:0035725), exosome (GO:0070062), nicotinate metabolic process
-  (GO:1901847) — KEEP_AS_NON_CORE.
+- Iodide transport (GO:0015705), chloride (GO:0006821), nitrate (GO:0015706),
+  Na+ (GO:0006814, GO:0035725), exosome (GO:0070062) — KEEP_AS_NON_CORE.
+- GO:0160081 iodide channel activity (TAS) — MODIFY to GO:0015111 iodide
+  transmembrane transporter activity: the evidence is carrier-mediated diffusion,
+  not a channel, so the channel term is Reactome's framing; lateral correction.
+- GO:1901847 nicotinate metabolic process (TAS) — MARK_AS_OVER_ANNOTATED: SMCT1
+  transports nicotinate but performs none of the metabolic reactions; the specific
+  role is GO:2001142 nicotinate transport.
 - GO:0005343 organic acid:sodium symporter (parent of GO:0140161), GO:0016020
   membrane, GO:0022857 transmembrane transporter activity, GO:0055085 — TOO_GENERAL.
 - GO:0016324 apical plasma membrane (EXP/IDA) — ACCEPT (core location); GO:0005886

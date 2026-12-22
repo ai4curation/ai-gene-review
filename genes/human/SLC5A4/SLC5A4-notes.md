@@ -57,7 +57,9 @@ current / membrane depolarization — i.e. it acts as a glucose sensor.
 - **GO:0016020 membrane (IEA) / GO:0055085 transmembrane transport (IEA) —
   TOO_GENERAL.** Root terms; plasma membrane and proton transport asserted.
 - **GO:0035623 renal D-glucose absorption (IBA) / GO:0098708 D-glucose import
-  across plasma membrane (IBA) — MARK_AS_OVER_ANNOTATED.** Over-propagation. The
+  across plasma membrane (IBA) — REMOVE.** Over-propagation; a glucose-transport
+  claim on a protein shown 3x not to transport glucose is wrong, not merely broad
+  (argued against on biological grounds, so REMOVE per CLAUDE.md). The
   PAINT IBD nodes (PTN000213824) seed glucose absorption/import from SGLT1/SGLT2
   **paralogs** (P13866, P31639) and mouse Sglt relatives; SLC5A4 sits in the
   distinct SF112 glucose-sensor subfamily and experimentally does NOT symport or

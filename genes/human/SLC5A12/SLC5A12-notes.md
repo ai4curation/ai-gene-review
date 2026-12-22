@@ -41,7 +41,11 @@ binds PDZ domains — the informative MF is GO:0030165 PDZ domain binding (apica
 anchoring / scaffolding), added as a NEW row. The bare GO:0005515 rows are
 removed under the protein-binding policy; the informative PDZ-binding function
 replaces them. PDZK1/NHERF-family scaffolds are the physiologically relevant ones
-for apical brush-border transporters.
+for apical brush-border transporters. The NEW GO:0030165 row is grounded on the
+dedicated study PMID:30604288 (Srivastava et al. 2019), which shows SMCT2 (and
+SMCT1) have a C-terminal PDZ-binding motif that binds the apical scaffold PDZK1
+("PDZ-motif at their C-terminus"); the PMID:36115835 fragmentomics screen is
+corroboration, not the primary citation (its cached text does not name SLC5A12).
 
 ## Annotation decisions (21 distinct rows)
 
