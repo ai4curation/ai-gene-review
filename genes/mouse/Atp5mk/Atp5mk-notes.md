@@ -2,7 +2,7 @@
 
 ## Identity and Orthology
 - **UniProtKB**: `Q78IK2` (`ATPMK_MOUSE`, 58 aa, sequence version 1; `MGI:1891435`, gene symbol `Atp5mk`, synonyms `Atp5md`, `Dapit`, `Usmg5`, chromosome 19).
-- **PANTHER 19.0**: Leaf `PTN002145726` in `PANTHER:PTHR34038:SF1`, one-to-one murine ortholog of human `ATP5MK` (`Q96IX5`, 91.4% sequence identity across 58 aa) and rat `Atp5mk` (`Q9JJW3`, 98.3% identity, differing only at Ala4 vs Pro4).
+- **PANTHER 19.0**: Leaf `PTN002145726` in `PANTHER:PTHR34038:SF1`, one-to-one murine ortholog of human `ATP5MK` (`Q96IX5`, 89.7% sequence identity [52/58 aa]; 90.9% over 55 aligned columns), rat `Atp5mk` (`Q9JJW3`, 98.3% identity [57/58 aa], differing only at Ala4 vs Pro4; 100% over 55 aligned columns), and bovine `ATP5MK` (`Q3ZBI7`, 87.9% identity [51/58 aa]; 90.9% over 55 aligned columns).
 - Retains every family-defining structural motif: SIRT3-regulated matrix-proximal `Lys16`/`Lys17` (`PMID:23576753`), `Phe19`-`Asn20`, juxtamembrane `Gly26-Arg27` N-cap, `Ala33-Thr34-Tyr35-Gly36` Fo transmembrane entry motif, central hydrophobic `Leu41` (`KD18 = 1.822` over residues 30–47), aromatic `Tyr44-Phe45` exit, and IMS basic stop-transfer residues `Lys46`, `Arg48`, `Lys50`, `Lys51`.
 
 ## Literature Search for Mouse `Atp5mk` (`ND` Policy Verification)
