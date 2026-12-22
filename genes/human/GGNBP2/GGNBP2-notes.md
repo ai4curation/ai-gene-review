@@ -10,4 +10,6 @@ Loss of mouse Ggnbp2 disrupts the placental labyrinth and delays trophoblast dif
 
 Manual literature searches used GGNBP2, Ggnbp2, ZFP403, DIF-3, LCRG1, ERα, spermatid differentiation and labyrinthine placentation. The configured deep-research provider was unavailable. The findings above distinguish human assays, mouse experiments and comparative anatomy.
 
-The gene review is marked DRAFT because the same-term validator flags the two cytoplasm rows. The Ensembl row asserts physical location, which the retained cytoplasmic vesicle annotation entails. The PAINT row asserts activity. The microscopy separates nuclear and cytoplasmic pools but does not place the activity in a specific vesicle. These qualifiers require different actions under the cytoplasm policy.
+In human HEK293T cells, tagged GGNBP2 was predominantly cytoplasmic and also formed nuclear speckles. A separate structural study identified human CNOT11 as a physical partner [PMID:36586408 "a conserved interacting partner of the CNOT11 antenna domain"]. These observations support the peripheral cytoplasmic activity inference without assigning deadenylase activity to GGNBP2. [Localization, Figure 3K](https://pmc.ncbi.nlm.nih.gov/articles/PMC13374684/#F3) · [CNOT11 interaction](https://pubmed.ncbi.nlm.nih.gov/36586408/)
+
+The mouse MGI IDA in QuickGO is `located_in` cytoplasm. In the human review, the more specific vesicle location entails the Ensembl `located_in` row. It does not entail the PAINT `is_active_in` row. The same-term validator flags the different actions, so the record is DRAFT.
