@@ -86,13 +86,17 @@ NP_079519.1.
 - Pyridoxine transport (GO:0031923, BP) — well supported experimentally (IDA x3 + IMP)
   and by UniProt catalytic activity; genuine secondary/moonlighting activity of the
   human ortholog specifically. Keep as non-core (thiamine is the physiologically named
-  and disease-relevant substrate). No pyridoxine *MF transporter* term is annotated;
-  the transport is captured only at BP level in GOA.
+  and disease-relevant substrate). The pyridoxine *MF transporter* term (GO:0031928)
+  is not in GOA but already exists in the ontology — a curation gap, not an ontology gap
+  — so it is added as a NEW MF row (IDA, PMID:33008889), the molecular-function counterpart
+  of the GO:0031923 BP rows.
 - **Core BP**: thiamine transport (GO:0015888) / thiamine transmembrane transport
   (GO:0071934).
 - **Core CC**: plasma membrane (GO:0005886).
-- Bare protein binding GO:0005515 (IPI, HuRI Y2H): MARK_AS_OVER_ANNOTATED (systematic
-  screen, uninformative, not core function). Do NOT remove (IPI experimental).
+- Bare protein binding GO:0005515 (IPI, HuRI Y2H): REMOVE, per the protein-binding policy
+  (`protein_binding_policy.py`: COMPLIANT_ACTIONS = MODIFY/REMOVE/UNDECIDED/PENDING;
+  MARK_AS_OVER_ANNOTATED is non-compliant for bare GO:0005515). A large-scale Y2H screen
+  hit, uninformative; removal does not assert the interaction is false.
 - Biotin transport: literature/Reactome note that SLC19A3 has NO affinity for biotin
   in cultured cells despite biotin-responsiveness of BTBGD — so do not annotate biotin
   transport. Biotin responsiveness of the disease is likely indirect.
@@ -100,3 +104,20 @@ NP_079519.1.
   (present only in UniProt DR, IEA:Ensembl); SLC19A3 is a transporter, not a ThDP
   biosynthetic enzyme — that IEA would be an over-annotation, but it is not in the
   GOA set being reviewed.
+
+## Update 2026-12-09 (Batch 30 finalization + PR #8017 review round)
+
+Decision records above were revised to match the finalized YAML:
+
+- GO:0005515 (protein binding, IPI/HuRI): MARK_AS_OVER_ANNOTATED → **REMOVE** (protein-binding
+  policy; MARK_AS_OVER_ANNOTATED is non-compliant for bare GO:0005515). The earlier note
+  "Do NOT remove (IPI experimental)" was wrong and is corrected.
+- GO:0042723 (thiamine-containing compound metabolic process, TAS): **MARK_AS_OVER_ANNOTATED**
+  (transport is not a sub-process of metabolism). A duplicate second GO:0042723 review row (no
+  GOA counterpart - GOA has exactly one) was deleted.
+- GO:0016020 (membrane, IEA + NAS): KEEP_AS_NON_CORE → **TOO_GENERAL** ('membrane' is imprecise
+  on its own; plasma membrane asserted elsewhere; row evidence is topology, so not MODIFY).
+- GO:0090482 (vitamin transmembrane transporter activity): reason reworked to the union argument
+  (thiamine + pyridoxine substrate activities); stays KEEP_AS_NON_CORE.
+- GO:0031928 (pyridoxine transmembrane transporter activity, MF): added as a **NEW** row (curation
+  gap, term already exists), IDA from PMID:33008889.

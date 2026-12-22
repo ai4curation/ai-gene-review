@@ -89,3 +89,26 @@ abstract is cached).
 
 - Physiological target selectivity of RhoGDI2 among RAC2/RAC1/RHOA/CDC42 in leukocytes.
 - Role of Src-mediated tyrosine phosphorylation and caspase cleavage in GDI function.
+
+## 2026-12-05 small-GTPase BP rework
+
+The generic Rho BP rows were deliberately not remapped to `GO:0035024`. The
+`GO:0007266` IBA/IEA rows duplicate the switch-cycle claim already captured by
+Rho GDP-dissociation inhibitor activity, PMID:7512369 supports GDI activity
+against CDC42 and Rac1 rather than a concrete downstream process, and
+PMID:8262133 reports a broad over-expression morphology rather than a normal
+ARHGDIB output. The direct PMID:7512369 and PMID:8262133 `GO:0035023` rows are
+retained as non-core switch-regulation statements because no outside-branch
+replacement fits; the excess-GDI keratinocyte row is not refined to `GO:0051497`
+negative regulation of stress fiber assembly. The Rho/Rac-regulatory BP claim
+from PAINT and InterPro is dropped with no replacement. The only concrete BP
+retained from the same switch biology is the PMID:24554735 trophoblast
+cell-migration row.
+
+## 2026-12-17 follow-up on the two experimental Rho regulation rows
+
+Adra et al. measured GDI activity of human D4 against CDC42 and RAC1. The accepted activity row and its core substrates capture the result. The family-level BP inference is over-annotated under option C. The cellular process served by either switch in this experiment remains open. [Adra et al.](https://pubmed.ncbi.nlm.nih.gov/7512369/)
+
+The December 5 decision ruled out negative regulation of stress fiber assembly and also dismissed any common downstream process. Phalloidin staining provides the missing distinction. Stress fibers and adhesion belts are both actin structures, and both were disrupted in keratinocytes overexpressing a GDI. This justifies regulation of actin cytoskeleton organization (GO:0032956). Endpoint images leave assembly and disassembly unresolved, and overexpression does not establish the sign of an endogenous loss-of-function effect. The authors’ interpretation of Rho inhibition is retained on the GDI activity TAS. [Leffers et al.](https://pubmed.ncbi.nlm.nih.gov/8262133/)
+
+The substrate list records direct assays of GDI activity. The evidence for GDP-bound RAC2 is a crystal structure, and LyGDI was recovered in a two-hybrid screen for RHOG partners. [Scherle et al.](https://pubmed.ncbi.nlm.nih.gov/8356058/) · [Scheffzek et al.](https://pubmed.ncbi.nlm.nih.gov/10655614/) · [Vignal et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC99969/)

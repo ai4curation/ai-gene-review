@@ -37,3 +37,9 @@ caveat, not filed: the same node carries a cytosol IBD seeded by human NQO2
 (P16083), so NQO2 orthologs, which prefer dihydronicotinamide riboside over
 NAD(P)H, sit below the NAD(P)H quinone dehydrogenase IBD. The term still holds for
 the clade as a quinone reductase, and PA4975 itself has the measured activity.
+
+
+## 2026-12-14 PANTHER 19.0 IBA phylogenetic audit
+
+- Generated `PA4975-phylo.yaml` against PANTHER 19.0 (`PTHR10204`, 71 leaves in 30 species and 3 subfamilies; `Q9HUJ0` leaf `PTN002230241` in `PTHR10204:SF34` lies 4 steps below LUCA root `PTN000024521` across bacterial duplication `PTN004133574`, path length `1.943`).
+- Audited both GOA `IBA` rows (`GO:0003955`, `GO:0005829`), recording `propagation_review` (`NO_FAILURE_CORE`, aligned with `PTHR10204-review.yaml` `SOUND` / `FAMILY_WIDE` assessments): `UniProtKB:Q9HUJ0` is an expected self-seed (`SUPPORTS_TRANSFER`) on `GO:0003955` alongside mammalian `NQO1` seeds (`P15559`, `MGI:MGI:103187`, `RGD:2503`; 41.4–42.3% identity over 222 columns), and `GO:0005829` (`P15559` and `P16083`; 41.4–43.0% identity) holds for water-soluble leaderless `PA4975` ([PMID:25085734]).

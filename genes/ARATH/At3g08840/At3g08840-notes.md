@@ -101,3 +101,10 @@ there is no Arabidopsis-specific loss of catalytic residues.
 - MF IBA D-Ala-D-Ala ligase: node placement defensible (target inside the plant DDL clade;
   moss member functionally supported); no target-specific evidence of catalytic loss.
   Accept, flagging that it is biochemically untested in Arabidopsis.
+
+
+## 2026-12-13 — High-Phylogenetic-Distance IBA Audit (Batch N)
+
+- Generated `At3g08840-phylo.yaml` (`PTHR23132`, root `PTN000566166` at LUCA, 109 leaves across 5 subfamilies).
+- `At3g08840` (`A0A1I9LPE3`, `PTN002751135`, `PTHR23132:SF0`) lies 18 steps below `PTN000566166` across 1 duplication (`PTN004610056`, path length 3.567) on the `Archaea-Eukaryota`/`Viridiplantae` branch `PTN000566167`, whereas all 3 `GO:0008716` PAINT seeds (`UniProtKB:P07862` *E. coli* DdlB `SF23` at 28.1% identity, `UniProtKB:P0A6J8` *E. coli* DdlA `SF25` at 27.3% identity, `UniProtKB:P9WP31` *M. tuberculosis* Ddl `SF25` at 27.9% identity) sit in bacterial sister branch `PTN001502689`.
+- Recorded `propagation_review` (`NO_FAILURE_CORE`) on `GO:0008716` (`IBA`), noting that moss `PTHR23132:SF0` ortholog Pp-DDL genetically bridges the plant tandem-module clade (`PMID:27325639`) and `At3g08840` module 2 retains all active-site and Mg2+-binding residues (`At3g08840-bioinformatics/RESULTS.md`), and upgraded `DR:InterPro`-only UniProt quotes on `GO:0000166` and `GO:0005524` `IEA` rows to `FT:DOMAIN` (`PROSITE:PS50975`, residues 223..452).
