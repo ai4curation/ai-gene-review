@@ -49,22 +49,3 @@
 [hasComponent.displayName](https://reactome.org/ContentService/data/query/R-HSA-6790880)
 
 > UTP15 [nucleoplasm]
-
-## Prieto and McStay, human t-UTP perturbations
-[Figure 4C–D, nuclear run-on](https://pmc.ncbi.nlm.nih.gov/articles/PMC1948859/#F4)
-
-> Depletion of UTP5, UTP10, UTP15, and UTP17 results in markedly reduced levels of transcription.
-
-[Figure 3C, RNA blot](https://pmc.ncbi.nlm.nih.gov/articles/PMC1948859/#F3)
-
-> Depletion of each t-UTP clearly affects U3-dependent cleavage
-
-## Freed et al., human UTP4 purification
-[Table 1, unique peptides in the two biological replicates](https://doi.org/10.1371/journal.pgen.1002892.t001)
-
-> hUTP15 | Q8TED0 | 7 | 3
-
-## Candida albicans Jip5, one of the two SF31 sequences
-[Swiss-Prot Q5AQ62, SIMILARITY](https://www.uniprot.org/uniprotkb/Q5AQ62/entry)
-
-> Belongs to the WD repeat WDR55 family.
