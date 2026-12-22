@@ -11,3 +11,5 @@ Pietrantonio and colleagues cloned the mosquito kinin receptor from tubules and 
 ## Annotation coverage
 
 The GOA export has one extracellular-region annotation. The primary papers also support diuretic hormone activity, neuropeptide signaling and positive regulation of muscle contraction. The UniProt record identifies no PANTHER family, and the export contains no IBA row. There is no documented PANTHER node for a PAINT request. [UniProt O02036](https://www.uniprot.org/uniprotkb/O02036/entry)
+
+The core function groups the organ responses of the same three mature ligands. Diuretic hormone activity captures the measured increase in tubule fluid secretion. The hindgut assay establishes a separate effect on contraction frequency. The neuropeptide signaling inference combines the receptor activation assay with identification of the three endogenous products.
