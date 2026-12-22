@@ -41,3 +41,5 @@ Exact human GO:0043515 annotations were absent for SPC24 and SPC25. CENPH had th
 - CLASP1 (Q7Z460): 2
 
 CENP-H supplies an inner-kinetochore annotation precedent. The SPC24/SPC25 analogy concerns RWD-mediated recruitment. Neither comparator demonstrates the CENP-P contact. That assignment rests on the isolated CENP-P F116G docking experiment. The parent binding term alone does not distinguish the CCAN acceptor from the microtubule-binding surface on CENP-Q. This review used primary papers and the listed database records. No provider deep-research report was generated.
+
+PubMed identifies PMID:11092768 as the Sugata et al. study of human CENP-H at active centromere–kinetochore complexes. The QuickGO record supplies the annotation precedent. The experimental evidence for human CENP-P comes from PMID:30174292.
