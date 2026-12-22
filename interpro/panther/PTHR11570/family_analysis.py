@@ -345,13 +345,17 @@ def main() -> None:
                 break
             page += 1
     exp = [r for r in rows if r["goEvidence"] in EXPERIMENTAL]
+    stamp = CACHE / "retrieved.txt"
+    if not stamp.exists():
+        stamp.write_text(time.strftime("%Y-%m-%d", time.gmtime()))
+    w(f"QuickGO retrieved {stamp.read_text().strip()} (date the cached payloads were fetched; GOA changes "
+      "after that date are not reflected until the cache is deleted and the script rerun)")
     w(f"rows returned for {len(accs)} leaf accessions: {len(rows)} (all evidence codes "
       f"{dict(Counter(r['goEvidence'] for r in rows).most_common())}); experimental rows {len(exp)}")
     control = [r for r in exp if r["geneProductId"].endswith(ANCHOR) and r["goId"] == "GO:0004014"]
     w(f"positive control: experimental GO:0004014 rows on UniProtKB:{ANCHOR}: {len(control)} "
       f"(the query can return a positive: {bool(control)})")
     paint_nodes = [tree.an_of[r[1]] for r in paint if r[1] in tree.an_of]
-    names = {r["goId"]: None for r in exp}
     seen: set[tuple] = set()
     w("experimental rows (aspect, term, qualifier, evidence, reference, leaf, subfamily, assigned by; "
       "'seed' = a PAINT seed for that term; protein-binding IPI rows are counted, not listed):")
@@ -371,7 +375,6 @@ def main() -> None:
         w(f"  {r['goAspect'][0].upper()} {r['goId']} {r['qualifier']} {r['goEvidence']} {r['reference']} "
           f"{tree.leaf(lf).organism} UniProtKB:{acc} {r.get('symbol')} {tree.subfamily_of.get(lf, '').split(':')[-1]} "
           f"{r['assignedBy']}{seed}; under {','.join(under) or 'no PAINT node'}")
-    del names
     w("protein-binding IPI rows not listed: " + (", ".join(f"UniProtKB:{a} {g} x{n}" for (a, g), n in sorted(ppi.items())) or "none"))
     w("PAINT seeds and the experimental rows found for the seeded term on the seed itself:")
     for acc, terms in sorted(seed_tokens.items()):
