@@ -27,12 +27,10 @@
   - `GO:0046933` (`proton-transporting ATP synthase activity, rotational mechanism`, `contributes_to`: `IBA`, `IDA PMID:20691145`)
   - `GO:0005743` (`mitochondrial inner membrane`, `is_active_in`/`located_in`: `IBA`, `IDA PMID:4256832`, `IEA SubCell`)
   - `GO:0005739` (`mitochondrion`, `located_in`/`is_active_in`: `HDA PMID:16823961`, `HDA PMID:24769239`, `IEA SubCell`, `IMP PMID:18293929`)
-- **`TOO_GENERAL`**:
-  - `GO:0015986` (`proton motive force-driven ATP synthesis`, `involved_in`: `IBA`, `IDA PMID:20691145` [covers both ComplexPortal and SGD GOA rows], `IEA InterPro`, `IMP PMID:8068646`) — true compartment-neutral parent term marked uniformly `TOO_GENERAL` across all existing rows and subsumed by `NEW` `IDA` `GO:0042776` (`PMID:20691145`).
+- **`MODIFY` (`GO:0015986 -> GO:0042776`)**:
+  - `GO:0015986` (`proton motive force-driven ATP synthesis`, `involved_in`: `IBA`, `IDA PMID:20691145` [covers both ComplexPortal and SGD GOA rows], `IEA InterPro`, `IMP PMID:8068646`) — refined uniformly across all four existing rows to mitochondrial descendant `GO:0042776` (`proton motive force-driven mitochondrial ATP synthesis`) backed by purified yeast mitochondrial `MFoF1` proteoliposome reconstitution (`PMID:20691145`) and chromosomal `ATP4` `bH3` coupling genetics (`PMID:2553130`, `PMID:8068646`).
 - **`KEEP_AS_NON_CORE` (Secondary assayed holoenzyme / supramolecular assembly roles)**:
   - `GO:0046961` (`proton-transporting ATPase activity, rotational mechanism`, `contributes_to`, `IMP PMID:8068646`) — reverse oligomycin-sensitive F1Fo ATPase/proton-pumping activity assayed directly in `atp4` `Leu68-Val69` mutants (`contributes_to`), secondary to physiological forward ATP synthesis (`GO:0046933`).
   - `GO:0065003` (`protein-containing complex assembly`, `involved_in`, `IMP PMID:18293929`) — reflects the IMS loop of `Atp4p` stabilizing dimeric/oligomeric Complex V supercomplexes; true but broad/non-core relative to primary Complex V stator coupling.
 - **`MARK_AS_OVER_ANNOTATED`**:
   - `GO:0015078` (`proton transmembrane transporter activity`, `enables`, `IEA InterPro`) and `GO:1902600` (`proton transmembrane transport`, `involved_in`, `IEA GO_REF:0000120`) — non-channel peripheral-stalk stator subunit; protons translocate via `Atp6p` half-channels and the `Atp9p` `c10` ring (`PMID:29074581`).
-- **`NEW` (Core mitochondrial process specificity)**:
-  - Propose `GO:0042776` (`proton motive force-driven mitochondrial ATP synthesis`, `involved_in`) supported by `PMID:20691145`, `PMID:8068646`, and `PMID:29074581` so yeast `ATP4` carries the same mitochondrial-specific child term already curated on human `ATP5PB` and mouse `Atp5pb`.

@@ -22,10 +22,10 @@
   - `GO:0005739` (`mitochondrion`, `located_in`: `IEA`, `ISO UniProtKB:P24539`, `HDA PMID:14651853`, `HDA PMID:18614015`)
 - **`TOO_GENERAL`**:
   - `GO:0015986` (`proton motive force-driven ATP synthesis`, `involved_in`: `IBA`, `IEA`) — true compartment-neutral parent term subsumed by mitochondrial descendant `GO:0042776`.
-- **`KEEP_AS_NON_CORE` (Secondary holoenzyme / assembly interaction terms)**:
+- **`KEEP_AS_NON_CORE` (Secondary holoenzyme activity)**:
   - `GO:0016887` (`ATP hydrolysis activity`, `contributes_to`, `ISO RGD:620041`) — isolated or membrane-depolarized mammalian F1Fo holoenzymes catalyze oligomycin-sensitive reverse ATP hydrolysis requiring peripheral-stalk coupling (`contributes_to`), while forward ATP synthesis is the physiological core role.
-  - `GO:0044877` (`protein-containing complex binding`, `enables`, `ISO RGD:620041`) — reflects subunit `b` bridging the F1-OSCP catalytic subcomplex and Fo membrane subcomplex, peripheral to its core structural stator activity.
 - **`MARK_AS_OVER_ANNOTATED`**:
+  - `GO:0044877` (`protein-containing complex binding`, `enables`, `ISO RGD:620041`) — subunit `b` is an integral constitutive Complex V subunit (`part_of GO:0045259`) rather than an external complex-binding adapter.
   - `GO:0015078` (`proton transmembrane transporter activity`, `enables`, `IEA`) and `GO:1902600` (`proton transmembrane transport`, `involved_in`, `IEA`) — non-channel peripheral-stalk stator subunit.
 - **`REMOVE`**:
   - `GO:0043209` (`myelin sheath`, `located_in`, `HDA PMID:17634366`) — mitochondrial contamination in isolated CNS myelin membranes.
