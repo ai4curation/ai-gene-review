@@ -40,7 +40,12 @@ while CHIB, WIN8 and WIN6.2B do. The GOA files and the tree agree.
 - `GO:0098542` → MODIFY to `GO:0050832`. UniProt curates the function as defence against
   chitin-containing fungal pathogens, and GO does not place `GO:0050832` under
   `GO:0098542`, so this is a lateral correction to the fitting term rather than a
-  refinement.
+  refinement. Checked four ways with positive controls after a reviewer challenged it
+  (the local GO snapshot used by this repo's validators, its parent and child lists,
+  EBI OLS4, and QuickGO from both directions): `GO:0050832`'s only parents are
+  `GO:0006952` and `GO:0009620`, and `GO:0098542`'s only children are `GO:0002242`,
+  `GO:0042832` and `GO:0140546`. `GO:0042742` defense response to bacterium is likewise
+  not under `GO:0098542`, so the pattern is general and not a quirk of the fungal term.
 - `GO:0016787` and `GO:0016798` → TOO_GENERAL (were KEEP_AS_NON_CORE). Both are ancestors
   of the accepted `GO:0008843`.
 - `GO:0000272` stays KEEP_AS_NON_CORE rather than TOO_GENERAL: GO does not place chitin

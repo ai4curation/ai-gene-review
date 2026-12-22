@@ -40,6 +40,25 @@ def identity(a: str, b: str) -> str:
     return f"{same}/{len(m)} aligned residues identical ({len(a)} and {len(b)} aa)"
 
 
+def aligned_counts(a: str, b: str) -> str:
+    """Identity over aligned pairs only, with no length suffix."""
+    m = mapping(a, b)
+    same = sum(a[i - 1] == b[j - 1] for i, j in m.items())
+    return f"{same}/{len(m)} identical"
+
+
+def prefix_identity(frag: str, full: str) -> str:
+    """How well frag matches the first len(frag) residues of full, position for position.
+
+    Reported beside the aligned identity because the two answer different questions: an
+    exact prefix means the fragment could be the 5' part of that model, while the aligned
+    identity says how similar the proteins are once indels are allowed.
+    """
+    same = sum(x == y for x, y in zip(frag, full))
+    return (f"{same}/{len(frag)} identical position for position over the first {len(frag)} residues "
+            f"of a {len(full)} aa protein")
+
+
 # ChitA residues named in PMID:24616181 use the numbering of the truncated construct;
 # UniProt places its Glu62 at Glu144 of P29022, an offset of 82.
 ANCHOR = SEQS["P29022"]
@@ -90,7 +109,8 @@ for acc, label in {"B9HQY4": "POPTR_009G141800 model v4", "B9HQZ1": "POPTR_009G1
                    "P16579": "WIN6", MODEL: "re-spliced WIN6.2B"}.items():
     s = SEQS[acc]
     frag = SEQS["P29032"]
-    print(f"P29032 residues 1-121 versus {label} ({acc}, {len(s)} aa): {identity(frag, s[:130])}; "
+    print(f"P29032 residues 1-121 versus {label} ({acc}): {prefix_identity(frag, s)}; "
+          f"aligned over the same region, {aligned_counts(frag, s[:len(frag) + 20])}; "
           f"exact prefix: {'yes' if s.startswith(frag) else 'no'}.")
 
 # --- Catalytic residues ---------------------------------------------------

@@ -55,8 +55,11 @@ Every position below is in each protein's own numbering, read from its own seque
 
 Readings:
 
-- **CHIB, WIN6, WIN8 and the full-length poplar locus models retain all six positions.**
-  Nothing in this set looks like a pseudoenzyme.
+- **CHIB, WIN6 and the full-length poplar locus models carry a residue of the anchor's own
+  type at all six positions; WIN8 does at five of the six.** "Retained" here means the
+  anchor's residue is present at the aligned position, not that the proteins are identical
+  across the site: WIN8 has Arg at the position of ChitA's substrate-binding Ser103 (next
+  bullet). Nothing in this set looks like a pseudoenzyme.
 - **WIN8 carries Arg where ChitA has Ser103**, one of the two substrate-binding (not
   catalytic) residues; its catalytic positions are intact. Barley's 26 kDa endochitinase,
   an active enzyme, likewise differs here, so this is a divergence worth noting rather
@@ -143,10 +146,10 @@ residue-level claim in any review is read off P29031's sequence.
 
 ## WIN6.2C fragment
 
-P29032 residues 1-121 versus POPTR_009G141800 model v4 (B9HQY4, 333 aa): 121/121 aligned residues identical (121 and 130 aa); exact prefix: yes.
-P29032 residues 1-121 versus POPTR_009G141800 model (B9HQZ1, 334 aa): 121/121 aligned residues identical (121 and 130 aa); exact prefix: yes.
-P29032 residues 1-121 versus WIN6 (P16579, 340 aa): 111/121 aligned residues identical (121 and 130 aa); exact prefix: no.
-P29032 residues 1-121 versus re-spliced WIN6.2B (WIN6.2B re-spliced, 336 aa): 104/120 aligned residues identical (121 and 130 aa); exact prefix: no.
+P29032 residues 1-121 versus POPTR_009G141800 model v4 (B9HQY4): 121/121 identical position for position over the first 121 residues of a 333 aa protein; aligned over the same region, 121/121 identical; exact prefix: yes.
+P29032 residues 1-121 versus POPTR_009G141800 model (B9HQZ1): 121/121 identical position for position over the first 121 residues of a 334 aa protein; aligned over the same region, 121/121 identical; exact prefix: yes.
+P29032 residues 1-121 versus WIN6 (P16579): 72/121 identical position for position over the first 121 residues of a 340 aa protein; aligned over the same region, 111/121 identical; exact prefix: no.
+P29032 residues 1-121 versus re-spliced WIN6.2B (WIN6.2B re-spliced): 23/121 identical position for position over the first 121 residues of a 336 aa protein; aligned over the same region, 104/120 identical; exact prefix: no.
 
 Reading: P29032 is an exact 121-residue prefix of the full-length model at
 POPTR_009G141800, which is consistent with its being the 5' part of that locus — the
