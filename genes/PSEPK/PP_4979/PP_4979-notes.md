@@ -1,0 +1,5 @@
+# PP_4979
+
+PP_4979 has the architecture of a soluble periplasmic binding protein. Its closest functional assignment here is the predicted polar amino acid receptor class. PP_4979 and its subfamily relative PP_4955 occur at distinct loci. The family, neighboring genes and growth data leave the physiological ligand and cognate transport partner unresolved. [Sequence](https://www.uniprot.org/uniprotkb/Q88D49/entry) · [Comparison with PP_4955 and native fitness data](../PP_4955/PP_4955-bioinformatics/RESULTS.md)
+
+A Europe PMC search for PP_4979, Q88D49, WP_010955549.1 or AAN70545.1 retrieved a KT2440 paper that lists the locus in a variant table. The table identifies the gene product as hypothetical. It supplies no binding or uptake measurement for PP_4979. The separately published fitness compendium contains a PP_4979 row. Neither study identifies the ligand. [Primary variant table](https://pmc.ncbi.nlm.nih.gov/articles/PMC7324555/) · [Primary fitness study](https://pubmed.ncbi.nlm.nih.gov/38323821/)

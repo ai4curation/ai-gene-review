@@ -1,0 +1,9 @@
+# KgtP (PP_1400)
+
+Thompson et al. report PP_1400 fitness defects during growth on alpha-ketoglutarate and 1,5-pentanediol. The released matrix gives −2.834 for the single alpha-ketoglutarate condition. The diol phenotype fits uptake of an oxidized intermediate, but growth cannot distinguish that intermediate. [Primary study](https://doi.org/10.1128/AEM.01665-20), [scores and reproducible comparison](kgtP-bioinformatics/RESULTS.md)
+
+Lundgren et al. measured extracellular alpha-ketoglutarate uptake for the closest characterized carrier, P. aeruginosa PA5530. Seol and Shatkin demonstrated proton coupling for the E. coli K-12 homolog, using uptake and pH measurements. These observations support a proton-coupled alpha-ketoglutarate carrier in KT2440. The native coupling ion and stoichiometry have not been measured in the sources examined. [PA5530 uptake](https://pubmed.ncbi.nlm.nih.gov/24794562/), [KgtP vesicle study](https://pubmed.ncbi.nlm.nih.gov/1556144/)
+
+Zhan et al. compared the KT2440 proteins PP_1400 and PcaT (PP_1378) in a common C. glutamicum background. In Fig. 5c, PP_1400 (CB42) supported growth on glutarate, while the parent CB40 and the PcaT comparator CB42-2 stayed near baseline. This is a functional test of the KT2440 protein in a heterologous host. It measures growth, not transport kinetics. Fig. 5e follows a different strain and cannot establish flux through PP_1400. The downstream [glutarate catabolism module](../../../modules/bacterial_glutarate_catabolism.yaml) explicitly places uptake outside its boundary. [Zhan et al., Fig. 5c](https://doi.org/10.1016/j.ymben.2025.03.007)
+
+Searches used PP_1400, KT2440 kgtP, PA5530 and E. coli KgtP with glutarate, alpha-ketoglutarate, transport and proton coupling. The automated research providers and live FEBA lookup were unavailable. The primary papers, released fitness matrix and deposited sequences supply the evidence above.

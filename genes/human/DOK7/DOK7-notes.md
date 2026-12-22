@@ -26,3 +26,7 @@ Falcon research was attempted using the configured fallback. Falcon authenticati
 ## Review follow-up: 2026-10-18
 
 The kinase-activator core is now accompanied by an explicit proposed GO:0030296 annotation. PMID:20603078 separates mouse PH-PTB direct activation from human PH-PTB binding/oligomerization with rat MUSK; the human proposal therefore uses ISS with mouse Q18PE0 rather than human IDA. MUSK catalyses phosphotransfer, while DOK7 organizes activation. No new quotation is reproduced. The synapse refinement now includes both postsynaptic membrane and neuromuscular junction. The lipid-binding explanation records the official ranked phosphoinositide preference without claiming one exclusive species. A separate phosphotyrosine-binding proposal remains a focused question because the direct peptide structural evidence is murine. DRAFT follows the repository-computed status with contextual validation warnings; project completion is counted only after a verified merge.
+
+## 2026-12-06: small-GTPase BP branch rework
+
+The inherited `GO:0035022 positive regulation of Rac protein signal transduction` row is now `UNDECIDED` under cmungall's option-C policy for go-ontology#20864. The available DOK7 evidence supports neuromuscular junction formation and MUSK/CRK/CRKL adaptor signaling, while the accessible 2010 paper only proposes a Rac/Rho exchange-factor link in Discussion and the 2006 full text behind the exact mouse donor was not recovered. No concrete Rac-controlled process can be chosen from the accessible sources.

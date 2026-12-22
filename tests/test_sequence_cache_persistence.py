@@ -156,10 +156,10 @@ def test_cli_does_not_write_save_outputs_on_invalid_data(tmp_path):
 
 def test_workflow_retains_failure_and_isolates_cache_saving_from_tests():
     workflow = yaml.safe_load((ROOT / ".github/workflows/main.yaml").read_text())
-    steps = workflow["jobs"]["validation"]["steps"]
+    steps = workflow["jobs"]["test"]["steps"]
     by_name = {step["name"]: step for step in steps}
     family = by_name["Validate family reviews (scoped)"]
-    assert family["run"] == "just validate-families"
+    assert "just validate-families" in family["run"]
     assert "continue-on-error" not in family
     after = by_name["Inspect downloaded UniProt sequences"]
     save = by_name["Save downloaded UniProt sequences"]
@@ -169,13 +169,10 @@ def test_workflow_retains_failure_and_isolates_cache_saving_from_tests():
     assert save["uses"] == "actions/cache/save@v6"
     assert "outputs.digest" in save["with"]["key"]
     assert steps.index(family) < steps.index(after) < steps.index(save)
-    suite_steps = workflow["jobs"]["suite"]["steps"]
-    assert not any(step.get("run") == "just test" for step in steps)
-    assert any(step.get("run") == "just test" for step in suite_steps)
-    # Test fixtures may mutate restored data; only the validation runner saves it.
-    for step in suite_steps:
-        if step.get("uses", "").startswith("actions/cache"):
-            assert step["uses"] == "actions/cache/restore@v6"
+    # Test fixtures may mutate restored data, so every cache step precedes the suite.
+    tests = next(step for step in steps if step.get("run") == "just test")
+    for step in steps[steps.index(tests):]:
+        assert not step.get("uses", "").startswith("actions/cache")
     restore = by_name["Restore UniProt sequences"]
     assert restore["uses"] == "actions/cache/restore@v6"
     assert restore["if"] == "github.event_name != 'schedule' && github.event_name != 'workflow_dispatch'"
