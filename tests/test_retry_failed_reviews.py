@@ -254,9 +254,11 @@ def test_read_failure_does_not_retry(monkeypatch):
 
     monkeypatch.setattr(retry, "api", fail)
     rows, errors = retry.sweep("owner/repo", NOW, dry_run=False)
-    # The only candidate failed, so the failure is not isolated: fail the job.
-    assert not writes and errors == 1
+    # One transient failure in a one-PR sweep is not an outage.
+    assert not writes and errors == 0
     assert "warning; lookup failed (CalledProcessError)" in rows[0]
+    rows, errors = retry.sweep("owner/repo", NOW, dry_run=False, specific_pr=7)
+    assert not writes and errors == 1
     assert rows[-1].startswith("PR lookups failed for 1 of 1 candidate PRs")
 
 
@@ -282,8 +284,9 @@ def test_null_pr_metadata_does_not_abort_other_prs(monkeypatch, field, error, re
 
     monkeypatch.setattr(retry, "api", read)
     rows, errors = retry.sweep("owner/repo", NOW, limit=1, dry_run=False)
-    assert errors == 0
-    assert f"PR #8, run 10: warning; lookup failed ({error}); skipped this sweep." in rows
+    # A malformed payload is a bug, not a transient read failure.
+    assert errors == 1
+    assert f"PR #8, run 10: error ({error}); no further action on this PR." in rows
     assert len(writes) == 1 and writes[0][0][2] == "20"
     assert any("PR #7, run 20: retried failed jobs" in row for row in rows)
 
@@ -309,8 +312,8 @@ def test_malformed_branch_run_payload_does_not_abort_other_prs(monkeypatch, payl
 
     monkeypatch.setattr(retry, "api", read)
     rows, errors = retry.sweep("owner/repo", NOW, limit=1, dry_run=False)
-    assert errors == 0
-    assert "PR #8, run 10: warning; lookup failed (TypeError); skipped this sweep." in rows
+    assert errors == 1
+    assert "PR #8, run 10: error (TypeError); no further action on this PR." in rows
     assert len(writes) == 1 and writes[0][0][2] == "20"
 
 
@@ -858,7 +861,7 @@ def test_closed_prs_are_dropped_without_per_pr_reads(monkeypatch):
     assert errors == 0
     assert [w[0][2] for w in writes] == ["103"]
     assert not any(p.endswith(("/pulls/1", "/pulls/2", "/runs/101", "/runs/102")) for p in reads)
-    assert "2 failed review runs belong to PRs that are no longer open; not retried." in rows
+    assert "Failed review runs of PRs that are no longer open, not retried: 2." in rows
 
 
 def test_comment_run_with_run_name_resolves_without_jobs_or_logs(monkeypatch):
@@ -944,5 +947,5 @@ def test_finished_pr_runs_on_closed_branches_are_not_resolved(monkeypatch):
     rows, errors = retry.sweep("owner/repo", NOW, dry_run=False)
     # The finished run is dropped unread; an active one is still checked.
     assert sorted(resolved) == [20, 41]
-    assert "1 finished review runs are on branches with no open PR; not resolved." in rows
+    assert "Finished review runs on branches with no open PR, not resolved: 1." in rows
     assert errors == 0 and len(writes) == 1

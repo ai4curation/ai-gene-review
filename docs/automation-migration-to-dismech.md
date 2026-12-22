@@ -606,9 +606,12 @@ A failed read for one PR is a warning, not a job failure (#9340, porting
 DisMech's fix for the same fault). The PR is skipped this sweep and reconsidered
 on the next; the warning carries `gh`'s stderr and is also emitted as a run
 annotation. The job turns red only when at least three candidate PRs, and more
-than half of those inspected, cannot be read (with `--specific-pr`, its one
-failed read), which points to an outage or rate limit. A failed rerun request,
-or a failed discovery, still fails the job. Red does not mean that earlier
+than half of those inspected, cannot be read, which points to an outage or rate
+limit; a sweep of one or two candidates therefore never turns red on read
+failures alone. With `--specific-pr`, its one failed read fails the job, since
+the operator asked about that PR. A malformed API payload for a PR, a failed
+rerun request, or a failed discovery (including the open-PR listing) still fails
+the job. Red does not mean that earlier
 retry requests were rolled back; the summary identifies the accepted requests
 and failures separately.
 

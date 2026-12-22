@@ -24,8 +24,9 @@ STALE_JOBLESS_QUEUE_HOURS = 24
 # commit reached main (c7551cb3dbd). Comment runs use the default branch's
 # workflow, so after this their display title is our run-name, not PR text.
 RUN_NAME_SINCE = datetime(2026, 9, 28, tzinfo=UTC)
-# One PR whose lookups fail is a warning; this many failures, and more than
-# half of the PRs inspected, look like an outage and fail the job (#9340).
+# A PR whose gh reads fail is skipped with a warning. At least this many such
+# failures, and more than half of the PRs inspected, look like an outage and
+# fail the job; so does the one PR of a --specific-pr sweep (#9340).
 OUTAGE_MIN_ERRORS = 3
 STDERR_LIMIT = 200
 LOOKUP_ERRORS = (
@@ -77,12 +78,15 @@ def describe(exc):
 def lookup_outage(failed, inspected):
     """Enough PR lookups failed that the sweep itself cannot be trusted.
 
-    >>> lookup_outage(1, 500), lookup_outage(1, 1), lookup_outage(2, 3)
-    (False, True, False)
-    >>> lookup_outage(300, 500)
-    True
+    A small sweep is not an outage on its own: one transient failure among
+    one or two candidates stays a warning.
+
+    >>> lookup_outage(1, 500), lookup_outage(1, 1), lookup_outage(2, 2)
+    (False, False, False)
+    >>> lookup_outage(3, 4), lookup_outage(300, 500), lookup_outage(3, 6)
+    (True, True, False)
     """
-    return failed >= min(OUTAGE_MIN_ERRORS, inspected) and 2 * failed > inspected
+    return failed >= OUTAGE_MIN_ERRORS and 2 * failed > inspected
 
 
 def gh(*args, write=False):
@@ -342,7 +346,7 @@ def sweep(
         # per-run lookups below (#9340): a finished pull_request run whose
         # branch no open PR uses belongs to a merged or closed PR, and
         # resolving it would cost a commit lookup for nothing.
-        listing = object_rows(pages(f"repos/{repo}/pulls?state=open"))
+        listing = pages(f"repos/{repo}/pulls?state=open")
         open_prs = {p["number"] for p in listing}
         open_refs = {p["head"]["ref"] for p in listing}
         kept = [
@@ -355,8 +359,8 @@ def sweep(
         ]
         if len(kept) < len(runs):
             rows.append(
-                f"{len(runs) - len(kept)} finished review runs are on branches with no "
-                "open PR; not resolved."
+                "Finished review runs on branches with no open PR, not resolved: "
+                f"{len(runs) - len(kept)}."
             )
         runs = kept
     # Historic manual runs require separate jobs/log requests. Bound lookup
@@ -398,8 +402,7 @@ def sweep(
         candidates = [pair for pair in candidates if pair[1] in open_prs]
         if closed:
             rows.append(
-                f"{closed} failed review runs belong to PRs that are no longer open; "
-                "not retried."
+                f"Failed review runs of PRs that are no longer open, not retried: {closed}."
             )
     retried, failed_lookups = set(), 0
     for run, number in candidates:
@@ -482,7 +485,9 @@ def sweep(
                 f"(attempt {current.get('run_attempt', 1) + 1})."
             )
         except LOOKUP_ERRORS as exc:
-            if writing:
+            # A malformed payload recurs on every sweep, so it stays an error;
+            # a failed gh read (5xx, rate limit) is retried next sweep.
+            if writing or not isinstance(exc, subprocess.SubprocessError):
                 errors += 1
                 rows.append(
                     f"{prefix}: error ({describe(exc)}); no further action on this PR."
@@ -495,7 +500,9 @@ def sweep(
                     f"{prefix}: warning; lookup failed ({describe(exc)}); "
                     "skipped this sweep."
                 )
-    if lookup_outage(failed_lookups, len(candidates)):
+    if lookup_outage(failed_lookups, len(candidates)) or (
+        specific_pr is not None and failed_lookups
+    ):
         errors += 1
         rows.append(
             f"PR lookups failed for {failed_lookups} of {len(candidates)} "
