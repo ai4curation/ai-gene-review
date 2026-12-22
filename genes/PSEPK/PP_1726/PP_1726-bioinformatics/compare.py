@@ -1,3 +1,7 @@
+# /// script
+# requires-python = ">=3.10"
+# dependencies = ["biopython==1.85"]
+# ///
 """Compare KT2440 ABC components to the two BIRD-1 receptors and their neighbors."""
 from pathlib import Path
 import argparse
