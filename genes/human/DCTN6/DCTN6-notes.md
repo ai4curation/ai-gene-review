@@ -15,3 +15,9 @@ The centrosome study’s spreadsheet identifies the human DCTN6 peptide MGDNNVIE
 ## Family comparison
 
 All 48 release-19 leaves fall in SF0. The three complex-membership seeds meet in Bilateria. Independent fungal experiments also identify p27 in dynactin, although its requirement for endosome transport differs from the mammalian result. The mouse seeds of the other two gains warrant separate biological assessments. Neither dynein binding by the assembly nor a chromosome-alignment phenotype establishes the asserted activity or process for each p27 ortholog. [Qiu et al., PMID:30143531](https://pubmed.ncbi.nlm.nih.gov/30143531/)
+
+## Kinetochore recruitment and endosome movement
+
+Figure 2 measures p27 at COS7 prometaphase kinetochores. Figure 6 links loss of the p27/p25 pair to reduced kinetochore PLK1, and the human p27 pulldown in Figure 3F identifies the docking site. Together these observations support kinetochore localization and a role in localizing PLK1 for human DCTN6. The cellular measurements used monkey cells and the rescue used mouse p27. [Yeh et al., PMID:23455152](https://pmc.ncbi.nlm.nih.gov/articles/PMC3616283/)
+
+The endosome study measures two distinct outcomes. Restoring p27 recovered transferrin-particle motility (Fig. 5F), and flotation showed less membrane-associated dynactin after p27/p25 depletion (Fig. 4D). These observations support GO:0047496 for the cargo-associated subunit. The transferrin uptake and recycling time course was unchanged (Fig. 5D), so this experiment does not establish GO:0032456 endocytic recycling. The joint loss and restoration of p25 and p27 leave the membrane-contacting surface unresolved. [Yeh et al., PMID:22918948](https://pubmed.ncbi.nlm.nih.gov/22918948/)
