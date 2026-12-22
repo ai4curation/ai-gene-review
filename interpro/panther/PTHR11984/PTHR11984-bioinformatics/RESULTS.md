@@ -94,7 +94,7 @@ human `A6NN92`, mouse `Q9CX92`, rat `G3V7K4`, dog `A0A8I3NT53`, cattle
 have three within 12. The TSV records the cysteine count rather than the
 positions; these are read off the PANTHER 19.0 sequence for `A6NN92` (205 aa),
 the same sequence the script scores. The consistent length and the consistent
-extracellular-loop cysteine complement across 19 species make this an ancestral
+absence of an E1 cysteine triplet across 19 species make this an ancestral
 feature of the subfamily rather than a set of truncated models; total cysteine
 counts in `SF1` vary from 6 to 9.
 
