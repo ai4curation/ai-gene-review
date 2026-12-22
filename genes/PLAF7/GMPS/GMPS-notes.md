@@ -6,19 +6,13 @@ PF3D7_1012600 (Q8IJR9, chromosome 10) is the GMP synthase in the guanylate branc
 
 GO:0003921 specifies free ammonium. GO:0003922 specifies glutamine and releases glutamate. The NMR study detected external ammonia in GMP, including when glutamine was present. This establishes a capacity of the purified enzyme. The experiment does not assign flux from external ammonia to GMP synthesis in parasite cells. UniProt records the ammonia reaction as an in vitro activity of uncertain physiological relevance. The glutamine-dependent reaction is the experimentally supported core. [NMR study, PMID:21413787](https://pubmed.ncbi.nlm.nih.gov/21413787/) · [Ammonium reaction](https://www.ebi.ac.uk/QuickGO/term/GO:0003921) · [Glutamine reaction](https://www.ebi.ac.uk/QuickGO/term/GO:0003922) · [UniProt entry](https://www.uniprot.org/uniprotkb/Q8IJR9/entry)
 
+The RHEA project interprets ammonia use by the synthetase domain as a component of the glutamine-dependent reaction. The rat, bacterial and human PAINT seeds and the human and yeast gene reviews are consistent with this chemistry. The distinction for the parasite is between the ammonia consumed at one active site and the nitrogen donor consumed by the whole enzyme. A channelled intermediate cancels out of the net glutamine reaction. The NMR study also shows access by external ammonia and incorporation into GMP, but the measurements do not establish cellular flux from that donor. This is why the separate free-ammonium activity remains over-annotated here. [RHEA follow-up](../../../projects/RHEA/completeness/GO-FOLLOWUPS.md) · [Isotope study](https://pubmed.ncbi.nlm.nih.gov/21413787/)
+
 ## Automated mapping
 
 ARBA00027112 outputs GMP metabolic process. The UniProt rule record (version 0, modified 2026-07-18) gives the following conditions and output. Condition set 1 (all positive InterPro IDs): IPR001674 + IPR004739 + IPR014729. Rule output: GO:0046037. The Q8IJR9 record lists all three signatures. The GMP synthase C-terminal and glutamine amidotransferase signatures in that set identify the biosynthetic enzyme. InterPro2GO maps IPR001674 to GMP biosynthesis. This supports refining the ARBA row for this particular protein, without changing the rule for its other condition sets. [ARBA rule](https://rest.uniprot.org/arba/ARBA00027112.json) · [InterPro2GO mappings](../../../rules/arba/_interpro2go.txt)
 
-UniProt rule excerpt, showing the first of 10 condition sets and the GO output.
-
-```json
-{"conditions":[{"conditionValues":[{"value":"IPR001674"}],"type":"InterPro id","isNegative":false},{"conditionValues":[{"value":"IPR004739"}],"type":"InterPro id","isNegative":false},{"conditionValues":[{"value":"IPR014729"}],"type":"InterPro id","isNegative":false}]}
-```
-
-```json
-{"database":"GO","id":"GO:0046037","properties":[{"key":"GoTerm","value":"-"},{"key":"GoEvidenceType","value":":-"}]}
-```
+[Verbatim rule conditions and GO output](GMPS-ARBA00027112.md)
 
 ## Phylogenetic and reference checks
 
