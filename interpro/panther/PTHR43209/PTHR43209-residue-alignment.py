@@ -14,7 +14,8 @@ ThiI PP-loop or rhodanese domain, so the alignment pairs unrelated sequence.
 Run: uv run interpro/panther/PTHR43209/PTHR43209-residue-alignment.py
 """
 from pathlib import Path
-import requests, yaml
+import requests
+import yaml
 from Bio import Align
 from Bio.Align import substitution_matrices
 
