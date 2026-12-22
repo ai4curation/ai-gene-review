@@ -160,8 +160,44 @@ tempting to treat the general one as subsumed. It is not: GO:0160049 negative
 regulation of cGAS/STING signaling pathway sits under GO:0039532 (negative
 regulation of cytoplasmic pattern recognition receptor signaling pathway) and
 GO:0045088, and GO:0045824 negative regulation of innate immune response is
-**not** among its ancestors (checked against QuickGO, 2026-11-03). The two rows
-are complementary and both are accepted.
+**not** among its ancestors. The two rows are complementary and both are
+accepted.
+
+Checked three times, by two routes, and recorded in full here so it is auditable
+without network access: QuickGO term + species view (2026-11-03), the entailed-edge
+closure of the GO sqlite snapshot (2026-12-17, 67 ancestors), and the QuickGO
+ancestors endpoint for GO:0160049 over `is_a,part_of,regulates,occurs_in`
+(2026-12-22), which returns 64 ids including the term itself:
+
+```
+GO:0002218 GO:0002221 GO:0002253 GO:0002376 GO:0002682 GO:0002683 GO:0002684
+GO:0002753 GO:0002757 GO:0002758 GO:0002764 GO:0002831 GO:0002833 GO:0006950
+GO:0006952 GO:0006955 GO:0007154 GO:0007165 GO:0008150 GO:0009605 GO:0009607
+GO:0009966 GO:0009968 GO:0009987 GO:0010646 GO:0010648 GO:0023051 GO:0023052
+GO:0023057 GO:0030522 GO:0031347 GO:0031349 GO:0032101 GO:0032103 GO:0035556
+GO:0039531 GO:0039532 GO:0043207 GO:0044419 GO:0045087 GO:0045088 GO:0045089
+GO:0048518 GO:0048519 GO:0048523 GO:0048583 GO:0048584 GO:0048585 GO:0050776
+GO:0050778 GO:0050789 GO:0050794 GO:0050896 GO:0051707 GO:0051716 GO:0062207
+GO:0065007 GO:0080134 GO:0098542 GO:0140546 GO:0140896 GO:0160049 GO:1902531
+GO:1902532
+```
+
+The three counts differ because the two services close over different relation
+sets, but they agree on the question that matters: GO:0039532 and GO:0045088 are
+present, GO:0045824 is absent. So the GO:0045824 row is not TOO_GENERAL and it
+stays in `core_functions[1].directly_involved_in`.
+
+**GO:0005737 cytoplasm rows (policy relabel, 2026-12-22).** Both rows — the IBA
+`is_active_in` from GO_REF:0000033 and the IEA `located_in` from GO_REF:0000107 —
+were MODIFY to GO:0005829 cytosol on the refinement rule. `projects/CYTOPLASM.md`
+overrides that for propagated evidence: such a row stops at cytoplasm by
+construction, so its own evidence never resolves the sub-compartment and MODIFY is
+never available. Both are now TOO_GENERAL, which the review already entails —
+`located_in` cytosol is ACCEPTed twice, and `core_functions[0].locations` names
+cytosol, which the policy counts as `is_active_in`. The claims themselves are
+unchanged and both rows are kept; only the label on the term changed. The cytosol
+call itself rests on the human HPA IDA and the ER-membrane topology, which is where
+it belonged all along.
 
 **UniProt topology discrepancy.** UniProt records the ER-membrane location as
 "Peripheral membrane protein" and carries no TRANSMEM feature, while the paper it
