@@ -5356,6 +5356,14 @@ def panther_iba_eval(
         Optional[Path],
         typer.Option("--output-dir", help="Repository root (default: cwd)."),
     ] = None,
+    ontology: Annotated[
+        bool,
+        typer.Option(
+            "--ontology/--no-ontology",
+            help="Consult the GO sqlite snapshot to tell obsolete terms from terms PAINT "
+            "dropped everywhere (--no-ontology: corpus GOA labels only).",
+        ),
+    ] = True,
 ):
     """Score reviewed IBA rows against what PAINT did to them between two snapshots.
 
@@ -5375,6 +5383,7 @@ def panther_iba_eval(
         LEAF_GAF,
         Snapshot,
         evaluate,
+        go_obsolete_check,
         load_feedback,
         load_leaf_state,
         load_reviewed_rows,
@@ -5385,6 +5394,8 @@ def panther_iba_eval(
 
     repo_root = output_dir or Path.cwd()
     snapshots = [Snapshot.parse(old), Snapshot.parse(new)]
+    if snapshots[0].date >= snapshots[1].date:
+        raise typer.BadParameter(f"OLD ({old}) must be an earlier snapshot than NEW ({new})")
     cache = repo_root / ".cache" / "panther"
     rows = load_reviewed_rows(repo_root)
     accessions = {row.accession for row in rows}
@@ -5400,6 +5411,7 @@ def panther_iba_eval(
         load_feedback(repo_root),
         review_first_dates(repo_root),
         snapshots[1].date,
+        go_obsolete_check(repo_root, use_ontology=ontology),
     )
     report = {"old": old, "new": new, **report}
     stem = f"panther-iba-eval-{snapshots[0].label}-to-{snapshots[1].label}"

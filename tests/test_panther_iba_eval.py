@@ -55,7 +55,10 @@ ROWS = [
     ("GO:0000004", "MARK_AS_OVER_ANNOTATED", "PTN000000003", "negated"),
     ("GO:0000005", "REMOVE", "PTN000000004", "retired"),
     ("GO:0000006", "REMOVE", "PTN000000005", "removed"),
+    ("GO:0000007", "REMOVE", "PTN000000006", "gone from PAINT, term live"),
 ]
+# What GO says about the terms absent from the whole new GAF.
+OBSOLETE = {"GO:0000005": True, "GO:0000007": False}.get
 
 
 @pytest.fixture
@@ -78,6 +81,12 @@ def repo(tmp_path: Path) -> Path:
     )
     (gene / "GENE1-ai-review.yaml").write_text(
         yaml.safe_dump({"id": "Q00001", "existing_annotations": anns})
+    )
+    # The corpus GOA labels are the offline obsoletion signal the CLI reads.
+    (gene / "GENE1-goa.tsv").write_text(
+        "GENE PRODUCT ID\tGO TERM\tGO NAME\n"
+        "Q00001\tGO:0000005\tobsolete old thing\n"
+        "Q00001\tGO:0000007\tlive thing\n"
     )
 
     fam = tmp_path / "interpro" / "panther" / "PTHR1"
@@ -160,7 +169,13 @@ def run_eval(repo: Path) -> dict:
         NEW.cache_dir(cache) / "gene_association.paint_uniprot.gaf.gz", accessions
     )
     report = evaluate(
-        rows, old, new, load_feedback(repo), review_first_dates(repo), NEW.date
+        rows,
+        old,
+        new,
+        load_feedback(repo),
+        review_first_dates(repo),
+        NEW.date,
+        OBSOLETE,
     )
     report["_rows"] = rows
     return report
@@ -169,14 +184,16 @@ def run_eval(repo: Path) -> dict:
 def test_outcomes_and_dependence(repo: Path) -> None:
     report = run_eval(repo)
     by_term = {r.term: r for r in report["_rows"]}
-    assert len(by_term) == 6  # the IDA row is not an IBA row
+    assert len(by_term) == 7  # the IDA row is not an IBA row
     assert {t: r.outcome for t, r in by_term.items()} == {
         "GO:0000001": "KEPT",
         "GO:0000002": "KEPT_MOVED",
         "GO:0000003": "REMOVED",
         "GO:0000004": "NEGATED",
-        "GO:0000005": "TERM_RETIRED",
+        "GO:0000005": "TERM_OBSOLETE",
         "GO:0000006": "REMOVED",
+        # Absent from the whole new GAF but live in GO: PAINT dropped it everywhere.
+        "GO:0000007": "REMOVED",
     }
     assert by_term["GO:0000003"].dependent_reasons == ["issue:6642"]
     assert by_term["GO:0000004"].dependent_reasons == ["paint_action"]
@@ -191,19 +208,23 @@ def test_strata(repo: Path) -> None:
     strata = run_eval(repo)["strata"]
     everything = strata["all"]["by_action"]
     assert everything["REMOVE"] == {
-        "scored": 2,
-        "dropped": 2,
+        "scored": 3,
+        "dropped": 3,
+        "drop_events": 3,
         "drop_rate": 1.0,
+        "excluded": {"TERM_OBSOLETE": 1},
+        "rate_difference_vs_accept": 1.0,
         "relative_risk_vs_accept": None,  # no ACCEPT row was dropped
     }
     assert everything["ACCEPT"]["scored"] == 2
-    assert strata["all"]["recall"]["flagged"] == 3
-    # Every flagged row was dependent, so the independent stratum holds only ACCEPT rows.
-    assert set(strata["independent"]["by_action"]) == {"ACCEPT"}
+    assert strata["all"]["recall"]["flagged"] == 4
+    # Of the flagged rows only GO:0000007 (no feedback named it) is independent.
+    assert strata["independent"]["by_action"]["REMOVE"]["scored"] == 1
+    assert "MARK_AS_OVER_ANNOTATED" not in strata["independent"]["by_action"]
     assert strata["reviewed_before_new"] == strata["all"]
 
 
-@pytest.mark.parametrize("new_date,expected", [("2026-08-28", 5), ("2026-01-02", 0)])
+@pytest.mark.parametrize("new_date,expected", [("2026-08-28", 6), ("2026-01-02", 0)])
 def test_timing_filter(repo: Path, new_date: str, expected: int) -> None:
     rows = load_reviewed_rows(repo)
     cache = repo / ".cache" / "panther"
@@ -215,7 +236,13 @@ def test_timing_filter(repo: Path, new_date: str, expected: int) -> None:
         NEW.cache_dir(cache) / "gene_association.paint_uniprot.gaf.gz", accessions
     )
     report = evaluate(
-        rows, old, new, load_feedback(repo), review_first_dates(repo), new_date
+        rows,
+        old,
+        new,
+        load_feedback(repo),
+        review_first_dates(repo),
+        new_date,
+        OBSOLETE,
     )
     assert report["strata"]["reviewed_before_new"]["scored_rows"] == expected
 
@@ -229,25 +256,46 @@ def test_cli_writes_reports(repo: Path) -> None:
             "19.0/2026-08-28",
             "--output-dir",
             str(repo),
+            "--no-ontology",
         ],
     )
     assert result.exit_code == 0, result.output
     stem = repo / "reports" / "panther-iba-eval-19.0-2025-10-01-to-19.0-2026-08-28"
     report = yaml.safe_load(Path(f"{stem}.yaml").read_text())
     assert report["old"] == "19.0/2025-10-01"
+    # Without the GO snapshot, GO:0000005 is obsolete by its GOA label, and GO:0000007
+    # cannot be resolved, so it is excluded rather than scored as REMOVED.
+    assert report["strata"]["all"]["by_action"]["REMOVE"]["excluded"] == {
+        "TERM_OBSOLETE": 1,
+        "TERM_GONE_UNRESOLVED": 1,
+    }
     assert len(report["flagged_rows_dropped_by_paint"]) == 3
+    assert report["notes"]
     assert "| REMOVE |" in Path(f"{stem}.md").read_text()
 
 
-def test_cli_rejects_bad_snapshot(repo: Path) -> None:
+@pytest.mark.parametrize(
+    "old,new",
+    [
+        ("2025-10-01", "19.0/2026-08-28"),  # not RELEASE/DATE
+        ("19.0/2026-08-28", "19.0/2025-10-01"),  # reversed
+    ],
+)
+def test_cli_rejects_bad_snapshots(repo: Path, old: str, new: str) -> None:
     result = CliRunner().invoke(
-        app,
-        [
-            "panther-iba-eval",
-            "2025-10-01",
-            "19.0/2026-08-28",
-            "--output-dir",
-            str(repo),
-        ],
+        app, ["panther-iba-eval", old, new, "--output-dir", str(repo), "--no-ontology"]
     )
     assert result.exit_code != 0
+    assert not (repo / "reports").exists()
+
+
+def test_shallow_clone_refused(
+    repo: Path, tmp_path_factory: pytest.TempPathFactory
+) -> None:
+    """A shallow clone would give every review the graft-boundary date."""
+    clone = tmp_path_factory.mktemp("shallow") / "repo"
+    subprocess.run(
+        ["git", "clone", "-q", "--depth", "1", f"file://{repo}", str(clone)], check=True
+    )
+    with pytest.raises(RuntimeError, match="shallow clone"):
+        review_first_dates(clone)

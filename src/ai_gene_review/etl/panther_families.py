@@ -1493,6 +1493,23 @@ def snapshot_present(listing_html: str, pinned: str) -> bool:
     return pinned in _SNAPSHOT_HREF.findall(listing_html)
 
 
+_IBD_HREF = re.compile(r'href="(IBD\.gaf(?:\.gz)?)"')
+
+
+def ibd_file(listing_html: str) -> Optional[str]:
+    """The PAINT node-annotation file (``IBD.gaf``, possibly gzipped) in a snapshot listing.
+
+    A snapshot without one is an interim TreeGrafter-only release.
+
+    >>> ibd_file('<a href="IBD.gaf">'), ibd_file('<a href="IBD.gaf.gz">')
+    ('IBD.gaf', 'IBD.gaf.gz')
+    >>> ibd_file('<a href="PAINT_TreeGrafter_Annotations_TOTAL.txt.gz"><a href="README">') is None
+    True
+    """
+    match = _IBD_HREF.search(listing_html)
+    return match.group(1) if match else None
+
+
 def panther_release_drift(timeout: int = 60) -> Tuple[List[str], List[str]]:
     """Compare the pinned release and PAINT snapshot with what PANTHER serves now.
 
@@ -1525,10 +1542,13 @@ def panther_release_drift(timeout: int = 60) -> Tuple[List[str], List[str]]:
         dated = sorted(set(_SNAPSHOT_HREF.findall(get(f"{PAINT_ROOT}/{release}/").text)))
         if not dated:
             state = "no dated snapshot yet"
-        elif 'href="IBD.gaf"' in get(f"{PAINT_ROOT}/{release}/{dated[-1]}/").text:
-            state = f"snapshot {dated[-1]} has IBD.gaf"
         else:
-            state = f"snapshot {dated[-1]} has no IBD.gaf, so it is interim"
+            ibd = ibd_file(get(f"{PAINT_ROOT}/{release}/{dated[-1]}/").text)
+            state = (
+                f"snapshot {dated[-1]} has {ibd}"
+                if ibd
+                else f"snapshot {dated[-1]} has no IBD.gaf, so it is interim"
+            )
         stale.append(
             f"PAINT has a {release} folder, newer than the pinned {PANTHER_RELEASE} ({state})"
         )

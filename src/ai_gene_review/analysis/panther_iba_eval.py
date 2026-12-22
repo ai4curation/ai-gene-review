@@ -13,12 +13,16 @@ depend on when GOA ingests a PAINT release:
 
 - ``NOT_IN_OLD``: the old snapshot does not give the gene this IBA (our ``GENE-goa.tsv``
   is older or newer than the snapshot); not scored.
-- ``KEPT``: the new snapshot still gives the gene the term, from the same nodes.
-- ``KEPT_MOVED``: still given, but from different PTN nodes.
+- ``KEPT``: the new snapshot still gives the gene the term, from at least one of the
+  same PTN nodes.
+- ``KEPT_MOVED``: still given, but only from other PTN nodes.
 - ``NEGATED``: the new snapshot has a ``NOT`` IBA for the term (a PAINT loss).
-- ``REMOVED``: the term no longer reaches the gene.
-- ``TERM_RETIRED``: the term is absent from the whole new leaf GAF, usually an
-  obsoletion or merge; not scored.
+- ``REMOVED``: the term no longer reaches the gene, and the term is live in GO.
+- ``TERM_OBSOLETE``: the term is absent from the whole new leaf GAF and GO marks it
+  obsolete (GO sqlite snapshot or corpus GOA labels); not scored.
+- ``TERM_GONE_UNRESOLVED``: absent from the whole new leaf GAF, and no offline source
+  could say whether it is obsolete; not scored, and counted per action so the size of
+  the exclusion is visible.
 
 ``NEGATED`` and ``REMOVED`` count as "PAINT dropped the row". Two filters separate
 evidence from echo:
@@ -28,7 +32,16 @@ evidence from echo:
   project (``issues/go-annotation``), its PTN is the node or target of a family-review
   ``paint_action``, or its review row records a PANTHER ``source_defects`` entry;
 - **timing**: a row is a *prediction* only if its gene review was first committed
-  before the new snapshot date.
+  before the new snapshot date (needs full git history; a shallow clone is refused).
+
+"Independent" means *not detectably* dependent: feedback can reach PAINT by other
+routes (meetings, PAINT curators reading our pages, issues not mirrored here).
+
+Rows are not independent trials. One PAINT node change drops the same term from every
+gene below the node, so the report gives, beside each drop count, the number of
+distinct ``(term, PTN nodes)`` drop events behind it, and the Katz intervals on the
+relative risks overstate precision. Read the ordering of the actions, not the
+intervals.
 
 Run with ``ai-gene-review panther-iba-eval OLD NEW`` (``just panther-iba-eval``).
 """
@@ -42,7 +55,18 @@ import subprocess
 from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
-from typing import Any, Dict, FrozenSet, Iterable, List, Mapping, Optional, Set, Tuple
+from typing import (
+    Any,
+    Callable,
+    Dict,
+    FrozenSet,
+    Iterable,
+    List,
+    Mapping,
+    Optional,
+    Set,
+    Tuple,
+)
 
 import yaml
 
@@ -65,6 +89,20 @@ ACTION_GROUPS: Dict[str, str] = {
 }
 DROPPED = ("REMOVED", "NEGATED")
 SCORED = ("KEPT", "KEPT_MOVED", "REMOVED", "NEGATED")
+EXCLUDED = ("TERM_OBSOLETE", "TERM_GONE_UNRESOLVED")
+# term -> True (obsolete), False (live), None (no source could tell)
+ObsoleteCheck = Callable[[str], Optional[bool]]
+NOTES = [
+    "Rows cluster by PANTHER node: one node change drops a term from every gene below "
+    "it. drop_events counts distinct (term, PTN nodes) drops; the relative-risk "
+    "intervals treat rows as independent and overstate precision.",
+    "independent means not detectably dependent: only mirrored go-annotation PAINT "
+    "issues citing this project, family-review paint_action nodes and PANTHER "
+    "source_defects are checked.",
+    "reviewed_on is the date a review file was first committed; its actions may have "
+    "changed later.",
+    "A row PAINT kept after we flagged it is no evidence either way.",
+]
 BASELINE_GROUP = "ACCEPT"
 FLAG_GROUPS = ("REMOVE", "MARK_AS_OVER_ANNOTATED")
 KEEP_GROUPS = ("ACCEPT", "KEEP_AS_NON_CORE")
@@ -171,11 +209,15 @@ def load_reviewed_rows(repo_root: Path) -> List[ReviewedRow]:
 
 
 def reviewed_rows_from_doc(doc: Mapping, review_path: str) -> List[ReviewedRow]:
-    """Positive IBA rows of one parsed gene review.
+    """Positive IBA rows of one parsed gene review, one per GO term.
+
+    A review can carry the same IBA term on several rows (different qualifier or
+    reference); the leaf GAF key ignores both, so only the first row is kept.
 
     >>> doc = {"id": "Q1", "existing_annotations": [
     ...   {"term": {"id": "GO:1"}, "evidence_type": "IBA", "review": {"action": "REMOVE",
     ...    "source_defects": [{"resource": "PANTHER"}]}},
+    ...   {"term": {"id": "GO:1"}, "evidence_type": "IBA", "review": {"action": "ACCEPT"}},
     ...   {"term": {"id": "GO:2"}, "evidence_type": "IBA", "negated": True, "review": {"action": "ACCEPT"}},
     ...   {"term": {"id": "GO:3"}, "evidence_type": "IDA", "review": {"action": "ACCEPT"}}]}
     >>> [(r.accession, r.term, r.action, r.has_panther_defect) for r in reviewed_rows_from_doc(doc, "x")]
@@ -183,13 +225,15 @@ def reviewed_rows_from_doc(doc: Mapping, review_path: str) -> List[ReviewedRow]:
     """
     accession = str(doc.get("id") or "").split(":")[-1]
     rows = []
+    seen: Set[str] = set()
     for ann in doc.get("existing_annotations") or []:
         if ann.get("evidence_type") != "IBA" or ann.get("negated"):
             continue
         term = (ann.get("term") or {}).get("id")
         review = ann.get("review") or {}
-        if not term:
+        if not term or term in seen:
             continue
+        seen.add(term)
         defects = review.get("source_defects") or []
         rows.append(
             ReviewedRow(
@@ -245,28 +289,66 @@ def load_leaf_state(path: Path, accessions: Set[str]) -> LeafState:
         return parse_leaf_gaf(handle, accessions)
 
 
-def classify(row: ReviewedRow, old: LeafState, new: LeafState) -> str:
+def classify(
+    row: ReviewedRow, old: LeafState, new: LeafState, is_obsolete: ObsoleteCheck
+) -> str:
     """The PAINT outcome of one reviewed row between two snapshots.
+
+    A term absent from the whole new GAF is either obsolete or dropped by PAINT
+    everywhere; ``is_obsolete`` tells them apart.
 
     >>> old = LeafState({("Q1", "GO:1"): frozenset({"PTN1"}), ("Q1", "GO:2"): frozenset({"PTN1"}),
     ...                  ("Q1", "GO:3"): frozenset({"PTN1"}), ("Q1", "GO:4"): frozenset({"PTN1"}),
-    ...                  ("Q1", "GO:5"): frozenset({"PTN1"})}, set(), set())
-    >>> new = LeafState({("Q1", "GO:1"): frozenset({"PTN1"}), ("Q1", "GO:2"): frozenset({"PTN2"})},
-    ...                 {("Q1", "GO:3")}, {"GO:1", "GO:2", "GO:3", "GO:4"})
-    >>> [classify(ReviewedRow("x", "Q1", t, "ACCEPT"), old, new) for t in
-    ...  ("GO:1", "GO:2", "GO:3", "GO:4", "GO:5", "GO:6")]
-    ['KEPT', 'KEPT_MOVED', 'NEGATED', 'REMOVED', 'TERM_RETIRED', 'NOT_IN_OLD']
+    ...                  ("Q1", "GO:5"): frozenset({"PTN1"}), ("Q1", "GO:7"): frozenset({"PTN1"}),
+    ...                  ("Q1", "GO:8"): frozenset({"PTN1"}), ("Q1", "GO:9"): frozenset({"PTN1", "PTN3"})},
+    ...                 set(), set())
+    >>> new = LeafState({("Q1", "GO:1"): frozenset({"PTN1"}), ("Q1", "GO:2"): frozenset({"PTN2"}),
+    ...                  ("Q1", "GO:9"): frozenset({"PTN1", "PTN4"})},
+    ...                 {("Q1", "GO:3")}, {"GO:1", "GO:2", "GO:3", "GO:4", "GO:9"})
+    >>> obsolete = {"GO:5": True, "GO:7": False}.get
+    >>> [classify(ReviewedRow("x", "Q1", t, "ACCEPT"), old, new, obsolete) for t in
+    ...  ("GO:1", "GO:2", "GO:3", "GO:4", "GO:5", "GO:6", "GO:7", "GO:8", "GO:9")]
+    ['KEPT', 'KEPT_MOVED', 'NEGATED', 'REMOVED', 'TERM_OBSOLETE', 'NOT_IN_OLD', 'REMOVED', 'TERM_GONE_UNRESOLVED', 'KEPT']
     """
     key = (row.accession, row.term)
     if key not in old.positive:
         return "NOT_IN_OLD"
     if key in new.positive:
-        return "KEPT" if new.positive[key] == old.positive[key] else "KEPT_MOVED"
+        return "KEPT" if new.positive[key] & old.positive[key] else "KEPT_MOVED"
     if key in new.negated:
         return "NEGATED"
     if row.term not in new.terms:
-        return "TERM_RETIRED"
+        obsolete = is_obsolete(row.term)
+        if obsolete is None:
+            return "TERM_GONE_UNRESOLVED"
+        if obsolete:
+            return "TERM_OBSOLETE"
     return "REMOVED"
+
+
+def go_obsolete_check(repo_root: Path, use_ontology: bool = True) -> ObsoleteCheck:
+    """Obsoletion from the offline signals ``obsolete_authored_terms`` uses.
+
+    True when the GO sqlite snapshot or any corpus ``GENE-goa.tsv`` labels the term
+    obsolete; False when the snapshot answers with a live label; None otherwise (the
+    snapshot cannot answer or is not consulted, and no GOA file marks it).
+    """
+    from ai_gene_review.validation.obsolete_authored_terms import (
+        build_label_lookup,
+        is_obsolete_label,
+    )
+
+    lookup = build_label_lookup(Path(repo_root), use_ontology=use_ontology)
+
+    def check(curie: str) -> Optional[bool]:
+        pairs = lookup(curie)
+        if any(is_obsolete_label(label) for _, label in pairs):
+            return True
+        if any(source == "the GO snapshot" for source, _ in pairs):
+            return False
+        return None
+
+    return check
 
 
 @dataclass
@@ -368,7 +450,23 @@ def dependence(row: ReviewedRow, fb: Feedback) -> List[str]:
 
 
 def review_first_dates(repo_root: Path) -> Dict[str, str]:
-    """First-commit date (YYYY-MM-DD) of every gene review file, from one ``git log``."""
+    """First-commit date (YYYY-MM-DD) of every gene review file, from one ``git log``.
+
+    Raises on a shallow clone, where every file would look added at the graft
+    boundary and the timing strata would silently share one date.
+    """
+    shallow = subprocess.run(
+        ["git", "rev-parse", "--is-shallow-repository"],
+        cwd=repo_root,
+        check=True,
+        capture_output=True,
+        text=True,
+    ).stdout.strip()
+    if shallow == "true":
+        raise RuntimeError(
+            f"{repo_root} is a shallow clone, so review first-commit dates are wrong; "
+            "run `git fetch --unshallow` first"
+        )
     out = subprocess.run(
         [
             "git",
@@ -427,13 +525,18 @@ def relative_risk(a: int, n1: int, b: int, n0: int) -> Optional[Dict[str, float]
 def score(rows: List[ReviewedRow]) -> Dict[str, Any]:
     """Per-action drop rates, relative risk against ACCEPT, and recall of PAINT drops.
 
+    ``drop_events`` counts distinct ``(term, PTN nodes)`` behind the drops (rows under
+    one node change share one event); ``excluded`` counts unscored term outcomes.
+
     >>> rows = ([ReviewedRow("x", "Q", "GO:1", "ACCEPT", outcome="KEPT")] * 98
     ...         + [ReviewedRow("x", "Q", "GO:1", "ACCEPT", outcome="REMOVED")] * 2
     ...         + [ReviewedRow("x", "Q", "GO:1", "REMOVE", outcome="REMOVED")] * 2
     ...         + [ReviewedRow("x", "Q", "GO:1", "REMOVE", outcome="KEPT_MOVED")] * 8)
     >>> s = score(rows)
-    >>> s["by_action"]["REMOVE"]
-    {'scored': 10, 'dropped': 2, 'drop_rate': 0.2, 'relative_risk_vs_accept': {'rr': 10.0, 'ci_low': 1.57, 'ci_high': 63.54}}
+    >>> s["by_action"]["REMOVE"]  # doctest: +NORMALIZE_WHITESPACE
+    {'scored': 10, 'dropped': 2, 'drop_events': 1, 'drop_rate': 0.2, 'excluded': {},
+     'rate_difference_vs_accept': 0.18,
+     'relative_risk_vs_accept': {'rr': 10.0, 'ci_low': 1.57, 'ci_high': 63.54}}
     >>> s["recall"]
     {'dropped_in_flag_or_keep_groups': 4, 'flagged': 2, 'recall': 0.5}
     """
@@ -441,23 +544,35 @@ def score(rows: List[ReviewedRow]) -> Dict[str, Any]:
     counts: Dict[str, Counter] = {}
     for r in scored:
         counts.setdefault(r.group, Counter())[r.outcome] += 1
+    events: Dict[str, Set[Tuple[str, FrozenSet[str]]]] = {}
+    excluded: Dict[str, Counter] = {}
+    for r in rows:
+        if r.outcome in DROPPED:
+            events.setdefault(r.group, set()).add((r.term, r.old_nodes))
+        elif r.outcome in EXCLUDED:
+            excluded.setdefault(r.group, Counter())[r.outcome] += 1
 
     def dropped(c: Counter) -> int:
         return sum(c[o] for o in DROPPED)
 
     base = counts.get(BASELINE_GROUP, Counter())
+    base_n = sum(base.values())
     by_action: Dict[str, Dict[str, object]] = {}
-    for group in sorted(counts):
-        c = counts[group]
+    for group in sorted(set(counts) | set(excluded)):
+        c = counts.get(group, Counter())
         n = sum(c.values())
+        rate = dropped(c) / n if n else 0.0
         entry: Dict[str, object] = {
             "scored": n,
             "dropped": dropped(c),
-            "drop_rate": round(dropped(c) / n, 4) if n else 0.0,
+            "drop_events": len(events.get(group, ())),
+            "drop_rate": round(rate, 4),
+            "excluded": dict(excluded.get(group, {})),
         }
-        if group != BASELINE_GROUP:
+        if group != BASELINE_GROUP and base_n:
+            entry["rate_difference_vs_accept"] = round(rate - dropped(base) / base_n, 4)
             entry["relative_risk_vs_accept"] = relative_risk(
-                dropped(c), n, dropped(base), sum(base.values())
+                dropped(c), n, dropped(base), base_n
             )
         by_action[group] = entry
     drops = [
@@ -485,10 +600,11 @@ def evaluate(
     feedback: Feedback,
     first_dates: Mapping[str, str],
     new_date: str,
+    is_obsolete: ObsoleteCheck,
 ) -> Dict[str, Any]:
     """Classify every row, apply the dependence and timing filters, and score each stratum."""
     for row in rows:
-        row.outcome = classify(row, old, new)
+        row.outcome = classify(row, old, new, is_obsolete)
         row.old_nodes = old.positive.get((row.accession, row.term), frozenset())
         row.new_nodes = new.positive.get((row.accession, row.term), frozenset())
         row.dependent_reasons = dependence(row, feedback)
@@ -520,6 +636,7 @@ def evaluate(
         if r.outcome in DROPPED and r.group in FLAG_GROUPS
     ]
     return {
+        "notes": NOTES,
         "reviewed_iba_rows": len(rows),
         "dependent_rows": sum(1 for r in rows if r.dependent_reasons),
         "feedback": {
@@ -533,7 +650,7 @@ def evaluate(
 
 
 def summary_table(report: Mapping) -> str:
-    """Markdown table of drop rates per action, one column pair per stratum."""
+    """Markdown table of drop rates per action, one column per stratum, then the notes."""
     strata = report["strata"]
     names = list(strata)
     groups = sorted({g for s in strata.values() for g in s["by_action"]})
@@ -557,7 +674,9 @@ def summary_table(report: Mapping) -> str:
                 )
             )
             cells.append(
-                f"{e['dropped']}/{e['scored']} ({100 * e['drop_rate']:.2f}%{rr_txt})"
+                f"{e['dropped']}/{e['scored']} ({100 * e['drop_rate']:.2f}%{rr_txt};"
+                f" {e['drop_events']} events)"
             )
         lines.append(f"| {g} | " + " | ".join(cells) + " |")
+    lines += [""] + [f"- {note}" for note in report.get("notes", [])]
     return "\n".join(lines)
