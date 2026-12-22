@@ -758,10 +758,11 @@ reported in the review's notes as a lead.
 - PDE6C: a row for no-go mRNA decay, which matches a term error in four GO-CAM models.
 - PDE6A and PDE6B: the two visual perception rows appear to cite each other's paper.
   Neither full text was available, so this is a lead, not a recorded defect.
-- TULP1 (a lead for the review on `main`, which leaves the row undecided): the
-  photoreceptor outer segment row transferred from mouse is contradicted by two mouse
-  localization studies, PMID:11481257 ("excluded from the outer segments and the nuclei")
-  and PMID:19218615 ("absent in the OS").
+- TULP1: the photoreceptor outer segment row was transferred from a mouse row that cites
+  PMID:19218615, and the full text of that paper says the protein is "absent in the OS".
+  The review on `main` had left the row undecided because the mouse source was not
+  cached; with the paper cached here the row is removed and the mouse row is recorded as
+  a defect for UniProt to check.
 
 ### PANTHER families
 
@@ -1003,11 +1004,20 @@ returning reports, so RBP4, TULP1 and PRPH2 were reviewed without a provider rep
 
 ## 2026-12-22
 
-Merged with `main` twice more (2026-12-14 and today). `main` had gained its own TULP1
-review, with a review of the Tubby-related family (PTHR16517), and the family files of
-the metalloproteinase inhibitors (PTHR11844). Those are kept and this project's TULP1
-review is dropped, as with SAG earlier. The generated tables were rebuilt afterwards,
-so the gene table now also counts reviews written by other projects in the meantime.
+Merged with `main` three more times (2026-12-14 and twice today). `main` had gained its
+own TULP1 review, with a review of the Tubby-related family (PTHR16517), and the family
+files of the metalloproteinase inhibitors (PTHR11844). Those are kept and this
+project's TULP1 review is dropped, as with SAG earlier. Five files conflicted in all.
+Three were fetched files that differed in line endings, a fetch date, or the way one
+paper's text was extracted; the copies on `main` are kept, and a review on `main`
+quotes that paper. The other two were the TULP1 review and its notes. The two reviews
+agree on the core functions and differ on nine rows. One difference rests on a paper
+the review on `main` did not have, the outer segment row described under Findings, and
+that row was changed in the kept review. The rest are differences of grading; the two
+that rest on the mouse papers are recorded as leads in the TULP1 notes. The generated
+tables were rebuilt after the first merge of today, so the gene table also counts
+reviews written by other projects in the meantime; the second merge touched no gene,
+family or orthologue the tables report on.
 
 The family and GO-CAM reviews no longer quote the prose of gene reviews as evidence;
 those quotes were replaced by quotes of the papers, UniProt records and tree extracts
