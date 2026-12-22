@@ -290,7 +290,7 @@ then edited by script. The method, the plans and a record of every row are in
 | Gene reviews: the 12 batches that hold every candidate gene | 278 | 215 | 61, and 2 not read |
 | Gene reviews: two further batches, as a pilot of the corrected rules | 47 | 41 | 6 |
 | Gene reviews: sixteen more batches (`g015` to `g030`), read on 2026-12-22 | 359 | 325, 13 of them by hand | 17, and 17 not read |
-| Family reviews: every disputed node assessment without a tree listing | 386 | 306, three of them by hand | 80 |
+| Family reviews: every disputed node assessment without a tree listing | 386 | 304, three of them by hand | 82 |
 
 An applied row quotes its own extract or listing in `supported_by` and says in its reason
 what the tree shows. The script changed no verdict. 57 rows that had been applied were
@@ -300,12 +300,14 @@ ninth, 4 at the eleventh, 3 at the thirteenth); 56 of them are counted here as l
 adjudication. The other, a PTHR11525 assessment given up at the ninth merge, got its tree
 fact back by hand: main's text treats two terms alike that the tree files tell apart
 (spo9 is itself a seed of FPP biosynthesis at the family root and no seed of the FPPS
-activity there). Seven more rows were given up after the work had landed, and are counted
+activity there). Nine more rows were given up after the work had landed, and are counted
 as left for adjudication too: on 2026-12-05 four PTHR47737 assessments and one of
 PTHR31793, which main's audit of bacterial L-carnitine catabolism had given the verdict
 `UNRESOLVED`, on 2026-12-08 human POMC `GO:0001664`, which main's ligand project had
-changed to `MODIFY`, and on 2026-12-22 PTHR11610 `GO:0004465`, where main's family
-review now states the tree facts itself and asks for the IBD to move.
+changed to `MODIFY`, and on 2026-12-22 PTHR11610 `GO:0004465` and the two assessments of
+PTHR43489 at PTN001740130, in each of which main's family review now states the tree
+facts itself and asks for the IBD to move (the two of PTHR43489 with the new verdict
+`TOO_DEEP`).
 Twenty-eight more rows that main changed keep the re-read's sentence, under main's new text:
 five from the tenth merge, which another agent made, seven from the eleventh, two from
 the twelfth, two from the thirteenth, and twelve after the work had landed: two on
@@ -315,7 +317,7 @@ added to the row beside the sentence). In most of
 the others main had named the node for a PAINT loss, and the node is the clade the
 sentence counts. Main's present text of every one of these rows, and of
 10 rows main rewrote while they waited for a curator, has been read against the tree
-file: the 28 kept rows agree with it; of the 73 that are main's, 70 state nothing that
+file: the 28 kept rows agree with it; of the 75 that are main's, 72 state nothing that
 bears on their verdict and that the tree file contradicts, and leave out no fact against
 it, and 3 gene rows do not say that the gene is itself the only seed of its node
 ([the rule](tree-rereview/README.md#what-the-script-will-not-do)). Sixteen of the
@@ -425,17 +427,17 @@ Three things follow.
   More than half of the disputed node assessments make a placement argument that the tree
   bears out.
 
-164 rows are left for adjudication, each with its reason in the run records: 51 where the
+166 rows are left for adjudication, each with its reason in the run records: 51 where the
 verifier did not accept the reading or its correction (among them 1 verdict the reader
 found unsupported and 2 kept rows under a PAINT loss), 26 family rows whose node or term
 is not in the listing (all read as `CANNOT_TELL`; the run records give them as "a row
 that must be verified was not checked by the verifier", since the verifier was not asked
-about a reading with nothing to check), 73 rows that changed on main after they were
+about a reading with nothing to check), 75 rows that changed on main after they were
 read, 9 kept rows under a PAINT loss, and 5 verdicts or assessments the tree does not
 support. Nineteen gene rows were not read: for two the reader returned no entry, and 17
 are the rows of `g029` that were not sent again after a safety classifier stopped the
-reader (below). Of the 73
-rows that changed on main, 63 had been applied and were not re-applied, and 10 were
+reader (below). Of the 75
+rows that changed on main, 65 had been applied and were not re-applied, and 10 were
 already waiting for a curator when main rewrote them. All are marked `needs_new_reading`
 in `needs-curator.yaml`: what their entries say describes the review as it was read, and
 `main_text_read` says what main's present text was found to do with the tree file.

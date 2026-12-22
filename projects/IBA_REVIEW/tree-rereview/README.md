@@ -36,14 +36,14 @@ each subfamily the review names as affected lie below the node.
 | Gene reviews, pilot of the corrected rules (`g013`, `g014`) | 2 of 73 | 47 | 41 | 6 |
 | Gene reviews, the next sixteen batches (`g015` to `g030`) | 16 of 73 | 359 | 325, 13 of them by hand | 17, and 17 not read |
 | Gene reviews, the rest (`g031` to `g073`) | 0 of 43 | 0 | | |
-| Family reviews (`f001` to `f018`) | 18 of 18 | 386 | 306, three of them by hand | 80 |
+| Family reviews (`f001` to `f018`) | 18 of 18 | 386 | 304, three of them by hand | 82 |
 
 `tree_rereview.py status` prints the current counts. Results and what they show are in
 [tree-evidence.md](../tree-evidence.md#the-re-read). What is left for a curator is in
 [`needs-curator.yaml`](needs-curator.yaml).
 
-The re-read landed on main on 2026-12-01. Main has since changed 19 of the rows applied
-by then, which is why seven of them are no longer applied: six family rows and one gene
+The re-read landed on main on 2026-12-01. Main has since changed 21 of the rows applied
+by then, which is why nine of them are no longer applied: eight family rows and one gene
 row (see "A row main changed after it was read", below). The other twelve keep the
 re-read's sentence.
 
@@ -180,10 +180,10 @@ is left for a curator, with the reason in the run record:
     describes the row, the row stays main's. So does a row main has split into two
     assessments or given another verdict: the script's edit has to reach exactly one
     row, and a reading was of one verdict. The work list marks it `needs_new_reading`
-    (73 today): its `action`, `tree_reading` and `note` describe the review as it was
+    (75 today): its `action`, `tree_reading` and `note` describe the review as it was
     read and may no longer describe the committed one. A row that was already waiting
     for a curator when main rewrote it gets the same mark: its record keeps why it was
-    left (`outcome_detail`) and says what main changed. Ten of the 73 are of this kind.
+    left (`outcome_detail`) and says what main changed. Ten of the 75 are of this kind.
   - **A sentence is never reworded at a merge.** New wording is a new reading. It is
     made by hand, checked against the tree file and recorded in `correction`.
 
@@ -230,7 +230,12 @@ is left for a curator, with the reason in the run record:
   tree file does not describe, the release tree was read too: it bears out the two
   moves main asks for (PTHR10202 to the Eumetazoa node, PTHR31814 to the Streptophyta
   node) and the leaves main's text says it could not read. Three slips that do not bear
-  on a verdict are noted in the records (human CFLAR, human GRB2, mouse Grb2).
+  on a verdict are noted in the records (human CFLAR, human GRB2, mouse Grb2). While
+  that round was being finished main changed two more applied rows, the assessments of
+  PTHR43489 at PTN001740130 (`GO:0008903` and `GO:0046487`): main's review of human HYI
+  changed their verdict from `NEEDS_PRUNING` to `TOO_DEEP`, asks for the IBD to move to
+  the SF13 node, and kept the re-read's sentence in its own words. Both are given up,
+  and both texts read `agrees` against the listing and the release tree.
 - **Every applied row is vouched for.** The record of an applied row carries a digest of
   the review row as the edit left it (`row_digest`): the verdict, the reason and the
   other fields a reading depends on (the summary, failure modes and source notes of a
