@@ -75,6 +75,10 @@ so TOO_GENERAL (no REMOVE/MARK on any IBA row here).
 - GO:0007141 male meiosis I (IEA from rat ortholog) = KEEP_AS_NON_CORE (testis role,
   indirect substrate-supply, pleiotropic; source not directly accessible).
 
-No NEW terms proposed: trehalose transport has no readily accessible cached evidence row to
-anchor a NEW MF term here, and the autophagy/starvation phenotype is a downstream effect
-(substrate-supply), not direct participation of the transporter in autophagy machinery.
+NEW MF proposed: GO:0015574 trehalose transmembrane transporter activity. UniProt curates a
+facilitative trehalose catalytic activity for GLUT8 with experimental support
+(ECO:0000269|PubMed:27922102) [file:human/SLC2A8/SLC2A8-uniprot.txt "Reaction=alpha,alpha-trehalose(in) = alpha,alpha-trehalose(out)"];
+GLUT8 itself performs the transport (participation test met) and GOA has no trehalose MF row,
+so it is added as a NEW annotation. The autophagy/starvation phenotype is a downstream effect
+(substrate-supply), not direct participation of the transporter in autophagy machinery, and is
+kept out of the review.
