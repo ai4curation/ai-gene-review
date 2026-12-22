@@ -30,3 +30,7 @@ Existing Falcon output and downloaded records remain verbatim. FEBA retrieval wa
 The earlier blanket caution about ligand affinities was too broad as a description of the R176G evidence. PMID:17466326 directly tests the KT2440-like residue state in an engineered DOT-T1E protein. The effect is chiefly on phloretin high-affinity binding and stoichiometry; naringenin binding and chloramphenicol/naringenin-triggered operator release are retained. Three exact primary quotations now support these distinctions, including the paper's explicit assignment of Gly176 to KT2440. The construct's measured constants remain attributed to that construct, while its positive evidence for retained ligand recognition is used.
 
 InterPro IPR013572 is titled "Transcription regulator MAATS, C-terminal"; it supplies C-terminal family identity, while IPR001647 supplies the HTH DNA-binding domain. No generic drug-binding MF is added merely to capture a varied ligand catalog, and no cytoplasm row is added solely to populate a missing aspect without independent native localization evidence. The core composite repressor claim remains the supported synthesis.
+
+### Phloretin functional consequence
+
+The R176G effect extends to the DNA-release assay: phloretin releases the mutant from its operator less efficiently than wild type (PMID:17466326 Figure 4c). This deficit now appears explicitly in the standalone description, the composite MF rationale, and a verbatim primary finding, alongside the retained naringenin and chloramphenicol responses.

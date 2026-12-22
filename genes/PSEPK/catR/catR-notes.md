@@ -26,6 +26,10 @@ The GO:0032993 comment retrieved from [QuickGO](https://www.ebi.ac.uk/QuickGO/te
 
 > Note that this term is intended to classify complexes that have DNA as one of the members of the complex, that is, the complex does not exist if DNA is not present. Protein complexes that interact with DNA e.g. transcription factor complexes should not be classified here.
 
-The three CollecTF rows now carry WRONG_TERM / PROBABLE / CHECK queries addressed to CollecTF (resource OTHER because the current enum has no dedicated CollecTF value). The TreeGrafter row carries a separate PANTHER query. These are unreported scope questions, not confirmed correction notices. CollecTF's bundled binding-site annotations are deliberate practice; the proposed CC interpretation should be considered across sources and sibling reviews. The same issue is relevant to the COLLECTF_EVALUATION project and is recorded in this batch page rather than silently changing other genes.
+The three CollecTF rows now carry WRONG_TERM / PROBABLE / CHECK queries addressed to CollecTF (resource COLLECTF). The TreeGrafter row carries a separate PANTHER query. The three reviewed CollecTF assertions cover four upstream CC rows: the two PMID:9079907 IPI rows differ in ECO code and are collapsed in the seeded review. These are unreported scope questions, not confirmed correction notices. CollecTF's bundled binding-site annotations are deliberate practice; the proposed CC interpretation should be considered across sources and sibling reviews. The same issue is relevant to the COLLECTF_EVALUATION project and is recorded in this batch page rather than silently changing other genes.
 
 No new cytoplasm annotation is added simply to fill an aspect. The sources reviewed establish DNA-binding regulation, but no independent localization assay for native KT2440 CatR was verified. A cellular-component gap does not undermine the supported molecular function. The 1997 binding row now quotes the footprint caption alone; the activation excerpt remains on activation claims.
+
+### Export routing correction
+
+The prior claim that the enum lacked COLLECTF was incorrect. All three CollecTF queries now use the existing dedicated resource category, so the exporter routes them to COLLECTF rather than OTHER. The TreeGrafter query remains PANTHER.
