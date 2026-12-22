@@ -23,3 +23,21 @@ GO:0043515 is a descendant of GO:0005488. Exact human QuickGO counts for CENP-P,
 GO:0051382 is a descendant of GO:0022607. Exact human QuickGO counts for CENP-P, CENP-O and CENP-Q respectively: 0, 1, 0.
 
 GO:0051310 is a descendant of GO:0007059. Exact human QuickGO counts for CENP-P, CENP-O and CENP-Q respectively: 0, 0, 2.
+
+## Expanded kinetochore binding comparison
+
+Exact human GO:0043515 annotations were absent for SPC24 and SPC25. CENPH had three, including an IDA from PMID:11092768. QuickGO was queried on 2026-12-22 with taxonId=9606, goId=GO:0043515 and goUsage=exact. Reviewed human accessions came from UniProt gene_exact.
+
+- CENPP (Q6IPU0): 0
+- CENPO (Q9BU64): 0
+- CENPQ (Q7L2Z9): 0
+- SPC24 (Q8NBT2): 0
+- SPC25 (Q9HBM1): 0
+- NDC80 (O14777): 0
+- CENPC (Q03188): 0
+- CENPH (Q9H3R5): 3
+- CENPK (Q9BS16): 0
+- CENPN (Q96H22): 0
+- CLASP1 (Q7Z460): 2
+
+CENP-H supplies an inner-kinetochore annotation precedent. The SPC24/SPC25 analogy concerns RWD-mediated recruitment. Neither comparator demonstrates the CENP-P contact. That assignment rests on the isolated CENP-P F116G docking experiment. The parent binding term alone does not distinguish the CCAN acceptor from the microtubule-binding surface on CENP-Q. This review used primary papers and the listed database records. No provider deep-research report was generated.
