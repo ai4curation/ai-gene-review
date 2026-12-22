@@ -6,8 +6,9 @@ CATALYTIC ACTIVITY and COFACTOR lines. The reviews state how close each protein 
 that donor; this script is where those numbers come from.
 
 Method: global Needleman-Wunsch alignment (BLOSUM62, gap open -11, gap extend -1, end
-gaps free), standard library only. Identity is identical columns over the length of the
-longer sequence, so it is not inflated by a short alignment. Sequences are fetched from
+gaps free), standard library only. Percent identity is identities over the length of the
+LONGER sequence, so a short or gappy alignment cannot inflate it. The aligned-columns
+figure is reported alongside but is not the denominator. Sequences are fetched from
 UniProt at run time and are not committed.
 
 Usage: python3 pairwise_identity.py > identity.tsv
@@ -114,11 +115,16 @@ def main() -> None:
     print("protein\taccession\tlength")
     for name, acc in {**POPLAR, **OTHERS}.items():
         print(name, acc, len(seqs[name]), sep="\t")
-    print("\n## Pairwise identity (identical columns / length of the longer sequence)")
-    print("protein_a\tprotein_b\tidentities\taligned_columns\tpercent_identity")
+    print("\n## Pairwise identity")
+    print("# percent_identity = identities / longer_length, so each row reconciles from its own")
+    print("# numbers. aligned_columns is the number of match-state columns in the alignment and")
+    print("# is NOT the denominator: it excludes gapped positions, so dividing by it overstates.")
+    print("protein_a\tprotein_b\tidentities\taligned_columns\tlonger_length\tpercent_identity")
     for x, y in combinations(seqs, 2):
         ident, cols, pct = identity(seqs[x], seqs[y])
-        print(x, y, ident, cols, f"{pct:.1f}", sep="\t")
+        longer = max(len(seqs[x]), len(seqs[y]))
+        assert abs(100.0 * ident / longer - pct) < 0.05, "percent must be over the longer length"
+        print(x, y, ident, cols, longer, f"{pct:.1f}", sep="\t")
 
 
 if __name__ == "__main__":

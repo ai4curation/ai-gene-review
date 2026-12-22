@@ -62,3 +62,14 @@ The calculation also settles the identity question the locus analysis raised: ME
 99.5% identical (393 of 395), which is their two-residue difference and nothing else, while the next
 closest pair of poplar paralogues is 94.4% and the two genuinely distinct Arabidopsis type I
 paralogues SAM1 and SAM2 are 96.4%.
+
+Corrected in a second review round: the identity table printed the alignment's match-state column
+count where its header said "longer length", so four of five rows did not divide out to the stated
+percent (METK5's `367 / 393` evaluated to 93.4%, which is METK3's figure — it looked like a
+transposition). The percentages were right all along; the column label was not. The table now gives
+identities, aligned columns and longer length separately, so every row reconciles from its own
+numbers, and the script asserts the percent is over the longer length.
+
+Also corrected: the new identity finding had been inserted above the existing locus quote, leaving
+that quote attached to the identity statement it does not support. Each finding now carries its own
+evidence. `just validate-quotes` could not have caught this — the quote is verbatim either way.

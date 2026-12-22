@@ -50,3 +50,10 @@ run time), and the row now cites the result table: METK4 is **88.0%** identical 
 length of the longer sequence. The reason also now leads with the real evidence for the transfer,
 which is the `ECO:0000250|UniProtKB:Q96551` tags on this record's own FUNCTION, CATALYTIC ACTIVITY
 and COFACTOR lines, rather than with the number.
+
+Corrected in a second review round: the identity table printed the alignment's match-state column
+count where its header said "longer length", so four of five rows did not divide out to the stated
+percent (METK5's `367 / 393` evaluated to 93.4%, which is METK3's figure — it looked like a
+transposition). The percentages were right all along; the column label was not. The table now gives
+identities, aligned columns and longer length separately, so every row reconciles from its own
+numbers, and the script asserts the percent is over the longer length.
