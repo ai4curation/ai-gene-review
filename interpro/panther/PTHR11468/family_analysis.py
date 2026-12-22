@@ -75,7 +75,7 @@ CLADES = ["PTN000157685", "PTN008518594", "PTN000157809", "PTN000157687", "PTN00
 #: Nodes the review proposes as targets of a PAINT loss, per PAINT term. Only the ids are
 #: parameters; section 6 reads what each covers from the tree and from QuickGO.
 TARGETS = {
-    "GO:0008184": ["PTN008518578", "PTN001690092", "PTN000157813"],
+    "GO:0008184": ["PTN008518578", "PTN001690092", "PTN000157813"],  # the leaf: an IRD, see review
     "GO:0005980": ["PTN008518578", "PTN000157813"],
     "GO:0005829": ["PTN000895144", "PTN008518606", "PTN000157799"],
 }
@@ -85,6 +85,10 @@ PLANT_NODE = "PTN008518578"
 #: PHOA/PHOB) and match them to tree leaves by sequence.
 NAMED_TAXON = 3055
 NAMED_PFAM = "PF00343"
+#: GO terms whose definition, cross-references and is_a parents are printed (section 0), so
+#: that an argument about what a term means can quote the ontology and not the term name.
+GO_TERMS = ["GO:0008184", "GO:0004645", "GO:0031220", "GO:0005980", "GO:0005982", "GO:0005983",
+            "GO:0030980", "GO:0005829", "GO:0009570", "GO:0030170"]
 EXPERIMENTAL = {"EXP", "IDA", "IMP", "IGI", "IPI", "IEP", "HDA", "HMP", "HGI", "HEP", "HTP"}
 
 
@@ -168,6 +172,21 @@ def main() -> None:
     live_version = (live or {}).get("search", {}).get("product", {}).get("version")
     w(f"PANTHER release served by the live API (not used for anything below): "
       f"{live_version if live_version is not None else 'not reachable'}")
+    w("")
+
+    # ---- 0. GO terms -----------------------------------------------------------------
+    w("## 0. GO terms discussed (QuickGO ontology service, live)")
+    onto = fetch(f"https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/{','.join(GO_TERMS)}", "go-terms.json")
+    for term in sorted(onto["results"], key=lambda t: GO_TERMS.index(t["id"]) if t["id"] in GO_TERMS else 99):
+        xrefs = sorted(f"{x['dbCode']}:{x['dbId']}" for x in term.get("definition", {}).get("xrefs", []))
+        xrefs += sorted(f"{x['dbCode']}:{x['dbId']}" for x in term.get("xRefs", []))
+        anc = fetch(f"https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/{term['id']}/paths/GO:0003674,GO:0008150,GO:0005575",
+                    f"go-paths-{term['id'].replace(':', '_')}.json", {"relations": "is_a"}, required=False)
+        direct = sorted({edge["parent"] for path in (anc or {}).get("results", []) for edge in path
+                         if edge["child"] == term["id"] and edge["relationship"] == "is_a"})
+        w(f"{term['id']} {term['name']}{' (OBSOLETE)' if term.get('isObsolete') else ''}: definition: "
+          f"{term['definition']['text']} Cross-references: {', '.join(xrefs) or 'none'}. Direct is_a parents: "
+          f"{', '.join(direct) or 'not retrieved'}.")
     w("")
 
     # ---- 1. tree ------------------------------------------------------------------
@@ -394,6 +413,9 @@ def main() -> None:
             continue
         w(f"  {describe(an)}")
         w(f"      {clade_line(an)}")
+        w(f"      children of {p}: " + "; ".join(
+            f"{ptn[c]} ({nodes[c].event}{' ' + nodes[c].taxon if nodes[c].taxon else ''}, "
+            f"{len(tree.leaves_below(c))} leaves)" for c in nodes[an].children))
     w("Per subfamily label (leaves carrying the label):")
     for s in sorted(sf_leaves):
         own = [x for x in leaves if sf(x) == s]
@@ -585,12 +607,16 @@ def main() -> None:
             below = tree.leaves_below(an)
             below_acc = {acc(x) for x in below}
             steps = len(tree.path(src_an, an)) - 1 if tree.is_ancestor(src_an, an) else None
+            strictly_below = steps is not None and steps > 0
             carried = {row_acc(r) for r in rows if r["goEvidence"] == "IBA" and r["goId"] == term} & below_acc
-            seeds_below = [sd for sd in next(r[6] for r in paint_rows if r[2] == term).split("|")
-                           if sd and tree.find_leaf(sd) in below]
+            row_seeds = [sd for sd in next(r[6] for r in paint_rows if r[2] == term).split("|") if sd]
+            unresolved = [sd for sd in row_seeds if tree.find_leaf(sd) is None]
+            seeds_below = [sd for sd in row_seeds if tree.find_leaf(sd) in below]
+            if unresolved:
+                seeds_below.append(f"UNRESOLVED (not placed in the tree): {', '.join(unresolved)}")
             exp_here = sorted({f"{r['goId']} {r['goEvidence']} {r['reference']} UniProtKB:{row_acc(r)}"
                                for r in exp if row_acc(r) in below_acc and r["goId"] != "GO:0005515"})
-            w(f"{term} target {t}: {describe(an)}; {'below' if steps else 'NOT below'} the PAINT node {src} "
+            w(f"{term} target {t}: {describe(an)}; {'below' if strictly_below else 'NOT below'} the PAINT node {src} "
               f"({steps} steps); leaves below carrying the IBA in GOA: {len(carried)} of {len(below)}; "
               f"seeds of the row below the target: {', '.join(seeds_below) or 'none'}")
             w(f"    experimental rows on leaves below {t} (protein binding left out): "
