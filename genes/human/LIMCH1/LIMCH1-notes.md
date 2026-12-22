@@ -17,3 +17,11 @@ Skeletal muscle includes a large developmentally regulated cassette. The human r
 ## Annotation provenance
 
 The 22 source rows include two independently assigned negative-migration IMP annotations and two positive stress-fiber assembly IMP annotations (CACAO and UniProt). The CACAO stress-fiber IDA uses part_of, while UniProt uses located_in. Both records are retained. In all four IBA annotations the target Q9UPQ0 is itself the sole experimental seed at the bilaterian node PTN000399552. The human observations support LIMCH1's function without independently establishing the ancestral placement. [QuickGO records](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=Q9UPQ0) · [PANTHER family](https://www.ebi.ac.uk/interpro/entry/panther/PTHR15551/)
+
+## Localization in human Caco2 cells
+
+Bridges et al. report the confocal imaging result in the Results section accompanying Figure 1F–G (PMID:37819702). The apical E-cadherin and PLEKHA7 signals identify the zonula adherens.
+
+> Furthermore, immunofluorescence and confocal microscopy analysis of Caco2 monolayers revealed localization of all three LMO7, LIMCH1, and PDLIM1 distinctly to the apical ZA, similar to AGO2 localization, as determined by colocalization with mature Ecad adhesions and the ZA-specific marker PLEKHA7 (Kourtidis et al., 2015, 2017b; Figure 1, F and G).
+
+[Bridges et al., Figure 1 and Results](https://pmc.ncbi.nlm.nih.gov/articles/PMC10848941/#F1).
