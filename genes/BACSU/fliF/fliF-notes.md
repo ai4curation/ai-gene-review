@@ -48,3 +48,19 @@ same reasoning as flgB's: the basal body is the structure that was purified and 
 which the protein was identified, and the MS ring is the placement within it.
 The plasma membrane row is accepted as core-adjacent and specific — this is a
 multi-pass membrane protein and the ring spans the only membrane the organism has.
+
+## Sharpening after review (PR #9419)
+
+Two changes, neither altering a verdict.
+
+The rotor boundary is now argued from **complex membership** rather than from "may
+contribute": the motor activity belongs to the rotor as a complex, FliF is a subunit of
+it, and `contributes_to` is GO's device for a subunit of a complex that bears an
+activity. The full statement is in `genes/BACSU/fliE/fliE-notes.md`.
+
+The core function's receipt was the purified-HBB quote, which establishes that the MS
+ring exists but says nothing about motor activity. Repointed to UniProt's
+`PTHR30046; FLAGELLAR M-RING PROTEIN`, which establishes the membership the
+`contributes_to` claim rests on, with the HBB quote kept as the second line of support.
+The entry's own hedged "may be actively involved in energy transduction" is still not
+used — it carries no evidence tag, and the argument does not need it.

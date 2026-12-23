@@ -40,3 +40,15 @@ FliG of *Helicobacter pylori*, *Salmonella* and *E. coli*, plus this protein its
 So the node says the motility role is inherited across bacterial FliG, which agrees
 with the direct deletion evidence. Accepted, consistently with the InterPro row
 asserting the same term.
+
+## Sharpening after review (PR #9419)
+
+The core function's receipt was the "minimal set of proteins strictly required to secrete
+FlgM" quote, which is about secretion and does not carry a motor-activity claim.
+Repointed to UniProt's own FUNCTION text — "contacting components of the motor that
+determine the direction of flagellar rotation" — plus `PTHR30534; FLAGELLAR MOTOR SWITCH
+PROTEIN FLIG`. Both carry the claim directly, and the first is curated free text rather
+than a family label.
+
+The rotor boundary is now argued from complex membership; see
+`genes/BACSU/fliE/fliE-notes.md`.

@@ -81,3 +81,20 @@ from different things, is the kind of inconsistency a single ruling would settle
   the MS ring to rod junction, so neither sub-compartment alone is accurate.
 - The entry is minimal — one by-similarity location, protein existence level 3, one
   signature — and nothing on it is disputed. The defect is in the mapping.
+
+## Sharpening after review (PR #9419)
+
+The rotor boundary is now stated as **complex membership** rather than as a judgement
+about mechanism. The motor activity belongs to the rotor *as a complex*; FliF, FliG and
+the C-ring proteins are subunits of it and can carry the term with `contributes_to`,
+which is GO's device for exactly this; FliE is not a subunit — it is the adaptor joining
+the MS ring to the rod, downstream of the rotor. The verdicts are unchanged, but the
+question becomes "is this subunit part of the rotor", which is checkable, instead of
+"does this subunit generate torque", which invites argument.
+
+That also resizes the corpus disagreement recorded above. On the membership criterion the
+two `fliJ` removals are plainly right (the export-ATPase stalk is not in the rotor) and
+the three refinements are right, so the reviews this reading actually contradicts are
+`BACSU/fliM` and `BACSU/fliY` — C-ring subunits that should have refined rather than
+removed. **Two rows, not four**, which is small enough to be worth a sweep rather than
+indefinite deferral.

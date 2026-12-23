@@ -52,3 +52,14 @@ gene carries the synonym **cheF** — both relics of its first placement in the 
 locus. Not filed as a source defect: "affects chemotactic events" is vague enough to be
 unfalsifiable rather than false. Raised as a `suggested_questions` entry, since it
 points a reader at chemotaxis rather than at export-substrate delivery.
+
+## Correction after review (PR #9419)
+
+The `suggested_questions` entry about the UniProt FUNCTION line originally attributed
+"Flagellar protein that affects chemotactic events" to **P39752**. That accession is
+`flhO`, reviewed earlier in this same batch; the line is on **P20487**, this gene.
+Straightforward cross-contamination from writing the two files in sequence, and the
+worst place for it: a question addressed to UniProt curators, in a batch whose whole
+argument is that upstream records contain misattributions. Corrected, and the rest of
+the file's accessions were checked against `fliJ-uniprot.txt`. The entry now also notes
+that the FUNCTION line carries `ECO:0000250` rather than no tag at all.

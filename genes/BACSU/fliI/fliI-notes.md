@@ -85,3 +85,26 @@ notes that any EC-class check flagging it should read that record rather than th
 
 The validator did not in fact raise `ec_class_conflict` here, but the note stands for
 whoever revisits the entry.
+
+## Corrections after review (PR #9419)
+
+- The `description` carried a sentence about this entry being "the source of most of the
+  misannotation" on itself. That is curation commentary, which CLAUDE.md keeps out of
+  `description`; the point is made in full in the source defects and reference reviews.
+  Dropped.
+- The core function's receipt was a tree-distance sentence, which says nothing about ATP
+  hydrolysis. Repointed to the phylogeny extract's `subfamily_name: SPI-1 TYPE 3
+  SECRETION SYSTEM ATPASE` and UniProt's `IPR005714; ATPase_T3SS_FliI/YscN` — family
+  membership, which CLAUDE.md accepts as support for a function, and which here names the
+  protein an ATPase of the export system outright.
+- The `GO:0015986` row quoted a fragment of the `GO:0046933` node summary. The row is an
+  IEA from the logical-inference reference, not an IBA, so no tree citation is required
+  and the fragment was a dangling cross-reference. Dropped; the argument sits on the
+  premise row where it belongs.
+
+The `CHECK`-not-`REPOINT` choice for the two PAINT requests was independently confirmed
+in review, with a detail worth keeping: `PTN008558589` is the *seeds'* MRCA, and the
+extract records 299 leaves under `PTN008558588` against 279 under `PTN008558589`, so
+about 20 F-type-branch leaves sit outside the seed clade and would silently lose the term
+if the IBD were moved there. Naming a destination needs the subfamily breakdown PAINT
+holds and the extract does not.

@@ -84,3 +84,14 @@ stand in the same relation to the process — structural components of the
 hook-basal body whose loss stops it being completed. FlhO does part of the work
 rather than merely being needed for it: under either of the two models it is
 incorporated into the growing structure, and FlgE polymerizes onto it.
+
+## Correction after review (PR #9419)
+
+The migration to `full_text_request` keyed each request's note to the **publication**
+rather than to the quote, so all four requests on this file inherited the sentence
+"It states a model the authors prefer on grounds of parsimony, not a measurement: please
+confirm the hedging survives in context." That is true only of the distal-rod model
+quote. The other three — the swimming assay, the complementation control, and "FlgE is
+secreted but not polymerized" — are measurements, and asking a reader to check hedging
+that is not there is exactly the noise that makes a request queue stop being read. Each
+note now names what its own quote needs checked.
