@@ -13,3 +13,11 @@ Role in module `emp_glycolysis`: fructose-bisphosphate aldolase step (EC 4.1.2.1
 - IMP to obsolete GO:0061621 -> MODIFY to GO:0006096.
 - aldehyde-lyase activity (IEA) -> MODIFY to GO:0004332.
 - Zinc ion binding kept non-core (by-similarity cofactor; S. cerevisiae FBA1 review ACCEPTed it because budding yeast has zinc-proteome data).
+
+
+## PANTHER 19.0 IBA Phylogenetic Context Audit (2026-12-23)
+
+- Generated `fba1-phylo.yaml` (`PTHR30559:SF0`, leaf `PTN000777984`, 358 aa, `0` duplications below family-root `PTN007827492` and Eukaryota speciation `PTN001254576`; family review `interpro/panther/PTHR30559/PTHR30559-review.yaml` assessed `COHERENT`).
+- Added structured `propagation_review` and verbatim `fba1-phylo.yaml` + `PTHR30559-review.yaml` quotes across all 5 GOA `IBA` rows while preserving all text quoted by `PTHR30559-review.yaml`:
+  - `GO:0004332` (`ACCEPT`, `NO_FAILURE_CORE`, `PTN001254576`, 3/3 seeds, `self_seed: true`, `target_in_seed_clade: true`), `GO:0006096` (`ACCEPT`, `NO_FAILURE_CORE`, `PTN001254576`, 3/3 seeds, `self_seed: true`, `target_in_seed_clade: true`), and `GO:0005829` (`ACCEPT`, `NO_FAILURE_CORE`, `PTN007827492`, 2/2 seeds, `target_in_seed_clade: true`).
+  - `GO:0006094` (`ACCEPT`, `NO_FAILURE_CORE`, single seed *S. cerevisiae* `FBA1` `SGD:S000001543`, `target_in_seed_clade: false`, 67% identity over 352 cols; reversible sole aldolase) and `GO:0008270` (`KEEP_AS_NON_CORE`, `NO_FAILURE_NON_CORE`, single seed *E. coli* `FbaA` `P0AB71`, `target_in_seed_clade: false`, 50% identity over 355 cols; conserved class II Zn2+ cofactor).
