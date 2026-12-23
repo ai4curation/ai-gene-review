@@ -18,7 +18,7 @@ The active rat enzyme Q01460 (sequence version 1, PMID:2751306) has its predicte
 
 ## QuickGO source rows
 
-QuickGO returned 22 source records on 2026-12-21. The repository export projects these onto 20 distinct TSV rows because its format omits extensions. Two pairs of GO:0016798 IDAs become identical after projection. Each original row is retained in the review, including its WITH/FROM and any extension. The distinguishing QuickGO records are listed below.
+QuickGO returned 22 source records on 2026-12-21. The deposited QuickGO TSV includes the annotation-extension column and all 22 records. Two pairs of GO:0016798 IDAs can be distinguished only by the extension. Each original row is retained in the review, including its WITH/FROM and any extension. The distinguishing QuickGO records are listed below.
 
 | QuickGO record | Term | Reference | Extension |
 | --- | --- | --- | --- |
