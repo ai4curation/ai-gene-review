@@ -13,21 +13,22 @@ manifest:
 ---
 # AIGR and GO Enrichment
 
-**Bottom line:** Marking a row `MARK_AS_OVER_ANNOTATED` is the AIGR action that
-changes enrichment most per row. In the 2026-12 rerun, dropping those rows from
-the reviewed GOA removed 2.3× as many enrichment hits as dropping the same number
-of random reviewed rows (83,636 hits lost, against 33,420–39,443 for 10 random
-draws, across 17,743 external gene sets). The hits it removes are more general
-than the random draws remove: mean information content 5.53 (null 5.69–5.96), and
-35.7% are terms annotating more than 1,000 genes (null 29.0–33.8%). The cost is
-small, now measurable, and almost entirely on terms the gene-set curators
-themselves mark `confirmatory`: true, but entailed by how the set was built, such
-as "response to lipopolysaccharide" for an LPS-stimulation signature. Against
-1,069 curated gene-set interpretations it recovered 1,558 of 4,222 confirmatory
-terms (base 1,617; random draws 1,589–1,602) and 71 of 170 `mechanistic` terms,
-the non-obvious processes that make an enrichment informative (base 70; random
-draws 70–73). Of the 35 expected CORE terms it lost, 33 are confirmatory. A
-handful of the rows behind them are review calls worth revisiting.
+**Bottom line:** Dropping the rows reviewers marked `MARK_AS_OVER_ANNOTATED`
+makes GO enrichment of external gene sets more specific without costing the
+biology the sets are known for. Against random removal of the same number of
+gene–term pairs (9,940), across the 17,743 external sets that are at least a
+quarter reviewed, the hits it removes are far more general (mean information
+content 5.53 against 6.17–6.24 for five random draws; 35.7% on terms annotating
+more than 1,000 genes against 26.7–28.4%), so the hits that remain get more
+specific (5.757 against 5.700–5.706; AIGR base 5.744). On 1,069 curated gene-set
+interpretations it keeps more expected core terms than any of the random draws
+(1,005 against 995–1,003) and weakens the p-values of a set's mechanistic terms
+in 7 of 122 sets, against 19–30. Restricting GOA to IBA annotations, the usual
+alternative for a cleaner enrichment, keeps a third of hits, weakens the typical
+set's mechanistic terms by 2.9 orders of magnitude and leaves its hits slightly
+less specific than the full GOA: IBA is a far better thinning than random, but
+it removes coverage, not over-annotation. The paper-style write-up is the
+[project brief](https://claude.ai/artifact/7YbKPmXwjvK774kxnbL82L).
 
 `REMOVE` barely moves enrichment, because 96% of its rows are on terms annotating
 more than 1,000 genes and 95% are IPI `protein binding`, which the pipeline drops
@@ -59,8 +60,15 @@ gene sets are not ours, and nothing in them was used to make a review.
   direct annotation.
 - **Variants.** `aigr_base` drops `REMOVE`, applies `MODIFY` (replacement term) and
   `NEW`. On top of it, a 2×2: `aigr_drop_moa` (drop `MARK_AS_OVER_ANNOTATED`),
-  `aigr_drop_noncore` (drop `KEEP_AS_NON_CORE`) and `aigr_drop_both`. Each drop is
-  compared with 10 nulls that drop the same number of other reviewed rows.
+  `aigr_drop_noncore` (drop `KEEP_AS_NON_CORE`) and `aigr_drop_both`. For comparison,
+  `iba` and `iba_iea` (IBA, and IBA plus IEA, rows only) and `iba_aigr` (IBA pairs
+  that AIGR removes or marks over-annotated taken out).
+- **Controls.** The eval's built-in nulls drop the same number of other reviewed
+  *rows* (10 draws). Because over-annotated rows are unusually often the only
+  support for their gene–term pair, that removes less than half as many pairs
+  (4,528 against 9,940), so the decisive control is pair-matched: AIGR base minus
+  9,940 random direct pairs of reviewed genes (`pairnull_moa_00..04`). IBA is
+  compared with all-GOA pairs sampled to its 67,576 (`rand_iba_00..04`).
 - **Curated arm.** Sets with a curated GO interpretation score CORE recall (expected
   core process and component terms that come back significant) and nonspecific hits
   (terms the curator labelled as noise). Each expected term also carries the gene-set
@@ -117,14 +125,69 @@ Split by the gene-set curators' `insight` (all expected terms, any category):
 | null (10), range | 1,507–1,538 | 66–71 |
 
 In November, with 128 sets, the over-annotation drop was indistinguishable from the
-null on CORE recall (206 vs 204–207). With 1,069 sets it is distinguishable: it
-loses CORE terms faster than random rows do, and removes nonspecific hits at the
+null on CORE recall (206 vs 204–207). With 1,069 sets it is distinguishable from
+the row-matched null: it loses CORE terms faster than random rows do (but see the
+pair-matched control below, which reverses this), and removes nonspecific hits at the
 null's lowest rate. The `insight` split locates the loss: it is on confirmatory
 terms, while mechanistic recall is unchanged (71 vs 70, inside the null's 70–73;
 with 170 mechanistic terms the arm cannot resolve a gain). So the curated gold says
 over-annotation pruning costs design-entailed terms and nothing measurable of the
 informative ones; the breadth arm is the evidence that what it removes is the
 general end of the ontology.
+
+### Pair-matched control
+
+Matched on gene–term pairs rather than rows, the over-annotation drop is better
+than random removal on every measure (`results/pairnull_compare.json`,
+`results/p_impact_summary.json`):
+
+| over-annotated dropped vs AIGR base | over-annotated | random pairs (5 draws) |
+|---|---:|---:|
+| external sets ≥ 25% reviewed: hits lost | 83,636 | 74,067–77,793 |
+| mean IC of hits lost | **5.53** | 6.17–6.24 |
+| hits lost on terms > 1,000 genes | **35.7%** | 26.7–28.4% |
+| mean IC of hits kept (base 5.744) | **5.757** | 5.700–5.706 |
+| curated: core terms recovered (base 1,033) | **1,005** | 995–1,003 |
+| curated: mechanistic recovered (of 170) | 71 | 68–71 |
+| curated: confirmatory recovered (of 4,222) | 1,558 | 1,545–1,562 |
+| sets whose mechanistic terms weaken (> 0.5 in −log10 p; of 122) | **7** | 19–30 |
+| sets whose confirmatory terms weaken (of 1,638) | **151** | 185–232 |
+
+The row-matched result above, that the drop costs core recall, was an artefact of
+the row-matched control removing half as many annotations.
+
+### IBA only versus AIGR filtering
+
+| variant | external-set hits kept | sets with any hit | mean IC of kept hits | core (of 2,223) | mechanistic (of 170) | nonspecific |
+|---|---:|---:|---:|---:|---:|---:|
+| all GOA | 1,164,720 | 15,492 | 5.729 | 1,043 | 68 | 201 |
+| over-annotated dropped | 1,096,609 | 15,466 | **5.751** | 1,005 | 71 | 186 |
+| IBA + IEA | 639,757 | 14,342 | 5.571 | 767 | 54 | 115 |
+| IBA only | 383,172 | 12,526 | 5.550 | 538 | 45 | 76 |
+| IBA, then AIGR | 370,690 | 12,374 | 5.553 | 515 | 47 | 73 |
+| random thinning to IBA size (5) | 358,034–368,715 | 12,133–12,241 | 4.62–4.72 | 281–312 | 20–25 | 67–79 |
+
+(`results/iba_compare.json`; external sets are all 20,157.) Per curated gene set,
+the median change in −log10 p of expected terms against the full GOA
+(`results/p_impact_summary.json`):
+
+| variant | mechanistic sets weaker / same / stronger (median) | confirmatory sets weaker / same / stronger (median) |
+|---|---|---|
+| AIGR base | 8 / 99 / 18 (0.00) | 79 / 1,492 / 68 (0.00) |
+| over-annotated dropped | 15 / 90 / 20 (+0.05) | 207 / 1,363 / 69 (+0.03) |
+| IBA + IEA | 71 / 39 / 12 (−1.39) | 978 / 585 / 75 (−0.83) |
+| IBA only | 102 / 12 / 8 (−2.89) | 1,292 / 285 / 61 (−1.91) |
+| random thinning to IBA size | 113 / 3 / 6 (−4.58) | 1,453 / 166 / 19 (−2.76) |
+
+IBA is a much better thinning than random: at the same number of pairs it keeps
+about 1.8× the core and 2× the mechanistic terms, and its kept hits stay close to
+the full GOA's specificity where random thinning collapses onto general terms. But
+it loses half the expected core terms, about 3,000 sets lose every hit, the typical
+set's mechanistic terms weaken by 2.9 orders of magnitude, and what remains is
+slightly *less* specific than the full GOA. The loss is power more than ordering:
+ranked among all terms tested for a set, an expected confirmatory term moves up in
+629 sets and down in 522 under IBA. Filtering IBA with AIGR changes little, because
+only about 970 IBA rows are marked over-annotated.
 
 ### Where the CORE losses come from
 
@@ -158,6 +221,9 @@ groups:
 
 ## Next steps
 
+- Replace the row-matched nulls in genesets-rs `run_aigr_changeset_eval.py` with
+  pair-matched ones, and score p-value and rank changes there (currently in this
+  project's `scripts/`).
 - Re-review group 3, and decide a convention for interferon-stimulated effectors
   carrying the interferon signalling-pathway term (group 1).
 - Report the curated arm by `insight` in the genesets-rs scorer and null
@@ -178,3 +244,11 @@ groups:
 `breadth_by_exposure.tsv`, `curated_core_term_changes.tsv` and `report.json`
 (including the null distributions). All are pipeline output from
 genesets-rs `scripts/run_aigr_changeset_eval.py`.
+
+The IBA comparison and pair-matched controls are scored by this project's
+`scripts/`: `build_comparison_variants.py` writes the extra variants into the
+eval directory, `enrichment_compare.py` scores them (`iba_compare.json` against
+all GOA, `pairnull_compare.json` against AIGR base), and `p_impact.py` with
+`summarize_p_impact.py` produce `p_impact_summary.json`. The per-term p-value
+table behind the summary (about 100,000 rows) is regenerated by `p_impact.py`
+and not committed.
