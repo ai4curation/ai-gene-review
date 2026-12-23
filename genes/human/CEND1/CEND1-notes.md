@@ -12,3 +12,9 @@ Manual research covered CEND1/BM88, neuronal differentiation, radial migration, 
 The same exact-term QuickGO query returned 236,927 GO:0005741 annotations without a protein filter, confirming the zero results depend on the selected proteins.
 
 The Falcon provider was unavailable for this session. The manual literature review above supplies the evidence used for the assessments.
+
+## Outer-membrane comparators
+
+Three human proteins with C-terminal membrane anchors have experimental located_in annotations to GO:0005741: FIS1 (Q9Y3D6, IDA, PMID:14996942), MFF (Q9GZY8, IDA, PMID:21149567) and SYNJ2BP (P57105, IDA, PMID:32973005). Exact QuickGO rows and reviewed UniProt topology records checked on 2026-12-23. These proteins provide precedents for the location and relation. The evidence for CEND1 itself comes from the localization and topology experiments.
+
+GO:0005741 is part of mitochondrion (GO:0005739). Human CEND1 already has colocalizes_with rows for the organelle; the proposed located_in row specifies the membrane.
