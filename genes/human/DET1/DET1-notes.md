@@ -1,0 +1,9 @@
+# Human DET1
+
+Wertz et al. identified a CUL4A, ROC1, DDB1 and COP1 ligase whose assembly by human DET1 promotes c-Jun ubiquitination. Ablation of the components stabilizes c-Jun (PMID:14739464). The later DCAF survey (PMID:16949367) supports association with Cul4 and DDB1. It does not assign to DET1 the substrate-receptor function that the paper demonstrated for Cdt2. Wild-type DET1 co-immunoprecipitates with DDB1, DDA1, both CUL4A and CUL4B, and RBX1. The human R26W substitution compromises assembly (PMID:39937864).
+
+The human structures show a DET1 segment that recruits E2 enzymes and a COP1–DET1 interface. The COP1 WD40 domains recognize substrates (PMID:40009677, PMID:41540009). The scaffold and the substrate receptor therefore warrant different molecular functions. Both human GO:1990756 rows should be corrected to GO:0030674. The sole PAINT seed of the substrate-adaptor IBD is the same human protein. Moving the IBD to a smaller clade containing this seed would retain the mechanistic error. DDA1 binds the PYL8 target directly in the Arabidopsis CDD system (PMID:24563205).
+
+Complex composition matters. Purified mammalian DDD inhibits CUL4A-mediated chain assembly under conditions tested in PMID:17452440. The c-Jun turnover and reconstituted ligase studies support positive regulation for assembled substrate-specific complexes. Plant and human substrate choices are distinct. The GFP-DET1 rescue in Arabidopsis establishes a functional nuclear pool (PMID:12225661). Nuclear IDA annotations also exist in Drosophila and Dictyostelium. The HPA human nucleoplasmic staining is corroborative only because the antibody is flagged for possible cross-reactivity. No Q7L5Y6 hit was present in the production GO-CAM activity index.
+
+Falcon and the Perplexity fallback were unavailable. Manual research included the primary human assembly, structural and mutant studies, the plant complex and substrate studies, and the PAINT donor records.
