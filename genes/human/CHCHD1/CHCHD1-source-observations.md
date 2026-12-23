@@ -67,3 +67,11 @@ Workbook SHA-256: 10690847c50567e11055d474fbe265fe5d699384f38437acd95734f0a87a91
 IPR033620 — Small ribosomal subunit protein mS37, metazoan. Entry description from https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR033620/, retrieved 2026-12-20 (citation markup removed).
 
 This entry represents the small ribosomal subunit protein mS37 family (also know as CHCHD1 and MRPS37) found in Metazoa. These are mitochondrial ribosomal proteins with a role in mitochondrial protein synthesis.
+
+## Poly(A)-RNA capture screen
+
+Baltz et al. (PMID:22681889), supplementary Table S1, worksheet “identified proteins”, Excel row 534 (id 623, class II). Columns E, F and L contain the gene symbol, UniProt identifiers and functional group, respectively.
+
+CHCHD1 | Q96BP2;A6NJX6 | candidate mRNA binder
+
+[Publisher’s Table S1](https://ars.els-cdn.com/content/image/1-s2.0-S1097276512004376-mmc1.xls). Retrieved 2026-12-23. Workbook SHA-256 `9a41f6a82fb688fa3bd3437030c9ea6be460e2eafb85b532babb331fe577553e`.

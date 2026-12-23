@@ -8,10 +8,12 @@ All eleven Reactome rows concern inner-membrane-associated ribosomal particles. 
 
 ## Ontology and comparator checks
 
-There is no human Q96BP2 activity in the production GO-CAM index. The human mitochondrial translation module already contains the small subunit and MTIF3/MTIF2.
+There is no human Q96BP2 activity in the production GO-CAM index. The mitochondrial translation module records mS37 incorporation. Human GOA files for MRPS7, MRPS22, METTL15, METTL17, MCAT, MTIF2 and MTIF3 and the MTFMT review were checked at repository revision 89e0a17d2de3. The following comparisons use exact GO terms and separate imported records from review proposals.
 
-GO:0003735 falls under GO:0005198. Exact QuickGO counts for human Q96BP2 and mouse Q9CQA6 were 0 and 0.
+GO:0003735 is a child of GO:0005198 (structural molecule activity). MRPS7 and MRPS22 both carry GO:0003735 (structural constituent of ribosome). MRPS7 has IBA and ISS rows, and MRPS22 has IBA and an IDA from PMID:10938081. The mature small-subunit structure supports the same molecular function for mS37.
 
-GO:0180026 falls under GO:0042274. Exact QuickGO counts for human Q96BP2 and mouse Q9CQA6 were 0 and 0.
+Neither MRPS7 nor MRPS22 carries GO:0180026. METTL15, METTL17 and MCAT do; the two METTL15 IDA records cite PMID:35676484. GO:0180026 is under GO:0042274. In PMID:35676484, Fig. 3b and 3d–f, mS37 occupies the site vacated by RBFA. Cells lacking mS37 accumulate RBFA, lack monosomes in the gradient and show reduced mitochondrial protein synthesis. Loss of the final structural subunit can account for this phenotype. Whether mS37 promotes RBFA release independently of occupying its own site remains open.
 
-GO:0070124 falls under GO:0032543. Exact QuickGO counts for human Q96BP2 and mouse Q9CQA6 were 0 and 0.
+Neither MRPS7 nor MRPS22 carries GO:0070124. MTIF2 and MTIF3 carry this term, and the MTFMT review proposes it as a replacement for the factor that supplies the formylated initiator tRNA. GO:0070124 is under GO:0032543. Both structural comparators carry GO:0032543, as does CHCHD1. Itoh et al. inferred facilitated mtIF2 binding from the head conformation in Extended Data Fig. 12b. The knockout affected subunit maturation upstream of initiation. An assay comparing mtIF2 recruitment to otherwise mature small subunits would separate those effects.
+
+The human imaging data and the PAINT self-seed establish residence in the nucleoplasm. Whether mS37 performs a molecular activity there is unresolved. The matrix assignments on METTL17 and MCAT concern assembly factors. The mS37 studies examined isolated particles and subunits from lysed mitochondria; matrix localization has not been resolved independently here.
