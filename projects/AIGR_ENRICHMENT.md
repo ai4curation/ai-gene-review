@@ -20,11 +20,14 @@ of random reviewed rows (83,636 hits lost, against 33,420–39,443 for 10 random
 draws, across 17,743 external gene sets). The hits it removes are more general
 than the random draws remove: mean information content 5.53 (null 5.69–5.96), and
 35.7% are terms annotating more than 1,000 genes (null 29.0–33.8%). The cost is
-small but now measurable. Against 1,069 curated gene-set interpretations it lost
-28 of 1,033 expected CORE terms, against 2–17 for the random draws. About a
-third of those losses are terms the gene-set curators expected from induction
-("response to lipopolysaccharide", "response to type I interferon"), which the
-reviews do not count as function. A handful are review calls worth revisiting.
+small, now measurable, and almost entirely on terms the gene-set curators
+themselves mark `confirmatory`: true, but entailed by how the set was built, such
+as "response to lipopolysaccharide" for an LPS-stimulation signature. Against
+1,069 curated gene-set interpretations it recovered 1,558 of 4,222 confirmatory
+terms (base 1,617; random draws 1,589–1,602) and 71 of 170 `mechanistic` terms,
+the non-obvious processes that make an enrichment informative (base 70; random
+draws 70–73). Of the 35 expected CORE terms it lost, 33 are confirmatory. A
+handful of the rows behind them are review calls worth revisiting.
 
 `REMOVE` barely moves enrichment, because 96% of its rows are on terms annotating
 more than 1,000 genes and 95% are IPI `protein binding`, which the pipeline drops
@@ -60,7 +63,10 @@ gene sets are not ours, and nothing in them was used to make a review.
   compared with 10 nulls that drop the same number of other reviewed rows.
 - **Curated arm.** Sets with a curated GO interpretation score CORE recall (expected
   core process and component terms that come back significant) and nonspecific hits
-  (terms the curator labelled as noise).
+  (terms the curator labelled as noise). Each expected term also carries the gene-set
+  curator's `insight`: `confirmatory` (entailed by the set's construction, such as
+  its stimulus, recorded separately as a `chemical_perturbagen` context) or
+  `mechanistic` (not entailed; a genuine enrichment insight). Both are scored.
 - **Breadth arm.** 20,157 external sets in 15 collections, a per-set raw-p cutoff of
   0.05 / non-empty terms, tiered by review exposure (share of a set's genes that have
   a review). Lost hits are characterized by mean information content and the fraction
@@ -97,29 +103,48 @@ the corpus and kept its character.
 | drop over-annotated | 1,005 | 186 | 52,107 |
 | null (10), mean [range] | 1,025 [1,016–1,031] | 189 [186–191] | 54,472 [54,330–54,787] |
 | drop non-core | 937 | 145 | 40,540 |
-| null (10), mean [range] | 984 [979–994] | 173 | 49,680 |
+| null (10), mean [range] | 984 [979–994] | 173 [167–179] | 49,680 |
+
+Split by the gene-set curators' `insight` (all expected terms, any category):
+
+| variant | confirmatory recovered (of 4,222) | mechanistic recovered (of 170) |
+|---|---:|---:|
+| all GOA | 1,645 | 68 |
+| `aigr_base` | 1,617 | 70 |
+| drop over-annotated | **1,558** | **71** |
+| null (10), range | 1,589–1,602 | 70–73 |
+| drop non-core | 1,408 | 68 |
+| null (10), range | 1,507–1,538 | 66–71 |
 
 In November, with 128 sets, the over-annotation drop was indistinguishable from the
 null on CORE recall (206 vs 204–207). With 1,069 sets it is distinguishable: it
 loses CORE terms faster than random rows do, and removes nonspecific hits at the
-null's lowest rate. So the curated gold confirms that over-annotation pruning removes
-a lot, but does not by itself say that what it removes is noise. The breadth arm is
-the evidence that it is the general end of the ontology.
+null's lowest rate. The `insight` split locates the loss: it is on confirmatory
+terms, while mechanistic recall is unchanged (71 vs 70, inside the null's 70–73;
+with 170 mechanistic terms the arm cannot resolve a gain). So the curated gold says
+over-annotation pruning costs design-entailed terms and nothing measurable of the
+informative ones; the breadth arm is the evidence that what it removes is the
+general end of the ontology.
 
 ### Where the CORE losses come from
 
 `AIGR_ENRICHMENT/results/moa_core_loss_attribution.tsv` traces each of the 35 lost
 (set, CORE term) pairs to the over-annotated rows that removed it
-(`AIGR_ENRICHMENT/scripts/moa_core_loss_attribution.py`). They fall into three groups:
+(`AIGR_ENRICHMENT/scripts/moa_core_loss_attribution.py`). 33 of the 35 are
+`confirmatory`, one is `mechanistic` and one has no `insight`. They fall into three
+groups:
 
-1. **Induction treated as function (about 12 pairs).** Interferon and LPS
-   signatures expect `response to type I interferon` and
-   `response to lipopolysaccharide`. Those come from IEA rows such as FOS, CCR7,
+1. **The set's stimulus (about 12 pairs).** Interferon and LPS signatures carry
+   `response to type I interferon` and `response to lipopolysaccharide` as core,
+   confirmatory terms, alongside the stimulus as a context: the gene-set curators
+   already separate "the set is the response to X" from mechanism. Those come from IEA rows such as FOS, CCR7,
    EDN1 and LTA `response to lipopolysaccharide`, and from OAS2, OAS3 and OASL
    `type I interferon-mediated signaling pathway`, which reviewers marked
    over-annotated because the OAS proteins are interferon-induced effectors, not
-   part of the receptor-to-ISGF3 signalling pathway. The gene-set gold rewards
-   "is induced by X"; the reviews ask "does the product do X". For the OAS rows a
+   part of the receptor-to-ISGF3 signalling pathway. The disagreement is about the GO rows,
+   not the gene-set curation: the gene-set claim is true by construction, while the
+   gene-level rows that carry it are mostly expression-based IEA, which the
+   reviews judge is not something the product does. For the OAS rows a
    `MODIFY` to `response to type I interferon` or a defence-response term may be a
    better review action than over-annotation, and would keep the hit honestly.
 2. **Defensible calls the gold disagrees with.** CD4, CD8A and CD8B `T cell receptor
@@ -135,9 +160,11 @@ the evidence that it is the general end of the ontology.
 
 - Re-review group 3, and decide a convention for interferon-stimulated effectors
   carrying the interferon signalling-pathway term (group 1).
-- Add a curated-gold distinction between induction-defined expectations and
-  function-defined ones, so the curated arm stops scoring "response to X" losses
-  as recall failures for expression signatures.
+- Report the curated arm by `insight` in the genesets-rs scorer and null
+  comparison, not only as pooled CORE recall, which mixes design-entailed terms
+  with informative ones.
+- Grow the `mechanistic` labels: 170 terms are too few to resolve a gain from
+  over-annotation pruning, only to rule out a loss.
 - Score over-annotation by term class (`response to` chemical, broad signalling and
   transcription-regulation terms, generic components) to see which classes carry the
   breadth signal.
