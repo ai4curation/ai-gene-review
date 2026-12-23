@@ -23,3 +23,9 @@ Verified source-model fields from [RegPrecise regulon 16067](https://regprecise.
 ### Secondary-metabolite annotation adjudication
 
 Independent annotation-reviewer consultation identified both P. aeruginosa Fur/Q03456 and Np20/Zur/Q9HT74 among the PTHR33202 GO:1900376 seeds. The cached primary Discussion in [PMID:12426334](https://doi.org/10.1128/JB.184.23.6472-6480.2002) describes pleiotropic np20 mutant effects on pyocyanin and quorum-sensing transcription. This is not a simple Fur/Zur name mix-up. It does not establish conservation of the secondary-metabolite output in KT2440; the transferred pathway row is MARK_AS_OVER_ANNOTATED. No wrong-gene source defect or replacement with siderophore regulation is asserted. All nine original annotation payloads are preserved.
+
+## 2026-12-23 — PR review follow-up
+
+The original OpenScientist client handle was no longer present. A fresh authenticated status query for job 60bbee0d-403f-4ce7-92ba-089aba65e896 returned terminal `cancelled` on 2026-12-23 at approximately 23:04 UTC, and no provider report exists in the gene directory. No provider output was overwritten or fabricated, and no duplicate job was launched. The review is completed from the separately inspected primary and comparative sources, with acquisition limitations retained.
+
+The Q88RL0 DE/GN naming conflict is now exported as two PROBABLE/CHECK UniProt source-text queries under the UniProt reference review, rather than asserted as a confirmed wrong-gene transfer. The C114XXC117-X36-C154XXC157 motif supports a structural zinc site but is not alone a Zur-specific diagnostic. The biological description is separated from these source-provenance questions.

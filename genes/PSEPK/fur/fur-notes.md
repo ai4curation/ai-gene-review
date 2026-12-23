@@ -33,3 +33,17 @@ An additional cached lead, [PMID:19508285](https://pubmed.ncbi.nlm.nih.gov/19508
 ### Regulatory-level correction during final review
 
 The final independent review distinguished reporter output from mechanism: chromosomal bfr::rluc expression reporters establish positive Fur-dependent expression but do not resolve transcriptional versus post-transcriptional regulation. The sidecar now uses the explicit LinkML `gene_expression` level and `gene` targets, with `directness: unresolved`. The initial transcription-level draft is superseded before publication. Absence of a binding assay and absence of a resolved regulatory level are separate limitations.
+
+## 2026-12-23 — full-text adjudication of PR review
+
+### Zinc binding
+
+Q88DT9 has zero cysteines, excluding a tetracysteine site but not histidine/carboxylate zinc coordination. Lewin 2002 (PMID:12177338) reports chelatable/reconstituted zinc and argues against a tightly bound structural zinc ion. Pohl 2003 [PMID:12581348, Results: X-ray absorption spectroscopy and MicroPIXE analysis](https://onlinelibrary.wiley.com/doi/full/10.1046/j.1365-2958.2003.03337.x) instead reports retained zinc after iron exchange, describing a site that “cannot be exchanged by Fe(II)”. Jacquamet 2009 [PMID:19508285, Discussion: Assignment of the structural and regulatory sites in Fur and Fur-like proteins](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1365-2958.2009.06753.x) revises the original site assignments while retaining two distinct sites. The primary full texts were independently checked by the annotation reviewer and coordinator. These conflicting homolog results leave KT2440 physiological zinc occupancy unresolved; UNDECIDED records that uncertainty, not merely lack of access. Neither a surrogate-only conclusion nor physiological zinc binding is asserted.
+
+### Bacterioferritin reporter provenance
+
+[PMID:20562273 publisher full text](https://journals.asm.org/doi/10.1128/aem.00215-10), Methods/Mutant construction and Table 1, explicitly describes “Renilla luciferase (rluc)” reporters. It identifies SCH99/SCH109 as Fur-positive and SCH140/SCH144 as fur-deleted KT2440R derivatives. Results/Fig. 4 compares their expression. PMID:19047392 supplies earlier construction-method provenance, but the 2010 paper itself describes and uses these reporters. The unchanged local cache is abstract-only; assay details were verified against the accessible full text. Gene-expression level and binding directness remain unresolved.
+
+### Sequence and transfer checks
+
+The protected PTHR33202 entries/PAINT tables retained at the batch base revision support the distinct PTN002431809 (Fur) and PTN002431807 (PP_0119) grafts and the Q03456/Q9HT74 secondary-metabolite donor context. These source tables are read-only. Original annotation payloads are preserved rather than manually backfilling missing WITH/FROM into the older Fur seed.

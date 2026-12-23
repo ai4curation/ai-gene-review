@@ -53,12 +53,13 @@ def test_accept_destabilizing_rna_relationship(case, validator):
 
 
 @pytest.mark.parametrize('effect', ['activates', 'represses', 'unknown'])
-def test_unresolved_expression_level_record_and_snippet(case, validator, effect):
+@pytest.mark.parametrize('target_type', ['gene', 'operon'])
+def test_unresolved_expression_level_record_and_snippet(case, validator, effect, target_type):
     """Expression reporters need not resolve transcription versus RNA control."""
     data, review, metadata = copy.deepcopy(case)
     relationship = data['relationships'][0]
     relationship.update(regulatory_level='gene_expression', effect=effect)
-    relationship['target']['type'] = 'gene'
+    relationship['target']['type'] = target_type
     checker.check_structure(relationship, validator, 'RegulatoryRelationship')
     assert checker.check_record(data, review, metadata, validator)
 
