@@ -292,6 +292,7 @@ then edited by script. The method, the plans and a record of every row are in
 | Gene reviews: sixteen more batches (`g015` to `g030`), read on 2026-12-22 | 359 | 325, 13 of them by hand | 17, and 17 not read |
 | Gene reviews: twenty more batches (`g031` to `g050`), read on 2026-12-22 | 444 | 418, 24 of them by hand | 26 |
 | Gene reviews: twelve more batches (`g051` to `g062`), read on 2026-12-22 and 2026-12-23 | 271 | 258, 22 of them by hand | 13 |
+| Gene reviews: the last eleven batches (`g063` to `g073`), read on 2026-12-23 | 244 | 226, 17 of them by hand | 18 |
 | Family reviews: every disputed node assessment without a tree listing | 386 | 304, three of them by hand | 82 |
 
 An applied row quotes its own extract or listing in `supported_by` and says in its reason
@@ -381,7 +382,7 @@ checked against the release tree first, and the second against QuickGO (human HF
 not carry the row). `finish` now names such rows, and `needs-curator.yaml` counts them
 (`contradicted_and_left`, 0 today). That count covers a reading the verifier accepted
 whole. A contradiction whose drafted correction the verifier faulted is counted apart
-(`contradiction_disputed`, 29 today, below).
+(`contradiction_disputed`, 35 today, below).
 
 What the re-read leaves for a curator is in
 [`needs-curator.yaml`](tree-rereview/needs-curator.yaml): the rows below, and the 477
@@ -626,6 +627,56 @@ Twelve more batches were read on 2026-12-22 and 2026-12-23 in the same way: 271 
   `g058` on 2026-12-22. They ran again the next day from the readers' recorded answers,
   against dossiers regenerated and compared byte for byte with the ones the readers saw.
 
+### Batches g063 to g073
+
+The last eleven batches of the plan were read on 2026-12-23 in the same way: 244 rows in
+159 genes, 37 of *C. elegans* and 122 of budding yeast. With them every gene batch of
+the plan has been read.
+
+| Reading | Rows |
+|---|---:|
+| The verdict rests on something the tree cannot settle, and the tree contradicts nothing the review says | 150 |
+| The tree agrees with a placement argument | 70 |
+| The review states something about placement, relatedness or the seeds that the tree contradicts | 24 |
+
+- **The rates hold to the end.** In 24 of the 244 rows, one in ten, the review states
+  something about the tree that the tree contradicts, and the tree agrees with a
+  placement argument in nearly three in ten (70).
+- **Eighteen of the 24 are corrected.** The script corrected one reason. Seventeen rows
+  it left, because the claim was also in the summary or a source note or the row had no
+  reason, and those were corrected by hand after a check of each fact against the
+  release tree, and of seed names against UniProt
+  ([the rule](tree-rereview/README.md#what-the-script-will-not-do), with the list). The
+  verifier faulted the other six readings or their drafted corrections, which are
+  counted with the disputed contradictions above.
+- **In ten of the 17 the corrected seeds bear on the argument.** Six reviews had set the
+  gene apart from the seeds while an ortholog of the gene is one of them. Mouse Rab3a
+  is a seed for the endosome term that worm rab-3 `GO:0005768` called foreign to the
+  Rab3 clade; yeast RHB1, in the gene's own subfamily, is a plasma-membrane seed of
+  worm rheb-1 `GO:0005886`; human SLC18A3, the vesicular acetylcholine transporter and
+  the one-to-one ortholog, is a seed of the monoamine antiporter term of worm unc-17
+  `GO:0015311`; fission yeast arg82, also one-to-one, is a cytoplasm seed of yeast ARG82
+  `GO:0005737`; the three seeds of yeast ICL1 `GO:0005777` are fungal one-to-one
+  orthologs, where the review named plant and fungal enzymes; and three of the five
+  seeds of yeast URH1 `GO:0008477` share the gene's own branch. In four the seed the
+  review argued from is not the seed. Yeast CLB2 `GO:0007089` rests on fission yeast
+  cig2 and not on cdc13, and yeast MSI1 `GO:0070210` on fission yeast prw1 and not on
+  Ume1; yeast CLB5 `GO:0005815` has a G1/S cyclin among seeds the review called mitotic;
+  and the mouse seed of yeast IDP2 `GO:0005739` is Idh1, the cytoplasmic isozyme by
+  name, with an experimental mitochondrion annotation of its own. The corrected rows
+  say what the seeds are and keep the review's verdict and failure modes, and each run
+  record says for a curator what the correction does to the argument. These ten are
+  the rows of these batches a curator should look at first.
+- **Checking a name again finds wrong names.** The rat seed that the yeast CLB5 review
+  called a cyclin B is cyclin E1. The cdc13 that the yeast CLB2 review named as the one
+  seed is not a seed; the seed is cig2, its paralog by the tree. The Rab10 proteins that the worm rab-3
+  review listed among the node's members lie outside the node. The source entry of
+  worm sma-6 `GO:0007399` named the family root where the row's node is a Bilateria
+  node. The *Candida albicans* seed of yeast ICL1 is filed in the release tree under an
+  accession UniProt has since deleted, so the correction names it by its CGD id.
+- **The verifier.** It checked 164 of the 244 readings and faulted 26. Eight of those
+  rows were applied with the sentence it corrected, and 18 are left for a curator.
+
 ### Main's re-review of the rows marked REMOVE
 
 While this work was in review, main ran a re-review of its own
@@ -645,7 +696,7 @@ replace each other:
   rows this re-read has not read, main has judged 654 against the tree: 605 it upheld as
   `REMOVE` and 49 it moved to `MARK_AS_OVER_ANNOTATED`. The other 1,044 had then been read
   against the tree by nobody: 1,035 `MARK_AS_OVER_ANNOTATED` rows, and 9 `REMOVE` rows
-  newer than main's inventory. Batches `g015` to `g062` have since read 1,057 rows, 711 of
+  newer than main's inventory. Batches `g015` to `g073` have since read 1,301 rows, 850 of
   them `MARK_AS_OVER_ANNOTATED`.
 - **Rows only this re-read covers.** `MARK_AS_OVER_ANNOTATED` rows, the family node
   assessments, the quotes of adverse sentences, and the checks.
@@ -654,7 +705,7 @@ Whether a row main upheld should also quote its extract, or whether the check sh
 accept main's batch record as the tree evidence, is not decided here.
 
 The readers of the candidate gene batches and of the first four family batches ran on the
-session's model; the remaining family batches, the pilot and batches `g015` to `g062` ran on Opus. A trial of a smaller model as reader on
+session's model; the remaining family batches, the pilot and batches `g015` to `g073` ran on Opus. A trial of a smaller model as reader on
 two batches gave the same reading on 38 of 43 rows but missed four of the five rows where
 the review contradicts the tree, so it is not used.
 
