@@ -1,10 +1,15 @@
 ---
 title: "The Lipid Divide: enzymes that cross it"
-maturity: SCOPING
+maturity: IN_PROGRESS
 tags: [BIOLOGY_DOMAIN]
 species: [BACSU, ECOLI, METJA, METTH, AERPE, GEOSE, FLAJ1]
 genes: [egsA, pcrB, plsY, plsC, gpsA, carS]
 index_group: ARCHAEA
+manifest:
+  artifacts:
+    - href: https://claude.ai/artifact/859ttjbyxYTq9LBUBoCtM7
+      title: Project brief
+      description: AI generated
 ---
 
 # The Lipid Divide: enzymes that cross it
@@ -244,3 +249,41 @@ Two modules have been built for this project:
   stereo-neutral parent terms?
 - How do PAINT nodes for G1PDH (and for GGGPS/PcrB) handle the bacterial
   members? Is the function placed at a node that includes both domains?
+
+## Handoff: threads left open
+
+Recorded 2026-12-23, when Parts A and B were complete and the project paused.
+Nothing here is blocked; each item is a decision or a piece of work not yet
+done. Listed roughly in the order that would unblock the most.
+
+1. **The archaeal comparators in Part C are unreviewed.** METTH `P72010` and
+   AERPE `Q9YER2` (archaeal G1P dehydrogenases), ECOLI gpsA `P0A6S7` (the G3P
+   comparator), METJA carS `Q58995`. Until these are done the project has
+   audited one side of the divide while using the other side's annotation
+   conventions as an unexamined reference. This is the main gap.
+2. **The four ontology questions are drafted but not filed with GO.** They are
+   listed under Plan step 5 above. Filing them is independent of any further
+   gene review.
+3. **The donor-enzyme question cuts both ways and should be settled before more
+   reviews depend on it.** PcrB was denied `GO:0042158` on the participation
+   test, but UppS and human/DPM1 carry the analogous terms for processes they
+   only supply. Either those are over-annotations or the test was applied too
+   strictly to PcrB. The comparator sweep established that a convention exists;
+   it did not establish which side of it is right. Whichever way it resolves,
+   it is a cross-cutting ruling rather than a lipid-divide one.
+4. **A G1P/G3P backbone-choice module is still unbuilt.** It is the piece that
+   would connect the two existing modules, and it needs the Part C reviews
+   first.
+5. **Four enzymes central to the paper still have no reviewable entry**
+   (see "Deferred" above). Of these the archaeal cardiolipin synthase of
+   Exterkate et al. 2021 is the most interesting: it makes ether, ester and
+   mixed cardiolipins, so it is the best single candidate for an enzyme that
+   genuinely straddles the divide rather than sitting on one side of it.
+6. **Whether the taxon-shaped mis-annotation is systematic is untested.** The
+   confirmed PANTHER mis-mapping on A5FJK8 is one case, which is an anecdote
+   rather than evidence of a pattern. Testing the hypothesis would need a sweep
+   over the G1PDH and GGGPS families, not a per-gene review, and it would
+   either support or retire the framing in "Why this matters for GO" above.
+
+A reader's summary of the project to this point, including both figures, is
+linked as the project brief in this page's frontmatter.
