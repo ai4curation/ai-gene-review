@@ -22,8 +22,8 @@ Key findings:
 
 Decisions worth a second look:
 - GO:0071880 adenylate cyclase-activating adrenergic receptor signalling (IBA, node PTN001205212 seeded only by
-  beta-adrenergic receptors) marked over-annotated without the phylo extract (PANTHER data blocked); validation
-  warns `missing_tree_evidence`.
+  beta-adrenergic receptors) left UNDECIDED: it looks over-propagated, but the PANTHER tree is unreachable,
+  so the node placement could not be checked (same handling as ADRA1A/ADRA1B/ADRA1D).
 - GO:0006874 calcium homeostasis (TAS review) marked over-annotated; PLC-activating signalling kept non-core.
 - RAMP1/2/3 and NOTCH2NLC protein-binding rows removed under the protein-binding policy.
 
