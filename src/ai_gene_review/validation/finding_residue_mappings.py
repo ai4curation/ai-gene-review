@@ -149,7 +149,7 @@ def main(argv: list[str] | None = None) -> int:
         acc
         for path in paths
         if "residue_mappings" in (text := path.read_text())
-        for acc in residue_position_accessions(yaml.safe_load(text), under="residue_mappings")
+        for acc in residue_position_accessions(yaml.load(text, Loader=_Loader), under="residue_mappings")
     )
     counts = {o.value: 0 for o in ClaimOutcome}
     reviews = 0
