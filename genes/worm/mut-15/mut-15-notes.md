@@ -48,3 +48,13 @@ Direct NYN-1 and MUT-16 interfaces, and the claim that MUT-15 binding licenses R
 come from a 2026 reconstitution preprint (Busetto et al., DOI 10.64898/2026.09.04.749402) with no
 PMID, no PDB deposition and no IMEx curation. They are recorded as leads only; no annotation
 action rests on them. RNA binding is untested rather than refuted.
+
+The run's decision table also raises two leads outside this gap's aspect, and they were
+considered and left out of the review deliberately. GO:0035194 regulatory ncRNA-mediated
+post-transcriptional gene silencing (BP, offered as an IMP lead) rests on the same RNAi and
+22G-siRNA requirement that the existing NEW GO:0030422 siRNA processing row already carries,
+so adding it would be redundant rather than new coverage. A GO:0032991 protein-containing
+complex term, or a CPUG/Mutator-complex child, is marked "Consider" on the strength of
+MUT-15 being a stoichiometric subunit of the reconstituted five-subunit complex - but that
+stoichiometry comes from the same unreviewed preprint as the interface claims, so it is held
+back for the same reason. This gap is MF_DARK, so neither belongs in its boundary either way.
