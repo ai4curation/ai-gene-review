@@ -7,3 +7,5 @@ The 2016 screen includes the complete locus identifier Tb927.9.9060 and the name
 Billington et al. Supplementary Data 2, TableS3 A4561, links the current and older identifiers. N4561 and Y4561 report cytoplasmic puncta for the C- and N-terminal fusions. The table does not identify an organelle or a particular kind of RNA granule. Neither fusion was classified as faint. [Atlas workbook](https://pmc-oa-opendata.s3.amazonaws.com/PMC9981465.1/41564_2022_1295_MOESM2_ESM.xlsx)
 
 Manual research used Q38E83, both locus identifiers, LSM12, PBP1 and MKT1. Falcon and Perplexity were unavailable. T. brucei has PAINT coverage elsewhere. An Sm fold by itself does not establish a conserved role in the lineage-specific MKT1 assembly.
+
+The WITH/FROM accession Q57UZ7 has the recommended name PAB1-binding protein 1, gene symbol PBP1 and ORF name Tb927.8.4540. Table 1 of the interaction study also identifies PBP1 at this locus. [UniProt record](https://rest.uniprot.org/uniprotkb/Q57UZ7.txt) · [Primary interaction study](https://pubmed.ncbi.nlm.nih.gov/24470144/)
