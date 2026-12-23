@@ -8,10 +8,11 @@ For each row of remap/*.tsv (excluding *.input.tsv):
   * proposed_action must be one of REPLACE, REMOVE, UNDECIDED, OVER_ANNOTATED
     (gain-of-function-only evidence: not carried forward to any replacement);
   * reference_section_type, if set, must be a ManuscriptSection value, and TITLE
-    or ABSTRACT must match where the quote actually sits in the cached record
-    (cached full texts carry no internal headings, so body quotes stay blank);
-  * source_defect_cause, if set, must be a SourceDefectCauseEnum value (see
-    docs/source_defects.md).
+    or ABSTRACT must match where the quote actually sits in the cached record;
+    it may be blank only for a quote outside the title and abstract (cached full
+    texts carry no internal headings, so body quotes stay blank);
+  * source_defect_cause, if set, must be one or more ";"-separated
+    SourceDefectCauseEnum values (see docs/source_defects.md).
 
 Usage: uv run python projects/NEURAL_CREST_FORMATION_OBSOLETION/check_remap.py [files...]
 """
@@ -28,7 +29,7 @@ import yaml
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 NTR = {"neural plate border formation", "neural crest progenitor maintenance"}
 ACTIONS = {"REPLACE", "REMOVE", "UNDECIDED", "OVER_ANNOTATED"}
-_ENUMS = yaml.safe_load(open(ROOT / "src/ai_gene_review/schema/gene_review.yaml"))["enums"]
+_ENUMS = yaml.safe_load((ROOT / "src/ai_gene_review/schema/gene_review.yaml").read_text())["enums"]
 SECTIONS = set(_ENUMS["ManuscriptSection"]["permissible_values"])
 DEFECT_CAUSES = set(_ENUMS["SourceDefectCauseEnum"]["permissible_values"])
 _cache = {}
@@ -107,8 +108,11 @@ def check(path):
             print(f"ERROR {where}: reference_section_type {sec!r} not a ManuscriptSection"); errors += 1
         elif sec in ("TITLE", "ABSTRACT") and quote and quote_section(ref, quote) != sec:
             print(f"ERROR {where}: quote is not in the {sec} of the cached record"); errors += 1
-        if err and err not in DEFECT_CAUSES:
-            print(f"ERROR {where}: source_defect_cause {err!r} not a SourceDefectCauseEnum value"); errors += 1
+        elif not sec and quote and quote_section(ref, quote):
+            print(f"ERROR {where}: quote is in the {quote_section(ref, quote)} but reference_section_type is blank"); errors += 1
+        for cause in filter(None, err.split(";")):
+            if cause not in DEFECT_CAUSES:
+                print(f"ERROR {where}: source_defect_cause {cause!r} not a SourceDefectCauseEnum value"); errors += 1
     print(f"{path}: {len(rows)} rows, {errors} errors")
     return errors
 

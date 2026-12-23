@@ -46,9 +46,9 @@ def reviewed_rows():
         rv = match.get("review") or {}
         repl = rv.get("proposed_replacement_terms") or []
         action = {"MODIFY": "REPLACE", "UNDECIDED": "UNDECIDED", "REMOVE": "REMOVE", "MARK_AS_OVER_ANNOTATED": "OVER_ANNOTATED"}.get(rv.get("action"), "REPLACE")
-        sd = next(iter(rv.get("source_defects") or []), {})
+        defects = rv.get("source_defects") or []
         # a recorded source defect quotes the misread text; show that, as the batch rows do
-        quotes = (sd.get("supported_by") or []) + (rv.get("supported_by") or [])
+        quotes = [q for sd in defects for q in sd.get("supported_by") or []] + (rv.get("supported_by") or [])
         quote = next((s for s in quotes if str(s.get("reference_id", "")).startswith("PMID:")), {})
         out.append({
             "group": "R_reviewed_in_repo", "gene_product_id": r["GENE PRODUCT ID"], "symbol": sym,
@@ -62,7 +62,7 @@ def reviewed_rows():
             "source_checked": "GENE_REVIEW",
             "reference_section_type": quote.get("reference_section_type")
             or quote_section(quote.get("reference_id", ""), quote.get("supporting_text", "")) or "",
-            "source_defect_cause": sd.get("cause", ""),
+            "source_defect_cause": ";".join(dict.fromkeys(sd["cause"] for sd in defects if sd.get("cause"))),
         })
     return out
 

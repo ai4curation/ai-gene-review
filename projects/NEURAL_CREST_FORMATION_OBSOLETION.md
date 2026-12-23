@@ -126,7 +126,11 @@ annotation that clears our own evidence bar, so none goes into the request.
   upregulation proceed normally in Tspan18-deficient cells". That cells are
   held back is shown only by extending Tspan18 expression. GO:0090301 is
   currently is_a GO:0010719, so its EMT sense would naturally land on this
-  term. We will propose it once a loss-of-function case exists.
+  term. We will propose it once a loss-of-function case exists. The claim the
+  TSPAN18 knockdown does support, maintenance of Cad6B protein without a change
+  in its mRNA, is not a crest-formation claim and is not remapped here. There is
+  no chicken TSPAN18 review in this repo yet, so it has no other home; a review
+  of that gene should take it up.
 
 - **Regulation of neural crest cell migration (general).** GO has only the
   cardiac outflow-tract version (GO:1905310 and children), not a general
@@ -319,7 +323,11 @@ an essential regulator of neural crest specification" [PMID:27716508] and
 heart and neck organs" [PMID:17685487]. The hes4-a NOT row carries a
 `source_defects` entry (WRONG_QUALIFIER, cause OVERINTERPRETED_RESULT) in its
 gene review, and `merge_remap.py` copies the cause into the table. These five
-are the first entries for a report to UniProt and MGI. The overexpression-only
+are the first entries for a report to UniProt and MGI. Only the hes4-a case
+reaches `just export-source-defects`, because only hes4-a has a gene review
+here; the other four exist only as this table column, which the exporter does
+not read and which carries no `confidence`. They need adding by hand when the
+report is assembled, or gene reviews for KLHL12, PEF1, PDCD6 and mouse Chrd. The overexpression-only
 rows (zic2-a, zic4, TSPAN18) and the expression-only rows (grem1, Id2) are
 candidates for OVERINTERPRETED_RESULT but are not marked yet.
 
