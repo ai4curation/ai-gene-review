@@ -29,8 +29,11 @@ and works in soluble form as part of a heterodimeric ligand (PMID:7681218, PMID:
 - Core: CNTF receptor activity (in the CNTF receptor complex, external side of plasma membrane, CNTF
   signalling) and cytokine binding of CLCF1 (CNTFR-CLCF1 complex).
 - IBA IL-11 receptor activity and IL-11 binding (node PTN002745550, seeded by IL11RA and mouse
-  Il11ra1) MARK_AS_OVER_ANNOTATED, and the GO_REF:0000108 IL-11 signalling row derived from them:
-  CNTFR's ligands are CNTF, CLCF1 and humanin. Tree not read, so the node is not argued.
+  Il11ra1) UNDECIDED: CNTFR's ligands are CNTF, CLCF1 and humanin, and no study reports IL-11
+  binding, but the PANTHER tree could not be read, so where the node sits relative to the IL11RA
+  and CNTFR lineages is unknown and an IBA is not overruled without it. Needs a `just phylo` run.
+  The GO_REF:0000108 IL-11 signalling row derived from them stays MARK_AS_OVER_ANNOTATED on its own
+  evidence (nothing places CNTFR in IL-11 signalling).
 - IBA positive regulation of cell population proliferation MARK_AS_OVER_ANNOTATED: the only CNTFR
   proliferation study shows inhibition of OPC proliferation.
 - Bare protein binding: rows with CNTF partners MODIFY to GO:0070119, CLCF1 partners to
@@ -45,7 +48,8 @@ and works in soluble form as part of a heterodimeric ligand (PMID:7681218, PMID:
 
 ## Source defects
 
-- PAINT node PTN002745550 propagates IL-11 receptor activity and IL-11 binding to CNTFR; worth a
-  PAINT check (candidate IRD below the IL11RA/CNTFR split). Not confirmed against the tree.
+- PAINT node PTN002745550 propagates IL-11 receptor activity and IL-11 binding to CNTFR; the node
+  may span both the IL11RA and CNTFR lineages. Worth a PAINT check once the tree can be read
+  (candidate IRD on the CNTFR branch if so). Not confirmed against the tree.
 - GO:0019898 (TAS, PMID:1648265) should be the external side of the plasma membrane for a
   GPI-anchored protein.

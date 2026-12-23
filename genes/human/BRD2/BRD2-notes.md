@@ -29,8 +29,10 @@ reads acetylated STAT3 (mouse, PMID:28262505) and compartmentalises active chrom
 
 - Core: H4K12ac and H4K5ac reader activities on chromatin, in regulation of Pol II transcription
   and transcription elongation-coupled chromatin remodeling.
-- Serine/threonine kinase activity (IDA 1996, and the BET-node IBA) MARK_AS_OVER_ANNOTATED: no
-  kinase domain; activity in immunoprecipitates; UniProt lists no catalytic activity.
+- Serine/threonine kinase activity (IDA 1996) MARK_AS_OVER_ANNOTATED: no kinase domain; activity
+  in immunoprecipitates; UniProt lists no catalytic activity.
+- The BET-node IBA for the same term (PTN002914388) UNDECIDED: same caveats on the seeds, but the
+  PANTHER tree could not be read and an IBA is not overruled without it; needs a `just phylo` run.
 - Spermatogenesis (TAS, mouse expression study) MARK_AS_OVER_ANNOTATED.
 - Chromatin remodeling (IBA) and regulation of DNA-templated transcription (ARBA) TOO_GENERAL.
 - Protein binding: histone H4 row MODIFY to the H4K12ac/H4K5ac reader terms; RUNX3 row REMOVE.

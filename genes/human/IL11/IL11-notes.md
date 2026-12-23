@@ -35,7 +35,9 @@ signalling in NASH [PMID:33397952 "Autocrine IL11 activity causes hepatocyte dea
 - GO:0001960 and GO:0060302 (NAS, PMID:37985757) REMOVE: they describe the engineered IL-11
   Mutein antagonist, not the native cytokine.
 - Five bare protein-binding rows REMOVE (MAGEA11 x3, S100P, UBQLN2).
-- Cytoplasm (IBA, IEA from mouse) MARK_AS_OVER_ANNOTATED: secreted cytokine; tree not read.
+- Cytoplasm IBA (node PTN002704120) UNDECIDED: secreted cytokine with a signal peptide, but the
+  PANTHER tree could not be read and an IBA is not overruled without it; needs a `just phylo` run.
+- Cytoplasm IEA (GO_REF:0000107, from mouse) MARK_AS_OVER_ANNOTATED: secreted cytokine.
 - GO:0045444 fat cell differentiation MODIFY to GO:0045599 negative regulation (AGIF inhibits
   adipogenesis).
 - Two NOT rows from porcine endothelial cells (PMID:16034134) MARK_AS_OVER_ANNOTATED: true for the
