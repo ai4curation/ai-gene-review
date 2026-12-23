@@ -10,6 +10,8 @@ On 2026-12-21, QuickGO returned mouse Q0VFX2 IDA microtubule binding, IMP sperm 
 
 **Checked primary-source passages.** The Figure 1E legend in PMID:27965440 identifies the construct and compartment: “Localisation of CFAP157-GFP protein at the basal body of IMCD3 cells”. Figure 2A used HA-tagged CFAP157ΔPEST in a co-immunoprecipitation assay. In the corresponding Results, the authors describe “A direct or indirect interaction of CFAP157 with tubulins and CEP350”. This distinguishes associations in lysate from binding to a microtubule polymer.
 
+Weidemann et al., Results for Figure 1F: “Consistently, GFP-labelled CFAP157 expressed in Xenopus embryos … multiciliated epidermal cells, … basal bodies”. The tagged protein in Xenopus epidermis overlapped with γ-tubulin. Results for Figure 2A: “Co-immunoprecipitation assays using CHO cells … CFAP157 with TUBA4A, TUBB5 and CEP350”. This was a lysate co-immunoprecipitation in transfected cells.
+
 HPA v24 lists the following multiplex readouts for HPA021786 in fallopian tube (channel names and values transcribed in display order).
 
 | Channel | Antibody overlap |
