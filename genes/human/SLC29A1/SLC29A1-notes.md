@@ -75,3 +75,16 @@ non-core (xenobiotic transport) / over-annotation (xenobiotic metabolism).
 - Synapse CC (presynapse/postsynapse, IEA): KEEP_AS_NON_CORE (plausible CNS
   location, rodent-ortholog electronic).
 - Blood-brain barrier transport GO:0150104 (NAS): KEEP_AS_NON_CORE.
+
+## Ontology verifications (2026-12-20)
+
+- GO:0015395 "nucleoside transmembrane transporter activity, down a concentration
+  gradient" — confirmed via OLS as a live, non-obsolete term with that exact label.
+  This is the core equilibrative MF asserted for ENT1 (NEW, IC), capturing the
+  Na+-independent facilitated-diffusion mechanism that distinguishes it from the
+  REMOVEd GO:0015389 Na+-symporter term.
+- Nicotinamide transport proposed term: the natural parent GO:0042887 "amide
+  transmembrane transporter activity" is **obsolete** (confirmed via OLS), so the
+  proposed_parent is kept at GO:0022857 (transmembrane transporter activity).
+  Supporting evidence for the nicotinamide activity: Rhea:RHEA:86679 and
+  PubMed:39885119.
