@@ -1,6 +1,7 @@
 """Print the four transporter rows of Thompson et al. (2019), Table S1."""
 import csv
 import hashlib
+import sys
 from io import StringIO
 from urllib.request import urlopen
 
@@ -14,9 +15,12 @@ def main():
         data = stream.read()
     if hashlib.sha256(data).hexdigest() != SHA256:
         raise ValueError("The published table differs from the reviewed version.")
-    for row in csv.DictReader(StringIO(data.decode())):
-        if row["gene"] in LOCI:
-            print(row["gene"], *(row[k] for k in ("D-Lysine", "L-Lysine", "5-AVA", "Glucose")), sep=" | ")
+    rows = csv.reader(StringIO(data.decode()))
+    writer = csv.writer(sys.stdout, lineterminator="\n")
+    writer.writerow(next(rows))
+    for row in rows:
+        if row[0] in LOCI:
+            writer.writerow(row)
 
 
 if __name__ == "__main__":
