@@ -9,6 +9,8 @@ Class	Protein.ID	RefSeq	Offical gene symbol	Uniprot	Functional Group
 II	IPI00464999	NP_071353	HEATR6	Q6AI08;Q0VD96	candidate mRNA binder
 ```
 
+The Results define the class II threshold as “a 3-fold enrichment in two experiments (class II)”. Figure 4C reports the individual tests on BTF3, C16orf80 and PRDX1. [Baltz et al., Results and Figure 4](https://www.sciencedirect.com/science/article/pii/S1097276512004376)
+
 ## RBPbase study-specific entries
 
 The three excerpts below reproduce columns A (symbol), B (gene ID) and the indicated study column from worksheet 1 of each RBPbase workbook. Each uses the experiment performed in that species. Study identifiers and short names were checked against the [RBPbase study index](https://apps.embl.de/rbpbase/data/RIC_STUDIES.Rda) (SHA-256 `9b84664f080b9cf5a3128c48a05e2e078605829ac174872c1e08985422f6398a`). These entries index the published experiments and do not constitute independent replication of them.
