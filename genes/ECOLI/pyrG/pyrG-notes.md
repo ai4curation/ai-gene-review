@@ -25,7 +25,7 @@ publications (mostly abstract-only) and the UniProt record.
 ## Annotation decisions
 
 - GO:0019856 pyrimidine nucleobase biosynthetic process (IBA) is MODIFY to GO:0044210, consistent
-  with the PTHR11550 family review (WRONG_NODE term at PTN000167473) and the URA7/URA8 reviews.
+  with the PTHR11550 family review (TERM_SUPERSEDED at PTN000167473) and the URA7/URA8 reviews.
 - Generic oligomerisation terms (identical protein binding, protein-containing complex, protein
   homotetramerization) kept as non-core.
 - No PAINT IRD/IKR loss on the lineage (`just paint-losses ECOLI pyrG`).
