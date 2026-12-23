@@ -29,3 +29,12 @@ QuickGO returned 22 source records on 2026-12-21. The deposited QuickGO TSV incl
 | UniProtKB:Q01459!237989730 | GO:0005576 | PMID:16502470 | part_of(UBERON:0001914) |
 
 The inspected ARBA00027452 condition set matches Metazoa together with IPR001223 and IPR001579. These GH18 signatures identify a catalytic family. They cannot distinguish turnover of polymeric chitin from turnover of the chitobiose core of an N-glycan.
+
+## Primary assay and module comparators
+
+Asada et al. (PMID:16794344, doi:10.1271/bbb.60183) identify the enzyme separately in the two figure legends.
+
+- Figure 1: “Anomeric Products Formed by Chicken Chitobiase from Hydrolysis of Chitopentaose.”
+- Figure 2: “Kinetic Analysis of Chitooligosaccharide Hydrolysis by Recombinant Human Chitobiase.”
+
+Release 19.0 places human MAN2B2 (UniProtKB:Q9Y2E5, HGNC:29623) at leaf AN246 of PTHR11607, in subfamily SF28. This independently verifies the next enzyme in the module against the family tree.
