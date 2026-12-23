@@ -73,17 +73,21 @@ def _schema_errors(data: dict) -> list[str]:
     return [r.message for r in report.results]
 
 
-@pytest.mark.parametrize("cause", ["BACKGROUND_CLAIM_CURATED", "OVERINTERPRETED_RESULT"])
+@pytest.mark.parametrize(
+    "cause", ["BACKGROUND_CLAIM_CURATED", "OVERINTERPRETED_RESULT"]
+)
 def test_misreading_causes_validate(cause: str):
     """Both misreading causes pass strict schema validation, section included."""
     assert not _schema_errors(_review(_defect(cause=cause)))
 
 
-@pytest.mark.parametrize("cause", ["BACKGROUND_CLAIM_CURATED", "OVERINTERPRETED_RESULT"])
+@pytest.mark.parametrize(
+    "cause", ["BACKGROUND_CLAIM_CURATED", "OVERINTERPRETED_RESULT"]
+)
 def test_misreading_causes_in_model(cause: str):
-    """The generated model accepts both causes."""
+    """The generated model accepts both causes (stored as their string values)."""
     sd = SourceDefect(**_defect(cause=cause))
-    assert str(sd.cause.value if hasattr(sd.cause, "value") else sd.cause) == cause
+    assert sd.cause == cause
 
 
 def test_unknown_cause_rejected():
