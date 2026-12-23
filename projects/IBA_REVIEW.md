@@ -1075,7 +1075,7 @@ as a secondary function.
 - **ALDH1L1 (rat)** — `GO:0005739` (mitochondrion): UniProt names it *Cytosolic 10-formyltetrahydrofolate dehydrogenase* with `SUBCELLULAR LOCATION: Cytoplasm, cytosol` and a cytosol IDA. Mitochondrial one-carbon oxidation is the job of the distinct paralog **ALDH1L2**.
 - **HMGCS2 (rat)** — `GO:0010142` (farnesyl-PP biosynthesis, mevalonate pathway): a **paralog-pathway conflation**. The IBA comes from a PANTHER node (PTN000222418) that lumps the HMGCS paralogs. The cytosolic paralog **HMGCS1** feeds mevalonate→FPP→sterol/isoprenoid synthesis; mitochondrial HMGCS2's HMG-CoA is cleaved by HMG-CoA lyase to acetoacetate (ketogenesis). The shared HMG-CoA-synthase *reaction* is correctly classified under mevalonate biosynthesis (UniProt UniPathway tag), but assigning HMGCS2 to **FPP/isoprenoid** biosynthesis follows the wrong paralog's flux — an over-annotation. *(Nuance: the enzymatic step is real, so this is paralog over-annotation, not a fabricated activity.)*
 - **PEX2 (human)** — `GO:0016593` (Cdc73/Paf1 complex): PEX2 is a peroxisomal RING E3 ligase for PEX5 retrotranslocation (UniProt) and has no role in RNA Pol II transcription elongation, so membership in the Cdc73/Paf1 complex is clearly wrong. *(Caveat: the cause is unconfirmed — the IBA WITH/FROM is a PANTHER node, not a PAF1 gene. A legacy synonym collision — PEX2's old name "PAF1"/Peroxisome Assembly Factor 1 vs the unrelated transcription factor PAF1 — is a plausible but unverified explanation.)*
-- **CIRBP (human)** — `GO:0005681` (spliceosomal complex) + `GO:0000398` (mRNA splicing, via spliceosome): the cold-inducible RNA-binding protein CIRBP shares only the N-terminal RRM with the transformer-2/RBMX splicing factors that anchor these terms. PANTHER PAINT shows the splicing IBD sits at ancestral node **PTN000391532** (seeded by TRA2A, TRA2B, RBMX, *Drosophila* tra2, rat Tra2 — all bona fide splicing factors), while CIRBP's own subfamily node **PTN008729690** carries only `mRNA binding`. CIRBP has no experimental splicing evidence; its function is 3'-UTR binding, mRNA stabilization and translational control. A non-enzyme instance of complex-membership over-transfer across a functional-divergence boundary. *(See Featured Example and `interpro/panther/PTHR48034/PTHR48034-review.md`.)*
+- **CIRBP (human)**: `GO:0005681` (spliceosomal complex) and `GO:0000398` (mRNA splicing, via spliceosome). The splicing IBDs sit at **PTN000391532** (374 leaves), seeded by TRA2A, TRA2B, RBMX, *Drosophila* tra2 and two rat genes of the RBMX group (Rbmx, RGD:1565256, and Rbmxl1, RGD:1306751). CIRBP is not outside the seeded part of the tree: the CIRBP and RBM3 clade **PTN008483167** (45 leaves) is the sister of the RBMX clade and is nested among the seeds, so this is not a node-placement problem for CIRBP. The rows are flagged on doubt about the subfamily itself, which is well studied and has no experimental splicing evidence; its known functions are 3'-UTR binding, mRNA stabilization and translational control. (PTN008729690, named in earlier versions of this entry as the CIRBP subfamily node, is the PTHR48034 family root and carries the `mRNA binding` IBD.) *(See Featured Example.)*
 - **Lesson**: complex membership, compartment, and downstream pathway are not conserved across paralogs even when the fold/reaction is; verify the protein actually occupies the annotated complex/compartment and that its product reaches the annotated pathway.
 
 ### 11. Substrate Over-Propagation From a Multi-Specificity Enzyme Family
@@ -1555,35 +1555,39 @@ The IBA inference of "transmembrane transporter activity" comes from propagating
 
 See detailed family analysis: `interpro/panther/PTHR10314/PTHR10314-notes.md`
 
-### CIRBP (PTHR48034) - Splicing Terms Over-Propagated to a Cold-Shock mRNA-Stability Subfamily
+### CIRBP (PTHR48034) - Splicing Terms on a Cold-Shock mRNA-Stability Subfamily Nested Among the Seeds
 
-**Species**: human (Q14011); applies equally to the RBM3/CIRBP branch (mouse Cirbp P60824, RBM3, *Xenopus* cirbp-a)
-**Status**: COMPLETE
+**Species**: human (Q14011); applies equally to the RBM3/CIRBP clade (mouse Cirbp P60824, RBM3, *Xenopus* cirbp-a)
+**Status**: COMPLETE (re-read against the tree in the 2026-11-24 pass, batch record `projects/IBA_REVIEW/overannotated-2026-11-24/batches/batch-H17.yaml`)
 **Family**: PTHR48034 (RNA-binding motif / RBM; InterPro IPR050441)
 
 **IBA Annotations Flagged**:
 | Term | Issue | Action |
 |------|-------|--------|
-| GO:0000398 mRNA splicing, via spliceosome | No splicing evidence for CIRBP; seeded by transformer-2/RBMX splicing factors | MARK_AS_OVER_ANNOTATED |
-| GO:0005681 spliceosomal complex | CIRBP is not a spliceosome component; co-purification only | MARK_AS_OVER_ANNOTATED |
+| GO:0000398 mRNA splicing, via spliceosome | No splicing evidence for any CIRBP or RBM3 protein; doubt on the subfamily, not a node-placement error | MARK_AS_OVER_ANNOTATED |
+| GO:0005681 spliceosomal complex | CIRBP is not a recognized spliceosome component; co-purification only | MARK_AS_OVER_ANNOTATED |
 
-**Lesson**: PTHR48034 is a heterogeneous RRM family that lumps two functionally divergent groups sharing only the N-terminal RRM: (i) **transformer-2/RBMX/SR-type splicing regulators** (RS-domain C-terminus) and (ii) **cold-inducible mRNA-stability/translation proteins** CIRBP and RBM3 (glycine-rich/RGG C-terminus). The splicing terms are real for group (i) but were propagated across the divergence boundary into group (ii). This is the RNA-biology analogue of the arnF case — homology correctly identifies the fold, but the annotation does not track the functional split (pre-mRNA splicing → mRNA stabilization/translational control). CIRBP's verified activities are 3'-UTR binding (IDA: RPA2, TXN), mRNA stabilization, and translational control, with stress-granule recruitment — none of which is splicing.
+**Lesson**: An earlier version of this entry described the splicing terms as crossing a divergence boundary from a splicing group into a separate cold-shock group, and named PTN008729690 as the CIRBP subfamily node. Neither holds on the tree. PTN008729690 is the family root (406 leaves), and the CIRBP and RBM3 clade is nested among the splicing seeds, with the RBMX clade as its sister. No move of the IBD towards its seeds would take the terms off CIRBP. What is left is doubt on a well-studied subfamily: no CIRBP or RBM3 protein in human or mouse carries an experimental splicing or spliceosome annotation, and CIRBP's verified activities are 3'-UTR binding (IDA: RPA2, TXN), mRNA stabilization and translational control, with stress-granule recruitment. That is a weak ground (TARGET_DOUBT), and KEEP_AS_NON_CORE is the alternative reading. The general point is to locate the target on the tree before calling a propagation a mis-grouping; a WITH/FROM list that names only paralogs does not show that the target lies outside the seeded clade.
 
-**Root Cause Analysis** (PANTHER PAINT, `interpro/panther/PTHR48034/PTHR48034-paint.tsv`):
-1. Splicing IBD is anchored at **internal node PTN000391532**, seeded *only* by splicing factors: `GO:0000398` from TRA2A (Q13595), TRA2B (P62995), *Drosophila* tra2 (FBgn0003742), rat Tra2 (RGD:1306751, RGD:1565256); `GO:0005681` from TRA2B (P62995), RBMX (P38159), rat Tra2 (RGD:1306751).
-2. The node's annotations descend as IBA to **all** descendants, including the cold-shock branch.
-3. CIRBP's own subfamily node **PTN008729690** carries only `GO:0003729` mRNA binding (and lists CIRBP, Q14011, as a seed) — the correct, generic call.
-4. CIRBP's GOA WITH/FROM names the source node explicitly: `PANTHER:PTN000391532|...|UniProtKB:P62995|UniProtKB:Q13595` — a textbook case of mis-grouping revealed by the WITH/FROM column (pattern 12).
-5. PAINT already prunes other branches of this family (node PTN001924395 carries IRD/NOT records blocking `GO:0003729`, `GO:0000381`, `GO:0016607`), so the gap is the absence of an equivalent pruning on the CIRBP/RBM3 branch.
+**Tree reading** (PANTHER PAINT, `interpro/panther/PTHR48034/PTHR48034-paint.tsv`, and the batch H17 record):
+1. Both splicing IBDs are at **PTN000391532** (374 leaves, 84 species). `GO:0000398` has five seeds: TRA2A (Q13595), TRA2B (P62995), *Drosophila* tra2 (FBgn0003742) and two rat genes of the RBMX group, Rbmx (RGD:1565256) and Rbmxl1 (RGD:1306751). `GO:0005681` has three: TRA2B (P62995), RBMX (P38159) and rat Rbmxl1 (RGD:1306751). The rat seeds are not Tra2 genes, as earlier versions of this entry said.
+2. Every seed is in the node's child clade PTN000391533 (247 leaves), which also holds CIRBP. The other child, PTN008282947 (127 leaves, plants and protists), has none.
+3. CIRBP sits in the CIRBP and RBM3 clade **PTN008483167** (45 leaves). Its sister at PTN009224850 (113 leaves) is the RBMX clade PTN002690247 (68 leaves), which holds the rat seeds and human RBMX. TRA2A and TRA2B (PTN008483171, 50 leaves) join at PTN004472736 (167 leaves), and fly tra2 joins at PTN002690243 (214 leaves).
+4. **PTN008729690** is the PTHR48034 family root (406 leaves). It carries the `GO:0003729` mRNA binding IBD, with CIRBP (Q14011) among its seeds.
+5. No loss is recorded for either splicing term in the family. The only experimental process PAINT records inside the CIRBP and RBM3 clade is regulation of translation, at the RBM3 node PTN002554641. Node PTN001924395 carries IRD records for `GO:0003729`, `GO:0000381` and `GO:0016607`, which shows that PAINT does prune branches of this family where there is evidence.
 
-**Seed (mod) genes verified as bona fide splicing factors** (no change needed):
-- TRA2B (P62995): UniProt "participates in the control of pre-mRNA splicing"; direct IDA GO:0000398 (PMID:9546399); controls SMN2 exon 7 / MAPT exon 10. Falcon: "Belongs to the splicing factor SR family."
-- TRA2A (Q13595), RBMX (P38159), *Drosophila* tra2 (P19018), rat Tra2b (P62997): all UniProt-confirmed pre-mRNA / alternative splicing regulators.
+**Seed genes checked** (no change needed):
+- TRA2B (P62995) and TRA2A (Q13595): IDA for GO:0000398 from PMID:9546399. UniProt on TRA2B: "participates in the control of pre-mRNA splicing".
+- *Drosophila* tra2 (P19018): IDA from PMID:1518835 and PMID:8334698.
+- Rat Rbmx (Q4V898): IMP to mRNA splice site recognition from PMID:19282290; rat Rbmxrtl (P84586): IDA to the same term from the same paper.
+- Human RBMX (P38159): IDA to catalytic step 2 spliceosome (PMID:11991638) and to supraspliceosomal complex (PMID:19282290).
 
 **Recommendation for PANTHER Curators**:
-- Add an IRD/NOT (or restrictive re-annotation) for GO:0000398 and GO:0005681 on the CIRBP/RBM3 subfamily branch (node PTN008729690 and descendants), so the splicing terms stop descending to the cold-inducible mRNA-stability members.
+- No change is requested on the CIRBP and RBM3 clade. A loss (IRD) on PTN008483167 would need evidence that the clade lacks the function, and none is available. An IRD at PTN008729690, which earlier versions of this entry recommended, would be placed on the family root and should not be made.
+- The IBD at PTN000391532 is deeper than its seeds for other branches (nucleolin, which joins at PTN004472692, and the plant and protist clade PTN008282947). Moving it to PTN002690243 (214 leaves), the node at which the most distant seed, fly tra2, joins the others, would take the splicing terms off those branches. It would not change CIRBP.
+- What would settle the CIRBP rows is an experiment: the effect of CIRBP depletion on splicing of its bound transcripts.
 
-See detailed family analysis: `interpro/panther/PTHR48034/PTHR48034-review.md`
+The family notes in `interpro/panther/PTHR48034/PTHR48034-review.md` still carry the earlier reading (the root named as the CIRBP node, rat Tra2 seeds, an IRD at the root) and have not been revised.
 
 ### DICDI cAMP / STAT developmental families — Stage-Specific Paralog & Lineage Over-Propagation
 
@@ -1733,7 +1737,7 @@ The row is `GO_REF:0000033` with `WITH/FROM` `PANTHER:PTN001247822|UniProtKB:Q9I
 | CASP12 | human | Pseudo-enzyme (UniProt "Inactive caspase-12") | MEDIUM | COMPLETE |
 | Serpinh1/HSP47 | mouse | Pseudo-inhibitor (non-inhibitory serpin; collagen chaperone) | MEDIUM | COMPLETE |
 | sigF/sigG/sigK | BACSU | Subunit assigned holoenzyme catalytic activity (sigma ≠ RNA pol) | LOW | COMPLETE |
-| CIRBP / RBM3 | human | Functional divergence within RRM family (splicing terms on cold-shock mRNA-stability subfamily; PTHR48034 node PTN000391532) | MEDIUM | COMPLETE |
+| CIRBP / RBM3 | human | Subfamily doubt within RRM family (splicing terms on the cold-shock mRNA-stability clade PTN008483167, nested among the seeds of PTHR48034 node PTN000391532) | MEDIUM | COMPLETE |
 | statA / statC | DICDI | Cross-kingdom: metazoan STAT defense/proliferation + JAK-STAT (no JAK in amoebae); node PTN000927860 | MEDIUM | COMPLETE |
 | carD (cAR4) | DICDI | Stage-specific paralog: aggregation adenylate-cyclase-activating role leaked onto a late low-affinity cAMP receptor | MEDIUM | COMPLETE |
 | rasC | DICDI | Wrong-paralog: mitotic cytokinesis (RasG's role; rasC-null divides normally) | MEDIUM | COMPLETE |

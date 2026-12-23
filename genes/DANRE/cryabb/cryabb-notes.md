@@ -21,7 +21,7 @@ What changed and why:
   activity of purified recombinant alphaB2 protein was assayed by measuring its ability to
   prevent the chemically induced aggregation of alpha-lactalbumin and lysozyme."], but the
   term definition (checked via QuickGO) is still a carrier activity that "escorts it to an
-  acceptor molecule or to a specific location", which was not tested (go-ontology#30552).
+  acceptor molecule or to a specific location", which was not tested (go-ontology 30552).
   Same replacement as the GO:0042026 protein refolding IBA row, so actions are consistent.
 - GO:0005886 plasma membrane (IEA, ARBA, new row): REMOVE. No signal/TM features, no UniProt
   SUBCELLULAR LOCATION line, ZFIN ND for CC; cryabb is a soluble lens protein [PMID:16420472
