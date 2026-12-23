@@ -74,11 +74,10 @@ passenger, so the "transit is not residence" caveat does not bite.
   selects and delivers, HRD1 transfers the ubiquitin. Substrate-recognition
   subunits are conventionally annotated to the process term, as F-box and DCAF
   proteins are in cullin-RING ligases.
-- `GO:0030968` ER unfolded protein response (IBA, IEA) is kept as non-core. OS-9
-  is an Xbp1 target
-  [PMID:18417469 "They are transcriptionally induced upon activation of the Ire1/Xbp1 ER-stress pathway."]
-  and serves a UPR output, but it does none of the sensing or signalling work.
-  Same reasoning for `GO:0034976` response to ER stress.
+- `GO:0030968` ER unfolded protein response (IBA, IEA) is `MODIFY`ed to
+  `GO:0036503` ERAD quality control pathway. See the section below; `GO:0034976`
+  response to ER stress is kept as non-core, since being induced by a stress is a
+  real property that the term states accurately.
 - `GO:0002020` protease binding (Ensembl Compara transfer) is
   `MARK_AS_OVER_ANNOTATED`. OS-9 binds clients through the MRH domain and the
   non-native state; its best-studied clients are a serpin (NHK alpha-1-antitrypsin)
@@ -92,3 +91,43 @@ passenger, so the "transit is not residence" caveat does not bite.
 - All 25 bare `GO:0005515` rows are removed. The term is especially uninformative
   for this protein, whose function is to bind many clients; a bare row does not
   say whether a partner is a substrate, machinery, or incidental.
+
+## The UPR row: corrected after the family cross-check
+
+My first pass kept `GO:0030968` as non-core, reasoning that OS-9 is an Xbp1 target
+[PMID:18417469 "They are transcriptionally induced upon activation of the Ire1/Xbp1 ER-stress pathway."]
+that serves a UPR output but does none of the sensing or signalling work. CI's
+family/gene cross-check rejected that, and it was right to:
+
+```
+[CONFLICT] PRUNING_CONFLICT PANTHER:PTHR15414 OS9 (PANTHER:PTHR15414:SF5) GO:0030968:
+family says PANTHER:PTN000395729 needs pruning for this subfamily, but the gene
+review keeps the term
+```
+
+The `PTHR15414` family review assesses that node as `TOO_DEEP` and asks for the
+term to be confined to the fungal clade, and OS9's paralogue **ERLEC1**, in the
+same family and the same subfamily pair, already `MODIFY`s its own `GO:0030968`
+row to `GO:0036503` on exactly these grounds. My reading of the biology was the
+same as theirs; my action contradicted it. If OS-9 performs no step of the UPR,
+the term is wrong rather than peripheral, and `KEEP_AS_NON_CORE` asserts
+involvement. `MODIFY` is also the action the cross-check accepts, since
+`RETAINING_ACTIONS` covers only `ACCEPT`, `KEEP_AS_NON_CORE` and `TOO_GENERAL`.
+
+`just phylo human OS9` backs it: the node is the family root at Eukaryota with 151
+leaves in 97 species, OS9 is 18 steps and one duplication below it, and the single
+seed is yeast Yos9, 10 steps below the node, where ERAD genuinely is wired into
+the UPR regulon.
+
+The extract also records one fact **against** the verdict, which the row's reason
+quotes and answers: "By the tree the seed is an ortholog across later duplications
+of OS9." So this is not a paralogue mis-transfer. Two answers. Orthology
+establishes common descent, not that the regulatory wiring came with it — the
+fungal protein's UPR role reflects fungal ERAD-UPR coupling, while mammalian OS-9
+is a *target* of the Ire1/Xbp1 arm rather than a component of it, and induction is
+not participation. And the relationship is distant regardless: 14% identity over
+385 aligned columns spanning 58% of OS9, at tree distance 6.943. That is thin
+ground for carrying a signalling-pathway claim from one fungal seed up to the
+eukaryote root. A `propagation_review` records it as `TERM_SCOPING_PROBLEM` with
+`LINEAGE_OR_TAXON_MISMATCH` and `ROLE_CONFLATION`; the upstream fix is the family
+review's, to re-seed or confine the node.
