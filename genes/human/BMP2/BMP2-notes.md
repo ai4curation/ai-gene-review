@@ -43,7 +43,7 @@ genes/human/TGFB1.
   (GO:0005102) rows, are MODIFYed to GO:0048018 receptor ligand activity per decision 4; the
   specific child (cytokine activity) is the core.
 - Non-signaling co-receptors: betaglycan/TGFBR3 (Q03167), and the RGM family BMP co-receptors
-  hemojuvelin/HJV/RGMC (Q6ZVN8), DRAGON/RGMB (Q6NW40/mouse Q7TQ32) and RGMA (Q96B86). These bind
+  hemojuvelin/HJV/RGMC (Q6ZVN8, mouse ortholog Q7TQ32=RGMC_MOUSE), DRAGON/RGMB (Q6NW40) and RGMA (Q96B86). These bind
   and present BMP-2 but have no signaling kinase activity, so BMP-2 does not change their activity
   in the sense of GO:0048018. Their binding rows (GO:0039706 co-receptor binding; the one GO:0070700
   row whose WITH is TGFBR3) are KEEP_AS_NON_CORE, applying the proposed co-receptor carve-out
