@@ -21,7 +21,7 @@ interleukin-31 receptor (with IL31RA)
   from the cached display names.
 - QuickGO: term records and ancestor queries for GO:0005900, GO:0140370, GO:0043235, GO:0019221 and
   GO:0034097. Two calls rest on them: GO:0140370 is a descendant of GO:0043235 (so the receptor-complex
-  IBA row is TOO_GENERAL against the repointed complex term) and GO:0019221 is a descendant of
+  IBA row is TOO_GENERAL against the asserted complex term) and GO:0019221 is a descendant of
   GO:0034097 (so the response-to-cytokine row is TOO_GENERAL).
 - No PANTHER/phylo extract (PANTHER data unreachable), so no IBA row is overruled, including the
   ciliary neurotrophic factor receptor binding row, which is kept as non-core with the doubt recorded.
@@ -32,11 +32,12 @@ interleukin-31 receptor (with IL31RA)
 - Core: oncostatin-M receptor activity (contributes_to) in the oncostatin-M-mediated signalling
   pathway as part of the type II receptor complex, and coreceptor activity in IL-31 signalling; plasma
   membrane.
-- The three `GO:0005900` type I oncostatin-M receptor complex rows MODIFY to `GO:0140370` type II
-  oncostatin-M receptor complex. The type I complex is gp130 with LIFR and contains no OSMR; both papers
-  cited on these rows say so, as does UniProt's SUBUNIT line. A `WRONG_TERM` source defect against
-  UniProt (REPOINT to GO:0140370, PROBABLE) is recorded on the cryo-EM row; its explanation notes that
-  the same correction applies to the third row, which BHF-UCL assigned.
+- The three `GO:0005900` rows ACCEPT. GO defines GO:0005900 as gp130 with OSMR-beta, so the term fits
+  OSMR as defined; only its label, "type I", is the reverse of the literature (which calls gp130-OSMR
+  the type II receptor), and GO:0140370 "type II" is defined as gp130 with LIFR. An earlier draft
+  repointed these rows to GO:0140370 by label; that would have put OSMR in the LIFR complex, so it was
+  dropped. The label swap is filed against GOC in the gp130 GO-CAM reviews and raised as a suggested
+  question here.
 - The 12 bare `GO:0005515` rows REMOVE under the protein-binding policy, partners named (IL6ST, JAK1,
   LHX2, SLC10A6, SGTB, GPRC5D, UBQLN2, NDUFS1, NDUFS2, HSPA9, ATP5IF1).
 - `GO:0016020` membrane, `GO:0034097` response to cytokine and `GO:0043235` signaling receptor complex
