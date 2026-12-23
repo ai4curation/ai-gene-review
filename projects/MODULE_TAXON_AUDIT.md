@@ -1,7 +1,7 @@
 ---
 title: Module literature, taxonomy and member review audit
 maturity: IN_PROGRESS
-last_reviewed: 2026-11-06
+last_reviewed: 2026-12-23
 tags:
 - BIOLOGY_DOMAIN
 autolink_exclude:
@@ -44,17 +44,19 @@ For each module, record evidence that all of the following are satisfied:
 
 ## Status
 
-- [ ] `bacterial_glutamate_to_p5c_biosynthesis`: PR #6160: main 0ca78c07ea integrated at 049188ba91; 207 branch-specific files were verified unchanged at that integration. Subsequent review fixes are separately recorded. Fresh current-head review and CI govern merge readiness; historical full-corpus results retain their recorded scope.
+2026-12-23 scoped reconciliation: twenty-five delivered audits are reconciled below; unrelated rows are not freshly surveyed. Counts remain derived from the machine-readable inventory. [Merge reconciliation proof](MODULE_TAXON_AUDIT/proofs/merge-reconciliation-20261223.json). Phosphate #9268 remains unmerged and is not counted complete.
 
-- [ ] `bacterial_flagellar_assembly_export`: PR #6138: main ac30fe31cf integrated at 5bb074ac23; 316 branch-specific files retain their exact pre-integration Git blob ids. Current review and CI govern merge readiness; earlier full-corpus results remain scoped to their recorded commits.
+- [x] `bacterial_glutamate_to_p5c_biosynthesis`: [PR #6160](https://github.com/ai4curation/ai-gene-review/pull/6160) approved and merged at 2026-11-12T00:52:35Z as `fc8781e7c6772c153fc5a2f884fde14e83343e74`. Module blob matches the approved head; audit checkout retired.
+
+- [x] `bacterial_flagellar_assembly_export`: [PR #6138](https://github.com/ai4curation/ai-gene-review/pull/6138) approved and merged at 2026-11-11T15:29:02Z as `c87faadf0eedd969673eda043697be4373088670`. Module blob matches the approved head; audit checkout retired.
 
 - [x] `bacterial_cysteine_biosynthesis_via_o_acetylserine`: [PR #6120](https://github.com/ai4curation/ai-gene-review/pull/6120) merged as `5ee4a089482fe5f950d583d7355f5df7aa5ef9aa` at 2026-11-06T14:52:34Z. All 152 scoped files match the reviewed head. [Merged-content proof](MODULE_TAXON_AUDIT/proofs/pr6120-merged-content.json).
 
-- [ ] `bacterial_carboxyspermidine_biosynthesis`: PR #6089: main ec787ac870 integrated at 1158ecf3a0; 288 branch-specific files retain their exact pre-integration Git blob ids. Current review and CI govern merge readiness; earlier full-corpus results remain scoped to their recorded commits.
+- [x] `bacterial_carboxyspermidine_biosynthesis`: [PR #6089](https://github.com/ai4curation/ai-gene-review/pull/6089) approved and merged at 2026-11-09T09:07:58Z as `65bf77f9587b5f1614ed1a0434f015e9560b2516`. Module blob matches the approved head; audit checkout retired.
 
 - [x] `bacterial_heptaprenylglyceryl_ether_lipid`: PR #6167 merged at 2026-11-07T12:50:49Z as d7638df804395ce8c81baeea891fd75b60d58d39; 163 frozen nonshared blobs verified byte-identical. Six module representatives and the Fjoh_1584 comparator have COMPLETE reviews without PENDING rows. Actual merged content verified. [Merge proof](MODULE_TAXON_AUDIT/proofs/pr6167-merged-content.json).
 
-- [ ] `bacterial_fructose_pts_catabolism`: PR #6144 approved at c0fcd8377d; main 0a807fc555 integrated at 55d1cd6d66 with 224 approved nonshared files preserved. Focused integration checks pass. Historical full-corpus validation remains scoped to its recorded head; fresh review, CI and actual merge are pending.
+- [x] `bacterial_fructose_pts_catabolism`: [PR #6144](https://github.com/ai4curation/ai-gene-review/pull/6144) approved and merged at 2026-11-08T06:39:36Z as `ec787ac8700cacbf94a72abbbbe9dee9b622592b`. Module blob matches the approved head; audit checkout retired.
 
 
 - [ ] `bacterial_imuabc_damage_induced_mutagenesis`: PR #6169: main 597e48b1634d7b6b85739e8cd037571b949f372f integrated with 258 frozen nonshared files preserved. Historical full validation remains on 90ccb6b4b319515f57990aed214e082c7aae7b71; fresh review, CI and merge are pending.
@@ -122,6 +124,28 @@ For each module, record evidence that all of the following are satisfied:
 - [x] `bacterial_alkyl_hydroperoxide_reductase`: [PR #5595](https://github.com/ai4curation/ai-gene-review/pull/5595) merged as `2d4b5ac0f19441c4b00fb7b3e5cfd43b2189f014` at 2026-10-29T02:25:50Z. All 196 scoped source/curation/history blobs match the approved head; 15 member reviews have no PENDING decisions. All member review statuses are COMPLETE. [Merged-content proof](MODULE_TAXON_AUDIT/proofs/pr5595-merged-content.json).
 - [x] `bacterial_aminoacyl_trna_charging`: [PR #5616](https://github.com/ai4curation/ai-gene-review/pull/5616) merged as `6f56c0addf030cb02af4c8ba7e8dfd470e8762ab` at 2026-10-30T03:27:06Z. All 314 scoped source/curation/history blobs match the approved head; 42 member reviews have no PENDING decisions. All member review statuses are COMPLETE. [Merged-content proof](MODULE_TAXON_AUDIT/proofs/pr5616-merged-content.json).
 
+- [x] `bacterial_chemotaxis_signal_transduction`: [PR #6100](https://github.com/ai4curation/ai-gene-review/pull/6100) approved and merged at 2026-11-14T08:55:48Z as `a0f659f923ca8b4874d2b2664811a78750e370d2`. Module blob matches the approved head; audit checkout retired.
+- [x] `bacterial_choline_to_glycine_betaine_biosynthesis`: [PR #6108](https://github.com/ai4curation/ai-gene-review/pull/6108) approved and merged at 2026-11-14T08:20:02Z as `bc1e3ea1c0e6ac8ff8b840c308b557dcfbaca6aa`. Module blob matches the approved head; audit checkout retired.
+- [x] `bacterial_dimethylglycine_sarcosine_catabolism`: [PR #6122](https://github.com/ai4curation/ai-gene-review/pull/6122) approved and merged at 2026-11-14T08:24:09Z as `a407f17409718a30fe54f3b744ea4fdcf04258e3`. Module blob matches the approved head; audit checkout retired.
+- [x] `bacterial_dnak_dnaj_refolding_cycle`: [PR #6125](https://github.com/ai4curation/ai-gene-review/pull/6125) approved and merged at 2026-11-14T09:48:19Z as `a53f3bf8d76cf102cbc2eb313b4a02bf8a48efce`. Module blob matches the approved head; audit checkout retired.
+- [x] `bacterial_fused_puta_proline_catabolism`: [PR #6150](https://github.com/ai4curation/ai-gene-review/pull/6150) approved and merged at 2026-11-14T08:11:54Z as `cb0277bd37e5d1127d7d36ffe33e1caf2a37d3cc`. Module blob matches the approved head; audit checkout retired.
+- [x] `bacterial_gallate_catabolism`: [PR #6158](https://github.com/ai4curation/ai-gene-review/pull/6158) approved and merged at 2026-11-14T08:24:10Z as `d794bb9a99bb69e64f9685d281848ac3c70ff4d2`. Module blob matches the approved head; audit checkout retired.
+- [x] `bacterial_glycerol_uptake_catabolism`: [PR #6162](https://github.com/ai4curation/ai-gene-review/pull/6162) approved and merged at 2026-11-17T05:23:15Z as `c71a7963bf329f248a01d0e3078d67f64f6d2a64`. Module blob matches the approved head; audit checkout retired.
+- [x] `bacterial_groel_groes_chaperonin_folding`: [PR #6164](https://github.com/ai4curation/ai-gene-review/pull/6164) approved and merged at 2026-11-14T08:55:50Z as `5bce30a09dd023a4b17cf74c6c6f51a1d72f545b`. Module blob matches the approved head; audit checkout retired.
+- [x] `bacterial_kdp_potassium_homeostasis`: [PR #6179](https://github.com/ai4curation/ai-gene-review/pull/6179) approved and merged at 2026-11-14T08:16:02Z as `9746679256d6ae5065de2f34612cfdcab2bb0fcd`. Module blob matches the approved head; audit checkout retired.
+- [x] `bacterial_l_carnitine_catabolism`: [PR #6182](https://github.com/ai4curation/ai-gene-review/pull/6182) approved and merged at 2026-12-04T03:39:38Z as `203eae21e9203043842838db5d2398b4710c3a99`. Module blob matches the approved head; audit checkout retired.
+- [x] `bacterial_lol_lipoprotein_trafficking`: [PR #6188](https://github.com/ai4curation/ai-gene-review/pull/6188) approved and merged at 2026-11-25T17:33:38Z as `1c9b694f9791354120c6364738e7a2a30a432157`. Module blob matches the approved head; audit checkout retired.
+- [x] `bacterial_lps_transport`: [PR #6190](https://github.com/ai4curation/ai-gene-review/pull/6190) approved and merged at 2026-11-14T08:55:51Z as `57df16e4eb99f405832304af24ab1aff23f0d761`. Module blob matches the approved head; audit checkout retired.
+- [x] `bacterial_mannose_pts`: [PR #6193](https://github.com/ai4curation/ai-gene-review/pull/6193) approved and merged at 2026-11-14T08:32:04Z as `7c9936f968ae976cd2b83b76bd312768f0ce015e`. Module blob matches the approved head; audit checkout retired.
+- [x] `bacterial_mcl_pha_synthesis_and_mobilization`: [PR #6194](https://github.com/ai4curation/ai-gene-review/pull/6194) approved and merged at 2026-11-14T08:12:27Z as `fcd74113a6264ad2ca640522028aae690f1564dc`. Module blob matches the approved head; audit checkout retired.
+- [x] `bacterial_methionine_cycle`: [PR #6196](https://github.com/ai4curation/ai-gene-review/pull/6196) approved and merged at 2026-11-14T08:55:49Z as `6d6f364bedfbd45410c03bf1686d94dd486f0939`. Module blob matches the approved head; audit checkout retired.
+- [x] `bacterial_mla_intermembrane_phospholipid_transport`: [PR #6198](https://github.com/ai4curation/ai-gene-review/pull/6198) approved and merged at 2026-11-14T09:48:16Z as `0538c608c1826c4cfee4ec0fb4b9ddb9300cbccc`. Module blob matches the approved head; audit checkout retired.
+- [x] `bacterial_mnma_trna_thiolation`: [PR #6199](https://github.com/ai4curation/ai-gene-review/pull/6199) approved and merged at 2026-11-17T05:23:16Z as `d5fc2db9e9c40f32ca9f1c556ff9390f8913baa3`. Module blob matches the approved head; audit checkout retired.
+- [x] `bacterial_nitrogen_regulatory_pts`: [PR #6206](https://github.com/ai4curation/ai-gene-review/pull/6206) approved and merged at 2026-12-01T18:28:47Z as `8961ef062a5fb02552b6762a6bd791de70a68354`. Module blob matches the approved head; audit checkout retired.
+- [x] `bacterial_nonhomologous_end_joining`: [PR #6205](https://github.com/ai4curation/ai-gene-review/pull/6205) approved and merged at 2026-12-01T03:42:27Z as `c5230df1a0e78cc40e86425f99d92cebc8815d3e`. Module blob matches the approved head; audit checkout retired.
+- [x] `bacterial_ntr_nitrogen_regulation`: [PR #7956](https://github.com/ai4curation/ai-gene-review/pull/7956) approved and merged at 2026-12-13T10:31:06Z as `5074969c1588508bfd90183aa9896fa20992a136`. Module blob matches the approved head; audit checkout retired.
+- [x] `bacterial_nucleotide_excision_repair`: [PR #8913](https://github.com/ai4curation/ai-gene-review/pull/8913) approved and merged at 2026-12-22T21:28:23Z as `932f1817f68afeb4bde3b71ac9f6606771d3c136`. Module blob matches the approved head; audit checkout retired.
+
 Audit states and totals come from the [machine-readable inventory](MODULE_TAXON_AUDIT/inventory.json), mirrored beside this rendered page. Each row carries its dated evidence; these curation states are not a live GitHub census. Do not copy a numeric total into this shared page: each open PR changes its own row, so a copied total immediately becomes stale.
 
 
@@ -148,6 +172,7 @@ These 19 PRs were open at the dated queue check. Their links show subsequent rev
 - `bacterial_mnma_trna_thiolation`: [PR #6199](https://github.com/ai4curation/ai-gene-review/pull/6199); [isolated project journal](https://github.com/ai4curation/ai-gene-review/blob/4b869a7cba55ed2e70321592a4306089c25a38ac/analysis/module_audits/bacterial_mnma_trna_thiolation/resume-round6-20261113/project-journal.md).
 - `bacterial_nonhomologous_end_joining`: [PR #6205](https://github.com/ai4curation/ai-gene-review/pull/6205); [isolated project journal](https://github.com/ai4curation/ai-gene-review/blob/5b309863c4b564a5e218ed41c349e397dc5a0038/analysis/module_audits/bacterial_nonhomologous_end_joining/resume-round6-20261113/project-journal.md).
 - `bacterial_nitrogen_regulatory_pts`: [PR #6206](https://github.com/ai4curation/ai-gene-review/pull/6206); [isolated project journal](https://github.com/ai4curation/ai-gene-review/blob/cf3428bee9dea97e541720003204f4edfb3975d3/analysis/module_audits/bacterial_nitrogen_regulatory_pts/resume-round6-20261113/project-journal.md).
+
 
 ## Notes
 
@@ -1486,3 +1511,8 @@ The Status section now contains one count computed from this branch's inventory.
 The numeric line below describes that incoming snapshot only. The active Status section uses the inventory directly and the PR queue above is separately dated.
 
 > - [ ] Ledger snapshot after this integration: 777 modules; 43 COMPLETE, 10 PR_OPEN, 1 IN_PROGRESS, 723 NOT_STARTED. Counts retain dated row evidence and are not a fresh global GitHub survey.
+
+
+### 2026-12-23 — reconcile delivered audit merges
+
+Confirmed approved merges for 25 module audits, including Ntr #7956 and NER #8913, and matched each delivered module blob to its approved head. Updated 23 stale PR_OPEN and two stale NOT_STARTED inventory rows. Retained earlier curation and validation evidence with its original scope, and preserved unrelated rows and the historical journal. All 25 audit checkouts were previously verified retired; NER was removed after this session verified all 23 delivered files. The existing ledger contains 784 module identities; this update does not refresh the module universe or unrelated PR states. Tooling #6200 is excluded from the module count. Phosphate #9268 remains under renewed review.
