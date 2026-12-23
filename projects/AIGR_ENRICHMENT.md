@@ -13,28 +13,27 @@ manifest:
 ---
 # AIGR and GO Enrichment
 
-**Bottom line:** Dropping the rows reviewers marked `MARK_AS_OVER_ANNOTATED`
-makes GO enrichment of external gene sets more specific without costing the
-biology the sets are known for. Against random removal of the same number of
-gene–term pairs (9,940), across the 17,743 external sets that are at least a
-quarter reviewed, the hits it removes are far more general (mean information
-content 5.53 against 6.17–6.24 for five random draws; 35.7% on terms annotating
-more than 1,000 genes against 26.7–28.4%), so the hits that remain get more
-specific (5.757 against 5.700–5.706; AIGR base 5.744). On 1,069 curated gene-set
-interpretations it keeps more expected core terms than any of the random draws
-(1,005 against 995–1,003) and weakens the p-values of a set's mechanistic terms
-in 7 of 122 sets, against 19–30. Restricting GOA to IBA annotations, the usual
-alternative for a cleaner enrichment, keeps a third of hits, weakens the typical
-set's mechanistic terms by 2.9 orders of magnitude and leaves its hits slightly
-less specific than the full GOA: IBA is a far better thinning than random, but
-it removes coverage, not over-annotation. The paper-style write-up is the
-[project brief](https://claude.ai/artifact/7YbKPmXwjvK774kxnbL82L).
+**Bottom line:** Results depend on where the benchmark gene sets come from, so
+they are reported by provenance: *measured* (one study's expression, screen or
+genetic data), *knowledge-derived* (pathway and literature compilations, which
+share sources with GO) and *computational* (motif and module predictions).
 
-`REMOVE` barely moves enrichment, because 96% of its rows are on terms annotating
-more than 1,000 genes and 95% are IPI `protein binding`, which the pipeline drops
-anyway. `MODIFY` and `NEW` are always applied. Dropping `KEEP_AS_NON_CORE` rows
-costs far more CORE recall than random rows do, so non-core annotations are
-needed for enrichment and stay in.
+- **Dropping `MARK_AS_OVER_ANNOTATED` rows** makes enrichment hits more specific
+  than the full GOA on measured and knowledge-derived sets, where random removal
+  of as many gene–term pairs makes them less specific. It costs fewer curated
+  targets than random removal on knowledge-derived sets and about as many on
+  measured and computational sets: on measured data its gain is specificity, not
+  target recovery.
+- **IBA only** keeps about a third of hits. On measured sets they are more
+  specific than the full GOA's and targets keep their rank, but target p-values
+  weaken by a median 1.6 orders of magnitude and recovery at a cutoff halves. On
+  knowledge-derived sets IBA loses on every measure.
+- **No source** recovers more targets at a cutoff than the full GOA on any
+  benchmark. Dropping `KEEP_AS_NON_CORE` rows costs targets well beyond random
+  removal, so non-core annotations stay.
+
+The write-up, set out as a methods paper (benchmarks, methods, four metrics,
+results by provenance), is the [project brief](https://claude.ai/artifact/7YbKPmXwjvK774kxnbL82L).
 
 ## Question
 
@@ -80,7 +79,64 @@ gene sets are not ours, and nothing in them was used to make a review.
   a review). Lost hits are characterized by mean information content and the fraction
   of general terms (> 1,000 genes).
 
-## Results (2026-12-23 rerun)
+## Benchmark grid by provenance
+
+`AIGR_ENRICHMENT/scripts/benchmark_grid.py` classes every collection by
+provenance and scores every method on four metrics: (a) curated targets
+recovered at Bonferroni-adjusted p < 0.05, (b) median rank of targets among all
+terms tested, (c) per-set median change in −log10 p of targets against the full
+GOA, and (d) on unlabelled sets, hits kept and their mean information content.
+Labelled sets here are all 1,718 curated interpretations and all 6,690 target
+terms (every term not labelled nonspecific or false), not only the sets where the
+full GOA gives a hit, which favoured the full GOA in the earlier tables below.
+Random ranges are over 5 pair-matched draws and 3 (labelled) or 5 (unlabelled)
+IBA-sized draws. Output: `AIGR_ENRICHMENT/results/benchmark_grid.json`.
+
+| provenance | labelled sets (targets) | unlabelled sets |
+|---|---:|---:|
+| measured | 1,348 (5,069) | 10,661 |
+| knowledge-derived | 251 (1,202) | 5,072 |
+| computational | 119 (419) | 4,424 |
+
+Labelled metrics, all targets:
+
+| method | measured: recovered / rank / Δp | knowledge: recovered / rank / Δp | computational: recovered / rank / Δp |
+|---|---|---|---|
+| full GOA | 947 / 138 / – | 726 / 34 / – | 62 / 166 / – |
+| AIGR | 936 / 137 / 0.00 | 710 / 33 / 0.00 | 64 / 167 / 0.00 |
+| over-annotated dropped | 894 / 138 / +0.03 | **697** / **31** / +0.02 | 59 / 163 / +0.03 |
+| random pairs, matched | 889–911 / 138–142 / +0.02 to +0.03 | 677–691 / 33–36 / −0.04 to 0.00 | 59–61 / 163–173 / +0.02 |
+| IBA + IEA | 654 / 143 / −0.63 | 537 / 51 / −3.16 | 43 / 127 / −0.62 |
+| IBA | 424 / 140 / −1.56 | 389 / 52 / −5.88 | 28 / **106** / −1.15 |
+| random, IBA-sized | 191–222 / 218–223 / −2.3 | 226–245 / 92–102 / −7.8 | 10–21 / 209–236 / −1.7 |
+
+Sets whose targets weaken by more than half an order of magnitude when
+over-annotated rows are dropped, against random removal of as many pairs: 132 vs
+128–178 (measured), 49 vs 74–98 (knowledge-derived), 16 vs 10–14
+(computational).
+
+Unlabelled metric (d), mean information content of hits (hits kept):
+
+| method | measured | knowledge-derived | computational |
+|---|---:|---:|---:|
+| full GOA | 5.182 (100%) | 6.288 (100%) | 4.728 (100%) |
+| AIGR | 5.203 (99.6%) | 6.296 (98.9%) | 4.734 (99.6%) |
+| over-annotated dropped | **5.212** (94.2%) | **6.318** (93.8%) | 4.720 (95.7%) |
+| random pairs, matched | 5.175–5.185 | 6.250–6.262 | 4.694–4.710 |
+| IBA + IEA | 5.122 (48.6%) | 6.052 (58.3%) | 4.417 (58.1%) |
+| IBA | **5.337** (29.7%) | 5.915 (34.5%) | 4.392 (35.1%) |
+| random, IBA-sized | 4.12–4.24 | 5.09–5.18 | 3.68–3.90 |
+
+Pooling hid two of these effects: knowledge-derived sets contribute most hits, so
+pooled, IBA's hits look less specific than the full GOA's and the over-annotation
+drop looks better than random at recovering targets. Mechanistic targets are too
+few to separate methods (152 measured, 95 knowledge-derived), though on measured
+sets their median rank under the over-annotation drop (55.5) is better than under
+the full GOA (78.5) and at the good end of random removal (64.5–90.5).
+
+The sections below are the earlier pooled analyses, kept for the record.
+
+## Pooled results (2026-12-23 rerun)
 
 What grew since the first runs (2026-10 and 2026-11): reviews 3,817 → 5,370;
 over-annotated rows matched in GOA 7,343 → 12,610; scoreable curated sets 128 →
@@ -221,6 +277,10 @@ groups:
 
 ## Next steps
 
+- Grow the mechanistic targets, especially on measured sets, where the rank
+  signal for AIGR is suggestive but rests on 152 terms.
+- Report IBA's per-set hit loss and specificity gain on measured data as a
+  trade-off curve, alongside the full GOA.
 - Replace the row-matched nulls in genesets-rs `run_aigr_changeset_eval.py` with
   pair-matched ones, and score p-value and rank changes there (currently in this
   project's `scripts/`).
@@ -249,6 +309,7 @@ The IBA comparison and pair-matched controls are scored by this project's
 `scripts/`: `build_comparison_variants.py` writes the extra variants into the
 eval directory, `enrichment_compare.py` scores them (`iba_compare.json` against
 all GOA, `pairnull_compare.json` against AIGR base), and `p_impact.py` with
-`summarize_p_impact.py` produce `p_impact_summary.json`. The per-term p-value
+`summarize_p_impact.py` produce `p_impact_summary.json`.
+`benchmark_grid.py` produces the provenance grid, `benchmark_grid.json`. The per-term p-value
 table behind the summary (about 100,000 rows) is regenerated by `p_impact.py`
 and not committed.
