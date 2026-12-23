@@ -52,19 +52,33 @@ quotes validate; cite it by DOI.
   expression by directly binding its promoter"). Recorded as a BIOLOGY knowledge_gap +
   suggested_experiment (FEZF2 ChIP/CUT&RUN at Cdh22).
 
-### Source defects flagged (ortholog-transfer onto the mouse entry)
+### Ortholog-transfer source defects — RETRACTED (2026-12-23)
 
-Four GOA rows on mouse Fezf2 (Q9ESP5) rest on **Drosophila Earmuff/dFezf (erm, UniProtKB:Q9VQ56)**
-studies and look mis-filed from the fly ortholog:
-- GO:0000976 & GO:0043565 (IDA, PMID:28245922, Janssens 2017 — fly neuroblast Hdac1/Erm). DNA-binding
-  is **true** for mouse Fezf2 (independently supported by Lodato 2014 ChIP-seq), so the terms are
-  kept `ACCEPT`; the **reference** is flagged `WRONG_REFERENCE` / `CHECK`.
+I initially flagged four GOA rows on mouse Fezf2 (Q9ESP5) as ortholog-transfer source defects from
+**Drosophila Earmuff/dFezf (erm, UniProtKB:Q9VQ56)**. **This was wrong — all four are withdrawn.**
+The error was exactly the CLAUDE.md "do not overrule curators from incomplete evidence" pitfall: I
+read the titles/abstracts (which foreground the fly ortholog) without reading the full texts, both of
+which are cached in this PR with `full_text_available: true` and both of which assay the **mouse**
+protein directly. The ai4c-reviewer bot caught the first pair; checking the full texts refuted all four.
+
+- GO:0000976 & GO:0043565 (IDA, PMID:28245922, Janssens 2017). The full text purifies the **mouse**
+  Fezf2 DNA-binding domain "Fezf2 (270-436)" — exactly the Q9ESP5 zinc-finger array (ZN_FING 272..435) —
+  and shows by EMSA that it "bound the sequence from the wild-type but not the mutant ErmRE with a high
+  affinity and specificity in vitro". The IDA is correctly attributed to the mouse protein. Terms stay
+  `ACCEPT`; the EMSA sentence is now the rows' own `supported_by`, and the `WRONG_REFERENCE` defects are
+  deleted.
 - GO:0043697 cell dedifferentiation & GO:0050767 regulation of neurogenesis (IGI, PMID:20152183,
-  Weng 2010, With/From Q9VQ56). These are the fly Earmuff phenotypes; `MARK_AS_OVER_ANNOTATED` +
-  `WRONG_GENE_PRODUCT` / `CHECK` (corrected_value Q9VQ56), cause `ORTHOLOG_TRANSFER_AS_EXPERIMENTAL`.
-  Confidence kept `PROBABLE` (not CONFIRMED) and requested_change `CHECK` — per the maintainer
-  ruling, a wrong-gene assertion needs the whole paper read or the record itself to be obvious; the
-  With/From naming the fly gene is strong record-level evidence but I did not read both full texts.
+  Weng 2010, With/From Q9VQ56). The full text shows a **mouse** Fezf2 transgene restores Drosophila erm
+  function ("targeted expression of the fly Erm or mouse Fezf1 or Fezf2 transgenic protein … restored the
+  function of Erm"; "Mouse fezf1 and fezf2 cDNAs were sequenced … cloned into the pUAST-HA vector"). This
+  is a legitimate cross-species-rescue IGI that correctly sits on mouse Fezf2 with the fly gene as
+  With/From — not a mis-filed ortholog annotation. Actions changed `MARK_AS_OVER_ANNOTATED` →
+  `KEEP_AS_NON_CORE` (sound but peripheral to the mammalian corticospinal-identity core), the rescue
+  sentence added as `supported_by`, and the `WRONG_GENE_PRODUCT` defects deleted. The paired IEA
+  cell-dedifferentiation row (ARBA) is set `KEEP_AS_NON_CORE` for consistency.
+
+Lesson: always read the cached full text (`full_text_available: true`) before asserting a wrong
+reference/wrong gene, especially when the title names a paralog or ortholog.
 
 ### Not done / follow-ups
 
@@ -72,4 +86,4 @@ studies and look mis-filed from the fly ortholog:
   text is replaced by a `just fetch-gene`/deep-research artifact.
 - Human FEZF2 and zebrafish fezf2 (`genes/DANRE/fezf2`) are separate entries; a cross-species pass
   on the activator/repressor and the new inhibitory-wiring role would be worthwhile.
-- Source defects here are exported by `just export-source-defects` for an upstream report to UniProt.
+- No source defects remain in this review (the four ortholog-transfer flags were retracted; see above).
