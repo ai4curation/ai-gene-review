@@ -61,7 +61,7 @@ What the run shows:
   membership alone does not separate paralogs, so a hole is a lead, not a proposal.
 - **Some leads are about the module, not the genome.** *E. coli* flagellar assembly
   reports FliQ and FlgC as missing because the module selects one PANTHER subfamily
-  and the *E. coli* proteins sit in another; the paralog candidates name them. A
+  and the *E. coli* proteins sit in another; the paralog candidates name them. (Fixed after this run: the two steps now also list the sibling subfamily, the NCBIfam model and its InterPro entry, and the committed results reflect that.) A
   selector that covers a fused enzyme (the ADP-heptose module lists the GmhA subfamily
   on the HldE steps for a fused representative) offers GmhA as a candidate for the
   kinase step.
