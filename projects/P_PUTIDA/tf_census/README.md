@@ -5,7 +5,7 @@ Start with the generated [coverage report](data/coverage.md), the
 [20-case calibration worklist](data/calibration.tsv). The
 [scoped assessments](calibration-review.md) and [importer checks](imodulon/calibration-results.md)
 are complete; [four carbon-utilization re-reviews](../batches/tf_carbon_utilization_01.md) and [four signaling/RNA re-reviews](../batches/tf_signaling_rna_02.md)
-plus [DNA-damage batch 3](../batches/tf_dna_damage_03.md), [unnamed-regulator batch 4](../batches/tf_unnamed_04.md), and [sigma/nucleoid batch 5](../batches/tf_sigma_nucleoid_05.md) now follow that initial pass. These merged batches cover 15 of the 20 calibration cases, with [structured regulatory evidence](regulatory-evidence.md) where supported. The
+plus [DNA-damage batch 3](../batches/tf_dna_damage_03.md), [unnamed-regulator batch 4](../batches/tf_unnamed_04.md), and [sigma/nucleoid batch 5](../batches/tf_sigma_nucleoid_05.md) now follow that initial pass. Together with [boundary batch 7](../batches/tf_boundaries_07.md) and [calibration batch 8](../batches/tf_calibration_08.md), the merged batches cover all 20 calibration cases as of 2026-12-23 (UTC), with [structured regulatory evidence](regulatory-evidence.md) where supported. The controls retain their distinct RNA-regulatory, enzyme, anti-sigma, chemotaxis and plasmid roles; completion does not make them all native KT2440 DNA-binding TFs. The
 [bacterial regulon evidence workstream](../../TRANSCRIPTION_FACTORS/bacterial-regulon-evidence.md)
 sets the biological scope and subsequent curation tasks.
 
