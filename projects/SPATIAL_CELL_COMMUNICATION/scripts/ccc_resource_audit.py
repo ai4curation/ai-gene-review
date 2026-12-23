@@ -130,6 +130,11 @@ def shared_pathways(go: GO, bp_l: set[str], bp_r: set[str]) -> list[str]:
     return sorted(out)
 
 
+def most_specific(go: GO, terms: list[str]) -> str:
+    """The shared term with the most ancestors (is_a and part_of): a sort key for candidates."""
+    return max(terms, key=lambda t: (len(go.ancestors(t, with_part_of=True)), t)) if terms else ""
+
+
 # ---------------------------------------------------------------- CellPhoneDB
 def load_cpdb(d: Path):
     complexes = {}
@@ -276,7 +281,8 @@ def _annotons(obj):
 
 
 def load_modules(go: GO, modules_dir: Path):
-    """Per module: (ligand, receptor-side, signaling-receptor accessions).
+    """Per module: (ligand, receptor-side, signaling-receptor, receptor-side with a
+    stated function) accessions.
 
     Reads each annoton directly, so subunits of PROTEIN_COMPLEX participants and
     family representative_members are all included. Ligand annotons enable
@@ -294,7 +300,7 @@ def load_modules(go: GO, modules_dir: Path):
         except Exception as exc:  # noqa: BLE001 - report and continue
             failed.append(f"{path.name}: {type(exc).__name__}")
             continue
-        lig, other, strict = set(), set(), set()
+        lig, other, strict, with_fn = set(), set(), set(), set()
         for annoton in _annotons(doc.get("module") or {}):
             accs = _uniprots_in(annoton.get("participant") or {})
             fids = [tid for d in (annoton.get("function"),
@@ -304,10 +310,12 @@ def load_modules(go: GO, modules_dir: Path):
                 lig |= accs
             elif not fids or any(TRANSDUCER_ACTIVITY in go.ancestors(f) for f in fids):
                 other |= accs
+                if fids:
+                    with_fn |= accs
                 if any(SIGNALING_RECEPTOR in go.ancestors(f) for f in fids):
                     strict |= accs
         if lig:
-            out[path.stem] = (lig, other, strict)
+            out[path.stem] = (lig, other, strict, with_fn)
     return out, failed
 
 
@@ -416,7 +424,9 @@ def render_results(summary: dict, records: list[dict], module_only: list[dict], 
         f"edges whose ligand MF is not receptor ligand activity: {summary['q3_gocam_link_ligand_mf_not_ligand_activity']}. "
         f"Pair-model links by model taxon: {', '.join(f'{t} {n}' for t, n in summary['q3_gocam_direct_link_by_model_taxon'])} "
         "(mouse models matched through MGI human-mouse homology).",
-        f"- Q3, in a curated module (ligand step and receptor-side step): {summary['q3_in_module']}.",
+        f"- Q3, in a curated module (ligand step and receptor-side step): {summary['q3_in_module']}; "
+        f"of these, {summary['q3_in_module_receptor_without_function_only']} match only through a "
+        "receptor-side annoton that states no function.",
         "",
         "### Receptor-binding MFs carried by ligands that lack a ligand-activity MF",
         "",
@@ -439,21 +449,35 @@ def render_results(summary: dict, records: list[dict], module_only: list[dict], 
     for x in records:
         if x["category"] == "review_flag":
             lines.append(f"| {x['interaction']} | {x['ligand_removed_ligand_rows']} |")
+    lines += ["", "### go_supported, by most specific shared pathway term (top 15)", "",
+              "Q2 passes on any shared signaling term below the generic roots, so broad terms such as "
+              "GO:0007169 or GO:0019221 can pair unrelated members of one superfamily. "
+              "`q2_most_specific_shared` (the shared term with the most ancestors) orders the candidates.",
+              "", "| Most specific shared term | Interactions |", "|---|---:|"]
+    for t, n in summary["go_supported_by_most_specific_shared"]:
+        lines.append(f"| {t} {go.name.get(t, '')} | {n} |")
     lines += ["", "### resource_only, by CellPhoneDB classification (top 12)", "", "| Classification | Interactions |", "|---|---:|"]
     for c, n in collections.Counter(x["classification"] or "(none)" for x in records
                                     if x["category"] == "resource_only").most_common(12):
         lines.append(f"| {c} | {n} |")
     lines += ["", "## Module pairs absent from CellPhoneDB", "",
               f"{summary['module_only_pairs']} ligand x signaling-receptor accession pairs from curated modules are "
-              "not in CellPhoneDB. Modules with several ligand-receptor steps contribute some non-cognate "
+              "not in CellPhoneDB as any protein interaction, in either orientation "
+              f"({summary['module_pairs_in_cpdb_under_other_label']} more are in CellPhoneDB only outside "
+              "the audited Ligand-Receptor subset). Modules with several ligand-receptor steps contribute some non-cognate "
               "pairs; see `module_only_pairs.tsv`. Ligands absent from CellPhoneDB altogether:", ""]
     absent = sorted({(x["module"], x["ligand_symbol"]) for x in module_only if x["ligand_in_cpdb"] is False})
     lines += [f"- {sym} ({mod})" for mod, sym in absent]
     lines += ["", "## OmniPath comparison (protein pairs)", "",
-              f"- OmniPath ligand-receptor pairs: {summary['omnipath_pairs']}; CellPhoneDB protein pairs "
-              f"(complexes expanded): {summary['cpdb_protein_pairs']}; in both: {summary['omnipath_and_cpdb']}.",
-              f"- OmniPath-only pairs: {summary['omnipath_only']}, of which "
-              f"{summary['omnipath_only_with_q1_and_q2']} have GO support (Q1 and Q2); see `omnipath_only_pairs.tsv`.",
+              f"- OmniPath ligand-receptor pairs: {summary['omnipath_pairs']}. CellPhoneDB protein pairs "
+              f"(complexes expanded): {summary['cpdb_protein_pairs']} in the audited Ligand-Receptor subset, "
+              f"{summary['cpdb_all_protein_pairs_either_orientation']} over all protein interactions counting "
+              f"both orientations. OmniPath pairs CellPhoneDB holds in any form: {summary['omnipath_and_cpdb']}.",
+              f"- OmniPath-only pairs (absent from every CellPhoneDB protein interaction, either orientation): "
+              f"{summary['omnipath_only']}, of which {summary['omnipath_only_with_q1_and_q2']} have GO support "
+              "(Q1 and Q2); see `omnipath_only_pairs.tsv`. Measured against the ordered Ligand-Receptor subset "
+              f"alone, as in the first version of this audit, the figure would be "
+              f"{summary['omnipath_only_vs_ligand_receptor_subset_ordered']}.",
               ""]
     return "\n".join(lines)
 
@@ -490,6 +514,18 @@ def main() -> None:
     counts = collections.Counter(r["directionality"] + ("" if r["is_ppi"] == "True" else " (non-PPI)") for r in rows)
     audited = [r for r in rows if r["directionality"] == "Ligand-Receptor" and r["is_ppi"] == "True"]
 
+    # What CellPhoneDB knows at all: every protein-protein interaction, of every
+    # directionality, matched in either orientation. Used for the "absent from
+    # CellPhoneDB" comparisons. The audited Ligand-Receptor subset is kept for
+    # the audit records and reported separately.
+    cpdb_any_pairs = set()
+    cpdb_any_proteins = set()
+    for r in rows:
+        a_sub, b_sub = subunits(r["partner_a"]), subunits(r["partner_b"])
+        cpdb_any_proteins |= set(a_sub) | set(b_sub)
+        if r["is_ppi"] == "True":
+            cpdb_any_pairs |= {(a, b) for a in a_sub for b in b_sub} | {(b, a) for a in a_sub for b in b_sub}
+
     records = []
     cpdb_protein_pairs = set()
     cpdb_ligands = set()
@@ -507,9 +543,10 @@ def main() -> None:
         models = sorted(set().union(*(gocam_models.get(a, set()) for a in lig))
                         & set().union(*(gocam_models.get(b, set()) for b in rec)))
         links = gocam_links(models, lig, rec)
-        mods = sorted(m for m, (ml, mo, _s) in modules.items() if set(lig) & ml and set(rec) & mo)
+        mods = sorted(m for m, (ml, mo, _s, _f) in modules.items() if set(lig) & ml and set(rec) & mo)
+        mods_fn = [m for m in mods if set(rec) & modules[m][3]]
         for m in mods:
-            ml, mo, _s = modules[m]
+            ml, mo, _s, _f = modules[m]
             seen_module_pairs |= {(m, a, b) for a in lig if a in ml for b in rec if b in mo}
         lig_reviews = {a: rf(a) for a in lig if rf(a) is not None}
         rec_reviewed = [b for b in rec if b in reviews]
@@ -532,12 +569,14 @@ def main() -> None:
             "category": cat,
             "q1_ligand_activity": q1, "binding_only_mf": ";".join(b_only),
             "q2_shared_pathways": ";".join(shared),
+            "q2_most_specific_shared": most_specific(go, shared),
             "q3_gocam_models": ";".join(models),
             "q3_gocam_linked": ";".join(sorted({l["model"] for l in links})),
             "q3_gocam_ligand_mf": ";".join(sorted({l["ligand_mf"] for l in links})),
             "q3_gocam_ligand_mf_is_ligand_activity": (any(LIGAND_ACTIVITY in go.ancestors(l["ligand_mf"])
                                                           for l in links) if links else ""),
             "q3_modules": ";".join(mods),
+            "q3_module_receptor_has_function": bool(mods_fn) if mods else "",
             "ligand_reviewed": ";".join(symbol.get(a, a) for a in lig_reviews),
             "ligand_core_ligand_mf": any(f["core_ligand_mf"] for f in lig_reviews.values()) if lig_reviews else "",
             "ligand_removed_ligand_rows": ";".join(removed),
@@ -546,40 +585,48 @@ def main() -> None:
 
     # module-only: human accession pairs in modules that CellPhoneDB lacks
     module_only = []
-    for m, (ml, _mo, strict) in sorted(modules.items()):
+    module_pairs_other_label = set()
+    for m, (ml, _mo, strict, _f) in sorted(modules.items()):
         human_l = sorted(a for a in ml if a in symbol)
         human_r = sorted(b for b in strict if b in symbol)
         for a in human_l:
             for b in human_r:
-                if (a, b) not in cpdb_protein_pairs:
+                if (a, b) in cpdb_any_pairs and (a, b) not in cpdb_protein_pairs:
+                    module_pairs_other_label.add((a, b))
+                if (a, b) not in cpdb_any_pairs:
                     shared = shared_pathways(go, bp.get(a, set()), bp.get(b, set()))
                     module_only.append({"module": m, "ligand": a, "ligand_symbol": symbol[a],
                                         "receptor": b, "receptor_symbol": symbol[b],
-                                        "ligand_in_cpdb": a in cpdb_ligands,
+                                        "ligand_in_cpdb": a in cpdb_any_proteins,
                                         "q2_shared_pathways": ";".join(shared)})
 
     op_pairs = load_omnipath(args.data / "omnipath_intercell.tsv", args.data / "omnipath_interactions.tsv")
-    op_only = sorted(op_pairs - cpdb_protein_pairs)
+    op_only = sorted(op_pairs - cpdb_any_pairs)
+    op_only_vs_lr = op_pairs - cpdb_protein_pairs
     op_only_rows = []
     for a, b in op_only:
         q1 = has_ligand_mf(go, mf.get(a, set()))
         shared = shared_pathways(go, bp.get(a, set()), bp.get(b, set()))
         op_only_rows.append({"ligand": a, "ligand_symbol": symbol.get(a, a), "receptor": b,
                              "receptor_symbol": symbol.get(b, b), "q1_ligand_activity": q1,
-                             "q2_shared_pathways": ";".join(shared)})
+                             "q2_shared_pathways": ";".join(shared),
+                             "q2_most_specific_shared": most_specific(go, shared)})
 
-    def write_tsv(name, recs):
-        if not recs:
-            return
+    def write_tsv(name, recs, fields):
+        # header-only when empty, so a stale file never survives a re-run
         with open(args.out / name, "w", newline="") as fh:
-            w = csv.DictWriter(fh, fieldnames=list(recs[0]), delimiter="\t", lineterminator="\n")
+            w = csv.DictWriter(fh, fieldnames=fields, delimiter="\t", lineterminator="\n")
             w.writeheader()
             w.writerows(recs)
 
     records.sort(key=lambda x: (x["category"], x["interaction"]))
-    write_tsv("cpdb_pair_audit.tsv", records)
-    write_tsv("module_only_pairs.tsv", module_only)
-    write_tsv("omnipath_only_pairs.tsv", op_only_rows)
+    write_tsv("cpdb_pair_audit.tsv", records, list(records[0]) if records else ["interaction"])
+    write_tsv("module_only_pairs.tsv", module_only,
+              ["module", "ligand", "ligand_symbol", "receptor", "receptor_symbol", "ligand_in_cpdb",
+               "q2_shared_pathways"])
+    write_tsv("omnipath_only_pairs.tsv", op_only_rows,
+              ["ligand", "ligand_symbol", "receptor", "receptor_symbol", "q1_ligand_activity",
+               "q2_shared_pathways", "q2_most_specific_shared"])
 
     cat_counts = collections.Counter(x["category"] for x in records)
     cls_by_cat = collections.defaultdict(collections.Counter)
@@ -610,12 +657,19 @@ def main() -> None:
         "q3_gocam_link_ligand_mf_not_ligand_activity": sum(x["q3_gocam_ligand_mf_is_ligand_activity"] is False
                                                            for x in records),
         "q3_in_module": sum(bool(x["q3_modules"]) for x in records),
+        "q3_in_module_receptor_without_function_only": sum(x["q3_module_receptor_has_function"] is False
+                                                           for x in records),
+        "go_supported_by_most_specific_shared": collections.Counter(
+            x["q2_most_specific_shared"] for x in records if x["category"] == "go_supported").most_common(15),
         "module_pairs_matched_in_cpdb": len(seen_module_pairs),
         "module_only_pairs": len(module_only),
+        "module_pairs_in_cpdb_under_other_label": len(module_pairs_other_label),
         "omnipath_pairs": len(op_pairs),
         "cpdb_protein_pairs": len(cpdb_protein_pairs),
-        "omnipath_and_cpdb": len(op_pairs & cpdb_protein_pairs),
+        "cpdb_all_protein_pairs_either_orientation": len(cpdb_any_pairs),
+        "omnipath_and_cpdb": len(op_pairs & cpdb_any_pairs),
         "omnipath_only": len(op_only),
+        "omnipath_only_vs_ligand_receptor_subset_ordered": len(op_only_vs_lr),
         "omnipath_only_with_q1_and_q2": sum(r["q1_ligand_activity"] and bool(r["q2_shared_pathways"])
                                             for r in op_only_rows),
         "top_classifications_by_category": {k: v.most_common(8) for k, v in sorted(cls_by_cat.items())},
@@ -626,7 +680,8 @@ def main() -> None:
     (args.out / "RESULTS.md").write_text(render_results(summary, records, module_only, go))
     print(json.dumps({k: summary[k] for k in ("audited_interactions", "categories", "q3_in_same_gocam", "q3_gocam_direct_link",
                                               "q3_gocam_link_ligand_mf_not_ligand_activity",
-                                              "q3_in_module", "module_only_pairs", "omnipath_only")}, indent=2))
+                                              "q3_in_module", "module_only_pairs", "omnipath_only",
+                                              "omnipath_only_vs_ligand_receptor_subset_ordered")}, indent=2))
 
 
 if __name__ == "__main__":

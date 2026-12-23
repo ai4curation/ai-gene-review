@@ -22,6 +22,20 @@ date -u +%Y-%m-%d > "$DATA_DIR/OMNIPATH_RETRIEVED"
 echo "fetched OmniPath interactions and intercell roles"
 curl -sSfL -o "$DATA_DIR/HOM_MouseHumanSequence.rpt" https://www.informatics.jax.org/downloads/reports/HOM_MouseHumanSequence.rpt
 echo "fetched MGI human-mouse homology report"
-curl -sSfL -o "$DATA_DIR/goa_human.gaf.gz" https://current.geneontology.org/annotations/goa_human.gaf.gz
-curl -sSfL -o "$DATA_DIR/go-basic.obo" https://purl.obolibrary.org/obo/go/go-basic.obo
+# GO: set GO_RELEASE (a dated directory on release.geneontology.org, e.g.
+# 2026-08-05) to pin the ontology and the archived human GAF
+# (annotations/gaf/HUMAN-uniprot.gaf.gz) together. Unset, the live files are used:
+# the PURL ontology and the GAF served at current.geneontology.org, which can lag
+# the ontology by months. The committed results used the live files (GO
+# releases/2026-07-26, a version with no dated archive; GAF generated
+# 2026-05-21); summary.json records both, and OmniPath is a live service that
+# cannot be pinned, so a re-run will not reproduce the committed numbers exactly.
+if [ -n "${GO_RELEASE:-}" ]; then
+  GO_BASE="https://release.geneontology.org/$GO_RELEASE"
+  curl -sSfL -o "$DATA_DIR/goa_human.gaf.gz" "$GO_BASE/annotations/gaf/HUMAN-uniprot.gaf.gz"
+  curl -sSfL -o "$DATA_DIR/go-basic.obo" "$GO_BASE/ontology/go-basic.obo"
+else
+  curl -sSfL -o "$DATA_DIR/goa_human.gaf.gz" https://current.geneontology.org/annotations/goa_human.gaf.gz
+  curl -sSfL -o "$DATA_DIR/go-basic.obo" https://purl.obolibrary.org/obo/go/go-basic.obo
+fi
 echo "fetched goa_human.gaf.gz and go-basic.obo ($(grep -m1 '^data-version' "$DATA_DIR/go-basic.obo"))"

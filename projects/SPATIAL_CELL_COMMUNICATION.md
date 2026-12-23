@@ -53,8 +53,12 @@ inputs fetched by [scripts/fetch_data.sh](SPATIAL_CELL_COMMUNICATION/scripts/fet
 Full generated output:
 [results/RESULTS.md](SPATIAL_CELL_COMMUNICATION/results/RESULTS.md), with per-pair
 tables in `results/`. Inputs: CellPhoneDB data v5.0.0, OmniPath (retrieved
-2026-11-23), goa_human.gaf generated 2026-05-21, GO release 2026-07-26, and the
-repository's modules, gene reviews and production GO-CAMs.
+2026-11-23, and again 2026-12-23 for the re-run after review; both retrievals gave
+the same 5,072 ligand-receptor pairs), goa_human.gaf generated 2026-05-21, GO
+release 2026-07-26, and the repository's modules, gene reviews and production
+GO-CAMs. OmniPath is a live service and the GAF served as current lags the
+ontology, so a re-run will not reproduce these numbers exactly; `fetch_data.sh`
+can pin GO and the GAF to a dated release with `GO_RELEASE`.
 
 CellPhoneDB v5.0.0 has 2,911 interactions. The audit covers its 1,475 protein
 ligand-receptor interactions. It skips 1,033 non-protein ones, where CellPhoneDB
@@ -86,14 +90,31 @@ Findings:
   ligand-activity term, so C5a's anaphylatoxin activity is not captured as ligand
   activity. This belongs in the binding-term MODIFY batch, and the pair itself is not
   in doubt.
-- **CellPhoneDB lacks some well-established curated pairs.** These ligands are absent
-  from CellPhoneDB altogether: MIF and DDT (with the CD74-CD44 receptor complex), the
-  collagens with DDR1 and DDR2, NTN3 and SLIT3 (`results/module_only_pairs.tsv`).
-  They are candidates to report to CellPhoneDB.
-- **OmniPath is broader.** It has 5,072 ligand-receptor protein pairs, of which 1,237
-  are also CellPhoneDB pairs (1,484 once complexes are split into subunit pairs). Of
-  the 3,835 OmniPath-only pairs, 707 have GOA support for both the ligand activity and
-  a shared pathway.
+- **CellPhoneDB lacks some well-established curated pairs.** 59 module
+  ligand-receptor pairs are absent from every CellPhoneDB protein interaction, in
+  either orientation (`results/module_only_pairs.tsv`). These ligands are absent from
+  CellPhoneDB altogether: MIF and DDT (with the CD74-CD44 receptor complex), NTN3 and
+  SLIT3. The collagen-DDR1/DDR2 pairs are also missing, although CellPhoneDB has the
+  collagens in its integrin adhesion rows. They are candidates to report to
+  CellPhoneDB.
+- **OmniPath is broader.** It has 5,072 ligand-receptor protein pairs, of which 1,370
+  are CellPhoneDB protein pairs of some kind. 3,702 are absent from every CellPhoneDB
+  protein interaction in either orientation, and 705 of those have GOA support for
+  both the ligand activity and a shared pathway. The comparison counts all 3,869
+  CellPhoneDB protein pairs (complexes split into subunit pairs, both orientations),
+  including adhesion, ligand-ligand and receptor-receptor rows; against the 1,484
+  pairs of the audited Ligand-Receptor subset alone, 3,835 would read as
+  OmniPath-only.
+- **The module candidates can be ranked.** Q2 accepts any shared signaling term below
+  the generic roots, so a broad term such as *transmembrane receptor protein tyrosine
+  kinase signaling pathway* can pair unrelated members of one superfamily. Each pair
+  now carries its most specific shared term (`q2_most_specific_shared`). The 858
+  go_supported pairs are led by canonical Wnt signaling (313), BMP signaling (71) and
+  chemokine-mediated signaling (64).
+- **Three module matches rest on a receptor-side step that states no function.**
+  They are the ephrin-B pairs EFNB2-EPHB4, EFNB1-EPHA2 and EFNB1-EPHB4, all in
+  `ephrin_receptor_signaling`. The other 90 module matches go through a step with a
+  stated receptor or transducer activity.
 
 ### GO-CAM check
 
@@ -130,13 +151,18 @@ Both modules are drafts, and their GO-CAM checks are described above.
   CCR7 carries *C-C chemokine receptor activity*. The pathway is GO:0038118 *C-C
   chemokine receptor CCR7 signaling pathway*, with the ligand-specific children
   GO:0038119 and GO:0038120 on the variants. Scope is Euteleostomi, from the CCR7
-  PAINT node PTN002573880.
+  PAINT node PTN002573880. Senders (T cell zone reticular cells and high endothelial
+  venule endothelium) and receivers (naive T cells and mature conventional dendritic
+  cells) are recorded in `cell_types`, and the annotons carry *T cell chemotaxis* and
+  *dendritic cell chemotaxis* as the cellular outcome.
 - [`modules/cxcr5_chemokine_signaling.yaml`](../modules/cxcr5_chemokine_signaling.yaml):
   CXCL13 acting on CXCR5. GO has no CXCL13- or CXCR5-specific pathway term, so the
   module uses *chemokine-mediated signaling pathway* and proposes a new child term,
   "chemokine (C-X-C motif) ligand 13 signaling pathway". The sender (follicular
   dendritic cell) and receiver (B cell) are recorded in `cell_types` (decision 6).
-  Scope is Mammalia.
+  Scope is Mammalia. The B-cell outcome is chemotaxis. CXCL13 mobilizes calcium in
+  CXCR5 transfectants, but one study found no calcium flux in primary human B cells
+  (PMID:11554781), so the module confines the calcium step to transfected cells.
 - **Both pairs are now concordant in the audit.** CCL19-CCR7, CCL21-CCR7 and
   CXCL13-CXCR5 moved from go_supported once the modules existed. The pairs with
   the atypical receptors ACKR4 and CCRL2 stay go_supported, because the modules
@@ -182,7 +208,7 @@ Both modules are drafts, and their GO-CAM checks are described above.
 | Asset | Where | Use here |
 |---|---|---|
 | Ligand-first signaling modules (netrin, Slit-Robo, MIF, IL34, IL21, IL22, chemokine, C5a, TSH, endothelin, galanin, opioid, collagen-DDR, Kit, ephrin, death receptor, bombesin, fly Toll-6/7 neurotrophin) | `modules/` | Curated ligand and receptor steps for Track A, circuits for Track B |
-| Other modules with ligand-receptor steps (Notch, Wnt, Hedgehog, IL-1, KNDy, plant CLV-WUS and stomatal lineage) | `modules/` | More circuits; about 49 modules mention a ligand-activity term |
+| Other modules with ligand-receptor steps (Notch, Wnt, Hedgehog, IL-1, KNDy, plant CLV-WUS and stomatal lineage) | `modules/` | More circuits; 56 modules have a ligand-activity step |
 | Ligand and receptor gene reviews (about 30 from LIGANDS_IN_SIGNALING alone) | `genes/` | Reviewed MF/BP status per gene for the audit |
 | Ligand gap check, triage, `expected_ligands.yaml` | `projects/LIGANDS_IN_SIGNALING/` | GO-only baseline; candidate ligands per pathway term |
 | Module circuit compiler, route enumeration, gap report | `src/ai_gene_review/module_logic.py` | Engine for Track B |
