@@ -65,15 +65,17 @@ GO:0048018 receptor ligand activity; core MF = GO:0005125 cytokine activity).
 - Bare GO:0005515 with non-receptor partners FBN1, FBN2, NOG → REMOVE (protein-binding policy).
   Noggin biology captured by GO:0032331 (KEEP_AS_NON_CORE); fibrillin biology is a propeptide/matrix
   property, peripheral.
-- Growth factor activity (GO:0008083) → MODIFY to cytokine activity (GO:0005125): siblings under
-  GO:0048018; batch canonicalises BMP/GDF ligand MF to cytokine activity. (Note: TGFB1 ACCEPTed
-  growth factor activity, but the brief forbids inventing/keeping it for BMP/GDF this batch.)
+- Growth factor activity (GO:0008083, IEA) → KEEP_AS_NON_CORE: GDF5 is a genuine mitogen
+  (chondro/osteogenic growth promotion), so the term is true but non-core; the core ligand MF is
+  cytokine activity (GO:0005125) on its own rows. (Batch rule: KEEP_AS_NON_CORE for the mitogenic
+  ligands, MARK_AS_OVER_ANNOTATED for the non-mitogenic/antagonistic ones; no convention-only MODIFY.)
 - GO:0007179 TGF-beta (SMAD2/3) receptor signaling pathway TAS → MODIFY to GO:0030509 BMP signaling
   pathway: GDF5 signals via the BMP branch (SMAD1/5/8), not canonical TGFBR/SMAD2-3. GO:0007179 is a
   sibling of BMP signaling under GO:0141091, not an ancestor (confirmed via OLS ancestors of GO:0030509).
-- GO:0007178 and GO:0090092 (broad ARBA pathway/regulation terms) → TOO_GENERAL (specific BMP
-  signaling / positive regulation of BMP signaling asserted on own rows; confirmed GO:0030509 is a
-  descendant of GO:0007178 via OLS).
+- GO:0007178 cell surface receptor protein ser/thr kinase signaling pathway → ACCEPT: aligned with the
+  siblings (BMP15/GDF9/GDF10), it is a respectably specific signalling-mode term for a TGF-beta-family
+  ligand (not a membrane-style umbrella), so it is kept rather than marked TOO_GENERAL. GO:0090092
+  (broad ARBA regulation term) → TOO_GENERAL (positive regulation of BMP signaling asserted on its own row).
 - Core chondrogenic/SMAD/BMP rows (GO:0030509, GO:0060391, GO:0032332, GO:0060591, GO:0030513) → ACCEPT.
 - GO:0042802 identical protein binding (homodimer) → KEEP_AS_NON_CORE.
 - No IBA row is REMOVEd/MARK_AS_OVER_ANNOTATED, so `just phylo` was not required.
