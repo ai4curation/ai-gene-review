@@ -4,6 +4,7 @@ import re
 import shlex
 import shutil
 import subprocess
+import sys
 import time
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -4529,6 +4530,54 @@ def gocam_compartments(
         )
     else:
         typer.echo(text)
+
+
+@app.command()
+def rank_gocams(
+    gocams_dir: Annotated[
+        Path,
+        typer.Option(
+            "--gocams-dir",
+            help="Directory of cached GO-CAM models and reviews",
+            exists=True,
+            file_okay=False,
+        ),
+    ] = Path("gocams"),
+    min_activities: Annotated[
+        int,
+        typer.Option("--min-activities", min=1, help="Skip models with fewer assessed activities"),
+    ] = 1,
+    limit: Annotated[
+        Optional[int],
+        typer.Option("--limit", "-n", min=1, help="Only report the N worst models"),
+    ] = None,
+    output: Annotated[
+        Optional[Path],
+        typer.Option("--output", "-o", help="Write the TSV to this file instead of stdout"),
+    ] = None,
+):
+    """Rank reviewed GO-CAM models from worst to best, as TSV.
+
+    The score is the mean over a model's activities of OK = 1, UNCERTAIN = 0.5
+    and WRONG = 0. Ties go to the model with more WRONG activities, then more
+    conflicts with gene reviews, then more QC flags. Models without a review
+    are not ranked.
+
+    Examples:
+        ai-gene-review rank-gocams --min-activities 3 --limit 20
+        ai-gene-review rank-gocams -o reports/gocam-ranking.tsv
+    """
+    from ai_gene_review.gocam_rank import rank_gocams as _rank
+    from ai_gene_review.gocam_rank import write_ranking_tsv
+
+    rows = _rank(gocams_dir, min_activities=min_activities)[:limit]
+    if output:
+        output.parent.mkdir(parents=True, exist_ok=True)
+        with output.open("w", encoding="utf-8", newline="") as handle:
+            write_ranking_tsv(rows, handle)
+        typer.echo(f"✓ Wrote {len(rows)} ranked models to {output}")
+    else:
+        write_ranking_tsv(rows, sys.stdout)
 
 
 @app.command()
