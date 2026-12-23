@@ -12,11 +12,14 @@ complete EC number: 1306 rows on 1043 proteins, NCBIfam release 20.0. The review
 action is read afterwards and is never an input to the verdict. Proposed (`NEW`) rows
 are skipped. **No review is changed here.**
 
-Three accessions have two review folders each: Q88JG9 (`aldB-II` and `pedI`), Q88IJ7
-(`aroE` and `aroE__Q88IJ7`) and Q88JU3 (`quiC1` and `quiC1_qsuB`). The sweep merges their
-rows under the first folder in sort order. For Q88JG9 the two reviews disagree on
-`GO:0004029` and `GO:0004030`. The open question for each pair is whether both folders
-should exist, and the generated list names both.
+The first run found three accessions with two review folders each: Q88JG9 (`aldB-II` and
+`pedI`), Q88IJ7 (`aroE` and `aroE__Q88IJ7`) and Q88JU3 (`quiC1` and `quiC1_qsuB`). Each pair
+has since been merged into one folder: `aldB-II`, `aroE__Q88IJ7` and `quiC1`. The merges
+reconciled the two rows the Q88JG9 reviews disagreed on (`GO:0004029` and `GO:0004030`).
+They also corrected Q88IJ7, which its structure places in the AroE-like1 (Ael1) class
+rather than among canonical AroE enzymes. The sweep was re-run after the merges. Rows a
+review marks `TOO_GENERAL` count as kept, since that action judges the term and never says
+the claim is false; there are 12 of them.
 
 - Runner: [`run_sweep.py`](run_sweep.py), about 6 minutes once sequences and the pressed
   library are cached. `--rerender` re-derives the lists from saved scores.
@@ -30,15 +33,15 @@ should exist, and the generated list names both.
 
 | reviewer action | rows | passes a target family (ABOVE_TC) | below cutoff or other family only (BTC, SFA) | no family carries the activity (NO_MODEL) |
 |---|---|---|---|---|
-| kept (ACCEPT, KEEP_AS_NON_CORE) | 1014 | 827 (82%) | 118 | 59 |
+| kept (ACCEPT, KEEP_AS_NON_CORE, TOO_GENERAL) | 1025 | 834 (81%) | 120 | 61 |
 | removed (REMOVE, MARK_AS_OVER_ANNOTATED) | 169 | 80 (47%) | 67 | 19 |
 
-Excluding rows where no family carries the activity, the pass rates are 87% (827 of 955)
+Excluding rows where no family carries the activity, the pass rates are 87% (834 of 964)
 for kept rows and 53% (80 of 150) for removed rows.
 
 Kept rows also include 10 BETWEEN_NC_TC verdicts and removed rows include 3; the other
-123 rows carry another action, such as MODIFY or UNDECIDED. Most kept rows pass a family that carries the
-activity. But nearly half of the removed rows pass one too, so passing a family is weak
+112 rows carry another action, such as MODIFY or UNDECIDED. Most kept rows pass a family
+that carries the activity. But nearly half of the removed rows pass one too, so passing a family is weak
 evidence that a removal was wrong. The reasons are below.
 
 ## What the disagreement lists contain
@@ -93,7 +96,7 @@ The record's support for the annotated EC can still be the weak point. In yihU t
 evidence (PMID:19372223), but the protein's own family is named for its
 sulfolactaldehyde reductase activity, and the review keeps the row as non-core.
 
-### Kept rows no family is mapped to, though the protein passes another family (41)
+### Kept rows no family is mapped to, though the protein passes another family (43)
 
 No NCBIfam family carries the term, so the verdict is `NO_MODEL`, but the protein passes
 some function-level family. In 15 rows every passing family is `[named]`, so the protein's
@@ -104,7 +107,7 @@ term. Most other rows are a related activity of a broader family: lysine and arg
 racemase on the broad-specificity racemase alr, leucine transaminase on the
 branched-chain transaminase ilvE, and cysteine desulfhydrase on metC and cysK.
 
-### Kept rows below cutoff with no competing family (45)
+### Kept rows below cutoff with no competing family (47)
 
 These are the weakest leads. The closest family is usually the expected one, scored just
 below its cutoff: sodB 343.9 / 348.0, ppnP 120.6 / 143.0, aruC 340.7 / 372.0, and the

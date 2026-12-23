@@ -78,3 +78,17 @@ leukocyte adhesion, muscle costameres/myotendinous junctions (N-RAP, synemin par
 
 GO:0008093 is "cytoskeletal adaptor activity" in current QuickGO; the local term cache still
 has the older label "cytoskeletal anchor activity", which gives one validation warning.
+
+## Tension exposes vinculin-binding sites in the rod
+
+Del Rio et al. stretched an isolated talin rod fragment and counted bound
+vinculin heads by fluorescence. They observed up to one bound head without load
+and up to three at 12 pN. Margadant et al. followed the separation of
+two fluorophores at opposite ends of talin-1 in CV1-cell adhesions. Myosin
+inhibition reduced end-to-end extension. The cellular assay establishes
+contractility-dependent stretch. The rod-fragment assay shows that stretching
+can expose further binding sites. [Rod measurements, PMID:19179532](https://pubmed.ncbi.nlm.nih.gov/19179532/) · [Live-cell imaging, PMID:22205879](https://pubmed.ncbi.nlm.nih.gov/22205879/)
+
+Ciobanasu et al. reconstituted the next step with human talin and vinculin.
+Actomyosin recruited vinculin to a talin-coated surface, and full-length
+vinculin promoted continued actin-filament recruitment. [Reconstitution, PMID:24452080](https://pubmed.ncbi.nlm.nih.gov/24452080/) · [Talin–vinculin module](../../../modules/talin_vinculin_actin_reinforcement.yaml)

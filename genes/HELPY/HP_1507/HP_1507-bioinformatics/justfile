@@ -3,6 +3,18 @@ fetch:
     curl --fail --location https://files.rcsb.org/download/8H52.pdb --output data/8H52.pdb
     curl --fail --location https://files.rcsb.org/download/3N29.pdb --output data/3N29.pdb
 
+# Inputs for the gene-model check: the asserted CDS region and the RefSeq protein.
+fetch-cds:
+    curl --fail --location --output data/HP_1507-cds-AE000511.1.fna \
+        'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=AE000511.1&seq_start=1580280&seq_stop=1581479&rettype=fasta&retmode=text'
+    curl --fail --location --output data/WP_015056101.1.faa \
+        'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=WP_015056101.1&rettype=fasta&retmode=text'
+
 analyze:
     uv run --python 3.12 python scripts/ligand_contacts.py --pdb data/8H52.pdb --chain A --ligand NAP --first-residue 1 --last-residue 30 --cutoff 4.0 --output results/8H52-NADP-contacts.json
     uv run --python 3.12 python scripts/ligand_contacts.py --pdb data/3N29.pdb --chain A --ligand PLP --first-residue 35 --last-residue 45 --cutoff 4.0 --output results/3N29-PLP-control.json
+
+# Re-derive the gene-model claim: does the asserted CDS give the RefSeq protein,
+# and is the UniProt entry that protein with its N-terminus missing?
+check-gene-model:
+    uv run --python 3.12 python scripts/cds_translation.py --cds data/HP_1507-cds-AE000511.1.fna --refseq data/WP_015056101.1.faa --uniprot ../HP_1507-uniprot.txt --output results/HP_1507-cds-translation.json

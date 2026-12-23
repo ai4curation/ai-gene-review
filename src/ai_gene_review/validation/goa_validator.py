@@ -11,7 +11,7 @@ from typing import Any, Dict, Iterable, List, Optional, Set, Tuple
 import requests
 import yaml
 
-from ai_gene_review.tools.backfill_record_sections import load_marked
+from ai_gene_review.validation.marked_yaml import load_marked
 
 from ai_gene_review.evidence import (
     EXPERIMENTAL_EVIDENCE_CODES as EXPERIMENTAL_EVIDENCE_CODES,

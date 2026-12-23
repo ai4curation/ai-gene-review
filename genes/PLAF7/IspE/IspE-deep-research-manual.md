@@ -1,0 +1,11 @@
+# Evidence for the function of PfIspE
+
+## Which protein was tested?
+
+The 2024 enzyme study identifies PfIspE as A0A1B1TK84 in supplementary Figure S4. UniProt retired that entry when it ceased retaining these isolate records. UniSave entry version 30 and the 3D7 entry Q8I470 version 136 both have 537 residues and CRC64 56DFA62D9C6CF57E. UniParc groups both accessions under UPI00000860E1. The assayed protein therefore represents the 3D7 sequence. The paper identifies NF54 separately as the strain in its whole-cell assay. [Biochemical study](https://pubmed.ncbi.nlm.nih.gov/39524657/) · [Supporting information, sections 1–2 and Fig. S4](https://doi.org/10.1021/acsomega.4c06038.s001) · [Archived accession](https://rest.uniprot.org/unisave/A0A1B1TK84?format=txt&versions=30) · [UniParc sequence record](https://www.uniprot.org/uniparc/UPI00000860E1)
+
+Table 1 and supplementary Figure S1 report inhibition measured against isolated PfIspE. Section 2 describes a coupled activity assay with CDP-ME and ATP. Its detailed recipe names E. coli IspE, while the figure explicitly labels the parasite enzyme. The PfIspE data establish biochemical activity in the screen. They do not provide an independent chemical identification of the parasite reaction product. Lüttgen et al. determined the position of the phosphate in the product of the purified E. coli ortholog. The reaction is the fourth step of the MEP route when counted from DXS. [Parasite enzyme and supplement](https://doi.org/10.1021/acsomega.4c06038) · [Bacterial product assignment](https://pubmed.ncbi.nlm.nih.gov/10655484/)
+
+Kadian et al. compared the gene sequence in Indian isolates with 3D7 and modeled the protein. Their substrate-binding domain assignments come from the model. The later purified-enzyme assay supplies the independent biochemical evidence. Parasite growth inhibition in the 2024 paper does not establish that IspE accounts for the cellular effect. [Isolate study](https://pubmed.ncbi.nlm.nih.gov/30997887/) · [Biochemical study](https://pubmed.ncbi.nlm.nih.gov/39524657/)
+
+To repeat the accession check, read the SQ line in the versioned UniSave record linked above and in the accompanying IspE-uniprot.txt. For a sequence-level check, query the UniParc record as JSON and look up Q8I470 and A0A1B1TK84 in its uniParcCrossReferences. Both refer to the same sequence object.
