@@ -1,0 +1,15 @@
+# Experimental localization of the short COPS9 splice product
+
+Rozen et al., *Cell Reports* (2015), PMID:26456823, PMC5724754. Figure 4 and the accompanying results distinguish the 57-residue CSNAP product from MYEOV2-L.
+
+**Figure 4A, fractionation after UV exposure.** The legend specifies the three fractions.
+
+> HeLa cells were fractionated into cytoplasmic, nuclear soluble, and chromatin-associated fractions, with or without prior exposure to UV light.
+
+> Like CSN subunits, CSNAP, but not Myeov2-L (My2-L), is recruited to the nucleoplasmic and chromatin fractions following DNA damage induction.
+
+**Figure 4B, live-cell imaging.** The authors specified the compartments in which they measured fluorescence recovery. The constructs included full-length short CSNAP and deletion controls.
+
+> To study the diffusion kinetics of CSNAP in live cells, we performed fluorescence recovery after photobleaching (FRAP) measurements, in both the cytosol and nuclear compartments of HEK293 cells stably expressing different fluorescently tagged CSNAP constructs.
+
+[Primary article, Figure 4 and Results](https://pmc.ncbi.nlm.nih.gov/articles/PMC5724754/#F4)

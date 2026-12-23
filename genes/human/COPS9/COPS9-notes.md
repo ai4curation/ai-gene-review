@@ -16,3 +16,5 @@ The canonical QuickGO export contains 14 rows, including three distinct binding 
 
 An exact QuickGO search for GO:0005829 on human Q8WXC6, mouse Q3U898 and bovine Q32PD7 returned zero rows. Human Figure 4B supplies separate evidence for cytosol. The compartment is part of cytoplasm; both original cytoplasm rows remain in the review.
 The same exact-term query for human COPS9 and nucleoplasm returned three rows, providing a positive control for the comparator search.
+
+Human COP9 subunits COPS3 (Q9UNS2) and COPS8 (Q99627) each have an exact cytosol IDA from GO_REF:0000052. COPS6 (Q7L5N1) has three cytosol TAS annotations from Reactome. All three comparators were checked in human QuickGO on 2026-12-23 with goUsage=exact for GO:0005829. The proposed COPS9 location is supported independently by the human short-product imaging experiment.
