@@ -58,12 +58,16 @@ and autosomal dominant/recessive distal renal tubular acidosis (DRTA1/DRTA4).
 
 ## Curation decisions (by term group)
 
-- **MF transport terms** (GO:0005452 solute:inorganic anion antiporter, GO:0140900
-  chloride:bicarbonate antiporter, GO:0015106 bicarbonate transporter, GO:0015108
-  chloride transporter): ACCEPT — all are the evolved, substrate-specific exchange
-  activity. GO:0008509 monoatomic anion transmembrane transporter is TOO_GENERAL
-  (chloride transmembrane transporter GO:0015108 is asserted).
-- **GO:0005515 protein binding** (12 IPI rows): REMOVE per protein-binding policy
+- **MF transport terms**: GO:0140900 chloride:bicarbonate antiporter (the specific
+  coupled activity) is the core MF; GO:0015106 bicarbonate transporter and GO:0015108
+  chloride transporter are the substrate-specific facets, kept ACCEPT. The genus terms
+  GO:0005452 (solute:inorganic anion antiporter — names neither solute) and GO:0008509
+  (monoatomic anion transmembrane transporter) are too general once GO:0140900 is
+  asserted: all five GO:0005452 rows (IDA, IEA, Reactome TAS) and the GO:0008509 rows
+  are TOO_GENERAL - uniform per-term action (TOO_GENERAL judges the term, not the
+  evidence), matching SLC4A3 which marks GO:0005452 TOO_GENERAL. (Reconciled per
+  PR #9423 review item 1.)
+- **GO:0005515 protein binding** (14 IPI rows): REMOVE per protein-binding policy
   (uninformative). Informative partners are captured by ankyrin binding, the
   ankyrin-1 complex, cytoskeletal protein binding and homodimerization terms. The
   HuRI (PMID:32296183) hits (ADAM33, BMP10, CFHR5, TMEM60) are high-throughput Y2H
