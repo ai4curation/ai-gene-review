@@ -33,7 +33,7 @@ online 2026-11-26); cited by DOI, cached at `publications/DOI_10.1038_s41593-026
   `GO:0098982 GABA-ergic synapse` (IDA; caveat: tagged overexpression construct).
 - **Necessity:** shRNA knockdown of Cdh22 reduces mIPSC frequency (−56% Cs-gluconate; −32%
   pharmacologically isolated) and reduces PV+ (Syt2+) perisomatic bouton density, with
-  shRNA-resistant rescue → NEW BP row `GO:0007416 synapse assembly` (IMP, involved_in). CDH22 is
+  shRNA-resistant rescue → NEW BP row `GO:1904862 inhibitory synapse assembly` (IMP, involved_in). CDH22 is
   the adhesion molecule physically at the synapse (participation test passes — unlike the TF
   FEZF2, which acts upstream), so `involved_in` is appropriate, as for neuroligins.
 - **Specificity:** knockdown of Cdh22 (or Fezf2) does **not** affect mEPSCs
@@ -49,7 +49,7 @@ online 2026-11-26); cited by DOI, cached at `publications/DOI_10.1038_s41593-026
 | GO:0007155 cell adhesion / GO:0098609 cell-cell adhesion / GO:0016020 membrane | TOO_GENERAL | Entailed by the specific homophilic / calcium-dependent cell-cell adhesion and plasma-membrane terms asserted here. Term-level, not an evidence challenge. |
 | GO:0044331 (obsolete) cell-cell adhesion mediated by cadherin | KEEP_AS_NON_CORE | Obsolete term, redundant with the accepted GO:0016339 row. Flagged; not REMOVE (biology correct). |
 | GO:0098982 GABA-ergic synapse | NEW (IDA) | Perisomatic PV+ postsynaptic localization of CDH22-HA. |
-| GO:0007416 synapse assembly | NEW (IMP) | Knockdown + rescue; PV+ perisomatic inhibitory synapse formation. |
+| GO:1904862 inhibitory synapse assembly | NEW (IMP) | Knockdown + rescue; PV+ perisomatic inhibitory synapse formation. Inhibitory-specific term (knockdown hits mIPSCs not mEPSCs). |
 
 All generic classical-cadherin IBA/IEA/ISO rows kept (ACCEPT for the core homophilic/
 calcium-dependent adhesion and cadherin/calcium binding; KEEP_AS_NON_CORE for the peripheral
@@ -60,6 +60,8 @@ adherens-junction, catenin-complex, cell-migration/morphogenesis inferences).
   for the function under review). The embryonic/developmental expression (PubMed:10398531, the
   original PB-cadherin paper) is only lightly reviewed — the GOA carries no experimental rows
   from it.
-- A more specific "inhibitory/GABAergic perisomatic synapse assembly" CC/BP term, if one exists
-  or is created, would be preferable to GO:0098982 + GO:0007416; recorded as a suggested question.
+- The BP row uses `GO:1904862 inhibitory synapse assembly`, the inhibitory-specific child of
+  GO:0007416 synapse assembly (knockdown hits mIPSCs not mEPSCs). A still-more-specific
+  "GABAergic/PV+ perisomatic synapse assembly" term does not exist; if one is created it would
+  refine GO:1904862 + GO:0098982. Recorded as a suggested question.
 - Mouse Fezf2 review and the FEZF2→Cdh22→PV-synapse module are handled separately (parent task).
