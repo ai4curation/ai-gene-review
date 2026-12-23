@@ -34,3 +34,10 @@ All 51 original annotation identities were preserved. No research jobs, publicat
 Supersedes the statements above that the PMID:21499263 IPI row "is UNDECIDED" / "remains UNDECIDED because the ligand interpretation is experimentally disputed".
 
 - The GO:0005515 protein binding IPI row from PMID:21499263 is now REMOVE, consistent with the other 19 generic GO:0005515 IPI rows in this review (annotation-reviewer policy: generic binding is uninformative). The cached full text shows the interaction is the ligand-induced FLS2-BAK1 association detected by reciprocal co-IP [PMID:21499263 "Like flg22, CLV3p also induced the immediate interaction between FLS2 and BAK1 detected by reciprocal co-immunoprecipitation (co-IP)"]. Removing the row does not deny the FLS2-BAK1 association; the CLV3p ligand context remains disputed (PMID:22923673), and the informative receptor activity is carried by GO:0038187 (MODIFY on the PMID:24114786 row).
+
+
+## 2026-12-23 — PAMP module audit follow-up
+
+Removed endosome membrane from kinase core locations: trafficking is demonstrated, but a separate endosomal catalytic step is not. The original location rows remain.
+
+An independent annotation-reviewer consultation screened the panel judgments. This is a source-bounded follow-up, not a claim that every cited full text was accessible. Unresolved source-level claims are explicitly retained as UNDECIDED. Original annotation payloads were compared with the branch baseline; only reviewer judgments changed, apart from the explicitly withdrawn authored RBOHD proposal.

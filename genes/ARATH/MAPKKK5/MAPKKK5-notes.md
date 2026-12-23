@@ -33,3 +33,10 @@ cached papers PMID:27679653 (full text), PMID:35652263 (full text), PMID:2987198
 - PRR signaling (GO:0002221) -> MODIFY to GO:0002752.
 - Defense/callose/immune-regulation rows kept non-core (necessity via MAPK relay, not participation in effector steps).
 - No NEW annotations.
+
+
+## 2026-12-23 — PAMP module audit follow-up
+
+Refined broad Ser/Thr kinase activity to the established MAPKKK activity. Cytoplasm is non-informative beside supported specific locations. Changed the unverified chloroplast prediction from rejection to UNDECIDED; other locations and absence of a transit-peptide annotation do not disprove an additional pool.
+
+An independent annotation-reviewer consultation screened the panel judgments. This is a source-bounded follow-up, not a claim that every cited full text was accessible. Unresolved source-level claims are explicitly retained as UNDECIDED. Original annotation payloads were compared with the branch baseline; only reviewer judgments changed, apart from the explicitly withdrawn authored RBOHD proposal.

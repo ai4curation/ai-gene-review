@@ -36,3 +36,12 @@ Provenance carried over from the other review's notes:
 - Cytosolic site of MAPKKK5-MKK5 interaction [PMID:27679653 "MAPKKK5 interacts with MKK2, MKK4, and MKK5 mainly in the cytosol"]
 - AIK1 activates MKK5 [PMID:27913741 "AIK1 was localized in the cytoplasm and shown to activate MKK5 by protein phosphorylation"]
 - YDA-MKK4/MKK5-MPK3/MPK6 in inflorescence [PMID:23263767 "the YDA-MKK4/MKK5-MPK3/MPK6 cascade functions downstream of the ER receptor in regulating localized cell proliferation"]
+
+
+## 2026-12-23 — PAMP module audit follow-up
+
+Refined kinase and signalling terms and removed the unsupported EC-to-Rhea artifact assertion. Broad cytoplasm is non-core and omitted from core locations. Mitochondrial prediction and cell-division participation (PMID:27913741) remain UNDECIDED pending target-specific evidence. Regulation can itself participate in a process; lack of Results is not grounds for rejection. The inherited NEW stomatal regulation proposal is retained.
+
+An independent annotation-reviewer consultation screened the panel judgments. This is a source-bounded follow-up, not a claim that every cited full text was accessible. Unresolved source-level claims are explicitly retained as UNDECIDED. Original annotation payloads were compared with the branch baseline; only reviewer judgments changed, apart from the explicitly withdrawn authored RBOHD proposal.
+
+The final ontology/source check retains Ser/Thr, Tyr and serine specificity as complementary claims. MAPKK activity is not their GO descendant; it must not replace them solely for being more informative. UniProt explicitly curates serine phosphorylation (MKK5 cites PMID:11875555). The earlier EC-to-Rhea artifact assertion is withdrawn.

@@ -38,3 +38,12 @@ Additions from the other review:
 
 - Query (re-run 2026-10-15): QuickGO REST, `https://www.ebi.ac.uk/QuickGO/services/annotation/search?reference=PMID:32890733&limit=200` (Accept: application/json) returned 6 annotations, all GO:0009875 pollen-pistil interaction IGI acts_upstream_of_or_within, assigned by TAIR, to MKK1 (Q94A06), MKK2 (Q9S7U9), MKK4 (O80397), MKK7 (Q9LPQ3), MKK9 (Q9FX43) and MPK3 (Q39023); none to MKK3 or MPK4. The row stays UNDECIDED.
 - Full text on 2026-10-15: `fetch-pmid PMID:32890733 --force` cached abstract only (no PMC record); Europe PMC lists no PMCID (isOpenAccess N). Earlier attempts recorded in the review reason (Cell Press 403, bioRxiv 429) were not re-tested.
+
+
+## 2026-12-23 — PAMP module audit follow-up
+
+Refined kinase and signalling terms to MAPKK activity and MAPK cascade. Removed the unsupported EC-to-Rhea artifact claim. Cytoplasm is not a core location; more specific retained localization makes broad rows TOO_GENERAL. The inherited NEW stomatal-development regulation proposal is retained: PMID:17259259 supports signaling participation.
+
+An independent annotation-reviewer consultation screened the panel judgments. This is a source-bounded follow-up, not a claim that every cited full text was accessible. Unresolved source-level claims are explicitly retained as UNDECIDED. Original annotation payloads were compared with the branch baseline; only reviewer judgments changed, apart from the explicitly withdrawn authored RBOHD proposal.
+
+The final ontology/source check retains Ser/Thr, Tyr and serine specificity as complementary claims. MAPKK activity is not their GO descendant; it must not replace them solely for being more informative. UniProt explicitly curates serine phosphorylation (MKK5 cites PMID:11875555). The earlier EC-to-Rhea artifact assertion is withdrawn.
