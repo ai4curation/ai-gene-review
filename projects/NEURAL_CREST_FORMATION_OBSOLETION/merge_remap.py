@@ -18,7 +18,7 @@ REVIEWED = {"pax3-a": "XENLA", "zic1": "XENLA", "hes4-a": "XENLA", "id3-a": "XEN
             "sox8": "XENLA", "sox9-a": "XENLA", "sox10": "XENLA"}
 COLS = ["group", "gene_product_id", "symbol", "taxon_id", "go_term", "evidence", "qualifier", "reference",
         "assigned_by", "proposed_action", "replacement_ids", "replacement_labels", "rationale",
-        "supporting_reference", "supporting_text", "source_checked", "reference_section_type", "source_error"]
+        "supporting_reference", "supporting_text", "source_checked", "reference_section_type", "source_defect_cause"]
 
 
 def reviewed_rows():
@@ -46,9 +46,9 @@ def reviewed_rows():
         rv = match.get("review") or {}
         repl = rv.get("proposed_replacement_terms") or []
         action = {"MODIFY": "REPLACE", "UNDECIDED": "UNDECIDED", "REMOVE": "REMOVE", "MARK_AS_OVER_ANNOTATED": "OVER_ANNOTATED"}.get(rv.get("action"), "REPLACE")
-        ce = rv.get("curation_error") or {}
-        # a recorded curation error quotes the misread text; show that, as the batch rows do
-        quotes = (ce.get("misread_text") or []) + (rv.get("supported_by") or [])
+        sd = next(iter(rv.get("source_defects") or []), {})
+        # a recorded source defect quotes the misread text; show that, as the batch rows do
+        quotes = (sd.get("supported_by") or []) + (rv.get("supported_by") or [])
         quote = next((s for s in quotes if str(s.get("reference_id", "")).startswith("PMID:")), {})
         out.append({
             "group": "R_reviewed_in_repo", "gene_product_id": r["GENE PRODUCT ID"], "symbol": sym,
@@ -62,7 +62,7 @@ def reviewed_rows():
             "source_checked": "GENE_REVIEW",
             "reference_section_type": quote.get("reference_section_type")
             or quote_section(quote.get("reference_id", ""), quote.get("supporting_text", "")) or "",
-            "source_error": ce.get("error_type", ""),
+            "source_defect_cause": sd.get("cause", ""),
         })
     return out
 

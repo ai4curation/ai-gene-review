@@ -10,8 +10,8 @@ For each row of remap/*.tsv (excluding *.input.tsv):
   * reference_section_type, if set, must be a ManuscriptSection value, and TITLE
     or ABSTRACT must match where the quote actually sits in the cached record
     (cached full texts carry no internal headings, so body quotes stay blank);
-  * source_error, if set, must be a CurationErrorTypeEnum value (see
-    docs/curation_errors.md).
+  * source_defect_cause, if set, must be a SourceDefectCauseEnum value (see
+    docs/source_defects.md).
 
 Usage: uv run python projects/NEURAL_CREST_FORMATION_OBSOLETION/check_remap.py [files...]
 """
@@ -30,7 +30,7 @@ NTR = {"neural plate border formation", "neural crest progenitor maintenance"}
 ACTIONS = {"REPLACE", "REMOVE", "UNDECIDED", "OVER_ANNOTATED"}
 _ENUMS = yaml.safe_load(open(ROOT / "src/ai_gene_review/schema/gene_review.yaml"))["enums"]
 SECTIONS = set(_ENUMS["ManuscriptSection"]["permissible_values"])
-ERROR_TYPES = set(_ENUMS["CurationErrorTypeEnum"]["permissible_values"])
+DEFECT_CAUSES = set(_ENUMS["SourceDefectCauseEnum"]["permissible_values"])
 _cache = {}
 
 
@@ -102,13 +102,13 @@ def check(path):
                 print(f"ERROR {where}: quote not found in {pub.name}"); errors += 1
         elif act != "UNDECIDED":
             print(f"ERROR {where}: no supporting_text for a {act} decision"); errors += 1
-        sec, err = r.get("reference_section_type") or "", r.get("source_error") or ""
+        sec, err = r.get("reference_section_type") or "", r.get("source_defect_cause") or ""
         if sec and sec not in SECTIONS:
             print(f"ERROR {where}: reference_section_type {sec!r} not a ManuscriptSection"); errors += 1
         elif sec in ("TITLE", "ABSTRACT") and quote and quote_section(ref, quote) != sec:
             print(f"ERROR {where}: quote is not in the {sec} of the cached record"); errors += 1
-        if err and err not in ERROR_TYPES:
-            print(f"ERROR {where}: source_error {err!r} not a CurationErrorTypeEnum value"); errors += 1
+        if err and err not in DEFECT_CAUSES:
+            print(f"ERROR {where}: source_defect_cause {err!r} not a SourceDefectCauseEnum value"); errors += 1
     print(f"{path}: {len(rows)} rows, {errors} errors")
     return errors
 

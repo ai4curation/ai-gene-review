@@ -1,6 +1,8 @@
 """Protect the required integration check and cancellation boundaries."""
 
 import os
+import fnmatch
+import shlex
 from pathlib import Path
 import subprocess
 
@@ -22,63 +24,195 @@ def test_queue_runs_required_check_without_cancelling_other_groups():
     )
     assert "(github.event_name == 'push' && github.ref)" in concurrency["group"]
     assert "github.run_id" in concurrency["group"]
-    steps = workflow["jobs"]["validation"]["steps"] + workflow["jobs"]["suite"]["steps"]
+    steps = workflow["jobs"]["test"]["steps"]
     assert next(s for s in steps if s.get("id") == "changes")["uses"] == "dorny/paths-filter@v4"
     for name in ("Run test suite", "Test valid/invalid examples", "Check agentic automation",
                  "Validate modules (scoped)", "Validate family reviews (scoped)",
+                 "Validate incoming local-source quotes",
                  "Validate history records (scoped)",
                  "Fetch benchmark baseline and review snapshot commits",
                  "Validate all gene schemas (merge queue)"):
         step = next(s for s in steps if s.get("name") == name)
-        assert "github.event_name == 'merge_group'" in step["if"]
+        if name == "Validate incoming local-source quotes":
+            assert "if" not in step
+            assert 'just validate-incoming-quotes "$base" HEAD' in step["run"]
+        else:
+            assert "github.event_name == 'merge_group'" in step["if"]
     paint = next(s for s in steps if s.get("name", "").startswith("Verify PAINT slices"))
     assert "merge_group" not in paint["if"]
 
 
-def test_queue_rollout_is_bounded_and_does_not_bypass_protection():
+def test_queue_template_bounds_builds_and_introduces_no_bypass_actors():
     config = yaml.safe_load((ROOT / ".github/merge-queue-ruleset.yaml").read_text())
     assert config["bypass_actors"] == []
     assert config["conditions"]["ref_name"]["include"] == ["refs/heads/main"]
     rule, = config["rules"]
     assert rule["type"] == "merge_queue"
-    assert rule["parameters"]["max_entries_to_build"] == 1
+    assert rule["parameters"]["max_entries_to_build"] == 8
     assert rule["parameters"]["max_entries_to_merge"] == 1
     assert rule["parameters"]["grouping_strategy"] == "ALLGREEN"
     assert rule["parameters"]["check_response_timeout_minutes"] == 360
 
 
-def test_workers_are_independent_and_share_path_filters():
+def test_one_job_carries_the_required_context_and_shares_path_filters():
+    """Validation and the suite share one runner; its matrix names `test (3.12)`."""
     workflow = yaml.safe_load((ROOT / ".github/workflows/main.yaml").read_text())
-    for name in ("validation", "suite"):
-        job = workflow["jobs"][name]
-        assert "needs" not in job and "if" not in job
-        assert not job.get("continue-on-error")
-        changes = next(s for s in job["steps"] if s.get("id") == "changes")
-        assert changes["with"]["list-files"] == "shell"
-        assert changes["with"]["filters"] == ".github/ci-path-filters.yaml"
+    assert set(workflow["jobs"]) == {"test"}
+    job = workflow["jobs"]["test"]
+    assert job["strategy"]["matrix"]["python-version"] == ["3.12"]
+    assert "needs" not in job and "if" not in job
+    assert not job.get("continue-on-error")
+    steps = job["steps"]
+    names = [step.get("name") for step in steps]
+    assert names.count("Check out repository") == 1
+    changes = [s for s in steps if s.get("id") == "changes"]
+    assert len(changes) == 1
+    assert changes[0]["with"]["list-files"] == "shell"
+    assert changes[0]["with"]["filters"] == ".github/ci-path-filters.yaml"
+    # Every validation step precedes the test suite.
+    assert names.index("Validate family reviews (scoped)") < names.index("Run test suite")
     filters = yaml.safe_load((ROOT / ".github/ci-path-filters.yaml").read_text())
     # Editing CI itself must exercise the complete suite before reaching the queue.
     assert ".github/workflows/main.yaml" in filters["src"]
     assert ".github/ci-path-filters.yaml" in filters["src"]
 
 
-@pytest.mark.parametrize("validation", ["success", "failure", "cancelled", "skipped"])
-@pytest.mark.parametrize("suite", ["success", "failure", "cancelled", "skipped"])
-def test_required_gate_rejects_failed_cancelled_or_skipped_workers(validation, suite):
+@pytest.mark.parametrize("name,full,scoped", [
+    ("Validate modules (scoped)", "just validate-modules", "just validate-modules-changed abc"),
+    ("Validate family reviews (scoped)", "just validate-families",
+     "just validate-families-changed abc"),
+])
+@pytest.mark.parametrize("event,infra,expect_full", [
+    ("schedule", "false", True),
+    ("workflow_dispatch", "false", True),
+    ("merge_group", "true", True),
+    ("pull_request", "true", True),
+    ("merge_group", "false", False),
+    ("pull_request", "false", False),
+])
+def test_module_and_family_scoping_keeps_full_runs(name, full, scoped, event, infra, expect_full):
+    """Full passes stay on schedule, dispatch and infra changes; otherwise scope."""
     workflow = yaml.safe_load((ROOT / ".github/workflows/main.yaml").read_text())
-    gate = workflow["jobs"]["test"]
-    assert set(gate["needs"]) == {"validation", "suite"}
-    assert gate["if"] == "${{ always() }}"
-    assert not gate.get("continue-on-error")
-    step, = gate["steps"]
-    assert "if" not in step and not step.get("continue-on-error")
-    assert step["env"] == {
-        "VALIDATION_RESULT": "${{ needs.validation.result }}",
-        "SUITE_RESULT": "${{ needs.suite.result }}",
-    }
+    steps = workflow["jobs"]["test"]["steps"]
+    step = next(s for s in steps if s.get("name") == name)
+    assert step["env"]["BASE_SHA"] == "${{ steps.base.outputs.sha }}"
+    base = next(s for s in steps if s.get("id") == "base")
+    assert steps.index(base) < steps.index(step)
+    script = (step["run"]
+              .replace("${{ github.event_name }}", event)
+              .replace("${{ steps.changes.outputs.infra }}", infra)
+              .replace("just ", "echo just "))
+    result = subprocess.run(["bash", "-c", script], env={**os.environ, "BASE_SHA": "abc"},
+                            capture_output=True, text=True, check=True)
+    assert result.stdout.strip() == (full if expect_full else scoped)
+
+
+def test_caches_are_saved_once_and_before_the_test_suite():
+    """Restores never save implicitly; each cache has one explicit save before tests."""
+    workflow = yaml.safe_load((ROOT / ".github/workflows/main.yaml").read_text())
+    steps = workflow["jobs"]["test"]["steps"]
+    assert not any(s.get("uses", "").startswith("actions/cache@") for s in steps)
+    tests_start = next(i for i, s in enumerate(steps) if s.get("name") == "Run test suite")
+    saves = [s for s in steps if s.get("uses") == "actions/cache/save@v6"]
+    restores = [s for s in steps if s.get("uses") == "actions/cache/restore@v6"]
+    assert {s["with"]["path"] for s in saves} == {s["with"]["path"] for s in restores}
+    assert len({s["with"]["path"] for s in saves}) == len(saves)
+    for save in saves:
+        assert steps.index(save) < tests_start
+
+
+def _run_changed_gene_recipe(tmp_path, paths, fail_validation=False):
+    """Execute the real recipe; replace only its external validation commands."""
+    recipe = (ROOT / "project.justfile").read_text().split("validate-changed *files:\n", 1)[1]
+    recipe = recipe.split("\n# conf/local_quote_baseline.yaml", 1)[0]
+    script = "\n".join(line[4:] if line.startswith("    ") else line
+                       for line in recipe.splitlines())
+    script = script.replace("{{files}}", " ".join(shlex.quote(path) for path in paths))
+    calls = tmp_path / "calls"
+    stub = tmp_path / "bin"
+    stub.mkdir(exist_ok=True)
+    uv = stub / "uv"
+    uv.write_text(
+        '#!/bin/sh\nprintf "%s\\0" "$@" >> "$CALL_LOG"\nprintf "\\n" >> "$CALL_LOG"\n'
+        'if [ "$2" = "ai-gene-review" ] && [ "$FAIL_VALIDATION" = "1" ]; then exit 1; fi\n'
+    )
+    uv.chmod(0o755)
     result = subprocess.run(
-        ["bash", "-e", "-o", "pipefail", "-c", step["run"]],
-        env={**os.environ, "VALIDATION_RESULT": validation, "SUITE_RESULT": suite},
+        ["bash", "-c", script], cwd=tmp_path,
+        env={**os.environ, "PATH": str(stub) + os.pathsep + os.environ["PATH"],
+             "CALL_LOG": str(calls), "FAIL_VALIDATION": "1" if fail_validation else "0"},
         capture_output=True, text=True,
     )
-    assert (result.returncode == 0) == (validation == suite == "success")
+    recorded = ([line.decode().rstrip("\0").split("\0")
+                 for line in calls.read_bytes().splitlines()] if calls.exists() else [])
+    return result, recorded
+
+
+@pytest.mark.parametrize("source,state", [
+    ("FN1-goa.tsv", "added"),
+    ("FN1-goa-20261031.tsv", "modified"),
+    ("arbitrary-snapshot.tsv", "modified"),
+    ("arbitrary-snapshot.tsv", "deleted"),
+    ("FN1-goa.tsv", "deleted"),
+    ("FN1-goa-snapshots.yaml", "deleted"),
+    ("FN1-goa-snapshots.yaml", "malformed"),
+])
+def test_source_only_changes_validate_the_affected_review(tmp_path, source, state):
+    directory = tmp_path / "genes/human/FN1"
+    directory.mkdir(parents=True)
+    review = "genes/human/FN1/FN1-ai-review.yaml"
+    (tmp_path / review).write_text("id: P02751\n")
+    unrelated = tmp_path / "genes/human/OTHER/OTHER-ai-review.yaml"
+    unrelated.parent.mkdir()
+    unrelated.write_text("id: OTHER\n")
+    changed = f"genes/human/FN1/{source}"
+    if state != "deleted":
+        (tmp_path / changed).write_text("snapshots: [broken" if state == "malformed" else state)
+    filters = yaml.safe_load((ROOT / ".github/ci-path-filters.yaml").read_text())
+    # These positive, simple glob cases exercise the configured selection scope;
+    # the actual CI service still applies its own picomatch implementation.
+    assert any(fnmatch.fnmatchcase(changed, pattern) for pattern in filters["genes"])
+    assert not any(fnmatch.fnmatchcase(changed, pattern) for pattern in filters["infra"])
+    result, calls = _run_changed_gene_recipe(tmp_path, [changed])
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert calls == [
+        ["run", "ai-gene-review", "validate", "--verbose", "--terms", review],
+        ["run", "python", "src/ai_gene_review/tools/validate_pmid_references.py", "genes/human/FN1"],
+    ]
+
+
+def test_changed_sources_and_reviews_are_deduplicated(tmp_path):
+    directory = tmp_path / "genes/human/FN1"
+    directory.mkdir(parents=True)
+    reviews = ["genes/human/FN1/FN1-ai-review.yaml", "genes/human/FN1/SECOND-ai-review.yaml"]
+    for review in reviews:
+        (tmp_path / review).write_text("id: P02751\n")
+    result, calls = _run_changed_gene_recipe(tmp_path, [
+        reviews[0], "genes/human/FN1/FN1-goa.tsv", "genes/human/FN1/FN1-goa-snapshots.yaml",
+    ])
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert calls[0] == ["run", "ai-gene-review", "validate", "--verbose", "--terms", *reviews]
+    assert len(calls) == 2  # The PMID check also runs once for the shared directory.
+
+
+def test_changed_source_validation_failure_is_not_hidden(tmp_path):
+    directory = tmp_path / "genes/human/FN1"
+    directory.mkdir(parents=True)
+    (directory / "FN1-ai-review.yaml").write_text("id: P02751\n")
+    (directory / "FN1-goa-snapshots.yaml").write_text("snapshots: [broken")
+    result, calls = _run_changed_gene_recipe(
+        tmp_path, ["genes/human/FN1/FN1-goa-snapshots.yaml"], fail_validation=True,
+    )
+    assert result.returncode == 1
+    assert len(calls) == 2
+
+
+def test_unrelated_paths_and_deleted_reviews_do_not_select_other_genes(tmp_path):
+    directory = tmp_path / "genes/human/FN1"
+    directory.mkdir(parents=True)
+    (directory / "FN1-ai-review.yaml").write_text("id: P02751\n")
+    result, calls = _run_changed_gene_recipe(tmp_path, [
+        "docs/source.tsv", "genes/human/DELETED/DELETED-ai-review.yaml",
+    ])
+    assert result.returncode == 0
+    assert calls == []

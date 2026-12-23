@@ -1,0 +1,5 @@
+## 2026-12-07 NFAT family review notes
+
+- Deep-research providers were unavailable in this workspace: `claude_code` was not authenticated and `perplexity-lite` was not exposed by the installed deep-research client. I therefore reviewed NFAT5 from the seeded GOA rows, UniProt, cached PMIDs, PAINT loss checks, and the merged NFATC1 review rather than creating a provider-labeled deep-research file by hand.
+- NFAT5/TonEBP is the divergent NFAT-family member. It is a constitutively nuclear, calcineurin-independent, homodimeric transcription activator for TonE/osmoprotective targets, and that distinction makes the family-wide `calcineurin-NFAT signaling cascade` IBA too broad for NFAT5 even though it fits NFATC1-4.
+- PARP1-dependent recruitment to R-loop-associated DNA damage is kept as a supported non-core NFAT5 role. The SLC6A6/mitochondrial-translation row is treated as an indirect over-annotation because NFAT5 is upstream of the transporter program rather than a mitochondrial translation factor.

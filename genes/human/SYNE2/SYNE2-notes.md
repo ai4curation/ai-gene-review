@@ -27,3 +27,47 @@ Points for the nucleokinesis module:
 - Module says kinesin-1 restrains nuclear movement (inhibition accelerates migration; cortex,
   PMID:32619477). In cerebellar granule neurons PMID:39115447 finds both motor-binding sites are
   required and kinesin contributes productively; the relationship appears cell-type dependent.
+
+## 2026-11-03 ORGANELLES batch 4 (mitochondrion rows)
+
+- Rows: GO:0005739 IDA (PMID:15671068) and IEA (GO_REF:0000044, SL-0173), located_in. Both stay KEEP_AS_NON_CORE; reasons extended.
+- PMID:15671068 is abstract-only in the cache and Europe PMC has no full text. Immunogold EM with three epitope antibodies [PMID:15671068 "detected nesprin-2 isoforms at multiple locations including intranuclear foci, both membranes of the NE, mitochondria, sarcomeric structures and plasma membrane foci"]. The curator's organelle call is deferred to (rule 2).
+- UniProt lists "Mitochondrion." without an evidence tag, beside locations tagged with PMID:15671068; the SL-0173 mapping is sound.
+- Outcome: root only. The KASH tail anchor is placed by UniProt in the outer nuclear and SR membranes, not mitochondria; nothing resolves a mitochondrial sub-compartment or the isoform involved.
+
+## 2026-12-12 MECHANOBIOLOGY Batch C alignment
+
+- SYNE2 is the best defined actin/TAN-line KASH anchor in the Batch C LINC layer. Keep the direct molecular
+  function as GO:0140444 cytoskeleton-nuclear membrane anchor activity at GO:0005640 nuclear outer membrane,
+  with GO:0106094 LINC complex membership and the existing nuclear-migration process rows.
+- PMID:20724637 used mouse NIH3T3 fibroblasts to show nesprin-2G and SUN2 TAN lines linking the nucleus to
+  retrograde dorsal actin cables; the paper explicitly interprets those arrays as transmitting retrograde
+  actin-flow force to the nucleus. This supports LINC force transmission and GO:0031022 nuclear migration
+  along microfilament, not first-step GO:0050982 detection of mechanical stimulus.
+- PMID:18396275 supports the shared LINC bridge through KASH2 binding to SUN1/SUN2 and through bulk LINC
+  disruption weakening fibroblast mechanical stiffness. Treat ESCRT-mediated counteraction of nesprin-2G
+  mechanical force during nuclear-envelope repair (PMID:34818527) as a peripheral interaction context unless
+  a row specifically addresses nuclear-envelope repair.
+
+## Load across nesprin-2G during nuclear force transmission
+
+Arsenovic et al. measured tension with a FRET biosensor for nesprin-2G.
+The abstract links that load to contractility [PMID:26745407 "the forces
+across nesprin-2G are dependent on actomyosin contractility and cell elongation"].
+The human comparison also used the reporter [PMID:26745407 "nesprin-2G tension
+is reduced in fibroblasts from Hutchinson-Gilford progeria syndrome patients"].
+These measurements characterize the reporter. The construct design, headless
+control and baseline cell line are the subjects of the full-text request.
+
+Luxton et al. tested the coupling in mouse NIH3T3 fibroblasts. Depleting
+nesprin-2G uncoupled rearward nuclear movement from moving dorsal actin cables
+[PMID:20724637 "nuclei in nesprin2G-depleted fibroblasts barely moved"]
+[PMID:20724637 "nesprin2G is not required for the organization or retrograde
+transport of dorsal cables"]. An actin-binding mini-nesprin restored positioning
+[PMID:20724637 "The centrosome and nuclear defects in nesprin2G-depleted
+cells were rescued by expression of GFP-mini-N2G"]. These Results support
+the mouse-to-human transfer of nuclear migration along microfilament (GO:0031022).
+Together the studies support force transmission through the cytoskeleton–nuclear
+membrane anchor (GO:0140444). The assays establish the anchor’s role in
+carrying force. Whether nesprin-2G initiates a sensory response is a separate
+question.
