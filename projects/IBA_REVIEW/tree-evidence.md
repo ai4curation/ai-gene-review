@@ -290,6 +290,7 @@ then edited by script. The method, the plans and a record of every row are in
 | Gene reviews: the 12 batches that hold every candidate gene | 278 | 215 | 61, and 2 not read |
 | Gene reviews: two further batches, as a pilot of the corrected rules | 47 | 41 | 6 |
 | Gene reviews: sixteen more batches (`g015` to `g030`), read on 2026-12-22 | 359 | 325, 13 of them by hand | 17, and 17 not read |
+| Gene reviews: twenty more batches (`g031` to `g050`), read on 2026-12-22 | 444 | 418, 24 of them by hand | 26 |
 | Family reviews: every disputed node assessment without a tree listing | 386 | 304, three of them by hand | 82 |
 
 An applied row quotes its own extract or listing in `supported_by` and says in its reason
@@ -300,24 +301,28 @@ ninth, 4 at the eleventh, 3 at the thirteenth); 56 of them are counted here as l
 adjudication. The other, a PTHR11525 assessment given up at the ninth merge, got its tree
 fact back by hand: main's text treats two terms alike that the tree files tell apart
 (spo9 is itself a seed of FPP biosynthesis at the family root and no seed of the FPPS
-activity there). Nine more rows were given up after the work had landed, and are counted
+activity there). Thirteen more rows were given up after the work had landed, and are counted
 as left for adjudication too: on 2026-12-05 four PTHR47737 assessments and one of
 PTHR31793, which main's audit of bacterial L-carnitine catabolism had given the verdict
 `UNRESOLVED`, on 2026-12-08 human POMC `GO:0001664`, which main's ligand project had
 changed to `MODIFY`, and on 2026-12-22 PTHR11610 `GO:0004465` and the two assessments of
 PTHR43489 at PTN001740130, in each of which main's family review now states the tree
 facts itself and asks for the IBD to move (the two of PTHR43489 with the new verdict
-`TOO_DEEP`).
-Twenty-eight more rows that main changed keep the re-read's sentence, under main's new text:
+`TOO_DEEP`), and on 2026-12-23 four rows of batches read the day before, which main's
+re-reviews of two families had rewritten in the meantime: human LRIG1 `GO:0038023` (now
+`KEEP_AS_NON_CORE`), human RPE65 `GO:0003834` (now `REMOVE`), and human LRIG2 and LRIG3
+`GO:0038023`, where main's reason now states the tree facts itself.
+Thirty more rows that main changed keep the re-read's sentence, under main's new text:
 five from the tenth merge, which another agent made, seven from the eleventh, two from
-the twelfth, two from the thirteenth, and twelve after the work had landed: two on
+the twelfth, two from the thirteenth, and fourteen after the work had landed: two on
 2026-12-08 (human HSD17B12 and PTHR42940, in each of which main completed a truncated
-UniProt quote) and ten on 2026-12-22 (in four main changed only a quote, and in six it
-added to the row beside the sentence). In most of
+UniProt quote), ten on 2026-12-22 (in four main changed only a quote, and in six it
+added to the row beside the sentence) and two on 2026-12-23 (human LRIG3 `GO:0007605`
+and zebrafish rpe65a `GO:0003834`, to each of which main added quotes). In most of
 the others main had named the node for a PAINT loss, and the node is the clade the
 sentence counts. Main's present text of every one of these rows, and of
 10 rows main rewrote while they waited for a curator, has been read against the tree
-file: the 28 kept rows agree with it; of the 75 that are main's, 72 state nothing that
+file: the 30 kept rows agree with it; of the 79 that are main's, 76 state nothing that
 bears on their verdict and that the tree file contradicts, and leave out no fact against
 it, and 3 gene rows do not say that the gene is itself the only seed of its node
 ([the rule](tree-rereview/README.md#what-the-script-will-not-do)). Sixteen of the
@@ -427,22 +432,22 @@ Three things follow.
   More than half of the disputed node assessments make a placement argument that the tree
   bears out.
 
-166 rows are left for adjudication, each with its reason in the run records: 51 where the
+192 rows are left for adjudication, each with its reason in the run records: 71 where the
 verifier did not accept the reading or its correction (among them 1 verdict the reader
 found unsupported and 2 kept rows under a PAINT loss), 26 family rows whose node or term
 is not in the listing (all read as `CANNOT_TELL`; the run records give them as "a row
 that must be verified was not checked by the verifier", since the verifier was not asked
-about a reading with nothing to check), 75 rows that changed on main after they were
-read, 9 kept rows under a PAINT loss, and 5 verdicts or assessments the tree does not
+about a reading with nothing to check), 79 rows that changed on main after they were
+read, 9 kept rows under a PAINT loss, and 7 verdicts or assessments the tree does not
 support. Nineteen gene rows were not read: for two the reader returned no entry, and 17
 are the rows of `g029` that were not sent again after a safety classifier stopped the
-reader (below). Of the 75
-rows that changed on main, 65 had been applied and were not re-applied, and 10 were
+reader (below). Of the 79
+rows that changed on main, 69 had been applied and were not re-applied, and 10 were
 already waiting for a curator when main rewrote them. All are marked `needs_new_reading`
 in `needs-curator.yaml`: what their entries say describes the review as it was read, and
 `main_text_read` says what main's present text was found to do with the tree file.
 
-Sixteen of the 51 are readings of a contradiction (13 gene rows, 3 family rows); five more
+Twenty-three of the 71 are readings of a contradiction (20 gene rows, 3 family rows); five more
 were among them until main rewrote those rows (SCHPO mid1 and pom1, worm gpa-12, PTHR10202,
 human GRB2). In most
 of them the verifier accepted that the review states something the tree contradicts and
@@ -518,6 +523,57 @@ gene reviews.
 A run of four batches took about 1.2 million agent tokens, some 300,000 a batch, as in
 the pilot.
 
+### Batches g031 to g050
+
+Twenty more batches were read on 2026-12-22 in the same way: 444 rows in 319 genes of
+*S. pombe*, sea urchin, three bacteria and human.
+
+| Reading | Rows |
+|---|---:|
+| The verdict rests on something the tree cannot settle, and the tree contradicts nothing the review says | 254 |
+| The tree agrees with a placement argument | 145 |
+| The review states something about placement, relatedness or the seeds that the tree contradicts | 43 |
+| The tree does not support the verdict | 2 |
+
+- **The rates hold.** In 43 of the 444 rows, one in ten, the review states something
+  about the tree that the tree contradicts, and the tree agrees with a placement
+  argument in a third (145).
+- **Thirty-five of the 43 are corrected.** The script corrected eleven reasons.
+  Twenty-four rows it left, because the claim was also in the summary or a source note,
+  and those were corrected by hand after a check of each fact against the release tree,
+  and of seed names against UniProt
+  ([the rule](tree-rereview/README.md#what-the-script-will-not-do), with the list). In
+  one row the verifier did not accept the contradiction and its own sentence was added
+  instead; it faulted the other seven readings or their drafted corrections, which are
+  counted with the disputed contradictions above.
+- **In eleven of the 24 the label carried the argument.** *S. pombe* ggt1 and ggt2
+  `GO:0005886` were overruled because the plasma membrane is where animal
+  gamma-glutamyltransferases sit, while one of the five seeds is Arabidopsis GGT2; hxk1
+  and hxk2 `GO:0032473` because the location is a mammalian feature, while one of the
+  two seeds is a *Brassica* hexokinase. Human CYP27B1 `GO:0042369` was said to be
+  inferred from family members with the activity of CYP24A1, while both seeds are rodent
+  Cyp27b1, one-to-one orthologs; human GPHN `GO:0007529` to derive from phenotypes in
+  other lineages, while the only seed is mouse gephyrin. Human RSAD1 `GO:0006779` set a
+  HemW clade apart from the HemN proteins behind the node, while two of the four seeds
+  are HemW proteins of RSAD1's own subfamily. The others are *S. pombe* rqh1
+  `GO:0005737`, sea urchin Gcm `GO:0042063`, and human DNAJB4 `GO:0000122` and FGF7
+  `GO:0022008`. The corrected rows say what the seeds are and keep the review's verdict,
+  which now rests on the evidence for the gene itself. These eleven are the rows of
+  these batches a curator should look at first; each is in the work list with the
+  reader's note.
+- **Checking a name finds other wrong names.** The check of seed names against UniProt
+  found seed labels the wrong way round in four reviews: the two yeast seeds of human
+  ABHD2, mouse Fbxo2 and Fbxo6 in human FBXO17, mouse Jak1 called Jak2 in human JAK3,
+  and mouse Mtch2 called Mtch1 in human MTCH1. In ABHD2 and FBXO17 the same labels stood
+  in other rows of the review and were corrected there too.
+- **The verifier.** It checked 270 of the 444 readings and faulted 39. Nineteen of those
+  rows were applied with the sentence it corrected, and 20 are left for a curator.
+- **Main moved while the batches were read.** Its re-reviews of two families changed
+  five rows of these batches. Four were given up at the merge and one, human LRIG3
+  `GO:0007605`, keeps the corrected reason under main's row (above).
+
+A run of four batches again took about 1.2 million agent tokens.
+
 ### Main's re-review of the rows marked REMOVE
 
 While this work was in review, main ran a re-review of its own
@@ -537,7 +593,7 @@ replace each other:
   rows this re-read has not read, main has judged 654 against the tree: 605 it upheld as
   `REMOVE` and 49 it moved to `MARK_AS_OVER_ANNOTATED`. The other 1,044 had then been read
   against the tree by nobody: 1,035 `MARK_AS_OVER_ANNOTATED` rows, and 9 `REMOVE` rows
-  newer than main's inventory. Batches `g015` to `g030` have since read 342 rows, 227 of
+  newer than main's inventory. Batches `g015` to `g050` have since read 786 rows, 517 of
   them `MARK_AS_OVER_ANNOTATED`.
 - **Rows only this re-read covers.** `MARK_AS_OVER_ANNOTATED` rows, the family node
   assessments, the quotes of adverse sentences, and the checks.
@@ -546,7 +602,7 @@ Whether a row main upheld should also quote its extract, or whether the check sh
 accept main's batch record as the tree evidence, is not decided here.
 
 The readers of the candidate gene batches and of the first four family batches ran on the
-session's model; the remaining family batches, the pilot and batches `g015` to `g030` ran on Opus. A trial of a smaller model as reader on
+session's model; the remaining family batches, the pilot and batches `g015` to `g050` ran on Opus. A trial of a smaller model as reader on
 two batches gave the same reading on 38 of 43 rows but missed four of the five rows where
 the review contradicts the tree, so it is not used.
 
