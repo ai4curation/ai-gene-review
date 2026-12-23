@@ -17,6 +17,7 @@ import yaml
 
 from ai_gene_review.validation import ValidationSeverity, validate_gene_review
 from ai_gene_review.validation.validation_report import ValidationReport
+from ai_gene_review.validation.local_source_text import _baseline, baseline_key, quote_digest
 from ai_gene_review.validation.uniprot_quote_source import (
     UNVETTED_CHECK,
     _part_variants,
@@ -574,8 +575,10 @@ def test_label_only_is_an_error_even_when_the_quote_is_baselined():
     """
     review = PROJECT_ROOT / "genes" / "POPTR" / "CASP5" / "CASP5-ai-review.yaml"
     full = yaml.safe_load(review.read_text())
-    dr_go = [f for f in quote_source_findings(full) if f.check_type == DR_GO_CHECK]
-    assert dr_go, f"{review} no longer quotes a DR GO line; pin another baselined review"
+    known = _baseline().get(baseline_key(review, PROJECT_ROOT), set())
+    dr_go = [f for f in quote_source_findings(full)
+             if f.check_type == DR_GO_CHECK and quote_digest(f.reference_id, f.quote) in known]
+    assert dr_go, f"{review} no longer has a baselined DR GO quote; pin another baselined review"
     data = _review([])
     data["existing_annotations"] = [_row([{"reference_id": dr_go[0].reference_id,
                                            "supporting_text": dr_go[0].quote}])]

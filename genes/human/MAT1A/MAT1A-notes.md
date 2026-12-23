@@ -74,3 +74,86 @@ Note: falcon deep research was OUT OF CREDITS (HTTP 402) at review time, so ther
 - GO:0051259 protein complex oligomerization (IEA/ARBA): correct but generic vs the specific
   homotetramerization IDA; MODIFY toward GO:0051289.
 </content>
+
+## Re-review 2026-12-22 (second look, no history record existed)
+
+Refetched UniProt and GOA (`just fetch-gene human MAT1A --force`). GOA had two new rows since the
+first review: an Ensembl-Compara `is_active_in` cytosol (GO_REF:0000107, from mouse Q91X83) and an
+ARBA `part_of` methionine adenosyltransferase complex (GO_REF:0000117). Both reviewed and accepted;
+no PENDING left.
+
+Changes to earlier actions, with reasons:
+
+- **Five bare `GO:0005515` IPI rows: MARK_AS_OVER_ANNOTATED → REMOVE.** The protein-binding policy
+  (`src/ai_gene_review/validation/protein_binding_policy.py`) names MARK_AS_OVER_ANNOTATED as the one
+  action it excludes for this term: the problem is that the term carries no functional information,
+  not that the claim exceeds the evidence. The yeast SAM1/SAM2 and E. coli metK reviews in this
+  family already use REMOVE.
+- **`GO:0051259` protein complex oligomerization: MODIFY → TOO_GENERAL.** MODIFY needs this row's own
+  evidence for the deeper term. The row is an ARBA rule; the rule supports only the general term. The
+  specific claim is already asserted by the `GO:0051289` IDA row, which is what TOO_GENERAL is for.
+- **`GO:0051289` protein homotetramerization: ACCEPT → KEEP_AS_NON_CORE.** Assembly is a structural
+  prerequisite of the MAT I form, not a biological role of the gene; the rat Mat1a review treats the
+  same row this way, and the two reviews now agree.
+- **`GO:0005524` ATP binding: ACCEPT → KEEP_AS_NON_CORE.** The reason given already said "non-core";
+  the action now matches it.
+
+Quote problems fixed. Four cytosol rows (IBA + three Reactome TAS) cited
+[PMID:10677294 "The MAT1A gene is expressed primarily in the liver, the organ in which synthesis of
+the predominant portion of AdoMet occurs"], which is about tissue expression and says nothing about
+subcellular location. Replaced with [PMID:19497982 "The methyl donor S-adenosylmethionine is
+synthesized in mammalian cytosol by three isoenzymes"]. The IEA molecular-function row cited the
+`DE` EC-number line, which is a label and not evidence; replaced with the CATALYTIC ACTIVITY
+reaction. The IMP SAM-biosynthesis row cited the same tissue-expression sentence; replaced with
+[PMID:10677294 "mutations in MAT1A that abolish or greatly reduce MAT I/III activity cause a
+persistent form of hypermethioninemia"].
+
+PMID:25075345 was read in full and does **not** support what two rows claimed. Its activity assays
+are of MATα2 complexes; for MATα1 it shows only that an α1/βV1 complex can be assembled in vitro, and
+it says in so many words that "in vivo, MATβ has so far been found to only interact with MATα2". The
+ComplexPortal IDA row for GO:0006556 is kept (the process is right) but its support is now
+[PMID:37917677 "To probe the effects of formaldehyde on MAT1A activity, we performed kinetic enzyme
+assays to monitor SAM production in vitro"], which did assay purified MAT1A. The complex row keeps
+the α1 quote and gains the in-vivo caveat.
+
+New row: **GO:0005759 mitochondrial matrix, IC, NEW.** Two papers from one group report a
+mitochondrial pool of MATα1 in hepatocytes [PMID:31077594 "Normal human liver showed the presence of
+MATα1 within the mitochondria"]. In mouse liver, two independent sub-organelle assays agree on the
+matrix — subfractionation with compartment markers, and immunogold EM used specifically to rule out
+contamination ["the presence of MATα1 can be seen as discrete concentric gold particles within the
+mitochondrial matrix and cytosol"] — which is the two-independent-lines bar in `projects/ORGANELLES.md`
+for adding a sub-compartment. The human evidence does not resolve the compartment, so the matrix is
+an inference (IC) for human, and it is a secondary location: `core_functions.locations` stays cytosol.
+There is no targeting sequence, which is itself recorded as a knowledge gap: how the protein gets in,
+and whether local synthesis matters, is not established.
+
+MAT1A/MAT2A kept apart: no MAT2A-derived claim is used. The interactome rows record MAT1A-MAT2A
+association, which the questions now ask about explicitly, since liver expresses both genes and
+Reactome models a MAT1A:MAT2A heterodimer (R-HSA-2408551).
+
+Checked and left alone: all `GO:0004478`, `GO:0006556` and cytosol accepts; the two
+`GO:0042802` identical-protein-binding accepts (informative here — active sites lie at the dimer
+interface); `GO:0009087` L-methionine catabolic process as KEEP_AS_NON_CORE; both
+`GO:0048269` IPI rows.
+
+Not asserted, deliberately: a nuclear row. Nuclear MAT I/III is established in **rat** tissues
+[PMID:19497982] and the Human Protein Atlas reports nucleoplasm staining for MAT1A, but neither is
+evidence on the endogenous human liver protein, so it is a suggested question instead.
+
+`just phylo human MAT1A` was run. The three IBA rows all come from PTN000239344, the family root at
+LUCA; MAT1A is itself a seed for two of them, the seeds bracket the node, and there is no PAINT loss
+on the path — so the rows are sound and no tree-evidence quote is needed (none is required for a
+kept row).
+
+### Microsomal / ER fraction in PMID:31077594 — checked, no row added
+
+The same paper that grounds the matrix row also reports MATα1 in a microsomal fraction: "Upon
+isolation of microsomes from mouse liver, the presence MATα1 could be seen via Western blot, along
+with calnexin, a marker of the endoplasmic reticulum, and absence of tubulin, a marker of the
+cytosol, to show the purity of the isolation (Fig 7D)." No ER row is proposed. Under rule 7 of
+`projects/ORGANELLES.md` a crude fraction is not enough: a `GO:0005789` ER membrane row would need a
+TM or tail anchor, which MATα1 does not have, plus an ER-specific assay on the endogenous protein,
+and a `GO:0098554` cytoplasmic-side row would need a named integral partner whose loss releases it.
+The microsomal signal here is explained by the CYP2E1 interaction the paper is about, and a
+microsomal fraction is not resolved from other membranes. Recorded so the next reviewer does not
+repeat the check.
