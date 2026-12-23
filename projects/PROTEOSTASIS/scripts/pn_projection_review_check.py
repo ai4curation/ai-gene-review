@@ -37,8 +37,9 @@ def verdict(rows: Iterable[dict[str, Any]]) -> str:
     """Summarise review rows that carry exactly the projected term.
 
     A NOT row contradicts the projection only if the review keeps it for the
-    gene as a whole. One that is undecided, that names a single isoform, or that
-    has a ``consistency_exception`` says nothing against the gene-level claim.
+    gene as a whole. One that names a single isoform or has a
+    ``consistency_exception`` says nothing against the gene-level claim. One that
+    nobody has judged yet leaves a kept term contested.
 
     >>> verdict([])
     'absent'
@@ -61,27 +62,33 @@ def verdict(rows: Iterable[dict[str, Any]]) -> str:
     >>> verdict([accepted, {"negated": True, "review": excepted}])
     'supported'
     >>> verdict([accepted, {"negated": True, "review": {"action": "UNDECIDED"}}])
-    'supported'
+    'contested'
+    >>> verdict([accepted, {"negated": True}])
+    'contested'
+    >>> verdict([{"negated": True, "review": {"action": "UNDECIDED"}}])
+    'undecided'
     >>> verdict([{"review": {"action": "UNDECIDED"}}])
     'undecided'
     """
     positive: set[str] = set()
-    kept_not = False
+    kept_not = open_not = False
     for row in rows:
         review = row.get("review") or {}
         action = review.get("action") or "PENDING"
         if row.get("negated"):
-            scoped = row.get("isoform") or review.get("consistency_exception")
-            kept_not = kept_not or not (scoped or action in REJECTING | UNJUDGED)
+            if row.get("isoform") or review.get("consistency_exception"):
+                continue
+            open_not = open_not or action in UNJUDGED
+            kept_not = kept_not or action not in REJECTING | UNJUDGED
         else:
             positive.add(action)
     keeps = bool(positive - REJECTING - UNJUDGED - {"MODIFY"})
     if kept_not:
         return "conflicting" if keeps else "rejected"
     if not positive:
-        return "absent"
+        return "undecided" if open_not else "absent"
     if keeps:
-        return "supported"
+        return "contested" if open_not else "supported"
     if "MODIFY" in positive:
         return "refined"
     return "undecided" if positive & UNJUDGED else "rejected"
@@ -118,7 +125,7 @@ def _load(path: Path) -> dict[str, list[dict[str, Any]]]:
 
 
 def main() -> None:
-    """Print the counts and every triple a review rejects or refines."""
+    """Print the counts and every triple a review does not simply support."""
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--projection", type=Path, default=DEFAULT_PROJECTION)
     parser.add_argument("--review-root", type=Path, default=DEFAULT_REVIEW_ROOT)
@@ -139,7 +146,7 @@ def main() -> None:
     for (gene, go_id, node), label in sorted(triples.items()):
         outcome = verdict(reviews[gene].get(go_id, [])) if gene in reviews else "no review"
         counts[outcome] += 1
-        if outcome in {"rejected", "refined", "conflicting"}:
+        if outcome in {"rejected", "refined", "conflicting", "contested", "undecided"}:
             listed.append((outcome, gene, f"{go_id} {label}", node))
     for outcome, count in counts.most_common():
         print(f"{outcome}\t{count}")

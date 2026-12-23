@@ -39,10 +39,14 @@ by changing the term.
 
 In the 35 that remain, the review uses a more specific term, so nothing needs fixing.
 
-HYAL2 and HYAL3 have NOT rows for the projected term, but neither contradicts the mapping.
-The HYAL3 row covers only an inactive splice form (O43820-2). The HYAL2 row is undecided,
-because only the abstract of its paper is available. The "before" count of 71 included both.
-One more pair, ACBD5 and pexophagy, rests on a review row that is still undecided.
+Two more pairs are unsettled in the review itself, and the script lists them separately:
+
+- **HYAL2, hyaluronidase activity (contested):** the review accepts the term, but a NOT row for
+  it is undecided because only the abstract of its paper is available.
+- **ACBD5, pexophagy (undecided):** the review row is still undecided.
+
+HYAL3 also has a NOT row, but it covers only an inactive splice form (O43820-2), so the
+mapping stands. The "before" count of 71 included HYAL2 and HYAL3.
 
 To repeat the comparison:
 

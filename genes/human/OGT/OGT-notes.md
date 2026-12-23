@@ -59,3 +59,7 @@ hydrolyse the peptide bond itself [PMID:27618188 "Here we show that HCF-1 cleava
 glutamate side chain followed by on-enzyme formation of an internal pyroglutamate, which undergoes spontaneous
 backbone hydrolysis"], so a peptidase term does not fit. GO:0097363 is defined on serine and threonine, so it
 does not cover the glutamate step.
+
+The proposed term is named `protein-glutamate O-acetylglucosaminyltransferase activity`, after the step OGT catalyses, not after the hydrolysis, which is
+spontaneous. The first step was seen directly [PMID:27618188 "unambiguous assignment of the GlcNAc modification
+to glutamate 10"].
