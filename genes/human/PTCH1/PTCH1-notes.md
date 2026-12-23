@@ -362,3 +362,9 @@ annoton (UniProtKB:Q13635, GO:0140303), because the gene review MODIFYs that
 term to an NTR. This is expected: the disagreement is a refinement, not a
 rejection, and the module annoton should move to the new term once GO creates
 it. The module was not edited in this change.
+
+### Revision 2026-12-23 (review on PR 9547)
+- The core function keeps `molecular_function: GO:0140303` intramembrane lipid carrier activity. That
+  term is correct and curator-assigned, and the cholesterol-specific refinement is carried by the
+  three MODIFY rows (NTR replacement) and by `proposed_new_terms`. `proposed_molecular_function` is
+  for activities with no fitting GO term, and this is not one, so it was dropped.
