@@ -42,3 +42,32 @@ def ancestors(terms):
         for p in terms.get(t,{}).get("isa",[]): s|=anc(p)
         memo[t]=s; return s
     return anc
+
+# --- shared by subunit_consistency.py and subunit_flag_eval.py ---
+# A GO CC term counts as a specific complex only if it has at most this many is_a children; generic grouping
+# terms (protein-containing complex, catalytic complex, membrane protein complex, ...) have many. Terms absent
+# from the ontology (obsolete ids, alt_ids) are treated as not specific.
+GENERIC_CC_CHILDREN = 10
+def specific_cc_test(terms):
+    kids = collections.Counter(p for t in terms.values() for p in t["isa"])
+    unknown = collections.Counter()
+    def specific(t):
+        if t not in terms or terms[t]["obs"]:
+            unknown[t] += 1
+            return False
+        return kids[t] <= GENERIC_CC_CHILDREN
+    return specific, unknown
+CT_DOWNLOAD_LIMIT = 200000  # downloadLimit in fetch_data.sh's QuickGO contributes_to query
+def load_contributes_to(D):
+    """Rows of goa_contributes_to_mf.tsv. A QuickGO downloadSearch that hits its limit returns a truncated file
+    without error, so refuse a file at the limit, and compare with the numberOfHits probe when fetch_data.sh wrote one."""
+    rows = list(csv.DictReader(open(f"{D}/goa_contributes_to_mf.tsv"), delimiter="\t"))
+    if len(rows) >= CT_DOWNLOAD_LIMIT:
+        raise SystemExit(f"goa_contributes_to_mf.tsv has {len(rows)} rows, at the download limit: probably truncated")
+    try:
+        hits = int(open(f"{D}/goa_contributes_to_mf_hits.txt").read().split()[-1])
+    except FileNotFoundError:
+        hits = None
+    if hits is not None and hits != len(rows):
+        raise SystemExit(f"goa_contributes_to_mf.tsv has {len(rows)} rows but QuickGO reported {hits} hits")
+    return rows, hits

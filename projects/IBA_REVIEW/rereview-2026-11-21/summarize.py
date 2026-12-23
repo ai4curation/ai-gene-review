@@ -92,7 +92,10 @@ def main() -> None:
             for a in doc["existing_annotations"]
             if a.get("evidence_type") == "IBA" and a["term"]["id"] == go
         }
+        if row.get("ground") == "WITHDRAWN_UPSTREAM":
+            continue  # not re-judged; the gene review may have moved on
         want = upheld_action if row["verdict"] in (upheld, "UNRESOLVED") else row.get("new_action")
+        want = row.get("action_on_main") or want  # a later review on main changed the row
         if want not in actions:
             print(f"MISMATCH {gene_file} {go}: record says {want}, review has {sorted(map(str, actions))} ({row['_batch']})")
 

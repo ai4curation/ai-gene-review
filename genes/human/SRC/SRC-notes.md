@@ -61,8 +61,7 @@ kinase) activity:
   positive regulation of Rac protein signal transduction.
 - 68d5ebd600001504 KISS1/KISS1R and osteoclasts: GO:0004672 -> osteoclast
   differentiation, cytoplasm.
-These are consistent with the core kinase function; the corresponding process
-rows were kept as non-core context-specific roles.
+These models support the core kinase function in distinct signaling contexts. The laminin model preserves the SRC–syntrophin–Grb2–SOS1–Rac1 route on the human SRC activity 6870555700001605. The December 3 option-C decision for go-ontology#20864 drops the separate family-level Rac BP rows. The JNK experiment does not distinguish c-Src from other Src-family kinases at the downstream step.
 
 ## Premetazoan evidence: ancestral versus animal-specific
 
@@ -131,3 +130,24 @@ Summary:
   effect mistyped as activator).
 - UNDECIDED: SH2 domain binding (PMID:8070403; partner p130Cas lacks an SH2
   domain, abstract only).
+
+## 2026-12-07 small-GTPase BP cleanup
+
+- Kept the inherited `GO:0035022` Rac-family rows as non-core Rac1 claims. The
+  mouse Src donor directly supports laminin-induced, Src-family-dependent Rac1
+  activation, while its JNKp46 output is title-level/pan-SFK in the cached
+  abstract-only record, so the human transfers were not repointed to
+  `GO:0046330` positive regulation of JNK cascade.
+- Kept the two `GO:0051057` positive small-GTPase rows as non-core Rin-GTP
+  claims. PMID:18541665 shows that PACAP38 activates Rin downstream of Src;
+  the neurite-elongation assay used PP2 rather than a Src-specific perturbation,
+  so `GO:0010976` positive regulation of neuron projection development is left
+  as a suggested question. `GO:0046579` positive regulation of Ras protein
+  signal transduction would be the only within-branch Rin refinement, but it is
+  also in the Ras-family target branch slated for removal.
+
+## 2026-12-21 correction to the December 7 process review
+
+The human laminin–dystroglycan model identifies SNTA1 as the SRC kinase input. Mouse experiments support Src-dependent syntrophin phosphorylation [PMID:18044967 "c-Src and c-Fyn both phosphorylate syntrophin"]. The Rac1 assays used Src-family inhibitors. The family-level Rac rows overstate the process, and the review retains the kinase–substrate step. GO-CAM activity 6870555700001605 still links the human kinase to the family-level GO:0035022. Its substrate and causal edges are documented in the gene review for the model curator. The ARBA GO:0051057 projection is over-annotated. The separate PACAP38 IMP establishes the Src–Rin response and leaves the specific downstream neurite process undecided.
+
+The [UniProt ARBA00088034 rule](https://rest.uniprot.org/arba/ARBA00088034) has the GO consequence `"database":"GO","id":"GO:0051057"`. It names neither Rin nor a neurite outcome. In the PACAP38 experiment the Src-specific constructs tested the Rin response, while the neurite assay used PP2 [PMID:18541665 "expression of activated Src was sufficient to induce Rin activation"].

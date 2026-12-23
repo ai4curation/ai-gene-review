@@ -156,10 +156,21 @@ _FAILED_ADAPTERS: Set[str] = set()
 
 @dataclass(frozen=True)
 class GoBranchConstraint:
-    """Expected GO branch for a direct term in a known module slot."""
+    """Expected GO branch(es) for a direct term in a known module slot.
 
-    root_id: str
+    A term passes when it is under any of ``root_ids``.
+
+    >>> GoBranchConstraint(("GO:0110165", "GO:0044423"), "x").roots_text
+    'GO:0110165 or GO:0044423'
+    """
+
+    root_ids: Tuple[str, ...]
     branch_label: str
+
+    @property
+    def roots_text(self) -> str:
+        """Human-readable list of the accepted roots."""
+        return " or ".join(self.root_ids)
 
 
 @dataclass(frozen=True)
@@ -227,26 +238,28 @@ class PaintAnnotationRow:
         return accessions
 
 
+_LOCATION_CONSTRAINT = GoBranchConstraint(
+    ("GO:0110165", "GO:0044423"),
+    "cellular anatomical entity or virion component",
+)
+
 GO_BRANCH_CONSTRAINTS: Dict[str, GoBranchConstraint] = {
     # MolecularFunctionDescriptor-bearing participant/function slots.
-    "function": GoBranchConstraint("GO:0003674", "molecular function"),
-    "required_function": GoBranchConstraint("GO:0003674", "molecular function"),
+    "function": GoBranchConstraint(("GO:0003674",), "molecular function"),
+    "required_function": GoBranchConstraint(("GO:0003674",), "molecular function"),
     # BiologicalProcessDescriptor-bearing annoton slot.
-    "processes": GoBranchConstraint("GO:0008150", "biological process"),
-    # CellularComponentDescriptor-bearing location slots. Use GO:0110165 to
-    # mirror GOCellularLocationEnum, excluding protein-containing complexes.
-    "locations": GoBranchConstraint("GO:0110165", "cellular anatomical entity"),
-    "cellular_components": GoBranchConstraint(
-        "GO:0110165", "cellular anatomical entity"
-    ),
-    "source_location": GoBranchConstraint(
-        "GO:0110165", "cellular anatomical entity"
-    ),
-    "destination_location": GoBranchConstraint(
-        "GO:0110165", "cellular anatomical entity"
-    ),
+    "processes": GoBranchConstraint(("GO:0008150",), "biological process"),
+    # CellularComponentDescriptor-bearing location slots. Mirror
+    # GOCellularLocationEnum: GO:0110165 or GO:0044423 (GORULE:0000061),
+    # excluding protein-containing complexes.
+    "locations": _LOCATION_CONSTRAINT,
+    "cellular_components": _LOCATION_CONSTRAINT,
+    "source_location": _LOCATION_CONSTRAINT,
+    "destination_location": _LOCATION_CONSTRAINT,
     # ProteinComplexDescriptor-bearing participant slot.
-    "protein_complex": GoBranchConstraint("GO:0032991", "protein-containing complex"),
+    "protein_complex": GoBranchConstraint(
+        ("GO:0032991",), "protein-containing complex"
+    ),
 }
 
 GO_ASPECT_BY_SLOT: Dict[str, str] = {
@@ -359,8 +372,8 @@ def iter_typed_go_terms(obj: object, path: str = "$") -> Iterator[TypedGoTerm]:
     get branch-checked.
 
     >>> doc = {"function": {"term": {"id": "GO:1", "label": "x"}}}
-    >>> [(t.path, t.curie, t.constraint.root_id) for t in iter_typed_go_terms(doc)]
-    [('$.function.term', 'GO:1', 'GO:0003674')]
+    >>> [(t.path, t.curie, t.constraint.root_ids) for t in iter_typed_go_terms(doc)]
+    [('$.function.term', 'GO:1', ('GO:0003674',))]
     >>> list(iter_typed_go_terms({"concepts": [{"term": {"id": "GO:1", "label": "x"}}]}))
     []
     """
@@ -1647,26 +1660,30 @@ def validate_go_branches(
         if not term.curie.startswith("GO:"):
             errors.append(
                 f"{term.path}: expected {term.constraint.branch_label} GO term "
-                f"under {term.constraint.root_id}, got {term.curie}"
+                f"under {term.constraint.roots_text}, got {term.curie}"
             )
             continue
 
-        status = branch_resolver(term.curie, term.constraint.root_id)
-        if status == "ok":
+        statuses: List[str] = []
+        for root_id in term.constraint.root_ids:
+            statuses.append(branch_resolver(term.curie, root_id))
+            if statuses[-1] == "ok":
+                break
+        if statuses[-1] == "ok":
             continue
-        if status == "unavailable":
+        if "unavailable" in statuses:
             warnings.append(
                 f"Could not consult GO branch hierarchy for {term.curie} at "
                 f"{term.path}; branch not validated"
             )
             continue
-        if status == "not_found":
+        if "not_found" in statuses:
             # Term-label validation already reports the missing id; avoid a
             # redundant branch error for the same bad CURIE.
             continue
         errors.append(
             f"{term.path}: expected {term.constraint.branch_label} GO term under "
-            f"{term.constraint.root_id}, got {term.curie} ({term.label})"
+            f"{term.constraint.roots_text}, got {term.curie} ({term.label})"
         )
 
     return errors, warnings
@@ -2075,6 +2092,26 @@ def validate_module_file(
             errors.append(message)
         elif finding["severity"] == "warning":
             warnings.append(message)
+
+    # Process fit of exemplars: a receptor or ligand exemplar that GOA places
+    # only in a sibling pathway of the one this module asserts. Advisory.
+    from ai_gene_review.module_process_conformance import module_process_conformance
+
+    if not resolver_was_injected:
+        process_conformance = module_process_conformance(
+            doc,
+            gene_index=gene_index,
+            genes_dir=genes_dir if genes_dir is not None else project_root / "genes",
+            go_adapter=adapter_map.get("GO"),
+        )
+        if process_conformance["failure"]:
+            warnings.append(f"Process conformance not checked: {process_conformance['failure']}")
+        for finding in process_conformance["rows"]:
+            if finding["severity"] == "warning":
+                warnings.append(
+                    f"Process conformance [{finding['status']}] {finding['annoton_id']} "
+                    f"({finding['participant_id']}): {finding['message']}"
+                )
 
     # Reference titles: every literature reference (PMID/DOI ``id``/``source_id``
     # paired with a ``title``) must match the fetched/cached publication title

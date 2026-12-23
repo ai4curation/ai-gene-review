@@ -79,3 +79,10 @@ mesoderm-intrinsic competence/selector factor that combines with signal effector
 - ARBA IEA "nervous system development" removed (likely transferred from neural NK-2 paralogs such as
   Nkx2-1/Nkx2-2; no evidence tin acts in neural development).
 - IEA "digestive tract development" modified to visceral muscle development (GO:0007522).
+
+## 2026-11-30: re-review of REMOVE actions
+
+- ARBA IEA "nervous system development" is now TOO_GENERAL, not REMOVE. The review keeps neuroendocrine cell
+  differentiation (IMP) as non-core, and GO places that term under nervous system development, so removing the
+  broad term contradicted the kept row [PMID:21901108 "The absence of CC precursors in twist and tinman mutants
+  also strongly support this view"]. This does not indicate a wider neural role of tin.

@@ -681,6 +681,22 @@ HTML_TEMPLATE = """<!doctype html>
       margin-top: 12px;
       padding: 0 12px;
     }
+    .intro {
+      margin-top: 12px;
+      max-width: 1100px;
+    }
+    .intro > p {
+      color: var(--ink);
+      font-size: 15px;
+      line-height: 1.5;
+      margin: 0;
+    }
+    .help-section p {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.45;
+      margin: 0;
+    }
     .help-panel summary {
       cursor: pointer;
       font-size: 14px;
@@ -1016,6 +1032,63 @@ HTML_TEMPLATE = """<!doctype html>
         <a href="__UNUSUAL_PROPAGATIONS_HREF__">Unusual propagation TSV</a>
       </nav>
     </div>
+    <section class="intro">
+      <p>
+        The <strong>Human Proteostasis Network (PN)</strong> is the Proteostasis Consortium's
+        expert map of the human genes that synthesise, fold, transport and degrade proteins.
+        It places about 3,100 genes in a five-level taxonomy
+        (<em>Branch &rarr; Class &rarr; Group &rarr; Type &rarr; Subtype</em>), for example
+        <code>Cytonuclear proteostasis &rarr; Chaperone &rarr; HSP70 system &rarr; HSP70 nucleotide exchange factor</code>.
+        The PN contains no Gene Ontology (GO) terms. This browser shows, for every node of that
+        taxonomy, whether and how it corresponds to GO, and what that correspondence would
+        suggest for the genes under it.
+      </p>
+      <details class="help-panel" open>
+        <summary>How to read this page</summary>
+        <div class="help-grid">
+          <section class="help-section">
+            <h2>1. Pick a node</h2>
+            <p>The left panel is the PN taxonomy. Expand a branch and click any node. Use the search
+            box to find a gene symbol, a PN label or a GO term, and the branch menu to narrow the tree.</p>
+          </section>
+          <section class="help-section">
+            <h2>2. See its GO mapping</h2>
+            <p>Each node was reviewed by a curator and given one outcome:
+            <strong>mapped</strong> (corresponds to a GO term that can be suggested for its genes),
+            <strong>context only</strong> (related to a GO term but too broad to suggest it gene by gene), or
+            <strong>no mapping</strong> (a family, domain or systems label with no GO counterpart, which is
+            the expected outcome for most nodes).</p>
+          </section>
+          <section class="help-section">
+            <h2>3. See what it suggests for genes</h2>
+            <p>For mapped nodes, the right panel lists the genes under the node and compares the suggested
+            GO term with each gene's current GO annotations. "Candidate additions" are suggestions GO does
+            not yet have. They are leads for curator review, not annotations: family-level nodes often
+            include inactive or divergent members that should not receive the term.</p>
+          </section>
+          <section class="help-section">
+            <h2>Badges in the tree</h2>
+            <p><strong>N cand</strong>: candidate gene&ndash;GO additions under the node.
+            <strong>N genes</strong>: genes that receive a projected term.
+            <strong>N review</strong>: the mapping was flagged for gene-by-gene checking before use
+            (for example because the PN label describes a regulator, a domain or a broad context).</p>
+          </section>
+          <section class="help-section">
+            <h2>Evidence shown</h2>
+            <p>For leaf nodes, the right panel also shows the PN workbook's own evidence for each gene
+            (notes and references in the autophagy&ndash;lysosome branch, domains and mostly references in the
+            ubiquitin&ndash;proteasome branch, membership only elsewhere) and the gene's existing phylogenetically inferred (IBA) GO
+            annotations, with links to gene reviews where they exist.</p>
+          </section>
+          <section class="help-section">
+            <h2>More</h2>
+            <p>The <a href="__PROJECT_PAGE_HREF__">project page</a> explains the PN resource, how it was
+            connected to GO, and what reviewing GO annotations against it found. Exact definitions of every
+            status are under <em>Definitions</em> below.</p>
+          </section>
+        </div>
+      </details>
+    </section>
     <section class="summary" id="summary"></section>
     <details class="help-panel">
       <summary>Definitions</summary>
