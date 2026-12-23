@@ -1,6 +1,6 @@
 # KT2440 lysine importer evidence
 
-Thompson et al. measured competitive fitness after growth on D-lysine, L-lysine, 5-aminovalerate or glucose. The source is the authors’ Table S1. The manuscript text prints PP_3394 and PP_3395. The underlying table identifies the two permeases as PP_3594 and PP_3595. [Published supplementary data](https://pmc-oa-opendata.s3.amazonaws.com/PMC6509195.1/mBio.02577-18-st001.csv) and [reproduce the extraction](read_table_s1.py)
+Thompson et al. measured competitive fitness after growth on D-lysine, L-lysine, 5-aminovalerate or glucose. The source is the authors’ Table S1. The manuscript text prints PP_3394 and PP_3395. The underlying table identifies the two permeases as PP_3594 and PP_3595. Searching the complete Table S1 for PP_3394 and PP_3395 returns no row for either locus. The table lists selected fitness hits, so a missing row supplies no score. [Published supplementary data](https://pmc-oa-opendata.s3.amazonaws.com/PMC6509195.1/mBio.02577-18-st001.csv) and [reproduce the extraction](read_table_s1.py)
 
 Locus | D-lysine | L-lysine | 5-aminovalerate | Glucose
 --- | ---: | ---: | ---: | ---:
