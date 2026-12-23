@@ -36,7 +36,8 @@ each subfamily the review names as affected lie below the node.
 | Gene reviews, pilot of the corrected rules (`g013`, `g014`) | 2 of 73 | 47 | 41 | 6 |
 | Gene reviews, the next sixteen batches (`g015` to `g030`) | 16 of 73 | 359 | 325, 13 of them by hand | 17, and 17 not read |
 | Gene reviews, twenty more batches (`g031` to `g050`) | 20 of 73 | 444 | 418, 24 of them by hand | 26 |
-| Gene reviews, the rest (`g051` to `g073`) | 0 of 23 | 0 | | |
+| Gene reviews, twelve more batches (`g051` to `g062`) | 12 of 73 | 271 | 258, 22 of them by hand | 13 |
+| Gene reviews, the rest (`g063` to `g073`) | 0 of 11 | 0 | | |
 | Family reviews (`f001` to `f018`) | 18 of 18 | 386 | 304, three of them by hand | 82 |
 
 `tree_rereview.py status` prints the current counts. Results and what they show are in
@@ -67,7 +68,13 @@ readings. While these batches were being read, main re-reviewed two families tha
 four of their genes; four applied rows were given up to it at the merge of 2026-12-23
 (below), which is why 418 rows are applied and not 422.
 
-The 23 unread gene batches hold 515 rows in 329 genes that are still overruled. Since
+Batches `g051` to `g062` were read on 2026-12-22 and 2026-12-23 in the same way. Of
+their 271 rows, 157 rest on something the tree cannot settle, in 81 the tree agrees with
+the review's placement argument, and in 33 the review states something the tree
+contradicts. Twenty-seven of the 33 are corrected, 22 of them by hand (below), and the
+verifier faulted the other six readings.
+
+The 11 unread gene batches hold 244 rows in 159 genes that are still overruled. Since
 the plans were made, reviews merged on main have added 575 overruled IBA rows in 374
 genes and 411 disputed node assessments: 391 in 204 families the plan does not cover, and
 20 new ones in 12 families it had read (as of the thirteenth merge, 2026-11-29). Those have
@@ -77,7 +84,7 @@ extend it, so they need batches of their own.
 Main has also re-reviewed every IBA row marked `REMOVE` against the PAINT tree
 ([rereview-2026-11-21](../rereview-2026-11-21/README.md)). It judged 654 of the 1,698
 unread gene rows; the other 1,044, nearly all `MARK_AS_OVER_ANNOTATED`, had then been
-read against the tree by nobody. Batches `g015` to `g050` have since read 786 rows, 517
+read against the tree by nobody. Batches `g015` to `g062` have since read 1,057 rows, 711
 of them `MARK_AS_OVER_ANNOTATED`.
 
 The plan is fixed in its batches, not in its rows. A batch names genes or families; its
@@ -147,10 +154,10 @@ is left for a curator, with the reason in the run record:
   both agents found false, and what the script may rewrite does not decide whether that
   statement stays. `finish` names these rows, `needs-curator.yaml` marks them
   `contradicted_and_left` and counts them (0 today), and the run record's `correction`
-  says what was done. Forty rows so far, each checked against the release tree before
+  says what was done. Sixty-two rows so far, each checked against the release tree before
   the edit: ARATH MNS1 `GO:0036503`, the family assessments PTHR10048 `GO:0005944` and
-  PTHR16675 `GO:0002476`, thirteen rows of `g015` to `g030` and 24 rows of `g031` to
-  `g050`. In nine of the thirteen
+  PTHR16675 `GO:0002476`, thirteen rows of `g015` to `g030`, 24 rows of `g031` to
+  `g050` and 22 rows of `g051` to `g062`. In nine of the thirteen
   the review had a wrong label for the node or for a seed, and the verdict does not rest
   on it: a family root at Eumetazoa called the bilaterian node (DROME BNIP3
   `GO:0043065` and `GO:0043653`), a node below the root called the family root (DROME
@@ -195,12 +202,36 @@ is left for a curator, with the reason in the run record:
   two yeast seeds of ABHD2, mouse Fbxo2 and Fbxo6 in FBXO17, Jak1 and Jak2 in JAK3,
   Mtch1 and Mtch2 in MTCH1); in ABHD2 and FBXO17 the same labels stood in other rows and
   were corrected there too.
+  Of the 22 rows of `g051` to `g062`, four had a wrong description of the node: a node
+  one step below the root of PTHR22957 called the root of PTHR47219, the family UniProt
+  files the gene under (human TBC1D14 `GO:0005096`), a family root at Eumetazoa called
+  the vertebrate clade (rat Gnmt `GO:0006111`), and a duplication node above both the
+  Vasa-type and the DDX3-type helicases called the Vasa germline helicase node, with
+  seeds on the gene's own branch below it (worm mut-14 `GO:0007276` and `GO:0030154`).
+  In five the seeds were named or related wrongly: human USP36 `GO:0042981` (a human
+  USP17-like protein called an Arabidopsis one), mouse Pck1 `GO:0070365` (chicken PCK1
+  and PCK2 called rat and human), worm bag-1 `GO:0016020` (no BAG3 among the seeds), and
+  worm che-3 `GO:0060294` and `GO:0097729` (15 and 23 seeds called orthologs, all of
+  them paralogs). In the other thirteen the review had argued from who the seeds are,
+  and the seeds are others: a seed in the gene's own family where the review placed it
+  in another (human TUSC3 `GO:1903830`), one-to-one orthologs of the gene among the
+  seeds (human WEE1 `GO:0005737`, mouse Cftr `GO:0016323`, rat Syt4 `GO:0005886`), seeds
+  on the gene's own branch (worm drp-1 `GO:0005874`, dyf-5 `GO:0005634`), and seeds
+  beyond the group the review named (rat Arrb1 `GO:0007600`, worm bag-1 `GO:0005634`,
+  worm nhr-49 `GO:0030154`, and the peptide receptor rows `GO:0001653` of worm daf-11,
+  gcy-8, gcy-18 and gcy-23, two of whose five seeds are not natriuretic peptide
+  receptors NPR-A or NPR-B). The verdicts and failure modes of the thirteen are
+  unchanged; where the corrected seeds take away the argument for a failure mode, the
+  run record's `correction` says so for a curator. Three worm rows had a summary and no
+  reason (bag-1 `GO:0005634` and `GO:0016020`, dyf-5 `GO:0005634`); there the reason the
+  reader drafted and the verifier checked became the row's reason.
 - **A contradiction whose draft the verifier faulted is not applied either.** Here no
   agreed correction exists, so there is nothing to apply by hand. Often the verifier
   accepted the finding and faulted only the drafted text, and then the review may still
   state something the tree contradicts. `needs-curator.yaml` marks these rows
-  `contradiction_disputed` and counts them apart (23 today, six of them from `g015` to
-  `g030` and seven from `g031` to `g050`), with the verifier's objection;
+  `contradiction_disputed` and counts them apart (29 today, six of them from `g015` to
+  `g030`, seven from `g031` to `g050` and six from `g051` to `g062`), with the verifier's
+  objection;
   they need a new reading, and `finish` prints how many a batch leaves. A contradiction
   the verifier never saw would be counted here too; there is none today.
 - **A row main changed after it was read is read again before a merge is pushed.** At a

@@ -291,6 +291,7 @@ then edited by script. The method, the plans and a record of every row are in
 | Gene reviews: two further batches, as a pilot of the corrected rules | 47 | 41 | 6 |
 | Gene reviews: sixteen more batches (`g015` to `g030`), read on 2026-12-22 | 359 | 325, 13 of them by hand | 17, and 17 not read |
 | Gene reviews: twenty more batches (`g031` to `g050`), read on 2026-12-22 | 444 | 418, 24 of them by hand | 26 |
+| Gene reviews: twelve more batches (`g051` to `g062`), read on 2026-12-22 and 2026-12-23 | 271 | 258, 22 of them by hand | 13 |
 | Family reviews: every disputed node assessment without a tree listing | 386 | 304, three of them by hand | 82 |
 
 An applied row quotes its own extract or listing in `supported_by` and says in its reason
@@ -380,7 +381,7 @@ checked against the release tree first, and the second against QuickGO (human HF
 not carry the row). `finish` now names such rows, and `needs-curator.yaml` counts them
 (`contradicted_and_left`, 0 today). That count covers a reading the verifier accepted
 whole. A contradiction whose drafted correction the verifier faulted is counted apart
-(`contradiction_disputed`, 16 today, below).
+(`contradiction_disputed`, 29 today, below).
 
 What the re-read leaves for a curator is in
 [`needs-curator.yaml`](tree-rereview/needs-curator.yaml): the rows below, and the 477
@@ -574,6 +575,57 @@ Twenty more batches were read on 2026-12-22 in the same way: 444 rows in 319 gen
 
 A run of four batches again took about 1.2 million agent tokens.
 
+### Batches g051 to g062
+
+Twelve more batches were read on 2026-12-22 and 2026-12-23 in the same way: 271 rows in
+170 genes of human, mouse, rat and *C. elegans*.
+
+| Reading | Rows |
+|---|---:|
+| The verdict rests on something the tree cannot settle, and the tree contradicts nothing the review says | 157 |
+| The tree agrees with a placement argument | 81 |
+| The review states something about placement, relatedness or the seeds that the tree contradicts | 33 |
+
+- **The rates hold again.** In 33 of the 271 rows, one in eight, the review states
+  something about the tree that the tree contradicts, and the tree agrees with a
+  placement argument in three in ten (81).
+- **Twenty-seven of the 33 are corrected.** The script corrected five reasons.
+  Twenty-two rows it left, because the claim was also in the summary or a source note or
+  the row had no reason, and those were corrected by hand after a check of each fact
+  against the release tree, and of seed names against UniProt
+  ([the rule](tree-rereview/README.md#what-the-script-will-not-do), with the list). The
+  verifier faulted the other six readings or their drafted corrections, which are
+  counted with the disputed contradictions above.
+- **In thirteen of the 22 the label carried the argument.** Four *C. elegans* receptor
+  guanylyl cyclases (daf-11, gcy-8, gcy-18 and gcy-23, `GO:0001653`) were overruled
+  because receiving a peptide is a property of the natriuretic peptide receptors NPR-A
+  and NPR-B, while two of the five seeds are other receptor cyclases, rat Gucy2d and
+  Drosophila Gyc76C, each with experimental evidence for the term or a descendant of
+  it. Worm dyf-5 `GO:0005634` was said to take a nuclear location from canonical MAP
+  kinases and not from the MAK/RCK kinases it belongs to, while human and mouse MAK and
+  CILK1 are among the seeds and share its branch. Mouse Cftr `GO:0016323` was overruled
+  as a transfer from ABCC4, while the fourth seed is rat Cftr, a one-to-one ortholog;
+  rat Syt4 `GO:0005886` as a transfer from other synaptotagmins, while mouse and
+  Drosophila Syt4 are seeds; human WEE1 `GO:0005737` as a transfer from other family
+  members, while mouse Wee1 is a seed. The others are human TUSC3 `GO:1903830`, rat
+  Arrb1 `GO:0007600`, and worm bag-1 `GO:0005634`, drp-1 `GO:0005874` and nhr-49
+  `GO:0030154`. The corrected rows say what the seeds are and keep the review's verdict
+  and failure modes. In several the failure mode the review chose, a wrong ortholog or
+  a divergence from the seeded group, has lost its argument, and the run record says so.
+  These thirteen are the rows of these batches a curator should look at first.
+- **Checking a name again finds wrong names.** A seed the review called an Arabidopsis
+  protein is a human USP17-like protein (human USP36 `GO:0042981`), and two seeds called
+  rat and human are chicken PCK1 and PCK2 (mouse Pck1 `GO:0070365`). A family id that
+  the tree does not bear out is the one UniProt cross-references for the gene (human
+  TBC1D14), as it was for BACSU ymfI. The one seed of worm nhr-49 `GO:0030154` that
+  resolves to no leaf of the release tree is zebrafish hnf4a, by UniProt's
+  cross-reference of the ZFIN id.
+- **The verifier.** It checked 184 of the 271 readings and faulted 22. Nine of those
+  rows were applied with the sentence it corrected, and 13 are left for a curator.
+- **An interruption.** The account's usage limit stopped three verifiers of `g056` to
+  `g058` on 2026-12-22. They ran again the next day from the readers' recorded answers,
+  against dossiers regenerated and compared byte for byte with the ones the readers saw.
+
 ### Main's re-review of the rows marked REMOVE
 
 While this work was in review, main ran a re-review of its own
@@ -593,7 +645,7 @@ replace each other:
   rows this re-read has not read, main has judged 654 against the tree: 605 it upheld as
   `REMOVE` and 49 it moved to `MARK_AS_OVER_ANNOTATED`. The other 1,044 had then been read
   against the tree by nobody: 1,035 `MARK_AS_OVER_ANNOTATED` rows, and 9 `REMOVE` rows
-  newer than main's inventory. Batches `g015` to `g050` have since read 786 rows, 517 of
+  newer than main's inventory. Batches `g015` to `g062` have since read 1,057 rows, 711 of
   them `MARK_AS_OVER_ANNOTATED`.
 - **Rows only this re-read covers.** `MARK_AS_OVER_ANNOTATED` rows, the family node
   assessments, the quotes of adverse sentences, and the checks.
@@ -602,7 +654,7 @@ Whether a row main upheld should also quote its extract, or whether the check sh
 accept main's batch record as the tree evidence, is not decided here.
 
 The readers of the candidate gene batches and of the first four family batches ran on the
-session's model; the remaining family batches, the pilot and batches `g015` to `g050` ran on Opus. A trial of a smaller model as reader on
+session's model; the remaining family batches, the pilot and batches `g015` to `g062` ran on Opus. A trial of a smaller model as reader on
 two batches gave the same reading on 38 of 43 rows but missed four of the five rows where
 the review contradicts the tree, so it is not used.
 
