@@ -6,7 +6,7 @@ The CST6 precursor has a secretory signal peptide (residues 1–28). The papain 
 
 The Ensembl Compara envelope row supplies Q9D1B1 and ENSMUSP00000025764. Q9D1B1 is mouse Cst6, MGI:1920970. The MGI GAF assigns GO:0001533 to Cst6 by IDA from PMID:12393798. That abstract identifies the granular layer and the follicular infundibulum. In human, cross-linking of recombinant CST6 to extracted stratum corneum proteins [PMID:11348457] does not establish incorporation into the native insoluble envelope. Extracellular corneodesmosomal staining is also anatomically distinct from incorporation into the envelope.
 
-PMID:23533145 assayed pooled EPS-urine exosomes. The text points to Supplemental Table 2 for the individual protein list. BioStudies lists NIHMS502285-supplement-Supplemental_Table_2.xlsx in S-EPMC3773505. The workbook could not be retrieved, and the article text does not name Q15828. The protein-level assignment is open.
+PMID:23533145 assayed exosomes isolated from two human EPS-urine pools. In BioStudies S-EPMC3773505, Supplemental Table 2 (NIHMS502285-supplement-Supplemental_Table_2.xlsx, sheet “SI Table 2”, row 103, columns A–H) identifies Q15828, Cystatin-M, CST6. The row reports one protein and 6, 5, 6 and 7 unique peptides across PCa_1, PCa_2, NC_1 and NC_2, respectively. This supports detection in the isolated fraction. The study did not measure CST6 activity there.
 
 ## Epidermal process and substrate specificity
 
