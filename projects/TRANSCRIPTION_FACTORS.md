@@ -372,5 +372,5 @@ Tracked in [ai-gene-review#4021](https://github.com/ai4curation/ai-gene-review/i
 - Done: select [20 calibration cases](P_PUTIDA/tf_census/data/calibration.tsv)
 - Done: complete [20 scoped evidence assessments](P_PUTIDA/tf_census/calibration-review.md), including identity conflicts and separate importer checks
 - Done: complete [first four full GO reviews](P_PUTIDA/batches/tf_carbon_utilization_01.md), with 12 supported regulatory relationships and pathway context
-- Done: merge the signaling/RNA, DNA-damage, unnamed-regulator and sigma/nucleoid batches; 15 of 20 calibration cases now have validated full GO reviews
-- Todo: complete the remaining five calibration GO reviews (RsmE/PP_3832, CheY, FlgM, KsgA/PP_0401 and XylR), then expand regulatory-system/family batches
+- Done: merge the signaling/RNA, DNA-damage, unnamed-regulator, sigma/nucleoid, [sigma-factor batch 6](P_PUTIDA/batches/tf_sigma_06.md), boundary and final calibration batches; all 20 calibration cases have validated full GO reviews as reconciled on 2026-12-23. Non-TF and out-of-proteome controls retain their distinct roles.
+- Todo: continue regulatory-system/family batches beyond the completed calibration set
