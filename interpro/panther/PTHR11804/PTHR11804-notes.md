@@ -11,3 +11,5 @@ The human THOP1 used as the sole seed of PTN008527323 was measured in the HeLa-c
 P27298, the seed for the bacterial cytosol gain, is the reviewed oligopeptidase A. Its UniProt entry records cleavage of N-acetyl-L-Ala(4). Published human and rat assays measure peptide hydrolysis in the eukaryotic lineage. [UniProt P27298](https://www.uniprot.org/uniprotkb/P27298/entry) · [Human biochemical study](https://pubmed.ncbi.nlm.nih.gov/7639763/) · [Rat biochemical study](https://pubmed.ncbi.nlm.nih.gov/7836437/)
 
 The subfamily-counts table lists assigned leaves and all leaves below their common ancestor. A clade identifier is provided only when those two sets coincide.
+
+Full-length UniProt sequences O62512 (version 3, 772 residues) and A8WMX3 (version 2, 1226 residues) contain no HExxH match. Their aligned FHFGR segments start at residues 543 and 554, respectively. Positions are one-based. The scan checked each overlapping five-residue window in the ungapped sequences. [O62512](https://rest.uniprot.org/uniprotkb/O62512.fasta) · [A8WMX3](https://rest.uniprot.org/uniprotkb/A8WMX3.fasta)
