@@ -18,3 +18,29 @@ The Falcon provider was unavailable for this session. The manual literature revi
 Three human proteins with C-terminal membrane anchors have experimental located_in annotations to GO:0005741: FIS1 (Q9Y3D6, IDA, PMID:14996942), MFF (Q9GZY8, IDA, PMID:21149567) and SYNJ2BP (P57105, IDA, PMID:32973005). Exact QuickGO rows and reviewed UniProt topology records checked on 2026-12-23. These proteins provide precedents for the location and relation. The evidence for CEND1 itself comes from the localization and topology experiments.
 
 GO:0005741 is part of mitochondrion (GO:0005739). Human CEND1 already has colocalizes_with rows for the organelle; the proposed located_in row specifies the membrane.
+
+## CEND1 in transfected cells and human tissue
+
+Gaitanou et al., *Biochemical Journal* 355 (2001), 715–724. PMID:11311134, PMC1221787. The following observations were checked against the publisher’s PDF.
+
+## Human BM88 expressed in COS7 cells
+
+Figure 6 pairs phase contrast (A) and anti-BM88 fluorescence (B) for the human construct. Panels C–F show the mouse and porcine constructs. The authors describe the pattern across the three constructs in the results on pp. 719–720. The following excerpt starts at the beginning of their sentence.
+
+> A punctate staining was obtained for the recombinant proteins in accordance with the mitochondrial and vesicular localization of the native BM88 protein
+
+The authors refer here to earlier observations of BM88 in nerve cells. Figure 6B shows puncta. Its single antibody stain does not distinguish an outer membrane or identify a vesicle class. [Figure 6 and accompanying results](https://portlandpress.com/biochemj/article-pdf/355/3/715/707047/bj3550715.pdf#page=5)
+
+## Native adult human cerebellum
+
+On p. 720, the authors describe the staining in sections of adult human cerebellum. Panels A and B show BM88 staining in the Purkinje and granule cell layers. Panel C shows the neurofilament comparison. These are tissue-expression observations. The developmental perturbation in the review comes from a separate mouse knockout study. [Figure 8 and accompanying results](https://portlandpress.com/biochemj/article-pdf/355/3/715/707047/bj3550715.pdf#page=6)
+
+## Release-19 subfamily check
+
+PANTHER 19.0 assigns chimpanzee A0A2I3SVY2 (AN6, PTN005101221) and gorilla G3R5C0 (AN7, PTN002863320) to PTHR36683:SF2. Read the named leaves and subfamily assignments from PantherRelease.tree("PTHR36683"). Both descend from PTN005101220 below duplication PTN005101219. The two Sauria leaves descend from PTN002195689 in SF1: chicken A0A8V0ZU72 and green anole G1KQW1. The mouse seed tests Cend1 function. The chicken developmental studies establish the presence of the relevant cell populations and migration program in an avian descendant; they did not perturb CEND1.
+
+## Fission and mitochondrial topology
+
+Exact human GO:0090258 annotations include MFI (Q8NCR3, ISS), PINK1 (Q9BXM7, IMP) and MAPT (P10636, IMP). Exact queries for Q8N111, Q9JKC6 and Q5FVI4 returned zero. MFI is a mechanistic comparator: it restricts fission by limiting Drp1 recruitment through MFF. The CEND1 study instead found accelerated Drp1 turnover. GO:0090258 is the negative child of GO:0090140. A fresh Q8N111 search in the production GO-CAM index returned no activity.
+
+In PMID:35732922, Cend1 loss in mice increased Drp1 and fragmentation. Expressing Cend1 in 5xFAD hippocampus reduced Drp1. In transfected HEK293T cells CEND1 accelerated Drp1 turnover, and MG-132 blocked this effect. The study also found that CDK5/p25 phosphorylation promoted degradation of CEND1 itself. These distinct steps support a regulatory role for the mouse protein and a qualified inference for its human ortholog. Figure 2F used intact mitochondria, trypsin and detergent controls, with MFN2 and COX IV as membrane markers. There was no ER purity control in that panel. Rat tissue ultrastructure and endogenous brown-adipocyte imaging/protease accessibility independently support an outer-membrane pool alongside ER-localized protein.
