@@ -39,3 +39,8 @@ AppA's 1D-6 first step.
 ## 2026-12-22 — Periplasmic phosphate-scavenging audit
 
 Reviewed all 21 rows. Both dephosphorylation judgments now ACCEPT core phosphate-removal chemistry. Substrate-specific and secondary-activity judgments are unchanged. The module separates AppA regulation and grounds specificity in primary evidence. Original annotation payloads and core functions were preserved.
+
+
+## 2026-12-23 UTC — PR #9268 review follow-up
+
+Synchronized the existing core function with the reviewed ACCEPT dephosphorylation rows by adding GO:0016311 to directly_involved_in. This adds no new annotation row or biochemical claim. Original annotation payloads and all review verdicts remain unchanged.

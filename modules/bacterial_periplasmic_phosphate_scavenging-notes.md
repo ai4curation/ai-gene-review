@@ -13,3 +13,8 @@ The 2022 recombinant study establishes preferential 1D-6-phytase chemistry and a
 Exact gene-product selectors fit this concrete instance. Curated UniProt places PhoA P00634 in PTHR11596 and AppA P07102 in histidine-phosphatase clade 2 (IPR000560), with broad PTHR11567 membership. AppA's subfamily label does not establish its substrate specificity. No new PANTHER/PTN or cross-species transfer is introduced.
 
 All 43 rows were read with independent annotation-review consultation: 22 PhoA and 21 AppA. Three dephosphorylation judgments now ACCEPT core chemistry. PhoA general periplasm rows consistently refine to the already supported outer membrane-bounded periplasm. Unresolved experimental claims remain UNDECIDED with requests rather than speculative citation-error claims. Original source fields, all rows, core_functions and machine sources remain unchanged.
+
+
+## 2026-12-23 UTC — PR #9268 review follow-up
+
+Moved the curation-only knowledge-gap entry here: confirmed PhoA precursor interactions with Sec-export machinery belong to export context; assay identity and context behind PMID:23937259 and PMID:8634266 remain unresolved and require reading the original experiments. This is curator work, not a biological unknown requiring a new experiment. AppA's measured GTP/ppGpp phosphoanhydride reactions are explicitly outside this phytate-scavenging branch; no claim of physiological predominance follows from the historical substrate panel. Clarified the different pH optima without implying common assay conditions.
