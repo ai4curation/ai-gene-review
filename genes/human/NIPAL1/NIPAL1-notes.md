@@ -1,0 +1,6 @@
+# NIPAL1 in pancreatic islets
+
+The mouse Nipal1 ortholog, also called NIPA3, has a curated magnesium influx assignment. This historical name refers to NIPAL1, a distinct gene from NIPAL3. NIPAL1 transcripts are enriched in mouse and human islets, and the mouse MIN6-K8 cell line shows Golgi colocalization [PMID:32439805]. The localization evidence supports assignment of this multipass protein to Golgi membrane by orthology. Changes in insulin content and secretion were studied under defined magnesium conditions in mouse cells and do not establish a direct secretory activity for the human protein.
+The primary studies and ortholog records were reviewed manually. The Perplexity provider was unavailable.
+
+In Figure 3A, Xenopus oocytes expressing mouse NIPA3 showed magnesium-dependent currents relative to water-injected controls. The paper lists AK014427 for mouse NIPA3; this accession maps to Nipal1 (Q8BMW7). [Goytain et al., Figure 3 and accession list, PMID:18667602](https://doi.org/10.1152/ajpcell.00091.2008). The [mouse Nipal1 record](https://www.uniprot.org/uniprotkb/Q8BMW7/entry) cross-references AK014427. The oocyte experiment identifies transport activity. The islet study independently localizes the ortholog to the Golgi (PMID:32439805).
