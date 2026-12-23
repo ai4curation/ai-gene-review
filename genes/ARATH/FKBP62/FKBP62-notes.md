@@ -24,3 +24,9 @@
 - PI(3)P / PI(3,5)P2 binding only by lipid overlay; physiological relevance unproven -> non-core.
 - No NEW terms proposed. Considered "protein import into nucleus" style terms for heat-induced
   relocalization but ROF1 is cargo, not machinery; not proposed.
+
+## PANTHER 19.0 IBA propagation audit (2026-12-23)
+
+- Generated `FKBP62-phylo.yaml` (`PTHR10516`, `FKBP62` leaf `PTN000054563` in `PTHR10516:SF459`, 25 steps, 7 duplications, and 1 horizontal-transfer node `PTN008306997` below family root `PTN002471265`; path length 2.417).
+- `GO:0003755` (`peptidyl-prolyl cis-trans isomerase activity`, `ACCEPT`, `NO_FAILURE_CORE`): 11/11 seeds resolved inside `PTN008306997` (`target_in_seed_clade: true`), including multidomain FKBP4/FKBP5 (`Q02790`, `Q13451`, 56–58% identity over 107 FKBD1 columns) and nearest SAR/HA FKBP-TPR `UniProtKB:Q8I4V8` (46% identity over 111 columns).
+- `GO:0006457` (`protein folding`, `ACCEPT`, `NO_FAILURE_CORE`): 4/4 seeds resolved inside `PTN008306997` (`target_in_seed_clade: true`), including `Q02790`, `Q13451`, `Q8I4V8`, and `SGD:S000005079`.
