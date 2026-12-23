@@ -68,6 +68,12 @@ bicarbonate transport as over-annotated for this divergent member.
 ## Disputed-but-real (keep as non-core, do not remove) activities
 - Borate transport (GO:0080139, GO:0046713, GO:0035445): Park 2004 IDA + plant/
   yeast ortholog evidence; human activity disputed [PMID:31273259].
+  Provenance for GO:0080139: it is GO's remediation of the obsoleted GO:0046715
+  (active borate transmembrane transporter activity, retired as ill-defined),
+  made by HGNC-UCL on 2026-02-08 from PMID:15525507; the efflux direction follows
+  UniProt's curated CC CATALYTIC ACTIVITY (RHEA:66817, PhysiologicalDirection=left-to-right,
+  in->out). Mirrored obsoletion-review: issues/go-annotation/6259 (lists this exact
+  UniProtKB:Q8NBS3 / PMID:15525507 annotation, resolution pointed at Rhea 66817).
 - Na+ transport (GO:0006814, GO:0035725): Na+-coupled modes genuinely move Na+.
 - "Sodium channel activity" (GO:0005272): the Park Na+ conductance is now largely
   reinterpreted as part of the H+(OH-)/Na+-coupled flux, not a selective Na+
