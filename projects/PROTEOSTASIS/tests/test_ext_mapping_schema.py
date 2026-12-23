@@ -129,9 +129,9 @@ def test_ext_mapping_sets_use_unified_subject_curations() -> None:
     }
     assert status_counts == {
         "pending_review": 0,
-        "mapped": 481,
-        "context_only": 91,
-        "no_mapping": 1457,
+        "mapped": 477,
+        "context_only": 96,
+        "no_mapping": 1456,
         "deferred": 0,
     }
 
