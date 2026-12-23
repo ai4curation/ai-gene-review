@@ -31,3 +31,13 @@ The PANTHER 19.0 tree for PTHR28624 maps all 64 nodes to persistent identifiers 
 Human MFF and DNM1L both carry experimental GO:0000266 records (MFF, PMID:18353969 and PMID:21149567; DNM1L, PMID:37971521). MFF is a membrane-associated fission factor and DNM1L acts at constriction sites. The regulatory channel partner ABCB8 lacks an exact fission annotation.
 
 In PMID:31435016 the recombinant pore construct used murine Mitok. Figure 4a–b independently tests the effect of human MITOK loss on ATP-sensitive swelling of isolated mitochondria. GO:0005267 in the core summary describes the pore activity; the imported GO:0062156 rows already specify the ATP-sensitive channel.
+
+## Volume and channel-activity corrections
+
+Figure 4a–b of PMID:31435016 measured swelling of isolated mitochondria. The discussion interprets matrix volume from this assay. GO:0006884 describes steady-state volume of a whole cell. The ComplexPortal row assigns whole-cell volume homeostasis to an organelle measurement.
+
+Extended Data Fig. 4 directly tests purified Mitok alone. Figure 2 tests Mitok with MITOSUR. ATP sensitivity requires the regulatory partner, so the two imported enables assertions need one contributes_to replacement for the same GO term. The human mitochondrial co-immunoprecipitation and knockout swelling experiments connect the reconstitution to endogenous CCDC51.
+
+Human KCNJ11 contributes_to inward rectifier potassium channel activity (GO:0005242, IBA); KCNQ1 contributes_to delayed rectifier potassium channel activity (GO:0005251, IDA, PMID:19646991). These other pore subunits provide precedents for annotating a subunit contribution to channel activity.
+
+QuickGO places GO:0062156 under GO:0005267 (potassium channel activity). The production GO-CAM index has no human Q96ER9 activity. The two human exact GO:0062156 rows both use enables. Mouse Ccdc51 also has enables rows, including an IDA to PMID:31435016. Human ABCB8 has no exact GO:0062156 row in the QuickGO query of 2026-12-23.
