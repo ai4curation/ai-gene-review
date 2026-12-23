@@ -114,7 +114,7 @@ def main(argv: list[str] | None = None) -> int:
     an_sub = dict(con.execute("select an, subfamily from node where family=?", (FAMILY,)))
     ptn_an = {ptn: an for an, ptn in an_ptn.items()}
 
-    leaves = tree.leaves_below(tree.lineage(ptn_an[PAINT_NODE])[-1])  # the tree root
+    leaves = tree.leaves_below(tree.lineage(ptn_an[PAINT_NODE])[0])  # lineage() runs root first
     acc_of = {an: tree.leaf(an).accession for an in leaves}
     info = uniprot_pfam(sorted(acc_of.values()))
 
@@ -184,6 +184,7 @@ def main(argv: list[str] | None = None) -> int:
     rows = node_iba_rows(PAINT_NODE)
     proteins = {r["geneProductId"].split(":", 1)[1] for r in rows}
     in_tree = set(acc_of.values())
+    below_node = {acc_of[an] for an in below}
     iba = {
         "node": f"PANTHER:{PAINT_NODE}",
         "rows": len(rows),
@@ -192,6 +193,7 @@ def main(argv: list[str] | None = None) -> int:
         "rows_by_term": dict(collections.Counter(r["goId"] for r in rows).most_common()),
         "positive_control_pericardin_present": PERICARDIN in proteins,
         "proteins_not_in_tree": len(proteins - in_tree),
+        "proteins_not_below_paint_node": len(proteins - below_node),
         "proteins_with_pericardin_repeat_PF07054": sorted(
             a for a in proteins if "PF07054" in info.get(a, {}).get("pfam", [])),
     }
