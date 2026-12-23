@@ -23,13 +23,19 @@ mechanism is GDNF-like (GFRAL/RET), not TGF-beta-receptor-like.
 - Cryo-EM of the ternary complex: [PMID:31535977 "RET is a receptor tyrosine kinase (RTK)"]; the structures are of "the extracellular region ternary complexes of GDF15/GFRAL/RET", placing GDF15 alongside GDNF/NRTN/ARTN as a RET-activating ligand rather than a TGF-beta-receptor ligand.
 - UniProt SUBUNIT: [file:human/GDF15/GDF15-uniprot.txt "ligand of GFRAL, which mediates GDF15 internalization and cellular signaling through interaction with RET via the formation of a 2:2:2 ternary complex composed of GDF15, GFRAL and RET"].
 
-**Receptor-handling consequence (flagged to coordinator).** Per the brief, GFRAL
-is the actual signalling-competent receptor and does NOT qualify for the
-non-signalling co-receptor carve-out (betaglycan/TGFBR3 case). So the
-protein-binding IPI rows whose partner is GFRAL (Q6UXV0 and the older accession
-Q6SJE0, both "GDNF family receptor alpha-like") are treated like decision-4
-receptor-binding rows: **MODIFY to GO:0048018 receptor ligand activity**, with
-the specific child (cytokine / hormone activity) asserted on its own rows.
+**Receptor-handling consequence (flagged to coordinator).** The non-signalling
+co-receptor carve-out does NOT apply to GFRAL. That carve-out is reserved for an
+accessory presenter that is a non-signalling co-receptor and does not itself
+define a named signalling pathway (betaglycan/TGFBR3, the RGMs, endoglin); a
+partner simply lacking a kinase domain is not sufficient to trigger it. GFRAL is
+instead the ligand-binding specificity subunit of the signalling receptor
+complex — it has no kinase of its own (RET supplies the tyrosine kinase), but GO
+names the pathway after the GDF15-GFRAL pair (GO:0160144 GDF15-GFRAL signaling
+pathway), so GFRAL is the receptor. The protein-binding IPI rows whose partner
+is GFRAL (human Q6UXV0 and its mouse ortholog Q6SJE0, both "GDNF family receptor
+alpha-like") are therefore treated like decision-4 receptor-binding rows:
+**MODIFY to GO:0048018 receptor ligand activity**, with the specific child
+(cytokine / hormone activity) asserted on its own rows.
 
 ## Core molecular function
 
