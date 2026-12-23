@@ -25,3 +25,9 @@ Human DNM1L (O00429) is a positive comparator with 12 exact mitochondrial fissio
 ## Phylogenetic scope
 
 The PANTHER 19.0 tree for PTHR28624 maps all 64 nodes to persistent identifiers and all 33 leaves to PTHR28624:SF1. Its sole human leaf is HGNC:25714 / UniProtKB:Q96ER9. Intersecting column 2 of the 2026-08-28 PAINT IBD.gaf with all 64 persistent identifiers yielded zero records, including zero loss records. Human CCDC51 has no IBA annotations. The potassium current and fission phenotypes therefore have no existing PAINT gain to assess or prune in this release.
+
+## Species and comparator checks
+
+Human MFF and DNM1L both carry experimental GO:0000266 records (MFF, PMID:18353969 and PMID:21149567; DNM1L, PMID:37971521). MFF is a membrane-associated fission factor and DNM1L acts at constriction sites. The regulatory channel partner ABCB8 lacks an exact fission annotation.
+
+In PMID:31435016 the recombinant pore construct used murine Mitok. Figure 4a–b independently tests the effect of human MITOK loss on ATP-sensitive swelling of isolated mitochondria. GO:0005267 in the core summary describes the pore activity; the imported GO:0062156 rows already specify the ATP-sensitive channel.
