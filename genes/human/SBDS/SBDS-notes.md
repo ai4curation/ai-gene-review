@@ -90,3 +90,22 @@ Neither has been shown to cause the other.
 is a keyword propagation, and the two IDAs come from studies about the nucleolar and
 spindle pools, where cytoplasmic signal is the complement of nuclear staining rather
 than a resolved compartment.
+
+## Correction: the GEF activity (added after PR review)
+
+My first pass through this gene described the EFL1 partnership throughout but never named the
+activity, and then removed eight bare protein-binding rows on the ground that the EFL1 interaction
+was "stated by specific terms elsewhere in this review" — which was not true of any term in the
+file. The review bot on PR #9540 caught it. The activity is directly measured, on human proteins:
+
+- [PMID:25991726 "Association of EFL1 to SBDS did not modify the affinity for GTP but dramatically decreased that for GDP by increasing the dissociation rate of the nucleotide."]
+- [PMID:25991726 "Thus, SBDS acts as a guanine nucleotide exchange factor (GEF) for EFL1 promoting its activation by the release of GDP."]
+
+That is the definition of exchange factor activity rather than an inference from phenotype, so
+`GO:0005085` is now a `NEW` row and a second core function. It also supplies the mechanism the rest
+of the review kept gesturing at: SBDS hydrolyses nothing itself, and eIF6 comes off the 60S subunit
+because SBDS loads EFL1 with GTP on the subunit surface, where hydrolysis then does the work.
+
+The general lesson for this kind of review: a removal whose justification is "a better term says this
+already" is only as good as that term's existence, and it is worth checking the term is in the file
+rather than in my head.
