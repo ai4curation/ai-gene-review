@@ -13,3 +13,7 @@ Rozen et al., *Cell Reports* (2015), PMID:26456823, PMC5724754. Figure 4 and the
 > To study the diffusion kinetics of CSNAP in live cells, we performed fluorescence recovery after photobleaching (FRAP) measurements, in both the cytosol and nuclear compartments of HEK293 cells stably expressing different fluorescently tagged CSNAP constructs.
 
 [Primary article, Figure 4 and Results](https://pmc.ncbi.nlm.nih.gov/articles/PMC5724754/#F4)
+
+The upper plot is labelled “Cytoplasm”. Its cyan CSNAP-Cer curve is present alongside purple Cer-CSN3. The lower nuclear plot uses the same colour key.
+
+[Figure 4B image](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c163/5724754/617bb92958d4/emss-75026-f004.jpg)
