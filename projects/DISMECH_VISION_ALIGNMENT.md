@@ -4,12 +4,12 @@ maturity: IN_PROGRESS
 description: Per-entry check that dismech's Mendelian non-syndromic vision disorders agree with the gene reviews, PANTHER family reviews, modules and GO-CAMs held here
 species: [human]
 index_group: CROSS_CUTTING
-genes: [ABCA4, ABCB6, ADAM9, AIPL1, ARL2BP, ARL6, ATF6, BBS1, BBS2, BBS9, BEST1, CABP4, CACNA1F, CACNA2D4, CAPN5, CEP290, CERKL, CFAP418, CHM, CHMP4B, CHST6, CNGA1, CNGA3, CNGB1, CNGB3, COL2A1, COL4A1, CRB1, CRX, CRYAA, CTNNB1, CYP1B1, CYP4V2, DCN, DHDDS, DNAJC30, EFEMP1, ELOVL4, EYS, FBN1, FBN2, FLVCR1, FOXC1, FOXE3, FTL, FZD4, FZD5, GNAT1, GNAT2, GNB3, GPR179, GRK1, GRM6, GUCA1A, GUCY2D, IDH3B, IHH, IMPDH1, KCNV2, LCA5, LRIT3, LRP5, MAF, MAK, MCAT, MT-ND1, MT-ND6, NMNAT1, NYX, OAT, OPA1, OPN1LW, OPN1MW, OPN1SW, OPTN, OTX2, PAX6, PDE6A, PDE6B, PDE6C, PDE6G, PDE6H, PRPH2, RBP4, RD3, RDH12, RDH5, RHO, RLBP1, RNU4-2, RP2, RPE65, SAG, SLC24A1, SOX2, SSBP1, TEK, TIMP3, TRPM1, TTC8, TULP1, WT1, ZEB1]
+genes: [ABCA4, ABCB6, ADAM9, AIPL1, ARL2BP, ARL6, ATF6, BBS1, BBS2, BBS9, BEST1, CABP4, CACNA1F, CACNA2D4, CAPN5, CEP290, CERKL, CFAP418, CHM, CHMP4B, CHST6, CNGA1, CNGA3, CNGB1, CNGB3, COL2A1, COL4A1, CRB1, CRX, CRYAA, CTNNB1, CYP1B1, CYP4V2, DCN, DHDDS, DNAJC30, EFEMP1, ELOVL4, EYS, FBN1, FBN2, FLVCR1, FOXC1, FOXE3, FTL, FZD4, FZD5, GNAT1, GNAT2, GNB3, GPR179, GRK1, GRM6, GUCA1A, GUCY2D, IDH3B, IHH, IMPDH1, KCNV2, KIZ, LCA5, LRIT3, LRP5, MAF, MAK, MCAT, MT-ND1, MT-ND6, NMNAT1, NYX, OAT, OPA1, OPN1LW, OPN1MW, OPN1SW, OPTN, OTX2, PAX6, PDE6A, PDE6B, PDE6C, PDE6G, PDE6H, PRPH2, RBP4, RD3, RDH12, RDH5, RHO, RLBP1, RNU4-2, RP2, RPE65, SAG, SLC24A1, SOX2, SSBP1, TEK, TIMP3, TRPM1, TTC8, TULP1, WT1, ZEB1]
 ---
 
 # dismech vision disorders aligned with ai-gene-review
 
-**Bottom line (2026-12-22, work in progress):** dismech holds 126 entries for Mendelian,
+**Bottom line (2026-12-23, work in progress):** dismech holds 126 entries for Mendelian,
 eye-restricted vision disorders, caused by 171 genes. When this project started, 104 of
 those genes had no review here, none of the 23 GO-CAM models that contain them had been
 reviewed, and the PANTHER families of only 28 of them had a family review, so for most
@@ -23,8 +23,8 @@ real errors on both sides and upstream: dismech entries that bound the wrong act
 the wrong cell to a disease node, GO-CAM causal edges that cite papers about other
 genes, PAINT nodes placed so deep that unrelated proteins inherit a function, and
 annotations made from a paper about a different gene. They are listed under Findings.
-Seven more tranches are barely started: 106 of the 171 genes still have no complete
-review here, and 68 of them have none at all.
+Seven more tranches are barely started: 105 of the 171 genes still have no complete
+review here, and 67 of them have none at all.
 
 ## Question
 
@@ -133,7 +133,7 @@ carry the gene on a mechanism node with a molecular function that agrees with th
 ## The gene side
 
 <!-- BEGIN GENERATED: genes -->
-171 genes. Gene reviews: 68 NONE, 65 COMPLETE, 33 DRAFT, 4 INITIALIZED, 1 IN_PROGRESS. 140 PANTHER families, of which the families of 60 genes have a family review. 60 genes are a part of at least one module. 21 genes appear in 23 GO-CAM models, 8 of them reviewed here. 38 genes have at least one reviewed orthologue.
+171 genes. Gene reviews: 67 NONE, 66 COMPLETE, 34 DRAFT, 3 INITIALIZED, 1 IN_PROGRESS. 140 PANTHER families, of which the families of 62 genes have a family review. 61 genes are a part of at least one module. 21 genes appear in 23 GO-CAM models, 8 of them reviewed here. 38 genes have at least one reviewed orthologue.
 
 | Gene | Entries | Review | Core molecular function | Family (review) | Modules | GO-CAMs reviewed / all | Reviewed orthologues |
 |---|---|---|---|---|---|---|---|
@@ -216,9 +216,9 @@ carry the gene on a mechanism node with a molecular function that agrees with th
 | KCNJ13 | 1 | - | - | PTHR11767 (COMPLETE) | - | 0 / 1 | - |
 | KCNV2 | 1 | COMPLETE | GO:0005249 voltage-gated potassium channel activity (contributes) | PTHR11537 (COMPLETE) | - | - | - |
 | KIF11 | 1 | - | - | PTHR47970 (none) | - | 0 / 1 | SCHPO/cut7 (DRAFT) |
-| KIZ | 1 | - | - | PTHR16299 (none) | - | - | - |
+| KIZ | 1 | DRAFT | GO:0019901 protein kinase binding | PTHR16299 (COMPLETE) | - | - | - |
 | LCA5 | 1 | COMPLETE | GO:0044877 protein-containing complex binding; GO:0045503 dynein light chain binding | PTHR16650 (COMPLETE) | - | - | - |
-| LRIT3 | 1 | COMPLETE | - | PTHR45842 (none) | - | - | - |
+| LRIT3 | 1 | COMPLETE | - | PTHR45842 (NEEDS_REVIEW) | - | - | - |
 | LRP5 | 1 | COMPLETE | GO:0042813 Wnt receptor activity; GO:0015026 coreceptor activity | PTHR46513 (none) | - | - | - |
 | LTBP2 | 1 | - | - | PTHR24034 (none) | - | - | - |
 | MAB21L2 | 2 | - | - | PTHR10656 (none) | - | - | - |
@@ -257,7 +257,7 @@ carry the gene on a mechanism node with a molecular function that agrees with th
 | PDE6H | 1 | COMPLETE | GO:0004857 enzyme inhibitor activity | PTHR12122 (COMPLETE) | visual_phototransduction | 5 / 5 | - |
 | PITPNM3 | 1 | - | - | PTHR10658 (none) | - | - | - |
 | PITX2 | 1 | - | - | PTHR45882 (none) | - | - | - |
-| POC1B | 1 | - | - | PTHR44019 (none) | - | - | - |
+| POC1B | 1 | - | - | PTHR44019 (none) | ccdc15_poc1b_centriole_inner_scaffold | - | - |
 | PRDM13 | 1 | - | - | PTHR16515 (COMPLETE) | - | - | - |
 | PROM1 | 1 | - | - | PTHR22730 (none) | - | - | DANRE/prom1a (COMPLETE) |
 | PRPF31 | 1 | - | - | PTHR13904 (none) | major_spliceosome_cycle | - | - |
@@ -280,7 +280,7 @@ carry the gene on a mechanism node with a molecular function that agrees with th
 | RNU6-9 | 1 | - | - | - | - | - | - |
 | RP1 | 1 | - | - | PTHR23005 (none) | - | - | - |
 | RP2 | 1 | DRAFT | GO:0005096 GTPase activator activity | PTHR15440 (none) | primary_cilium_life_cycle | - | - |
-| RPE65 | 1 | INITIALIZED | GO:0052885 all-trans-retinyl-ester hydrolase, 11-cis retinol forming activity; GO:0052884 all-trans-retinyl-palmitate hydrolase, 11-cis retinol forming activity; GO:0005506 iron ion binding; GO:0016853 isomerase activity | PTHR10543 (COMPLETE) | retinoid_visual_cycle | - | DANRE/rpe65a (COMPLETE) |
+| RPE65 | 1 | COMPLETE | GO:0052885 all-trans-retinyl-ester hydrolase, 11-cis retinol forming activity; GO:0005506 iron ion binding | PTHR10543 (COMPLETE) | retinoid_visual_cycle | - | DANRE/rpe65a (COMPLETE) |
 | RPGR | 2 | - | - | PTHR22872 (COMPLETE) | - | - | - |
 | RS1 | 1 | - | - | PTHR46806 (none) | - | - | - |
 | SAG | 1 | COMPLETE | GO:0002046 opsin binding | PTHR11792 (COMPLETE) | visual_phototransduction | - | worm/arr-1 (COMPLETE), DROME/Arr1 (COMPLETE), DROME/krz (DRAFT) |
@@ -313,7 +313,7 @@ carry the gene on a mechanism node with a molecular function that agrees with th
 ## Orthologues
 
 <!-- BEGIN GENERATED: orthologs -->
-38 genes have at least one reviewed orthologue. The human rows of the reviewed genes were transferred (ISS, ISO, or the Ensembl Compara route) from 118 proteins of other species, of which 2 have a review here.
+38 genes have at least one reviewed orthologue. The human rows of the reviewed genes were transferred (ISS, ISO, or the Ensembl Compara route) from 121 proteins of other species, of which 2 have a review here.
 
 Reviewed orthologues, with the core molecular function on each side. "Same term" compares GO ids only; a different term can still be the same biology at another level of the ontology.
 
@@ -381,7 +381,7 @@ Reviewed orthologues, with the core molecular function on each side. "Same term"
 | PAX6 | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific; GO:0000978 RNA polymerase II cis-regulatory region sequence-specific DNA binding; GO:0001221 transcription coregulator binding | DANRE/pax6a (COMPLETE, least diverged) | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific | yes |
 | PAX6 | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific; GO:0000978 RNA polymerase II cis-regulatory region sequence-specific DNA binding; GO:0001221 transcription coregulator binding | DROME/ey (COMPLETE, other) | GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific; GO:0000978 RNA polymerase II cis-regulatory region sequence-specific DNA binding | yes |
 | PROM1 | - | DANRE/prom1a (COMPLETE, least diverged) | - | - |
-| RPE65 | GO:0052885 all-trans-retinyl-ester hydrolase, 11-cis retinol forming activity; GO:0052884 all-trans-retinyl-palmitate hydrolase, 11-cis retinol forming activity; GO:0005506 iron ion binding; GO:0016853 isomerase activity | DANRE/rpe65a (COMPLETE, least diverged) | GO:0052885 all-trans-retinyl-ester hydrolase, 11-cis retinol forming activity | yes |
+| RPE65 | GO:0052885 all-trans-retinyl-ester hydrolase, 11-cis retinol forming activity; GO:0005506 iron ion binding | DANRE/rpe65a (COMPLETE, least diverged) | GO:0052885 all-trans-retinyl-ester hydrolase, 11-cis retinol forming activity | yes |
 | SAG | GO:0002046 opsin binding | worm/arr-1 (COMPLETE, other) | GO:0001664 G protein-coupled receptor binding | no |
 | SAG | GO:0002046 opsin binding | DROME/Arr1 (COMPLETE, other) | GO:0002046 opsin binding | yes |
 | SAG | GO:0002046 opsin binding | DROME/krz (DRAFT, other) | GO:0001664 G protein-coupled receptor binding; GO:0051019 mitogen-activated protein kinase binding | no |
@@ -434,6 +434,7 @@ Proteins that most human rows were transferred from, for genes with a review (ro
 - GUCA1A: UniProtKB:P46065 (5 rows, no review), UniProtKB:P43081 (3 rows, no review)
 - GUCY2D: UniProtKB:P51840 (7 rows, no review)
 - IHH: UniProtKB:P97812 (17 rows, no review), UniProtKB:F1LP42 (6 rows, no review), UniProtKB:Q62226 (3 rows, no review), UniProtKB:Q15465 (2 rows, no review)
+- KIZ: UniProtKB:Q3UXL4 (1 rows, no review)
 - LCA5: UniProtKB:Q80ST9 (3 rows, no review), UniProtKB:Q5U2Y9 (2 rows, no review)
 - LRIT3: UniProtKB:W8DXL4 (5 rows, no review)
 - LRP5: UniProtKB:Q91VN0 (6 rows, no review), UniProtKB:F1MAD0 (2 rows, no review)
@@ -456,6 +457,7 @@ Proteins that most human rows were transferred from, for genes with a review (ro
 - RD3: UniProtKB:Q8BRE0 (8 rows, no review)
 - RHO: UniProtKB:P02699 (7 rows, no review), UniProtKB:P15409 (5 rows, no review)
 - RP2: UniProtKB:Q9EPK2 (3 rows, no review)
+- RPE65: UniProtKB:Q28175 (1 rows, no review), UniProtKB:Q9YGX2 (1 rows, no review)
 - SAG: UniProtKB:P20443 (3 rows, no review), UniProtKB:P15887 (1 rows, no review)
 - SLC24A1: UniProtKB:Q9IAL8 (3 rows, no review), UniProtKB:Q91WD8 (2 rows, no review)
 - TEK: UniProtKB:Q02858 (5 rows, no review), UniProtKB:D3ZCD0 (1 rows, no review)
@@ -475,9 +477,9 @@ disagreement: the gene's nodes carry GO terms and none of them relates to a core
 function in the review.
 
 <!-- BEGIN GENERATED: audit -->
-Audit run 2026-12-22T01:18:07Z over dismech `c3768a2d3` and ai-gene-review `b4c1377cf` (GO adapter `sqlite:obo:go`). 126 entries, 225 gene rows, 215 of them causal or untyped.
+Audit run 2026-12-23T13:17:10Z over dismech `c3768a2d3` and ai-gene-review `f66072441` (GO adapter `sqlite:obo:go`). 126 entries, 225 gene rows, 215 of them causal or untyped.
 
-Flag counts on causal and untyped rows: `NO_ORIGIN` 93, `NO_AIGR_REVIEW` 76, `NO_MODULE_MEMBERSHIP` 54, `AIGR_NOT_COMPLETE` 49, `UNTYPED` 45, `NO_GO_ON_GENE_NODES` 31, `PARTIAL_ALIGNMENT` 29, `ALIGNED_ON_SHARED_NODE_ONLY` 26, `NO_GO_ALIGNMENT` 16, `GENE_ON_NO_NODE` 16, `ALIGNED_NONCORE` 8, `ALIGNED_CONTRIBUTES_ONLY` 1, `MODULE_NOT_COVERING` 1, `PARTIAL_COVERAGE` 1.
+Flag counts on causal and untyped rows: `NO_ORIGIN` 93, `NO_AIGR_REVIEW` 75, `NO_MODULE_MEMBERSHIP` 55, `AIGR_NOT_COMPLETE` 49, `UNTYPED` 45, `NO_GO_ON_GENE_NODES` 31, `PARTIAL_ALIGNMENT` 29, `ALIGNED_ON_SHARED_NODE_ONLY` 26, `NO_GO_ALIGNMENT` 16, `GENE_ON_NO_NODE` 16, `ALIGNED_NONCORE` 8, `ALIGNED_CONTRIBUTES_ONLY` 1, `MODULE_NOT_COVERING` 1, `PARTIAL_COVERAGE` 1.
 
 | Entry | Gene | Relationship | Nodes | Review | Aligned node terms (node->core) | Unaligned node terms | Flags |
 |---|---|---|---|---|---|---|---|
@@ -616,7 +618,7 @@ Flag counts on causal and untyped rows: `NO_ORIGIN` 93, `NO_AIGR_REVIEW` 76, `NO
 | Juvenile_Open_Angle_Glaucoma | MYOC | CAUSATIVE | 0 | - | - | - | GENE_ON_NO_NODE, NO_GO_ON_GENE_NODES, NO_AIGR_REVIEW |
 | Juvenile_Open_Angle_Glaucoma | CYP1B1 | CAUSATIVE | 1 | COMPLETE | GO:0004497->GO:0008395/GO:0016712 | - | NO_MODULE_MEMBERSHIP |
 | KCNV2_Related_Retinopathy | KCNV2 | CAUSATIVE | 1 | COMPLETE | GO:0005249->GO:0071805 GO:0071805 | - | NO_MODULE_MEMBERSHIP |
-| KIZ-related_Retinopathy | KIZ | CAUSATIVE | 1 | - | - | - | NO_AIGR_REVIEW |
+| KIZ-related_Retinopathy | KIZ | CAUSATIVE | 1 | DRAFT | GO:0019901 | - | AIGR_NOT_COMPLETE, NO_MODULE_MEMBERSHIP |
 | LCA5-Related_Retinopathy | LCA5 | untyped | 1 | COMPLETE | - | GO:0060271 | UNTYPED, NO_ORIGIN, NO_GO_ALIGNMENT, NO_MODULE_MEMBERSHIP |
 | Leber-like_Hereditary_Optic_Neuropathy_Autosomal_Recessive_1 | DNAJC30 | CAUSATIVE | 1 | DRAFT | GO:0034367 | GO:0019899 | AIGR_NOT_COMPLETE, PARTIAL_ALIGNMENT, NO_MODULE_MEMBERSHIP |
 | Leber_Congenital_Amaurosis_10 | CEP290 | untyped | 0 | DRAFT | - | - | UNTYPED, NO_ORIGIN, GENE_ON_NO_NODE, NO_GO_ON_GENE_NODES, AIGR_NOT_COMPLETE |
@@ -676,7 +678,7 @@ Flag counts on causal and untyped rows: `NO_ORIGIN` 93, `NO_AIGR_REVIEW` 76, `NO
 | RLBP1-Related_Retinopathy | RLBP1 | untyped | 1 | COMPLETE | GO:0005501->GO:0005502/GO:0019841 GO:0019841 | - | UNTYPED, NO_ORIGIN, MODULE_NOT_COVERING |
 | RP1-Related_Retinopathy | RP1 | CAUSATIVE | 2 | - | - | - | NO_GO_ON_GENE_NODES, NO_AIGR_REVIEW |
 | RP2-Related_Retinopathy | RP2 | CAUSATIVE | 1 | DRAFT | GO:0005096 | - | AIGR_NOT_COMPLETE |
-| RPE65-Related_Retinopathy | RPE65 | CAUSATIVE | 1 | INITIALIZED | GO:0001523->GO:0052884/GO:0052885 GO:0042572->GO:0052884/GO:0052885 GO:0052885 | - | AIGR_NOT_COMPLETE |
+| RPE65-Related_Retinopathy | RPE65 | CAUSATIVE | 1 | COMPLETE | GO:0001523->GO:0042572/GO:0052885 GO:0042572->GO:0042572/GO:0052885 GO:0052885->GO:0042572/GO:0052885 | - | ok |
 | RPGR-Related_Retinopathy | RPGR | untyped | 1 | - | - | - | UNTYPED, NO_ORIGIN, NO_AIGR_REVIEW |
 | Retinal_Arterial_Tortuosity | COL4A1 | untyped | 0 | COMPLETE | - | - | UNTYPED, NO_ORIGIN, GENE_ON_NO_NODE, NO_GO_ON_GENE_NODES |
 | Retinitis_Pigmentosa_59 | DHDDS | CAUSATIVE | 1 | DRAFT | GO:0045547 | - | AIGR_NOT_COMPLETE, ALIGNED_ON_SHARED_NODE_ONLY |
@@ -934,7 +936,7 @@ Tranches follow mechanism, so that each one can be closed against a module:
 ---
 # STATUS
 
-Updated 2026-12-22.
+Updated 2026-12-23.
 
 - [x] Scope: 126 dismech entries, 171 causal genes, every inclusion and exclusion recorded
 - [x] Gene-side inventory, orthologue table and entry-by-entry audit, all regenerable
@@ -953,8 +955,9 @@ Updated 2026-12-22.
       PTHR45917
 - [x] Family reviews: every disputed placement carries a PAINT change request, with
       target nodes read from the PANTHER 19.0 tree (10 moves, 9 added losses, 6 removals)
-- [ ] Family reviews: finish PTHR24369 and PTHR45842; start PTHR45638, PTHR11920,
-      PTHR23055, PTHR11242, PTHR46164, PTHR45628, PTHR10166
+- [ ] Family reviews: finish PTHR24369; start PTHR45638, PTHR11920, PTHR23055,
+      PTHR11242, PTHR46164, PTHR45628, PTHR10166. PTHR45842 (LRIT3) and PTHR16299 (KIZ)
+      were reviewed on `main` by other projects
 - [x] Module `visual_phototransduction` reconciled with the gene and GO-CAM reviews. It
       stays DRAFT: GNGT1, GNGT2, SLC24A2, GRK7, RCVRN, RGS9, RGS9BP, GUCY2F and GUCA1B
       have no gene review
@@ -966,14 +969,15 @@ Updated 2026-12-22.
       Cone_Dystrophy
 - [ ] dismech, tranche 1 entries not started: GUCY2D-, GUCA1A- and
       AIPL1-Related_Retinopathy, Central_Areolar_Choroidal_Dystrophy
-- [ ] Gene reviews started and set aside until they can be finished: MERTK, TIMP3,
-      KCNJ13, RS1, PROM1, RP1, RPGR, LCA5, KIZ, TTLL5, RAB28, POC1B, IMPG1, IMPG2
+- [ ] Gene reviews started and set aside until they can be finished: MERTK, KCNJ13,
+      RS1, PROM1, RP1, RPGR, TTLL5, RAB28, POC1B, IMPG1, IMPG2. TIMP3 and LCA5 were
+      reviewed on `main` by other projects, and KIZ has a draft there
 - [ ] Orthologues: the proteins of other species that the reviewed human rows were
       transferred from (bovine rhodopsin, transducin and PDE6, mouse orthologues) mostly
       have no review
 - [ ] Report the upstream findings (PAINT nodes, GO-CAM references and term, the GO
       definition, the mouse and UniProt annotations); nothing has been sent
-- [ ] Tranches 2 to 8 (106 genes without a complete review, 68 of them with none)
+- [ ] Tranches 2 to 8 (105 genes without a complete review, 67 of them with none)
 
 # NOTES
 
@@ -1036,3 +1040,20 @@ The PANTHER web service now serves release 20, which the validator refuses becau
 repository is pinned to 19.0, so `family_residue_validator` reports the targets of the
 change requests as unchecked. They were checked here against trees built from the local
 19.0 release files; all pass.
+
+## 2026-12-23
+
+Merged with `main` once more before the push. `main` had reviewed RPE65 (complete) and
+KIZ (a draft), re-reviewed LRIT3, and added family reviews for the KIZ family
+(PTHR16299) and the LRIT3 family (PTHR45842). The generated tables were rebuilt, which
+is where the gene counts above changed. RPE65-Related_Retinopathy now passes the audit
+with no change to the dismech entry: the terms on its mechanism node already matched,
+and the one flag left was that the RPE65 review was not complete. One file conflicted:
+a paper cached here as an abstract and on `main` in full text. The full-text copy is
+kept; nothing in this project quotes that paper.
+
+`main` also changed the PANTHER tooling to read release 19.0 trees from the PANTHER
+archive, so `family_residue_validator` checks the targets of the change requests again.
+Run with an empty tree cache, it fetched the trees of the eight families that carry a
+request and passed every check: 516 pass, none fails and none is left unresolved over
+the 13 family reviews. That confirms the earlier check against local release files.
