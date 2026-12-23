@@ -227,7 +227,20 @@ render-mappings: _ensure-aro
 
 # Report the candidate GO annotations UniProt would gain from the mappings (uses the cached snapshot).
 annotation-gain: _ensure-aro
-	uv run python projects/ANTIMICROBIAL_RESISTANCE/annotation_gain_report.py --sssom projects/ANTIMICROBIAL_RESISTANCE/aro2go.sssom.yaml --uniprot projects/ANTIMICROBIAL_RESISTANCE/data/uniprot_card_xrefs.tsv --out-md projects/ANTIMICROBIAL_RESISTANCE/ANNOTATION_GAIN.md --out-tsv projects/ANTIMICROBIAL_RESISTANCE/data/candidate_new_annotations.tsv --out-stats projects/ANTIMICROBIAL_RESISTANCE/data/mapping_row_stats.tsv
+	uv run python projects/ANTIMICROBIAL_RESISTANCE/annotation_gain_report.py --sssom projects/ANTIMICROBIAL_RESISTANCE/aro2go.sssom.yaml --uniprot projects/ANTIMICROBIAL_RESISTANCE/data/uniprot_card_xrefs.tsv --out-md projects/ANTIMICROBIAL_RESISTANCE/ANNOTATION_GAIN.md --out-tsv projects/ANTIMICROBIAL_RESISTANCE/data/candidate_new_annotations.tsv --out-stats projects/ANTIMICROBIAL_RESISTANCE/data/mapping_row_stats.tsv --rhea-coverage projects/ANTIMICROBIAL_RESISTANCE/data/card_rhea_coverage.tsv
+
+# Rhea/rhea2go coverage of the CARD-cross-referenced UniProt entries: which have Rhea reactions, whether
+# those map to GO through GO's rhea2go/ec2go, and what aro2go adds. `fetch` refreshes the UniProt and Rhea
+# snapshots in data/ and GO's current rhea2go/ec2go/go-edit xrefs in .cache/external2go; pass --no-fetch
+# to recompute from the existing snapshots (the GO files must be cached). Run `just annotation-gain` after.
+rhea-coverage *ARGS: _ensure-aro
+	#!/usr/bin/env bash
+	set -euo pipefail
+	if [[ " {{ARGS}} " != *" --no-fetch "* ]] || [ ! -f .cache/external2go/rhea2go ]; then
+	  uv run python projects/ANTIMICROBIAL_RESISTANCE/rhea_coverage.py fetch
+	fi
+	uv run python projects/ANTIMICROBIAL_RESISTANCE/rhea_coverage.py report
+	uv run python projects/ANTIMICROBIAL_RESISTANCE/rhea_coverage.py figure
 
 # Publish the AR project's sub-products (markdown -> HTML via the project template + the SSSOM HTML)
 # under pages/projects/ANTIMICROBIAL_RESISTANCE/ (next to the rendered project page).

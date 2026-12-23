@@ -1,0 +1,13 @@
+# Human TRMT11 evidence notes
+
+In Fig. 2, EGFP-TRMT11 gives diffuse fluorescence throughout the extranuclear cytoplasm of U2OS cells, consistent with a cytosolic pool. The microscopy uses an N-terminal EGFP fusion. Later work with a C-terminal tag and protease protection establishes a smaller matrix pool that the earlier images could not resolve. Human Protein Atlas immunofluorescence instead lists nuclear bodies (Approved). That observation does not locate the demonstrated tRNA modification reaction. [U2OS image, TRMT11 bottom row](https://pmc-oa-opendata.s3.amazonaws.com/PMC8708615.1/ijms-22-13593-g002.jpg) · [Matrix assays](https://pubmed.ncbi.nlm.nih.gov/42689413/) · [Human Protein Atlas](https://www.proteinatlas.org/ENSG00000066651-TRMT11/subcellular)
+
+Table S1B, “MitoCoP (1,134 genes)”, includes Q7Z4G4 (TRMT11) at worksheet row 1089, protein group 7565. The same group is at row 1219 of the all-protein-groups sheet. The inventory supports the organelle. Protease protection in mitoplasts and matrix-targeted split-fluorescence complementation resolve the subcompartment independently. [MitoCoP workbook](https://pmc-oa-opendata.s3.amazonaws.com/PMC8664129.1/mmc2.xlsx)
+
+LHX4 (Q969G2) was recovered in yeast two-hybrid assays with TRMT11 (IM-25472-52939, IM-25472-65674 and IM-25472-138301). DCDC2 (Q9UHG0) was recovered in yeast two-hybrid assays with TRMT11 (IM-25472-22911, IM-25472-23231 and IM-25472-109781). The BioPlex anti-tag coimmunoprecipitation records TRMT11 and TRMT112 together (IM-29278-6343). [IntAct records](https://www.ebi.ac.uk/intact/search?query=Q7Z4G4)
+
+Brūmele et al. identified the human TRMT11–TRMT112 interaction and described tRNA methylation by human TRMT11 as a prediction based on yeast. They did not assay G10. [Partner study, Discussion](https://pubmed.ncbi.nlm.nih.gov/34948388/)
+
+ARBA00026462 predicts SAM-dependent methyltransferase activity. Its GO conclusion does not specify a nucleic acid, base or position. One ARBA00085500 condition set combines IPR000241, IPR029063 and Eukaryota. The rule concludes membership in a tRNA methyltransferase complex without naming the G10 enzyme. The IPR002052 conserved catalytic motif is shared with DNA methyltransferases. It identifies neither the RNA substrate nor its modified atom in human TRMT11. [ARBA00026462](https://rest.uniprot.org/arba/ARBA00026462.json) · [ARBA00085500](https://rest.uniprot.org/arba/ARBA00085500.json) · [IPR002052](https://www.ebi.ac.uk/interpro/entry/InterPro/IPR002052/)
+
+QuickGO lists two experimental cytoplasm annotations on yeast Trm11 (Q12463), a localization IDA and a high-throughput imaging row. [Yeast annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=Q12463)
