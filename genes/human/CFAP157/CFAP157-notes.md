@@ -8,6 +8,15 @@ On 2026-12-21, QuickGO returned mouse Q0VFX2 IDA microtubule binding, IMP sperm 
 
 [Weidemann et al., PMID:27965440](https://doi.org/10.1242/dev.139626) examined two mouse mutant alleles. The sperm flagellar midpiece contained loops and extra axonemal profiles. Their results do not distinguish folding of a single axoneme from excess nucleation in every case. Figure 1E places tagged CFAP157 beside the ciliary base in IMCD3 cells by overlap with γ-tubulin. Figure 1F shows corresponding puncta in Xenopus multiciliated epidermal cells. In Figure 2A, tagged CFAP157 co-immunoprecipitated with TUBA4A, TUBB5 and CEP350 from cell lysates. The authors allow indirect association. The experiment did not test binding to an assembled microtubule. The Human Protein Atlas observations in the paper and the newer fallopian-tube multiplex record concern epithelial tissue. Neither shows basal-body activity in human sperm.
 
+**Checked primary-source passages.** The Figure 1E legend in PMID:27965440 identifies the construct and compartment: “Localisation of CFAP157-GFP protein at the basal body of IMCD3 cells”. Figure 2A used HA-tagged CFAP157ΔPEST in a co-immunoprecipitation assay. In the corresponding Results, the authors describe “A direct or indirect interaction of CFAP157 with tubulins and CEP350”. This distinguishes associations in lysate from binding to a microtubule polymer.
+
+HPA v24 lists the following multiplex readouts for HPA021786 in fallopian tube (channel names and values transcribed in display order).
+
+| Channel | Antibody overlap |
+| --- | --- |
+| Cilia axoneme | >75% |
+| Cilia basal body | No antibody overlap |
+
 ## Family and model scope
 
 QuickGO returned 650 human records for exact GO:0005930, including CFAP43, CFAP206 and SPAG6. Neither human Q5JU67 nor mouse Q0VFX2 had this term in the accession-specific query. Human DNAH6 returned an axoneme record in the same query. QuickGO defines the axoneme as the bundle of microtubules and associated proteins at the core of a cilium or flagellum. Its human epithelial localization is independent of the evidence for the basal body. The production GO-CAM activity index contains no entry for Q5JU67 or CFAP157. The motile-cilium dynein-arm assembly module concerns assembly of dynein arms by ZMYND10 and CFAP298. The CFAP157 experiments establish neither that step nor an ordered reaction with CEP350. The molecular contribution to axoneme organization remains open.
