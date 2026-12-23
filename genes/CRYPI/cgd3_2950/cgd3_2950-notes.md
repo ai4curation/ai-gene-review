@@ -1,0 +1,17 @@
+# Iowa II Krr1 (cgd3_2950, Q5CUG2)
+
+## Target identity and annotation transfer
+
+The 358-residue Iowa II protein carries the eukaryotic Krr1 signatures for the first KH domain (IPR048550) and the second (IPR048549). UniProt assigns it to PTHR12581:SF0. The broad KH fold is shared with other RNA-binding proteins, including Pno1. The Krr1-specific signatures distinguish the target. On 23 December 2026, the Europe PMC query `"cgd3_2950" OR "Q5CUG2" OR (TITLE_ABS:Cryptosporidium AND TITLE_ABS:Krr1)` returned zero records. The native substrate contacts, partners and localization are inferred. The Perplexity provider was unavailable, so this review used direct primary-paper and database checks. [UniProt Q5CUG2](https://www.uniprot.org/uniprotkb/Q5CUG2/entry)
+
+The two ARBA rules have multiple alternative condition sets. Comparing their positive conditions with Q5CUG2 identified the same matching combination in each rule: IPR036612, IPR041174 and Eukaryota. The latter domain signature identifies a Krr1-like KH1. ARBA00026817 emits ribosome biogenesis. The native profile and yeast evidence support narrowing that row to small-subunit biogenesis. ARBA00026953 emits nucleolus. The yeast complex functions in that compartment. [ARBA00026817](https://rest.uniprot.org/arba/ARBA00026817.json) · [ARBA00026953](https://rest.uniprot.org/arba/ARBA00026953.json)
+
+## PANTHER and PAINT
+
+PANTHER release 20 identifies the graft PTN000286619 as the eukaryotic speciation root of the Krr1 tree. Yeast P25586 and human Q13601 occur on its opisthokont side. The tree also places a malaria-parasite Krr1 homolog in SF0 on the alveolate side. Q5CUG2 matches SF0 independently in UniProt. The Iowa II GOA file assigns processome membership through TreeGrafter. The yeast and human processome IBA rows both point to PTN000286619 and list SGD:S000000564 and Q13601. The transfer to Iowa II extends beyond the experimental seed clade but retains the Krr1-specific domain architecture. The candidate PAINT request is to verify placement and export of the processome assignment. The gene-owned database excerpts record the release, node identifiers, matching rules and source URLs. [PANTHER family](https://www.pantherdb.org/panther/family.do?clsAccession=PTHR12581) · [QuickGO ortholog annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=P25586,Q13601)
+
+## Assembly stage and RNA binding
+
+Yeast processome purification identifies Krr1 as a component of the U3-containing particle. Krr1 and Kri1 work together in nucleolar 40S assembly. Krr1 occupies the early platform before Dim2/Pno1 relocates there. This temporal distinction matters for Iowa II, which encodes a separate PNO1 protein (cgd8_1650). [Processome purification](https://pubmed.ncbi.nlm.nih.gov/15590835/) · [Nucleolar Krr1–Kri1 study](https://pubmed.ncbi.nlm.nih.gov/11027267/) · [Platform assembly](https://pubmed.ncbi.nlm.nih.gov/29263326/)
+
+The yeast co-crystal shows that KH1 lacks the usual RNA-binding loop and binds Kri1, while KH2 has a canonical RNA-binding surface and binds Faf1. A later structural study places Krr1 against the 18S region of pre-rRNA. This supports a separate small-subunit rRNA binding inference for Q5CUG2. The generic InterPro2GO rows identify nucleic acid or RNA binding, without specifying that substrate. Yeast Krr1 also contacts snR30, but conservation of that particular interface in Iowa II remains unresolved. [Krr1–Faf1 structure](https://pubmed.ncbi.nlm.nih.gov/24990943/) · [18S platform study](https://pubmed.ncbi.nlm.nih.gov/40399280/)
