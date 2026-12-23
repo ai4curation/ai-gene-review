@@ -46,35 +46,16 @@ from aigr_benchmark.cli import benchmark_app
 from ai_gene_review.litscan.cli import litscan_app
 from ai_gene_review.shadow_issues.cli import shadow_issues_app
 from ai_gene_review.sequence_read.cli import sequence_read_app
-from ai_gene_review.tools.audit_fulltext_flags import audit as audit_flags
+from ai_gene_review.tools.full_text_requests import app as full_text_requests_app
+from ai_gene_review.history_effort.cli import history_effort_app
 
 app = typer.Typer(help="ai-gene-review: Gene data ETL and review tool.")
 app.add_typer(litscan_app, name="litscan")
 app.add_typer(benchmark_app, name="benchmark")
 app.add_typer(shadow_issues_app, name="shadow-issues")
 app.add_typer(sequence_read_app, name="sequence-read")
-
-
-@app.command()
-def audit_fulltext_flags(
-    repo_root: Path = typer.Option(Path("."), help="Repository root."),
-    gene_dir: List[Path] = typer.Option(
-        None, help="Limit to specific gene directories; defaults to all of genes/."
-    ),
-    fix: bool = typer.Option(False, "--fix", help="Remove the stale flags, not just report."),
-) -> None:
-    """Report references flagged full_text_unavailable whose cached publication has full text.
-
-    No validator compares that pair, and the flag discourages extracting the evidence an
-    annotation needs, so the defect is silent. A stale flag on a reference with zero findings
-    is the signature: the flag suppressed the extraction. Exits non-zero if any remain.
-    """
-    try:
-        code = audit_flags(repo_root, gene_dir, fix, echo=typer.echo)
-    except FileNotFoundError as exc:
-        raise typer.BadParameter(str(exc)) from exc
-    if code:
-        raise typer.Exit(code=code)
+app.add_typer(full_text_requests_app, name="full-text-requests")
+app.add_typer(history_effort_app, name="history-effort")
 
 
 @app.command()
@@ -5368,6 +5349,87 @@ def panther_release_diff(
 
 
 @app.command()
+def panther_iba_eval(
+    old: Annotated[str, typer.Argument(help="Earlier PAINT snapshot, RELEASE/DATE, e.g. 19.0/2025-10-01.")],
+    new: Annotated[str, typer.Argument(help="Later PAINT snapshot, RELEASE/DATE, e.g. 19.0/2026-08-28.")],
+    output_dir: Annotated[
+        Optional[Path],
+        typer.Option("--output-dir", help="Repository root (default: cwd)."),
+    ] = None,
+    ontology: Annotated[
+        bool,
+        typer.Option(
+            "--ontology/--no-ontology",
+            help="Consult the GO sqlite snapshot to tell obsolete terms from terms PAINT "
+            "dropped everywhere (--no-ontology: corpus GOA labels only).",
+        ),
+    ] = True,
+):
+    """Score reviewed IBA rows against what PAINT did to them between two snapshots.
+
+    Reads both snapshots' leaf GAFs (downloaded into <repo>/.cache/panther), classifies
+    every positive IBA row in the gene reviews as kept, moved, removed, negated or
+    term-retired, and reports drop rates per review action with the relative risk
+    against ACCEPT, for all rows and for rows independent of our PAINT feedback and
+    reviewed before the new snapshot. Writes
+    <repo>/reports/panther-iba-eval-<old>-to-<new>.yaml and .md (git-ignored).
+
+    Example:
+        ai-gene-review panther-iba-eval 19.0/2025-10-01 19.0/2026-08-28
+    """
+    import yaml
+
+    from ai_gene_review.analysis.panther_iba_eval import (
+        LEAF_GAF,
+        Snapshot,
+        evaluate,
+        go_obsolete_check,
+        load_feedback,
+        load_leaf_state,
+        load_reviewed_rows,
+        review_first_dates,
+        summary_table,
+    )
+    from ai_gene_review.etl.panther_paint import download_cached
+
+    repo_root = output_dir or Path.cwd()
+    snapshots = [Snapshot.parse(old), Snapshot.parse(new)]
+    if (snapshots[0].date, float(snapshots[0].release)) >= (
+        snapshots[1].date,
+        float(snapshots[1].release),
+    ):
+        raise typer.BadParameter(f"OLD ({old}) must be an earlier snapshot than NEW ({new})")
+    cache = repo_root / ".cache" / "panther"
+    rows = load_reviewed_rows(repo_root)
+    accessions = {row.accession for row in rows}
+    states = []
+    for snap in snapshots:
+        typer.echo(f"reading PAINT {snap.release}/{snap.date} leaf GAF")
+        path = download_cached(snap.url(LEAF_GAF), snap.cache_dir(cache))
+        states.append(load_leaf_state(path, accessions))
+    report = evaluate(
+        rows,
+        states[0],
+        states[1],
+        load_feedback(repo_root),
+        review_first_dates(repo_root),
+        snapshots[1].date,
+        go_obsolete_check(repo_root, use_ontology=ontology),
+    )
+    report = {"old": old, "new": new, **report}
+    stem = f"panther-iba-eval-{snapshots[0].label}-to-{snapshots[1].label}"
+    reports = repo_root / "reports"
+    reports.mkdir(parents=True, exist_ok=True)
+    (reports / f"{stem}.yaml").write_text(
+        yaml.safe_dump(report, sort_keys=False, allow_unicode=True, width=120)
+    )
+    table = summary_table(report)
+    (reports / f"{stem}.md").write_text(f"# PAINT {old} to {new}: reviewed IBA rows\n\n{table}\n")
+    typer.echo(table)
+    typer.echo(f"✓ Wrote {reports / stem}.yaml and .md")
+
+
+@app.command()
 def verify_panther_paint(
     output_dir: Annotated[
         Optional[Path],
@@ -6007,7 +6069,9 @@ def export_annotation_review_sheet(
     output: Annotated[
         Path,
         typer.Option(
-            "--output", "-o", help="Output path prefix (no suffix); writes PREFIX.tsv/.csv."
+            "--output",
+            "-o",
+            help="Output path prefix (no suffix); writes PREFIX.tsv/.csv/.xlsx.",
         ),
     ] = Path("reports/annotation-review-sheet"),
     project: Annotated[
@@ -6063,7 +6127,11 @@ def export_annotation_review_sheet(
     ] = None,
     fmt: Annotated[
         Optional[List[str]],
-        typer.Option("--format", help="Output formats: tsv, csv (default both)."),
+        typer.Option(
+            "--format",
+            help="Output formats: tsv, csv, xlsx (default all). The xlsx keeps the "
+            "template's column-B dropdown, frozen header, filter and colours.",
+        ),
     ] = None,
     split_by_group: Annotated[
         bool,
@@ -6093,7 +6161,7 @@ def export_annotation_review_sheet(
     formats = fmt or list(FORMATS)
     unknown = [f for f in formats if f not in FORMATS]
     if unknown:
-        raise typer.BadParameter(f"--format must be one of {sorted(FORMATS)}: {unknown}")
+        raise typer.BadParameter(f"--format must be one of {list(FORMATS)}: {unknown}")
     try:
         reviews, missing = resolve_reviews(paths or [], project, list_file, genes_dir)
     except FileNotFoundError as err:  # a mistyped gene or path is a usage error
@@ -6131,6 +6199,30 @@ def export_annotation_review_sheet(
     )
     for path in written:
         typer.echo(f"  wrote {path}")
+
+
+@app.command("check-annotation-review-template")
+def check_annotation_review_template(
+    template_xlsx: Annotated[
+        Path,
+        typer.Argument(help="An .xlsx export of GO's annotation-review template sheet."),
+    ],
+):
+    """Check that GO's annotation-review template still matches the exporter.
+
+    Compares the header order, dropdowns, header fills and frozen row of a
+    template export with the constants export-annotation-review-sheet writes;
+    exits 1 on any difference. `just check-annotation-review-template` exports
+    the live template with gog first.
+    """
+    from ai_gene_review.export.annotation_review_workbook import template_drift
+
+    problems = template_drift(template_xlsx)
+    for problem in problems:
+        typer.echo(problem)
+    if problems:
+        raise typer.Exit(1)
+    typer.echo("template matches the exporter")
 
 
 def main():

@@ -83,7 +83,7 @@ tyrosine kinase activity:
 
 ## 2026-11-29 mechanobiology alignment
 
-- PTK2/FAK is a force-coupled focal-adhesion kinase, not a primary mechanical sensor. The core
+- The experiments below place PTK2/FAK downstream of force transmission at focal adhesions. The core
   GO process remains `GO:0007229` integrin-mediated signaling pathway plus `GO:0051893`
   regulation of focal adhesion assembly: substrate force and integrin clustering change FAK
   activation, and FAK then phosphorylates adhesion substrates and helps tune assembly and turnover.
@@ -113,3 +113,20 @@ tyrosine kinase activity:
   abstract silent on FAK); molecular function activator activity (PMID:12467573, structure paper).
 - NEW: peptidyl-tyrosine autophosphorylation (GO:0038083). FAK itself catalyses the Tyr397 step
   (Reactome R-HSA-354073).
+
+## How FAK contributes to migration up a stiffness gradient
+
+Al-Hilal et al. tested the FAK–paxillin contact in a binding assay and in cells.
+A time-resolved fluorescence assay showed that FAK L994E abolished binding
+between the FAK FAT domain and the paxillin LD2 motif. Human lung fibroblasts
+expressing L994E were impaired in migration toward stiffer matrix (Figure 4d,e).
+The biochemical assay assigns the interface. The cell assay establishes what
+happens to directional migration when that interface is disrupted. [Al-Hilal et al., Figures 3–4](https://pubmed.ncbi.nlm.nih.gov/40925952/)
+
+Plotnikov et al. measured traction at individual mature adhesions in mouse
+embryonic fibroblasts on fibronectin-coated gels. Inhibiting FAK or altering
+paxillin Tyr31/Tyr118 reduced force transmission on 8.6 kPa gels. The adhesions
+could still exert fluctuating traction on 4.1 kPa gels. These stiffness values
+describe that experiment. The established FAK kinase and paxillin adaptor steps
+in the integrin module supply the signaling context for this rigidity-dependent
+output. [Plotnikov et al., Figures 4 and 6](https://pubmed.ncbi.nlm.nih.gov/23260139/) · [Integrin–FAK–SRC module](../../../modules/integrin_fak_src_signaling.yaml)

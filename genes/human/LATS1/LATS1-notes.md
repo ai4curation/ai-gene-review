@@ -17,6 +17,16 @@ GO-CAM index and the PANTHER PAINT file. No `*-deep-research-*.md` file was crea
 - Nuclear pool. CRL4-DCAF1 ubiquitylates and inhibits nuclear Lats1/2
   [PMID:25026211 "Here, we provide evidence that de-repressed CRL4DCAF1 targets Lats1 and 2 for ubiquitylation and inhibition in the nucleus and thus activates YAP-driven transcription and oncogenesis."].
 
+## Stretch, junctional tension and Hippo signaling
+
+Codelia et al. compared stretched and unstretched MCF10A mammary epithelial cells in Figure 4A [PMID:25127217 "Comparisons of MCF10A cells subject to 6h cyclic stretch (CS) and non-stretched controls (NS)"]. The immunoprecipitation measured association of the inhibitor with LATS1 [PMID:25127217 "cyclic stretch is associated with a JNK-dependent increase in binding of a LATS inhibitor, LIMD1, to the LATS1 kinase"]. LIMD1 depletion also reduced the downstream YAP response [PMID:25127217 "reduction of LIMD1 expression suppresses the activation of YAP by cyclic stretch"].
+
+Dutta et al. distinguished two responses to static stretch in dense MCF10A monolayers. Figure 3E measured TRIP6–LATS1 association and Figure 3F measured recruitment to cell contacts [PMID:29222344 "stretch increased TRIP6‐LATS1 binding (Fig 3E), localization of both proteins to cell–cell junctions (Fig 3F)"]. The depletion experiments in Figures 3G and 3H tested TRIP6 dependence for the recruitment and transcriptional readouts [PMID:29222344 "Both tension‐dependent recruitment of LATS1 to cell–cell junctions and YAP activation in dense monolayers following stretch depended on TRIP6"].
+
+Ibar et al. identified the location of the tension-regulated pool by imaging the two kinases separately in Figure 3 [PMID:29440237 "LATS1 and LATS2 both accumulate in puncta overlapping adherens junctions in the same manner as the Ajuba family proteins"]. These localization experiments leave open where LATS1 phosphorylates YAP during the response.
+
+The human LATS1 and LATS2 GOA exports lack both cellular response to mechanical stimulus and adherens junction. For comparison, the human EMD review proposes the mechanical-response term from force-induced emerin phosphorylation, and VCL has experimental adherens-junction annotations. The LATS1 proposals rest on its own stretch-dependent binding and junctional localization. [EMD review](../EMD/EMD-ai-review.yaml) · [VCL annotations](../VCL/VCL-goa.tsv)
+
 ## Mitosis and cytokinesis (LATS1-specific literature)
 
 - Localization: centrosome in interphase, then spindle poles, spindle and midbody in mitosis
@@ -81,7 +91,7 @@ node-placement issue and does not decide the human rows.
 
 ## Decisions worth flagging
 
-- 35 `protein binding` rows. 26 were REMOVEd as uninformative. 9 were MODIFYed: kinase partners
+- 38 `protein binding` rows. 29 were REMOVEd as uninformative. 9 were MODIFYed: kinase partners
   (CDK1, CDK2, LIMK1, STK11, STK3, NUAK1) to protein kinase binding, SIAH2 to ubiquitin protein
   ligase binding, and ESR1 to nuclear receptor binding.
 - GO:0030331 obsolete nuclear estrogen receptor binding: MODIFY to GO:0016922.

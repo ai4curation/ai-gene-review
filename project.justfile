@@ -315,6 +315,15 @@ check-panther-release:
 panther-release-diff target_release *args="":
     uv run ai-gene-review panther-release-diff {{target_release}} --output-dir . {{args}}
 
+# Score reviewed IBA rows against what PAINT did between two snapshots (RELEASE/DATE),
+# with dependence (our PAINT feedback) and timing (review predates the new snapshot)
+# filters. Downloads both leaf GAFs (~400 MB each) into .cache/panther; writes
+# reports/panther-iba-eval-<old>-to-<new>.yaml and .md (git-ignored).
+# Example: just panther-iba-eval 19.0/2025-10-01 19.0/2026-08-28
+[group('QC')]
+panther-iba-eval old new *args="":
+    uv run ai-gene-review panther-iba-eval {{old}} {{new}} --output-dir . {{args}}
+
 # Fetch and cache a single GO-CAM model to gocams/<id>/<id>-src.yaml
 # Example: just fetch-gocam gomodel:568b0f9600000284
 fetch-gocam model_id *args="":
@@ -335,6 +344,21 @@ gocam-index *args="":
 # Example: just export-annotation-review-sheet --project projects/FOO.md -o reports/FOO-review --split-by-group
 export-annotation-review-sheet *args="":
     uv run ai-gene-review export-annotation-review-sheet {{args}}
+
+# Check GO's live annotation-review template (Google Sheet) against the exporter's
+# column order and dropdowns; needs gog signed in. Exits 1 on drift.
+check-annotation-review-template:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    tmp=$(mktemp -d)
+    trap 'rm -rf "$tmp"' EXIT
+    gog sheets export 1z496xuif_6RrooHLW4kKl0ob-GiZ_JPc0qd7Vv19RyE --format xlsx --out "$tmp/template.xlsx" >/dev/null
+    uv run ai-gene-review check-annotation-review-template "$tmp/template.xlsx"
+
+# Upload an exported .xlsx sheet to a Google Drive folder as a native Google Sheet
+# (keeps the dropdowns); needs gog signed in. The sheet stays private to your account.
+upload-annotation-review-sheet file folder name="":
+    gog drive upload "{{file}}" --parent "{{folder}}" --convert {{ if name != "" { "--name '" + name + "'" } else { "" } }}
 
 # Collect structured source-database defects (review.source_defects and GO-CAM
 # activity_reviews[].source_defects) into reports/source-defects.tsv plus one
@@ -1227,12 +1251,6 @@ validate-terms-all:
         {{term_validator}} validate-data "$f" -s {{schema_path}} -t GeneReview --labels -c {{oak_config}}
     done
 
-# Audit references flagged full_text_unavailable whose cached publication has full text.
-# Silent defect: no validator checks the pair, and the flag discourages extracting the
-# evidence an annotation needs. Add --fix to remove them. Exits non-zero if any remain.
-audit-fulltext-flags *args="":
-    uv run ai-gene-review audit-fulltext-flags {{args}}
-
 # Reference validation (publication titles + supporting text snippets)
 [group('QC')]
 validate-references file:
@@ -1330,14 +1348,16 @@ check-retractions *ARGS:
 # GO branch checks for known F/P/C slots, PANTHER/PAINT PTN checks, and template
 # conformance. The external linkml-term-validator only checks enum-bound slots,
 # which ModuleReview lacks, so module semantics are checked by the project's
-# module_validator instead.
-validate-modules: ensure-panther-members
+# module_validator instead. Pass module files to validate only those.
+validate-modules *files: ensure-panther-members
     #!/usr/bin/env bash
     set -uo pipefail
-    files=()
-    while IFS= read -r f; do
-        files+=("$f")
-    done < <(find modules -type f \( -name "*.yaml" -o -name "*.yml" \) 2>/dev/null | sort)
+    files=({{files}})
+    if [ ${#files[@]} -eq 0 ]; then
+        while IFS= read -r f; do
+            files+=("$f")
+        done < <(find modules -type f \( -name "*.yaml" -o -name "*.yml" \) 2>/dev/null | sort)
+    fi
     if [ ${#files[@]} -eq 0 ]; then
         echo "No module YAML files found"
         exit 0
@@ -1356,6 +1376,30 @@ validate-modules: ensure-panther-members
     # quotes citing a source with no readable text are summarised as a warning.
     uv run python -m ai_gene_review.validation.module_validator "${files[@]}" || rc=1
     exit "$rc"
+
+# Validate only the modules a diff against BASE can change: changed modules and
+# those mentioning a changed module, gene accession, family, PTN node, reference
+# or file (see src/ai_gene_review/validation/ci_scope.py). Code, config and
+# PANTHER-artifact changes validate every module.
+# Example: just validate-modules-changed origin/main
+validate-modules-changed base:
+    #!/usr/bin/env bash
+    set -uo pipefail
+    scope=$(uv run python -m ai_gene_review.validation.ci_scope modules --base {{base}}) || exit 1
+    if [ "$scope" = "all" ]; then
+        echo "Change can affect every module; validating all of them."
+        exec just validate-modules
+    fi
+    modules=()
+    while IFS=$'\t' read -r kind path; do
+        [ "$kind" = module ] && modules+=("$path")
+    done <<< "$scope"
+    if [ ${#modules[@]} -eq 0 ]; then
+        echo "No change can affect module validation; skipping."
+        exit 0
+    fi
+    echo "Validating ${#modules[@]} affected module(s)."
+    exec just validate-modules "${modules[@]}"
 
 # Full validation of a single gene file (schema + terms + references + best practices)
 [group('QC')]
@@ -1595,30 +1639,37 @@ quote-truncation-audit *args:
 validate-incoming-quotes *args:
     uv run python -m ai_gene_review.validation.incoming_quote_dependencies {{args}}
 
-# Example: just full-text-flag-allowlist scan
-#          just full-text-flag-allowlist prune
-# Count supported_by quotes flagged full_text_unavailable by grade, and maintain
-# conf/full_text_flag_allowlist.yaml, which only shrinks (issue #3125).
+# List and triage every full_text_request, then do as much as your access allows:
+# re-fetch open-access papers (anyone; --no-fetch skips it), sync signed excerpts
+# and report papers go-claimstore holds in full (a local clone of the private
+# store; --claimstore or GO_CLAIMSTORE_DIR), and with --deposit, push access and
+# a Zotero library, curate excerpts for the requests in go-claimstore, validate,
+# push and sync back. Full texts never enter this repository.
+# Example: just full-text-requests --no-fetch -v
+#          just full-text-requests --report reports/full-text-requests.yaml
+#          just full-text-requests --deposit
 [group('QC')]
-full-text-flag-allowlist *args:
-    uv run python -m ai_gene_review.validation.full_text_flag {{args}}
+full-text-requests *args:
+    uv run ai-gene-review full-text-requests run {{args}}
+
+# Replace the retired full_text_unavailable flag with full_text_request where a
+# quote still needs the full text, and drop it everywhere else.
+# Example: just migrate-full-text-flags genes/human/TP53/TP53-ai-review.yaml
+[group('QC')]
+migrate-full-text-flags *files:
+    uv run ai-gene-review full-text-requests migrate {{files}}
 
 # Copy signed excerpts (pre-verified quotes of full texts the repo may not
-# redistribute) for every reference cited by any quote-carrying file (gene
-# reviews and the kinds just validate-quotes checks) from a local checkout of
-# the private store into signed_excerpts/ (signed_excerpts_dir in
-# conf/reference_validator_config.yaml). Add --check to only report drift.
+# redistribute) for every reference cited by any quote-carrying file
+# (signed_excerpts_sync.referenced_in in conf/reference_validator_config.yaml)
+# from a local checkout of the private store into signed_excerpts/. Add --check
+# to only report drift.
 # See docs/signed_excerpts.md for what a bundle attests.
 # Example: just sync-signed-excerpts ../go-claimstore/signed_excerpts
 #          just sync-signed-excerpts ../go-claimstore/signed_excerpts --check
 [group('QC')]
 sync-signed-excerpts source *args:
     uv run linkml-reference-validator excerpts sync --source {{source}} --signed-excerpts-dir signed_excerpts \
-        --referenced-in 'genes/**/*-ai-review.yaml' --referenced-in 'genes/**/*-predictions-review.yaml' \
-        --referenced-in 'genes/**/*-regulatory-evidence.yaml' --referenced-in 'modules/**/*.yaml' \
-        --referenced-in 'interpro/**/*-review.yaml' --referenced-in 'gocams/**/*-review.yaml' \
-        --referenced-in 'rules/**/*.yaml' --referenced-in 'models/**/*.yaml' \
-        --referenced-in 'projects/**/*.yaml' --referenced-in 'issues/**/issue.yaml' \
         --config {{ref_validator_config}} {{args}}
 
 # Example: just lrv-upgrade-baseline scan
@@ -1646,10 +1697,12 @@ ec-class-audit *files:
     uv run python -m ai_gene_review.validation.ec_class_consistency {{files}}
 
 # List every GO:0005737 cytoplasm row the cytoplasm policy (projects/CYTOPLASM.md)
-# would change: eukaryotic ACCEPT/NEW rows, MODIFYs to cytoplasm and core locations
+# would change: eukaryotic ACCEPT/NEW rows, MODIFYs to cytoplasm, core locations,
+# isoform-specific terms and TOO_GENERAL rows covered only with a weaker qualifier
 # (also warned by `just validate`), MODIFY on propagated eukaryotic rows,
 # TOO_GENERAL rows nothing entails, and prokaryotic TOO_GENERAL rows. Prints
 # domain x action tallies and writes reports/cytoplasm-policy.tsv (git-ignored).
+# This is a worklist for revisits, not input to a bulk edit (see the project page).
 # Loads the GO sqlite snapshot (downloaded on first use) for the TOO_GENERAL
 # entailment; --no-ontology skips it, e.g. offline.
 # Example: just cytoplasm-audit --no-ontology genes/human/TP53/TP53-ai-review.yaml
@@ -2761,13 +2814,23 @@ family-msa family_id:
 
 # ============== iModulonDB Integration ==============
 
-# Summarize published iModulon evidence with matched gene-review context
 # Examples:
 #   just compare-imodulondb PSEPK BenR
 #   just compare-imodulondb p_putida PP_3159
+#   just compare-imodulondb ECOLI yrhB --offline --top-activities 5 --output-dir /tmp/aigr-imodulondb
+# Summarize published iModulon evidence with matched gene-review context
 compare-imodulondb organism gene *args="":
     @echo "Comparing {{organism}}/{{gene}} with iModulonDB..."
     uv run python scripts/compare_with_imodulondb_v2.py {{organism}} {{gene}} {{args}}
+
+# Set IMODULONDB_CACHE_DIR to share the cache across checkouts. Example: just fetch-imodulondb ECOLI
+# Download and checksum every pinned source file for one dataset, so later runs can use --offline
+fetch-imodulondb organism:
+    uv run python -m ai_gene_review.imodulondb {{organism}} --fetch
+
+# Check curated iModulon assay records against their LinkML schema (the importer also checks module IDs/names)
+validate-imodulon-assays:
+    for f in src/ai_gene_review/data/imodulon_assays/*.yaml; do uv run linkml-validate -s src/ai_gene_review/schema/imodulon_assay.yaml -C ModuleAssayCollection "$f" || exit 1; done
 
 # List available organisms in iModulonDB
 list-imodulondb-organisms:
@@ -2777,7 +2840,7 @@ list-imodulondb-organisms:
 # Clean iModulonDB cache
 clean-imodulondb-cache:
     @echo "Cleaning iModulonDB cache..."
-    rm -rf .cache/imodulondb
+    rm -rf "${IMODULONDB_CACHE_DIR:-.cache/imodulondb}"
     @echo "✓ Cache cleaned"
 
 # ============== UniProt Rules (ARBA, UniRule) ==============
@@ -3222,6 +3285,38 @@ validate-history-all:
 backfill-history *ARGS:
     uv run python scripts/backfill_history_from_prs.py "$@"
 
+# Reasoning-effort backfill (see docs/history.md). Index agent session logs into
+# compact JSONL under .cache/history-effort/ (read-only on the logs), then match
+# history records to the sessions that wrote them.
+history_effort_dir := ".cache/history-effort"
+
+# Index this machine's Codex rollouts and Claude Code transcripts.
+[group('QC')]
+history-effort-index-local label="mac":
+    mkdir -p {{history_effort_dir}}
+    uv run ai-gene-review history-effort index codex ~/.codex/sessions --host {{label}} -o {{history_effort_dir}}/{{label}}-codex.jsonl
+    uv run ai-gene-review history-effort index claude-code ~/.claude/projects --host {{label}} -o {{history_effort_dir}}/{{label}}-claude.jsonl
+
+# Index a remote host's logs by streaming the stdlib-only indexer over ssh
+# (nothing is installed or written on the host).
+# Example: just history-effort-index-remote cmungall@test-rosalind-compute.berkeleybop.io rosalind
+[group('QC')]
+history-effort-index-remote host label:
+    mkdir -p {{history_effort_dir}}
+    # Write to a .part file and rename only on success, so a dropped ssh run
+    # cannot leave a short index behind under the final name.
+    ssh -o BatchMode=yes {{host}} 'nice python3 - codex ~/.codex/sessions {{label}}' < src/ai_gene_review/history_effort/session_index.py > {{history_effort_dir}}/{{label}}-codex.jsonl.part
+    mv {{history_effort_dir}}/{{label}}-codex.jsonl.part {{history_effort_dir}}/{{label}}-codex.jsonl
+    ssh -o BatchMode=yes {{host}} 'nice python3 - claude-code ~/.claude/projects {{label}}' < src/ai_gene_review/history_effort/session_index.py > {{history_effort_dir}}/{{label}}-claude.jsonl.part
+    mv {{history_effort_dir}}/{{label}}-claude.jsonl.part {{history_effort_dir}}/{{label}}-claude.jsonl
+
+# Match records to sessions; add --apply to write, --month YYYY-MM to batch.
+# Example: just history-effort-backfill --month 2026-09 --apply
+[group('QC')]
+[positional-arguments]
+history-effort-backfill *ARGS:
+    set -- $(printf -- '--index %s ' {{history_effort_dir}}/*.jsonl) "$@"; [ -e "$2" ] || { echo "no session index in {{history_effort_dir}}; run just history-effort-index-local first" >&2; exit 1; }; uv run ai-gene-review history-effort backfill "$@"
+
 # ============== PANTHER Family Reviews ==============
 
 # Validate curated PANTHER family reviews, in four stages:
@@ -3232,13 +3327,17 @@ backfill-history *ARGS:
 #      PANTHER id/label/membership;
 #   4. cross-checks against the gene corpus, and gene-level residue claims.
 # Sequences are cached under .cache/uniprot_seq (restored in CI by actions/cache).
-validate-families: ensure-panther-members
+# Pass family review files to restrict stages 1-4 to them (gene-level residue
+# claims still cover every gene); with none, every family review is validated.
+validate-families *files: ensure-panther-members
     #!/usr/bin/env bash
     set -uo pipefail
-    files=()
-    while IFS= read -r f; do
-        files+=("$f")
-    done < <(find interpro/panther -name "PTHR*-review.yaml" 2>/dev/null | sort)
+    files=({{files}})
+    if [ ${#files[@]} -eq 0 ]; then
+        while IFS= read -r f; do
+            files+=("$f")
+        done < <(find interpro/panther -name "PTHR*-review.yaml" 2>/dev/null | sort)
+    fi
     if [ ${#files[@]} -eq 0 ]; then
         echo "No family review YAML files found"
         exit 0
@@ -3277,11 +3376,52 @@ validate-families: ensure-panther-members
     # without this step the families' ~6,000 file: quotes were never read (#6021).
     uv run python -m ai_gene_review.validation.quote_check "${files[@]}" || rc=1
     echo "Validating curated residue sites against UniProt sequences..."
-    uv run python -m ai_gene_review.validation.family_residue_validator || rc=1
+    uv run python -m ai_gene_review.validation.family_residue_validator "${files[@]}" || rc=1
     echo "Cross-checking family reviews against the gene corpus..."
-    uv run python -m ai_gene_review.validation.family_gene_crosscheck || rc=1
+    uv run python -m ai_gene_review.validation.family_gene_crosscheck "${files[@]}" || rc=1
     echo "Validating gene-level residue claims..."
     uv run python -m ai_gene_review.validation.gene_residue_claims || rc=1
     echo "Validating residue numbers reported on reference findings..."
     uv run python -m ai_gene_review.validation.finding_residue_mappings || rc=1
+    exit $rc
+
+# Validate only the family-review checks a diff against BASE can change (see
+# src/ai_gene_review/validation/ci_scope.py): every stage for families whose own
+# folder or cited PTN nodes changed, and only the gene joins (family/gene
+# cross-check for the gene's families, residue claims, finding residue mappings)
+# for changed genes. Code, config and PANTHER-artifact changes run everything.
+# Example: just validate-families-changed origin/main
+validate-families-changed base:
+    #!/usr/bin/env bash
+    set -uo pipefail
+    scope=$(uv run python -m ai_gene_review.validation.ci_scope families --base {{base}}) || exit 1
+    if [ "$scope" = "all" ]; then
+        echo "Change can affect every family review; validating all of them."
+        exec just validate-families
+    fi
+    families=(); crosscheck=(); genes=()
+    while IFS=$'\t' read -r kind path; do
+        case "$kind" in
+            family) families+=("$path") ;;
+            crosscheck) crosscheck+=("$path") ;;
+            gene) genes+=("$path") ;;
+        esac
+    done <<< "$scope"
+    rc=0
+    if [ ${#families[@]} -gt 0 ]; then
+        echo "Validating ${#families[@]} affected family review(s) in full."
+        just validate-families "${families[@]}" || rc=1
+    fi
+    if [ ${#crosscheck[@]} -gt 0 ]; then
+        echo "Cross-checking ${#crosscheck[@]} family review(s) of changed genes..."
+        uv run python -m ai_gene_review.validation.family_gene_crosscheck "${crosscheck[@]}" || rc=1
+    fi
+    if [ ${#genes[@]} -gt 0 ]; then
+        echo "Validating residue claims and finding residue numbers of ${#genes[@]} changed gene review(s)..."
+        uv run python -m ai_gene_review.validation.gene_residue_claims "${genes[@]}" || rc=1
+        uv run python -m ai_gene_review.validation.finding_residue_mappings "${genes[@]}" || rc=1
+    fi
+    if [ -z "$scope" ]; then
+        echo "No change can affect family-review validation; skipping."
+    fi
     exit $rc
