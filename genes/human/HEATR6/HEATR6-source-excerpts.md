@@ -1,4 +1,15 @@
-# HEATR6 in RNA interactome capture experiments
+# HEATR6 experimental records
+
+## Human mRNA interactome capture
+
+Baltz et al., Table S1, worksheet `identified proteins`, row 587. The excerpt preserves columns B–F and L. [Publisher’s supplementary workbook, PMID:22681889](https://ars.els-cdn.com/content/image/1-s2.0-S1097276512004376-mmc1.xls). SHA-256 `9a41f6a82fb688fa3bd3437030c9ea6be460e2eafb85b532babb331fe577553e`.
+
+```tsv
+Class	Protein.ID	RefSeq	Offical gene symbol	Uniprot	Functional Group
+II	IPI00464999	NP_071353	HEATR6	Q6AI08;Q0VD96	candidate mRNA binder
+```
+
+## RBPbase study-specific entries
 
 The three excerpts below reproduce columns A (symbol), B (gene ID) and the indicated study column from worksheet 1 of each RBPbase workbook. Each uses the experiment performed in that species. Study identifiers and short names were checked against the [RBPbase study index](https://apps.embl.de/rbpbase/data/RIC_STUDIES.Rda) (SHA-256 `9b84664f080b9cf5a3128c48a05e2e078605829ac174872c1e08985422f6398a`). These entries index the published experiments and do not constitute independent replication of them.
 
@@ -24,4 +35,15 @@ Wessels et al., PMID:27197210. Row 2946, column E, `Dm_embryos-RIC` (`RBPBASE000
 
 ```tsv
 CG16989	FBgn0025621	YES
+```
+
+## Human Protein Atlas immunofluorescence
+
+The HEATR6 record reports “Localized to the mitochondria.” with approved reliability. The two columns below reproduce the cellLine and location values from each ICC/IF data entry for antibody HPA062157. [HEATR6 subcellular images](https://www.proteinatlas.org/ENSG00000068097-HEATR6/subcellular) · [HPA gene record](https://www.proteinatlas.org/ENSG00000068097.xml). XML SHA-256 `891f17acbb19622923b2052532531ea88c2f3e21f4d97eeeb477e4ba9afc2a20`.
+
+```tsv
+cellLine	location
+MCF-7	mitochondria
+Rh30	mitochondria
+U2OS	mitochondria
 ```
