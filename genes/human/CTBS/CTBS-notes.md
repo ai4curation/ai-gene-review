@@ -32,9 +32,12 @@ The inspected ARBA00027452 condition set matches Metazoa together with IPR001223
 
 ## Primary assay and module comparators
 
-Asada et al. (PMID:16794344, doi:10.1271/bbb.60183) identify the enzyme separately in the two figure legends.
-
-- Figure 1: “Anomeric Products Formed by Chicken Chitobiase from Hydrolysis of Chitopentaose.”
-- Figure 2: “Kinetic Analysis of Chitooligosaccharide Hydrolysis by Recombinant Human Chitobiase.”
+Aronson and Halloran identify chicken enzyme in Figure 1 and recombinant human enzyme in Figure 2. [Primary figure excerpts](CTBS-PMID_16794344-figures.md)
 
 Release 19.0 places human MAN2B2 (UniProtKB:Q9Y2E5, HGNC:29623) at leaf AN246 of PTHR11607, in subfamily SF28. This independently verifies the next enzyme in the module against the family tree.
+
+## Source-record decisions
+
+In QuickGO record 237989718, the measured N-glycan reaction supports refining the process extension to oligosaccharide catabolism (GO:0009313). Record 237989720 should lose its chitin-process extension because it measures linkage specificity on soluble oligomers. The imported extensions identify the original records. The review records the requested edits separately.
+
+The GO:0016798 and GO:0016052 assay rows support specific descendants. The ARBA rows stop at the broader terms. The same-term validator reports these two differences, so the review remains DRAFT under the pre-review decision.
