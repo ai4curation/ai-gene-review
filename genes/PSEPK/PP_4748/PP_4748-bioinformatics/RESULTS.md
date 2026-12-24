@@ -8,7 +8,11 @@ A 33-base upstream extension of the KT2440 coding sequence translates to an 11-r
 
 One ARBA00027128 branch assigns extracellular region to Pseudomonadati proteins matching both IPR001638 and PTHR35936. The rule establishes neither release past the outer membrane nor the final location of a transport receptor. [UniProt ARBA00027128](https://rest.uniprot.org/arba/ARBA00027128.json)
 
+QuickGO places GO:0030288 (outer membrane-bounded periplasmic space) under GO:0042597 (periplasmic space) by is_a, and GO:0042597 under GO:0005576 (extracellular region) by part_of. [QuickGO path](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO%3A0030288/paths/GO%3A0005576?relations=is_a,part_of)
+
 ## Subunit families
+
+KEGG assigns PP_4748 to K02030, the substrate-binding protein of a polar amino acid transport system. K02030 links to transporter family TC 3.A.1.3. [PP_4748 orthology](https://www.kegg.jp/entry/ppu:PP_4748) and [K02030 classification](https://www.kegg.jp/entry/K02030)
 
 PP_4748 carries the YxeM-related PTHR35936:SF19 receptor signature. Both permeases carry IPR010065, the amino acid ABC transporter permease signature. The PP_4749 TreeGrafter node PTN000770159 is a bacterial duplication in the YxeN-related subfamily PTHR30614:SF48. Its GO-slim annotations include amino acid transport, amino acid transmembrane transporter activity and plasma membrane. The sequence classifier assigns both permeases to the TcyL-named PTHR30614:SF0. The PP_4749 graft supports an amino acid substrate class and does not identify cystine. [PANTHER v20 family tree](https://www.pantherdb.org/services/oai/pantherdb/treeinfo?family=PTHR30614)
 
