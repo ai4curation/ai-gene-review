@@ -130,7 +130,7 @@ Changes and why:
 - **Protein-binding policy.** The 9 bare `GO:0005515` rows were `MARK_AS_OVER_ANNOTATED`,
   which the policy excludes by name; they are now `REMOVE` with per-row reasons. Seven of
   them are the obligate FNTA partner from seven different papers. Note that GOA actually
-  carries 19 `GO:0005515` rows for FNTB (nine from PMID:32296183 and two from
+  carries 20 `GO:0005515` rows for FNTB (nine from PMID:32296183 and two from
   PMID:32814053); this review collapses each study to one row, which validation accepts,
   and the summaries now say so explicitly rather than leaving the discrepancy implicit.
 - **`GO:0004659` prenyltransferase activity** (ARBA, `GO_REF:0000117`): `MODIFY` →
