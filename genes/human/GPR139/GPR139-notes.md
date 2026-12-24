@@ -313,7 +313,9 @@ is a fair one, and because what this repository can and cannot say about it
 divides sharply - which is the distinction `projects/CLAUDE_CONJECTURES.md` was
 written to keep straight.
 
-Nothing in this repository bears on it: `PTHR46272-entries.csv` holds five rows,
+Nothing in this repository bore on it when this section was written; the
+OpenScientist report added later in the same PR does, and is summarised at the
+end of this section. `PTHR46272-entries.csv` holds five rows,
 all Swiss-Prot, all mammalian (human/mouse/rat GPR139 in SF3, human/mouse GPR142
 in SF1). Re-derived on 2026-12-19 from the InterPro API, taxon 7777
 (Chondrichthyes):
@@ -325,9 +327,11 @@ in SF1). Re-derived on 2026-12-19 from the InterPro API, taxon 7777
 - Three proteomes only: *Callorhinchus milii* (ghost shark) 48,
   *Scyliorhinus torazame* (cloudy catshark) 11, *Chiloscyllium punctatum*
   (brownbanded bambooshark) 10.
-- Subfamilies: SF6 58 (GPR139-related), SF5 4, SF1 3 (GPR142-related), SF3 2,
-  SF4 2. The expansion is almost entirely SF6, and almost entirely *C. milii*
-  (45 of its 48).
+- Subfamilies: SF6 58, SF5 4, SF1 3 (GPR142 orthologs), SF3 2 (GPR139
+  orthologs), SF4 2. The expansion is almost entirely SF6, and almost entirely
+  *C. milii* (45 of its 48). **The SF6 entries are not GPR139-related**, which is
+  the correction the report at the end of this section makes; an earlier draft of
+  this line called them that on the strength of the family label alone.
 
 **"Largely overlooked" is well supported.** Sixty-nine members, zero curated
 entries, zero literature cross-references on the InterPro entry, and a family
@@ -342,7 +346,7 @@ proteomes and read the result as a refutation:
 | family | InterPro/PANTHER | proteins in the 3 UniProt chondrichthyan proteomes |
 |---|---|---|
 | V2R / OlfC (family 3 GPCR) | IPR004073 | 103 |
-| GPR139-like | PTHR46272 | 69 |
+| PTHR46272 members (see correction below) | PTHR46272 | 69 |
 | canonical olfactory receptor | IPR000725 | 4 |
 | V1R | IPR004072 | 3 |
 
@@ -372,7 +376,9 @@ earlier in the session from a PANTHER-path URL that failed at the HTTP layer and
 parsed as empty; an `ERR` is not a zero, and it only surfaced because the
 subfamily totals stopped summing to 69.
 
-**On the functional premise, this repository is silent rather than negative.**
+**On the functional premise, this repository was silent rather than negative
+when this section was written, and is no longer silent.** See the correction at
+the end of the section.
 None of the 69 carries an olfactory annotation of any kind - 67 are named
 "G-protein coupled receptors family 1 profile domain-containing protein" and the
 remaining 2 "Uncharacterized protein", with no name in the set containing
@@ -416,6 +422,62 @@ two agonist classes are established on the human member. A deorphanisation scree
 of one or two SF6 members against the amino-acid panel from PMID:26349500 would
 be the natural bridge between the two halves, and is the one experiment this
 review would actually ask for.
+
+#### Correction from the OpenScientist pocket-conservation report (2026-12-24)
+
+An OpenScientist run on the hypothesis that the GPR139 orthosteric pocket is
+conserved in the chondrichthyan members of PTHR46272 returned **partially
+supported**, and it corrects this section in two places rather than only
+extending it. Report at
+`file:human/GPR139/GPR139-hypotheses/chondrichthyan-pthr46272-pocket-conservation/openscientist.md`;
+it is a machine analysis, and only the parts named here were checked against
+primary records.
+
+**The pocket is conserved, in genuine orthologs.** Across 31 GPR139 proteins
+from 25 cartilaginous fish species covering all three lineages, 14 of 17
+structure-defined pocket positions are invariant with human GPR139 and R6.51 is
+present in 31 of 31; the pocket is more conserved than the protein carrying it
+(90.7% against 82.3% full length, paired Wilcoxon p = 1.8e-06). The 17 positions
+were fixed from the 7VUH cryo-EM structure before any comparison, so the test is
+not circular.
+
+**But 58 of the 69 are not GPR139-like, and this section said they were.** The
+69 split by PANTHER subfamily into SF3 (GPR139) 2, SF1 (GPR142) 3, SF4 2, SF5 4
+and SF6 58. The 58 average 16.1% identity across the 17 pocket positions, carry
+R6.51 in 3.9%, retain only the universal class A toggle tryptophan, and share no
+UniRef50 cluster with either human receptor. On the report's analysis the
+chondrichthyan GPR139-like set in UniProt is about 11 entries, not 69 - and 69 is
+the number the "largely overlooked" argument above was built on. That argument
+needs re-making on the smaller number or dropping; it is not re-made here.
+
+**The functional premise now has a datum, pointing the other way.** Five long SF6
+representatives searched against 773 human reviewed class A GPCRs returned
+olfactory receptors, MRGPRE, taste 2 receptors and MC2R as their best hits, with
+GPR139 ranking 50th to 206th. So the shark sequences PANTHER files under the
+GPR139-like family are OR-like rather than GPR139-like. This does not touch the
+conjecture's own transcript evidence, which stands on its own; what it removes is
+the inference that PTHR46272 membership makes a shark sequence GPR139-like. If
+the conjecture's family assignment rests on that membership, the overlap it
+reports may be an artifact of automatic assignment on unreviewed TrEMBL
+predictions rather than a finding.
+
+**R6x51 is a family signature, not a GPR139 marker.** Arginine at 6x51 occurs in
+3 of 288 human class A receptors: GPR139, GPR142 and NPY6R. Human NPY6R is an
+expressed pseudogene whose product is truncated before TM7 (UniProtKB Q99463,
+`CAUTION`, citing PMID:8910290, PMID:8910373, PMID:9013614 - checked directly,
+not taken from the report), so among functional human receptors the residue is
+restricted to the GPR139/GPR142 pair, but it does not discriminate between them.
+The review file previously asserted bare exclusivity in three places; that is
+corrected.
+
+**Not recorded as a source defect.** The membership finding is a genuine
+candidate PANTHER over-inclusion, and the commit that added the report described
+it as extending the `IPR052477` defect. It is deliberately not entered as a third
+`source_defects` item: the alignment and UniRef work behind it was not reproduced
+here, the entries concerned are chondrichthyan rather than human GPR139, and
+CLAUDE.md asks that a correction request to a resource carry confidence matching
+what was actually verified. It belongs in the register entry or a PANTHER report,
+as a `CHECK`-level query naming the report as its basis.
 
 ### OpenScientist check of the GO:0004985 proposal (2026-12-20)
 
