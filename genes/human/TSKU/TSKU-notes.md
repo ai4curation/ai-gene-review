@@ -2,9 +2,9 @@
 
 Human Q8WUA8. Reviewed 2026-12-16.
 
-No provider deep-research file is available for this gene (no research-provider
-credentials in this environment), so this file is the hand-written substitute, with
-provenance inline.
+The Affinage provider record for this gene is in TSKU-deep-research-affinage.md,
+fetched 2026-06-10 and preserved verbatim. These notes are written alongside it and
+carry their provenance inline.
 
 ## What the protein is
 
