@@ -41,3 +41,14 @@ selective autophagy. An audit of the over-annotation calls upheld this for one o
 - In the tree, the seeds of the nucleophagy row sit in both branches below the node, and two of the
   three are orthologs of atg18. The argument that these processes come only from paralogs therefore
   does not hold for S. pombe Atg18.
+- GO:0000422 autophagy of mitochondrion (IBA) and GO:0000423 mitophagy (IC) are KEEP_AS_NON_CORE. All
+  three fission yeast Atg18/WIPI proteins are essential for autophagy (PMID:23950735), and the breakdown
+  of mitochondria uses the core machinery [PMID:33138913 "In fission yeast, mitochondria and the ER are
+  degraded by autophagy using the core autophagy machinery, as well as Atg20- and Atg24-family proteins
+  (Takeda et al., 2010; Zhao et al., 2016)."].
+- GO:0000425 pexophagy (IBA) is KEEP_AS_NON_CORE too. Its only seed is budding yeast Atg18, an ortholog.
+  Pexophagy has not been assayed for this protein.
+- Atg18 acts in autophagosome formation for every cargo, so these cargo terms are non-core for one shared
+  reason. The core process is macroautophagy (GO:0016236).
+- The PTHR11227 family review calls the root too deep a placement for the cargo terms. The IBA rows kept
+  here rest on where atg18 sits relative to the seeds, not on the root placement.
