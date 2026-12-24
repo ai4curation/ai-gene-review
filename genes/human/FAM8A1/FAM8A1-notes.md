@@ -8,6 +8,17 @@ Schulz et al. mapped a contact between the cytoplasmic regions of FAM8A1 and HRD
 
 A later analysis independently found preserved SEL1L and HRD1 levels and continued turnover of IRE1α, CD147 and OS9 in FAM8A1-deficient HEK293T cells. It limits any claim that a change in HRD1 complex size implies a general block in degradation. [PMID:41593065, Results and Supplementary Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12949252/)
 
+## Assembly and the RDD domain
+
+In Figure 3F the FAM8A1 cytoplasmic fragment recovered HERPUD1 only when the HRD1 cytoplasmic domain was present.
+Together with the gradient shift in Figure 4A, this supports GO:0031334. HRD1 could recruit HERPUD1 more efficiently
+when bound to FAM8A1. Assigning GO:0030674 to FAM8A1 would require evidence that FAM8A1 itself bridges the partners.
+The membrane domains of FAM8A1 and HRD1 also co-precipitated in Figure 2. [Schulz et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC5665440/)
+
+UniProt Q9UBU6 maps the RDD domain to residues 242–408 and its three predicted membrane helices to 257–277, 304–324
+and 371–391. TCDB 2.A.133.1.4 classifies the protein in an antiporter family. I found no human FAM8A1 measurement
+of coupled ion flux to justify an antiporter annotation. [UniProt Q9UBU6](https://www.uniprot.org/uniprotkb/Q9UBU6/entry)
+
 ## Annotation and dataset records
 
 The seven QuickGO records include two separate 2017-study IPI assignments to the same FAM8A1–HRD1 pair. The GAF lists IntAct and UniProt separately. Neither record specifies an extension or a FAM8A1 isoform. The gene review retains both provenance records. The later BioPlex study reports Q9UBU6 paired with SYVN1 isoform Q86TM6-2 in both cell lines. FAM8A1-BioPlex.yaml gives the original accession, symbol and interaction-probability fields for each row. [PMID:33961781](https://pubmed.ncbi.nlm.nih.gov/33961781/) [293T network](https://bioplex.hms.harvard.edu/data/BioPlex_293T_Network_10K_Dec_2019.tsv) [HCT116 network](https://bioplex.hms.harvard.edu/data/BioPlex_HCT116_Network_5.5K_Dec_2019.tsv)
