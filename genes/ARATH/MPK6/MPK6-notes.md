@@ -103,3 +103,8 @@ Context: MPK6 is a member of the `stomatal_lineage_development` module (EPF2 -> 
 Refined broad kinase and signalling terms. Cytoplasm is redundant with retained cytosol and is omitted from core locations. Historical MEKK1 placement is distinguished from later MAPKKK3/5 evidence at module level.
 
 An independent annotation-reviewer consultation screened the panel judgments. This is a source-bounded follow-up, not a claim that every cited full text was accessible. Unresolved source-level claims are explicitly retained as UNDECIDED. Original annotation payloads were compared with the branch baseline; only reviewer judgments changed, apart from the explicitly withdrawn authored RBOHD proposal.
+
+
+## 2026-12-24 — PR #9551 review follow-up
+
+Rechecked source-specific evidence and localization qualifiers. Preserve all original machine annotation payloads. Refinements use independent target evidence and explicitly distinguish it from generic mapping evidence, following the supplied claim-level review instructions. Source access gaps remain explicit rather than being inferred from absence in an abstract. See revised annotation reasons for the per-row decisions.

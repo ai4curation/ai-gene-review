@@ -68,3 +68,13 @@ No annotation decisions were weakened. Falcon `file:` supporting_text entries we
 Withdrew the authored NEW GO:0016175/IDA/PMID:11756663 proposal: it duplicated existing replacements and overstated direct product detection. The source reports unsuccessful superoxide detection in the infection assay; it supports ROI dependence and mechanistic inference. Product-specific refinements instead cite the curated UniProt FUNCTION statement. Every original GOA row remains. Replaced unsupported Golgi/plastid/nuclear exclusions with UNDECIDED. Removed uninformative protein-binding assertions while retaining the interactions.
 
 An independent annotation-reviewer consultation screened the panel judgments. This is a source-bounded follow-up, not a claim that every cited full text was accessible. Unresolved source-level claims are explicitly retained as UNDECIDED. Original annotation payloads were compared with the branch baseline; only reviewer judgments changed, apart from the explicitly withdrawn authored RBOHD proposal.
+
+
+## 2026-12-24 — localization prediction provenance
+
+Official AtSubP archive: https://www.zhaolab.org/AtSubP/Data/All-TAIR9-Predictions (linked from https://www.zhaolab.org/AtSubP/index.php?dowhat=Datasets), inspected 2026-12-24. Target AT5G47910.1, length 921; final call **Nucleus**, score 0.24127506; nucleus score 0.24127506. SVM scores are not probabilities; the method uses >1.0 for its high-confidence set (PMID:20647376, DOI:10.1104/pp.110.156851). The archived model/version may differ from the historical GOA import. This supports MARK_AS_OVER_ANNOTATED for the unsupported compartment specificity, not REMOVE for biological impossibility. The fetched GOA row remains unchanged.
+
+
+## 2026-12-24 — PR #9551 review follow-up
+
+Rechecked source-specific evidence and localization qualifiers. Preserve all original machine annotation payloads. Refinements use independent target evidence and explicitly distinguish it from generic mapping evidence, following the supplied claim-level review instructions. Source access gaps remain explicit rather than being inferred from absence in an abstract. See revised annotation reasons for the per-row decisions.

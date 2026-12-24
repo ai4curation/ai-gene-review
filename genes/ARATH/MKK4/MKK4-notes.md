@@ -47,3 +47,12 @@ Refined kinase and signalling terms to MAPKK activity and MAPK cascade. Removed 
 An independent annotation-reviewer consultation screened the panel judgments. This is a source-bounded follow-up, not a claim that every cited full text was accessible. Unresolved source-level claims are explicitly retained as UNDECIDED. Original annotation payloads were compared with the branch baseline; only reviewer judgments changed, apart from the explicitly withdrawn authored RBOHD proposal.
 
 The final ontology/source check retains Ser/Thr, Tyr and serine specificity as complementary claims. MAPKK activity is not their GO descendant; it must not replace them solely for being more informative. UniProt explicitly curates serine phosphorylation (MKK5 cites PMID:11875555). The earlier EC-to-Rhea artifact assertion is withdrawn.
+
+
+## 2026-12-24 — PR #9551 review follow-up
+
+Rechecked source-specific evidence and localization qualifiers. Preserve all original machine annotation payloads. Refinements use independent target evidence and explicitly distinguish it from generic mapping evidence, following the supplied claim-level review instructions. Source access gaps remain explicit rather than being inferred from absence in an abstract. See revised annotation reasons for the per-row decisions.
+
+Correction to the earlier serine-specificity note: MKK4's L-seryl UniProt reaction lacks an evidence tag and is not independent of the Rhea-derived annotation. It is now UNDECIDED pending independent evidence. MKK5 has an experimental evidence tag, so the two records must not share the same provenance rationale.
+
+Final localization check: matched each cytoplasm qualifier against all retained specific compartments, including peripheral cortex, stress-granule and chloroplast-stroma claims. Current QuickGO is_a/part_of ancestry was checked. A located_in observation is not an is_active_in assertion; inactive-mutant BiFC locates the complex but does not locate catalysis.
