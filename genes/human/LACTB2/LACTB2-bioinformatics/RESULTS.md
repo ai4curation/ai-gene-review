@@ -4,6 +4,8 @@
 
 In PDB 4AD9 chain A, H199 NE2 is 2.141 Å from zinc A1000. The nearest E118 carboxylate oxygen to zinc A1001 is OE2 from chain C, at 2.804 Å. E118 on chain A is 27.697 Å from A1000 and 27.703 Å from A1001. The contact with chain C is a crystal contact. It does not establish that E118 coordinates the two metals in a soluble monomer. Figure 3C compares six conserved coordinating residues with CPSF73. The UniProt record separately lists eight positions for zinc binding. [Coordinate-derived distances](zinc-distances.tsv) · [4AD9](https://www.rcsb.org/structure/4AD9) · [Figure 3C](https://pmc.ncbi.nlm.nih.gov/articles/PMC4770246/) · [UniProt Q53H82](https://www.uniprot.org/uniprotkb/Q53H82/entry)
 
+Levy et al. also grouped Glu118 with surface substitutions distant from the predicted active site. In the same study Asp81 coordinated one zinc ion and Asp164 bridged the two. The D81A and D164A cleavage assays therefore probe positions in the metal center. [Levy et al., Figure 7 and accompanying Results](https://pmc.ncbi.nlm.nih.gov/articles/PMC4770246/)
+
 ## Animal alignment
 
 Twelve of the 31 reference proteins below PTN001138588 match all eight human UniProt zinc-binding feature positions. H199 matches in all 31. At E118, 12 retain glutamate, 18 have another residue and A7SNX1 has a gap. A7SNX1 also has a gap at D164. Thirty of the 31 match all seven human positions with a side-chain contact to zinc within chain A. Residue conservation measures sequence identity. It cannot establish an RNA substrate or the chemistry of the product ends in another species. [Per-leaf residues and counts](aligned-sites.tsv)
