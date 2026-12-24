@@ -1,0 +1,7 @@
+# Human UTP15
+
+UTP15 depletion in HeLa cells reduced the nuclear run-on signal and caused accumulation of an aberrant precursor on the Northern blot. The two assays distinguish ongoing Pol I transcription from pre-rRNA processing. The site-specific S1 protection experiment in that paper tested UTP10. The positive conclusions about UTP15 rely on the UTP15 arms of Figures 3 and 4. [Primary paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC1948859/)
+
+Purified human UTP4 recovered UTP15 in both biological replicates, and an independent study reported direct binding among UTP15, WDR43 and UTP4. The human post-A1 particle places UTP15 against the 5′ external transcribed spacer and the 18S RNA. U3 is 30.05 Å away at its closest modeled atom. [UTP4 purification](https://pubmed.ncbi.nlm.nih.gov/22916032/) · [WD-protein interactions](https://pubmed.ncbi.nlm.nih.gov/24219289/) · [Structure measurements](UTP15-bioinformatics/RESULTS.md)
+
+Arabidopsis SWA1 depletion leads to unprocessed 18S precursor accumulation. The plant result corroborates conserved pre-rRNA processing, while the budding-yeast t-Utp and human experiments address the distinct Pol I claim. Nuclear localization, RNA association or precursor accumulation alone cannot establish Pol I stimulation by every paralog. [Plant study](https://pubmed.ncbi.nlm.nih.gov/15980260/) · [Yeast transcription study](https://pubmed.ncbi.nlm.nih.gov/15489292/)

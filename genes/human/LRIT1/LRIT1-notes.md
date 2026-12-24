@@ -69,3 +69,15 @@ allele, assay, or analysis.
   open trafficking/localization question.
 - No LRIT3, ELFN1, NYX, or LRFN/SALM function is transferred solely from shared
   LRR–Ig-like architecture.
+
+## Re-review 2026-12-22 (PTHR45842 family pass)
+
+No substantive change on re-review (text rewrap only). The one IBA (GO:0005789) is an
+IBD at PTN002911878, a Euteleostomi node covering the LRIT1 subfamily alone, seeded by the
+one-to-one rat ortholog [`file:human/LRIT1/LRIT1-phylo.yaml`]. Its ER evidence is
+colocalization after overexpression in HeLa cells, while endogenous LRIT1 is synaptic
+[PMID:29590623 "Overall, these data indicate that LRIT1 is produced by both rod and cone photoreceptors and ON-bipolar cells and is transported to the synapse where it is prominently present in the cone synaptic cleft."],
+which is why the row stays KEEP_AS_NON_CORE; the family review records the same judgement
+as an UNRESOLVED node assessment. PMID:42201444 (2026) co-immunoprecipitates mGluR6 with
+Lrit1 and so corroborates the existing binding row without changing it. GOA and UniProt
+verified current (6 rows).
