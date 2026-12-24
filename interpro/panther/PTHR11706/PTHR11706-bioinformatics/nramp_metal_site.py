@@ -3,7 +3,7 @@
 Anchor: human SLC11A2 (P49281) D86/N89 (TM1 DPGN) and M265 (TM6 MPH), the positions
 aligned with DraNramp D56/N59/M230, which coordinate Mn2+ (PMID:37039477).
 Needs `just fetch-panther-release`. Run from the repository root:
-  uv run python genes/POPTR/EIN2.1/EIN2.1-bioinformatics/nramp_metal_site.py
+  uv run python interpro/panther/PTHR11706/PTHR11706-bioinformatics/nramp_metal_site.py
 """
 
 import sqlite3
@@ -94,7 +94,16 @@ def main() -> None:
         print(p, nodes[by_ptn[p]].event, nodes[by_ptn[p]].taxon, len(below), "leaves",
               dict(Counter(motifs(x)[0][3] for x in below).most_common()),
               "lengths", lengths[0], "median", lengths[len(lengths) // 2], lengths[-1])
-        print("  subfamilies", dict(Counter(subfamily[x] for x in below).most_common()))
+        by_sf: dict[str, list[int]] = {}
+        for x in below:
+            if x in sequences:
+                by_sf.setdefault(subfamily[x], []).append(len(sequences[x]))
+        print("  subfamily: leaves, shortest, median, longest")
+        for sf, lens in sorted(by_sf.items(), key=lambda kv: -len(kv[1])):
+            lens.sort()
+            col = Counter(motifs(x)[0][3] for x in below if subfamily[x] == sf)
+            print(f"    {sf}: {len(lens)}, {lens[0]}, {lens[len(lens) // 2]}, {lens[-1]},"
+                  f" Asn column {dict(col.most_common())}")
     inside = set(leaves(by_ptn[EIN2_NODES[0]]))
     print("Lys outside", EIN2_NODES[0],
           [an_acc[x] for x in msa if x not in inside and motifs(x)[0][3] == "K"])

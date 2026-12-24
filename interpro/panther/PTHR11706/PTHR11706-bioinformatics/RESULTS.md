@@ -43,6 +43,33 @@ A0A2K2A1B1.
 - The angiosperm node covers 7 PANTHER subfamilies: SF75 (48 leaves), SF93 (8), SF106 (5),
   SF107 (5), SF87 (3), SF96 (3) and SF83 (2). SF75 alone is not the whole clade.
 
+### Subfamilies under PTN000194559
+
+| Subfamily | PANTHER name | Leaves | Length (min/median/max) | Asn column |
+|---|---|---|---|---|
+| SF75 | ETHYLENE-INSENSITIVE PROTEIN 2 | 48 | 426 / 1291 / 1352 | 45 Lys, 3 gaps |
+| SF93 | NATURAL RESISTANCE-ASSOCIATED MACROPHAGE PROTEIN, EXPRESSED | 8 | 1228 / 1239 / 1299 | 8 Lys |
+| SF106 | ETHYLENE-INSENSITIVE PROTEIN 2 | 5 | 1200 / 1209 / 1214 | 5 Lys |
+| SF107 | ETHYLENE-INSENSITIVE PROTEIN 2 | 5 | 477 / 487 / 487 | 5 Lys |
+| SF87 | ETHYLENE-INSENSITIVE PROTEIN 2 | 3 | 466 / 476 / 553 | 3 Lys |
+| SF96 | NRAMP FAMILY PROTEIN | 3 | 1155 / 1158 / 1178 | 3 Lys |
+| SF83 | ETHYLENE-INSENSITIVE PROTEIN 2 | 2 | 486 / 526 / 526 | 2 Lys |
+
+Two markers disagree about which of these are EIN2 proteins, and they disagree in both
+directions:
+
+- **Length** marks SF93 and SF96 as EIN2-like (1155-1299 aa) despite their NRAMP-style
+  PANTHER names, and marks SF107, SF87 and SF83 as transporter-length (466-553 aa) despite
+  PANTHER naming all three ETHYLENE-INSENSITIVE PROTEIN 2.
+- **The asparagine column** is uniform: every leaf of all seven subfamilies that has a
+  residue there carries lysine, the short subfamilies included. The only three exceptions
+  are gaps, all inside SF75.
+
+So neither the subfamily name nor the length is a reliable guide here, while the residue
+column is consistent across the whole clade. The short EIN2-named entries are most simply
+read as partial or truncated gene models of clade members rather than as transporters, but
+this analysis does not establish that, and none of them has been assayed.
+
 ## Orthology of the poplar transporters
 
 - NRAMP6.1 and NRAMP7.2 join rice NRAMP5 (Q8H4H5) at a Mesangiosperma speciation node
