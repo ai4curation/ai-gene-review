@@ -44,6 +44,7 @@ from yaml import CSafeLoader as _Loader
 from ai_gene_review.validation.family_residue_validator import (
     InactiveEntryError,
     SequenceCache,
+    residue_position_accessions,
 )
 
 
@@ -299,6 +300,13 @@ def main(argv: list[str] | None = None) -> int:
 
     paths = args.paths or sorted(args.genes_dir.glob("*/*/*-ai-review.yaml"))
     cache = SequenceCache(args.cache_dir)
+    # One batched download for every position checked below (#9517).
+    cache.prefetch(
+        acc
+        for path in paths
+        if "residue_claims" in (text := path.read_text())
+        for acc in residue_position_accessions(yaml.load(text, Loader=_Loader), under="residue_claims")
+    )
     family_sites = load_family_sites(Path("interpro/panther"))
 
     counts = {o.value: 0 for o in ClaimOutcome}
