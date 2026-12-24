@@ -72,6 +72,12 @@ for GO:1903966, so the absence is real and reflects an unused term rather than a
 convention against annotating these subunits.
 
 GO:0016746 keeps ACCEPT, but its reason no longer argues the term is too general:
-GO:0016218 sits outside the acyltransferase branch (its ancestors are GO:0003824 and
-the polyketide process terms, not GO:0016740), so nothing asserted elsewhere in the
-review entails it.
+GO:0016218 is not a descendant of it, so nothing asserted elsewhere in the review
+entails it. Queried against QuickGO on 2026-12-24, the `is_a` ancestors of GO:0016218
+are exactly [GO:0003674, GO:0003824, GO:0016218] — its only direct `is_a` parent is
+GO:0003824 catalytic activity, confirmed through OLS — so GO:0016740, GO:0016746 and
+GO:0016747 are all absent. Adding `part_of` to the query also returns GO:0008150,
+GO:0008152, GO:0009058, GO:0009987, GO:0019748, GO:0030638, GO:0030639 and
+GO:0044550, which are reached by a `part_of` link into polyketide biosynthesis and
+are process terms rather than acyltransferase ancestors. An earlier draft of this
+note reported that combined list as the term's ancestry, which was misleading.
