@@ -35,17 +35,45 @@ the UniProt REST API or the Complex Portal web service on **2026-12-22**. Nothin
 | [guide RNA-dependent nucleic acid endonuclease activity](go_term_requests/guide-rna-dependent-endonuclease.md) | MF | GO:0004519 | — | 4 | ready, label to harmonise |
 | [cyclic oligoadenylate synthase activity](go_term_requests/cyclic-oligoadenylate-synthase.md) | MF | GO:0016779 | RHEA:58276, RHEA:58280; EC:2.7.7.-; CHEBI:142456/142457 | 2 | ready |
 | [cyclic oligoadenylate binding](go_term_requests/cyclic-oligoadenylate-binding.md) | MF | GO:0030551 | CHEBI:142456/142457 | 2 | ready, + ChEBI request |
-| [cyclic oligoadenylate ring nuclease activity](go_term_requests/cyclic-oligoadenylate-ring-nuclease.md) | MF | GO:0004521 | RHEA:58012; CHEBI:142457/142458 | 1 | ready, + UniProt request |
+| [cyclic oligoadenylate ring nuclease activity](go_term_requests/cyclic-oligoadenylate-ring-nuclease.md) | MF | GO:0004521 (branch unsettled) | RHEA:58012; CHEBI:142457/142458 | 1 | ready, + UniProt request |
 | [CRISPR-Cas surveillance complex inhibitor activity](go_term_requests/crispr-cas-surveillance-complex-inhibitor.md) | MF | GO:0140678 | — | 2 | ready, definitions reconciled |
 | [nucleic acid mimicry-based competitive inhibitor activity](go_term_requests/nucleic-acid-mimicry-competitive-inhibitor.md) | MF | GO:0140678 | — | 3 | ready |
 | [CRISPR RNA binding](go_term_requests/crispr-rna-binding.md) | MF | GO:0003723 | CHEBI:134528 | 1 | restructured from the AcrF8 draft |
-| [defense response to virus by induction of host dormancy](go_term_requests/defense-response-to-virus-by-host-dormancy.md) | BP | GO:0051607 | — | 2 | ready |
+| [defense response to virus by growth arrest](go_term_requests/defense-response-to-virus-by-growth-arrest.md) | BP | GO:0051607 | — | 2 | ready, relabelled |
 | [protospacer integrase activity](go_term_requests/protospacer-integrase.md) | MF | GO:0008907 | — | 1 | reframed as a refinement |
 | [protospacer length determination activity](go_term_requests/protospacer-length-determination.md) | MF | unsettled | — | 1 | needs reframing |
 
 Ten of the twelve are ready to file as written. Two are not, and saying so is the point of the page: the
 length-determination request may not be a molecular function at all, and the integrase request is a
 refinement of an existing usable term rather than a gap.
+
+## Changes made in review
+
+Six corrections, two of which would have cost something if the pages had reached GO as written.
+
+- **The surveillance-complex definition was scoped to type I** while the request asks to group Cascade, Csy,
+  Csm and Cmr. Type III effectors read no PAM and recruit no *trans*-acting nuclease, so as written the new
+  class would have been scoped to type I and the Csm/Cmr subunits would still have had nowhere to go —
+  defeating the point of filing one grouping term instead of nine. The subtype mechanics moved to a
+  definition comment, with PMID:27105119 for the type III side.
+- **The `ygbT` GOA enumeration was incomplete.** `GO:0008821` crossover junction DNA endonuclease activity
+  and `GO:0017108` 5'-flap endonuclease activity, both IDA, were omitted from a list presented as the
+  checked set. They are now listed, and the argument is rebuilt on what the `genes/ECOLI/ygbT` review
+  already established about them: they are the integrase active site assayed on surrogate branch-point
+  substrates, not separate chemistries, which makes the case for a dedicated term stronger rather than
+  weaker. The follow-up is restated as a `NEW` row added alongside the nuclease rows, not a term swap.
+- **The dormancy label was written from the phage's point of view** and is now
+  `defense response to virus by growth arrest`, with the dormancy wording kept as an EXACT synonym.
+- **The ring-nuclease definition described one cleavage** where RHEA:58012 gives two di-adenylates from one
+  cA4 ring, i.e. two transesterifications; and whether cA4 counts as "RNA" for `GO:0004521` is now named as
+  the weakest link in that parentage, since the companion cOA binding request puts the same molecule in the
+  cyclic-nucleotide branch.
+- **The class 1 subunit claim understated itself.** Two of the five subunits (Q02MM1, Q02MM2) carry no
+  RNA-binding term at all and `GO:0003727` is on none of them, which is a stronger argument than the one
+  originally made.
+- **"Cyclic oligoadenylate synthase" is an `AltName`,** not the `RecName` (which is the ssDNase), and the
+  Rhea evidence differs between the carrying entries — `ECO:0000269` on A0A0A7HFE1 and E6LHV7,
+  `ECO:0000305` on Q53W19. Both are now stated rather than glossed.
 
 ## Decisions taken while consolidating
 
@@ -125,8 +153,11 @@ determination). The remaining open items are not ontology gaps and stay where th
   - `genes/9CAUD/DMS3-30` and `genes/9CAUD/JBD30_035` should carry the reconciled inhibitor definition, and
     JBD30_035's draft needs its missing parent.
   - `genes/BPZF4/AcrF8`'s bundled draft should become the two annotations, if GO accepts the split.
-  - `genes/ECOLI/ygbT` should use `GO:0008907` rather than resting on `GO:0004520` while the refinement
-    request is open.
+  - `genes/ECOLI/ygbT` should carry `GO:0008907` as a `NEW` row while the refinement request is open —
+    **alongside** its existing nuclease rows, not instead of them. GOA has no `GO:0008907` row for Q46896,
+    so this is a proposed annotation and inherits the `CLAUDE.md` discipline for one; the review's own
+    `GO:0008821`/`GO:0017108` adjudication and its active-site-mutant experiment set the terms on which the
+    rows would later be consolidated.
   - The recognition/endonuclease pair's modifier should be made consistent across `genes/STRP1/cas9`,
     `genes/NEIM8/cas9`, both `cas12a` and both `cas13a` reviews once GO settles the label.
   - This page is not yet linked from `projects/CRISPR_ANTI_CRISPR.md` or `projects/ANTI_CRISPR.md`; both are

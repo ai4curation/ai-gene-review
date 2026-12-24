@@ -1,15 +1,15 @@
 ---
-title: "GO term request: defense response to virus by induction of host dormancy"
+title: "GO term request: defense response to virus by growth arrest"
 autolink_gene_symbols: false
 ---
 
-# GO new term request (draft): defense response to virus by induction of host dormancy
+# GO new term request (draft): defense response to virus by growth arrest
 
 Draft for the geneontology/go-ontology new-term-request template. **Not filed.** Consolidated from two
 identical drafts (`genes/LEPBD/cas13a`, `genes/LEPSD/cas13a`). This is the only biological-process request in
 the set, and the only one whose scope is clearly larger than CRISPR.
 
-- **Label:** defense response to virus by induction of host dormancy
+- **Label:** defense response to virus by growth arrest
 - **Aspect:** biological_process
 - **Definition:** A defense response to virus in which the infected cell halts its own growth and enters a
   reversible non-growing state, so that the viral replication cycle cannot be completed. The invader is not
@@ -17,10 +17,25 @@ the set, and the only one whose scope is clearly larger than CRISPR.
   the level of the population, because an arrested cell continues to adsorb virions while producing no progeny.
 - **Definition references:** PMID:31142834, PMID:27669025
 - **Parent(s) (is_a):** GO:0051607 defense response to virus
-- **Synonyms:** abortive infection (BROAD); defense response to virus by growth arrest (EXACT)
+- **Synonyms:** abortive infection (BROAD); defense response to virus by induction of host dormancy (EXACT);
+  defense response to virus by dormancy (EXACT)
 - **Cross-references:** none
 - **Example gene products:** UniProtKB:C7NBY4 (Cas13a, *Leptotrichia buccalis*); UniProtKB:P0DOC6 (Cas13a,
   *Leptotrichia shahii*)
+
+## Why the label is "growth arrest" and not "induction of host dormancy"
+
+The two drafts proposed "defense response to virus by induction of host dormancy", which has been demoted to
+an EXACT synonym. The term is annotated to the defending cell's *own* gene product — Cas13a, in the bacterium
+— and in GO "host" is read relative to the organism of the annotated gene, as `GO:0098672`
+symbiont-mediated suppression of host CRISPR-cas system uses it. "Induction of host dormancy" on a bacterial
+gene therefore reads as that bacterium arresting the growth of something it infects, which is the phage's
+point of view inverted into a host-side defense term. "Growth arrest" carries the same mechanism with no
+perspective claim attached, so it is the better primary label; the dormancy wording is kept as a synonym
+because it is the wording the abortive-infection literature uses.
+
+The definition keeps "the infected cell halts its own growth", which says whose growth without needing the
+host/symbiont frame at all.
 
 ## Why the term is needed
 

@@ -43,12 +43,50 @@ concepts are its *children* (`GO:0044823` retroviral integrase activity, `GO:000
 recombinase activity), both by `is_a`. So:
 
 - `GO:0008907` is the correct parent for this request, not a term to avoid.
-- `GO:0008907` is **already usable for Cas1 today**, and GOA carries no such row for Q46896 (checked against
-  `genes/ECOLI/ygbT/ygbT-goa.tsv`, whose molecular-function rows are `GO:0004519`, `GO:0004520`, `GO:0003676`,
-  `GO:0046872`, `GO:0005515`, `GO:0042802`, `GO:0042803`). The new term is therefore a refinement request,
-  not a cannot-express-it-at-all gap, and that is a weaker but cleaner case to put to GO.
-- The Cas1 review should be revisited to use `GO:0008907` rather than resting on `GO:0004520` while the
-  request is open; listed as a curation follow-up on the index page.
+- `GO:0008907` is **already usable for Cas1 today**, and GOA carries no such row for Q46896. The complete
+  molecular-function set in `genes/ECOLI/ygbT/ygbT-goa.tsv` is `GO:0003676` (IEA), `GO:0004519` (IBA, IEA),
+  `GO:0004520` (IEA), `GO:0005515` (IPI), `GO:0008821` crossover junction DNA endonuclease activity (IDA),
+  `GO:0017108` 5'-flap endonuclease activity (IDA), `GO:0042802` (IPI) and `GO:0042803` (IDA). The new term
+  is therefore a refinement request, not a cannot-express-it-at-all gap, and that is a weaker but cleaner
+  case to put to GO.
+- **The two IDA rows do not weaken the request; read with the review, they sharpen it.** `GO:0008821` and
+  `GO:0017108` are the best-evidenced function rows on the entry — IDA, where the generic nuclease terms are
+  IEA — so at face value they look like GOA already recording specific strand-processing chemistry, which
+  would make "GO has only a generic cleavage term" an overstatement. The `genes/ECOLI/ygbT` review has
+  already adjudicated them, and its conclusion is the opposite: both are *the integrase active site assayed
+  on a surrogate branch-point substrate*, not separate resolvase or flap functions. It keeps `GO:0008821` as
+  `KEEP_AS_NON_CORE` ("the integrase active site acting on a surrogate branch-point substrate in vitro")
+  and `MODIFY`s `GO:0017108` to `GO:0004520`, because `GO:0017108`'s definition excludes other DNA
+  structures and claims an Okazaki role, and the same figures show cleavage of junctions, 3'-flaps, splayed
+  arms and forks. So the three existing terms are one activity described three partial ways, which is a
+  better argument for a dedicated term than the draft's, not a worse one.
+- **What none of them expresses is the joining half.** A crossover-junction or flap endonuclease term says
+  which bond is cut; it does not say that the protospacer 3'-OH ends are covalently joined to the repeat
+  5'-phosphates. That is the gap to put to GO, and PMID:26284603 is the reason the two halves cannot be
+  annotated separately: "Many integrases process the ends of the integrated DNA using a nuclease activity,
+  which occurs at the same active site as the integrase activity."
+
+## Curation follow-up, and what it has to clear
+
+The earlier wording here — that the Cas1 review "should be revisited to use `GO:0008907` rather than resting
+on `GO:0004520`" — was wrong in two ways, and both matter for whoever picks it up.
+
+- **It is a `NEW` row, not a term swap.** GOA carries no `GO:0008907` row for Q46896, so this falls under
+  `CLAUDE.md`'s discipline for a proposed annotation. The participation test is passed and should be stated
+  rather than implied: Cas1 performs the strand transfer itself, PMID:25707795 — "the purified Cas1-Cas2
+  complex integrates oligonucleotide DNA substrates into acceptor DNA" — so this is not a
+  substrate-of-the-process case. The comparator check is favourable too: the existing `GO:0008907` children
+  recorded above (`GO:0044823` retroviral integrase activity, `GO:0009009` site-specific recombinase
+  activity) sit on the enzymes that catalyse the strand transfer, which is the role Cas1 occupies, not on
+  the DNA that is moved.
+- **"Rather than" overstates what should change.** The review's own position is that the nuclease rows
+  record real, directly demonstrated cleavage, and it keeps them — demoted and generalised, not discarded.
+  A `GO:0008907` row goes in alongside them. Whether they should eventually be consolidated into the one
+  activity is an empirical question the review already frames as an experiment: assay Cas1 on a junction, a
+  5'-flap and a half-site intermediate across the E141A/H208A/D221A active-site series, and "if every
+  activity requires the same residues and a 3'-OH nucleophile at the branch point, the three GO terms
+  describe one activity and should be consolidated". That is not something to pre-empt by rewriting the
+  rows now.
 
 ## References
 

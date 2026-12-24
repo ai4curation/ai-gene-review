@@ -35,8 +35,22 @@ have separate homes.
   conjunction of the two annotations, which is exactly the distinction the draft wanted to record.
 
 Splitting it this way also makes the term useful beyond counter-defence: the Cas5, Cas7 and Cas6 subunits of
-every class 1 surveillance complex bind the crRNA directly and currently have only `GO:0003723` RNA binding
-or `GO:0003727` single-stranded RNA binding for it.
+every class 1 surveillance complex bind the crRNA directly, and GO has nothing for them to say it with.
+Checked against the five subunits' own GOA files in this repository:
+
+| Subunit | Accession | RNA-binding rows in GOA |
+|---|---|---|
+| CasE / Cas6e | Q46897 | `GO:0003723` RNA binding (IDA) |
+| CasD / Cas5 | Q46898 | `GO:0003723` (IDA, IEA); `GO:0071667` DNA/RNA hybrid binding (IDA) |
+| CasC / Cas7 | Q46899 | `GO:0003723` (IDA); `GO:0071667` (IDA) |
+| Csy3 / Cas7f | Q02MM1 | **none** — the only function row is `GO:0005515` protein binding |
+| Cas6f | Q02MM2 | **none** — `GO:0004519` endonuclease activity (IEA) and `GO:0005515` |
+
+So the real state is a stronger argument than "only `GO:0003723` or `GO:0003727`": two of the five carry no
+RNA-binding term at all despite being structural crRNA-binding subunits, `GO:0003727` single-stranded RNA
+binding is on none of them, and where something is recorded it is either the top-level ligand term or
+`GO:0071667`, which names the R-loop product of target engagement rather than the guide the subunit holds.
+Nothing in GOA currently distinguishes "binds the guide" from "binds RNA".
 
 ## What is *not* requested
 

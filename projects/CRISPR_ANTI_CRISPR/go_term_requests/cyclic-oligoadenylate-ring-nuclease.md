@@ -11,9 +11,11 @@ two reviewed host enzymes, which would gain the term through rhea2go.
 
 - **Label:** cyclic oligoadenylate ring nuclease activity
 - **Aspect:** molecular_function
-- **Definition:** Catalysis of the endonucleolytic cleavage of an internal 3'-5' phosphodiester linkage
-  within a cyclic oligoadenylate second messenger, opening the ring to yield linear oligoadenylate products
-  bearing a 2',3'-cyclic phosphate.
+- **Definition:** Catalysis of the endonucleolytic cleavage of internal 3'-5' phosphodiester linkages within
+  a cyclic oligoadenylate second messenger, opening the ring and cutting it into shorter linear
+  oligoadenylate products bearing a 2',3'-cyclic phosphate. For the cyclic tetra-adenylate substrate this is
+  two successive transesterifications, yielding two di-adenylates from one ring rather than a single
+  ring-opened tetramer.
 - **Definition references:** PMID:31942067
 - **Parent(s) (is_a):** GO:0004521 RNA endonuclease activity
 - **Synonyms:** cA4 ring nuclease activity (NARROW); CRISPR ring nuclease activity (EXACT)
@@ -47,6 +49,19 @@ that leaves a 2',3'-cyclic phosphate rather than a hydrolysis. The drafted paren
 hydrolase activity. GO already tolerates this for the RNase A-type chemistry, which it places under
 ribonuclease terms, so `GO:0004521` is the pragmatic parent — but the EC 4.6.1.- assignment should be
 flagged when the term is created, so the xref is decided deliberately rather than inherited.
+
+**The weaker link in the parentage is the substrate, not the EC class.** `GO:0004521` is RNA endonuclease
+activity, and whether a cyclic tetra-adenylate counts as "RNA" is genuinely arguable. By composition cA4 is a
+ribo-oligonucleotide — four adenosine monophosphates in 3'-5' linkage — so the term is defensible, which is
+the case the page above makes. Against it: cA4 is a closed ring acting as a diffusible second messenger
+rather than a transcript, and the companion
+[cyclic oligoadenylate binding](cyclic-oligoadenylate-binding.md) request on this same substrate asks for a
+parent in the *cyclic nucleotide* branch (`GO:0030551`), where `GO:0035438` cyclic-di-GMP binding already
+sits. Two requests in one set classifying the same molecule into two different branches is the kind of thing
+a GO curator will notice, and the two answers lead to different parents here — `GO:0004521`, or a
+cyclic-nucleotide-directed esterase term that does not yet exist. The EC-class tension above is bookkeeping
+GO can settle either way; this one decides whether the term sits in the RNA branch at all. It is flagged
+rather than argued, because this project has no basis for choosing between the two readings.
 
 ## Rhea and rhea2go
 

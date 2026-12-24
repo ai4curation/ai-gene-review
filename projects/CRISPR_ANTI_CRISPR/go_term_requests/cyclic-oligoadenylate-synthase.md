@@ -57,7 +57,8 @@ the missing third member of that series.
 Both reactions exist in Rhea and are unmapped to GO. In this repository's Rhea completeness analysis
 (`projects/RHEA/completeness/unmapped_candidates.tsv`) RHEA:58276 is listed with two UniProt entries and
 RHEA:58280 with one, both in the `E_noec` tier (no EC route to a GO term). Creating this term with both
-reactions as xrefs therefore delivers the annotation to all three entries immediately.
+reactions as xrefs therefore delivers the annotation to all three entries immediately — two of them on
+experimental evidence and one on curator inference; see *Notes* for which is which.
 
 ## References
 
@@ -72,8 +73,26 @@ reactions as xrefs therefore delivers the annotation to all three entries immedi
 
 ## Notes
 
-UniProt's own protein names for these entries read "Cyclic oligoadenylate synthase (EC 2.7.7.-)", so the
-proposed label matches the nomenclature the sequence database already uses. Rhea ids, equations, EC numbers
+"Cyclic oligoadenylate synthase (EC 2.7.7.-)" is on both reviewed entries, so the proposed label matches
+nomenclature the sequence database already uses — but it is an **`AltName`, not the `RecName`**, and GO
+curators weigh the two differently, so the distinction is stated rather than glossed. On both A0A0A7HFE1 and
+Q53W19 the `RecName` is "CRISPR system single-strand-specific deoxyribonuclease Cas10/Csm1 (subtype III-A)"
+(EC 3.1.-.-), and the synthase name is an `AltName` carrying `ECO:0000305` — curator inference from
+PubMed:28663439, and from PubMed:28722012 as well on Q53W19 — rather than `ECO:0000269` experimental
+evidence.
+
+The evidence behind the *reaction* splits the same way, and the request should say so plainly rather than
+lean on the stronger entry: A0A0A7HFE1's RHEA:58276 carries `ECO:0000269|PubMed:28663439`, experimental, but
+Q53W19's RHEA:58280 carries `ECO:0000305|PubMed:28663439, ECO:0000305|PubMed:28722012` — curator inference
+from work on other organisms, not an assay on the *T. thermophilus* protein. E6LHV7's RHEA:58276 is
+`ECO:0000269|PubMed:28722012` (as recorded above, from the UniProt REST API on 2026-12-22; this entry has no
+gene review here). So of the three entries the term would reach through rhea2go, two rest on experimental
+evidence and one on inference. That is a normal basis for a GO term — the activity is demonstrated, twice,
+in two organisms — but it means the "annotates three entries immediately" claim should not be read as three
+experimental annotations.
+
+None of this weakens the request. UniProt's two-activity treatment is correct: Cas10 is a bifunctional
+subunit, the ssDNase is the `RecName` activity, and this request is for the synthase half only. Rhea ids, equations, EC numbers
 and the carrying entries were checked against the UniProt REST API and the local Rhea completeness table on
 2026-12-22; the Rhea website itself was unreachable (Cloudflare challenge), so the equations quoted here come
 from UniProt's `CC CATALYTIC ACTIVITY` lines and the local table rather than from Rhea directly.
