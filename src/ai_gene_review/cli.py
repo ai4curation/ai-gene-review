@@ -6148,9 +6148,9 @@ def check_annotation_review_template(
 @app.command("export-defense-prediction-review")
 def export_defense_prediction_review(
     accession: Annotated[
-        str, typer.Argument(help="UniProt accession of the gene product (e.g. P0A7B8).")
+        str, typer.Argument(help="UniProt accession of the gene product (e.g. Q46896).")
     ],
-    gene_symbol: Annotated[str, typer.Argument(help="Gene symbol (e.g. cas3).")],
+    gene_symbol: Annotated[str, typer.Argument(help="Gene symbol (e.g. ygbT).")],
     taxon_id: Annotated[
         str, typer.Option("--taxon-id", help="NCBITaxon CURIE, e.g. NCBITaxon:83333.")
     ],
@@ -6174,7 +6174,7 @@ def export_defense_prediction_review(
         typer.Option("--output", "-o", help="Write the YAML here instead of stdout."),
     ] = None,
     locus_tag: Annotated[
-        Optional[str], typer.Option(help="Locus tag for the gene, e.g. b2761.")
+        Optional[str], typer.Option(help="Locus tag for the gene, e.g. b2755.")
     ] = None,
     source_method: Annotated[
         str,

@@ -20,11 +20,11 @@ from ai_gene_review.defense_go import (
 from ai_gene_review.yaml_utils import safe_load
 
 ECOLI = DefensePredictionTarget(
-    id="P0A7B8",
-    gene_symbol="cas3",
+    id="Q46896",
+    gene_symbol="ygbT",
     taxon_id="NCBITaxon:83333",
     taxon_label="Escherichia coli K-12",
-    locus_tag="b2761",
+    locus_tag="b2755",
 )
 
 
@@ -83,9 +83,9 @@ def test_exported_document_validates_against_the_prediction_review_schema() -> N
     )
 
     review = PredictionReview.model_validate(document)
-    assert review.id == "P0A7B8"
+    assert review.id == "Q46896"
     assert review.taxon.label == "Escherichia coli K-12"
-    assert review.locus_tag == "b2761"
+    assert review.locus_tag == "b2755"
     assert review.predictions is not None
     assert len(review.predictions) == 1
 
@@ -226,17 +226,30 @@ def test_registry_and_predictor_outputs_are_recorded_as_provenance() -> None:
         ECOLI,
         [crispr_call()],
         source_documents=[
-            "genes/ECOLI/cas3/cas3-uniprot.txt",
-            "genes/ECOLI/cas3/cas3-uniprot.txt",
+            "genes/ECOLI/ygbT/ygbT-uniprot.txt",
+            "genes/ECOLI/ygbT/ygbT-uniprot.txt",
         ],
     )
 
     registry_relative = "src/ai_gene_review/defense_go/registry.yaml"
     assert document["source_documents"] == [
         registry_relative,
-        "genes/ECOLI/cas3/cas3-uniprot.txt",
+        "genes/ECOLI/ygbT/ygbT-uniprot.txt",
     ]
     assert default_registry_path().as_posix().endswith(registry_relative)
+
+
+def test_registry_provenance_is_relative_to_the_project_root(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Provenance must resolve from any cwd: the validator uses the project root."""
+    monkeypatch.chdir(tmp_path)
+
+    document = build_prediction_review(ECOLI, [crispr_call()])
+
+    assert document["source_documents"] == [
+        "src/ai_gene_review/defense_go/registry.yaml"
+    ]
 
 
 def test_method_version_and_reference_are_carried_onto_every_row() -> None:
@@ -270,7 +283,7 @@ def test_no_calls_exports_an_assessed_absence() -> None:
 def test_write_prediction_review_round_trips(tmp_path: Path) -> None:
     """The written file must reload as the same payload."""
     document = build_prediction_review(ECOLI, [crispr_call()])
-    path = tmp_path / "cas3-defense-family-predictions-review.yaml"
+    path = tmp_path / "ygbT-defense-family-predictions-review.yaml"
 
     write_prediction_review(path, document)
 
@@ -282,13 +295,13 @@ def test_cli_writes_a_reviewable_document_with_predictor_confidence(
     tmp_path: Path,
 ) -> None:
     """The CLI is the pipeline entry point: family calls in, review YAML out."""
-    output = tmp_path / "cas3-defense-family-predictions-review.yaml"
+    output = tmp_path / "ygbT-defense-family-predictions-review.yaml"
     result = CliRunner().invoke(
         app,
         [
             "export-defense-prediction-review",
-            "P0A7B8",
-            "cas3",
+            "Q46896",
+            "ygbT",
             "--taxon-id",
             "NCBITaxon:83333",
             "--taxon-label",
@@ -320,8 +333,8 @@ def test_cli_rejects_a_non_numeric_confidence(tmp_path: Path) -> None:
         app,
         [
             "export-defense-prediction-review",
-            "P0A7B8",
-            "cas3",
+            "Q46896",
+            "ygbT",
             "--taxon-id",
             "NCBITaxon:83333",
             "--taxon-label",
@@ -341,8 +354,8 @@ def test_cli_reports_an_unregistered_family(tmp_path: Path) -> None:
         app,
         [
             "export-defense-prediction-review",
-            "P0A7B8",
-            "cas3",
+            "Q46896",
+            "ygbT",
             "--taxon-id",
             "NCBITaxon:83333",
             "--taxon-label",

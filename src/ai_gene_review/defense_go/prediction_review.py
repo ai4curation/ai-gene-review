@@ -36,6 +36,7 @@ from ai_gene_review.defense_go.registry import (
     load_default_registry,
     wrap_predictions,
 )
+from ai_gene_review.validation.validator import get_project_root
 
 DEFAULT_SOURCE_METHOD = "defense-family-prediction"
 """Source method recorded when a call does not name the predictor that made it."""
@@ -97,8 +98,8 @@ def build_prediction_review(
 
     Example:
         >>> target = DefensePredictionTarget(
-        ...     id="P0A7B8",
-        ...     gene_symbol="cas3",
+        ...     id="Q46896",
+        ...     gene_symbol="ygbT",
         ...     taxon_id="NCBITaxon:83333",
         ...     taxon_label="Escherichia coli K-12",
         ... )
@@ -309,11 +310,17 @@ def _provenance_paths(
 
 
 def _repo_relative(path: Path) -> str:
-    """Express a path relative to the working directory when it sits inside it."""
+    """Express a path relative to the project root when it sits inside it.
+
+    The project root rather than the working directory: ``source_documents``
+    entries are resolved against the project root by
+    :func:`ai_gene_review.validation.prediction_evidence.validate_prediction_evidence`,
+    so a path relativized against a gene directory would not resolve there.
+    """
     resolved = path.resolve()
-    working_directory = Path.cwd().resolve()
-    if resolved.is_relative_to(working_directory):
-        return resolved.relative_to(working_directory).as_posix()
+    project_root = get_project_root().resolve()
+    if resolved.is_relative_to(project_root):
+        return resolved.relative_to(project_root).as_posix()
     return resolved.as_posix()
 
 

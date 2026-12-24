@@ -68,12 +68,12 @@ than guessing one.
 ## Running the export
 
 ```bash
-uv run ai-gene-review export-defense-prediction-review P0A7B8 cas3 \
+uv run ai-gene-review export-defense-prediction-review Q46896 ygbT \
   --taxon-id NCBITaxon:83333 --taxon-label "Escherichia coli K-12" \
-  --locus-tag b2761 \
+  --locus-tag b2755 \
   --family 'CRISPR-Cas=0.94' --family Thoeris \
   --source-method prokaryotic-immunity-predictor \
-  --output genes/ECOLI/cas3/cas3-defense-family-predictions-review.yaml
+  --output genes/ECOLI/ygbT/ygbT-defense-family-predictions-review.yaml
 ```
 
 `--family` is repeatable and takes a family id, label or alias, optionally with
@@ -98,8 +98,8 @@ from ai_gene_review.defense_go import (
 
 document = build_prediction_review(
     DefensePredictionTarget(
-        id="P0A7B8",
-        gene_symbol="cas3",
+        id="Q46896",
+        gene_symbol="ygbT",
         taxon_id="NCBITaxon:83333",
         taxon_label="Escherichia coli K-12",
     ),
@@ -122,5 +122,5 @@ other prediction review:
 
 ```bash
 uv run linkml-validate -s src/ai_gene_review/schema/gene_review.yaml \
-  -C PredictionReview genes/ECOLI/cas3/cas3-defense-family-predictions-review.yaml
+  -C PredictionReview genes/ECOLI/ygbT/ygbT-defense-family-predictions-review.yaml
 ```
