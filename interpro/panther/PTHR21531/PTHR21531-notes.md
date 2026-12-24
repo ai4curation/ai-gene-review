@@ -22,3 +22,5 @@ PANTHER 19.0 aligns human Lys420 to column 469, numbered from one. Of the 42 hum
 | MAIZE | A0A804LKX0 | SF0 | 485 | A | 40 |
 | SORBI | C5X2M8 | SF1 | 393 | - | 0 |
 | SORBI | A0A1Z5S9D8 | SF0 | 494 | A | 40 |
+
+The contact and alignment scripts, input identifiers and full results for all 118 leaves are available with the human LTV1 analysis. [Reproduce the measurements](../../../genes/human/LTV1/LTV1-bioinformatics/RESULTS.md)
