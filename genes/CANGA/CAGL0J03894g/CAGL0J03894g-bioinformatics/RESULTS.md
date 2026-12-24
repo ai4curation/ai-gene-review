@@ -27,7 +27,7 @@ PYTHON
 
 ## Microscopy of the budding yeast ortholog
 
-Huh et al. scored YOR236W in their GFP localization survey. The row below gives the systematic name, gene name and localization from their original data table. It describes the S. cerevisiae ortholog. [Huh et al. (2003)](https://pubmed.ncbi.nlm.nih.gov/14562095/) · [GFP survey data](https://yeastgfp.yeastgenome.org/allOrfData.txt)
+Huh et al. scored YOR236W in their GFP localization survey. The row below gives the systematic name, gene name and localization from their original data table, retrieved on 2026-12-24. It describes the S. cerevisiae ortholog. [Huh et al. (2003)](https://pubmed.ncbi.nlm.nih.gov/14562095/) · [GFP survey data](https://yeastgfp.yeastgenome.org/allOrfData.txt)
 
 ```text
 YOR236W	DFR1	cytoplasm,mitochondrion
