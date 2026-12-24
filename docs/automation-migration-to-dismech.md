@@ -313,7 +313,7 @@ routine event in the repo into a red X.
   five is already in the repo.
 - **`.github/actions/claude-code-action` is a partly-unmanaged agent path.** It
   is an older composite — `npm install -g` plus a CBORG endpoint — sitting behind
-  `claude-issue-summarize` and `claude-issue-triage`. The manifest and checkout
+  both steps of `claude-issue-triage`. The manifest and checkout
   tests do reach it, but the pinned-SHA, input-vocabulary and central-model
   guards do not: it never calls `anthropics/claude-code-action`, and it is not in
   `agent-config.yaml`, so its model and its agent version are uncontrolled.
