@@ -30,3 +30,7 @@ Human interaction records below give the paired molecules, publication and inter
 Mouse Rbsn Q80Y56 | GO:0031267 | IPI | PMID:20534488 | Rab5c P35278 and Rab5a Q9CQD1
 
 [Mouse experimental annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=Q80Y56&goId=GO:0031267)
+
+## Endocytic recycling comparator check
+
+An exact human QuickGO query for GO:0032456 on 2026-12-24 returned four EHD1 rows, including IMP from PMID:15020713. RAB11FIP3, another Rab effector in the recycling pathway, also carries the term, including IMP from PMID:20026645. RAB11A supplied an independent positive control. The same query returned zero RBSN rows. The RBSN proposal rests on the cargo-return assay and mapped EHD1 interaction in PMID:15020713 and the Rab4-dependent sorting result in PMID:11788822. Endosomal fusion remains independently supported by PMID:11062261. [EHD1 exact-term annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=Q9H4M9&goId=GO%3A0032456&goUsage=exact&taxonId=9606)
