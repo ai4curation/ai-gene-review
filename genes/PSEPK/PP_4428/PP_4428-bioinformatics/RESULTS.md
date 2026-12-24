@@ -27,3 +27,7 @@ PP_4428 (Q88EM6) vs EhuB (Q92WC8): 106 identical of 281 aligned residue pairs, s
 ```
 
 The PP_4426 graft PTN001255433 is the Streptomyces coelicolor SCO2830 leaf (Q9RDC1). The PP_4427 graft PTN001255435 is the Streptomyces coelicolor SCO2829 leaf (Q9RDC2). Both are PTHR30614:SF48 leaves with general amino acid terms. Neither identifies a transported KT2440 ligand. The Ehu-specific profiles and the matched subunit set independently favor ectoine. [PANTHER v20](https://www.pantherdb.org/services/oai/pantherdb/treeinfo?family=PTHR30614)
+
+## Receptor location
+
+The ARBA00027128 branch matching PP_4428 uses IPR001638, PTHR35936 and the Pseudomonadati lineage to assign extracellular region. QuickGO places GO:0030288 under GO:0042597 by is_a and GO:0042597 under GO:0005576 by part_of. The native export signal spans residues 1–29. The mature solute-binding domain and its association with the two inner-membrane permeases support a periplasmic receptor. Jebbar et al. assign the corresponding periplasmic binding role to the S. meliloti EhuB protein. [UniProt ARBA rule](https://rest.uniprot.org/arba/ARBA00027128.json) · [QuickGO path](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO%3A0030288/paths/GO%3A0005576?relations=is_a,part_of) · [Jebbar et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC545623/)
