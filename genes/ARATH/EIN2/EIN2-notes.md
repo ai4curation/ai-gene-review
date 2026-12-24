@@ -136,3 +136,16 @@ cached with `just fetch-gene-pmids ARATH EIN2`; all quotes checked against the c
   defence and ISR, so the role is context-dependent and non-core.
 
 No UNDECIDED or PENDING rows remain in the EIN2 review.
+
+## 2026-12-24 — review follow-up (PR #9557)
+
+- Cytoplasm rows brought into line with `projects/CYTOPLASM.md`: the IEA row and the two EXP rows
+  whose own evidence does not resolve a compartment are now TOO_GENERAL, as is the PMID:26496608
+  row, whose only P-body quote came from PMID:26496607. The PMID:26496607 row keeps MODIFY to
+  P-body because its own abstract states that localisation, so one same-term action difference
+  remains and is intended.
+- The transport REMOVE rows now also quote the curated UniProt caution they rely on
+  [file:ARATH/EIN2/EIN2-uniprot.txt "Probably not involved in iron uptake"].
+- A TM6 methionine residue claim was tried and withdrawn: the positions did not resolve against
+  the real sequences and the residue validator rejected them. The observation stays in
+  `interpro/panther/PTHR11706/PTHR11706-bioinformatics/RESULTS.md` as an alignment-column note.

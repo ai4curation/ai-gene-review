@@ -56,3 +56,12 @@ A0A2K2A1B1.
 One coordinating residue is replaced and the other two positions are largely kept. This is
 consistent with the lack of detected transport by heterologously expressed EIN2, but it is not
 an assay: it does not prove that no EIN2 protein moves or senses a metal.
+
+## A note on the TM6 methionine
+
+Arabidopsis EIN2 carries `VPH` where the transporters carry `MPH`, so it appears to have also
+replaced the residue aligned with DraNramp M230, which both poplar EIN2 proteins keep. This is
+reported here as an alignment-column observation only. It is deliberately **not** recorded as a
+`residue_claim` in the Arabidopsis review: the native sequence positions could not be established
+reliably from the cached flat files, and the gene-level residue validator rejected the positions
+first tried. Establishing them needs the position read off each protein's own sequence.
