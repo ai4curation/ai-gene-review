@@ -324,9 +324,16 @@ check: it now locates quotes copied with their flat-file line code
 silently. The rest is new reviews. Eight quotes cite protein existence to accept
 a function or support a core function, four of them for ND root terms.
 
-All three are warnings (`uniprot_quote_unvetted_prediction`,
-`uniprot_quote_restating_field`, `uniprot_quote_existence_as_support`). The
-inventory is in
+Each quote on its own is a warning (`uniprot_quote_unvetted_prediction`,
+`uniprot_quote_restating_field`, `uniprot_quote_existence_as_support`), except a
+quote of only `DR   GO;` lines, which is an error (`uniprot_quote_dr_go_only`).
+Since PR #8390 a claim (an annotation row other than ND, or a core function)
+whose every `supported_by` quote is one of these is an error
+(`uniprot_quote_label_only_support`), whatever the row's action; one real item
+clears it. Protein existence counts only where it supports an ACCEPT, a NEW or a
+core function, and a quote listed in `conf/local_quote_baseline.yaml` counts
+like any other. When the error landed (2026-12-14) no review on main failed it.
+The inventory is in
 [ARBA_REVIEW/UNIPROT_QUOTE_AUDIT.md](ARBA_REVIEW/UNIPROT_QUOTE_AUDIT.md), from
 [ARBA_REVIEW/uniprot_quote_audit.py](ARBA_REVIEW/uniprot_quote_audit.py).
 
