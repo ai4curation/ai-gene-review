@@ -1,5 +1,7 @@
 # SPBC3H7.04 (mS42 / bot1) — S. pombe mitoribosomal small subunit protein
 
+> **Correction, 2026-12-24:** this protein is not Bot1. See the last section before using the notes below.
+
 ## Identity
 
 - **UniProt**: O74379 (RT26_SCHPO), 220 aa
@@ -168,3 +170,48 @@ are **the correct, core-function annotations** and should be `ACCEPT`ed.
   terms are wrong for the mitoribosomal subfamily and should be demoted at the
   entry level with a `skos:broadMatch` (or an exact-match + `predicate_modifier:
   Not`) predicate in `INTERPRO/interpro2go.sssom.yaml`."
+
+## Correction, 2026-12-24: SPBC3H7.04 is not Bot1
+
+The heading, the "S. cerevisiae ortholog" line and the paragraph on PMID:18245278 above treat this
+protein as Bot1. They are different subunits of the same ribosome:
+
+| | SPBC3H7.04 | bot1 |
+|---|---|---|
+| Systematic name | SPBC3H7.04 | SPBC14C8.16c |
+| UniProt | O74379 (RT26_SCHPO) | O60096 (RT35_SCHPO) |
+| Subunit name | mS42 | mS45 |
+| S. cerevisiae counterpart | Rsm26 (P47141) | Mrps35 (P53292) |
+| PANTHER family | PTHR43595 | PTHR28158 |
+
+- **PMID:18245278 is about Bot1 only.** The authors call it the first characterization of
+  "Bot1/MrpS35", and the cached full text does not mention SPBC3H7.04. Its findings on viability,
+  mitochondrial localization and translation say nothing about this gene, so they were taken out of
+  the description, references, annotation support and core function in the review.
+- **The two NAS rows citing that paper stay accepted.** ComplexPortal cites it for every subunit of
+  the S. pombe mitoribosome, so the reference is its standard practice and not a slip. The claims
+  now rest on the yeast mitoribosome structure, where mS42 (Rsm26) pairs with mS43 (Mrp1)
+  [PMID:28154081 "The largest protuberance adjacent to the mRNA channel exit is formed by a
+  heterodimer of mS42 (Rsm26) and mS43 (Mrp1)"], and on family membership.
+- **The four removed superoxide dismutase rows are upheld, with better evidence.** The structure
+  paper says the metal-binding cores have diverged [PMID:28154081 "However, the metal-binding cores
+  of each of these proteins have diverged in sequence rendering a likely inactive hydrophobic
+  environment."]. Pairwise alignments (BLOSUM62, gap open 11, extend 1) to S. pombe Sod2 (Q9UQX0),
+  S. cerevisiae Sod2 (P00447) and E. coli SodA (P00448) agree that two of the four metal ligands are
+  replaced: Asp181 and His185 of S. pombe Sod2 align with Asn177 and Tyr181. A third ligand, His96,
+  is kept as His78. The fourth, His50, aligns with His45 in two of the three alignments and with a
+  gap in the other, so nothing is claimed for it.
+- **Origin of the fold.** The description used to say that the ribosome inherited the mS42/mS43 pair
+  from the bacterial ancestor of mitochondria. The structure paper proposes recruitment instead
+  [PMID:28154081 "This supports the idea that mitoribosomes have expanded their proteomes by
+  acquiring proteins from the mitochondrial matrix with the original functions of these proteins then
+  subsequently lost"], and the description now follows it.
+- **No study of this gene's role was found.** On 2026-12-24, PubMed searches for "SPBC3H7.04",
+  "O74379", "mS42 AND pombe" and "Rsm26 AND pombe", and a Europe PMC full-text search for
+  "SPBC3H7.04", returned nothing. The only data on the protein itself are localizations from
+  high-throughput screens listed in the UniProt record.
+- **The cytoplasm section above is also out of date.** SGD:S000002755 is MRP1 (mS43), not SOD2, and
+  GO places mitochondrion under cytoplasm. The review already carries the later decision: MODIFY to
+  GO:0005763.
+- UniProtKB:P10662, the source of UniProt's by-similarity statements for this protein, is
+  S. cerevisiae Mrp1 (mS43), the dimer partner of mS42. The yeast mS42 protein is Rsm26 (P47141).
