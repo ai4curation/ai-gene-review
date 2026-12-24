@@ -769,6 +769,20 @@ def check_best_practices_rules(
                         # its contradicting negation is consistent).
                         if annotation.get("negated"):
                             continue
+                        # A relation-only MODIFY (its only replacement is the
+                        # row's own term) corrects the gene-product-to-term
+                        # relation, e.g. GOA ``enables`` on a complex-level
+                        # activity that a subunit only ``contributes_to``. It
+                        # endorses the term, so it agrees with the kept rows
+                        # that carry the right relation and is not compared.
+                        if action == "MODIFY":
+                            replacement_ids = {
+                                r.get("id")
+                                for r in review.get("proposed_replacement_terms") or []
+                                if isinstance(r, dict)
+                            }
+                            if replacement_ids == {term_id}:
+                                continue
                         evidence_code = annotation.get("evidence_type", "unknown")
 
                         if term_id not in term_actions:

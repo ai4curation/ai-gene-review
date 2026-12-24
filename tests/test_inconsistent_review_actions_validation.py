@@ -256,3 +256,80 @@ def test_positive_rows_still_compared_when_a_negated_row_is_present():
     """Excluding NOT rows must not hide a real divergence among the positive rows."""
     report = _validate(_negated_rows_yaml("REMOVE", ["ACCEPT", "MARK_AS_OVER_ANNOTATED"]))
     assert _has_inconsistent_action_warning(report)
+
+
+def _relation_rows_yaml(rows: list[tuple[str, str, str, list[str] | None]]) -> dict:
+    """Rows on one complex-level term: (evidence, qualifier, action, replacement ids).
+
+    Models a subunit of a heteromeric enzyme (the SDHB / E. coli nuo* pattern):
+    the ``contributes_to`` rows are kept, and GOA's ``enables`` rows on the same
+    term get a relation-only MODIFY whose replacement is the same term.
+    """
+    term = {"id": "GO:0008137", "label": "NADH dehydrogenase (ubiquinone) activity"}
+    annotations = []
+    for i, (evidence, qualifier, action, replacement_ids) in enumerate(rows):
+        review: dict = {"action": action, "reason": "test"}
+        if replacement_ids is not None:
+            review["proposed_replacement_terms"] = [
+                {"id": rid, "label": "x"} for rid in replacement_ids
+            ]
+        annotations.append(
+            {
+                "term": dict(term),
+                "evidence_type": evidence,
+                "original_reference_id": f"PMID:{1000 + i}",
+                "qualifier": qualifier,
+                "review": review,
+            }
+        )
+    return {
+        "id": "Q12345",
+        "gene_symbol": "TEST",
+        "taxon": {"id": "NCBITaxon:562", "label": "Escherichia coli"},
+        "description": "Test gene",
+        "references": [
+            {"id": a["original_reference_id"], "title": "Paper"} for a in annotations
+        ],
+        "existing_annotations": annotations,
+    }
+
+
+def test_relation_only_modify_is_not_compared_with_kept_rows():
+    """A same-term MODIFY corrects the relation, not the term: it agrees with ACCEPT."""
+    report = _validate(
+        _relation_rows_yaml(
+            [
+                ("IDA", "contributes_to", "ACCEPT", None),
+                ("IEA", "enables", "MODIFY", ["GO:0008137"]),
+                ("IMP", "enables", "MODIFY", ["GO:0008137"]),
+            ]
+        )
+    )
+    assert not _has_inconsistent_action_warning(report)
+
+
+def test_term_changing_modify_still_warns():
+    """A MODIFY to a different term is a judgement on the term and is still compared."""
+    report = _validate(
+        _relation_rows_yaml(
+            [
+                ("IDA", "contributes_to", "ACCEPT", None),
+                ("IEA", "enables", "MODIFY", ["GO:0003954"]),
+            ]
+        )
+    )
+    assert _has_inconsistent_action_warning(report)
+
+
+def test_kept_rows_still_compared_beside_relation_only_modify():
+    """Setting relation-only MODIFY rows aside must not hide divergence among the rest."""
+    report = _validate(
+        _relation_rows_yaml(
+            [
+                ("IDA", "contributes_to", "ACCEPT", None),
+                ("IBA", "contributes_to", "MARK_AS_OVER_ANNOTATED", None),
+                ("IEA", "enables", "MODIFY", ["GO:0008137"]),
+            ]
+        )
+    )
+    assert _has_inconsistent_action_warning(report)
