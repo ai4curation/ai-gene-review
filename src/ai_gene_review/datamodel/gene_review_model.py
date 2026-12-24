@@ -4084,6 +4084,89 @@ class FamilyDescriptor(Descriptor):
     family_terms: Optional[list[Term]] = Field(default=None, description="""Multiple family-level ontology/database groundings when this descriptor intentionally abstracts over more than one family, such as a conserved role split across multiple PANTHER PTHR families. Use the inherited term slot for the ordinary single-family case.""", json_schema_extra = { "linkml_meta": {'domain_of': ['FamilyDescriptor']} })
     representative_members: Optional[list[GeneProductDescriptor]] = Field(default=None, description="""Representative concrete members used to orient the family. These are examples, not an exhaustive member list and not a claim that the module is limited to these proteins.""", json_schema_extra = { "linkml_meta": {'domain_of': ['FamilyDescriptor']} })
     ancestral_nodes: Optional[list[AncestralNodeDescriptor]] = Field(default=None, description="""PANTHER/PAINT ancestral node(s) at which the associated function is inferred to have arisen (or to have been present in the last common ancestor). Unlike representative_members, which only give orienting examples, an ancestral node makes a clade-level evolutionary claim: extant descendants are inferred to retain the function unless there is evidence of divergence, neofunctionalization, or loss of key residues.""", json_schema_extra = { "linkml_meta": {'domain_of': ['FamilyDescriptor']} })
+    clade_nodes: Optional[list[CladeNodeDescriptor]] = Field(default=None, description="""PANTHER tree node(s) whose descendants are the proteins this descriptor means. Several nodes are read as a union. Use this when no single subfamily covers the intended ortholog group (PANTHER may split one group between subfamilies of the same name) or when the group is wider or narrower than any subfamily. A clade node only delimits membership: it makes no claim that a function arose at the node, and needs no PAINT IBD. The descriptor must also name the PANTHER family (in term or family_terms) whose tree the node belongs to, and keep its representative_members, which must sit below the node.""", json_schema_extra = { "linkml_meta": {'domain_of': ['FamilyDescriptor']} })
+    preferred_term: str = Field(default=..., json_schema_extra = { "linkml_meta": {'domain_of': ['Descriptor']} })
+    description: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['GeneReview',
+                       'AlternativeRecordEvidence',
+                       'AlternativeProduct',
+                       'GeneModelIssue',
+                       'GeneModelComponent',
+                       'FunctionalIsoform',
+                       'Term',
+                       'Descriptor',
+                       'ModuleReview',
+                       'ExecutableModel',
+                       'ModelScenario',
+                       'ModuleNode',
+                       'GoCamAssociation',
+                       'GoCamReview',
+                       'ParticipantSelector',
+                       'ModuleConnection',
+                       'CoreFunction',
+                       'Experiment',
+                       'RuleReview',
+                       'CuratedRule',
+                       'PredictionReview']} })
+    term: Optional[Term] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['Descriptor', 'ExistingAnnotation', 'AnnotationExtension']} })
+    evidence: Optional[list[EvidenceItem]] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['ReferenceProteomeAssessment',
+                       'AlternativeRecord',
+                       'Descriptor',
+                       'ComplexUnit',
+                       'ModuleReview',
+                       'ExecutableModel',
+                       'ModelScenario',
+                       'ModuleNode',
+                       'ModulePart',
+                       'ModuleVariantSet',
+                       'ModuleAnnoton',
+                       'GoCamAssociation',
+                       'GoCamActivityReview',
+                       'ParticipantSelector',
+                       'ModuleContext',
+                       'ModuleConnection',
+                       'PaintLoss',
+                       'BiologicalUnit',
+                       'RuleReviewCorrection']} })
+    notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
+                       'Descriptor',
+                       'ComplexUnit',
+                       'ModuleReview',
+                       'ExecutableModel',
+                       'ModuleNode',
+                       'Conformance',
+                       'ModulePart',
+                       'ModuleVariantSet',
+                       'ModuleAnnoton',
+                       'GoCamAssociation',
+                       'Decomposition',
+                       'ModuleAssociation',
+                       'GoCamReview',
+                       'GoCamActivityReview',
+                       'ParticipantSelector',
+                       'ModuleContext',
+                       'ModuleConnection',
+                       'BiologicalMeaningAssessment',
+                       'BiologicalUnit',
+                       'RuleConditionSet',
+                       'RuleAnnotationAssessment',
+                       'CuratedRule',
+                       'CuratedRuleConditionSet',
+                       'CuratedRuleCondition',
+                       'ReplacedAnnotationSource',
+                       'CuratedRuleValidationRun',
+                       'ParsimonyAssessment',
+                       'LiteratureSupportAssessment',
+                       'ConditionOverlapAssessment',
+                       'GOSpecificityAssessment',
+                       'TaxonomicScopeAssessment']} })
+
+
+class CladeNodeDescriptor(Descriptor):
+    """
+    A PANTHER tree node (a PTN identifier, e.g. PANTHER:PTN001252392) used to delimit a clade: the extant proteins below the node. It states membership only. Unlike an AncestralNodeDescriptor it does not say that a function arose at, or was present in, the ancestor the node represents. PTN identifiers are designed to carry forward between PANTHER releases, which subfamily identifiers do not. Use the description to say what the clade covers and what it leaves out.
+    """
+    linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://ai4curation.io/ai-gene-review'})
+
     preferred_term: str = Field(default=..., json_schema_extra = { "linkml_meta": {'domain_of': ['Descriptor']} })
     description: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['GeneReview',
                        'AlternativeRecordEvidence',
@@ -8429,6 +8512,7 @@ ChemicalEntityDescriptor.model_rebuild()
 GeneDescriptor.model_rebuild()
 GeneProductDescriptor.model_rebuild()
 FamilyDescriptor.model_rebuild()
+CladeNodeDescriptor.model_rebuild()
 AncestralNodeDescriptor.model_rebuild()
 DomainDescriptor.model_rebuild()
 CellularComponentDescriptor.model_rebuild()

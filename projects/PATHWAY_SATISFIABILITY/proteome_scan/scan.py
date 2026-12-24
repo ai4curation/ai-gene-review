@@ -10,7 +10,10 @@ A step (atom) is scored against one proteome at four levels, best first:
 * ``function``      - a protein is annotated to a required GO molecular function or
   an is_a/part_of descendant;
 * ``selector``      - a protein carries a family or domain selector of the step,
-  exactly as the module states it (a PANTHER family or subfamily, InterPro, NCBIfam, Pfam);
+  exactly as the module states it (a PANTHER family or subfamily, InterPro, NCBIfam, Pfam),
+  or is a leaf below one of the step's ``clade_nodes`` in the PANTHER family tree. A
+  clade node can only find proteins of a genome PANTHER includes; the tree is the one
+  the PANTHER API serves on the day, and its release is written to the output;
 * ``parent_family`` - the step selects a PANTHER subfamily and a protein is in the
   same family but another subfamily.
 
@@ -66,11 +69,18 @@ import re
 import urllib.parse
 import urllib.request
 from collections import Counter, defaultdict
+from collections.abc import Callable
 from dataclasses import dataclass, field
 from pathlib import Path
 
 import yaml
 
+from ai_gene_review.etl.panther_trees import (
+    TREE_URL,
+    compact_tree,
+    leaves_below,
+    served_release,
+)
 from ai_gene_review.module_logic import (
     Atom,
     Circuit,
@@ -84,6 +94,7 @@ UNIPROT = "https://rest.uniprot.org"
 GO_OBO = "https://purl.obolibrary.org/obo/go/go-basic.obo"
 CACHE = Path(".cache/proteome_scan")
 FIELDS = "accession,reviewed,gene_primary,gene_oln,protein_name,go_id,xref_panther,xref_interpro,xref_ncbifam,xref_pfam"
+PANTHER_FAMILY = re.compile(r"^PANTHER:(PTHR\d+)")
 BINOMIAL = re.compile(r"^[A-Z][a-z]+ [a-z]")
 #: Selector prefixes a UniProt protein table can answer; RFAM and PANTHER PTN nodes are not.
 INDEXED = ("PANTHER:PTHR", "InterPro:", "NCBIfam:", "Pfam:")
@@ -96,7 +107,9 @@ def cached(name: str, url: str) -> str:
     path = CACHE / name
     if not path.exists():
         CACHE.mkdir(parents=True, exist_ok=True)
-        with urllib.request.urlopen(url, timeout=600) as resp:
+        # PANTHER refuses urllib's default agent.
+        request = urllib.request.Request(url, headers={"User-Agent": "module-proteome-scan"})
+        with urllib.request.urlopen(request, timeout=600) as resp:
             path.write_bytes(resp.read())
     return path.read_text()
 
@@ -121,6 +134,31 @@ def go_descendants() -> tuple[dict[str, set[str]], dict[str, str], dict[str, str
             elif line.startswith("relationship: part_of "):
                 children[line[22:32]].add(term)
     return children, alt, labels
+
+
+class Trees:
+    """PANTHER family trees as the API serves them today, cached; ``releases`` records what was served."""
+
+    def __init__(self) -> None:
+        self.releases: set[str] = set()
+        self._trees: dict[str, dict] = {}
+
+    def __call__(self, family: str) -> dict:
+        if family not in self._trees:
+            payload = json.loads(cached(f"tree-{family}.json", f"{TREE_URL}?family={family}"))
+            self.releases.add(served_release(payload) or "unknown")
+            self._trees[family] = compact_tree(payload)
+        return self._trees[family]
+
+
+def clade_members(tree: dict, node: str) -> set[str]:
+    """UniProt accessions of the leaves at or below ``node``.
+
+    >>> tree = {"leaves": {"PTN3": {"uniprot": "P1"}, "PTN4": {"uniprot": ""}}, "under": {"PTN1": ["PTN3", "PTN4"]}}
+    >>> clade_members(tree, "PTN1"), clade_members(tree, "PTN9")
+    ({'P1'}, set())
+    """
+    return {acc for leaf in leaves_below(tree, node) if (acc := tree["leaves"][leaf].get("uniprot"))}
 
 
 def closure(term: str, children: dict[str, set[str]]) -> set[str]:
@@ -185,8 +223,14 @@ def load_proteome(upid: str) -> Proteome:
 class Oracle:
     """Score atoms against one proteome; results are cached per atom."""
 
-    def __init__(self, proteome: Proteome, children: dict[str, set[str]], alt: dict[str, str]):
-        self.proteome, self.children, self.alt = proteome, children, alt
+    def __init__(
+        self,
+        proteome: Proteome,
+        children: dict[str, set[str]],
+        alt: dict[str, str],
+        trees: Callable[[str], dict] | None = None,
+    ):
+        self.proteome, self.children, self.alt, self.trees = proteome, children, alt, trees
         self._closures: dict[str, set[str]] = {}
         self._scores: dict[Atom, dict[str, set[str]]] = {}
 
@@ -211,6 +255,12 @@ class Oracle:
                 if selector.startswith("PANTHER:PTHR") and ":SF" in selector:
                     parent = selector.rpartition(":SF")[0]
                     support["parent_family"] |= self.proteome.by_selector.get(parent, set())
+            if self.trees and atom.clade_node_ids:
+                families = {m.group(1) for s in atom.family_ids if (m := PANTHER_FAMILY.match(s))}
+                for family in sorted(families):
+                    for node in atom.clade_node_ids:
+                        members = clade_members(self.trees(family), node.split(":", 1)[1])
+                        support["selector"] |= members & self.proteome.proteins.keys()
             support["parent_family"] -= support["selector"]
             self._scores[atom] = support
         return self._scores[atom]
@@ -227,7 +277,8 @@ class Oracle:
     def evaluable(self, atom: Atom) -> bool:
         """True when this proteome could show the step present or absent."""
         selectors = (*atom.family_ids, *atom.domain_ids)
-        return bool(atom.function_ids or self.score(atom)["named"] or any(s.startswith(INDEXED) for s in selectors))
+        indexed = any(s.startswith(INDEXED) for s in selectors)
+        return bool(atom.function_ids or self.score(atom)["named"] or indexed or self.score(atom)["selector"])
 
 
 def scope(doc: dict, lineage: set[str]) -> str:
@@ -339,10 +390,12 @@ def scan_module(circuit: Circuit, oracle: Oracle, labels: dict[str, str], max_ga
     return result
 
 
-def scan(upid: str, modules: list[tuple[str, dict, Circuit]], go, max_gaps: int, min_fraction: float) -> dict:
+def scan(
+    upid: str, modules: list[tuple[str, dict, Circuit]], go, max_gaps: int, min_fraction: float, trees: Trees | None = None
+) -> dict:
     children, alt, labels = go
     proteome = load_proteome(upid)
-    oracle = Oracle(proteome, children, alt)
+    oracle = Oracle(proteome, children, alt, trees)
     results = {}
     for stem, doc, circuit in modules:
         entry = {"scope": scope(doc, proteome.lineage), **scan_module(circuit, oracle, labels, max_gaps, min_fraction)}
@@ -359,6 +412,7 @@ def scan(upid: str, modules: list[tuple[str, dict, Circuit]], go, max_gaps: int,
         "reviewed": sum(p["reviewed"] for p in proteins),
         "with_go": len(set().union(*proteome.by_go.values())) if proteome.by_go else 0,
         "with_panther": len(set().union(*(v for k, v in proteome.by_selector.items() if k.startswith("PANTHER:")), set())),
+        "panther_tree_releases": sorted(trees.releases) if trees else [],
         "status_by_scope": {s: dict(c) for s, c in sorted(counts.items())},
         # Detail only where a curator has something to act on: in-scope modules with a hole or a gap.
         "modules": {
@@ -383,8 +437,9 @@ def main(argv: list[str] | None = None) -> int:
     for path in sorted(args.modules.glob("*.yaml")):
         modules.append((path.stem, yaml.safe_load(path.read_text()), compile_module_file(path)))
     args.output.mkdir(parents=True, exist_ok=True)
+    trees = Trees()
     for upid in args.upids:
-        report = scan(upid, modules, go, args.max_gaps, args.min_fraction)
+        report = scan(upid, modules, go, args.max_gaps, args.min_fraction, trees)
         (args.output / f"{upid}.yaml").write_text(yaml.safe_dump(report, sort_keys=False, width=200))
         print(upid, report["organism"], report["proteins"], report["status_by_scope"])
     return 0
