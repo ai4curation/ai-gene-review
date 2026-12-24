@@ -143,11 +143,19 @@ and a suggested experiment.
 `GO:0009506` plasmodesma is an HDA row from the plasmodesmal proteome [PMID:21533090]. That
 fraction cannot separate a plasmodesma-resident protein from an abundant plasma-membrane receptor
 kinase, because "The pore is lined by plasma membrane (PM) that is continuous between adjacent
-cells", and the PD-proteome "still has a significant number (35%) of putative \ncytoplasmic
-contaminants". The authors validated only a subset by imaging — "From 15 candidates we \nidentified
-three receptor-like kinases, a tetraspanin and a protein of unknown \nfunction as novel potential
-plasmodesmal proteins" — and PEPR1 was not among the imaged candidates. Marked over-annotated, with
-the real location (plasma membrane) kept from four independent rows.
+cells", and the PD-proteome "still has a significant number (35%) of putative cytoplasmic
+contaminants". The authors did image a set of candidates, and that imaging is *not* evidence
+against the annotation: "Genes for six RLKs and the β1-3 glucanase were cloned and expressed",
+and of those, "Of the six RLKs, three showed uniform labelling of the PM" while "a punctate
+pattern of fluorescence, often combined with PM labelling, was identified for three of the RLKs:
+At1gG56145, At4g21380, and At5g24010" — so half the receptor-like kinases tested did target
+plasmodesmata, and the authors read that as plasmodesmal membranes being rich in receptor-like
+functions. The "From 15 candidates we identified three receptor-like kinases, a tetraspanin and a
+protein of unknown function as novel potential plasmodesmal proteins" abstract sentence counts the
+six RLKs plus the glucanase plus "A random selection of eight candidates", so fifteen is not the
+RLK denominator. What the row lacks is evidence about PEPR1 itself, which was never imaged. Marked
+over-annotated on that ground plus the two fraction caveats, with the real location (plasma
+membrane) kept from four independent rows.
 
 ## Ontology notes
 
