@@ -149,3 +149,18 @@ No UNDECIDED or PENDING rows remain in the EIN2 review.
 - A TM6 methionine residue claim was tried and withdrawn: the positions did not resolve against
   the real sequences and the residue validator rejected them. The observation stays in
   `interpro/panther/PTHR11706/PTHR11706-bioinformatics/RESULTS.md` as an alignment-column note.
+
+## 2026-12-24 — corrections to the entries above
+
+Two statements in the 2026-09-11 entry above were reversed by later work and are left in
+place as the record of what was thought then:
+
+- The mRNA/P-body rows are no longer MODIFY. Both `GO:0003729` rows are ACCEPT on their own
+  interactome-capture evidence, and the 3'-UTR specificity is a NEW `GO:0003730` row citing
+  PMID:26496607, which is the paper that demonstrates it.
+- The PMID:25843012 cytoplasm row is no longer UNDECIDED; it is TOO_GENERAL under
+  `projects/CYTOPLASM.md`, since this review asserts the ER membrane location that entails it.
+
+A quote on the PMID:27729395 row was also replaced: it had begun after the negation in
+"As no prior experimental RNA binding evidence exists...", so the fragment read as asserting
+the opposite of the source. It now quotes the capture sentence instead.
