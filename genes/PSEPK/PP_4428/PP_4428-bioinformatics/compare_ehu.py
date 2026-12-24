@@ -61,6 +61,17 @@ def main():
             print(f"{gene} ({target}) vs {name} ({donor}): {counts.identities} identical "
                   f"of {counts.identities + counts.mismatches} aligned residue pairs, score {aln.score:.1f}.")
 
+            if gene == "PP_4426" and name == "EhuD":
+                # The EhuD sequence contains one EAA motif in the type-1 permease domain.
+                donor_seq = proteins[donor]
+                assert donor_seq.count("EAA") == 1
+                start = donor_seq.index("EAA")
+                target_indices = [i for i, j in aln.indices.T if start <= j < start + 3]
+                assert len(target_indices) == 3 and min(target_indices) >= 0
+                assert target_indices == list(range(target_indices[0], target_indices[0] + 3))
+                first = target_indices[0]
+                print(f"EhuD {start + 1}–{start + 3} {donor_seq[start:start + 3]} aligns to "
+                      f"PP_4426 {first + 1}–{first + 3} {proteins[target][first:first + 3]}.")
 
     receptor = aligner.align(proteins["Q88EM6"], proteins["Q92WC8"])[0]
     for pdb, ligand in [("2Q88", "4CS"), ("2Q89", "6CS")]:

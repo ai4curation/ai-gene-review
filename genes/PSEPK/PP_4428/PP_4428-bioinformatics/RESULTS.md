@@ -16,6 +16,7 @@ Q92WC6 220 a4e4e1e49de8775c28ce4acdd05b6ec297c063ff110189865e6d11040df7191f
 Q92WC7 219 15b855b58635546f0eac3838be48ae8158280402bf1622efcadc228d2f6090b7
 Q92WC8 283 415104208e8d2a63910ce0c023741bdb17727db2adba8e10cd55fc5b1d84456a
 PP_4426 (Q88EM8) vs EhuD (Q92WC6): 105 identical of 217 aligned residue pairs, score 555.0.
+EhuD 120–122 EAA aligns to PP_4426 121–123 EAV.
 PP_4426 (Q88EM8) vs EhuC (Q92WC7): 79 identical of 213 aligned residue pairs, score 306.0.
 PP_4427 (Q88EM7) vs EhuD (Q92WC6): 65 identical of 213 aligned residue pairs, score 269.5.
 PP_4427 (Q88EM7) vs EhuC (Q92WC7): 105 identical of 216 aligned residue pairs, score 490.5.
@@ -31,3 +32,9 @@ The PP_4426 graft PTN001255433 is the Streptomyces coelicolor SCO2830 leaf (Q9RD
 ## Receptor location
 
 The ARBA00027128 branch matching PP_4428 uses IPR001638, PTHR35936 and the Pseudomonadati lineage to assign extracellular region. QuickGO places GO:0030288 under GO:0042597 by is_a and GO:0042597 under GO:0005576 by part_of. The native export signal spans residues 1–29. The mature solute-binding domain and its association with the two inner-membrane permeases support a periplasmic receptor. Jebbar et al. assign the corresponding periplasmic binding role to the S. meliloti EhuB protein. [UniProt ARBA rule](https://rest.uniprot.org/arba/ARBA00027128.json) · [QuickGO path](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO%3A0030288/paths/GO%3A0005576?relations=is_a,part_of) · [Jebbar et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC545623/)
+
+RefSeq assigns GO:0030288 to PP_4428 (WP_010955136.1) and names PP_4425, PP_4426, PP_4427 and PP_4428 as EhuA, EhuD, EhuC and EhuB, respectively. The RefSeq naming evidence lists the same TIGR profiles found in the UniProt records, so the agreement is between sequence annotations. [RefSeq protein assignments](../../../../projects/REFSEQ_GO/results/PSEPK/ncbi_proteins.tsv)
+
+## PP_4426 coupling motif
+
+The type-1 permease EAA motif lies in a cytoplasmic loop implicated in ATPase interaction. The alignment preserves the glutamate and first alanine of the S. meliloti EhuD motif in PP_4426. Val123 occupies the position of the second alanine. PRU00441 flags a feature-propagation criterion in PP_4426 without naming the residue. The comparison identifies a candidate difference and leaves physical coupling to PP_4425 untested. [PROSITE domain documentation](https://prosite.expasy.org/PDOC00364) · [ProRule PRU00441](https://prosite.expasy.org/rule/PRU00441)
