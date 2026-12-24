@@ -785,7 +785,7 @@ validators.
   co-receptor-binding IPI was identified as the mouse hemojuvelin (RGMC) ortholog.
 - BMP/GDF ligand reviews, batch 10 (#9531): BMP3, BMP5, GDF1, GDF5, GDF6, GDF9, BMP15, GDF10.
   Uniform GO:0008083 growth-factor-activity batch rule (KEEP_AS_NON_CORE for genuine mitogens,
-  MARK_AS_OVER_ANNOTATED for the non-mitogenic/antagonistic BMP3 and GDF10); GDF6 apoptosis
+  MARK_AS_OVER_ANNOTATED for the non-mitogenic/antagonistic BMP3, GDF1 and GDF10); GDF6 apoptosis
   rows MODIFYed to the negative-regulation children (GO:0043066, GO:0043524); BMP15's NEW
   BMP-signaling row re-cited to Moore 2003 (PMID:12419820) and Otsuka 2000 (PMID:10998422).
 - Module revisions: `fgfr_signaling` ligand steps moved from FGFR binding to growth factor
@@ -900,7 +900,11 @@ validators.
    - Done in batches 8-10 (#9009, #9503, #9531): the other EGFR ligands (TGFA, HBEGF, BTC, AREG,
      EPGN), PDGFC, PDGFD, TGFB2, TGFB3 (batch 8), and the TGF-beta superfamily — BMP2, BMP3,
      BMP5, BMP7, BMP15, GDF1, GDF5, GDF6, GDF9, GDF10, GDF11, GDF15, MSTN, INHBB, NODAL, NRG4
-     (batches 9-10). Every EGFR, PDGF and TGF-beta-superfamily ligand in scope now has a review.
+     (batches 9-10). This clears the EGFR and PDGF ligand queues and the TGF-beta-superfamily
+     ligands these batches named; it is not the whole superfamily. Still unreviewed (no gene
+     folder): GDF3, GDF7, BMP8A, BMP8B, LEFTY1, LEFTY2, INHA, INHBC, INHBE. Reviewed but not yet
+     in this project's scope (no LIGANDS_IN_SIGNALING reference, not in the frontmatter): AMH,
+     INHBA, GDF2, BMP6, BMP10, BMP4. A later pass should treat the superfamily as open, not closed.
    - **Parent-vs-child replacement, as in #8097.** The TGF-beta superfamily reviews keep the
      parent GO:0048018 on receptor-binding rows and assert the specific child (cytokine activity
      GO:0005125) on the gene's own core rows. The open question — whether the binding row should
@@ -921,8 +925,10 @@ validators.
      carve-out remains a proposal for curator sign-off; BMP2 and BMP7 each carry one intentional
      GO:0070700 action-consistency warning as a result.
    - **Follow-ups opened by the reviews (non-blocking, for a later pass):** BMP4 (already merged)
-     carries the same Q7TQ32 IPI tuple as BMP2 and correctly calls it HJV, but without the
-     mouse-ortholog species label the BMP2 fix added; and TGFB2's two GO:0031093
+     carries the same Q7TQ32 IPI tuple as BMP2 and names mouse HJV in its summary, but lacks the
+     accession-level mapping the BMP2 fix added (Q7TQ32 = RGMC_MOUSE, human HJV Q6ZVN8 on the
+     sibling row), and its row is UNDECIDED rather than the carve-out KEEP_AS_NON_CORE; and
+     TGFB2's two GO:0031093
      platelet-alpha-granule-lumen rows are unsupported and should gain the "no primary
      publication is attached" disclaimer clause the file's other electronic rows carry (do not
      quote Reactome R-HSA-481007, whose summary is generic "growth factors").
