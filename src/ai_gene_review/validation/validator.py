@@ -747,6 +747,7 @@ def check_best_practices_rules(
             )
 
     # Check for review-term-consistency: all annotations to the same term should have the same action
+    RELATION_ONLY_MODIFY = "MODIFY (relation only)"
     if "existing_annotations" in data and data["existing_annotations"]:
         # Build a map from term ID to list of (index, action, evidence_code) tuples
         term_actions: Dict[str, List[Tuple[int, str, str]]] = {}
@@ -786,7 +787,7 @@ def check_best_practices_rules(
                             }
                             if replacement_ids == {term_id}:
                                 relation_only.setdefault(term_id, []).append(
-                                    (i, action, evidence_code)
+                                    (i, RELATION_ONLY_MODIFY, evidence_code)
                                 )
                                 continue
 
@@ -797,7 +798,9 @@ def check_best_practices_rules(
         # A relation-only MODIFY agrees with rows that keep the term (ACCEPT,
         # KEEP_AS_NON_CORE, NEW) but conflicts with a row that doubts it
         # (REMOVE, MARK_AS_OVER_ANNOTATED, TOO_GENERAL, UNDECIDED, or a MODIFY
-        # to another term), so in that case it rejoins the comparison.
+        # to another term), so in that case it rejoins the comparison. It
+        # rejoins under its own label, so that it differs from a MODIFY that
+        # moves another row off the term.
         term_keeping_actions = {"ACCEPT", "KEEP_AS_NON_CORE", "NEW"}
         for term_id, held_back in relation_only.items():
             others = term_actions.get(term_id, [])

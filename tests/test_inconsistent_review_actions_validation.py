@@ -358,14 +358,35 @@ def test_relation_only_modify_still_conflicts_with_a_row_doubting_the_term(denyi
     assert _has_inconsistent_action_warning(report)
 
 
-def test_relation_only_modify_agrees_with_non_core_and_new_rows():
+@pytest.mark.parametrize("keeping_action", ["KEEP_AS_NON_CORE", "NEW"])
+def test_relation_only_modify_agrees_with_non_core_and_new_rows(keeping_action):
     """KEEP_AS_NON_CORE and NEW also keep the term, so they agree with the MODIFY."""
+    yaml_data = _relation_rows_yaml(
+        [
+            ("IDA", "contributes_to", keeping_action, None),
+            ("IEA", "enables", "MODIFY", ["GO:0008137"]),
+        ]
+    )
+    if keeping_action == "NEW":
+        yaml_data["existing_annotations"][0]["review"]["supported_by"] = [
+            {"reference_id": "PMID:1000", "supporting_text": "Paper"}
+        ]
+    report = _validate(yaml_data)
+    assert not _has_inconsistent_action_warning(report)
+
+
+def test_relation_only_modify_conflicts_with_a_modify_to_another_term():
+    """Moving one row off the term while endorsing it on another is a contradiction.
+
+    Both rows carry the action MODIFY, so they must be told apart by what the
+    MODIFY does, not by the action name alone.
+    """
     report = _validate(
         _relation_rows_yaml(
             [
-                ("IDA", "contributes_to", "KEEP_AS_NON_CORE", None),
+                ("IDA", "contributes_to", "MODIFY", ["GO:0003954"]),
                 ("IEA", "enables", "MODIFY", ["GO:0008137"]),
             ]
         )
     )
-    assert not _has_inconsistent_action_warning(report)
+    assert _has_inconsistent_action_warning(report)

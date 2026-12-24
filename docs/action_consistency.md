@@ -155,7 +155,8 @@ Rhea-derived rows on heteromeric enzymes). It therefore agrees with ACCEPT,
 KEEP_AS_NON_CORE and NEW rows on the same term and is not compared with them. When
 another row on the term doubts it (REMOVE, MARK_AS_OVER_ANNOTATED, TOO_GENERAL,
 UNDECIDED, or a MODIFY to a different term), the relation-only row rejoins the
-comparison and the conflict is reported.
+comparison under its own label, `MODIFY (relation only)`, so the conflict is reported
+even against a MODIFY that moves another row off the term.
 
 ### Known limitations
 

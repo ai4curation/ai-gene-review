@@ -168,7 +168,7 @@ validate-rhea-mappings:
 	uv run python projects/RHEA/sssom_to_terms.py projects/RHEA/rhea2go.sssom.yaml -o projects/RHEA/rhea2go.terms.yaml
 	uv run linkml-term-validator validate-data projects/RHEA/rhea2go.terms.yaml -s src/ai_gene_review/schema/rhea_go_mapping.yaml -t RHEAGOMappingSet --labels -c conf/oak_config.yaml
 
-# Audit RHEA mappings on proposed GO terms across all gene reviews against each other and the
+# Audit RHEA mappings on proposed GO terms across all gene reviews and modules against each other and the
 # staged rhea2go set: inverted broadMatch (ERROR), duplicate requests for one reaction, proposals
 # for reactions already mapped, staged NoTermFound rows with no request or a different predicate.
 audit-rhea-review-mappings *ARGS:
