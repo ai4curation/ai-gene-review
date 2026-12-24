@@ -8,7 +8,7 @@ A second interaction study mapped the ESS2–FRA10AC1 contact and localized tagg
 
 ## Transcriptional activity
 
-In human cells, ESS2 enhanced transcription factor reporter activity. ESS2 depletion reduced p65 and CHD1 recruitment to the TNF promoter in PC3 cells (PMID:37524814). The human experiments leave open whether splicing contributes to the transcriptional response. Mouse Ess2 residues 1–200 associated with Rorγ/γt without detectable snRNA association. Ess2 depletion in mouse 68-41 T-cell hybridoma cells disrupted the association between Ror proteins and spliceosomes (PMID:29454968). RNA co-immunoprecipitation alone cannot establish direct snRNA binding. The QuickGO exact-term check on 23 December 2026 found GO:0003713 for human NCOA1, NCOA2 and CREBBP and no existing row for ESS2. The production GO-CAM index had no Q96DF8 entry.
+In human cells, ESS2 enhanced transcription factor reporter activity. ESS2 depletion reduced p65 and CHD1 recruitment to the TNF promoter in PC3 cells (PMID:37524814). The human experiments leave open whether splicing contributes to the transcriptional response. The mouse Ess2 N-terminal fragment associated with Rorγ/γt without detectable snRNA association. The abstract describes residues 1–200, while the Plasmids section lists a 1–202 Ess2-EGFP construct (PMID:29454968). Ess2 depletion in mouse 68-41 T-cell hybridoma cells disrupted the association between Ror proteins and spliceosomes (PMID:29454968). RNA co-immunoprecipitation alone cannot establish direct snRNA binding. The QuickGO exact-term check on 23 December 2026 found GO:0003713 for human NCOA1, NCOA2 and CREBBP and no existing row for ESS2. The production GO-CAM index had no Q96DF8 entry.
 
 ## Family evidence and source coverage
 
