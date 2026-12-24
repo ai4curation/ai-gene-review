@@ -17,3 +17,9 @@ Rozen et al., *Cell Reports* (2015), PMID:26456823, PMC5724754. Figure 4 and the
 The upper plot is labelled “Cytoplasm”. Its cyan CSNAP-Cer curve is present alongside purple Cer-CSN3. The lower nuclear plot uses the same colour key.
 
 [Figure 4B image](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c163/5724754/617bb92958d4/emss-75026-f004.jpg)
+
+**Figure 2C, native HEK293 gel filtration.** The same antibody detected both isoforms. The authors report the elution profiles in the Results.
+
+> Western blot analysis indicated that CSNAP displays an elution profile similar to those of CSN1, CSN3, and CSN8, while Myeov2-L elutes at lower molecular weight fractions (Fig. 2C), supporting our premise that Myeov2-L is not part of the CSN complex.
+
+[Primary article, Figure 2 and Results](https://pmc.ncbi.nlm.nih.gov/articles/PMC5724754/#F2)
