@@ -6,17 +6,21 @@ process credited to "CRL4" belongs to a particular DCAF-defined complex, not to 
 substrate-specific process rows are kept as non-core with that stated, while the scaffold, complex,
 ubiquitination and catabolism rows are core.
 
-## Source defects filed (5, all WRONG_REFERENCE)
+## Source defects filed (4, all WRONG_REFERENCE)
 
-**PMID:11027288 — three rows, cause SPECULATION_AS_ASSERTION, PROBABLE, requested_change CHECK.**
+**PMID:11027288 — two rows, cause SPECULATION_AS_ASSERTION, PROBABLE, requested_change CHECK.**
 The paper is "The CUL1 C-terminal sequence and ROC1 are required for efficient nuclear accumulation, NEDD8
-modification, and ubiquitin ligase activity of **CUL1**". The cached record contains **no occurrence of
-CUL4 or cullin-4**; its only reach beyond CUL1 is the closing speculation that the pathway "may be commonly
-utilized for the assembly of other cullin ligases". Three CUL4A IDA rows cite it: nucleus (is_active_in),
-ubiquitin protein ligase binding, and positive regulation of protein catabolic process. All three claims
-are independently supported for CUL4A (PMID:10585395, PMID:16964240, PMID:20870715), so the rows are kept
-and the defect asks for the citation to be checked rather than the rows deleted. Only the abstract is
-cached, hence PROBABLE rather than CONFIRMED.
+modification, and ubiquitin ligase activity of **CUL1**". Its full text is cached and was read. Every ROC1
+binding, neddylation and ligase experiment uses CUL1. The one CUL4A experiment is a localization assay on
+**mouse** CUL4A (mCUL4A L739A/I740A): wild-type mCUL4A is predominantly nuclear and the C-terminal mutant
+accumulates there less (data not shown). Three CUL4A IDA rows cite the paper. The nucleus (is_active_in) row
+is supported by that experiment, with a species caveat, so it carries no defect (an earlier draft filed one
+on the wrong premise that only the abstract was cached). The ubiquitin protein ligase binding and positive
+regulation of protein catabolic process rows have no CUL4A experiment behind them; their reach beyond CUL1 is
+a cited background remark that ROC1/ROC2 bind all cullins and the closing speculation that the pathway "may
+be commonly utilized for the assembly of other cullin ligases". Both claims are independently supported for
+CUL4A (PMID:16964240, PMID:20870715), so the rows are kept and the defects ask for the citation to be checked.
+PROBABLE rather than CONFIRMED because the data-not-shown panels could not be inspected.
 
 **PMID:8681378 — two rows, cause SCOPE_OVER_REACH, PROBABLE, requested_change CHECK.**
 "cul-1 is required for cell cycle exit in *C. elegans* and identifies a novel gene family." Two PINC TAS
@@ -60,7 +64,8 @@ apoptosis claim has no human CRL4 support in this set.
   family tree; none is overruled and each reason says so.
 - reactome.org is unreachable, so the 36 Reactome reactions could not be read; their titles are placeholders
   built from the stable identifiers and their reference_reviews are UNVERIFIED (the BTRC precedent).
-- Full text is cached for 30 of 61 PMIDs; the rest were reviewed from abstracts, stated per reference.
-  PMID:34595758 could not be fetched from PMC (HTTP 429) and is abstract-only.
+- The repository cache holds full text for 22 of 61 PMIDs; the others rest on abstracts, stated per
+  reference. (An earlier draft labelled three full-text papers abstract-only and nine abstract-only
+  papers full text; the per-reference labels now match each file's full_text_available.)
 - No CUL4A/CUL4B separation-of-function evidence exists in this set for most rows; this is the first
   suggested question.

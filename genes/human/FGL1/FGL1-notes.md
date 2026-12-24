@@ -22,9 +22,12 @@ The receptor is unknown, which the term does not require; it is raised in `sugge
 
 ## Plasma membrane row
 
-`GO:0005886` `is_active_in` (IDA, PMID:40101708) is kept as non-core with an explicit caveat: FGL1 is
-secreted and is not a membrane constituent. Read as "the activity is exercised on LAG3 at the T cell
-surface" the row is true, which is why it is kept rather than removed.
+`GO:0005886` `is_active_in` (IDA, PMID:40101708) is modified to `GO:0009897` external side of plasma
+membrane. FGL1 is secreted and has no anchor of its own, but the paper's abstract reports that
+membrane-bound, not soluble, FGL1 triggers LAG3 ubiquitination; a membrane-bound ligand engaging a receptor
+on another cell sits on the outer leaflet, so the row's own evidence resolves the side. The abstract does not
+say how the membrane-bound form was tethered, so the replacement is not a core location; the core location
+stays extracellular region.
 
 ## Not checked
 
