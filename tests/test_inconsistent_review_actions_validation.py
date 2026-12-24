@@ -23,6 +23,7 @@ PMIDs → no warning. Every other configuration still warns.
 from pathlib import Path
 import tempfile
 
+import pytest
 import yaml
 
 from ai_gene_review.validation import validate_gene_review
@@ -333,3 +334,38 @@ def test_kept_rows_still_compared_beside_relation_only_modify():
         )
     )
     assert _has_inconsistent_action_warning(report)
+
+
+@pytest.mark.parametrize(
+    "denying_action", ["MARK_AS_OVER_ANNOTATED", "TOO_GENERAL", "UNDECIDED", "REMOVE"]
+)
+def test_relation_only_modify_still_conflicts_with_a_row_doubting_the_term(denying_action):
+    """A relation-only MODIFY endorses the term, so a row doubting it is a real conflict.
+
+    Both rows cite one paper: a REMOVE anchored to a paper no kept row cites is
+    exempt from this check for an unrelated reason (a citation-specific rejection).
+    """
+    yaml_data = _relation_rows_yaml(
+        [
+            ("IDA", "contributes_to", denying_action, None),
+            ("IEA", "enables", "MODIFY", ["GO:0008137"]),
+        ]
+    )
+    for annotation in yaml_data["existing_annotations"]:
+        annotation["original_reference_id"] = "PMID:1000"
+    yaml_data["references"] = yaml_data["references"][:1]
+    report = _validate(yaml_data)
+    assert _has_inconsistent_action_warning(report)
+
+
+def test_relation_only_modify_agrees_with_non_core_and_new_rows():
+    """KEEP_AS_NON_CORE and NEW also keep the term, so they agree with the MODIFY."""
+    report = _validate(
+        _relation_rows_yaml(
+            [
+                ("IDA", "contributes_to", "KEEP_AS_NON_CORE", None),
+                ("IEA", "enables", "MODIFY", ["GO:0008137"]),
+            ]
+        )
+    )
+    assert not _has_inconsistent_action_warning(report)

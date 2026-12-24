@@ -162,7 +162,42 @@ def test_collect_and_main_end_to_end(tmp_path, capsys):
         StagedRow("RHEA:11", "skos:exactMatch", "sssom:NoTermFound")
     ]
 
-    assert main(["--genes-dir", str(genes), "--sssom", str(sssom)]) == 1
+    empty_modules = tmp_path / "no-modules"
+    empty_modules.mkdir()
+    argv = ["--genes-dir", str(genes), "--sssom", str(sssom)]
+    assert main(argv + ["--modules-dir", str(empty_modules)]) == 1
     out = capsys.readouterr().out
     assert "broad_match_to_reaction\tRHEA:10" in out
     assert "unbacked_no_term_row\tRHEA:11" in out
+
+    # A module's proposal for the staged reaction backs that row.
+    modules = tmp_path / "modules"
+    modules.mkdir()
+    module = {
+        "proposed_new_terms": [
+            {
+                "proposed_name": "y activity",
+                "proposed_mappings": [
+                    {
+                        "predicate": "skos:exactMatch",
+                        "target_term": {"id": "RHEA:11", "label": "r"},
+                    }
+                ],
+            }
+        ]
+    }
+    (modules / "pathway.yaml").write_text(yaml.safe_dump(module), encoding="utf-8")
+    assert main(argv + ["--modules-dir", str(modules)]) == 1
+    out = capsys.readouterr().out
+    assert "unbacked_no_term_row" not in out
+
+
+def test_duplicate_staged_rows_are_read_once(tmp_path):
+    row = {
+        "subject_id": "RHEA:12",
+        "predicate_id": "skos:exactMatch",
+        "object_id": "sssom:NoTermFound",
+    }
+    sssom = tmp_path / "rhea2go.sssom.yaml"
+    sssom.write_text(yaml.safe_dump({"mappings": [row, dict(row)]}), encoding="utf-8")
+    assert [f.kind for f in audit([], load_staged(sssom))] == ["unbacked_no_term_row"]

@@ -1,6 +1,6 @@
 """Audit RHEA mappings on proposed GO terms against each other and the staged rhea2go set.
 
-Gene reviews request new GO terms in ``proposed_new_terms`` and say which Rhea
+Gene reviews (and modules) request new GO terms in ``proposed_new_terms`` and say which Rhea
 reaction each one corresponds to in ``proposed_mappings``. The RHEA project
 stages its own view of the same reactions in ``projects/RHEA/rhea2go.sssom.yaml``.
 The two use opposite directions: the SSSOM file has the reaction as subject
@@ -43,7 +43,7 @@ import sys
 from collections import defaultdict
 from dataclasses import dataclass, field
 from pathlib import Path
-from typing import Iterable
+from typing import Iterable, Iterator
 
 import yaml
 
@@ -100,9 +100,31 @@ def _norm_name(name: str) -> str:
     return re.sub(r"[^a-z0-9]+", " ", name.lower()).strip()
 
 
+def _proposals(node: object) -> Iterator[dict]:
+    """Yield every ``proposed_new_terms`` entry anywhere in a document.
+
+    Gene reviews keep the list at the top level; modules may also nest it.
+
+    >>> doc = {"proposed_new_terms": [{"proposed_name": "a"}],
+    ...        "parts": [{"proposed_new_terms": [{"proposed_name": "b"}]}]}
+    >>> [p["proposed_name"] for p in _proposals(doc)]
+    ['a', 'b']
+    """
+    if isinstance(node, dict):
+        for key, value in node.items():
+            if key == "proposed_new_terms" and isinstance(value, list):
+                yield from (p for p in value if isinstance(p, dict))
+            else:
+                yield from _proposals(value)
+    elif isinstance(node, list):
+        for item in node:
+            yield from _proposals(item)
+
+
 def review_mappings_from_doc(doc: dict, path: str) -> list[ReviewMapping]:
+    """Extract the Rhea-targeted ``proposed_mappings`` of one gene review or module."""
     out: list[ReviewMapping] = []
-    for proposal in (doc or {}).get("proposed_new_terms") or []:
+    for proposal in _proposals(doc):
         name = str(proposal.get("proposed_name") or "")
         for mapping in proposal.get("proposed_mappings") or []:
             target = mapping.get("target_term") or {}
@@ -117,6 +139,7 @@ def review_mappings_from_doc(doc: dict, path: str) -> list[ReviewMapping]:
 
 
 def collect_review_mappings(paths: Iterable[Path]) -> list[ReviewMapping]:
+    """Read every file that can hold a Rhea mapping; others are skipped unparsed."""
     out: list[ReviewMapping] = []
     for path in paths:
         text = path.read_text(encoding="utf-8")
@@ -127,6 +150,7 @@ def collect_review_mappings(paths: Iterable[Path]) -> list[ReviewMapping]:
 
 
 def load_staged(sssom_path: Path) -> list[StagedRow]:
+    """Read the staged SSSOM rows whose subject is a Rhea reaction, without duplicates."""
     doc = yaml.load(sssom_path.read_text(encoding="utf-8"), Loader=_Loader) or {}
     rows = []
     for m in doc.get("mappings") or []:
@@ -139,7 +163,7 @@ def load_staged(sssom_path: Path) -> list[StagedRow]:
                     str(m.get("object_id") or ""),
                 )
             )
-    return rows
+    return list(dict.fromkeys(rows))
 
 
 def audit(mappings: list[ReviewMapping], staged: list[StagedRow]) -> list[Finding]:
@@ -234,14 +258,15 @@ def audit(mappings: list[ReviewMapping], staged: list[StagedRow]) -> list[Findin
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--genes-dir", type=Path, default=Path("genes"))
+    parser.add_argument("--modules-dir", type=Path, default=Path("modules"))
     parser.add_argument("--sssom", type=Path, default=DEFAULT_SSSOM)
     parser.add_argument("--strict", action="store_true", help="also fail on WARNINGs")
     parser.add_argument("--quiet-info", action="store_true", help="omit INFO findings")
     args = parser.parse_args(argv)
 
-    mappings = collect_review_mappings(
-        sorted(args.genes_dir.glob("*/*/*-ai-review.yaml"))
-    )
+    paths = sorted(args.genes_dir.glob("*/*/*-ai-review.yaml"))
+    paths += sorted(args.modules_dir.glob("*.yaml"))
+    mappings = collect_review_mappings(paths)
     findings = audit(mappings, load_staged(args.sssom))
     counts: dict[str, int] = defaultdict(int)
     for f in findings:
@@ -251,7 +276,7 @@ def main(argv: list[str] | None = None) -> int:
         where = f" [{', '.join(f.paths)}]" if f.paths else ""
         print(f"{f.severity}\t{f.kind}\t{f.rhea_id}\t{f.detail}{where}")
     print(
-        f"{len(mappings)} review RHEA mappings; "
+        f"{len(mappings)} RHEA mappings in reviews and modules; "
         + ", ".join(f"{counts[s]} {s}" for s in ("ERROR", "WARNING", "INFO")),
         file=sys.stderr,
     )
