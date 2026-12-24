@@ -60,10 +60,11 @@ directions:
 
 - **Length** marks SF93 and SF96 as EIN2-like (1155-1299 aa) despite their NRAMP-style
   PANTHER names, and marks SF107, SF87 and SF83 as transporter-length (466-553 aa) despite
-  PANTHER naming all three ETHYLENE-INSENSITIVE PROTEIN 2.
+  PANTHER naming all three ETHYLENE-INSENSITIVE PROTEIN 2. SF75 itself also has at least
+  one short member (426 aa), so shortness is not confined to those three.
 - **The asparagine column** is uniform: every leaf of all seven subfamilies that has a
   residue there carries lysine, the short subfamilies included. The only three exceptions
-  are gaps, all inside SF75. SF75 itself also has at least one short member (426 aa), so shortness is not confined to the three uniformly short subfamilies.
+  are gaps, all inside SF75.
 
 So neither the subfamily name nor the length is a reliable guide here, while the residue
 column is consistent across the whole clade. The short EIN2-named entries are most simply
