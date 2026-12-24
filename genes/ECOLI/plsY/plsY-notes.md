@@ -1,0 +1,7 @@
+# plsY review notes
+
+## 2026-12-24 — phosphatidic-acid module audit
+
+Reviewed all nine original GOA rows. PMID:42286214 provides target-specific reconstituted acyl-phosphate-dependent catalysis; GO:0004366 has the wrong donor and is refined to GO:0043772. The fetched UniProt P60782 paragraph inverts donor usage; preserve the source and record its defect in reference_review. PMID:39475235 distinguishes the deletion phenotype from PlsX-dependent acyl-ACP regulation. PMID:43055680 supports a PlsY-YejM interaction and lipid homeostasis but does not establish that GPAT catalysis executes the signaling step: catalytic substitutions also alter protein abundance and preclude clean complex quantification. Therefore lipid homeostasis is retained as an annotation but is not attached as a process executed by the catalytic core activity. The substrate-engaged sensing model remains unproven.
+
+Manual research used the fetched primary texts, curated UniProt statements and committed PAINT slices where applicable. Older abstract-only sources were not treated as access to full assay details. Falcon was attempted for the panel and failed authentication (HTTP 403); no provider research document was fabricated. All original annotation payloads were preserved, and no NEW annotations were added. The integrated nine-gene panel and module checks pass; the final PAINT granularity metadata is included in the complete validation pass.
