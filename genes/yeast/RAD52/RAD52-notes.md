@@ -112,13 +112,16 @@ show an annealing function acting after strand invasion
 
 **`GO:0005739` mitochondrion (IEA, GO_REF:0000108) is not supported.** This row is
 GO's inter-ontology logical inference from the `GO:0043504` mitochondrial DNA repair
-IMP row, and that IMP comes from a paper that deliberately tested mitochondrial
-localisation and reported it for Rad51p and Rad59p only
+IMP row, and that IMP comes from a paper that tested mitochondrial localisation
+directly and reported it for Rad51p and Rad59p only
 [PMID:26540255 "In this study, we have shown that the HR proteins Rad51p and Rad59p localize to the matrix of the mitochondria."].
-The abstract's own summary of which proteins affect induced-break repair likewise
-omits Rad52p
-[PMID:26540255 "loss of these three proteins significantly decreases the rate of spontaneous deletion events and the loss of Rad51p and Rad59p impairs the repair of induced mtDNA DSBs"],
-and the molecular readout in rad52Δ was wild-type
+The reason is that the protease protection assay was only ever run on the tagged
+Rad51 and Rad59 strains
+[PMID:26540255 "200μg of isolated mitochondria were used in each protease protection assay for both the ASY092 (Rad51-HA) and ASY127 (Rad59-HA) strains."],
+so Rad52p localisation was never assayed, rather than assayed and found negative.
+The authors do credit Rad52p with a role in mitochondrial break repair
+[PMID:26540255 "This is the first study to demonstrate that Rad51p, Rad52p, and Rad59p impact the repair of specific mtDNA lesions."],
+though the molecular readout in rad52Δ was wild-type
 [PMID:26540255 "Surprisingly, in contrast to the genetic data, the proportion of the cut COX2 signal converted to deletion product, 55.9%"].
 So the genetic requirement (fewer respiring colonies after a mtDNA break) stands and
 `GO:0043504` is kept as non-core, but a `located_in mitochondrion` claim for the
