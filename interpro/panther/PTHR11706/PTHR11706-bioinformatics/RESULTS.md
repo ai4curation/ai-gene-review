@@ -63,7 +63,7 @@ directions:
   PANTHER naming all three ETHYLENE-INSENSITIVE PROTEIN 2.
 - **The asparagine column** is uniform: every leaf of all seven subfamilies that has a
   residue there carries lysine, the short subfamilies included. The only three exceptions
-  are gaps, all inside SF75.
+  are gaps, all inside SF75. SF75 itself also has at least one short member (426 aa), so shortness is not confined to the three uniformly short subfamilies.
 
 So neither the subfamily name nor the length is a reliable guide here, while the residue
 column is consistent across the whole clade. The short EIN2-named entries are most simply
