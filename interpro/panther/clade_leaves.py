@@ -11,7 +11,9 @@ import json
 import sys
 import urllib.request
 
-TREEINFO = "https://pantherdb.org/services/oai/pantherdb/treeinfo?family={f}"
+# PANTHER 19.0 (the pinned release) is served from the archive host since 20.0;
+# keep in step with ai_gene_review.etl.panther_families.PANTHER_API_ROOT.
+TREEINFO = "https://archive.pantherdb.org/services/oai/pantherdb/treeinfo?family={f}"
 family, nodes = sys.argv[1], sys.argv[2:]
 req = urllib.request.Request(TREEINFO.format(f=family), headers={"User-Agent": "ai-gene-review"})
 with urllib.request.urlopen(req, timeout=120) as r:

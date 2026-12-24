@@ -53,3 +53,10 @@ comparatively **permissive** (cleaves a wide range of 4′-OH stilbenes). CAO-1 
 requiring additional free hydroxyls for its two-ring binding anchors (see
 `genes/NEUCR/cao-1/cao-1-bioinformatics/RESULTS.md`). Shared catalytic logic (4′-OH activation),
 different binding-pocket stringency.
+
+## Second look (2026-12-22)
+- PMID:18478524 (Marasco 2008) tested recombinant NOV1 and NOV2 on carotenoids and apocarotenoids directly and found none was a substrate. The earlier review did not cite it. It is now the evidence for rejecting the TreeGrafter carotenoid rows.
+- PMID:39012147 gives a role in the cell. The paper calls Saro_0802 LsdD. The deletion mutant accumulates the stilbene DC-S-C during breakdown of the beta-5 dimer DC-A, and recombinant enzyme splits DC-S-C into vanillin and 5-formylferulate. Added GO:0046274 (IMP).
+- GO:7770086 now resolves in the repo term cache, so it is the core molecular function and a NEW row.
+- TreeGrafter's WITH/FROM for the carotenoid rows is PANTHER:PTN000830280, the fungal stilbene-cleaver node. The family review asks PAINT for a loss there.
+- Names: this protein is NOV1 or LsdD. "LsdA" in PMID:39012147 is Saro_2809 (NOV2), not the Sphingomonas LsdA (Q53353).
