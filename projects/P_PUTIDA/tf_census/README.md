@@ -5,7 +5,7 @@ Start with the generated [coverage report](data/coverage.md), the
 [20-case calibration worklist](data/calibration.tsv). The
 [scoped assessments](calibration-review.md) and [importer checks](imodulon/calibration-results.md)
 are complete; [four carbon-utilization re-reviews](../batches/tf_carbon_utilization_01.md) and [four signaling/RNA re-reviews](../batches/tf_signaling_rna_02.md)
-and [structured regulatory evidence](regulatory-evidence.md) now follow that initial pass. The
+plus [DNA-damage batch 3](../batches/tf_dna_damage_03.md), [unnamed-regulator batch 4](../batches/tf_unnamed_04.md), and [sigma/nucleoid batch 5](../batches/tf_sigma_nucleoid_05.md) now follow that initial pass. These merged batches cover 15 of the 20 calibration cases, with [structured regulatory evidence](regulatory-evidence.md) where supported. The
 [bacterial regulon evidence workstream](../../TRANSCRIPTION_FACTORS/bacterial-regulon-evidence.md)
 sets the biological scope and subsequent curation tasks.
 

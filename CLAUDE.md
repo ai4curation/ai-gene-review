@@ -124,7 +124,12 @@ per target, kept outside the curated files themselves (mechanism ported from
 dismech). When a PR creates or edits curated content (a gene review, module,
 GO-CAM review, or project page), add a matching record — scaffold it with
 `just new-history` (never hand-write the filename/session id), edit the
-emitted `details`, then check it with `just validate-history <path>`. Records
+emitted `details`, then check it with `just validate-history <path>`. An AI
+agent records its `--agent-tool`, `--model` and `--reasoning-effort` (the effort
+level it runs with: `low`, `medium`, `high`, `xhigh`, `max`, ...). Under Claude
+Code the effort defaults from `CLAUDE_EFFORT`, under Codex from
+`model_reasoning_effort` in `~/.codex/config.toml`; pass it explicitly when you
+were launched with a different effort, and `unknown` only when you cannot tell. Records
 are append-only: never rewrite an existing record's `target.slug`/`target.path`;
 use `target.superseded_by` for renames. See `docs/history.md` for the format
 and `just backfill-history` for retrospectively generating records from PRs.
@@ -409,22 +414,27 @@ are not covered yet. For these five terms the policy is an exception to the
 than "not nuclear, not extracellular". The policy is `projects/CYTOPLASM.md`:
 
 - **Eukaryotes.** Never `ACCEPT` a cytoplasm row or name cytoplasm in
-  `core_functions.locations`. A row is `TOO_GENERAL` when the review asserts a location GO
-  places under cytoplasm (cytosol, an organelle, a granule; not cytoskeleton, microtubule,
-  centrosome or ribosome). It is `MODIFY` only when the row's own evidence resolves the
-  location: diffuse staining or a high-speed supernatant is cytosol, while a
-  nuclear/cytoplasmic fractionation is not. Otherwise it is `KEEP_AS_NON_CORE`. A
-  propagated row (IBA, IEA, ISS, ISO, ...) stops at cytoplasm by construction, so it is
-  never `MODIFY`. Add the specific location as a `NEW` row on evidence of its own; never
-  propose a `NEW` cytoplasm row, or `MODIFY` another location to cytoplasm (correct a
-  wrong location laterally, to the term that is right).
+  `core_functions.locations` or `isoform_specific_terms`. A row is `TOO_GENERAL` when the
+  review asserts a location GO places under cytoplasm (cytosol, an organelle, a granule;
+  not cytoskeleton, microtubule, centrosome or ribosome) with a qualifier that entails the
+  row's: `located_in` cytosol does not make an `is_active_in` cytoplasm row redundant, and
+  an isoform distinction counts only when the rows carry `isoform:`. It is `MODIFY` only
+  when the row's own evidence resolves the location: diffuse staining or a high-speed
+  supernatant is cytosol, while a nuclear/cytoplasmic fractionation is not. Otherwise it
+  is `KEEP_AS_NON_CORE`. A propagated row (IBA, IEA, ISS, ISO, ...) stops at cytoplasm by
+  construction, so it is never `MODIFY`. Add the specific location as a `NEW` row on
+  evidence of its own; never propose a `NEW` cytoplasm row, or `MODIFY` another location
+  to cytoplasm: correct a wrong location laterally, to the term that is right, or use
+  `MARK_AS_OVER_ANNOTATED` when the row's own evidence does not establish it.
 - **Prokaryotes.** Cytoplasm is the main localisation contrast and is informative: normal
   rules, and never `TOO_GENERAL`.
 
 `just validate` warns (`cytoplasm_policy`, `src/ai_gene_review/validation/cytoplasm_policy.py`)
-on the eukaryotic `ACCEPT`, `NEW`, `MODIFY`-to-cytoplasm and core-location cases;
-`just cytoplasm-audit` lists every row the policy would change. Reviews merged before the
-policy are not retroactively defective.
+on these eukaryotic cases, and on a `TOO_GENERAL` cytoplasm row covered only with a weaker
+qualifier; `just cytoplasm-audit` lists every row the policy would change. Existing rows
+change only when a review is revisited: the relabel is not a deterministic rule, so there
+is no bulk migration (see the project page). Reviews merged before the policy are not
+retroactively defective.
 
 ### Do not overrule curators from incomplete evidence
 
@@ -667,6 +677,8 @@ PAINT losses on the path, and the family's curated residue sites read off the al
 
 See `docs/phylo.md` for the file format.
 
+**PANTHER 20 transition (#9360).** Until `just check-panther-release` reports a PAINT 20.0 snapshot with `IBD.gaf`, do not bulk-refresh `GENE-goa.tsv` files (single-gene `just fetch-gene` for a review is fine): the committed IBA rows at tag `panther19-baseline` are the baseline for `just panther-iba-eval`.
+
 See `projects/IBA_REVIEW.md` for the full propagation taxonomy and catalogued failure
 patterns.
 
@@ -696,6 +708,9 @@ Validation deliberately treats the two sources of GO term ids differently:
   `molecular_function`, `contributes_to_molecular_function`, `locations`, and `in_complex`
   slots are bound to dynamic enums (branch-reachability). A wrong-branch term — e.g. a
   cellular-component term placed in `molecular_function` — is a blocking `❌ ERROR`.
+  `locations` takes descendants of `GO:0110165` cellular anatomical entity or `GO:0044423`
+  virion component (GORULE:0000061: both take located_in/is_active_in), never a complex
+  (`GO:0032991`, which goes in `in_complex`).
 
 Rule of thumb: machine-sourced ids are trusted (other deterministic steps guarantee they
 are real GOA terms); author-supplied ids are checked hard.
@@ -928,6 +943,16 @@ behind it instead. Only `DR   InterPro`/`DR   PANTHER` lines, cited for an
 ACCEPT or NEW row or a core function, warn (`uniprot_quote_dr_family_only`);
 they remain fair support for family membership.
 
+**A claim with only labels behind it is an error.** A claim whose **every**
+`supported_by` quote is a label or an unvetted prediction (an annotation row
+other than ND, or a core function) is an **error**
+(`uniprot_quote_label_only_support`), whatever the row's action: it has no
+evidence behind it. A `PE` quote counts here when it supports an ACCEPT, a NEW
+or a core function, and a baselined quote counts like any other. One real item
+clears it, and the flagged quotes beside it stay warnings. Follow the record to the paper behind the label (its
+`RP` lines and the PubMed ids in its evidence tags), or drop the label quotes
+and say in `reason` that no evidence was found.
+
 **Record which section a UniProt quote comes from.** A UniProt quote's
 `supporting_text` item carries `record_section`, the section(s) of the record
 it quotes: `CC:CAUTION`, `CC:FUNCTION`, `FT:BINDING`, `DR:Pfam`, `DE` and so on.
@@ -962,21 +987,48 @@ references:
   but the claim is contested) · `LOW_QUALITY` (correctly cited but methodologically weak/preliminary).
 - **`review_notes`**: free text explaining the judgment (e.g. what you verified, or why it is wrong).
 
-This complements (does not replace) the existing `is_invalid` (retracted/replaced) and
-`full_text_unavailable` flags. All fields are optional; an absent `reference_review` simply means the
+This complements (does not replace) the existing `is_invalid` (retracted/replaced) flag.
+All fields are optional; an absent `reference_review` simply means the
 reference has not been manually adjudicated. **Verify, don't trust**: confirm a PMID against PubMed (or
 anchor a claim to a checkable fact such as the GOA evidence code) before marking it `VERIFIED` — an
 LLM-generated deep-research summary asserting a citation is not sufficient.
 
-**`full_text_unavailable` on a `supported_by` entry selects a severity; it never skips the
-check.** The quote is always checked against `publications/`. If it is not found and the
-cached record is abstract-only (or has no body), that is a warning. If the cached record holds
-full text, the flag is stale. A quote found there gets a warning to remove the flag (cache
-refreshes create this case). A quote not found there is an error: quote the full text
-verbatim. A quote read from a PDF that cannot be cached belongs in `supporting_text_fulltext`.
-Errors that predate this rule are listed in `conf/full_text_flag_allowlist.yaml`, which only
-shrinks (`just full-text-flag-allowlist prune`;
-`src/ai_gene_review/validation/full_text_flag.py`).
+**Full-text availability is never stored; ask for the full text with `full_text_request`.**
+Whether a paper's full text is cached is worked out from its `publications/` entry
+(`content_type`, `full_text_attempted`, `full_text_declined`, `oa_status`, `license`) and shown
+as a badge on rendered pages. The old `full_text_unavailable` boolean is retired; `just
+migrate-full-text-flags FILE` converts it. When a `supported_by` quote needs someone with the
+full text, add a request (the shape is shared with the other mechs):
+
+```yaml
+supported_by:
+  - reference_id: PMID:12345
+    supporting_text: "...quote read from the full text..."
+    full_text_request:
+      reason: VERIFY_SNIPPET_IN_CONTEXT   # or FIND_SUPPORT, CHECK_FIGURES_TABLES
+      note: Methods section, Fig. 3B
+      claims_to_check:                   # optional; each is a target for an excerpt
+        - the Fig. 3B localisation is nuclear, not cytoplasmic
+      requested_by: your-handle          # optional
+      status: OPEN                       # or UNOBTAINABLE; never "resolved"
+```
+
+The quote is always checked. Not found, and the cache holds no full text: a warning. Not
+found, and the cache holds full text: an error, so quote the full text verbatim. A request is
+resolved (reported as info; remove it) when the quote is exactly a signed excerpt, which
+resolves any request, or, for `VERIFY_SNIPPET_IN_CONTEXT` only, when it validates against cached
+full text. A `FIND_SUPPORT` or `CHECK_FIGURES_TABLES` request stays open on cached full text
+until someone reads it, fixes the quote and removes the request: the full text also holds the
+abstract, so a match there says nothing about a table or missing support. `just
+full-text-requests` reports each request's state (resolved, read, refetch, needs access, not
+cached, unobtainable), the same states as dismech. A quote
+read from a PDF that cannot be cached belongs in `supporting_text_fulltext`. `just
+full-text-requests` lists and triages every request and works through them as far as your
+access allows: re-fetch open-access papers (anyone), sync signed excerpts and report papers
+held in full (a local go-claimstore clone), and with `--deposit`, push access and a Zotero
+library, curate excerpts in go-claimstore, push and sync back. Full texts are never committed
+here (`src/ai_gene_review/validation/full_text_request.py`,
+`src/ai_gene_review/tools/full_text_requests.py`).
 
 **Deleted duplicate PMIDs and conflicting findings:** Keep GOA's
 `original_reference_id`. Record a verified canonical identifier in
