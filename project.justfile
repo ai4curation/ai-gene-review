@@ -569,12 +569,17 @@ afdb-fetch organism gene *args="":
 
 # Report how confidently the cached AlphaFold model places the gene's curated
 # features (active and binding sites, domains, TM segments), plus its ordered and
-# likely-disordered spans. Cache-only, so run `just afdb-fetch` first. pLDDT is the
+# low-confidence spans. Cache-only, so run `just afdb-fetch` first. pLDDT is the
 # model's confidence in its own coordinates, never evidence for or against a function.
 # Example: just afdb-report human PTEN
 # Example: just afdb-report human PTEN --output /tmp/PTEN-afdb.yaml
 afdb-report organism gene *args="":
     uv run ai-gene-review alphafold report {{organism}} {{gene}} {{args}}
+
+# Say whether a gene's AlphaFold model is already in the cache, without fetching.
+# Example: just afdb-cache-status human PTEN
+afdb-cache-status organism gene *args="":
+    uv run ai-gene-review alphafold cache-status {{organism}} {{gene}} {{args}}
 
 # Generic provider-selecting entry point documented in AGENTS.md and automation prompts.
 # Supports --provider, --alias, --fallback, --timeout, and --extra-args (which must come last).

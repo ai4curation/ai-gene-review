@@ -2,7 +2,7 @@
 
 The only quantity AFDB ships per residue is pLDDT, carried in the B-factor column
 of the PDB file. Everything here is derived from it: confidence bands, ordered and
-likely-disordered spans, and the confidence under a given sequence range. Nothing
+low-confidence spans, and the confidence under a given sequence range. Nothing
 here infers a fold, an active site or a transmembrane helix from coordinates --
 those claims come from UniProt features or signature matches, and this module only
 says how confidently the model places them.
@@ -151,17 +151,23 @@ def _span(confidence: StructureConfidence, start: int, end: int) -> ConfidenceSp
     return ConfidenceSpan(start=start, end=end, band=ConfidenceBand.of(mean), mean_plddt=mean)
 
 
-def disordered_spans(
+def low_confidence_spans(
     confidence: StructureConfidence,
     *,
     threshold: float = CONFIDENT_CUTOFF,
     min_length: int = MIN_SPAN_LENGTH,
 ) -> list[ConfidenceSpan]:
-    """Runs below the confidence cutoff, AFDB's usual disorder proxy.
+    """Runs below the confidence cutoff -- the part the model cannot argue from.
+
+    Deliberately not called *disordered*: AFDB's guidance for the 50-70 band is
+    "low confidence, treat with caution", and only the ``VERY_LOW`` band (< 50)
+    is the one AFDB itself offers as a possible marker of disorder. Each span
+    carries the band its mean falls in, so the disorder reading is available
+    without the span name asserting it.
 
     >>> conf = StructureConfidence("P1", (20.0,) * 6 + (95.0,) * 4, "M" * 10)
-    >>> [(s.start, s.end) for s in disordered_spans(conf)]
-    [(1, 6)]
+    >>> [(s.start, s.end, s.band.value) for s in low_confidence_spans(conf)]
+    [(1, 6, 'very_low')]
     """
     return list(_runs(confidence, lambda value: value < threshold, min_length))
 

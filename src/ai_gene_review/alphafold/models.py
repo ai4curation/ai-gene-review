@@ -139,17 +139,77 @@ class StructureConfidence:
 
 
 @dataclass(frozen=True, slots=True)
-class FeatureConfidence:
-    """One UniProt sequence feature placed against the model's confidence."""
+class RegionPlacement:
+    """The model's confidence over one 1-based inclusive range.
 
-    feature_type: str
+    ``assessed_start``/``assessed_end`` are the part of the range the model
+    actually covers. When they differ from ``start``/``end`` the range runs off
+    the end of the model, so ``mean_plddt`` and ``min_plddt`` describe only the
+    overlap and the range must not be quoted as confidently placed throughout.
+    """
+
     start: int
     end: int
     verdict: RegionVerdict
     mean_plddt: float | None = None
     min_plddt: float | None = None
+    assessed_start: int | None = None
+    assessed_end: int | None = None
+
+    @property
+    def clipped(self) -> bool:
+        """True when the model covers only part of the requested range.
+
+        >>> RegionPlacement(2, 9, RegionVerdict.WELL_ORDERED, 90.0, 90.0, 2, 2).clipped
+        True
+        >>> RegionPlacement(1, 2, RegionVerdict.WELL_ORDERED, 90.0, 90.0, 1, 2).clipped
+        False
+        >>> RegionPlacement(20, 30, RegionVerdict.OUT_OF_RANGE).clipped
+        False
+        """
+        if self.assessed_start is None or self.assessed_end is None:
+            return False
+        return self.assessed_start != self.start or self.assessed_end != self.end
+
+
+@dataclass(frozen=True, slots=True)
+class FeatureConfidence:
+    """One UniProt sequence feature placed against the model's confidence."""
+
+    feature_type: str
+    placement: RegionPlacement
     note: str = ""
     evidence: str = ""
+
+    @property
+    def start(self) -> int:
+        """First residue of the feature, in UniProt numbering."""
+        return self.placement.start
+
+    @property
+    def end(self) -> int:
+        """Last residue of the feature, in UniProt numbering."""
+        return self.placement.end
+
+    @property
+    def verdict(self) -> RegionVerdict:
+        """What the model can say about the region the feature sits in."""
+        return self.placement.verdict
+
+    @property
+    def mean_plddt(self) -> float | None:
+        """Mean pLDDT over the assessed part of the feature."""
+        return self.placement.mean_plddt
+
+    @property
+    def min_plddt(self) -> float | None:
+        """Lowest pLDDT over the assessed part of the feature."""
+        return self.placement.min_plddt
+
+    @property
+    def clipped(self) -> bool:
+        """True when the model covers only part of the feature."""
+        return self.placement.clipped
 
 
 @dataclass(slots=True)
@@ -165,7 +225,7 @@ class StructuralEvidenceReport:
     mean_plddt: float = 0.0
     band_fractions: dict[str, float] = field(default_factory=dict)
     sequence_matches_uniprot: bool | None = None
-    disordered_spans: list[ConfidenceSpan] = field(default_factory=list)
+    low_confidence_spans: list[ConfidenceSpan] = field(default_factory=list)
     ordered_spans: list[ConfidenceSpan] = field(default_factory=list)
     feature_confidence: list[FeatureConfidence] = field(default_factory=list)
     caveats: list[str] = field(default_factory=list)

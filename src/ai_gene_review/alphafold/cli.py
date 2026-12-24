@@ -49,7 +49,9 @@ def fetch_cmd(
     accession = _accession(organism, gene, genes_root)
     try:
         entry = fetch_prediction(accession, cache_dir=cache_dir, refresh=refresh)
-        path = fetch_model(accession, cache_dir=cache_dir, refresh=refresh)
+        path = fetch_model(
+            accession, cache_dir=cache_dir, refresh=refresh, entry=entry
+        )
     except AlphafoldUnavailable as error:
         typer.secho(f"AFDB: {error}", fg=typer.colors.YELLOW)
         raise typer.Exit(code=1)

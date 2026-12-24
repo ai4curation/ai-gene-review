@@ -50,8 +50,9 @@ def model_path(accession: str, cache_dir: Path | None = None) -> Path:
 def entry_from_payload(payload: Any, accession: str) -> AlphafoldEntry:
     """Read the prediction-API payload into the fields a review uses.
 
-    The API answers with a list of per-fragment records; the first is the model
-    covering the canonical sequence.
+    The API answers with a list of per-fragment records and only the first is read.
+    For an entry AFDB does not fragment that is the whole canonical sequence; for a
+    protein over 2,700 residues it is fragment F1, covering residues 1-1400 only.
 
     >>> entry_from_payload(
     ...     [{"entryId": "AF-P1-F1", "latestVersion": 4, "pdbUrl": "u", "uniprotSequence": "MK"}],
@@ -76,7 +77,7 @@ def entry_from_payload(payload: Any, accession: str) -> AlphafoldEntry:
     )
 
 
-def _get(url: str, *, binary: bool = False) -> str:
+def _get(url: str) -> str:
     """Single GET, isolated so tests and offline runs can replace it."""
     import requests
 
@@ -84,7 +85,7 @@ def _get(url: str, *, binary: bool = False) -> str:
     if response.status_code == 404:
         raise AlphafoldUnavailable(f"AFDB has no entry at {url}")
     response.raise_for_status()
-    return response.content.decode("utf-8") if binary else response.text
+    return response.text
 
 
 def fetch_prediction(
@@ -111,13 +112,22 @@ def load_prediction(accession: str, cache_dir: Path | None = None) -> AlphafoldE
 
 
 def fetch_model(
-    accession: str, *, cache_dir: Path | None = None, refresh: bool = False
+    accession: str,
+    *,
+    cache_dir: Path | None = None,
+    refresh: bool = False,
+    entry: AlphafoldEntry | None = None,
 ) -> Path:
-    """Download the PDB model for an accession into the cache and return its path."""
+    """Download the PDB model for an accession into the cache and return its path.
+
+    Pass ``entry`` when the prediction record has already been fetched, so a
+    ``refresh`` run does not download it a second time for its ``pdbUrl``.
+    """
     path = model_path(accession, cache_dir)
     if not refresh and path.is_file():
         return path
-    entry = fetch_prediction(accession, cache_dir=cache_dir, refresh=refresh)
+    if entry is None:
+        entry = fetch_prediction(accession, cache_dir=cache_dir, refresh=refresh)
     if not entry.model_url:
         raise AlphafoldUnavailable(f"AFDB prediction for {accession} carries no pdbUrl")
     text = _get(entry.model_url)
