@@ -185,9 +185,11 @@ protein as Bot1. They are different subunits of the same ribosome:
 | PANTHER family | PTHR43595 | PTHR28158 |
 
 - **PMID:18245278 is about Bot1 only.** The authors call it the first characterization of
-  "Bot1/MrpS35", and the cached full text does not mention SPBC3H7.04. Its findings on viability,
-  mitochondrial localization and translation say nothing about this gene, so they were taken out of
-  the description, references, annotation support and core function in the review.
+  "Bot1/MrpS35". Only the abstract and discussion are cached here, so the whole paper was searched
+  through the Europe PMC full-text index on 2026-12-24. It names SPBC14C8.16c (Bot1) and Mrps35, but
+  not SPBC3H7.04, Rsm26 or O74379. Its findings on viability, mitochondrial localization and
+  translation say nothing about this gene, so they were taken out of the description, references,
+  annotation support and core function in the review.
 - **The two NAS rows citing that paper stay accepted.** ComplexPortal cites it for every subunit of
   the S. pombe mitoribosome, so the reference is its standard practice and not a slip. The claims
   now rest on the yeast mitoribosome structure, where mS42 (Rsm26) pairs with mS43 (Mrp1)
@@ -210,8 +212,18 @@ protein as Bot1. They are different subunits of the same ribosome:
   "O74379", "mS42 AND pombe" and "Rsm26 AND pombe", and a Europe PMC full-text search for
   "SPBC3H7.04", returned nothing. The only data on the protein itself are localizations from
   high-throughput screens listed in the UniProt record.
+- **The PANTHER subfamily is not evidence.** The notes above say that PTHR43595:SF2 "resolves the
+  ambiguity" between a ribosomal protein and a dismutase. It does not. The active SodA enzymes of
+  *E. coli* (P00448) and *B. subtilis* (P54375) are in the same subfamily, both in their UniProt
+  records and in `interpro/panther/PTHR43595/PTHR43595-entries.csv`. The metal site separates them:
+  both SodA records match the PROSITE active-site signature PS00088 and this protein's record does
+  not, and two of its four metal ligands are replaced. The review no longer uses the subfamily.
 - **The cytoplasm section above is also out of date.** SGD:S000002755 is MRP1 (mS43), not SOD2, and
-  GO places mitochondrion under cytoplasm. The review already carries the later decision: MODIFY to
-  GO:0005763.
+  GO places mitochondrion under cytoplasm. The row is true but says little. It is now TOO_GENERAL
+  (it was MODIFY to GO:0005763), because under `projects/CYTOPLASM.md` a propagated cytoplasm row is
+  not evidence for a deeper term.
+- **The two mitochondrion rows are now ACCEPT.** They were KEEP_AS_NON_CORE as "generic". Under
+  `projects/ORGANELLES.md` a correct organelle term stays accepted when a more specific location is
+  also annotated, and the mitochondrion is where this protein acts.
 - UniProtKB:P10662, the source of UniProt's by-similarity statements for this protein, is
   S. cerevisiae Mrp1 (mS43), the dimer partner of mS42. The yeast mS42 protein is Rsm26 (P47141).
