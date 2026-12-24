@@ -333,7 +333,9 @@ in SF1). Re-derived on 2026-12-19 from the InterPro API, taxon 7777
   the correction the report at the end of this section makes; an earlier draft of
   this line called them that on the strength of the family label alone.
 
-**"Largely overlooked" is well supported.** Sixty-nine members, zero curated
+**"Largely overlooked" is well supported.** *(Partly superseded - the
+repertoire number below is corrected at the end of this section; the uncurated
+half stands.)* Sixty-nine members, zero curated
 entries, zero literature cross-references on the InterPro entry, and a family
 description that a language model wrote and nobody checked. That is the state of
 a family nobody has looked at.
@@ -441,14 +443,28 @@ present in 31 of 31; the pocket is more conserved than the protein carrying it
 were fixed from the 7VUH cryo-EM structure before any comparison, so the test is
 not circular.
 
-**But 58 of the 69 are not GPR139-like, and this section said they were.** The
-69 split by PANTHER subfamily into SF3 (GPR139) 2, SF1 (GPR142) 3, SF4 2, SF5 4
-and SF6 58. The 58 average 16.1% identity across the 17 pocket positions, carry
-R6.51 in 3.9%, retain only the universal class A toggle tryptophan, and share no
-UniRef50 cluster with either human receptor. On the report's analysis the
-chondrichthyan GPR139-like set in UniProt is about 11 entries, not 69 - and 69 is
-the number the "largely overlooked" argument above was built on. That argument
-needs re-making on the smaller number or dropping; it is not re-made here.
+**But most of the 69 are not GPR139-like, and this section said they were.** The
+69 split by PANTHER subfamily into SF3 (GPR139 orthologs) 2, SF1 (GPR142
+orthologs) 3, SF4 2, SF5 4 and SF6 58.
+
+Be careful which group each statistic covers, because **the report is internally
+inconsistent here and an earlier draft of this paragraph inherited the error**.
+The figures of 16.1% mean pocket identity and R6.51 in 3.9% are computed in the
+report's table over **SF4 + SF5 + SF6 together, 64 entries, of which 51 passed
+its coverage filter** (`openscientist.md:488`). The report's prose nevertheless
+calls that group "the 58 SF4/5/6 entries" (`:461`, `:508`, `:510`), which is the
+SF6 count alone; 58 is not the size of the group the statistics describe.
+
+So the set this leaves is smaller than "69 minus 58". Subtracting only SF6 counts
+SF4 and SF5 as GPR139-like, which is the opposite of how the report groups them.
+On its own grouping the GPR139/GPR142 family in these three proteomes is **5
+entries** - 2 GPR139 orthologs (SF3) and 3 GPR142 orthologs (SF1) - rising to 11
+only if SF4 and SF5 are left open rather than counted with the refuted set. The
+report itself says the three proteomes "contain only one full-length GPR139
+ortholog", so the confident count is lower still. The operative number for the
+"largely overlooked" argument above is therefore 5, or 2 for GPR139 proper, not
+69 and not 11. That argument needs re-making on whichever of those is meant, or
+dropping; it is not re-made here.
 
 **The functional premise now has a datum, pointing the other way.** Five long SF6
 representatives searched against 773 human reviewed class A GPCRs returned
