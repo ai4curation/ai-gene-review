@@ -207,8 +207,11 @@ axis beside decision 4 rather than part of it. Details in next step 9.
 Batches 9 and 10 (#9503, #9531) applied the carve-out across the TGF-beta superfamily and
 sharpened it to **two prongs**: a partner is a carve-out co-receptor only if (i) it has no
 signaling kinase domain of its own *and* (ii) it does not define a named GO signaling pathway
-with the ligand. The co-receptors kept non-core on this basis are betaglycan/TGFBR3, the RGM
-family (hemojuvelin/HJV, RGMA, DRAGON/RGMB; co-receptor binding GO:0039706) and endoglin/ENG.
+with the ligand. The co-receptors kept non-core on this basis are betaglycan/TGFBR3 and the RGM
+family (hemojuvelin/HJV, RGMA, DRAGON/RGMB; co-receptor binding GO:0039706). Endoglin/ENG was
+identified as a further candidate partner, but its only rows on these ligands (BMP7, TGFB3) are
+bare GO:0005515 protein binding, removed under the protein-binding policy, so it is not kept
+non-core; it is flagged for the carve-out should that ever extend to bare GO:0005515 rows.
 The second prong is what excludes GDF15-GFRAL: GFRAL lacks a kinase domain but GO names
 GO:0160144 (GDF15-GFRAL signaling) for the pair, so GDF15's GFRAL-binding rows are MODIFY to
 receptor ligand activity, not kept. The carve-out stays a proposal for curator sign-off; the
@@ -774,8 +777,9 @@ validators.
   per-publication supporting quotes.
 - TGF-beta superfamily ligand reviews, batch 9 (#9503): BMP2, BMP7, MSTN, GDF11, GDF15, INHBB,
   NODAL, NRG4. Decision 4 with cytokine activity as the representative core; the co-receptor
-  carve-out generalized to the RGM family and endoglin with the two-prong GFRAL criterion
-  (section 2). MSTN gains a NEW activin-receptor-signaling row (mirrors GDF11); GDF15 is itself
+  carve-out generalized to the RGM family with the two-prong GFRAL criterion (section 2;
+  endoglin/ENG flagged as a candidate partner, but its only rows are bare protein binding,
+  removed). MSTN gains a NEW activin-receptor-signaling row (mirrors GDF11); GDF15 is itself
   the circulating hormone (hormone-activity core), while INHBB's endocrine role is the inhibin B
   heterodimer with INHA (a different gene product), kept non-core. BMP2's Q7TQ32
   co-receptor-binding IPI was identified as the mouse hemojuvelin (RGMC) ortholog.
@@ -908,9 +912,12 @@ validators.
      signaling-receptor-binding row is a true refinement to GO:0048018; both are valid MODIFY
      uses under the CLAUDE.md refinement-vs-lateral note.
    - **Carve-out generalized and sharpened (section 2).** The non-signaling-co-receptor carve-out
-     now covers betaglycan/TGFBR3, the RGM family (HJV, RGMA, RGMB) and endoglin/ENG, on a
-     two-prong test (no signaling kinase domain, and no named GO pathway with the ligand). The
-     second prong excludes GDF15-GFRAL (GO:0160144 exists), so GDF15's GFRAL rows are MODIFY. The
+     now covers betaglycan/TGFBR3 and the RGM family (HJV, RGMA, RGMB), on a two-prong test (no
+     signaling kinase domain, and no named GO pathway with the ligand). Endoglin/ENG was
+     identified as a further candidate, but its only rows (BMP7, TGFB3) are bare GO:0005515
+     protein binding, removed under the protein-binding policy, so it is not among the kept
+     rows. The second prong excludes GDF15-GFRAL (GO:0160144 exists), so GDF15's GFRAL rows are
+     MODIFY. The
      carve-out remains a proposal for curator sign-off; BMP2 and BMP7 each carry one intentional
      GO:0070700 action-consistency warning as a result.
    - **Follow-ups opened by the reviews (non-blocking, for a later pass):** BMP4 (already merged)
