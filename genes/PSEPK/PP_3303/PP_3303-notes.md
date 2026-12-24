@@ -21,7 +21,7 @@ Alignments (Biopython PairwiseAligner, BLOSUM62, gap -11/-1, global):
 | pair | identity |
 |---|---|
 | Q88HQ0 vs Pput_2422 (F1 FabF2) | 415/430 = 96.5% |
-| Q88HQ0 vs Q88LL4 (KT2440 FabF) | 210/420 = 50.0% |
+| Q88HQ0 vs Q88LL4 (KT2440 FabF) | 207/413 = 50.1% |
 | Q88HQ0 vs P0AAI5 (*E. coli* FabF) | 203/410 = 49.5% |
 | Q88HQ0 vs Q88FC3 (KT2440 FabB) | 149/402 = 37.1% |
 
@@ -30,6 +30,13 @@ a TetR repressor first and *fabF2* last, with "the two intervening genes encode 
 unrelated efflux pump"; KT2440 PP_3300–PP_3303 is the same arrangement, and the
 proteins match: PP_3300/Pput_2425 89.7%, PP_3301/Pput_2424 95.6%, PP_3302/Pput_2423
 98.3%.
+
+All of these numbers are recomputed by
+`PP_3303-bioinformatics/identify_paralogs.py`, with the output and method in
+that folder's `RESULTS.md`. Writing that script corrected one figure in the
+table above: "210/420 = 50.0%" was really PP_3303 against *F1* FabF1, not
+against KT2440 FabF, which is 207/413 = 50.1%. Both are about 50% and no
+conclusion changes, but the number had been attributed to the wrong pair.
 
 What the paper establishes for that protein:
 
@@ -54,3 +61,10 @@ match the KT2440 *fabB* and *fabF* reviews, and was dropped from
 the GO_REF:0000002 row now in GOA. No unsaturated-fatty-acid process term is
 asserted: the capability is shown for the F1 counterpart on derepression, not for
 this protein in this strain.
+
+### Review round 2
+
+- `GO:0016746` and `GO:0016747` relabelled from `MARK_AS_OVER_ANNOTATED` to
+  `TOO_GENERAL`, for the reason given in the fabF notes: the rows' own reasons state
+  the `TOO_GENERAL` case, and `GO:0004315`, accepted here, is a descendant of both.
+- Added `PP_3303-bioinformatics/` so the identity figures are reproducible.

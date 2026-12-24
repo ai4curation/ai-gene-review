@@ -89,3 +89,18 @@ active site cysteine of the ketosynthase, is essential for PKS activity", and
 is marked DISPUTED and no decarboxylase activity is annotated. GO has no
 malonyl-ACP decarboxylase term (the nearest, GO:0050080, is CoA-specific) and no
 chain-length-factor term, so the `proposed_new_terms` entry carries the request.
+
+### Review round 2
+
+- `PMID:10684659`'s residue numbering is no longer equated with this sequence. The
+  paper's Q171 would be Q161 here at an offset of -10, but its other named residue,
+  the "universally conserved S145", is Ser at position 145 of Q02062 itself, an
+  offset of 0. The two cannot both hold and the abstract does not say which sequence
+  it numbers. Nothing depends on the equation: Q161 is established from the sequence
+  and the alignment, confirmed in `PP_3303-bioinformatics/RESULTS.md` by anchoring on
+  both actI-ORF1 and *E. coli* FabF, which agree.
+- The `PMID:10519556` decarboxylase conflict is now in the structured slot, as
+  `findings[].finding_review` with `finding_status: DISPUTED` and `superseded_by`,
+  rather than in `reference_review` prose alone.
+- The `GO:0004315` REMOVE now says why its two acyltransferase parents are kept as
+  `MARK_AS_OVER_ANNOTATED` instead of removed with it.

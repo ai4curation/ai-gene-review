@@ -37,3 +37,21 @@ the KT2440 *fabB* review used. The same QuickGO query shape returns those rows a
 
 The catalytic triad is intact: C164/H304/H341, aligning to C164/H304/H341 of
 *E. coli* FabF, with Cys164 annotated as an active site by UniProt.
+
+### Review round 2
+
+- `GO:0016746` and `GO:0016747` relabelled from `MARK_AS_OVER_ANNOTATED` to
+  `TOO_GENERAL`. Their reasons already said the chemistry is right and the accepted
+  `GO:0004315` covers the substrate class, which is the `TOO_GENERAL` definition;
+  `MARK_AS_OVER_ANNOTATED` would assert the terms are partly wrong. `GO:0004315` is a
+  descendant of both (QuickGO), the consistency table marks `TOO_GENERAL ANCESTOR_OF
+  ACCEPT` as OK, and the sibling `ECOLI/fabB` and `ECOLI/fabF` reviews judge the
+  identical InterPro rows the same way.
+- Corrected a false statement in the `GO:1903966` reason. It claimed the term is
+  "not an ancestor or descendant of GO:0006633"; `GO:0006633` is in fact its direct
+  parent. Both rows are kept, because the parent also covers the saturated-chain
+  elongation the ortholog carries, which the child does not.
+- The ISS row now cites the sequence it was inferred from, GenBank ABQ79922
+  (Pput_3798). Its UniProt accessions A5W712 and Q2XHL2 are both deleted as "Not part
+  of a reference proteome" (checked 2026-12-24), so a UniProtKB accession would have
+  been a dead identifier.
