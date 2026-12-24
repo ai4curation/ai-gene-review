@@ -13,7 +13,7 @@ The Results define the class II threshold as “a 3-fold enrichment in two exper
 
 ## RBPbase study-specific entries
 
-The three excerpts below reproduce columns A (symbol), B (gene ID) and the indicated study column from worksheet 1 of each RBPbase workbook. Each uses the experiment performed in that species. Study identifiers and short names were checked against the [RBPbase study index](https://apps.embl.de/rbpbase/data/RIC_STUDIES.Rda) (SHA-256 `9b84664f080b9cf5a3128c48a05e2e078605829ac174872c1e08985422f6398a`). These entries index the published experiments and do not constitute independent replication of them.
+The three excerpts below reproduce columns A (symbol), B (gene ID) and the indicated study columns from worksheet 1 of each RBPbase workbook. Each uses the experiment performed in that species. Study identifiers and short names were checked against the [RBPbase study index](https://apps.embl.de/rbpbase/data/RIC_STUDIES.Rda) (SHA-256 `9b84664f080b9cf5a3128c48a05e2e078605829ac174872c1e08985422f6398a`). These entries index the published experiments and do not constitute independent replication of them.
 
 ### Human HEK293
 
@@ -25,10 +25,16 @@ HEATR6	ENSG00000068097	YES
 
 ### Mouse HL-1 cardiomyocytes
 
-Liao et al., PMID:27452465. Row 31704, column G, `Mm_HL-1-RIC` (`RBPBASE000000017.1`, Mm_Liao2016_IC). [Mouse workbook](https://apps.embl.de/rbpbase/data/RBPbase_Mm_DescriptiveID.xlsx). SHA-256 `cac4e1ea6b7d3f35086f4b3350868005b0d2f21ea4b24d2ce9da6446ab085462`.
+Liao et al., PMID:27452465. Row 31704, columns G and H, `Mm_HL-1-RIC` and `Mm_HL-1-RBDmap` (`RBPBASE000000017.1` and `RBPBASE000000018.1`). [Mouse workbook](https://apps.embl.de/rbpbase/data/RBPbase_Mm_DescriptiveID.xlsx). SHA-256 `cac4e1ea6b7d3f35086f4b3350868005b0d2f21ea4b24d2ce9da6446ab085462`.
 
 ```tsv
-Heatr6	ENSMUSG00000000976	YES
+Heatr6	ENSMUSG00000000976	YES	no
+```
+
+Liao et al. report a capture hit for Heatr6 in Table S3, worksheet `Table S3`, row 973 (A–D). The capture column is marked `+` and the RBDmap column is empty. Table S2 lists one Heatr6 peptide in the released fraction, worksheet `Table S2. "Rpep"`, row 976 (A–F and Q reproduced below). It lists no Heatr6 peptide in the Npep or candidate Npep worksheets. [Primary Table S3](https://pmc-oa-opendata.s3.amazonaws.com/PMC4977271.1/mmc4.xlsx) (SHA-256 `47a5faa650140faa2a8953f91b621927c00ee30734b843ac4da44c146240c290`) · [Primary Table S2](https://pmc-oa-opendata.s3.amazonaws.com/PMC4977271.1/mmc3.xlsx) (SHA-256 `2f55fd9f978378cbabad7afdf1c9403176200b4916fc951996f93cf82034d8bd`)
+
+```tsv
+Q6P1G0	ENSMUSG00000000976	Heatr6	SEDTTDFLEFK	1056	1066	Rpep
 ```
 
 ### Drosophila embryos
