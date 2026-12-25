@@ -228,5 +228,35 @@ does exist.
 
 ## Co-review with the dismech entry
 
-See the history record and the PR description for what was exchanged and agreed with the paired
-disease-entry session.
+The disease entry (dismech, MONDO:0012786) and this review were checked against each other on
+2026-12-25. Points of agreement, reached independently and then compared:
+
+- Core function: creatine transmembrane transporter activity by uniport, with net efflux from
+  creatine-loaded cells; no monocarboxylate or proton-symport activity is supported.
+- Guanidinoacetate: a second, lower-affinity substrate. The disease entry first held it as evenly
+  contested and moved to this review's position on the labelled-flux and knockdown evidence; both
+  sides keep the negative competition result on record.
+- Numbering: both sides computed the same split (canonical = reported + 30 for p.Q215X, p.G407S
+  and the 2020 mutagenesis residues; no shift for the 2017 variant screen). The disease side
+  supplied the ClinVar name of the family allele, which it reports as NM_213606.4:c.733C>T
+  (p.Gln245Ter) in canonical numbering, so the legacy change is c.643C>T and the c.643C>A printed
+  in PMID:26376857 and PMID:33459166 is a misprint (C to A at that codon would not give a stop).
+- Glucosuria is modelled on a separate SLC5A2 node, not as a consequence of SLC16A12.
+- The mechanism of dominance stays three-way unresolved (toxicity of the retained protein,
+  haploinsufficiency, dominant-negative), with no unfolded protein response node, and the question
+  whether the truncated protein binds or sequesters basigin is kept as an open question only.
+- The disease side confirmed that no human lens data exist for the truncating allele.
+
+What this review asked the disease side to change: its ER-retention node listed BSG as a
+participating gene and an increased ERAD pathway; the data show proteasome-dependent loss of the
+retained mutant protein in transfected cells, with no measurement of basigin or of pathway
+activity, and the lens fibre cell context is inferred from an epithelial cell line.
+
+Reported by the disease side and not read here (variants are its concern; the residues were
+checked against the canonical sequence and match): p.Asn333Asp in a sporadic congenital cataract
+case (PMID:27307692), which is the position aligned with the Arg313 of MCT1; p.Ala135Val
+(PMID:27878435); and a frameshift at Gly326 (PMID:40025527). None has been tested functionally, and
+the abstracts of these papers do not name the gene. The disease side also reports population data
+against simple haploinsufficiency (many loss-of-function alleles in gnomAD, including stop codons
+flanking codon 245). These are leads for a future revision of this review, not evidence used in
+it.
