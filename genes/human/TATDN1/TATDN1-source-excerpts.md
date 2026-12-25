@@ -2,13 +2,7 @@
 
 ## Electronic mappings
 
-[ARBA00029205](https://rest.uniprot.org/arba/ARBA00029205.json), mainRule.annotations
-
-`{"annotationType":"ANNOTATION","dbReference":{"database":"GO","id":"GO:0004520","properties":[{"key":"GoTerm","value":"-"},{"key":"GoEvidenceType","value":":-"}]}}`
-
-[ARBA00026277](https://rest.uniprot.org/arba/ARBA00026277.json), mainRule.annotations
-
-`{"annotationType":"ANNOTATION","dbReference":{"database":"GO","id":"GO:0016788","properties":[{"key":"GoTerm","value":"-"},{"key":"GoEvidenceType","value":":-"}]}}`
+The GOA rows identify [ARBA00029205](https://rest.uniprot.org/arba/ARBA00029205.json) and [ARBA00026277](https://rest.uniprot.org/arba/ARBA00026277.json) as their source rules.
 
 [InterPro2GO](https://current.geneontology.org/ontology/external2go/interpro2go)
 
