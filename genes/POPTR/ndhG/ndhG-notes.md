@@ -1,5 +1,9 @@
-# ndhG notes
+# Poplar ndhG
 
-- Reviewed GOA against `ndhG-uniprot.txt` and `ndhG-goa.tsv`.
-- Core interpretation: Chloroplast NDH subunit 6 membrane protein that contributes to NAD(P)H-plastoquinone oxidoreductase-linked proton translocation.
-- Main evidence source: [file:POPTR/ndhG/ndhG-uniprot.txt].
+The poplar chloroplast encodes NdhG (Poptr_cp082, UniProt A4GYW9). Its curated location is a homology assignment to the chloroplast thylakoid membrane. [UniProt A4GYW9, SUBCELLULAR LOCATION, "Plastid, chloroplast thylakoid membrane"](https://www.uniprot.org/uniprotkb/A4GYW9/entry)
+
+**Electron donor and acceptor.** The Arabidopsis CRR31 experiment measured ferredoxin-dependent reduction of plastoquinone by chloroplast NDH. It identifies the donor and acceptor for the complex. [PMID:21505067 "CRR31 was essential for the efficient operation of Fd-dependent plastoquinone reduction in vitro."]
+
+**NdhG's place in the complex.** The spinach cryo-EM structure places NdhG in the membrane arm and places the plastoquinone-binding site in NdhH and NdhK. The homology inference for poplar is that NdhG contributes to the assembled enzyme's activity. [PMID:39856350 "subunits NdhC, NdhG and NdhE in the membrane arm"] [PMID:39856350 "the PQ-binding site in subunits NdhH and NdhK"]
+
+**Proton transport.** Higher-plant NDH couples electron transfer to proton movement into the thylakoid lumen. The published stoichiometry applies to the assembled pump. [PMID:28559282 "pumps approximately two protons from the chloroplast stroma to the lumen per electron transferred from ferredoxin to plastoquinone"]
