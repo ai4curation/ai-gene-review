@@ -1,0 +1,5 @@
+# AFUA_2G08890 curation notes
+
+The Af293 genome contains several entries whose names or fold descriptions can retrieve a DHFR search. AFUA_2G08890 (Q4X1T0) has the DHFR-specific family IPR012259 and conserved site IPR017925. AFUA_3G06620 (Q4WWP7) carries an FSH-like hydrolase domain. AFUA_8G06820 (Q4WBU1) carries the Rib7 reductase family IPR002734 and the broader DHFR-like superfamily. The substrate assignment here is specific to Q4X1T0. [AFUA_2G08890](https://www.uniprot.org/uniprotkb/Q4X1T0/entry) · [AFUA_3G06620](https://www.uniprot.org/uniprotkb/Q4WWP7/entry) · [AFUA_8G06820](https://www.uniprot.org/uniprotkb/Q4WBU1/entry)
+
+The PTHR48069 root has separate ancestral assertions for metabolism of oxidized folic acid and for synthesis of tetrahydrofolate. The distinction matters here because the measured fungal reaction uses dihydrofolate. The specific process also places Af293 DHFR in the final reduction step of the tetrahydrofolate pathway. [Family annotations](../../../interpro/panther/PTHR48069/PTHR48069-paint.tsv) · [Fungal assay](https://pubmed.ncbi.nlm.nih.gov/2642898/) · [Pathway module](../../../modules/tetrahydrofolate_biosynthesis.yaml)

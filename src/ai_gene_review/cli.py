@@ -5349,6 +5349,87 @@ def panther_release_diff(
 
 
 @app.command()
+def panther_iba_eval(
+    old: Annotated[str, typer.Argument(help="Earlier PAINT snapshot, RELEASE/DATE, e.g. 19.0/2025-10-01.")],
+    new: Annotated[str, typer.Argument(help="Later PAINT snapshot, RELEASE/DATE, e.g. 19.0/2026-08-28.")],
+    output_dir: Annotated[
+        Optional[Path],
+        typer.Option("--output-dir", help="Repository root (default: cwd)."),
+    ] = None,
+    ontology: Annotated[
+        bool,
+        typer.Option(
+            "--ontology/--no-ontology",
+            help="Consult the GO sqlite snapshot to tell obsolete terms from terms PAINT "
+            "dropped everywhere (--no-ontology: corpus GOA labels only).",
+        ),
+    ] = True,
+):
+    """Score reviewed IBA rows against what PAINT did to them between two snapshots.
+
+    Reads both snapshots' leaf GAFs (downloaded into <repo>/.cache/panther), classifies
+    every positive IBA row in the gene reviews as kept, moved, removed, negated or
+    term-retired, and reports drop rates per review action with the relative risk
+    against ACCEPT, for all rows and for rows independent of our PAINT feedback and
+    reviewed before the new snapshot. Writes
+    <repo>/reports/panther-iba-eval-<old>-to-<new>.yaml and .md (git-ignored).
+
+    Example:
+        ai-gene-review panther-iba-eval 19.0/2025-10-01 19.0/2026-08-28
+    """
+    import yaml
+
+    from ai_gene_review.analysis.panther_iba_eval import (
+        LEAF_GAF,
+        Snapshot,
+        evaluate,
+        go_obsolete_check,
+        load_feedback,
+        load_leaf_state,
+        load_reviewed_rows,
+        review_first_dates,
+        summary_table,
+    )
+    from ai_gene_review.etl.panther_paint import download_cached
+
+    repo_root = output_dir or Path.cwd()
+    snapshots = [Snapshot.parse(old), Snapshot.parse(new)]
+    if (snapshots[0].date, float(snapshots[0].release)) >= (
+        snapshots[1].date,
+        float(snapshots[1].release),
+    ):
+        raise typer.BadParameter(f"OLD ({old}) must be an earlier snapshot than NEW ({new})")
+    cache = repo_root / ".cache" / "panther"
+    rows = load_reviewed_rows(repo_root)
+    accessions = {row.accession for row in rows}
+    states = []
+    for snap in snapshots:
+        typer.echo(f"reading PAINT {snap.release}/{snap.date} leaf GAF")
+        path = download_cached(snap.url(LEAF_GAF), snap.cache_dir(cache))
+        states.append(load_leaf_state(path, accessions))
+    report = evaluate(
+        rows,
+        states[0],
+        states[1],
+        load_feedback(repo_root),
+        review_first_dates(repo_root),
+        snapshots[1].date,
+        go_obsolete_check(repo_root, use_ontology=ontology),
+    )
+    report = {"old": old, "new": new, **report}
+    stem = f"panther-iba-eval-{snapshots[0].label}-to-{snapshots[1].label}"
+    reports = repo_root / "reports"
+    reports.mkdir(parents=True, exist_ok=True)
+    (reports / f"{stem}.yaml").write_text(
+        yaml.safe_dump(report, sort_keys=False, allow_unicode=True, width=120)
+    )
+    table = summary_table(report)
+    (reports / f"{stem}.md").write_text(f"# PAINT {old} to {new}: reviewed IBA rows\n\n{table}\n")
+    typer.echo(table)
+    typer.echo(f"✓ Wrote {reports / stem}.yaml and .md")
+
+
+@app.command()
 def verify_panther_paint(
     output_dir: Annotated[
         Optional[Path],
