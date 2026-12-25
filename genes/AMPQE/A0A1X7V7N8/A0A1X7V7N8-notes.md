@@ -30,6 +30,28 @@ reticulum lumen. There is no experimental annotation, in any aspect, from any
 source. The entire functional record for this protein is one automated
 propagation, so this review is an audit of that propagation.
 
+**The graft node, and why the four rows are not one grounding.** The sponge
+entry has no PANTHER tree placement of its own, but `FOXRED2-phylo.yaml` (from
+`just phylo human FOXRED2`) resolves both the graft point and the nodes the four
+terms come from. `PTN000545585` is not merely "the graft node": it is a
+**SPECIATION node at taxon Deuterostomia with 30 leaves**
+[file:human/FOXRED2/FOXRED2-phylo.yaml "{node: PTN000545585, event: SPECIATION,
+taxon: Deuterostomia, branch: 0.249, leaves: 30}"], so TreeGrafter has placed a
+poriferan sequence inside a deuterostome-only clade. Above it the four terms
+split into two groups:
+
+- `GO:0004497` and `GO:0050660` are asserted at the family **root**,
+  `PTN002461028`, "a speciation node at LUCA, with 752 leaves in 95 species and
+  53 subfamilies", 8 nodes above the graft point.
+- `GO:0036503` and `GO:0005788` are asserted at `PTN001125207`, "a speciation
+  node at Metazoa-Choanoflagellida, with 40 leaves in 26 species and 1
+  subfamily", 3 nodes above the graft point, whose only seed is human FOXRED2's
+  own experimental annotation.
+
+The ERAD and ER-lumen rows therefore rest on *better* propagation than the two
+molecular-function rows, and the reasons for doubting them have to be specific to
+the claims rather than to the strength of the source.
+
 ## No provider deep research
 
 `just deep-research AMPQE A0A1X7V7N8 --provider perplexity` failed with
@@ -47,7 +69,26 @@ retained, and **no conclusion here rests on OpenScientist**. Every verdict below
 rests on the motif scan in `A0A1X7V7N8-bioinformatics/`, the primary literature,
 the PANTHER placement and the UniProt record.
 
-## Family context: a characterised relative does halogen chemistry, not monooxygenation
+## Family context: characterised monooxygenases exist, but they are plant YUCCAs in other subfamilies
+
+The family-level monooxygenase evidence is real, and any argument about
+`GO:0004497` has to start there rather than with "nobody has assayed it".
+PTHR43539 is integrated by InterPro as **IPR050982 "Auxin biosynthesis and
+cation transport"** — a cross-reference the sponge's own record carries
+[file:AMPQE/A0A1X7V7N8/A0A1X7V7N8-uniprot.txt "DR   InterPro; IPR050982;
+Auxin_biosynth/cation_transpt."] — and 15 of the 26 representative entries
+InterPro lists for the family are plant YUCCA indole-3-pyruvate monooxygenases
+(`interpro/panther/PTHR43539/PTHR43539-entries.csv`), beginning with
+"Indole-3-pyruvate monooxygenase YUCCA1". The eight seeds behind the root-level
+`GO:0004497` assertion are flavin monooxygenases of the YUCCA and FMO types from
+plants, fungi, an insect and two bacteria, as the merged FOXRED2 review sets out
+for the same node.
+
+So the objection to the row is **granularity**, not absence of data: a node
+spanning 53 subfamilies cannot say which flavin chemistry the ERFAD-like animal
+branch performs. What follows below is about that branch, not the family.
+
+## Within the ERFAD-like branch, the one characterised relative does halogen chemistry
 
 The decisive new context is the oroidin pathway [PMID:41506867]. Working in
 *Axinella corrugata*, the authors found a biosynthetic cluster (GenBank
@@ -70,16 +111,17 @@ AlphaFold3 TM-score of 0.85 against it.
 
 Two consequences follow for the rows under review.
 
-1. **The family is functionally heterogeneous.** One member is an ERAD component
-   (human ERFAD, by IMP) and another is a secondary-metabolite halogenase. The
-   authors are explicit that the family's chemistry is unsolved
+1. **The ERFAD-like branch is functionally heterogeneous.** One member is an ERAD
+   component (human ERFAD, by IMP) and another is a secondary-metabolite
+   halogenase. The authors are explicit that ERFAD's own chemistry is unsolved
    [PMID:41506867 "class of halogenase that is related to ERFAD, an essential
-   enzyme but for which no enzymatic reaction has been characterized."]. A graft
-   that assigns a specific catalytic activity anywhere in this family is
-   therefore assigning something nobody has established.
-2. **Monooxygenase is the wrong specific activity even for the one member whose
-   chemistry is known.** The family name PANTHER carries ("FLAVIN-BINDING
-   MONOOXYGENASE-LIKE PROTEIN") describes a fold, not a demonstrated reaction.
+   enzyme but for which no enzymatic reaction has been characterized."]. This is
+   a statement about ERFAD and its close relatives, not about PTHR43539 as a
+   whole, whose plant members are characterised monooxygenases.
+2. **Monooxygenase is the wrong specific activity even for the one member of this
+   branch whose chemistry is known.** The family name PANTHER carries
+   ("FLAVIN-BINDING MONOOXYGENASE-LIKE PROTEIN") describes a fold shared with the
+   plant YUCCAs, not a reaction demonstrated for any animal member.
 
 The paper also reports the gene-copy pattern [PMID:41506867 "At least two
 versions of ERFAD-like genes were detected in PIA-producing sponges, while only
@@ -122,16 +164,19 @@ invalid for this family.
 
 ## Curation decisions
 
-- `GO:0050660` FAD binding — **ACCEPT**. Family-defining, motif present,
-  experimentally demonstrated for the human member.
-- `GO:0004497` monooxygenase activity — **MARK_AS_OVER_ANNOTATED**. A specific
-  catalytic claim that no member has been shown to perform, in a family whose one
-  characterised reaction is halogenation.
+- `GO:0050660` FAD binding — **ACCEPT**. Family-defining, so exactly what a
+  root-level node can carry; motif present, experimentally demonstrated for the
+  human member, which is itself one of the two seeds for that node.
+- `GO:0004497` monooxygenase activity — **MARK_AS_OVER_ANNOTATED**. The same
+  root-level node, but a reaction claim: the seeds are plant YUCCA and microbial
+  FMO enzymes from other subfamilies, and within the ERFAD-like branch the one
+  characterised reaction is halogenation. Granularity, not absence of data.
 - `GO:0005788` ER lumen — **MARK_AS_OVER_ANNOTATED**. Transit is not residence;
   the retention signal is absent.
-- `GO:0036503` ERAD — **UNDECIDED**. Plausible by descent from the human IMP, but
-  resting entirely on a graft, with no data on this protein and a functionally
-  heterogeneous family.
+- `GO:0036503` ERAD — **UNDECIDED**. The best-propagated of the four, from a
+  single-subfamily metazoan node seeded by the human IMP. What leaves it
+  undecided is the missing ER-retention signal, which puts the compartment in
+  doubt, not any weakness at the source.
 
 No `NEW` rows are proposed. Nothing here identifies an activity for this protein,
 and proposing a halogenase term on the strength of a 43%-identical relative in
