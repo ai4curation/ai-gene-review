@@ -14,6 +14,10 @@ The Borchert et al. matrix covers 332 KT2440 growth measurements for PP_4789. Th
 
 The released TreeGrafter rows, the PA3983 IBA and the ARBA condition and conclusion are quoted in the [source mappings](source-mappings.md). The [5YZ2 header excerpt](5YZ2-header-excerpt.txt) identifies the crystallized construct and species. [PDB header](https://files.rcsb.org/header/5YZ2.pdb)
 
+The [five root-to-leaf paths](PTHR22777-v20-lineages.tsv) come from the PANTHER v20 tree. The PAINT 19.0 TreeGrafter table supplies the GO assignments and subfamily labels. In v20, both the PA3983 and YbeX paths pass through PTN000512581 and then PTN000512637. Each membrane-source path contains the former alone. The SF17 and SF27 labels on the released annotation rows thus identify an ancestor and a descendant.
+
+Full-length E. coli K-12 CorC (P0AE78 residues 1–292, PDB 4HG0) also contains AMP. All twelve residues listed for AMP A301 fall between I74 and D183 in the CBS pair. The C-terminal KT2440 match corresponds to PCMH subdomain 2 and overlaps the CorC/HlyC domain. A match to one subdomain does not identify the two-subdomain FAD pocket described by InterPro. [4HG0 deposition](https://www.rcsb.org/structure/4HG0) · [Deposited binding site](4HG0-header-excerpt.txt) · [InterPro entries and intervals](source-mappings.md)
+
 ## Reproduce the comparison
 
 Run `python inspect_corc.py inputs/ raw_data/` with Biopython and openpyxl. The script reads the native sequence from the parent gene folder, uses global BLOSUM62 alignment (gap opening −10, extension −0.5), and excludes gap columns from the identity denominator. Save the PANTHER response as `tree`, the native InterPro JSON as `dom-Q88DN5`, the ARBA JSON as `rule.json`, and Table S3 under its published filename in `inputs/`. Supply the two CSV files from the cited fitness revision in `raw_data/`. [InterPro JSON](https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q88DN5?page_size=200)
