@@ -135,7 +135,8 @@ slot is reused. Since 2026-12-19 batches run in the smaller groups described bel
   [`refresh_gocam_batches.py`](refresh_gocam_batches.py), against `main` at `d28c6cea` and the
   files changed by open PRs. 91 models and 71 genes reviewed since 2026-12-08 moved to each
   batch's `dropped_since_plan`, leaving 1,544 models and 3,171 genes to review. The tables
-  above keep their 2026-12-08 numbers; the YAML and the table below are current.
+  above keep their 2026-12-08 numbers; the YAML and the group table were brought current at
+  that refresh, and have since been refreshed again (see "Refresh 2026-12-25").
 - **Gene entries cleaned.** Isoforms, cleavage chains (`-PRO_`) and Protein Ontology forms
   now point at the host gene folder they are reviewed in, with the original id kept as
   `resolved_from`. The Protein Ontology root (`PR:000000001`) and ComplexPortal complexes moved
@@ -149,18 +150,51 @@ slot is reused. Since 2026-12-19 batches run in the smaller groups described bel
   once the previous group's PRs are open. Groups are ordered so that a batch never runs before
   a batch that owns genes in its models.
 
+Numbers below are from the 2026-12-25 refresh described under "Refresh 2026-12-25".
+
 | Group | Batch | Models left | Genes left | Genes owned by |
 | --- | --- | --- | --- | --- |
-| 1 | `hedgehog` | 4 | 9 | |
+| 1 | `hedgehog` | 0 | 1 | |
 | 1 | `gpcr_melanocortin` | 27 | 6 | |
-| 1 | `nachr` | 40 | 7 | |
-| 2 | `complement_coagulation_ras-02` | 8 | 14 | |
+| 1 | `nachr` | 1 | 0 | |
+| 2 | `complement_coagulation_ras-02` | 7 | 14 | |
 | 2 | `cytokine_gp130` | 15 | 16 | |
 | 2 | `gpcr_aminergic-01` | 34 | 18 | |
-| 3 | `mtorc1-01` | 25 | 24 | |
-| 3 | `t_cell_costim_checkpoint-01` | 25 | 24 | `cytokine_gp130`, `hedgehog` |
+| 3 | `mtorc1-01` | 24 | 24 | |
+| 3 | `t_cell_costim_checkpoint-01` | 25 | 24 | `cytokine_gp130` |
 | 4 | `inflammasome_pyroptosis-01` | 30 | 24 | `mtorc1-01`, `t_cell_costim_checkpoint-01` |
 | 4 | `purine_metabolism-01` | 19 | 27 | |
+
+`hedgehog` and `nachr` are now all but finished — between them one model and one gene
+remain — so group 1 is effectively `gpcr_melanocortin` plus two short tails.
+`t_cell_costim_checkpoint-01` no longer waits on `hedgehog`, which owns almost nothing.
+
+## Refresh 2026-12-25
+
+- **Two resolution bugs fixed in the generator**, both found in review of this PR.
+  Bare Protein Ontology ids (`PR:000050507 "spg1/GTP Spom"`, with no accession embedded)
+  had their stripped symbol re-expanded from `gocams/index.tsv`, whose label for that id
+  is the state string itself, so they never matched their gene folder; the override now
+  applies only when the id actually resolved to a different host. And species suffixes
+  outside the model-organism table were bucketed as `"?"` and so never tested, even though
+  for non-model organisms the suffix *is* the directory name (`epr BACSU` -> `genes/BACSU`);
+  `species_dir()` now returns the suffix itself, and reports the entries it still cannot
+  resolve instead of silently retaining them.
+- **Effect.** `clp1` and `spg1` drop, both already reviewed on `main`. No mnemonic-species
+  entry drops today — none of them is reviewed yet — but future refreshes will catch them
+  as they land. What remains untested is 132 entries whose suffix is a bare
+  `NCBITaxon:<id>` carrying no mnemonic; the generator now prints that count and its
+  breakdown on every run.
+- **Regenerated against `main` at `5b439767`**, 2026-12-25: 1,481 models and 3,144 genes
+  to review, down from 1,544 and 3,171. Cumulative `dropped_since_plan` is 154 models and
+  98 genes. This run used `--ref origin/main` only, without `--open-pr-files`, so the
+  open-PR drops recorded by the 2026-12-19 run are preserved but no new ones were
+  computed; the refresh command below, run with the TSV before a group starts, remains
+  the full form.
+- **Known residue.** The `sid4` pair (`PR:000086274`, `PR:000044611`) is still two entries
+  in `cell_cycle_cilia-10` for one gene. Deduplication is keyed on the resolved host, which
+  for two distinct bare `PR:` ids is two distinct values, so the fix above does not collapse
+  them; keying it on the review target instead would, and is left as an author decision.
 
 To refresh again before a group starts, from the repository root:
 

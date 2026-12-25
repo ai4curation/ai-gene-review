@@ -74,10 +74,34 @@ def resolve_gene(entry: dict, labels: dict[str, str]) -> tuple[str, str, str | N
         sym = sym.split("/")[0]
         if sp == "Mmus" and len(sym) > 1 and sym[0] == "m" and sym[1:].isupper():
             sym = sym[1:].capitalize()
-        host_label = labels.get(host)
-        if host_label:
-            sym = host_label.rpartition(" ")[0]
+        # Only when the PR: id carried an accession we resolved away from. For a bare
+        # PR: id, host is still gid, and labels[gid] is that same id's index.tsv label
+        # -- the state string ("spg1/GTP Spom") -- so the override would re-expand the
+        # symbol the split above just stripped, and the gene would never match its
+        # genes/ folder.
+        if host != gid:
+            host_label = labels.get(host)
+            if host_label:
+                sym = host_label.rpartition(" ")[0]
     return host, sym, sp or None
+
+
+def species_dir(sp: str | None) -> str | None:
+    """Return the genes/ directory for a label species suffix, or None if it has none.
+
+    Model organisms use a lowercase directory name (SPECIES_DIR). Every other species
+    lives in a directory named after its UniProt mnemonic, which is the label suffix
+    itself: ``epr BACSU`` -> ``genes/BACSU``, ``fliC SALTY`` -> ``genes/SALTY``. An
+    ``NCBITaxon:<id>`` suffix carries no mnemonic and so cannot be resolved; None never
+    matches a reviewed gene, which keeps those entries in the plan as before.
+    """
+    if not sp:
+        return None
+    if sp in SPECIES_DIR:
+        return SPECIES_DIR[sp]
+    if sp.startswith("NCBITaxon:"):
+        return None
+    return sp
 
 
 def main() -> None:
@@ -137,6 +161,8 @@ def main() -> None:
             return "in open PR " + ", ".join(f"#{p}" for p in sorted(prs, key=int))
         return None
 
+    unresolved_species: collections.Counter[str] = collections.Counter()
+
     for b in plan["batches"]:
         dropped = b.setdefault("dropped_since_plan", {"models": [], "genes": []})
         keep = []
@@ -159,7 +185,10 @@ def main() -> None:
             if host in seen:
                 continue
             seen.add(host)
-            key = (SPECIES_DIR.get(sp or "", "?"), sym.lower())
+            sdir = species_dir(sp)
+            if sdir is None and sp:
+                unresolved_species[sp] += 1
+            key = (sdir, sym.lower())
             r = why(key in reviewed_genes, pr_genes.get(key, set()))
             if r:
                 dropped["genes"].append({"id": g["id"], "reason": r})
@@ -191,6 +220,10 @@ def main() -> None:
     plan = {**{k: plan[k] for k in head if k in plan}, **{k: v for k, v in plan.items() if k not in head}}
     a.out.write_text(yaml.safe_dump(plan, sort_keys=False, width=200, allow_unicode=True))
     print(f"{plan['n_models']} models, {plan['n_genes_to_review']} genes to review (base {base[:10]})")
+    if unresolved_species:
+        total = sum(unresolved_species.values())
+        listed = ", ".join(f"{s} x{n}" for s, n in unresolved_species.most_common())
+        print(f"{total} gene entries retained untested: no genes/ directory for {listed}")
 
 
 if __name__ == "__main__":
