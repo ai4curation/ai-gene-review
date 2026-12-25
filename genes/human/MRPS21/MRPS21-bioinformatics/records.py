@@ -109,7 +109,10 @@ def mappings(out):
         matches = fetch("https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/" + pdb)[pdb]["UniProt"]
         for acc, record in matches.items():
             if any(m["chain_id"] == chain for m in record["mappings"]):
-                out.writerow([pdb.upper(), chain, "PDBe accession", acc, target["source"][0]["organism_scientific_name"]])
+                entry = fetch(f"https://rest.uniprot.org/uniprotkb/{acc}.json")
+                out.writerow([pdb.upper(), chain, "PDBe sequence accession", acc, "UniProt organism",
+                              entry["organism"]["scientificName"], "PDB sample organism",
+                              target["source"][0]["organism_scientific_name"]])
         if pdb != "5mmm":
             canonical = fetch("https://rest.uniprot.org/uniprotkb/P82921.json")["sequence"]["value"]
             observed = target["sequence"]
