@@ -231,8 +231,8 @@ intracellular retention with Golgi as the compartment; failed T cell costimulati
 CTLA-4 and integrin binding left out on both sides; germinal centre formation and memory B
 cell differentiation carried by the downstream T/B-cell node and not as ICOSLG functions.
 Its independent structure computation on 6X4G/6X4T agrees with the feature map here
-(Asn219 buried, hydrogen-bonded to Ala136 O, Tyr164 O and the 220-222 backbone; ICOS
-interface all IgV).
+(Asn219 buried, hydrogen-bonded to Ala136 O, Tyr164 O and the 220-222 backbone; Asn219
+is not among the ICOS contacts).
 
 What the exchange changed in this review:
 
@@ -267,6 +267,23 @@ Where I did not follow the disease side:
 The disease side also reports unpublished ClinVar alleles (two splice-site, P167S, T157P)
 and that Pro167 packs in the same cluster as Asn219. Variants are its concern; the
 per-residue table here lets them be placed.
+
+## 2026-12-25 Review round 1
+
+The automated reviewer found a statement contradicted by its own quote: I had written that
+the ICOS-contacting residues are in the IgV domain, over a contact list that ends with
+T188, F190 and V200, which are in the IgC2 domain (141-227). Corrected: 14 of the 17
+contacts within 4 A are IgV; three are IgC2, at the edge of the interface. The published
+description of the main interface (ICOS FG loop against strands C, C' and the CC', C'D
+loops) is all IgV, and Asn219 is not a contact either way. I had the three residues right
+in the brief to the disease session and wrong in the reference finding and in the
+reconciliation paragraph above.
+
+The reviewer also thought GO:0031295 might be part_of GO:0042110 T cell activation. It is
+not: QuickGO (2026-12-25, is_a and part_of ancestors of GO:0031295) lists GO:0050870
+positive regulation of T cell activation and does not list GO:0042110. The MODIFY reason
+now records the check, and the T cell activation and Tfh differentiation reasons say why
+one moves to a regulation term and the other cannot.
 
 ## Curation follow-ups (not knowledge gaps)
 
