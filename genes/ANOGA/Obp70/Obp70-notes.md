@@ -6,7 +6,13 @@ Manoharan et al. list the mosquito locus, name and precursor length together in 
 
 He et al. subsequently reassigned the An. gambiae protein by phylogeny. “OBP70 and OBP71 earlier classified under Plus-C in An. gambiae are recognized as belonging to the group Obp59a of the Classic subfamily, and OBP69 earlier classified under Plus-C has been moved to the Atypical subfamily in this study.” The study identifies a sequence group. It does not report a ligand-binding experiment on Obp70. [PMID:26970073](https://pubmed.ncbi.nlm.nih.gov/26970073/)
 
+Counting cysteines in the mature chain (residues 30–200) gives eight at precursor positions 36, 53, 105, 109, 152, 174, 183, 192. UniProt models disulfides 105–174 and 152–183 by similarity. The other four cysteines have no annotated pairing. This count does not independently diagnose the classic six-cysteine pattern. The reassignment rests on the comparative phylogeny. [Q7Q5L4 features and sequence](Obp70-uniprot.txt) · [PMID:26970073](https://pubmed.ncbi.nlm.nih.gov/26970073/)
+
 NCBI Gene uses Obp73a for Gene ID 1276977 and lists Obp70 and AGAP006368 as aliases. Obp70 is also an alias of a different mosquito locus, AGAP007283. UniProt assigns Q7Q5L4 specifically to AGAP006368. [Gene 1276977](https://www.ncbi.nlm.nih.gov/gene/1276977) · [Gene 4397686](https://www.ncbi.nlm.nih.gov/gene/4397686) · [UniProt record](Obp70-uniprot.txt)
+
+## Functional evidence from the fly clade
+
+Sun et al. tested Drosophila Obp59a. “Here we find that humidity-detecting sensilla in the Drosophila antenna express and rely on a small protein, Obp59a. Mutants lacking this protein are defective in three hygrosensory behaviors, one operating over seconds, one over minutes, and one over hours.” Their odorant tests distinguish this phenotype from a general defect in odorant responses. “An Obp59a mutant was normal in response to both attractant and repellent odorants in behavioral tests.” These are behavioral results in the fly. Neither the comparative tree nor these assays identify a mosquito ligand or establish odorant transport or humidity sensing by Obp70. [PMID:30230472](https://pubmed.ncbi.nlm.nih.gov/30230472/)
 
 ## Evidence for the two GOA rows
 
