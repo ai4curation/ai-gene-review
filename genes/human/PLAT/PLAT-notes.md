@@ -25,12 +25,14 @@ On the participation test tPA plainly performs work in fibrinolysis — it makes
 protease that does the cleaving — so `GO:0031639` plasminogen activation is the core
 process and `GO:0042730` fibrinolysis is correctly carried as well.
 
-## Five rows that belong to PAI-1, in two different ways
+## Four rows that belong to PAI-1, in two different ways
 
 PLG's review found regulatory terms sitting on the regulated protein rather than the
 regulator. PLAT shows the same inversion in a sharper form, because tPA has one dominant
-inhibitor, SERPINE1 (PAI-1), and five rows carry PAI-1's properties. They split into two
-groups that need opposite treatments, which is the point worth recording.
+inhibitor, SERPINE1 (PAI-1), and four rows carry PAI-1's properties. They split into two
+groups that need opposite treatments, which is the point worth recording. A fifth row that
+the first version of this review put in the same bucket turned out to be a correct negated
+annotation, and is dealt with below.
 
 ### Deliberate complex-to-component propagation — a query, not a correction
 
@@ -61,34 +63,46 @@ as a wrong gene product. PMID:8508955 is a phage-display methods paper on PAI-1
 ("Functional display of human plasminogen-activator inhibitor 1 (PAI-1) on phages"), which
 is thin support for a process term on either gene.
 
-### Two BHF-UCL rows that are slips
+### One BHF-UCL row that is a slip, and one that was my own error
 
-In contrast, two 2010 rows from PAI-1 papers look like ordinary extraction errors.
+**`GO:0031012` extracellular matrix, IDA, PMID:1632457 — the curator was right and I was wrong.**
+The first version of these notes read this row as contradicting its own reference and asked
+for its deletion. That was an inversion. The row is **negated**: GOA carries it as
+`NOT|located_in` (`PLAT-goa.tsv` line 51), and the review file records `negated: true`. It
+therefore asserts that tPA is *not* in the extracellular matrix, which is exactly what the
+reference says: [PMID:1632457 "t-PA is present inside the cells, or at the cell surface, but
+is never associated with the extracellular matrix."]
 
-1. **`GO:0031012` extracellular matrix, IDA, PMID:1632457** is contradicted by its own
-   reference, in the sentence it evidently came from: [PMID:1632457 "t-PA is present inside
-   the cells, or at the cell surface, but is never associated with the extracellular
-   matrix."] The paper is titled "Plasminogen activator inhibitor-1 deposition in the
-   extracellular matrix of cultured human mesangial cells" — the protein deposited in the
-   matrix is PAI-1, and SERPINE1 carries the identical row from the same paper by the same
-   group (`SERPINE1 GO:0031012 IDA PMID:1632457 BHF-UCL`).
-   What makes this a confident call rather than a guess is that BHF-UCL made three location
-   rows from this paper on the same day — cytoplasm, cell surface and extracellular matrix —
-   and the single sentence above supports the first two exactly while explicitly negating
-   the third. The negation was dropped. The cytoplasm and cell-surface rows are therefore
-   *kept* on this gene's own direct evidence, which is also why I read the paper instead of
-   assuming the whole cluster was misplaced.
+BHF-UCL read that one sentence and made precisely the three rows it licenses — `located_in`
+cytoplasm, `located_in` cell surface, and `NOT|located_in` extracellular matrix. Nothing was
+dropped. The negative row is the most informative of the three, because it is the one that
+distinguishes tPA from PAI-1, which carries the *positive* matrix row from the same paper, by
+the same group, on the same day. Accepted, with no defect filed.
 
-2. **`GO:0045861` negative regulation of proteolysis, IDA, PMID:1695900** puts the
-   inhibitor's role on its target. The paper is about PAI-1 and vitronectin and says so:
-   [PMID:1695900 "In an attempt to alter the specificity of PAI-1 from an inhibitor of the
-   fibrinolytic system to an inhibitor of coagulation"]. tPA does not negatively regulate proteolysis; it is the proteolysis
-   being regulated. SERPINE1 carries `GO:0045861` by IDA, IMP, NAS, IBA and IEA, so the
-   term is firmly the inhibitor's. Judged PROBABLE rather than CONFIRMED because no row
-   from this exact reference sits on SERPINE1.
-   The same group annotated tPA's `GO:0004252` serine-type endopeptidase activity from this
-   same paper the day before, and that row is correct and kept — the paper does assay tPA's
-   activity, as the thing being inhibited.
+The error was mechanical rather than interpretive, which is the part worth recording: the
+decision table that built this review was keyed on term id, evidence code and reference, and
+never read the qualifier column or the `negated` field. It is the only NOT row across all
+five genes in this batch, which is why nothing else caught it. A removal justified by "the
+row contradicts its own reference" should always be checked against the qualifier first,
+because a negated row is *supposed* to contradict the positive reading.
+
+**`GO:0045861` negative regulation of proteolysis, IDA, PMID:1695900** puts the inhibitor's
+role on its target. The paper is about PAI-1 and vitronectin and says so: [PMID:1695900 "In
+an attempt to alter the specificity of PAI-1 from an inhibitor of the fibrinolytic system to
+an inhibitor of coagulation"]. tPA does not negatively regulate proteolysis; it is the
+proteolysis being regulated. `SERPINE1-goa.tsv` carries this term on two rows, and one of them
+is the **identical** annotation from the **identical** reference by the **identical** group
+(IDA, PMID:1695900, BHF-UCL), which is the criterion this batch uses for a confident
+wrong-gene call, so the defect is `CONFIRMED`.
+
+(An earlier version said SERPINE1 carried the term on five rows and that no row from this
+reference appeared there. Both were wrong — the five-row count belongs to `GO:0010757`, and
+the identical row does exist — and the second was the stated ground for downgrading the
+confidence to `PROBABLE`. Corrected rather than quietly dropped, because the explanation
+ships to BHF-UCL through `just export-source-defects`.)
+
+The same group annotated tPA's `GO:0004252` from this paper the previous day, and that row is
+correct and kept: the paper does assay tPA's activity, as the thing being inhibited.
 
 ## Terms kept at their own grain, and one checked asymmetry
 

@@ -21,9 +21,18 @@ It protects a clot in three ways, only the first of which is plain inhibition:
 
 1. Near-instantaneous stoichiometric trapping of free plasmin.
 2. Factor XIIIa cross-links its N-terminal glutamine to the fibrin alpha chains, so the
-   inhibitor is built into the clot it protects. This is why the `GO:0005577` fibrinogen
-   complex row is accepted here as a core location rather than treated as incidental
-   binding.
+   inhibitor is built into the clot it protects. The `GO:0005577` fibrinogen complex row is
+   *not* the way to say that, which was an error in the first version of this review. That
+   term is defined as "a highly soluble, elongated protein complex found in blood plasma …
+   converted into fibrin monomer by the action of thrombin" — fibrinogen, not fibrin — while
+   the row's reference reports the other side of that conversion: [PMID:17317851
+   "Met-alpha(2)AP is cleaved by antiplasmin-cleaving enzyme (APCE), yielding Asn-alpha(2)AP,
+   which is crosslinked into fibrin approximately 13 times faster than Met-alpha(2)AP"].
+   Being cross-linked into the polymer does not make a protein a constituent of the soluble
+   precursor. `genes/human/FN1` adjudicated this same distinction on this same term and
+   declined the assertion, so the row is marked over-annotated and the promotion to
+   `core_functions.in_complex` is withdrawn. A GO search returns no cellular-component term
+   for the fibrin clot at all, which is raised as a suggested question.
 3. Its C-terminal lysine-rich tail competes with fibrin for plasminogen's lysine-binding
    kringle sites.
 

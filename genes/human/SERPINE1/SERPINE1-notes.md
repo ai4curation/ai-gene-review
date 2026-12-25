@@ -70,11 +70,15 @@ elsewhere is mostly that the correctly-placed row already exists on this gene.
 | `GO:0051918` negative regulation of fibrinolysis | yes (NAS ×2, IDA) | PLG, PLAT, PLAU | removed from PLG; queried on PLAT and PLAU |
 | `GO:0010757` negative regulation of plasminogen activation | yes (IMP ×2, NAS, IDA, IBA) | PLAT, PLAU | queried on both |
 | `GO:0045861` negative regulation of proteolysis | yes (IDA, IEA) | PLAT | removed from PLAT |
-| `GO:0031012` extracellular matrix | yes (HDA ×2, NAS, IDA) | PLAT | removed from PLAT |
+| `GO:0031012` extracellular matrix | yes (HDA ×2, NAS, IDA) | PLAT, as a correct `NOT` row | accepted on PLAT |
 
-The last row is the clearest: PMID:1632457 reports PAI-1 as a major matrix component and
-states explicitly that t-PA is never associated with the matrix, yet both genes carried the
-row.
+The last row is the instructive one, and it is not a defect at all: PMID:1632457 reports
+PAI-1 as a major matrix component and states explicitly that t-PA is never associated with
+the matrix, and BHF-UCL recorded exactly that — the positive row on this gene and a
+`NOT|located_in` row on PLAT. The first version of the PLAT review misread the negated row as
+a positive assertion and asked for its removal; it is accepted there now. The contrast
+between the two genes' rows is the clearest single statement in this batch of what
+distinguishes the inhibitor from the enzyme.
 
 The two queried cases differ in kind from the removed ones and are recorded as `CHECK`
 queries rather than corrections. ComplexPortal propagates a complex's process annotations
