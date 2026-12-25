@@ -6,6 +6,8 @@ Castleman and colleagues traced the respiratory ciliary defect to a spoke-head s
 
 Immunofluorescence in RSPH1-mutant respiratory cilia and controls placed RSPH9 in the human axoneme. “a marked reduction in levels of both RSPH4A and RSPH9 spoke head markers from the ciliary axonemes” [PMID:24518672](https://pubmed.ncbi.nlm.nih.gov/24518672/).
 
+In respiratory cells from the DNAH11-mutant siblings, Figure E2 shows preserved staining for the spoke-head marker. “the affected siblings had normal ciliary composition ... and the RS head protein (RSPH) 9, as determined by IFM” [PMID:26909801](https://pubmed.ncbi.nlm.nih.gov/26909801/).
+
 ## Spoke-head structure and beating
 
 Mouse cryo-EM resolves the contact between the two head proteins. “Rsph4a and Rsph9 form a compact body” [PMID:34871179](https://pubmed.ncbi.nlm.nih.gov/34871179/).
@@ -20,7 +22,11 @@ Video microscopy showed impaired beating in sperm carrying an RSPH9 variant. “
 
 The comparative IQUB study assigns RSPH9 to the first spoke head in human and mouse sperm. “RSPH3, RSPH6A, RSPH9 and DYDC1 constituting the head” [PMID:39849482](https://pubmed.ncbi.nlm.nih.gov/39849482/).
 
-The original mouse IQUB knockout used for several NAS annotations tests the RS1 anchor. “absence of IQUB only resulted in male infertility, owing to the sperm motility defect” [PMID:36417862](https://pubmed.ncbi.nlm.nih.gov/36417862/).
+## Mouse sperm
+
+Figure S3B shows the staining phenotype after loss of Iqub. “the RSPH9 signal was discontinuous along the sperm flagella in KO mice” [PMID:36417862](https://pubmed.ncbi.nlm.nih.gov/36417862/).
+
+Figure 4D assigns RSPH9 to the head in the authors’ model of mouse RS1. “the RS1 head was composed of RSPH1, RSPH6A, and RSPH9” [PMID:36417862](https://pubmed.ncbi.nlm.nih.gov/36417862/).
 
 ## Spoke head 3
 
