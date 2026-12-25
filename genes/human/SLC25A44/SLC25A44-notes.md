@@ -17,3 +17,7 @@ Mouse brown-fat depletion affects valine oxidation and thermogenesis. [PMID:3143
 ## PANTHER and GO-CAM
 
 Human and mouse SLC25A44 align at 96% identity across both proteins. The three PAINT rows share a single mouse seed. The two nematode SF4 members and the placozoan and cnidarian root branches lack equivalent functional assays in the evidence examined. Mouse GO-CAMs 69a0c46f00000571, 69a0c46f00001390 and 69a0c46f00001542 place the transport step at the inner mitochondrial membrane. The literature review used primary sources directly after the automated research provider was unavailable.
+
+The PANTHER 19.0 release tree identifies the SF4 pair as G5EDJ9 (C. elegans) and A8XRL4 (C. briggsae). The two Nematostella leaves, A7STR6 and A7S1Q1, are SF2. The accession and organism were read from each tree leaf and joined by family and AN identifier to the release node-to-subfamily table. [Selected release records](../../../interpro/panther/PTHR46314/PTHR46314-subfamily-leaves.tsv) · [PANTHER 19 TreeGrafter release](https://data.pantherdb.org/ftp/downloads/TreeGrafter/PANTHER19.0_data.tar.gz)
+
+QuickGO returns a direct is_a edge from mitochondrial transmembrane transport (GO:1990542) to transmembrane transport (GO:0055085). Branched-chain amino acid transport (GO:0015803) does not have that path. The two processes respectively describe the mitochondrial membrane crossed and the cargo transported. [QuickGO paths and comparator rows](SLC25A44-source-mappings.txt)
