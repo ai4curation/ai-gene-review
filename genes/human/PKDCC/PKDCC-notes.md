@@ -57,6 +57,7 @@ Substrates, by strength of evidence:
 | ERP29 Tyr64/Tyr66 | purified enzyme on purified protein; site mutant | PMID:25171405 |
 | MMP1 Tyr360 (hemopexin domain) | co-expression plus MS; peptide with purified enzyme | PMID:25171405 |
 | MMP13, MMP14, MMP19, MMP27, laminin A1, FUT8, TNFSF10 | co-expression only | PMID:25171405 |
+| Type I collagen, MIA3, MESD | tyrosine phosphopeptides in VLK-overexpressing fibroblasts (named in the Discussion as skeletal candidates) | PMID:25171405 |
 | Osteopontin | phospho-OPN decreased in tibia of inducible knockout | PMID:35080046 (abstract) |
 | RGMb | chick retinotectal system; phosphosite knock-in mouse | PMID:31451763 (abstract) |
 | EphB2 ectodomain | mouse neurons, pain model | PMID:41264708 (abstract) |
@@ -177,3 +178,24 @@ No experimental structure exists; AlphaFold AF-Q504Y2-F1 covers 1-493 with a con
 ### Agreement with the disease (dismech) session
 
 See the dated entries below.
+
+- 2026-12-25. Function brief sent to the dismech session before its pathograph arrived; the two were
+  written independently and agree on: secreted/luminal location (name is a misnomer), tyrosine kinase as
+  the molecular function, Hedgehog as hypothesis only, Golgi-export row as an overexpression artefact,
+  mineralisation as a downstream readout, Ser/Thr activity as unestablished, lung/palate/gut as
+  mouse-only so far.
+- Changed here because of the pathograph: (1) added type I collagen, MIA3 and MESD as candidate
+  substrates, which I had omitted
+  [PMID:25171405 "The phosphorylation site in Type I collagen occurs 2 amino acids N-terminal to the C-propeptide maturation site (Kessler et al., 1996), pointing to a role for tyrosine phosphorylation in collagen maturation."];
+  (2) added to the Hedgehog gap that the Smoothened result and the Vlk;Gli3 result predict opposite
+  signs for a null
+  [PMID:23792766 "these morphological alterations are reflected by delayed activation and lowered expression of Ihh, Pth1r and Col10a1 in long bone rudiments of double mutant limbs"].
+- Asked of the dismech side: correct the attribution of PMID:19465597 (Kinoshita, not Imuta); give both
+  bases for the Ser/Thr claim; do not locate the disease-relevant phosphorylation in the extracellular
+  matrix (lumen versus extracellular is unresolved); tier the substrates by evidence; note the confident
+  helix at 52-72 inside the Pro/Gly-rich region.
+- Left different by agreement: dismech binds GO:0004713, this review keeps its child GO:0004715 as core
+  (definitionally true, used by UniProt IDA and PAINT). Parent and child, not a conflict. Dismech uses
+  GO:0003418 growth plate cartilage chondrocyte differentiation for the cellular node; this review keeps
+  the annotated regulation term GO:0032332. GO:0048701 (cranial skeleton) is not added here because it is
+  a descendant of GO:0001501, which the gene already carries.
