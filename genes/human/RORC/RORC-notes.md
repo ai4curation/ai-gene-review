@@ -255,7 +255,10 @@ those cells are present and antigen-responsive. Three attempts were made from th
    --hypothesis "RORgammaT ... acting through a transcriptional target other than IFNG itself"`
    — the job directory was created and the process ran for about 25 minutes, then exited with
    no report and nothing in its log.
-3. The same command again, harness-tracked. Recorded below when it resolves.
+3. The same command again, harness-tracked. Still running at 86 minutes when the review-response
+   commit was made, with the process alive and no report written; the skill describes 50-70 minutes
+   as typical for three iterations and warns against interrupting on silence, so it was left alone.
+   If it ever writes a report its verdict goes here; if it dies it is the third failure.
 
 **Correction (same session, after the paired session challenged this paragraph).** This section
 first attributed the failures to a missing `agentapi` binary. That was wrong, and the reasoning
@@ -293,3 +296,39 @@ two, and nothing here is corroborated by repetition.
 This is recorded rather than passed over because a reader cannot otherwise distinguish a question
 nobody asked a model about from one where the attempt failed. No OpenScientist output informs any
 part of this review, and the open gap stands on the published evidence alone.
+
+## 9. Automated review of the PR (#9651), and what it corrected
+
+The repository's reviewer bot requested changes on one item and raised six smaller ones. All seven
+were checked against primary sources before being acted on; all seven held.
+
+**The one that mattered.** The ILC3 term proposal justified itself with "GO has no
+innate-lymphoid-cell differentiation terms at all (checked on QuickGO)". That is wrong.
+`GO:0001779 natural killer cell differentiation` exists, is not obsolete, and NK cells are the
+cytotoxic group 1 ILCs in the current nomenclature, so GO does cover one ILC lineage — under its
+older name. Verified live: `GO:0001779` resolves, and `GO:0030098 lymphocyte differentiation` is
+among its `is_a` ancestors. The substantive gap is still real — no group 2 or group 3 terms exist
+— but the claim as written would not have survived the first check a GO curator made, and
+`proposed_new_terms` is exported upstream, so it is the operative content of the request rather
+than prose. The justification now states the group 1 coverage explicitly and proposes the term as
+a sibling of `GO:0001779`; the parent moved from `GO:0030154 cell differentiation`, several levels
+too high for a lymphocyte lineage, to `GO:0030098`.
+
+The error has the same shape as the others this session: the search was for the phrase "innate
+lymphoid cell" and the conclusion was about the concept. GO names the lineage "natural killer
+cell", so a phrase search could not find it.
+
+**Also fixed.** The two regulation-term proposals named the regulated process as
+`proposed_parent`; in GO, "regulation of X" is `is_a` "regulation of the parent of X" and
+*regulates* X, never `is_a X`. They now name `GO:0019222` and `GO:0045911` as parents with the
+regulates target stated. A `GO:0008270` supporting quote ended mid-sentence at "has **no
+experimental", which read as evidence against the zinc claim it was cited for, and is now cut at
+the clause that supports it. One UniProt quote in a knowledge gap's provenance lacked
+`record_section` (the backfill tool reaches annotation rows, not gap provenance) and now carries
+`CC:TISSUE SPECIFICITY`. The family review's prose still pointed at a "NEEDS_PRUNING assessment"
+of PTN008698560 after that verdict was changed to `WRONG_NODE`.
+
+**Counter-argument recorded rather than resolved.** The reviewer noted `GO:0042753` is the call
+most open to challenge, since RORgamma activates BMAL1 and the term's definition reaches "extent"
+as well as rate, so amplitude control may be within scope. That argument is now on the row itself,
+against the verdict, so a curator who prefers the wider reading can see what was weighed.
