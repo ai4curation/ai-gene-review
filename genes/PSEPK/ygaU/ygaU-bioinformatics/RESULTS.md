@@ -14,6 +14,12 @@ Ashraf et al. measured potassium binding to purified E. coli Kbp by isothermal t
 
 Both binding-site loops align. Four of the five corresponding residues are identical and the fifth is a conservative isoleucine-to-valine substitution. The donor ligands come from the peptide backbone. The alignment supports conservation of the binding site while leaving its geometry and affinity in the KT2440 protein unmeasured.
 
+The P. aeruginosa homolog NP_253865.1 has valine at the position corresponding to E. coli I80. Its fluorescent fusion mNG-Pa-Kbp retained a potassium response in an isotonic titration (Figure 3b). These data support tolerance of the I80V change. The indicator and KT2440 YgaU are distinct proteins. [Primary paper, Figure 3](https://pubmed.ncbi.nlm.nih.gov/35427452/)
+
+Roma-Rodrigues et al. identified PP_0258 in three KT2440 membrane preparations. The [gene-specific table](PMID_20153847-fractions.tsv) reproduces the spot, protein name, accession, Mascot score and peptide count from the corresponding row of each [published supplementary table](https://ars.els-cdn.com/content/image/1-s2.0-S1874391910000400-mmc1.doc). [Paper](https://pubmed.ncbi.nlm.nih.gov/20153847/)
+
+The CC row maps through the [SL-0086 crosswalk](uniprotkb_sl2go-excerpt.txt). [GO mapping file](https://current.geneontology.org/ontology/external2go/uniprotkb_sl2go)
+
 ## Native fitness
 
 The PP_0258 row in the Borchert et al. matrix has 332 growth measurements. Its minimum is −1.066 on 4-acetoxybenzoate (set101IT034) and its maximum is 0.705 on glutamate supplied as the monopotassium salt (set10IT008). The latter is a carbon-source experiment. Neither extreme establishes a physiological response to varying potassium. [Fitness study](https://pubmed.ncbi.nlm.nih.gov/38323821/) · [Data revision](https://github.com/fModules/putida-code/tree/f68ee007573255e9ef2fc63385037a79620d983d/data/raw_data)
