@@ -25,3 +25,7 @@ Human H446 maps to match column 147 (one-based); all 23 leaves under PTN00033869
 The family review separates the deuterostome PAINT gains from the plant wall-polysaccharide branches. The dedicated module follows donor supply and O-acetylation downstream of the CMP-sugar import step already covered by sialic_acid_metabolism.
 
 Manual primary-literature review. The configured Perplexity provider was unavailable.
+
+7-O product and acceptor specificity. [PMID:20947662, “Overexpression of the Cas1 protein in combination with α-N-acetyl-neuraminide α-2,8-sialyltransferase 1 (GD3 synthase) resulted in an up to 40% increased biosynthesis of 7-O-acetylated ganglioside GD3.”] Cellular GD3 composition identifies the 7-O product but does not identify the substrate at the transfer step. The purified-domain study above allows C7-to-C9 migration.
+
+Transmembrane donor access. [PMID:41917001, “Collectively, these data indicate that the CTMR of CASD1 functions as an SLC33A1-independent TM SOAT with direct access to cytosolic acetyl-CoA.”] H446 conservation across the animal and plant branches does not assign an acceptor. The reproducible within-clade comparison is in CASD1-bioinformatics/RESULTS.md.

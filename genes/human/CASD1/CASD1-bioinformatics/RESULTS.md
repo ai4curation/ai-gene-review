@@ -1,6 +1,8 @@
 # CASD1 deuterostome residue comparison
 
-Full-length leaf sequences from PANTHER 19.0 were aligned globally to Q96PB1 with BLOSUM62 and affine gap scores of −10 (open) and −0.5 (extend). Entries are residues opposite the four human positions; a dash denotes a gap.
+Run `uv run python genes/human/CASD1/CASD1-bioinformatics/compare_sites.py` from the repository root with PANTHER 19.0 available to PantherRelease.
+
+The first optimal global alignment to human Q96PB1 uses BLOSUM62 with gap scores of −10 (open) and −0.5 (extend). A dash denotes a gap opposite the human residue.
 
 | Leaf | S94 | D270 | H273 | H446 |
 |---|---|---|---|---|
