@@ -28,26 +28,28 @@ are read against the family's node listing (`<PTHR>-tree-nodes.yaml`) in the sam
 with two additions from the release tree: where each seed sits, and how many leaves of
 each subfamily the review names as affected lie below the node.
 
-## Status (2026-12-23)
+## Status (2026-12-25)
 
 | | Batches | Rows read | Applied | Left for adjudication |
 |---|---:|---:|---:|---:|
-| Gene reviews, candidate genes (`g001` to `g012`) | 12 of 73 | 278 | 215 | 61, and 2 not read |
+| Gene reviews, candidate genes (`g001` to `g012`) | 12 of 73 | 278 | 216, two of them by hand | 60, and 2 not read |
 | Gene reviews, pilot of the corrected rules (`g013`, `g014`) | 2 of 73 | 47 | 41 | 6 |
 | Gene reviews, the next sixteen batches (`g015` to `g030`) | 16 of 73 | 359 | 325, 13 of them by hand | 17, and 17 not read |
 | Gene reviews, twenty more batches (`g031` to `g050`) | 20 of 73 | 444 | 418, 24 of them by hand | 26 |
 | Gene reviews, twelve more batches (`g051` to `g062`) | 12 of 73 | 271 | 258, 22 of them by hand | 13 |
 | Gene reviews, the last eleven batches (`g063` to `g073`) | 11 of 73 | 244 | 226, 17 of them by hand | 18 |
-| Family reviews (`f001` to `f018`) | 18 of 18 | 386 | 304, three of them by hand | 82 |
+| Family reviews (`f001` to `f018`) | 18 of 18 | 386 | 303, three of them by hand | 83 |
 
 `tree_rereview.py status` prints the current counts. Results and what they show are in
 [tree-evidence.md](../tree-evidence.md#the-re-read). What is left for a curator is in
 [`needs-curator.yaml`](needs-curator.yaml).
 
-The re-read landed on main on 2026-12-01. Main has since changed 21 of the rows applied
-by then, which is why nine of them are no longer applied: eight family rows and one gene
-row (see "A row main changed after it was read", below). The other twelve keep the
-re-read's sentence.
+The re-read landed on main on 2026-12-01. Main has since changed 24 of the rows applied
+by then, which is why ten of them are no longer applied: nine family rows and one gene
+row (see "A row main changed after it was read", below). The other fourteen keep the
+re-read's sentence. One row that was waiting for a curator, yeast SSZ1 `GO:0005886`, is
+applied by hand since 2026-12-25: main had changed its verdict on a statement about
+PAINT that the PAINT data contradict, and the statement was corrected (below).
 
 Batches `g015` to `g030` were read on 2026-12-22, reader and verifier both on Opus, in
 runs of four batches. Of their 359 rows, 198 rest on something the tree cannot settle,
@@ -266,8 +268,8 @@ is left for a curator, with the reason in the run record:
   agreed correction exists, so there is nothing to apply by hand. Often the verifier
   accepted the finding and faulted only the drafted text, and then the review may still
   state something the tree contradicts. `needs-curator.yaml` marks these rows
-  `contradiction_disputed` and counts them apart (35 today, six of them from `g015` to
-  `g030`, seven from `g031` to `g050`, six from `g051` to `g062` and six from `g063` to
+  `contradiction_disputed` and counts them apart (33 today, six of them from `g015` to
+  `g030`, seven from `g031` to `g050`, six from `g051` to `g062` and five from `g063` to
   `g073`), with the verifier's
   objection;
   they need a new reading, and `finish` prints how many a batch leaves. A contradiction
@@ -283,15 +285,16 @@ is left for a curator, with the reason in the run record:
     text, it goes back under main's text word for word, with its quotes, through the
     script's editor. The row stays `applied`. Its record says what main changed
     (`changed_on_main`) and what the reading found (`main_text_read`); `vouch` writes
-    both and renews the row's digest (below). 30 rows today.
+    both and renews the row's digest (below). 32 rows today.
   - **Given up.** Where main's text now says the same itself, or the sentence no longer
     describes the row, the row stays main's. So does a row main has split into two
     assessments or given another verdict: the script's edit has to reach exactly one
     row, and a reading was of one verdict. The work list marks it `needs_new_reading`
-    (79 today): its `action`, `tree_reading` and `note` describe the review as it was
+    (88 today): its `action`, `tree_reading` and `note` describe the review as it was
     read and may no longer describe the committed one. A row that was already waiting
     for a curator when main rewrote it gets the same mark: its record keeps why it was
-    left (`outcome_detail`) and says what main changed. Ten of the 79 are of this kind.
+    left (`outcome_detail`) and says what main changed. Eighteen of the 88 are of this
+    kind.
   - **A sentence is never reworded at a merge.** New wording is a new reading. It is
     made by hand, checked against the tree file and recorded in `correction`.
 
@@ -300,8 +303,9 @@ is left for a curator, with the reason in the run record:
   against that verdict), `silent` (it leaves out such a fact that the given-up sentence
   carried) or `contradicted` (it states something the tree file contradicts, and the
   verdict or what it asks for rests on that). A slip that does not bear on the verdict is
-  noted in the record and does not change the finding: main's text for yeast SSZ1 gives a
-  node 326 leaves where the tree has 325, and reads `agrees`. A `silent` row waits for a new reading
+  noted in the record and does not change the finding: main's text for yeast SSZ1
+  `GO:0005634` gives a node 326 leaves where the tree has 325, and reads `agrees`. A
+  `silent` row waits for a new reading
   with the rest, marked in the work list (`main_text_silent`, 3 today: E. coli kdpC, mlaB
   and mlaF, each the only seed of its own node). A `contradicted` row is corrected by
   hand before the merge is pushed, as a contradiction the script left is: the fact goes
@@ -358,7 +362,33 @@ is left for a curator, with the reason in the run record:
   row, which keeps main's quotes. In zebrafish rpe65a `GO:0003834` main added quotes and
   a note on residues beside the sentence. All six texts read `agrees`; the slips noted
   are an identity figure given for all seeds that is the nearest seed's (the three LRIG
-  rows).
+  rows). On 2026-12-24 a bot merged main into the pull request's branch, and the rule
+  was applied to that merge the next day: main had changed 15 recorded rows. Three were
+  applied, all assessments of PTHR18968 that main's review of human HACL2 had rewritten.
+  `GO:0005948` at PTN000438758 is given up: main took SF166 out of the affected
+  subfamilies and asks for an IRD at the Eumetazoa node that holds HACL2, a narrower
+  target of the kind the reader's note had asked for, and the sentence, which counted
+  SF166 whole, no longer describes the row. `GO:0050660` and `GO:0003984` at the family
+  root are vouched for again; main wrote about HACL2 beside the sentence. The other
+  twelve were waiting for a curator, all in yeast reviews whose `REMOVE` rows main had
+  gone through again with the extracts: it added a paragraph on the extract and a quote
+  of its summary to CAB4, ADK2, ARG3, GLK1, two rows of CAF120, two of YAR1 and three of
+  NCL1 (given up at an earlier merge and read on 2026-11-23), and changed the verdict of
+  SSZ1 `GO:0005886`. Eleven texts read `agrees`: what main added is what the extract says,
+  and in each it takes up the fact that the first reading or its verifier had raised
+  against the row. Slips that do not bear on a verdict are noted in the records. The
+  twelfth is the first text to read `contradicted`. Main had changed SSZ1 `GO:0005886`
+  from `REMOVE` to `MARK_AS_OVER_ANNOTATED` on the statement that the PAINT placement is
+  live, since the extract shows no loss on the path. An extract describes the GOA row
+  and records losses on the path; it does not record whether PAINT still makes the
+  assertion. The family's PAINT slice has a nucleus row and a cytosol row at the node
+  and no plasma membrane row, QuickGO has no such annotation from the node on any gene
+  product, and main's own re-review of 2026-11-21 had upheld the removal as withdrawn
+  upstream. The statements were corrected by hand, with two rows of the slice quoted,
+  and the row is `applied` again. Main's verdict, root cause and failure mode are
+  untouched, and the record leaves the choice between the two verdicts to a curator. Of
+  the other 52 rows that re-review lists as withdrawn upstream, 51 still carry `REMOVE`
+  and one no longer has an IBA row.
 - **Every applied row is vouched for.** The record of an applied row carries a digest of
   the review row as the edit left it (`row_digest`): the verdict, the reason and the
   other fields a reading depends on (the summary, failure modes and source notes of a
@@ -372,9 +402,9 @@ is left for a curator, with the reason in the run record:
   anyone, that changes such a row makes `check` name the row until it has been read
   again and vouched for. The digest says that the row has not changed since it was
   vouched for; the comparison of texts says that what was vouched for is what was read.
-  Of the 563 applied rows, 549 hold their recorded text word for word and the other
-  14 are excused by a `correction`. 23 applied rows carry a correction in all;
-  9 of them hold their recorded text as well.
+  Of the 1,787 applied rows, 1,768 hold their recorded text word for word and the other
+  19 are excused by a `correction`. 100 applied rows carry a correction in all;
+  81 of them hold their recorded text as well.
 - **The test suite holds that only while the re-read is in flight.** The script names
   the branch on which the re-read is merged with main until it lands (`IN_FLIGHT_ON`).
   While that branch is checked out, or is the head of the pull request CI is testing,
