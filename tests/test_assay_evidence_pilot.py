@@ -12,8 +12,13 @@ SCHEMA = str(PILOT / "assay_evidence.yaml")
 TARGET = "AssayEvidenceCollection"
 CATALOG = ROOT / "projects" / "ASSAY_TO_FUNCTION" / "readout_catalog.yaml"
 
-#: ECO ids used in the examples, with labels as looked up in OLS (ECO).
-#: A label that drifts from its id fails here rather than passing silently.
+#: ECO ids used in the examples, with labels as returned by OLS for the ECO
+#: ontology on 2026-12-22:
+#:   https://www.ebi.ac.uk/ols4/ontologies/eco/classes?obo_id=ECO:0000004
+#:   https://www.ebi.ac.uk/ols4/ontologies/eco/classes?obo_id=ECO:0000007
+#:   https://www.ebi.ac.uk/ols4/ontologies/eco/classes?obo_id=ECO:0000112
+#: This catches drift between the examples and the looked-up labels. It does not
+#: re-check ECO itself, which needs an ontology-bound enum (an open question).
 ECO_LABELS = {
     "ECO:0000004": "cell fractionation evidence",
     "ECO:0000007": "immunofluorescence evidence",
@@ -47,6 +52,9 @@ def test_attributions_are_required():
         (("methods", 0, "id"), "GO:0006915"),
         (("attributions", 0, "gene_product"), "CASP3"),
         (("reference_id",), "PMID16374543"),
+        (("attributions", 0, "gene_product"), "UniProtKB:CASP3"),
+        (("attributions", 0, "co_varying", 0), "CASP7"),
+        (("attributions", 0, "co_varying", 0), "UniProtKB:CASP7"),
     ],
 )
 def test_identifier_patterns_are_enforced(path, value):
@@ -56,6 +64,38 @@ def test_identifier_patterns_are_enforced(path, value):
         node = node[key]
     node[path[-1]] = value
     assert validate(data, SCHEMA, TARGET).results
+
+
+def test_perturbation_target_pattern_is_enforced():
+    data = _examples()
+    data["records"][1]["perturbations"][0]["targets"] = ["CASP7"]
+    assert validate(data, SCHEMA, TARGET).results
+
+
+def test_catalog_axis_values_map_to_one_permissible_value():
+    schema = yaml.safe_load(Path(SCHEMA).read_text())
+    allowed = {
+        "proximity": set(schema["enums"]["ProximityEnum"]["permissible_values"]),
+        "convergence": set(schema["enums"]["ConvergenceEnum"]["permissible_values"]),
+    }
+    catalog = yaml.safe_load(CATALOG.read_text())["readouts"]
+    for name, entry in catalog.items():
+        for axis, values in allowed.items():
+            if axis in entry:
+                assert str(entry[axis]).upper() in values, (name, axis, entry[axis])
+
+
+def test_abstract_only_not_supported_needs_no_verdict_changing_unseen_arm():
+    for record in _examples()["records"]:
+        if record["perturbation_coverage"] != "AS_STATED":
+            continue
+        open_arms = [
+            arm for arm in record.get("unseen_arms_considered", [])
+            if arm["could_change_verdict"]
+        ]
+        if open_arms:
+            verdicts = {c["verdict"] for c in record.get("claims", [])}
+            assert "NOT_SUPPORTED" not in verdicts, record["id"]
 
 
 def test_eco_ids_keep_their_looked_up_labels():
