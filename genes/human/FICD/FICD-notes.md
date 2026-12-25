@@ -247,6 +247,10 @@ Paired session: session_01PHoBY7kAK45rWbi4EfEzcM (dismech entry for SPG92). Outc
   "uncertain significance" while ClinVar now classifies it pathogenic or likely pathogenic. I could
   not reach ClinVar to check, and variant classification is the disease entry's concern, so no
   source defect is recorded for it.
+- Disease entry: monarch-initiative/dismech pull request 23534
+  (`kb/disorders/Spastic_Paraplegia_92_Autosomal_Recessive.yaml`). Both sessions checked and agree
+  that no cached source shows a deAMPylation assay of a purified Arg374 enzyme; PMID:41779785
+  assays AMPylation for those variants and restates the loss of deAMPylation with citations.
 - Left open on both sides: whether AMPylation by the Arg374 enzymes is faster or slower than wild
   type; why motor neurons and beta cells are the vulnerable cells; the fly Fic-null model removes
   both activities and so does not reproduce the patients' biochemical state.
