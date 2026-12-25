@@ -12,6 +12,8 @@ Run this command from the repository root with its Python environment active and
 just -f genes/human/MTERF4/MTERF4-bioinformatics/justfile interface "$PWD/.cache/panther_release/PANTHER19.0.sqlite"
 ```
 
+Inspection of the C-terminal interface illustrated in Figure 6 of the heterodimer structure paper identified two Glu–Arg pairs in the assembly coordinates. Those pairs were selected before running the distance calculation below. The script measures each specified pair.
+
 The script downloads biological assembly 1 in mmCIF format from RCSB. For each residue pair it measures all four Euclidean distances from the Glu carboxyl oxygens to the Arg terminal nitrogens. It reports the shortest distance, using model 1, author chain and residue numbers, and the primary conformer. It then embeds the aligned MTERF4 row in full-length Q7Z6M4 and checks the match column for each Glu. The machine-readable output includes the input checksum. To use local coordinates, pass `--coordinates path/to/4FZV-assembly1.cif.gz` to `interface.py`.
 
 The separate `verify-records` recipe checks each gene's selected IntAct experiments, Atlas locations, Reactome participant paths and MitoCoP workbook cells against their public sources. It also checks MTERF3's donor annotations and the two entries for MTERFD1 in the Sarraf interaction workbook. Native identifiers in the gene-local YAML specify the records to retrieve.
