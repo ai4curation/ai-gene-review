@@ -199,3 +199,10 @@ See the dated entries below.
   GO:0003418 growth plate cartilage chondrocyte differentiation for the cellular node; this review keeps
   the annotated regulation term GO:0032332. GO:0048701 (cranial skeleton) is not added here because it is
   a descendant of GO:0001501, which the gene already carries.
+- From the dismech session's red-team pass, verified in the full text: the VSVG export slowdown is
+  kinase-independent
+  [PMID:25171405 "this effect was seen equally with expression of wt VLK and VLKKM, the latter of which we have found to be inactive as a protein kinase"],
+  now quoted on the GO:0042997 rows. Dismech also binds ER lumen (GO:0005788); no ER lumen row is added
+  here because the protein is secreted, not retained, and no ER-specific assay exists (ORGANELLES rule 7).
+  In PMID:38483448 reduced Pkdcc dosage elongates the mouse mandible, the opposite of patient
+  micrognathia; this review cites that paper only for enhancer control of PKDCC in cranial chondrocytes.
