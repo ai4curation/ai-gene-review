@@ -7,9 +7,15 @@ dismech entry for juvenile cataract-microcornea-renal glucosuria syndrome (MONDO
 
 - `just deep-research-falcon human SLC16A12 --fallback perplexity-lite` failed: neither provider
   is available in this environment ("Provider 'falcon' not available. Available: asta,
-  openscientist, claude_code"). `just deep-research human SLC16A12 --provider asta` failed with
-  HTTP 429 from the Asta service. `just deep-research-openscientist human SLC16A12` was started;
-  see the end of this file for its outcome. No provider file was hand-written.
+  openscientist, claude_code").
+- `just deep-research human SLC16A12 --provider asta` first failed with HTTP 429 and succeeded
+  on a retry. The file `SLC16A12-deep-research-asta.md` is kept verbatim but is of no use for this
+  gene: the retrieval matched the wording of the prompt template and returned twenty papers on
+  annotation databases and unrelated organisms, none of which mentions SLC16A12, MCT12 or
+  creatine. Nothing in the review rests on it.
+- `just deep-research-openscientist human SLC16A12` ended with "OpenScientist job cancelled" from
+  the service; a second attempt was made and its outcome is recorded at the end of this file.
+  No provider file was hand-written.
 - Own search: PubMed query `SLC16A12 OR MCT12 OR "monocarboxylate transporter 12"` (79 records,
   2026-12-25). The records that bear on the function of the gene product are PMID:18304496,
   PMID:20181839, PMID:21778275, PMID:23578822, PMID:26376857, PMID:29088427, PMID:31784090,
@@ -207,3 +213,20 @@ clone a 486-residue protein. Nucleotide naming of the family variant differs bet
   MCT12 subfamily and the residue comparison at the MCT1 lactate site.
 - Module: the creatine export step was added to `modules/creatine_phosphocreatine_system.yaml`
   next to SLC6A8 uptake.
+
+## Blood-brain barrier row (PMID:30280653)
+
+The cached copy of PMID:30280653 is flagged as full text but holds only the abstract, which does
+not mention the gene. The full text was read at PubMed Central (2026-12-25). MCT12 appears once,
+in the section on pericyte transporters, as a creatine transporter that pericytes express, with
+two rodent mural-cell transcriptome studies as the cited basis; the figure legend says that the
+polarity and direction of pericyte transporters are unknown. The paper does not say that MCT12
+moves creatine or anything else across the barrier. Because the sentence cannot be quoted from
+the cache, the row carries no `supporting_text`; its `reason` states what was read. The row is
+marked over-annotated and not removed, since an author statement about a barrier-associated cell
+does exist.
+
+## Co-review with the dismech entry
+
+See the history record and the PR description for what was exchanged and agreed with the paired
+disease-entry session.
