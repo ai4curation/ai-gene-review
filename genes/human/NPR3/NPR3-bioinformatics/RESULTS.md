@@ -89,7 +89,7 @@ The tail has no experimental structure. Positions come from alignment and from t
 | Tested with Tyr508 | Phe538 | | PMID:8621671 |
 | Interchain disulfide | Cys473 (extracellular stalk) | | Cys473Ala prevents constitutive dimers and halves uptake (PMID:8621671) |
 
-The rat papers number the 17-mer R469-R485 on the mature protein; the script reports where the
+The rat papers number the 17-mer R469-R485 in their own scheme, which is not the precursor numbering; the script reports where the
 peptide string lies in the rat precursor and in the human sequence, and does not rely on that
 numbering.
 
