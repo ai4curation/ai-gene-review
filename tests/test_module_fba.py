@@ -414,6 +414,32 @@ def test_an_optional_part_of_a_step_does_not_limit_it() -> None:
     assert lost["c1"].reaction_fluxes["machine"] == 0.0
 
 
+def test_a_step_with_only_optional_parts_needs_one_of_them() -> None:
+    def part(eid: str) -> dict[str, Any]:
+        node = {"id": f"{eid}_node", "label": eid, "annotons": [_annoton(eid)]}
+        return {"optional": True, "node": node}
+
+    model = module_to_fba(
+        _module_doc(
+            {
+                "id": "all_optional",
+                "parts": [
+                    _step("supply"),
+                    _step("menu", parts=[part("x1"), part("x2")]),
+                    # An accessory beside the step's own annoton stays an alternative to it.
+                    _step("own", annotons=[_annoton("e1")], parts=[part("x3")]),
+                ],
+                "connections": [_flow("supply", "menu"), _flow("menu", "own")],
+            }
+        )
+    )
+    rules = {r.id: r.gpr_rule_text for r in model.reactions}
+    assert rules["menu"] == "(x1 | x2)" and rules["own"] == "(e1 | x3)"
+    for lost, export in (({"x1"}, DEFAULT_UPPER_BOUND), ({"x1", "x2"}, 0.0)):
+        sim = simulate_fba(model, settings={e: False for e in lost})
+        assert sim.total_export_flux == pytest.approx(export), lost
+
+
 COMPETITION = _module_doc(
     {
         "id": "competition",

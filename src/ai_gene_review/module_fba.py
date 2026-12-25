@@ -39,7 +39,8 @@ steady-state **Flux Balance Analysis (FBA / parsimonious FBA / E-Flux)** model:
   Separate ``annotons`` on one step are therefore alternatives. Gene products that
   are only active together belong in one ``protein_complex`` with ``active_units``.
   ``parts`` of a step that is not expanded are all required, except parts marked
-  ``optional: true``: those can be set but do not limit the step.
+  ``optional: true``, which do not limit the step. If every part is optional, any one
+  of them is enough.
 * **Regulators of a step**: a competing step that inhibits the target multiplies
   the target's capacity by :data:`COMPETING_INHIBITOR_FACTOR`, and an active positive
   modulator by :data:`POSITIVE_REGULATOR_BOOST`. Each applies once, to the reaction's
@@ -509,19 +510,23 @@ def _build_reaction_gpr_and_chemistry(
             elif len(v_exprs) > 1:
                 branch_exprs.append({"any_of": v_exprs})
 
-        # Collect nested parts on an atomic reaction container (AND across the
-        # required parts; an optional part is an element but not a requirement)
+        # Collect nested parts on an atomic reaction container: AND across the
+        # required parts, or OR across the optional ones if none is required
         part_exprs: list[dict[str, Any]] = []
+        optional_exprs: list[dict[str, Any]] = []
         for part in as_list(node.get("parts")):
             if isinstance(part, dict) and isinstance(part.get("node"), dict):
                 c_node = part["node"]
                 p_sub = _compile_node(c_node, is_root=False)
-                if p_sub is not None and part.get("optional") is not True:
-                    part_exprs.append(p_sub)
+                if p_sub is not None:
+                    optional = part.get("optional") is True
+                    (optional_exprs if optional else part_exprs).append(p_sub)
+        operator = "all_of" if part_exprs else "any_of"
+        part_exprs = part_exprs or optional_exprs
         if len(part_exprs) == 1:
             branch_exprs.append(part_exprs[0])
         elif len(part_exprs) > 1:
-            branch_exprs.append({"all_of": part_exprs})
+            branch_exprs.append({operator: part_exprs})
 
         if not branch_exprs:
             return None if is_root else {"element": nid}
