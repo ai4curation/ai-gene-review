@@ -1,0 +1,5 @@
+# Endoplasmic reticulum UDP-sugar transport
+
+Microsomes expressing the cloned human carrier took up both UDP-glucuronate and UDP-GalNAc [PMID:11322953]. Experiments comparing microsomes established UDP-GlcNAc-stimulated UDP-glucuronate uptake, with the greatest uptake among the cloned transporters for UGTrel7 [PMID:16965264]. Reconstitution established sugar-for-sugar exchange [PMID:17599910]. A separate competitive transport panel measured a broader set of UDP-sugars with UMP as counter-substrate. The Pro133Leu allele showed reduced transport in the same assay [PMID:31423530]. These results distinguish the general carrier mechanism from the individual transported substrates.
+
+Human SLC35D1 functions in the ER. Its C1 and D2 relatives have independent evidence for the Golgi. The deep PAINT Golgi-membrane gain at PTN002540544 has human Golgi seeds but is insufficient to assert an additional site of activity for SLC35D1. In contrast, the GlcA, GalNAc and GlcNAc gains at PTN000875142 agree with measurements of the human protein.
