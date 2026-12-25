@@ -37,7 +37,7 @@ each subfamily the review names as affected lie below the node.
 | Gene reviews, the next sixteen batches (`g015` to `g030`) | 16 of 73 | 359 | 325, 13 of them by hand | 17, and 17 not read |
 | Gene reviews, twenty more batches (`g031` to `g050`) | 20 of 73 | 444 | 418, 24 of them by hand | 26 |
 | Gene reviews, twelve more batches (`g051` to `g062`) | 12 of 73 | 271 | 258, 22 of them by hand | 13 |
-| Gene reviews, the last eleven batches (`g063` to `g073`) | 11 of 73 | 244 | 226, 17 of them by hand | 18 |
+| Gene reviews, the last eleven batches (`g063` to `g073`) | 11 of 73 | 244 | 228, 19 of them by hand | 16 |
 | Family reviews (`f001` to `f018`) | 18 of 18 | 386 | 303, three of them by hand | 83 |
 
 `tree_rereview.py status` prints the current counts. Results and what they show are in
@@ -47,9 +47,10 @@ each subfamily the review names as affected lie below the node.
 The re-read landed on main on 2026-12-01. Main has since changed 24 of the rows applied
 by then, which is why ten of them are no longer applied: nine family rows and one gene
 row (see "A row main changed after it was read", below). The other fourteen keep the
-re-read's sentence. One row that was waiting for a curator, yeast SSZ1 `GO:0005886`, is
-applied by hand since 2026-12-25: main had changed its verdict on a statement about
-PAINT that the PAINT data contradict, and the statement was corrected (below).
+re-read's sentence. Three rows that were waiting for a curator are applied by hand since
+2026-12-25, after main had rewritten them: yeast SSZ1 `GO:0005886`, where main had
+changed the verdict on a statement about PAINT that the PAINT data contradict, and two
+rows of yeast YAR1, where one word about the node was still wrong (below).
 
 Batches `g015` to `g030` were read on 2026-12-22, reader and verifier both on Opus, in
 runs of four batches. Of their 359 rows, 198 rest on something the tree cannot settle,
@@ -80,7 +81,8 @@ Batches `g063` to `g073`, the last of the plan, were read on 2026-12-23 in the s
 Of their 244 rows, 150 rest on something the tree cannot settle, in 70 the tree agrees
 with the review's placement argument, and in 24 the review states something the tree
 contradicts. Eighteen of the 24 are corrected, 17 of them by hand (below), and the
-verifier faulted the other six readings.
+verifier faulted the other six readings. Two more rows of these batches, of yeast YAR1,
+were corrected by hand on 2026-12-25 (below).
 
 Every gene batch of the plan has now been read. The 19 rows recorded as `not_read` are
 the only rows of the plan no reader has judged: one each in `g005` and `g009`, for which
@@ -290,10 +292,10 @@ is left for a curator, with the reason in the run record:
     describes the row, the row stays main's. So does a row main has split into two
     assessments or given another verdict: the script's edit has to reach exactly one
     row, and a reading was of one verdict. The work list marks it `needs_new_reading`
-    (88 today): its `action`, `tree_reading` and `note` describe the review as it was
+    (86 today): its `action`, `tree_reading` and `note` describe the review as it was
     read and may no longer describe the committed one. A row that was already waiting
     for a curator when main rewrote it gets the same mark: its record keeps why it was
-    left (`outcome_detail`) and says what main changed. Eighteen of the 88 are of this
+    left (`outcome_detail`) and says what main changed. Sixteen of the 86 are of this
     kind.
   - **A sentence is never reworded at a merge.** New wording is a new reading. It is
     made by hand, checked against the tree file and recorded in `correction`.
@@ -376,7 +378,12 @@ is left for a curator, with the reason in the run record:
   NCL1 (given up at an earlier merge and read on 2026-11-23), and changed the verdict of
   SSZ1 `GO:0005886`. Eleven texts read `agrees`: what main added is what the extract says,
   and in each it takes up the fact that the first reading or its verifier had raised
-  against the row. Slips that do not bear on a verdict are noted in the records. The
+  against the row. Slips that do not bear on a verdict are noted in the records. One of
+  them was then put right by hand, after the review of the merge pointed to it: the two
+  rows of YAR1 still called PTN000917496 a fungal node beside main's own sentence that it
+  is an Opisthokont speciation node, the one word the first reading's verifier had asked
+  to have corrected. They now say a node at Opisthokonts whose seeds for the term are all
+  fungal, and are `applied`, each with a `correction`. The
   twelfth is the first text to read `contradicted`. Main had changed SSZ1 `GO:0005886`
   from `REMOVE` to `MARK_AS_OVER_ANNOTATED` on the statement that the PAINT placement is
   live, since the extract shows no loss on the path. An extract describes the GOA row
@@ -402,8 +409,8 @@ is left for a curator, with the reason in the run record:
   anyone, that changes such a row makes `check` name the row until it has been read
   again and vouched for. The digest says that the row has not changed since it was
   vouched for; the comparison of texts says that what was vouched for is what was read.
-  Of the 1,787 applied rows, 1,768 hold their recorded text word for word and the other
-  19 are excused by a `correction`. 100 applied rows carry a correction in all;
+  Of the 1,789 applied rows, 1,768 hold their recorded text word for word and the other
+  21 are excused by a `correction`. 102 applied rows carry a correction in all;
   81 of them hold their recorded text as well.
 - **The test suite holds that only while the re-read is in flight.** The script names
   the branch on which the re-read is merged with main until it lands (`IN_FLIGHT_ON`).

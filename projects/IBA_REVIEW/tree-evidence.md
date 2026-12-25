@@ -292,7 +292,7 @@ then edited by script. The method, the plans and a record of every row are in
 | Gene reviews: sixteen more batches (`g015` to `g030`), read on 2026-12-22 | 359 | 325, 13 of them by hand | 17, and 17 not read |
 | Gene reviews: twenty more batches (`g031` to `g050`), read on 2026-12-22 | 444 | 418, 24 of them by hand | 26 |
 | Gene reviews: twelve more batches (`g051` to `g062`), read on 2026-12-22 and 2026-12-23 | 271 | 258, 22 of them by hand | 13 |
-| Gene reviews: the last eleven batches (`g063` to `g073`), read on 2026-12-23 | 244 | 226, 17 of them by hand | 18 |
+| Gene reviews: the last eleven batches (`g063` to `g073`), read on 2026-12-23 | 244 | 228, 19 of them by hand | 16 |
 | Family reviews: every disputed node assessment without a tree listing | 386 | 303, three of them by hand | 83 |
 
 An applied row quotes its own extract or listing in `supported_by` and says in its reason
@@ -329,12 +329,13 @@ root, where main wrote about human HACL2 beside the sentence). In most of
 the others main had named the node for a PAINT loss, and the node is the clade the
 sentence counts. Main's present text of every one of these rows, and of
 19 rows main rewrote while they waited for a curator, has been read against the tree
-file: the 32 kept rows agree with it; of the 88 that are main's, 85 state nothing that
+file: the 32 kept rows agree with it; of the 86 that are main's, 83 state nothing that
 bears on their verdict and that the tree file contradicts, and leave out no fact against
 it, and 3 gene rows do not say that the gene is itself the only seed of its node
-([the rule](tree-rereview/README.md#what-the-script-will-not-do)). The nineteenth
-waiting row, yeast SSZ1 `GO:0005886`, is the one text found to state something the data
-contradict; it was corrected by hand and is applied
+([the rule](tree-rereview/README.md#what-the-script-will-not-do)). The other three
+waiting rows were corrected by hand and are applied: yeast SSZ1 `GO:0005886`, the one
+text found to state something the data contradict, and two rows of yeast YAR1, which
+still called an Opisthokont node a fungal node
 ([below](#mains-re-review-of-the-rows-marked-remove)). Sixteen of the
 17 of the eighth merge are gene rows that main rewrote in its own re-review of every IBA
 row marked `REMOVE` ([below](#mains-re-review-of-the-rows-marked-remove)). The three of
@@ -393,7 +394,7 @@ whole. A contradiction whose drafted correction the verifier faulted is counted 
 (`contradiction_disputed`, 33 today, below).
 
 What the re-read leaves for a curator is in
-[`needs-curator.yaml`](tree-rereview/needs-curator.yaml): the rows below, and the 966
+[`needs-curator.yaml`](tree-rereview/needs-curator.yaml): the rows below, and the 968
 applied rows on which the reader left a note, often about a verdict or failure mode that
 no longer fits.
 
@@ -442,17 +443,17 @@ Three things follow.
   More than half of the disputed node assessments make a placement argument that the tree
   bears out.
 
-223 rows are left for adjudication, each with its reason in the run records: 93 where the
+221 rows are left for adjudication, each with its reason in the run records: 93 where the
 verifier did not accept the reading or its correction (among them 1 verdict the reader
 found unsupported and 2 kept rows under a PAINT loss), 26 family rows whose node or term
 is not in the listing (all read as `CANNOT_TELL`; the run records give them as "a row
 that must be verified was not checked by the verifier", since the verifier was not asked
-about a reading with nothing to check), 88 rows that changed on main after they were
+about a reading with nothing to check), 86 rows that changed on main after they were
 read, 9 kept rows under a PAINT loss, and 7 verdicts or assessments the tree does not
 support. Nineteen gene rows were not read: for two the reader returned no entry, and 17
 are the rows of `g029` that were not sent again after a safety classifier stopped the
-reader (below). Of the 88
-rows that changed on main, 70 had been applied and were not re-applied, and 18 were
+reader (below). Of the 86
+rows that changed on main, 70 had been applied and were not re-applied, and 16 were
 already waiting for a curator when main rewrote them. All are marked `needs_new_reading`
 in `needs-curator.yaml`: what their entries say describes the review as it was read, and
 `main_text_read` says what main's present text was found to do with the tree file.
@@ -683,7 +684,9 @@ the plan has been read.
   node. The *Candida albicans* seed of yeast ICL1 is filed in the release tree under an
   accession UniProt has since deleted, so the correction names it by its CGD id.
 - **The verifier.** It checked 164 of the 244 readings and faulted 26. Eight of those
-  rows were applied with the sentence it corrected, and 18 are left for a curator.
+  rows were applied with the sentence it corrected, and 18 were left for a curator. Two
+  of the 18, of yeast YAR1, have since been corrected by hand as the verifier had
+  prescribed ([below](#mains-re-review-of-the-rows-marked-remove)).
 
 ### Main's re-review of the rows marked REMOVE
 
@@ -712,7 +715,10 @@ replace each other:
   through the `REMOVE` rows of its yeast reviews again with the extracts (pull request
   9572), wrote what each extract shows into the reason and quoted its summary. Twelve of
   those rows were waiting for a curator here, and eleven of the new texts agree with
-  their extracts. The twelfth, yeast SSZ1 `GO:0005886`, had been changed from `REMOVE` to
+  their extracts. In two of the eleven, of yeast YAR1, one word stood against the
+  paragraph main had added (a fungal node, for a node at Opisthokonts with 2 animal
+  leaves among its 53); it was corrected by hand as the first reading's verifier had
+  prescribed, and the rows are applied. The twelfth, yeast SSZ1 `GO:0005886`, had been changed from `REMOVE` to
   `MARK_AS_OVER_ANNOTATED` because the extract shows no PAINT loss on the path, which
   the text took to mean that the placement is live. An extract describes the GOA row and
   records losses on the path; whether PAINT still makes the assertion is in the family's
