@@ -13,7 +13,7 @@ The existing pyrimidine module lists Q8T6J6 at the OMP decarboxylation step. [Mo
 
 ## Coverage and accession history
 
-QuickGO on 25 December 2026 returned four IEA rows for Q8T6J6. The separate Q8IJH3 query returned seven rows, including two IDAs and an IPI. The table records the archived-accession query. Its IPI names Q8I3Y0 (PF3D7_0512700), the OPRT enzyme. The proposed enzyme-binding row records that partner, as supported by the complex evidence quoted above (PMID:15683248, “(PfOPRT)2(PfOMPDC)2”). [Current GOA](ompdc-goa.tsv) · [Archived-accession query](https://www.ebi.ac.uk/QuickGO/services/annotation/downloadSearch?geneProductId=Q8IJH3)
+QuickGO on 25 December 2026 returned four IEA rows for Q8T6J6. The separate Q8IJH3 query returned seven rows, including two IDAs and an IPI. The table records the archived-accession query. Its IPI names Q8I3Y0 (PF3D7_0512700), the OPRT enzyme. The proposed enzyme-binding row records that partner, as supported by the complex evidence quoted above (PMID:15683248, “(PfOPRT)2(PfOMPDC)2”). [PfOPRT, UniProtKB Q8I3Y0](https://www.uniprot.org/uniprotkb/Q8I3Y0/entry) · [Current GOA](ompdc-goa.tsv) · [Archived-accession query](https://www.ebi.ac.uk/QuickGO/services/annotation/downloadSearch?geneProductId=Q8IJH3)
 
 | GO term | Evidence | Reference | WITH/FROM |
 | --- | --- | --- | --- |
