@@ -27,6 +27,13 @@ def main(donor, first, second):
         paired = counts.identities + counts.mismatches
         print(f"{name_a} ({len(a)} aa) vs {name_b} ({len(b)} aa): "
               f"{counts.identities}/{paired} identical aligned residues ({counts.identities / paired:.1%}).")
+        if name_a == "Q87TN7":
+            # Arg468 forms part of the pore constriction in the 3PJZ structure.
+            donor_position = 468
+            column = next(i for i, pos in enumerate(alignment.indices[0]) if pos == donor_position - 1)
+            aligned_index = alignment.indices[1, column]
+            target = "a gap" if aligned_index < 0 else f"{name_b} {b[aligned_index]}{aligned_index + 1}"
+            print(f"{name_a} {a[donor_position - 1]}{donor_position} aligns to {target}.")
 
 
 if __name__ == "__main__":
