@@ -245,6 +245,37 @@ record Q9EPH0) on the human rows that inherit it.
   Prestin is the entity that performs the step (it is the motor), and the only other
   annotated prestins carry the process term.
 
+### Receipt for GO:0170085 (no local check can test this id)
+
+The id is absent from the GO release (2026-07-26) behind the validation snapshot and from
+OLS, so nothing in the pipeline verifies it. Response of
+`https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0170085` on 2026-12-25
+(fields copied from the JSON):
+
+- `id`: GO:0170085; `isObsolete`: false; `aspect`: molecular_function; `usage`: Unrestricted
+- `name`: voltage-driven motor activity
+- `definition.text`: "A motor activity that detects and converts a change in transmembrane
+  electrical potential directly into mechanical force or a conformational change, without
+  coupling to ATP hydrolysis, ion transport, or a proton-motive force. As an example,
+  mammalian prestin converts voltage changes into outer hair cell movement which is
+  required for sound amplification in the hearing organ."
+- `definition.xrefs`: PMID:12239568
+- `synonyms`: electromechanical transducer activity (exact), voltage-sensitive motor
+  activity (exact), electromotility activity (related)
+- history: term, definition, synonyms and relation all "Added" on 2026-09-04; relation
+  text "is a GO:0031992 (energy transducer activity)"
+- `.../GO:0170085/paths/GO:0003674?relations=is_a`: GO:0170085 -> GO:0031992 -> GO:0060089
+  -> GO:0003674
+- OLS4 (`/api/ontologies/go/terms/...GO_0170085`): HTTP 404 on 2026-12-25; OLS serves GO
+  release 2026-07-26.
+- QuickGO annotation search for the term with descendants: 0 annotations.
+
+Other ontology relations checked the same day on QuickGO: GO:0016328 lateral plasma
+membrane has ancestors plasma membrane, cell periphery and membrane only (it is not under
+GO:0016323); GO:0016323 basolateral plasma membrane is part_of GO:0009925 basal plasma
+membrane; GO:0042803 protein homodimerization activity is_a GO:0042802 identical protein
+binding; GO:0099129 is_a GO:0070252 actin-mediated cell contraction.
+
 ### Curation gaps (not knowledge gaps)
 
 - Mouse prestin (Q99NH7) and rat prestin lack `GO:0170085` and `GO:0099129`; the mouse
