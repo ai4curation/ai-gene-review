@@ -163,9 +163,13 @@ positives, so the absence on LTBP4 is a gap, not a convention.
   "represents a molecular function and not a real GO process"). I do not use
   either. The retained process term for the TGF-beta role is the existing
   `GO:0017015`.
-- `GO:0031012` extracellular matrix is no longer under `GO:0005576`
-  extracellular region, so the extracellular region rows are not entailed by
-  the matrix rows.
+- `GO:0031012` extracellular matrix, `GO:0001527` microfibril and
+  `GO:0071953` elastic fiber all have `GO:0005576` extracellular region among
+  their is_a/part_of ancestors (QuickGO ancestors query, 2026-12-25; matrix
+  reaches it through `GO:0030312` external encapsulating structure). The
+  extracellular region rows are therefore entailed by the location rows kept
+  in the review, which is the basis for `TOO_GENERAL` on them. An earlier
+  version of this note said the opposite and was wrong.
 - `GO:0005024` transforming growth factor beta receptor activity (NAS) is a
   transmembrane receptor serine/threonine kinase activity. LTBP4 has no
   transmembrane segment and no kinase domain (`LTBP4-bioinformatics/`), so the
