@@ -62,8 +62,9 @@ apoptosis claim has no human CRL4 support in this set.
 
 - PANTHER tree data is unreachable and `just phylo` fails, so the 8 IBA rows were not checked against the
   family tree; none is overruled and each reason says so.
-- reactome.org is unreachable, so the 36 Reactome reactions could not be read; their titles are placeholders
-  built from the stable identifiers and their reference_reviews are UNVERIFIED (the BTRC precedent).
+- The 36 Reactome reactions are in the repository's Reactome cache, which gives event summaries only, with no
+  compartment or participant data. 17 of them name CUL4, CRL4, DDB1 or DDB2. Their titles are the repository's
+  placeholders, and their reference_reviews stay UNVERIFIED because the cache cannot confirm the location.
 - The repository cache holds full text for 22 of 61 PMIDs; the others rest on abstracts, stated per
   reference. (An earlier draft labelled three full-text papers abstract-only and nine abstract-only
   papers full text; the per-reference labels now match each file's full_text_available.)

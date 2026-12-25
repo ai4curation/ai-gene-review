@@ -25,7 +25,8 @@ Decisions worth a second look.
 ## Secretory-pathway and cytosol rows
 
 The 17 Reactome ER membrane rows, 4 Golgi membrane rows and 7 cytosol rows are all marked as
-over-annotations. Reactome is unreachable here, so they were judged on the biology: CD274 is a single-pass
+over-annotations. The repository's Reactome cache gives event summaries only, with no compartment data, and several of the cited
+entries are not cached, so they were judged on the biology: CD274 is a single-pass
 type I membrane protein, so ER and Golgi membranes are transit (the organelle policy marks an ER row of
 that kind as over-annotation absent direct evidence of residence), and only its short tail faces the
 cytosol. The 7 Reactome plasma membrane rows from the same source are accepted.
