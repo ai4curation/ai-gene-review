@@ -243,3 +243,26 @@ the Treg arm to isoalloLCA, including the CNS3 requirement
 ["Whereas CD4+ T cells from mice with deletions in CNS1 and CNS2 up-regulated FoxP3 in response to
 isoalloLCA, cells lacking CNS3 failed to respond (Fig. 3e, f)."]. The GO-CAM defect is therefore
 raised from PROBABLE to CONFIRMED; the modelling defect beside it stays PROBABLE.
+
+## 8. OpenScientist: attempted, not obtained
+
+The one question in this review that a computational agent could plausibly have helped with is
+the open gap above: how RORgammaT confers IFN-gamma competence on TH1* and Vdelta2 cells when
+those cells are present and antigen-responsive. Three attempts were made from this environment:
+
+1. `just deep-research-openscientist human RORC` — returned `OpenScientist job cancelled: None`.
+2. `just gene-hypothesis-research openscientist human RORC --focus-type core-function
+   --hypothesis "RORgammaT ... acting through a transcriptional target other than IFNG itself"`
+   — the job directory was created and the process ran for about 25 minutes, then exited with
+   no report and nothing in its log.
+3. The same command again, harness-tracked. Recorded below when it resolves.
+
+Every run logs `WARNING - agentapi not found in PATH`, and `agentapi` is indeed absent from this
+container (the `cyberian` package that calls it is installed, the binary is not). The paired
+disease-curation session reports the identical failure mode from its own environment and recorded
+it the same way. Whether the missing binary is the cause or only a symptom of a server-side
+cancellation is not established from here.
+
+This is recorded rather than passed over because a reader cannot otherwise distinguish a question
+nobody asked a model about from one where the attempt failed. No OpenScientist output informs any
+part of this review, and the open gap stands on the published evidence alone.
