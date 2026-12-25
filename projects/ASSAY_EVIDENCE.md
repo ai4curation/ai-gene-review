@@ -20,8 +20,9 @@ fact by regex over the paper text. This project proposes recording the assay
 directly, per design, and adds a third axis: **attribution**, whether the design
 can assign the readout to this gene product rather than to others that change
 with it. A pilot LinkML schema and two worked examples (caspase-3, caspase-7 and
-PARP1) are in [`ASSAY_EVIDENCE/`](ASSAY_EVIDENCE/). Nothing in `gene_review.yaml`
-changes yet.
+PARP1) are in [`assay_evidence.yaml`](ASSAY_EVIDENCE/assay_evidence.yaml) and
+[`caspase_parp1.yaml`](ASSAY_EVIDENCE/examples/caspase_parp1.yaml). Nothing in
+`gene_review.yaml` changes yet.
 
 ## Motivation
 
@@ -75,19 +76,46 @@ validators treat them the same way.
 project-local LinkML schema. One `AssayRecord` describes one experimental design
 from one reference:
 
-- `methods`: ECO terms, looked up rather than written from memory
+- `methods`: ECO terms, looked up rather than written from memory; ids must
+  match `ECO:` plus seven digits, and the test pins each id to its label
 - `system`: purified components, extract, cell line, organism, heterologous expression
 - `perturbations`: stimulus, knockout, knockdown, point mutant, chimera,
   inhibitor, reconstitution, each with its `targets` and whether it is
   `selective` among the candidates
 - `readouts`: each with an optional ASSAY_TO_FUNCTION `readout_class`,
   `proximity` and `convergence`
-- `attribution`: `gene_product`, `status` (`RESOLVED`, `PARTIAL`, `UNRESOLVED`,
-  `NOT_APPLICABLE`), the `co_varying` gene products the design does not
-  separate, and the `basis`
+- `attributions`: one entry per gene product the design is cited for, each with
+  a `status` (`RESOLVED`, `PARTIAL`, `UNRESOLVED`, `NOT_APPLICABLE`), the
+  `co_varying` gene products the design does not separate, and the `basis`
 - `claims`: what the design can and cannot support, each `SUPPORTED`,
   `NOT_SUPPORTED` or `NOT_ASSESSABLE`
-- `evidence_depth` and verbatim `supported_by` quotes
+- `evidence_depth`, ordered: `ABSTRACT_ONLY`, then `FULL_TEXT` (cached text
+  including methods and figure legends), then `FIGURES_AND_SUPPLEMENT`
+- `errata` published for the reference, and verbatim `supported_by` quotes
+
+Gene products, references and ECO terms are CURIEs with patterns, so a bare
+symbol, a prefixed symbol such as `UniProtKB:CASP3`, or a malformed PMID fails
+validation. The UniProtKB pattern is the accession format already used in
+`gene_review.yaml`. The evidence-depth values carry a `rank`, so their order is
+machine-readable.
+
+**Proximity and convergence belong to a readout in a design, not to a readout
+class.** The same PARP1 cleavage immunoblot is `PHENOTYPIC`/`HIGH` in a dying
+cell, where any upstream insult moves it, and `MOLECULAR`/`LOW` in a reaction
+holding one purified caspase. The ASSAY_TO_FUNCTION catalog value is a default
+for its class; the value recorded on the design wins. The catalog writes the
+values in lower case; the enums list those spellings as aliases for
+documentation only, so a catalog value is upper-cased before it is recorded. A
+test checks that every catalog value maps to exactly one enum value.
+
+**Abstract-only records.** A record says whether its `perturbations` list is
+the whole design (`perturbation_coverage: COMPLETE`, the methods were read) or
+only what the source states (`AS_STATED`). An `AS_STATED` record lists in
+`unseen_arms_considered` each kind of arm the unread text could hold, and
+whether it could change a verdict. A claim on such a record is `NOT_SUPPORTED`
+only when no unseen arm could change the verdict; otherwise it is
+`NOT_ASSESSABLE`. This follows the rule against overruling curators who read
+the full text, and a test enforces it on the examples.
 
 A design that only watches an untouched system after a stimulus records the
 stimulus and no gene-directed perturbation. That alone is a strong hint that
@@ -100,19 +128,29 @@ records two designs that are both cited for "caspase cleaves PARP1":
 
 | | PMID:16374543 | PMID:31586028 |
 |---|---|---|
-| Read | abstract only | full text |
+| Read | abstract only | full text (cached text, no figure images) |
 | System | H-460 cells + camptothecin | caspase-7 knockout cell extract with FLAG-PARP1 |
 | Perturbation | the drug only | one recombinant caspase per reaction; exosite mutant; N-terminal-domain competitor |
-| Readout | caspase processing and PARP1 fragment (`APOPTOSIS_CASPASE`) | PARP1 cleavage versus enzyme concentration |
-| Attribution | `UNRESOLVED` (CASP3 versus CASP7) | `RESOLVED` for CASP7 |
+| Readout | caspase processing and PARP1 fragment | PARP1 cleavage versus enzyme concentration |
+| Readout class | `APOPTOSIS_CASPASE` (phenotypic, high) | `IN_VITRO_ENZYME` (molecular, low) |
+| Perturbations recorded | as stated in the abstract | complete (methods read) |
+| Attribution | `UNRESOLVED` for CASP3 and for CASP7, as stated | `RESOLVED` for CASP7 |
 | Supports | activation, nuclear location and timing | CASP7 cleaves PARP1, about 32-fold better than CASP3, through its exosite |
-| Does not support | which caspase cuts PARP1 | which caspase acts in a dying cell |
+| Cannot assess or support | which caspase cuts PARP1 (not assessable from the abstract) | which caspase acts in a dying cell (not supported) |
 
 The second design separates the caspases because each reaction holds one
 defined enzyme on a substrate extract that lacks endogenous caspase-7, and the
 exosite mutant and competitor change only the caspase-7 arm. It still does not
 show what happens in an apoptotic cell, so the record says so as a
 `NOT_SUPPORTED` claim.
+
+The first record is abstract-only, so its perturbations are `AS_STATED`. An
+unseen inhibitor arm could not separate the caspases, because a pan-caspase or
+DEVD-class inhibitor blocks both. An unseen knockdown or knockout arm in the
+same time course could, and the abstract cannot rule one out. So the two
+"caspase cleaves PARP1" claims are `NOT_ASSESSABLE`, and both attributions are
+`UNRESOLVED` for the design as stated. Its PubMed erratum is recorded with
+`content_checked: false`.
 
 ## Validation
 
@@ -139,13 +177,22 @@ All three pass. The six quotes verify against the cached publications.
 3. **Validator.** Warn when an accepted molecular-function row or GO-CAM
    `enabled_by` claim rests only on designs whose attribution is `UNRESOLVED`.
 4. **Join to ASSAY_TO_FUNCTION.** Use recorded `readout_class` values instead
-   of regex matches, which closes that project's "weak link" caveat.
+   of regex matches, which closes that project's "weak link" caveat. Take
+   proximity and convergence from the design, falling back to the catalog
+   default only where the design leaves them blank.
 
 ## Open questions
 
-- Should attribution be judged per claim rather than per design? One design can
-  resolve CASP7 against CASP3 and still not reach the cellular context.
+- Is per-gene-product attribution enough, or does it need to be per claim? The
+  pilot records one attribution per gene product, which covers co-active
+  paralogs. One design can still resolve CASP7 against CASP3 and not reach the
+  cellular context; the pilot records that as a claim verdict.
 - How far should a reviewer record designs from abstract-only papers? The pilot
-  records only what the abstract states and marks unstated controls
-  `NOT_ASSESSABLE`.
+  records only what the abstract states, marks the perturbations `AS_STATED`,
+  and lists the unseen arms that could change a verdict.
+- Should `methods` be bound to an ECO dynamic enum, so `linkml-term-validator`
+  checks id and label against ECO itself? The pilot test pins each id to the
+  label OLS returned, which catches drift but not a wrong lookup.
+- `reference_id` takes only PMID and DOI CURIEs. A design recorded from a
+  Reactome entry or a `file:` bioinformatics result has nowhere to go yet.
 - Is ECO enough for `methods`, or do some designs need OBI terms?
