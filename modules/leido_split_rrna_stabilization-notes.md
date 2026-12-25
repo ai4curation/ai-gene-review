@@ -20,9 +20,13 @@ The nomenclature here follows Figure 5 of Zhang et al. The author chains are B f
 36 36 5T2A j  1 ? 144  ? E9BR22    1       ? 144     ? 1  144
 ```
 
+Shalev-Benami et al. describe a larger cluster of RNA ends in their independent structure. “Focal point I includes both 5’ and 3’ ends of delta, epsilon and zeta, as well as the 5’ end of the 5.8S rRNA (Fig. 3B).” A global comparison of the deposited RNA sequences identifies Zhang’s srRNA2 (5T2A chain G) with delta (3JCS chain 4, 181 of 183 positions identical, no gaps), and srRNA3 (5T2A chain F) with zeta (3JCS chain 6, 72 identical positions, one mismatch and three gap positions). Figure 3B locates the cluster. The individual protein–RNA contacts are assigned from Zhang’s Figure 5. [PMID:27373148, Figure 3B](https://pubmed.ncbi.nlm.nih.gov/27373148/) · [PMID:27752045, Figure 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC5071889/) · [3JCS mmCIF](https://files.rcsb.org/download/3JCS.cif.gz) · [5T2A mmCIF](https://files.rcsb.org/download/5T2A.cif.gz)
+
 ## Protein identities
 
-The deposited 222-residue uL13 polymer (author chain M) matches UniParc UPI00097159CE at every position. The archive cross-reference below identifies 5T2A chain M directly. The current *L. donovani* UniProtKB candidate A0A3Q8IN17 matches 220 of 222 residues. At deposited positions 195 and 199 the chain has Asp and Ser, respectively, and the candidate has Glu and Ala. The participant identifier therefore denotes the exact deposited polymer. [5T2A entity 13](https://data.rcsb.org/rest/v1/core/polymer_entity/5T2A/13) · [UniParc sequence and cross-reference](https://rest.uniprot.org/uniparc/UPI00097159CE) · [Candidate sequence](https://www.uniprot.org/uniprotkb/A0A3Q8IN17/entry)
+The deposited 222-residue uL13 polymer (author chain M) matches UniParc UPI00097159CE at every position. The archive cross-reference below identifies 5T2A chain M directly. Chain M and A0A3Q8IN17 match at 220 of 222 positions. Relative to chain M, A0A3Q8IN17 has D195E and S199A. Residues 1–194, including Arg6 of the RNA-contacting pin, are identical. A0A3Q8IN17 represents uL13 at the species level. UniParc preserves the exact LdBob structure sequence. [5T2A entity 13](https://data.rcsb.org/rest/v1/core/polymer_entity/5T2A/13) · [UniParc sequence and cross-reference](https://rest.uniprot.org/uniparc/UPI00097159CE) · [UniProtKB species representative](https://www.uniprot.org/uniprotkb/A0A3Q8IN17/entry)
+
+Zhang et al. identify the contact involving Arg6. “On another side of the binding pocket, Arg6 of uL13-pin binds the 3′ end of srRNA2 (Fig. 5e, Supplementary Fig. 11a).” [PMID:27752045, Figure 5e](https://pmc.ncbi.nlm.nih.gov/articles/PMC5071889/)
 
 ```json
 {"database":"PDB","id":"5t2a","versionI":1,"active":true,"created":"2017-01-20","lastUpdated":"2026-08-21","organism":{"scientificName":"Leishmania donovani","taxonId":5661},"chain":"M"}
