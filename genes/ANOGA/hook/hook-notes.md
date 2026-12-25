@@ -4,6 +4,10 @@
 
 A Europe PMC title and abstract search for `AGAP008854 OR Q7PWT9` on 25 December 2026 returned no results. The [mosquito UniProt record](hook-uniprot.txt) assigns the endosome location and linker function by similarity to fly Hook (Q24185). The [PANTHER tree and alignment](hook-phylo.yaml) place the two proteins on either side of the Diptera speciation node, with 55% identity over 517 aligned columns. Falcon and Perplexity were unavailable in this workspace. For the manual review I checked primary studies of fly Hook, human Hook proteins and worm ZYG-12. The experiments below were performed on homologs. The cargo carried by mosquito Hook remains unknown.
 
+### Mosquito FHF partners
+
+The reviewed Anopheles gambiae entries identify AGAP010478 (Q7PRH1) as a member of the FTS subfamily and AGAP011705 (Q7PZ36) as a member of the FHIP family. The UniProt similarity fields provide the family assignments. I checked both entries on 25 December 2026. [FTS/AKTIP](https://www.uniprot.org/uniprotkb/Q7PRH1/entry) and [FHIP](https://www.uniprot.org/uniprotkb/Q7PZ36/entry).
+
 ## Experimental basis for the transfer
 
 - Fly Hook binds microtubules in a spin-down assay ([PMID:11238449](https://pubmed.ncbi.nlm.nih.gov/11238449/), “dHK from Drosophila cytosol bound exogenous bovine microtubules”). The fragment that established sufficiency of the N terminus was human Hook3 ([PMID:11238449](https://pubmed.ncbi.nlm.nih.gov/11238449/), “An NH2-terminal domain of 164 aa from hHK3 was sufficient to bind directly to microtubules”).
