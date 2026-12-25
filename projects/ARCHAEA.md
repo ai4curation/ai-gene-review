@@ -2,9 +2,9 @@
 title: "Archaea"
 maturity: IN_PROGRESS
 tags: [BIOLOGY_DOMAIN]
-species: [METJA, SULAC, METAC, METTP, FERPA, 9ARCH, NITRP, METS5, ACIAM, SACS2, METTH, HALSA, HALVD, METTM, METKA, METBF, 9EURY]
+species: [METJA, SULAC, METAC, METTP, FERPA, 9ARCH, NITRP, METS5, ACIAM, SACS2, METTH, HALSA, HALVD, METTM, METKA, METBF, 9EURY, KORCO]
 autolink_exclude: [ftsZ]
-genes: [ureC1, ureC2, Ferp_0128, mcrA, MJ1511, nadX, thiL, gatC, amoA, Hsp14, Hsp20, Msed_0709, sor, lacS, cdvB, Msed_1700, Msed_1695, bop, psmA1, Msed_1456, Msed_2001, Msed_1424, Msed_0406, Msed_0147, Msed_0148, Msed_1375, Msed_1993, Msed_1426, Msed_0638, Msed_0639, Msed_1321, Msed_0399, Msed_0656, Msed_1423, Msed_2055]
+genes: [ureC1, ureC2, Ferp_0128, METJA/mcrA, METAC/mcrA, METTH/mcrA, METTM/mcrA, METKA/mcrA, METBF/mcrA, 9EURY/mcrA__A0A284VQI9, 9EURY/mcrA__A0A7R9R780, MJ1511, nadX, thiL, gatC, amoA, Hsp14, Hsp20, Msed_0709, sor, lacS, cdvB, Msed_1700, Msed_1695, bop, psmA1, Msed_1456, Msed_2001, Msed_1424, Msed_0406, Msed_0147, Msed_0148, Msed_1375, Msed_1993, Msed_1426, Msed_0638, Msed_0639, Msed_1321, Msed_0399, Msed_0656, Msed_1423, Msed_2055, frhA, mtrA, METJA/hdrA, METTH/hdrA, cofC, frhB, frhG, mtd, MTH_1557, MTH_1559, ftr, mch, METTH/hmd, METJA/hmd, mer, mtrA1, mtrH, hdrB, mvhA, mtrA2, Kcr_0764]
 index_group: ARCHAEA
 ---
 
@@ -23,16 +23,19 @@ fixation, bioleaching and thermostable enzymes), with **methanogens**
 (biomethane and power-to-gas) as a second DOE-facing theme and the
 haloarchaea (*Haloferax*, *Halobacterium*) as a calibration set.
 
-So far, twenty-five new archaeal reviews are complete (a five-gene pilot, a
-second round of four, and two rounds on the *M. sedula* CO2-fixation
-cycle), the cycle is built as a module, METAC mcrA has been revised, and the duplicate amoA
-reviews have been merged. A cross-clade review of the methyl-coenzyme M
-reductase alpha subunit added six more proteins: four methanogen orders, an
-anaerobic methanotroph and an ethane oxidizer
-([mcrA across clades](ARCHAEA/mcrA-across-clades.md)). Most archaeal annotation turns out to be
-electronic: of the 20 GOA rows on the pilot genes, only two were
-experimental, and even the two best-studied haloarchaeal proteins have
-thin, old experimental coverage. Seventeen recurring error patterns are
+So far, fifty-two new archaeal reviews are complete (a five-gene pilot,
+a second round of four, two rounds on the *M. sedula* CO2-fixation
+cycle, three rounds on hydrogenotrophic methanogenesis, a cross-clade
+review of the methyl-coenzyme M reductase alpha subunit and a leads
+round of three), the two pathways are built as modules, METAC/mcrA has
+been revised, and the duplicate amoA reviews have been merged. The
+cross-clade mcrA work covered four methanogen orders, an anaerobic
+methanotroph and an ethane oxidizer
+([mcrA across clades](ARCHAEA/mcrA-across-clades.md)).
+Most archaeal annotation turns out to be electronic: of the 20 GOA rows
+on the pilot genes, only two were experimental, and even the two
+best-studied haloarchaeal proteins have thin, old experimental coverage.
+Twenty-five recurring error patterns are
 collected in [annotation-patterns](ARCHAEA/annotation-patterns.md). The
 largest affect hundreds of archaeal proteins each: InterPro2GO mappings
 that put catalytic activity on non-catalytic proteasome alpha subunits
@@ -75,7 +78,7 @@ quality:
 | METJA | *Methanocaldococcus jannaschii* | nadX | Q58325 | COMPLETE | 7 | 1 ACCEPT, 2 KEEP_AS_NON_CORE, 3 MODIFY, 1 NEW |
 | METJA | *M. jannaschii* | thiL | Q60337 | COMPLETE | 6 | 4 ACCEPT, 1 KEEP_AS_NON_CORE, 1 NEW |
 | METJA | *M. jannaschii* | MJ1511 | Q58906 | IN_PROGRESS | 1 | 1 REMOVE |
-| METAC | *Methanosarcina acetivorans* | mcrA | Q8THH1 | COMPLETE | 11 (4 retired) | 5 ACCEPT, 3 MODIFY, 1 TOO_GENERAL, 2 NEW (harmonized 2026-11-13) |
+| METAC | *Methanosarcina acetivorans* | <gene species="METAC" symbol="mcrA">mcrA</gene> | Q8THH1 | COMPLETE | 11 (4 retired) | 5 ACCEPT, 3 MODIFY, 1 TOO_GENERAL, 2 NEW (harmonized 2026-11-13) |
 | METTP | *Methanothrix thermoacetophila* | gatC | A0B5K3 | COMPLETE | 10 | 2 ACCEPT, 1 KEEP_AS_NON_CORE, 5 REMOVE, 2 NEW |
 | FERPA | *Ferroglobus placidus* | Ferp_0128 | D3S180 | DRAFT | 6 | 3 ACCEPT, 1 KEEP_AS_NON_CORE, 1 REMOVE, 1 UNDECIDED |
 | 9ARCH | *Nitrososphaera viennensis* | ureC1 | A0A060HK93 | DRAFT | 6 | 4 ACCEPT, 2 KEEP_AS_NON_CORE |
@@ -111,7 +114,7 @@ counts above stay meaningful.
    probably left by a fetch that used a taxon id instead of a species code.
    **Deleted (2026-10-15).**
 4. **Status drift.** Five of the eleven pre-project reviews are still
-   DRAFT (ureC1, ureC2, Ferp_0128, Hsp14, Hsp20); METAC mcrA was revised
+   DRAFT (ureC1, ureC2, Ferp_0128, Hsp14, Hsp20); METAC/mcrA was revised
    and completed on 2026-10-15. The Hsp14
    and Hsp20 reviews contain only NEW rows, which means GOA had no
    annotations for either protein when they were fetched.
@@ -120,21 +123,21 @@ counts above stay meaningful.
 
 All five reviews are COMPLETE and validated. Automated deep research was
 unavailable (both provider API keys failed authentication), so each gene
-has hand-written literature notes in `<gene>-notes.md` instead.
+has hand-written literature notes in `GENE-notes.md` instead.
 
 | Code | Gene | UniProt | GOA rows | Actions | Main finding |
 |---|---|---|---|---|---|
 | METS5 | Msed_0709 | A4YEN2 | 7 | 2 ACCEPT, 1 KEEP_AS_NON_CORE, 4 REMOVE, 1 NEW | Inherits aspartate-semialdehyde dehydrogenase and threonine biosynthesis terms from its ancestral family; GO lacks terms for its activities and for the 3HP/4HB cycle (3 terms proposed) |
 | ACIAM | sor | P29082 | 2 | 2 ACCEPT, 2 NEW | Under-annotated: sulfur oxidation and iron ion binding added from experimental evidence |
 | SACS2 | lacS | P22498 | 4 | 1 ACCEPT, 2 MODIFY, 1 REMOVE | Galactosyltransferase IBA from a plant-seeded PAINT node removed; activity refined to beta-glucosidase, beta-galactosidase and beta-fucosidase; process to lactose catabolism |
-| METTH | mcrA | O27232 | 6 | 5 ACCEPT, 1 MODIFY, 1 NEW | Methanogenesis narrowed to methanogenesis from CO2; MCR complex added |
+| METTH | <gene species="METTH" symbol="mcrA">mcrA</gene> | O27232 | 6 | 5 ACCEPT, 1 MODIFY, 1 NEW | Methanogenesis narrowed to methanogenesis from CO2; MCR complex added |
 | SULAC | cdvB | Q4J924 | 1 | 1 MODIFY, 3 NEW | Nucleoid changed to cell division site; Cdv-dependent cytokinesis, ESCRT III complex and structural molecule activity added |
 
 Follow-ups raised by the pilot:
 
 All three were done in round 2 (below):
 
-- The METAC mcrA review had problems found while reviewing the
+- The METAC/mcrA review had problems found while reviewing the
   *Methanothermobacter* ortholog. All six were confirmed and fixed.
 - Archaeal ESCRT-III homologs carrying vacuolar transport: Msed_1695
   reviewed.
@@ -148,7 +151,7 @@ All three were done in round 2 (below):
 | METS5 | Msed_1695 | A4YHE8 | 1 | 1 REMOVE, 1 NEW | CdvB2 ortholog (identity, synteny, literature). Vacuolar transport removed; Cdv-dependent cytokinesis added by ISS from *S. acidocaldarius* CdvB2 |
 | HALSA | bop | P02945 | 8 | 3 ACCEPT, 3 MODIFY, 1 REMOVE, 1 KEEP_AS_NON_CORE, 2 NEW | Calibration: accurate but thin, mostly from one 1973 abstract. Ion channel activity (a pump, not a channel) removed; proton transporter activity and retinal binding added; a light-driven proton transporter term proposed |
 | HALVD | psmA1 | Q9V2V6 | 14 | 7 ACCEPT, 6 MODIFY, 1 REMOVE | Calibration: moderate, all IDA rows from two papers by one lab. Catalytic endopeptidase rows on the non-catalytic alpha subunit moved to structural constituent of proteasome; ubiquitin-dependent catabolism removed |
-| METAC | mcrA | Q8THH1 | 11 (4 retired) | 7 ACCEPT, 1 MODIFY, 1 TOO_GENERAL, 2 NEW | Revised: GOA refreshed; miscited and non-verbatim support replaced; NEW heterooligomerization dropped; generic methanogenesis kept because *M. acetivorans* uses several routes but not H2/CO2 |
+| METAC | <gene species="METAC" symbol="mcrA">mcrA</gene> | Q8THH1 | 11 (4 retired) | 7 ACCEPT, 1 MODIFY, 1 TOO_GENERAL, 2 NEW | Revised: GOA refreshed; miscited and non-verbatim support replaced; NEW heterooligomerization dropped; generic methanogenesis kept because *M. acetivorans* uses several routes but not H2/CO2 |
 
 **Calibration verdict.** The two haloarchaeal proteins chosen as the
 best-annotated archaeal baseline are not well annotated either. Their
@@ -209,6 +212,74 @@ metabolism term is marked over-annotated. Msed_2055's isomerase row was a
 whole-complex activity on a cofactor subunit (pattern 16). What remains open
 for the module is biological: no step has genetic (knockout) evidence.
 
+## Round 5 results: hydrogenotrophic methanogenesis (November 2026)
+
+Five A4 targets reviewed: METTH frhA, and METJA mcrA, mtrA, hdrA and cofC.
+Of their 26 GOA rows, 18 are IEA, one IBA and two ISS; the five IDA rows sit
+on cofC (four, one of them a NOT) and hdrA (one, from a paper with no enzyme
+assay). *M. jannaschii* itself has almost no enzymology: three of the four
+METJA reviews rest on orthologs from *Methanothermobacter*,
+*Methanothermococcus* and *Methanococcus*.
+
+| Gene | Finding |
+|---|---|
+| frhA | The [NiFe] large subunit of F420-reducing hydrogenase. FAD and iron-sulfur rows removed (those cofactors are on FrhB and FrhG; pattern 18); ferredoxin hydrogenase removed (Frh reduces F420; pattern 19); F420 hydrogenase activity is the complex's (pattern 16) |
+| mcrA (METJA) | Superseded: the cross-clade review below replaced this one when the branches were merged, keeping the same row decisions and adding tetrapyrrole binding. Consistent with the METTH and METAC reviews. UniProt's "MCR I" name comes by similarity to *M. marburgensis*, though Methanococcales MCR is its own type; the thioglycine shown on the *M. jannaschii* protein (PMID:31139720) is missing from UniProt |
+| mtrA | The cobamide-carrying subunit of the Na+-pumping methyltransferase. Cobalt ion binding moved to cobalamin binding (pattern 17); the methyltransferase activity is the complex's (pattern 16) |
+| hdrA | The flavin-bifurcating subunit of HdrABC. GO:0051912 is defined for the methanophenazine-dependent enzyme of Methanosarcinales, which hydrogenotrophs lack (pattern 20); a term for the bifurcating reaction (EC 1.8.98.5) is proposed. Its one IDA cites a selenoprotein-labelling paper |
+| cofC | 2-phospho-L-lactate guanylyltransferase of F420 biosynthesis. A NOT row contradicts a positive row from the same paper, curator and day (pattern 21); the 2019 challenge to the substrate was resolved in its favour (PMID:35038903). Terms for the PEP and 3-phospho-D-glycerate variants are proposed |
+
+Four interpro2go rows were added to the SSSOM set (IPR017682 twice,
+IPR018194, IPR005778). Two tooling issues turned up:
+
+- The action-consistency check groups a NOT row with positive rows on the
+  same term, so cofC warns about inconsistent actions on opposite claims.
+- The quote validator stripped `[NiFe]` as if it were an editorial bracket,
+  although it kept `[4Fe-4S]`. Fixed by a literal-bracket pattern for
+  element-symbol formulae in `conf/reference_validator_config.yaml`; the Frh
+  quotes now give `[NiFe]` verbatim.
+
+The [coverage report](ARCHAEA/coverage/RESULTS.md) counts GOA rows by evidence
+code over all reviewed archaeal genes.
+
+## Round 6 results: following the round 5 leads (November 2026)
+
+Three more *Methanothermobacter* proteins, chosen to test round 5 leads, and two
+checks done directly.
+
+| Lead | Result |
+|---|---|
+| Frh cofactor set copied onto every subunit (pattern 18) | Confirmed. The frhB and frhG reviews find nickel binding wrong on both, FAD binding wrong on FrhG, and iron-sulfur binding right on both (refined to 4Fe-4S). FrhB gains coenzyme F420 binding, which no mapping gives it. Five of the twelve subunit mappings are wrong |
+| Mtd mapped to ferredoxin hydrogenase (pattern 19) | Confirmed. All 169 members of IPR002844/IPR036080 are F420-dependent Mtd enzymes, which use neither H2 nor ferredoxin; the mtd review removes the row and keeps GO:0030268 as the core activity |
+| FrhB TreeGrafter term | A new pattern 14 case: the node gives a ferredoxin-acceptor oxidoreductase term named after a plant chlorophyll reductase |
+| Paired positive and NOT rows (pattern 21) | cofC is the only case among the 21 NOT annotations on archaeal proteins in QuickGO |
+| HdrA PAINT node reaching *Korarchaeum* | *K. cryptofilum* has HdrABC but no methyl-coenzyme M reductase, so a CoB--CoM substrate is unsupported; still a lead (see pattern 20) |
+
+Five more interpro2go rows were added to the SSSOM set (IPR017679, IPR017681
+twice, IPR002844, IPR036080).
+
+## Round 7 results: the methanogenesis pathway completed (November 2026)
+
+Eleven more *M. thermautotrophicus* proteins reviewed, so every step of CO2
+reduction to methane has a reviewed protein, and the pathway is built as the
+second archaeal module, `modules/hydrogenotrophic_methanogenesis.yaml` (DRAFT):
+seven C1 steps, the Mtd/Hmd alternative for step 4, the bifurcating
+MvhADG-HdrABC complex and the F420-reducing hydrogenase. QC: 14 function checks
+match reviewed core functions, 0 conflicts; the two Fwd half-reactions have no
+GO term.
+
+| Gene(s) | Finding |
+|---|---|
+| MTH_1559, MTH_1557 (FwdB, FwdA) | Each subunit does half of the formylmethanofuran dehydrogenase reaction (CO2 to formate; formate onto methanofuran), and GO has a term for neither half; two terms proposed. FwdB carries three respiratory terms from a nitrate reductase TreeGrafter node (pattern 14) and a Selenocysteine keyword for a residue it lacks (pattern 23) |
+| ftr, mch | All electronic rows correct; only a generic transferase row refined |
+| METTH/hmd | The [Fe]-hydrogenase; GO has no term for binding its iron-guanylylpyridinol cofactor (proposed). Its family sits in the P5C reductase PANTHER subfamily (lead, resolved in the leads round below) |
+| mer | A monooxygenase term from the luciferase-like fold, wrong for the whole F420-dependent clade (pattern 22; curated rule CR-0011) |
+| mtrA1, mtrH | Consistent with METJA mtrA; MtrH's own half-reaction fits GO:0042086. MtrH, a soluble subunit, carries sodium transmembrane transport only by inference from the whole-complex activity (pattern 16) |
+| METTH/hdrA, hdrB, mvhA | Same proposed bifurcation term as METJA hdrA. HdrB gets the methanophenazine-defined GO:0051912 from InterPro2GO (pattern 20); MvhA's ferredoxin hydrogenase row is half true (pattern 19) |
+
+Two interpro2go rows (IPR011251 and IPR036661, broadMatch) point to the new
+curated rule CR-0011.
+
 ## mcrA across clades (November 2026)
 
 Six new MCR alpha-subunit reviews and a harmonization of the METTH and METAC
@@ -217,16 +288,27 @@ reviews. Details, residue comparison and follow-ups are on the
 
 | Code | Gene folder | UniProt | Clade | Actions | Main finding |
 |---|---|---|---|---|---|
-| METTM | mcrA | P11558 | Methanobacteriales | 8 ACCEPT, 1 MODIFY, 2 NEW | Reference enzyme; all experimental activity rows accepted; methanogenesis narrowed to the CO2 route |
-| METJA | mcrA | Q58256 | Methanococcales | 4 ACCEPT, 1 MODIFY, 2 NEW | No protein-level work; transfer supported by full active-site conservation |
-| METKA | mcrA | Q49605 | Methanopyrales | 4 ACCEPT, 1 MODIFY, 2 NEW | Structure confirms the active site; CO2 route |
-| METBF | mcrA | P07962 | Methanosarcinales | 4 ACCEPT, 1 MODIFY, 2 NEW | Methanogenesis split into CO2, methanol and acetate routes |
+| METTM | <gene species="METTM" symbol="mcrA">mcrA</gene> | P11558 | Methanobacteriales | 8 ACCEPT, 1 MODIFY, 2 NEW | Reference enzyme; all experimental activity rows accepted; methanogenesis narrowed to the CO2 route |
+| METJA | <gene species="METJA" symbol="mcrA">mcrA</gene> | Q58256 | Methanococcales | 4 ACCEPT, 1 MODIFY, 2 NEW | No protein-level work; transfer supported by full active-site conservation |
+| METKA | <gene species="METKA" symbol="mcrA">mcrA</gene> | Q49605 | Methanopyrales | 4 ACCEPT, 1 MODIFY, 2 NEW | Structure confirms the active site; CO2 route |
+| METBF | <gene species="METBF" symbol="mcrA">mcrA</gene> | P07962 | Methanosarcinales | 4 ACCEPT, 1 MODIFY, 2 NEW | Methanogenesis split into CO2, methanol and acetate routes |
 | 9EURY | mcrA__A0A284VQI9 | A0A284VQI9 | ANME-2d | 1 ACCEPT, 1 MODIFY, 2 NEW | Methanotroph: methanogenesis corrected to methane catabolic process |
-| 9EURY | mcrA__A0A7R9R780 | A0A7R9R780 | GoM-Arc1 (ethane) | 2 MODIFY, 1 NEW | Ethyl-CoM reductase: methanogenesis and the methyl-specific activity both wrong (pattern 17) |
-| METTH | mcrA | O27232 | Methanobacteriales | 5 ACCEPT, 1 MODIFY, 2 NEW | Harmonized: F430 (tetrapyrrole) binding added |
+| 9EURY | mcrA__A0A7R9R780 | A0A7R9R780 | GoM-Arc1 (ethane) | 2 MODIFY, 1 NEW | Ethyl-CoM reductase: methanogenesis and the methyl-specific activity both wrong (pattern 24) |
+| METTH | <gene species="METTH" symbol="mcrA">mcrA</gene> | O27232 | Methanobacteriales | 5 ACCEPT, 1 MODIFY, 2 NEW | Harmonized: F430 (tetrapyrrole) binding added |
 
 Every review now carries the MCR complex row (except the ethane enzyme) and
 a tetrapyrrole binding row, and all eight propose a coenzyme F430 binding term.
+
+## Leads round (November 2026)
+
+Three reviews to test leads from earlier rounds (#7088), and the rule review
+behind the first.
+
+| Gene | Lead | Result |
+|---|---|---|
+| METTH/mtrA2 | HAMAP MtrA rule on a soluble paralog | Held. The rule gives it a membrane location, a transmembrane segment inside its soluble domain and the Mtr complex reaction; it has no anchor. The rule review (UR000100608, MODIFY) finds 22 such soluble homologues among 219 annotated entries. New pattern 25 |
+| METJA/hmd | P5C reductase IBA on [Fe]-hydrogenase | Held. Both IBA rows removed as over-propagation to a divergent member (pattern 1); the activity rests on crystal structures of this protein |
+| KORCO/Kcr_0764 | Heterodisulfide reductase IBA in *Korarchaeum* | Held. No MCR and no coenzyme M synthesis in the genome, so the substrate-specific term does not fit; the protein keeps an electron-transfer role with an unknown partner (pattern 20) |
 
 ## Anchor organisms
 
@@ -299,14 +381,14 @@ families.
 
 | Code | Gene | UniProt | Protein |
 |---|---|---|---|
-| METTH | mcrA | O27232 | Methyl-coenzyme M reductase subunit alpha |
+| METTH | <gene species="METTH" symbol="mcrA">mcrA</gene> | O27232 | Methyl-coenzyme M reductase subunit alpha |
 | METTH | frhA | P19496 | Coenzyme F420 hydrogenase subunit alpha |
 | METJA | mcrA | Q58256 | Methyl-coenzyme M reductase I subunit alpha |
 | METJA | mtrA | Q58261 | Tetrahydromethanopterin S-methyltransferase subunit A |
 | METJA | hdrA | P60200 | CoB-CoM heterodisulfide reductase subunit A |
 | METJA | cofC | Q58297 | 2-phospho-L-lactate guanylyltransferase (F420 biosynthesis) |
 
-Together with the existing METAC mcrA review, this puts the same enzyme in
+Together with the existing METAC/mcrA review, this puts the same enzyme in
 three methanogen lineages: hydrogenotrophic (METTH, METJA) and
 methylotrophic/acetoclastic (METAC). Done for mcrA, and extended to four
 methanogen orders plus ANME-2d and an ethane oxidizer: see
@@ -379,7 +461,7 @@ split.
    to do: move the five DRAFT reviews to COMPLETE or record why they
    cannot be.
 2. **Pilot (5 genes, DOE-facing): done.** Msed_0709 (malonyl-CoA
-   reductase), sor, lacS, METTH mcrA and cdvB. See Pilot results above.
+   reductase), sor, lacS, METTH/mcrA and cdvB. See Pilot results above.
 3. **Calibration pair: done.** bop and psmA1 (see Round 2 results).
 4. **Error catalogue: started.** [annotation-patterns](ARCHAEA/annotation-patterns.md)
    records each recurring archaea-specific error (pipeline, term, example
@@ -388,10 +470,12 @@ split.
 5. **Breadth and modules:** review the rest of Part A theme by theme, then
    Part B. The 3HP/4HB CO2-fixation cycle module is built (DRAFT); remaining
    candidates are hydrogenotrophic methanogenesis and archaeal ether-lipid
-   biosynthesis.
-6. **Coverage measure:** add a script under `ARCHAEA/` that counts GOA rows
-   by evidence code for each target species. It will show how far archaeal
-   GO coverage depends on IEA, and can be re-run as the project progresses.
+   biosynthesis. Hydrogenotrophic methanogenesis is now built
+   (`modules/hydrogenotrophic_methanogenesis.yaml`, DRAFT, rounds 5-7);
+   ether-lipid biosynthesis remains.
+6. **Coverage measure: done.** `ARCHAEA/coverage/goa_evidence_coverage.py`
+   counts GOA rows by evidence code for each project species; re-run it after
+   each round ([RESULTS](ARCHAEA/coverage/RESULTS.md)).
 
 ## Open questions
 

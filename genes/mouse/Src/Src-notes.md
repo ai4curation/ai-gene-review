@@ -31,3 +31,11 @@ adhesion, osteoclast, podosome, epithelial, mitochondrial, and developmental
 terms are kept as non-core pathway contexts. Generic protein-binding and broad
 binding labels are marked over-annotated unless the term describes an
 informative domain-mediated recognition mode.
+
+## 2026-12-21 bone resorption and GTPase evidence
+
+The osteoclast experiments establish bone resorption as a core physiological output of mouse Src [PMID:14739300 "Kinase-dead Src, unlike kinase-dead Pyk2, markedly inhibited the bone-resorbing activity of wild type osteoclasts"]. The angiotensin experiment documents a Src-dependent Ras–Raf-1 response in rat vascular smooth muscle [PMID:8626602 "Anti-pp60c-src antibody also blocked angiotensin II-stimulated Ras activation and Ras-Raf-1 complex formation"]. The separate PC6 experiment places Rin activation downstream of Src [PMID:18541665 "expression of activated Src was sufficient to induce Rin activation"]. The specific neurite outcome attributable to Src remains open.
+
+## Follow-up for remaining pathway summaries
+
+When a row is revisited, replace the generic pathway wording with the perturbation, readout and attribution that its own source supports. In particular, distinguish an assay of mouse Src from a shared Src-family inhibitor result.

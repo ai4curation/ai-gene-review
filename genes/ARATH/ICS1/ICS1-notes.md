@@ -128,3 +128,7 @@ UNDECIDED actions required resolution (none were present).
   GO:0042372 phylloquinone biosynthesis) to list items.
 - Validation: ✓ Valid (1 non-blocking warning about phylloquinone term in
   existing_annotations; term is in fact present).
+
+## 2026-12-04: re-review of REMOVE actions
+
+- GO:0031348 negative regulation of defense response (IMP, PMID:16732289) is now UNDECIDED, not REMOVE. The row is one of ten that TAIR made on 2007-08-02 from this paper for the same term, on MLO2, SYP121, ABCG36, DTX47, COI1, JAR1, EIN2, NPR1, PAD4 and ICS1 (QuickGO by reference, checked 2026-12-04). The cached record is the abstract [PMID:16732289 "mlo resistance in A. thaliana does not involve the signaling molecules ethylene, jasmonic acid or salicylic acid, but requires a syntaxin, glycosyl hydrolase and ABC transporter."]. What the mutant of this gene showed in the mlo2 background, and which phenotype the curator recorded, is in the full text, which was not read. The same row is UNDECIDED in the NPR1 review, KEEP_AS_NON_CORE in the COI1, EIN2, JAR1 and SYP121 reviews, MARK_AS_OVER_ANNOTATED in the ABCG36 review and ACCEPT in the MLO2 review. The salicylic acid, jasmonate and ethylene rows of this set need one reading of the full text.
