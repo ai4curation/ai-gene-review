@@ -23,7 +23,7 @@ OR (AMPylation AND GRP78)` (115 records on 2026-12-25, about 70 relevant), follo
 of the full text where PMC had it. Forty publications were cached under `publications/`.
 Abstract-only in the cache: PMID:36136088 (the SPG92 paper), PMID:22266942, PMID:25395623,
 PMID:29089387, PMID:28031489, PMID:26604261, PMID:40062579, PMID:36041787, PMID:25678711,
-PMID:33942205, PMID:30886003, PMID:37933638.
+PMID:33942205, PMID:30886003, PMID:37933638, PMID:32814053.
 
 ## What the protein is
 
@@ -146,7 +146,7 @@ glycosylation, BiP pull-down and in vitro AMPylation data stand. Three of its co
   TAS row `GO:0034260 negative regulation of GTPase activity` is removed.
 - Huntingtin: the gene's old names (HYPE, HIP13) come from a yeast two-hybrid hit of a C-terminal
   fragment (PMID:9700202, not cached). IntAct holds a further interaction record from a large
-  interactome study (PMID:32814053), whose cached text does not mention FICD. Huntingtin is
+  interactome study (PMID:32814053); only its abstract is cached, and that does not mention FICD. Huntingtin is
   cytosolic and nuclear; the region of FICD that interacted is lumenal. No functional consequence
   has been shown.
 - Alpha-synuclein (PMID:31034889), cathepsins B, C and L (PMID:31980631), PLD3 (PMID:40816421),
