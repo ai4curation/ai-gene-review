@@ -56,9 +56,9 @@ from typing import Callable, Iterator, Literal, Optional, Union
 
 import yaml
 
-from ai_gene_review.render_modules import as_list
 from ai_gene_review.module_gene_symbols import descriptor_symbol
 from ai_gene_review.module_qc import DEFAULT_MODULES_DIR, resolve_template_node
+from ai_gene_review.yaml_utils import as_list
 
 
 @dataclass(frozen=True)

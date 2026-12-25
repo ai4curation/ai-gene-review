@@ -69,8 +69,8 @@ from typing import Any, Iterator, Optional, Union
 
 import yaml
 
-from ai_gene_review.render_modules import as_list
 from ai_gene_review.module_notation import iter_connections, iter_nodes
+from ai_gene_review.yaml_utils import as_list
 
 
 ACTIVATING = {
