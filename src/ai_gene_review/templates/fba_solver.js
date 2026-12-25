@@ -244,15 +244,8 @@ function simulateFba(model, params, settings, uptakeRate) {
             if (t.gate_activators.some(g => fbaHas(active, g) && !active[g])) return 0.0;
             if (t.gate_inhibitors.some(g => Boolean(active[g]))) return 0.0;
         }
-        let eUb = Math.min(reactionBounds[t.source], reactionBounds[t.target]);
-        for (const inh of t.competing_inhibitors) {
-            if (active[inh]) eUb *= params.competing_inhibitor_factor;
-        }
-        for (const mod of t.positive_modulators) {
-            if (active[mod]) eUb *= params.positive_regulator_boost;
-            else if (!t.activation_logic) eUb = 0.0;
-        }
-        eUb = Math.max(0.0, eUb);
+        // The target's bound already carries its inhibitors and modulators.
+        const eUb = Math.min(reactionBounds[t.source], reactionBounds[t.target]);
         if (eUb > FBA_EPS) {
             outgoingBySrc[t.source].push(idx);
             incomingByTgt[t.target].push(idx);

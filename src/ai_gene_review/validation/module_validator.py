@@ -2399,9 +2399,13 @@ def validate_executable_models(
     ``repo_root``. These are curator-authored claims, so a mismatch is an error,
     like a wrong term id. Warnings: scenarios on a model this check cannot run
     (external, or a module-derived type other than Boolean, agent-based or
-    constraint-based), which are recorded but never verified.
+    constraint-based), which are recorded but never verified; and connections by which
+    a step regulates itself, which no executable model includes.
     """
-    from ai_gene_review.module_boolean import activation_logic_findings
+    from ai_gene_review.module_boolean import (
+        activation_logic_findings,
+        self_regulation_findings,
+    )
     from ai_gene_review.module_dynamics import (
         run_declared_scenarios,
         unchecked_scenario_models,
@@ -2424,6 +2428,7 @@ def validate_executable_models(
         "are simulated)"
         for model_id in unchecked_scenario_models(doc)
     ]
+    warnings += [f"Connection {p}" for p in self_regulation_findings(doc)]
     logic_errors = [f"Activation logic: {p}" for p in activation_logic_findings(doc)]
     if logic_errors:
         return errors + logic_errors, warnings
