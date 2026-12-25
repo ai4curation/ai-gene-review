@@ -74,3 +74,8 @@ repository's rule reserves for `SUSPECTED`, where the unread text could overturn
 
 The practical consequence is that the refinement proposed for that row does not rest on it. It
 rests on PMID:12081945, the gene's own characterisation, which this review cites directly.
+
+## 2026-12-25: re-review of REMOVE actions
+
+- `GO:0004015 S-adenosyl-L-methionine:8-amino-7-oxononanoate transaminase activity` and `GO:0009102 biotin biosynthetic process` (both IBA, PTN000241343) stay REMOVE. Neither row cited the placement of the gene in the PANTHER tree; each row's summary in `spuC-phylo.yaml` is now quoted in full and answered in the reason.
+- The tree supports the paralog argument. The two bacterial BioA seeds share the branch of spuC below the node but are paralogs of it [file:PSEAE/spuC/spuC-phylo.yaml "By the tree the seeds are 2 orthologs across later duplications and 2 paralogs of spuC."], joined at a duplication node [file:PSEAE/spuC/spuC-phylo.yaml "joins spuC at PTN002448345, a duplication node after LUCA before Eubacteria"]. The eukaryotic seeds join spuC only at the root of the family.

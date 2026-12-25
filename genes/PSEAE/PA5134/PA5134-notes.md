@@ -71,3 +71,9 @@ Verdict: concern CONFIRMED, raised from SUSPECTED (topology is primary data chec
 fix in the defect: drop Q9HU50 from the WITH/FROM (its seed row is mis-referenced - note that a gene
 appearing in its own WITH/FROM is not in itself circular), and move GO:0007165 to PTN000786025 (or
 PTN004918760) for the Prc lineage and PTN002078920 for CtpB, removing it from PTN001279639.
+
+## 2026-12-25: re-review of REMOVE actions
+
+- `GO:0007165 signal transduction` (IDA, PMID:24928312, PseudoCAP) is now MARK_AS_OVER_ANNOTATED, not REMOVE. The IBA row on the same term is marked as an over-annotation in this review, and an action judges the claim, whatever paper a row cites, so the two rows take one action. The claim is unsupported and is not shown to be false. What is wrong with this row is its reference, and that stays recorded as the CONFIRMED wrong-reference source defect, which asks PseudoCAP to delete the row. The defect was not changed. The summary of the IBA row said that the seed row "is removed in this review"; it now says that the review reports a wrong reference on that row.
+- `GO:0042546 cell wall biogenesis` (IDA, same paper) stays REMOVE. It has the same wrong reference, but no other row in the review asserts the term, and the removal says that the claim is wrong for PA5134 and names the row that captures its envelope role. That is a judgement on the claim, so it was left alone. MARK_AS_OVER_ANNOTATED would also have been defensible.
+- The IBA row on GO:0007165 still does not quote `PA5134-phylo.yaml`; its tree argument cites the check of 2026-11-05 above. That gap predates this pass and is listed among the follow-ups of the re-review.
