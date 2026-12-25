@@ -14,7 +14,8 @@ dismech entry for juvenile cataract-microcornea-renal glucosuria syndrome (MONDO
   annotation databases and unrelated organisms, none of which mentions SLC16A12, MCT12 or
   creatine. Nothing in the review rests on it.
 - `just deep-research-openscientist human SLC16A12` ended with "OpenScientist job cancelled" from
-  the service; a second attempt was made and its outcome is recorded at the end of this file.
+  the service. A second attempt ran for about forty minutes and ended without writing a file or
+  reporting an error, so there is no OpenScientist output for this gene.
   No provider file was hand-written.
 - Own search: PubMed query `SLC16A12 OR MCT12 OR "monocarboxylate transporter 12"` (79 records,
   2026-12-25). The records that bear on the function of the gene product are PMID:18304496,
