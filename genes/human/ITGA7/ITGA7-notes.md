@@ -167,8 +167,8 @@ shown able to return positives (192, 7, 24 and 2203 hits).
 
 - GO:0043236 laminin binding and descendants: mouse Itga7 carries it by IDA (PMID:1839357, PMID:1315319,
   PMID:16282198) and IMP (PMID:9004048); mouse Itga3 by IDA and IMP; mouse Itga6 by IPI; ITGB1 by IBA.
-  Human ITGA7 has no laminin-binding row. The NEW row GO:0098638 fills a gap that the mouse ortholog's
-  curators filled from the same paper used here.
+  Human ITGA7 has no laminin-binding row. The NEW row fills a gap that the mouse ortholog's curators
+  filled from the same paper used here, with the same plain term (see the review round below).
 - GO:0034677 integrin alpha7-beta1 complex: mouse Itga7 IPI (PMID:1839357) and IDA (PMID:18611855); ITGB1 IEA.
   Human ITGA7 has only the generic integrin complex.
 - GO:0005927 muscle tendon junction: mouse Itga7 IDA (PMID:18611855). [PMID:18611855 "Cib2 colocalizes with
@@ -214,3 +214,19 @@ The paired session sent its pathograph and several papers this review had not re
   these mice."] (alpha-7/utrophin double null).
 - Comparator for the neuromuscular junction row (QuickGO, GO:0031594 with descendants, mouse and rat, 551
   hits): mouse Itga7 IDA (PMID:18611855), Itga3 IDA and IMP (PMID:28386022), Itgb1 IDA (PMID:9415431).
+
+## 2026-12-25: first review round on the pull request
+
+Changes made in response to the automated review:
+
+- The NEW molecular function row and both core functions now use GO:0043236 laminin binding, not the
+  precomposed GO:0098638 laminin binding involved in cell-matrix adhesion. Cell-matrix adhesion is already
+  asserted on three accepted rows, the mouse ortholog carries the plain term, and the adhesion context is
+  what the module models (`projects/INVOLVED_IN_PRECOMPOSITION.md`). The family review and module follow.
+- The row is `contributes_to` and the core functions use `contributes_to_molecular_function`, matching the
+  accepted `contributes_to` laminin binding row on ITGB1: the activity is the heterodimer's.
+- `cell adhesion` (IEA) is TOO_GENERAL, for the same reason as `membrane`.
+- The three ISS location rows name mouse integrin alpha-7 (UniProtKB:Q61738); the muscle tendon junction row
+  now cites the mouse study PMID:18611855, with the chicken study PMID:8282763 as supporting.
+- The PMID:20563599 quote is the full sentence; the endodermal differentiation row says why REMOVE was not
+  taken.
