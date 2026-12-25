@@ -1381,11 +1381,23 @@ def check_controls(review: dict, cache: SequenceCache) -> list[ResidueCheck]:
       anchor defines the positions, so asserting that the anchor has them is
       tautological and cannot corroborate anything.
 
-    Residue checks, run per control that supplies ``control_position`` and
-    ``control_residue``: the stated residue must really be there, a positive control
-    must carry one of the site's expected residues, and a negative control must not.
-    A control without a declared position is reported UNRESOLVED -- its assertion is
-    simply unchecked, which is worth surfacing rather than silently accepting.
+    Residue checks, run per control that says what it carries at the site:
+
+    * ``site_residues`` names an anchor position per entry, so each residue is judged
+      against *that* position's expected set, and the two kinds of control are held to
+      what each claims -- a positive control to every position of a conjunctive site, a
+      negative control to losing any one of them;
+    * ``control_position``/``control_residue`` is the one-position shorthand: the stated
+      residue must really be there, and it is judged against the site's expected
+      residues pooled over every position, because the shorthand cannot say which
+      position it reports;
+    * ``site_absent`` says a negative control has no such region at all; here only its
+      coherence is checked (a positive control cannot claim it, and it cannot be
+      combined with a declared position), while :func:`check_control_coverage` judges it
+      against the alignment.
+
+    A control that says none of these is reported UNRESOLVED -- its assertion is simply
+    unchecked, which is worth surfacing rather than silently accepting.
     """
     family = review.get("family_id", "?")
     default_anchor = (review.get("reference_protein") or {}).get("id")
@@ -1399,6 +1411,11 @@ def check_controls(review: dict, cache: SequenceCache) -> list[ResidueCheck]:
         neg_ctl = site.get("negative_controls") or []
         expected = {
             r for res in (site.get("residues") or []) for r in (res.get("expected") or [])
+        }
+        per_position = {
+            res["position"]: list(res.get("expected") or [])
+            for res in (site.get("residues") or [])
+            if res.get("position")
         }
 
         if "REQUIRED" in strengths and (not pos_ctl or not neg_ctl):
@@ -1446,12 +1463,315 @@ def check_controls(review: dict, cache: SequenceCache) -> list[ResidueCheck]:
         for control, is_positive in [(c, True) for c in pos_ctl] + [
             (c, False) for c in neg_ctl
         ]:
-            results.append(
-                _check_control_residue(
-                    family, site_id, control, is_positive, expected, cache
+            incoherent = _control_claim_problem(control, is_positive)
+            if incoherent:
+                results.append(
+                    ResidueCheck(
+                        family, site_id, control.get("id", "?"),
+                        control.get("control_position") or 0, sorted(expected), None,
+                        Outcome.FAIL, incoherent, kind="CONTROL_CLAIM",
+                    )
                 )
-            )
+            elif control.get("site_residues"):
+                results.append(
+                    _check_control_site_residues(
+                        family, site_id, control, is_positive, per_position, cache
+                    )
+                )
+            elif control.get("site_absent"):
+                continue  # judged against the alignment in check_control_coverage
+            else:
+                results.append(
+                    _check_control_residue(
+                        family, site_id, control, is_positive, expected, cache
+                    )
+                )
     return results
+
+
+def _control_claim_problem(control: dict, is_positive: bool) -> str | None:
+    """Why a control's statement about the site cannot be read, or None.
+
+    >>> _control_claim_problem({"site_absent": True}, True)
+    'a positive control cannot assert that the region is absent; it is a claim that the protein HAS the site'
+    >>> _control_claim_problem({"site_absent": True, "control_position": 3}, False)
+    'states both that the region is absent and where the site is; drop one'
+    >>> _control_claim_problem({"control_position": 3, "control_residue": "C"}, True) is None
+    True
+    """
+    absent = bool(control.get("site_absent"))
+    located = control.get("control_position") is not None or bool(
+        control.get("site_residues")
+    )
+    if absent and is_positive:
+        return (
+            "a positive control cannot assert that the region is absent; it is a claim "
+            "that the protein HAS the site"
+        )
+    if absent and located:
+        return "states both that the region is absent and where the site is; drop one"
+    return None
+
+
+def _check_control_site_residues(
+    family: str,
+    site_id: str,
+    control: dict,
+    is_positive: bool,
+    per_position: dict[int, list[str]],
+    cache: SequenceCache,
+) -> ResidueCheck:
+    """Check a control that reports the site position by position.
+
+    Every entry is resolved against the control's own sequence and judged against the
+    expected residues of the anchor position it names -- not against the site's pooled
+    set, which is what the one-position shorthand is reduced to.
+    """
+    kind = "positive" if is_positive else "negative"
+    accession = control["id"]
+    entries = control["site_residues"]
+    reported = [e.get("anchor_position") for e in entries]
+    stray = [p for p in reported if p not in per_position]
+    if stray:
+        return ResidueCheck(
+            family, site_id, accession, stray[0], [], None, Outcome.FAIL,
+            f"reports anchor position {stray[0]}, which is not one of the site's "
+            f"positions {sorted(per_position)}",
+            kind="CONTROL_SITE_RESIDUES",
+        )
+    try:
+        sequence = cache.get(accession)
+    except InactiveEntryError as exc:
+        return ResidueCheck(
+            family, site_id, accession, 0, [], None, Outcome.FAIL,
+            f"{kind} control {exc.describe()}; replace or drop this control",
+            kind="CONTROL_SITE_RESIDUES",
+        )
+
+    carried: list[int] = []
+    missing: list[int] = []
+    for entry in entries:
+        anchor_position = entry["anchor_position"]
+        position, claimed = entry["position"], entry["control_residue"]
+        observed = _residue_at(sequence, position)
+        if observed != claimed:
+            found = observed or f"no residue (length {len(sequence)})"
+            return ResidueCheck(
+                family, site_id, accession, position, per_position[anchor_position],
+                observed, Outcome.FAIL,
+                f"reports {claimed} at its own position {position} for anchor position "
+                f"{anchor_position}, but the sequence has {found}",
+                kind="CONTROL_SITE_RESIDUES",
+            )
+        accepted = per_position[anchor_position]
+        (carried if observed in accepted else missing).append(anchor_position)
+
+    covered = (
+        f"all {len(per_position)} of the site's positions"
+        if len(set(reported)) == len(per_position)
+        else f"{len(set(reported))} of the site's {len(per_position)} positions"
+    )
+    if is_positive and missing:
+        return ResidueCheck(
+            family, site_id, accession, 0, per_position[missing[0]], None, Outcome.FAIL,
+            f"carries a residue the site does not accept at position {missing[0]}, so it "
+            f"does not have the site; a positive control must have every position of it "
+            f"(reports {covered})",
+            kind="CONTROL_SITE_RESIDUES",
+        )
+    if not is_positive and not missing:
+        return ResidueCheck(
+            family, site_id, accession, 0, [], None, Outcome.FAIL,
+            f"carries the site at every position it reports ({covered}), so it cannot "
+            "serve as a negative control",
+            kind="CONTROL_SITE_RESIDUES",
+        )
+    if is_positive:
+        return ResidueCheck(
+            family, site_id, accession, 0, [], None, Outcome.PASS,
+            f"carries the site at {covered}", kind="CONTROL_SITE_RESIDUES",
+        )
+    return ResidueCheck(
+        family, site_id, accession, 0, [], None, Outcome.PASS,
+        f"carries a residue the site does not accept at position {missing[0]}, which is "
+        f"enough to lack the site (reports {covered})",
+        kind="CONTROL_SITE_RESIDUES",
+    )
+
+
+def check_control_coverage(review: dict, cache: SequenceCache) -> list[ResidueCheck]:
+    """Judge ``site_absent``, and read the site positions a control does not declare.
+
+    Two jobs that both need the alignment with the anchor:
+
+    ``CONTROL_SITE_ABSENT``
+        A negative control may say the region carrying the site is not in the protein.
+        The alignment must then place none of the site's positions in it. One that does
+        carry the site contradicts the claim (FAIL). One whose region is there with
+        other residues lacks the site, but not for the stated reason, so it is reported
+        for restating (UNRESOLVED) rather than failed.
+
+    ``CONTROL_SITE_COVERAGE``
+        A positive control asserts the protein has the whole site, and 542 controls in
+        this repo declare one position of a site that has more. The undeclared
+        positions are read off the alignment and reported -- PASS when they agree,
+        UNRESOLVED when one disagrees or cannot be placed. **Never FAIL**: a derived
+        reading rests on one alignment, which is exactly the evidence this module
+        refuses to condemn a curated claim on. A curator who checks it promotes it to a
+        ``site_residues`` entry, which is then checked for real.
+
+        Negative controls get no coverage line: losing any one required residue loses a
+        conjunctive site, so the positions they do not report cannot change the verdict.
+    """
+    from ai_gene_review.validation.residue_correspondence import align_pair
+
+    family = review.get("family_id", "?")
+    default_anchor = (review.get("reference_protein") or {}).get("id")
+    results: list[ResidueCheck] = []
+
+    for site in review.get("residue_sites") or []:
+        site_id = site.get("site_id", "?")
+        anchor = (site.get("anchor") or {}).get("id") or default_anchor
+        residues = [r for r in (site.get("residues") or []) if r.get("position")]
+        if not anchor or not residues:
+            continue
+        for control, is_positive in [(c, True) for c in site.get("positive_controls") or []] + [
+            (c, False) for c in site.get("negative_controls") or []
+        ]:
+            accession = control.get("id")
+            if not accession or accession == anchor:
+                continue
+            absent = bool(control.get("site_absent"))
+            declared = {
+                e.get("anchor_position") for e in control.get("site_residues") or []
+            }
+            states_nothing = control.get("control_position") is None and not declared
+            if not absent and (
+                # Losing one required residue loses a conjunctive site, so the
+                # positions a negative control leaves out cannot change its verdict.
+                not is_positive
+                # The declared position is the whole site, or all of it is declared:
+                # check_controls has already resolved every position.
+                or len(residues) == 1
+                or declared >= {r["position"] for r in residues}
+                # Nothing to extend: check_controls reports it as unchecked, and the
+                # fix is to declare a position rather than to derive one.
+                or states_nothing
+            ):
+                continue
+            try:
+                pair = align_pair(cache.get(anchor), cache.get(accession))
+            except InactiveEntryError as exc:
+                results.append(
+                    ResidueCheck(
+                        family, site_id, accession, 0, [], None, Outcome.FAIL,
+                        f"control {exc.describe()}; replace or drop this control",
+                        kind="CONTROL_SITE_ABSENT" if absent else "CONTROL_SITE_COVERAGE",
+                    )
+                )
+                continue
+            sequence = cache.get(accession)
+            readings = [
+                (r["position"], r["expected"], pair.position_of(r["position"]))
+                for r in residues
+                if r["position"] not in declared
+            ]
+            if absent:
+                results.append(
+                    _judge_absent_region(family, site_id, accession, readings, sequence)
+                )
+            else:
+                results.append(
+                    _report_coverage(family, site_id, accession, readings, sequence)
+                )
+    return results
+
+
+def _judge_absent_region(
+    family: str,
+    site_id: str,
+    accession: str,
+    readings: list[tuple[int, list[str], int | None]],
+    sequence: str,
+) -> ResidueCheck:
+    """Decide whether the alignment supports "this protein has no such region"."""
+    placed = [
+        (anchor_position, expected, position, sequence[position - 1])
+        for anchor_position, expected, position in readings
+        if position is not None
+    ]
+    kind = "CONTROL_SITE_ABSENT"
+    if not placed:
+        return ResidueCheck(
+            family, site_id, accession, 0, [], None, Outcome.PASS,
+            "the alignment with the anchor places none of the site's positions in this "
+            "protein, as the claim says",
+            kind=kind,
+        )
+    carried = [p for p in placed if p[3] in p[1]]
+    where = ", ".join(f"{residue}{position} at anchor {anchor_position}"
+                      for anchor_position, _, position, residue in placed)
+    if carried:
+        return ResidueCheck(
+            family, site_id, accession, 0, [], None, Outcome.FAIL,
+            f"declares the region absent, but the alignment carries {where}, which the "
+            "site accepts -- this protein has the site",
+            kind=kind,
+        )
+    return ResidueCheck(
+        family, site_id, accession, 0, [], None, Outcome.UNRESOLVED,
+        f"declares the region absent, but the region is there ({where}) with residues "
+        "the site does not accept; the protein lacks the site for a different reason, "
+        "so state the positions instead",
+        kind=kind,
+    )
+
+
+def _report_coverage(
+    family: str,
+    site_id: str,
+    accession: str,
+    readings: list[tuple[int, list[str], int | None]],
+    sequence: str,
+) -> ResidueCheck:
+    """Report what the alignment reads at the site positions a control did not declare."""
+    kind = "CONTROL_SITE_COVERAGE"
+    unplaced = [anchor_position for anchor_position, _, position in readings
+                if position is None]
+    read = [(anchor_position, expected, position, sequence[position - 1])
+            for anchor_position, expected, position in readings if position is not None]
+    unexpected = [r for r in read if r[3] not in r[1]]
+    shown = ", ".join(f"{residue}{position} at anchor position {anchor_position}"
+                      for anchor_position, _, position, residue in read)
+    if unexpected:
+        detail = ", ".join(
+            f"anchor position {anchor_position} reads {residue}{position}, which the "
+            f"site does not accept ({'/'.join(expected)})"
+            for anchor_position, expected, position, residue in unexpected
+        )
+        return ResidueCheck(
+            family, site_id, accession, 0, [], None, Outcome.UNRESOLVED,
+            f"this positive control was checked at the position it declares, but the "
+            f"alignment reads the rest of the site differently: {detail}. One alignment "
+            "cannot settle it; check the position and declare it in site_residues",
+            kind=kind,
+        )
+    if unplaced:
+        return ResidueCheck(
+            family, site_id, accession, 0, [], None, Outcome.UNRESOLVED,
+            f"the alignment cannot place the site's position(s) "
+            f"{', '.join(str(p) for p in unplaced)} in this protein"
+            + (f", and reads {shown}" if shown else "")
+            + "; a positive control claims the whole site, so declare the rest in "
+            "site_residues",
+            kind=kind,
+        )
+    return ResidueCheck(
+        family, site_id, accession, 0, [], None, Outcome.PASS,
+        f"beyond the position it declares, the alignment reads {shown}, which the site "
+        "accepts",
+        kind=kind,
+    )
 
 
 def check_control_correspondence(
@@ -1761,6 +2081,7 @@ def validate_family_review(
         check_anchor_residues(review, cache)
         + check_controls(review, cache)
         + check_control_correspondence(review, cache)
+        + check_control_coverage(review, cache)
         + check_node_assessments(review, paint_index)
         + check_node_tree_evidence(review)
         + check_proposed_actions(review, lambda fam: load_family(fam, tree_cache_dir))

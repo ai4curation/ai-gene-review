@@ -540,12 +540,58 @@ slots:
       site. Supply it together with control_residue so the control assertion becomes
       checkable; without them a control list is decorative, and a mislabelled control
       is the failure that makes genuine enzymes look degenerate.
+
+      This is the shorthand for a site with ONE position, and it cannot say which
+      position of a larger site it reports. The residue can then only be judged
+      against the site's expected residues pooled over every position, which is sound
+      where the site expects the same residue throughout and is not where it does not
+      (134 of the 178 multi-position sites in this repo). For such a site use
+      site_residues, which names the anchor position each entry corresponds to.
   control_residue:
     range: string
     pattern: "^[ACDEFGHIKLMNPQRSTVWYUO]$"
     description: >-
       The residue that position carries. A positive control must carry one of the
       site's expected residues; a negative control must not.
+  site_residues:
+    range: ControlResidue
+    inlined_as_list: true
+    multivalued: true
+    description: >-
+      For a control protein, one entry per position of the site it reports: the anchor
+      position it corresponds to, and where that lands in this protein's own
+      numbering. Prefer this to control_position for a site with more than one
+      position, because it says which position each residue answers for.
+
+      The two kinds of control are not symmetrical, and the validator holds them to
+      what each actually claims. A positive control asserts the protein HAS the site,
+      which for a conjunctive site means every position, so every entry must carry a
+      residue that position accepts. A negative control asserts it LACKS the site, and
+      losing any one required residue is enough, so one entry that fails its position
+      suffices. Positions a control does not report are read off a pairwise alignment
+      and reported, never failed: see check_control_coverage.
+  site_absent:
+    range: boolean
+    description: >-
+      For a negative control, that the region carrying this site is not in the protein
+      at all -- a truncation, or a domain the protein does not have. Such a control
+      has no position to declare, and 126 controls in this repo name a site no
+      alignment can place in them; without this slot they could only be left
+      unchecked or given a position that is not the site.
+
+      It is checked: the alignment with the anchor must place none of the site's
+      positions in the protein. A protein that does carry the site contradicts the
+      claim outright; one whose region is there with other residues lacks the site but
+      not for the stated reason, and is reported for restating. Not for a positive
+      control, and not together with control_position or site_residues.
+  anchor_position:
+    range: integer
+    required: true
+    minimum_value: 1
+    description: >-
+      The position of the site, in the ANCHOR protein's numbering, that this entry
+      reports. Must be one the site declares; an entry for any other position is
+      reporting something the site does not define.
   gene_symbol:
     range: string
     description: Gene symbol, where one exists.
@@ -774,8 +820,10 @@ classes:
   ProteinRef:
     description: >-
       A protein referred to by this review. When used as a positive or negative
-      control, it may also state the position and residue that make the control
-      assertion checkable.
+      control, it also states what it carries at the site, which is what makes the
+      control assertion checkable: ``site_residues`` for a site with more than one
+      position, ``control_position``/``control_residue`` as the one-position
+      shorthand, or ``site_absent`` for a negative control whose region is gone.
     slots:
       - id
       - label
@@ -784,6 +832,27 @@ classes:
       - gene_review
       - control_position
       - control_residue
+      - site_residues
+      - site_absent
+
+  ControlResidue:
+    description: >-
+      One position of a residue site as a control protein carries it: the anchor
+      position it answers for, and the position and residue in the control's own
+      numbering.
+    slots:
+      - anchor_position
+      - position
+      - control_residue
+    slot_usage:
+      position:
+        required: true
+        description: >-
+          1-based position in THIS control protein's own sequence, not the anchor's.
+          Copying the anchor's number is the commonest way a control ends up
+          reporting on an unrelated residue.
+      control_residue:
+        required: true
 
   Term:
     description: An ontology term as an id/label tuple.

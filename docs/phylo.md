@@ -213,6 +213,10 @@ In a family review, a node assessment of `TOO_DEEP`, `WRONG_NODE`, `NEEDS_PRUNIN
 | `NODE_TREE_EVIDENCE` | `just validate-families` (UNRESOLVED) | a node assessment disputes a placement without quoting a tree listing |
 | `CORRESPONDENCE` | `just validate-families` (FAIL or UNRESOLVED) | a residue claim's anchor and target positions are not opposite each other in a pairwise alignment of the two sequences. FAIL when the local alignment is credible and the discrepancy is more than a short gap explains; UNRESOLVED, with the same numbers, when it is not |
 | `CONTROL_CORRESPONDENCE` | `just validate-families` (FAIL or UNRESOLVED) | a residue site's control declares a position that is not where the site's own positions align in that protein. UNRESOLVED when the alignment cannot place the site there at all. Pre-existing cases are listed in `conf/residue_control_baseline.yaml` |
+| `CONTROL_SITE_RESIDUES` | `just validate-families` (FAIL) | a control reporting the site position by position (`site_residues`) names a position the site does not declare, states a residue that is not there, or fails what its kind claims: a positive control must carry every position it reports, a negative control must lose at least one |
+| `CONTROL_SITE_COVERAGE` | `just validate-families` (UNRESOLVED) | the positions a positive control does not declare, read off the alignment, disagree with the site or cannot be placed. Never a failure: one alignment cannot condemn a curated control |
+| `CONTROL_SITE_ABSENT` | `just validate-families` (FAIL or UNRESOLVED) | a negative control says its region is absent (`site_absent`) but the alignment places the site there: FAIL when it carries the site, UNRESOLVED when the region is present with other residues |
+| `CONTROL_CLAIM` | `just validate-families` (FAIL) | a control's statement cannot be read: a positive control claiming its region is absent, or `site_absent` beside a declared position |
 
 The first six are advisory: they mark verdicts made without the tree, or without facing part of
 it, not verdicts that are wrong. The two that read the extract say nothing for a gene

@@ -1406,3 +1406,230 @@ def test_the_committed_baseline_lists_only_controls_that_still_fail():
         f"{sorted(stale)} now place correctly; run "
         "`just residue-control-baseline --prune-control-baseline`"
     )
+
+
+# --- a control can report every position, or say the region is gone ---------
+#
+# A control used to declare one position, whatever the site's size: 542 controls
+# at multi-position sites declare one, and 18 declare none at all. One position
+# is enough for a negative control (losing any required residue loses a
+# conjunctive site) but not for a positive one, which asserts the whole site.
+# Declaring one position also cannot say *which* site position it is, so the
+# residue could only be checked against the site's pooled expected residues --
+# sound for a site that expects the same residue everywhere, and 134 of the 178
+# multi-position sites do not.
+
+#: The anchor's position 28 is its only histidine and 30 its only cysteine, so a
+#: site over the two expects different residues at each.
+SITE_H, SITE_C = 28, 30
+assert CORR_ANCHOR[SITE_H - 1] == "H" and CORR_ANCHOR.count("H") == 1
+assert CORR_ANCHOR[SITE_C - 1] == "C" and CORR_ANCHOR.count("C") == 1
+
+PAIR_CACHE = StubCache({
+    "ANCH01": CORR_ANCHOR,
+    # The site intact, shifted by OFFSET: His at 36, Cys at 38.
+    "BOTH01": "W" * OFFSET + CORR_ANCHOR,
+    # Cys lost, His kept: a sound negative control for a conjunctive site.
+    "LOSTC1": CORR_ANCHOR[:SITE_C - 1] + "S" + CORR_ANCHOR[SITE_C:],
+    # His where the cysteine belongs: accepted by the site's pooled residues
+    # {C, H}, but not by position 30's own {C}.
+    "POOLED": CORR_ANCHOR[:SITE_C - 1] + "H" + CORR_ANCHOR[SITE_C:],
+    # Both site residues replaced, the region otherwise intact.
+    "NEITHR": (CORR_ANCHOR[:SITE_H - 1] + "A" + CORR_ANCHOR[SITE_H:SITE_C - 1]
+               + "S" + CORR_ANCHOR[SITE_C:]),
+    # Only the anchor's C-terminal third: the site's region is not in it.
+    "NOREGN": CORR_ANCHOR[39:],
+})
+
+
+def _pair_review(pos_ctl, neg_ctl, strength="REQUIRED"):
+    """A site over two positions that expect different residues."""
+    return {
+        "family_id": "PANTHER:PTHR00001",
+        "residue_sites": [{
+            "site_id": "hc",
+            "anchor": {"id": "UniProtKB:ANCH01"},
+            "site_source": "UNIPROT_FEATURE",
+            "residues": [
+                {"position": SITE_H, "expected": ["H"], "role": "metal ligand"},
+                {"position": SITE_C, "expected": ["C"], "role": "nucleophile"},
+            ],
+            "required_for": [{"term": {"id": "GO:1"}, "strength": strength,
+                              "rationale": "t"}],
+            "positive_controls": pos_ctl,
+            "negative_controls": neg_ctl,
+        }],
+    }
+
+
+def _entry(anchor_position, position, residue):
+    return {"anchor_position": anchor_position, "position": position,
+            "control_residue": residue}
+
+
+#: The same controls in the shorthand, for the tests that compare the two forms.
+BOTH_SHORT = {"id": "UniProtKB:BOTH01", "control_position": SITE_C + OFFSET,
+              "control_residue": "C"}
+LOSTC_SHORT = {"id": "UniProtKB:LOSTC1", "control_position": SITE_C,
+               "control_residue": "S"}
+BOTH_FULL = {"id": "UniProtKB:BOTH01", "site_residues": [
+    _entry(SITE_H, SITE_H + OFFSET, "H"), _entry(SITE_C, SITE_C + OFFSET, "C")]}
+
+
+#: What check_controls says about what each control carries at the site, as
+#: opposed to the structural checks (presence, disjointness, independence).
+CLAIM_KINDS = {"CONTROL_RESIDUE", "CONTROL_SITE_RESIDUES", "CONTROL_CLAIM"}
+
+
+def _residues(review, cache=PAIR_CACHE):
+    return [r for r in check_controls(review, cache) if r.kind in CLAIM_KINDS]
+
+
+def test_a_control_can_report_every_position_of_the_site():
+    results = _residues(_pair_review([BOTH_FULL], [LOSTC_SHORT]))
+    full = next(r for r in results if r.accession == "UniProtKB:BOTH01")
+    assert full.outcome is Outcome.PASS
+    assert "all 2 of the site's positions" in full.message
+
+
+def test_a_positive_control_missing_one_reported_position_fails():
+    """A conjunctive site is not had in part."""
+    partial = {"id": "UniProtKB:POOLED", "site_residues": [
+        _entry(SITE_H, SITE_H, "H"), _entry(SITE_C, SITE_C, "H")]}
+    results = _residues(_pair_review([partial], [LOSTC_SHORT]))
+    failed = [r for r in results if r.outcome is Outcome.FAIL]
+    assert len(failed) == 1
+    assert f"position {SITE_C}" in failed[0].message and "does not have the site" in failed[0].message
+
+
+def test_the_pooled_expected_set_cannot_hide_a_wrong_residue():
+    """POOLED carries His where the site wants Cys: in the pooled set, not its own.
+
+    The shorthand cannot say which position it means, so it can only be judged
+    against the pooled set and passes; naming the anchor position fails it.
+    """
+    shorthand = {"id": "UniProtKB:POOLED", "control_position": SITE_C,
+                 "control_residue": "H"}
+    lenient = _residues(_pair_review([shorthand], [LOSTC_SHORT]))
+    assert [r.outcome for r in lenient if r.accession == "UniProtKB:POOLED"] == [Outcome.PASS]
+
+    named = {"id": "UniProtKB:POOLED", "site_residues": [_entry(SITE_C, SITE_C, "H")]}
+    strict = _residues(_pair_review([named], [LOSTC_SHORT]))
+    assert [r.outcome for r in strict if r.accession == "UniProtKB:POOLED"] == [Outcome.FAIL]
+
+
+def test_a_negative_control_needs_only_one_lost_position():
+    full = {"id": "UniProtKB:LOSTC1", "site_residues": [
+        _entry(SITE_H, SITE_H, "H"), _entry(SITE_C, SITE_C, "S")]}
+    results = _residues(_pair_review([BOTH_FULL], [full]))
+    check = next(r for r in results if r.accession == "UniProtKB:LOSTC1")
+    assert check.outcome is Outcome.PASS
+    assert f"does not accept at position {SITE_C}" in check.message
+
+
+def test_a_negative_control_carrying_every_position_fails():
+    has_it = {"id": "UniProtKB:BOTH01", "site_residues": [
+        _entry(SITE_H, SITE_H + OFFSET, "H"), _entry(SITE_C, SITE_C + OFFSET, "C")]}
+    results = _residues(_pair_review([BOTH_FULL], [has_it]))
+    assert any(r.outcome is Outcome.FAIL and "carries the site at every" in r.message
+               for r in results)
+
+
+def test_an_entry_naming_a_position_the_site_does_not_declare_fails():
+    stray = {"id": "UniProtKB:BOTH01", "site_residues": [_entry(29, 37, "I")]}
+    results = _residues(_pair_review([stray], [LOSTC_SHORT]))
+    assert any(r.outcome is Outcome.FAIL and "is not one of the site's positions"
+               in r.message for r in results)
+
+
+def test_an_entry_whose_residue_is_not_there_fails():
+    wrong = {"id": "UniProtKB:BOTH01", "site_residues": [
+        _entry(SITE_C, SITE_C + OFFSET, "W")]}
+    results = _residues(_pair_review([wrong], [LOSTC_SHORT]))
+    assert any(r.outcome is Outcome.FAIL and "the sequence has C" in r.message
+               for r in results)
+
+
+# --- site_absent -----------------------------------------------------------
+
+
+def _coverage(review, cache=PAIR_CACHE):
+    from ai_gene_review.validation.family_residue_validator import (
+        check_control_coverage,
+    )
+
+    return check_control_coverage(review, cache)
+
+
+def test_a_negative_control_may_say_the_region_is_absent():
+    """126 controls in the corpus control a site no alignment can place in them."""
+    gone = {"id": "UniProtKB:NOREGN", "site_absent": True}
+    results = _coverage(_pair_review([BOTH_FULL], [gone]))
+    check = next(r for r in results if r.accession == "UniProtKB:NOREGN")
+    assert check.outcome is Outcome.PASS
+    assert "places none of the site's positions" in check.message
+
+
+def test_an_absent_region_claim_is_contradicted_by_an_intact_site():
+    gone = {"id": "UniProtKB:BOTH01", "site_absent": True}
+    results = _coverage(_pair_review([BOTH_FULL], [gone]))
+    check = next(r for r in results if r.accession == "UniProtKB:BOTH01"
+                 and r.kind == "CONTROL_SITE_ABSENT")
+    assert check.outcome is Outcome.FAIL
+    assert "carries" in check.message
+
+
+def test_a_region_that_is_present_with_other_residues_is_not_absent():
+    """The control does lack the site, but not for the reason it states."""
+    gone = {"id": "UniProtKB:NEITHR", "site_absent": True}
+    results = _coverage(_pair_review([BOTH_FULL], [gone]))
+    check = next(r for r in results if r.accession == "UniProtKB:NEITHR")
+    assert check.outcome is Outcome.UNRESOLVED
+    assert "the region is there" in check.message
+
+
+def test_a_positive_control_cannot_claim_the_region_is_absent():
+    odd = {"id": "UniProtKB:NOREGN", "site_absent": True}
+    results = _residues(_pair_review([BOTH_FULL, odd], [LOSTC_SHORT]))
+    assert any(r.outcome is Outcome.FAIL and "a positive control" in r.message
+               for r in results)
+
+
+def test_an_absent_region_claim_with_a_declared_position_fails():
+    both_ways = {"id": "UniProtKB:NOREGN", "site_absent": True,
+                 "control_position": 3, "control_residue": "M"}
+    results = _residues(_pair_review([BOTH_FULL], [both_ways]))
+    assert any(r.outcome is Outcome.FAIL and "both" in r.message for r in results)
+
+
+# --- the positions a control does not declare ------------------------------
+
+
+def test_the_other_positions_of_a_site_are_read_off_the_alignment():
+    """BOTH01 declares the cysteine; the histidine is read and agrees."""
+    results = _coverage(_pair_review([BOTH_SHORT], [LOSTC_SHORT]))
+    check = next(r for r in results if r.accession == "UniProtKB:BOTH01")
+    assert check.outcome is Outcome.PASS
+    assert f"H{SITE_H + OFFSET}" in check.message
+
+
+def test_a_derived_reading_that_disagrees_is_never_a_failure():
+    """One alignment is not enough to condemn a curated control."""
+    partial = {"id": "UniProtKB:POOLED", "control_position": SITE_H,
+               "control_residue": "H"}
+    results = _coverage(_pair_review([partial], [LOSTC_SHORT]))
+    check = next(r for r in results if r.accession == "UniProtKB:POOLED")
+    assert check.outcome is Outcome.UNRESOLVED
+    assert "declare it in site_residues" in check.message
+
+
+def test_negative_controls_get_no_coverage_line():
+    """Losing one required residue loses the site, so the rest need not be read."""
+    results = _coverage(_pair_review([BOTH_SHORT], [LOSTC_SHORT]))
+    assert not [r for r in results if r.accession == "UniProtKB:LOSTC1"]
+
+
+def test_a_single_position_site_gets_no_coverage_line():
+    """The declared position is the whole site, and check_controls has it."""
+    assert not [r for r in _coverage(_corr_review([POSITIVE], [NEGATIVE]), CORR_CACHE)
+                if r.kind == "CONTROL_SITE_COVERAGE"]

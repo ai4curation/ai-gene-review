@@ -725,6 +725,25 @@ situation and not an error. The four controls that already failed when the check
 are listed in `conf/residue_control_baseline.yaml`, which only shrinks
 (`just residue-control-baseline --prune-control-baseline`); never add to it.
 
+**On a site with more than one position, report them all.** `control_position` states one
+position and cannot say which of the site's positions it is, so the residue can only be
+judged against the site's expected residues pooled over every position — sound where the
+site expects the same residue throughout, and not where it does not. Use `site_residues`
+instead: one entry per position, each naming the `anchor_position` it answers for and the
+position and residue in the control's own numbering. The two kinds of control are then
+held to what each claims: a positive control to every position (a conjunctive site is not
+had in part), a negative control to losing any one of them. Positions a positive control
+does not declare are read off the alignment and reported (`CONTROL_SITE_COVERAGE`), never
+failed — one alignment cannot condemn a curated control, so check the position yourself
+and promote it to a `site_residues` entry.
+
+**A negative control whose region is gone says so.** `site_absent: true` is for a
+truncation, or a domain the protein does not have, where there is no position to declare;
+the alignment must then place none of the site's positions in that protein
+(`CONTROL_SITE_ABSENT`). A protein that does carry the site contradicts the claim; one
+whose region is there with other residues lacks the site for a different reason and is
+reported for restating. Not for a positive control, and not beside a declared position.
+
 ### Term-id validation: GOA ids are trusted, your `core_functions` ids are checked
 
 Validation deliberately treats the two sources of GO term ids differently:
