@@ -414,7 +414,7 @@ def test_an_optional_part_of_a_step_does_not_limit_it() -> None:
     assert lost["c1"].reaction_fluxes["machine"] == 0.0
 
 
-def test_a_step_with_only_optional_parts_needs_one_of_them() -> None:
+def test_optional_parts_count_only_where_nothing_else_is_declared() -> None:
     def part(eid: str) -> dict[str, Any]:
         node = {"id": f"{eid}_node", "label": eid, "annotons": [_annoton(eid)]}
         return {"optional": True, "node": node}
@@ -426,16 +426,28 @@ def test_a_step_with_only_optional_parts_needs_one_of_them() -> None:
                 "parts": [
                     _step("supply"),
                     _step("menu", parts=[part("x1"), part("x2")]),
-                    # An accessory beside the step's own annoton stays an alternative to it.
+                    # An accessory does not stand in for the step's own annoton.
                     _step("own", annotons=[_annoton("e1")], parts=[part("x3")]),
+                    _step("lone", parts=[part("x4")]),
                 ],
-                "connections": [_flow("supply", "menu"), _flow("menu", "own")],
+                "connections": [
+                    _flow("supply", "menu"),
+                    _flow("menu", "own"),
+                    _flow("own", "lone"),
+                ],
             }
         )
     )
     rules = {r.id: r.gpr_rule_text for r in model.reactions}
-    assert rules["menu"] == "(x1 | x2)" and rules["own"] == "(e1 | x3)"
-    for lost, export in (({"x1"}, DEFAULT_UPPER_BOUND), ({"x1", "x2"}, 0.0)):
+    assert (rules["menu"], rules["own"], rules["lone"]) == ("(x1 | x2)", "e1", "x4")
+    full = DEFAULT_UPPER_BOUND
+    for lost, export in (
+        ({"x1"}, full),
+        ({"x1", "x2"}, 0.0),
+        ({"x3"}, full),
+        ({"e1"}, 0.0),
+        ({"x4"}, 0.0),
+    ):
         sim = simulate_fba(model, settings={e: False for e in lost})
         assert sim.total_export_flux == pytest.approx(export), lost
 
@@ -466,6 +478,14 @@ def test_competing_inhibition_applies_once() -> None:
     assert inhibited.reaction_fluxes["b"] == pytest.approx(expected)
     released = simulate_fba(model, settings={"rival": False})
     assert released.reaction_fluxes["b"] == pytest.approx(DEFAULT_UPPER_BOUND)
+
+
+def test_losing_ehd1_stops_its_recycling_step() -> None:
+    """The module cites PMID:15020713 for it, so the optional Rab11 part must not stand in for EHD1."""
+    path = ROOT / "modules/endosomal_trafficking_routing.yaml"
+    model = module_to_fba(yaml.safe_load(path.read_text()))
+    lost = simulate_fba(model, settings={"ehd1_membrane_fission": False})
+    assert lost.gpr_capacities["ehd1_recycling_branch"] == 0.0
 
 
 def _cases() -> list[tuple[str, FBAModel, dict[str, bool | float]]]:

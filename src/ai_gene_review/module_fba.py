@@ -39,8 +39,9 @@ steady-state **Flux Balance Analysis (FBA / parsimonious FBA / E-Flux)** model:
   Separate ``annotons`` on one step are therefore alternatives. Gene products that
   are only active together belong in one ``protein_complex`` with ``active_units``.
   ``parts`` of a step that is not expanded are all required, except parts marked
-  ``optional: true``, which do not limit the step. If every part is optional, any one
-  of them is enough.
+  ``optional: true``, which neither limit the step nor stand in for what it requires.
+  Only a step that declares nothing else depends on its optional parts: it needs any
+  one of them, so a lone optional part is needed.
 * **Regulators of a step**: a competing step that inhibits the target multiplies
   the target's capacity by :data:`COMPETING_INHIBITOR_FACTOR`, and an active positive
   modulator by :data:`POSITIVE_REGULATOR_BOOST`. Each applies once, to the reaction's
@@ -165,6 +166,7 @@ class FBATransition:
     description: str | None = None
     is_optional_branch: bool = False
     competing_inhibitors: tuple[str, ...] = ()
+    # For display: a modulator acts on the target reaction's bound, not on the handoff
     positive_modulators: tuple[str, ...] = ()
     gate_activators: tuple[str, ...] = ()
     gate_inhibitors: tuple[str, ...] = ()
@@ -510,8 +512,8 @@ def _build_reaction_gpr_and_chemistry(
             elif len(v_exprs) > 1:
                 branch_exprs.append({"any_of": v_exprs})
 
-        # Collect nested parts on an atomic reaction container: AND across the
-        # required parts, or OR across the optional ones if none is required
+        # Collect nested parts on an atomic reaction container (AND across the
+        # required parts)
         part_exprs: list[dict[str, Any]] = []
         optional_exprs: list[dict[str, Any]] = []
         for part in as_list(node.get("parts")):
@@ -521,12 +523,13 @@ def _build_reaction_gpr_and_chemistry(
                 if p_sub is not None:
                     optional = part.get("optional") is True
                     (optional_exprs if optional else part_exprs).append(p_sub)
-        operator = "all_of" if part_exprs else "any_of"
-        part_exprs = part_exprs or optional_exprs
         if len(part_exprs) == 1:
             branch_exprs.append(part_exprs[0])
         elif len(part_exprs) > 1:
-            branch_exprs.append({operator: part_exprs})
+            branch_exprs.append({"all_of": part_exprs})
+        # An accessory matters only to a step that declares nothing else
+        if not branch_exprs:
+            branch_exprs = optional_exprs
 
         if not branch_exprs:
             return None if is_root else {"element": nid}
@@ -876,6 +879,8 @@ def module_to_fba(
         gate_inhs = tuple(
             r for r in neg_reg_by_target[eid] if r not in base_flow_endpoints
         )
+        # A step that both feeds and inhibits this one counts here: this is the only
+        # place where the inhibitor factor is applied.
         comp_inhs_stage = tuple(
             r for r in neg_reg_by_target[eid] if r in base_flow_endpoints
         )

@@ -743,7 +743,7 @@ def self_regulation_findings(doc: dict[str, Any]) -> list[str]:
     ...     {"source": "a", "target": "b", "connection_type": "CAUSES"},
     ...     {"source": "b", "target": "b", "connection_type": "NEGATIVELY_REGULATES"}]}}
     >>> for p in self_regulation_findings(doc): print(p)
-    b -> b (NEGATIVELY_REGULATES): a step's regulation of itself has no effect in the executable models
+    b -> b (NEGATIVELY_REGULATES): resolves to b regulating itself, which has no effect in the executable models
     """
     module = doc.get("module")
     if not isinstance(module, dict):
@@ -755,10 +755,11 @@ def self_regulation_findings(doc: dict[str, Any]) -> list[str]:
         if _sign_of(predicate) is None:
             continue
         source, target = str(conn.get("source")), str(conn.get("target"))
-        if all(s == t for s in flat.exits(source) for t in flat.entries(target)):
+        steps = set(flat.exits(source)) | set(flat.entries(target))
+        if len(steps) == 1:
             problems.append(
-                f"{source} -> {target} ({predicate}): a step's regulation of itself has "
-                "no effect in the executable models"
+                f"{source} -> {target} ({predicate}): resolves to {steps.pop()} regulating "
+                "itself, which has no effect in the executable models"
             )
     return problems
 
