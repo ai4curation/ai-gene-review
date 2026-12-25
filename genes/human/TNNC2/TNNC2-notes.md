@@ -122,8 +122,11 @@ skeletal muscle fibres.
   general terms they share with the IBA, IDA and TAS rows (rows on one term get one
   action, and those rows' evidence does not resolve fibre type); the fibre-type
   restriction is stated in `core_functions` and the description.
-- NEW `striated muscle thin filament` (GO:0005865): the location of the complex, used in
-  `core_functions`; TNNT2 carries it by IDA.
+- `striated muscle thin filament` (GO:0005865) is used as the location in
+  `core_functions` but is not proposed as a NEW row: `troponin complex` is part_of it, so
+  a row would only restate an ancestor of a term the gene carries. `just validate`
+  reports the location as not reflected in `existing_annotations`; that warning is
+  expected.
 - `calcium ion binding` (IEA): accepted; the informative statement is the proposed
   `calcium ion sensor activity` (GO:0061891).
 - `protein binding` with TNNI3 (two yeast two-hybrid rows): MODIFY to `troponin I
