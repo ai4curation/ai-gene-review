@@ -133,11 +133,13 @@ skeletal muscle fibres.
 - `regulation of muscle contraction` (IMP, TAS): accepted. The TAS cites the 1990 gene
   cloning paper; its abstract has no functional statement, but a TAS needs only an author
   statement and the claim is correct.
-- The two IMP rows from PMID:33755597 would also support the fast-twitch descendants
-  GO:0031443 and GO:0031446, because that paper typed the fibres. They are kept on the
-  general terms they share with the IBA, IDA and TAS rows (rows on one term get one
-  action, and those rows' evidence does not resolve fibre type); the fibre-type
-  restriction is stated in `core_functions` and the description.
+- The two IMP rows from PMID:33755597 are MODIFY to the fast-twitch descendants
+  GO:0031443 and GO:0031446, because that paper typed the fibres; the IBA, IDA and TAS
+  rows on the general terms stay accepted, since their own evidence does not resolve
+  fibre type. `core_functions` uses the fast-twitch terms. (A first version kept all
+  rows on the general terms to avoid the `inconsistent_review_actions` warning; PR review
+  pointed out that ACCEPT beside MODIFY is not a declared contradiction and that MYH2
+  already refines to GO:0031443, so the rows were changed. The warning is expected.)
 - `striated muscle thin filament` (GO:0005865) is used as the location in
   `core_functions` but is not proposed as a NEW row: `troponin complex` is part_of it, so
   a row would only restate an ancestor of a term the gene carries. `just validate`
@@ -204,6 +206,5 @@ skeletal muscle fibres.
   mouse and human by transfer), a kinase that modifies the filament. TnC is the binding
   site whose affinity is being modulated. Using the term for the disease state, where a
   variant changes that affinity, is reasonable.
-- Not adopted: narrowing `skeletal muscle contraction` to the fast-twitch term on the
-  gene's rows (see the decisions above); the two sides agree the fast-twitch term is
-  correct for the disease node.
+- The fast-twitch refinement of the gene's IMP rows, first left out, was adopted after
+  PR review; it matches the disease entry's tissue node.
