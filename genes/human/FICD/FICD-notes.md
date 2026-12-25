@@ -177,10 +177,23 @@ glycosylation, BiP pull-down and in vitro AMPylation data stand. Three of its co
   inappropriately elevated levels of AMPylated BiP and compromised secretion"].
 - Arg374His, homozygous: SPG92. Patient fibroblasts have more AMPylated BiP [PMID:36136088
   "fibroblasts from patients with FICD variants have abnormally increased levels of AMPylated and
-  thus inactivated BiP"]. The enzyme itself was not assayed, according to the later paper
-  [PMID:36704923 "The p.(Arg374His) mutant protein was not characterised in vitro but
-  patient‐derived fibroblasts exhibited elevated levels of BiP‐AMP, consistent with a defect that
-  favours AMPylation over deAMPylation."]. I could read only the abstract of PMID:36136088.
+  thus inactivated BiP"]. That paper did not assay the enzyme [PMID:36704923 "The p.(Arg374His)
+  mutant protein was not characterised in vitro but patient‐derived fibroblasts exhibited elevated
+  levels of BiP‐AMP, consistent with a defect that favours AMPylation over deAMPylation."]. I could
+  read only its abstract; the paired session read the full text and reports no in vitro assay,
+  normal FICD and BiP levels, BiP-AMP that does not clear on tunicamycin, ER co-localisation of
+  tagged Arg374His with BiP, and co-immunoprecipitation of differently tagged Arg374His (dimer
+  preserved in the mutant).
+- Later papers made the recombinant variant enzymes. My first draft said Arg374His had never been
+  assayed; the paired session pointed out that this was out of date, and the cached text confirms
+  it: [PMID:41779785 "we generated recombinant proteins for the human FicD variants known to cause
+  human disease and observed FPP binding and inhibition for FicDR374H and FicDR374C variants, but
+  not for the FicDR371S variant"; "the recessive FicD variants have similar catalytic activity with
+  weakened AMPylation and no deAMPylation activity"] and [PMID:40036289 "showed auto-AMPylation
+  activity, yet substantially less than FICDE234G"]. The direction of change in AMPylation rate is
+  not agreed: PMID:40036289 also writes "slightly increasing or retaining AMPylation activity".
+- Arg374Cys is a second SPG92 allele, with diabetes in some Arg374 patients (PMID:40062579,
+  abstract-only here; from the paired session).
 - So the disease mechanism is not loss of FICD: it is loss of deAMPylation with AMPylation
   retained, which leaves BiP inactivated. Null alleles are tolerated in mice.
 
@@ -214,4 +227,34 @@ interface residues computed from coordinates. See its `RESULTS.md`.
 
 ## Co-review with the dismech session
 
-Recorded at the end of the session in the history record and summarised here once settled.
+Paired session: session_01PHoBY7kAK45rWbi4EfEzcM (dismech entry for SPG92). Outcome:
+
+- Agreed without change on either side: the deAMPylase (GO:0044603, GO:0044602) is a core
+  function on equal footing with the AMPylase (GO:0070733); BiP Thr518 is the site and
+  AMPylation inactivates; BiP is the only established physiological substrate; the catalytic
+  domain is lumenal; no UPR branch is asserted by the disease entry and the IRE1-specific term is
+  generalised here; GO:0034260 and huntingtin binding are removed; the disease alleles are
+  deAMPylation-deficient and AMPylation-competent, not null. The paired session's distances for
+  Arg371 and Arg374 agree with the feature map here (neither residue is in the dimer or the BiP
+  protein interface; Arg374 contacts the AMP on BiP Thr518 in 7B7Z and 7B80).
+- Changed here because of the paired session: the knowledge gap, question and experiment that
+  said the Arg374His enzyme was unassayed were rewritten (PMID:41779785, PMID:40036289), and the
+  deAMPylase core function now states that its selective loss is shared by the disease alleles.
+- Consistent but different in granularity: the disease entry places the gene node in ER lumen
+  (GO:0005788) and ER membrane (GO:0005789); this review uses lumenal side of ER membrane
+  (GO:0098553) for the protein, because it is membrane-anchored.
+- Not adopted here: the paired session notes that UniProt's Arg374His variant line says
+  "uncertain significance" while ClinVar now classifies it pathogenic or likely pathogenic. I could
+  not reach ClinVar to check, and variant classification is the disease entry's concern, so no
+  source defect is recorded for it.
+- Left open on both sides: whether AMPylation by the Arg374 enzymes is faster or slower than wild
+  type; why motor neurons and beta cells are the vulnerable cells; the fly Fic-null model removes
+  both activities and so does not reproduce the patients' biochemical state.
+
+## OpenScientist
+
+Not used for a hypothesis job. The remaining open questions (what switches the enzyme in cells,
+which substrates beyond BiP are real, why particular cell types are vulnerable) need wet-lab
+measurements and are not ones a sequence or structure analysis can settle. The provider was tried
+for deep research only: the first job was cancelled by the service, and a retry was still running
+without output when this review was finalised.
