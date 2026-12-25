@@ -255,10 +255,13 @@ those cells are present and antigen-responsive. Three attempts were made from th
    --hypothesis "RORgammaT ... acting through a transcriptional target other than IFNG itself"`
    — the job directory was created and the process ran for about 25 minutes, then exited with
    no report and nothing in its log.
-3. The same command again, harness-tracked. Still running at 86 minutes when the review-response
-   commit was made, with the process alive and no report written; the skill describes 50-70 minutes
-   as typical for three iterations and warns against interrupting on silence, so it was left alone.
-   If it ever writes a report its verdict goes here; if it dies it is the third failure.
+3. The same command again, harness-tracked. Ran 90 minutes and was then stopped by the harness's
+   own background time limit, having written nothing: the job directory it created is still empty
+   and its log holds only the provider-registry warning. Note what this third attempt does and does
+   not show: it was killed by a local timeout, not refused by the service, so unlike attempt 1 it is
+   not evidence about the service at all. Whether it would have produced a report given longer is
+   unknown. The skill's guidance that these jobs run quietly for 50-70 minutes was the reason for
+   waiting; 90 minutes was the limit available, and it was not enough to settle the question.
 
 **Correction (same session, after the paired session challenged this paragraph).** This section
 first attributed the failures to a missing `agentapi` binary. That was wrong, and the reasoning
