@@ -92,3 +92,92 @@
 - ZC3H12A row audit GO:2000320 negative regulation of T-helper 17 cell differentiation: manual literature review of the cached human and mouse-transfer evidence treated this row as contextual, broad, or unsupported by direct human core-function evidence rather than as an additional ZC3H12A core endoribonuclease function.
 - ZC3H12A row audit GO:2000379 positive regulation of reactive oxygen species metabolic process: manual literature review of the cached human and mouse-transfer evidence treated this row as contextual, broad, or unsupported by direct human core-function evidence rather than as an additional ZC3H12A core endoribonuclease function.
 - ZC3H12A row audit GO:2000627 positive regulation of miRNA catabolic process: manual literature review of the cached human and mouse-transfer evidence treated this row as contextual, broad, or unsupported by direct human core-function evidence rather than as an additional ZC3H12A core endoribonuclease function.
+
+## 2026-12-25 re-audit of the negative calls (REMOVE / MARK_AS_OVER_ANNOTATED)
+
+ZC3H12A carries the largest number of negative verdicts of any human review in this corpus once
+bare `GO:0005515` protein binding is excluded (62 rows across 37 terms). Those verdicts were
+re-checked row by row against the evidence each one actually rests on. The audit changed 45 of the
+62 verdicts: 30 became KEEP_AS_NON_CORE, 6 ACCEPT, 6 MODIFY, 1 REMOVE, 1 TOO_GENERAL and 1
+UNDECIDED, while 14 stayed MARK_AS_OVER_ANNOTATED with a reason that names the experiment and 3
+rows whose reasons were already specific were left untouched.
+
+**What the earlier pass was missing.** 49 of the 62 rows shared one reason sentence ("`<term>` is an
+over-abstracted expression, localization or perturbation outcome rather than direct work performed
+by ZC3H12A") and cited, as their only support, a line in this notes file saying that manual review
+"did not find" human evidence. Those lines record an absence of search, not an absence of evidence:
+every one of these rows is a transfer from mouse Regnase-1 (`UniProtKB:Q5D1E7`), and each mouse
+donor row has its own experimental evidence and its own paper, none of which the earlier pass
+looked up. **The "row audit" and "mouse-transfer audit" lines above are withdrawn for every row
+listed in the table below; they are left in place because other records quote them, but they are
+superseded by this section and are no longer cited as support in the review.**
+
+**Method.** The donor annotations were read from QuickGO for `UniProtKB:Q5D1E7`, filtered to
+non-IEA evidence, which gives the paper behind each transferred term. Those papers were then
+fetched (`just fetch-pmid`) and read; three were available in full text (PMID:23185455,
+PMID:25861989, PMID:31329944), the rest as abstracts.
+
+| GO term | donor evidence | donor paper | new action |
+|---|---|---|---|
+| GO:0000184 NMD | TAS | PMID:26000482 | REMOVE (was MARK) |
+| GO:0001933 neg. reg. protein phosphorylation | IDA | PMID:21971051 | KEEP_AS_NON_CORE |
+| GO:0004532 RNA exonuclease activity | IDA | PMID:19322177 | MODIFY → GO:0004521 (was REMOVE) |
+| GO:0005791 rough ER | IDA | PMID:26255671 | ACCEPT |
+| GO:0010656 neg. reg. muscle cell apoptosis | IDA | PMID:21616078 | KEEP_AS_NON_CORE |
+| GO:0030867 rough ER membrane | IDA | PMID:26000482 | ACCEPT |
+| GO:0032689 neg. reg. IFN-gamma production | IDA | PMID:21616078 | KEEP_AS_NON_CORE |
+| GO:0034599 cellular response to oxidative stress | IDA | PMID:21971051 | KEEP_AS_NON_CORE |
+| GO:0035925 mRNA 3'-UTR AU-rich region binding | IDA | PMID:19322177 | MODIFY → GO:0035613 (was REMOVE) |
+| GO:0042149 cellular response to glucose starvation | IDA | PMID:21971051 | KEEP_AS_NON_CORE |
+| GO:0043022 ribosome binding | IDA | PMID:26255671 | ACCEPT |
+| GO:0050852 TCR signaling pathway | IDA, IMP | PMID:23185455, PMID:25282160 | KEEP_AS_NON_CORE |
+| GO:0055118 neg. reg. cardiac muscle contraction | IDA | PMID:21616078 | MARK (sign query) |
+| GO:0071347 cellular response to IL-1 | TAS | PMID:26255671 | KEEP_AS_NON_CORE |
+| GO:1900119 pos. reg. execution phase of apoptosis | IDA | PMID:21971051 | MODIFY → GO:0043065 |
+| GO:1901223 neg. reg. non-canonical NF-kB | IDA | PMID:21616078 | MARK (branch query) |
+| GO:1903936 cellular response to sodium arsenite | IDA | PMID:21971051 | KEEP_AS_NON_CORE |
+| GO:1904637 cellular response to ionomycin | IDA | PMID:23185455 | KEEP_AS_NON_CORE |
+
+**Substantive findings.**
+
+- *Not NMD.* PMID:26000482 says Regnase-1 degrades translationally active mRNAs in a UPF1-dependent
+  way "similar to the decay mechanisms of nonsense mRNAs" — an analogy, which became the mouse TAS
+  to GO:0000184. The same group later tested it: "Knockdown of Regnase-1, but not SMG1, had no
+  effect of expression of classical NMD substrates, GAS5 and SMG5, suggesting that Regnase-1 has no
+  effect on NMD" [PMID:31329944]. The human ISS row is removed and a correction requested upstream.
+- *Endonuclease, not exonuclease; stem-loop, not ARE.* Both wrong-polarity and wrong-element terms
+  trace to the same mouse IDA (PMID:19322177), whose abstract reports only that "the expressed
+  protein had RNase activity". The polarity was settled by the PIN-like fold [PMID:22561375] and the
+  pre-miRNA terminal-loop cleavage [PMID:22055188]; the element by "a common stem-loop structure"
+  [PMID:26000482] and by the human result that IL-1beta destabilization is "not related to the
+  presence of AU-rich elements in the 3' UTR" [PMID:19909337]. Both rows are now MODIFY to terms the
+  review already accepts, rather than REMOVE: the essence (a ribonuclease binding a 3'-UTR element)
+  is sound and only the term is wrong.
+- *The ER/ribosome location is the mechanism, not an abstraction.* "Whereas Roquin localized to SGs
+  and PBs, Regnase-1 localized to cytoplasm, ER and polysome, but not to PBs and SGs."
+  [PMID:26255671]; UniProt records colocalization with calnexin on the RER surface, as a peripheral
+  membrane protein on the cytoplasmic side. With PMID:31329944 placing translation-dependent,
+  UPF1-licensed cleavage at that pool, the rough ER, rough ER membrane and ribosome-binding rows are
+  accepted and `GO:0030867` is added to the core function's locations
+  (`projects/ORGANELLES.md` rule 7). This conflicts with the two accepted human P-body IDA rows; both
+  are retained and the conflict is recorded as a suggested question and experiment.
+- *Two sign/branch problems in the cardiac transgenic paper's transfers.* PMID:21616078 reports that
+  myocardial MCPIP *attenuated* the LPS-induced fall in fractional shortening, which does not support
+  "negative regulation of cardiac muscle contraction"; and its NF-kB data are canonical (IKK-alpha/beta
+  phosphorylation, IkappaB-alpha degradation, p65 translocation), not non-canonical. Both are
+  recorded as `CHECK` source defects at `SUSPECTED` confidence, since the full text is not cached.
+- *A mis-citation.* The `GO:1900745` p38 row cites PMID:24048733, which reports no p38 experiment;
+  the result is in PMID:22739135 ("MCPIP induced p38 activation and p38 inhibitor, SB203580,
+  attenuated MCPIP-induced adipogenesis"). Recorded as a `WRONG_REFERENCE` `CHECK` with the
+  candidate paper named as a candidate.
+- *What stayed negative.* The early transcription-factor model rows (DNA binding, chromatin binding,
+  positive regulation of transcription by RNA polymerase II, from PMID:18364357), the intrinsic
+  deubiquitinase rows (the mechanism paper itself notes that "neither of the proteins harbor a well
+  defined DUB domain" [PMID:25861989]), the HIF-1-alpha nuclear-import row, and the forced-expression
+  intermediates of the adipogenesis cascade (autophagy, ROS, positive regulation of gene expression)
+  remain MARK_AS_OVER_ANNOTATED, now with reasons that name the experiment rather than a template.
+  The adipogenesis and lipid-storage end points, which were tested in both directions
+  [PMID:19666473, PMID:22739135], are kept as non-core.
+- *One row left undecided.* `GO:0071356` cellular response to TNF is an IDA on an abstract-only paper
+  whose described experiments are IL-1beta- and LPS-driven. Under the project rule on not overruling
+  an experimental annotation from an abstract it is `UNDECIDED` with an open full-text request.
