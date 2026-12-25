@@ -228,3 +228,18 @@ both sides carry the same open gap for the unknown transcriptional route to IFN-
 neither asserts a target. Their point that the metabolic and circadian silence in the
 patient series is a *reported absence rather than a tested negative* is right and is the
 better framing; the knowledge gap in this review says the same.
+
+**Round 2.** The paired session verified the Naik mechanism independently against the deposited
+text and corrected its own node, which had carried the accessibility claim as an uncited aside;
+it also traced the TNF claim I questioned and found it is weaker than the IFN-gamma claim in a
+quotable way (CD8+ T-cell TNF is preserved outright), confirmed there is no TH2 -> IFN-gamma edge
+in its graph, and declined to endorse my GO-CAM epimer flag without checking CHEBI itself. That
+last response was the right one and it sent me back to the paper: PMID:31776512 is cached in
+full, its results define the three isomers explicitly
+["LCA has a 3α-hydroxyl group as well as a cis 5β-hydrogen configuration at the A/B ring junction
+and can undergo isomerization, presumably via the actions of gut bacterial enzymes2, to form
+isoLCA (3β,5β), alloLCA (3α,5α) or isoalloLCA (3β,5α) (Fig. 3a)."] and attribute every step of
+the Treg arm to isoalloLCA, including the CNS3 requirement
+["Whereas CD4+ T cells from mice with deletions in CNS1 and CNS2 up-regulated FoxP3 in response to
+isoalloLCA, cells lacking CNS3 failed to respond (Fig. 3e, f)."]. The GO-CAM defect is therefore
+raised from PROBABLE to CONFIRMED; the modelling defect beside it stays PROBABLE.
