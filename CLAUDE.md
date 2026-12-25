@@ -730,7 +730,10 @@ position and cannot say which of the site's positions it is, so the residue can 
 judged against the site's expected residues pooled over every position — sound where the
 site expects the same residue throughout, and not where it does not. Use `site_residues`
 instead: one entry per position, each naming the `anchor_position` it answers for and the
-position and residue in the control's own numbering. The two kinds of control are then
+position and residue in the control's own numbering. Each entry's pairing is
+correspondence-checked in its own right, which the shorthand cannot be: it names the
+anchor position, so the alignment is asked about *that* position rather than whichever
+one lands nearest. The two kinds of control are then
 held to what each claims: a positive control to every position (a conjunctive site is not
 had in part), a negative control to losing any one of them. Positions a positive control
 does not declare are read off the alignment and reported (`CONTROL_SITE_COVERAGE`), never

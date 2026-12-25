@@ -63,13 +63,18 @@ from ai_gene_review.etl.panther_families import (
 
 if TYPE_CHECKING:
     from ai_gene_review.etl.panther_families import MemberIndexGaps
+    from ai_gene_review.validation.residue_correspondence import PairAlignment
 
 _YAML_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+#: Repository root, so the baseline below is found wherever the validator is run
+#: from -- the convention of every other shrink-only baseline in this repo
+#: (``quote_check``, ``local_source_text``, ``lrv_upgrade_baseline``).
+PROJECT_ROOT = Path(__file__).resolve().parents[3]
 #: Controls whose declared position the alignment contradicted when
 #: ``check_control_correspondence`` was introduced. Listed ones are reported
 #: UNRESOLVED instead of FAIL; the file only ever shrinks. See
 #: :func:`load_control_baseline`.
-CONTROL_BASELINE_PATH = Path("conf/residue_control_baseline.yaml")
+CONTROL_BASELINE_PATH = PROJECT_ROOT / "conf" / "residue_control_baseline.yaml"
 UNIPROT_JSON = "https://rest.uniprot.org/uniprotkb/{acc}.json"
 # Batch endpoint: one request returns many records. UniProt accepts at most 1,000
 # accessions per request and silently omits inactive ones; a page of results is
@@ -1641,6 +1646,10 @@ def check_control_coverage(review: dict, cache: SequenceCache) -> list[ResidueCh
             accession = control.get("id")
             if not accession or accession == anchor:
                 continue
+            if _control_claim_problem(control, is_positive):
+                # check_controls has already failed the claim as unreadable; judging
+                # it here too would put a second, contradictory line beside that one.
+                continue
             absent = bool(control.get("site_absent"))
             declared = {
                 e.get("anchor_position") for e in control.get("site_residues") or []
@@ -1659,14 +1668,26 @@ def check_control_coverage(review: dict, cache: SequenceCache) -> list[ResidueCh
                 or states_nothing
             ):
                 continue
+            kind = "CONTROL_SITE_ABSENT" if absent else "CONTROL_SITE_COVERAGE"
             try:
-                pair = align_pair(cache.get(anchor), cache.get(accession))
+                anchor_sequence = cache.get(anchor)
+            except InactiveEntryError as exc:
+                results.append(
+                    ResidueCheck(
+                        family, site_id, accession, 0, [], None, Outcome.FAIL,
+                        f"the site's anchor {exc.describe()}; choose a live anchor protein",
+                        kind=kind,
+                    )
+                )
+                continue
+            try:
+                pair = align_pair(anchor_sequence, cache.get(accession))
             except InactiveEntryError as exc:
                 results.append(
                     ResidueCheck(
                         family, site_id, accession, 0, [], None, Outcome.FAIL,
                         f"control {exc.describe()}; replace or drop this control",
-                        kind="CONTROL_SITE_ABSENT" if absent else "CONTROL_SITE_COVERAGE",
+                        kind=kind,
                     )
                 )
                 continue
@@ -1798,6 +1819,16 @@ def check_control_correspondence(
     protein at all -- which is a real situation for a short C-terminal motif or a SOCS
     box, not a curation error.
 
+    Both forms a control can use are checked, and ``site_residues`` is checked the more
+    precisely of the two: each entry names the anchor position it answers for, so it is
+    placed against *that* position, while the ``control_position`` shorthand names none
+    and is placed against whichever of the site's positions lands nearest. Leaving the
+    declared form out would have put the slot that CLAUDE.md and the schema tell
+    curators to prefer outside this check -- and a negative control is where that costs
+    most, since a wrong position supplies a residue the site does not accept for free,
+    while a positive control is only caught when the wrong position happens to hold a
+    different residue.
+
     Controls that declare no position are left to :func:`check_controls`, which reports
     them as unchecked, and a control that *is* the anchor is left to its tautology check.
     """
@@ -1816,12 +1847,13 @@ def check_control_correspondence(
         for control in (site.get("positive_controls") or []) + (
             site.get("negative_controls") or []
         ):
-            if (
-                control.get("control_position") is None
-                or control.get("id") in {None, anchor}
-            ):
+            states_position = (
+                control.get("control_position") is not None
+                or bool(control.get("site_residues"))
+            )
+            if not states_position or control.get("id") in {None, anchor}:
                 continue
-            results.append(
+            results.extend(
                 _check_one_control_correspondence(
                     family, site_id, anchor, positions, control, cache
                 )
@@ -1922,36 +1954,92 @@ def _check_one_control_correspondence(
     positions: list[int],
     control: dict,
     cache: SequenceCache,
-) -> ResidueCheck:
-    """Place one control's declared position against the site's own positions."""
+) -> list[ResidueCheck]:
+    """Place one control's declared position(s) against the site's own positions.
+
+    A control written with ``site_residues`` states which anchor position each of its
+    positions answers for, so each entry is placed against *that* position; the
+    ``control_position`` shorthand names no anchor position, so it is placed against
+    whichever of the site's positions lands nearest.
+    """
     from ai_gene_review.validation.residue_correspondence import align_pair
 
-    accession, declared = control["id"], control["control_position"]
+    accession = control["id"]
+    entries = [
+        (e["anchor_position"], e["position"]) for e in control.get("site_residues") or []
+    ]
+    declared_only = control.get("control_position")
     try:
-        pair = align_pair(cache.get(anchor), cache.get(accession))
+        anchor_sequence = cache.get(anchor)
     except InactiveEntryError as exc:
-        return ResidueCheck(
-            family, site_id, accession, declared, [], None, Outcome.FAIL,
-            f"control {exc.describe()}; replace or drop this control",
-            kind="CONTROL_CORRESPONDENCE",
+        return [
+            ResidueCheck(
+                family, site_id, accession, declared_only or 0, [], None, Outcome.FAIL,
+                f"the site's anchor {exc.describe()}; choose a live anchor protein",
+                kind="CONTROL_CORRESPONDENCE",
+            )
+        ]
+    try:
+        pair = align_pair(anchor_sequence, cache.get(accession))
+    except InactiveEntryError as exc:
+        return [
+            ResidueCheck(
+                family, site_id, accession, declared_only or 0, [], None, Outcome.FAIL,
+                f"control {exc.describe()}; replace or drop this control",
+                kind="CONTROL_CORRESPONDENCE",
+            )
+        ]
+    if entries:
+        return [
+            _place_declared_position(
+                family, site_id, anchor, accession, pair, declared, {anchor_position}
+            )
+            for anchor_position, declared in entries
+        ]
+    if declared_only is None:
+        raise ValueError(
+            f"{accession} states no position for {family}#{site_id}; "
+            "check_control_correspondence must not be given such a control"
         )
-    aligned = {p: pair.position_of(p) for p in positions}
-    placed = {p: q for p, q in aligned.items() if q is not None}
+    return [
+        _place_declared_position(
+            family, site_id, anchor, accession, pair, declared_only, set(positions)
+        )
+    ]
+
+
+def _place_declared_position(
+    family: str,
+    site_id: str,
+    anchor: str,
+    accession: str,
+    pair: "PairAlignment",
+    declared: int,
+    candidates: set[int],
+) -> ResidueCheck:
+    """Judge one declared position against where ``candidates`` align.
+
+    ``candidates`` is the single anchor position a ``site_residues`` entry names, or
+    every position of the site for the ``control_position`` shorthand, which cannot
+    say which one it means.
+    """
+    kind = "CONTROL_CORRESPONDENCE"
+    placed = {p: q for p in sorted(candidates) if (q := pair.position_of(p)) is not None}
     if not placed:
+        listed = ", ".join(str(p) for p in sorted(candidates))
         return ResidueCheck(
             family, site_id, accession, declared, [], None, Outcome.UNRESOLVED,
             f"the alignment with anchor {anchor} does not place "
-            f"{'position' if len(positions) == 1 else 'any of positions'} "
-            f"{', '.join(str(p) for p in positions)} in this protein, so its declared "
-            f"position {declared} cannot be confirmed to be the site",
-            kind="CONTROL_CORRESPONDENCE",
+            f"{'position' if len(candidates) == 1 else 'any of positions'} {listed} in "
+            f"this protein, so its declared position {declared} cannot be confirmed to "
+            "be the site",
+            kind=kind,
         )
     if declared in placed.values():
         matched = next(p for p, q in placed.items() if q == declared)
         return ResidueCheck(
             family, site_id, accession, declared, [], None, Outcome.PASS,
-            f"position {declared} is where anchor position {matched} aligns",
-            kind="CONTROL_CORRESPONDENCE",
+            f"position {declared} is where anchor position {matched} aligns", kind=kind,
         )
     nearest = min(placed, key=lambda p: abs(placed[p] - declared))
     where = (
@@ -1963,19 +2051,18 @@ def _check_one_control_correspondence(
             family, site_id, accession, declared, [], None, Outcome.UNRESOLVED,
             f"{where}, but the local alignment is not credible, so it does not settle "
             "which position is the site",
-            kind="CONTROL_CORRESPONDENCE",
+            kind=kind,
         )
     if pair.explains_as_indel(declared, placed[nearest]):
         return ResidueCheck(
             family, site_id, accession, declared, [], None, Outcome.UNRESOLVED,
             f"{where}; a short gap placed differently explains a discrepancy this small, "
             "so it does not settle which position is the site",
-            kind="CONTROL_CORRESPONDENCE",
+            kind=kind,
         )
     return ResidueCheck(
         family, site_id, accession, declared, [], None, Outcome.FAIL,
-        f"{where} -- this control reports on another part of the protein",
-        kind="CONTROL_CORRESPONDENCE",
+        f"{where} -- this control reports on another part of the protein", kind=kind,
     )
 
 

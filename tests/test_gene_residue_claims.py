@@ -504,3 +504,16 @@ def test_shifting_a_real_claim_is_caught(tmp_path):
         if r.kind == "CORRESPONDENCE" and r.outcome is ClaimOutcome.FAIL
     ]
     assert len(contradicted) == moved, [str(r) for r in results]
+
+
+def test_a_self_anchored_claim_at_two_positions_says_what_is_wrong():
+    """A FAIL has to describe the failure, not the case it was reached through."""
+    claim = {
+        "claim_type": "RETAINED", "method": "UNIPROT_FEATURE",
+        "anchor": {"accession": "UniProtKB:TARGET9", "position": 30, "residue": "S"},
+        "target": {"accession": "UniProtKB:TARGET9", "position": ELSEWHERE,
+                   "residue": "S"},
+    }
+    check = _correspondence(claim)
+    assert check.outcome is ClaimOutcome.FAIL
+    assert "same protein" in check.detail and f"30 and {ELSEWHERE}" in check.detail

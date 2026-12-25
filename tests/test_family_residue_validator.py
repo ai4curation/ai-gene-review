@@ -15,6 +15,8 @@ from ai_gene_review.validation.family_residue_validator import (
     Outcome,
     SequenceCache,
     check_anchor_residues,
+    check_control_correspondence,
+    check_control_coverage,
     check_controls,
     summarize,
     validate_family_review,
@@ -1253,10 +1255,6 @@ def _corr_review(pos_ctl, neg_ctl):
 
 
 def _corr(pos_ctl, neg_ctl):
-    from ai_gene_review.validation.family_residue_validator import (
-        check_control_correspondence,
-    )
-
     return check_control_correspondence(_corr_review(pos_ctl, neg_ctl), CORR_CACHE)
 
 
@@ -1554,10 +1552,6 @@ def test_an_entry_whose_residue_is_not_there_fails():
 
 
 def _coverage(review, cache=PAIR_CACHE):
-    from ai_gene_review.validation.family_residue_validator import (
-        check_control_coverage,
-    )
-
     return check_control_coverage(review, cache)
 
 
@@ -1633,3 +1627,129 @@ def test_a_single_position_site_gets_no_coverage_line():
     """The declared position is the whole site, and check_controls has it."""
     assert not [r for r in _coverage(_corr_review([POSITIVE], [NEGATIVE]), CORR_CACHE)
                 if r.kind == "CONTROL_SITE_COVERAGE"]
+
+
+# --- review follow-up: the declared positions of site_residues are the site ---
+#
+# site_residues is the form CLAUDE.md and the schema tell curators to prefer, and
+# it states the pairing outright (anchor_position and position), so it is the
+# easiest form to check -- but check_control_correspondence only looked at
+# control_position, and check_control_coverage only reads the positions a control
+# does NOT declare. A control that moved to the preferred slot therefore left the
+# check behind, exactly where the fem1 "residue 126" error lives.
+
+#: BOTH01 with the anchor's own site numbers planted as decoys: position 28 is His
+#: and 30 is Cys, while the real correspondence is 36 and 38.
+_DECOY = list(PAIR_CACHE.get("BOTH01"))
+_DECOY[SITE_H - 1], _DECOY[SITE_C - 1] = "H", "C"
+PAIR_CACHE.seqs["DECOY1"] = "".join(_DECOY)
+assert PAIR_CACHE.get("DECOY1")[SITE_H + OFFSET - 1] == "H"      # the real site
+assert PAIR_CACHE.get("DECOY1")[SITE_H - 1] == "H"               # the decoy
+
+#: A positive control other than BOTH01, for the tests whose negative control is
+#: BOTH01: one protein cannot be both without tripping the disjointness check.
+DECOY_FULL = {"id": "UniProtKB:DECOY1", "site_residues": [
+    _entry(SITE_H, SITE_H + OFFSET, "H"), _entry(SITE_C, SITE_C + OFFSET, "C")]}
+
+
+def _correspondence(review, cache=PAIR_CACHE):
+    return [r for r in check_control_correspondence(review, cache)
+            if r.kind == "CONTROL_CORRESPONDENCE"]
+
+
+def test_site_residues_entries_are_correspondence_checked():
+    """A positive control whose entries copy the anchor's own numbering."""
+    copied = {"id": "UniProtKB:DECOY1", "site_residues": [
+        _entry(SITE_H, SITE_H, "H"), _entry(SITE_C, SITE_C, "C")]}
+    # Every residue it states is really there, so the residue check passes it.
+    assert all(r.outcome is Outcome.PASS
+               for r in _residues(_pair_review([copied], [LOSTC_SHORT]))
+               if r.accession == "UniProtKB:DECOY1")
+    failed = [r for r in _correspondence(_pair_review([copied], [LOSTC_SHORT]))
+              if r.outcome is Outcome.FAIL]
+    assert len(failed) == 2, [str(r) for r in failed]
+    assert f"anchor position {SITE_H} aligns to position {SITE_H + OFFSET}" in failed[0].message
+
+
+def test_a_negative_control_in_the_new_slot_is_checked_too():
+    """The weaker case: a wrong position supplies a non-accepted residue for free."""
+    copied = {"id": "UniProtKB:BOTH01", "site_residues": [
+        _entry(SITE_H, SITE_H, "K")]}       # BOTH01 position 28 is K, not H
+    review = _pair_review([DECOY_FULL], [copied])
+    kept = [r for r in _residues(review) if r.accession == "UniProtKB:BOTH01"]
+    assert [r.outcome for r in kept] == [Outcome.PASS]   # "lacks the site" -- by luck
+    failed = [r for r in _correspondence(review) if r.outcome is Outcome.FAIL]
+    assert len(failed) == 1 and failed[0].accession == "UniProtKB:BOTH01"
+    assert "another part of the protein" in failed[0].message
+
+
+def test_correctly_declared_site_residues_pass_the_correspondence_check():
+    results = _correspondence(_pair_review([BOTH_FULL], [LOSTC_SHORT]))
+    declared = [r for r in results if r.accession == "UniProtKB:BOTH01"]
+    assert [r.outcome for r in declared] == [Outcome.PASS, Outcome.PASS]
+    assert f"position {SITE_H + OFFSET} is where anchor position {SITE_H} aligns" in declared[0].message
+
+
+def test_the_baseline_also_covers_a_site_residues_entry(tmp_path):
+    """One governance file for the same failure, however the control is written."""
+    from ai_gene_review.validation.family_residue_validator import (
+        apply_control_baseline,
+        load_control_baseline,
+        write_control_baseline,
+    )
+
+    copied = {"id": "UniProtKB:DECOY1", "site_residues": [_entry(SITE_H, SITE_H, "H")]}
+    raw = [r for r in _correspondence(_pair_review([copied], [LOSTC_SHORT]))
+           if r.accession == "UniProtKB:DECOY1"]
+    assert [r.outcome for r in raw] == [Outcome.FAIL]
+    path = tmp_path / "baseline.yaml"
+    write_control_baseline(
+        {"PANTHER:PTHR00001#hc": {f"UniProtKB:DECOY1:{SITE_H}"}}, path
+    )
+    assert not [r for r in apply_control_baseline(raw, load_control_baseline(path))
+                if r.outcome is Outcome.FAIL]
+
+
+# --- review follow-up: smaller reporting fixes -------------------------------
+
+
+def test_the_baseline_is_found_from_any_working_directory(tmp_path, monkeypatch):
+    """A shrink-only governance file must not depend on the caller's cwd.
+
+    From elsewhere, a cwd-relative path reads as empty -- so the listed controls
+    become hard failures -- and --prune-control-baseline would write a new file
+    beside the caller instead of shrinking the real one.
+    """
+    from ai_gene_review.validation.family_residue_validator import (
+        CONTROL_BASELINE_PATH,
+        load_control_baseline,
+    )
+
+    assert CONTROL_BASELINE_PATH.is_absolute()
+    load_control_baseline.cache_clear()
+    monkeypatch.chdir(tmp_path)
+    assert load_control_baseline() == load_control_baseline(CONTROL_BASELINE_PATH)
+    load_control_baseline.cache_clear()
+
+
+def test_a_positive_control_claiming_an_absent_region_is_reported_once():
+    """The incoherent claim fails; it must not also collect a PASS for the region."""
+    odd = {"id": "UniProtKB:NOREGN", "site_absent": True}
+    review = _pair_review([BOTH_FULL, odd], [LOSTC_SHORT])
+    claims = [r for r in _residues(review) if r.accession == "UniProtKB:NOREGN"]
+    assert [r.outcome for r in claims] == [Outcome.FAIL]
+    assert not [r for r in _coverage(review) if r.accession == "UniProtKB:NOREGN"]
+
+
+def test_an_inactive_anchor_is_not_blamed_on_the_control():
+    """The anchor and the control are different proteins; say which one is gone."""
+    review = _pair_review(
+        [{"id": "UniProtKB:BOTH01", "control_position": SITE_C + OFFSET,
+          "control_residue": "C"}], [LOSTC_SHORT],
+    )
+    review["residue_sites"][0]["anchor"] = {"id": "UniProtKB:C0H4F3"}
+    cache = _InactiveStub(dict(PAIR_CACHE.seqs))
+    for results in (check_control_correspondence(review, cache),
+                    check_control_coverage(review, cache)):
+        for r in results:
+            assert "anchor" in r.message and "this control" not in r.message, str(r)

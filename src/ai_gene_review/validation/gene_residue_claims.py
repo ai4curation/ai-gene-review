@@ -177,11 +177,20 @@ def check_correspondence(
     anchor_pos = anchor["position"]
     kind = "CORRESPONDENCE"
     if target and target["accession"].split(":")[-1] == anchor["accession"].split(":")[-1]:
+        if target["position"] == anchor_pos:
+            return ClaimCheck(
+                kind, gene, term,
+                f"target {target['accession']}:{target['position']} is the anchor "
+                "itself, so no alignment is needed",
+                ClaimOutcome.PASS,
+            )
         return ClaimCheck(
             kind, gene, term,
-            f"target {target['accession']}:{target['position']} is the anchor itself, "
-            "so no alignment is needed",
-            ClaimOutcome.PASS if target["position"] == anchor_pos else ClaimOutcome.FAIL,
+            f"anchor and target are the same protein ({anchor['accession']}) but "
+            f"different positions, {anchor_pos} and {target['position']}; one protein's "
+            "two positions are not one site, so name the other protein or the other "
+            "position",
+            ClaimOutcome.FAIL,
         )
     pair = align_pair(
         cache.get(anchor["accession"]),

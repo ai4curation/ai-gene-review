@@ -218,13 +218,22 @@ In a family review, a node assessment of `TOO_DEEP`, `WRONG_NODE`, `NEEDS_PRUNIN
 | `CONTROL_SITE_ABSENT` | `just validate-families` (FAIL or UNRESOLVED) | a negative control says its region is absent (`site_absent`) but the alignment places the site there: FAIL when it carries the site, UNRESOLVED when the region is present with other residues |
 | `CONTROL_CLAIM` | `just validate-families` (FAIL) | a control's statement cannot be read: a positive control claiming its region is absent, or `site_absent` beside a declared position |
 
-The first six are advisory: they mark verdicts made without the tree, or without facing part of
-it, not verdicts that are wrong. The two that read the extract say nothing for a gene
-that has none. The last two are not advisory: they read sequences rather than verdicts, so a
-failure there is a statement contradicted by data. Both fall back to UNRESOLVED wherever the
-alignment cannot settle the question, which over the committed corpus is where every
-disagreement sits -- 9,862 claim checks pass, none fail, and 75 are unresolved. A review row whose IBA has since been withdrawn from GOA is not asked for a quote:
-the extract describes the rows of the current GOA file and has none for it. `projects/IBA_REVIEW/tree_evidence.py` joins every reviewed IBA row with its tree
+The six checks down to `NODE_TREE_EVIDENCE` are advisory: they mark verdicts made without
+the tree, or without facing part of it, not verdicts that are wrong. The two that read the
+extract say nothing for a gene that has none. A review row whose IBA has since been
+withdrawn from GOA is not asked for a quote: the extract describes the rows of the current
+GOA file and has none for it.
+
+The rest read sequences rather than verdicts, so a failure there is a statement
+contradicted by data: `CORRESPONDENCE` on a residue claim, and `CONTROL_CORRESPONDENCE`,
+`CONTROL_SITE_RESIDUES`, `CONTROL_SITE_ABSENT` and `CONTROL_CLAIM` on a residue site's
+controls. Each falls back to UNRESOLVED wherever the alignment cannot settle the question,
+which over the committed corpus is where every disagreement sits -- 9,862 claim checks
+pass, none fail, and 75 are unresolved. `CONTROL_SITE_COVERAGE` is the exception among
+them and is advisory by construction: it reports positions no curator declared, read off
+one alignment, which is never enough to condemn a curated control.
+
+`projects/IBA_REVIEW/tree_evidence.py` joins every reviewed IBA row with its tree
 facts and lists the rows where the two pull apart
 (see [the IBA project](https://github.com/ai4curation/ai-gene-review/blob/main/projects/IBA_REVIEW.md)).
 Run with `--residue-backlog`, it lists every row in the corpus that raises

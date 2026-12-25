@@ -167,13 +167,17 @@ class PairAlignment:
         return abs(claimed - aligned) <= INDEL_TOLERANCE
 
 
-@lru_cache(maxsize=32)
+@lru_cache(maxsize=512)
 def align_pair(anchor: str, target: str) -> PairAlignment:
     """Align two sequences and return the correspondence they establish.
 
-    Cached, because one anchor is usually compared with the same target for every
-    position of a site. An empty sequence yields an empty correspondence rather than
-    an error, so a caller can report "nothing to compare" in its own terms.
+    Cached, because one anchor is compared with the same target for every position of
+    a site, and the control checks make several passes over the same sites: the residue
+    checks, the correspondence of each declared position, and the coverage of the ones
+    left undeclared. The cache is large enough to hold a whole family's pairs, so each
+    is aligned once per run rather than once per pass. An empty sequence yields an empty
+    correspondence rather than an error, so a caller can report "nothing to compare" in
+    its own terms.
 
     >>> align_pair("MACDEFGHIKLMNPQ", "MACDEFKLMNPQ").mapping[10]
     7
