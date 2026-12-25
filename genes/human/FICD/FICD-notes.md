@@ -260,5 +260,5 @@ Paired session: session_01PHoBY7kAK45rWbi4EfEzcM (dismech entry for SPG92). Outc
 Not used for a hypothesis job. The remaining open questions (what switches the enzyme in cells,
 which substrates beyond BiP are real, why particular cell types are vulnerable) need wet-lab
 measurements and are not ones a sequence or structure analysis can settle. The provider was tried
-for deep research only: the first job was cancelled by the service, and a retry was still running
-without output when this review was finalised.
+for deep research only: the first job was cancelled by the service, and a retry ended
+about an hour later without writing a report or an error (checked 2026-12-25 07:38 UTC).
