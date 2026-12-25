@@ -274,6 +274,15 @@ cancelled: None`, which means a job existed to be cancelled, so the credential w
 failure was server-side. Attempt 2 produced no report and no error. **The cause is not
 established**, and the agentapi warning should not be read as the reason.
 
+How the wrong claim travelled is worth recording, because it is the generalisable part. The
+`agentapi` line was in this session's own run logs from the first attempt onward, so the premise
+was available here independently; it was also written as a causal parenthetical in the paired
+session's history record ("cancelled server-side (agentapi not in PATH)") and relayed in a
+message. Neither side traced it to its source until one of us was asked to. A log line that
+co-occurs with a failure, repeated by a second party, reads as an observation on the third
+telling - and at no point did anyone have to assert anything they would have defended if asked
+for evidence.
+
 A second claim in the first version of this section was also wrong. It said the paired
 disease-curation session hit the same failure in its own environment, and treated that as a
 common factor across two independent environments. `get_session` reports
