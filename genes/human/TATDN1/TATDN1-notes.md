@@ -32,3 +32,19 @@ PMID:15657035 — “In order to better understand the biochemical and biologica
 PMID:36881763 — “To determine whether the AP endonuclease activity is conserved among other TatD enzymes across evolution, we tested the exonuclease activities of the three E. coli TatD orthologs—TatD, YcfH and YjjV—using the same ssDNA and dsDNA substrates as we did for TATDN1 and TATDN3 (Figure 6A).”
 PMID:36881763 — “Both TatD and YcfH showed the same 3′-exo specificity for ssDNA over dsDNA and robust AP endo activity on dsDNA as observed from the human orthologs.”
 PMID:23187801 — “Here, we report that zebrafish TATDN1 (zTATDN1) possesses a novel endonuclease activity, which first makes a nick at the DNA duplex and subsequently converts the nick into a DNA double-strand break in vitro. This biochemical property allows zTATDN1 to catalyze decatenation of catenated kinetoplast DNA to produce separated linear DNA in vitro.”
+
+The human enzyme concentration in the APE1 comparison and the selective mutant effect distinguish biochemical specificity from the unresolved cellular role.
+
+PMID:36881763 — “The reactions were performed at 37°C for 2 h using 10 μM TATDN1/3 or 10 nM APE1.”
+
+PMID:36881763 — “We also tested alanine mutants of the histidine residues in the TATDN1 active site. Of these, only H77A had a significant effect. Strikingly, the H77A mutant reduced AP endonuclease activity 10-fold without affecting the exonuclease activity (Figure 4A, Supplementary Table S4).”
+
+HPA053045 supplied the human U-251MG image (see the antibody XML in the source excerpts). The mouse tissue control used HPA023634.
+
+PMID:40123200 — “However, despite the use of the same antibody to analyze the TATDN1 histological pattern in the Human Protein Atlas (see Materials section), our data showed identical unspecific staining in Tatdn1 +/+ and Tatdn1 −/− cerebellum and heart tissues (Fig. S11).”
+
+The mouse study also links TATDN1 to proteostatic stress and reports organism-level phenotypes.
+
+PMID:40123200 — “Similarly, TATDN1 expression was dose‐dependently increased in HEK293 cells by Tunicamycin, an inducer of proteostatic stress [27] (Fig. 4E).”
+
+PMID:40123200 — “Loss of TATDN1 in mice led to dysregulation of genes encoding membrane‐bound and extracellular proteins, mild dilated cardiomyopathy, and impaired motor coordination.”
