@@ -14,7 +14,17 @@ MONDO:0013471, in dismech).
   `just deep-research-asta` ran but returned an off-target retrieval (database and
   annotation-resource papers, nothing on prestin), so `SLC26A5-deep-research-asta.md`
   is kept verbatim as provider output and not used as evidence.
-  `just deep-research-openscientist` was started; see the end of this file for its outcome.
+  `just deep-research-openscientist` was started at about 06:22 UTC and ended with
+  `OpenScientist job cancelled: None` (provider side, well inside the 7200 s timeout), so
+  there is no OpenScientist deep-research file. It was not re-run.
+- OpenScientist hypothesis workflow: not run. The open questions about prestin's function
+  (identity of the voltage sensor; whether the human protein keeps any anion exchange; why
+  outer hair cells die without it) need electrophysiology, reconstitution or mouse
+  genetics, not a sequence or structure analysis, and the one computational question that
+  could be asked (is the anion site that of the exchangers?) is answered by the feature
+  map in this folder.
+- Gene-review checklist pilot (`rubrics/`): not filled for this review. A scripted fill
+  was refused by the session's permission layer, and it was not done another way.
 - Own literature search (PubMed, 2026-12-25). Queries and hit counts:
   - `prestin[Title] AND (motor protein OR electromotility) AND outer hair cell` — 186
   - `prestin AND (cryo-EM OR structure) AND (SLC26A5 OR prestin[Title])`, 2019 onwards — 30
