@@ -1,0 +1,8 @@
+# Human OSBPL5
+ORP5 is anchored to the ER. PS is transported to the plasma membrane and PI4P back to the ER, where Sac1 can hydrolyze it. Binding both alternate lipids, bridging membranes, and exchanging the cargoes are distinct observations. PS transport also occurs in the human ORP5 study reported with ORP10. The independent FRET experiment found coiled-coil-dependent homo- and heteromers of ORP5 and ORP8; the minimum transporting unit remains unclear. [PMID:26206935, PMID:23934110, PMID:42134546]
+
+Cholesterol binding is measurable and endolysosomal cholesterol accumulates after ORP5 depletion. The primary ORP5 study identifies an ER tail anchor. An aqueous-facing ORD is compatible with integral membrane residence. The 1999 family-expression study is weak evidence for OSBPL5 Golgi-to-surface transport. The Reactome PS transfer event carries intact lipid and is distinct from phospholipase hydrolysis and acyltransferase reacylation. [PMID:17428193, PMID:21220512, PMID:10588946, Reactome:R-HSA-8867876, Reactome:R-HSA-1482801]
+
+Chung et al. reconstituted PS/PI4P exchange using the purified ORP8 domain. The ORP5 evidence in that study comes from cellular lipid reporters and mutations in the lipid-binding pocket. For ORP8 both the cellular recruitment and purified-domain results are available [PMID:26206935].
+
+Human OSBPL5 itself is the sole seed for the GO:0015914 PAINT assertion. Its experimental study identifies transfer at ER–plasma membrane contacts, supporting GO:0120010 on both human rows. The ancestral phospholipid transport assertion can be assessed separately at the broader term. [PMID:26206935]

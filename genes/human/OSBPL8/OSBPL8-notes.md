@@ -1,0 +1,6 @@
+# Human OSBPL8
+The C terminus anchors ORP8 in the ER. Its lipid-binding pocket accepts either phosphatidylserine or PI4P. The demonstrated exchange delivers PS to the plasma membrane; Sac1 can consume PI4P delivered in the reverse direction. ORP8 overlaps Nup62 at the nuclear envelope. Independent measurements support heteromeric and homomeric ORP assemblies without demonstrating that assembly is essential for transport. [PMID:17991739, PMID:26206935, PMID:21698267, PMID:42134546]
+
+The two mouse-donor accessions resolve to the ORP8 ortholog. QuickGO assigns its Akt and insulin-signaling rows to PMID:21441927 and PMID:23812417 and its glucose-import row to PMID:23812417. The latter measured uptake after miR-143 perturbation and attributed the effects to ORP8. In human vascular smooth muscle cells, direct ORP8 knockdown impaired insulin-stimulated Akt phosphorylation. Glucose flux in those human cells was not established by that result. The adipogenic marker and cellular triglyceride assays were performed in differentiating human adipocytes. [PMID:24333576, PMID:23028956]
+
+Chung et al. reconstituted PS/PI4P exchange using the purified ORP8 domain. The ORP5 evidence in that study comes from cellular lipid reporters and mutations in the lipid-binding pocket. For ORP8 both the cellular recruitment and purified-domain results are available [PMID:26206935].
