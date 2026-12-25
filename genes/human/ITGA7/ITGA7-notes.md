@@ -178,3 +178,39 @@ shown able to return positives (192, 7, 24 and 2203 hits).
 
 No NEW biological-process row is proposed. The muscle phenotype shows the gene is necessary for junction
 maintenance; the work it does is adhesion, which is already annotated.
+
+## 2026-12-25: reconciliation with the disease-mechanism entry (first exchange)
+
+The paired session sent its pathograph and several papers this review had not read. What changed here:
+
+- **X1/X2 specificity residues are mapped by mutagenesis.** [PMID:17618648 "distinct clusters of
+  surface-exposed acidic residues located in different positions of the X1 and the X2 loops are responsible
+  for the specific recognition of laminins"]. The first draft of the structure knowledge gap said the
+  residues were unknown; it now says that what is missing is the structure of the complex. The paper's
+  residue numbers (L205, Y208) were not mapped to the displayed sequence because the abstract does not say
+  which sequence they are numbered on.
+- **Hinge thiol switch placed.** [PMID:32164274 "we pinpoint one specific thiol-switch (Cys604-C610) and show
+  its dominant role in binding activity and integrin conformation"]. UniProt records a disulfide at 681-687
+  of the displayed precursor. 681 - 604 = 77 = 33 (signal peptide) + 44 (X1 segment), and likewise for 687,
+  so the paper numbers the mature X2 chain. By the same arithmetic the uPA site "603RRQ605" of
+  PMID:18940796 (UniProt site 647-648) is numbered on the X2 precursor (offset 44).
+- **Neuromuscular junction added as a NEW location row** (GO:0031594, ISS). [PMID:8626012 "The alpha7A and
+  alpha7B isoforms were confined to synaptic sites in adult muscle"]. It is not named in core_functions.
+- **Regeneration.** [PMID:19074617 "alpha7 integrin-deficient muscle exhibited defective regeneration"], with
+  delayed satellite cell activation. Injected laminin-111 [PMID:19074617 "restored myogenic repair and muscle
+  regeneration in alpha7 integrin-null muscle to wild-type levels"], that is, without alpha-7. The defect is
+  therefore downstream of a laminin-poor environment and does not show that alpha-7 does the work of
+  satellite cell activation; no NEW process row is proposed. The description now mentions the phenotype.
+- **Alternative mechanisms recorded as findings, not functions:** persistence of alpha5beta1D and
+  fibronectin at alpha-7-deficient junctions (PMID:12588796); c-Raf-1/MAP kinase activation in null muscle
+  (PMID:10488105, single study) and ERK activation in null vascular smooth muscle cells (PMID:17704212).
+  Together with the overexpression result (PMID:16421207) these agree in direction (alpha-7 restrains MAPK
+  activation) but none identifies an alpha-7-specific pathway.
+- **Laminin alpha-2 after alpha-7 loss is contested** and is recorded as such on both sides: reduced or
+  altered in PMID:16684813 and PMID:19074617, displaced from the junction in PMID:10616209, and reported
+  unaltered in human biopsies by the disease session's reading of PMID:10371075 and PMID:36444867.
+- Force transmission: [PMID:19729483 "Ultrastructural analysis revealed abnormal myotendinous junctions, and
+  functional tests showed a ninefold reduction in endurance and 1.6-fold decrease in muscle strength in
+  these mice."] (alpha-7/utrophin double null).
+- Comparator for the neuromuscular junction row (QuickGO, GO:0031594 with descendants, mouse and rat, 551
+  hits): mouse Itga7 IDA (PMID:18611855), Itga3 IDA and IMP (PMID:28386022), Itgb1 IDA (PMID:9415431).

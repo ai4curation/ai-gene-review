@@ -192,6 +192,21 @@ def main():
     if run and run[1] - run[0] >= 9:
         low.append({"start": run[0], "end": run[1]})
 
+    # Offsets between the displayed precursor numbering and numbering schemes that omit the
+    # signal peptide and/or a wholly missing splice segment. Computed from the features only.
+    sig = next((f["end"] for f in feats if f["type"] == "SIGNAL"), 0)
+    offsets = []
+    for f in feats:
+        if f["type"] == "VAR_SEQ" and f["quals"].get("note", "").startswith("Missing"):
+            length = f["end"] - f["start"] + 1
+            offsets.append({
+                "segment_missing": f"{f['start']}-{f['end']}",
+                "isoforms": f["quals"]["note"],
+                "applies_to_displayed_positions_after": f["end"],
+                "subtract_for_precursor_numbering_of_that_isoform": length,
+                "subtract_for_mature_chain_numbering_of_that_isoform": length + sig,
+            })
+
     doc = {
         "accession": ACC,
         "numbering": "UniProtKB Q13683-1 (isoform Alpha-7X1X2B, displayed sequence), precursor numbering",
@@ -207,6 +222,7 @@ def main():
         "modified_residues": fl({"MOD_RES"}),
         "alternative_splicing_segments": fl({"VAR_SEQ"}),
         "uniprot_natural_variants": fl({"VARIANT"}),
+        "numbering_offsets": offsets,
         "interpro_member_database_matches": ipr,
         "experimental_structures": {
             "source": "PDBe SIFTS best_structures",
@@ -259,6 +275,15 @@ def main():
             extra = f.get("note") or f.get("ligand") or f.get("id") or ""
             L.append(f"- {loc}{res} {extra}".rstrip())
         L.append("")
+    L += ["## Converting positions from isoform numbering", "",
+          f"Signal peptide length {sig}. For a position after the missing segment, displayed position = "
+          "isoform position + the offset below.", "",
+          "| Segment missing | Isoforms | Offset (isoform precursor numbering) | Offset (isoform mature-chain numbering) |",
+          "|---|---|---|---|"]
+    for o in offsets:
+        L.append(f"| {o['segment_missing']} | {o['isoforms']} | {o['subtract_for_precursor_numbering_of_that_isoform']} | "
+                 f"{o['subtract_for_mature_chain_numbering_of_that_isoform']} |")
+    L.append("")
     cnt = len(doc["uniprot_natural_variants"])
     L.append(f"UniProt records {cnt} natural-variant features on this entry (listed in the YAML).")
     L.append("")

@@ -83,4 +83,15 @@ Runs of at least 10 residues with pLDDT < 50: 1-33, 265-302, 953-986, 1112-1128,
 - 939-994 Interchain (between heavy and light chains)
 - 1001-1006
 
+## Converting positions from isoform numbering
+
+Signal peptide length 33. For a position after the missing segment, displayed position = isoform position + the offset below.
+
+| Segment missing | Isoforms | Offset (isoform precursor numbering) | Offset (isoform mature-chain numbering) |
+|---|---|---|---|
+| 1-97 | Missing (in isoform 2) | 97 | 130 |
+| 224-267 | Missing (in isoform Alpha-7X2B) | 44 | 77 |
+| 268-307 | Missing (in isoform Alpha-7X1B and isoform 2) | 40 | 73 |
+| 702-776 | Missing (in isoform Alpha-7X2DB) | 75 | 108 |
+
 UniProt records 5 natural-variant features on this entry (listed in the YAML).
