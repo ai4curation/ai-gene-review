@@ -8,4 +8,4 @@
 
 Ahmed et al. deposited the 3.4 Å spinach 70S model as 5X8P. [PMID:28582576 "cryo-EM structure of the 70S chloroplast ribosome from spinach resolved to 3.4 Å"]
 
-In the spinach chloroplast 70S ribosome model (PDB 5X8P), Lys67 NZ of bS18 (chain r) is 3.0 Å from C682 O2′ of 16S rRNA (chain a). This is an approximate interatomic distance calculated from model 1 using author chain and residue identifiers. It supports a physical contact in spinach. The corresponding poplar assignment is inferred from membership in the conserved bS18 family. [PMID:28582576 "as 5X8P, 5X8R and 5X8T, respectively."] [PDB 5X8P coordinates](https://www.rcsb.org/structure/5X8P) [file:POPTR/rps18/rps18-uniprot.txt "Belongs to the bacterial ribosomal protein bS18 family."]
+The [coordinate analysis](rps18-bioinformatics/RESULTS.md) records the closest heavy-atom pair between spinach bS18 and 16S rRNA. The assignment to poplar is inferred from the conserved bS18 family. [PMID:28582576 "as 5X8P, 5X8R and 5X8T, respectively."] [file:POPTR/rps18/rps18-uniprot.txt "Belongs to the bacterial ribosomal protein bS18 family."]
