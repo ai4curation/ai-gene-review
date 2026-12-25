@@ -33,6 +33,20 @@ Contacts within 4.0 A (chain A):
 - 3B0W (LBD + digoxin (inverse agonist/antagonist)); residues 265-479 observed; numbering check 215/215
   - ligand DGX (55 atoms): Q286, L287, L292, W317, C320, A321, A327, V361, R364, M365, R367, A368, V376, F377, F378, F388, L391, C393, L396, H479
 
+Named residues, measured against both functional surfaces in 3L0L (minimum heavy-atom distance to the 25-hydroxycholesterol agonist and to the NCOA2 coactivator peptide):
+
+| Residue | Why | To agonist | To coactivator peptide | In a site? |
+|---|---|---|---|---|
+| S38L / S17L | IMD42 patient missense in the first C4 zinc finger (UniProt VARIANT) | - | - | not in the construct |
+| V45F / V24F | patient missense in the DNA-binding domain | - | - | not in the construct |
+| K381I / K360I | the one patient missense in the ligand-binding domain | 8.6 A | 25.6 A | neither; contacts E304 3.0 A, F300 3.6 A, N298 3.7 A, I299 4.0 A |
+| A327F | UniProt mutagenesis: abolishes constitutive activity | 3.9 A | 9.6 A | ligand pocket |
+| F378Q | UniProt mutagenesis: abolishes constitutive activity | 4.0 A | 20.1 A | ligand pocket |
+| I397N | UniProt mutagenesis: nearly abolishes constitutive activity | 3.7 A | 21.4 A | ligand pocket |
+| K336 | known coactivator-groove residue, included as a positive control | 15.9 A | 2.9 A | coactivator groove |
+| L353 | known coactivator-groove residue, included as a positive control | 14.2 A | 3.7 A | coactivator groove |
+| L501 | AF-2 helix residue, included as a positive control | 12.6 A | 3.7 A | coactivator groove |
+
 Hydropathy (Kyte-Doolittle, window 19): maximum mean 1.45 at window start 350; windows at or above the 1.6 TM threshold: 0. UniProt feature types absent from the record: Active site, Binding site, Modified residue, Signal, Transit peptide, Transmembrane.
 
 Variants and mutagenesis in the UniProt record:

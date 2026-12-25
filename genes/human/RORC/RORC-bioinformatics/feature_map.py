@@ -31,6 +31,21 @@ CONTACT_ENTRIES = {
     "3L0L": "LBD + 25-hydroxycholesterol (agonist) + NCOA2/SRC2 LXXLL peptide",
     "3B0W": "LBD + digoxin (inverse agonist/antagonist)",
 }
+# Residues the literature singles out, checked against both functional surfaces so that a
+# variant is never described as "near the coactivator site" without a measured distance.
+# (position, label, why) in canonical isoform-1 numbering.
+QUERY_RESIDUES = [
+    (38, "S38L / S17L", "IMD42 patient missense in the first C4 zinc finger (UniProt VARIANT)"),
+    (45, "V45F / V24F", "patient missense in the DNA-binding domain"),
+    (381, "K381I / K360I", "the one patient missense in the ligand-binding domain"),
+    (327, "A327F", "UniProt mutagenesis: abolishes constitutive activity"),
+    (378, "F378Q", "UniProt mutagenesis: abolishes constitutive activity"),
+    (397, "I397N", "UniProt mutagenesis: nearly abolishes constitutive activity"),
+    (336, "K336", "known coactivator-groove residue, included as a positive control"),
+    (353, "L353", "known coactivator-groove residue, included as a positive control"),
+    (501, "L501", "AF-2 helix residue, included as a positive control"),
+]
+
 THREE = {
     "ALA": "A", "ARG": "R", "ASN": "N", "ASP": "D", "CYS": "C", "GLN": "Q", "GLU": "E",
     "GLY": "G", "HIS": "H", "ILE": "I", "LEU": "L", "LYS": "K", "MET": "M", "PHE": "F",
@@ -234,6 +249,57 @@ def main() -> int:
         contact_report.append(entry)
     fmap["structure_contacts"] = {"cutoff_angstrom": CUTOFF, "entries": contact_report}
 
+    # --- distance of named residues to each functional surface, measured not assumed --------
+    # Uses 3L0L, the only entry here with both an agonist and a coactivator peptide bound.
+    probe = []
+    atoms = parse_pdb(fetch("https://files.rcsb.org/download/3L0L.pdb", "3L0L.pdb").decode())
+    chain_a = {}
+    for a in atoms:
+        if a["rec"] == "ATOM" and a["chain"] == "A":
+            chain_a.setdefault(a["num"], []).append(a)
+    ligand = [a for a in atoms if a["rec"] == "HETATM" and a["res"] == "HC3" and a["chain"] == "A"]
+    peptide = [a for a in atoms if a["rec"] == "ATOM" and a["chain"] == "C"]
+
+    def nearest(group, other):
+        if not group or not other:
+            return None
+        return round(min(math.dist((x["x"], x["y"], x["z"]), (y["x"], y["y"], y["z"]))
+                         for x in group for y in other), 1)
+
+    for pos, label, why in QUERY_RESIDUES:
+        group = chain_a.get(pos)
+        entry = {"position": pos, "label": label, "why": why,
+                 "residue": seq[pos - 1] if pos <= n else None}
+        if not group:
+            entry["observed_in_3L0L"] = False
+            entry["note"] = "outside the crystallised construct (3L0L covers 261-507); no distance measurable"
+        else:
+            d_lig = nearest(group, ligand)
+            d_pep = nearest(group, peptide)
+            entry.update({"observed_in_3L0L": True, "distance_to_agonist_angstrom": d_lig,
+                          "distance_to_coactivator_peptide_angstrom": d_pep,
+                          "in_ligand_pocket": bool(d_lig is not None and d_lig <= CUTOFF),
+                          "in_coactivator_groove": bool(d_pep is not None and d_pep <= CUTOFF)})
+            if not entry["in_ligand_pocket"] and not entry["in_coactivator_groove"]:
+                # what it does touch instead: closest other residues of chain A
+                side = [a for a in group if a["name"] not in ("N", "CA", "C", "O")] or group
+                near = []
+                for num, other in chain_a.items():
+                    if abs(num - pos) < 2:
+                        continue
+                    d = nearest(side, other)
+                    if d is not None and d <= 4.0:
+                        near.append((d, f"{seq[num-1]}{num}"))
+                entry["nearest_protein_contacts"] = [f"{lab} {d} A" for d, lab in sorted(near)[:6]]
+        probe.append(entry)
+    fmap["named_residue_locations"] = {
+        "structure": "3L0L", "agonist": "HC3 (25-hydroxycholesterol)",
+        "coactivator_peptide": "chain C (NCOA2/SRC-2 LXXLL peptide)",
+        "cutoff_angstrom": CUTOFF, "residues": probe,
+        "note": "Distances are minimum heavy-atom distances. A residue in neither site is not "
+                "thereby unimportant: see its nearest_protein_contacts.",
+    }
+
     # --- hydropathy scan as an independent check for TM segments -------------------------
     w = 19
     kd = [sum(KD[c] for c in seq[i:i + w]) / w for i in range(n - w + 1)]
@@ -304,6 +370,19 @@ def main() -> int:
             md.append(f"  - ligand {l['ligand']} ({l['n_atoms']} atoms): {', '.join(l['labels'])}")
         for p in e.get("peptides", []):
             md.append(f"  - peptide chain {p['peptide_chain']} ({p['n_residues']} residues): {', '.join(p['labels'])}")
+    md += ["", "Named residues, measured against both functional surfaces in 3L0L (minimum heavy-atom "
+               "distance to the 25-hydroxycholesterol agonist and to the NCOA2 coactivator peptide):", "",
+           "| Residue | Why | To agonist | To coactivator peptide | In a site? |", "|---|---|---|---|---|"]
+    for e in probe:
+        if not e["observed_in_3L0L"]:
+            md.append(f"| {e['label']} | {e['why']} | - | - | not in the construct |")
+            continue
+        site = ("ligand pocket" if e["in_ligand_pocket"] else
+                "coactivator groove" if e["in_coactivator_groove"] else "neither")
+        extra = ("; contacts " + ", ".join(e["nearest_protein_contacts"])) if e.get("nearest_protein_contacts") else ""
+        md.append(f"| {e['label']} | {e['why']} | {e['distance_to_agonist_angstrom']} A | "
+                  f"{e['distance_to_coactivator_peptide_angstrom']} A | {site}{extra} |")
+
     h = fmap["hydropathy_scan"]
     md += ["", f"Hydropathy (Kyte-Doolittle, window {h['window']}): maximum mean {h['max_mean']} at window start "
                f"{h['max_window_start']}; windows at or above the {h['tm_threshold']} TM threshold: "

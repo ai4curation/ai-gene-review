@@ -160,3 +160,71 @@ verbatim from the cached `publications/PMID_*.md` entries or the local UniProt r
   a proposed new term rather than left as a participation claim.
 - `GO:0016604 nuclear body` marked over-annotated: antibody immunofluorescence
   (GO_REF:0000052) with no independent support for residence in a defined nuclear body.
+
+## 7. Co-review with the dismech disease entry (2026-12-25)
+
+The paired session curating MONDO:0014710 in monarch-initiative/dismech sent a pathograph and
+a reconciliation; this section records what changed here as a result, and what did not.
+
+**Corrected: K381 is in neither functional site.** A sentence in the function brief sent from
+this review put "K381I (= K360I) and the pocket mutagenesis residues A327F/F378Q/I397N" in or
+adjacent to the coactivator surface. That conflated two surfaces and was wrong for the one
+patient allele among them. Re-measured independently in `feature_map.py` (3L0L, minimum
+heavy-atom distances): K381 is 8.6 Å from the agonist and 25.6 Å from the NCOA2 peptide, in
+neither site; its side chain instead contacts Glu304 at 3.0 Å and packs against Phe300 at
+3.6 Å. A327, F378 and I397 are 3.7–4.0 Å from the agonist and 10–21 Å from the peptide, so
+they are ligand-pocket residues, which is what the RESULTS.md text had said all along; the
+error was in the brief, not in the committed map. The measurement is now part of the script's
+output (`named_residue_locations`, with K336/L353/L501 as positive controls) so the same
+mistake cannot be made silently again.
+
+**Added: the Tcra mechanism is direct.** Their question about whether GO has a term for Tcra
+locus accessibility led to [PMID:38489350 "This analysis revealed strong binding of RORγt to
+both TEA and Eα (Fig. 7A). JASPAR TF motif analysis identified two overlapping, conserved
+ROREs immediately upstream of, but separated from, the Tα1 protein binding region of Eα (28)."],
+with CRISPR deletion of those ROREs cutting distal Jα rearrangement by 32–41%
+[PMID:38489350 "indicating that RORγt regulates the Tcra repertoire, in part, by direct
+binding to Tcra locus chromatin"]. So the thymic row is not only the Bcl-xL survival-window
+argument. GO has no regulation term over `GO:0033153`, and `GO:0033153` itself is carried both
+by the machinery (LIG4, PRKDC) and by transcription factors (Bcl11b, Lef1, Tcf7); rather than
+join the second group, this review proposes
+`positive regulation of T cell receptor V(D)J recombination`.
+
+**Added: the Treg caveat on the repressor rows.** The FOXP3-repression rows (`GO:0001227`,
+`GO:0000122`) now carry the human boundary condition: in the twelve reported patients
+[PMID:42695969 "whereas the frequencies of regulatory T cells (TREG) and non-TREG CD4+ T cells
+remained unaffected"], in the same run that found the TH17 and TH1* reductions. The in vitro
+repression stands; what does not follow from it is a Treg phenotype.
+
+**Noted, no change needed: myeloid development is intact** [PMID:42695969 "Thus, the
+development of all major myeloid lineages remains intact in individuals with inherited
+RORγ/RORγT deficiency."]. The mycobacterial disease runs through failed macrophage
+activation, but the lesion is in the signal reaching the macrophage. No myeloid
+differentiation term belongs on this gene, and none is proposed.
+
+**Noted: "highest in skeletal muscle" is an expression claim.** It rests on the Northern blot
+of the cloning paper and on UniProt's TISSUE SPECIFICITY line, not on any muscle phenotype;
+no patient has a myopathy. The description states it as expression and attributes no function
+to it.
+
+**Their two open questions, answered on this side.**
+- `GO:0032729` versus `GO:0032609` with a DECREASED modifier. These are the right terms for
+  the two different objects. A gene gets a regulation term; a cellular node describing reduced
+  output gets the production term with a modifier. The stimulus-conditionality — polyclonal
+  IFN-γ production is normal, mycobacterium-induced production is not — is a property of the
+  evidence, not of the term, and GO has no stimulus-conditional cytokine term to reach for.
+  It is captured here by the row's `IMP` evidence and its reference; GO's own mechanism for
+  the conditioning stimulus would be an annotation extension, which this project does not
+  author. `GO:0032729` does not over-claim: it says the gene product increases the rate or
+  extent of IFN-γ production, which is what the rescue-free, antigen-responsive,
+  normal-frequency TH1* cells demonstrate.
+- Tcra accessibility: no GO term, hence the proposal above. `GO:0033153` on the cellular node
+  is right for a node that describes the recombination outcome; it would be wrong on the gene.
+
+**Agreed and unchanged.** Their split of the IFN-γ link into a developmental arm (indirect,
+EMERGING) and a cell-intrinsic arm (direct, CANONICAL) matches this review; nothing wires
+IFN-γ downstream of IL-17 on either side; the −21 isoform offset agrees on all eight alleles;
+both sides carry the same open gap for the unknown transcriptional route to IFN-γ, and
+neither asserts a target. Their point that the metabolic and circadian silence in the
+patient series is a *reported absence rather than a tested negative* is right and is the
+better framing; the knowledge gap in this review says the same.

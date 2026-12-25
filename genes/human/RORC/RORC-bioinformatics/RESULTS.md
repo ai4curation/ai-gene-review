@@ -97,3 +97,46 @@ Variants and mutagenesis in the UniProt record:
 - The AF-2 helix (501–506) and helices 3/4 residues K336–L353 form the LXXLL coactivator
   groove seen in contact with the NCOA2/SRC-2 peptide in 3L0L; this is the surface through
   which agonist-bound RORγ recruits coactivators.
+
+## Named residues, measured against both surfaces
+
+The ligand pocket and the coactivator groove are different surfaces about 10–25 Å apart, and
+a residue described as "near the coactivator site" without a measured distance is an easy and
+consequential mistake. The script therefore measures every residue the literature singles out
+against both, in 3L0L, the one entry here with an agonist and a coactivator peptide bound at
+once. Two known groove residues and one AF-2 residue are included as positive controls, so a
+reader can see the method can return a hit.
+
+Named residues, measured against both functional surfaces in 3L0L (minimum heavy-atom distance to the 25-hydroxycholesterol agonist and to the NCOA2 coactivator peptide):
+
+| Residue | Why | To agonist | To coactivator peptide | In a site? |
+|---|---|---|---|---|
+| S38L / S17L | IMD42 patient missense in the first C4 zinc finger (UniProt VARIANT) | - | - | not in the construct |
+| V45F / V24F | patient missense in the DNA-binding domain | - | - | not in the construct |
+| K381I / K360I | the one patient missense in the ligand-binding domain | 8.6 A | 25.6 A | neither; contacts E304 3.0 A, F300 3.6 A, N298 3.7 A, I299 4.0 A |
+| A327F | UniProt mutagenesis: abolishes constitutive activity | 3.9 A | 9.6 A | ligand pocket |
+| F378Q | UniProt mutagenesis: abolishes constitutive activity | 4.0 A | 20.1 A | ligand pocket |
+| I397N | UniProt mutagenesis: nearly abolishes constitutive activity | 3.7 A | 21.4 A | ligand pocket |
+| K336 | known coactivator-groove residue, included as a positive control | 15.9 A | 2.9 A | coactivator groove |
+| L353 | known coactivator-groove residue, included as a positive control | 14.2 A | 3.7 A | coactivator groove |
+| L501 | AF-2 helix residue, included as a positive control | 12.6 A | 3.7 A | coactivator groove |
+
+Reading of that table:
+
+- The three mutagenesis residues that abolish constitutive activity (A327F, F378Q, I397N) are
+  **ligand-pocket** residues, 3.7–4.0 Å from the agonist and 10–21 Å from the coactivator
+  peptide. They are not coactivator-surface residues.
+- **K381, the only patient missense in the ligand-binding domain, is in neither site**: 8.6 Å
+  from the agonist and 25.6 Å from the coactivator peptide. What its side chain does touch is
+  the helix-3 residues on the other side of the domain — a 3.0 Å contact with Glu304 and
+  packing against Phe300 — so it reads as an inter-helical tether in the LBD scaffold. A
+  variant there can abolish transactivation without being a ligand-binding or a
+  coregulator-recruitment variant, and it should not be described as either.
+  (This measurement was added after the paired disease-curation session challenged a sentence
+  in a function brief from this review that had put K381 "in or adjacent to" the coactivator
+  surface. Their reading was right and the brief was wrong; the numbers here are this
+  script's own, computed independently, and they agree with theirs to the tenth of an
+  angstrom.)
+- The two patient missense variants in the DNA-binding domain (S38L, V45F) fall outside every
+  crystallised construct, which is the practical consequence of the coverage gap above: for a
+  DBD variant there is a confident AlphaFold model and no experimental structure at all.
