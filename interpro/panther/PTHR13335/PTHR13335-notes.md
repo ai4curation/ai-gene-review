@@ -1,0 +1,7 @@
+# SIN1 substrate recognition across the eukaryotic tree
+
+The PANTHER 19.0 release tree assigns all 54 protein sequences to SF1. The larger root branch contains 50 sequences from 48 species. In the other branch there are two Paramecium sequences and one sequence each from Phytophthora ramorum and Chlamydomonas reinhardtii. The name SAR/HA_supergroup is the release tree's label for this four-sequence branch. Chlamydomonas is a green alga.
+
+PANTHER identifies the algal accession A0A2K3DYF0 as a member of this family. Its unreviewed UniProt record includes the SIN1-family InterPro signature IPR008828. A prior assessment of Chlamydomonas signaling found TORC1 and questioned the existence of canonical TORC2. These observations leave the protein's actual binding partners and role unresolved. [UniProt entry](https://www.uniprot.org/uniprotkb/A0A2K3DYF0/entry) · [Chlamydomonas TOR literature](https://pubmed.ncbi.nlm.nih.gov/28704927/)
+
+The site alignment uses canonical human sequence coordinates. Human and mouse retain Arg83 and the EDDGEVDTD segment in the CRIM loop. Fission yeast retains an acidic loop but has a gap in the human Arg83 column. The human Arg83 experiment distinguishes SGK1 from AKT recruitment. The independent fission yeast study tested CRIM-dependent recognition of Gad8. A substitution in the Arg83 column supplies no general loss-of-function call for yeast or for a distant animal. [Human SGK1 selectivity](https://pubmed.ncbi.nlm.nih.gov/35926713/) · [CRIM domain in human and fission yeast](https://pubmed.ncbi.nlm.nih.gov/28264193/)
