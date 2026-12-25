@@ -17,6 +17,8 @@ Residue aligned to human Glu234, by subfamily:
 - SF33: E in 4 of 4. SF35 (SoFic): E in 4 of 4. SF40: E in 2 of 2.
 - SF39: E in 0 of 2 leaves: PTN000337662 GEOSL Q74DC5 (D), PTN009010218 COXBU B5U8Q3 (gap).
 
+Branchiostoma floridae has three leaves in the tree: PTN009010214 A0A9J7N4Y0 (SF34, Q), PTN009010215 A0A9J7LXM3 (SF34, E) and PTN009010205 A0A9J7MP26 (SF38, E). Selaginella moellendorffii has five: D8SPN0 and D8RG78 in SF34 (both W) and D8SF41, D8SRP9 and D8SRP7 in SF38 (all E).
+
 The motif string HPFDGNGRR (human positions 363-365, 367-371 and 374) is found in all 37 SF34 leaves and in 68 of 77 leaves overall.
 
 From the repository root, run `uv run python interpro/panther/PTHR13504/check_fic_motifs.py` with the local PANTHER 19.0 release database. The script maps the human residues to alignment columns and prints the residues of every leaf, with counts per subfamily. Alignment columns show which residue a sequence carries at the aligned position; they do not show that the residue is positioned as in FICD.
