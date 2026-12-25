@@ -61,6 +61,10 @@ COMPARATORS = {
     "prestin_DANRE": "Q7T2C4",
 }
 WATER = {"HOH", "DOD"}
+# Positions discussed in the prestin literature (disease-associated or engineered changes).
+# They are inputs: the script only reports what surrounds each of them in the structure.
+POSITIONS_OF_INTEREST = [70, 100, 119, 130, 150, 396, 398, 399, 441, 499, 501]
+NEIGHBOUR_CUTOFF = 4.0
 
 
 def log(msg: str) -> None:
@@ -229,6 +233,47 @@ def analyse_pdb(pdb_id: str, seq: str, feats: list[dict]) -> dict:
     return info
 
 
+def neighbourhoods(pdb_id: str, seq: str, feats: list[dict]) -> list[dict]:
+    """For each position of interest, list residues with a heavy atom within the cut-off."""
+    st = gemmi.read_structure(str(DATA / f"{pdb_id}.cif"))
+    st.setup_entities()
+    model = st[0]
+    ns = gemmi.NeighborSearch(model, st.cell, 6.0).populate(include_h=False)
+    first = sorted(c.name for c in model if any(r.entity_type == gemmi.EntityType.Polymer for r in c))[0]
+    by_num = {r.seqid.num: r for r in model[first] if r.entity_type == gemmi.EntityType.Polymer}
+    out = []
+    for pos in POSITIONS_OF_INTEREST:
+        entry = {"position": f"{seq[pos-1]}{pos}", "region": region_of(pos, feats), "modelled": pos in by_num}
+        if pos in by_num:
+            same, other, ligs = {}, {}, {}
+            for atom in by_num[pos]:
+                if atom.element.name == "H":
+                    continue
+                for mark in ns.find_atoms(atom.pos, "\0", radius=NEIGHBOUR_CUTOFF):
+                    cra = mark.to_cra(model)
+                    if cra.atom.element.name == "H":
+                        continue
+                    d = round(cra.atom.pos.dist(atom.pos), 2)
+                    if cra.residue.entity_type == gemmi.EntityType.Polymer:
+                        n = cra.residue.seqid.num
+                        if cra.chain.name == first:
+                            if abs(n - pos) > 1:
+                                same[n] = min(d, same.get(n, 99))
+                        else:
+                            other[n] = min(d, other.get(n, 99))
+                    elif cra.residue.name not in WATER:
+                        ligs[cra.residue.name] = min(d, ligs.get(cra.residue.name, 99))
+            entry["neighbours_same_chain"] = {f"{seq[n-1]}{n}": same[n] for n in sorted(same)}
+            entry["neighbours_other_chain"] = {f"{seq[n-1]}{n}": other[n] for n in sorted(other)}
+            entry["ligands_within_cutoff"] = dict(sorted(ligs.items()))
+            cl = [a.pos for c in model for r in c if r.name == "CL" for a in r]
+            if cl:
+                ca = by_num[pos].find_atom("CA", "*")
+                entry["ca_distance_to_nearest_chloride_angstrom"] = round(min(ca.pos.dist(x) for x in cl), 1)
+        out.append(entry)
+    return out
+
+
 # --------------------------------------------------------------------------- AlphaFold
 def analyse_alphafold(seq: str) -> dict:
     meta = requests.get(f"https://alphafold.ebi.ac.uk/api/prediction/{ACC}", timeout=60)
@@ -354,6 +399,15 @@ def main() -> None:
         "residues": [f"{seq[p-1]}{p}" for p in sorted(anion_site)],
     }
 
+    if structures:
+        best_id = min(structures, key=lambda x: x["resolution_angstrom"])["pdb_id"]
+        out["positions_of_interest"] = {
+            "structure": best_id,
+            "cutoff_angstrom": NEIGHBOUR_CUTOFF,
+            "note": "positions are taken from the literature as inputs; neighbours exclude the two sequence-adjacent residues; distances are minimum heavy-atom distances",
+            "residues": neighbourhoods(best_id, seq, feats),
+        }
+
     try:
         af = analyse_alphafold(seq)
         per_res = af.pop("_per_residue")
@@ -419,6 +473,18 @@ def main() -> None:
         L.append(f"  dimer interface ({s['dimer_interface']['residue_count']} res on chain {s['reference_chain']}):")
         for k, v in s["dimer_interface"]["by_region"].items():
             L.append(f"    {k}: {' '.join(v)}")
+    if "positions_of_interest" in out:
+        poi = out["positions_of_interest"]
+        L.append("")
+        L.append(f"Positions of interest in {poi['structure']} (heavy-atom neighbours within {poi['cutoff_angstrom']} A):")
+        for e in poi["residues"]:
+            if not e["modelled"]:
+                L.append(f"  {e['position']} [{e['region']}]: not modelled")
+                continue
+            nb = " ".join(f"{k}({v})" for k, v in e["neighbours_same_chain"].items()) or "-"
+            ob = " ".join(f"{k}({v})" for k, v in e["neighbours_other_chain"].items()) or "-"
+            lg = " ".join(f"{k}({v})" for k, v in e["ligands_within_cutoff"].items()) or "-"
+            L.append(f"  {e['position']} [{e['region']}] CA-Cl {e.get('ca_distance_to_nearest_chloride_angstrom', 'NA')} A | same chain: {nb} | other chain: {ob} | ligands: {lg}")
     L.append("")
     L.append(f"Anion-site residues (union): {' '.join(out['anion_binding_site_residues']['residues'])}")
     if "mean_plddt" in out["alphafold"]:

@@ -253,4 +253,31 @@ record Q9EPH0) on the human rows that inherit it.
 
 ### Co-review with the dismech session
 
-See the history record for what was exchanged and agreed.
+- Sent: function brief (core function, GO ids, location, partners, contested points,
+  variant mechanism classes, GOA rows judged wrong, feature-map location).
+- Received: the DFNB61 pathograph (variants; reduced membrane abundance; loss of motor
+  activity; loss of electromotility; loss of cochlear amplification; progressive outer
+  hair cell degeneration), the ClinGen validity tier (Limited, 2022) and the statement
+  that IVS2-2A>G is recorded as benign (about 1% in gnomAD with homozygotes; figures are
+  the disease session's, not re-derived here).
+- Where the disease side corrected this review:
+  - Outer hair cell death. I had proposed loss of lateral-wall architecture as an
+    untested candidate. It has been tested: motor-dead V499G/Y501H prestin, in the
+    membrane and with normal cell stiffness, gives faster cell loss than the knockout
+    [PMID:26682723 "Although 499 prestin OHCs were normal in stiffness and longer than OHCs lacking prestin, accelerated OHC death was unexpectedly observed relative to that documented in prestin knockout (KO) mice."],
+    and the loss is Bak-independent
+    [PMID:26682723 "Our results indicate that premature OHC loss in 499 prestin KI mice appears to be induced intrinsically in a Bak-independent manner."].
+    Threshold shift precedes cell loss in the knockout
+    [PMID:15207913 "Our results demonstrate that the absence of prestin, not hair-cell loss, is the primary cause of high-frequency hearing threshold elevation in prestin-/- and +/- mice."].
+    Knowledge gap and suggested experiment rewritten.
+  - Description softened from "cause" to "associated with ... in few families".
+  - "Cochlear amplification" has no GO term; both sides used GO:0007605. Added as a
+    proposed new term.
+- Where this review corrected the disease side (sent as requests): qualify the apoptosis
+  node with Bak-independence; cite the 499 knock-in for the electromotility node; R150 is
+  not solvent-exposed in 7LGU (3.0 A from D342); call the exon-skipping product predicted
+  non-functional. Its placements of R130 (contacts Y367, K409, T410) and S441 (packs on
+  M225, L229) were confirmed with the feature map.
+- Agreed: one molecular function (voltage-driven motor); GO:0099129 then GO:0007605;
+  lateral wall of the outer hair cell; recessive loss of function with a steep dose
+  threshold; anion transport not part of the disease mechanism.

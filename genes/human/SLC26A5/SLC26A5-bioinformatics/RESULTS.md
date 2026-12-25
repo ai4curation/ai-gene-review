@@ -17,7 +17,7 @@ Inputs, all fetched or read at run time:
 
 Outputs:
 
-- `feature_map.yaml`: the structured map (UniProt features, per-entry modelled ranges, ligand contacts, dimer interface, AlphaFold confidence bands, comparator table);
+- `feature_map.yaml`: the structured map (UniProt features, per-entry modelled ranges, ligand contacts, dimer interface, structural neighbours of literature positions, AlphaFold confidence bands, comparator table);
 - `per_residue_features.tsv`: one row per residue (region, topology, modelled in 7LGU, dimer interface, anion site, pLDDT);
 - `results.txt`: the same content as plain text.
 
@@ -58,6 +58,18 @@ In 7LGU, 68 residues of chain A lie within 4.0 A of chain B. They fall in the N-
 ### Cholesterol
 
 Two cholesterol molecules (component CLR) are modelled in 7LGU, 7LGW and 7LH2, contacting I240, Y486, I489, T490, I493, I494 and L497, that is the intramembrane segment 5b and TM14, between the two transmembrane domains.
+
+### Positions discussed in the literature
+
+For eleven positions at which disease-associated or engineered changes have been reported (taken from the literature as inputs: W70, A100, P119, R130, R150, S396, S398, R399, S441, V499, Y501), `feature_map.yaml` lists the residues with a heavy atom within 4.0 A in 7LGU, excluding the two sequence neighbours, and the distance from the alpha carbon to the nearest chloride. Findings:
+
+- R130 (TM2-TM3 cytoplasmic loop) is 17.4 A from the chloride and contacts Y367, K409, T410 and Q411, that is the cytoplasmic ends of TM8 and of the TM10-TM11 turn.
+- S441 (TM12) is 11.6 A from the chloride and packs against M225 and L229 of TM5a.
+- R150 (TM3, extracellular end) is 24.6 A from the chloride and lies 3.0 A from D342 and L338 of TM8.
+- A100 (TM1) and P119 (TM2) are buried in helix packing, 11.0 A and 16.3 A from the chloride; neither contacts the other protomer or a ligand.
+- W70 (N-terminal cytoplasmic domain, just before TM1) contacts C124 and T410.
+- S396 and S398 are within 3.7 A of the chloride; R399 is 6.4 A away by alpha carbon and contacts Q94, Q97, S133, I134 and S396.
+- V499 (TM14) contacts I500 and Y545 of the other protomer; Y501 faces lipid density.
 
 ### AlphaFold
 
