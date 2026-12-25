@@ -29,3 +29,9 @@ python records.py subcell > subcell2go.txt
 python records.py records > records.tsv
 python records.py intact > intact.tsv
 ```
+
+## Arabidopsis and Brassica proteins
+
+Zybailov et al. Table S1, worksheet `suppltable1`, row 558 identifies “AT3G12930.1” as “Iojap-related” and places it in “plastid stroma”. To reproduce this row, run `python chloroplast.py > chloroplast.tsv` with xlrd 2.0.2 available. [PMID:18431481, Table S1](https://pmc-oa-opendata.s3.amazonaws.com/PMC2291561.1/pone.0001994.s002.xls) · [Extracted row](chloroplast.tsv)
+
+The PANTHER tree analysis enumerates every SF3 leaf and checks that each descends from PTN004529980. The three reference proteins are BRACM M4F0X1 and BRANA A0A078GE21 and A0A078J6J1. Their plastid assignment is inferred from descent. [Tree results](family.txt)

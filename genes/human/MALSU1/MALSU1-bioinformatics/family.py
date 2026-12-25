@@ -25,6 +25,11 @@ def summarize(db):
         print(f"{sf}: H {counts['H']}, N {counts['N']}, gaps {counts['-']}.")
     root, euk, bacteria, plastid = (set(tree.leaves_below(nodes[k])) for k in
                                     ("PTN000471516", "PTN000471517", "PTN000471562", "PTN004529980"))
+    sf3 = {n for n in leaves if tree.subfamily_of[n] == "PTHR21043:SF3"}
+    if not sf3 or not sf3.issubset(plastid):
+        raise ValueError("SF3 does not fall entirely within the proposed plastid branch")
+    for leaf in sorted(tree.leaf(n) for n in sf3):
+        print(f"PTN004529980\tPTHR21043:SF3\t{leaf.organism}\t{leaf.accession}")
     retained = root - bacteria - plastid
     if retained != euk - plastid or human not in retained:
         raise ValueError("Root and eukaryotic gains differ after the recorded losses")
