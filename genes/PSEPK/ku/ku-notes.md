@@ -50,7 +50,7 @@ the presence of Ku is required at some sites.” The strongest Ku dependence is 
 mcb1; pyrF repair persists. LigD overexpression changes mcb1 mutation spectra.
 Cas9 survivors, altered mutation spectra and direct protein chemistry are different
 evidence types: not every survivor establishes an end-joining event.
-[file:analysis/module_audits/bacterial_nonhomologous_end_joining/literature-acquisition-20261107/Sharaev2022-English.txt]
+[DOI:10.1134/S0026893322060152, open-access English edition of PMID:36475478]
 
 PMID:25942369 examines carbon-starvation mutagenesis in P. putida. Its available
 canonical abstract does not identify the strain. An earlier uncached publisher
@@ -114,3 +114,10 @@ Fresh validation, history and rendering results are recorded separately under
 ## 2026-11-08 — recovery PR review follow-up
 
 Replace functional methods-only quotes with result statements; retain construct provenance in reference findings and notes. Restore and distinguish three primary sources behind the original NHEJ assessment; retain the newer native-pathway limits. Original annotation payloads and raw-source files remain unchanged.
+
+## Follow-up 2026-12-25
+
+The repository copy of the Sharaev et al. 2022 English full text was removed from
+`analysis/module_audits/` (no full-text copies are retained per review). The review now cites
+`DOI:10.1134/S0026893322060152`; the RESULTS sentence on LigD dispensability is recorded as
+`supporting_text_fulltext`, because the cached DOI record holds only the abstract.
