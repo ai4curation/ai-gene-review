@@ -53,12 +53,6 @@ Cao et al., PMID:29463897. Experimental structure at https://www.ebi.ac.uk/pdbe/
     Crystal structure of CARNMT1 bound to anserine and SAH
     {"assembly_id":"1","name":"dimer","form":"homo","preferred":true}
 
-PMID:29463897, Results and Figure 1d. SFG is the SAM analog sinefungin. Verified in the [published letter](https://pmc.ncbi.nlm.nih.gov/articles/PMC5938892/).
-
-> CARNMT1 functions as a symmetric dimer
-
-> Crystal structure revealed positioning of two copies of carnosine and SFG within one CARNMT1 dimer
-
 ## Family alignment
 
 PANTHER 19.0, PTHR12303. Human Q8N4J0 positions 208, 210, 212, 316, 347 align to match columns 158, 160, 162, 267, 298 (1-based).
