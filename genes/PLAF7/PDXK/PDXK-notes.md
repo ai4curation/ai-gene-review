@@ -19,3 +19,9 @@ NCBI places PF3D7_0616000 on chromosome 6. The chromosome sequencing paper descr
 PANTHER 19.0 places PfPdxK at PTN000829868 in PTHR10534:SF2. PAINT propagates kinase activity, PLP salvage, and cytosol from PTN000056594. Each seed set spans its bacterial and eukaryotic branches. There are five steps and no duplication between the IBD node and the recipient. The recipient rows name eight activity seeds, four salvage seeds, and three cytosol seeds. The family activity IBD also lists RGD:1566085, which is absent from the recipient's WITH/FROM. [Recipient placement](PDXK-phylo.yaml) · [Family IBD rows](../../../interpro/panther/PTHR10534/PTHR10534-paint.tsv) · [Family review](../../../interpro/panther/PTHR10534/PTHR10534-review.yaml)
 
 All three IBA terms already reach this accession. The follow-up for GOA and PAINT is to retain the link to PF3D7_0616000 if the retired UniProtKB identifier is replaced.
+
+## Structural and localization evidence
+
+Wrenger et al. explicitly proposed “a cytosolic localization of Pdx1, Pdx2, and PdxK” from targeting-sequence analysis. Müller et al. tested localization with an overexpressed PfPdxK-GFP fusion. Figure 4A shows an “even distribution in the parasite's cytosol”. [PMID:15590634, Results, p. 5244](https://doi.org/10.1074/jbc.M412475200) · [PMID:19197387, Figure 4](https://doi.org/10.1371/journal.pone.0004406.g004)
+
+Gao et al. identify “AMP-PNP and PL” in the active site of recombinant 3D7 PfPdxK. Figure 3C resolves the Mg²⁺ coordinated by Asp318, water and the nucleotide analogue. The PANTHER alignment covers 272 of the 497 parasite residues. The internal repeat-rich insertion described in Figure 1 accounts for much of the coverage difference. UniProt places the kinase domain at residues 312–464. [6SU9](https://www.rcsb.org/structure/6SU9) · [Gao et al., Figures 1–3](https://doi.org/10.3390/cryst9100534) · [PANTHER alignment](PDXK-phylo.yaml) · [UniProt record](PDXK-uniprot.txt)
