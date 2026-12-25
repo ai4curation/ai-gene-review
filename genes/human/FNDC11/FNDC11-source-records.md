@@ -2,7 +2,7 @@
 
 ## Human Protein Atlas
 
-ENSG00000125531. Gene-level ICC/IF reliability and HPA041341 assay validation are both approved. Each line below lists the target, antibody, cell line and scored locations.
+The HPA v25 FNDC11 row (ENSG00000125531) lists Nucleoplasm and Vesicles as main locations and Aggresome as additional. All three have the Approved grade: one antibody, no supporting external data. The XML observations below are from that single antibody. [HPA v25 location table](../../../projects/HUMAN_PROTEIN_ATLAS/data/subcellular_location.tsv)
 
 FNDC11 | HPA041341 | A-431 | nucleoplasm, vesicles
 
@@ -15,6 +15,18 @@ Immunofluorescent staining of human cell line SH-SY5Y shows localization to nucl
 FNDC11 | consensus tissue RNA | Tissue enriched | testis
 
 [FNDC11 HPA XML, retrieved 2026-12-25](https://www.proteinatlas.org/ENSG00000125531.xml)
+
+The v25 subcellular page pairs the imaging calls with RNA expression in the same named cell lines. The fields below are antibody, cell line, nTPM and scored locations.
+
+HPA041341 | A-431 | 0.1 | Nucleoplasm | Vesicles
+
+HPA041341 | SH-SY5Y | 3.1 | Nucleoplasm | Vesicles | Aggresome
+
+HPA041341 | U2OS | 0.1 | Nucleoplasm | Vesicles
+
+In the Human Protein Atlas a nTPM value of 1.0 is defined as a threshold for expression of the corresponding protein. [FNDC11 subcellular record](https://v25.proteinatlas.org/ENSG00000125531-FNDC11/subcellular)
+
+Examples of organelles with a vesicle annotation are the members of the endolysosomal pathway, transport vesicles, peroxisomes, and lipid droplets. [HPA v25 Vesicles class](https://v25.proteinatlas.org/humanproteome/subcellular/vesicles)
 
 ## Binary interactions
 
@@ -54,7 +66,7 @@ One matching IntAct experiment per GOA row. The two primary accessions, partner 
 | Q9BVV2 | P43365 | MAGEA12 | two hybrid prey pooling approach | PMID:32296183 | EBI-22397632 |
 | Q9BVV2 | Q02363 | ID2 | two hybrid array | PMID:32296183 | EBI-23601440 |
 | Q9BVV2 | Q10567-3 | AP1B1 | two hybrid prey pooling approach | PMID:32296183 | EBI-22378063 |
-| Q9BVV2 | Q16637 | SMN1 | two hybrid prey pooling approach | PMID:32296183 | EBI-22442752 |
+| Q9BVV2 | Q16637 | SMN2 | two hybrid prey pooling approach | PMID:32296183 | EBI-22442752 |
 | Q9BVV2 | Q3LI70 | KRTAP19-6 | two hybrid prey pooling approach | PMID:32296183 | EBI-25141445 |
 | Q9BVV2 | Q5T4B2 | CERCAM | two hybrid prey pooling approach | PMID:32296183 | EBI-25006547 |
 | Q9BVV2 | Q86WP2 | GPBP1 | two hybrid prey pooling approach | PMID:32296183 | EBI-23192781 |
@@ -68,6 +80,8 @@ One matching IntAct experiment per GOA row. The two primary accessions, partner 
 | Q9BVV2 | Q9UHD9 | UBQLN2 | two hybrid prey pooling approach | PMID:32296183 | EBI-24933139 |
 | Q9BVV2 | Q9UHV2 | SERTAD1 | two hybrid prey pooling approach | PMID:32296183 | EBI-22491816 |
 | Q9BVV2 | Q9Y2V7 | COG6 | two hybrid prey pooling approach | PMID:32296183 | EBI-24992330 |
+
+IntAct lists both SMN1 and SMN2 as gene names for the Q16637 interaction. The displayed symbol follows the FNDC11 UniProt interaction record, “Q9BVV2; Q16637: SMN2”. The experiment identifies the protein accession.
 
 ## GPBP1 variant retests
 
