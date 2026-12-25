@@ -46,9 +46,11 @@ recombinase activity), both by `is_a`. So:
 - `GO:0008907` is **already usable for Cas1 today**, and GOA carries no such row for Q46896. The complete
   molecular-function set in `genes/ECOLI/ygbT/ygbT-goa.tsv` is `GO:0003676` (IEA), `GO:0004519` (IBA, IEA),
   `GO:0004520` (IEA), `GO:0005515` (IPI), `GO:0008821` crossover junction DNA endonuclease activity (IDA),
-  `GO:0017108` 5'-flap endonuclease activity (IDA), `GO:0042802` (IPI) and `GO:0042803` (IDA). The new term
-  is therefore a refinement request, not a cannot-express-it-at-all gap, and that is a weaker but cleaner
-  case to put to GO.
+  `GO:0017108` 5'-flap endonuclease activity (IDA), `GO:0042802` (IPI), `GO:0042803` (IDA) and `GO:0046872`
+  metal ion binding (IEA) — the last a cofactor term rather than a strand-processing chemistry, and if
+  anything mildly favourable to this request, since the transesterification defined above is
+  metal-dependent. The new term is therefore a refinement request, not a cannot-express-it-at-all gap, and
+  that is a weaker but cleaner case to put to GO.
 - **The two IDA rows do not weaken the request; read with the review, they sharpen it.** `GO:0008821` and
   `GO:0017108` are the best-evidenced function rows on the entry — IDA, where the generic nuclease terms are
   IEA — so at face value they look like GOA already recording specific strand-processing chemistry, which

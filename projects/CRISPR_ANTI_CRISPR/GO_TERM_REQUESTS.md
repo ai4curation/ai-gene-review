@@ -58,10 +58,14 @@ Six corrections, two of which would have cost something if the pages had reached
   definition comment, with PMID:27105119 for the type III side.
 - **The `ygbT` GOA enumeration was incomplete.** `GO:0008821` crossover junction DNA endonuclease activity
   and `GO:0017108` 5'-flap endonuclease activity, both IDA, were omitted from a list presented as the
-  checked set. They are now listed, and the argument is rebuilt on what the `genes/ECOLI/ygbT` review
-  already established about them: they are the integrase active site assayed on surrogate branch-point
-  substrates, not separate chemistries, which makes the case for a dedicated term stronger rather than
-  weaker. The follow-up is restated as a `NEW` row added alongside the nuclease rows, not a term swap.
+  checked set, and restoring them dropped `GO:0046872` metal ion binding (IEA) from the same sentence. All
+  three are now listed — the list is checked line by line against `ygbT-goa.tsv`, which is the premise the
+  page rests on — and the argument is rebuilt on what the `genes/ECOLI/ygbT` review already established
+  about the two IDA rows: they are the integrase active site assayed on surrogate branch-point substrates,
+  not separate chemistries, which makes the case for a dedicated term stronger rather than weaker.
+  `GO:0046872` is a cofactor term and is mildly favourable, since the transesterification is
+  metal-dependent. The follow-up is restated as a `NEW` row added alongside the nuclease rows, not a term
+  swap.
 - **The dormancy label was written from the phage's point of view** and is now
   `defense response to virus by growth arrest`, with the dormancy wording kept as an EXACT synonym.
 - **The ring-nuclease definition described one cleavage** where RHEA:58012 gives two di-adenylates from one
