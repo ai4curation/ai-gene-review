@@ -60,16 +60,16 @@ takes precedence over the skill's generic-binding removal default. Genericity al
 does not establish incorrectness, and gephyrin experiments cannot supply an
 informative replacement for these different partners.
 
-The broad ARBA small-GTPase regulation annotation is refined to
-[GO:0032489 regulation of Cdc42 protein signal transduction](https://amigo.geneontology.org/amigo/term/GO:0032489).
-The current official definition and hierarchy were read: the term is a biological
-process under regulation of Rho protein signaling, itself under the seeded broad
-small-GTPase regulation term. The [original human hPEM-2 result](https://pubmed.ncbi.nlm.nih.gov/10559246/)
+The broad ARBA small-GTPase regulation annotation is no longer refined to
+GO:0032489 regulation of Cdc42 protein signal transduction, because GO:0032489 remains
+inside the family-level small-GTPase BP branch. The [original human hPEM-2 result](https://pubmed.ncbi.nlm.nih.gov/10559246/)
 selectively activates CDC42 rather than Rac or RhoA. The exchange factor performs
-the regulatory step; this is not an inference from necessity alone. The core uses
-the specific process instead of simultaneously retaining its parent. The original
-Reactome pathway annotation remains broad and unchanged. Human protein was tested
-in cellular activation assays; this is not a claim of purified human exchange kinetics.
+the regulatory step; this is not an inference from necessity alone. The assay does
+not identify a concrete CDC42-dependent downstream process, and the gephyrin adaptor
+process remains separate rather than being made downstream of CDC42 exchange. The
+Reactome RHO-cycle row is the same true but family-level projection. Human protein
+was tested in cellular activation assays; this is not a claim of purified human
+exchange kinetics.
 
 The description now includes the developmental/epileptic encephalopathy and
 hyperekplexia context recorded in the normal UniProt disease section and the

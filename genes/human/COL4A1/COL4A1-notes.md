@@ -58,3 +58,11 @@ The companion `COL4A1-source-evidence.json` retains the original tables, record 
 | PMID:20818663; PMID:29853175; PMID:8635488 | Complete genuine abstracts; the pertinent full source remains unavailable. |
 
 Earlier conclusions that binding was dispensable because of assembly, that a network collagen could not affect fibril organization, or that vascular mechanisms precluded developmental participation remain superseded by the scoped assessments above. The earlier claim that original GO:0005515 preservation supplied effective integrin coverage is also superseded. The original source assertions remain distinguishable from the effective reviewed activities.
+
+## 2026-12-06 LIGANDS_IN_SIGNALING: DDR1 ligand
+
+Collagen IV is a DDR1 ligand. Reactome: "DDR1 binds several of the major fibrillar collagens (types I, II, III, and V) and the non-fibrillar collagen IV". Fu et al. 2013 show collagen IV-induced DDR1 phosphorylation: "These collagenases cleave DDR1 and attenuate collagen I- and IV-induced receptor phosphorylation." [PMID:23519472].
+
+This adds NEW contributes_to receptor ligand activity (GO:0048018) and NEW involved_in collagen-activated tyrosine kinase receptor signaling (GO:0038063), both IC, with a matching core function. The qualifier is contributes_to, as for COL1A2, because the alpha-1(IV) chain never forms a trimer on its own; which chain carries the DDR1 site is not known.
+
+Comparator check: QuickGO by term id (GO:0038063, human, exact; 26 hits) lists COL4A2 and COL4A6 by IBA beside DDR1 and DDR2.

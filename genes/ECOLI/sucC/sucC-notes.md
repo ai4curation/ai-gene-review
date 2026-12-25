@@ -43,3 +43,14 @@ A retrospective audit of the succinyl-CoA synthetase reviews found the points be
 
 - GO:0046872 metal ion binding (IEA): MODIFY (to GO:0000287) changed to TOO_GENERAL. The row's own evidence is the ATP-grasp signature InterPro:IPR011761, which stops at metal ion binding and does not identify the metal. The Mg2+ evidence [PMID:10625475 "X-ray diffraction data revealed an ADP-Mg(2+) complex bound in the ATP-grasp fold of the N-terminal domain of each beta-subunit"] belongs to the separate GO:0000287 row, which is kept. Under the current guideline MODIFY needs the row's own evidence for the deeper term, and a term that is imprecise on its own beside a more specific asserted term is TOO_GENERAL. The line "metal ion binding (IEA) modified to magnesium ion binding" in the first review above is superseded. The P. aeruginosa and P. putida sucC reviews use the same action.
 - No other change. GO:0004776 stays KEEP_AS_NON_CORE here and ACCEPT in the Pseudomonas reviews; that is a species difference (measured tenfold preference for ATP in E. coli, no preference reported for P. aeruginosa), as is GO:0042709 TOO_GENERAL beside the IDA-supported GO:0009361.
+
+
+## 2026-12-14 PANTHER 19.0 IBA phylogenetic audit
+
+- Generated `sucC-phylo.yaml` (`PTHR11815:SF10`, leaf `PTN000212663`, 388 aa; `P20` at `PANTHER:PTHR11815#nucleotide_base_position_20`).
+- Audited all 5 GOA `IBA` rows and aligned `propagation_review` with `interpro/panther/PTHR11815/PTHR11815-review.yaml`:
+  - `GO:0004775` (`succinate-CoA ligase (ADP-forming) activity`, `PTN000212531` LUCA root, 5 steps, path length 0.84): `ACCEPT` (`NO_FAILURE_CORE`), self-seeded by `UniProtKB:P0A836` (`SUPPORTS_TRANSFER`) alongside 1:1 Gammaproteobacteria ortholog *P. aeruginosa* `SucC` (`UniProtKB:P53593`, 76.8% identity over 384 columns) and A-type eukaryotic beta subunits.
+  - `GO:0005829` (`cytosol`, `PTN000212645` Eubacteria speciation node, 4 steps, path length 0.681): `ACCEPT` (`NO_FAILURE_CORE`), sole seed `UniProtKB:P0A836` (`SUPPORTS_TRANSFER`).
+  - `GO:0006099` (`tricarboxylic acid cycle`, `PTN000212531`): `ACCEPT` (`NO_FAILURE_CORE`), self-seeded by `UniProtKB:P0A836` (`SUPPORTS_TRANSFER`) alongside 6 eukaryotic orthologs (nearest *S. pombe* `PomBase:SPCC1620.08`, 43.5% identity over 384 columns).
+  - `GO:0006104` (`succinyl-CoA metabolic process`, `PTN000212531`): `ACCEPT` (`NO_FAILURE_CORE`), seeded by 4 eukaryotic orthologs in `PTN000212530` (nearest tomato `SUCB` `UniProtKB:Q84LB6`, 45.2% identity over 383 columns).
+  - `GO:0042709` (`succinate-CoA ligase complex`, `PTN000212531`): `TOO_GENERAL` (`TERM_SCOPING_PROBLEM`, `failure_modes: [GRANULARITY_MISMATCH]`), entailed by crystal-structure `IDA` `GO:0009361` on *E. coli* `SucC`.

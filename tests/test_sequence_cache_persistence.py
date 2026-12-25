@@ -65,8 +65,8 @@ def test_preserve_download_before_later_failure(tmp_path, monkeypatch, retry_sle
     with pytest.raises(RuntimeError, match="P54321.*https://rest.uniprot.org/uniprotkb/P54321.json") as caught:
         cache.get("P54321")
     assert isinstance(caught.value.__cause__, urllib.error.HTTPError)
-    assert len(calls) == 4  # successful accession, then three failed attempts
-    assert retry_sleeps == [2, 4]
+    assert len(calls) == 6  # successful accession, then five failed attempts
+    assert retry_sleeps == [2, 4, 8, 16]
     assert caught.value.__cause__ is errors[-1]
     assert not (cache_dir / "P54321.seq").exists()
     assert not (cache_dir / "P54321.sv").exists()
@@ -77,7 +77,7 @@ def test_preserve_download_before_later_failure(tmp_path, monkeypatch, retry_sle
     assert (cache_dir / "P12345.seq").read_bytes() == b"MACDEFGHIK"
     # Reusing the saved generation does not fetch or create another generation.
     assert validator.SequenceCache(cache_dir).get("P12345") == "MACDEFGHIK"
-    assert len(calls) == 4
+    assert len(calls) == 6
     assert manifest_module.generation(after, after)[0] is False
 
 
@@ -93,8 +93,8 @@ def test_failure_context_keeps_original_cause(tmp_path, monkeypatch, error, retr
     with pytest.raises(RuntimeError, match="Q12345.*https://") as caught:
         validator.SequenceCache(tmp_path).get("Q12345")
     assert caught.value.__cause__ is error
-    assert len(calls) == 3 and all(timeout == 60 for _, timeout in calls)
-    assert retry_sleeps == [2, 4]
+    assert len(calls) == 5 and all(timeout == 60 for _, timeout in calls)
+    assert retry_sleeps == [2, 4, 8, 16]
     assert not list(tmp_path.iterdir())
 
 
@@ -156,10 +156,10 @@ def test_cli_does_not_write_save_outputs_on_invalid_data(tmp_path):
 
 def test_workflow_retains_failure_and_isolates_cache_saving_from_tests():
     workflow = yaml.safe_load((ROOT / ".github/workflows/main.yaml").read_text())
-    steps = workflow["jobs"]["validation"]["steps"]
+    steps = workflow["jobs"]["test"]["steps"]
     by_name = {step["name"]: step for step in steps}
     family = by_name["Validate family reviews (scoped)"]
-    assert family["run"] == "just validate-families"
+    assert "just validate-families" in family["run"]
     assert "continue-on-error" not in family
     after = by_name["Inspect downloaded UniProt sequences"]
     save = by_name["Save downloaded UniProt sequences"]
@@ -169,13 +169,10 @@ def test_workflow_retains_failure_and_isolates_cache_saving_from_tests():
     assert save["uses"] == "actions/cache/save@v6"
     assert "outputs.digest" in save["with"]["key"]
     assert steps.index(family) < steps.index(after) < steps.index(save)
-    suite_steps = workflow["jobs"]["suite"]["steps"]
-    assert not any(step.get("run") == "just test" for step in steps)
-    assert any(step.get("run") == "just test" for step in suite_steps)
-    # Test fixtures may mutate restored data; only the validation runner saves it.
-    for step in suite_steps:
-        if step.get("uses", "").startswith("actions/cache"):
-            assert step["uses"] == "actions/cache/restore@v6"
+    # Test fixtures may mutate restored data, so every cache step precedes the suite.
+    tests = next(step for step in steps if step.get("run") == "just test")
+    for step in steps[steps.index(tests):]:
+        assert not step.get("uses", "").startswith("actions/cache")
     restore = by_name["Restore UniProt sequences"]
     assert restore["uses"] == "actions/cache/restore@v6"
     assert restore["if"] == "github.event_name != 'schedule' && github.event_name != 'workflow_dispatch'"
@@ -279,7 +276,10 @@ def test_transient_http_recovers_and_populates_cache(tmp_path, uniprot_server, s
 
 
 def test_transient_http_exhaustion_preserves_final_cause(tmp_path, uniprot_server, retry_sleeps):
-    with uniprot_server([(503, b"first", None), (503, b"second", None), (504, b"final", None)]) as (requests, url):
+    with uniprot_server(
+        [(503, b"first", None), (503, b"second", None), (503, b"third", None),
+         (503, b"fourth", None), (504, b"final", None)]
+    ) as (requests, url):
         with pytest.raises(RuntimeError, match="P12345.*http://127.0.0.1") as caught:
             validator.SequenceCache(tmp_path).get("P12345")
         cause = caught.value.__cause__
@@ -289,8 +289,8 @@ def test_transient_http_exhaustion_preserves_final_cause(tmp_path, uniprot_serve
             assert cause.read() == b"final"
         finally:
             cause.close()
-        assert len(requests) == 3
-        assert retry_sleeps == [2, 4]
+        assert len(requests) == 5
+        assert retry_sleeps == [2, 4, 8, 16]
         assert not list(tmp_path.iterdir())
 
 
@@ -370,3 +370,187 @@ def test_malformed_http_preserves_context_without_retry(
         assert isinstance(caught.value.__cause__, error_type)
         assert len(requests) == 1 and retry_sleeps == []
         assert not list(tmp_path.iterdir())
+
+
+# --- Batched prefetch and Retry-After (#9517) ---------------------------------
+
+
+class _Response(io.BytesIO):
+    """A urlopen() result: a readable body with response headers."""
+
+    def __init__(self, payload, headers=None):
+        super().__init__(json.dumps(payload).encode())
+        self.headers = headers or {}
+
+
+def _record(acc, seq, version):
+    return {
+        "primaryAccession": acc,
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "sequence": {"value": seq},
+        "entryAudit": {"sequenceVersion": version},
+    }
+
+
+def test_prefetch_batches_follows_pagination_and_leaves_missing_to_get(
+    tmp_path, monkeypatch, retry_sleeps
+):
+    (tmp_path / "P00003.seq").write_text("MCACHED")  # already cached: not requested
+    calls = []
+
+    def fetch(req, timeout):
+        calls.append(req.full_url)
+        if len(calls) == 1:
+            assert req.full_url.startswith(validator.UNIPROT_BATCH + "?accessions=")
+            assert "P00001,P00002,P00004-2,P00005" in req.full_url
+            assert "P00003" not in req.full_url
+            return _Response(
+                {"results": [_record("P00001", "MAAA", 2)]},
+                # UniProt echoes the comma-separated accessions in the next link.
+                {"Link": '<https://rest.uniprot.org/next?accessions=P00002,P00005&cursor=x>; rel="next"'},
+            )
+        if len(calls) == 2:
+            assert req.full_url == "https://rest.uniprot.org/next?accessions=P00002,P00005&cursor=x"
+            return _Response({"results": [
+                _record("P00002", "MBBB", 1),
+                _record("P00004-2", "MDDD", 4),
+                _record("P99999", "MZZZ", 1),  # not requested: ignored
+            ]})
+        # P00005 was not in the batch response (inactive in real UniProt), so
+        # get() falls back to the single-record endpoint.
+        assert req.full_url.endswith("/P00005.json")
+        return _Response({"sequence": {"value": "MEEE"}, "entryAudit": {"sequenceVersion": 3}})
+
+    monkeypatch.setattr(validator.urllib.request, "urlopen", fetch)
+    cache = validator.SequenceCache(tmp_path)
+    written = cache.prefetch(
+        ["UniProtKB:P00001", "P00002", "UniProtKB:P00003", "UniProtKB:P00004-2",
+         "P00005", "UniProtKB:P00001"]
+    )
+    assert written == 3 and len(calls) == 2
+    assert (tmp_path / "P00002.seq").read_text() == "MBBB"
+    assert (tmp_path / "P00004-2.sv").read_text() == "4"
+    assert not (tmp_path / "P99999.seq").exists()
+    # Prefetched sequences and versions are served without another request.
+    fresh = validator.SequenceCache(tmp_path)
+    assert fresh.get("UniProtKB:P00001") == "MAAA"
+    assert fresh.sequence_version("P00001") == 2
+    assert len(calls) == 2
+    assert fresh.get("P00005") == "MEEE" and len(calls) == 3
+    assert retry_sleeps == []
+    # A fully cached set costs nothing.
+    assert validator.SequenceCache(tmp_path).prefetch(["P00001", "P00005"]) == 0
+    assert len(calls) == 3
+
+
+def test_prefetch_chunks_large_requests(tmp_path, monkeypatch, retry_sleeps):
+    monkeypatch.setattr(validator, "BATCH_SIZE", 2)
+    seen = []
+
+    def fetch(req, timeout):
+        accs = req.full_url.split("accessions=")[1].split("&")[0].split(",")
+        seen.append(accs)
+        return _Response({"results": [_record(a, "MK", 1) for a in accs]})
+
+    monkeypatch.setattr(validator.urllib.request, "urlopen", fetch)
+    accs = ["P10001", "P10002", "P10003"]
+    assert validator.SequenceCache(tmp_path).prefetch(accs) == 3
+    assert seen == [["P10001", "P10002"], ["P10003"]]
+
+
+def test_failed_batch_falls_back_to_single_fetches(tmp_path, monkeypatch, retry_sleeps, capsys):
+    calls = []
+
+    def fetch(req, timeout):
+        calls.append(req.full_url)
+        if "accessions=" in req.full_url:
+            raise urllib.error.HTTPError(req.full_url, 400, "bad request", {}, None)
+        return _Response({"sequence": {"value": "MACD"}, "entryAudit": {"sequenceVersion": 1}})
+
+    monkeypatch.setattr(validator.urllib.request, "urlopen", fetch)
+    cache = validator.SequenceCache(tmp_path)
+    assert cache.prefetch(["P12345"]) == 0
+    assert "falling back to single-record fetches" in capsys.readouterr().err
+    assert cache.get("P12345") == "MACD"
+    assert len(calls) == 2 and retry_sleeps == []
+
+
+def test_retry_after_is_honoured(tmp_path, monkeypatch, retry_sleeps):
+    calls = []
+
+    def fetch(req, timeout):
+        calls.append(req.full_url)
+        if len(calls) == 1:
+            raise urllib.error.HTTPError(
+                req.full_url, 429, "too many requests", {"Retry-After": "45"}, None
+            )
+        return _Response({"sequence": {"value": "MACD"}, "entryAudit": {"sequenceVersion": 1}})
+
+    monkeypatch.setattr(validator.urllib.request, "urlopen", fetch)
+    assert validator.SequenceCache(tmp_path).get("P12345") == "MACD"
+    assert retry_sleeps == [45]
+
+
+def test_rejected_chunk_is_bisected_to_isolate_the_bad_accession(
+    tmp_path, monkeypatch, retry_sleeps
+):
+    """One accession UniProt rejects costs one fallback, not the whole chunk."""
+    seen = []
+
+    def fetch(req, timeout):
+        accs = req.full_url.split("accessions=")[1].split("&")[0].split(",")
+        seen.append(accs)
+        if "P20003" in accs:
+            raise urllib.error.HTTPError(req.full_url, 400, "bad accession", {}, None)
+        return _Response({"results": [_record(a, "MK", 1) for a in accs]})
+
+    monkeypatch.setattr(validator.urllib.request, "urlopen", fetch)
+    accs = ["P20001", "P20002", "P20003", "P20004"]
+    assert validator.SequenceCache(tmp_path).prefetch(accs) == 3
+    assert seen == [accs, ["P20001", "P20002"], ["P20003", "P20004"], ["P20003"], ["P20004"]]
+    assert not (tmp_path / "P20003.seq").exists()
+
+
+def test_malformed_accessions_are_kept_out_of_the_batch(tmp_path, monkeypatch, retry_sleeps):
+    seen = []
+
+    def fetch(req, timeout):
+        seen.append(req.full_url)
+        return _Response({"results": [_record("P30001", "MK", 1)]})
+
+    monkeypatch.setattr(validator.urllib.request, "urlopen", fetch)
+    assert validator.SequenceCache(tmp_path).prefetch(["P30001", "NOT_AN_ACC", "p30002"]) == 1
+    assert len(seen) == 1 and "accessions=P30001&" in seen[0]
+
+
+def test_throttled_batch_raises_instead_of_fanning_out(tmp_path, monkeypatch, retry_sleeps):
+    calls = []
+
+    def fetch(req, timeout):
+        calls.append(req.full_url)
+        raise urllib.error.HTTPError(req.full_url, 429, "too many requests", {}, None)
+
+    monkeypatch.setattr(validator.urllib.request, "urlopen", fetch)
+    with pytest.raises(validator.UniProtThrottled):
+        validator.SequenceCache(tmp_path).prefetch(["P40001", "P40002", "P40003"])
+    assert len(calls) == validator.RETRY_ATTEMPTS  # one batch request, retried; no singles
+
+
+def test_non_dict_payload_and_repeated_cursor_terminate(tmp_path, monkeypatch, retry_sleeps, capsys):
+    calls = []
+
+    def fetch(req, timeout):
+        calls.append(req.full_url)
+        if len(calls) == 1:
+            return _Response({"results": [_record("P50001", "MK", 1)]},
+                             {"Link": '<https://rest.uniprot.org/same>; rel="next"'})
+        if len(calls) == 2:
+            return _Response({"results": [_record("P50001", "MK", 1)]},
+                             {"Link": '<https://rest.uniprot.org/same>; rel="next"'})
+        return _Response(["not", "a", "dict"])
+
+    monkeypatch.setattr(validator.urllib.request, "urlopen", fetch)
+    assert validator.SequenceCache(tmp_path).prefetch(["P50001", "P50002"]) == 1
+    # Page 2 adds nothing new, so pagination stops instead of looping.
+    assert len(calls) == 2
+    assert "UniProt prefetch: 1 of 2 sequences in 2 request(s)" in capsys.readouterr().err
