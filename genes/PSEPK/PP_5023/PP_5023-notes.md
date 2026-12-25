@@ -1,0 +1,7 @@
+# PP_5023 in KT2440
+
+PP_5023 (Q88D06) has five predicted membrane helices. Its gene lies between the predicted PP_5024 receptor and the PP_5022 ATPase on the same strand. In *E. coli*, all three GlnHPQ components are required for glutamine transport [PMID:3027504, “the glnP and glnQ proteins as well as the glnH protein are essential for glutamine permease activity”]. PP_5023 shares 98 of 216 aligned residues with GlnP. The PA5075 TreeGrafter leaf (PTN002413074, Q9HUA8) supports membrane localization and amino acid transport. Together these observations support a permease that contributes to an amino acid ABC importer. [Locus, sequence and graft evidence](../PP_5024/PP_5024-bioinformatics/RESULTS.md)
+
+Sun et al. describe bound glutamine in the *E. coli* receptor GlnH [PMID:9571045, “The glutamine ligand is located in the cleft between the two domains”]. In the alignment to PP_5024, seven of 13 contact residues are identical. His156 aligns to Tyr191. Borchert et al. measured KT2440 mutant fitness [PMID:38323821, “randomly barcoded transposon insertion sequencing (RB-TnSeq) of P. putida KT2440”]. In their two glutamine nitrogen-source samples, the PP_5023 scores were −0.065 and +0.020. These growth measurements leave open which ligand the assembled transporter takes up. [Contact comparison and fitness data](../PP_5024/PP_5024-bioinformatics/RESULTS.md)
+
+Manual searches for PP_5023, PP_5024, Q88D05 and Q88D06 with KT2440, glutamine binding and uptake found no direct ligand-binding or uptake measurement for this system. Perplexity was unavailable.
