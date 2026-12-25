@@ -30,9 +30,9 @@ Fields are transcribed in workbook order. Vertical bars separate spreadsheet cel
 
   `ENSG00000172171 | C17orf42 | mRNA-interactome | identified | not identified`
 
-- Baltz et al., PMID:22681889, Table S1, “identified proteins”, row 733, C–F. The classification in column L is “candidate mRNA binder”. [Article and supplemental data](https://doi.org/10.1016/j.molcel.2012.05.021)
+- Baltz et al., PMID:22681889, Table S1, “identified proteins”, row 733, columns C–F and L (binding classification). [Article and supplemental data](https://doi.org/10.1016/j.molcel.2012.05.021)
 
-  `IPI00170503 | NP_078959 | TEFM | Q96QE5-1;Q96QE5;Q96QE5-3`
+  `IPI00170503 | NP_078959 | TEFM | Q96QE5-1;Q96QE5;Q96QE5-3 | candidate mRNA binder`
 
 - Morgenstern et al., PMID:34800366, Table S1, “(B) MitoCoP (1,134 genes)”, row 1028, B–C. [Supplementary workbook](https://ars.els-cdn.com/content/image/1-s2.0-S1550413121005295-mmc2.xlsx)
 
