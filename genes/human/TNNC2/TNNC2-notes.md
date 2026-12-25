@@ -208,3 +208,22 @@ skeletal muscle fibres.
   variant changes that affinity, is reasonable.
 - The fast-twitch refinement of the gene's IMP rows, first left out, was adopted after
   PR review; it matches the disease entry's tissue node.
+
+### PR review round 2 (2026-12-25)
+
+- The two fast-twitch MODIFY rows now quote the fibre typing: three sentences from the
+  full text of PMID:33755597 as `supporting_text_fulltext` (the cache is abstract-only)
+  and one from the cached review [PMID:34502093 "Improvement might occur because of the
+  switch from predominantly fast-twitch (TNNC2-expressing) myofibers in muscles after
+  birth to a 50/50 distribution of slow- and fast-twitch myofibers at older age."].
+  PMID:3166492 is a tissue statement (skeletal muscle against heart), not a fibre-type
+  statement, and is no longer cited for this.
+- The description no longer names reldesemtiv, for which no paper is cited here. The
+  activator site is at a subunit interface, not on isolated TnC [PMID:22344294
+  "suggesting the CK-2017357 binding site lies at an interface between two or more
+  troponin subunits"].
+- The two troponin I binding rows quote the UniProt INTERACTION lines that name TNNI3.
+- Family review: the SF57 `clade_node_id` was dropped (nothing can check it), and the
+  notes record the tooling gap that keeps the pruning request out of
+  `proposed_action`. No tracking issue was opened from this session; that is left for a
+  maintainer to decide.
