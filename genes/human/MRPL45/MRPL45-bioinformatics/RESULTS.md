@@ -8,7 +8,7 @@ The Reactome output follows each of the 13 annotated events through its particip
 
 ## Reproduce
 
-Run from this directory using the repository environment. The structure script checks PDBe's canonical mapping against mmCIF author numbering before measuring distances. It uses model 1, polymer heavy atoms and the primary alternate position. The SHA-256 of the uncompressed 6ZM6 mmCIF was `aa342a2f7a23425350e2188cac24638736e0c51d0c9e0846fb1dae4ef72914be`. The other four structural entries contribute accession-to-chain mappings only.
+Run from this directory using the repository environment. The structure script checks PDBe's canonical mapping against mmCIF author numbering before measuring distances. It uses model 1, polymer heavy atoms and the primary alternate position. The SHA-256 of the uncompressed 6ZM6 mmCIF was `aa342a2f7a23425350e2188cac24638736e0c51d0c9e0846fb1dae4ef72914be`. The other five structural entries contribute accession-to-chain mappings only. The class 4 assembly intermediate from MRM2-depleted cells (7QH7) contains Q9BRJ2 on author chain d. [Rebelo-Guiomar et al., PMID:35177605](https://pubmed.ncbi.nlm.nih.gov/35177605/) · [Deposited assembly intermediate](https://www.rcsb.org/structure/7QH7)
 
 ```sh
 python structure.py > structure.txt

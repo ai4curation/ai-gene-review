@@ -11,7 +11,7 @@ from scipy.spatial import cKDTree
 
 def main():
     mappings = {}
-    for pdb in ("3j7y", "3j9m", "5ool", "6zm5", "6zm6"):
+    for pdb in ("3j7y", "3j9m", "5ool", "6zm5", "6zm6", "7qh7"):
         response = requests.get("https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/" + pdb, timeout=30)
         response.raise_for_status()
         mapped, = response.json()[pdb]["UniProt"]["Q9BRJ2"]["mappings"]
