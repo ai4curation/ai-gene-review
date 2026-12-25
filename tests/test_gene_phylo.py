@@ -663,3 +663,73 @@ def test_loss_lifted_by_a_reassertion_below_it(root: Path, release: PantherRelea
         {"node": "PTN008935992", "evidence": "IRD", "date": "20240202", "reasserted_below": "PTN008300302"}
     ]
     assert "and PAINT asserts it again below the loss at PTN008300302." in row["summary"]
+
+
+# --- a loss the two alignments disagree about -------------------------------
+
+#: A site anchored on a rice position the PANTHER family alignment and a pairwise
+#: alignment of the same two sequences place differently: the family alignment puts
+#: Gly225 of wheat in that column, a pairwise alignment puts Pro223, the residue the
+#: site expects. 23 positions of this fixture family behave that way, and in the real
+#: corpus the same disagreement is what made the extract report five catalytic
+#: residues of the active kinase SMG1 as substituted (PANTHER aligns SMG1's
+#: C-terminal insertion against the other PIKKs' kinase domain).
+DISPUTED_REVIEW = """
+family_id: PANTHER:PTHR10004
+residue_sites:
+- site_id: disputed_site
+  label: Position the two alignments disagree about
+  anchor:
+    id: UniProtKB:A0A0P0WXX3
+    label: rice protein
+  residues:
+  - {position: 129, expected: [P], role: disputed}
+  - {position: 2, expected: [P], role: kept}
+  required_for:
+  - term: {id: "GO:0003824", label: catalytic activity}
+    strength: REQUIRED
+"""
+
+
+def test_a_loss_the_pairwise_alignment_contradicts_is_reported_as_disputed(
+    root: Path, release: PantherRelease
+) -> None:
+    """PANTHER's family alignment is one alignment, and it can be the wrong one."""
+    (root / "interpro" / "panther" / FAMILY / f"{FAMILY}-review.yaml").write_text(
+        DISPUTED_REVIEW
+    )
+    doc = build_gene_phylo(root, "WHEAT", "TEST1", release)
+    assert doc is not None
+    (site,) = doc["trees"][0]["residue_sites"]
+    disputed, kept = site["positions"]
+    assert disputed == {
+        "anchor_position": 129, "anchor_residue": "P", "expected": ["P"],
+        "role": "disputed", "target_residue": "G", "target_position": 225,
+        "status": "DISPUTED", "family_alignment_status": "SUBSTITUTED",
+        "pairwise_residue": "P", "pairwise_position": 223, "pairwise_identity": 0.381,
+    }
+    # A position the two alignments agree about is untouched.
+    assert kept["status"] == "RETAINED" and "pairwise_residue" not in kept
+    assert site["summary"] == (
+        "PANTHER:PTHR10004#disputed_site (Position the two alignments disagree about): "
+        "in the PANTHER 19.0 family alignment TEST1 has G225 at anchor "
+        "UniProtKB:A0A0P0WXX3 P129 (disputed) and P110 at P2 (retained). "
+        "A pairwise alignment of the same two sequences instead puts P223 at P129 "
+        "(identity 0.38 in a 21-residue window), so the two alignments disagree and "
+        "the substitution is not established for TEST1."
+    )
+    assert yaml.safe_load(render(doc)) == doc
+
+
+def test_agreeing_losses_are_still_reported_as_losses(
+    root: Path, release: PantherRelease
+) -> None:
+    """The cross-check must not soften a substitution both alignments agree on."""
+    (root / "interpro" / "panther" / FAMILY / f"{FAMILY}-review.yaml").write_text(
+        FAMILY_REVIEW
+    )
+    doc = build_gene_phylo(root, "WHEAT", "TEST1", release)
+    assert doc is not None
+    sites = {s["site"]: s for s in doc["trees"][0]["residue_sites"]}
+    statuses = [p["status"] for p in sites["PANTHER:PTHR10004#demo_site"]["positions"]]
+    assert statuses == ["RETAINED", "SUBSTITUTED", "ABSENT", "RETAINED"]

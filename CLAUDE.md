@@ -667,6 +667,26 @@ PAINT losses on the path, and the family's curated residue sites read off the al
   `residue_claims`, or says in `residue_claims_not_applicable` why it is not a
   point-residue question (`missing_residue_evidence`). The extract's `residue_sites` gives
   the positions.
+- **A residue claim is checked through the alignment, not just at both ends.** Each claim
+  states an anchor position and a target position, and `just validate-families` now
+  confirms that a pairwise alignment of the two sequences really puts one opposite the
+  other (`CORRESPONDENCE`). This matters most for `LOST` and `SUBSTITUTED`, which state
+  whatever residue the target happens to carry: moving such a claim's target position to
+  another position holding the same residue used to pass every check, in 96-100% of the
+  corpus's claims. A disagreement the alignment cannot settle (a poor local alignment, or
+  a few residues' difference) is reported UNRESOLVED rather than failed, so read those
+  lines: they are leads, not verdicts.
+- **A loss the extract reports is checked against a second alignment.** Where the PANTHER
+  family alignment says a residue is substituted or absent and a pairwise alignment of the
+  same two sequences puts an acceptable residue there, the position reads `DISPUTED`, with
+  `family_alignment_status` and the pairwise reading beside it. `DISPUTED` does not say the
+  residue is retained; it says the extract cannot tell you it is lost, so resolve it from
+  evidence of its own and say in `reason` which alignment you followed and why. Never quote
+  a `DISPUTED` position as evidence of residue loss. This exists because PANTHER aligns the
+  C-terminal insertion of the active kinase SMG1 against the other PIKKs' kinase domain, so
+  the extract read all five of its curated catalytic positions as substituted, for a kinase
+  whose own notes give the intact `2335-DRHLDN-2340` loop and whose D2335A mutant is the
+  evidence that the residue is there and does the work.
 - In a family review, a node assessment that disputes a placement (`TOO_DEEP`,
   `WRONG_NODE`, `NEEDS_PRUNING`, `LOSS_CONTRADICTED`, `LOSS_TOO_BROAD`) quotes the node's
   `summary` from `<PTHR>-tree-nodes.yaml` (`just phylo-family <PTHR>`).
@@ -693,6 +713,39 @@ ancestral node, so request each change separately.
 `just export-paint-change-requests` turns these rows into one Markdown change request per
 family in `reports/paint-change-requests/` (generated and git-ignored; do not commit), and
 fails if a family asks for incompatible changes to one PAINT row.
+
+**A residue site's control has to be looking at the site.** `control_position` is in the
+control protein's own numbering, so it is not the anchor's number: copying the anchor's
+figure points the control at an unrelated residue, and a negative control that then
+happens to carry something else looks like evidence of loss. `family_residue_validator`
+aligns each control with the site's anchor and fails a control whose declared position is
+credibly elsewhere (`CONTROL_CORRESPONDENCE`); a site the alignment cannot place in that
+protein at all — a short tail motif, a SOCS box — is reported UNRESOLVED, which is a real
+situation and not an error. The four controls that already failed when the check landed
+are listed in `conf/residue_control_baseline.yaml`, which only shrinks
+(`just residue-control-baseline --prune-control-baseline`); never add to it.
+
+**On a site with more than one position, report them all.** `control_position` states one
+position and cannot say which of the site's positions it is, so the residue can only be
+judged against the site's expected residues pooled over every position — sound where the
+site expects the same residue throughout, and not where it does not. Use `site_residues`
+instead: one entry per position, each naming the `anchor_position` it answers for and the
+position and residue in the control's own numbering. Each entry's pairing is
+correspondence-checked in its own right, which the shorthand cannot be: it names the
+anchor position, so the alignment is asked about *that* position rather than whichever
+one lands nearest. The two kinds of control are then
+held to what each claims: a positive control to every position (a conjunctive site is not
+had in part), a negative control to losing any one of them. Positions a positive control
+does not declare are read off the alignment and reported (`CONTROL_SITE_COVERAGE`), never
+failed — one alignment cannot condemn a curated control, so check the position yourself
+and promote it to a `site_residues` entry.
+
+**A negative control whose region is gone says so.** `site_absent: true` is for a
+truncation, or a domain the protein does not have, where there is no position to declare;
+the alignment must then place none of the site's positions in that protein
+(`CONTROL_SITE_ABSENT`). A protein that does carry the site contradicts the claim; one
+whose region is there with other residues lacks the site for a different reason and is
+reported for restating. Not for a positive control, and not beside a declared position.
 
 ### Term-id validation: GOA ids are trusted, your `core_functions` ids are checked
 
