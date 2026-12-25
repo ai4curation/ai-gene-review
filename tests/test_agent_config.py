@@ -203,7 +203,7 @@ def test_managed_workflows_use_the_resolver_action():
 # the sets below may no longer describe the action —
 # test_claude_action_pin_matches_the_recorded_sets fails so the bump comes with
 # a refresh rather than silently invalidating both guards.
-CLAUDE_ACTION_PINNED_SHA = "be7b93b1907a4abad570368f3c74b6fe3807510b"
+CLAUDE_ACTION_PINNED_SHA = "4411a9e9b0283becf4b924f7bce360fd7756c78c"
 
 # Inputs declared by anthropics/claude-code-action at that SHA. Refresh with:
 #   gh api "/repos/anthropics/claude-code-action/contents/action.yml?ref=<sha>" \
@@ -215,7 +215,8 @@ CLAUDE_ACTION_PINNED_SHA = "be7b93b1907a4abad570368f3c74b6fe3807510b"
 # its prompt and claude.yml never applied its model, MCP servers or tool
 # allowlist, both for months, both green the whole time.
 CLAUDE_ACTION_V1_INPUTS = {
-    "additional_permissions", "allowed_bots", "allowed_non_write_users",
+    "additional_permissions", "allow_fork_prs", "allowed_bots",
+    "allowed_non_write_users",
     "anthropic_api_key", "anthropic_federation_rule_id", "anthropic_oidc_audience",
     "anthropic_organization_id", "anthropic_service_account_id",
     "anthropic_workspace_id", "assignee_trigger", "base_branch", "bot_id",
@@ -224,7 +225,8 @@ CLAUDE_ACTION_V1_INPUTS = {
     "display_report", "exclude_comments_by_actor", "github_token",
     "include_comments_by_actor", "include_fix_links", "label_trigger",
     "path_to_bun_executable", "path_to_claude_code_executable",
-    "plugin_marketplaces", "plugins", "prompt", "settings", "show_full_output",
+    "plugin_marketplaces", "plugins", "prompt", "restrict_untrusted_prs",
+    "settings", "show_full_output",
     "ssh_signing_key", "track_progress", "trigger_phrase", "use_bedrock",
     "use_commit_signing", "use_foundry", "use_sticky_comment", "use_vertex",
 }
@@ -233,7 +235,7 @@ CLAUDE_ACTION_V1_INPUTS = {
 # `${{ steps.<id>.outputs.result }}` were emitting an empty string, which is why
 # run reports go through .github/actions/agent-run-summary instead.
 CLAUDE_ACTION_V1_OUTPUTS = {
-    "branch_name", "execution_file", "github_token", "session_id",
+    "branch_name", "conclusion", "execution_file", "github_token", "session_id",
     "structured_output",
 }
 
