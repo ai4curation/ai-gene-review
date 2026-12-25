@@ -66,14 +66,20 @@ jobs:
       - name: Reject newly added gene review HTML
         run: bash .github/scripts/reject_added_review_html.sh
 
+      - name: Find the base of the PR merge commit
+        id: pr_base
+        if: github.event_name == 'pull_request'
+        run: echo "sha=$(git cat-file -p HEAD | awk '/^parent / && !p {p = $2} END {print p}')" >> "$GITHUB_OUTPUT"
+
       - name: Check for source changes
         uses: dorny/paths-filter@v4 # merge_group support requires >=4.0.1
         id: changes
         with:
-          # Required filtering must not depend on installation-wide API quota (#9257).
-          # Use Git with the event base and checked-out PR merge commit; merge_group
-          # already uses Git and retains its event-supplied comparison bounds.
+          # No token: required filtering must not depend on API quota (#9257). On PRs,
+          # compare with the base of the checked-out merge commit, because the event's
+          # base SHA can be behind it. `base` is empty, so ignored, on other events.
           token: ''
+          base: ${{ steps.pr_base.outputs.sha }}
           list-files: shell
           filters: .github/ci-path-filters.yaml
 
