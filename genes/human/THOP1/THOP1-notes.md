@@ -1,0 +1,3 @@
+# THOP1 literature notes
+
+Human cortical cDNA expressed in HEK293 cells produced an enzyme capable of cleaving a short synthetic peptide derived from the amyloid precursor protein sequence. This assay establishes proteolysis on an isolated peptide. The human THOP1 structure places the catalytic site in a deep channel that constrains substrate access and supports comparison with its paralog neurolysin. Evidence for processing an intact physiological substrate requires a separate assay. [Human expression and peptide assay](https://pubmed.ncbi.nlm.nih.gov/7639763/) · [Human THOP1 structure](https://pubmed.ncbi.nlm.nih.gov/14998993/)

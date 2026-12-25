@@ -14,7 +14,9 @@ import sys
 import urllib.request
 from pathlib import Path
 
-TREEINFO = "https://pantherdb.org/services/oai/pantherdb/treeinfo?family={f}"
+# PANTHER 19.0 (the pinned release) is served from the archive host since 20.0;
+# keep in step with ai_gene_review.etl.panther_families.PANTHER_API_ROOT.
+TREEINFO = "https://archive.pantherdb.org/services/oai/pantherdb/treeinfo?family={f}"
 FAMILY = sys.argv[1]
 EXTRA = sys.argv[2:]
 FAMILY_DIR = Path(__file__).resolve().parent / FAMILY

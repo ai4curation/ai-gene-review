@@ -135,3 +135,25 @@ come from targeted EGFR and PDGFRB studies, not from broad discovery screens.
 Interaction evidence establishes specific physical association in the tested
 glioblastoma systems; signaling direction and physiological relevance require
 the separate perturbation evidence and remain model-bounded.
+
+## Re-review 2026-12-22 (PTHR45842 family pass)
+
+Re-review. The REMOVE of GO:0038023 is kept but now cites the tree, as validation
+requires: the IBD is at the root of the sibling tree PTHR24373
+[`file:human/LRIG2/LRIG2-phylo.yaml` "PAINT node PTN002809265 is the family root, a speciation node at Eukaryota, with 725 leaves in 37 species and 63 subfamilies"],
+with six paralogous seeds, and the adverse fact that LRIG2 lies inside the clade the
+seeds span is quoted and answered. The VISTA receptor evidence that overturned the LRIG1
+row is LRIG1-specific and was not tested here.
+
+BMP signalling added, with a deliberately narrow scope. Human LRIG2 enhanced BMP2 and
+BMP4 responses in LRIG-null fibroblasts
+[PMID:37603563 "expression of LRIG1, LRIG2, and LRIG3 enhanced the induction of Id1 when the cells were stimulated with BMP2 or BMP4"],
+but did not rescue the pooled defect in the earlier study of the same cells
+[PMID:33469151 "expression of LRIG1 or LRIG3 but not by expression of LRIG2"] and had no
+effect on BMP6, GDF7, BMP9 or BMP10. No receptor-binding term: the co-immunoprecipitations
+used LRIG1 and SMA-10.
+
+PMID:30885509 added for the urofacial-syndrome mechanism
+[PMID:30885509 "Mice homozygous for either Lrig2 or Hpse2 mutations had increased nerve density within the bladder body and decreased density around the outflow tract."].
+No GO process term is proposed from it: the phenotype is organism-level and the mediating
+LRIG2 activity in bladder nerves is unidentified.

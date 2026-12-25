@@ -1,5 +1,6 @@
 from pathlib import Path
 
+import pytest
 import yaml
 
 from ai_gene_review.validation.incoming_quote_dependencies import (
@@ -13,6 +14,7 @@ from ai_gene_review.validation.incoming_quote_dependencies import (
 )
 from ai_gene_review.validation.local_source_text import quote_digest
 from ai_gene_review.validation.quote_check import Outcome
+from ai_gene_review.validation.supporting_text import build_supporting_text_validator
 
 
 def _write_yaml(path: Path, data: dict) -> Path:
@@ -275,6 +277,72 @@ def test_deleted_publication_cache_is_not_refetched(tmp_path: Path, monkeypatch)
     issue = _only_quote_results(issues)[0]
     assert issue.result.outcome is Outcome.UNRESOLVED
     assert "deleted cache publications/PMID_1234.md" in issue.result.detail
+
+
+def _bundle(reference_id: str, *excerpts: str) -> str:
+    return yaml.safe_dump(
+        {"reference_id": reference_id, "excerpts": [{"text": text} for text in excerpts]}
+    )
+
+
+@pytest.mark.parametrize(
+    "stem,reference_id",
+    [("PMID_1234", "PMID:1234"), ("DOI_10.1096_a.25.1_supplement.7", "DOI:10.1096/a.25.1_supplement.7")],
+)
+@pytest.mark.parametrize("status", ["M", "D"])
+def test_signed_excerpt_change_rechecks_the_quotes_it_verified(
+    tmp_path: Path, monkeypatch, stem: str, reference_id: str, status: str
+):
+    """Editing or deleting a bundle rechecks its reference's quotes, and only those."""
+    quote = "A passage found only in the full text."
+    _write_text(
+        tmp_path / f"publications/{stem}.md",
+        f"---\nreference_id: {reference_id}\ntitle: A paper\ncontent_type: abstract_only\n---\n\nAbstract.\n",
+    )
+    bundle = _write_text(tmp_path / f"signed_excerpts/{stem}.yaml", _bundle(reference_id, quote))
+    citing = _write_yaml(
+        tmp_path / "genes/human/AAA/AAA-ai-review.yaml", _record(reference_id, quote)
+    )
+    unrelated = _write_yaml(
+        tmp_path / "genes/human/BBB/BBB-ai-review.yaml", _record("PMID:99", "never checked")
+    )
+
+    def fresh_validator(publications: Path):
+        """Build the real validator, reading this test's bundles, for each check."""
+        build_supporting_text_validator.cache_clear()  # a CI run starts cold
+        validator, publications = build_supporting_text_validator(publications)
+        validator.config.signed_excerpts_dir = tmp_path / "signed_excerpts"
+        return validator, publications
+
+    monkeypatch.setattr(
+        "ai_gene_review.validation.incoming_quote_dependencies.build_supporting_text_validator",
+        fresh_validator,
+    )
+
+    def check() -> list[IncomingQuoteResult]:
+        return _only_quote_results(
+            check_incoming_quotes(
+                [SourceChange(status, bundle.relative_to(tmp_path))],
+                project_root=tmp_path,
+                citing_files=[citing, unrelated],
+                baseline={},
+            )
+        )
+
+    assert check() == []
+    if status == "D":
+        bundle.unlink()
+    else:
+        bundle.write_text(_bundle(reference_id, "Another passage."), encoding="utf-8")
+    issues = check()
+    assert [(i.record_path, i.changed_source, i.result.outcome) for i in issues] == [
+        (
+            Path("genes/human/AAA/AAA-ai-review.yaml"),
+            Path(f"signed_excerpts/{stem}.yaml"),
+            Outcome.NOT_FOUND,
+        )
+    ]
+    assert issues[0].blocking
 
 
 def test_changed_snapshot_source_is_excluded(tmp_path: Path):
