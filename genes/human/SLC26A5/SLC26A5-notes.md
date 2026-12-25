@@ -270,11 +270,38 @@ OLS, so nothing in the pipeline verifies it. Response of
   release 2026-07-26.
 - QuickGO annotation search for the term with descendants: 0 annotations.
 
-Other ontology relations checked the same day on QuickGO: GO:0016328 lateral plasma
-membrane has ancestors plasma membrane, cell periphery and membrane only (it is not under
-GO:0016323); GO:0016323 basolateral plasma membrane is part_of GO:0009925 basal plasma
-membrane; GO:0042803 protein homodimerization activity is_a GO:0042802 identical protein
-binding; GO:0099129 is_a GO:0070252 actin-mediated cell contraction.
+### Receipts for the membrane-term relations (2026-12-25)
+
+Raw results, three sources, so the direction can be re-checked later:
+
+- QuickGO `/ontology/go/terms/GO:0016328/ancestors?relations=is_a,part_of`:
+  `['GO:0016328', 'GO:0016020', 'GO:0110165', 'GO:0005575', 'GO:0005886', 'GO:0071944']`
+  — lateral plasma membrane is not under GO:0016323.
+- QuickGO `/ontology/go/terms/GO:0016323/ancestors?relations=is_a,part_of`:
+  `['GO:0009925', 'GO:0045178', 'GO:0016020', 'GO:0098590', 'GO:0110165', 'GO:0005575', 'GO:0016323', 'GO:0005886', 'GO:0071944']`
+  — basal plasma membrane GO:0009925 is among the ancestors of basolateral.
+- QuickGO `/ontology/go/terms/GO:0016323/paths/GO:0009925?relations=is_a,part_of`:
+  `[('GO:0016323', 'part_of', 'GO:0009925')]`
+- QuickGO `/ontology/go/terms/GO:0016323/children`: none.
+  `/ontology/go/terms/GO:0009925/children`:
+  `[{'id': 'GO:0016323', 'name': 'basolateral plasma membrane', 'relation': 'part_of', 'hasChildren': False}]`
+- OLS4 `hierarchicalParents` of GO:0016323: GO:0009925 basal plasma membrane, GO:0098590
+  plasma membrane region; `parents` (is_a): GO:0098590 only. Of GO:0016328: GO:0005886
+  plasma membrane, GO:0110165.
+- Local GO snapshot (release 2026-07-26, `edge` table): GO:0016323 has
+  `BFO:0000050 GO:0009925` and `rdfs:subClassOf GO:0098590`; GO:0009925 has
+  `BFO:0000050 GO:0045178`; GO:0016328 has `BFO:0000050 GO:0005886`.
+
+So GO does assert basolateral part_of basal. That direction contradicts GO's own
+definitions (basolateral "includes the basal end and sides of the cell") and is recorded
+as a proposed ontology change. The reviewer of the PR argued the edge must run the other
+way; biologically that is right, and it is what GO should say, but it is not what GO says
+today. The basolateral rows are now accepted on the localisation evidence alone and the
+review no longer rests any decision on this edge.
+
+Also checked on QuickGO the same day: GO:0042803 protein homodimerization activity is_a
+GO:0042802 identical protein binding; GO:0099129 is_a GO:0070252 actin-mediated cell
+contraction.
 
 ### Curation gaps (not knowledge gaps)
 
