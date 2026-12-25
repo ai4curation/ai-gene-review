@@ -20,7 +20,8 @@ dismech entry for juvenile cataract-microcornea-renal glucosuria syndrome (MONDO
 - Own search: PubMed query `SLC16A12 OR MCT12 OR "monocarboxylate transporter 12"` (79 records,
   2026-12-25). The records that bear on the function of the gene product are PMID:18304496,
   PMID:20181839, PMID:21778275, PMID:23578822, PMID:26376857, PMID:29088427, PMID:31784090,
-  PMID:32249133, PMID:32781157, PMID:33459166, PMID:34075817, PMID:34921896, PMID:39792585,
+  PMID:32249133, PMID:32781157, PMID:33459166, PMID:34075817, PMID:34921896, PMID:35658878,
+  PMID:39792585,
   PMID:42866217 and PMID:41922264. The remainder are expression signatures (clear-cell renal
   carcinoma prognosis sets, DNA-methylation markers in gastric and oesophageal mucosa) or papers
   on other MCTs, and say nothing about what the protein does.
@@ -215,17 +216,34 @@ clone a 486-residue protein. Nucleotide naming of the family variant differs bet
 - Module: the creatine export step was added to `modules/creatine_phosphocreatine_system.yaml`
   next to SLC6A8 uptake.
 
-## Blood-brain barrier row (PMID:30280653)
+## Blood-brain barrier row (PMID:30280653) and the choroid plexus
 
-The cached copy of PMID:30280653 is flagged as full text but holds only the abstract, which does
-not mention the gene. The full text was read at PubMed Central (2026-12-25). MCT12 appears once,
-in the section on pericyte transporters, as a creatine transporter that pericytes express, with
-two rodent mural-cell transcriptome studies as the cited basis; the figure legend says that the
-polarity and direction of pericyte transporters are unknown. The paper does not say that MCT12
-moves creatine or anything else across the barrier. Because the sentence cannot be quoted from
-the cache, the row carries no `supporting_text`; its `reason` states what was read. The row is
-marked over-annotated and not removed, since an author statement about a barrier-associated cell
-does exist.
+The cached copy of PMID:30280653 has a full-text section, but the extraction is truncated: it
+stops after the introduction and does not mention the gene. The complete text was read at PubMed
+Central (2026-12-25). MCT12 appears once, in the section on pericyte transporters, as a creatine
+transporter that pericytes express, with two rodent mural-cell transcriptome studies as the cited
+basis; the figure legend says that the polarity and direction of pericyte transporters are
+unknown. The paper does not say that MCT12 moves creatine or anything else across the barrier.
+The sentence is recorded on the row as `supporting_text_fulltext` with an open
+`full_text_request`, because it cannot be validated against the truncated cache.
+
+The one study of MCT12 at a brain barrier concerns the blood-cerebrospinal fluid barrier, in rat
+(found late, on the PR reviewer's prompt to look for brain-barrier work by the same group):
+[PMID:35658878 "Immunohistochemical staining revealed that MCT12-derived signals merged with those
+of the marker protein at the apical membrane of CPxEpic, suggesting that MCT12 is localized on the
+apical membrane of CPxEpic"], [PMID:35658878 "Creatine release from TR-CSFB3 cells decreased
+following MCT12 knockdown"]. Choroid plexus epithelial cells take up guanidinoacetate from the
+cerebrospinal fluid, methylate it and release the creatine back through MCT12. This is the same
+producing-cell exit role as in liver and kidney, it is not transport across the blood-brain
+barrier, and it shows that the carrier is apical in this epithelium, so "basolateral" describes
+kidney and liver and not every polarised cell. No `NEW` row for transport across the
+blood-cerebrospinal fluid barrier (`GO:0150195`) is proposed: the data are rat only and describe
+release of a solute made in the barrier cell. The review of PMID:41922264 lists MCT12 among brain
+creatine efflux transporters; only its abstract could be read.
+
+The row stays marked over-annotated and not removed, since an author statement about a
+barrier-associated cell does exist. Human brain expression is very low by UniProt's curated
+tissue-specificity line.
 
 ## Co-review with the dismech entry
 
