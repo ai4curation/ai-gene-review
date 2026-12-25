@@ -16,7 +16,7 @@ The nearest bS1m atom to the modeled mRNA in 7QI4 is 26.21 Å away. The model an
 
 ## Historical names and the TAS citation
 
-The 2000 survey’s Table II compares six human proteins (S10, S14 and S22–S25). Table I also lists an earlier MRP-S26 identification. “Mammalian mitochondrial small subunit ribosomal proteins from six different classes of ribosomal proteins were identified.” [PMID:10938081](https://pubmed.ncbi.nlm.nih.gov/10938081/) The 2001 survey’s Table I pairs bovine P82928 with human Q9Y2Q9 under MRP-S35. Table IV, protein and species accessions — `MRP-S35 Q9Y2Q9 (NP_054737) AAF57671 CAA21611`. [PMID:11279123](https://pubmed.ncbi.nlm.nih.gov/11279123/) These accessions distinguish modern MRPS28 from modern MRPS35. The later study and human cryo-EM support retaining the small-subunit annotation and checking its original reference.
+The 2000 survey describes six classes of mammalian small-subunit proteins. “Mammalian mitochondrial small subunit ribosomal proteins from six different classes of ribosomal proteins were identified.” [PMID:10938081](https://pubmed.ncbi.nlm.nih.gov/10938081/) The 2001 survey’s Table I pairs bovine P82928 with human Q9Y2Q9 under MRP-S35. Table IV, protein and species accessions — `MRP-S35 Q9Y2Q9 (NP_054737) AAF57671 CAA21611`. [PMID:11279123](https://pubmed.ncbi.nlm.nih.gov/11279123/) These accessions distinguish modern MRPS28 from modern MRPS35. The later study and human cryo-EM support retaining the small-subunit annotation and checking its original reference.
 
 ## Organelle and membrane
 
