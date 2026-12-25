@@ -51,7 +51,7 @@ from collections import Counter
 from dataclasses import dataclass, field
 from functools import lru_cache
 from pathlib import Path
-from typing import Any, Sequence
+from typing import Any, NamedTuple, Sequence
 
 import yaml
 
@@ -64,6 +64,7 @@ from ai_gene_review.etl.panther_release import (
     embed_row,
     pairwise_alignment_stats,
 )
+from ai_gene_review.validation.residue_correspondence import WINDOW, align_pair
 
 ASPECT_CODE = {"molecular_function": "F", "biological_process": "P", "cellular_component": "C"}
 LOSS_CODES = ("IRD", "IKR")
@@ -674,6 +675,49 @@ def _summary(
     return " ".join(parts)
 
 
+#: Statuses that assert the target has lost the curated residue. Only these are
+#: cross-checked against a second alignment: a retained residue is not made more or
+#: less true by another alignment agreeing, and the positions that cannot be read at
+#: all are reported as such whatever any alignment says.
+LOSS_STATUSES = frozenset({"SUBSTITUTED", "ABSENT"})
+
+
+class PairwiseReading(NamedTuple):
+    """What a pairwise alignment puts opposite an anchor position."""
+
+    residue: str
+    position: int
+    identity: float
+
+
+def pairwise_reading(
+    anchor_sequence: str,
+    target_sequence: str,
+    position: int,
+    expected: list[str],
+    anchor_residue: str,
+) -> PairwiseReading | None:
+    """Read an anchor position off a pairwise alignment, when it contradicts a loss.
+
+    Returns what the pairwise alignment of the two full sequences puts opposite the
+    anchor position, but only when that residue is one the site accepts -- that is,
+    only when it contradicts the family alignment's verdict of loss. ``None`` means the
+    two alignments agree, or that the pairwise alignment has nothing to say.
+
+    Both sequences are the release's own, so the positions returned are in the same
+    numbering as the rest of the extract and no sequence has to be fetched.
+    """
+    pair = align_pair(anchor_sequence, target_sequence)
+    aligned = pair.position_of(position)
+    if aligned is None:
+        return None
+    residue = target_sequence[aligned - 1]
+    kept = residue in expected if expected else residue == anchor_residue
+    if not kept:
+        return None
+    return PairwiseReading(residue, aligned, pair.window_identity(position))
+
+
 def residue_sites(
     root: Path,
     family: str,
@@ -694,6 +738,31 @@ def residue_sites(
     stated position (another sequence version, or a mis-numbered site), ``NOT_ALIGNED``
     when the anchor residue lies in a stretch PANTHER left out of the alignment, and
     ``AMBIGUOUS`` when the anchor residue cannot be tied to one column.
+
+    **A loss is checked against a second alignment before it is asserted.** The family
+    alignment is one alignment and it can be the wrong one: PANTHER aligns the
+    C-terminal insertion of the active kinase SMG1 against the kinase domain of the
+    other PIKKs, and the extract therefore read five intact catalytic residues of SMG1
+    as substituted. So whenever the family alignment says ``SUBSTITUTED`` or ``ABSENT``,
+    a pairwise alignment of the same two sequences is consulted; if that puts a residue
+    the site accepts at the position, the status becomes ``DISPUTED``, the family
+    alignment's verdict is kept in ``family_alignment_status``, and the pairwise reading
+    and its local identity are recorded beside it. Over the corpus's committed extracts
+    that is 9 of 162 reported losses, in 5 genes.
+
+    A disagreement is reported whatever the local identity, because a poor local
+    alignment does not mean the pairwise reading is the wrong one; the identity is
+    recorded so a reader can weigh it, and the three disputes outside SMG1 sit at 0.29 to
+    0.33.
+
+    Both sequences are the release's own, which keeps this offline and keeps every
+    position in the extract's own numbering, but it also bounds what the second opinion
+    can see: where PANTHER's sequence for the *anchor* is not the one the family review
+    curated against, both alignments read a protein the site was not written for. PTHR46118
+    is the known case -- PANTHER's Q8NFV4 is 315 residues with Glu156 where UniProt's is
+    306 with Asp156 -- and there yeast EAT1 and IMO32 keep the charge-relay acid by
+    UniProt's own ACT_SITE features (Asp139, Glu176) while both alignments of the release
+    sequences report it substituted.
     """
     review = root / "interpro" / "panther" / family / f"{family}-review.yaml"
     tree = alignment.tree
@@ -723,9 +792,11 @@ def residue_sites(
             )
             out.append(entry)
             continue
+        target_sequence = alignment.sequence(target_an) or ""
         positions: list[dict[str, Any]] = []
         phrases: list[str] = []
         problems: list[str] = []
+        disputes: list[str] = []
         for residue in site.get("residues") or []:
             position = int(residue.get("position") or 0)
             expected = [str(x) for x in residue.get("expected") or []]
@@ -764,22 +835,47 @@ def residue_sites(
             if target_residue == "-":
                 item["target_residue"] = "-"
                 item["status"] = "ABSENT"
-                phrases.append(f"a gap at {lead}{anchor_residue}{position} (absent)")
-                continue
-            item["target_residue"] = target_residue
-            label = target_residue
-            if target_embedding is not None:
-                item["target_position"] = target_embedding[column][0]
-                label = f"{target_residue}{item['target_position']}"
-                if not target_embedding[column][1]:
-                    item["target_position_uncertain"] = True
-            kept = target_residue in expected if expected else target_residue == anchor_residue
-            item["status"] = "RETAINED" if kept else "SUBSTITUTED"
-            phrases.append(f"{label} at {lead}{anchor_residue}{position} ({item['status'].lower()})")
+                where = f"a gap at {lead}{anchor_residue}{position}"
+            else:
+                item["target_residue"] = target_residue
+                label = target_residue
+                if target_embedding is not None:
+                    item["target_position"] = target_embedding[column][0]
+                    label = f"{target_residue}{item['target_position']}"
+                    if not target_embedding[column][1]:
+                        item["target_position_uncertain"] = True
+                kept = target_residue in expected if expected else target_residue == anchor_residue
+                item["status"] = "RETAINED" if kept else "SUBSTITUTED"
+                where = f"{label} at {lead}{anchor_residue}{position}"
+            disputed = (
+                pairwise_reading(
+                    anchor_sequence, target_sequence, position, expected, anchor_residue
+                )
+                if item["status"] in LOSS_STATUSES
+                else None
+            )
+            if disputed is not None:
+                lost = "substitution" if item["status"] == "SUBSTITUTED" else "absence"
+                item["family_alignment_status"] = item["status"]
+                item["status"] = "DISPUTED"
+                item["pairwise_residue"] = disputed.residue
+                item["pairwise_position"] = disputed.position
+                item["pairwise_identity"] = _round(disputed.identity)
+                disputes.append(
+                    f"puts {disputed.residue}{disputed.position} at "
+                    f"{anchor_residue}{position} (identity {disputed.identity:.2f} in a "
+                    f"{2 * WINDOW + 1}-residue window), so the two alignments disagree "
+                    f"and the {lost} is not established for {gene}"
+                )
+            phrases.append(f"{where} ({item['status'].lower()})")
         entry["positions"] = positions
         sentences = []
         if phrases:
             sentences.append(f"in the PANTHER {release_name} family alignment {gene} has {_join(phrases)}.")
+        for dispute in disputes:
+            sentences.append(
+                f"A pairwise alignment of the same two sequences instead {dispute}."
+            )
         sentences += [f"{text}, so that position is not read for {gene}." for text in problems]
         entry["summary"] = f"{title}: " + (" ".join(sentences) if sentences else "no residue listed.")
         out.append(entry)

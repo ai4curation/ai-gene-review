@@ -1681,6 +1681,16 @@ sync-signed-excerpts source *args:
 lrv-upgrade-baseline *args:
     uv run python -m ai_gene_review.validation.lrv_upgrade_baseline {{args}}
 
+# Example: just residue-control-baseline --prune-control-baseline
+#          just residue-control-baseline interpro/panther/PTHR24173/PTHR24173-review.yaml
+# Measure or shrink conf/residue_control_baseline.yaml, the list of residue-site
+# controls whose declared position a pairwise alignment with the site's anchor
+# places elsewhere. With no arguments it reports; --prune-control-baseline drops
+# entries whose control now places correctly. The file only shrinks.
+[group('QC')]
+residue-control-baseline *args:
+    uv run python -m ai_gene_review.validation.family_residue_validator {{args}}
+
 # Example: just local-quote-baseline --prune
 #          just local-quote-baseline --report reports/local-quote-failures.yaml
 # Measure or shrink the baseline of known non-verbatim file:/Reactome: quotes

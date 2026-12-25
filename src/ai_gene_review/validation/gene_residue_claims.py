@@ -9,7 +9,7 @@ the target's position *and* residue. That redundancy is what lets most of it be 
 without an alignment -- each side is resolved directly against its own sequence -- and it
 means a wrong claim is contradicted by data rather than merely unsupported.
 
-Four checks:
+Five checks:
 
 ``check_anchor``
     The anchor protein really has that residue at that position.
@@ -18,14 +18,25 @@ Four checks:
     claimed accession matches the gene review's own ``id``, so a claim cannot quietly be
     about a different protein.
 ``check_internal_consistency``
-    ``LOST`` requires the target residue to differ from the anchor's, ``RETAINED`` requires
-    it to match. This is the check that would have caught the four intact-site claims found
-    in this repo (CASP12, LPA, AZIN1, HSPA13): each asserted loss while the residue was
-    still there.
+    ``LOST`` and ``SUBSTITUTED`` require the target residue to differ from the anchor's,
+    ``RETAINED`` requires it to match. This is the check that would have caught the four
+    intact-site claims found in this repo (CASP12, LPA, AZIN1, HSPA13): each asserted
+    loss while the residue was still there.
 ``check_site_ref``
     When the claim cites a family-level site, the site must exist in that family review and
     the anchor position must be one the site actually declares. This is what stops a gene
     review and a family review drifting apart silently.
+``check_correspondence``
+    The two positions are really the same site: a pairwise alignment of the two sequences
+    must put the anchor position opposite the claimed target position. This is the half
+    the others take on trust, and the half a ``LOST`` or ``SUBSTITUTED`` claim rests on --
+    such a claim states whatever residue the target happens to carry, so the identity
+    checks above cannot tell a well-placed claim from one reading the wrong part of the
+    protein. Measured over the 2,046 committed claims, moving a target position to another
+    position carrying the same residue left 96-98% of ``LOST`` and 100% of ``SUBSTITUTED``
+    claims passing every other check. See
+    :mod:`ai_gene_review.validation.residue_correspondence` for what a disagreement is
+    worth: only a credible, more-than-indel-sized one is a failure.
 
 Enforcement is forward-only by construction: ``residue_claims`` is optional, so the 900-odd
 existing reviews that make residue arguments in prose remain valid and are never
@@ -46,6 +57,7 @@ from ai_gene_review.validation.family_residue_validator import (
     SequenceCache,
     residue_position_accessions,
 )
+from ai_gene_review.validation.residue_correspondence import align_pair
 
 
 class ClaimOutcome(str, Enum):
@@ -139,6 +151,100 @@ def _check_position(
     )
 
 
+def check_correspondence(
+    claim: dict, gene_accession: str, cache: SequenceCache, gene: str, term: str
+) -> ClaimCheck:
+    """Check that an alignment puts the anchor and target positions opposite each other.
+
+    The outcomes, in the order they are decided:
+
+    * the target *is* the anchor protein -- a gene review may use its own sequence as
+      the anchor of a ``RETAINED`` claim -- so there is nothing to align;
+    * the alignment confirms the claimed position: PASS;
+    * no target position is claimed (the region is said to be absent): PASS when nothing
+      aligns to the anchor position, UNRESOLVED naming the residue that does;
+    * the alignment puts the anchor opposite a different position: FAIL when the local
+      alignment is credible and the discrepancy is bigger than a short gap explains,
+      otherwise UNRESOLVED stating both numbers.
+
+    A disagreement is never silent: UNRESOLVED carries the same numbers as FAIL, so the
+    reader can judge it. See :mod:`residue_correspondence` for the two tolerances.
+
+    A claim that states no target position is still about this gene's own protein, so
+    ``gene_accession`` supplies the sequence to align against.
+    """
+    anchor, target = claim["anchor"], claim.get("target")
+    anchor_pos = anchor["position"]
+    kind = "CORRESPONDENCE"
+    if target and target["accession"].split(":")[-1] == anchor["accession"].split(":")[-1]:
+        return ClaimCheck(
+            kind, gene, term,
+            f"target {target['accession']}:{target['position']} is the anchor itself, "
+            "so no alignment is needed",
+            ClaimOutcome.PASS if target["position"] == anchor_pos else ClaimOutcome.FAIL,
+        )
+    pair = align_pair(
+        cache.get(anchor["accession"]),
+        cache.get((target or {}).get("accession") or gene_accession),
+    )
+    aligned = pair.position_of(anchor_pos)
+    identity = pair.window_identity(anchor_pos)
+    where = (
+        f"anchor {anchor['accession']}:{anchor_pos} "
+        f"(local identity {identity:.2f} over +-10 residues)"
+    )
+
+    if target is None:
+        if aligned is None:
+            return ClaimCheck(
+                kind, gene, term,
+                f"{where} faces no residue in the target, as the claim says",
+                ClaimOutcome.PASS,
+            )
+        return ClaimCheck(
+            kind, gene, term,
+            f"{where} faces {pair.residue_of(anchor_pos)}{aligned} in the target, so a "
+            "target position could be stated; the claim gives none",
+            ClaimOutcome.UNRESOLVED,
+        )
+
+    claimed = target["position"]
+    if aligned == claimed:
+        return ClaimCheck(
+            kind, gene, term, f"{where} faces target position {claimed}, as claimed",
+            ClaimOutcome.PASS,
+        )
+    if aligned is None:
+        return ClaimCheck(
+            kind, gene, term,
+            f"{where} faces a gap, not target position {claimed}; the alignment does "
+            "not confirm the correspondence",
+            ClaimOutcome.UNRESOLVED,
+        )
+    disagreement = (
+        f"{where} faces target position {aligned}, not the claimed {claimed}"
+    )
+    if not pair.confident(anchor_pos):
+        return ClaimCheck(
+            kind, gene, term,
+            f"{disagreement}, but the local alignment is not credible, so it does not "
+            "settle which is right",
+            ClaimOutcome.UNRESOLVED,
+        )
+    if pair.explains_as_indel(claimed, aligned):
+        return ClaimCheck(
+            kind, gene, term,
+            f"{disagreement}; a short gap placed differently explains a discrepancy "
+            "this small, so it does not settle which is right",
+            ClaimOutcome.UNRESOLVED,
+        )
+    return ClaimCheck(
+        kind, gene, term,
+        f"{disagreement} -- the two positions are not the same site",
+        ClaimOutcome.FAIL,
+    )
+
+
 def check_claim(
     claim: dict,
     gene_accession: str,
@@ -196,6 +302,15 @@ def check_claim(
                     ClaimOutcome.FAIL,
                 )
             )
+        elif claim_type == "SUBSTITUTED" and same:
+            results.append(
+                ClaimCheck(
+                    "CLAIM_CONSISTENCY", gene, term,
+                    f"claim is SUBSTITUTED but anchor and target carry the same residue "
+                    f"({target_res}), so nothing was substituted",
+                    ClaimOutcome.FAIL,
+                )
+            )
         elif claim_type == "RETAINED" and not same:
             results.append(
                 ClaimCheck(
@@ -240,6 +355,14 @@ def check_claim(
             results.append(
                 ClaimCheck("SITE_REF", gene, term,
                            f"anchor position matches site {site_ref}", ClaimOutcome.PASS))
+
+    # Only worth aligning once both sides resolved: a claim whose anchor or target
+    # residue is not where it says already failed above, and the accession of an
+    # inactive entry has no sequence to align at all.
+    if anchor_res and (target_res or not target):
+        results.append(
+            check_correspondence(claim, gene_accession, cache, gene, term)
+        )
     return results
 
 

@@ -326,3 +326,181 @@ def test_residue_and_motif_positions_are_unioned(tmp_path):
         ],
     }))
     assert load_family_sites(tmp_path)["PANTHER:PTHR00002#mixed"] == {5, 20, 21, 22}
+
+
+# --------------------------------------------------------------------------
+# The correspondence itself: does the alignment put the two positions opposite
+# each other? Moving a committed claim's target position to another position
+# carrying the same residue left 96-98% of LOST and 100% of SUBSTITUTED claims
+# passing every other check, because those claims state whatever residue the
+# target happens to have and nothing looked at the alignment.
+# --------------------------------------------------------------------------
+
+#: A 60-residue anchor whose position 30 is its only cysteine, and a target in
+#: which that cysteine is a serine. Position 51 of the target is also a serine, so
+#: a claim naming 51 states a residue that is really there -- the shape of a
+#: mis-positioned claim that residue-identity checking cannot catch.
+LONG_ANCHOR = "MKALIVTGGSDWQYFNPREKMLNDEFGHIC" "KLMNPQRSTVWYMKALIVTGSDWQYFNPRE"
+LONG_TARGET = "MKALIVTGGSDWQYFNPREKMLNDEFGHIS" "KLMNPQRSTVWYMKALIVTGSDWQYFNPRE"
+ELSEWHERE = 51
+assert LONG_ANCHOR[29] == "C" and LONG_ANCHOR.count("C") == 1
+assert LONG_TARGET[29] == "S" and LONG_TARGET[ELSEWHERE - 1] == "S"
+
+LONG_CACHE = StubCache({
+    "ANCHOR9": LONG_ANCHOR,
+    "TARGET9": LONG_TARGET,
+    # A protein sharing only a 7-residue window with the anchor (positions 27-33
+    # of the anchor sit at 45-51 here, so the anchor's position 30 faces 48), plus
+    # a second cysteine at position 20. A claim naming 20 therefore states a
+    # residue that is really there, in a region no alignment can vouch for.
+    "FARAWAY": "Q" * 19 + "C" + "Q" * 24 + LONG_ANCHOR[26:33] + "Q" * 9,
+})
+assert len(LONG_CACHE.get("FARAWAY")) == 60
+assert LONG_CACHE.get("FARAWAY")[19] == "C"
+
+
+def _long_claim(t_pos, claim_type="LOST", target_acc="TARGET9"):
+    return {
+        "claim_type": claim_type,
+        "method": "MSA",
+        "anchor": {"accession": "UniProtKB:ANCHOR9", "position": 30, "residue": "C"},
+        "target": {"accession": f"UniProtKB:{target_acc}", "position": t_pos,
+                   "residue": "S"},
+    }
+
+
+def _correspondence(claim, cache=LONG_CACHE, target="UniProtKB:TARGET9"):
+    results = check_claim(claim, target, "G", "GO:1", cache)
+    return next(r for r in results if r.kind == "CORRESPONDENCE")
+
+
+def test_correspondence_confirms_a_well_placed_claim():
+    check = _correspondence(_long_claim(30))
+    assert check.outcome is ClaimOutcome.PASS
+    assert "faces target position 30" in check.detail
+
+
+def test_mispositioned_claim_is_contradicted_where_the_alignment_is_credible():
+    """The claimed residue is really at position 50, but 50 is not the anchor's site."""
+    check = _correspondence(_long_claim(ELSEWHERE))
+    assert check.outcome is ClaimOutcome.FAIL
+    assert f"faces target position 30, not the claimed {ELSEWHERE}" in check.detail
+
+
+def test_every_other_check_passes_the_mispositioned_claim():
+    """Without the correspondence check nothing contradicts it -- the measured gap."""
+    results = check_claim(
+        _long_claim(ELSEWHERE), "UniProtKB:TARGET9", "G", "GO:1", LONG_CACHE
+    )
+    others = [r for r in results if r.kind != "CORRESPONDENCE"]
+    assert [r.outcome for r in others] == [ClaimOutcome.PASS] * len(others)
+
+
+def test_an_indel_sized_discrepancy_is_reported_without_failing():
+    """Both real disagreements in the corpus are 3 residues in a mediocre region."""
+    check = _correspondence(_long_claim(33))
+    assert check.outcome is ClaimOutcome.UNRESOLVED
+    assert "a short gap" in check.detail
+
+
+def test_disagreement_in_a_poorly_aligned_region_is_unresolved():
+    """A pairwise alignment between distant proteins is often the thing that is wrong."""
+    claim = _long_claim(20, target_acc="FARAWAY")
+    claim["target"]["residue"] = "C"
+    claim["claim_type"] = "RETAINED"
+    check = _correspondence(claim, target="UniProtKB:FARAWAY")
+    assert check.outcome is ClaimOutcome.UNRESOLVED
+    assert "not credible" in check.detail
+
+
+def test_self_anchored_claim_needs_no_alignment():
+    """A RETAINED claim can use the gene's own protein as its own anchor."""
+    claim = {
+        "claim_type": "RETAINED", "method": "UNIPROT_FEATURE",
+        "anchor": {"accession": "UniProtKB:TARGET9", "position": 30, "residue": "S"},
+        "target": {"accession": "UniProtKB:TARGET9", "position": 30, "residue": "S"},
+    }
+    check = _correspondence(claim)
+    assert check.outcome is ClaimOutcome.PASS
+    assert "the anchor itself" in check.detail
+
+
+def test_claim_without_a_target_is_supported_when_nothing_aligns():
+    """"No residue aligns to that position" is checkable, and here it is true."""
+    claim = {
+        "claim_type": "LOST", "method": "MSA",
+        "anchor": {"accession": "UniProtKB:ANCHOR9", "position": 30, "residue": "C"},
+        "comment": "the region is absent from the target",
+    }
+    deleted = StubCache({"ANCHOR9": LONG_ANCHOR,
+                         "SHORT99": LONG_ANCHOR[:20] + LONG_ANCHOR[40:]})
+    check = _correspondence(claim, cache=deleted, target="UniProtKB:SHORT99")
+    assert check.outcome is ClaimOutcome.PASS
+    assert "no residue" in check.detail
+
+
+def test_claim_without_a_target_is_unresolved_when_a_residue_does_align():
+    """ALDH16A1 states no target deliberately although a residue sits in the column."""
+    claim = {
+        "claim_type": "LOST", "method": "MSA",
+        "anchor": {"accession": "UniProtKB:ANCHOR9", "position": 30, "residue": "C"},
+    }
+    check = _correspondence(claim, target="UniProtKB:TARGET9")
+    assert check.outcome is ClaimOutcome.UNRESOLVED
+    assert "S30" in check.detail
+
+
+def test_substituted_claim_with_an_identical_residue_is_caught():
+    """SUBSTITUTED says the residue differs; identical residues contradict it.
+
+    Regression: the consistency check tested LOST and RETAINED and let every
+    SUBSTITUTED claim through, so one asserting a substitution to the same residue
+    passed.
+    """
+    results = check_claim(
+        _claim("SUBSTITUTED", 3, "H", 3, "H", target_acc="TARGET2"),
+        "UniProtKB:TARGET2", "G", "GO:1", CACHE,
+    )
+    assert _outcomes(results, "CLAIM_CONSISTENCY") == [ClaimOutcome.FAIL]
+    msg = next(r.detail for r in results if r.kind == "CLAIM_CONSISTENCY")
+    assert "same residue" in msg
+
+
+@pytest.mark.integration
+def test_shifting_a_real_claim_is_caught(tmp_path):
+    """Move a committed claim's target to another position with the same residue."""
+    from ai_gene_review.validation.family_residue_validator import SequenceCache
+
+    cache = SequenceCache(Path(".cache/uniprot_seq"))
+    src = Path("genes/ANOGA/PGRPLC/PGRPLC-ai-review.yaml")
+    doc = yaml.safe_load(src.read_text())
+    claims = [
+        claim
+        for ann in doc["existing_annotations"]
+        for claim in (((ann.get("review") or {}).get("propagation_review") or {})
+                      .get("residue_claims") or [])
+    ]
+    assert claims, "the fixture review must carry residue claims"
+    moved = 0
+    for claim in claims:
+        target = claim["target"]
+        sequence = cache.get(target["accession"])
+        elsewhere = [
+            p for p, residue in enumerate(sequence, start=1)
+            if residue == target["residue"] and abs(p - target["position"]) > 5
+        ]
+        if not elsewhere:
+            continue
+        target["position"] = elsewhere[0]
+        moved += 1
+    assert moved, "no claim could be moved to another copy of its own residue"
+    bad = tmp_path / "moved-ai-review.yaml"
+    bad.write_text(yaml.safe_dump(doc))
+    results = validate_gene_residue_claims(
+        bad, cache, load_family_sites(Path("interpro/panther"))
+    )
+    contradicted = [
+        r for r in results
+        if r.kind == "CORRESPONDENCE" and r.outcome is ClaimOutcome.FAIL
+    ]
+    assert len(contradicted) == moved, [str(r) for r in results]

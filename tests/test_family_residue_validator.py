@@ -1207,3 +1207,202 @@ def test_any_tree_listing_satisfies_the_request(reference):
     }
     (result,) = check_node_tree_evidence(review)
     assert result.outcome.value == "PASS"
+
+
+# --- a control has to be checking the same site ----------------------------
+#
+# A control declares a position in its own numbering, and until now nothing
+# confirmed that position was the site at all. 49 of the 215 controls on
+# REQUIRED sites in this repo do not align to the site they control, and 13 of
+# those simply repeat one of the anchor's own position numbers -- all five
+# controls of PTHR24173#fem1_cdegron_pocket_aspartates are "residue 126".
+
+#: A 60-residue anchor whose position 30 is its only cysteine, plus relatives.
+CORR_ANCHOR = "MKALIVTGGSDWQYFNPREKMLNDEFGHIC" "KLMNPQRSTVWYMKALIVTGSDWQYFNPRE"
+#: Eight, so a control citing the anchor's own number is out by more than a short
+#: gap explains. The real cases are out by 38 to 95 residues.
+OFFSET = 8
+CORR_CACHE = StubCache({
+    "ANCH01": CORR_ANCHOR,
+    # Same protein with OFFSET extra N-terminal residues: the site sits at 38.
+    "POS001": "W" * OFFSET + CORR_ANCHOR,
+    # The cysteine replaced by serine, in register: a sound negative control.
+    "NEG001": CORR_ANCHOR[:29] + "S" + CORR_ANCHOR[30:],
+    # Likewise shifted, but the control cites the anchor's own number, not 38.
+    "COPIED": "W" * OFFSET + CORR_ANCHOR[:29] + "S" + CORR_ANCHOR[30:],
+    # Only the anchor's C-terminal third, so the site's position 30 is outside
+    # anything an alignment can place.
+    "UNREL1": CORR_ANCHOR[39:],
+})
+
+
+def _corr_review(pos_ctl, neg_ctl):
+    return {
+        "family_id": "PANTHER:PTHR00001",
+        "residue_sites": [{
+            "site_id": "s",
+            "anchor": {"id": "UniProtKB:ANCH01"},
+            "site_source": "UNIPROT_FEATURE",
+            "residues": [{"position": 30, "expected": ["C"]}],
+            "required_for": [{"term": {"id": "GO:1"}, "strength": "REQUIRED",
+                              "rationale": "t"}],
+            "positive_controls": pos_ctl,
+            "negative_controls": neg_ctl,
+        }],
+    }
+
+
+def _corr(pos_ctl, neg_ctl):
+    from ai_gene_review.validation.family_residue_validator import (
+        check_control_correspondence,
+    )
+
+    return check_control_correspondence(_corr_review(pos_ctl, neg_ctl), CORR_CACHE)
+
+
+POSITIVE = {"id": "UniProtKB:POS001", "control_position": 30 + OFFSET,
+            "control_residue": "C"}
+NEGATIVE = {"id": "UniProtKB:NEG001", "control_position": 30, "control_residue": "S"}
+
+
+def test_controls_that_align_to_the_site_pass():
+    results = _corr([POSITIVE], [NEGATIVE])
+    assert [r.outcome for r in results] == [Outcome.PASS, Outcome.PASS]
+    assert "anchor position 30" in results[0].message
+
+
+def test_a_control_citing_the_anchors_own_position_number_is_caught():
+    """The fem1 error: every control is "residue 126" because the anchor is."""
+    copied = {"id": "UniProtKB:COPIED", "control_position": 30, "control_residue": "S"}
+    results = _corr([POSITIVE], [copied])
+    failed = [r for r in results if r.outcome is Outcome.FAIL]
+    assert len(failed) == 1
+    assert f"aligns to position {30 + OFFSET}, not the declared 30" in failed[0].message
+
+
+def test_a_control_the_alignment_cannot_place_is_unresolved():
+    """An unalignable region is a real situation, not a curation error."""
+    unplaced = {"id": "UniProtKB:UNREL1", "control_position": 3, "control_residue": "M"}
+    results = _corr([POSITIVE], [unplaced])
+    unresolved = [r for r in results if r.outcome is Outcome.UNRESOLVED]
+    assert len(unresolved) == 1
+    assert "does not place" in unresolved[0].message
+
+
+def test_controls_without_a_declared_position_are_left_to_the_residue_check():
+    """check_controls already reports those as unchecked; no duplicate line here."""
+    assert _corr([{"id": "UniProtKB:POS001"}], [NEGATIVE]) == [
+        r for r in _corr([{"id": "UniProtKB:POS001"}], [NEGATIVE])
+        if r.accession != "UniProtKB:POS001"
+    ]
+
+
+def test_the_anchor_is_not_compared_with_itself():
+    """A control that is the anchor is tautological and check_controls says so."""
+    anchor_ctl = {"id": "UniProtKB:ANCH01", "control_position": 30,
+                  "control_residue": "C"}
+    assert not [r for r in _corr([anchor_ctl], [NEGATIVE])
+                if r.accession == "UniProtKB:ANCH01"]
+
+
+# --- the baseline of controls that already fail ----------------------------
+
+
+def _copied_control_review():
+    copied = {"id": "UniProtKB:COPIED", "control_position": 30, "control_residue": "S"}
+    return _corr_review([POSITIVE], [copied])
+
+
+def test_a_baselined_control_is_reported_but_does_not_fail(tmp_path):
+    from ai_gene_review.validation.family_residue_validator import (
+        apply_control_baseline,
+        check_control_correspondence,
+        load_control_baseline,
+        write_control_baseline,
+    )
+
+    raw = check_control_correspondence(_copied_control_review(), CORR_CACHE)
+    assert [r.outcome for r in raw].count(Outcome.FAIL) == 1
+
+    path = tmp_path / "baseline.yaml"
+    write_control_baseline(
+        {"PANTHER:PTHR00001#s": {"UniProtKB:COPIED:30"}}, path
+    )
+    baselined = apply_control_baseline(raw, load_control_baseline(path))
+    assert [r.outcome for r in baselined].count(Outcome.FAIL) == 0
+    downgraded = next(r for r in baselined if r.accession == "UniProtKB:COPIED")
+    assert downgraded.outcome is Outcome.UNRESOLVED
+    # The reason is kept, so a listed control is still legible as a problem.
+    assert "not the declared 30" in downgraded.message
+    assert "known pre-existing control" in downgraded.message
+
+
+def test_the_baseline_does_not_excuse_a_different_control(tmp_path):
+    """Listing one control must not silence the next one written beside it."""
+    from ai_gene_review.validation.family_residue_validator import (
+        apply_control_baseline,
+        check_control_correspondence,
+        load_control_baseline,
+        write_control_baseline,
+    )
+
+    path = tmp_path / "baseline.yaml"
+    write_control_baseline({"PANTHER:PTHR00001#s": {"UniProtKB:OTHER:30"}}, path)
+    results = apply_control_baseline(
+        check_control_correspondence(_copied_control_review(), CORR_CACHE),
+        load_control_baseline(path),
+    )
+    assert [r.outcome for r in results].count(Outcome.FAIL) == 1
+
+
+def test_the_baseline_round_trips(tmp_path):
+    from ai_gene_review.validation.family_residue_validator import (
+        load_control_baseline,
+        write_control_baseline,
+    )
+
+    path = tmp_path / "baseline.yaml"
+    entries = {"PANTHER:PTHR1#a": {"UniProtKB:P1:5", "UniProtKB:P2:9"},
+               "PANTHER:PTHR2#b": set()}
+    write_control_baseline(entries, path)
+    # A site whose controls all pass is dropped rather than written empty.
+    assert load_control_baseline(path) == {
+        "PANTHER:PTHR1#a": {"UniProtKB:P1:5", "UniProtKB:P2:9"}
+    }
+
+
+@pytest.mark.integration
+def test_the_committed_baseline_lists_only_controls_that_still_fail():
+    """A shrink-only file: every entry must still be a real failure."""
+    from ai_gene_review.validation.family_residue_validator import (
+        CONTROL_BASELINE_PATH,
+        SequenceCache,
+        check_control_correspondence,
+        control_baseline_key,
+        load_control_baseline,
+    )
+
+    baseline = load_control_baseline()
+    if not baseline:
+        pytest.skip(f"{CONTROL_BASELINE_PATH} is empty")
+    cache = SequenceCache(Path(".cache/uniprot_seq"))
+    failing: set[tuple[str, str]] = set()
+    for site in baseline:
+        family = site.split("#")[0].split(":")[-1]
+        review = yaml.safe_load(
+            Path(f"interpro/panther/{family}/{family}-review.yaml").read_text()
+        )
+        failing |= {
+            control_baseline_key(r)
+            for r in check_control_correspondence(review, cache)
+            if r.outcome is Outcome.FAIL
+        }
+    stale = {
+        (site, control)
+        for site, controls in baseline.items()
+        for control in controls
+    } - failing
+    assert not stale, (
+        f"{sorted(stale)} now place correctly; run "
+        "`just residue-control-baseline --prune-control-baseline`"
+    )

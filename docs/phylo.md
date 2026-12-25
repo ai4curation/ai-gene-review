@@ -90,7 +90,48 @@ For each family tree the gene's rows sit in:
   `SUBSTITUTED` or `ABSENT`. A position is not carried over when the anchor's PANTHER
   sequence does not hold the expected residue (`ANCHOR_MISMATCH`), when the anchor
   residue lies in a stretch PANTHER left out of the alignment (`NOT_ALIGNED`), or when it
-  cannot be tied to one column (`AMBIGUOUS`).
+  cannot be tied to one column (`AMBIGUOUS`). A loss the family alignment reports is
+  checked against a second alignment before it is asserted, and becomes `DISPUTED` when
+  the two disagree (see below).
+
+#### A loss is only asserted when two alignments agree
+
+The family alignment is one alignment, and on a protein whose domain order PANTHER has
+mis-modelled it is the wrong one. Human SMG1 is the clear case: PANTHER aligns its
+~1,165-residue C-terminal insertion against the kinase domain of the other PIKKs, so the
+extract read all five of its catalytic residues as substituted, for a kinase whose
+activity is established and whose own notes give the intact `2335-DRHLDN-2340` loop.
+
+So whenever the family alignment says `SUBSTITUTED` or `ABSENT`, a pairwise alignment of
+the same two PANTHER sequences is consulted (local, BLOSUM62, BLAST's gap costs — no
+sequence is fetched, so this stays offline). If that puts a residue the site accepts at
+the anchor position, the position becomes:
+
+```yaml
+    - {anchor_position: 2870, anchor_residue: D, expected: [D], role: general-base ...,
+       target_residue: E, target_position: 3491, status: DISPUTED,
+       family_alignment_status: SUBSTITUTED, pairwise_residue: D,
+       pairwise_position: 2335, pairwise_identity: 0.667}
+```
+
+and the site's `summary` says so, so a quoted summary carries the disagreement with it:
+
+> in the PANTHER 19.0 family alignment SMG1 has E3491 at anchor UniProtKB:Q13315 D2870
+> (disputed). A pairwise alignment of the same two sequences instead puts D2335 at D2870
+> (identity 0.67 in a 21-residue window), so the two alignments disagree and the
+> substitution is not established for SMG1.
+
+`DISPUTED` does not say the residue is retained; it says the extract cannot tell you that
+it is lost. Resolve it from evidence of its own — a curated feature, a structure, the
+paper — and say in the review which alignment you followed and why. A retained residue is
+never cross-checked: another alignment agreeing makes it no more true, and the positions
+that cannot be read at all are reported as such whatever any alignment says.
+
+The disagreement is reported whatever the local identity, because a poor local alignment
+does not mean the pairwise reading is the wrong one; the identity is recorded so a reader
+can weigh it. Over the committed extracts this marks 9 of 162 reported losses, in 5 genes
+(SMG1's five, the TM6 proton acceptor of ATP2C1, ATP2C2 and PMR1, and the charge-relay
+acid of worm abhd-11.1).
 
 Rows that cannot be placed (a node the release does not know, or no node at all) are
 listed under `unplaced_rows` with the reason.
@@ -152,7 +193,9 @@ cites (`id: file:<org>/<GENE>/<GENE>-phylo.yaml`).
 
 A residue argument ("lacks the catalytic residues") goes in
 `propagation_review.residue_claims`; `residue_sites` gives the positions to put there, with
-`method: MSA` and `alignment_release: "PANTHER 19.0"`.
+`method: MSA` and `alignment_release: "PANTHER 19.0"`. A `DISPUTED` position is not such a
+position: it says the extract cannot establish the loss, so a claim built on it is a claim
+built on an alignment this file itself contradicts.
 
 In a family review, a node assessment of `TOO_DEEP`, `WRONG_NODE`, `NEEDS_PRUNING`,
 `LOSS_CONTRADICTED` or `LOSS_TOO_BROAD` quotes the node's `summary` from
@@ -168,10 +211,15 @@ In a family review, a node assessment of `TOO_DEEP`, `WRONG_NODE`, `NEEDS_PRUNIN
 | `kept_under_paint_loss` | `just validate` (warning) | an IBA row is kept (`ACCEPT`, `KEEP_AS_NON_CORE`, `MODIFY`, `TOO_GENERAL`) although the extract says PAINT has removed the term on the path to the gene and not asserted it again below, and the row does not quote that sentence |
 | `missing_residue_evidence` | `just validate` (warning) | a propagated row is overruled as `PSEUDO_OR_SUBACTIVITY_LOSS` with neither `residue_claims` nor `residue_claims_not_applicable` |
 | `NODE_TREE_EVIDENCE` | `just validate-families` (UNRESOLVED) | a node assessment disputes a placement without quoting a tree listing |
+| `CORRESPONDENCE` | `just validate-families` (FAIL or UNRESOLVED) | a residue claim's anchor and target positions are not opposite each other in a pairwise alignment of the two sequences. FAIL when the local alignment is credible and the discrepancy is more than a short gap explains; UNRESOLVED, with the same numbers, when it is not |
+| `CONTROL_CORRESPONDENCE` | `just validate-families` (FAIL or UNRESOLVED) | a residue site's control declares a position that is not where the site's own positions align in that protein. UNRESOLVED when the alignment cannot place the site there at all. Pre-existing cases are listed in `conf/residue_control_baseline.yaml` |
 
-All six are advisory: they mark verdicts made without the tree, or without facing part of
+The first six are advisory: they mark verdicts made without the tree, or without facing part of
 it, not verdicts that are wrong. The two that read the extract say nothing for a gene
-that has none. A review row whose IBA has since been withdrawn from GOA is not asked for a quote:
+that has none. The last two are not advisory: they read sequences rather than verdicts, so a
+failure there is a statement contradicted by data. Both fall back to UNRESOLVED wherever the
+alignment cannot settle the question, which over the committed corpus is where every
+disagreement sits -- 9,862 claim checks pass, none fail, and 75 are unresolved. A review row whose IBA has since been withdrawn from GOA is not asked for a quote:
 the extract describes the rows of the current GOA file and has none for it. `projects/IBA_REVIEW/tree_evidence.py` joins every reviewed IBA row with its tree
 facts and lists the rows where the two pull apart
 (see [the IBA project](https://github.com/ai4curation/ai-gene-review/blob/main/projects/IBA_REVIEW.md)).
@@ -212,3 +260,12 @@ Run with `--residue-backlog`, it lists every row in the corpus that raises
   slice, so compare the two when a verdict turns on a single seed.
 - Genes outside the PANTHER reference proteomes are not leaves, so they have no
   placement; their rows are reported with the node description only.
+- The loss cross-check reads the release's own sequences, so it cannot see a site whose
+  *anchor* sequence PANTHER does not share with the family review. PTHR46118 is the known
+  case: PANTHER's Q8NFV4 is 315 residues with Glu156, UniProt's is 306 with Asp156, and the
+  site is pinned to the UniProt one. Yeast EAT1 and IMO32 keep the charge-relay acid there
+  by UniProt's own `ACT_SITE` features (Asp139, Glu176), but both alignments of the release
+  sequences report it substituted, so neither the extract nor the cross-check shows it. A
+  check comparing a site's pinned anchor sequence with the release's would catch this
+  class; `family_residue_validator` reports version drift against UniProt, not against
+  PANTHER.

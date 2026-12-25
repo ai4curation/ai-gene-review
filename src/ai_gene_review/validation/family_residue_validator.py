@@ -46,9 +46,10 @@ import sys
 import time
 import urllib.error
 import urllib.request
-from dataclasses import dataclass, field
-from typing import TYPE_CHECKING, Any, Callable, NamedTuple
+from dataclasses import dataclass, field, replace
 from enum import Enum
+from functools import lru_cache
+from typing import TYPE_CHECKING, Any, Callable, NamedTuple
 from pathlib import Path
 from typing import Iterable, Mapping
 
@@ -64,6 +65,11 @@ if TYPE_CHECKING:
     from ai_gene_review.etl.panther_families import MemberIndexGaps
 
 _YAML_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+#: Controls whose declared position the alignment contradicted when
+#: ``check_control_correspondence`` was introduced. Listed ones are reported
+#: UNRESOLVED instead of FAIL; the file only ever shrinks. See
+#: :func:`load_control_baseline`.
+CONTROL_BASELINE_PATH = Path("conf/residue_control_baseline.yaml")
 UNIPROT_JSON = "https://rest.uniprot.org/uniprotkb/{acc}.json"
 # Batch endpoint: one request returns many records. UniProt accepts at most 1,000
 # accessions per request and silently omits inactive ones; a page of results is
@@ -1448,6 +1454,211 @@ def check_controls(review: dict, cache: SequenceCache) -> list[ResidueCheck]:
     return results
 
 
+def check_control_correspondence(
+    review: dict, cache: SequenceCache
+) -> list[ResidueCheck]:
+    """Check that each control's declared position is really the site.
+
+    :func:`check_controls` resolves what residue a control carries at the position it
+    declares; it cannot tell whether that position *is* the site. A control that cites
+    the wrong position is the mislabelled control in a subtler form: it reports on some
+    other part of the protein, and a negative control that happens to carry a different
+    residue there then looks like evidence of loss.
+
+    The failure has a signature in this repo. Of the 215 controls on ``REQUIRED`` sites,
+    49 do not align to the site they control, and 13 of those simply repeat one of the
+    anchor's own position numbers -- all five negative controls of
+    ``PTHR24173#fem1_cdegron_pocket_aspartates`` are "residue 126", which is the anchor's
+    number for one of its two aspartates.
+
+    A control is compared with the site's anchor by pairwise alignment, and the outcome
+    follows :mod:`residue_correspondence`: PASS when the declared position is where one
+    of the site's positions lands, FAIL when it is credibly somewhere else by more than a
+    short gap explains, and UNRESOLVED when the alignment cannot place the site in this
+    protein at all -- which is a real situation for a short C-terminal motif or a SOCS
+    box, not a curation error.
+
+    Controls that declare no position are left to :func:`check_controls`, which reports
+    them as unchecked, and a control that *is* the anchor is left to its tautology check.
+    """
+    family = review.get("family_id", "?")
+    default_anchor = (review.get("reference_protein") or {}).get("id")
+    results: list[ResidueCheck] = []
+
+    for site in review.get("residue_sites") or []:
+        site_id = site.get("site_id", "?")
+        anchor = (site.get("anchor") or {}).get("id") or default_anchor
+        positions = [
+            r["position"] for r in (site.get("residues") or []) if r.get("position")
+        ]
+        if not anchor or not positions:
+            continue
+        for control in (site.get("positive_controls") or []) + (
+            site.get("negative_controls") or []
+        ):
+            if (
+                control.get("control_position") is None
+                or control.get("id") in {None, anchor}
+            ):
+                continue
+            results.append(
+                _check_one_control_correspondence(
+                    family, site_id, anchor, positions, control, cache
+                )
+            )
+    return results
+
+
+def control_baseline_key(check: ResidueCheck) -> tuple[str, str]:
+    """The baseline key of one control-correspondence result.
+
+    ``(<family_id>#<site_id>, <accession>:<declared position>)``.
+
+    >>> control_baseline_key(ResidueCheck("PANTHER:PTHR1", "s", "UniProtKB:P1", 126,
+    ...                                   [], None, Outcome.FAIL, "", "X"))
+    ('PANTHER:PTHR1#s', 'UniProtKB:P1:126')
+    """
+    return f"{check.family}#{check.site_id}", f"{check.accession}:{check.position}"
+
+
+@lru_cache(maxsize=4)
+def load_control_baseline(path: Path | None = None) -> dict[str, set[str]]:
+    """Read the control baseline: site key -> the controls listed under it.
+
+    Cached because every family review asks for it; the result is read-only, so
+    callers must not mutate it (``write_control_baseline`` builds a fresh mapping).
+
+    >>> load_control_baseline(Path("/nonexistent.yaml"))
+    {}
+    """
+    path = CONTROL_BASELINE_PATH if path is None else path
+    if not path.exists():
+        return {}
+    data = yaml.load(path.read_text(), Loader=_YAML_LOADER) or {}
+    return {str(k): set(v or []) for k, v in (data.get("entries") or {}).items()}
+
+
+def apply_control_baseline(
+    results: Iterable[ResidueCheck], baseline: Mapping[str, set[str]]
+) -> list[ResidueCheck]:
+    """Downgrade the control failures the baseline lists to UNRESOLVED.
+
+    The check is new, and four controls in the corpus already fail it. Each needs a
+    curator to decide what the control should say, so they are listed rather than
+    rewritten to whatever one pairwise alignment suggests -- deciding a residue from a
+    single alignment is the error this whole check exists to catch. Listing them keeps
+    them visible and lets a newly written control fail.
+    """
+    out: list[ResidueCheck] = []
+    for check in results:
+        site, control = control_baseline_key(check)
+        if (
+            check.kind == "CONTROL_CORRESPONDENCE"
+            and check.outcome is Outcome.FAIL
+            and control in baseline.get(site, set())
+        ):
+            check = replace(
+                check,
+                outcome=Outcome.UNRESOLVED,
+                message=(
+                    f"{check.message} [listed in {CONTROL_BASELINE_PATH}: a known "
+                    "pre-existing control awaiting a curator]"
+                ),
+            )
+        out.append(check)
+    return out
+
+
+def write_control_baseline(
+    entries: Mapping[str, set[str]], path: Path | None = None
+) -> None:
+    """Write the control baseline back, keeping only non-empty sites."""
+    path = CONTROL_BASELINE_PATH if path is None else path
+    header = (
+        "# Residue-site controls whose declared position a pairwise alignment with the\n"
+        "# site's anchor places somewhere else, as of the commit that introduced\n"
+        "# check_control_correspondence. Such a control reports on another part of the\n"
+        "# protein, so what it appears to show about the site is not evidence.\n"
+        "#\n"
+        "# Keyed by <family_id>#<site_id>, then <accession>:<declared position>.\n"
+        "# Listed controls are reported UNRESOLVED; any other such control is a FAIL.\n"
+        "# Each needs a curator to decide what the control should say, which is why they\n"
+        "# are listed rather than renumbered to whatever one alignment suggests.\n"
+        "# This file only ever shrinks:\n"
+        "#   just residue-control-baseline --prune-control-baseline\n"
+    )
+    body = yaml.safe_dump(
+        {"entries": {k: sorted(entries[k]) for k in sorted(entries) if entries[k]}},
+        sort_keys=False,
+        width=100,
+    )
+    path.write_text(header + body)
+
+
+def _check_one_control_correspondence(
+    family: str,
+    site_id: str,
+    anchor: str,
+    positions: list[int],
+    control: dict,
+    cache: SequenceCache,
+) -> ResidueCheck:
+    """Place one control's declared position against the site's own positions."""
+    from ai_gene_review.validation.residue_correspondence import align_pair
+
+    accession, declared = control["id"], control["control_position"]
+    try:
+        pair = align_pair(cache.get(anchor), cache.get(accession))
+    except InactiveEntryError as exc:
+        return ResidueCheck(
+            family, site_id, accession, declared, [], None, Outcome.FAIL,
+            f"control {exc.describe()}; replace or drop this control",
+            kind="CONTROL_CORRESPONDENCE",
+        )
+    aligned = {p: pair.position_of(p) for p in positions}
+    placed = {p: q for p, q in aligned.items() if q is not None}
+    if not placed:
+        return ResidueCheck(
+            family, site_id, accession, declared, [], None, Outcome.UNRESOLVED,
+            f"the alignment with anchor {anchor} does not place "
+            f"{'position' if len(positions) == 1 else 'any of positions'} "
+            f"{', '.join(str(p) for p in positions)} in this protein, so its declared "
+            f"position {declared} cannot be confirmed to be the site",
+            kind="CONTROL_CORRESPONDENCE",
+        )
+    if declared in placed.values():
+        matched = next(p for p, q in placed.items() if q == declared)
+        return ResidueCheck(
+            family, site_id, accession, declared, [], None, Outcome.PASS,
+            f"position {declared} is where anchor position {matched} aligns",
+            kind="CONTROL_CORRESPONDENCE",
+        )
+    nearest = min(placed, key=lambda p: abs(placed[p] - declared))
+    where = (
+        f"anchor position {nearest} aligns to position {placed[nearest]}, not the "
+        f"declared {declared}"
+    )
+    if not pair.confident(nearest):
+        return ResidueCheck(
+            family, site_id, accession, declared, [], None, Outcome.UNRESOLVED,
+            f"{where}, but the local alignment is not credible, so it does not settle "
+            "which position is the site",
+            kind="CONTROL_CORRESPONDENCE",
+        )
+    if pair.explains_as_indel(declared, placed[nearest]):
+        return ResidueCheck(
+            family, site_id, accession, declared, [], None, Outcome.UNRESOLVED,
+            f"{where}; a short gap placed differently explains a discrepancy this small, "
+            "so it does not settle which position is the site",
+            kind="CONTROL_CORRESPONDENCE",
+        )
+    return ResidueCheck(
+        family, site_id, accession, declared, [], None, Outcome.FAIL,
+        f"{where} -- this control reports on another part of the protein",
+        kind="CONTROL_CORRESPONDENCE",
+    )
+
+
 def _check_control_residue(  # noqa: PLR0911 - one branch per distinguishable outcome
     family: str,
     site_id: str,
@@ -1546,15 +1757,69 @@ def validate_family_review(
     paint_index = load_paint_index(panther_dir)
     labels, members, gaps, alternates = panther_artifacts(panther_dir)
     previous = previous_release(panther_dir)
-    return (
+    return apply_control_baseline(
         check_anchor_residues(review, cache)
         + check_controls(review, cache)
+        + check_control_correspondence(review, cache)
         + check_node_assessments(review, paint_index)
         + check_node_tree_evidence(review)
         + check_proposed_actions(review, lambda fam: load_family(fam, tree_cache_dir))
         + check_term_assessment_site_refs(review)
-        + check_panther_ids(review, labels, members, gaps, alternates, previous)
+        + check_panther_ids(review, labels, members, gaps, alternates, previous),
+        load_control_baseline(),
     )
+
+
+class ControlScan(NamedTuple):
+    """What a control-correspondence pass over some family reviews found.
+
+    ``failures`` is keyed as the baseline is, so the two compare directly; ``sites``
+    is every site the pass looked at, so pruning can leave untouched families alone.
+    """
+
+    failures: dict[str, set[str]]
+    sites: set[str]
+
+
+def control_failures(paths: Iterable[Path], cache_dir: Path) -> ControlScan:
+    """Scan ``paths`` for control-correspondence failures, before any baseline."""
+    cache = SequenceCache(cache_dir)
+    failures: dict[str, set[str]] = {}
+    sites: set[str] = set()
+    for path in paths:
+        review = yaml.load(path.read_text(), Loader=_YAML_LOADER) or {}
+        family = review.get("family_id")
+        sites |= {
+            f"{family}#{site.get('site_id')}"
+            for site in review.get("residue_sites") or []
+        }
+        for check in check_control_correspondence(review, cache):
+            if check.outcome is Outcome.FAIL:
+                site_key, control = control_baseline_key(check)
+                failures.setdefault(site_key, set()).add(control)
+    return ControlScan(failures, sites)
+
+
+def prune_control_baseline(paths: Iterable[Path], cache_dir: Path) -> int:
+    """Drop baseline entries whose control now places correctly; never add one.
+
+    Only the sites covered by ``paths`` are pruned, so running the validator over one
+    family cannot silently drop another family's entries. Returns how many were removed.
+    """
+    baseline = {k: set(v) for k, v in load_control_baseline().items()}
+    still_failing, scanned = control_failures(paths, cache_dir)
+    removed = 0
+    for site in list(baseline):
+        if site not in scanned:
+            continue
+        keep = baseline[site] & still_failing.get(site, set())
+        removed += len(baseline[site] - keep)
+        baseline[site] = keep
+    if removed:
+        write_control_baseline(baseline)
+        load_control_baseline.cache_clear()  # a later read must see the new file
+        print(f"Pruned {removed} control(s) from {CONTROL_BASELINE_PATH}")
+    return removed
 
 
 def summarize(results: Iterable[ResidueCheck]) -> dict[str, int]:
@@ -1587,6 +1852,12 @@ def main(argv: list[str] | None = None) -> int:
         "--tree-cache-dir", type=Path, default=Path(".cache/panther_trees"),
         help="Where PANTHER family trees (for proposed_action checks) are cached.",
     )
+    parser.add_argument(
+        "--prune-control-baseline", action="store_true",
+        help=f"Drop {CONTROL_BASELINE_PATH} entries whose control now places correctly "
+             "(never adds one), then report as usual. Only the sites of the scanned "
+             "files are pruned.",
+    )
     args = parser.parse_args(argv)
 
     paths = args.paths or sorted(Path("interpro/panther").glob("PTHR*/PTHR*-review.yaml"))
@@ -1603,6 +1874,9 @@ def main(argv: list[str] | None = None) -> int:
             yaml.load(path.read_text(), Loader=_YAML_LOADER) or {}
         )
     )
+
+    if args.prune_control_baseline:
+        prune_control_baseline(paths, args.cache_dir)
 
     all_results: list[ResidueCheck] = []
     for path in paths:
