@@ -181,6 +181,17 @@ def test_source_only_changes_validate_the_affected_review(tmp_path, source, stat
     ]
 
 
+def test_signed_excerpts_do_not_validate_every_gene():
+    """A per-paper bundle is rechecked by the ungated incoming-quote step, not validate-all."""
+    filters = yaml.safe_load((ROOT / ".github/ci-path-filters.yaml").read_text())
+    changed = "signed_excerpts/PMID_1234.yaml"
+    assert not any(fnmatch.fnmatchcase(changed, pattern) for pattern in filters["infra"])
+    steps = yaml.safe_load((ROOT / ".github/workflows/main.yaml").read_text())["jobs"]["test"]["steps"]
+    incoming = next(s for s in steps if s.get("name") == "Validate incoming local-source quotes")
+    assert "if" not in incoming
+    assert "just validate-incoming-quotes" in incoming["run"]
+
+
 def test_changed_sources_and_reviews_are_deduplicated(tmp_path):
     directory = tmp_path / "genes/human/FN1"
     directory.mkdir(parents=True)
