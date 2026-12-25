@@ -63,10 +63,18 @@ N-terminal helix and TnT.
 
 ## Placement of the two disease residues in UniProt
 
-- **Asp34** is the fourth calcium ligand position of loop I (28-39) and is a calcium ligand
-  in 1YTZ.
-- **Met79** is in the helix after loop II (D helix), is within 4.0 A of tirasemtiv in
-  7KAA, and is flanked by the TnI switch contact residues 80, 83, 84 and 85.
+- **Asp34** is loop position 7 of site I (28-39). In 1YTZ it coordinates the site I
+  calcium through its backbone carbonyl oxygen (2.51 A); its side-chain carboxylate is
+  4.58 A from the ion and is not a ligand. The carboxylate (OD2) is 2.58 A from the
+  side-chain hydroxyl (OG1) of Thr70, which is loop position 7 of site II (64-75). So the
+  Asp34 side chain links the two regulatory loops across the short sheet that pairs them;
+  a substitution here does not remove a carboxylate ligand, it removes that link. The
+  script reports this under `ca_ligand_atoms` and
+  `backbone_only_ligands_side_chain_partners`.
+- **Met79** is in the helix after loop II (D helix) and is within 4.0 A of tirasemtiv in
+  7KAA. It is not itself within 4.0 A of the TnI switch segment in 7KAA or 1YTZ; it is
+  flanked by the switch contact residues 80, 83, 84 and 85. It lines the calcium-opened
+  pocket and the drug site, so any effect on switch binding is indirect.
 
 ## Structure coverage
 

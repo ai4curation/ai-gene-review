@@ -347,11 +347,41 @@ def main():
         interface_1ytz[name] = {"partner_chain": ch, "human_positions": human,
                                 "partner_residues_author_numbering": ranges(pres)}
     ca_sites_1ytz = []
+    ca_atoms_1ytz = []
+    backbone_only = {}
     for c in [a for a in atoms if a["res"] == "CA" and a["group"] == "HETATM"]:
-        lig_res = sorted({(a["seq"], a["res"]) for a in tnc_atoms if a["el"] == "O" and dist(a, c) <= CA_CUTOFF})
+        lig_atoms = [a for a in tnc_atoms if a["el"] == "O" and dist(a, c) <= CA_CUTOFF]
+        lig_res = sorted({(a["seq"], a["res"]) for a in lig_atoms})
         if lig_res:
             ca_sites_1ytz.append(sorted(c2h[s] for s, _ in lig_res if s in c2h))
+            ca_atoms_1ytz.append(sorted(
+                [{"position": c2h[a["seq"]], "residue_in_1YTZ": a["res"], "atom": a["atom"],
+                  "kind": "backbone carbonyl" if a["atom"] == "O" else "side chain",
+                  "distance": round(dist(a, c), 2)} for a in lig_atoms if a["seq"] in c2h],
+                key=lambda x: (x["position"], x["atom"])))
+            for seq_id, _ in lig_res:
+                names = {a["atom"] for a in lig_atoms if a["seq"] == seq_id}
+                if names == {"O"} and seq_id in c2h:
+                    backbone_only[seq_id] = c
     ca_sites_1ytz.sort()
+    ca_atoms_1ytz.sort(key=lambda site: site[0]["position"])
+    # Residues that give only a backbone oxygen to Ca2+: where does the side chain point?
+    side_chain_partners = []
+    for seq_id, c in sorted(backbone_only.items()):
+        sc = [a for a in tnc_atoms if a["seq"] == seq_id and a["el"] in ("O", "N")
+              and a["atom"] not in ("N", "O", "OXT")]
+        if not sc:
+            continue
+        partners = sorted(
+            {(c2h[b["seq"]], b["res"], b["atom"], a["atom"], round(dist(a, b), 2))
+             for a in sc for b in tnc_atoms
+             if b["seq"] != seq_id and b["el"] in ("O", "N") and b["seq"] in c2h and dist(a, b) <= 3.2})
+        side_chain_partners.append({
+            "position": c2h[seq_id], "residue_in_1YTZ": sc[0]["res"],
+            "side_chain_to_ca_min_distance": round(min(dist(a, c) for a in sc), 2),
+            "polar_partners_within_3.2A": [
+                {"position": p, "residue_in_1YTZ": r, "atom": at, "from_atom": fa, "distance": d}
+                for p, r, at, fa, d in partners]})
     other_het = defaultdict(set)
     for h in [a for a in atoms if a["group"] == "HETATM" and a["res"] not in ("HOH", "CA")]:
         for a in tnc_atoms:
@@ -411,6 +441,8 @@ def main():
                                                      "chicken_length": len(chick), "human_length": L},
                               "interfaces": interface_1ytz,
                               "ca_ligand_positions_human": ca_sites_1ytz,
+                              "ca_ligand_atoms": ca_atoms_1ytz,
+                              "backbone_only_ligands_side_chain_partners": side_chain_partners,
                               "other_hetero_contacts_human": {k: sorted(v) for k, v in other_het.items()}},
         "structure_7KAA": {"ligands": lig_names, "ligand_contacts": lig_contacts,
                            "tni_switch_contacts": sw_contacts,

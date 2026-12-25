@@ -83,26 +83,42 @@ skeletal muscle fibres.
   replacing TnC in myofibers from healthy control subjects with recombinant, mutant
   TnC."] and [PMID:33755597 "the contractile dysfunction of myofibers from patients was
   repaired by replacing endogenous, mutant TnC with recombinant, wild-type TnC"].
-- Full text of PMID:33755597 (read on the publisher site, not in the cache): half-maximal
-  force needed about 3-fold more calcium in D34Y fibres and 2-fold more in M79I fibres;
-  maximal force of fast-twitch fibres was normal; no fibre atrophy; electron microscopy
-  and low-angle X-ray diffraction showed intact myofibrils and unchanged thin-filament
-  reflections; reconstituting patient fibres with a 50:50 mix of wild-type and mutant TnC
-  gave half the recovery for D34Y and none for M79I.
+- Full text of PMID:33755597 (read on the publisher site, not in the cache). In patient
+  fast-twitch fibres the calcium concentration for half-maximal force rose by 2.59 uM
+  (D34Y) and 1.35 uM (M79I) (Results text). The dismech partner session read Table 4,
+  which is an image in the copy I had: 1.81 uM in controls, 4.40 uM for D34Y (2.4-fold)
+  and 3.16 uM for M79I (1.75-fold); these agree with the differences in the text. The
+  Discussion rounds them to "3-fold" and "2-fold", which overstates both. In control
+  fibres reconstituted with recombinant protein the order reverses (80% more calcium for
+  D34Y, 137% more for M79I), so the alleles should not be ranked by severity. Maximal
+  force of fast-twitch fibres was normal, slow-twitch fibres were normal, there was no
+  fibre atrophy, and electron microscopy and low-angle X-ray diffraction showed intact
+  myofibrils and unchanged thin-filament reflections.
+- Dominance differs by allele. Reconstituting patient fibres with a 50:50 mix of
+  wild-type and mutant TnC gave about half of the full rescue for D34Y (dose-dependent)
+  and no rescue for M79I (dominant-negative-like).
 - The molecular explanation is from simulation, not measurement [PMID:33755597 "Molecular
   dynamics simulations suggested that the pathomechanisms by which the variants cause
   muscle disease include disruption of the binding sites for Ca2+ and for troponin I."].
   No calcium affinity or TnI binding measurement on the mutant proteins is reported.
-  My structural placement agrees with the simulation: Asp34 is a calcium ligand of site
-  I, and Met79 lines the pocket that takes the TnI switch segment and tirasemtiv.
+  My structural placement (see `TNNC2-bioinformatics/RESULTS.md`): Asp34 gives its
+  backbone carbonyl to the site I calcium and its side chain hydrogen-bonds Thr70 in the
+  site II loop, so D34Y breaks the link between the two regulatory loops and does not
+  delete a carboxylate ligand; Met79 lines the calcium-opened pocket and the tirasemtiv
+  site and is not in direct contact with the TnI switch segment. An earlier draft of
+  these notes called Asp34 "a calcium ligand" without saying which atom; the partner
+  session corrected that and the structure confirms the correction.
 - Recessive loss of function: one family, homozygous c.314+1G>C [PMID:40560134 "This
   variant induces a splicing defect that leads to a complete loss of the TNNC2
   physiological transcript."], with selective involvement of fast fibres [PMID:40560134
   "A muscle biopsy was performed and revealed atrophied type II fibers along with type I
   fibers hypertrophy on hematoxylin and eosin (HE) and ATPase staining."]. The parents
   are heterozygous and are not reported as affected, so loss of one copy is tolerated.
-  My inference (not stated by either paper): the dominant missense alleles act by
-  incorporating a poorly responding sensor into the filament, not by haploinsufficiency.
+  The paper itself argues against haploinsufficiency from the normal maximal force. The
+  dominant alleles act by incorporating a poorly responding sensor into the filament.
+  Population data from the partner session's gnomAD v4 query (not re-run here): pLI
+  0.0004, loss-of-function observed/expected 0.70 (0.46-1.09), c.314+1G>C seen once
+  heterozygous, no homozygous loss-of-function genotype.
 - Pharmacology: fast skeletal troponin activators act on this protein [PMID:22344294
   "CK-2017357 slows the rate of calcium release from troponin C and sensitizes muscle to
   calcium"]; the human structure places the drug at the TnC-TnI interface [PMID:33703886
@@ -169,3 +185,25 @@ skeletal muscle fibres.
 - What does complete absence of fast TnC do to the fast-fibre thin filament in humans:
   is TNNC1 incorporated in its place, and is the troponin complex stable without it? The
   recessive family shows type II atrophy, but protein-level data are missing.
+
+### Co-review with the dismech session (2026-12-25)
+
+- Agreed: core molecular functions (calcium ion sensor activity, troponin I binding),
+  location (troponin complex on the thin filament), cytosol and actin binding as
+  non-core, N-lobe regulatory against C-lobe structural, and the mechanism class
+  (incorporated hypomorphic or poison sensor, not haploinsufficiency).
+- Changed here after its review: the magnitudes, the per-allele dominance wording and
+  the description of Asp34 above; `RESULTS.md` and the feature-map script now report the
+  coordinating atom of every calcium ligand.
+- Changed there after this review's feature map: Met79 is described as a pocket and
+  drug-site residue, not as a direct TnI switch contact.
+- `regulation of skeletal muscle contraction by modulation of calcium ion sensitivity
+  of myofibril` (GO:0014723), which the disease entry uses for the disease state, is not
+  proposed for the gene. Its definition is a process that changes the calcium binding
+  affinity of the myofibril, and its only annotations are to protein kinase D1 (rat IMP,
+  mouse and human by transfer), a kinase that modifies the filament. TnC is the binding
+  site whose affinity is being modulated. Using the term for the disease state, where a
+  variant changes that affinity, is reasonable.
+- Not adopted: narrowing `skeletal muscle contraction` to the fast-twitch term on the
+  gene's rows (see the decisions above); the two sides agree the fast-twitch term is
+  correct for the disease node.
