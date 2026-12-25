@@ -208,3 +208,31 @@ proline-rich linker at 1130-1179.
   `tgfb_smad_signaling` module starts at the receptor and does not model
   latency, so LTBP4 was not added to it.
 - GO-CAMs: none contains LTBP4; nothing to review.
+
+### 2026-12-25, later: reconciliation with the dismech pathograph
+
+The paired session's pathograph agrees with this review on the gene node
+(adaptor activity absent at the microfibril, elastic fiber assembly decreased,
+TGF-beta as an alternative hypothesis with no direction asserted). It accepted
+my corrections on domain naming (the propeptide-binding 8-Cys is UniProt TB 3,
+the hybrid domain is TB 1), on not using the obsolete GO:0035583, on drawing
+failed alveolar septation with a TGF-beta2-dependent input, and on keeping the
+receptor-degradation report as unreplicated.
+
+It raised two points against this review, both checked in the full text of
+PMID:22829427 (now cached) and both taken up:
+
+- Fibulin-5 was normal in patient fibroblasts lacking LTBP4.
+  [PMID:22829427 "Fibroblasts from patient E.II-1 showed normal localization
+  of fibulin-5 to fibrillin-1 microfibrils (Supp. Figure S3), and fibulin-5
+  staining was normal in the other patients as well (data not shown)."] This
+  stands against the knockdown result of PMID:23382201 and is now stated on the
+  adaptor row and as a finding. Tropoelastin deposition was not examined in
+  those cultures, and fibulin-5 binds fibrillin-1 directly [PMID:19349279
+  "fibulin-2, fibulin-4, and fibulin-5 bind to residues contained within
+  EGF3/Hyb1"], so the adaptor claim is kept.
+- The disease is worse in the viscera than fibulin-5 deficiency.
+  [PMID:22829427 "diverticula are more severe and prevalent in LTBP4 deficient
+  patients, where they are found both in the gastrointestinal and genitourinary
+  tract and may progress to organ rupture"] Added as a knowledge gap: what
+  LTBP4 does beyond delivering fibulin-5.
