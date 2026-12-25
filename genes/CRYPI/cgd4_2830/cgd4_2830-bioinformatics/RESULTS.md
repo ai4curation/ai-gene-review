@@ -15,6 +15,17 @@ Local protein alignments use BLOSUM62 with gap open −10 and extension −0.5. 
 Q5CQY4 residues 41–44 (RPDI) align to yeast Q06287 residues 88–91 (RPDI).
 Q5CQY3 residues 52–55 (RPDI) align to yeast Q06287 residues 88–91 (RPDI).
 
+## RNA and methyl-donor pocket positions
+
+Yeast D90 corresponds to human D86. [PMID:21087996 "Asp 90, which is equivalent to Asp 86 that is mutated in Bowen–Conradi Syndrome, also plays a role by holding Arg 88 in place in the structure."]
+The donor-bound yeast structure identifies five backbone contacts. [PMID:18063569 "Six other hydrogen bonds are formed with the SAM moiety, all involving backbone atoms of Gly207, Gly212, Leu232, Ser228 and Tyr230."]
+D214, L232 and A237 were also tested by substitution. [PMID:18063569 "The mutations analyzed were D214R, L232D, L232S, A237D and A237R."]
+
+Q5CQY4 aligned sites (yeast→Iowa II): D90→D43, G207→G170, G212→N175, D214→S177, S228→S192, Y230→V194, L232→M196, A237→C201.
+Q5CQY3 aligned sites (yeast→Iowa II): D90→D54, G207→G178, G212→G183, D214→P185, S228→S199, Y230→Y201, L232→L203, A237→C208.
+
+These are sequence correspondences. A side-chain substitution at a backbone contact does not establish whether the backbone retains the donor interaction.
+
 Both Iowa II entries align across the same yeast Nep1 core. Each most closely matches a distinct C. hominis protein, supporting two paralogs.
 The two alignments overlap at 162 yeast residues. The alignments do not establish either native N terminus.
 

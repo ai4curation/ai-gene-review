@@ -12,9 +12,11 @@ Human Nep1 retains pseudouridine N1 methylation activity. [PMID:20047967 "The ps
 
 Human EMG1 is recruited to the nucleolus by a pre-ribosomal subcomplex. [PMID:27798105 "Here, we identify the pre-ribosomal factors NOP14, NOC4L and UTP14A as members of a nucleolar subcomplex that contains EMG1 and is required for its recruitment to nucleoli."] The location in Iowa II is an inference from processome membership. The endogenous distribution of Q5CQY3 remains unknown.
 
+The yeast crystal structure identifies five backbone contacts with SAM. [PMID:18063569 "Six other hydrogen bonds are formed with the SAM moiety, all involving backbone atoms of Gly207, Gly212, Leu232, Ser228 and Tyr230."] Q5CQY3 retains all five yeast backbone-contact residue identities. Conservation supports a donor-binding pocket, but its affinity and turnover remain unmeasured. Yeast Asp214 also varies across lineages. [PMID:18063569 "Although Asp214 is conserved in fungal Emg1 homologs, it is absent in mammals and Archaea."] [Aligned donor-pocket positions](../cgd4_2830/cgd4_2830-bioinformatics/RESULTS.md)
+
 ## Propagation and specificity
 
-PTN000973949 is a duplication node below the alveolate node PTN000290890. Its two reference children are P. falciparum genes. PAINT release 19.0 contains three ancestral gains at PTN000290839 and one processome gain at PTN000290840. No loss for these terms appears along the checked path to PTN000973949. The GOA nucleus row is present, but nucleus is not among these four explicit IBD gains. [PANTHER and PAINT records](../cgd4_2830/cgd4_2830-lineage.yaml)
+PTN000973949 is a duplication node below the alveolate node PTN000290890. Its only two reference descendants are P. falciparum genes. This raises the possibility of an overly narrow graft. Moving Q5CQY3 to the alveolate parent would preserve all four inherited terms. PAINT release 19.0 contains three ancestral gains at PTN000290839 and one processome gain at PTN000290840. No loss for these terms appears along the checked path to PTN000973949. The GOA nucleus row is present, but nucleus is not among these four explicit IBD gains. [PANTHER and PAINT records](../cgd4_2830/cgd4_2830-lineage.yaml)
 
 On 25 December 2026 QuickGO returned GO:0070038 (N3 methylation) as the sole child of GO:0070037 and did not return the editorial N1 term GO:7770167. The review uses the released parent and specifies N1 in prose. [QuickGO children](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO%3A0070037/children)
 

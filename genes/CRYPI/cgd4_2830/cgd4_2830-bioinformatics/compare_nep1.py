@@ -30,6 +30,7 @@ def main():
         "| --- | --- | --- | --- | --- |",
     ]
     loop_comparisons = []
+    pocket_comparisons = []
     best_hits = {}
     yeast_positions = {}
     for target in TARGETS:
@@ -46,6 +47,13 @@ def main():
             if reference == "Q06287":
                 positions = {j + 1: i + 1 for i, j in matches}
                 yeast_positions[target] = set(positions)
+                pocket = []
+                for residue in (90, 207, 212, 214, 228, 230, 232, 237):
+                    yeast_site = f"{seq[reference][residue-1]}{residue}"
+                    site = positions.get(residue)
+                    partner = f"{seq[target][site-1]}{site}" if site is not None else "gap"
+                    pocket.append(f"{yeast_site}→{partner}")
+                pocket_comparisons.append(f"{target} aligned sites (yeast→Iowa II): " + ", ".join(pocket) + ".")
                 if any(pos not in positions for pos in range(88, 92)):
                     loop_comparisons.append(f"{target} does not align across the full yeast 88–91 loop.")
                     continue
@@ -55,6 +63,16 @@ def main():
         if len(set(scores.values())) == len(scores):
             best_hits[target] = max(scores, key=scores.get)
     lines.extend(["", *loop_comparisons, ""])
+    lines.extend(["## RNA and methyl-donor pocket positions", "",
+                  'Yeast D90 corresponds to human D86. [PMID:21087996 "Asp 90, which is equivalent to Asp 86 '
+                  'that is mutated in Bowen–Conradi Syndrome, also plays a role by holding Arg 88 in place in the structure."]',
+                  'The donor-bound yeast structure identifies five backbone contacts. [PMID:18063569 "Six other hydrogen '
+                  'bonds are formed with the SAM moiety, all involving backbone atoms of Gly207, Gly212, Leu232, Ser228 and Tyr230."]',
+                  'D214, L232 and A237 were also tested by substitution. [PMID:18063569 "The mutations analyzed were '
+                  'D214R, L232D, L232S, A237D and A237R."]', "",
+                  *pocket_comparisons, "",
+                  "These are sequence correspondences. A side-chain substitution at a backbone contact does not "
+                  "establish whether the backbone retains the donor interaction.", ""])
     common = yeast_positions[TARGETS[0]] & yeast_positions[TARGETS[1]]
     if len(common) > len(yeast_positions[TARGETS[0]] | yeast_positions[TARGETS[1]]) / 2 and len(set(best_hits.values())) == 2:
         lines.append("Both Iowa II entries align across the same yeast Nep1 core. Each most closely matches a distinct "
