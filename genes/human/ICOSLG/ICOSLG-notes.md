@@ -107,8 +107,9 @@ ligand (ICOSL), a molecule required for Tfh cell generation."].
 - Icosl-deficient mice copy Icos-deficient mice [PMID:12833154 "Icosl(-/-) and Icos(-/-)
   mice had similar phenotypes and that ICOS-ICOSL costimulation modulated the early but not
   late phases of IgG1 affinity maturation."].
-- ICOSL on bystander and cognate B cells shapes Tfh-B cell contacts and germinal centre
-  selection [PMID:25317561 "ICOSL promotes an 'entangled' mode of TFH-B-cell interactions,
+- ICOSL on bystander B cells drives T cell entry into the follicle (PMID:23619696, see the
+  reconciliation section), and ICOSL on germinal centre B cells shapes Tfh-B cell contacts
+  and selection [PMID:25317561 "ICOSL promotes an 'entangled' mode of TFH-B-cell interactions,
   characterized by brief but extensive surface engagement, productive T-cell calcium
   spikes, and B-cell acquisition of CD40 signals."].
 - ICOS engagement triggers ADAM10 shedding of ICOSL from the B cell [PMID:28814605 "We
@@ -217,6 +218,55 @@ group, two of them on abstracts I could not read past.
 - N102 (sequon NVT) carries a modelled N-glycan in 6X4G and 6X4T but has no CARBOHYD
   feature in O75144 (feature map, "N-glycan built at").
 - Variant line for N219K says ER/Golgi retention; the paper shows Golgi co-localisation.
+
+## 2026-12-25 Reconciliation with the paired disease session
+
+The dismech session for ICOSL deficiency sent its pathograph (seven nodes) and I checked
+each against this review.
+
+Agreed without change: gene node as loss of receptor ligand activity (GO:0048018) because
+the protein is missing from the surface, not because the binding site is altered;
+intracellular retention with Golgi as the compartment; failed T cell costimulation
+(GO:0031295); endothelial transmigration as an emerging, single-study hypothesis; CD28,
+CTLA-4 and integrin binding left out on both sides; germinal centre formation and memory B
+cell differentiation carried by the downstream T/B-cell node and not as ICOSLG functions.
+Its independent structure computation on 6X4G/6X4T agrees with the feature map here
+(Asn219 buried, hydrogen-bonded to Ala136 O, Tyr164 O and the 220-222 backbone; ICOS
+interface all IgV).
+
+What the exchange changed in this review:
+
+- I had not read far enough into the methods of PMID:30498080. Rescue attempts are
+  reported as unsuccessful, data not shown [PMID:30498080 "stimulating cells with various
+  cytokines (e.g., GM-CSF; TNFα), or treating cells with inhibitors of protein degradation"]
+  (temperature shifts and proteasome, lysosome and aggresome inhibitors), so my suggested experiment, which proposed low temperature and chaperones as
+  if untested, was rewritten, and the question now says the data do not look like classical
+  ER retention.
+- Patient Tfh: [PMID:30498080 "Circulating total T follicular helper (Tfh) precursor cells
+  (CD4+ CXCR5+) were similar to healthy controls (HCs); however, the Tfh subtypes were
+  vastly different"]. The GO:0061470 row now says that human deficiency shows altered Tfh
+  help, not absence of Tfh cells. The disease side models the process as abnormal, not
+  decreased; I agree.
+- Missing paper: Xu et al. 2013 [PMID:23619696 "it requires ICOSL expression by follicular
+  bystander B cells, which do not present cognate antigen to T-helper cells but
+  collectively form an ICOS-engaging field"]. ICOSL on bystander B cells drives ICOS-
+  dependent T cell motility into the follicle, a role the authors separate from
+  costimulation. Added as a reference and as support for the Tfh row. It is mouse, so it
+  adds no human annotation.
+
+Where I did not follow the disease side:
+
+- It suggested proposing germinal centre formation or T-dependent humoral response as a
+  missing ICOSLG process. I keep these off the gene: the evidence is necessity (knockout,
+  patient), and the work is done by the T and B cells.
+- It carries GO:0032745 (IL-21) and GO:0032753 (IL-4) production on its Tfh node. This
+  review has the parent GO:0001817 on an IBA row, with the specific cytokines in the
+  reason. I did not add the children as NEW rows: they are readouts of the costimulatory
+  signal in a co-culture, measured as mRNA, and I count them under costimulation.
+
+The disease side also reports unpublished ClinVar alleles (two splice-site, P167S, T157P)
+and that Pro167 packs in the same cluster as Asn219. Variants are its concern; the
+per-residue table here lets them be placed.
 
 ## Curation follow-ups (not knowledge gaps)
 
