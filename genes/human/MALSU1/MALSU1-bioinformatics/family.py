@@ -33,6 +33,12 @@ def summarize(db):
     retained = root - bacteria - plastid
     if retained != euk - plastid or human not in retained:
         raise ValueError("Root and eukaryotic gains differ after the recorded losses")
+    arabidopsis, = (n for n in leaves if tree.leaf(n).accession == "Q9CAF9")
+    if tree.subfamily_of[arabidopsis] != "PTHR21043:SF0" or arabidopsis not in retained:
+        raise ValueError("Q9CAF9 is outside the expected retained SF0 scope")
+    print(f"Q9CAF9 ({tree.leaf(arabidopsis).organism}), leaf {tree.ptn_of[arabidopsis]}, "
+          f"{tree.subfamily_of[arabidopsis]}: inside PTN000471517, outside PTN004529980, "
+          f"among the {len(retained)} retained leaves.")
     print(f"PTN000471516: {len(root)} leaves. PTN000471562: {len(bacteria)} leaves. PTN004529980: {len(plastid)} leaves.")
     print(f"PTN000471517: {len(euk)} leaves. Both effective mitochondrial scopes contain {len(retained)} leaves, including Q96EH3.")
 
