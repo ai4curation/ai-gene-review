@@ -206,3 +206,12 @@ that carries the Casparian strip terms. SbCASP1 therefore receives only the plas
 the PTHR33573 root. The CASP signature check in
 `interpro/panther/PTHR36488/casp-signature-check.txt` finds two substitutions in SbCASP1, within the
 published limit for a CASP. See `interpro/panther/PTHR36488/PTHR36488-review.yaml`.
+
+## Core function scope, 2026-12-25
+
+The endodermal barrier's control of water and nutrient uptake was dropped from `core_functions`. It is a
+systems-level outcome of the Casparian strip, not something SbCASP1 does itself, and it has not been
+tested for this protein. The evidence is from relatives: [PMID:21593871 "belts of specialized cell wall
+material that generate an extracellular diffusion barrier"] and [PMID:36600916 "Our findings suggest that
+OsCASP1 could play an important role in nutrient homeostasis and adaptation to the growth environment"].
+It is now a suggested question.
