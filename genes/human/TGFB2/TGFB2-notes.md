@@ -77,3 +77,10 @@ TGFB1. The requirement data above make the co-receptor role especially well supp
   KEEP_AS_NON_CORE (pleiotropic downstream consequences of receptor-ligand signaling).
 - No IBA row is removed or over-annotated (phylo not run; per brief, do not overrule IBA without phylo), so
   no phylo evidence is required.
+
+## Ras and endocardial cushion development
+
+The human Ensembl IEA and BHF-UCL ISS rows for GO:0046580 both name mouse Tgfb2 (P27090). QuickGO links the mouse IMP for this term and the two signed cushion EMT terms to PMID:19161227.
+
+- The developmental sign changes with stage. The mutant explants support GO:1905007 at onset and GO:1905006 later. [PMID:19161227, abstract, “However, analysis of Tgfb2(-/-) AV explants at E9.5 and E10.5 indicated that EMT, but not cushion cell proliferation, was initially delayed but later remained persistent.”]
+- The Ras readout accompanies prolonged EMT. Its measurement in embryonic mouse heart does not establish that Ras mediates the explant phenotype. [PMID:19161227, Methods, “Protein lysates from individual hearts of E14.5 wild-type (N = 3) and Tgfb2−/− (N =3) mice were made.” Figure 5, “G,H: Representative western blots showing increased activated RAS (G) and unaltered total RAS (H) in Tgfb2−/− hearts.”]
