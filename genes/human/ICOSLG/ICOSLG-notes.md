@@ -231,8 +231,8 @@ intracellular retention with Golgi as the compartment; failed T cell costimulati
 CTLA-4 and integrin binding left out on both sides; germinal centre formation and memory B
 cell differentiation carried by the downstream T/B-cell node and not as ICOSLG functions.
 Its independent structure computation on 6X4G/6X4T agrees with the feature map here
-(Asn219 buried, hydrogen-bonded to Ala136 O, Tyr164 O and the 220-222 backbone; Asn219
-is not among the ICOS contacts).
+(Asn219 buried, hydrogen-bonded to Ala136 O, Tyr164 O and the 220-222 backbone; ICOS
+interface all IgV, see the review-round note below for how I briefly got this wrong).
 
 What the exchange changed in this review:
 
@@ -271,19 +271,41 @@ per-residue table here lets them be placed.
 ## 2026-12-25 Review round 1
 
 The automated reviewer found a statement contradicted by its own quote: I had written that
-the ICOS-contacting residues are in the IgV domain, over a contact list that ends with
-T188, F190 and V200, which are in the IgC2 domain (141-227). Corrected: 14 of the 17
-contacts within 4 A are IgV; three are IgC2, at the edge of the interface. The published
-description of the main interface (ICOS FG loop against strands C, C' and the CC', C'D
-loops) is all IgV, and Asn219 is not a contact either way. I had the three residues right
-in the brief to the disease session and wrong in the reference finding and in the
-reconciliation paragraph above.
+the ICOS-contacting residues are in the IgV domain, over a contact list of 17 residues that
+ended with T188, F190 and V200, which are in the IgC2 domain (141-227). I first corrected
+the statement to "14 of 17 IgV, three IgC2 at the edge of the interface".
+
+That correction was itself wrong, and the disease session caught it: its own 4 A list for
+the ICOS chain had only the 14 IgV residues. The cause was in my script. The neighbour
+search includes symmetry-related copies of the crystal, and I had not separated them, so
+contacts between ICOS-L and an ICOS molecule of a neighbouring complex in the lattice were
+counted as interface. Checked directly: T188, F190 and V200 touch ICOS Tyr106 and Phe108
+of a symmetry mate only (image index 1), and no ICOS atom of the complex in the asymmetric
+unit. `feature_map.py` now reports asymmetric-unit contacts and crystal-packing contacts
+separately. Result: all 14 ICOS contacts are IgV, which is what the paper describes and
+what the mutagenesis paper says ("solely by the IgV domain"). The same fix removed
+packing contacts from the prezalumab and VNAR lists and confined the variant-site
+environments to the asymmetric unit (the Asn219 hydrogen bonds are unchanged).
+
+The disease session suggested the three residues were nanobody contacts. T188 and F190
+are also within 4 A of the VNAR; V200 is not. The ICOS contacts I had listed for them
+were the symmetry mate, as above.
 
 The reviewer also thought GO:0031295 might be part_of GO:0042110 T cell activation. It is
 not: QuickGO (2026-12-25, is_a and part_of ancestors of GO:0031295) lists GO:0050870
 positive regulation of T cell activation and does not list GO:0042110. The MODIFY reason
 now records the check, and the T cell activation and Tfh differentiation reasons say why
 one moves to a regulation term and the other cannot.
+
+## 2026-12-25 OpenScientist
+
+One hypothesis job was submitted through `just gene-hypothesis-research openscientist human
+ICOSLG` on the one contested function a computation could bear on: integrin binding
+(GO:0005178) through the RGD at 93-95, scoped to conservation of the motif across
+orthologs and its exposure in 6X4G/6X4T. It never ran. The server queue held six or
+seven queued jobs and none running for the whole two hours; the local wrapper was stopped
+at its time limit and I cancelled the still-queued server job. No report exists and
+nothing in the review uses one. The question stays in `suggested_questions`.
 
 ## Curation follow-ups (not knowledge gaps)
 

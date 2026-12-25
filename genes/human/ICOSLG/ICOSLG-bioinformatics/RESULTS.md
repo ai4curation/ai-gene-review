@@ -78,9 +78,14 @@ X-RAY DIFFRACTION, 3.5 A. Entities: 1: Inducible T-cell costimulator (polymer); 
 Every mapped ICOS-L residue matches the UniProt sequence.
 
 * ICOS-L chain C (label B): 209 residues observed, 19-149,153-230; construct residues without coordinates: 150-152,231-248; N-glycan built at: N70, N102, N137, N173, N186, N225.
-  * contacts with ICOS protein (17): Y51, Y53, Q55, K60, V62, Y65, I67, Q69, N75, L114, L116, Q118, G121, F122, T188, F190, V200
-  * contacts with N-glycan on ICOS N110 (6): L116, F122, Q123, E124, V125, M193
-  * contacts with anti ICOS-L VHH domain VNAR (23): D46, L47, N48, E58, P68, Q69, R79, P88, L92, P105, Q106, E108, Q109, Y164, R166, T188, V189, F190, L191, M193, G195, Y197, D198
+  * contacts with ICOS protein (14): Y51, Y53, Q55, K60, V62, Y65, I67, Q69, N75, L114, L116, Q118, G121, F122
+  * contacts with ICOS protein [symmetry mate: crystal packing] (3): T188, F190, V200
+  * contacts with ICOSL (same chain) [symmetry mate: crystal packing] (9): E22, N102, E153, D181, A183, L184, R204, I205, A206
+  * contacts with N-glycan on ICOS N110 (5): L116, F122, Q123, E124, V125
+  * contacts with N-glycan on ICOS N110 [symmetry mate: crystal packing] (1): M193
+  * contacts with N-glycan on ICOSL [symmetry mate: crystal packing] (5): E22, E129, Y170, E218, V220
+  * contacts with anti ICOS-L VHH domain VNAR (16): E58, R79, P105, Q106, E108, Q109, Y164, R166, T188, V189, F190, L191, M193, G195, Y197, D198
+  * contacts with anti ICOS-L VHH domain VNAR [symmetry mate: crystal packing] (7): D46, L47, N48, P68, Q69, P88, L92
 
 ### PDB 6X4T: Crystal structure of ICOS-L in complex with Prezalumab and VNAR domain
 
@@ -90,17 +95,21 @@ Every mapped ICOS-L residue matches the UniProt sequence.
 
 * ICOS-L chain A (label A): 209 residues observed, 19-149,154-231; construct residues without coordinates: 150-153,232-248; N-glycan built at: N70, N102, N137, N173, N186, N225.
   * contacts with ICOSL (other copy) (11): D19, T20, Q21, E22, K23, E24, R26, Q223, Q224, N225, T227
-  * contacts with N-glycan on the other ICOSL copy (5): Q21, E22, K23, S36, A38
-  * contacts with Prezalumab Fab Heavy chain (39): E41, G42, S43, Y53, Q55, K60, Y65, S72, N75, N82, L85, M86, P88, A89, L92, R93, F101, H112, L114, L116, F122, Q123, E124, S127, T157, I161, N162, K174, T175, D176, N177, F190, N192, M193, D198, V199, V200, N212, Q231
+  * contacts with N-glycan on ICOSL (5): Q21, E22, K23, S36, A38
+  * contacts with Prezalumab Fab Heavy chain (30): E41, G42, S43, Y53, Q55, K60, Y65, S72, N75, N82, L85, M86, P88, A89, L92, R93, F101, H112, L114, L116, F122, Q123, E124, S127, K174, T175, D176, N177, N212, Q231
+  * contacts with Prezalumab Fab Heavy chain [symmetry mate: crystal packing] (9): T157, I161, N162, F190, N192, M193, D198, V199, V200
   * contacts with Prezalumab Fab Light chain (5): Q69, Q118, F122, A183, R194
-  * contacts with VNAR (14): P105, Q106, E108, Y164, R166, V189, F190, L191, N192, M193, G195, Y197, D198, R207
+  * contacts with VNAR (13): P105, Q106, E108, Y164, R166, V189, F190, L191, N192, M193, G195, Y197, D198
+  * contacts with VNAR [symmetry mate: crystal packing] (1): R207
   * contacts with unattached ligand GOL (5): L47, H66, S87, P88, R93
 * ICOS-L chain C (label C): 207 residues observed, 20-147,154-232; construct residues without coordinates: 19,148-153,233-248; N-glycan built at: N102, N137, N173, N186, N225.
   * contacts with ICOSL (other copy) (13): T20, Q21, E22, K23, E24, R26, I172, N177, Q223, Q224, N225, L226, T227
-  * contacts with N-glycan on the other ICOSL copy (3): Q21, E22, K23
-  * contacts with Prezalumab Fab Heavy chain (27): Y53, Q55, S59, K60, V62, Y65, S72, N75, V76, H112, L114, L116, F122, Q123, E124, S127, T157, I161, N162, T175, D176, N177, F190, N192, M193, D198, V200
+  * contacts with N-glycan on ICOSL (3): Q21, E22, K23
+  * contacts with Prezalumab Fab Heavy chain (19): Y53, Q55, S59, K60, V62, Y65, S72, N75, V76, H112, L114, L116, F122, Q123, E124, S127, T175, D176, N177
+  * contacts with Prezalumab Fab Heavy chain [symmetry mate: crystal packing] (8): T157, I161, N162, F190, N192, M193, D198, V200
   * contacts with Prezalumab Fab Light chain (5): E41, S43, Q69, Q118, F122
-  * contacts with VNAR (15): P105, Q106, E108, A145, Y164, R166, V189, F190, L191, N192, M193, G195, Y197, D198, T232
+  * contacts with VNAR (13): P105, Q106, E108, Y164, R166, V189, F190, L191, N192, M193, G195, Y197, D198
+  * contacts with VNAR [symmetry mate: crystal packing] (2): A145, T232
 
 ## AlphaFold model
 
@@ -126,7 +135,7 @@ AF-O75144-F1 (version 6), mean pLDDT 82.56.
 
 ## Limits
 
-* Contacts are geometric (heavy-atom distance) in crystal structures at 3.2-3.5 A resolution; they mark the interface, not binding energetics.
+* Contacts are geometric (heavy-atom distance) in crystal structures at 3.2-3.5 A resolution; they mark the interface, not binding energetics. Contacts with chains in the asymmetric unit are listed first; contacts that exist only with a symmetry-related copy are labelled crystal packing and are not part of the biological interface.
 * The transmembrane helix and tail are UniProt sequence-analysis predictions; no experimental structure covers residues after the construct end.
 * The variant-site environment describes the wild-type AlphaFold model and wild-type crystal chains; it is not a prediction of the effect of any substitution.
 * Binding sites for partners without a deposited complex (osteopontin, integrin alpha-v/beta-3, CD28, CTLA-4) are not computed here.

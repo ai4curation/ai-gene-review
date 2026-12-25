@@ -203,14 +203,18 @@ def analyse_structure(pdb_id: str, seq: str, cache: Path, cutoff: float) -> dict
                     for mark in ns.find_atoms(atom.pos, "\0", radius=cutoff):
                         cra = mark.to_cra(model)
                         other = cra.residue
-                        if cra.chain.name == chain.name and other.subchain == asym:
+                        if mark.image_idx == 0 and cra.chain.name == chain.name and other.subchain == asym:
                             continue
                         if other.name == "HOH":
                             continue
+                        # NeighborSearch also returns atoms of symmetry-related copies.
+                        # Those are crystal-packing contacts, not the complex in the
+                        # asymmetric unit, and are reported separately.
+                        packing = mark.image_idx != 0
                         ent = subchain_entity.get(other.subchain, "?")
                         edesc, etype = desc.get(ent, ("?", "?"))
                         if other.subchain in sifts.get(ACC, {}):
-                            partner = "ICOSL (other copy)"
+                            partner = "ICOSL (same chain)" if other.subchain == asym else "ICOSL (other copy)"
                         elif other.subchain in sifts.get(RECEPTOR_ACC, {}):
                             partner = "ICOS protein"
                         elif etype in ("branched", "non-polymer"):
@@ -220,7 +224,7 @@ def analyse_structure(pdb_id: str, seq: str, cache: Path, cutoff: float) -> dict
                                 partner = f"unattached ligand {other.name}"
                             else:
                                 osub, olabel = chain_subchain_of_res.get(owner, (None, None))
-                                if osub == asym:
+                                if osub == asym and mark.image_idx == 0:
                                     if aa == "N" and atom.name == "ND2" and atom.pos.dist(cra.atom.pos) < 1.8:
                                         glycan_sites.add(pos)
                                     continue  # the chain's own glycans are not an interface
@@ -228,11 +232,13 @@ def analyse_structure(pdb_id: str, seq: str, cache: Path, cutoff: float) -> dict
                                     rpos = sifts[RECEPTOR_ACC][osub]["map"].get(olabel)
                                     partner = f"N-glycan on ICOS N{rpos}"
                                 elif osub in sifts.get(ACC, {}):
-                                    partner = "N-glycan on the other ICOSL copy"
+                                    partner = "N-glycan on ICOSL"
                                 else:
                                     partner = "N-glycan on another chain"
                         else:
                             partner = f"{edesc}"
+                        if packing:
+                            partner += " [symmetry mate: crystal packing]"
                         contacts[partner][pos].add(f"{other.name}{other.seqid.num}")
         observed = sorted(set(observed))
         chain_out = {
@@ -300,6 +306,8 @@ def local_environment(st: gemmi.Structure, pos: int, seq: str, radius: float = 4
         if atom.name in backbone or atom.is_hydrogen():
             continue
         for mark in ns.find_atoms(atom.pos, "\0", radius=radius):
+            if mark.image_idx != 0:
+                continue
             cra = mark.to_cra(model)
             o = cra.residue
             if o.name not in THREE2ONE:
@@ -315,7 +323,7 @@ def local_environment(st: gemmi.Structure, pos: int, seq: str, radius: float = 4
     # crude burial: heavy atoms within 10 A of CB (CA for Gly)
     ref = res.find_atom("CB", "*") or res.find_atom("CA", "*")
     n10 = len({(m.to_cra(model).residue.seqid.num, m.to_cra(model).atom.name)
-               for m in ns.find_atoms(ref.pos, "\0", radius=10.0)}) if ref else None
+               for m in ns.find_atoms(ref.pos, "\0", radius=10.0) if m.image_idx == 0}) if ref else None
     return {"side_chain_neighbours_4A": sorted(neigh, key=lambda s: (not s[1:].isdigit(), int(re.sub(r"\D", "", s) or 0))),
             "polar_contacts_3.5A": sorted(set(hbonds)),
             "heavy_atoms_within_10A_of_CB": n10}
@@ -523,7 +531,9 @@ def write_results(o: dict, seq: str) -> None:
                      f"{af.get('heavy_atoms_within_10A_of_CB')}.")
     L.append("\n## Limits\n")
     L.append("* Contacts are geometric (heavy-atom distance) in crystal structures at 3.2-3.5 A resolution; "
-             "they mark the interface, not binding energetics.\n"
+             "they mark the interface, not binding energetics. Contacts with chains in the asymmetric unit are "
+             "listed first; contacts that exist only with a symmetry-related copy are labelled crystal packing "
+             "and are not part of the biological interface.\n"
              "* The transmembrane helix and tail are UniProt sequence-analysis predictions; no experimental "
              "structure covers residues after the construct end.\n"
              "* The variant-site environment describes the wild-type AlphaFold model and wild-type crystal "
