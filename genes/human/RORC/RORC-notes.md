@@ -257,11 +257,29 @@ those cells are present and antigen-responsive. Three attempts were made from th
    no report and nothing in its log.
 3. The same command again, harness-tracked. Recorded below when it resolves.
 
-Every run logs `WARNING - agentapi not found in PATH`, and `agentapi` is indeed absent from this
-container (the `cyberian` package that calls it is installed, the binary is not). The paired
-disease-curation session reports the identical failure mode from its own environment and recorded
-it the same way. Whether the missing binary is the cause or only a symptom of a server-side
-cancellation is not established from here.
+**Correction (same session, after the paired session challenged this paragraph).** This section
+first attributed the failures to a missing `agentapi` binary. That was wrong, and the reasoning
+behind it was lazy: every run does log `WARNING - agentapi not found in PATH`, and `agentapi` is
+indeed absent from this container, but the warning has nothing to do with the provider that
+failed. Checked in the installed package rather than inferred from the log: the string exists at
+exactly one place, `deep_research_client/providers/cyberian.py:139`, where the cyberian provider
+reports itself unavailable during provider-registry construction; the other two such messages
+(`claude_code.py`, `antigravity.py`) each name their own executable.
+`deep_research_client/providers/openscientist.py` contains no reference to agentapi or cyberian
+at all - it is an httpx client against the hosted OpenScientist API. So the warning fires on
+every run of any provider and says only that cyberian is unavailable here.
+
+What the evidence actually supports: attempt 1 reached the API and got `OpenScientist job
+cancelled: None`, which means a job existed to be cancelled, so the credential worked and the
+failure was server-side. Attempt 2 produced no report and no error. **The cause is not
+established**, and the agentapi warning should not be read as the reason.
+
+A second claim in the first version of this section was also wrong. It said the paired
+disease-curation session hit the same failure in its own environment, and treated that as a
+common factor across two independent environments. `get_session` reports
+`environment_id: env_01KAi4HJW7R2gdAGQ65JNELm` for both sessions: the same cloud environment,
+the same container image, the same missing binary. The two failures are one observation, not
+two, and nothing here is corroborated by repetition.
 
 This is recorded rather than passed over because a reader cannot otherwise distinguish a question
 nobody asked a model about from one where the attempt failed. No OpenScientist output informs any
