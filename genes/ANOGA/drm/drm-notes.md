@@ -6,6 +6,16 @@ Fly drm mutants lose normal epithelial rearrangement and patterning of the embry
 
 Fly leg-disc assays show joint-like invaginations with ectopic Drm and intact segmentation in drm mutant clones. A redundant contribution to joint morphogenesis is consistent with both observations. The mosquito UniProt entry makes the same inference by similarity. [Hao et al., PMID:14597202](https://pubmed.ncbi.nlm.nih.gov/14597202/).
 
-The three primary abstracts refer to Drosophila. A search for the mosquito accession or AGAP007974 found no locus-specific experimental paper. Both proposed process annotations use ISO with UniProtKB:Q9VQS6. The single source GOA row is nuclear localization derived from the UniProt location comment.
+The primary functional experiments cited here are in Drosophila. A search for the mosquito accession or AGAP007974 found no locus-specific experimental paper. The process and sequestering annotations use ISO with UniProtKB:Q9VQS6. The single source GOA row is nuclear localization derived from the UniProt location comment.
 
 Candidate PAINT request: evaluate GO:0048619 on the Drm ortholog branch using the fly mutant data. The mosquito record currently has no IBA. Resolve the Drm/Bowl paralogy before choosing an ancestral node; the evidence does not support assigning the process to all Odd-skipped-related proteins.
+
+## Protein sequestering and the donor sequence
+
+Hatini et al. found that fly Drm competes with Bowl for Lines and redistributes Lines to the cytoplasm. The physical separation of Lines from nuclear Bowl explains how Drm permits Bowl accumulation. GO:0140311 captures this experimentally demonstrated fly activity. Its transfer to mosquito Drm is an orthology inference. Nuclear localization of mosquito Drm is also inferred and does not establish where sequestration occurs. [Hatini et al., PMID:15769943](https://pubmed.ncbi.nlm.nih.gov/15769943/).
+
+An ungapped comparison of mosquito Q7PN68 and fly Q9VQS6 gives 72 identical residues across both 81-residue proteins, including 22 of 23 positions in the first zinc finger (26–48). The second, degenerate finger (55–75) has 17 of 21 positions identical. These counts use the reviewed UniProt sequences in their native numbering. [Mosquito Drm](https://www.uniprot.org/uniprotkb/Q7PN68/entry), [fly Drm](https://www.uniprot.org/uniprotkb/Q9VQS6/entry).
+
+The PANTHER 19.0 release tree for PTHR14196 contains neither accession, and neither locus occurs among its fly and Anopheles leaves. The shared SF0 signature on the UniProt records is therefore insufficient to place a PAINT gain. In particular, a branch containing the represented Bowl homologs must not be treated as the Drm branch. [PANTHER 19.0 release](https://data.pantherdb.org/ftp/downloads/TreeGrafter/PANTHER19.0_data.tar.gz).
+
+A 25 December 2026 Europe PMC title/abstract search for `AGAP007974 OR Q7PN68` returned zero records. Including `drumstick AND Anopheles` retrieved a worm study comparing insect sequences and an unrelated botanical study. Neither reported a functional assay of mosquito Drm.
