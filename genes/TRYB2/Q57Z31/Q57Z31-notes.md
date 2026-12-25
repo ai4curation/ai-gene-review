@@ -13,7 +13,7 @@ The deposited alignment assigns both H4 chains to Q57Z31. The following two reco
 6  2 8COM F 1 ? 99  ? Q57Z31 2   ? 100 ? 1   99
 ```
 
-In 8COM the H4 Arg75 NH2 atom in chain B lies 2.72 Å from DNA chain I DG −33 OP1. In chain F the H4 Lys77 NZ atom lies 2.38 Å from DNA chain I DG 27 OP1. These are Euclidean distances between modeled atoms in the deposited structure, using author residue numbers. The four `_atom_site` records below give the Cartesian coordinates in ångströms. [PDB 8COM, mmCIF](https://files.rcsb.org/download/8COM.cif.gz)
+In 8COM, Arg75 (Q57Z31 Arg76) in H4 chain B contacts DNA chain I DG −33 (NH2–OP1, 2.72 Å). Lys77 (Q57Z31 Lys78) in H4 chain F contacts DNA chain I DG 27 (NZ–OP1, 2.38 Å). These are Euclidean distances between modeled atoms in the deposited structure, using author residue numbers. The four `_atom_site` records below give the Cartesian coordinates in ångströms. [PDB 8COM, mmCIF](https://files.rcsb.org/download/8COM.cif.gz)
 
 ```text
 ATOM 1120  N NH2   . ARG B 2 75  ? 114.552 123.706 153.446 1.00 84.13  ? 75  ARG B NH2   1
@@ -25,6 +25,8 @@ ATOM 7278  O OP1   . DG  I 5 100 ? 152.152 103.989 120.353 1.00 113.74 ? 27  DG 
 ## Nuclear and extranuclear localization
 
 Antibodies to endogenous H4K4 revealed “a punctate pattern throughout the nucleus, excluding only the nucleolus (Fig. 2).” The staining cannot distinguish free H4 from H4 bound to chromatin. [PMID:18179414, Results](https://pmc.ncbi.nlm.nih.gov/articles/PMC2253726/)
+
+Endogenous H4 fractionation gave a different result from the N-tag imaging. “No unmodified or acetylated H4 could be detected in the cytoplasmic fraction, suggesting that H4 is very rapidly imported into the nucleus (Fig. 5).” The authors checked the separation with enolase and RNA polymerase I. [PMID:18179414, Results and Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC2253726/)
 
 GeneDB deposited two nucleoplasm rows, on 2016-08-14 and 2017-08-01. Neither row identifies a tagged locus. The GO definition excludes chromosomes from the nucleoplasm. [GO:0005654](https://www.ebi.ac.uk/QuickGO/term/GO:0005654)
 
