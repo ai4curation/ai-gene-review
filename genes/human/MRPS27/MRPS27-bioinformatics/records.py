@@ -151,6 +151,9 @@ def mappings(out):
                    for v in c["conditionValues"]):
                 out.writerow([rule, "condition set", index, json.dumps(branch, separators=(",", ":")),
                               "maps to", annotation["id"]])
+                conditions = {c["type"]: c["conditionValues"][0]["value"] for c in branch["conditions"]}
+                out.writerow(["ARBA source", f"{rule}, condition set {index}: FunFam {conditions['FunFam id']} "
+                              f"and {conditions['taxon']} map to {annotation['id']}."])
     atlas = fetch("https://www.proteinatlas.org/ENSG00000113048.json")
     if "Q92552" not in atlas["Uniprot"]:
         raise ValueError("Human Protein Atlas accession mismatch")
@@ -167,6 +170,23 @@ def mappings(out):
                 donors = [v["db"] + ":" + v["id"] for group in row["withFrom"] or [] for v in group["connectedXrefs"]]
                 out.writerow(["QuickGO", row["geneProductId"], row["qualifier"], row["goId"],
                               row["goEvidence"], row["reference"], *donors])
+
+    fly = fetch("https://rest.uniprot.org/uniprotkb/O77477.json")
+    crossref, = (x for x in fly["uniProtKBCrossReferences"] if x["database"] == "FlyBase")
+    symbol, = (v["value"] for v in crossref["properties"] if v["key"] == "GeneName")
+    out.writerow(["FlyBase", crossref["id"], symbol, fly["primaryAccession"]])
+
+    url = "https://www.ebi.ac.uk/QuickGO/services/annotation/search"
+    paper = "PMID:28714366"
+    annotations = fetch(url, reference=paper, limit=200)
+    if len(annotations["results"]) != annotations["numberOfHits"]:
+        raise ValueError("Incomplete annotation response for " + paper)
+    for row in sorted(annotations["results"], key=lambda item: (item["geneProductId"], item["goId"])):
+        out.writerow(["QuickGO by reference", paper, row["geneProductId"], row["qualifier"],
+                      row["goId"], row["goEvidence"]])
+    comparator = fetch(url, reference=paper, geneProductId="Q9Y3D9", limit=1)
+    out.writerow(["QuickGO by reference and accession", paper, "UniProtKB:Q9Y3D9",
+                  "matching annotations", comparator["numberOfHits"]])
 
 
 if __name__ == "__main__":

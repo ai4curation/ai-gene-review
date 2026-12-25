@@ -15,7 +15,7 @@ def main():
     mapping.raise_for_status()
     proteins = mapping.json()["3j9m"]["UniProt"]
     entry, = proteins["Q92552"]["mappings"]
-    partners = {m["chain_id"]: accession for accession in ("Q9Y676", "P82914", "P82930")
+    partners = {m["chain_id"]: accession for accession in ("Q9Y676", "P82914", "P82930", "P49406")
                 for m in proteins[accession]["mappings"]}
     response = requests.get("https://files.rcsb.org/download/3J9M.cif.gz", timeout=60)
     response.raise_for_status()
@@ -46,6 +46,8 @@ def main():
         xyz = [v for _, v in partner]
         distances, hits = tree.query(xyz)
         j = int(np.argmin(distances))
+        if partners.get(chain) == "P49406":
+            print(f"3J9M model 1: P49406 is {name}, author chain {chain}.")
         if chain in partners:
             protein_atom = " ".join(atoms[hits[j]][0])
             partner_atom = " ".join(partner[j][0])
