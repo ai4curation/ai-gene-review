@@ -23,3 +23,7 @@ The human screen that scored NOP10 used HeLa S3 cells stably overexpressing TERC
 ## Source mappings
 
 InterPro2GO maps both the Nop10 family and superfamily to the three broad terms. The four PAINT gains lie at the eukaryotic ancestor PTN000329686, above the alveolate graft PTN001779032. The yeast seed supplies primary evidence for rRNA and snRNA modification. The telomerase RNA binding gain has a human seed. Iowa II has no terminal IBA in the downloaded GOA. Its July 2026 TreeGrafter row for GO:1904874 cannot be reproduced from the published graft mapping immediately preceding that row or from the December mapping. The discrepancy is recorded for source review. [Source records](cgd1_530-mapping-evidence.yaml)
+
+### QuickGO annotation provenance
+
+The budding yeast donor Q6Q547 (SGD:S000007455) carries GO:0031118 from SGD (IMP, PMID:9843512), GO:0000454 from ComplexPortal (IDA, PMID:22085967), and GO:0031120 from SGD (IDA, PMID:15962000). These identifiers trace the donor records to the experiments quoted above. For A3FQB7, the QuickGO row dated 27 July 2026 records GO:1904874 as TreeGrafter IEA with PTN001779032. That row identifies the transfer being checked. [Original records](cgd1_530-mapping-evidence.yaml)
