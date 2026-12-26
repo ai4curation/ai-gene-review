@@ -93,3 +93,8 @@ secondary (KEEP_AS_NON_CORE-level) function.
 - GO:0005886 IBA and IEA: ACCEPT (5 TM helices; activity in membrane fraction; monoderm).
 - GO:0008654 IEA, GO:0006644 IEA: MODIFY to GO:0006654 phosphatidic acid biosynthetic process (PlsY catalyses the
   first acylation on the way to PA; precise process supported by knockouts).
+
+
+## 2026-12-24 — phosphatidic-acid module audit
+
+Audited the five existing machine-sourced annotation rows against cached primary evidence. Acyl-phosphate donor chemistry, membrane location and the bounded stereochemical uncertainty remain appropriate; no verdict change was needed. PR #9030 modifies the stereochemical knowledge gap and adds an explicitly unverified provider analysis; its quantitative model is not independent enzyme kinetics. Preserve that work and keep physiological G1P flux unresolved. No curated YAML rewrite was needed for this member.
