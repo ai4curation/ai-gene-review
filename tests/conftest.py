@@ -10,11 +10,13 @@ from pathlib import Path
 import pytest
 import vcr
 
+from ai_gene_review import render
 from ai_gene_review.tools import backfill_record_sections
 from ai_gene_review.validation import (
     local_source_text,
     quote_check,
     quote_truncation,
+    source_statement_defects,
     uniprot_quote_source,
 )
 from tests.frozen_repo import FROZEN_REPO
@@ -84,7 +86,7 @@ def frozen_local_sources(monkeypatch):
     """Resolve ``file:`` and ``Reactome:`` quote sources in the frozen repository.
 
     The quote checks default to the live checkout, where refetching a record would
-    change what a test reads. An explicit ``project_root`` is left alone.
+    change what a test reads. Any other ``project_root`` is left alone.
     """
     original = local_source_text.resolve_local_source
 
@@ -98,6 +100,8 @@ def frozen_local_sources(monkeypatch):
         backfill_record_sections,
         quote_check,
         quote_truncation,
+        render,
+        source_statement_defects,
         uniprot_quote_source,
     ):
         monkeypatch.setattr(module, "resolve_local_source", resolve)

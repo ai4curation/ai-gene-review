@@ -26,12 +26,11 @@ data/phase3_scope.yaml.
 
 Editing any of the 29 gene reviews, or any review named in data/phase3_scope.yaml,
 changes these figures, so re-run this script and commit the regenerated
-data/synthesis.yaml in the same change; CI fails until you do
-(tests/test_radical_sam_synthesis.py).
+data/synthesis.yaml. `--check` says whether it is current; CI does not run it.
 
 Run from the repository root:
     uv run python projects/RADICAL_SAM/rsam_synthesis.py
-    uv run python projects/RADICAL_SAM/rsam_synthesis.py --check   # CI: fail if stale
+    uv run python projects/RADICAL_SAM/rsam_synthesis.py --check   # exit 1 if stale
 
 Writes projects/RADICAL_SAM/data/synthesis.yaml and prints a short report.
 """
@@ -94,7 +93,8 @@ def frontmatter() -> dict:
 def load(symbol: str, orgs: list[str]):
     for org in orgs:
         p = ROOT / "genes" / org / symbol / f"{symbol}-ai-review.yaml"
-        if p.exists():
+        # Compare the stored name: a case-insensitive disk finds human/LIPA for lipA.
+        if p.exists() and p.name in {f.name for f in p.parent.iterdir()}:
             return org, yaml.safe_load(p.read_text())
     return None, None
 

@@ -1473,3 +1473,4 @@ CI and blocks the merge queue. Test the code on a small inline document or `tmp_
 or on a frozen copy in `tests/data/frozen_repo/` (`from tests.frozen_repo import
 FROZEN_REPO`). Tests over all live files are fine when every correct file must pass
 them (schema validity, for example) and they name no particular record or count.
+A check that a generated project file is current goes in `just check-project-drift`, not CI.
