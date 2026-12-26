@@ -30,7 +30,7 @@ Arabidopsis At2g44420 and At2g41760 distinguished Asn and Gln reporters in the y
 
 Mouse 3T3 fusion microscopy showed nuclear enrichment as well as proximal cytoplasmic signal. The complete passage was read in PMC85783, Discussion (vii), Figure 3B.
 - PMID:10805755 — “An NTAN1p-GFP fusion was enriched in the nucleus of transfected mouse 3T3 cells, in contrast to free GFP, which was uniformly distributed.”
-- PMID:10805755 — “NTAN1p-GFP was also present in the nucleus-proximal cytoplasm but was apparently much less abundant at the cells' periphery.”
+- PMID:10805755 — “NTAN1p-GFP was also present in the nucleus-proximal cytoplasm but was apparently much less abundant at the cells’ periphery.”
 
 Immunohistochemistry of primary human glioblastoma showed cytoplasmic protein. In the HPA image series the endogenous signal also includes nucleoplasm and, in two human cell lines, Golgi.
 - PMID:42652251 — “A total of sixty-one formalin-fixed paraffin-embedded specimens from patients with primary GBM were retrospectively collected from Renji Hospital, Shanghai Jiao Tong University.”
@@ -49,4 +49,4 @@ The MEOX2 and RIPK1 interactions came from different experiments. Pair-specific 
 
 All eleven imported GOA rows retain their qualifiers and individual WITH/FROM entities. Human HPA cell-line immunofluorescence supplies the additional Golgi observation. Nuclear localization does not establish nuclear catalysis. The mouse GFP fusion distributes across two locations and the pig liver preparation cannot resolve an organelle. No production GO-CAM activity for Q96AB6 was indexed.
 
-Manual literature review used the primary studies above. The configured Perplexity deep-research provider was unavailable. For PMID:10805755, the tracked cache contains the abstract; the full-text microscopy passages have verification requests.
+Manual literature review used the primary studies above. The configured Perplexity deep-research provider was unavailable. The two microscopy passages from PMID:10805755 are verified signed excerpts from Discussion (vii), p. 4146 of the [Caltech repository copy](https://authors.library.caltech.edu/6702/1/KWOmcb00.pdf).
