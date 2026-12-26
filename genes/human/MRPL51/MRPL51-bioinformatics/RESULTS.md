@@ -15,3 +15,5 @@ for name in matrix_location orthologs participants structure; do
     python "$d/$name.py" > "$d/$name.tsv"
 done
 ```
+
+The accession and localization script retrieves PDBe chain assignments, the Human Protein Atlas antibody observations, UniProt accessions and gene identifiers, both external2go mappings, and the alignment of each shorter sequence to the canonical protein. Run `python genes/human/MRPL51/MRPL51-bioinformatics/records.py` from the repository root to regenerate [records.tsv](records.tsv).
