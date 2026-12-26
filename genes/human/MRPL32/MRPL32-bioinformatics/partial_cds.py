@@ -29,6 +29,8 @@ print(
     "ENA",
     dna.id,
     cds.qualifiers["protein_id"][0],
+    dna.annotations["organism"],
+    cds.qualifiers["product"][0],
     cds.location,
     peptide,
     "Q9BYC8",
