@@ -142,7 +142,7 @@ post-translational stabilisation, not gene expression. So the essence is sound a
 is wrong: MODIFY to `GO:0061635`, which the gene already carries. (A lateral correction, not
 a refinement — `GO:0061635` is not a descendant of `GO:0010468`.)
 
-### `GO:0006890 retrograde vesicle-mediated transport, Golgi to ER` (NAS, PMID:11884415) → REMOVE
+### `GO:0006890 retrograde vesicle-mediated transport, Golgi to ER` (NAS, PMID:11884415) → MARK_AS_OVER_ANNOTATED
 
 This is the cargo-versus-participant question. The source paper reports that tapasin binds
 COPI coatomer [PMID:11884415 "We show that tapasin interacts with beta- and gamma-subunits of COPI coatomer."]
@@ -163,11 +163,29 @@ Taken at face value that would be participation. Three things argue the other wa
    proposal that the later structural and reconstitution literature on tapasin (PMID:17603487,
    PMID:19119025, PMID:35948544, PMID:36104323) does not build on.
 
-Hence REMOVE rather than `MARK_AS_OVER_ANNOTATED`: on the participation test the
-`involved_in` relation does not hold at all. I have *not* disputed the interaction itself,
-and I flag this as a judgement a maintainer may want to revisit — if the project decides
-that a KKxx client-carrying protein counts as a cargo receptor in the GO sense, the row
-would become `MARK_AS_OVER_ANNOTATED` instead.
+**Revised after a comparator check: `MARK_AS_OVER_ANNOTATED`, not `REMOVE`.** The three
+points above were first read as defeating the `involved_in` relation outright. They do not,
+and the thing that settled it is the comparator check CLAUDE.md asks for, run with a positive
+control first: `GO:0006890` returns 105,652 annotations, so the query answers, and LMAN1 —
+the canonical ER-to-Golgi cargo receptor — carries `GO:0006888` ER-to-Golgi vesicle-mediated
+transport by IBA, IDA **and** NAS. GO does annotate cargo receptors into vesicle-transport
+processes, so the absence this review assumed is not there to be claimed.
+
+What that changes is the reading of tapasin's role. It is **both** things at once: COPI cargo
+by virtue of its own KKxx motif (point 1, which stands), and a retrieval receptor carrying
+MHC class I as its client — and in the second role it does some of the work on another
+entity's behalf, which is the scaffold/cofactor-shaped exception CLAUDE.md carves out
+(thyroglobulin, fibrinogen) rather than the angiotensinogen case. A term that is right about
+one role and wrong about the other is "not entirely wrong", which is what
+`MARK_AS_OVER_ANNOTATED` is for.
+
+Point 3 also cuts the other way on reflection: because the evidence code is NAS, the authors'
+statement *is* the annotation, so removing the row overrules their own framing on a paper
+whose full text I have not read — exactly the move CLAUDE.md cautions against. It is still
+not `ACCEPT`, because ARF1/COPI and the tethering and SNARE machinery perform the transport
+steps and tapasin performs none of them (point 2). The interaction and the retrieval motif are
+not disputed, and the `suggested_questions` entry stays, since the underlying convention is
+still a maintainer's to set.
 
 ### `GO:0042605 peptide antigen binding` (IEA GO_REF:0000120 from mouse Tapbp; TAS PMID:12788224) → UNDECIDED (both rows)
 
