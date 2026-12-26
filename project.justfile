@@ -1710,6 +1710,16 @@ ec-class-audit *files:
 cytoplasm-audit *files:
     uv run python -m ai_gene_review.validation.cytoplasm_policy {{files}}
 
+# List cellular-component terms GO restricts to cellular organisms (cytoplasm,
+# nucleus, organelles, ...) that a viral review keeps, proposes or names as a core
+# location, with the host-cell counterpart (e.g. GO:0030430 host cell cytoplasm).
+# Same rule as the viral_host_terms warning in `just validate`; writes
+# reports/viral-host-terms.tsv (git-ignored). See projects/CYTOPLASM.md.
+# Example: just viral-host-audit genes/9INFA/M2/M2-ai-review.yaml
+[group('QC')]
+viral-host-audit *files:
+    uv run python -m ai_gene_review.validation.viral_host_terms {{files}}
+
 # List author-supplied GO ids (NEW rows and their extensions, core_functions,
 # proposed_replacement_terms, proposed_parent, isoform_specific_terms) that an
 # offline signal marks obsolete. Same rule as the

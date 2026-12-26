@@ -428,10 +428,16 @@ than "not nuclear, not extracellular". The policy is `projects/CYTOPLASM.md`:
   `MARK_AS_OVER_ANNOTATED` when the row's own evidence does not establish it.
 - **Prokaryotes.** Cytoplasm is the main localisation contrast and is informative: normal
   rules, and never `TOO_GENERAL`.
+- **Viruses.** Never cytoplasm, or any intracellular term: GO restricts them to cellular
+  organisms (`RO:0002162` in taxon `NCBITaxon:131567`). Use the host-cell term
+  (`GO:0030430` host cell cytoplasm, `GO:0044164` host cell cytosol, `GO:0042025` host
+  cell nucleus); a GOA row on a cells-only term is `MODIFY` to it.
 
 `just validate` warns (`cytoplasm_policy`, `src/ai_gene_review/validation/cytoplasm_policy.py`)
 on these eukaryotic cases, and on a `TOO_GENERAL` cytoplasm row covered only with a weaker
-qualifier; `just cytoplasm-audit` lists every row the policy would change. Existing rows
+qualifier; it warns (`viral_host_terms`, `src/ai_gene_review/validation/viral_host_terms.py`)
+on a viral review that keeps or proposes a cells-only term. `just cytoplasm-audit` and
+`just viral-host-audit` list every row the policies would change. Existing rows
 change only when a review is revisited: the relabel is not a deterministic rule, so there
 is no bulk migration (see the project page). Reviews merged before the policy are not
 retroactively defective.
