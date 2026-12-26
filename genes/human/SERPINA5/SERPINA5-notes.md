@@ -69,22 +69,37 @@ rather than a generalisation.
 
 ### The bar, worked in order
 
-`GO:0051918` negative regulation of fibrinolysis is proposed, worked through the project's
-`NEW` bar in order:
+`GO:0010757` negative regulation of plasminogen activation is proposed, worked through the
+project's `NEW` bar in order. **This section originally argued for `GO:0051918` negative
+regulation of fibrinolysis**; the first review found that term one step beyond the
+evidence — PMID:10340997 assays activator inhibition and PCI–activator complex formation,
+and never touches fibrin, clot lysis or plasmin — so the row was retargeted and the
+fibrinolysis term moved to `suggested_questions`. The retarget is recorded here rather
+than overwritten, because the two claims are not the same claim.
 
 - **Which entity does the work?** PCI. It traps the activators itself; the PLAT and PLAU
   complex rows are the evidence. This is direct inhibition, not an indirect or pleiotropic
   effect.
 - **Comparator check**, run so that it returns positives rather than a false absence.
-  SERPINE1 returns 14 rows across the haemostatic regulation terms and SERPINF2 returns 4,
-  both including `GO:0051918` itself. SERPINC1 returns **0** for that term set, which at
+  Re-run by term id against `GO:0010757` after the retarget, because the first revision of
+  the review substituted the new id into this result without re-querying — the counts and
+  wording were left identical, which reported a query that had never been run. The measured
+  result: `GO:0010757` has **15** human annotations in total, so the query returns
+  positives; **SERPINE1 carries it on 5 rows** (IBA, IDA, IMP, NAS), **SERPINF2 on 1** (IDA,
+  which is worth noting since α2-antiplasmin inhibits plasmin rather than the activators,
+  and the annotation exists anyway), and **SERPINA5 on 0** — the gap. For the superseded
+  term `GO:0051918`, SERPINE1 carries 3 and SERPINF2 carries 2.
+  The figures of 14 and 4 below were counts across a *set* of haemostatic regulation terms,
+  not for any single term. SERPINC1 returns **0** for that term set, which at
   first looked like a convention against annotating these processes at all — but its own GOA
   file carries `GO:0030193` regulation of blood coagulation and `GO:0007596` blood
   coagulation, so it is annotated for its process too, just with an unsigned term. The
   convention is to annotate the process; SERPINA5 is the anomaly.
-- **The term's parents.** `GO:0051918` sits under regulation of fibrinolysis, carried by
-  regulators rather than participants — which is what PCI is. It is neither ancestor nor
-  descendant of anything else this review carries or proposes.
+- **The term's parents.** `GO:0010757` sits under `GO:0045861` negative regulation of
+  proteolysis, carried by inhibitors rather than participants — which is what PCI is. It is
+  neither ancestor nor descendant of anything else this review carries or proposes, and it
+  is independent of `GO:0051918`: neither entails the other, verified against the ontology,
+  so the retarget was a substitution rather than a generalisation.
 - **Human evidence**, not just the curated statement. The attached reference measured it:
   in two men whose PCI is functionally inactive, [PMID:10340997 "In contrast, uPA and tPA
   proteolytic activities in these two samples were 20-60-fold higher than that from normal
