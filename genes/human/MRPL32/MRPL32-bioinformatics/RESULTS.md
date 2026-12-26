@@ -1,0 +1,3 @@
+# Human MRPL32 sequence evidence
+
+Run `python partial_cds.py > partial_cds.tsv` with Biopython and requests. The script extracts and translates the annotated partial CDS from the human ENA record, checks it against BAB54933.1, and searches the complete UniProt sequence for an exact unique match. ENA reports an incomplete CDS at both ends. Its 22 residues match canonical human bL32m positions 105–126, including Cys110, Cys113, Cys123 and Cys126. The clone establishes sequence identity for this interval. Metal coordination requires separate structural evidence. [ENA AB051343.1](https://www.ebi.ac.uk/ena/browser/view/AB051343.1) · [UniProt Q9BYC8](https://www.uniprot.org/uniprotkb/Q9BYC8/entry)
