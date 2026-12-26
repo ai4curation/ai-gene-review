@@ -1,25 +1,19 @@
-# MRPS24 annotation decisions
+# Human MRPS24 (uS3m)
 
-## RNA ligands
+Table I lists P82668 for the human MRP-S24 sequence, and Figure 6 identifies its human ESTs. P82668 is now a secondary accession of Q96EL2. “The peptide sequences obtained were used to screen human expressed sequence tag data bases, and complete consensus cDNAs were assembled.” [PMID:10938081](https://pubmed.ncbi.nlm.nih.gov/10938081/)
 
-RBPbase row 23435 identifies MRPS24 (ENSG00000062582) in the HeLa mRNA interactome, dataset RBPBASE000000009.1, column F. [Source](https://apps.embl.de/rbpbase/data/RBPbase_Hs_DescriptiveID.xlsx)
+The human 3J9M model assigns chain AC to Q96EL2. uS3m packs against 12S rRNA, uS14m and mS39 in the small-subunit head. “The highly divergent ribosomes of human mitochondria (mitoribosomes) synthesize 13 essential proteins of oxidative phosphorylation complexes. We have determined the structure of the intact mitoribosome to 3.5 angstrom resolution by means of single-particle electron cryogenic microscopy.” [PMID:25838379](https://pubmed.ncbi.nlm.nih.gov/25838379/)
 
-RBPbase row 23435 identifies MRPS24 (ENSG00000062582) in the HEK293 mRNA interactome, dataset RBPBASE000000007.1, column D. [Source](https://apps.embl.de/rbpbase/data/RBPbase_Hs_DescriptiveID.xlsx)
+In the independent human 7QI4 reconstruction, His64 and Lys165 approach U1308 and C1302 of 12S rRNA at 2.36 and 2.48 Å, respectively. “We present a 2.2 Å resolution structure of human mitoribosome together with validated mitoribosomal RNA (rRNA) modifications, including aminoacylated CP-tRNAVal.” [PMID:38769321](https://pubmed.ncbi.nlm.nih.gov/38769321/)
 
-In human 3J9M, uS3m Arg41 NH1 lies 2.63 Å from the phosphate oxygen G1320 OP1 of 12S rRNA, with 27 distinct protein-residue/rRNA-nucleotide pairs within 4 Å. [Source](https://www.rcsb.org/structure/3J9M)
+Castello Table S1, row 53, identifies MRPS24 in the UV-crosslinked HeLa sample. The control column lists no identification. “Employing two complementary protocols for covalent UV crosslinking of RBPs to RNA, we describe a systematic, unbiased, and comprehensive approach, termed "interactome capture," to define the mRNA interactome of proliferating human HeLa cells.” [PMID:22658674](https://pubmed.ncbi.nlm.nih.gov/22658674/)
 
-In the human mRNA-delivery complex 8ANY, Ser128 CB of uS3m is 4.42 Å from A21 C2 of the modeled mRNA. In 7QI4 the closest pair is Ser128 CB and A22 C2 at 4.70 Å. [Source](https://www.rcsb.org/structure/8ANY)
+Baltz Table S1, row 565, reports protein group 62 in the kidney-cell experiment. Q96EL2, merged A4D1U9 and archived A6NI76 all resolve to human MRPS24. The workbook identifies the protein group without assigning a transcript to it. “Application to a human embryonic kidney cell line identified close to 800 proteins.” [PMID:22681889](https://pubmed.ncbi.nlm.nih.gov/22681889/)
 
-The two mRNA experiments retain separate reviews. Structural evidence for small-subunit rRNA binding warrants its own annotation.
+In the 8ANY delivery complex the shortest modeled uS3m–mRNA distance is 4.42 Å. Across four structures, the repeated contacts within 4 Å are with 12S rRNA. The two poly(A) screens do not resolve the cellular RNA crosslink site. “To explore the molecular basis for translation activation in human mitochondria, we used low-salt conditions to isolate a mitoribosome in complex with LRPPRC–SLIRP–mRNA for cryo-electron microscopy (cryo-EM).” [PMID:39134711](https://pubmed.ncbi.nlm.nih.gov/39134711/)
 
-## Orthology and localization
+MitoCoP Table S1, worksheet 2 row 700, assigns group 9142 to Q96EL2 and F8VYR5. Q96EL2 is the sole majority accession. “To corroborate MitoCoP, we performed an additional multiple cell line subtractive proteomics experiment using Huh7 (human liver cells) and U2OS cells (human osteosarcoma cells) in addition to HEK293T and HeLa cells (Figure S3M).” [PMID:34800366](https://pubmed.ncbi.nlm.nih.gov/34800366/)
 
-Bovine uS3m (Q2M2T7) and human MRPS24 share 143 identical residues across all 167 aligned positions. Mammalian small-subunit proteomics identified uS3m, and the bovine small-subunit reconstruction assigned its density to the S3-like N-terminal fold. [Source](https://pubmed.ncbi.nlm.nih.gov/24799711/)
+In the human membrane-tethered particle, uS3m accompanies the 28S subunit to the membrane. The interface with OXA1L is on the large subunit. “Mitochondrial ribosomes (mitoribosomes) are tethered to the mitochondrial inner membrane to facilitate the cotranslational membrane insertion of the synthesized proteins. We report cryo-electron microscopy structures of human mitoribosomes with nascent polypeptide, bound to the insertase oxidase assembly 1-like (OXA1L) through three distinct contact sites.” [PMID:33602856](https://pubmed.ncbi.nlm.nih.gov/33602856/) “Thus, the interaction between OXA1L and mitoribosomes is mediated by mitoribosome-assembled mL45.” [PMID:33602856](https://pubmed.ncbi.nlm.nih.gov/33602856/)
 
-Koc et al. Figure 6 aligns the human MRP-S24 sequence assembled from expressed sequence tags with its mammalian and Drosophila homologs. The fly protein is CG13608. [Source](https://www.researchgate.net/publication/12382826_A_Proteomics_Approach_to_the_Identification_of_Mammalian_Mitochondrial_Small_Subunit_Ribosomal_Proteins)
-
-Each of the three ISS annotations derives from Q2M2T7. Bovine small-subunit membership supports the structural role and participation in mitochondrial translation. [Source](https://pubmed.ncbi.nlm.nih.gov/11402041/)
-
-All eleven Reactome events include MRPS24 through R-HSA-5368211 in the 28S participant R-HSA-5368239. Inner membrane association refers to translation by the assembled particle. [Source](https://reactome.org/content/detail/R-HSA-5368211)
-
-Koc et al. report bovine P82667 and human P82668 in Table I. P82668 is a secondary accession of human Q96EL2. The HeLa and HEK293 capture results identify MRPS24. Ser128 is close to mRNA in two structures, while the crosslink site remains unresolved. [Koc et al.](https://doi.org/10.1074/jbc.M003596200)
+The three ISS rows retain their bovine donor, and the organelle IEA row retains both source values. All eleven Reactome events contain the Q96EL2 protein in the 28S participant. [Source mappings](MRPS24-bioinformatics/sources.tsv) · [Participant paths](MRPS24-bioinformatics/participants.tsv) · [Supplement and coordinate analysis](MRPS24-bioinformatics/RESULTS.md)
