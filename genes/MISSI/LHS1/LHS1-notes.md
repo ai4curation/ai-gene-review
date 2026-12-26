@@ -1,7 +1,9 @@
-# LHS1 notes
+# Miscanthus sinensis LHS1
 
-- The GOA file contains five annotations for a leafy hull sterile 1-like MADS-box/K-box protein fragment.
-- UniProt supports MADS-box and K-box domains and nuclear localization [file:MISSI/LHS1/LHS1-uniprot.txt "DOMAIN          1..24"] [file:MISSI/LHS1/LHS1-uniprot.txt "DOMAIN          49..139"] [file:MISSI/LHS1/LHS1-uniprot.txt "SUBCELLULAR LOCATION: Nucleus"].
-- I accepted DNA-binding transcription factor activity, nucleus, and regulation of DNA-templated transcription.
-- I marked generic DNA binding as over-annotated because it is redundant with the more specific transcription factor activity.
-- I kept protein dimerization as non-core because it is plausible for a MADS/K-box transcription factor but is secondary to transcriptional regulation.
+The Miscanthus cDNA JN661626 encodes the partial protein AEZ06311.1 (H6UM09). UniProt marks both termini as incomplete and identifies a partial MADS domain and a K domain. Figure 1 places the tip “Miscanthus MsLHS1 JN661626” in the grass LHS1 clade alongside the rice LHS1 lineage. The figure legend identifies the color used for that clade. [PMID:22340849 "Green = LEAFY HULL STERILE1 (LHS1) clade, Blue branches = Oryza sativa MADS5 (OSM5) clade."]
+
+Liu and colleagues localized two rice OsMADS1 alleles using YFP fusions. [PMID:39489992 "To investigate whether truncation of the C domain affected the subcellular localization of OsMADS1qgt3, we constructed subcellular localization vectors in which OsMADS1 was C-terminally fused to yellow fluorescent protein (YFP). Transient expression in rice protoplasts revealed that both OsMADS1 and OsMADS1qgt3 were located in the nucleus (Supplemental Figure 8A), indicating that the truncation did not alter subcellular localization."] In the same study, the rice homolog formed dimers. [PMID:39489992 "However, both yeast two-hybrid (Y2H) and split firefly luciferase complementation (SFLC) assays showed that the truncation did not affect the self-dimerization of OsMADS1 (Supplemental Figure 8B and 8C)."]
+
+Rice OsMADS1 directly binds the MST4 promoter and regulates reporter expression in rice protoplasts. [PMID:39489992 "Furthermore, chromatin immunoprecipitation followed by quantitative PCR analysis and competitive EMSA confirmed that OsMADS1 bound specifically to the MST4_P1 motif (Figure 4F and 4G), demonstrating that MST4 was a direct target of OsMADS1."] [PMID:39489992 "We performed transcriptional activity assays in rice protoplasts to clarify the effect of the C-domain truncation and the NF-YB1–YC12 complex on the OsMADS1–MST4 regulatory module. LUC activity driven by the MST4 promoter was repressed by OsMADS1, whereas OsMADS1qgt3 exhibited attenuated transcriptional repression activity (Figure 4H)."]
+
+These experiments support the general molecular activity and nuclear location by homology. The Miscanthus clone does not identify its endogenous partners, DNA targets or developmental phenotype. The dimerization annotation describes a property of the transcription factor complex. The broad DNA-binding annotation is covered by the more informative DNA-binding transcription factor activity.
