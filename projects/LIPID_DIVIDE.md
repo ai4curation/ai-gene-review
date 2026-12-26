@@ -1,10 +1,15 @@
 ---
 title: "The Lipid Divide: enzymes that cross it"
-maturity: SCOPING
+maturity: IN_PROGRESS
 tags: [BIOLOGY_DOMAIN]
 species: [BACSU, ECOLI, METJA, METTH, AERPE, GEOSE, FLAJ1]
 genes: [egsA, pcrB, plsY, plsC, gpsA, carS]
 index_group: ARCHAEA
+manifest:
+  artifacts:
+    - href: https://claude.ai/artifact/859ttjbyxYTq9LBUBoCtM7
+      title: Project brief
+      description: AI generated
 ---
 
 # The Lipid Divide: enzymes that cross it
@@ -211,9 +216,12 @@ Two modules have been built for this project:
    process terms for archaeal-type (isoprenoid ether, G1P) and for
    membrane-spanning (GDGT, brGDGT, iso-diabolic acid) lipid biosynthesis;
    whether `GO:0008611`'s C-1 wording should be clarified, since pcrB's row is
-   its first prokaryotic use; and whether excluding carrier- and
-   donor-synthesising enzymes from the process terms they feed is deliberate
-   practice, given that UppS and human/DPM1 are annotated the other way.
+   its first prokaryotic use; and whether excluding carrier-*backbone*
+   synthases from the process terms they feed is deliberate practice, given
+   that UppS is annotated the other way. Note that human/DPM1 was withdrawn
+   as a comparator here on 2026-11-06 (see `genes/BACSU/pcrB/pcrB-notes.md`):
+   it *charges* the carrier rather than building its backbone, which makes it
+   the analogue of YvoF, not of PcrB. Do not file this question citing human/DPM1.
 6. **Modules: two built** (above). A G1P/G3P backbone-choice module could
    still link the bacterial and archaeal halves once both sides are reviewed.
 7. **Follow-ups from the modules.** YvoF (O34993) and LhaT/YpjA (P54392) are
@@ -244,3 +252,51 @@ Two modules have been built for this project:
   stereo-neutral parent terms?
 - How do PAINT nodes for G1PDH (and for GGGPS/PcrB) handle the bacterial
   members? Is the function placed at a node that includes both domains?
+
+## Handoff: threads left open
+
+Recorded 2026-12-23, when Parts A and B were complete and the project paused.
+Nothing here is blocked; each item is a decision or a piece of work not yet
+done. Listed roughly in the order that would unblock the most.
+
+1. **The archaeal comparators in Part C are unreviewed.** METTH `P72010` and
+   AERPE `Q9YER2` (archaeal G1P dehydrogenases), ECOLI gpsA `P0A6S7` (the G3P
+   comparator), METJA carS `Q58995`. Until these are done the project has
+   audited one side of the divide while using the other side's annotation
+   conventions as an unexamined reference. This is the main gap.
+2. **The four ontology questions are drafted but not filed with GO.** They are
+   listed under Plan step 5 above. Filing them is independent of any further
+   gene review.
+3. **The carrier-backbone question is narrower than it first looked, and is
+   cross-cutting rather than lipid-specific.** PcrB was denied `GO:0042158` on
+   the participation test. UppS is the single genuine comparator: human/DPM1
+   was withdrawn on 2026-11-06 (`genes/BACSU/pcrB/pcrB-notes.md`) because it
+   charges the carrier rather than building its backbone, making it the
+   analogue of YvoF. UppS is a weaker counterexample than it appears: in
+   `genes/ECOLI/ispU/ispU-goa.tsv` the experimental (IMP) `GO:0009252` row
+   carries `acts_upstream_of_or_within` — the qualifier GO uses for necessity
+   without participation — and the only `involved_in` row is an IEA from
+   `GO_REF:0000104`; our own review keeps both as `KEEP_AS_NON_CORE` on the
+   grounds that the process UppS carries out is carrier synthesis
+   (`GO:0016094`). So PcrB's analogue would be a non-core, upstream-qualified
+   row, not a core participation row, and the evidence leans toward the drop.
+   What remains genuinely open is the narrower question the pcrB notes left:
+   whether GO's exclusion of carrier-*backbone* synthases is deliberate
+   practice. Do not re-run a comparator sweep against human/DPM1.
+4. **A G1P/G3P backbone-choice module is still unbuilt.** It is the piece that
+   would connect the two existing modules, and it needs the Part C reviews
+   first.
+5. **The deferred enzymes still have no reviewable entry** (the four bullets
+   under "Deferred" above, which name more than four entities: the first
+   covers both bacterial Mss and archaeal Tes, and the last is plural). Of these the archaeal cardiolipin synthase of
+   Exterkate et al. 2021 is the most interesting: it makes ether, ester and
+   mixed cardiolipins, so it is the best single candidate for an enzyme that
+   genuinely straddles the divide rather than sitting on one side of it.
+6. **Whether the taxon-shaped mis-annotation is systematic is untested.** The
+   confirmed PANTHER mis-mapping on A5FJK8 is one case, which is an anecdote
+   rather than evidence of a pattern. Testing the hypothesis would need a sweep
+   over the G1PDH and GGGPS families, not a per-gene review, and it would
+   either support or retire the framing in "Why this matters for GO" above.
+
+A reader's summary of the project to this point, including both figures, is
+linked as the project brief in this page's frontmatter.
