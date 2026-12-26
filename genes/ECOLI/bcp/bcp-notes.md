@@ -99,3 +99,12 @@ The BioReason deep research file is reasonable but has several issues:
 - GO:0008379 (thioredoxin peroxidase activity) appears twice: IBA and IDA. Both are appropriate.
 - GO:0005829 (cytosol) appears twice from two independent IDA studies. Both are valid.
 - GO:0140824 (thioredoxin-dependent peroxiredoxin activity) is more specific than GO:0008379 and represents the EC 1.11.1.24 reaction.
+
+
+## PANTHER 19.0 IBA Phylogenetic Context Audit (2026-12-23)
+
+- Generated `bcp-phylo.yaml` (`PTHR42801:SF4`, leaf `PTN000841000`, 156 aa; family review `interpro/panther/PTHR42801/PTHR42801-review.yaml` assessed `COHERENT`).
+- Restored GOA `supporting_entities` and added `propagation_review` + verbatim `bcp-phylo.yaml` and `PTHR42801-review.yaml` quotes across all 4 `IBA` rows:
+  - `GO:0008379` (`MODIFY` -> `GO:0140824`, `TERM_SCOPING_PROBLEM` / `GRANULARITY_MISMATCH`, matching the `IDA` row on `GO:0008379` and `DOT5`/`bcp1`/`PRDX1` precedent for the obsoleted term) and `GO:0005737` (`ACCEPT`, `NO_FAILURE_CORE`, noting `TAIR:locus:2092135` `PrxQ` is plastid-targeted in plants while bacterial `Bcp` is cytosolic): `self_seed: true`, `target_in_seed_clade: true` (MRCA `PTN000074138`, LUCA speciation).
+  - `GO:0034599` (`KEEP_AS_NON_CORE`, `NO_FAILURE_NON_CORE`) and `GO:0045454` (`KEEP_AS_NON_CORE`, `NO_FAILURE_NON_CORE`): single fungal seed `SGD:S000001272` (`DOT5`, `target_in_seed_clade: false`, 35% identity over 142 aligned columns); transfer as non-core holds across coherent `PTHR42801`.
+- Replaced obsolete `GO:0008379` in `core_functions[1].molecular_function` with current `GO:0140824` (`thioredoxin-dependent peroxiredoxin activity`), while preserving `existing_annotations[0].review.summary` quoted by `PTHR42801-review.yaml`.

@@ -90,3 +90,13 @@ PubMed searches. No `-deep-research-*.md` file exists for this gene.
   GO:0019464. Consistent with this review.
 - `modules/photorespiration_c2_cycle.yaml` lists GDCST (O65396) as the
   Arabidopsis T protein. Consistent.
+
+
+## PANTHER 19.0 IBA Phylogenetic Context & Matrix Sub-compartment Audit (2026-12-23)
+
+- Generated `GDCST-phylo.yaml` (`PTHR43757:SF2`, leaf `PTN000354128`, 408 aa; family review `interpro/panther/PTHR43757/PTHR43757-review.yaml` assessed `MOSTLY_COHERENT` with bacterial `SoxA` fusions distinguished from canonical GcvT/AMT T proteins).
+- Added structured `propagation_review` and verbatim `GDCST-phylo.yaml` + `PTHR43757-review.yaml` quotes across all 3 GOA `IBA` rows:
+  - `GO:0004047` (`ACCEPT`, `NO_FAILURE_CORE`): family-root LUCA speciation `PTN000354058`, 4/4 bacterial, yeast and vertebrate T-protein seeds resolved (`target_in_seed_clade: true`).
+  - `GO:0005739` (`ACCEPT`, `NO_FAILURE_CORE`): Eukaryota speciation `PTN000354060`, 3/3 seeds resolved (`self_seed: true`, `target_in_seed_clade: true`).
+  - `GO:0019464` (`ACCEPT`, `NO_FAILURE_CORE`): Eukaryota speciation `PTN000354060`, 2 amniote AMT seeds (`P28337`, `P48728`, MRCA `PTN001419430` at Amniota; `target_in_seed_clade: false`, 52% identity over 372 columns); transfer holds across the conserved eukaryotic mitochondrial T-protein clade (`SOUND` in `PTHR43757-review.yaml`).
+- Added `NEW` `IC` row for `GO:0005759` (`mitochondrial matrix`, `PMID:22303256`) alongside the accepted root `GO:0005739` rows per `projects/ORGANELLES.md` Rule 4, aligning `existing_annotations` with `core_functions[0].locations`.
