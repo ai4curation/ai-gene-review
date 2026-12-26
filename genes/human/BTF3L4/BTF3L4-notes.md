@@ -166,3 +166,35 @@ become annotations is now the first `suggested_questions` entry.
   suggested experiment, and its boundary states what is established.
 - The `description` now mentions the retained ribosome-binding cluster, which is a
   statement about the protein rather than about this review.
+
+### Review response, 2026-12-26
+
+The automated reviewer on PR #9817 made a sharp observation about the proteomic evidence:
+all four datasets supporting the NACA-BTF3L4 association are mass spectrometry, and the
+same 81.5% identity used to refute the IRD is the condition under which protein inference
+cannot cleanly assign shared tryptic peptides between a paralog and an abundant canonical
+partner. The two arguments interact, and the first pass had not noticed.
+
+Rather than concede it as a caveat, the bioinformatics script was extended to measure it.
+Fully-cleaved tryptic digestion (cleave after K or R except before P, peptides of six
+residues or more) gives:
+
+| Protein | Peptides | Shared with BTF3 | Unique |
+|---|---|---|---|
+| BTF3L4 | 9 | 2 (`LQAQVR`, `TATADDK`) | **7** |
+| EGD1 | 10 | 0 | 10 |
+| BTT1 | 8 | 0 | 8 |
+
+BTF3 itself yields 13. So seven of BTF3L4's nine peptides are absent from BTF3, including
+one of 41 residues: the 81.5% identity is spread across the sequence rather than
+concentrated into whole shared peptides, and the two paralogs are distinguishable in
+principle. That is the answer to the objection, and it is a stronger result than a caveat
+would have been — had the identity produced mostly shared peptides, it would have
+undermined the proteomic evidence at the same time as it refuted the IRD.
+
+What remains true, and is now recorded in the `knowledge_gaps` boundary, in the
+`NEW GO:0005854` reason and in `RESULTS.md`, is that discrimination being *possible* is not
+discrimination having been *done*: none of PMID:30948508, PMID:33961781, PMID:26344197 or
+PMID:38334954 states in its cached text whether the BTF3L4 call rested on paralog-unique
+peptides, and a run observing only `LQAQVR` or `TATADDK` would be ambiguous. Checking the
+deposited peptide-level evidence rather than the protein lists would close this.

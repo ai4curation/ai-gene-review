@@ -25,6 +25,15 @@ percent identity over all aligned columns and over the columns inside BTF3's
 NAC-A/B domain (82..147), and prints the residues that align to BTF3's
 N-terminal basic cluster, the element that anchors NAC on the ribosome.
 
+It then digests each sequence with the standard tryptic rule (cleave after K or R
+except before P, fully cleaved, peptides of six residues or more) and counts how
+many peptides each protein shares with BTF3. High pairwise identity is exactly
+the condition under which mass-spectrometry protein inference can fail to assign
+shared peptides to the right paralog, so this bounds how far the AP-MS,
+co-fractionation and XL-MS evidence for a NACA-BTF3L4 association can be told
+apart from NACA-BTF3. Missed cleavages are not enumerated: adding them can only
+add distinguishing peptides, so the fully-cleaved set is the conservative case.
+
 Run from the repository root with `uv run python
 genes/human/BTF3L4/BTF3L4-bioinformatics/analyze_nacbeta_divergence.py` (Biopython is
 already a project dependency); `results.json` is the machine-readable output.
@@ -40,6 +49,14 @@ already a project dependency); `results.json` is the machine-readable output.
 Reference window: human BTF3 68-78 is `GTARRKKKVVH`, containing the basic cluster
 `RRKKK` at 71-75.
 
+| Protein | Tryptic peptides | Shared with BTF3 | Unique | Longest unique peptide |
+|---|---|---|---|---|
+| BTF3L4 | 9 | 2 (`LQAQVR`, `TATADDK`) | **7** | 41 aa (`VQASLSANTFAITGHAEAKPITEMLPGILSQLGADSLTSLR`) |
+| EGD1 | 10 | 0 | 10 | 30 aa |
+| BTT1 | 8 | 0 | 8 | 43 aa |
+
+Human BTF3 itself yields 13 such peptides.
+
 Two observations follow.
 
 1. **BTF3L4 is the least diverged member in the comparison, not the most.** It is
@@ -50,7 +67,16 @@ Two observations follow.
    far closer to the seeded, annotated human protein than two of the seeds are to
    each other's human ortholog.
 
-2. **The ribosome-anchoring basic cluster is retained verbatim.** The eleven
+2. **High identity notwithstanding, BTF3L4 is distinguishable by mass
+   spectrometry.** Seven of its nine fully-cleaved tryptic peptides are absent
+   from BTF3, among them a 41-residue peptide; only `LQAQVR` and `TATADDK` are
+   shared. The 81.5% identity is spread across the sequence rather than
+   concentrated into whole shared peptides, so the paralogs can in principle be
+   assigned separately. This matters because the same identity figure that
+   refutes the IRD's premise would, if it produced mostly shared peptides, have
+   undercut the proteomic evidence for the NACA-BTF3L4 association. It does not.
+
+3. **The ribosome-anchoring basic cluster is retained verbatim.** The eleven
    residues of BTF3 that contain the `RRKKK` cluster align to an identical
    `GTARRKKKVVH` in BTF3L4. The script's cluster search (longest run of four or
    more consecutive K/R) finds `RRKKK` in both human proteins and none in either
@@ -70,7 +96,16 @@ This analysis is about sequence only. It does not show that BTF3L4 is in a NAC
 complex in vivo — that rests on the NACA affinity-purification and
 interaction-proteomics evidence reviewed in `BTF3L4-ai-review.yaml` — and it does
 not test the `GO:0005829` cytosol half of the IRD, for which no BTF3L4-specific
-localisation experiment was found. It also cannot exclude a regulatory or
+localisation experiment was found.
+
+The peptide count shows that discrimination is *possible*, not that it was *done*.
+None of the four supporting studies (PMID:30948508, PMID:33961781, PMID:26344197,
+PMID:38334954) states in its cached text whether BTF3L4 was called on
+paralog-unique peptides, and if a run observed only `LQAQVR` or `TATADDK` the
+inference would be ambiguous against the far more abundant BTF3. PMID:30948508
+naming BTF3 and BTF3L4 separately in the same sentence is reassuring but is not a
+statement about unique peptides. Checking the deposited peptide-level evidence,
+rather than the protein lists, would close this; it has not been done here. It also cannot exclude a regulatory or
 expression-level divergence that leaves the sequence intact; the paralog could be
 conserved in sequence and still not participate in NAC under normal conditions.
 What it does rule out is the specific premise an IRD states.

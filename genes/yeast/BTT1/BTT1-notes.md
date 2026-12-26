@@ -116,3 +116,25 @@ substitutions outside the globular domain abolish it. Read together with del Ala
 2011, which found Btt1-associated NAC enriched on mRNAs encoding mitochondrial proteins,
 the paralog looks like a low-abundance specialist built on a conserved NAC chassis. That
 is the reading the `description` and `core_functions` now express.
+
+### Review response, 2026-12-26
+
+Same change as EGD1, for the same reason: the automated reviewer on PR #9817 pointed out
+that `GO:0044183` is the foldase term and NAC-beta is an ATP-independent in-situ holdase.
+The `GO:0051082` `MODIFY` replacement is now `{id: NTR, label: holdase chaperone activity}`
+with a matching `proposed_new_terms` entry, `contributes_to_molecular_function: GO:0044183`
+is dropped from `core_functions`, and a second `core_functions` entry carries
+`proposed_molecular_function: holdase chaperone activity`. `qualifier: enables` added to
+the `NEW GO:0043022` row.
+
+For BTT1 the audit page is weaker evidence still than it is for EGD1: its checklist entry
+is a bare `MODIFY` grouped under "Ribosome assembly", which is a mis-grouping for a NAC
+subunit — Schilke et al. show the Caf130 link is CCR4-NOT recruitment to *RPL4* mRNA, not
+carrier chaperoning of Rpl4 protein. The reviewer agreed with that reading. The PR body's
+earlier description of this as "matching the NAC class decision" was therefore inaccurate
+for BTT1 specifically, and has been corrected.
+
+The second `core_functions` entry records what is specific to this paralog: Btt1 does the
+holding less effectively than Egd1, largely because it is 20- to 100-fold rarer, and the
+deficit is quantitative, since raising its expression rescues cells lacking the alpha and
+beta-1 subunits.

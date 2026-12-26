@@ -99,3 +99,36 @@ activator.") carries its own references, `ECO:0000269` with PubMed:10219998, 105
 16926149, unlike the equivalent sentence on human BTF3, where the only evidence tag is a
 NAC paper that never mentions transcription. That one is recorded as an
 `OUTDATED_STATEMENT` defect on the BTF3 review.
+
+### Review response, 2026-12-26
+
+The automated reviewer on PR #9817 challenged the `GO:0051082` replacement, and the
+challenge holds. `GO:0044183` protein folding chaperone is the *foldase* term:
+`projects/UNFOLDED_PROTEIN_BINDING.md` defines it as "Actively assists protein folding
+through iterative binding/release cycles", ATP yes, with GroEL/ES and TRiC/CCT as the
+examples. NAC has no ATPase and no binding-and-release cycle, and the evidence cited in
+this very review is shielding and aggregation prevention — UniProt's "protecting the
+emerging polypeptides from interaction with other cytoplasmic proteins", Ott et al.'s
+aggregation of newly synthesized proteins in `nacΔssbΔ` cells — not refolding.
+
+The defence offered in the first pass was the audit's own gene checklist, which records
+`MODIFY → GO:0044183` for EGD1 and EGD2 under "NAC complex". That precedent is real but
+weaker than it looked: the same page marks the older `GO:0044183` sibling decisions as
+needing re-review (groups 12 and 13), and a re-review PR is exactly the occasion to act on
+that. `GO:0140309` is not the answer either, since it requires escort to an acceptor or
+destination and NAC escorts nothing.
+
+So the `MODIFY` replacement is now `{id: NTR, label: holdase chaperone activity}`, with a
+matching top-level `proposed_new_terms` entry using the wording already shared by 22 other
+reviews in the corpus so the requests merge. `contributes_to_molecular_function:
+GO:0044183` is dropped from `core_functions`, and a second `core_functions` entry carries
+`proposed_molecular_function: holdase chaperone activity`.
+
+One honest difference from the crystallin-type holdases already requesting this term is
+recorded in the justification: NAC's client is a nascent chain and its shielding also gates
+which targeting factor reaches that chain, so if GO would rather create a distinct
+nascent-chain term than fold NAC into a general holdase class, that would serve equally
+well. `qualifier: enables` added to the `NEW GO:0043022` row.
+
+This change means `projects/UNFOLDED_PROTEIN_BINDING.md` now disagrees with this review.
+That is a status-page edit and belongs in a separate PR, per the shared-files rule.

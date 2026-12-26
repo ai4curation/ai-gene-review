@@ -13,7 +13,11 @@ This script asks what the sequences say about that premise:
    whole protein and restricted to the UniProt NAC-A/B domain;
 2. whether each protein retains the N-terminal basic cluster that anchors NAC on
    the ribosome (Wegrzyn 2006; Panasenko 2009), reported as the residues that
-   align to the human BTF3 cluster rather than as a hand-written motif call.
+   align to the human BTF3 cluster rather than as a hand-written motif call;
+3. how many tryptic peptides BTF3L4 shares with BTF3, which bounds how well
+   mass-spectrometry protein inference can tell the two paralogs apart in the
+   AP-MS, co-fractionation and XL-MS datasets that support the NACA-BTF3L4
+   association.
 
 Inputs are the repository's own UniProt flat files; nothing is hardcoded.
 Run:  uv run python analyze_nacbeta_divergence.py  (from this directory)
@@ -97,6 +101,23 @@ def basic_cluster(sequence: str) -> dict | None:
     return {"residues": best.group(0), "start": best.start() + 1, "end": best.end()}
 
 
+def tryptic_peptides(sequence: str, min_length: int = 6) -> set[str]:
+    """Fully-cleaved tryptic peptides of at least *min_length* residues.
+
+    Cleaves after K or R except before P, the standard rule. Missed cleavages are
+    not enumerated: the question here is whether any peptide at all distinguishes
+    the two paralogs, and adding missed cleavages can only add distinguishing
+    peptides, so the fully-cleaved set is the conservative case.
+    """
+    sites = [0]
+    for i, residue in enumerate(sequence):
+        if residue in "KR" and not (i + 1 < len(sequence) and sequence[i + 1] == "P"):
+            sites.append(i + 1)
+    sites.append(len(sequence))
+    peptides = {sequence[a:b] for a, b in zip(sites, sites[1:]) if b - a >= min_length}
+    return peptides
+
+
 def main() -> None:
     records = {name: parse_uniprot(REPO / rel) for name, rel in ENTRIES.items()}
     ref = records[REFERENCE]
@@ -159,6 +180,24 @@ def main() -> None:
                 "query_cluster_window": "".join(window_query),
             }
         )
+
+    ref_peptides = tryptic_peptides(ref["sequence"])
+    results["tryptic_peptide_sharing"] = {
+        "rule": "cleave after K or R except before P; fully cleaved; peptides of 6 or more residues",
+        "reference_peptides": len(ref_peptides),
+    }
+    for name, rec in records.items():
+        if name == REFERENCE:
+            continue
+        peptides = tryptic_peptides(rec["sequence"])
+        shared = sorted(peptides & ref_peptides)
+        results["tryptic_peptide_sharing"][name] = {
+            "peptides": len(peptides),
+            "shared_with_reference": len(shared),
+            "unique_to_query": len(peptides - ref_peptides),
+            "shared_peptides": shared,
+            "longest_unique_peptide": max(sorted(peptides - ref_peptides), key=len, default=None),
+        }
 
     out = Path(__file__).with_name("results.json")
     out.write_text(json.dumps(results, indent=2) + "\n")

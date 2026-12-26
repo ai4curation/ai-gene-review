@@ -137,3 +137,38 @@ Second pass over the whole review as part of the PANTHER PTHR10351 family re-rev
   translating ribosomes by a highly basic motif at the exit tunnel is exactly what
   poly(A)-capture recovers without contacting mRNA itself; no BTF3-specific target or
   binding site has been reported.
+
+### Review response, 2026-12-26
+
+The automated reviewer on PR #9817 raised the foldase/holdase question, which the first
+pass of this re-review had not engaged with, and it was right.
+
+`GO:0044183` protein folding chaperone had been put in
+`core_functions.contributes_to_molecular_function` as the complex-level activity. But
+`projects/UNFOLDED_PROTEIN_BINDING.md` reserves that term for foldases — "Actively assists
+protein folding through iterative binding/release cycles", ATP yes, GroEL/ES and TRiC/CCT
+as the examples — and NAC has no ATPase and no binding-and-release cycle. Everything this
+review itself quotes is holdase language: betaNAC "in direct contact with nascent
+polypeptide chains on the ribosome" and contributing to "the prevention of inappropriate
+interactions", UniProt's "blocks their interaction with the signal recognition particle".
+`GO:0140309` does not fit either: it was written for carrier-holdases and requires escort
+to an acceptor or location, which NAC does not do.
+
+So `contributes_to_molecular_function` is dropped, and a second `core_functions` entry
+carries `proposed_molecular_function: holdase chaperone activity` with a matching
+top-level `proposed_new_terms` entry, using the wording already shared by 22 other reviews
+in the corpus (the pending NTR from go-ontology#30552) so the requests merge rather than
+compete. Human BTF3 is the case the reviewer singled out, correctly: unlike EGD1 and BTT1
+it has no `GO:0051082` row to repoint, so there was no annotation behind the
+`GO:0044183` assertion at all. The proposed term says so.
+
+Also fixed: the `TOO_GENERAL` reason on the `GO:0005737` IDA row asserted that the row's
+evidence was "a whole-cell cytoplasm-versus-nucleus distinction rather than a high-speed
+supernatant or diffuse cytosolic staining". The cached entry for PMID:10982809 is
+abstract-only and says nothing about how the localisation was determined, so that was an
+inferred assay detail of exactly the kind CLAUDE.md says not to assert. The reason now says
+the assay cannot be read from what is cached. The verdict is unchanged, since
+`projects/CYTOPLASM.md` leaves the row `TOO_GENERAL` either way.
+
+`qualifier: enables` added to the `NEW GO:0043022` row, matching corpus convention for new
+molecular-function rows.
