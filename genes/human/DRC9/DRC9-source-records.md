@@ -40,7 +40,7 @@ IQ motif containing G | IQCG | 1 | NP_115639 | not classified | not classified |
 
 ENSG00000114473 | IQCG | Approved | Actin filaments;Cytosol |  |  |  | Cytosol |  | Actin filaments |  |  |  | Actin filaments (GO:0015629);Cytosol (GO:0005829)
 
-Walton et al. (PMID:37258679), deposited 8J07 human coordinates. Download the [mmCIF file](https://files.rcsb.org/download/8J07.cif.gz) and run `python genes/human/DRC9/DRC9-bioinformatics/iq_contacts.py 8J07.cif.gz`. Counts use the canonical DRC9 IQ region and every modeled DRC8 or CALM1 chain. Each pair has one C-alpha from each chain within 8 Å.
+Walton et al. (PMID:37258679), deposited 8J07 human coordinates. Download the [mmCIF file](https://files.rcsb.org/download/8J07.cif.gz) and run `uv run python genes/human/DRC9/DRC9-bioinformatics/iq_contacts.py 8J07.cif.gz` from the repository root with the project’s Biopython and SciPy dependencies. The script reads the deposited entity descriptions and their chain mappings, then counts contacts between the canonical DRC9 IQ region and each modeled DRC8 or CALM1 chain. Each pair has one C-alpha from each chain within 8 Å.
 
 8J07 | DRC9 GF 393–422 | DRC8 E | 49 C-alpha pairs within 8 Å
 
