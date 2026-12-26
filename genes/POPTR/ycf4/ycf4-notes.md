@@ -143,7 +143,18 @@ made seven suggestions. Addressed here:
   assembly factor) is.
 
 Declined, with reasons given on the PR: adding `NEW` rows to the MISSI reviews
-(suggestion 7). The MISSI entries have no GOA rows at all and the whole MISSI plastid
-corpus uses `existing_annotations: []`; changing two of them would diverge from their
-siblings, and changing all of them is a corpus-wide convention question outside this PR's
-slice. Raised with the coordinating session instead.
+(suggestion 7). The MISSI entries have no GOA rows at all, and counted on the branch
+**92 of the 100 MISSI gene reviews carry `existing_annotations: []`** (the 8 populated
+ones confirm the count discriminates; POPTR, by contrast, has 142 reviews and none
+empty, so the pattern is specific to the MISSI plastid corpus rather than an artifact of
+how reviews are written). Changing two of them would make them outliers against
+ninety-two siblings, and changing all is a corpus-wide convention question outside this
+PR's slice. Raised with the coordinating session, which has put it to the maintainer as
+its own item.
+
+Two further reasons worth recording, which sharpen the point: adding rows so that a
+validator warning clears would make **the warning the justification rather than the
+evidence**, inverting the bar CLAUDE.md sets for `NEW` (the participation test, the
+comparator check, "use this conservatively"). And the warning in question fires *by
+construction* for every entry whose GOA file is header-only — a signal that cannot do
+otherwise across a whole class of entry is not evidence of a defect in any member of it.
