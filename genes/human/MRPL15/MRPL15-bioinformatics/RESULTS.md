@@ -6,13 +6,15 @@ RBPbase lists MRPL15 in both the HEK293 and HeLa poly(A) capture experiments. Th
 
 All 13 Reactome event paths pass through the 39S particle before reaching R-HSA-5368193. The separate IntAct extract reports the assay, interacting accessions and record identifiers for each original human IPI pair. [Event paths](participants.tsv) · [Interaction records](intact.tsv)
 
+The two InterPro entries IPR005749 and IPR030878 each map to structural constituent of ribosome, translation and large ribosomal subunit. The curated UniProt location SL-0173 maps to mitochondrion. The extract preserves all seven source lines. [GO external mappings](external_mappings.tsv)
+
 ## Reproduction
 
 Run the Python files from this directory. The structure analysis uses Biopython, NumPy, SciPy and requests. Its optional `--coordinate-dir` argument reads locally retained lowercase PDB codes with the suffix `.cif.gz`. The remaining database queries use requests. The workbook readers use openpyxl (assembly, MitoCoP and RBPbase) and xlrd (MitoCarta).
 
 ```bash
 outdir=$(mktemp -d)
-for analysis in structure chains participants intact
+for analysis in structure chains participants intact external_mappings
 do
     python "$analysis.py" > "$outdir/$analysis.tsv" || exit 1
     diff -u "$analysis.tsv" "$outdir/$analysis.tsv" || exit 1
