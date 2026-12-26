@@ -16,3 +16,24 @@ python "$b/chains.py" > chains.tsv
 python "$b/structure.py" > structure.txt
 python "$b/participants.py" > participants.tsv
 ```
+
+## Family and annotation sources
+
+PANTHER 19.0 aligns human uS17m to 36 other leaves. The alignment extract gives the number of identical and comparable residues for each pair and the states at human Arg5, Arg73 and Lys78. The Ensembl extract joins the UniProt accessions to their ape gene models. For the two chimpanzee SF2 candidates, it lists all genes overlapping the human LASTZ_NET interval. [Alignment extract](family.tsv) · [Genomic records](loci.tsv)
+
+The mapping extract contains the original InterPro2GO and UniProt location mapping lines. The IntAct extract lists the screening and validated records for the two human pairs. [Mappings](mappings.tsv) · [Interactions](intact.tsv)
+
+Four uS17m deposits have chain-to-accession and citation mappings. Human 3J9M and 7QI4 show direct uS17m–mS26 contacts. Bovine 3JD5 identifies P82916 as chain Q, and human 6ZM5 places Q9Y2R5 in the OXA1L-bound mitoribosome. [Chains and citations](chains.tsv) · [Measured contacts](structure.txt)
+
+Run these commands from the repository root using the project environment. For the workbook extraction, openpyxl reads the XLSX file and xlrd reads the two legacy XLS files.
+
+```sh
+b=genes/human/MRPS17/MRPS17-bioinformatics
+python "$b/family.py" > family.tsv
+python "$b/loci.py" > loci.tsv
+python "$b/mappings.py" > mappings.tsv
+python "$b/intact.py" > intact.tsv
+python "$b/tables.py" --mitocop mmc2.xlsx --fly pnas.1515623112.sd02.xls --mitocarta human.mitocarta3.0.xls > tables.tsv
+```
+
+The workbook hashes and extracted cells are recorded in [tables.tsv](tables.tsv). [Human MitoCoP Table S1](https://pmc-oa-opendata.s3.amazonaws.com/PMC8664129.1/mmc2.xlsx) · [Drosophila muscle APEX Dataset S2](https://www.ebi.ac.uk/biostudies/files/S-EPMC4593093/pnas.1515623112.sd02.xls) · [Human MitoCarta3.0](https://sites.broadinstitute.org/files/mitocarta/files/documents/human.mitocarta3.0.xls)

@@ -1,43 +1,15 @@
-# Animal mitochondrial small ribosomal subunit protein uS17m
+# PTHR24088 and the animal uS17m proteins
 
-## PANTHER placements
+## Ancestral function and protein detection
 
-PANTHER 19.0 places 37 animal sequences from 30 species in PTHR24088. SF0 contains 30 sequences, SF1 two and SF2 five. [Source](https://www.pantherdb.org/panther/family.do?clsAccession=PTHR24088)
+PANTHER 19.0 contains 37 proteins from 30 animal species. Thirty leaves belong to SF0, two to SF1, and five to SF2. The human and bovine PAINT seeds both lie in the eutherian branch, nine steps below the bilaterian gain. [Reference leaves](../../../genes/human/MRPS17/MRPS17-bioinformatics/family.tsv) · [PAINT node](PTHR24088-tree-nodes.yaml)
 
-At the bilaterian root the 29 deuterostome and eight protostome leaves form separate branches. The two PAINT donors, cattle and human, meet nine nodes below the gain in Eutheria. [Source](https://www.pantherdb.org/panther/family.do?clsAccession=PTHR24088)
+The bovine small-subunit structure provides direct membership evidence. “Here we present the cryo-EM structure analysis of the small (28S) subunit (SSU) of the 55S mitoribosome.” [PMID:24799711](https://pubmed.ncbi.nlm.nih.gov/24799711/) PDBe maps 3JD5 chain Q to P82916. The human small subunit likewise contains Q9Y2R5 in both 3J9M and 7QI4. [Protein and chain assignments](../../../genes/human/MRPS17/MRPS17-bioinformatics/chains.tsv)
 
-Bovine P82916 is a directly observed 28S constituent in the bovine mitochondrial small-subunit structure and shares 114 identities across all 130 aligned positions with human MRPS17. [Source](https://pubmed.ncbi.nlm.nih.gov/24799711/)
+Chen et al. applied APEX in fly muscle. “We demonstrate that APEX labeling functions effectively in multiple fly tissues for different subcellular compartments and maps the mitochondrial matrix proteome of Drosophila muscle to demonstrate the power of APEX for characterizing subcellular proteomes in live cells.” [PMID:26362788](https://pubmed.ncbi.nlm.nih.gov/26362788/) Dataset S2 row 107 designates fly mRpS17 as detected. It reports no replicate enrichment ratio for this protein. Detection in that survey cannot establish incorporation into a purified fly 28S particle. [Primary workbook row](../../../genes/human/MRPS17/MRPS17-bioinformatics/tables.tsv)
 
-The release alignment includes fly Q9W199 and C. elegans Q11189 in SF0, with 35 human-identical residues across 119 and 129 comparable positions, respectively. [Source](https://www.pantherdb.org/panther/family.do?clsAccession=PTHR24088)
+## Which primate loci carry the structural role?
 
-## Evidence outside the mammalian seed clade
+The two SF1 chromosome 18 models retain the aligned Lys78 but have a gap at human Arg73. SF2 includes both human MRPS17 and additional chimpanzee copies. LASTZ_NET maps two of these genomic intervals to the human processed pseudogenes MRPS17P1 and MRPS17P9. That describes the human loci. It leaves translation and small-subunit incorporation of the chimpanzee products open. Two other ape accessions lie in release SF2 but have SF0 cross-references in current UniProt. [Alignment per accession](../../../genes/human/MRPS17/MRPS17-bioinformatics/family.tsv) · [UniProt and Ensembl records](../../../genes/human/MRPS17/MRPS17-bioinformatics/loci.tsv)
 
-Figure 4 of Suzuki et al. aligns the 130-residue human S17 sequence with its mouse, Drosophila and C. elegans homologs, including the extended invertebrate C termini. [Source](https://doi.org/10.1074/jbc.M103236200)
-
-Figure S5 of Chen et al. shows a colored mRpS17 node in the fly mitochondrial 28S panel. The legend reserves gray for undetected proteins. This shows that mRpS17 was quantified in the comparison. Its position in the panel reflects the input complex annotation, and the experiment did not isolate native 28S particles. [Source](https://genepath.med.harvard.edu/perrimon/papers/2015_PNAS_Chen.pdf#page=13)
-
-## Primate homologs
-
-The two SF1 proteins, chimpanzee A0A2I3TB33 and gorilla A0A2I2ZMH5, are 125-residue chromosome 18 gene models with protein-coding biotypes in Pan_tro_3.0 and gorGor4, respectively. [Source](https://rest.ensembl.org/lookup/id/ENSPTRG00000048604?content-type=application/json)
-
-The gorilla SF1 gene model is ENSGGOG00000044141 on chromosome 18. [Source](https://rest.ensembl.org/lookup/id/ENSGGOG00000044141?content-type=application/json)
-
-Chimpanzee SF2 contains a chromosome 1 model, a chromosome X model and K7DHP6. K7DHP6 shares 129 identities in 130 positions with human uS17m, whereas the chromosome X model shares 114. [Source](https://www.pantherdb.org/panther/family.do?clsAccession=PTHR24088)
-
-The release tree places chimpanzee K7DHP6 and gorilla A0A2I2Y3N5 in SF2, while their current UniProt records cross-reference SF0. The gorilla entry maps to the named MRPS17 locus on chromosome 7. [Source](https://www.uniprot.org/uniprotkb/A0A2I2Y3N5/entry)
-
-Human Arg73 occupies release alignment column 73, which has a gap in both SF1 proteins, while the Lys78 column retains lysine in both. The SF1 sequences still match the human protein at 109 and 108 of 125 aligned positions. [Source](https://www.pantherdb.org/panther/family.do?clsAccession=PTHR24088)
-
-## RNA contacts
-
-The 3J9M model places uS17m Arg73 NH2 2.57 Å from phosphate oxygen OP2 of 12S rRNA G769, within a surface of 46 residue–nucleotide pairs at or below 4 Å. [Source](https://www.rcsb.org/structure/3J9M)
-
-In 7QI4 the same Arg73–G769 contact measures 2.35 Å, Lys78 NZ approaches G749 O3′ to 2.40 Å and the protein has 50 residue–nucleotide pairs at or below 4 Å. [Source](https://www.rcsb.org/structure/7QI4)
-
-The human 7QI4 model resolves uS17m Arg5 NH1 2.59 Å from U727 OP1 of 12S rRNA. Residues 4–113 of chain AN are observed in 7QI4 and residues 5–111 in 3J9M. [Source](https://www.rcsb.org/structure/7QI4)
-
-## Synteny of two chimpanzee SF2 copies
-
-Ensembl LASTZ_NET maps the chimpanzee A0A2I3TI44 locus to human MRPS17P1 on chromosome 1 and A0A2I3RPA9 to human MRPS17P9 on chromosome X. Both human loci are annotated as processed pseudogenes. [Chromosome 1 alignment](https://rest.ensembl.org/alignment/region/pan_troglodytes/1:44532862-44533278?species_set=homo_sapiens;species_set=pan_troglodytes;method=LASTZ_NET) · [MRPS17P1](https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000268949) · [Chromosome X alignment](https://rest.ensembl.org/alignment/region/pan_troglodytes/X:118987484-118987876?species_set=homo_sapiens;species_set=pan_troglodytes;method=LASTZ_NET) · [MRPS17P9](https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000227814)
-
-The corresponding chimpanzee models retain long open reading frames. Synteny identifies the duplicated loci. Direct evidence of their expression and incorporation into native chimpanzee 28S particles remains missing.
+Arg73 contacts G769 in both human structures. Fly and worm have different residues at the aligned position. The extended protein–RNA interface makes single-residue conservation insufficient to establish or rule out RNA binding in an ortholog. [Human contacts](../../../genes/human/MRPS17/MRPS17-bioinformatics/structure.txt) · [Family alignment extract](../../../genes/human/MRPS17/MRPS17-bioinformatics/family.tsv)

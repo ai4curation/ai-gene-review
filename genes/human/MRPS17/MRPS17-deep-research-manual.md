@@ -14,11 +14,7 @@ uS17m and mS26 enter the growing human B5 small-subunit assembly cluster togethe
 
 ## The 2001 proteomics studies
 
-Suzuki et al. isolated the 28S particles from bovine liver mitochondria, identified proteins by peptide analysis, and used expressed-sequence databases to identify the corresponding human and mouse coding sequences. [Source](https://doi.org/10.1074/jbc.M103236200)
-
-Figure 4 of Suzuki et al. aligns the 130-residue human S17 sequence with its mouse, Drosophila and C. elegans homologs, including the extended invertebrate C termini. [Source](https://doi.org/10.1074/jbc.M103236200)
-
-QuickGO lists 202 annotations from PMID 11402041, including 66 bovine HDA rows and 27 human ISS rows. Its only three human HDA rows are all on MRPS17. [Source](https://www.ebi.ac.uk/QuickGO/annotations?reference=PMID%3A11402041)
+Suzuki et al. purified bovine mitoribosomes and inferred the corresponding human and mouse sequences. “Mitochondria were prepared from a fresh bovine liver according to standard methods in the literature (23).” [PMID:11402041](https://pubmed.ncbi.nlm.nih.gov/11402041/) “Twenty one proteins from the small subunit were identified, including 11 new proteins along with their complete cDNA sequences from human and mouse.” [PMID:11402041](https://pubmed.ncbi.nlm.nih.gov/11402041/)
 
 Bovine P82916 is a directly observed 28S constituent in the bovine mitochondrial small-subunit structure and shares 114 identities across all 130 aligned positions with human MRPS17. [Source](https://pubmed.ncbi.nlm.nih.gov/24799711/)
 
@@ -26,7 +22,7 @@ The separate mammalian small-subunit composition study of Cavdar Koc et al. expl
 
 ## Protein localization and inferred annotations
 
-MitoCoP supplementary Table S1 designates Q9Y2R5 as the representative of mitochondrial protein group 2159 in row 691, and the summary sheet records MRPS17 in row 612. [Source](https://pmc-oa-opendata.s3.amazonaws.com/PMC8664129.1/mmc2.xlsx)
+Q9Y2R5 is the leading accession among three majority proteins in MitoCoP protein group 2159, which has 42 associated accessions. [Primary workbook rows](MRPS17-bioinformatics/tables.tsv)
 
 UniProt describes MRPS17 as mitochondrial with experimental support from the human mitochondrial ribosome structure. [Source](https://www.uniprot.org/uniprotkb/Q9Y2R5/entry)
 

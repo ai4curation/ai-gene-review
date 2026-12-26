@@ -1,17 +1,23 @@
-# MRPS17 annotation decisions
+# Human MRPS17 annotation decisions
 
-## Assay species and source resolution
+## The assay species in the early proteomic studies
 
-Suzuki et al. isolated the 28S particles from bovine liver mitochondria, identified proteins by peptide analysis, and used expressed-sequence databases to identify the corresponding human and mouse coding sequences. [Source](https://doi.org/10.1074/jbc.M103236200)
+Suzuki et al. purified the mitoribosome from bovine tissue. “Mitochondria were prepared from a fresh bovine liver according to standard methods in the literature (23).” [PMID:11402041](https://pubmed.ncbi.nlm.nih.gov/11402041/) They used sequence databases to identify the corresponding coding sequences. “Twenty one proteins from the small subunit were identified, including 11 new proteins along with their complete cDNA sequences from human and mouse.” [PMID:11402041](https://pubmed.ncbi.nlm.nih.gov/11402041/) The gene review asks UniProt to check the evidence code on its three human HDA rows. Human 3J9M chain AN and bovine 3JD5 chain Q have independent, species-specific assignments. [Deposited chain mappings](MRPS17-bioinformatics/chains.tsv)
 
-QuickGO lists 202 annotations from PMID 11402041, including 66 bovine HDA rows and 27 human ISS rows. Its only three human HDA rows are all on MRPS17. [Source](https://www.ebi.ac.uk/QuickGO/annotations?reference=PMID%3A11402041)
+Koc et al. identified mammalian small-subunit proteins by peptide analysis and inferred coding sequences for the human homologs. “Peptide sequence information was used to search the human EST data bases and complete coding sequences of the proteins were assembled.” [PMID:11279123](https://pubmed.ncbi.nlm.nih.gov/11279123/) The target list includes S17. “Fourteen of this group of proteins are homologs of the Escherichia coli 30 S ribosomal proteins S2, S5, S6, S7, S9, S10, S11, S12, S14, S15, S16, S17, S18, and S21.” [PMID:11279123](https://pubmed.ncbi.nlm.nih.gov/11279123/) This resolves the mitochondrial translation context on the NAS row. IPR000266 supplies only a general translation mapping. [Mapping records](MRPS17-bioinformatics/mappings.tsv)
 
-The human 7QI4 model resolves uS17m Arg5 NH1 2.59 Å from U727 OP1 of 12S rRNA. Residues 4–113 of chain AN are observed in 7QI4 and residues 5–111 in 3J9M. [Source](https://www.rcsb.org/structure/7QI4)
+## RNA contacts and particle assembly
 
-## Protein interaction records
+In both human 3J9M and 7QI4, Arg73 approaches phosphate oxygen OP2 of 12S rRNA G769. In 7QI4 the N-terminal Arg5 also contacts U727. The observed chain begins at residue 4 in that model and residue 5 in 3J9M, inside the region UniProt assigns to a predicted transit peptide. Neither model identifies the precise mature N terminus. [Coordinates](MRPS17-bioinformatics/structure.txt) · [Observed residue ranges](MRPS17-bioinformatics/chains.tsv)
 
-IntAct records human MRPS17 and WFS1 (O76024) as a validated two-hybrid pair in EBI-26207964 from PMID 32814053. [Source](https://www.ebi.ac.uk/intact/interaction/EBI-26207964)
+Assembly intermediates place uS17m with mS26 in the small-subunit body. “Assembly of the B5 cluster starts with the formation of three modules B2–B4; association of the foot MRPs mS27 and mS34 (B3) initiates cluster biogenesis, which is followed by recruitment of mS22–mS25 (B2) and uS17m–mS26 (B4), with mS40 and bS16m then finally joining.” [PMID:38992089](https://pubmed.ncbi.nlm.nih.gov/38992089/) Both mature human structures also resolve a direct uS17m–mS26 contact. [Coordinate results](MRPS17-bioinformatics/structure.txt)
 
-IntAct records human MRPS17 and GRN (P28799) as a validated two-hybrid pair in EBI-26171303 from PMID 32814053. [Source](https://www.ebi.ac.uk/intact/interaction/EBI-26171303)
+## Localization and physical interactions
 
-Table I of Koc et al. pairs bovine P82916 with human Q9Y2R5. In the independent Suzuki study, Figure 1A assigns S17 to the bovine 55S preparation. Figure 4 aligns the human S17 sequence. These species assignments matter for the three human HDA rows. [Koc et al.](https://doi.org/10.1074/jbc.M100727200) [Suzuki et al.](https://doi.org/10.1074/jbc.M103236200)
+The human mitoribosome structure explains why Reactome lists the assembled particle at the inner membrane. “We report cryo-electron microscopy structures of human mitoribosomes with nascent polypeptide, bound to the insertase oxidase assembly 1-like (OXA1L) through three distinct contact sites.” [PMID:33602856](https://pubmed.ncbi.nlm.nih.gov/33602856/) The tether involves a large-subunit protein. “Thus, the interaction between OXA1L and mitoribosomes is mediated by mitoribosome-assembled mL45.” [PMID:33602856](https://pubmed.ncbi.nlm.nih.gov/33602856/) [Reactome participant paths](MRPS17-bioinformatics/participants.tsv)
+
+Human MitoCarta3.0 assigns MRPS17 to the matrix. The workbook lists literature and MS/MS among its inputs. “MitoCarta3.0 presents a revised inventory which is further annotated for sub-mitochondrial localization based on integrated analysis and MitoPathway membership based on literature curation.” [PMID:33174596](https://pubmed.ncbi.nlm.nih.gov/33174596/) [MitoCarta row](MRPS17-bioinformatics/tables.tsv)
+
+MitoCoP records Q9Y2R5 as the leading protein of group 2159, with three majority accessions among 42 group members. “To corroborate MitoCoP, we performed an additional multiple cell line subtractive proteomics experiment using Huh7 (human liver cells) and U2OS cells (human osteosarcoma cells) in addition to HEK293T and HeLa cells (Figure S3M).” [PMID:34800366](https://pubmed.ncbi.nlm.nih.gov/34800366/) [MitoCoP rows](MRPS17-bioinformatics/tables.tsv)
+
+The WFS1 and GRN IPI annotations belong to a human interaction screen. “Here, we report on an interactome map that focuses on neurodegenerative disease (ND), connects ∼5,000 human proteins via ∼30,000 candidate interactions and is generated by systematic yeast two-hybrid interaction screening of ∼500 ND-related proteins and integration of literature interactions.” [PMID:32814053](https://pubmed.ncbi.nlm.nih.gov/32814053/) IntAct distinguishes the two validated two-hybrid records, EBI-26207964 and EBI-26171303 respectively. Each pair supplies a partner for the original row. [IntAct records](MRPS17-bioinformatics/intact.tsv)

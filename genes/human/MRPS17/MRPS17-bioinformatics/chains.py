@@ -1,4 +1,4 @@
-"""Resolve the human uS17m chain, residue coverage and primary citation in each deposition."""
+"""Resolve uS17m chain identity, residue coverage and primary citation in each deposition."""
 import requests
 
 
@@ -8,10 +8,10 @@ def get(route, pdb):
     return response.json()[pdb]
 
 
-for pdb in ("3j9m", "7qi4"):
-    record = get("mappings/uniprot", pdb)["UniProt"]["Q9Y2R5"]
+for pdb, accession in (("3j9m", "Q9Y2R5"), ("7qi4", "Q9Y2R5"), ("6zm5", "Q9Y2R5"), ("3jd5", "P82916")):
+    record = get("mappings/uniprot", pdb)["UniProt"][accession]
     chains = sorted({row["chain_id"] for row in record["mappings"]})
-    print("PDBe", pdb.upper(), "UniProt", "Q9Y2R5", record["identifier"], ",".join(chains), sep="\t")
+    print("PDBe", pdb.upper(), "UniProt", accession, record["identifier"], ",".join(chains), sep="\t")
     for molecule in get("pdb/entry/polymer_coverage", pdb)["molecules"]:
         for chain in molecule["chains"]:
             if chain["chain_id"] in chains:
