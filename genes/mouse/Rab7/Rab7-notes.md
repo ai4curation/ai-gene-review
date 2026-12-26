@@ -127,15 +127,28 @@ TOO_DEEP with a MOVE_IBD proposal in
 `GO:0005794` Golgi apparatus (IDA, PMID:11042173) was MARK_AS_OVER_ANNOTATED. **Changed
 to KEEP_AS_NON_CORE.** Two reasons:
 
-1. `projects/ORGANELLES.md` covers GO:0005794 as a root organelle term, and its
-   direct-evidence rule names *organelle proteomics* as exactly the kind of assay that
-   cannot resolve a sub-compartment, giving it ACCEPT or KEEP_AS_NON_CORE. The policy
-   does not offer MARK_AS_OVER_ANNOTATED for such a row, and it forbids downgrading a
-   root organelle term for being general.
-2. The review contradicted itself: it accepts `GO:0042147` retrograde transport, endosome
-   to Golgi. A protein required for endosome-to-Golgi retrieval is expected to be
-   recoverable from a Golgi membrane preparation, so the detection is what the rest of
-   the review predicts rather than something to explain away as contamination.
+1. **The organelle claim holds.** The review accepts `GO:0042147` retrograde transport,
+   endosome to Golgi — carried in human by an IMP from the retromer-recruitment work on
+   RAB7A itself, not by transfer from Rab7b. A protein required for endosome-to-Golgi
+   retrieval is one the rest of this review predicts should be recoverable from a Golgi
+   membrane preparation, so the detection is consistent with the accepted process rather
+   than something to explain away as contamination. This is the argument that carries
+   the reversal.
+2. `projects/ORGANELLES.md` covers GO:0005794 as a root organelle term, so it is not to
+   be downgraded for being general and must not be MODIFYed to a sub-compartment — and a
+   bulk Golgi-membrane proteomic survey could not resolve one anyway.
+
+**Correction (2026-12-26, after PR review).** A first version of reason 2 above also
+claimed the policy "does not license MARK_AS_OVER_ANNOTATED" for a direct-evidence
+organelle row. That was wrong and is withdrawn. `projects/ORGANELLES.md` contains the
+opposite precedent: both of STOM's `GO:0005739` rows, the IDA included, are
+MARK_AS_OVER_ANNOTATED, because the full text showed ER/MAM co-fractionation and imaging
+showed no mitochondrial pattern (see the STOM entry and the summary table on that page).
+The direct-evidence rule gives ACCEPT or KEEP_AS_NON_CORE *when the organelle claim
+holds*; it is not a bar on the action when the claim fails. The reviewer caught this, and
+it mattered more than a wrong call on one row would have — other reviews cite that page,
+and a false statement about what a policy licenses travels further than a misjudged row.
+The outcome here is unchanged, because reason 1 was always the load-bearing one.
 
 The argument the other way is in `Rab7-deep-research-manual.md`: Golgi-directed traffic
 belongs to Rab7b, not Rab7a [PMID:23179371]. The paralog division is correct and the

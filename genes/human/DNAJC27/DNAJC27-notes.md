@@ -137,6 +137,30 @@ change and DNAJC27 remains its negative control.
   pathway, and the partner information had nowhere else to live after the bare
   protein-binding rows went.
 
+### Why `GO:0005078` MAP kinase scaffold activity was not proposed
+
+Added after PR review raised it, and worth recording because the omission looked odd:
+both `core_functions` descriptions use the word "scaffold" while the MFs attached to them
+are GTP binding and MAP-kinase-kinase binding, and UniProt's FUNCTION text reads almost
+like the term's definition ("May act as a nuclear scaffold for MAPK1… leading to enhanced
+ERK1/ERK2 signaling"). The term is live (checked against QuickGO `/complete` on
+2026-12-26: `MAP kinase scaffold activity`, MF branch, not obsolete).
+
+Three things argue against proposing it, and they are why the two binding terms are the
+conservative choice:
+
+- Its definition requires binding "multiple kinases of the MAPKKK cascade, and also
+  upstream signaling proteins, permitting those molecules to function in a coordinated
+  way" — simultaneous, coordinated engagement. Nothing available shows MEK1 and ERK2 held
+  on one RBJ molecule at once, as opposed to each bound in separate experiments.
+- UniProt hedges the scaffold reading with "May".
+- The evidence is `ECO:0000250`, curated similarity from mouse Q8CFP6 — good enough for a
+  binding claim, thin for an activity claim about assembly.
+
+`GO:0031434` and `GO:0051019` say exactly what was observed and no more. If a ternary
+RBJ–MEK–ERK complex is ever shown, `GO:0005078` becomes the better term and should
+replace both.
+
 ### Left alone
 
 `GO:0005525` GTP binding stays ACCEPT. Its support is UniProt `FT BINDING` features

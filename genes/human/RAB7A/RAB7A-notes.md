@@ -69,6 +69,17 @@ GO:0006629 case is the sharpest: its two proposed replacements, lipophagy and ly
 to ER cholesterol transport, are **not** descendants of lipid metabolic process, so that
 MODIFY was a lateral substitution dressed as a refinement.
 
+The lipophagy half of that is the one worth double-checking, and it was — the PR reviewer
+flagged honestly that it could not confirm the parentage offline (this checkout carries
+only `cache/ontologies/go.tsv`, labels without parentage), and the claim is mildly
+surprising given that the review's own `GO:0016042` row describes RAB7A's lipid-catabolism
+annotation as acting *through* lipophagy. Re-checked against a live service on 2026-12-26:
+QuickGO `terms/GO:0061724/ancestors?relations=is_a,part_of` returns 8 ancestors,
+`GO:0006629` **not** among them and `GO:0016042` not among them, with `GO:0006914`
+autophagy present. So lipophagy really does sit outside the lipid-metabolism branch, and
+the TOO_GENERAL verdict rests on `GO:0016042`, which *is* a descendant and *is* accepted
+here.
+
 Four of these seven rows previously said "too general" or "accurate but general" in
 `reason` while carrying ACCEPT or KEEP_AS_NON_CORE — the action/reason mismatch the
 rules name explicitly.
