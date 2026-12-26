@@ -38,8 +38,9 @@ regulation-of-cytolysis terms. Counting annotations GO-wide, not just here:
 | **GO:0045919 positive regulation of cytolysis** | **0** | **0** |
 
 **The three surviving regulation terms carry three annotations between them, in
-all of GOA.** PomBase's 2020 "Can we go ahead with this?" has no migration cost
-attached to it: there is essentially nothing to migrate. The three are
+all of GOA.** PomBase's 2020 "Can we go ahead with this?" has almost no migration
+cost attached to it — but not quite none, and the exception is instructive. The
+three are
 
 - GO:0042268 — mouse Rraga, ISO, GO_REF:0000008, MGI. A projection, not
   experimental. Regulation of cytolysis on a Rag GTPase is surprising enough to
@@ -48,10 +49,34 @@ attached to it: there is essentially nothing to migrate. The three are
   chicken Cremp (Q9DEG0), IDA PMID:11123320, AgBase.
 - GO:0045919 — none.
 
-The lambda S row is in this corpus, and it already has a better home: S is the
-holin and S107 the antiholin, so the claim is lysis **timing**, which belongs with
-the phage-lysis branch. This review MODIFYs lambda S's GO:0031640 row to
-GO:0044659 on exactly that reading.
+**Two of the three are free; the third is not.** The lambda S row is in this
+corpus and this review **accepts** it as a core function: `genes/LAMBD/S` holds
+GO:0045918 as ACCEPT, reasoned as the core regulatory function of the S-107
+antiholin isoform of the dual-start S gene, and carries GO:0045918 in
+`core_functions[].directly_involved_in`. So for one of the three terms this corpus
+does rely on the term, with direct experimental evidence behind it (real-time
+fluorescence microscopy of S105-GFP and S107-CFP fusions, PMID:21187415).
+
+**And it has no fitting replacement.** The three candidates all fail:
+
+- GO:0044659 *viral release from host cell by cytolysis* is where this review
+  MODIFYs lambda S's **separate** GO:0031640 holin row, but it is not a
+  negative-regulation term and cannot carry S-107's inhibitory claim.
+- GO:0039639 *suppression by virus of host cell lysis in response to
+  superinfection* is the term that works for the T4 antiholin rI, but it is
+  specific to superinfection, while S-107 is the constitutive lysis-timing
+  regulator.
+- GO:0048525 *negative regulation of viral process* is the only live ancestor that
+  fits the direction, and it is far too broad. There is no *negative regulation of
+  viral release from host cell* term: searching OLS and QuickGO on 2026-12-24 for
+  that phrase returns only GO:0044790 *suppression of viral release by host*,
+  which is the host acting on the virus, the opposite agent.
+
+So the honest statement is narrower than "costs nothing": **retiring GO:0042268
+and GO:0045919 costs nothing, and retiring GO:0045918 costs one accepted core
+function that would need a new term — most likely a negative-regulation sibling
+under viral release, which GO does not yet have.** That is the same shape as the
+NINJ1 finding in section 3, and it is on this project's plan to revisit the row.
 
 By contrast GO:0019835 itself carries 15,951 direct annotations, so the
 do-not-annotate half is the one with consequences — and it is the half the
@@ -61,21 +86,37 @@ evidence below argues against.
 
 Breaking the 15,951 direct annotations down GO-wide:
 
-| | Count |
+| Evidence | Count |
 |---|---:|
 | IEA | 15,848 (99.4%) |
 | IBA | 66 |
-| ISS | 16 |
+| ISS | 10 |
 | ISO | 6 |
-| Experimental (`ECO:0000269` and descendants) | 21 |
+| IDA | 15 |
+| IMP | 5 |
+| EXP | 1 |
+| **Total** | **15,951** |
 
 | Assigned by | Count |
 |---|---:|
-| UniProt | 15,505 (97%) |
+| UniProt | 15,505 (97.2%) |
 | InterPro | 265 |
 | Ensembl | 78 |
 | GO_Central | 68 |
-| RGD, dictyBase, PseudoCAP, others | 8 |
+| EnsemblMetazoa | 21 |
+| RGD | 4 |
+| EnsemblProtists | 3 |
+| dictyBase | 2 |
+| PseudoCAP | 2 |
+| AgBase, CACAO, DisProt | 1 each |
+| **Total** | **15,951** |
+
+Both tables are exhaustive and reconcile to the direct-annotation total. One
+caution for anyone re-running these numbers: QuickGO's `evidenceCode` filter
+defaults to `descendants`, so a query for `ECO:0000250` (ISS) silently includes
+`ECO:0000266` (ISO), and one for `ECO:0000269` returns all 21 experimental rows
+rather than the single row coded EXP. An earlier draft of this note double-counted
+on exactly that, and the tables above use `evidenceCodeUsage=exact` per code.
 
 So the original 2017 objection is right about the bulk of the term: it is fed by
 the KW-0204 (Cytolysis) keyword mapping that the term's own definition cites as
@@ -213,24 +254,24 @@ The 2017 objection rested on three kinds of annotation. Where each now stands:
 
 ### The E. coli rows are colicin lysis proteins, and they are the bacterial twin of the phage case
 
-GO:0019835 has 28 annotations in *E. coli* (taxon 562) today. **All 28 are IEA**,
-from the UniProt keyword mapping (GO_REF:0000120, GO_REF:0000104) and InterPro2GO
-(GO_REF:0000002). Not one is experimental. Checking the accessions against
-UniProt:
+GO:0019835 has 28 annotations in *E. coli* (taxon 562) today, on **28 distinct
+accessions, one row each**. **All 28 are IEA**: 12 from GO_REF:0000120, 6 from
+GO_REF:0000104 (both UniProt automatic) and 10 from GO_REF:0000002 (InterPro2GO).
+Not one is experimental. Resolving every accession against UniProtKB:
 
-| Accession | Protein name |
-|---|---|
-| P05821 | Lysis protein for colicin E1 |
-| P06963 | Lysis protein for colicins E2 and E3 |
-| P09181 | Lysis protein for colicin N |
-| P13344 | Lysis protein for colicin E5 |
-| Q46785, O52991 | Lysis protein for colicin |
-| P02987 | Lysis protein |
-| A0A0H2Z0I8 (yegX) | Lysozyme (KW-0081 Bacteriolytic enzyme) |
+| What the entry is | Accessions | Count |
+|---|---|---:|
+| Colicin / bacteriocin lysis protein | P02987, P05821, P06963, P09181, P10099, P13344, P13345, P15176, Q03709, Q46785, Q47127, Q51611, Q57131, Q79D20, Q7B490, Q9XB45, O52991, T2D2Z6, A0A068B5H9, A0A0B5E6E2, B9VMA2 | **21** |
+| Lysozyme or other lytic enzyme | A0A0H2Z0I8 (yegX), A0A0H3EJ03, A7ZNS1, B7L9X3, B7MEF7, B7UFB9 | 6 |
+| Uropathogenic specific protein (Usp) | Q9LCC7 | 1 |
+| **Total** | | **28** |
 
-Colicin lysis proteins — bacteriocin release proteins — are plasmid-encoded
-outer-membrane lipoproteins that permeabilise the **producing cell's own**
-envelope so the colicin can get out. That is self-lysis in the service of
+**Three quarters of them are bacteriocin release proteins**, and UniProt names one
+of them exactly that: P02987 is "Lysis protein (Bacteriocin release protein) (BRP)
+(Protein H)". The named colicins run E1 through E9 plus N.
+
+Colicin lysis proteins are plasmid-encoded outer-membrane lipoproteins that
+permeabilise the **producing cell's own** envelope so the colicin can get out. That is self-lysis in the service of
 releasing a toxin, and it is structurally the same thing as a phage holin lysing
 its host to release virions. The thread's "autolysis or same-species killing"
 reading is correct for these rows, and they sit in the one place the 2017 work
@@ -309,10 +350,13 @@ is ambiguous between them:
 **What gene review cannot settle**: whether GO:0051715 should still be obsoleted
 now that it has children and 1,999 direct annotations; whether GO:0019835 becomes
 a do-not-annotate grouping term; and what, if anything, replaces the regulation
-terms. Those are editor decisions. What the evidence does say is that two of them
-are cheaper than they look — the regulation terms cost three annotations — and
-one is dearer: retiring GO:0019835 from annotation without first creating a
-self-lysis term strands the ninjurins and the colicin lysis proteins.
+terms. Those are editor decisions. What the evidence does say is where the costs
+actually fall. Retiring GO:0042268 and GO:0045919 costs nothing: one ISO
+projection and zero annotations. Retiring GO:0045918 costs one accepted core
+function, the lambda S-107 antiholin, which has no fitting replacement term.
+Retiring GO:0019835 from annotation is the expensive one: without a self-lysis
+term created first it strands the ninjurins and the 21 colicin lysis proteins, and
+removes the proposed parent of the term NINJ1 already needs.
 
 ## Provenance
 
@@ -322,5 +366,5 @@ self-lysis term strands the ninjurins and the colicin lysis proteins.
 | Subtree membership and ancestry | `go.obo` release 2026-07-26 | 2026-12-24 |
 | GO:0005677-style logical definitions | `go-edit.obo`, repository master | 2026-12-24 |
 | GO-wide annotation counts and breakdowns | QuickGO `annotation/search` by `goId`, with `evidenceCode` and `assignedBy` filters | 2026-12-24 |
-| *E. coli* protein identities | UniProtKB REST, per accession | 2026-12-24 |
+| *E. coli* protein identities | UniProtKB REST, all 28 accessions | 2026-12-24 and 2026-12-26 |
 | Rows, actions, replacement targets | this corpus's review YAML and `GENE-goa.tsv` files | 2026-12-24 |

@@ -26,8 +26,9 @@ never considered.
 **The audit is done.** The evidence is in
 [evidence-note.md](CYTOLYSIS_TERMS/evidence-note.md), written for the issue
 owners. Its four headline findings: the three surviving regulation-of-cytolysis
-terms carry **three annotations between them in all of GOA**, so obsoleting them
-costs nothing; GO:0019835 is 99.4% IEA and 97% UniProt-assigned, but its 21
+terms carry **three annotations between them in all of GOA**, so two of the three
+cost nothing to obsolete and the third costs one accepted core function with no
+fitting replacement; GO:0019835 is 99.4% IEA and 97% UniProt-assigned, but its 21
 experimental rows include three `NOT|involved_in` rows on NINJ2, which only mean
 something if the term names a real process; tagging GO:0019835 do-not-annotate
 would strand the ninjurins, because GO has `disruption of plasma membrane
@@ -137,9 +138,17 @@ What stands out:
 What the audit added, with the numbers in
 [evidence-note.md](CYTOLYSIS_TERMS/evidence-note.md):
 
-- **The regulation terms cost nothing to retire.** GO:0042268, GO:0045918 and
-  GO:0045919 carry 1, 2 and 0 annotations GO-wide. PomBase's 2020 question has no
-  migration burden behind it.
+- **Two of the three regulation terms cost nothing to retire; the third does
+  not.** GO:0042268, GO:0045918 and GO:0045919 carry 1, 2 and 0 annotations
+  GO-wide. GO:0042268's single row is an ISO projection and GO:0045919 has none,
+  so those two are free. But LAMBD/S holds GO:0045918 as **ACCEPT**, reasoned as
+  the core regulatory function of the S-107 antiholin and carried in
+  `core_functions.directly_involved_in`, and no live term fits as a replacement:
+  GO:0044659 is not a negative-regulation term, GO:0039639 is superinfection-
+  specific, and GO:0048525 *negative regulation of viral process* is far too
+  broad. There is no *negative regulation of viral release from host cell* term.
+  So PomBase's 2020 question is nearly cost-free, and the remainder is one new
+  term.
 - **GO:0019835 has 21 experimental annotations GO-wide, and three are negated.**
   NINJ2 carries `NOT|involved_in` from three papers by IDA. A NOT annotation
   presupposes the term names a process a gene product can be responsible for, so
@@ -207,6 +216,13 @@ What the audit added, with the numbers in
       no viral-release keyword. The condition separates entry lysozymes from exit
       endolysins, which is what `rules/curated/README.md` asks of a curated rule.
 - [ ] Review one colicin lysis protein and propose the bacteriocin-release term.
+      21 of the 28 *E. coli* GO:0019835 annotations are colicin lysis proteins,
+      one row each, all IEA; P05821 (colicin E1 lysis protein) is the candidate.
+- [ ] Revisit the LAMBD/S GO:0045918 row. It is the one annotation in this corpus
+      that the 2017 plan's obsoletion of the regulation terms would strand, and it
+      is an accepted core function. Either propose a negative-regulation sibling
+      under viral release, which GO does not have, or establish that GO:0048525
+      *negative regulation of viral process* is an acceptable home.
 
 ## STATUS
 
@@ -214,8 +230,8 @@ What the audit added, with the numbers in
   states and GO-wide annotation counts re-checked live. Two reviews corrected
   (`source_defects` added to BPT4/5 and BPT7/16 for the KW-0081 entry-lysozyme
   mis-mapping) and the evidence note written. Nothing posted upstream. Remaining:
-  a review of one colicin lysis protein, and the curated rule for the keyword
-  mapping.
+  a review of one colicin lysis protein, the curated rule for the keyword mapping,
+  and the LAMBD/S GO:0045918 row.
 - 2026-11-16: project scoped from the GO tracker backlog. No reviews started.
 
 ## NOTES
