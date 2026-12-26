@@ -12,8 +12,6 @@ Loss of Ttc23 separates the signaling defect from failure to build a cilium. [PM
 
 Figure 3b compares fibroblasts from the proband and controls. [PMID:32055034] “Similarly, TTC23 localizes to the shaft of the cilia in controls but is restricted mainly to the base of the cilia in patient fibroblasts.”
 
-Figure 3e of the same study measured agonist-induced GLI1 expression in control and affected fibroblasts (16DG0790). The patient response was lower (p = 0.01). [PMID:32055034, Figure 3e](https://www.nature.com/articles/s41436-020-0761-1.pdf#page=6)
-
 The glioblastoma knockdown result is a migration endpoint in these cells. [PMID:42158948] “Wound-healing assays demonstrated that TTC23 knockdown alone significantly impaired migratory capacity in both U87MG and U251MG cells, supporting a functional role of TTC23 in regulating glioblastoma cell motility (Figures 7C–F).”
 
 ## Interaction records
