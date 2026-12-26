@@ -12,6 +12,18 @@ A human plasma study independently measured circulating peptide. [PMID:31234144]
 
 The Reactome event R-HSA-389424 names extracellular QRFP as the ligand. The other three GOA events include it through the receptor complex or the released ligand set. [Participant records](QRFP-Reactome-participants.tsv)
 
+## Peripheral endocrine evidence in humans
+
+Prévost and colleagues localized both peptide and receptor in human gut and islets. Their oral glucose test measured circulating peptide; it leaves the contribution of endogenous 26RFa to insulin secretion open.
+
+[PMID:31234144](https://pubmed.ncbi.nlm.nih.gov/31234144/) “26RFa and GPR103 are present all along the gut but are more abundant in the stomach and duodenum.”
+
+[PMID:31234144](https://pubmed.ncbi.nlm.nih.gov/31234144/) “In the pancreatic islets, the 26RFa/GPR103 system is mostly present in the β cells.”
+
+[PMID:31234144](https://pubmed.ncbi.nlm.nih.gov/31234144/) “In controls, plasma 26RFa concentrations were stable during the first 90 min of the test and increased significantly at 120 min (P < 0.05; Fig. 8C).”
+
+[PMID:31234144](https://pubmed.ncbi.nlm.nih.gov/31234144/) “By contrast, there was no significant alteration of the plasma 26RFa concentrations all along the test in obese patients (Fig. 8C).”
+
 ## Orthology and behavioral evidence
 
 The peptide isolated from rat brain also binds receptors from both human and mouse. [PMID:16648250](https://pubmed.ncbi.nlm.nih.gov/16648250/) “Here, we report the isolation and characterization of an endogenous peptide ligand of GPR103 from rat brains.” [PMID:16648250](https://pubmed.ncbi.nlm.nih.gov/16648250/) “The purified peptide was found to be the 43-residue RF-amide peptide QRFP.” [PMID:16648250](https://pubmed.ncbi.nlm.nih.gov/16648250/) “QRFP binds and activates the human GPR103, as well as mouse GPR103A and GPR103B, with nanomolar affinities in transfected cells.”
