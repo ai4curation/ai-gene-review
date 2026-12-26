@@ -10,7 +10,7 @@ InterPro IPR039982 is specific to mL65 and maps to structural constituent of rib
 
 ## Human functional evidence
 
-In the RBPbase human workbook, column F for the Castello HeLa-RIC dataset RBPBASE000000009.1 records YES for MRPS30, ENSG00000112996, in row 23440. [Source](https://apps.embl.de/rbpbase/data/RBPbase_Hs_DescriptiveID.xlsx)
+Castello et al. identified MRPS30 in the UV-crosslinked sample from proliferating human HeLa cells. Table S1, row 270, records `IdentifiedCL=identified` and `IdentifiedControl=not identified` for ENSG00000112996 (MRPS30). [PMID:22658674](https://pubmed.ncbi.nlm.nih.gov/22658674/) [Original Table S1](https://ars.els-cdn.com/content/image/1-s2.0-S0092867412005764-mmc1.xls?download=1)
 
 Human 3J7Y contains 83 mL65 residue–16S nucleotide pairs within 4 Å. Arg65 NH1 lies 2.43 Å from U2445 OP2, His221 NE2 lies 2.52 Å from C2334 OP1 and Gln277 OE1 lies 2.61 Å from C2334 O2′. [Source](https://www.rcsb.org/structure/3J7Y)
 
