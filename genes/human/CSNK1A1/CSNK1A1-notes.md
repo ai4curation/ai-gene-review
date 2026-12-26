@@ -48,12 +48,18 @@ phosphorylation event, with the tension recorded in the row's `reason` and raise
   immunofluorescence resolves vesicles and the centrosome rather than a diffuse pool, and the IBA/keyword rows are
   propagations, so none is a MODIFY) and signal transduction (x2).
 - **KEEP_AS_NON_CORE** nucleus, nucleoplasm, centrosome, spindle, basal body, cilium, CPSF complex, keratin filament,
-  intermediate filament organisation, Golgi organisation, Rho signalling, cell-surface receptor signalling.
+  intermediate filament organisation, Golgi organisation, cell-surface receptor signalling.
 - **MARK_AS_OVER_ANNOTATED** GO:0016020 membrane (one NK-cell membrane-fraction proteome, soluble kinase, no membrane
   line in UniProt) and GO:0019082 viral protein processing (Reactome maps a *phosphorylation* of the SARS-CoV-2
   nucleoprotein to a proteolytic-processing term; filed as a SUSPECTED `WRONG_TERM` CHECK against REACTOME).
 - **REMOVE** all 39 bare GO:0005515 rows, each naming its partner (SACK1B-H, CARD11, MALT1, RIPK1, MDM2, MDM4,
   HSP90AB1, CRBN, TUT1).
+
+## LRRK2, ARHGEF7 and the trans-Golgi network
+
+- CK1α directly phosphorylated LRRK2 in vitro. [PMID:25500533, Fig. 3a, “Recombinant CK1α could phosphorylate LRRK2, without any additional components, not only at S910 and S935, but also at S955 and S973 (Fig. 3a).”]
+- Figure 5 measured LRRK2-associated GTP binding. The result establishes a requirement for ARHGEF7 in this assay and leaves Rho-family activation unmeasured. [PMID:25500533, Fig. 5c–d, “The effects of LRRK2-IN1 and IC261 on GTP binding of either WT or kinase dead LRRK2 were abolished by siRNA against ARHGEF7 (Fig. 5c,d).”]
+- The same study supplies the retained Golgi organization phenotype. [PMID:25500533, Fig. 6b, “Furthermore, knockdown of ARHGEF7 also prevented clustering of TGN but knockdown of CK1α increased the proportion of cells where LRRK2 and Rab7L1 were recruited to the TGN (Fig. 6b).”]
 
 ## Source observations
 
