@@ -1,0 +1,7 @@
+# MZT2B evidence notes
+
+The tagged protein in Figure 5D is MOZART2B and the cells are in metaphase, supporting the more specific mitotic-spindle location. The four TUBG1 IPI rows represent independent citations to purification or sedimentation assays; all point to co-complex membership. Each retains its original source and partner. [Hutchins et al., PMID:20360068](https://pubmed.ncbi.nlm.nih.gov/20360068/)
+
+Each original annotation was checked against QuickGO. The individual IntAct records are in MZT2B-intact-records.tsv. Selected structural entities, the proteomic supplement, Figure 5 caption, Reactome inputs, and the antibody assignments are in the PTHR28578 family evidence table. The functional depletion assays target both paralogs. The Falcon and Perplexity providers were unavailable; the gene-specific manual research report records the primary evidence.
+
+Figure 5D resolves the tagged MZT2B location to the mitotic spindle. The mapped Swiss-Prot location records the broader compartment. The validator groups all GO:0005819 rows together. The PAINT row asserts activity at the spindle. Its experimental seed measures location, and the GCP8 depletion experiment found that γ-tubulin still localized to mitotic spindle microtubules. The activity claim therefore carries a different assessment. [Hutchins et al., Figure 5D](https://pubmed.ncbi.nlm.nih.gov/20360068/) · [Teixidó-Travesa et al., Figure 5B](https://pubmed.ncbi.nlm.nih.gov/20861304/)

@@ -1,0 +1,6 @@
+# NIPAL2 and the 2008 accession discrepancy
+
+Human NIPAL2 (Q9H841) is a multipass protein with RefSeq NM_024759 on chromosome 8. Goytain and colleagues reported Mg uptake for a mouse protein called NIPA4 in Figure 3. Their accession list gives NM_024759 and NM_145469, which map to human NIPAL2 and mouse Nipal2. Their Results instead place this protein on human 5q33 and mouse chromosome 11, the NIPAL4 loci. The reported mouse clone identifier, 953006K23, differs by one digit from the ichthyin clone 9530066K23 (GenBank AK035561, mouse Nipal4). The reported reverse amplification primer matches the Nipal4 transcript NM_172524. These conflicts prevent a gene-specific magnesium assignment to NIPAL2 from that paper [PMID:18667602]. The publisher's Results and Methods were read separately from the abstract-only publication cache. The comparative analysis in PMID:41251381 also distinguishes NIPAL2 and NIPAL3 from the experimentally characterized paralogs.
+
+Sources: [primary paper](https://journals.physiology.org/doi/abs/10.1152/ajpcell.00091.2008), [NM_145469](https://www.ncbi.nlm.nih.gov/nuccore/NM_145469), [mouse clone AK035561](https://www.ebi.ac.uk/ena/browser/view/AK035561).
+Primary literature and sequence records were examined manually. The Perplexity provider was unavailable.
