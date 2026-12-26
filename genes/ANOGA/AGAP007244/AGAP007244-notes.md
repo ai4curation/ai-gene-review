@@ -30,4 +30,34 @@ All eleven source annotations are retained, including the separate UniRule and I
 
 ## Candidate PAINT request
 
-PANTHER 19.0 places the mosquito sequence at PTN001459717 in family PTHR19855. It descends through the arthropod node PTN001836577, also ancestral to the tick WDR12 leaf. Human WDR12 (Q9GZL7) and the mosquito homolog join at the bilaterian speciation PTN000458043. PAINT places the human-seeded PeBoW and rRNA maturation gains at the younger deuterostome node PTN000458044. The fungal loss at PTN002738179 concerns the Spt8 leaf P38915. Yeast Ytm1 (Q12024) occupies PTN000458089. Ask PAINT to assess PeBoW membership and large-subunit rRNA maturation at the bilaterian node. The Anopheles sequence is already indexed and the current deuterostome gains exclude it. The proposal concerns the WDR12 lineage within the heterogeneous WD-repeat family. [Family PAINT table](../../../interpro/panther/PTHR19855/PTHR19855-paint.tsv)
+The human and mosquito WDR12 leaves meet at the bilaterian speciation PTN000458043. The human-seeded gains for PeBoW membership and large-subunit rRNA maturation sit on the deuterostome branch (PTN000458044, taxon 33511), which excludes the mosquito. Ask PAINT whether those gains extend to the bilaterian ancestor of the WDR12/Ytm1 subfamily. This proposal does not depend on the interpretation of the fungal loss. [Family PAINT table](../../../interpro/panther/PTHR19855/PTHR19855-paint.tsv)
+
+The node assignments below are from the [PANTHER 19.0 TreeGrafter release](https://data.pantherdb.org/ftp/downloads/TreeGrafter/PANTHER19.0_data.tar.gz), checked on 2026-12-26. The repository reader joins the PTHR19855 tree with the persistent node IDs in the release's PAINT annotation table. From the repository root with the PANTHER 19.0 release database installed, the following prints the four leaf records (accession, leaf, subfamily) and the two most recent common ancestors (accessions, node, event, taxon).
+
+```bash
+uv run python - <<'PYTHON'
+from ai_gene_review.etl.panther_release import PantherRelease
+
+release = PantherRelease()
+tree = release.tree("PTHR19855")
+leaves = {}
+for accession in ("Q7QJ33", "Q9GZL7", "B7PY76", "Q12024"):
+    [(family, leaf)] = release.locate_accession(accession)
+    assert family == tree.family
+    leaves[accession] = leaf
+    print(accession, tree.ptn_of[leaf], tree.subfamily_of[leaf])
+for left, right in (("Q7QJ33", "Q9GZL7"), ("Q7QJ33", "B7PY76")):
+    ancestor = tree.mrca(leaves[left], leaves[right])
+    node = tree.nodes[ancestor]
+    print(left, right, tree.ptn_of[ancestor], node.event, node.taxon)
+PYTHON
+```
+
+```text
+Q7QJ33 PTN001459717 PTHR19855:SF11
+Q9GZL7 PTN002500469 PTHR19855:SF11
+B7PY76 PTN001836578 PTHR19855:SF11
+Q12024 PTN000458089 PTHR19855:SF11
+Q7QJ33 Q9GZL7 PTN000458043 SPECIATION Bilateria
+Q7QJ33 B7PY76 PTN001836577 SPECIATION Arthropoda
+```
