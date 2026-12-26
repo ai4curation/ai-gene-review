@@ -1,27 +1,21 @@
-# MRPS25 annotation decisions
+# Human MRPS25
 
-## Subunit identity of the IBA donors
+## Small-subunit architecture and translation
 
-SGD:S000001650 is budding yeast MRP49 (P32388), a 54S protein with direct evidence for large-subunit membership and a cold-sensitive assembly phenotype. [Source](https://pubmed.ncbi.nlm.nih.gov/1544898/)
+Human mS25 lies on the solvent side of the 28S subunit. “The three-dimensional structure of the human ribosome (16) places mS25 on the solvent side of the 28S subunit.” [PMID:31039582](https://pubmed.ncbi.nlm.nih.gov/31039582/) The patient carried homozygous c.215C>T, encoding Pro72Leu. “Using exome sequencing, we identified a homozygous variant c.215C>T in MRPS25, which encodes for a structural component of the 28S small subunit of the mitochondrial ribosome (mS25).” [PMID:31039582](https://pubmed.ncbi.nlm.nih.gov/31039582/) “The variant segregated with the disease and substitutes a highly conserved proline residue with leucine (p.P72L) that, based on the high-resolution structure of the 28S ribosome, is predicted to compromise inter-protein contacts and destabilize the small subunit.” [PMID:31039582](https://pubmed.ncbi.nlm.nih.gov/31039582/)
 
-Bovine P82669 has an IDA structural-constituent row from small-subunit proteomics and a 28S subunit IDA from cryo-EM; the bovine sequence is 88% identical to human MRPS25 across 173 aligned residues. [Source](https://pubmed.ncbi.nlm.nih.gov/24799711/)
+Patient fibroblasts had reduced 28S assembly and translation. “Moreover, assembled 28S subunits were scarce in the fibroblasts with mutant mS25 leading to impaired mitochondrial translation and decreased levels of multiple respiratory chain subunits.” [PMID:31039582](https://pubmed.ncbi.nlm.nih.gov/31039582/) Wild-type expression rescued both defects. “Crucially, these abnormalities were rescued by transgenic expression of wild-type MRPS25 in the mutant fibroblasts.” [PMID:31039582](https://pubmed.ncbi.nlm.nih.gov/31039582/) In the deposited human structures the Pro72 side chain approaches uS17m at 3.42 and 3.53 Å. These measurements identify the interface in the mature particle. The assembly step disrupted by Pro72Leu remains open. [Coordinate analysis](MRPS25-bioinformatics/structure.txt)
 
-The yeast donor supports the shared structural role and mitochondrial protein synthesis. The human small-subunit assignment traces specifically to bovine P82669 and is independently verified by human cryo-EM. [Source](https://www.rcsb.org/structure/3J9M)
+## Direct molecular contacts
 
-## Direct human evidence
+The human mS25–12S interface includes phosphate-backbone contacts. “Hydrogen bonds from MRPS16/bS16 (light green in the structure) and MRPS25/mS25 (light purple in the structure) to the RNA backbone at position 209A (m.856A) are visible in the structure (Figure 5C).” [PMID:37362424](https://pubmed.ncbi.nlm.nih.gov/37362424/) Lys162 NZ lies 2.63 Å from G857 OP1 in 3J9M and 2.94 Å from the same atom in 7QI4. The closest pair in the whole 7QI4 interface is Tyr134 OH and A795 OP2 at 2.60 Å. [Measured distances](MRPS25-bioinformatics/structure.txt)
 
-The functional study of human Pro72Leu supplies gene-specific evidence for mitochondrial translation in addition to the inherited and review-based GOA rows. [Source](https://pubmed.ncbi.nlm.nih.gov/31039582/)
+The shared iron–sulfur cluster occupies the interface between human mS25 and bS16m. “Cluster-2 (chain T, FES 201 in the PDB) links the mitochondria-specific protein mS25 with bS16m in the lower body (Figures 1 and 2A).” [PMID:36480258](https://pubmed.ncbi.nlm.nih.gov/36480258/) Three sulfur ligands belong to mS25 and the fourth to bS16m. [Ligand distances](MRPS25-bioinformatics/structure.txt)
 
-In 3J9M, mS25 Lys162 NZ lies 2.63 Å from G857 OP1 of 12S rRNA, and 31 distinct amino-acid/nucleotide pairs come within 4 Å. [Source](https://www.rcsb.org/structure/3J9M)
+The complementation assay used HeLa cells and compared wild-type mS25 with a three-cysteine replacement. “HeLa cell culture experiments were performed in which the MRPs mL66, mS25 or bS18m, each providing three Cys ligands, were depleted by repeated transfection with siRNA.” [PMID:39675708](https://pubmed.ncbi.nlm.nih.gov/39675708/) “In parallel, cells were complemented with plasmids coding for RNAi-resistant mRNAs of either the respective WT proteins or Cys-exchange (CE) variants lacking two or three of the Fe/S cluster ligands (mL66: C70A, C73A; mS25: C139S, C141S, C149S; bS18m: C65A, C68A).” [PMID:39675708](https://pubmed.ncbi.nlm.nih.gov/39675708/) The wild-type construct rescued mS25 abundance more strongly in monosome fractions than in free small-subunit fractions. “This effect could efficiently (for monosomes) or partially (for SSU) be complemented by expression of WT mS25, but not the CE variant despite its strong overproduction (cf. Fig. 3A, middle).” [PMID:39675708](https://pubmed.ncbi.nlm.nih.gov/39675708/)
 
-In 7QI4, human mS25 Tyr134 OH lies 2.60 Å from A795 OP2 of 12S rRNA, with 33 distinct amino-acid/nucleotide pairs within 4 Å. [Source](https://www.rcsb.org/structure/7QI4)
+## Compartment and evolution
 
-Human structures and the analysis of mitochondrial 12S rRNA variants support a distinct small-subunit rRNA-binding annotation. [Source](https://pubmed.ncbi.nlm.nih.gov/37362424/)
+The translating mitoribosome is tethered to the inner membrane. “Mitochondrial ribosomes (mitoribosomes) are tethered to the mitochondrial inner membrane to facilitate the cotranslational membrane insertion of the synthesized proteins.” [PMID:33602856](https://pubmed.ncbi.nlm.nih.gov/33602856/) “We report cryo-electron microscopy structures of human mitoribosomes with nascent polypeptide, bound to the insertase oxidase assembly 1-like (OXA1L) through three distinct contact sites.” [PMID:33602856](https://pubmed.ncbi.nlm.nih.gov/33602856/) The eleven Reactome events reach MRPS25 through the 28S particle. This supports the membrane location of the assembled machinery. [Event paths](MRPS25-bioinformatics/participants.tsv)
 
-## Membrane context
-
-Reactome lists physical entity R-HSA-5368204 within the 28S subunit R-HSA-5368239 in all eleven annotated events. The membrane location applies to the assembled translation machinery. [Source](https://reactome.org/content/detail/R-HSA-5368204)
-
-ARBA00028608 maps the combination of FunFam 3.40.30.10:FF:000103 and Eukaryota to the mitochondrial inner membrane; human MRPS25 matches both conditions. [Source](https://rest.uniprot.org/arba/ARBA00028608.json)
-
-In the human small subunit, mS25 Cys139 and Cys141 contact FE2 and Cys149 contacts FE1. The fourth ligand is bS16m Cys26. The structural cluster helps stabilize the ribosome. [Human structure](https://www.rcsb.org/structure/7QI4) [Functional evidence](https://pubmed.ncbi.nlm.nih.gov/39675708/)
+Bovine P82669 is chain c in the bovine 28S model and shares 153 of 173 aligned positions with human P82663. “Here we present the cryo-EM structure analysis of the small (28S) subunit (SSU) of the 55S mitoribosome.” [PMID:24799711](https://pubmed.ncbi.nlm.nih.gov/24799711/) [PDBe chain assignment](MRPS25-bioinformatics/sources.tsv) · [Alignment](MRPS25-bioinformatics/family.txt) Yeast Mrp49 supports a shared structural role across homologs in different subunits. “MRP20 and MRP49 are proteins of the large subunit of the mitochondrial ribosome in Saccharomyces cerevisiae.” [PMID:1544898](https://pubmed.ncbi.nlm.nih.gov/1544898/) “The mrp49 mutants were defective in the assembly of stable 54 S ribosomal subunits at the nonpermissive temperature.” [PMID:1544898](https://pubmed.ncbi.nlm.nih.gov/1544898/)

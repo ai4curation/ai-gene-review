@@ -1,41 +1,23 @@
-# PTHR13274 includes mS25 and mL61
+# PTHR13274 subunit assignments
 
-## Donors and subunit placement
+The single PANTHER 19.0 reference subfamily contains 37 animal and seven ascomycete sequences. The InterPro record counts 2,914 matched proteins. Family-wide statements about structure and translation extrapolate from the sampled tree and experiments in mammals and fungi. [Reference tree](PTHR13274-tree-nodes.yaml) · [InterPro family record](PTHR13274-metadata.yaml)
 
-PANTHER 19.0 places 37 animal and seven ascomycete sequences in the same subfamily, PTHR13274:SF2; the nine reviewed InterPro entries include six animal mS25 and three fungal mL61 proteins. [Source](https://www.ebi.ac.uk/interpro/entry/panther/PTHR13274/)
+## Two paralogs in early animals
 
-Bovine P82669 has an IDA structural-constituent row from small-subunit proteomics and a 28S subunit IDA from cryo-EM; the bovine sequence is 88% identical to human MRPS25 across 173 aligned residues. [Source](https://pubmed.ncbi.nlm.nih.gov/24799711/)
+The comparative study places a duplication before bilaterian diversification. “Interestingly, deeply-diverging metazoans such as placozoa, sponges, and sea anemones possess two versions of L51_S25_CI-B8 domain-containing proteins, one of which adheres to animal mS25, the other to sequences from nonmetazoan species within the mS25 & mL61 clade (fig. 4A and supplementary fig. S9E, Supplementary Material online).” [PMID:32886790](https://pubmed.ncbi.nlm.nih.gov/32886790/) “This result strongly suggests that mS25 and mL61 are paralogs that emerged by gene duplication early in metazoan evolution, and that only mS25 was retained in the lineage leading to bilaterian animals.” [PMID:32886790](https://pubmed.ncbi.nlm.nih.gov/32886790/)
 
-SGD:S000001650 is budding yeast MRP49 (P32388), a 54S protein with direct evidence for large-subunit membership and a cold-sensitive assembly phenotype. [Source](https://pubmed.ncbi.nlm.nih.gov/1544898/)
+Supplementary Figure S9E shows the two sea-anemone proteins A7SU42 (mL61-like) and A7S159 (mS25). The placozoan pair is XP_002111845.1 (mL61-like, B3RUH0) and XP_002111364.1 (mS25, B3RUH1). The page is captioned “Supplementary Figure S9. Protein alignment and phylogenetic distribution of the mL61 and mS25 proteins.” [PMID:32886790, supplement PDF p. S-19 in the authors’ archive](https://pmc-oa-opendata.s3.amazonaws.com/PMC7947838.1/msaa223_supplementary_data.zip) · [RefSeq cross-references](../../../genes/human/MRPS25/MRPS25-bioinformatics/sources.tsv)
 
-In the Neurospora 6YWE structure, chain j maps to Q7RWZ7 (NCU01650, mL61), an SF2 member; the small-subunit chain UU maps to Q873E4 (NCU03343), in the separate PTHR37799 family. [Source](https://www.rcsb.org/structure/6YWE)
+The PAINT small-subunit gain at PTN000998538 reaches all four, including both mL61-like copies. Their assignments in the published tree are phylogenetic. A direct experiment placing either exceptional animal protein in a particular particle would test that interpretation. [PAINT assertion](PTHR13274-paint.tsv) · [QuickGO propagation and reference accessions](../../../genes/human/MRPS25/MRPS25-bioinformatics/sources.tsv)
 
-The broad ribosomal and translation annotations have evidence across the two root branches. Small-subunit and large-subunit membership diverge. A subtree labeled speciation by PANTHER does not resolve all the early animal paralogs identified by Valach and colleagues. [Source](https://pubmed.ncbi.nlm.nih.gov/32886790/)
+## Mammalian and fungal particles
 
-## Two duplicated nonbilaterian pairs
+The bovine structure resolves the 28S particle. “Here we present the cryo-EM structure analysis of the small (28S) subunit (SSU) of the 55S mitoribosome.” [PMID:24799711](https://pubmed.ncbi.nlm.nih.gov/24799711/) Its mS25 has 153 of 173 aligned positions identical to human. The Neurospora 6YWE model contains Q7RWZ7 in chain j and a distinct protein, Q873E4, in chain UU. [PDBe mappings](../../../genes/human/MRPS25/MRPS25-bioinformatics/sources.tsv) · [Alignment](../../../genes/human/MRPS25/MRPS25-bioinformatics/family.txt)
 
-Figure S9E assigns Nematostella A7SU42 to the mL61-like group and A7S159 to mS25. [Source](https://pmc-oa-opendata.s3.amazonaws.com/PMC7947838.1/msaa223_supplementary_data.zip)
+Budding yeast Mrp49 belongs to the large subunit. “MRP20 and MRP49 are proteins of the large subunit of the mitochondrial ribosome in Saccharomyces cerevisiae.” [PMID:1544898](https://pubmed.ncbi.nlm.nih.gov/1544898/) “The mrp49 mutants were defective in the assembly of stable 54 S ribosomal subunits at the nonpermissive temperature.” [PMID:1544898](https://pubmed.ncbi.nlm.nih.gov/1544898/) Human mS25 instead supports 28S stability. “Moreover, assembled 28S subunits were scarce in the fibroblasts with mutant mS25 leading to impaired mitochondrial translation and decreased levels of multiple respiratory chain subunits.” [PMID:31039582](https://pubmed.ncbi.nlm.nih.gov/31039582/) “Crucially, these abnormalities were rescued by transgenic expression of wild-type MRPS25 in the mutant fibroblasts.” [PMID:31039582](https://pubmed.ncbi.nlm.nih.gov/31039582/)
 
-The same panel places Trichoplax XP_002111845.1 (UniProt B3RUH0) with mL61-like proteins and XP_002111364.1 (UniProt B3RUH1) with mS25. [Source](https://pmc-oa-opendata.s3.amazonaws.com/PMC7947838.1/msaa223_supplementary_data.zip)
+## Residue and cofactor evidence
 
-The figure is labeled Supplementary Figure S9 on page S-19 of the distributed PDF. Panel E aligns both proteins from the same animals and shows the extended C terminus of mS25. The two Trichoplax RefSeq accessions were cross-checked against the individual UniProt records. [Source](https://pmc-oa-opendata.s3.amazonaws.com/PMC7947838.1/msaa223_supplementary_data.zip)
+Human structures place mS25 Pro72 near uS17m and its C-terminal residues near 12S rRNA. “The three-dimensional structure of the human ribosome (16) places mS25 on the solvent side of the 28S subunit.” [PMID:31039582](https://pubmed.ncbi.nlm.nih.gov/31039582/) “Hydrogen bonds from MRPS16/bS16 (light green in the structure) and MRPS25/mS25 (light purple in the structure) to the RNA backbone at position 209A (m.856A) are visible in the structure (Figure 5C).” [PMID:37362424](https://pubmed.ncbi.nlm.nih.gov/37362424/) The Pro72 contact and the two closest mS25–rRNA atom pairs are measured separately for each model. [Distances](../../../genes/human/MRPS25/MRPS25-bioinformatics/structure.txt)
 
-QuickGO assigns small-subunit IBA from PTN000998538 and bovine P82669 to all four proteins, including the two mL61-like sequences A7SU42 and B3RUH0. [Source](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=A7SU42,A7S159,B3RUH0,B3RUH1)
-
-Both published mS25 paralogs retain a lysine at the alignment position of human Lys162; both mL61-like partners are gapped at this position. [Source](https://pmc-oa-opendata.s3.amazonaws.com/PMC7947838.1/msaa223_supplementary_data.zip)
-
-PTN000998549 and PTN000998552 are the two mL61-like leaves. Their sister leaves PTN000998550 and PTN000998553 are mS25. This paralog distinction rests on sequence phylogeny and architecture. Direct subunit purification for these four individual proteins was not established.
-
-## Pro72 and the small-subunit RNA interface
-
-PANTHER column 72 aligns to human Pro72. Two different Nematostella paralogs have aspartate there, the three nematode mS25 sequences have valine or isoleucine, and budding yeast mL61 has glutamate. [Source](https://www.pantherdb.org/panther/family.do?clsAccession=PTHR13274)
-
-Pro72 contacts uS17m in both human structures, with a closest heavy-atom distance of 3.42 Å to Asp93 in 3J9M and 3.53 Å to Tyr105 in 7QI4. [Source](https://www.rcsb.org/structure/3J9M)
-
-In 3J9M, mS25 Lys162 NZ lies 2.63 Å from G857 OP1 of 12S rRNA, and 31 distinct amino-acid/nucleotide pairs come within 4 Å. [Source](https://www.rcsb.org/structure/3J9M)
-
-In 7QI4, human mS25 Tyr134 OH lies 2.60 Å from A795 OP2 of 12S rRNA, with 33 distinct amino-acid/nucleotide pairs within 4 Å. [Source](https://www.rcsb.org/structure/7QI4)
-
-The human Pro72Leu phenotype and its local protein interface support an architectural role. Neither Pro72 nor one C-terminal RNA contact defines the subunit identity of an arbitrary family member. [Source](https://pubmed.ncbi.nlm.nih.gov/31039582/)
-
-In the 44-leaf PANTHER alignment, 34 proteins have cysteine at all three positions aligned to human Cys139, Cys141 and Cys149. Zebrafish Q567W4 has Cys, Ser and His. Budding yeast P32388 has gaps at all three positions. The three positions correspond to PANTHER alignment columns 139, 141 and 149. [PANTHER family](https://www.ebi.ac.uk/interpro/entry/panther/PTHR13274/) [Phylogenetic analysis](https://pubmed.ncbi.nlm.nih.gov/39675708/)
+The shared mS25/bS16m cluster has been resolved in the human mitoribosome. “Cluster-2 (chain T, FES 201 in the PDB) links the mitochondria-specific protein mS25 with bS16m in the lower body (Figures 1 and 2A).” [PMID:36480258](https://pubmed.ncbi.nlm.nih.gov/36480258/) The three mS25 cysteines are retained together in 34 of the 44 PANTHER reference sequences. Zebrafish Q567W4 has Cys, Ser and His at the three aligned positions, and budding yeast P32388 has gaps. “Finally, in silico investigation of the phylogenetic distribution of the cluster-coordinating cysteine motifs indicated their presence in most metazoan mitoribosomes, with exception of ray-finned fish.” [PMID:39675708](https://pubmed.ncbi.nlm.nih.gov/39675708/) [Member-level alignment](../../../genes/human/MRPS25/MRPS25-bioinformatics/family.txt)
