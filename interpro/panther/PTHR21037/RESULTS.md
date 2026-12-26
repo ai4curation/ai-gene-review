@@ -19,5 +19,5 @@ The source table records Pfam and InterPro assignments, the original InterPro2GO
 The HPA export for C1orf53 preserves gene-level IF reliability and the individual HPA065352 cell-line observations. Reproduce it from the repository root with the same XML reader used for MRPL14.
 
 ```sh
-python genes/human/MRPL14/MRPL14-bioinformatics/localization.py ENSG00000203724 > interpro/panther/PTHR21037/C1orf53-HPA.tsv
+python genes/human/MRPL14/MRPL14-bioinformatics/localization.py ENSG00000203724 > genes/human/C1orf53/C1orf53-bioinformatics/C1orf53-HPA.tsv
 ```

@@ -32,8 +32,19 @@ for sheet, gene_column, selected in [
     header = None
     found = set()
     for i, row in enumerate(sheet.values, 1):
+        if i == 1:
+            group_header = row
+            continue
         if i == 2:
             header = row
+            if gene_column == 7:
+                classifications = []
+                for group_name in ("Subtractive proteomics", "Spatial proteomics"):
+                    j = group_header.index(group_name)
+                    if header[j] != "Classification":
+                        raise ValueError(f"Expected a Classification column for {group_name}")
+                    classifications.append((group_name.split()[0].lower(), j))
+            continue
         symbols = set(str(row[gene_column]).split(";"))
         for gene in sorted(genes & symbols):
             found.add(gene)
@@ -48,8 +59,7 @@ for sheet, gene_column, selected in [
                     sheet.title,
                     i,
                     gene,
-                    f"subtractive={row[column_index_from_string('AF') - 1]}",
-                    f"spatial={row[column_index_from_string('AO') - 1]}",
+                    *(f"{label}={row[j]}" for label, j in classifications),
                     sep="\t",
                 )
     assert found == genes
