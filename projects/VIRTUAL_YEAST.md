@@ -93,10 +93,11 @@ Last updated: 2026-07-11
 - [ ] Curate `<id>-review.yaml` (`GoCamReview`) for the highest-value yeast models (gocam-curation skill)
 - [ ] Merge with workstream #2 typed tiers → single evidence-weighted causal-prior export
 
-### 2. Typed provenance/belief layer for RLVR *(novel contribution)*
-- [ ] Export reviewed yeast annotations as typed tiers: trusted-core / non-core / over-annotated / negative
-- [ ] Include evidence code + supporting text as provenance per assertion
-- [ ] Document how this avoids the closed-world reward trap
+### 2. Typed provenance/belief layer for RLVR *(DONE)*
+- [x] Export reviewed annotations as typed tiers → [`export_belief_tiers.py`](VIRTUAL_YEAST/export_belief_tiers.py) + [TSV](VIRTUAL_YEAST/belief_tiers.tsv): **6,445 assertions, 195 genes** — 5,168 positive, **908 curated true-negatives**, 340 modified
+- [x] Evidence code (100%) + supporting_text/reference (80%) as provenance per assertion
+- [x] Document how this avoids the closed-world reward trap → [write-up](VIRTUAL_YEAST/belief_tiers.md) (three-valued reward: reward positives, penalize curated negatives, **mask the open-world complement**)
+- [ ] Merge with the workstream #1 causal graph into a single evidence-weighted causal-prior export (subsumption-aware)
 
 ### 3. Prediction-vs-review benchmark *(DONE)*
 - [x] Score computational vs experimental annotation retention across reviewed yeast genes → [RESULTS](VIRTUAL_YEAST/RESULTS.md)
