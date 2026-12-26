@@ -94,3 +94,61 @@ cells. Direct LRCH3–MYO6 binding, domain-resolved partner recruitment, and the
 septin-remodeling phenotype are supported; direct actin binding, universal
 endosomal localization, a constitutive four-component complex, and transfer of
 other LRCH-paralog functions are not.
+
+## Re-review, 2026-12-25
+
+**Cytoplasm (two rows) relabelled `TOO_GENERAL`.** The IEA vocabulary mapping and the
+curator's IC inference from `GO:0032185` were both ACCEPTed. Both claims are true and
+both are soundly made — the IC reasoning in particular is good, since a protein that
+displaces septins from actin filaments and assembles cytosolic septin rings must be on
+the cytoplasmic side. But this review accepts `located_in GO:0005829` cytosol on HPA
+immunofluorescence, and GO places cytosol under cytoplasm with the same qualifier, so
+the specific term already entails both rows. `TOO_GENERAL` judges the term, not the
+evidence. `core_functions.locations` already named cytosol and is unchanged.
+
+**Bare protein binding (six rows) now `REMOVE`.** Migrated from
+`MARK_AS_OVER_ANNOTATED` under the protein-binding policy. DOCK7 is reported by five
+datasets and MYO6 by three, including OpenCell's endogenous tagging, and none of it is
+doubted; `GO:0005515` simply records no function. The seventh row, the focused
+PMID:29467281 one, keeps `MODIFY` to `GO:0030674` protein-macromolecule adaptor
+activity, which the paper earns by mapping MYO6 and DOCK7 to distinct regions of LRCH3
+and concluding it is their linker [PMID:29467281, "The observations that MYO6 and
+LRCH3 both bound to the same site on DOCK7, but MYO6 and DOCK7 bound distinct sites on
+LRCH3 imply that LRCH3 is the linker between MYO6 and DOCK7."].
+
+**Cytosol IBA checked against the tree.** `just phylo human LRCH3` puts PAINT node
+PTN002699691 at the LRCH3 orthologue group at Euteleostomi, 12 leaves in 12 species and
+one subfamily, with LRCH3 seven steps below it across no duplication and no PAINT loss,
+and LRCH3 itself as the seed. Unlike the LRCH1 cytoplasm row this one carries a term
+specific enough to be informative, so it stays `ACCEPT` and the check is now recorded
+in `reason`.
+
+**The `GO:0032991` NEW row was reconsidered and kept.** Proposing a root-level term is
+uncomfortably close to proposing bare protein binding. It is kept because the claim
+that LRCH3 is a subunit of a complex is directly demonstrated by pull-downs and domain
+mapping, and the root term is the only existing class that can carry it; the `reason`
+now says explicitly that it is a placeholder for the proposed DISP complex term and
+should be replaced once that exists. Septins are not asserted as subunits: they were
+absent from LRCH3 immunoprecipitates.
+
+**`GO:0031106` septin ring organization kept as non-core** below the `ACCEPT`ed parent
+`GO:0032185`. The ring morphology is a gain-of-function readout of overexpressed LRCH3
+plus the DOCK7 DHR-2 domain, which is a real but context-specific output rather than
+the normal form of septin organization. The relationship between the two rows is a
+deliberate call, not an inconsistency.
+
+**No ciliary role is recorded, and the absence was checked rather than assumed.**
+PubMed title/abstract searches for LRCH3 or LRCH1 against cilium or intraflagellar
+transport return nothing. That shape of query is lossy for this family — "LRCH3 AND
+septin" also returns nothing, although PMID:29467281 establishes exactly that link in
+its full text — so the control was run: the same query shape returns 414 hits for
+"IFT88 AND cilium". The zero is therefore a real absence of indexed titles and
+abstracts, not a broken query. Septins do form the diffusion barrier at the ciliary
+base, so a ciliary connection is a reasonable hypothesis, but nothing in the
+literature supports annotating one.
+
+**Other recent LRCH3 papers add no function.** PubMed returns a circRNA study of the
+mouse host gene in pulmonary arterial smooth muscle pyroptosis (PMID:38570000), a
+melanoma fusion-partner survey (PMID:32123303), a bovine GWAS (PMID:30852025) and a
+PM2.5 multi-omics mediation study (PMID:42916268). None reports an LRCH3 molecular
+function and none is cited.
