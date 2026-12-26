@@ -224,10 +224,38 @@ TFIIH as acting in both global and transcription-coupled NER, but the TC-NER-spe
 factor in yeast is Rad26, and no row or paper read here places Rad3 specifically in the
 coupled sub-pathway. Raised as a question instead.
 
+**The transcription core function does carry a molecular function.** An earlier draft of
+this review left `molecular_function` empty on core function 3 and said GO had no term for
+holding one module of a complex onto another. That claim was too strong. `GO:0005198`
+structural molecule activity is live and its definition is almost the role as stated -
+"the action of a molecule that contributes to the structural integrity of a complex" - and
+`GO:0140223` general transcription initiation factor activity is live and already used in
+this corpus (`genes/human/TBPL1`). The schema's own shape for an accessory or structural
+subunit is exactly these two together: the subunit-specific activity in
+`molecular_function` and the complex-level activity in `contributes_to_molecular_function`.
+The review now records `GO:0005198` for Rad3 and a contribution to `GO:0140223` for
+assembled TFIIH. What remains genuinely open, and is the narrowed question, is only whether
+GO wants a *more specific* child of `GO:0005198` for module tethering; that is an editors'
+call and is not a gap this review should assert.
+
 ## 10. Open questions carried into the review
 
 - Does the Rad3 RNA:DNA hybrid helicase activity (PMID:1719538) have a biological role, and
   is a GO molecular function needed for hybrid unwinding?
 - Is Rad3 required for transcription-coupled NER specifically, separably from global NER?
-- Does Rad3's structural role in holding TFIIK on core TFIIH warrant a protein-complex
-  scaffold molecular function, given that the helicase is dispensable for transcription?
+- Does GO want a term more specific than `GO:0005198` for holding one module of a complex
+  onto another, as Rad3 holds TFIIK on core TFIIH with its helicase dispensable?
+
+## 11. Reconciling the two readings of where the helicase is required
+
+The 1988 and 1996 results on the Arg-48 (Lys48Arg) helicase-dead protein read in opposite
+directions, and the review now says so explicitly rather than carrying both unflagged.
+[PMID:2846277 "it can incise UV damaged DNA, but does not remove pyrimidine dimers"] puts
+the helicase requirement *after* incision; [PMID:8631896 "The NER efficacy of TFIIH is
+greatly diminished or abolished upon substitution of Rad3 with the rad3 Arg-48 mutant
+protein"] puts it *at* incision. The tiebreaker is the intervening paper, which measures
+incision in the same mutant directly: [PMID:1719538 "confers a substantial reduction in the
+incision of UV-damaged DNA"]. So the incision that the 1988 study detected was reduced
+rather than intact, and the post-incision placement does not follow from it. The PMID:2846277
+finding is marked `DISPUTED` with `superseded_by` both later papers; the observation itself
+is not withdrawn.
