@@ -147,8 +147,14 @@ So the transcriptional arm runs through the **same S100A10 partnership** as the
 plasminogen-receptor function — the tetramer acting in a second place, with a crystal
 structure of the SMARCA3 peptide in its hydrophobic pocket. That also explains `GO:0016363`
 nuclear matrix, which I had filed under the shared "found there" reason; it is a mechanism,
-not a sighting. All six rows now cite the paper, and the suggested question claiming the
-transcription role was unexplained has been withdrawn, since it was answered by a reference
+not a sighting. All six rows now cite the paper.
+
+**A correction to this file.** An earlier version of this paragraph said "the suggested
+question claiming the transcription role was unexplained has been withdrawn". There was no
+such question to withdraw — the two `suggested_questions` were about the annexin family's
+phospholipase inhibitor terms and about how annexin A2 reaches the outer membrane face, and
+both are still present. What was actually withdrawn is a clause inside the `GO:0090575`
+reasons asserting that no mechanism is stated. The claim was answered by a reference
 already in the file.
 
 The fourth row of the four, `GO:0051051` negative regulation of transport, went the other
