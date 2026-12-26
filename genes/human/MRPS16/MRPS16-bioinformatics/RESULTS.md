@@ -16,4 +16,16 @@ python "$b/structure.py" > structure.txt
 python "$b/participants.py" > participants.tsv
 ```
 
-The [mapping extract](mappings.tsv) includes the three IPR000307 mappings, the SL-0173 location mapping and the FunFam/taxon conditions for each cited ARBA rule. Its last four rows link the human and bovine accessions to author chains in the deposited models. Regenerate it from the repository root with `python genes/human/MRPS16/MRPS16-bioinformatics/mappings.py > mappings.tsv`.
+The [mapping extract](mappings.tsv) includes the three IPR000307 mappings, the SL-0173 location mapping and the FunFam/taxon conditions for each cited ARBA rule. The PDBe rows link the human and bovine accessions to author chains and give the observed human ranges of residues 10–125 in 3J9M and 10–128 in 7QI4. Regenerate it from the repository root with `python genes/human/MRPS16/MRPS16-bioinformatics/mappings.py > mappings.tsv`.
+
+## Family and database records
+
+The [release alignment](family.txt) lists all 207 accessions, with human residues Cys26 and Asn39 mapped to columns 12 and 25. It also lists the PAINT nodes and the number of sampled species. The [source records](records.tsv) identify MitoCoP protein group 11850, the Human Protein Atlas locations and cell lines, and the QuickGO donor or propagated rows used in the review. The MitoCoP workbook digest accompanies the extracted row.
+
+Run the following from the repository root using the project environment and the configured PANTHER 19.0 release.
+
+```sh
+b=genes/human/MRPS16/MRPS16-bioinformatics
+python "$b/family.py" > family.txt
+python "$b/records.py" > records.tsv
+```

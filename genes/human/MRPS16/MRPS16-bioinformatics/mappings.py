@@ -31,6 +31,17 @@ def main():
         entry = get("https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/"+pdb).json()[pdb]["UniProt"][accession]
         chains = sorted({mapping["chain_id"] for mapping in entry["mappings"]})
         print("PDBe", pdb.upper(), accession, entry["name"], ",".join(chains), sep="\t")
+        if pdb in ("3j9m", "7qi4"):
+            records = get("https://www.ebi.ac.uk/pdbe/api/pdb/entry/polymer_coverage/" + pdb).json()[pdb]
+            for molecule in records["molecules"]:
+                for chain in molecule["chains"]:
+                    if chain["chain_id"] not in chains:
+                        continue
+                    for segment in chain["observed"]:
+                        start = segment["start"]["author_residue_number"]
+                        end = segment["end"]["author_residue_number"]
+                        print("PDBe observed", pdb.upper(), accession, chain["chain_id"],
+                              f"author residues {start}–{end}", sep="\t")
 
 
 if __name__ == "__main__":
