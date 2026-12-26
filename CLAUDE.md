@@ -953,6 +953,14 @@ clears it, and the flagged quotes beside it stay warnings. Follow the record to 
 `RP` lines and the PubMed ids in its evidence tags), or drop the label quotes
 and say in `reason` that no evidence was found.
 
+**Quoting an InterPro2GO or PANTHER/PAINT mapping line is optional** (maintainer
+ruling, 2026-12-26). For an automated annotation, `supported_by` may quote the
+InterPro2GO or PANTHER/PAINT line that produced the row, but does not have to.
+Reviewers must not block a PR because such a quote is present or because it is absent.
+This covers only those two kinds of mapping line, not ARBA rules, keyword2GO or other
+mappings. The other quote rules here still apply, as does the `GENE-phylo.yaml` quote
+needed to overrule an IBA.
+
 **Record which section a UniProt quote comes from.** A UniProt quote's
 `supporting_text` item carries `record_section`, the section(s) of the record
 it quotes: `CC:CAUTION`, `CC:FUNCTION`, `FT:BINDING`, `DR:Pfam`, `DE` and so on.
