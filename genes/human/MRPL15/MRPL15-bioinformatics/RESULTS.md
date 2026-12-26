@@ -14,9 +14,12 @@ Arabidopsis leaf RNA interactome capture assigns At3g25920 and At5g64670 to sepa
 
 Run the Python files from this directory. The structure analysis uses Biopython, NumPy, SciPy and requests. Its optional `--coordinate-dir` argument reads locally retained lowercase PDB codes with the suffix `.cif.gz`. The remaining database queries use requests. The workbook readers use openpyxl (assembly, MitoCoP and RBPbase) and xlrd (MitoCarta).
 
+The 19.0 reference tree places the 52-leaf green-plant plastid branch inside the 87-leaf bacterial gain. The two SF14 Brassica entries lie on the separate mitochondrial branch. PDBe records the protein and RNA entity names, chain assignments and author-to-polymer RNA numbering. Sequence comparisons identify the algal paralogs independently of protein names. The coordinate script uses these entity assignments to select the ligands. The source records also give the HPA antibody results per cell line and the extent of the plant protein models. [Tree and alignment](family.tsv) · [PANTHER classification check](classifications.tsv) · [PDBe entities](entities.tsv) · [Expression and plant records](records.tsv)
+
 ```bash
 outdir=$(mktemp -d)
-for analysis in structure chains participants intact external_mappings plant_capture
+# Run from this directory. family.py reads the repository PANTHER 19.0 release database.
+for analysis in entities structure chains participants intact external_mappings plant_capture records family classifications
 do
     python "$analysis.py" > "$outdir/$analysis.tsv" || exit 1
     diff -u "$analysis.tsv" "$outdir/$analysis.tsv" || exit 1

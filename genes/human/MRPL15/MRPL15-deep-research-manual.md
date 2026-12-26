@@ -20,7 +20,7 @@ Q9P015 maps to author chain M in human mitochondrial structures 3J7Y (isolated l
 
 Human MitoCarta3.0 assigns Q9P015 to the matrix and lists matrix-directed APEX labeling. UniProt annotates residues 1–21 as a mitochondrial targeting peptide by similarity. In membrane-bound structure 6ZM5 the uL15m chain sits on the matrix side of the inner membrane, with its nearest heavy atom 41.46 Å from OXA1L. [Source](https://sites.broadinstitute.org/mitocarta/human-mitocarta30)
 
-HPA044425 stains mitochondria in U2OS cells, whereas A-431 cells showed no staining with this antibody. The Human Protein Atlas assigns mitochondria as the supported principal location for MRPL15. [Source](https://www.proteinatlas.org/ENSG00000137547-MRPL15/subcellular)
+HPA044425 stains mitochondria in U2OS cells, and labels mitochondria and nucleoplasm in KOLF2.1J. Its A-431 record lists no location. The Human Protein Atlas lists mitochondria as the main location and reports supported gene-level reliability. [Source](https://www.proteinatlas.org/ENSG00000137547-MRPL15/subcellular)
 
 LIFEdb assigned Q9P015 to mitochondria using direct assay record 447582789. Its source method, GO_REF:0000054, localizes expressed fusion proteins by fluorescence microscopy in living cells. The reported result identifies the organelle. [Source](https://geneontology.org/GO_REF/0000054)
 

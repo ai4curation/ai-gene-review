@@ -1,6 +1,7 @@
 """Measure model 1 heavy-atom contacts using author chain and residue identifiers."""
 
 import argparse
+import csv
 from collections import defaultdict
 from gzip import decompress
 from hashlib import sha256
@@ -76,15 +77,50 @@ def main():
     )
     args = parser.parse_args()
 
-    partners = {
-        "3J7Y": {"A": "16S rRNA"},
-        "6ZM5": {"A": "16S rRNA", "y": "modeled mRNA", "u": "OXA1L"},
-        "7QI4": {"A": "16S rRNA", "Az": "modeled mRNA"},
-    }
-    for pdb, ligands in partners.items():
+    with Path(__file__).with_name("entities.tsv").open() as stream:
+        entities = [
+            row for row in csv.reader(stream, delimiter="\t") if row[0] == "molecule"
+        ]
+    for pdb in ("3J7Y", "6ZM5", "7QI4"):
+        molecules = [row for row in entities if row[1] == pdb]
+        (protein_chain,) = [r[5] for r in molecules if "Q9P015" in r[6].split(",")]
+        (rna_chain,) = [
+            r[5] for r in molecules if r[3] == "polyribonucleotide" and "16S" in r[4]
+        ]
         chains = coordinates(pdb, args.coordinate_dir)
-        for chain_id, name in ligands.items():
-            contact(pdb, "uL15m / " + name, "M", chains["M"], chains[chain_id], chain_id)
+        protein = chains[protein_chain]
+        ligands = [(rna_chain, "16S rRNA")]
+        ligands.extend(
+            (r[5], "modeled mRNA") for r in molecules if r[4] == "Messenger RNA"
+        )
+        ligands.extend(
+            (r[5], "OXA1L") for r in molecules if "Q15070" in r[6].split(",")
+        )
+        for chain_id, name in ligands:
+            contact(
+                pdb,
+                "uL15m / " + name,
+                protein_chain,
+                protein,
+                chains[chain_id],
+                chain_id,
+            )
+        for position, atom, nucleotide in [(59, "NH1", 2016), (196, "NE", 1760)]:
+            site = [a for a in protein if a[0] == (position, "ARG", atom)]
+            phosphate = [
+                a
+                for a in chains[rna_chain]
+                if a[0][0] == nucleotide and a[0][2] in ("OP1", "OP2")
+            ]
+            if site and phosphate:
+                contact(
+                    pdb,
+                    f"Arg{position} / 16S phosphate",
+                    protein_chain,
+                    site,
+                    phosphate,
+                    rna_chain,
+                )
 
 
 if __name__ == "__main__":
