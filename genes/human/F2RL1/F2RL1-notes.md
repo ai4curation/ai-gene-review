@@ -18,8 +18,19 @@ given member, so it carries the majority's agonist to the minority. PAR1, PAR3 a
 this same batch — are thrombin receptors and all three legitimately carry the term.
 
 I checked what thrombin content this entry actually has rather than assuming: **seven mentions, not one of
-them functional.** They are the legacy alternative name "Thrombin receptor-like 1" (given for sequence
-similarity before the agonist was known) and the titles of cited papers.
+them a functional statement.** One is the legacy AltName "Thrombin receptor-like 1" (given for sequence
+similarity before the agonist was known); four are lines of cited paper titles, one of them about PAR2
+transactivation by thrombin-cleaved PAR1 rather than by thrombin; one is the `DR GO` cross-reference
+restating this very annotation, which is circular; and one is a `DR FunFam` line naming the structural
+family "Coagulation factor 2 (thrombin) receptor". My first draft summarised these as "the AltName plus
+paper titles", which undercounted — the cross-reference and the FunFam name are the two that matter most,
+since each is a label derived from the same similarity the mapping rests on.
+
+The `WITH/FROM` column names the signatures: **`IPR003912`** (Protease-activated receptor), the family-level
+entry carried on the equivalent row of all four genes, and **`IPR002281`** (Protease-activated receptor 2),
+which is PAR2-specific. I have not queried the InterPro2GO mapping file to see which carries the thrombin
+term; the upstream request asks that, because a PAR2-specific signature mapping to a thrombin term would be
+a sharper error than a family-level one.
 
 PAR2 *can* be transactivated by the tethered ligand thrombin unmasks on PAR1 — real, and why the question
 deserved checking — but that is activation by PAR1's tethered ligand, not by thrombin.
