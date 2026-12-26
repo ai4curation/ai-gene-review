@@ -4,11 +4,11 @@
 
 Human mL52 is chain j of the mitochondrial large subunit in 3J7Y, the late assembly intermediates 5OOL and 5OOM, and the 7QH6 and 7QH7 particles. The deposited coordinates of chain j in 7QI4 match all 94 canonical residues from Ala23 through Leu116 of Q86TS9 sequence version 2. [Source](https://www.rcsb.org/structure/7QI4)
 
-In the mammalian 39S subunit, mL52 joins the central protuberance to the body of the particle. UniProt derives this placement for human Q86TS9 from the human large-subunit structures. [Source](https://www.uniprot.org/uniprotkb/Q86TS9/entry)
+The ordered human mL52 chain contacts mitochondrial 16S rRNA, uL30m, mL38 and mL63 in the 39S particle. [Human coordinates](MRPL52-bioinformatics/structure.tsv)
 
 In human 7QI4, 29 distinct pairs of mL52 residues and mitochondrial 16S rRNA nucleotides have heavy atoms within 4 Å. The OD1 atom of mL52 Asn36 lies 2.46 Å from the ribose O2′ of A2148 in 16S rRNA. [Source](https://www.rcsb.org/structure/7QI4)
 
-The 7QI4 model contains 45 mL52–bL30m residue pairs within 4 Å. The OE1 atom of mL52 Glu83 lies 2.39 Å from the NZ atom of bL30m Lys101. Its OE2 atom also approaches the NE atom of mL63 Arg66 at 2.57 Å. [Source](https://www.rcsb.org/structure/7QI4)
+The 7QI4 model contains 45 mL52–uL30m residue pairs within 4 Å. The OE1 atom of mL52 Glu83 lies 2.39 Å from the NZ atom of uL30m Lys101. Its OE2 atom also approaches the NE atom of mL63 Arg66 at 2.57 Å. [Source](https://www.rcsb.org/structure/7QI4)
 
 The human 39S structure 7QI4 resolves 22 mL52–mL38 residue pairs within 4 Å. The backbone N of mL52 Lys112 lies 2.59 Å from the backbone O of mL38 Asp89. [Source](https://www.rcsb.org/structure/7QI4)
 
