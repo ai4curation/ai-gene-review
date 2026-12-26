@@ -26,11 +26,13 @@ other 593 rows, in 398 reviews, 89 are `IBA` rows that the
 2026 had upheld against their PAINT trees; they were checked for consistency
 only.
 The remaining 504 rows were read one at a time.
-**9 of them (2%) no longer say REMOVE**, and 11 rows that stay REMOVE have a
-corrected record: four have a reason that was missing or wrong, and seven
-`IBA` rows now cite the gene's place in the PANTHER tree. No new source defect
-was recorded; one was withdrawn and one now asks for a different change. 17
-review files were edited. No row was changed to REMOVE.
+**10 of them (2%) no longer say REMOVE**, two of which are left `UNDECIDED`
+because the paper behind them could not be read in full. 11 rows that stay
+REMOVE have a corrected record: four have a reason that was missing or wrong,
+and seven `IBA` rows now cite the gene's place in the PANTHER tree. No new
+source defect was recorded; one was withdrawn, one now asks for a different
+change, and three that were recorded as confirmed are now probable and ask
+for a check. 17 review files were edited. No row was changed to REMOVE.
 
 The row-level record is in
 [`bacteria_remove_rereview_changes.yaml`](bacteria_remove_rereview_changes.yaml):
@@ -49,7 +51,7 @@ pass that it shows to need another look.
 | Substantive rows | 234 | 200 | 159 | 593 |
 | `IBA`, upheld by the IBA re-review | 0 | 47 | 42 | 89 |
 | Read in this pass | 234 | 153 | 117 | 504 |
-| No longer REMOVE | 2 | 4 | 3 | 9 |
+| No longer REMOVE | 2 | 5 | 3 | 10 |
 | REMOVE kept, record corrected | 4 | 7 | 0 | 11 |
 | Reviews edited | 6 | 8 | 3 | 17 |
 
@@ -57,9 +59,9 @@ The 593 substantive rows by evidence code: 386 `IEA`, 98 `IBA`, 42 `IMP`,
 35 `IDA`, 13 `NAS`, 10 `ISS`, 3 `IPI`, 2 each of `EXP` and `ISM`, and 1 each
 of `IEP` and `TAS`. Two are NOT rows. None is a no-data row.
 
-New actions of the 9 rows: `MARK_AS_OVER_ANNOTATED` 5, `MODIFY` 2, and one
-each of `ACCEPT` and `KEEP_AS_NON_CORE`. By evidence code they are 3 `IDA`,
-2 `IEA`, and one each of `IMP`, `ISM`, `IEP` and `NAS`.
+New actions of the 10 rows: `MARK_AS_OVER_ANNOTATED` 4, `MODIFY` 2,
+`UNDECIDED` 2, and one each of `ACCEPT` and `KEEP_AS_NON_CORE`. By evidence
+code they are 4 `IDA`, 2 `IEA`, and one each of `IMP`, `ISM`, `IEP` and `NAS`.
 
 ## Why so few rows changed
 
@@ -92,10 +94,10 @@ rows read, and in Arabidopsis 10%. Here it is 2% of the rows read.
   activities at the noise level of a paralog where the organism has a
   dedicated enzyme (ECOLI/epd, ECOLI/yciO).
 
-Five of the nine changes came from reading a row beside another row on the
-same term: in the same review (PSEAE/PA5134, ECOLI/CpxP), in the review of
-a partner annotated from the same paper (PSEAE/pvdT, ECOLI/iscS), or in the
-other reviews that carry the same row from the same study (ECOLI/glxR).
+Four of the ten changes came from reading a row beside another row on the
+same term: in the same review (ECOLI/CpxP), in the review of a partner
+annotated from the same paper (PSEAE/pvdT, ECOLI/iscS), or in the other
+reviews that carry the same row from the same study (ECOLI/glxR).
 
 ## Method
 
@@ -125,30 +127,55 @@ action would have been defensible. Five checks did most of the work here.
   2026.** A defect is `CONFIRMED` only where the full text was read or the
   record itself settles it. The four rows of PSEPK/hmgA are an example of the
   second kind: the abstract names HmgA as the dioxygenase and HmgR as the
-  repressor whose DNA binding the rows describe.
+  repressor whose DNA binding the rows describe. The two rows of PSEAE/PA5134
+  are the opposite case: the title and abstract of their paper are about the
+  protein of another organism, which the unread text could overturn, so the
+  claim is a query and the rows are undecided.
 
 Full texts that are not in the cache could not be retrieved from this
 session: the PubMed Central interface answered that the publisher does not
-allow the download. No other route was tried. The rows that depend on such a
-paper are listed in the record under `full_text_not_read`.
+allow the download, and for the PSEAE/PA5134 paper the repository's fetcher
+cached the abstract only. No other route was tried. The rows that depend on
+such a paper are listed in the record under `full_text_not_read`.
 
 ## Rows changed
 
-### Same term on another row of the review (2)
+### A paper that could not be read in full (2)
 
-- PSEAE/PA5134, signal transduction (`IDA`): a PseudoCAP row whose paper is
-  about the CtpA protease of *Staphylococcus aureus*. The review marks the
-  `IBA` row on the same term as an over-annotation, because nothing shows the
-  *P. aeruginosa* protein in a signalling pathway and nothing shows the
-  opposite. The reference of this row is wrong; its claim is the same claim.
-  Now `MARK_AS_OVER_ANNOTATED`. The wrong-reference defect, which asks
-  PseudoCAP to delete the row, stays.
-- ECOLI/CpxP, unfolded protein binding (`ISM`): the term is obsolete. The
-  review redirects the `IDA` row from the same paper to enzyme-substrate
-  adaptor activity, for the handing of misfolded proteins to the protease
-  DegP, and it removed this row, which rests on the substrate-binding cleft
-  in the structure from that paper. Now `MODIFY` to the same term. The `IBA`
-  row on the obsolete term stays REMOVE: PAINT has withdrawn that assertion.
+PSEAE/PA5134, signal transduction and cell wall biogenesis (both `IDA`):
+two PseudoCAP rows from one paper whose title and abstract describe the CtpA
+protease of *Staphylococcus aureus*. Both had been removed with a confirmed
+wrong-reference defect that asked PseudoCAP to delete them. Only the title
+and abstract were read, and under the ruling of 16 November 2026 an abstract
+about another organism supports a query at most: it does not show what the
+curator saw. The full text could not be obtained. Both rows are now
+`UNDECIDED` and carry a full-text request, and the two defects are queries
+(`PROBABLE`, `CHECK`). QuickGO lists three rows from the paper, all on this
+protein and all made by PseudoCAP on one day.
+
+- Signal transduction: the gene is itself a seed of the `IBA` row on the same
+  term, which the review had marked as an over-annotation on the ground that
+  the seed is a wrong reference. That row was not a REMOVE row; it is now
+  `UNDECIDED` with its seed and quotes the gene's phylo extract, and its
+  request to PAINT is conditional on the answer to the query. What is known
+  of the *P. aeruginosa* protease speaks against a signalling role, but it
+  does not show which experiment the row records.
+- Cell wall biogenesis: the claim is not shown to be wrong for the protein.
+  A *P. aeruginosa* study that no annotation row cites shows that CtpA
+  degrades four predicted peptidoglycan cross-link hydrolases and that the
+  null mutant has fewer cross-links (PMID:30018106). It was added to the
+  review as a reference and is named in the defect as a candidate for the
+  intended paper. Whether cell wall biogenesis is the right term for that
+  role was not judged.
+
+### Same term on another row of the review (1)
+
+ECOLI/CpxP, unfolded protein binding (`ISM`): the term is obsolete. The
+review redirects the `IDA` row from the same paper to enzyme-substrate
+adaptor activity, for the handing of misfolded proteins to the protease
+DegP, and it removed this row, which rests on the substrate-binding cleft
+in the structure from that paper. Now `MODIFY` to the same term. The `IBA`
+row on the obsolete term stays REMOVE: PAINT has withdrawn that assertion.
 
 ### The identical row in the review of a partner (2)
 
@@ -158,7 +185,9 @@ paper are listed in the record under `full_text_not_read`.
   of PSEAE/pvdR and PSEAE/opmQ redirect the row to siderophore transmembrane
   transport; this review removed it on the same argument. Now `MODIFY` to
   siderophore transmembrane transport, and the source defect asks PseudoCAP
-  to re-point the row and no longer to delete it.
+  to re-point the row and no longer to delete it. The review also proposes
+  the term as a new row, with the papers that show the export defect; the two
+  are one request, and the new row says so.
 - ECOLI/iscS, detection of UV (`NAS`): ComplexPortal made this row from one
   paper for the cysteine desulfurase and for ECOLI/thiI, which together
   supply the sulfur of the 4-thiouridine in tRNA. That nucleoside has been
@@ -203,7 +232,8 @@ what their papers show.
   experiment. Its membrane data are transport assays in everted vesicles,
   which show a plasma membrane transporter and resolve no leaflet. Now
   `MARK_AS_OVER_ANNOTATED`. The defect stays, and so does the verdict that
-  the paper does not support the row as a seed.
+  the paper does not support the row as a seed. It asks PseudoCAP to delete
+  the row because no experiment is behind it, not because the term is false.
 
 The same term stays REMOVE on the six author-statement rows of ECOLI/tolC,
 where it names the wrong membrane.
@@ -229,6 +259,13 @@ linker between the barrel and the OmpA-like domain, on an aspartate-rich
 stretch of the kind that binds calcium in thrombospondin repeats. The review
 found no test of it, and nothing argues against it. Now
 `MARK_AS_OVER_ANNOTATED`.
+
+The row carried a quotation from the gene's deep-research file that is not
+in that file, which does not mention calcium. It was dropped, and so was the
+same quotation under the findings of the reference entry. The five other
+quotations that the review took from the file were not in it either; they
+were replaced by sentences of the file, and the five entries of the review
+in the local quote baseline were removed. No action changed for that.
 
 ## REMOVE rows kept, with a corrected record (11)
 
@@ -281,19 +318,22 @@ claims the support of the tree where it has none.
 
 ## Source defects
 
-No new defect was recorded. Two existing ones changed, both in the
-*P. aeruginosa* reviews and both addressed to PseudoCAP.
+No new defect was recorded. Six existing ones changed, all in the
+*P. aeruginosa* reviews.
 
 | Review | Defect | Before | Now |
 |---|---|---|---|
-| PSEAE/wzx | `WRONG_TERM` on periplasmic side of plasma membrane | Delete the row (CONFIRMED) | Withdrawn: the paper supports the term |
-| PSEAE/pvdT | `WRONG_TERM` on pyoverdine biosynthetic process | Delete the row (PROBABLE) | Re-point to siderophore transmembrane transport (PROBABLE) |
+| PSEAE/wzx | `WRONG_TERM` on periplasmic side of plasma membrane (PseudoCAP) | Delete the row (CONFIRMED) | Withdrawn: the paper supports the term |
+| PSEAE/pvdT | `WRONG_TERM` on pyoverdine biosynthetic process (PseudoCAP) | Delete the row (PROBABLE) | Re-point to siderophore transmembrane transport (PROBABLE) |
+| PSEAE/PA5134 | `WRONG_REFERENCE` on signal transduction and on cell wall biogenesis (PseudoCAP, two defects) | Delete the row (CONFIRMED) | Check whether the paper has an experiment on the protein (PROBABLE) |
+| PSEAE/PA5134 | Query on the PAINT node of the signal transduction `IBA` row (GO Central) | Check (CONFIRMED) | Check (PROBABLE), conditional on the answer to the query above |
+| PSEAE/pmpM | `WRONG_TERM` on periplasmic side of plasma membrane (PseudoCAP) | Delete the row (CONFIRMED) | The same request; the explanation rests on the missing experiment alone |
 
-The defects on the two other changed PseudoCAP rows (PA5134, pmpM) are
-unchanged. The PseudoCAP defect report
-([`PSEUDOCAP/defects/PSEUDOCAP.md`](../PSEUDOCAP/defects/PSEUDOCAP.md)) was
-regenerated with the project's export script, and these two entries are its
-only changes: 306 open defects, from 307.
+Two defect reports of the PseudoCAP project were regenerated with its export
+script, and these entries are their only changes:
+[`PSEUDOCAP.md`](../PSEUDOCAP/defects/PSEUDOCAP.md), with 306 open defects,
+from 307, and [`GO_CENTRAL.md`](../PSEUDOCAP/defects/GO_CENTRAL.md), with 120
+as before.
 
 ## Protein binding audit
 
@@ -304,7 +344,7 @@ the gene's annotation file. No action changed.
 
 ## Close calls and follow-ups
 
-The record marks three retained removals as close calls:
+The record marks two retained removals as close calls:
 
 - PSEPK/prpD, iron-sulfur cluster binding from an InterPro signature. The
   removal cites the purified *Salmonella* enzyme, which had no iron-sulfur
@@ -317,11 +357,19 @@ The record marks three retained removals as close calls:
   with binding of its product, and also says that the row should go "unless
   direct quinone-binding evidence emerges", which is how an unsupported claim
   is described.
-- PSEAE/PA5134, cell wall biogenesis, from the *S. aureus* paper whose
-  signal transduction row is now marked. No other row of the review asserts
-  this term, and the removal says the claim is wrong for the protein.
 
 Rows outside this pass that it shows to need another look:
+
+- PSEAE/PA5134: three rows are undecided until the full text of the
+  *S. aureus* paper is read. The *P. aeruginosa* study of the CtpA substrates
+  was added as a reference, and the description, one question and the
+  suggested experiment were brought up to date with it; the other rows and
+  the core function were not judged again against it.
+- PSEAE/prc accepts its own `IBA` row on signal transduction and calls the
+  PA5134 seed of that node wrong. The PA5134 review now records a query, so
+  that wording says more than its source. The PseudoCAP project page lists
+  the two PA5134 rows among the seeds that are confirmed wrong from the text;
+  status pages are updated separately.
 
 - PSEPK/wspR reviews Q88D68, locus PP_4959, a receiver-PAS-GGDEF-EAL protein.
   That is the architecture the literature gives for Rup4959 of KT2440, and
@@ -347,9 +395,7 @@ Rows outside this pass that it shows to need another look:
   family review should check whether a PAINT action is now possible.
 - 83 `IBA` REMOVE rows that the IBA re-review upheld do not quote the phylo
   extract in the review itself (42 in *P. aeruginosa*, 41 in *E. coli*).
-  Their tree grounds are in the results table of the IBA re-review. The `IBA`
-  row of PSEAE/PA5134 that is marked as an over-annotation lacks the quote as
-  well.
+  Their tree grounds are in the results table of the IBA re-review.
 - ECOLI/fepE redirects ferric-enterobactin import into cell (`IMP`) to O
   antigen biosynthetic process, which is neither a refinement nor a
   correction of sign.
@@ -357,9 +403,6 @@ Rows outside this pass that it shows to need another look:
   earlier review pass (five flavonoid catabolic process rows at the fde locus
   and one sulfite reductase row of PSEPK/cysI) that a later pass withdrew by
   setting REMOVE.
-- The calcium quotation on PSEPK/oprF from its deep-research file is not in
-  that file. It is one of five known failures listed for the review in the
-  local quote baseline and was left as it is.
 - Two generated tables still record the two *P. putida* rows that changed as
   removed (`projects/INTERPRO/suspect_interpro_mappings.tsv` and the RefSeq
   comparison for PSEPK), and the PseudoCAP project page still lists wzx among
@@ -368,4 +411,33 @@ Rows outside this pass that it shows to need another look:
   report; that file was left as it is.
 
 A sweep for transfers of the changed rows to other reviews, modules and
-family reviews found none that depends on the old action.
+family reviews found none that depends on the old action. Two places refer
+to a changed row and now say more than the review does: the wording of
+PSEAE/prc and the PseudoCAP project page, both noted above.
+
+## Changes after review
+
+The review of the pull request led to these changes on 26 December 2026.
+They are included in the text and the numbers above.
+
+- PSEAE/PA5134: the two rows from the *S. aureus* paper are `UNDECIDED`.
+  The first had been changed to `MARK_AS_OVER_ANNOTATED` and the second kept
+  as REMOVE, each on a wrong-reference claim read from the abstract. The
+  `IBA` row that the first one seeds is `UNDECIDED` with it.
+- The other REMOVE rows that carry a wrong-gene or wrong-reference defect
+  were then checked for the same fault. There are 24 in the three organisms.
+  The 19 confirmed defects rest on a full text that the review says was read
+  (12) or on the record itself (7): the abstract maps the loci to their
+  names, or the protein is another one by its length, family or neighbouring
+  gene. Of the five probable ones, two rest on an abstract alone (PSEAE/ccmC,
+  PSEAE/fimT). Both are queries already, and their removals rest on an
+  argument about the protein. The 73 REMOVE rows with other evidence than
+  `IEA` or `IBA` whose source is not cached in full were read again as well:
+  none rests on the organism or gene of an abstract alone. No other row
+  changed.
+- PSEPK/oprF: of the seven quotations from the deep-research file, the two
+  on calcium binding were dropped and five were replaced, and the baseline
+  entries were removed.
+- PSEAE/pmpM, PSEAE/pvdT and ECOLI/glxR: one sentence each was reworded so
+  that the defect, the proposed row and the summary agree with the reason
+  beside them. No action changed.

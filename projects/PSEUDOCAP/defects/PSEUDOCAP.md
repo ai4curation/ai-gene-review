@@ -714,25 +714,25 @@ PseudoCAP row for PA4975 (Q9HUJ0), GO:0003955 NAD(P)H dehydrogenase (quinone) ac
 
 A query rather than a correction, and deliberately at SUSPECTED. Filed as WRONG_GENE_PRODUCT rather than WRONG_REFERENCE because the reference is the right paper: what is in question is which gene the row sits on. PMID:10692150 reports on three genes it names waaP, wapP and wapQ, and gives no PA locus tags in its abstract. Neither KEGG/RefSeq nor UniProt assigns PA5007 any gene name - RefSeq calls it a hypothetical protein - while PA5009 is waaP in both. So the mapping from the paper's gene names to this locus, which the annotation depends on, is not recorded in either database and could not be checked here. What the resource could supply in one line is which of wapP, wapQ or wapG PA5007 is. The answer changes the outcome rather than merely confirming it: wapQ would leave an IMP resting on a mutant the authors describe as having an unaltered novobiocin MIC and only a small SDS decrease, wapP would leave an IMP with no mutant at all since none could be generated, and wapG would make the kinase term wrong. Raised as CHECK with no annotation change requested, because the full text's strain and plasmid tables would probably settle it and I could not read them.
 
-## 58. WRONG_REFERENCE (CONFIRMED, NOT_REPORTED)
+## 58. WRONG_REFERENCE (PROBABLE, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q9HU50 involved_in GO:0007165 signal transduction (IDA, PMID:24928312)
 - **Field:** DB:Reference
-- **Change:** delete the record asserting PMID:24928312
+- **Change:** check PMID:24928312 (alternatives in the explanation)
 - **Likely cause:** OTHER
 - **Recorded in:** `genes/PSEAE/PA5134/PA5134-ai-review.yaml`
 
-PMID:24928312 (Carroll et al. 2014) characterises the lone S41 CTP of Staphylococcus aureus, as its title and abstract state outright; it has no P. aeruginosa data and reports no signal transduction role. The IDA row on PA5134 has no support and should be deleted.
+By its title and abstract, PMID:24928312 (Carroll et al. 2014) characterises the lone S41 CTP of Staphylococcus aureus; the abstract reports no experiment on a P. aeruginosa protein and no signal transduction result. Only the title and abstract were read (the full text is not in the cache and PubMed Central returned none), so this is a query and not a finding. PseudoCAP made three rows from the paper on 2019-03-11, all on PA5134: this one, IDA cell wall biogenesis, and serine-type endopeptidase activity coded ISS with E. coli Prc (P23865) as its source; no other gene product is annotated from it (QuickGO, checked 2026-12-26). Please check whether the paper has an experiment on PA5134. If it has none, the IDA row has no direct assay behind it and should be deleted.
 
-## 59. WRONG_REFERENCE (CONFIRMED, NOT_REPORTED)
+## 59. WRONG_REFERENCE (PROBABLE, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q9HU50 involved_in GO:0042546 cell wall biogenesis (IDA, PMID:24928312)
 - **Field:** DB:Reference
-- **Change:** delete the record asserting PMID:24928312
+- **Change:** check PMID:24928312 (alternatives in the explanation)
 - **Likely cause:** OTHER
 - **Recorded in:** `genes/PSEAE/PA5134/PA5134-ai-review.yaml`
 
-PMID:24928312 characterises the S. aureus CtpA, as the abstract states outright; it shows cell-wall localisation of that protein, not cell wall biogenesis, and has no P. aeruginosa data. The IDA row on PA5134 should be deleted.
+By its title and abstract, PMID:24928312 characterises the S. aureus CtpA and shows cell-wall localisation of that protein; the abstract reports no experiment on a P. aeruginosa protein. Only the title and abstract were read (the full text is not in the cache and PubMed Central returned none), so this is a query and not a finding. Please check whether the paper has an experiment on PA5134. If it has none, the IDA row has no direct assay behind it and needs another reference or deletion. A cell wall role of P. aeruginosa CtpA is reported in PMID:30018106 (full text cached; CtpA degrades peptidoglycan cross-link hydrolases, and a ctpA null mutant has fewer peptidoglycan cross-links), which was in print when the row was made on 2019-03-11. It is named as a candidate for the intended reference only: nothing shows which paper the curator meant, and the term would need checking against it.
 
 ## 60. WRONG_TERM (PROBABLE, NOT_REPORTED)
 
@@ -2813,7 +2813,7 @@ The PseudoCAP IMP row for PA3487/pldA on GO:0004630 cites PMID:24832454, whose a
 - **Change:** delete the record asserting GO:0098567
 - **Recorded in:** `genes/PSEAE/pmpM/pmpM-ai-review.yaml`
 
-PMID:14679249 (full text read) reports no localization, fractionation or topology experiment for PmpM; its only membrane-related assay is H+/drug antiport in everted membrane vesicles from E. coli expressing pmpM, which supports plasma membrane (already annotated by PseudoCAP from the same paper) but not the periplasmic side. PmpM is a 12-transmembrane-helix MATE transporter. Please delete the GO:0098567 row; the GO:0005886 row from the same paper is correct.
+PMID:14679249 (full text read) reports no localization, fractionation or topology experiment for PmpM; its only membrane-related assay is H+/drug antiport in everted membrane vesicles from E. coli expressing pmpM, which supports plasma membrane (already annotated by PseudoCAP from the same paper) and says nothing about a side of the membrane. The term is not false of PmpM, a MATE transporter whose 12 predicted transmembrane helices span both leaflets, but no experiment in the paper is behind an IDA row for it. Please delete the GO:0098567 row; the GO:0005886 row from the same paper states what the assays show.
 
 ## 224. WRONG_EVIDENCE_CODE (SUSPECTED, NOT_REPORTED)
 

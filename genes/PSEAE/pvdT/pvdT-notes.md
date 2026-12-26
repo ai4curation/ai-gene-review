@@ -22,3 +22,9 @@ Defects: PSEUDOCAP WRONG_TERM on GO:0002049 pyoverdine biosynthetic process (PRO
 - `GO:0002049 pyoverdine biosynthetic process` (IMP, PMID:12686626, PseudoCAP) is now MODIFY to `GO:0044718 siderophore transmembrane transport`, not REMOVE. The reading of the evidence is unchanged: the mutant phenotype is an export defect and not a step of the biosynthesis. The action changed so that the three subunits of the PvdRT-OpmQ pump are treated alike: the identical PseudoCAP row is MODIFY to GO:0044718 in the reviews of pvdR and opmQ. The source defect on the row already offered the re-point as the alternative to deletion. Its requested change is now REPOINT with GO:0044718 as the corrected value, and deletion is the fallback.
 - The NEW `GO:0044718` row is kept. It rests on the papers that show the export defect directly, and its reason no longer speaks of a removed row.
 - The defect line above still holds; only the requested change differs. The generated PseudoCAP defect reports under `projects/PSEUDOCAP/defects/` were not regenerated.
+
+## 2026-12-26: the new row and the re-pointed row are one request
+
+The review of the pull request for the REMOVE re-review noted that the review now asks for `GO:0044718` twice, as the replacement of the biosynthesis row and as the NEW row, while pvdR and opmQ carry only the MODIFY. The reason of the NEW row now says that the two are one claim: if PseudoCAP re-points the biosynthesis row, the gene carries the term and the proposal only adds the papers that show the export defect as references; it is a row of its own only if that row is deleted instead. Nothing else changed.
+
+Correction to the entry of 2026-12-25 above: `projects/PSEUDOCAP/defects/PSEUDOCAP.md` was regenerated in the same change, so the report shows the re-point.
