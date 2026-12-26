@@ -14,7 +14,7 @@ PMID:34800366 — “MitoCoP pool 4: literature | Mitochondrial literature evide
 
 PMID:34800366 — “1 | 10.1002/ijc.23146”
 
-Yamazaki et al. report ER and nuclear membrane localization in their rationale for studying ER stress. The 293T experiments address cell fate and do not resolve which BRI3BP pool mediates the response. The human UniProt outer membrane assignment is explicitly inferential.
+Yamazaki et al. cite Lin et al. and Katahira et al. for ER residence in their introduction. Their Results use ER and nuclear membrane localization as a rationale for the stress experiments. An independent human localization panel has not been verified. The ER proposal is therefore an ISO from the chicken BNAS1 microscopy (PMID:16481341), with the human supplement requested. The 293T experiments address cell fate and do not resolve which BRI3BP pool mediates the response. The human UniProt outer membrane assignment is explicitly inferential.
 
 PMID:17765869 — “To determine the contribution of the endoplasmic reticulum (ER) to cell fate decision, we focused on BRI3-binding protein (BRI3BP) residing in this organelle. BRI3BP, when overexpressed, augmented the apoptosis of human embryonic kidney 293T cells challenged with drugs including the anti-cancer agent etoposide.”
 
@@ -65,3 +65,5 @@ PMID:39593234 — “Genetic analysis revealed a private heterozygous missense v
 ## Coverage
 
 Searched Europe PMC for BRI3BP, HCCRBP-1, BNAS1 and their partners. Manually checked original reports, the verified Figure 1 and Results passages of Yamazaki et al., and the MitoCoP Table S1 workbook. Direct access to the Ha et al. experiments beyond the abstract is still needed for the submitochondrial assignment. The automated research provider was unavailable offline. No production GO-CAM activity for human Q8WY22 was found in the repository index. Human BAX has GO:0042981 (IDA, PMID:25609812) and BCL2 carries the same parent term; BRI3BP perturbation establishes a regulator without showing an executor or a common direction. The chicken ER observation is independent context for the human TAS. No specific ER sub-compartment is inferred.
+
+The LS180 and 293T perturbations support one gene-level regulatory process. The direction-specific LS180 response is modeled in [the BRI3BP–FORCP module](../../../modules/human_bri3bp_forcp_er_stress.yaml).
