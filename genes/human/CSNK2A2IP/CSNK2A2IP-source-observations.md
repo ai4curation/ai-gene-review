@@ -27,3 +27,9 @@ PANTHER release 19.0, family PTHR35825. The human and mouse leaf rows share 271 
 | PTN008444325 | MONDO / Ensembl=ENSMODG00000030802.2 / UniProtKB=A0A5F8H6G0 | PTHR35825:SF2 |
 | PTN008444326 | MONDO / Ensembl=ENSMODG00000045748.1 / UniProtKB=A0A5F8GI33 | PTHR35825:SF2 |
 | PTN008444327 | MONDO / Ensembl=ENSMODG00000032767.2 / UniProtKB=A0A5F8GH04 | PTHR35825:SF2 |
+
+## Mouse clone coordinates
+
+NM_173861.1 / NP_776286.1 (276 aa) = A0A2K6EDK9 residues 1–276 = Q8CH19 residues 445–720 (276/276 identical). The Table 2 fragment 138–276 = Q8CH19 residues 582–720 (139/139 identical).
+
+Compared the translated CDS of the historical NCBI RefSeq transcript NM_173861.1 (CDS 511..1341) with the complete UniProtKB sequences for A0A2K6EDK9 and Q8CH19. A substring search of Q8CH19 returns the complete clone once at zero-based offset 444 and its last 139 residues once at offset 581. Coordinates above are one-based and inclusive. This tests the numbering independently of the PANTHER alignment.
