@@ -42,7 +42,7 @@ def main():
     for acc in ("O42911", "Q5AQ57", "Q6CAD1", "Q2NL27", "A0A3Q1M7M3"):
         entry = get("https://rest.uniprot.org/uniprotkb/" + acc + ".json").json()
         for ref in entry["uniProtKBCrossReferences"]:
-            if ref["database"] in ("GeneID", "PANTHER"):
+            if ref["database"] in ("GeneID", "PANTHER", "PomBase"):
                 print("UniProt", acc, ref["database"], ref["id"], sep="\t")
 
 
