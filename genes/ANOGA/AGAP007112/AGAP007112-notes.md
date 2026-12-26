@@ -22,7 +22,7 @@ Yeast Nop7 crosslinked to helix 54 in 25S rRNA. An independent cryo-EM and cross
 
 ## Coordinate check
 
-In the yeast pre-60S model 6ELZ, 60 residues of Nop7 lie within 4.0 Å of 48 distinct 25S rRNA nucleotides. The measurement uses the [RCSB deposit](https://www.rcsb.org/structure/6ELZ), model 1, and the asymmetric-unit coordinates in 6ELZ.cif.gz (SHA-256 4aa0f49011b7c41e6093f83f1eb4c362b65c3f4b2ee051ce9c505bc39c98c433). Compare the modeled nonhydrogen atoms of Nop7 (entity 39, label chain MA) to those of 25S rRNA (entity 1, label chain A). Include atoms with positive occupancy. Count unique label_seq_id values on each side with at least one interchain distance at or below 4.0 Å. The counts describe a modeled interface in yeast. They do not measure binding affinity or constitute an experiment on the mosquito subunit.
+The 6ELZ coordinates place yeast Nop7 alongside 25S rRNA. The [coordinate analysis and counts](AGAP007112-source-observations.md) give the two polymer identities, exact command and input checksum. The counts describe a modeled interface in yeast. They do not measure binding affinity or constitute an experiment on the mosquito subunit.
 
 ## Phylogeny and source mappings
 
