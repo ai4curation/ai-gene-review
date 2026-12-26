@@ -48,7 +48,7 @@ ARBA00088365 includes a condition set combining FunFam 3.30.1320.10:FF:000004 wi
 
 ## Two-hybrid evidence
 
-Table 2 identifies clone GS-6 by an 89% nucleotide match to MRPS16; the hemizona experiment tested the separate UBAP2L-like clone. [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC2819281/#T2)
+The functional hemizona assay used a UBAP2L-like clone. “Of these, the strongest ZP3-interacting protein, that shows 97% homology with ubiquitin associated protein-2 like (UBAP2L), was tested in the hemizona assay.” [PMID:19945174](https://pubmed.ncbi.nlm.nih.gov/19945174/)
 
 ## Reactome participant paths
 
