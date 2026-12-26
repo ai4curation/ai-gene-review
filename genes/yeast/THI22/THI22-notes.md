@@ -284,3 +284,15 @@ falcon-derived note that "Huh et al. 2003 GFP screen did not give a clear THI22 
 ## ND literature-search citations (2026-11-06)
 
 - existing_annotations[10], GO:0005575 cellular_component (ND, GO_REF:0000015), ACCEPT: the ND may be stale. These notes record SGD's statement that "SWAT-GFP and mCherry fusion proteins localize to the endoplasmic reticulum and vacuole respectively". Those are genome-wide localization screens identifying locations for this gene product in S. cerevisiae. The primary screen papers are not cached, so a curator should check them before adding an ER or vacuole annotation. The review action was left unchanged.
+
+### Resolution (2026-12-13)
+
+The screen behind the SGD sentence is Weill et al. 2018 [PMID:29988094]. Its Supplementary
+table 1 (Europe PMC supplementary files for PMC6076999), row for YPR121W: tagging type SWAT-SP
+(GFP behind an added Kar2 signal peptide), NOP1pr-GFP `ER`, TEF2pr-mCherry `ER,vacuole`,
+NATIVEpr-GFP `ambiguous`, known C' localization `missing`. Huh et al. 2003 [PMID:14562095],
+yeastgfp dataset, row for YPR121W: `tagged / not visualized / not TAP visualized`. SGD has no CC
+annotation from either paper.
+Deciding sentence: THI22 was not visualized in Huh 2003 and its native-promoter call in Weill 2018
+is ambiguous; the ER and vacuole calls come only from overexpressed fusions carrying an imposed
+Kar2 signal peptide. The CC ND stays ACCEPT (not stale), nd_case TRUE_GAP.

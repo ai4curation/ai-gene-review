@@ -157,3 +157,5 @@ UniProt: **P35736** (YKF0_YEAST); systematic name **YKL050C**; SGD standard name
 ## ND literature-search citations (2026-11-06)
 
 - `existing_annotations[2]` GO:0008150 biological_process (ND) may be stale. Yifrach et al. 2022 [PMID:36164978] report that the ykl050c (LPX2) deletion causes the largest lipidome change in glucose medium, an increase in lyso-phosphatidylglycerol, which is a mutant phenotype in this species tied to a specific process (glycerophospholipid metabolism). A curator should decide whether this supports a process annotation; the row action is unchanged.
+
+- Resolution (2026-12-13): BP ND kept as ACCEPT (nd_case TRUE_GAP); not stale. PMID:36164978 gives one lipidome readout from a ten-mutant survey [PMID:36164978 "Δykl050c shows the most significant change in glucose conditions, with an increase of LPG lipids."] and no step that LPX2 performs; SGD took only peroxisome IDA from it.

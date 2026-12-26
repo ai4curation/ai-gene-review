@@ -14,3 +14,10 @@ Deep research: falcon completed (genes/DROME/Vps53/Vps53-deep-research-falcon.md
 ## ND literature-search citations (2026-11-06)
 
 - existing_annotations[5], GO:0003674 molecular_function (ND, ACCEPT): may be stale. Fly papers identify Vps53 as a GTP-selective interactor of Arl5 (PMID:25795912) and of Rab4 (PMID:25453831), and CG3338-Myc co-precipitated with GFP-CG4996 in S2 cells. This is fly literature identifying a small GTPase binding activity (complex-level co-purification; direct contact not mapped), so the ND may no longer hold. Action left unchanged pending curator review.
+
+- 2026-12-13 resolution: ACCEPT kept (not stale). PMID:25795912 (Arl5-GTP affinity chromatography) and
+  PMID:25453831 (proteome-wide Rab-GTP screen) co-purify the whole GARP complex; neither maps the GTPase
+  contact to Vps53, and both papers' follow-up (GTP-specific blot, in vivo Golgi recruitment) used Vps52.
+  FlyBase annotated GO:0031267 small GTPase binding (IPI, PMID:25453831) only on Vps52 and nothing on Vps53
+  beyond complex membership (QuickGO check, 2026-12-13). Complex-level co-purification is not a Vps53 activity;
+  nd_case INFERABLE.

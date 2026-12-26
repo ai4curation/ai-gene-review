@@ -197,3 +197,5 @@ supporting entities were backfilled for all IBA and UniProt SubCell rows.
   These are S. cerevisiae ECM30 mutant phenotypes tied to specific processes (amino acid permease
   sorting; methionine metabolism), so the BP ND may be stale; a curator should judge whether
   they meet the IMP bar.
+
+- Resolution (2026-12-13): BP ND kept as ACCEPT (nd_case TRUE_GAP); not stale. Costanzo 2010 [PMID:20093466] is a genome-wide genetic-interaction map whose Fig. 2E follow-up (publisher PDF) shows reduced Gap1 plasma-membrane localization/activity in ecm30, par32 and ubp15 deletions, a necessity phenotype with a speculative mechanism; Benschop 2010 [PMID:20620961 "gene expression profiling of strains with deleted subunits"] is an expression change. QuickGO shows no GO annotation from either paper for any gene.

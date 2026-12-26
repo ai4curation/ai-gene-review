@@ -12,3 +12,9 @@ Deep research: falcon completed (genes/DROME/Vps50/Vps50-deep-research-falcon.md
 ## ND literature-search citations (2026-11-06)
 
 - existing_annotations[3], GO:0003674 molecular_function (ND, ACCEPT): may be stale. PMID:25453831 (Gillingham et al. 2014) recovered CG4996/Vps50 by Rab-GTP affinity chromatography from Drosophila S2 cell lysate as a Rab4 (and Rab14) interactor, and GFP-CG4996 co-precipitated Vps52 and Vps53 in S2 cells. That is fly literature identifying a binding activity (small GTPase/Rab binding) for this gene product, so the ND may no longer hold. Action left unchanged pending curator review.
+
+- 2026-12-13 resolution: ACCEPT kept (not stale). PMID:25453831 recovers CG4996 only as part of the Vps51-53
+  complex in a proteome-wide Rab-GTP affinity screen, plus co-IP with Vps52/Vps53 (complex membership); the
+  GTP-specific validation used Vps52 (CG7371). FlyBase curated this paper for Vps50 in January 2016 and made
+  the MF ND in March 2016, giving GO:0031267 small GTPase binding IPI from the paper only to Vps52 (QuickGO
+  check, 2026-12-13). No Vps50-specific activity is identified; nd_case INFERABLE.

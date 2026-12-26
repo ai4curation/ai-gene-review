@@ -69,3 +69,9 @@ the ND root-CC placeholder (GO:0005575) is superseded by the specific cytosol an
 ## ND literature-search citations (2026-11-06)
 
 - existing_annotations[2], GO:0005575 cellular_component (ND, ACCEPT): may be stale. FlyBase curated cytosol (GO:0005829, IC, is_active_in) from PMID:34261128 (Holleufer et al. 2021), a study of fly cGLR1, and these notes already describe the root CC ND as superseded by that cytosol annotation. The cytosol call is a curator inference from the enzyme activity, not a direct localization assay, so a curator should decide whether it retires the ND. Action left unchanged.
+
+- 2026-12-13 resolution: ACCEPT kept (not stale); nd_case INFERABLE. The cytosol row from PMID:34261128 is
+  IC (inferred from the 3',2'-cGAMP synthase activity), not a localization assay; the paper is abstract-only
+  here and the abstract reports no localization, and FlyBase's choice of IC rather than IDA after reading the
+  full text indicates none exists. Full texts of PMID:34261127 and PMID:37659413 contain no imaging or
+  fractionation of cGLR1. No fly paper identifies cGLR1's location.

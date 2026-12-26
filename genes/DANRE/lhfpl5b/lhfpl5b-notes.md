@@ -42,3 +42,9 @@ ZFIN:ZDB-GENE-080220-51, Ensembl ENSDARG00000056458, chr8. Mutant allele vo35 (C
   The current ACCEPT reason argues this is necessity rather than an activity; a curator should decide
   whether PMID:32009898 identifies a molecular function (e.g. a MET channel accessory-subunit role) for
   this gene product in zebrafish. Action not changed; no search citation added.
+
+- 2026-12-13 resolution: ACCEPT kept (not stale). PMID:32009898 (full text) tests Lhfpl5b only by loss of
+  function and rescue; tagged-protein localization and Pcdh15a/Cdh23 dependence were done on Lhfpl5a, and
+  no binding or channel activity of Lhfpl5b is assayed. [PMID:32009898 "We also show that neither Lhfpl5a
+  nor Lhfpl5b are required for Tmc localization in stereocilia."] Necessity is BP evidence, so the MF ND
+  holds; nd_case INFERABLE.
