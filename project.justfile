@@ -360,6 +360,15 @@ check-annotation-review-template:
 upload-annotation-review-sheet file folder name="":
     gog drive upload "{{file}}" --parent "{{folder}}" --convert {{ if name != "" { "--name '" + name + "'" } else { "" } }}
 
+# Write one reconciled gene-function record set (gemgo GeneFunctionSet, schema
+# vendored at src/ai_gene_review/schema/external/gemgo_gene_function.yaml) for a
+# taxon from UniProt, GOA, the GO-CAM cache and the gene reviews, then validate it.
+# Downloads are cached in ~/.cache/gem-reaction-alignment/aigr-export/.
+# Example: just export-gene-functions 83333 ~/.cache/gem-reaction-alignment/aigr-export/genefunctions/83333.yaml
+export-gene-functions taxon output:
+    uv run ai-gene-review export-gene-functions --taxon {{taxon}} -o {{output}}
+    uv run linkml-validate -s src/ai_gene_review/schema/external/gemgo_gene_function.yaml -C GeneFunctionSet {{output}}
+
 # Collect structured source-database defects (review.source_defects and GO-CAM
 # activity_reviews[].source_defects) into reports/source-defects.tsv plus one
 # Markdown report per upstream resource in reports/source-defects/. See docs/source_defects.md.

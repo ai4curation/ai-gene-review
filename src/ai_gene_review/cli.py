@@ -6225,6 +6225,55 @@ def check_annotation_review_template(
     typer.echo("template matches the exporter")
 
 
+@app.command("export-gene-functions")
+def export_gene_functions_cmd(
+    taxon: Annotated[int, typer.Option(help="NCBI taxon id, e.g. 83333.")],
+    output: Annotated[
+        Path,
+        typer.Option("--output", "-o", help="Output file (.yaml, or .json for JSON)."),
+    ],
+    cache_dir: Annotated[
+        Optional[Path],
+        typer.Option(
+            help="Download cache (default ~/.cache/gem-reaction-alignment/aigr-export)."
+        ),
+    ] = None,
+    genes_root: Annotated[Path, typer.Option(help="The genes/ directory.")] = Path(
+        "genes"
+    ),
+    gocam_dir: Annotated[Path, typer.Option(help="The GO-CAM cache directory.")] = Path(
+        "gocams"
+    ),
+    refresh: Annotated[bool, typer.Option(help="Re-download cached inputs.")] = False,
+) -> None:
+    """Write the reconciled gene-function records (gemgo GeneFunctionSet) for a taxon.
+
+    Combines UniProt catalytic activities and subcellular locations, GOA
+    molecular-function and cellular-component rows, cached GO-CAM activities
+    and this repository's gene reviews, keeping each statement's sources.
+    """
+    import yaml
+
+    from ai_gene_review.gene_function_export import (
+        DEFAULT_CACHE_DIR,
+        TAXA,
+        export_gene_functions,
+    )
+
+    if taxon not in TAXA:
+        typer.echo(f"No export configuration for taxon {taxon}; known: {sorted(TAXA)}")
+        raise typer.Exit(1)
+    summary = export_gene_functions(
+        taxon,
+        output,
+        cache_dir=cache_dir or DEFAULT_CACHE_DIR,
+        genes_root=genes_root,
+        gocam_dir=gocam_dir,
+        refresh=refresh,
+    )
+    typer.echo(yaml.safe_dump({str(output): summary}, sort_keys=False))
+
+
 def main():
     """Main entry point for the CLI."""
     app()

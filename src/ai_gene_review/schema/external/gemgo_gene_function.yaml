@@ -1,0 +1,241 @@
+# Vendored, unmodified copy of the gemgo GeneFunctionSet schema (version 0.2.0).
+# Source: https://github.com/ai4curation/gemgo src/gemgo/schema/gene_function.yaml
+# gemgo commit: bc0b28c13f1c2e45808cabb7791be10d1911a2aa
+# Do not edit here: change the schema in gemgo and re-vendor it.
+id: https://github.com/cmungall/gemgo/schema/gene_function
+name: gene_function
+title: Gene function records for comparison with metabolic models
+description: >-
+  A reconciled, per-gene statement of what each gene product does in
+  metabolism: the reactions it catalyses or contributes to (Rhea), their
+  chemical participants (ChEBI), where it acts (GO cellular component), and
+  the evidence behind each statement. Records are produced by curation
+  pipelines (AI Gene Review synthesises UniProt, GOA, GO-CAM and its own
+  reviews) and consumed by gemgo, which compares them with genome-scale
+  metabolic models. Every statement keeps the sources that support it, so a
+  consumer can select one source (for example UniProt alone) or the
+  reconciled view.
+license: MIT
+version: 0.2.0
+prefixes:
+  linkml: https://w3id.org/linkml/
+  gemgo: https://github.com/cmungall/gemgo/schema/
+  GO: http://purl.obolibrary.org/obo/GO_
+  CHEBI: http://purl.obolibrary.org/obo/CHEBI_
+  ECO: http://purl.obolibrary.org/obo/ECO_
+  NCBITaxon: http://purl.obolibrary.org/obo/NCBITaxon_
+  RHEA: https://www.rhea-db.org/rhea/
+  UniProtKB: http://purl.uniprot.org/uniprot/
+  PMID: http://identifiers.org/pubmed/
+  gomodel: http://model.geneontology.org/
+default_prefix: gemgo
+default_range: string
+imports:
+  - linkml:types
+
+classes:
+  GeneFunctionSet:
+    tree_root: true
+    description: All gene function records for one organism, with provenance.
+    attributes:
+      taxon:
+        range: Term
+        required: true
+        description: NCBITaxon term of the organism.
+      generated_by:
+        description: Name and version of the producing pipeline.
+      generated_on:
+        range: date
+      sources:
+        range: SourceRecord
+        multivalued: true
+        inlined_as_list: true
+        description: Upstream files or releases the records were built from.
+      genes:
+        range: GeneFunction
+        multivalued: true
+        inlined_as_list: true
+
+  SourceRecord:
+    description: One upstream input, so that a set can be reproduced.
+    attributes:
+      name:
+        required: true
+      url: {}
+      version:
+        description: Release, commit or snapshot identifier.
+      retrieved:
+        range: date
+      sha256: {}
+
+  GeneFunction:
+    description: What one gene product does, as a set of activities and locations.
+    attributes:
+      id:
+        identifier: true
+        description: UniProtKB accession CURIE of the canonical gene product.
+      symbol: {}
+      gene_ids:
+        multivalued: true
+        pattern: "^(OLN|ORF|NCBIGene|FlyBase|ENSEMBL|SGD|PomBase|symbol):.+$"
+        description: >-
+          Identifiers that metabolic models use for this gene, as CURIEs:
+          OLN (UniProt ordered locus name, such as b0004 or YGR240C), ORF
+          (UniProt ORF name, such as PomBase systematic ids and fly CG
+          numbers), NCBIGene, FlyBase, ENSEMBL (gene id, version stripped),
+          SGD, PomBase, symbol (the gene symbol).
+      review:
+        description: Path or URL of the gene review this record draws on, if any.
+      reviewed:
+        range: boolean
+        description: >-
+          True when a gene review contributed to the record, so that statuses
+          other than UNREVIEWED are meaningful.
+      activities:
+        range: Activity
+        multivalued: true
+        inlined_as_list: true
+      locations:
+        range: Location
+        multivalued: true
+        inlined_as_list: true
+
+  Activity:
+    description: >-
+      One catalytic or transport activity of the gene product. An activity is
+      identified by its Rhea reactions when it has any, and otherwise by its GO
+      molecular function term.
+    attributes:
+      molecular_function:
+        range: Term
+        description: GO molecular function term.
+      reactions:
+        multivalued: true
+        pattern: "^RHEA:[0-9]+$"
+        description: >-
+          Rhea reaction CURIEs, as master (undirected) identifiers. Rhea
+          compound identifiers (RHEA-COMP) are not reactions and never belong
+          here.
+      ec_numbers:
+        multivalued: true
+        pattern: "^EC:[0-9]+\\.([0-9]+|-)\\.([0-9]+|-)\\.(n?[0-9]+|-)$"
+        description: EC numbers as CURIEs, such as EC:4.2.3.1 or EC:4.1.1.-.
+      qualifier:
+        range: ActivityQualifierEnum
+        description: >-
+          Whether the gene product carries out the activity itself or only as
+          part of a complex.
+      participants:
+        range: Participant
+        multivalued: true
+        inlined_as_list: true
+        description: >-
+          Chemical participants stated by the source (GO-CAM has_input and
+          has_output). Participants of a Rhea reaction are not repeated here.
+      occurs_in:
+        range: Term
+        multivalued: true
+        inlined_as_list: true
+        description: GO cellular component terms where this activity occurs.
+      status:
+        range: CurationStatusEnum
+        description: The reconciled judgement of the activity.
+      support:
+        range: Support
+        multivalued: true
+        inlined_as_list: true
+
+  Participant:
+    attributes:
+      chemical:
+        required: true
+        description: ChEBI CURIE.
+      label: {}
+      role:
+        range: ParticipantRoleEnum
+
+  Location:
+    description: A cellular component where the gene product is found.
+    attributes:
+      term:
+        range: Term
+        required: true
+      qualifier:
+        range: LocationQualifierEnum
+        description: >-
+          The relation of the annotation. Consumers that compare locations
+          usually leave out COLOCALIZES_WITH.
+      status:
+        range: CurationStatusEnum
+      support:
+        range: Support
+        multivalued: true
+        inlined_as_list: true
+
+  Support:
+    description: One source statement behind an activity or location.
+    attributes:
+      source:
+        range: SourceEnum
+        required: true
+      evidence_code:
+        description: >-
+          GO evidence code (IDA, IEA, ...) or ECO CURIE, as the source gives it.
+          Consumers that select experimental evidence must accept both forms.
+      reference:
+        description: Reference CURIE (PMID, GO_REF, DOI).
+      record:
+        description: >-
+          The source record: a GO-CAM activity id, a GOA row key, a UniProt
+          comment, a review row.
+      derived_from_uniprot:
+        range: boolean
+        description: >-
+          True for GO annotations derived from UniProt's own EC or Rhea
+          annotations (GO_REF:0000003, GO_REF:0000116), so that a consumer can
+          exclude them as non-independent.
+      review_action:
+        description: The review's action on this statement (ACCEPT, MODIFY, REMOVE, ...).
+
+  Term:
+    attributes:
+      id:
+        required: true
+      label: {}
+
+enums:
+  ActivityQualifierEnum:
+    permissible_values:
+      ENABLES: {}
+      CONTRIBUTES_TO:
+        description: Part of a complex that has the activity.
+  LocationQualifierEnum:
+    permissible_values:
+      LOCATED_IN: {}
+      PART_OF: {}
+      IS_ACTIVE_IN: {}
+      COLOCALIZES_WITH: {}
+  ParticipantRoleEnum:
+    permissible_values:
+      INPUT: {}
+      OUTPUT: {}
+      UNSPECIFIED: {}
+  CurationStatusEnum:
+    permissible_values:
+      ASSERTED:
+        description: Supported and kept as a core function or location.
+      NON_CORE:
+        description: Supported but peripheral.
+      OVER_ANNOTATED:
+        description: Real in some sense but judged an over-annotation.
+      REMOVED:
+        description: Judged wrong by a review; kept for transparency.
+      UNREVIEWED:
+        description: No review has judged it.
+  SourceEnum:
+    permissible_values:
+      UNIPROT_CATALYTIC_ACTIVITY: {}
+      UNIPROT_SUBCELLULAR_LOCATION: {}
+      GOA: {}
+      GOCAM: {}
+      AIGR_REVIEW: {}
