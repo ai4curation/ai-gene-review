@@ -9,3 +9,13 @@
 - Cytoplasmic nuage slicer of ping-pong; also germ plasm mRNA trapping and maternal mRNA decay [PMID:33376130 "Aub guided by piRNAs ensures genome integrity by cleaving retrotransposons, and genome propagation by trapping mRNAs to form the germplasm that instructs germ cell formation."].
 - Yb body IDA (PMID:21106531) REMOVED: the cited full text says Aub is not detectable in somatic cells, where Yb bodies are.
 - Heterochromatin formation IMPs marked over-annotated (indirect, Aub is cytoplasmic).
+
+## 2026-12-26 audit of REMOVE and over-annotated calls
+
+- Aub is not limited to the germline. It is induced in midgut stem cells after damage
+  [PMID:41894395 "upregulation of Aub by damage-induced reactive oxygen species drives regenerative ISC proliferation through increased protein synthesis"].
+- Aub's closest relative in the tree is nuclear Piwi, so there is no separate cytoplasmic Aub and Ago3 lineage. The
+  nucleus IBA stays over-annotated on direct evidence
+  [PMID:24184635 "Unlike Piwi, Aub and Ago3 remain in the cytoplasm throughout the cell cycle during cycle 11-13."].
+- Yb body: the full text of PMID:21106531 says Aub is not detectable in somatic cells, where Yb bodies are. REMOVE stands,
+  and P granule (GO:0043186) is recorded as the candidate intended term because AGO3 got it in the same batch.

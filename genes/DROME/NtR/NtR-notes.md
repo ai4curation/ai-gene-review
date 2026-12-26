@@ -28,3 +28,10 @@ Decisions: broad Cys-loop superfamily terms (GO:0005230, GO:0005886, GO:0034220)
 Literature: no NtR-specific functional paper (Falcon and earlier searches agree). FlyBase RNAi (GD2144) with several GAL4 drivers including elav is viable; no informative phenotype. No human ortholog in DIOPT.
 
 Relative for next review: Dmel nAChRalpha2 (P17644, FBgn0000039), paralog in the same PANTHER 19.0 subfamily SF430 and a seed of the PTN001825467 node; no review exists in genes/DROME. Modules: none found for nAChR/cholinergic channels.
+
+## 2026-12-26 audit of REMOVE and over-annotated calls
+
+- The comment on the acetylcholine-gated channel node now names nAChRalpha3 (FBgn0015519), not alpha5.
+- All four IBA rows now quote the tree, including the sentences against the verdict. NtR lies inside the clade of the
+  seeds. The verdict rests on the missing ligand-binding and ion-selectivity residues. Ligand response and currents of
+  NtR have never been tested.

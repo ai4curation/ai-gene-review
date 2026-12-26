@@ -63,3 +63,8 @@
 - Core MF chosen as insulin receptor activity (GO:0005009) rather than the daf-2 choice of
   transmembrane receptor protein tyrosine kinase activity (GO:0004714), because fly ligand-binding
   and activation data are direct.
+
+## 2026-12-26 audit of REMOVE and over-annotated calls
+
+- The tracheal row is supported by sprout, an allele of InR (PMID:30735663). Embryonic, circadian and locomotor rows are
+  also KEEP_AS_NON_CORE now, and two broad ARBA parents are TOO_GENERAL.

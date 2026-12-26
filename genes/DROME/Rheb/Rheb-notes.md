@@ -63,3 +63,10 @@ PAINT node. The core TORC1-activator function no longer lists the retired
 family-level BP bucket, and the intrinsic GTPase core keeps only the switch-off
 molecular activity because GTP hydrolysis inactivates Rheb rather than driving
 the positive TORC1 output.
+
+## 2026-12-26 audit of REMOVE and over-annotated calls
+
+- Plasma membrane IBA stays over-annotated, but one of its 34 seeds is the one-to-one ortholog, yeast RHB1. Mammalian
+  Rheb lacks the targeting signals of Ras [PMID:16046393 "Rheb is confined to the endomembranes"].
+- Lipid homeostasis is now KEEP_AS_NON_CORE [PMID:28302666 "also accumulate large lipid droplets via a mechanism involving Rheb"].
+- Row for PMID:25977367 (aPKC in tracheal terminal cells) left unchanged. Its full text could not be retrieved in this audit.

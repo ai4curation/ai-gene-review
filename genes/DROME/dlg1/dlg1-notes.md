@@ -34,3 +34,11 @@
 
 - Whether Dlg has a direct molecular activity in basolateral polarity beyond stabilizing Scrib
   cortically (Khoury & Bilder 2020, PMID:32414916).
+
+## 2026-12-26 audit of REMOVE and over-annotated calls
+
+- PMID:19948068 re-read. The paper tested whether lost polarity prevents EGFR activation and rejected that explanation
+  [PMID:19948068 "However, further studies in this paper disapproved this simple scenario."]. The requirement is
+  cell-autonomous, so the fate, axis and EGFR rows are now KEEP_AS_NON_CORE, not "downstream effects of polarity loss".
+- The cytoskeleton row is UNDECIDED. UniProt cites PMID:1651169 and PMID:10884224, and only their abstracts were readable.
+- Apical junction complex and apical junction assembly are TOO_GENERAL; the septate junction terms already entail them.

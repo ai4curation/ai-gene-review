@@ -51,3 +51,12 @@ falcon run completed later and wrote `cos-deep-research-falcon.md`, folded in as
   [PMID:29351996 "the motility of these structures was not consistent with kinesin-driven movement as it was spatially limited, not directional, and similar for full-length Cos2 and a construct lacking the motor domain"]
 - ATPase was measured only for KIF27/KIF7 in that paper, so GO:0016887 stays UNDECIDED.
 - Kinesin complex is kept non-core because the term is compositional (kinesin dimer), not motility-based.
+
+## 2026-12-26 audit of REMOVE and over-annotated calls
+
+- PMID:29351996 assayed motors in cell lysates, so "purified" in the notes above is wrong.
+- Human KIF5B switch 1 SSRSH (201-205) aligns with Cos2 SLPAH (265-269). The paper reports the same loss and prints the
+  Cos2 motif as SPLAH.
+- The motor activity rows stay over-annotated. PMID:18691888 is contrary evidence and its caveat is now quoted.
+- Microtubule-based movement and cytoskeleton-dependent transport are now KEEP_AS_NON_CORE, because the review keeps
+  intraciliary transport, which is a kind of both.
