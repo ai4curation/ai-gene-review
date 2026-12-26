@@ -115,7 +115,8 @@ similarly named protein.
 - Annotated: `GO:0003985` (acetyl-CoA C-acetyltransferase activity)
 - Actual: the α subunit carries the hydratase and dehydrogenase; thiolase
   activity sits on the β subunit, HADHB
-- **Action**: REMOVE
+- **Action**: REMOVE, without moving the term to HADHB: it names the C4 reaction,
+  which is UNDECIDED there
 
 LPL1 `GO:0047372` (a term from the ROG1 paralog) is another example, and *E. coli*
 yjdM, under [Promiscuous and residual activities](#promiscuous-and-residual-activities),
@@ -197,9 +198,9 @@ establish that free D-gluconate is metabolised. The fungal enzyme's substrate is
 C. albicans evidence for free-gluconate assimilation via Gnd1 was found.
 **Action: MARK_AS_OVER_ANNOTATED.** The human PGD review keeps the same term as
 KEEP_AS_NON_CORE, but its current GOA row comes from an Ensembl ortholog transfer
-(`GO_REF:0000107`), not from the keyword. PSEPK/gntZ carries the keyword but has no
-`GO:0019521` row, so the three orthologs no longer test how keyword-derived substrate
-terms should be handled.
+(`GO_REF:0000107`), not from the keyword. PSEPK/gntZ carries the keyword, and its
+UniProt record still lists `GO:0019521` from it, but GOA has no such row. The three
+orthologs therefore no longer test how keyword-derived substrate terms should be handled.
 
 **Also**: minor peroxisomal PTS2 splice isoform (~5% of protein) kept as non-core;
 biofilm-matrix proteomic detection kept as non-core.
@@ -226,8 +227,8 @@ term where one exists, and fall back to the general term where it does not**
 | ② hydratase | ECHS1 | P30084 | `GO:0004300` | short/medium; `GO:0018812` and its C4-specific child `GO:0120092` (crotonyl-CoA) are also accepted |
 | ③ 3-OH-acyl-CoA DH | HADHA | P40939 | `GO:0016509` | long-chain-specific (in MTP) |
 | ③ 3-OH-acyl-CoA DH | HADH | Q16836 | `GO:0003857` | short/medium (no SC-specific MF) |
-| ④ thiolase | HADHB | P55084 | `GO:0003988` | medium/long-chain (in MTP); the C14/C16-specific child `GO:0050633` is also accepted |
-| ④ thiolase | ACAA2 | P42765 | `GO:0003988` | medium/long straight-chain |
+| ④ thiolase | HADHB | P55084 | `GO:0003988` | medium/long-chain (in MTP); the C14/C16-specific descendant `GO:0050633` is also accepted |
+| ④ thiolase | ACAA2 | P42765 | `GO:0003988` | medium/long straight-chain (its review has no narrower thiolase row) |
 | ④ thiolase | ACAT1 | P24752 | `GO:0003985` | acetoacetyl-CoA (C4; ketone-body/Ile, not the spiral) |
 
 **Specificity errors caught:**
@@ -262,9 +263,18 @@ term the module uses, `GO:0004300`, maps to RHEA:20724, the (3E)-enoyl-CoA varia
 This page used to call that a gap in GO's mapping. It is a choice of term: the child
 term `GO:0018812` (3-hydroxyacyl-CoA dehydratase activity) maps to the canonical (2E)
 reaction, RHEA:16105, and the HADHA and ECHS1 reviews already accept it. Swapping it
-into a copy of the module closes the break. The module and its
-`modules/fatty_acid_beta_oxidation/RESULTS.md` still describe a mapping gap (see
-[Open follow-ups](#open-follow-ups)).
+into a copy of the module closes the break.
+
+The narrower term is not right for every hydratase. The bacterial module
+(`modules/bacterial_fatty_acid_beta_oxidation.yaml`) uses the most specific term that
+covers an enzyme's supported reactions: `GO:0018812` for *B. subtilis* FadB, but
+`GO:0004300` for *E. coli* FadB, which also hydrates (3E)-enoyl-CoA (RHEA:20724). The
+UniProt records for HADHA and ECHS1 do not list that reaction.
+
+The human module, its `modules/fatty_acid_beta_oxidation/RESULTS.md` and the example in
+`modules/README.md` still describe a mapping gap (see
+[Open follow-ups](#open-follow-ups)). GO→RHEA mapping questions in general are tracked in
+[RHEA/EC specificity](RHEA/RHEA-EC-SPECIFICITY.md).
 
 ## Genes for Review
 
@@ -379,9 +389,11 @@ None of these is decided here; each needs a change to a gene review, the module 
   `GO:0120559` (PE) is ACCEPT. The review's reasoning also cites the transacylase
   activity.
 - **Module step ②.** Decide whether the module and the HADHA and ECHS1
-  `core_functions` should use `GO:0018812` instead of `GO:0004300`.
+  `core_functions` should use `GO:0018812` instead of `GO:0004300`, applying the
+  bacterial module's convention. If so, also update the module's `RESULTS.md` and the
+  example in `modules/README.md`, which still describe a mapping gap.
 
-Last updated: 2026-12-24
+Last updated: 2026-12-26
 
 # NOTES
 
@@ -399,8 +411,9 @@ error categories now match the overview. Inconsistencies between reviews are lis
 [Open follow-ups](#open-follow-ups). No review action changes.
 
 The 2026-11-22 entry's counts were superseded on 2026-12-18, when `TOO_GENERAL` rows began
-to count as kept: 81% of 1025 kept rows now pass, and still 47% of 169 removed rows. Older
-entries below are left as written.
+to count as kept: 81% of 1025 kept rows now pass, and still 47% of 169 removed rows (see
+the [sweep results](ENZYME_SPECIFICITY/cutoff-check/sweep/RESULTS.md)). Older entries below
+are left as written.
 
 ## 2026-11-24
 

@@ -76,7 +76,7 @@ Right enzyme class, wrong substrate, cofactor, donor or reaction
 1. **Family membership is the usual culprit**: PHYKPL (aminotransferase III), EryCIII (IEA UDP-GT), GND1 D-gluconate (UniProt keyword via ARBA rule; since retired from GOA).
 2. **Wrong subunit or evidence-scope** errors cluster in complexes and families: HADHA thiolase, HADH long-chain, ACAD9 C16 assays.
 3. **An assay can fall short of the term**: ACAT1's cholesterol O-acyltransferase row rests on lipid-droplet and viral-entry readouts after knockdown, not on enzyme activity.
-4. **The narrower term can fix the chemistry**: hydratase GO:0004300 maps to RHEA:20724 (3E); its child GO:0018812 maps to the canonical (2E) RHEA:16105 and closes the module's ① → ② break.
+4. **The narrower term can fix the chemistry**: hydratase GO:0004300 maps to RHEA:20724 (3E); its child GO:0018812 maps to the canonical (2E) RHEA:16105 and closes the module's ① → ② break. *E. coli* FadB, which does both, keeps the broader term.
 
 ---
 
@@ -88,4 +88,4 @@ Right enzyme class, wrong substrate, cofactor, donor or reaction
 - ⬜ Decide whether the module's hydratase step should use GO:0018812.
 - ⬜ If extended: keyword-derived substrate terms on other PPP enzymes (ZWF1); NAD vs NADP dehydrogenase pairs.
 
-**Read more:** `projects/ENZYME_SPECIFICITY.md` · `modules/fatty_acid_beta_oxidation.yaml` · `modules/fatty_acid_beta_oxidation/RESULTS.md`
+**Read more:** `projects/ENZYME_SPECIFICITY.md` · `modules/fatty_acid_beta_oxidation.yaml` · `modules/fatty_acid_beta_oxidation/RESULTS.md` · `projects/RHEA/RHEA-EC-SPECIFICITY.md`
