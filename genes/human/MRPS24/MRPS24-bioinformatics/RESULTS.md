@@ -24,3 +24,7 @@ python "$b/participants.py" > participants.tsv
 ```
 
 The structure calculation uses model 1, non-hydrogen atoms in the primary conformer, canonical RNA residues and author residue numbering. Distances are atom-to-atom minima. The 4 Å counts include each residue-pair identity once per model.
+
+7QI4 and 8ANY independently give 2.48 Å (rounded to two decimal places) for the uS3m Lys165 NZ to 12S rRNA C1302 OP1 distance. The calculation reads each deposited model separately. Their distinct input hashes and atom identifiers are recorded in [structure.txt](structure.txt).
+
+The human MitoCarta3.0 workbook assigns Q96EL2 to the matrix and lists matrix-directed APEX labeling among its evidence. To reproduce [the MRPS24 row](mitocarta.tsv), run `python genes/human/MRPS24/MRPS24-bioinformatics/mitocarta.py human.mitocarta3.0.xls` from the repository root using xlrd. [Human MitoCarta3.0 workbook](https://sites.broadinstitute.org/files/mitocarta/files/documents/human.mitocarta3.0.xls)
