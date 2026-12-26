@@ -2,7 +2,7 @@
 
 The last 38 residues contain 19–30 serines or threonines in SF7, 11–16 in SF5, 1–7 in SF4 and 3–4 in SF8. The SF4 bovine CUPIN1 A0A3Q1LZI5 and SF8 frog A0A1L8I2R1 each carry two Pfam Cupin_1 matches in addition to CLLAC. Spotted gar W5M6T7 carries two Cupin_1 matches. Mouse SF5 Q9D7M5 carries CLLAC and a predicted transmembrane segment at 57–78.
 
-The human reference for the alignment is the 210-residue release sequence. The current 184-residue Q8N1N2 retains its entire C terminus. Use PANTHER release 19.0, family PTHR35349. For each tree leaf retrieve its subfamily and full sequence by accession. Count S and T in the last 38 residues, the region tested in the human construct (PMID:35022995). In the family alignment, count columns containing letters in both this leaf and human Q8N1N2, then count equal pairs among them. A tail composition is a comparison, not a localization measurement.
+The human reference for the alignment is the 210-residue release sequence. The current 184-residue Q8N1N2 retains its entire C terminus. Use PANTHER release 19.0, family PTHR35349. The duplication PTN002176059 has three descendant branches: eight SF7 leaves under PTN005075680, six SF5 leaves under PTN002176073, and two SF4 leaves. For each tree leaf retrieve its subfamily and full sequence by accession. Count S and T in the last 38 residues, the region tested in the human construct (PMID:35022995). In the family alignment, count columns containing letters in both this leaf and human Q8N1N2, then count equal pairs among them. A tail composition is a comparison, not a localization measurement.
 
 ```text
 Subfamily | Species | Accession | Length | Identical | Paired | S+T in last 38
