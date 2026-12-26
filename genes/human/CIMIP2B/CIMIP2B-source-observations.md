@@ -4,7 +4,7 @@ GO external2go, uniprotkb_sl2go, retrieved 2026-12-26.
 
 UniProtKB-SubCell:SL-0304 Cilium axoneme > GO:axoneme ; GO:0005930
 
-PDBe UniProt mappings for 7UNG assign chains H through N to human A8MTA8. PMID:36191189, SI Appendix Table S2, identifies the 275-residue protein and the four segments built. The PDBe mappings for 7RRO assign chains H through N to bovine Q2TBR5, T–V to EFHC1 (E1BKH1), and W–Z to EFHC2 (A0A3Q1N1R0). Figure 2C of PMID:34715025 labels FAM166B on the A01–A05 luminal face beside the two EFHC proteins. The schematic describes spatial order.
+PDBe UniProt mappings for 7UNG assign chains H through N to human A8MTA8. PMID:36191189, SI Appendix Table S2, identifies the 275-residue protein and the four segments built. The PDBe mappings for 7RRO assign chains H through N to bovine Q2TBR5, T–V to EFHC1 (E1BKH1), and W–Z to EFHC2 (A0A3Q1N1R0). The Figure 2C legend describes the luminal view of protofilaments A01–A05. Protein identities and their contacts with tubulin can be checked in the deposited coordinates.
 
 PANTHER 19.0 reference tree. Human and cattle share PTN001858762 (Eutheria, SPECIATION).
 
@@ -49,3 +49,24 @@ PANTHER 19.0 reference tree. Human and cattle share PTN001858762 (Eutheria, SPEC
 | PTN001858726 | NEMVE / EnsemblGenome=NEMVEDRAFT_v1g219959 / UniProtKB=A7SZG1 | PTHR22146:SF8 |
 | PTN001474695 | TRIAD / EnsemblGenome=TriadG53148 / UniProtKB=B3RNF6 | PTHR22146:SF8 |
 | PTN001858682 | BATDJ / Gene_ORFName=BATDEDRAFT_85258 / UniProtKB=F4NUG8 | PTHR22146:SF8 |
+
+## Bovine lattice contacts in the deposited structure
+
+PDB 7RRO, model 1 from PMID:34715025. PDBe SIFTS maps the three protein accessions to author chains H, T and W, respectively. Entity 8 is bovine tubulin alpha-1D. Distances below are Euclidean separations between individual non-hydrogen atoms in the deposited model, using author chain and residue numbering. Each pair is one example of a contact with the polymer.
+
+```
+7RRO | Q2TBR5 chain H GLY 32 N | tubulin alpha-1D chain CA ARG 221 O | 3.05 Å
+7RRO | E1BKH1 chain T PHE 25 O | tubulin alpha-1D chain LC ASP 245 N | 3.19 Å
+7RRO | A0A3Q1N1R0 chain W PHE 6 O | tubulin alpha-1D chain KC ASP 245 N | 3.44 Å
+```
+
+Original mmCIF atom_site rows for the pairs, with whitespace normalized. Columns 11–13 are the Cartesian coordinates in ångströms.
+
+```
+ATOM 168040 O O . ARG MB 8 221 ? 264.810 258.693 644.382 1.00 55.93 ? 221 ARG CA O 1
+ATOM 433891 N N . GLY WE 18 32 ? 264.676 261.600 643.463 1.00 48.06 ? 32 GLY H N 1
+ATOM 601468 N N . ASP DH 8 245 ? 358.919 329.140 583.559 1.00 12.31 ? 245 ASP KC N 1
+ATOM 649682 N N . ASP SH 8 245 ? 360.239 376.200 573.179 1.00 12.34 ? 245 ASP LC N 1
+ATOM 1004335 O O . PHE YL 25 25 ? 357.101 375.906 573.701 1.00 15.21 ? 25 PHE T O 1
+ATOM 1143637 O O . PHE NN 26 6 ? 355.551 329.567 584.101 1.00 14.99 ? 6 PHE W O 1
+```
