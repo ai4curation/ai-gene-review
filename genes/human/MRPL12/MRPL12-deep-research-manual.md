@@ -32,7 +32,7 @@ The minimum heavy-atom distance from resolved MRPL12 to 16S rRNA is 21.09 Å in 
 
 The two PAINT seeds are the adjacent Arabidopsis chloroplast paralogs RPL12A (AT3G27830, P36210) and RPL12C (AT3G27850, P36212). Table S1, Combined_RBPome row 461, reports them together as one protein group in the leaf poly(A) capture experiment. Semiquantitative_RBPome row 167 carries the same two locus identifiers. This result cannot resolve which paralog contacted the RNA. [Source](https://pmc-oa-opendata.s3.amazonaws.com/PMC7226388.1/biomolecules-10-00661-s001.zip)
 
-RBPbase human row 23318 identifies P52815. The HeLa and HEK293 poly(A) capture columns are negative. The experimental positive is R-Deep, an RNA-dependence assay that can detect association through a complex and does not identify an mRNA ligand. The other positive fields include computational predictions and annotation sets. [Source](https://apps.embl.de/rbpbase/data/RBPbase_Hs_DescriptiveID.xlsx)
+RBPbase human row 23318 identifies MRPL12 by its gene symbol and ENSG00000262814. The HeLa and HEK293 poly(A) capture columns are negative. The experimental positive is R-Deep, an RNA-dependence assay that can detect association through a complex and does not identify an mRNA ligand. The other positive fields include computational predictions and annotation sets. [Source](https://apps.embl.de/rbpbase/data/RBPbase_Hs_DescriptiveID.xlsx)
 
 The modeled mRNA is at least 126.31 Å from the six resolved bL12m N-terminal segments of 7QI4. In 9OLF, which also resolves a C-terminal bL12m domain, the minimum is 63.26 Å. These structures provide no direct mRNA contact in those ribosomal states. They do not test free MRPL12 or every position of the mobile stalk. [Source](https://www.rcsb.org/structure/9OLF)
 
