@@ -192,7 +192,7 @@ should be left to member-level evidence.
 | GO:0016491 oxidoreductase activity | MARK_AS_OVER_ANNOTATED | **MODIFY → GO:0052933** | The row maps KW-0560 from a record stating EC 1.1.2.10 / RHEA:51008, so its own evidence reaches the specific term. |
 | GO:0016614 CH-OH donor | ACCEPT (reason argued a better term existed) | **ACCEPT** (reason rewritten) | IPR017512 supports CH-OH oxidation and no more; keep it, don't argue it away while keeping it. |
 | GO:0042597 periplasmic space | ACCEPT | **MODIFY → GO:0030288** | AM1 is diderm; GO:0030288 is already annotated and accepted. Matches pedE/pedH. |
-| GO:0016020 membrane | REMOVE | **REMOVE** (kept) | Unlike MxaF, whose peripheral inner-membrane attachment UniProt curates explicitly, nothing attaches XoxF1 to a membrane; the InterPro row contradicts the entry's own curated location, and GO makes periplasmic space spatially disjoint from membrane. |
+| GO:0016020 membrane | REMOVE | **REMOVE** (kept) | Unlike MxaF, whose peripheral inner-membrane attachment UniProt curates explicitly, nothing attaches XoxF1 to a membrane, and the InterPro row contradicts the entry's own curated location. (Corrected 2026-12-26: an earlier version of this row also argued that GO makes the periplasmic space spatially disjoint from membrane. It does not, and the axiom will not generalise that way - see note 7 below. The REMOVE never rested on it.) |
 
 `GO:0046872` stays ACCEPT: GO has no lanthanide or rare-earth binding term (checked
 against the GO snapshot — no term label contains "lanthanide" or "rare earth"), so the
@@ -238,6 +238,44 @@ UniProt records that XoxF1 "is also able to oxidize formaldehyde to formate in v
 this activity does not occur in vivo". No formaldehyde-oxidation term is proposed — a
 textbook case of measured activity that is not function. Noted in the description and in
 the reference_review for PMID:30862918.
+
+### 7. Correction (2026-12-26): GO does not make the periplasm disjoint from *membrane*
+
+Raised in review of PR #9820 and found to be my own error, carried from first-round
+working notes and repeated rather than re-run. What the GO SQLite snapshot
+(`/root/.data/oaklib/go.db`, fetched 2026-12-25) actually asserts is:
+
+```
+GO:0030288 subClassOf RO:0002220 some GO:0005886   (adjacent to → plasma membrane)
+GO:0030288 subClassOf RO:0002220 some GO:0009279   (adjacent to → cell outer membrane)
+RO:0002220 "adjacent to" rdfs:subPropertyOf RO:0002163 "spatially disjoint from"
+RO:0002163 as a predicate anywhere in the snapshot: 0 occurrences
+GO:0042597 (plain periplasmic space): no adjacency or disjointness axiom at all
+```
+
+Two things were wrong in the earlier phrasing. The asserted relation is **adjacent to**,
+so the disjointness is *entailed* via `subPropertyOf`, not declared; and it holds against
+**the plasma membrane and the cell outer membrane specifically**, not against `GO:0016020`
+membrane.
+
+**The axiom will not generalise in the direction the argument needed.** Disjointness
+entails downward, never upward: disjoint from `GO:0016020` would entail disjoint from
+every membrane subclass, whereas disjoint from two subclasses entails nothing about their
+parent. Concretely, the periplasm is *bounded by* two membranes, so it cannot be disjoint
+from membrane-in-general. The clause could therefore not be repaired into an argument for
+striking the `GO:0016020` row; it had to go.
+
+**The REMOVE is unaffected**, resting on the cleaved Sec signal peptide (1–21, mature
+N-terminus sequenced at Asn22), the absence of any TM segment, UniProt's curated
+periplasmic location, and `IPR017512` spanning both the membrane-anchored and the soluble
+periplasmic quinoproteins.
+
+The surviving "spatially disjoint from the plasma membrane" statements in
+`genes/METEA/mxaF` and `genes/PSEPK/gcd` name that **specific** pair and are correct as
+entailments; `mxaF-notes.md` additionally had `RO:0002163` written as the asserted
+predicate and now states the `adjacent to` route instead. The other half of the xoxF1
+sentence is verified and retained: `GO:0042597 part_of GO:0005576` extracellular region —
+`part_of`, not `is_a`.
 
 ### No IBA rows
 

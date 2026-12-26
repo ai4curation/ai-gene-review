@@ -64,8 +64,14 @@ submitter-imported annotation.
   distinction has to be carried by the metal-binding rows. (Reported by the coordinating
   session against a 2026-07-26 GO release that lacks the RHEA:51008 dbxref; the EC-mediated
   route above holds in both releases, so that is the formulation used in the reviews.)
-- **GO:0030288 is spatially disjoint from GO:0005886** in the ontology
-  (`RO:0002163`). The two CC rows on this protein describe an interface from two sides;
+- **GO:0030288 is spatially disjoint from GO:0005886** in the ontology. Stated
+  precisely, because the distinction matters (see the xoxF1 correction of 2026-12-26):
+  what GO *asserts* is `GO:0030288 RO:0002220 (adjacent to) GO:0005886`, and separately
+  `adjacent to GO:0009279` (cell outer membrane); `RO:0002220` is `rdfs:subPropertyOf`
+  `RO:0002163` (spatially disjoint from), so the disjointness is **entailed, not
+  asserted** - `RO:0002163` appears as a predicate nowhere in the snapshot. The
+  entailment holds for these specific membranes only.
+  The two CC rows on this protein describe an interface from two sides;
   neither refines the other. That is why plasma membrane is kept as non-core rather than
   modified to the periplasmic term or removed.
 - **No IBA rows.** Every one of the 11 GOA rows is IEA (ARBA, UniProt keyword and
