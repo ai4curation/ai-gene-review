@@ -1,0 +1,22 @@
+# oprF (PP_2089, Q88L46) notes
+
+No notes file existed for this gene before the entry below.
+
+## 2026-12-25: re-review of REMOVE actions
+
+- `GO:0005509 calcium ion binding` (IEA, InterPro:IPR028974) is now MARK_AS_OVER_ANNOTATED, not REMOVE. The removal argued that no evidence shows calcium binding and that the predicted repeat is not core. That makes the claim unsupported, not false, and the mapping rests on a real signature on the record [file:PSEPK/oprF/oprF-uniprot.txt "DR   InterPro; IPR028974; TSP_type-3_rpt."] [file:PSEPK/oprF/oprF-uniprot.txt "DR   SUPFAM; SSF103647; TSP type-3 repeat; 1."]. An electronic prediction that is plausible and untested is an over-annotation.
+- Where the signature sits. The InterPro API (`https://www.ebi.ac.uk/interpro/api/entry/ssf/protein/uniprot/Q88L46/`, read on 2026-12-24) places SUPFAM SSF103647 (TSP type-3 repeat, integrated into IPR028974) at residues 192-225 of Q88L46. The same reply places SSF56925 (OMPA-like, the barrel) at 39-180 and SSF103088 (OmpA-like) at 223-338, and the record has the OmpA-like domain at 225-343 [file:PSEPK/oprF/oprF-uniprot.txt "DOMAIN 225..343 /note=\"OmpA-like\""]. The match is therefore in the linker between the N-terminal barrel and the OmpA-like domain. The review's suggested question and experiment spoke of an acidic C-terminal region and an isolated C-terminal domain; both now name the linker.
+- What the stretch contains. Residues 192-225 of the sequence in the record read EVCSDSDNDGVCDNVDKCPDTPANVTVDADGCPA. Nine of the 34 residues are acidic, among them the run DSDNDGVCDNVD at 196-207, and four are cysteines (194, 203, 209 and 223). Aspartate-rich runs of this kind are what bind calcium in thrombospondin type 3 repeats, which is the basis of the InterPro2GO mapping. For OprF this is a prediction from sequence. No measurement is cited in the review, and no literature search was run in this pass.
+- The quote attached to this row from the deep-research file predates this pass and is not in that file, which does not contain the word calcium. It is one of the known failures listed for this review in `conf/local_quote_baseline.yaml`. It was left as it is, and the new reason does not depend on it.
+
+## 2026-12-26: quotations from the deep-research file replaced
+
+The review of the pull request for the REMOVE re-review asked for the quotation on the calcium ion binding row to be dropped instead of carried in the baseline. All seven quotations that the review took from `oprF-deep-research-falcon.md` were checked against that file. None was in it: four under `supported_by` (the calcium, cell outer membrane, membrane and porin activity rows) and three findings of the reference entry. The file is the Falcon report of 2026-03-21 and has not changed since it was added, so the quoted sentences come from some other text that is not in the repository. The reference entry also called the file a manual fallback, which it is not.
+
+- Calcium ion binding row: the quotation is dropped. The report does not contain the words calcium, thrombospondin or signal peptide, so it neither supports nor argues against the row. The two UniProt signature lines carry the row.
+- Cell outer membrane and membrane rows, and the first finding: the quotation is now [file:PSEPK/oprF/oprF-deep-research-falcon.md "KT2440 is a major outer membrane OmpA-family porin that modulates general outer membrane permeability and contributes to envelope integrity and cellular robustness"].
+- Porin activity row: [file:PSEPK/oprF/oprF-deep-research-falcon.md "Direct engineering and permeability assays show that modulating OprF expression changes OM permeability and downstream phenotypes (osmotic fragility, mediator flux), which are most parsimoniously explained by a porin/integrity function rather than a specific enzyme-like activity"].
+- Architecture finding: the old quotation spoke of the UniProt entry, a 24-residue signal peptide and residues 225-343, none of which the report mentions. It is now the sentence of the report on the architecture, which quotes PMID:32211393 on an N-terminal beta-barrel channel and a periplasmic C-terminal domain rich in alpha-helices.
+- Calcium finding: replaced by a statement without a quotation, that the report does not mention calcium.
+
+Each new quotation is a literal substring of the file. The actions and reasons of the rows are unchanged. The five entries for this review in `conf/local_quote_baseline.yaml` are removed. This supersedes the last point of the entry of 2026-12-25 above, which left the quotation as it was.

@@ -67,3 +67,9 @@ Cytoplasm.
 - ClpB does NOT associate with ClpP and is NOT a protease; watch for protease/proteolysis
   over-transfer (PANTHER/PRINTS map the broader ClpA/B/Clp protease family). None present in
   current GOA, but flagged.
+
+## 2026-12-25: re-review of REMOVE actions
+
+- `GO:0006355 regulation of DNA-templated transcription` (IEA, InterPro:IPR002078) stays REMOVE. The row had two quotes and no reason, so a reason was written and a third quote added [file:PSEPK/clpB/clpB-uniprot.txt "Belongs to the ClpA/ClpB family."].
+- Where the signature sits. The InterPro API (`https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q88Q71/`, read on 2026-12-25) places IPR002078 (RNA polymerase sigma factor 54 interaction domain) at residues 570-806, across NBD2 and into the C-terminal region [file:PSEPK/clpB/clpB-uniprot.txt "REGION 555..763 /note=\"NBD2\""] [file:PSEPK/clpB/clpB-uniprot.txt "REGION 764..854 /note=\"C-terminal\""]. The same reply places the AAA+ ATPase domain signature IPR003593 at 198-343 and 597-765, so the sigma-54 signature lies over the second AAA+ module.
+- Motif check. Sigma-54 activators contact sigma-54 through a GAFTGA loop. The pattern `G[AS][FY]TGA` has no match in the 854 residues of the sequence in the record.

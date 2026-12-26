@@ -46,3 +46,13 @@ was read in full.
 The membrane IBD at the MATE-family root (2231 leaves) is supported by many independent
 experimental seeds across bacteria, plants and mammals, and membrane is a term that suits every
 MATE transporter. No GO_CENTRAL defect. One PSEUDOCAP defect (GO:0098567, CONFIRMED).
+
+## 2026-12-25: re-review of REMOVE actions
+
+- `GO:0098567 periplasmic side of plasma membrane` (IDA, PMID:14679249, PseudoCAP) is now MARK_AS_OVER_ANNOTATED, not REMOVE. The seed verdict in the table above (WRONG: the paper does not support the row) stands, and so does the CONFIRMED source defect that asks PseudoCAP to replace the term with plasma membrane. What does not stand is the second half of the old reason, that the term "misdescribes a polytopic transporter as located on one face of the membrane". GO defines GO:0098567 as "The leaflet of the plasma membrane that faces the periplasm, including any protein embedded in, attached to, or peripherally associated with it." (local GO database, read on 2026-12-24), so the term is not false of a transporter that spans the membrane; the record predicts 12 transmembrane helices and a multi-pass inner membrane protein [file:PSEAE/pmpM/pmpM-uniprot.txt "Multi-pass membrane protein"]. A claim that is not false and has no experiment behind it is an over-annotation: the membrane data in the paper are transport assays in everted vesicles, which resolve no sidedness.
+- Compare the wzx review, where the same term is KEEP_AS_NON_CORE because that paper maps periplasmic loops.
+- Action counts are now ACCEPT 4, MODIFY 2, TOO_GENERAL 3, KEEP_AS_NON_CORE 1 and MARK_AS_OVER_ANNOTATED 1.
+
+## 2026-12-26: wording of the source defect
+
+The review of the pull request for the REMOVE re-review noted that the explanation of the source defect on `GO:0098567` still offered "PmpM is a 12-transmembrane-helix MATE transporter" as part of the request to delete the row, while the reason of 2026-12-25 uses the same fact to say that the term is not false. The explanation now rests on the one argument that survives: the paper has no localization, fractionation or topology experiment, so nothing is behind an IDA row for a side of the membrane. The defect is otherwise unchanged (WRONG_TERM, PSEUDOCAP, DELETE_ROW, CONFIRMED, corrected value plasma membrane), and so are the action and the reason.

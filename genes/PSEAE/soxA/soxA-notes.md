@@ -135,3 +135,9 @@ domain assignment on this protein, supported by three independent InterPro signa
 Pfam match, and domain classification is valid support for a binding claim. The 2Fe-2S cluster
 of the alpha subunit is the one part of soxA's cofactor complement that does not rest on ARBA
 text.
+
+## 2026-12-25: re-review of REMOVE actions
+
+- `GO:0005886 plasma membrane` (IBA, PTN000354478) and `GO:0047545 (S)-2-hydroxyglutarate dehydrogenase activity` (IBA, PTN002454638) stay REMOVE. Neither row cited the placement of the gene in the PANTHER tree; each row's summary in `soxA-phylo.yaml` is now quoted in full and answered in the reason.
+- The tree does not help either removal. It relates E. coli LhgD to soxA as a one-to-one ortholog, and for GO:0047545 the seeds sit in both branches below the node [file:PSEAE/soxA/soxA-phylo.yaml "By the tree the seeds are 1 one-to-one ortholog, 3 orthologs across later duplications and 1 ortholog across horizontal-transfer nodes of soxA."]. Those calls are read from the placement of SoxA in PTHR43104, which is what the review disputes, and the extract shows how narrow the basis of that placement is [file:PSEAE/soxA/soxA-phylo.yaml "18% identity over 381 aligned columns, which span 38% of soxA and 90% of the seed."]. Both removals rest on arguments about the whole protein, set out in the sections above.
+- The source-defect text on the plasma membrane row says that Q9HTE6 appears in neither `PTHR43104-entries.csv` nor `PTHR43104-paint.tsv`, so that there is no leaf node to prune to. The tree extract, built from the PANTHER 19.0 release, does have a leaf for the protein: PTN002454652 in PTHR43104:SF2. The defect text was not rewritten in this pass. Whether a PAINT action can now name that leaf is a question for the PTHR43104 family review.

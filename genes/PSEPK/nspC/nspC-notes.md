@@ -104,3 +104,7 @@ the specific catalytic proposal already captures the core activity.
 Added the previously prose-cited PMID37878710 to references with a bounded CAPA-diversification finding. No annotation action, payload, lifecycle or core changed.
 
 Read-only source caches were used; no downloads or source refreshes. Original annotation payloads/order and every historical NEW lifecycle are preserved. Heavy validation and rendering are deferred because disk space is critically low.
+
+## 2026-12-25: re-review of REMOVE actions
+
+- `GO:0008836 diaminopimelate decarboxylase activity` (IEA, TreeGrafter, PANTHER:PTN001691018) stays REMOVE. The row had a summary and two quotes and no reason, so a reason was written from evidence already recorded above. The family the source node belongs to is named for diaminopimelate decarboxylase [file:PSEPK/nspC/nspC-uniprot.txt "PANTHER; PTHR43727; DIAMINOPIMELATE DECARBOXYLASE; 1."]. The PIR rule for the NspC subfamily gives Q88IS0 the two polyamine reactions [file:PSEPK/nspC/nspC-uniprot.txt "Catalyzes the decarboxylation of carboxynorspermidine and carboxyspermidine."]. The substrate range measured for the enzyme excludes the substrate [PMID:19196710 "no activity with l -arginine, l -lysine, and meso -diaminopimelate"]. The enzyme assayed there is the V. vulnificus one [PMID:19196710 "the CANSDC orthologue from V. vulnificus was used"], so the argument is comparative, as the summary of the row already said. No action changed.

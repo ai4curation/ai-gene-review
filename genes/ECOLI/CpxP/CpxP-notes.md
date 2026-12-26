@@ -72,3 +72,9 @@ core mechanism. Final physical action counts are ACCEPT 3, KEEP_AS_NON_CORE 2,
 MODIFY 3, MARK_AS_OVER_ANNOTATED 3, with no REMOVE, UNDECIDED, or PENDING rows. Two
 separate NEW annotations capture GO:0140767 DegP adaptor molecular function and
 GO:0070298 Cpx phosphorelay inhibition.
+
+## 2026-12-25: re-review of REMOVE actions
+
+- `GO:0051082 unfolded protein binding` (ISM, PMID:21239493) is now MODIFY to `GO:0140767 enzyme-substrate adaptor activity`, not REMOVE. The IDA row on the same term from the same paper is MODIFY to GO:0140767, and rows on one term take one action. The ISM row is the structural model of the substrate-recognition cleft, which is one half of the adaptor activity the IDA row is re-pointed to, so the same replacement fits it.
+- The IBA row on GO:0051082 stays REMOVE. PAINT has withdrawn that assertion (see the PAINT paragraph above and `projects/IBA_REVIEW/rereview-2026-11-21/batches/withdrawn-upstream.yaml`), so the action records a change already made upstream and no replacement is asked for.
+- The action counts in the entry of 2026-08-29 above ("with no REMOVE, UNDECIDED, or PENDING rows") were overtaken by later edits to the review. On this date the counts are ACCEPT 3, KEEP_AS_NON_CORE 2, MODIFY 5, REMOVE 1 (the IBA row) and NEW 2.
