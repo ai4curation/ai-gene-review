@@ -100,6 +100,19 @@ would add a claim the row never made and would duplicate the ComplexPortal row t
 already carries from the same reference. That `GO:0032509` is an ancestor of that existing
 `GO:0043328` row is not an objection: the ancestor-or-descendant rejection in CLAUDE.md
 governs proposing a `NEW` term, whereas a `MODIFY` says where an existing row belongs, and
-this corpus already repoints obsolete rows onto terms the gene accepts on its own row in
-127 of 137 such rows (ATG9 and LPXC1 are worked examples). Whether `GO:0043328` is
-preferable anyway is left as a `suggested_questions` entry.
+this corpus already repoints obsolete rows onto terms the gene accepts on its own row
+(ATG9 to `GO:0061908` and LPXC1 to `GO:0009245` are worked examples). Whether `GO:0043328`
+is preferable anyway is left as a `suggested_questions` entry.
+
+**Corrected count.** An earlier revision of this note said "127 of 137 such rows", which was
+wrong twice: the scan had been truncated to the first 40 GOA files, and 127 was that
+sample's row total rather than its MODIFY count. Recounted over the whole corpus, the
+population is every review row whose **GOA-sourced** label begins `obsolete ` -- that is,
+rows where the obsoletion was visible to the review's author -- which is 723 rows on 448
+distinct (gene, term) pairs across 367 gene folders. Of those: MODIFY 576 (79.7%, every one
+carrying a replacement term), MARK_AS_OVER_ANNOTATED 53, REMOVE 52, ACCEPT 23,
+KEEP_AS_NON_CORE 8, UNDECIDED 8, TOO_GENERAL 3. So repointing is the dominant practice but
+not the only one, and the conclusion the count supports is the narrow one: a MODIFY onto a
+term the gene already carries is normal for an obsolete row, not a defect. Counting review
+labels instead of GOA labels gives a different and less relevant population, because it
+also picks up `proposed_replacement_terms` labels and rows whose GOA label is current.
