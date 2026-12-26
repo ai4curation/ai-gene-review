@@ -1,0 +1,68 @@
+history_version: 1
+target:
+  kind: gene
+  slug: PEPR1
+  organism: ARATH
+  path: genes/ARATH/PEPR1/PEPR1-ai-review.yaml
+session:
+  id: 2026-12-22T213825Z-claude-code-ce4983
+  timestamp: '2026-12-22T21:38:25Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5
+    agent_tool: claude-code
+    reasoning_effort: high
+links:
+  issues:
+  - https://github.com/ai4curation/ai-gene-review/issues/3964
+  prs:
+  - https://github.com/ai4curation/ai-gene-review/pull/7648
+  urls: []
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - existing_annotations
+  summary: 'Unblock PR 7648: retire full_text_unavailable after refreshing the branch'
+  details: |
+    Mechanical unblock of PR 7648, which was approved and had sat with a red
+    `validation (3.12)` since 2026-12-15. No curation judgement changed: no
+    action, term, reason or quote was touched.
+
+    Diagnosis, confirmed rather than assumed. The log named one blocking error,
+    "Additional properties are not allowed ('full_text_unavailable' was
+    unexpected) in /existing_annotations/1/review/knowledge_gaps/0/provenance/0".
+    The branch head 98ff6cb3542 was 1563 commits behind main and its own
+    `gene_review.yaml` still declared the slot (6 occurrences), while main's does
+    not (0): main retired it in aa35fcfad74 (#8141), replacing it with the shared
+    `full_text_request` object on SupportingTextInReference and deriving
+    availability from the publications cache entry instead of storing it. CI
+    validates the pull-request merge ref, so it used main's schema; `just
+    validate` on the stale branch used the branch's and passed. The same drift
+    was handled this way on PRs 7587, 7760 and the RIGI review.
+
+    Fix. Refreshed the branch through GitHub's update-branch flow (`gh api -X PUT
+    .../pulls/7648/update-branch`), which merged main cleanly as 705fa252855 — no
+    rebase, no force-push, 0 behind afterwards — and then ran main's own tool,
+    `just migrate-full-text-flags genes/ARATH/PEPR1/PEPR1-ai-review.yaml`, rather
+    than hand-deleting the keys. It reported {'removed': 2} and created no
+    requests. That is the right call for both flags and the tool makes it, not
+    this record: `migrate_text` only converts a flag whose item satisfies
+    `is_requested_literature_quote`, which needs a plain `supporting_text` on a
+    `supported_by` item. Both PEPR1 flags sat on `supporting_text_fulltext`
+    quotes from PMID:21527716 (the Ashton letter) — one on the GO:0004383
+    row's `supported_by`, one on that row's `knowledge_gaps[0].provenance[0]`,
+    which is not a `supported_by` path at all. A quote read from a full text the
+    repo cannot cache already lives in the slot meant for it, so there is nothing
+    for a reader with the full text to resolve, and removal rather than a request
+    is correct.
+
+    Verification after the merge, against the merged schema and tooling: `just
+    validate ARATH PEPR1` passes with the one pre-existing warning that was
+    present before this change too (core_functions[1] GO:0004675 not reflected in
+    existing_annotations); `just validate-quotes` on the review reports 71 quotes
+    verified, 0 not found, 0 unchecked, 0 blocking — the same 71 as the
+    2026-12-15 record, so the 1563-commit merge broke none of the quotes this
+    review takes from other files. Validated this record with
+    `just validate-history`.
