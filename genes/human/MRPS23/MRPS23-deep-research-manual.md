@@ -22,7 +22,7 @@ The HEK293 study used photoreactive crosslinking to characterize the mRNA-bound 
 
 The nearest modeled mRNA atom lies 24.81 Å from mS23 in human 7QI4, between Ala2 CB and adenine 16 N1. [Source](https://www.rcsb.org/structure/7QI4)
 
-The study-specific RBPbase columns supply the two identifications. The original publisher workbooks were unavailable for independent inspection. The capture experiments identify an RNA class without resolving a binding site, transcript or compartment.
+Independent extraction from the two authors’ workbooks confirms MRPS23 in HeLa Table S1, row 752 (ENSG00000181610), and in HEK293 Table S1, row 83 (Q9Y3D9). These screens identify the protein in a poly(A)-selected RNA fraction. The RNA sequence, contact site and compartment for the captured MRPS23 remain unresolved. [Primary workbook rows](MRPS23-bioinformatics/tables.tsv)
 
 ## Conserved Pro40 at a protein interface
 

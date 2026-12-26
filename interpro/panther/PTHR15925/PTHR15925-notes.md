@@ -1,37 +1,15 @@
-# Opisthokont mitochondrial ribosomal protein mS23
+# Mitochondrial small-subunit protein mS23
 
-## Reference tree and database membership
+## The animal and fungal branches
 
-PANTHER 19.0 places 37 sequences from 35 species in SF2, with 34 metazoan and three ascomycete leaves at the opisthokont root. [Source](https://www.pantherdb.org/panther/family.do?clsAccession=PTHR15925)
+The PANTHER 19.0 tree contains 37 sequences from 35 species. Both seeds for the mitochondrial location gain at PTN001439905 are placental mammals. Human Q9Y3D9 and bovine Q2NL27 share 152 of 185 aligned residues. The reviewed and predicted bovine entries both cross-reference GeneID 515228. [PAINT gain](PTHR15925-paint.tsv) · [family.txt](../../../genes/human/MRPS23/MRPS23-bioinformatics/family.txt) · [sources.tsv](../../../genes/human/MRPS23/MRPS23-bioinformatics/sources.tsv)
 
-The PANTHER 19.0 alignment includes O42911, Q5AQ57 and Q6CAD1 in PTHR15925, while their UniProt entries currently cross-reference the fungal mS23 family PTHR37799. [Source](https://www.uniprot.org/uniprotkb/O42911/entry)
+Mammalian small-subunit membership has direct structural support. “The highly divergent ribosomes of human mitochondria (mitoribosomes) synthesize 13 essential proteins of oxidative phosphorylation complexes. We have determined the structure of the intact mitoribosome to 3.5 angstrom resolution by means of single-particle electron cryogenic microscopy.” [PMID:25838379](https://pubmed.ncbi.nlm.nih.gov/25838379/) “Here we present the cryo-EM structure analysis of the small (28S) subunit (SSU) of the 55S mitoribosome.” [PMID:24799711](https://pubmed.ncbi.nlm.nih.gov/24799711/) PDBe maps Q9Y3D9 to 3J9M chain AS and Q2NL27 to 3JD5 chain b. [sources.tsv](../../../genes/human/MRPS23/MRPS23-bioinformatics/sources.tsv)
 
-The ascomycete proteins retain fungal mS23 nomenclature, including Rsm25 in fission yeast. Release-tree membership determines the descendants assessed for the PAINT gain. The reviewed InterPro roster supplies human, bovine, mouse and nematode representatives. [Source](https://www.ebi.ac.uk/interpro/entry/panther/PTHR15925/)
+The release tree also contains O42911, Q5AQ57 and Q6CAD1, each classified in PTHR37799:SF1 by UniProt. Fission yeast Rsm25 was localized to mitochondria by fluorescence microscopy. “Next, we determined the localization of 4,431 proteins, corresponding to approximately 90% of the fission yeast proteome, by tagging each ORF with the yellow fluorescent protein.” [PMID:16823372](https://pubmed.ncbi.nlm.nih.gov/16823372/) Supplementary Table 6 lists clone 07/F08, locus SPBC16A3.04, and the localization “mitochondrion.” This supports the location on the fungal branch. Fungal small-subunit incorporation remains unresolved on this evidence. [tables.tsv](../../../genes/human/MRPS23/MRPS23-bioinformatics/tables.tsv) · [family.txt](../../../genes/human/MRPS23/MRPS23-bioinformatics/family.txt)
 
-## Mammalian seeds and fungal localization
+## Residue evidence
 
-Bovine Q2NL27 has direct 28S structural and proteomic evidence and shares 82% identity with human mS23 across 185 aligned columns. [Source](https://pubmed.ncbi.nlm.nih.gov/24799711/)
+Pro40 is conserved in all 37 aligned reference sequences. The neighboring uS2m residue is Thr233 in both human models. “Pt276 harbored a homozygous c.119C>G (p.P40R) mutation in MRPS23 (NM_016070) (Figs 3A and S13).” [PMID:26741492](https://pubmed.ncbi.nlm.nih.gov/26741492/) “A complementation assay rescued the defect in complexes I and IV (Figs 3B and S13) and restored mitochondrial 12S rRNA/16S rRNA expression (Fig 3C).” [PMID:26741492](https://pubmed.ncbi.nlm.nih.gov/26741492/) “In this study, we identified eight patients from five Hmong families with the same MRPS23 c.119C>T; p.P40L germline variant and characterized their clinical manifestations and metabolic profiles from cultured fibroblasts.” [PMID:38086984](https://pubmed.ncbi.nlm.nih.gov/38086984/) “In vitro assays of cultured fibroblasts showed combined respiratory chain complex deficiency with low activities of complexes I and IV.” [PMID:38086984](https://pubmed.ncbi.nlm.nih.gov/38086984/) The human phenotype and structural position implicate Pro40 in the interface. The effect of either substitution on the contact itself remains unmeasured. [structure.txt](../../../genes/human/MRPS23/MRPS23-bioinformatics/structure.txt) · [family.txt](../../../genes/human/MRPS23/MRPS23-bioinformatics/family.txt)
 
-Both bovine leaves, reviewed Q2NL27 (190 residues) and predicted A0A3Q1M7M3 (199 residues), cross-reference NCBI Gene 515228. [Source](https://www.ncbi.nlm.nih.gov/gene/515228)
-
-Human Q9Y3D9 itself is the second seed. Both seeds lie on the animal branch and meet at Eutheria. The duplication recorded on the bovine path does not establish two loci. [Source](https://www.pantherdb.org/panther/family.do?clsAccession=PTHR15925)
-
-Matsuyama et al. Supplementary Table 6, row 645, identifies fission yeast Rsm25 (SPBC16A3.04, clone 07/F08) and records its localization as mitochondrion. [Source](https://static-content.springer.com/esm/art%3A10.1038%2Fnbt1222/MediaObjects/41587_2006_BFnbt1222_MOESM9_ESM.xls)
-
-The primary localization workbook and the PomBase HDA annotation agree for O42911. The microscopy experiment measures the organelle location without resolving incorporation into a ribosomal subunit. [Source](https://pubmed.ncbi.nlm.nih.gov/16823372/)
-
-## Human protein and rRNA interfaces
-
-Human Pro40 maps to column 42 and is proline in all 37 PANTHER 19.0 sequences, including the three ascomycetes. [Source](https://www.pantherdb.org/panther/family.do?clsAccession=PTHR15925)
-
-Human Arg48 and Arg50 correspond to alignment columns 50 and 52, with arginine in 23 and 17 of 37 sequences, respectively. [Source](https://www.pantherdb.org/panther/family.do?clsAccession=PTHR15925)
-
-In human 3J9M and 7QI4, Pro40 of mS23 packs against the backbone carbonyl oxygen of uS2m Thr233, with closest distances of 3.32 Å and 3.26 Å, respectively. [Source](https://www.rcsb.org/structure/7QI4)
-
-In 3J9M, mS23 Arg48 NH2 lies 3.37 Å from A1283 O4′ of 12S rRNA, and ten distinct mS23 amino-acid/rRNA nucleotide pairs lie within 4 Å. [Source](https://www.rcsb.org/structure/3J9M)
-
-In 7QI4, mS23 Arg50 NH2 lies 2.68 Å from U1119 O4′ of 12S rRNA, and sixteen distinct mS23 amino-acid/rRNA nucleotide pairs lie within 4 Å. [Source](https://www.rcsb.org/structure/7QI4)
-
-The human Pro40Arg study found a reduced mitochondrial 12S-to-16S rRNA ratio and defects in respiratory complexes I and IV that recovered with MRPS23 complementation. [Source](https://pubmed.ncbi.nlm.nih.gov/26741492/)
-
-The Pro40Leu study identified eight homozygous patients from five families and measured decreased respiratory complex activities in fibroblasts from an affected family. [Source](https://pubmed.ncbi.nlm.nih.gov/38086984/)
+Arg48 contacts A1283 in 3J9M and Arg50 contacts U1119 in 7QI4. “The highly divergent ribosomes of human mitochondria (mitoribosomes) synthesize 13 essential proteins of oxidative phosphorylation complexes. We have determined the structure of the intact mitoribosome to 3.5 angstrom resolution by means of single-particle electron cryogenic microscopy.” [PMID:25838379](https://pubmed.ncbi.nlm.nih.gov/25838379/) “We present a 2.2 Å resolution structure of human mitoribosome together with validated mitoribosomal RNA (rRNA) modifications, including aminoacylated CP-tRNAVal.” [PMID:38769321](https://pubmed.ncbi.nlm.nih.gov/38769321/) The homologous alignment positions retain arginine in 23 and 17 of the 37 sequences, respectively. The direct evidence for this rRNA contact surface is human. [structure.txt](../../../genes/human/MRPS23/MRPS23-bioinformatics/structure.txt) · [family.txt](../../../genes/human/MRPS23/MRPS23-bioinformatics/family.txt)
