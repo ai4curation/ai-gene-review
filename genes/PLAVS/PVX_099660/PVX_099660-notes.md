@@ -8,11 +8,15 @@ The biochemical comparator is *Tetrahymena thermophila* Mec17p (Q22XZ3). “A cr
 
 Kumar et al. distinguish the *Plasmodium* lineages. “Interestingly, while Toxoplasma gondii and human-infecting Plasmodium species retain both K40 and α TAT, rodent-infecting Plasmodium species have lost α TAT, and K40 has been replaced by glutamine (Q40), a residue that can mimic acetylated lysine.” Their experiments concern *P. berghei* and *T. gondii*. The paper supplies comparative evidence for Sal-1. A Europe PMC search on December 26, 2026 for `"PVX_099660" OR "A5K6W4"` returned zero records. [PMID:41531934](https://pubmed.ncbi.nlm.nih.gov/41531934/)
 
-## Microtubule association and downstream regulation
+## Microtubule association and regulation
 
 The located_in row comes from IPR007965. Szyk et al. describe the binding assay: “We employed single-molecule total internal reflection fluorescence (TIRF) microscopy to visualize purified TAT-GFP on microtubules immobilized on coverslips (TAT-GFP activity is comparable to that of the untagged protein, Figure S5).” They report that “The positions where TAT-GFP molecules start their scans are randomly distributed on the microtubule, showing no bias for ends (Figure 5D and S5C).” This supports an inferred microtubule location for A5K6W4. Sal-1 imaging would be needed to identify the native array. [PMID:24906155](https://pubmed.ncbi.nlm.nih.gov/24906155/) · [InterPro2GO](../../../rules/arba/_interpro2go.txt)
 
-The effect on organization is downstream of catalytic activity. “Disruption of the Tetrahymena MEC-17 gene phenocopies the K40R alpha-tubulin mutation and makes microtubules more labile.” This supports the broad regulatory term as non-core. The direction and size of an effect in Sal-1 remain uncertain. [PMID:20829795](https://pubmed.ncbi.nlm.nih.gov/20829795/)
+The Tetrahymena result links MEC-17 to microtubule stability. “Disruption of the Tetrahymena MEC-17 gene phenocopies the K40R alpha-tubulin mutation and makes microtubules more labile.” The PTHR12327 assessment attributes organization (GO:0000226) to K40 acetylation and lattice binding. HAMAP supplies the separate regulation row (GO:0070507). [PMID:20829795](https://pubmed.ncbi.nlm.nih.gov/20829795/) · [Family assessment](../../../interpro/panther/PTHR12327/PTHR12327-review.yaml)
+
+Kalebic et al. observed an effect with catalytically inactive mouse αTAT1. “Finally, we examined the effects of the catalytically inactive mutant αTAT1-GGL.” “Live imaging of TagRFP–α-tubulin in NIH 3T3 cells showed that microtubule dynamicity (the rate of total tubulin exchanged at a microtubule end during all growing and shortening events) was increased upon αTAT1 or αTAT1-GGL overexpression and reduced when αTAT1 was knocked down ( Fig. 7G ).” Acetylation-independent regulation is therefore plausible for Sal-1. Its direction and magnitude remain unmeasured. [PMID:23275437](https://pubmed.ncbi.nlm.nih.gov/23275437/)
+
+Kumar et al. measured organismal phenotypes in two other apicomplexans. “In Plasmodium berghei, introduction of a Q40K mutation in α 1 tubulin did not affect parasite development or infectivity, suggesting that the absence of K40 acetylation is not detrimental.” “In Toxoplasma gondii, we confirmed that α TAT is responsible for microtubule acetylation but, contrary to previous reports, its deletion had no impact on parasite growth in vitro.” These outcomes leave the effect on Sal-1 microtubule dynamics unresolved. [PMID:41531934](https://pubmed.ncbi.nlm.nih.gov/41531934/)
 
 ## Candidate PAINT request
 
