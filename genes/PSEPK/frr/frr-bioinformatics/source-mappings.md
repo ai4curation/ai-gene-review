@@ -6,6 +6,14 @@ PAINT 19.0, release 2026-08-28. The PTHR20982 tree identifies PTN002325653 as PA
 PTHR20982:AN356	PTHR20982:SF3  GO:0002184;GO:0005829;GO:0006415;GO:0032790;GO:0043023;  PC00225;	PTN002325653
 ```
 
+The PANTHER 20 PTHR20982 tree gives the following path from the family root through the proteobacterial node to
+the PAO1 leaf. PTN000469808 supplies the disassembly and 50S-binding assignments. PTN000469878 supplies the
+cytoplasmic termination assignment. The IBA rows below identify the donors for each term. [Family tree](https://www.pantherdb.org/services/oai/pantherdb/treeinfo?family=PTHR20982)
+
+```text
+PTN000469808 → PTN008574045 → PTN000469878 → PTN000469881 → PTN002325653
+```
+
 QuickGO records for the PAO1 leaf and the experimental E. coli donor. The with/from field identifies the PAINT node and contributing proteins. [PAO1 Frr](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=O82853) · [K-12 Frr](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=P0A805)
 
 ```jsonl
@@ -37,3 +45,7 @@ The GO relation used by the GOC cytosol inference. [QuickGO relation](https://ww
 ```jsonl
 {"child":"GO:0002184","parent":"GO:0005829","relationship":"occurs_in"}
 ```
+
+QuickGO’s 2026-12-16 ontology release returns zero paths from GO:0032790 (ribosome disassembly) to GO:0006412
+(translation) using is_a and part_of. In the same release, GO:0032790 reaches GO:0022411 through GO:1903008.
+[Release](https://www.ebi.ac.uk/QuickGO/services/ontology/go/about) · [Path to translation](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0032790/paths/GO:0006412?relations=is_a,part_of) · [Disassembly path](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0032790/paths/GO:0022411?relations=is_a,part_of)
