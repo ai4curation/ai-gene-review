@@ -12,6 +12,8 @@ Pawlowic and colleagues separated biosynthetic participation from essentiality i
 
 ## Propagation and localization
 
+Umejiego and colleagues report the bacterial origin of the parasite IMPDH. [PMID:15269207 "Furthermore, C. parvum obtained its IMPDH gene by lateral transfer from an epsilon-proteobacterium, suggesting that the parasite enzyme might have very different characteristics than the human counterpart."] The lateral transfer rules out a one-to-one orthologous relationship with human IMPDH1.
+
 PTHR11911 scopes GO:0003938 and GO:0006183 to subfamilies including SF111. The Q8T6T2 UniProtKB record identifies its subfamily with `DR   PANTHER; PTHR11911:SF111; INOSINE-5'-MONOPHOSPHATE DEHYDROGENASE; 1.` The TreeGrafter node PTN002629386 is a Helicobacter pylori GuaB leaf. The PANTHER tree places it below PTN000226903, where PAINT gained both terms. The deposited mapping evidence preserves the graft row and the ancestor path. The taxon-level coverage query should distinguish this species-level accession from Iowa II strain accessions. [PTHR11911 family review](../../../interpro/panther/PTHR11911/PTHR11911-review.yaml)
 
 The cytoplasm rows trace to the human IMPDH1 record P20839. One is an ISS transfer and the other maps the resulting UniProt location SL-0086 to GO. Neither distinguishes cytosol from other parts of the parasite cytoplasm. The target enzyme assay was performed with recombinant protein. [PMID:15269207 "Here we describe the expression of recombinant C. parvum IMPDH in an Escherichia coli strain lacking the bacterial homolog. Expression of the parasite gene restores growth of this mutant on minimal medium, confirming that the protein has IMPDH activity."]
