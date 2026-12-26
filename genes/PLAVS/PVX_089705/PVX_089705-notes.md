@@ -26,3 +26,7 @@ uv run python genes/PLAVS/PVX_089705/PVX_089705-bioinformatics/trace_donor.py \
 ```
 
 Europe PMC returned the 3D7 study and its preprint on 2026-12-26 for `PVX_089705 OR A5K5W9 OR (TITLE_ABS:Plasmodium AND (TITLE_ABS:Get3 OR TITLE_ABS:ASNA1 OR TITLE_ABS:"tail-anchored proteins"))`. No direct Sal-1 experiment was identified. Falcon and its Perplexity fallback lacked credentials; the primary publications were checked directly.
+
+## Get3 site comparison
+
+Global alignment of the two repository UniProt sequences preserves the yeast ATP-binding loop and catalytic aspartate in Sal-1. Yeast CKRC aligns to VAHC in Sal-1, so the first zinc-coordinating cysteine is absent at the aligned site. The 3D7 study reports a separate substitution in its homolog. “Instead PF3D7_0415000 alignment displayed LxxC residues in which the first cysteine was replaced with leucine.” Zinc coordination remains unresolved in Sal-1. Reproduce the alignment with `uv run python genes/PLAVS/PVX_089705/PVX_089705-bioinformatics/compare_get3_sites.py`. [Alignment results](PVX_089705-bioinformatics/site_comparison.md) · [PMID:34780541, Fig. 2A](https://pubmed.ncbi.nlm.nih.gov/34780541/)
