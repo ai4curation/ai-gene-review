@@ -36,6 +36,43 @@ The tabular export retains its established `EXP` method label for explicit EXP
 rows. Other existing method labels are unchanged; ECO:0007744 receives the
 `Experimental` method group without changing its evidence identifier.
 
+## ECO:0000312 (added 2026-12-25)
+
+A second ECO identifier reaches a GOA file the same way. The yeast RAD54
+(`UniProtKB:P32863`) `GO:0000724` row, assigned by SGD and citing PMID:32502392,
+arrives as ECO:0000312, "imported information used in manual assertion", with the
+`GO EVIDENCE CODE` cell empty. As with ECO:0007744, this is a statement about the
+source rows observed, not a claim that every annotation carrying this ECO
+identifier lacks a GO shorthand.
+
+The schema accepts ECO:0000312; its generated Python enum member is
+`EvidenceType.ECOCOLON0000312`. `src/ai_gene_review/evidence.py` deliberately
+leaves it out of both the experimental and the literature sets (it is absent from
+`EXPERIMENTAL_EVIDENCE_CODES`, from which `LITERATURE_EVIDENCE_CODES` is derived):
+unlike ECO:0007744, whose definition
+explicitly includes experimental evidence, "imported information" asserts nothing
+about how the claim was established, so it earns neither category.
+
+Checked on 2026-12-25, against the same four sources used for ECO:0007744:
+
+- QuickGO returns the row with `evidenceCode` ECO:0000312 and `goEvidence` null,
+  confirming the empty cell is upstream and not a fetcher artifact.
+- OLS gives the label "imported information used in manual assertion".
+- ECO's direct GAF mapping (48 lines) does not contain ECO:0000312.
+- ECO's derived GAF mapping (1449 lines) does not contain ECO:0000312.
+- GO's ECO usage constraints (323 lines) do not contain ECO:0000312.
+
+So no EXP, IMP or ISS shorthand can be derived for it either, and the literal
+identifier is retained. Revisit if an authoritative mapping appears.
+
+Sources checked on 2026-12-25:
+
+- [QuickGO annotation response for P32863 / GO:0000724](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=P32863&goId=GO:0000724&limit=100)
+- [OLS ECO:0000312 record](https://www.ebi.ac.uk/ols4/api/ontologies/eco/terms?obo_id=ECO:0000312)
+- [ECO direct GAF mapping](http://purl.obolibrary.org/obo/eco/gaf-eco-mapping.txt)
+- [ECO derived GAF mapping](http://purl.obolibrary.org/obo/eco/gaf-eco-mapping-derived.txt)
+- [GO ECO usage constraints](https://github.com/geneontology/go-site/blob/master/metadata/eco-usage-constraints.yaml)
+
 Sources checked on 2026-11-07:
 
 - [QuickGO annotation response for A5FI22](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=A5FI22&includeFields=goName&includeFields=taxonName&includeFields=name&limit=200)
