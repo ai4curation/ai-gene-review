@@ -1,0 +1,11 @@
+# PODN
+
+Human podocan binds type I collagen in the recombinant protein assay. PMID:15063725 — “Moreover, podocan was found to bind type 1 collagen.” PMID:15063725 — “Recombinant podocan-tag fusion protein produced by transfected CHO-K1 cells was analyzed for its binding to type 1 collagen.”
+
+The vascular experiment tested the full-length human form in human smooth muscle cells. PMID:24043300 — “In addition, we examined the effect of overexpression of the human form of podocan on human SMCs and tested for podocan expression in human atherosclerosis.” PMID:24043300 — “In brief, the expression vectors encoding the full-length mouse/human podocan protein (pCDNA3.1-m/hPodocan) and control vector (pCDNA3.1) were transfected into SMC using Fugene 6.0 (Roche).” PMID:24043300 — “On the other hand, podocan overexpression in human SMCs significantly reduced SMC migration and proliferation, inhibiting the Wnt-TCF pathway.”
+
+The two tissue proteomes identify podocan in aorta and saphenous vein. PMID:20551380 — “In particular, three glycoproteins (podocan, sclerostin, and agrin) were identified for the first time in human aortas at the protein level.” PMID:27068509 — “All detected SLRPs in venous vessels (decorin, mimecan, biglycan, fibromodulin, prolargin, lumican, asporin, and podocan) have horseshoe shapes and embrace collagen fibres to ensure appropriate calibre, shape, and disposition.”
+
+The short splice forms are assigned a cytoplasmic location in UniProt. The original tagged construct shows an intracellular pool. PMID:15063725 — “Immunostaining with anti-V5 antibody showed that the podocan-tag fusion protein could be clearly visualized in the cytoplasm but not on the cell membrane (Fig. 1A).” PMID:15063725 — “Podocan was clearly observed intracellularly and was also detectable in the supernatant.”
+
+The mouse injury model also implicates TGF-β1 in myogenic differentiation. The available abstract does not establish human binding. PMID:38430223 — “Injection of Podocan protein promoted the process of mice skeletal muscle post-injury regeneration.” PMID:38430223 — “Meanwhile, Podocan promoted myogenic differentiation in vitro by binding with TGF-β1 to inhibit the activity of the TGF-β signaling pathway.”
