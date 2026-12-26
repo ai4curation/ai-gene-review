@@ -421,7 +421,7 @@ the assay and its control:
 | PHLPP2 (human) | GO:0004722 protein Ser/Thr phosphatase activity | PMID:40168118 (2025-04) | lambda phosphatase | EXP, EXP, IBA, IEA |
 | PTPRU (human) | GO:0004725 protein tyrosine phosphatase activity | PMID:32591542 (2020-06) | PTPRK D1 | IDA, IMP, IBA, IEA; NAS on child GO:0005001 |
 | LSF1 (Arabidopsis) | GO:0019203 carbohydrate phosphatase activity | PMID:31266901 (2019-07) | SEX4 | IMP, IEA |
-| PSKH2 (human) | GO:0004674 protein Ser/Thr kinase activity | PMID:36520605 (2023-01) | PKA, Aurora A, CK2 | IBA, IEA; IEA on child GO:0106310 |
+| PSKH2 (human) | GO:0004674 protein Ser/Thr kinase activity | PMID:36520605 (2023-01) | PKA, Aurora A, CK2 | IBA, IEA; IEA on GO:0106310 (protein serine kinase; is_a protein kinase, not a child of GO:0004674) |
 | PRSS23 (human) | GO:0004252 serine-type endopeptidase activity | PMID:41985786 (2026-04) | kallikrein; mesotrypsin | IEA |
 | EEPD1 (human) | GO:0003906 DNA-(apurinic or apyrimidinic site) endonuclease activity | PMID:41830330 (2026-02) | APE1 | none |
 | AAGAB (human) | GO:0003924 GTPase activity; GO:0005525 GTP binding | PMID:40752490 (2025-08) | GBP2 | none |

@@ -248,6 +248,16 @@ sibling-chemistry disagreements and ontology-structure gaps. See
 recorded in [GO-FOLLOWUPS.md](RHEA/completeness/GO-FOLLOWUPS.md). No further issues or PRs go to
 the go-ontology tracker from this project; staged mappings are backed by gene reviews here.
 
+## Rhea-derived annotations that reviews override
+
+Gene reviews keep about 92% of the GO annotations that reach GOA through Rhea (keyed on a RHEA id
+in WITH/FROM, which covers GO_REF:0000116 and the combined GO_REF:0000120 rows) and override 403. The overrides
+cluster in two places. One is complex reactions recorded on subunits, where the projection asserts `enables`
+and reviews correct it to `contributes_to` or remove the term; 70 more rows are kept as `enables` although GOA
+also has `contributes_to` for the term, and need re-checking. The other is RHEA:17989, whose GO:0106310 *protein
+serine kinase activity* reviews keep replacing with GO:0004674 or a more specific kinase term. See
+[RHEA-OVERRIDES.md](RHEA/RHEA-OVERRIDES.md); `just rhea-overrides` regenerates the report.
+
 ## Curated new mappings (SSSOM)
 
 Filling the gaps is a curation deliverable, not just an audit. The curated
