@@ -1,29 +1,35 @@
-# Human mitochondrial large ribosomal subunit protein bL36m
+# Human bL36m (MRPL36)
 
-## Incorporation and contacts
+The protein analysis used bovine mitochondrial large subunits and identified matching mammalian cDNAs. [PMID:11279069](https://pubmed.ncbi.nlm.nih.gov/11279069/). “To elucidate the molecular basis of this compensation, we analyzed bovine mitoribosomal large subunit proteins; 31 proteins were identified including 15 newly identified proteins with their cDNA sequences from human and mouse.”
 
-Two native human 39S assembly intermediates distinguish when bL36m joins the particle. PDBe maps Q9P0J6 to author chain 4 of 5OOL, which has ordered interfacial RNA. The intermediate with disordered interfacial RNA, 5OOM, lacks a modeled bL36m chain. The same paper describes bL36m recruitment and RNA folding as late assembly events. [Brown et al., 2017](https://pubmed.ncbi.nlm.nih.gov/28892042/) · [5OOL](https://www.rcsb.org/structure/5OOL) · [5OOM](https://www.rcsb.org/structure/5OOM)
+Cryo-EM resolved 48 proteins in the human mitochondrial large subunit. [PMID:25278503](https://pubmed.ncbi.nlm.nih.gov/25278503/). “Using single-particle cryogenic electron microscopy, we have determined the structure of its large subunit to 3.4 angstrom resolution, revealing 48 proteins, 21 of which are specific to mitochondria.”
 
-The 7QI4 model places a zinc ion beside His98 ND1 and the sulfur atoms of Cys76, Cys79 and Cys92. Their distances to zinc are 2.03, 2.32, 2.29 and 2.32 Å, respectively. Trp88 NE1 is 2.29 Å from the phosphate OP2 atom of 16S rRNA A2160. A second human structure independently resolves a 2.34 Å contact between Arg85 NH2 and 16S rRNA C3187 O2. Residues use canonical human precursor numbering and RNA uses author numbering. [7QI4](https://www.rcsb.org/structure/7QI4) · [5OOL](https://www.rcsb.org/structure/5OOL)
+The intact mitochondrial ribosome was reconstructed at 3.5 Å. [PMID:25838379](https://pubmed.ncbi.nlm.nih.gov/25838379/). “We have determined the structure of the intact mitoribosome to 3.5 angstrom resolution by means of single-particle electron cryogenic microscopy.”
 
-## Interaction and nomenclature
+Mitochondrial ribosomes synthesize proteins within mitochondria. [PMID:27023846](https://pubmed.ncbi.nlm.nih.gov/27023846/). “Mitochondrial ribosomes (mitoribosomes) perform protein synthesis inside mitochondria, the organelles responsible for energy conversion and adenosine triphosphate production in eukaryotic cells.”
 
-The high-throughput protein-binding annotation pairs MRPL36 with human CIDEB (Q9UHD4) in the 2020 interactome study. IntAct records three positive two-hybrid observations for this paper and pair. The assays establish an interaction in the screen. Its role in mitochondrial translation remains open. [Interactome study](https://pubmed.ncbi.nlm.nih.gov/32296183/) · [IntAct](https://www.ebi.ac.uk/intact/search?query=Q9P0J6)
+The human interactome study used a binary two-hybrid screening approach. [PMID:32296183](https://pubmed.ncbi.nlm.nih.gov/32296183/). “Specifically, yeast two-hybrid (Y2H) represents the only binary PPI assay that can be operated at sufficient throughput to systematically screen the human proteome for binary PPIs.”
 
-In budding yeast, RTC6 (O14464) is the bL36m protein in PTHR46909. The similarly named yeast Mrpl36 studied for translation-product assembly belongs to the L31 family. Evidence for the latter protein requires separate attribution. [Yeast RTC6](https://www.uniprot.org/uniprotkb/O14464/entry) · [Yeast Mrpl36 study](https://pubmed.ncbi.nlm.nih.gov/19339279/)
+The authors assembled a high-confidence inventory from human mitochondrial preparations. [PMID:34800366](https://pubmed.ncbi.nlm.nih.gov/34800366/). “We classified >8,000 proteins in mitochondrial preparations of human cells and defined a mitochondrial high-confidence proteome of >1,100 proteins (MitoCoP).”
 
-## MitoCoP evidence for mitochondrial localization
+Two native late-stage human large-subunit intermediates were resolved. [PMID:28892042](https://pubmed.ncbi.nlm.nih.gov/28892042/). “Here, we report the structures of two late-stage assembly intermediates of the human mitoribosomal large subunit (mt-LSU) isolated from a native pool within a human cell line and solved by cryo-EM to ∼3-Å resolution.”
 
-MitoCoP Table S1, sheet 2 row 654, lists Q9P0J6 under protein group NotID_365. Column B (“Identified in this dataset”) is empty. Column AA (“MitoCoP pool 4: literature”) is marked 1. Sheet 3, row 580, includes the same group in the mitochondrial ribosome inventory. Its inclusion in this inventory rests on literature. The structure of the human 39S particle independently establishes mitochondrial localization. [MitoCoP Table S1](https://pmc-oa-opendata.s3.amazonaws.com/PMC8664129.1/mmc2.xlsx) · [Human large subunit](https://www.rcsb.org/structure/3J7Y)
+bL36m was missing specifically from the class with unfolded interfacial RNA. [PMID:28892042](https://pubmed.ncbi.nlm.nih.gov/28892042/). “All mt-LSU proteins are present except bL36m, which is absent only in the class with unfolded interfacial mt-rRNA.”
 
-## Proteomics, sequence and localization
+MRM2-deficient particles had partial bL36m occupancy and disordered RNA domains. [PMID:35177605](https://pubmed.ncbi.nlm.nih.gov/35177605/). “MRM2 controls mitochondrial respiration by regulating mitoribosome biogenesis. In its absence, mtLSU particles (visualized by cryo-EM at the resolution of 2.6 Å) present disordered RNA domains, partial occupancy of bL36m and bound MALSU1:L0R8F8:mtACP anti-association module, allowing five mtLSU biogenesis intermediates with different intersubunit interface configurations to be placed along the assembly pathway.”
 
-Suzuki et al. analyzed proteins from the bovine mitochondrial large subunit and identified corresponding mammalian cDNAs. Their deposited human mRNA AB049654.1 encodes MRPL36 (BAB40859.1) and cites PMID:11279069. The human evidence in that study is a sequence assignment; the particle proteomics was bovine. [Source](https://www.ebi.ac.uk/ena/browser/view/AB049654)
+The authors assigned bL36m to late assembly using earlier studies and reported discontinuous mass-spectrometric detection. [PMID:38992089](https://pubmed.ncbi.nlm.nih.gov/38992089/). “bL36m was placed as a late-assembling protein according to previous studies12,14 but was not continuously detected during our MS analysis.”
 
-MitoCarta3.0 assigns human MRPL36 to the matrix. Its evidence column includes a targeting-sequence prediction and prior literature. Structures place mature bL36m within the matrix-facing ribosomal particle in contact with 16S mitochondrial rRNA. [Source](https://www.broadinstitute.org/files/shared/metabolism/mitocarta/human.mitocarta3.0.html)
+The human mitochondrial ribosome was resolved at 2.2 Å. [PMID:38769321](https://pubmed.ncbi.nlm.nih.gov/38769321/). “We present a 2.2 Å resolution structure of human mitoribosome together with validated mitoribosomal RNA (rRNA) modifications, including aminoacylated CP-tRNAVal.”
 
-The Human Protein Atlas immunofluorescence record for ENSG00000171421 identifies mitochondria and nuclear bodies. The mitochondrial signal supports the organelle-level GO annotation. [Source](https://www.proteinatlas.org/ENSG00000171421-MRPL36/subcellular)
+MitoCarta3.0 includes manually curated submitochondrial locations. [PMID:33174596](https://pubmed.ncbi.nlm.nih.gov/33174596/). “We now include manually curated annotations of sub-mitochondrial localization (matrix, inner membrane, intermembrane space, outer membrane) as well as assignment to 149 hierarchical 'MitoPathways' spanning seven broad functional categories relevant to mitochondria.”
 
-In PANTHER 19.0 the human target itself supplies the sole PAINT donor for mitochondrial large-subunit membership at the opisthokont root. The human branch has eleven steps to this node. Native human and fungal structures independently establish membership on the two principal branches. [Source](https://www.pantherdb.org/panther/family.do?clsAccession=PTHR46909)
+The yeast mitochondrial large subunit was resolved by cryo-EM. [PMID:24675956](https://pubmed.ncbi.nlm.nih.gov/24675956/). “We have solved the structure of the yeast mitoribosomal large subunit using single-particle cryo-electron microscopy.”
 
-Searches by MRPL36, bL36m, L36mt and mitochondrial large-subunit assembly recovered the mammalian proteomics study, intact particles and cryo-EM assembly intermediates. MRM2-deficient human particles have disordered interfacial RNA and partial bL36m occupancy. bL36m incorporation marks a late assembly state. [Source](https://pubmed.ncbi.nlm.nih.gov/35177605/)
+## Gene-specific records
+
+The coordinate analysis maps human Q9P0J6 to the bL36m chain. The nearest 16S nucleotide in 7QI4 is A2160 in author numbering and A490 in polymer numbering. In 5OOL the Arg85 contact is to author C3187, polymer C1517. The corresponding yeast protein in 3J6B is Rtc6 (O14464). Yeast Mrpl36 (P36531) occupies a different chain. [Coordinate analysis](MRPL36-bioinformatics/structure.tsv)
+
+MitoCarta assigns MRPL36 to the matrix. MitoCoP group NotID_365 enters through its literature pool and has an empty experimental-identification field. The 13 Reactome events record MRPL36 through the membrane-associated ribosome. [Inventories](MRPL36-bioinformatics/inventories.tsv) · [Reactome participant paths](MRPL36-bioinformatics/participants.tsv)
+
+Antibody HPA047238 shows mitochondria in four cell lines and additional nuclear bodies in HEK293 and HeLa. Nuclear localization has one antibody and no independent localization result here. Three positive human MRPL36–CIDEB two-hybrid observations establish the screen interaction. Its physiological role remains unresolved. [HPA records](MRPL36-bioinformatics/records.tsv) · [IntAct experiments](MRPL36-bioinformatics/interactions.tsv)
