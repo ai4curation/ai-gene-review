@@ -421,6 +421,10 @@ exception to the "correct but general is `MODIFY`" rule above:
   internalisation is a real pool, `KEEP_AS_NON_CORE` when its activity is at the plasma
   membrane. See rule 11 in `projects/ORGANELLES.md`.
 
+Reviews merged before an organelle joined this policy are not retroactively defective: a
+root row `MODIFY`ed to a sub-compartment or marked `TOO_GENERAL` under the generic rule
+changes only when its review is revisited.
+
 ### Cytoplasm: never a core location in a eukaryote
 
 `GO:0005737` cytoplasm includes every organelle, so in a eukaryote it says little more

@@ -138,8 +138,11 @@ not findings.
 
 Decided 2026-10-16, revised 2026-10-18 (add the sub-compartment alongside the
 root rather than substituting it). It applies to the first-pass organelles (mitochondrion, ER,
-Golgi apparatus, peroxisome, lysosome); the nucleus, the series organelles and
-plastids come later.
+Golgi apparatus, peroxisome, lysosome) and, from 2026-11-23, the endosome (rule 11); the
+nucleus, the other series organelles and plastids come later. Reviews merged before an
+organelle joined the policy are not retroactively defective: a root row `MODIFY`ed to a
+sub-compartment or marked `TOO_GENERAL` under the generic rule changes only when its
+review is revisited.
 
 1. **The root organelle term is informative. Never use `TOO_GENERAL` for it.**
    Knowing that a protein is in the mitochondrion is a real claim even when a
@@ -423,8 +426,8 @@ plastids come later.
     added beside it as a `NEW` row only on two independent unperturbed lines. Rules 7-10
     apply; these points are specific to the endosome.
     - **Markers.** Stage lines are EEA1, RAB5 or APPL1 (early); RAB7, LBPA, CD63, RAB9 or
-      M6PR (late or multivesicular); RAB11, RAB4 or internalised transferrin at a stated
-      recycling chase (recycling). LAMP1 and LAMP2 do not separate late endosome from
+      M6PR (late or multivesicular); RAB11 or internalised transferrin at a stated
+      recycling chase (recycling); RAB4 alone chooses no stage (see below). LAMP1 and LAMP2 do not separate late endosome from
       lysosome (rule 10). An internalised tracer (transferrin, EGF, BSA-gold, dextran) is an
       endosome marker here, unlike for the lysosome where it traces the cargo, but a stage
       line only with a chase time and a stage marker. A broad marker such as GFP-RhoB that
