@@ -15,9 +15,9 @@ from pathlib import Path
 import pytest
 import yaml
 
-from ai_gene_review.validation import ValidationSeverity, validate_gene_review
+from ai_gene_review.validation import ValidationSeverity, uniprot_quote_source, validate_gene_review
 from ai_gene_review.validation.validation_report import ValidationReport
-from ai_gene_review.validation.local_source_text import _baseline, baseline_key, quote_digest
+from ai_gene_review.validation.local_source_text import load_local_quote_baseline, quote_digest
 from ai_gene_review.validation.uniprot_quote_source import (
     UNVETTED_CHECK,
     _part_variants,
@@ -450,19 +450,6 @@ def test_dr_go_quote_is_an_error_whatever_it_supports():
     assert [f.check_type for f in quote_source_findings(data)] == [DR_GO_CHECK]
 
 
-def test_baselined_dr_go_quote_is_a_warning():
-    """DR GO quotes that predate the check are listed in the local-quote baseline and only warn.
-
-    If CASP5's DR GO quotes are fixed and pruned, pin another listed review.
-    """
-    review = PROJECT_ROOT / "genes" / "POPTR" / "CASP5" / "CASP5-ai-review.yaml"
-    report = validate_gene_review(review, check_goa=False, check_supporting_text=False)
-    issues = [i for i in report.issues if i.check_type == DR_GO_CHECK]
-    assert issues, f"{review} no longer quotes a DR GO line; pin another baselined review"
-    assert {i.severity for i in issues} == {ValidationSeverity.WARNING.value}
-    assert all("known failure" in i.message for i in issues)
-
-
 # --- label-only support: a claim whose every supporting quote is a label or prediction ---
 
 SERA_NAME = {"reference_id": SERA_PSEPK, "supporting_text": "RecName: Full=D-3-phosphoglycerate dehydrogenase"}
@@ -476,6 +463,40 @@ def _row(supported_by: list, evidence_type: str = "IEA", action: str = "ACCEPT")
         "evidence_type": evidence_type,
         "review": {"summary": "x", "action": action, "reason": "x", "supported_by": supported_by},
     }
+
+
+@pytest.fixture
+def baselined_dr_go_report(tmp_path, monkeypatch):
+    gene_dir = tmp_path / "genes" / "human" / "TEST"
+    gene_dir.mkdir(parents=True)
+    reference = "file:human/TEST/TEST-uniprot.txt"
+    quote = "DR   GO; GO:0004617; F:phosphoglycerate dehydrogenase activity; IEA:InterPro."
+    (gene_dir / "TEST-uniprot.txt").write_text(quote + "\n")
+
+    review = gene_dir / "TEST-ai-review.yaml"
+    data = _review([])
+    data["existing_annotations"] = [_row([{"reference_id": reference, "supporting_text": quote}])]
+    review.write_text(yaml.safe_dump(data))
+
+    baseline = tmp_path / "conf" / "local_quote_baseline.yaml"
+    baseline.parent.mkdir()
+    baseline.write_text(yaml.safe_dump({
+        "entries": {review.relative_to(tmp_path).as_posix(): [quote_digest(reference, quote)]}
+    }))
+    monkeypatch.setattr(uniprot_quote_source, "_baseline", lambda: load_local_quote_baseline(baseline))
+
+    report = ValidationReport(file_path=review, is_valid=True)
+    validate_uniprot_quote_sources(
+        yaml.safe_load(review.read_text()), report, project_root=tmp_path, yaml_file=review
+    )
+    return report
+
+
+def test_baselined_dr_go_quote_is_a_warning(baselined_dr_go_report):
+    issues = [i for i in baselined_dr_go_report.issues if i.check_type == DR_GO_CHECK]
+    assert len(issues) == 1
+    assert issues[0].severity == ValidationSeverity.WARNING.value
+    assert "known failure" in issues[0].message
 
 
 def _label_only(data: dict) -> list:
@@ -567,23 +588,10 @@ def test_label_only_ignores_source_defect_support():
     assert _label_only(data) == []
 
 
-def test_label_only_is_an_error_even_when_the_quote_is_baselined():
-    """A grandfathered DR GO quote only warns, but a claim with nothing else behind it
-    still has no evidence: the claim-level error is not grandfathered.
-
-    If CASP5's DR GO quotes are fixed and pruned, pin another listed review.
-    """
-    review = PROJECT_ROOT / "genes" / "POPTR" / "CASP5" / "CASP5-ai-review.yaml"
-    full = yaml.safe_load(review.read_text())
-    known = _baseline().get(baseline_key(review, PROJECT_ROOT), set())
-    dr_go = [f for f in quote_source_findings(full)
-             if f.check_type == DR_GO_CHECK and quote_digest(f.reference_id, f.quote) in known]
-    assert dr_go, f"{review} no longer has a baselined DR GO quote; pin another baselined review"
-    data = _review([])
-    data["existing_annotations"] = [_row([{"reference_id": dr_go[0].reference_id,
-                                           "supporting_text": dr_go[0].quote}])]
-    report = ValidationReport(file_path=review, is_valid=True)
-    validate_uniprot_quote_sources(data, report, yaml_file=review)
-    by_check = {i.check_type: i.severity for i in report.issues}
-    assert by_check[DR_GO_CHECK] == ValidationSeverity.WARNING.value
-    assert by_check[LABEL_ONLY_CHECK] == ValidationSeverity.ERROR.value
+def test_label_only_is_an_error_even_when_the_quote_is_baselined(baselined_dr_go_report):
+    """The baseline applies to the quote. A claim supported only by that label still errors."""
+    by_check = {i.check_type: i for i in baselined_dr_go_report.issues}
+    assert by_check[DR_GO_CHECK].severity == ValidationSeverity.WARNING.value
+    assert by_check[LABEL_ONLY_CHECK].severity == ValidationSeverity.ERROR.value
+    assert by_check[LABEL_ONLY_CHECK].path == "existing_annotations[0].review.supported_by"
+    assert not baselined_dr_go_report.is_valid
