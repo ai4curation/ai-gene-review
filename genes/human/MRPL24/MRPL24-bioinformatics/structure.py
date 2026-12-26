@@ -1,6 +1,7 @@
 """Measure model 1 heavy-atom contacts using author chain and residue identifiers."""
 
 import argparse
+import csv
 from collections import defaultdict
 from gzip import decompress
 from hashlib import sha256
@@ -75,20 +76,27 @@ def main():
         "--coordinate-dir", type=Path, help="Optional directory with pdb.cif.gz files"
     )
     args = parser.parse_args()
+    with Path(__file__).with_name("chains.tsv").open() as handle:
+        ligands = {
+            row[1]: (row[2], row[3])
+            for row in csv.reader(handle, delimiter="\t")
+            if row[0] == "PDBe RNA"
+        }
     for pdb in ("3J7Y", "7QI4", "6ZM5"):
         chains = coordinates(pdb, args.coordinate_dir)
         protein = chains["V"]
-        rna = chains["A"]
-        contact(pdb, "uL24m / 16S rRNA", protein, rna, "A")
+        rna_name, rna_chain = ligands[pdb]
+        rna = chains[rna_chain]
+        contact(pdb, f"uL24m / {rna_name}", protein, rna, rna_chain)
         for pos, name, nt, rna_atom in (
             (94, "NE2", 1805, "OP2"),
             (111, "OG", 1805, "OP2"),
         ):
             donor = [v for v in protein if v[0][0] == pos and v[0][2] == name]
             acceptor = [v for v in rna if v[0][0] == nt and v[0][2] == rna_atom]
-            contact(pdb, f"uL24m {pos} / 16S {nt}", donor, acceptor, "A")
+            contact(pdb, f"uL24m {pos} / {rna_name} {nt}", donor, acceptor, rna_chain)
         leucine = [v for v in protein if v[0][0] == 91]
-        contact(pdb, "Leu91 / 16S rRNA", leucine, rna, "A")
+        contact(pdb, f"Leu91 / {rna_name}", leucine, rna, rna_chain)
         if pdb == "6ZM5":
             contact(pdb, "Leu91 / OXA1L", leucine, chains["u"], "u")
             donor = [v for v in protein if v[0] == (137, "PHE", "O")]

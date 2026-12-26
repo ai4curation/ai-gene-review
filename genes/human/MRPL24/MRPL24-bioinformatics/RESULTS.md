@@ -12,6 +12,8 @@ curl -fL https://pmc-oa-opendata.s3.amazonaws.com/PMC8664129.1/mmc2.xlsx -o /tmp
 python mitocop.py /tmp/mrpl24-mitocop.xlsx > mitocop.tsv
 ```
 
+PDBe identifies author chain A as 16S ribosomal RNA in 3J7Y (entity 1), 7QI4 (entity 35) and 6ZM5 (entity 1). In all three residue listings, author A1805 maps to adenine 135 of that RNA polymer. This position matches nucleotide 1805 of the human mitochondrial reference genome, the 135th nucleotide of its 1,559-nucleotide MT-RNR2 feature (1671–3229, one-based inclusive). The three deposited polymer sequences contain 1,559, 1,558 and 1,561 nucleotides, respectively. For other residues, use the numbering map for the deposit. The structure script reads the ligand name and author chain from the PDBe extract before measuring contacts. [PDBe chain and residue mappings](chains.tsv) · [NC_012920.1, MT-RNR2](https://www.ncbi.nlm.nih.gov/nuccore/NC_012920.1?from=1671&to=3229)
+
 | Human structure | uL24m–16S residue pairs | Ser111 OG–A1805 OP2 | Nearest Leu91–16S distance |
 | --- | ---: | ---: | ---: |
 | 3J7Y | 34 | 2.68 Å | 9.36 Å |
