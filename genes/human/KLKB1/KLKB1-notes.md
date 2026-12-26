@@ -22,6 +22,21 @@ amplification step of the contact system; the release of bradykinin from its own
 what makes the cascade a kinin cascade; and the activation of urokinase is what connects it
 to fibrinolysis.
 
+## The primary evidence, now quoted
+
+An earlier version of these notes cited no primary literature at all — only UniProt quotes —
+even though the IDA source for both `GO:0031639` plasminogen activation and `GO:0051919`
+positive regulation of fibrinolysis was cached and available. It concludes that
+[PMID:89876 "the Hageman-factor-dependent plasminogen proactivator previously reported to be
+present in the gamma-globulin fraction of normal human plasma is a function of prekallikrein
+and factor XI"].
+
+Its title foregrounds **factor XI**, which is exactly the paralog-foregrounding shape the
+project warns about — and here the abstract itself clears it: the factor XI activity is
+reported as functionally and antigenically distinct from prekallikrein, so both were
+measured and prekallikrein was assayed in its own right. Recorded in the `reference_review`
+so the next reviewer does not re-litigate it.
+
 ## The same term, right here and wrong there
 
 `GO:0051919` positive regulation of fibrinolysis is carried on three rows (IDA, IEA, IBA)

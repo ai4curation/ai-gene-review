@@ -45,9 +45,21 @@ phospholipase A2 are related to substrates of pp60v-src"** — one of the foundi
 papers, and the reason the protein is still called Lipocortin II. The inhibition was really
 measured.
 
-What changed is the mechanistic reading. The apparent inhibition is attributed to
-calcium-dependent sequestration of the anionic phospholipid *substrate* by the annexin's
-membrane-binding face, not to any action on the enzyme. So the term asserts an activity
+What changed is the mechanistic reading, and this review initially asserted that without
+citing it — the claim carried three over-annotation calls and a query to InterPro on nothing
+but my say-so. The receipt is Davidson, Dennis, Powell & Glenney (**PMID:2948959**, *J Biol
+Chem* 1987), found through PubMed rather than taken on trust, and it tested the question
+directly: calpactin — which *is* annexin A2 — inhibits phospholipase A2 only at very low
+substrate concentrations, the inhibition is abolished by raising the phospholipid
+concentration, and the inhibitory proteins bind the substrate themselves.
+[PMID:2948959 "The evidence reported here strongly suggests that in vitro inhibition of
+phospholipase A2 by lipocortin is due to sequestering of the phospholipid substrate by the
+inhibitor protein, rather than a direct interaction with the phospholipase."] They add that
+[PMID:2948959 "These results raise questions about the physiological significance of the
+inhibition of phospholipases by calpactins."]
+
+So the apparent inhibition is sequestration of the anionic phospholipid *substrate* by the
+annexin's membrane-binding face, not an action on the enzyme. So the term asserts an activity
 directed at a protein where the activity is directed at a lipid — and that lipid binding is
 exactly what this review accepts as the core function, `GO:0005544`.
 

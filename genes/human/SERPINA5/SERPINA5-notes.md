@@ -51,7 +51,23 @@ regulation of fibrinolysis, nothing.
 So the structural fact that PCI traps tPA and uPA is documented twice over by direct assay,
 while nothing states what that does.
 
-## Proposing one NEW row, and only one
+## Proposing one NEW row, and which one
+
+**Narrowed after review.** The first version of this review proposed `GO:0051918` negative
+regulation of fibrinolysis. That was one inferential step too far, and — worse —
+inconsistent with this batch's own CPB2 review, which declines the exact mirror-image step.
+The reference behind the row assays PCI's inhibitory activity toward uPA and tPA, the
+formation of PCI–uPA and PCI–tPA complexes, and activator activity in *seminal* plasma. It
+never touches fibrin, clot lysis or plasmin. What it shows directly is inhibition of the
+plasminogen activators, which is `GO:0010757`; fibrinolysis is the step beyond.
+
+So `GO:0010757` negative regulation of plasminogen activation is the asserted row, and
+`GO:0051918` has moved to `suggested_questions` — where the comparator convention can argue
+for it without this gene's evidence being made to carry it. The two terms are independent
+(checked: neither is an ancestor or descendant of the other), so this is a substitution
+rather than a generalisation.
+
+### The bar, worked in order
 
 `GO:0051918` negative regulation of fibrinolysis is proposed, worked through the project's
 `NEW` bar in order:
