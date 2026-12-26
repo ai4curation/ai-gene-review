@@ -55,12 +55,18 @@ def particle(code, accession, sequence):
     ]
     ((target, target_entity),) = {(m["chain_id"], str(m["entity_id"])) for m in maps}
     molecules = get(api + "pdb/entry/molecules/" + code).json()[code]
+    ul24 = get(api + "mappings/uniprot/" + code).json()[code]["UniProt"]["Q96A35"][
+        "mappings"
+    ]
+    ((other, other_entity),) = {(m["chain_id"], str(m["entity_id"])) for m in ul24}
     partners = {}
     for molecule in molecules:
         label = molecule["molecule_name"][0]
         for chain in molecule["in_chains"]:
-            if molecule["molecule_type"] == "polyribonucleotide" or any(
-                text in label for text in ("OXA1L", "mL38")
+            if (
+                molecule["molecule_type"] == "polyribonucleotide"
+                or "OXA1L" in label
+                or (chain == other and str(molecule["entity_id"]) == other_entity)
             ):
                 partners[chain] = (label, str(molecule["entity_id"]))
     assert any(label.startswith("16S") for label, entity in partners.values()), code
@@ -107,12 +113,30 @@ def particle(code, accession, sequence):
         "ordered residues match canonical sequence by author number",
         sep="\t",
     )
+    assert other in partners and partners[other][1] == other_entity
     for chain, (label, entity) in partners.items():
         contacts(code, label, target, protein, chain, atoms[chain])
+
+        if code == "7qi4" and label.startswith("16S"):
+            for name, number, atom in [("LYS", 24, "NZ"), ("ARG", 49, "NH1")]:
+                selected = [a for a in protein if a[:3] == (name, number, atom)]
+                assert len(selected) == 1
+                contacts(
+                    code,
+                    f"{label}, {name}{number} {atom}",
+                    target,
+                    selected,
+                    chain,
+                    atoms[chain],
+                )
+        if chain == other:
+            l91 = [a for a in atoms[chain] if a[:2] == ("LEU", 91)]
+            assert l91
+            contacts(code, "MRPL24 Leu91", target, protein, chain, l91)
 
 
 accession = "Q8IXM3"
 fasta = get("https://rest.uniprot.org/uniprotkb/" + accession + ".fasta").text
 sequence = SeqIO.read(StringIO(fasta), "fasta").seq
-for code in ("7qi4", "6zm5", "6zsa"):
+for code in ("7qi4", "6zm5", "6zsa", "5oom"):
     particle(code, accession, sequence)
