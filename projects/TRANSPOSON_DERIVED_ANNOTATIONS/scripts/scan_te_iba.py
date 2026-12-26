@@ -52,7 +52,8 @@ TAXA = {
     44689: "Dictyostelium discoideum",
 }
 
-# Pfam domains characteristic of transposable elements (names from the InterPro API).
+# Pfam domains characteristic of transposable elements, with a short description of each.
+# PF00078 and PF07727 are two distinct reverse transcriptase families (RVT_1 and RVT_2).
 TE_PFAM = {
     "PF00078": "Reverse transcriptase (RNA-dependent DNA polymerase)",
     "PF07727": "Reverse transcriptase (RNA-dependent DNA polymerase)",
@@ -107,9 +108,11 @@ def iba_rows(accessions: list[str]) -> list[dict]:
             url = (f"{QUICKGO}?geneProductId={batch}&evidenceCode=ECO:0000318"
                    f"&evidenceCodeUsage=exact&limit=200&page={page}")
             data = json.loads(_get(url))
-            rows.extend(r for r in data.get("results", []) if r.get("goEvidence") == "IBA")
+            results = data.get("results", [])
+            rows.extend(r for r in results if r.get("goEvidence") == "IBA")
             info = data.get("pageInfo") or {}
-            if page >= (info.get("total") or 1):
+            # Stop at the last page, and on an empty page in case pageInfo is missing or wrong.
+            if not results or page >= (info.get("total") or 1):
                 break
             page += 1
     return rows
@@ -125,12 +128,13 @@ def term_names(go_ids: list[str]) -> dict[str, str]:
     return names
 
 
-def ptn_of(row: dict) -> str:
-    for group in row.get("withFrom") or []:
-        for x in group.get("connectedXrefs", []):
-            if x.get("db") == "PANTHER" and x.get("id", "").startswith("PTN"):
-                return "PANTHER:" + x["id"]
-    return "PANTHER:unknown"
+def ptns_of(row: dict) -> list[str]:
+    """Every PANTHER PTN node in the row's WITH/FROM (an IBA row normally names one)."""
+    nodes = sorted({"PANTHER:" + x["id"]
+                    for group in row.get("withFrom") or []
+                    for x in group.get("connectedXrefs", [])
+                    if x.get("db") == "PANTHER" and x.get("id", "").startswith("PTN")})
+    return nodes or ["PANTHER:unknown"]
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -142,16 +146,17 @@ def main(argv: list[str] | None = None) -> int:
     rows = iba_rows(sorted(prots))
     names = term_names(sorted({r["goId"] for r in rows}))
 
+    # Keep only rows on the TE-domain proteins queried (QuickGO may return isoform or other ids).
+    rows = [r for r in rows if r["geneProductId"].split(":", 1)[1] in prots]
+
     nodes: dict[str, dict] = {}
     for r in rows:
         acc = r["geneProductId"].split(":", 1)[1]
-        p = prots.get(acc)
-        if p is None:
-            continue
-        node = nodes.setdefault(ptn_of(r), {"terms": collections.defaultdict(set),
-                                            "proteins": set()})
-        node["terms"][r["goId"]].add(acc)
-        node["proteins"].add(acc)
+        for node_id in ptns_of(r):
+            node = nodes.setdefault(node_id, {"terms": collections.defaultdict(set),
+                                              "proteins": set()})
+            node["terms"][r["goId"]].add(acc)
+            node["proteins"].add(acc)
 
     def describe(acc: str) -> str:
         p = prots[acc]
@@ -169,6 +174,7 @@ def main(argv: list[str] | None = None) -> int:
             "taxa": sorted({TAXA[prots[a]["taxon"]] for a in accs}),
             "terms": [{"go_id": g, "label": names.get(g, ""), "proteins": len(a)}
                       for g, a in sorted(node["terms"].items(), key=lambda kv: -len(kv[1]))],
+            # Up to five unreviewed proteins as examples; the full count is te_domain_proteins.
             "examples": [describe(a) for a in accs if not prots[a]["reviewed"]][:5],
         })
 
