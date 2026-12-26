@@ -34,7 +34,3 @@ The UniProt subcellular location crosswalk maps cytoplasm as follows. [GO crossw
 ```text
 UniProtKB-SubCell:SL-0086 Cytoplasm > GO:cytoplasm ; GO:0005737
 ```
-
-QuickGO defines the target of GO:0005085 in the first sentence of its definition. [GO:0005085](https://www.ebi.ac.uk/QuickGO/term/GO:0005085)
-
-Stimulates the exchange of GDP to GTP on a signaling GTPase, changing its conformation to its active form.

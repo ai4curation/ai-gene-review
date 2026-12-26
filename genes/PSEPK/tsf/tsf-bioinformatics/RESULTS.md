@@ -7,3 +7,5 @@ To reproduce the two global alignments, save the versioned PAO1 and K-12 UniSave
 Ishihama et al. identified endogenous EF-Ts in the cytosolic fraction of E. coli MC4100. Supplementary Table S2, Sheet1 row 17, reports 69 observed parent ions for EFTS_ECOLI. P02997 is a secondary accession on P0A6P1. The accompanying TSV contains the first four columns of that row. [Primary study](https://pubmed.ncbi.nlm.nih.gov/18304323/) · [Table S2](https://pmc-oa-opendata.s3.amazonaws.com/PMC2292177.1/1471-2164-9-102-S2.xls)
 
 The published KT2440 fitness matrix contains 4,732 locus rows across 332 experiments. Its locusId column has no PP_1592 entry. The matrix therefore provides no disruption phenotype for this locus. [Primary study](https://pubmed.ncbi.nlm.nih.gov/38323821/) · [Matrix revision](https://github.com/fModules/putida-code/blob/f68ee007573255e9ef2fc63385037a79620d983d/data/raw_data/rb_tn_Seq_332.csv)
+
+To reproduce the matrix dimensions and locus lookup, add `--fitness rb_tn_Seq_332.csv` to the alignment command above using the linked revision. The script checks the `locusId` column for an exact match to PP_1592.
