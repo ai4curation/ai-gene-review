@@ -18,6 +18,7 @@ aligner = PairwiseAligner(
 for query, target in (
     ("D8T4P5", "D8SJY0"),
     ("D8T4P5", "Q94JQ7"),
+    ("D8SJY0", "Q94JQ7"),
     ("A0A2K1JI40", "A9SCI5"),
     ("A0A2K1JI40", "Q94JQ7"),
 ):
