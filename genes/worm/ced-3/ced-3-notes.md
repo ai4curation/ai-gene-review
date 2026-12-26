@@ -50,3 +50,15 @@ the miRNA/heterochronic timing pathway.
   that would otherwise survive in ced-3 mutants, so its cell-adhesion and
   developmental-apoptosis rows are endpoint over-annotations
   [PMID:22801495, "PIG-1 promotes shed-cell detachment"].
+
+## Session 2026-12-26 (claude-code): re-check of the REMOVE and over-annotated rows
+
+Scope: every non-`protein binding` row that this review rejected, checked against the GOA row, the
+way the resource annotated the whole paper (QuickGO by reference), and the paper itself.
+
+Changed:
+- GO:0050829 defense response to Gram-negative bacterium: over-annotated -> KEEP_AS_NON_CORE. CED-3 carries out the germline deaths that Salmonella triggers, and ced-3 mutants are hypersensitive to Salmonella but not to P. aeruginosa. [PMID:12526744 "These results establish a PMK-1-dependant PCD pathway as a C. elegans innate immune response to Salmonella."]
+
+Upheld:
+- GO:1900118 negative regulation of execution phase of apoptosis, REMOVE. The row is a Complex Portal complex-level annotation (CED-3/CED-4/MAC-1); MAC-1 is the inhibitor. PMID:10101135 is abstract-only, and the reason now says so.
+- GO:0030155 regulation of cell adhesion, over-annotated.

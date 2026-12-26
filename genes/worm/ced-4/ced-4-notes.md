@@ -51,3 +51,18 @@ signaling or apoptotic cysteine-type endopeptidase activator activity.
   plausible tails of ced-4 biology, but their cached abstracts do not establish
   the exact CED-4 assertion.
 
+## Session 2026-12-26 (claude-code): re-check of the REMOVE and over-annotated rows
+
+Scope: every non-`protein binding` row that this review rejected, checked against the GOA row, the
+way the resource annotated the whole paper (QuickGO by reference), and the paper itself.
+
+Changed:
+- GO:1902742 apoptotic process involved in development: over-annotated -> KEEP_AS_NON_CORE. CED-4 is core machinery of developmental apoptosis, and the ced-3 and egl-1 rows from the same paper were already kept.
+- GO:0050829 defense response to Gram-negative bacterium: over-annotated -> KEEP_AS_NON_CORE. [PMID:11226309 "consistent with the conclusion that CED-3 and CED-4 are involved in a C. elegans defense response to S. typhimurium but not to P. aeruginosa"]. Changed in ced-3 and egl-1 too; ced-9 stays over-annotated.
+- GO:0048598 embryonic morphogenesis: over-annotated -> KEEP_AS_NON_CORE, matching the atg-18 side of the same interaction. PMID:21285529 is abstract-only.
+- GO:1900118 negative regulation of execution phase of apoptosis: REMOVE -> MARK_AS_OVER_ANNOTATED. The old reason, "CED-4 is not a negative regulator", is not true of every product of the gene.
+
+Added:
+- CED-4L (isoform b, P30429-1) has the opposite effect to CED-4S [PMID:8706125 "the minor transcript can act oppositely and prevent programmed cell death"] [PMID:9651369 "functions as a dominant negative inhibitor of CED-3 processing and attenuates cell death"]. Recorded in `functional_isoforms`, in the description, and as a NEW isoform-specific GO:0043066 row. Both papers are abstract-only.
+
+Upheld: GO:0030155 regulation of cell adhesion (adhesion proteins are lost from ced-4 shed cells too) and the ARBA GO:0160108 row.

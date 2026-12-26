@@ -143,3 +143,13 @@ primary data:
 - Rejected: its lead to add GO:0006281 DNA repair; nucleotide-pool hydrolysis is not DNA repair,
   and the support is necessity-type evidence.
 - It said kinetics were missing; Arczewska Table 1 supplies them (the run did not read that paper's full text).
+
+## Session 2026-12-26 (claude-code): re-check of the REMOVE and over-annotated rows
+
+Scope: every non-`protein binding` row that this review rejected, checked against the GOA row, the
+way the resource annotated the whole paper (QuickGO by reference), and the paper itself.
+
+Changed:
+- GO:0006915 apoptotic process (TAS, PMID:11937063): REMOVE -> MARK_AS_OVER_ANNOTATED. The authors do make the statement that a TAS needs, though it is hedged, and the paper is abstract-only, so REMOVE was too strong. The human NUDT2 review cited the old verdict; its sentence was updated.
+
+Upheld: the AMP, ADP and ATP biosynthetic process rows. The enzyme releases these nucleotides when it degrades Ap4A, which is a catabolic process.

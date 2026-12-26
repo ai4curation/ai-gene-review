@@ -54,3 +54,14 @@ modules/synaptic_vesicle_endocytosis.yaml (GO:0004439 -> GO:0016191).
   REMOVE. It is the automatic projection (GO_REF:0000108) of the GO:0043813 phosphatidylinositol-3,5-bisphosphate
   5-phosphatase activity row, which is kept as non-core, so it takes its standing from that row. No in vivo
   evidence that UNC-26 produces PI3P has been found.
+
+## Session 2026-12-26 (claude-code): re-check of the REMOVE and over-annotated rows
+
+Scope: every non-`protein binding` row that this review rejected, checked against the GOA row, the
+way the resource annotated the whole paper (QuickGO by reference), and the paper itself.
+
+Changed:
+- GO:0048489 synaptic vesicle transport: over-annotated -> KEEP_AS_NON_CORE. The old reason said the paper only looked at vesicle tethering. It tested transport from the cell body [PMID:10931870 "These data suggest that in some cells, synaptic vesicle precursors are not transported as efficiently in the synaptojanin mutant. However, in most cells, transport of synaptic vesicle proteins was normal"].
+- GO:0052658 inositol-1,4,5-trisphosphate 5-phosphatase activity (IBA): over-annotated -> KEEP_AS_NON_CORE. All seeds are synaptojanin orthologs and unc-26 is inside their clade. Fly Synj has the same verdict.
+
+Upheld: the other six over-annotated rows.

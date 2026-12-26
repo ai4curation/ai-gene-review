@@ -64,3 +64,18 @@ in CED-9"].
   homolog ced-9 also produced shed cells"], while PIG-1 and the PAR-4 complex
   perform the extrusion/adhesion work.
 
+## Session 2026-12-26 (claude-code): re-check of the REMOVE and over-annotated rows
+
+Scope: every non-`protein binding` row that this review rejected, checked against the GOA row, the
+way the resource annotated the whole paper (QuickGO by reference), and the paper itself.
+
+Changed:
+- GO:0043065 positive regulation of apoptotic process: MODIFY to the opposite term (EXP row) and UNDECIDED (IBA row) -> KEEP_AS_NON_CORE. CED-9 has a pro-apoptotic function of its own [PMID:39383227 "in addition to its anti-apoptotic role, CED-9 has a pro-apoptotic function"].
+
+Upheld, with corrected reasons:
+- GO:0016485 protein processing (2 IDA rows), REMOVE. In PMID:18776901 CED-9 is the substrate that CED-3 cleaves; the old reason missed this and argued about CSP proteins. PMID:19575016 has no CED-9 cleavage assay in the cached text (supplement not seen).
+- GO:0050829 defense response to Gram-negative bacterium, over-annotated. The susceptible allele n1950 is a gain of function; the loss-of-function allele n1653 did not differ from wild type.
+- GO:0001836, GO:0097192 (REMOVE) and GO:0015267 (over-annotated), all IBA. The tree favours inheritance, because three (or one) of the seeds share ced-9's own branch. The reasons now quote that and answer it on lineage grounds.
+- GO:1902742, over-annotated: the paper uses ced-9(gf) as a background.
+
+Open question: PMID:39383227 reports that mutations breaking the CED-9/CED-4 interaction leave the anti-apoptotic function intact. That challenges the model in which CED-9 protects cells by sequestering CED-4, which is the basis of the first core function here. Added as a suggested question; the core function is unchanged because the structural and genetic work behind it is extensive.
