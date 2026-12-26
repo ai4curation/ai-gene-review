@@ -29,3 +29,9 @@ for name in participants rules structure; do
     python "$d/$name.py" > "$d/$name.tsv"
 done
 ```
+
+## Family and accession records
+
+From the repository root, run `python genes/human/MRPL48/MRPL48-bioinformatics/records.py` to regenerate [records.tsv](records.tsv). The program looks up HPA antibody and cell-line data, PDBe accession-to-entity mappings, FlyBase identifiers and the current status of the short release proteins. HPA reliability is read at gene level.
+
+Run `python interpro/panther/PTHR13473/family.py` to regenerate the [family table](../../../../interpro/panther/PTHR13473/family.tsv) from PANTHER 19.0. Counts include all release leaves. For each member, overlap with the human sequence counts aligned residues with unambiguous human positions. A gap at one of the measured human sites is reported explicitly.
