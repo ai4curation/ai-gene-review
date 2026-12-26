@@ -8,39 +8,39 @@ PDBe SIFTS UniProt mappings (9V10 and 8OTZ) and the 9V10 entity list, retrieved 
 
 8OTZ | Bos taurus | UniProtKB:Q32LI7 TEX33 | entity 37 | author chain De | struct_asym_id UH.
 
-The first four rows give model distances in ångströms between named heavy atoms. The remaining columns give the protofilament chain prefix, representative chain, and its mean Cα x and y in ångströms. The doublet axis runs approximately along z. Author chain series A–M form the 13-protofilament ring. N–W form the open ten-protofilament arc of the B-tubule. The TEX33 contacts TD and TE are on the T protofilament of that arc. The modeled TEX33 segment lies toward the lumen from its tubulin partners (mean x 532.8 Å for Ga versus 552.2 and 553.3 Å for TD and TE, at similar y). Only part of TEX33 is resolved. Reproduce with CIMIP4-bioinformatics/inspect_9v10.py and the deposited 9V10.cif.gz.
+The first four rows give distances in ångströms between model atoms, with each author chain and its deposited molecular entity. The cross-section rows give the protofilament prefix, representative chain, mean Cα x and y in ångströms, and entity. The doublet axis runs approximately along z. Author chain series A–M form the 13-protofilament ring. N–W form the open ten-protofilament arc of the B-tubule. The TEX33 contacts TD and TE are on the T protofilament of that arc. The modeled TEX33 segment lies toward the lumen from its tubulin partners (mean x 532.8 Å for Ga versus 552.2 and 553.3 Å for TD and TE, at similar y). Only part of TEX33 is resolved. Reproduce with CIMIP4-bioinformatics/inspect_9v10.py and the deposited 9V10.cif.gz.
 
-    9V10 | Ga LYS206 O | TD ARG320 NH2 | 2.38 Å
-    9V10 | Ga THR233 OG1 | TE ASP47 N | 2.46 Å
-    9V10 | Ga ARG223 NH1 | p GLU424 OE1 | 2.15 Å
-    9V10 | Ga HIS192 NE2 | o GLN139 OE1 | 2.65 Å
-    A | AA | 347.5 | 282.1
-    B | BB | 304.4 | 250.9
-    C | CC | 251.5 | 246.0
-    D | DC | 203.1 | 268.2
-    E | EA | 172.7 | 313.6
-    F | FB | 166.2 | 364.1
-    G | GB | 178.1 | 415.4
-    H | HB | 212.6 | 457.6
-    I | IB | 261.8 | 476.4
-    J | JC | 316.2 | 468.6
-    K | KA | 353.2 | 430.4
-    L | LA | 370.3 | 381.8
-    M | MA | 370.7 | 330.5
-    N | NA | 362.9 | 490.5
-    O | OB | 414.9 | 504.4
-    P | PB | 467.0 | 499.0
-    Q | QC | 513.6 | 472.6
-    R | RC | 545.2 | 431.0
-    S | SA | 556.8 | 380.4
-    T | TA | 547.7 | 329.5
-    U | UA | 518.1 | 285.4
-    V | VA | 474.6 | 255.9
-    W | WB | 422.1 | 243.1
+    9V10 | Ga (entity 21) LYS206 O | TD (entity 9) ARG320 NH2 | 2.38 Å
+    9V10 | Ga (entity 21) THR233 OG1 | TE (entity 8) ASP47 N | 2.46 Å
+    9V10 | Ga (entity 21) ARG223 NH1 | p (entity 57) GLU424 OE1 | 2.15 Å
+    9V10 | Ga (entity 21) HIS192 NE2 | o (entity 57) GLN139 OE1 | 2.65 Å
+    A | AA | 347.5 | 282.1 | entity 8
+    B | BB | 304.4 | 250.9 | entity 9
+    C | CC | 251.5 | 246.0 | entity 8
+    D | DC | 203.1 | 268.2 | entity 8
+    E | EA | 172.7 | 313.6 | entity 8
+    F | FB | 166.2 | 364.1 | entity 9
+    G | GB | 178.1 | 415.4 | entity 9
+    H | HB | 212.6 | 457.6 | entity 9
+    I | IB | 261.8 | 476.4 | entity 9
+    J | JC | 316.2 | 468.6 | entity 8
+    K | KA | 353.2 | 430.4 | entity 8
+    L | LA | 370.3 | 381.8 | entity 8
+    M | MA | 370.7 | 330.5 | entity 8
+    N | NA | 362.9 | 490.5 | entity 8
+    O | OB | 414.9 | 504.4 | entity 9
+    P | PB | 467.0 | 499.0 | entity 9
+    Q | QC | 513.6 | 472.6 | entity 8
+    R | RC | 545.2 | 431.0 | entity 8
+    S | SA | 556.8 | 380.4 | entity 8
+    T | TA | 547.7 | 329.5 | entity 8
+    U | UA | 518.1 | 285.4 | entity 8
+    V | VA | 474.6 | 255.9 | entity 8
+    W | WB | 422.1 | 243.1 | entity 9
     CIMIP4 modeled C-alpha atoms: 73
-    Mean C-alpha position in x,y | Ga | 532.8, 327.9 Å
-    Mean C-alpha position in x,y | TD | 552.2, 326.0 Å
-    Mean C-alpha position in x,y | TE | 553.3, 325.9 Å
+    Mean C-alpha position in x,y | Ga | 532.8, 327.9 Å | entity 21
+    Mean C-alpha position in x,y | TD | 552.2, 326.0 Å | entity 9
+    Mean C-alpha position in x,y | TE | 553.3, 325.9 Å | entity 8
 
 ## UniProt subcellular-location mappings
 
