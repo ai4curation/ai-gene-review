@@ -71,3 +71,28 @@ VPS37A is reviewed in the PN autophagophore sealing branch as an ESCRT-I compone
 recessive spastic paraplegia caused by biallelic VPS37A loss of function, which the earlier
 `description` omitted. Viral budding and the nuclear/nucleoplasmic pools are supported but
 non-core for this review; generic protein binding is not retained at all.
+
+### Sourcing the GO:0036258 obsoletion and its destination
+
+Worth recording because three live services disagree. The obsoletion and the `consider`
+target come from the QuickGO **`/complete`** endpoint
+(`.../ontology/go/terms/GO:0036258/complete`), which returns `isObsolete: true`, the name
+"obsolete multivesicular body assembly", `replacements: [{id: GO:0032509, type: consider}]`
+and a history entry `2026-10-20 Added OBSOLETION "consider GO:0032509 (endosome transport
+via multivesicular body sorting pathway)"`. QuickGO's **default** term endpoint omits both
+`replacements` and `history`, so querying it returns no advice and looks like the advice
+does not exist. OLS4 and `current.geneontology.org/ontology/go-basic.obo` still report the
+term as live with no marker, because both serve `releases/2026-07-26`, which predates the
+obsoletion. A reviewer checking OLS will therefore get the opposite answer; cite QuickGO
+`/complete`.
+
+Destination: `GO:0032509`, not its descendant `GO:0043328`. `GO:0036258` claimed that the
+ESCRT machinery forms the multivesicular body — a statement about the compartment — not
+that a ubiquitinated protein cargo is routed for catabolism. Repointing to `GO:0043328`
+would add a claim the row never made and would duplicate the ComplexPortal row the gene
+already carries from the same reference. That `GO:0032509` is an ancestor of that existing
+`GO:0043328` row is not an objection: the ancestor-or-descendant rejection in CLAUDE.md
+governs proposing a `NEW` term, whereas a `MODIFY` says where an existing row belongs, and
+this corpus already repoints obsolete rows onto terms the gene accepts on its own row in
+127 of 137 such rows (ATG9 and LPXC1 are worked examples). Whether `GO:0043328` is
+preferable anyway is left as a `suggested_questions` entry.
