@@ -86,11 +86,12 @@ Last updated: 2026-07-11
 
 ## Workstreams
 
-### 1. GO-CAM as the curated causal-prior layer *(strategic, ongoing)*
-- [ ] Identify the *S. cerevisiae* subset of the 2,038 cached GO-CAMs (`gocams/`, join via `gocams/index.tsv`)
-- [ ] Curate `<id>-review.yaml` (`GoCamReview`) for the highest-value yeast models
-- [ ] Export the reviewed set as a typed causal-prior graph (gene → activity → causal relation → gene, with evidence)
-- [ ] Write up: "GO-CAM as the causal KG the virtual-yeast Perspective asked for"
+### 1. GO-CAM as the curated causal-prior layer *(export DONE; curation ongoing)*
+- [x] Identify the *S. cerevisiae* subset of the cached GO-CAMs → **199 yeast models** (join via `gocams/index.tsv`)
+- [x] Export the typed causal-prior graph (gene → activity → causal relation → gene, with evidence) → [`extract_gocam_causal_graph.py`](VIRTUAL_YEAST/extract_gocam_causal_graph.py) + [edges TSV](VIRTUAL_YEAST/yeast_gocam_causal_edges.tsv): **112 causal edges, 89 gene-triples, 95% PMID-backed**, RO predicates resolved via OLS
+- [x] Write up: ["GO-CAM is the causal KG the virtual-yeast Perspective asked for"](VIRTUAL_YEAST/gocam_causal_kg.md)
+- [ ] Curate `<id>-review.yaml` (`GoCamReview`) for the highest-value yeast models (gocam-curation skill)
+- [ ] Merge with workstream #2 typed tiers → single evidence-weighted causal-prior export
 
 ### 2. Typed provenance/belief layer for RLVR *(novel contribution)*
 - [ ] Export reviewed yeast annotations as typed tiers: trusted-core / non-core / over-annotated / negative
