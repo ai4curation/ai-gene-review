@@ -31,3 +31,9 @@
 [PMID:21139087](https://pubmed.ncbi.nlm.nih.gov/21139087/) Pea and Arabidopsis have dual organellar targeting. Plant Srx also processes an atypical peroxiredoxin, so human substrate exclusions cannot be transferred unchanged. “This work explores the subcellular localization of Srx in pea (Pisum sativum) and Arabidopsis (Arabidopsis thaliana). Immunocytochemistry, analysis of protein extracts from isolated intact organelles, and cell-free posttranslational import assays demonstrated that plant Srx also localizes to the mitochondrion in addition to plastids.” “Srx catalyzed the retroreduction of the inactive sulfinic form of atypical Prx IIF using thioredoxin as reducing agent. Arabidopsis Srx also reduced overoxidized human Prx V.”
 
 The production GO-CAM index contains no human SRXN1 activity. The configured research provider was unavailable, so the primary literature and database records were examined directly.
+
+## ATP binding
+
+The ADP product complex identifies the nucleotide site and supports modeling the ATP gamma phosphate. “Cys99 and the gamma-phosphate of ATP, modeled within the active site of the 2.0 A ADP product complex structure, are adjacent to large surface depressions containing additional conserved residues.” [PMID:15952770](https://pubmed.ncbi.nlm.nih.gov/15952770/)
+
+Crystallography of the engineered human SRXN1–PRDX1 substrate-mimic complex directly resolves SRXN1-bound ATP. “Here, we present the 2.1 A crystal structure of human Srx in complex with PrxI, ATP, and Mg(2+).” “Importantly, this structural rearrangement positioned one of the oxygen atoms of Asp(52) within 4.3 A of the gamma-phosphate of ATP bound to Srx.” [PMID:19812042](https://pubmed.ncbi.nlm.nih.gov/19812042/)

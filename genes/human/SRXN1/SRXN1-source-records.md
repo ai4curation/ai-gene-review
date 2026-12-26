@@ -31,3 +31,11 @@ R-HSA-9760094 | catalystActivity | sulfiredoxin activity of SRXN1 [endoplasmic r
 [www.ebi.ac.uk](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0032542/ancestors?relations=is_a,part_of)
 
 GO:0032542 | is_a/part_of ancestor | GO:0098869
+
+[SRXN1 physical entity in Reactome](https://reactome.org/ContentService/data/query/R-HSA-9759366)
+
+R-HSA-9759366 | Homo sapiens | SRXN1 [endoplasmic reticulum membrane] | UniProt:Q9BYN0 SRXN1 | GO:0005789
+
+[Catalyst activity for R-HSA-9760094](https://reactome.org/ContentService/data/query/9760092)
+
+9760092 | sulfiredoxin activity of SRXN1 [endoplasmic reticulum membrane] | physicalEntity 9759366
