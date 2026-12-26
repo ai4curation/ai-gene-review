@@ -43,3 +43,9 @@ Node assessments are recorded once in `genes/PSEAE/ampD/ampD-notes.md`; summary 
 |---|---|---|---|---|---|---|---|---|
 | PTN001252273 | GO:0008745 N-acetylmuramoyl-L-alanine amidase activity | 5 | 37 (19 taxa) | GO:0008745, IDA, PMID:23510438 | SOUND | Kinetics with purified enzyme and sacculus digestion (full text). | E. coli AmpD P13016, AmiD P75820, ampD, ampDh3 | Yes |
 | PTN002019137 | GO:0009276 Gram-negative-bacterium-type cell wall | 3 | 18 (11 taxa) | GO:0009276, IDA, PMID:23510438 | SOUND | Location correct (outer-membrane lipoprotein acting on the sacculus), but not assayed in the paper; evidence code is IDA where TAS/IC fits. | ampD (WRONG), ampDh3 (location unsettled) | No: the node term does not suit the clade, which includes the cytoplasmic AmpD lineage. GO_CENTRAL defect recorded once, on the ampD review |
+
+## 2026-12-12 family review
+
+The PTHR30417 family review moves the GO:0009276 IBD to PTN001252283, which still
+contains AmpDh2. Zinc ligands in Q9HT86 numbering are His42, His153 and Asp163
+(UniProt, PDB). Glu106 is the general base and Lys161 the stabilizer.
