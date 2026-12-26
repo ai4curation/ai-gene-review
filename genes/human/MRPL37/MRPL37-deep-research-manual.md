@@ -18,7 +18,7 @@ The 7QI4 coordinates resolve residues 30–423 continuously, including the canon
 
 RBPbase identifies MRPL37 (Q9BZE1, ENSG00000116221) in the Castello HeLa-RIC dataset RBPBASE000000009.1. Row 23352, column F of the human workbook records a positive result. [Source](https://apps.embl.de/rbpbase/data/RBPbase_Hs_DescriptiveID.xlsx)
 
-Castello et al. captured crosslinked proteins on polyadenylated RNA from HeLa cells. The publisher’s original workbook was inaccessible. RBPbase records the study-specific result for this gene. [Source](https://pubmed.ncbi.nlm.nih.gov/22658674/)
+Castello et al. captured crosslinked proteins on polyadenylated RNA from HeLa cells. The original Table S1, HeLa mRNA interactome sheet, row 299, identifies MRPL37 (NP_057575) in crosslinked material and reports no identification in the control. [Primary workbook extract](MRPL37-bioinformatics/tables.tsv) [Source](https://pubmed.ncbi.nlm.nih.gov/22658674/)
 
 In the independent RBDmap Table S1, the RBDpep worksheet identifies MRPL37 peptide DPLPTIASR (234–242) within the RNA-associated fragment 234–249 in row 130. The peptides at 163–172 and 216–223 appear on the candidate worksheet. The experiment does not identify a single crosslinked amino acid. [Source](https://pmc-oa-opendata.s3.amazonaws.com/PMC5003815.1/mmc2.xlsx)
 
