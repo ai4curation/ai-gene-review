@@ -747,9 +747,12 @@ def check_best_practices_rules(
             )
 
     # Check for review-term-consistency: all annotations to the same term should have the same action
+    RELATION_ONLY_MODIFY = "MODIFY (relation only)"
     if "existing_annotations" in data and data["existing_annotations"]:
         # Build a map from term ID to list of (index, action, evidence_code) tuples
         term_actions: Dict[str, List[Tuple[int, str, str]]] = {}
+        # Relation-only MODIFY rows, held back from the comparison (see below)
+        relation_only: Dict[str, List[Tuple[int, str, str]]] = {}
 
         for i, annotation in enumerate(data["existing_annotations"]):
             if isinstance(annotation, dict):
@@ -770,10 +773,39 @@ def check_best_practices_rules(
                         if annotation.get("negated"):
                             continue
                         evidence_code = annotation.get("evidence_type", "unknown")
+                        # A relation-only MODIFY (its only replacement is the
+                        # row's own term) corrects the gene-product-to-term
+                        # relation, e.g. GOA ``enables`` on a complex-level
+                        # activity that a subunit only ``contributes_to``. It
+                        # endorses the term, so it is held back here and only
+                        # compared when another row doubts the term.
+                        if action == "MODIFY":
+                            replacement_ids = {
+                                r.get("id")
+                                for r in review.get("proposed_replacement_terms") or []
+                                if isinstance(r, dict)
+                            }
+                            if replacement_ids == {term_id}:
+                                relation_only.setdefault(term_id, []).append(
+                                    (i, RELATION_ONLY_MODIFY, evidence_code)
+                                )
+                                continue
 
                         if term_id not in term_actions:
                             term_actions[term_id] = []
                         term_actions[term_id].append((i, action, evidence_code))
+
+        # A relation-only MODIFY agrees with rows that keep the term (ACCEPT,
+        # KEEP_AS_NON_CORE, NEW) but conflicts with a row that doubts it
+        # (REMOVE, MARK_AS_OVER_ANNOTATED, TOO_GENERAL, UNDECIDED, or a MODIFY
+        # to another term), so in that case it rejoins the comparison. It
+        # rejoins under its own label, so that it differs from a MODIFY that
+        # moves another row off the term.
+        term_keeping_actions = {"ACCEPT", "KEEP_AS_NON_CORE", "NEW"}
+        for term_id, held_back in relation_only.items():
+            others = term_actions.get(term_id, [])
+            if any(action not in term_keeping_actions for _, action, _ in others):
+                term_actions[term_id] = sorted(others + held_back)
 
         # Check for inconsistencies
         for term_id, actions_list in term_actions.items():
