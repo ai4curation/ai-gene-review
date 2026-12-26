@@ -118,3 +118,32 @@ cross-reference — PANTHER's own classification, member list and reference tree
 ycf4 and petA together. The incoherence is PANTHER's, and the family review documents it.
 No PAINT node-level annotation exists for the family, so nothing propagates from it and
 none of this gene's GOA rows come from it.
+
+## PR #9814 review follow-up, 2026-12-26
+
+`ai4c-reviewer[bot]` requested changes on one item (in the family review, not here) and
+made seven suggestions. Addressed here:
+
+- **Comparator qualifiers recorded (suggestion 6).** The reviewer's sharpest point: the
+  `GO:0048564` row turns on `involved_in` versus TAIR's `acts_upstream_of_or_within`, and
+  I had recorded the comparator *counts* but not their *qualifiers* — which is the actual
+  convention question. Re-queried QuickGO. Across the distinct Arabidopsis genes carrying
+  the term, **24 carry `involved_in` and 12 `acts_upstream_of_or_within`** (several carry
+  both). The same-role comparators sit on the `involved_in` side: PSA2 and ATAB2 carry it
+  alone; PYG7, PPD1, PSA3 and Y3IP1 carry both. **Only ycf4 and ycf3 carry
+  `acts_upstream_of_or_within` and nothing else** — and they share the same 2003 TAS. So
+  the cautious qualifier on ycf4 is a legacy of that one reference, not a convention
+  against `involved_in` for photosystem I assembly factors. This strengthens the row
+  materially and I would not have checked it unprompted.
+- **GO_REF convention made explicit (suggestion 5).** The reviewer noted `GO_REF:0000002`
+  is `MISCITED` here but `VERIFIED` in `genes/POPTR/petA` while a row from it is MODIFYed
+  there. The distinction I intended is now written into the petA note: a term that is
+  correct but one step too general is not a mapping that fails to support its claim,
+  whereas a mapping yielding a term of the *wrong aspect* (a component term for an
+  assembly factor) is.
+
+Declined, with reasons given on the PR: adding `NEW` rows to the MISSI reviews
+(suggestion 7). The MISSI entries have no GOA rows at all and the whole MISSI plastid
+corpus uses `existing_annotations: []`; changing two of them would diverge from their
+siblings, and changing all of them is a corpus-wide convention question outside this PR's
+slice. Raised with the coordinating session instead.

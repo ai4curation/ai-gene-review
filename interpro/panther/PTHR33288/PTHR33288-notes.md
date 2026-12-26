@@ -185,3 +185,31 @@ name and description (`is_llm: true`, `is_reviewed_llm: false`) presenting PTHR3
 text asserts the family is a family. It is flagged in the record as unreviewed LLM output
 and should not be read as InterPro curatorial endorsement of the grouping; this review
 disagrees with it. The metadata file is a fetched artifact and is left unedited.
+
+## PR #9814 review follow-up, 2026-12-26
+
+`ai4c-reviewer[bot]` requested changes on one item, and it was a fair hit on this family
+review.
+
+The `GO:0015979` FAMILY_WIDE `term_assessment` cited `supporting_text` quoted from **this
+same notes file**, and the sentence it quoted ("Pfam, InterPro, PROSITE, HAMAP and
+SUPERFAMILY are unanimous...") argues *heterogeneity* — a different proposition from the
+assessment's actual claim, which is that photosynthesis holds for every member. Two faults
+in one item: the quote did not support the claim it was attached to, and it was a
+self-citation to mutable prose written in the same PR, which CLAUDE.md asks to avoid when
+a stable record says the same thing. It also created an incoming-quote dependency, so
+rewording a sentence here later would have broken `just validate-quotes` in a file nobody
+had touched.
+
+Fixed by citing the stable records instead: the `CC FUNCTION` lines of the two Populus
+entries, which are what actually establish the family-wide claim — SF10 operates the
+photosynthetic electron transport chain, SF4 builds a photosystem, and `GO:0015979` is the
+only term broad enough to cover both. `scope_reason` now says that explicitly rather than
+leaving the reader to connect the quotes to the claim.
+
+The reviewer independently confirmed the substantive findings against committed data,
+including Q7NCE0's placement in `PTHR33288-entries.csv` (noting that the one
+`Cytochrome f, chloroplastic` row's embedded comma shifts the CSV column), the
+`IPR003359 → GO:0009522` mapping in `rules/arba/_interpro2go.txt`, whose InterPro entry
+name is itself "Photosystem I Ycf4, **assembly**" mapped to a component term, and the petA
+residue claims counted off the `SQ` block. It supported taking the split request to PANTHER.
