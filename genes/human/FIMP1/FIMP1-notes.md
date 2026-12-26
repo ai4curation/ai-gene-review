@@ -1,0 +1,13 @@
+# Human FIMP1
+
+Human heterodimer. [PMID:42182310] “Using biolayer interferometry (BLI), we found that a fusion protein of human FIMP ectodomain with human immunoglobulin G fragment crystallizable region (FIMP-Fc) binds to the human TMEM95 ectodomain in a concentration-dependent manner, with a KD of 155 ± 20.5 nM (Fig. 1e).” [PMID:42182310] “In this ternary complex, TMEM95 and FIMP ectodomains form a 1:1 stoichiometric complex, burying 563.8 Å2 of solvent-accessible surface area on TMEM95 (Fig. 2d,e and Extended Data Fig. 4d).”
+
+Mouse process and isoform. [PMID:32295885] “Although IZUMO1 remained in 4930451I11Rik knockout (KO) spermatozoa, the KO spermatozoa were unable to fuse with oocytes and the KO males were severely subfertile.” [PMID:32295885] “Moreover, a transgene expressing the FIMP TM form restored male infertility in Fimp KO mice (Fig. 4C).”
+
+Mouse sperm head. [PMID:32295885] “To observe the localization of FIMP, we generated Fimp-mCherry Tg mice because no anti-FIMP antibodies are available for immunostaining and immunoblot analyses.” [PMID:32295885] “The transgene expressed the mCherry-tagged TM form of FIMP (111 aa) under the testicular germ cell-specific Clgn promoter (Fig. 4A).” [PMID:32295885] “By confocal microscopic observation, we confirmed that FIMP-mCherry was present on all sperm heads, specifically on the equatorial segment, before the acrosome reaction (SI Appendix, Fig. S4C).” [PMID:32295885] “However, both FIMP-mCherry fluorescent and nonfluorescent (39.0 ± 3.5%) acrosome-reacted spermatozoa were observed (Fig. 4 D and E).”
+
+Compartment and mechanism. [PMID:42182310] “Two fertilization-essential sperm acrosomal membrane proteins, TMEM95 and FIMP, form a high-affinity complex through their ectodomains.” [PMID:42182310] “One possibility is that the TMEM95–FIMP complex functions as a heterodimer during membrane fusion. Alternatively, or in addition, FIMP may be displaced from TMEM95 upon sperm–egg interaction, making the surface of TMEM95 available for interacting with the egg.” The two plasma membrane transfers trace to the same mouse localization study. Equatorial fluorescence locates the protein within the head but leaves the membrane identity open.
+
+HuRI. [PMID:32296183] “Here we present a human 'all-by-all' reference interactome map of human binary protein interactions, or 'HuRI'.” The ten partners are retained individually in the source and GOA records. TMEM95 is supported by the separate targeted binding study. [PMID:42182310] “Using single-particle cryo-EM, we determine the structure of the human TMEM95-FIMP ectodomain complex at high resolution.”
+
+The automated research providers returned no report. These notes draw on the primary articles and their accompanying source records.
