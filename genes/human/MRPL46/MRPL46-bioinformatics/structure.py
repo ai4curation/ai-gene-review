@@ -116,6 +116,7 @@ def main():
                 f"{length:.3f} Å",
                 sep="\t",
             )
+        if pdb in {"6ZM5", "7QI4"}:
             for pos in (165, 175, 215, 219):
                 site = [atom for atom in chains[anchor] if atom[0][0] == pos]
                 contact(

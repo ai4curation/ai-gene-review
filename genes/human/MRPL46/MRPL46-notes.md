@@ -16,6 +16,8 @@ The MitoCarta3.0 entry for Q9H2W6 assigns MRPL46 to the matrix and lists matrix-
 
 The Human Protein Atlas lists mitochondria as the main location and reports Supported reliability for the gene-level immunofluorescence assay. Both antibodies stain mitochondria in U2OS cells. HPA050166 also shows mitochondrial staining in HEK293 and Hep-G2, and HPA076046 in A-549 and HAP1. Additional staining varies by antibody and cell line. [Source](https://www.proteinatlas.org/ENSG00000259494-MRPL46/subcellular)
 
+The merged MRPS22 review retained the Reactome inner-membrane rows as a non-core association of mS22 with the tethered ribosome. For mL46 the same participant path runs through the whole ribosome, while the central-protuberance protein is 137.26 Å from OXA1L in the bound 6ZM5 structure. PMID:33602856 reports, “We report cryo-electron microscopy structures of human mitoribosomes with nascent polypeptide, bound to the insertase oxidase assembly 1-like (OXA1L) through three distinct contact sites.” The mL46 data support an explicit matrix location and an over-annotation verdict for membrane residence. [MRPS22 review](../MRPS22/MRPS22-ai-review.yaml) · [Reactome paths](MRPL46-bioinformatics/participants.tsv) · [6ZM5 measurement](MRPL46-bioinformatics/structure.tsv)
+
 ## Donor identity
 
 Carim-Todd and colleagues cloned C15orf4 as a 279-residue human homolog of yeast YmL30, now MRPL17. They reported testis-enriched expression. The later structural assignments establish the biochemical role of the protein. [Source](https://pubmed.ncbi.nlm.nih.gov/11761714/) [PMID:11761714](https://pubmed.ncbi.nlm.nih.gov/11761714/) “We have identified C15orf4, a novel human gene showing homology to the yeast mitochondrial ribosomal protein YmL30.”
