@@ -1294,20 +1294,13 @@ validate-prediction-terms +files:
     uv run linkml-validate --schema {{schema_path}} --target-class PredictionReview {{files}} || exit 1
     # scripts/term_validate.sh normalizes a transient ontology-service outage
     # (exit 97 skip, or exit 96 under TERM_VALIDATION_STRICT) so an EBI blip cannot
-    # jam the merge queue; every other case passes through unchanged, so the grep
-    # below still classifies ❌ ERROR / NCBITaxon mismatch (blocking) vs advisory
-    # ⚠️ WARN (validate-data exits 1 for both). See the script header.
+    # jam the merge queue. term_severity then applies the one term-validation
+    # severity policy every gating recipe shares (docs/term_validation_severity.md):
+    # LTV errors and NCBITaxon label mismatches block, GO label drift is advisory.
     out=$(scripts/term_validate.sh validate-data {{files}} -s {{schema_path}} -t PredictionReview --labels -c {{oak_config}} 2>&1)
     rc=$?
-    echo "$out"
-    if [ "$rc" -eq 97 ]; then
-        echo "::warning::Ontology service unavailable; prediction term validation skipped (not a data error)."
-    elif [ "$rc" -eq 96 ]; then
-        echo "✗ Ontology service unavailable during strict term validation (full pass blocks)"
-        exit 1
-    elif [ $rc -ne 0 ] && echo "$out" | grep -qE "❌[[:space:]]*ERROR|Traceback|Label mismatch for '?NCBITaxon:"; then
-        exit 1
-    fi
+    printf '%s\n' "$out"
+    printf '%s\n' "$out" | uv run python -m ai_gene_review.validation.term_severity --returncode "$rc" --what "prediction term validation" || exit 1
     uv run validate-goa-support {{files}}
 
 # Reference validation for all gene review files
@@ -1448,15 +1441,26 @@ test-examples:
                 echo "  ✗ $name (ontology service unavailable, strict)"; errors+=("VALID $name: service unavailable (strict)"); fail=$((fail + 1)); continue
             fi
             trc=0
-            scripts/term_validate.sh validate-data "$f" -s {{schema_path}} -t GeneReview --labels -c {{oak_config}} > /dev/null 2>&1 || trc=$?
+            tout="$(scripts/term_validate.sh validate-data "$f" -s {{schema_path}} -t GeneReview --labels -c {{oak_config}} 2>&1)" || trc=$?
             if [ "$trc" -eq 97 ]; then
                 svc_state=skip
                 echo "  ⊘ $name (term check skipped: ontology service unavailable)"; skipped=$((skipped + 1)); continue
             elif [ "$trc" -eq 96 ]; then
                 svc_state=fail
                 echo "  ✗ $name (ontology service unavailable, strict)"; errors+=("VALID $name: service unavailable (strict)"); fail=$((fail + 1)); continue
-            elif [ "$trc" -ne 0 ]; then
-                ok=false
+            else
+                # The valid half asks whether a good fixture passes, so it is a
+                # gate like validate-all/-changed/-families and judges findings
+                # by the shared policy (term_severity; docs/term_validation_severity.md).
+                # LTV exits 1 for a warning-only run, so blocking on the exit code
+                # here made GO label drift fail `just test-examples` on every
+                # merge_group -- the #8825 symptom in a third recipe. The invalid
+                # loop below still counts any finding: it asks whether LTV detects
+                # the defect, not whether CI should block on it.
+                sev_out="$(printf '%s\n' "$tout" | uv run python -m ai_gene_review.validation.term_severity --returncode "$trc" --what "term validation" 2>&1)" || {
+                    ok=false
+                    printf '%s\n' "$sev_out" | sed 's/^/      /'
+                }
             fi
         fi
         if $ok; then
@@ -1739,33 +1743,20 @@ validate-all:
     uv run python -m ai_gene_review.validation.schema_batch --schema {{schema_path}} --target-class GeneReview genes/*/*/*-ai-review.yaml || exit_code=1
     echo ""
     echo "Term validation (batch, errors block; GO label-mismatch warnings advisory)..."
-    # Enum-membership / not-found errors (❌ ERROR) are fatal; GO label-mismatch
-    # warnings (⚠️ WARN) are advisory because GOA/release label lag is expected and
-    # bidirectional. NCBITaxon label mismatches on the bound taxon slot are fatal:
-    # NCBITaxon labels have no such lag. Use just validate-terms for a fully strict check.
+    # The policy is ai_gene_review.validation.term_severity, shared with every
+    # other gating recipe and with `ai-gene-review validate --terms`
+    # (docs/term_validation_severity.md): LTV errors (❌ ERROR: unknown id, wrong
+    # branch) and NCBITaxon label mismatches block; GO label-mismatch warnings are
+    # advisory, because GO labels lag between releases, the OAK build and GOA.
+    # Use just validate-terms for a fully strict check.
     # scripts/term_validate.sh normalizes a transient ontology-service outage so
     # an EBI blip cannot jam the merge queue (exit 97 = skip), while the weekly /
     # manual full pass runs with TERM_VALIDATION_STRICT set so an outage blocks
-    # (exit 96) and the unverified terms are caught once the service is back. All
-    # other cases pass through, so the grep still classifies ❌ ERROR / NCBITaxon
-    # mismatch (blocking) vs advisory ⚠️ WARN. See the script header.
+    # (exit 96) and the unverified terms are caught once the service is back.
     term_out="$(scripts/term_validate.sh validate-data genes/*/*/*-ai-review.yaml -s {{schema_path}} -t GeneReview --labels -c {{oak_config}} 2>&1)"
     term_rc=$?
     printf '%s\n' "$term_out"
-    if [ "$term_rc" -eq 97 ]; then
-        echo "::warning::Ontology service unavailable; term validation skipped (not a data error)."
-    elif [ "$term_rc" -eq 96 ]; then
-        echo "✗ Ontology service unavailable during strict term validation (full pass blocks)"
-        exit_code=1
-    elif printf '%s\n' "$term_out" | grep -qE "❌[[:space:]]*ERROR|Traceback"; then
-        echo "✗ Term validation found errors (see above)"
-        exit_code=1
-    elif printf '%s\n' "$term_out" | grep -qE "Label mismatch for '?NCBITaxon:"; then
-        echo "✗ Term validation found taxon labels that do not match NCBITaxon (see above)"
-        exit_code=1
-    else
-        echo "✓ Term validation: no errors (label warnings, if any, are advisory)"
-    fi
+    printf '%s\n' "$term_out" | uv run python -m ai_gene_review.validation.term_severity --returncode "$term_rc" --what "term validation" || exit_code=1
     echo ""
     echo "Reference validation (batch; errors block, advisory warnings allowed)..."
     # One linkml-reference-validator process over all files (schema parsed once),
@@ -3352,20 +3343,17 @@ validate-families *files: ensure-panther-members
     echo "Validating GO term ids and labels (batch)..."
     # Via scripts/term_validate.sh so a transient ontology-service outage does
     # not block (exit 97 skip); the weekly/manual pass runs TERM_VALIDATION_STRICT
-    # and an outage blocks (exit 96). Any real validator error (exit 1) still sets
-    # rc=1. An EBI blip here otherwise jams the merge queue (runs every merge_group).
-    scripts/term_validate.sh validate-data "${files[@]}" \
+    # and an outage blocks (exit 96). An EBI blip here otherwise jams the merge
+    # queue (runs every merge_group). The findings are judged by the same policy
+    # as gene reviews (term_severity; docs/term_validation_severity.md): LTV errors
+    # block, GO label drift is advisory. This recipe used to block on any nonzero
+    # LTV exit, which made a drifted GO label fatal here and advisory for genes (#8825).
+    tout="$(scripts/term_validate.sh validate-data "${files[@]}" \
         -s src/ai_gene_review/schema/family_review.yaml \
-        -t FamilyReview --labels -c conf/oak_config.yaml
+        -t FamilyReview --labels -c conf/oak_config.yaml 2>&1)"
     trc=$?
-    if [ "$trc" -eq 97 ]; then
-        echo "::warning::Ontology service unavailable; family term validation skipped (not a data error)."
-    elif [ "$trc" -eq 96 ]; then
-        echo "✗ Ontology service unavailable during strict family term validation (full pass blocks)"
-        rc=1
-    elif [ "$trc" -ne 0 ]; then
-        rc=1
-    fi
+    printf '%s\n' "$tout"
+    printf '%s\n' "$tout" | uv run python -m ai_gene_review.validation.term_severity --returncode "$trc" --what "family term validation" || rc=1
     echo "Validating supporting_text quotes against cached publications..."
     # One multi-file call (schema parsed once); same wrapper and config as gene reviews.
     scripts/run_reference_validator.sh validate data "${files[@]}" \

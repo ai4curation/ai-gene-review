@@ -15,7 +15,8 @@ LTV reports into:
   offline``;
 * **label mismatches**: the cached label differs from the file's label. Offline,
   this cannot tell a stale cache from a wrong label in the file. They are split
-  by CI's own policy (``BLOCKING_LABEL_MISMATCH`` in ``cli.py``): an NCBITaxon
+  by CI's own policy (``label_mismatch_blocks`` in
+  ``ai_gene_review.validation.term_severity``): an NCBITaxon
   mismatch blocks CI, while a GO mismatch is advisory, because GO labels lag
   between GOA and GO releases. A large advisory count usually means the cached
   GO labels need refreshing, not that reviews need editing;
@@ -78,7 +79,12 @@ from pathlib import Path
 
 import yaml
 
-from ai_gene_review.cli import BLOCKING_LABEL_MISMATCH, _tool_command
+from ai_gene_review.cli import _tool_command
+from ai_gene_review.validation.term_severity import (
+    FILE_HEADER,
+    FINDING_LINE,
+    label_mismatch_blocks,
+)
 
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 GENE_SCHEMA = Path("src/ai_gene_review/schema/gene_review.yaml")
@@ -94,14 +100,8 @@ ENUM_MISS = re.compile(
     r"Cannot validate '(?P<curie>[^']+)' against dynamic enum '(?P<enum>[^']+)' offline"
 )
 LABEL_MISMATCH = re.compile(r"Label mismatch for '(?P<curie>[^']+)'")
-FILE_HEADER = re.compile(
-    r"^(?:❌|✅) (?P<name>\S+\.ya?ml)(?: - (?P<issues>\d+) issue\(s\):)?\s*$"
-)
 SINGLE_FILE_RESULT = re.compile(
     r"^(?:✅ Validation passed|❌ Validation failed(?: with (?P<issues>\d+) issue\(s\):)?)"
-)
-FINDING_LINE = re.compile(
-    r"^\s*(?:❌ (?P<error>ERROR)|⚠️\s+(?P<warn>WARN)): (?P<message>.+)$"
 )
 # Same alternatives as scripts/term_validate.sh, which documents LTV's outage contract.
 OUTAGE_BANNER = re.compile(
@@ -313,12 +313,12 @@ class CoverageReport:
             "blocking_label_mismatches": [
                 {"file": path, "message": message}
                 for path, message in sorted(self.label_mismatches)
-                if BLOCKING_LABEL_MISMATCH.search(message)
+                if label_mismatch_blocks(message)
             ],
             "advisory_label_mismatches": [
                 {"file": path, "message": message}
                 for path, message in sorted(self.label_mismatches)
-                if not BLOCKING_LABEL_MISMATCH.search(message)
+                if not label_mismatch_blocks(message)
             ],
             "other_findings": [
                 {"file": path, "severity": severity, "message": message}
@@ -344,8 +344,7 @@ class CoverageReport:
     def blocking_mismatch_count(self) -> int:
         """Count label mismatches that CI treats as errors."""
         return sum(
-            bool(BLOCKING_LABEL_MISMATCH.search(message))
-            for _, message in self.label_mismatches
+            label_mismatch_blocks(message) for _, message in self.label_mismatches
         )
 
 

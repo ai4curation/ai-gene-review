@@ -107,19 +107,20 @@ def test_run_term_validator_outage_is_visible_and_nonblocking(tmp_path):
     `ai-gene-review validate --terms` runs run_term_validator.sh under
     subprocess.run(capture_output=True), so a stderr-only ::warning:: is
     swallowed and the skip would be a silent green. The stdout WARN line is what
-    cli.py's _warning_lines matches, turning the skip into a visible, advisory
-    (non-blocking) validation warning.
+    the shared severity policy (term_severity) reads as an advisory finding,
+    turning the skip into a visible, non-blocking validation warning.
     """
+    from ai_gene_review.validation.term_severity import judge
+
     if shutil.which("bash") is None:
         pytest.skip("bash is not available")
     result = _run_helper(tmp_path, simulate="outage", strict=False,
                          script=RUN_TERM_VALIDATOR)
     assert result.returncode == 0, result.stdout + result.stderr
-    # cli.py:_warning_lines matches a line with "WARN" or "⚠" on stdout.
-    assert any(("WARN" in line) or ("⚠" in line)
-               for line in result.stdout.splitlines()), result.stdout
-    # Must not look like the blocking NCBITaxon label-mismatch warning.
-    assert "Label mismatch for" not in result.stdout, result.stdout
+    verdict = judge(result.stdout, result.returncode)
+    assert not verdict.blocks, result.stdout
+    assert any("ontology service unavailable" in f.message
+               for f in verdict.advisory), result.stdout
 
 
 def test_run_term_validator_strict_outage_blocks(tmp_path):
