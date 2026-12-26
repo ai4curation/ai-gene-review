@@ -289,6 +289,7 @@ def test_extract_annotation_case_rejects_new_rows(
 def test_rubric_includes_mandatory_policy_carve_outs() -> None:
     assert "GO_REF:0000015" in ANNOTATION_ACTION_INSTRUCTION
     assert "GO:0005739" in ANNOTATION_ACTION_INSTRUCTION
+    assert "GO:0005768" in ANNOTATION_ACTION_INSTRUCTION
     assert "negated: true" in ANNOTATION_ACTION_INSTRUCTION
 
 

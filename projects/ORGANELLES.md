@@ -138,8 +138,11 @@ not findings.
 
 Decided 2026-10-16, revised 2026-10-18 (add the sub-compartment alongside the
 root rather than substituting it). It applies to the first-pass organelles (mitochondrion, ER,
-Golgi apparatus, peroxisome, lysosome); the nucleus, the series organelles and
-plastids come later.
+Golgi apparatus, peroxisome, lysosome) and, from 2026-11-23, the endosome (rule 11); the
+nucleus, the other series organelles and plastids come later. Reviews merged before an
+organelle joined the policy are not retroactively defective: a root row `MODIFY`ed to a
+sub-compartment or marked `TOO_GENERAL` under the generic rule changes only when its
+review is revisited.
 
 1. **The root organelle term is informative. Never use `TOO_GENERAL` for it.**
    Knowing that a protein is in the mitochondrion is a real claim even when a
@@ -423,8 +426,8 @@ plastids come later.
     added beside it as a `NEW` row only on two independent unperturbed lines. Rules 7-10
     apply; these points are specific to the endosome.
     - **Markers.** Stage lines are EEA1, RAB5 or APPL1 (early); RAB7, LBPA, CD63, RAB9 or
-      M6PR (late or multivesicular); RAB11, RAB4 or internalised transferrin at a stated
-      recycling chase (recycling). LAMP1 and LAMP2 do not separate late endosome from
+      M6PR (late or multivesicular); RAB11 or internalised transferrin at a stated
+      recycling chase (recycling); RAB4 alone chooses no stage (see below). LAMP1 and LAMP2 do not separate late endosome from
       lysosome (rule 10). An internalised tracer (transferrin, EGF, BSA-gold, dextran) is an
       endosome marker here, unlike for the lysosome where it traces the cargo, but a stage
       line only with a chase time and a stage marker. A broad marker such as GFP-RhoB that
@@ -543,9 +546,9 @@ plastids come later.
     - **`core_functions` with no root row.** Naming `GO:0005768` in `core_functions` warns
       unless an accepted row, a `NEW` row or a `MODIFY` replacement carries it, and is an
       error if the core function also lacks `supported_by`; a non-core root row does not
-      silence it. A `NEW` root row would be an ancestor of kept stage rows,
-      so a gene whose stage rows are all non-core is left with no endosome location there
-      (RUBCN). Whether to name the root in that case, and how, is open.
+      silence it. A `NEW` root row would be an ancestor of kept stage rows, so a gene whose
+      stage rows are all non-core is left with no endosome location there (RUBCN). Whether
+      to name the root in that case, and how, is open.
 
 ## Survey under this policy
 
@@ -681,13 +684,17 @@ From the 2026-10-18 run, mitochondrion only, leaving out REMOVEd rows:
         genes have an endosome row, 74 already with a stage or sub-compartment); the
         maintainer extended CLAUDE.md's root-organelle exception to the endosome first
   - [x] Endosome rule written as rule 11 (2026-11-23)
-  - [ ] Propose CLAUDE.md wording that adds the endosome to the root-organelle
+  - [x] Propose CLAUDE.md wording that adds the endosome to the root-organelle
         exception (the maintainer decision is recorded in rule 11; CLAUDE.md still
         lists the endosome as not covered, so a reviewer reading CLAUDE.md alone would
         MODIFY an endosome root row). Endosome batch 2 went ahead on the brief, which
-        carried the decision; the wording is still owed
-  - [ ] Add GO:0005768 to FIRST_PASS in `ORGANELLES/scripts/root_organelle_usage.py` so
-        the red-flags page lists endosome rows, ahead of the 74-gene sweep
+        carried the decision. Done 2026-12-22: CLAUDE.md now lists `GO:0005768` with the
+        five roots and summarises rule 11 in one bullet
+  - [x] Add GO:0005768 to FIRST_PASS in `ORGANELLES/scripts/root_organelle_usage.py` so
+        the red-flags page lists endosome rows, ahead of the 74-gene sweep. Done
+        2026-12-22: the regenerated page lists 202 endosome rows from synthesis
+        evidence; 73 of those rows are on genes the review gives no stage, membrane or
+        lumen row
   - [x] Endosome batch 2 (2026-11-28, #7268; review follow-ups in #7306): the 5
         stage-row genes (BACE1, GRIN2B, RUBCN, RAB9A, UVRAG) and the 8 root-only
         direct-evidence genes (ACE, AVPR1A, CBLIF, EZR, GIGYF2, IL15, LRBA, RHOA); no NEW
