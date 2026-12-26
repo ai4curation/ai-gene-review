@@ -1,0 +1,11 @@
+# Comparing KT2440 EF-Ts with the assayed proteins
+
+KT2440 Tsf (Q88MH9) shares 226 identities across 287 aligned residue pairs with PAO1 Tsf (O82851), and 163 across 283 pairs with E. coli K-12 Tsf (P0A6P1). These comparisons cover all 287 KT2440 residues with the 289-residue PAO1 protein and all 283 residues of the K-12 protein. The three reviewed proteins carry the EF-Ts signatures IPR001816, IPR014039 and IPR018101 and belong to PTHR11741:SF0. The PAO1 protein is also the PA3655 leaf used to annotate KT2440 by TreeGrafter. [KT2440, entry 123](https://rest.uniprot.org/unisave/Q88MH9?versions=123&format=txt) · [PAO1, entry 140](https://rest.uniprot.org/unisave/O82851?versions=140&format=txt) · [K-12, entry 169](https://rest.uniprot.org/unisave/P0A6P1?versions=169&format=txt)
+
+To reproduce the two global alignments, save the versioned PAO1 and K-12 UniSave flat files as `O82851.txt` and `P0A6P1.txt`. Run `uv run --script compare_tsf.py O82851.txt P0A6P1.txt` or use Python with Biopython 1.85. The script reads the KT2440 sequence from the gene folder, scores the first optimal global alignment with BLOSUM62, gap opening −10 and extension −0.5, and counts identity across aligned residue pairs.
+
+Ishihama et al. identified endogenous EF-Ts in the cytosolic fraction of E. coli MC4100. Supplementary Table S2, Sheet1 row 17, reports 69 observed parent ions for EFTS_ECOLI. P02997 is a secondary accession on P0A6P1. The accompanying TSV contains the first four columns of that row. [Primary study](https://pubmed.ncbi.nlm.nih.gov/18304323/) · [Table S2](https://pmc-oa-opendata.s3.amazonaws.com/PMC2292177.1/1471-2164-9-102-S2.xls)
+
+The published KT2440 fitness matrix contains 4,732 locus rows across 332 experiments. Its locusId column has no PP_1592 entry. The matrix therefore provides no disruption phenotype for this locus. [Primary study](https://pubmed.ncbi.nlm.nih.gov/38323821/) · [Matrix revision](https://github.com/fModules/putida-code/blob/f68ee007573255e9ef2fc63385037a79620d983d/data/raw_data/rb_tn_Seq_332.csv)
+
+To reproduce the matrix dimensions and locus lookup, add `--fitness rb_tn_Seq_332.csv` to the alignment command above using the linked revision. The script checks the `locusId` column for an exact match to PP_1592.
