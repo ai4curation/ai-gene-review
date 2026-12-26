@@ -77,11 +77,19 @@ two additions.
 The previous review marked `GO:0048038` quinone binding MODIFY → `GO:0070968`
 pyrroloquinoline quinone binding. That is wrong twice over:
 
-- **Structurally.** Checked in the GO sqlite snapshot: `GO:0070968` is a subclass of
-  carboxylic acid binding, small molecule binding and heterocyclic compound binding — it
-  is **not** under `GO:0048038`, whose `RO:0004009` participant is CHEBI:132124
-  (1,4-benzoquinones). The change would have been a lateral substitution presented as a
-  refinement.
+- **Structurally.** Checked in **two independently obtained copies of the ontology,
+  which agree**: the GO sqlite snapshot `/root/.data/oaklib/go.db` (fetched 2026-12-25)
+  and `go-basic.obo` `data-version: releases/2026-07-26`, fetched directly from
+  `purl.obolibrary.org` by this session and parsed with a control. `GO:0070968` has
+  exactly two named parents, `GO:0031406` carboxylic acid binding and `GO:1901363`
+  heterocyclic compound binding, and is **not** under `GO:0048038`, whose `RO:0004009`
+  participant is CHEBI:132124 (1,4-benzoquinones). **The control passes**: the same
+  parse returns `GO:0048038` for `GO:0048039` ubiquinone binding, so the negative is
+  not a malformed query. The placement is deliberate rather than an ontology gap — PQQ
+  carries three carboxylates, which is why UniProt cites it as CHEBI:58442
+  "pyrroloquinoline quinone(3-)", so GO classifies it by those and by its heterocyclic
+  core rather than by its quinone moiety. The change would have been a lateral
+  substitution presented as a refinement.
 - **Biologically.** Gcd binds two chemically distinct quinones at two different sites.
   PQQ is the prosthetic group; **ubiquinone is the electron acceptor it reduces**, and
   ubiquinone is a 1,4-benzoquinone. The acceptor is explicit in the GO definition of the
@@ -140,3 +148,52 @@ firmly their substrates are asserted.
 
 All four GOA rows are IEA (combined-IEA with EC:1.1.5.2|PANTHER:PTN002427004, and three
 InterPro2GO). `just phylo` has nothing to extract here.
+
+### 6. Why the quinone row stops at `GO:0048038` and is not refined to `GO:0048039`
+
+Raised in review of PR #9820: `GO:0048039` ubiquinone binding is a live, direct child of
+`GO:0048038` (confirmed in the GO snapshot), so the silence needed answering either way.
+One comparator the review offered does not hold up: `genes/PSEPK/nuoM` does carry a
+`GO:0048039` row, but its review marks it **MARK_AS_OVER_ANNOTATED**
+(`nuoM-notes.md:33`), so it is not corpus endorsement of the term. The real precedent is
+the external one `genes/GLUOX/gdh` cites - *E. coli* Gcd P15877 carrying `GO:0048039` by
+IDA in QuickGO - which is a direct measurement, exactly the kind of evidence this row
+lacks. The
+refinement is declined, for two reasons now stated in the row's own `reason`:
+
+- **This row's evidence cannot pick the site.** The IEA comes from InterPro2GO via
+  `IPR017511` "PQQ-dependent membrane bound dehydrogenase" — verified in
+  `rules/arba/_interpro2go.txt:18224`, the same signature that produced this entry's
+  `GO:0016614` (18223) and `GO:0016020` (18225) rows. A signature named for its PQQ
+  dependence names no electron acceptor, and Gcd has two quinone sites, so the mapping
+  cannot be read as asserting the ubiquinone one. Under the 2026-11-14 ruling MODIFY
+  needs this row's own evidence for the deeper term, and this row has none.
+- **It would be redundant, not additive.** The parent is retained here for the PQQ
+  prosthetic group. Asserting a descendant of a term the gene already carries adds no
+  coverage — the same redundancy bar CLAUDE.md sets for `NEW`. That is why `GO:0070968`
+  was added as a separate row and `GO:0048039` was not: `GO:0070968` is *not* under
+  `GO:0048038`, so it is a genuinely new claim, whereas `GO:0048039` is not.
+
+**No primary record carries the ubiquinone acceptor for this entry**, which is why
+provider research is cited for it. Checked: `gcd-uniprot.txt` has no ubiquinone statement
+at all — its only `CC` lines are a COFACTOR naming PQQ and a SIMILARITY line, both
+`{ECO:0000256|ARBA:...}` and so unvetted by policy, and its sole ubiquinone mention is a
+`DR GO` cross-reference, which policy excludes outright. None of the four cached
+publications (PMID:27287323, PMID:20581202, PMID:23392768, PMID:17483213) states the
+acceptor either; all are abstract-only on this point. The falcon report is therefore the
+best available source, not a shortcut past a better one.
+
+Ubiquinone binding is nevertheless true of this protein, and the acceptor is now cited on
+the row [file:PSEPK/gcd/gcd-deep-research-falcon.md "The physiological acceptor is
+**ubiquinone** (Q/UQ), a lipid-soluble redox carrier in the inner membrane"]. If GO or a
+curator wants the acceptor site machine-readable, the place for it is an IDA/IC row on a
+direct measurement of quinone reduction, not a refinement of this signature-derived row.
+
+### Follow-up, out of this PR's slice: `genes/GLUOX/gdh`
+
+`genes/GLUOX/gdh/gdh-ai-review.yaml` (around lines 285-293) describes `GO:0070968` as
+"The specific descendant ... of GO:0048038" and closes "The ortholog review
+genes/PSEPK/gcd makes the same refinement". Both halves are falsified by this review: the
+subsumption does not hold (checked above), and gcd no longer makes that refinement. That
+file is owned by another slice and is deliberately **not** edited here. Recorded for a
+follow-up pass; no issue opened.
