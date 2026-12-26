@@ -2,7 +2,7 @@
 
 ## Ancestral structural role
 
-The animal and plant proteins form part of the mitochondrial large-subunit central protuberance. In humans, mL40 contacts the embedded valine tRNA. [PMID:38769321](https://pubmed.ncbi.nlm.nih.gov/38769321/) — “In the structure, ψ39 of tRNAVal contributes to the conformation of the anticodon arm, which contacts uL18m, mL38, mL40 and mL48 (Fig.”
+The animal and plant proteins form part of the mitochondrial large-subunit central protuberance. In humans, mL40 contacts the embedded valine tRNA. [PMID:38769321](https://pubmed.ncbi.nlm.nih.gov/38769321/) — “In the structure, ψ39 of tRNAVal contributes to the conformation of the anticodon arm, which contacts uL18m, mL38, mL40 and mL48 (Fig. 3a).”
 
 In 6XYW the experimental plant material was cauliflower, and the protein modeled as chain AF maps to Arabidopsis At4g05400 (Q9M0V5, SF2). Its 118-nt RNA partner aligns to the mitochondrial Brassica oleracea 5S gene with 117 identical nucleotides, one mismatch and a single gap. In the structure Arg183 contacts RNA chain 3 G57 at 2.23 Å. [PMID:32251374](https://pubmed.ncbi.nlm.nih.gov/32251374/) — “Here, we present a cryo-electron microscopy study of the plant 78S mitoribosome from cauliflower at near-atomic resolution.” [PMID:32251374](https://pubmed.ncbi.nlm.nih.gov/32251374/) — “In contrast to animals and trypanosomatids, plant mitoribosomes have unusually expanded ribosomal RNAs and have conserved the short 5S rRNA, which is usually missing in mitoribosomes11.”
 
