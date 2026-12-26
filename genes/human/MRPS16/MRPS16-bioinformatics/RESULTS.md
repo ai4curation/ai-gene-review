@@ -29,3 +29,7 @@ b=genes/human/MRPS16/MRPS16-bioinformatics
 python "$b/family.py" > family.txt
 python "$b/records.py" > records.tsv
 ```
+
+## Matrix localization
+
+The human MitoCarta3.0 inventory assigns Q9Y3D3 to the matrix. Its evidence column includes matrix-directed APEX. To reproduce the row and workbook hash, run `python genes/human/MRPS16/MRPS16-bioinformatics/mitocarta.py human.mitocarta3.0.xls` with xlrd. [Extracted row](mitocarta.tsv) · [Human MitoCarta3.0 workbook](https://sites.broadinstitute.org/files/mitocarta/files/documents/human.mitocarta3.0.xls)
