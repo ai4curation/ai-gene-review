@@ -17,3 +17,9 @@ Crowther et al. pair the entries “Adenylosuccinate lyase (P. vivax)” and “
 ## Family placement and candidate PAINT request
 
 PANTHER 19.0 has no PTHR11846 leaf for A5K2F3. The Sal-1 TreeGrafter WITH/FROM identifier PTN000932081 resolves to the *P. falciparum* Q8IDF6 leaf, AN175. The August 2026 annotation export lists GO:0004019, GO:0005737, GO:0044208 and GO:0046040 at that leaf. The family PAINT slice records each term as an IBD at the ancestral node PTN000217844. For a future Sal-1 reference leaf, check transmission of the ligase, IMP metabolism and AMP branch annotations from that node. Cytoplasm is a broad prediction. I found no direct localization in the studies cited here. [3D7 donor placement](../../PLAF7/Adss/Adss-phylo.yaml) · [Family PAINT assertions](../../../interpro/panther/PTHR11846/PTHR11846-paint.tsv) · [TreeGrafter download](https://data.pantherdb.org/ftp/downloads/paint/19.0/2026-08-28/PAINT_TreeGrafter_Annotations_TOTAL.txt.gz)
+
+## Evidence limits
+
+HAMAP MF_03125 predicts binding sites for GTP, IMP and magnesium and the acid/base pair at positions 26 and 54 in Sal-1. PAINT's AMP-biosynthesis seeds are mouse, human and fission yeast. Its IMP-metabolism seeds are two rat proteins. The reaction conserved in the parasite ortholog supports both process assignments. [Sal-1 features](PVX_114710-uniprot.txt) · [Family seed list](../../../interpro/panther/PTHR11846/PTHR11846-paint.tsv)
+
+The Falcon and Perplexity research providers lacked credentials in this workspace. The primary papers and database records cited above were checked directly.
