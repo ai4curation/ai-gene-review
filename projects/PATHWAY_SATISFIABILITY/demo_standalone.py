@@ -105,6 +105,8 @@ def _():
         family_ids: tuple[str, ...] = ()
         #: Domain ids of the participant selector (``domain`` and ``required_domain``).
         domain_ids: tuple[str, ...] = ()
+        #: PANTHER tree nodes (``family.clade_nodes``) whose descendants the selector means.
+        clade_node_ids: tuple[str, ...] = ()
 
         @property
         def gene_symbols(self) -> tuple[str, ...]:
@@ -241,6 +243,7 @@ def _():
             function_ids=function_ids,
             family_ids=family_ids,
             domain_ids=domain_ids,
+            clade_node_ids=_term_ids([(node or {}).get("term") for node in as_list(family.get("clade_nodes"))]),
         )
 
 

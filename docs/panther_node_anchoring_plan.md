@@ -95,7 +95,7 @@ occurrences under `modules/`): 1,771 SF, 1,567 family, 1,231 PTN.
 | Item | Change | Status |
 |---|---|---|
 | 1.1 | Guidance: one line in the PANTHER section of `CLAUDE.md`. | Done |
-| 1.2 | `clade_nodes` slot on `FamilyDescriptor`, meaning "the clade rooted at this PTN", with no claim that a function arose there. Validated against the release-matched tree: the node is in the declared family and the representative members are below it. No IBD needed. | Deferred until a module needs it |
+| 1.2 | `clade_nodes` slot on `FamilyDescriptor`, meaning "the clade rooted at this PTN", with no claim that a function arose there. Validated against the release-matched tree: the node is in the declared family and the representative members are below it. No IBD needed. | Done (2026-12-24): `CladeNodeDescriptor`, checked by `validation/module_clade_nodes.py`; first used in `modules/bacterial_flagellar_assembly_export.yaml`. The PANTHER API already serves release 20, so with the pin at 19 the tree is refused and the check only warns until Phase 2. |
 | 1.3 | Tool mapping each SF to the PTN at its root. | Deferred; only needed if anchors are converted |
 
 If 1.3 is ever needed after the switch, the version 19 mapping can be rebuilt from
