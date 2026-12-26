@@ -12,3 +12,10 @@ Supplementary-table provenance and exact target rows are in `../ASP2/ASP2-source
 ## PR #5568 follow-up, 2026-10-26
 
 Repaired authored citation spacing and fused numeric prose while preserving original annotation payloads, every action, raw UniProt/GOA records and all existing supporting quotations. Source-cited passages in notes were protected from rewriting. Replaced the shared generic question/experiment with tests of this exact protein and its unresolved compartment assignments.
+
+## PANTHER 19.0 IBA propagation audit, 2026-12-23
+
+- Generated `ASN2-phylo.yaml` (`PTHR11772`, `ASN2` leaf `PTN000206508` in `PTHR11772:SF2`, 21 steps and 3 duplications below LUCA root `PTN000206334`, 20 steps below Archaea-Eukaryota node `PTN000206335`).
+- `GO:0004066` (`asparagine synthase (glutamine-hydrolyzing) activity`, `ACCEPT`, `NO_FAILURE_CORE`): 6/6 seeds resolved across both branches of `PTN000206334` (`target_in_seed_clade: true`), nearest `SGD:S000006349` (55% identity over 519 aligned columns) and *E. coli* `asnB` `UniProtKB:P22106` (59% identity over 533 columns).
+- `GO:0005829` (`cytosol`, `ACCEPT`, `NO_FAILURE_CORE`): 2/2 mammalian seeds (`UniProtKB:P08243`, `MGI:MGI:1350929`) cluster in Euarchontoglires (`PTN000206411`, 15 steps below `PTN000206335`, `target_in_seed_clade: false`), 42–43% identical to `ASN2` over 515–517 columns; cytosolic localization holds on *Arabidopsis* cytosolic proteomics (`PMID:25293756`), `ASN2-uniprot.txt` (`FT CHAIN 2..578` with no `TRANSIT` or `SIGNAL` feature), and the family review's note that human ASNS is cytosolic, yeast enzymes are not mitochondrial and are probably cytosolic, and no family member is known to be organellar (`PTHR11772-review.yaml`).
+- `GO:0070981` (`L-asparagine biosynthetic process`, `ACCEPT`, `NO_FAILURE_CORE`): 8/8 seeds resolved across both branches of `PTN000206334` (`target_in_seed_clade: true`), including paralog `AGI_LocusCode:AT3G47340` (*Arabidopsis* `ASN1`, 79% identity over 535 columns).
