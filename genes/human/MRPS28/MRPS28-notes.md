@@ -18,7 +18,7 @@ The nearest bS1m atom to the modeled mRNA in 7QI4 is 26.21 Å away. The model an
 
 The 2000 survey describes six classes of mammalian small-subunit proteins. “Mammalian mitochondrial small subunit ribosomal proteins from six different classes of ribosomal proteins were identified.” [PMID:10938081](https://pubmed.ncbi.nlm.nih.gov/10938081/) The 2001 survey’s Table I pairs bovine P82928 with human Q9Y2Q9 under MRP-S35. Table IV, protein and species accessions — `MRP-S35 Q9Y2Q9 (NP_054737) AAF57671 CAA21611`. [PMID:11279123](https://pubmed.ncbi.nlm.nih.gov/11279123/) These accessions distinguish modern MRPS28 from modern MRPS35. The later study and human cryo-EM support retaining the small-subunit annotation and checking its original reference.
 
-The original survey also reports human cDNA assembly and homologs in both fly and worm. “The peptide sequences obtained were used to screen human expressed sequence tag data bases, and complete consensus cDNAs were assembled.” “Homologs of two human mitochondrial proteins not found in prokaryotes were observed in the genomes of Drosophila melanogaster and Caenorhabditis elegans.” [PMID:10938081](https://pubmed.ncbi.nlm.nih.gov/10938081/) Two proteins fit the reported distribution. The TAS entry is dated 21 August 2001, so either paper could have been available to the curator. [GOA record](MRPS28-goa.tsv)
+The TAS row cites the 2000 survey and is dated 21 August 2001. Both studies had appeared by then, so the curator could have intended the earlier citation. The explicit human accession in the 2001 tables is the reason to ask which reference was intended. [GOA record](MRPS28-goa.tsv)
 
 ## Organelle and membrane
 
