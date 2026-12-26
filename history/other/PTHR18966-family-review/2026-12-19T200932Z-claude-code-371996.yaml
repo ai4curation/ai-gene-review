@@ -1,0 +1,39 @@
+history_version: 1
+target:
+  kind: other
+  slug: PTHR18966-family-review
+  path: interpro/panther/PTHR18966/PTHR18966-review.yaml
+session:
+  id: 2026-12-19T200932Z-claude-code-371996
+  timestamp: '2026-12-19T20:09:32Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+    reasoning_effort: high
+links:
+  issues: []
+  prs:
+  - https://github.com/ai4curation/ai-gene-review/pull/8929
+  urls: []
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - node_assessments
+  - notes
+  summary: Fix clade scope wording, paint_snapshot dates and a GO label written from
+    memory
+  details: |
+    Third pass on PR #8929, addressing the re-review of 0f83066. Three mechanical defects, all verified against primary sources before changing anything.
+
+    1. Clade scope overstated. The new NEEDS_PRUNING assessment called PTN008567312 'the family's whole cnidarian clade'. It is not. Reading the pinned PANTHER 19.0 tree, PANTHER places 12 Nematostella vectensis leaves in this family: 4 under PTN008567312 (PTHR18966:SF422), 6 in PTHR18966:SF377 and 2 in PTHR18966:SF598, and the latter 8 sit outside PTN001826301 entirely, so they never receive GO:0098839, GO:0008066, GO:1904315, GO:0035249 or GO:0050804. Their GOA rows agree: IBA from PTN000437926 only. The remaining 326 of the 338 entries are not tree leaves at all and receive IEA only. The sentence is exported verbatim to PAINT curators by just export-paint-change-requests, so the overstatement would have travelled. Corrected to 'every cnidarian leaf that descends from this node' in the review, the notes and RESULTS.md, with the eight out-of-clade leaves stated explicitly. The requested action is unaffected. Note the first tree query I ran for this returned 'under AN72? False' for all ten accessions including the four that are under it - the select columns were inverted. Caught by sanity-checking the leaf count against the derived file (576, matching tree-nodes.yaml) before trusting the answer.
+
+    2. paint_snapshot wrong on both GO:0098839 assessments. The field is the PAINT row date copied from the family's paint.tsv. All four assessments carried '20260828', but paint.tsv dates both GO:0098839 rows - the PTN001056293 IRD and the PTN001826301 IBD - '20260529'; only the GO:0015276 and GO:0008066 rows are '20260828'. Nothing validates the field and export_paint_change_requests prints it verbatim as 'PAINT snapshot reviewed', so the upstream request named a date those rows do not have. Both corrected and the export re-checked.
+
+    3. A GO label written from memory, which also misclassified the term. go_annotation_scan.py gave GO:0005234 as 'transmitter-gated monoatomic cation channel activity'. Its real label is 'extracellularly glutamate-gated ion channel activity', confirmed against cache/go/terms.csv and the live ontology service. The ancestry check matters more than the label: GO:0005234 is under GO:0015276 and is not under GO:0005261 or GO:0099094, so it constrains the gating ligand and not the permeant ion, and grouping it with the ion-committed terms was wrong. The script now splits ION_COMMITTED_TERMS (GO:0004971, GO:0004972, GO:0015277, GO:0099094, GO:0005261) from LIGAND_COMMITTED_TERMS (GO:0008066, GO:0004970, GO:0005234), all eight labels re-verified against both sources, and the prose in the review notes, the family notes and RESULTS.md follows the same split. Every count involved is zero, so no conclusion moves.
+
+    Also, from the suggestions: the zero-check no longer rests on exact-id matching over a top-12 view. go_annotation_scan.py now emits all 27 distinct terms present rather than the top 12, and re-queries each committed term with descendant expansion scoped to the 338 accessions. Result: 0 exact and 0 with descendants for all five ion-committed terms. The scaffold claim in the LOSS_SUPPORTED reason - that Nematostella does not assemble a bilaterian postsynaptic density - is no longer asserted as this review's own uncited finding; it is restated as PAINT's judgement, which this review agrees with, with the donor set as the part it can actually check. The Nematostella AKDF current is given as 0.18 +/- 0.17 uA (n = 8) with the authors' own 'relatively small' framing rather than implied to be large.
+
+    Validation after the changes: schema, GO terms, reference validator, quote_check (20/20 verbatim), family_residue_validator (35 pass, 0 fail, 1 unresolved - the live PANTHER API serves release 20 while this repo is pinned to 19.0, so the target-node relation is unchecked there; verified offline instead), and the regenerated change request now shows snapshot 20260529.

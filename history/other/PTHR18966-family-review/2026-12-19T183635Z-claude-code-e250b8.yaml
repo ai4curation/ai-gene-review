@@ -1,0 +1,39 @@
+history_version: 1
+target:
+  kind: other
+  slug: PTHR18966-family-review
+  path: interpro/panther/PTHR18966/PTHR18966-review.yaml
+session:
+  id: 2026-12-19T183635Z-claude-code-e250b8
+  timestamp: '2026-12-19T18:36:35Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+    reasoning_effort: high
+links:
+  issues: []
+  prs:
+  - https://github.com/ai4curation/ai-gene-review/pull/8929
+  urls: []
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - node_assessments
+  - term_assessments
+  - residue_sites
+  - notes
+  summary: Correct a truncated QuickGO count and request the GO:0098839 cnidarian
+    pruning
+  details: |
+    Addresses review feedback on PR #8929. Two substantive changes.
+
+    1. A corrected count, and a committed script for it. The GO half of the analysis had no script: the QuickGO figures were quoted into the review and RESULTS.md from an ad-hoc read. Writing go_annotation_scan.py to make them re-derivable immediately showed the original read was wrong. It had paged QuickGO at the default 200 rows per batch while batches returned up to 360 hits, so it silently undercounted: 1554 annotations over 255 entries with 6 IBA rows, and zero for all eight ion- or glutamate-committed terms. The true figures are 2105 annotations over 319 entries with 40 IBA rows, and GO:0008066 glutamate receptor activity is carried by four members (A7RPU4, A7RLA0, A7SFF8, A7T1G4) by IBA from PTN001826301, not zero. The ion-selectivity conclusion is unchanged - GO:0004970, GO:0004971, GO:0004972, GO:0015277, GO:0099094, GO:0005234 and GO:0005261 really are all zero, and GO:0008066 is ion-agnostic and already assessed SOUND - but the original 'zero for all eight' was a truncation artifact, which is precisely the failure mode CLAUDE.md warns about for negatives. go_annotation_scan.py now paginates to exhaustion, aborts if a batch's row count disagrees with its reported hit count, and exits non-zero if any positive control returns zero. The correction is recorded in the review notes, RESULTS.md and the family notes rather than quietly overwritten.
+
+    2. A PAINT change request the review's own reasoning already implied. The LOSS_SUPPORTED assessment at PTN001056293 argues that the postsynaptic density is a bilaterian structure Nematostella does not assemble, which is an argument about the clade and not about one leaf. Reading the pinned PANTHER 19.0 tree, PTN008567312 is the family's whole cnidarian clade - a duplication node after Eumetazoa before NEMVE with four leaves in one species: A7RPU4 (PTN001056668), A7RLA0 (PTN001056711), A7SFF8 (PTN001056293) and A7T1G4 (PTN002317370). PAINT prunes GO:0098839 on two of them. All four sit in the same subfamily PTHR18966:SF422, so the alternative explanation - that the split is a deliberate subfamily distinction - was checkable and fails. The term does materialise on the other two: QuickGO returns GO:0098839 IBA on exactly A7RPU4 and A7T1G4 and on no other cnidarian member. Added a NEEDS_PRUNING assessment at PTN001826301 for GO:0098839 with paint_action ADD_IRD and target_node_id PANTHER:PTN008567312. The target's placement strictly below the assessed node was verified offline against .cache/panther_release/PANTHER19.0.sqlite; family_residue_validator reports it unresolved rather than confirmed because the live PANTHER API now serves release 20.
+
+    Also corrected and added: the GO:0098839 donor description, which said the donors at PTN001826301 are 'all vertebrate and insect' when the 21 seeds are 10 MGI, 10 RGD and human GRID2 O43424, with no invertebrate donor; a clause on both SUBFAMILY_ONLY term assessments saying the listed subfamilies are those examined rather than a complete partition, so the omissions are not read as a judgement that unlisted members are wrongly annotated; PMID:40610563 now used as support on the pore residue site rather than sitting unused in references; the Nematostella glutamate currents quantified in assessment_reason; a note that 'only terms silent about the permeant ion' is a statement about the MF aspect while the same node also exports GO:0035249 and GO:0050804 to four cnidarian members unassessed. fetch_inputs.sh now uses /stream for the TSV as well as the FASTA, carries the transmembrane and Pfam/InterPro/Gene3D/SUPFAM fields so the architecture claims about A0A7M5V5Q6 are re-derivable, and fails if the two record counts disagree; filter_scan.py aborts rather than KeyError if the input sets differ. The sequence half re-ran unchanged from scratch: 338 entries, 303 with pore coverage, 1 complete filter.
+
+    Not done here: a full_text_request for the AvGluR1 permeability ratios, because family_review.yaml's SupportingText carries only reference_id and supporting_text, so there is nowhere to put one. That is a schema gap to raise separately, not a defect in this review.
