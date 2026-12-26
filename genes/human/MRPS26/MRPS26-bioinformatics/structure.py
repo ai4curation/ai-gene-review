@@ -57,9 +57,11 @@ def contacts(pdb, protein, name, partner):
     pairs = {(atom[:3], partner[j][0][:3]) for atom, xyz in protein for j in tree.query_ball_point(xyz, 4.0)}
     print(f"{pdb} mS26 and {name} have {len(pairs)} distinct residue pairs within 4 Å.")
     if name == "12S rRNA":
-        [(atom, xyz)] = [(atom, xyz) for atom, xyz in protein if atom[1:] == ("ARG", 27, "NH2")]
-        distance, j = tree.query(xyz)
-        print(f"{pdb} mS26 {identity(atom)} to {name} {identity(partner[j][0])}: {distance:.2f} Å.")
+        atom_names = ("NH2", "NE") if pdb == "7QI4" else ("NH2",)
+        for atom_name in atom_names:
+            [(atom, xyz)] = [(a, x) for a, x in protein if a[1:] == ("ARG", 27, atom_name)]
+            distance, j = tree.query(xyz)
+            print(f"{pdb} mS26 {identity(atom)} to {name} {identity(partner[j][0])}: {distance:.2f} Å.")
 
 
 def main():

@@ -1,4 +1,4 @@
-"""Extract the MRPS26 result from the RBPbase human capture workbook."""
+"""Extract the MRPS26 result from the Baltz et al. primary table or the RBPbase human workbook."""
 import argparse
 from hashlib import sha256
 from io import BytesIO
@@ -14,7 +14,21 @@ STUDY = "RBPBASE000000007.1"
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--workbook", type=Path, help="Read a previously downloaded RBPbase workbook")
+    parser.add_argument("--baltz-workbook", type=Path, help="Extract the original Baltz et al. Table S1 instead")
     args = parser.parse_args()
+    if args.baltz_workbook:
+        import xlrd
+
+        raw = args.baltz_workbook.read_bytes()
+        sheet = xlrd.open_workbook(file_contents=raw).sheet_by_name("identified proteins")
+        headers = sheet.row_values(1)
+        columns = [headers.index(field) for field in ("RefSeq", "Offical gene symbol", "Uniprot",
+                                                      "mean log2FC (experiment 1-3)")]
+        [i] = [i for i in range(2, sheet.nrows) if sheet.cell_value(i, columns[2]) == "Q9BYN8"]
+        print("Baltz Table S1 sha256", sha256(raw).hexdigest())
+        print("PMID:22681889 Table S1", sheet.name, f"row {i + 1}",
+              *(f"{headers[j]}={sheet.cell_value(i, j)}" for j in columns), sep="\t")
+        return
     if args.workbook:
         raw = args.workbook.read_bytes()
     else:
