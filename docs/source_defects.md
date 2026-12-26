@@ -59,7 +59,7 @@ should fix, in a form from which a report to that resource can be generated.
 | `requested_change` | no | `REPOINT` (replace with `corrected_value`), `DELETE_VALUE` (drop the value, keep the record), `DELETE_ROW`, `ADD` (add `corrected_value`, which the record lacks), or `CHECK` (the right change depends on information we could not see; the explanation gives the alternatives). |
 | `asserted_value` | yes | What the source says now, as a CURIE (`AGI_LocusCode:AT2G45160`, `PMID:32213638`). For `requested_change: ADD` nothing wrong is asserted, so this names the record that lacks the value (the same CURIE as `record`, e.g. `UniProtKB:Q96PV0` for a missing isoform); group `ADD` rows separately when analysing asserted values. |
 | `corrected_value` / `corrected_label` | no | What it should say, when known. Leave unset when the value is wrong but the right one is unknown. |
-| `cause` | no | `SYMBOL_COLLISION`, `LEGACY_ALIAS`, `IDENTIFIER_TRANSPOSITION`, `SEQUENCE_MISMAPPING`, `CONTAMINANT`, `OVER_PROPAGATION`, `SCOPE_OVER_REACH`, `LABEL_WITHOUT_DEFINITION`, `SPECULATION_AS_ASSERTION`, `PRACTICE_CHANGE`, `ORTHOLOG_TRANSFER_AS_EXPERIMENTAL`, `CONTEXT_NOT_ASSAYED`, `OTHER`, `UNKNOWN`. The first five are gene-identity confusions; the next seven are pipeline, process and evidence mechanisms - see [Choosing a cause](#choosing-a-cause). |
+| `cause` | no | `SYMBOL_COLLISION`, `LEGACY_ALIAS`, `IDENTIFIER_TRANSPOSITION`, `SEQUENCE_MISMAPPING`, `CONTAMINANT`, `OVER_PROPAGATION`, `SCOPE_OVER_REACH`, `LABEL_WITHOUT_DEFINITION`, `SPECULATION_AS_ASSERTION`, `PRACTICE_CHANGE`, `ORTHOLOG_TRANSFER_AS_EXPERIMENTAL`, `CONTEXT_NOT_ASSAYED`, `BACKGROUND_CLAIM_CURATED`, `OVERINTERPRETED_RESULT`, `OTHER`, `UNKNOWN`. The first five are gene-identity confusions; the next seven are pipeline, process and evidence mechanisms; the next two are misreadings of a sound paper - see [Choosing a cause](#choosing-a-cause). |
 | `confidence` | yes | `CONFIRMED` (file as a correction), `PROBABLE` (file as a query), `SUSPECTED` |
 | `explanation` | yes | Self-contained text a curator at the resource can act on. |
 | `supported_by` | no | Verbatim quotes, checked like any other `supporting_text`. |
@@ -296,6 +296,32 @@ the intended gene and something else went wrong.
   Before dropping the context, check whether another paper does assay it: if
   one does, the claim is true but mis-sourced, and the fix is to re-source the
   row rather than generalise it.
+
+Two causes describe a sound paper that was **misread**. The paper is
+`VERIFIED` in `reference_review`; what is wrong is how the row used it.
+
+- `BACKGROUND_CLAIM_CURATED` - the row rests on a sentence the paper writes
+  about earlier work, usually in its abstract or introduction with a citation,
+  and the paper reports no experiment on this gene for this term. Pair it with
+  `defect_type: WRONG_REFERENCE`, `slot: DB:Reference`, and set
+  `corrected_value` to the primary paper the sentence cites when it can be
+  identified (`requested_change: REPOINT`; `DELETE_ROW` when the cited work
+  does not support the term either).
+- `OVERINTERPRETED_RESULT` - the paper does test the gene, but the row claims
+  more than the result shows: a `NOT` drawn from a weak single-knockdown
+  phenotype that a redundant paralog or homeolog masks, or a process term
+  drawn from a marker change alone. Unlike `SPECULATION_AS_ASSERTION`, the
+  source itself does not hedge.
+
+For both, put the sentence the row appears to rest on in `supported_by`, with
+its `reference_section_type` (`ABSTRACT`, `INTRODUCTION`, `RESULTS`, ...): the
+section is what separates a background claim from a result. Worked example:
+the `NOT|involved_in` GO:0014029 row in
+`genes/XENLA/hes4-a/hes4-a-ai-review.yaml` (`WRONG_QUALIFIER`,
+`OVERINTERPRETED_RESULT`); the four `BACKGROUND_CLAIM_CURATED` cases from the
+same obsoletion are tabulated in
+`projects/NEURAL_CREST_FORMATION_OBSOLETION/remapping.tsv` (column
+`source_defect_cause`).
 
 Use `OTHER` when the mechanism is identifiable but unlisted, and `UNKNOWN` when
 it is not identifiable at all. Prefer naming a mechanism where one fits: a

@@ -963,6 +963,12 @@ cautions does this review use?" answerable by query. Do not write it by hand: ru
 from the cited file and changes nothing else. Validation warns
 (`record_section_mismatch`) when a stated value disagrees with the cited file.
 
+When an annotation is wrong because its cited paper was **misread** (a background
+sentence curated as the paper's own result, a homeolog's phenotype, an overexpression
+read as participation), record that on the annotation as a `review.source_defects`
+entry with cause `BACKGROUND_CLAIM_CURATED` or `OVERINTERPRETED_RESULT`, not on the
+reference: the paper itself may be sound. See [Source Defects](docs/source_defects.md).
+
 `reference_review` is for what those checks *cannot* see — chiefly whether an internally-consistent
 citation actually **supports** the claim, or whether a well-formed id+title points to a paper that is
 simply the wrong choice for this gene.
