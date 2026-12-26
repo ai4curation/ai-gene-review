@@ -97,6 +97,41 @@ this corpus already repoints obsolete rows onto terms the gene accepts on its ow
 (ATG9 to `GO:0061908` and LPXC1 to `GO:0009245` are worked examples). Whether `GO:0043328`
 is preferable anyway is left as a `suggested_questions` entry.
 
+#### Citable record: the QuickGO `/complete` response
+
+Pasted verbatim so the claim is checkable without network access, since every offline signal
+in this checkout (`cache/go/terms.csv`, `cache/ontologies/go.tsv`, and the gene's own
+`-goa.tsv`) still reports the term as live. Retrieved
+`GET https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0036258/complete`
+at **2026-12-26T01:43:03Z**; fields other than those below omitted:
+
+```json
+{
+  "id": "GO:0036258",
+  "name": "obsolete multivesicular body assembly",
+  "isObsolete": true,
+  "comment": "The reason for obsoletion is that the term is not clearly defined and usage has been inconsistent.",
+  "replacements": [
+    {
+      "id": "GO:0032509",
+      "type": "consider"
+    }
+  ],
+  "history_OBSOLETION": [
+    {
+      "timestamp": "2026-10-20",
+      "action": "Added",
+      "category": "OBSOLETION",
+      "text": "consider GO:0032509 (endosome transport via multivesicular body sorting pathway)"
+    }
+  ]
+}
+```
+
+Independently re-run by the coordinating session, which obtained the same `replacements`
+entry and the same 2026-10-20 OBSOLETION history line.
+
+
 **Corrected count.** An earlier revision of this note said "127 of 137 such rows", which was
 wrong twice: the scan had been truncated to the first 40 GOA files, and 127 was that
 sample's row total rather than its MODIFY count. Recounted over the whole corpus, the
