@@ -28,24 +28,65 @@ are read against the family's node listing (`<PTHR>-tree-nodes.yaml`) in the sam
 with two additions from the release tree: where each seed sits, and how many leaves of
 each subfamily the review names as affected lie below the node.
 
-## Status (2026-12-08)
+## Status (2026-12-25)
 
 | | Batches | Rows read | Applied | Left for adjudication |
 |---|---:|---:|---:|---:|
-| Gene reviews, candidate genes (`g001` to `g012`) | 12 of 73 | 278 | 215 | 61, and 2 not read |
+| Gene reviews, candidate genes (`g001` to `g012`) | 12 of 73 | 278 | 216, two of them by hand | 60, and 2 not read |
 | Gene reviews, pilot of the corrected rules (`g013`, `g014`) | 2 of 73 | 47 | 41 | 6 |
-| Gene reviews, the rest (`g015` to `g073`) | 0 of 59 | 0 | | |
-| Family reviews (`f001` to `f018`) | 18 of 18 | 386 | 307, three of them by hand | 79 |
+| Gene reviews, the next sixteen batches (`g015` to `g030`) | 16 of 73 | 359 | 325, 13 of them by hand | 17, and 17 not read |
+| Gene reviews, twenty more batches (`g031` to `g050`) | 20 of 73 | 444 | 418, 24 of them by hand | 26 |
+| Gene reviews, twelve more batches (`g051` to `g062`) | 12 of 73 | 271 | 258, 22 of them by hand | 13 |
+| Gene reviews, the last eleven batches (`g063` to `g073`) | 11 of 73 | 244 | 228, 19 of them by hand | 16 |
+| Family reviews (`f001` to `f018`) | 18 of 18 | 386 | 303, three of them by hand | 83 |
 
 `tree_rereview.py status` prints the current counts. Results and what they show are in
 [tree-evidence.md](../tree-evidence.md#the-re-read). What is left for a curator is in
 [`needs-curator.yaml`](needs-curator.yaml).
 
-The re-read landed on main on 2026-12-01. Main has since changed eight of its applied
-rows, which is why the applied rows are six fewer than on that day: five family rows and
-one gene row (see "A row main changed after it was read", below).
+The re-read landed on main on 2026-12-01. Main has since changed 24 of the rows applied
+by then, which is why ten of them are no longer applied: nine family rows and one gene
+row (see "A row main changed after it was read", below). The other fourteen keep the
+re-read's sentence. Three rows that were waiting for a curator are applied by hand since
+2026-12-25, after main had rewritten them: yeast SSZ1 `GO:0005886`, where main had
+changed the verdict on a statement about PAINT that the PAINT data contradict, and two
+rows of yeast YAR1, where one word about the node was still wrong (below).
 
-The 59 unread gene batches hold 1,349 rows in 918 genes that are still overruled. Since
+Batches `g015` to `g030` were read on 2026-12-22, reader and verifier both on Opus, in
+runs of four batches. Of their 359 rows, 198 rest on something the tree cannot settle,
+in 118 the tree agrees with the review's placement argument, and in 26 the review states
+something the tree contradicts. Twenty of those 26 are corrected, 13 of them by hand
+(below), and the verifier faulted the other six readings. In `g029` the reader's answer
+for the whole batch was stopped by a safety classifier. The batch's four plant genes
+were then read on their own (6 rows); the 17 rows of its ten *Pseudomonas aeruginosa*
+genes and one *Salmonella* gene were not sent again and are recorded as `not_read`.
+
+Batches `g031` to `g050` were read on 2026-12-22 in the same way. Of their 444 rows, 254
+rest on something the tree cannot settle, in 145 the tree agrees with the review's
+placement argument, in 43 the review states something the tree contradicts, and in 2 the
+reader found that the tree does not support the verdict. Thirty-five of the 43 are
+corrected, 24 of them by hand (below). In one the verifier did not accept the
+contradiction and its own sentence was added instead, and it faulted the other seven
+readings. While these batches were being read, main re-reviewed two families that hold
+four of their genes; four applied rows were given up to it at the merge of 2026-12-23
+(below), which is why 418 rows are applied and not 422.
+
+Batches `g051` to `g062` were read on 2026-12-22 and 2026-12-23 in the same way. Of
+their 271 rows, 157 rest on something the tree cannot settle, in 81 the tree agrees with
+the review's placement argument, and in 33 the review states something the tree
+contradicts. Twenty-seven of the 33 are corrected, 22 of them by hand (below), and the
+verifier faulted the other six readings.
+
+Batches `g063` to `g073`, the last of the plan, were read on 2026-12-23 in the same way.
+Of their 244 rows, 150 rest on something the tree cannot settle, in 70 the tree agrees
+with the review's placement argument, and in 24 the review states something the tree
+contradicts. Eighteen of the 24 are corrected, 17 of them by hand (below), and the
+verifier faulted the other six readings. Two more rows of these batches, of yeast YAR1,
+were corrected by hand on 2026-12-25 (below).
+
+Every gene batch of the plan has now been read. The 19 rows recorded as `not_read` are
+the only rows of the plan no reader has judged: one each in `g005` and `g009`, for which
+the reader returned no entry, and the 17 bacterial rows of `g029`. Since
 the plans were made, reviews merged on main have added 575 overruled IBA rows in 374
 genes and 411 disputed node assessments: 391 in 204 families the plan does not cover, and
 20 new ones in 12 families it had read (as of the thirteenth merge, 2026-11-29). Those have
@@ -54,8 +95,9 @@ extend it, so they need batches of their own.
 
 Main has also re-reviewed every IBA row marked `REMOVE` against the PAINT tree
 ([rereview-2026-11-21](../rereview-2026-11-21/README.md)). It judged 654 of the 1,698
-unread gene rows; the other 1,044, nearly all `MARK_AS_OVER_ANNOTATED`, have been read
-against the tree by nobody.
+unread gene rows; the other 1,044, nearly all `MARK_AS_OVER_ANNOTATED`, had then been
+read against the tree by nobody. Batches `g015` to `g073` have since read 1,301 rows, 850
+of them `MARK_AS_OVER_ANNOTATED`.
 
 The plan is fixed in its batches, not in its rows. A batch names genes or families; its
 rows are looked up when the batch is read, so a review that another change has edited in
@@ -124,14 +166,114 @@ is left for a curator, with the reason in the run record:
   both agents found false, and what the script may rewrite does not decide whether that
   statement stays. `finish` names these rows, `needs-curator.yaml` marks them
   `contradicted_and_left` and counts them (0 today), and the run record's `correction`
-  says what was done. Three rows so far: ARATH MNS1 `GO:0036503`, and the family
-  assessments PTHR10048 `GO:0005944` and PTHR16675 `GO:0002476`, each checked against the
-  release tree before the edit.
+  says what was done. Seventy-nine rows in all, each checked against the release tree before
+  the edit: ARATH MNS1 `GO:0036503`, the family assessments PTHR10048 `GO:0005944` and
+  PTHR16675 `GO:0002476`, thirteen rows of `g015` to `g030`, 24 rows of `g031` to
+  `g050`, 22 rows of `g051` to `g062` and 17 rows of `g063` to `g073`. In nine of the thirteen
+  the review had a wrong label for the node or for a seed, and the verdict does not rest
+  on it: a family root at Eumetazoa called the bilaterian node (DROME BNIP3
+  `GO:0043065` and `GO:0043653`), a node below the root called the family root (DROME
+  loqs `GO:0005634`, HORSE CH25H `GO:0000254`), a Eumetazoa node called an insect node
+  (DROME NtR `GO:0007271`), mouse Nde1 and Ndel1 named the other way round (DROME nudE
+  `GO:0005813` and `GO:0007020`, EMENI nudE `GO:0007020`), and a *Mycobacterium* seed
+  called a second *Pseudomonas* one (DANRE asah2 `GO:0042759`). In DANRE naa50
+  `GO:0061733` the review named the wrong node and only one of the two seeds. In the other
+  three the review had argued that the seeds are relatives of another kind, and one seed
+  on the gene's own branch says otherwise: DROME CycA `GO:0005815` (a seed in the cyclin
+  A subfamily), DROME Rheb `GO:0005886` (yeast RHB1, a one-to-one ortholog) and DROME
+  park `GO:0000151` (C. elegans pdr-1, a one-to-one ortholog, and human PRKN). Their
+  verdicts are unchanged and now rest on the evidence for the gene itself; each has a
+  reader's note in the work list asking a curator to look at the seed. Seed names were
+  checked against the leaf ids of the release tree and UniProt. Where the same wrong label
+  stood in other rows of the same
+  review (BNIP3, nudE, CycA), it was corrected there too, and `correction` says so.
+  Of the 24 rows of `g031` to `g050`, seven had a wrong description of the node, and the
+  verdict does not rest on it: a duplication node older than the common ancestor of archaea and
+  eukaryotes called an Opisthokonta node (SCHPO oar2 `GO:0048038`), a Unikonts node called the family root
+  (human ABHD2 `GO:0051793`), a node one step below the root called the root (human
+  FIBCD1 `GO:0031012`), a family root at Eumetazoa called the vertebrate clade (human
+  GNMT `GO:0006111`), a Eutheria node of one subfamily called the ancestral node of the
+  family (human GSDMD `GO:0072559`), a node of 26 GPCR subfamilies called the
+  melanocortin receptor node (human MC4R `GO:0005737`), and two seeds in one branch of
+  the node said to sit in two (human ASB2 `GO:0005634`). In six the seeds were named or
+  related wrongly: SCHPO elo2 `GO:0034625` (a seed list written from gene names), human
+  ACTR10 `GO:0005634` (one seed is an ortholog across later duplications), human FBXO17
+  `GO:0036503` (the two seeds form no branch apart from FBXO17), human IRAK4
+  `GO:0005634` (four of the seven seeds are haspin kinases), human JAK3 `GO:0005131`
+  (mouse Jak1 called Jak2) and human MTCH1 `GO:0016020` (mouse Mtch2 called the mouse
+  orthologue). In the other eleven the review had argued from who the seeds are, and the
+  seeds are others: a plant seed beside the animal ones (SCHPO ggt1 and ggt2
+  `GO:0005886`, hxk1 and hxk2 `GO:0032473`), seeds in the gene's own subfamily or on its
+  own branch (SCHPO rqh1 `GO:0005737`, STRPU Gcm `GO:0042063`, human FGF7 `GO:0022008`,
+  human RSAD1 `GO:0006779`), seeds that are one-to-one orthologs of the gene (human
+  CYP27B1 `GO:0042369`, human GPHN `GO:0007529`), and a single seed that is a close
+  paralog where the review spoke of a divergent branch of the family (human DNAJB4
+  `GO:0000122`). The verdicts of the eleven are unchanged and now rest on the evidence
+  for the gene itself; the work list has the reader's note for each. The check of seed
+  names against UniProt found labels the wrong way round in four of these reviews (the
+  two yeast seeds of ABHD2, mouse Fbxo2 and Fbxo6 in FBXO17, Jak1 and Jak2 in JAK3,
+  Mtch1 and Mtch2 in MTCH1); in ABHD2 and FBXO17 the same labels stood in other rows and
+  were corrected there too.
+  Of the 22 rows of `g051` to `g062`, four had a wrong description of the node: a node
+  one step below the root of PTHR22957 called the root of PTHR47219, the family UniProt
+  files the gene under (human TBC1D14 `GO:0005096`), a family root at Eumetazoa called
+  the vertebrate clade (rat Gnmt `GO:0006111`), and a duplication node above both the
+  Vasa-type and the DDX3-type helicases called the Vasa germline helicase node, with
+  seeds on the gene's own branch below it (worm mut-14 `GO:0007276` and `GO:0030154`).
+  In five the seeds were named or related wrongly: human USP36 `GO:0042981` (a human
+  USP17-like protein called an Arabidopsis one), mouse Pck1 `GO:0070365` (chicken PCK1
+  and PCK2 called rat and human), worm bag-1 `GO:0016020` (no BAG3 among the seeds), and
+  worm che-3 `GO:0060294` and `GO:0097729` (15 and 23 seeds called orthologs, all of
+  them paralogs). In the other thirteen the review had argued from who the seeds are,
+  and the seeds are others: a seed in the gene's own family where the review placed it
+  in another (human TUSC3 `GO:1903830`), one-to-one orthologs of the gene among the
+  seeds (human WEE1 `GO:0005737`, mouse Cftr `GO:0016323`, rat Syt4 `GO:0005886`), seeds
+  on the gene's own branch (worm drp-1 `GO:0005874`, dyf-5 `GO:0005634`), and seeds
+  beyond the group the review named (rat Arrb1 `GO:0007600`, worm bag-1 `GO:0005634`,
+  worm nhr-49 `GO:0030154`, and the peptide receptor rows `GO:0001653` of worm daf-11,
+  gcy-8, gcy-18 and gcy-23, two of whose five seeds are not natriuretic peptide
+  receptors NPR-A or NPR-B). The verdicts and failure modes of the thirteen are
+  unchanged; where the corrected seeds take away the argument for a failure mode, the
+  run record's `correction` says so for a curator. Three worm rows had a summary and no
+  reason (bag-1 `GO:0005634` and `GO:0016020`, dyf-5 `GO:0005634`); there the reason the
+  reader drafted and the verifier checked became the row's reason.
+  Of the 17 rows of `g063` to `g073`, two had a wrong description of the node: a
+  Bilateria node that also holds the type-2 receptors, one of them a seed, where the
+  source entry named the family root and called it a type I receptor node (worm sma-6
+  `GO:0007399`), and a duplication node before Eukaryota with 2,312 leaves, seeded by
+  A-, B-, D-, F-, G-, I- and O-type cyclins, called the G1-cyclin node (yeast CLN3
+  `GO:0005737`). In nine the seeds were named or related wrongly: worm unc-75
+  `GO:1990904` (five seeds called poly(A)-binding proteins, one of them the yeast
+  splicing factor PRP24), yeast CLB2 `GO:0007089` (the one seed is fission yeast cig2,
+  where the review argued from cdc13), yeast CLB5 `GO:0005815` (rat cyclin E1 called a
+  cyclin B, and a meiosis-specific cyclin and cyclin F among seeds called mitotic
+  B-type cyclins), yeast ELO1, ELO2 and ELO3 `GO:0034626` (ten paralogs, human ELOVL3
+  and ELOVL7 and a trypanosome elongase among them, called ELOVL2/4/5 orthologues),
+  yeast IDP2 `GO:0005739` (no IDH2 among the seeds, and the mouse one is Idh1, the
+  cytoplasmic isozyme by name), yeast MSI1 `GO:0070210` (Ume1 listed as a source of a
+  row whose one seed is fission yeast prw1) and yeast URH1 `GO:0008477` (seeds from
+  four species called Arabidopsis donors). In the other six the review had set the
+  gene apart from the seeds, and an ortholog of the gene is among them: mouse Rab3a
+  (worm rab-3 `GO:0005768`), yeast RHB1 in the gene's own subfamily (worm rheb-1
+  `GO:0005886`), human SLC18A3, the one-to-one ortholog (worm unc-17 `GO:0015311`),
+  fission yeast arg82, also one-to-one (yeast ARG82 `GO:0005737`), three fungal
+  one-to-one orthologs where the review named plant and fungal enzymes (yeast ICL1
+  `GO:0005777`), and a *Candida albicans* gene that the tree makes an ortholog of both
+  Trr1 and Trr2 (yeast TRR2 `GO:0005829`). The verdicts and failure modes of the
+  seventeen are unchanged; ten of the corrections say for a curator where the corrected
+  seeds take away or weaken the review's argument. Yeast ARG82 `GO:0005737` had a
+  summary and no reason, and the reason the reader drafted became the row's reason.
+  Two reviews repeat the corrected source note in another row where it is true (yeast
+  MSI1 `GO:0033698`, of which Ume1 is a seed, and yeast URH1 `GO:0006152`, whose two
+  seeds are the Arabidopsis ones); those rows were left as they are.
 - **A contradiction whose draft the verifier faulted is not applied either.** Here no
   agreed correction exists, so there is nothing to apply by hand. Often the verifier
   accepted the finding and faulted only the drafted text, and then the review may still
   state something the tree contradicts. `needs-curator.yaml` marks these rows
-  `contradiction_disputed` and counts them apart (12 today), with the verifier's objection;
+  `contradiction_disputed` and counts them apart (33 today, six of them from `g015` to
+  `g030`, seven from `g031` to `g050`, six from `g051` to `g062` and five from `g063` to
+  `g073`), with the verifier's
+  objection;
   they need a new reading, and `finish` prints how many a batch leaves. A contradiction
   the verifier never saw would be counted here too; there is none today.
 - **A row main changed after it was read is read again before a merge is pushed.** At a
@@ -145,15 +287,16 @@ is left for a curator, with the reason in the run record:
     text, it goes back under main's text word for word, with its quotes, through the
     script's editor. The row stays `applied`. Its record says what main changed
     (`changed_on_main`) and what the reading found (`main_text_read`); `vouch` writes
-    both and renews the row's digest (below). 18 rows today.
+    both and renews the row's digest (below). 32 rows today.
   - **Given up.** Where main's text now says the same itself, or the sentence no longer
     describes the row, the row stays main's. So does a row main has split into two
     assessments or given another verdict: the script's edit has to reach exactly one
     row, and a reading was of one verdict. The work list marks it `needs_new_reading`
-    (67 today): its `action`, `tree_reading` and `note` describe the review as it was
+    (86 today): its `action`, `tree_reading` and `note` describe the review as it was
     read and may no longer describe the committed one. A row that was already waiting
     for a curator when main rewrote it gets the same mark: its record keeps why it was
-    left (`outcome_detail`) and says what main changed. Five of the 67 are of this kind.
+    left (`outcome_detail`) and says what main changed. Sixteen of the 86 are of this
+    kind.
   - **A sentence is never reworded at a merge.** New wording is a new reading. It is
     made by hand, checked against the tree file and recorded in `correction`.
 
@@ -162,8 +305,9 @@ is left for a curator, with the reason in the run record:
   against that verdict), `silent` (it leaves out such a fact that the given-up sentence
   carried) or `contradicted` (it states something the tree file contradicts, and the
   verdict or what it asks for rests on that). A slip that does not bear on the verdict is
-  noted in the record and does not change the finding: main's text for yeast SSZ1 gives a
-  node 326 leaves where the tree has 325, and reads `agrees`. A `silent` row waits for a new reading
+  noted in the record and does not change the finding: main's text for yeast SSZ1
+  `GO:0005634` gives a node 326 leaves where the tree has 325, and reads `agrees`. A
+  `silent` row waits for a new reading
   with the rest, marked in the work list (`main_text_silent`, 3 today: E. coli kdpC, mlaB
   and mlaF, each the only seed of its own node). A `contradicted` row is corrected by
   hand before the merge is pushed, as a contradiction the script left is: the fact goes
@@ -188,7 +332,70 @@ is left for a curator, with the reason in the run record:
   `GO:0001664` to `MODIFY`; those six were given up. In human HSD17B12 and in PTHR42940
   it completed a truncated UniProt quote, and those two rows are vouched for again. It
   also changed the quotes of a row given up earlier (ANOGA PGRPS1), whose text was read
-  again.
+  again. By 2026-12-22 it had changed 19 more recorded rows. Eleven were applied. One
+  was given up: for PTHR11610 `GO:0004465` main's family review now states the tree
+  facts itself, in the sentence's own figures, and asks for the IBD to move to the node
+  the sentence names. Ten are vouched for again: in four main changed only a quote
+  (ARATH LHP1, worm pnk-1, yeast THI22 twice), and in six it added to the row beside the
+  sentence (PTHR10430 twice, PTHR11610 `GO:0006633`, PTHR11707, human CFLAR, ARATH
+  CRY2). The other eight were waiting for a curator, three of them given up or rewritten
+  before (PTHR31814, worm gpa-12 twice); each records what main changed and what its
+  text says against the tree. All 19 texts read `agrees`. Where a text names a node its
+  tree file does not describe, the release tree was read too: it bears out the two
+  moves main asks for (PTHR10202 to the Eumetazoa node, PTHR31814 to the Streptophyta
+  node) and the leaves main's text says it could not read. Three slips that do not bear
+  on a verdict are noted in the records (human CFLAR, human GRB2, mouse Grb2). While
+  that round was being finished main changed two more applied rows, the assessments of
+  PTHR43489 at PTN001740130 (`GO:0008903` and `GO:0046487`): main's review of human HYI
+  changed their verdict from `NEEDS_PRUNING` to `TOO_DEEP`, asks for the IBD to move to
+  the SF13 node, and kept the re-read's sentence in its own words. Both are given up,
+  and both texts read `agrees` against the listing and the release tree. On 2026-12-23
+  the rule met rows that had not been pushed yet: while batches `g031` to `g050` were
+  being read and applied, main re-reviewed PTHR10543 (human RPE65) and the family UniProt
+  files the three human LRIG genes under, and changed five of their rows and one row of
+  `g018`. Four are given up: human LRIG1 `GO:0038023` (now `KEEP_AS_NON_CORE`, on
+  evidence that LRIG1 is itself a receptor), human RPE65 `GO:0003834` (now `REMOVE`),
+  and human LRIG2 and LRIG3 `GO:0038023`, where main's reason now states the tree facts
+  itself and answers the one that stands against the verdict. Their reviews are main's
+  files, and the history records written for them before the merge were dropped with
+  the edits. Two are vouched for again. In human LRIG3 `GO:0007605` main added two
+  quotes of the extract and left a reason saying that the seeds lie on both sides of the
+  node, against the sentence it now quotes; the corrected reason went back under main's
+  row, which keeps main's quotes. In zebrafish rpe65a `GO:0003834` main added quotes and
+  a note on residues beside the sentence. All six texts read `agrees`; the slips noted
+  are an identity figure given for all seeds that is the nearest seed's (the three LRIG
+  rows). On 2026-12-24 a bot merged main into the pull request's branch, and the rule
+  was applied to that merge the next day: main had changed 15 recorded rows. Three were
+  applied, all assessments of PTHR18968 that main's review of human HACL2 had rewritten.
+  `GO:0005948` at PTN000438758 is given up: main took SF166 out of the affected
+  subfamilies and asks for an IRD at the Eumetazoa node that holds HACL2, a narrower
+  target of the kind the reader's note had asked for, and the sentence, which counted
+  SF166 whole, no longer describes the row. `GO:0050660` and `GO:0003984` at the family
+  root are vouched for again; main wrote about HACL2 beside the sentence. The other
+  twelve were waiting for a curator, all in yeast reviews whose `REMOVE` rows main had
+  gone through again with the extracts: it added a paragraph on the extract and a quote
+  of its summary to CAB4, ADK2, ARG3, GLK1, two rows of CAF120, two of YAR1 and three of
+  NCL1 (given up at an earlier merge and read on 2026-11-23), and changed the verdict of
+  SSZ1 `GO:0005886`. Eleven texts read `agrees`: what main added is what the extract says,
+  and in each it takes up the fact that the first reading or its verifier had raised
+  against the row. Slips that do not bear on a verdict are noted in the records. One of
+  them was then put right by hand, after the review of the merge pointed to it: the two
+  rows of YAR1 still called PTN000917496 a fungal node beside main's own sentence that it
+  is an Opisthokont speciation node, the one word the first reading's verifier had asked
+  to have corrected. They now say a node at Opisthokonts whose seeds for the term are all
+  fungal, and are `applied`, each with a `correction`. The
+  twelfth is the first text to read `contradicted`. Main had changed SSZ1 `GO:0005886`
+  from `REMOVE` to `MARK_AS_OVER_ANNOTATED` on the statement that the PAINT placement is
+  live, since the extract shows no loss on the path. An extract describes the GOA row
+  and records losses on the path; it does not record whether PAINT still makes the
+  assertion. The family's PAINT slice has a nucleus row and a cytosol row at the node
+  and no plasma membrane row, QuickGO has no such annotation from the node on any gene
+  product, and main's own re-review of 2026-11-21 had upheld the removal as withdrawn
+  upstream. The statements were corrected by hand, with two rows of the slice quoted,
+  and the row is `applied` again. Main's verdict, root cause and failure mode are
+  untouched, and the record leaves the choice between the two verdicts to a curator. Of
+  the other 52 rows that re-review lists as withdrawn upstream, 51 still carry `REMOVE`
+  and one no longer has an IBA row.
 - **Every applied row is vouched for.** The record of an applied row carries a digest of
   the review row as the edit left it (`row_digest`): the verdict, the reason and the
   other fields a reading depends on (the summary, failure modes and source notes of a
@@ -202,9 +409,9 @@ is left for a curator, with the reason in the run record:
   anyone, that changes such a row makes `check` name the row until it has been read
   again and vouched for. The digest says that the row has not changed since it was
   vouched for; the comparison of texts says that what was vouched for is what was read.
-  Of the 563 applied rows, 549 hold their recorded text word for word and the other
-  14 are excused by a `correction`. 23 applied rows carry a correction in all;
-  9 of them hold their recorded text as well.
+  Of the 1,789 applied rows, 1,768 hold their recorded text word for word and the other
+  21 are excused by a `correction`. 102 applied rows carry a correction in all;
+  81 of them hold their recorded text as well.
 - **The test suite holds that only while the re-read is in flight.** The script names
   the branch on which the re-read is merged with main until it lands (`IN_FLIGHT_ON`).
   While that branch is checked out, or is the head of the pull request CI is testing,
