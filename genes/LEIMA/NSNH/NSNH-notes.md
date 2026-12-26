@@ -67,3 +67,9 @@ The PANTHER v20 leaf PTN000266843 names Q4QDN1 at LMJF_18_1580. Q4QDN1 and P8385
 The eight deposited GOA rows match live QuickGO by term, evidence, qualifier, reference and supporting entities. The proposed uridine-catabolism row is additional.
 
 Shi and colleagues give the biological context for salvage and report the biochemical inhibition result. [PMID:10409664](https://pubmed.ncbi.nlm.nih.gov/10409664/) “Protozoan parasites lack the pathway of the de novo synthesis of purines and depend on host-derived nucleosides and nucleotides to salvage purines for DNA and RNA synthesis.” “Iminoribitol analogues of the transition state are nanomolar inhibitors.”
+
+## PAINT seed and catalytic efficiency
+
+The accession check above describes the deposited annotations. The revised question is whether Q4QDN1’s experimental GO:0008477 annotation should itself move to GO:0047724. QuickGO lists the latter as an immediate `is_a` child. The Q4QDN1 and P83851 IDA rows cite the same experiment. The uridine result still supports the separate GO:0045437 seed. The two process gains at PTN000266727 have Arabidopsis or yeast seeds and provide independent family-level comparisons. [QuickGO term](https://www.ebi.ac.uk/QuickGO/term/GO:0008477) · [PAINT gains](../../../interpro/panther/PTHR12304/PTHR12304-paint.tsv)
+
+The abstract reports relative turnover. Table III of Shi et al. gives the specificity constants for the recombinant *L. major* enzyme. In the kcat/Km column (M⁻¹ s⁻¹), the values are 270,000 for inosine, 130,000 for uridine, 4,200 for guanosine, 3,100 for adenosine and 850 for cytidine. These measurements establish preference within an enzyme that hydrolyses all five substrates. They leave its share of cellular adenosine and guanosine turnover open. [Shi et al., PMID:10409664, Table III](https://doi.org/10.1074/jbc.274.30.21114)
