@@ -19,7 +19,12 @@ reproducible module genome scan (`modules/septal_junction/RESULTS.md`):
 - **Sequence homology.** phmmer of the PCC 7120 FraD exemplar (P46079) against the
   *N. punctiforme* proteome recovers B2IXC8 as the best hit with **E = 7.4e-165 and 70.3%
   amino-acid identity** — an unambiguous ortholog-level match (near-identical length: 335 aa
-  vs 343 aa).
+  vs 343 aa). The match is **reciprocal**: the same scan run with `--rbh` against the
+  exemplars' source genome (PCC 7120, taxon 103690) returns `FraD P46079 → B2IXC8 → P46079`
+  as a reciprocal best hit (`modules/septal_junction/RESULTS.md:135-149`). Reciprocity is
+  what rules out landing on a paralog, and in this scan it is what resolved the tandem
+  amidases, so it is the stronger half of the homology evidence rather than a refinement of
+  it.
 - **Diagnostic protein family.** B2IXC8 is a member of the FraD-specific family
   **InterPro IPR020360** ("Uncharacterised protein family alr2393"; Pfam **PF17310**,
   DUF5357; NCBIfam **NF037953** "frad"). This family is **diagnostic**: it is present in
@@ -98,5 +103,5 @@ membrane function.
 - PMID:36470860 — Kieninger et al. 2022, *Nat Commun* — SepN identified as FraD-interacting SJ plug component.
 - PMID:20487302 — Merino-Puerto et al. 2010, *Mol Microbiol* — Fra proteins; fraCDE operon; septal localization (PCC 7120).
 - `modules/septal_junction/RESULTS.md` — reproducible module scan providing the homology
-  (7.4e-165, 70.3% id), family (IPR020360), and operon-synteny (B2IXC9/B2IXC8/B2IXC7)
-  evidence for the FraD ortholog call.
+  (7.4e-165, 70.3% id), reciprocal-best-hit (P46079 → B2IXC8 → P46079), family (IPR020360),
+  and operon-synteny (B2IXC9/B2IXC8/B2IXC7) evidence for the FraD ortholog call.
