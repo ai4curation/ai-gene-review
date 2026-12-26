@@ -12,7 +12,13 @@ path ran. This module gives them one behaviour:
   ``Retry-After`` when the server asks for longer (capped at
   :data:`MAX_RETRY_WAIT`).
 * **Pacing**: at least :data:`MIN_INTERVAL` seconds between the starts of two
-  requests from one process, so a loop over accessions cannot burst.
+  requests from one process to the same host, so a loop over accessions cannot
+  burst. Hosts are paced independently.
+* **Fail fast** where no retry can help: TLS errors and DNS lookup failures.
+
+The policy was written for UniProt, but some callers use it for other EBI REST
+services too (QuickGO in ``rule_review_receipts``, InterPro in ``module_scan``),
+which throttle the same way.
 
 Two entry points, because callers use both HTTP stacks:
 
@@ -33,7 +39,9 @@ import os
 import ssl
 import threading
 import time
+import socket
 import urllib.error
+import urllib.parse
 import urllib.request
 from typing import Any, Mapping
 
@@ -42,12 +50,28 @@ import requests
 RETRYABLE_STATUS = frozenset({408, 429, 500, 502, 503, 504})
 ATTEMPTS = 5
 MAX_RETRY_WAIT = 120
-MIN_INTERVAL = float(os.environ.get("AIGR_UNIPROT_MIN_INTERVAL", "0.1"))
+DEFAULT_MIN_INTERVAL = 0.1
+
+
+def _min_interval_from_env(value: str | None) -> float:
+    """Parse ``AIGR_UNIPROT_MIN_INTERVAL``; a malformed value keeps the default.
+
+    >>> _min_interval_from_env(None), _min_interval_from_env("0.5"), _min_interval_from_env("x")
+    (0.1, 0.5, 0.1)
+    """
+    try:
+        return float(value) if value is not None else DEFAULT_MIN_INTERVAL
+    except ValueError:
+        return DEFAULT_MIN_INTERVAL
+
+
+MIN_INTERVAL = _min_interval_from_env(os.environ.get("AIGR_UNIPROT_MIN_INTERVAL"))
 
 # Indirection so tests can stub the waits without patching time.sleep globally.
 _sleep = time.sleep
 _lock = threading.Lock()
-_last_start = 0.0
+# Start time of the last request to each host, so pacing one API never delays another.
+_last_start: dict[str, float] = {}
 
 
 def retry_wait(attempt: int, retry_after: str | None = None) -> float:
@@ -66,16 +90,50 @@ def retry_wait(attempt: int, retry_after: str | None = None) -> float:
     return wait
 
 
-def _pace() -> None:
-    """Hold this request until ``MIN_INTERVAL`` has passed since the last one."""
-    global _last_start
+def _host(request: str | urllib.request.Request) -> str:
+    """The host a request goes to, which is what pacing is keyed on.
+
+    >>> _host("https://rest.uniprot.org/uniprotkb/P1.json")
+    'rest.uniprot.org'
+    """
+    url = request.full_url if isinstance(request, urllib.request.Request) else request
+    return urllib.parse.urlsplit(url).netloc
+
+
+def _pace(host: str) -> None:
+    """Hold this request until ``MIN_INTERVAL`` has passed since the last one to ``host``."""
     if MIN_INTERVAL <= 0:
         return
     with _lock:
-        delay = _last_start + MIN_INTERVAL - time.monotonic()
+        delay = _last_start.get(host, 0.0) + MIN_INTERVAL - time.monotonic()
         if delay > 0:
             _sleep(delay)
-        _last_start = time.monotonic()
+        _last_start[host] = time.monotonic()
+
+
+def _name_resolution_failed(exc: BaseException) -> bool:
+    """Whether a failure is a DNS lookup failure anywhere in its cause chain.
+
+    No retry helps when the host cannot be resolved (offline, or a typo), so
+    these fail at once instead of spending the back-off.
+
+    >>> import socket
+    >>> _name_resolution_failed(urllib.error.URLError(socket.gaierror(-2, "no name")))
+    True
+    >>> _name_resolution_failed(TimeoutError())
+    False
+    """
+    seen: set[int] = set()
+    current: BaseException | None = exc
+    while current is not None and id(current) not in seen:
+        seen.add(id(current))
+        if isinstance(current, socket.gaierror):
+            return True
+        reason = getattr(current, "reason", None)
+        if isinstance(reason, BaseException) and isinstance(reason, socket.gaierror):
+            return True
+        current = current.__cause__ or current.__context__
+    return False
 
 
 def _header(headers: Any, name: str) -> str | None:
@@ -107,12 +165,19 @@ def requests_get(
         kwargs["params"] = params
     if headers is not None:
         kwargs["headers"] = headers
+    attempts = max(1, attempts)
     for attempt in range(1, attempts + 1):
-        _pace()
+        _pace(_host(url))
         try:
+            # Looked up on the shared ``requests`` module at call time, so tests
+            # that patch ``<caller>.requests.get`` still intercept this call.
             response = requests.get(url, timeout=timeout, **kwargs)
         except (requests.ConnectionError, requests.Timeout) as exc:
-            if attempt == attempts or isinstance(exc, requests.exceptions.SSLError):
+            if (
+                attempt == attempts
+                or isinstance(exc, requests.exceptions.SSLError)
+                or _name_resolution_failed(exc)
+            ):
                 raise
             _sleep(retry_wait(attempt))
             continue
@@ -129,6 +194,8 @@ def is_retryable(exc: BaseException) -> bool:
     if isinstance(exc, urllib.error.HTTPError):
         return exc.code in RETRYABLE_STATUS
     if isinstance(exc, urllib.error.URLError):
+        if _name_resolution_failed(exc):
+            return False
         return not isinstance(exc.reason, (ssl.SSLError, PermissionError))
     return isinstance(
         exc, (TimeoutError, ConnectionError, http.client.IncompleteRead)
@@ -148,8 +215,9 @@ def urlopen_read(
     final failure is raised unchanged: an ``HTTPError`` keeps its code and body,
     so callers that branch on ``.code`` behave as before.
     """
+    attempts = max(1, attempts)
     for attempt in range(1, attempts + 1):
-        _pace()
+        _pace(_host(request))
         try:
             with urllib.request.urlopen(request, timeout=timeout) as handle:
                 return handle.read(), getattr(handle, "headers", None)

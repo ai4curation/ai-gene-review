@@ -348,12 +348,15 @@ class SequenceCache:
             f"&fields=accession,sequence,sequence_version"
             f"&format=json&size={BATCH_SIZE}"
         )
-        # Bound the pagination by accessions, not by the page size we asked for:
-        # every page that continues adds at least one new record, so this holds
-        # even if UniProt serves smaller pages, and a repeated cursor stops.
-        pages_left = len(chunk) + 1
+        # A chunk fits in one page at the size we ask for; allow two more in case
+        # UniProt serves smaller pages. Running out with a next link still set,
+        # or a next link that repeats a fetched page, is reported as degraded
+        # below, so a server that drip-feeds records cannot hold us here.
+        pages_left = len(chunk) // BATCH_SIZE + 3
+        visited: set[str] = set()
         try:
-            while url and pages_left > 0:
+            while url and pages_left > 0 and url not in visited:
+                visited.add(url)
                 pages_left -= 1
                 stats["requests"] += 1
                 data, headers = _get_json(url, f"{len(chunk)} UniProt records (batch)")
@@ -378,13 +381,24 @@ class SequenceCache:
                     stats["written"] += 1
                     new += 1
                 if not new:
+                    # Nothing new on this page: whatever the batch did not return
+                    # (inactive, merged, unknown) is the normal hand-off to get().
+                    url = None
                     break
                 url = _next_link(headers.get("Link") if headers else None)
             if url:
-                # Stopped with pages left: whatever is missing is a degradation,
-                # so say so instead of letting get() quietly fetch it one by one.
-                stats["failed"] += sum(
+                # Stopped although UniProt offered another page: the page bound
+                # ran out or the cursor repeated. That is a degradation, so say so
+                # instead of letting get() quietly fetch the rest one by one.
+                missing = sum(
                     1 for acc in chunk if acc not in self._mem and acc not in self._inactive
+                )
+                stats["failed"] += missing
+                print(
+                    f"WARNING: UniProt batch pagination stopped with pages left "
+                    f"({'repeated cursor' if url in visited else 'page limit'}); "
+                    f"{missing} accession(s) left to single-record fetches",
+                    file=sys.stderr,
                 )
         except RuntimeError as exc:
             cause = exc.__cause__

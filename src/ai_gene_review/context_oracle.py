@@ -34,7 +34,6 @@ import io
 import json
 import sys
 import urllib.parse
-import urllib.request
 from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path

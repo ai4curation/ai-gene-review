@@ -93,9 +93,40 @@ def test_pacing_spaces_out_consecutive_requests(monkeypatch):
     recorded: list[float] = []
     monkeypatch.setattr(uniprot_http, "_sleep", recorded.append)
     monkeypatch.setattr(uniprot_http, "MIN_INTERVAL", 5.0)
-    monkeypatch.setattr(uniprot_http, "_last_start", 0.0)
+    monkeypatch.setattr(uniprot_http, "_last_start", {})
     with serve([(200, {}, b"a"), (200, {}, b"b")]) as (url, _):
         uniprot_http.urlopen_read(f"{url}/1", timeout=5)
         uniprot_http.urlopen_read(f"{url}/2", timeout=5)
     # The second request waited for most of the 5 s interval.
     assert len(recorded) >= 1 and 4 < recorded[-1] <= 5
+
+
+def test_pacing_is_per_host(monkeypatch):
+    """A request to one host does not wait for the last request to another."""
+    recorded: list[float] = []
+    monkeypatch.setattr(uniprot_http, "_sleep", recorded.append)
+    monkeypatch.setattr(uniprot_http, "MIN_INTERVAL", 5.0)
+    monkeypatch.setattr(uniprot_http, "_last_start", {})
+    uniprot_http._pace("rest.uniprot.org")
+    uniprot_http._pace("www.ebi.ac.uk")
+    assert recorded == []
+    uniprot_http._pace("rest.uniprot.org")
+    assert len(recorded) == 1
+
+
+def test_dns_failure_is_not_retried(waits):
+    """An unresolvable host fails at once rather than spending the back-off."""
+    with pytest.raises(urllib.error.URLError):
+        uniprot_http.urlopen_read("http://no-such-host.invalid/x", timeout=5)
+    assert waits == []
+    import requests
+
+    with pytest.raises(requests.ConnectionError):
+        uniprot_http.requests_get("http://no-such-host.invalid/x", timeout=5)
+    assert waits == []
+
+
+def test_zero_attempts_still_makes_one_request(waits):
+    with serve([(200, {}, b"ok")]) as (url, seen):
+        body, _ = uniprot_http.urlopen_read(f"{url}/z", timeout=5, attempts=0)
+    assert body == b"ok" and len(seen) == 1

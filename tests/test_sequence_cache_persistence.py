@@ -599,8 +599,48 @@ def test_non_dict_payload_degrades(tmp_path, monkeypatch, retry_sleeps, capsys):
     assert "UniProt prefetch: 0 of 1 sequences in 1 request(s)" in capsys.readouterr().err
 
 
-def test_stopping_with_pages_left_is_reported_as_degraded(tmp_path, monkeypatch, retry_sleeps, capsys):
-    """A page that adds nothing new ends pagination; the shortfall is a warning."""
+def test_a_repeated_cursor_is_reported_as_degraded(tmp_path, monkeypatch, retry_sleeps, capsys):
+    """A next link pointing back at a fetched page stops pagination as a degradation."""
+    calls = []
+
+    def fetch(req, timeout):
+        calls.append(req.full_url)
+        if len(calls) == 1:
+            return _Response({"results": [_record("P80001", "MK", 1)]},
+                             {"Link": '<https://rest.uniprot.org/next>; rel="next"'})
+        return _Response({"results": [_record("P80002", "MK", 1)]},
+                         {"Link": '<https://rest.uniprot.org/next>; rel="next"'})
+
+    monkeypatch.setattr(validator.urllib.request, "urlopen", fetch)
+    assert validator.SequenceCache(tmp_path).prefetch(["P80001", "P80002", "P80003"]) == 2
+    assert len(calls) == 2  # the repeated cursor is not fetched again
+    err = capsys.readouterr().err
+    assert "repeated cursor" in err
+    assert "::warning title=UniProt prefetch degraded::" in err and "1 accession(s) left" in err
+
+
+def test_the_page_limit_is_reported_as_degraded(tmp_path, monkeypatch, retry_sleeps, capsys):
+    """A server that drip-feeds one record per page hits the page bound and says so."""
+    calls = []
+
+    def fetch(req, timeout):
+        calls.append(req.full_url)
+        n = len(calls)
+        return _Response({"results": [_record(f"P9000{n}", "MK", 1)]},
+                         {"Link": f'<https://rest.uniprot.org/page{n + 1}>; rel="next"'})
+
+    monkeypatch.setattr(validator.urllib.request, "urlopen", fetch)
+    accs = [f"P9000{n}" for n in range(1, 6)]
+    # One record per page, and always another page offered: the bound for a
+    # chunk smaller than BATCH_SIZE is 3 pages, after which the rest is reported.
+    assert validator.SequenceCache(tmp_path).prefetch(accs) == 3
+    err = capsys.readouterr().err
+    assert len(calls) == 3
+    assert "page limit" in err and "2 accession(s) left" in err
+
+
+def test_a_page_with_nothing_new_is_a_normal_hand_off(tmp_path, monkeypatch, retry_sleeps, capsys):
+    """Accessions UniProt does not return (inactive, merged) are not a degradation."""
     def fetch(req, timeout):
         return _Response({"results": [_record("P80001", "MK", 1)]},
                          {"Link": '<https://rest.uniprot.org/same>; rel="next"'})
@@ -608,4 +648,4 @@ def test_stopping_with_pages_left_is_reported_as_degraded(tmp_path, monkeypatch,
     monkeypatch.setattr(validator.urllib.request, "urlopen", fetch)
     assert validator.SequenceCache(tmp_path).prefetch(["P80001", "P80002"]) == 1
     err = capsys.readouterr().err
-    assert "::warning title=UniProt prefetch degraded::" in err and "1 accession(s) left" in err
+    assert "UniProt prefetch: 1 of 2 sequences" in err and "::warning" not in err
