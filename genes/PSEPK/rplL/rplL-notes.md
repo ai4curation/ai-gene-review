@@ -34,4 +34,4 @@ Petersen describes the role of L10 in leader recognition. “In Escherichia coli
 
 The isolated-protein repression experiment distinguishes the partners, although it cannot exclude a transient RNA contact. “In addition, ribosomal protein L12 did not inhibit its own synthesis or the synthesis of L10.” [PMID 6994102](https://pubmed.ncbi.nlm.nih.gov/6994102/)
 
-Searches using PP_0446, rplL, L7/L12, ribosomal protein L12 and the KT2440 strain name found native expression and sequence evidence. Direct binding of KT2440 bL12 to mRNA and factor-specific activation kinetics remain unmeasured in the sources reviewed. Independent research providers were unavailable and the FEBA lookup returned no data. The review remains DRAFT.
+Searches using PP_0446, rplL, L7/L12, ribosomal protein L12 and the KT2440 strain name found native expression and sequence evidence. Direct binding of KT2440 bL12 to mRNA and factor-specific activation kinetics remain unmeasured in the sources reviewed. Independent research providers were unavailable and the FEBA lookup returned no data.
