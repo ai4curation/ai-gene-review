@@ -4,7 +4,7 @@
 
 HPA035793 stained the connecting piece, mid piece and annulus of human sperm. HPA grades this single-antibody result Approved. HPA035793 stained the cytosol in human SK-MEL-30, U-251MG and U2OS cells, with additional plasma membrane staining in U-251MG and U2OS. HPA grades these locations Approved. The v25 table and v26 antibody record give the same locations and grade. The sperm and cultured-cell samples are distinct.
 
-[HPA v26, ENSG00000155749](https://v26.proteinatlas.org/ENSG00000155749.xml) · [HPA v25 table](../../../../projects/HUMAN_PROTEIN_ATLAS/data/subcellular_location.tsv)
+[HPA v26, ENSG00000155749](https://v26.proteinatlas.org/ENSG00000155749.xml) · [HPA v25 table](../../../projects/HUMAN_PROTEIN_ATLAS/data/subcellular_location.tsv)
 
 ## Mouse reporter
 
