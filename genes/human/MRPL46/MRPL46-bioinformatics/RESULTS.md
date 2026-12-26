@@ -48,3 +48,5 @@ curl -fsSL 'https://pmc-oa-opendata.s3.amazonaws.com/PMC8664129.1/mmc2.xlsx' -o 
 python "$dir/mitocop.py" "$outdir/mmc2.xlsx" > "$outdir/mitocop.tsv"
 diff -u "$dir/mitocop.tsv" "$outdir/mitocop.tsv"
 ```
+
+The MitoCarta3.0 human inventory assigns MRPL46 to the mitochondrial matrix. The workbook row lists its experimental and computational evidence. To reproduce [mitocarta.tsv](mitocarta.tsv), run the gene-local mitocarta.py with xlrd and the [original human workbook](https://sites.broadinstitute.org/files/mitocarta/files/documents/human.mitocarta3.0.xls) as its sole argument. The first output line records the workbook SHA-256 digest.
