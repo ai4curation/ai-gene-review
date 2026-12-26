@@ -51,7 +51,6 @@ from ai_gene_review.validation.incoming_quote_dependencies import (
 FULL_RUN_PATTERNS = (
     "src/*",
     "conf/*",
-    "signed_excerpts/*",
     "scripts/*",
     "justfile",
     "project.justfile",

@@ -1,0 +1,9 @@
+# Evidence notes for Af293 gfa1
+
+NCBI Gene 3508772 names the Af293 locus *gfa1*. UniProt uses AFUA_6G06340 on E9R5E2. The Qin et al. protein and the Af293 reference translation agree at all 694 positions. The study's wall-composition result supports a contribution through amino-sugar precursor supply. The purified Gfa1 kinetics and ligand-bound structures cited here belong to Candida. [NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/3508772) · [Qin et al.](https://doi.org/10.1186/s12915-025-02184-0) · [Sequence comparison](gfa1-bioinformatics/RESULTS.md)
+
+The activity and pathway IBA rows share a deep ancestral node but have different supporting orthologs. The nearest catalytic seed is Candida Gfa1. The nearest pathway seed is human GFPT1. The SIS-domain assignments describe recognition and metabolism of phosphorylated carbohydrates. They do not, on their own, identify an individual substrate or pathway.
+
+QuickGO returned no is_a or part_of path from UDP-GlcNAc biosynthesis (GO:0006048) to carbohydrate metabolic process (GO:0005975). One is_a path to carbohydrate derivative metabolic process (GO:1901135) runs through amino sugar biosynthetic process (GO:0046349) and amino sugar metabolic process (GO:0006040). [QuickGO paths to GO:1901135](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO%3A0006048/paths/GO%3A1901135?relations=is_a%2Cpart_of) · [QuickGO paths to GO:0005975](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO%3A0006048/paths/GO%3A0005975?relations=is_a%2Cpart_of)
+
+The budding- and fission-yeast GO-CAMs place their Gfa1 activities in the cytosol. The Af293 GOA snapshot contains no cellular-component row, and the cited Aspergillus study does not localize endogenous Gfa1. The Af293 compartment remains unassigned. [Hexosamine module and yeast GO-CAMs](../../../modules/hexosamine_biosynthesis.yaml) · [Qin et al.](https://doi.org/10.1186/s12915-025-02184-0)

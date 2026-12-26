@@ -131,4 +131,61 @@ UniProt: A0A0S0WP14 (isoform E, TrEMBL) · FlyBase: FBgn0023095 · CG11282 · Dr
 - Pleiotropic non-core contexts (all adhesion/recognition manifestations): photoreceptor layer
   targeting, tracheal branch fusion, salivary-gland morphogenesis, wing-disc affinity boundaries,
   dendrite/olfactory targeting.
-</content>
+
+## Second look, December 2026 (re-review with no prior history record)
+
+Re-reviewed every row against the cited paper, refetched UniProt (A0A0S0WP14, entry version 61)
+and refetched GOA; the eleven GOA rows are unchanged from the cached file, and `just phylo DROME
+caps` writes nothing because caps has no IBA rows at all. The UniProt entry has dropped the
+`DR GO; GO:0071944; C:cell periphery; IEA:UniProtKB-ARBA` line that the previous review cited.
+
+What changed, and why:
+
+- **The homophilic-adhesion story is superseded.** A 2026 study identifies the teneurin Ten-m as
+  the Caps partner: expression analysis across projection-neuron types, AlphaFold2 and homology
+  modelling, an extracellular interactome assay, interface point mutants on both sides and
+  reciprocal S2 surface-binding assays
+  [PMID:42767218 "we found that Ten-m bound to Caps, and the binding was weakened or abolished by
+  mutations designed at the predicted interface"], and in the same assays
+  [PMID:42767218 "neither Ten-m nor Caps ECD exhibited robust homophilic binding"]. That agrees
+  with the visual-system reassessment [PMID:24386266 "We demonstrate that the recognition of the
+  M3 layer by photoreceptors is not mediated by Caps homophilic axon-target interactions."] and
+  with the olfactory work [PMID:19915565 "Moreover, Caps-mediated PN dendrite targeting was
+  independent of presynaptic ORNs and did not involve homophilic interactions."]. GO:0007156
+  homophilic cell-cell adhesion therefore moves from ACCEPT to MARK_AS_OVER_ANNOTATED (the S2
+  aggregation happened; it is of unclear in vivo relevance), and the proposed MF changes from
+  GO:0098632 cell-cell adhesion mediator activity to GO:0050839 cell adhesion molecule binding.
+- **NEW GO:0070983 dendrite guidance**, from the same paper plus PMID:19915565: Caps-positive
+  dendrites invade Ten-m territory in caps mutants, the binding-deficient capsF93A transgene
+  fails to rescue, and caps interacts transheterozygously with Ten-m.
+- **GO:0007416 synapse assembly moves from KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED.** Its own
+  cited paper reports no change in presynaptic sites in caps or caps trn mutant R8 axons
+  [PMID:24386266 "we found that Caps did not affect presynapse specification in R8
+  photoreceptors"]; the reduced nascent sites at muscle 12 follow from fewer stabilised myopodial
+  contacts, i.e. from recognition upstream of assembly.
+- **GO:0007155 cell adhesion moves from KEEP_AS_NON_CORE to ACCEPT**, resolving a disagreement
+  with the trn review, which already accepted the identical GOA row. With the homophilic child
+  downgraded, the general term is as precise as the evidence allows, and it is supported
+  experimentally by the retinal work [PMID:18350163 "We conclude that Capricious and Tartan
+  contribute to the adhesive properties of the cells in the morphogenetic furrow and that this
+  regulated adhesion participates in the control of spacing ommatidial clusters."].
+- **GO:0072499 photoreceptor cell axon guidance stays KEEP_AS_NON_CORE**, with new support from
+  PMID:26987017, which separates the steps: Caps is dispensable for initial R8 growth-cone
+  positioning but needed for consolidation in the superficial medulla.
+
+Considered and not done:
+
+- No compartment-boundary term is proposed. Caps and Trn are repeatedly described as affinity-
+  boundary proteins, but the only double-null test of the wing dorsal-ventral boundary found no
+  defect [PMID:18350163 "The fact that complete loss of both proteins does not affect DV boundary
+  formation or maintenance suggests that Caps and Tartan are not essential for compartmentalising
+  cells in this part of the wing."]; the leg result is a defect in boundary progression and
+  sharpening rather than in formation [PMID:17655839].
+- The folder uses the TrEMBL accession A0A0S0WP14 (Capricious, isoform E, 811 aa). This is the
+  right entry for the reviewed GOA rows: QuickGO returns the same eleven FlyBase annotations for
+  A0A0S0WP14, Q0E8F0 (isoform D) and Q9VU53 (isoform A), so the annotations are isoform-replicated
+  rather than isoform-specific, and no reviewed UniProt entry exists for caps. Q9VU53 carries one
+  extra row, an IntAct GO:0005515 protein binding with Q9VXZ2, which is not in the reviewed
+  entry's GOA file.
+- No GO-CAM model and no module mentions caps: `gocams/index.tsv` and the cached models were
+  searched by symbol, by FBgn0023095 and by all three accessions, with no hit.

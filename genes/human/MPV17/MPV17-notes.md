@@ -1,0 +1,9 @@
+# MPV17 literature notes
+
+In Figure 5a of Spinazzola et al., tagged MPV17 in HeLa and COS7 cells showed a distribution distinct from the peroxisomal marker PMP70. Figure 5b independently separated endogenous mouse liver MPV17 from purified peroxisomes, checking mitochondrial contamination with COX-IV. Together these results support the original negated peroxisome annotation for human MPV17. The result addresses this family member specifically. [Original study, Figures 4–5](https://mootha.med.harvard.edu/PubPDFs/Spinazzzola2006.pdf#page=4)
+
+Antonenkov et al. recorded channel conductance after reconstituting purified human MPV17 in an artificial membrane. Measurements on a reconstituted channel establish permeability in the assay. They do not identify the principal metabolite carried by human MPV17 in a living mitochondrial inner membrane. The uridine transport result from a later study was obtained with the Drosophila ortholog. [Human channel recording](https://pubmed.ncbi.nlm.nih.gov/25861990/) · [Drosophila transport experiment](https://pmc.ncbi.nlm.nih.gov/articles/PMC10558772/)
+
+## Peroxisome import model
+
+The Reactome Content Service identifies human MPV17 (P39210) explicitly in two PEX5 cargo reactions. The matrix cargo set R-HSA-9033148 includes the member R-HSA-9033146, labelled MPV17 at the peroxisomal membrane. Its precursor is modelled as cytosolic PTS1 cargo. This conflicts with the mitochondrial localization in Figure 5 of Spinazzola et al. The problem concerns the assignment of MPV17 as cargo, rather than the occurrence of PEX5-dependent import for other substrates. MPV17-reactome-participants.tsv records the event, compartment, membership path and accession for both sides of each reaction. [Reactome PTS1 cargo set](https://reactome.org/content/detail/R-HSA-9033148) · [Localization study](https://pubmed.ncbi.nlm.nih.gov/16582910/)

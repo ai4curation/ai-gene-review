@@ -292,3 +292,37 @@ explicit rather than silent.
 3. Reactome `R-SCE-981784` models Sae2 as a catalytic entity. If Reactome repoints the
    catalysis to Mre11, the derived `GO:0004520` row disappears; that is the upstream fix
    requested.
+
+## 2026-12-24: correction from the re-review of this review's REMOVE rows
+
+The knowledge gap recorded above rested on the statement that no nuclease-dead *Sae2*
+separation-of-function allele exists, the only candidate being G270D, which also abolishes DNA
+binding. That is no longer true as written. Arora et al., from the same laboratory as the 2007
+ssDNA-cleavage paper, report exactly that experiment
+[PMID:28970327 "Here we identify and characterize separation-of-function mutants that lack
+intrinsic nuclease activity or the ability to promote Mre11 endonucleolytic activity."], state the
+premise this review had treated as unreplicated
+[PMID:28970327 "Sae2 has intrinsic endonuclease activity, but the role of this activity has not
+been assessed independently from its functions in promoting Mre11 nuclease activity."], and assign
+the intrinsic activity a role
+[PMID:28970327 "In contrast, Sae2 nuclease activity is essential for DNA repair when the Mre11
+nuclease is compromised."].
+
+This does not disturb where the chemistry of the MRX-Sae2 resection reaction lives. Cannavo and
+Cejka attribute the incision to the Mre11 subunit, the Mre11 active-site mutant ensemble cuts
+nothing, InterPro renamed the family domain to "DNA endonuclease activator", and SGD annotates the
+2007 paper itself to `GO:0170053`. What it disturbs is the further claim that Sae2 has no activity
+of its own on any substrate, which the duplex-substrate controls do not test.
+
+Changes made in the review as a result:
+
+- `GO:0004520` (EXP, `PMID:18042458`): `REMOVE` to `UNDECIDED`. Both papers are abstract-only here,
+  the 2017 work has not been reproduced outside that laboratory, and Cannavo et al. found no
+  activity for Sae2 alone in their own assays, so the question needs a curator with both full texts.
+- Reactome `R-SCE-981784` defect: `REPOINT`/`PROBABLE` to `CHECK`/`SUSPECTED`.
+- UniProt `OUTDATED_STATEMENT` defect: confidence `PROBABLE` to `SUSPECTED`.
+- `knowledge_gaps[0]` rewritten around what is actually open: whether the intrinsic activity
+  matters in vivo when Mre11 is intact, which the 2017 alleles bear on but do not settle.
+- The two bare protein-binding rows for Mre11 and Xrs2 (`PMID:25231868`) moved from `REMOVE` to
+  `MODIFY` with `GO:0170053`, since the paper that reports the contact is the one that shows what
+  Sae2 does to the complex it binds.
