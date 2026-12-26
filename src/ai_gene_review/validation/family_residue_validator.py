@@ -40,7 +40,9 @@ from __future__ import annotations
 
 import http.client
 import json
+import re
 import ssl
+import sys
 import time
 import urllib.error
 import urllib.request
@@ -61,7 +63,64 @@ from ai_gene_review.etl.panther_families import (
 if TYPE_CHECKING:
     from ai_gene_review.etl.panther_families import MemberIndexGaps
 
+_YAML_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
 UNIPROT_JSON = "https://rest.uniprot.org/uniprotkb/{acc}.json"
+# Batch endpoint: one request returns many records. UniProt accepts at most 1,000
+# accessions per request and silently omits inactive ones; a page of results is
+# bounded by ``size`` and continued through the ``Link: rel="next"`` header.
+UNIPROT_BATCH = "https://rest.uniprot.org/uniprotkb/accessions"
+BATCH_SIZE = 400  # keeps the request URL well under common 8 KB limits
+RETRY_ATTEMPTS = 5  # waits 2, 4, 8 and 16 s unless the server asks for longer
+MAX_RETRY_WAIT = 120  # cap on an honoured Retry-After, in seconds
+# UniProtKB accession, optionally with an isoform suffix. Anything else goes
+# through the single-record path, because one malformed accession makes the
+# batch endpoint reject the whole request with a 400.
+UNIPROT_ACCESSION = re.compile(
+    r"(?:[OPQ][0-9][A-Z0-9]{3}[0-9]|[A-NR-Z][0-9](?:[A-Z][A-Z0-9]{2}[0-9]){1,2})"
+    r"(?:-[0-9]+)?"
+)
+
+
+class UniProtThrottled(RuntimeError):
+    """UniProt kept answering 429/503 to a batch request after every retry."""
+
+
+def _retry_wait(exc: Exception, attempt: int) -> float:
+    """Seconds to wait before the next attempt.
+
+    Exponential (2, 4, 8, ...) by default. A 429 or 503 that carries a numeric
+    ``Retry-After`` is honoured when it asks for longer, up to ``MAX_RETRY_WAIT``.
+
+    >>> _retry_wait(TimeoutError(), 1), _retry_wait(TimeoutError(), 3)
+    (2, 8)
+    >>> import email.message
+    >>> h = email.message.Message(); h["Retry-After"] = "30"
+    >>> _retry_wait(urllib.error.HTTPError("u", 429, "slow down", h, None), 1)
+    30
+    >>> h.replace_header("Retry-After", "9999")
+    >>> _retry_wait(urllib.error.HTTPError("u", 429, "slow down", h, None), 1)
+    120
+    """
+    wait: float = 2**attempt
+    if isinstance(exc, urllib.error.HTTPError) and exc.headers is not None:
+        value = exc.headers.get("Retry-After")
+        if value and value.strip().isdigit():
+            wait = max(wait, min(int(value.strip()), MAX_RETRY_WAIT))
+    return wait
+
+
+def _next_link(link_header: str | None) -> str | None:
+    """Return the ``rel="next"`` URL of a ``Link`` header, if any.
+
+    >>> _next_link('<https://x/y?cursor=a&size=2>; rel="next"')
+    'https://x/y?cursor=a&size=2'
+    >>> _next_link('<https://x/y?accessions=P1,P2&cursor=a>; rel="next"')
+    'https://x/y?accessions=P1,P2&cursor=a'
+    >>> _next_link(None) is None
+    True
+    """
+    match = re.search(r'<([^>]+)>\s*;\s*rel="next"', link_header or "")
+    return match.group(1) if match else None
 
 
 def _retryable_uniprot_error(exc: Exception) -> bool:
@@ -144,6 +203,108 @@ class InactiveEntryError(LookupError):
         return msg + ")"
 
 
+def _get_json(url: str, what: str) -> tuple[Any, Any]:
+    """GET a UniProt JSON document with retries; return ``(data, headers)``.
+
+    Transient failures (see :func:`_retryable_uniprot_error`) are retried up to
+    ``RETRY_ATTEMPTS`` times with the waits from :func:`_retry_wait`. The final
+    failure is raised as a RuntimeError naming ``what`` and the URL, with the
+    original exception (including an HTTPError's body) kept as ``__cause__``.
+    """
+    req = urllib.request.Request(url, headers={"User-Agent": "ai-gene-review"})
+    for attempt in range(1, RETRY_ATTEMPTS + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as fh:
+                return json.load(fh), getattr(fh, "headers", None)
+        except (OSError, json.JSONDecodeError, http.client.HTTPException) as exc:
+            if attempt == RETRY_ATTEMPTS or not _retryable_uniprot_error(exc):
+                # Keep the final HTTPError body available through __cause__;
+                # only responses discarded before another attempt are closed.
+                raise RuntimeError(
+                    f"Could not retrieve {what} from {req.full_url}"
+                ) from exc
+            wait = _retry_wait(exc, attempt)
+            if isinstance(exc, urllib.error.HTTPError):
+                # urlopen raised before entering the response context manager.
+                exc.close()
+            time.sleep(wait)
+    raise AssertionError("unreachable")
+
+
+def residue_site_accessions(review: Mapping) -> set[str]:
+    """Accessions whose sequences the residue checks of one family review read.
+
+    Site anchors (or the family ``reference_protein``) and every control that
+    declares a position, matching :func:`check_anchor_residues` and
+    :func:`check_controls`.
+
+    >>> sorted(residue_site_accessions({
+    ...     "reference_protein": {"id": "UniProtKB:P1"},
+    ...     "residue_sites": [
+    ...         {"positive_controls": [{"id": "UniProtKB:P2", "control_position": 5,
+    ...                                 "control_residue": "C"}]},
+    ...         {"anchor": {"id": "UniProtKB:P3"},
+    ...          "negative_controls": [{"id": "UniProtKB:P4"}]},
+    ...     ],
+    ... }))
+    ['UniProtKB:P1', 'UniProtKB:P2', 'UniProtKB:P3']
+    """
+    default_anchor = (review.get("reference_protein") or {}).get("id")
+    out: set[str] = set()
+    for site in review.get("residue_sites") or []:
+        anchor = (site.get("anchor") or {}).get("id") or default_anchor
+        if anchor:
+            out.add(anchor)
+        for control in (site.get("positive_controls") or []) + (
+            site.get("negative_controls") or []
+        ):
+            if (
+                control.get("id")
+                and control.get("control_position") is not None
+                and control.get("control_residue") is not None
+            ):
+                out.add(control["id"])
+    return out
+
+
+def residue_position_accessions(obj: Any, under: str | None = None) -> set[str]:
+    """UniProtKB accessions of every ResiduePosition (accession/position/residue).
+
+    Used to prefetch what gene residue claims and finding residue mappings will
+    check; non-UniProtKB prefixes are skipped because they are never fetched.
+    With ``under``, only positions inside a value of that key are collected.
+
+    >>> doc = {"a": [
+    ...     {"accession": "UniProtKB:P1", "position": 3, "residue": "K"},
+    ...     {"accession": "RefSeq:NP_1.1", "position": 3, "residue": "K"},
+    ...     {"accession": "UniProtKB:P2"},
+    ... ], "residue_claims": [{"anchor": {
+    ...     "accession": "UniProtKB:P3", "position": 1, "residue": "M"}}]}
+    >>> sorted(residue_position_accessions(doc))
+    ['UniProtKB:P1', 'UniProtKB:P3']
+    >>> sorted(residue_position_accessions(doc, under="residue_claims"))
+    ['UniProtKB:P3']
+    """
+    out: set[str] = set()
+    stack: list[tuple[Any, bool]] = [(obj, under is None)]
+    while stack:
+        node, inside = stack.pop()
+        if isinstance(node, dict):
+            acc = node.get("accession")
+            if (
+                inside
+                and isinstance(acc, str)
+                and "position" in node
+                and "residue" in node
+                and (":" not in acc or acc.startswith("UniProtKB:"))
+            ):
+                out.add(acc)
+            stack.extend((v, inside or k == under) for k, v in node.items())
+        elif isinstance(node, list):
+            stack.extend((v, inside) for v in node)
+    return out
+
+
 @dataclass
 class SequenceCache:
     """Fetches and caches UniProt sequences.
@@ -163,28 +324,124 @@ class SequenceCache:
     _inactive: dict[str, InactiveEntryError] = field(default_factory=dict)
 
     def _fetch_json(self, acc: str) -> dict:
-        req = urllib.request.Request(
-            UNIPROT_JSON.format(acc=acc), headers={"User-Agent": "ai-gene-review"}
+        data, _ = _get_json(
+            UNIPROT_JSON.format(acc=acc), f"UniProt record {acc}"
         )
-        # Three total attempts, with only 2s and 4s waits. A successful record
-        # still passes through the same validation and persistent cache paths.
-        attempts = 3
-        for attempt in range(1, attempts + 1):
-            try:
-                with urllib.request.urlopen(req, timeout=60) as fh:
-                    return json.load(fh)
-            except (OSError, json.JSONDecodeError, http.client.HTTPException) as exc:
-                if attempt == attempts or not _retryable_uniprot_error(exc):
-                    # Keep the final HTTPError body available through __cause__;
-                    # only responses discarded before another attempt are closed.
-                    raise RuntimeError(
-                        f"Could not retrieve UniProt record {acc} from {req.full_url}"
-                    ) from exc
-                if isinstance(exc, urllib.error.HTTPError):
-                    # urlopen raised before entering the response context manager.
-                    exc.close()
-                time.sleep(2 ** attempt)
-        raise AssertionError("unreachable")
+        return data
+
+    def prefetch(self, accessions: Iterable[str]) -> int:
+        """Fetch every uncached accession in batches; return how many were written.
+
+        One request covers up to ``BATCH_SIZE`` accessions, so a cold cache costs a
+        handful of requests instead of one per protein. Each record passes through
+        the same validation as a single fetch and lands in the same ``.seq``/``.sv``
+        files. Accessions the batch does not return (inactive, merged or unknown
+        ones), and ones that do not look like UniProtKB accessions, are left for
+        :meth:`get`, whose single-record fetch classifies them.
+
+        Prefetching is an optimisation only. A chunk UniProt rejects outright (one
+        bad accession makes the whole request a 400) is split in half until the
+        offender is isolated; any other failure of a chunk is reported as a
+        warning and its accessions are left to :meth:`get`. The exception is
+        throttling: if UniProt is still answering 429 (or 503) after the retries,
+        :class:`UniProtThrottled` is raised rather than falling back to hundreds
+        of single requests against a server that has just asked us to slow down.
+        """
+        wanted: list[str] = []
+        seen: set[str] = set()
+        for accession in accessions:
+            acc = accession.split(":")[-1].strip()
+            if not acc or acc in seen or acc in self._mem or acc in self._inactive:
+                continue
+            seen.add(acc)
+            if (self.cache_dir / f"{acc}.seq").exists():
+                continue
+            if UNIPROT_ACCESSION.fullmatch(acc):
+                wanted.append(acc)
+        if not wanted:
+            return 0
+        self.cache_dir.mkdir(parents=True, exist_ok=True)
+        stats = {"written": 0, "requests": 0, "failed": 0}
+        for start in range(0, len(wanted), BATCH_SIZE):
+            self._prefetch_chunk(wanted[start : start + BATCH_SIZE], stats)
+        message = (
+            f"UniProt prefetch: {stats['written']} of {len(wanted)} sequences in "
+            f"{stats['requests']} request(s)"
+        )
+        if stats["failed"]:
+            message += (
+                f"; {stats['failed']} accession(s) left to single-record fetches "
+                "after batch failures"
+            )
+            # Surfaces in the Actions run summary, so a degraded prefetch (and
+            # any request volume that follows) is not silent.
+            print(f"::warning title=UniProt prefetch degraded::{message}", file=sys.stderr)
+        else:
+            print(message, file=sys.stderr)
+        return stats["written"]
+
+    def _prefetch_chunk(self, chunk: list[str], stats: dict[str, int]) -> None:
+        """Fetch one chunk of accessions; bisect it if UniProt rejects the request."""
+        requested = set(chunk)
+        url: str | None = (
+            f"{UNIPROT_BATCH}?accessions={','.join(chunk)}"
+            f"&fields=accession,sequence,sequence_version"
+            f"&format=json&size={BATCH_SIZE}"
+        )
+        # Bound the pagination: a chunk never needs more pages than this, and a
+        # server that repeats a cursor must not loop us forever.
+        pages_left = len(chunk) // BATCH_SIZE + 2
+        try:
+            while url and pages_left > 0:
+                pages_left -= 1
+                stats["requests"] += 1
+                data, headers = _get_json(url, f"{len(chunk)} UniProt records (batch)")
+                results = data.get("results") if isinstance(data, dict) else None
+                new = 0
+                for record in results or []:
+                    acc = record.get("primaryAccession") if isinstance(record, dict) else None
+                    if acc not in requested or acc in self._mem:
+                        continue
+                    try:
+                        seq = self._record_sequence(acc, record)
+                    except InactiveEntryError:
+                        continue  # remembered in self._inactive; get() raises it
+                    except RuntimeError:
+                        continue  # malformed record: get() refetches and reports it
+                    (self.cache_dir / f"{acc}.seq").write_text(seq)
+                    version = record.get("entryAudit", {}).get("sequenceVersion")
+                    if version is not None:
+                        (self.cache_dir / f"{acc}.sv").write_text(str(version))
+                        self._versions[acc] = version
+                    self._mem[acc] = seq
+                    stats["written"] += 1
+                    new += 1
+                if not new:
+                    break
+                url = _next_link(headers.get("Link") if headers else None)
+        except RuntimeError as exc:
+            cause = exc.__cause__
+            code = cause.code if isinstance(cause, urllib.error.HTTPError) else None
+            if code in {429, 503}:
+                raise UniProtThrottled(
+                    f"{exc}; UniProt is throttling this client, so the remaining "
+                    "accessions were not fetched one by one"
+                ) from cause
+            if code is not None and 400 <= code < 500 and len(chunk) > 1:
+                # One unacceptable accession fails the whole request: isolate it.
+                half = len(chunk) // 2
+                self._prefetch_chunk(chunk[:half], stats)
+                self._prefetch_chunk(chunk[half:], stats)
+                return
+            stats["failed"] += sum(1 for acc in chunk if acc not in self._mem)
+            print(f"WARNING: {exc}; falling back to single-record fetches", file=sys.stderr)
+        except ValueError as exc:  # e.g. an unusable next-page URL
+            stats["failed"] += sum(1 for acc in chunk if acc not in self._mem)
+            print(
+                f"WARNING: UniProt batch pagination failed ({exc}); falling back to "
+                "single-record fetches",
+                file=sys.stderr,
+            )
 
     def _record_sequence(self, acc: str, data: object) -> str:
         """Validate a response before caching or classifying a cited accession.
@@ -1336,6 +1593,16 @@ def main(argv: list[str] | None = None) -> int:
     if not paths:
         print("No family review files found.")
         return 0
+
+    # One batched download for every sequence the checks below will read, so a
+    # cold cache costs a few requests rather than one per protein (#9517).
+    SequenceCache(args.cache_dir).prefetch(
+        acc
+        for path in paths
+        for acc in residue_site_accessions(
+            yaml.load(path.read_text(), Loader=_YAML_LOADER) or {}
+        )
+    )
 
     all_results: list[ResidueCheck] = []
     for path in paths:

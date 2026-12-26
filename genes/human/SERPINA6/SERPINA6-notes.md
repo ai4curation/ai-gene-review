@@ -87,8 +87,11 @@ as semidominant/codominant for the biochemical trait
 Biochemical hallmark: low total cortisol with usually normal free cortisol and ACTH.
 [PMID:20610591 "normal free serum and salivary cortisol and plasma ACTH"]
 [PMID:10634411 "normal plasma ACTH levels (38-49 pg/mL; normal, <50 pg/mL)"]
-ACTH is not always normal: one CBG Lyon homozygote had a mildly raised baseline value
-[PMID:40365551 "Baseline ACTH was mildly elevated at 109 pg/mL"].
+ACTH is not always normal: two of three CBG Lyon homozygous brothers had a baseline value above the stated
+reference range (109 pg/mL against an upper limit of 81.74; 71.75 against 63.12). The authors did not regard
+the proband's value as a significant elevation
+[PMID:40365551 "Baseline ACTH was mildly elevated at 109 pg/mL"]
+[PMID:40365551 "the lack of significant ACTH elevation argues against this"].
 [PMID:20610591 "All mutant homozygotes have very low total serum cortisol, but normal free serum cortisol levels"]
 [PMID:10634411 "an increase in the percentage of nonprotein-bound cortisol offsets the low cortisol levels to give approximately normal concentrations of free cortisol in serum"]
 Clinical picture: fatigue, chronic pain, relative hypotension, with incomplete penetrance.

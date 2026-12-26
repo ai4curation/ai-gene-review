@@ -522,7 +522,7 @@ Verbatim support is in section 2-J. Summary of what was and was not shown:
 
 **Do patients show mtDNA depletion clinically?**
 - Muscle: only one patient (S1, L211F) has muscle data, and it is respiratory-chain enzymology, not mtDNA quantification.
-- Fibroblasts: three patients (L211F sibs; P152S/G465R) show 44–82% of control (44% and 55% for the L211F sibs in low serum, 65% for P152S/G465R), i.e. mild reduction, not in the diagnostic range for depletion; clear only in quiescent culture.
+- Fibroblasts: three patients (L211F sibs; P152S/G465R) show 44–82% of control (44% and 55% for the L211F sibs in low serum, PMID:25738457; 65% for P152S/G465R, PMID:27903293), i.e. mild reduction, not in the diagnostic range for depletion; clear only in quiescent culture.
 - No other clinical report in the cache (Tsuji, Louro, Nagappa, Koenig, Hegde, Kennedy, Alammary) reports muscle biopsy, mtDNA copy number, lactic acidosis or other mitochondrial-disease markers; Alammary reports an MRS lactate peak that the authors attribute to respiratory acidosis. Koenig 2017 reportedly does not discuss mtDNA depletion **[web summary]**.
 - Conclusion for curation: "mtDNA depletion syndrome" for ABAT rests on one family plus cell models from one laboratory. The GABA-catabolic defect is established by enzyme assay, metabolites and MRS in multiple families.
 
@@ -610,3 +610,46 @@ According to PubMed:
   cell number". This corrects my earlier statement that no germline knockout data exist. A
   high-throughput lethality call shows the gene is required, not what it does, so it supports no
   molecular-function or process annotation by itself.
+
+
+## 2026-12 follow-up: reconciliation with the dismech entry
+
+The dismech GABA-transaminase deficiency entry was reconciled against this review and adopted
+its core function (GO:0034386 in GO:0009450 and GO:0006540, matrix, homodimer GO:0032144), with
+the nucleotide role lowered to hypothetical. Three leads came back for this side; each was
+checked against the cached sources before changing anything.
+
+1. **Beta-alanine.** [PMID:11238307 "RESULTS: GABA-T-deficient lymphoblasts showed diminished enzyme activity, with"]
+   (abstract continues: both [15N]GABA and [15N]beta-alanine as substrate; vigabatrin inhibits
+   both) and [PMID:11238307 "transaminases are identical."]. Together with CSF beta-alanine
+   accumulation in the first patient (PMID:6148708) this is human evidence that ABAT catalyses
+   the first step of beta-alanine breakdown. Added `GO:0019484` beta-alanine catabolic process
+   as a NEW, non-core row (IMP, PMID:11238307). Bar for NEW: the enzyme does the step
+   (participation, not necessity); comparator query by term id across all species returns
+   positives (rat Aldh6a1 IDA; Arabidopsis POP2, the plant GABA transaminase, IMP), so a
+   same-role enzyme already carries the term; term verified live in QuickGO, not obsolete, not
+   an ancestor or descendant of another term on the gene. GO has no beta-alanine:2-oxoglutarate
+   activity term (only pyruvate-dependent GO:0016223), raised as a question. The GO:0047298
+   reason now separates beta-alanine (human evidence) from aminoisobutyrate (rat only).
+2. **Nucleoside-salvage gap tightened.** The 2015 paper contains no dNTP pool measurement
+   ("nucleotide pools" there are the supplements added to the medium). In the 2016 vigabatrin
+   series [PMID:27903293 "Like mtDNA content, GABA-T activity diminished with increasing dose of Vigabatrin and uniformly showed greater compromise compared to control than mtDNA content at every dose."],
+   so the mtDNA effect tracks loss of catalysis. This favours lost transaminase flux over a
+   transaminase-independent second function; it does not exclude the latter. Still a knowledge
+   gap, still no annotation.
+3. **Core function quote** from PMID:27903293 replaced with one about GABA-T activity only, so
+   the core function no longer cites a sentence that also asserts the mtDNA role. Review status
+   set to DRAFT, the value `update-status` computes (the command reported the mismatch but did
+   not write it).
+
+Considered and left unchanged: GO:0006540 and GO:0009450 in the core function (ABAT performs a
+step of both; GABA clearance is what fails in the disease), GO:0032144, GO:0032145 non-core,
+GO:0051537 NEW non-core, and the module not modelling the nucleotide role.
+
+Left for separate PRs (curation gaps, not knowledge gaps): the PTHR43206 family review's
+`GO:0047298` scope reason could now cite PMID:11238307 as the human evidence for beta-alanine;
+human ALDH6A1 lacks `GO:0019484` although rat Aldh6a1 carries it by IDA. Arabidopsis POP2, used
+as a comparator for `GO:0019484`, is the pyruvate/glyoxylate-dependent GABA transaminase
+(PMID:19264755 in the gaba_shunt module), so it shares the pathway step with ABAT, not the
+exact reaction. A UniProt source defect (CHECK) asks whether the "By similarity" tag on the
+beta-alanine conversion can be upgraded to PMID:11238307.

@@ -1,0 +1,8 @@
+# Ichthyin, magnesium and epidermal differentiation
+
+Loss of mouse Nipal4 lowered magnesium in differentiating keratinocytes and disrupted epidermal lipid organization [PMID:29174370, PMID:38692573]. In human epidermis, immunoelectron and confocal microscopy placed ichthyin at desmosomes and keratins [PMID:22258272]. In situ hybridization also identified its expression in the granular layer [PMID:20016120]. These studies independently support the magnesium-handling and localization assignments. The IEA and ISS cell-surface rows ultimately cite mouse Nipa2, a paralog.
+
+The oocyte study reported Mg flux for a protein named NIPA4. Its accession sentence points to NIPAL2, but its reported human and mouse loci point to NIPAL4. Mouse GenBank AK035561 lists clone 9530066K23, differing by one digit from the identifier printed in the paper, and the reverse primer matches the mouse Nipal4 transcript. The mouse keratinocyte knockout independently links this gene to magnesium accumulation. It cannot identify the cDNA used in the oocyte assay. This evidence does not establish human channel kinetics or a lipid enzyme activity [PMID:18667602, PMID:29174370].
+Primary literature and sequence records were examined manually. The Perplexity provider was unavailable.
+
+In human HaCaT keratinocytes, NIPAL4 knockdown attenuated the rise in intracellular magnesium after magnesium supplementation (PMID:35008494, Fig. 3). The fluorescence assay and the Nipal4-null mouse measurements support a role in cellular magnesium accumulation. Neither experiment identifies the permeating protein. Given the conflicting identifiers for the 2008 oocyte construct, its currents cannot establish a direct molecular transport activity for NIPAL4.

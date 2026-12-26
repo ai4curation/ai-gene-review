@@ -121,3 +121,36 @@
   the computed interface class to unresolved, because R262 itself is outside the 4.5 A cutoff;
   its neighbours A261, K264 and T265 remain G-alpha-q contacts, and the published coupling defect
   is unchanged. No annotation action changes.
+
+## 2026-12-19: module, GO-CAM decision, follow-up fixes
+
+- **Module.** `modules/gnrh_receptor_signaling.yaml` is new. The companion disease entry pointed out
+  that core_functions names three processes (GO:0007200, GO:0097211, GO:0032278) without their order.
+  The module gives the order: GnRH binding to the receptor at the plasma membrane, Gq/11 activation,
+  then phospholipase C-beta, calcium and protein kinase C, which it includes by reference to
+  `gpcr_plc_calcium_pkc_signaling` (the same pattern as the angiotensin II and calcium-sensing
+  receptor modules). It is a receptor signalling mechanism, not a tissue context: the gonadotrope is
+  recorded as cell-type context and the gonadotropin subunits and secretory machinery are named as
+  the outcome, not modelled as parts. `kndy_gnrh_pulse_generator` is unchanged; it ends at GnRH
+  release, where this module begins. Members and PANTHER ids were read from the members' UniProt
+  records and `interpro/panther/PTHR24241/PTHR24241-paint.tsv`.
+- **GO-CAM.** Checked again on current main: `gocams/index.tsv` has no activity for GNRHR, mouse
+  Gnrhr or rat Gnrhr. The only cached model that mentions GnRH is gomodel:68d5ebd600001111
+  (kisspeptin and KISS1R in GnRH neurons), which stops at GnRH release and has no pituitary activity,
+  so there is nothing to review. No model was authored. This repository is read-only for GO-CAMs
+  (the gocam-curation skill: models are cached and reviewed, never edited or uploaded), and it has no
+  committed form for a proposed model; the only way to deliver one is to create it in Noctua, which
+  was not done. The module carries the same content in the repository's own form. A model, if
+  someone creates it, would have four activities: GNRH1 with GO:0005183 in the extracellular region;
+  GNRHR with GO:0004968 at the plasma membrane; GNAQ (or GNA11) with GO:0003925; PLCB1 with
+  GO:0004435; each directly positively regulating the next, all part of GO:0007200, with
+  PMID:8386108, PMID:10734055 and PMID:18708085 as evidence.
+- **GO:0034975 protein folding in endoplasmic reticulum** (used in the disease entry for the
+  misfolding mechanism) was considered for the gene and not proposed. Folding is done to the
+  receptor by the endoplasmic reticulum chaperone and quality-control machinery; the receptor is the
+  substrate and does none of that work, so by the participation test it is not a function of GNRHR.
+  The term is right for the disease mechanism node, where it names the process that fails.
+- **Follow-up to the merged review's optional suggestions:** `file:rules/arba/_interpro2go.txt` is
+  now declared in references; core_functions quotes the sentence about the receptor reaching the
+  plasma membrane; the suggested experiment no longer calls R262Q and R262W interface variants; the
+  unwrapped paragraph in RESULTS.md is rewrapped.

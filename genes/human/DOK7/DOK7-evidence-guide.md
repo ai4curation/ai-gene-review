@@ -1,11 +1,11 @@
 # DOK7 source and assay guide
 
-The review preserves 16 imported source assertions and four official products. Their actions are four ACCEPT, five KEEP_AS_NON_CORE and seven MODIFY. One additional proposed molecular-function annotation uses ISS evidence from the mouse ortholog. This guide distinguishes underlying observations from their interpretation.
+The review preserves 16 imported source assertions and four official products. Their actions are four ACCEPT, four KEEP_AS_NON_CORE and eight MODIFY. One additional proposed molecular-function annotation uses ISS evidence from the mouse ortholog. This guide distinguishes underlying observations from their interpretation.
 
 | Source | Actual access and decisive scope | Limits |
 |---|---|---|
 | [PMID:20603078](https://pmc.ncbi.nlm.nih.gov/articles/PMC2917201/) | Genuine full XML cache; Results on PH–PTB/MUSK binding, dimerization and kinase stimulation; Experimental Procedures for protein purification, crystallography, lipid binding and kinase assay. | Human PH–PTB 1–220 supplies solution binding/oligomerization; mouse PH–PTB supplies the ligand-bound structure, lipid and direct kinase assays; MUSK 529–868 is rat. Mouse full-length Dok7 is used in NIH3T3. |
-| [PMID:16794080](https://pubmed.ncbi.nlm.nih.gov/16794080/) | Verified complete abstract; exact mouse GO annotations provide additional curator-grounded process/location assertions. | Publisher retrieval failed. Detailed full Methods and source-specific donor assays were not independently recovered. |
+| [Okada et al., Figures 3C and 4](https://mhlw-grants.niph.go.jp/system/files/2006/063121/200631001B/200631001B0009.pdf#page=6) | Figure 3C counts acetylcholine receptor clusters after Dok-7 knockdown in C2 myotubes with and without agrin. Figure 4 shows receptor clusters in wild-type embryonic diaphragm and their absence in Dok7-null mice. | These mouse experiments establish the effect of Dok-7 on clustering. The contribution of Rac to the measured effect remains open. The repository publication cache contains the abstract. |
 | [PMID:21041412](https://pmc.ncbi.nlm.nih.gov/articles/PMC2964755/) | Full PMC original separately recovered; Figures 1–5, Discussion and Methods on DNA constructs, cell culture, affinity purification, biochemical analyses and MS. | Normal cache remains abstract-only. Murine BAE96740 was cloned from C2 cells; peptide pull-down is from lysate. Rac/Rho GEF linkage is proposed in Discussion. |
 | [PMID:32296183](https://pubmed.ncbi.nlm.nih.gov/32296183/) | Protected full main cache, Generation and characterization of HuRI; IntAct pair records listed below. | General orthogonal-assay performance is not claimed as individual-pair validation or a native DOK7–EFEMP2 function. |
 | [HPA DOK7](https://www.proteinatlas.org/ENSG00000175920-DOK7/subcellular) | Official [target XML](https://www.proteinatlas.org/ENSG00000175920.xml), ICC/IF summary and HPA059449/HPA062780 subassays. | Actual annotations were read; image pixels were not independently scored. No natural product identity is assigned. |
@@ -26,9 +26,6 @@ Receptor tyrosine kinase binding GO:0030971 is a verified descendant of protein 
 ## Supporting clinical and sequence references
 
 PMIDs [16917026](https://pubmed.ncbi.nlm.nih.gov/16917026/), [17439981](https://pubmed.ncbi.nlm.nih.gov/17439981/), [19261599](https://pubmed.ncbi.nlm.nih.gov/19261599/), [20012313](https://pubmed.ncbi.nlm.nih.gov/20012313/) and [22661499](https://pubmed.ncbi.nlm.nih.gov/22661499/) were verified and read at abstract level. They support human synaptopathy, variable severity and reported variant assays; detailed constructs or Methods are not invented. PMIDs 14702039, 15489334 and 15815621 are sequence-resource context, assessed through their abstracts and official UniProt provenance. Available full caches were not treated as fully read simply because their metadata says full text.
-
-The only newly reproduced publication excerpts are in the review YAML: eight words from PMID:32296183, nine from PMID:20603078 and eight from PMID:21041412, each used once. Reference-only support elsewhere reuses the same underlying evidence without repeating quotation text.
-
 
 ## Review follow-up
 
