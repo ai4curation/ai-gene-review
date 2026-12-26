@@ -107,7 +107,8 @@ wrong twice: the scan had been truncated to the first 40 GOA files, and 127 was 
 sample's row total rather than its MODIFY count. Recounted over the whole corpus, the
 population is every review row whose **GOA-sourced** label begins `obsolete ` -- that is,
 rows where the obsoletion was visible to the review's author -- which is 723 rows on 448
-distinct (gene, term) pairs across 367 gene folders. Of those: MODIFY 576 (79.7%, every one
+distinct (gene, term) pairs across 392 gene folders (367 distinct gene symbols; symbols
+recur across organisms, so the folder count is the larger one). Of those: MODIFY 576 (79.7%, every one
 carrying a replacement term), MARK_AS_OVER_ANNOTATED 53, REMOVE 52, ACCEPT 23,
 KEEP_AS_NON_CORE 8, UNDECIDED 8, TOO_GENERAL 3. So repointing is the dominant practice but
 not the only one, and the conclusion the count supports is the narrow one: a MODIFY onto a
