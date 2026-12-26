@@ -11,3 +11,9 @@ Landry and Pell identified the large chain in chloroplasts of hybrid poplar clon
 Sharwood and colleagues tested a land-plant large-chain replacement in tobacco. Their kinetics describe the assembled hybrid enzyme. [PMID:17993544 "Plastomic replacement of the tobacco (Nicotiana tabacum) Rubisco large subunit gene (rbcL) with that from sunflower (Helianthus annuus; rbcL(S)) produced tobacco(Rst) transformants that produced a hybrid Rubisco consisting of sunflower large and tobacco small subunits (L(s)S(t))." "The tobacco(Rst) plants required CO(2) (0.5% v/v) supplementation to grow autotrophically from seed despite the substrate saturated carboxylation rate, K(m), for CO(2) and CO(2)/O(2) selectivity of the L(s)S(t) enzyme mirroring the kinetically equivalent tobacco and sunflower Rubiscos."]
 
 The carboxylation and oxygenation reactions initiate different pathways. [PMID:11866526 "Ribulose-1,5-bisphosphate carboxylase/oxygenase (rubisco) catalyzes the initial steps of photosynthetic carbon reduction and photorespiratory carbon oxidation cycles by combining CO(2) and O(2), respectively, with ribulose-1,5-bisphosphate."]
+
+## Magnesium ligands in the poplar RuBisCO large chain
+
+Taylor and Andersson solved the activated, unliganded spinach enzyme. [PMID:8548461 "The refined crystal structure of activated Rubisco shows that the magnesium ligands are Asp 203, Glu 204, the carbamate of Lys 201, and three water molecules."]
+
+I checked the corresponding residues against the 475-residue sequence in the reviewed poplar record using `uv run ai-gene-review sequence-read residues POPTR rbcL K201 D203 E204`. Poplar A4GYR8 sequence version 1 has Lys201, Asp203 and Glu204 at the three positions identified as protein ligands in spinach. The sequence check establishes conservation. Carbamylation and metal coordination in poplar are inferred from the spinach structure.
