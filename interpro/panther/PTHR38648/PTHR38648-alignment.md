@@ -4,6 +4,8 @@ All nine release-tree leaves retain the four aligned residues of the human FFDY 
 
 PANTHER release 19.0, PTHR38648. Select the unique FFDY in ungapped Q96LL3 and the UniProt transmembrane interval 100–120 (one-based, inclusive). Map both intervals back to columns of the PANTHER alignment, then read those columns in each leaf without dropping gaps. The last column records aligned sequence, not an experimental topology measurement.
 
+To reproduce the table from the repository root, run `uv run python interpro/panther/PTHR38648/alignment_windows.py` using the local PANTHER 19.0 release database.
+
 ```text
 Species | UniProt | PANTHER leaf | FFDY window | Residues aligned to Q96LL3 100–120
 HUMAN | Q96LL3 | PTN002533127 | FFDY | PGLFHHILVGLLVVAFFFLLF
