@@ -61,6 +61,19 @@ def test_min_activities_counts_only_assessed_activities(gocams: Path) -> None:
     assert rank_gocams(gocams, min_activities=4) == []
 
 
+def test_unassessed_activities_are_counted_separately(gocams: Path) -> None:
+    rows = {row.model_id: (row.assessed, row.unassessed) for row in rank_gocams(gocams)}
+    assert rows["partly_assessed"] == (3, 1)
+    assert rows["perfect"] == (2, 0)
+
+
+def test_malformed_review_error_names_the_file(gocams: Path) -> None:
+    bad = gocams / "perfect" / "perfect-review.yaml"
+    bad.write_text("activity_reviews: [1\nmodel: x")
+    with pytest.raises(yaml.YAMLError, match="perfect-review.yaml"):
+        rank_gocams(gocams)
+
+
 def test_cli_prints_tsv_with_limit(gocams: Path) -> None:
     result = CliRunner().invoke(
         app, ["rank-gocams", "--gocams-dir", str(gocams), "--min-activities", "2", "--limit", "2"]

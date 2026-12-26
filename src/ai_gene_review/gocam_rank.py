@@ -25,11 +25,17 @@ _LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
 
 @dataclass(frozen=True)
 class RankedModel:
-    """One reviewed model's score and the counts behind it (one TSV row)."""
+    """One reviewed model's score and the counts behind it (one TSV row).
+
+    ``assessed`` and ``unassessed`` count the review's activities with and
+    without a verdict. The score covers only the assessed ones, so a high score
+    beside many unassessed activities means "barely started", not "good".
+    """
 
     score: float
     model_id: str
-    activities: int
+    assessed: int
+    unassessed: int
     ok: int
     uncertain: int
     wrong: int
@@ -67,19 +73,22 @@ def score_review(model_id: str, review: dict[str, Any]) -> Optional[RankedModel]
 
     >>> row = score_review("m1", {"title": "A\\n  model", "activity_reviews": [
     ...     {"verdict": "OK"},
-    ...     {"verdict": "WRONG", "consistency": "CONFLICT", "qc_flags": ["GENERIC_MF"]}]})
-    >>> (row.score, row.activities, row.wrong, row.conflicts, row.qc_flags, row.title)
-    (0.5, 2, 1, 1, 1, 'A model')
+    ...     {"verdict": "WRONG", "consistency": "CONFLICT", "qc_flags": ["GENERIC_MF"]},
+    ...     {"activity_id": "not yet assessed"}]})
+    >>> (row.score, row.assessed, row.unassessed, row.wrong, row.conflicts, row.qc_flags, row.title)
+    (0.5, 2, 1, 1, 1, 1, 'A model')
     """
     counts = verdict_counts(review)
     score = verdict_score(counts)
     if score is None:
         return None
     activities = review["activity_reviews"]
+    assessed = sum(counts[verdict] for verdict in VERDICT_WEIGHTS)
     return RankedModel(
         score=score,
         model_id=model_id,
-        activities=sum(counts[verdict] for verdict in VERDICT_WEIGHTS),
+        assessed=assessed,
+        unassessed=len(activities) - assessed,
         ok=counts["OK"],
         uncertain=counts["UNCERTAIN"],
         wrong=counts["WRONG"],
@@ -99,9 +108,11 @@ def rank_gocams(gocams_dir: Path, min_activities: int = 1) -> list[RankedModel]:
     """
     rows = []
     for path in iter_review_files(gocams_dir):
-        review = yaml.load(path.read_text(encoding="utf-8"), Loader=_LOADER) or {}
+        # Parse from the handle, not a string, so a YAML error names the file.
+        with path.open(encoding="utf-8") as handle:
+            review = yaml.load(handle, Loader=_LOADER) or {}
         row = score_review(path.parent.name, review)
-        if row is not None and row.activities >= min_activities:
+        if row is not None and row.assessed >= min_activities:
             rows.append(row)
     return sorted(rows, key=lambda row: row.sort_key)
 

@@ -84,7 +84,8 @@ just rank-gocams -o reports/gocam-ranking.tsv
 The score is the mean over a model's activities of OK = 1, UNCERTAIN = 0.5 and
 WRONG = 0. Ties go to more WRONG activities, then more conflicts with gene
 reviews, then more QC flags. It is computed on each run and not stored in the
-reviews. Unreviewed models are not listed.
+reviews. Unreviewed models are not listed. Only activities with a verdict count,
+so check the `unassessed` column before reading a high score as a good model.
 
 ## Referencing GO-CAMs from modules
 
