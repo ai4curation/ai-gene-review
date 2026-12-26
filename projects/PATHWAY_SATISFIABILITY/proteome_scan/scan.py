@@ -154,9 +154,11 @@ def go_release() -> str:
 def summarize(results: dict[str, dict]) -> dict:
     """Counts over in-scope modules, the numbers the README table reports.
 
-    A step reached through ``module_ref`` appears in every module that includes it; holes
-    and missing steps are counted once per step (the ``module#`` prefix is dropped).
-    Missing steps are counted only in near-complete modules.
+    Holes and missing steps are counted once per step id, with any ``module#`` prefix
+    dropped. That merges a step reached through ``module_ref`` from several modules, and
+    also steps of the same id in different modules (the same activity modelled twice).
+    When merged holes differ in candidate count, the one from the last module in name
+    order is counted. Missing steps are counted only in near-complete modules.
 
     >>> hole = {"step": "m#a", "candidate_count": 1}
     >>> results = {

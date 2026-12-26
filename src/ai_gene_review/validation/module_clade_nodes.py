@@ -95,6 +95,7 @@ def iter_clade_node_uses(obj: object, path: str = "$") -> Iterator[CladeNodeUse]
                     for node in obj["clade_nodes"]
                     if isinstance(node, dict)
                     and isinstance(node.get("term"), dict)
+                    and _term_id(node)
                     and (label := node["term"].get("label")) is not None
                     and label != _term_id(node).split(":", 1)[-1]
                 ),

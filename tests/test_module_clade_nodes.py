@@ -119,12 +119,42 @@ def test_label_must_be_the_bare_node_id():
     assert errors == [expected]
 
 
+def test_label_is_not_judged_when_the_node_has_no_id():
+    descriptor = family(["PANTHER:PTN2"])
+    descriptor["clade_nodes"][0]["term"] = {"label": "anything"}
+    errors, _ = check(descriptor)
+    assert len(errors) == 1 and "got <missing>" in errors[0]
+
+
 def test_empty_clade_nodes_is_not_a_use():
     assert list(iter_clade_node_uses(doc(family([])))) == []
 
 
 FIXTURE = yaml.safe_load(Path("tests/input/panther_clade_nodes.yaml").read_text())
-MODULES_WITH_CLADE_NODES = ["modules/bacterial_flagellar_assembly_export.yaml"]
+RECORDED_NODES = {f"PANTHER:{clade['node']}" for clade in FIXTURE["clades"]}
+
+
+def modules_with_clade_nodes() -> dict[str, list[CladeNodeUse]]:
+    """Every module that declares clade nodes, found by reading the modules themselves."""
+    found = {}
+    for path in sorted(Path("modules").glob("*.yaml")):
+        if "clade_nodes" not in (text := path.read_text()):
+            continue
+        if uses := list(iter_clade_node_uses(yaml.safe_load(text))):
+            found[str(path)] = uses
+    return found
+
+
+CLADE_NODE_MODULES = modules_with_clade_nodes()
+
+
+def test_flagellar_module_declares_its_two_clade_nodes():
+    """Removing either node from the pilot module is a visible change."""
+    uses = CLADE_NODE_MODULES["modules/bacterial_flagellar_assembly_export.yaml"]
+    assert {curie for use in uses for curie in use.ptn_curies} == {
+        "PANTHER:PTN002145799",
+        "PANTHER:PTN001252392",
+    }
 
 
 def fixture_tree(family_id: str):
@@ -138,15 +168,17 @@ def fixture_tree(family_id: str):
     }
 
 
-@pytest.mark.parametrize("path", MODULES_WITH_CLADE_NODES)
+@pytest.mark.parametrize("path", sorted(CLADE_NODE_MODULES))
 def test_module_clade_nodes_hold_against_recorded_leaf_sets(path):
     """Every clade node a module declares is recorded, and its tree members sit below it.
 
     The recorded leaf sets stand in for the PANTHER tree while the pinned release
-    differs from the one the API serves, when the live check only warns.
+    differs from the one the API serves, when the live check only warns. A module
+    that gains a clade node fails here until the node's leaf set is recorded.
     """
-    uses = list(iter_clade_node_uses(yaml.safe_load(Path(path).read_text())))
-    assert uses
+    uses = CLADE_NODE_MODULES[path]
+    unrecorded = sorted({curie for use in uses for curie in use.ptn_curies} - RECORDED_NODES)
+    assert not unrecorded, f"{path}: record the leaf sets of {unrecorded} in tests/input/panther_clade_nodes.yaml"
     assert validate_clade_nodes(uses, fixture_tree) == ([], [])
 
 
