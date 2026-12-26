@@ -10,3 +10,11 @@ Both reaction records use the reviewed K1 protein P13922, the same representativ
 The taxon on each bifunctional reaction identifies the species assayed. Dasgupta and Anderson also discuss bifunctional TS-DHFR in *Leishmania major*. The human activity records retain their cytosol and nuclear-pool evidence. Assigning localization to individual activities keeps that evidence scoped to the proteins and species examined. [Kinetic study](https://pmc.ncbi.nlm.nih.gov/articles/PMC2658879/)
 
 The standalone TS alternative uses the family PTHR11548. Its membership includes both standalone and bifunctional enzymes, so an assignment to that family cannot establish the domain architecture on its own. [PANTHER family](https://www.ebi.ac.uk/interpro/entry/panther/PTHR11548/)
+
+## Cryptosporidium parvum Iowa II
+
+The Iowa II cgd4_4460 product is Q5CPQ4 (RefSeq XP_625460.1). The UniProtKB record places a DHFR domain at residues 15–187 and lists the thymidylate synthase signature IPR000398. The module assigns both activities to this protein. [UniProtKB Q5CPQ4](https://www.uniprot.org/uniprotkb/Q5CPQ4/entry)
+
+Sun et al. identify DHFR-TS and thymidine kinase as two routes to dTMP. Their biochemical measurements describe the kinase. [PMID:20231284 "Curiously, these parasites possess redundant pathways to produce dTMP, one involving thymidine kinase (TK) and the second via thymidylate synthase-dihydrofolate reductase. Here we report the expression and characterization of TK from C. parvum."] Pawlowic et al. distinguish the routes genetically. [PMID:31570573 "We show that thymidine kinase provides a route to thymidine monophosphate in the absence of DHFR-TS."]
+
+Lau et al. used yeast carrying DHFR coding regions from parasite isolates. This supports the reductase activity at species level. The paper does not identify the yeast construct as the Iowa II reference protein. [PMID:11120964 "We replaced the DHFR gene from the budding yeast Saccharomyces cerevisiae with the DHFR-coding region from humans, P. falciparum, T. gondii, Pneumocystis carinii, and bovine or human-derived Cryptosporidium parvum."]
