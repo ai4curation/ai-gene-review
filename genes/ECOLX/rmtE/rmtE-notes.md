@@ -1,7 +1,96 @@
 # Notes: rmtE
 
-Focused AMR batch review. UniProt accession: A0A0M5JP06. Source organism: Escherichia coli.
+UniProt accession: A0A0M5JP06 (unreviewed, TrEMBL; PE 3, inferred from homology).
+Source organism: *Escherichia coli*. CARD/ARO: `ARO:3004679` rmtE2; mechanism `ARO:0001001`
+**antibiotic target alteration**.
 
-- UniProt/CARD provenance: `DR   CARD; ARO:3004679; rmtE2; ARO:0001001; antibiotic target alteration.`
-- ARO-to-GO candidate: GO:0070043 (rRNA (guanine-N7-)-methyltransferase activity) from `projects/ANTIMICROBIAL_RESISTANCE/data/candidate_new_annotations.tsv` and `projects/ANTIMICROBIAL_RESISTANCE/aro2go.sssom.yaml`.
-- This is a DRAFT focused review intended to cover the AMR annotation gap; it has not had a gene-specific deep-research pass.
+## Identity
+
+RmtE, the rmtE2 allele, on a conjugative IncI1/ST898 plasmid in *E. coli*
+[PMID:26392485 "Conjugative Plasmid Carrying rmtE2 16S rRNA"]. That reference is a two-page report
+whose cached abstract is metadata only, so it anchors the determinant's identity and mobility and
+contributes nothing on the enzymology. Identity is also carried by the determinant-specific NCBIfam
+model [file:genes/ECOLX/rmtE/rmtE-uniprot.txt "DR   NCBIfam; NF000069; 16S_rRNA_Rmt_E; 1."] and the
+general `16S_rRNA_Rmt_gen` model.
+
+This is the accession the project's own spot review called a "correct refinement" case — the review
+now makes that refinement.
+
+## Curation decisions (2026-12-24)
+
+### `GO:0008649` → `GO:0070043`: name the base and the position
+
+The GOA molecular function is the position-free `GO:0008649` rRNA methyltransferase activity, from
+InterPro:IPR010769 plus UniRule UR000859775 — the aminoglycoside-resistance 16S rRNA
+methyltransferase rule, which is also what puts the curated N7-G1405 FUNCTION statement on the
+entry. `GO:0070043` **rRNA (guanine-N7-)-methyltransferase activity** names both the base and the
+position of methylation; checked against QuickGO on 2026-12-24, `GO:0008649` **is** among its `is_a`
+ancestors, so this is a genuine refinement available today.
+
+Per the project's per-gene test, `GO:0070043` is **genuinely true** of this protein — it does
+transfer a methyl group to the N7 of a guanine in rRNA — so it goes in
+`core_functions.molecular_function`, and the specific term is raised in `proposed_new_terms` rather
+than via `proposed_molecular_function`. The latter is reserved for the case where no existing term
+fits at all.
+
+### What the UniProt evidence actually is
+
+The FUNCTION, CATALYTIC ACTIVITY and SIMILARITY comments each carry **two** evidence tags:
+`ECO:0000256|ARBA:...` and `ECO:0000256|PIRNR:PIRNR015852`. The ARBA tag alone would make them
+unvetted predictions and uncitable. The **PIRNR** tag is a curated UniRule system, which CLAUDE.md
+accepts as good support, and it is why these statements are quoted here. The protein name and the
+`DR GO` lines are not quoted anywhere.
+
+### GO term gap
+
+RHEA:42772 and EC 2.1.1.179 sit on eleven CARD-cross-referenced entries and **no GO term carries
+either**, so neither rhea2go nor ec2go can reach them. Re-checked against QuickGO on 2026-12-24: the
+guanine-N7 branch offers only `GO:0070043`, whose definition is the position-free
+"S-adenosyl-L-methionine + rRNA = S-adenosyl-L-homocysteine + rRNA containing N7-methylguanine", and
+which carries no EC or Rhea cross-reference. `proposed_new_terms` therefore requests **16S rRNA
+(guanine(1405)-N(7))-methyltransferase activity**, matching
+`projects/ANTIMICROBIAL_RESISTANCE/go_term_requests/rrna-guanine1405-n7-methyltransferase.md`.
+
+The position is the whole point of the family: G1405 sits inside the aminoglycoside binding pocket
+of the 30S subunit, and it is methylation *there* — not methylation in general — that blocks the
+4,6-disubstituted 2-deoxystreptamines. A G1405 term would also separate this family cleanly from the
+A1408 methyltransferases (KamB, NpmA), whose own term is a sibling request on the same project page.
+
+### Evidence that was dropped
+
+The earlier draft cited `projects/ANTIMICROBIAL_RESISTANCE/data/candidate_new_annotations.tsv` as
+`supporting_text`. A candidate table states what a mapping proposes, not why it is true — the same
+anti-pattern as citing a GOA file — and the quote did not verify against the file. Replaced with the
+curated UniProt statements, the primary literature and (where present) the Reactome author statement.
+
+### No Reactome rows here
+
+Unlike rmtD and rmtF, this entry has no Reactome TAS rows, so GOA gives it only the two electronic
+rows and `core_functions` carries no location: nothing in the record or the literature places the
+protein, and the cytosolic location of the rmtD/rmtF rows comes from Reactome rather than from
+anything shared across the family.
+
+## Comparator check for `GO:0046677` response to antibiotic (2026-12-24)
+
+Run **by GO term id** against the QuickGO annotation search, with the positive control verified
+first: `goId=GO:0046677` alone returns 128,458 annotations and the first hit is `ampC`
+(a β-lactamase) `involved_in`, so the query shape returns positives.
+
+The result that matters for this batch: **target modification is not excluded by convention.**
+
+| accession | enzyme | what it modifies | `GO:0046677` |
+|---|---|---|---|
+| B0F9V0 | RmtD | 16S rRNA G1405 — the drug *target* | 2 (IEA, **TAS**) |
+| I1YZZ5 | RmtF | 16S rRNA G1405 — the drug *target* | 2 (IEA, **TAS**) |
+| A0A0M5JP06 | RmtE | 16S rRNA G1405 — the drug *target* | 1 (IEA) |
+| P09891 | ErmA / Erm(R) | 23S rRNA A2058 — the drug *target* | **0** |
+| P10337 | ErmF | 23S rRNA A2058 — the drug *target* | **0** |
+| Q04720 | ErmJ / Erm(D) | 23S rRNA A2058 — the drug *target* | **0** |
+| P13956 | ErmC' | 23S rRNA A2058 — the drug *target* | **0** |
+
+None of these enzymes ever touches the antibiotic. The Rmt rows — including **TAS**, an author
+statement, not just electronic inference — show that GO does annotate this role. So the absence on
+the *erm* entries is a gap rather than a convention, and the `NEW` rows on them are proposed on that
+basis. (The reverse case is the lipid A modifiers — EptA, EptB, ArnT, all four MCR entries — where
+the term is absent across the whole cohort; see the mcr notes files for why that one is read
+differently.)
