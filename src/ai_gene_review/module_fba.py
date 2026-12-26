@@ -35,6 +35,17 @@ steady-state **Flux Balance Analysis (FBA / parsimonious FBA / E-Flux)** model:
     :math:`\\min(1, \\sum_{i=1}^k c_i)` (knocking out one redundant isozyme
     leaves the step at full capacity; E-Flux levels on the isozymes add up;
     knocking out all isozymes blocks the step).
+
+  Separate ``annotons`` on one step are therefore alternatives. Gene products that
+  are only active together belong in one ``protein_complex`` with ``active_units``.
+  ``parts`` of a step that is not expanded are all required, except parts marked
+  ``optional: true``, which neither limit the step nor stand in for what it requires.
+  Only a step that declares nothing else depends on its optional parts: it needs any
+  one of them, so a lone optional part is needed.
+* **Regulators of a step**: a competing step that inhibits the target multiplies
+  the target's capacity by :data:`COMPETING_INHIBITOR_FACTOR`, and an active positive
+  modulator by :data:`POSITIVE_REGULATOR_BOOST`. Each applies once, to the reaction's
+  bound; a handoff carries at most what the reactions at its two ends allow.
 * **Parsimonious FBA (pFBA)**: the flux distribution is the exact optimum of the
   two-stage pFBA linear program: maximize total export from terminal reactions,
   then minimize the weighted L1 norm of reaction fluxes (``optional: true`` side
@@ -155,6 +166,7 @@ class FBATransition:
     description: str | None = None
     is_optional_branch: bool = False
     competing_inhibitors: tuple[str, ...] = ()
+    # For display: a modulator acts on the target reaction's bound, not on the handoff
     positive_modulators: tuple[str, ...] = ()
     gate_activators: tuple[str, ...] = ()
     gate_inhibitors: tuple[str, ...] = ()
@@ -500,18 +512,24 @@ def _build_reaction_gpr_and_chemistry(
             elif len(v_exprs) > 1:
                 branch_exprs.append({"any_of": v_exprs})
 
-        # Collect nested parts on an atomic reaction container (AND across parts)
+        # Collect nested parts on an atomic reaction container (AND across the
+        # required parts)
         part_exprs: list[dict[str, Any]] = []
+        optional_exprs: list[dict[str, Any]] = []
         for part in as_list(node.get("parts")):
             if isinstance(part, dict) and isinstance(part.get("node"), dict):
                 c_node = part["node"]
                 p_sub = _compile_node(c_node, is_root=False)
                 if p_sub is not None:
-                    part_exprs.append(p_sub)
+                    optional = part.get("optional") is True
+                    (optional_exprs if optional else part_exprs).append(p_sub)
         if len(part_exprs) == 1:
             branch_exprs.append(part_exprs[0])
         elif len(part_exprs) > 1:
             branch_exprs.append({"all_of": part_exprs})
+        # An accessory matters only to a step that declares nothing else
+        if not branch_exprs:
+            branch_exprs = optional_exprs
 
         if not branch_exprs:
             return None if is_root else {"element": nid}
@@ -861,6 +879,8 @@ def module_to_fba(
         gate_inhs = tuple(
             r for r in neg_reg_by_target[eid] if r not in base_flow_endpoints
         )
+        # A step that both feeds and inhibits this one counts here: this is the only
+        # place where the inhibitor factor is applied.
         comp_inhs_stage = tuple(
             r for r in neg_reg_by_target[eid] if r in base_flow_endpoints
         )
@@ -1249,16 +1269,8 @@ def simulate_fba(
                 edge_ubs.append(0.0)
                 continue
 
+        # The target's bound already carries its inhibitors and modulators.
         e_ub = min(reaction_bounds[t.source], reaction_bounds[t.target])
-        for inh in t.competing_inhibitors:
-            if element_active.get(inh, False):
-                e_ub *= COMPETING_INHIBITOR_FACTOR
-        for mod in t.positive_modulators:
-            if element_active.get(mod, False):
-                e_ub *= POSITIVE_REGULATOR_BOOST
-            elif t.activation_logic is None:
-                e_ub = 0.0
-        e_ub = max(0.0, e_ub)
         edge_ubs.append(e_ub)
         if e_ub > FLUX_EPSILON:
             outgoing_by_src[t.source].append(idx)

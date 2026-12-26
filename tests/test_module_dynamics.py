@@ -514,3 +514,30 @@ def test_browser_payload_marks_omitted_regulators() -> None:
     payload = boolean_model_payload(doc, boolean_models(doc)[0])
     assert payload["omitted"] == {"stat_transcription": ["mapk_branch_interface"]}
     assert ["mapk_branch_interface", "stat_transcription", "+"] in payload["edges"]
+
+
+def test_a_connection_from_a_step_to_itself_is_a_warning() -> None:
+    """The translation has no self-regulation, so the validator says the connection is unused."""
+    doc: dict[str, Any] = {
+        "id": "selfreg",
+        "module": {
+            "id": "m",
+            "parts": [
+                {"node": {"id": "a"}},
+                {"node": {"id": "box", "parts": [{"node": {"id": "only"}}]}},
+            ],
+            "connections": [
+                {"source": "a", "target": "only", "connection_type": "CAUSES"},
+                {"source": "a", "target": "a", "connection_type": "POSITIVELY_REGULATES"},
+                {"source": "box", "target": "only", "connection_type": "NEGATIVELY_REGULATES"},
+                {"source": "a", "target": "a", "connection_type": "PART_OF"},
+            ],
+        },
+    }
+    assert module_to_boolean(doc).rules == {"only": "a"}
+    errors, warnings = validate_executable_models(doc, ROOT)
+    assert errors == []
+    assert [w.split(":")[0] for w in warnings] == [
+        "Connection a -> a (POSITIVELY_REGULATES)",
+        "Connection box -> only (NEGATIVELY_REGULATES)",
+    ]
