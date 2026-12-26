@@ -8,7 +8,7 @@ In E. coli, L1 feedback depends on the shared L11–L1 transcript. This distinct
 
 In Arabidopsis leaf fractionation, the plastid reference protein was AT3G63490 (Q9LY66, SF3). “Forty-six RPs correlated to RPS8A (AT5G20290) of the 40S eS8 family, 69 RPs to RPL18C (AT5G27850) of the 60S eL18 family, 13 RPs to RPS19 (ATCG00820) of the 30S uS19c family, and 30 RPs to RPL1 (AT3G63490) of the 50S uL1c family.” [PMID:32674508](https://pubmed.ncbi.nlm.nih.gov/32674508/)
 
-Arabidopsis AT2G42710 maps to Q8RWT4 in SF4. Its mitochondrial assignment has independent support. “AT2G42710 encodes for a ribosomal protein of the L1p/L10e family mainly expressed in the mitochondria but its function is not defined.” [PMID:33077802](https://pubmed.ncbi.nlm.nih.gov/33077802/)
+Arabidopsis AT2G42710 maps to Q8RWT4 in SF4. The Arabidopsis paper assigns the protein to mitochondria. Its large-subunit structural role in Arabidopsis is inferred from uL1 homology. “AT2G42710 encodes for a ribosomal protein of the L1p/L10e family mainly expressed in the mitochondria but its function is not defined.” [PMID:33077802](https://pubmed.ncbi.nlm.nih.gov/33077802/)
 
 The cauliflower structural study lists the Arabidopsis locus for uL1m in Extended Data Fig. 9 (Proteins of the plant mitochondrial ribosome) and reports mass-spectrometry detection despite unresolved stalk density. The cached abstract identifies the material. “Here, we present a cryo-electron microscopy study of the plant 78S mitoribosome from cauliflower at near-atomic resolution.” [PMID:32251374](https://pubmed.ncbi.nlm.nih.gov/32251374/)
 
