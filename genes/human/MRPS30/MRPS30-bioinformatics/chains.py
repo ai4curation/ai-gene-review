@@ -8,8 +8,8 @@ def get(route, pdb):
     return response.json()[pdb]
 
 
-for pdb in ("3j7y", "3j9m", "7qi4"):
-    accession = "Q9NP92"
+for pdb, accession in (("3j7y", "Q9NP92"), ("3j9m", "Q9NP92"), ("7qi4", "Q9NP92"),
+                       ("5ool", "Q9NP92"), ("6ydp", "A0A480QIM3")):
     record = get("mappings/uniprot", pdb)["UniProt"][accession]
     chains = sorted({row["chain_id"] for row in record["mappings"]})
     print("PDBe", pdb.upper(), "UniProt", accession, record["identifier"], ",".join(chains), sep="\t")
