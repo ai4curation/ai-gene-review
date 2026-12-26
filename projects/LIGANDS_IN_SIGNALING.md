@@ -70,6 +70,31 @@ genes:
   - PDGFA
   - PDGFB
   - TGFB1
+  - TGFA
+  - AREG
+  - BTC
+  - HBEGF
+  - EPGN
+  - PDGFC
+  - PDGFD
+  - TGFB2
+  - TGFB3
+  - BMP2
+  - BMP7
+  - MSTN
+  - GDF11
+  - GDF15
+  - INHBB
+  - NODAL
+  - NRG4
+  - BMP3
+  - BMP5
+  - GDF1
+  - GDF5
+  - GDF6
+  - GDF9
+  - BMP15
+  - GDF10
 manifest:
   artifacts:
     - href: https://claude.ai/artifact/J3MezLgjhawKdowHbNDKRJ
@@ -178,6 +203,20 @@ non-signaling co-receptor (first case: TGFB1 binding betaglycan, GO:0034714, #80
 as a non-core binding term rather than modified, because the ligand does not change that
 partner's activity. This keys on the partner, not on the annotated protein, so it is a new
 axis beside decision 4 rather than part of it. Details in next step 9.
+
+Batches 9 and 10 (#9503, #9531) applied the carve-out across the TGF-beta superfamily and
+sharpened it to **two prongs**: a partner is a carve-out co-receptor only if (i) it has no
+signaling kinase domain of its own *and* (ii) it does not define a named GO signaling pathway
+with the ligand. The co-receptors kept non-core on this basis are betaglycan/TGFBR3 and the RGM
+family (hemojuvelin/HJV, RGMA, DRAGON/RGMB; co-receptor binding GO:0039706). Endoglin/ENG was
+identified as a further candidate partner, but its only rows on these ligands (BMP7, TGFB3) are
+bare GO:0005515 protein binding, removed under the protein-binding policy, so it is not kept
+non-core; it is flagged for the carve-out should that ever extend to bare GO:0005515 rows.
+The second prong is what excludes GDF15-GFRAL: GFRAL lacks a kinase domain but GO names
+GO:0160144 (GDF15-GFRAL signaling) for the pair, so GDF15's GFRAL-binding rows are MODIFY to
+receptor ligand activity, not kept. The carve-out stays a proposal for curator sign-off; the
+BMP2 and BMP7 reviews carry one intentional action-consistency warning each on GO:0070700,
+where the betaglycan row is non-core while the signaling-receptor rows are MODIFY.
 
 ## 3. The ligand gap check
 
@@ -728,6 +767,27 @@ validators.
   (#7720), VEGFA protein-binding rows, EDN1, EDN3, POMC, COL4A1, COL10A1 (revised) (#7814),
   FGF1, FGF2, FGF3, FGF7, FGF8, FGF9, FGF10, FGF19, FGF21, FGF23 (revised to decision 4) (#7891),
   EGF, EREG, PDGFA, PDGFB, TGFB1 (revised to decision 4) (#8097).
+- EGFR/PDGF/TGF-beta ligand reviews, batch 8 (#9009): TGFA, AREG, BTC, HBEGF, EPGN, PDGFC,
+  PDGFD, TGFB2, TGFB3. Receptor-specific binding rows MODIFY to receptor ligand activity
+  (GO:0048018) per decision 4; cores are growth factor activity (EGFR ligands, PDGF-C/-D) or
+  cytokine activity (GO:0005125) for the TGF-beta pair. AREG gains a NEW plasma-membrane row
+  (TM segment plus endogenous surface flow cytometry lost on TACE shedding); TGFB2's IEP
+  response-to-X rows were corrected per publication (expression-direction rows
+  MARK_AS_OVER_ANNOTATED, matching the AREG sibling), and its experimental rows carry
+  per-publication supporting quotes.
+- TGF-beta superfamily ligand reviews, batch 9 (#9503): BMP2, BMP7, MSTN, GDF11, GDF15, INHBB,
+  NODAL, NRG4. Decision 4 with cytokine activity as the representative core; the co-receptor
+  carve-out generalized to the RGM family with the two-prong GFRAL criterion (section 2;
+  endoglin/ENG flagged as a candidate partner, but its only rows are bare protein binding,
+  removed). MSTN gains a NEW activin-receptor-signaling row (mirrors GDF11); GDF15 is itself
+  the circulating hormone (hormone-activity core), while INHBB's endocrine role is the inhibin B
+  heterodimer with INHA (a different gene product), kept non-core. BMP2's Q7TQ32
+  co-receptor-binding IPI was identified as the mouse hemojuvelin (RGMC) ortholog.
+- BMP/GDF ligand reviews, batch 10 (#9531): BMP3, BMP5, GDF1, GDF5, GDF6, GDF9, BMP15, GDF10.
+  Uniform GO:0008083 growth-factor-activity batch rule (KEEP_AS_NON_CORE for genuine mitogens,
+  MARK_AS_OVER_ANNOTATED for the non-mitogenic/antagonistic BMP3, GDF1 and GDF10); GDF6 apoptosis
+  rows MODIFYed to the negative-regulation children (GO:0043066, GO:0043524); BMP15's NEW
+  BMP-signaling row re-cited to Moore 2003 (PMID:12419820) and Otsuka 2000 (PMID:10998422).
 - Module revisions: `fgfr_signaling` ligand steps moved from FGFR binding to growth factor
   activity (paracrine FGFs) and hormone activity (endocrine FGFs), with the FGF review
   cross-references restated (#8097).
@@ -837,8 +897,47 @@ validators.
      rows, on the grounds that binding evidence supports only the parent. A reviewer noted that
      once the protein is accepted as the activating ligand, the child is equally supported. Open:
      settle whether the replacement should be the child wherever that child is already accepted.
-   - Still to do: the other EGFR ligands (TGFA, HBEGF, BTC, AREG, EPGN) and PDGFC, PDGFD,
-     TGFB2 and TGFB3 have no reviews yet.
+   - Done in batches 8-10 (#9009, #9503, #9531): the other EGFR ligands (TGFA, HBEGF, BTC, AREG,
+     EPGN), PDGFC, PDGFD, TGFB2, TGFB3 (batch 8), and the TGF-beta superfamily — BMP2, BMP3,
+     BMP5, BMP7, BMP15, GDF1, GDF5, GDF6, GDF9, GDF10, GDF11, GDF15, MSTN, INHBB, NODAL, NRG4
+     (batches 9-10). This clears the EGFR and PDGF ligand queues and the TGF-beta-superfamily
+     ligands these batches named; it is not the whole superfamily. Still unreviewed (no gene
+     folder): GDF3, GDF7, BMP8A, BMP8B, LEFTY1, LEFTY2, INHA, INHBC, INHBE. Reviewed but not yet
+     in this project's scope (no LIGANDS_IN_SIGNALING reference, not in the frontmatter): AMH,
+     INHBA, GDF2, BMP6, BMP10, BMP4. A later pass should treat the superfamily as open, not closed.
+   - **Parent-vs-child replacement, as in #8097.** The TGF-beta superfamily reviews keep the
+     parent GO:0048018 on receptor-binding rows and assert the specific child (cytokine activity
+     GO:0005125) on the gene's own core rows. The open question — whether the binding row should
+     take the child wherever that child is already accepted — is unchanged and still for
+     C. Mungall.
+   - **Lateral vs refinement in MODIFY.** The sibling receptor-binding terms (GO:0070700 BMP
+     receptor binding, GO:0070698 type I activin receptor binding) MODIFY *laterally* to
+     GO:0048018 (the replacement is not a descendant), whereas MSTN's GO:0005102
+     signaling-receptor-binding row is a true refinement to GO:0048018; both are valid MODIFY
+     uses under the CLAUDE.md refinement-vs-lateral note.
+   - **Carve-out generalized and sharpened (section 2).** The non-signaling-co-receptor carve-out
+     now covers betaglycan/TGFBR3 and the RGM family (HJV, RGMA, RGMB), on a two-prong test (no
+     signaling kinase domain, and no named GO pathway with the ligand). Endoglin/ENG was
+     identified as a further candidate, but its only rows (BMP7, TGFB3) are bare GO:0005515
+     protein binding, removed under the protein-binding policy, so it is not among the kept
+     rows. The second prong excludes GDF15-GFRAL (GO:0160144 exists), so GDF15's GFRAL rows are
+     MODIFY. The
+     carve-out remains a proposal for curator sign-off; BMP2 and BMP7 each carry one intentional
+     GO:0070700 action-consistency warning as a result.
+   - **Follow-ups opened by the reviews (non-blocking, for a later pass):** BMP4 (already merged)
+     carries the same Q7TQ32 IPI tuple as BMP2 and names mouse HJV in its summary, but lacks the
+     accession-level mapping the BMP2 fix added (Q7TQ32 = RGMC_MOUSE, human HJV Q6ZVN8 on the
+     sibling row), and its row is UNDECIDED rather than the carve-out KEEP_AS_NON_CORE; and
+     TGFB2's two GO:0031093
+     platelet-alpha-granule-lumen rows are unsupported and should gain the "no primary
+     publication is attached" disclaimer clause the file's other electronic rows carry (do not
+     quote Reactome R-HSA-481007, whose summary is generic "growth factors").
+   - **History-record `model:` field (policy question for C. Mungall).** The batch 8-10
+     review-response history records omit the `model:` field CLAUDE.md lists alongside
+     `agent_tool` and `reasoning_effort` (214 existing records carry `model: claude-opus-4-8`).
+     It was omitted deliberately under this session's attribution policy, which forbids writing a
+     model identifier into committed artifacts; validation passes without it. Decide whether to
+     backfill it on these records.
 
 ### How to rerun
 
