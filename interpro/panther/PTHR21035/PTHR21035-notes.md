@@ -1,33 +1,17 @@
-# Animal mitochondrial small ribosomal subunit protein mS26
+# PTHR21035 and the animal mS26 proteins
 
-## Family and PAINT seed
+## Ancestral small-subunit membership
 
-PANTHER 19.0 contains one SF2 sequence per species across 30 animals. The Eumetazoa root has three branches, with 28 bilaterians, one sea anemone and one placozoan. [Source](https://www.pantherdb.org/panther/family.do?clsAccession=PTHR21035)
+The PANTHER 19.0 family contains 30 species, one leaf per species, in SF2. The PAINT gain at the eumetazoan root has a single bovine seed 13 steps below the root. [PAINT record](PTHR21035-paint.tsv) · [Placement](PTHR21035-tree-nodes.yaml)
 
-Bovine Q3SZ86 is the sole PAINT seed for the Eumetazoa small-subunit gain. Its 28S membership is supported by bovine proteomics and cryo-EM. It joins human mS26 in Eutheria and matches at 159 of 203 aligned positions. [Source](https://pubmed.ncbi.nlm.nih.gov/24799711/)
+The primary bovine study reconstructed purified small subunits. “Here we present the cryo-EM structure analysis of the small (28S) subunit (SSU) of the 55S mitoribosome.” [PMID:24799711](https://pubmed.ncbi.nlm.nih.gov/24799711/) Bovine 3JD5 chain d maps to Q3SZ86. Human 3J9M chain AU maps to Q9BYN8 and contacts the small-subunit RNA. “mS26 forms a distinctive 170 Å long helix that wraps around the body.” [PMID:25838379](https://pubmed.ncbi.nlm.nih.gov/25838379/) The two sequences match at 159 of 203 comparable residues. [Chain assignments](../../../genes/human/MRPS26/MRPS26-bioinformatics/chains.tsv) · [Family alignment](../../../genes/human/MRPS26/MRPS26-bioinformatics/family.tsv)
 
-The sea anemone Nematostella vectensis A7RID0 and the placozoan Trichoplax adhaerens B3S2W5 both match IPR026140. They align to human mS26 over 191 and 182 comparable residues, with 40 and 27 identities, respectively. Both retain the residue aligned to human Arg27. [Source](https://www.ebi.ac.uk/interpro/entry/InterPro/IPR026140/)
+The anemone and placozoan proteins retain the mS26 domain and the residue aligned to human Arg27. Both protein records infer existence from homology. These comparisons support ancestral membership. They leave the individual RNA-contact geometry open. [Protein records](../../../genes/human/MRPS26/MRPS26-bioinformatics/records.tsv) · [Alignment](../../../genes/human/MRPS26/MRPS26-bioinformatics/family.tsv)
 
-The anemone and placozoan entries have protein existence inferred from homology. Their placement and domain matches support homology. Direct ribosome incorporation has yet to be established for these two proteins. [Source](https://www.uniprot.org/uniprotkb/A7RID0/entry)
+## Variation in RNA contacts
 
-## Sequence models
+Twenty-eight leaves retain the aligned Arg27. Two models omit this region, including one horse model. Two other translated models of the same horse gene retain the RKTRHDPP motif. The Daphnia model also has a gap at this position. [Family alignment](../../../genes/human/MRPS26/MRPS26-bioinformatics/family.tsv) · [Horse loci and sequences](../../../genes/human/MRPS26/MRPS26-bioinformatics/records.tsv)
 
-Human Arg27, Lys28 and Lys38 occupy release columns 31, 32 and 42. Column 31 contains 28 arginines and two gaps, column 32 retains 26 lysines, and column 42 retains 24 lysines. Both gaps at column 31 belong to F6UZJ4 and E9FRZ3. [Source](https://www.pantherdb.org/panther/family.do?clsAccession=PTHR21035)
+The human capture paper describes the cell system. “Application to a human embryonic kidney cell line identified close to 800 proteins.” [PMID:22681889](https://pubmed.ncbi.nlm.nih.gov/22681889/) The study-specific HEK293 column in RBPbase identifies MRPS26. Three modeled human particles place mS26 more than 36 Å from mRNA. [Capture record](../../../genes/human/MRPS26/MRPS26-bioinformatics/capture.tsv) · [Measurements](../../../genes/human/MRPS26/MRPS26-bioinformatics/structure.txt)
 
-Horse F6UZJ4 has 107 identities over 139 comparable positions, with alignment gaps opposite human residues 1–64. Two other protein models of the same horse gene ENSECAG00000008620, A0A9L0SH62 and A0A3Q2HZ26, retain the RKTRHDPP segment found at the mature bovine N terminus. [Source](https://www.ensembl.org/Equus_caballus/Gene/Summary?g=ENSECAG00000008620)
-
-The 176-residue Daphnia pulex model E9FRZ3 has 39 identities over 159 aligned positions and gaps opposite human residues 1–39. Whether that product has a different N terminus in the native ribosome remains unresolved. [Source](https://www.uniprot.org/uniprotkb/E9FRZ3/entry)
-
-## Structural comparisons
-
-Human mS26 forms an approximately 170 Å helix around the body of the mitochondrial small subunit. In 3J9M chain AU contacts 12S rRNA and the proteins mS34, bS18m, mS25, bS16m, uS15m, bS6m, mS40 and uS17m. [Source](https://www.rcsb.org/structure/3J9M)
-
-In 3J9M chain AU has 38 residue–nucleotide pairs within 4 Å of 12S rRNA. The Lys28 backbone oxygen lies 2.57 Å from U710 O2′, and Arg27 NH2 lies 2.74 Å from A700 OP2. [Source](https://www.rcsb.org/structure/3J9M)
-
-In 7QI4 chain AU has 45 residue–nucleotide pairs within 4 Å of 12S rRNA. Lys38 NZ approaches A699 OP1 to 2.57 Å and Arg27 NE approaches A700 OP2 to 2.59 Å. [Source](https://www.rcsb.org/structure/7QI4)
-
-For bovine Q3SZ86 UniProt assigns residues 1–26 to the transit peptide and cites experimental sequencing of residues 27–34 in PMID 10751423. This mature N-terminal segment is RKTRHDPP in cattle and aligns to RKTRHDPL in human mS26. [Source](https://www.uniprot.org/uniprotkb/Q3SZ86/entry)
-
-The minimum heavy-atom distances between human mS26 and modeled mRNA are 36.82 Å in 8ANY, 37.35 Å in 7QI4 and 37.57 Å in 6ZM5. Arg193 supplies the nearest protein atom in each structure. [Source](https://www.rcsb.org/structure/8ANY)
-
-Itoh et al. observed direct mRNA contact by mS26 in the translating Neurospora crassa mitoribosome. The fungal protein lies outside this animal PANTHER tree and provides a structural comparison independent of its bovine PAINT seed. [Source](https://pubmed.ncbi.nlm.nih.gov/33056988/)
+The fungal comparison concerns a different lineage. “To provide a representative reference for studying protein synthesis in the mitochondria of fungi, and to reveal how the mitoribosome functions in coordination with its translation partners, we determined structures of the translating mitoribosome from the representative fungal model organism Neurospora crassa.” [PMID:33056988](https://pubmed.ncbi.nlm.nih.gov/33056988/) In that particle the authors report a direct contact. “The C-terminal extension of uS7m narrows the channel, and protein bS18m, mS23, mS26, and mS37 interact with the mRNA density directly.” [PMID:33056988](https://pubmed.ncbi.nlm.nih.gov/33056988/) Functional transfer of this particular mRNA-contacting state to the animal branch remains unresolved.
