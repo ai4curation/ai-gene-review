@@ -41,9 +41,7 @@ from __future__ import annotations
 import http.client
 import json
 import re
-import ssl
 import sys
-import time
 import urllib.error
 import urllib.request
 from dataclasses import dataclass, field
@@ -54,6 +52,7 @@ from typing import Iterable, Mapping
 
 import yaml
 
+from ai_gene_review import uniprot_http
 from ai_gene_review.etl.panther_families import (
     PreviousRelease,
     panther_artifacts,
@@ -70,8 +69,10 @@ UNIPROT_JSON = "https://rest.uniprot.org/uniprotkb/{acc}.json"
 # bounded by ``size`` and continued through the ``Link: rel="next"`` header.
 UNIPROT_BATCH = "https://rest.uniprot.org/uniprotkb/accessions"
 BATCH_SIZE = 400  # keeps the request URL well under common 8 KB limits
-RETRY_ATTEMPTS = 5  # waits 2, 4, 8 and 16 s unless the server asks for longer
-MAX_RETRY_WAIT = 120  # cap on an honoured Retry-After, in seconds
+# A rejected chunk is split until it is this small; below that its accessions go
+# to single fetches, so a chunk where most ids are bad cannot cost ~2n requests.
+MIN_BISECT = 8
+RETRY_ATTEMPTS = uniprot_http.ATTEMPTS  # waits 2, 4, 8, 16 s or a longer Retry-After
 # UniProtKB accession, optionally with an isoform suffix. Anything else goes
 # through the single-record path, because one malformed accession makes the
 # batch endpoint reject the whole request with a 400.
@@ -82,31 +83,7 @@ UNIPROT_ACCESSION = re.compile(
 
 
 class UniProtThrottled(RuntimeError):
-    """UniProt kept answering 429/503 to a batch request after every retry."""
-
-
-def _retry_wait(exc: Exception, attempt: int) -> float:
-    """Seconds to wait before the next attempt.
-
-    Exponential (2, 4, 8, ...) by default. A 429 or 503 that carries a numeric
-    ``Retry-After`` is honoured when it asks for longer, up to ``MAX_RETRY_WAIT``.
-
-    >>> _retry_wait(TimeoutError(), 1), _retry_wait(TimeoutError(), 3)
-    (2, 8)
-    >>> import email.message
-    >>> h = email.message.Message(); h["Retry-After"] = "30"
-    >>> _retry_wait(urllib.error.HTTPError("u", 429, "slow down", h, None), 1)
-    30
-    >>> h.replace_header("Retry-After", "9999")
-    >>> _retry_wait(urllib.error.HTTPError("u", 429, "slow down", h, None), 1)
-    120
-    """
-    wait: float = 2**attempt
-    if isinstance(exc, urllib.error.HTTPError) and exc.headers is not None:
-        value = exc.headers.get("Retry-After")
-        if value and value.strip().isdigit():
-            wait = max(wait, min(int(value.strip()), MAX_RETRY_WAIT))
-    return wait
+    """UniProt kept answering 429 (or 503 with Retry-After) after every retry."""
 
 
 def _next_link(link_header: str | None) -> str | None:
@@ -123,14 +100,8 @@ def _next_link(link_header: str | None) -> str | None:
     return match.group(1) if match else None
 
 
-def _retryable_uniprot_error(exc: Exception) -> bool:
-    """Limit retries to transient HTTP and network/read failures."""
-    if isinstance(exc, urllib.error.HTTPError):
-        return exc.code in {408, 429, 500, 502, 503, 504}
-    if isinstance(exc, urllib.error.URLError):
-        # Certificate/configuration errors will not improve after a short wait.
-        return not isinstance(exc.reason, (ssl.SSLError, PermissionError))
-    return isinstance(exc, (TimeoutError, ConnectionError, http.client.IncompleteRead))
+# Shared with every other UniProt caller (#9517).
+_retryable_uniprot_error = uniprot_http.is_retryable
 
 
 class Outcome(str, Enum):
@@ -206,29 +177,16 @@ class InactiveEntryError(LookupError):
 def _get_json(url: str, what: str) -> tuple[Any, Any]:
     """GET a UniProt JSON document with retries; return ``(data, headers)``.
 
-    Transient failures (see :func:`_retryable_uniprot_error`) are retried up to
-    ``RETRY_ATTEMPTS`` times with the waits from :func:`_retry_wait`. The final
-    failure is raised as a RuntimeError naming ``what`` and the URL, with the
-    original exception (including an HTTPError's body) kept as ``__cause__``.
+    Retry, back-off and pacing come from :mod:`ai_gene_review.uniprot_http`. The
+    final failure is raised as a RuntimeError naming ``what`` and the URL, with
+    the original exception (including an HTTPError's body) kept as ``__cause__``.
     """
     req = urllib.request.Request(url, headers={"User-Agent": "ai-gene-review"})
-    for attempt in range(1, RETRY_ATTEMPTS + 1):
-        try:
-            with urllib.request.urlopen(req, timeout=60) as fh:
-                return json.load(fh), getattr(fh, "headers", None)
-        except (OSError, json.JSONDecodeError, http.client.HTTPException) as exc:
-            if attempt == RETRY_ATTEMPTS or not _retryable_uniprot_error(exc):
-                # Keep the final HTTPError body available through __cause__;
-                # only responses discarded before another attempt are closed.
-                raise RuntimeError(
-                    f"Could not retrieve {what} from {req.full_url}"
-                ) from exc
-            wait = _retry_wait(exc, attempt)
-            if isinstance(exc, urllib.error.HTTPError):
-                # urlopen raised before entering the response context manager.
-                exc.close()
-            time.sleep(wait)
-    raise AssertionError("unreachable")
+    try:
+        body, headers = uniprot_http.urlopen_read(req, timeout=60)
+        return json.loads(body), headers
+    except (OSError, json.JSONDecodeError, http.client.HTTPException) as exc:
+        raise RuntimeError(f"Could not retrieve {what} from {req.full_url}") from exc
 
 
 def residue_site_accessions(review: Mapping) -> set[str]:
@@ -341,11 +299,13 @@ class SequenceCache:
 
         Prefetching is an optimisation only. A chunk UniProt rejects outright (one
         bad accession makes the whole request a 400) is split in half until the
-        offender is isolated; any other failure of a chunk is reported as a
-        warning and its accessions are left to :meth:`get`. The exception is
-        throttling: if UniProt is still answering 429 (or 503) after the retries,
-        :class:`UniProtThrottled` is raised rather than falling back to hundreds
-        of single requests against a server that has just asked us to slow down.
+        part holding the offender is at most ``MIN_BISECT`` accessions, which go
+        to single fetches; any other failure of a chunk is reported as a warning
+        and its accessions are left to :meth:`get`. The exception is throttling:
+        if UniProt is still answering 429, or 503 with a ``Retry-After``, after
+        the retries, :class:`UniProtThrottled` is raised rather than falling back
+        to hundreds of single requests against a server that has just asked us
+        to slow down.
         """
         wanted: list[str] = []
         seen: set[str] = set()
@@ -388,11 +348,15 @@ class SequenceCache:
             f"&fields=accession,sequence,sequence_version"
             f"&format=json&size={BATCH_SIZE}"
         )
-        # Bound the pagination: a chunk never needs more pages than this, and a
-        # server that repeats a cursor must not loop us forever.
-        pages_left = len(chunk) // BATCH_SIZE + 2
+        # A chunk fits in one page at the size we ask for; allow two more in case
+        # UniProt serves smaller pages. Running out with a next link still set,
+        # or a next link that repeats a fetched page, is reported as degraded
+        # below, so a server that drip-feeds records cannot hold us here.
+        pages_left = len(chunk) // BATCH_SIZE + 3
+        visited: set[str] = set()
         try:
-            while url and pages_left > 0:
+            while url and pages_left > 0 and url not in visited:
+                visited.add(url)
                 pages_left -= 1
                 stats["requests"] += 1
                 data, headers = _get_json(url, f"{len(chunk)} UniProt records (batch)")
@@ -417,17 +381,40 @@ class SequenceCache:
                     stats["written"] += 1
                     new += 1
                 if not new:
+                    # Nothing new on this page: whatever the batch did not return
+                    # (inactive, merged, unknown) is the normal hand-off to get().
+                    url = None
                     break
                 url = _next_link(headers.get("Link") if headers else None)
+            if url:
+                # Stopped although UniProt offered another page: the page bound
+                # ran out or the cursor repeated. That is a degradation, so say so
+                # instead of letting get() quietly fetch the rest one by one.
+                missing = sum(
+                    1 for acc in chunk if acc not in self._mem and acc not in self._inactive
+                )
+                stats["failed"] += missing
+                print(
+                    f"WARNING: UniProt batch pagination stopped with pages left "
+                    f"({'repeated cursor' if url in visited else 'page limit'}); "
+                    f"{missing} accession(s) left to single-record fetches",
+                    file=sys.stderr,
+                )
         except RuntimeError as exc:
             cause = exc.__cause__
-            code = cause.code if isinstance(cause, urllib.error.HTTPError) else None
-            if code in {429, 503}:
+            code = retry_after = None
+            if isinstance(cause, urllib.error.HTTPError):
+                code = cause.code
+                retry_after = cause.headers.get("Retry-After") if cause.headers else None
+            # Terminal only when UniProt is asking us to slow down: a 429, or a
+            # 503 that says when to come back. A bare 503 is more likely the batch
+            # endpoint failing on its own, so that degrades to single fetches.
+            if code == 429 or (code == 503 and retry_after):
                 raise UniProtThrottled(
                     f"{exc}; UniProt is throttling this client, so the remaining "
                     "accessions were not fetched one by one"
                 ) from cause
-            if code is not None and 400 <= code < 500 and len(chunk) > 1:
+            if code is not None and 400 <= code < 500 and len(chunk) > MIN_BISECT:
                 # One unacceptable accession fails the whole request: isolate it.
                 half = len(chunk) // 2
                 self._prefetch_chunk(chunk[:half], stats)
@@ -1541,7 +1528,7 @@ def validate_family_review(
     from ai_gene_review.etl.panther_trees import load_family
     from ai_gene_review.validation.module_validator import load_paint_index
 
-    review = yaml.safe_load(path.read_text())
+    review = yaml.load(path.read_text(), Loader=_YAML_LOADER)
     cache = SequenceCache(cache_dir)
     paint_index = load_paint_index(panther_dir)
     labels, members, gaps, alternates = panther_artifacts(panther_dir)

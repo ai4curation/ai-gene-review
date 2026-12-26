@@ -14,6 +14,7 @@ from pathlib import Path
 import pytest
 import yaml
 
+from ai_gene_review import uniprot_http
 from ai_gene_review.etl import panther_families
 from ai_gene_review.etl.panther_families import (
     PantherEntry,
@@ -610,7 +611,8 @@ def test_fetch_panther_from_uniprot_propagates_transient_http_failures(monkeypat
     never re-queries short of ``--rebuild``. Swallowing a 429 or a 5xx would
     therefore turn one throttled request into a sticky false absence for up to a
     whole batch, so only a 400 is tolerated and the rest propagate. One failed
-    call must also not fan out into a batch's worth of un-backed-off retries.
+    call must also not fan out into a batch's worth of per-accession requests:
+    the batch itself is retried with back-off, then the error propagates.
     """
     calls: list[str] = []
 
@@ -620,11 +622,17 @@ def test_fetch_panther_from_uniprot_propagates_transient_http_failures(monkeypat
 
     monkeypatch.setattr(panther_families.urllib.request, "urlopen", fake_urlopen)
     monkeypatch.setattr(panther_families, "UNIPROT_BATCH_SIZE", 3)
+    waits: list[float] = []
+    monkeypatch.setattr(uniprot_http, "_sleep", waits.append)
 
     with pytest.raises(urllib.error.HTTPError) as raised:
         fetch_panther_from_uniprot(["P0AEK4", "P0A6R0", "P0A6Q6"])
     assert raised.value.code == code
-    assert len(calls) == 1
+    # The one batch request is retried with back-off (#9517), never fanned out
+    # into per-accession requests.
+    assert len(calls) == uniprot_http.ATTEMPTS
+    assert all("%2C" in url for url in calls)
+    assert [w for w in waits if w >= 1] == [2, 4, 8, 16]
 
 
 def test_fetch_panther_from_uniprot_propagates_a_transient_failure_on_one_accession(
@@ -635,6 +643,7 @@ def test_fetch_panther_from_uniprot_propagates_a_transient_failure_on_one_access
     def fake_urlopen(url, timeout=None):
         raise urllib.error.HTTPError(url, 503, "Service Unavailable", {}, None)
 
+    monkeypatch.setattr(uniprot_http, "_sleep", lambda _s: None)
     monkeypatch.setattr(panther_families.urllib.request, "urlopen", fake_urlopen)
     with pytest.raises(urllib.error.HTTPError):
         fetch_panther_from_uniprot(["P0AEK4"])
@@ -656,6 +665,7 @@ def test_fetch_panther_from_uniprot_propagates_a_transient_failure_during_retrie
         accession = url.split("accessions=")[1].split("&")[0]
         return _FakeResponse(_panther_payload((accession, "PTHR43159:SF2")))
 
+    monkeypatch.setattr(uniprot_http, "_sleep", lambda _s: None)
     monkeypatch.setattr(panther_families.urllib.request, "urlopen", fake_urlopen)
     monkeypatch.setattr(panther_families, "UNIPROT_BATCH_SIZE", 3)
 
