@@ -158,3 +158,52 @@ claims too much when it claims too little.
 - Whether the shared genomic context of the SDH-L genes across *Pseudomonas*,
   *Corynebacterium*, *Salmonella*, *Yersinia* and *Haemophilus* would point at the branch the
   class serves. Not attempted here.
+
+## Follow-up after the PR review (same session, 2026-12-26)
+
+The automated reviewer on PR 9827 approved but raised suggestions; three touched this gene
+and all three were acted on. None changed a verdict.
+
+1. **The promiscuous-activity tiers are now named and answered in the YAML**, not only here.
+   The point was fair: the YAML is what a later reader audits, and on this review's own facts
+   the `projects/ENZYME_SPECIFICITY.md` triggers are ticked several times at class level — a
+   dedicated enzyme in the organism, ~10³-fold below AroE, no in vivo phenotype. Two answers,
+   both already available: the tiers judge a *measured* activity and there is none on this
+   protein or on any *Pseudomonas* SDH-L, so what they would be ranking is an inference; and
+   0.2 s⁻¹ is not noise in absolute terms — [PMID:15735308 "but it was comparable with the
+   published rate for E. coli YdiB (0.117 s −1 )"], and nobody demotes YdiB.
+
+2. **The positive tree point is now cited.** The `GO:0004764` root IBD has seven seeds
+   spanning both branches below its node — "Seeds: 7 of 7 resolved to leaves of this tree.
+   They sit in 2 of the 2 branches below the node, so the node is their common ancestor" — so
+   that assertion is correctly placed, in clean contrast with the chorismate IBD whose two
+   seeds sit in one branch. Quotable from the committed `-tree-nodes.yaml`, and it had been
+   left on the table.
+
+3. **The cytosol row was applying the seed-spanning test asymmetrically.** The cytosol IBD has
+   a single seed, `PTN001078618`, seven steps below `PTN001464795`; the SDH-L branch is only
+   four leaves deep, so that seed must be in the AroE branch — meaning PP_3768's clade is not
+   spanned there either, by exactly the test used two rows later against `GO:0009423`. `ACCEPT`
+   is still right, and the row now says why: chorismate biosynthesis is a pathway role that
+   *differs* between the two branches this node joins, so seed provenance decides whether it
+   transfers, whereas being a soluble cytoplasmic protein is a property every member of both
+   branches shares and is asserted here on this protein's own sequence features.
+
+Two corrections of overstatement, also from the review:
+
+- The description said the SF9 leaf set "match[es] the genera in which the class was first
+  recognised". It is a **three-of-four** overlap: *Deinococcus* is not in Singh et al.'s list
+  (*Pseudomonas*, *Corynebacterium*, *Salmonella*, *Yersinia*, *Haemophilus*), and no
+  *Pseudomonas* protein is itself an SF9 leaf — PP_3768 is placed there by signature match,
+  not tree membership. Corrected.
+- The quoted conclusion reasons partly from the class being "only present in distinct classes
+  of pathogenic organisms", which sits badly with *P. putida* and *D. radiodurans* both being
+  non-pathogens. The `GO:0009423` reason now says that clause is not relied on; the row rests
+  on the kinetics, the substrate specificity and the paralog arrangement, which stand without
+  it.
+
+Not acted on: the reviewer flagged that
+`projects/EGGNOG_MAPPER_EVALUATION/deep_dive/results/default_protein.tsv` scores PP_3768
+against `core_functions` including the `GO:0009423` this PR drops. That is correct and out of
+scope for a content PR under the top-level `projects/` rule; it needs a refresh in a separate
+pass.

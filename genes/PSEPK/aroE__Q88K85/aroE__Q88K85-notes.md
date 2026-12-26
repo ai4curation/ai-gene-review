@@ -37,7 +37,27 @@ observations say the rule match is the weakest kind of evidence for that:
    PP_2406 has.
 3. **HAMAP's own caution**: `CC CAUTION: Lacks conserved residue(s) required for the
    propagation of feature annotation.` (The same caution sits on PP_0074 and PP_3002, so it
-   is corroborating rather than decisive.)
+   is corroborating rather than decisive.) **It is not about the catalytic dyad.** The record
+   does not say which residues HAMAP is unhappy about, so it was checked directly against the
+   sequence with `ai-gene-review sequence-read residues`:
+
+   ```
+   $ uv run ai-gene-review sequence-read residues PSEPK aroE__Q88K85 K74 D110
+   - Residue 74 of UniProtKB:Q88K85 (sequence version 1) is K; claimed K: matches the
+     sequence. UniProt features: DOMAIN 10-97 (Shikimate dehydrogenase substrate binding
+     N-terminal); ACT_SITE 74 (Proton acceptor).
+   - Residue 110 of UniProtKB:Q88K85 (sequence version 1) is D; claimed D: matches the
+     sequence. UniProt features: BINDING 110.
+   ```
+
+   Both halves of the lysine-aspartate pair that [PMID:21846128] reports as invariant across
+   the family are present: Lys74, which HAMAP itself annotates as the proton acceptor, and
+   Asp110, which carries a shikimate `BINDING` feature. The equivalent pair in PP_0074 is
+   Lys64 / Asp101, checked the same way. So whatever the caution refers to, it is not the
+   catalytic machinery the `GO:0004764` ACCEPT rests on, and the caution supports no
+   pseudoenzyme reading of this paralog. Recorded here rather than in the review because a
+   sequence read never justifies an annotation action on its own; it closes a possible
+   objection rather than establishing anything new.
 4. **CATH functional family**: `DR FunFam; 3.40.50.720:FF:000086; Quinate/shikimate
    dehydrogenase; 1.`, whereas PP_0074's two FunFams are both named "Shikimate dehydrogenase
    (NADP(+))".
