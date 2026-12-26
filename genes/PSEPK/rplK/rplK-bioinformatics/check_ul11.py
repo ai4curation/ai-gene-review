@@ -17,6 +17,10 @@ from scipy.spatial import cKDTree
 with gzip.open(sys.argv[1], "rt") as source:
     cif = MMCIF2Dict(source)
 assert cif["_entry.id"] == ["7UNR"]
+descriptions = dict(zip(cif["_entity.id"], cif["_entity.pdbx_description"], strict=True))
+chain_entities = dict(zip(cif["_struct_asym.id"], cif["_struct_asym.entity_id"], strict=True))
+assert descriptions["34"] == "50S ribosomal protein L11" and chain_entities["HA"] == "34"
+assert descriptions["25"] == "23S Ribosomal RNA" and chain_entities["Y"] == "25"
 polymers = dict(zip(cif["_entity_poly.entity_id"], cif["_entity_poly.pdbx_seq_one_letter_code_can"], strict=True))
 donor = "".join(polymers["34"].split())
 target_record = (Path(__file__).resolve().parents[1] / "rplK-uniprot.txt").read_text()
