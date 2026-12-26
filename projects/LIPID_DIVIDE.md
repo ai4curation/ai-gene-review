@@ -216,9 +216,12 @@ Two modules have been built for this project:
    process terms for archaeal-type (isoprenoid ether, G1P) and for
    membrane-spanning (GDGT, brGDGT, iso-diabolic acid) lipid biosynthesis;
    whether `GO:0008611`'s C-1 wording should be clarified, since pcrB's row is
-   its first prokaryotic use; and whether excluding carrier- and
-   donor-synthesising enzymes from the process terms they feed is deliberate
-   practice, given that UppS and human/DPM1 are annotated the other way.
+   its first prokaryotic use; and whether excluding carrier-*backbone*
+   synthases from the process terms they feed is deliberate practice, given
+   that UppS is annotated the other way. Note that human/DPM1 was withdrawn
+   as a comparator here on 2026-11-06 (see `genes/BACSU/pcrB/pcrB-notes.md`):
+   it *charges* the carrier rather than building its backbone, which makes it
+   the analogue of YvoF, not of PcrB. Do not file this question citing human/DPM1.
 6. **Modules: two built** (above). A G1P/G3P backbone-choice module could
    still link the bacterial and archaeal halves once both sides are reviewed.
 7. **Follow-ups from the modules.** YvoF (O34993) and LhaT/YpjA (P54392) are
@@ -264,18 +267,28 @@ done. Listed roughly in the order that would unblock the most.
 2. **The four ontology questions are drafted but not filed with GO.** They are
    listed under Plan step 5 above. Filing them is independent of any further
    gene review.
-3. **The donor-enzyme question cuts both ways and should be settled before more
-   reviews depend on it.** PcrB was denied `GO:0042158` on the participation
-   test, but UppS and human/DPM1 carry the analogous terms for processes they
-   only supply. Either those are over-annotations or the test was applied too
-   strictly to PcrB. The comparator sweep established that a convention exists;
-   it did not establish which side of it is right. Whichever way it resolves,
-   it is a cross-cutting ruling rather than a lipid-divide one.
+3. **The carrier-backbone question is narrower than it first looked, and is
+   cross-cutting rather than lipid-specific.** PcrB was denied `GO:0042158` on
+   the participation test. UppS is the single genuine comparator: human/DPM1
+   was withdrawn on 2026-11-06 (`genes/BACSU/pcrB/pcrB-notes.md`) because it
+   charges the carrier rather than building its backbone, making it the
+   analogue of YvoF. UppS is a weaker counterexample than it appears: in
+   `genes/ECOLI/ispU/ispU-goa.tsv` the experimental (IMP) `GO:0009252` row
+   carries `acts_upstream_of_or_within` — the qualifier GO uses for necessity
+   without participation — and the only `involved_in` row is an IEA from
+   `GO_REF:0000104`; our own review keeps both as `KEEP_AS_NON_CORE` on the
+   grounds that the process UppS carries out is carrier synthesis
+   (`GO:0016094`). So PcrB's analogue would be a non-core, upstream-qualified
+   row, not a core participation row, and the evidence leans toward the drop.
+   What remains genuinely open is the narrower question the pcrB notes left:
+   whether GO's exclusion of carrier-*backbone* synthases is deliberate
+   practice. Do not re-run a comparator sweep against human/DPM1.
 4. **A G1P/G3P backbone-choice module is still unbuilt.** It is the piece that
    would connect the two existing modules, and it needs the Part C reviews
    first.
-5. **Four enzymes central to the paper still have no reviewable entry**
-   (see "Deferred" above). Of these the archaeal cardiolipin synthase of
+5. **The deferred enzymes still have no reviewable entry** (the four bullets
+   under "Deferred" above, which name more than four entities: the first
+   covers both bacterial Mss and archaeal Tes, and the last is plural). Of these the archaeal cardiolipin synthase of
    Exterkate et al. 2021 is the most interesting: it makes ether, ester and
    mixed cardiolipins, so it is the best single candidate for an enzyme that
    genuinely straddles the divide rather than sitting on one side of it.
