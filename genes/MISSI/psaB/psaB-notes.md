@@ -1,5 +1,9 @@
-## Curation notes
+## Evidence for the PsaB branch of photosystem I
 
-- QuickGO export is header-only; therefore no UniProt DR/InterPro/HAMAP-derived terms are listed as `existing_annotations` or proposed as `NEW`.
-- Core process uses photosystem-I-specific electron transport, matching the reviewer-approved approach for psaA in batch 1.
-- Addressed follow-up review suggestion: added a complex-level oxidoreductase contribution supported by the UniProt plastocyanin-ferredoxin oxidoreductase statement.
+The *Miscanthus sinensis* plastome sequence encodes PsaB (A0A0S2RMA8, ALP29754.1). Its sequence carries the PsaB-specific signature IPR006244 and multiple predicted membrane helices. The tracked GOA file and the QuickGO lookup for this accession contain zero annotation rows. The assignments below are inferred from orthologs.
+
+Electron paramagnetic resonance detected electron transfer on both branches in the *Chlamydomonas reinhardtii* reaction centre. [PMID:14507426 "We have used pulsed electron paramagnetic resonance (EPR) measurements of the electron spin polarised (ESP) signals arising from the geminate radical pair P700(z.rad;+)/A(1)(z.rad;-) to detect electron transfer on both the PsaA and PsaB branches of redox cofactors in the photosystem I (PSI) reaction centre of Chlamydomonas reinhardtii."] The PsaB-M664H substitution distinguishes kinetic transfer at 100 K from photoaccumulation of reduced phylloquinone. [PMID:14507426 "The corresponding substitution on the PsaB branch (PsaB-M664H) blocks kinetic electron transfer to the PsaB phylloquinone at 100 K, but does not block the photoaccumulation of the phyllosemiquinone."]
+
+Arabidopsis topology data place loops of the heterodimer in the thylakoid lumen, and the authors identify the assembly site as the chloroplast. [PMID:42759950 "Topology analyses reveal that both the N- and C-termini of YCF4 face the thylakoid lumen, where they directly interact with four proximal luminal loops of the PsaA/PsaB heterodimer."] [PMID:42759950 "Based on these findings, we propose that PSA4 and YCF4 form a dedicated complex that promotes the assembly of the PsaA/PsaB heterodimer during the early steps of PSI biogenesis in chloroplasts."]
+
+The donor and acceptor refer to the assembled photosystem. Plant cryo-electron microscopy identified both electron carriers in the same complex. [PMID:33020607 "Here, using a new cryo-electron microscopy technique, we solve the structure of native plant PSI in complex with its electron donor plastocyanin and the electron acceptor ferredoxin."] This experiment supports the complex-level assignment alongside the branch-specific algal spectroscopy.
