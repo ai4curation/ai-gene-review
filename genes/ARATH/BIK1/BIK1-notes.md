@@ -63,3 +63,20 @@ BIK1 has many GO:0005515 "protein binding" IPI annotations citing interaction st
 - Cytoplasm (GO:0005737), Golgi (GO:0005794): KEEP_AS_NON_CORE / MARK_AS_OVER_ANNOTATED — generic high-throughput, weakly supported.
 - Mitochondrion (GO:0005739, ISM): REMOVE — pure sequence-model prediction (AtSubP), contradicted by PM lipid-anchor and all experimental localization data.
 - protein binding (GO:0005515, IPI x many): KEEP_AS_NON_CORE / MARK_AS_OVER_ANNOTATED — real interactions but uninformative as bare MF; specifics captured elsewhere.
+
+
+## 2026-12-23 — PAMP module audit follow-up
+
+Removed uninformative protein-binding assertions while preserving interaction evidence. Replaced unsupported Golgi/nucleolar/mitochondrial exclusions with UNDECIDED pending target-specific source evidence. Corrected trafficking: PMID:32404997 distinguishes BIK1 from FLS2 dynamics; internalization is not uniformly attenuation. Refined broader endomembrane and kinase terms. The cytoplasm screen is not dismissed as an overexpression artifact.
+
+An independent annotation-reviewer consultation screened the panel judgments. This is a source-bounded follow-up, not a claim that every cited full text was accessible. Unresolved source-level claims are explicitly retained as UNDECIDED. Original annotation payloads were compared with the branch baseline; only reviewer judgments changed, apart from the explicitly withdrawn authored RBOHD proposal.
+
+
+## 2026-12-24 — localization prediction provenance
+
+Official AtSubP archive: https://www.zhaolab.org/AtSubP/Data/All-TAIR9-Predictions (linked from https://www.zhaolab.org/AtSubP/index.php?dowhat=Datasets), inspected 2026-12-24. Target AT2G39660.1, length 395; final call **Chloroplast**, score 0.17269791; mitochondrion score -0.99951882. SVM scores are not probabilities; the method uses >1.0 for its high-confidence set (PMID:20647376, DOI:10.1104/pp.110.156851). The archived model/version may differ from the historical GOA import. This supports MARK_AS_OVER_ANNOTATED for the unsupported compartment specificity, not REMOVE for biological impossibility. The fetched GOA row remains unchanged.
+
+
+## 2026-12-24 — PR #9551 review follow-up
+
+Rechecked source-specific evidence and localization qualifiers. Preserve all original machine annotation payloads. Refinements use independent target evidence and explicitly distinguish it from generic mapping evidence, following the supplied claim-level review instructions. Source access gaps remain explicit rather than being inferred from absence in an abstract. See revised annotation reasons for the per-row decisions.

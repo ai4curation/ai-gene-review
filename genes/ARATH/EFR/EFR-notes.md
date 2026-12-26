@@ -105,3 +105,19 @@ is not overruled.
 The report also reinforces the existing MARK_AS_OVER_ANNOTATED verdict on
 GO:0009626 (plant-type hypersensitive response): "Retrieved EFR-focused studies do
 not directly support EFR as an executor of apoptosis, PCD, HR, pyroptosis."
+
+
+## 2026-12-23 module audit follow-up
+
+The earlier PTI-versus-ETI argument is insufficient to dismiss the experimental hypersensitive-response row. The main Results and methods of [PMID:19763087](https://pmc.ncbi.nlm.nih.gov/articles/PMC2776098/) were inspected separately from the truncated repository cache. The target-specific cell-death assay remains unresolved, so the row is UNDECIDED with a FIND_SUPPORT request. Figure 3D supports an endomembrane-enriched pool without resolving a specific organelle; retain that peripheral location at the observed granularity.
+
+[PMID:34531323](https://pubmed.ncbi.nlm.nih.gov/34531323/) separates EFR catalytic activity from immune signaling: catalytically deficient variants remain functional in the tested antibacterial responses. [PMID:39028038](https://pubmed.ncbi.nlm.nih.gov/39028038/) is the final eLife article demonstrating allosteric BAK1 activation by EFR. These findings qualify the earlier obligatory EFR-to-BIK1 catalytic relay, without negating the direct BIK1 phosphorylation demonstrated in PMID29649442. EFR is an active kinase, not a pseudokinase; do not extrapolate catalytic dispensability to FLS2.
+
+QuickGO is_a/part_of ancestry was checked for the refinements to existing terms: GO:0019199 and GO:0106310 under protein kinase activity, GO:0016045 and GO:0002237 under response to bacterium, and GO:0140426 under immune response-regulating signaling pathway. All 23 original annotation payloads are retained; no NEW annotation is added. This is a focused follow-up within the ongoing ten-member module audit; the review remains DRAFT pending completion and validation.
+
+
+## 2026-12-24 — PR #9551 review follow-up
+
+Rechecked source-specific evidence and localization qualifiers. Preserve all original machine annotation payloads. Refinements use independent target evidence and explicitly distinguish it from generic mapping evidence, following the supplied claim-level review instructions. Source access gaps remain explicit rather than being inferred from absence in an abstract. See revised annotation reasons for the per-row decisions.
+
+Full-text reproducibility: PMID:19763087 Results/Figure 3D at https://pmc.ncbi.nlm.nih.gov/articles/PMC2776098/ explicitly places EFR in the lower EM-enriched phase with CRT1. The short inspected excerpt is recorded in supporting_text_fulltext; it is not a claim of ER-specific residence. The hypersensitive-response assay remains a separate unresolved question. PMID:39028038 Limitations explicitly leaves residual catalysis under native membrane proximity unresolved; absolute catalytic-dispensability claims were qualified throughout the authored gene/module prose.

@@ -61,3 +61,20 @@ Source: [file:ARATH/RBOHD/RBOHD-deep-research-falcon.md]. The Falcon deep resear
 - New (2023-2024) negative regulators not in current GOA, captured as a suggested question rather than annotations: PB1CP (New Phytol 2024; competes with BIK1, promotes endocytosis/turnover, lowers RBOHD abundance); QSK1 (Plant Cell 2024; PRR-RBOHD complex-associated, downregulates FLS2/EFR, exploited by HopF2Pto); PBL13/PIRE ubiquitination + vacuolar degradation and C-terminal nitrosylation (Torres 2024 commentary); CBE1/MOB7 translational repression of RBOHD accumulation (JBC 2023). These provide mechanistic regulatory context; no new GO IDs were invented from them.
 
 No annotation decisions were weakened. Falcon `file:` supporting_text entries were added to: GO:0005509 (Ca binding), GO:0006952 (defense, IEA), GO:0016491 (oxidoreductase), GO:0050664 (NAD(P)H O2-acceptor oxidoreductase), GO:0005886 (plasma membrane), GO:0005515 (BIK1/FLS2 interaction), GO:0002679 NEW, GO:0016175 NEW, and to the three core_functions.
+
+
+## 2026-12-23 — PAMP module audit follow-up
+
+Withdrew the authored NEW GO:0016175/IDA/PMID:11756663 proposal: it duplicated existing replacements and overstated direct product detection. The source reports unsuccessful superoxide detection in the infection assay; it supports ROI dependence and mechanistic inference. Product-specific refinements instead cite the curated UniProt FUNCTION statement. Every original GOA row remains. Replaced unsupported Golgi/plastid/nuclear exclusions with UNDECIDED. Removed uninformative protein-binding assertions while retaining the interactions.
+
+An independent annotation-reviewer consultation screened the panel judgments. This is a source-bounded follow-up, not a claim that every cited full text was accessible. Unresolved source-level claims are explicitly retained as UNDECIDED. Original annotation payloads were compared with the branch baseline; only reviewer judgments changed, apart from the explicitly withdrawn authored RBOHD proposal.
+
+
+## 2026-12-24 — localization prediction provenance
+
+Official AtSubP archive: https://www.zhaolab.org/AtSubP/Data/All-TAIR9-Predictions (linked from https://www.zhaolab.org/AtSubP/index.php?dowhat=Datasets), inspected 2026-12-24. Target AT5G47910.1, length 921; final call **Nucleus**, score 0.24127506; nucleus score 0.24127506. SVM scores are not probabilities; the method uses >1.0 for its high-confidence set (PMID:20647376, DOI:10.1104/pp.110.156851). The archived model/version may differ from the historical GOA import. This supports MARK_AS_OVER_ANNOTATED for the unsupported compartment specificity, not REMOVE for biological impossibility. The fetched GOA row remains unchanged.
+
+
+## 2026-12-24 — PR #9551 review follow-up
+
+Rechecked source-specific evidence and localization qualifiers. Preserve all original machine annotation payloads. Refinements use independent target evidence and explicitly distinguish it from generic mapping evidence, following the supplied claim-level review instructions. Source access gaps remain explicit rather than being inferred from absence in an abstract. See revised annotation reasons for the per-row decisions.

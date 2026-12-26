@@ -33,3 +33,22 @@ cached papers PMID:27679653 (full text), PMID:35652263 (full text), PMID:2987198
 - PRR signaling (GO:0002221) -> MODIFY to GO:0002752.
 - Defense/callose/immune-regulation rows kept non-core (necessity via MAPK relay, not participation in effector steps).
 - No NEW annotations.
+
+
+## 2026-12-23 — PAMP module audit follow-up
+
+Refined broad Ser/Thr kinase activity to the established MAPKKK activity. Cytoplasm is non-informative beside supported specific locations. Changed the unverified chloroplast prediction from rejection to UNDECIDED; other locations and absence of a transit-peptide annotation do not disprove an additional pool.
+
+An independent annotation-reviewer consultation screened the panel judgments. This is a source-bounded follow-up, not a claim that every cited full text was accessible. Unresolved source-level claims are explicitly retained as UNDECIDED. Original annotation payloads were compared with the branch baseline; only reviewer judgments changed, apart from the explicitly withdrawn authored RBOHD proposal.
+
+
+## 2026-12-24 — localization prediction provenance
+
+Official AtSubP archive: https://www.zhaolab.org/AtSubP/Data/All-TAIR9-Predictions (linked from https://www.zhaolab.org/AtSubP/index.php?dowhat=Datasets), inspected 2026-12-24. Target AT5G66850.1, length 716; final call **Cell membrane**, score 0.045371579; chloroplast score -0.18936761. SVM scores are not probabilities; the method uses >1.0 for its high-confidence set (PMID:20647376, DOI:10.1104/pp.110.156851). The archived model/version may differ from the historical GOA import. This supports MARK_AS_OVER_ANNOTATED for the unsupported compartment specificity, not REMOVE for biological impossibility. The fetched GOA row remains unchanged.
+
+
+## 2026-12-24 — PR #9551 review follow-up
+
+Rechecked source-specific evidence and localization qualifiers. Preserve all original machine annotation payloads. Refinements use independent target evidence and explicitly distinguish it from generic mapping evidence, following the supplied claim-level review instructions. Source access gaps remain explicit rather than being inferred from absence in an abstract. See revised annotation reasons for the per-row decisions.
+
+Final localization check: matched each cytoplasm qualifier against all retained specific compartments, including peripheral cortex, stress-granule and chloroplast-stroma claims. Current QuickGO is_a/part_of ancestry was checked. A located_in observation is not an is_active_in assertion; inactive-mutant BiFC locates the complex but does not locate catalysis.
