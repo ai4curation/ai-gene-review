@@ -14,3 +14,10 @@
   cilium assembly (ISS) marked over-annotated; high-level ARBA terms marked over-annotated;
   developmental IMP/IGI rows kept non-core.
 - Deep research: notch1a-deep-research-falcon.md present (falcon), cited.
+
+## Re-review of REMOVE / MARK_AS_OVER_ANNOTATED calls (2026-12-26)
+
+Part of a sweep over the DANRE reviews with the most REMOVE and MARK_AS_OVER_ANNOTATED actions, re-checking each call against the primary sources.
+
+- **Four ARBA rows: MARK_AS_OVER_ANNOTATED -> TOO_GENERAL.** GO:0009792 and GO:0048646 are entailed by the kept somitogenesis (GO:0001756) rows, GO:0045597 by positive regulation of mesodermal cell fate specification (GO:0048337), GO:0048568 by hypochord development (GO:0055016). Their own reasons said "uninformative high-level term", which is TOO_GENERAL, not an over-annotation.
+- **GO:0060271 cilium assembly (ISS): MARK upheld, donor corrected.** UniProtKB:A2RUV0 is *Xenopus tropicalis* notch1, not "mammalian NOTCH1", and its evidence is IMP from [PMID:24226769 "The heterotaxy gene GALNT11 glycosylates Notch to orchestrate cilia type and laterality"], i.e. which type of cilium forms at the left-right organizer. Zebrafish Notch does affect cilia [PMID:20876649 "In deltaD zebrafish mutants, cilia length is reduced in Kupffer's vesicle and can be rescued by the ciliogenic factor foxj1a"], but through foxj1a-dependent transcription and on a ligand, not notch1a, and not through axoneme assembly.

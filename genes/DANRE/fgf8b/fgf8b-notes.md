@@ -66,3 +66,11 @@
 - NAS MHB development and pattern specification process: KEEP_AS_NON_CORE (expression and
   genetic-hierarchy evidence only; no loss-of-function).
 - No NEW terms: no loss-of-function data exist for fgf8b.
+
+## Re-review of REMOVE / MARK_AS_OVER_ANNOTATED calls (2026-12-26)
+
+Part of a sweep over the DANRE reviews with the most REMOVE and MARK_AS_OVER_ANNOTATED actions, re-checking each call against the primary sources.
+
+- **GO:0009952 anterior/posterior pattern specification (ARBA): MARK -> TOO_GENERAL.** The review keeps involved_in midbrain-hindbrain boundary development (GO:0030917), which GO places under this term, so it is true of fgf8b and merely uninformative.
+- **GO:0005737 cytoplasm (IBA) and GO:0009953 dorsal/ventral pattern formation (IBA): MARK upheld, tree citations added** (two validator warnings cleared). For cytoplasm the extract confirms the node is the family root, reached across three duplications, with all 13 seeds paralogs. For D/V patterning the tree speaks against the verdict (three seeds bracket a Euteleostomi node four steps above fgf8b, two on its own branch) and the reason now answers it: what the tree cannot represent is the stage at which each paralog is expressed.
+- Upheld: GO:0007498 mesoderm development and GO:0001714 endodermal cell fate specification.

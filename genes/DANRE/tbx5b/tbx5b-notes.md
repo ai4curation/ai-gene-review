@@ -71,3 +71,11 @@
 - MARK_AS_OVER_ANNOTATED: cardiac left ventricle formation (IBA, with a propagation_review), epithelium
   development (ARBA).
 - No NEW terms. The vasculature and somite effects are morpholino-only, and possibly indirect.
+
+## Re-review of REMOVE / MARK_AS_OVER_ANNOTATED calls (2026-12-26)
+
+Part of a sweep over the DANRE reviews with the most REMOVE and MARK_AS_OVER_ANNOTATED actions, re-checking each call against the primary sources.
+
+- Aligned with the re-review of tbx5a, whose actions this review follows by design.
+- **GO:0060429 epithelium development (ARBA): MARK_AS_OVER_ANNOTATED -> TOO_GENERAL**, since the review keeps heart looping (GO:0001947) and heart morphogenesis (GO:0003007), which GO places under it.
+- **GO:0003218 cardiac left ventricle formation (IBA): MARK upheld, tree citation added** (validator warning cleared): both seeds sit inside an Amniota clade two steps below the IBD node and tbx5b is outside it, which supports the verdict.

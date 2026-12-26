@@ -32,3 +32,13 @@
 
 5. **Propagated `PMID:12358785` Downstream Indirect Transcription/mRNA Artifacts**:
    - UniProt `ISS` transferred `GO:0045944` (`positive regulation of transcription by RNA polymerase II`) and `GO:0048255` (`mRNA stabilization`) from human `P39905`, where both annotations stem from indirect `RET`-dependent upregulation of `TH` transcription and mRNA stability in neuroblastoma cells (`PMID:12358785`). Both are `REMOVE`d (`BAD_EXPERIMENTAL_SOURCE_ANNOTATION`).
+
+## Re-review of REMOVE / MARK_AS_OVER_ANNOTATED calls (2026-12-26)
+
+Part of a sweep over the DANRE reviews with the most REMOVE and MARK_AS_OVER_ANNOTATED actions, re-checking each call against the primary sources.
+
+- **GO:0045944 positive regulation of transcription by RNA polymerase II (ISS): REMOVE -> KEEP_AS_NON_CORE.** The previous reason, that a secreted ligand cannot regulate Pol II because it does not enter the nucleus, is not how GO annotates ligands: human TGFB1, BMP2 and VEGFA all carry GO:0045944 by IDA, and of 57 comparable ligand rows checked across this corpus 43 are kept. The donor evidence is directly about transcription [PMID:12358785 "GDNF significantly enhances the transcription rate of the TH gene as actinomycin D prevented the induction of TH mRNA and GDNF increased the activity of the TH promoter"]. Non-core: RET-dependent, one mammalian cell type, no zebrafish test. The CONFIRMED DELETE_ROW source defect was withdrawn and the propagation_review changed from SOURCE_BAD to NO_FAILURE_NON_CORE.
+- **GO:0048255 mRNA stabilization (ISS): REMOVE -> MARK_AS_OVER_ANNOTATED.** The effect is real but the authors call it weak [PMID:12358785 "GDNF exerts a relatively weak but significant effect on the stability of TH mRNA"], and it is a downstream consequence of receptor signalling. Treated as the rat Vegfa row is. Source defect withdrawn; propagation_review now SOURCE_WEAK_OR_INFERRED.
+- Upheld after checking: the GO:0004709 MAP3K IDA removal (the full text confirms a downstream MAPK/ERK luciferase reporter in MG87RET cells, and ZFIN made the same row on gfra1a and gdnfa on the same day), the derived GO:0000165 IEA, the four amniote ureteric-bud/metanephros ISS rows, GO:0060688, bare protein binding, and the two complex-assembly MARK rows.
+- Not acted on: PMID:28467503 would support GO:0043410 positive regulation of MAPK cascade, which GOA does not carry; left for a future review rather than proposed as NEW here.
+- Out of scope for this sweep: `genes/human/GDNF` removes the same two IDA rows with the same argument, from an abstract.
