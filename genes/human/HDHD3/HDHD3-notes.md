@@ -1,0 +1,11 @@
+# Human HDHD3
+
+The human HDHD3 structure is deposited as PDB 3K1Z. Structural assignment to the HAD-like superfamily does not identify a physiological substrate. [PDB 3K1Z](https://www.rcsb.org/structure/3K1Z)
+
+Human MitoCoP Table S1B row 413 contains Q9BSH5. Table S3C row 581 classifies it as peripheral. [PMID:34800366, “We classified >8,000 proteins in mitochondrial preparations of human cells and defined a mitochondrial high-confidence proteome of >1,100 proteins (MitoCoP).”] MitoCarta3.0 lists APEX_matrix evidence for HDHD3. The primary labeling method distinguishes the matrix side. [PMID:23371551, “We used this approach to identify 495 proteins within the human mitochondrial matrix, including 31 not previously linked to mitochondria.”] [PMID:33174596, “We now include manually curated annotations of sub-mitochondrial localization (matrix, inner membrane, intermembrane space, outer membrane) as well as assignment to 149 hierarchical 'MitoPathways' spanning seven broad functional categories relevant to mitochondria.”]
+
+Rat liver immunogold microscopy independently supports mitochondrial residence. Dietary differences in labeling do not demonstrate a catalytic reaction. [PMID:35698522, “Twenty-one male Sprague-Dawley rats were divided into three groups at random.”] [PMID:35698522, “The CO group had significantly higher levels of mitochondrial HDHD3 expression (2.86±0.52 gold particle/mitochondria) than the PO group (1.39±0.23 gold particle/mitochondria).”]
+
+HPA reports nucleoli and vesicles with Enhanced reliability. TrypTag used endogenous fluorescent tags in T. brucei. The donor localization record identifies the nuclear lumen. [PMID:36804636, “Here, using fluorescence microscopy and cell lines expressing endogenously tagged proteins, we mapped the subcellular localization of 89% of the T. brucei proteome, a resource we call TrypTag.”]
+
+HDHD3 expression in patient blood is an association. [PMID:42902098, “NIT2, HDHD3, and GRHPR overlapped across the three molecular screens.”] [PMID:42902098, “All three genes showed increased expression in patient blood (all false-discovery-rate q < 0.001).”] No direct physiological substrate or process was identified in a Europe PMC search for HDHD3, C9orf158 and the expanded protein name. The external deep-research provider was unavailable.
