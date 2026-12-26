@@ -1,23 +1,29 @@
-# MRPL17 annotation decisions
+# Human bL17m annotation evidence
 
-## Large-subunit assignment
+The mitochondrial 39S structure positions canonical bL17m against the large-subunit RNA and bL19m. The alternative E9PKV2 sequence lacks canonical Tyr62; its incorporation into an assembled ribosome remains unresolved.
 
-IPR000456 and IPR036373 identify the bacterial-type large-subunit ribosomal protein bL17 and its structural superfamily. Both are present in MRPL17. Their distribution across ribosome types supports the large subunit without specifying its compartment. [Source](https://www.ebi.ac.uk/interpro/entry/InterPro/IPR000456/)
+- PMID:38769321 — “We present a 2.2 Å resolution structure of human mitoribosome together with validated mitoribosomal RNA (rRNA) modifications, including aminoacylated CP-tRNAVal.”
+- `human/MRPL17/MRPL17-bioinformatics/structure.tsv` — `contact	7qi4	16S mitochondrial rRNA Asp116 OD2	O	ASP116 OD2 (polymer 116)	A	G2453 O2' (polymer 780)	2.61 Å	2`
+- `human/MRPL17/MRPL17-bioinformatics/structure.tsv` — `contact	7qi4	Large ribosomal subunit protein bL19m Tyr62 OH	O	TYR62 OH (polymer 62)	Q	GLU272 OE2 (polymer 272)	2.18 Å	1`
+- `human/MRPL17/MRPL17-bioinformatics/clone.tsv` — `UniProtKB	E9PKV2	142	aligned to	Q9NRX2	identical canonical spans	1-58, 82-165`
+- `human/MRPL17/MRPL17-bioinformatics/inventories.tsv` — `MitoCoP Table S1	(A) All protein groups	635	MRPL17	Protein Group ID=1508	Protein IDs=E9PKV2	All gene names=MRPL17	MitoCoP=1	Manually validated MitoCoP components=unreported	Methods of manual validation=unreported	Category=unreported	Carbonate: # valid ratios=0	Sonication: # valid ratios=0`
 
-Pulse–chase proteomics places bL17m in the early A1 subassembly with mL45, bL19m and mL39. The mL45 component anchors the mitochondrial ribosome to the inner membrane. The mature bL17m chain is embedded in the ribosomal particle on the matrix side. [Source](https://pubmed.ncbi.nlm.nih.gov/38992089/)
+Human mitoribosomes attach to the inner membrane through mL45. bL17m joins its assembly module. The canonical MRPL17 group has an ambiguous extraction profile. The accepted 39S component rows entail the matrix, which is retained in both core functions.
 
-In 7QI4, residues 9–162 of chain O match the human MRPL17 sequence. The protein makes 69 distinct residue-pair contacts within 4 Å of 16S rRNA. Asp116 OD2 contacts the ribose O2′ of G2453 at 2.61 Å, and Arg13 NH2 contacts C2663 OP1 at 2.47 Å. [Source](https://www.rcsb.org/structure/7QI4)
+- PMID:38992089 — “Human mitoribosomes are associated with the inner mitochondrial membrane by mL45, which forms, with bL17m, bL19m and mL39, a subassembly of the A module that is further supplied with bL32m (Extended Data Fig. 10a).”
+- PMID:34800366 — “We classified >8,000 proteins in mitochondrial preparations of human cells and defined a mitochondrial high-confidence proteome of >1,100 proteins (MitoCoP).”
+- `human/MRPL17/MRPL17-bioinformatics/inventories.tsv` — `MitoCoP Table S1	(A) All protein groups	636	MRPL17	Protein Group ID=10768	Protein IDs=Q9NRX2	All gene names=LIP2;MRPL17	MitoCoP=1	Manually validated MitoCoP components=unreported	Methods of manual validation=unreported	Category=Ambiguous	Carbonate: # valid ratios=4	Sonication: # valid ratios=4`
+- PMID:33174596 — “MitoCarta3.0 presents a revised inventory which is further annotated for sub-mitochondrial localization based on integrated analysis and MitoPathway membership based on literature curation.MitoCarta and MitoCarta2.0 have been widely used over the past decade, but the inventory is incomplete for certain classes of proteins and is also known to contain co-purifying proteins.”
+- `human/MRPL17/MRPL17-bioinformatics/inventories.tsv` — `MitoCarta3.0	A Human MitoCarta3.0	178	MRPL17	Q9NRX2	Matrix	literature, APEX_matrix, targetP signal+, yeast mito homolog++, Rickettsial homolog, mito protein domain, coexpression, MS/MS`
+- `human/MRPL17/MRPL17-bioinformatics/matrix_location.tsv` — `QuickGO	GO:0005762 part_of GO:0005761	GO:0005761 part_of GO:0005759`
 
-## The LYST interaction and binary screens
+Both HuRI pairs retain their own validated human two-hybrid record. The screen does not assign a pair-specific molecular activity.
 
-In Table 3 of Tchernev et al., three recovered LIP2 clones map to the LYST bait fragment spanning cDNA nucleotides 6586–7449. The fragments containing the named BEACH and WD40 domains are different baits. The LIP2 experiment therefore localizes an interaction to a LYST region without establishing specificity for a defined folded domain. [Source](https://doi.org/10.1007/BF03402003)
+- PMID:32296183 — “Here we present a human 'all-by-all' reference interactome map of human binary protein interactions, or 'HuRI'.”
+- `human/MRPL17/MRPL17-bioinformatics/interactions.tsv` — `Q9NRX2	32296183	P52597	P52597	Q9NRX2	validated two hybrid	none	EBI-24528908`
+- `human/MRPL17/MRPL17-bioinformatics/interactions.tsv` — `Q9NRX2	32296183	Q8WUN7	Q8WUN7	Q9NRX2	validated two hybrid	none	EBI-24640841`
 
-UniProt flags a frameshift in the reported LIP2 translation AAG49441.1 (AF141338). Residues 18–184 of that translation match residues 9–175 of canonical MRPL17 without gaps or mismatches. This covers the entire mature ribosomal chain, although the amino termini of the precursor and the cloned product differ. [Source](https://www.ebi.ac.uk/ena/browser/view/AF141338)
+The LIP2 clone isolated in the LYST screen matches the mature bL17m sequence. The published Table 3 assigns AF141338 to a specific LYST fragment; the separate target-specific full-text request identifies the table block.
 
-HuRI reports human MRPL17 (Q9NRX2) with HNRNPF (P52597). IntAct records the pair by validated two-hybrid assay as EBI-24528908, alongside the array and pooled-prey measurements. [Source](https://www.ebi.ac.uk/intact/interaction/EBI-24528908)
-
-HuRI reports human MRPL17 (Q9NRX2) with UBTD2 (Q8WUN7). IntAct records the pair by validated two-hybrid assay as EBI-24640841, alongside the array and pooled-prey measurements. [Source](https://www.ebi.ac.uk/intact/interaction/EBI-24640841)
-
-MitoCoP Table S1 separates Q9NRX2 (group 10768, row 636) from E9PKV2 (group 1508, row 635). Gene-level row 563 combines them. The 142 residues of E9PKV2, encoded by ENST00000532203, match Q9NRX2 residues 1–58 and 82–165. In 7QI4 the intervening canonical segment 59–81 makes 11 residue-pair contacts with bL19m and two with 16S rRNA within 4 Å. The same segment contacts bL19m in 6ZM5 and 5OOM (10 pairs in each). The structural assignment is thus specific to a product containing this segment. Detection in a mitochondrial protein group leaves incorporation of the shorter product unresolved. [Protein Atlas transcripts](https://www.proteinatlas.org/ENSG00000158042-MRPL17/isoform) · [MitoCoP Table S1](https://pmc-oa-opendata.s3.amazonaws.com/PMC8664129.1/mmc2.xlsx) · [7QI4](https://www.rcsb.org/structure/7QI4) · [6ZM5](https://www.rcsb.org/structure/6ZM5) · [5OOM](https://www.rcsb.org/structure/5OOM)
-
-The LYST interaction used a third sequence, the deposited LIP2 clone AAG49441.1. Its residues 18–184 match all 167 residues of the mature Q9NRX2 chain. The three prey clones in Table 3 start at nucleotides 1, 10 and 21. They were recovered with the same LYST bait in the reverse two-hybrid screen. Figure 1 reports biochemical confirmation on other prey proteins. [LYST study](https://doi.org/10.1007/BF03402003) · [ENA AF141338](https://www.ebi.ac.uk/ena/browser/view/AF141338)
+- PMID:11984006 — “Twenty-one proteins that interact with LYST were identified in yeast two-hybrid screens.”
+- `human/MRPL17/MRPL17-bioinformatics/clone.tsv` — `ENA	AF141338.1	AAG49441.1	184	canonical	Q9NRX2	175	clone 18-184	canonical 9-175	identities=167	mismatches=0	gaps=0`

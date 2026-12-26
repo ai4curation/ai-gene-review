@@ -14,3 +14,11 @@ python "$d/inventories.py" /path/to/human.mitocarta3.0.xls /path/to/mmc2.xlsx > 
 python "$d/matrix_location.py" > "$d/matrix_location.tsv"
 python "$d/mappings.py" > "$d/mappings.tsv"
 ```
+
+The Reactome extract records each of the 13 event-to-protein paths through the 39S complex to MRPL17. The ENA AF141338.1 CDS translation AAG49441.1 matches canonical Q9NRX2 across mature residues 9–175. A separate alignment of the shorter E9PKV2 product identifies the missing canonical segment 59–81 that includes the Tyr62 bL19m contact. [ENA AF141338](https://www.ebi.ac.uk/ena/browser/view/AF141338)
+
+```sh
+d=genes/human/MRPL17/MRPL17-bioinformatics
+python "$d/participants.py" > "$d/participants.tsv"
+python "$d/clone.py" > "$d/clone.tsv"
+```
