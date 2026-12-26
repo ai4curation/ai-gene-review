@@ -58,9 +58,10 @@ def particle(code, accession, sequence):
     partners = {}
     for m in molecules:
         label = m["molecule_name"][0]
-        if m["molecule_type"] == "polyribonucleotide" and label.startswith(
-            ("16S", "28S")
-        ):
+        if (
+            m["molecule_type"] == "polyribonucleotide"
+            and label.startswith(("16S", "28S"))
+        ) or (code == "7qi4" and "L54" in label):
             for chain in m["in_chains"]:
                 partners[chain] = label
     assert any(label.startswith(("16S", "28S")) for label in partners.values()), code
@@ -106,12 +107,15 @@ def particle(code, accession, sequence):
     )
     for chain, label in partners.items():
         contacts(code, label, target, protein, chain, atoms[chain])
-        if code == "7qi4":
+        if code == "7qi4" and label.startswith("16S"):
             lysine = [a for a in protein if a[:3] == ("LYS", 124, "NZ")]
             contacts(code, label + " Lys124 NZ", target, lysine, chain, atoms[chain])
 
 
-for accession, codes in [("Q9Y3B7", ("7qi4", "6zm5")), ("P30050", ("8yoo",))]:
+for accession, codes in [
+    ("Q9Y3B7", ("7qi4", "6zm5", "3j7y", "3j9m", "5ool", "5oom")),
+    ("P30050", ("8yoo", "4v6x")),
+]:
     fasta = get("https://rest.uniprot.org/uniprotkb/" + accession + ".fasta").text
     sequence = SeqIO.read(StringIO(fasta), "fasta").seq
     for code in codes:
