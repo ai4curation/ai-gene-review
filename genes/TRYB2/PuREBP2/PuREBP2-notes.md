@@ -34,16 +34,19 @@
 
 ## Annotation decisions
 
-- Record direct RNA contact as `enables GO:0003723`. Refine the mRNA-binding
-  row to `contributes_to GO:0003730` for PuREBP2 within the complex. The RNA
-  crosslink and the complex purification in Figures 3A and 3B answer different
-  questions, as the excerpts above show. The
-  [PuREBP complex module](../../../modules/tryb2_purine_responsive_element_binding_complex.yaml)
-  lists PuREBP2 as an active subunit of `purine_responsive_element_recognition`.
-- Keep `GO:0005737` cytoplasm as non-core. The TrypTag HTP row is supported by
-  a successful N-terminal line and a successful C-terminal line, but the term is
-  too broad to be a core eukaryotic location and the live record does not
-  resolve the signal to a defensible child of cytoplasm.
+- Accept the imported `enables GO:0003729` mRNA-binding annotation. Figure
+  3A establishes RNA contact by tagged PuREBP2, and Figure 3B recovers NT8
+  mRNA with TAP-PuREBP2. “These results indicate that both PuREBP1 and PuREBP2
+  are able to bind RNA.” [PMID:33744953](https://pubmed.ncbi.nlm.nih.gov/33744953/)
+- Add `contributes_to GO:0003730` for sequence-specific binding by the
+  assembled complex. “We succeeded in identifying two RBPs, PuREBP1 and
+  PuREBP2, that bind in vitro to NT8 PuRE but not to a mutated, non-functional
+  version of the element.” The [complex module](../../../modules/tryb2_purine_responsive_element_binding_complex.yaml)
+  lists PuREBP2 as an active unit. [PMID:33744953](https://pubmed.ncbi.nlm.nih.gov/33744953/)
+- Keep cytoplasm as a non-core location on the two TableS3 calls above. The
+  authors qualify the additional flagellar call. “The ‘weak’ modifier was
+  reserved for localizations with signal comparable to background
+  auto-fluorescence (Supplementary Table 2).” [PMID:36804636, Supplementary Data 2](https://pmc-oa-opendata.s3.amazonaws.com/PMC9981465.1/41564_2022_1295_MOESM2_ESM.xlsx)
 - Modify `GO:0010468` regulation of gene expression to `GO:0010608`
   post-transcriptional regulation of gene expression. The 2021 RNAi reporter
   evidence acts through a 3-prime UTR RNA element, so the existing
@@ -56,9 +59,9 @@
   tethering rows. The post-transcriptional term captures the mechanism while
   the sibling negative-regulation term captures the reporter-expression
   direction.
-- No existing GO complex term cleanly names the PuREBP1/PuREBP2 complex, whose
-  stoichiometry and RNA-contact geometry are still unresolved, so this review
-  records no `in_complex` term and proposes no new complex term.
+- Propose a cellular component term for the stable PuREBP1–PuREBP2 complex.
+  QuickGO returned no term named for PuREBP. The biochemical evidence for
+  membership is the complex purification quoted above. [PMID:33744953](https://pubmed.ncbi.nlm.nih.gov/33744953/)
 
 ## PANTHER
 
