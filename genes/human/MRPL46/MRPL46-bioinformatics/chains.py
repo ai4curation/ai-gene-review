@@ -10,6 +10,8 @@ def get(url):
 
 
 partners = {
+    "3j9m": ["e"],
+    "5ool": ["e"],
     "3j6b": ["6", "A"],
     "3j7y": ["e", "B"],
     "6xyw": ["AI", "3"],

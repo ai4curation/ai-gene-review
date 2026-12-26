@@ -26,3 +26,25 @@ for analysis in structure chains plant_rna; do
     diff -u "$dir/$analysis.tsv" "$outdir/$analysis.tsv" || exit 1
 done
 ```
+
+## Family classification and localization records
+
+The 115 PANTHER 19.0 leaves fall into SF12 (109) and three two-leaf plant groups. SF12 reaches both sides of the family root, PTN000319538. The most recent common ancestors of SF13, SF16 and SF17 are PTN007604092, PTN009005942 and PTN007604086. The current UniProt subfamily agrees with the release classification for nine of ten checked proteins. The tenth, tobacco A0A1S4C0C6, is in SF16 in the pinned release. UniProt lists that accession as deleted when the protein left the reference proteome. The pepper representative A0A2G2ZVY9 remains classified in SF16 by both sources. [Release tree and alignment](family.tsv) · [Organism classification files and UniProt](classifications.tsv)
+
+MitoCoP Table S1 reports MRPL46 in protein group 10263. The all-protein sheet lists four accessions and designates Q9H2W6 as the majority accession. The mitochondrial inventory identifies Q9H2W6 as the representative. Two Human Protein Atlas antibodies label mitochondria across multiple cell lines. The atlas assigns its immunofluorescence reliability score at the gene level. Each Reactome event traces through its 39S participant to R-HSA-5368247, the human MRPL46 protein. [Original MitoCoP workbook](https://pmc-oa-opendata.s3.amazonaws.com/PMC8664129.1/mmc2.xlsx) · [Workbook rows](mitocop.tsv) · [Atlas and annotation mappings](records.tsv) · [Reactome event paths](participants.tsv)
+
+The donor identifiers were checked directly. SGD S000005196 maps to P36528, the yeast mL46 chain in 3J6B. The Q57X87 record carries the T. brucei locus Tb927.7.4710. Table I in the original proteomics study identifies this locus on the MRPL46 row and marks its detection in the affinity-purified complex. [UniProt cross-references](records.tsv) · [Primary study](https://pubmed.ncbi.nlm.nih.gov/18364347/)
+
+Run the following from the repository root in the project Python environment. The family script uses the repository’s PANTHER 19.0 tree and alignment database. The workbook reader uses openpyxl. The workbook digest is the first line of mitocop.tsv. The database queries access the live versions of UniProt, the GO external mappings, the Human Protein Atlas and Reactome.
+
+```bash
+dir=genes/human/MRPL46/MRPL46-bioinformatics
+outdir=$(mktemp -d)
+for analysis in family classifications participants records; do
+    python "$dir/$analysis.py" > "$outdir/$analysis.tsv" || exit 1
+    diff -u "$dir/$analysis.tsv" "$outdir/$analysis.tsv" || exit 1
+done
+curl -fsSL 'https://pmc-oa-opendata.s3.amazonaws.com/PMC8664129.1/mmc2.xlsx' -o "$outdir/mmc2.xlsx"
+python "$dir/mitocop.py" "$outdir/mmc2.xlsx" > "$outdir/mitocop.tsv"
+diff -u "$dir/mitocop.tsv" "$outdir/mitocop.tsv"
+```
