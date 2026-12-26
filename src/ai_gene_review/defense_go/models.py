@@ -5,7 +5,11 @@ from __future__ import annotations
 from dataclasses import dataclass
 from enum import Enum
 
-from ai_gene_review.datamodel.gene_review_model import Term
+from ai_gene_review.datamodel.gene_review_model import (
+    EvidenceType,
+    PredictedTermTypeEnum,
+    Term,
+)
 
 
 class MappingPolicy(str, Enum):
@@ -17,12 +21,20 @@ class MappingPolicy(str, Enum):
 
 @dataclass(frozen=True, slots=True)
 class GoTermMapping:
-    """A GO term suggested for a defense-family prediction."""
+    """A GO term suggested for a defense-family prediction.
+
+    ``term_type`` is the aspect a ``PredictedAnnotation`` row would carry, and
+    ``evidence_code`` the code the suggestion would be made under. Both are
+    policy, not evidence: they say what an export *would* assert if a curator
+    accepted the suggestion.
+    """
 
     term: Term
+    term_type: PredictedTermTypeEnum
     relation: str
     policy: MappingPolicy
     rationale: str
+    evidence_code: EvidenceType | None = None
 
 
 @dataclass(frozen=True, slots=True)

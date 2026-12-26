@@ -39,6 +39,7 @@ from ai_gene_review.validation import (
     validate_gene_review,
     ValidationSeverity,
 )
+from ai_gene_review.defense_go import DEFAULT_SOURCE_METHOD as DEFENSE_DEFAULT_SOURCE_METHOD
 from ai_gene_review.validation.goa_validator import GOAValidator
 from ai_gene_review.validation.validator import get_project_root, get_schema_path
 from ai_gene_review.draw import ReviewVisualizer
@@ -6223,6 +6224,122 @@ def check_annotation_review_template(
     if problems:
         raise typer.Exit(1)
     typer.echo("template matches the exporter")
+
+
+@app.command("export-defense-prediction-review")
+def export_defense_prediction_review(
+    accession: Annotated[
+        str, typer.Argument(help="UniProt accession of the gene product (e.g. Q46896).")
+    ],
+    gene_symbol: Annotated[str, typer.Argument(help="Gene symbol (e.g. ygbT).")],
+    taxon_id: Annotated[
+        str, typer.Option("--taxon-id", help="NCBITaxon CURIE, e.g. NCBITaxon:83333.")
+    ],
+    taxon_label: Annotated[
+        str,
+        typer.Option(
+            "--taxon-label",
+            help="Verbatim NCBITaxon label for --taxon-id (it is term-validated).",
+        ),
+    ],
+    family: Annotated[
+        List[str],
+        typer.Option(
+            "--family",
+            help="Defense-family call, as ID, label or alias (repeatable). Append "
+            "'=CONFIDENCE' to record the predictor's score, e.g. 'CRISPR-Cas=0.94'.",
+        ),
+    ],
+    output: Annotated[
+        Optional[Path],
+        typer.Option("--output", "-o", help="Write the YAML here instead of stdout."),
+    ] = None,
+    locus_tag: Annotated[
+        Optional[str], typer.Option(help="Locus tag for the gene, e.g. b2755.")
+    ] = None,
+    source_method: Annotated[
+        str,
+        typer.Option(help="Predictor name recorded as source_method on each row."),
+    ] = DEFENSE_DEFAULT_SOURCE_METHOD,
+    source_version: Annotated[
+        Optional[str], typer.Option(help="Predictor version or date.")
+    ] = None,
+    source_reference_id: Annotated[
+        Optional[str], typer.Option(help="Citation for the predictor, e.g. PMID:12345.")
+    ] = None,
+    source_document: Annotated[
+        Optional[List[str]],
+        typer.Option(help="Further provenance path, e.g. the raw predictor output."),
+    ] = None,
+    registry: Annotated[
+        Optional[Path],
+        typer.Option(help="Defense-family registry YAML; defaults to the packaged one."),
+    ] = None,
+):
+    """Export defense-family calls as a reviewable PredictionReview document.
+
+    Resolves each --family through the defense-family registry, emits every
+    automatic GO mapping as an unadjudicated UNC (CS=1) prediction row, and
+    names review-only and unmapped families in the document description rather
+    than dropping them. Nothing here judges a suggestion: a curator still has to
+    assess each row against gene-level evidence. An unregistered family is an
+    error, not a silent omission.
+    """
+    import yaml
+
+    from ai_gene_review.defense_go import (
+        DefenseFamilyPrediction,
+        DefensePredictionTarget,
+        build_prediction_review,
+        load_registry,
+        write_prediction_review,
+    )
+
+    calls: list[DefenseFamilyPrediction] = []
+    for raw_family in family:
+        name, separator, raw_confidence = raw_family.rpartition("=")
+        if separator and not name:
+            typer.echo(f"Error: no family name in --family {raw_family!r}", err=True)
+            raise typer.Exit(code=1)
+        if separator:
+            try:
+                confidence = float(raw_confidence)
+            except ValueError:
+                typer.echo(
+                    f"Error: confidence {raw_confidence!r} in --family {raw_family!r} "
+                    "is not a number",
+                    err=True,
+                )
+                raise typer.Exit(code=1)
+        else:
+            name, confidence = raw_family, None
+        calls.append(
+            DefenseFamilyPrediction(
+                family=name, confidence=confidence, source=source_method
+            )
+        )
+
+    document = build_prediction_review(
+        DefensePredictionTarget(
+            id=accession,
+            gene_symbol=gene_symbol,
+            taxon_id=taxon_id,
+            taxon_label=taxon_label,
+            locus_tag=locus_tag,
+        ),
+        calls,
+        registry=load_registry(registry) if registry is not None else None,
+        default_source_method=source_method,
+        source_version=source_version,
+        source_reference_id=source_reference_id,
+        source_documents=source_document or [],
+    )
+
+    if output is None:
+        typer.echo(yaml.safe_dump(document, sort_keys=False, allow_unicode=True, width=100))
+        return
+    write_prediction_review(output, document)
+    typer.echo(f"Wrote {output} ({len(document['predictions'])} prediction rows)")
 
 
 def main():
