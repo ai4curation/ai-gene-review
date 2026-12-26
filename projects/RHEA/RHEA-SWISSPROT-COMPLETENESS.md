@@ -128,6 +128,81 @@ its own chemistry (often a class term), never `broadMatch` to the overall activi
 a part-of claim rather than is-a. Such rows have comments starting with `PARTIAL REACTION:`, so the
 policy can be revisited in one pass.
 
+## When the carriers of a reaction do not share a function
+
+Three of the 107 `NoTermFound` reactions are undirected transport reactions, `X(in) = X(out)`, and
+looking for a Swiss-Prot entry to back a term request showed that the entries carrying them do not
+do one thing. Rhea defines the reaction; UniProt curators choose which entries carry it as a
+`CATALYTIC ACTIVITY`. Both practices show up here, and both differ from GO's, which annotates the
+function a protein evolved for rather than every species shown to cross a membrane with its help.
+
+Carriers below are the reviewed UniProtKB entries returned by
+`https://rest.uniprot.org/uniprotkb/search?query=rhea:<id>+AND+reviewed:true` on 2026-12-20,
+grouped by gene.
+
+| Reaction | Reviewed carriers | What they actually do |
+|---|---:|---|
+| RHEA:28747 `NH4(+)(in) = NH4(+)(out)` | 88 | Rh-family ammonium transporters (RHAG, RHBG, RHCG; 27 entries) and aquaporins AQP6, AQP8, AQP9 move ammonia/ammonium as a function. The rest are channels whose permeant-species list includes NH4+: CHRNA7, CNGA1-4, CNGB1, CNGB3, HCN2, KCNK1, and the paracellular pores CLDN10 and CLDN15. |
+| RHEA:75347 `thiocyanate(in) = thiocyanate(out)` | 36 | Every carrier is an anion channel or anion conductance through which SCN- passes: CLCN1, CLCN2, CLIC1, CLIC4, SLC26A7 (described as an anion channel), CLDN17, and the uncoupled anion conductance of the amino-acid exchangers SLC1A4 and SLC1A5. |
+| RHEA:39747 `cholesterol(in) = cholesterol(out)` | 76 | Three activities GO keeps apart: intermembrane transfer (human/STAR, STARD3, STARD4, NPC2, GRAMD1B/Aster-B, PDZD8; GO:0120020 cholesterol transfer activity), scrambling between leaflets (TMEM41B, VMP1; the VMP1 review uses GO:0017128 phospholipid scramblase activity), and movement into or through a membrane by NPC1, NPC1L1 and the patched proteins (the PTCH1 review uses GO:0140303 intramembrane lipid carrier activity). |
+
+**Channel permeant species: UniProt annotates the experiment.** The CHRNA7 NH4+ row sits in a run of
+permeant-species rows from one channel-permeability study:
+
+```
+CC       Reaction=NH4(+)(in) = NH4(+)(out); Xref=Rhea:RHEA:28747,
+CC         ChEBI:CHEBI:28938; Evidence={ECO:0000269|PubMed:33735609};
+CC   -!- CATALYTIC ACTIVITY:
+CC       Reaction=L-arginine(in) = L-arginine(out); Xref=Rhea:RHEA:32143,
+```
+
+followed by guanidine; the CNGA1 and HCN2 rows are propagated `By similarity` (ECO:0000250). The
+SLC1A4 thiocyanate row (`Evidence={ECO:0000269|PubMed:8910405}`) records what UniProt's own FUNCTION
+text calls an "uncoupled channel-like anion conductance with a preference SCN(-) > NO3(-) > I(-) >
+Cl(-)", in a sodium-coupled neutral amino acid exchanger. These are accurate records of measured
+permeation, so they are a difference in practice rather than errors. GO describes the same
+proteins by channel class (the SLC1A4 review keeps chloride channel activity for the conductance)
+and does not give a ligand-gated cation channel an ammonium transporter function. The consequence
+for mapping: if RHEA:28747 were `exactMatch` to a new "ammonium transmembrane transporter activity"
+term, every annotation pipeline that projects Rhea to GO would give that function to nicotinic
+receptors, CNG channels and claudins.
+
+**Cholesterol: one Rhea reaction for three activities.** Rhea's page for RHEA:39747 cites
+intermembrane-transfer papers (NPC2, Sec14/CRAL-TRIO lipid transfer proteins) alongside NPC1L1
+uptake, so the (in)/(out) notation is being used for transfer between membranes as well as across
+one. For human/STAR the Rhea row reflects the FUNCTION line "Mediates the transfer of cholesterol from the
+outer mitochondrial membrane to the inner mitochondrial membrane", which GO represents as
+GO:0120020, already in the human/STAR review. Whether this is deliberate Rhea scope or a misapplied
+reaction is a question for Rhea, not something we can settle here.
+
+**What this changes here.**
+
+- No term request is recorded for these three reactions. Each staged proposal ("ammonium
+  transmembrane transporter activity", "thiocyanate transmembrane transporter activity",
+  "cholesterol transmembrane transporter activity"), as an `exactMatch`, would project a substrate-
+  specific transport function onto channels whose NH4+ or SCN- permeation is incidental, and, for
+  cholesterol, onto transfer proteins and scramblases that do not move it across a membrane. The
+  staged broader rows (GO:0022857, GO:0022857, GO:0005215) remain the honest mapping until the
+  reactions are split or scoped.
+- RHEA:28747 does have function-bearing carriers. An Rh-protein review (RHCG or RHBG) is the right
+  place to decide whether the reaction is covered by GO:0008519 ammonium channel activity, or needs
+  a new term with a `narrowMatch` rather than an `exactMatch`. GO:0008519 was itself named "ammonium
+  transmembrane transporter activity" until GO renamed it and narrowed its definition to channels on
+  2024-05-01 (QuickGO term history); the old name survives as a BROAD synonym, so the generic
+  transporter term the staged proposal asks for is in effect what GO:0008519 meant before 2024.
+- The fourth reaction held back for a decision, RHEA:77711 (heme-protein nitrite reductase), has no
+  such problem: its carriers are globins that perform the reaction. It is backed by a new MB
+  (myoglobin) review.
+
+**Feedback worth sending upstream** (not sent; recorded for the project lead):
+
+1. To Rhea: is RHEA:39747 intended to cover intermembrane transfer and leaflet scrambling as well
+   as transmembrane movement? If so, child reactions or a scope note would let GO map them to
+   GO:0120020, GO:0017128 and a transporter term separately.
+2. To UniProt: for channels, a permeant-species row is indistinguishable from a transport function
+   once it is a `CATALYTIC ACTIVITY` with a Rhea xref. A qualifier, or keeping such rows in the
+   biophysicochemical-properties block, would stop the permeant species from reading as function.
+
 ## Consistency of mapped reactions with native GO annotations
 
 For each GO xref RHEA:id → GO term *g* (exactMatch or narrowMatch), and each Swiss-Prot entry whose
