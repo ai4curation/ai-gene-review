@@ -30,14 +30,13 @@ from ai_gene_review.etl.rule_analysis import (
     get_swissprot_count_for_interpro_intersection,
 )
 from ai_gene_review.etl.unirule import UniRule
+from tests.frozen_repo import FROZEN_REPO
 
 
 @pytest.fixture
 def arba00026249_rule() -> ARBARule:
     """Load ARBA00026249 from cached JSON file."""
-    rule_file = Path("rules/arba/ARBA00026249/ARBA00026249.json")
-    if not rule_file.exists():
-        pytest.skip(f"Rule file not found: {rule_file}")
+    rule_file = FROZEN_REPO / "rules/arba/ARBA00026249/ARBA00026249.json"
 
     data = json.loads(rule_file.read_text())
     return ARBARule.from_json(data)
@@ -563,9 +562,7 @@ def test_get_interpros_for_go_empty_mappings():
 def test_external_iprs_included_in_analysis(tmp_path):
     """Test that external IPRs from ipr2go are included in overlap analysis."""
     # Use a real cached rule
-    rule_file = Path("rules/arba/ARBA00026249/ARBA00026249.json")
-    if not rule_file.exists():
-        pytest.skip(f"Rule file not found: {rule_file}")
+    rule_file = FROZEN_REPO / "rules/arba/ARBA00026249/ARBA00026249.json"
 
     import json
     from ai_gene_review.etl.arba import ARBARule
@@ -593,9 +590,7 @@ def test_external_iprs_included_in_analysis(tmp_path):
 def test_external_iprs_in_pairs(tmp_path):
     """Test that external IPRs appear in pairwise overlap analysis."""
     # Use a real cached rule
-    rule_file = Path("rules/arba/ARBA00026249/ARBA00026249.json")
-    if not rule_file.exists():
-        pytest.skip(f"Rule file not found: {rule_file}")
+    rule_file = FROZEN_REPO / "rules/arba/ARBA00026249/ARBA00026249.json"
 
     import json
     from ai_gene_review.etl.arba import ARBARule

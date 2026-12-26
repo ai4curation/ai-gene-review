@@ -6,7 +6,6 @@ the best evidence code. The existing ``inconsistent_review_actions`` warning exe
 that case because the REMOVE rows cited a different reference.
 """
 
-from pathlib import Path
 
 import pytest
 import yaml
@@ -24,6 +23,7 @@ from ai_gene_review.validation.validation_report import (
     ValidationReport,
     ValidationSeverity,
 )
+from tests.frozen_repo import FROZEN_REPO
 
 ACCEPT_REMOVE = ConsistencyRule(
     "ACCEPT", "REMOVE", Relation.SAME_TERM, Severity.WARNING, "contradiction"
@@ -150,7 +150,7 @@ def test_same_term_duplicates_are_unordered():
 
 
 def test_gaa1_review_is_consistent():
-    path = Path(__file__).parent.parent / "genes/SCHPO/gaa1/gaa1-ai-review.yaml"
+    path = FROZEN_REPO / "genes/SCHPO/gaa1/gaa1-ai-review.yaml"
     assert list(iter_conflicts(yaml.safe_load(path.read_text()))) == []
 
 
@@ -591,7 +591,7 @@ def test_worked_examples_are_clean_with_real_go(gene):
 
     org, symbol = gene.split("/")
     path = (
-        Path(__file__).parent.parent / f"genes/{org}/{symbol}/{symbol}-ai-review.yaml"
+        FROZEN_REPO / f"genes/{org}/{symbol}/{symbol}-ai-review.yaml"
     )
     data = yaml.safe_load(path.read_text())
     assert issues(data, ancestors=go_ancestors()) == []

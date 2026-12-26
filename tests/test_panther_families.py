@@ -173,8 +173,8 @@ def test_build_member_index_tolerates_missing_files(tmp_path):
     assert build_member_index({"O14521"}, [tmp_path / "nope"]) == {}
 
 
-def test_committed_panther_obo_covers_ids_used_in_modules():
-    """Guard against the artifact drifting out of sync with cited ids."""
+def test_committed_panther_obo_holds_families_and_subfamilies():
+    """Guard against a truncated build; ids cited in modules are checked by validate-modules."""
     obo = PROJECT_ROOT / "interpro" / "panther" / "panther.obo"
     if not obo.exists():
         pytest.skip("panther.obo not built; run `just build-panther-obo`")
@@ -183,8 +183,7 @@ def test_committed_panther_obo_covers_ids_used_in_modules():
         for line in obo.read_text().splitlines()
         if line.startswith("id: ")
     }
-    assert "PANTHER:PTHR13337" in ids
-    assert "PANTHER:PTHR13337:SF6" in ids
+    assert any(":SF" in i for i in ids) and any(":SF" not in i for i in ids)
     assert len(ids) > 100_000
 
 

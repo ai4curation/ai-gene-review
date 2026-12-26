@@ -18,7 +18,6 @@ from ai_gene_review.validation import ValidationSeverity, validate_gene_review
 from ai_gene_review.validation.uniprot_quote_source import (
     AMBIGUOUS,
     LOCATED,
-    PROJECT_ROOT,
     UNLOCATED,
     UNSEARCHABLE,
     RECORD_SECTION_CHECK,
@@ -26,9 +25,12 @@ from ai_gene_review.validation.uniprot_quote_source import (
     record_section_findings,
     record_sections,
 )
+from tests.frozen_repo import FROZEN_REPO
+
+pytestmark = pytest.mark.usefixtures("frozen_local_sources")
 
 TP53 = "file:human/TP53/TP53-uniprot.txt"
-TP53_PATH = PROJECT_ROOT / "genes" / "human" / "TP53" / "TP53-uniprot.txt"
+TP53_PATH = FROZEN_REPO / "genes" / "human" / "TP53" / "TP53-uniprot.txt"
 CAUTION_QUOTE = (
     "Interaction with BANP was reported to enhance phosphorylation on Ser-15"
 )
@@ -214,7 +216,7 @@ def test_backfill_text_fix_rewrites_wrong_values_only():
 
 
 AOP2 = "file:ARATH/AOP2/AOP2-record-evidence.yaml"
-AOP2_PATH = PROJECT_ROOT / "genes" / "ARATH" / "AOP2" / "AOP2-record-evidence.yaml"
+AOP2_PATH = FROZEN_REPO / "genes" / "ARATH" / "AOP2" / "AOP2-record-evidence.yaml"
 AOP2_CAUTION = "5-bp deletion that leads to a non-functional protein"
 
 
@@ -277,7 +279,7 @@ def test_fix_leaves_values_it_cannot_rewrite_on_one_line(stated):
     assert result.text == text
 
 
-CEM1_PATH = PROJECT_ROOT / "genes" / "SCHPO" / "cem1" / "cem1-uniprot.txt"
+CEM1_PATH = FROZEN_REPO / "genes" / "SCHPO" / "cem1" / "cem1-uniprot.txt"
 
 
 @pytest.mark.parametrize(
@@ -335,11 +337,11 @@ def test_backfill_counts_an_aliased_quote_once():
     ],
 )
 def test_feature_quotes_with_or_without_line_code(quote, path, expected):
-    assert record_sections(quote, PROJECT_ROOT / "genes" / path) == expected
+    assert record_sections(quote, FROZEN_REPO / "genes" / path) == expected
 
 
 def test_feature_quote_with_a_qualifier_of_another_feature_is_not_located():
-    path = PROJECT_ROOT / "genes" / "SCHPO" / "ppk18" / "ppk18-uniprot.txt"
+    path = FROZEN_REPO / "genes" / "SCHPO" / "ppk18" / "ppk18-uniprot.txt"
     assert locate_sections('BINDING         572..580 /ligand="GTP"', path) == (
         UNLOCATED,
         [],
@@ -348,20 +350,20 @@ def test_feature_quote_with_a_qualifier_of_another_feature_is_not_located():
 
 def test_multiline_feature_quote_with_qualifiers():
     """A feature quoted with its continuation lines, as copied from the flat file."""
-    path = PROJECT_ROOT / "genes" / "SCHPO" / "plo1" / "plo1-uniprot.txt"
+    path = FROZEN_REPO / "genes" / "SCHPO" / "plo1" / "plo1-uniprot.txt"
     quote = 'FT   BINDING         47..55\nFT                   /ligand="ATP"'
     assert record_sections(quote, path) == ["FT:BINDING"]
 
 
 def test_quote_spanning_two_features():
-    path = PROJECT_ROOT / "genes" / "human" / "LRP2BP" / "LRP2BP-uniprot.txt"
+    path = FROZEN_REPO / "genes" / "human" / "LRP2BP" / "LRP2BP-uniprot.txt"
     quote = 'FT   REPEAT          59..92\nFT                   /note="TPR"\nFT   REPEAT          93..125\n'
     assert record_sections(quote, path) == ["FT:REPEAT"]
 
 
 def test_signal_peptide_quote_is_the_feature_not_the_keyword():
     """'SIGNAL 1..18' once matched across the KW line and the first feature."""
-    path = PROJECT_ROOT / "genes" / "human" / "ADM5" / "ADM5-uniprot.txt"
+    path = FROZEN_REPO / "genes" / "human" / "ADM5" / "ADM5-uniprot.txt"
     assert record_sections("SIGNAL          1..18", path) == ["FT:SIGNAL"]
 
 
@@ -397,12 +399,12 @@ CEM1 = "SCHPO/cem1/cem1-uniprot.txt"
     ],
 )
 def test_multipart_and_open_range_feature_quotes(quote, path, expected):
-    assert locate_sections(quote, PROJECT_ROOT / "genes" / path) == expected
+    assert locate_sections(quote, FROZEN_REPO / "genes" / path) == expected
 
 
 def test_bare_key_quote_spanning_two_features():
     """The leading bare key is dropped before the fall-back text search."""
-    path = PROJECT_ROOT / "genes" / "human" / "LRP2BP" / "LRP2BP-uniprot.txt"
+    path = FROZEN_REPO / "genes" / "human" / "LRP2BP" / "LRP2BP-uniprot.txt"
     quote = 'REPEAT          59..92\nFT                   /note="TPR"\nFT   REPEAT          93..125\n'
     assert record_sections(quote, path) == ["FT:REPEAT"]
 

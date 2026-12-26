@@ -3233,6 +3233,17 @@ orphan-curated *ARGS:
 project-counterparts *ARGS:
     uv run python -m ai_gene_review.analysis.project_counterparts "$@"
 
+# Report generated project files that lag the live reviews. Run by hand, not in CI:
+# a correct review edit makes them stale. Exits 1 if any check reports drift.
+check-project-drift:
+    #!/usr/bin/env bash
+    set -uo pipefail
+    rc=0
+    uv run python projects/RADICAL_SAM/rsam_synthesis.py --check || rc=1
+    uv run python projects/TREEGRAFTER/rereview-2026-09-24/check_outcomes.py || rc=1
+    uv run python -m ai_gene_review.analysis.project_counterparts --check || rc=1
+    exit $rc
+
 # ============ History records (ported from dismech) ============
 # Append-only curation session history under history/. See docs/history.md.
 

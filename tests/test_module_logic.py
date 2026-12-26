@@ -4,8 +4,8 @@ The engine compiles a module document into a boolean circuit (parts/annotons ->
 AND, variant_sets -> OR) and reasons over it: route enumeration, per-context
 satisfiability against an externally supplied predicate, and gate identification.
 
-These tests exercise the logic on a hand-built toy module and on the real human
-gluconeogenesis module, including an expression-grounded predicate that should
+These tests exercise the logic on a hand-built toy module and on a frozen copy of the
+human gluconeogenesis module, including an expression-grounded predicate that should
 recover the textbook gluconeogenic tissue restriction.
 """
 
@@ -34,12 +34,15 @@ from ai_gene_review.module_logic import (
     abduce,
     gap_report,
 )
+from tests.frozen_repo import FROZEN_REPO
+
+FROZEN_MODULES = FROZEN_REPO / "modules"
 
 #: Anchor module paths to the repository, not the invoking cwd, so the
 #: corpus-wide tests below hold wherever pytest is started from.
 MODULES_DIR = Path(__file__).parents[1] / "modules"
 
-GLUCONEO_HUMAN = MODULES_DIR / "gluconeogenesis_human.yaml"
+GLUCONEO_HUMAN = FROZEN_MODULES / "gluconeogenesis_human.yaml"
 
 
 def _annoton(aid: str, symbol: str, acc: str) -> dict:
@@ -120,7 +123,6 @@ def test_optional_part_never_gates():
 # --------------------------------------------------------------------------- #
 
 
-@pytest.mark.skipif(not GLUCONEO_HUMAN.exists(), reason="module file absent")
 def test_gluconeogenesis_routes_and_gate():
     circuit = compile_module_file(GLUCONEO_HUMAN)
     routes = enumerate_routes(circuit)
@@ -133,7 +135,6 @@ def test_gluconeogenesis_routes_and_gate():
     assert sorted(a.gene_symbol for a in core_atoms(circuit)) == ["G6PC1", "PC", "SLC37A4"]
 
 
-@pytest.mark.skipif(not GLUCONEO_HUMAN.exists(), reason="module file absent")
 @pytest.mark.parametrize(
     "expressed,expected_sat,active",
     [
@@ -155,10 +156,9 @@ def test_gluconeogenesis_expression_grounded(expressed, expected_sat, active):
     assert len(active_routes(circuit, holds)) == active
 
 
-GLUCONEO_SUBSTRATES = Path("modules/gluconeogenesis_human_substrates.yaml")
+GLUCONEO_SUBSTRATES = FROZEN_MODULES / "gluconeogenesis_human_substrates.yaml"
 
 
-@pytest.mark.skipif(not GLUCONEO_SUBSTRATES.exists(), reason="module file absent")
 def test_substrate_module_glycerol_bypasses_carboxylation():
     """Glycerol entry omits PC/PEPCK, so the universal gate is only the terminal step."""
     circuit = compile_module_file(GLUCONEO_SUBSTRATES)
@@ -175,7 +175,6 @@ def test_substrate_module_glycerol_bypasses_carboxylation():
         assert {"GK", "GPD1", "G6PC1", "SLC37A4"} <= syms
 
 
-@pytest.mark.skipif(not GLUCONEO_SUBSTRATES.exists(), reason="module file absent")
 @pytest.mark.parametrize(
     "expressed,sat",
     [
@@ -198,10 +197,9 @@ def test_substrate_module_satisfiability(expressed, sat):
 # Microbial GapMind-style genome reconstruction                               #
 # --------------------------------------------------------------------------- #
 
-METHIONINE = Path("modules/methionine_biosynthesis.yaml")
+METHIONINE = FROZEN_MODULES / "methionine_biosynthesis.yaml"
 
 
-@pytest.mark.skipif(not METHIONINE.exists(), reason="module file absent")
 def test_methionine_template_structure():
     circuit = compile_module_file(METHIONINE)
     assert [step_id(c) for c in circuit.children] == [
@@ -213,7 +211,6 @@ def test_methionine_template_structure():
         "metA", "metB", "metC", "metE", "metH", "metX", "metY", "metZ"]
 
 
-@pytest.mark.skipif(not METHIONINE.exists(), reason="module file absent")
 @pytest.mark.parametrize(
     "present,found,gaps",
     [
@@ -243,7 +240,6 @@ def test_methionine_genome_reconstruction(present, found, gaps):
 def _abduction_fixture() -> dict:
     """Fixed three-step circuit; curation additions must not change unit inputs.
 
-    Keep the live methionine module covered by the reconstruction tests above.
     Here each tuple is one alternative route; multi-gene tuples are AND gates.
     """
     steps: list[tuple[str, list[tuple[str, ...]]]] = [
@@ -299,10 +295,9 @@ def test_abduction_classification(present, active, classification, gaps):
         assert ab.gap_candidates["sulfur_incorporation"] == ["metB", "metC", "metY", "metZ"]
 
 
-KETOLYSIS = Path("modules/ketone_body_oxidation.yaml")
+KETOLYSIS = FROZEN_MODULES / "ketone_body_oxidation.yaml"
 
 
-@pytest.mark.skipif(not KETOLYSIS.exists(), reason="module file absent")
 def test_ketolysis_structure():
     circuit = compile_module_file(KETOLYSIS)
     assert [step_id(c) for c in circuit.children] == [
@@ -321,7 +316,6 @@ def test_ketolysis_structure():
     assert not {"BDH1", "HbdH"} & core_symbols
 
 
-@pytest.mark.skipif(not KETOLYSIS.exists(), reason="module file absent")
 @pytest.mark.parametrize(
     "present,active,classification,gaps",
     [
@@ -411,7 +405,7 @@ def test_atom_carries_step_function_ids():
 
 
 def test_serine_module_steps_have_activities():
-    atoms = list(iter_atoms(compile_module_file(MODULES_DIR / "phosphorylated_serine_biosynthesis.yaml")))
+    atoms = list(iter_atoms(compile_module_file(FROZEN_MODULES / "phosphorylated_serine_biosynthesis.yaml")))
     assert [a.function_ids for a in atoms] == [("GO:0004617",), ("GO:0004648",), ("GO:0036424",)]
 
 
@@ -500,10 +494,10 @@ def test_no_curated_module_is_satisfied_by_an_empty_context(curated_corpus):
 ])
 @pytest.mark.parametrize("optional_branches_present", [False, True])
 def test_apoptotic_execution_requires_a_principal_executioner(
-    curated_corpus, principal_executioners, expected, optional_branches_present,
+    principal_executioners, expected, optional_branches_present,
 ):
     """Either principal caspase contributes; contextual branches cannot replace both."""
-    circuit = curated_corpus[MODULES_DIR / "apoptotic_execution_phase.yaml"]
+    circuit = compile_module_file(FROZEN_MODULES / "apoptotic_execution_phase.yaml")
     principal_ids = {"casp3_executioner", "casp7_executioner"}
 
     def holds(atom):

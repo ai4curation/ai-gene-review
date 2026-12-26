@@ -23,8 +23,9 @@ from ai_gene_review.module_qc import (
     review_completeness,
     run_data_qc,
 )
+from tests.frozen_repo import FROZEN_REPO
 
-MODULES_DIR = Path("modules")
+MODULES_DIR = FROZEN_REPO / "modules"
 SCHEMA_PATH = Path("src/ai_gene_review/schema/gene_review.yaml")
 
 
@@ -320,12 +321,30 @@ def test_bbsome_leaf_grounding():
     assert flagged == []
 
 
-def test_ras_mapk_flags_abstract_family_leaves():
-    # erk_cascade.yaml uses some FAMILY selectors without representatives.
-    data = load_module("erk_cascade.yaml")
+def test_abstract_family_leaf_is_flagged_among_grounded_leaves():
+    """Only the FAMILY leaf without representative members is reported."""
+
+    def family_leaf(node_id: str, **family) -> dict:
+        participant = {
+            "selector_type": "FAMILY",
+            "family": {"preferred_term": node_id, **family},
+        }
+        return {"node": {"id": node_id, "annotons": [{"participant": participant}]}}
+
+    member = {"preferred_term": "SOS1", "term": {"id": "UniProtKB:Q07889"}}
+    data = {
+        "module": {
+            "id": "cascade",
+            "parts": [
+                family_leaf("adaptor"),
+                family_leaf("gef", representative_members=[member]),
+            ],
+        }
+    }
     flagged = leaf_nodes_missing_representatives(data)
-    # At least one leaf (e.g. the SOS GEF step) lacks representative members.
-    assert any("FAMILY" in item["selector_types"] for item in flagged), flagged
+    assert [(item["id"], item["selector_types"]) for item in flagged] == [
+        ("adaptor", ["FAMILY"])
+    ]
 
 
 def test_abstract_scope_skips_leaf_representative_grounding():
@@ -516,8 +535,9 @@ def test_module_gene_review_summary_join(tmp_path):
 # ---------------------------------------------------------------------------
 
 
-def test_module_deep_research_present():
-    result = module_deep_research(MODULES_DIR / "photosynthesis.yaml")
+def test_module_deep_research_present(tmp_path):
+    (tmp_path / "demo-deep-research-falcon.md").write_text("# research\n")
+    result = module_deep_research(tmp_path / "demo.yaml")
     assert result["has_deep_research"] is True
     assert any(r["provider"] == "falcon" for r in result["reports"])
 
@@ -544,7 +564,9 @@ def test_run_data_qc_returns_compliance():
 def test_collect_module_qc_smoke():
     yaml_path = MODULES_DIR / "bbsome.yaml"
     data = load_module("bbsome.yaml")
-    qc = collect_module_qc(yaml_path, data, schema_path=SCHEMA_PATH)
+    qc = collect_module_qc(
+        yaml_path, data, schema_path=SCHEMA_PATH, genes_dir=FROZEN_REPO / "genes"
+    )
     assert set(qc) == {
         "data_qc",
         "leaf_nodes_missing_representatives",

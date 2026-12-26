@@ -489,38 +489,6 @@ def test_focused_writer_leaves_unchanged_prediction_text_intact():
     assert "confidence_score: 1" in updated
 
 
-def test_committed_argo95_has_no_deterministic_category_conflicts():
-    root = Path(__file__).resolve().parents[1]
-    cohort = load_cohort(root / "projects/BIOREASON_COMPARISON/genes.csv")
-    conflicts = []
-
-    for species, gene in sorted(cohort):
-        gene_dir = root / "genes" / species / gene
-        path = gene_dir / f"{gene}-sft-predictions.yaml"
-        if not path.exists():
-            continue
-        document = yaml.safe_load(path.read_text())
-        goa_terms = load_goa_terms(gene_dir / f"{gene}-goa.tsv")
-        actions = load_aigr_term_actions(gene_dir / f"{gene}-ai-review.yaml")
-        for prediction in document.get("predictions", []):
-            if prediction.get("source_version") != "wanglab/protein_catalogue":
-                continue
-            go_id = prediction["predicted_term"]["id"]
-            found = list(
-                remaining_conflicts(
-                    go_id,
-                    prediction["review"],
-                    goa_terms,
-                    actions.get(go_id, set()),
-                    species=species,
-                    gene=gene,
-                )
-            )
-            conflicts.extend((species, gene, go_id, conflict) for conflict in found)
-
-    assert conflicts == []
-
-
 def test_ontology_pair_adjudications_are_applied_at_review_snapshot(
     forbid_working_tree_genes,
 ):

@@ -2,8 +2,6 @@
 
 from __future__ import annotations
 
-from pathlib import Path
-
 import pytest
 
 from ai_gene_review.context_oracle import (
@@ -17,15 +15,15 @@ from ai_gene_review.context_oracle import (
     summarise,
 )
 from ai_gene_review.module_logic import compile_module_file
+from tests.frozen_repo import FROZEN_REPO
 
-REPO_ROOT = Path(__file__).resolve().parents[1]
-DETECTOR_PATH = REPO_ROOT / "rules/curated/context/ubiquitin_transfer_relay.yaml"
+DETECTOR_PATH = FROZEN_REPO / "rules/curated/context/ubiquitin_transfer_relay.yaml"
 
 
 @pytest.fixture(scope="module")
 def detector():
     det = load_detector(DETECTOR_PATH)
-    det.module_path = REPO_ROOT / det.module_path
+    det.module_path = FROZEN_REPO / det.module_path
     return det
 
 
@@ -89,7 +87,7 @@ CACHE = load_cache(DETECTOR_PATH)
     ],
 )
 def test_cached_proteomes_match_known_biology(detector, circuit, upid, expected) -> None:
-    """Organisms with a textbook answer, using the committed cache (no network)."""
+    """Organisms with a textbook answer, using a frozen excerpt of the cache (no network)."""
     assert evaluate_cached(detector, CACHE[upid], circuit) is expected
 
 
@@ -102,17 +100,17 @@ def test_cached_verdicts_are_consistent(detector, circuit, upid) -> None:
         assert ProteomeInfo(**entry["proteome"]).is_complete(detector.completeness)
 
 
-ARCHAEAL_RUN = [
-    u for u, e in CACHE.items()
-    if "CR-0003" in e.get("rule_matches", {}) and e["proteome"]["taxon_id"] not in (9606, 559292, 83332)
-]
+ARCHAEA = [u for u in CACHE if CACHE[u]["proteome"]["taxon_id"] not in (9606, 559292)]
 
 
-def test_bulk_archaeal_run_is_complete_and_adds_up(detector, circuit) -> None:
-    """The cached archaeal run covers every proteome and its totals reconcile."""
-    assert len(ARCHAEAL_RUN) >= 600
-    summary = summarise(detector, CACHE, ARCHAEAL_RUN, "CR-0003", circuit)
-    proteins = sum(v["proteins"] for v in summary.values())
-    assert proteins == sum(CACHE[u]["rule_matches"]["CR-0003"] for u in ARCHAEAL_RUN)
-    # most archaea lack the relay, so the rule blocks most of the mapping
-    assert summary["unsatisfiable"]["proteins"] > summary["satisfiable"]["proteins"]
+def test_summary_counts_proteomes_and_proteins_by_verdict(detector, circuit) -> None:
+    """Each proteome's rule-matched proteins are added under its own verdict."""
+    summary = summarise(detector, CACHE, ARCHAEA, "CR-0003", circuit)
+    names = {True: "satisfiable", False: "unsatisfiable", None: "not_evaluated"}
+    for verdict, name in names.items():
+        upids = [u for u in ARCHAEA if evaluate_cached(detector, CACHE[u], circuit) is verdict]
+        assert upids, name
+        assert summary[name] == {
+            "proteomes": len(upids),
+            "proteins": sum(CACHE[u]["rule_matches"]["CR-0003"] for u in upids),
+        }

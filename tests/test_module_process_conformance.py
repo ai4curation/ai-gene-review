@@ -15,6 +15,7 @@ from ai_gene_review.module_process_conformance import (
     load_goa_process_rows,
     module_process_conformance,
 )
+from tests.frozen_repo import FROZEN_REPO
 
 ROOT = "GO:0008150"
 GPCR = "GO:0007186"
@@ -267,11 +268,9 @@ def test_load_goa_process_rows_keeps_only_positive_process_rows(tmp_path):
 
 @pytest.mark.integration
 def test_adrb2_is_flagged_against_plc_activating_signaling():
-    """The real case, against the local GO snapshot and the ADRB2 GOA file."""
-    genes = Path(__file__).resolve().parents[1] / "genes"
+    """The real case, against the local GO snapshot and a frozen ADRB2 GOA file."""
+    genes = FROZEN_REPO / "genes"
     review = genes / "human" / "ADRB2" / "ADRB2-ai-review.yaml"
-    if not review.exists():
-        pytest.skip("ADRB2 gene folder not present")
     result = module_process_conformance(module("P07550"), gene_index={"P07550": review})
     if result["failure"]:
         pytest.skip(f"GO snapshot unavailable: {result['failure']}")

@@ -1,7 +1,9 @@
 """The ASSAY_EVIDENCE pilot schema and its worked examples stay valid."""
 
 from pathlib import Path
+from typing import Any
 
+import pytest
 import yaml
 from linkml.validator import validate
 
@@ -11,26 +13,33 @@ SCHEMA = str(PILOT / "assay_evidence.yaml")
 TARGET = "AssayEvidenceCollection"
 
 
-def _examples() -> dict:
-    return yaml.safe_load((PILOT / "examples" / "caspase_parp1.yaml").read_text())
+RECORD: dict[str, Any] = {
+    "id": "PMID_1-time-course",
+    "reference_id": "PMID:1",
+    "evidence_depth": "ABSTRACT_ONLY",
+    "methods": [{"id": "ECO:0000004", "label": "cell fractionation evidence"}],
+    "system": {"kind": "CELL_LINE", "description": "x"},
+    "perturbations": [{"kind": "STIMULUS", "selective": False, "description": "x"}],
+    "readouts": [{"description": "x"}],
+    "attribution": {"gene_product": "UniProtKB:P42574", "status": "UNRESOLVED", "co_varying": ["UniProtKB:P55210"], "basis": "x"},
+}
 
 
-def test_worked_examples_conform_to_schema():
-    assert not validate(_examples(), SCHEMA, TARGET).results
+@pytest.mark.parametrize("path", sorted((PILOT / "examples").glob("*.yaml")), ids=lambda p: p.stem)
+def test_worked_examples_conform_to_schema(path):
+    assert not validate(yaml.safe_load(path.read_text()), SCHEMA, TARGET).results
 
 
-def test_unknown_attribution_status_is_rejected():
-    data = _examples()
-    data["records"][0]["attribution"]["status"] = "PROBABLY"
-    assert validate(data, SCHEMA, TARGET).results
-
-
-def test_attribution_is_required():
-    data = _examples()
-    del data["records"][0]["attribution"]
-    assert validate(data, SCHEMA, TARGET).results
-
-
-def test_examples_contrast_unresolved_and_resolved_designs():
-    statuses = [r["attribution"]["status"] for r in _examples()["records"]]
-    assert statuses == ["UNRESOLVED", "RESOLVED"]
+@pytest.mark.parametrize(
+    "attribution,valid",
+    [
+        (RECORD["attribution"], True),
+        ({**RECORD["attribution"], "status": "PROBABLY"}, False),
+        (None, False),
+    ],
+)
+def test_attribution_is_required_and_its_status_controlled(attribution, valid):
+    record = {k: v for k, v in RECORD.items() if k != "attribution"}
+    if attribution:
+        record["attribution"] = attribution
+    assert (not validate({"records": [record]}, SCHEMA, TARGET).results) is valid

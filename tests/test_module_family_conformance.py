@@ -6,6 +6,7 @@ import pytest
 import yaml
 
 from ai_gene_review.module_family_conformance import module_family_function_findings
+from tests.frozen_repo import FROZEN_REPO
 
 
 FAMILY = "PANTHER:PTHR11022"
@@ -374,7 +375,9 @@ def test_pfam_support_requires_an_explicit_enables_relation(
 
 def test_real_pgrp_review_distinguishes_catalytic_and_receptor_subfamilies():
     rows = [
-        module_family_function_findings(_module(family))[0]
+        module_family_function_findings(
+            _module(family), family_reviews_dir=FROZEN_REPO / "interpro/panther"
+        )[0]
         for family in (FAMILY, CATALYTIC, RECEPTOR)
     ]
     assert [row["status"] for row in rows] == [

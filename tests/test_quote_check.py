@@ -1,6 +1,6 @@
 """Tests for the document-kind-independent quote check (issue #6021).
 
-They run against real files in the repository (UniProt flat files, cached Reactome
+They run against frozen copies of real files (UniProt flat files, cached Reactome
 entries, cached publications), so they exercise the same matcher validation uses.
 """
 
@@ -20,6 +20,9 @@ from ai_gene_review.validation.quote_check import (
     load_baseline,
     main,
 )
+from tests.frozen_repo import FROZEN_REPO
+
+pytestmark = pytest.mark.usefixtures("frozen_local_sources")
 
 TP53 = "file:human/TP53/TP53-uniprot.txt"
 GOOD_TP53 = "Nucleus. Cytoplasm. Note=Predominantly nuclear but localizes to the cytoplasm"
@@ -52,9 +55,8 @@ def test_check_quote_outcomes(reference_id, text, outcome):
 )
 def test_check_quote_literature(text, outcome):
     pytest.importorskip("linkml_reference_validator")
-    if not (PROJECT_ROOT / "publications" / "PMID_10049358.md").exists():
-        pytest.skip("cached publication PMID_10049358 not present")
-    assert check_quote(Quote("x", "PMID:10049358", text)).outcome is outcome
+    quote = Quote("x", "PMID:10049358", text)
+    assert check_quote(quote, project_root=FROZEN_REPO).outcome is outcome
 
 
 def test_iter_quotes_finds_every_slot_kind():

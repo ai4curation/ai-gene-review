@@ -14,6 +14,7 @@ from ai_gene_review.validation.family_residue_validator import (
     evaluate_proposed_action,
     proposed_action_problem,
 )
+from tests.frozen_repo import FROZEN_REPO
 
 # A small family tree: PTN1 is the root; PTN2 and PTN3 are its two internal children;
 # PTN4 sits below PTN2. Leaves are L1..L5.
@@ -181,7 +182,7 @@ def test_action_table_matches_schema_enums() -> None:
 
 @pytest.mark.integration
 def test_real_pthr24416_proposed_actions_check_out() -> None:
-    """The committed PTHR24416 actions sit correctly in the real PANTHER tree.
+    """The PTHR24416 actions sit correctly in the real PANTHER tree.
 
     Fails, rather than going UNRESOLVED, if the tree cannot be fetched, so the claim that
     PTN007801558 is below PTN002400507 and PTN002400510 below PTN001230349 stays checkable.
@@ -189,7 +190,7 @@ def test_real_pthr24416_proposed_actions_check_out() -> None:
     from ai_gene_review.etl.panther_trees import load_family
 
     review = yaml.safe_load(
-        Path("interpro/panther/PTHR24416/PTHR24416-review.yaml").read_text())
+        FROZEN_REPO.joinpath("interpro/panther/PTHR24416/PTHR24416-review.yaml").read_text())
     results = check_proposed_actions(review, load_family)
     assert len(results) == 3, [str(r) for r in results]
     assert all(r.outcome is Outcome.PASS for r in results), [str(r) for r in results]
