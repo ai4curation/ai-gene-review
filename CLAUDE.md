@@ -1462,3 +1462,14 @@ body file first.
 
 There is also support code in `src/ai_gene_review`, see the CLAUDE.md file in that directory for more details
 on best practices for working with the code.
+
+### Tests must not depend on curated data
+
+Never write a test whose outcome depends on what a curated or fetched file currently
+says (`genes/`, `modules/`, `interpro/`, `gocams/`, `rules/`, `projects/`,
+`publications/`, ...): a given record having or lacking a term, gap, action or count,
+or a committed report matching the live reviews. A correct curation edit then fails
+CI and blocks the merge queue. Test the code on a small inline document or `tmp_path`,
+or on a frozen copy in `tests/data/frozen_repo/` (`from tests.frozen_repo import
+FROZEN_REPO`). Tests over all live files are fine when every correct file must pass
+them (schema validity, for example) and they name no particular record or count.

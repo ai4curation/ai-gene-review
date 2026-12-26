@@ -128,10 +128,9 @@ def load_rule_exceptions() -> dict[tuple[str, str, str], dict]:
     """Documented exceptions to the treatment rule, keyed by (organism, gene, term).
 
     The rule table documents one branch its constant cannot express -- keep
-    `GO:0046872` where the protein binds a separate mononuclear metal ion -- and the
-    project's tests turn a deviation into a CI failure. Without a hatch, honouring
-    that branch would mean editing a test, so the hatch lives in curated data
-    instead (data/rule_exceptions.yaml), beside the scope file.
+    `GO:0046872` where the protein binds a separate mononuclear metal ion -- so
+    such rows are declared in curated data (data/rule_exceptions.yaml), beside the
+    scope file.
     """
     spec = yaml.safe_load(RULE_EXCEPTIONS.read_text()) or {}
     out: dict[tuple[str, str, str], dict] = {}

@@ -35,6 +35,7 @@ from ai_gene_review.module_logic import (
     gap_report,
     iter_atoms,
 )
+from tests.frozen_repo import FROZEN_REPO
 
 
 def _annoton(aid: str, symbol: str, mf: str | None = None) -> dict:
@@ -195,11 +196,10 @@ def test_atom_carries_family_and_domain_selectors():
     assert atom.domain_ids == ("InterPro:IPR1", "Pfam:PF1")
 
 
-UMBRELLA = Path("modules/mitochondrion_lifecycle.yaml")
-KETOLYSIS = Path("modules/ketone_body_oxidation.yaml")
+UMBRELLA = FROZEN_REPO / "modules/mitochondrion_lifecycle.yaml"
+KETOLYSIS = FROZEN_REPO / "modules/ketone_body_oxidation.yaml"
 
 
-@pytest.mark.skipif(not UMBRELLA.exists(), reason="module file absent")
 def test_mitochondrion_import_gap_is_located_inside_the_import_module():
     """With TIM23 and TIM22 absent, the gaps name those two steps, not the whole stage."""
     missing = {"mitochondrial_protein_import#tim23_channel",
@@ -213,13 +213,11 @@ def test_mitochondrion_import_gap_is_located_inside_the_import_module():
     assert all(g.path[:2] == ("protein_import", "mitochondrial_protein_import") for g in result.gaps)
 
 
-@pytest.mark.skipif(not UMBRELLA.exists(), reason="module file absent")
 def test_import_module_atoms_carry_panther_families():
-    atoms = {a.node_id: a for a in iter_atoms(compile_module_file(Path("modules/mitochondrial_protein_import.yaml")))}
+    atoms = {a.node_id: a for a in iter_atoms(compile_module_file(FROZEN_REPO / "modules/mitochondrial_protein_import.yaml"))}
     assert atoms["tim23_channel"].family_ids == ("PANTHER:PTHR15371",)
 
 
-@pytest.mark.skipif(not KETOLYSIS.exists(), reason="module file absent")
 def test_ketolysis_activation_is_a_route_gap():
     """SCOT and AACS are different activities, so losing both is a route gap."""
     result = abduce(compile_module_file(KETOLYSIS),

@@ -30,10 +30,11 @@ from ai_gene_review.module_dynamics import (
     run_scenario,
 )
 from ai_gene_review.validation.module_validator import validate_executable_models
+from tests.frozen_repo import FROZEN_REPO
 
 ROOT = Path(__file__).resolve().parents[1]
-ERK = ROOT / "modules/erk_cascade.yaml"
-PST = ROOT / "modules/bacterial_pst_phosphate_uptake.yaml"
+ERK = FROZEN_REPO / "modules/erk_cascade.yaml"
+PST = FROZEN_REPO / "modules/bacterial_pst_phosphate_uptake.yaml"
 
 
 def _toy(logic: Any = None) -> dict[str, Any]:
@@ -414,7 +415,10 @@ def test_model_files_resolve_against_the_project_root_not_the_cwd(
 
     monkeypatch.chdir(tmp_path)  # nothing under models/ exists here
     result = validate_module_file(
-        ERK, resolver=lambda curie: ("unavailable", None, set())
+        ERK,
+        resolver=lambda curie: ("unavailable", None, set()),
+        genes_dir=FROZEN_REPO / "genes",
+        family_reviews_dir=FROZEN_REPO / "interpro/panther",
     )
     assert not [e for e in result.errors if "does not exist" in e], result.errors
 
@@ -475,7 +479,7 @@ def test_jak_stat_negative_regulators_act_where_the_module_says() -> None:
     The placement comes from child-level connections, so JAK activation needs
     no activation_logic and the drawn graph matches the rules.
     """
-    doc = yaml.safe_load((ROOT / "modules/jak_stat_signaling.yaml").read_text())
+    doc = yaml.safe_load((FROZEN_REPO / "modules/jak_stat_signaling.yaml").read_text())
     model = module_to_boolean(doc)
     assert model.rules["jak_activation"] == (
         "ligand_receptor_engagement & !(ptp_dephosphorylation | socs_feedback)"
@@ -492,7 +496,7 @@ def test_jak_stat_negative_regulators_act_where_the_module_says() -> None:
 
 def test_removing_an_omitted_regulator_does_not_break_the_logic() -> None:
     """An ERK-less counterfactual: the logic never used ERK, so cutting it is fine."""
-    doc = yaml.safe_load((ROOT / "modules/jak_stat_signaling.yaml").read_text())
+    doc = yaml.safe_load((FROZEN_REPO / "modules/jak_stat_signaling.yaml").read_text())
     model = boolean_models(doc)[0]
     sustained = next(s for s in model["scenarios"] if s["id"] == "sustained_cytokine")
     scenario = {
@@ -509,7 +513,7 @@ def test_removing_an_omitted_regulator_does_not_break_the_logic() -> None:
 
 
 def test_browser_payload_marks_omitted_regulators() -> None:
-    doc = yaml.safe_load((ROOT / "modules/jak_stat_signaling.yaml").read_text())
+    doc = yaml.safe_load((FROZEN_REPO / "modules/jak_stat_signaling.yaml").read_text())
     assert omitted_regulators(doc) == {"stat_transcription": ["mapk_branch_interface"]}
     payload = boolean_model_payload(doc, boolean_models(doc)[0])
     assert payload["omitted"] == {"stat_transcription": ["mapk_branch_interface"]}

@@ -25,15 +25,16 @@ from ai_gene_review.regulation_compare import (
     diff_edges,
     module_regulatory_edges,
 )
+from tests.frozen_repo import FROZEN_REPO
 
 
 TOML = Path("models/methionine/methionine_cycle.regulation.toml")
 MAPPING = Path("models/methionine/maud_methionine_mapping.yaml")
-MODULE = Path("modules/methionine_cycle.yaml")
+MODULE = FROZEN_REPO / "modules/methionine_cycle.yaml"
 
 pytestmark = pytest.mark.skipif(
-    not (TOML.exists() and MAPPING.exists() and MODULE.exists()),
-    reason="methionine source/module fixtures not present",
+    not (TOML.exists() and MAPPING.exists()),
+    reason="methionine source fixtures not present",
 )
 
 
@@ -60,7 +61,7 @@ def test_unmapped_ids_fall_back_to_lowercase():
     assert any(e.enzyme == "gnmt1" for e in edges)
 
 
-def test_curated_module_fully_agrees_with_source():
+def test_module_fully_agrees_with_source():
     curated = module_regulatory_edges(yaml.safe_load(MODULE.read_text()))
     source = maud_edges_from_files(TOML, MAPPING)
     diff = diff_edges(curated, source)

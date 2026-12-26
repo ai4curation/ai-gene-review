@@ -517,7 +517,7 @@ def extract_domain_labels_from_enriched_rule(
         Dictionary mapping domain ID to label
 
     Example:
-        >>> labels = extract_domain_labels_from_enriched_rule("ARBA00026249", Path("rules/arba"))
+        >>> labels = extract_domain_labels_from_enriched_rule("ARBA00026249", Path("tests/data/frozen_repo/rules/arba"))
         >>> "IPR005982" in labels
         True
     """
