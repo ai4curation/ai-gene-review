@@ -21,3 +21,58 @@ Generic `protein binding` rows are over-annotated. The meaningful curation targe
 ## Falcon
 
 Falcon deep research was started for VPS37B on 2026-06-02 but timed out after 600 seconds and did not produce a usable `VPS37B-deep-research-falcon.md` report. The review therefore relies on the local UniProt, GOA, cached-publication, and PN-context evidence summarized above.
+
+## Re-review 2026-12-25 (PTHR13678 batch)
+
+Re-reviewed every `existing_annotations` row against its own evidence, with the PANTHER
+tree read from `VPS37B-phylo.yaml` (`just phylo human VPS37B`, PANTHER 19.0). VPS37B sits in
+`PTHR13678:SF9`. Changes shared with the other three paralogs:
+
+- **`GO:0006612` protein targeting to membrane (IBA) MODIFY -> REMOVE.** The previous
+  replacements (`GO:0043162`, `GO:0036258`) are not descendants of `GO:0006612`, and
+  neither follows from this row's own evidence. The IBD sits at the PTHR13678 root
+  `PTN000342502` with a single seed, yeast VPS37/SRN2, whose own annotation is IMP from the
+  ESCRT-I discovery paper [PMID:11511343, "that recognizes ubiquitinated MVB cargo and
+  whose function is required"] -- an MVB cargo-sorting experiment, not delivery of a protein
+  to a membrane. PAINT asserts `GO:0043162` at the same node from the same seed in the 2025
+  snapshot. Recorded upstream as `TERM_SUPERSEDED` with a `REMOVE_IBD` request in
+  `interpro/panther/PTHR13678/PTHR13678-review.yaml`.
+- **`GO:0006623` protein targeting to vacuole (IBA) MODIFY -> ACCEPT.** Same problem with
+  the replacements. The human-appropriate descendant would be `GO:0006622` protein
+  targeting to lysosome, but a eukaryote-wide node stops at "vacuole" by construction, so
+  the row's own evidence does not reach it. The term names a compartment, so it is not
+  `TOO_GENERAL` either.
+- **`GO:0036258` multivesicular body assembly ACCEPT -> MODIFY -> `GO:0032509`.** GO
+  obsoleted `GO:0036258` on 2026-10-20 ("the term is not clearly defined and usage has been
+  inconsistent") with `consider GO:0032509`. The GOA file still carries the live label, so
+  neither offline obsolete-term signal fires; confirmed against QuickGO. Also removed from
+  `core_functions.directly_involved_in`, where it was an author-supplied obsolete id, and
+  from the `proposed_replacement_terms` lists that previously pointed at it.
+- **`GO:0005515` protein binding MARK_AS_OVER_ANNOTATED -> REMOVE**, per the
+  protein-binding policy (`protein_binding_policy.py`), which excludes
+  MARK_AS_OVER_ANNOTATED for this term by name. The one row kept as `MODIFY` is the
+  ALG-2 interaction, which has an informative replacement in `GO:0048306`.
+- **`GO:0016236` macroautophagy stays MARK_AS_OVER_ANNOTATED**, now with the reasoning
+  stated: the TAS rests on a 2010 review that names no VPS37 paralog and hedges
+  ("probably, autophagy"), and the paralog that was shown to do the work is VPS37A, through
+  a region dispensable for ESCRT-I assembly.
+
+- **`GO:0005737` cytoplasm (IDA) KEEP_AS_NON_CORE -> TOO_GENERAL.** Per
+  `projects/CYTOPLASM.md`, a eukaryotic cytoplasm row is `TOO_GENERAL` when the review
+  asserts a location GO places under cytoplasm with a qualifier that entails the row's.
+  PMID:15218037, the source of this row, also gives `located_in GO:0010008` endosome
+  membrane by IDA, and endosome membrane is under cytoplasm, so the entailment holds. It is
+  not `MODIFY`: nothing in the row's own evidence resolves the location to cytosol.
+- **`GO:0090148` membrane fission stays ACCEPT.** VPS37B is the VPS37 paralog in the solved
+  human ESCRT-I headpiece [PMID:32424346, "comprising TSG101-VPS28-VPS37B-MVB12A"], so this
+  is paralog-specific structural evidence rather than the complex-level transfer it is for
+  VPS37C and VPS37D, whose reviews mark it over-annotated. That paralog difference is real
+  and is recorded in the family review's `term_assessments` as `UNRESOLVED`.
+
+### Project framing (moved out of the YAML `description`)
+
+VPS37B is reviewed in the PN ESCRT-I branch. The sentence saying that current evidence does
+not support transferring the VPS37A phagophore-closure role to VPS37B was curation commentary
+and has been removed from `description`, which now carries only project-independent
+biology; the judgement itself lives in the `GO:0016236` row's `reason` and in the family
+review. Viral budding, exosome and midbody rows remain supported but non-core.

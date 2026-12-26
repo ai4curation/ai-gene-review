@@ -23,3 +23,51 @@ Falcon deep research was started for VPS37A on 2026-06-02 but timed out after 60
 The YAML `description` field was revised to keep it as a standalone biological summary. Project-specific curation framing moved here instead.
 
 - Moved out of the YAML description: the prior wording described VPS37A's phagophore-closure role as PN-relevant.
+
+## Re-review 2026-12-25 (PTHR13678 batch)
+
+Re-reviewed every `existing_annotations` row against its own evidence, with the PANTHER
+tree read from `VPS37A-phylo.yaml` (`just phylo human VPS37A`, PANTHER 19.0). Changes:
+
+- **`GO:0006612` protein targeting to membrane (IBA) MODIFY -> REMOVE.** The previous
+  revision modified it to `GO:0000045` autophagosome assembly, which is neither a
+  descendant of `GO:0006612` nor supported by this row's own evidence. The IBD sits at the
+  PTHR13678 root `PTN000342502` with a single seed, yeast VPS37/SRN2, whose own annotation
+  is IMP from the ESCRT-I discovery paper [PMID:11511343, "that recognizes ubiquitinated
+  MVB cargo and whose function is required"] -- an MVB cargo-sorting experiment, not
+  delivery of a protein to a membrane. PAINT asserts `GO:0043162` at the same node from the
+  same seed in the 2025 snapshot. Recorded upstream as `TERM_SUPERSEDED` with a
+  `REMOVE_IBD` request in `interpro/panther/PTHR13678/PTHR13678-review.yaml`.
+- **`GO:0006623` protein targeting to vacuole (IBA) MODIFY -> ACCEPT.** The previous
+  replacements (`GO:0043162`, `GO:0043328`) are not descendants of `GO:0006623`. The
+  human-appropriate descendant would be `GO:0006622` protein targeting to lysosome, but a
+  eukaryote-wide node stops at "vacuole" by construction, so the row's own evidence does
+  not reach it. The term names a compartment, so it is not `TOO_GENERAL` either.
+- **`GO:0036258` multivesicular body assembly ACCEPT -> MODIFY -> `GO:0032509`.** GO
+  obsoleted `GO:0036258` on 2026-10-20 ("the term is not clearly defined and usage has been
+  inconsistent") with `consider GO:0032509`. The GOA file still carries the live label, so
+  neither offline obsolete-term signal fires; confirmed against QuickGO. Also removed from
+  `core_functions.directly_involved_in`, where it was an author-supplied obsolete id.
+- **`GO:0016236` macroautophagy MODIFY -> ACCEPT.** Macroautophagy is true and core for
+  VPS37A, but neither row's own evidence reaches `GO:0000045` (one is an ARBA rule, the
+  other a 2010 review that says only "probably, autophagy"), and the precise claim already
+  sits on its own IMP row.
+- **`GO:0005515` protein binding MARK_AS_OVER_ANNOTATED -> REMOVE** on all five rows, per
+  the protein-binding policy (`protein_binding_policy.py`), which excludes
+  MARK_AS_OVER_ANNOTATED for this term by name. All five sources are high-throughput
+  interaction screens with no molecular function to substitute.
+- **Fixed the shared `supported_by` block on the nucleus and nucleoplasm rows.** Both
+  previously cited quotations about HIV budding and autophagy, which say nothing about a
+  nuclear location. They now cite the UniProt `CC SUBCELLULAR LOCATION` line that is the
+  actual basis of the annotation.
+- **Added a `NEW` `GO:0061908` phagophore row** (IDA, PMID:31519728). The paper images
+  VPS37A on the phagophore and shows it accumulates there when closure is blocked; no
+  existing cellular-component row on this gene is an ancestor or descendant of it.
+
+### Project framing (moved out of the YAML `description`)
+
+VPS37A is reviewed in the PN autophagophore sealing branch as an ESCRT-I component. The
+`description` field now carries only project-independent biology, including SPG53, the
+recessive spastic paraplegia caused by biallelic VPS37A loss of function, which the earlier
+`description` omitted. Viral budding and the nuclear/nucleoplasmic pools are supported but
+non-core for this review; generic protein binding is not retained at all.
