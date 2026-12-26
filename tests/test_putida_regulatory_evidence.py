@@ -52,6 +52,18 @@ def test_accept_destabilizing_rna_relationship(case, validator):
     assert checker.check_record(data, review, metadata, validator)
 
 
+@pytest.mark.parametrize('effect', ['activates', 'represses', 'unknown'])
+@pytest.mark.parametrize('target_type', ['gene', 'operon'])
+def test_unresolved_expression_level_record_and_snippet(case, validator, effect, target_type):
+    """Expression reporters need not resolve transcription versus RNA control."""
+    data, review, metadata = copy.deepcopy(case)
+    relationship = data['relationships'][0]
+    relationship.update(regulatory_level='gene_expression', effect=effect)
+    relationship['target']['type'] = target_type
+    checker.check_structure(relationship, validator, 'RegulatoryRelationship')
+    assert checker.check_record(data, review, metadata, validator)
+
+
 @pytest.mark.parametrize('level,target,effect', [
     (None, 'ncRNA', 'activates'),
     ('transcription', 'promoter', 'stabilizes'),
@@ -60,6 +72,10 @@ def test_accept_destabilizing_rna_relationship(case, validator):
     ('rna_stability', 'promoter', 'stabilizes'),
     ('translation', 'ncRNA', 'represses'),
     ('rna_stability', 'ncRNA', 'activates'),
+    ('gene_expression', 'promoter', 'activates'),
+    ('gene_expression', 'mRNA', 'represses'),
+    ('gene_expression', 'gene', 'stabilizes'),
+    ('gene_expression', 'gene', 'destabilizes'),
 ])
 def test_reject_confused_regulatory_levels(case, validator, level, target, effect):
     """Do not silently reinterpret an RNA assay as a transcriptional edge."""

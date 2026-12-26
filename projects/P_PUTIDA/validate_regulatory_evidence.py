@@ -50,7 +50,8 @@ def check_record(data, review, metadata, validator):
         target_type = assertion['target']['type']
         effect = assertion['effect']
         valid_types = {'transcription': {'gene', 'promoter', 'operon'},
-                       'translation': {'mRNA'}, 'rna_stability': {'mRNA', 'ncRNA'}}
+                       'translation': {'mRNA'}, 'rna_stability': {'mRNA', 'ncRNA'},
+                       'gene_expression': {'gene', 'operon'}}
         if (target_type not in valid_types[level]
                 or (effect in {'stabilizes', 'destabilizes'} and level != 'rna_stability')
                 or (level == 'rna_stability' and effect not in {'stabilizes', 'destabilizes', 'unknown'})):

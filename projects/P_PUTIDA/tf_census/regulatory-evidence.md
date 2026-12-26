@@ -16,6 +16,12 @@ The first four reviews and their results are tracked in the
   optional `locus` anchors the associated gene; it does not encode binding-site coordinates.
   Leave the locus absent when only the published promoter name is securely resolved.
 - `regulatory_level` distinguishes transcription, translation and RNA stability.
+  Use `gene_expression` with a `gene` or `operon` target when an expression reporter establishes
+  an effect but cannot resolve transcriptional versus post-transcriptional control.
+  This is independent of `directness`: unresolved binding does not by itself qualify
+  the regulatory level. Do not describe such an assay as promoter activation.
+  An `operon` target requires evidence for the measured transcriptional unit;
+  a single gene's reporter does not establish the response of every operon member.
   Older records without this field retain their transcription meaning. RNA targets
   require an explicit level: translation acts on mRNA, and RNA stability acts on
   mRNA or ncRNA. A sigma-factor promoter assertion is transcriptional; an Hfq RNA
