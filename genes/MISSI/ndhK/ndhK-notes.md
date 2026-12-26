@@ -1,5 +1,9 @@
-## Curation notes
+## Plastid NdhK in Miscanthus sinensis
 
-- QuickGO returned no GOA rows for this accession, so there are no existing GOA annotations to review in existing_annotations.
-- Bacterial respiratory-chain carryover terms were removed or modified to chloroplast NDH/plastoquinone language.
-- Addressed review suggestion: core contributes_to_molecular_function now uses the more specific UniProt-assigned GO:0050136 term.
+The plastid sequence record ALP29759.1 identifies ndhK (NuoB). QuickGO returned zero rows for UniProtKB:A0A0S2RM88, in agreement with the header-only GOA file.
+
+The comparison is with the assembled spinach complex. [PMID:39856350 "We report the cryo-electron microscopy structure of the NDH supercomplex in Spinacia oleracea at a resolution of 3.0-3.3 Å."] The thylakoid location is supported in the plant system. [PMID:39856350 "In the thylakoid membranes of plants and cyanobacterial chloroplasts, NADPH dehydrogenase (NDH) is homologous to the mitochondrial NADH:ubiquinone (Q) oxidoreductase (complex I)."]
+
+The spinach structure assigns one [4Fe-4S] center to NdhK and locates NdhK at the shared substrate pocket. [PMID:39856350 "The peripheral arm of plant NDH binds three iron–sulfur clusters precisely spaced for efficient electron transfer. NdhI coordinates two 4Fe–4S clusters and NdhK coordinates one (Fig. 1d)."] [PMID:39856350 "The PQ-binding pocket is formed by subunits NdhA, NdhH and NdhK (Fig. 6a,b)."] The Miscanthus UniProt COFACTOR entry independently predicts one [4Fe-4S] center by family rule. The structural measurements are on spinach.
+
+Plant NDH uses ferredoxin as the electron donor. [PMID:39856350 "Unlike complex I, NDH lacks an NADH oxidation (N) center and uses ferredoxin (Fd) as the electron donor instead."] Its proton pumping was measured for the assembled enzyme. [PMID:28559282 "We demonstrate that the chloroplast NADPH dehydrogenase complex, a homolog to respiratory Complex I, pumps approximately two protons from the chloroplast stroma to the lumen per electron transferred from ferredoxin to plastoquinone, effectively increasing the efficiency of ATP production via CEF by 2-fold compared with CEF pathways involving non-proton-pumping plastoquinone reductases."] The respiratory NADH template and non-electrogenic activity previously assigned to this plastid subunit are inconsistent with these observations.
