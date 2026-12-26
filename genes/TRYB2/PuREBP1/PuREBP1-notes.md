@@ -12,7 +12,7 @@ The procyclic reporter and endogenous transcript support post-transcriptional re
 
 PMID:36804636, Supplementary Data 2, TableS3, A7802 (Tb927.4.4550): N7802, C localisation, `cytoplasm[points],cytoplasm`; Y7802, N localisation, `endocytic,cytoplasm`. The observations agree on cytoplasm. The tentative cytosolic assignment in PMID:33744953 refers to those tagging data: “PuREBP1 seems to have a cytosolic localization (http://tryptag.org/, (47)).”
 
-PMID:29781112, Results: “We chose 59 proteins to characterize in further detail (Fig. 1).” The original Figure 1 caption reads “Table summarizing the localization pattern of the 59 proteins selected for further characterization after being identified as nearby neighbors of Ty1-BirA* TOEFAZ1.” The table is an image in the deposited XML. The individual locus row remains unverified.
+PMID:29781112, Results: “We chose 59 proteins to characterize in further detail (Fig. 1).” The Figure 1 caption in the [deposited article XML](https://pmc.ncbi.nlm.nih.gov/articles/PMC6359937/#F1) reads “Table summarizing the localization pattern of the 59 proteins selected for further characterization after being identified as nearby neighbors of Ty1-BirA* TOEFAZ1.” The table is an image in the deposited XML. The individual locus row remains unverified.
 
 ## Phylogenetic evidence
 
