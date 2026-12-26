@@ -67,3 +67,102 @@ Likewise, the CD-CODE nucleolar record and the U2OS cell-map syntaxin-binding as
 3. Use BTF3 and BTF3L4 single and combined perturbations with nascent-chain and ER-mistargeting reporters to distinguish redundancy from specialization.
 4. Determine whether the developmental, cancer, and toxic-injury phenotypes converge on cotranslational proteostasis or reflect a separate NACA-dependent nuclear mechanism.
 
+
+## Re-review, 2026-12-25
+
+Second pass as part of the PANTHER PTHR10351 family re-review.
+
+### Protein-binding rows: MARK_AS_OVER_ANNOTATED to REMOVE
+
+All three `GO:0005515` rows were `MARK_AS_OVER_ANNOTATED`. The protein-binding policy
+excludes that action for this term by name: the problem is absence of functional
+information, not a claim exceeding the evidence. Changed to `REMOVE`, with each reason
+stating that the TXLNA, TXLNB and SMYD2 interactions are not disputed and remain in
+IntAct and in the UniProt interaction block.
+
+### The PAINT IRD that explains BTF3L4's empty GOA
+
+This is the main finding of the re-review and it was not in the first pass.
+`just phylo-family PTHR10351` writes `interpro/panther/PTHR10351/PTHR10351-tree-nodes.yaml`,
+which shows two PAINT nodes:
+
+- `PTN000039173`, the family root (Eukaryota, 263 leaves), carries IBD assertions of
+  `GO:0005854` (five seeds: human BTF3, S. pombe, Drosophila, yeast EGD1 and BTT1) and
+  `GO:0005829` (one seed, human BTF3).
+- `PTN002570413`, a Euteleostomi speciation node with 34 leaves, 28 of them in subfamily
+  `PTHR10351:SF29` "TRANSCRIPTION FACTOR BTF3 HOMOLOG 4", carries **IRD** rows negating
+  both terms and blocking the root assertions.
+
+Human BTF3L4 is leaf `PTN002470207`, subfamily `PTHR10351:SF29`, and sits below
+`PTN002570413` (verified by walking the PANTHER 19.0 newick in
+`.cache/panther_release/PANTHER19.0.sqlite`: Q96K17 is AN116, the node is AN94, and AN116
+lies inside AN94's subtree, while P20290/AN40, P40314/AN197 and Q02642/AN198 do not).
+That is why BTF3L4 has no IBA row at all and why UniProt records "PAN-GO; Q96K17; 0 GO
+annotations based on evolutionary models". The IRD for `GO:0005854` is dated 20230109,
+the same day as the root IBD it blocks, so it was a deliberate decision taken when the
+NAC assertion was revised.
+
+### Testing the IRD's premise
+
+An IRD says the clade diverged too far for the ancestral function to be inferred by
+descent. It does not say the function is absent and it says nothing about direct
+experimental evidence. `genes/human/BTF3L4/BTF3L4-bioinformatics/` tests the sequence
+premise from the repository's own UniProt flat files:
+
+- BTF3L4 vs human BTF3: **81.5%** identity over 157 aligned columns, **81.8%** over the
+  NAC-A/B domain.
+- EGD1 vs BTF3: 37.7% overall, 36.4% over the domain. BTT1 vs BTF3: 33.8% and 33.3%.
+- BTF3's basic cluster window 68-78 `GTARRKKKVVH` aligns to an identical `GTARRKKKVVH`
+  in BTF3L4 (`RRKKK` at 22-26). The yeast proteins carry the `RRK(X)nKK` variant
+  (`RRKLNKK`, `RRKINKK`) at R24-K26 instead.
+
+So the pruned clade is the *least* diverged part of the family, less diverged than two of
+the five seeds that justify the assertion being blocked, and it retains the motif through
+which beta-NAC attaches to the ribosome. The sequence premise of the IRD does not hold.
+
+The `NEW GO:0005854` row is therefore kept, with the IRD now named and answered in its
+`reason`, and a matching `LOSS_CONTRADICTED` / `REMOVE_LOSS` node assessment is recorded
+in `interpro/panther/PTHR10351/PTHR10351-review.yaml`. The companion `GO:0005829` IRD is
+left as `UNRESOLVED` in the family review: its premise fails identically, but no
+BTF3L4-specific localisation experiment was found, so no change is requested.
+
+### The two proposed process annotations are withdrawn
+
+The first pass proposed `GO:0032332` positive regulation of chondrocyte differentiation
+(ISS from mouse Btf3l4 knockdown in C3H10T1/2 cells) and `GO:0008284` positive regulation
+of cell population proliferation (IMP from glioma-cell knockdown, corroborated in gastric
+cancer cells). Both are withdrawn, against the `NEW` bar in CLAUDE.md:
+
+1. **Participation test.** Each rests on a knockdown reducing an outcome. That
+   establishes that BTF3L4 is *necessary* for normal differentiation or proliferation,
+   which is exactly what a substrate or a general biogenesis factor looks like. Neither
+   paper names a step in the control of chondrocyte differentiation or of proliferation
+   that BTF3L4 itself performs. For a NAC-beta-family paralog the parsimonious reading is
+   that impaired cotranslational proteostasis degrades growth and differentiation
+   readouts generally — which is precisely the "indirect or pleiotropic effect" the enum
+   says not to use `NEW` for.
+2. **Comparator check.** NACA, the alpha partner, does carry developmental terms
+   (`GO:0003231`, `GO:0048633`, `GO:0048742`, `GO:0061384` and the transcription terms
+   `GO:0045944`/`GO:0000122`), all ISS from `GO_REF:0000024`, i.e. transferred from mouse
+   skNAC. Queried via the QuickGO annotation search for `UniProtKB:Q13765`, aspect
+   `biological_process`, which returned 12 annotations — a non-empty result, so the query
+   shape can return positives and the comparator reading is not a false absence. So a
+   convention permitting such terms on NAC-family genes does exist. Per CLAUDE.md a
+   positive comparator result does not compel the annotation: it shows a convention
+   exists, not that this gene does the work. The participation test still governs and
+   still fails here.
+
+Nothing is lost: both phenotypes stay in `references[].findings` with their verbatim
+quotes and in the `reference_review` notes, and the question of whether they should
+become annotations is now the first `suggested_questions` entry.
+
+### Other changes
+
+- `alternative_products` for isoform 2 now records that residues 1-58 remove the RRKKK
+  cluster at 22-26, not just part of the NAC-A/B domain; this is the sharper reason the
+  isoform's NACA and ribosome association need testing.
+- A `BIOLOGY` knowledge gap is added on the core function: whether a BTF3L4-containing
+  NAC engages translating ribosomes at all. It is a wet-lab gap, pairs with the first
+  suggested experiment, and its boundary states what is established.
+- The `description` now mentions the retained ribosome-binding cluster, which is a
+  statement about the protein rather than about this review.
