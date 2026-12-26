@@ -81,3 +81,12 @@ PubMed searches. No `-deep-research-*.md` file exists for this gene.
   (Q9SZJ5) with GO:0004372, process GO:0009853 and location GO:0005759.
   This review agrees: core MF GO:0004372, photorespiration, mitochondrion /
   mitochondrial matrix. No disagreement.
+
+## PANTHER 19.0 IBA propagation audit (2026-12-23)
+
+- Generated `SHM1-phylo.yaml` (`PTHR11680`, `SHM1` leaf `PTN000188165` in `PTHR11680:SF61`, 21 steps and 3 duplications below LUCA root `PTN000188065`, 18 steps below Eukaryota node `PTN000188068`).
+- `GO:0004372` (`glycine hydroxymethyltransferase activity`, `ACCEPT`, `NO_FAILURE_CORE`): 19/19 seeds resolved across both branches of `PTN000188065` (`target_in_seed_clade: true`), including self-seed `AGI_LocusCode:AT4G37930` (`SHM1`) and nearest paralog `AGI_LocusCode:AT5G26780` (`SHM2`, 88% identity over 468 columns).
+- `GO:0005739` (`mitochondrion`, `ACCEPT`, `NO_FAILURE_CORE`): 6/6 seeds resolved across both branches of `PTN000188068` (`target_in_seed_clade: true`), including self-seed `AGI_LocusCode:AT4G37930`; `PTHR11680-review.yaml` flags `PTN000188068` `NEEDS_PRUNING` only for cytosolic paralogs (`yeast SHM2`, `human SHMT1`), whereas *Arabidopsis* `SHM1` is a bona fide mitochondrial matrix isozyme.
+- `GO:0006545` (`glycine biosynthetic process`, `KEEP_AS_NON_CORE`, `NO_FAILURE_NON_CORE`): all 4 seeds cluster in metazoan `PTN000188072` (`target_in_seed_clade: false`, 55–62% identical to `SHM1` over 453–463 columns); reversible serine cleavage holds in vascular one-carbon metabolism alongside `SHM2`, while photorespiratory glycine consumption predominates in mesophyll.
+- `GO:0030170` (`pyridoxal phosphate binding`, `ACCEPT`, `NO_FAILURE_CORE`): 10/10 seeds resolved across both branches of `PTN000188065` (`target_in_seed_clade: true`).
+- `GO:0046653` (`tetrahydrofolate metabolic process`, `ACCEPT`, `NO_FAILURE_CORE`): 6/6 seeds resolved inside `PTN000188067` (`target_in_seed_clade: true`).
