@@ -109,7 +109,39 @@ sheath adaxonal region, Schmidt-Lanterman incisure, cornified envelope, lipid dr
 azurophil granule lumen, nuclear matrix and more) is kept as non-core with one shared
 reason: this protein binds anionic membranes wherever calcium permits and is recovered from
 most compartments and proteomic fractions, so those rows record where it has been *found*
-rather than where a function is exerted. `GO:0090575` RNA polymerase II transcription
-regulator complex (EXP) is unexpected and is kept without endorsement — not challenged, since
-it rests on experimental evidence and annexin A2 does bind RNA, but no mechanism is stated
-and nothing in the curated record connects the protein to transcription.
+rather than where a function is exerted.
+
+## The transcription rows have a mechanism, and I had missed it
+
+The review bot caught a real inconsistency: nine rows shared one reason, and for four of them
+that reason said the rows "have no counterpart in the curated record, so they are recorded
+without endorsement" while the action, `KEEP_AS_NON_CORE`, asserts the annotation is true. A
+reason that declines to believe a row cannot support an action that affirms it, and the
+grouping argument that rescued the cytoplasm rows does not apply — each of those four is a
+single row, so action-consistency imposes nothing.
+
+Following the donor rather than changing the action turned out to be the better fix, and it
+inverted the picture. `GO:0042789`, `GO:0045944` and `GO:0050767` transfer from
+`UniProtKB:P07356`, mouse Anxa2, **which carries all three by IDA from PMID:23415230** — and
+that is the same reference behind this gene's own `GO:0090575` EXP row. Reading it supplied
+the mechanism I had said was absent:
+
+[PMID:23415230 "We show that SMARCA3, a chromatin-remodeling factor, is a target for the
+p11/annexin A2 heterotetrameric complex."], and [PMID:23415230 "Formation of this complex
+increases the DNA-binding affinity of SMARCA3 and its localization to the nuclear matrix
+fraction."]
+
+So the transcriptional arm runs through the **same S100A10 partnership** as the
+plasminogen-receptor function — the tetramer acting in a second place, with a crystal
+structure of the SMARCA3 peptide in its hydrophobic pocket. That also explains `GO:0016363`
+nuclear matrix, which I had filed under the shared "found there" reason; it is a mechanism,
+not a sighting. All six rows now cite the paper, and the suggested question claiming the
+transcription role was unexplained has been withdrawn, since it was answered by a reference
+already in the file.
+
+The fourth row of the four, `GO:0051051` negative regulation of transport, went the other
+way. Its WITH field is `ARBA:ARBA00088037` — an association rule, not an orthologue, which
+the project treats as an unvetted prediction — and `GO:0002091` negative regulation of
+receptor internalization is a descendant of it (checked) and is kept here, as is
+`GO:0001921` on the same trafficking axis. Marked `TOO_GENERAL`: not wrong, but adding
+nothing once the specific rows are present.
