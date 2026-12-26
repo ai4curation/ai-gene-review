@@ -15,3 +15,9 @@ python "$d/inventories.py" /path/to/human.mitocarta3.0.xls /path/to/mmc2.xlsx > 
 ```
 
 The source table records Pfam and InterPro assignments, the original InterPro2GO and UniProt location mapping lines, and the ARBA input condition set matched by MRPL14. The structural and RNA capture analyses are in the human gene folder. [MRPL14 evidence](../../../genes/human/MRPL14/MRPL14-bioinformatics/RESULTS.md)
+
+The HPA export for C1orf53 preserves gene-level IF reliability and the individual HPA065352 cell-line observations. Reproduce it from the repository root with the same XML reader used for MRPL14.
+
+```sh
+python genes/human/MRPL14/MRPL14-bioinformatics/localization.py ENSG00000203724 > interpro/panther/PTHR21037/C1orf53-HPA.tsv
+```

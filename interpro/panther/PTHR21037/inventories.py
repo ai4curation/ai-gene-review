@@ -42,4 +42,14 @@ for sheet, gene_column, selected in [
                 for j in columns
             ]
             print("MitoCoP Table S1", sheet.title, i, gene, *fields, sep="\t")
+            if gene == "C1orf53" and gene_column == 7:
+                print(
+                    "MitoCoP classifications",
+                    sheet.title,
+                    i,
+                    gene,
+                    f"subtractive={row[column_index_from_string('AF') - 1]}",
+                    f"spatial={row[column_index_from_string('AO') - 1]}",
+                    sep="\t",
+                )
     assert found == genes
