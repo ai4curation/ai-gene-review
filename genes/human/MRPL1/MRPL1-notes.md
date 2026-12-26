@@ -1,31 +1,21 @@
 # MRPL1 annotation decisions
 
-## RNA specificity
+## RNA identity
 
-In human 7QI5, MRPL1 chain z makes three residue-pair contacts within 4 Å of the E/E-site tRNA. Arg211 NH2 lies 3.18 Å from the OP2 phosphate oxygen of A21 and Leu221 CD2 lies 3.23 Å from A57 C2. The structural valine tRNA in the central protuberance lies 58.90 Å away. The direct ligand here is the exiting tRNA. [Source](https://www.rcsb.org/structure/7QI5)
+The human structure resolves uL1m and uL9m beside the departing tRNA. “In the structure, the E-tRNA is stabilized via mitochondria-specific protein elements of the C-terminal domain of uL9m and 33-residue N-terminal extension of uL1m (Fig. 8a, b).” [PMID:38769321](https://pubmed.ncbi.nlm.nih.gov/38769321/)
 
-In the 7QI6 hybrid state, the uL1m chain makes three residue-pair contacts within 4 Å of P/E-tRNA, including Lys212 NZ at 2.25 Å from A17 OP2. The nearest mRNA heavy atoms are 30.46 Å from uL1m in 7QI6 and 39.32 Å in 7QI5. These models resolve the exit-tRNA interface and leave the substrate of the cellular mRNA-capture assays unidentified. [Source](https://www.rcsb.org/structure/7QI6)
+In 7QI5, Arg211 contacts E/E-tRNA A21 (3.18 Å) and Arg292 contacts mitochondrial 16S rRNA A2784 (2.71 Å, polymer position 1114). In 7QI6, Lys212 contacts P/E-tRNA A17 (2.25 Å). The modeled mRNA lies 39.32 Å and 30.46 Å away, respectively. Fitting 1,558 matched 16S phosphates gives an Arg211 Cα displacement of 12.89 Å. These coordinates describe the two particles. [Source and atom selections](MRPL1-bioinformatics/structures.tsv)
 
-Human 7QI5 contains 29 residue-pair contacts within 4 Å between chain z of uL1m and mitochondrial 16S rRNA. Arg292 NH2 is 2.71 Å from the ribose O2′ of A2784. The protein also contacts uL9m across 35 residue pairs. Glu301 OE1 is 2.55 Å from Arg191 NH2 of uL9m. The uL1m positions match canonical Q9BYD6 sequence version 2. [Source](https://www.rcsb.org/structure/7QI5)
+Castello Table S1 identifies MRPL1 among the crosslinked proteins in proliferating HeLa cells. Figure 1C reports residual rRNA and mitochondrial rRNA in the selected material. “Employing two complementary protocols for covalent UV crosslinking of RBPs to RNA, we describe a systematic, unbiased, and comprehensive approach, termed "interactome capture," to define the mRNA interactome of proliferating human HeLa cells.” [PMID:22658674](https://pubmed.ncbi.nlm.nih.gov/22658674/)
 
-RBPbase row 23315 for MRPL1 (ENSG00000169288) is positive in column F, the Castello HeLa poly(A) RNA-capture dataset RBPBASE000000009.1. [Source](https://apps.embl.de/rbpbase/data/RBPbase_Hs_DescriptiveID.xlsx)
+Baltz Table S1 identifies an MRPL1 group containing Q9BYD6 (HEK293, class I). Figures 1E and S1E report 8% rRNA in the nonirradiated sample and 36% after UV irradiation. The protein identification leaves the crosslinked RNA sequence unresolved. “Application to a human embryonic kidney cell line identified close to 800 proteins.” [PMID:22681889](https://pubmed.ncbi.nlm.nih.gov/22681889/)
 
-RBPbase row 23315 for MRPL1 (ENSG00000169288) is positive in column D, the Baltz HEK293 poly(A) RNA-capture dataset RBPBASE000000007.1. [Source](https://apps.embl.de/rbpbase/data/RBPbase_Hs_DescriptiveID.xlsx)
+## Compartment and assembly
 
-## Feedback and mitochondrial localization
+Human MitoCarta3.0 row 129 assigns Q9BYD6 to the matrix and records APEX_matrix evidence. MitoCoP Table S1 independently recovers the MRPL1 group (10013) and gene. [PMID:33174596, human inventory](https://pubmed.ncbi.nlm.nih.gov/33174596/) · [PMID:34800366, Table S1](https://pubmed.ncbi.nlm.nih.gov/34800366/) · [Verified workbook rows](MRPL1-bioinformatics/inventories.tsv)
 
-Free E. coli L1 (rplA, P0A7L0) represses synthesis of L11 and L1 via a site upstream of rplK on their shared mRNA. PMID:6354472 supports the bacterial donor with a direct negative regulation of translation annotation. The gene arrangement and transcript target are part of the feedback mechanism. [Source](https://pubmed.ncbi.nlm.nih.gov/6354472/)
+The human ribosome docks to OXA1L for membrane insertion. Across 13 Reactome events the 39S subunit and MRPL1 inherit the event compartment. The participant paths do not measure membrane association of MRPL1. “We report cryo-electron microscopy structures of human mitoribosomes with nascent polypeptide, bound to the insertase oxidase assembly 1-like (OXA1L) through three distinct contact sites.” [PMID:33602856](https://pubmed.ncbi.nlm.nih.gov/33602856/)
 
-Human MRPL1 is nuclear encoded. The nuclear MRPL1 transcript and mitochondrial translation substrates do not form the bacterial rplK–rplA operon. Poly(A)-RNA crosslinking supports physical association but does not show a feedback effect on translation of any human transcript. [Source](https://www.uniprot.org/uniprotkb/Q9BYD6/entry)
+An earlier assembly study specifies which proteins its PDB model omitted. “The model is limited by the fact that mL52, bL36m, bS18m, and mS37 did not produce a sufficient number of peptides for our mass spectrometry (MS) analysis and that uL1m and bL12m are not present in the structural model we used, 3J9M.” [PMID:29444443](https://pubmed.ncbi.nlm.nih.gov/29444443/)
 
-MitoCoP Table S1 lists Q9BYD6 and H0Y8N7 in protein group 10013 (sheet 2, row 627), with Q9BYD6 and MRPL1 in the gene-level inventory (sheet 3, row 555). The organellar call is supported at gene level. [Source](https://pubmed.ncbi.nlm.nih.gov/34800366/)
-
-## Structural coverage across studies
-
-The 2018 assembly study explicitly identified uL1m as missing from its 3J9M structural model. Later flux measurements place incorporation after precursor LSU formation. The distinct post-translocation 7A5K structure also places human MRPL1 beside tRNA. [Early assembly study](https://pubmed.ncbi.nlm.nih.gov/29444443/) · [Flux analysis](https://pubmed.ncbi.nlm.nih.gov/38992089/) · [Post-translocation structure](https://www.rcsb.org/structure/7A5K)
-
-The HeLa workbook identifies MRPL1 specifically in the crosslinked sample (Table S1, row 681). Figure 1C reports the RNA composition: “As expected, mRNA was the predominant RNA population, followed by a residual pool of rRNA and mitochondrial rRNA (Figure 1C).” [PMID:22658674](https://pubmed.ncbi.nlm.nih.gov/22658674/)
-
-The HEK293 workbook places MRPL1 in class I (Table S1, row 242, NP_064621, Q9BYD6;A0PJ79). In the UV-treated RNA eluate “the rRNA content increased to 36%, likely reflecting crosslinking of ribosomes to mRNA transcripts”. Neither protein list specifies an mRNA sequence in direct contact with MRPL1. The two RNA-binding HDA rows remain distinct. [PMID:22681889](https://pubmed.ncbi.nlm.nih.gov/22681889/)
-
-In the classical 7QI5 model, Arg211 contacts E/E-tRNA. In the hybrid 7QI6 model, Lys212 contacts P/E-tRNA. A least-squares fit of the two models on 1,553 matched 16S phosphate atoms gives a backbone RMSD of 1.11 Å. The Cα displacements are 12.89 Å for Arg211 and 8.47 Å for the rRNA-contacting Arg292. Refitting the 1,505 phosphates with residuals below 2 Å gives 13.29 and 8.84 Å, respectively. These are differences between deposited states. The comparison does not measure a rate or establish a temporal sequence. The modeled mRNA is 39.32 and 30.46 Å from uL1m in the respective states. [7QI5](https://www.rcsb.org/structure/7QI5) · [7QI6](https://www.rcsb.org/structure/7QI6)
+Flux measurements place stalk incorporation after precursor formation. “According to the flux analysis, the incorporation of uL1m into the 16S mt-rRNA moieties that scaffold the mtLSU L1 stalk occurs after the pre-mtLSU formation (Supplementary Data 7), probably after the incorporation of bL9m, the bacterial homolog of which stabilizes the stalk base40.” [PMID:38992089](https://pubmed.ncbi.nlm.nih.gov/38992089/)
