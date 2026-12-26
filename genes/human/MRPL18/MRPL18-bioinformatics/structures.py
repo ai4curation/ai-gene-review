@@ -115,12 +115,11 @@ def main():
             entry_chains = mol["in_chains"]
             # The structural tRNA is distinct from the A, P and E site tRNAs.
             if mol["molecule_type"] == "polyribonucleotide" and (
-                "16S" in name or "B" in entry_chains
+                "16S" in name or "trnaval" in name.lower()
             ):
                 for c in entry_chains:
                     print("RNA", pdb, c, name, "entity", mol["entity_id"], sep="\t")
-                    if "16S" in name or c == "B":
-                        ligands.append((c, name))
+                    ligands.append((c, name))
             if any(
                 str(s["entity_id"]) == str(mol["entity_id"])
                 for s in mappings.get("Q15070", {}).get("mappings", [])
@@ -132,7 +131,7 @@ def main():
             measure(pdb, name, pchain, chains[pchain], c, chains[c])
             if "16S" in name:
                 sites = [(173, "NH2", 2882), (180, "OE2", 2875)]
-            elif c == "B":
+            elif "trnaval" in name.lower():
                 sites = [(86, "OG1", 24)]
             else:
                 sites = []
