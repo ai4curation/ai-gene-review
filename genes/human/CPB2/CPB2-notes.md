@@ -8,10 +8,12 @@ reviewed in PR #9649 (PLG, PLAT, PLAU, SERPINE1, SERPINF2).
 
 `--provider perplexity` remains unavailable across this project. `--provider asta`
 produced off-topic retrieval for all five genes of the previous batch, so this batch tried
-`--provider openscientist` instead; the run was still going when this review was written
-and had produced no file, so the research below is by hand from the UniProt record and
-QuickGO. No file is named `-deep-research-*` for this gene, per the rule that I must never
-write my own content under that name.
+`--provider openscientist` instead. That run failed outright — "All providers failed",
+exit 1 — after about twenty minutes, so **no deep-research file exists for this gene** and
+the research below is by hand from the UniProt record and QuickGO. (The provider does work
+elsewhere in the corpus; 43 other genes have `-deep-research-openscientist.md` files.) No
+file is named `-deep-research-*` here, per the rule that I must never write my own content
+under that name.
 
 ## What the protein is
 
