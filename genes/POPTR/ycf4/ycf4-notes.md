@@ -129,12 +129,20 @@ made seven suggestions. Addressed here:
   I had recorded the comparator *counts* but not their *qualifiers* — which is the actual
   convention question. Re-queried QuickGO. Across the distinct Arabidopsis genes carrying
   the term, **24 carry `involved_in` and 12 `acts_upstream_of_or_within`** (several carry
-  both). The same-role comparators sit on the `involved_in` side: PSA2 and ATAB2 carry it
-  alone; PYG7, PPD1, PSA3 and Y3IP1 carry both. **Only ycf4 and ycf3 carry
-  `acts_upstream_of_or_within` and nothing else** — and they share the same 2003 TAS. So
-  the cautious qualifier on ycf4 is a legacy of that one reference, not a convention
-  against `involved_in` for photosystem I assembly factors. This strengthens the row
-  materially and I would not have checked it unprompted.
+  both; 31 distinct genes in all). The same-role comparators sit on the `involved_in`
+  side: PSA2 and ATAB2 carry it alone; PYG7, PPD1, PSA3 and Y3IP1 carry both.
+
+  **Correction, on re-deriving the figures for the coordinating session.** My first
+  wording said "only ycf4 and ycf3 carry `acts_upstream_of_or_within` and nothing else".
+  That was wrong: **seven** genes carry it alone — EGY1, FTSH2, FTSH5, NIFU3, PCMP-H56,
+  ycf3 and ycf4. The argument survives in a narrower and more honest form, because five of
+  those seven are proteases, a PPR protein and an Fe-S scaffold whose connection to
+  photosystem I assembly is more indirect than a dedicated assembly factor's; ycf3 and ycf4
+  are the only *dedicated assembly factors* in that group, and they do share one 2003 TAS.
+  So the cautious qualifier on ycf4 is still best read as the legacy of a single reference,
+  but "only ycf4 and ycf3" overstated it and the review text now says the accurate thing.
+  I would not have caught this had the coordinating session not asked for the exact numbers
+  to re-derive.
 - **GO_REF convention made explicit (suggestion 5).** The reviewer noted `GO_REF:0000002`
   is `MISCITED` here but `VERIFIED` in `genes/POPTR/petA` while a row from it is MODIFYed
   there. The distinction I intended is now written into the petA note: a term that is
