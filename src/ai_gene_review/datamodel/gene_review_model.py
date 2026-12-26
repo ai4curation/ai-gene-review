@@ -1035,7 +1035,7 @@ identifiers preserve the source evidence; they are not inferred GO code mappings
     """
     ECOCOLON0000312 = "ECO:0000312"
     """
-    imported information used in manual assertion. Like ECO:0007744, this has no GAF letter code, and QuickGO serves such a row with a null goEvidence; a resource submitting GPAD can therefore place it in a GOA file with the evidence-code column empty (seen on yeast RAD54 GO:0000724 from SGD).
+    imported information used in manual assertion. Like ECO:0007744, this has no GAF letter code, so QuickGO serves such a row with a null goEvidence and a resource submitting GPAD can place it in a GOA file with the evidence-code column empty. See docs/goa-evidence.md.
     """
 
 

@@ -1,5 +1,7 @@
 # GOA rows with a missing GO shorthand
 
+## ECO:0007744 (added 2026-11-07)
+
 QuickGO can return an annotation with an ECO identifier but a null `goEvidence`.
 The CACAO A5FI22 / GO:0042953 / PMID:40050408 row supplies ECO:0007744,
 "combinatorial computational and experimental evidence used in manual assertion".
@@ -35,6 +37,14 @@ Exports still retain the literal evidence identifier alongside the method group.
 The tabular export retains its established `EXP` method label for explicit EXP
 rows. Other existing method labels are unchanged; ECO:0007744 receives the
 `Experimental` method group without changing its evidence identifier.
+
+Sources checked on 2026-11-07:
+
+- [QuickGO annotation response for A5FI22](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=A5FI22&includeFields=goName&includeFields=taxonName&includeFields=name&limit=200)
+- [OLS ECO:0007744 record](https://www.ebi.ac.uk/ols4/api/ontologies/eco/terms?obo_id=ECO:0007744)
+- [ECO direct GAF mapping](http://purl.obolibrary.org/obo/eco/gaf-eco-mapping.txt)
+- [ECO derived GAF mapping](http://purl.obolibrary.org/obo/eco/gaf-eco-mapping-derived.txt)
+- [GO ECO usage constraints](https://github.com/geneontology/go-site/blob/master/metadata/eco-usage-constraints.yaml)
 
 ## ECO:0000312 (added 2026-12-25)
 
@@ -73,14 +83,11 @@ Sources checked on 2026-12-25:
 - [ECO derived GAF mapping](http://purl.obolibrary.org/obo/eco/gaf-eco-mapping-derived.txt)
 - [GO ECO usage constraints](https://github.com/geneontology/go-site/blob/master/metadata/eco-usage-constraints.yaml)
 
-Sources checked on 2026-11-07:
-
-- [QuickGO annotation response for A5FI22](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=A5FI22&includeFields=goName&includeFields=taxonName&includeFields=name&limit=200)
-- [OLS ECO:0007744 record](https://www.ebi.ac.uk/ols4/api/ontologies/eco/terms?obo_id=ECO:0007744)
-- [ECO direct GAF mapping](http://purl.obolibrary.org/obo/eco/gaf-eco-mapping.txt)
-- [ECO derived GAF mapping](http://purl.obolibrary.org/obo/eco/gaf-eco-mapping-derived.txt)
-- [GO ECO usage constraints](https://github.com/geneontology/go-site/blob/master/metadata/eco-usage-constraints.yaml)
+## Test coverage
 
 Tests cover null sorting, whitespace fallback and explicit-code precedence,
 end-to-end seeding/schema/strict matching/idempotence, unknown-value rejection,
 experimental literature/coverage/counts/export classification and compliance.
+`tests/test_gene_review_datamodel_current.py` keeps the generated pydantic
+datamodel in step with `gene_review.yaml`, so an enum addition here cannot leave
+`EvidenceType` describing something the schema no longer says.
