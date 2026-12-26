@@ -8,13 +8,15 @@ All 13 Reactome event paths pass through the 39S particle before reaching R-HSA-
 
 The two InterPro entries IPR005749 and IPR030878 each map to structural constituent of ribosome, translation and large ribosomal subunit. The curated UniProt location SL-0173 maps to mitochondrion. The extract preserves all seven source lines. [GO external mappings](external_mappings.tsv)
 
+Arabidopsis leaf RNA interactome capture assigns At3g25920 and At5g64670 to separate protein groups. The former occurs in the quantitative sheet and the latter in the semiquantitative sheet. [Primary workbook extract](plant_capture.tsv) · [PMID:32344669, Table S1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7226388/)
+
 ## Reproduction
 
 Run the Python files from this directory. The structure analysis uses Biopython, NumPy, SciPy and requests. Its optional `--coordinate-dir` argument reads locally retained lowercase PDB codes with the suffix `.cif.gz`. The remaining database queries use requests. The workbook readers use openpyxl (assembly, MitoCoP and RBPbase) and xlrd (MitoCarta).
 
 ```bash
 outdir=$(mktemp -d)
-for analysis in structure chains participants intact external_mappings
+for analysis in structure chains participants intact external_mappings plant_capture
 do
     python "$analysis.py" > "$outdir/$analysis.tsv" || exit 1
     diff -u "$analysis.tsv" "$outdir/$analysis.tsv" || exit 1

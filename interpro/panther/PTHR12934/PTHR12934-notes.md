@@ -18,7 +18,7 @@ Chlamydomonas chlororibosome 9TVU contains uL15c in chain L. All 241 residues of
 
 Arabidopsis P25873 and Chlamydomonas A0A2K3CXF2 both carry the E. coli-derived cytosolic large-subunit IBA. They lie within the 52-leaf green-plant branch PTN000309644, which also contains spinach P22798. Its immediate sister is cyanobacterial P73303. A stop at PTN000309644 excludes the plastid branch and preserves the cytosolic assignment for both P73303 and nearby cyanobacterial Q7NEH0. [Source](https://www.pantherdb.org/panther/family.do?clsAccession=PTHR12934)
 
-In Table S1 of the Arabidopsis leaf mRNA interactome, plastid P25873 (At3g25920) is a quantitative hit in combined row 593, and mitochondrial Q9FLF3 (At5g64670) is a separate semiquantitative hit in row 466. The two entries have distinct locus assignments. The assay does not identify the individual bound transcripts. [Source](https://pubmed.ncbi.nlm.nih.gov/32344669/)
+In the Arabidopsis leaf mRNA interactome, plastid CL15 (P25873, At3g25920) appears in the combined sheet at row 593 and the quantitative sheet at row 212. Mitochondrial Q9FLF3 (At5g64670) appears separately in the combined sheet at row 466 and the semiquantitative sheet at row 283. The assay does not identify which transcript contacted either protein. [PMID:32344669](https://pubmed.ncbi.nlm.nih.gov/32344669/) “Using this improved RIC method in Arabidopsis leaves, we identified 717 RBPs, generating a deep RNA-binding proteome for leaf tissues.” [Table S1 protein rows](../../../genes/human/MRPL15/MRPL15-bioinformatics/plant_capture.tsv)
 
 ## Land-plant protein models
 
