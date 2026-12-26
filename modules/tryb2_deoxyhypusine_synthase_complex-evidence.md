@@ -20,6 +20,6 @@ DBREF  6DFT C    1   461  UNP    Q38BX0   DHYSC_TRYB2      1    461
 DBREF  6DFT D    1   342  UNP    Q4GZD1   DHYSP_TRYB2      1    342
 ```
 
-Afanador, Tomchick and Phillips locate the active sites at the interface in their structural analysis (Figures 3 and 4). [PMID:30197036](https://pmc.ncbi.nlm.nih.gov/articles/PMC6221947/)
+Afanador, Tomchick and Phillips locate the active sites at the DHSc–DHSp interface. [PMID:30197036](https://pmc.ncbi.nlm.nih.gov/articles/PMC6221947/)
 
 > Our structure shows that the functional unit is formed from a TbDHSc:DHSp heterodimer with the active sites located at the dimer interface.
