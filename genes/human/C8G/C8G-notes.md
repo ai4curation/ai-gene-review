@@ -57,11 +57,16 @@ proteins share almost all of their annotation rows and most of their evidence.
   turns an interaction into an informative molecular function for these proteins.
 - **Vesicle proteomics rows** (extracellular exosome, blood microparticle, extracellular
   vesicle) are kept as non-core: expected for abundant secreted plasma proteins.
-- **A `NEW` defense response to bacterium row is proposed for C6, C7, C8A, C8B and C9**,
-  but not for C8G. These proteins do part of the work of the response, by assembling the
-  pore that permeabilises both bacterial membranes. The comparator query was first run
-  against MBL2, which carries the term, to confirm it could return a positive before any
-  absence was trusted; properdin (CFP) also carries it.
+- **No `NEW` row is proposed, and `GO:0042742` defense response to bacterium is recorded
+  as a question instead.** The case for asserting it was good: these proteins do part of
+  the work of the response, by assembling the pore that permeabilises both bacterial
+  membranes, and the comparator query was first run against MBL2, which carries the term,
+  to confirm it could return a positive before any absence was trusted (properdin, CFP,
+  carries it too). It is not asserted because seven production GO-CAMs model this complex
+  with `GO:0031640` killing of cells of another organism, which these reviews accept, so
+  the absence reads as a curator convention for effector complexes rather than a gap.
+  The question is recorded in `suggested_questions` on C6, C7, C8A, C8B and C9; C8G has
+  no such entry, because its contribution to killing is kept as non-core.
 - **IBA rows were not overruled**, so no `GENE-phylo.yaml` extract is cited.
   `just paint-losses human <GENE>` reports no IRD or IKR on any of these lineages.
   `just fetch-panther-release` was not completed in this environment (the 1.3 GB bundle
