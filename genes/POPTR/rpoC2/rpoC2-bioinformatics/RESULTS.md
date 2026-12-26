@@ -8,3 +8,5 @@ Nearest Zn heavy-atom pair: E:CYS300:SG to E:ZN8001:ZN, 2.32 Å.
 Nearest Mg heavy-atom pair: E:ARG137:NH2 to D:MG701:MG, 9.50 Å.
 
 Chain E contacts DNA and zinc. The modeled catalytic magnesium lies closer to the β′ chain. All residue and atom identifiers above belong to the mustard model. Distances are interatomic distances in the deposited coordinates.
+
+The deposited 8RDJ mmCIF identifies PMID:38428394 as its primary citation in `_citation.pdbx_database_id_PubMed`. [RCSB entry 8RDJ](https://www.rcsb.org/structure/8RDJ)
