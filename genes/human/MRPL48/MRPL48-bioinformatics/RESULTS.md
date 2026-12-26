@@ -12,3 +12,20 @@ python "$d/orthologs.py" > "$d/orthologs.tsv"
 python "$d/inventories.py" human.mitocarta3.0.xls mmc2.xlsx > "$d/inventories.tsv"
 python "$d/matrix_location.py" > "$d/matrix_location.tsv"
 ```
+
+## Direct contacts and annotation sources
+
+For structures 7QI4 and 6ZM5, the coordinate script identifies mL48 and mL40 from PDBe accession mappings. It checks each ordered residue against the canonical sequence and verifies the identity of each RNA molecule from the PDBe record. The table lists author and polymer numbering. Counts use unique protein-residue and RNA-nucleotide pairs within 4 Å. The minimum heavy-atom distance for mL48 to OXA1L in the bound structure is 104.40 Å between the modeled chains. It gives no distance to the membrane. [Coordinates and file hashes](structure.tsv)
+
+The human mL48 chain contacts 16S rRNA and the built-in structural tRNA in both structures. In the same particles, mL40 makes direct contacts to the transiting A-site and P-site tRNAs. Tyr109 of mL48 lies within 2.5 Å of Glu132 of mL40 in both models. [Contact pairs](structure.tsv)
+
+The Reactome program verifies each parent–child link from the annotated reaction to MRPL48. The mapping program verifies the ARBA condition sets against Q96GC5 domain assignments and the human taxonomic lineage. [Participant paths](participants.tsv) · [Rule conditions and mapping lines](rules.tsv)
+
+Run from the repository root with requests, Biopython, NumPy and SciPy.
+
+```sh
+d=genes/human/MRPL48/MRPL48-bioinformatics
+for name in participants rules structure; do
+    python "$d/$name.py" > "$d/$name.tsv"
+done
+```
