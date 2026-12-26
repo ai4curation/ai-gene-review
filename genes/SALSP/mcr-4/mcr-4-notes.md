@@ -127,3 +127,19 @@ adverse evidence and this answer written into `review.reason`, not just into the
 
 This also refines the open "Question for GO" in `GO_TERM_REQUESTS.md`, whose negative was obtained on
 the EptA/EptB/EptC/ArnT set.
+
+## `proposed_molecular_function` vs `molecular_function` (coordinator ruling, applied here)
+
+The project's rule is a **per-gene test**, not a house style: ask whether *any* existing GO term fits
+the activity.
+
+- A term fits, even a general one → put it in `core_functions.molecular_function` and raise the
+  specific term in `proposed_new_terms`. This is the `ereB`/`tetX`/`fosB` pattern and the corpus
+  majority (~4,821 reviews).
+- Nothing fits at all (CLAUDE.md's in-situ holdase case, after `GO:0051082` was obsoleted with no
+  replacement) → set `proposed_molecular_function` and leave `molecular_function` unset.
+
+`GO:0016780` is genuinely true of this protein, so by that test it belongs in `molecular_function`.
+This review currently uses `proposed_molecular_function`, which predates the ruling; the switch is
+mechanical and is listed with `hph`, `knt` and `ant` as a pending follow-up rather than reworked
+twice while the maintainer reviews the convention.

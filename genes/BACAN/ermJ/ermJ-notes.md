@@ -1,7 +1,111 @@
-# Notes: ermJ
+# Notes: ermJ (erm(D))
 
-Focused AMR batch review. UniProt accession: Q04720. Source organism: Bacillus anthracis.
+UniProt accession: Q04720 (reviewed, Swiss-Prot; **PE 3, inferred from homology**).
+Source organism: *Bacillus anthracis*. CARD/ARO: `ARO:3000495` **ErmD**; mechanism `ARO:0001001`
+antibiotic target alteration.
 
-- UniProt/CARD provenance: `DR   CARD; ARO:3000495; ErmD; ARO:0001001; antibiotic target alteration.`
-- ARO-to-GO candidate: GO:0008988 (rRNA (adenine-N6-)-methyltransferase activity) from `projects/ANTIMICROBIAL_RESISTANCE/data/candidate_new_annotations.tsv` and `projects/ANTIMICROBIAL_RESISTANCE/aro2go.sssom.yaml`.
-- This is a DRAFT focused review intended to cover the AMR annotation gap; it has not had a gene-specific deep-research pass.
+## Name
+
+The folder symbol is `ermJ`, CARD's name is **Erm(D)**. Both are correct: `erm(J)`, `erm(D)` and
+`erm(K)` are the same class under the unified nomenclature, and the paper itself notes the sequence
+similarity to *ermK* and *ermD* of *B. licheniformis*. The symbol is left as the UniProt gene name.
+
+## The strongest evidence in the erm trio
+
+This is the only one of the three whose product was actually produced and purified:
+
+[PMID:8473865 "Expression of ermJ was achieved in a B. subtilis minicell system, and the rRNA
+methyltransferase product of ermJ was purified."]
+
+[PMID:8473865 "The molecular mass of the enzyme was 58 kDa, and it was concluded to be a homodimer.
+Its biochemical characteristics were different from those of ermC methyltransferase."]
+
+So the molecular-function evidence here is **observed, not inferred** — which is why the MODIFY row's
+supporting quote is this purification result rather than a homology statement, and why the
+`GO:0046677` row is IMP. UniProt independently records the homodimer.
+
+Even so, the paper reports **no methylation site and no mono- versus dimethylation result**, and
+explicitly notes that the enzyme's biochemistry *differs* from ErmC's — the canonical dimethylase.
+That is a positive reason not to assert `GO:0052910` here, not merely an absence of evidence.
+
+## The `GO:0000179` correction: a different reaction, not a broader one
+
+This is the substantive finding for the *erm* set. Every one of these three entries carries
+`GO:0000179` **rRNA (adenine-N6,N6-)-dimethyltransferase activity** from InterPro:IPR020596 /
+IPR020598 and PANTHER:PTHR11727 ("DIMETHYLADENOSINE TRANSFERASE"). Its definition, read on QuickGO
+on 2026-12-24, is:
+
+> Catalysis of the dimethylation of **two adjacent adenine residues** in a rRNA, using
+> S-adenosyl-L-methionine as a methyl donor.
+
+Two *adjacent* adenines is the **KsgA/Dim1** reaction — A1518/A1519 of 16S rRNA — which is what
+PTHR11727 is built around. An Erm enzyme dimethylates a **single** adenine, A2058 of 23S rRNA. So
+this is KsgA's reaction arriving on an Erm protein by family propagation.
+
+**GO's own structure confirms it is not a parent.** Ancestor lists pulled on the same day:
+
+- `GO:0000179` ancestors: GO:0016433, GO:0008649, GO:0008173, GO:0008170, GO:0008168, … — and
+  **not** `GO:0008988`.
+- `GO:0008988` ancestors: GO:0016433, … — and **not** `GO:0000179`. So the two are **siblings**
+  under `GO:0016433` rRNA (adenine) methyltransferase activity.
+- `GO:0052910`, the Erm-specific term, has `GO:0008988` among its ancestors and **not**
+  `GO:0000179`.
+
+GO therefore does not treat the Erm reaction as a kind of `GO:0000179` at all. The row is handled as
+a **lateral `MODIFY`** to `GO:0008988` rRNA (adenine-N6-)-methyltransferase activity — the
+family-safe term this project already adopted for the aro2go mapping, and correct whether the enzyme
+adds one methyl group or two.
+
+### Why not `GO:0052910`, the exact Erm term
+
+`GO:0052910` **23S rRNA (adenine(2085)-N(6))-dimethyltransferase activity** exists and would be the
+ideal term for a confirmed dimethylase. It is deliberately **not** used for these three: none of
+their literature reports mono- versus dimethylation or locates the methylated nucleotide, and some
+members of this family mono-methylate, so asserting the dimethyltransferase term would go beyond the
+evidence. The question and the experiment that would settle it are recorded instead.
+
+Note also that `GO:0052910` is labelled on **A2085** while the entire Erm literature numbers the
+nucleotide **A2058** in *E. coli* coordinates — raised as a `suggested_questions` entry, since a
+curator searching for the Erm term by the number they know will not find it.
+
+### Upstream: the InterPro2GO mapping, not just these genes
+
+The cleanest fix is upstream: `IPR020596`/`IPR020598` should not map to `GO:0000179` for the Erm
+members. That is recorded as a `suggested_questions` entry rather than as a `source_defects` entry,
+because the defect is in the mapping's scope across a family rather than in any one record here, and
+the same reasoning would have to be checked against every member before the mapping is changed.
+
+## What the UniProt records do and do not contain
+
+All three are **reviewed** (Swiss-Prot) entries, but thin ones: `PE 3` (inferred from homology),
+`EC 2.1.1.-` with no fourth digit, and a FUNCTION comment of a single sentence — "Involved in
+erythromycin resistance." — carrying **no evidence tag at all**. Their usable content is the family
+assignment: the PROSITE-ProRule SIMILARITY statement and the NCBIfam models, both of which CLAUDE.md
+accepts as support for membership, plus the CARD mechanism cross-reference. The protein names,
+including the "Macrolide-lincosamide-streptogramin B resistance protein" alternative name, are `DE`
+lines and are **not** quoted as support anywhere.
+
+## Comparator check for `GO:0046677` response to antibiotic (2026-12-24)
+
+Run **by GO term id** against the QuickGO annotation search, with the positive control verified
+first: `goId=GO:0046677` alone returns 128,458 annotations and the first hit is `ampC`
+(a β-lactamase) `involved_in`, so the query shape returns positives.
+
+The result that matters for this batch: **target modification is not excluded by convention.**
+
+| accession | enzyme | what it modifies | `GO:0046677` |
+|---|---|---|---|
+| B0F9V0 | RmtD | 16S rRNA G1405 — the drug *target* | 2 (IEA, **TAS**) |
+| I1YZZ5 | RmtF | 16S rRNA G1405 — the drug *target* | 2 (IEA, **TAS**) |
+| A0A0M5JP06 | RmtE | 16S rRNA G1405 — the drug *target* | 1 (IEA) |
+| P09891 | ErmA / Erm(R) | 23S rRNA A2058 — the drug *target* | **0** |
+| P10337 | ErmF | 23S rRNA A2058 — the drug *target* | **0** |
+| Q04720 | ErmJ / Erm(D) | 23S rRNA A2058 — the drug *target* | **0** |
+| P13956 | ErmC' | 23S rRNA A2058 — the drug *target* | **0** |
+
+None of these enzymes ever touches the antibiotic. The Rmt rows — including **TAS**, an author
+statement, not just electronic inference — show that GO does annotate this role. So the absence on
+the *erm* entries is a gap rather than a convention, and the `NEW` rows on them are proposed on that
+basis. (The reverse case is the lipid A modifiers — EptA, EptB, ArnT, all four MCR entries — where
+the term is absent across the whole cohort; see the mcr notes files for why that one is read
+differently.)
