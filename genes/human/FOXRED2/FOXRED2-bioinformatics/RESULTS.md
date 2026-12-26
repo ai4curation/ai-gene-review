@@ -84,3 +84,18 @@ type. The sequence lacks the family's diagnostic motif entirely.
   (PMID:19706418) states that NADPH use could not be determined experimentally.
 - The controls establish that the scan can return a positive for group-A FDHs.
   They do not establish sensitivity to more distant halogenase families.
+
+**Update, 2026-12-19.** That last limitation turned out to be the decisive one, so
+the negative result above should not be read as evidence against halogenase
+activity. PMID:41506867 characterises OroF (GenBank `YHI42577.1`), a sponge
+protein of this same ERFAD family at 43% identity to human ERFAD, as an
+FAD-dependent pyrrole dibrominase, and reports that it "shows no structural
+similarity with known FAD-dependent halogenases and lacks the conserved
+halide-binding motifs characteristic of this enzyme class". Scanning OroF with
+this same script confirms it: a demonstrated FAD-dependent halogenase carries no
+`WxWxIP` and no `WxW` at all, exactly like FOXRED2. The group-A test therefore
+cannot detect this family's halogenase, and a negative here is uninformative
+rather than contrary evidence. See
+`genes/AMPQE/A0A1X7V7N8/A0A1X7V7N8-bioinformatics/RESULTS.md` for the four-way
+comparison. The conclusion that FOXRED2 is not a *group-A* FDH stands; the
+broader inference drawn from it in this gene's notes has been withdrawn.
