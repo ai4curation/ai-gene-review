@@ -10,4 +10,6 @@ PP_0250 has fitness measurements in 332 experiments in the Borchert et al. KT244
 
 ## Reproduction
 
-Save the linked K-12 UniSave flat file as `P0ACG8.txt` and the linked PAO1 record as `Q9HTZ4.txt`. Place the linked revision of `rb_tn_Seq_332.csv` and `updated_sample_table.csv` in `raw_data/`. Run `uv run --script compare_hslr.py P0ACG8.txt Q9HTZ4.txt raw_data`. The script compares the gene folder's KT2440 sequence and the donor using the first optimal global BLOSUM62 alignment in Biopython 1.85, with gap opening −10 and extension −0.5. The two donor-to-Pseudomonas alignments are merged on the common K-12 sequence for residue mapping. Positions are one-based and the identity denominator excludes gap columns.
+From the repository root, run `uv run --script genes/PSEPK/hslR/hslR-bioinformatics/compare_hslr.py`. The script downloads the two pinned UniSave entries and both CSVs from the dataset revision linked above into a temporary directory. For an offline run with those inputs already saved, pass `P0ACG8.txt Q9HTZ4.txt raw_data/` as the three arguments.
+
+The script compares the gene folder's KT2440 sequence and the donor using the first optimal global BLOSUM62 alignment in Biopython 1.85, with gap opening −10 and extension −0.5. The two donor-to-Pseudomonas alignments are merged on the common K-12 sequence for residue mapping. Positions are one-based and the identity denominator excludes gap columns.

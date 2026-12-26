@@ -20,4 +20,12 @@ The E. coli MC4100 cytosolic lysate contained Hsp15. The gene-specific entry in 
 
 Borchert et al. analyzed pooled KT2440 mutant fitness. The sample metadata list 30 °C for every experiment with a PP_0250 score. See the reproducible comparison above. “In this work, independent component analysis (ICA) was applied to a compendium of existing fitness data from randomly barcoded transposon insertion sequencing (RB-TnSeq) of P. putida KT2440 grown in 179 unique experimental conditions.” [PMID:38323821](https://pubmed.ncbi.nlm.nih.gov/38323821/)
 
-The independent research report is outstanding. Perplexity was unavailable and the Claude Code fallback lacked authentication.
+## Rescue process and bacterial annotations
+
+GO:0072344 covers release of a stalled cytosolic ribosome from its translation complex. It falls under cytoplasmic translation (GO:0002181) and directly under ribosome disassembly (GO:0032790, `is_a`). Its taxon constraint is cellular organisms, which includes bacteria. GO:0032790 includes subunit dissociation. HslR's inferred contribution is P-site tRNA stabilization on an already separated large subunit. [GO:0072344](https://www.ebi.ac.uk/QuickGO/term/GO:0072344) · [GO:0032790](https://www.ebi.ac.uk/QuickGO/term/GO:0032790) · [PMID:36370110, excerpt above](https://pubmed.ncbi.nlm.nih.gov/36370110/)
+
+On 2026-12-26, QuickGO returned heat-response processes for E. coli K-12 HslR (P0ACG8) and no direct GO:0072344 or GO:0032790 row. The same query returned GO:0072344 with IDA for B. subtilis 168 RqcP/YabO (P37557, PMID:34255840) and E. coli K-12 ArfA (P36675, PMID:21062370). These records establish bacterial use of the term. The KT2440 annotation draws its mechanism from the assayed E. coli Hsp15 homolog. [HslR annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=P0ACG8) · [RqcP annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=P37557) · [ArfA annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=P36675)
+
+## Independent research
+
+The independent research report is outstanding. Perplexity was unavailable and the Claude Code fallback lacked authentication. Revisit DRAFT status when a provider can repeat the search for native KT2440 HslR assays.

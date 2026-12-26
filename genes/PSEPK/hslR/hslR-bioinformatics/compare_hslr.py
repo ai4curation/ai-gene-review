@@ -8,6 +8,9 @@ import argparse
 import csv
 from collections import Counter
 from pathlib import Path
+from shutil import copyfileobj
+from tempfile import TemporaryDirectory
+from urllib.request import urlopen
 
 import numpy as np
 from Bio import SwissProt
@@ -61,10 +64,36 @@ def temperatures(directory):
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("donor", type=Path, help="P0ACG8 UniSave flat file, version 130")
-    parser.add_argument("pao1", type=Path, help="Q9HTZ4 UniSave flat file, version 116")
-    parser.add_argument("raw_data", type=Path, help="directory with both published fitness CSVs")
+    parser = argparse.ArgumentParser(
+        description=__doc__,
+        usage="%(prog)s [DONOR PAO1 RAW_DATA]",
+        epilog="With no arguments, download the versioned input files to a temporary directory.",
+    )
+    parser.add_argument("inputs", type=Path, nargs="*", help=(
+        "Offline inputs: P0ACG8 v130 flat file, Q9HTZ4 v116 flat file, and directory with both fitness CSVs"
+    ))
     args = parser.parse_args()
-    compare(args.donor, args.pao1)
-    temperatures(args.raw_data)
+    if args.inputs:
+        if len(args.inputs) != 3:
+            parser.error("supply all three offline inputs, or omit them to download the pinned versions")
+        donor, pao1, raw_data = args.inputs
+        compare(donor, pao1)
+        temperatures(raw_data)
+    else:
+        fitness_url = (
+            "https://raw.githubusercontent.com/fModules/putida-code/"
+            "f68ee007573255e9ef2fc63385037a79620d983d/data/raw_data"
+        )
+        sources = {
+            "P0ACG8.txt": "https://rest.uniprot.org/unisave/P0ACG8?versions=130&format=txt",
+            "Q9HTZ4.txt": "https://rest.uniprot.org/unisave/Q9HTZ4?versions=116&format=txt",
+            "rb_tn_Seq_332.csv": f"{fitness_url}/rb_tn_Seq_332.csv",
+            "updated_sample_table.csv": f"{fitness_url}/updated_sample_table.csv",
+        }
+        with TemporaryDirectory() as tmp:
+            directory = Path(tmp)
+            for name, url in sources.items():
+                with urlopen(url, timeout=60) as response, (directory / name).open("wb") as output:
+                    copyfileobj(response, output)
+            compare(directory / "P0ACG8.txt", directory / "Q9HTZ4.txt")
+            temperatures(directory)
