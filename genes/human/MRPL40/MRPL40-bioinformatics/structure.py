@@ -77,6 +77,7 @@ def main():
     args = parser.parse_args()
 
     partners = {
+        "6XYW": {"3": "5S rRNA", "2": "small-subunit rRNA"},
         "3J7Y": {"B": "structural mt-tRNA(Val)"},
         "6ZSG": {"r2": "A-site tRNA", "r3": "P-site tRNA"},
         "6ZM5": {"AA": "12S rRNA", "y": "modeled mRNA", "u": "OXA1L"},
@@ -84,8 +85,16 @@ def main():
     }
     for pdb, ligands in partners.items():
         chains = coordinates(pdb, args.coordinate_dir)
+        anchor = "AF" if pdb == "6XYW" else "8"
         for chain_id, name in ligands.items():
-            contact(pdb, "mL40 / " + name, "8", chains["8"], chains[chain_id], chain_id)
+            contact(
+                pdb,
+                "mL40 / " + name,
+                anchor,
+                chains[anchor],
+                chains[chain_id],
+                chain_id,
+            )
 
 
 if __name__ == "__main__":

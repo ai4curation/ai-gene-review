@@ -10,6 +10,9 @@ def get(url):
 
 
 partners = {
+    "3j9m": ["8"],
+    "5ool": ["8"],
+    "6xyw": ["AF", "3", "2"],
     "3j7y": ["8", "B"],
     "6zsg": ["8", "r2", "r3"],
     "6zm5": ["8", "AA", "y", "u"],
@@ -50,6 +53,34 @@ for pdb, chains in partners.items():
             "|".join(ids) or "no UniProt accession",
             sep="\t",
         )
+        if pdb == "6xyw" and chain == "AF":
+            assert "Q9M0V5" in ids
+        if pdb == "3j7y" and chain == "8":
+            listing = get(f"{api}pdb/entry/residue_listing/{pdb}/chain/8")[pdb]
+            (segment,) = [
+                m for m in uniprot["Q9NQ50"]["mappings"] if m["chain_id"] == "8"
+            ]
+            for molecule in listing["molecules"]:
+                for target in molecule["chains"]:
+                    for residue in target["residues"]:
+                        if (
+                            target["chain_id"] == "8"
+                            and residue["author_residue_number"] == 78
+                        ):
+                            position = (
+                                segment["unp_start"]
+                                + residue["residue_number"]
+                                - segment["start"]["residue_number"]
+                            )
+                            assert residue["residue_name"] == "SER" and position == 122
+                            print(
+                                "PDBe SIFTS",
+                                "3J7Y",
+                                "chain 8",
+                                "author Ser78",
+                                "Q9NQ50 Ser122",
+                                sep="\t",
+                            )
     citation = get(f"https://data.rcsb.org/rest/v1/core/entry/{pdb}")[
         "rcsb_primary_citation"
     ]
