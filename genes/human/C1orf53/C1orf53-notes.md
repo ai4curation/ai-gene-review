@@ -1,15 +1,13 @@
-# C1orf53 annotation decisions
+# C1orf53 evidence
 
-## Mitochondrial proteome
+The human MitoCoP workbook identifies the C1orf53 protein group and records immunoblot validation. Neither extraction series supplies a valid ratio. The gene-level functional category is unknown.
 
-In MitoCoP Table S1, protein-group row 174 contains Q5VUE5 and H7C0U6 (group 6964) from the C1orf53 locus. It is class 1 by subtractive proteomics, cluster 1 by spatial proteomics and marked as manually validated by Western blot. Gene-level row 153 assigns its functional category to “Unknown”. [Source](https://pmc-oa-opendata.s3.amazonaws.com/PMC8664129.1/mmc2.xlsx)
+- PMID:34800366 — “We classified >8,000 proteins in mitochondrial preparations of human cells and defined a mitochondrial high-confidence proteome of >1,100 proteins (MitoCoP).”
+- `interpro/panther/PTHR21037/inventories.tsv` — `MitoCoP Table S1	(A) All protein groups	174	C1orf53	Protein Group ID=6964	Protein IDs=Q5VUE5;H7C0U6	All gene names=C1orf53	MitoCoP=1	Manually validated MitoCoP components=1	Methods of manual validation=WB	Category=unreported	Carbonate: # valid ratios=0	Sonication: # valid ratios=0`
+- `interpro/panther/PTHR21037/inventories.tsv` — `MitoCoP Table S1	(B) MitoCoP (1,134 genes)	153	C1orf53	Protein Group IDs=6964	Simplified protein IDs=Q5VUE5	Gene name=C1orf53	MitoCoP=1	Mitochondrial ribosomes=unreported	Ribosome assembly & translation=unreported	Unknown=1`
 
-The Human Protein Atlas immunofluorescence entry for C1orf53 lists vesicles as its main location and aggresome as an additional location. The catalog does not resolve a mitochondrial subcompartment for this protein. [Source](https://www.proteinatlas.org/ENSG00000203724-C1orf53/subcellular)
+PANTHER 19.0 and the Pfam calls distinguish human C1orf53 from the human uL14m chain. There is no established molecular function for C1orf53.
 
-## Limits of the ribosomal assignment
-
-Human C1orf53 is 145 residues long and carries DUF5522 (PF17653, IPR040807). Human MRPL14 has the same precursor length and instead carries ribosomal uL14 (PF00238, IPR000218). Neither the human domain calls nor the 39S structures identify C1orf53 as a ribosomal subunit. [Source](https://www.uniprot.org/uniprotkb/Q5VUE5/entry)
-
-A Europe PMC title/abstract search for C1orf53 or “chromosome 1 open reading frame 53” returned one record, the endometrial cancer prognostic-index paper. A full-text search pairing C1orf53 or Q5VUE5 with mitochondrial or ribosomal terms also retrieved MitoCoP and an expression-network study. The checked papers support protein localization or expression associations and leave a direct substrate, partner-dependent activity and ribosomal incorporation unresolved. [Source](https://europepmc.org/search?query=C1orf53)
-
-MitoCoP Table S1 row 174 reports 55.2% mean sequence coverage and four valid ratios for subtractive proteomics, with a mean log2 purified/crude mitochondrial ratio of 1.18. The carbonate and sonication assays each returned zero valid ratios, leaving membrane association unresolved. Antibody HPA065352 produced vesicular staining in U2OS and aggresomal staining in HEK293. These measurements support distinct localization observations and leave the molecular function open. [MitoCoP Table S1](https://pmc-oa-opendata.s3.amazonaws.com/PMC8664129.1/mmc2.xlsx) · [Human Protein Atlas](https://www.proteinatlas.org/ENSG00000203724-C1orf53/subcellular)
+- `interpro/panther/PTHR21037/classification.tsv` — `PTHR19.0_human	HUMAN|HGNC=30003|UniProtKB=Q5VUE5	C1orf53	PTHR21037:SF2`
+- `interpro/panther/PTHR21037/sources.tsv` — `domain	Q5VUE5	PTHR21037:SF2	9606	C1orf53	PF17653;	IPR040807;	PTHR21037;PTHR21037:SF2;`
+- `interpro/panther/PTHR21037/sources.tsv` — `domain	Q6P1L8	PTHR21037:SF3	9606	MRPL14	PF00238;	IPR000218;IPR036853;	PTHR21037;PTHR21037:SF3;`

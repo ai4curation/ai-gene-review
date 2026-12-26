@@ -1,25 +1,34 @@
-# Two protein groups in PTHR21037
+# PTHR21037 family evidence
 
-## Tree and domain profiles
+PANTHER 19.0 separates both human and both sea-anemone representatives. The two human branches have different domain profiles.
 
-PANTHER 19.0 contains 54 leaves in two subfamilies. SF3 contains 32 animal uL14m leaves, including human MRPL14. SF2 contains 22 C1orf53-like sequences and includes the human DUF5522 protein. The reviewed UniProt roster has five MRPL14 orthologs and one C1orf53. [Source](https://www.pantherdb.org/panther/family.do?clsAccession=PTHR21037)
+- `interpro/panther/PTHR21037/classification.tsv` — `PTHR19.0_human	HUMAN|HGNC=30003|UniProtKB=Q5VUE5	C1orf53	PTHR21037:SF2`
+- `interpro/panther/PTHR21037/classification.tsv` — `PTHR19.0_human	HUMAN|HGNC=14279|UniProtKB=Q6P1L8	MRPL14	PTHR21037:SF3`
+- `interpro/panther/PTHR21037/classification.tsv` — `PTHR19.0_nematostella	NEMVE|EnsemblGenome=NEMVEDRAFT_v1g89018|UniProtKB=A7RPT1	NEMVEDRAFT_v1g89018	PTHR21037:SF3`
+- `interpro/panther/PTHR21037/classification.tsv` — `PTHR19.0_nematostella	NEMVE|EnsemblGenome=NEMVEDRAFT_v1g204089|UniProtKB=A7RYP4	NEMVEDRAFT_v1g204089	PTHR21037:SF2`
+- `interpro/panther/PTHR21037/sources.tsv` — `domain counts	PTHR21037:SF2	22	PF00238=0	PF17653=19`
+- `interpro/panther/PTHR21037/sources.tsv` — `domain counts	PTHR21037:SF3	32	PF00238=29	PF17653=0`
 
-Of the 32 SF3 tree accessions, 29 carry PF00238 in the current UniProt export. Of 22 SF2 accessions, 19 carry PF17653 and none carries PF00238. Some retired accessions have no current domain record. The sea anemone has separate PF00238 (A7RPT1) and PF17653 (A7RYP4) proteins. [Source](https://www.pantherdb.org/panther/family.do?clsAccession=PTHR21037)
+The mitochondrial IBD sits on the eumetazoan uL14m branch. It has three mammalian seeds. The human large-subunit structure and mammalian protein inventories support this placement.
 
-Human C1orf53 is 145 residues long and carries DUF5522 (PF17653, IPR040807). Human MRPL14 has the same precursor length and instead carries ribosomal uL14 (PF00238, IPR000218). Neither the human domain calls nor the 39S structures identify C1orf53 as a ribosomal subunit. [Source](https://www.ebi.ac.uk/interpro/entry/InterPro/IPR040807/)
+- `interpro/panther/PTHR21037/PTHR21037-paint.tsv` — `PTHR21037	PTN001077771	GO:0005739	C	IBD	false	RGD:1306240|UniProtKB:Q1JQ99|UniProtKB:Q6P1L8	taxon:6072	20260529`
+- PMID:9857009 — “To identify mammalian mitochondrial ribosomal proteins and their corresponding genes, we purified mature rat MRPs and determined 12 different N-terminal amino acid sequences.”
+- PMID:11279069 — “To elucidate the molecular basis of this compensation, we analyzed bovine mitoribosomal large subunit proteins; 31 proteins were identified including 15 newly identified proteins with their cDNA sequences from human and mouse.”
+- PMID:25278503 — “Using single-particle cryogenic electron microscopy, we have determined the structure of its large subunit to 3.4 angstrom resolution, revealing 48 proteins, 21 of which are specific to mitochondria.”
+- `human/MRPL14/MRPL14-bioinformatics/structure.tsv` — `protein	3j7y	Q6P1L8	L	31	145	115	ordered residues match canonical sequence by author number`
 
-MRPL14 Tyr61 maps to PANTHER column 69 and is Tyr in all 32 SF3 sequences. Human C1orf53 has Ala in that column. MRPL14 Arg118 maps to column 124, with Arg in 31 of 32 SF3 leaves and Ala in human C1orf53. Sequence correspondence across these two domain families does not establish equivalent rRNA or MALSU1 contacts. [Source](https://www.pantherdb.org/panther/family.do?clsAccession=PTHR21037)
+The human uL14m interfaces with 16S rRNA and with MALSU1 can be assigned to exact residues on deposited coordinates. The 16S-contact Tyr is conserved across SF3.
 
-## Ribosome and localization evidence
+- PMID:38769321 — “We present a 2.2 Å resolution structure of human mitoribosome together with validated mitoribosomal RNA (rRNA) modifications, including aminoacylated CP-tRNAVal.”
+- `human/MRPL14/MRPL14-bioinformatics/structure.tsv` — `contact	7qi4	16S mitochondrial rRNA Tyr61 OH	L	TYR61 OH (polymer 61)	A	U3049 OP1 (polymer 1376)	2.55 Å	2`
+- PMID:28892042 — “Here, we report the structures of two late-stage assembly intermediates of the human mitoribosomal large subunit (mt-LSU) isolated from a native pool within a human cell line and solved by cryo-EM to ∼3-Å resolution.”
+- PMID:28892042 — “The face of the 5-stranded β-sheet of MALSU1 packs perpendicularly against the terminal helix of uL14m, consistent with mutations known to disrupt binding between bacterial RsfS and uL1418 (Fig. 2B).”
+- `human/MRPL14/MRPL14-bioinformatics/structure.tsv` — `contact	5oom	Mitochondrial assembly of ribosomal large subunit protein 1 Arg118 NH1	L	ARG118 NH1 (polymer 118)	u	ASP200 OD2 (polymer 200)	3.34 Å	3`
+- `interpro/panther/PTHR21037/family.tsv` — `site	Q6P1L8	61	69	PTHR21037:SF3	32	Y:32`
+- `interpro/panther/PTHR21037/family.tsv` — `site	Q6P1L8	118	124	PTHR21037:SF3	32	P:1 R:31`
 
-Human MRPL14 is assigned to chain L in the 39S particle 3J7Y, the intact 55S mitoribosome 3J9M and the two late 39S assembly intermediates 5OOL and 5OOM. The UniProt precursor contains 145 residues; the mature chain begins at Ala31. [Source](https://www.rcsb.org/structure/3J7Y)
+Human mitochondrial proteomics identifies C1orf53 independently of the uL14m branch and leaves its molecular function open.
 
-Human MRPL14 chain L makes 46 residue-pair contacts within 4 Å of mitochondrial 16S rRNA in 7QI4. Tyr61 OH approaches the phosphate OP1 of U3049 at 2.55 Å. His52 also approaches two 12S rRNA nucleotides across the subunit interface, including A1505 at 3.60 Å. [Source](https://www.rcsb.org/structure/7QI4)
-
-The 5OOM assembly intermediate places the MRPL14 surface against MALSU1. Across 42 residue pairs within 4 Å, MRPL14 Arg118 NH1 contacts MALSU1 Asp200 OD2 at 3.34 Å and Gln142 NE2 contacts the backbone oxygen of MALSU1 Arg197 at 2.53 Å. [Source](https://www.rcsb.org/structure/5OOM)
-
-Bovine MRPL14 (Q1JQ99) has an experimental mitochondrial assignment from the large-subunit protein inventory in PMID:11279069. [Source](https://pubmed.ncbi.nlm.nih.gov/11279069/)
-
-Rat Mrpl14 (Q7M0E7, RGD:1306240) has an experimental mitochondrial assignment from N-terminal sequencing of purified mature rat mitochondrial ribosomal proteins in PMID:9857009. [Source](https://pubmed.ncbi.nlm.nih.gov/9857009/)
-
-In MitoCoP Table S1, protein-group row 174 contains Q5VUE5 and H7C0U6 (group 6964) from the C1orf53 locus. It is class 1 by subtractive proteomics, cluster 1 by spatial proteomics and marked as manually validated by Western blot. Gene-level row 153 assigns its functional category to “Unknown”. [Source](https://pmc-oa-opendata.s3.amazonaws.com/PMC8664129.1/mmc2.xlsx)
+- PMID:34800366 — “We classified >8,000 proteins in mitochondrial preparations of human cells and defined a mitochondrial high-confidence proteome of >1,100 proteins (MitoCoP).”
+- `interpro/panther/PTHR21037/inventories.tsv` — `MitoCoP Table S1	(A) All protein groups	174	C1orf53	Protein Group ID=6964	Protein IDs=Q5VUE5;H7C0U6	All gene names=C1orf53	MitoCoP=1	Manually validated MitoCoP components=1	Methods of manual validation=WB	Category=unreported	Carbonate: # valid ratios=0	Sonication: # valid ratios=0`
+- `interpro/panther/PTHR21037/inventories.tsv` — `MitoCoP Table S1	(B) MitoCoP (1,134 genes)	153	C1orf53	Protein Group IDs=6964	Simplified protein IDs=Q5VUE5	Gene name=C1orf53	MitoCoP=1	Mitochondrial ribosomes=unreported	Ribosome assembly & translation=unreported	Unknown=1`
