@@ -279,3 +279,10 @@ the abstracts of these papers do not name the gene. The disease side also report
 against simple haploinsufficiency (many loss-of-function alleles in gnomAD, including stop codons
 flanking codon 245). These are leads for a future revision of this review, not evidence used in
 it.
+
+Later (2026-12-26): the disease entry no longer labels the gene-disease relation as causative,
+by decision of its maintainers: one unreplicated family, clear lenses in knockout rats, and
+loss-of-function alleles in the general population. The description in this review was reworded
+to match ("in a single family, not yet replicated ... segregates with"). No annotation verdict
+depends on the disease link. The first core function again lists plasma membrane beside
+basolateral plasma membrane, because the carrier is apical in choroid plexus.
