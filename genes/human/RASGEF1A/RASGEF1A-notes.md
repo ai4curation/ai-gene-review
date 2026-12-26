@@ -87,3 +87,10 @@ This row-rework batch applies cmungall's option-C small-GTPase ruling to the don
 ## 2026-12-06 - Small-GTPase BP cleanup
 
 The follow-up human cleanup applies the same verdict to Q8N9B8 itself. `GO:0007264`, `GO:0007265`, and `GO:0046579` are all left `UNDECIDED`; the GEF activity is retained, but no cellular experiment has resolved whether the physiological substrate is Rap2 or Ras or named a replacement downstream BP.
+
+## 2026-12-25 — Human substrate and process evidence
+
+- The cellular Ras readout and the migration phenotype were separate experiments. The paper finding records the positive cellular Ras readout. The GEF activity row records biochemical exchange, and the non-core migration row records cell motility. [PMID:17121879, Fig. 2D, “Consistently, exogenous RASGEF1A expression increased the activity of Ras.”] [PMID:17121879, Fig. 4, “Interestingly, COS7 cells expressing exogenous RASGEF1A showed enhanced cellular motility in Transwell and wound-healing assays.”]
+- The RAP2A input on the purified-protein IDA applies to that assay. It leaves the endogenous substrate open. [PMID:19645719, Fig. 1A, “Using purified RasGEF1A and RasGEF1B proteins, as well as Ras family proteins, we established that RasGEF1A and RasGEF1B function as very specific exchange factors for Rap2, a member of the Rap subfamily of Ras-like G-proteins.”]
+
+The three human family-level process rows are marked over-annotated. The proposed mechanistic link between Ras activation and cell migration remains an open question.
