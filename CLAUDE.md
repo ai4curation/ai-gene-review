@@ -943,6 +943,14 @@ behind it instead. Only `DR   InterPro`/`DR   PANTHER` lines, cited for an
 ACCEPT or NEW row or a core function, warn (`uniprot_quote_dr_family_only`);
 they remain fair support for family membership.
 
+**Quoting an InterPro2GO or PANTHER/PAINT mapping line is optional** (maintainer
+ruling, 2026-12-26). For an automated annotation, `supported_by` may quote the
+InterPro2GO or PANTHER/PAINT line that produced the row, but does not have to.
+Reviewers must not block a PR because such a quote is present or because it is absent.
+This covers only those two kinds of mapping line, not ARBA rules, keyword2GO or other
+mappings. The other quote rules here still apply, as does the `GENE-phylo.yaml` quote needed to
+overrule an IBA.
+
 **A claim with only labels behind it is an error.** A claim whose **every**
 `supported_by` quote is a label or an unvetted prediction (an annotation row
 other than ND, or a core function) is an **error**

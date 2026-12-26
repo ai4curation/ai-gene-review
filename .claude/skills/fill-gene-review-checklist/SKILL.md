@@ -78,7 +78,9 @@ uv tool install 'linkml-checklist-validator>=0.1.0,<0.2'   # PyPI release; provi
   is only the cited paper's (or Reactome event's) title; `action_matches_reason`
   fails if, say, an ACCEPT's reason argues the term is too general. A row whose
   quotes all come from a source other than its own `original_reference_id` fails
-  `decision_has_evidence` unless the reason explains why.
+  `decision_has_evidence` unless the reason explains why. The InterPro2GO or
+  PANTHER/PAINT mapping line behind an automated row is optional: do not fail a row
+  for quoting it or for leaving it out.
 - `new_annotation_reviews`: one entry per `NEW` row, for the CLAUDE.md bar (the
   gene does the work, comparators checked with a query shown able to return a
   positive, parents and GO-CAMs read, no redundancy). `{}` when there are none.
