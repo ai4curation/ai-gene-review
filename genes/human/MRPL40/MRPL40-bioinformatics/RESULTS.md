@@ -55,3 +55,5 @@ done
 python "$dir/tables.py" --baltz /tmp/baltz.xls --mitocop /tmp/mitocop.xlsx > "$outdir/tables.tsv"
 diff -u "$dir/tables.tsv" "$outdir/tables.tsv"
 ```
+
+The MitoCarta3.0 human inventory assigns MRPL40 to the mitochondrial matrix. The workbook row lists its experimental and computational evidence. To reproduce [mitocarta.tsv](mitocarta.tsv), run the gene-local mitocarta.py with xlrd and the [original human workbook](https://sites.broadinstitute.org/files/mitocarta/files/documents/human.mitocarta3.0.xls) as its sole argument. The first output line records the workbook SHA-256 digest.
