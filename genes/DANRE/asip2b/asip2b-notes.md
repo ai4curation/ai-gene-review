@@ -21,3 +21,14 @@
   - `MARK_AS_OVER_ANNOTATED`: `2` (`GO:0043473` x2 morpholino IMPs whose white-background aggregation defect was not reproduced in germline CRISPR knockouts)
   - `REMOVE`: `2` (`GO:0008343` PAINT IBA; `GO:2000253` PAINT IBA)
   - `NEW`: `2` (`GO:0048019` `receptor antagonist activity` `IDA`; `GO:0031782` `type 4 melanocortin receptor binding` `IDA` from `PMID:20980662` / ref `[36]` in `PMID:31178320`)
+
+## Re-review of REMOVE / MARK_AS_OVER_ANNOTATED calls (2026-12-26)
+
+Part of a sweep over the DANRE reviews with the most REMOVE and MARK_AS_OVER_ANNOTATED actions, re-checking each call against the primary sources.
+
+All four calls upheld; two reasons made more precise and the description corrected.
+
+- The two feeding REMOVE rows (GO:0008343 adult feeding behavior, GO:2000253 positive regulation of feeding behavior) rest on PMID:31178320, whose food-consumption assays were all done on **8 dpf larvae** (paramecia counts, Figure 1J; the AgRP1-neuron ablation comparison is likewise at 8 dpf). The paper mentions adults only for transgenic lines and skull imaging. The review's `description` claimed the knockout shows asip2b is dispensable for "larval and adult feeding behavior"; corrected to larval.
+- The removals still stand, but for the reasons now written: ZFIN's own experimental NOT row on the parent term (GO:0007631, IMP, PMID:31178320) plus the tree, where the GO:0008343 seeds are two rodent genes at 25% identity sitting in a Murinae clade seven steps below the PAINT node with asip2b outside it, and the GO:2000253 seed nearest asip2b is agrpa, the paralog that kept the orexigenic function. A null result in larvae is weak evidence on its own, so it is not what carries the call.
+- Both CONFIRMED/DELETE_ROW source defects keep their confidence, which rests on the PAINT tree structure and the resource's own negative row rather than on the null result, but their explanations now state the age at which feeding was measured.
+- The two GO:0043473 pigmentation MARK rows are upheld as written: germline knockouts aggregate melanosomes normally on a white background and AgRP2-cell ablation leaves background adaptation intact, while knockouts do show larger pigment coverage after prolonged black-background exposure, so the term survives but the morphant white-background claim does not.
