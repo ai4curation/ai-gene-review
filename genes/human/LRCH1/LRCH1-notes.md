@@ -108,3 +108,69 @@ Open questions include whether LRCH1 regulates DOCK7 nucleotide-exchange activit
 whether the LAT and DOCK8 mechanisms share an endogenous membrane-recruitment step,
 how the LRR and CH regions contribute independently, and which immune-cell contexts
 operate in unmanipulated human tissue.
+
+## Re-review, 2026-12-25
+
+Second pass over every `existing_annotations` row, against the row's own evidence.
+
+**Cytoplasm (three rows).** The IBA (`is_active_in`), the UniProt vocabulary IEA and
+the IMP from the focused study were all previously ACCEPTed and are now
+`KEEP_AS_NON_CORE`, and `core_functions.locations` no longer names cytoplasm. In a
+eukaryote `GO:0005737` subsumes every organelle, so it cannot say where the activity
+happens. None of the three rows can be refined either: the IBA and the IEA are
+propagated and stop at cytoplasm by construction, and the IMP rests on a
+mutant-phenotype migration study, not on a fractionation or a resolved imaging call.
+UniProt itself goes no further — `SUBCELLULAR LOCATION: Cytoplasm` with
+PubMed:28028151 as its only evidence — so no `NEW` cytosol row is proposed. If someone
+later shows diffuse cytosolic distribution or recovers LRCH1 in a high-speed
+supernatant, `GO:0005829` becomes addable on evidence of its own.
+
+**Bare protein binding (eight rows).** All eight are now `REMOVE`, migrating the
+legacy `MARK_AS_OVER_ANNOTATED` and `KEEP_AS_NON_CORE` verdicts to the
+protein-binding policy. None of the interactions is doubted — DOCK8 is reported by
+five independent datasets and DOCK7 by four, including a focused co-IP
+[PMID:29467281, "Although other LRCH family members such as LRCH1 were identified in
+the MYO6 and DOCK7 BioID data sets, no interaction between LRCH1 and MYO6 was
+observed, although LRCH1 did co‐immunoprecipitate DOCK7"]. `GO:0005515` is removed
+because it names neither partner nor consequence, and no screen row carries evidence
+for a more specific term of its own. The ninth row, the focused PMID:28028151 one,
+stays `MODIFY` to `GO:1990624`, now with its supporting quotes attached.
+
+**`GO:0034260` negative regulation of GTPase activity (IDA).** The previous review
+MODIFYed this to the molecular function `GO:1990624`, switching aspect and qualifier.
+Changed to `GO:2001107` negative regulation of Rho guanyl-nucleotide exchange factor
+activity, which keeps the row in biological process with `involved_in` and states what
+was actually measured. `GO:0034260` negatively regulates `GO:0003924` GTPase activity
+and is a child of `GO:0051346` negative regulation of hydrolase activity, i.e. reduced
+GTP hydrolysis; LRCH1 does the opposite half of the cycle, blocking exchange
+[PMID:28028151, "Next, we identified that LRCH1 competes with Cdc42 for binding to the
+catalytic DHR-2 domain of DOCK8 and restricts the GEF activity of DOCK8."].
+`GO:2001107` is a sibling under `GO:0043087` regulation of GTPase activity, so the
+correction is lateral, not a refinement. UniProt's own curated text agrees with the
+mechanism and not with its own term choice
+[file:human/LRCH1/LRCH1-uniprot.txt, "Acts as a negative regulator of GTPase CDC42 by
+sequestering CDC42-guanine exchange factor DOCK8."], which is recorded as a
+`WRONG_TERM` source defect at `PROBABLE` — not `CONFIRMED`, because `GO:0043087` has
+long been used loosely for the GTPase cycle as a whole and the choice may have been
+deliberate shorthand.
+
+**IBA rows (tree read).** `just phylo human LRCH1` was run against PANTHER 19.0.
+PAINT node PTN002699694 is the LRCH1 orthologue group at Euteleostomi, 13 leaves in 13
+species and a single subfamily; LRCH1 sits 8 steps below it across no duplication,
+no horizontal transfer and no PAINT loss, and is itself a seed, which is the expected
+marker of experimental grounding on the target rather than circularity. For the two
+process rows the mouse seed is a one-to-one orthologue at 95% identity. The seeds do
+not bracket the node — both are mammalian, with an MRCA at Euarchontoglires five steps
+below it — so the vertebrate-wide extent of the T-cell role is asserted rather than
+observed. That caveat is recorded in the family review and not acted on: T cells,
+chemokines and DOCK8 are present throughout Euteleostomi, and no group member has been
+shown to have lost the function. Both process IBAs stay `ACCEPT`.
+
+**No new process terms proposed.** The LAT, NK-cell and microglial work was
+re-examined and still does not meet the bar. PMID:32727906's mechanism is mouse, its
+human result is engineered CAR T cells in vitro, and the cache is abstract-only;
+PMID:32173150 is NK-92 with a bounded primary-cell cytokine result; PMID:32631435 is
+rat microglia. These remain knowledge gaps and suggested questions.
+
+**Nothing new in the literature.** A PubMed re-check found no functional LRCH1 paper
+beyond those already cited.
