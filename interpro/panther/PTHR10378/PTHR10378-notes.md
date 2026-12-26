@@ -1,0 +1,5 @@
+# PTHR10378 family research
+
+Release 19.0 contains 272 leaves, 85 species and 22 subfamilies. Human LDB1 and LDB2 map to SF7 and SF8, respectively. Both interact with LIM partners, and the homologous plant adaptor has an experimentally distinct binding partner. [Human CLIM cloning](https://pubmed.ncbi.nlm.nih.gov/10083735/), [fly Chip](https://pubmed.ncbi.nlm.nih.gov/10751171/), [Arabidopsis SEUSS and LEUNIG](https://pubmed.ncbi.nlm.nih.gov/15277686/).
+
+The six PAINT assertions include five gains at the eukaryotic root and one neural-development gain at Eumetazoa. The broad coregulator term is the only root assertion whose supplied seeds bracket the root. Plant biochemical and genetic data independently corroborate the repressive machinery; positive regulation and universal nuclear localization are less closely placed. In particular, do not infer erythroid enhancer wiring, endothelial DLL4 regulation or a plant floral target from the broad IBD. [Erythroid contact maps](https://pubmed.ncbi.nlm.nih.gov/39721581/), [human endothelial cells](https://pubmed.ncbi.nlm.nih.gov/28946938/), [SEUSS genetics](https://pubmed.ncbi.nlm.nih.gov/11782418/).

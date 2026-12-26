@@ -1,0 +1,7 @@
+# PP_2821 (Q88J28)
+
+The KT2440 genome sequence identifies a 134-residue protein. A predicted cleavable signal peptide and a periplasmic binding protein-like fold support delivery to the periplasm. The substrate and physiological role of the mature protein remain unknown. [UniProt](https://www.uniprot.org/uniprotkb/Q88J28/entry) · [Locus and mature-chain comparisons](PP_2821-bioinformatics/RESULTS.md)
+
+A Europe PMC search for PP_2821, Q88J28 or AAN68429 together with putida or KT2440 returned no records on 2026-12-20. Broader searches for KT2440 phosphate transport identified the two Pst systems. Asin-Garcia et al. examined PP_2656–PP_2659 and PP_5326–PP_5329. Wu et al. demonstrated defective phosphate uptake after pstSC disruption in a different strain, PRS2000. Neither study measured binding by PP_2821 or identified it as a Pst subunit. [KT2440 phosphate transporter study](https://doi.org/10.1186/s12934-022-01883-5) · [PRS2000 PstSC study](https://doi.org/10.1016/S1389-1723(99)80031-0)
+
+The COG0226 assignment warrants considering phosphate. The short local matches to the two KT2440 PstS proteins do not establish a shared ligand. No binding measurement or transporter partner was identified for PP_2821. The Pst module therefore has no supported PP_2821 step. [Sequence comparisons](PP_2821-bioinformatics/RESULTS.md) · [KT2440 Pst module](../../../modules/bacterial_pst_phosphate_uptake.yaml)

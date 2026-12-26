@@ -183,9 +183,9 @@ The 84 in the last two groups are triaged in `triage.yaml` under `class_term_tri
 
 | verdict | entries | pairs |
 |---|---|---|
-| WRONG_REACTION | 25 | 31 |
+| WRONG_REACTION | 26 | 32 |
 | WRONG_COFACTOR | 2 | 2 |
-| CHECK | 14 | 16 |
+| CHECK | 13 | 15 |
 | ACCEPTABLE | 21 | 35 |
 
 FEEDBACK.md lists the non-acceptable ones in a section of their own. Most wrong-class
@@ -207,15 +207,21 @@ The acceptable ones are mostly artifacts of EC cross-referencing:
   4.1.2 to 2.5.1, so their older class terms no longer contain the model's EC;
 - some models carry a second activity their EC list omits.
 
-The CHECK entries need family knowledge. The largest is TIGR01879.1 (93458 RefSeq hits),
-a hydantoinase/carbamoylase family amidase with a linear-amidine hydrolase term that is
-right only for its allantoate amidohydrolase members.
+The CHECK entries need family knowledge. The largest, TIGR01879.1 (93458 RefSeq hits), a
+hydantoinase/carbamoylase family amidase with a linear-amidine hydrolase term, was checked
+by scoring reviewed UniProt entries against the model (`tigr01879_scan.py`, with the
+cutoff check's scoring: both the sequence and the domain score must reach the TC). Its trusted
+members include N-carbamoyl-L-amino-acid hydrolases (5 of 5) and ureidoglycolate
+amidohydrolases (2 of 2), which hydrolyse linear amides, beside the allantoate
+amidohydrolases (6 of 6). The term is right only for the last, so the entry is now
+WRONG_REACTION, with the carbon-nitrogen (not peptide) hydrolase class as the better term.
 
 ## What this does not establish
 
 - **Names, not literature.** Verdicts are judged from product names and GO definitions,
   not from literature or the models' seed proteins. Each row is a proposal for NCBIfam
-  curators.
+  curators. The one exception is TIGR01879.1, whose verdict rests on scoring reviewed
+  UniProt members against the model.
 - **Not every pair was triaged by hand.** The 32 `broader` and `broad_class` pairs and
   the 2652 `consistent` pairs were not. A `consistent` pair can still hide an error, as
   PurT's NF006766.0 does: its wrong term falls under its partial EC `2.1.2.-`. A model
@@ -256,7 +262,12 @@ right only for its allantoate amidohydrolase members.
 ```
 uv run python projects/ENZYME_SPECIFICITY/ncbifam-metadata/check_release_table.py   # about 1 minute cold, 20 s warm
 uv run python projects/ENZYME_SPECIFICITY/ncbifam-metadata/render_feedback.py
+uv run python projects/ENZYME_SPECIFICITY/ncbifam-metadata/tigr01879_scan.py        # needs UniProt
 ```
+
+`tigr01879_scan.py` fetches the release table and the TIGR01879.1 model into
+`.cache/ncbifam/` itself and queries the UniProt REST API, so its counts follow
+UniProt's reviewed set; `tigr01879_scan.yaml` records the release and retrieval date.
 
 The first script needs the NCBIfam release table (fetched by the cutoff check into
 `.cache/ncbifam/`), QuickGO on first run, and the semsql GO database at

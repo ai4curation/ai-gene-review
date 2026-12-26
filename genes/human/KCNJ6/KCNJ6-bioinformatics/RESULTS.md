@@ -127,3 +127,9 @@ expression in a rare adipose-lineage population that bulk data would miss, which
 unverified single-cell figures address. The IMPC result shows that losing GIRK2 does not change body
 composition in mice, but the disease alleles are gain of function, so the null is not a model of
 them and this is weak evidence either way.
+
+Two limits of these data. GTEx bulk tissue is adult, so it says nothing about expression during
+adipogenesis or in preadipocytes, which is a separate blind spot from the rare-population one. And
+the `smallest_p_values` list in the JSON output includes `p = 0.0` entries for histopathology
+parameters (adrenal gland, brain, epididymis); those are placeholders for categorical calls, not
+continuous p-values, and nothing above relies on them.

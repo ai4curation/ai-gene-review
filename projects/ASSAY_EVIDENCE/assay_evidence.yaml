@@ -1,0 +1,250 @@
+id: https://w3id.org/ai4curation/ai-gene-review/assay_evidence
+name: assay_evidence
+title: Assay evidence (pilot)
+description: >-
+  Pilot schema for recording the assay behind a claim about a gene product: the
+  methods, the experimental system, what was perturbed, what was read out, and
+  whether the design can attribute the readout to this gene product rather than
+  to others that change with it. Project-local; not yet part of gene_review.yaml.
+  See projects/ASSAY_EVIDENCE.md.
+license: CC0
+version: 0.1.0
+prefixes:
+  linkml: https://w3id.org/linkml/
+  assay_evidence: https://w3id.org/ai4curation/ai-gene-review/assay_evidence/
+  ECO: http://purl.obolibrary.org/obo/ECO_
+  GO: http://purl.obolibrary.org/obo/GO_
+  PMID: http://identifiers.org/pubmed/
+  UniProtKB: http://identifiers.org/uniprot/
+default_prefix: assay_evidence
+default_range: string
+imports:
+  - linkml:types
+
+classes:
+  AssayEvidenceCollection:
+    tree_root: true
+    description: A set of assay records, for example the worked examples of the pilot.
+    attributes:
+      records:
+        description: The assay records.
+        range: AssayRecord
+        multivalued: true
+        inlined_as_list: true
+        required: true
+
+  AssayRecord:
+    description: >-
+      One experimental design from one reference, recorded once and judged against
+      the claims it is cited for. A paper with several independent designs gets
+      several records.
+    attributes:
+      id:
+        identifier: true
+        description: Local identifier, e.g. PMID_16374543-fractionation.
+      reference_id:
+        required: true
+        description: The publication the design comes from, as a CURIE (PMID:...).
+      evidence_depth:
+        range: EvidenceDepthEnum
+        required: true
+        description: >-
+          What the recorder read. A design read only from an abstract is recorded
+          with what the abstract states; unstated controls are not assumed.
+      methods:
+        range: OntologyTerm
+        multivalued: true
+        inlined_as_list: true
+        required: true
+        description: Assay methods as ECO terms, looked up rather than written from memory.
+      system:
+        description: Where the assay was run.
+        range: AssaySystem
+        inlined: true
+        required: true
+      perturbations:
+        range: Perturbation
+        multivalued: true
+        inlined_as_list: true
+        required: true
+        description: >-
+          Everything the design varies. A design that only watches an untouched
+          system after a stimulus records the stimulus with kind STIMULUS and no
+          gene-directed perturbation.
+      readouts:
+        range: Readout
+        multivalued: true
+        inlined_as_list: true
+        required: true
+      attribution:
+        range: Attribution
+        inlined: true
+        required: true
+      claims:
+        range: ClaimVerdict
+        multivalued: true
+        inlined_as_list: true
+        description: What the design can and cannot support, one claim per entry.
+      supported_by:
+        range: SupportingText
+        multivalued: true
+        inlined_as_list: true
+        description: Verbatim quotes from the reference that establish the design.
+
+  OntologyTerm:
+    description: An ontology class cited by CURIE and label.
+    attributes:
+      id:
+        required: true
+      label:
+        required: true
+
+  AssaySystem:
+    description: The biological material the assay runs in.
+    attributes:
+      kind:
+        range: SystemKindEnum
+        required: true
+      description:
+        required: true
+        description: Cell line, organism, or reaction set-up as the paper states it.
+
+  Perturbation:
+    description: Something the design changes, so that a difference in readout can be traced to it.
+    attributes:
+      kind:
+        range: PerturbationKindEnum
+        required: true
+      targets:
+        multivalued: true
+        description: >-
+          Gene products the perturbation acts on (UniProtKB CURIEs or symbols).
+          Empty for a stimulus such as a drug that acts on no named gene product.
+      selective:
+        range: boolean
+        description: >-
+          True if the perturbation hits only the listed targets among the gene
+          products that could produce the readout. A pan-caspase or DEVD inhibitor
+          is not selective between caspase-3 and caspase-7.
+      description:
+        required: true
+
+  Readout:
+    description: What is measured.
+    attributes:
+      description:
+        required: true
+      readout_class:
+        description: >-
+          Key into projects/ASSAY_TO_FUNCTION/readout_catalog.yaml, when one fits
+          (e.g. APOPTOSIS_CASPASE).
+      proximity:
+        range: ProximityEnum
+      convergence:
+        range: ConvergenceEnum
+
+  Attribution:
+    description: >-
+      Whether the design can assign the readout to this gene product rather than
+      to others that change with it. Judged per gene product of interest.
+    attributes:
+      gene_product:
+        required: true
+        description: The gene product whose role is being attributed.
+      status:
+        range: AttributionStatusEnum
+        required: true
+      co_varying:
+        multivalued: true
+        description: >-
+          Other gene products active in the same place and time that could produce
+          the same readout and that the design does not separate.
+      basis:
+        required: true
+        description: Why the status holds, in terms of the perturbations and readouts above.
+
+  ClaimVerdict:
+    description: A claim the design is or might be cited for, with whether the design can show it.
+    attributes:
+      claim:
+        required: true
+      verdict:
+        range: ClaimVerdictEnum
+        required: true
+      reason:
+        required: true
+
+  SupportingText:
+    description: A verbatim quote from a reference.
+    attributes:
+      reference_id:
+        required: true
+      supporting_text:
+        required: true
+
+enums:
+  EvidenceDepthEnum:
+    permissible_values:
+      ABSTRACT_ONLY:
+      FULL_TEXT:
+      FIGURES_AND_METHODS:
+        description: Full text including figure panels and methods were read.
+
+  SystemKindEnum:
+    permissible_values:
+      PURIFIED_COMPONENTS:
+        description: Reconstituted in vitro from purified proteins.
+      CELL_EXTRACT:
+      CELL_LINE:
+      PRIMARY_CELLS:
+      HETEROLOGOUS_EXPRESSION:
+        description: The gene product expressed in a cell type that does not normally make it.
+      ORGANISM:
+
+  PerturbationKindEnum:
+    permissible_values:
+      STIMULUS:
+        description: A treatment applied to the system, not directed at a gene product.
+      KNOCKOUT:
+      KNOCKDOWN:
+      POINT_MUTANT:
+      CHIMERA:
+      DOMAIN_DELETION:
+      INHIBITOR:
+      OVEREXPRESSION:
+      RECONSTITUTION:
+        description: Adding back a defined component, e.g. a purified enzyme to a purified substrate.
+
+  ProximityEnum:
+    description: ASSAY_TO_FUNCTION proximity axis.
+    permissible_values:
+      MOLECULAR:
+        description: The readout measures the gene product's own activity or binding.
+      PHENOTYPIC:
+        description: The readout measures a downstream cellular state.
+
+  ConvergenceEnum:
+    description: ASSAY_TO_FUNCTION convergence axis.
+    permissible_values:
+      LOW:
+      HIGH:
+        description: A hub readout that many upstream inputs move.
+
+  AttributionStatusEnum:
+    permissible_values:
+      RESOLVED:
+        description: The design separates this gene product from every co-varying alternative.
+      PARTIAL:
+        description: Some alternatives are separated, or separation is shown in one system only.
+      UNRESOLVED:
+        description: At least one co-varying gene product could produce the same readout.
+      NOT_APPLICABLE:
+        description: Only one candidate gene product could produce the readout.
+
+  ClaimVerdictEnum:
+    permissible_values:
+      SUPPORTED:
+      NOT_SUPPORTED:
+        description: The design cannot show the claim, whether or not the claim is true.
+      NOT_ASSESSABLE:
+        description: Depends on a part of the design the recorder could not see.

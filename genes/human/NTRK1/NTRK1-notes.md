@@ -26,3 +26,7 @@ GOA/UniProt literature directly.
   electronic transfer through rat Ntrk1, not from NTRK1 ligand biology. It was
   removed rather than generalized because TrkA is a neurotrophin receptor, not
   a GPI-linked ephrin receptor.
+
+## 2026-12-20 · The Ras assay in TrkAI and TrkAIII cells
+
+Tacconelli et al. compared NGF-responsive TrkAI with TrkAIII and Trk-T3 in SH-SY5Y neuroblastoma cells. Figure 4C measured Ras-GTP by Ras-binding-domain pull-down. NGF increased the signal only in TrkAI cells. NGF increased ERK1/2 phosphorylation in the TrkAI transfectants in Figure 4D. In Figure 4E NGF induced neurite formation in the TrkAI transfectants. The authors describe Figure 4C with “In a Ras binding domain pull-down assay” and NGF in Figure 4D as treatment “which induced relatively high-level p44/p42 Erk phosphorylation in TrkAI transfectants”. The biochemical distinction matters for GO:0043547 because the pull-down measured the active Ras pool, whereas the molecular activity of a GTPase is hydrolysis. [Tacconelli et al., results accompanying Figure 4C–E](https://www.cell.com/article/S1535610804002715/pdf#page=6)

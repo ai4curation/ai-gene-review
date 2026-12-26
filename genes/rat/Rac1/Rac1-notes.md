@@ -24,6 +24,10 @@
 - PMID:20696765 abstract/title say human glioma cells; RGD/UniProt annotate rat. Protein is
   identical, claims are true for Rac1, but the taxon of the experiment should be checked; raised
   as a suggested question rather than as a defect because the full text is not available.
-- Developmental/organismal ISO phenotype rows from MGI marked over-annotated (downstream
-  consequences of Rac1 loss); cytoskeletal/migratory ones kept as non-core.
+- The MGI differentiation assignment retains the upstream dopaminergic precursor phenotype. The agrin/MuSK observation describes a separate muscle context. See the donor evidence below.
+
 - No NEW rows proposed: the core terms are already present in GOA.
+
+## 2026-12-20 · Mouse donor experiments
+
+MGI's small-GTPase IDAs on mouse Rac1 (P63001) include TIAM1-dependent activation and FRMD7-mediated release from RhoGDI. The latter study reports that FRMD7 “specifically initiates Rac1 signaling in mouse neuroblastoma cell line (neuro-2a)”. The Rac-family rows include experiments on agrin/MuSK signaling in muscle and Wnt5a in ventral midbrain precursors. In the latter, “Rac1 inhibitors blocked the Wnt5a-induced DA neuron differentiation of ventral midbrain (VM) precursor cultures”. That result supports retaining the donor's differentiation phenotype as a context-specific process on rat Rac1. [Mouse donor annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=P63001&goId=GO%3A0016601%2CGO%3A0007264&goUsage=exact) · [TIAM1](https://pubmed.ncbi.nlm.nih.gov/12525493/) · [FRMD7](https://pubmed.ncbi.nlm.nih.gov/23967341/) · [Agrin study](https://pubmed.ncbi.nlm.nih.gov/14622576/) · [Wnt5a study](https://pubmed.ncbi.nlm.nih.gov/18953410/)

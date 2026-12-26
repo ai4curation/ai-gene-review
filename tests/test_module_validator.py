@@ -130,11 +130,15 @@ def test_iter_typed_go_terms_finds_only_known_branch_slots():
             ],
         }
     }
-    found = [(t.path, t.curie, t.constraint.root_id) for t in iter_typed_go_terms(doc)]
+    found = [(t.path, t.curie, t.constraint.root_ids) for t in iter_typed_go_terms(doc)]
     assert found == [
-        ("$.module.annotons[0].function.term", "GO:2", "GO:0003674"),
-        ("$.module.annotons[0].processes[0].term", "GO:3", "GO:0008150"),
-        ("$.module.annotons[0].locations[0].term", "GO:4", "GO:0110165"),
+        ("$.module.annotons[0].function.term", "GO:2", ("GO:0003674",)),
+        ("$.module.annotons[0].processes[0].term", "GO:3", ("GO:0008150",)),
+        (
+            "$.module.annotons[0].locations[0].term",
+            "GO:4",
+            ("GO:0110165", "GO:0044423"),
+        ),
     ]
 
 
@@ -694,6 +698,41 @@ def test_validate_go_branches_flags_wrong_known_slot_branch():
     assert len(errors) == 1
     assert "molecular function" in errors[0]
     assert "GO:0008150" in errors[0]
+
+
+# Toy subClassOf ancestry: virion membrane sits under virion component
+# (GO:0044423), outside cellular anatomical entity (GO:0110165).
+_CC_ANCESTORS = {
+    "GO:0005634": {"GO:0110165", "GO:0005575"},
+    "GO:0055036": {"GO:0044423", "GO:0005575"},
+    "GO:0032991": {"GO:0005575"},
+}
+
+
+def _cc_resolver(curie, root):
+    return "ok" if root in _CC_ANCESTORS[curie] else "not_in_branch"
+
+
+@pytest.mark.parametrize(
+    "curie,label,ok",
+    [
+        ("GO:0005634", "nucleus", True),
+        ("GO:0055036", "virion membrane", True),
+        ("GO:0032991", "protein-containing complex", False),
+    ],
+)
+def test_validate_go_branches_locations_allow_virion_component(curie, label, ok):
+    """GORULE:0000061: locations take GO:0110165 or GO:0044423, not complexes."""
+    doc = {"locations": [{"term": {"id": curie, "label": label}}]}
+    errors, warnings = validate_go_branches(
+        list(iter_typed_go_terms(doc)), _cc_resolver
+    )
+    assert warnings == []
+    if ok:
+        assert errors == []
+    else:
+        assert len(errors) == 1
+        assert "GO:0110165 or GO:0044423" in errors[0]
 
 
 def test_validate_go_branches_ignores_generic_concepts():

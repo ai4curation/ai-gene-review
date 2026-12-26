@@ -112,7 +112,8 @@ def test_multiple_assignments_are_separate_from_gene_membership(identity_dataset
         {'module_id': '1', 'name': 'Zur-1', 'regulator_expression': expression,
          'regulator_tokens': regulator_tokens(expression), 'members': []},
         {'module_id': '2', 'name': 'Zur-2', 'regulator_tokens': ['Zur'], 'members': []},
-        {'module_id': '3', 'name': 'stress', 'regulator_tokens': [],
+        {'module_id': '3', 'name': 'stress', 'regulator_expression': None, 'regulator_tokens': [],
+         'threshold': .1, 'evidence_basis': 'expression_association_only', 'assay_records': [],
          'members': [{'locus': 'PP_0001', 'weight': -.4}]},
     ]
     client = IModulonDBClient(tmp_path / 'cache')

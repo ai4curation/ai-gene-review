@@ -52,3 +52,15 @@ The BioPlex-style and HuRI binary-interactome annotations are high-throughput in
 - Core-associated: binding to PSD-95-family scaffolds through the C-terminal PDZ-binding motif and SALM3-dependent PSD-95 clustering.
 - Context-specific non-neuronal role: human monocyte/macrophage migration and elongation through a 14-3-3/NCK1/Rac1 actin-remodeling pathway.
 - Do not transfer: SALM1/LRFN2 or SALM2/LRFN1 glutamate-receptor binding/organization; SALM4/LRFN3 negative cis regulation; SALM4/5 homophilic trans adhesion.
+
+## Re-review 2026-12-22 (PTHR45842 family pass)
+
+Re-review: the two high-throughput GO:0005515 rows (PMID:25416956, PMID:32296183)
+carried MARK_AS_OVER_ANNOTATED, which the protein-binding policy excludes for GO:0005515
+by name, and are now REMOVE; the interactions themselves are not contested. The LAR-RPTP
+row keeps its MODIFY to GO:0050839. Nothing else changed: the six IBA rows on
+PTN002911882 are a single-subfamily Mammalia node seeded by the one-to-one mouse ortholog
+[`file:human/LRFN4/LRFN4-phylo.yaml`], and the MODIFYs to the signed children
+(GO:0160036, GO:1905608) match the induction experiments
+[PMID:20410109 "We found that expression of the SALM family proteins SALM3 and SALM5 in nonneural and neural cells induces both excitatory and inhibitory presynaptic differentiation in contacting axons."].
+GOA and UniProt verified current (29 rows).

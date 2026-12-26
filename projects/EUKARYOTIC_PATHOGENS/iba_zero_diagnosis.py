@@ -22,8 +22,10 @@ PANTHER_RELEASE = "19.0"
 PAINT_SNAPSHOT = "2026-08-28"
 GO_RELEASE = "2026-08-05"
 
+# PANTHER 19.0 (the pinned release) is served from the archive host since 20.0;
+# keep in step with ai_gene_review.etl.panther_families.PANTHER_API_ROOT.
 PANTHER_SUPPORTED_GENOMES_URL = (
-    "https://pantherdb.org/services/oai/pantherdb/supportedgenomes"
+    "https://archive.pantherdb.org/services/oai/pantherdb/supportedgenomes"
 )
 PANTHER_SEQUENCE_BASE = (
     "https://data.pantherdb.org/ftp/sequence_classifications/"

@@ -176,6 +176,11 @@ def main() -> None:
     for t in class_triage:
         if t["verdict"] not in VERDICTS:
             errors.append(f"unknown verdict {t['verdict']} for {t['models']}")
+        if "better" in t:
+            label, deprecated = go_label(go_db, t["better"])
+            if label is None or deprecated:
+                errors.append(f"better term {t['better']} missing or obsolete")
+            t["better_label"] = label
         for m in t["models"]:
             class_covered[(m, t["go"])] += 1
             if (m, t["go"]) not in class_records:
@@ -296,8 +301,8 @@ def main() -> None:
             "entries were triaged `ACCEPTABLE` (EC renumbering, partial cross-references "
             "narrower than the term, second activities) and are in `triage.yaml` only.",
             "",
-            "| model, product name (EC) | GO term (its EC) | verdict | note |",
-            "|---|---|---|---|",
+            "| model, product name (EC) | GO term (its EC) | verdict | proposed | note |",
+            "|---|---|---|---|---|",
         ]
     )
     for t in class_reported:
@@ -308,9 +313,10 @@ def main() -> None:
         ]
         rec = class_records[(t["models"][0], t["go"])]
         note = " ".join(t["note"].split())
+        better = f"{t['better']} {t['better_label']}" if "better" in t else "check"
         lines.append(
             f"| {'<br>'.join(models)} | {t['go']} {rec['go_name']} "
-            f"({', '.join(rec['go_partial_ec'])}) | {t['verdict']} | {note} |"
+            f"({', '.join(rec['go_partial_ec'])}) | {t['verdict']} | {better} | {note} |"
         )
     (HERE / "FEEDBACK.md").write_text("\n".join(lines) + "\n")
     print("wrote FEEDBACK.md", file=sys.stderr)

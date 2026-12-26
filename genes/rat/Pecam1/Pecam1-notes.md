@@ -23,3 +23,7 @@
   - immune response IBA -> MARK_AS_OVER_ANNOTATED (Fc-receptor-family node; PECAM1 role is trafficking).
   - cytoplasm and smooth muscle contractile fiber (mouse ISO) -> MARK_AS_OVER_ANNOTATED.
   - T cell activation, bicellular tight junction assembly -> UNDECIDED (donor papers not read).
+
+## 2026-12-20 · Mouse orthology evidence for endothelial migration
+
+In mouse endothelial cells, Pecam1 loss impaired Rho loading and had opposite effects on individual and collective motility [PMID:12890700 "endothelial cells lacking PECAM-1 exhibit increased single cell motility and extension formation but poor wound healing migration"]. The rat ISO transfers this migration phenotype. The rat RBE4 cross-linking experiment tested a different stimulus [PMID:17662049 "PECAM-1 cross-linking per se did not activate RhoA (Fig. 1f, lane c), but completely inhibited ICAM-1-induced RhoA activation"].

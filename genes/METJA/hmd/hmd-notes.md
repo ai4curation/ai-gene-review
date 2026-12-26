@@ -126,3 +126,17 @@ H4MPT-pathway enzymes of the same organism, Mer (Q58929) and Mch (Q59030) carry
 GO:0005737 by IEA; Mtd (Q58441) and the *M. thermautotrophicus* Hmd (O27211) carry none.
 Soluble enzymes in the same role do carry the term, so its absence on Hmd is a gap rather
 than a convention, which supports the NEW row.
+
+## 2026-12-13: is methanogenesis under one-carbon metabolism?
+
+A reviewer on PR #7088 suggested that the GO:0006730 one-carbon metabolic process row is
+redundant because GO:0019386 methanogenesis, from carbon dioxide, would sit below it.
+Checked in QuickGO (is_a and part_of ancestors of GO:0019386, retrieved 2026-12-13): QuickGO
+returns 12 terms, the term itself and 11 ancestors, which run through GO:0015948 methanogenesis, GO:0015947 methane metabolic process,
+GO:0015975 energy derivation by oxidation of reduced inorganic compounds, GO:0015980
+energy derivation by oxidation of organic compounds, GO:0045333 cellular respiration,
+GO:0009061 anaerobic respiration and GO:0006091 generation of precursor metabolites and
+energy, up to
+GO:0120252, GO:0008152, GO:0009987 and GO:0008150. GO:0006730 is not among them. So the
+GO:0006730 row is not entailed by the GO:0019386 row, and its KEEP_AS_NON_CORE decision
+stands, as recorded in the review.

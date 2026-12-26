@@ -47,3 +47,7 @@
   kept with the same action as the IDA row, WRONG_EVIDENCE_CODE source defect with CHECK.
 - Expression-only IEP row (submandibular gland formation, PMID:18784978): MARK_AS_OVER_ANNOTATED.
 - No NEW process terms proposed.
+
+## 2026-12-20 · Polarity and signal relay
+
+The family-level Rho pathway previously proposed for the PAINT signaling row has been withdrawn. The named receptor pathways remain in the review. In migrating primary rat astrocytes, Cdc42 couples the Par6–PKCζ complex to spatially restricted GSK3β phosphorylation and polarity. The core switch function retains establishment of cell polarity. [Etienne-Manneville & Hall](https://pubmed.ncbi.nlm.nih.gov/12610628/)

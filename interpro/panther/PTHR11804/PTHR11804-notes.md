@@ -1,0 +1,15 @@
+# Evidence for the M3 thimet oligopeptidase-related family
+
+Human MIPEP (SF79) performs the second maturation cleavage on selected mitochondrial precursor proteins. THOP1 (SF50) hydrolyzes short cytosolic peptides. NLN (SF44) cleaves neurotensin and short mitochondrial presequence fragments, including products liberated by other peptidases. A shared catalytic mechanism allows different substrates and cellular locations. [MIPEP](https://pubmed.ncbi.nlm.nih.gov/34620555/) · [THOP1](https://pubmed.ncbi.nlm.nih.gov/14998993/) · [NLN](https://pubmed.ncbi.nlm.nih.gov/29183787/)
+
+All nine reference proteins below PTN002624195 substitute the catalytic glutamate in the aligned HExxH motif. Outside this node, 73 of 79 SF83 members retain all three aligned H/E/H residues. The loss-motif table lists the reference leaves and aligned observations. The human THOP1 anchor is UniProt P52888 sequence version 2. The anchors are H473, E474 and H477, at one-based alignment columns 484, 485 and 488 of the PANTHER 19.0 family alignment. The two histidines coordinate zinc and the glutamate participates in catalysis. Loss of the canonical mechanism is a sequence inference. It does not measure residual hydrolysis in any individual leaf. [Human THOP1 sequence features](https://www.uniprot.org/uniprotkb/P52888/entry) · [Human structure](https://pubmed.ncbi.nlm.nih.gov/14998993/)
+
+Mouse liver subfractionation in Figure 2d of PMID 29183787 supports a matrix pool of neurolysin. The rat liver experiment in PMID 7836437 instead found the enzyme in the intermembrane space. The HeLa experiment resolves mitochondria for endogenous human NLN. An additional human intermembrane-space pool remains uncertain. [Teixeira et al.](https://pubmed.ncbi.nlm.nih.gov/29183787/) · [Serizawa et al.](https://pubmed.ncbi.nlm.nih.gov/7836437/)
+
+The human THOP1 used as the sole seed of PTN008527323 was measured in the HeLa-cell arm of Figure 2 of PMID 29183787. Its tetrapod placement extends beyond the human experiment. [Teixeira et al.](https://pubmed.ncbi.nlm.nih.gov/29183787/)
+
+P27298, the seed for the bacterial cytosol gain, is the reviewed oligopeptidase A. Its UniProt entry records cleavage of N-acetyl-L-Ala(4). Published human and rat assays measure peptide hydrolysis in the eukaryotic lineage. [UniProt P27298](https://www.uniprot.org/uniprotkb/P27298/entry) · [Human biochemical study](https://pubmed.ncbi.nlm.nih.gov/7639763/) · [Rat biochemical study](https://pubmed.ncbi.nlm.nih.gov/7836437/)
+
+The subfamily-counts table lists assigned leaves and all leaves below their common ancestor. A clade identifier is provided only when those two sets coincide.
+
+Full-length UniProt sequences O62512 (version 3, 772 residues) and A8WMX3 (version 2, 1226 residues) contain no HExxH match. Their aligned FHFGR segments start at residues 543 and 554, respectively. Positions are one-based. The scan checked each overlapping five-residue window in the ungapped sequences. [O62512](https://rest.uniprot.org/uniprotkb/O62512.fasta) · [A8WMX3](https://rest.uniprot.org/uniprotkb/A8WMX3.fasta)

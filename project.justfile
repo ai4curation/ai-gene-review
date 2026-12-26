@@ -315,6 +315,15 @@ check-panther-release:
 panther-release-diff target_release *args="":
     uv run ai-gene-review panther-release-diff {{target_release}} --output-dir . {{args}}
 
+# Score reviewed IBA rows against what PAINT did between two snapshots (RELEASE/DATE),
+# with dependence (our PAINT feedback) and timing (review predates the new snapshot)
+# filters. Downloads both leaf GAFs (~400 MB each) into .cache/panther; writes
+# reports/panther-iba-eval-<old>-to-<new>.yaml and .md (git-ignored).
+# Example: just panther-iba-eval 19.0/2025-10-01 19.0/2026-08-28
+[group('QC')]
+panther-iba-eval old new *args="":
+    uv run ai-gene-review panther-iba-eval {{old}} {{new}} --output-dir . {{args}}
+
 # Fetch and cache a single GO-CAM model to gocams/<id>/<id>-src.yaml
 # Example: just fetch-gocam gomodel:568b0f9600000284
 fetch-gocam model_id *args="":
@@ -1339,14 +1348,16 @@ check-retractions *ARGS:
 # GO branch checks for known F/P/C slots, PANTHER/PAINT PTN checks, and template
 # conformance. The external linkml-term-validator only checks enum-bound slots,
 # which ModuleReview lacks, so module semantics are checked by the project's
-# module_validator instead.
-validate-modules: ensure-panther-members
+# module_validator instead. Pass module files to validate only those.
+validate-modules *files: ensure-panther-members
     #!/usr/bin/env bash
     set -uo pipefail
-    files=()
-    while IFS= read -r f; do
-        files+=("$f")
-    done < <(find modules -type f \( -name "*.yaml" -o -name "*.yml" \) 2>/dev/null | sort)
+    files=({{files}})
+    if [ ${#files[@]} -eq 0 ]; then
+        while IFS= read -r f; do
+            files+=("$f")
+        done < <(find modules -type f \( -name "*.yaml" -o -name "*.yml" \) 2>/dev/null | sort)
+    fi
     if [ ${#files[@]} -eq 0 ]; then
         echo "No module YAML files found"
         exit 0
@@ -1365,6 +1376,30 @@ validate-modules: ensure-panther-members
     # quotes citing a source with no readable text are summarised as a warning.
     uv run python -m ai_gene_review.validation.module_validator "${files[@]}" || rc=1
     exit "$rc"
+
+# Validate only the modules a diff against BASE can change: changed modules and
+# those mentioning a changed module, gene accession, family, PTN node, reference
+# or file (see src/ai_gene_review/validation/ci_scope.py). Code, config and
+# PANTHER-artifact changes validate every module.
+# Example: just validate-modules-changed origin/main
+validate-modules-changed base:
+    #!/usr/bin/env bash
+    set -uo pipefail
+    scope=$(uv run python -m ai_gene_review.validation.ci_scope modules --base {{base}}) || exit 1
+    if [ "$scope" = "all" ]; then
+        echo "Change can affect every module; validating all of them."
+        exec just validate-modules
+    fi
+    modules=()
+    while IFS=$'\t' read -r kind path; do
+        [ "$kind" = module ] && modules+=("$path")
+    done <<< "$scope"
+    if [ ${#modules[@]} -eq 0 ]; then
+        echo "No change can affect module validation; skipping."
+        exit 0
+    fi
+    echo "Validating ${#modules[@]} affected module(s)."
+    exec just validate-modules "${modules[@]}"
 
 # Full validation of a single gene file (schema + terms + references + best practices)
 [group('QC')]
@@ -2779,13 +2814,23 @@ family-msa family_id:
 
 # ============== iModulonDB Integration ==============
 
-# Summarize published iModulon evidence with matched gene-review context
 # Examples:
 #   just compare-imodulondb PSEPK BenR
 #   just compare-imodulondb p_putida PP_3159
+#   just compare-imodulondb ECOLI yrhB --offline --top-activities 5 --output-dir /tmp/aigr-imodulondb
+# Summarize published iModulon evidence with matched gene-review context
 compare-imodulondb organism gene *args="":
     @echo "Comparing {{organism}}/{{gene}} with iModulonDB..."
     uv run python scripts/compare_with_imodulondb_v2.py {{organism}} {{gene}} {{args}}
+
+# Set IMODULONDB_CACHE_DIR to share the cache across checkouts. Example: just fetch-imodulondb ECOLI
+# Download and checksum every pinned source file for one dataset, so later runs can use --offline
+fetch-imodulondb organism:
+    uv run python -m ai_gene_review.imodulondb {{organism}} --fetch
+
+# Check curated iModulon assay records against their LinkML schema (the importer also checks module IDs/names)
+validate-imodulon-assays:
+    for f in src/ai_gene_review/data/imodulon_assays/*.yaml; do uv run linkml-validate -s src/ai_gene_review/schema/imodulon_assay.yaml -C ModuleAssayCollection "$f" || exit 1; done
 
 # List available organisms in iModulonDB
 list-imodulondb-organisms:
@@ -2795,7 +2840,7 @@ list-imodulondb-organisms:
 # Clean iModulonDB cache
 clean-imodulondb-cache:
     @echo "Cleaning iModulonDB cache..."
-    rm -rf .cache/imodulondb
+    rm -rf "${IMODULONDB_CACHE_DIR:-.cache/imodulondb}"
     @echo "✓ Cache cleaned"
 
 # ============== UniProt Rules (ARBA, UniRule) ==============
@@ -3282,13 +3327,17 @@ history-effort-backfill *ARGS:
 #      PANTHER id/label/membership;
 #   4. cross-checks against the gene corpus, and gene-level residue claims.
 # Sequences are cached under .cache/uniprot_seq (restored in CI by actions/cache).
-validate-families: ensure-panther-members
+# Pass family review files to restrict stages 1-4 to them (gene-level residue
+# claims still cover every gene); with none, every family review is validated.
+validate-families *files: ensure-panther-members
     #!/usr/bin/env bash
     set -uo pipefail
-    files=()
-    while IFS= read -r f; do
-        files+=("$f")
-    done < <(find interpro/panther -name "PTHR*-review.yaml" 2>/dev/null | sort)
+    files=({{files}})
+    if [ ${#files[@]} -eq 0 ]; then
+        while IFS= read -r f; do
+            files+=("$f")
+        done < <(find interpro/panther -name "PTHR*-review.yaml" 2>/dev/null | sort)
+    fi
     if [ ${#files[@]} -eq 0 ]; then
         echo "No family review YAML files found"
         exit 0
@@ -3327,11 +3376,52 @@ validate-families: ensure-panther-members
     # without this step the families' ~6,000 file: quotes were never read (#6021).
     uv run python -m ai_gene_review.validation.quote_check "${files[@]}" || rc=1
     echo "Validating curated residue sites against UniProt sequences..."
-    uv run python -m ai_gene_review.validation.family_residue_validator || rc=1
+    uv run python -m ai_gene_review.validation.family_residue_validator "${files[@]}" || rc=1
     echo "Cross-checking family reviews against the gene corpus..."
-    uv run python -m ai_gene_review.validation.family_gene_crosscheck || rc=1
+    uv run python -m ai_gene_review.validation.family_gene_crosscheck "${files[@]}" || rc=1
     echo "Validating gene-level residue claims..."
     uv run python -m ai_gene_review.validation.gene_residue_claims || rc=1
     echo "Validating residue numbers reported on reference findings..."
     uv run python -m ai_gene_review.validation.finding_residue_mappings || rc=1
+    exit $rc
+
+# Validate only the family-review checks a diff against BASE can change (see
+# src/ai_gene_review/validation/ci_scope.py): every stage for families whose own
+# folder or cited PTN nodes changed, and only the gene joins (family/gene
+# cross-check for the gene's families, residue claims, finding residue mappings)
+# for changed genes. Code, config and PANTHER-artifact changes run everything.
+# Example: just validate-families-changed origin/main
+validate-families-changed base:
+    #!/usr/bin/env bash
+    set -uo pipefail
+    scope=$(uv run python -m ai_gene_review.validation.ci_scope families --base {{base}}) || exit 1
+    if [ "$scope" = "all" ]; then
+        echo "Change can affect every family review; validating all of them."
+        exec just validate-families
+    fi
+    families=(); crosscheck=(); genes=()
+    while IFS=$'\t' read -r kind path; do
+        case "$kind" in
+            family) families+=("$path") ;;
+            crosscheck) crosscheck+=("$path") ;;
+            gene) genes+=("$path") ;;
+        esac
+    done <<< "$scope"
+    rc=0
+    if [ ${#families[@]} -gt 0 ]; then
+        echo "Validating ${#families[@]} affected family review(s) in full."
+        just validate-families "${families[@]}" || rc=1
+    fi
+    if [ ${#crosscheck[@]} -gt 0 ]; then
+        echo "Cross-checking ${#crosscheck[@]} family review(s) of changed genes..."
+        uv run python -m ai_gene_review.validation.family_gene_crosscheck "${crosscheck[@]}" || rc=1
+    fi
+    if [ ${#genes[@]} -gt 0 ]; then
+        echo "Validating residue claims and finding residue numbers of ${#genes[@]} changed gene review(s)..."
+        uv run python -m ai_gene_review.validation.gene_residue_claims "${genes[@]}" || rc=1
+        uv run python -m ai_gene_review.validation.finding_residue_mappings "${genes[@]}" || rc=1
+    fi
+    if [ -z "$scope" ]; then
+        echo "No change can affect family-review validation; skipping."
+    fi
     exit $rc
