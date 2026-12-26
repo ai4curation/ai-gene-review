@@ -1,31 +1,23 @@
-# Human mitochondrial large subunit protein mL55
+# Human mitochondrial large-subunit protein mL55
 
-## The central protuberance and subunit interface
+## Identification in human ribosomes
 
-The 2014 isolated human 39S reconstruction (3J7Y) has no deposited mL55 chain. Brown et al. discussed bL31 among the proteins they considered absent at the central protuberance. [Source](https://pubmed.ncbi.nlm.nih.gov/25278503/)
+The isolated human 39S model 3J7Y omitted bL31. [PMID:25278503](https://pubmed.ncbi.nlm.nih.gov/25278503/) “The central protuberance of the human mt-LSU is substantially different from other ribosomes, including the yeast mitoribosome, as a result of the absence of 5S rRNA and its associated proteins (uL5, bL25 and bL31) coupled with the incorporation of mt-tRNAVal and mitochondria-specific proteins (Fig. 3).”
 
-In the 2015 intact human mitoribosome study, Amunts et al. explicitly identified bL31m and mL54 as two additional large-subunit proteins relative to the earlier model. In 3J9M, author chain m maps to human mL55 (Q7Z7F7) and resolves residues 34–78. [Source](https://pubmed.ncbi.nlm.nih.gov/25838379/)
+The subsequent intact-particle reconstruction explicitly assigned bL31m. The PDBe/SIFTS mapping identifies it as MRPL55 (Q7Z7F7), author chain m. [PMID:25838379](https://pubmed.ncbi.nlm.nih.gov/25838379/) “For the mt-LSU we located two additional proteins, bL31m and mL54, which were previously identified in the porcine mt-LSU (3) and further improved the model at the central protuberance and subunit interface (6).”
 
-Human mL55 is also author chain m in both 5OOL and 5OOM, the two native mitochondrial large-subunit assembly intermediates described by Brown et al. [Source](https://pubmed.ncbi.nlm.nih.gov/28892042/)
+Two independently isolated native assembly states also contain chain m (5OOL and 5OOM). [Chain records](MRPL55-bioinformatics/records.tsv). [PMID:28892042](https://pubmed.ncbi.nlm.nih.gov/28892042/) “Here, we report the structures of two late-stage assembly intermediates of the human mitoribosomal large subunit (mt-LSU) isolated from a native pool within a human cell line and solved by cryo-EM to ∼3-Å resolution.”
 
-Human mL55 is a structural protein of the mitochondrial large subunit at the central protuberance. It contacts mL40, mL46 and mL48 and the structural mitochondrial tRNA-Val. Its C-terminal region reaches proteins and 12S rRNA of the small subunit in the assembled mitoribosome. [Source](https://www.rcsb.org/structure/7QI4)
+## Structural interfaces and membrane association
 
-Arg42 of mL55 contacts a phosphate of the structural tRNA-Val in 3J9M, 6ZM5 and 7QI4. In 7QI4 the minimum distance is 2.73 Å between Arg42 NH2 and the OP1 atom of A31. The tRNA occupies the central protuberance as a structural component. [Source](https://www.rcsb.org/structure/7QI4)
+Human mL55 contacts the structural tRNA-Val phosphate through Arg42. In 7QI4 the closest pair is Arg42 NH2 and A31 OP1 (polymer nucleotide 29), 2.73 Å apart. Thr63 contacts mL40. The longer ordered C terminus in 7QI4 and 6ZM5 reaches small-subunit 12S rRNA (Arg90) and mS35 (His115). [Coordinates and numbering](MRPL55-bioinformatics/structure.tsv). [PMID:38769321](https://pubmed.ncbi.nlm.nih.gov/38769321/) “We present a 2.2 Å resolution structure of human mitoribosome together with validated mitoribosomal RNA (rRNA) modifications, including aminoacylated CP-tRNAVal.”
 
-Arg90 of mL55 contacts the phosphate backbone of small-subunit 12S rRNA at U1397 in both 7QI4 and 6ZM5. His115 approaches mS35 Tyr224 in both structures. The original intact-ribosome model 3J9M stops at mL55 residue 78 and cannot resolve these C-terminal contacts. [Source](https://www.rcsb.org/structure/6ZM5)
-
-## Splicing and localization
-
-Isoform 2 inserts 36 residues after Gly9 of the 128-residue canonical precursor. Canonical residues 34–128 match isoform 2 residues 70–164 exactly. UniProt predicts a targeting peptide at canonical residues 1–33. The structures resolve the shared downstream sequence and do not distinguish the precursor isoforms. [Source](https://www.uniprot.org/uniprotkb/Q7Z7F7/entry)
-
-MitoCoP Table S1 assigns MRPL55 to group 7619, with Q7Z7F7 as representative. Sheet 2 row 679 lists both Q7Z7F7 and Q7Z7F7-2. The gene-level row 600 on sheet 3 reports only Q7Z7F7. This grouping supports gene-level mitochondrial localization. [Source](https://pmc-oa-opendata.s3.amazonaws.com/PMC8664129.1/mmc2.xlsx)
-
-MitoCarta3.0 places human MRPL55 in the mitochondrial matrix and lists matrix-directed APEX labeling among its supporting assays. Mitochondrial proteomics establishes organelle localization, and structures place the protein on the matrix side of the membrane-associated ribosome. [Source](https://www.broadinstitute.org/files/shared/metabolism/mitocarta/human.mitocarta3.0.html)
+A translating human ribosome can dock at the inner membrane through OXA1L. The Reactome annotations follow the 39S complex. The MitoCarta row places MRPL55 in the matrix with matrix-directed APEX evidence. MitoCoP assigns its protein group 7619 to the soluble extraction category. Its two isoforms share the entire ordered region, so the structures and the gene-level inventory cannot distinguish their import or processing. [Protein inventories](MRPL55-bioinformatics/inventories.tsv). [Reactome participant paths](MRPL55-bioinformatics/participants.tsv). [PMID:33602856](https://pubmed.ncbi.nlm.nih.gov/33602856/) “We report cryo-electron microscopy structures of human mitoribosomes with nascent polypeptide, bound to the insertase oxidase assembly 1-like (OXA1L) through three distinct contact sites.” [PMID:34800366](https://pubmed.ncbi.nlm.nih.gov/34800366/) “We classified >8,000 proteins in mitochondrial preparations of human cells and defined a mitochondrial high-confidence proteome of >1,100 proteins (MitoCoP).”
 
 ## Comparative and cellular evidence
 
-Bovine P0C2B8 carries three IDA annotations from Koc et al. for structural constituent of ribosome, translation and mitochondrial large ribosomal subunit. The experiment identified proteins in purified mammalian mitochondrial 39S subunits by mass spectrometry. [Source](https://pubmed.ncbi.nlm.nih.gov/11551941/)
+Bovine P0C2B8 was identified in isolated mitochondrial large subunits. [UniProt experimental citation](MRPL55-bioinformatics/records.tsv). [PMID:11551941](https://pubmed.ncbi.nlm.nih.gov/11551941/) “Identification of all the protein components of the large subunit (39 S) of the mammalian mitochondrial ribosome has been achieved by carrying out proteolytic digestions of whole 39 S subunits followed by analysis of the resultant peptides by liquid chromatography and mass spectrometry.”
 
-Drosophila mRpL55 localized to mitochondria in S2 cells and tissues. Null larvae failed to grow after hatching. The stage-specific organismal phenotypes accompany loss of the mitochondrial protein. FlyBase assigns the ribosomal role and mitochondrial translation to Q9VE04 from the fly ribosomal protein inventory. [Source](https://pubmed.ncbi.nlm.nih.gov/15894314/)
+The Drosophila experiments establish organelle localization. [PMID:15894314](https://pubmed.ncbi.nlm.nih.gov/15894314/) “We showed that MrpL55 was localised to the mitochondrion in S2 cells and tissues and was enriched in cells with a higher protein synthesis activity.”
 
-MRPL55 depletion in MCF-7 and MDA-MB-231 breast cancer cells affected proliferation and the expression of lipogenesis and cell-cycle genes. These perturbation readouts do not identify a lipid-synthetic or cyclin-dependent kinase activity of the ribosomal protein. [Source](https://pubmed.ncbi.nlm.nih.gov/41259967/)
+Two human breast cancer cell lines showed downstream responses to depletion. [PMID:41259967](https://pubmed.ncbi.nlm.nih.gov/41259967/) “Functional knockdown of MRPL55 in MCF-7 and MDA-MB-231 cells suppressed proliferation, migration, and survival, and downregulated lipogenic and CDK genes.”

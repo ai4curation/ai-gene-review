@@ -1,23 +1,11 @@
-# Animal mitochondrial large ribosomal subunit protein mL55
+# Animal mitochondrial large-subunit protein mL55
 
-## Family scope and experimental evidence
+PANTHER 19.0 places 29 sequences from 28 animals in SF1. The root splits into 28 bilaterian proteins and one cnidarian protein. [Alignment and tree results](family.tsv). The bovine 39S experiment supports the three root gains. [PMID:11551941](https://pubmed.ncbi.nlm.nih.gov/11551941/) “Identification of all the protein components of the large subunit (39 S) of the mammalian mitochondrial ribosome has been achieved by carrying out proteolytic digestions of whole 39 S subunits followed by analysis of the resultant peptides by liquid chromatography and mass spectrometry.”
 
-The PANTHER 19.0 tree contains 29 mL55 proteins from 28 animal species in one subfamily. The Eumetazoa root PTN002147485 splits into 28 bilaterian leaves and one Nematostella vectensis leaf. The PAINT seeds are mammalian. [Source](https://www.pantherdb.org/panther/family.do?clsAccession=PTHR34095)
+In human, bL31m was explicitly identified in the intact mitoribosome. [PMID:25838379](https://pubmed.ncbi.nlm.nih.gov/25838379/) “For the mt-LSU we located two additional proteins, bL31m and mL54, which were previously identified in the porcine mt-LSU (3) and further improved the model at the central protuberance and subunit interface (6).”
 
-Bovine P0C2B8 carries three IDA annotations from Koc et al. for structural constituent of ribosome, translation and mitochondrial large ribosomal subunit. The experiment identified proteins in purified mammalian mitochondrial 39S subunits by mass spectrometry. [Source](https://pubmed.ncbi.nlm.nih.gov/11551941/)
+The Drosophila localization experiment and the published orthology table identify mRpL55 at CG14283. [PMID:15894314](https://pubmed.ncbi.nlm.nih.gov/15894314/) “We showed that MrpL55 was localised to the mitochondrion in S2 cells and tissues and was enriched in cells with a higher protein synthesis activity.” [PMID:17927810](https://pubmed.ncbi.nlm.nih.gov/17927810/) “MRPL55 mRpL55 CG14283 3R: 91F1 3e-17”
 
-In the 2015 intact human mitoribosome study, Amunts et al. explicitly identified bL31m and mL54 as two additional large-subunit proteins relative to the earlier model. In 3J9M, author chain m maps to human mL55 (Q7Z7F7) and resolves residues 34–78. [Source](https://pubmed.ncbi.nlm.nih.gov/25838379/)
+In Brown Swiss cattle, p.Arg57* is a candidate allele segregating with haplotype BH14. This association does not measure ribosomal activity. [PMID:34915862](https://pubmed.ncbi.nlm.nih.gov/34915862/) “For example, for BS we identified a stop-gain variant (p.”
 
-Drosophila mRpL55 localized to mitochondria in S2 cells and tissues. Null larvae failed to grow after hatching. The stage-specific organismal phenotypes accompany loss of the mitochondrial protein. FlyBase assigns the ribosomal role and mitochondrial translation to Q9VE04 from the fly ribosomal protein inventory. [Source](https://pubmed.ncbi.nlm.nih.gov/15894314/)
-
-In Brown Swiss cattle, a haplotype associated with reproductive traits carries a candidate truncating MRPL55 variant, p.Arg57*. The haplotype study did not measure ribosome assembly or protein activity for this allele. [Source](https://pubmed.ncbi.nlm.nih.gov/34915862/)
-
-The sole nonbilaterian leaf A7RNQ0 (NEMVEDRAFT_v1g239629) is a predicted Nematostella protein with PF09776 and InterPro IPR018615. It retains Arg, Thr and Lys at alignment positions corresponding to human Arg42, Thr63 and Arg90, respectively. Its mitochondrial location and ribosome incorporation are inferred from homology. [Source](https://www.uniprot.org/uniprotkb/A7RNQ0/entry)
-
-## Protein and RNA contacts
-
-In human 7QI4, Arg42 NH2 lies 2.73 Å from the phosphate OP1 of A31 in structural tRNA-Val. Thr63 OG1 is 2.46 Å from mL40 Thr179 OG1. Across the subunit interface Arg90 NH2 approaches U1397 OP2 of small-subunit 12S rRNA at 2.67 Å. [Source](https://www.rcsb.org/structure/7QI4)
-
-Arg90 of mL55 contacts the phosphate backbone of small-subunit 12S rRNA at U1397 in both 7QI4 and 6ZM5. His115 approaches mS35 Tyr224 in both structures. The original intact-ribosome model 3J9M stops at mL55 residue 78 and cannot resolve these C-terminal contacts. [Source](https://www.rcsb.org/structure/6ZM5)
-
-Across the 29 leaves, the site corresponding to Arg42 of human mL55 (column 42) contains 22 Arg and five Lys. The Thr63 site (column 63) contains 27 Thr and two Met. At the small-subunit RNA interface, column 90 has 15 Arg and ten Lys. His115 is less conserved at column 113, which has three His and 17 Asp. [Source](https://www.pantherdb.org/panther/family.do?clsAccession=PTHR34095)
+Nematostella A7RNQ0 carries IPR018615 and PF09776 and aligns throughout the ordered human domain. The cnidarian assignment is inferred. Only mammalian particles directly establish the human RNA and protein interfaces described here. [Protein signatures](../../../genes/human/MRPL55/MRPL55-bioinformatics/records.tsv). [Alignment](family.tsv). [Human contact measurements](../../../genes/human/MRPL55/MRPL55-bioinformatics/structure.tsv). [PMID:38769321](https://pubmed.ncbi.nlm.nih.gov/38769321/) “We present a 2.2 Å resolution structure of human mitoribosome together with validated mitoribosomal RNA (rRNA) modifications, including aminoacylated CP-tRNAVal.”
