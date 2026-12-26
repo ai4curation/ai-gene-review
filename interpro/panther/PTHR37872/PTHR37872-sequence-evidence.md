@@ -15,3 +15,5 @@ Load PTHR37872 with PantherRelease.tree() and PantherRelease.alignment() from th
 | AN13 | PIG | A0A8W4FI82 | 98 | 83 | P R S A A H |
 | AN15 | FELCA | A0A337SQQ8 | 98 | 83 | P R S A A G |
 | AN16 | CANLF | A0A8I3Q825 | 98 | 85 | P R S A A H |
+
+In the nine aligned orthologs, mouse and rat alone retain Gly at the mouse G26 column. At the mouse R30 column, pig and dog carry His and cat carries Gly.
