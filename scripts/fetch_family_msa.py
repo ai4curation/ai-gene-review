@@ -11,7 +11,9 @@ def fetch_msa(family_id: str, output_dir: Path) -> Path:
     """Fetch MSA from PANTHER API and save as aligned FASTA."""
     output_dir.mkdir(parents=True, exist_ok=True)
 
-    url = f"https://www.pantherdb.org/services/oai/pantherdb/familymsa?family={family_id}"
+    # PANTHER 19.0 (the pinned release) is served from the archive host since 20.0;
+    # keep in step with ai_gene_review.etl.panther_families.PANTHER_API_ROOT.
+    url = f"https://archive.pantherdb.org/services/oai/pantherdb/familymsa?family={family_id}"
     print(f"Fetching MSA for {family_id} from PANTHER API...")
 
     with urllib.request.urlopen(url) as response:

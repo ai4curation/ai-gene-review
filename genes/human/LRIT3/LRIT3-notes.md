@@ -76,3 +76,15 @@ activity.
 - LRIT1 and LRIT2 biology is not transferred from shared LRR-Ig-FN3 architecture.
 - Isoform 2's missing LRR region is a sequence fact only; functional specialization is
   an open question.
+
+## Re-review 2026-12-22 (PTHR45842 family pass)
+
+No substantive change on re-review (text rewrap only). The perikaryon rows stay
+MARK_AS_OVER_ANNOTATED against the endogenous-tagging evidence
+[PMID:40263339 "These observations suggest that LRIT3 is confined to pre-synaptic compartment and is expressed solely by photoreceptors."],
+and the 2026 domain-dissection paper PMID:42055330 was already cited. The gene-therapy
+papers found in the literature sweep (PMID:35316139 in dogs, PMID:37091241 in mice) target
+ON-bipolar cells or cones respectively and do not settle the cell-side question the review
+already records as a knowledge gap. LRIT3 has no IBA rows, which the family review notes:
+no PAINT node in PTHR45842 carries an LRIT3 assertion, so its GOA rows are UniProt and
+Ensembl transfers.

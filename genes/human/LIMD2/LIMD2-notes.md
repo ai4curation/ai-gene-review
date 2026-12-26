@@ -1,0 +1,13 @@
+# LIMD2
+
+## ILK binding and cell migration
+
+Peng and colleagues found that human LIMD2 binds the kinase-like domain of ILK and promotes migration. Increasing and decreasing LIMD2 expression produced opposite migration phenotypes in human cell lines. Fibroblasts lacking ILK failed to show the same response. The protein was detected in cytoplasmic and nuclear compartments and concentrated in membrane ruffles. The authors' description of plaque-like streaks does not identify an adhesion plaque marker. Human Protein Atlas imaging independently supports nucleoplasm and cytosol. [LIMD2 structure and migration study](https://pubmed.ncbi.nlm.nih.gov/24590809/) · [Human Protein Atlas](https://www.proteinatlas.org/ENSG00000136490-LIMD2/subcellular)
+
+The reported binding and migration evidence survives a disagreement about catalytic mechanism. Structural work identified a noncanonical active site in ILK. Independent purification and functional assays found that ILK does not directly phosphorylate GSK-3. The Swiss-Prot FUNCTION comment for LIMD2 attributes protein kinase activation to it. This review records the disagreement on that reference and retains the direct interaction and cell migration role. [ILK structure](https://pubmed.ncbi.nlm.nih.gov/20005845/) · [Purified ILK activity tests](https://pubmed.ncbi.nlm.nih.gov/21524996/) · [Noncatalytic ILK signaling](https://pubmed.ncbi.nlm.nih.gov/30367047/)
+
+## Scope of the ancestral actin annotations
+
+Release-19 leaf PTN008609061 represents the 127-residue human LIMD2 protein. Its nearest aligned donor, human EPLIN, shares 86 aligned columns covering 11% of EPLIN. Functional mapping of EPLIN identified an actin-binding site on each side of the LIM domain. Direct binding and bundling by the six Arabidopsis donors and by vertebrate EPLIN provide evidence for the ancestral inference. They leave open whether a LIM-only protein retaining the domain but lacking the large flanking regions has the same activity. The microscopy of LIMD2 at ruffles does not measure direct actin binding, bundle formation or the site of molecular activity. This is uncertainty about transfer to this protein, not a demonstrated branch-wide loss. [EPLIN binding-site mapping](https://pubmed.ncbi.nlm.nih.gov/12566430/) · [Six Arabidopsis actin bundlers](https://pubmed.ncbi.nlm.nih.gov/20817848/) · [Human LIMD2](https://pubmed.ncbi.nlm.nih.gov/24590809/)
+
+The PSMA6 binary interaction is retained in the evidence extract, including the validated human two-hybrid record. Its partner identity alone does not establish a role in the proteasome. [Primary interactome](https://pubmed.ncbi.nlm.nih.gov/25416956/) · [IntAct experiment](https://www.ebi.ac.uk/intact/interaction/EBI-10534778)

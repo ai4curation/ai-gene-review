@@ -20,6 +20,15 @@ WORKFLOW = "claude-code-review.yml"
 RETRYABLE = {"failure", "timed_out"}
 RERUN_WINDOW_DAYS = 30
 STALE_JOBLESS_QUEUE_HOURS = 24
+# claude-code-review.yml has set `run-name: Review PR #<number>` since this
+# commit reached main (c7551cb3dbd). Comment runs use the default branch's
+# workflow, so after this their display title is our run-name, not PR text.
+RUN_NAME_SINCE = datetime(2026, 9, 28, tzinfo=UTC)
+# A PR whose gh reads fail is skipped with a warning. At least this many such
+# failures, and more than half of the PRs inspected, look like an outage and
+# fail the job; so does the one PR of a --specific-pr sweep (#9340).
+OUTAGE_MIN_ERRORS = 3
+STDERR_LIMIT = 200
 LOOKUP_ERRORS = (
     subprocess.SubprocessError,
     ValueError,
@@ -32,6 +41,52 @@ LOOKUP_ERRORS = (
 
 def timestamp(value):
     return datetime.fromisoformat(value)
+
+
+def describe(exc):
+    """The exception class, plus a failed command's stderr when it has one.
+
+    The text goes into a summary row, which render_summary routes by substring
+    and links by `PR #N` / `run N`. Collapse it to one line and break up the
+    `: ` that every routing phrase contains, so stderr cannot reroute a row.
+
+    >>> describe(KeyError("x"))
+    'KeyError'
+    >>> describe(subprocess.CalledProcessError(1, ["gh"], stderr=" gh: Not Found  (HTTP 404) "))
+    'CalledProcessError: gh - Not Found (HTTP 404)'
+    """
+    name = type(exc).__name__
+    detail = (
+        getattr(exc, "stderr", None)
+        if isinstance(exc, subprocess.CalledProcessError)
+        else None
+    )
+    if isinstance(detail, bytes):
+        detail = detail.decode(errors="replace")
+    detail = " ".join((detail or "").split()).replace("`", "").replace(": ", " - ")
+    if not detail:
+        return name
+    if len(detail) > STDERR_LIMIT:
+        # gh leads with the request URL and ends with the cause (HTTP 403,
+        # rate limit, i/o timeout), so keep both ends and drop the middle.
+        head = STDERR_LIMIT // 3
+        tail = STDERR_LIMIT - head - 3
+        detail = f"{detail[:head].rstrip()} … {detail[-tail:].lstrip()}"
+    return f"{name}: {detail}"
+
+
+def lookup_outage(failed, inspected):
+    """Enough PR lookups failed that the sweep itself cannot be trusted.
+
+    A small sweep is not an outage on its own: one transient failure among
+    one or two candidates stays a warning.
+
+    >>> lookup_outage(1, 500), lookup_outage(1, 1), lookup_outage(2, 2)
+    (False, False, False)
+    >>> lookup_outage(3, 4), lookup_outage(300, 500), lookup_outage(3, 6)
+    (True, True, False)
+    """
+    return failed >= OUTAGE_MIN_ERRORS and 2 * failed > inspected
 
 
 def gh(*args, write=False):
@@ -137,10 +192,15 @@ def run_pr(run, repo):
         return numbers.pop() if len(numbers) == 1 else None
     if run["event"] not in {"workflow_dispatch", "issue_comment"}:
         return None
-    # Legacy PR-event and issue-comment display titles can be arbitrary
-    # contributor text, even if they resemble our new run-name. Dispatches
-    # previously used the fixed workflow name; only they may trust this shape.
-    if run["event"] == "workflow_dispatch":
+    # Legacy issue-comment display titles can be arbitrary contributor text,
+    # even if they resemble our run-name, so comment runs trust the title only
+    # once the run-name existed. Dispatches previously used the fixed workflow
+    # name, so they may always trust this shape. Reading the title avoids a
+    # jobs and a log request per comment run (#9340).
+    if run["event"] == "workflow_dispatch" or (
+        run["event"] == "issue_comment"
+        and timestamp(run["created_at"]) >= RUN_NAME_SINCE
+    ):
         match = re.fullmatch(r"Review PR #(\d+)", run.get("display_title") or "")
         if match:
             return int(match[1])
@@ -150,7 +210,11 @@ def run_pr(run, repo):
             continue
         if job["name"] not in {"dispatch-guard", "claude-review"}:
             continue
-        log = gh("api", f"repos/{repo}/actions/jobs/{job['id']}/logs")
+        # Job logs contain ANSI colour codes, which gh >= 2.101 refuses to
+        # print without this flag (exit 1, #9340).
+        log = gh(
+            "api", "--allow-escape-sequences", f"repos/{repo}/actions/jobs/{job['id']}/logs"
+        )
         # Match the workflow's env/guard output, not arbitrary agent prose.
         found = re.findall(r"(?:Dispatched PR #|\bPR_NUMBER: )([0-9]+)", log)
         numbers = {int(number) for number in found}
@@ -170,7 +234,7 @@ def resolve_run(run, repo):
     try:
         return run, run_pr(run, repo), None
     except LOOKUP_ERRORS as exc:
-        return run, None, type(exc).__name__
+        return run, None, describe(exc)
 
 
 def unassociated_active_disposition(run, repo, now):
@@ -208,7 +272,7 @@ def unassociated_active_disposition(run, repo, now):
     except LOOKUP_ERRORS as exc:
         return False, (
             f"{prefix}: deferred; cannot verify an unassociated active review "
-            f"({type(exc).__name__})."
+            f"({describe(exc)})."
         )
 
 
@@ -276,6 +340,29 @@ def sweep(
     }
     runs = [r for r in runs.values() if r.get("conclusion") != "skipped"]
     rows, errors, indexed, unknown_active = [], 0, {}, False
+    open_prs = None
+    if specific_pr is None:
+        # Only open PRs can be retried. One paginated listing bounds the
+        # per-run lookups below (#9340): a finished pull_request run whose
+        # branch no open PR uses belongs to a merged or closed PR, and
+        # resolving it would cost a commit lookup for nothing.
+        listing = pages(f"repos/{repo}/pulls?state=open")
+        open_prs = {p["number"] for p in listing}
+        open_refs = {p["head"]["ref"] for p in listing}
+        kept = [
+            r
+            for r in runs
+            if r["event"] != "pull_request"
+            or r["status"] != "completed"
+            or r.get("pull_requests")
+            or r.get("head_branch") in open_refs
+        ]
+        if len(kept) < len(runs):
+            rows.append(
+                "Finished review runs on branches with no open PR, not resolved: "
+                f"{len(runs) - len(kept)}."
+            )
+        runs = kept
     # Historic manual runs require separate jobs/log requests. Bound lookup
     # concurrency so the 30-day census fits the job lifetime. Writes stay serial.
     with ThreadPoolExecutor(max_workers=4) as pool:
@@ -307,11 +394,22 @@ def sweep(
         ],
         key=lambda pair: pair[0]["updated_at"],
     )
-    retried = set()
+    if open_prs is not None:
+        # Most failed runs in the window belong to merged or closed PRs, which
+        # skip_reason would reject after two reads each (#9340). The refresh
+        # below still re-reads each remaining PR before any write.
+        closed = sum(number not in open_prs for _, number in candidates)
+        candidates = [pair for pair in candidates if pair[1] in open_prs]
+        if closed:
+            rows.append(
+                f"Failed review runs of PRs that are no longer open, not retried: {closed}."
+            )
+    retried, failed_lookups = set(), 0
     for run, number in candidates:
         if number in retried:
             continue
         prefix = f"PR #{number}, run {run['id']}"
+        writing = False
         try:
             # Refresh the exact attempt and PR before any write. A manual rerun
             # may already have changed this run to queued since discovery.
@@ -371,6 +469,7 @@ def sweep(
                 rows.append(f"{prefix}: skipped; {reason}.")
                 continue
             if not dry_run:
+                writing = True
                 gh(
                     "run",
                     "rerun",
@@ -386,10 +485,29 @@ def sweep(
                 f"(attempt {current.get('run_attempt', 1) + 1})."
             )
         except LOOKUP_ERRORS as exc:
-            errors += 1
-            rows.append(
-                f"{prefix}: error ({type(exc).__name__}); no further action on this PR."
-            )
+            # A malformed payload recurs on every sweep, so it stays an error;
+            # a failed gh read (5xx, rate limit) is retried next sweep.
+            if writing or not isinstance(exc, subprocess.SubprocessError):
+                errors += 1
+                rows.append(
+                    f"{prefix}: error ({describe(exc)}); no further action on this PR."
+                )
+            else:
+                # A read that fails for one PR skips that PR; it is retried
+                # on the next sweep. Only a widespread failure fails the job.
+                failed_lookups += 1
+                rows.append(
+                    f"{prefix}: warning; lookup failed ({describe(exc)}); "
+                    "skipped this sweep."
+                )
+    if lookup_outage(failed_lookups, len(candidates)) or (
+        specific_pr is not None and failed_lookups
+    ):
+        errors += 1
+        rows.append(
+            f"PR lookups failed for {failed_lookups} of {len(candidates)} "
+            "candidate PRs; this looks like an API outage or rate limit."
+        )
     return rows or ["No failed review runs need recovery."], errors
 
 
@@ -400,6 +518,40 @@ def nonnegative(value):
     return number
 
 
+WARNINGS = "Warnings"
+
+
+def row_group(row):
+    """The summary section a row belongs in. Warnings are matched first, so
+    nothing quoted inside one (such as a command's stderr) can reroute it."""
+    if re.match(r"PR #\d+, run \d+: warning;", row):
+        return WARNINGS
+    if ": retried failed jobs" in row:
+        return "Restarted reviews"
+    if ": would retry failed jobs" in row:
+        return "Would restart (dry run)"
+    if ": deferred; retry budget reached" in row:
+        return "Deferred at retry limit"
+    if row.startswith("Run "):
+        return "PR lookup diagnostics"
+    if ": skipped;" in row:
+        return "Skipped"
+    if ": error (" in row or row.startswith(("Discovery failed", "PR lookups failed")):
+        return "Errors"
+    return "Notices"
+
+
+def annotations(rows):
+    """GitHub workflow-command warnings, so a warning shows on the run page
+    even though it does not fail the job."""
+    escaped = (
+        row.replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
+        for row in rows
+        if row_group(row) == WARNINGS
+    )
+    return [f"::warning title=retry-reviews::{row}" for row in escaped]
+
+
 def render_summary(repo, rows, dry_run, limit):
     """Make actions prominent without changing sweep decisions."""
     groups = {
@@ -407,25 +559,13 @@ def render_summary(repo, rows, dry_run, limit):
         "Would restart (dry run)": [],
         "Deferred at retry limit": [],
         "Errors": [],
+        WARNINGS: [],
         "Notices": [],
         "Skipped": [],
         "PR lookup diagnostics": [],
     }
     for row in rows:
-        if ": retried failed jobs" in row:
-            group = "Restarted reviews"
-        elif ": would retry failed jobs" in row:
-            group = "Would restart (dry run)"
-        elif ": deferred; retry budget reached" in row:
-            group = "Deferred at retry limit"
-        elif row.startswith("Run "):
-            group = "PR lookup diagnostics"
-        elif ": skipped;" in row:
-            group = "Skipped"
-        elif ": error (" in row or row.startswith("Discovery failed"):
-            group = "Errors"
-        else:
-            group = "Notices"
+        group = row_group(row)
         linked = re.sub(
             r"\bPR #(\d+)",
             lambda m: f"[{m[0]}](https://github.com/{repo}/pull/{m[1]})",
@@ -507,11 +647,13 @@ def main(argv=None):
         )
     except LOOKUP_ERRORS as exc:
         rows, errors = (
-            [f"Discovery failed ({type(exc).__name__}); no retries issued."],
+            [f"Discovery failed ({describe(exc)}); no retries issued."],
             1,
         )
     summary = render_summary(args.repo, rows, dry_run, args.max_retries)
     print(summary)
+    for warning in annotations(rows):
+        print(warning)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with Path(os.environ["GITHUB_STEP_SUMMARY"]).open("a") as stream:
             stream.write(summary)

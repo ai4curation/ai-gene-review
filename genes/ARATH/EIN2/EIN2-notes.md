@@ -136,3 +136,31 @@ cached with `just fetch-gene-pmids ARATH EIN2`; all quotes checked against the c
   defence and ISR, so the role is context-dependent and non-core.
 
 No UNDECIDED or PENDING rows remain in the EIN2 review.
+
+## 2026-12-24 — review follow-up (PR #9557)
+
+- Cytoplasm rows brought into line with `projects/CYTOPLASM.md`: the IEA row and the two EXP rows
+  whose own evidence does not resolve a compartment are now TOO_GENERAL, as is the PMID:26496608
+  row, whose only P-body quote came from PMID:26496607. The PMID:26496607 row keeps MODIFY to
+  P-body because its own abstract states that localisation, so one same-term action difference
+  remains and is intended.
+- The transport REMOVE rows now also quote the curated UniProt caution they rely on
+  [file:ARATH/EIN2/EIN2-uniprot.txt "Probably not involved in iron uptake"].
+- A TM6 methionine residue claim was tried and withdrawn: the positions did not resolve against
+  the real sequences and the residue validator rejected them. The observation stays in
+  `interpro/panther/PTHR11706/PTHR11706-bioinformatics/RESULTS.md` as an alignment-column note.
+
+## 2026-12-24 — corrections to the entries above
+
+Two statements in the 2026-09-11 entry above were reversed by later work and are left in
+place as the record of what was thought then:
+
+- The mRNA/P-body rows are no longer MODIFY. Both `GO:0003729` rows are ACCEPT on their own
+  interactome-capture evidence, and the 3'-UTR specificity is a NEW `GO:0003730` row citing
+  PMID:26496607, which is the paper that demonstrates it.
+- The PMID:25843012 cytoplasm row is no longer UNDECIDED; it is TOO_GENERAL under
+  `projects/CYTOPLASM.md`, since this review asserts the ER membrane location that entails it.
+
+A quote on the PMID:27729395 row was also replaced: it had begun after the negation in
+"As no prior experimental RNA binding evidence exists...", so the fragment read as asserting
+the opposite of the source. It now quotes the capture sentence instead.

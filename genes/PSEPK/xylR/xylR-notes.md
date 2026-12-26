@@ -37,3 +37,18 @@
 ## Review Position
 
 - This review should explicitly state that the curated protein is the plasmid-borne `xylR` regulator (`P06519`, taxon 303) placed under the `PSEPK` folder only because the request was framed around the KT2440 project bucket.
+
+
+## 2026-12-18 — final calibration boundary review
+
+P06519 remains the pWW0 XylR from the mt-2 lineage (taxon 303), reviewed in this PSEPK folder for the KT2440(pWW0) experimental context. It is outside the native KT2440 chromosomal TF census. The existing alternative_records, record-evidence and sequence-comparison artifacts are unchanged; the A0A1L7N7J0 reference-proteome candidate has not been promoted to the same locus.
+
+Withdrew the two authored NEW proposals GO:0042203 toluene catabolic process and GO:0042184 xylene catabolic process, and removed them from core directly_involved_in. XylR regulates expression of the enzymes; it does not carry out those reactions. The toluene/xylene upper pathway remains regulated biological context in the description and notes. Original GOA rows are retained. ATP binding is core mechanistic work and changes from KEEP_AS_NON_CORE to ACCEPT.
+
+The original regulation IEA maps through IPR002078, whose description was checked at https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR002078/ on 2026-12-18:
+
+> Some bacterial regulatory proteins activate the expression of genes from promoters recognised by core RNA polymerase associated with the alternative sigma-54 factor.
+
+That source supports the existing positive-transcription-regulation refinement. It does not establish the negative sign. The separate primary [PMID:9489676](https://pubmed.ncbi.nlm.nih.gov/9489676/) abstract describes Pr autorepression, so GO:0045892 is proposed as NEW/TAS. In vitro experiments used the constitutively active N-terminal deletion XylRdeltaA, alongside in vivo observations in P. putida(pWW0). These are not purified full-length ligand-binding measurements. The source remains abstract-only; it was not refreshed or manually edited.
+
+Provider reports are preserved as literature guides, not independent experimental corroboration. No KT2440-only regulatory sidecar is created because its identity class requires a KT2440 locus and taxon160488. Pu/Ps activation and Pr repression remain explicit in the review and this primary-source account rather than coercing the plasmid protein into the wrong identity.

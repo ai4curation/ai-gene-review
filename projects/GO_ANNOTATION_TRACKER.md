@@ -294,6 +294,16 @@ Enforcement, all built on `src/ai_gene_review/shadow_issues/guard.py`:
   `report-same-model.md`'s follow-up section is restored to its original text
   with a dated addendum, rather than corrected in place.
 
+- 2026-12-21: the worker moves to a local Orca bot, briefed by
+  [GO_ANNOTATION_TRACKER/orca-worker.md](GO_ANNOTATION_TRACKER/orca-worker.md).
+  The scheduled workflow lost runs to shared quota at its fixed hour (2026-12-18
+  to 12-20), and earlier to an expiring token, and could not answer review
+  comments on its own PRs. Its `schedule:` trigger is removed in every cron
+  profile; `workflow_dispatch` remains as a fallback, and the same prompt stays
+  the canonical protocol. The bot skips mechanical cases such as pure
+  redundancy (an entry mapping a term and its own `is_a` ancestor, as in
+  go-annotation 6716) and sees each PR through review to the merge queue.
+
 ## Next steps
 
 - Let the worker triage the backfill, starting with the 75 issues that have

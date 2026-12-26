@@ -29,3 +29,22 @@ Reviewer: Claude (AI-assisted). Session date: 2026-11-10.
 - Core functions now cite publications/UniProt rather than a GO_REF; GO:0016887 is the first core
   function (module function), with GO:0003684 damaged DNA binding as the second.
 - Other verdicts kept, now with supporting quotes on every row.
+
+
+## 2026-12-18 NER module audit
+
+Rewrote the GO:0009381 rationale around recognition/loading, lesion positioning, and UvrC incision chemistry; the imported `enables` qualifier is not evidence. The core contribution to the assembled excinuclease remains explicit. Machine-derived annotation fields and family placements are unchanged.
+
+SOS response is UNDECIDED: PMID:17933893 was refreshed through the publication fetcher and its body read, but the extracted Table 1 omits the gene-level entries. Neither E. coli regulation nor P. aeruginosa noninduction establishes this KT2440 assignment. No negative claim is inferred from missing table data.
+
+
+## 2026-12-19 PR #8913 review follow-up
+
+Removed the contradictory qualifier disclaimer from the GO:0009381 rationale; the biochemical division of labor and retained core contribution remain unchanged.
+
+Resolved the prior extraction gap by reading [PMID:17933893](https://journals.asm.org/doi/10.1128/jb.01213-07), Figure 1 and Table 1. Figure 1 places uvrB (PP_1974) inside the LexA1 group with a filled promoter-motif marker. Its caption reports microarray induction above twofold and RT-PCR confirmation. Table 1 lists KT2440 transcriptional units down the rows and other organisms across columns: the uvrB minus sign is P. aeruginosa, not KT2440. SOS response is now KEEP_AS_NON_CORE. This is expression/regulon evidence, not a uvrB-specific purified binding assay. No quotation was fabricated for the cache, which omits the figure/table.
+
+
+## 2026-12-22 — Review follow-up: reproducible SOS evidence
+
+Read the cached full text and Table 2 of PMID:21261833: PP_1974/uvrB is induced 2.171-fold under sublethal formaldehyde and is among the tested DNA-repair mutants. This corroborates native damage-responsive expression, without proving LexA dependence. Added its checkable narrative quote, the cached PMID:17933893 table legend, and a CHECK_FIGURES_TABLES request for the publisher-only species alignment. The KEEP_AS_NON_CORE action and all imported annotation fields remain unchanged.
