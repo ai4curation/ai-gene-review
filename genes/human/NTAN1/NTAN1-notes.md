@@ -19,6 +19,9 @@ Mouse Ntan1 retains Asn selectivity in yeast. The related native enzyme purified
 - PMID:8910481 — “The expression of mouse NtN-amidase in S. cerevisiae nta1Delta was used to verify that NtN-amidase retains its asparagine selectivity in vivo and can implement the asparagine-specific subset of the N-end rule.”
 - PMID:8089117 — “An apparently unique enzyme, designated protein NH2-terminal asparagine deamidase (PNAD), that specifically converts NH2-terminal asparagine residues of peptide and protein substrates to aspartic acid, has been isolated to homogeneity from porcine liver by an eight-step procedure.”
 
+Purified human NTAN1 failed to hydrolyze the DIAP1-derived peptide.
+- PMID:21375249 — “Moreover, hNTAN1 was unable to hydrolyze N1-DIAP (data not shown), suggesting the possibility that NTAN1-mediated deamidation of the DIAP1 substrate in vivo (28) may be additionally dependent on interactions between NTAN1 and other (unidentified) protein factors.”
+
 Drosophila DIAP1 is an Asn-degron substrate after cleavage. The Öbek study reports a glial phenotype; neither observation establishes the identity of human substrates.
 - PMID:12692559 — “Here we show that Drosophila IAP 1 (DIAP1) is degraded by the 'N-end rule' pathway and that this process is indispensable for regulating apoptosis.”
 - PMID:12692559 — “Caspase-mediated cleavage of DIAP1 at position 20 converts the more stable pro-N-degron of DIAP1 into the highly unstable, Asn-bearing, DIAP1 N-degron of the N-end rule degradation pathway.”
@@ -38,6 +41,7 @@ Immunohistochemistry of primary human glioblastoma showed cytoplasmic protein. I
 - PMID:42652251 — “NTAN1-positive signals were mainly detected in the cytoplasm of tumor cells.”
 - file:human/NTAN1/NTAN1-source-records.md — “Immunofluorescent staining of human cell line A-431 shows localization to nucleoplasm and the Golgi apparatus.”
 - file:human/NTAN1/NTAN1-source-records.md — “HPA051418 | U-251MG | nucleoplasm, golgi apparatus”
+- file:human/NTAN1/NTAN1-source-records.md — “HPA051418 | U2OS | nucleoplasm, actin filaments”
 
 The MEOX2 and RIPK1 interactions came from different experiments. Pair-specific IntAct records identify the partners; neither screen establishes a catalytic role for them.
 - PMID:32296183 — “Here we present a human 'all-by-all' reference interactome map of human binary protein interactions, or 'HuRI'.”
@@ -47,6 +51,6 @@ The MEOX2 and RIPK1 interactions came from different experiments. Pair-specific 
 
 ## Scope
 
-All eleven imported GOA rows retain their qualifiers and individual WITH/FROM entities. Human HPA cell-line immunofluorescence supplies the additional Golgi observation. Nuclear localization does not establish nuclear catalysis. The mouse GFP fusion distributes across two locations and the pig liver preparation cannot resolve an organelle. No production GO-CAM activity for Q96AB6 was indexed.
+All eleven imported GOA rows retain their qualifiers and individual WITH/FROM entities. HPA gives the human ICC/IF record an approved reliability rating. HPA051418 stains nucleoplasm in all three cell lines, but its additional signal in U2OS is actin filaments. The Golgi observation in two lines is recorded as antibody-specific evidence without a proposed annotation. Nuclear activity is retained as an inference from conserved activity and localization within the seeded animal clade. The reaction compartment was not directly measured. [GO annotation relations](https://geneontology.org/docs/go-annotations/#relations-between-a-gene-product-and-a-cellular-component) The mouse GFP fusion distributes across two locations and the pig liver preparation cannot resolve an organelle. No production GO-CAM activity for Q96AB6 was indexed.
 
 Manual literature review used the primary studies above. The configured Perplexity deep-research provider was unavailable. The two microscopy passages from PMID:10805755 are verified signed excerpts from Discussion (vii), p. 4146 of the [Caltech repository copy](https://authors.library.caltech.edu/6702/1/KWOmcb00.pdf).

@@ -6,6 +6,10 @@ Antibody HPA051418, immunofluorescence in human cells. Image caption and cell-li
 
 Immunofluorescent staining of human cell line A-431 shows localization to nucleoplasm and the Golgi apparatus.
 
+ICC/IF reliability (human cell expression, HPA v26):
+
+    <verification type="reliability">approved</verification>
+
 HPA051418 | A-431 | nucleoplasm, golgi apparatus
 HPA051418 | U-251MG | nucleoplasm, golgi apparatus
 HPA051418 | U2OS | nucleoplasm, actin filaments
