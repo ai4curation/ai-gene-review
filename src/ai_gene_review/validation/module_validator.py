@@ -1531,10 +1531,12 @@ def validate_terms(
 
     for curie, label in terms:
         if PTN_ID_RE.match(curie):
-            # PTN ancestral nodes share the PANTHER prefix but are not in the
-            # PANTHER OBO (which covers families/subfamilies). They get a
-            # stronger check than existence in validate_paint_ptns: a declared
-            # node must carry real, positive, non-negated PAINT IBD support.
+            # PTN nodes share the PANTHER prefix but are not in the PANTHER OBO
+            # (which covers families/subfamilies). An ancestral node gets a
+            # stronger check than existence in validate_paint_ptns (it must
+            # carry positive, non-negated PAINT IBD support); a clade node is
+            # checked against its family tree, and its label against the bare
+            # id, in validate_clade_nodes.
             continue
         prefix = curie.split(":", 1)[0] if ":" in curie else curie
         if prefix not in adapter_map:

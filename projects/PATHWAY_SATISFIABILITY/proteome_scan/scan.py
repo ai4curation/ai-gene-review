@@ -54,7 +54,15 @@ Usage (from the repository root)::
     uv run python projects/PATHWAY_SATISFIABILITY/proteome_scan/scan.py \
         UP000000625 UP000035170 -o projects/PATHWAY_SATISFIABILITY/proteome_scan/results
 
-Each output file gives status counts for every module by scope, and per-module detail
+This scan differs from ``ai_gene_review.module_scan`` (the ``scan-module`` CLI), which
+takes one module and searches target genomes for its members through the InterPro API
+and phmmer. This one runs no search: it takes every module and one proteome's existing
+annotation, and evaluates the module logic.
+
+Each output file records the run date, the GO release and the PANTHER tree release, a
+``summary_in_scope`` block (the counts the README reports) and status counts for every
+module by scope. UniProt content is whatever the cached download holds; its release is
+not recorded. Per-module detail is given
 only for in-scope modules (``in_clade`` or ``undeclared``) that have an annotation hole
 or a missing step. Downloads are cached in the git-ignored ``.cache/proteome_scan``.
 """
@@ -63,6 +71,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import datetime
 import io
 import json
 import re
@@ -94,6 +103,8 @@ UNIPROT = "https://rest.uniprot.org"
 GO_OBO = "https://purl.obolibrary.org/obo/go/go-basic.obo"
 CACHE = Path(".cache/proteome_scan")
 FIELDS = "accession,reviewed,gene_primary,gene_oln,protein_name,go_id,xref_panther,xref_interpro,xref_ncbifam,xref_pfam"
+PARENT = re.compile(r"^(?:is_a: |relationship: part_of )(GO:\d+)")
+IN_SCOPE = ("in_clade", "undeclared")
 PANTHER_FAMILY = re.compile(r"^PANTHER:(PTHR\d+)")
 BINOMIAL = re.compile(r"^[A-Z][a-z]+ [a-z]")
 #: Selector prefixes a UniProt protein table can answer; RFAM and PANTHER PTN nodes are not.
@@ -129,11 +140,49 @@ def go_descendants() -> tuple[dict[str, set[str]], dict[str, str], dict[str, str
                 labels[term] = line[6:]
             elif line.startswith("alt_id: "):
                 alt[line[8:]] = term
-            elif line.startswith("is_a: "):
-                children[line[6:16]].add(term)
-            elif line.startswith("relationship: part_of "):
-                children[line[22:32]].add(term)
+            elif match := PARENT.match(line):
+                children[match.group(1)].add(term)
     return children, alt, labels
+
+
+def go_release() -> str:
+    """The ``data-version`` of the cached go-basic file."""
+    match = re.search(r"^data-version: (\S+)", cached("go-basic.obo", GO_OBO), re.MULTILINE)
+    return match.group(1) if match else "unknown"
+
+
+def summarize(results: dict[str, dict]) -> dict:
+    """Counts over in-scope modules, the numbers the README table reports.
+
+    A step reached through ``module_ref`` appears in every module that includes it; holes
+    and missing steps are counted once per step (the ``module#`` prefix is dropped).
+    Missing steps are counted only in near-complete modules.
+
+    >>> hole = {"step": "m#a", "candidate_count": 1}
+    >>> results = {
+    ...   "x": {"scope": "in_clade", "status": "SATISFIED_BY_FAMILY", "annotation_holes": [hole]},
+    ...   "y": {"scope": "undeclared", "status": "NEAR_COMPLETE",
+    ...         "annotation_holes": [{"step": "a", "candidate_count": 1}, {"step": "b", "candidate_count": 3}],
+    ...         "missing_steps": [{"absent": [{"step": "c"}, {"step": "m#c"}]}]},
+    ...   "z": {"scope": "out_of_clade", "status": "NEAR_COMPLETE", "missing_steps": [{"absent": [{"step": "d"}]}]}}
+    >>> summarize(results)
+    {'modules': {'SATISFIED_BY_FAMILY': 1, 'NEAR_COMPLETE': 1}, 'annotation_holes': 2, 'single_candidate_holes': 1, 'missing_steps': 1}
+    """
+    in_scope = [r for r in results.values() if r["scope"] in IN_SCOPE]
+    holes = {h["step"].split("#")[-1]: h for r in in_scope for h in r.get("annotation_holes", [])}
+    missing = {
+        a["step"].split("#")[-1]
+        for r in in_scope
+        if r["status"] == "NEAR_COMPLETE"
+        for gap in r.get("missing_steps", [])
+        for a in gap["absent"]
+    }
+    return {
+        "modules": dict(Counter(r["status"] for r in in_scope)),
+        "annotation_holes": len(holes),
+        "single_candidate_holes": sum(h["candidate_count"] == 1 for h in holes.values()),
+        "missing_steps": len(missing),
+    }
 
 
 class Trees:
@@ -406,6 +455,8 @@ def scan(
         counts[entry["scope"]][entry["status"]] += 1
     return {
         "proteome": upid,
+        "run_date": datetime.datetime.now(tz=datetime.UTC).date().isoformat(),
+        "go_release": go_release(),
         "organism": proteome.organism,
         "taxon": f"NCBITaxon:{proteome.taxon_id}",
         "proteins": len(proteome.proteins),
@@ -413,12 +464,13 @@ def scan(
         "with_go": len(set().union(*proteome.by_go.values())) if proteome.by_go else 0,
         "with_panther": len(set().union(*(v for k, v in proteome.by_selector.items() if k.startswith("PANTHER:")), set())),
         "panther_tree_releases": sorted(trees.releases) if trees else [],
+        "summary_in_scope": summarize(results),
         "status_by_scope": {s: dict(c) for s, c in sorted(counts.items())},
         # Detail only where a curator has something to act on: in-scope modules with a hole or a gap.
         "modules": {
             stem: entry
             for stem, entry in results.items()
-            if entry["scope"] in ("in_clade", "undeclared")
+            if entry["scope"] in IN_SCOPE
             and (entry.get("annotation_holes") or entry.get("missing_steps"))
         },
     }

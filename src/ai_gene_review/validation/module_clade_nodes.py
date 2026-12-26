@@ -5,7 +5,8 @@ family tree". Unlike ``ancestral_nodes`` it makes no claim that a function arose
 the node, so it needs no PAINT IBD. It is checked against the family tree of the
 pinned PANTHER release (``ai_gene_review.etl.panther_trees``):
 
-* each id is a well-formed ``PANTHER:PTN<digits>``;
+* each id is a well-formed ``PANTHER:PTN<digits>``, and a ``label``, when given, is
+  the bare node id (a PTN has no name, so any other label is invented);
 * the descriptor names a PANTHER family (in ``term`` or ``family_terms``), which
   says whose tree the node belongs to;
 * each node is a node of one of those trees;
@@ -49,6 +50,8 @@ class CladeNodeUse:
     #: PANTHER family ids (``PTHR<digits>``) named by the descriptor's ``term`` and ``family_terms``.
     families: frozenset[str]
     representative_accessions: frozenset[str]
+    #: ``(curie, label)`` of the nodes whose label is not the bare node id.
+    mislabelled: tuple[tuple[str, str], ...] = ()
 
 
 def _term_id(descriptor: object) -> str:
@@ -76,7 +79,7 @@ def iter_clade_node_uses(obj: object, path: str = "$") -> Iterator[CladeNodeUse]
     ('$.family.clade_nodes', ('PANTHER:PTN1',), ['PTHR1', 'PTHR2'], ['P1'])
     """
     if isinstance(obj, dict):
-        if isinstance(obj.get("clade_nodes"), list):
+        if isinstance(obj.get("clade_nodes"), list) and obj["clade_nodes"]:
             curies = [_term_id(obj), *(t.get("id", "") for t in _as_list(obj.get("family_terms")) if isinstance(t, dict))]
             families = frozenset(m.group(1) for c in curies if isinstance(c, str) and (m := PANTHER_FAMILY_RE.match(c)))
             accessions = frozenset(
@@ -87,6 +90,14 @@ def iter_clade_node_uses(obj: object, path: str = "$") -> Iterator[CladeNodeUse]
             yield CladeNodeUse(
                 path=f"{path}.clade_nodes",
                 ptn_curies=tuple(_term_id(node) or "<missing>" for node in obj["clade_nodes"]),
+                mislabelled=tuple(
+                    (_term_id(node), label)
+                    for node in obj["clade_nodes"]
+                    if isinstance(node, dict)
+                    and isinstance(node.get("term"), dict)
+                    and (label := node["term"].get("label")) is not None
+                    and label != _term_id(node).split(":", 1)[-1]
+                ),
                 families=families,
                 representative_accessions=accessions,
             )
@@ -102,6 +113,10 @@ def validate_clade_nodes(uses: list[CladeNodeUse], load_tree: TreeLoader) -> tup
     errors: list[str] = []
     warnings: list[str] = []
     for use in uses:
+        errors.extend(
+            f"{use.path}: the label of {curie} must be the bare node id, got {label!r}"
+            for curie, label in use.mislabelled
+        )
         malformed = [c for c in use.ptn_curies if not PTN_ID_RE.match(c)]
         if malformed:
             errors.extend(f"{use.path}: expected clade node id PANTHER:PTN<digits>, got {c}" for c in malformed)

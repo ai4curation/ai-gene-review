@@ -14,6 +14,11 @@ cross-references. No sequence search is run. The logic is `module_logic.py`; the
 adds one oracle. The scoring levels, module statuses and taxon scopes are defined in
 the docstring of `scan.py`.
 
+`ai-gene-review scan-module` (`src/ai_gene_review/module_scan.py`) answers a different
+question: it takes one module and searches target genomes for its members through the
+InterPro API and phmmer. This scan runs no search; it takes every module and one
+proteome's existing annotation, and evaluates the module logic.
+
 ```bash
 uv run python projects/PATHWAY_SATISFIABILITY/proteome_scan/scan.py \
     UP000000625 UP000035170 -o projects/PATHWAY_SATISFIABILITY/proteome_scan/results
@@ -27,22 +32,25 @@ It produces two kinds of lead for a curator:
   present with at most two gaps. Members of a sibling PANTHER subfamily are listed as
   paralog candidates.
 
-## First run (2026-11-26)
+## Results (run of 2026-12-26)
 
-Eight proteomes, 888 modules, GO release 2026-07-26. Counts are for modules in scope
-(root taxon contains the organism, or no taxon declared). "Single" holes have exactly
-one candidate protein.
+Eight proteomes, 888 modules, GO release 2026-07-26, PANTHER trees of release 20. The
+table is the `summary_in_scope` block of each file in `results/`: counts are for
+modules in scope (root taxon contains the organism, or no taxon declared). A step
+reached through `module_ref` appears in every module that includes it, so holes and
+missing steps are counted once per step. "Single" holes have exactly one candidate
+protein. Missing steps are the distinct absent steps of near-complete modules.
 
 | Proteome | Organism | Proteins (reviewed) | Satisfied | By family only | Near complete | Holes (single) | Missing steps |
 |---|---|---|---|---|---|---|---|
-| UP000000625 | *E. coli* K-12 | 4403 (4403) | 172 | 7 | 20 | 13 (8) | 24 |
-| UP000000556 | *P. putida* KT2440 | 5527 (745) | 178 | 8 | 22 | 32 (19) | 27 |
-| UP000035170 | *Variovorax paradoxus* | 6788 (1) | 125 | 31 | 24 | 87 (57) | 29 |
-| UP000001425 | *Synechocystis* PCC 6803 | 3508 (1115) | 79 | 17 | 18 | 32 (25) | 21 |
-| UP000002480 | *Rickettsia prowazekii* | 832 (584) | 34 | 10 | 12 | 29 (26) | 13 |
-| UP000000805 | *M. jannaschii* | 1786 (1786) | 15 | 4 | 11 | 12 (10) | 15 |
-| UP000002311 | *S. cerevisiae* | 6067 (6067) | 146 | 11 | 31 | 30 (15) | 38 |
-| UP000006906 | *Chlamydomonas reinhardtii* | 18840 (109) | 110 | 30 | 32 | 66 (37) | 34 |
+| UP000000625 | *E. coli* K-12 | 4403 (4403) | 172 | 7 | 19 | 13 (8) | 21 |
+| UP000000556 | *P. putida* KT2440 | 5527 (745) | 178 | 8 | 22 | 32 (19) | 26 |
+| UP000035170 | *Variovorax paradoxus* | 6788 (1) | 125 | 31 | 24 | 87 (57) | 33 |
+| UP000001425 | *Synechocystis* PCC 6803 | 3508 (1115) | 79 | 17 | 18 | 32 (25) | 22 |
+| UP000002480 | *Rickettsia prowazekii* | 832 (584) | 34 | 10 | 12 | 29 (26) | 15 |
+| UP000000805 | *M. jannaschii* | 1786 (1786) | 15 | 4 | 11 | 12 (10) | 19 |
+| UP000002311 | *S. cerevisiae* | 6067 (6067) | 146 | 11 | 31 | 30 (15) | 36 |
+| UP000006906 | *Chlamydomonas reinhardtii* | 18840 (109) | 110 | 30 | 32 | 66 (37) | 31 |
 
 What the run shows:
 
@@ -60,8 +68,10 @@ What the run shows:
   for 3-oxoadipate CoA-transferase, PaaH for carnitine dehydrogenase). Family
   membership alone does not separate paralogs, so a hole is a lead, not a proposal.
 - **Some leads are about the module, not the genome.** *E. coli* flagellar assembly
-  reports FliQ and FlgC as missing because the module selects one PANTHER subfamily
-  and the *E. coli* proteins sit in another; the paralog candidates name them. (Fixed after this run: the two steps now also list the sibling subfamily, the NCBIfam model and its InterPro entry, and the committed results reflect that.) A
+  reported FliQ and FlgC as missing because the module selected one PANTHER subfamily
+  and the *E. coli* proteins sat in another, with the paralog candidates naming them. The two
+  steps now also list the sibling subfamily, the NCBIfam model, its InterPro entry and a clade
+  node, so the results above no longer show this gap. A
   selector that covers a fused enzyme (the ADP-heptose module lists the GmhA subfamily
   on the HldE steps for a fused representative) offers GmhA as a candidate for the
   kinase step.

@@ -224,8 +224,11 @@ Design notes:
   across families); a family may therefore carry more than one node.
 - Use `clade_nodes` on family descriptors to say which proteins are meant when
   no single subfamily does: "the proteins below this node of the PANTHER family
-  tree". Several nodes are a union. A clade node only delimits membership; it
-  makes no claim about where a function arose and needs no IBD. Read the node
+  tree". A clade node adds members: the descriptor selects the union of the
+  proteins below its clade nodes and those matched by `term` and
+  `family_terms`, so a node never narrows the other groundings and may cover
+  only part of the group. It states membership only; it makes no claim about
+  where a function arose and needs no IBD. Read the node
   from the family tree (the PANTHER `treeinfo` service), never guess it. The
   descriptor must also name the PANTHER family whose tree the node is in, and
   its `representative_members` that are leaves of that tree must sit below the

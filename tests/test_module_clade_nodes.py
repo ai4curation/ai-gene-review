@@ -108,8 +108,58 @@ def test_atom_carries_clade_node_ids():
     assert atom.family_ids == ("PANTHER:PTHR1:SF2",)
 
 
-def test_flagellar_module_declares_clade_nodes():
-    """The pilot module's FlgC and FliQ steps keep their tree-node selectors."""
-    module = yaml.safe_load(Path("modules/bacterial_flagellar_assembly_export.yaml").read_text())
-    nodes = {curie for use in iter_clade_node_uses(module) for curie in use.ptn_curies}
-    assert {"PANTHER:PTN001252392", "PANTHER:PTN002145799"} <= nodes
+def test_label_must_be_the_bare_node_id():
+    descriptor = family(["PANTHER:PTN2"])
+    descriptor["clade_nodes"][0]["term"]["label"] = "FLAGELLAR CLADE"
+    errors, _ = check(descriptor)
+    expected = (
+        "$.module.annotons[0].participant.family.clade_nodes: "
+        "the label of PANTHER:PTN2 must be the bare node id, got 'FLAGELLAR CLADE'"
+    )
+    assert errors == [expected]
+
+
+def test_empty_clade_nodes_is_not_a_use():
+    assert list(iter_clade_node_uses(doc(family([])))) == []
+
+
+FIXTURE = yaml.safe_load(Path("tests/input/panther_clade_nodes.yaml").read_text())
+MODULES_WITH_CLADE_NODES = ["modules/bacterial_flagellar_assembly_export.yaml"]
+
+
+def fixture_tree(family_id: str):
+    """The recorded clades of one family as a compact tree (only the recorded nodes are known)."""
+    clades = [c for c in FIXTURE["clades"] if c["family"] == family_id]
+    if not clades:
+        return None
+    return {
+        "leaves": {leaf["leaf"]: leaf for clade in clades for leaf in clade["leaves"]},
+        "under": {clade["node"]: [leaf["leaf"] for leaf in clade["leaves"]] for clade in clades},
+    }
+
+
+@pytest.mark.parametrize("path", MODULES_WITH_CLADE_NODES)
+def test_module_clade_nodes_hold_against_recorded_leaf_sets(path):
+    """Every clade node a module declares is recorded, and its tree members sit below it.
+
+    The recorded leaf sets stand in for the PANTHER tree while the pinned release
+    differs from the one the API serves, when the live check only warns.
+    """
+    uses = list(iter_clade_node_uses(yaml.safe_load(Path(path).read_text())))
+    assert uses
+    assert validate_clade_nodes(uses, fixture_tree) == ([], [])
+
+
+@pytest.mark.parametrize(
+    "node, leaf_count, subfamilies, member",
+    [
+        ("PTN002145799", 11, {"PTHR34040:SF2", "PTHR34040:SF8"}, "P0AC07"),
+        ("PTN001252392", 23, {"PTHR30435:SF2", "PTHR30435:SF29", "PTHR30435:SF33"}, "P0ABX2"),
+    ],
+)
+def test_recorded_clades_match_what_the_flagellar_module_says(node, leaf_count, subfamilies, member):
+    """The leaf counts and subfamilies stated in the module descriptions are the recorded ones."""
+    clade = next(c for c in FIXTURE["clades"] if c["node"] == node)
+    assert len(clade["leaves"]) == leaf_count
+    assert {leaf["subfamily"] for leaf in clade["leaves"]} == subfamilies
+    assert member in {leaf["uniprot"] for leaf in clade["leaves"]}
