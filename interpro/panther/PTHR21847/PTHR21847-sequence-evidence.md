@@ -1,8 +1,8 @@
 # PTHR21847 alignment evidence
 
-Across the PANTHER 19.0 family alignment, mouse Q9D581 matches human A6NFE3 at 89 of 127 paired residues and bovine A0A3Q1LQN3 at 93 of 127. Leishmania major Q4Q1T1 matches human EFCAB10 at 23 of 119 paired residues. The release tree also contains five Paramecium copies. The ungapped bovine sequence matches PDB 9FQR entity 88 through residues 1–130. The two terminal residues (AF) of the deposited 132-residue entity are absent from the family alignment.
+In the PANTHER 19.0 alignment, human A6NFE3 matches mouse Q9D581 at 89 of 127 paired residues and bovine A0A3Q1LQN3 at 93 of 127. Mouse Q9D581 and bovine A0A3Q1LQN3 match at 87 of 130 paired residues. Leishmania major Q4Q1T1 matches human EFCAB10 at 23 of 119 paired residues. The release tree also contains five Paramecium copies. The ungapped bovine sequence matches PDB 9FQR entity 88 through residues 1–130. The two terminal residues (AF) of the deposited 132-residue entity are absent from the family alignment.
 
-Read the tree and alignment for PTHR21847 from PANTHER19.0.sqlite using PantherRelease.tree and PantherRelease.alignment. For every leaf below AN0 count columns with letters in both that row and AN17 (A6NFE3). Count identical letters among the paired columns. The denominator excludes gaps in either protein.
+Read the tree and alignment for PTHR21847 from PANTHER19.0.sqlite using PantherRelease.tree and PantherRelease.alignment. For the mouse–bovine comparison, use AN22 and AN27 as the two rows. For every leaf below AN0 count columns with letters in both that row and AN17 (A6NFE3). Count identical letters among the paired columns. The denominator excludes gaps in either protein.
 
 ```text
 Species code | UniProtKB | Paired residues | Identities to A6NFE3
@@ -44,3 +44,5 @@ PARTE | A0BKU0 | 118 | 23
 PARTE | A0BDV4 | 118 | 27
 PARTE | A0E2Y7 | 118 | 25
 ```
+
+In the release columns aligned to human residues 76–87, mouse Q9D581 reads DMAGRGCISFVQ and bovine A0A3Q1LQN3 reads DSSNKGSISFVQ. Select the 12 columns for ungapped human positions 76 through 87 on AN17 and read those columns on AN22 and AN27.
