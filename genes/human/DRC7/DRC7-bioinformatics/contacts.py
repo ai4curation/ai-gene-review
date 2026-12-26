@@ -1,6 +1,7 @@
 """Report DRC7 contacts to N-DRC scaffolds from the deposited human 8J07 coordinates.
 
-Run with the repository Python and the RCSB download 8J07.cif.gz as the argument.
+From the repository root, run with the SciPy dependency declared in pyproject.toml:
+uv run python genes/human/DRC7/DRC7-bioinformatics/contacts.py 8J07.cif.gz
 Counts refer to modeled C-alpha positions, using label asym IDs, not binding energies.
 """
 import argparse
