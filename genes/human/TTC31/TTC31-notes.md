@@ -16,7 +16,7 @@ HPA041783 gave cytosolic staining in all three lines and additional nucleoplasmi
 
 ## Literature search
 
-Europe PMC searches on 2026-12-26 used TTC31, Q49AM3 and the expanded gene names. The title/abstract search returned two articles. A full-text search retrieved the centriole experiments in Figure 4 of PMID:24104479. QuickGO returned no existing human annotations for Q49AM3. Human RBM14 and KAT2A carry experimental GO:0046600 annotations. The human gene review relies on the TTC31 perturbation study.
+Europe PMC searches on 2026-12-26 used TTC31, Q49AM3 and the expanded gene names. The title/abstract search returned two articles. A full-text search retrieved the centriole experiments in Figure 4 of PMID:24104479. QuickGO returned no existing human annotations for Q49AM3. QuickGO lists GO:0046600 for human RBM14 (Q96PK6, IMP, PMID:25385835) and KAT2A (Q92830, IDA, PMID:27796307). The RBM14 authors report, “Depletion of RBM14 in human cells induces ectopic formation of centriolar protein complexes through function of the STIL/CPAP complex.” [PMID:25385835] The KAT2 study concludes, “Overall, our study identifies the global human KAT2A/2B acetylome and uncovers that KAT2A/2B acetylation of PLK4 prevents centrosome amplification.” [PMID:27796307] Figure 4G of the TTC31 study counts centrioles but does not stratify by ploidy; the TTC31 inference rests on that perturbation study.
 
 The HEK293 promoter study tests regulatory DNA. [PMID:21790010] “The vectors containing genes of two fluorescent proteins--green (EGFP) and red (DsRed2) in opposite orientations separated by the fragment of CCDC142-TTC31 intergenic region were constructed. In HEK293 cells transfected with these vectors simultaneous expression of two fluorescent proteins is observed.”
 
