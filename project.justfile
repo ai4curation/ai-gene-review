@@ -403,6 +403,12 @@ function-requirements command *args="":
 gocam-lint *args="":
     uv run ai-gene-review gocam-lint {{args}}
 
+# Rank reviewed GO-CAM models worst to best by mean activity verdict (TSV)
+# Example: just rank-gocams --min-activities 3 --limit 20
+# Example: just rank-gocams -o reports/gocam-ranking.tsv
+rank-gocams *args="":
+    uv run ai-gene-review rank-gocams {{args}}
+
 # Check GO-CAM activity locations against the disjoint compartment model
 # (unresolved occurs_in terms; causal edges between non-adjacent compartments)
 # Example: just gocam-compartments 59cc772c00000000
