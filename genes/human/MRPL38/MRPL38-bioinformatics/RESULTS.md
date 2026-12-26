@@ -15,5 +15,13 @@ d=genes/human/MRPL38/MRPL38-bioinformatics
 python "$d/inventories.py" human.mitocarta3.0.xls mmc2.xlsx > "$d/inventories.tsv"
 python "$d/participants.py" > "$d/participants.tsv"
 python "$d/matrix_location.py" > "$d/matrix_location.tsv"
-python "$d/interactions.py" > "$d/interactions.tsv"
+python interpro/panther/PTHR11362/interactions.py MRPL38 > "$d/interactions.tsv"
+```
+
+The human 39S and intact 55S models each resolve 28 mL38–16S rRNA residue pairs at 4 Å or closer. Six pairs meet that cutoff for structural tRNA-Val in 3J7Y and seven in 3J9M. The phosphate nearest Arg27 belongs to 16S rRNA A2073 (polymer position 403). The one nearest Arg59 belongs to tRNA-Val C1624 (polymer position 24). Model 1 uses author chain 6 for mL38, A for 16S rRNA and B for tRNA-Val. The script checks the protein sequence and reads partner names from PDBe. Each deposited mmCIF hash appears in the output. [Structure measurements](structure.tsv)
+
+```sh
+d=genes/human/MRPL38/MRPL38-bioinformatics
+python "$d/structure.py" > "$d/structure.tsv"
+python "$d/records.py" > "$d/records.tsv"
 ```

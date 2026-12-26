@@ -1,23 +1,27 @@
-# PEBP1 and RAF signaling
+# PEBP1
 
-PEBP1 (RKIP) inhibits MEK activation by RAF1. The original study recovered RKIP from a human cDNA library and tested the signaling effect in mammalian cells. Biochemical work identified overlapping sites for RAF1 and MEK on RKIP and showed that binding either kinase can inhibit signal transfer. [Yeung et al., PMID:10490027](https://pubmed.ncbi.nlm.nih.gov/10490027/) · [Mechanistic study, PMID:10757792](https://pubmed.ncbi.nlm.nih.gov/10757792/)
+RKIP blocks Raf-dependent MEK phosphorylation by separating the kinase and its substrate. [PMID:10757792](https://pubmed.ncbi.nlm.nih.gov/10757792/) “RKIP is able to dissociate a Raf-1-MEK complex and behaves as a competitive inhibitor of MEK phosphorylation.”
 
-The reference for the human phosphatidylethanolamine-binding TAS annotation cloned human and rat HCNP precursor cDNAs and reported homology to the bovine lipid-binding protein. Direct bovine ligand measurements and the human sequence assignment are distinct parts of this evidence. The human crystal study resolved a native form and a complex with cacodylate. Human solution measurements subsequently identified a pocket that binds a RAF1 peptide and several small ligands. [HCNP sequence study, PMID:7637590](https://pubmed.ncbi.nlm.nih.gov/7637590/) · [Human crystal structures, PMID:9782050](https://pubmed.ncbi.nlm.nih.gov/9782050/) · [Human ligand study, PMID:22558375](https://pubmed.ncbi.nlm.nih.gov/22558375/)
+In human airway epithelial cells the RAF1 and 15-lipoxygenase interactions are linked. [PMID:21831839](https://pubmed.ncbi.nlm.nih.gov/21831839/) “In vitro, IL-13 induces 15LO1, which preferentially binds to PEBP1, causing PEBP1 to dissociate from Raf-1 and activate ERK.”
 
-## Additional evidence
+15-lipoxygenase bound to PEBP1 can oxidize esterified phosphatidylethanolamine. [PMID:29053969](https://pubmed.ncbi.nlm.nih.gov/29053969/) “We discovered that PEBP1, a scaffold protein inhibitor of protein kinase cascades, complexes with two 15LO isoforms, 15LO1 and 15LO2, and changes their substrate competence to generate hydroperoxy-PE.”
 
-PEBP1 forms complexes with 15-lipoxygenases and changes which lipid substrates the enzymes oxidize. Esterified fatty acids in phosphatidylethanolamine become substrates of the complex. The lipoxygenase supplies the catalytic activity. [Source](https://pubmed.ncbi.nlm.nih.gov/29053969/)
+The human HCNP precursor was assigned by sequence homology. [PMID:7637590](https://pubmed.ncbi.nlm.nih.gov/7637590/) “The deduced amino acid sequences showed homology with those of the bovine brain phosphatidylethanolamine-binding protein and the rat protein associated with the opioid-binding protein.”
 
-The bovine PEBP structure has a surface pocket that binds phosphorylethanolamine and other anions. This result concerns a ligand headgroup in the bovine protein. The original human HCNP paper established the homologous precursor sequence. [Source](https://pubmed.ncbi.nlm.nih.gov/9782057/)
+The bovine structure resolves the polar headgroup of the lipid. [PMID:9782057](https://pubmed.ncbi.nlm.nih.gov/9782057/) “This site also corresponds to the binding site of phosphorylethanolamine, the polar head group of phosphatidylethanolamine.”
 
-Rat Pebp1 (P31044) is the experimental donor for the human MAPK-regulation IBA. Rat and human are orthologs in SF151. Direct RAF1 inhibition studies on the human protein support the transfer to PEBP1. [Source](https://www.pantherdb.org/panther/family.do?clsAccession=PTHR11362)
+Human NMR measurements localize four tested ligands to the same pocket. [PMID:22558375](https://pubmed.ncbi.nlm.nih.gov/22558375/) “All of them bind to the same region centered on the conserved ligand-binding pocket of hPEBP1.”
 
-RBPbase sheet 1 row 27071 is positive for PEBP1 in the Castello human HeLa RNA interactome capture experiment, Hs_HeLa-RIC (RBPBASE000000009.1). [Source](https://apps.embl.de/rbpbase/data/RBPbase_Hs_DescriptiveID.xlsx)
+RNA interactome capture used proliferating human HeLa cells. RBPbase lists PEBP1 for the Castello experiment. [PMID:22658674](https://pubmed.ncbi.nlm.nih.gov/22658674/) “Employing two complementary protocols for covalent UV crosslinking of RBPs to RNA, we describe a systematic, unbiased, and comprehensive approach, termed "interactome capture," to define the mRNA interactome of proliferating human HeLa cells.”
 
-PMID:20458337 reports mass spectrometry on B-cell-derived exosomes. The UniProt annotation extension CL:0000639 denotes a basophil cell of the pars distalis of the adenohypophysis. QuickGO returns 649 UniProt rows for this reference, including 525 carrying that same extension. The publication supports the vesicle location, but the cell context in those records warrants a reference-wide check. [Source](https://pubmed.ncbi.nlm.nih.gov/20458337/)
+The nuclear proteome sampled isolated sperm nuclei. [PMID:21630459](https://pubmed.ncbi.nlm.nih.gov/21630459/) “With this approach, 403 different proteins have been identified from the isolated sperm nuclei.”
 
-The NHLBI human urinary exosome database lists PEBP1 as NP_002558 with eight peptides and credits references 1 and 2. The second reference is the large-scale urinary exosome survey used for this row. [Source](https://esbl.nhlbi.nih.gov/UrinaryExosomes/)
+The urine, saliva and prostate measurements support vesicle-associated PEBP1. The NHLBI list identifies NP_002558 with eight peptides. [PMID:19056867](https://pubmed.ncbi.nlm.nih.gov/19056867/) “Here, we used LC-MS/MS to profile the proteome of human urinary exosomes.”
 
-The parotid exosome supplement contains PEBP1 in row 487 of the sheet labeled “Paratid Exosomes”. The protein identification is IPI00219446.4. [Source](https://acs.figshare.com/articles/journal_contribution/2873503)
+The parotid supplement identifies IPI00219446.4 on row 487. [PMID:19199708](https://pubmed.ncbi.nlm.nih.gov/19199708/) “Using MudPIT (multidimensional protein identification technology) mass spectrometry, we catalogued 491 proteins in the exosome fraction of human parotid saliva.”
 
-The expressed prostatic secretion study lists P30086 (PEBP1) in Supplemental Table 2, sheet SI Table 2, row 513. The protein assignment is to the precursor and does not distinguish a released HCNP peptide. [Source](https://www.ebi.ac.uk/biostudies/studies/S-EPMC3773505)
+The imported CL:0000639 is a pituitary endocrine cell; the extension is flagged for a curator. [PMID:20458337](https://pubmed.ncbi.nlm.nih.gov/20458337/) “In search for proteins that drive the incorporation of MHC II into exosomes or functionally discriminate exosomal from plasma membrane MHC II, we first analyzed the total proteome of highly purified B cell-derived exosomes using sensitive and accurate mass spectrometry (MS), and identified 539 proteins, including known and not previously identified constituents.”
+
+The prostate supplement identifies P30086 in row 513 of SI Table 2. [PMID:23533145](https://pubmed.ncbi.nlm.nih.gov/23533145/) “Using expressed prostatic secretions in urine (EPS-urine), exosome preparations were characterized by a shotgun proteomics procedure.”
+
+The sample-specific protein identifiers and assays are available in the [supplement extracts](PEBP1-bioinformatics/catalogs.tsv), [RBPbase extract](PEBP1-bioinformatics/rbp.tsv) and [IntAct records](PEBP1-bioinformatics/interactions.tsv).
