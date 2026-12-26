@@ -267,9 +267,12 @@ into a copy of the module closes the break.
 
 The narrower term is not right for every hydratase. The bacterial module
 (`modules/bacterial_fatty_acid_beta_oxidation.yaml`) uses the most specific term that
-covers an enzyme's supported reactions: `GO:0018812` for *B. subtilis* FadB, but
-`GO:0004300` for *E. coli* FadB, which also hydrates (3E)-enoyl-CoA (RHEA:20724). The
-UniProt records for HADHA and ECHS1 do not list that reaction.
+covers an enzyme's *supported* reactions. UniProt lists both the (2E) and the (3E)
+hydration (RHEA:20724) for *B. subtilis* and *E. coli* FadB, so the listing alone does not
+decide the term. The *B. subtilis* enzyme gets `GO:0018812` because only (2E) hydration
+was assayed directly. The *E. coli* enzyme keeps `GO:0004300` because its review counts
+the (3E) reaction as part of its repertoire. For HADHA and ECHS1, UniProt does not list
+the (3E) reaction at all.
 
 The human module, its `modules/fatty_acid_beta_oxidation/RESULTS.md` and the example in
 `modules/README.md` still describe a mapping gap (see
