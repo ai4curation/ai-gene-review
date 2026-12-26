@@ -152,3 +152,58 @@ MARK_AS_OVER_ANNOTATED.
 - EAAT accession mapping corrected: P43003=SLC1A3=EAAT1, P43004=SLC1A2=EAAT2, P43005=SLC1A1=EAAT3.
 - PMID:8340364 quotes re-cut to begin at "did not induce the transport of ..." so the negation is
   explicit; removed the PMID:34630942 glutamine quote from the GO:0005313 REMOVE row.
+
+
+## Rhea term request: RHEA:75347 thiocyanate(in) = thiocyanate(out), 2026-12-23
+
+**Reaction.** RHEA:75347, undirected thiocyanate uniport. Staged in
+`projects/RHEA/rhea2go.sssom.yaml` as `sssom:NoTermFound` (best current
+broader term GO:0022857). Rhea gives no EC number.
+
+**Backer choice.** SLC1A4 carries the reaction with experimental evidence
+[file:human/SLC1A4/SLC1A4-uniprot.txt "Reaction=thiocyanate(in) =
+thiocyanate(out); Xref=Rhea:RHEA:75347"; ECO:0000269, PubMed:8910405], and
+UniProt's curated FUNCTION text gives the anion order [file:human/SLC1A4/SLC1A4-uniprot.txt
+"anion conductance with a preference SCN(-) > NO3(-) > I(-) > Cl(-)"]. The
+paper (abstract-only in the cache) describes the conductance as uncoupled
+[PMID:8910405 "activation of a thermodynamically uncoupled chloride conductance
+with permeation properties similar to those described for the glutamate
+transporter subfamily"]. SLC1A5 carries the line only by similarity
+(ECO:0000250, from rat D3ZJ25), so it is not used. The anion conductance is a
+real but secondary activity of ASCT1, so the proposal adds no core function and
+the GO:0005254 chloride channel row stays KEEP_AS_NON_CORE (chloride is a
+genuine permeant; the reason now points to the proposal and quotes the anion
+order).
+
+**Design decision.** Same as the ammonium request (see CHRNA7 notes): a
+mechanism-neutral substance term under GO:0022857, beside GO:0015111 iodide and
+GO:0015112 nitrate transmembrane transporter activity, the other anions of the
+same conductance. No existing channel term fits: GO:0005253 monoatomic anion
+channel activity and GO:0008509 monoatomic anion transmembrane transporter
+activity exclude SCN-, which is polyatomic (ChEBI CHEBI:18022: pseudohalide
+anion, polyatomic monoanion; checked via OLS), and the inorganic and organic
+anion grouping terms (GO:0015103, GO:0008514) are obsolete. A
+"thiocyanate channel activity" child, on the model of GO:0160081 iodide channel
+activity, would describe the SLC1 conductance more precisely; that is a
+separate mechanism-level request and is not proposed here.
+
+**Predicate.** `skos:narrowMatch`, as GO already does for the iodide reaction
+(GO:0015111 has RHEA:66324 `{source="skos:narrowMatch"}`; GO:0160081 iodide
+channel has it as `broadMatch`).
+
+**Gap check** (go-edit.obo snapshot 1fa35227b, 2026-12-08):
+
+| Query | Result |
+|---|---|
+| `RHEA:75347` anywhere | 0 hits |
+| EC number | none: Rhea lists no EC |
+| MF names matching `thiocyanate.*(transport\|channel)` | 0 hits |
+| Synonyms matching `thiocyanate.*(transporter\|channel)` | 0 hits |
+| All MF terms naming thiocyanate | enzymes only (thiocyanate hydrolase, methyltransferase, peroxidase; obsolete isomerase) |
+| Positive control `^name: iodide transmembrane transporter activity$` | 1 hit (GO:0015111) |
+| Positive control `RHEA:66324` | 2 hits (GO:0015111, GO:0160081) |
+
+Parent GO:0022857 checked: ancestors GO:0005215, GO:0003674; nothing wrongly
+inherited. Cellular component: this change makes no new CC judgement; the
+existing plasma membrane rows (ACCEPTed earlier) stand and are where the
+conductance was measured.
