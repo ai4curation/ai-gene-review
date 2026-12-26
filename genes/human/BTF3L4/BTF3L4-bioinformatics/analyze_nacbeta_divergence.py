@@ -17,7 +17,11 @@ This script asks what the sequences say about that premise:
 3. how many tryptic peptides BTF3L4 shares with BTF3, which bounds how well
    mass-spectrometry protein inference can tell the two paralogs apart in the
    AP-MS, co-fractionation and XL-MS datasets that support the NACA-BTF3L4
-   association.
+   association. What inference actually turns on is whether a peptide sequence
+   occurs ANYWHERE in the other protein, not whether it appears in the other
+   protein's own fully-cleaved peptide list: a peptide of one protein can sit
+   inside a longer missed-cleavage peptide of the other. The two tests agree for
+   this pair, and the script asserts that rather than assuming it.
 
 Inputs are the repository's own UniProt flat files; nothing is hardcoded.
 Run:  uv run python analyze_nacbeta_divergence.py  (from this directory)
@@ -191,12 +195,26 @@ def main() -> None:
             continue
         peptides = tryptic_peptides(rec["sequence"])
         shared = sorted(peptides & ref_peptides)
+        not_in_list = peptides - ref_peptides
+        # The inference-relevant test: a peptide only identifies this protein if its
+        # sequence occurs nowhere in the reference, including inside a longer
+        # missed-cleavage peptide. Set difference over peptide lists is the weaker test
+        # and can call such a peptide unique.
+        absent_as_substring = {p for p in peptides if p not in ref["sequence"]}
+        also_in_reference_sequence = sorted(not_in_list - absent_as_substring)
+        if also_in_reference_sequence:
+            raise AssertionError(
+                f"{name}: peptide(s) absent from the reference peptide list but present in "
+                f"the reference sequence: {also_in_reference_sequence}. Report "
+                "absent_as_substring, not unique_to_query, for this pair."
+            )
         results["tryptic_peptide_sharing"][name] = {
             "peptides": len(peptides),
             "shared_with_reference": len(shared),
-            "unique_to_query": len(peptides - ref_peptides),
+            "unique_to_query": len(not_in_list),
+            "absent_from_reference_sequence": len(absent_as_substring),
             "shared_peptides": shared,
-            "longest_unique_peptide": max(sorted(peptides - ref_peptides), key=len, default=None),
+            "longest_unique_peptide": max(sorted(absent_as_substring), key=len, default=None),
         }
 
     out = Path(__file__).with_name("results.json")

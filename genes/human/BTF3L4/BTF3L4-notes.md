@@ -198,3 +198,32 @@ discrimination having been *done*: none of PMID:30948508, PMID:33961781, PMID:26
 PMID:38334954 states in its cached text whether the BTF3L4 call rested on paralog-unique
 peptides, and a run observing only `LQAQVR` or `TATADDK` would be ambiguous. Checking the
 deposited peptide-level evidence rather than the protein lists would close this.
+
+### Editorial follow-up, 2026-12-26
+
+The re-review approved the PR and left four minor items. The coordinating session called
+for items 1-3 to be pushed anyway, on the grounds that item 2 is a defect in reusable code
+rather than a wording slip, and that was right.
+
+The uniqueness test in `analyze_nacbeta_divergence.py` was a set difference over fully
+cleaved peptide *lists*. What mass-spectrometry protein inference turns on is whether a
+peptide sequence occurs **anywhere** in the other protein, which is not the same thing: a
+peptide of one protein can sit inside a longer missed-cleavage peptide of the other, and the
+list test would then report it as unique. The two tests agree for this pair — the reviewer
+confirmed by hand that the 41-mer is not a substring of BTF3 — so every published figure
+stands unchanged at 7 of 9 unique and 2 shared. But they agreed by coincidence.
+
+The script now computes the substring test and **asserts** the agreement, raising with the
+offending peptide rather than reporting a number if any peptide absent from the reference
+peptide list is nevertheless present in the reference sequence. `results.json` carries both
+counts (`unique_to_query` and `absent_from_reference_sequence`) so the agreement is visible.
+The guard was checked against a constructed pair where it should fire — reference
+`AAAAAAKPSEQUENCEPEPTIDEKBBBBBB`, query `SEQUENCEPEPTIDEK`, where the `AK|P` non-cleavage
+puts the query peptide inside a longer reference peptide — and it does fire, so it is not a
+guard that can only ever pass.
+
+Also: the limits section of `RESULTS.md` gained the missing paragraph break, and the family
+review's notes field was renumbered (the holdase paragraph had landed before the GO-CAM one,
+so it read "Three further points ... First ... Second ... A fourth ... Third"); it now reads
+First/Second/Third/Fourth with the holdase point last. The PR body table had already been
+corrected in place without a commit.

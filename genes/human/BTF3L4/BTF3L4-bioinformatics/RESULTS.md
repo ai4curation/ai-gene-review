@@ -105,7 +105,8 @@ paralog-unique peptides, and if a run observed only `LQAQVR` or `TATADDK` the
 inference would be ambiguous against the far more abundant BTF3. PMID:30948508
 naming BTF3 and BTF3L4 separately in the same sentence is reassuring but is not a
 statement about unique peptides. Checking the deposited peptide-level evidence,
-rather than the protein lists, would close this; it has not been done here. It also cannot exclude a regulatory or
-expression-level divergence that leaves the sequence intact; the paralog could be
+rather than the protein lists, would close this; it has not been done here.
+
+It also cannot exclude a regulatory or expression-level divergence that leaves the sequence intact; the paralog could be
 conserved in sequence and still not participate in NAC under normal conditions.
 What it does rule out is the specific premise an IRD states.
