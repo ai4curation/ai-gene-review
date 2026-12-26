@@ -66,3 +66,77 @@ All pathways converge at 6-phosphogluconate which feeds into the Entner-Doudorof
 - PMID:12534463 - Nelson et al. 2002 - P. putida KT2440 genome sequence
 - PMID:23392768 - Ponraj et al. 2013 - Periplasmic glucose oxidation and pyoverdine synthesis
 - PMID:28921555 - Yu et al. 2018 - Bioelectrochemical system with gcd overexpression
+
+## Re-review, 2026-12-25
+
+Second pass as part of the PTHR32303 family re-review. Two substantive corrections and
+two additions.
+
+### 1. The quinone-binding row was wrongly "refined" to PQQ binding
+
+The previous review marked `GO:0048038` quinone binding MODIFY → `GO:0070968`
+pyrroloquinoline quinone binding. That is wrong twice over:
+
+- **Structurally.** Checked in the GO sqlite snapshot: `GO:0070968` is a subclass of
+  carboxylic acid binding, small molecule binding and heterocyclic compound binding — it
+  is **not** under `GO:0048038`, whose `RO:0004009` participant is CHEBI:132124
+  (1,4-benzoquinones). The change would have been a lateral substitution presented as a
+  refinement.
+- **Biologically.** Gcd binds two chemically distinct quinones at two different sites.
+  PQQ is the prosthetic group; **ubiquinone is the electron acceptor it reduces**, and
+  ubiquinone is a 1,4-benzoquinone. The acceptor is explicit in the GO definition of the
+  core term: `GO:0008876` = "D-glucose + ubiquinone = D-glucono-1,5-lactone + ubiquinol"
+  (EC 1.1.5.2). Losing the quinone-binding row would have deleted the only annotation
+  that records the acceptor.
+
+So `GO:0048038` is now ACCEPT, and `GO:0070968` is added as a separate NEW row (IC). The
+same two-quinone point is now recorded as a family-wide term assessment in the PTHR32303
+review and in the quiA review.
+
+### 2. Periplasm row: GO:0030288, not GO:0042597, and IC not ISS
+
+The NEW periplasm row carried `evidence_type: ISS` with no WITH/FROM, and used the
+general `GO:0042597`. *P. putida* is a diderm bacterium, so the specific term is
+`GO:0030288` outer membrane-bounded periplasmic space — the granularity used by every
+other periplasmic member of this family in the corpus (pedE, pedH, mxaF, xoxF1, quiA).
+Re-recorded as `GO:0030288` / `is_active_in` / **IC**, which is what it actually is: a
+curator inference from the topology (five TM helices at 12–142, catalytic PQQ propeller
+at 171–778 on the far side) plus the strain literature calling the activity periplasmic.
+`core_functions.locations` updated to match. The `located_in plasma membrane` +
+`is_active_in GO:0030288` pair is not a contradiction: GO treats the two as spatially
+disjoint, which is exactly the distinction the two qualifiers draw.
+
+### 3. GO:0016614 is ACCEPT, not over-annotated
+
+Its row comes from InterPro IPR017511, which establishes CH-OH donor oxidation without
+naming the sugar. Per the 2026-11-14 maintainer ruling, a row whose own evidence stops at
+the general term is neither MODIFY nor TOO_GENERAL — keep it, ACCEPT if core. Marking it
+over-annotated also suggested the CH-OH claim was doubtful, which it is not.
+`GO:0005887` *is* obsolete, so the membrane → `GO:0005886` MODIFY reason was correct and
+is retained, now grounded explicitly in IPR017511 + TIGR03074 + the Phobius segments.
+
+### 4. GO:0019595 survives the comparator check
+
+QuickGO returns **357** annotations to `GO:0019595` non-phosphorylated glucose catabolic
+process, and the dominant gene symbol among them is **gdh** — quinoprotein glucose
+dehydrogenases of other organisms. The query was confirmed able to return positives
+before the result was trusted. So this is a curation gap for KT2440, not a convention
+that excludes enzymes of this kind, and the NEW row stands. Gcd performs the oxidation
+step itself, so the participation test passes rather than being a substrate/necessity
+argument.
+
+### 5. Substrate evidence is strain-level, not label-level
+
+Worth stating plainly: the EC 1.1.5.2 on Q88MX4 is `ECO:0000313|EMBL:AAN67066.1`, a
+submitter assertion on an unreviewed entry, and the `CC COFACTOR: PQQ` line is ARBA-only.
+Neither can be cited as support. What carries the glucose claim is An & Moe's measurement
+of GDH activity in KT2440 tracking *gcd* expression [PMID:27287323 "GDH specific activity
+data correlate well with gcd gene expression data"], plus the flux work. This matters
+because the sibling paralogue QuiA (PP_3569) has the same architecture, the same family
+and subfamily, and no biochemistry at all — the two reviews deliberately diverge on how
+firmly their substrates are asserted.
+
+### No IBA rows
+
+All four GOA rows are IEA (combined-IEA with EC:1.1.5.2|PANTHER:PTN002427004, and three
+InterPro2GO). `just phylo` has nothing to extract here.
