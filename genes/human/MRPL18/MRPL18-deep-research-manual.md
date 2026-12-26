@@ -22,7 +22,7 @@ Kenmochi and colleagues mapped 54 nuclear genes for human mitochondrial ribosoma
 
 ## Stress-dependent translation initiation
 
-Zhang and colleagues traced a shorter MRPL18 product to a downstream in-frame CUG start. In heat-stressed HeLa cells endogenous MRPL18 associated with cytosolic ribosomes, and the phosphorylated species was recovered with the 80S particle. Loss of MRPL18 impaired Hsp70 induction. The study did not find evidence that MRPL18 displaced cytosolic RPL5. [Source](https://pubmed.ncbi.nlm.nih.gov/25866880/)
+Zhang and colleagues traced a shorter MRPL18 product to a downstream in-frame CUG start. In heat-stressed HeLa cells endogenous MRPL18 associated with cytosolic ribosomes, and the phosphorylated species was recovered with the 80S particle. The authors reported impaired Hsp70 induction after MRPL18 depletion. The study did not find evidence that MRPL18 displaced cytosolic RPL5. [Source](https://pubmed.ncbi.nlm.nih.gov/25866880/)
 
 ## Localization and source mappings
 
@@ -77,3 +77,5 @@ Reactome event R-HSA-9937415 (MTRF1 and GTP bind 55S ribosome:MT-CO1,MT-ND6 mRNA
 Reactome event R-HSA-9937719 (ICT1 hydrolyzes the peptidyl-tRNA bond of the nascent polypeptide) includes Q9H0U6 through MRPL18 entity R-HSA-5368207 in 39S subunit R-HSA-5368233. [Source](https://reactome.org/content/detail/R-HSA-9937719)
 
 Reactome event R-HSA-9937724 (55S mitochondrial ribosome:non-stop mRNA binds ICT1 (MRPL58)) includes Q9H0U6 through MRPL18 entity R-HSA-5368207 in 39S subunit R-HSA-5368233. [Source](https://reactome.org/content/detail/R-HSA-9937724)
+
+The HSP70 phenotype in the 2015 account was challenged in human cells. Choi and Barrientos found preserved induction in HeLa and U87. The original authors emphasize differences between mouse fibroblasts and HeLa cells. See the primary papers and the full comparison in the gene notes. [PMID:34059830](https://pubmed.ncbi.nlm.nih.gov/34059830/) [PMID:34059831](https://pubmed.ncbi.nlm.nih.gov/34059831/)

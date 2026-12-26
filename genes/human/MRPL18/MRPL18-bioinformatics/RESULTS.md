@@ -28,3 +28,7 @@ curl -fsSL 'https://pmc-oa-opendata.s3.amazonaws.com/PMC8664129.1/mmc2.xlsx' -o 
 python mitocarta.py "$out/mitocarta.xls" | diff -u mitocarta.tsv -
 python mitocop.py "$out/mitocop.xlsx" | diff -u mitocop.tsv -
 ```
+
+## GO compartment relations and tRNA-binding comparators
+
+`python go_context.py > go_context.tsv` queries the direct QuickGO relationships and exact human GO:0000049 annotations. On 26 December 2026, GO placed the mitochondrial large subunit under the mitochondrial ribosome and the mitochondrial ribosome under the matrix by `part_of`. The exact-term queries returned zero rows for MRPL38, MRPL40 and MRPL48. The counts describe current annotations; the observed RNA contacts in MRPL18 are evaluated from the three deposited structures.
