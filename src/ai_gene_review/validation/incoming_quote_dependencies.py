@@ -113,16 +113,18 @@ def _ref_mentioned(normalized_ref: str, text_lower: str) -> bool:
 
 
 def _doi_reference_from_cache(path: Path) -> str | None:
-    """Return the DOI reference id for an existing DOI cache when recorded."""
+    """Return the DOI reference id recorded in a DOI cache or signed excerpt bundle."""
     if not path.is_file():
         return None
     text = path.read_text(encoding="utf-8")
-    if not text.startswith("---"):
-        return None
-    end = text.find("\n---", 3)
-    if end == -1:
-        return None
-    data = yaml.safe_load(text[3:end])
+    if path.suffix == ".md":
+        if not text.startswith("---"):
+            return None
+        end = text.find("\n---", 3)
+        if end == -1:
+            return None
+        text = text[3:end]
+    data = yaml.safe_load(text)
     ref = data.get("reference_id") if isinstance(data, dict) else None
     if isinstance(ref, str) and ref.upper().startswith("DOI:"):
         return ref
@@ -147,7 +149,11 @@ def reference_ids_for_source(path: Path, project_root: Path = PROJECT_ROOT) -> s
 
     ``file:`` references have two legal spellings for gene-local sources:
     ``file:ORG/GENE/name`` and ``file:genes/ORG/GENE/name``. Literature and
-    Reactome caches are cited by CURIE rather than by direct file path.
+    Reactome caches are cited by CURIE rather than by direct file path. A signed
+    excerpt bundle is a second source for the reference its file stem names.
+
+    >>> sorted(reference_ids_for_source(Path("signed_excerpts/PMID_1.yaml")))
+    ['PMID:1', 'file:signed_excerpts/PMID_1.yaml']
     """
     rel = _repo_relative(path, project_root)
     if _excluded(rel):
@@ -161,7 +167,10 @@ def reference_ids_for_source(path: Path, project_root: Path = PROJECT_ROOT) -> s
     if len(rel.parts) == 2 and rel.parts[0] == "reactome" and rel.suffix == ".md":
         refs.add(f"Reactome:{rel.stem}")
 
-    if len(rel.parts) == 2 and rel.parts[0] == "publications" and rel.suffix == ".md":
+    if len(rel.parts) == 2 and (rel.parts[0], rel.suffix) in {
+        ("publications", ".md"),
+        ("signed_excerpts", ".yaml"),
+    }:
         if rel.name.startswith("PMID_"):
             refs.add(f"PMID:{rel.stem.removeprefix('PMID_')}")
         elif rel.name.startswith("DOI_"):

@@ -1,0 +1,3 @@
+# NLN literature notes
+
+Teixeira et al. measured degradation of short mitochondrial presequence peptides by human neurolysin and determined a structure containing neurotensin cleavage products. The authors distinguished direct cleavage of short substrates from sequential digestion with the separate protease PITRM1. An earlier study separated neurolysin and thimet oligopeptidase from HeLa extracts and identified the neurotensin cleavage bond for neurolysin. These experiments provide paralog-specific evidence for endopeptidase activity. [Human structure and presequence assays](https://pubmed.ncbi.nlm.nih.gov/29183787/) · [HeLa neurolysin study](https://pubmed.ncbi.nlm.nih.gov/9257187/)

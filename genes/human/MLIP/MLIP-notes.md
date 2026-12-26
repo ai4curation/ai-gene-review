@@ -1,0 +1,7 @@
+# MLIP literature and annotation notes
+
+QuickGO carries two records transferring the nuclear-envelope localization from mouse Mlip to human MLIP. They have the same GO term, donor and evidence code but different record identifiers and dates. The isoform-specific MAPK9 binding observation concerns Q5VWP3-2. The other original GOA rows describe the gene product without an isoform restriction. See the dated source rows in MLIP-curation-sources.tsv.
+
+Mouse ISL1 (P61372) is a LIM-homeodomain transcription factor. Mouse MLIP (Q5FW52) is its binding partner. The original mouse study shows activation by ISL1 and repression by CIP/MLIP. The positive-regulation transfer on human MLIP specifically names P61372. A separate artificial tethering assay with mouse Mlip provides a reason to leave open whether MLIP can stimulate transcription in another setting. [Cardiac reporter study](https://pubmed.ncbi.nlm.nih.gov/22343712/) · [Myoblast study](https://pubmed.ncbi.nlm.nih.gov/33802236/)
+
+The 2011 discovery paper inferred that MLIP arose in amniotes. The PANTHER 19.0 family tree includes clawed frogs, medaka, zebrafish and spotted gar in addition to amniotes. The family-level sequence evidence extends the known distribution. Mammalian functional experiments provide no direct evidence about lamin binding or cardiac physiology in those more distant species. [Discovery paper](https://pubmed.ncbi.nlm.nih.gov/21498514/) · [PANTHER family](https://www.ebi.ac.uk/interpro/entry/panther/PTHR31514/)
