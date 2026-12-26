@@ -33,7 +33,6 @@ import datetime
 import io
 import json
 import sys
-import time
 import urllib.parse
 import urllib.request
 from collections import Counter
@@ -43,6 +42,7 @@ from typing import Mapping, Optional
 
 import yaml
 
+from ai_gene_review import uniprot_http
 from ai_gene_review.curated_rules import to_uniprot_query
 from ai_gene_review.module_logic import Circuit, compile_module_file, is_satisfied, iter_atoms
 
@@ -151,23 +151,15 @@ def evaluate_module(
 
 
 def _get_json(url: str) -> dict:
-    with urllib.request.urlopen(url, timeout=120) as resp:
-        return json.load(resp)
+    body, _ = uniprot_http.urlopen_read(url, timeout=120)
+    return json.loads(body)
 
 
-def _count(query: str, attempts: int = 4) -> int:
-    """UniProtKB hit count for ``query``, retrying transient network failures."""
+def _count(query: str) -> int:
+    """UniProtKB hit count for ``query``, with the shared retry and back-off."""
     params = urllib.parse.urlencode({"query": query, "size": 1, "format": "list"})
-    url = f"{UNIPROT}/uniprotkb/search?{params}"
-    for attempt in range(attempts):
-        try:
-            with urllib.request.urlopen(url, timeout=180) as resp:
-                return int(resp.headers["X-Total-Results"])
-        except (TimeoutError, OSError):
-            if attempt == attempts - 1:
-                raise
-            time.sleep(2 ** (attempt + 1))
-    raise AssertionError("unreachable")
+    _, headers = uniprot_http.urlopen_read(f"{UNIPROT}/uniprotkb/search?{params}", timeout=180)
+    return int(headers["X-Total-Results"])
 
 
 def fetch_proteome(upid: str) -> ProteomeInfo:
@@ -193,17 +185,10 @@ def fetch_presence(upid: str, signatures: list[str]) -> dict[str, int]:
     return {s: _count(f"proteome:{upid} AND xref:interpro-{s}") for s in signatures}
 
 
-def _stream(url: str, attempts: int = 4) -> str:
-    """GET a UniProt stream endpoint, retrying transient network failures."""
-    for attempt in range(attempts):
-        try:
-            with urllib.request.urlopen(url, timeout=600) as resp:
-                return resp.read().decode()
-        except (TimeoutError, OSError):
-            if attempt == attempts - 1:
-                raise
-            time.sleep(2 ** (attempt + 1))
-    raise AssertionError("unreachable")
+def _stream(url: str) -> str:
+    """GET a UniProt stream endpoint, with the shared retry and back-off."""
+    body, _ = uniprot_http.urlopen_read(url, timeout=600)
+    return body.decode()
 
 
 def proteome_counts(tsv: str) -> tuple[Counter[str], int]:

@@ -16,6 +16,8 @@ from pathlib import Path
 import pytest
 import yaml
 
+from ai_gene_review import uniprot_http
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -38,7 +40,8 @@ validator = load_file(
 def retry_sleeps(monkeypatch):
     """Record timing only; local-server tests still use real urllib transport."""
     waits = []
-    monkeypatch.setattr(validator.time, "sleep", waits.append)
+    monkeypatch.setattr(uniprot_http, "_sleep", waits.append)
+    monkeypatch.setattr(uniprot_http, "MIN_INTERVAL", 0)
     return waits
 
 
@@ -505,10 +508,29 @@ def test_rejected_chunk_is_bisected_to_isolate_the_bad_accession(
         return _Response({"results": [_record(a, "MK", 1) for a in accs]})
 
     monkeypatch.setattr(validator.urllib.request, "urlopen", fetch)
-    accs = ["P20001", "P20002", "P20003", "P20004"]
-    assert validator.SequenceCache(tmp_path).prefetch(accs) == 3
-    assert seen == [accs, ["P20001", "P20002"], ["P20003", "P20004"], ["P20003"], ["P20004"]]
+    accs = [f"P2{n:04d}" for n in range(1, 17)]  # P20003 is the bad one
+    assert validator.SequenceCache(tmp_path).prefetch(accs) == 8
+    # 16 -> two halves of 8; the half holding P20003 is at MIN_BISECT, so it goes
+    # to single fetches instead of being split further.
+    assert seen == [accs, accs[:8], accs[8:]]
     assert not (tmp_path / "P20003.seq").exists()
+    assert (tmp_path / "P20009.seq").exists()
+
+
+def test_a_chunk_of_bad_accessions_does_not_cost_more_than_single_fetches(
+    tmp_path, monkeypatch, retry_sleeps
+):
+    calls = []
+
+    def fetch(req, timeout):
+        calls.append(req.full_url)
+        raise urllib.error.HTTPError(req.full_url, 400, "bad accession", {}, None)
+
+    monkeypatch.setattr(validator.urllib.request, "urlopen", fetch)
+    accs = [f"P2{n:04d}" for n in range(1, 65)]
+    assert validator.SequenceCache(tmp_path).prefetch(accs) == 0
+    # 1 + 2 + 4 + 8 requests down to chunks of 8: well under the 64 singles.
+    assert len(calls) == 15
 
 
 def test_malformed_accessions_are_kept_out_of_the_batch(tmp_path, monkeypatch, retry_sleeps):
@@ -554,3 +576,36 @@ def test_non_dict_payload_and_repeated_cursor_terminate(tmp_path, monkeypatch, r
     # Page 2 adds nothing new, so pagination stops instead of looping.
     assert len(calls) == 2
     assert "UniProt prefetch: 1 of 2 sequences in 2 request(s)" in capsys.readouterr().err
+
+
+def test_bare_503_degrades_but_503_with_retry_after_is_terminal(tmp_path, monkeypatch, retry_sleeps):
+    def fetch_with(headers):
+        def fetch(req, timeout):
+            raise urllib.error.HTTPError(req.full_url, 503, "unavailable", headers, None)
+        return fetch
+
+    monkeypatch.setattr(validator.urllib.request, "urlopen", fetch_with({}))
+    assert validator.SequenceCache(tmp_path / "a").prefetch(["P60001", "P60002"]) == 0
+    monkeypatch.setattr(validator.urllib.request, "urlopen", fetch_with({"Retry-After": "5"}))
+    with pytest.raises(validator.UniProtThrottled):
+        validator.SequenceCache(tmp_path / "b").prefetch(["P60001", "P60002"])
+
+
+def test_non_dict_payload_degrades(tmp_path, monkeypatch, retry_sleeps, capsys):
+    monkeypatch.setattr(
+        validator.urllib.request, "urlopen", lambda req, timeout: _Response(["not", "a", "dict"])
+    )
+    assert validator.SequenceCache(tmp_path).prefetch(["P70001"]) == 0
+    assert "UniProt prefetch: 0 of 1 sequences in 1 request(s)" in capsys.readouterr().err
+
+
+def test_stopping_with_pages_left_is_reported_as_degraded(tmp_path, monkeypatch, retry_sleeps, capsys):
+    """A page that adds nothing new ends pagination; the shortfall is a warning."""
+    def fetch(req, timeout):
+        return _Response({"results": [_record("P80001", "MK", 1)]},
+                         {"Link": '<https://rest.uniprot.org/same>; rel="next"'})
+
+    monkeypatch.setattr(validator.urllib.request, "urlopen", fetch)
+    assert validator.SequenceCache(tmp_path).prefetch(["P80001", "P80002"]) == 1
+    err = capsys.readouterr().err
+    assert "::warning title=UniProt prefetch degraded::" in err and "1 accession(s) left" in err
