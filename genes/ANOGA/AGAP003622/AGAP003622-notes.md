@@ -18,7 +18,7 @@ Europe PMC searches for AGAP003622 and Q7QAM7, followed by Anopheles gambiae wit
 
 ## Electronic mapping sources
 
-The reaction in UniRule UR000370983 specifies free queuine and guanosine 34 in tRNA. This identifies the salvage-specific modification without establishing how the mosquito obtains the free base. The two InterPro2GO fold mappings for GO:0006400 establish only a role in tRNA modification.
+The reaction in UniRule UR000370983 specifies free queuine and guanosine 34 in tRNA. The reaction identifies the incoming substrate. The evidence for salvage comes from the absence of a de novo pathway in eukaryotes. “Unlike eubacteria, which biosynthesize queuine from its precursor preQ1, eukarya lack a queuine biosynthesis pathway and are required to obtain queuine from diet as a nutrient factor (39) or through a salvage mechanism that is yet to be fully characterized (40).” [PMID 21131277](https://pubmed.ncbi.nlm.nih.gov/21131277/) The two InterPro2GO fold mappings for GO:0006400 establish only a role in tRNA modification.
 
 GO's external mapping files contained the following entries on 2026-12-26.
 
