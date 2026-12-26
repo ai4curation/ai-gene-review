@@ -570,6 +570,26 @@ check-upstream-refs +files:
 sequence-read organism gene *args="":
     uv run ai-gene-review sequence-read run {{organism}} {{gene}} {{args}}
 
+# Download a gene's AlphaFold model (prediction record + PDB) into the git-ignored
+# .cache/alphafold/<ACC>/. Reads the accession from the gene's cached UniProt record.
+# Example: just afdb-fetch human PTEN
+afdb-fetch organism gene *args="":
+    uv run ai-gene-review alphafold fetch {{organism}} {{gene}} {{args}}
+
+# Report how confidently the cached AlphaFold model places the gene's curated
+# features (active and binding sites, domains, TM segments), plus its ordered and
+# low-confidence spans. Cache-only, so run `just afdb-fetch` first. pLDDT is the
+# model's confidence in its own coordinates, never evidence for or against a function.
+# Example: just afdb-report human PTEN
+# Example: just afdb-report human PTEN --output /tmp/PTEN-afdb.yaml
+afdb-report organism gene *args="":
+    uv run ai-gene-review alphafold report {{organism}} {{gene}} {{args}}
+
+# Say whether a gene's AlphaFold model is already in the cache, without fetching.
+# Example: just afdb-cache-status human PTEN
+afdb-cache-status organism gene *args="":
+    uv run ai-gene-review alphafold cache-status {{organism}} {{gene}} {{args}}
+
 # Generic provider-selecting entry point documented in AGENTS.md and automation prompts.
 # Supports --provider, --alias, --fallback, --timeout, and --extra-args (which must come last).
 # Example: just deep-research human TP53 --provider perplexity
