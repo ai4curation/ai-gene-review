@@ -12,8 +12,8 @@ The InterPro, EC and Rhea mappings support the kinase activity. UniPathway place
 
 ## GeneDB citation and PAINT coverage
 
-Both ISS rows cite a 3D7 chromosome study. Neither row has a WITH/FROM donor. The paper lists chromosomes other than chromosome 12. The independent PfThiM assay above supports the activity and the pathway assignment. [PMID:12368867](https://pubmed.ncbi.nlm.nih.gov/12368867/)
+Across the 74 committed PLAF7 GOA files at revision `6bbd0aa8557`, 19 GeneDB ISS rows cite PMID:12368867. They cover 11 distinct protein accessions, all dated 20071001 with empty WITH/FROM. Examples include IspE on chromosome 5, PTPS on 6, ThiM on 12 and DHO on 14. GeneDB used Hall et al. as a shared reference for its annotation method. Both ThiM rows need the original sequence donor to make their inference traceable. The independent recombinant enzyme assay above supports the activity and pathway assignments. [PMID:12368867](https://pubmed.ncbi.nlm.nih.gov/12368867/)
 
-> Here we report the sequence of chromosomes 1, 3-9 and 13 of P. falciparum clone 3D7--these chromosomes account for approximately 55% of the total genome.
+> During annotation, we assign Gene Ontology terms to the predicted gene products, and observe clustering of some malaria-specific terms to specific chromosomes.
 
 No IBA is exported to Q8I527. A search for Q8I527 and PF3D7_1239600 in all 3,352 lines of the PANTHER 19.0 Plasmodium sequence classification returned no match (SHA-256 `1632107ceb324422bc1414e9ce10dc6971a228ec79b7b494228b1ef1b4dcf120`). UniProt identifies the InterPro family IPR000417 and gives no PANTHER cross-reference. The candidate request is to check PANTHER family membership for the experimentally characterized kinase. Assigning an ancestral PAINT node would require an actual tree placement. [PANTHER 19.0 classification](https://data.pantherdb.org/ftp/sequence_classifications/19.0/PANTHER_Sequence_Classification_files/PTHR19.0_plasmodium) · [UniProt record](ThiM-uniprot.txt)
