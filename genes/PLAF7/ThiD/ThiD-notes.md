@@ -14,7 +14,7 @@ The yeast orthologs Thi20 and Thi21 have experimental support for both phosphory
 
 ## The four PAINT annotations
 
-PANTHER 19.0 places PfThiD at PTN001074491 in PTHR20858:SF17. All four IBAs descend from PTN000466159. Yeast and bacterial donors bracket the root for the kinase and cytosol terms. The negated cytosol annotation starts on the land-plant branch PTN001074493. The PfThiD lineage avoids that branch. Cytosol is supported by inference; a Europe PMC search for PfThiD or falciparum hydroxymethylpyrimidine kinase with localization terms found no direct parasite localization study. [Recipient tree and alignment](ThiD-phylo.yaml) · [PAINT rows](../../../interpro/panther/PTHR20858/PTHR20858-paint.tsv) · [Donor evidence](ThiD-mappings.txt)
+PANTHER 19.0 places PfThiD at PTN001074491 in PTHR20858:SF17. All four IBAs descend from PTN000466159. Yeast and bacterial donors bracket the root for the kinase and cytosol terms. The negated cytosol annotation starts on the land-plant branch PTN001074493. The PfThiD lineage avoids that branch. Cytosol is supported by inference; a Europe PMC search for PfThiD or falciparum hydroxymethylpyrimidine kinase with localization terms found no direct parasite localization study. [Recipient tree and alignment](ThiD-phylo.yaml) · [PAINT rows](../../../interpro/panther/PTHR20858/PTHR20858-paint.tsv) · [Donor identifiers and references in the propagation reviews](ThiD-ai-review.yaml)
 
 The existing family review flags yeast Thi22 for pruning. Its thiamine biosynthesis seed is expression-based. The parasite enzyme has independent functional evidence, and the yeast Thi22 exception applies to a different leaf. Retain the four transfers to PfThiD. [Family review](../../../interpro/panther/PTHR20858/PTHR20858-review.yaml)
 
