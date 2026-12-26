@@ -152,3 +152,44 @@ no `-deep-research-*.md` file for this gene.
 - location: GO:0160223 pyrenoid tubule
 - role: recruited by SAGA1, and needed to extend the tubules through the matrix
   after SAGA1 has started them.
+
+## Correction (2026-12-07): the peripheral-association premise does not hold
+
+The OpenScientist run for the membrane-element gap
+(`MITH1-hypotheses/kgap-mith1-membrane-element/openscientist.md`) completed today, after the
+earlier local scan (`MITH1-bioinformatics/RESULTS.md`) had been written in its place. It agrees
+with the local scan on the amphipathic helix, but it overturns two premises that the local scan
+had used, and that this review had carried from the published work.
+
+- **Detergent release is not evidence of peripheral association.** Detergent solubilises integral
+  membrane proteins as well, so the published co-pelleting experiment does not discriminate
+  [file:CHLRE/MITH1/MITH1-hypotheses/kgap-mith1-membrane-element/openscientist.md
+  "detergent-sensitive co-pelleting does not establish peripheral association, because detergent
+  solubilises integral membrane proteins as well"]. The extractions that would discriminate
+  (carbonate pH 11, high salt, urea) were never reported.
+- **The "no transmembrane segment" prediction is not informative here.** The conventional
+  Kyte-Doolittle 1.6 cutoff has roughly half the sensitivity needed in this compartment
+  [file:CHLRE/MITH1/MITH1-hypotheses/kgap-mith1-membrane-element/openscientist.md
+  "49% of 777 curator-annotated thylakoid TM helices fall below it"], so it cannot be
+  read as showing the protein has no membrane-embedded segment.
+
+The consequence is that the local scan's instruction to set the 179-196 hydrophobic window aside
+("that window must not be read as membrane-spanning") rested on reasoning the run undermines. The
+window, as 176-200, is now the single surviving candidate element, and the run assigns it to the
+transmembrane class against a benchmark of real annotated helices. That is a statement about
+segment class and not about activity, and no molecular-function term follows from it.
+
+I have not edited `RESULTS.md`: it is a dated analysis record and other files quote it. The
+disagreement is recorded here and in the gap's `boundary` instead.
+
+Two further items from the run, recorded for later work rather than acted on now:
+
+- The N-terminal targeting architecture is ambiguous (a hydrophobic h-region at 46-64 at the
+  93.4th percentile of plastid transit peptides, followed by AxA motifs at 61-65, which would fit
+  a bipartite presequence delivering the mature protein to the lumen). The run could not settle it
+  (only six reviewed Viridiplantae comparators carry both features). So the stromal-facing
+  topology should not be inherited as sequence-supported. Either reading keeps 176-200 in the
+  mature chain.
+- The run recommends a bare `GO:0005515` protein binding annotation for the SAGA1 interaction. Not
+  taken up: this project avoids uninformative binding terms, and the run itself calls it the least
+  informative term available.
