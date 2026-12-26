@@ -1,3 +1,7 @@
+# /// script
+# requires-python = ">=3.10"
+# dependencies = ["biopython==1.85"]
+# ///
 """Align the two KT2440 small-subunit assembly factors to their E. coli homologs."""
 
 import argparse
