@@ -11,8 +11,12 @@ silencing complex*, which complex is it actually in, and does GO have a term for
 that complex?** Whether the term should be obsoleted, merged or renamed is not
 decided here. [Back to the project page](../CHROMATIN_SILENCING_COMPLEX_OBSOLETION.md).
 
-Scope: the 26 GO:0005677 rows on the 19 reviewed gene products in this corpus,
-re-read on 2026-12-24. Term states were checked live against QuickGO and OLS on
+Scope: the 27 GO:0005677 review rows on the 19 reviewed gene products in this
+corpus, re-read on 2026-12-24. Those correspond to 28 GOA rows: SGD made the
+claim twice for each of yeast SIR2 and SIR3, once as `part_of` and once as
+`is_active_in`, and SIR2's review still folds its pair into one row because that
+review is in flight in another pull request. Counts below are of review rows
+unless stated. Term states were checked live against QuickGO and OLS on
 that date, the ontology structure against the 2026-07-26 `go.obo` release, and
 the logical definition against the current `go-edit.obo`. Complex identities were
 checked against Complex Portal.
@@ -30,8 +34,8 @@ elsewhere, or do not exist.**
 |---|---:|---:|
 | (a) Specific complex term already in GOA — the GO:0005677 row adds nothing | 5 | 5 |
 | (b) Specific complex term exists in GO but is not annotated to the gene | 12 | 8 |
-| (c) No GO term for the complex exists | 9 | 6 |
-| **Total** | **26** | **19** |
+| (c) No GO term for the complex exists | 10 | 6 |
+| **Total** | **27** | **19** |
 
 ## The finding that bears hardest on the three options
 
@@ -80,8 +84,8 @@ ticket's own example, and it resolves cleanly: NoRC is annotated by IBA already.
 | ARATH/FIE | IBA GO_REF:0000033; IDA PMID:18854416 | ACCEPT ×2 | PHD-PRC2 | GO:0035098 | no |
 | ARATH/MSI1 | IDA PMID:18854416 | ACCEPT | PHD-PRC2 | GO:0035098 | no |
 | ARATH/VRN2 | IBA GO_REF:0000033; IDA PMID:18854416 | ACCEPT ×2 | PHD-PRC2 | GO:0035098 | no |
-| ARATH/VIN3 | IBA GO_REF:0000033; IDA PMID:18854416 | MODIFY ×2 → GO:0035098 | PHD-PRC2 | GO:0035098 | no |
-| ARATH/VRN5 | IBA GO_REF:0000033; IDA PMID:18854416 | MODIFY ×2 → GO:0035098 | PHD-PRC2 | GO:0035098 | no |
+| ARATH/VIN3 | IBA GO_REF:0000033; IDA PMID:18854416 | ACCEPT ×2, + NEW GO:0035098 | PHD-PRC2 | GO:0035098 | no |
+| ARATH/VRN5 | IBA GO_REF:0000033; IDA PMID:18854416 | ACCEPT ×2, + NEW GO:0035098 | PHD-PRC2 | GO:0035098 | no |
 | human/SIRT1 | IDA PMID:18485871 | MODIFY → GO:0061773 | eNoSc | GO:0061773 | no |
 
 Two things are worth the owners' attention here.
@@ -95,15 +99,30 @@ GO:0005677 because one purification was annotated to the grouping term rather
 than to PRC2. Not one of them has a GO:0035098 row in GOA. Repointing them is a
 single curation decision over one reference.
 
-**Accessory subunits take the complex term.** This audit changed VIN3 and VRN5
-from ACCEPT to MODIFY. Their reviews had argued that a PHD-finger accessory
-subunit should stop at the grouping term while only the catalytic core carries
-GO:0035098. GO does not annotate PRC2 that way: querying QuickGO by term id for
-GO:0035098 in taxon 9606 (2026-12-24) returns PHF1 and PHF19 by IDA, and MTF2,
-JARID2, AEBP2 and EPOP besides — exactly the mammalian Polycomb-like and PRC2.2
-accessory subunits. PMID:18854416 draws that comparison itself, likening
-Arabidopsis PHD-PRC2 to "Pcl-PRC2 of Drosophila and PHF1-PRC2 of mammals". The
-query returns positives, so this is not a malformed-query false negative.
+**Accessory subunits take the complex term.** VIN3's and VRN5's reviews had
+argued that a PHD-finger accessory subunit should stop at the grouping term while
+only the catalytic core carries GO:0035098. GO does not annotate PRC2 that way:
+querying QuickGO by term id for GO:0035098 in taxon 9606 (2026-12-24) returns
+PHF1 and PHF19 by IDA, and MTF2, JARID2, AEBP2 and EPOP besides — exactly the
+mammalian Polycomb-like and PRC2.2 accessory subunits. PMID:18854416 draws that
+comparison itself, likening Arabidopsis PHD-PRC2 to "Pcl-PRC2 of Drosophila and
+PHF1-PRC2 of mammals". The query returns positives, so this is not a
+malformed-query false negative. This audit therefore added a `NEW` GO:0035098 row
+to each of VIN3 and VRN5.
+
+**One encoding for one complex.** All eight genes in this block are encoded the
+same way on purpose: the GO:0005677 row is **kept**, and GO:0035098 is asserted
+as a separate row. An earlier draft of this audit instead had VIN3 and VRN5
+MODIFY their GO:0005677 rows to GO:0035098, which would have exported two
+different change requests for subunits of one complex from one purification. Keep
+plus add is the right encoding here for a reason that matters to this ticket:
+GO:0035098 is **not** a descendant of GO:0005677, so the two rows are independent
+claims rather than a general and a specific form of one claim, and GO:0005677 is
+true of PHD-PRC2 under the term's current logical definition. Dropping the row
+would assert that GO:0005677 is wrong for these genes — which this audit does not
+hold, and which would pre-commit to an obsoletion that is the editors' decision.
+The contrast is DROME Elba1-3 in bucket (c), where the term genuinely is wrong
+and the rows are MODIFYed accordingly.
 
 **SIRT1 is the one in-subtree case, and it was mis-filed.** Its GO:0005677 row
 cites PMID:18485871, which is the paper that named eNoSC ("eNoSC contains
@@ -116,19 +135,23 @@ the corpus where the migration is a true refinement down an existing is_a edge.
 
 | Gene | GO:0005677 rows | Review action | Complex it is in | GO term | Complex Portal |
 |---|---|---|---|---|---|
-| yeast/SIR2 | IDA PMID:9122169 (`is_active_in` and `part_of` in GOA) | ACCEPT | Sir2-Sir3-Sir4 | none | CPX-1811 |
-| yeast/SIR3 | IDA PMID:9122169 (`is_active_in` and `part_of` in GOA) | ACCEPT | Sir2-Sir3-Sir4 | none | CPX-1811 |
+| yeast/SIR2 | IDA PMID:9122169, 2 GOA rows (`part_of`, `is_active_in`) folded into 1 review row | ACCEPT | Sir2-Sir3-Sir4 | none | CPX-1811 |
+| yeast/SIR3 | IDA PMID:9122169, 2 GOA rows (`part_of`, `is_active_in`), both now reviewed | ACCEPT ×2 | Sir2-Sir3-Sir4 | none | CPX-1811 |
 | yeast/SIR4 | IDA PMID:9122169 | ACCEPT | Sir2-Sir3-Sir4 | none | CPX-1811 |
-| DROME/Elba1 | IDA + IPI PMID:23240086 | KEEP_AS_NON_CORE ×2 | Elba | none | CPX-2439 |
-| DROME/Elba2 | IDA + IPI PMID:23240086 | KEEP_AS_NON_CORE ×2 | Elba | none | CPX-2439 |
-| DROME/Elba3 | IDA + IPI PMID:23240086 | KEEP_AS_NON_CORE ×2 | Elba | none | CPX-2439 |
+| DROME/Elba1 | IDA + IPI PMID:23240086 | MODIFY ×2 → NTR | Elba | none | CPX-2439 |
+| DROME/Elba2 | IDA + IPI PMID:23240086 | MODIFY ×2 → NTR | Elba | none | CPX-2439 |
+| DROME/Elba3 | IDA + IPI PMID:23240086 | MODIFY ×2 → NTR | Elba | none | CPX-2439 |
 
-All nine rows are experimental, from two papers. Neither complex has a GO term
+All ten rows are experimental, from two papers. Neither complex has a GO term
 under any of its names: OLS and QuickGO were searched on 2026-12-24 for "SIR
 complex", "silent information regulator", "Elba", "Elba complex" and "insulator
 complex", and GO:0005677's asserted children were enumerated from `go.obo`.
-Both are in Complex Portal. Two new-term requests are drafted in the gene
-reviews, as `proposed_new_terms`:
+Both are in Complex Portal. The Elba rows carry `MODIFY` with
+`proposed_replacement_terms: [{id: NTR, label: Elba complex}]`, the encoding this
+corpus uses when the right replacement is a term that does not exist yet; the SIR
+rows stay `ACCEPT`, because GO:0005677 is not wrong for a silencing complex,
+merely less specific than the SIR holocomplex. Two new-term requests are drafted
+in the gene reviews, as `proposed_new_terms`:
 
 - **SIR complex**, in yeast/SIR3 and yeast/SIR4, mapped `skos:exactMatch` to
   ComplexPortal:CPX-1811 *Sir2-3-4 silent chromatin complex*, proposed parent
@@ -174,8 +197,8 @@ GO and in Complex Portal alike.
 
 - the specific complex for every annotated gene product, and whether GO has a
   term for it (tables above);
-- that 5 of 26 rows are safely droppable today, 12 need a repoint to an existing
-  term, and 9 need two new terms first;
+- that 5 of 27 rows are safely droppable today, 12 need a specific term added
+  beside them, and 10 need two new terms first;
 - that the plant block is one reference and one decision;
 - that GO:0005677's subtree does not contain the complexes its own annotations
   belong to, so neither obsoletion nor a merge into GO:0140513 preserves them;
@@ -188,8 +211,9 @@ GO wants a grouping class for RENT, eNoSc, chromatin lock, HUSH, HUSH2 and
 cellular-component hierarchy and not about any gene.
 
 One practical remark, offered as such. The two new terms are needed on any of
-the three paths, and the 17 repointable rows are needed on all three as well.
-None of that work depends on the choice, so none of it needs to wait for it.
+the three paths, and so is adding the specific complex term to the 12 rows in
+bucket (b). None of that work depends on the choice between obsoletion, merge and
+rename, so none of it needs to wait for it.
 
 ## Provenance
 

@@ -24,7 +24,7 @@ and the fly Elba proteins.
 
 **The audit is done.** The per-gene migration map is in
 [migration-note.md](CHROMATIN_SILENCING_COMPLEX_OBSOLETION/migration-note.md),
-written for the issue owners. Its headline: every one of the 26 rows names a real
+written for the issue owners. Its headline: every one of the 27 review rows names a real
 complex, so the term's problem is not bad annotations but that it is the only
 bucket available for complexes whose own terms live elsewhere or do not exist.
 For 18 of the 19 gene products the correct complex term sits **outside** the
@@ -82,8 +82,9 @@ Computed 2026-11-16 with
 | GO:0140286 HUSH2 complex | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  | 0 |
 
 **The counts above are the 2026-11-16 scoping snapshot and are now stale**: the
-2026-12-24 re-read found 26 rows on 19 gene products, because human EED and YY1
-were reviewed after the snapshot was taken. The GO_TRACKER_BACKLOG index still
+2026-12-24 re-read found 27 review rows (28 GOA rows) on 19 gene products,
+because human EED and YY1 were reviewed after the snapshot was taken and because
+SIR3's second GOA row, folded into one review row, is now reviewed separately. The GO_TRACKER_BACKLOG index still
 carries the old 24/17 figure.
 
 The 19 genes, after the 2026-12-24 audit, grouped by what migrating the row
@@ -94,7 +95,7 @@ would need. The full table, with evidence codes and references, is in
 |---|---:|---:|---|
 | Specific complex already in GOA; the GO:0005677 row adds nothing | 5 | 5 | human BAZ2A (GO:0090536), EED, EZH2 (GO:0035098), YY1, MAIZE EZ1 (GO:0031519) |
 | Specific term exists in GO but is not annotated to the gene | 12 | 8 | ARATH CLF, FIE, MSI1, SWN, VIN3, VRN2, VRN5 (GO:0035098); human SIRT1 (GO:0061773) |
-| No GO term for the complex exists | 9 | 6 | yeast SIR2, SIR3, SIR4 (SIR complex); DROME Elba1, Elba2, Elba3 (Elba complex) |
+| No GO term for the complex exists | 10 | 6 | yeast SIR2, SIR3, SIR4 (SIR complex); DROME Elba1, Elba2, Elba3 (Elba complex) |
 
 The PRC2 rows come mostly from UniProt IDA, the SIR rows from SGD IDA, and
 the Elba rows from FlyBase and ComplexPortal. Every plant IDA row traces to a
@@ -141,9 +142,11 @@ What the audit added to this list:
       complex term? If so, GO:0005677 is redundant there. If not, record the
       specific term.
   - [x] ARATH CLF, FIE, MSI1, SWN, VIN3, VRN2, VRN5; MAIZE EZ1: GO:0035098.
-        None carries it in GOA. VIN3 and VRN5 corrected to MODIFY; the other six
-        already assert GO:0035098 in the review (NEW rows or `in_complex`), so
-        they are left as they stand and are listed for repointing.
+        None carries it in GOA. VIN3 and VRN5 gained a NEW GO:0035098 row, which
+        is how the other five subunits of the same complex from the same paper
+        were already encoded; all eight keep their GO:0005677 rows, because
+        GO:0035098 is not a descendant of GO:0005677 and the general term is not
+        wrong for PHD-PRC2.
   - [x] human BAZ2A: GO:0090536 present by IBA, so the row is redundant.
         human SIRT1: GO:0061773 absent from GOA; row corrected to MODIFY.
   - [x] yeast SIR2, SIR3, SIR4: no specific term. SIR complex NTR drafted in
@@ -151,21 +154,27 @@ What the audit added to this list:
         flight in another PR; the same entry belongs on it.
 - [x] DROME Elba1-3: confirmed the Elba complex has no GO term (OLS and QuickGO,
       2026-12-24). The existing NTR was grounded in ComplexPortal:CPX-2439, given
-      the parent GO:0140513 and the boundary-formation evidence.
+      the parent GO:0140513 and the boundary-formation evidence, and the six
+      GO:0005677 rows were changed from KEEP_AS_NON_CORE to MODIFY with an `NTR`
+      replacement, so the action now matches a reason that says the term is wrong
+      for a boundary complex rather than merely broad.
 - [x] Draft the per-gene migration table as a note for the issue owners:
       [migration-note.md](CHROMATIN_SILENCING_COMPLEX_OBSOLETION/migration-note.md).
       Posting it is the project lead's decision.
 - [ ] Add the SIR complex NTR to yeast SIR2 once its in-flight PR has merged.
-- [ ] Decide whether the 17 repointable rows should be filed as an annotation
-      change request to UniProt, SGD and TAIR, which is where they originate.
+- [ ] Decide whether the 12 rows that need a specific complex term added should
+      be filed as an annotation change request to UniProt, SGD and TAIR, which is
+      where they originate.
 
 ## STATUS
 
-- 2026-12-24: audit complete. All 26 rows on 19 gene products re-read; term
-  states re-checked live. Three reviews corrected (human SIRT1 to MODIFY →
-  GO:0061773; ARATH VIN3 and VRN5 to MODIFY → GO:0035098), two new-term requests
-  grounded in Complex Portal (SIR complex in yeast SIR3 and SIR4, Elba complex in
-  DROME Elba1-3), and the per-gene migration note written. Nothing posted
+- 2026-12-24: audit complete. All 27 review rows (28 GOA rows) on 19 gene
+  products re-read; term states re-checked live. Reviews corrected: human SIRT1 to
+  MODIFY → GO:0061773; ARATH VIN3 and VRN5 given a NEW GO:0035098 row apiece;
+  DROME Elba1-3 to MODIFY with an NTR replacement; yeast SIR3's second GOA row
+  reviewed. Two new-term requests grounded in Complex Portal (SIR complex in yeast
+  SIR3 and SIR4, Elba complex in DROME Elba1-3), and the per-gene migration note
+  written. Nothing posted
   upstream. Remaining: the SIR complex entry on yeast SIR2, blocked on its
   in-flight PR.
 - 2026-11-16: project scoped from the GO tracker backlog. No reviews started.
@@ -175,7 +184,7 @@ What the audit added to this list:
 ### 2026-12-24
 
 - The 2026-11-16 footprint (24 rows, 17 genes) is superseded: human EED and YY1
-  were reviewed in the interval, giving 26 rows on 19 gene products. The
+  were reviewed in the interval, giving 27 review rows on 19 gene products. The
   GO_TRACKER_BACKLOG index table still shows the old figure and is owned
   elsewhere.
 - The scoping page's claim that GO:0005677 gained a logical definition is
