@@ -6278,6 +6278,7 @@ class GoCamReview(ConfiguredBaseModel):
                        'RuleReview',
                        'CuratedRule',
                        'PredictionReview']} })
+    reviewed_version: Optional[GoCamModelVersion] = Field(default=None, description="""The cached model version this review assessed. GO-CAMs keep changing after they are reviewed, so the review pins the version it read; the review's freshness (current, outdated, withdrawn) is computed by comparing this pin with gocams/manifest.tsv, never stored. A review whose model has changed is flagged for re-review, not rewritten.""", json_schema_extra = { "linkml_meta": {'domain_of': ['GoCamReview']} })
     activity_reviews: Optional[list[GoCamActivityReview]] = Field(default=None, description="""Per-activity (annoton) reviews.""", json_schema_extra = { "linkml_meta": {'domain_of': ['GoCamReview']} })
     notes: Optional[str] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['EvidenceItem',
                        'Descriptor',
@@ -6311,6 +6312,42 @@ class GoCamReview(ConfiguredBaseModel):
                        'ConditionOverlapAssessment',
                        'GOSpecificityAssessment',
                        'TaxonomicScopeAssessment']} })
+
+
+class GoCamModelVersion(ConfiguredBaseModel):
+    """
+    Identifies one cached version of a GO-CAM model: its upstream modified date and a SHA-256 digest of the content of the gocams/<model_id>/<model_id>-src.yaml the reviewer read. The digest is the identity; an earlier version can be recovered from Git history by matching it.
+    """
+    linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://ai4curation.io/ai-gene-review'})
+
+    date_modified: Optional[str] = Field(default=None, description="""The model's date_modified as recorded in the cached -src.yaml.""", json_schema_extra = { "linkml_meta": {'domain_of': ['GoCamModelVersion']} })
+    content_sha256: str = Field(default=..., description="""SHA-256 hex digest of the parsed -src.yaml content in canonical form (every list sorted, keys sorted, as JSON), so re-ordering or re-serializing an unchanged model does not change it. Computed by ai_gene_review.etl.gocam.content_sha256.""", json_schema_extra = { "linkml_meta": {'domain_of': ['GoCamModelVersion']} })
+
+    @field_validator('date_modified')
+    def pattern_date_modified(cls, v):
+        pattern=re.compile(r"^\d{4}-\d{2}-\d{2}$")
+        if isinstance(v, list):
+            for element in v:
+                if isinstance(element, str) and not pattern.match(element):
+                    err_msg = f"Invalid date_modified format: {element}"
+                    raise ValueError(err_msg)
+        elif isinstance(v, str) and not pattern.match(v):
+            err_msg = f"Invalid date_modified format: {v}"
+            raise ValueError(err_msg)
+        return v
+
+    @field_validator('content_sha256')
+    def pattern_content_sha256(cls, v):
+        pattern=re.compile(r"^[0-9a-f]{64}$")
+        if isinstance(v, list):
+            for element in v:
+                if isinstance(element, str) and not pattern.match(element):
+                    err_msg = f"Invalid content_sha256 format: {element}"
+                    raise ValueError(err_msg)
+        elif isinstance(v, str) and not pattern.match(v):
+            err_msg = f"Invalid content_sha256 format: {v}"
+            raise ValueError(err_msg)
+        return v
 
 
 class GoCamActivityReview(ConfiguredBaseModel):
@@ -8561,6 +8598,7 @@ GoCamAssociation.model_rebuild()
 Decomposition.model_rebuild()
 ModuleAssociation.model_rebuild()
 GoCamReview.model_rebuild()
+GoCamModelVersion.model_rebuild()
 GoCamActivityReview.model_rebuild()
 ParticipantSelector.model_rebuild()
 ModuleContext.model_rebuild()
