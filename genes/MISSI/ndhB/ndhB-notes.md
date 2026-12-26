@@ -1,6 +1,6 @@
 ## Plastid NdhB in Miscanthus sinensis
 
-The plastid sequence record ALP29810.1 identifies ndhB (NuoN). QuickGO returned zero rows for UniProtKB:A0A0S2RME4, in agreement with the header-only GOA file.
+The Miscanthus plastome record KR822688 lists both ndhB copies under this protein accession, MsiCp_p078 (ALP29810.1) and MsiCp_p109 (ALP29841.1). QuickGO returned zero rows for UniProtKB:A0A0S2RME4, in agreement with the header-only GOA file.
 
 The comparison is with the assembled spinach complex. [PMID:39856350 "We report the cryo-electron microscopy structure of the NDH supercomplex in Spinacia oleracea at a resolution of 3.0-3.3 Å."] The thylakoid location is supported in the plant system. [PMID:39856350 "In the thylakoid membranes of plants and cyanobacterial chloroplasts, NADPH dehydrogenase (NDH) is homologous to the mitochondrial NADH:ubiquinone (Q) oxidoreductase (complex I)."]
 
