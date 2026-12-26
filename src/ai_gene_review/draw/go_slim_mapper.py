@@ -2,8 +2,9 @@
 
 from dataclasses import dataclass, field
 from typing import Dict, List, Optional, Set
-from oaklib import get_adapter
-from oaklib.datamodels.vocabulary import IS_A
+
+# Same value as oaklib.datamodels.vocabulary.IS_A, which is slow to import.
+IS_A = "rdfs:subClassOf"
 
 
 @dataclass
@@ -37,6 +38,10 @@ class GOSlimMapper:
     
     def _initialize_adapter(self):
         """Initialize the OAK adapter for GO."""
+        # Imported here because oaklib is slow to load and every CLI command imports
+        # this module, while only drawing needs the adapter.
+        from oaklib import get_adapter
+
         try:
             # Use sqlite version of GO for better performance
             self._go_adapter = get_adapter("sqlite:obo:go")

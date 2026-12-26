@@ -32,6 +32,8 @@ from typing import Any, Callable, Optional
 
 import yaml
 
+from ai_gene_review.yaml_utils import as_list
+
 DEFAULT_SCHEMA_PATH = Path(__file__).parent / "schema" / "gene_review.yaml"
 
 # Repository modules directory, used to resolve conformance `template` references.
@@ -50,23 +52,6 @@ _CONCRETE_NONPROTEIN_TERM_PREFIXES = ("FB:FBgn", "NCBIGene:")
 
 # Action values that mean an annotation has not actually been adjudicated yet.
 _UNREVIEWED_ACTIONS = {"PENDING", "UNDECIDED", "", None}
-
-
-def as_list(value: Any) -> list[Any]:
-    """Return a value as a list, treating null and missing values as empty.
-
-    >>> as_list(None)
-    []
-    >>> as_list([1, 2])
-    [1, 2]
-    >>> as_list("x")
-    ['x']
-    """
-    if value is None:
-        return []
-    if isinstance(value, list):
-        return value
-    return [value]
 
 
 def base_accession(curie_or_id: Any) -> Optional[str]:

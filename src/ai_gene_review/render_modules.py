@@ -14,15 +14,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from ai_gene_review.render import full_text_badge
 from ai_gene_review.module_qc import collect_module_qc, index_gene_reviews, iter_nodes
-
-
-def as_list(value: Any) -> list[Any]:
-    """Return a value as a list, treating null and missing values as empty."""
-    if value is None:
-        return []
-    if isinstance(value, list):
-        return value
-    return [value]
+from ai_gene_review.yaml_utils import as_list
 
 
 def load_module_yaml(yaml_path: Path) -> dict[str, Any]:
