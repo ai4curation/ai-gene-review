@@ -10,7 +10,9 @@ Purified budding-yeast Hom6 establishes the substrate and product of the biosynt
 
 ## Localization
 
-“Additionally, Hom6 protein was found in both cytosolic and cell-wall fractions of cultured cells.” [PMID:27089825] The fractionation result supersedes the cellular-component ND. The study measured two pools of Hom6. It does not assign catalysis to either pool individually.
+“Additionally, Hom6 protein was found in both cytosolic and cell-wall fractions of cultured cells.” [PMID:27089825] CGD curated three biological-process rows on 2016-05-02 and assigned the cellular-component ND on 2026-01-28. The cytosolic signal supplies direct location evidence.
+
+“Using a construct of Hom6-GFP, the fusion protein was found in both the cytosolic and cell-wall fractions (Supplementary Figure S1).” [PMID:27089825, accepted manuscript, Results] The material checked did not resolve whether a cytosolic marker was excluded from the wall fraction or how that fraction was released. Wall association and local catalysis therefore remain open.
 
 ## Ancestral inference
 
