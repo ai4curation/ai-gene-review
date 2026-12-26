@@ -201,11 +201,29 @@ mapping offers is the wrong metal. The `lanthanide ion binding` proposed term st
 
 ### 4. One GO term covers both metals
 
-`GO:0052933` carries **both** `RHEA:51004` (MxaF, EC 1.1.2.7) and **`RHEA:51008`** (this
-enzyme, EC 1.1.2.10) as dbxrefs. That is a genuinely useful fact: GO already treats the
-calcium and lanthanide cytochrome-cL methanol dehydrogenases as one activity class, so
-the NEW GO:0052933 row here is well grounded, and the cofactor distinction can only be
-carried by the metal-binding rows. Both this review and the mxaF review now say so.
+An earlier draft of this note said flatly that `GO:0052933` "carries both `RHEA:51004`
+and `RHEA:51008`". That overstates a real relation, and the coordinating session was right
+to ask for it to be restated. Precisely, in the GO snapshot this repository validates
+against (`/root/.data/oaklib/go.db`, fetched 2026-12-25):
+
+- `RHEA:51004` is the term's **`skos:exactMatch`**, and `EC:1.1.2.7` is its only EC
+  cross-reference.
+- `RHEA:51008` — the methanol-specific reaction UniProt assigns to XoxF1 — is a
+  **`skos:narrowMatch`** on the same term (it is also present as a `hasDbXref`, which is
+  what the earlier draft read), and `methanol dehydrogenase activity` is one of the term's
+  **narrow synonyms**.
+- Checked against the Rhea API: `RHEA:51008` carries `EC:1.1.2.7` **as well as**
+  `EC:1.1.2.10`.
+- `EC:1.1.2.10` has **no** GO term cross-reference of its own in that release.
+
+The coordinating session read a 2026-07-26 GO release in which the `RHEA:51008` dbxref is
+absent altogether. The EC-mediated route holds in both releases, so that is the
+formulation now used in the review text: GO *subsumes* the lanthanide enzyme's reaction
+under `GO:0052933` rather than giving it a term of its own. The conclusion is unchanged
+and better grounded — one term covers both the calcium and the lanthanide
+cytochrome-cL methanol dehydrogenase, the NEW `GO:0052933` row is correct *and* the most
+specific term available, and the cofactor distinction can only ride on the metal-binding
+rows.
 
 ### 5. Km correction
 

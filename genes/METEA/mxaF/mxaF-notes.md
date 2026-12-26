@@ -49,11 +49,21 @@ submitter-imported annotation.
 
 ## Points worth keeping
 
-- **GO:0052933 does not distinguish the catalytic metal.** Its GO record carries both
-  RHEA:51004 (this enzyme, EC 1.1.2.7) and RHEA:51008 (the lanthanide XoxF reaction,
-  EC 1.1.2.10). One term therefore covers the Ca-MDH and the Ln-MDH, and the calcium /
-  lanthanide distinction has to be carried by the metal-binding rows. Both the mxaF and
-  the xoxF1 reviews now say so explicitly.
+- **GO:0052933 does not distinguish the catalytic metal**, and the relation is worth
+  stating precisely, because an earlier draft of this review overstated it. In the GO
+  snapshot this repository validates against (`/root/.data/oaklib/go.db`, fetched
+  2026-12-25) the term's defining reaction is **RHEA:51004** — `skos:exactMatch`, with
+  `EC:1.1.2.7` as its only EC cross-reference. **RHEA:51008**, the methanol-specific
+  reaction UniProt assigns to the lanthanide enzyme XoxF1, appears on the same term as a
+  `skos:narrowMatch` (and as a `hasDbXref`), and `methanol dehydrogenase activity` is one
+  of the term's *narrow* synonyms. Checked against the Rhea API, RHEA:51008 carries
+  `EC:1.1.2.7` **as well as** `EC:1.1.2.10`; and `EC:1.1.2.10` has no GO term
+  cross-reference at all in that release. So GO *subsumes* the lanthanide reaction under
+  this term rather than giving it one of its own. The conclusion is unchanged and better
+  grounded: one term covers the Ca-MDH and the Ln-MDH, so the calcium / lanthanide
+  distinction has to be carried by the metal-binding rows. (Reported by the coordinating
+  session against a 2026-07-26 GO release that lacks the RHEA:51008 dbxref; the EC-mediated
+  route above holds in both releases, so that is the formulation used in the reviews.)
 - **GO:0030288 is spatially disjoint from GO:0005886** in the ontology
   (`RO:0002163`). The two CC rows on this protein describe an interface from two sides;
   neither refines the other. That is why plasma membrane is kept as non-core rather than

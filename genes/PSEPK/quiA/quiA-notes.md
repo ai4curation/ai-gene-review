@@ -42,9 +42,42 @@ reason now states the grade and lists what independently corroborates it:
    dehydrogenase Gcd (PP_1444), which argues for a different substrate rather than a
    duplicate glucose enzyme.
 
-Against it: nothing contradicts quinate, but nothing measures it either. Recorded as a
-BIOLOGY knowledge gap with two suggested experiments (substrate panel on the purified
-periplasmic domain; reciprocal ΔquiA / Δgcd growth tests on quinate, shikimate, glucose).
+### The decisive check: sequence places it in the quinate group
+
+The four points above are all circumstantial, and the first is only partly independent of
+the submitter label (KEGG's KO assignment may rest on the same 2002 annotation). The
+coordinating session was right to ask whether `ACCEPT` was resting on a label alone — under
+CLAUDE.md, `ECO:0000313` is an unvetted prediction and a claim whose every support item is
+a label or unvetted prediction is an error, whatever the action. So rather than decide it on
+judgement, a check that *can* return an independent answer was run:
+`quiA-bioinformatics/` compares PP_3569 against characterized members of both substrate
+groups in PTHR32303:SF4.
+
+The result is reciprocal and wide:
+
+| | *A. baylyi* QuiA (Q59086, **reviewed**, curated EC 1.1.5.8) | *Xanthomonas* QumA (Q9XD78) | *E. coli* Gcd (P15877, **reviewed**, EC 1.1.5.2) |
+|---|---|---|---|
+| **PP_3569 (quiA)** | **60.4%** | **69.7%** | 39.2% |
+| **PP_1444 (gcd)** | 38.4% | 36.8% | **47.0%** |
+
+The two KT2440 paralogues are only **38.5%** identical to each other — the same level that
+separates the two substrate groups generally — so they are not recent duplicates but
+members of different groups. The methanol-DH outgroup (MxaF) sits at 20–21% to everything,
+confirming the 40-point spread is within the membrane quinone-linked part of the family.
+
+That is a real independent item: it is read off enzymes whose substrates were determined
+experimentally, not off any annotation. **So `ACCEPT` stands** — had the submitter EC been
+the whole of the support, `UNDECIDED` would have been the honest action instead.
+
+What it does *not* do: identity is not a substrate assay, and the reviewed *Acinetobacter*
+anchor is a quinate/**shikimate** dehydrogenase, so whether PP_3569 retained one activity
+or both is open. The substrate stays a BIOLOGY knowledge gap with two suggested experiments
+(substrate panel on the purified periplasmic domain; reciprocal ΔquiA / Δgcd growth tests
+on quinate, shikimate, glucose), and the analysis strengthens rather than replaces them.
+
+Note also that the comparison makes the TreeGrafter problem visible: the glucose
+dehydrogenase row on this entry is propagating straight across the 21-point substrate
+boundary the table above shows.
 
 **No BP annotation was proposed.** `GO:0019631 quinate catabolic process` would follow
 from the substrate assignment, and the participation test would pass (a quinate
