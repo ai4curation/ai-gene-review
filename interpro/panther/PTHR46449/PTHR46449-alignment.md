@@ -2,6 +2,8 @@
 
 Human FAM47E and mouse D3YWC7 (SF3) share 208 identities in 364 paired columns. The mouse SF2 sequence B1AW18 shares 84 in 354. The macaque SF3 sequence shares 320 in 386.
 
+Reproduce the 32 data rows from the repository root with `uv run python genes/human/FAM47E/FAM47E-bioinformatics/alignment_counts.py`.
+
 Use PantherRelease.tree("PTHR46449") and PantherRelease.alignment("PTHR46449"). Traverse tree.leaves_below(tree.root). For each leaf, pair its aligned residues with the human sequence AN15. Count columns with letters in both sequences, then count identical residues among those pairs. The human release sequence is canonical Q6ZV65, whereas the biochemical constructs used human isoform 2.
 
 | PANTHER node | Species | Accession | Subfamily | Identities to human | Paired columns |
