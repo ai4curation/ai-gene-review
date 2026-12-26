@@ -51,3 +51,7 @@ uniprotkb:O15084 | uniprotkb:Q86Y79 | psi-mi:"MI:1356"(validated two hybrid) | p
 [PANTHER 19.0 family tree leaf and subfamily assignment](https://data.pantherdb.org/ftp/panther_library/19.0/)
 
 PTHR17224 | PTN002704560 | PTHR17224:SF3 | MAIZE|Gene=CRS2|UniProtKB=Q9M5P4
+
+[QuickGO annotation search for Q86Y79, exact GO:0004045 and PMID:30244831, checked 2026-12-26](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=UniProtKB%3AQ86Y79&goId=GO%3A0004045&goUsage=exact&reference=PMID%3A30244831)
+
+UniProtKB:Q86Y79!178558548 | assignedBy UniProt | IDA | PMID:30244831 | has_input(CHEBI:8015),has_output(CHEBI:36080)

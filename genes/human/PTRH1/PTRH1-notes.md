@@ -29,3 +29,5 @@
 The primary papers and linked supplementary tables were reviewed directly after the configured research provider was unavailable. No production GO-CAM activity was indexed for human Q86Y79.
 
 An NMR study identifies the substrate-analog binding site of the E. coli seed protein. “Escherichia coli peptidyl-tRNA hydrolase activity is inhibited by 3'-(L-[N,N-diacetyl-lysinyl)amino-3'-deoxyadenosine, a stable mimic of the minimalist substrate 2'(3')-O-(L-[N,N-diacetyl-lysinyl)adenosine. The complex of this mimic with the enzyme has been analyzed by NMR spectroscopy, enabling experimental mapping of the catalytic center for the first time.” [PMID:21718701](https://pubmed.ncbi.nlm.nih.gov/21718701/)
+
+Figure 7A follows the tRNA product directly. “SDS-PAGE analysis showed that Ptrh1 released intact tRNAVal from 60S RNCs (Figure 7A, lane 3), whereas Slfn14 yielded [32P]-labeled β-VHP-ΔtRNA, but the rest of tRNA was degraded (Figure 7A, lane 4).” [PMID:30244831](https://pubmed.ncbi.nlm.nih.gov/30244831/)
