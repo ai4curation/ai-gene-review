@@ -8,7 +8,7 @@ HPA035793 stained the connecting piece, mid piece and annulus of human sperm. HP
 
 ## Mouse reporter
 
-Figure 5 places mouse Mm.157767 in the group labeled “Cytoplasm (speckled Pattern)”. Table 3 lists the clone as AK077190. Mouse UniProt Q8BVM7 cross-references AK077190. The reported image groups three clones under one pattern.
+Image reading of Figure 5: Mm.157767, Mm.45833 and Mm.23534 share one set of panels labeled “Cytoplasm (speckled Pattern)”. The figure does not identify which clone supplied the displayed cell. Table 3 links mouse Mm.157767 to AK077190. Mouse UniProt Q8BVM7 gives the EMBL cross-reference `DR   EMBL; AK077190; BAC36671.1; -; mRNA.` The authors list Mm.157767 among genes predicted to have a transcriptional or nuclear role. It is absent from the five genes whose localizations supported the predictions.
 
 [Choi et al., Figure 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC1955454/figure/F5/) · [Mouse donor record](https://www.uniprot.org/uniprotkb/Q8BVM7/entry)
 
