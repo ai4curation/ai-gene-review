@@ -35,3 +35,5 @@ The table uses PTHR33664 in PANTHER19.0.sqlite. Read the tree and alignment with
 | PHYRM | H3H5E1 | AN52 | 123 | 542 |
 | CHLRE | A0A2K3D7A4 | AN54 | 239 | 1124 |
 | KLENI | A0A0U9HN01 | AN55 | 246 | 1093 |
+
+In the PANTHER 19.0 release tree for PTHR33664, PantherRelease.tree("PTHR33664").ptn_of["AN0"] is PTN002133560. AN0 is the root and has 29 leaves.
