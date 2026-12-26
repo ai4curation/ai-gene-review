@@ -16,9 +16,7 @@ The Human Protein Atlas lists mitochondria as the main subcellular location for 
 
 InterPro assigns IPR000911 (uL11), IPR006519 (bacterial-type uL11) and IPR020783 (uL11 C-terminal domain) to MRPL11. Bacterial-type uL11 occurs in both cellular and organellar ribosomes. [Source](https://www.ebi.ac.uk/interpro/entry/InterPro/IPR006519/)
 
-RBPbase records MRPL11 in row 23317, column D, as positive in the HEK293 poly(A)-RNA capture experiment of PMID:22681889 (RBPBASE000000007.1). This identifies the RNA class recovered without identifying the bound transcript. [Source](https://apps.embl.de/rbpbase/data/RBPbase_Hs_DescriptiveID.xlsx)
-
-RBPbase records MRPL11 in row 23317, column F, as positive in the HeLa poly(A)-RNA capture experiment of PMID:22658674 (RBPBASE000000009.1). This identifies the RNA class recovered without identifying the bound transcript. [Source](https://apps.embl.de/rbpbase/data/RBPbase_Hs_DescriptiveID.xlsx)
+The primary-workbook identification and its assay-specific interpretation are recorded in the [capture table](../../../interpro/panther/PTHR11661/rna_capture.tsv).
 
 ## Human protein associations
 

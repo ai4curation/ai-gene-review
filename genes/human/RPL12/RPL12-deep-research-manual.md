@@ -18,7 +18,7 @@ The myoblast experiment linked impaired cell fusion to RPL3L expression. The sam
 
 The male germ-cell ribosome study identified RPL39L and tested a specialized particle in mice. ComplexPortal projected spermatogenesis to the germ-cell 60S complex and 44 constituent genes on the same date. [Source](https://pubmed.ncbi.nlm.nih.gov/36517592/)
 
-RBPbase records RPL12 in row 47458, column D, as positive in the HEK293 poly(A)-RNA capture experiment of PMID:22681889 (RBPBASE000000007.1). This identifies the RNA class recovered without identifying the bound transcript. [Source](https://apps.embl.de/rbpbase/data/RBPbase_Hs_DescriptiveID.xlsx)
+The primary-workbook identification and its assay-specific interpretation are recorded in the [capture table](../../../interpro/panther/PTHR11661/rna_capture.tsv).
 
 ## Human protein associations
 
