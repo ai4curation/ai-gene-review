@@ -6,6 +6,8 @@ On 2026-12-26 a Europe PMC title/abstract search for Aedes aegypti with CBP80, N
 
 Table 2 lists “AAEL009839” and “nuclear cap-binding protein subunit 1” among the proteins detected in an Aag2 cell supernatant sample [PMID:31015516, Table 2]. This is protein-level detection. A supernatant hit alone cannot establish secretion or the location at which endogenous Cbp80 acts.
 
+UniProt Q16UN6 assigns an additional immune role by similarity. The Aedes literature search found protein detection but no functional assay of that role, so the review leaves it unassigned.
+
 ## Functional evidence
 
 - The canonical complex was purified from HeLa nuclei. [PMID:8069914] “A cap-binding protein complex (CBC) present in the nuclei of HeLa cells has been characterized. Purified CBC consists of two previously identified proteins, CBP80 and CBP20.”
