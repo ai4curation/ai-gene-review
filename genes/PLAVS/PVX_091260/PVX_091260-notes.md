@@ -18,3 +18,9 @@ The QuickGO download has six IEA rows and no IBA rows. The family member table p
 Candidate PAINT request if Sal-1 enters the reference set: evaluate transfer from the eukaryotic ancestor PTN000308947 for GO:0120539 and GO:0006744. Family membership and the conserved ligand motif support that request. The GO:0005739 assertion on PTN000308948 is confined to unikonts. Neither membrane term in this review has a family IBD. [PAINT node records](../../../interpro/panther/PTHR12922/PTHR12922-paint.tsv) · [Family review](../../../interpro/panther/PTHR12922/PTHR12922-review.yaml)
 
 On 2026-12-26, Europe PMC returned zero hits for `PVX_091260 OR A5K4D8 OR (TITLE_ABS:"Plasmodium vivax" AND TITLE_ABS:COQ4)`. That search and the genome citation did not identify a direct Sal-1 activity or localization assay. Falcon and its Perplexity fallback lacked provider credentials, so the assessment above uses the primary publications directly.
+
+## Reaction products
+
+Pelosi et al. interpret their heterologous-cell results as a single oxidative step. “These data establish that COQ4 is sufficient to complement the defective decarboxylation step in the CoQ pathway of E. coli ΔubiD cells.” [PMID:38295803](https://pubmed.ncbi.nlm.nih.gov/38295803/)
+
+The ancestral enzyme reconstitution gave a different product. “No C1 hydroxylation, corresponding to 4b production, was observed suggesting that animals perform two separate and subsequent biosynthetic transformations for C1 modification.” This assay supports the decarboxylation-only EC assignment. The product released by native Sal-1 COQ4 remains unknown. [PMID:38425362](https://pubmed.ncbi.nlm.nih.gov/38425362/)
