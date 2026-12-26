@@ -1,0 +1,13 @@
+# cgd6_690 · ribonucleotide reductase R2_e1 small subunit
+
+Figure 2 labels the C. parvum sequence XP_627447 in R2_e1; UniProt links that RefSeq accession to Q5CXK7. The other Iowa II paralog is in the sister clade. [PMID:24046025 "The R2_e2 clade was sister to the eukaryotic standard R2 proteins (R2_e1) across all analyses, and the joint R2_e1 + R2_e2 clade had support of 99 % BS/1.00 PP."] [Figure 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC3824934/figure/Fig2/)
+
+The small-chain CDS from GCH1 (AF275635.1) encodes AAF91416.1. Its translation matches all 352 residues of Q5CXK7. The GCH1 study identifies the cloned protein; its copy-number result does not resolve the more divergent Iowa II paralog. [PMID:12391728 "We report the cloning and sequencing of the small and large subunits of ribonucleotide reductase from a C. parvum genotype 2 isolate, GCH1."]
+
+The Q5CXK7 sequence matches the R2 active-site signature. Ribonucleotide reduction requires the large chain and a radical-bearing small chain. [PMID:24046025 "In R2_e1, R2_ab, and some R2_e2 taxa, the radical-harboring tyrosine residue is found at H_12, ScY2_183 (Högbom et al. 2004)."] [PMID:16376858 "After in vitro reconstitution, the results of [(3)H]CDP reduction assay showed that both eukaryotic recombinant hRRM2 and p53R2 proteins could interact with hRRM1 to form functional RR holoenzyme."] The EC mapping therefore calls for contributes_to on the small subunit.
+
+The proposed complex annotation uses the R2_e1 homolog PfR2 (Q8IM38, XP_001348226) as its ISS supporting entity. Bracchi-Ricard et al. studied P. falciparum. [PMID:15769467 "We have detected interaction between PfR2 and PfR4 by co-immunoprecipitation experiments."] [PMID:15769467 "All three RNR subunits co-eluted on a Superose 12 size-exclusion column corresponding to fractions with a molecular mass of around 250 kDa. This suggests the existence of all three RNR subunits in Plasmodium in a native complex of alpha2betabeta' configuration."] Membership of the native Iowa II complex is inferred by orthology.
+
+Both process mappings identify a family involved in deoxyribonucleotide production. The more general IPR012348 mapping assigns oxidoreductase activity across the fold. The two small chains share PTHR23409:SF18, which does not distinguish their roles. The existing animal PAINT process gain at PTN001158161 provides no coverage for Iowa II.
+
+UniProt uses “duplicated adjacent protein” in the submitted Q5CXK7 name. The wording describes the gene pair without assigning either clade. The committed Q5CXK7 record has the IPR030475 and PS00368 active-site signatures; A3FPS5 has neither match. [Q5CXK7](https://www.uniprot.org/uniprotkb/Q5CXK7/entry) · [A3FPS5](https://www.uniprot.org/uniprotkb/A3FPS5/entry)
