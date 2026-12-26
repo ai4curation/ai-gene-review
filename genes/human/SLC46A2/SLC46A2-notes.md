@@ -37,3 +37,13 @@ The original mouse and human sequences establish a conserved membrane topology. 
 - PMID:10706709 — “Antipeptide Abs immunoprecipitated a hydrophobic, plasma membrane glycoprotein (thymic stromal cotransporter, TSCOT) whose translated sequence has weak homology to bacterial antiporters and mammalian cation cotransporters with 12 transmembrane domains.”
 
 Manual primary-literature review. The configured deep-research provider was unavailable.
+
+## Muropeptide cargo and proton coupling
+
+The human epithelial reporter supports transport of a DAP-containing peptidoglycan monomer upstream of NOD1. Mouse keratinocytes provide an independent substrate test. The human reporter reads ligand delivery and signaling. It leaves proton movement unresolved.
+
+- PMID:28539433 — “In addition, mammalian SLC46A2s promote TCT-triggered NOD1 activation in human epithelial cell lines, indicating that SLC46As is a conserved group of peptidoglycan transporter contributing to cytosolic immune recognition.”
+
+- PMID:28539433 — “These data suggest that SLC46A2 facilitates NF-κB activation triggered by NOD1/RIP2 in response to TCT from acidic organelles, most likely late-endosomes and/or endolysosomes, in human cells.”
+
+- PMID:37116499 — “Using in vivo approaches in two different tissues, as well as ex vivo studies with primary mouse keratinocytes, Slc46a2 was required for the response to multiple NOD1 activating DAP-muropeptides, while Slc46a3 was critical for the response to the NOD2 activating muropeptide MDP.”

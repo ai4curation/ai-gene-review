@@ -49,3 +49,25 @@ The monocyte and keratinocyte experiments distinguish species and substrates. Th
 - PMID:37116499 — “Using in vivo approaches in two different tissues, as well as ex vivo studies with primary mouse keratinocytes, Slc46a2 was required for the response to multiple NOD1 activating DAP-muropeptides, while Slc46a3 was critical for the response to the NOD2 activating muropeptide MDP.”
 
 Manual primary-literature review. The configured deep-research provider was unavailable.
+
+## Steroid sulfate preference and proton coupling
+
+The surface-directed human carrier accumulated both substrate classes. The gradient perturbation tested estrone 3-sulfate specifically. Table 1 ranks 25-hydroxyvitamin D3 sulfate highest by uptake clearance.
+
+- PMID:36741448 — “HEK293T cells were transfected with 3 × FLAG-tagged wild-type human SLC46A3 (B) or C-terminal deleted mutant human SLC46A3 (SLC46A3 dC) (C) and mCherry or mKate2-tagged organelle marker protein (red).”
+
+- PMID:36741448 — “The uptake was significantly decreased in K+ buffer with nigericin (condition without a proton gradient), although replacement of NaCl with KCl in the uptake buffer alone (condition to depolarize the membrane potential) did not affect estrone 3-sulfate uptake.”
+
+- PMID:36741448 — “The uptake of dehydroepiandrosterone sulfate, 25-hydroxyvitamin D3 sulfate, and pregnenolone sulfate were saturable with Km values of 5.6 μM, 0.2 μM, and 1.2 μM, respectively (Table 1), which were lower compared with that of estrone 3-sulfate.”
+
+- PMID:36741448 — “The uptake clearance (Vmax/Km) was the highest for 25-hydroxyvitamin D3 sulfate, suggesting that it is the preferred substrate of SLC46A3 among those identified in this study.”
+
+## Expression-dependent cGAMP response
+
+The U937 gain-of-function and primary monocyte loss-of-function results address different questions.
+
+- PMID:34235268 — “To confirm this, we generated U937 SLC19A1–/– cell lines expressing C-terminally FLAG-tagged SLC46A1 and SLC46A3 under the control of a doxycycline inducible promoter.”
+
+- PMID:34235268 — “Induction of SLC46A3 greatly increased the response to extracellular cGAMP (Figure 2A), while induction of SLC46A1 only modestly increased the response (Figure 2B).”
+
+- PMID:34235268 — “In contrast, partial SLC46A3 knockout (knockout efficiency 48–50%, average of 49%) had no significant effect on response to extracellular cGAMP (Figure 2E).”
