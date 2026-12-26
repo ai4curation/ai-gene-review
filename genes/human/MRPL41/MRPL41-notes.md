@@ -10,9 +10,9 @@ MRPL24 patient fibroblasts had reduced MRPL41 signal in large-subunit gradient f
 
 ## Interaction evidence
 
-Castello et al. isolated the HeLa poly(A) RNA interactome. The human RBPbase matrix records MRPL41 (ENSG00000182154) at row 23360, column F, positive in HeLa RIC dataset RBPBASE000000009.1. [Source](https://apps.embl.de/rbpbase/data/RBPbase_Hs_DescriptiveID.xlsx)
+Primary HeLa Table S1 row 754 identifies mL41 (NP_115866) in the crosslinked sample and excludes it from the control. “Employing two complementary protocols for covalent UV crosslinking of RBPs to RNA, we describe a systematic, unbiased, and comprehensive approach, termed "interactome capture," to define the mRNA interactome of proliferating human HeLa cells.” [PMID:22658674](https://pubmed.ncbi.nlm.nih.gov/22658674/). [Matched row](MRPL41-bioinformatics/rna_capture.tsv)
 
-Baltz et al. captured poly(A) RNA in HEK293 cells. The human RBPbase matrix records MRPL41 (ENSG00000182154) at row 23360, column D, positive in HEK293 RIC dataset RBPBASE000000007.1. [Source](https://apps.embl.de/rbpbase/data/RBPbase_Hs_DescriptiveID.xlsx)
+The primary embryonic kidney cell-line Table S1 row 236 identifies Q8IXM3 in class I. Its mean log2 fold change was 4.08. “Application to a human embryonic kidney cell line identified close to 800 proteins.” [PMID:22681889](https://pubmed.ncbi.nlm.nih.gov/22681889/). [Matched row](MRPL41-bioinformatics/rna_capture.tsv)
 
 Witt et al. detected human MRPL41 and TRIM63 (MuRF1, Q969Q1) by two-hybrid assay in EBI-7746557 and by pull-down in EBI-7745436. These are records for the original PMID:18157088 partner. [Source](https://www.ebi.ac.uk/intact/interaction/EBI-7745436)
 
@@ -29,3 +29,9 @@ BMRP is an alias of MRPL41 in the BCL2 interaction studies. Physical association
 Figure 5d measures mL41 in sucrose-gradient fractions from fibroblasts carrying MRPL24 p.Leu91Pro. Fractions 6–8, corresponding to the large subunit, have lower mL41 signal than controls. In three human wild-type models, mL41 and uL24m make 44 residue-pair contacts within 4 Å in each model. The closest heavy-atom distance from uL24m Leu91 to mL41 is 31.57 Å in 7QI4, 30.95 Å in 6ZM5 and 30.38 Å in 5OOM. The phenotype supports impaired large-subunit assembly; these coordinates place Leu91 away from the direct mL41 contact surface. [Di Nottia et al., Figure 5](https://arpi.unipi.it/retrieve/e0d6c92e-c09b-fcf8-e053-d805fe0aa794/Marchese%202020.pdf#page=7) · [7QI4](https://www.rcsb.org/structure/7QI4) · [6ZM5](https://www.rcsb.org/structure/6ZM5) · [5OOM](https://www.rcsb.org/structure/5OOM)
 
 In the same yeast large-subunit reconstruction, author chain 3 is mL41 (P36526, historically YmL27) and author chain R is bL27m (P12687). The distinct sequences and entity assignments resolve the naming ambiguity in the yeast evidence. [PDBe chain mappings for 3J6B](https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/3j6b)
+
+## Matrix and RNA assignments
+
+MitoCarta assigns Q8IXM3 to the matrix, including matrix-directed APEX evidence. The MitoCoP extraction category for this accession is ambiguous. Protein group 7938 lists MRPL27 as a historical alias of MRPL41. Q9P0M9 is a separate protein. [Accession-specific workbook rows](MRPL41-bioinformatics/inventories.tsv)
+
+In human 7QI4, 61 mL41–16S rRNA residue pairs fall within 4 Å. The closest modelled mRNA atom is 101.49 Å away. The corresponding mRNA distances in 6ZM5 and 6ZSA are 102.19 and 102.91 Å. The RNA capture assays do not resolve the partner. “We present a 2.2 Å resolution structure of human mitoribosome together with validated mitoribosomal RNA (rRNA) modifications, including aminoacylated CP-tRNAVal.” [PMID:38769321](https://pubmed.ncbi.nlm.nih.gov/38769321/). [Coordinate measurements](MRPL41-bioinformatics/structure.tsv)
