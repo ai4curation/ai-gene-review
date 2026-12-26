@@ -12,9 +12,9 @@ Run from the repository root using the project environment. The coordinate scrip
 
 ```sh
 b=genes/human/MRPS17/MRPS17-bioinformatics
-python "$b/chains.py" > chains.tsv
-python "$b/structure.py" > structure.txt
-python "$b/participants.py" > participants.tsv
+python "$b/chains.py" > "$b/chains.tsv"
+python "$b/structure.py" > "$b/structure.txt"
+python "$b/participants.py" > "$b/participants.tsv"
 ```
 
 ## Family and annotation sources
@@ -29,11 +29,11 @@ Run these commands from the repository root using the project environment. For t
 
 ```sh
 b=genes/human/MRPS17/MRPS17-bioinformatics
-python "$b/family.py" > family.tsv
-python "$b/loci.py" > loci.tsv
-python "$b/mappings.py" > mappings.tsv
-python "$b/intact.py" > intact.tsv
-python "$b/tables.py" --mitocop mmc2.xlsx --fly pnas.1515623112.sd02.xls --mitocarta human.mitocarta3.0.xls > tables.tsv
+python "$b/family.py" > "$b/family.tsv"
+python "$b/loci.py" > "$b/loci.tsv"
+python "$b/mappings.py" > "$b/mappings.tsv"
+python "$b/intact.py" > "$b/intact.tsv"
+python "$b/tables.py" --mitocop mmc2.xlsx --fly pnas.1515623112.sd02.xls --mitocarta human.mitocarta3.0.xls > "$b/tables.tsv"
 ```
 
 The workbook hashes and extracted cells are recorded in [tables.tsv](tables.tsv). [Human MitoCoP Table S1](https://pmc-oa-opendata.s3.amazonaws.com/PMC8664129.1/mmc2.xlsx) · [Drosophila muscle APEX Dataset S2](https://www.ebi.ac.uk/biostudies/files/S-EPMC4593093/pnas.1515623112.sd02.xls) · [Human MitoCarta3.0](https://sites.broadinstitute.org/files/mitocarta/files/documents/human.mitocarta3.0.xls)
