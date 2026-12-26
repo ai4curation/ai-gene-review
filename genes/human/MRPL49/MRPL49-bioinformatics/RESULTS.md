@@ -12,3 +12,20 @@ python "$d/orthologs.py" > "$d/orthologs.tsv"
 python "$d/inventories.py" human.mitocarta3.0.xls mmc2.xlsx > "$d/inventories.tsv"
 python "$d/matrix_location.py" > "$d/matrix_location.tsv"
 ```
+
+## Particle interfaces and evidence sources
+
+At a 4 Å heavy-atom cutoff, mL49 contacts large-subunit rRNA in two human structures, budding yeast and Neurospora. There are 36 and 35 distinct protein-residue/RNA-nucleotide pairs in human 7QI4 and 6ZM5, 56 in yeast 3J6B and 37 in Neurospora 6YWE. The output pairs the author chain and residue number with the polymer sequence position. In the human structures Arg88 and His92 are more than 5 Å from RNA. Asn93 and Tyr97 are within 3.1 Å. These are wild-type structures. [Measurements and coordinate hashes](structure.tsv) · [PDBe molecule and accession assignments](sources.tsv)
+
+The interaction table gives the source accession, isoform, experiment and method for each screen pair. The Reactome table traces Q13405 to each of the 13 annotated reactions through the ribosomal complexes. The family table records each release leaf, node and selected alignment column. [Interaction records](interactions.tsv) · [Reactome participants](participants.tsv) · [Family counts](../../../../interpro/panther/PTHR13477/family.tsv)
+
+Run the following from the repository root with the project Python environment, Biopython, NumPy, SciPy, requests and Beautiful Soup. The PANTHER program reads the pinned 19.0 release database at `.cache/panther_release/PANTHER19.0.sqlite`.
+
+```sh
+d=genes/human/MRPL49/MRPL49-bioinformatics
+for name in sources structure interactions participants; do
+    python "$d/$name.py" > "$d/$name.tsv"
+done
+f=interpro/panther/PTHR13477
+python "$f/family.py" > "$f/family.tsv"
+```

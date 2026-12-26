@@ -1,4 +1,4 @@
-"""Identify human bL27m by accession in MitoCarta 3.0 and MitoCoP Table S1."""
+"""Identify human mL49 by accession in MitoCarta 3.0 and MitoCoP Table S1."""
 
 import sys
 from hashlib import sha256
