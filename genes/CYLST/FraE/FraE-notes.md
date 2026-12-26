@@ -83,14 +83,20 @@ ABC-2-type transporter permease-family protein that is the permease (not ATPase)
   integral-membrane permease fold; domain-based. ACCEPT.
 - GO:0140359 ABC-type transporter activity (MF, enables) — the "enables" qualifier over-claims for
   a permease-only subunit, which contributes to but does not independently enable ATP-coupled
-  transporter activity. Better represented as contributes_to the complex-level activity, with a
-  subunit-level transmembrane transporter activity (GO:0022857). MARK_AS_OVER_ANNOTATED.
+  transporter activity. MARK_AS_OVER_ANNOTATED.
+  **Superseded in part (see "Re-review 2026-12-25" below):** the parenthetical remedy originally
+  recorded here — "with a subunit-level transmembrane transporter activity (GO:0022857)" — was
+  withdrawn, because GO:0022857 is an ancestor of GO:0140359 and so adds no coverage. The action
+  itself is unchanged.
 
 ## Proposed additions (ISS, orthology/domain-based)
 
-- GO:0022857 transmembrane transporter activity (MF) — subunit-level MF for the permease component.
+- ~~GO:0022857 transmembrane transporter activity (MF) — subunit-level MF for the permease
+  component.~~ **Withdrawn at re-review**; see "Re-review 2026-12-25" below. `core_functions`
+  now leaves `molecular_function` unset and gives only `contributes_to_molecular_function`.
 - GO:0005886 plasma membrane (CC) — polytopic integral cytoplasmic-membrane protein by prediction
-  and operon context.
+  and operon context; since the re-review, also supported by published statements on the PCC 7120
+  ortholog.
 
 ## Key references
 
