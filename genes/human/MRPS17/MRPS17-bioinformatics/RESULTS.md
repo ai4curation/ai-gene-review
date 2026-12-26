@@ -19,7 +19,7 @@ python "$b/participants.py" > "$b/participants.tsv"
 
 ## Family and annotation sources
 
-PANTHER 19.0 aligns human uS17m to 36 other leaves. The alignment extract gives the number of identical and comparable residues for each pair and the states at human Arg5, Arg73 and Lys78. The Ensembl extract joins the UniProt accessions to their ape gene models. For the two chimpanzee SF2 candidates, it lists all genes overlapping the human LASTZ_NET interval. [Alignment extract](family.tsv) · [Genomic records](loci.tsv)
+PANTHER 19.0 aligns human uS17m to 36 other leaves. The human, chimpanzee and gorilla [organism classification records](classifications.tsv) give the original PANTHER gene identifiers and assignments for the seven primate sequences in these three files. The extract reads columns 1 and 4 from the [PANTHER 19.0 sequence classifications](https://data.pantherdb.org/ftp/sequence_classifications/19.0/PANTHER_Sequence_Classification_files/). The alignment extract gives the number of identical and comparable residues for each pair and the states at human Arg5, Arg73 and Lys78. The Ensembl extract joins the UniProt accessions to their ape gene models. For the two chimpanzee SF2 candidates, it lists all genes overlapping the human LASTZ_NET interval. [Alignment extract](family.tsv) · [Genomic records](loci.tsv)
 
 The mapping extract contains the original InterPro2GO and UniProt location mapping lines. The IntAct extract lists the screening and validated records for the two human pairs. [Mappings](mappings.tsv) · [Interactions](intact.tsv)
 
@@ -30,6 +30,7 @@ Run these commands from the repository root using the project environment. For t
 ```sh
 b=genes/human/MRPS17/MRPS17-bioinformatics
 python "$b/family.py" > "$b/family.tsv"
+python "$b/classifications.py" > "$b/classifications.tsv"
 python "$b/loci.py" > "$b/loci.tsv"
 python "$b/mappings.py" > "$b/mappings.tsv"
 python "$b/intact.py" > "$b/intact.tsv"
