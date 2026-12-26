@@ -49,3 +49,10 @@ DE   RecName: Full=Tricin synthase 1;
 GN   Name=ROMT-15; Synonyms=COA20;
 GN   OrderedLocusNames=Os08g0498100, LOC_Os08g38900;
 ```
+
+## Arabidopsis clone in the Ibdah et al. assay
+
+UniProtKB Q9C5D7, gene and EMBL fields (https://rest.uniprot.org/uniprotkb/Q9C5D7.txt). The protein accession AAM64800.1 identifies the At4g26220 construct in PMID:12941960.
+
+    GN   OrderedLocusNames=At4g26220; ORFNames=T25K17.30;
+    DR   EMBL; AY087244; AAM64800.1; -; mRNA.
