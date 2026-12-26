@@ -1,0 +1,124 @@
+# Notes for mouse Slc24a2
+
+## 2026-12-20 first review
+
+### Why this gene
+
+Slc24a2 (NCKX2, Q8BUN9, MGI:1923626) is the only experimental seed of the PAINT IBD of
+GO:0005262 calcium channel activity at PTN000090975, the PTHR10846 family root (per the family review). The seed is MGI's
+row `enables GO:0005262, IDA, PMID:16407245` (assigned 2009-02-25). The zebrafish slc24a5
+review removed the inherited row; this review judges the seed row itself, and the family it
+reaches.
+
+### Source files
+
+- `Slc24a2-goa.tsv`: 44 rows from QuickGO via the repo's `fetch_goa_data`.
+- `Slc24a2-uniprot.txt`: EBI Proteins API flat file. Its sequence-version DT line may carry
+  the fetch date (an artifact of that route), so it is not quoted.
+- The stub from `seed-goa` holds 42 rows; the two SynGO terms each have two GOA rows (two ECO
+  codes) that the stub merges.
+
+Re-run `just fetch-gene mouse Slc24a2 --force` on a networked machine before merging.
+
+### What the evidence says
+
+- NCKX2 is a coupled exchanger, not a channel. Rat NCKX2 [PMID:11342562 "Our data support a
+  stoichiometry for rat brain NCKX2 of 4 Na(+):(1 Ca(2+) + 1 K(+))."]; rat NCKX2 cloning
+  [PMID:9461611 "demonstrated that NCKX2 is a potassium-dependent sodium/calcium
+  exchanger."]; human and chicken cone NCKX2 [PMID:10662833 "observed strong
+  potassium-dependent Na-Ca exchange activity after heterologous expression of human and
+  chicken cone NCKX cDNAs in cultured insect cells"].
+- The knockout paper (abstract only; full text not reachable) [PMID:16407245 "Analysis of
+  these animals revealed a significant reduction in Ca2+ flux in cortical neurons"]. That is a
+  knockout-versus-wild-type result, so it is IMP evidence, and it is transport evidence, not
+  channel evidence. The same abstract reports "an increase in long term depression".
+- Cones [PMID:27580676 "We conclude that NCKX2 is required for the maintenance of efficient
+  Ca(2+) extrusion from mouse cones."] and [PMID:27580676 "surprisingly, Nckx2(-/-) cones
+  adapted normally in steady background light"]. Full text read.
+- NCKX4 paper, full text read [PMID:28650316 "NCKX4 acts early to limit response amplitude,
+  while NCKX2 acts late to further accelerate response recovery."]. The bright-light finding
+  belongs to NCKX4 [PMID:28650316 "removing NCKX4 shifted the operating range of cones to
+  dimmer background lights"]; the Slc24a2 data are double knockouts.
+- Hippocampus, abstract only [PMID:26410028 "Our data demonstrate that the majority of NCKX2
+  is co-localized with the dendritic marker, microtubule associated protein 2."].
+- Heterologous NCKX assays run the exchanger in reverse [PMID:26631410 "We measured changes to
+  Ca(2+) influx via the reverse exchange mode"], which is why the human-derived "calcium ion
+  import" rows record an assay direction, not the physiological one.
+
+### QuickGO queries (2026-12-20)
+
+- By reference PMID:16407245: MGI made 8 rows on Slc24a2, plus membrane IDA rows on P70414
+  and O55143 from the same paper.
+- GO:0005262 with WITH/FROM PTN000090975: 2396 rows. 197 are the IBA itself (ECO:0000318,
+  GO_REF:0000033), on PANTHER reference-proteome members, eukaryotic NCKX proteins and the
+  prokaryotic members E. coli YrbG (P45394), MJ0091 (Q57556), MaX1 (Q8TPA6) and two more
+  Methanosarcina proteins. The other 2199 are TreeGrafter IEA rows (GO_REF:0000118), PANTHER's
+  propagation of the same node association to other UniProtKB entries. The same 197 IBA rows
+  carry GO:0008273 from the node, so the antiporter IBD also reaches the K+-independent archaeal
+  exchangers.
+- GO:0005886 with WITH/FROM PTN000090975: 176 IBA rows. The 21 members that carry the other
+  root IBAs but not this one are the 20 NCKX5 proteins under PTN002586309 and one lancelet
+  protein, which points to a PAINT loss on the NCKX5 branch (not read; no PAINT slice).
+- GO:0060291 and GO:0060292 with WITH/FROM PTN000851795: 54 rows each, 46 IBA rows and 8
+  TreeGrafter IEA rows. The node covers
+  NCKX1 (SLC24A1: human O60721, mouse, rat, zebrafish) as well as NCKX2, and some invertebrate
+  deuterostomes. Human SLC24A1 carries `involved_in GO:0060291` IBA from the mouse Slc24a2
+  seed.
+- Rat O54701 carries RGD ISO copies of the mouse calcium channel, LTP, LTD and high-light rows.
+  Human Q9UI40 carries ARUK-UCL and UniProt ISS copies of the high-light and phototransduction
+  rows.
+- Comparator check for the NEW GO:1990034 row: the term is on mouse and human SLC8A1 (IBA),
+  human ATP2B1 (IDA) and mouse Slc24a4 (IDA, PMID:33199372), and not on Slc24a2.
+- Mouse Slc24a4 has `GO:0071486` IMP from PMID:28650316 (ARUK-UCL, 2021-04-22). The Slc24a2
+  row from the same paper (2025-01-19) looks like a copy of it.
+
+### Calls
+
+- GO:0005262 IDA (MGI) and IBA (PTN000090975): REMOVE. Source defects: MGI WRONG_TERM
+  (CHECK: GO:0008273 by IMP if the full text shows K+-dependent exchange lost, else delete)
+  and WRONG_EVIDENCE_CODE (IDA to IMP); GO_CENTRAL WRONG_TERM (delete the IBD at
+  PTN000090975, CONFIRMED). The TreeGrafter copies of that IBD are not on this gene, so no
+  PANTHER defect is filed; the GO_CENTRAL explanation names them.
+- GO:0008273 IBA: ACCEPT for mouse, but the node over-reaches into the K+-independent
+  archaeal members; the PTHR10846 review proposes MOVE_IBD to PTN000851899.
+- GO:0006816 IDA: MODIFY to GO:0070588, with an MGI WRONG_EVIDENCE_CODE defect.
+- GO:0060292 LTD: the IMP is MODIFY to GO:1900453 (adds the sign). MGI's
+  acts_upstream_of_or_within is sign-neutral and not wrong, so its defect is a SUSPECTED
+  WRONG_QUALIFIER query (toward acts_upstream_of_or_within_negative_effect). The IBA is
+  REMOVE, with the blame on PAINT's involved_in (GO_CENTRAL defect; node also spans NCKX1).
+- GO:0060291 LTP: the IMP is KEEP_AS_NON_CORE. The involved_in IBA is MARK_AS_OVER_ANNOTATED,
+  on the same participation test as the LTD IBA: the knockout shows an effect, not that NCKX2
+  takes part. This leaves an `inconsistent_review_actions` warning, since the validator does
+  not compare qualifiers. GO_CENTRAL OVER_PROPAGATION query on the node depth.
+- GO:0071486 (ARUK-UCL): MARK_AS_OVER_ANNOTATED, with an ARUK_UCL CHECK (delete, or replace
+  with GO:0036367 light adaption keyed to PMID:27580676, which shows delayed onset of
+  background adaptation). GO:0007602 KEEP_AS_NON_CORE and GO:0036368 from PMID:28650316
+  ACCEPT, each with a SUSPECTED IGI evidence-code query (both rest on Nckx2/Nckx4 double
+  knockouts; the single-knockout traces are re-plotted from PMID:27580676).
+- Import rows (GO:0070509, GO:0098703) MARK_AS_OVER_ANNOTATED; GO:0065003 (rat co-IP)
+  MARK_AS_OVER_ANNOTATED.
+- NEW: GO:1990034 calcium ion export across plasma membrane (IC, PMID:27580676: the cone
+  papers infer extrusion from the light response and do not measure it), GO:0032590 dendrite
+  membrane (IDA, PMID:26410028).
+
+### Not done here
+
+- Update 2026-12-22: `just phylo mouse Slc24a2` has since been run on a networked runner, and
+  the three overruled IBA rows (GO:0005262, GO:0060291, GO:0060292) now quote its summaries, so
+  their `missing_tree_evidence` warnings are gone. That extract was generated before
+  `interpro/panther/PTHR10846/PTHR10846-paint.tsv` existed, so it records `paint_slice: false`
+  and PAINT losses on the path are still unchecked. Re-running `just phylo mouse Slc24a2` with
+  the slice present fills them in; the slice's only two losses (plasma membrane at PTN002586309
+  and at PTN000851844) are off the Slc24a2 path, so no verdict is expected to move. Status stays
+  DRAFT.
+- `--terms` validation needs semanticsql, which is blocked. GO ids and labels were checked
+  against the QuickGO ontology API instead.
+- Full text of PMID:16407245 could not be read, so the IDA-to-IMP call and the direction of
+  the measured flux rest on the abstract.
+- No deep-research provider file exists; this notes file is not one.
+- The zebrafish slc24a5 review (open PR) carries the same GO_CENTRAL DELETE_ROW defect, at
+  PROBABLE, and an MGI CHECK/SUSPECTED defect on the GO:0005262 seed. This review's MGI calls
+  rest on more evidence (the rat stoichiometry and expression papers, PMID:11342562,
+  PMID:9461611, PMID:10662833), and its GO_CENTRAL call is CONFIRMED because it follows from
+  the term definition and not from the tree or the seed's full text. The two can be reconciled
+  when both are merged; the slc24a5 review is not edited here.
