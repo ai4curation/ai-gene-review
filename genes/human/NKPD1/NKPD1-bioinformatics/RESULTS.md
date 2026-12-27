@@ -1,6 +1,10 @@
-# Human NKPD1 Walker A motif
+# Walker motifs of human NKPD1
 
-The canonical Walker A pattern was absent across all 610 residues of human NKPD1 (UniProtKB Q17RQ9, sequence version 1). Residues 91–104 read FSVYSVLGNKPATR. The negative result weakens assignment of a conventional P-loop NTPase activity. A sequence pattern cannot exclude noncanonical nucleotide binding or establish loss of ancestral activity. Both substrate and mechanism remain open.
+The canonical Walker A pattern was absent across all 610 residues of human NKPD1 (UniProtKB Q17RQ9, sequence version 1). Residues 91–104 read FSVYSVLGNKPATR.
+
+The sole Walker A prefix match, AVYSVGKH at residues 173–180, ends in histidine. The KAP Walker B pattern had no match in the human protein. Residues 173–177 overlap the end of the predicted 157–177 helix. An alignment would be needed to identify the partial match as the ancestral phosphate-binding loop.
+
+Aravind et al. found retained Walker signatures in ARMS orthologs and disrupted signatures in a vertebrate ARMS paralog. They also noted the absence of ankyrin repeats in the apparently inactive vertebrate paralogs. Human Q17RQ9 has a KAP domain, no annotated ankyrin repeats, and no canonical Walker A or KAP Walker B match. These observations support probable degeneration of the ancestral catalytic site. Residual nucleotide binding and hydrolysis remain biochemical questions. [PMID:15128444](https://pubmed.ncbi.nlm.nih.gov/15128444/)
 
 ## Checks
 

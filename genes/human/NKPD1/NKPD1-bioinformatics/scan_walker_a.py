@@ -1,4 +1,4 @@
-"""Find overlapping [AG]xxxxGK[ST] matches in a single UniProtKB flat file."""
+"""Find overlapping Walker A and KAP Walker B sequence-pattern matches in a single UniProtKB flat file."""
 
 import argparse
 import re
@@ -26,10 +26,18 @@ def main():
         if not 1 <= first <= last <= len(sequence):
             parser.error("window coordinates must be within the sequence (1-based, inclusive)")
         print(f"Window {first}-{last}: {sequence[first - 1:last]}")
-    hits = list(re.finditer(r"(?=([AG].{4}GK[ST]))", sequence))
-    print(f"Canonical Walker A pattern matches: {len(hits)}")
-    for hit in hits:
-        print(f"{hit.start(1) + 1}-{hit.end(1)}: {hit[1]}")
+    hydrophobic = "[ACFILMVWY]"
+    patterns = {
+        "Canonical Walker A": r"[AG].{4}GK[ST]",
+        "Walker A prefix with noncanonical last residue": r"[AG].{4}GK[^ST]",
+        "KAP Walker B (animal A/G or bacterial D at position 6)":
+            rf"{hydrophobic}{{4}}D[DGA]{hydrophobic}D",
+    }
+    for label, pattern in patterns.items():
+        hits = list(re.finditer(rf"(?=({pattern}))", sequence))
+        print(f"{label} pattern matches: {len(hits)}")
+        for hit in hits:
+            print(f"{hit.start(1) + 1}-{hit.end(1)}: {hit[1]}")
 
 
 if __name__ == "__main__":
