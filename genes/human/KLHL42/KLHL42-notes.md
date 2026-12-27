@@ -15,3 +15,5 @@ The lung fibroblast study names an additional substrate. [PMID:32071084](https:/
 ## Source coverage
 
 The five Reactome cytosol rows share a CRL3 assembly context. The participant paths and pair-matched IntAct records can be regenerated with the scripts in the PTHR46375 folder. The research provider was unavailable during intake; these notes document the manual literature review.
+
+The mitotic phenotype follows altered katanin turnover. “Overexpression of Ctb9/KLHDC5 resulted in an increase in microtubule density as well as persistent microtubule bridges between post-mitotic cells.” “Here we show that p60/katanin interacts with a complex consisting of Cul3 and Ctb9/KLHDC5, which results in ubiquitin laddering of p60/katanin.” These experiments support microtubule organization. They do not identify a separate cytokinesis activity or measure ubiquitin transfer specifically at the spindle. The spindle remains a location of the protein during division. [PMID:19261606](https://pubmed.ncbi.nlm.nih.gov/19261606/).
