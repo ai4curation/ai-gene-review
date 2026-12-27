@@ -102,3 +102,75 @@ from the UniProt record (`NUP98-uniprot.txt`) and the cached publications in
 - **`GO:0000973` (`post-transcriptional tethering of RNA polymerase II gene DNA at nuclear periphery`, `R2` Tier 5)**: changed `KEEP_AS_NON_CORE` -> `MARK_AS_OVER_ANNOTATED` (`PROPAGATION_BAD`: `COMPARTMENT_OR_COMPLEX_MISMATCH`, `FUNCTIONAL_DIVERGENCE`). Both seeds (`SGD:S000001551` `NUP100` and `SGD:S000003060` `NUP145`) sit inside a 7-leaf Saccharomycetaceae duplication node (`PTN008382699`, 10 steps below `PTN000574450`) outside human `NUP98` (`22%` identity); metazoan Nup98 regulates inducible/DHX9-target chromatin dynamically in the nucleoplasm and intranuclear GLFG bodies (`PMID:28221134`) rather than tethering Pol II gene DNA at the nuclear periphery.
 - **`GO:0034398` (`telomere tethering at nuclear periphery`, `R1` Tier 5)**: retained `MARK_AS_OVER_ANNOTATED`, added verbatim `NUP98-phylo.yaml` tree evidence (`SGD:S000003060` 12 steps below `PTN000574450`), and resolved `propagation_review` (`UNRESOLVED` -> `PROPAGATION_BAD`: `LINEAGE_OR_TAXON_MISMATCH`, `FUNCTIONAL_DIVERGENCE`).
 - **`GO:0044614` (`nuclear pore cytoplasmic filaments`, `R1` Tier 5 from `SGD:S000004650` `NUP116`)**: retained `KEEP_AS_NON_CORE` (`NO_FAILURE_NON_CORE`) because vertebrate Nup98 docks onto the cytoplasmic-filament NUP88/NUP214 subcomplex (`PMID:30543681`; `NUP98-uniprot.txt` `CC:SUBUNIT`) in addition to its predominant nucleoplasmic/central-channel pools.
+
+## 2026-12-27 re-audit of the negative calls (REMOVE / MARK_AS_OVER_ANNOTATED)
+
+NUP98 is the most negative review in the human corpus — 60 substantive negative verdicts once the 24
+bare `GO:0005515` removals are set aside — but the shape is unusual: **56 of the 60 are the same
+term**, `GO:0005829` cytosol, and 55 of those come from Reactome. Unlike the other genes audited in
+this pass, every row already carried `supporting_text`, and the verdicts were already right. What
+was missing was *why* GOA has 55 cytosol rows on a nucleoporin. That is now established, and no
+action changed.
+
+### One compartment stamp, repeated 55 times
+
+Walking Reactome's content service for each of the 55 events gives a single answer. Inside the
+`Nuclear Pore Complex (NPC)` complex — whose own compartment is **nuclear envelope** — NUP98 is
+modelled as a candidate set with three members: `NUP98-3` and `NUP98-4` in the nuclear envelope, and
+**`NUP98-5` (R-HSA-376247) in the cytosol**. GOA's Reactome pipeline emits one component annotation
+per leaf entity, so every reaction the whole NPC takes part in produces a cytosol row against
+P52948.
+
+`R-HSA-75096` "Docking of the TAP:EJC Complex with the NPC" proves the mechanism outright. Its
+reaction compartments are nucleoplasm and nuclear envelope — there is no cytosol anywhere in the
+event, and the cached summary says "This reaction takes place in the 'nucleoplasm'." — yet GOA
+carries **nuclear envelope and cytosol for it, and no nucleoplasm**. Compartments are therefore read
+off the member entities, not off the reaction, and the cytosol can only have come from `NUP98-5`.
+
+That entity is also internally inconsistent, which is worth the curators' attention on its own: its
+residue range is **1–880**, the Nup98 chain of the Nup98–Nup96 precursor; its alias is **Nup96**,
+which is chain 881–1817; and UniProt isoform **P52948-5** is neither, being a precursor splice
+variant named Nup196/ADIR2. Which correction is right depends on what the entity is meant to
+represent, so the defect is filed as a `CHECK` against Reactome rather than a correction.
+
+### The mitotic rows: real biology, wrong form
+
+Twenty rows come from kinetochore, cohesin, spindle and NPC-assembly reactions, where Reactome models
+the whole post-breakdown cell interior as cytosol. The biology is real — NUP98 is released at
+nuclear envelope breakdown and recruited back in anaphase/early telophase [PMID:12802065], and the
+Nup107-160 complex carrying the **Nup96 chain of this same precursor** is at kinetochores from
+prophase [PMID:15146057]. Their reasons previously ended "a transient cytosolic location during
+mitosis is defensible, but it is not where NUP98 performs its core function", which argues for
+`KEEP_AS_NON_CORE` while the action said `MARK_AS_OVER_ANNOTATED`. The reasons are now restated to
+match the action: `located_in cytosol` presents a cell-cycle-restricted dispersal as a steady-state
+location, twenty times over, and the informative mitotic location is already asserted in this review
+as `GO:0000776` kinetochore by IDA from the same paper.
+
+Keeping all 56 rows on one action matters here: they share a term, and the project's rule is that
+rows sharing a term must be treated consistently.
+
+### Three rat projections trace to two 1995 papers, and both were misread
+
+The remaining negatives are Ensembl projections from rat Nup98 (`UniProtKB:P49793`), each resting on
+an RGD **IDA**:
+
+- `GO:0042277` **peptide binding** ← [PMID:7736573], whose title is "The peptide repeat domain of
+  nucleoporin Nup98 functions as a docking site in transport across the nuclear pore complex". The
+  peptide repeats are NUP98's *own* GLFG and FG repeats — the old name for the FG domain — and the
+  paper's conclusion is that they "form an array of sites for mediated docking of transport
+  substrate". Nothing in it has NUP98 binding a peptide ligand. The `REMOVE` stands; a `WRONG_TERM`
+  query goes to RGD.
+- `GO:0140597` **protein carrier activity** ← [PMID:7878057], the karyopherin paper, which
+  characterises "a 9S protein complex ... that constitutes this fraction's activity in recognizing a
+  model nuclear import substrate and docking it at the nuclear pore complex". The carrier is
+  karyopherin β; NUP98 is the surface cargo is delivered to. `REMOVE` stands, with a `WRONG_TERM`
+  query.
+- `GO:0005829` **cytosol** (the one non-Reactome cytosol row) ← the same karyopherin paper, in which
+  the cytosol is the fraction karyopherin β was purified *from*, "by using immobilized rat
+  nucleoporin Nup98 in a single, affinity-based enrichment step" — Nup98 itself having come from
+  nuclear envelope preparations. The assay compartment was read as a location.
+
+### The two IBA rows were already done properly
+
+`GO:0000973` and `GO:0034398` both carry PANTHER tree evidence quoting `NUP98-phylo.yaml`, with the
+seed placement and tree distances stated. Those verdicts are untouched.
