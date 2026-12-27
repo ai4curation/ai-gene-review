@@ -44,6 +44,11 @@ def main():
             atoms[chain].append((float(x), float(y), float(z)))
             if chain == "M":
                 positions.append(int(pos) - 1)
+    modeled = {j + 1 for j in positions}
+    missing = sorted(set(range(1, len(donor) + 1)) - modeled)
+    print(f"Chain M models {len(modeled)} of {len(donor)} uS13 positions "
+          f"(label_seq_id {min(modeled)} through {max(modeled)}).")
+    print("Positions without heavy-atom coordinates:", ", ".join(map(str, missing)) or "none")
     for chain, name in partners.items():
         distances, _ = cKDTree(atoms[chain]).query(atoms["M"])
         sites = {j for j, dist in zip(positions, distances) if dist <= 5.0}
