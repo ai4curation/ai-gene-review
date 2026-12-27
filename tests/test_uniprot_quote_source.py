@@ -15,13 +15,9 @@ from pathlib import Path
 import pytest
 import yaml
 
-from ai_gene_review.validation import (
-    ValidationSeverity,
-    uniprot_quote_source,
-    validate_gene_review,
-)
+from ai_gene_review.validation import ValidationSeverity, uniprot_quote_source, validate_gene_review
 from ai_gene_review.validation.validation_report import ValidationReport
-from ai_gene_review.validation.local_source_text import quote_digest
+from ai_gene_review.validation.local_source_text import load_local_quote_baseline, quote_digest
 from ai_gene_review.validation.uniprot_quote_source import (
     UNVETTED_CHECK,
     _part_variants,
@@ -456,27 +452,6 @@ def test_dr_go_quote_is_an_error_whatever_it_supports():
     assert [f.check_type for f in quote_source_findings(data)] == [DR_GO_CHECK]
 
 
-def _list_tp53_dr_go_quote(monkeypatch) -> Path:
-    """Baseline the TP53 DR GO quote for a review path, which is returned."""
-    review = FROZEN_REPO / "genes/human/TP53/TP53-ai-review.yaml"
-    entries = {"genes/human/TP53/TP53-ai-review.yaml": {quote_digest(TP53, TP53_DR_GO_SUBCELL)}}
-    monkeypatch.setattr(uniprot_quote_source, "_baseline", lambda: entries)
-    return review
-
-
-def test_baselined_dr_go_quote_is_a_warning(monkeypatch):
-    """A DR GO quote listed in the local-quote baseline only warns."""
-    review = _list_tp53_dr_go_quote(monkeypatch)
-    data = _review([])
-    data["references"] = [{"id": TP53, "title": "x", "findings": [
-        {"statement": "x", "supporting_text": TP53_DR_GO_SUBCELL}]}]
-    report = ValidationReport(file_path=review, is_valid=True)
-    validate_uniprot_quote_sources(data, report, yaml_file=review, project_root=FROZEN_REPO)
-    issues = [i for i in report.issues if i.check_type == DR_GO_CHECK]
-    assert [i.severity for i in issues] == [ValidationSeverity.WARNING.value]
-    assert "known failure" in issues[0].message
-
-
 # --- label-only support: a claim whose every supporting quote is a label or prediction ---
 
 SERA_NAME = {"reference_id": SERA_PSEPK, "supporting_text": "RecName: Full=D-3-phosphoglycerate dehydrogenase"}
@@ -490,6 +465,40 @@ def _row(supported_by: list, evidence_type: str = "IEA", action: str = "ACCEPT")
         "evidence_type": evidence_type,
         "review": {"summary": "x", "action": action, "reason": "x", "supported_by": supported_by},
     }
+
+
+@pytest.fixture
+def baselined_dr_go_report(tmp_path, monkeypatch):
+    gene_dir = tmp_path / "genes" / "human" / "TEST"
+    gene_dir.mkdir(parents=True)
+    reference = "file:human/TEST/TEST-uniprot.txt"
+    quote = "DR   GO; GO:0004617; F:phosphoglycerate dehydrogenase activity; IEA:InterPro."
+    (gene_dir / "TEST-uniprot.txt").write_text(quote + "\n")
+
+    review = gene_dir / "TEST-ai-review.yaml"
+    data = _review([])
+    data["existing_annotations"] = [_row([{"reference_id": reference, "supporting_text": quote}])]
+    review.write_text(yaml.safe_dump(data))
+
+    baseline = tmp_path / "conf" / "local_quote_baseline.yaml"
+    baseline.parent.mkdir()
+    baseline.write_text(yaml.safe_dump({
+        "entries": {review.relative_to(tmp_path).as_posix(): [quote_digest(reference, quote)]}
+    }))
+    monkeypatch.setattr(uniprot_quote_source, "_baseline", lambda: load_local_quote_baseline(baseline))
+
+    report = ValidationReport(file_path=review, is_valid=True)
+    validate_uniprot_quote_sources(
+        yaml.safe_load(review.read_text()), report, project_root=tmp_path, yaml_file=review
+    )
+    return report
+
+
+def test_baselined_dr_go_quote_is_a_warning(baselined_dr_go_report):
+    issues = [i for i in baselined_dr_go_report.issues if i.check_type == DR_GO_CHECK]
+    assert len(issues) == 1
+    assert issues[0].severity == ValidationSeverity.WARNING.value
+    assert "known failure" in issues[0].message
 
 
 def _label_only(data: dict) -> list:
@@ -581,16 +590,10 @@ def test_label_only_ignores_source_defect_support():
     assert _label_only(data) == []
 
 
-def test_label_only_is_an_error_even_when_the_quote_is_baselined(monkeypatch):
-    """A grandfathered DR GO quote only warns, but a claim with nothing else behind it
-    still has no evidence: the claim-level error is not grandfathered.
-    """
-    review = _list_tp53_dr_go_quote(monkeypatch)
-    data = _review([])
-    data["existing_annotations"] = [
-        _row([{"reference_id": TP53, "supporting_text": TP53_DR_GO_SUBCELL}])]
-    report = ValidationReport(file_path=review, is_valid=True)
-    validate_uniprot_quote_sources(data, report, yaml_file=review, project_root=FROZEN_REPO)
-    by_check = {i.check_type: i.severity for i in report.issues}
-    assert by_check[DR_GO_CHECK] == ValidationSeverity.WARNING.value
-    assert by_check[LABEL_ONLY_CHECK] == ValidationSeverity.ERROR.value
+def test_label_only_is_an_error_even_when_the_quote_is_baselined(baselined_dr_go_report):
+    """The baseline applies to the quote. A claim supported only by that label still errors."""
+    by_check = {i.check_type: i for i in baselined_dr_go_report.issues}
+    assert by_check[DR_GO_CHECK].severity == ValidationSeverity.WARNING.value
+    assert by_check[LABEL_ONLY_CHECK].severity == ValidationSeverity.ERROR.value
+    assert by_check[LABEL_ONLY_CHECK].path == "existing_annotations[0].review.supported_by"
+    assert not baselined_dr_go_report.is_valid
