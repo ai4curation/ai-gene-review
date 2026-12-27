@@ -80,31 +80,36 @@ fix-caches:
 # Score a protein against the NCBIfam family HMMs for an annotated enzyme activity and
 # compare with each model's trusted/noise cutoffs (Schnoes et al. 2009, PMID:20011109).
 # e.g. just enzyme-cutoff-check Q88KF6 --go GO:0004451
+[positional-arguments]
 enzyme-cutoff-check ACC *ARGS:
-	uv run python -m ai_gene_review.validation.enzyme_family_cutoff {{ACC}} {{ARGS}}
+	uv run python -m ai_gene_review.validation.enzyme_family_cutoff "$@"
 
 # Check a protein for the curated substrate-specificity fingerprints in
 # conf/specificity_fingerprints.yaml (Kinateder et al. 2024, PMID:38284491).
 # e.g. just enzyme-fingerprint-check Q88CN3 --fingerprint holpase_hisn_pseudomonas
+[positional-arguments]
 enzyme-fingerprint-check ACC *ARGS:
-	uv run python -m ai_gene_review.validation.specificity_fingerprint {{ACC}} {{ARGS}}
+	uv run python -m ai_gene_review.validation.specificity_fingerprint "$@"
 
 # Report the terms the committed term-validator cache cannot answer offline
 # (cache misses need the ontology service, so an outage can hit them; #5731).
 # Pass files or directories; add --check to exit 1 on a miss, --warm to fill the
 # cache online first (then review, `just lint-caches` and commit cache/).
+[positional-arguments]
 ontology-cache-coverage *args:
-	uv run python -m ai_gene_review.tools.ontology_cache_coverage {{args}}
+	uv run python -m ai_gene_review.tools.ontology_cache_coverage "$@"
 
 # Recheck terms in an empty staging cache; --apply requires a successful offline replay.
+[positional-arguments]
 refresh-ontology-cache *args:
-	uv run python -m ai_gene_review.tools.ontology_cache_refresh {{args}}
+	uv run python -m ai_gene_review.tools.ontology_cache_refresh "$@"
 
 # Exercise the DISMECH_METABOLIC_ALIGNMENT page generator's refusals: each case breaks one
 # thing in a copy of the committed reports and checks the generator refuses with the message
 # it declares, or still renders with the clause it declares.
+[positional-arguments]
 check-alignment-page-guards *ARGS:
-	uv run python projects/DISMECH_METABOLIC_ALIGNMENT/check_page_guards.py {{ARGS}}
+	uv run python projects/DISMECH_METABOLIC_ALIGNMENT/check_page_guards.py "$@"
 
 # Validate SSSOM mapping files: (1) structural validation against the SSSOM schema, and
 # (2) ontology term validation (every ARO/GO CURIE resolves and its label matches) via
@@ -129,8 +134,9 @@ validate-mappings: _ensure-aro
 
 # Pass --latest for CARD's newest release, and --latest --update-pin to re-pin the mapping to it.
 # Download the pinned CARD release (ARO ontology + AMR gene family categories) into .cache/aro.
+[positional-arguments]
 fetch-aro *ARGS:
-	uv run python projects/ANTIMICROBIAL_RESISTANCE/aro_release.py fetch {{ARGS}}
+	uv run python projects/ANTIMICROBIAL_RESISTANCE/aro_release.py fetch "$@"
 
 # Checks label drift, ids missing from the release, and that every CARD AMR gene family is
 # mapped, covered, a recorded GO gap, or triaged.
@@ -240,10 +246,15 @@ annotation-gain: _ensure-aro
 # those map to GO through GO's rhea2go/ec2go, and what aro2go adds. `fetch` refreshes the UniProt and Rhea
 # snapshots in data/ and GO's current rhea2go/ec2go/go-edit xrefs in .cache/external2go; pass --no-fetch
 # to recompute from the existing snapshots (the GO files must be cached). Run `just annotation-gain` after.
+[positional-arguments]
 rhea-coverage *ARGS: _ensure-aro
 	#!/usr/bin/env bash
 	set -euo pipefail
-	if [[ " {{ARGS}} " != *" --no-fetch "* ]] || [ ! -f .cache/external2go/rhea2go ]; then
+	fetch=true
+	for arg in "$@"; do
+	  if [[ "$arg" == --no-fetch ]]; then fetch=false; fi
+	done
+	if [[ "$fetch" == true || ! -f .cache/external2go/rhea2go ]]; then
 	  uv run python projects/ANTIMICROBIAL_RESISTANCE/rhea_coverage.py fetch
 	fi
 	uv run python projects/ANTIMICROBIAL_RESISTANCE/rhea_coverage.py report
