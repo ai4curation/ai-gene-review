@@ -12,6 +12,12 @@ RHEA:69607 > GO:tubulin N-terminal-methionine acetyltransferase activity ; GO:01
 
 ## NAT9 and EEF1E1
 
+Yu et al., Supplementary Table 2, “1166 interactions in HI-NGS”, lists pairs of Entrez Gene IDs. On PDF page 12, the third Protein A / Protein B pair in the row beginning 10488 / 125875 is:
+
+26151	9521
+
+The UniProtKB GeneID cross-references map 26151 to human NAT9 (Q9BTE0) and 9521 to human EEF1E1 (O43324). [PMID:21516116, Supplementary Table 2](https://pmc-oa-opendata.s3.amazonaws.com/PMC3188388.1/NIHMS285531-supplement-1.pdf)
+
 Selected PSI-MITAB fields are interactor A, interactor B, detection method, publication and interaction accession.
 
 uniprotkb:Q9BTE0	uniprotkb:O43324	psi-mi:"MI:1112"(two hybrid prey pooling approach)	imex:IM-23318|pubmed:25416956	intact:EBI-10183841|imex:IM-23318-1072
