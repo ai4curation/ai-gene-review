@@ -11,3 +11,5 @@ The Sap34 paper identified in the search perturbed a different gene. [PMID:42260
 ## Annotation and sequence records
 
 The refreshed QuickGO export for G2TRQ9 contains three PomBase ND rows. The older export transferred RNA binding and nucleolar localization from human KNOP1 (Q1ED39). The recorded alignment has 28 matches, 50 paired residues and a 168-residue target. Its 56% identity over paired residues and 16.7% relative to target length describe different denominators. These observations alone do not establish transfer of a protein activity or location. The target sequence carries the SMAP family signature (PF15477). The biochemical role of this domain in Tam10 remains open.
+
+The human KNOP1 record (Q1ED39, entry version 148) and fission yeast Tam10 both carry PF15477/IPR028124. The corrected [sequence and domain comparison](tam10-bioinformatics/RESULTS.md) gives the record check and alignment denominators. Domain sharing makes the historical comparison biologically plausible. Conservation of a nucleolar targeting signal remains untested.
