@@ -1,0 +1,17 @@
+# uS12 in Pseudomonas putida KT2440 (rpsL, PP_0449)
+
+Weimer et al. identified uS12 by whole-cell proteomics in KT2440. Table S1, worksheet Add. File_2_Tab1, row 646 identifies “rpsL”, “PP_0449”, “Q88QP0” and “30S ribosomal protein S12”, with label-free intensities in all three control samples. [PMID 39261865](https://pubmed.ncbi.nlm.nih.gov/39261865/) · [Primary supplement](https://pmc-oa-opendata.s3.amazonaws.com/PMC11389600.1/12934_2024_2509_MOESM3_ESM.xlsx) · [Extract](rpsL-bioinformatics/Weimer-Table-S1.tsv)
+
+## Ribosome structure and decoding
+
+The closest structural comparator examined was PAO1 uS12 (Q9HWD0). “We report cryo-EM structures of the Pseudomonas aeruginosa 70S-IC bound to IF2, mRNA, and initiator fMet-tRNAifMet.” “70 S ribosomes were purified from P. aeruginosa PAO1 as previously reported44 with some modifications.” KT2440 Q88QP0 and 7UNU chain L match at 117 of 123 positions in an ungapped comparison. The closest modeled heavy atoms are uS12 ARG9 NH1 and 16S rRNA C874 OP1 (2.4 Å). [PMID 35697706](https://pubmed.ncbi.nlm.nih.gov/35697706/) · [Coordinate analysis](rpsL-bioinformatics/RESULTS.md)
+
+The Thermus experiments support a role for uS12 in arranging the decoding site. “We performed single-molecule FRET experiments using T. thermophilus 70S ribosomes programmed with mRNA and with native E. coli fMet-tRNAfMet in the P-site fluorescently tagged with a Cy3 fluorophore at the naturally occurring s4U8 modification via maleimide chemistry as previously described (Blanchard et al. 2004; Geggier et al. 2010).” “Thus, in addition to the current model in which the S12–h44 interactions serve only to stabilize the closed 30S subunit conformation, our findings show that ribosomal protein S12 also plays a direct role in preorganizing the decoding site in the open state so that it is properly poised for substrate binding and codon recognition.” [PMID 24152548](https://pubmed.ncbi.nlm.nih.gov/24152548/)
+
+The tRNA contact occurs before accommodation. “To study the binding modes of different aa-tRNAs, we compared cryo-EM maps of the kirromycin-stalled ribosome bound with ternary complexes containing Phe-tRNA(Phe), Trp-tRNA(Trp), or Leu-tRNA(LeuI).” “The contact of S12 to the CCA arm of the aa-tRNA is present only in the EF-Tu-bound state, whereas it is absent after aa-tRNA has been accommodated into the A site, as observed in the Phe-tRNAPhe complex (Valle et al, 2003), even though S12 remains in contact with h44 (Figure 7D).” [PMID 19020518](https://pubmed.ncbi.nlm.nih.gov/19020518/)
+
+Genetic interaction data from bacterial uS12 support a role for both RNA contacts in signaling during decoding. “Here, we present genetic evidence that a specific set of direct interactions between ribosomal protein S12 and aminoacyl-tRNA, together with contacts between S12 and 16S rRNA, provide a pathway for the signaling of codon recognition to EF-Tu.” “H76 contacts aminoacyl-tRNA in ternary complex with EF-Tu and GTP, while R37 and K53 are involved in the conformational transition of the 30S subunit occurring upon codon recognition.” [PMID 19095621](https://pubmed.ncbi.nlm.nih.gov/19095621/)
+
+## Evidence limits
+
+The sequence, locus and protein measurements identify KT2440 uS12. Searches for PP_0449, Q88QP0 and rpsL with P. putida or KT2440 identified no direct KT2440 measurement of the tRNA contact or its decoding kinetics. The mechanistic evidence comes from PAO1 and other bacterial orthologs. The independent research providers were unavailable for this review.
