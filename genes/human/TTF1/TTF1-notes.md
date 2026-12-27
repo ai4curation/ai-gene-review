@@ -6,7 +6,7 @@ Human spacer Sal boxes act as TTF1-dependent replication barriers. [PMID:2577655
 
 TTF-I shuttles between nucleoplasm and nucleolus. [PMID:20513429] “TTF-I shuttles between nucleoplasm and nucleolus with the aid of the chaperone NPM/B23 and a nucleolar localization sequence within its N-terminal regulatory domain. ARF inhibits nucleolar import of TTF-I by binding to this nucleolar localization sequence, causing the accumulation of TTF-I in the nucleoplasm.”
 
-The mouse N-terminal fragment targets a fluorescent reporter to nucleoli in mouse fibroblasts. [PMID:31543703] “When the N-terminal polypeptide spanning a.a.”
+The mouse N-terminal fragment targets a fluorescent reporter to nucleoli in mouse fibroblasts. [PMID:31543703] “When the N-terminal polypeptide spanning a.a. 2-210 was tagged N-terminally with YFP and expressed in the NIH3T3 mouse embryonic fibroblast (MEF) cell line, the tag clearly localized to the nucleolus, in agreement with previous data [32].”
 
 Clustered rDNA sites favor cooperative TTF-I binding on chromatin. [PMID:24068958] “On chromatin templates, but not on free rDNA, clustered binding sites promote cooperative binding of TTF-I, loading TTF-I to the downstream terminators before it binds to the rDNA promoter.”
 
