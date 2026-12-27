@@ -5,7 +5,7 @@ The pea 4Y28 chain J LINK record places the Glu28 side-chain oxygen 2.78 Å from
 Run the comparison with the decompressed [4Y28 coordinates](https://files.rcsb.org/download/4Y28.pdb.gz) and the [tobacco FASTA](https://rest.uniprot.org/uniprotkb/P12193.fasta).
 
 ~~~sh
-python pigment_site.py 4Y28.pdb P12193.fasta
+uv run --script pigment_site.py 4Y28.pdb P12193.fasta
 ~~~
 
 ~~~text
