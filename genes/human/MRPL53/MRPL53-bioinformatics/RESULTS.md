@@ -8,6 +8,8 @@ MitoCarta assigns Q96EL3 to the matrix and records matrix-directed APEX labeling
 
 The 15 reported binding pairs match 45 positive IntAct experiment records by PMID and exact accession, including isoform suffixes. The method and expansion field distinguish the two-hybrid screens from the OpenCell co-purification. [Experiment records](interactions.tsv)
 
+PDBe links 3J7Y to PMID:25278503 and 7QI4 to PMID:38769321. The publication rows give the accession, PMID, DOI and title returned by the PDBe entry publications endpoint. The contact counts come from the deposited coordinates. [Deposition records](records.tsv)
+
 Run from the repository root with requests, openpyxl, xlrd, NumPy, SciPy and Biopython. Supply the [MitoCarta human XLS](https://sites.broadinstitute.org/files/mitocarta/files/documents/human.mitocarta3.0.xls) and [MitoCoP Table S1 XLSX](https://pmc-oa-opendata.s3.amazonaws.com/PMC8664129.1/mmc2.xlsx) to the inventory script. Its first two rows identify the inputs by SHA-256.
 
 ```sh

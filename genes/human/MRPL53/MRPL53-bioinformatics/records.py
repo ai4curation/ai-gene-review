@@ -21,6 +21,12 @@ for code in ("3j7y", "3j9m", "5ool", "5oom", "7qi4", "6zm5"):
         (entity,) = [m for m in molecules if m["entity_id"] == entity_id and chain in m["in_chains"]]
         print("PDBe", code, protein, chain, entity["molecule_name"][0], sep="\t")
 
+    if code in ("3j7y", "7qi4"):
+        publications = get(api + "pdb/entry/publications/" + code).json()[code]
+        citations = {(ref["pubmed_id"], ref["doi"], ref["title"]) for ref in publications if ref.get("pubmed_id")}
+        for pmid, doi, title in sorted(citations):
+            print("PDBe publication", code, "PMID:" + str(pmid), doi, title, sep="\t")
+
 hpa = ElementTree.fromstring(get("https://www.proteinatlas.org/ENSG00000204822.xml").content)
 entry = hpa.find("entry")
 summary = entry.find("cellExpression[@technology='ICC/IF']")
