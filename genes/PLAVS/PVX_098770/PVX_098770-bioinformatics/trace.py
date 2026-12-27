@@ -28,6 +28,11 @@ print("| Term | Node | Evidence | Negated | On path |")
 print("| --- | --- | --- | --- | --- |")
 with (repo / "interpro" / "panther" / family / f"{family}-paint.tsv").open() as handle:
     for event in csv.DictReader(handle, delimiter="\t"):
-        if event["go_id"] in terms:
+        if event["go_id"] in terms or (event["aspect"] == "P" and event["node"] in path):
             on_path = "yes" if event["node"] in path else "no"
             print(f"| {event['go_id']} | {event['node']} | {event['evidence']} | {event['negated']} | {on_path} |")
+            for seed in event["seeds"].split("|"):
+                if event["evidence"] == "IRD" and seed.startswith("PANTHER:PTN"):
+                    ancestor = seed.removeprefix("PANTHER:")
+                    inherited = "on" if ancestor in path else "off"
+                    print(f"| {event['go_id']} | {ancestor} | ancestor referenced by IRD at {event['node']} | false | {inherited} path |")

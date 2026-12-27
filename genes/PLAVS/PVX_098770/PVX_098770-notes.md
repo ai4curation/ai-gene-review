@@ -12,6 +12,8 @@ The soluble fraction evidence is from budding yeast (PMID:205532, “Subcellular
 
 ## PAINT coverage
 
-The tree has no reference leaf for A5K6D6. TreeGrafter placed it at PTN000888232 in SF3. If PAINT adds Sal-1 to its reference set, evaluate inheritance of the arginase activity, manganese-binding and cytosolic gains along this path. The family table has a nuclear loss off this path and no positive nuclear gain. Nuclear localization needs a separate source check.
+The tree has no reference leaf for A5K6D6. TreeGrafter placed it at PTN000888232 in SF3. If PAINT adds Sal-1 to its reference set, evaluate inheritance of the arginase activity, manganese-binding and cytosolic gains along this path. The ARG2 IRDs for both nucleus and cytosol identify PTN000144387 on the SF3 path as the ancestral source. The nuclear entry is traceable through this seed even though the table lacks a separate positive nuclear row. Family curators could assess the experimental basis and taxonomic scope of the nuclear assignment at PTN000144387 across ARG1, fungi and SF3 before proposing any PAINT change. Fungal soluble fractionation provides independent evidence for the cytosol prediction. The sources checked provide no comparable nuclear observation.
+
+The root carries GO:0000050 (urea cycle) and GO:0006525 (arginine metabolic process), whereas the Sal-1 GOA snapshot has no biological-process row. Hydrolysis to ornithine makes participation in arginine catabolism (GO:0006527) plausible. The substrate and turnover evidence above concerns orthologs. We retain the inferred enzyme activity and defer a separate Sal-1 process annotation pending evidence linking this protein to catabolic flux in the parasite.
 
 Reproduce the path and gain/loss table from the repository root with `uv run python genes/PLAVS/PVX_098770/PVX_098770-bioinformatics/trace.py PANTHER19.0.sqlite`. The script uses the release 19.0 index and the versioned PTHR43782 PAINT table in this checkout.
