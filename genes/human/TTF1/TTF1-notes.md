@@ -21,3 +21,15 @@ The SP-C reporter work used a rat thyroid factor construct. [PMID:8636114] “In
 The Human Protein Atlas localizes endogenous TTF1 to fibrillar centers. [HPA051105] “Immunofluorescent staining of human cell line U2OS shows localization to nucleoli fibrillar center.”
 
 Reactome entity 74974 maps to Q15361 in the CCDC59 complex. The proposed correction to the surfactant events is P43699 (NKX2-1). The distinct Pol I events retain Q15361.
+
+## Reactome event names and rDNA promoter regulation
+
+On 2026-12-27 the Reactome ContentService displayName for each of the six stable IDs matched TTF1-Reactome-events.tsv. The three Pol I records in the repository cache predate the upstream renames. The current names are
+
+- R-HSA-74992 — Dissociation of PTRF:RNA Polymerase I:pre-rRNA complex
+- R-HSA-74993 — PTRF binds the paused RNA Polymerase I complex
+- R-HSA-74994 — Elongating RNA Polymerase I Transcription Complex pauses at the TTF1:Sal Box
+
+The other three events concern the thyroid factor NKX2-1, also called TTF-1. Their participant accession is the source of the error. The Pol I events concern nucleolar TTF1 (Q15361).
+
+PMID:24068958 distinguishes remodelers recruited at T0. “Binding of TTF-I to this site is required for efficient transcription initiation and for the recruitment of chromatin remodelling complexes that establish distinct epigenetic states of rRNA genes.” UniProtKB Q15361 identifies BAZ2A/TIP5 as the partner that restores TTF1 DNA binding. NoRC mediates the silencing arm of this promoter regulation. UniProt also describes TTF1 oligomerization and simultaneous binding of two DNA fragments. This property alone does not identify the configuration of the protein at an individual fork barrier.
