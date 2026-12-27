@@ -171,8 +171,9 @@ validate-rgd-mappings:
 # projects/RHEA/overrides/{rhea_overrides.tsv,RHEA-OVERRIDES-SUMMARY.md}. Reads GO through OAK
 # (sqlite:obo:go) to split MODIFY rows by lineage, and fails rather than write a degraded report.
 # Regenerate in a dedicated refresh PR: the outputs depend on the whole review corpus.
+[positional-arguments]
 rhea-overrides *ARGS:
-	uv run python projects/RHEA/rhea_overrides.py {{ARGS}}
+	uv run python projects/RHEA/rhea_overrides.py "$@"
 
 # Validate the curated RHEA->GO gap-fill mapping set (projects/RHEA/rhea2go.sssom.yaml):
 # (1) SSSOM structural validation, then (2) GO term/label validation on the regenerated nested file.
@@ -184,8 +185,9 @@ validate-rhea-mappings:
 # Audit RHEA mappings on proposed GO terms across all gene reviews and modules against each other and the
 # staged rhea2go set: inverted broadMatch (ERROR), duplicate requests for one reaction, proposals
 # for reactions already mapped, staged NoTermFound rows with no request or a different predicate.
+[positional-arguments]
 audit-rhea-review-mappings *ARGS:
-	uv run python -m ai_gene_review.validation.rhea_review_mappings {{ARGS}}
+	uv run python -m ai_gene_review.validation.rhea_review_mappings "$@"
 
 # Validate the TCDB->GO mapping sets (projects/TCDB/tc2go*.sssom.yaml):
 # (1) SSSOM structural validation of all three sets, then (2) GO term/label validation on the
