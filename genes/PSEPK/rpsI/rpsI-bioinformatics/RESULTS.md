@@ -14,7 +14,7 @@ Run `python check_structure.py 7UNU.cif.gz` with Biopython and SciPy. The script
 
 ## Mapping provenance
 
-In PAINT 19.0, generic RNA binding, the structural activity and small-subunit membership are gained at PTN000490829. The bacterial cytosolic small-subunit gain at PTN000490971 is seeded by E. coli P0A7X3. The PTN002329740 graft carries all four terms. [Tree](https://pantherdb.org/services/oai/pantherdb/treeinfo?family=PTHR21569) · [PAINT release](https://data.pantherdb.org/ftp/downloads/paint/19.0/2026-08-28/)
+In PAINT 19.0, generic RNA binding, the structural activity and small-subunit membership are gained at PTN000490829. The bacterial cytosolic small-subunit gain at PTN000490971 is seeded by E. coli P0A7X3. The PTN002329740 graft carries all four terms. The PANTHER tree identifies this leaf as PA4432 (UniProtKB:Q9HVY3), the PAO1 protein modeled in chain I of 7UNU. [Tree](https://pantherdb.org/services/oai/pantherdb/treeinfo?family=PTHR21569) · [PAINT release](https://data.pantherdb.org/ftp/downloads/paint/19.0/2026-08-28/)
 
 PTN000490829 → PTN000490971 → PTN008577650 → PTN000490984 → PTN002329740
 
@@ -70,7 +70,7 @@ GO:0070181 P0A7U7: 2 exact annotations
 
 ## Donor GO annotations
 
-QuickGO counts checked on 2026-12-27. The publications establish the activities on the orthologs. The review records the missing donor annotations before proposing transfer.
+QuickGO counts checked on 2026-12-27. The publications establish the activities on the orthologs. The counts describe the annotation sets at the time of the query. The ligand assignments for KT2440 rest on the PAO1 structure and E. coli binding experiments.
 
 | Donor | GO term | Query | Exact / descendant-inclusive hits |
 | --- | --- | --- | ---: |
