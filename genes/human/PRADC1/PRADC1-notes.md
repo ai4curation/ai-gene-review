@@ -9,3 +9,7 @@ Rolland et al. screened pairs of human ORFs. The UniProt interaction record iden
 QuickGO on 2026-12-27 reports three human Q9BSG0 rows and no annotation extensions. GO:0005576 covers the extracellular location observed here. QuickGO records GO:0005615 as obsolete and equivalent to GO:0005576. The UniProt FUNCTION line on activity and adiposity is transferred from mouse Q9D9N8. The protease-associated domain name describes a fold and does not establish protease activity.
 
 A Europe PMC search for PRADC1, hPAP21 and the C2orf7 alias identified the secretion and mouse metabolic studies. I also checked the primary interaction screen. The Perplexity research provider was unavailable.
+
+UniProt Q9BSG0 cites PMID:15498570 for the human tissue distribution. Its CC TISSUE SPECIFICITY block reads “Highly expressed in skeletal muscle, heart and liver. Expressed at intermediate level in kidney.” The PMID:15498570 cached abstract describes recombinant protein secretion and does not give the tissue panel. PMID:31689374 distinguishes the nutritional response in mice: “In metabolically active tissues (liver, muscle, fat, heart, and kidney), we showed that Pradc1 expression is significantly suppressed by refeeding and reduced in kidney and brown fat in the context of obesity.”
+
+PMID:15542851 identifies the intracellular VAC14 pool: “PIKfyve and hVac14 largely cofractionated, populated similar intracellular locales, and physically associated.” This makes an endogenous encounter with extracellular PRADC1 unlikely.
