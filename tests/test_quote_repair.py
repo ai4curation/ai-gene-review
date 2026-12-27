@@ -20,6 +20,7 @@ from ai_gene_review.tools.quote_repair import (
     apply_to_text,
     match_quote,
     scan_file,
+    sibling_source,
     unsupported_claims,
 )
 
@@ -343,3 +344,38 @@ def test_prune_uses_the_same_definition_of_failing_as_the_baseline_script(repo, 
     for file in list(entries)[:5]:
         _, failures = scan(PROJECT_ROOT / file)
         assert _listed_failures(file, True, PROJECT_ROOT) == {quote_digest(ref, text) for _, ref, text, _ in failures}
+
+
+def test_best_match_ends_with_one_full_stop():
+    source = "Testase hydrolyzes many different test substrates inside the cytosol.. Next sentence."
+    match = match_quote("Testase hydrolyses many different test substrates inside the cytosol.", [source])
+    assert match.passage.endswith("the cytosol.")
+
+
+def test_sibling_source_prefers_the_record_and_ignores_notes(repo):
+    gene = repo / "genes" / "human" / "TST"
+    quote = "Hydrolyzes test substrates in the cytosol."
+    review = gene / "TST-ai-review.yaml"
+    for name in ("TST-notes.md", "TST-deep-research-falcon.md"):
+        (gene / name).write_text(quote)
+    assert sibling_source(quote, review, repo) == "file:human/TST/TST-uniprot.txt"
+    (gene / "TST-uniprot.txt").unlink()
+    assert sibling_source(quote, review, repo) == "file:human/TST/TST-deep-research-falcon.md"
+    (gene / "TST-deep-research-falcon.md").unlink()
+    assert sibling_source(quote, review, repo) == ""
+
+
+@pytest.mark.parametrize("original,ids", [("UniProt:P12345", ["UniProt:P12345", "file:x"]), ("PMID:1", ["file:x"])])
+def test_reference_entry_named_by_an_annotation_is_kept(original, ids):
+    text = (
+        f"existing_annotations:\n- original_reference_id: {original}\n"
+        "references:\n- id: UniProt:P12345\n  title: Testase\n  findings:\n"
+        "  - statement: s\n    supporting_text: some quoted text\n"
+    )
+    decision = Decision(
+        "f", "references[0].findings[0].supporting_text", "UniProt:P12345", "some quoted text",
+        RepairClass.UNIPROT_TO_FILE, "some quoted text", "file:x",
+    )
+    references = yaml.safe_load(apply_to_text(text, [decision]))["references"]
+    assert [r["id"] for r in references] == ids
+    assert [("findings" in r, r["title"]) for r in references][-1] == (True, "Testase")

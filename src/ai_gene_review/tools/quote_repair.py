@@ -115,6 +115,8 @@ POLARITY = re.compile(
 )
 #: Two adjacent characters inside one word or number ("ce|ll", "2.|4", "0|.6").
 _WORD_EDGE = re.compile(r"[^\W_]{2}|\.\d|\d\.")
+#: Names of a gene folder's source files, as opposed to curator prose.
+_SOURCE_FILE = re.compile(r"research.*\.md$|-uniprot\.txt$")
 _UNIPROT_REF = re.compile(r"^uniprot(?:kb)?:([A-Z0-9]+)", re.I)
 _ACCESSIONS = re.compile(r"^AC   (.*)$", re.M)
 _PATH_STEP = re.compile(r"([^.\[\]]+)|\[(\d+)\]")
@@ -341,7 +343,9 @@ def _match_part(part: str, source: str) -> Match:
     if end <= start:
         return Match(RepairClass.NO_MATCH, reason="below_threshold")
     found = [w for w, _, _ in tokens[start:end]]
-    passage = _squash(source[tokens[start][1]:tokens[end - 1][2]])
+    passage = _squash(source[tokens[start][1]:tokens[end - 1][2]]).rstrip(",;:")
+    # A record sentence reads "text. {evidence}.", so without its evidence tag it ends in two stops.
+    passage = re.sub(r"(?<!\.)\.\.$", ".", passage)
 
     def reject(reason: str) -> Match:
         return Match(RepairClass.NO_MATCH, passage, similarity, reason)
@@ -426,11 +430,16 @@ def index_records(root: Path) -> Dict[str, str]:
 
 
 def sibling_source(quote: str, review: Path, root: Path) -> str:
-    """Another text file of the same gene that holds *quote* verbatim, as a ``file:`` id, or ``""``."""
+    """Another source file of the same gene that holds *quote* verbatim, as a ``file:`` id, or ``""``.
+
+    Only provider research and the UniProt record count. Curator notes do not: a quote found
+    there is usually the notes quoting the very source that does not contain it. The record
+    comes first, because research files paste its text into their prompts.
+    """
     if len(words(quote)) < MIN_WORDS:
         return ""
-    for path in sorted(review.parent.rglob("*")):
-        if path.suffix in (".md", ".txt") and path.is_file():
+    for path in sorted(review.parent.rglob("*"), key=lambda p: (not p.name.endswith("-uniprot.txt"), p)):
+        if _SOURCE_FILE.search(path.name) and path.is_file():
             file_id = f"file:{path.relative_to(root / 'genes').as_posix()}"
             if check_quote(Quote("", file_id, quote), root).outcome is Outcome.VERIFIED:
                 return file_id
@@ -458,7 +467,11 @@ def _literature_failures(path: Path) -> Iterator[Quote]:
 def _repair(quote: Quote, file: str, reference_id: str, root: Path, requotes: Requotes) -> Decision:
     """Decide the repair of a failing quote whose source should hold it."""
     assert quote.reference_id is not None
-    match = match_quote(quote.text, source_texts(reference_id, root))
+    chosen = requotes.get((file, quote.reference_id, _squash(quote.text)))
+    match = (
+        Match(RepairClass.NO_MATCH) if chosen is not None
+        else match_quote(quote.text, source_texts(reference_id, root))
+    )
     if match.repair is not RepairClass.NO_MATCH:
         outcome = check_quote(Quote(quote.path, reference_id, match.passage), root).outcome
         if outcome is Outcome.DR_GO_ONLY:
@@ -470,10 +483,10 @@ def _repair(quote: Quote, file: str, reference_id: str, root: Path, requotes: Re
         # A finding's source is the reference it sits under, so its quote cannot cite another file.
         if file.startswith("genes/") and not quote.path.startswith("references["):
             other = sibling_source(quote.text, root / file, root)
-        chosen = requotes.get((file, quote.reference_id, _squash(quote.text)))
-        if other:
+        if chosen is None and other:
             match = Match(RepairClass.REPOINT, quote.text, 1.0)
         elif chosen is not None:
+            other = ""
             outcome = check_quote(Quote(quote.path, reference_id, chosen), root).outcome
             if outcome is not Outcome.VERIFIED:
                 raise ValueError(f"{file}: chosen passage is {outcome.value} in {reference_id}: {chosen!r}")
@@ -593,6 +606,7 @@ def apply_to_data(data: Any, decisions: Sequence[Decision]) -> Any:
     data = copy.deepcopy(data)
     dropped: set = set()
     emptied: set = set()
+    kept: Dict[int, Dict[str, Any]] = {}
     for d in decisions:
         item, reference = _node(data, d.path)
         if d.repair in REMOVALS:
@@ -608,7 +622,11 @@ def apply_to_data(data: Any, decisions: Sequence[Decision]) -> Any:
             if key:
                 item[key] = d.new_reference_id
             elif reference is not None:
+                if reference["id"] in _original_references(data):
+                    kept[id(reference)] = _entry_without_findings(reference)
                 reference["id"] = d.new_reference_id
+    if kept:
+        data["references"] = [e for r in data["references"] for e in ([kept[id(r)]] if id(r) in kept else []) + [r]]
 
     def prune(node: Any) -> None:
         if isinstance(node, dict):
@@ -624,6 +642,21 @@ def apply_to_data(data: Any, decisions: Sequence[Decision]) -> Any:
 
     prune(data)
     return data
+
+
+def _original_references(data: Any) -> set:
+    """The references that annotation rows name as their ``original_reference_id``.
+
+    >>> _original_references({"existing_annotations": [{"original_reference_id": "PMID:1"}, {}]})
+    {'PMID:1'}
+    """
+    rows = data.get("existing_annotations") or []
+    return {row["original_reference_id"] for row in rows if "original_reference_id" in row}
+
+
+def _entry_without_findings(reference: Dict[str, Any]) -> Dict[str, Any]:
+    """The entry an annotation still names, when its findings move to the cached record's entry."""
+    return {key: value for key, value in reference.items() if key != "findings"}
 
 
 def _yaml_child(node: yaml.Node, step: Tuple[str, str]) -> yaml.Node:
@@ -697,6 +730,7 @@ def apply_to_text(text: str, decisions: Sequence[Decision]) -> str:
             done = _Change(done.start, done.end, _scalar_text(value))
         changes[done.start, done.end] = done
 
+    original = _original_references(yaml.load(text, Loader=yaml.CSafeLoader))
     for d in decisions:
         trail = [root]
         steps = _PATH_STEP.findall(d.path)[:-1]
@@ -716,7 +750,16 @@ def apply_to_text(text: str, decisions: Sequence[Decision]) -> str:
         if d.new_reference_id:
             name = next((k for k in ("reference_id", "source_id", "reference") if k in names), None)
             enclosing = next(i for i, s in enumerate(steps) if s[0] == "references") + 2 if name is None else -1
-            rewrite(trail[enclosing], name or "id", d.new_reference_id)
+            entry = trail[enclosing]
+            if name is None:
+                old = yaml.load(yaml.serialize(entry), Loader=yaml.CSafeLoader)
+                if old["id"] in original:
+                    line = text.rindex("\n", 0, entry.start_mark.index) + 1
+                    pad = text[line:entry.start_mark.index]
+                    lines = yaml.safe_dump(_entry_without_findings(old), sort_keys=False, allow_unicode=True, width=100)
+                    body = lines.replace("\n", "\n" + " " * len(pad)).rstrip(" ")
+                    change(line, line, pad + body)
+            rewrite(entry, name or "id", d.new_reference_id)
 
     emptied = {key for key, gone in removed.items() if len(gone) == len(lists[key].value)}
     for key, gone in removed.items():
