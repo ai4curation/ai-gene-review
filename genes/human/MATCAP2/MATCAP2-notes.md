@@ -19,3 +19,5 @@ A separate drug study reported a MATCAP2-dependent efflux phenotype in foam cell
 QuickGO returned zero human annotations for Q8NCT3. The human splice and substrate experiments above support the new rows independently of that import.
 
 Manual literature review, 27 December 2026. Searches used the HGNC symbols and the aliases MATCAP, TMCP1, TMCP2, KIAA0895L and KIAA0895. The configured Perplexity provider was unavailable.
+
+Figure S3B follows the expressed enzyme itself. “Upon overexpression, TMCP2-3 and TMCP2-5 were found to be associated with MTs (fig. S3B).” “In contrast, TMCP2-1 showed no MT association and was found mostly in the nucleus (fig. S3B), which was consistent with the presence of the putative nuclear localization signal at its N terminus (fig. S3A).” [PMID:37703372](https://pubmed.ncbi.nlm.nih.gov/37703372/) The microtubule annotations apply to TMCP2-3 (Q8NCT3-6) and TMCP2-5 (Q8NCT3-5) under overexpression.
