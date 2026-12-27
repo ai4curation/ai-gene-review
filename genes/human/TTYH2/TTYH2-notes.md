@@ -15,3 +15,9 @@ The interacting proteins share endosomal compartments. [PMID:40562935] “Confoc
 Mouse structural evidence identifies the extracellular calcium site. [PMID:34824283] “In the presence of Ca2+, TTYH2 and TTYH3 form homomeric cis-dimers bridged by extracellularly coordinated Ca2+.”
 
 The tethering control separates recruitment of a lipoprotein from enhanced lipid exchange. The experiment establishes a contribution beyond APOE binding. It leaves open whether TTYH2 itself carries individual lipids between membranes. [PMID:40562935] “In proteoliposomes with a 85% DPPC content, we detected a substantial (14-fold) acceleration of lipid transfer mediated by TTYH2 (Fig. 5b and Extended Data Fig. 9e–h), which strongly exceeded the effect obtained from the tethering of APOE-containing lipoproteins to the membrane (Extended Data Fig. 9e,f).”
+
+## Evidence from the primary studies
+
+The proteoliposome assay distinguishes facilitation from tethering. [PMID:40562935] “In proteoliposomes with a 85% DPPC content, we detected a substantial (14-fold) acceleration of lipid transfer mediated by TTYH2 (Fig. 5b and Extended Data Fig. 9e–h), which strongly exceeded the effect obtained from the tethering of APOE-containing lipoproteins to the membrane (Extended Data Fig. 9e,f).”
+
+TTYH3 served as a paralog control. [PMID:40562935] “A much slower rate was observed for liposomes that contained reconstituted TTYH3, a result that further emphasizes the paralogue-specific mechanism of lipid transfer (Extended Data Fig. 9g,h).”

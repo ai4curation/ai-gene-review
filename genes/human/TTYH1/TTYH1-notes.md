@@ -15,3 +15,15 @@ Wild type and the pocket mutant differ in primary human astrocytes. [PMID:404500
 The mouse ortholog was detected in endolysosomes. [PMID:40450042] “In astrocytes isolated from neonatal mouse brain cortices (Supplementary Fig. 1b), we found that Ttyh1 is primarily present in Lamp1-positive endolysosomes and colocalizes with autophagosome marker LC3 (Fig. 1b, c).”
 
 The pocket mutant separates the cellular clearance phenotype from the proposed transport mechanism. Rescue in human astrocytes tests flux control. Neither that rescue nor the original hydropathy comparison measures iron crossing a membrane. [PMID:40450042] “On the other hand, overexpression of TTYH1, but not TTYH1ER/AA, protected primary human brain astrocytes from autophagic flux inhibition caused by IL-1β-lipids (Fig. 6e, f).”
+
+## Evidence from the primary studies
+
+The strongest human location result is from iPSC-derived astrocytes. [PMID:40450042] “We also observed endolysosomal localization of TTYH1 in human iPSC-derived astrocytes (iAstrocytes) (Supplementary Fig. 2).”
+
+Figure 3 compares two human C-terminal fragments. [PMID:20568244] “The 45Ca2+ overlay assay revealed that Ca2+ was bound to GST-h450, but not to GST-h423.”
+
+Figure 2D resolves the compartment of the mouse brain fraction. [PMID:20568244] “Ttyh1 was enriched in the smooth ER.”
+
+An independently generated mouse allele survived embryogenesis. [PMID:31079925] “Surprisingly, in contrast to a previous report, Ttyh1 knockout did not result in embryonic lethality.”
+
+Ttyh1 knockdown impairs maintenance of cultured neural stem cells. [PMID:31079925] “Knockdown of Ttyh1 in cultured NSCs resulted in a transient increase in the number and size of neurospheres, followed by a decrease of stemness as manifested by compromised neurosphere formation, downregulated stem cell markers, and increased neuronal differentiation.”
