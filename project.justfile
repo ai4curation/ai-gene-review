@@ -452,8 +452,9 @@ litscan-rescore-gene-gap packet *args="":
     uv run ai-gene-review litscan rescore-gene-gap {{packet}} {{args}}
 
 # Validate gene-gap scan configs and packets against their LinkML schema.
+[positional-arguments]
 litscan-validate-gene-gap *paths="conf/litscan/gene_gap.yaml":
-    uv run ai-gene-review litscan validate-gene-gap {{paths}}
+    uv run ai-gene-review litscan validate-gene-gap "$@"
 
 # Shadow issue trackers (issues/<tracker>/, see projects/GO_ANNOTATION_TRACKER.md).
 # Read-only mirror of upstream issues: never reference them by URL or org/repo#N
@@ -558,8 +559,9 @@ validate-shadow-issues tracker="go-annotation":
     uv run ai-gene-review shadow-issues validate {{tracker}}
 
 # Check a commit message or PR body file for text that would notify upstream curators.
+[positional-arguments]
 check-upstream-refs +files:
-    python3 src/ai_gene_review/shadow_issues/guard.py {{files}}
+    python3 src/ai_gene_review/shadow_issues/guard.py "$@"
 
 # Optional isolated sequence read through the claude CLI (FEAT + PSEUDO prompts of
 # fable-sequence-to-function, with shuffled and catalytic/decoy controls). Bills 3-5
@@ -1260,8 +1262,9 @@ validate-references file:
 # Missing publication caches are fetched; unavailable sources fail rather than
 # silently certifying an unchecked quotation. Caches remain regenerable context.
 [group('QC')]
+[positional-arguments]
 validate-predictions +files:
-    just _validate-predictions true {{files}}
+    just _validate-predictions true "$@"
 
 # Every prediction review, including the BioReason/GO-GPT sidecars. Run by the
 # weekly/manual CI pass, the merge queue and on validation-infrastructure
@@ -1276,9 +1279,13 @@ validate-predictions-all:
 
 # Shared by the two recipes above, so their checks cannot drift apart;
 # `fetch` (true/false) is the only difference.
+[positional-arguments]
 _validate-predictions fetch +files:
-    just validate-prediction-terms {{files}}
-    uv run python -m ai_gene_review.validation.prediction_evidence {{ if fetch == "true" { "--fetch" } else if fetch == "false" { "" } else { error("fetch must be true or false") } }} --require-excerpts --report reports/prediction-evidence.json {{files}}
+    #!/usr/bin/env bash
+    set -eu
+    shift # The first argument selects the fetch policy.
+    just validate-prediction-terms "$@"
+    uv run python -m ai_gene_review.validation.prediction_evidence {{ if fetch == "true" { "--fetch" } else if fetch == "false" { "" } else { error("fetch must be true or false") } }} --require-excerpts --report reports/prediction-evidence.json "$@"
 
 # Schema and term validation for prediction files. In a PredictionReview the only
 # bound slot is `taxon`, so the term phase checks the taxon id and label only;
@@ -1288,16 +1295,17 @@ _validate-predictions fetch +files:
 # validate-predictions adds the source-evidence check. Same blocking policy as
 # validate-all.
 [group('QC')]
+[positional-arguments]
 validate-prediction-terms +files:
     #!/usr/bin/env bash
     set -uo pipefail
-    uv run linkml-validate --schema {{schema_path}} --target-class PredictionReview {{files}} || exit 1
+    uv run linkml-validate --schema {{schema_path}} --target-class PredictionReview "$@" || exit 1
     # scripts/term_validate.sh normalizes a transient ontology-service outage
     # (exit 97 skip, or exit 96 under TERM_VALIDATION_STRICT) so an EBI blip cannot
     # jam the merge queue; every other case passes through unchanged, so the grep
     # below still classifies ❌ ERROR / NCBITaxon mismatch (blocking) vs advisory
     # ⚠️ WARN (validate-data exits 1 for both). See the script header.
-    out=$(scripts/term_validate.sh validate-data {{files}} -s {{schema_path}} -t PredictionReview --labels -c {{oak_config}} 2>&1)
+    out=$(scripts/term_validate.sh validate-data "$@" -s {{schema_path}} -t PredictionReview --labels -c {{oak_config}} 2>&1)
     rc=$?
     echo "$out"
     if [ "$rc" -eq 97 ]; then
@@ -1308,7 +1316,7 @@ validate-prediction-terms +files:
     elif [ $rc -ne 0 ] && echo "$out" | grep -qE "❌[[:space:]]*ERROR|Traceback|Label mismatch for '?NCBITaxon:"; then
         exit 1
     fi
-    uv run validate-goa-support {{files}}
+    uv run validate-goa-support "$@"
 
 # Reference validation for all gene review files
 [group('QC')]
@@ -1326,8 +1334,9 @@ validate-references-all:
 warm-references:
     uv run python scripts/warm_reference_cache.py
 
-validate-files files:
-    uv run ai-gene-review validate {{files}}
+[positional-arguments]
+validate-files +files:
+    uv run ai-gene-review validate "$@"
 
 validate-deep-research:
     uv run python scripts/validate_deep_research.py
@@ -1349,10 +1358,11 @@ check-retractions *ARGS:
 # conformance. The external linkml-term-validator only checks enum-bound slots,
 # which ModuleReview lacks, so module semantics are checked by the project's
 # module_validator instead. Pass module files to validate only those.
+[positional-arguments]
 validate-modules *files: ensure-panther-members
     #!/usr/bin/env bash
     set -uo pipefail
-    files=({{files}})
+    files=("$@")
     if [ ${#files[@]} -eq 0 ]; then
         while IFS= read -r f; do
             files+=("$f")
@@ -1563,11 +1573,12 @@ validate-tag tag:
 # Used by CI to validate only the genes a PR touched instead of the whole corpus.
 # Example: just validate-changed genes/human/TP53/TP53-ai-review.yaml genes/worm/lrx-1/lrx-1-ai-review.yaml
 [group('QC')]
+[positional-arguments]
 validate-changed *files:
     #!/usr/bin/env bash
     set -uo pipefail
     existing=()
-    for f in {{files}}; do
+    for f in "$@"; do
         if [[ "$f" == genes/*/*/*-ai-review.yaml && -f "$f" ]]; then
             existing+=("$f")
         elif [[ "$f" == genes/*/*/*-goa-snapshots.yaml || "$f" == genes/*/*/*.tsv ]]; then
@@ -1588,19 +1599,19 @@ validate-changed *files:
         exit 0
     fi
     unique=()
-    while IFS= read -r review; do
+    while IFS= read -r -d '' review; do
         unique+=("$review")
-    done < <(printf '%s\n' "${existing[@]}" | sort -u)
+    done < <(printf '%s\0' "${existing[@]}" | sort -zu)
     existing=("${unique[@]}")
     echo "Validating ${#existing[@]} changed gene-review file(s) (strict)..."
     rc=0
     uv run ai-gene-review validate --verbose --terms "${existing[@]}" || rc=1
     # PMID references in markdown, once per affected gene directory.
     # Process substitution (not a pipe) so rc updates stay in this shell.
-    while read -r dir; do
+    while IFS= read -r -d '' dir; do
         echo "Checking PMID references in $dir ..."
         uv run python src/ai_gene_review/tools/validate_pmid_references.py "$dir" || rc=1
-    done < <(printf '%s\n' "${existing[@]}" | xargs -n1 dirname | sort -u)
+    done < <(printf '%s\0' "${existing[@]%/*}" | sort -zu)
     if [ $rc -ne 0 ]; then
         echo "✗ Validation failed for one or more changed files (see above)"
         exit $rc
@@ -1617,8 +1628,9 @@ validate-changed *files:
 #          just validate-quotes modules/notch_signaling.yaml --show-unchecked
 #          just validate-quotes --prune-baseline
 [group('QC')]
+[positional-arguments]
 validate-quotes *args:
-    uv run python -m ai_gene_review.validation.quote_check {{args}}
+    uv run python -m ai_gene_review.validation.quote_check "$@"
 
 # Report supporting_text quotes that end in the middle of a word, with the token
 # from the source that completes each one (see
@@ -1630,8 +1642,9 @@ validate-quotes *args:
 #          just quote-truncation-audit --kind mid_word
 #          just quote-truncation-audit interpro/panther/PTHR14614/PTHR14614-review.yaml
 [group('QC')]
+[positional-arguments]
 quote-truncation-audit *args:
-    uv run python -m ai_gene_review.validation.quote_truncation {{args}}
+    uv run python -m ai_gene_review.validation.quote_truncation "$@"
 
 # Validate incoming supporting_text quotes affected by changed local source files.
 # Example: just validate-incoming-quotes HEAD^ HEAD
@@ -1656,8 +1669,9 @@ full-text-requests *args:
 # quote still needs the full text, and drop it everywhere else.
 # Example: just migrate-full-text-flags genes/human/TP53/TP53-ai-review.yaml
 [group('QC')]
+[positional-arguments]
 migrate-full-text-flags *files:
-    uv run ai-gene-review full-text-requests migrate {{files}}
+    uv run ai-gene-review full-text-requests migrate "$@"
 
 # Copy signed excerpts (pre-verified quotes of full texts the repo may not
 # redistribute) for every reference cited by any quote-carrying file
@@ -1693,8 +1707,9 @@ local-quote-baseline *args:
 # warning in `just validate`; writes reports/ec-class-conflicts.tsv (git-ignored).
 # Example: just ec-class-audit genes/PSEPK/PP_2213/PP_2213-ai-review.yaml
 [group('QC')]
+[positional-arguments]
 ec-class-audit *files:
-    uv run python -m ai_gene_review.validation.ec_class_consistency {{files}}
+    uv run python -m ai_gene_review.validation.ec_class_consistency "$@"
 
 # List every GO:0005737 cytoplasm row the cytoplasm policy (projects/CYTOPLASM.md)
 # would change: eukaryotic ACCEPT/NEW rows, MODIFYs to cytoplasm, core locations,
@@ -1707,8 +1722,9 @@ ec-class-audit *files:
 # entailment; --no-ontology skips it, e.g. offline.
 # Example: just cytoplasm-audit --no-ontology genes/human/TP53/TP53-ai-review.yaml
 [group('QC')]
+[positional-arguments]
 cytoplasm-audit *files:
-    uv run python -m ai_gene_review.validation.cytoplasm_policy {{files}}
+    uv run python -m ai_gene_review.validation.cytoplasm_policy "$@"
 
 # List author-supplied GO ids (NEW rows and their extensions, core_functions,
 # proposed_replacement_terms, proposed_parent, isoform_specific_terms) that an
@@ -1718,8 +1734,9 @@ cytoplasm-audit *files:
 # exits 0 by default; pass --strict to fail, --no-ontology to skip the GO snapshot.
 # Example: just obsolete-term-audit genes/human/CPT1C/CPT1C-ai-review.yaml
 [group('QC')]
+[positional-arguments]
 obsolete-term-audit *files:
-    uv run python -m ai_gene_review.validation.obsolete_authored_terms {{files}}
+    uv run python -m ai_gene_review.validation.obsolete_authored_terms "$@"
 
 # List processes that modules assert for a gene and that neither GOA nor the
 # gene's review carries: leads for NEW annotations, not annotations. Writes
@@ -2935,8 +2952,11 @@ validate-curated-rules:
 
 # Report UniProtKB match counts for curated rules (network). Example:
 #   just count-curated-rules rules/curated/CR-0004.yaml
-count-curated-rules *files="rules/curated/CR-*.yaml":
-    uv run python -m ai_gene_review.curated_rules check {{files}} --count
+[positional-arguments]
+count-curated-rules *files:
+    #!/usr/bin/env bash
+    if (( $# == 0 )); then set -- rules/curated/CR-*.yaml; fi
+    uv run python -m ai_gene_review.curated_rules check "$@" --count
 
 # Evaluate a module-context detector on UniProt proteomes (cached; network for new ones).
 # Example: just evaluate-module-context rules/curated/context/ubiquitin_transfer_relay.yaml UP000008243 --rule rules/curated/CR-0003.yaml
@@ -3329,10 +3349,11 @@ history-effort-backfill *ARGS:
 # Sequences are cached under .cache/uniprot_seq (restored in CI by actions/cache).
 # Pass family review files to restrict stages 1-4 to them (gene-level residue
 # claims still cover every gene); with none, every family review is validated.
+[positional-arguments]
 validate-families *files: ensure-panther-members
     #!/usr/bin/env bash
     set -uo pipefail
-    files=({{files}})
+    files=("$@")
     if [ ${#files[@]} -eq 0 ]; then
         while IFS= read -r f; do
             files+=("$f")

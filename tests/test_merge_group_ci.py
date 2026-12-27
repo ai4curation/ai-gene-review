@@ -2,7 +2,7 @@
 
 import os
 import fnmatch
-import shlex
+import shutil
 from pathlib import Path
 import subprocess
 
@@ -123,11 +123,8 @@ def test_caches_are_saved_once_and_before_the_test_suite():
 
 def _run_changed_gene_recipe(tmp_path, paths, fail_validation=False):
     """Execute the real recipe; replace only its external validation commands."""
-    recipe = (ROOT / "project.justfile").read_text().split("validate-changed *files:\n", 1)[1]
-    recipe = recipe.split("\n# conf/local_quote_baseline.yaml", 1)[0]
-    script = "\n".join(line[4:] if line.startswith("    ") else line
-                       for line in recipe.splitlines())
-    script = script.replace("{{files}}", " ".join(shlex.quote(path) for path in paths))
+    for name in ("justfile", "project.justfile"):
+        shutil.copyfile(ROOT / name, tmp_path / name)
     calls = tmp_path / "calls"
     stub = tmp_path / "bin"
     stub.mkdir(exist_ok=True)
@@ -138,7 +135,7 @@ def _run_changed_gene_recipe(tmp_path, paths, fail_validation=False):
     )
     uv.chmod(0o755)
     result = subprocess.run(
-        ["bash", "-c", script], cwd=tmp_path,
+        ["just", "validate-changed", *paths], cwd=tmp_path,
         env={**os.environ, "PATH": str(stub) + os.pathsep + os.environ["PATH"],
              "CALL_LOG": str(calls), "FAIL_VALIDATION": "1" if fail_validation else "0"},
         capture_output=True, text=True,
@@ -204,6 +201,20 @@ def test_changed_sources_and_reviews_are_deduplicated(tmp_path):
     assert result.returncode == 0, result.stdout + result.stderr
     assert calls[0] == ["run", "ai-gene-review", "validate", "--verbose", "--terms", *reviews]
     assert len(calls) == 2  # The PMID check also runs once for the shared directory.
+
+
+@pytest.mark.parametrize("gene", ["e(y)2", "gene with spaces"])
+def test_changed_gene_paths_reach_both_validators_intact(tmp_path, gene):
+    folder = Path("genes", "ANOGA", gene)
+    (tmp_path / folder).mkdir(parents=True)
+    review = str(folder / f"{gene}-ai-review.yaml")
+    (tmp_path / review).touch()
+    result, calls = _run_changed_gene_recipe(tmp_path, [review, str(folder / f"{gene}-goa.tsv")])
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert calls == [
+        ["run", "ai-gene-review", "validate", "--verbose", "--terms", review],
+        ["run", "python", "src/ai_gene_review/tools/validate_pmid_references.py", str(folder)],
+    ]
 
 
 def test_changed_source_validation_failure_is_not_hidden(tmp_path):
