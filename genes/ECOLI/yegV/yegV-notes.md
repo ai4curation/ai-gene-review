@@ -4,7 +4,7 @@
 
 The prediction benchmark names the E. coli K-12 MG1655 proteins it tested experimentally. Its validation set contains YgfF, YciO and YjdM. [PMID:37963869 "Using the extensively studied Escherichia coli K-12 MG1655 genome, DeepECtransformer predicted EC numbers for 464 un-annotated genes. We experimentally validated the enzymatic activities predicted for three proteins (YgfF, YciO, and YjdM)."] The later paralog analysis explicitly compares YegV with KdgK. [PMID:40703034 "For example, b2100 was annotated as a dehydro-2-deoxygluconokinase (EC 2.7.1.92) using DeepECTF and as an uncharacterized sugar kinase YegV (EC 2.7.1.-) in UniProt (Supplementary Table 1b)."] [PMID:40703034 "The dehydro-2-deoxygluconokinase (EC 2.7.1.92) activity is encoded by another member of this superfamily KdgK/b3526 (Supplementary Table 1d, bottom). Here, DeepECTF predicted correctly the first 3 digits of the EC number but not the last, making an overpropagation mistake (error 6 in Table 1 and Fig. 1)."] The authors support EC 2.7.1.- for YegV. This class includes kinases acting on different acceptors. Sugar kinase remains a prediction.
 
-UniProt assigns YegV to the PfkB family by similarity, and its CDD match is cd01944, YegV_kinase_like. PANTHER lists P76419 in PTHR10584:SF166. The reviewed subfamily contains several substrate specificities. The subfamily name alone cannot identify the reaction.
+UniProt assigns YegV to the PfkB family by similarity, and its CDD match is cd01944, YegV_kinase_like. PANTHER lists P76419 in PTHR10584:SF166. UniProt names this subfamily RIBOKINASE. Its name supplies no substrate assay for YegV. Both InterPro2GO signatures map to kinase activity. Only the conserved-site signature explicitly covers purine kinases.
 
 ## Which KdgK reaction was measured?
 
@@ -17,3 +17,7 @@ GgaR (YegW) targets the yegTUV operon. [PMID:38257942 "Chromatin immunoprecipita
 ## Same-role comparison
 
 QuickGO, checked 2026-12-27, lists E. coli RbsK (P0A9J6) under ribokinase activity (GO:0004747) and YihV (P32143) under sulfofructose kinase activity (GO:0061594). Neither protein carries GO:0019200 verbatim. Both have a named substrate. YegV lacks an experimentally identified acceptor, and the family includes nucleoside kinases. Kinase activity is the retained term. The exact GO:0019200 query returned annotations elsewhere, and the RbsK GO:0004747 control returned five annotations.
+
+## Pathway context
+
+The K-12 MG1655 catalog assigns zero genes to each of K03335 (IolE), K03336 (IolD), K03337 (IolB) and K03338 (IolC). The KdgK positive control returns eco:b3526 for K00874. The [organism-specific query and positive control](yegV-bioinformatics/RESULTS.md) give a reason to doubt the predicted physiological role. They do not establish which acceptor YegV phosphorylates. The surviving paralog argument also stops at substrate uncertainty. [PMID:40703034 "This protein is a member of a superfamily of sugar kinases with multiple nonisofunctional paralogous subgroups that phosphorylate different substrates (Supplementary Table 1d, bottom)."]
