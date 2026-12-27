@@ -77,12 +77,16 @@ independent evidence.
 - [x] Complete [DNA-damage batch 3](P_PUTIDA/batches/tf_dna_damage_03.md): Ada and LexA2 ([PR #8464](https://github.com/ai4curation/ai-gene-review/pull/8464)).
 - [x] Complete [unnamed-regulator batch 4](P_PUTIDA/batches/tf_unnamed_04.md): PP_2597, PP_4754 and PP_4660 ([PR #8487](https://github.com/ai4curation/ai-gene-review/pull/8487)).
 - [x] Complete [sigma/nucleoid batch 5](P_PUTIDA/batches/tf_sigma_nucleoid_05.md): PvdS and TurB ([PR #8489](https://github.com/ai4curation/ai-gene-review/pull/8489)).
-- [ ] Complete full GO reviews for the remaining five calibration cases: RsmE/PP_3832, CheY, FlgM, KsgA/PP_0401 and XylR. Fifteen of twenty are merged and validated as of 2026-12-17.
+- [x] Complete [sigma-factor batch 6](P_PUTIDA/batches/tf_sigma_06.md): RpoD/PP_0387, RpoH/PP_5108 and FliA/PP_4341 ([PR #8807](https://github.com/ai4curation/ai-gene-review/pull/8807), merged 2026-12-19).
+- [x] Complete all 20 calibration cases: [boundary batch 7](P_PUTIDA/batches/tf_boundaries_07.md) covers CheY and FlgM ([PR #8815](https://github.com/ai4curation/ai-gene-review/pull/8815)); [batch 8](P_PUTIDA/batches/tf_calibration_08.md) covers RsmE/PP_3832, KsgA/PP_0401 and plasmid XylR ([PR #8917](https://github.com/ai4curation/ai-gene-review/pull/8917)). All are merged and validated as reconciled on 2026-12-23 (UTC); the non-TF and out-of-proteome controls retain their scope boundaries.
+- [x] Complete [nitrogen batch 9](P_PUTIDA/batches/tf_nitrogen_09.md): NtrC and RpoN ([PR #8981](https://github.com/ai4curation/ai-gene-review/pull/8981)), with nitrogen-utilization target context and explicit sigma-factor provenance.
+- [x] Complete [aromatic batch 10](P_PUTIDA/batches/tf_aromatic_10.md): CatR and TtgR ([PR #9223](https://github.com/ai4curation/ai-gene-review/pull/9223)), retaining strain limits on promoter and efflux-regulatory evidence.
+- [x] Complete [carbon batch 11](P_PUTIDA/batches/tf_carbon_11.md): PcaR and GlpR ([PR #9292](https://github.com/ai4curation/ai-gene-review/pull/9292)), distinguishing measured promoter regulation from predicted binding sites.
 - [ ] Complete regulatory-system batches, followed by remaining family-based batches.
 
 The initial candidate union contains 647 proteins: 422 provisional main-TF
 candidates, 59 related regulators, 141 unresolved roles and 25 boundary cases
-excluded from the main queue by triage. As of the 2026-12-17 status rebuild, 64 candidates have existing review
+excluded from the main queue by triage. As of the 2026-12-23 status rebuild (UTC), 67 candidates have existing review
 files; file presence is not evidence of a current or validated review. The census
 joins RegPrecise and published PRECISE321 regulator identities by accession/locus,
 with source provenance and explicit alias conflicts.

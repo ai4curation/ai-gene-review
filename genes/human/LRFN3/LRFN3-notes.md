@@ -74,3 +74,13 @@ phosphorylation unchanged [PMID:31170000 "SALM4 silencing in HUVECs and Salm4 kn
 - Supported associated processes: flotillin-1-dependent neurite branching and negative regulation of GluN2B-NMDAR responses.
 - Important exclusions: do not transfer SALM1/SALM2 direct NMDAR/AMPAR binding or PSD-95-dependent postsynaptic organizing functions; do not assign SALM3/SALM5 direct presynapse-inducing activity to SALM4.
 - Direct human evidence is currently endothelial rather than neuronal. Human-neuron perturbation studies are needed to test conservation of the SALM4-SALM3-LAR mechanism.
+
+## Re-review 2026-12-22 (PTHR45842 family pass)
+
+No change on re-review. Both IBA rows sit on PTN001556682, an Amniota node covering
+the LRFN3/SALM4 subfamily alone and seeded by the one-to-one rat ortholog
+[`file:human/LRFN3/LRFN3-phylo.yaml`]. The MODIFY of GO:1905606 to the negative child
+GO:1905607 was re-checked against the cis-inhibition mechanism and holds
+[PMID:27480238 "SALM4 cis-interacts with SALM3, inhibits the trans-synaptic interaction of SALM3 with presynaptic LAR and suppresses SALM3-dependent presynaptic differentiation."].
+The literature sweep found nothing after PMID:34588597 and PMID:31170000, both already
+cited. GOA and UniProt verified current (18 rows).

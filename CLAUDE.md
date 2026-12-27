@@ -677,6 +677,8 @@ PAINT losses on the path, and the family's curated residue sites read off the al
 
 See `docs/phylo.md` for the file format.
 
+**PANTHER 20 transition (#9360).** Until `just check-panther-release` reports a PAINT 20.0 snapshot with `IBD.gaf`, do not bulk-refresh `GENE-goa.tsv` files (single-gene `just fetch-gene` for a review is fine): the committed IBA rows at tag `panther19-baseline` are the baseline for `just panther-iba-eval`.
+
 See `projects/IBA_REVIEW.md` for the full propagation taxonomy and catalogued failure
 patterns.
 
@@ -706,6 +708,9 @@ Validation deliberately treats the two sources of GO term ids differently:
   `molecular_function`, `contributes_to_molecular_function`, `locations`, and `in_complex`
   slots are bound to dynamic enums (branch-reachability). A wrong-branch term — e.g. a
   cellular-component term placed in `molecular_function` — is a blocking `❌ ERROR`.
+  `locations` takes descendants of `GO:0110165` cellular anatomical entity or `GO:0044423`
+  virion component (GORULE:0000061: both take located_in/is_active_in), never a complex
+  (`GO:0032991`, which goes in `in_complex`).
 
 Rule of thumb: machine-sourced ids are trusted (other deterministic steps guarantee they
 are real GOA terms); author-supplied ids are checked hard.
@@ -937,12 +942,14 @@ lines) is an **error** (`uniprot_quote_dr_go_only`), in gene reviews and in
 behind it instead. Only `DR   InterPro`/`DR   PANTHER` lines, cited for an
 ACCEPT or NEW row or a core function, warn (`uniprot_quote_dr_family_only`);
 they remain fair support for family membership.
-A claim whose **every** `supported_by` quote is a label or an unvetted
-prediction (an annotation row other than ND, or a core function) is an
-**error** (`uniprot_quote_label_only_support`), whatever the row's action: it
-has no evidence behind it. A `PE` quote counts here when it supports an ACCEPT,
-a NEW or a core function, and a baselined quote counts like any other. One real item clears it, and the flagged quotes
-beside it stay warnings. Follow the record to the paper behind the label (its
+
+**A claim with only labels behind it is an error.** A claim whose **every**
+`supported_by` quote is a label or an unvetted prediction (an annotation row
+other than ND, or a core function) is an **error**
+(`uniprot_quote_label_only_support`), whatever the row's action: it has no
+evidence behind it. A `PE` quote counts here when it supports an ACCEPT, a NEW
+or a core function, and a baselined quote counts like any other. One real item
+clears it, and the flagged quotes beside it stay warnings. Follow the record to the paper behind the label (its
 `RP` lines and the PubMed ids in its evidence tags), or drop the label quotes
 and say in `reason` that no evidence was found.
 
