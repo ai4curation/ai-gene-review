@@ -8,9 +8,13 @@ PC2 is another Mediator preparation. Its kinase/cyclin composition and dependenc
 
 The recombinant human Mediator–PIC structure places the MED27–MED30 subunit group at the proximal tail. It does not assign the activator-binding surface to isolated MED27. [PMID:33902108] “Here we prepare a recombinant version of human Mediator, reconstitute a 50-subunit Mediator-PIC complex and determine the structure of the complex by cryo-electron microscopy.” [PMID:33902108] “The metazoan subunits MED27-MED30 associate with exposed regions in MED14 and MED17 to form the proximal part of the Mediator tail module that binds activators.”
 
-The depletion experiment measured overall Pol II transcription. The abstract does not identify an elongation rate after promoter clearance; the post-clearance NAS claim is open. [PMID:11559591] “The removal of human Mediator abolished transcription by RNA polymerase II.” [PMID:11559591] “This was observed on all genes tested, on TATA-containing and TATA-less promoters, both in the presence and absence of activators.” The later human structure addresses an earlier step. [PMID:33902108] “Mediator is recruited by transcriptional activators and binds the pre-initiation complex (PIC) to stimulate the phosphorylation of RNA polymerase II (Pol II) and promoter escape1-6.”
+Mittler et al. depleted Mediator and measured basal and activated transcription in human nuclear extracts. Figure 1E reports the rescue in Jurkat extracts. [PMID:11559591] “PAQ-associated complex restores basal and activated transcription in depleted Jurkat nuclear extracts (∆PAQ).” The experiment measures accumulated transcript, and Figure 2 examines copurification. Neither follows polymerase after promoter clearance. The authors interpret the result at the level of basal transcription. [PMID:11559591] “These findings argue for a general basal function of a Mediator complex.”
 
 In factor-depleted HeLa extracts, TFIIB recruitment to the immobilized promoter required Mediator. [PMID:16595664] “TFIIB recruitment is Mediator-dependent, whereas Mediator recruitment is TFIIB-independent”. This distinguishes a PIC assembly step from the overall transcription output measured in the earlier depletion study.
+
+## Coactivator qualifier comparison
+
+On 2026-12-27 an exact-term QuickGO search for GO:0003713 in human returned 12 MED1 (Q15648) rows, one MED13L (Q71F56) row and four MED27 (Q6P2C8) rows. All used `enables`. Across the three proteins the assigning groups were MGI, UniProt, Ensembl, GO_Central and PINC. This shared convention warrants one curator question. The CRSP and PC2 assays above establish coactivation by complexes containing MED27, which is the basis for `contributes_to` in the core function.
 
 ## Localization and interaction evidence
 
