@@ -1577,6 +1577,13 @@ validate-changed *files:
             for review in "$(dirname "$f")"/*-ai-review.yaml; do
                 [[ -f "$review" ]] && existing+=("$review")
             done
+        elif [[ "$f" == conf/*_baseline.yaml ]]; then
+            # An entry only excuses one quote in one file: validate the reviews
+            # whose entries changed since $BASE_SHA (default: the last commit).
+            reviews=$(uv run python -m ai_gene_review.validation.ci_scope baselined-reviews "$f" --base "${BASE_SHA:-HEAD}") || exit 1
+            while IFS= read -r review; do
+                [[ -n "$review" ]] && existing+=("$review")
+            done <<< "$reviews"
         elif [[ ! -f "$f" ]]; then
             echo "Skipping deleted/missing file: $f"
         else

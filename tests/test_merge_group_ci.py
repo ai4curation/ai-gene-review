@@ -10,6 +10,8 @@ import pytest
 
 import yaml
 
+from ai_gene_review.validation.ci_scope import QUOTE_BASELINES
+
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -190,6 +192,24 @@ def test_signed_excerpts_do_not_validate_every_gene():
     incoming = next(s for s in steps if s.get("name") == "Validate incoming local-source quotes")
     assert "if" not in incoming
     assert "just validate-incoming-quotes" in incoming["run"]
+
+
+def test_quote_baselines_are_scoped_and_other_config_is_not():
+    """The filter leaves out exactly ci_scope's baselines; gene ones go to validate-changed."""
+    filters = yaml.safe_load((ROOT / ".github/ci-path-filters.yaml").read_text())
+    conf = [pattern for pattern in filters["infra"] if pattern.startswith("conf/")]
+    names = "|".join(path.removeprefix("conf/") for path in QUOTE_BASELINES)
+    assert conf == [f"conf/!({names})", "conf/*/**"]
+    assert set(QUOTE_BASELINES[:2]) <= set(filters["genes"])
+
+
+def test_gene_validation_gets_the_integration_base():
+    """validate-changed compares a baseline with the commit this run integrates onto."""
+    steps = yaml.safe_load((ROOT / ".github/workflows/main.yaml").read_text())["jobs"]["test"]["steps"]
+    genes = next(s for s in steps if s.get("name") == "Validate gene reviews (scoped)")
+    base = next(s for s in steps if s.get("id") == "base")
+    assert steps.index(base) < steps.index(genes)
+    assert genes["env"]["BASE_SHA"] == "${{ steps.base.outputs.sha }}"
 
 
 def test_changed_sources_and_reviews_are_deduplicated(tmp_path):
