@@ -34,6 +34,15 @@ co-fractionation and XL-MS evidence for a NACA-BTF3L4 association can be told
 apart from NACA-BTF3. Missed cleavages are not enumerated: adding them can only
 add distinguishing peptides, so the fully-cleaved set is the conservative case.
 
+A peptide only identifies this protein if its sequence occurs *nowhere* in the
+other one, including inside a longer missed-cleavage stretch — which is not the
+same as its being absent from the other protein's own fully-cleaved peptide list.
+The script therefore reports the substring test and asserts that the two agree,
+raising rather than reporting a number if any peptide absent from the reference
+peptide list is nevertheless present in the reference sequence. For this pair they
+do agree, so the counts below hold under either test; the guard exists so that the
+agreement is enforced rather than assumed if the script is re-run on another pair.
+
 Run from the repository root with `uv run python
 genes/human/BTF3L4/BTF3L4-bioinformatics/analyze_nacbeta_divergence.py` (Biopython is
 already a project dependency); `results.json` is the machine-readable output.
@@ -57,7 +66,7 @@ Reference window: human BTF3 68-78 is `GTARRKKKVVH`, containing the basic cluste
 
 Human BTF3 itself yields 13 such peptides.
 
-Two observations follow.
+Three observations follow.
 
 1. **BTF3L4 is the least diverged member in the comparison, not the most.** It is
    81.5% identical to human BTF3 across essentially its whole length and 81.8%
@@ -107,6 +116,7 @@ naming BTF3 and BTF3L4 separately in the same sentence is reassuring but is not 
 statement about unique peptides. Checking the deposited peptide-level evidence,
 rather than the protein lists, would close this; it has not been done here.
 
-It also cannot exclude a regulatory or expression-level divergence that leaves the sequence intact; the paralog could be
-conserved in sequence and still not participate in NAC under normal conditions.
+The sequence analysis also cannot exclude a regulatory or expression-level
+divergence that leaves the sequence intact: the paralog could be conserved in
+sequence and still not participate in NAC under normal conditions.
 What it does rule out is the specific premise an IRD states.
