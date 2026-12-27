@@ -1,0 +1,12 @@
+# FEN1 TreeGrafter and PAINT
+
+PANTHER release 19.0.
+Reference leaves for A5KAL1: 0.
+The TreeGrafter node PANTHER:PTN000871811 is LEAF AN778 in PTHR11081:SF9 with identifier PLAF7|EnsemblGenome=PF3D7_0408500|UniProtKB=Q7K734.
+Root-to-placement path: PTN008960732, PTN000118612, PTN000871612, PTN000118791, PTN007486027, PTN008316009, PTN000871808, PTN000118850, PTN000871809, PTN000871811.
+
+| Term | PAINT node | Evidence | On placement path |
+| --- | --- | --- | --- |
+| GO:0017108 | PTN000118612 | IBD | yes |
+| GO:0008409 | PTN000118791 | IBD | yes |
+| GO:0017108 | PTN001283170 | IRD | no |
