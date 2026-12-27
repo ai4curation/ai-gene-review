@@ -160,10 +160,62 @@ worth recording:
    This does not exclude the page's own fallback, that ERFAD feeds a separate
    halogenase.
 
-The honest summary: the conjecture names a real and interesting gap — what this
-flavoprotein actually does — and proposes a specific answer that the protein's
-own sequence does not support in its canonical form. It is a reason to run the
-experiment, not a reason to annotate.
+3. **The shared Pfam domain is real but says little.** The conjecture's
+   structural anchor is `PF13738`, which FOXRED2 genuinely carries
+   (`DR   Pfam; PF13738; Pyr_redox_3; 1.`), as does the bacterial brominase
+   DarH. That claim is true. It is also close to uninformative: PF13738
+   ("Pyridine nucleotide-disulphide oxidoreductase") is the generic
+   FAD/NAD(P)-binding Rossmann family, covering 35,881 proteins across 20,587
+   taxa in InterPro, and flavin reductases, monooxygenases and halogenases all
+   carry it. Sharing it with a brominase constrains nothing either way.
+
+### Update, 2026-12-19: a characterised animal halogenase in this family
+
+Point 2 above is superseded on its central claim, and the correction matters
+more than the original point did.
+
+[PMID:41506867] characterises **OroF** (GenBank `YHI42577.1`, cluster
+`PX316405`) from the sponge *Axinella corrugata* as an FAD-dependent pyrrole
+dibrominase [PMID:41506867 "when OroF was incubated with pyrrole-2-carboxylic
+acid, FAD, NADPH, and KBr, with or without E. coli flavin reductase SsuE, both
+mono- and dibromopyrrole-2-carboxylic acid were detected"]. OroF is not a
+distant relative. The authors place it in this protein's own family
+[PMID:41506867 "Instead, OroF belongs to the endoplasmic reticulum flavoprotein
+associated with degradation- (ERFAD)-like family of FMO proteins, distributed
+throughout the animal kingdom."] at [PMID:41506867 "OroF shares 43% amino acid
+sequence identity with human ERFAD (NP_001095841.1)"] and an AlphaFold3 TM-score
+of 0.85 against it. Both OroF and its paralog `YHI42576.1` carry `PTHR43539` and
+`PF13738`, read directly off the GenBank deposit.
+
+**The `WxWxIP` argument is withdrawn.** It tested the group-A (PrnA/RebH)
+architecture, and OroF is explicitly not of that type [PMID:41506867 "In
+contrast, OroF shows no structural similarity with known FAD-dependent
+halogenases and lacks the conserved halide-binding motifs characteristic of this
+enzyme class, suggesting a novel catalytic mechanism that remains to be
+elucidated."]. Scanning OroF itself settles it: a demonstrated FAD-dependent
+halogenase carries no `WxWxIP` and no `WxW` anywhere, failing the same test
+FOXRED2 fails (see `genes/AMPQE/A0A1X7V7N8/A0A1X7V7N8-bioinformatics/RESULTS.md`
+for the four-way comparison). So the absence of that motif in FOXRED2 is not
+evidence against halogenase activity in this family. The limitation was flagged
+generically in this gene's own RESULTS.md; it is now concrete.
+
+Two things cut the other way, and neither was weakened. OroF brominates
+**pyrroles**; tryptophan and 6-bromotryptophan appear nowhere in the paper, so
+the conjecture's specific claim is still unsupported by any enzymology. And OroF
+lacks the C-terminal retention motif that holds FOXRED2 in the ER
+[PMID:41506867 "However, OroF lacks the canonical KEEL/KDEL motif required for
+endoplasmic reticulum retention, suggesting possible secretion or divergent
+subcellular localization."], so the two proteins differ in where they act.
+
+The revised honest summary: the conjecture's homology line is considerably
+stronger than this file first recorded, because a 43%-identical relative in the
+same family is now a published FAD-dependent halogenase, and the sequence
+argument this file used against it does not hold. What remains missing is any
+enzymology on FOXRED2 itself and any evidence that the family's halogen
+chemistry extends to tryptophan. The `GO:0004497` verdict is unaffected and in
+fact better supported: a family whose one characterised reaction is halogenation
+cannot carry a propagated monooxygenase assignment. It is still a reason to run
+the experiment, not a reason to annotate.
 
 ## Curation decisions
 
@@ -189,6 +241,24 @@ experiment, not a reason to annotate.
 - No `NEW` molecular function is proposed. Nothing reported for this protein
   identifies a physiological substrate or reaction, and the prodrug-reduction and
   overexpression phenotypes do not meet the bar.
+
+## Attempted independent hypothesis test (no result)
+
+An OpenScientist run was launched to test the halogenation hypothesis
+independently, deliberately without being told about OroF or the `WxWxIP` result
+so that its read would not be anchored on the analysis above
+(`just gene-hypothesis-research openscientist human FOXRED2 --focus-type
+free-text --slug fad-halogenase-activity`, job
+`eee7fd6f-0970-405c-a18f-09b99d0b4617`). It produced nothing: still at iteration
+1 when the client's two-hour wall expired, cancelled, no `result_summary`. The
+directory was removed so that a failed attempt is not mistaken for a completed
+one. **No statement in this review or in these notes rests on OpenScientist.**
+
+The wall, not the question, is the likely cause: this account's jobs that did
+complete took between 1h50m and 5h23m from submission to completion, which the
+recipe's two-hour client wall cannot collect, and that wall counts queue time.
+A retry belongs on the `scripts/openscientist_attach_job.py submit` path, whose
+bound is six hours and which never cancels the job.
 
 ## Open questions
 
