@@ -232,8 +232,12 @@ corrected in place without a commit.
 
 PR #9817 merged on 27 Dec with three editorial defects in
 `BTF3L4-bioinformatics/RESULTS.md` and, more seriously, with a history record asserting a
-change to that file which was never written. This entry records the fix; the correcting
-history record carries the full account.
+change to that file which was never written. This entry records the fix; the 2026-12-27 history
+record carries the full account. The earlier record's false sentence is corrected in place, not
+appended to: docs/history.md scopes append-only to target.slug and target.path, and directs
+that a statement which was never true be fixed where it stands, with the reason kept in the
+corrected text. An earlier version of this work treated the whole record as append-only and
+built the fix around that; it was a misreading of a document CLAUDE.md names and points to.
 
 The claim, from `history/genes/human/BTF3L4/2026-12-26T014020Z-claude-code-9937d7.yaml`:
 "RESULTS.md gained a note on the two tests and the missing paragraph break in its limits
