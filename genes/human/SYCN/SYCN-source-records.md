@@ -46,3 +46,15 @@ RT   "Cholesterol-dependent interaction of syncollin with the membrane of the
 RT   pancreatic zymogen granule.";
 RL   Biochem. J. 356:843-850(2001).
 ~~~
+
+## GO definitions
+
+QuickGO term records retrieved 2026-12-27.
+
+https://www.ebi.ac.uk/QuickGO/term/GO:0070625
+
+The release of intracellular molecules contained within the zymogen granule by fusion of the granule with the plasma membrane of the oocyte, requiring calcium ions.
+
+https://www.ebi.ac.uk/QuickGO/term/GO:0045055
+
+A process of exocytosis in which soluble proteins and other substances are initially stored in secretory vesicles for later release. It is found mainly in cells that are specialized for secreting products such as hormones, neurotransmitters, or digestive enzymes rapidly on demand.
