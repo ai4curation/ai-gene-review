@@ -17,3 +17,15 @@ The tagged tobacco ortholog was recovered from a stromal fraction. The field pen
 ## Annotation comparison
 
 The QuickGO imports for Q9GF35, mustard P09364 and tobacco P12176 each contain four IEA rows. None carries GO:0003723. The reviewed Q9GF35 UniProt record does list the RNA-binding keyword. The mustard assay supports an ISS proposal independently of that keyword. The ARBA cytoplasm row is TOO_GENERAL because the accepted located_in chloroplast row entails it.
+
+## Earlier functional observations and their scope
+
+In vitro, added MatK stimulated rps12 intron 2 splicing. The tested rpl2 intron also self-spliced but showed no stimulation. In plastids, RNA immunoprecipitation identified the trnK host intron and additional group IIA introns. [PMID:32185246 “We further show that the addition of heterologously expressed MatK protein increases efficiency of group IIA intron self-splicing for the second intron of rps12 but not the group IIA intron of rpl2.”] [PMID:20133623 “Here, we show that the plastidial maturase MatK not only interacts with its encoding intron within trnK-UUU, but also with six additional group II introns, all belonging to intron subclass IIA.”]
+
+The reported repertoire includes trnK-UUU, trnA, trnI, trnV, atpF, rpl2 and rps12 intron 2. The tobacco data distinguish strong trnI enrichment from variable trnV enrichment. [PMID:41872179 “However, for most other targets (atpF, rpl2, trnI, and trnA), strong enrichment was also observed in intron domains IV and VI.”] [PMID:41872179 “In the case of the trnV intron, enrichment was relatively low, consistent with its variable enrichment by NtMatK-HA12,13.”]
+
+MatK retains domain X and part of the reverse-transcriptase-like region. Loss of the DNA endonuclease domain distinguishes it from mobile bacterial intron proteins. [PMID:41872179 “It retained its X domain, indicating that it can still interact with the intron core facilitating intron splicing17.”] [PMID:32185246 “MatK contains only four of the seven RT domain sequence motifs and has completely lost the DNA endonuclease domain (Barthet & Hilu, 2008; Mohr et al., 1993).”]
+
+The earlier Falcon literature report records failure to recover homoplasmic tobacco plastid knockouts, interpreted as evidence for essentiality. The cached Zoschke abstract verifies RNA association. Evidence for the knockout endpoint is secondary here. Later work recovered a functional native-locus tagged replacement. [PMID:41872179 “The NtMatK-HA protein is functional since it can substitute for NtMatK, which is considered an essential protein12.”]
+
+The older journal also noted matK as a plastid DNA barcode, a use of the sequence. The poplar review proposes tRNA processing from a keyword. In pennycress the supported mechanism is group II intron splicing shared by tRNA and mRNA precursors. The tobacco experiment perturbed a MatK partner. We retain the specific splicing assignment and record tRNA substrates here. [PMID:20133623 “Here, we show that the plastidial maturase MatK not only interacts with its encoding intron within trnK-UUU, but also with six additional group II introns, all belonging to intron subclass IIA.”]
