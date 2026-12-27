@@ -1,0 +1,7 @@
+# Sequence identity and assay attribution
+
+ACT67434.1 (374 residues) and A0A3Q8IFX2 (371 residues) have 320 identities across 378 aligned columns (84.66%). Both optimal global alignments have 47 substitutions and 11 gap columns. Translating the deposit’s partial CDS independently reproduces all 374 residues of ACT67434.1. The LdCL FASTA matches sequence version 1 in the tracked UniProt record. [Alignments](alignment.txt) · [Inputs and methods](README.md)
+
+The N-terminal seven residues match in both records. The C-terminal seven residues are VRVKGNT in ACT67434.1 and YVKGNTY in A0A3Q8IFX2. The primer-defined ends in the paper’s Methods match the LdCL termini. The authors used an L. major reference for primer design and associated the recombinant L. donovani aldolase with GQ220750 in their Results. Their structural analysis also numbers LdAld through residue 374. These observations identify the enzyme studied but leave the internal sequence of the assayed construct unresolved. [PMID:24475071](../../../../publications/PMID_24475071.md)
+
+Dd8 is the ENA source strain for GQ220750.1. The study describes a clinical isolate from Varanasi without a strain identifier. Its 2.06 mM fructose 1,6-bisphosphate Km belongs to recombinant rLdAld. Figure S5B reports endogenous aldolase localization in promastigotes of the study isolate. Neither experiment establishes the full protein sequence of its sample. [ENA source receipt](source-receipt.yaml) · [PMID:24475071](../../../../publications/PMID_24475071.md)
