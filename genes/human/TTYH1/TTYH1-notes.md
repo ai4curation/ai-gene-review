@@ -13,3 +13,5 @@ The astrocyte experiments link TTYH1 to lipid clearance. [PMID:40450042] “Comp
 Wild type and the pocket mutant differ in primary human astrocytes. [PMID:40450042] “On the other hand, overexpression of TTYH1, but not TTYH1ER/AA, protected primary human brain astrocytes from autophagic flux inhibition caused by IL-1β-lipids (Fig. 6e, f).”
 
 The mouse ortholog was detected in endolysosomes. [PMID:40450042] “In astrocytes isolated from neonatal mouse brain cortices (Supplementary Fig. 1b), we found that Ttyh1 is primarily present in Lamp1-positive endolysosomes and colocalizes with autophagosome marker LC3 (Fig. 1b, c).”
+
+The pocket mutant separates the cellular clearance phenotype from the proposed transport mechanism. Rescue in human astrocytes tests flux control. Neither that rescue nor the original hydropathy comparison measures iron crossing a membrane. [PMID:40450042] “On the other hand, overexpression of TTYH1, but not TTYH1ER/AA, protected primary human brain astrocytes from autophagic flux inhibition caused by IL-1β-lipids (Fig. 6e, f).”

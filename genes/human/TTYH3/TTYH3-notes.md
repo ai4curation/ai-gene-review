@@ -13,3 +13,5 @@ The later study reports a distinct lysosomal chloride response. [PMID:42470638] 
 The abstract also reports a fusion phenotype. [PMID:42470638] “Overexpression of TTYH3 results in markedly enlarged lysosomes by promoting lysosomal fusion via the Ca2+/CaM and HSP90 pathways.”
 
 Mouse structural evidence identifies the extracellular calcium site. [PMID:34824283] “In the presence of Ca2+, TTYH2 and TTYH3 form homomeric cis-dimers bridged by extracellularly coordinated Ca2+.”
+
+The species comes from the cDNA methods. Figure 2B identifies the expressed fusion and the organelle recorded. This connects the chloride phenotype to human TTYH3 while leaving the identity of the conducting pore open. [PMID:42470638] “The cDNA constructs of human TTYH1, TTYH2 and TTYH3 (TTYHs) were purchased from MIAOLING BIOLOGY.” [PMID:42470638, Fig. 2B] “Illustration of the ionic conditions used in the whole-lysosome recordings (left) and representative current traces recorded in non-transfected and TTYH3- EGFP overexpressed HEK293T cells (right).”
