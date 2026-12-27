@@ -175,8 +175,9 @@ validate-rgd-mappings:
 # projects/RHEA/overrides/{rhea_overrides.tsv,RHEA-OVERRIDES-SUMMARY.md}. Reads GO through OAK
 # (sqlite:obo:go) to split MODIFY rows by lineage, and fails rather than write a degraded report.
 # Regenerate in a dedicated refresh PR: the outputs depend on the whole review corpus.
+[positional-arguments]
 rhea-overrides *ARGS:
-	uv run python projects/RHEA/rhea_overrides.py {{ARGS}}
+	uv run python projects/RHEA/rhea_overrides.py "$@"
 
 # Validate the curated RHEA->GO gap-fill mapping set (projects/RHEA/rhea2go.sssom.yaml):
 # (1) SSSOM structural validation, then (2) GO term/label validation on the regenerated nested file.
