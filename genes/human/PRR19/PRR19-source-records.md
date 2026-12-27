@@ -33,3 +33,26 @@ HUMAN|HGNC=33728|UniProtKB=A6NJB7 | PTN002532876 | PTHR37346:SF1
 MOUSE|MGI=MGI=3648539|UniProtKB=B2RW88 | PTN002204308 | PTHR37346:SF1
 
 BOVIN|Ensembl=ENSBTAG00000013283|UniProtKB=Q0P5M0 | PTN002204299 | PTHR37346:SF1
+
+The following check reads the PANTHER 19.0 reconciled tree from the repository release database. It can be run from the repository root with the project Python environment.
+
+```python
+from collections import Counter
+from ai_gene_review.etl.panther_release import PantherRelease
+
+tree = PantherRelease().tree("PTHR37346")
+leaves = tree.leaves_below(tree.root)
+events = Counter(node.event for node in tree.nodes.values())
+print(tree.ptn_of[tree.root], tree.nodes[tree.root].taxon, len(tree.nodes), len(leaves))
+print(Counter(tree.subfamily_of[leaf] for leaf in leaves), events["DUPLICATION"])
+mouse = tree.find_leaf("UniProtKB:B2RW88")
+human = tree.find_leaf("UniProtKB:A6NJB7")
+ancestor = tree.mrca(mouse, human)
+print(tree.ptn_of[ancestor], tree.nodes[ancestor].taxon, tree.nodes[ancestor].event)
+```
+
+```text
+PTN008445842 Mammalia 25 13
+Counter({'PTHR37346:SF1': 13}) 0
+PTN002204305 Euarchontoglires SPECIATION
+```
