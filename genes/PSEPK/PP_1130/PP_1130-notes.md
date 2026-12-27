@@ -1,0 +1,9 @@
+# PP_1130 / PP_RS05880
+
+QuickGO returned zero annotations for unreviewed Q88NS4. The fetched GOA file contains only its header. The only remaining validation warning is the empty core-function section. Assigning an activity from the available evidence would be speculative. UniProt attributes the S3 name to ProtNLM and the transmembrane helix to Phobius. The separate rpsC control carries both uS3 profile matches. See the [sequence and gene-model comparison](PP_1130-bioinformatics/RESULTS.md).
+
+The locus was identified through genome sequencing and reannotation. “Sequence analysis of the 6.18 Mb genome of strain KT2440 reveals diverse transport and metabolic systems.” [PMID:12534463](https://pubmed.ncbi.nlm.nih.gov/12534463/) “In this work we have adopted a suite of state-of-the-art genomic analysis tools to revisit the functional and metabolic information encoded in the chromosomal sequence of strain KT2440.” [PMID:26913973](https://pubmed.ncbi.nlm.nih.gov/26913973/) Neither passage describes an assay of PP_1130.
+
+The locus has gene-level evidence of translation. “P. putida was grown in glucose-containing M9 minimal medium in three biological replicates, and paired RNA-Seq and Ribo-Seq were performed.” [PMID:40413180](https://pubmed.ncbi.nlm.nih.gov/40413180/) The [deposited counts](https://github.com/jdtibochab/pputidame/blob/8a02709511296499fee154285661ac27ad8c9c62/datasets/omics/RS-counts.csv) list 3627, 7278 and 1875 for PP_1130 and give rpsC a separate row. Start identity, protein persistence, compartment and molecular function cannot be inferred from those counts.
+
+Europe PMC searches used PP_1130, PP1130, Q88NS4, AAN66755, PP_RS05880 and WP_014860076, plus the strain and S3 name. No locus-specific molecular-function or localization assay was identified. The available FEBA and provider research endpoints did not return data.
