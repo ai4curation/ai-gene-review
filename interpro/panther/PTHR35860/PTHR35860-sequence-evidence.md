@@ -29,3 +29,9 @@ The final column shows alignment columns 1–38 with gaps retained. To reproduce
 UniProt Subcellular Location to GO mapping (uniprot-sl2go, 2026-07-06), distributed at https://current.geneontology.org/ontology/external2go/uniprot-sl2go.
 
 UniProtKB-SubCell:SL-0243 Secreted > GO:extracellular region ; GO:0005576
+
+## Mouse and human Fam24b
+
+Human FAM24B (Q8N5W8) and mouse Fam24b (Q9DAL9) meet at PTN002185207, a Euarchontoglires speciation. Separate descendant duplications occur at PTN002185215 in the great-ape branch and PTN002185208 in the rodent branch. Global alignment of the complete release sequences for human Q8N5W8 (94 residues) and mouse Q9DAL9 (119 residues) gives 47/121 identical columns, counting gaps in the denominator. The within-mouse homology reported in Figure S12A of PMID:40572022 is a comparison of the two mouse paralogs.
+
+The source is PANTHER release 19.0. Read the full sequences with PantherRelease().sequences("PTHR35860"), selecting the keys ending in the indicated accessions. Align human first to mouse with Bio.Align.PairwiseAligner in global mode, BLOSUM62, gap opening −10 and extension −0.5. Count exact matches over all columns of the first optimum. Trace both leaf parent paths in the release tree to their first shared node.
