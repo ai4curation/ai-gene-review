@@ -30,3 +30,13 @@
 
 ## 4. GOA Row Accounting
 - `ATG10-goa.tsv` contains 32 data rows, of which rows 24 (`GO_Central`) and 25 (`BHF-UCL`) are identical `GO:0006914` (*autophagy*, `IMP`, `PMID:17256008`, `involved_in`) assertions that collapse to a single `existing_annotations` entry (31 reviewed entries covering 100% of distinct GOA assertions).
+
+## 5. Mitophagy re-check, 2026-12-27
+
+`GO:0000423` (*mitophagy*, `IBA`) changed from `MARK_AS_OVER_ANNOTATED` to `KEEP_AS_NON_CORE`.
+
+- **The earlier reasons do not hold.** They read the breakdown of mitochondria in fission yeast as bulk turnover, but it is selective [PMID:33138913 "These findings suggest that Atg43 is specific to mitochondrial degradation, indicating that mitochondria are selectively degraded Atg43-dependently."]. They also cited `PMID:20723759` for a route that works without ATG10. That paper shows how the ATG12-ATG3 conjugate forms. It never tests whether mitophagy needs ATG10, and its authors do not explain their results by mitophagy alone [PMID:20723759 "First, the reduction in mitophagy in cells lacking ATG12-ATG3 is modest."].
+- **New evidence.** Two CRISPR knockout screens tested ATG10 in animal cells. Losing it lowered mitophagy in mouse cells (`PMID:31618756`) and, in one of two libraries, in human cells (`PMID:31723608`). Scores, figures and limits are in `ATG10-bioinformatics/RESULTS.md`. A literature search on 2026-12-24 missed both papers, because only their figures and data tables name ATG10.
+- **How far the role reaches.** Some mammalian mitophagy goes ahead without the conjugation system [PMID:25831013 "In addition, mitophagy was efficiently induced in Atg5 knockout mouse embryonic fibroblasts."]. The row says that ATG10 takes part, not that all mitophagy depends on it.
+- **Searches on 2026-12-27.** PubMed titles and abstracts with ATG10 and mitophagy or mitochondria gave 15 papers, and none tests ATG10 in mitophagy. The full text of 366 open-access papers from Europe PMC gave one more experiment. It places the conjugation step after RAB11A membranes reach the damaged mitochondria [PMID:29634932 "In cells defective in autophagosome completion (by means of ATG5, ATG7, or ATG7/ATG10 silencing), the RAB11A compartment is able to decorate photo-damaged mitochondria normally (Figures S7A–S7C)"], but did not measure whether the mitochondria were degraded.
+- **For GO curators.** The two screens could support experimental mitophagy annotations for human `ATG10` and mouse `Atg10`. No `NEW` row was added here, because both genes already carry the term.
