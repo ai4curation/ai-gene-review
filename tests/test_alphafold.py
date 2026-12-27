@@ -1,0 +1,601 @@
+"""Tests for the AlphaFold structural-evidence helpers.
+
+Almost everything here runs without network: the fetch paths are exercised through
+a stubbed transport, and the parsing and placement logic against a synthetic PDB
+built to the AFDB layout (pLDDT in the B-factor column, chain A, residues from 1).
+The network contract itself -- the prediction API's ``pdbUrl``/``latestVersion``
+and the real model's B-factor column -- is covered by the ``integration`` test at
+the end, which fetches human PTEN (replayed from a VCR cassette by default).
+"""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+import pytest
+import yaml
+from typer.testing import CliRunner
+
+from ai_gene_review.alphafold import afdb
+from ai_gene_review.alphafold.cli import alphafold_app
+from ai_gene_review.alphafold.features import (
+    band_fractions,
+    low_confidence_spans,
+    mean_plddt,
+    ordered_spans,
+    parse_pdb_confidence,
+)
+from ai_gene_review.alphafold.models import (
+    AlphafoldEntry,
+    ConfidenceBand,
+    RegionVerdict,
+    StructureConfidence,
+)
+from ai_gene_review.alphafold.review import (
+    build_report,
+    classify_region,
+    feature_confidence,
+    report_for_gene,
+    report_to_dict,
+)
+from ai_gene_review.sequence_read.core import Feature, ProteinRecord, read_uniprot
+
+THREE_LETTER = {
+    "M": "MET",
+    "K": "LYS",
+    "T": "THR",
+    "A": "ALA",
+    "C": "CYS",
+    "G": "GLY",
+}
+
+
+def pdb_text(sequence: str, plddt: list[float], chain: str = "A") -> str:
+    """A minimal AFDB-shaped PDB: one N and one CA atom per residue.
+
+    Columns follow the PDB ATOM record exactly, since the parser reads by column:
+    name 13-16, resName 18-20, chain 22, resSeq 23-26, B-factor 61-66.
+    """
+    lines = []
+    serial = 1
+    for index, (residue, score) in enumerate(zip(sequence, plddt), start=1):
+        for name in ("N", "CA"):
+            lines.append(
+                f"ATOM  {serial:>5}  {name:<3}"  # cols 1-16
+                f" {THREE_LETTER[residue]:>3} {chain}{index:>4} "  # cols 17-27
+                f"   {float(index):>8.3f}{0.0:>8.3f}{0.0:>8.3f}"  # cols 28-54
+                f"{1.0:>6.2f}{score:>6.2f}"  # cols 55-66
+                f"          {name[0]:>2}"  # cols 67-78
+            )
+            serial += 1
+    lines.append("TER")
+    lines.append("END")
+    return "\n".join(lines) + "\n"
+
+
+def test_parse_pdb_confidence_reads_plddt_and_sequence():
+    conf = parse_pdb_confidence(pdb_text("MKTA", [95.0, 93.5, 20.0, 18.25]), "P00001")
+    assert conf.sequence == "MKTA"
+    assert conf.plddt == (95.0, 93.5, 20.0, 18.25)
+    assert conf.length == 4
+    assert conf.at(2) == 93.5
+
+
+def test_parse_pdb_confidence_ignores_other_chains():
+    text = pdb_text("MK", [90.0, 90.0]) + pdb_text("TA", [10.0, 10.0], chain="B")
+    conf = parse_pdb_confidence(text, "P00001")
+    assert conf.sequence == "MK"
+
+
+def test_parse_pdb_confidence_rejects_a_gap_in_numbering():
+    text = pdb_text("MKTA", [90.0] * 4)
+    # Drop residue 2 entirely, leaving 1, 3, 4.
+    kept = [line for line in text.splitlines() if not line.startswith("ATOM") or line[22:26].strip() != "2"]
+    with pytest.raises(ValueError, match="not contiguous"):
+        parse_pdb_confidence("\n".join(kept), "P00001")
+
+
+def test_parse_pdb_confidence_rejects_an_empty_chain():
+    with pytest.raises(ValueError, match="no ATOM records"):
+        parse_pdb_confidence("END\n", "P00001")
+
+
+def test_parse_pdb_confidence_rejects_a_non_standard_residue():
+    text = pdb_text("MK", [90.0, 90.0]).replace("MET", "UNK")
+    with pytest.raises(ValueError, match="unexpected residue"):
+        parse_pdb_confidence(text, "P00001")
+
+
+def test_confidence_lengths_must_agree():
+    with pytest.raises(ValueError, match="lengths differ"):
+        StructureConfidence("P1", (90.0,), "MK")
+
+
+def test_band_boundaries_follow_afdb():
+    assert ConfidenceBand.of(90.0) is ConfidenceBand.VERY_HIGH
+    assert ConfidenceBand.of(89.99) is ConfidenceBand.CONFIDENT
+    assert ConfidenceBand.of(70.0) is ConfidenceBand.CONFIDENT
+    assert ConfidenceBand.of(69.99) is ConfidenceBand.LOW
+    assert ConfidenceBand.of(50.0) is ConfidenceBand.LOW
+    assert ConfidenceBand.of(49.99) is ConfidenceBand.VERY_LOW
+
+
+def test_band_fractions_and_mean():
+    conf = StructureConfidence("P1", (95.0, 85.0, 60.0, 20.0), "MKTA")
+    assert band_fractions(conf) == {
+        "very_high": 0.25,
+        "confident": 0.25,
+        "low": 0.25,
+        "very_low": 0.25,
+    }
+    assert mean_plddt(conf) == 65.0
+
+
+def test_spans_respect_the_minimum_length():
+    # A three-residue dip is a loop, not a low-confidence span.
+    conf = StructureConfidence("P1", [95.0] * 5 + [30.0] * 3 + [95.0] * 5, "M" * 13)
+    assert low_confidence_spans(conf) == []
+    assert [(s.start, s.end) for s in low_confidence_spans(conf, min_length=3)] == [
+        (6, 8)
+    ]
+    assert [(s.start, s.end) for s in ordered_spans(conf)] == [(1, 5), (9, 13)]
+
+
+def test_a_trailing_low_confidence_tail_is_reported():
+    conf = StructureConfidence("P1", [95.0] * 5 + [25.0] * 6, "M" * 11)
+    spans = low_confidence_spans(conf)
+    assert [(s.start, s.end, s.length) for s in spans] == [(6, 11, 6)]
+    assert spans[0].band is ConfidenceBand.VERY_LOW
+
+
+def test_the_low_band_is_not_called_disorder():
+    """A 50-70 run is low confidence; only the very-low band is AFDB's disorder proxy."""
+    conf = StructureConfidence("P1", [60.0] * 6 + [95.0] * 5, "M" * 11)
+    spans = low_confidence_spans(conf)
+    assert [(s.start, s.end) for s in spans] == [(1, 6)]
+    assert spans[0].band is ConfidenceBand.LOW
+
+
+def test_classify_region_verdicts():
+    conf = StructureConfidence("P1", (95.0, 93.0, 60.0, 62.0, 20.0, 18.0), "MKTACG")
+    assert classify_region(conf, 1, 2).verdict is RegionVerdict.WELL_ORDERED
+    assert classify_region(conf, 3, 4).verdict is RegionVerdict.PARTLY_ORDERED
+    assert classify_region(conf, 5, 6).verdict is RegionVerdict.LIKELY_DISORDERED
+    out = classify_region(conf, 20, 30)
+    assert out.verdict is RegionVerdict.OUT_OF_RANGE
+    assert out.mean_plddt is None
+
+
+def test_classify_region_clips_a_partly_overlapping_range():
+    conf = StructureConfidence("P1", (90.0, 90.0), "MK")
+    placed = classify_region(conf, 2, 9)
+    assert (placed.verdict, placed.mean_plddt) == (RegionVerdict.WELL_ORDERED, 90.0)
+    # The pLDDT describes residue 2 only, so the row must say so.
+    assert placed.clipped
+    assert (placed.assessed_start, placed.assessed_end) == (2, 2)
+
+
+def test_classify_region_does_not_mark_a_fully_covered_range_clipped():
+    conf = StructureConfidence("P1", (90.0, 90.0), "MK")
+    placed = classify_region(conf, 1, 2)
+    assert not placed.clipped
+    assert (placed.assessed_start, placed.assessed_end) == (1, 2)
+    assert not classify_region(conf, 20, 30).clipped
+
+
+def test_a_clipped_feature_declares_the_part_the_model_covers():
+    conf = StructureConfidence("P00001", (90.0, 90.0), "MK")
+    rows = feature_confidence(record("MKTACG", [Feature("DOMAIN", 2, 6)]), conf)
+    assert rows[0].clipped
+    emitted = report_to_dict(
+        build_report(record("MKTACG", [Feature("DOMAIN", 2, 6)]), conf)
+    )["feature_confidence"][0]
+    assert emitted["start"] == 2 and emitted["end"] == 6
+    assert emitted["assessed_start"] == 2 and emitted["assessed_end"] == 2
+    assert emitted["clipped"] is True
+
+
+def record(sequence: str, features: list[Feature]) -> ProteinRecord:
+    """A ProteinRecord carrying only what the placement needs."""
+    return ProteinRecord(
+        accession="P00001",
+        sequence=sequence,
+        crc64="",
+        sequence_version=1,
+        features=features,
+    )
+
+
+def test_feature_confidence_places_each_curated_feature():
+    conf = StructureConfidence("P00001", (95.0, 93.0, 20.0, 18.0, 22.0, 19.0), "MKTACG")
+    rec = record(
+        "MKTACG",
+        [
+            Feature("ACT_SITE", 1, 1, note="Nucleophile"),
+            Feature("REGION", 3, 6, note="Disordered"),
+            Feature("VARIANT", 2, 2),
+        ],
+    )
+    rows = feature_confidence(rec, conf)
+    assert [(r.feature_type, r.verdict.value) for r in rows] == [
+        ("ACT_SITE", "well_ordered"),
+        ("REGION", "likely_disordered"),
+    ]
+    assert rows[0].note == "Nucleophile"
+
+
+def test_report_flags_a_leading_fragment_as_a_caveat():
+    # An AFDB F1 fragment starts at residue 1, so it is a prefix of the record.
+    conf = StructureConfidence("P00001", (90.0,) * 4, "MKTA")
+    report = build_report(record("MKTAGG", []), conf, gene="X")
+    assert report.sequence_matches_uniprot is False
+    assert any("fragments long proteins" in caveat for caveat in report.caveats)
+
+
+def test_report_flags_a_divergent_sequence_separately():
+    conf = StructureConfidence("P00001", (90.0,) * 4, "MKTA")
+    report = build_report(record("AATK", []), conf, gene="X")
+    assert any("another version or isoform" in caveat for caveat in report.caveats)
+
+
+def test_a_shorter_record_that_is_not_a_prefix_is_a_version_mismatch():
+    """A UniProt update, not an AFDB fragment, even though the model is longer."""
+    conf = StructureConfidence("P00001", (90.0,) * 4, "MKTA")
+    report = build_report(record("KTA", []), conf, gene="X")
+    assert any("another version or isoform" in caveat for caveat in report.caveats)
+    assert not any("fragments long proteins" in caveat for caveat in report.caveats)
+
+
+def test_a_longer_record_that_is_not_a_prefix_is_a_version_mismatch():
+    conf = StructureConfidence("P00001", (90.0,) * 4, "MKTA")
+    report = build_report(record("GGMKTACG", []), conf, gene="X")
+    assert any("another version or isoform" in caveat for caveat in report.caveats)
+    assert not any("fragments long proteins" in caveat for caveat in report.caveats)
+
+
+def test_report_warns_about_cleaved_segments():
+    conf = StructureConfidence("P00001", (90.0,) * 4, "MKTA")
+    report = build_report(record("MKTA", [Feature("SIGNAL", 1, 2)]), conf, gene="X")
+    assert any("Cleaved N-terminal segments" in caveat for caveat in report.caveats)
+
+
+def test_report_always_carries_the_standing_caveat():
+    conf = StructureConfidence("P00001", (90.0,) * 4, "MKTA")
+    report = build_report(record("MKTA", []), conf)
+    assert "pLDDT is the model's confidence" in report.caveats[0]
+
+
+def test_report_to_dict_is_yaml_friendly():
+    conf = StructureConfidence(
+        "P00001", tuple([95.0] * 6 + [20.0] * 6), "M" * 12, model_version="4"
+    )
+    report = build_report(
+        record("M" * 12, [Feature("DOMAIN", 1, 6, note="Phosphatase")]),
+        conf,
+        gene="X",
+        organism="human",
+    )
+    data = report_to_dict(report)
+    assert data["accession"] == "P00001"
+    assert data["model_version"] == "4"
+    assert data["low_confidence_spans"] == [
+        {"start": 7, "end": 12, "length": 6, "band": "very_low", "mean_plddt": 20.0}
+    ]
+    assert data["feature_confidence"][0] == {
+        "feature_type": "DOMAIN",
+        "start": 1,
+        "end": 6,
+        "verdict": "well_ordered",
+        "mean_plddt": 95.0,
+        "min_plddt": 95.0,
+        "note": "Phosphatase",
+    }
+    # json round-trips only plain data, so this fails on a stray dataclass or enum.
+    json.dumps(data)
+
+
+PAYLOAD = [
+    {
+        "entryId": "AF-P00001-F1",
+        "latestVersion": 4,
+        "pdbUrl": "https://example.invalid/AF-P00001-F1-model_v4.pdb",
+        "cifUrl": "https://example.invalid/AF-P00001-F1-model_v4.cif",
+        "organismScientificName": "Homo sapiens",
+        "uniprotSequence": "MKTA",
+        "modelCreatedDate": "2022-06-01",
+    }
+]
+
+
+def test_entry_from_payload_takes_the_first_record():
+    entry = afdb.entry_from_payload(PAYLOAD, "P00001")
+    assert entry == AlphafoldEntry(
+        accession="P00001",
+        entry_id="AF-P00001-F1",
+        model_version="4",
+        model_url=PAYLOAD[0]["pdbUrl"],
+        cif_url=PAYLOAD[0]["cifUrl"],
+        organism_scientific_name="Homo sapiens",
+        uniprot_sequence="MKTA",
+        model_created_date="2022-06-01",
+    )
+
+
+def test_entry_from_payload_rejects_an_empty_answer():
+    with pytest.raises(afdb.AlphafoldUnavailable, match="no prediction"):
+        afdb.entry_from_payload([], "P00001")
+
+
+def test_fetch_writes_the_cache_then_reads_it_offline(tmp_path, monkeypatch):
+    model = pdb_text("MKTA", [95.0, 93.0, 20.0, 18.0])
+    calls: list[str] = []
+
+    def fake_get(url: str) -> str:
+        calls.append(url)
+        if url.startswith(afdb.PREDICTION_API.format(accession="")[:40]):
+            return json.dumps(PAYLOAD)
+        return model
+
+    monkeypatch.setattr(afdb, "_get", fake_get)
+    path = afdb.fetch_model("P00001", cache_dir=tmp_path)
+    assert path == afdb.model_path("P00001", tmp_path)
+    assert len(calls) == 2
+
+    # A second call is served entirely from the cache.
+    afdb.fetch_model("P00001", cache_dir=tmp_path)
+    assert len(calls) == 2
+
+    conf = afdb.load_confidence("P00001", tmp_path)
+    assert conf.sequence == "MKTA"
+    assert conf.model_version == "4"
+    assert conf.source == path.as_posix()
+
+
+def test_fetch_model_reuses_a_prediction_it_is_given(tmp_path, monkeypatch):
+    """`--refresh` must not download the prediction record twice for its pdbUrl."""
+    calls: list[str] = []
+
+    def fake_get(url: str) -> str:
+        calls.append(url)
+        if url.startswith(afdb.PREDICTION_API.format(accession="")[:40]):
+            return json.dumps(PAYLOAD)
+        return pdb_text("MKTA", [95.0, 93.0, 20.0, 18.0])
+
+    monkeypatch.setattr(afdb, "_get", fake_get)
+    entry = afdb.fetch_prediction("P00001", cache_dir=tmp_path, refresh=True)
+    afdb.fetch_model("P00001", cache_dir=tmp_path, refresh=True, entry=entry)
+    assert calls == [
+        afdb.PREDICTION_API.format(accession="P00001"),
+        PAYLOAD[0]["pdbUrl"],
+    ]
+
+
+def test_load_paths_do_not_reach_the_network(tmp_path, monkeypatch):
+    def forbidden(url: str) -> str:
+        raise AssertionError(f"load path fetched {url}")
+
+    monkeypatch.setattr(afdb, "_get", forbidden)
+    with pytest.raises(afdb.AlphafoldUnavailable, match="no cached AFDB prediction"):
+        afdb.load_prediction("P00001", tmp_path)
+    with pytest.raises(afdb.AlphafoldUnavailable, match="no cached AFDB model"):
+        afdb.load_confidence("P00001", tmp_path)
+
+
+def test_load_confidence_works_without_a_cached_prediction(tmp_path):
+    target = afdb.model_path("P00001", tmp_path)
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(pdb_text("MK", [90.0, 90.0]), encoding="utf-8")
+    conf = afdb.load_confidence("P00001", tmp_path)
+    assert conf.model_version is None
+
+
+def test_cache_dir_is_git_ignored():
+    # The models are large and versioned by AFDB, so they must never be committed.
+    ignored = Path(".gitignore").read_text(encoding="utf-8").splitlines()
+    assert ".cache" in ignored
+    assert afdb.default_cache_dir() == Path(".cache/alphafold")
+
+
+UNIPROT_RECORD = """ID   TEST_HUMAN              Reviewed;           6 AA.
+AC   P00001;
+DT   01-JAN-2000, integrated into UniProtKB/Swiss-Prot.
+DT   01-JAN-2000, sequence version 1.
+DT   01-JAN-2000, entry version 1.
+DE   RecName: Full=Test protein;
+GN   Name=TEST;
+OS   Homo sapiens (Human).
+OC   Eukaryota; Metazoa; Chordata.
+OX   NCBI_TaxID=9606;
+FT   ACT_SITE        1
+FT                   /note="Nucleophile"
+FT   DOMAIN          1..4
+FT                   /note="Test domain"
+SQ   SEQUENCE   6 AA;  600 MW;  0000000000000000 CRC64;
+     MKTACG
+//
+"""
+
+
+@pytest.fixture
+def gene_folder(tmp_path) -> tuple[Path, Path]:
+    """A genes root holding one gene's UniProt record, plus a warm AFDB cache."""
+    genes_root = tmp_path / "genes"
+    folder = genes_root / "human" / "TEST"
+    folder.mkdir(parents=True)
+    (folder / "TEST-uniprot.txt").write_text(UNIPROT_RECORD, encoding="utf-8")
+
+    cache_dir = tmp_path / "afdb"
+    model = afdb.model_path("P00001", cache_dir)
+    model.parent.mkdir(parents=True, exist_ok=True)
+    model.write_text(
+        pdb_text("MKTACG", [95.0, 93.0, 92.0, 91.0, 20.0, 18.0]), encoding="utf-8"
+    )
+    afdb.prediction_path("P00001", cache_dir).write_text(
+        json.dumps(PAYLOAD), encoding="utf-8"
+    )
+    return genes_root, cache_dir
+
+
+def test_report_for_gene_reads_the_gene_folder(gene_folder):
+    genes_root, cache_dir = gene_folder
+    report = report_for_gene(
+        "human", "TEST", genes_root=genes_root, cache_dir=cache_dir
+    )
+    assert (report.accession, report.gene, report.organism) == (
+        "P00001",
+        "TEST",
+        "human",
+    )
+    assert report.modelled_length == 6
+    assert [(row.feature_type, row.verdict.value) for row in report.feature_confidence] == [
+        ("ACT_SITE", "well_ordered"),
+        ("DOMAIN", "well_ordered"),
+    ]
+
+
+def test_report_for_gene_names_the_fetch_recipe_when_uniprot_is_missing(tmp_path):
+    with pytest.raises(FileNotFoundError, match="just fetch-gene human NOPE"):
+        report_for_gene("human", "NOPE", genes_root=tmp_path, cache_dir=tmp_path)
+
+
+def test_report_command_writes_yaml(gene_folder, tmp_path):
+    genes_root, cache_dir = gene_folder
+    out = tmp_path / "out" / "TEST-afdb.yaml"
+    result = CliRunner().invoke(
+        alphafold_app,
+        [
+            "report",
+            "human",
+            "TEST",
+            "--genes-root",
+            str(genes_root),
+            "--cache-dir",
+            str(cache_dir),
+            "--output",
+            str(out),
+        ],
+    )
+    assert result.exit_code == 0, result.output
+    data = yaml.safe_load(out.read_text(encoding="utf-8"))
+    assert data["accession"] == "P00001"
+    assert data["feature_confidence"][0]["feature_type"] == "ACT_SITE"
+    assert any("pLDDT is the model's confidence" in c for c in data["caveats"])
+
+
+def test_report_command_exits_cleanly_without_a_cached_model(gene_folder, tmp_path):
+    genes_root, _ = gene_folder
+    result = CliRunner().invoke(
+        alphafold_app,
+        [
+            "report",
+            "human",
+            "TEST",
+            "--genes-root",
+            str(genes_root),
+            "--cache-dir",
+            str(tmp_path / "empty"),
+        ],
+    )
+    assert result.exit_code == 1
+    assert "no cached AFDB model" in result.output
+
+
+def test_cache_status_command_reports_both_states(gene_folder, tmp_path):
+    genes_root, cache_dir = gene_folder
+    args = ["cache-status", "human", "TEST", "--genes-root", str(genes_root)]
+    warm = CliRunner().invoke(alphafold_app, [*args, "--cache-dir", str(cache_dir)])
+    assert warm.exit_code == 0
+    assert "cached" in warm.output and "not cached" not in warm.output
+    cold = CliRunner().invoke(
+        alphafold_app, [*args, "--cache-dir", str(tmp_path / "empty")]
+    )
+    assert cold.exit_code == 0
+    assert "not cached" in cold.output
+
+
+def test_fetch_command_caches_the_model(gene_folder, tmp_path, monkeypatch):
+    genes_root, _ = gene_folder
+    cache_dir = tmp_path / "fresh"
+
+    def fake_get(url: str) -> str:
+        if url.startswith(afdb.PREDICTION_API.format(accession="")[:40]):
+            return json.dumps(PAYLOAD)
+        return pdb_text("MKTACG", [95.0] * 6)
+
+    monkeypatch.setattr(afdb, "_get", fake_get)
+    result = CliRunner().invoke(
+        alphafold_app,
+        [
+            "fetch",
+            "human",
+            "TEST",
+            "--genes-root",
+            str(genes_root),
+            "--cache-dir",
+            str(cache_dir),
+        ],
+    )
+    assert result.exit_code == 0, result.output
+    assert "AFDB model v4" in result.output
+    assert afdb.model_path("P00001", cache_dir).is_file()
+
+
+@pytest.mark.integration
+def test_afdb_round_trip_for_pten(tmp_path):
+    """The real AFDB contract: prediction payload, PDB columns, documented numbers.
+
+    Asserts the values quoted in `docs/alphafold.md`, so an AFDB schema change or a
+    column shift fails here instead of passing silently against a synthetic file.
+    """
+    accession = "P60484"  # human PTEN
+    entry = afdb.fetch_prediction(accession, cache_dir=tmp_path)
+    assert entry.model_url and entry.model_url.endswith(".pdb")
+    assert entry.model_version is not None
+
+    afdb.fetch_model(accession, cache_dir=tmp_path, entry=entry)
+    record = read_uniprot(Path("genes/human/PTEN/PTEN-uniprot.txt"))
+    confidence = afdb.load_confidence(accession, tmp_path)
+    assert confidence.length == 403
+    assert confidence.sequence == record.sequence
+
+    report = build_report(record, confidence, entry=entry, gene="PTEN")
+    assert report.sequence_matches_uniprot is True
+    assert report.mean_plddt == pytest.approx(83.0, abs=1.0)
+
+    placed = {
+        (row.feature_type, row.start, row.end): row for row in report.feature_confidence
+    }
+    act_site = placed[("ACT_SITE", 124, 124)]
+    assert act_site.verdict is RegionVerdict.WELL_ORDERED
+    domain = placed[("DOMAIN", 14, 185)]
+    assert domain.verdict is RegionVerdict.WELL_ORDERED
+    assert domain.mean_plddt == pytest.approx(95.2, abs=1.0)
+    assert not domain.clipped
+
+    # The known disordered C-terminal tail must come out low-confidence.
+    assert any(
+        span.start >= 340 and span.end == 403 and span.band is ConfidenceBand.VERY_LOW
+        for span in report.low_confidence_spans
+    )
+
+
+@pytest.mark.integration
+def test_a_model_of_another_isoform_is_not_called_a_fragment(tmp_path):
+    """AFDB serves Q09666 (AHNAK) as isoform 2, 149 aa against a 5,890 aa record.
+
+    The real case the length-only check misdiagnosed: shorter than the record, but
+    not a leading fragment of it, so every feature position would have been placed
+    against the wrong sequence under a caveat that said otherwise.
+    """
+    accession = "Q09666"
+    entry = afdb.fetch_prediction(accession, cache_dir=tmp_path)
+    afdb.fetch_model(accession, cache_dir=tmp_path, entry=entry)
+    record = read_uniprot(Path("genes/human/AHNAK/AHNAK-uniprot.txt"))
+    confidence = afdb.load_confidence(accession, tmp_path)
+    assert confidence.length < len(record.sequence)
+    assert not record.sequence.startswith(confidence.sequence)
+
+    report = build_report(record, confidence, entry=entry, gene="AHNAK")
+    assert any("another version or isoform" in caveat for caveat in report.caveats)
+    assert not any("fragments long proteins" in caveat for caveat in report.caveats)

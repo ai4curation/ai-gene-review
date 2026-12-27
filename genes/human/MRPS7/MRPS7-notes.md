@@ -26,3 +26,12 @@ the UniProt record directly.
 ## Disease context (dismech)
 
 dismech `Combined_Oxidative_Phosphorylation_Deficiency_34` used only as a literature lead.
+
+
+## PANTHER 19.0 IBA Phylogenetic Context Audit (2026-12-23)
+
+- Generated `MRPS7-phylo.yaml` (`PTHR11205:SF19`, leaf `PTN002477095`, 242 aa) and added structured `propagation_review` + verbatim `MRPS7-phylo.yaml` quotes across all 6 GOA `IBA` rows:
+  - `GO:0003729` (`KEEP_AS_NON_CORE`, `NO_FAILURE_NON_CORE`), `GO:0003735` (`ACCEPT`, `NO_FAILURE_CORE`), and `GO:0005840` (`ACCEPT`, `NO_FAILURE_CORE`) at LUCA speciation node `PTN000128889` (`target_in_seed_clade: true`).
+  - `GO:0005763` (`ACCEPT`, `NO_FAILURE_CORE`) at Unikonts speciation node `PTN008962817` (`0` duplications, `self_seed: true`, `target_in_seed_clade: true`, bovine `Q3T040` at 87% identity).
+  - `GO:0006412` (`ACCEPT`, `NO_FAILURE_CORE`) and `GO:0019843` (`ACCEPT`, `NO_FAILURE_CORE`) at `PTN000128889`: single-leaf seeds (`P46782` cytosolic RPS5 paralog and `P02359` *E. coli* uS7 ortholog; `target_in_seed_clade: false`), justified by universal uS7 conservation in small-subunit rRNA binding and translation plus human *MRPS7* disease/cryo-EM evidence (`PMID:25556185`, `PMID:25838379`).
+- Reviewed and cited `MRPS7-deep-research-claude-code.md` (`HIGH` / `VERIFIED`).

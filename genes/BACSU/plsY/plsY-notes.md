@@ -93,3 +93,70 @@ secondary (KEEP_AS_NON_CORE-level) function.
 - GO:0005886 IBA and IEA: ACCEPT (5 TM helices; activity in membrane fraction; monoderm).
 - GO:0008654 IEA, GO:0006644 IEA: MODIFY to GO:0006654 phosphatidic acid biosynthetic process (PlsY catalyses the
   first acylation on the way to PA; precise process supported by knockouts).
+
+## OpenScientist attempt log, 2026-11-26/27 (gap not wired)
+
+The first knowledge gap here — whether PlsY acylates sn-glycerol 1-phosphate in the
+living cell — was submitted to OpenScientist three times as
+`kgap-plsy-g1p-in-vivo` and produced no report. The gap is therefore still
+unwired, and this note exists so the attempt is not silently repeated.
+
+- Attempt 1 (2026-11-26 ~18:50): killed as collateral when the session worker
+  restarted at ~20:20. Not a job fault. The two genes submitted alongside it,
+  ASPFU/hmg2 and BRUMA/bma-ben-1, had already completed and their reports survived
+  the restart intact.
+- Attempt 2 (20:20): ran 2 h 07 m with no output directory ever created, past its
+  own `--param timeout=7200`, and was killed.
+- Attempt 3 (22:28): ran 2 h 00 m with no output directory, same signature, killed.
+
+Two hangs in a row on the same prompt, while eight other genes submitted through
+the identical wrapper in the same session completed in 30–50 minutes, suggested at
+the time that the cause was specific to this prompt or gene. **That attribution was
+wrong and is withdrawn.** A later batch (BACSU/plsC, CHLRE/MITH1, CANAL/CYB5,
+submitted 2026-11-27 00:32) hung identically, all three reaching 2 h 01 m with no
+output directory. The last OpenScientist report to arrive in this campaign was
+BRUMA/bma-ben-1 at 2026-11-26 19:52:41; every submission after that time has
+returned nothing. As of 2026-11-27 04:38 that is **six runs across five genes over
+8 h 45 m**: plsY twice, then plsC, MITH1 and CYB5 together, then a single plsC
+canary launched at 02:37 purely to detect recovery, which also reached 2 h 01 m with
+no output directory. Since 256 runs had succeeded before the cutoff, the cause is the
+submission path or the remote service, not this gene. A fourth plsY attempt was not
+made, and it would not have helped.
+
+Probing stopped after the canary. Each attempt costs about two hours of wall clock
+and returns nothing, so the trigger for resuming should be the service being fixed,
+not elapsed time. Two of the three stranded batch-63 gaps were instead addressed by
+local reproducible sequence analysis, which is recorded in
+`genes/CANAL/CYB5/CYB5-bioinformatics/` and `genes/CHLRE/MITH1/MITH1-bioinformatics/`;
+both gaps correctly remain OPEN. The plsC gap was not amenable to that, since it turns
+on published kinetics and an in-situ-substrate confound rather than on sequence.
+
+Operational notes for whoever picks this up:
+
+- The attach wrapper cannot give up. `_poll_until_done` is patched to poll without a
+  deadline and `_cancel_job` is a no-op, so when a remote job ends or hangs the
+  wrapper keeps polling indefinitely and the local process stays alive at ~0% CPU.
+  Near-zero local CPU is normal for every run and is *not* a stall signal.
+- The usable stall test in this campaign is the output directory: every successful
+  run created `GENE-hypotheses/<slug>/` when it wrote its report, so no directory
+  after ~2 hours means hung.
+- The hypothesis text used is preserved in the session scratchpad as `hyp_plsY.txt`;
+  it asks for PlsY's Km for each glycerophosphate enantiomer set against the measured
+  cellular pools, to test whether the heterochiral lipid fraction is supply-limited
+  rather than specificity-limited. That framing is worth keeping on a retry; the
+  carried-forward numbers are the ~6 µM G1P pool and 4:1 enantiomer ratio established
+  by the `kgap-egsa-ara-operon-coupling` run on BACSU/egsA.
+- **The service recovered on 2026-12-07.** The outage recorded above had a clean
+  cutoff after 2026-11-26 19:52:41, and the note above says the resume trigger is a
+  repair rather than elapsed time, so it was checked rather than assumed. Listing the
+  account's jobs on 2026-12-07 at ~08:50 UTC returns 69 completed of 100 listed, with
+  completions throughout that morning (jobs created 06:03 and 07:05 finishing 06:46 to
+  08:09), so jobs are being accepted and returning reports again. Two cautions before
+  relaunching this gap. The server-side concurrency limit is about two, and both slots
+  were taken by an unrelated disease-template campaign on the same API key (one
+  running, one queued), so submissions now will sit in the queue behind it; and 29 of
+  the 100 listed jobs are `cancelled`, which is the signature of the client-side
+  deadline cancelling queued work, so use the attach wrapper's bounded poll rather
+  than a plain run. The four gaps parked by the outage (BACSU plsY, BACSU plsC,
+  CHLRE MITH1, CANAL CYB5) are still OPEN and their hypothesis texts and launch
+  commands were preserved for one-line resubmission.
