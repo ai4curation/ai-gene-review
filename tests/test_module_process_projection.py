@@ -28,6 +28,7 @@ UP = {
     "bbsome": {"complex", CC},
     "vacuole": {CC},
     "kinase activity": {MF},
+    "obsolete thing": set(),
     "receptor activity": {MF, "signaling", BP},
 }
 CATEGORIES = ["metabolism", "lipid", "signaling", "unused", "complex", "vacuole", "receptor activity"]
@@ -80,7 +81,8 @@ def test_tree_nests_and_counts_each_module_once():
 
 
 def test_unknown_terms_are_reported():
-    assert project({"m": ["retired", "lipid"]}).unknown_terms == {"m": ["retired"]}
+    unknown = project({"m": ["retired", "obsolete thing", "lipid"]}).unknown_terms
+    assert unknown == {"m": ["retired", "obsolete thing"]}
 
 
 def test_unusable_ontology_gives_a_reason_not_an_empty_grouping():
@@ -104,13 +106,14 @@ def summary(path):
 
 
 def test_index_shows_category_browser(tmp_path):
-    projection = project({"a": ["lipid"], "b": []})
+    projection = project({"a": ["lipid"], "b": [], "c": ["odd process"]})
     html = render_modules_index(
-        [summary("a"), summary("b")], tmp_path, projection=projection
+        [summary("a"), summary("b"), summary("c")], tmp_path, projection=projection
     ).read_text()
     assert f'data-go-categories="{BP} lipid metabolism"' in html
     assert 'data-go-categories="none"' in html
     assert 'data-go-category="lipid"' in html
+    assert f"other {BP}</span>" in html
 
 
 def test_index_reports_missing_grouping(tmp_path):
@@ -125,5 +128,6 @@ def test_index_reports_missing_grouping(tmp_path):
 def test_go_snapshot_has_slim_and_live_extra_categories():
     go = OakGoProcessGraph("sqlite:obo:go")
     assert "GO:0006629" in go.subset_members(SLIM)
-    for term in EXTRA_CATEGORIES:
+    for term, label in EXTRA_CATEGORIES.items():
+        assert go.label(term) == label
         assert {BP, CC} & go.ancestors(term), term

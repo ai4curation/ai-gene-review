@@ -32,33 +32,32 @@ SLIM = "goslim_generic"
 
 # Broad terms added to the slim. They hold modules whose process has no slim
 # category and give the slim categories parents to nest under.
-EXTRA_CATEGORIES = frozenset(
-    {
-        "GO:0008152",  # metabolic process
-        "GO:0044281",  # small molecule metabolic process
-        "GO:0043170",  # macromolecule metabolic process
-        "GO:0009308",  # amine metabolic process
-        "GO:0016043",  # cellular component organization
-        "GO:0006810",  # transport
-        "GO:0051179",  # localization
-        "GO:0050896",  # response to stimulus
-        "GO:0006950",  # response to stress
-        "GO:0042221",  # response to chemical
-        "GO:0065007",  # biological regulation
-        "GO:0042592",  # homeostatic process
-        "GO:0032502",  # developmental process
-        "GO:0032501",  # multicellular organismal process
-        "GO:0044419",  # interspecies interaction between organisms
-        "GO:0016032",  # viral process
-        "GO:0032991",  # protein-containing complex
-        "GO:1902494",  # catalytic complex
-        "GO:0098796",  # membrane protein complex
-        "GO:1990351",  # transporter complex
-        "GO:0005667",  # transcription regulator complex
-        "GO:0016020",  # membrane
-        "GO:0042995",  # cell projection
-    }
-)
+# The labels are GO's own; an integration test checks each against its id.
+EXTRA_CATEGORIES = {
+    "GO:0008152": "metabolic process",
+    "GO:0044281": "small molecule metabolic process",
+    "GO:0043170": "macromolecule metabolic process",
+    "GO:0009308": "amine metabolic process",
+    "GO:0016043": "cellular component organization",
+    "GO:0006810": "transport",
+    "GO:0051179": "localization",
+    "GO:0050896": "response to stimulus",
+    "GO:0006950": "response to stress",
+    "GO:0042221": "response to chemical",
+    "GO:0065007": "biological regulation",
+    "GO:0042592": "homeostatic process",
+    "GO:0032502": "developmental process",
+    "GO:0032501": "multicellular organismal process",
+    "GO:0044419": "biological process involved in interspecies interaction between organisms",
+    "GO:0016032": "viral process",
+    "GO:0032991": "protein-containing complex",
+    "GO:1902494": "catalytic complex",
+    "GO:0098796": "membrane protein complex",
+    "GO:1990351": "transporter complex",
+    "GO:0005667": "transcription regulator complex",
+    "GO:0016020": "membrane",
+    "GO:0042995": "cell projection",
+}
 
 
 @dataclass
@@ -137,7 +136,8 @@ def project_modules(
     placements: dict[str, Placement] = {}
     unknown: dict[str, list[str]] = {}
     for key, terms in terms_by_module.items():
-        missing = [t for t in terms if label(t) is None]
+        # An obsolete term still has a label but no ancestors, so it cannot place.
+        missing = [t for t in terms if (label(t) or "obsolete ").startswith("obsolete ")]
         if missing:
             unknown[key] = missing
         lineages = [ancestors(t) | {t} for t in terms]
@@ -195,7 +195,7 @@ def project_with_oak(
     if not slim:
         return None, go.failure or f"GO snapshot has no {SLIM} members."
     projection = project_modules(
-        terms_by_module, slim | EXTRA_CATEGORIES, go.ancestors, go.label
+        terms_by_module, slim | EXTRA_CATEGORIES.keys(), go.ancestors, go.label
     )
     # A lookup that failed part-way leaves an incomplete grouping; do not show it.
     return (None, go.failure) if go.failure else (projection, None)

@@ -733,7 +733,7 @@ def render_all_modules(
     if projection:
         for path, terms in projection.unknown_terms.items():
             all_warnings.append(
-                f"{path}: not in the GO snapshot, ignored for grouping: {', '.join(terms)}"
+                f"{path}: missing from the GO snapshot or obsolete, ignored for grouping: {', '.join(terms)}"
             )
     index_output = render_modules_index(
         sorted(summaries, key=lambda item: item["title"]),

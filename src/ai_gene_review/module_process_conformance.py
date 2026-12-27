@@ -175,6 +175,7 @@ class OakGoProcessGraph:
         """Direct is-a parents."""
         return self._objects(self._PARENTS, curie)
 
+    @lru_cache(maxsize=8)
     def subset_members(self, subset: str) -> frozenset[str]:
         """Terms tagged with a GO subset such as ``goslim_generic``."""
         return self._objects(self._SUBSET, f"obo:go#{subset}")
