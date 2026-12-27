@@ -13,3 +13,20 @@ except ImportError:  # pragma: no cover - supported on installations without lib
 def safe_load(stream: str | bytes | TextIO | BinaryIO) -> Any:
     """Use the same safe constructors/resolvers as PyYAML's Python SafeLoader."""
     return yaml.load(stream, Loader=SafeLoader)
+
+
+def as_list(value: object) -> list[Any]:
+    """Return a value as a list, treating null and missing values as empty.
+
+    >>> as_list(None)
+    []
+    >>> as_list([1, 2])
+    [1, 2]
+    >>> as_list("x")
+    ['x']
+    """
+    if value is None:
+        return []
+    if isinstance(value, list):
+        return value
+    return [value]
