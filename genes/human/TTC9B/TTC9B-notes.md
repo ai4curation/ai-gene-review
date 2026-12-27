@@ -9,3 +9,5 @@ The promoter assay measures a DNA marker. [PMID:23689534] “The algorithm retur
 The Cell Atlas assayed subcellular distributions by antibody microscopy. [PMID:28495876] “Here we present a comprehensive image-based map of subcellular protein distribution, the Cell Atlas, built by integrating transcriptomics and antibody-based immunofluorescence microscopy with validation by mass spectrometry.”
 
 The HPA042496 U2OS image records the two main locations. [file:human/TTC9B/TTC9B-HPA.yaml] “Immunofluorescent staining of human cell line U2OS shows localization to nucleoplasm and mitochondria.”
+
+The human TTC9B literature search identified sequence and promoter methylation reports. No gene-specific publication in the search established the subcellular distribution of endogenous TTC9B. The two main HPA locations and the additional vesicle signal are observations from HPA042496, without independent confirmation.
