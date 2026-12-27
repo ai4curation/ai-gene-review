@@ -67,3 +67,13 @@ GO:0003735 P0A7S3: 3 exact annotations
 GO:0003735 P0A7V8: 4 exact annotations
 GO:0070181 P0A7U7: 2 exact annotations
 ```
+
+## Donor GO annotations
+
+QuickGO counts checked on 2026-12-27. The publications establish the activities on the orthologs. The review records the missing donor annotations before proposing transfer.
+
+| Donor | GO term | Query | Exact / descendant-inclusive hits |
+| --- | --- | --- | ---: |
+| UniProtKB:Q9HVY3 | GO:0070181 | [exact](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=Q9HVY3&goId=GO%3A0070181&goUsage=exact&limit=1) / [descendants](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=Q9HVY3&goId=GO%3A0070181&goUsage=descendants&limit=1) | 0 / 0 |
+| UniProtKB:P0A7X3 | GO:0000049 | [exact](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=P0A7X3&goId=GO%3A0000049&goUsage=exact&limit=1) / [descendants](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=P0A7X3&goId=GO%3A0000049&goUsage=descendants&limit=1) | 0 / 0 |
+| UniProtKB:P0A7X3 | GO:1990145 | [exact](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=P0A7X3&goId=GO%3A1990145&goUsage=exact&limit=1) / [descendants](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=P0A7X3&goId=GO%3A1990145&goUsage=descendants&limit=1) | 0 / 0 |
