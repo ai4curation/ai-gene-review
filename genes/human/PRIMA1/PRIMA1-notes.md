@@ -45,3 +45,11 @@ PMID:26339676 — “The c.93+2T>C mutation was shown to lead to skipping of the
 ## Evidence scope
 
 One-to-one mouse orthology, the three location mappings and the human CC FUNCTION sentence are recorded in PRIMA1-source-records.md. The human minigene measures splicing. The localization, assembly and detergent experiments above identify the organisms or constructs to the resolution given by each source.
+
+## Scaffolds for cholinesterase tetramers
+
+The ColQ WAT/PRAD structure places four catalytic tails around the scaffold. [PMID:15526038, “The WAT chains are related by an approximately 4-fold screw axis around the PRAD.”] The corresponding PRiMA assembly was tested separately. [PMID:22750213, “The assembly of AChE tetramers with PRiMA requires the presence of a C-terminal "t-peptide" in the AChE catalytic subunit (AChE(T)).”]
+
+A RAPH1-derived peptide provides the organizing structure in a soluble BChE system. [PMID:18076380, “A proline-rich peptide of 17 amino acids derived from lamellipodin drove the assembly of human BChE secreted from CHO (Chinese-hamster ovary) cells into tetramers.”]
+
+On 2026-12-27 the QuickGO exact-term query for human GO:0051262 returned 109 annotations. Accession-specific queries returned zero for COLQ (Q9Y215), RAPH1 (Q70E73), ACHE (P22303) and BCHE (P06276). The term describes formation of a tetramer. The PRiMA proposal rests on the observed physical contribution of its PRAD to assembly.

@@ -15,3 +15,7 @@ ENSG00000175785 | ENSMUSG00000041669 | ortholog_one2one | 91.5033
 Reviewed human UniProtKB Q86XR5, CC FUNCTION (first sentence), https://rest.uniprot.org/uniprotkb/Q86XR5.json, retrieved 2026-12-27.
 
 Required to anchor acetylcholinesterase (ACHE) to the basal lamina of the neuromuscular junction and to the membrane of neuronal synapses in brain.
+
+Reviewed human UniProtKB Q86XR5, CC MISCELLANEOUS, Isoform 2 (ECO:0000305), retrieved 2026-12-27 from https://rest.uniprot.org/uniprotkb/Q86XR5.json
+
+May be produced at very low levels due to a premature stop codon in the mRNA, leading to nonsense-mediated mRNA decay
