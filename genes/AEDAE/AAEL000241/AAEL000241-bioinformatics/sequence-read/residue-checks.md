@@ -38,3 +38,5 @@ Global alignment maps fly PCID2 Arg191 and Arg216 to Aedes PCID2 Arg189 and Arg2
     target          360 IVANLIYDGKIKGYISHAHNKLVVSKQNPFPSVSL- 395
                     360 |||||||.|.|||||||.|||||||||||||.|..- 396
     query           358 IVANLIYEGRIKGYISHQHNKLVVSKQNPFPNVIVN 394
+
+Reproduce the two-site mapping from this directory with `uv run python map_arg_sites.py`. The script reads the archived Q9VTL1 version 2 FASTA and the reviewed Q17PT6 UniProt sequence. It requires a unique optimum and reports both aligned residues.

@@ -27,3 +27,9 @@ The yeast reporter and feedback studies support the Thp1 elongation phenotype. T
 The exact InterPro2GO mapping is “InterPro:IPR045114 Csn12 family > GO:double-stranded DNA binding ; GO:0003690” (rules/arba/_interpro2go.txt). Candidate mapping review: assess whether the yeast duplex-DNA assay supports annotating the whole Csn12 family, including mosquito PCID2.
 
 Global alignment maps fly PCID2 Arg191 and Arg216 to Aedes PCID2 Arg189 and Arg214, respectively. The alignment and sequence checks are retained under the gene’s bioinformatics folder. The fly mutant measurements apply to GST-tagged protein. PMID:37504273, “Two PCID2 mutants fused with the GST epitope were constructed (Figure 5A): Ala was substituted for Arg191 in one of them (PCID2R191A) and for Arg216 in the other (PCID2R216A). PCID2R191A and PCID2R216A did not bind ras2 RNA fragment 4_2 in contrast to the wild-type PCID2 (Figure 5B).” These M-region residues contribute to RNA binding; conservation does not specify a mosquito target transcript.
+
+## Provenance of the Figure 4C excerpt
+
+The PMID:12702719 Results excerpt was signed against the author-copy full text by `linkml-reference-validator excerpts sign` version 0.9.1. The private go-claimstore checkout records the full text and bundle together in commit `b1209fa8b07c78770bd3c972e5bc890c620b4e19`. The scoped `just sync-signed-excerpts` copied its bundle into this review. A sign check against the private source and a sync check each returned one unchanged bundle. The shared bundle has Git blob ID `fceeab60f5ad86f302e9d737ee2c0258931f9876`.
+
+The mRNA-binding projection uses ISO because the assayed fly protein is the PCID2 ortholog. PMID:37504273 supplies the primary experiment. The fly database annotation itself stops at RNA binding.
