@@ -6,8 +6,11 @@ from pathlib import Path
 import pytest
 
 from ai_gene_review.validation.ci_scope import (
+    GENE_QUOTE_BASELINES,
+    QUOTE_BASELINES,
     Revisions,
     changed_paths,
+    select_baselined_reviews,
     select_families,
     select_modules,
 )
@@ -87,6 +90,8 @@ def _modules(root, edits):
     ({"genes/human/AAA/AAA-goa.tsv": "UniProtKB\tP11111\n"}, ["modules/delta.yaml"]),
     # A refetched publication can change the title a module reference must match.
     ({"publications/PMID_123.md": "---\ntitle: new\n---\n"}, ["modules/epsilon.yaml"]),
+    # So can a signed excerpt bundle verify, or stop verifying, a module's quote.
+    ({"signed_excerpts/PMID_123.yaml": "reference_id: PMID:123\n"}, ["modules/epsilon.yaml"]),
     # An executable-model file path is matched literally.
     ({"genes/human/BBB/BBB-model.bnet": "a, b\n"}, ["modules/sub/eta.yaml"]),
     # Unrelated content selects nothing.
@@ -95,6 +100,8 @@ def _modules(root, edits):
     # Code, configuration and PANTHER artifacts validate everything.
     ({"src/ai_gene_review/module_qc.py": "x = 1\n"}, None),
     ({"conf/oak_config.yaml": "x: 1\n"}, None),
+    # A quote baseline entry concerns one file; validate-quotes rechecks modules.
+    ({path: "entries: {}\n" for path in QUOTE_BASELINES}, []),
     ({"uv.lock": "x\n"}, None),
     ({"interpro/panther/panther.obo": "x\n"}, None),
 ])
@@ -138,9 +145,44 @@ def _families(root, edits):
         "family\tinterpro/panther/PTHR30003/PTHR30003-review.yaml",
     ]),
     ({"modules/alpha.yaml": "changed: 1\n"}, []),
+    # Family residue and node checks read no excerpts; validate-quotes checks the quotes.
+    ({"signed_excerpts/PMID_123.yaml": "reference_id: PMID:123\n"}, []),
     ({"interpro/panther/panther-members-overrides.tsv": "x\n"}, ["all"]),
     ({"src/ai_gene_review/etl/panther_families.py": "x = 1\n"}, ["all"]),
     ({"justfile": "x:\n"}, ["all"]),
 ])
 def test_family_selection(repo, edits, expected):
     assert _families(repo, edits) == expected
+
+
+LOCAL, LRV = GENE_QUOTE_BASELINES
+AAA, BBB = "genes/human/AAA/AAA-ai-review.yaml", "genes/human/BBB/BBB-ai-review.yaml"
+
+
+def _lrv(*entries: tuple[str, str]) -> str:
+    return "entries:\n" + "".join(
+        f"- {{file: {file}, path: 'references[0].title', digest: {digest}, cause: not_found}}\n"
+        for file, digest in entries
+    )
+
+
+@pytest.mark.parametrize("path,before,after,expected", [
+    # Removing one of a review's entries, or its whole key, selects that review only.
+    (LOCAL, f"entries:\n  {AAA}: [d1, d2]\n  {BBB}: [d3]\n",
+     f"entries:\n  {AAA}: [d1]\n  {BBB}: [d3]\n", [AAA]),
+    (LOCAL, f"entries:\n  {AAA}: [d1]\n  {BBB}: [d3]\n", f"entries:\n  {AAA}: [d1]\n", [BBB]),
+    (LRV, _lrv((AAA, "d1"), (BBB, "d2")), _lrv((BBB, "d2")), [AAA]),
+    # A review that no longer exists and other kinds of record are not gene reviews to check.
+    (LRV, _lrv(("genes/human/GONE/GONE-ai-review.yaml", "d1"), ("modules/alpha.yaml", "d2")),
+     _lrv(), []),
+    # Without a base revision every listed review is selected.
+    (LOCAL, None, f"entries:\n  {AAA}: [d1]\n  {BBB}: [d3]\n", [AAA, BBB]),
+    (LOCAL, f"entries:\n  {AAA}: [d1]\n", None, [AAA]),
+])
+def test_baseline_change_selects_the_reviews_whose_entries_changed(
+    repo, path, before, after, expected
+):
+    if before is not None:
+        _commit(repo, {path: before})
+    _, revisions = _commit(repo, {path: after})
+    assert [p.as_posix() for p in select_baselined_reviews(path, repo, revisions)] == expected

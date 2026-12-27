@@ -1,5 +1,4 @@
-"""ETL (Extract, Transform, Load) modules for ai-gene-review."""
+"""ETL (Extract, Transform, Load) modules for ai-gene-review.
 
-from .gene import expand_organism_name
-
-__all__ = ["expand_organism_name"]
+Kept free of imports, so using one client does not load the others.
+"""
