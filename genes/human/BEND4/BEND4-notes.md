@@ -1,6 +1,6 @@
 # Human BEND4
 
-## Human DNA binding and transcription
+## Human chromatin binding and transcription
 
 Tagged BEND4 occupies genomic regulatory sites and promotes target expression in human AML cells. Sequence specificity and partner dependence remain open. The GOA mapping is InterPro:IPR018379 BEN domain > GO:DNA binding ; GO:0003677.
 
@@ -11,6 +11,10 @@ Tagged BEND4 occupies genomic regulatory sites and promotes target expression in
 [PMID:42251161] “To identify genes directly regulated by BEND4, we integrated ChIP-seq targets with RNA-seq differentially expressed genes and identified 96 overlapping genes as potential direct transcriptional targets of BEND4 (Fig. 5F).”
 
 [PMID:42251161] “Consistent with the expression pattern of BEND4, these genes were significantly downregulated in THP-1 BEND4-KD cells (Fig. 5G) and upregulated in MV4-11 BEND4-OE cells (Fig. 5H), confirming their direct transcriptional regulation by BEND4.”
+
+[PMID:42251161] “Indeed, ChIP-seq profiling confirmed strong BEND4 enrichment around peak summits relative to input (Fig. S13A), with read density sharply centered at peak summits across all called peaks (Fig. S13B), and predominant binding at promoter-proximal regions (Fig. S13C), indicating a primary role in promoter-associated transcriptional regulation.”
+
+[PMID:35144965] “We found that many human BEN domains (including from NACC1, NACC2, BANP, BEND4, and BEND7) bore clear similarities in their overall predicted tertiary structures (Fig. 7A).”
 
 ## Mouse comparison
 
@@ -26,7 +30,7 @@ Mouse Bend4 interacts with Oct4 and occupies regions bordering open chromatin du
 
 ## Repair
 
-The authors connect BEND4 to repair through Ku80. The abstract supports a regulatory annotation. The specific step in the classical NHEJ module remains unresolved.
+Yao et al. report increased DNA repair and binding to Ku80. The abstract does not give a double-strand-break-specific endpoint or an NHEJ reporter result. The broad positive repair term reflects the authors’ conclusion. The comet assay and Ku80 IP are the outstanding figure checks.
 
 [PMID:38926248] “To understand the function and mechanism of BEN domain-containing protein 4 (BEND4) in pancreatic cancer, eight cell lines and a total of 492 cases of pancreatic neoplasia samples were included in this study.”
 
@@ -57,4 +61,8 @@ FT                   /note="Missing (in isoform 2 and isoform 5)"”
 
 ## Coverage
 
-Manual literature search in Europe PMC for BEND4, CCDC4, BEN domain and DNA binding, with primary reports checked for construct and species. The Perplexity provider was unavailable. The GO-CAM index contains no Q6ZU67 hit. QuickGO comparator checks found positive transcriptional regulation on LEF1 and EP300, nucleus on fellow BEN proteins BANP and BEND3, and positive regulation of NHEJ on SETMAR and SMCHD1. The pancreatic-cell claim concerns regulation of Ku-dependent repair, distinct from the core Ku end-binding step in the human NHEJ module.
+Manual literature search in Europe PMC for BEND4, CCDC4, BEN domain and DNA binding, with primary reports checked for construct and species. The Perplexity provider was unavailable. The GO-CAM index contains no Q6ZU67 hit. QuickGO comparator checks found positive transcriptional regulation on LEF1 and EP300, nucleus on fellow BEN proteins BANP and BEND3, chromatin binding on CREBBP and EP300, and positive regulation of DNA repair on BRCA1 and ABRAXAS1. The NHEJ module describes Ku end binding, while BEND4 remains a candidate accessory factor.
+
+## Ontology and assay boundaries
+
+QuickGO is_a/part_of ancestor checks on 2026-12-27 place GO:0003682 (chromatin binding) and GO:0003677 (DNA binding) on separate branches under binding. GO:0031490 (chromatin DNA binding) descends from both and requires contact with DNA in chromatin. Human ChIP directly detects chromatin association. The core uses the binding activity and the nuclear location. A standalone GO:0000785 component row would rest on the same occupancy observation and was not added. GO:0045944 is a narrower polymerase-specific transcription claim. GO:2001034 falls under GO:2000781 and both descend from GO:0045739. The pancreatic abstract supports the last term.
