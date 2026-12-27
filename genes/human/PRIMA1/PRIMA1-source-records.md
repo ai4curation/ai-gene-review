@@ -19,3 +19,7 @@ Required to anchor acetylcholinesterase (ACHE) to the basal lamina of the neurom
 Reviewed human UniProtKB Q86XR5, CC MISCELLANEOUS, Isoform 2 (ECO:0000305), retrieved 2026-12-27 from https://rest.uniprot.org/uniprotkb/Q86XR5.json
 
 May be produced at very low levels due to a premature stop codon in the mRNA, leading to nonsense-mediated mRNA decay
+
+UniProtKB subcellular location SL-0038, definition. Retrieved 2026-12-27 from https://rest.uniprot.org/locations/SL-0038.json
+
+The cell junction is a cell-cell or cell-extracellular matrix contact within a tissue of a multicellular organism, especially abundant in epithelia. In vertebrates, there are three major types of cell junctions: anchoring junctions (e.g. adherens junctions), communicating junctions (e.g. gap junctions) and occluding junctions (e.g. tight junctions).

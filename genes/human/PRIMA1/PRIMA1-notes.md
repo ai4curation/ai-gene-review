@@ -40,6 +40,8 @@ PMID:20566626 — “Moreover, the PRiMA-linked AChE-BChE hybrids occur naturall
 
 PMID:26339676 — “Exome variant filtering under these peaks revealed that the affected siblings were homozygous for a novel splice site mutation (c.93+2T>C) in the PRIMA1 gene on chromosome 14.”
 
+PMID:26339676 describes a single family with nocturnal frontal lobe epilepsy. “We report a novel autosomal recessive phenotype in a single family and identify the causative gene.”
+
 PMID:26339676 — “The c.93+2T>C mutation was shown to lead to skipping of the first coding exon of the PRIMA1 mRNA using a minigene system.”
 
 ## Evidence scope
@@ -52,4 +54,11 @@ The ColQ WAT/PRAD structure places four catalytic tails around the scaffold. [PM
 
 A RAPH1-derived peptide provides the organizing structure in a soluble BChE system. [PMID:18076380, “A proline-rich peptide of 17 amino acids derived from lamellipodin drove the assembly of human BChE secreted from CHO (Chinese-hamster ovary) cells into tetramers.”]
 
-On 2026-12-27 the QuickGO exact-term query for human GO:0051262 returned 109 annotations. Accession-specific queries returned zero for COLQ (Q9Y215), RAPH1 (Q70E73), ACHE (P22303) and BCHE (P06276). The term describes formation of a tetramer. The PRiMA proposal rests on the observed physical contribution of its PRAD to assembly.
+On 2026-12-27, QuickGO annotation/search with goId=GO:0051262 and goUsage=exact returned 109 human, 100 mouse and 77 rat annotations. TP53 was positive in each species. Searches by UniProt gene product accession found zero exact-term rows for each of COLQ, RAPH1, PRIMA1, ACHE and BCHE across the three species. Removing the term filter returned annotations for every gene, including the following from the model organism databases.
+
+| Organism and assigning resource | Colq | Raph1 | Prima1 | Ache | Bche |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Mouse, MGI | 7 | 5 | 6 | 19 | 2 |
+| Rat, RGD | 12 | 4 | 5 | 87 | 23 |
+
+ColQ and the RAPH1-derived peptide organize tetramers, while ACHE and BCHE contribute the catalytic subunits. The comparative annotations provide no precedent for assigning the tetramerization term to these organizers. The experimental assembly result is retained in the core description and the protein-membrane adaptor row. The appropriate GO process term for a PRAD scaffold remains an open question.
