@@ -12,8 +12,8 @@ In 7UNU the closest modeled heavy atoms of PAO1 uL5 and 30S ribosomal protein S1
 
 The measurements use chain DA of the PAO1 initiation particle. “70 S ribosomes were purified from P. aeruginosa PAO1 as previously reported44 with some modifications.” “We report cryo-EM structures of the Pseudomonas aeruginosa 70S-IC bound to IF2, mRNA, and initiator fMet-tRNAifMet.” [PMID 35697706](https://pubmed.ncbi.nlm.nih.gov/35697706/)
 
-The cutoff counts distinct uL5 residue positions with a modeled heavy atom within 5 Å of the partner. The script checks chain and UniProt identifiers and aligns full-length proteins with global BLOSUM62, gap opening −10 and extension −0.5. Distances describe the deposited model. Download the [7UNU coordinates](https://files.rcsb.org/download/7UNU.cif.gz) and run from this directory with Biopython and SciPy.
+The cutoff counts distinct uL5 residue positions with a modeled heavy atom within 5 Å of the partner. The script checks chain and UniProt identifiers and aligns full-length proteins with global BLOSUM62, gap opening −10 and extension −0.5. Distances describe the deposited model. Download the [7UNU coordinates](https://files.rcsb.org/download/7UNU.cif.gz) and run from this directory. The local project pins the Biopython, NumPy and SciPy versions used for these measurements.
 
 ```sh
-python check_structure.py 7UNU.cif.gz
+uv run --python 3.13.15 python check_structure.py 7UNU.cif.gz
 ```
