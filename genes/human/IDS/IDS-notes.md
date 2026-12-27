@@ -79,7 +79,7 @@ Core CC: GO:0005764 lysosome / GO:0043202 lysosomal lumen.
 
 ## 2026-12-13 family review of PTHR45953
 
-The lysosome and iduronate-2-sulfatase IBAs stay ACCEPT. Both are seeded by human IDS, and IDS remains inside the tighter nodes the family review asks PAINT to use: lysosome at Euteleostomi PTN002915145, and the activity at Bilateria PTN000038318. The current PAINT node PTN000819097 is above those ancestors. Cys84, Asp45, Asp46, Asp334 and His335 were checked on sequence version 1 in the family review.
+The lysosome and iduronate-2-sulfatase IBAs stay ACCEPT. Both are seeded by human IDS, and IDS remains inside Bilateria PTN000038318, the node the family review asks PAINT to use for both terms. The lysosome seeds themselves resolve to Euteleostomi, but the family review places the organelle with the activity rather than restricting it to vertebrates. The current PAINT node PTN000819097 is above Bilateria. Cys84, Asp45, Asp46, Asp334 and His335 were checked on sequence version 1 in the family review. The carbohydrate derivative catabolic process row is TOO_GENERAL beside the accepted glycosaminoglycan catabolic process row.
 
 Bare GO:0005515 is now REMOVE. The SUMF2 association in PMID:15962010 is real; the generic binding term is not kept.
 

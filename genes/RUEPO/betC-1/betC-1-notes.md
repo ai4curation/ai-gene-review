@@ -31,5 +31,5 @@ Removed the localization row's quotation of this review's own UNDECIDED conclusi
 
 ## 2026-12-13 PTHR45953 family review
 
-The TreeGrafter sulfuric ester hydrolase row (PTN000819111) is TOO_GENERAL. The family review keeps that general activity at the LUCA root and does not assign choline-sulfatase activity from the PANTHER family. Choline-sulfatase activity stays on its own accepted row. The GO:0047753 term object remains the core-function anchor.
+The TreeGrafter sulfuric ester hydrolase row (PTN000819111) is TOO_GENERAL. The family review keeps that general activity at the LUCA root and does not assign choline-sulfatase activity from the PANTHER family. Choline-sulfatase activity stays on its own accepted row. The leftover proposed_replacement_terms block on the TOO_GENERAL row was removed; core_functions now names GO:0047753 directly.
 
