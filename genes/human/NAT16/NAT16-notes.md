@@ -13,3 +13,5 @@ The physiological role of the product is a separate question from its source. �
 GO:0052703 covers formation of a histidine derivative in a cell. Its children name ergothioneine and selenoneine. NAT16 makes acetylhistidine. No production GO-CAM activity is indexed for Q8N8M0. [QuickGO definition and children](https://www.ebi.ac.uk/QuickGO/term/GO:0052703)
 
 Primary papers were reviewed directly. The configured Perplexity research provider was unavailable.
+
+The human structural study connects p.Phe63Ser with a metabolite phenotype. “A NAT16 variant (p.Phe63Ser) present in over 5% of the population was previously found to correlate with reduced plasma levels of acetylhistidine and increased risk of kidney disease.” “We detect similar structures from across living organisms and find that the HisAT structure is conserved in several archaeal and bacterial species.” [PMID:40595645](https://pubmed.ncbi.nlm.nih.gov/40595645/)
