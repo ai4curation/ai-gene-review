@@ -107,3 +107,13 @@ phosphate-starvation regulon**."]. The annotation says phoA participates in the 
 response, not that it detects phosphate. IEP is the right code: the evidence is the
 expression response, not a direct assay of the protein. Precedent in the same organism is
 good — phoR carries GO:0016036 with IEP, appA with IDA.
+
+
+## 2026-12-22 — Periplasmic phosphate-scavenging audit
+
+Reviewed all 22 rows. Corrected phosphite physiology, core dephosphorylation, periplasm refinement, shared-regulon and citation-provenance assertions. Preserved unresolved actions with FIND_SUPPORT requests; replaced answered phosphite questions with a relative ecological contribution question. Original annotation payloads and core functions were preserved.
+
+
+## 2026-12-23 UTC — PR #9268 review follow-up
+
+Addressed source-specific localization evidence: restored PMID:14269305 on its IDA row with title-only access caveat; used the actual UniProt location statement for IEA; retained the existing family review's SOUND Enterobacteriaceae placement of PTN001698225 for IBA. The target-row refinement uses the E. coli outer membrane anatomy and the live QuickGO definitions of GO:0042597/GO:0030288; it does not retype every PAINT descendant. Restored distinct LRRK2/PP1 and neurofilament-FTIR triage leads as CHECK questions, without claiming either citation is wrong. PMC full-text access for PMID:23937259 returned a browser challenge. Removed turnover/duplication arguments from the hydrogenase row. Core synthesis now includes dephosphorylation and quotes the explicit Zn/Zn/Mg structural result in PMID:3910843 instead of a title. Original annotation payloads and verdicts are preserved in this follow-up.
