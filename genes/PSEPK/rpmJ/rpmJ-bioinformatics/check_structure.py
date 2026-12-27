@@ -44,10 +44,15 @@ def main():
             atoms[chain].append((float(x), float(y), float(z)))
             if chain == "EB":
                 positions.append(int(pos) - 1)
-    ligands = (10, 13, 26, 32)  # Zero-based PAO1 residue indices.
+    target_ligands = sorted(int(feature.location.start) for feature in target.features
+                            if feature.type == "BINDING" and feature.qualifiers.get("ligand") == "Zn(2+)")
+    donor_indices = {i: j for j, i in pairs.items()}
+    ligands = [donor_indices[i] for i in target_ligands]
     assert all(j in identical for j in ligands)
     assert "".join(donor[j] for j in ligands) == "CCCH"
-    print("The PAO1 and KT2440 sequences conserve the candidate ligands Cys11, Cys14, Cys27 and His33.")
+    residue_names = {"C": "Cys", "H": "His"}
+    sites = [f"{residue_names[target.seq[i]]}{i + 1}" for i in target_ligands]
+    print(f"The PAO1 and KT2440 sequences conserve the candidate ligands {', '.join(sites[:-1])} and {sites[-1]}.")
     zinc = []
     for symbol, x, y, z in zip(*(data["_atom_site." + field] for field in
                                   ("type_symbol", "Cartn_x", "Cartn_y", "Cartn_z"))):
@@ -62,6 +67,7 @@ def main():
         for chain, comp, atom, pos, x, y, z in zip(*(data["_atom_site." + f] for f in atom_fields)):
             if chain == "EB" and ligand_atoms.get(comp) == atom and int(pos) - 1 in ligands:
                 target_atoms[int(pos)] = (float(x), float(y), float(z))
+        assert set(target_atoms) == {j + 1 for j in ligands}
         for pos in sorted(target_atoms):
             print(f"PAO1 bL36 {donor[pos - 1]}{pos} ligand atom to the same modeled Zn: {dist(target_atoms[pos], nearest):.1f} Å.")
         print(f"The nearest modeled zinc ion is {min(zinc_distances):.1f} Å from a PAO1 bL36 heavy atom.")
