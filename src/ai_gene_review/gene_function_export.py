@@ -1092,8 +1092,11 @@ class GeneBuilder:
         act = self.activity(
             self.rhea.reactions_for_go(ga.term), ga.term, qualifier_enum(ga.qualifier)
         )
+        # Each participant keeps the GO-CAM activity it came from: activities
+        # with the same GO term merge here, and their chemicals belong to
+        # different reactions.
         for chem, label, role in ga.participants:
-            p = _support(chemical=chem, label=label, role=role)
+            p = _support(chemical=chem, label=label, role=role, record=ga.record)
             if p not in act["participants"]:
                 act["participants"].append(p)
         for cc in ga.occurs_in:

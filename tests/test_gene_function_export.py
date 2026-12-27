@@ -264,7 +264,12 @@ def test_gocam_activity(genes: dict) -> None:
     gene = genes["UniProtKB:Q00002"]
     act = activity(gene, "GO:0000005")
     assert act["participants"] == [
-        {"chemical": "CHEBI:15377", "label": "water", "role": "INPUT"}
+        {
+            "chemical": "CHEBI:15377",
+            "label": "water",
+            "role": "INPUT",
+            "record": "gomodel:m1|gomodel:m1/a1",
+        }
     ]
     assert act["occurs_in"] == [{"id": "GO:0005829", "label": "cytosol"}]
     assert act["support"] == [
@@ -380,3 +385,33 @@ def test_merged_rows_derived_from_uniprot(
 ) -> None:
     """A merged row (GO_REF:0000120) is derived when all its sources are UniProt's own."""
     assert gfe.derived_from_uniprot(reference, with_from) is derived
+
+
+def test_merged_gocam_activities_keep_their_chemicals_apart() -> None:
+    """Two GO-CAM activities on one GO term merge, but each participant names
+    the activity it came from, so the reactions can be rebuilt (ndk1 is
+    modelled once for UDP and once for CDP)."""
+    entry = gfe.UniProtEntry("P1", True, "ndk1", [], {}, [], [], [])
+    b = gfe.GeneBuilder(entry, {}, gfe.Rhea())
+
+    def ndk(act: str, ndp: str, ntp: str) -> gfe.GoCamActivity:
+        return gfe.GoCamActivity(
+            gene_product="PomBase:SPAC806.07",
+            qualifier="enables",
+            record=f"gomodel:m|gomodel:m/{act}",
+            term="GO:0004550",
+            occurs_in=[],
+            participants=[(ndp, None, "INPUT"), (ntp, None, "OUTPUT")],
+            evidence=[],
+        )
+
+    b.add_gocam(ndk("a1", "CHEBI:58223", "CHEBI:46398"))  # UDP -> UTP
+    b.add_gocam(ndk("a2", "CHEBI:58069", "CHEBI:37563"))  # CDP -> CTP
+    (act,) = b.activities.values()
+    by_record: dict[str, set[str]] = {}
+    for p in act["participants"]:
+        by_record.setdefault(p["record"], set()).add(p["chemical"])
+    assert by_record == {
+        "gomodel:m|gomodel:m/a1": {"CHEBI:58223", "CHEBI:46398"},
+        "gomodel:m|gomodel:m/a2": {"CHEBI:58069", "CHEBI:37563"},
+    }
