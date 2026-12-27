@@ -16,7 +16,9 @@ Lin et al. used mouse sperm. The mapped eta chain in the purified monomer corres
 
 ## How eta links channels
 
-Xu et al. purified native channel oligomers from transgenic mice with tagged CATSPER1. Eta contributes a membrane contact across the A-B pair. The paper proposes an aromatic interaction in mouse and identifies leucine in human. Whole-protein function can transfer without transferring that side-chain interaction.
+Xu et al. purified native channel oligomers from transgenic mice with tagged CATSPER1. Eta contributes a membrane contact across the A-B pair. The paper proposes an aromatic interaction in mouse and identifies leucine in human. The alignment places human Trp2 beside Leu3. Its position in the human contact remains unknown. The human and mouse channel arrays also differ in orientation and wing density.
+
+[PMID:35715406] “We observed a few differences between the mouse and human sperm CatSper complex arrays: first, the human tetrameric channels appear slightly rotated relative to the mouse channel, meaning in human CatSper only the two subunits that form the dimer-connection are closest to the center of the zigzag row, whereas in mouse the intra- and inter-dimer forming channel subunits are aligned next to each other in the center of the zigzag row (Supplementary Figs. 1k vs. 1o, and 5b); this rotation may contribute to the seemingly opposite orientation of the ECD roof ridges (Supplementary Fig. 1i vs. 1m); second, human CatSper appears to be missing the wing structure which is clearly visible beside the mouse CatSper tetrameric channel at both resolutions (compare Supplementary Fig. 1k vs. 1o; Supplementary Fig. 5b), suggesting the presence of a species-specific component of the CatSper complex in murine sperm.”
 
 [PMID:41490491] “We isolated the native CatSper oligomers from the testis and epididymis tissues of transgenic mice encoding an N-terminal 3 × FLAG-EGFP tagged CATSPER1 using tandem affinity purification, following our previous protocol (10) (SI Appendix, Fig. S1A).”
 
@@ -46,7 +48,7 @@ Catsperh-null mice have normal gross testis histology and sperm morphology. Thei
 
 ## What do the human references show?
 
-The patient studied for capacitation carried a CATSPERE deletion. The HuRI study measured binary interactions. Its twelve CATSPERH edges identify screening partners but do not by themselves establish a physiological activity in the sperm channel.
+The patient studied for capacitation carried a CATSPERE deletion. The HuRI study measured binary interactions. The twelve partners are membrane proteins from the same yeast two-hybrid screen. This pattern provides no independent validation of an eta-specific binding function in native sperm.
 
 [PMID:30239785] “Patient 1 has a homozygous in-frame 6-bp deletion in exon 18 (c.2393_2398delCTATGG, rs761237686) of CATSPERE.”
 
@@ -58,4 +60,4 @@ The patient studied for capacitation carried a CATSPERE deletion. The HuRI study
 
 ## Comparators and models
 
-An exact-term QuickGO search returned fly Rim for clustering of voltage-gated calcium channels (GO:0070073, IMP, PMID:23175814). Integral complex scaffold comparators for GO:0140378 include cdc11 (PMID:11676915) and NIP1 (PMID:28297669). The production GO-CAM index contains a cdc11 scaffold activity in model 66187e4700002284 and no activity assigned to E9PQX1. The two proposed terms describe a structural function and an assembly process that the existing location and motility terms do not entail.
+An exact-term QuickGO search returned fly Rim for clustering of voltage-gated calcium channels (GO:0070073, IMP, PMID:23175814). Integral complex scaffold comparators for GO:0140378 include cdc11 (PMID:11676915) and NIP1 (PMID:28297669). The production GO-CAM index contains a cdc11 scaffold activity in model 66187e4700002284 and no activity assigned to E9PQX1. Fly Rim clusters channels at a neuromuscular active zone. The parent GO:0045161 defines neuronal channel localization in relation to action-potential propagation. The proposed human annotation is limited to the scaffold function. The sperm array motivates a question for GO about coverage of higher-order channel assembly outside neurons. [QuickGO parent](https://www.ebi.ac.uk/QuickGO/term/GO:0045161) · [QuickGO child](https://www.ebi.ac.uk/QuickGO/term/GO:0070073)

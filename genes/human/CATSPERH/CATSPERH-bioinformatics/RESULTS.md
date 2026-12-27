@@ -4,6 +4,8 @@ Mouse CATSPERH residue 3 lies on the N-terminal helix at the interface between C
 
 Run `uv run python genes/human/CATSPERH/CATSPERH-bioinformatics/compare_interface.py`. Each PANTHER 19.0 reference sequence was globally aligned to mouse D3Z338 using BLOSUM62 and gap scores −11/−1. All 12 reference tips belong to SF1. Seven carry W, four primates carry L, and the opossum carries Y at the aligned position. The bovine and opossum indices illustrate why numbering cannot be assumed identical. This analysis identifies side chains and does not measure channel clustering.
 
+Of the four sampled primates, only human has Trp2 next to Leu3. Chimpanzee, gorilla and macaque have Arg2. Mouse has Arg2 and Trp3. The alignment fixes the sequence positions but leaves open whether a one-residue shift brings human Trp2 into the interchannel contact.
+
 ```text
 accession	species	subfamily	length	N-terminus	aligned_site
 E9PQX1	HUMAN	PTHR37998:SF1	116	MWLQDRIATFFF	L3
