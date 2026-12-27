@@ -27,3 +27,5 @@ Thp1 in yeast links transcriptional elongation to export. PMID:11139493 “In ad
 ## Comparator checks
 
 QuickGO on 2026-12-27 returned RNA binding for fly Q9VTL1 and yeast Q08231. Neither donor carried GO:0003729; an unfiltered exact-term query did return positive records. The fly EMSA supports the added mRNA-binding annotation. Yeast Q08231 carries duplex-DNA binding by IDA (PMID:12702719), post-transcriptional gene tethering by IMP (PMID:18003937) and transcription elongation by IMP (PMID:11139493). The GO-CAM index contained neither AGAP008498 nor Q7PN34.
+
+The yeast reporter and feedback studies support the Thp1 elongation phenotype. The dipteran PCID2 assay measures RNA binding and export. PMID:39128950, “In this work, point mutations of the amino acids were shown to disrupt the PCID2 interaction with cell RNAs and to distort the export of polyA-containing mRNAs from the nucleus into the cytoplasm in Drosophila cells.” A contribution of Anopheles PCID2 to the elongating polymerase remains unestablished.
