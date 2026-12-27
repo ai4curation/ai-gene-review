@@ -30,3 +30,9 @@ The kinase-activator core is now accompanied by an explicit proposed GO:0030296 
 ## 2026-12-06: small-GTPase BP branch rework
 
 The inherited `GO:0035022 positive regulation of Rac protein signal transduction` row is now `UNDECIDED` under cmungall's option-C policy for go-ontology#20864. The available DOK7 evidence supports neuromuscular junction formation and MUSK/CRK/CRKL adaptor signaling, while the accessible 2010 paper only proposes a Rac/Rho exchange-factor link in Discussion and the 2006 full text behind the exact mouse donor was not recovered. No concrete Rac-controlled process can be chosen from the accessible sources.
+
+## 2026-12-23 — Mouse donor evidence for the human Rac row
+
+Ensembl transferred GO:0035022 to human DOK7 from mouse Q18PE0. MGI cites Okada et al. twice for the donor (IDA and IMP) and Hallock et al. once (IDA). Okada et al. counted fewer acetylcholine receptor clusters after Dok-7 knockdown in C2 myotubes and found no detectable clusters in Dok7-null embryonic diaphragm. This resolves the December 6 question about the downstream process and supports GO:1904395 by orthology. [Okada et al., Figures 3C and 4](https://mhlw-grants.niph.go.jp/system/files/2006/063121/200631001B/200631001B0009.pdf#page=6)
+
+Hallock et al. measured Dok-7 recruitment of Crk/Crk-L and proposed a link to Rac/Rho exchange factors. The positive sign on the replacement follows from the Dok-7 loss experiments. The particular exchange factor and requirement for Rac in those experiments remain open. [Hallock et al., Results and Discussion](https://doi.org/10.1101/gad.1977710)
