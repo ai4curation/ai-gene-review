@@ -1,5 +1,7 @@
 ---
 reference_id: DOI:10.1038/s41586-020-2210-3
+extractor_version: 1
+absent_content_version: 1
 title: Ligand-induced monoubiquitination of BIK1 regulates plant immunity
 authors:
 - Xiyu Ma
@@ -22,7 +24,8 @@ journal: Nature
 year: '2020'
 doi: 10.1038/s41586-020-2210-3
 content_type: unavailable
-full_text_attempted: true
+is_preprint: false
+full_text_declined: "access_type:publisher_free"
 ---
 
 # Ligand-induced monoubiquitination of BIK1 regulates plant immunity

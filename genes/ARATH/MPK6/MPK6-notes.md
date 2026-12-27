@@ -96,3 +96,15 @@ Context: MPK6 is a member of the `stomatal_lineage_development` module (EPF2 -> 
 - GO:0005938 cell cortex (IDA and IEA, PMID:25843888): KEEP_AS_NON_CORE -> ACCEPT, because cortical recruitment by BASL with YODA is part of MPK6's developmental core function (stomatal asymmetric division) already listed in core_functions [PMID:25843888 "Phosphorylated BASL functions as a scaffold and recruits the MAPKKK YODA and MPK3/6 to spatially concentrate signaling at the cortex"].
 - GO:0042742 defense response to bacterium (IEP, PMID:11875555): KEEP_AS_NON_CORE -> ACCEPT, to agree with the immunity core function [PMID:11875555 "Activation of this MAPK cascade confers resistance to both bacterial and fungal pathogens"].
 - Validation now clean (no warnings); status set to COMPLETE.
+
+
+## 2026-12-23 — PAMP module audit follow-up
+
+Refined broad kinase and signalling terms. Cytoplasm is redundant with retained cytosol and is omitted from core locations. Historical MEKK1 placement is distinguished from later MAPKKK3/5 evidence at module level.
+
+An independent annotation-reviewer consultation screened the panel judgments. This is a source-bounded follow-up, not a claim that every cited full text was accessible. Unresolved source-level claims are explicitly retained as UNDECIDED. Original annotation payloads were compared with the branch baseline; only reviewer judgments changed, apart from the explicitly withdrawn authored RBOHD proposal.
+
+
+## 2026-12-24 — PR #9551 review follow-up
+
+Rechecked source-specific evidence and localization qualifiers. Preserve all original machine annotation payloads. Refinements use independent target evidence and explicitly distinguish it from generic mapping evidence, following the supplied claim-level review instructions. Source access gaps remain explicit rather than being inferred from absence in an abstract. See revised annotation reasons for the per-row decisions.

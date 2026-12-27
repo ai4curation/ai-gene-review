@@ -25,3 +25,19 @@ Sources: UniProt Q39023, MPK3-deep-research-falcon.md, cached publications (all 
 - GO:0002221 pattern recognition receptor signaling pathway was considered as NEW but dropped: same-role comparators (MPK6, MKK4, MKK5) lack it, and BIK1 is a receptor-proximal RLCK, not a same-role comparator. Raised as a suggested question.
 - Stress-response and developmental rows KEEP_AS_NON_CORE.
 - Stress granule IDA (PMID:30664249) - MPK3 not named in abstract; deferred to curator (KEEP_AS_NON_CORE), consistent with TZF1 recruitment reported in deep research.
+
+
+## 2026-12-23 — PAMP module audit follow-up
+
+Refined broad kinase/signalling/developmental terms to supported specific functions, retaining multiple developmental roles. Broad cytoplasm is not a core location and is redundant with supported specific locations. The negative pollen-development result in PMID:24717717 remains relevant; this audit does not reverse that assessment.
+
+An independent annotation-reviewer consultation screened the panel judgments. This is a source-bounded follow-up, not a claim that every cited full text was accessible. Unresolved source-level claims are explicitly retained as UNDECIDED. Original annotation payloads were compared with the branch baseline; only reviewer judgments changed, apart from the explicitly withdrawn authored RBOHD proposal.
+
+Validation caveat: retained cortex/stress-granule observations subsume broad cytoplasmic residence, but do not establish a narrower location for inferred kinase activity. The TOO_GENERAL versus KEEP_AS_NON_CORE judgments retain the underlying claims without inventing tissue or isoform differences. The legacy inconsistent_review_actions warning remains; a consistency_exception is not added because that check ignores it and the newer consistency checker would treat it as stale.
+
+
+## 2026-12-24 — PR #9551 review follow-up
+
+Rechecked source-specific evidence and localization qualifiers. Preserve all original machine annotation payloads. Refinements use independent target evidence and explicitly distinguish it from generic mapping evidence, following the supplied claim-level review instructions. Source access gaps remain explicit rather than being inferred from absence in an abstract. See revised annotation reasons for the per-row decisions.
+
+Final localization check: matched each cytoplasm qualifier against all retained specific compartments, including peripheral cortex, stress-granule and chloroplast-stroma claims. Current QuickGO is_a/part_of ancestry was checked. A located_in observation is not an is_active_in assertion; inactive-mutant BiFC locates the complex but does not locate catalysis.
