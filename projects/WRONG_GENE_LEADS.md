@@ -2,8 +2,8 @@
 title: "Wrong-Gene Leads"
 maturity: IN_PROGRESS
 tags: [PIPELINE]
-species: [human, ECOLI, ARATH, DICDI, DROME, mouse, SCHPO, rat, DANRE, ORYSJ]
-genes: [CSGALNACT1, ARHGDIB, traB, PAPSS1, FLNC, SOCS3, NLRP3, AURKC, POFUT1, tagC, AHK2, GLN2, SYP121, BEH2, CYP71A12, statA, PARD6B, DLG3, GNAQ, JAK1, PPP3CA, AP2M1, Rbpj, EloC, Med, Septin1, Septin2, Septin4, ADAM17, ALDOB, spz, rl, ttv__Q9V730, rad21, ABCB7, ABL1, ACVR2A, CACNB2, CHRNB1, CDK1, BDKRB1, CHD4, CDK16, CAMK2A, BAX, COQ8B, CHRNB4, CNGA1, CNGB1, CNGB3, COL1A2, EZH2, CUL1, Dusp21, ALDOA, JAK2, SRPRB, AGO1, ARR5, CCA1, ERS1, FRK1, HSP17.7, HSP17.6A, MLO2, MYB34, RGA, tbx5a, CycA__P14785, GstO1, GstO2, Prx4, RfC4, MADS3]
+species: [human, ECOLI, ARATH, DICDI, DROME, mouse, SCHPO, rat, DANRE, ORYSJ, BACSU, IXOSC]
+genes: [CSGALNACT1, ARHGDIB, traB, PAPSS1, FLNC, SOCS3, NLRP3, AURKC, POFUT1, tagC, AHK2, GLN2, SYP121, BEH2, CYP71A12, statA, PARD6B, DLG3, GNAQ, JAK1, PPP3CA, AP2M1, Rbpj, EloC, Med, Septin1, Septin2, Septin4, ADAM17, ALDOB, spz, rl, ttv__Q9V730, rad21, ABCB7, ABL1, ACVR2A, CACNB2, CHRNB1, CDK1, BDKRB1, CHD4, CDK16, CAMK2A, BAX, COQ8B, CHRNB4, CNGA1, CNGB1, CNGB3, COL1A2, EZH2, CUL1, Dusp21, ALDOA, JAK2, SRPRB, AGO1, ARR5, CCA1, ERS1, FRK1, HSP17.7, HSP17.6A, MLO2, MYB34, RGA, tbx5a, CycA__P14785, GstO1, GstO2, Prx4, RfC4, MADS3, RXRA, IP6K1, BRCC3, PAK1, PPP3R1, ARRB2, BMP4, GSK3B, HIF1A, Ccnt1, RAC1, TNFAIP3, ROCK2, ACTN1, ARID5A, ARID5B, ATG16L2, SNAI1, ASF1B, CDC42BPB, ACTN2, ADCY6, ARRB1, APOE, ANK2, ATP10B, ATP2A2, CYTLG, ARF5, IAA12, divIVA]
 index_group: CROSS_CUTTING
 ---
 
@@ -466,6 +466,65 @@ The mixed-species structure check (citing entries that are exactly a PDB entry's
 was not built. The `evidence_code` label already catches SRPRB, since the mouse SRβ entry
 cites the paper, without a PDB lookup.
 
+## Evidence-code batch (2026-12-22)
+
+The 28 top-tier `evidence_code` leads named in the detector fixes ask a different question
+from the wrong-gene leads: the row's paper is cited by the same gene's UniProt entry in
+another species, so the question is which species' protein the experiment used. A fresh
+sweep had 44 such rows in the top tier; 10 already carried a source defect, leaving 34 rows
+in 16 genes (15 human, 1 mouse).
+
+| Gene | Row | Outcome |
+|---|---|---|
+| RXRA | IPI (ComplexPortal) | **Wrong evidence code** (`CONFIRMED`). The cached methods and PDB 3A9E pair human RARα with the mouse RXRα ligand-binding domain. ISS from P28700 is named as the corrected code; the request stays `CHECK`, because ComplexPortal annotated both the human and the mouse complex from this paper. |
+| IP6K1 | 2 IDA rows (UniProt) | **Probable wrong evidence code.** UniProt identifies the paper's clones as mouse InsP6K1 and human InsP6K2, and records human IP6K1's catalytic activity by similarity to the mouse protein. |
+| BRCC3 | 2 IDA rows (UniProt) | **Probable wrong evidence code.** The paper is a mouse NLRP3 knock-in study; the human entry gives the function by similarity, and only the mouse entry cites the paper. |
+| PAK1 | EXP (Reactome) | **Probable wrong evidence code.** The abstract's "alpha- and betaPAK" are rat Pak1 and Pak3. |
+| PPP3R1 | IPI (BHF-UCL) | **Probable wrong evidence code.** Calcineurin B came from a mouse cardiac library. The proteins are identical in sequence, so only the code is in question. |
+| ARRB2 | IDA (UniProt) | **Query** on the evidence code (`SUSPECTED`). The β-arrestin experiments are in hamster CHO cells and rat cardiomyocytes. |
+| AP2M1, BMP4, GSK3B, HIF1A, mouse/Ccnt1 | various | **Species correct.** HIF1A's ChIP and siRNA were in human cells, and MGI split Ccnt1's rows from its paper by species. |
+| RAC1 | SynGO rows | **Convention.** SynGO annotates the species studied and maps the annotation to the human ortholog, as it documents. |
+| TNFAIP3 | rows from PMID:11389905 | **Already withdrawn upstream.** QuickGO no longer has any rows from the paper; the local GOA copy is stale. |
+| ROCK2, PPP3CA, JAK1 | various | **Not recorded.** Their only signal is which UniProt entry cites the paper, which the 2026-11-16 ruling treats as a lead, not grounds for a query. |
+
+So of 16 genes: 5 probable or confirmed wrong evidence codes, 1 evidence-code query, and 10
+with no defect (8 rows recorded in all, every one `WRONG_EVIDENCE_CODE` / `CHECK`). No action
+changed: each claim is true of the human gene on other evidence, so the reasons only note that
+this row's paper used the ortholog.
+
+## Eighth lead review (2026-12-22)
+
+A fresh sweep on current main found 377 top-tier rows on 133 genes not yet checked. This
+batch took the next 20 by score (33 rows). A reviewer pass found two of the first draft's
+wrong-gene claims were ComplexPortal paralog-variant complexes, curated on purpose, and they
+were withdrawn or recast before merge.
+
+| Gene | Row | Outcome |
+|---|---|---|
+| ACTN1 | vinculin binding IPI (UniProt) | **Probable wrong gene.** The paper's "residues 731 to 760" peptide is ACTN4 numbering (ACTN1 carries the same 30 residues at 712–741, and its isoforms differ only from residue 761), and only ACTN4's entry cites the paper. Candidate O43707; the row stays ACCEPT because the peptide is identical in ACTN1. |
+| ARID5A | sequence-specific DNA binding IDA (NTNU_SB) | **Probable wrong gene.** The paper's ARID5 representative was MRF2 (ARID5B), and its Methods list no ARID5A construct (full text read). Candidate Q14865. |
+| ARID5B | negative regulation of transcription by Pol II IDA (NTNU_SB) | **Probable wrong gene.** UniProt cites the 1996 MRF paper on ARID5A (MRF-1), not on ARID5B; abstract only. Candidate Q03989. With ARID5A, this looks like a reciprocal swap of references between the paralogs, and both defects say so. |
+| ATG16L2 | Atg12-Atg5-Atg16 complex IPI (ComplexPortal) | **Query on the reference** (`WRONG_REFERENCE`, `SUSPECTED`, record CPX-354). The row projects ComplexPortal's own ATG16L2 complex, so the gene is right, but the cited structure paper is of ATG16L1 and never mentions ATG16L2. |
+| SNAI1 | pericentric heterochromatin IDA (UniProt) | **Query** on the evidence code (`SUSPECTED`). The abstract places the work in mouse, and UniProt made the same row on mouse Snai1. |
+| ASF1B, CDC42BPB, ACTN2, ADCY6, ARRB1, APOE, ANK2, ATP10B, ATP2A2, IXOSC/CYTLG, ARATH/ARF5, ARATH/CRY2, ARATH/IAA12, BACSU/divIVA | various | **False positives.** The paper names the gene by a short name (MRCK beta, AC6, ankyrinB), studies a set the resource annotated deliberately (IntAct two-hybrid matrices, ComplexPortal paralog-variant complexes such as the ASF1A/ASF1B importin pair CPX-26612/CPX-26613, reciprocal UniProt rows), or the "paralog" is a duplicate entry for the same locus (tick sialostatin L). |
+| DROME/ttv__Q9V730 | IMP | Already carries a `WRONG_REFERENCE` query; no change. |
+
+So of 20 genes: 3 probable wrong-gene annotations, 2 queries, 14 false positives, and 1
+already recorded.
+
+**ComplexPortal paralog variants.** ComplexPortal curates a separate complex for each
+paralog (CPX-354 for ATG16L2 beside CPX-200 for ATG16L1), and projects each to GO on the
+same day from the same paper. A same-day row on the paralog is then the signature of that
+practice, not a slip. The gene's own `DR ComplexPortal` line shows this before any paper is
+read, so the detector could down-weight leads whose row comes from a complex that names the
+gene.
+
+Across all nine batches (158 leads, each gene counted once under its most severe outcome; the
+three evidence-code genes already checked in earlier batches are not counted again): 21
+wrong-gene annotations, 10 wrong evidence codes, 8 wrong references, 24 queries pending full
+text, and 95 false positives or no change. No action was changed to REMOVE or MODIFY on an
+abstract alone.
+
 ## Limitations
 
 - **UniProt citation is incomplete.** An entry not citing a paper does not mean the
@@ -497,5 +556,5 @@ cites the paper, without a PDB lookup.
   cases as `WRONG_GENE_PRODUCT` source defects in the gene reviews.
 - Consider scoring IPI rows separately, or requiring that the abstract names a citing
   entry's gene.
-- Check the 28 top-tier `evidence_code` leads as their own batch, since they ask a
-  different question from the wrong-gene leads.
+- Down-weight leads whose row comes from a ComplexPortal complex that names the gene in
+  its own `DR ComplexPortal` line (see the eighth batch).
