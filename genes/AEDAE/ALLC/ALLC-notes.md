@@ -2,7 +2,7 @@
 
 ## Evidence for the reaction
 
-The Aedes study links expression to whole-animal conversion of ureides. [PMID:18182492] “Ae. aegypti express all three genes in this pathway, namely, urate oxidase, allantoinase, and allantoicase. The functional relevance of these genes in mosquitoes was shown by feeding allantoin or allantoic acid, which significantly increased unlabeled urea levels in the feces.”
+Female mosquitoes excreted more unlabeled urea after ureide feeding. This supports an inference that the fed ureides contributed to urea production. [PMID:18182492] “Ae. aegypti express all three genes in this pathway, namely, urate oxidase, allantoinase, and allantoicase. The functional relevance of these genes in mosquitoes was shown by feeding allantoin or allantoic acid, which significantly increased unlabeled urea levels in the feces.” The isotope tracer followed uric acid. [PMID:18182492] “More importantly, we found that [(15)N2]-uric acid can be metabolized to [(15)N]-urea and be excreted as nitrogenous waste through an uricolytic pathway.”
 
 Yeast allantoicase provides the reaction comparator. [PMID:15020593] “Allantoicase (EC 3.5.3.4) catalyzes the conversion of allantoate into ureidoglycolate and urea, one of the final steps in the degradation of purines to urea.” [PMID:15020593] “In this paper we describe the three-dimensional crystal structure of the yeast allantoicase determined at a resolution of 2.6 A by single anomalous diffraction.”
 

@@ -2,7 +2,7 @@
 
 ## Evidence for the reaction
 
-The mosquito transcript and feeding study place the two hydrolases in uricolysis. [PMID:18182492] “Ae. aegypti express all three genes in this pathway, namely, urate oxidase, allantoinase, and allantoicase. The functional relevance of these genes in mosquitoes was shown by feeding allantoin or allantoic acid, which significantly increased unlabeled urea levels in the feces.”
+Female mosquitoes excreted more unlabeled urea after ureide feeding. This supports an inference that the fed ureides contributed to urea production. [PMID:18182492] “Ae. aegypti express all three genes in this pathway, namely, urate oxidase, allantoinase, and allantoicase. The functional relevance of these genes in mosquitoes was shown by feeding allantoin or allantoic acid, which significantly increased unlabeled urea levels in the feces.” The isotope tracer followed uric acid. [PMID:18182492] “More importantly, we found that [(15)N2]-uric acid can be metabolized to [(15)N]-urea and be excreted as nitrogenous waste through an uricolytic pathway.”
 
 Native flea protein provides a separate insect comparison. [PMID:14871617] “The anti-allantoinase serum recognized two proteins in an adult flea soluble protein extract, one migrating at 56 kDa and the other at 53 kDa. The two proteins were separated by gel filtration chromatography and were both associated with allantoinase activity. The difference in size appeared to be due to a difference in glycosylation of the proteins. The 53 kDa protein was further purified to near homogeneity by affinity chromatography and retained allantoinase activity.”
 
@@ -14,7 +14,7 @@ The flea signal-sequence prediction limits transfer of its localization. [PMID:1
 
 ## Electronic annotation provenance
 
-The species record is A9XTM9 (EF676029, AAEL007653). The matching EC2GO line is in ALN-ec2go.txt, retrieved from https://current.geneontology.org/ontology/external2go/ec2go on 2026-12-27. The ARBA00087789 assignment is one source of the combined cyclic-amide row. The independent InterPro2GO mapping is IPR002195.
+The species record is A9XTM9 (EF676029, AAEL007653). The matching EC2GO line is in ALN-ec2go.txt, retrieved from https://current.geneontology.org/ontology/external2go/ec2go on 2026-12-27. The ARBA00087789 assignment is one source of the combined cyclic-amide row. The independent InterPro2GO mapping is IPR002195. The UniProt zinc cofactor statement for A9XTM9 is predicted solely by ARBA00001947 (ECO:0000256). Native mosquito metal occupancy remains unresolved. [ALN UniProt record](ALN-uniprot.txt)
 
 Run `python genes/AEDAE/ALN/ALN-bioinformatics/tree_placement.py .cache/panther_release/PANTHER19.0.sqlite` from the checkout to reproduce placement.txt. TreeGrafter uses the Anopheles leaf PTN000182381. The family root supports the MF and purine-process assignments. The pinned cytoplasm gain at PTN002462789 lies outside this leaf’s lineage. QuickGO exact-term queries for Q7QF02 on 2026-12-27 returned IBA for GO:0004038, GO:0006145 and GO:0005737, all with PTN000909483. The live and pinned cytoplasm records differ.
 
