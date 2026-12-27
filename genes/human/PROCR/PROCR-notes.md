@@ -12,8 +12,8 @@ coagulation."] It is a [UniProtKB:Q9UNN8 "SUBCELLULAR LOCATION: Membrane; Single
 membrane protein."] of the CD1/MHC class I fold.
 
 EPCR does two things with one binding site. It holds protein C by its Gla domain at the
-endothelial surface so that the thrombin–thrombomodulin complex can activate it, raising the
-rate several-fold — thrombomodulin redirects thrombin, EPCR positions the substrate. It then
+endothelial surface so that the thrombin–thrombomodulin complex can activate it, enhancing that activation (no magnitude is reported in the
+cached sources) — thrombomodulin redirects thrombin, EPCR positions the substrate. It then
 binds the activated protein C it helped make and presents it to PAR1, which switches that
 receptor's output from the pro-inflammatory response thrombin gives to a cytoprotective,
 barrier-stabilising one. That switch is the molecular basis of activated protein C's
