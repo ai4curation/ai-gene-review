@@ -244,11 +244,13 @@ sequence-substring test lived solely in the script's docstring.
 Why: an ad-hoc patch script applied the methods-note replacement to the file contents in
 memory, then failed the occurrence check on the second replacement because the file wrapped
 differently than assumed, and the `raise SystemExit` handling that failure fired before the
-write. A successful edit was discarded by an unrelated failure. The script was re-run with
-only the second replacement, and the commit message and the history record were written from
-what the edits were meant to do rather than from the file. The reviewer found it by reading
-the file; every validator passed, because nothing checks whether a record's `details` are
-true.
+write. A successful edit was discarded by an unrelated failure. The script was re-run with a
+pattern matching the file's actual wrapping and with only the second replacement -- that the
+pattern was corrected is derived, not recalled, since a replacement that has failed its
+occurrence check cannot succeed unchanged against the same file -- and the commit message and
+the history record were written from what the edits were meant to do rather than from the file.
+The reviewer found it by reading the file; every validator passed, because nothing checks
+whether a record's `details` are true.
 
 Fixed here: the methods note is added, so the tree now contains what the record claimed; the
 lead-in that read "Two observations follow." above three numbered observations now reads
