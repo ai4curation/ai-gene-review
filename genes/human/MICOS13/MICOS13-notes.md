@@ -33,3 +33,5 @@ The published MitoCoP workbook identifies Q5XKP0 in Table S1, protein group 7011
 ## Research provenance
 
 The provider run did not return a report. The literature assessment above was completed manually. The PANTHER review and its release-19 alignment table document the comparison to fly QIL1.
+
+The reference-level QuickGO search for human GO:0001401 annotations from PMID:26477565 returns 12 products: APOO, APOOL, CHCHD3, CHCHD6, HSPA9, IMMT, MICOS10, MICOS13, MTX1, MTX2, MTX3, SAMM50. These records show which proteins received the HDA assignment. The paper distinguishes three assemblies. [PMID:26477565, “We find three main forms of the complex: A) The MICOS complex, containing all the MICOS proteins, B) a membrane bridging subcomplex, containing in addition SAMM50, MTX2 and the previously uncharacterized MTX3, and C) the complete MIB complex containing in addition DNAJC11 and MTX1.”] [QuickGO reference query](https://www.ebi.ac.uk/QuickGO/services/annotation/search?reference=PMID%3A26477565&taxonId=9606&goId=GO%3A0001401&goUsage=exact)
