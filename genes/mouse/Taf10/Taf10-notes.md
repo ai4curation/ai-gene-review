@@ -1,0 +1,160 @@
+# Taf10 (Mus musculus, Q8K0H5) — curation notes
+
+## Why this gene was reviewed
+
+Prompted by the GO obsoletion request for `GO:0036285` SAGA complex assembly
+(go-ontology 31629), closed as *not planned*. Mouse `Taf10` carries one of the term's
+two experimental annotations; fly `Atxn7` carries the other (reviewed in
+`genes/DROME/Atxn7/`). The request asked MGI to reconsider the row and noted that
+removing it would also retire the Ensembl IEA and RGD ISO annotations projected from
+it. Reviewed de novo: 88 GOA rows plus one proposed row.
+
+How much is projected from this row: of the 82 GOA annotations to `GO:0036285`
+corpus-wide (QuickGO, 2026-12-27), 74 trace to this mouse IMP via Ensembl Compara or
+RGD and 6 to the fly IMP. Only the two IMPs are experimental.
+
+## What the gene is
+
+TAF10 is a small histone-fold protein shared between TFIID and SAGA
+[PMID:28893950 "Among the metazoan TAFs, TAF9, TAF10 and TAF12 are also shared by
+Spt-Ada-Gcn5-acetyl transferase (SAGA) complex"]. It has no catalytic activity; it is
+an interface
+[PMID:28893950 "TAF10 does not exhibit any enzymatic activity but serves as an
+interface allowing interaction with other TAFs"], dimerising through its histone fold
+[PMID:28893950 "TAF10 heterodimerizes with TAF3 or TAF8 within TFIID and with
+SUPT7L/ST65G within SAGA"]. The same pairings carry it into the nucleus, since it has
+no NLS of its own
+[PMID:28893950 "Nuclear import of TAF10 is absolutely dependent on heterodimerization
+with its partners since TAF10 does not have a nuclear localization signal (NLS)"].
+
+The TAF8 pairing happens co-translationally, with TAF10 as the active partner
+[PMID:30988355 "these results suggest that mature TAF10 binds to the polysome-bound
+nascent TAF8 protein, and that the respective N- (in TAF8) and C-terminal (in TAF10)
+HFDs are driving co-translational dimerization"], and TAF10 is needed for its partners
+to survive at all
+[PMID:39352809 "TAF10 depletion resulted in the loss of SUPT7L expression (Figure 2A),
+indicating that TAF10 is required for the stability of its two HFD partners, TAF8 and
+SUPT7L"].
+
+## The disputed row: GO:0036285 SAGA complex assembly (IMP, PMID:28893950)
+
+The row's own evidence is strong but of the shape the 2018 cleanup threads warned
+about (go-annotation 2213: "It doesn't mean that that subunit assembles it") — the
+complex is absent in the mutant
+[PMID:28893950 "In both mutant TRRAP (Fig. 3B) and SUPT3 (Fig. 3C) IP, we observed a
+dramatic reduction in the amount of SAGA subunits co-immunoprecipitated, clearly
+showing a defect in the assembly of SAGA."].
+
+The row is nevertheless kept (`ACCEPT`), for two reasons.
+
+**The closest curator precedent is about this gene family.** In go-annotation 3002,
+TAF annotations to `GO:0051123` were examined for three years and kept: pgaudet
+reported in Aug 2023, after discussion with colinlog, "we believe these annotations
+are OK", with the definitions of the term and its parents and siblings revised to
+match the papers (go-ontology 25954). That revision is checkable: `GO:0051123`'s
+definition was replaced on 2023-09-06 and now describes a complex that
+"self-assembles on gene promoter through the sequential recruitment of the general
+initiation factors that compose the preinitiation complex" — i.e. it names the
+factors being recruited, not only a mediator acting on them. Note the earlier views in
+the same thread pointed the other way (pgaudet, 2020: such subunits are "probably the
+target of the assembly, not the mediators (enablers)"; vanaukenk's chaperone-versus-
+subunit distinction), and the final comment does not say which test was applied.
+
+**TAF10 also satisfies the stricter reading**, on evidence outside this row: it
+engages the nascent TAF8 chain (a defined step in an ordered pathway) and its
+depletion abolishes SUPT7L, its histone-fold partner in the SAGA core octamer. The SAGA assembly defect has since been
+reproduced in mouse ESCs
+[PMID:39352809 "Immunoprecipitation coupled with mass spectrometry (IP-MS) using
+antibodies against SUPT20H, a core SAGA subunit, confirmed that SAGA is not assembled
+in the absence of TAF10 and/or SUPT7L"].
+
+Weak links, recorded in the row and in `suggested_experiments`: the co-translational
+demonstration is for TAF8 (so for TFIID), while for SUPT7L the evidence is loss of the
+partner rather than a measured recruitment step; and `GO:0036285` was *not* among the
+terms whose definitions were revised in 2023 — its definition dates from 2012 and
+still requires a SAGA complex containing Spt8 or a homolog, which animals lack. A
+histone-fold interface mutant that is still imported would settle the first; the
+second is raised as an ontology question.
+
+**Why the two genes are judged differently.** Fly Atxn7's row is marked over-annotated
+and this one is accepted. The difference is not the strength of the evidence but its
+shape: in the fly, SAGA forms and one module detaches (tethering); in the mouse, the
+subunit acts on the synthesis and stability of other subunits (assembly). The fly case
+resembles exo84 in go-annotation 2149, whose row the curators removed; the mouse case
+resembles the TAFs in go-annotation 3002, whose rows they kept.
+
+## Other GO positions applied
+
+The proposed Consortium Decision Records (PC-7, PC-11, PC-12) are draft, LLM-derived
+syntheses on a demonstration site: useful pointers to the primary threads, not
+authoritative, and not language any curator wrote. Where they are cited in this review
+the underlying consortium decision is cited with them.
+
+- **Assembly** — the threads above.
+- **Oligomeric state** (GO's 2019 scope decision, go-annotation 2521; per-evidence-code
+  handling worked out in go-annotation 2682; restated as PC-12): an earlier draft of
+  this review proposed `GO:0046982` protein heterodimerization activity as a `NEW`
+  row. Withdrawn, because capturing stoichiometry of protein interactions is outside
+  GO's scope by that decision, even though `GO:0046982` is still live. `GO:0030674` protein-macromolecule adaptor activity is proposed
+  instead, which records the bridging without asserting a stoichiometric state. The
+  existing `GO:0042802` identical protein binding rows are `KEEP_AS_NON_CORE`, per
+  the go-annotation 2682 per-evidence-code handling for an IPI-sourced
+  self-association whose function does not depend on it.
+- **Subunit MFs** (2020 Complex Working Group: adaptors and structural subunits get
+  their own MF terms rather than `contributes_to` the complex's activity; restated as
+  PC-7): the `GO:0004402` histone acetyltransferase rows are
+  over-annotated — nothing puts TAF10 in the acetyl-transfer chemistry. The
+  `GO:0016251` general-initiation-factor rows are kept, because TAF10's own part *is*
+  in the mechanism that term names: SETD7 methylation raises its Pol II affinity
+  [PMID:15099517 "Methylated TAF10 has an increased affinity for RNA polymerase II,
+  pointing to a direct role of this modification in preinitiation complex
+  formation."], and its depletion costs Pol II pausing
+  [PMID:39352809 "These partial complexes support TBP recruitment at promoters and
+  nascent Pol II transcription at most genes early after depletion, but importantly,
+  TAF10 is necessary for efficient Pol II pausing."].
+
+## Phenotype rows: three downgrades
+
+The conditional-knockout rows from PMID:28893950 are mostly kept as non-core
+(pleiotropic loss of a general factor), but three do not survive their own source:
+
+- **`GO:0001756` somitogenesis** — the paper's title says the complexes are
+  *dispensable* for early somitogenesis, and the quantitative result is
+  [PMID:28893950 "Although no significant statistical differences could be detected,
+  mutant embryos tend to have half a somite less than the other genotypes."], with
+  segmentation markers unaffected. Marked over-annotated.
+- **`GO:0001892` embryonic placenta development** and **`GO:1905069` allantois
+  development** — the only statement in the source is
+  [PMID:28893950 "and a degeneration of the allantois and placenta (data not shown)"].
+  No figure, markers or counts. Marked over-annotated, with an experiment suggested to
+  settle it either way.
+- `GO:0006915` apoptotic process is also over-annotated: death of cells deprived of an
+  essential general factor is a consequence, not participation.
+
+## Rows that could not be fully checked
+
+PMID:18722179 (Tatarakis 2008, the liver conditional knockout) is abstract-only in the
+cache and the publisher refused retrieval, so the `GO:0003677` DNA binding IDA could
+not be traced to its assay. It is `MODIFY`ed to `GO:1990841` promoter-specific
+chromatin binding — the term the gene already carries by IDA and IBA, and the one a
+promoter-occupancy assay supports — rather than removed, because the curator read a
+full text this review has not seen.
+
+`GO:0030331` is obsolete (QuickGO; `consider` `GO:0016922`). The two projected rows are
+removed rather than repointed: the underlying human finding is a single 1994
+co-purification with the oestrogen receptor AF-2 region, and repointing across species
+from it is MGI's call, raised as a question.
+
+## Phylogeny
+
+`just phylo mouse Taf10` was run before judging the five IBA rows
+(`Taf10-phylo.yaml`): the PAINT node is the family root at Eukaryota (115 leaves, 90
+species), mouse Taf10 lies inside the clade the seeds span, and for the Pol II
+initiation row Taf10 is itself a seed. No IBA row is overruled.
+`just paint-losses mouse Taf10` reports no IRD or IKR on the lineage.
+
+## Deep research
+
+`just deep-research-openscientist` failed (HTTP 403 from the provider). No provider
+file was written and none was fabricated. MGI has no hand-written gene description to
+fetch (`just mod-description-deep-research` skips mouse by design).
