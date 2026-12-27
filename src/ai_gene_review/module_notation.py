@@ -29,7 +29,7 @@ from typing import Any, Iterator, Optional
 
 import yaml
 
-from ai_gene_review.render_modules import as_list
+from ai_gene_review.yaml_utils import as_list
 
 
 # Connection types that represent regulation (the layer GO cannot express).
