@@ -21,3 +21,9 @@ HPA064013 stains mitochondria in three human cell lines. MitoCoP identifies Q8WW
 ## Evidence limits
 
 The original primary study is abstract-only in the publication cache. The gene review records focused requests for the precursor constructs, an insertion-specific endpoint and the two calcium measurements. The requested research provider was unavailable; this literature review uses the cached publications and identifies database attributions explicitly.
+
+## EMRE precursor stabilization
+
+Reactome attributes the protective effect to precursor binding. “The binding stabilizes SMDT1 perhaps by preventing backsliding of SMDT1 into the intermembrane space (Konig et al. 2016).” The UniProt FUNCTION record identifies YME1L1 as the protease. Both sources cite the same primary study. The abstract distinguishes precursor biogenesis from turnover of unassembled EMRE. [Reactome R-HSA-8949661](https://reactome.org/content/detail/R-HSA-8949661) · [UniProt Q8WWC4](https://www.uniprot.org/uniprotkb/Q8WWC4/entry) · [PMID:27642048](https://pubmed.ncbi.nlm.nih.gov/27642048/)
+
+Figures 3F–I of König et al. were checked for the pre-review response. Their figure-level results await a verified primary excerpt in the repository. The protein stabilization annotation uses the traceable human Reactome statement. The location inference draws separately on human m-AAA partner proteomics, matrix localization and the accession-matched Reactome participant chain.
