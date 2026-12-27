@@ -31,3 +31,11 @@ PTHR20883:SF51 | 22 reference leaves | AN333 | CIOIN|Ensembl=ENSCING00000013799.
 PTHR20883:SF52 | 7 reference leaves | AN46 | XENLA|Gene=phyhdla.1.L|UniProtKB=M5AWG6
 
 PTHR20883:SF53 | 3 reference leaves | AN56 | XENLA|Gene=phyhd1.S|UniProtKB=A0A1L8F1I1
+
+## PANTHER model match for fungal NvfE
+
+InterPro protein match, 2026-12-27. The accession is absent from the 210 leaves of the PANTHER 19 reference tree examined above.
+
+A0A2I1BSW6 | PTHR20883:SF15 | model PTHR20883:SF15 | residues 44–295 | score 1.2e-09
+
+Source: https://www.ebi.ac.uk/interpro/api/entry/panther/protein/uniprot/A0A2I1BSW6/
