@@ -85,7 +85,6 @@ def _():
 
 
 
-
     @dataclass(frozen=True)
     class Atom:
         """A leaf step: a participant gene whose truth value comes from an oracle."""
