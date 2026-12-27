@@ -1,0 +1,16 @@
+# APE1 in P. falciparum 3D7
+
+O97240 (PF3D7_0305600) is the ExoIII-family comparator for the existing P. berghei APE1 review. PfApn1 is the separate endonuclease IV homolog. The primary abstract identifies the assayed protein but does not name the assay strain or construct.
+
+- **Protein and compartment.** PMID:33743509 — “We explored the targeting and biochemical properties of the ExoIII homolog PfApe1.” PMID:33743509 — “PfApe1 localized in the mitochondrion and exhibited AP-site cleavage, 3'-5' exonuclease, 3'-phosphatase, nucleotide incision repair (NIR) and RNA cleavage activities indicating a wider functional role than PfApn1.” The knockout phenotype is outside the species scope of this gene review.
+- **Two incision reactions.** PMID:33743509 — “Unlike APE1, where AP-site cleavage and NIR activities could be mutually exclusive based on pH and Mg2+ ion concentration, PfApe1 was optimally active under similar conditions suggesting that it can function both as an AP-endonuclease in BER and directly cleave damaged bases in NIR under similar physiological conditions.” GO:0006289 requires excision of a damage-containing oligonucleotide. The reported NIR reaction is direct incision at damaged bases.
+- **DNA termini and RNA.** PMID:33743509 — “PfApe1 localized in the mitochondrion and exhibited AP-site cleavage, 3'-5' exonuclease, 3'-phosphatase, nucleotide incision repair (NIR) and RNA cleavage activities indicating a wider functional role than PfApn1.” The PfApe1 UniProt function comment identifies terminal phosphates on duplex DNA and a recessed RNA–DNA hybrid as substrates. The phosphate reaction supports GO:0046403. The native role of hybrid cleavage and the products needed to interpret GO:0004532 are separate questions.
+- **Sequence-based assignments.** PMID:12368867 — “During annotation, we assign Gene Ontology terms to the predicted gene products, and observe clustering of some malaria-specific terms to specific chromosomes.” Neither GeneDB ISS row records a donor. They are distinct from the later direct biochemical evidence.
+
+## PAINT
+
+PANTHER 19.0 places O97240 at PTN001100823 in PTHR22748:SF6. The four activity and process gains are at PTN000507731. The target itself is a seed for each. The nuclear gain at PTN001862989 spans both descendant branches. APE1-phylo.yaml records the ortholog and paralog relationships for each donor. APE1-paint.tsv contains the release header and columns 1–8 of IBD.gaf (2026-08-28) selected by the lineage nodes in that file. Candidate PAINT requests are to check nuclear-location transfer to the mitochondrial Plasmodium branch and to check the parasite IDA seed for GO:0008081 against the terminal phosphate assay. No request has been filed.
+
+## Source availability
+
+The tracked publications are abstract records. Substrate details from CC:FUNCTION are explicitly attributed to UniProt. The Perplexity deep-research recipe reported that the provider was unavailable.
