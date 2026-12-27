@@ -21,11 +21,16 @@ exocytosis, endosomal and lysosomal dynamics, raft organisation, plasma-membrane
 The second core function is the one this batch cares about: with S100A10 as an obligate
 partner, the heterotetramer reaches the outer face of the plasma membrane and binds
 plasminogen and tPA through their kringle lysine-binding sites, accelerating plasmin
-generation on the endothelium. `GO:1990665` AnxA2-p11 complex (IDA) is the structural
+generation on the endothelium. The two subunits do different halves of this. The paper behind the
+IDA row compared them directly [PMID:9836589 "about 46-fold compared to an approximate stimulation of 2-fold by the recombinant p36 subunit and 77-fold by recombinant AIIt"],
+and concluded [PMID:9836589 "These results, therefore, suggest that the C-terminal lysine residues of the p11 subunit bind plasminogen and participate in the stimulation of t-PA-dependent activation of plasminogen by AIIt"].
+So p11's C-terminal lysines bind the kringles, while annexin A2 supplies the calcium-dependent
+phospholipid binding that anchors the complex at the surface - which is why the tetramer (77-fold)
+exceeds p11 alone (46-fold) and why this gene's own contribution measures at about 2-fold. `GO:1990665` AnxA2-p11 complex (IDA) is the structural
 statement of this, and `GO:0010756` positive regulation of plasminogen activation (IDA, IBA)
 the functional one.
 
-**The caveat, stated rather than glossed:** UniProt grades this role as inferred.
+**The caveat, stated rather than glossed:** UniProt grades this role as inferred, and that was the only evidential caveat recorded here while the measuring paper above was unread.
 [UniProtKB:P07355 "Required for endothelial cell surface plasmin generation and may support
 fibrinolytic surveillance and neoangiogenesis (By similarity)."] carries `ECO:0000250`, by
 similarity to the bovine/mouse protein — so the curated text and the human IDA row rest on
@@ -163,3 +168,5 @@ the project treats as an unvetted prediction — and `GO:0002091` negative regul
 receptor internalization is a descendant of it (checked) and is kept here, as is
 `GO:0001921` on the same trafficking axis. Marked `TOO_GENERAL`: not wrong, but adding
 nothing once the specific rows are present.
+
+**A correction to this file (2026-12-27).** An earlier version of the second-core-function paragraph gave the kringle binding without saying which subunit does it, and cited nothing for it; the review's description, core function and row reasons credited the binding to annexin A2 itself. PMID:9836589, the IDA row's own reference, attributes it to the p11 subunit and measures this gene's contribution at about 2-fold against p11's 46-fold. The paragraph above now carries that comparison and the citation. The annotation is unchanged: the tetramer exceeds p11 alone, and this subunit supplies the membrane anchoring that makes the activity a cell-surface one.
