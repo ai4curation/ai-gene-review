@@ -175,3 +175,44 @@ evidence**, inverting the bar CLAUDE.md sets for `NEW` (the participation test, 
 comparator check, "use this conservatively"). And the warning in question fires *by
 construction* for every entry whose GOA file is header-only — a signal that cannot do
 otherwise across a whole class of entry is not evidence of a defect in any member of it.
+
+## PR #10447 review follow-up, 2026-12-27
+
+`ai4c-reviewer[bot]` requested changes on one point, and it was right on a rule I had
+got wrong — twice, with the coordinating session agreeing both times.
+
+**I read "append-only" too broadly.** I took it to mean a published history record is
+never rewritten, so a false statement in one is remedied only by a new record.
+`docs/history.md` § *Correcting a record's prose* says otherwise, and draws the line on
+exactly this case: prose that was **accurate when written and later superseded** is
+appended to, but prose that was **never true** — "a miscount, a wrong identifier" — is
+**corrected in place**, because appending "would leave a falsehood in the chain and add a
+correction the reader has to find". Its worked example is the same shape as mine: a
+spot-check recorded as "53 entries" when it always had 52.
+
+CLAUDE.md's own wording is in fact narrower than my reading of it — "never rewrite an
+existing record's `target.slug`/`target.path`" — and it points at `docs/history.md`, which
+I did not open. I reasoned from a plausible general principle instead of reading the
+referenced document, and the principle happened to be wrong at exactly the point that
+mattered. The coordinating session and I then reinforced each other's reading, which is
+how it survived two rounds.
+
+So `history/genes/POPTR/ycf4/2026-12-26T011821Z-claude-code-de9e54.yaml` is now corrected
+in place, with the reason the error arose kept in the corrected text so the figures are
+not "corrected" back — as that section instructs. `target.slug` and `target.path` are
+untouched.
+
+Also taken from the same review:
+
+- **The PMID is now in the reason.** The qualifier argument ended on "one shared 2003 TAS"
+  with the identifier only in the history record, making it the single claim in a passage
+  rewritten for checkability that a reader could not check. It now names PMID:14645254.
+- **The residual-group characterisation is sharper.** "Rather than dedicated assembly
+  factors" was doing the argument's work, and NIFU3/NFU3 is awkward under it — a plastid
+  Fe-S scaffold delivering clusters to the PSI acceptor side could fairly be called a
+  dedicated PSI maturation factor. The distinction actually meant is narrower, so the text
+  now says none of them *holds nascent reaction-centre subunits*, and names what they do
+  instead (proteolysis, RNA processing, cofactor delivery). That is the reviewer's
+  formulation and it is better than mine.
+- **`links.prs`** on all three new records now lists the PR delivering the correction
+  alongside the one being corrected.
