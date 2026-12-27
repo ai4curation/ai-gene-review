@@ -15,7 +15,7 @@ TARGET = "AssayEvidenceCollection"
 CATALOG = ROOT / "projects" / "ASSAY_TO_FUNCTION" / "readout_catalog.yaml"
 
 #: ECO ids used in the examples, with labels as returned by OLS for the ECO
-#: ontology on 2026-12-22:
+#: ontology when first looked up on 2026-12-22, and re-queried on 2026-12-25:
 #:   https://www.ebi.ac.uk/ols4/ontologies/eco/classes?obo_id=ECO:0000004
 #:   https://www.ebi.ac.uk/ols4/ontologies/eco/classes?obo_id=ECO:0000007
 #:   https://www.ebi.ac.uk/ols4/ontologies/eco/classes?obo_id=ECO:0000112
@@ -101,17 +101,54 @@ def test_catalog_axis_values_map_to_one_permissible_value():
                 assert str(entry[axis]).upper() in values, (name, axis, entry[axis])
 
 
+def _open_arm_violations(record: dict) -> list[str]:
+    """Claim ids marked NOT_SUPPORTED although an unseen arm could change them."""
+    if record["perturbation_coverage"] != "AS_STATED":
+        return []
+    claims = record.get("claims", [])
+    bad = []
+    for arm in record["unseen_arms_considered"]:
+        if not arm["could_change_verdict"]:
+            continue
+        scope = set(arm.get("affects_claims", []))
+        for claim in claims:
+            hit = not scope or claim.get("id") in scope
+            if hit and claim["verdict"] == "NOT_SUPPORTED":
+                bad.append(claim.get("id", claim["claim"]))
+    return sorted(set(bad))
+
+
 def test_abstract_only_not_supported_needs_no_verdict_changing_unseen_arm():
     for record in _live_records():
-        if record["perturbation_coverage"] != "AS_STATED":
-            continue
-        open_arms = [
-            arm for arm in record.get("unseen_arms_considered", [])
-            if arm["could_change_verdict"]
-        ]
-        if open_arms:
-            verdicts = {c["verdict"] for c in record.get("claims", [])}
-            assert "NOT_SUPPORTED" not in verdicts, record["id"]
+        assert not _open_arm_violations(record), record["id"]
+
+
+def test_unseen_arm_rule_catches_a_violation():
+    record = _examples()["records"][0]
+    record["claims"][3]["verdict"] = "NOT_SUPPORTED"
+    assert _open_arm_violations(record) == ["casp3-cleaves-parp1"]
+
+
+def test_unseen_arm_scope_spares_claims_it_cannot_touch():
+    record = _examples()["records"][0]
+    record["unseen_arms_considered"] = [
+        arm for arm in record["unseen_arms_considered"] if arm["kind"] == "INHIBITOR"
+    ]
+    record["claims"][3]["verdict"] = "NOT_SUPPORTED"
+    assert _open_arm_violations(record) == []
+
+
+def test_affects_claims_names_existing_claims():
+    for record in _live_records():
+        ids = {c.get("id") for c in record.get("claims", [])}
+        for arm in record.get("unseen_arms_considered", []):
+            assert set(arm.get("affects_claims", [])) <= ids, (record["id"], arm)
+
+
+def test_as_stated_record_must_list_unseen_arms():
+    data = _examples()
+    del data["records"][0]["unseen_arms_considered"]
+    assert validate(data, SCHEMA, TARGET).results
 
 
 def test_eco_ids_keep_their_looked_up_labels():
