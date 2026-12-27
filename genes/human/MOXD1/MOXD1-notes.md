@@ -1,0 +1,42 @@
+# Human MOXD1 (Q6UVY6)
+
+## Does MOXD1 convert dopamine to noradrenaline?
+
+There is no demonstrated turnover of dopamine to noradrenaline by human MOXD1. The GO:0004500 reaction is L-ascorbate + dopamine + O₂ → (R)-noradrenaline + dehydroascorbate + H₂O. Two MOX experiments bear on that assignment.
+
+| Study | Protein and readout | What the experiment establishes |
+|---|---|---|
+| Chambers et al., 1998, discussion §4.1 | In-vitro transcription and translation of the original human MOX cDNA, now Q6UVY6-2. The authors report it was “inactive in a DBH activity assay (data not shown)”. | A negative result for the short isoform in that preparation. The cited DBH method uses tyramine. Chambers do not specify the assay format, demonstrate that the preparation contained folded, copper-loaded enzyme, or report a dopamine-to-noradrenaline measurement. The experiment did not test the predominant long human isoform. [PMID:9751809](https://pure.rug.nl/ws/files/14699260/1998GeneChambers.pdf#page=9) · [PMID:8546710](https://doi.org/10.1042/bj3130057) |
+| Xin et al., 2004, Methods and Discussion | Full-length **mouse** Moxd1 cloned from brain cDNA. The authors attempted to measure “consumption of ascorbate using subcellular (P2) fractions” from control and MOX-transfected cells. Secreted PAM-3 gave a measurable positive control. | In the crude MOX fraction, conditions that stabilized low ascorbate were incompatible with supplying copper. The assay was inconclusive, and the paper reports no measurement of noradrenaline. Its human experiments assessed transcripts and splice forms. [PMID:15337741](https://doi.org/10.1074/jbc.M407486200) |
+
+The conserved five His and one Met copper ligands support a prediction of ascorbate-dependent monooxygenation. They do not identify an organic substrate. The substrate-contact positions corresponding to PHM Arg240 and Asn316 contain hydrophobic leucines in MOX. This motivated the proposed hydrophobic substrate, which remains unidentified. [PMID:9751809, “all of the peptidyl ligands to the active site copper atoms”] [PMID:15337741, Table II and Discussion] [PMID:28396628, “the substrate of MOXD1 has not been identified”]
+
+Barral et al. called MOXD1 “implicated in the biosynthesis of norepinephrine” in a genetic association study. They did not measure MOXD1 activity. Congenital DBH deficiency provides indirect physiological evidence that MOXD1 cannot substantially compensate for DBH in catecholamine synthesis: noradrenaline and adrenaline were undetectable in three sampled fluids in one patient. MOXD1 expression and activity were not measured in that patient. The mesenchymal expression pattern in human neuroblastoma is also contextual evidence, not a substrate assay. [PMID:25317765] [PMID:2880016, “Noradrenaline and adrenaline were undetectable in plasma, urine, and cerebrospinal fluid”] [PMID:38905335, “restricted to mesenchymal neuroblastoma cells”]
+
+## Localization, expression and other functions
+
+- Xin et al. established that the major human transcript includes the signal sequence missing from the original clone. The **mouse** tissue survey found the highest expression in salivary gland and ovary (Fig. 2). The human panel detected strong signal in adult and fetal brain and spinal cord (Fig. 4). Chambers et al. reported human kidney, lung and adrenal expression and induction at replicative senescence in some fibroblast strains. [PMID:15337741] [PMID:9751809, “highest in the kidney, lung, and adrenal gland”]
+- In pEAK RAPID and granule-bearing AtT-20 cells, transfected **mouse** MOX was ER-associated. It remained membrane-associated after carbonate wash, was glycosylated, formed oligomers and was undetectable in spent medium. Rat DBM and PAM constructs were comparators. The human ER membrane inference is strongest for the major long isoform. UniProt annotates the compartment and type I topology by similarity. CACAO used Fig. 6B for human IDA, but the experimental protein in that figure was mouse Moxd1 (UniProtKB:Q9CXI3). [PMID:15337741, Figs. 5–8] [UniProtKB:Q6UVY6, CC SUBCELLULAR LOCATION]
+- Chick DBHR marked prospective neural crest, and mouse Moxd1 marked sexually dimorphic brain nuclei. In human glioblastoma cells knockdown induced ER stress and apoptosis, and co-immunoprecipitation recovered β3GnT2. Neuroblastoma models supported a lineage-restricted tumour suppressor role. None identified a hydroxylation product. [PMID:11397006, “early marker for prospective neural crest”] [PMID:28396628] [PMID:35393406] [PMID:38905335]
+- Li et al. studied human liver expression and tested mechanism in hepatocytes and mouse models. After lipid challenge, fractionation showed a larger cytosolic MOXD1 pool. Loss of Moxd1 reduced the endogenous ACOX1–PEX5 association. Rescue with wild-type mouse MOXD1 restored peroxisomal targeting of ACOX1 more effectively than an ACOX1-binding mutant. This supports a cargo-recruitment role under those conditions. The route from the ER to the cytosolic pool, the contribution of monooxygenase chemistry, and import by endogenous human MOXD1 remain open. The human expression data and co-IP in transfected 293T cells do not resolve those questions. No NEW human transport, lipid oxidation, or peroxisome location row is proposed. [PMID:42167911, “promoting ACOX1 trafficking to peroxisomes”; publisher full text, Figs. 5–7]
+
+## Decisions on the 15 GOA rows
+
+| Term (rows) | Decision | Evidence |
+|---|---|---|
+| GO:0016715 (IBA, IEA) | ACCEPT as predicted | The PANTHER family root PTN000016519 and the human copper monooxygenase domains support the reaction class. The DBH-specific node PTN000016522 is outside the MOXD1 lineage. |
+| GO:0004497 (IEA) | MODIFY to GO:0016715 | QuickGO lists GO:0004497 among the is_a/part_of ancestors of GO:0016715. Both signatures on this very row, IPR000323 and IPR036939, also map to the more specific term in the committed InterPro2GO mapping. |
+| GO:0003824 (IEA) | TOO_GENERAL | The PHM/PNGase F fold alone does not resolve chemistry. GO:0016715 entails catalytic activity. |
+| GO:0004500 (IEA) | REMOVE | IPR000945 includes DBH and MOXD paralogs. A DBH-family match cannot establish dopamine specificity. |
+| GO:0005507 (IEA) | KEEP_AS_NON_CORE | The copper-binding sites are conserved and fit cofactor coordination. |
+| GO:0005789 (IDA, IEA) | ACCEPT location; correct IDA provenance | Mouse localization and the human sequence support the compartment. Use ISO with mouse Moxd1 on the human row. |
+| GO:0005576 and GO:0030667 (IBA) | REMOVE | The DBH seed clade for both locations excludes MOXD1. The mouse ortholog is retained in the ER even in cells that contain secretory granules. Neither row has evidence that MOXD1 acts in the specified compartment. |
+| GO:0005515 (five IPI rows) | REMOVE generic term | GLRX3 was recovered in the interaction mapping/perturbation studies; GPAA1 in BioPlex co-complex studies. Each partner is retained in the row. None establishes a specific molecular activity for MOXD1. |
+
+The relevant PANTHER 19.0 records are the gene's phylo file and the PTHR10157 PAINT table. The InterPro mappings are in rules/arba/_interpro2go.txt. The five interaction references are PMID:25416956, PMID:28514442, PMID:29892012, PMID:32296183 and PMID:33961781.
+
+## Research provenance, 2026-12-27
+
+The initial manual search recorded 47 PubMed results for MOXD1 and 24 for (MOXD1 OR "monooxygenase X" OR DBHR OR "dopamine beta-hydroxylase related") AND (activity OR substrate OR enzymatic OR dopamine). The draft recorded Falcon 403, Perplexity 401 (quota), OpenAI 404 (model unavailable), Cyberian 500 and a Claude Code provider exit of 1. A fresh Falcon attempt returned 403 (authentication), and its perplexity-lite fallback returned 401 (quota). Neither produced a provider research file.
+
+The follow-up checked the Chambers and Xin full texts, the cited DBH assay method, the liver study, the cached primary sources, the term hierarchy and the tree. Full-text-only evidence for the two MOX experiments is in supporting_text_fulltext in the review. The draft missed the 1998 human assay, left the 2004 experimental species unspecified, used the mouse tissue ranking without identifying the species, treated the DBH-deficiency result as a direct exclusion, called all partner screens binary and missed the GO:0004497 ancestor relationship. The liver paper also provides experimental evidence for a stress-associated change in subcellular distribution.
