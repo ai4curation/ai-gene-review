@@ -72,6 +72,35 @@ only for a subunit shown to recruit, nucleate or position other parts). It is a 
 LLM-derived synthesis on a demonstration site, not authoritative and not language any
 curator wrote; it is a useful statement of the reading followed here, nothing more.
 
+## The yeast orthologue: the strongest argument against the call above
+
+Raised by this PR's automated review, and it is a fair hit. SGD annotates
+*S. cerevisiae* `SGF73` — fly Atxn7's orthologue — to `GO:0065003`
+protein-containing complex assembly by IMP, from
+[PMID:19226466 "We demonstrate that Sgf73 is required to recruit the histone
+deubiquitination module into both SAGA and the related SliK(SALSA) complex, and to
+maintain levels of histone ubiquitination, which is necessary for regulation of
+transcription at a number of genes."]. That is the same job this review calls
+tethering, in the orthologue, carrying the term.
+
+Two things separate the rows, and the first is the one that does the work:
+
+1. **The yeast paper did the experiment the fly paper did not.** Sgf73 supplied in
+   trans incorporates into the complex and pulls the module back in
+   [PMID:19226466 "Highlighted rows indicate the proteins that are recruited back
+   into the complex after the addition of Sgf73."]. That is a recruitment result, not
+   a composition change in a deletion, and recruitment is exactly what the permissive
+   reading asks for.
+2. **In the fly the module is released intact and active**, with Non-stop and Gcn5 at
+   normal levels, so the mutant shows loss of a maintained association rather than
+   failure of incorporation.
+
+The second of those — maintaining an association versus incorporating a module — is
+this review's own added premise. It is not drawn by the test quoted above, and a
+curator could reasonably reject it. **If an add-back in flies showed the module
+recruited on restoring Atxn7, this verdict should change**; that experiment is now in
+`suggested_experiments`, and the question is put to FlyBase in `suggested_questions`.
+
 ## What replaces it
 
 The molecular function behind the tether had no GO row at all: the gene carried an
@@ -95,6 +124,13 @@ activity. A bare-function `ND` for the fly orthologue is out of step with the fa
   `MODIFY`ed to the Pol II term, matching the human ATXN7 and ENY2 reviews here.
 - No IBA rows: `just phylo DROME Atxn7` reports none, and `just paint-losses` reports
   no IRD/IKR on the lineage.
+- `core_functions.locations` names `GO:0005634` nucleus, not `GO:0005700` polytene
+  chromosome. Polytene chromosomes are the amplified larval structure the protein was
+  imaged on, not the compartment the adaptor activity is restricted to; the specific
+  term stays on its own annotation row. (Changed in response to the PR review.)
+- The `GO:0036285` definition problem is recorded as a structured
+  `proposed_ontology_changes` entry in the sibling `genes/mouse/Taf10` review, which
+  lists this file under `affected_annotations`, rather than being duplicated here.
 
 ## Deep research
 

@@ -131,6 +131,46 @@ The conditional-knockout rows from PMID:28893950 are mostly kept as non-core
 - `GO:0006915` apoptotic process is also over-annotated: death of cells deprived of an
   essential general factor is a consequence, not participation.
 
+## Identical protein binding: corrected after review
+
+The two `GO:0042802` rows were briefly `KEEP_AS_NON_CORE`, on the reading that the
+go-annotation 2682 per-evidence-code handling (restated as PC-12) puts an IPI
+self-association row there. That was wrong, and this PR's automated review caught it:
+the handling says what to do with a row *that shows* self-association, not that this
+row is one. Neither supporting quote showed a homodimer — one was the oestrogen-receptor
+interaction, the other says TAF10 heterodimerises with TAF3, TAF8 or SUPT7L.
+
+Both rows are now `UNDECIDED` with a `full_text_request` against PMID:7923369. What
+*is* true, and is recorded in the reason, is that the human source row carries TAF10's
+own accession in WITH/FROM, which is how GOA records a self-interaction — so the row is
+formally a self-association row whose underlying assay cannot be seen from here. If the
+full text assays none, the right outcome is a `WRONG_REFERENCE` query to MGI and
+UniProt, not a silent removal.
+
+This is a case where leaning on a synthesised rule produced a worse answer than the
+primary evidence did, which is the hazard the drafts' own status warns about.
+
+## The GO:0036285 definition, recorded for filing
+
+The term's definition dates from 2012-07-18 and still reads, verbatim from QuickGO on
+2026-12-27:
+
+> The aggregation, arrangement and bonding together of a set of components to form a
+> SAGA complex, a SAGA-type histone acetyltransferase complex that contains Spt8 (in
+> budding yeast) or a homolog thereof.
+
+Animals have no Spt8 orthologue, so read literally the term cannot apply to either of
+its two experimental annotations, nor to the 80 rows projected from them. The clause
+was inherited from when `GO:0000124` was itself defined by Spt8 content; that parent now
+mentions Spt8 only as what separates budding-yeast SAGA from SLIK. The child should
+follow the parent.
+
+This now has a durable home as a `proposed_ontology_changes` entry
+(`NODE_TEXT_DEFINITION_CHANGE`, `SELF_PROPOSED`, `request_status: NOT_FILED`,
+`confidence: PROBABLE`) with both gene reviews under `affected_annotations`, so
+`just export-ontology-changes` can emit the request. **A curator should confirm the
+definition text before filing** — it is quoted here from one QuickGO lookup.
+
 ## Rows that could not be fully checked
 
 PMID:18722179 (Tatarakis 2008, the liver conditional knockout) is abstract-only in the
