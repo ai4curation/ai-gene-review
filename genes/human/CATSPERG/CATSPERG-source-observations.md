@@ -84,3 +84,9 @@ R-HSA-2534354 CATSPERG [plasma membrane] Homo sapiens
 Pore-forming subunit of the CatSper complex, a sperm-specific voltage-gated calcium channel that plays a central role in calcium-dependent physiological responses essential for successful fertilization, such as sperm hyperactivation, acrosome reaction and chemotaxis towards the oocyte.
 
 Experimental references for this field: PMID:21412338 and PMID:21412339.
+
+## QuickGO ancestry of sperm capacitation
+
+[QuickGO paths, 27 December 2026](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO%3A0048240/paths/GO%3A0007283?relations=is_a,part_of)
+
+GO:0048240 part_of GO:0007286 part_of GO:0048515 part_of GO:0007283
