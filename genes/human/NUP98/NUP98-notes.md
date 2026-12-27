@@ -133,6 +133,18 @@ which is chain 881–1817; and UniProt isoform **P52948-5** is neither, being a 
 variant named Nup196/ADIR2. Which correction is right depends on what the entity is meant to
 represent, so the defect is filed as a `CHECK` against Reactome rather than a correction.
 
+**The stamp is not NUP98-specific.** `NUP98-5` is also one of the nine members of `Nup107-160
+complex` (R-HSA-377883), which is *itself* stamped cytosol, and so are all of NUP107, NUP133,
+NUP160, NUP85, NUP43, NUP37, SEC13 and SEH1L-1. The Y-complex is the structural scaffold of the
+interphase pore, so cytosol looks like a carry-over from the mitotic and assembly models that reuse
+the same complex — and the same propagation will be reaching those eight other nucleoporins, none of
+which has a review here yet.
+
+**TPR corroborates the reading from the other direction.** Audited earlier in this same pass, TPR has
+**38 Reactome nucleoplasm rows and not one cytosol row**, because its Reactome entity is stamped
+nucleoplasm. Two nucleoporins, two different stamps, two different sets of repeated component
+annotations: the pipeline is working as designed, and what is wrong is the stamp.
+
 ### The mitotic rows: real biology, wrong form
 
 Twenty rows come from kinetochore, cohesin, spindle and NPC-assembly reactions, where Reactome models
