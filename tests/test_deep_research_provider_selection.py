@@ -71,15 +71,16 @@ def test_select_provider_rejects_conflicting_values() -> None:
 def test_supported_providers_cover_public_gene_recipes() -> None:
     wrapper = load_wrapper()
     recipe_text = (ROOT / "project.justfile").read_text()
-    recipe_providers = dict(
-        re.findall(
-            r"^deep-research-([a-z-]+)[^\n]*:\n"
-            r"\s+uv run python scripts/deep_research_wrapper\.py "
-            r"\{\{organism\}\} \{\{gene_id\}\} ([a-z-]+)",
-            recipe_text,
-            flags=re.MULTILINE,
-        )
-    )
+    recipe_providers = {}
+    for block in recipe_text.split("\n\n"):
+        name = re.search(r"^deep-research-([a-z-]+) organism gene_id ", block, re.MULTILINE)
+        if name:
+            invocation = re.search(
+                r'scripts/deep_research_wrapper\.py "\$1" "\$2" ([a-z-]+) "\$\{@:3\}"',
+                block,
+            )
+            assert invocation, name.group(1)
+            recipe_providers[name.group(1)] = invocation.group(1)
 
     assert recipe_providers
     assert set(recipe_providers.values()) <= set(wrapper.PROVIDERS)
