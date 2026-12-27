@@ -16,3 +16,33 @@
    - Full-text inspection of `PMID:11711434` (`35,174` bytes, complete *Genes & Development* article) reveals **zero occurrences** of DNA damage assays or general cellular starvation responses (sporulation medium shifts diploids into meiosis, which `PMID:11711434` analyzes strictly as meiotic sporulation gene repression `GO:0045835`), and no subsequent `HOS4` literature (`PMID:22959268`, `PMID:34496258`, `PMID:35234136`) supports a direct role in either process. Because ComplexPortal GO rows propagate complex-level GO assignments on `CPX-1342` stamped with the complex's primary reference (`PMID:11711434`), both `NAS` rows are marked `REMOVE` with `WRONG_TERM` (`slot: GO_ID`, `requested_change: DELETE_VALUE`) `source_defects` on `ComplexPortal:CPX-1342`.
 2. **Outdated `meiotic-specific` Framing in `HOS4-deep-research-sgd.md`**:
    - SGD's curated description states *"Subunit of the Set3 complex; complex is a meiotic-specific repressor of sporulation specific genes that contains deacetylase activity; potential Cdc28p substrate."* Subsequent studies (`PMID:22959268`, `PMID:34496258`) established that `Set3C` is constitutively active in vegetative/mitotic cells, where it is recruited via `Set3`'s PHD finger to `H3K4me2` in 5'-transcribed regions to deacetylate histones, repress cryptic internal/antisense initiation, and modulate transcriptional induction kinetics during carbon-source shifts. Recorded as an `OUTDATED_STATEMENT` `source_defects` entry on `SGD:S000001374`.
+
+## 2026-12-24: correction from the re-review of this review's REMOVE rows
+
+Section 3.1 above is wrong where it says that the full text of `PMID:11711434` shows **zero
+occurrences** of DNA damage assays. The paper does report a damage screen; what it reports is a
+negative result, and for *SET3* rather than for *HOS4*
+[PMID:11711434 "We also screened Δ set3 strains for sensitivity to the alkylating agents MMS or
+EMS, UV irradiation, bleomycin, hydroxyurea, and heat, and found no viability differences with
+wild-type yeast (data not shown)."], from which the authors conclude
+[PMID:11711434 "Therefore, it is unlikely that Set3 has a direct role in silencing at telomeres and
+mating-type loci, DNA repair, or stress responses."].
+
+It is also not the only literature on the question. Torres-Machorro et al. place Set3C in the DNA
+damage response as an antagonist of the Esa1 acetyltransferase
+[PMID:26303527 "loss of HOS2 or components of the Set3 complex (Set3C) in which it acts
+specifically suppressed damage sensitivity and restored esa1 histone H4 acetylation"]; which
+subunits were tested, and how Hos4 behaved, is in a full text that is not cached here.
+
+Changes made in the review as a result:
+
+- `GO:0006974` (NAS, `PMID:11711434`, propagated from `CPX-1342`): `REMOVE` to `UNDECIDED`, matching the two
+  rows for this term in the `HST1` review. The claim about Hos4 is unresolved, not refuted.
+- `GO:0009267`: `REMOVE` to `MARK_AS_OVER_ANNOTATED`. Sporulation is what a starving diploid does,
+  so a complex that represses the sporulation program does sit inside the starvation response; the
+  term reaches past what was shown of Hos4 without being plainly false.
+- Both `ComplexPortal` source defects: `DELETE_VALUE`/`CONFIRMED` to `CHECK`/`SUSPECTED`, and the
+  explanations rewritten. A request to delete a value from a curated complex needs more than a
+  paper we cannot read in full, and the 2015 work shows the assignment is not baseless.
+
+The `meiotic-specific` framing point in section 3.2 is unaffected.
