@@ -33,3 +33,19 @@ Term notes
   itself performs a defined response-to-mechanical-stimulus process. SUN1-specific knockdown/rescue data
   point to reverse force transmission through the LINC anchor, not a separate broad response BP; no GO:0050982
   detection of mechanical stimulus row should be added from the current evidence.
+
+## 2026-12-18 Nuclear positioning and cell-generated traction
+
+Ueda et al. measured the force HeLa cells exerted on deformable silicone. SUN1 depletion reduced
+substrate wrinkling and impaired vinculin recruitment to focal adhesions [PMID:35663386 "the loss of
+SUN1 suppressed the formation of wrinkles, indicating the significantly decreased contractile forces in
+SUN1-depleted cells"]. This identifies a role in generating traction. The rat mandibular loading
+experiment that underlies the human GO:0009612 projection measured the abundance of SUN1 in tissue
+[PMID:24036726]. Neither measurement establishes a loading-evoked activity of SUN1.
+
+Zhu et al. used centrifugation to separate the two directions of homeostatic nuclear positioning in
+mouse wound-edge fibroblasts. Human SUN1 restored forward recentering after Sun1 knockdown. This
+movement depends on nesprin-2G, dynein and microtubules. The study also tested the positioning
+mechanism in undisturbed cells [PMID:28988861 "Both activities were necessary to maintain nuclear
+position in uncentrifuged cells."]. Paralog specificity in this assay is compatible with overlapping
+SUN1 and SUN2 functions during cortical neuronal migration [PMID:19874786].

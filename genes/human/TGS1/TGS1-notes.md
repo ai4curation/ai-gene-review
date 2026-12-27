@@ -1,0 +1,5 @@
+# TGS1 annotation evidence
+
+The reviewed human protein Q96RS0 is the human experimental seed of all three PAINT assertions listed in the family slice. PTHR14741 contains additional subfamilies and two archaea under the enzymatic gain. The human assignment rests on biochemical measurements. The internal 16S rRNA reaction of the archaeal member TK0807 supports moving both cap-related gains to the eukaryotic node. [Archaeal enzyme study](https://pubmed.ncbi.nlm.nih.gov/43127791/). [PAINT lineage](TGS1-phylo.yaml) and [primary enzyme study](https://pubmed.ncbi.nlm.nih.gov/19386620/).
+
+The HPA JSON reports cytosol as the main location. Reactome identifies cytosolic TGS1 as the catalyst of R-HSA-191784, while R-HSA-400143 models nucleoplasmic PPAR-alpha coactivators and identifies PIMT in the ASC complex. The tear proteomics paper includes a TGS1 entry in Table II of the publisher PDF. The pooled tear-fluid assay establishes detection in the sample. It does not distinguish extracellular residence from release of an intracellular protein. [HPA and Reactome source fields](TGS1-database-excerpts.tsv) and [tear protein entry](TGS1-figure-excerpts.md).

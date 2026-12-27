@@ -8,4 +8,20 @@ The strongest molecular core is cation-channel activity in a membrane channel co
 
 Several rows are bare `GO:0005515 protein binding` annotations from interaction papers. These should all be removed under the project-wide protein-binding policy rather than curated one by one, while more specific interaction terms such as homomerization, heterotetramerization, actinin binding, ATPase binding, and phosphoprotein binding can be judged on their own evidence.
 
-PKD2 has reported roles in mechanical or physical stimuli through ciliary and PKD1-containing channel complexes, but those inputs remain context-specific rather than the central annotation theme. The broad mechanosensory and pressure-response process rows are kept as non-core or over-annotated instead of driving the core function.
+PKD2 has reported roles in mechanical or physical stimuli through ciliary and PKD1-containing channel complexes, but those inputs remain context-specific rather than the central annotation theme. The human endothelial knockdown supports refining the experimental shear-response row to vascular endothelial cell response to fluid shear stress. The hydrostatic- and osmotic-pressure rows retain a non-core role for actin-dependent regulation of PC2 in placental apical membranes. [Endothelial shear, PMID:19265036](https://pubmed.ncbi.nlm.nih.gov/19265036/) · [Placental pressure responses, PMID:16025301](https://pubmed.ncbi.nlm.nih.gov/16025301/)
+
+## Endothelial flow responses in human cells and mouse arteries
+
+AbouAlaiwi et al. knocked down PKD2 in cultured human umbilical vein
+endothelial cells. The two most effective siRNAs reduced the cytosolic calcium
+and nitric oxide responses to shear (Fig. 4). These whole-cell readouts establish
+a role in the response to flow and leave the physical gating mechanism open.
+[Human knockdown, PMID:19265036](https://pmc.ncbi.nlm.nih.gov/articles/PMC3085025/)
+
+MacKay et al. tested the vessel response in mouse mesenteric arteries.
+Endothelial Pkd2 deletion attenuated the eNOS phosphorylation and dilation
+evoked by flow, while dilation to acetylcholine was preserved. A subsequent
+study found that PC-1 and PC-2 depended on each other for clustering at the
+cell surface. Endothelial deletion of either or both produced a similar
+deficit in flow-mediated dilation. These experiments supply the mouse
+mechanism in the module. [Pkd2 knockout, PMID:32364494](https://pmc.ncbi.nlm.nih.gov/articles/PMC7228764/) · [Polycystin complex, PMID:35229718](https://pmc.ncbi.nlm.nih.gov/articles/PMC8933003/) · [Endothelial flow module](../../../modules/polycystin_endothelial_flow_vasodilation.yaml)

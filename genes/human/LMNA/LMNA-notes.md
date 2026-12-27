@@ -48,3 +48,22 @@ Several annotations capture bona fide secondary lamina roles:
 I kept these DNA-break and nuclear-interior locations as non-core rather than
 making repair or hypoxia/senescence/migration readouts part of the core LMNA
 function.
+
+## Lamina reinforcement during repeated loading
+
+Guilluy et al. pulled on nesprin-1 with antibody-coated magnetic beads attached
+to isolated nuclei. Bead displacement decreased over successive equal force
+pulses. Nuclei depleted of lamin A/C deformed more on the first pull and failed
+to stiffen over subsequent pulls. Loading also increased recovery of lamin A/C
+with the LINC complex. The nonphosphorylatable emerin Y74F/Y95F mutant
+prevented that recruitment. Baseline rigidity and adaptation can therefore be
+read out separately in this assay. [Guilluy et al., Figures 1–3](https://pubmed.ncbi.nlm.nih.gov/24609268/) · [Nuclear stiffening module](../../../modules/emerin_lamin_nuclear_stiffening.yaml)
+
+Among the human GOA records for SYNE1, SYNE2, SUN1, SUN2, LMNB1, LMNB2 and
+LBR, none carries GO:0071260 (cellular response to mechanical stimulus).
+SUN1 has the broader GO:0009612 by electronic transfer from rat. Guilluy et
+al. measured lamin recruitment and stiffening in isolated nuclei. The intact-cell
+experiments measured phosphorylation of emerin after loading integrins, supporting
+GO:0071260 for EMD. For LMNA, the experiments establish recruitment to the
+loaded LINC complex and the requirement for nuclear stiffening. We record
+that structural role in the module and retain the existing LMNA process annotations. [Guilluy et al., Figures 2–3 and Supplementary Figure 5](https://pubmed.ncbi.nlm.nih.gov/24609268/)

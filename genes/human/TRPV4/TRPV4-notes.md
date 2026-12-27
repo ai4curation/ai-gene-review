@@ -47,3 +47,40 @@
   `GO:0097497` blood vessel endothelial cell delamination were left
   `UNDECIDED`: the accessible evidence does not substantiate those exact
   process terms.
+
+## Articular chondrocytes and dynamic loading
+
+In primary human chondrocytes from healthy and osteoarthritic cartilage,
+Steinecker-Frohnwieser et al. measured a calcium rise after the TRPV4 agonist
+GSK1016790A (Fig. 2). Their separate cyclic-stretch experiment measured
+transcript abundance. The calcium traces therefore establish agonist sensitivity
+in human cells and leave the initiating stimulus during joint loading open.
+[Human chondrocytes, PMID:37175575](https://pubmed.ncbi.nlm.nih.gov/37175575/)
+
+The [cartilage loading module](../../../modules/trpv4_cartilage_loading.yaml)
+uses the porcine experiments. Phan et al. found that TRPV4 inhibition reduced
+the calcium response and regulatory volume decrease after hypotonic swelling.
+O’Conor et al. measured calcium responses to relative hypo-osmotic shifts
+and, in a separate experiment, repeatedly compressed precultured constructs.
+Loaded constructs accumulated more sulfated glycosaminoglycan and collagen
+than free-swelling controls. TRPV4 inhibition during loading prevented both
+gains. Phan et al. proposed that fluid displacement and reabsorption during
+loading change the osmotic environment of chondrocytes. Whether this opens the
+channel during a particular loading cycle remains unresolved. [Osmotic challenge, PMID:19790068](https://pubmed.ncbi.nlm.nih.gov/19790068/) · [Compression, PMID:24474754](https://pubmed.ncbi.nlm.nih.gov/24474754/)
+
+O’Conor et al., Results for Figure 3C–D, describe the increase in loaded disks
+and the effect of adding GSK205 during loading. [Figure 3 and Results, PMID:24474754](https://pmc.ncbi.nlm.nih.gov/articles/PMC3910592/#F3)
+
+> total sulfated glycosaminoglycan (s-GAG) content (P = 0.01) and total collagen content (P < 0.01), whereas the presence of GSK205 prevented these increases
+
+Phan et al. deposited the porcine chondrocyte TRPV4 cDNA as GenBank EU784669.
+UniProtKB:B3VP30 lists this mRNA and its translation ACF05802.1 for *Sus scrofa*.
+[Phan et al., PMID:19790068](https://pubmed.ncbi.nlm.nih.gov/19790068/) · [UniProtKB:B3VP30](https://rest.uniprot.org/uniprotkb/B3VP30.txt)
+
+Servin-Vences et al. identify hypo-osmotic challenge as the stimulus in
+O’Conor et al.’s calcium-imaging experiment. They tested force directly in primary mouse chondrocytes.
+Both TRPV4 and PIEZO1 contributed to currents evoked by deflecting the substrate
+at cell contacts. Pressure-clamp stretch currents persisted in Trpv4-null
+patches and were attenuated by Piezo1 knockdown. These assays distinguish
+cell–matrix force transmission from stretch applied to an excised patch.
+[Contact deflection and patch stretch, PMID:28135189](https://pubmed.ncbi.nlm.nih.gov/28135189/)

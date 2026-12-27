@@ -1,4 +1,4 @@
-# Shared by the independent validation and test jobs.
+# Read by the single Build and test job (validation and test-suite steps).
 src:
   - 'conf/lrv_upgrade_baseline.yaml'
   - 'src/**'
@@ -45,6 +45,9 @@ genes:
   - 'genes/**/*-goa-snapshots.yaml'
   # Manifests permit arbitrary sibling TSV names, not just *-goa.tsv.
   - 'genes/**/*.tsv'
+  # validate-changed validates the gene reviews whose entries changed.
+  - 'conf/local_quote_baseline.yaml'
+  - 'conf/lrv_upgrade_baseline.yaml'
 # Prediction reviews, including the BioReason/GO-GPT sidecars, all go
 # through validate-predictions (schema, terms and source evidence).
 predictions:
@@ -99,11 +102,21 @@ infra:
   - 'src/ai_gene_review/validation/**'
   - 'src/ai_gene_review/cli.py'
   - 'src/ai_gene_review/tools/validate_pmid_references.py'
-  - 'conf/**'
-  # Signed excerpts are a quote source for every review kind
-  # (signed_excerpts_dir in conf/reference_validator_config.yaml), so a
-  # bundle-only sync must re-validate everything that cites them.
-  - 'signed_excerpts/**'
+  # Every conf file except the quote baselines (ci_scope.QUOTE_BASELINES), whose
+  # entries each concern one file. Fixing a quote also removes its entry, so
+  # 'conf/**' here ran validate-all (80-100 min) for one-gene PRs. A test fails
+  # if a conf file is neither listed here nor a quote baseline.
+  - 'conf/litscan/**'
+  - 'conf/oak_config.yaml'
+  - 'conf/puppeteer-config.json'
+  - 'conf/qc_config.yaml'
+  - 'conf/reference_validator_config.yaml'
+  - 'conf/render.yaml'
+  - 'conf/specificity_fingerprints.yaml'
+  # signed_excerpts/ is deliberately not here: a bundle can only affect quotes
+  # that cite its own paper, and the ungated "Validate incoming local-source
+  # quotes" step rechecks those. Listed here, it ran validate-all (60-115 min)
+  # for every review that added one.
   - 'scripts/run_term_validator.sh'
   - 'scripts/run_reference_validator.sh'
   # Decides, for every gene/family/prediction/example, whether terms are checked

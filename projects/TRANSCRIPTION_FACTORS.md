@@ -41,8 +41,10 @@ The [bacterial regulon evidence plan](TRANSCRIPTION_FACTORS/bacterial-regulon-ev
 defines a genome-wide TF census and separately tracks TF identity, regulatory
 relationships, and expression-module membership. Existing iModulonDB code and a
 BenR report provide a prototype. A [provisional KT2440 census](P_PUTIDA/tf_census/data/coverage.md)
-now reconciles regulator identities and existing reviews; repairing module
-membership/weight import semantics still precedes batch use for curation.
+now reconciles regulator identities and existing reviews. All 84 PRECISE321
+module memberships and weights have been checked against pinned exports. Fifteen
+of twenty calibration cases have merged full GO reviews, with 26 supported
+relationships recorded separately from module membership (status: 2026-12-17).
 
 ## Objective
 
@@ -370,4 +372,5 @@ Tracked in [ai-gene-review#4021](https://github.com/ai4curation/ai-gene-review/i
 - Done: select [20 calibration cases](P_PUTIDA/tf_census/data/calibration.tsv)
 - Done: complete [20 scoped evidence assessments](P_PUTIDA/tf_census/calibration-review.md), including identity conflicts and separate importer checks
 - Done: complete [first four full GO reviews](P_PUTIDA/batches/tf_carbon_utilization_01.md), with 12 supported regulatory relationships and pathway context
-- Todo: complete the remaining 16 calibration GO reviews, then expand regulatory-system/family batches
+- Done: merge the signaling/RNA, DNA-damage, unnamed-regulator, sigma/nucleoid, [sigma-factor batch 6](P_PUTIDA/batches/tf_sigma_06.md), boundary and final calibration batches; all 20 calibration cases have validated full GO reviews as reconciled on 2026-12-23. Non-TF and out-of-proteome controls retain their distinct roles.
+- Todo: continue regulatory-system/family batches beyond the completed calibration set

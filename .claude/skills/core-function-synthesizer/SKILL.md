@@ -22,7 +22,9 @@ core_functions:
     <LIST OF BP TERMS -- this function must be directly involved in these biological processes>
   locations:
     <LIST OF CELLULAR LOCATIONS (cellular anatomical entities such as membranes, nucleus,
-     cytosol, organelle parts) where the gene product FUNCTIONS.
+     cytosol, organelle parts, or virion components such as virion membrane for a viral
+     protein; GO:0110165 or GO:0044423 descendants, per GORULE:0000061) where the gene
+     product FUNCTIONS.
      Do NOT put protein-containing complexes here -- complex membership goes in in_complex.>
   anatomical_locations:
     <LIST OF ANATOMICAL LOCATIONS>

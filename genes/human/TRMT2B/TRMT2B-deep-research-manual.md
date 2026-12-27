@@ -1,0 +1,9 @@
+# TRMT2B and its homologs
+
+In human HAP1 cells, loss of TRMT2B depleted m5U from mitochondrial tRNAs and from 12S rRNA, while cytosolic tRNA m5U54 persisted. The two mitochondrial substrates share the modified base but have different folds and positions. Mouse Trmt2b has independent evidence for both reactions. The human assays did not detect a substantial defect in mitochondrial translation under the tested growth conditions. [Human study](https://pubmed.ncbi.nlm.nih.gov/31948311/) · [Mouse study](https://pubmed.ncbi.nlm.nih.gov/31736397/)
+
+The human study identifies substitutions of the conserved catalytic cysteine in bovine and rat TRMT2B homologs. Bovine mitochondrial tRNAs lack the U54 modification. An RNA-binding or chaperone role for those homologs remains hypothetical. On the pinned PANTHER 19.0 tree, the rat and bovine representatives are both in the TRMT2A-like SF2 branch. Their presence does not place the altered TRMT2B homologs in that branch. [Cross-species sequence and substrate comparison](https://pubmed.ncbi.nlm.nih.gov/31948311/)
+
+The pinned tree contains 114 leaves from 80 species, split between SF1 (21) and SF2 (93). None of its 221 node identifiers matched an IBD, IRD or IKR assertion in the 2026-08-28 PAINT 19.0 release slice. Neither human GOA file contains an IBA row.
+
+Global BLOSUM62 alignment of human Q96GJ1 and Bos indicus A0ABM4RZZ9 maps human Cys451 to zebu Tyr675, with flanking sequences RAIHTLVFVSCKLHGESTRNV and GAIHTLVFISYKPHGETTRNI, respectively. The independently aligned plains bison homolog A0A6P3GW40 carries Tyr476 at this position. These sequence observations match the substitution reported for Bovinae. They do not measure the enzyme activity of either species. [Zebu sequence](https://www.uniprot.org/uniprotkb/A0ABM4RZZ9/entry) · [Bison sequence](https://www.uniprot.org/uniprotkb/A0A6P3GW40/entry)
