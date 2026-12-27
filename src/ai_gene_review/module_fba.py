@@ -77,7 +77,7 @@ from ai_gene_review.module_boolean import (
 )
 from ai_gene_review.module_dynamics import Attractor, ScenarioResult
 from ai_gene_review.module_notation import iter_connections, iter_nodes
-from ai_gene_review.render_modules import as_list
+from ai_gene_review.yaml_utils import as_list
 
 METABOLITE_FLOW_PREDICATES: frozenset[str] = frozenset(
     {"PROVIDES_INPUT_FOR", "HAS_INPUT", "HAS_OUTPUT"}
