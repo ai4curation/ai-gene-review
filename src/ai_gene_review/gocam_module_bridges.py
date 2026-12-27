@@ -46,7 +46,6 @@ from dataclasses import dataclass, field, replace
 from pathlib import Path
 from typing import Any, Iterable, Iterator, Optional
 
-
 from ai_gene_review.yaml_utils import safe_load
 
 #: Connection types that do not carry the signal forward.

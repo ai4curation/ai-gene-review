@@ -32,8 +32,6 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Mapping, Optional
 
-import yaml
-
 from ai_gene_review.yaml_utils import safe_load
 
 CURATED_RULES_DIR = Path("rules/curated")
@@ -194,7 +192,7 @@ def main(argv: Optional[list[str]] = None) -> int:
     failed = False
     for path in args.files:
         with open(path) as f:
-            rule = yaml.safe_load(f)
+            rule = safe_load(f)
         errors = check_rule(rule, args.modules_dir)
         status = "✗" if errors else "✓"
         print(f"{status} {path}")

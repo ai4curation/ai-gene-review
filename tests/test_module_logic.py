@@ -16,7 +16,6 @@ from pathlib import Path
 import pytest
 import yaml
 
-from ai_gene_review.yaml_utils import safe_load
 from ai_gene_review.module_gene_symbols import descriptor_symbol
 from ai_gene_review.render_modules import as_list
 from ai_gene_review.module_logic import (
@@ -35,6 +34,7 @@ from ai_gene_review.module_logic import (
     abduce,
     gap_report,
 )
+from ai_gene_review.yaml_utils import safe_load
 
 #: Anchor module paths to the repository, not the invoking cwd, so the
 #: corpus-wide tests below hold wherever pytest is started from.

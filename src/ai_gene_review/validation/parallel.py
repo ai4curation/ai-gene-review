@@ -1,8 +1,8 @@
 """Run a whole-corpus check on several processes without changing its result."""
 
-import multiprocessing
 import os
 from collections.abc import Callable, Iterator, Sequence
+from concurrent.futures import ProcessPoolExecutor
 from typing import Any, TypeVar
 
 T = TypeVar("T")
@@ -26,7 +26,8 @@ def ordered_map(
     *initializer* prepares per-process state (a compiled schema, a baseline). It
     runs once in each worker, or once here when the batch is too small to be
     worth splitting. An exception in a worker is re-raised in the caller, so a
-    crash on one file can never read as a pass.
+    crash on one file can never read as a pass. A failing *initializer* raises
+    ``BrokenProcessPool``; ``multiprocessing.Pool`` would restart the worker forever.
 
     >>> list(ordered_map(len, ["a", "bcd", ""], lambda: None))
     [1, 3, 0]
@@ -37,5 +38,5 @@ def ordered_map(
         yield from map(func, items)
         return
     # Small chunks keep the workers evenly loaded: file sizes vary a lot.
-    with multiprocessing.Pool(workers, initializer, initargs) as pool:
-        yield from pool.imap(func, items, chunksize=8)
+    with ProcessPoolExecutor(workers, initializer=initializer, initargs=initargs) as pool:
+        yield from pool.map(func, items, chunksize=8)

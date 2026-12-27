@@ -1,8 +1,12 @@
 """Splitting a corpus over processes must not lose a file, an error or the order."""
 
+import shutil
+import subprocess
+import sys
 from pathlib import Path
 
 import pytest
+import yaml
 
 from ai_gene_review.validation import parallel, quote_check, schema_batch
 
@@ -46,7 +50,7 @@ def test_schema_batch_reports_every_invalid_file_once(many_files, capsys):
 
 def test_schema_batch_fails_on_a_malformed_file(many_files):
     many_files[-1].write_text("id: [unterminated")
-    with pytest.raises(Exception):
+    with pytest.raises(yaml.YAMLError, match=many_files[-1].name):
         schema_batch.main(
             ["-s", str(HISTORY_SCHEMA), "-C", "HistoryRecord", *map(str, many_files)]
         )
@@ -65,8 +69,58 @@ def test_quote_check_reports_bad_quote_and_malformed_file(many_files, capsys):
     assert f"{len(many_files)} files" in output
 
 
-@pytest.mark.parametrize("cpus", [1, 4])
-def test_result_does_not_depend_on_the_worker_count(many_files, monkeypatch, capsys, cpus):
-    monkeypatch.setattr(parallel.os, "cpu_count", lambda: cpus)
-    assert quote_check.main([str(p) for p in many_files]) == 0
-    assert f"{len(many_files)} files" in capsys.readouterr().out
+def test_output_does_not_depend_on_the_worker_count(many_files, monkeypatch, capsys):
+    bad = [many_files[0], many_files[125], many_files[-1]]
+    for path in bad:
+        path.write_text(
+            f"evidence: [{{reference_id: 'file:pyproject.toml', supporting_text: 'zzqx {path.stem}'}}]\n"
+        )
+    outputs = []
+    for workers in (1, 4):
+        monkeypatch.setattr(parallel, "MAX_WORKERS", workers)
+        assert quote_check.main([str(p) for p in many_files]) == 1
+        outputs.append(capsys.readouterr().out)
+    assert outputs[0] == outputs[1]
+    positions = [outputs[0].index(str(path)) for path in bad]
+    assert positions == sorted(positions)
+
+
+def _broken_initializer() -> None:
+    raise RuntimeError("cannot prepare")
+
+
+def test_failing_initializer_fails_instead_of_hanging():
+    """Run in a subprocess, so that a hang is a failure and not a stuck suite."""
+    code = (
+        "from tests.test_parallel_checks import _broken_initializer, _fail_on_last\n"
+        "from ai_gene_review.validation.parallel import MIN_ITEMS, ordered_map\n"
+        "if __name__ == '__main__':\n"
+        "    list(ordered_map(_fail_on_last, range(MIN_ITEMS), _broken_initializer))\n"
+    )
+    result = subprocess.run(
+        [sys.executable, "-c", code], cwd=ROOT, capture_output=True, text=True, timeout=60
+    )
+    assert result.returncode != 0
+    assert "BrokenProcessPool" in result.stderr
+    assert "cannot prepare" in result.stderr
+
+
+@pytest.mark.parametrize("workers", [[], ["-n", "2"]], ids=["serial", "xdist"])
+@pytest.mark.parametrize("target,fails", [("genes/new.txt", True), ("other.txt", False)])
+def test_protected_tree_guard_works_with_and_without_xdist(tmp_path, workers, target, fails):
+    """The root conftest must still fail a run whose tests write into curated data."""
+    shutil.copyfile(ROOT / "conftest.py", tmp_path / "conftest.py")
+    (tmp_path / "genes").mkdir()
+    (tmp_path / "genes/kept.txt").write_text("kept\n")
+    (tmp_path / "test_writer.py").write_text(
+        f"def test_write():\n    open({str(tmp_path / target)!r}, 'w').close()\n"
+    )
+    for command in (["init", "-q"], ["add", "."]):
+        subprocess.run(["git", *command], cwd=tmp_path, check=True)
+    result = subprocess.run(
+        [sys.executable, "-m", "pytest", "-q", "-p", "no:cacheprovider", *workers],
+        cwd=tmp_path, capture_output=True, text=True, timeout=120,
+    )
+    assert "1 passed" in result.stdout, result.stdout + result.stderr
+    assert (result.returncode != 0) is fails, result.stdout
+    assert result.stdout.count("tests modified committed") == int(fails)
