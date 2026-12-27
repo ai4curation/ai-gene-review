@@ -1,0 +1,130 @@
+id: https://ai4curation.io/ai-gene-review/schema/arath_proteome_check
+name: arath_proteome_check
+title: Arabidopsis whole-proteome satisfiability check, curated inputs
+description: >-
+  The two hand-curated files of the check: the scope additions (scope.yaml) and the reading of each
+  module that did not pass (adjudications.yaml). Computed output (results.yaml, absence_check.yaml)
+  is not described here.
+prefixes:
+  linkml: https://w3id.org/linkml/
+  apc: https://ai4curation.io/ai-gene-review/arath_proteome_check/
+imports:
+  - linkml:types
+default_prefix: apc
+default_range: string
+
+classes:
+  ScopeFile:
+    description: Contents of scope.yaml.
+    attributes:
+      modules:
+        range: ScopeEntry
+        multivalued: true
+        inlined_as_list: true
+        required: true
+  ScopeEntry:
+    description: One module placed in the plant run by hand.
+    attributes:
+      module:
+        description: File stem under modules/.
+        required: true
+      group:
+        range: ScopeGroupEnum
+        required: true
+      reason:
+        required: true
+  AdjudicationFile:
+    description: Contents of adjudications.yaml.
+    attributes:
+      adjudications:
+        range: Adjudication
+        multivalued: true
+        inlined_as_list: true
+        required: true
+  Adjudication:
+    description: Why one module got the verdict it did and what would change it.
+    attributes:
+      module:
+        description: File stem under modules/.
+        required: true
+      cause:
+        description: The reading that best explains the module's verdict. Steps can differ.
+        range: CauseEnum
+        required: true
+      summary:
+        required: true
+      steps:
+        description: Readings of single failed steps.
+        range: StepReading
+        multivalued: true
+        inlined_as_list: true
+      suggested_fix:
+        description: A change to the module, or to an annotation, that the evidence supports.
+  StepReading:
+    description: Reading of one failed step.
+    attributes:
+      step:
+        description: Annoton id as reported in results.yaml, without any module prefix.
+        required: true
+      cause:
+        range: CauseEnum
+        required: true
+      carriers:
+        description: Arabidopsis proteins that do this step or replace it.
+        range: uriorcurie
+        multivalued: true
+      basis:
+        range: BasisEnum
+        multivalued: true
+        required: true
+      sources:
+        description: Publications behind a LITERATURE basis.
+        range: uriorcurie
+        multivalued: true
+      note: {}
+
+enums:
+  ScopeGroupEnum:
+    permissible_values:
+      UNSCOPED_PLANT_EVIDENCE:
+        description: No declared taxon, but the module text says the pathway runs in plants.
+      UNSCOPED_CONSERVED:
+        description: No declared taxon and no mention of plants, but Arabidopsis has the process.
+      PLANT_OUTGROUP:
+        description: Plant or algal biology that Arabidopsis does not run.
+  CauseEnum:
+    permissible_values:
+      PROCESS_ABSENT:
+        description: Arabidopsis does not run the process. The check is right.
+      PLANT_ROUTE_NOT_MODELLED:
+        description: Arabidopsis runs the process with a different enzyme or route that the module does not model.
+      STEP_NOT_UNIVERSAL:
+        description: >-
+          The module requires a step that belongs to other lineages. Arabidopsis has the process without it.
+      CARRIER_MISSED:
+        description: Arabidopsis has the protein, but the step's family or exemplar does not reach it.
+      CARRIER_UNKNOWN:
+        description: The process runs in Arabidopsis, but the protein that does this step was not found.
+      ABSENCE_UNRESOLVED:
+        description: >-
+          Nothing was found, but the protein is short or fast-evolving, so the search cannot show absence.
+      NO_USABLE_SELECTOR:
+        description: The step names no protein or family, only a function too general to identify a carrier.
+      COL0_NULL_ALLELE:
+        description: The module names the functional allele of another accession. Col-0 carries a null.
+      FALSE_PASS:
+        description: The module passed on support that does not hold.
+  BasisEnum:
+    permissible_values:
+      SEQUENCE_SEARCH:
+        description: absence_check.yaml.
+      UNIPROT:
+        description: Curated text of the UniProt record of a listed carrier.
+      GOA:
+        description: The Arabidopsis GOA file.
+      LITERATURE:
+        description: The publications listed in sources (abstract read).
+      MODULE_TEXT:
+        description: The module's own notes.
+      BACKGROUND_KNOWLEDGE:
+        description: The adjudicator's general knowledge. Not checked against a source in this pass.
