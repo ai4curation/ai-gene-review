@@ -223,9 +223,28 @@ jobs:
             panther-${{ runner.os }}-${{ hashFiles('src/ai_gene_review/etl/panther_families.py') }}-
             panther-${{ runner.os }}-
 
+      # The commit this run integrates onto (the merge commit's first parent),
+      # for the gene, module and family scoping below.
+      - name: Resolve integration base
+        id: base
+        if: github.event_name != 'schedule' && github.event_name != 'workflow_dispatch'
+        run: |
+          set -euo pipefail
+          base=$(git cat-file -p HEAD | awk '/^parent / && !p {p = $2} END {print p}')
+          if [[ ! "$base" =~ ^[0-9a-f]{40}$ ]]; then
+            echo "Unexpected parent id: $base" >&2
+            exit 1
+          fi
+          if ! git cat-file -e "$base^{commit}" 2>/dev/null; then
+            git fetch --quiet --no-tags --depth=1 origin "$base"
+          fi
+          echo "sha=$base" >> "$GITHUB_OUTPUT"
+
       # Scope validation to what changed: a change to schema/validators/config could
       # affect every gene (-> full validate-all); otherwise validate only changed genes.
       - name: Validate gene reviews (scoped)
+        env:
+          BASE_SHA: ${{ steps.base.outputs.sha }}
         run: |
           set -euo pipefail
           if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
@@ -274,23 +293,6 @@ jobs:
         with:
           name: prediction-evidence-validation
           path: reports/prediction-evidence.json
-
-      # The commit this run integrates onto (the merge commit's first parent),
-      # for the module and family scoping below.
-      - name: Resolve integration base
-        id: base
-        if: github.event_name != 'schedule' && github.event_name != 'workflow_dispatch'
-        run: |
-          set -euo pipefail
-          base=$(git cat-file -p HEAD | awk '/^parent / && !p {p = $2} END {print p}')
-          if [[ ! "$base" =~ ^[0-9a-f]{40}$ ]]; then
-            echo "Unexpected parent id: $base" >&2
-            exit 1
-          fi
-          if ! git cat-file -e "$base^{commit}" 2>/dev/null; then
-            git fetch --quiet --no-tags --depth=1 origin "$base"
-          fi
-          echo "sha=$base" >> "$GITHUB_OUTPUT"
 
       # Module YAMLs are validated against the ModuleReview schema. They are not
       # covered by validate-all (which is gene-review scoped). Validating all 947
