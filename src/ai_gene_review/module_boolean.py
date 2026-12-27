@@ -732,6 +732,38 @@ def activation_logic_findings(
     return _check_activation_logic(flat, flat.flat_edges())[0]
 
 
+def self_regulation_findings(doc: dict[str, Any]) -> list[str]:
+    """Signed connections the executable models drop because a step would act on itself.
+
+    A variable is never its own regulator in the translation, so a connection whose
+    source and target resolve to the same single step has no effect on any model.
+
+    >>> doc = {"module": {"id": "m", "parts": [{"node": {"id": "a"}}, {"node": {"id": "b"}}],
+    ...   "connections": [
+    ...     {"source": "a", "target": "b", "connection_type": "CAUSES"},
+    ...     {"source": "b", "target": "b", "connection_type": "NEGATIVELY_REGULATES"}]}}
+    >>> for p in self_regulation_findings(doc): print(p)
+    b -> b (NEGATIVELY_REGULATES): resolves to b regulating itself, which has no effect in the executable models
+    """
+    module = doc.get("module")
+    if not isinstance(module, dict):
+        return []
+    flat = _Flattener(module)
+    problems: list[str] = []
+    for conn in flat.connections:
+        predicate = conn.get("connection_type")
+        if _sign_of(predicate) is None:
+            continue
+        source, target = str(conn.get("source")), str(conn.get("target"))
+        steps = set(flat.exits(source)) | set(flat.entries(target))
+        if len(steps) == 1:
+            problems.append(
+                f"{source} -> {target} ({predicate}): resolves to {steps.pop()} regulating "
+                "itself, which has no effect in the executable models"
+            )
+    return problems
+
+
 def omitted_regulators(doc: dict[str, Any]) -> dict[str, list[str]]:
     """Regulator variables each element's ``activation_logic`` leaves out on purpose.
 

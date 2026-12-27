@@ -23,6 +23,7 @@ import pytest
 import yaml
 from scipy.optimize import linprog
 
+from ai_gene_review.module_abm import COMPETING_INHIBITOR_FACTOR
 from ai_gene_review.module_dynamics import (
     run_declared_scenarios,
     unchecked_scenario_models,
@@ -354,6 +355,139 @@ def test_leaf_variant_eflux_level_is_not_squared() -> None:
     assert sim.reaction_bounds["enzyme_step"] == pytest.approx(50.0)
 
 
+def _annoton(eid: str) -> dict[str, Any]:
+    return {"id": eid, "label": eid, "participant": {}}
+
+
+def test_separate_annotons_are_alternatives_and_complex_units_are_required() -> None:
+    """Co-required gene products are declared as units of one complex, not as annotons."""
+    units = [{"id": u, "label": u} for u in ("u1", "u2")]
+    complex_annoton = {
+        "id": "cplx",
+        "label": "cplx",
+        "participant": {"protein_complex": {"active_units": units}},
+    }
+    model = module_to_fba(
+        _module_doc(
+            {
+                "id": "gpr",
+                "parts": [
+                    _step("supply"),
+                    _step("either", annotons=[_annoton("p1"), _annoton("p2")]),
+                    _step("both", annotons=[complex_annoton]),
+                ],
+                "connections": [_flow("supply", "either"), _flow("either", "both")],
+            }
+        )
+    )
+    full = simulate_fba(model).total_export_flux
+    assert full == pytest.approx(DEFAULT_UPPER_BOUND)
+    for lost, export in (({"p1"}, full), ({"p1", "p2"}, 0.0), ({"u1"}, 0.0)):
+        sim = simulate_fba(model, settings={e: False for e in lost})
+        assert sim.total_export_flux == pytest.approx(export), lost
+
+
+def test_an_optional_part_of_a_step_does_not_limit_it() -> None:
+    """The accessory can be lost; the required parts cannot."""
+    parts = [
+        {"node": {"id": "core1", "label": "core1", "annotons": [_annoton("c1")]}},
+        {"node": {"id": "core2", "label": "core2", "annotons": [_annoton("c2")]}},
+        {
+            "optional": True,
+            "node": {"id": "extra", "label": "extra", "annotons": [_annoton("x1")]},
+        },
+    ]
+    model = module_to_fba(
+        _module_doc(
+            {
+                "id": "accessory",
+                "parts": [_step("supply"), _step("machine", parts=parts)],
+                "connections": [_flow("supply", "machine")],
+            }
+        )
+    )
+    assert {"c1", "c2", "x1"} <= {g.id for g in model.gpr_elements}
+    assert model.reaction_map()["machine"].gpr_rule_text == "(c1 & c2)"
+    lost = {e: simulate_fba(model, {e: False}) for e in ("x1", "c1")}
+    assert lost["x1"].reaction_fluxes["machine"] == pytest.approx(DEFAULT_UPPER_BOUND)
+    assert lost["x1"].gpr_capacities["x1"] == 0.0
+    assert lost["c1"].reaction_fluxes["machine"] == 0.0
+
+
+def test_optional_parts_count_only_where_nothing_else_is_declared() -> None:
+    def part(eid: str) -> dict[str, Any]:
+        node = {"id": f"{eid}_node", "label": eid, "annotons": [_annoton(eid)]}
+        return {"optional": True, "node": node}
+
+    model = module_to_fba(
+        _module_doc(
+            {
+                "id": "all_optional",
+                "parts": [
+                    _step("supply"),
+                    _step("menu", parts=[part("x1"), part("x2")]),
+                    # An accessory does not stand in for the step's own annoton.
+                    _step("own", annotons=[_annoton("e1")], parts=[part("x3")]),
+                    _step("lone", parts=[part("x4")]),
+                ],
+                "connections": [
+                    _flow("supply", "menu"),
+                    _flow("menu", "own"),
+                    _flow("own", "lone"),
+                ],
+            }
+        )
+    )
+    rules = {r.id: r.gpr_rule_text for r in model.reactions}
+    assert (rules["menu"], rules["own"], rules["lone"]) == ("(x1 | x2)", "e1", "x4")
+    full = DEFAULT_UPPER_BOUND
+    for lost, export in (
+        ({"x1"}, full),
+        ({"x1", "x2"}, 0.0),
+        ({"x3"}, full),
+        ({"e1"}, 0.0),
+        ({"x4"}, 0.0),
+    ):
+        sim = simulate_fba(model, settings={e: False for e in lost})
+        assert sim.total_export_flux == pytest.approx(export), lost
+
+
+COMPETITION = _module_doc(
+    {
+        "id": "competition",
+        "parts": [_step(n) for n in ("a", "rival", "b", "rival_end")],
+        "connections": [
+            _flow("a", "b"),
+            _flow("rival", "rival_end"),
+            {
+                "source": "rival",
+                "target": "b",
+                "connection_type": "NEGATIVELY_REGULATES",
+            },
+        ],
+    }
+)
+
+
+def test_competing_inhibition_applies_once() -> None:
+    """The factor limits the inhibited step, not that step and again the handoff into it."""
+    model = module_to_fba(COMPETITION)
+    inhibited = simulate_fba(model)
+    expected = DEFAULT_UPPER_BOUND * COMPETING_INHIBITOR_FACTOR
+    assert inhibited.reaction_bounds["b"] == pytest.approx(expected)
+    assert inhibited.reaction_fluxes["b"] == pytest.approx(expected)
+    released = simulate_fba(model, settings={"rival": False})
+    assert released.reaction_fluxes["b"] == pytest.approx(DEFAULT_UPPER_BOUND)
+
+
+def test_losing_ehd1_stops_its_recycling_step() -> None:
+    """The module cites PMID:15020713 for it, so the optional Rab11 part must not stand in for EHD1."""
+    path = ROOT / "modules/endosomal_trafficking_routing.yaml"
+    model = module_to_fba(yaml.safe_load(path.read_text()))
+    lost = simulate_fba(model, settings={"ehd1_membrane_fission": False})
+    assert lost.gpr_capacities["ehd1_recycling_branch"] == 0.0
+
+
 def _cases() -> list[tuple[str, FBAModel, dict[str, bool | float]]]:
     """Every curated scenario plus knockouts of each reaction and GPR element."""
     out: list[tuple[str, FBAModel, dict[str, bool | float]]] = []
@@ -371,6 +505,10 @@ def _cases() -> list[tuple[str, FBAModel, dict[str, bool | float]]]:
     out.append(
         ("reconverging", module_to_fba(RECONVERGING), {"t1": 0.5, "t2": 0.5})
     )
+    # No curated constraint-based module has a competing inhibitor.
+    competition = module_to_fba(COMPETITION)
+    out.append(("competition:baseline", competition, {}))
+    out.append(("competition:ko:rival", competition, {"rival": False}))
     return out
 
 
