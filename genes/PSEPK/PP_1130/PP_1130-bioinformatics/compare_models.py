@@ -30,10 +30,10 @@ def main():
         with plan7.HMMFile(path) as handle:
             model = handle.read()
         hits, = hmmer.hmmsearch(model, proteins, bit_cutoffs="gathering", cpus=1)
-        by_name = {hit.name: hit for hit in hits if hit.included}
+        by_name = {(hit.name.decode() if isinstance(hit.name, bytes) else hit.name): hit
+                   for hit in hits if hit.included}
         for rec in (target, shorter, control):
-            name = rec.id.encode() if isinstance(model.name, bytes) else rec.id
-            hit = by_name.get(name)
+            hit = by_name.get(rec.id)
             domains = [dom for dom in hit.domains if dom.included] if hit else []
             result = ", ".join(f"{dom.alignment.target_from}–{dom.alignment.target_to} ({dom.score:.1f} bits)"
                                for dom in domains) or "no domain passes GA"
