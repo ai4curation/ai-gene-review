@@ -13,4 +13,8 @@
 
 ## Scope of the kinase result
 
-The mouse genetics and the two associations ground the ISO proposals. The cached abstract does not identify a human KDF1 binding construct or a human IKKα half-life measurement. [PMID:32239614, “With biochemical and mouse genetics approach, we further demonstrate that the interaction of IKKα and KDF1 is essential for epidermal differentiation.”]
+The paper identifies the primary keratinocytes as mouse cells. [PMID:32239614, Cell culture, “Primary mouse keratinocytes were isolated using previously reported methods [49].”]
+
+Figure 1D establishes an association between endogenous Kdf1 and IKKα after differentiation, which grounds the kinase-binding transfer from mouse A2A9F4. [PMID:32239614, “Interestingly, endogenous co-immunoprecipitation can only be detected in differentiated keratinocytes, suggesting that endogenous KDF1 associates with IKKα specifically in differentiated cells (Fig 1D, quantification in Fig EV1A, and source data in Fig EV1B).”]
+
+The cycloheximide time course compares wild-type and Kdf1-knockout keratinocytes and grounds the stabilization transfer from the same donor. [PMID:32239614, Figure 4B–C, “WT and KDF1 KO keratinocytes were treated with 20 nM cycloheximide (CHX).” “Instead, stability of IKKα exhibits a significant decrease in KDF1 KO cells (Fig 4B and quantification in 4C).”]
