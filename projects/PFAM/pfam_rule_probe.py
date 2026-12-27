@@ -125,8 +125,12 @@ def main() -> int:
     rows = []
     with gzip.open(path, "rt", newline="") as fh:
         for r in csv.DictReader(fh, delimiter="\t"):
-            sigs = set(filter(None, (r["Pfam"] + r["InterPro"] + r.get("PANTHER", "")
-                                     + r.get("NCBIfam", "") + r.get("CDD", "")).split(";")))
+            # split each column on its own: joining them first would fuse two accessions
+            # if a column ever came without its trailing separator
+            sigs = {
+                s for col in ("Pfam", "InterPro", "PANTHER", "NCBIfam", "CDD")
+                for s in (r.get(col) or "").split(";") if s
+            }
             sigs |= {s.split(":")[0] for s in sigs}
             if any(x not in sigs for x in args.require) or any(x in sigs for x in args.exclude):
                 continue
