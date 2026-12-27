@@ -54,9 +54,13 @@
   (IEA/InterPro) TOO_GENERAL.
 - GO:0005125 cytokine activity (IBA) MODIFY -> GO:0048018 receptor ligand activity
   (TERM_SCOPING_PROBLEM at the PTHR12027 root), mirroring WNT1.
-- GO:0016055 Wnt signaling pathway (IEA + IMP PMID:19951988) TOO_GENERAL: more specific
-  pathways are asserted (GO:0060070 canonical; and specific non-canonical outputs GO:0046330
-  JNK, GO:0051897 PI3K/AKT are kept).
+- GO:0016055 Wnt signaling pathway: the IEA (InterPro) row -> TOO_GENERAL, because WNT16 is
+  curated to two specific descendants of GO:0016055, namely GO:0060070 canonical Wnt signaling
+  pathway (osteoblasts, leukemia) and GO:0035567 non-canonical Wnt signaling pathway
+  (keratinocyte JNK). The IMP (PMID:19951988) row -> MODIFY to GO:0035567 non-canonical Wnt
+  signaling pathway, anchored on the PMID:17200136 beta-catenin-independent JNK evidence.
+  (GO:0046330 JNK cascade and GO:0051897 PI3K/AKT are kept separately as downstream outputs;
+  they are NOT descendants of GO:0016055, so they do not themselves justify TOO_GENERAL.)
 - GO:0060070 canonical Wnt signaling pathway ACCEPT (IBA; canonical in osteoblasts).
 - GO:0005737 cytoplasm (IDA, keratinocytes, PMID:17200136) MARK_AS_OVER_ANNOTATED: cytoplasmic
   staining of a secreted ligand reflects biosynthesis/secretory transit, not a functional
