@@ -90,12 +90,18 @@ a catalytic-domain signature will misfire on every pseudoenzyme in the family.
 
 `GO:0007596` blood coagulation is **kept as non-core** rather than corrected laterally,
 which is a deliberate departure from how the fibrinolysis batch handled the equivalent rows.
-Protein Z's effect is anticoagulant, so a signed term would be the negative one — but this
-gene has no signed row to point at, and unlike that batch there is no asserted replacement
-in this review that the evidence reaches. The direction is recorded in the reason instead of
+Protein Z's effect is anticoagulant, so a signed term would be the negative one — but this row's own evidence does not establish a direction, which is the test the project sets for a MODIFY's
+replacement. (Correction, 2026-12-27: this sentence previously gave two other tests - that the gene has no signed
+row to point at, and that no asserted replacement in this review reaches it. Both are superseded; the review file
+records them as an inconsistency across the five genes and corrects to the single test above.) The direction is recorded in the reason instead of
 manufactured as a term.
 
-The ER lumen and Golgi lumen rows come from Reactome's gamma-carboxylation and transport
+The ER lumen and Golgi lumen TAS rows come from Reactome's gamma-carboxylation and transport
 events — where the Gla domain is *made*, which every vitamin K-dependent factor passes
 through — so under the organelle policy they are transit rather than residence, and are
 marked over-annotated.
+
+**A correction to this file (2026-12-27).** Two of the six secretory-route rows are ARBA mappings on
+`GO_REF:0000117`, not Reactome rows; the paragraph above described the whole group as Reactome's. The verdict is
+unchanged either way, and the review file separates the two provenances on the rows themselves.
+

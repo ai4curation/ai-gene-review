@@ -24,9 +24,10 @@ and it explains the thrombin specificity.
 
 Only 13 GOA rows, and **nothing records the glycosaminoglycan dependence** — no heparin
 binding, no glycosaminoglycan binding, no term for the dermatan sulfate preference that is
-the protein's defining feature. SERPINA5, reviewed in the previous batch, does carry
-`GO:0008201` heparin binding, so the absence here is not a convention. Raised as a
-`suggested_questions` entry.
+the protein's defining feature. SERPINA5, reviewed in the previous batch, does carry `GO:0008201` heparin binding, so the absence here is not a
+convention. (Correction, 2026-12-27: this previously ended "Raised as a `suggested_questions` entry". The review
+no longer only asks the question - it asserts `GO:0008201` as a NEW row, grounded on the mutagenesis and variant
+features of the UniProt record and on PMID:1939083.)
 
 Also absent: [UniProtKB:P05546 "FUNCTION: Peptides at the N-terminal of HC-II have chemotactic
 activity for both monocytes and neutrophils."] — an experimentally supported activity of a
