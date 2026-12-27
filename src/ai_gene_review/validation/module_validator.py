@@ -48,6 +48,11 @@ sufficient:
   exact PTN id with a positive, non-negated IBD row. PTNs *cited as evidence*
   ``source_id`` are also checked, but only for attestation (PAINT slice or a
   machine-fetched ``*-goa.tsv``), since IRD/IKR nodes are legitimate provenance.
+* **Clade nodes** in ``family.clade_nodes`` delimit membership only and need no
+  IBD. They are checked against the family tree of the pinned PANTHER release:
+  the node must be in the tree of a family the descriptor names, and the
+  representative members that are leaves of that tree must sit below it (see
+  ``ai_gene_review.validation.module_clade_nodes``).
 * **Family membership**: a descriptor's declared family must actually contain the
   protein it names in ``representative_members``, per PANTHER's sequence
   classification (the member index built into ``.cache/panther/panther-members-<release>.tsv``
@@ -97,6 +102,12 @@ from ai_gene_review.etl.panther_families import (
     load_member_index_alternates,
     load_subfamily_counts,
     member_index_path,
+)
+from ai_gene_review.etl.panther_trees import load_family as load_panther_tree
+from ai_gene_review.validation.module_clade_nodes import (
+    TreeLoader,
+    iter_clade_node_uses,
+    validate_clade_nodes,
 )
 from ai_gene_review.validation.quote_check import Outcome as QuoteOutcome
 from ai_gene_review.validation.quote_check import check_document
@@ -1533,10 +1544,12 @@ def validate_terms(
 
     for curie, label in terms:
         if PTN_ID_RE.match(curie):
-            # PTN ancestral nodes share the PANTHER prefix but are not in the
-            # PANTHER OBO (which covers families/subfamilies). They get a
-            # stronger check than existence in validate_paint_ptns: a declared
-            # node must carry real, positive, non-negated PAINT IBD support.
+            # PTN nodes share the PANTHER prefix but are not in the PANTHER OBO
+            # (which covers families/subfamilies). An ancestral node gets a
+            # stronger check than existence in validate_paint_ptns (it must
+            # carry positive, non-negated PAINT IBD support); a clade node is
+            # checked against its family tree, and its label against the bare
+            # id, in validate_clade_nodes.
             continue
         prefix = curie.split(":", 1)[0] if ":" in curie else curie
         if prefix not in adapter_map:
@@ -1932,6 +1945,7 @@ def validate_module_file(
     family_reviews_dir: Optional[Path] = None,
     pfam_reviews_dir: Optional[Path] = None,
     term_cache: Optional[Dict[Tuple[str, str], Tuple[str, Optional[str], Set[str]]]] = None,
+    tree_loader: Optional[TreeLoader] = None,
 ) -> ModuleValidationResult:
     """Validate module grounding, structure, evidence, and functional agreement.
 
@@ -1945,6 +1959,9 @@ def validate_module_file(
     and explicit family exclusions block. Results include structured findings.
     ``term_cache`` can share ontology lookups across one immutable batch; it
     does not cache document validation or persist across CLI runs.
+    ``tree_loader`` returns the PANTHER tree of a family for the
+    ``family.clade_nodes`` check; by default trees are fetched and cached by
+    ``ai_gene_review.etl.panther_trees`` only when a module declares clade nodes.
     """
     path = Path(path)
     project_root = Path(__file__).resolve().parents[3]
@@ -2037,6 +2054,14 @@ def validate_module_file(
                 load_goa_attested_ptns(project_root / "genes"),
             )
         )
+
+    clade_uses = list(iter_clade_node_uses(doc))
+    if clade_uses:
+        clade_errors, clade_warnings = validate_clade_nodes(
+            clade_uses, tree_loader or load_panther_tree
+        )
+        errors.extend(clade_errors)
+        warnings.extend(clade_warnings)
 
     # Conformance: verify every `conforms_to` bundle against its template motif.
     # Templates are sibling module files, so they are resolved from the file's
