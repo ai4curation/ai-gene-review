@@ -3,9 +3,44 @@ title: "P. putida Gene Annotation Review Project"
 maturity: IN_PROGRESS
 tags: [BIOLOGY_DOMAIN]
 species: [PSEPK]
+sidecars:
+  slide_assets:
+    - P_PUTIDA/slides/actions-bar.svg
+    - P_PUTIDA/slides/d-ala-hole.svg
+    - P_PUTIDA/slides/module-first-workflow.svg
+    - P_PUTIDA/slides/ppu00470-batch-page.jpg
+manifest:
+  slides:
+    - href: P_PUTIDA/slides/P_PUTIDA-slides.html
+      description: AI generated
+  artifacts:
+    - href: https://claude.ai/artifact/VKu1DkAxygSJMd4VvmN5Mn
+      title: Project brief
+index_group: BACTERIA
 ---
 
 # P. putida Gene Annotation Review Project
+
+**Bottom line:** *Pseudomonas putida* KT2440 is a metabolically versatile soil
+bacterium used for bioremediation and biotechnology, and almost all of its GO
+annotation comes from automated pipelines. The project started with selected
+genes (18, then batches of 50 and 16) and in July 2026 became a genome-wide,
+pathway-by-pathway review of the 5,527-protein reference proteome: each batch
+starts from a curated module, asks which steps KT2440 can satisfy, and reviews
+only the genes needed to fill or resolve those steps. In a September 2026 snapshot
+the repo held 921 PSEPK gene reviews (5,324 annotation rows: 2,288 accepted,
+990 kept as non-core, 857 marked over-annotated, 391 modified, 243 removed,
+470 proposed as `NEW`, 85 undecided) and 138 pathway batch pages under
+`P_PUTIDA/batches/`, from about 200 PRs; both counts grow as
+batches land. Batches record unresolved steps as explicit holes rather than forcing a
+paralog into them (for example, the cytoplasmic D-alanine source for cell-wall
+synthesis). The "Completed Reviews" tables below list only the first 84 genes,
+and the status columns in `data/psepk_pathway_worklist.tsv` have not been
+updated since the pilot.
+
+We did this because a module-first pass spends review effort where a pathway
+has a missing, ambiguous or over-propagated step, which scales to a whole
+bacterial genome where gene-by-gene review would not.
 
 ## Overview
 
@@ -21,6 +56,93 @@ Systematic AI-assisted review of GO annotations for *Pseudomonas putida*, focusi
 
 ## Genome-wide expansion
 
+### Transcription factors and regulatory evidence
+
+KT2440 is the pilot for the TF project's
+[bacterial regulon evidence workstream](TRANSCRIPTION_FACTORS/bacterial-regulon-evidence.md).
+It will reconcile a whole-proteome TF candidate inventory with existing PSEPK
+reviews, then curate by regulatory system and protein family. TF identity,
+regulatory relationships, and iModulon membership remain separately sourced
+claims. The workstream links RegPrecise, CollecTF, PRODORIC, iModulonDB, genome
+annotations, and TF/effector resources without treating database agreement as
+independent evidence.
+
+- [x] Establish scope, source register, evidence boundaries, and pilot milestones.
+- [x] Audit the existing iModulon prototype and document prerequisites for reuse.
+- [x] Build the provisional TF census and [coverage report](P_PUTIDA/tf_census/data/coverage.md), retaining unresolved identities and role classifications.
+- [x] Select [20 calibration cases](P_PUTIDA/tf_census/data/calibration.tsv) and document [reproducible builds](P_PUTIDA/tf_census/README.md).
+- [x] Repair and validate all 84 PRECISE321 module imports; complete [20 scoped calibration assessments](P_PUTIDA/tf_census/calibration-review.md) and [importer checks](P_PUTIDA/tf_census/imodulon/calibration-results.md).
+- [x] Complete [carbon-utilization batch 1](P_PUTIDA/batches/tf_carbon_utilization_01.md): BenR, HexR, PtxS and CbrB, with structured target evidence and pathway-regulatory context.
+- [x] Complete [signaling/RNA batch 2](P_PUTIDA/batches/tf_signaling_rna_02.md): GacA, FleQ, RpoS and Hfq, with ten target relationships and explicit regulatory levels.
+- [x] Complete [DNA-damage batch 3](P_PUTIDA/batches/tf_dna_damage_03.md): Ada and LexA2 ([PR #8464](https://github.com/ai4curation/ai-gene-review/pull/8464)).
+- [x] Complete [unnamed-regulator batch 4](P_PUTIDA/batches/tf_unnamed_04.md): PP_2597, PP_4754 and PP_4660 ([PR #8487](https://github.com/ai4curation/ai-gene-review/pull/8487)).
+- [x] Complete [sigma/nucleoid batch 5](P_PUTIDA/batches/tf_sigma_nucleoid_05.md): PvdS and TurB ([PR #8489](https://github.com/ai4curation/ai-gene-review/pull/8489)).
+- [x] Complete [sigma-factor batch 6](P_PUTIDA/batches/tf_sigma_06.md): RpoD/PP_0387, RpoH/PP_5108 and FliA/PP_4341 ([PR #8807](https://github.com/ai4curation/ai-gene-review/pull/8807), merged 2026-12-19).
+- [x] Complete all 20 calibration cases: [boundary batch 7](P_PUTIDA/batches/tf_boundaries_07.md) covers CheY and FlgM ([PR #8815](https://github.com/ai4curation/ai-gene-review/pull/8815)); [batch 8](P_PUTIDA/batches/tf_calibration_08.md) covers RsmE/PP_3832, KsgA/PP_0401 and plasmid XylR ([PR #8917](https://github.com/ai4curation/ai-gene-review/pull/8917)). All are merged and validated as reconciled on 2026-12-23 (UTC); the non-TF and out-of-proteome controls retain their scope boundaries.
+- [x] Complete [nitrogen batch 9](P_PUTIDA/batches/tf_nitrogen_09.md): NtrC and RpoN ([PR #8981](https://github.com/ai4curation/ai-gene-review/pull/8981)), with nitrogen-utilization target context and explicit sigma-factor provenance.
+- [x] Complete [aromatic batch 10](P_PUTIDA/batches/tf_aromatic_10.md): CatR and TtgR ([PR #9223](https://github.com/ai4curation/ai-gene-review/pull/9223)), retaining strain limits on promoter and efflux-regulatory evidence.
+- [x] Complete [carbon batch 11](P_PUTIDA/batches/tf_carbon_11.md): PcaR and GlpR ([PR #9292](https://github.com/ai4curation/ai-gene-review/pull/9292)), distinguishing measured promoter regulation from predicted binding sites.
+- [ ] Complete regulatory-system batches, followed by remaining family-based batches.
+
+The initial candidate union contains 647 proteins: 422 provisional main-TF
+candidates, 59 related regulators, 141 unresolved roles and 25 boundary cases
+excluded from the main queue by triage. As of the 2026-12-23 status rebuild (UTC), 67 candidates have existing review
+files; file presence is not evidence of a current or validated review. The census
+joins RegPrecise and published PRECISE321 regulator identities by accession/locus,
+with source provenance and explicit alias conflicts.
+
+### Non-enzyme, non-TF backlog
+
+This follow-on lane starts from the genome-wide partition and selects
+reference-proteome proteins that are not already in `genes/PSEPK/`, are not in
+the TF census candidate union, and do not carry an EC number, a UniProt
+catalytic `FUNCTION` statement, or a strongly enzyme-like product name. Build
+the current queue directly from the checked-in metadata and review folders:
+
+```bash
+python3 projects/P_PUTIDA/build_non_enzyme_worklist.py --format markdown
+```
+
+No generated worklist TSV is committed; rerunning the script measures progress
+from review files that actually exist. The counts below are as of 2026-12-13,
+with filters applied in table order so each row is disjoint. The enzyme-name
+filter intentionally keeps sensor histidine kinases and other enzyme-suffix
+signaling proteins out of this lane; they need a small follow-on lane rather
+than being folded into the non-enzyme backlog. The initial grouping leaves the
+largest DUF/unknown block until after named systems with experimental or
+ortholog evidence and matches transporters by gene, product, and function text
+rather than generic `Transport` or `Electron transport` keywords.
+
+| Disposition | Proteins |
+|---|---:|
+| Already in genes/PSEPK/ | 1025 |
+| TF-census candidates after existing reviews | 587 |
+| EC/catalytic/name enzyme filter after existing reviews and TFs | 1192 |
+| **Non-enzyme, non-TF worklist** | **2723** |
+| **PSEPK partition total** | **5527** |
+
+| Order | Group | Proteins |
+|---:|---|---:|
+| 10 | ABC transporters and solute-binding proteins | 165 |
+| 11 | MFS transporters | 52 |
+| 12 | TonB-dependent receptors and outer-membrane porins | 37 |
+| 13 | Other transporters and membrane carriers | 324 |
+| 20 | Chemoreceptors and chemotaxis | 59 |
+| 30 | Flagellum assembly and motility | 11 |
+| 40 | Pili, fimbriae, and twitching motility | 9 |
+| 50 | Protein secretion systems | 46 |
+| 60 | Outer-membrane and envelope proteins | 113 |
+| 70 | Ribosome and translation factors | 96 |
+| 80 | Chaperones and protein-folding factors | 19 |
+| 90 | Toxin-antitoxin systems | 21 |
+| 100 | Phage and mobile-element proteins | 100 |
+| 110 | Binding and structural proteins | 53 |
+| 800 | Other named non-enzyme proteins | 369 |
+| 900 | DUF and unknown-function proteins | 1249 |
+|  | **Total** | **2723** |
+
+### Pathway coverage
+
 The next phase expands the project from selected genes to a pathway-by-pathway
 review of the KT2440 reference proteome. The working pattern is manual pathway
 hole filling: start with a curated module, ask which steps are satisfiable in
@@ -33,6 +155,12 @@ the module order, triage rules, module-editing expectations, and the first-pass
 metadata snapshot. This phase deliberately separates metadata discovery from
 full gene-review seeding: the first pass uses UniProt REST TSV metadata only,
 not full UniProt flat files, GOA downloads, PMID caches, or review YAML stubs.
+
+The current focused batch is
+[phosphatidylglycerol and cardiolipin biosynthesis](P_PUTIDA/batches/ppu00564_bacterial_phosphatidylglycerol_cardiolipin_biosynthesis.md).
+It curates the connected route from CDP-diacylglycerol through
+phosphatidylglycerol to alternative bacterial cardiolipin synthase reactions,
+with uncertain PSEPK PLD-family paralogs kept as explicit knowledge gaps.
 
 Lightweight data products:
 
@@ -68,6 +196,9 @@ Lightweight data products:
   checklist from KEGG/UniPathway membership.
 - `projects/P_PUTIDA/batches/ppu00400_tryptophan_biosynthesis.md` is the first
   pilot pathway checklist.
+- [Gallate catabolism batch](P_PUTIDA/batches/ppu00362_bacterial_gallate_catabolism.md)
+  curates the optional GalP entry context and the required GalA-D-B-C reaction
+  sequence represented by the reusable bacterial module.
 
 While the Edison-backed Falcon route is unavailable, use OpenScientist for
 gene-level research with a full two-hour provider allowance:
@@ -345,10 +476,55 @@ or are differently named / fused in *Pseudomonas* (trpG, pheC, tyrA).
 - [x] Complete Falcon module + pathway + PSEPK research for `ppu00400`.
 - [x] Fetch, run Asta, curate, and validate the first pilot gene batch: 28/28 KEGG `ppu00400` members.
 - [x] Open the first module/pathway PR for `ppu00400` / `tryptophan_biosynthesis`: [PR #1874](https://github.com/ai4curation/ai-gene-review/pull/1874).
+- [x] Curate the `ppu00470` D-amino-acid cell-wall precursor-supply boundary,
+  preserving the unresolved cytoplasmic D-alanine source as a real hole.
+- [ ] Publish the focused five-part `bacterial_aspartate_to_threonine_biosynthesis`
+  batch with eight reviewed PSEPK pathway/paralog candidates.
 - [ ] For each later module batch, full `fetch-gene` only the genes selected by module review.
 - [ ] Track module satisfiability gaps, over-annotations, missing GO terms, and candidate new module documents.
+- [x] Curate the PP_2842-PP_2849 UreA-G urease biogenesis and urea-hydrolysis batch as a separate three-stage module.
 
 # NOTES
+
+## 2026-08-11
+
+Created the urease-biogenesis and urea-hydrolysis batch from the complete
+reviewed PP_2842-PP_2849 `ureDABCEFG` locus. This corrects the first-pass
+partition, which split `ureABC` into the broad KEGG arginine map and the four
+activation proteins into a generic folding/turnover bucket. The reusable module
+now separates apo-UreABC assembly, UreDEFG-dependent nickel/GTP activation, and
+mature urea hydrolysis. General nickel uptake, urea transport, `ureJ`, and
+downstream ammonia assimilation are recorded as context or follow-up rather
+than core parts. Historical artifacts from `86cf4fd8e9` were inspected only
+path-by-path; no giant commit was rebased or cherry-picked.
+
+Curated the focused D-amino-acid cell-wall precursor-supply batch from broad
+KEGG pathway `ppu00470`. The reusable module has three substantive parts:
+MurI-dependent D-glutamate production, cytoplasmic D-alanine production, and
+D-Ala-D-Ala ligation. The Ddl step uses DdlA-like and DdlB-like PANTHER
+subfamilies as potentially redundant variants rather than inventing distinct
+reactions for each KT2440 paralog.
+
+The pathway is not fully satisfiable from current evidence. Q88GJ9 Alr/BSR has
+a signal peptide, experimentally detected periplasmic activity, strong
+lysine/arginine preference, and no detectable peptidoglycan effect under the
+tested conditions. Q88CB2 DadX is cytoplasmic and alanine-specific, but its
+direct contribution to cell-wall D-alanine has not been tested. The batch
+therefore records DadX as `candidate_uncertain` and does not force either
+racemase into the species-specific module assignment.
+
+Started the focused bacterial aspartate-to-threonine batch from current
+`origin/main`. The new boundary contains five ordered reactions: two shared
+aspartate-family trunk reactions, homoserine formation shared with methionine,
+and the ThrB/ThrC threonine-specific pair. Exact PSEPK representatives are
+Q88EI9, Q88LE4, Q88MU8, Q88RK8, and Q88MU7. Q88LE2, Q88Q34, and Q88Q36 are
+reviewed as paralog candidates without assuming equivalent in-vivo flux.
+
+OpenScientist jobs were started for all eight genes, the reusable module, and
+the module + ppu00260 + PSEPK satisfiability question with the full 8100/7200
+allowances. The annotation-reviewer was consulted explicitly. Historical
+commit `86cf4fd8e9` was inspected read-only; no giant cherry-pick or old broad
+module restoration was used.
 
 ## 2026-07-05
 

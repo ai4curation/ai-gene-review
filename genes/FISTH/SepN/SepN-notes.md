@@ -65,7 +65,7 @@ gated cell-cell molecular exchange. SepN is the FraD-interacting component that 
 ### Topology / membrane localization
 By orthology, SepN is a bitopic cytoplasmic-membrane protein with an N-terminal
 transmembrane helix anchoring a large cytoplasmic domain. G6FVY1 has a strongly
-hydrophobic N-terminal segment (approximately residues 8–28, `FLTLYIIGVTYTFTKMIESI`)
+hydrophobic N-terminal segment (approximately residues 11–30, `FLTLYIIGVTYTFTKMIESI`)
 consistent with this bitopic topology, anchoring the plug in the cytoplasmic (plasma)
 membrane.
 

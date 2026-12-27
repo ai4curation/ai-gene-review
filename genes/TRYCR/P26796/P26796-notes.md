@@ -1,0 +1,10 @@
+# P0 (uL10) of the T. cruzi cytosolic ribosome
+
+The L15558 cDNA translates to the full 323 residues of reviewed UniProt P26796, protein AAA30236.1. The other source deposits are not identical full translations: X65066 encodes 321 residues and X62144 contains a 78-residue fragment. They are not used as interchangeable residue-level references. [L15558](https://www.ebi.ac.uk/ena/browser/view/L15558) · [X65066](https://www.ebi.ac.uk/ena/browser/view/X65066) · [X62144](https://www.ebi.ac.uk/ena/browser/view/X62144)
+
+The T. cruzi stalk interaction study identifies TcP0 alongside TcP1α, TcP1β, TcP2α and TcP2β in a pentamer. Surface plasmon resonance resolves a hierarchy in their association and detects weaker binding of elongation factor 2 to P0 than to the four small stalk proteins. The experiment identifies assembly of the stalk. Yeast P0 experiments separately support large-subunit rRNA binding and participation of P0 in late 60S maturation. The reviewed T. cruzi annotations distinguish those organism-level evidence sources. [T. cruzi study](https://pubmed.ncbi.nlm.nih.gov/21360618/) · [Yeast RNA-binding study](https://pubmed.ncbi.nlm.nih.gov/19346338/) · [Yeast maturation study](https://pubmed.ncbi.nlm.nih.gov/19789271/)
+
+## PAINT coverage
+
+PANTHER release 19.0 places T. brucei Q386V3 at the TreeGrafter donor PTN002326625 (AN139), with L. major E9ADB9 elsewhere in PTHR45699. The T. cruzi accession has no leaf in that release. Both reference species receive GO:0003735, GO:0070180, GO:0002181 and GO:0022625 from root PTN000474664. The fifth TreeGrafter row, GO:0000027, is not a root IBD assertion and is excluded from the terminal-coverage request. [Tree](https://www.pantherdb.org/panther/family.do?clsAccession=PTHR45699) · [PAINT snapshot](https://data.pantherdb.org/ftp/downloads/paint/19.0/2026-08-28/IBD.gaf) · [QuickGO reference annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=UniProtKB%3AQ386V3%2CUniProtKB%3AE9ADB9)
+Falcon and Perplexity were unavailable. The source checks above were performed manually.

@@ -1,0 +1,26 @@
+# Curation Notes for Saccharomyces cerevisiae PMC1 (UniProtKB:P38929)
+
+## 1. Gene Identity and Phylogenetic Placement in PANTHER:PTHR24093
+- **Gene / Locus / UniProt**: `PMC1` / `YGL006W` (`SGD:S000002974`, `UniProtKB:P38929`, sequence version `1`, 1173 aa).
+- **PANTHER 19.0 Subfamily & Clade**: Classified in basal/paraphyletic eukaryotic P2B subfamily `PANTHER:PTHR24093:SF369` (`CALCIUM-TRANSPORTING ATPASE`, leaf `PTN000643944`), nested within the 26-leaf **Fungi speciation clade `PANTHER:PTN002515583`** under Opisthokonta `PTN000643846`.
+- **Conserved Catalytic & Single-Site-II Residues**: Native sequence analysis (`interpro/panther/PTHR24093/PTHR24093-bioinformatics/RESULTS.md`) confirms retention of the full P-type catalytic core and single-ion Site II Ca2+-binding pocket:
+  - A-domain dephosphorylation loop: `243-TGES-246` (`Glu245`).
+  - TM4 Site II Ca2+ ligand: `PEGLP` (`Glu403`, homologous to `Glu433` in human `ATP2B1`).
+  - P-domain 4-aspartylphosphate active site: `DKTGTLT` (`Asp445`, homologous to `Asp475` in human `ATP2B1`).
+  - P-domain Mg2+-coordinating loop: `TGDGTND` (`Asp841`/`Asp845`).
+  - TM6 Site II Ca2+ dyad: `WINLIMD` (`Asn937`/`Asp941`, homologous to `Asn891`/`Asp895` in human `ATP2B1`).
+- **Complete Loss of C-Terminal Calmodulin-Binding Autoinhibitory Domain & Compartment Switch**: Unlike metazoan plasma-membrane PMCAs (including `C. elegans` `mca-3` in the same PANTHER subfamily `SF369`), `S. cerevisiae` `Pmc1p` has an unalignable cytosolic C-terminal tail (`1101–1173`) containing zero tryptophan residues across `1101–1173` and lacks any N- or C-terminal calmodulin-binding autoinhibitory helix ([PMID:23569283, "the plant and animal orthologs of Pmc1p have a calmodulin-binding autoinhibitory domain, which is absent in the yeast protein"]). Instead of direct calmodulin activation at the plasma membrane, `PMC1` resides exclusively in the **fungal vacuolar membrane (`GO:0000329`)** and is regulated transcriptionally (induced up to 500-fold) by Ca2+/calmodulin-activated calcineurin and the transcription factor Crz1p ([PMID:7507493], [PMID:8628289], [PMID:10431803]).
+
+## 2. Key Literature Synthesis & Existing Annotation Decisions
+- **Vacuolar Membrane Localization vs Erroneous Root `GO:0005886` (`plasma membrane`) IBA**:
+  - Cunningham & Fink ([PMID:7507493, "The PMC1 gene of Saccharomyces cerevisiae encodes a vacuole membrane protein that is 40% identical to the plasma membrane Ca2+ ATPases (PMCAs) of mammalian cells. Mutants lacking PMC1 grow well in standard media, but sequester Ca2+ into the vacuole at 20% of the wild-type levels."]), live-cell `Pmc1-GFP` imaging ([PMID:24124599, "a GFP fusion of the Pmc1 Ca2+-ATPase that exclusively localizes to the vacuolar membrane"]), and SWAT-GFP proteomics ([PMID:26928762]) establish exclusive localization to the fungal vacuolar membrane (`GO:0000329` -> `ACCEPT`).
+  - Conversely, the `GO:0005886` (`plasma membrane`) IBA row descends unpruned from the pre-LUCA family root `PANTHER:PTN000642960` and is **false** for the entire fungal `PMC1` clade `PANTHER:PTN002515583` -> **`REMOVE`** (matching `member_exceptions` on `GO:0005886` in `interpro/panther/PTHR24093/PTHR24093-review.yaml`).
+- **Calcineurin Coupling & Synthetic Lethality with `PMR1`**:
+  - Under standard low-Ca2+ conditions, Golgi `Pmr1p` is the primary housekeeping Ca2+/Mn2+ pump and `Vcx1p` mediates rapid low-affinity vacuolar H+/Ca2+ exchange; under high extracellular Ca2+ or `pmr1` loss, elevated cytosolic Ca2+ activates calcineurin, which posttranslationally inhibits `Vcx1p` while massively inducing `PMC1` expression to sequester cytosolic Ca2+ into the vacuole and prevent calcineurin-dependent growth arrest ([PMID:7507493], [PMID:8628289], [PMID:10431803], [PMID:23569283]).
+- **Granularity & Protein-Binding Policy**:
+  - Generic `GO:0000166` (`nucleotide binding`), `GO:0016020` (`membrane`), `GO:0005774` (`vacuolar membrane`), and `GO:0055074` (`calcium ion homeostasis`) IEA rows are marked `TOO_GENERAL` because specific terms (`GO:0005524` `ATP binding`, `GO:0000329` `fungal-type vacuole membrane`, `GO:0006874` `intracellular calcium ion homeostasis`) are asserted on this gene.
+  - Experimental IMP rows on `GO:0006816` (`calcium ion transport`, [PMID:7507493], [PMID:15280017]) and `GO:0055085` (`transmembrane transport`, [PMID:7507493]) are refined via `MODIFY` to `GO:0070588` (`calcium ion transmembrane transport`) because those papers directly assay transmembrane Ca2+ sequestration into vacuoles.
+  - High-throughput DHFR-PCA binary interaction rows (`GO:0005515` `protein binding` with vacuolar v-SNARE `Nyv1p`, `UniProtKB:P38310`, [PMID:18467557], [PMID:28183979]) are removed (`REMOVE`) under the `GO:0005515` protein-binding policy.
+
+## 3. External MOD Description Audit (`PMC1-deep-research-sgd.md`)
+- SGD's curated one-sentence summary accurately captures vacuolar Ca2+-ATPase function, cytosolic Ca2+ depletion, protection against calcineurin-mediated growth inhibition in high Ca2+, and AP-3 vacuolar targeting, but supplies zero inline literature citations and describes `Pmc1p` simply as `"similar to mammalian PMCA1a"` without noting that yeast `Pmc1p` lacks the C-terminal calmodulin-binding autoinhibitory domain of mammalian PMCAs (recorded as `MISSING_STATEMENT` in `reference_review.source_defects`).

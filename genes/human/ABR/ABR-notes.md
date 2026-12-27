@@ -402,8 +402,25 @@ Three of these were found by the PR reviewer, and all three were real.
   pleiotropic. Not annotated.
 - EspH (PMID:36219160) identifies ABR as the native host target of an EPEC effector binding
   the ABR GAP domain. Real and well-controlled, but a pathogen-side function; the host-side GO
-  content is "ABR has a GAP domain that restrains Rac1/Cdc42", which *is* now captured — this
-  paper supplies the human IMP for `GO:0035021`.
+  content is "ABR has a GAP domain that restrains Rac1/Cdc42", which is switch-level evidence
+  until a concrete downstream host process is resolved.
+
+## Small-GTPase option-C rework
+
+The December 2026 small-GTPase policy rework withdrew two `NEW` target-branch proposals:
+
+- `GO:0035021 negative regulation of Rac protein signal transduction`, supported directly by
+  the human EPEC/HeLa Rac1-GTP result in PMID:36219160 and corroborated by Abr/Bcr loss in mouse
+  macrophages, neutrophils, CD4+ T cells and neurons.
+- `GO:0035025 positive regulation of Rho protein signal transduction`, supported by ABR DH-domain
+  RHOA exchange in PMID:7479768 and by Abr-mediated Rho-zone amplification in Xenopus wound repair
+  in PMID:21295482.
+
+Both withdrawals are information loss from the old target branch rather than evidence against the
+biochemistry. The human Rac row measures Rac1-GTP and Cdc42-GTP after ABR knockdown but not the
+downstream host process, the mouse Rac-directed outputs are cross-species, and the wound-repair Rho
+zone is Xenopus evidence. The review now keeps those switch-level claims in the description, core
+functions and suggested questions rather than proposing another family-level Rac/Rho BP replacement.
 
 ## Provider record (affinage)
 

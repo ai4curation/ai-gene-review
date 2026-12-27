@@ -20,6 +20,8 @@ Master mitotic regulator. Ser/Thr kinase activity is biochemically demonstrated.
 - [PMID:21965528 "Ark1 phosphorylation of polo kinase Plo1 within the linker region between the kinase domain and polo boxes drives Plo1 onto the spindle poles where it promotes mitosis."] — Aurora drives Plo1 to SPB promoting G2-M; mitotic SPB localization.
 - [PMID:23333317 "promoting recruitment of Polo to Cut12 and the SPB and elevating global Polo kinase activity throughout the cell"] — Plo1-Cut12 binding (SPBC649.05 = cut12).
 - [PMID:10436027 "Plo1 associates with the mitotic but not interphase spindle pole body (SPB). SPB association of Plo1 is the earliest fission yeast mitotic event recorded to date."] — mitotic SPB localization.
+- [PMID:34133218 "Although the Polo kinase Plo1 is not necessary for Sad1 redistribution, it localizes to the SPB region connected to the centromere, and its activity is vital for redistribution of other SPB ring proteins and for complete NEBD at the SPB to allow for SPB insertion."] — direct SIM and chemical-genetic support for Plo1 at the nuclear-facing SPB and for its role in localized NE breakdown/SPB insertion. The authors explicitly state that direct phosphorylation of Sad1 has not been detected, so the substrate remains unresolved.
+- [PMID:21131906 "Sid4 ubiquitination delays recruitment of the Polo-like kinase and SIN activator, Plo1, to spindle pole bodies (SPBs)"] — Dma1-dependent Sid4 ubiquitination controls the timing of Plo1 recruitment during checkpoint arrest; this paper supports regulated SPB recruitment, while Plo1 kinase activity is established more directly by the assays cited above.
 
 ### Spindle / spindle organization
 - [PMID:7744248 "Loss of plo1+ function leads to a mitotic arrest in which condensed chromosomes are associated with a monopolar spindle"] — required for bipolar spindle formation.
@@ -58,3 +60,30 @@ Master mitotic regulator. Ser/Thr kinase activity is biochemically demonstrated.
 - nucleolar peripheral inclusion body (PMID:33176152): real IDA localization but it is a stress-induced aggregation site, not a site of normal function — keep as non-core.
 - IEA terms (protein kinase activity, ATP binding, Ser kinase activity, nucleus, SPB) are supported by experimental data; generally ACCEPT (ATP binding, Ser kinase) or note redundancy.
 - Defer to PomBase curators on all IDA/IMP/IPI/IGI experimental annotations per project rules.
+- The 2026 GOA refresh added PMID:34133218 annotations to the half bridge, inner plaque, and mitotic SPB insertion. Accept all three: the full text directly places the bulk Plo1 signal at the INM/nuclear face and shows that acute Plo1 inhibition disrupts ring remodeling and insertion. Do not infer a direct Sad1 substrate relationship; the paper says this has not been detected.
+
+## 2026-09-01 research refresh
+
+- The project wrapper refreshed 76 GOA rows and added four new annotations: an IDA kinase annotation from PMID:21131906 and three PMID:34133218 annotations covering the half bridge, inner plaque, and mitotic SPB insertion. All were manually reviewed; no PENDING actions remain.
+- OpenScientist tested the focused hypothesis that Plo1 directly phosphorylates an SPB-ring component. It judged the process claim supported but the direct-substrate clause unresolved, agreeing with the full-text statement that direct Sad1 phosphorylation has not been detected. This constrained the core-function wording and generated a substrate-identification experiment rather than a new MF assertion.
+- Falcon's broader synthesis corroborated the existing core modules and highlighted the unusually direct meiotic Rec8/Psm3 substrate evidence. It is retained as research provenance, while annotation decisions cite the cached primary literature.
+- Meiosis is kept outside `core_functions` despite the unusually direct Rec8/Psm3 substrate evidence because it is a stage-specific deployment of the same Plo1 kinase rather than the constitutive organizing role that makes Plo1 essential in vegetative M phase. The individual meiotic annotations remain retained as non-core, not discounted or removed.
+
+## 2026-11-01 PMID:23222840 integration (Grallert et al. 2013, Nat Cell Biol)
+
+Cached text: abstract plus PMC author-manuscript main text (results and discussion). Figure legends, methods and supplementary figures are NOT in the cache; claims below rest on the main-text narrative.
+
+- Late-G2 SPB recruitment and activity: [PMID:23222840 "Time lapse imaging revealed that Plo1 was initially recruited around 30 minutes before mitosis (Figure 1a-c). This initial recruitment was advanced by a further 30 minutes in cut12.s11 cells"]; FRAP half-life 21-22 s; MPM2 SPB staining is Plo1-dependent and reports local Plo1 activity.
+- MPF dependency: [PMID:23222840 "indicating that MPF activity is continuously required for Plo1 association with the late G2 SPB"] (cdc2.as + 1NA-PP1; washout restores Plo1 at the SPB).
+- Mitotic-commitment timing (loss of function): [PMID:23222840 "Addition of 20 μM 3-BrB-PP1 to G2 plo1.as8 cells delayed the phosphorylation of histone H3 serine 10 that accompanies mitotic commitment by 40 minutes"]. plo1.as8 = M→F gatekeeper-region change in a plo1.as3 backbone; strong inhibition gives monopolar spindles.
+- SPB-tethered active Plo1 (GBP chimera Plo1.RL): [PMID:23222840 "Plo1.RL activation at SPBs via recruitment to Cut12.NEGFP promoted mitotic commitment (Figure 2a). A lower level of mitotic induction arose from recruitment to the SPB components Pcp1.GFP and Sid4.GFP while none followed targeting to any other location"]; requires functional endogenous Plo1 (fails in plo1.ts41).
+- SPB-tethered Cdc2.RL acts through Plo1: [PMID:23222840 "Consistently, this ability of Cut12.NEGFP anchored Cdc2.RL to induce mitosis relied upon Plo1 activity (Figure 2e)."]
+- NETO: coincident with Plo1 SPB recruitment ("every post-NETO G2 cell displayed a Plo1.GFP signal at its SPB while neighbouring pre-NETO cells had none"); [PMID:23222840 "NETO execution was severely compromised by Plo1 inactivation (Figure 3c, Supplementary Figure 1g)."]; [PMID:23222840 "NETO was triggered when Plo1.RL was activated at the SPBs of cdc10.v50 cells but nowhere else, including recruitment to the cell end itself through either Tea1.v5GFP or For3.GFP fusion proteins"]; [PMID:23222840 "Critically, this ability of Cut12.NEGFP anchored Cdc2.RL to induce NETO was reliant on Plo1 activity (Figure 4d)."] MPF-induced NETO also needs Tea1, Bud6 and Sla2.
+
+Curation decisions:
+- Added the reference with findings and reference_review (HIGH/VERIFIED).
+- GO:0010971 (positive regulation of G2/M transition, IMP PMID:21965528 row) gains PMID:23222840 supporting quotes; no new G2/M row (term already carried twice by IMP).
+- SPB localization: no new CC row; GO:0044732 mitotic SPB / GO:0005816 SPB already carried, and the late-G2 SPB is part of the vegetative (mitotic-cycle) SPB.
+- NEW GO:0051523 "cell growth mode switching, monopolar to bipolar" (IMP, PMID:23222840). Term choice: GO:0051519 activation of bipolar cell growth is obsolete; GO:0051518 positive regulation of bipolar cell growth is the alternative, but GO:0051523 names the NETO switch itself and sits under regulation of direction of cell growth. Comparator check (QuickGO, S. pombe): GO:0051523 is carried by IMP for signalling regulators of NETO such as ssp1, kin1, rgf1, tea3, so a regulatory kinase is the conventional bearer. Kept out of core_functions (single paper; downstream targets unknown), but mentioned in description.
+- Core function 2 (mitotic commitment) description extended with MPF-dependent late-G2 SPB activation, with two PMID:23222840 quotes.
+- cdc2 review: NEW GO:0051523 for cdc2 too (IMP: strong cdc2.as inhibition blocks NETO; SPB-tethered Cdc2.RL triggers NETO, Plo1-dependent).

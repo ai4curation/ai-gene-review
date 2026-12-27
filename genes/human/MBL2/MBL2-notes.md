@@ -172,3 +172,94 @@ Findings NOT used / treated with caution:
   complex (GO:1905370) driving the lectin pathway (GO:0001867) and innate defense (GO:0045087, GO:0042742).
 - 1 proposed new term: "collectin oligomer carbohydrate-pattern recognition" (multivalent oligomer-dependent
   macropattern discrimination).
+
+## Finishing pass (2026-09-04, PAINT no-IBA project)
+
+Quality pass over all 79 existing_annotations entries; two remaining validation
+warnings cleared; status DRAFT -> COMPLETE (validation clean, no warnings).
+
+- Added a structured `propagation_review` to the GO:0005771 multivesicular body
+  IBA REMOVE (root cause PROPAGATION_BAD; WRONG_ORTHOLOG_OR_PARALOG +
+  COMPARTMENT_OR_COMPLEX_MISMATCH). The IBA WITH sources (PANTHER:PTN002771384,
+  RGD:3665, RGD:3667 — the surfactant-collectin branch) reflect real
+  lamellar/multivesicular-body trafficking of pulmonary surfactant collectins in
+  type II pneumocytes, but that compartment biology does not transfer to
+  liver-secreted serum MBL. This parallels the GO:0043129 surfactant-homeostasis
+  removal already adjudicated with OpenScientist support.
+- Harmonized the five GO:0009986 cell surface annotations (IEA + 3x EXP + TAS)
+  to a consistent KEEP_AS_NON_CORE. Rationale: the location is genuine, but the
+  functionally meaningful surface in the EXP evidence is the microbial surface,
+  which the same papers (PMID:2573758, PMID:8082295, PMID:22966085) already
+  support as core via IDA is_active_in GO:0106139 symbiont cell surface; host
+  cell surface is retained as a real but non-core location. Previously the
+  set mixed ACCEPT and KEEP_AS_NON_CORE.
+- Final action distribution across 79 annotations: ACCEPT 30;
+  KEEP_AS_NON_CORE 20; MARK_AS_OVER_ANNOTATED 24; REMOVE 4; MODIFY 1
+  (REMOVE also includes the GO:0006508 proteolysis IDA — MBL is not a
+  protease; the earlier 2026-06-21 tally counted slightly differently).
+- No changes to description, core_functions, references, or the earlier
+  adjudications (all spot-checked against cached publications; e.g. the
+  PMID:2477488 LBP miscitation analysis and the PMID:23544079 SAP-paper
+  comparative-MBL reading both hold up).
+- Family review written: interpro/panther/PTHR24024/PTHR24024-review.yaml
+  (C-type lectin domain family; see that file for why MBL2 receives no IBA
+  and which of its experimental terms would be safe to propagate).
+
+## Weekly compliance pass — 2026-12-04
+
+Evidence completeness, not re-adjudication. No existing action was changed and no
+annotation was added. Forty-one rows that carried only a `summary` now carry a
+`reason`; thirty-eight rows gained a verbatim literature quote; eighteen
+references gained `findings`.
+
+Two validator warnings were closed by citing the PANTHER tree the review was
+already arguing with. `MBL2-phylo.yaml` supports both IBA removals, and the two
+rows differ in a way worth recording. For `GO:0043129` surfactant homeostasis
+the seeds (UniProtKB:P35247 SP-D and RGD:3667) sit in a Euarchontoglires clade
+that MBL2 is *outside* of, so the tree is unambiguous. For `GO:0005771`
+multivesicular body the extract says MBL2 *is* inside the clade the two seeds
+span, which argues against the removal; that sentence is quoted rather than
+omitted, and the answer is that both seeds are paralogs of MBL2 by the tree
+(nearest, RGD:3667, joins only at the Amniota/Mammalia duplication at 41%
+identity), so the shared clade is the collectin family rather than a
+lamellar-body-trafficking lineage, and nothing places liver-secreted serum MBL
+in a multivesicular body.
+
+### PMID:2477488 is an LBP paper, not an MBL paper
+
+Five MBL2 GAF rows — cell surface, defense response to bacterium, D-mannose
+binding, acute-phase response and opsonization, all TAS, all assigned by
+UniProtKB — cite PMID:2477488, Wright et al. 1989 J Exp Med, which is about
+lipopolysaccharide-binding protein (gene LBP) [PMID:2477488
+"Lipopolysaccharide binding protein (LBP) is an acute-phase reactant that binds
+bacterial LPS."; "The results of our studies define LBP as an opsonin."]. The
+review had already noted this in `reference_review`; it is now recorded as five
+`WRONG_REFERENCE` source defects so `just export-source-defects` carries it to
+UniProt.
+
+The D-mannose binding row is the clearest case: mannose, mannan and lectin
+activity appear nowhere in the paper. The other four terms are genuinely true of
+LBP as well as of MBL, which is itself the tell — one mis-keyed citation reused
+across five rows rather than five independent errors.
+
+Confidence is `PROBABLE` and `requested_change` is `CHECK`, not `REPOINT`. The
+cached record is abstract-only, so the full text was not read, and the candidate
+intended paper was inferred rather than read: the obvious one for the
+acute-phase row is Ezekowitz et al., "A human mannose-binding protein is an
+acute-phase reactant that shares sequence homology with other vertebrate
+lectins", J Exp Med 1988 — PMID:2450948, verified against PubMed, same journal
+and era. It is named as a candidate only. (A first guess of PMID:2894396 turned
+out to be an unrelated lymphocyte-virus paper, which is why the id was checked
+before being written down.)
+
+### What is still missing
+
+Thirty-one rows have no literature quote. Twenty-two are the bare
+`GO:0005515` protein-binding rows this review removes under the
+protein-binding policy: the removal is a policy judgement about an uninformative
+term, not a claim that the interactions are false, so a quote establishing each
+interaction would not support the action. Five are the PMID:2477488 rows above,
+where quoting the cited paper would be quoting the wrong paper. Thirty-three
+references still lack `findings`: the GO_REF stubs, the seven Reactome events,
+and the interaction-screen papers (PMID:21106539, PMID:22607836 and others)
+that contain no self-association or function statement about MBL to quote.

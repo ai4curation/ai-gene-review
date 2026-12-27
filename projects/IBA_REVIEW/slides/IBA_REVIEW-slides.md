@@ -79,7 +79,7 @@ Findings emerged from **AI-assisted gene review**, then verified against primary
 
 Catalytic activity transferred to proteins that lost the active site but kept the fold — the **most defensible** REMOVE class (deficiency documented in UniProt).
 
-- **Epe1** (pombe) — `GO:0032452` histone demethylase: HVD (not HXD) motif, no detectable activity
+- **Epe1** (pombe) — `GO:0032452` histone demethylase: Fe(II) triad H297-E299-Y370 (Tyr in place of the third His), no detectable activity
 - **DPYSL2 / CRMP1 / DPYSL3 / DPYSL4** (human) — `GO:0016812` metallo-hydrolase: UniProt CAUTION "Lacks most of the conserved residues … for binding the metal cofactor"; **MSA confirms** loss of catalytic Lys159
 - **AGO4** (human) — `GO:0004521` RNA endonuclease: "Lacks endonuclease activity"; MSA shows tetrad substitutions D669G, H807R (AGO3 *retains* the tetrad)
 - **AKTIP** — `GO:0061631` E2: lacks catalytic Cys · **CASP12** — "Inactive caspase-12" · **HSP47/Serpinh1** (mouse) — non-inhibitory serpin
@@ -90,7 +90,7 @@ Catalytic activity transferred to proteins that lost the active site but kept th
 
 When a subfamily evolved the **opposite reaction** or a family mixes opposite-sign members.
 
-- **Cds1** (M. tuberculosis, V. cholerae; PTHR10314 SF135) — `GO:0019344` cysteine **biosynthesis** propagated from the family root, but Cds1 catalyzes cysteine **catabolism** (EC 4.4.1.1: L-Cys → H2S + pyruvate). The most severe error type — *directionally opposite*. SF135 has the longest branch length (0.528) and only ~24% identity to synthases. (PMID:34439535, PMID:34283874)
+- **Cds1** (M. tuberculosis, V. cholerae; PTHR10314 SF135) — `GO:0019344` cysteine **biosynthesis** propagated from the family root, but Cds1 catalyzes cysteine **catabolism** (EC 4.4.1.1: L-Cys → H2S + pyruvate). The most severe error type — *directionally opposite*. No seed of the row sits in the SF135 branch (all 19 are paralogs of Cds1), and SF135 is only ~24% identical to the synthases. (PMID:34439535, PMID:34283874)
 - **BCL2** (human, mouse) — `GO:0043065` **positive** regulation of apoptosis, but BCL2 is the prototypical **anti-apoptotic** guardian. The IBA node (PTN000135648) mixes pro-apoptotic BAX/BAK1 with anti-apoptotic members. *(Caveat: a separate NAS annotation + context-dependent pro-apoptotic roles exist → "sign unreliable", not "impossible".)*
 
 ---
@@ -218,7 +218,7 @@ The recurring failure mode is **acting on one line of evidence**. Flagging a cur
 
 IBA is powerful but **directional**: it can over-annotate diverged leaves *and* under-call established biology.
 
-15 over-annotation patterns + a quantified incompleteness analysis (511 missed human core MFs).
+14 over-annotation patterns (plus one positive control) + a quantified incompleteness analysis (511 missed human core MFs).
 
 Verify, don't trust — synthesize UniProt, GO definitions, WITH/FROM, MSA, and primary literature before flagging.
 

@@ -1,12 +1,231 @@
 """Tests for GOA annotation validator."""
 
 import pytest
+import hashlib
 from pathlib import Path
 import tempfile
 import yaml
 
 from ai_gene_review.validation import validate_gene_review
 from ai_gene_review.validation.goa_validator import GOAValidator, GOAAnnotation
+
+
+@pytest.fixture
+def snapshot_review(tmp_path):
+    """Two real source shapes: a changed donor group and a current-only term."""
+    header = "GENE PRODUCT DB\tGENE PRODUCT ID\tSYMBOL\tQUALIFIER\tGO TERM\tGO NAME\tGO ASPECT\tECO ID\tGO EVIDENCE CODE\tREFERENCE\tWITH/FROM\tTAXON ID\tTAXON NAME\tASSIGNED BY\tGENE NAME\tDATE\n"
+    row = "UniProtKB\tQ12345\tTEST\tinvolved_in\tGO:0007507\theart development\tBP\tECO:0000318\tIBA\tGO_REF:0000033\tPANTHER:PTN000000001|UniProtKB:P00001{}\t9606\tHomo sapiens\tGO_Central\tTest protein\t20261031\n"
+    original = tmp_path / "TEST-goa.tsv"
+    current = tmp_path / "TEST-goa-20261031.tsv"
+    original.write_text(header + row.format("|UniProtKB:P00002"))
+    current.write_text(header + row.format("") + "UniProtKB\tQ12345\tTEST\tlocated_in\tGO:0005737\tcytoplasm\tCC\tECO:0000314\tIDA\tGO_REF:0000001\t\tNCBITaxon:9606\tHomo sapiens\tUniProt\tTest protein\t20261031\n")
+    annotations = []
+    for support in [["PANTHER:PTN000000001", "UniProtKB:P00001", "UniProtKB:P00002"],
+                    ["PANTHER:PTN000000001", "UniProtKB:P00001"]]:
+        annotations.append({"term": {"id": "GO:0007507", "label": "heart development"},
+                            "evidence_type": "IBA", "original_reference_id": "GO_REF:0000033",
+                            "supporting_entities": support,
+                            "review": {"action": "KEEP_AS_NON_CORE", "summary": "Conserved developmental contribution."}})
+    annotations.append({"term": {"id": "GO:0005737", "label": "cytoplasm"},
+                        "evidence_type": "IDA", "original_reference_id": "GO_REF:0000001",
+                        "review": {"action": "ACCEPT", "summary": "Observed cytoplasmic localization."}})
+    document = {"id": "Q12345", "gene_symbol": "TEST", "taxon": {"id": "NCBITaxon:9606", "label": "Homo sapiens"},
+                "description": "A test protein with retained historical and current source assertions.",
+                "references": [{"id": "GO_REF:0000033", "title": "Phylogenetic inference"},
+                               {"id": "GO_REF:0000001", "title": "Published evidence"}],
+                "existing_annotations": annotations}
+    review = tmp_path / "TEST-ai-review.yaml"
+    review.write_text(yaml.safe_dump(document, sort_keys=False))
+    manifest = tmp_path / "TEST-goa-snapshots.yaml"
+    data = {"version": 1, "gene_product_db": "UniProtKB", "gene_product_id": "Q12345", "taxon_id": "NCBITaxon:9606",
+            "snapshots": [{"path": p.name, "sha256": hashlib.sha256(p.read_bytes()).hexdigest(),
+                           "role": role, "provenance": "Authenticated test source snapshot."}
+                          for p, role in [(original, "original"), (current, "additive")]]}
+    manifest.write_text(yaml.safe_dump(data, sort_keys=False))
+    return review, original, current, manifest, document, data
+
+
+def test_snapshot_default_union_and_explicit_single_file(snapshot_review):
+    review, original, current, manifest, _, _ = snapshot_review
+    before = {p: p.read_bytes() for p in [review, original, current, manifest]}
+    validator = GOAValidator(strict_mode=True)
+    result = validator.validate_against_goa(review)
+    assert result.is_valid
+    assert [s["rows"] for s in result.snapshot_sources] == [1, 2]
+    assert "2 GOA snapshots (3 source rows)" in validator.get_summary(result)
+    assert not validator.validate_against_goa(review, original).is_valid
+    assert not validator.validate_against_goa(review, current).is_valid
+    assert {p: p.read_bytes() for p in before} == before
+    manifest.unlink()
+    assert not validator.validate_against_goa(review).is_valid
+
+
+@pytest.mark.parametrize("removed", [0, 1, 2])
+def test_snapshot_union_requires_every_source_context(snapshot_review, removed):
+    review, _, _, _, document, _ = snapshot_review
+    del document["existing_annotations"][removed]
+    review.write_text(yaml.safe_dump(document))
+    validator = GOAValidator()
+    result = validator.validate_against_goa(review)
+    assert not result.is_valid and len(result.missing_in_yaml) == 1
+    missing = result.missing_in_yaml[0]
+    assert missing.source_path and missing.source_line >= 2
+    assert f"{missing.source_path}:{missing.source_line}" in validator.get_summary(result)
+
+
+@pytest.mark.parametrize("change", ["term", "evidence", "reference", "polarity", "partial_donors", "invented_donor", "new_action"])
+def test_snapshot_union_does_not_relax_strict_matching(snapshot_review, change):
+    review, _, _, _, document, _ = snapshot_review
+    row = document["existing_annotations"][1]
+    if change == "term":
+        row["term"]["id"] = "GO:9999999"
+    elif change == "evidence":
+        row["evidence_type"] = "IMP"
+    elif change == "reference":
+        row["original_reference_id"] = "PMID:12345"
+    elif change == "polarity":
+        row["negated"] = True
+    elif change == "partial_donors":
+        row["supporting_entities"] = ["UniProtKB:P00001"]
+    elif change == "invented_donor":
+        row["supporting_entities"].append("UniProtKB:FAKE")
+    else:
+        row["review"]["action"] = "NEW"
+    review.write_text(yaml.safe_dump(document))
+    assert not GOAValidator().validate_against_goa(review).is_valid
+
+
+@pytest.mark.parametrize("change", ["unknown_key", "unknown_snapshot_key", "bool_version", "string_version", "hash_type", "path_type", "bad_hash", "missing_original", "duplicate_path", "absolute", "traversal", "backslash", "empty_list", "wrong_role", "no_provenance", "wrong_target", "wrong_taxon"])
+def test_snapshot_manifest_fails_closed(snapshot_review, change):
+    review, original, current, manifest, _, data = snapshot_review
+    item = data["snapshots"][1]
+    if change == "unknown_key":
+        data["allow_missing"] = True
+    elif change == "unknown_snapshot_key":
+        item["optional"] = True
+    elif change == "bool_version":
+        data["version"] = True
+    elif change == "string_version":
+        data["version"] = "1"
+    elif change == "hash_type":
+        item["sha256"] = 1
+    elif change == "path_type":
+        item["path"] = [current.name]
+    elif change == "bad_hash":
+        item["sha256"] = "0" * 64
+    elif change == "missing_original":
+        data["snapshots"].pop(0)
+    elif change == "duplicate_path":
+        item["path"] = original.name
+    elif change == "absolute":
+        item["path"] = str(current)
+    elif change == "traversal":
+        item["path"] = "../" + current.name
+    elif change == "backslash":
+        item["path"] = "..\\" + current.name
+    elif change == "empty_list":
+        data["snapshots"] = []
+    elif change == "wrong_role":
+        item["role"] = "original"
+    elif change == "no_provenance":
+        item["provenance"] = ""
+    elif change == "wrong_target":
+        data["gene_product_id"] = "P99999"
+    else:
+        data["taxon_id"] = "NCBITaxon:10090"
+    manifest.write_text(yaml.safe_dump(data))
+    result = GOAValidator().validate_against_goa(review)
+    assert not result.is_valid and "snapshot manifest" in result.error_message
+
+
+@pytest.mark.parametrize("nested", [False, True])
+def test_snapshot_manifest_rejects_duplicate_keys(snapshot_review, nested):
+    review, _, _, manifest, _, _ = snapshot_review
+    text = manifest.read_text()
+    if nested:
+        text = text.replace("  role: additive", "  role: additive\n  role: additive")
+    else:
+        text += "version: 1\n"
+    manifest.write_text(text)
+    result = GOAValidator().validate_against_goa(review)
+    assert not result.is_valid and "Duplicate" in result.error_message
+
+
+@pytest.mark.parametrize("change", ["empty", "header_only", "header", "short_row", "invalid_utf8", "wrong_accession", "wrong_taxon", "wrong_namespace", "missing_term", "missing_reference", "missing"])
+def test_snapshot_sources_fail_closed_even_with_updated_hash(snapshot_review, change):
+    review, _, current, manifest, _, data = snapshot_review
+    raw = current.read_bytes()
+    if change == "empty":
+        raw = b""
+    elif change == "header_only":
+        raw = raw.splitlines(keepends=True)[0]
+    elif change == "header":
+        raw = raw.replace(b"GENE PRODUCT DB", b"UNKNOWN", 1)
+    elif change == "short_row":
+        raw = raw.splitlines(keepends=True)[0] + b"UniProtKB\tQ12345\n"
+    elif change == "invalid_utf8":
+        raw += b"\xff"
+    elif change == "wrong_accession":
+        raw = raw.replace(b"Q12345", b"P99999")
+    elif change == "wrong_namespace":
+        raw = raw.replace(b"UniProtKB", b"OtherDB")
+    elif change == "wrong_taxon":
+        raw = raw.replace(b"9606", b"10090")
+    elif change == "missing_term":
+        raw = raw.replace(b"GO:0007507", b"")
+    elif change == "missing_reference":
+        raw = raw.replace(b"GO_REF:0000033", b"")
+    current.write_bytes(raw)
+    data["snapshots"][1]["sha256"] = hashlib.sha256(raw).hexdigest()
+    manifest.write_text(yaml.safe_dump(data))
+    if change == "missing":
+        current.unlink()
+    result = GOAValidator().validate_against_goa(review)
+    assert not result.is_valid and result.error_message
+
+
+def test_snapshot_symlink_escape_and_mandatory_original(snapshot_review, tmp_path):
+    review, original, current, manifest, _, _ = snapshot_review
+    outside = tmp_path.parent / (tmp_path.name + "-outside.tsv")
+    outside.write_bytes(current.read_bytes())
+    current.unlink()
+    current.symlink_to(outside)
+    result = GOAValidator().validate_against_goa(review)
+    assert not result.is_valid and "escaping" in result.error_message
+    original.unlink()
+    assert not GOAValidator().validate_against_goa(review).is_valid
+
+
+def test_snapshot_duplicate_records_and_target_isoform(snapshot_review):
+    review, original, current, manifest, document, data = snapshot_review
+    raw = current.read_bytes() + original.read_bytes().split(b"\n", 1)[1]
+    raw = raw.replace(b"Q12345\tTEST", b"Q12345-2\tTEST", 1)
+    current.write_bytes(raw)
+    data["snapshots"][1]["sha256"] = hashlib.sha256(raw).hexdigest()
+    manifest.write_text(yaml.safe_dump(data))
+    assert GOAValidator().validate_against_goa(review).is_valid
+    # The matcher retains its existing identity scope; it is not an isoform or
+    # extension conservation proof. Duplicate source rows keep both origins.
+    result = GOAValidator().validate_against_goa(review)
+    assert [s["rows"] for s in result.snapshot_sources] == [1, 3]
+
+
+def test_snapshot_default_gene_validator_integration(snapshot_review, monkeypatch):
+    review, _, _, manifest, document, _ = snapshot_review
+    # No network access may be needed for this local default-path integration.
+    import requests
+    def no_network(*args, **kwargs):
+        raise AssertionError("Unexpected network request during local validation")
+    monkeypatch.setattr(requests.sessions.Session, "request", no_network)
+    report = validate_gene_review(review, check_supporting_text=False)
+    assert report.is_valid, report.issues
+    document["existing_annotations"].pop(0)
+    review.write_text(yaml.safe_dump(document))
+    report = validate_gene_review(review, check_supporting_text=False)
+    assert any(issue.message.startswith("Missing 1 annotations from GOA") and issue.severity == "error" for issue in report.issues)
+    manifest.write_text("version: true\n")
+    report = validate_gene_review(review, check_supporting_text=False)
+    assert any("snapshot manifest" in issue.message for issue in report.issues)
 
 
 @pytest.fixture
@@ -38,6 +257,7 @@ def sample_yaml_matching():
                 "term": {"id": "GO:0005515", "label": "protein binding"},
                 "evidence_type": "IPI",
                 "original_reference_id": "PMID:29727692",
+                "supporting_entities": ["UniProtKB:Q9NVR5"],
             },
             {
                 "term": {"id": "GO:0005737", "label": "cytoplasm"},
@@ -80,6 +300,7 @@ def sample_yaml_missing():
                 "term": {"id": "GO:0005515", "label": "protein binding"},
                 "evidence_type": "IPI",
                 "original_reference_id": "PMID:29727692",
+                "supporting_entities": ["UniProtKB:Q9NVR5"],
             },
             {
                 "term": {"id": "GO:0005737", "label": "cytoplasm"},
@@ -108,6 +329,7 @@ def sample_yaml_extra():
                 "term": {"id": "GO:0005515", "label": "protein binding"},
                 "evidence_type": "IPI",
                 "original_reference_id": "PMID:29727692",
+                "supporting_entities": ["UniProtKB:Q9NVR5"],
             },
             {
                 "term": {"id": "GO:0005737", "label": "cytoplasm"},
@@ -158,6 +380,7 @@ def sample_yaml_label_mismatch():
                 },  # Should be 'protein binding'
                 "evidence_type": "IPI",
                 "original_reference_id": "PMID:29727692",
+                "supporting_entities": ["UniProtKB:Q9NVR5"],
             },
             {
                 "term": {"id": "GO:0005737", "label": "cytoplasm"},
@@ -546,7 +769,7 @@ UniProtKB	Q12345	TEST		GO:0009999	test location	CC	ECO:0007322	IEA	PMID:99999		N
 
     try:
         # Seed missing annotations
-        added_count, output_path, refs_added = validator.seed_missing_annotations(
+        added_count, output_path, refs_added, _, _ = validator.seed_missing_annotations(
             yaml_path, goa_path
         )
 
@@ -613,7 +836,9 @@ UniProtKB	Q12345	TEST	part_of	GO:0008888	test complex	CC	ECO:0000314	IDA	PMID:88
         yaml_path = Path(yaml_file.name)
 
     try:
-        added_count, _, _ = validator.seed_missing_annotations(yaml_path, goa_path)
+        added_count, _, _, _, _ = validator.seed_missing_annotations(
+            yaml_path, goa_path
+        )
 
         assert added_count == 4
 
@@ -633,6 +858,326 @@ UniProtKB	Q12345	TEST	part_of	GO:0008888	test complex	CC	ECO:0000314	IDA	PMID:88
     finally:
         goa_path.unlink()
         yaml_path.unlink()
+
+
+@pytest.mark.parametrize("reverse_sources", [False, True])
+def test_seed_missing_annotations_backfills_and_splits_supporting_entities(tmp_path, reverse_sources):
+    """WITH/FROM-distinct rows must remain distinct in seeded review YAML."""
+    validator = GOAValidator()
+    goa_path = tmp_path / "TEST-goa.tsv"
+    goa_path.write_text(
+        "GENE PRODUCT DB\tGENE PRODUCT ID\tSYMBOL\tQUALIFIER\tGO TERM\tGO NAME\t"
+        "GO ASPECT\tECO ID\tGO EVIDENCE CODE\tREFERENCE\tWITH/FROM\tTAXON ID\t"
+        "TAXON NAME\tASSIGNED BY\tGENE NAME\tDATE\n"
+        "UniProtKB\tQ12345\tTEST\tenables\tGO:0001234\ttest function\tMF\t"
+        "ECO:0000266\tISO\tPMID:12345\tUniProtKB:P11111\tNCBITaxon:9606\t"
+        "Homo sapiens\tUniProt\tTest protein\t20180515\n"
+        "UniProtKB\tQ12345\tTEST\tenables\tGO:0001234\ttest function\tMF\t"
+        "ECO:0000266\tISO\tPMID:12345\tUniProtKB:P22222|UniProtKB:P33333\t"
+        "NCBITaxon:9606\tHomo sapiens\tUniProt\tTest protein\t20180515\n"
+    )
+    yaml_path = tmp_path / "TEST-ai-review.yaml"
+    yaml_path.write_text(
+        "id: Q12345\n"
+        "gene_symbol: TEST\n"
+        "taxon: {id: 'NCBITaxon:9606', label: Homo sapiens}\n"
+        "description: Test gene\n"
+        "existing_annotations:\n"
+        "- term: {id: 'GO:0001234', label: test function}\n"
+        "  evidence_type: ISO\n"
+        "  original_reference_id: PMID:12345\n"
+        "  qualifier: enables\n"
+        "  review: {summary: Already reviewed, action: ACCEPT}\n"
+        "references:\n"
+        "- id: PMID:12345\n"
+        "  title: Existing title\n"
+        "  findings: []\n"
+    )
+
+    if reverse_sources:
+        header, *rows = goa_path.read_text().splitlines()
+        goa_path.write_text("\n".join([header, *reversed(rows)]) + "\n")
+
+    before = validator.validate_against_goa(yaml_path, goa_path)
+    # Validation preserves legacy collapsed-row compatibility. Seeding must
+    # nevertheless expand every distinct source, even when validation passes.
+    assert before.is_valid
+    assert not before.missing_in_yaml
+    assert not before.missing_in_goa
+
+    from typer.testing import CliRunner
+    from ai_gene_review.cli import app
+
+    original = yaml_path.read_bytes()
+    runner = CliRunner()
+    preview = runner.invoke(app, ["seed-goa", str(yaml_path), "--goa", str(goa_path), "--dry-run", "--no-fetch-titles"])
+    assert preview.exit_code == 0, preview.output
+    assert "Would add 1 annotations" in preview.output
+    assert "1 supporting-entity lists" in preview.output
+    assert yaml_path.read_bytes() == original
+    seeded_output = tmp_path / "cli-seeded.yaml"
+    seeded_cli = runner.invoke(app, ["seed-goa", str(yaml_path), "--goa", str(goa_path), "--output", str(seeded_output), "--no-fetch-titles"])
+    assert seeded_cli.exit_code == 0, seeded_cli.output
+    assert seeded_output.exists(), seeded_cli.output
+    assert len(yaml.safe_load(seeded_output.read_text())["existing_annotations"]) == 2
+    assert yaml_path.read_bytes() == original
+
+    added, _, references_added, qualifiers_backfilled, supporting_backfilled = (
+        validator.seed_missing_annotations(yaml_path, goa_path)
+    )
+
+    assert (
+        added,
+        references_added,
+        qualifiers_backfilled,
+        supporting_backfilled,
+    ) == (1, 0, 0, 1)
+    document = yaml.safe_load(yaml_path.read_text())
+    annotations = document["existing_annotations"]
+    assert len(annotations) == 2
+    assert annotations[0]["supporting_entities"] == ["UniProtKB:P11111"]
+    assert annotations[0]["review"]["summary"] == "Already reviewed"
+    assert annotations[1]["supporting_entities"] == [
+        "UniProtKB:P22222",
+        "UniProtKB:P33333",
+    ]
+    assert annotations[1]["review"]["action"] == "PENDING"
+    assert validator.validate_against_goa(yaml_path, goa_path).is_valid
+
+    seeded = yaml_path.read_bytes()
+    assert validator.seed_missing_annotations(yaml_path, goa_path)[::2] == (0, 0, 0)
+    assert yaml_path.read_bytes() == seeded
+
+    # Once sources are explicit, a missing source must be detected and seeded
+    # without changing the other source's curated review.
+    document["existing_annotations"] = annotations[:1]
+    yaml_path.write_text(yaml.safe_dump(document))
+    missing = validator.validate_against_goa(yaml_path, goa_path)
+    assert not missing.is_valid
+    assert len(missing.missing_in_yaml) == 1
+    assert validator.seed_missing_annotations(yaml_path, goa_path)[0] == 1
+    assert yaml.safe_load(yaml_path.read_text())["existing_annotations"][0] == annotations[0]
+
+    # A populated but incorrect source is never rescued by legacy compatibility.
+    annotations[0]["supporting_entities"] = ["UniProtKB:P99999"]
+    document["existing_annotations"] = annotations
+    yaml_path.write_text(yaml.safe_dump(document))
+    wrong = validator.validate_against_goa(yaml_path, goa_path)
+    assert not wrong.is_valid
+    assert len(wrong.missing_in_yaml) == 1
+    assert len(wrong.missing_in_goa) == 1
+
+    # When a source changes, retain its historical review and explicitly retire
+    # it. The current source gets a fresh pending row rather than inheriting it.
+    annotations[0]["retired"] = True
+    yaml_path.write_text(yaml.safe_dump(document))
+    assert validator.seed_missing_annotations(yaml_path, goa_path)[0] == 1
+    refreshed = yaml.safe_load(yaml_path.read_text())
+    assert refreshed["existing_annotations"][0] == annotations[0]
+    assert refreshed["existing_annotations"][-1]["review"]["action"] == "PENDING"
+    assert validator.validate_against_goa(yaml_path, goa_path).is_valid
+
+    # Reappearance of a retired source must also seed a fresh active review.
+    refreshed["existing_annotations"][-1]["retired"] = True
+    yaml_path.write_text(yaml.safe_dump(refreshed))
+    assert validator.seed_missing_annotations(yaml_path, goa_path)[0] == 1
+    assert validator.validate_against_goa(yaml_path, goa_path).is_valid
+
+
+def test_seed_missing_annotations_reports_backfilled_qualifiers(tmp_path):
+    """Report qualifier enrichments separately from newly seeded annotations."""
+    validator = GOAValidator()
+    goa_path = tmp_path / "TEST-goa.tsv"
+    goa_path.write_text(
+        "GENE PRODUCT DB\tGENE PRODUCT ID\tSYMBOL\tQUALIFIER\tGO TERM\tGO NAME\t"
+        "GO ASPECT\tECO ID\tGO EVIDENCE CODE\tREFERENCE\tWITH/FROM\tTAXON ID\t"
+        "TAXON NAME\tASSIGNED BY\tGENE NAME\tDATE\n"
+        "UniProtKB\tQ12345\tTEST\tenables\tGO:0001234\ttest function\tMF\t"
+        "ECO:0000353\tIPI\tPMID:12345\t\tNCBITaxon:9606\tHomo sapiens\t"
+        "UniProt\tTest protein\t20180515\n"
+    )
+    yaml_path = tmp_path / "TEST-ai-review.yaml"
+    yaml_path.write_text(
+        "id: Q12345\n"
+        "gene_symbol: TEST\n"
+        "taxon:\n"
+        "  id: NCBITaxon:9606\n"
+        "  label: Homo sapiens\n"
+        "description: Test gene\n"
+        "existing_annotations:\n"
+        "- term:\n"
+        "    id: GO:0001234\n"
+        "    label: test function\n"
+        "  evidence_type: IPI\n"
+        "  original_reference_id: PMID:12345\n"
+    )
+
+    added, _, references_added, qualifiers_backfilled, supporting_backfilled = (
+        validator.seed_missing_annotations(yaml_path, goa_path)
+    )
+
+    assert (
+        added,
+        references_added,
+        qualifiers_backfilled,
+        supporting_backfilled,
+    ) == (0, 1, 1, 0)
+    document = yaml.safe_load(yaml_path.read_text())
+    assert document["existing_annotations"][0]["qualifier"] == "enables"
+
+
+def test_seed_missing_annotations_true_noop_preserves_yaml_bytes(tmp_path):
+    """A no-op seed must not reserialize a curated review file."""
+    validator = GOAValidator()
+    goa_path = tmp_path / "TEST-goa.tsv"
+    goa_path.write_text(
+        "GENE PRODUCT DB\tGENE PRODUCT ID\tSYMBOL\tQUALIFIER\tGO TERM\tGO NAME\t"
+        "GO ASPECT\tECO ID\tGO EVIDENCE CODE\tREFERENCE\tWITH/FROM\tTAXON ID\t"
+        "TAXON NAME\tASSIGNED BY\tGENE NAME\tDATE\n"
+        "UniProtKB\tQ12345\tTEST\tenables\tGO:0001234\ttest function\tMF\t"
+        "ECO:0000353\tIPI\tPMID:12345\t\tNCBITaxon:9606\tHomo sapiens\t"
+        "UniProt\tTest protein\t20180515\n"
+    )
+    yaml_path = tmp_path / "TEST-ai-review.yaml"
+    original = (
+        "# preserve this curator comment and formatting\n"
+        "id: Q12345\n"
+        "gene_symbol: TEST\n"
+        "taxon: {id: 'NCBITaxon:9606', label: Homo sapiens}\n"
+        "description: Test gene\n"
+        "existing_annotations:\n"
+        "- term: {id: 'GO:0001234', label: test function}\n"
+        "  evidence_type: IPI\n"
+        "  original_reference_id: PMID:12345\n"
+        "  qualifier: enables\n"
+        "references:\n"
+        "- id: PMID:12345\n"
+        "  title: Existing title\n"
+        "  findings: []\n"
+    )
+    yaml_path.write_text(original)
+
+    added, _, references_added, qualifiers_backfilled, supporting_backfilled = (
+        validator.seed_missing_annotations(yaml_path, goa_path)
+    )
+
+    assert (
+        added,
+        references_added,
+        qualifiers_backfilled,
+        supporting_backfilled,
+    ) == (0, 0, 0, 0)
+    assert yaml_path.read_text() == original
+
+
+def test_seed_missing_annotations_uses_given_cache_dirs(tmp_path):
+    """Title lookups read the given caches, not the repo's publications/ or reactome/.
+
+    PMID:12345 and R-CEL-9856612 are also cached in the committed trees with
+    different titles, so a lookup there would be visible as the wrong title.
+    """
+    validator = GOAValidator()
+    goa_path = tmp_path / "TEST-goa.tsv"
+    goa_path.write_text(
+        "GENE PRODUCT DB\tGENE PRODUCT ID\tSYMBOL\tQUALIFIER\tGO TERM\tGO NAME\t"
+        "GO ASPECT\tECO ID\tGO EVIDENCE CODE\tREFERENCE\tWITH/FROM\tTAXON ID\t"
+        "TAXON NAME\tASSIGNED BY\tGENE NAME\tDATE\n"
+        "UniProtKB\tQ12345\tTEST\tenables\tGO:0001234\ttest function\tMF\t"
+        "ECO:0000353\tIPI\tPMID:12345\t\tNCBITaxon:9606\tHomo sapiens\t"
+        "UniProt\tTest protein\t20180515\n"
+        "UniProtKB\tQ12345\tTEST\tinvolved_in\tGO:0005678\ttest process\tBP\t"
+        "ECO:0000304\tTAS\tReactome:R-CEL-9856612\t\tNCBITaxon:9606\tHomo sapiens\t"
+        "Reactome\tTest protein\t20180515\n"
+    )
+    yaml_path = tmp_path / "TEST-ai-review.yaml"
+    yaml_path.write_text(
+        "id: Q12345\n"
+        "gene_symbol: TEST\n"
+        "taxon: {id: 'NCBITaxon:9606', label: Homo sapiens}\n"
+        "description: Test gene\n"
+    )
+    reactome_dir = tmp_path / "reactome"
+    reactome_dir.mkdir()
+    (reactome_dir / "R-CEL-9856612.md").write_text(
+        "---\nstable_id: R-CEL-9856612\n---\n\n# Fixture-only pathway title\n"
+    )
+    publications_dir = tmp_path / "publications"
+    publications_dir.mkdir()
+    (publications_dir / "PMID_12345.md").write_text(
+        "---\npmid: '12345'\n---\n\n# Fixture-only cached title\n"
+    )
+
+    _, _, references_added, _, _ = validator.seed_missing_annotations(
+        yaml_path,
+        goa_path,
+        fetch_titles=True,
+        publications_dir=publications_dir,
+        reactome_dir=reactome_dir,
+    )
+
+    assert references_added == 2
+    document = yaml.safe_load(yaml_path.read_text())
+    titles = {ref["id"]: ref["title"] for ref in document["references"]}
+    assert titles == {
+        "PMID:12345": "Fixture-only cached title",
+        "Reactome:R-CEL-9856612": "Fixture-only pathway title",
+    }
+    assert sorted(publications_dir.iterdir()) == [publications_dir / "PMID_12345.md"]
+    assert sorted(reactome_dir.iterdir()) == [reactome_dir / "R-CEL-9856612.md"]
+
+
+def test_seed_missing_annotations_noop_writes_requested_output(tmp_path):
+    """A no-op seed still writes a separately requested output file."""
+    validator = GOAValidator()
+    goa_path = tmp_path / "TEST-goa.tsv"
+    goa_path.write_text(
+        "GENE PRODUCT DB\tGENE PRODUCT ID\tSYMBOL\tQUALIFIER\tGO TERM\tGO NAME\t"
+        "GO ASPECT\tECO ID\tGO EVIDENCE CODE\tREFERENCE\tWITH/FROM\tTAXON ID\t"
+        "TAXON NAME\tASSIGNED BY\tGENE NAME\tDATE\n"
+        "UniProtKB\tQ12345\tTEST\tenables\tGO:0001234\ttest function\tMF\t"
+        "ECO:0000353\tIPI\tPMID:12345\t\tNCBITaxon:9606\tHomo sapiens\t"
+        "UniProt\tTest protein\t20180515\n"
+    )
+    yaml_path = tmp_path / "TEST-ai-review.yaml"
+    yaml_path.write_text(
+        "id: Q12345\n"
+        "gene_symbol: TEST\n"
+        "taxon: {id: 'NCBITaxon:9606', label: Homo sapiens}\n"
+        "description: Test gene\n"
+        "existing_annotations:\n"
+        "- term: {id: 'GO:0001234', label: test function}\n"
+        "  evidence_type: IPI\n"
+        "  original_reference_id: PMID:12345\n"
+        "  qualifier: enables\n"
+        "references:\n"
+        "- id: PMID:12345\n"
+        "  title: Existing title\n"
+        "  findings: []\n"
+    )
+    output_path = tmp_path / "copy.yaml"
+
+    (
+        added,
+        returned_path,
+        references_added,
+        qualifiers_backfilled,
+        supporting_backfilled,
+    ) = (
+        validator.seed_missing_annotations(
+            yaml_path, goa_path, output_file=output_path
+        )
+    )
+
+    assert (
+        added,
+        references_added,
+        qualifiers_backfilled,
+        supporting_backfilled,
+    ) == (0, 0, 0, 0)
+    assert returned_path == output_path
+    assert yaml.safe_load(output_path.read_text()) == yaml.safe_load(
+        yaml_path.read_text()
+    )
 
 
 def test_backfill_qualifiers_preserves_all_goa_qualifiers():
@@ -698,6 +1243,62 @@ UniProtKB	Q12345	TEST	part_of	GO:0008888	test complex	CC	ECO:0000314	IDA	PMID:88
     finally:
         goa_path.unlink()
         yaml_path.unlink()
+
+
+QUALIFIER_GOA = """GENE PRODUCT DB	GENE PRODUCT ID	SYMBOL	QUALIFIER	GO TERM	GO NAME	GO ASPECT	ECO ID	GO EVIDENCE CODE	REFERENCE	WITH/FROM	TAXON ID	TAXON NAME	ASSIGNED BY	GENE NAME	DATE
+UniProtKB	Q12345	TEST	is_active_in	GO:0005737	cytoplasm	C	ECO:0000318	IBA	GO_REF:0000033		NCBITaxon:9606	Homo sapiens	GO_Central	Test protein	20180515
+UniProtKB	Q12345	TEST	enables	GO:0001234	test function	F	ECO:0000353	IPI	PMID:12345		NCBITaxon:9606	Homo sapiens	UniProt	Test protein	20180515
+UniProtKB	Q12345	TEST	located_in	GO:0005739	mitochondrion	C	ECO:0000314	IDA	PMID:1		NCBITaxon:9606	Homo sapiens	UniProt	Test protein	20180515
+UniProtKB	Q12345	TEST	colocalizes_with	GO:0005739	mitochondrion	C	ECO:0000314	IDA	PMID:1		NCBITaxon:9606	Homo sapiens	UniProt	Test protein	20180515"""
+
+
+@pytest.mark.parametrize("indent", ["", "  "])
+def test_backfill_qualifiers_only_inserts_lines(tmp_path, indent):
+    """Backfilling leaves every existing line byte-identical, whatever the layout.
+
+    Folded scalars, comments and key order survive; each filled row gains one
+    ``qualifier:`` line after ``original_reference_id``; a row GOA gives two
+    qualifiers for, and a row that already has one, are left alone.
+    """
+    goa_path = tmp_path / "TEST-goa.tsv"
+    goa_path.write_text(QUALIFIER_GOA)
+    rows = [
+        "- term:",
+        "    id: GO:0005737",
+        "    label: cytoplasm",
+        "  evidence_type: IBA",
+        "  original_reference_id: GO_REF:0000033",
+        "  review:",
+        "    summary: >-",
+        "      folded text that a re-dump",
+        "      would rewrap",
+        "    action: ACCEPT  # a comment",
+        "- term:",
+        "    id: GO:0001234",
+        "    label: test function",
+        "  qualifier: contributes_to",
+        "  evidence_type: IPI",
+        "  original_reference_id: PMID:12345",
+        "- term:",
+        "    id: GO:0005739",
+        "    label: mitochondrion",
+        "  evidence_type: IDA",
+        "  original_reference_id: PMID:1",
+    ]
+    text = "id: Q12345\nexisting_annotations:\n" + "".join(
+        f"{indent}{r}\n" for r in rows
+    ) + "core_functions: []\n"
+    yaml_path = tmp_path / "TEST-ai-review.yaml"
+    yaml_path.write_text(text)
+
+    updated_count, _ = GOAValidator().backfill_qualifiers(yaml_path)
+
+    assert updated_count == 1
+    new_lines = yaml_path.read_text().split("\n")
+    old_lines = text.split("\n")
+    inserted = f"{indent}  qualifier: is_active_in"
+    at = old_lines.index(f"{indent}  original_reference_id: GO_REF:0000033") + 1
+    assert new_lines == old_lines[:at] + [inserted] + old_lines[at:]
 
 
 def test_new_action_validation():
@@ -949,6 +1550,95 @@ UniProtKB	Q12345	TEST	involved_in	GO:0050907	detection of chemical stimulus invo
     goa_path.unlink()
 
 
+def test_new_action_with_existing_go_id_different_qualifier_passes():
+    """A relation correction is novel even when the GO term already exists."""
+    validator = GOAValidator()
+
+    goa_content = """GENE PRODUCT DB\tGENE PRODUCT ID\tSYMBOL\tQUALIFIER\tGO TERM\tGO NAME\tGO ASPECT\tECO ID\tGO EVIDENCE CODE\tREFERENCE\tWITH/FROM\tTAXON ID\tTAXON NAME\tASSIGNED BY\tGENE NAME\tDATE
+UniProtKB\tQ12345\tTEST\tenables\tGO:0016491\toxidoreductase activity\tMF\tECO:0000256\tIEA\tGO_REF:0000002\tInterPro:IPR000001\tNCBITaxon:160488\tPseudomonas putida KT2440\tUniProt\tTest protein\t20260813"""
+
+    with tempfile.NamedTemporaryFile(mode="w", suffix=".tsv", delete=False) as goa_file:
+        goa_file.write(goa_content)
+        goa_path = Path(goa_file.name)
+
+    yaml_data = {
+        "id": "Q12345",
+        "gene_symbol": "TEST",
+        "existing_annotations": [
+            {
+                "term": {"id": "GO:0016491", "label": "oxidoreductase activity"},
+                "evidence_type": "IEA",
+                "original_reference_id": "GO_REF:0000002",
+                "qualifier": "enables",
+                "supporting_entities": ["InterPro:IPR000001"],
+                "review": {"summary": "The subunit does not enable the activity alone", "action": "REMOVE"},
+            },
+            {
+                "term": {"id": "GO:0016491", "label": "oxidoreductase activity"},
+                "evidence_type": "ISS",
+                "original_reference_id": "file:PSEPK/TEST/TEST-notes.md",
+                "qualifier": "contributes_to",
+                "review": {"summary": "The subunit contributes to the complex activity", "action": "NEW"},
+            },
+        ],
+    }
+
+    with tempfile.NamedTemporaryFile(mode="w", suffix=".yaml", delete=False) as yaml_file:
+        yaml.dump(yaml_data, yaml_file)
+        yaml_path = Path(yaml_file.name)
+
+    result = validator.validate_against_goa(yaml_path, goa_path)
+
+    assert result.is_valid, result.error_message
+    assert result.missing_in_yaml == []
+    assert result.missing_in_goa == []
+
+    yaml_path.unlink()
+    goa_path.unlink()
+
+
+def test_unpaired_new_action_with_different_qualifier_fails():
+    """A relation difference alone is not enough to bypass duplicate checking."""
+    validator = GOAValidator()
+
+    goa_content = """GENE PRODUCT DB\tGENE PRODUCT ID\tSYMBOL\tQUALIFIER\tGO TERM\tGO NAME\tGO ASPECT\tECO ID\tGO EVIDENCE CODE\tREFERENCE\tWITH/FROM\tTAXON ID\tTAXON NAME\tASSIGNED BY\tGENE NAME\tDATE
+UniProtKB\tQ12345\tTEST\tinvolved_in\tGO:0050907\tdetection of chemical stimulus involved in sensory perception\tBP\tECO:0000318\tIBA\tGO_REF:0000033\tPTN000123456\tNCBITaxon:9606\tHomo sapiens\tGO_Central\tTest protein\t20260428"""
+
+    with tempfile.NamedTemporaryFile(mode="w", suffix=".tsv", delete=False) as goa_file:
+        goa_file.write(goa_content)
+        goa_path = Path(goa_file.name)
+
+    yaml_data = {
+        "id": "Q12345",
+        "gene_symbol": "TEST",
+        "existing_annotations": [
+            {
+                "term": {
+                    "id": "GO:0050907",
+                    "label": "detection of chemical stimulus involved in sensory perception",
+                },
+                "evidence_type": "IDA",
+                "original_reference_id": "PMID:99999",
+                "qualifier": "acts_upstream_of_or_within",
+                "review": {"summary": "Unpaired relation change", "action": "NEW"},
+            },
+        ],
+    }
+
+    with tempfile.NamedTemporaryFile(mode="w", suffix=".yaml", delete=False) as yaml_file:
+        yaml.dump(yaml_data, yaml_file)
+        yaml_path = Path(yaml_file.name)
+
+    result = validator.validate_against_goa(yaml_path, goa_path)
+
+    assert not result.is_valid
+    assert result.error_message is not None
+    assert "qualifier=acts_upstream_of_or_within" in result.error_message
+
+    yaml_path.unlink()
+    goa_path.unlink()
+
+
 def test_validate_gene_review_blocks_new_action_existing_in_goa():
     """Integrated best-practices validation should hard-fail NEW-vs-GOA conflicts."""
     with tempfile.TemporaryDirectory() as tmpdir:
@@ -1029,7 +1719,7 @@ UniProtKB	P19544-1	WT1		GO:0045892	negative regulation of DNA-templated transcri
 
     try:
         # Seed annotations
-        added_count, output_path, refs_added = validator.seed_missing_annotations(
+        added_count, output_path, refs_added, _, _ = validator.seed_missing_annotations(
             yaml_path, goa_path
         )
 
@@ -1093,7 +1783,7 @@ UniProtKB	P19544-1	WT1	NOT|involved_in	GO:0045893	positive regulation of DNA-tem
 
     try:
         # Seed annotations
-        added_count, output_path, refs_added = validator.seed_missing_annotations(
+        added_count, output_path, refs_added, _, _ = validator.seed_missing_annotations(
             yaml_path, goa_path
         )
 
@@ -1145,7 +1835,7 @@ UniProtKB	Q12345	TEST	enables	GO:0001234	test function	MF	ECO:0000353	IPI	PMID:1
 
     try:
         # Seed should create the file
-        added_count, output_path, refs_added = validator.seed_missing_annotations(
+        added_count, output_path, refs_added, _, _ = validator.seed_missing_annotations(
             yaml_path, goa_path
         )
 
@@ -1164,3 +1854,100 @@ UniProtKB	Q12345	TEST	enables	GO:0001234	test function	MF	ECO:0000353	IPI	PMID:1
         goa_path.unlink()
         if yaml_path.exists():
             yaml_path.unlink()
+
+
+@pytest.mark.parametrize('donors', [('', 'UniProtKB:P11111'), ('UniProtKB:P11111', '')])
+@pytest.mark.parametrize('qualifier', ['', 'enables'])
+def test_seed_mixed_empty_support_is_one_to_one(tmp_path, donors, qualifier):
+    """Empty support cannot steal a curated row already assigned to another source."""
+    goa_path = tmp_path / 'TEST-goa.tsv'
+    header = 'GENE PRODUCT DB\tGENE PRODUCT ID\tSYMBOL\tQUALIFIER\tGO TERM\tGO NAME\tGO ASPECT\tECO ID\tGO EVIDENCE CODE\tREFERENCE\tWITH/FROM\tTAXON ID\tTAXON NAME\tASSIGNED BY\tGENE NAME\tDATE\n'
+    goa_path.write_text(header + ''.join(
+        f'UniProtKB\tQ12345\tTEST\tenables\tGO:0001234\ttest function\tMF\tECO:0000266\tISO\tPMID:12345\t{donor}\tNCBITaxon:9606\tHomo sapiens\tUniProt\tTest\t20180515\n'
+        for donor in donors
+    ))
+    yaml_path = tmp_path / 'TEST-ai-review.yaml'
+    yaml_path.write_text(yaml.safe_dump({'existing_annotations': [{
+        'term': {'id': 'GO:0001234', 'label': 'test function'},
+        'evidence_type': 'ISO', 'original_reference_id': 'PMID:12345',
+        'qualifier': qualifier,
+        'review': {'summary': 'Curated legacy assertion', 'action': 'ACCEPT'},
+    }]}))
+    validator = GOAValidator()
+    added, *_ = validator.seed_missing_annotations(yaml_path, goa_path)
+    assert added == 1
+    rows = yaml.safe_load(yaml_path.read_text())['existing_annotations']
+    assert len(rows) == 2
+    assert {tuple(row.get('supporting_entities', [])) for row in rows} == {(), ('UniProtKB:P11111',)}
+    assert rows[0].get('supporting_entities', []) == []
+    assert rows[0]['review']['summary'] == 'Curated legacy assertion'
+    assert rows[1]['review']['action'] == 'PENDING'
+    assert validator.validate_against_goa(yaml_path, goa_path).is_valid
+    seeded = yaml_path.read_bytes()
+    assert validator.seed_missing_annotations(yaml_path, goa_path)[0] == 0
+    assert yaml_path.read_bytes() == seeded
+
+@pytest.mark.parametrize(
+    'sources, valid, missing',
+    [
+        (['UniProtKB:P11111', 'UniProtKB:P22222', 'UniProtKB:P33333'], True, 0),
+        (['UniProtKB:P11111', 'UniProtKB:P22222'], False, 2),
+        (['UniProtKB:P11111', 'UniProtKB:P22222', 'UniProtKB:P33333', 'UniProtKB:P99999'], False, 2),
+        (['UniProtKB:P11111'], False, 1),
+    ],
+)
+def test_legacy_combined_support_requires_union_of_complete_sources(sources, valid, missing):
+    """Legacy unions are valid, but cannot invent IDs or truncate source groups."""
+    from ai_gene_review.validation.goa_validator import GOAValidationResult
+
+    goa = [GOAAnnotation.from_tsv_row([
+        'UniProtKB', 'Q12345', 'TEST', 'enables', 'GO:0005515',
+        'protein binding', 'MF', '', 'IPI', 'PMID:12345', support,
+    ]) for support in ['UniProtKB:P11111', 'UniProtKB:P22222|UniProtKB:P33333']]
+    annotations = [{
+        'term': {'id': 'GO:0005515', 'label': 'protein binding'},
+        'evidence_type': 'IPI', 'original_reference_id': 'PMID:12345',
+        'supporting_entities': sources, 'review': {'action': 'ACCEPT'},
+    }]
+    validator = GOAValidator()
+    result = validator._validate_strict_tuples(goa, annotations, GOAValidationResult(is_valid=True))
+    assert result.is_valid is valid
+    assert len(result.missing_in_yaml) == missing
+
+
+def test_seeding_preserves_combined_historical_review(tmp_path):
+    """Expanding combined support must not copy its judgment into each source."""
+    import csv
+
+    goa_path = tmp_path / 'TEST-goa.tsv'
+    with goa_path.open('w') as handle:
+        writer = csv.writer(handle, delimiter='\t')
+        writer.writerow(['GENE PRODUCT DB', 'GENE PRODUCT ID', 'SYMBOL', 'QUALIFIER',
+                         'GO TERM', 'GO NAME', 'GO ASPECT', 'ECO ID',
+                         'GO EVIDENCE CODE', 'REFERENCE', 'WITH/FROM'])
+        for source in ['UniProtKB:P11111', 'UniProtKB:P22222']:
+            writer.writerow(['UniProtKB', 'Q12345', 'TEST', 'enables', 'GO:0005515',
+                             'protein binding', 'MF', '', 'IPI', 'PMID:12345', source])
+    yaml_path = tmp_path / 'TEST-ai-review.yaml'
+    historical = {
+        'term': {'id': 'GO:0005515', 'label': 'protein binding'},
+        'evidence_type': 'IPI', 'original_reference_id': 'PMID:12345',
+        'qualifier': 'enables',
+        'supporting_entities': ['UniProtKB:P11111', 'UniProtKB:P22222'],
+        'review': {'action': 'ACCEPT', 'summary': 'Combined historical judgment'},
+    }
+    yaml_path.write_text(yaml.safe_dump({
+        'id': 'Q12345', 'gene_symbol': 'TEST', 'status': 'COMPLETE',
+        'existing_annotations': [historical],
+        'references': [{'id': 'PMID:12345', 'title': 'Existing title'}],
+    }))
+    validator = GOAValidator()
+    added, *_ = validator.seed_missing_annotations(yaml_path, goa_path, fetch_titles=False)
+    assert added == 2
+    assert yaml.safe_load(yaml_path.read_text())['status'] == 'IN_PROGRESS'
+    rows = yaml.safe_load(yaml_path.read_text())['existing_annotations']
+    assert rows[0] == historical
+    assert [row['review']['action'] for row in rows[1:]] == ['PENDING', 'PENDING']
+    assert validator.validate_against_goa(yaml_path, goa_path).is_valid
+    added, *_ = validator.seed_missing_annotations(yaml_path, goa_path, fetch_titles=False)
+    assert added == 0
