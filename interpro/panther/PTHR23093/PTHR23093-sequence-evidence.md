@@ -14,7 +14,7 @@ SF22 | 2 | XENLA, XENTR
 
 ## Predicted FAM194C membrane segment
 
-The reference segment is residues 778–798 of Q8ND61. The comparison uses full-length PANTHER 19.0 release sequences from ai_gene_review.etl.panther_release.PantherRelease.sequences("PTHR23093"). Each target was aligned separately to Q8ND61 with Bio.Align.PairwiseAligner in global mode, BLOSUM62, gap open −10, extension −0.5. In the first optimal alignment, select columns with zero-based reference indices 777 through 797. A dash denotes a gap in the target. These pairwise alignments test conservation of the specific segment. A gap in this alignment cannot exclude a different membrane-associated region.
+The reference segment is residues 778–798 of Q8ND61. The comparison uses full-length PANTHER 19.0 release sequences from ai_gene_review.etl.panther_release.PantherRelease.sequences("PTHR23093"). Each target was aligned separately to Q8ND61 with Bio.Align.PairwiseAligner in global mode, BLOSUM62, gap open −10, extension −0.5. In the first optimal alignment, select columns with zero-based reference indices 777 through 797. A dash denotes a gap in the target. Run `uv run python interpro/panther/PTHR23093/compare_membrane_segment.py` from the repository root with the PANTHER 19.0 sequence archive available. Human ERICH6 and ERICH6B are shorter than FAM194C. A gap in these global alignments is sensitive to placement and cannot establish loss of a helix.
 
 Q8ND61 | VVQGMILMFAGGKLIFGGRVL
 
@@ -23,6 +23,14 @@ Q7L0X2 | ---------------------
 Q5W0A0 | YIQ--VQIRSQDKIIF-----
 
 Q8CDN1 | VIHGMVLMFAGGKLLFGGCVL
+
+The same script reports release sequence lengths and TRANSMEM features in the three tracked human UniProt records. Unannotated means that the record contains no such feature.
+
+Q8ND61 | 904 aa | TRANSMEM: 778..798
+
+Q7L0X2 | 663 aa | TRANSMEM: unannotated
+
+Q5W0A0 | 696 aa | TRANSMEM: unannotated
 
 ## UniProt subcellular location to GO
 
