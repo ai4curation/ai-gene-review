@@ -11,7 +11,7 @@ thrombin-thrombomodulin complex; plays a role in the protein C pathway controlli
 coagulation."] It is a [UniProtKB:Q9UNN8 "SUBCELLULAR LOCATION: Membrane; Single-pass type I
 membrane protein."] of the CD1/MHC class I fold.
 
-EPCR does two things with one binding site. It holds protein C by its Gla domain at the
+EPCR does two things with one binding site. It holds protein C by that protein's own Gla domain at the
 endothelial surface so that the thrombin–thrombomodulin complex can activate it, enhancing that activation (no magnitude is reported in the
 cached sources) — thrombomodulin redirects thrombin, EPCR positions the substrate. It then
 binds the activated protein C it helped make and presents it to PAR1, which switches that
