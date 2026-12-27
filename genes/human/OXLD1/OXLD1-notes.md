@@ -33,3 +33,7 @@ The endpoint was recurrence in a prognostic model. This provides no direct prote
 ## Search scope
 
 Search terms included OXLD1 and C17orf90. The full texts and original MitoCoP supplement were examined directly. The configured deep-research providers returned no report.
+
+## Respiration and glycolysis in the rat model
+
+The same laboratory measured the two endpoints separately in H9c2 cells. [PMID:40826934, Figure 4C–D, “Our findings showed that OXPHOS was significantly increased in the OXLD1-OE group but significantly decreased in the OXLD1-KD group under both normoxic and hypoxic conditions (Figure 4C). Notably, there were no significant changes in glycolysis between the OXLD1-OE and OXLD1-KD groups (Figure 4D).”] The rat construct comes from the Oxld1 locus represented by M0R3T0. Its RefSeq CDS encodes the shorter protein, as documented in the family source records.
