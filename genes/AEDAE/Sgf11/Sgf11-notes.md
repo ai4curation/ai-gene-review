@@ -29,3 +29,19 @@ QuickGO carries human IBA for SAGA and DUBm via PTN002309338 and fly IDA for bot
 ## Checks for proposed annotations
 
 QuickGO exact-term searches on 2026-12-26 found experimental uses of GO:0031491 and GO:0035800. For the actual donors, yeast Q03067 has neither exact term in QuickGO and human Q14CW9 has GO:0003713 by IDA with enables. The proposed rows identify their donors under propagation_review. Nucleosome binding and activation rely on separate assays. The paired coactivator row expresses the proposed qualifier correction.
+
+## Nucleosome interface correspondence
+
+Yeast Sgf11 R78, R84 and R91 (Q03067, sequence version 1) align to Aedes Sgf11 R105, R111 and K118 (Q17CJ5, sequence version 1) within the annotated SGF11-type zinc finger at residues 98–119. The K118 substitution preserves charge, but the mosquito contact geometry and binding affinity have not been measured.
+
+The alignment below uses native UniProt numbering. In Biopython, align the full Q17CJ5 and Q7PXG4 sequences separately to Q03067 using PairwiseAligner in local mode with BLOSUM62, gap open −10 and extension −0.5. Use the first optimal alignment for each pair and join their columns on yeast residues 71–92. Both alignments are gapless across this window. The Anopheles sequence supplies an independent dipteran comparison. The target calls were also checked with `ai-gene-review sequence-read residues AEDAE Sgf11 R105 R111 K118`.
+
+```text
+Q03067  v1   71 IHCENCGRDVSANRLAAHLQRC  92   yeast
+Q17CJ5  v1   98 CSCPNCNRIVAASRFAPHLEKC 119   Aedes
+Q7PXG4  v5   98 CHCPNCNRIVAASRFAPHLEKC 119   Anopheles
+```
+
+The yeast structure supports an acidic-patch interface and its mutational sensitivity. [PMID:26912860] “Although the resolution of the structure determination is insufficient to show side-chain density for the arginine side chains, salt-bridge interactions can be modeled between Sgf11 residues R78, R84, and R91 and acidic patch residues H2A-E64, H2B-E107, and H2A-E61, respectively (Fig. 2B).” [PMID:26912860] “Substitutions of the three Sgf11 arginines located at the DUB module–nucleosome interface, R78A, R84A, and R91A, markedly reduce the rate at which the DUB module cleaves ubiquitin from H2B in nucleosomes (Fig. 2C).”
+
+The negative ATXN7L3 result concerns the SCA7 domain. The nucleosome contact inferred for mosquito Sgf11 involves the separate SGF11-type finger. [PMID:20634802] “ATXN7/Sgf73 and ATXN7L3, two subunits of the SAGA deubiquitination module, contain an SCA7 domain characterized by an atypical zinc-finger. We show that the yeast Sgf73-SCA7 domain is not required to recruit Sgf73 into SAGA. Instead, it binds to nucleosomes, a property that is conserved in the human ATXN7-SCA7 domain but is lost in the ATXN7L3 domain.”
