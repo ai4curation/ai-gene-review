@@ -14,7 +14,7 @@ The conserved BEN domain and human fold prediction support a general DNA-binding
 
 ## Detection and interaction evidence
 
-Gonzales and colleagues report the older BEND7 symbol C10orf30 and its RefSeq accession under reference 2 in their urinary exosome protein database. The source table counts one peptide. This provides localization context, with no tested extracellular function.
+Gonzales and colleagues report the older BEND7 symbol C10orf30 and its RefSeq accession under reference 2 in their urinary exosome protein database. The source table counts one peptide. One peptide in that preparation gives weak evidence for extracellular exosome residence.
 
 [PMID:19056867] “Here, we used LC-MS/MS to profile the proteome of human urinary exosomes.”
 
@@ -57,3 +57,7 @@ The sepsis study analyzes gene expression and cell communication at the platelet
 ## Search and family coverage
 
 Searched Europe PMC for BEND7, C10orf30 and BEN-domain DNA binding, and checked the BEND7 protein, the sampled mouse ortholog and the production GO-CAM index. The index has no Q8N7W2 activity. The shared runtime lacked the optional Perplexity client, so the literature review used primary sources. QuickGO exact-term checks found nucleoplasm on the BEN protein BANP and fibrillar center on UBTF and GAR1. No biological-process row for Q8N7W2 appears in the current GOA extract. The three ancestral PAINT rows are assessed separately in PTHR35068.
+
+## Historical PAINT seed check
+
+QuickGO returned four annotations for Q8N7W2, none in biological process, and zero annotations for PMID:39617402 across gene products. The UniSave entries immediately before and after the 30 July PAINT snapshot list just DNA binding and extracellular exosome. These records do not identify the experiment available to the ancestral curator. The three root gains therefore remain unresolved. [UniSave v161](https://rest.uniprot.org/unisave/Q8N7W2?format=txt&versions=161) · [UniSave v162](https://rest.uniprot.org/unisave/Q8N7W2?format=txt&versions=162)
