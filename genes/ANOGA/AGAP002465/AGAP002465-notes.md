@@ -22,7 +22,7 @@ Transport of iron by circulating ferritin was measured with a tracer in Aedes. T
 
 ## Provenance and scope
 
-PTHR11431 places Q7QC60 at PTN000153215 and the fly Fer1HCH seed FBgn0015222 across the PTN000153213 speciation. The fly Fer2LCH seed is across an arthropod duplication. The gain at PTN000153092 precedes these splits. The actual Q7QC60 leaf has all three IBAs. UniProt predicts individual Fe-cation contacts without specifying valence. The PROSITE caution flags an unspecified feature. The assignment of oxidation state comes from H-chain biochemistry.
+PTHR11431 places Q7QC60 at PTN000153215 and the fly Fer1HCH seed FBgn0015222 across the PTN000153213 speciation. The fly Fer2LCH seed is across an arthropod duplication. The gain at PTN000153092 precedes these splits. The actual Q7QC60 leaf has all three IBAs. PIRSR601519-1 predicts five Fe-cation contacts in Q7QC60 (58, 93, 96, 147 and 182) and two in A0ND34 (145 and 193). These are sequence predictions with unspecified valence. Both UniProt entries carry the same PRU00085 warning about propagating an unspecified feature. The warning cannot distinguish the chains. [Q7QC60 feature table](AGAP002465-uniprot.txt) · [A0ND34 feature table](../AGAP002464/AGAP002464-uniprot.txt) The assignment of oxidation state comes from H-chain biochemistry.
 
 QuickGO comparator checks found ferritin complex by IDA on Drosophila Fer1HCH Q7KRU8 and Fer2LCH Q9VA83. Human FTH1 P02794 has lysosome by EXP. The two fly chains lack that exact term. The Anopheles lysosome assertion rests on direct endogenous imaging. The GO-CAM index has no match to Q7QC60 or AGAP002465. A located_in Golgi assertion entails neither lysosome nor ferritin complex membership. No imported row entails either proposed addition.
 
