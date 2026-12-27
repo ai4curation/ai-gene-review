@@ -129,12 +129,29 @@ made seven suggestions. Addressed here:
   I had recorded the comparator *counts* but not their *qualifiers* — which is the actual
   convention question. Re-queried QuickGO. Across the distinct Arabidopsis genes carrying
   the term, **24 carry `involved_in` and 12 `acts_upstream_of_or_within`** (several carry
-  both). The same-role comparators sit on the `involved_in` side: PSA2 and ATAB2 carry it
-  alone; PYG7, PPD1, PSA3 and Y3IP1 carry both. **Only ycf4 and ycf3 carry
-  `acts_upstream_of_or_within` and nothing else** — and they share the same 2003 TAS. So
-  the cautious qualifier on ycf4 is a legacy of that one reference, not a convention
-  against `involved_in` for photosystem I assembly factors. This strengthens the row
-  materially and I would not have checked it unprompted.
+  both; 31 distinct genes in all). The same-role comparators sit on the `involved_in`
+  side: PSA2 and ATAB2 carry it alone; PYG7, PPD1, PSA3 and Y3IP1 carry both.
+
+  **Correction, in two rounds.** My first wording said "only ycf4 and ycf3 carry
+  `acts_upstream_of_or_within` and nothing else". That was wrong: **seven** genes carry it
+  alone. My first fix then stated the seven and named the five both-genes — and reproduced
+  the original's omission of OTP51, the fifth, because I carried the enumeration forward
+  without re-checking it against my own count. The coordinating session found that from the
+  passage's own arithmetic rather than from any query.
+
+  **The second fix is structural rather than another patch**, on the coordinating session's
+  observation that a prose claim restating structured data should be checkable against the
+  rows rather than a recount that drifts. The reason now names the population and the query
+  date, gives the counts over it, and characterises the groups by kind — "all but ycf3 and
+  ycf4 are proteases, a pentatricopeptide-repeat protein or an Fe-S scaffold" — instead of
+  listing members. Exemplars are marked as exemplars ("PSA2 and PYG7 among them"). Nothing
+  claims to be exhaustive, so nothing can omit a member, which is what made both earlier
+  versions wrong. The sentence also says why it is written that way.
+
+  Worth recording that the coordinating session offered two fixes — name OTP51, or write
+  "four of the five" — and this is a third that makes both unnecessary. The argument is
+  unchanged: the cautious qualifier on ycf4 is the legacy of one shared 2003 TAS, not a
+  convention against `involved_in` for assembly factors.
 - **GO_REF convention made explicit (suggestion 5).** The reviewer noted `GO_REF:0000002`
   is `MISCITED` here but `VERIFIED` in `genes/POPTR/petA` while a row from it is MODIFYed
   there. The distinction I intended is now written into the petA note: a term that is
