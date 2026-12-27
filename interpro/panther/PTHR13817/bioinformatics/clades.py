@@ -26,4 +26,4 @@ for ptn in sorted(nodes):
     counts = Counter(tree.subfamily_of[n] for n in leaves)
     members = sorted(tree.leaf(n).accession for n in leaves if tree.leaf(n).organism == "HUMAN")
     writer.writerow([ptn, family, tree.nodes[node].taxon, len(leaves),
-                     ",".join(f"{key}={n}" for key, n in sorted(counts.items())), ",".join(members) or "-"])
+                     ",".join(f"{key}={n}" for key, n in sorted(counts.items())), ",".join(members) or "none"])
