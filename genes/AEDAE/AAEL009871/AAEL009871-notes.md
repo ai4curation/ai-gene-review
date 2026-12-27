@@ -16,7 +16,7 @@ The yeast structure provides the molecular basis for nucleic acid binding in the
 
 ## Nuclear pools and source specificity
 
-Fly Xmas-2 docks at nuclear pores. “On the contrary, Nup153 knockdown led to the disruption of Xmas-2 association with the nuclear membrane and its relocation to the nucleoplasm (Figure 3A,B).” The study used Drosophila S2 cells expressing Ndc1 fused to mCherry. FlyBase also assigns the pore term to Xmas by IDA. The association describes the pore-bound fraction of the export machinery. [PMID:40943515](https://pubmed.ncbi.nlm.nih.gov/40943515/)
+Fly Xmas-2 docks at nuclear pores. “On the contrary, Nup153 knockdown led to the disruption of Xmas-2 association with the nuclear membrane and its relocation to the nucleoplasm (Figure 3A,B).” The study used Drosophila S2 cells expressing Ndc1 fused to mCherry. FlyBase also assigns the pore term to Xmas by IDA. The association describes the pore-bound fraction of TREX-2. Docking does not establish that Xmas-2 is a constituent of the pore complex. [PMID:40943515](https://pubmed.ncbi.nlm.nih.gov/40943515/)
 
 The chromosome assignment is secondary. “Chromatin binding was confirmed for endogenous GANP in Ramos B cells (Fig. 1c).” The fly study also reports an effect on locus positioning. “Importantly, E(y)2 and Xmas-2 knockdown decreases the contact between the heat-shock protein 70 (hsp70) gene loci and the nuclear envelope before and after activation and interferes with transcription.” The mosquito locus and target transcripts remain unidentified. [PMID:23652018](https://pubmed.ncbi.nlm.nih.gov/23652018/) [PMID:18034162](https://pubmed.ncbi.nlm.nih.gov/18034162/)
 
