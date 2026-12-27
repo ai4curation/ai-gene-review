@@ -22,3 +22,15 @@ for tag, nodes in [("family", leaves), ("PTN002923153", muscle), ("PTN005297801"
     writer.writerow(["# " + tag, "leaves=" + str(len(nodes)),
                      "species=" + str(len({tree.leaf(node).organism for node in nodes})),
                      *[f"{sf}={counts[sf]}" for sf in sorted(counts)]])
+
+duplication = tree.an_of["PTN002475869"]
+for branch in (duplication, *tree.nodes[duplication].children):
+    node = tree.nodes[branch]
+    descendants = tree.leaves_below(branch)
+    counts = Counter(tree.subfamily_of[leaf] for leaf in descendants)
+    species = sorted({tree.leaf(leaf).organism for leaf in descendants})
+    writer.writerow([
+        "# branch " + tree.ptn_of[branch], node.event,
+        "parent=" + tree.ptn_of[node.parent], "leaves=" + str(len(descendants)),
+        *[f"{sf}={counts[sf]}" for sf in sorted(counts)], ",".join(species),
+    ])
