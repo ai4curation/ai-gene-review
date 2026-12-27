@@ -72,7 +72,7 @@ is defensible and the inheritance is not. Worth adding that all five or six seed
 **paralogs** of PROZ rather than orthologs, at 33% identity to the nearest — weak ground for
 transferring an enzymatic activity even before the residues are considered.
 
-## What survives, and what has no term
+## What survives, and how specifically GO can express it
 
 `GO:0005509` calcium ion binding comes from the *same* InterPro mapping as the removed rows
 and is **accepted**: the Gla domain's gamma-carboxyglutamates chelate calcium, which is what
