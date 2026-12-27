@@ -98,11 +98,39 @@ activity. A bare-function `ND` for the fly orthologue is out of step with the fa
 
 ## Deep research
 
-`just deep-research-openscientist` failed for both genes in this session (HTTP 403
-from the provider, both attempts). No provider file was written, and none was
-fabricated. The FlyBase curated gene description was fetched
+`just deep-research-openscientist` failed (HTTP 403 from the provider, both attempts).
+No provider file was written and none was fabricated. `just deep-research-claude-code`
+was then run successfully and wrote `Atxn7-deep-research-claude-code.md` (11 web
+searches, 42 turns; its run metadata records that Bash and the PubMed MCP tools were
+denied to it, so it is not an exhaustive search).
+
+It was generated *after* the rows above were written, and is used as a recall check,
+not as evidence — every row still cites primary papers. It reaches the same
+conclusions independently: a non-catalytic structural subunit, "the tether that holds
+the" DUB module on SAGA, best described as an adaptor, with no enzymatic or
+transporter activity, and it recommends against treating H3K9 acetylation as a direct
+function.
+
+Two things it added:
+
+- **A conflict this review had not noted.** Larval `Atxn7` mutants lose H3K9ac
+  [PMID:24493646], but embryos from germline-clone mothers show no change in H3K9ac,
+  H3K14ac or Ada2b binding sites [PMID:28887412]. So the acetylation effect may be
+  stage-specific or indirect. No acetylation row is asserted here either way; recorded
+  in that reference's `reference_review`.
+- **Two untested predictions of its own**, flagged as such in the file: a candidate
+  zinc finger at residues 118–138, and a reading of the C-terminal SCA7-like region.
+  Neither is used in this review, and neither should be propagated without testing.
+
+The FlyBase curated gene description was also fetched
 (`Atxn7-deep-research-flybase.md`) and both of its substantive claims were traced to
 primary papers; see that reference's `reference_review`.
+
+`just validate` emits one warning for this gene that is deliberate: "No annotations
+reference available deep research files". The deep research is a synthesis, not
+literature, so where the primary papers are available they are cited instead. The file
+is recorded in `references` with a `reference_review` rather than in any row's
+`supported_by`.
 
 ## Open questions
 

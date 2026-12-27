@@ -155,6 +155,49 @@ initiation row Taf10 is itself a seed. No IBA row is overruled.
 
 ## Deep research
 
-`just deep-research-openscientist` failed (HTTP 403 from the provider). No provider
-file was written and none was fabricated. MGI has no hand-written gene description to
-fetch (`just mod-description-deep-research` skips mouse by design).
+`just deep-research-openscientist` failed (HTTP 403). `just deep-research-claude-code`
+was then run successfully and wrote `Taf10-deep-research-claude-code.md` (11 web
+searches, 42 turns; Bash and the PubMed MCP tools were denied to the run, which it
+states, so it is not an exhaustive search). MGI has no hand-written gene description
+to fetch (`just mod-description-deep-research` skips mouse by design).
+
+It was generated *after* the rows above were written, and is used as a recall check
+rather than as evidence. It agrees with this review independently on every contested
+call: no enzymatic activity; caution on histone acetyltransferase activity and on DNA
+binding; somitogenesis dispensable per its own source; cytoplasm as assembly and
+import; an adaptor or structural MF as the right core.
+
+**It surfaced four papers the earlier searches missed**, all now cited:
+
+- [PMID:12773572] the *Taf10* germline knockout — embryos implant and reach blastocyst
+  but die around E5.5; trophoblast cells survive while inner cell mass cells do not;
+  cells contain "only partially formed TFIID, are endocycle arrested, and have
+  undetectable levels of transcription". Added to the embryonic-development and G1/S
+  rows: it ties both to loss of complex integrity, and shows the requirement is
+  cell-type-dependent.
+- [PMID:25586196] the endogenous cytoplasmic TAF2–TAF8–TAF10 heterotrimer, with the
+  TAF8–TAF10 histone-fold pair solved by crystallography — "evidence for a stepwise
+  assembly pathway of nuclear holo-TFIID, regulated by nuclear import of preformed
+  cytoplasmic submodules".
+- [PMID:31969703] the SAGA cryo-EM structure — "The octamer-like fold comprises the
+  heterodimers Taf6-Taf9, Taf10-Spt7 and Taf12-Ada1, and two histone-fold domains in
+  Spt3."
+- [PMID:37386215] hierarchical, TAF1-scaffolded co-translational TFIID assembly.
+
+The middle two matter for the disputed row: they put the "acts on other parts" reading
+on a physical footing. The pair TAF10 forms is a structural element of the SAGA core,
+and TFIID is demonstrably built from preformed submodules, one of which is the
+TAF2–TAF8–TAF10 trimer. Both are added to the `GO:0036285` row's `supported_by`. The
+structure is yeast SAGA, applied to mouse as a conservation inference, which is stated
+where it is used.
+
+It also surfaced [PMID:25870109] (TAF10 interacts with GATA1 and controls mouse
+erythropoiesis) and [PMID:16039642] (foetal skin barrier function). Both are mouse
+conditional phenotypes, and MGI has no annotation from either — a curation gap, not a
+knowledge gap, so it is recorded here and raised as a question for MGI rather than
+annotated by this review.
+
+`just validate` emits one warning for this gene that is deliberate: "No annotations
+reference available deep research files". The deep research is a synthesis, not
+literature, so the primary papers it points to are cited instead; the file itself is
+recorded in `references` with a `reference_review`.
