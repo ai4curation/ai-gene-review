@@ -19,7 +19,9 @@ Nothing in **either** gene's annotations records that they are a pair. This gene
 inhibitor activity with no indication that it needs a cofactor; PROZ, once its propagated
 protease rows are removed, carries GO:0030674 protein-macromolecule adaptor activity, with calcium ion
 binding as its only other molecular function. Two genes,
-one obligate mechanism, and no way to state it. Raised as a `suggested_questions` entry on
+one obligate mechanism, and GO can state the cofactor half of it only at the adaptor-branch level, which
+the PROZ review in this batch now asserts as GO:0030674. (Correction, 2026-12-27: this previously read
+"no way to state it".) Raised as a `suggested_questions` entry on
 both.
 
 ## The NOT row: handled slowly on purpose

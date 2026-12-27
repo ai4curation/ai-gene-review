@@ -43,7 +43,9 @@ location rather than proposing one.
 
 `GO:0005813` centrosome and `GO:0048471` perinuclear region are Ensembl ortholog transfers
 with no human counterpart and no mechanism that would put a type I membrane receptor there;
-kept as non-core without endorsement rather than challenged.
+marked as over-annotated. (Correction, 2026-12-27: this paragraph previously said they were kept as non-core
+without endorsement rather than challenged, which stopped being true when both rows were changed to
+MARK_AS_OVER_ANNOTATED.)
 
 ## The gap this batch found twice
 
