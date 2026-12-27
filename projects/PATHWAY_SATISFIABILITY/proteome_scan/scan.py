@@ -41,6 +41,12 @@ Module status, per proteome:
 * ``INCOMPLETE``           - some evaluable step holds, but not near complete;
 * ``ABSENT``               - no evaluable step holds.
 
+When a module records ``occurrences`` (evidenced statements that an organism does or
+does not realize it) and one applies to the proteome, the module's entry gains
+``known`` and a ``reading`` of the computed status against it: ``AGREES``,
+``ANNOTATION_GAP``, ``GAP``, ``OVER_CALL`` or ``UNDECIDED`` (see ``reading``). This is
+the input that separates an absent pathway from an unassigned step.
+
 Taxon scope follows the module's root ``context.taxa``: ``in_clade`` (a listed taxon
 is in the proteome's lineage), ``undeclared`` (none listed), ``other_organism`` (only
 single organisms outside the lineage, which say where the module was curated) and
@@ -64,7 +70,7 @@ Each output file records the run date, the GO release and the PANTHER tree relea
 module by scope. UniProt content is whatever the cached download holds; its release is
 not recorded. Per-module detail is given
 only for in-scope modules (``in_clade`` or ``undeclared``) that have an annotation hole
-or a missing step. Downloads are cached in the git-ignored ``.cache/proteome_scan``.
+or a missing step, and for every module with a known occurrence. Downloads are cached in the git-ignored ``.cache/proteome_scan``.
 """
 
 from __future__ import annotations
@@ -354,6 +360,56 @@ def scope(doc: dict, lineage: set[str]) -> str:
     return "out_of_clade"
 
 
+def known_occurrence(doc: dict, lineage: set[str]) -> str | None:
+    """What the module's ``occurrences`` say about a proteome with this lineage.
+
+    An occurrence applies to its taxon and everything below it. Returns ``PRESENT``,
+    ``ABSENT``, ``CONFLICT`` when statements about taxa in the lineage disagree, or
+    None when no statement applies.
+
+    >>> occ = lambda taxon, status: {"taxon": {"term": {"id": taxon}}, "status": status}
+    >>> doc = {"occurrences": [occ("NCBITaxon:562", "ABSENT"), occ("NCBITaxon:9606", "PRESENT")]}
+    >>> known_occurrence(doc, {"NCBITaxon:562", "NCBITaxon:2"}), known_occurrence(doc, {"NCBITaxon:4932"})
+    ('ABSENT', None)
+    >>> known_occurrence({"occurrences": [occ("NCBITaxon:2", "PRESENT"), occ("NCBITaxon:562", "ABSENT")]}, {"NCBITaxon:562", "NCBITaxon:2"})
+    'CONFLICT'
+    """
+    statuses = {
+        o["status"]
+        for o in doc.get("occurrences") or []
+        if ((o.get("taxon") or {}).get("term") or {}).get("id") in lineage
+    }
+    if not statuses:
+        return None
+    return statuses.pop() if len(statuses) == 1 else "CONFLICT"
+
+
+def reading(status: str, known: str) -> str:
+    """How a module's computed status reads against what is known of the organism.
+
+    * ``AGREES``         - known present and satisfied, or known absent and absent or incomplete;
+    * ``ANNOTATION_GAP`` - known present, and the module holds only through family members
+      that lack the function annotation;
+    * ``GAP``            - known present, and a step has nothing: a lead worth pursuing;
+    * ``OVER_CALL``      - known absent, yet the module is satisfied or near complete, which
+      measures how far family and function matches over-reach;
+    * ``UNDECIDED``      - the status rests on steps this proteome cannot judge, or the
+      occurrence statements conflict.
+
+    >>> [reading(s, "PRESENT") for s in ("SATISFIED", "SATISFIED_BY_FAMILY", "NEAR_COMPLETE", "ABSENT", "UNEVALUABLE")]
+    ['AGREES', 'ANNOTATION_GAP', 'GAP', 'GAP', 'UNDECIDED']
+    >>> [reading(s, "ABSENT") for s in ("ABSENT", "INCOMPLETE", "NEAR_COMPLETE", "SATISFIED")]
+    ['AGREES', 'AGREES', 'OVER_CALL', 'OVER_CALL']
+    >>> reading("SATISFIED", "CONFLICT")
+    'UNDECIDED'
+    """
+    if status == "UNEVALUABLE" or known == "CONFLICT":
+        return "UNDECIDED"
+    if known == "PRESENT":
+        return {"SATISFIED": "AGREES", "SATISFIED_BY_FAMILY": "ANNOTATION_GAP"}.get(status, "GAP")
+    return "AGREES" if status in ("ABSENT", "INCOMPLETE") else "OVER_CALL"
+
+
 def describe(proteome: Proteome, accessions: set[str]) -> list[dict]:
     """Up to ``MAX_CANDIDATES`` proteins, reviewed first."""
     proteins = sorted((proteome.proteins[a] for a in accessions), key=lambda p: (not p["reviewed"], p["accession"]))
@@ -450,6 +506,14 @@ def scan(
     results = {}
     for stem, doc, circuit in modules:
         entry = {"scope": scope(doc, proteome.lineage), **scan_module(circuit, oracle, labels, max_gaps, min_fraction)}
+        known = known_occurrence(doc, proteome.lineage)
+        if known:
+            entry["known"] = known
+            entry["reading"] = reading(entry["status"], known)
+            if entry["reading"] == "GAP" and "missing_steps" not in entry:
+                # Known to run here, so every missing step matters, however incomplete the module looks.
+                detail = scan_module(circuit, oracle, labels, len(list(iter_atoms(circuit))), 0.0)
+                entry["missing_steps"] = detail.get("missing_steps", [])
         results[stem] = entry
     proteins = proteome.proteins.values()
     counts: dict[str, Counter] = defaultdict(Counter)
@@ -467,13 +531,14 @@ def scan(
         "with_panther": len(set().union(*(v for k, v in proteome.by_selector.items() if k.startswith("PANTHER:")), set())),
         "panther_tree_releases": sorted(trees.releases) if trees else [],
         "summary_in_scope": summarize(results),
+        "known_occurrences": dict(Counter(e["reading"] for e in results.values() if "reading" in e)),
         "status_by_scope": {s: dict(c) for s, c in sorted(counts.items())},
         # Detail only where a curator has something to act on: in-scope modules with a hole or a gap.
         "modules": {
             stem: entry
             for stem, entry in results.items()
-            if entry["scope"] in IN_SCOPE
-            and (entry.get("annotation_holes") or entry.get("missing_steps"))
+            if "known" in entry
+            or (entry["scope"] in IN_SCOPE and (entry.get("annotation_holes") or entry.get("missing_steps")))
         },
     }
 

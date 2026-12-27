@@ -238,6 +238,14 @@ Design notes:
   NCBIfam, InterPro or Pfam model that matches it, since those are what a
   sequence from outside PANTHER's genomes can be classified with. Say in the
   node's `description` what the clade covers and what it leaves out.
+- Use top-level `occurrences` to record what is independently known about whether an
+  organism realizes the module: a `taxon`, `status: PRESENT` or `ABSENT`, and `evidence`
+  with a `supporting_text` quote from literature on that organism. Name the narrowest
+  taxon the source supports; the statement covers that taxon and everything below it.
+  This is not `context.taxa`, which says where the module's logic applies: a module can
+  apply to all bacteria and be absent from *Escherichia coli*. A genome search or an
+  annotation count is not evidence of occurrence. The proteome scan reads its result
+  against these statements (`projects/PATHWAY_SATISFIABILITY/proteome_scan/`).
 - Use `active_units` on complex descriptors when the complex has role-bearing
   components that should be visible to module reasoning.
 - Use PANTHER `PTHR` or `PTHR:SF` identifiers for family/subfamily descriptors

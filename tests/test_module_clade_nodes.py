@@ -5,6 +5,7 @@ from pathlib import Path
 import pytest
 import yaml
 
+from ai_gene_review.etl.panther_families import PANTHER_RELEASE, same_release
 from ai_gene_review.module_logic import compile_module, iter_atoms
 from ai_gene_review.validation.module_clade_nodes import (
     CladeNodeUse,
@@ -132,6 +133,7 @@ def test_empty_clade_nodes_is_not_a_use():
 
 FIXTURE = yaml.safe_load(Path("tests/input/panther_clade_nodes.yaml").read_text())
 RECORDED_NODES = {f"PANTHER:{clade['node']}" for clade in FIXTURE["clades"]}
+DECLARED_NODES = {f"PANTHER:{clade['node']}" for clade in FIXTURE["clades"] if clade["role"] == "declared"}
 
 
 def modules_with_clade_nodes() -> dict[str, list[CladeNodeUse]]:
@@ -157,6 +159,18 @@ def test_flagellar_module_declares_its_two_clade_nodes():
     }
 
 
+def test_fixture_is_of_the_pinned_panther_release():
+    """Regenerate with scripts/record_panther_clade_nodes.py when the pin moves."""
+    stale = {c["node"]: c["panther_release"] for c in FIXTURE["clades"] if not same_release(c["panther_release"], PANTHER_RELEASE)}
+    assert not stale, f"recorded for another release than {PANTHER_RELEASE}: {stale}"
+
+
+def test_every_declared_clade_is_used_by_a_module():
+    """A clade recorded as declared that no module uses any more is stale."""
+    used = {curie for uses in CLADE_NODE_MODULES.values() for use in uses for curie in use.ptn_curies}
+    assert DECLARED_NODES <= used
+
+
 def fixture_tree(family_id: str):
     """The recorded clades of one family as a compact tree (only the recorded nodes are known)."""
     clades = [c for c in FIXTURE["clades"] if c["family"] == family_id]
@@ -170,11 +184,12 @@ def fixture_tree(family_id: str):
 
 @pytest.mark.parametrize("path", sorted(CLADE_NODE_MODULES))
 def test_module_clade_nodes_hold_against_recorded_leaf_sets(path):
-    """Every clade node a module declares is recorded, and its tree members sit below it.
+    """Every clade node a module declares is recorded, and its recorded members sit below it.
 
-    The recorded leaf sets stand in for the PANTHER tree while the pinned release
-    differs from the one the API serves, when the live check only warns. A module
-    that gains a clade node fails here until the node's leaf set is recorded.
+    The recorded leaf sets make the check run without the network. A module that gains
+    a clade node fails here until the node's leaf set is recorded. A representative
+    member is judged only if it is a leaf of a recorded clade of the family, declared or
+    sibling; one that is in no recorded clade (a genome PANTHER leaves out) is not.
     """
     uses = CLADE_NODE_MODULES[path]
     unrecorded = sorted({curie for use in uses for curie in use.ptn_curies} - RECORDED_NODES)
@@ -195,3 +210,16 @@ def test_recorded_clades_match_what_the_flagellar_module_says(node, leaf_count, 
     assert len(clade["leaves"]) == leaf_count
     assert {leaf["subfamily"] for leaf in clade["leaves"]} == subfamilies
     assert member in {leaf["uniprot"] for leaf in clade["leaves"]}
+
+
+@pytest.mark.parametrize(
+    "family_id, sibling, member",
+    [("PTHR34040", "PTN002145799", "P0AC07"), ("PTHR30435", "PTN001252392", "P0ABX2")],
+)
+def test_a_member_of_the_declared_clade_fails_against_the_sibling_clade(family_id, sibling, member):
+    """With a sibling clade recorded, a member outside the declared node is caught."""
+    wrong = next(c["node"] for c in FIXTURE["clades"] if c["family"] == family_id and c["role"] == "sibling")
+    assert wrong != sibling
+    use = CladeNodeUse("$.clade_nodes", (f"PANTHER:{wrong}",), frozenset({family_id}), frozenset({member}))
+    errors, _ = validate_clade_nodes([use], fixture_tree)
+    assert len(errors) == 1 and f"{member} is in the tree of {family_id} but below none" in errors[0]

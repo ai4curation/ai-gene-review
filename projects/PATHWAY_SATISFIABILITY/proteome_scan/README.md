@@ -32,9 +32,9 @@ It produces two kinds of lead for a curator:
   present with at most two gaps. Members of a sibling PANTHER subfamily are listed as
   paralog candidates.
 
-## Results (run of 2026-12-26)
+## Results (run of 2026-12-27)
 
-Eight proteomes, 888 modules, GO release 2026-07-26, PANTHER trees of release 20. The
+Eight proteomes, 1,040 modules, GO release 2026-07-26, PANTHER trees of release 19. The
 table is the `summary_in_scope` block of each file in `results/`: counts are for
 modules in scope (root taxon contains the organism, or no taxon declared). A step
 reached through `module_ref` appears in every module that includes it, so holes and
@@ -43,14 +43,14 @@ protein. Missing steps are the distinct absent steps of near-complete modules.
 
 | Proteome | Organism | Proteins (reviewed) | Satisfied | By family only | Near complete | Holes (single) | Missing steps |
 |---|---|---|---|---|---|---|---|
-| UP000000625 | *E. coli* K-12 | 4403 (4403) | 172 | 7 | 19 | 13 (8) | 21 |
-| UP000000556 | *P. putida* KT2440 | 5527 (745) | 178 | 8 | 22 | 32 (19) | 26 |
-| UP000035170 | *Variovorax paradoxus* | 6788 (1) | 125 | 31 | 24 | 87 (57) | 33 |
-| UP000001425 | *Synechocystis* PCC 6803 | 3508 (1115) | 79 | 17 | 18 | 32 (25) | 22 |
-| UP000002480 | *Rickettsia prowazekii* | 832 (584) | 34 | 10 | 12 | 29 (26) | 15 |
-| UP000000805 | *M. jannaschii* | 1786 (1786) | 15 | 4 | 11 | 12 (10) | 19 |
-| UP000002311 | *S. cerevisiae* | 6067 (6067) | 146 | 11 | 31 | 30 (15) | 36 |
-| UP000006906 | *Chlamydomonas reinhardtii* | 18840 (109) | 110 | 30 | 32 | 66 (37) | 31 |
+| UP000000625 | *E. coli* K-12 | 4403 (4403) | 179 | 5 | 20 | 11 (6) | 22 |
+| UP000000556 | *P. putida* KT2440 | 5527 (745) | 187 | 8 | 22 | 32 (19) | 25 |
+| UP000035170 | *Variovorax paradoxus* | 6788 (1) | 128 | 31 | 24 | 85 (54) | 29 |
+| UP000001425 | *Synechocystis* PCC 6803 | 3508 (1115) | 81 | 17 | 20 | 32 (25) | 24 |
+| UP000002480 | *Rickettsia prowazekii* | 832 (584) | 35 | 10 | 11 | 30 (27) | 12 |
+| UP000000805 | *M. jannaschii* | 1786 (1786) | 17 | 4 | 11 | 12 (10) | 18 |
+| UP000002311 | *S. cerevisiae* | 6067 (6067) | 168 | 12 | 33 | 32 (16) | 38 |
+| UP000006906 | *Chlamydomonas reinhardtii* | 18840 (109) | 122 | 34 | 34 | 75 (42) | 35 |
 
 What the run shows:
 
@@ -59,8 +59,8 @@ What the run shows:
   *R. prowazekii*, as the KEGG-ortholog oracle found for the same organisms. Pathways
   *E. coli* lacks (catechol ortho-cleavage, PQQ biosynthesis, benzoate degradation) are
   absent or incomplete.
-- **Holes track curation depth.** The unreviewed *Variovorax* proteome has 87 holes
-  against 13 for *E. coli*. Typical ones are single-candidate and uncontroversial: the
+- **Holes track curation depth.** The unreviewed *Variovorax* proteome has 85 holes
+  against 11 for *E. coli*. Typical ones are single-candidate and uncontroversial: the
   four PstSCAB subunits with no phosphate-transporter activity, SecB with no holdase
   activity, the DNA polymerase III clamp loader subunits, TatB/TatC, LptD.
 - **Holes in a fully reviewed proteome are mostly not holes.** In *E. coli* the
@@ -75,6 +75,50 @@ What the run shows:
   selector that covers a fused enzyme (the ADP-heptose module lists the GmhA subfamily
   on the HldE steps for a fused representative) offers GmhA as a candidate for the
   kinase step.
+
+## Known occurrences
+
+A missing step and a missing pathway look the same to the scan. What separates them is
+whether the organism is known to run the pathway, and a module can now say so in
+`occurrences`: a taxon, `PRESENT` or `ABSENT`, and a quoted reference about the organism
+itself. When a statement applies to a proteome, the scan adds `known` and a `reading` to
+the module's entry:
+
+| Known | Computed status | Reading |
+|---|---|---|
+| Present | satisfied | `AGREES` |
+| Present | satisfied by family only | `ANNOTATION_GAP` |
+| Present | near complete, incomplete or absent | `GAP`: a step with nothing, in an organism known to run the pathway |
+| Absent | absent or incomplete | `AGREES` |
+| Absent | satisfied, by family only, or near complete | `OVER_CALL`: family and function matches reached too far |
+| Either | rests on steps the proteome cannot judge | `UNDECIDED` |
+
+Three statements are recorded so far, all about *Escherichia coli*, and all three agree
+with the scan of K-12:
+
+| Module | Known | Scan | Source |
+|---|---|---|---|
+| `pqq_biosynthesis` | Absent | incomplete (6 of 9 steps) | PMID:9353919 |
+| `bacterial_nonhomologous_end_joining` | Absent | incomplete (4 of 7 steps) | PMID:20133858 |
+| `tetrahydrofolate_biosynthesis` | Present | satisfied | PMID:17873082 |
+
+No `GAP` or `OVER_CALL` has been recorded yet. The over-calls seen in *E. coli*
+(β-ketoadipate, carnitine, sarcosine, ParABS) have no occurrence statement, because no source stating
+the absence outright was found.
+
+## Modules with no declared taxon
+
+`propose_taxa.py` drafts a root taxon for each of the 226 modules that declare none, from
+the organisms of the proteins the module names. The draft is `undeclared_taxa.yaml`; no
+module was edited.
+
+- 102 name proteins from several organisms, and the proposal is their lowest common
+  ancestor. For 51 of these that ancestor is the root of cellular life, so the module is
+  already as wide as it can be and needs no taxon.
+- 114 name proteins from a single organism (110 of them human). No scope can be inferred
+  from that: the organism says where the module was curated, and a curator has to decide
+  how far it applies.
+- 10 name no protein.
 
 ## Limits
 
