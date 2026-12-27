@@ -1,0 +1,21 @@
+# Curation Notes for *Caenorhabditis elegans* `atat-2` (`UniProtKB:Q23192`)
+
+## 1. Identity, `SF1` Subfamily Placement, and Luminal Cryo-EM Mechanism
+- **Gene / Protein**: *Caenorhabditis elegans* `atat-2` (`WB:WBGene00021059`, cosmid `W06B11.1`), canonical `UniProtKB:Q23192` (`sequence_version: 2`, 263 aa), representative member of **`PANTHER:PTHR12327:SF1`** (*ALPHA-TUBULIN N-ACETYLTRANSFERASE 2*, leaf `PTN000269115`, sister to *C. briggsae* `atat-2` `A8XKM2` at `PTN001748621`, diverging from *Caenorhabditis* `SF0` `mec-17` at rhabditid duplication node `PTN000269113`).
+- **Active-site coordinates (`Q23192`, `sequence_version: 2`, 263 aa, 1-based)**:
+  - Retains `Cys111` (`C111` = human `C120`), `Asp114`-`Phe115` (`D114`/`F115` = `D123`/`F124`), `122-QRLGHGR-128` (`Q122`, `R123`, `G125`, `G127` = `Q131`, `R132`, `G134`, `G136`), catalytic **`Asp148`** (`D148` = human `D157`), and `Arg152` (`R152` = `K162`).
+  - **Clade-characteristic pocket substitutions (`SUBSTITUTED`, fully active)**: Carries **`His49`** at human `Gln58` (`#oxyanion_accoa_pocket`), conservative **`Lys149`** at human `Arg158` (`#catalytic_k40_cleft`), and **`Lys173`/`Tyr174`** at human `Asn182`/`Phe183` (`#tubulin_k40_loop_groove`), all conserved in *C. briggsae* `ATAT-2` (`A8XKM2`).
+- **Direct structural & physiological characterization**:
+  - Cryo-EM (`PDB:8Y9F`, `8YAJ`, `8YAL`, `8YAR`, 3.1-3.6 A, full-length `Q23192` residues 1-263) and single-molecule reconstitution (Luo et al. 2025, `PMID:39496813`) directly resolved *C. elegans* ATAT-2 bound inside the microtubule lumen, showing its GNAT catalytic core spans across two luminal alpha-tubulins to modify `Lys40` while its C-terminal domain (`182-263`, 76-aa tail) anchors into the taxane-binding pockets of two beta-tubulins (inhibited by paclitaxel).
+  - Unlike `mec-17` (restricted to the 6 TRNs), `atat-2` is expressed in TRNs as well as ciliated and polymodal mechanosensory neurons (`CEP`, `OLQ`, `ADE`, `PDE`, `PVD`; `PMID:21068373`), where it non-redundantly mediates nose-touch and harsh-touch mechanosensation (`PMID:21068373`) and regulates axonal branch/synapse maintenance (`PMID:24373971`), while acting redundantly with `mec-17` for `MEC-12` K40 acetylation in TRNs (`PMID:20829795`, `PMID:21068373`, `PMID:24846647`).
+
+## 2. Key Curation Decisions & WormBase MOD Description Audit
+1. **Core Functions (`ACCEPT` + `NEW` `GO:0071929`)**:
+   - `GO:0019799` (`tubulin N-acetyltransferase activity`: `IMP` `PMID:20829795`, `IBA` `GO_REF:0000033`, `IEA` `GO_REF:0000120`) and `GO:0005874` (`microtubule`: `IEA` `GO_REF:0000002`) are `ACCEPT`ed.
+   - **Missing core BP (`NEW` `GO:0071929` `alpha-tubulin acetylation`)**: Added as `NEW` (`IMP`, `involved_in`), backed by `atat-2`'s non-redundant requirement for K40 acetylation outside TRNs, redundant requirement with `mec-17` in TRNs, and direct cryo-EM luminal catalysis (`PMID:20829795`, `PMID:21068373`, `PMID:39496813`).
+2. **Wrong EC Mis-Mapping (`REMOVE`)**:
+   - `GO:0004468` (`L-lysine N6-acetyltransferase activity, acting on acetyl phosphate as donor`, `ISS` `PMID:20829795` with `UniProtKB:Q22XZ3`, assigned by `WB`/`WORMBASE`) is `REMOVE`d with `WORMBASE` `WRONG_TERM` `source_defects` repointing to `GO:0019799`.
+3. **Non-Core Rows (`KEEP_AS_NON_CORE`)**:
+   - `GO:0000226` (`microtubule cytoskeleton organization`), `GO:0070507` (`regulation of microtubule cytoskeleton organization`), `GO:0001966` (`thigmotaxis`), and `GO:0048666` (`neuron development`) are `KEEP_AS_NON_CORE`.
+4. **WormBase MOD Description Audit (`atat-2-deep-research-wormbase.md`)**:
+   - Graded `relevance: HIGH`, `correctness: VERIFIED` (its single sentence accurately states that `atat-2` encodes an alpha-tubulin acetyltransferase redundant with `MEC-17` for `MEC-12` K40 acetylation; `PMID:20829795`), with a `WORMBASE` `MISSING_STATEMENT` `source_defects` (`slot: MOD_provided_gene_description`, `requested_change: ADD`) noting omission of `atat-2`'s broader expression in ciliated mechanosensory neurons (`CEP`, `OLQ`, `ADE`, `PDE`), non-redundant roles in nose-touch sensation (`PMID:21068373`) and synaptic/axonal maintenance (`PMID:24373971`), and luminal beta-tubulin taxane-pocket anchoring (`PMID:39496813`).

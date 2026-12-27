@@ -23,3 +23,7 @@ PMID:18548003 was refreshed through the publication pipeline to full text. Figur
 ### PR5541 follow-up, 2026-10-25
 
 Resolve PR5541 review: replace unsupported TOO_GENERAL mesenchyme-development rationale with evidence-specific KEEP_AS_NON_CORE grounded in mouse prevalvular mesenchyme experiments; verify the GO definition and distinguish orthology from direct human evidence. Trim dangling figure-callout text from DNA-binding quotes.
+
+## Mechanobiology pass, 2026-12-13
+
+SMAD2 fits the mechanobiology project as a downstream TGF-beta/activin/nodal R-SMAD, not as a primary detector of matrix stiffness, stretch, shear, compression or membrane tension. The existing EMT rows stay `KEEP_AS_NON_CORE` on mouse palate evidence from PMID:14691138 because they capture a context-dependent transcriptional output of TGF-beta signaling. They do not support adding `detection of mechanical stimulus` or any direct mechanosensory process to SMAD2 itself.

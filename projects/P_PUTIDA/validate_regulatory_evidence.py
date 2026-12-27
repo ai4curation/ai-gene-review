@@ -46,6 +46,15 @@ def check_record(data, review, metadata, validator):
     reference_ids = {r['id'] for r in review.get('references', [])}
     ids = set()
     for assertion in data['relationships']:
+        level = assertion.get('regulatory_level', 'transcription')
+        target_type = assertion['target']['type']
+        effect = assertion['effect']
+        valid_types = {'transcription': {'gene', 'promoter', 'operon'},
+                       'translation': {'mRNA'}, 'rna_stability': {'mRNA', 'ncRNA'}}
+        if (target_type not in valid_types[level]
+                or (effect in {'stabilizes', 'destabilizes'} and level != 'rna_stability')
+                or (level == 'rna_stability' and effect not in {'stabilizes', 'destabilizes', 'unknown'})):
+            raise ValueError('Inconsistent regulatory level, target type or effect')
         if assertion['id'] in ids:
             raise ValueError(f'Duplicate relationship ID: {assertion["id"]}')
         ids.add(assertion['id'])
@@ -55,6 +64,9 @@ def check_record(data, review, metadata, validator):
         for evidence in assertion['evidence']:
             if evidence['reference_id'] not in reference_ids:
                 raise ValueError(f'Undeclared gene-review reference: {evidence["reference_id"]}')
+            primary = evidence.get('primary_reference_id')
+            if primary is not None and primary not in reference_ids:
+                raise ValueError(f'Undeclared primary reference: {primary}')
     check_quotes(data)
     return ids
 

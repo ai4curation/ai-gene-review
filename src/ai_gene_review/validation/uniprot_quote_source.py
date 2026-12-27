@@ -26,8 +26,22 @@ record mixes evidence with labels and with unvetted predictions:
 * Labels restate an annotation rather than support it: protein names and EC
   numbers, keywords, and the record's own GO cross-references.
 
-Three checks follow, all reported as warnings; the first two apply whatever the
-quote supports:
+The checks below apply whatever the quote supports, except where stated. All
+are warnings except ``uniprot_quote_dr_go_only``, which is an error:
+
+``uniprot_quote_dr_go_only``
+    Every matched line is a ``DR   GO;`` cross-reference: the record's own GO
+    annotation (often ``IEA:UniProtKB-SubCell`` or ``IEA:InterPro``) cited as
+    evidence for itself (issue #6970). It replaces the warnings below that such
+    a quote would also raise (the label warning, and for an ``IEA:`` line the
+    unvetted-prediction warning).
+``uniprot_quote_dr_family_only``
+    Every matched line is a ``DR   InterPro`` or ``DR   PANTHER`` cross-reference
+    (``DR   GO;`` lines may be among them), cited for an ACCEPT or NEW row or a
+    core function. Such a line is fair support for family membership, but for
+    a function claim it is only the family's label: the signature match
+    (``FT DOMAIN``), ``Belongs to`` note or curated rule is the classification
+    evidence, and the family's function needs a source of its own.
 
 ``uniprot_quote_unvetted_prediction``
     Every evidence item on the quoted statement is an unvetted prediction
@@ -67,15 +81,18 @@ import re
 from dataclasses import dataclass
 from functools import lru_cache
 from pathlib import Path
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Any, Dict, FrozenSet, List, Optional, Set, Tuple
 
 import yaml
 
 from ai_gene_review.validation.local_source_text import (
     PROJECT_ROOT,
+    _baseline,
     _validator,
+    baseline_key,
     iter_local_quote_items,
     iter_local_quotes,
+    quote_digest,
     resolve_local_source,
 )
 from ai_gene_review.validation.validation_report import (
@@ -87,6 +104,9 @@ UNVETTED_CHECK = "uniprot_quote_unvetted_prediction"
 FIELD_CHECK = "uniprot_quote_restating_field"
 EXISTENCE_CHECK = "uniprot_quote_existence_as_support"
 RECORD_SECTION_CHECK = "record_section_mismatch"
+DR_GO_CHECK = "uniprot_quote_dr_go_only"
+DR_FAMILY_CHECK = "uniprot_quote_dr_family_only"
+LABEL_ONLY_CHECK = "uniprot_quote_label_only_support"
 
 #: Line codes that are labels for the entry rather than evidence about it:
 #: identifiers, names, gene names, taxonomy, keywords and the sequence.
@@ -99,6 +119,10 @@ RESTATING_FIELDS = frozenset(
     {"ID", "AC", "DT", "DE", "GN", "OS", "OG", "OC", "OX", "OH", "KW", "SQ"}
 )
 RESTATING_DR = frozenset({"GO"})
+
+#: Family cross-references whose line, quoted alone, is a classification label
+#: rather than the evidence for it (``DR_FAMILY_CHECK``).
+FAMILY_DR = frozenset({"InterPro", "PANTHER"})
 
 FIELD_LABELS = {
     "DE": "protein name or EC number", "KW": "keyword", "DR": "database cross-reference",
@@ -633,8 +657,16 @@ def classify_quote(quote: str, path: Path) -> Optional[Tuple[bool, bool, bool, L
     A flag holds only if it holds for every occurrence of every part.
     """
     resolved = _resolve(quote, *_index(path))
-    if resolved is None:
-        return None
+    return None if resolved is None else _classify(resolved)
+
+
+#: Where each part of a located quote occurs: for each part, for each
+#: occurrence, the statements that occurrence spans (see ``_resolve``).
+Resolved = List[List[List[Statement]]]
+
+
+def _classify(resolved: Resolved) -> Tuple[bool, bool, bool, List[Statement]]:
+    """``classify_quote`` for a quote already located by ``_resolve``."""
     unvetted = restating = existence = True
     first: List[Statement] = []
     for occ in resolved:
@@ -645,6 +677,62 @@ def classify_quote(quote: str, path: Path) -> Optional[Tuple[bool, bool, bool, L
     return unvetted, restating, existence, first
 
 
+def cross_reference_databases(resolved: Resolved) -> Optional[FrozenSet[str]]:
+    """The databases of a located quote whose every occurrence spans only ``DR`` lines.
+
+    None when any occurrence of any part touches another kind of statement.
+
+    >>> go = Statement("DR", "GO", "GO; GO:1; F:x; IEA:InterPro.", ("IEA:InterPro",))
+    >>> ipr = Statement("DR", "InterPro", "InterPro; IPR1; X.", ())
+    >>> cc = Statement("CC", "FUNCTION", "Binds DNA.", ())
+    >>> sorted(cross_reference_databases([[[go]], [[ipr]]]))
+    ['GO', 'InterPro']
+    >>> cross_reference_databases([[[go], [cc]]]) is None
+    True
+    """
+    if not all(s.field == "DR" for occ in resolved for o in occ for s in o):
+        return None
+    return frozenset(s.topic for occ in resolved for o in occ for s in o)
+
+
+def cross_reference_check(quote: str, path: Path) -> Optional[str]:
+    """The check a quote from UniProt record *path* fails by citing only cross-reference lines.
+
+    ``DR_GO_CHECK`` when every matched line is a ``DR   GO;`` line: the record's
+    own GO annotations, cited as evidence for themselves. ``DR_FAMILY_CHECK``
+    when every matched line is a ``DR   InterPro`` or ``DR   PANTHER`` line (GO
+    lines may be among them): a family label, not the classification evidence
+    behind it. None otherwise, including when the quote is not located (left to
+    the verbatim check) or any part comes from another section.
+
+    >>> rec = PROJECT_ROOT / "genes/METEA/serA/serA-uniprot.txt"
+    >>> cross_reference_check("GO:0009070; P:serine family amino acid biosynthetic process", rec)
+    'uniprot_quote_dr_go_only'
+    >>> cross_reference_check("IPR006139; D-isomer_2_OHA_DH_cat_dom", rec)
+    'uniprot_quote_dr_family_only'
+    >>> cross_reference_check("PF00389; 2-Hacid_dh; 1", rec) is None
+    True
+    """
+    resolved = _resolve(quote, *_index(path))
+    return None if resolved is None else _cross_reference_kind(resolved)
+
+
+def _cross_reference_kind(resolved: Resolved) -> Optional[str]:
+    """``cross_reference_check`` for a quote already located by ``_resolve``.
+
+    A quote that mixes GO lines with another database's lines (``DR   Pfam``)
+    matches neither check: the other line is classification evidence.
+    """
+    databases = cross_reference_databases(resolved)
+    if not databases:
+        return None
+    if databases <= RESTATING_DR:
+        return DR_GO_CHECK
+    if databases <= RESTATING_DR | FAMILY_DR:
+        return DR_FAMILY_CHECK
+    return None
+
+
 @dataclass(frozen=True)
 class QuoteFinding:
     """A flagged UniProt quote."""
@@ -653,6 +741,7 @@ class QuoteFinding:
     reference_id: str
     check_type: str
     statements: Tuple[Statement, ...]
+    quote: str
 
 
 _ELEMENT = re.compile(r"^(existing_annotations|core_functions)\[(\d+)\]")
@@ -705,17 +794,100 @@ def quote_source_findings(data: Any, project_root: Path = PROJECT_ROOT) -> List[
         source = resolve_local_source(reference_id, project_root)
         if source is None or not is_uniprot_source(source):
             continue
-        result = classify_quote(quote, source)
-        if result is None:
+        resolved = _resolve(quote, *_index(source))
+        if resolved is None:
             continue
-        unvetted, restating, existence, statements = result
+        unvetted, restating, existence, statements = _classify(resolved)
+        cross_reference = _cross_reference_kind(resolved)
+        if cross_reference == DR_GO_CHECK:
+            # A GO line's label (and, for an IEA line, its electronic source)
+            # is what DR_GO_CHECK reports, so it replaces those warnings.
+            findings.append(QuoteFinding(path, reference_id, DR_GO_CHECK, tuple(statements), quote))
+            continue
+        if cross_reference == DR_FAMILY_CHECK and _accepts(data, path):
+            findings.append(QuoteFinding(path, reference_id, DR_FAMILY_CHECK, tuple(statements), quote))
         if unvetted:
-            findings.append(QuoteFinding(path, reference_id, UNVETTED_CHECK, tuple(statements)))
+            findings.append(QuoteFinding(path, reference_id, UNVETTED_CHECK, tuple(statements), quote))
         if restating:
-            findings.append(QuoteFinding(path, reference_id, FIELD_CHECK, tuple(statements)))
+            findings.append(QuoteFinding(path, reference_id, FIELD_CHECK, tuple(statements), quote))
         if existence and _accepts(data, path):
-            findings.append(QuoteFinding(path, reference_id, EXISTENCE_CHECK, tuple(statements)))
+            findings.append(QuoteFinding(path, reference_id, EXISTENCE_CHECK, tuple(statements), quote))
     return findings
+
+
+#: Quote findings that mean the quote is a label or an unvetted prediction,
+#: not evidence: the checks ``LABEL_ONLY_CHECK`` counts. ``EXISTENCE_CHECK``
+#: is raised only where a quote supports accepting a function (an ACCEPT or
+#: NEW row, or a core function), so counting it never touches a row that cites
+#: protein existence to argue an annotation rests on prediction.
+#: ``DR_FAMILY_CHECK`` is not counted: a family line is fair support for
+#: membership.
+LABEL_CHECKS = frozenset({UNVETTED_CHECK, FIELD_CHECK, DR_GO_CHECK, EXISTENCE_CHECK})
+
+#: The claims ``LABEL_ONLY_CHECK`` judges. Anchored on the claim's own
+#: ``supported_by``, so ``review.source_defects[].supported_by`` (where a name
+#: or species line is the evidence of a wrong With/From) is out of scope.
+_SUPPORTED_BY = re.compile(r"^((?:existing_annotations\[\d+\]\.review|core_functions\[\d+\])\.supported_by)\[(\d+)\]")
+
+
+def _supported_by_items(data: Any) -> Dict[str, int]:
+    """Number of ``supported_by`` items per claim: annotation rows (not ND) and core functions.
+
+    >>> _supported_by_items({"existing_annotations": [
+    ...     {"evidence_type": "IEA", "review": {"supported_by": [{}, {}]}},
+    ...     {"evidence_type": "ND", "review": {"supported_by": [{}]}}],
+    ...     "core_functions": [{"supported_by": [{}]}, {}]})
+    {'existing_annotations[0].review.supported_by': 2, 'core_functions[0].supported_by': 1}
+    """
+    counts: Dict[str, int] = {}
+    for i, row in enumerate((data or {}).get("existing_annotations") or []):
+        row = row or {}
+        if row.get("evidence_type") == "ND":
+            continue
+        items = (row.get("review") or {}).get("supported_by") or []
+        if items:
+            counts[f"existing_annotations[{i}].review.supported_by"] = len(items)
+    for i, cf in enumerate((data or {}).get("core_functions") or []):
+        items = (cf or {}).get("supported_by") or []
+        if items:
+            counts[f"core_functions[{i}].supported_by"] = len(items)
+    return counts
+
+
+def label_only_support_findings(data: Any, findings: List[QuoteFinding]) -> List[str]:
+    """Claims whose every ``supported_by`` item is a UniProt label or unvetted prediction.
+
+    Returns the ``supported_by`` path of each annotation row (other than ND) or
+    core function in which every item has a ``LABEL_CHECKS`` finding. One real
+    item clears the claim; the flagged items then stay per-quote warnings.
+
+    *findings* are taken before the local-quote baseline downgrade on
+    purpose: a grandfathered quote is still a label, and a claim with nothing
+    else behind it has no evidence however old the quote is. A quote that
+    cannot be located in its record has no finding and counts as an item;
+    the supporting-text check reports it.
+
+    >>> data = {"core_functions": [{"supported_by": [{}, {}]}]}
+    >>> def f(i, check):
+    ...     return QuoteFinding(f"core_functions[0].supported_by[{i}].supporting_text", "x", check, (), "q")
+    >>> label_only_support_findings(data, [f(0, FIELD_CHECK), f(1, UNVETTED_CHECK)])
+    ['core_functions[0].supported_by']
+    >>> label_only_support_findings(data, [f(0, FIELD_CHECK), f(0, UNVETTED_CHECK)])
+    []
+    >>> label_only_support_findings(data, [f(0, FIELD_CHECK), f(1, DR_FAMILY_CHECK)])
+    []
+    """
+    flagged: Dict[str, Set[int]] = {}
+    for finding in findings:
+        if finding.check_type not in LABEL_CHECKS:
+            continue
+        m = _SUPPORTED_BY.match(finding.path)
+        if m:
+            flagged.setdefault(m.group(1), set()).add(int(m.group(2)))
+    return [
+        claim for claim, n in _supported_by_items(data).items()
+        if len(flagged.get(claim, ())) == n
+    ]
 
 
 def _describe(statements: Tuple[Statement, ...]) -> str:
@@ -732,12 +904,55 @@ def _describe(statements: Tuple[Statement, ...]) -> str:
     return ", ".join(labels)
 
 
+#: ``(message, suggestion)`` for a quote whose only source is cross-reference
+#: lines; shared by gene-review validation and ``quote_check``.
+CROSS_REFERENCE_MESSAGES = {
+    DR_GO_CHECK: (
+        "Supporting text quotes only UniProt 'DR   GO;' cross-reference lines, which restate "
+        "the record's GO annotations rather than giving evidence for them",
+        "Quote the statement behind the annotation instead: the CC comment (FUNCTION, "
+        "SUBCELLULAR LOCATION, ...), a feature, the publication, or your own analysis. An "
+        "argument from the line's evidence code (e.g. that UniProt's only GO line for the "
+        "term is IEA) belongs in review.reason, not in supporting_text",
+    ),
+    DR_FAMILY_CHECK: (
+        "Supporting text quotes only UniProt 'DR   InterPro'/'DR   PANTHER' cross-reference "
+        "lines, a family label rather than the evidence for the claim",
+        "For a function claim, quote the signature or family evidence (an FT DOMAIN or "
+        "region feature, a 'Belongs to' SIMILARITY note, a curated rule) or the paper or "
+        "analysis behind the family's function",
+    ),
+}
+
+
 def validate_uniprot_quote_sources(
-    data: Any, report: ValidationReport, project_root: Path = PROJECT_ROOT
+    data: Any,
+    report: ValidationReport,
+    project_root: Path = PROJECT_ROOT,
+    yaml_file: Optional[Path] = None,
 ) -> None:
-    """Warn on UniProt quotes that are unvetted predictions or labels, or that cite protein existence for an ACCEPT."""
-    for f in quote_source_findings(data, project_root):
-        if f.check_type == EXISTENCE_CHECK:
+    """Report UniProt quotes that are unvetted predictions, labels or only cross-references.
+
+    Two findings are errors. A quote of only ``DR   GO;`` lines is an error
+    unless it is listed for *yaml_file* in ``conf/local_quote_baseline.yaml``
+    (quotes that predate the check), when it is a warning. A claim whose every
+    ``supported_by`` item is a label or unvetted prediction
+    (:func:`label_only_support_findings`) is an error whether or not its
+    quotes are baselined. Every other finding is a warning.
+    """
+    key = baseline_key(yaml_file, project_root) if yaml_file is not None else None
+    known = _baseline().get(key, set()) if key else set()
+    findings = quote_source_findings(data, project_root)
+    for f in findings:
+        severity = ValidationSeverity.WARNING
+        if f.check_type in CROSS_REFERENCE_MESSAGES:
+            message, suggestion = CROSS_REFERENCE_MESSAGES[f.check_type]
+            if f.check_type == DR_GO_CHECK:
+                if quote_digest(f.reference_id, f.quote) in known:
+                    message = f"{message} (known failure, listed in conf/local_quote_baseline.yaml)"
+                else:
+                    severity = ValidationSeverity.ERROR
+        elif f.check_type == EXISTENCE_CHECK:
             message = (
                 "Supporting text quotes UniProt protein existence, which says whether the protein "
                 "exists, not what it does; it cannot support accepting a function"
@@ -777,12 +992,30 @@ def validate_uniprot_quote_sources(
                 "curated free text tied to a publication"
             )
         report.add_issue(
-            ValidationSeverity.WARNING,
+            severity,
             message,
             path=f.path,
             suggestion=suggestion,
             validation_category="BestPractices",
             check_type=f.check_type,
+        )
+    for claim in label_only_support_findings(data, findings):
+        report.add_issue(
+            ValidationSeverity.ERROR,
+            "Every supporting_text for this claim quotes a UniProt label (name, keyword, "
+            "DR GO line, sequence), protein existence, or an unvetted prediction (ARBA, "
+            "submitter import, machine-generated name); the claim has no evidence behind it",
+            path=claim,
+            suggestion=(
+                "Cite real support: curated UniProt text with PubMed, HAMAP or RuleBase "
+                "evidence, family or domain signatures, sequence features, the publication "
+                "behind the record (its RP lines and evidence tags name it), or deep research. "
+                "If nothing supports the claim, remove the label quotes from supported_by "
+                "(changing the action alone does not clear this) and say in review.reason "
+                "that no evidence was found"
+            ),
+            validation_category="BestPractices",
+            check_type=LABEL_ONLY_CHECK,
         )
 
 

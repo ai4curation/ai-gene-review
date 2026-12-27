@@ -1,0 +1,19 @@
+# Iowa II Trm5 (cgd6_5130, Q5CWG9)
+
+## Identity and G37 chemistry
+
+The Iowa II record encodes a 464-residue Trm5 candidate. IPR025792 and HAMAP MF_03152 identify eukaryotic Trm5. The wider TRM5/TYW2 domain at residues 161–459 also occurs in proteins with other acceptor specificities. UniProt assigns SAM-contact features at 250, 289–290 and 359 and flags incomplete conservation of residues needed to transfer feature annotations. The specific signature supports an enzyme prediction. The record supplies no direct measurement of catalysis or residue function in Iowa II. [Q5CWG9](https://www.uniprot.org/uniprotkb/Q5CWG9/entry)
+
+Brulé and colleagues tested recombinant human TRM5 on tRNA substrates and identified both the N1 acceptor and position 37. Lee and colleagues independently identified m1G37 on yeast tRNAs. These experiments support the reaction predicted by Rhea 36899. Searches of PubMed and Europe PMC by the Iowa II locus, accession and organism with Trm5 identified no native enzyme assay or localization study. The exact Europe PMC query `("cgd6_5130" OR "Q5CWG9" OR ("Cryptosporidium parvum" AND (TRM5 OR TRMT5)))` returned zero records on 23 December 2026. The Iowa II substrate repertoire remains open. [Human enzyme assay](https://pubmed.ncbi.nlm.nih.gov/15248782/) · [Yeast study](https://pubmed.ncbi.nlm.nih.gov/17652090/)
+
+The Perplexity research provider was unavailable. The literature and database checks above were performed directly.
+
+## PANTHER placement
+
+QuickGO reports the TreeGrafter anchor PTN001509457. In PANTHER 20 this alveolate node descends through PTN001146767 and the eukaryotic branch from PTN000582806. The repository PAINT table assigns the N1-guanine process at PTN000582806 on yeast and Arabidopsis evidence. The family review identifies an archaeal specificity change at Q97W08 and warns that the broader root assertions also reach acp-transferases. Neither issue overrides the Trm5-specific profile in Q5CWG9. UniProt assigns the protein to SF43, while the TreeGrafter anchor inherits SF36. The gene-owned excerpts preserve the node path, the inherited subfamily and the ARBA conditions. The candidate PAINT request is to reconcile those placements and assess the N1-guanine gain for Iowa II. [PANTHER tree](https://www.pantherdb.org/services/oai/pantherdb/treeinfo?family=PTHR23245) · [PAINT assessments](../../../interpro/panther/PTHR23245/PTHR23245-review.yaml)
+
+## Distribution and organellar scope
+
+Human Protein Atlas imaging records TRMT5 in nucleoli and nucleoplasm. Yeast fractionation detects both cytoplasmic and mitochondrial Trm5. They support broad distribution by analogy, with no site of catalysis resolved in Iowa II. Yeast also supplies matrix and mitochondrial substrate evidence. The corresponding PAINT gains at PTN000582732 cover Unikonts. The Iowa II matrix row instead comes from UniRule UR000166087 and its UniProt location mapping. [Human imaging](https://www.proteinatlas.org/ENSG00000126814-TRMT5/subcellular) · [Yeast study](https://pubmed.ncbi.nlm.nih.gov/17652090/) · [UniRule](https://www.uniprot.org/unirule/UR000166087)
+
+The C. parvum genome study documents loss of the mitochondrial genome, and Deng and colleagues identify the remnant organelle as a DNA-free mitosome. Genome loss excludes locally encoded tRNAs. It does not establish whether other RNAs enter the organelle. No source checked demonstrates a Trm5 substrate or Q5CWG9 in the mitosome. ARBA00086088 assigns mitochondrial tRNA methylation using a FunFam match and the taxon Eukaryota, with no requirement for mitochondrial translation. This accounts for the compartment-specific GO row independently of the supported m1G37 chemistry. [Genome paper](https://pubmed.ncbi.nlm.nih.gov/15044751/) · [Mitosome study](https://pubmed.ncbi.nlm.nih.gov/41369256/) · [ARBA rule](https://www.uniprot.org/arba/ARBA00086088)

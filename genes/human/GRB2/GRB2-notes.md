@@ -69,11 +69,17 @@ each cached abstract (full text where needed):
 - GO:0042802 identical protein binding -> MODIFY to GO:0042803 homodimerization for PMID:22536782
   and PMID:22726438; over-annotated for the SILAC pulldown (PMID:12577067).
 - GO:0008180 COP9 signalosome (IBA/IDA/IEA) -> MARK_AS_OVER_ANNOTATED, consistent with mouse Grb2.
-- GO:0007165 signal transduction IBA -> MODIFY to GO:0007265, consistent with mouse Grb2.
+- GO:0007165 signal transduction IBA -> MODIFY to GO:0043408 regulation of MAPK cascade, deliberately diverging from mouse Grb2 until the small-GTPase BP rework reaches that review.
 - GO:0003723 RNA binding (HDA) and extracellular exosome (HDA) -> MARK_AS_OVER_ANNOTATED.
 - NEW: GO:0050852 T cell receptor signaling pathway (PMID:25870599). Participation: GRB2 is the
   adaptor that cross-links pLAT to effectors. Comparator: LAT and LCP2/SLP-76 carry GO:0050852 in GOA.
 - 305 Reactome cytosol TAS rows and 8 plasma membrane TAS rows -> ACCEPT (correct locations).
+
+### 2026-12 small-GTPase BP rework
+
+- GO:0007265 Ras protein signal transduction IEA/TAS -> MODIFY. The ARBA row rests on the conserved GRB2-SOS-Ras-MAPK module and now points to the accepted GO:0043408 regulation of MAPK cascade row; the TAS PMID:8253073 row captures Ash/GRB2 as an EGF/PDGF receptor adaptor and now points to both GO:0007173 epidermal growth factor receptor signaling pathway and GO:0048008 platelet-derived growth factor receptor signaling pathway. The existing actin-cytoskeleton row from the same paper now captures the contextual Rac/ruffle arm as GO:1900029 positive regulation of ruffle assembly.
+- GO:0035022 positive regulation of Rac protein signal transduction IC -> KEEP_AS_NON_CORE. PMID:16475793 places GRB2 upstream of laminin/alpha-dystroglycan-induced Rac1 activation and PMID:12885773 connects the same DGC/Rac1/PAK1 branch to p46 JNK, but the accessible evidence does not directly perturb GRB2 and measure a concrete downstream JNK or actin output. SOS1 currently maps the same IC row to GO:0046330 and should be reconciled when SOS1 is revisited.
+- `core_functions.directly_involved_in` now name EGFR, PDGFR or MAPK outputs rather than GO:0007265.
 
 ## Earlier independent review (PR #3319, Kit signaling module)
 
@@ -183,3 +189,7 @@ Biomolecules review; Malagrino 2024; Nocka 2023 eLife BTK; Qiu 2024 PNAS).
 - The cited paper is a perturbed line (co-overexpression with EGFP-HD-PTP in HeLa, endosomes defined by the partner itself; see GRAP2 notes). It would not hold the row alone.
 - Unperturbed line found and cached: [PMID:24259669 "Endogenous Grb2 was replaced in these cells by Grb2 fused to yellow fluorescent protein (YFP). After transient residence in the plasma membrane, Rhodamine-conjugated EGF (EGF-Rh) and Grb2-YFP were rapidly internalized and accumulated in endosomes."] (HeLa, low physiological EGF; abstract only, PMC3889400 not read). Earlier overexpression work from the same group (Jiang and Sorkin 2002, PMID:12006650; Sorkin et al. 2000, PMID:11084343) agrees but was not cached or cited.
 - Recruited adaptor riding on internalised EGFR: non-core; no tethering (rule 7), no stage marker, so no sub-compartment row.
+
+## 2026-12-20 · Laminin, Rac1 and the human GRB2 annotation
+
+The GO:0035022 IC row is now UNDECIDED under the small-GTPase curator rule. Zhou et al. found that laminin binding changes how GRB2 binds syntrophin and increases Rac1 activation. Oak et al. recovered Rac1 with a syntrophin–GRB2–SOS1 complex from rabbit muscle and observed opposite responses of p46 and p54 JNK to laminin. These observations preserve the Rac1 connection. Whether GRB2 recruitment is required for the p46 JNK response in human muscle remains open, so this row has no proposed downstream replacement. [Zhou et al., 2006](https://pubmed.ncbi.nlm.nih.gov/16475793/) · [Oak et al., 2003](https://pubmed.ncbi.nlm.nih.gov/12885773/)

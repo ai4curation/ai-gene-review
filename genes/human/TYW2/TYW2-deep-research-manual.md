@@ -1,0 +1,7 @@
+# TYW2 and the wybutosine side chain
+
+Human TYW2 functionally substitutes for yeast Tyw2 in a deletion strain. Mass spectrometry of the resulting yeast tRNA established restoration of the modified base. In human colorectal cell lines with silenced TYW2, the substrate imG-14 accumulated while downstream hypermodified products disappeared. Together these experiments identify the human reaction more precisely than the historical name TRMT12. [PMID:22761755](https://pubmed.ncbi.nlm.nih.gov/22761755/) · [PMID:32778592](https://pubmed.ncbi.nlm.nih.gov/32778592/)
+
+Structural and transfer assays on archaeal Tyw2 homologs show how SAM presents its aminocarboxypropyl side chain for addition to C7 of imG-14. This produces yW-86 on tRNA(Phe). The next enzyme, Tyw3, methylates that intermediate. Both enzymes consume SAM, but only the latter step transfers methyl. A plant fusion links Tyw2, Tyw3 and part of Tyw4 in one chain. The reaction of a stand-alone human Tyw2 therefore cannot be generalized to every full-length plant protein. [PMID:19717466](https://pubmed.ncbi.nlm.nih.gov/19717466/) · [PMID:27932585](https://pubmed.ncbi.nlm.nih.gov/27932585/) · [PMID:16642040](https://pubmed.ncbi.nlm.nih.gov/16642040/)
+
+In yeast, tRNA retention and re-export experiments place late wybutosine synthesis in the cytoplasm. Human TYW2 has a nucleoplasmic staining signal. Where it acts on human tRNA(Phe) remains open. [PMID:21670254](https://pubmed.ncbi.nlm.nih.gov/21670254/) · [Human Protein Atlas](https://www.proteinatlas.org/ENSG00000183665-TRMT12/subcellular)

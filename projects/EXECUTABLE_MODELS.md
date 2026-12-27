@@ -2,6 +2,7 @@
 title: "Executable models: running the module knowledge base"
 maturity: IN_PROGRESS
 tags: [PIPELINE]
+collections: [MODELS]
 species: [human]
 autolink_gene_symbols: false
 manifest:

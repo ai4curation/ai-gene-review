@@ -55,3 +55,9 @@ sigma-factor antagonist complex.
 - GO:1900191 IMP: ACCEPT (hyperbiofilm of ΔhptB, complemented; PMID:20398205).
 - GO:2000145 IMP: ACCEPT (mixed-sign motility effects).
 - GO:0050921 IMP: KEEP_AS_NON_CORE (sign of the chemotaxis effect not verified).
+
+
+## 2026-12-14 PANTHER 19.0 IBA phylogenetic audit
+
+- Generated `PA3345-phylo.yaml` against PANTHER 19.0 (`PTHR28242`, 464 leaves; `Q9HYQ0` leaf `PTN002407913` in `PTHR28242:SF52` lies 4 steps below Eukaryota speciation node `PTN002000688` via `HORIZONTAL_TRANSFER` node `PTN004734930` after `Opisthokonts` before `[DAPPU, PSEAE, RICCO]`, path length `1.851`, 86 aligned columns). Nesting of bacterial `HptB` inside `Opisthokonts` reflects an apparent PANTHER gene-tree reconciliation artifact on the short four-helix bundle HPt domain (PROSITE PS50894, residues 18-116; 86 aligned MSA columns) rather than a genuine opisthokont-to-*Pseudomonas* transfer; PAINT already blocks the companion eukaryotic `GO:0005634` (`nucleus`) assertion at `PTN002407913` via a negated `IRD` (`PTHR28242-paint.tsv:8`).
+- Audited all 4 GOA `IBA` rows (`GO:0000160`, `GO:0005737`, `GO:0009927`, `GO:0043424`), recording `propagation_review` (`NO_FAILURE_CORE` on the first three, `NO_FAILURE_NON_CORE` on `GO:0043424`), marking self-seed `UniProtKB:Q9HYQ0` on `GO:0009927` as `SUPPORTS_TRANSFER` (expected self-seed from [PMID:16182517] IDA), adding verbatim `PA3345-phylo.yaml` quotes, and replacing uncited `PA3345-notes.md` in `references`.

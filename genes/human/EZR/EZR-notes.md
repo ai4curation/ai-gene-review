@@ -26,3 +26,20 @@
 
 - `GO:0008017` microtubule binding remains `UNDECIDED`; the cached PMID:23857773 abstract foregrounds moesin, and the full-text EZR assay should be checked before either accepting or removing the human EZR row.
 - The PTHR23281 family review accepts the broad apical-part node after EZR/MSN/RDX review and still leaves cell adhesion molecule binding, cell-shape regulation, and adherens junction unresolved for Merlin reach. The EZR rows themselves are biologically plausible or seed-backed.
+
+## 2026-11-24 ORGANELLES endosome batch 2
+
+- One endosome row, GO:0005768 IDA PMID:21148287 (UniProt). Full text in cache read. Location line:
+  immunogold of endogenous ezrin (anti-ezrin) on cryosections of myc-Vps11 HeLa cells (Vps11 at about
+  the endogenous level) after a 15 min EGF pulse, on "tubulovesicular compartments with morphological
+  features of endosomes"; no co-labelled endosome marker. Activity line: ERM depletion delays EGF exit
+  from EEA1 compartments and slows Rab7 recruitment on individual endosomes; ezrin overexpression
+  raises EGF delivery to Rab7 endosomes.
+- Kept ACCEPT: the HOPS/Rab7 function is measured at the endosome, and the review treats it as one
+  of ezrin's core functions (core_functions location GO:0005768 kept). KEEP_AS_NON_CORE is the
+  alternative if only the plasma-membrane linker role counts as core.
+- No stage row: the EEA1/Rab7 markers label cargo in loss-of-function assays (rule 11: a cargo
+  phenotype shows a site of activity, not a marker for the gene product), and the location line is
+  morphology only. No cytoplasmic-side row: Vps11/HOPS is a peripheral complex, not an integral
+  endosomal membrane partner, and no release-on-loss is shown.
+- The endosomal process rows (GO:1902966, GO:2000643) were not changed.

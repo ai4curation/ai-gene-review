@@ -28,7 +28,7 @@ membrane-anchored Gα subunits.
   (gomodel:5b91dbd100002057) models GPA-12's molecular function as **GO:0031683 G-protein
   beta/gamma-subunit complex binding**, partnered in the pathway with the Gβ RACK-1.
 
-### Biological process — epidermal antifungal innate immunity (the core physiological role)
+### Epidermal antifungal innate immunity
 - Required for **antifungal innate immune response / defense response to fungus** in the
   epidermis: GPA-12 signaling is needed for infection- and wounding-induced up-regulation of
   antimicrobial peptides of the NLP (nlp-29 cluster) and CNC families
@@ -65,31 +65,24 @@ membrane-anchored Gα subunits.
   animals are viable (i.e. not essential).
 
 ### Localization
-- WormBase IDA: **cytoplasm (GO:0005737)** and **nucleus (GO:0005634)** [PMID:12646136, IDA].
-  Full text of PMID:12646136 is not in cache (abstract-only); the localization data are in the
-  full text I cannot read. Cytoplasmic/peripheral-membrane localization is expected for a Gα;
-  nuclear localization of a Gα is unusual — I defer to the WormBase curator but treat these as
-  non-core.
+A full-length GPA-12::GFP fusion was visible in the cytoplasm and nuclei of the L1 hyp7 syncytium.
+Figure 1B supports both WormBase IDA locations. It does not establish where GPA-12 activates its
+effectors. The PAINT cytoplasm node includes GPA-12 itself among its seeds.
+[PMID:12646136, author’s copy, Fig. 1B](https://dbc.library.uu.nl/bitstream/handle/1874/468/full.pdf?isAllowed=y&sequence=1#page=66)
 
 ## NOT known / genuine knowledge gaps
-- **Cognate receptor / activating input.** The receptor(s) and ligand(s) that activate GPA-12
-  to launch epidermal immune signaling, and whether GPA-12 couples directly to a damage-sensing
-  GPCR, are not established from the cached primary literature. PMID:22470487 states the
-  upstream elements are only partly defined ("Our current understanding of both epidermal and
-  intestinal innate immunity is far from complete"). (A candidate epidermal GPCR, DCAR-1,
-  has been reported elsewhere in the field, but that paper is not in the cache and the direct
-  GPA-12↔receptor biochemical coupling is not shown here.)
-- **Direct downstream effector.** Genetic epistasis places GPA-12 upstream of PLC-3 / TPA-1
-  (PKCδ) and the p38 cascade, but the *immediate biochemical* effector of GPA-12 is unproven.
-  Notably, the canonical mammalian Gα12/13 effector arm (RhoGEF → Rho; GO:0007266 Rho protein
-  signal transduction) has not been demonstrated for the worm protein; in worm the demonstrated
-  arm runs through phospholipase/PKCδ, which is more Gq-like. Whether GPA-12 directly engages a
-  RhoGEF, a phospholipase, or another effector is unresolved.
+- **Epidermal receptor coupling.** HPLA activates DCAR-1, and active GPA-12 bypasses DCAR-1
+  depletion in the epidermal reporter assay. Direct biochemical coupling remains open. [PMID:25086774]
+- **Epidermal effector.** Genetics places GPA-12 upstream of phospholipases and TPA-1.
+  Whether RHGF-1 participates in this tissue remains open. Its association with GPA-12 and
+  its role in neurons are established. [PMID:19380113, PMID:14657363, PMID:17139250]
 - **Tissue-restricted requirement / broader physiology.** GPA-12 is required for AMP induction
   in the hyp7 epidermal syncytium (UniProt DISRUPTION PHENOTYPE, from PMID:19380113 full text),
   and activated G12 separately perturbs pharyngeal pumping/feeding (PMID:12646136). The full
   endogenous tissue/behavioral repertoire of GPA-12, and why the immune requirement is
   epidermis/cell-type restricted, are not resolved.
+
+The following historical plan predates the December 2026 neuronal Rho review below.
 
 ## Annotation review plan (existing_annotations, 20 total)
 - ACCEPT (core): GO:0003925 G protein activity (IBA); GO:0061760 antifungal innate immune
@@ -120,4 +113,21 @@ membrane-anchored Gα subunits.
   epidermal GPA-12* drives constitutive nlp/cnc AMP expression, nipi-4-dependent. (full text)
 - GO-CAM gomodel:5b91dbd100002057 — antifungal innate immune response in the hypodermis via MAPK
   cascade; GPA-12 (Gβγ-binding) causally upstream (+) of TPA-1.
-</content>
+
+## Neuronal Rho signaling (December 2026)
+
+The PAINT node for the Rho term has four vertebrate seeds. InterPro IPR000469 identifies the
+Gα12/13 family. Neither source assigns a neuronal process. The review marks both GO:0007266
+rows as over-annotated under option C and proposes two process annotations from worm experiments.
+GO:0007266 remains in GO. The change records the project’s choice of biological process while
+retaining the experimentally supported RHGF-1 and RHO-1 connection. The current review also
+classifies GO:0007165 as TOO_GENERAL beside the retained GPCR signaling pathway (GO:0007186)
+and keeps the two cytoplasm rows as non-core.
+
+- Activated GPA-12 associates with the RGS domain of RHGF-1. In cholinergic motor neurons,
+  activated GPA-12 increased acetylcholine release through RHGF-1 and RHO-1. The effect depended
+  on DAG binding by UNC-13. Baseline aldicarb sensitivity was normal in the single deletion
+  mutant (Hiley et al., Fig. 1). [PMID:14657363, PMID:17139250]
+- In D-type motor neurons, two gpa-12 mutant alleles impaired axon regeneration after injury.
+  Activated RHO-1 rescued the rhgf-1 regeneration defect. This supports a positive role for
+  GPA-12 downstream of SER-7 in axon regeneration (Alam et al., Fig. 3). [PMID:26790951]

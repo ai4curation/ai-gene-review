@@ -32,3 +32,24 @@ publications and the UniProt record.
   of ROS biosynthetic process` marked over-annotated (electronically transferred, no mechanism).
 - Numerous tissue/organismal outputs (bone, tooth, T-cell development, angiogenesis, valve
   formation) kept as non-core.
+
+## 2026-11-24 ORGANELLES endosome batch 2
+
+- One GO:0005768 endosome row (IMP, PMID:19887681, AgBase); no stage rows. The paper (full text
+  cached) is about the Salmonella effector SseJ. Its only endosome observation is constitutively
+  active RhoA G14V co-transfected with SseJ on the enlarged endosomal compartment that ectopic
+  SseJ creates [PMID:19887681 "We found that when cotransfected, CA RhoA and SseJ colocalized as
+  expected, and the endosomal compartments appeared enlarged (Fig. S2) as compared to cells
+  expressing SseJ alone."]; wild-type myc-RhoA stayed evenly distributed.
+- Verdict: KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED (readable source, perturbed-only line,
+  the only endosome claim). The GO:0031982 vesicle IDA row from the same paper kept its action,
+  but its reason no longer cites an endosomal localization; it may deserve the same scrutiny in
+  a vesicle pass.
+
+## Endothelial RHOA activation by tension on JAM-A
+
+Scott et al. used a magnet to pull on anti-JAM-A beads attached to human umbilical vein endothelial cells. After three minutes, a Rhotekin RBD pull-down showed an increase in active RHOA relative to beads alone (Figure 2A–D) [PMID:26985018 "Tension on anti–JAM-A coated beads increased RhoA activity, whereas addition of beads alone had no effect"]. Force on poly-L-lysine beads provided a control for pulling elsewhere on the cell surface [PMID:26985018 "tension on poly-l-lysine (PLL)–coated beads did not activate RhoA"].
+
+Figure 5A–B places GEF-H1 and p115 RhoGEF between receptor loading and RHOA activation. Each single knockdown preserved the response [PMID:26985018 "However, knockdown of both GEFs concomitantly prevented RhoA activation in this system."]. Figure 2E–G separately measured stiffening during successive force pulses. C3 transferase and the ROCK inhibitor Y-27632 suppressed stiffening. Those inhibitor data establish pathway dependence and leave the individual ROCK isoforms unresolved.
+
+The receptor bears the applied load. RHOA participates in the response as a downstream GTPase switch, consistent with the nucleotide-exchange and ROCK-output steps of the [Rho protein signal transduction module](../../../modules/rho_gprotein_signaling.yaml).

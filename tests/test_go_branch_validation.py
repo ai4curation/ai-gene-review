@@ -235,3 +235,47 @@ def test_real_gene_branch_validation():
     assert "Validation passed" in output, (
         f"CFAP300 should pass branch validation, got: {output}"
     )
+
+
+@pytest.mark.parametrize(
+    "location,should_pass",
+    [
+        # GORULE:0000061: virion component (GO:0044423) is a localization
+        # branch alongside cellular anatomical entity (GO:0110165).
+        ({"id": "GO:0055036", "label": "virion membrane"}, True),
+        # Complexes take part_of, not located_in: they stay out of locations.
+        ({"id": "GO:0032991", "label": "protein-containing complex"}, False),
+    ],
+)
+def test_locations_accept_virion_component_not_complex(location, should_pass):
+    """locations accepts GO:0110165 or GO:0044423 descendants, not complexes."""
+    data = {
+        "id": "Q12345",
+        "gene_symbol": "TEST_VIRION",
+        "taxon": {"id": "NCBITaxon:9606", "label": "Homo sapiens"},
+        "description": "Test gene for virion component locations",
+        "core_functions": [
+            {
+                "description": "Test function",
+                "molecular_function": {
+                    "id": "GO:0003723",
+                    "label": "RNA binding",
+                },
+                "locations": [location],
+            }
+        ],
+    }
+
+    with tempfile.NamedTemporaryFile(mode="w", suffix=".yaml", delete=False) as f:
+        yaml.dump(data, f)
+        temp_path = Path(f.name)
+
+    try:
+        result = _run_term_validator(temp_path)
+        output = result.stdout + result.stderr
+        if should_pass:
+            assert "Validation passed" in output, output
+        else:
+            assert location["id"] in output and "GOCellularLocationEnum" in output, output
+    finally:
+        temp_path.unlink()

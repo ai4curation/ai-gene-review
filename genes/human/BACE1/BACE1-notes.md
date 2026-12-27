@@ -54,3 +54,33 @@ Discrepancies / annotations to consider: No discrepancies with existing annotati
 ## 2026-11-21 ORGANELLES peroxisome/lysosome batch 1
 
 Lysosome (GO:0005764) rows (IEA SL-0158 plus IDA PMID:16033761, PMID:23109336, PMID:27084579 and PMID:27302062) changed from ACCEPT to KEEP_AS_NON_CORE, and the lysosome was removed from core_functions.locations. All four papers are abstract-only turnover studies. The lysosome is BACE1's degradative destination [PMID:16033761 "Collectively, our data indicate that BACE is transported to the late endosomal/lysosomal compartments where it is degraded via the lysosomal pathway"], not where it cleaves APP. The pool is kept, not marked over-annotated, because PMID:16033761 images endogenous BACE in LAMP2-positive compartments. The PMID:27084579 abstract does not mention lysosomes, so that row is kept on deference. No lysosomal membrane row is added: degradation cargo gets no sub-compartment, and LAMP2 does not separate late endosome from lysosome.
+
+## 2026-11-24 ORGANELLES endosome batch 2
+
+All 25 endosome-family rows reviewed (5 root, 7 early, 6 late, 4 recycling, 2 endosome membrane,
+1 multivesicular body). Every cited BACE1 paper is abstract-only in the cache; full texts of
+PMID:23109336 (PMC3522283), PMID:27302062 (PMC4957057) and PMID:24305806 (PMC3850036) are not
+downloadable from PMC (publisher restriction), and the JBC, J Neurosci and FEBS J sites were blocked.
+No figure readings are relied on.
+
+- Root GO:0005768 (IBA is_active_in, IEA, EXP x2, IDA): kept ACCEPT (core). Endogenous and exogenous
+  BACE1 in endosomes by confocal and fractionation (PMID:11466313), internalised BACE1 in endosomes
+  (PMID:15886016, PMID:23109336); APP cleavage in endosomes stated by PMID:15615712 and Reactome.
+  The IBA node PTN002299446 is seeded by BACE1 and its mouse and rat orthologs.
+- Early endosome GO:0005769 (7 rows): ACCEPT -> KEEP_AS_NON_CORE. One stage line: PMID:23109336
+  compares a motif mutant against wild-type BACE1 in EEA1-positive compartments; the other papers
+  report early-endosome changes only under perturbation (kept on deference). Activity not shown at
+  the stage.
+- Late endosome GO:0005770 (6 rows) and multivesicular body GO:0005771 (is_a late endosome, OAK):
+  -> MARK_AS_OVER_ANNOTATED, same papers and reasoning as the lysosome rows (LAMP2 or "late
+  endosomes/lysosomes", seen only with lysosomal inhibition, K501R, USP8 depletion, SEPT8 variant or
+  flotillin depletion).
+- Recycling endosome GO:0055037 (4 rows): ACCEPT -> KEEP_AS_NON_CORE. PMID:27302062 abstract implies
+  a control-cell recycling-endosome pool (USP8 depletion decreases it); corroborated by mouse
+  hippocampal neurons (PMID:24386896, newly cached, full text): internalised BBS-BACE1-YFP in
+  empty-vector controls largely in TfR-positive recycling endosomes; BACE1-YFP with endogenous
+  syntaxin 13 and mCherry-Rab11b. A YFP fusion, so corroboration only.
+- Endosome membrane GO:0010008 (2 Reactome TAS): kept ACCEPT; TM helix 458..478 plus the direct
+  endosome lines; a functional pool, not transit.
+- core_functions.locations: early, late and recycling endosome removed; endosome kept. Description
+  no longer lists late endosomes as a pool.

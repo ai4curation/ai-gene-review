@@ -1429,8 +1429,14 @@ def fetch_panther_from_uniprot(accessions: Iterable[str]) -> Dict[str, str]:
 # --------------------------------------------------------------------------- #
 
 HMM_ROOT = "https://data.pantherdb.org/ftp/hmm_classifications"
-# Smallest oai endpoint that reports the release the API serves (as product.version).
-API_VERSION_URL = "https://pantherdb.org/services/oai/pantherdb/supportedannotdatasets"
+# The PANTHER API host that serves PANTHER_RELEASE. Since PANTHER 20.0 (2026-12-15) the
+# live host serves 20 and the archive host serves 19. Point this back at LIVE_API_ROOT
+# when PANTHER_RELEASE is bumped to the live release.
+LIVE_API_ROOT = "https://pantherdb.org/services/oai/pantherdb"
+PANTHER_API_ROOT = "https://archive.pantherdb.org/services/oai/pantherdb"
+# Smallest oai endpoint that reports the release an API host serves (as product.version).
+API_VERSION_URL = f"{PANTHER_API_ROOT}/supportedannotdatasets"
+LIVE_API_VERSION_URL = f"{LIVE_API_ROOT}/supportedannotdatasets"
 
 
 def _release_key(release: str) -> Tuple[int, ...]:
@@ -1487,13 +1493,31 @@ def snapshot_present(listing_html: str, pinned: str) -> bool:
     return pinned in _SNAPSHOT_HREF.findall(listing_html)
 
 
+_IBD_HREF = re.compile(r'href="(IBD\.gaf(?:\.gz)?)"')
+
+
+def ibd_file(listing_html: str) -> Optional[str]:
+    """The PAINT node-annotation file (``IBD.gaf``, possibly gzipped) in a snapshot listing.
+
+    A snapshot without one is an interim TreeGrafter-only release.
+
+    >>> ibd_file('<a href="IBD.gaf">'), ibd_file('<a href="IBD.gaf.gz">')
+    ('IBD.gaf', 'IBD.gaf.gz')
+    >>> ibd_file('<a href="PAINT_TreeGrafter_Annotations_TOTAL.txt.gz"><a href="README">') is None
+    True
+    """
+    match = _IBD_HREF.search(listing_html)
+    return match.group(1) if match else None
+
+
 def panther_release_drift(timeout: int = 60) -> Tuple[List[str], List[str]]:
     """Compare the pinned release and PAINT snapshot with what PANTHER serves now.
 
     Returns ``(stale, notices)``. ``stale`` lists ways the pinned data is no longer
     what PANTHER serves, which call for a bump: a newer PAINT snapshot, PAINT or the
-    tree API on another release. ``notices`` lists newer library releases (family and
-    subfamily classifications) that may not be in PAINT or the API yet. Needs the
+    pinned API host (``PANTHER_API_ROOT``) on another release. ``notices`` lists newer library releases (family and
+    subfamily classifications) that may not be in PAINT or the API yet, and the release
+    the live API serves when the pin reads from the archive host. Needs the
     network; raises on an HTTP error rather than reporting "no drift".
     """
 
@@ -1515,12 +1539,34 @@ def panther_release_drift(timeout: int = 60) -> Tuple[List[str], List[str]]:
             f"PAINT snapshot {PANTHER_RELEASE}/{snapshot} is newer than the pinned {PAINT_SNAPSHOT}"
         )
     for release in newer_releases(get(f"{PAINT_ROOT}/").text, PANTHER_RELEASE):
-        stale.append(f"PAINT has a {release} folder, newer than the pinned {PANTHER_RELEASE}")
+        dated = sorted(set(_SNAPSHOT_HREF.findall(get(f"{PAINT_ROOT}/{release}/").text)))
+        if not dated:
+            state = "no dated snapshot yet"
+        else:
+            ibd = ibd_file(get(f"{PAINT_ROOT}/{release}/{dated[-1]}/").text)
+            state = (
+                f"snapshot {dated[-1]} has {ibd}"
+                if ibd
+                else f"snapshot {dated[-1]} has no IBD.gaf, so it is interim"
+            )
+        stale.append(
+            f"PAINT has a {release} folder, newer than the pinned {PANTHER_RELEASE} ({state})"
+        )
     if f"Pthr_GO_{PANTHER_RELEASE}.tsv" not in get(f"{PAINT_ROOT}/current/").text:
         stale.append(f"paint/current/ no longer holds PANTHER {PANTHER_RELEASE} data")
     served = get(API_VERSION_URL).json()["search"]["product"]["version"]
     if not same_release(served, PANTHER_RELEASE):
-        stale.append(f"the PANTHER API serves release {served}, not the pinned {PANTHER_RELEASE}")
+        stale.append(
+            f"the PANTHER API at {PANTHER_API_ROOT} serves release {served}, "
+            f"not the pinned {PANTHER_RELEASE}"
+        )
+    if PANTHER_API_ROOT != LIVE_API_ROOT:
+        live = get(LIVE_API_VERSION_URL).json()["search"]["product"]["version"]
+        if not same_release(live, PANTHER_RELEASE):
+            notices.append(
+                f"the live PANTHER API serves release {live}; the pinned "
+                f"{PANTHER_RELEASE} is read from {PANTHER_API_ROOT}"
+            )
     for release in newer_releases(get(f"{HMM_ROOT}/").text, PANTHER_RELEASE):
         notices.append(
             f"PANTHER {release} family classifications are published; "

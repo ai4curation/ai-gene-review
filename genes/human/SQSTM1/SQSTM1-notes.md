@@ -33,7 +33,7 @@ Disease: dominant gain/loss SQSTM1 variants cause Paget disease of bone (PDB3), 
 - **Reactome cytosol TAS (many duplicates)**: correct localization, generic pathway context → ACCEPT a representative / KEEP_AS_NON_CORE the redundant ones.
 - **Ensembl GO_REF:0000107 ortholog-transfer IEA** (temperature homeostasis, response to ischemia, brown fat cell proliferation, energy homeostasis, synapse/glutamatergic synapse, sperm midpiece, LTP, ionotropic glutamate receptor binding): pleiotropic mouse-derived; biologically plausible but peripheral → KEEP_AS_NON_CORE (not REMOVE; experimentally grounded in mouse orthologs).
 - **GO:0035255 ionotropic glutamate receptor binding / synapse terms**: ortholog-transfer; keep non-core.
-- **GO:0046578 regulation of Ras protein signal transduction (NAS, PMID:8618896)**: early RASA1/Lck-binding paper; weak/historical → KEEP_AS_NON_CORE.
+- **GO:0046578 regulation of Ras protein signal transduction (NAS, PMID:8618896)**: abstract-only RASA1/Lck-binding lead that does not identify a concrete Ras-controlled downstream process for p62/SQSTM1 → UNDECIDED under the small-GTPase policy.
 - **GO:0045944 positive regulation of transcription by Pol II (TAS Reactome NRIF)**: indirect; KEEP_AS_NON_CORE.
 - **GO:0043065 positive regulation of apoptotic process (TAS Reactome NRIF cell death)**: indirect/context-specific → KEEP_AS_NON_CORE.
 
@@ -74,3 +74,16 @@ Action policy applied:
 - Rows: GO:0005783 IEA (GO_REF:0000044, SL-0095) and EXP (PMID:22178386). Mitochondrion rows from batch 4 untouched.
 - UniProt: "Endoplasmic reticulum {ECO:0000269|PubMed:22178386}". PMID:22178386 is abstract-only; it is about the ER-resident E3 ligase TRIM13, which interacts with p62 in ER-stress autophagy; the p62 location assay is not stated in the abstract.
 - Outcome: both stay KEEP_AS_NON_CORE on curator deference; p62 is soluble, so the ER pool is recruited on the cytosolic face (consistent with the recruited mitochondrial pool call); root only, no membrane/lumen row.
+
+## 2026-12-07 SMALL_GTPASE row rework
+
+- Row: `GO:0046578 regulation of Ras protein signal transduction` NAS
+  from PMID:8618896.
+- Outcome: changed from `KEEP_AS_NON_CORE` to `UNDECIDED` under the
+  go-ontology#20864 small-GTPase policy. The cached PMID:8618896 record is
+  abstract-only and supports a historical p62/SQSTM1 binding lead to
+  RASA1/RasGAP and the p56lck SH2 domain, but it does not identify a concrete
+  Ras-controlled downstream process for p62. The row stays unresolved pending
+  the PMC40352 full text or direct Ras-output evidence, and should not be
+  mapped to the endosome organization or selective-autophagy biology that rests
+  on separate SQSTM1 evidence.

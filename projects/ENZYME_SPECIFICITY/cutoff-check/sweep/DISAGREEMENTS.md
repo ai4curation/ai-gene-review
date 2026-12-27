@@ -13,24 +13,19 @@ RESULTS.md for how to read each case.
 |---|---|---|---|---|---|---|---|
 | ABOVE_TC | 807 | 20 | 31 | 45 | 49 | 7 | 6 |
 | BETWEEN_NC_TC | 10 | 0 | 1 | 1 | 2 | 0 | 2 |
-| BTC | 83 | 11 | 18 | 29 | 27 | 1 | 12 |
+| BTC | 83 | 10 | 18 | 29 | 27 | 2 | 12 |
 | NO_MODEL | 50 | 9 | 9 | 8 | 10 | 2 | 1 |
 | SFA | 17 | 7 | 8 | 6 | 14 | 1 | 2 |
 
-## Electronic rows on one protein and term with different actions (2)
+## Electronic rows on one protein and term with different actions (0)
 
 The sweep keeps one row per protein and term (the first folder in sort order). These pairs disagree; each names the review folder it comes from.
 
-- PSEPK Q88JG9 GO:0004029 aldehyde dehydrogenase (NAD+) activity: aldB-II: ACCEPT vs pedI: MODIFY
-- PSEPK Q88JG9 GO:0004030 aldehyde dehydrogenase [NAD(P)+] activity: aldB-II: KEEP_AS_NON_CORE vs pedI: MARK_AS_OVER_ANNOTATED
 
-## Accessions with more than one review folder (3)
+## Accessions with more than one review folder (0)
 
 Their rows are merged in this sweep. Each pair needs a decision on whether both folders should exist.
 
-- Q88IJ7: genes/PSEPK/aroE, genes/PSEPK/aroE__Q88IJ7
-- Q88JG9: genes/PSEPK/aldB-II, genes/PSEPK/pedI
-- Q88JU3: genes/PSEPK/quiC1, genes/PSEPK/quiC1_qsuB
 
 ## Kept rows whose protein passes a family for another activity (41)
 
@@ -59,7 +54,7 @@ The strongest leads. The protein fails every family mapped to the term. It passe
 | PSEPK | ispG | GO:0141197 4-hydroxy-3-methylbut-2-enyl-diphosphate synthase activity (flavodoxin) | ACCEPT | NF002534.0 4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (242.6 / 886.0) | ec | TIGR00612.1 (E)-4-hydroxy-3-methylbut-2-enyl-diphosphate synthase [other]; NF001540.0 flavodoxin-dependent (E)-4-hydroxy-3-methylbut-2-enyl-diphosphate synthase [other] |
 | PSEPK | gdhA | GO:0004353 L-glutamate dehydrogenase [NAD(P)+] activity | KEEP_AS_NON_CORE | NF040817.1 glutamate dehydrogenase (217.3 / 750.0) | ec | NF006929.0 NADP-specific glutamate dehydrogenase [record_ec] |
 | ECOLI | sad | GO:0009013 succinate-semialdehyde dehydrogenase [NAD(P)+] activity | ACCEPT | NF008415.0 NADP-dependent succinate-semialdehyde dehydrogenase (283.2 / 828.0) | go_only | NF010575.0 succinate-semialdehyde dehydrogenase [other] |
-| PSEPK | aldB-II | GO:0004030 aldehyde dehydrogenase [NAD(P)+] activity | KEEP_AS_NON_CORE | NF007352.0 aldehyde dehydrogenase PuuC (386.5 / 850.0) | ec | NF050026.1 acetaldehyde dehydrogenase ExaC [other] |
+| PSEPK | aldB-II | GO:0004030 aldehyde dehydrogenase [NAD(P)+] activity | TOO_GENERAL | NF007352.0 aldehyde dehydrogenase PuuC (386.5 / 850.0) | ec | NF050026.1 acetaldehyde dehydrogenase ExaC [other] |
 | PSEPK | nuoC | GO:0008137 NADH dehydrogenase (ubiquinone) activity | ACCEPT | NF005856.0 NADH-quinone oxidoreductase subunit C (103.9 / 224.0) | go_only | NF008728.0 NADH-quinone oxidoreductase subunit C/D [named]; NF004739.1 NADH-quinone oxidoreductase subunit D [other]; TIGR01962.1 NADH dehydrogenase (quinone) subunit D [other]; TIGR01961.1 NADH (or F420H2) dehydrogenase, subunit C [other] |
 | PSEPK | recD | GO:0043139 5'-3' DNA helicase activity | ACCEPT | TIGR01448.2 SF1B family DNA helicase RecD2 (249.0 / 500.0) | go_only | TIGR01447.1 exodeoxyribonuclease V subunit alpha [other] |
 | ECOLI | nuoC | GO:0008137 NADH dehydrogenase (ubiquinone) activity | ACCEPT | NF005856.0 NADH-quinone oxidoreductase subunit C (114.0 / 224.0) | go_only | NF008728.0 NADH-quinone oxidoreductase subunit C/D [named]; TIGR01962.1 NADH dehydrogenase (quinone) subunit D [other]; TIGR01961.1 NADH (or F420H2) dehydrogenase, subunit C [other]; NF004739.1 NADH-quinone oxidoreductase subunit D [other] |
@@ -126,7 +121,7 @@ Every passing family is named for the protein or carries an EC its UniProt recor
 | ECOLI | puuC | GO:0019145 aminobutyraldehyde dehydrogenase (NAD+) activity | KEEP_AS_NON_CORE | NF010000.0 aminobutyraldehyde dehydrogenase (453.2 / 615.0) | ec | NF007352.0 aldehyde dehydrogenase PuuC [named] |
 | PSEPK | moeB | GO:0061605 molybdopterin-synthase adenylyltransferase activity | ACCEPT | TIGR02355.1 molybdopterin-synthase adenylyltransferase MoeB (301.8 / 376.5) | ec | NF004281.0 molybdopterin-synthase adenylyltransferase MoeB [named] |
 
-## Kept rows no family is mapped to, though the protein passes another family (41)
+## Kept rows no family is mapped to, though the protein passes another family (43)
 
 No NCBIfam family carries the term, and the protein passes a function-level family for something else. Check whether the passing family's name or EC fits the term: if it does, the release table is missing the term (purT's case).
 
@@ -153,6 +148,7 @@ No NCBIfam family carries the term, and the protein passes a function-level fami
 | PSEPK | purT | GO:0043815 phosphoribosylglycinamide formyltransferase 2 activity | ACCEPT | no hit |  | NF006766.0 formate-dependent phosphoribosylglycinamide formyltransferase [named]; TIGR01142.1 phosphoribosylglycinamide formyltransferase 2 [named] |
 | PSEPK | quiA | GO:0047519 quinate dehydrogenase (quinone) activity | ACCEPT | no hit |  | TIGR03074.1 membrane-bound PQQ-dependent dehydrogenase, glucose/quinate/shikimate family [other] |
 | PSEPK | secA | GO:0008564 protein-exporting ATPase activity | ACCEPT | no hit |  | NF009538.1 preprotein translocase subunit SecA [named]; TIGR00963.1 preprotein translocase subunit SecA [named] |
+| PSEPK | uppS | GO:0045547 ditrans,polycis-polyprenyl diphosphate synthase [(2E,6E)-farnesyl diphosphate specific] activity | TOO_GENERAL | no hit |  | TIGR00055.1 polyprenyl diphosphate synthase [other] |
 | ECOLI | RidA | GO:0120241 2-iminobutanoate/2-iminopropanoate deaminase activity | ACCEPT | no hit |  | TIGR00004.1 Rid family detoxifying hydrolase [other] |
 | ECOLI | SecA | GO:0008564 protein-exporting ATPase activity | ACCEPT | no hit |  | NF009538.1 preprotein translocase subunit SecA [named]; TIGR00963.1 preprotein translocase subunit SecA [named] |
 | ECOLI | allF | GO:0050205 oxamate carbamoyltransferase activity | ACCEPT | no hit |  | NF004760.0 acyl-CoA synthetase FdrA [other] |
@@ -164,6 +160,7 @@ No NCBIfam family carries the term, and the protein passes a function-level fami
 | ECOLI | glcE | GO:0047809 D-lactate dehydrogenase activity | KEEP_AS_NON_CORE | no hit |  | NF008439.0 glycolate oxidase subunit GlcE [named] |
 | ECOLI | glcF | GO:0047809 D-lactate dehydrogenase activity | KEEP_AS_NON_CORE | no hit |  | NF008434.0 glycolate oxidase subunit GlcF [named] |
 | ECOLI | ilvE | GO:0052654 L-leucine:2-oxoglutarate transaminase activity | ACCEPT | no hit |  | TIGR01122.1 branched-chain-amino-acid transaminase [record_ec]; NF005146.0 branched-chain amino acid transaminase [record_ec] |
+| ECOLI | ispU | GO:0045547 ditrans,polycis-polyprenyl diphosphate synthase [(2E,6E)-farnesyl diphosphate specific] activity | TOO_GENERAL | no hit |  | TIGR00055.1 polyprenyl diphosphate synthase [other]; NF007596.1 (2E,6E)-farnesyl-diphosphate-specific ditrans,polycis-undecaprenyl-diphosphate synthase [other]; NF011405.0 undecaprenyl pyrophosphate synthase [named] |
 | ECOLI | metC | GO:0080146 L-cysteine desulfhydrase activity | KEEP_AS_NON_CORE | no hit |  | TIGR01324.1 cystathionine beta-lyase [record_ec]; NF005990.0 cystathionine beta-lyase [record_ec] |
 | ECOLI | metF | GO:0106312 methylenetetrahydrofolate reductase (NADH) activity | ACCEPT | no hit |  | NF006950.0 methylenetetrahydrofolate reductase [other]; TIGR00676.1 methylenetetrahydrofolate reductase [NAD(P)H] [other] |
 | ECOLI | purT | GO:0043815 phosphoribosylglycinamide formyltransferase 2 activity | ACCEPT | no hit |  | NF006766.0 formate-dependent phosphoribosylglycinamide formyltransferase [named]; TIGR01142.1 phosphoribosylglycinamide formyltransferase 2 [named] |
@@ -174,12 +171,13 @@ No NCBIfam family carries the term, and the protein passes a function-level fami
 | ECOLI | ygfF | GO:0047934 glucose 1-dehydrogenase (NAD+) activity | ACCEPT | no hit |  | NF007273.0 SDR family oxidoreductase [other]; NF004777.0 SDR family oxidoreductase [other] |
 | ECOLI | yihQ | GO:1990929 sulfoquinovosidase activity | ACCEPT | no hit |  | NF007746.0 alpha-glucosidase [other] |
 
-## Kept rows below cutoff with no competing family (45)
+## Kept rows below cutoff with no competing family (47)
 
 Weaker leads. The last column is the closest family; if it is a sister family the protein narrowly misses, the row may be fine.
 
 | organism | gene | term | action | best target (score / TC) | matched by | other families |
 |---|---|---|---|---|---|---|
+| PSEPK | PP_2320 | GO:0004180 carboxypeptidase activity | TOO_GENERAL | no hit |  | NF047955.1 L,D-transpeptidase LdtE (237.3 / 480.0) |
 | PSEPK | chrR | GO:0008753 NADPH dehydrogenase (quinone) activity | ACCEPT | no hit |  | TIGR03567.1 NADPH-dependent FMN reductase (21.9 / 164.1) |
 | PSEPK | ppnP | GO:0009032 thymidine phosphorylase activity | ACCEPT | no hit |  | NF007875.0 pyrimidine/purine nucleoside phosphorylase (120.6 / 143.0) |
 | PSEPK | speC | GO:0004586 ornithine decarboxylase activity | ACCEPT | no hit |  | TIGR01048.1 diaminopimelate decarboxylase (185.4 / 297.9) |
@@ -223,6 +221,7 @@ Weaker leads. The last column is the closest family; if it is a sister family th
 | PSEPK | prpE | GO:0050218 propionate-CoA ligase activity | ACCEPT | TIGR02316.1 propionate--CoA ligase (713.7 / 827.4) | ec | NF001208.0 acetate--CoA ligase (652.7 / 657.0) |
 | PSEPK | sad-II | GO:0004777 succinate-semialdehyde dehydrogenase (NAD+) activity | ACCEPT | NF010575.0 succinate-semialdehyde dehydrogenase (770.3 / 855.0) | ec | NF006915.0 NADP-dependent succinic semialdehyde dehydrogenase (527.1 / 730.0) |
 | PSEPK | aruC | GO:0003992 N2-acetyl-L-ornithine:2-oxoglutarate 5-transaminase activity | ACCEPT | NF002325.0 acetylornithine transaminase (340.7 / 372.0) | ec | TIGR00707.1 acetylornithine/succinylornithine family transaminase (339.2 / 410.0) |
+| PSEPK | gacS | GO:0004673 protein histidine kinase activity | TOO_GENERAL | NF008318.0 two-component sensor histidine kinase BarA (834.7 / 890.0) | ec | NF046044.1 two-component system histidine kinase PnpS (198.9 / 400.0) |
 | PSEPK | sodB | GO:0004784 superoxide dismutase activity | ACCEPT | NF007832.0 superoxide dismutase [Fe] (343.9 / 348.0) | ec |  |
 | PSEPK | cca | GO:0004810 CCA tRNA nucleotidyltransferase activity | ACCEPT | NF008137.0 multifunctional CCA addition/repair protein (514.6 / 451.0; best domain 409.9 / 451.0) | ec | NF009812.0 tRNA CCA-pyrophosphorylase (330.8 / 624.0) |
 

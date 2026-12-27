@@ -1,6 +1,6 @@
 # Experimental regulatory evidence
 
-Each reviewed TF can have a `GENE-regulatory-evidence.yaml` companion to its
+Each reviewed regulator can have a `GENE-regulatory-evidence.yaml` companion to its
 gene-review YAML. These records preserve supported regulator–target relationships
 without turning expression-module membership into direct regulation or creating
 a gene-specific GO term. This pilot format is defined by the LinkML schema
@@ -12,12 +12,20 @@ The first four reviews and their results are tracked in the
 ## Interpretation
 
 - `regulator` identifies the KT2440 reference accession, locus and taxon.
-- `target.type` distinguishes promoter, gene and operon assertions. For a promoter,
+- `target.type` distinguishes promoter, gene, operon, mRNA and ncRNA assertions. For a promoter,
   optional `locus` anchors the associated gene; it does not encode binding-site coordinates.
   Leave the locus absent when only the published promoter name is securely resolved.
+- `regulatory_level` distinguishes transcription, translation and RNA stability.
+  Older records without this field retain their transcription meaning. RNA targets
+  require an explicit level: translation acts on mRNA, and RNA stability acts on
+  mRNA or ncRNA. A sigma-factor promoter assertion is transcriptional; an Hfq RNA
+  assertion is not a DNA-binding claim.
 - `effect` records activation, repression or unknown sign under the stated condition.
+  `stabilizes` and `destabilizes` record increased and decreased RNA lifetime,
+  respectively, and are restricted to the `rna_stability` level.
 - `directness: direct` requires binding evidence and a functional regulatory effect
-  supporting that target. Binding alone or differential expression alone is insufficient.
+  supporting that target at the stated level (DNA binding for transcription, RNA
+  binding for post-transcriptional effects). Binding alone or differential expression alone is insufficient.
   `unresolved` preserves supported regulation without claiming physical directness;
   `indirect` requires an argument for an intervening mechanism.
 - `experimental_strain` retains native strain, derivative and heterologous-host context.
@@ -27,6 +35,16 @@ The first four reviews and their results are tracked in the
   source through the shared reference validator. A `source_url` records access provenance;
   it does not waive a missing quotation. When only an abstract is cached, quote that
   abstract and record inaccessible figure/full-text details in the notes.
+- If the primary full text is independently accessible while its protected cache
+  remains abstract-only, a verified short primary quotation may be preserved in a
+  declared local source-analysis file. Set `reference_id` to that file,
+  `primary_reference_id` to the paper's PMID/DOI, and `source_url` to the primary
+  text. Both references must be declared in the gene review. LinkML requires the
+  primary pointer and URL even for standalone evidence snippets; the semantic
+  validator checks declarations and the exact local quotation. This does not
+  license citing provider synthesis as experimental evidence or certify that a
+  local excerpt reproduces the primary paper: manual source checking remains
+  necessary. These are two locations for one paper, not independent evidence.
 - `pathway_context` records how transcriptional control regulates a pathway. An optional
   GO `process` identifies the process being regulated, **not an involved_in annotation**
   on the regulator. A name and mechanism suffice when a suitable term is unestablished.

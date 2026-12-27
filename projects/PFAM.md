@@ -282,7 +282,8 @@ profiled across all its UniProtKB members with
 [`pfam_rule_probe.py`](PFAM/pfam_rule_probe.py) before a rule was written, because
 purity on reviewed members says nothing about the unreviewed ones a rule also
 fires on. Four rules resulted (`rules/curated`), none of them the plain
-family-to-term mapping the shortlist suggested, and one family was dropped.
+family-to-term mapping the shortlist suggested. One of the four was then retired,
+and one family got no rule.
 
 | Family | Outcome | What the profile changed |
 |---|---|---|
