@@ -62,7 +62,7 @@ from typing import Any, Dict, Iterator, List, Optional, Sequence, Set, Union
 
 import yaml
 
-from ai_gene_review.parallel import ordered_map
+from ai_gene_review.validation.parallel import ordered_map
 from ai_gene_review.validation.local_source_text import (
     PROJECT_ROOT,
     baseline_key,

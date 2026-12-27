@@ -18,7 +18,7 @@ from linkml.validator.loaders import YamlLoader
 from linkml.validator.plugins import JsonschemaValidationPlugin
 from linkml.validator.report import Severity
 
-from ai_gene_review.parallel import ordered_map
+from ai_gene_review.validation.parallel import ordered_map
 from ai_gene_review.yaml_utils import SafeLoader
 
 

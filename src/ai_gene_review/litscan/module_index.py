@@ -7,7 +7,8 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
-import yaml
+
+from ai_gene_review.yaml_utils import safe_load
 
 
 @dataclass
@@ -90,7 +91,7 @@ def load_modules(modules_dir: Path) -> list[ModuleEntity]:
     for path in sorted(modules_dir.glob("*.yaml")):
         if "deep-research" in path.name:
             continue
-        doc = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+        doc = safe_load(path.read_text(encoding="utf-8")) or {}
         if isinstance(doc, dict) and (doc.get("module") or doc.get("id")):
             entities.append(module_entity_from_doc(doc, path))
     return entities

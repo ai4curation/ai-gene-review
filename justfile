@@ -40,7 +40,7 @@ test-full: test pytest-integration test-examples
 
 # On CI, use every core; `loadfile` keeps each file's tests on one worker, so
 # module fixtures are built once. Locally, set CI=1 for the same.
-pytest_workers := if env("CI", "") == "" { "" } else { "-n auto --dist loadfile" }
+pytest_workers := if env("CI", "") == "" { "" } else { "-n logical --dist loadfile" }
 
 pytest:
   uv run pytest {{pytest_workers}} --durations=25 tests packages/aigr-benchmark/tests

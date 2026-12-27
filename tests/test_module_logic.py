@@ -16,6 +16,7 @@ from pathlib import Path
 import pytest
 import yaml
 
+from ai_gene_review.yaml_utils import safe_load
 from ai_gene_review.module_gene_symbols import descriptor_symbol
 from ai_gene_review.render_modules import as_list
 from ai_gene_review.module_logic import (
@@ -630,7 +631,7 @@ def _participant_slots(document: dict) -> dict[str, dict[str, bool]]:
 def curated_slots() -> dict[Path, dict[str, dict[str, bool]]]:
     """Parse each module once for its participants' grounding slots."""
     return {
-        path: _participant_slots(yaml.safe_load(path.read_text()))
+        path: _participant_slots(safe_load(path.read_text()))
         for path in _curated_modules()
     }
 

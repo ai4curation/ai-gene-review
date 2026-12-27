@@ -4,8 +4,7 @@ from pathlib import Path
 
 import pytest
 
-from ai_gene_review import parallel
-from ai_gene_review.validation import quote_check, schema_batch
+from ai_gene_review.validation import parallel, quote_check, schema_batch
 
 ROOT = Path(__file__).resolve().parents[1]
 HISTORY_SCHEMA = ROOT / "src/ai_gene_review/schema/history.yaml"

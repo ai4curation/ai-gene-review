@@ -34,6 +34,8 @@ from typing import Mapping, Optional
 
 import yaml
 
+from ai_gene_review.yaml_utils import safe_load
+
 CURATED_RULES_DIR = Path("rules/curated")
 
 SEQUENCE_CONDITIONS = ("INTERPRO", "PFAM", "PANTHER", "FUNFAM", "CDD", "NCBIFAM")
@@ -135,7 +137,7 @@ def _module_ids(modules_dir: Path) -> frozenset[str]:
     ids = set()
     for path in modules_dir.glob("*.yaml"):
         with open(path) as f:
-            doc = yaml.safe_load(f)
+            doc = safe_load(f)
         if isinstance(doc, dict) and isinstance(doc.get("id"), str):
             ids.add(doc["id"])
     return frozenset(ids)
