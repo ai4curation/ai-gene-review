@@ -37,3 +37,11 @@ CCDC45 expression and survival were correlated in hepatocellular carcinoma. This
 [PMID:36618966] “The expression of CCDC45 was elevated in HCC tissues compared to adjacent liver tissues, and overexpression of CCDC45 was significantly correlated with tumor stage.”
 
 [PMID:36618966] “Furthermore, HCC patients with CCDC45 overexpression had a shorter overall survival (OS).”
+
+## Follow-up on the localization screen and splice variant
+
+The difopein imaging screen contains 184 entries including controls. None lists CEP95 under its symbol, CCDC45, CEP45 or Q96GE4. The BioID2 dataset has a CEP95 entry. Whether the authors describe an additional localization assay in the main figures remains open. [PMID:36931259, supplementary workbook] “TAB: Imaging screens Difopein-DsRed imaging screen and Difopein-msfGFP validation screen (related to figures 4, S4)”
+
+Joint Tra2 depletion reduces inclusion of a 106-nt CEP95 exon in MDA-MB-231 cells. [PMID:25208576, Figure 2] “Clusters of Tra2β iCLIP tags mapped to alternative exons in the ATRX, GLYR1 and CEP95 genes (Fig. 2a). Single depletion of either Tra2α or Tra2β had only a small effect on the endogenous splicing pattern of these three exons, but joint depletion of both Tra2α and Tra2β substantially decreased their splicing inclusion (Fig. 2b).” Supplementary Data 2 gives the exon coordinate and gene: “chr17:62512841-62512946 CEP95”.
+
+In the hg19 RefSeq models the longer transcript includes this exon. The shorter transcript skips it and has a downstream CDS start, matching the N-terminal deletion in Q96GE4-2 (UniProt feature VSP_056356). This links the RNA event to the annotated isoform models. The splicing assay did not resolve protein localization or 14-3-3 binding by isoform. See the [RefSeq coordinate comparison](CEP95-source-observations.md).

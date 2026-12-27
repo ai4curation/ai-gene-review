@@ -73,3 +73,26 @@ https://www.proteinatlas.org/ENSG00000258890-CEP95/subcellular
 <antibody id="HPA061371" releaseVersion="14.0" releaseDate="2015-10-16" RRID="AB_2684495" clonality="pAb">
 <image imageType="selected" description="Immunofluorescent staining of human cell line Rh30 shows localization to cytosol and centriolar satellites.">
 ```
+
+## TrypTag localization of Tb927.10.620
+
+The GeneDB annotation UniProtKB:Q38CH8!238112072 assigns located_in GO:0036064 (ciliary basal body), IDA, GO_REF:0000109, 2017-08-01. That GO reference identifies TrypTag as the source. The following terms and modifiers are from the original [TrypTag record](https://www.tryptag.org/database/Tb927.10.620.json). The columns give the gene, UniProt accession, tagged terminus and localization calls.
+
+```text
+Tb927.10.620 | Q38CH8 | N-terminal | basal body; pro-basal body
+Tb927.10.620 | Q38CH8 | C-terminal | cytoplasm (patchy); basal body (<10%); pro-basal body (<10%)
+```
+
+## Human CEP95 splice models
+
+The UCSC hg19 ncbiRefSeq track shows the following flanking exons and coding starts (chr17, plus strand, one-based inclusive). The [track query](https://api.genome.ucsc.edu/getData/track?genome=hg19;track=ncbiRefSeq;chrom=chr17;start=62512840;end=62512946) covers the Tra2-responsive exon in PMID:25208576, Supplementary Data 2. UniProt cross-references NM_138363.3 and NM_001316990.2 to isoforms 1 and 2, respectively.
+
+```text
+Transcript | Exons in interval including flanks | CDS start
+NM_138363.3 | 62510366-62510476, 62512841-62512946, 62515439-62515554 | 62503216
+NM_001316990.2 | 62510366-62510476, 62515439-62515554 | 62515458
+```
+
+## Client imaging screen
+
+The published [difopein imaging table](https://ars.els-cdn.com/content/image/1-s2.0-S1097276523001211-mmc5.xlsx) for PMID:36931259 has 184 entries including controls in the Client column of the Imaging screens sheet. No entry names CEP95, CCDC45, CEP45 or Q96GE4. The separate [BioID2 data](https://ars.els-cdn.com/content/image/1-s2.0-S1097276523001211-mmc2.xlsx) contain a CEP95 entry in the BioID2 control raw sheet. Only the first table tests localization changes.
