@@ -44,6 +44,6 @@ for antibody in root.findall("entry/antibody"):
 mappings = get("https://current.geneontology.org/ontology/external2go/uniprotkb_sl2go").text.splitlines()
 mapping, = [line for line in mappings if line.startswith("UniProtKB-SubCell:SL-0168 ")]
 print(mapping)
-for term in ("GO:0001401", "GO:0140275"):
+for term in ("GO:0001401", "GO:0140275", "GO:0140777"):
     data = get(f"https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/{term}").json()["results"][0]
     emit(term, data["name"], data["definition"]["text"])
