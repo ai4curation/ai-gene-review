@@ -96,3 +96,8 @@ pathway of this organism's only LPAAT, not a side reaction of a paralog.
 - GO:0006644 IEA, GO:0008654 IEA: MODIFY to GO:0006654.
 - GO:0016746 IEA: MODIFY to GO:0003841 (true but entailed by the specific term).
 - NEW: GO:0032153 cell division site (IDA, PMID:15743965), septal-membrane localization of the enzyme.
+
+
+## 2026-12-24 — phosphatidic-acid module audit
+
+Reconciled the donor statement against PMID:17557823 and PMID:42286214. The older membrane and heterologous assays reported no acyl-CoA activity; the newer purified liposome experiment supports oleoyl-CoA-dependent PA production. This is an assay-context difference, not proof of native exclusivity or relative flux. Preserve both the original machine annotation payloads and the existing stereochemical knowledge gap. The pending PR #9030 edits only that gap and its provider reference, so this audit changes distinct fields and retains its analysis during integration. The ACP-specific term proposal describes a supported reaction without requiring exclusion of CoA use. Added a local structured source defect for the blanket UniProt donor exclusion; no upstream report was sent.
