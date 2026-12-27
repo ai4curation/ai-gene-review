@@ -1,0 +1,3 @@
+# TRMT10B evidence notes
+
+Swiss-Prot Q6PF06 cites the 2012 comparison for G9 activity. Howell and colleagues detected very weak G9 methylation on two tRNAs in vitro. The knockout comparison assigns cellular G9 methylation to TRMT10A and A9 methylation of tRNA-Asp to TRMT10B. The G9 reaction is experimentally measurable as a side activity, but the cellular data distinguish the evolved substrate. [Initial comparison](https://pubmed.ncbi.nlm.nih.gov/23042678/) · [Biochemical specificity](https://pubmed.ncbi.nlm.nih.gov/31292261/) · [Cellular specificity](https://pubmed.ncbi.nlm.nih.gov/32392304/)

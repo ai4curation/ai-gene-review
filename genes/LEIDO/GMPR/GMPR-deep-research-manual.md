@@ -1,0 +1,9 @@
+# GMPR manual deep-research fallback
+
+`just deep-research-falcon LEIDO GMPR --fallback perplexity-lite` did not produce a provider report because Falcon was unavailable and the fallback Perplexity provider could not run without `agentapi`. This file records the manual synthesis used for the review rather than inventing a provider-authored `GMPR-deep-research-*.md`.
+
+Spector and Jones 1982 (PMID:7159467) is the direct Leishmania donovani GMPR paper currently cached for this review. The cached record is abstract-only, but the abstract establishes that GMP reductase was highly purified from L. donovani promastigotes, gives a K'm of 21 microM for GMP, reports strong activation by GTP, and reports competitive inhibition by XMP and by the IMP analogs allopurinol nucleotide and thiopurinol nucleotide. The paper therefore supports GMP reductase activity for the promastigote enzyme, and it supports a role in purine nucleotide interconversion rather than the IMP-to-XMP reaction catalyzed by IMP dehydrogenase.
+
+E9BDA8 is assigned to PANTHER subfamily PTHR11911:SF122, the GMP reductase branch of the IMPDH/GMPR family. The existing PTHR11911 family review scopes IMP dehydrogenase activity and GTP biosynthetic process to IMPDH subfamilies and explicitly records SF122 as GMP reductases that catalyze GMP reduction. L. donovani GMPR receives current TreeGrafter/InterPro rows for IMP dehydrogenase activity and GTP biosynthetic process despite that family split; those rows should be treated as fold-family over-propagation rather than as GMP reductase functions.
+
+The UniProt E9BDA8 record infers both a C-terminal microbody-targeting signal and glycosome localization from the type-1 GMP reductase HAMAP rule. This review keeps the glycosome row because a tripeptide microbody targeting signal is present, but the localization still merits direct testing in L. donovani stages.

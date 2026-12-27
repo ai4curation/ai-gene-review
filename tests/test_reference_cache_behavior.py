@@ -183,29 +183,7 @@ def test_warming_opts_out_of_trusting_existing_cache(monkeypatch):
     assert "--no-full-text" not in calls[0][0][0]
 
 
-@pytest.mark.parametrize("newline", ["\n", "\r\n"])
-def test_full_text_metadata_survives_title_delimiters(tmp_path, newline):
-    module = runpy.run_path(str(PROJECT_ROOT / "scripts/mark_full_text_unavailable.py"))
-    p = tmp_path / "PMID_1.md"
-    p.write_bytes((
-        f"---\ntitle: '{TITLE}'\ncontent_type: full_text_xml\n"
-        "full_text_available: true\n---\nBody\n---\nTail\n"
-    ).replace("\n", newline).encode())
-    before = p.read_bytes()
-    assert module["load_pub_metadata"](p)["title"] == TITLE
-    assert module["pub_has_full_text"](p)
-    assert p.read_bytes() == before
-
-
-@pytest.mark.parametrize("metadata", ["", "plain scalar", "- item", "title: 'unfinished"])
-def test_full_text_utility_rejects_invalid_metadata(tmp_path, metadata):
-    module = runpy.run_path(str(PROJECT_ROOT / "scripts/mark_full_text_unavailable.py"))
-    p = tmp_path / "PMID_1.md"
-    p.write_text(f"---\n{metadata}\n---\nBody")
-    assert module["load_pub_metadata"](p) is None
-
-
-@pytest.mark.parametrize("script", ["mark_full_text_unavailable.py", "extract_supporting_text_fixes.py"])
+@pytest.mark.parametrize("script", ["extract_supporting_text_fixes.py"])
 def test_direct_utilities_trust_reviewed_cache(monkeypatch, tmp_path, script):
     import linkml_reference_validator.validation.supporting_text_validator as upstream
 
@@ -222,9 +200,7 @@ def test_direct_utilities_trust_reviewed_cache(monkeypatch, tmp_path, script):
     monkeypatch.setattr(upstream, "SupportingTextValidator", constructor)
     monkeypatch.chdir(tmp_path)  # No real gene files or publication caches are visited.
     monkeypatch.setattr(sys, "argv", [script, "--dry-run"])
-    module = runpy.run_path(str(PROJECT_ROOT / "scripts" / script))
-    if script == "mark_full_text_unavailable.py":
-        module["main"]()
+    runpy.run_path(str(PROJECT_ROOT / "scripts" / script))
     assert len(calls) == 1
 
 

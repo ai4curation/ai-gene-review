@@ -16,7 +16,15 @@ from ai_gene_review.validation.validator import get_schema_path
 
 
 def _run_term_validator(yaml_file: Path) -> subprocess.CompletedProcess:
-    """Run linkml-term-validator on a file and return the result."""
+    """Run linkml-term-validator on a file and return the result.
+
+    These assertions compare the validator's output text, so they depend on the
+    cited terms (GO, and NCBITaxon:9606) resolving from the committed offline
+    cache -- a fixture using an uncached CHEBI/NCBITaxon id would become
+    sensitive to an ontology-service (EBI) outage. This call is intentionally
+    NOT routed through scripts/term_validate.sh (which would mask an outage as a
+    skip); keep these fixtures on cached ids. See tests/test_taxon.py.
+    """
     return subprocess.run(
         [
             "uv", "run", "linkml-term-validator", "validate-data",
@@ -227,3 +235,47 @@ def test_real_gene_branch_validation():
     assert "Validation passed" in output, (
         f"CFAP300 should pass branch validation, got: {output}"
     )
+
+
+@pytest.mark.parametrize(
+    "location,should_pass",
+    [
+        # GORULE:0000061: virion component (GO:0044423) is a localization
+        # branch alongside cellular anatomical entity (GO:0110165).
+        ({"id": "GO:0055036", "label": "virion membrane"}, True),
+        # Complexes take part_of, not located_in: they stay out of locations.
+        ({"id": "GO:0032991", "label": "protein-containing complex"}, False),
+    ],
+)
+def test_locations_accept_virion_component_not_complex(location, should_pass):
+    """locations accepts GO:0110165 or GO:0044423 descendants, not complexes."""
+    data = {
+        "id": "Q12345",
+        "gene_symbol": "TEST_VIRION",
+        "taxon": {"id": "NCBITaxon:9606", "label": "Homo sapiens"},
+        "description": "Test gene for virion component locations",
+        "core_functions": [
+            {
+                "description": "Test function",
+                "molecular_function": {
+                    "id": "GO:0003723",
+                    "label": "RNA binding",
+                },
+                "locations": [location],
+            }
+        ],
+    }
+
+    with tempfile.NamedTemporaryFile(mode="w", suffix=".yaml", delete=False) as f:
+        yaml.dump(data, f)
+        temp_path = Path(f.name)
+
+    try:
+        result = _run_term_validator(temp_path)
+        output = result.stdout + result.stderr
+        if should_pass:
+            assert "Validation passed" in output, output
+        else:
+            assert location["id"] in output and "GOCellularLocationEnum" in output, output
+    finally:
+        temp_path.unlink()

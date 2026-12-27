@@ -366,7 +366,8 @@ def test_scenarios_on_an_external_model_warn_and_missing_files_error() -> None:
     ]
     assert warnings == [
         f"Executable model {external['id']}: its scenarios are not checked "
-        "(only module-derived Boolean models are simulated)"
+        "(only module-derived Boolean, agent-based and constraint-based models "
+        "are simulated)"
     ]
 
 
@@ -482,8 +483,10 @@ def test_jak_stat_negative_regulators_act_where_the_module_says() -> None:
     inhibitors = {(e.source, e.target) for e in model.edges if e.sign == "-"}
     assert ("pias_restraint", "jak_activation") not in inhibitors
     assert ("socs_feedback", "stat_transcription") not in inhibitors
+    # stat_dimerization_import is a bundle (dimerization, then nuclear import by
+    # module_ref), so its last child is what transcription waits for.
     assert model.rules["stat_transcription"] == (
-        "stat_dimerization_import & !(ptp_dephosphorylation | pias_restraint)"
+        "stat_nuclear_import & !(ptp_dephosphorylation | pias_restraint)"
     )
 
 
@@ -511,3 +514,30 @@ def test_browser_payload_marks_omitted_regulators() -> None:
     payload = boolean_model_payload(doc, boolean_models(doc)[0])
     assert payload["omitted"] == {"stat_transcription": ["mapk_branch_interface"]}
     assert ["mapk_branch_interface", "stat_transcription", "+"] in payload["edges"]
+
+
+def test_a_connection_from_a_step_to_itself_is_a_warning() -> None:
+    """The translation has no self-regulation, so the validator says the connection is unused."""
+    doc: dict[str, Any] = {
+        "id": "selfreg",
+        "module": {
+            "id": "m",
+            "parts": [
+                {"node": {"id": "a"}},
+                {"node": {"id": "box", "parts": [{"node": {"id": "only"}}]}},
+            ],
+            "connections": [
+                {"source": "a", "target": "only", "connection_type": "CAUSES"},
+                {"source": "a", "target": "a", "connection_type": "POSITIVELY_REGULATES"},
+                {"source": "box", "target": "only", "connection_type": "NEGATIVELY_REGULATES"},
+                {"source": "a", "target": "a", "connection_type": "PART_OF"},
+            ],
+        },
+    }
+    assert module_to_boolean(doc).rules == {"only": "a"}
+    errors, warnings = validate_executable_models(doc, ROOT)
+    assert errors == []
+    assert [w.split(":")[0] for w in warnings] == [
+        "Connection a -> a (POSITIVELY_REGULATES)",
+        "Connection box -> only (NEGATIVELY_REGULATES)",
+    ]

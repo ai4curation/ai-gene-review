@@ -1,0 +1,9 @@
+# Human LIMS2
+
+PINCH2-specific antibodies detected endogenous protein at nuclear and matrix-adhesion sites. Loss of LIM1 prevented ILK binding and recruitment to cell–matrix contacts. Both human paralogs compete for the same ILK ankyrin repeats. The PINCH2–ILK crystal structure and point mutants identify the interface, and overexpressed PINCH2 reduced spreading and migration. These data support competition for a common binding site. The direction of a change in spreading depends on the relative abundance of the paralogs. [Cell localization and deletion mutants](https://pubmed.ncbi.nlm.nih.gov/12167643/) · [Structure and competition](https://pubmed.ncbi.nlm.nih.gov/19963065/)
+
+Kuo et al. report LIMS2 in both reproducible HFF1 fractions (Supplemental Table 1, row 351). The HPA record ENSG00000072163 also reports focal adhesion sites. The PINCH–ILK–parvin Reactome event places the PINCH set in the cytosol. Double knockout of mouse Pinch1 and Pinch2 disrupted cardiac intercalated disks and costameres. The combined cardiac phenotype does not determine the biochemical effect of PINCH2 alone. [HFF1 primary study](https://pubmed.ncbi.nlm.nih.gov/21423176/) · [Human Protein Atlas](https://www.proteinatlas.org/ENSG00000072163) · [Cardiac knockout](https://pubmed.ncbi.nlm.nih.gov/19652092/) · [Reactome event](https://reactome.org/content/detail/R-HSA-446391)
+
+In a human-cell rescue experiment, extra PINCH2 stabilized ILK and alpha-parvin after PINCH1 depletion, but cell shape and survival signaling still failed to recover. This separates biochemical complex stability from full functional compensation. [Human-cell rescue](https://pubmed.ncbi.nlm.nih.gov/14551191/)
+
+The original QuickGO extension syntax is preserved in `LIMS2-annotation-contexts.tsv`. This table documents the annotation contexts.

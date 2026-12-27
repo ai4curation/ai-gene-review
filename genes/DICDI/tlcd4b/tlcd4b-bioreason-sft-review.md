@@ -11,27 +11,9 @@ The BioReason SFT trace describes tlcd4b as:
 
 > A multi-pass membrane enzyme in social amoeba that hydrolyzes ceramide within the lipid bilayer to generate sphingosine and free fatty acid, thereby redirecting sphingolipid flux at the cell surface.
 
-This central claim -- that tlcd4b is a **ceramidase** -- is not supported by current evidence. The protein belongs to the TLCD4 subfamily of TLC domain proteins, which falls in the non-ceramide-synthase branch of the TLC family. TLCD4 proteins lack the Lag1p motif that defines ceramide synthases (CerS1-6). More importantly, a 2025 study (Sheokand et al., PMID:39970228) demonstrated that non-CerS TLCD family members are **phospholipid acyltransferases**, not ceramidases. TLCD1 was shown to be a lysophosphatidylethanolamine acyltransferase, and CLN8 was shown to be a lysophosphatidylglycerol acyltransferase.
+The reviewed Q550S9 record supports a multi-pass TLC-domain protein. The hypothesis assessment found none of the characteristic ceramidase active-site constellations. No direct hydrolysis assay was found for Q550S9. TLCD1 and CLN8 have experimentally resolved acyltransferase activities with different lipid acceptors. Neither experiment identifies a substrate for Dictyostelium tlcd4b. [PMID:39970228](https://pubmed.ncbi.nlm.nih.gov/39970228/)
 
-The functional summary further claims:
-
-> The transmembrane catalytic center likely uses a membrane-embedded histidine-aspartate motif to activate water for amide bond cleavage
-
-This description of a histidine-aspartate catalytic dyad is taken from ceramide synthase enzymology (the conserved His-Asp residues in the Lag1p motif). While TLC domain proteins do contain conserved histidine and arginine residues important for catalysis, the reaction catalyzed by the non-CerS TLCD members is acyl transfer to lysophospholipids, not amide bond hydrolysis of ceramide. The BioReason trace has fundamentally confused the enzymatic mechanism.
-
-The claim of **plasma membrane localization** is also unsupported. TLC domain proteins are characteristically ER-localized. The existing IBA annotation places tlcd4b in the endoplasmic reticulum (GO:0005783), consistent with CerS, TLCD1, CLN8, and S. pombe Tlc4 localizations. BioReason's assignment to GO:0005886 (plasma membrane) and GO:0031012 (extracellular matrix) appears fabricated.
-
-What the summary gets approximately right:
-- The protein is a multi-pass membrane enzyme (correct topology)
-- It is involved in lipid metabolism (correct broad category)
-- It mentions ceramide metabolic process, which is at least in the lipid domain
-
-What the summary gets wrong:
-- Ceramidase activity (GO:0017040 N-acylsphingosine amidohydrolase) -- no evidence supports this
-- Plasma membrane localization -- ER is the expected location
-- Extracellular matrix association -- no basis for this in D. discoideum biology
-- Histidine-aspartate catalytic mechanism for amide bond hydrolysis -- wrong reaction
-- Interactions with CERT-like transporters, sphingosine kinases, tetraspanins -- entirely speculative
+The membrane prediction is supported. The plasma membrane and extracellular matrix predictions lack a localization experiment on the amoebal protein. The ER assignment comes from a phylogenetic inference. Mammalian TMEM56 showed Golgi enrichment, an interaction with CerS2 and an expression-dependent change in hexosylceramides. A regulatory contribution to ceramide metabolism remains possible in Dictyostelium. [PMID:42087192](https://pubmed.ncbi.nlm.nih.gov/42087192/)
 
 ## Comparison with interpro2go
 
@@ -49,7 +31,7 @@ The thinking trace reveals the reasoning failure clearly. It begins:
 
 > The TLC fold positions a histidine-aspartate motif within the membrane to activate a water molecule and cleave the amide bond of ceramide. This architecture causes ceramidase chemistry
 
-This is a fundamental error. The TLC domain is shared across ceramide synthases, TRAMs, CLN8, and TLCD proteins, but only the CerS subfamily catalyzes ceramide synthesis (not hydrolysis). The trace conflates the TLC domain with ceramidase activity, when in fact (a) CerS enzymes synthesize ceramide (the reverse reaction), and (b) the TLCD4 branch does not even perform this reaction -- it performs phospholipid acyl-chain remodeling.
+This is a fundamental error. The TLC domain is shared across ceramide synthases, TRAMs, CLN8, and TLCD proteins, but only the CerS subfamily catalyzes ceramide synthesis (not hydrolysis). The trace conflates the TLC domain with ceramidase activity, when in fact (a) CerS enzymes synthesize ceramide (the reverse reaction), and (b) direct catalysis has not been established for this Dictyostelium TLCD4 protein.
 
 The trace also invents specific protein-protein interactions ("I therefore hypothesize interactions with ceramide transporters (e.g., CERT-like proteins)...sphingosine kinases...tetraspanins or flotillins") without any evidential basis. This is a hallmark of language model confabulation -- plausible-sounding molecular biology narratives generated from general training data rather than protein-specific evidence.
 

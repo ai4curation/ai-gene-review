@@ -6,8 +6,6 @@ parses as the YAML 1.1 boolean ``True``, which a naive re-dump corrupts. These
 tests pin the three cases that matters: replace, remove, and re-insert.
 """
 
-from pathlib import Path
-
 import pytest
 import yaml
 
@@ -138,13 +136,15 @@ def test_off_profile_removes_every_schedule():
         assert "workflow_dispatch" in triggers
 
 
-@pytest.mark.parametrize("workflow", ["main", "generate-pages"])
+@pytest.mark.parametrize(
+    "workflow", ["main", "generate-pages", "upstream-notification-guard"]
+)
 def test_ci_and_publication_workflows_are_not_managed(workflow):
-    """Agent profiles must not disable validation or publication schedules."""
+    """Agent profiles must not disable validation, publication or guard schedules."""
     config = load_config(DEFAULT_CONFIG)
     for profile in config["profiles"].values():
         assert workflow not in profile["workflows"]
-    assert "cron:" in Path(f".github/workflows/{workflow}.yaml").read_text()
+    assert "cron:" in resolve_workflow_file(workflow).read_text()
 
 
 def test_off_then_back_round_trips_every_managed_workflow():

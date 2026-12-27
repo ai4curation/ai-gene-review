@@ -107,3 +107,52 @@ Over-annotations / generic terms:
 - GO:0140768 protein ADP-ribosyltransferase-substrate adaptor activity (ISS) — By similarity
   (directs PARP1 to Glu/Asp on histones); KEEP_AS_NON_CORE.
 - GO:0016604 nuclear body (IDA, HPA) — KEEP_AS_NON_CORE.
+
+## 2026-12-04 — compliance pass (action revisions and an ontology gap)
+
+Revisions made in this pass, with reasons:
+
+- **Bare `GO:0005515` rows.** The nine high-throughput rows were previously
+  `MARK_AS_OVER_ANNOTATED`. The project protein-binding policy excludes that action
+  for `GO:0005515` by name (the problem is the absence of functional information, not
+  a claim exceeding the evidence), so the seven purely generic screen rows are now
+  `REMOVE`, with each reason stating explicitly that removal does not assert the
+  interaction is false.
+- **The two informative binding rows are now `MODIFY` → `GO:0019899` enzyme binding.**
+  Both partners are enzymes and both interactions are supported on the row's own
+  evidence: SIRT1 (UniProtKB:Q96EB6) recruits NMNAT1 to target promoters
+  [PMID:19478080 "Most significantly, NMNAT-1 interacts with, and is recruited to
+  target gene promoters by SIRT1."], and PARP1 (UniProtKB:P09874) is directly
+  inhibited by NMNAT in vitro while NMNAT itself is not a poly(ADP-ribose) acceptor
+  [PMID:11248244 "NMNAT strongly inhibited recombinant human poly(ADP-ribose)
+  polymerase 1, however, NMNAT was not modified by poly(ADP-ribose)."]. The in-vitro
+  inhibition was *not* promoted to an enzyme-inhibitor term: it is hard to reconcile
+  with the adaptor model UniProt curates (`GO:0140768`) and has not been shown in cells.
+- **`GO:0003824`, `GO:0016779`, `GO:0009165` → `TOO_GENERAL`** (were
+  `MARK_AS_OVER_ANNOTATED` / `KEEP_AS_NON_CORE`). Each is true but entailed by a more
+  specific term this review asserts, which is what `TOO_GENERAL` is for; the earlier
+  notes above describing them as over-annotations are superseded.
+
+### Ontology gap: no live GO term for the de novo / Preiss-Handler arm
+
+An attempt to add `GO:0034354` "'de novo' NAD+ biosynthetic process from
+L-tryptophan" as a `NEW` row — on the reasoning that NMNAT1 performs the
+NaMN + ATP → NaAD step sitting between QPRT and NADSYN1 — was **withdrawn**: the term
+is **obsolete**, with no `replaced_by`. QuickGO gives the comment "This term was
+obsoleted because it represents a specific pathway"
+(`https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0034354`). Its sibling
+`GO:0034355` (salvage) is still live, so the three human NMNATs can be annotated to
+the salvage route but have no term for the deamidated arm they serve equally well
+(UniProt: "Can also use the deamidated form; nicotinic acid mononucleotide (NaMN) as
+substrate with the same efficiency"). Recorded as a `suggested_questions` entry rather
+than a `proposed_new_terms` request, since reviving an intentionally obsoleted class is
+a GO editorial decision rather than something the evidence here settles.
+
+Side observation, not acted on in this review: `QPRT`, `NADSYN1`, `KMO`, `KYNU` and
+`HAAO` still carry the obsoleted `GO:0034354` in their `-goa.tsv` files in this
+corpus. That is an upstream annotation-currency issue on those genes, not on NMNAT1.
+
+The local validation signal that caught this was `obsolete_authored_term`, which fired
+off another corpus GOA file (`genes/SCHPO/SPCC553.02/SPCC553.02-goa.tsv`) carrying the
+`obsolete ` label prefix — a reminder that the check's hits are informative while a
+clean result proves nothing.
