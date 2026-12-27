@@ -55,7 +55,7 @@ All `GO:0043838` assertions were removed. In their place:
 - The two over-general MF rows now MODIFY to **`GO:0016780`** phosphotransferase activity, for other
   substituted phosphate groups, which carries **EC:2.7.8.-** — the exact subclass of the enzyme's
   EC 2.7.8.43 — and is confirmed to be an `is_a` descendant of `GO:0016772`.
-- `core_functions` uses `proposed_molecular_function` with a top-level `proposed_new_terms` entry for
+- `core_functions.molecular_function` is `GO:0016780`, with a top-level `proposed_new_terms` entry for
   **phosphatidylethanolamine:lipid A phosphoethanolamine transferase activity**, parent `GO:0016780`.
 
 ### `GO:0016776` is not simply "too general"
@@ -144,7 +144,14 @@ the activity.
 - Nothing fits at all (CLAUDE.md's in-situ holdase case, after `GO:0051082` was obsoleted with no
   replacement) → set `proposed_molecular_function` and leave `molecular_function` unset.
 
-`GO:0016780` is genuinely true of this protein, so by that test it belongs in `molecular_function`.
-This review currently uses `proposed_molecular_function`, which predates the ruling; the switch is
-mechanical and is listed with `hph`, `knt` and `ant` as a pending follow-up rather than reworked
-twice while the maintainer reviews the convention.
+`GO:0016780` is genuinely true of this protein, so by that test it belongs in `molecular_function`,
+and it is now set there (see the dated note at the end of this file). The specific term stays in
+`proposed_new_terms`.
+
+## `molecular_function` set to the fitting general term (2026-12-27)
+
+`core_functions.molecular_function` is now `GO:0016780` "phosphotransferase activity, for other
+substituted phosphate groups" (EC 2.7.8.-, verified live and non-obsolete against QuickGO on
+2026-12-27), replacing `proposed_molecular_function`, with the specific term request unchanged in
+`proposed_new_terms`. `GO:0016780` is genuinely true of this protein, which is what the project's
+per-gene FIT test asks. The reasoning is set out in full in `genes/ECOLX/mcr-1/mcr-1-notes.md`.

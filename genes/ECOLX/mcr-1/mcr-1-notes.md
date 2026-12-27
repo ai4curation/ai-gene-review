@@ -46,7 +46,7 @@ All `GO:0043838` assertions were removed. In their place:
 - The two over-general MF rows now MODIFY to **`GO:0016780`** phosphotransferase activity, for other
   substituted phosphate groups, which carries **EC:2.7.8.-** — the exact subclass of the enzyme's
   EC 2.7.8.43 — and is confirmed to be an `is_a` descendant of `GO:0016772`.
-- `core_functions` uses `proposed_molecular_function` with a top-level `proposed_new_terms` entry for
+- `core_functions.molecular_function` is `GO:0016780`, with a top-level `proposed_new_terms` entry for
   **phosphatidylethanolamine:lipid A phosphoethanolamine transferase activity**, parent `GO:0016780`.
 
 ### `GO:0016776` is not simply "too general"
@@ -136,6 +136,10 @@ the activity.
   replacement) → set `proposed_molecular_function` and leave `molecular_function` unset.
 
 `GO:0016780` is genuinely true of this protein, so by that test it belongs in `molecular_function`.
-This review currently uses `proposed_molecular_function`, which predates the ruling; the switch is
-mechanical and is listed with `hph`, `knt` and `ant` as a pending follow-up rather than reworked
-twice while the maintainer reviews the convention.
+**Applied.** `core_functions.molecular_function` is now `GO:0016780` "phosphotransferase activity, for
+other substituted phosphate groups" (EC 2.7.8.-, verified live and non-obsolete against QuickGO on
+2026-12-27), with the specific term kept in `proposed_new_terms`. The same flip was applied to `mcr2`,
+`mcr-3`, `mcr-4` (all `GO:0016780`), `hph` (`GO:0034071`), and `knt` and `ant` (both `GO:0034068`), so
+every review in this slice now answers the question the same way. The deciding argument was internal
+consistency rather than the merits of either convention: `rmt` and `erm` already follow the FIT test in
+this same PR, and a slice applying two conventions to one question is worse than either alone.

@@ -32,8 +32,8 @@ GO has **no ANT(4') term**. Checked against QuickGO on 2026-12-24: the nucleotid
 offers only the family-level `GO:0034068` plus `GO:0009012` (3''-adenylyl, streptomycin) and
 `GO:0008871` (2''-nucleotidyl) — both different positions. A name search for "kanamycin" returns only
 `GO:0008910` kanamycin **kinase** activity, a phosphotransferase and a different reaction entirely.
-So `core_functions.proposed_molecular_function` is used with a `proposed_new_terms` entry for
-**aminoglycoside 4'-nucleotidyltransferase activity**, matching
+So the fitting family-level term sits in `core_functions.molecular_function` (see below) alongside a
+`proposed_new_terms` entry for **aminoglycoside 4'-nucleotidyltransferase activity**, matching
 `projects/ANTIMICROBIAL_RESISTANCE/go_term_requests/aminoglycoside-4-nucleotidyltransferase.md`.
 One position-specific term covers all twenty curated reactions, because what is conserved across them
 is the regiochemistry, not the donor or the acceptor.
@@ -83,3 +83,14 @@ enzymes, the open question recorded in
 result reported there was for the lipid A modification enzymes (ArnT, EptB, EptC), which are
 chromosomal LPS-modifying enzymes rather than acquired determinants, so the two findings do not
 conflict.
+
+## `molecular_function` set to the fitting general term (2026-12-27)
+
+The project's rule here is a **per-gene FIT test**: if any existing GO term is genuinely true of the
+protein, even a general one, it goes in `core_functions.molecular_function` and the specific term is
+raised in `proposed_new_terms`; `proposed_molecular_function` is reserved for the case where nothing
+fits at all. `GO:0034068` "aminoglycoside nucleotidyltransferase activity" is true of this protein, so
+`core_functions.molecular_function` is now set to it and the term request is unchanged. Verified live
+and non-obsolete against QuickGO on 2026-12-27. This is the `ereB`/`tetX`/`fosB` pattern and the
+corpus majority; the same flip was applied across the seven reviews in this slice that had used
+`proposed_molecular_function`, so the slice no longer answers one question two ways.

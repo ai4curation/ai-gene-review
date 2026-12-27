@@ -36,8 +36,8 @@ are therefore `NEW`.
 GO has no hygromycin-B 4-O-kinase term. Checked against QuickGO on 2026-12-24: a name search for
 "hygromycin" returns only `GO:0008904` hygromycin-B 7''-O-phosphotransferase activity (EC 2.7.1.119),
 which is the *Streptomyces* producer enzyme phosphorylating a **different hydroxyl**, so it must not
-be substituted. The review therefore sets `core_functions.proposed_molecular_function` and carries a
-`proposed_new_terms` entry, matching the project draft at
+be substituted. The review therefore carries a `proposed_new_terms` entry alongside the fitting
+general term in `core_functions.molecular_function` (see below), matching the project draft at
 `projects/ANTIMICROBIAL_RESISTANCE/go_term_requests/hygromycin-b-4-o-kinase.md`.
 
 ### Evidence that was dropped
@@ -86,3 +86,14 @@ enzymes, the open question recorded in
 result reported there was for the lipid A modification enzymes (ArnT, EptB, EptC), which are
 chromosomal LPS-modifying enzymes rather than acquired determinants, so the two findings do not
 conflict.
+
+## `molecular_function` set to the fitting general term (2026-12-27)
+
+The project's rule here is a **per-gene FIT test**: if any existing GO term is genuinely true of the
+protein, even a general one, it goes in `core_functions.molecular_function` and the specific term is
+raised in `proposed_new_terms`; `proposed_molecular_function` is reserved for the case where nothing
+fits at all. `GO:0034071` "aminoglycoside phosphotransferase activity" is true of this protein, so
+`core_functions.molecular_function` is now set to it and the term request is unchanged. Verified live
+and non-obsolete against QuickGO on 2026-12-27. This is the `ereB`/`tetX`/`fosB` pattern and the
+corpus majority; the same flip was applied across the seven reviews in this slice that had used
+`proposed_molecular_function`, so the slice no longer answers one question two ways.
