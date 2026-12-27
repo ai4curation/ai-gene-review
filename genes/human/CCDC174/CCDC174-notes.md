@@ -52,6 +52,17 @@ Fission yeast Ctr1 supplies independent localization evidence for the eukaryotic
 
 ## Mapping and comparator checks
 
-The gene export contains nine rows. The SL-0191 mapping, HPA antibody records and the five IntAct partner/reference pairs are in CCDC174-source-observations.md. The family PAINT table records the GO:0005634 IBD on PTN001040497. The qualifier on the human IBA merits checking because the seed paper measured residence. The three added ISO rows cite mouse Q3U155.
+The gene export contains nine rows. The SL-0191 mapping, HPA antibody records and the five IntAct partner/reference pairs are in CCDC174-source-observations.md. The family PAINT table records the GO:0005634 IBD on PTN001040497. Nuclear imaging, contacts with unspliced donor RNA and weak splice-site selection together support the human nuclear activity-site qualifier by orthology. The three added ISO rows cite mouse Q3U155.
 
 The U1 snRNA-binding comparators are SNRPA and SNRNP70. PRPF39 and SNRPC carry the pre-mRNA 5′-splice site binding term. RBFOX2, NSRP1 and PUF60 provide regulatory comparators for alternative splicing. The U1 ligand and the unspliced precursor are distinct. Binding either RNA does not by itself establish control of alternative splicing. No production GO-CAM index entry was found for Q6PII3 or Q3U155.
+
+## Human RNA association and the scope of the splicing claim
+
+Oligo(dT) beads retrieved transfected human CCDC174 with polyadenylated RNA from HEK293T lysates. The assay does not separate direct binding from recovery through an RNA-bound partner or identify the ligand as a mature mRNA. We therefore retain the result as human corroboration without adding an mRNA-binding IDA. Mouse BCLIP and donor switching resolve a role in weak splice-site choice; they do not establish a general catalytic role in intron excision.
+
+- PMID:42120494 — “Representative immunoblots of mouse and human CCDC174 bound to poly(A) RNAs in HEK293T cells.”
+- PMID:42120494 — “Equal amounts of protein extracts were incubated with Oligo d(T)25 magnetic beads (S1419S, New England BioLabs).”
+- PMID:42120494 — “The results showed that variant p.Q301E decreased the binding of hCCDC174 to RNAs (Fig. 7C,D), whereas variants p.V233I and p.V466M disrupted the interaction between hCCDC174 and hCDC5L (Fig. 7E,F).”
+- PMID:37137667 — “Here, we develop a cross-linking immunoprecipitation coupled to a high-throughput sequencing method, BCLIP-seq, to identify NRDE2 (nuclear RNAi-defective 2), and CCDC174 (coiled-coil domain-containing 174) as novel RNA-binding proteins in mouse ES cells that associate with U1 snRNA and 5'SSs.”
+- PMID:37137667 — “Both proteins bind directly to U1 snRNA independently of canonical U1 snRNP-specific proteins, and they are required for the selection and effective processing of weak 5'SSs.”
+- PMID:37137667 — “Examination of our RNA-seq data uncovered a shift in Cdk2 intron 1 splicing from the annotated 5′SS to several cryptic 5′SSs in cells lacking NRDE2 or CCDC174 (Fig. 4B).”
