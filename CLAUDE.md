@@ -362,10 +362,10 @@ compliance score credits an accepted ND that cites the literature search. See
 
 Cellular-component rows on a root organelle term (`GO:0005739` mitochondrion,
 `GO:0005783` endoplasmic reticulum, `GO:0005794` Golgi apparatus, `GO:0005777`
-peroxisome, `GO:0005764` lysosome) follow the policy in `projects/ORGANELLES.md`.
-The nucleus, the series organelles (endosome, vacuole, autophagosome) and plastids
-are not covered yet. For these five terms the policy is an exception to the
-"correct but general is `MODIFY`" rule above:
+peroxisome, `GO:0005764` lysosome, `GO:0005768` endosome) follow the policy in
+`projects/ORGANELLES.md`. The nucleus, the other series organelles (vacuole,
+autophagosome) and plastids are not covered yet. For these six terms the policy is an
+exception to the "correct but general is `MODIFY`" rule above:
 
 - **The organelle term is informative.** Never use `TOO_GENERAL` for it, and never
   `MODIFY` it to a sub-compartment. Knowing a protein is in the mitochondrion is a real
@@ -407,6 +407,23 @@ are not covered yet. For these five terms the policy is an exception to the
   term, `GO:0098554` for the ER, which is the more
   specific child of `GO:0005789`; brief or regulated recruitment stays at the root. See rule 7 in
   `projects/ORGANELLES.md`.
+- **Endosome: the stages count as sub-compartments.** For `GO:0005768`, a maturation
+  stage (early, late, recycling or sorting endosome, multivesicular body) is treated like a
+  membrane or lumen term: never substitute it for the root, and add it as a `NEW` row only
+  on two independent lines in unperturbed cells, each a stage marker (EEA1, RAB5 or APPL1
+  early; RAB7, LBPA, CD63, RAB9 or M6PR late; RAB11, or internalised transferrin at a stated
+  chase, recycling). LAMP1 and LAMP2 do not separate late endosome from lysosome, and RAB4
+  alone chooses no stage. An existing stage row holds on one line of its own: its marker in
+  unperturbed cells, or a mutant measured against wild type at a named marker. When the
+  stage is unresolved, the row is `MARK_AS_OVER_ANNOTATED` if the gene keeps an endosome
+  claim elsewhere, and otherwise `MODIFY` to `GO:0005768` if the root holds. A wild-type
+  receptor or transporter seen in marked endosomes under its own ligand or by constitutive
+  internalisation is a real pool, `KEEP_AS_NON_CORE` when its activity is at the plasma
+  membrane. See rule 11 in `projects/ORGANELLES.md`.
+
+Reviews merged before an organelle joined this policy are not retroactively defective: a
+root row `MODIFY`ed to a sub-compartment or marked `TOO_GENERAL` under the generic rule
+changes only when its review is revisited.
 
 ### Cytoplasm: never a core location in a eukaryote
 
@@ -952,6 +969,14 @@ or a core function, and a baselined quote counts like any other. One real item
 clears it, and the flagged quotes beside it stay warnings. Follow the record to the paper behind the label (its
 `RP` lines and the PubMed ids in its evidence tags), or drop the label quotes
 and say in `reason` that no evidence was found.
+
+**Quoting an InterPro2GO or PANTHER/PAINT mapping line is optional** (maintainer
+ruling, 2026-12-26). For an automated annotation, `supported_by` may quote the
+InterPro2GO or PANTHER/PAINT line that produced the row, but does not have to.
+Reviewers must not block a PR because such a quote is present or because it is absent.
+This covers only those two kinds of mapping line, not ARBA rules, keyword2GO or other
+mappings. The other quote rules here still apply, as does the `GENE-phylo.yaml` quote
+needed to overrule an IBA.
 
 **Record which section a UniProt quote comes from.** A UniProt quote's
 `supporting_text` item carries `record_section`, the section(s) of the record
