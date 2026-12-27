@@ -1,0 +1,35 @@
+# Human MFSD8
+
+- Human CLN7 variants segregate with inherited neuronal ceroid lipofuscinosis. [PMID:17564970, “We identified six different mutations in the MFSD8 gene (previously denoted "MGC33302"), which encodes a novel polytopic 518-amino acid membrane protein that belongs to the major facilitator superfamily of transporter proteins.”]
+
+- Tagged human CLN7 is found in endosomes and lysosomes in two human cell lines. [PMID:34910516, “Using confocal microscopy, we found that either N-terminally (EGFP-CLN7) or C-terminally (CLN7-EGFP) EGFP-tagged CLN7 colocalized with LysoTracker Red and mCherry-tagged Rab5 in transiently transfected human embryonic kidney (HEK) 293T cells (Fig. 1, A and B) and SH-SY5Y cells (fig. S1, A and B).”]
+
+- N-terminal dileucine-dependent sorting accounts for predominant lysosomal targeting. [PMID:20406422, “However, the dileucine-based motif is of critical importance for lysosomal localization of the full-length CLN7 in different cell lines.”]
+
+- Native CLN7 was independently detected in lysosomes. [PMID:20826447, “In this study, we confirmed the lysosomal localization of the native CLN7 protein.”]
+
+- Human CLN7 expression increases whole-endolysosomal currents in HEK293T cells. [PMID:34910516, “We observed significantly increased outward-rectifying currents when EGFP-CLN7 was overexpressed in HEK293T cells (Fig. 2, A to C).”]
+
+- Lowering luminal chloride eliminates the outward current. [PMID:34910516, “Furthermore, reducing the concentration of Cl− in the pipette solution from 150 to 1 mM eliminated the outward current, indicating that CLN7 mediated the endolysosomal Cl− conductance (Fig. 2, D to F).”]
+
+- Mouse CLN7 rescues the chloride current lost in human CLN7 knockout cells. [PMID:34910516, “By performing whole-endolysosomal recordings, we found that loss of hCLN7 largely reduced endolysosomal Cl− currents, whereas transfection of mouse CLN7 (mCLN7) rescued these currents (Fig. 5, B and C).”]
+
+- Substitution experiments rank permeability to iodide, chloride and fluoride. [PMID:34910516, “To determine the permeability of CLN7, we replaced the 150 mM Cl− in the pipette solution with 150 mM F− or 150 mM I−. The currents recorded with Cl− were larger than those with F− but smaller than those with I−, indicating an approximate permeability sequence of I− > Cl− > F− (Fig. 3, A to D).”]
+
+- Transport responds to luminal pH. [PMID:34910516, “CLN7 currents increased upon decreases in luminal pH, indicating that CLN7 exhibited increased activity in more acidic organelles (Fig. 3, E to H).”]
+
+- Whole-organelle recordings localize the activity to both endosomes and lysosomes. [PMID:34910516, “To further distinguish between organelles, we labeled lysosomes with Lamp2-mCherry and endosomes with mCherry-Rab5. By recording the labeled organelles, we found that Cl− currents in both lysosomes and endosomes were significantly larger in CLN7-overexpressing cells than that in control cells (fig. S4).”]
+
+- Tags affect current amplitude. [PMID:34910516, “However, the current amplitude of nontagged CLN7 was smaller than that of EGFP-CLN7 but was greater than that of CLN7-EGFP.”]
+
+- Disrupting CLN7 changes lysosomal membrane potential in HEK293T cells. [PMID:34910516, “Compared to that in WT cells, the lysosomal membrane potential in CLN7-KO cells was elevated and less sensitive to changes in Cl− concentrations (Fig. 5, J to M).”]
+
+- The mouse gene-trap model accumulates storage material in neuronal lysosomes. [PMID:24423645, “Lysosomal storage was found in large neurons of the medulla, the hippocampus and in Purkinje cells of the cerebellum in mutant mice.”]
+
+- Mouse knockout Purkinje cells accumulate structurally abnormal storage bodies. [PMID:26681805, “Ultrastructural analyses revealed large storage bodies in Purkinje cells of Cln7 KO mice containing inclusions composed of irregular, curvilinear and rectilinear profiles as well as fingerprint profiles.”]
+
+- The mitochondrial phenotype in knockout mouse neurons reflects faulty autophagic clearance. [PMID:35087090, “Here, we found, in the Cln7 ∆ex2 mouse model of CLN7 disease, that failure in autophagy causes accumulation of structurally and bioenergetically impaired neuronal mitochondria.”]
+
+- The mouse fibroblast study reported a defect in autolysosome reformation during starvation. [PMID:29514215, “In addition, we found a defect in the ability of Cln7 ko MEFs to adapt to starvation conditions as shown by impaired mammalian target of rapamycin complex 1 reactivation, reduced autolysosome tubulation and increased perinuclear accumulation of autolysosomes compared with controls.”]
+
+- The same study found that autophagosome-lysosome fusion persisted in the knockout. [PMID:29514215, “Furthermore, we did not detect alterations in autophagosome-lysosome fusion in the course of autophagy, as shown by partial localization of LC3 puncta inside lysosomes (Supplementary Material, Fig. S2A), which suggested that early steps of autophagy were not affected in Cln7 ko cells.”]
