@@ -33,3 +33,23 @@ These growth and motility assays do not identify a shared cell-cycle step perfor
 ## Scope
 
 QuickGO contained five human rows on 2026-12-27 and no annotation extensions. The PANTHER tree and mouse synteny were examined separately. PubMed and Europe PMC searches included PLAC9, placin and placenta-specific protein 9. Primary articles and the deposited interaction records supplied the evidence.
+
+## Growth hormone and IGF1
+
+The mouse study connects chronic PLAC9 treatment to hepatic GH responsiveness. GHR inhibition prevented the IGF1 rise and attenuated the metabolic response. This tests a downstream response. It does not identify GHR or IGF1R as a PLAC9 receptor or establish a direct PLAC9 step in GH receptor signaling, so no additional process term follows.
+
+[PMID:42130086, results, “Western blotting confirmed elevated protein levels of GHR and IGF1 in primary hepatocytes isolated from mice treated with recombinant mouse PLAC9 (Figure 6F).”]
+
+[PMID:42130086, discussion, “Consistent with this, PLAC9 enhanced hepatic GHR and IGF1 protein levels and was associated with increased GH-induced activation of the GHR/JAK2/STAT5 pathway.”]
+
+[PMID:42130086, results, “PLAC9 treatment did not significantly alter circulating fasting insulin (Figure 8H) and GH (Figure 8I), but serum IGF1 was significantly increased after chronic PLAC9 administration (Figure 8J).”]
+
+[PMID:42130086, results, “Treatment with GHRi markedly reduced circulating IGF1 and prevented the PLAC9-induced IGF1 elevation, confirming that the IGF1 increase requires intact GHR signaling in vivo (Figure 8J).”]
+
+[PMID:42130086, results, “Functionally, the improvements in glucose tolerance (Figure 8K) and pyruvate tolerance (Figure 8L) produced by chronic PLAC9 were attenuated by GHRi.”]
+
+[PMID:42130086, results, “Correlation analysis revealed that circulating PLAC9 levels exhibited a weak positive correlation with body weight (BW; Figure 1A) and body mass index (BMI; Figure 1B) but a negative correlation with HbA1c (Figure 1C).”]
+
+[PMID:42130086, discussion, “Although these data indicate that PLAC9 is predominantly produced by progenitor and other stromal cells within adipose tissue rather than by mature adipocytes, PLAC9 derived from the adipose SVF is detectable in the circulation of both humans and mice.”]
+
+The human serum assay localizes endogenous PLAC9 to extracellular fluid. On 2026-12-27 QuickGO marked GO:0005615 obsolete as equivalent to GO:0005576, the existing location term. [QuickGO term record](https://www.ebi.ac.uk/QuickGO/term/GO:0005615)
