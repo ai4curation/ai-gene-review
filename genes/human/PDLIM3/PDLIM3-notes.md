@@ -31,3 +31,11 @@ Experiments with purified proteins refined the early domain assignment. The inte
 > The ZM motif was required for the interaction of ALP internal region with the alpha-actinin rod and for targeting of ALP to the Z-line.
 
 > The PDZ domain of ALP bound to the C terminus of alpha-actinin.
+
+## Direct actin binding
+
+Figure 4E tests the isolated human ALP domain. The full-length protein was outside the scope of this comparison. [PMID:32614896](https://pubmed.ncbi.nlm.nih.gov/32614896/)
+
+> (E) GST pull-down assay with representative purified extended PDZ domains of Drosophila Zasp52, and human ZASP, PDLIM7, ALP, and PDLIM2.
+
+> The extended PDZ domain of ALP showed no binding, the extended PDZ domain of ZASP showed weak binding like Zasp52, but the extended PDZ domains of PDLIM2 and PDLIM7 showed robust binding to actin (Fig 2, Fig 4E and S1 Fig).

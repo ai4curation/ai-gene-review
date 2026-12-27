@@ -40,6 +40,8 @@ Recessive loss of function was observed across five independent cardiomyopathy f
 
 ## Attribution of the interaction screen
 
-Of the 30 inserts sequenced in the ZASP screen, 23 encoded α-actinin-2. The other seven explain why this experiment cannot serve as the original demonstration for each of the three myozenin pairs. [PMID:10427098](https://pubmed.ncbi.nlm.nih.gov/10427098/)
+The ZASP screen confirmed 113 positives and sequenced 30 inserts. Twenty-three encoded α-actinin-2. The identities of the other 83 positives were not reported. [PMID:10427098](https://pubmed.ncbi.nlm.nih.gov/10427098/)
 
 > The inserts of 23 clones were identified as fragments of the α-actinin-2 gene (Beggs et al. 1992), whereas the other seven clones matched mitochondrial genes and transcription factors, typical false positives of the yeast two-hybrid system.
+
+> Growing clones were picked from the different libraries: 17 clones from the pGAD10S, 9 clones from the pGAD10H, and 87 clones from pDTH, and their interactions confirmed with the β-galactosidase filter assay. The inserts associated with the activation domains of the positive clones were directly amplified from yeast cells by PCR and 30 were sequenced.
