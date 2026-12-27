@@ -231,106 +231,6 @@ counter-example — and refreshes the index. All nine pass `just validate-pfam-r
 Each PROPOSED annotation remains a **candidate needing curator / experimental
 validation**, not an asserted fact.
 
-## Part 3 — Which new mappings are high value and unique
-
-Part 2 counts families that get no GO term through InterPro. Two objections make
-that count a poor guide to where the gain is. Many of the obvious mappings, SH2
-to phosphotyrosine binding among them, are binding terms, which say little about
-what a protein does. And a family whose own InterPro entry has no GO term may
-still get the function through a different InterPro entry that the same proteins
-match. [`high_value_unique.py`](PFAM/high_value_unique.py) tests both on the
-reviewed members of every Pfam family, then asks UniProt how many unreviewed
-members would actually gain the term. Full results:
-[HIGH_VALUE_UNIQUE.md](PFAM/HIGH_VALUE_UNIQUE.md). Figures below are from the run
-of 2026-11-11 (InterPro 111.0, UniProtKB 2026_04).
-
-**Both objections hold.**
-
-- **Binding.** Only 28% of the 402 reviewed SH2-domain proteins carry
-  phosphotyrosine residue binding, so the mapping fails the purity test before
-  its value is even considered.
-- **Another entry.** Of 3,562 specific, non-binding (family, term) pairs that a
-  family's reviewed members share, InterPro2GO already supplies 2,229, and 1,389
-  of those arrive only through an entry other than the family's own. Two of the
-  five mappings proposed above are in this group: LeuD (PF27512) gets
-  3-isopropylmalate dehydratase activity from IPR004431 on all members, and
-  Chalcone (PF02431) gets chalcone isomerase activity from IPR044164 on 94%.
-  Those two add nothing InterPro lacks.
-- **Another pipeline.** Of the 1,333 pairs InterPro2GO does not supply, 954 are
-  already on more than half of the family's unreviewed members through UniRule,
-  ARBA or EC2GO.
-
-**What is left.** 379 open pairs; 227 after requiring experimental evidence on a
-reviewed member and counting families that hit the same proteins once. Of those,
-129 are enzyme or transporter terms, and 47 of those are well supported (no
-reviewed member with a different function, at least ten reviewed members, at
-least five species). Examples: PMSR (PF01625) to L-methionine (S)-S-oxide
-reductase activity, where InterPro gives only a general oxidoreductase term;
-the MAPEG family (PF01124) to glutathione transferase activity; RAI1 (PF08652)
-to RNA NAD+-cap hydrolase activity; ERO1 (PF04137) to flavin-dependent
-sulfhydryl oxidase activity.
-
-**Few of them need Pfam.** For most candidates the family is the only signature
-of its InterPro entry, or the term holds equally well across the entry, so adding
-the term to interpro2go on that entry does the same job. A mapping written at
-Pfam level is the only route for 17 headline pairs, six of them in the
-well-supported set, from five families. The larger gain is a list of terms to
-request on existing InterPro entries.
-
-**Curated rules from the Pfam-only candidates.** Each of the five families was
-profiled across all its UniProtKB members with
-[`pfam_rule_probe.py`](PFAM/pfam_rule_probe.py) before a rule was written, because
-purity on reviewed members says nothing about the unreviewed ones a rule also
-fires on. Four rules resulted (`rules/curated`), none of them the plain
-family-to-term mapping the shortlist suggested. One of the four was then retired,
-and one family got no rule.
-
-| Family | Outcome | What the profile changed |
-|---|---|---|
-| SIR2_2 (PF13289) | CR-0016, proposed: NAD+ nucleosidase activity | 204 members also sit in the sirtuin deacylase family and are excluded. Characterized NADases come from five unrelated systems, which is what supports a family-wide term. |
-| zf-CCCH_DUS3L (PF25585) | CR-0017, retired: tRNA-U47 dihydrouridine synthase activity | The zinc finger alone also occurs outside DUS3, so the catalytic domain is required. The shortlisted mRNA term was dropped: it is demonstrated in fission yeast only, and the human study says its own mRNA sites need orthogonal validation. What is left adds 35 annotations, and UniProt's curated rule UR000077057 already picks out most of the same proteins through a PROSITE profile, so the rule was retired. |
-| BphC_D1 (PF22632) | CR-0014, proposed: dioxygenase activity incorporating two atoms of oxygen | 223 members that another signature calls glyoxalase I or methylmalonyl-CoA epimerase are excluded. |
-| WGR (PF05406) | CR-0015, proposed: protein-aspartate and protein-glutamate ADP-ribosyltransferase activity | 40% of WGR proteins have no catalytic domain, most of them bacterial, so the PARP catalytic domain and Eukaryota are required. With that conjunction the rule can be written on InterPro entries just as well, so this one is not Pfam-only after all. |
-| GH16_XgeA (PF26113) | No rule | See below. |
-
-GH16_XgeA was dropped because the reviewed members do not show that the family
-shares one specificity. Nine of the ten carry EC 3.2.1.6: the *Aspergillus
-nidulans* enzyme XgeA on the evidence of a single enzyme screen (PMID:16844780),
-and eight relatives from *Aspergillus* and *Trichophyton* by similarity. The family
-has a median of four members per genome, three in *A. nidulans*. A bacterial
-member with a structure, the *Streptomyces sioyaensis* glucanase UniProtKB:Q9L816,
-was characterized as an endo-1,3-beta-glucanase that prefers 1,3-beta-linked
-glucans (PMID:11932459), which is the laminarinase reaction and not the
-mixed-linkage one. In GO the two activities share no ancestor more specific than
-hydrolase activity, hydrolyzing O-glycosyl compounds, which InterPro2GO already
-gives to 90% of the members. There is no safe term to add.
-
-So of the six shortlisted Pfam-only pairs, two survive as rules that need a Pfam
-condition: CR-0016 and CR-0014. The two WGR pairs survive as a rule that does not
-need Pfam. The DUS3 pair did not survive: its rule now assigns a different, already
-well-covered term, and the GH16 pair has no rule.
-
-**Paralog traps are flagged, not dropped.** 34 headline pairs have reviewed
-members with a different function: the IF-2B family (PF01008) is 91%
-S-methyl-5-thioribose-1-phosphate isomerase by count, and the rest are eIF2B
-subunits. A plain mapping would mis-annotate those, so each needs a restricting
-condition and belongs in a curated rule (`rules/curated`).
-
-**Pfam in the restricting rules we have.** Before the four rules above, none of
-the eleven curated rules used a Pfam condition; they used InterPro, taxon, CDD
-and FunFam conditions. The 35 InterPro entries with a proposed removal or
-narrowing in `projects/INTERPRO/interpro2go.sssom.yaml` mention Pfam only in
-comments. For 17 of those entries a Pfam family is found on between 5% and 95% of
-the reviewed members and could serve as a splitting condition, for example
-PF00069 against PF07714 within the protein kinase domain entry. Whether any of
-them separates right from wrong members is untested; the
-[census](PFAM/HIGH_VALUE_UNIQUE.md) lists them (refreshed 2026-11-25).
-
-Limits: purity is measured on reviewed members only; a Swiss-Prot term may itself
-be electronic; only molecular function is tested; and several headline families
-are regions of a single eukaryotic protein known from a few orthologs. Every row
-is a candidate for curation.
-
 ## Implications for AIGR / GO annotation
 
 - **Do not mine `pfam2go` for extra precision over `interpro2go`.** For
@@ -375,8 +275,6 @@ cd projects/PFAM
 python3 analyze_pfam_go_gaps.py --download   # Part 1: existing pfam2go vs interpro2go
 python3 headroom_analysis.py                 # Part 2: headroom for new mappings
 python3 validate_pfam_reviews.py             # Part 2: validate the hand-curated reviews + refresh index
-python3 high_value_unique.py --download      # Part 3: high-value, unique candidates (queries UniProt)
-python3 pfam_rule_probe.py PF13289 GO:0003953 --download --exclude IPR050134   # Part 3: profile a family before writing a rule
 just validate-pfam-reviews                   # the above + LinkML structural + GO-label validation
 ```
 
@@ -392,11 +290,6 @@ Inputs (cached under `PFAM/data/`, git-ignored; reproducible via `--download`):
 - `go-basic.obo` — current.geneontology.org (GO `is_a`/`part_of` DAG)
 - `Pfam-A.clans.tsv.gz` — Pfam FTP (full family universe + clan + description; fetch
   manually for `headroom_analysis.py`)
-- `ec2go`, and two UniProt REST streams of reviewed entries (Pfam and InterPro
-  cross-references, EC numbers, GO terms with evidence; species) — fetched by
-  `high_value_unique.py --download`. The GO site rejects Python's default client, so
-  that script downloads with `curl`; `analyze_pfam_go_gaps.py --download` currently
-  fails for the same reason and its inputs can be fetched the same way.
 
 Outputs (committed):
 
@@ -406,9 +299,6 @@ Outputs (committed):
   5 proposed, 4 rejected-on-verification), schema
   [`pfam_entry_review.yaml`](../../src/ai_gene_review/schema/pfam_entry_review.yaml);
   index in [`PROPOSED_MAPPINGS.md`](PFAM/PROPOSED_MAPPINGS.md), validated by `validate_pfam_reviews.py`
-- [`HIGH_VALUE_UNIQUE.md`](PFAM/HIGH_VALUE_UNIQUE.md) — Part 3 summary (auto-generated)
-- `PFAM/high_value_unique_candidates.yaml` — Part 3 open candidates, ranked, with
-  counter-examples, supplying entries and UniProt counts
 - `PFAM/pfam_go_precision_gaps.tsv` — Part 1 non-SAME classified assertions
 - `PFAM/unintegrated_pfam_with_go.tsv` — pfam2go terms for unintegrated families
 - `PFAM/lumped_entries_headroom.tsv` — multi-Pfam GO-bearing entries, ranked
