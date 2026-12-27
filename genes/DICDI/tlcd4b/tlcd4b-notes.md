@@ -17,36 +17,18 @@ Relevant InterPro signatures:
 - IPR050846: TLC domain-containing (family-level)
 - PANTHER: PTHR13439 (CT120 protein family)
 
-## TLC Domain Family - Literature Review
+## Assays and limits of transfer
 
-The TLC domain was originally identified as a shared module across three functionally diverse protein families: TRAM (translocating chain-associated membrane protein), LAG1/ceramide synthases, and CLN8 (mutated in neuronal ceroid lipofuscinosis). [PMID:12151215 Winter & Ponting 2002, "A family of membrane-associated proteins related to yeast Lag1p and mammalian TRAM has been identified. The family includes the protein product of CLN8, a gene mutated in progressive epilepsy with mental retardation."]
+Sheokand and colleagues expressed TLCD1 in Flp-In T-REx 293 cells and identified acyltransferase activities for TLCD1 and human CLN8. [PMID:39970228 "Flp-In T-REx 293 cells with inducible expression of TLCD1 WT or mutant variants were seeded in 15-cm plates in a standard culture medium (for a typical purification, 10 plates were used)."] [PMID:39970228 "We demonstrate that TLCD1 is an evolutionarily conserved lysophosphatidylethanolamine acyltransferase, which regulates cellular phospholipid composition and generates previously undescribed fatty acid and thiamine (vitamin B1) esters as its secondary products."] [PMID:39970228 "Furthermore, we establish that human TLCD protein CLN8, mutations of which cause fatal neurodegenerative Batten disease, is a lysophosphatidylglycerol acyltransferase."] The tested proteins do not establish an acyltransferase reaction or a phospholipid metabolic process for Dictyostelium Q550S9.
 
-In humans, 16 genes encode TLC domain-containing proteins. Six of these are ceramide synthases (CerS1-6), which catalyze the N-acylation of sphinganine using fatty acyl-CoA substrates. Their acyl chain specificity is determined within a 150-residue region of the TLC domain [PMID:22144673 Tidhar et al. 2012, "a minimal region of 150 residues is sufficient for retaining CerS specificity"]. Three encode TRAM proteins involved in ER protein translocation; TRAMs also bind ceramide [PMID:34793833 Deng et al. 2021, "translocating chain-associated membrane protein 2 (TRAM2)...and TRAM1, a homolog of TRAM2, interacted with molecules derived from pac-C-Cer"].
+The TMEM56 study provides a closer functional comparison. HEK293T cells with different expression levels showed changes in hexosylceramides. [PMID:42087192 "Based on the assumption that TMEM56 participates in lipid metabolism as other TLC domain-containing proteins do, we analyzed lipid profiles of HEK293T cells with different TMEM56 expression levels."] [PMID:42087192 "This migratory phenotype correlated with changes in lipid composition: TMEM56 overexpression increased levels of hexosylated ceramides (HexCer), particularly C20-HexCer species, whereas knockdown reduced them."] An interaction with CerS2 leaves open a regulatory mechanism. [PMID:42087192 "Co-immunoprecipitation assays indicate that TMEM56 physically interacts with ceramide synthase 2 (CerS2), suggesting a role in lipid signaling pathways."]
 
-Critically, a 2025 study demonstrated that the remaining TLCD family members (TLCD1, TLCD2, CLN8, etc.) are phospholipid-remodeling acyltransferases, not ceramidases or ceramide synthases [PMID:39970228 Sheokand et al. 2025, "poorly understood TRAM-LAG1-CLN8 domain (TLCD)-containing proteins are phospholipid remodeling enzymes"]. Specifically, TLCD1 is a lysophosphatidylethanolamine acyltransferase, and CLN8 is a lysophosphatidylglycerol acyltransferase catalyzing bis(monoacylglycero)phosphate biosynthesis.
+## Compartment evidence
 
-In fission yeast (S. pombe), the CerS homolog Tlc4 was shown to function through non-catalytic activity in maintaining nuclear envelope integrity via Golgi translocation [PMID:37078207 Hirano et al. 2023, "Tlc4 possesses a TRAM/LAG1/CLN8 domain that is conserved in CerS proteins and functions through its non-catalytic activity"].
+Fission yeast Tlc4 occurs in several compartments. [PMID:37078207 "Here, we found that the ceramide synthase (CerS) homolog in the fission yeast Schizosaccharomyces pombe Tlc4 (SPAC17A2.02c) suppressed NE defects in cells lacking the NE proteins Lem2 and Bqt4."] [PMID:37078207 "Tlc4 was localized at the NE and endoplasmic reticulum, similar to CerS proteins, and also showed unique additional localization at the cis- and medial-Golgi cisternae."] Mammalian TMEM56 gave a stronger native Golgi signal than ER signal. Tagged constructs likewise localized to the Golgi in HEK293T cells. [PMID:42087192 "Strong TMEM56 bands were found in the Golgi fraction and a weaker signal in ER and mitochondrial fractions (Fig. 3b)."] [PMID:42087192 "Representative confocal immunofluorescence images of HEK293T cells constitutively expressing C-terminal Flag or GFP-tagged TMEM56."] [PMID:42087192 "In line with our western blot results on subcellular fractions, TMEM56 localization in the Golgi apparatus was confirmed for both Flag- and GFP-tagged proteins (Fig. 3c)."] Neither study identifies the site of action of amoebal tlcd4b.
 
-## TLCD4 Subfamily
+## Dictyostelium evidence
 
-TLCD4 (formerly TMEM56) belongs to the TLCD4 family within the broader TLC superfamily. The human TLCD4 paralog is predicted to be involved in lipid homeostasis, with localization to the ER and membranes. An important paralog is TLCD3A (a ceramide synthase). However, TLCD4 falls in the non-CerS branch of the TLC family -- it does NOT contain the Lag1p motif that defines ceramide synthases.
+A Europe PMC search on 2026-12-27 for Dictyostelium combined with tlcd4b, tmem56b, DDB_G0277029 or Q550S9 returned no records. The two genome publications linked to Q550S9 describe sequencing and provide no gene-specific functional assay. The accessions are listed in the reviewed Q550S9 record. [PMID:12097910 "Here we report the sequence of the largest, chromosome 2, which at 8 megabases (Mb) represents about 25% of the genome."] [PMID:15875012 "Here we describe the genome of the best-studied member of this group, Dictyostelium discoideum."] The organism has an experimentally characterized IPC synthase, DdIPCS1. [PMID:39286488 "The IPC synthase, DdIPCS1, shares multiple sequence motifs with yeast IPC and human sphingomyelin synthases and localizes to the Golgi apparatus as well as the contractile vacuole of D. discoideum."]
 
-Given the 2025 findings (PMID:39970228) that non-CerS TLCD proteins are phospholipid acyltransferases, TLCD4 likely functions as a lysophospholipid acyltransferase involved in membrane phospholipid remodeling, rather than as a ceramidase or ceramide synthase.
-
-## D. discoideum Sphingolipid Biology Context
-
-D. discoideum produces phosphoinositol-containing sphingolipids with predominantly phytoceramide backbones, analogous to plants and fungi rather than mammals [PMID:39286488 Listian et al. 2024, "produces phosphoinositol-containing sphingolipids with predominantly phytoceramide backbones"]. An IPC synthase (IPCS1) was identified in D. discoideum that localizes to the Golgi and contractile vacuole. While sphingolipid metabolism is active in D. discoideum, there is no direct evidence linking tlcd4b specifically to ceramide metabolism.
-
-## Genomic Context
-
-The gene was identified through the D. discoideum genome sequencing projects [PMID:12097910 Gloeckner et al. 2002; PMID:15875012 Eichinger et al. 2005] and is located on chromosome 2. No experimental studies have been published specifically on D. discoideum tlcd4b.
-
-## Key Conclusions
-
-1. tlcd4b is an uncharacterized TLC domain protein in D. discoideum
-2. Based on the most current understanding of the TLC family (PMID:39970228), non-CerS TLCD proteins are phospholipid acyltransferases, not ceramidases
-3. The IBA annotation for lipid homeostasis (GO:0055088) is reasonable as a broad descriptor
-4. The IBA annotation for ER localization (GO:0005783) is consistent with known TLCD localizations
-5. The IEA annotation for membrane (GO:0016020) is correct but could be more specific (integral component of membrane)
-6. No experimental molecular function has been established for this specific protein
-7. The claim that TLCD4 proteins are ceramidases (as stated in the BioReason trace) is not supported by current literature
+The BioReason report predicts ceramidase activity. The existing OpenScientist assessment found no direct test of Q550S9. Both ceramide hydrolysis and lysophospholipid acyl transfer remain unassigned. The PAINT tree supports the broad lipid-homeostasis process at PTN001412312. PTN000335242 supports a possible ER pool. The four localization seeds occupy a different branch from the target (see tlcd4b-phylo.yaml).
