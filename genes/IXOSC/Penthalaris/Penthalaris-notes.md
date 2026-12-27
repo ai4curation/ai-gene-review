@@ -40,3 +40,20 @@
   the factor X/factor Xa exosite and indirectly inhibits the FVIIa/tissue factor
   serine protease complex; it does not inhibit the amidolytic activity of
   factor Xa, thrombin, trypsin or elastase.
+
+## 2026-12-15 — Tick and host process attribution
+
+The proposed IDA row and the core function now use GO:0035821, modulation
+of process of another organism. Penthalaris comes from the tick's salivary
+gland and suppresses factor X activation in the host coagulation pathway.
+The paper measured factor Xa generation and describes a role in successful
+blood feeding as a hypothesis. [Francischetti et al., 2004](https://pubmed.ncbi.nlm.nih.gov/15116248/)
+
+GO:1900047 describes the reduction in hemostasis. GO:0035821 places the
+regulated process in another organism, in this case the vertebrate host.
+The Penthalaris connection in the Ixodes module records the specific host
+reaction and the direction of regulation. On 2026-12-15, QuickGO listed a
+Vertebrata-only constraint for GO:2000264,
+negative regulation of blood coagulation, extrinsic pathway.
+[Ixodes module](../../../modules/ixodes_salivary_tissue_factor_pathway_inhibition.yaml)
+and [QuickGO constraint record](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:2000264/constraints).

@@ -450,9 +450,12 @@ def _comparable(ann_1: Dict[str, Any], ann_2: Dict[str, Any]) -> bool:
 #: located in a part means located in the whole, but not active there, and an
 #: activity contributed to a complex is not one the gene enables alone. A
 #: molecular function part_of a process puts the gene in that process.
+#: ``colocalizes_with`` is the weakest CC qualifier (the schema: "Weaker than
+#: located_in or part_of"), so every positive CC qualifier entails it.
 _QUALIFIER_ENTAILS: Dict[str, FrozenSet[str]] = {
-    "is_active_in": frozenset({"located_in"}),
-    "part_of": frozenset({"located_in"}),
+    "located_in": frozenset({"colocalizes_with"}),
+    "is_active_in": frozenset({"located_in", "colocalizes_with"}),
+    "part_of": frozenset({"located_in", "colocalizes_with"}),
     "enables": frozenset({"involved_in", "acts_upstream_of_or_within"}),
     "contributes_to": frozenset({"involved_in", "acts_upstream_of_or_within"}),
     "involved_in": frozenset({"acts_upstream_of_or_within"}),

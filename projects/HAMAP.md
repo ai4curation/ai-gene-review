@@ -51,14 +51,13 @@ the rule combine:
 | Unconditional location | `SUBCELLULAR LOCATION: Cell membrane; Single-pass membrane protein`, outside any `case` | every member is placed in the membrane |
 | Transmembrane trigger | `DR General; Transmembrane; ...; trigger=yes` | a transmembrane segment is predicted on every member and written as a feature |
 
-The gene review of `METTH/mtrA2` (O27134), in PR #7088, shows the result: a 183-residue protein
+The gene review of `METTH/mtrA2` (O27134) shows the result: a 183-residue protein
 aligned only to the soluble cobamide domain of the operon subunit, with no
 counterpart to its C-terminal anchor, is given a transmembrane segment at
 residues 102-118 (mean Kyte-Doolittle hydropathy 0.49, with charged residues),
 the Na+-coupled reaction and complex membership (the review's bioinformatics
-RESULTS.md, in the same PR). It will be added to the
-[ARCHAEA error catalogue](ARCHAEA/annotation-patterns.md) in a status update
-once that PR merges.
+RESULTS.md). It is pattern 25 in the
+[ARCHAEA error catalogue](ARCHAEA/annotation-patterns.md).
 
 ## Scan of all HAMAP rules
 
@@ -112,7 +111,7 @@ location. Plan item 2 extends the check to location-only cases.
 
 | Rule | UniRule | Review | Verdict |
 |---|---|---|---|
-| MF_01093 MtrA | UR000100608 | pending: `rules/unirule/UR000100608` is in PR #7088 | MODIFY: 22 of 219 annotated proteins are soluble homologues that receive the anchored subunit's statements; wrap those in `case <Length>215>` |
+| MF_01093 MtrA | UR000100608 | [rules/unirule/UR000100608](../rules/unirule/UR000100608/UR000100608-review.yaml) | MODIFY: 22 of 219 annotated proteins are soluble homologues that receive the anchored subunit's statements; wrap those in `case <Length>215>` |
 | MF_01501 MtrH | UR000038407 | [rules/unirule/UR000038407](../rules/unirule/UR000038407/UR000038407-review.yaml) | MODIFY: conditions sound, activity consequents describe the complex |
 
 MF_01501 is the complex-activity case (pattern 16 in the ARCHAEA catalogue).
@@ -123,9 +122,10 @@ only the first half-reaction (methyl transfer from methyl-H4MPT to the MtrA
 cobamide, PMID:10338124), yet the rule gives it the whole Na+-translocating
 reaction (RHEA:53492) and exports GO:0030269, which is_a sodium ion
 transmembrane transporter activity, so GO's logical inference adds sodium
-transmembrane transport to a soluble subunit. The review proposes exporting
-the parent GO:0042086 instead (or GO:0030269 as contributes_to) and asking
-Rhea for the half-reaction.
+transmembrane transport to a soluble subunit. The review asks HAMAP to replace
+that line with two: enables GO:0042086 for MtrH's own half-reaction, and
+contributes_to GO:0030269 for the complex, which is how P80187 is already
+curated. It also asks Rhea for the half-reaction.
 
 Copying the complex reaction onto every subunit rule is HAMAP's usual
 convention for ion-translocating complexes, not a one-off

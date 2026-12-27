@@ -15,3 +15,19 @@
 ## Mechanosensation scope
 
 Alpha5-beta1 is a force-bearing extracellular-matrix receptor at focal adhesions, not a direct mechanosensitive ion channel. The reviewed evidence supports alpha5beta1 as a matrix-binding receptor and integrin signaling initiator upstream of focal-adhesion force coupling; it does not support `GO:0008381` mechanosensitive ion channel activity or direct sensory `detection of mechanical stimulus` BP terms.
+
+## Force across the α5β1–fibronectin bond
+
+Kong et al. clamped individual receptor–ligand bonds with an atomic force
+microscope. Increasing load prolonged their lifetimes in the 10–30 pN range.
+Both the recombinant receptor and membrane-derived α5β1 in supported bilayers
+showed this behavior. This measures the lifetime of an existing bond under a
+defined load. [Kong et al., PMID:19564406](https://pubmed.ncbi.nlm.nih.gov/19564406/)
+
+Friedland et al. linked myosin-II tension to engagement of the fibronectin
+synergy site and FAK phosphorylation. Seong et al. measured FAK activity in
+adherent cells and found that the ligand determined the tension requirement.
+FAK activation during α5β1 adhesion to fibronectin depended on tension, while
+collagen I engagement by α2β1 could activate FAK without it. The module uses these cell experiments
+for the kinase step and the force-clamp data for the physical bond.
+[Friedland et al., PMID:19179533](https://pubmed.ncbi.nlm.nih.gov/19179533/) · [Seong et al., PMID:24222685](https://pubmed.ncbi.nlm.nih.gov/24222685/) · [Integrin–FAK/SRC module](../../../modules/integrin_fak_src_signaling.yaml)

@@ -70,6 +70,14 @@
 6. UNDECIDED: positive regulation of non-canonical NF-kappaB (PMID:15059845): the abstract shows only
    canonical readouts and the full text was not available.
 
+## 2026-12-12 small-GTPase BP cleanup
+
+- Marked the propagated `GO:0032489` / `GO:0035022` rows from PMID:12609829 over-annotated because
+  the existing kept `GO:0045807 positive regulation of endocytosis` row already preserves the concrete
+  outside-branch process. The source names Cdc42 and Rac activation as the intermediate by which
+  CCL19/CCR7 ligands induce rapid FITC-dextran uptake in mature dendritic cells, without resolving a
+  narrower pinocytosis or macropinocytosis route.
+
 ## Follow-ups (out of scope for this slice)
 
 - CCL21 and CCR7 gene reviews; CCL21 likely needs lymphocyte chemotaxis and GO:0038120.

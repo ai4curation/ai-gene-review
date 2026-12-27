@@ -99,6 +99,7 @@ DEFAULT_GLOBS = (
     "genes/*/*/*-predictions-review.yaml",
     "genes/*/*/*-regulatory-evidence.yaml",
     "issues/*/*/issue.yaml",
+    "src/ai_gene_review/data/imodulon_assays/*.yaml",
 )
 
 #: Directories excluded from the default scope: frozen experiment snapshots whose

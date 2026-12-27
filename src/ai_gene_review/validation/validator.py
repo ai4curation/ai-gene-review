@@ -51,6 +51,10 @@ from ai_gene_review.validation.protein_binding_policy import (
     check_protein_binding_policy,
 )
 from ai_gene_review.validation.cytoplasm_policy import check_cytoplasm_policy
+from ai_gene_review.validation.viral_host_terms import (
+    check_viral_host_terms,
+    go_viral_lookup,
+)
 from ai_gene_review.validation.validation_report import (
     ValidationReport,
     ValidationSeverity,
@@ -201,9 +205,8 @@ def validate_reference_finding_supporting_text(
             # used to soften this made an unverified quote indistinguishable from a
             # verified one, which is the only thing this check exists to tell apart.
             #
-            # full_text_unavailable remains meaningful as *metadata* about the cached
-            # record, but it no longer excuses a mismatch -- declaring that you cannot
-            # check a quote is not the same as checking it.
+            # Findings carry no full_text_request: declaring that you cannot check a
+            # quote is not the same as checking it.
             severity = ValidationSeverity.ERROR
             if is_unfetchable(message):
                 prefix = "Finding supporting text could not be checked"
@@ -554,6 +557,9 @@ def check_best_practices_rules(
     )
     if check_ontology and yaml_file is not None:
         check_ec_class_consistency(data, report, Path(yaml_file), go_term_ecs())
+        # GO restricts intracellular terms to cellular organisms; a viral protein's
+        # location is stated with the host-cell terms (projects/CYTOPLASM.md).
+        check_viral_host_terms(data, report, Path(yaml_file), go_viral_lookup())
     if has_paint_losses(data):
         from ai_gene_review.validation.module_validator import load_paint_index
 

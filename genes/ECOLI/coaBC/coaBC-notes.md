@@ -1,0 +1,9 @@
+# coaBC (P0ABQ0, E. coli K-12) curation notes
+
+## 2026-12-14 PANTHER 19.0 IBA phylogenetic audit
+
+- Generated `coaBC-phylo.yaml` (`PTHR14359:SF6`, leaf `PTN001024020`, 406 aa).
+- Audited all 4 GOA `IBA` rows at LUCA speciation root `PTN000372091` (5 steps, 0 duplications, path length 1.042) and aligned `propagation_review` with `interpro/panther/PTHR14359/PTHR14359-review.yaml`:
+  - `GO:0004633` (`phosphopantothenoylcysteine decarboxylase activity`, `ACCEPT`, `NO_FAILURE_CORE`) and `GO:0015937` (`coenzyme A biosynthetic process`, `ACCEPT`, `NO_FAILURE_CORE`): both self-seeded by *E. coli* `CoaBC` (`UniProtKB:P0ABQ0`, `SUPPORTS_TRANSFER`) alongside bacterial 1:1 ortholog *M. tuberculosis* `CoaBC` (`UniProtKB:P9WNZ1`, joining at Eubacteria `PTN000372178`, 44.0% identity over 216 aligned columns of the CoaC domain) and eukaryotic `PPCDC` / `HAL3` / `CAB3` seeds (`PMID:10922366` ["We demonstrate that the N-terminal domain of the Escherichia coli Dfp protein catalyzes the decarboxylation of"], `PMID:21551303` ["the essentiality of coaBC, a single gene encoding a bifunctional protein catalyzing two consecutive steps in the CoA pathway converting 4'-phosphopantothenate to 4'-phosphopantetheine, was confirmed in Escherichia coli"]).
+  - `GO:0010181` (`FMN binding`, `KEEP_AS_NON_CORE`, `NO_FAILURE_NON_CORE`): `SOUND` / `FAMILY_WIDE` in `PTHR14359-review.yaml`, self-seeded by `UniProtKB:P0ABQ0` (`SUPPORTS_TRANSFER`, `PMID:2999089` ["The purified protein contained 1 mol of flavin mononucleotide per mol of polypeptide."]) alongside rice `HAL3` (`UniProtKB:Q69K55`) and human `PPCDC` (`UniProtKB:Q96CD2`).
+  - `GO:0071513` (`phosphopantothenoylcysteine decarboxylase complex`, `ACCEPT`, `NO_FAILURE_CORE`): seeded by 5 eukaryotic orthologs in `PTN000372094` (nearest human `PPCDC` `UniProtKB:Q96CD2`, 32.0% identity over 172 aligned columns).

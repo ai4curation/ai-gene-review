@@ -36,9 +36,17 @@
 # The hourly schedule is a policy check, not an agent, so it is listed as exempt
 # in .github/cron-profiles.yaml and `just cron-profile off` does not disable it.
 #
-# The pr-text job has no concurrency group on purpose: an `edited` event keeps
-# the head SHA, so a cancelled run would sit on the current head and the
-# auto-merge controller counts CANCELLED as failing.
+# Only `synchronize` runs of the pr-text job share a per-PR concurrency group,
+# with cancel-in-progress: each push makes the previous push's run redundant
+# (the new run checks the same title and body plus the new commit list), and
+# the run it cancels always sits on an older head SHA, never on the current
+# head that the auto-merge controller reads. (That assumes Actions creates the
+# runs in push order. If two pushes seconds apart were ever inverted, the
+# current head would carry CANCELLED until pr-text is re-run.) `opened`,
+# `edited` and `reopened` runs each get a group of their own and are never
+# cancelled: an `edited`
+# event keeps the head SHA, so a cancelled run would sit on the current head
+# and the auto-merge controller counts CANCELLED as failing.
 #
 # Both jobs run main's copy of the guard, so a PR cannot weaken the guard that
 # judges it. A PR that changes the guard is judged by the old one until merged.
@@ -60,6 +68,11 @@ jobs:
   pr-text:
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
+    concurrency:
+      group: >-
+        upstream-guard-pr-${{ github.event.pull_request.number }}-${{
+        github.event.action == 'synchronize' && 'push' || github.run_id }}
+      cancel-in-progress: ${{ github.event.action == 'synchronize' }}
     steps:
       - uses: actions/checkout@v7
         with:

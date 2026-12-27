@@ -92,3 +92,10 @@ The independently reviewed follow-up passed focused validation (`just validate h
 - Endosome IEA (Ensembl projection GO_REF:0000107 from rat P06686): KEEP_AS_NON_CORE kept, reason extended.
 - Donor traced (QuickGO 2026-11-23): rat Atp1a2 endosome is an RGD IDA from PMID:16893515 (fetched; abstract only). The abstract states endogenous alpha2 is in an endosome fraction of cultured skeletal muscle cells and moves to the plasma membrane on cyclic stretch (PI3K-dependent). Rat UniProt lists only membrane/cell membrane.
 - Kept non-core on deference to a positive donor abstract (recycling pool under a physiological trigger); UNDECIDED (CD247) is the alternative because fraction markers cannot be read and there is no human line. No stage row.
+
+## 2026-12-14 — PANTHER:PTHR43294 family review & COMPLETE upgrade
+
+- Upgraded `ATP1A2-ai-review.yaml` from `DRAFT` to `COMPLETE` as part of the `PANTHER:PTHR43294` human paralog family review (`PTHR43294:SF6`, leaf `PTN002535074`).
+- Regenerated `ATP1A2-phylo.yaml` with PANTHER 19.0 `residue_sites` projections and recorded `propagation_review` (`root_cause: NO_FAILURE_CORE`) with four MSA-verified `RETAINED` `residue_claims` on `UniProtKB:P50993` v1 (`1020 aa`) anchored to `UniProtKB:P05023` v1: `Glu219` (`216-LTGES-220`), `Asp374` (`374-DKTGTLT-380`), `Asp714` (`712-TGDGVND-718`), and TM5 `Ser779` (`776-TLTSNIPEI-784`, paired with TM6 `Asp808` in `806-CIDLGTD-812`) supporting electrogenic `3 Na+ : 2 K+` exchange (`GO:0005391`).
+- Added verbatim `supported_by` excerpts from cached `PMID:18728015`, `PMID:20100892`, `PMID:19751721`, `ATP1A2-phylo.yaml`, and `PTHR43294-bioinformatics/RESULTS.md` across all `ACCEPT` rows that lacked `supported_by`, resolving all validation warnings to zero.
+- Fetched and audited `ATP1A2-deep-research-affinage.md` (`correctness: MINOR_ISSUES`), recording three `AFFINAGE` `source_defects`: omission of obligate beta subunits (notably astrocytic `ATP1B2`/`HGNC:805`) from `partners`, attribution of pre-vertebrate *C. elegans* `eat-6` (`PTHR43294:SF13`) as a specific `ATP1A2` homolog in `dated_findings`, and generic GO slim `GO:0005215` grounding instead of `GO:0005391`.

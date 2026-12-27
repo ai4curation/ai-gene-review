@@ -35,6 +35,16 @@ The first four reviews and their results are tracked in the
   source through the shared reference validator. A `source_url` records access provenance;
   it does not waive a missing quotation. When only an abstract is cached, quote that
   abstract and record inaccessible figure/full-text details in the notes.
+- If the primary full text is independently accessible while its protected cache
+  remains abstract-only, a verified short primary quotation may be preserved in a
+  declared local source-analysis file. Set `reference_id` to that file,
+  `primary_reference_id` to the paper's PMID/DOI, and `source_url` to the primary
+  text. Both references must be declared in the gene review. LinkML requires the
+  primary pointer and URL even for standalone evidence snippets; the semantic
+  validator checks declarations and the exact local quotation. This does not
+  license citing provider synthesis as experimental evidence or certify that a
+  local excerpt reproduces the primary paper: manual source checking remains
+  necessary. These are two locations for one paper, not independent evidence.
 - `pathway_context` records how transcriptional control regulates a pathway. An optional
   GO `process` identifies the process being regulated, **not an involved_in annotation**
   on the regulator. A name and mechanism suffice when a suitable term is unestablished.

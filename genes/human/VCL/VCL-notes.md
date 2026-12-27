@@ -138,3 +138,13 @@ See VCL-ai-review.yaml. Key: protein binding rows converted to talin binding,
 alpha-actinin binding, Arp2/3 complex binding, SH3 domain binding where the
 paper supports it; others removed. NOT actin binding removed; NEW actin filament
 binding. Cadherin binding marked over-annotated (indirect via catenins).
+
+## Vinculin recruitment and actin reinforcement
+
+Del Rio et al. measured binding of the vinculin head to a talin rod fragment
+under load. Ciobanasu et al. tested the contribution of the actin-binding tail
+by comparing full-length human vinculin with the head fragment on talin-coated
+islands. In Figure 5, cables dispersed after head recruitment, whereas actin
+filaments continued to accumulate after full-length vinculin bound. This gives
+separate readouts for recognition of stretched talin and reinforcement of the
+actin attachment. [Vinculin-head binding, PMID:19179532](https://pubmed.ncbi.nlm.nih.gov/19179532/) · [Full-length comparison, PMID:24452080](https://pubmed.ncbi.nlm.nih.gov/24452080/) · [Talin–vinculin module](../../../modules/talin_vinculin_actin_reinforcement.yaml)

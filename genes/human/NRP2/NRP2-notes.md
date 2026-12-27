@@ -84,3 +84,35 @@ Provenance: cached `publications/PMID_*.md` (abstract-only for 9288754, 9331348,
   PMID:9331348). The GO:0016020 TAS row on the same paper is apt and not queried.
 - Protein-binding REMOVE reason corrected: the interactor is mouse VEGF-C
   (P97953-1), not the NRP1 partner list.
+
+## Review rounds 2-3 (PR 7829) revisions, recorded 2026-12-11
+
+These were made in ai4curation/ai-gene-review#7829 but recorded only inside `reason` strings;
+they are written down here, with the queries re-run on 2026-12-11.
+
+- **New GO:0001946 lymphangiogenesis row (ISO from mouse Nrp2, MGI:MGI:1100492).**
+  - *Participation.* NRP2 binds VEGF-C and presents it to VEGFR3 on lymphatic tip cells,
+    doing part of the signalling work of sprouting
+    [PMID:20065093 "Thus, interaction between Nrp2 and VEGFR3 mediates proper lymphatic vessel sprouting in response to VEGF-C."];
+    the loss-of-function phenotype is in
+    [PMID:12361971 "Homozygous Nrp2 mutants show absence or severe reduction of small lymphatic vessels and capillaries during development."].
+  - *Comparator check, by term id.* QuickGO annotation search with goId=GO:0001946 and
+    descendants. The receptor-side genes of the same pathway carry it: human FLT4 (P35916)
+    returns 3 rows, including GO:0001946 by IMP from PMID:19779139.
+  - *Positive control.* The FLT4 query above is the control: it shows the query shape returns
+    rows, so the empty result for mouse Nrp2 (O35375, 0 rows for GO:0001946 or descendants) is
+    a real absence and not a malformed query.
+  - *By-reference query.* QuickGO by reference returns 0 rows for PMID:12361971 and 0 for
+    PMID:20065093, against 8 rows (all FLT4, UniProt) for PMID:19779139. The two Nrp2 papers
+    have not been curated by any group, so the absence on Nrp2 orthologs is uncurated
+    literature rather than a GO convention.
+  - Because mouse Nrp2 has no such row, the ISO has no source annotation to transfer; the row
+    now says it is equally a request to MGI.
+- **HCMV entry (GO:0046718, NEW).** The UniProt statement behind it, curated with the paper
+  [file:human/NRP2/NRP2-uniprot.txt "(Microbial infection) Acts as a receptor for human cytomegalovirus pentamer-dependent entry in epithelial and endothelial cells."]
+  and the paper itself
+  [PMID:30057110 "We identify neuropilin-2 (Nrp2) as the receptor for HCMV-pentamer infection in epithelial/endothelial cells"].
+- **PMID:21245381 rows (GO:0001938, GO:0010595, GO:0019838).** BHF-UCL curated this paper to
+  NRP1 (14 rows) and NRP2 (3 rows) on the same day, 2011-08-25 (QuickGO by reference,
+  2026-12-11). A same-day batch across the family is deliberate practice, so no
+  wrong-reference claim is raised even though the cached abstract is about NRP1.

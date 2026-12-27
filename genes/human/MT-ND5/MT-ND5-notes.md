@@ -25,3 +25,9 @@ retrieved through the PubMed MCP and cached with `just fetch-pmid`.
 m.13513G>A in MT-ND5 is the commonest MT-ND variant in MELAS/Leigh overlap (dismech
 MELAS_Syndrome, PMID:34025555). The dismech node "Complex I structural subunit defect"
 binds GO:0008137 DECREASED, which matches the contributes_to core function.
+
+
+## PANTHER 19.0 IBA phylogenetic audit (2026-12-15)
+- Generated `MT-ND5-phylo.yaml`: `human/MT-ND5` (`PTN002533821`, `PTHR42829:SF2`, 603 aa) sits 24 steps below family-root `PTN000511978` (`SPECIATION` at `LUCA`, 179 leaves in 97 species across `SF2` and `SF1`) across 1 duplication and 1 horizontal-transfer node (`PTN005131320`, path length 4.337), and 19 speciation steps below `PTN000511979` (`SPECIATION` at `Eukaryota` mitochondrial ND5 clade, 83 leaves, 0 duplications, path length 2.92).
+- `GO:0015990` (`electron transport coupled proton transport`, `ACCEPT`, `NO_FAILURE_CORE` at `PTN000511978`): sole resolved seed `UniProtKB:P33607` (`ECOLI NuoL`, ortholog across endosymbiotic horizontal-transfer node `PTN005131320`, joining at Proteobacteria speciation node `PTN000511877`, tree distance 4.069, 30% identity over 565 aligned cols, 94% target coverage). `PTHR42829-review.yaml` notes `PTN000511978` is `UNRESOLVED` for the 6-leaf `SF1` (`DabB`) inorganic-carbon-transporter subfamily, while `GO:0015990` holds across `SF2` including `MT-ND5`.
+- `GO:0045271` (`respiratory chain complex I`, `ACCEPT`, `NO_FAILURE_CORE` at `PTN000511979`): 5/5 seeds resolved across 2/2 branches, including `MT-ND5` itself (`UniProtKB:P03915`, `SELF`), 1:1 orthologs `MGI:MGI:102496` (`MOUSE Mtnd5`, 63% identity over 567 cols, 94% target coverage) and `FB:FBgn0013684` (`DROME ND5`, 34% identity), and orthologs across later duplications `UniProtKB:P03920` (`BOVIN MT-ND5`, 70% identity) and `UniProtKB:P29388` (`ARATH` mitochondrial `ND5`, 34% identity); `PTN000511979` is `SOUND` in `PTHR42829-review.yaml`.

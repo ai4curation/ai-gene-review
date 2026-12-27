@@ -3,8 +3,8 @@
 
 The inventory, local review, and value-loss passes write row-level TSVs. This
 script keeps the next layer reproducible: it turns those rows into the counts
-needed to discuss the three policy shapes in go-ontology#20864 without choosing
-among them.
+for the historical comparison of three options and the draft recommendation
+for go-ontology#20864.
 
 Run from the repository root:
 
@@ -20,7 +20,7 @@ from collections import Counter
 from pathlib import Path
 from typing import Iterable
 
-from review_existing_annotations import FAMILY_ORDER, ROLE_ORDER
+from review_existing_annotations import FAMILY_ORDER, ROLE_ORDER, term_family
 from value_loss import (
     BUCKET_ORDER,
     LIKELY_UNIQUE_BUCKETS,
@@ -318,6 +318,34 @@ def quickgo_term_counts() -> tuple[int, list[dict[str, object]]]:
     return sum(int(row["count"]) for row in out), out
 
 
+def migration_source_counts(term_rows: list[dict[str, object]]) -> dict[str, object]:
+    expected = {row["term_id"]: row["count"] for row in term_rows}
+    mapping_totals = Counter()
+    generic_iea = Counter()
+    generic_compara = 0
+    paint_iba = Counter()
+    for row in read_tsv(OUT / "mapping_sources.tsv"):
+        term = row["term_id"]
+        count = int(row["count"])
+        mapping_totals[term] += count
+        family = term_family(term)
+        if row["evidence_code"] == "IEA" and family != "septation":
+            generic_iea[row["assigned_by"]] += count
+            if row["reference"] == "GO_REF:0000107":
+                generic_compara += count
+        if (row["assigned_by"], row["evidence_code"], row["reference"]) == (
+            "GO_Central", "IBA", "GO_REF:0000033"
+        ):
+            paint_iba["sin" if family == "septation" else "generic"] += count
+    if dict(mapping_totals) != expected:
+        raise ValueError("Mapping-source counts disagree with the exact QuickGO term counts")
+    return {
+        "generic_iea_by_assigner": dict(generic_iea),
+        "generic_ensembl_compara_iea": generic_compara,
+        "paint_iba": dict(paint_iba),
+    }
+
+
 def row_summaries(rows: list[dict[str, str]]) -> list[dict[str, str]]:
     return [{field: row[field] for field in ROW_SUMMARY_FIELDS} for row in rows]
 
@@ -437,6 +465,16 @@ def make_summary() -> dict[str, object]:
         )
 
     quickgo_total_by_evidence, global_evidence_rows = quickgo_evidence_counts()
+    experimental_audit = json.loads((OUT / "experimental_summary.json").read_text())
+    experimental_by_family = experimental_audit["rows_by_family"]
+    experimental_total = next(
+        row["count"] for row in global_evidence_rows if row["evidence_bucket"] == "experimental"
+    )
+    if (
+        experimental_audit["quickgo_downloaded_at"] != inventory_summary["downloaded_at"]
+        or sum(experimental_by_family.values()) != experimental_total
+    ):
+        raise ValueError("Experimental family counts must match the QuickGO evidence snapshot")
     quickgo_total_by_role, global_role_rows = quickgo_role_counts()
     quickgo_total_by_term, global_term_rows = quickgo_term_counts()
     quickgo_total = int(inventory_summary["quickgo_rows"])
@@ -575,6 +613,7 @@ def make_summary() -> dict[str, object]:
         "source_files": [
             "summary.json",
             "local_review_summary.json",
+            "experimental_summary.json",
             "target_terms.tsv",
             "quickgo_counts_by_evidence_bucket.tsv",
             "local_modify_replacements.tsv",
@@ -583,6 +622,7 @@ def make_summary() -> dict[str, object]:
             "local_value_loss_single_term_likely.tsv",
             "quickgo_counts_by_role.tsv",
             "quickgo_counts_by_term.tsv",
+            "mapping_sources.tsv",
         ],
         "global_exact_rows": quickgo_total,
         "global_downloaded_at": inventory_summary["downloaded_at"],
@@ -590,15 +630,21 @@ def make_summary() -> dict[str, object]:
         "global_rows_by_evidence_bucket": global_evidence_rows,
         "global_rows_by_role": global_role_rows,
         "global_rows_by_term": global_term_rows,
+        "migration_sources": migration_source_counts(global_term_rows),
+        "experimental_rows_by_family": experimental_by_family,
         "local_review_actions": local_review_summary["existing_rows_by_action"],
         "local_rows": {
             "reviewed_target_rows": len(all_rows),
+            "new_generic_proposals": sum(row["term_family"] != "septation" for row in new_target_rows),
             "existing_target_rows": len(existing_rows),
             "new_target_proposals": len(new_target_rows),
             "retained_existing_rows": len(retained_rows),
             "high_value_existing_rows": len(high_value_rows),
             "already_covered_or_replaced_rows": len(covered_rows),
             "single_term_likely_downstream_rows": len(single_term_likely_rows),
+            "single_term_likely_generic_rows": sum(
+                row["term_family"] != "septation" for row in single_term_likely_rows
+            ),
         },
         "existing_rows_by_bucket": bucket_counter_rows(existing_rows),
         "existing_rows_by_role": role_rows,
@@ -667,12 +713,7 @@ def render_markdown(summary: dict[str, object]) -> str:
     family_rows_by_name = {row["family"]: row for row in family_rows}
     other_role = next(row for row in role_rows if row["role"] == "other")
     global_other_role = next(row for row in global_role_rows if row["role"] == "other")
-    global_iea = next(
-        row for row in global_evidence_rows if row["evidence_bucket"] == "IEA"
-    )
-    global_experimental = next(
-        row for row in global_evidence_rows if row["evidence_bucket"] == "experimental"
-    )
+    evidence_counts = {row["evidence_bucket"]: row["count"] for row in global_evidence_rows}
     arf_regulation_term = global_terms_by_id["GO:0032012"]
     positive_gap_gdi_count = gap_gdi_signs.get("positive", 0)
 
@@ -716,96 +757,140 @@ def render_markdown(summary: dict[str, object]) -> str:
             "No positive-signed retained GAP/GDI target rows are present."
         )
 
+    sin_terms = [
+        row for row in global_terms_by_id.values() if term_family(row["term_id"]) == "septation"
+    ]
+    sin_rows = sum(row["count"] for row in sin_terms)
+    generic_total = summary["global_exact_rows"] - sin_rows
+    source_counts = summary["migration_sources"]
+    generic_iea = Counter(source_counts["generic_iea_by_assigner"])
+    generic_compara = source_counts["generic_ensembl_compara_iea"]
+    paint_iba = Counter(source_counts["paint_iba"])
+    sin_experimental = summary["experimental_rows_by_family"].get("septation", 0)
+    sin_likely_unique = family_rows_by_name["septation"]["likely_unique_rows"]
+    project_url = "https://github.com/ai4curation/ai-gene-review/blob/main/projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION"
+
     comment = f"""\
-> We have now run a local same-gene value-loss pass for the exact
-> `GO:0007264` target set and the `GO:0051056` regulation descendants. The
-> global direct QuickGO footprint downloaded at {summary["global_downloaded_at"]}
-> was {summary["global_exact_rows"]:,} exact non-NOT rows across
-> {summary["target_term_count"]} target terms; the
-> repo-side reviewed sample now has
-> {local["existing_target_rows"]} existing target rows plus
-> {local["new_target_proposals"]} `NEW` target-branch proposals. In that sample,
-> {option_c["explicit_downstream_replacements"]} existing rows already propose
-> an outside-branch BP replacement and another
-> {option_c["likely_downstream_present"]} have a sign-compatible, likely
-> downstream BP candidate on the same reviewed gene. Those are heuristic
-> triage matches, not guaranteed replacements: {local["single_term_likely_downstream_rows"]}
-> of the {option_c["likely_downstream_present"]} likely-downstream rows rest on
-> exactly one distinct downstream term and should be audited first. Conversely,
-> the {option_c["likely_unique_rows"]} retained rows in likely-unique buckets
-> are inspection leads where same-gene downstream coverage was not obvious, not
-> proof that the small-GTPase term is irreducible. Another
-> {option_c["undecided_rows"]} rows are still `UNDECIDED`;
-> {option_c["not_retained_rows"]} target rows were already judged
-> over-annotated or removable in local review.
-> The global footprint is {global_iea["count"]:,}
-> ({global_iea["share"]}%) IEA and {global_experimental["count"]:,}
-> ({global_experimental["share"]}%) experimental, with
-> {global_other_role["count"]:,} rows ({global_other_role["share"]}%) still
-> role-`other`, so the local role splits below should not be read as the
-> global composition.
+> We recommend obsoleting small GTPase-mediated signal transduction (`GO:0007264`),
+> its regulation (`GO:0051056`), positive regulation (`GO:0051057`) and negative
+> regulation (`GO:0051058`), and the Ras, Rho, Rac, Cdc42, Rab, Ran, Rap, Ral
+> and Arf signaling classes along with their regulation terms where those exist.
+> For Ran, the inventory lists only Ran protein signal transduction (`GO:0031291`).
+> A family-level annotation identifies the switch involved but leaves its downstream
+> process unspecified. The same switch can serve several processes, so we propose
+> no automatic `replaced_by` term for any of these generic classes. [Full list of target terms]({project_url}/target_terms.tsv)
 >
-> A GEF-in-pathway/GAP-as-terminator rule would keep
-> {option_a["gef_retained_rows"]} bucket-retained GEF rows in family switch terms and
-> touch {option_a["gap_gdi_retained_rows"]} retained GAP/GDI rows. All
-> {option_a["gef_retained_modify_rows"]} bucket-retained GEF `MODIFY` rows
-> have {option_a["gef_retained_modify_in_branch_replacements"]} in-branch
-> proposed replacement rows and
-> {option_a["gef_retained_modify_outside_branch_replacements"]} outside-branch
-> proposed replacement rows; the {option_a["gef_retained_modify_likely_downstream_bucket_rows"]}/{option_a["gef_retained_modify_target_refinement_bucket_rows"]}
-> split is the value-loss bucket order, not an outside-branch/in-branch split.
-> That GAP/GDI figure is a triage maximum rather than a direct sign rewrite:
-> Rab/ARF trafficking-cycle rows can complete or recycle a route rather than
-> oppose it, all {option_a["gdi_retained_rows"]} retained GDI rows in this
-> stratum are Rab-cycle rows ({format_gene_list(option_a["retained_gdi_rows"])};
-> target-family split:
-> {format_count_map(option_a["gdi_retained_rows_by_family"])}), and the
-> local role axis is projected from unreviewed `*-goa.tsv` MF rows, with
-> PANTHER/symbol fallbacks, and does not honor local MF review actions. The
-> RhoGDI case, human ARHGDIB/RhoGDI2, is outside this stratum because a
-> `GO:0003924` MF row that its review already `MODIFY`s to `GO:0005094`
-> places {option_a["arhgdib_retained_rho_rows"]} retained Rho rows under
-> `gtpase`; RhoGDI sequestration opposes Rho signaling, so negative
-> regulation of Rho signaling is the right sign. For GAPs/GDIs,
-> {option_a["gap_gdi_covered_rows"]} of those rows already have an explicit or
-> likely same-gene downstream BP candidate, while
-> {option_a["gap_gdi_likely_unique_rows"]} are in the likely-unique buckets,
-> including {option_a["gap_gdi_no_other_bp_rows"]} with no kept or proposed
-> non-target BP on the same gene. By current target-term sign, the retained
-> GAP/GDI rows split into {gap_gdi_signs.get("negative", 0)} negative,
-> {gap_gdi_signs.get("regulation", 0)} unsigned-regulation,
-> {gap_gdi_signs.get("base", 0)} base, and
-> {positive_gap_gdi_count} {plural(positive_gap_gdi_count, "positive row")}.
-> {positive_gap_gdi_sentence}
-> These role calls are
-> provisional: {other_role["current_rows"]} of the {local["existing_target_rows"]}
-> local existing rows are still `other`, the unclassified residual, and
-> {family_rows_by_name["Ran"]["current_rows"]} Ran,
-> {family_rows_by_name["Ral"]["current_rows"]} Ral, and
-> {family_rows_by_name["ARF"]["current_rows"]} ARF local rows were reviewed
-> even though `GO:0032012` alone contributes {arf_regulation_term["count"]:,}
-> exact global rows. The broad
-> alternative is to retain/document the current branch for all switch
-> components; that preserves {option_b["retained_existing_rows"]} retained
-> local rows but also keeps {option_b["already_covered_or_replaced_rows"]} rows
-> that should be inspected for possible same-gene downstream replacement. The
-> third option is to obsolete or discourage the family branch and map rows to
-> specific outputs; our current replacement areas are Ran -> nucleocytoplasmic
-> transport, Rab/ARF
-> -> vesicle/organelle traffic, Rho/Rac/Cdc42/Ral -> cytoskeleton/polarity/
-> adhesion/cytokinesis/traffic outputs, Ras/Rap -> MAPK/TOR/cAMP/adhesion/
-> immune/traffic outputs, and septation initiation signaling -> cytokinesis/SIN
-> output. That option needs manual handling for the {option_c["likely_unique_rows"]}
-> likely-unique rows, especially Ras GEF rows that currently say only that a
-> factor activates Ras in an upstream receptor pathway.
+> Keep named pathways such as TOR signaling when the gene's evidence supports them.
+> For septation initiation signaling (`GO:0031028`), we suggest retaining
+> intracellular signal transduction (`GO:0035556`), a current ancestor, as a
+> candidate parent. Spg1 loss prevents septum formation while mitosis continues.
+> Could GO also capture SIN's role in regulating cytokinesis and retain the
+> regulation terms linked to SIN itself? [Spg1 study](https://pubmed.ncbi.nlm.nih.gov/9203579/)
+>
+> Our QuickGO inventory at {summary["global_downloaded_at"]} found
+> {summary["global_exact_rows"]:,} exact, non-negated annotation rows across
+> {summary["target_term_count"]} terms. Evidence was electronic (IEA) for {evidence_counts["IEA"]:,} rows,
+> phylogenetically inferred (IBA) for {evidence_counts["IBA"]:,}, experimental for
+> {evidence_counts["experimental"]:,}, and from other evidence codes for {evidence_counts["other"]:,}. Of the total, {sin_rows:,} use the {len(sin_terms)} terms for the
+> septation initiation network (SIN) that we would keep, and {generic_total:,} use generic terms.
+> Of the {evidence_counts["experimental"]:,} experimental rows, {evidence_counts["experimental"] - sin_experimental:,}
+> are on generic terms and {sin_experimental:,} are on SIN terms. The former need
+> individual assessment for migration. The global role classification left
+> {global_other_role["share"]}% of rows in the residual `other` category. [Inventory]({project_url}/summary.md) ·
+> [Experimental audit]({project_url}/experimental_summary.md)
+>
+> Of the {generic_total:,} generic rows, InterPro2GO assigned {generic_iea["InterPro"]:,}
+> ({pct(generic_iea["InterPro"], generic_total)}%), PANTHER TreeGrafter assigned {generic_iea["TreeGrafter"]:,}
+> ({pct(generic_iea["TreeGrafter"], generic_total)}%), and UniProt electronic methods assigned {generic_iea["UniProt"]:,}
+> ({pct(generic_iea["UniProt"], generic_total)}%). Review the InterPro mappings, TreeGrafter annotations
+> and UniProt rules (UniRule and ARBA) at source. For combined UniProt annotations,
+> the With/From field identifies the contributing methods. [Mapping sources]({project_url}/mapping_sources.tsv) ·
+> [Combined annotation method](https://geneontology.org/GO_REF/0000120.html)
+>
+> Ensembl Compara transferred {generic_compara:,} rows ({pct(generic_compara, generic_total)}%
+> of all generic rows) from source-species annotations to orthologs. Review the
+> source-species annotations first, then regenerate the transfers.
+> [Ensembl Compara transfer method](https://geneontology.org/GO_REF/0000107.html)
+>
+> PAINT accounts for {paint_iba["generic"]:,} IBA rows on generic terms and {paint_iba["sin"]:,} on SIN terms.
+> Which downstream processes can PAINT curators support at the ancestral node,
+> and what should they propagate when the evidence supports only the switch activity?
+> [PAINT node audit]({project_url}/paint_iba.md)
+>
+> In our pre-rework sample of {local["existing_target_rows"]} existing rows,
+> {option_c["explicit_downstream_replacements"]} already proposed a process outside the branch and
+> {option_c["likely_downstream_present"]} had a plausible same-gene process that still needed
+> checking against the row's own evidence. Of these, {local["single_term_likely_downstream_rows"]}
+> had just one candidate. Prioritize the {local["single_term_likely_generic_rows"]} on generic terms
+> for evidence checks. We flagged {option_c["likely_unique_rows"]} for
+> possible loss of information, including {sin_likely_unique} SIN rows. A further
+> {option_c["undecided_rows"]} were undecided and {option_c["not_retained_rows"]} had already been
+> judged over-annotated or removable. Our reviewers also proposed {local["new_generic_proposals"]}
+> new annotations to generic terms. We will withdraw those proposals and retain
+> any specific process their evidence supports. [Same-gene analysis]({project_url}/local_value_loss_analysis.md)
+>
+> In that local sample, the {option_a["gef_retained_modify_rows"]} retained GEF rows
+> marked for modification had {option_a["gef_retained_modify_in_branch_replacements"]}
+> replacements inside the branch and {option_a["gef_retained_modify_outside_branch_replacements"]}
+> outside it. The family-level replacements would themselves be retired.
+> Recheck the original evidence for a specific downstream process. The local role
+> classification uses unreviewed GOA molecular-function annotations, with PANTHER
+> and gene-name fallbacks. It omits subsequent review decisions on those annotations
+> and leaves {other_role["current_rows"]} of {local["existing_target_rows"]} existing rows classified as `other`.
+>
+> For each GEF or GAP, name the GTPase substrate with `has_input` and link the
+> activity to the downstream process with `part_of`. Annotate the supported process
+> directly. Assign the sign of regulation from the effect of losing the regulator
+> on that process. A change in GTP loading alone leaves the downstream sign open.
+> A Rab or Arf regulator can help complete a transport step or recycle the switch
+> for another round.
+>
+> Gap1 limits active Ras1 during mating. PomBase links its Ras1 GAP activity to
+> **positive regulation of mating projection assembly** (`GO:1902917`) and records
+> that process directly from mutant evidence (IMP). The only family-level row for
+> Gap1 in the snapshot is a GO_Central IBA for negative regulation of Ras protein
+> signal transduction. The two signs describe different outcomes. [Gap1 study](https://pubmed.ncbi.nlm.nih.gov/29453312/) ·
+> [PomBase annotations]({project_url}/group_practice_pombase_case_study_terms.tsv)
+>
+> Rga4 acts as a GAP for both Cdc42 and Rho2. We infer that
+> its Cdc42 GAP activity contributes to positive regulation of establishment of
+> bipolar cell polarity (`GO:0061173`) from the Cdc42 study and PomBase's
+> separate mutant-phenotype annotation citing that study. PomBase explicitly links
+> the Rho2 GAP activity to negative regulation of cell integrity MAPK cascade
+> (`GO:1903138`). The same GAP thus promotes one process and restrains the other.
+> [PomBase annotations]({project_url}/group_practice_pombase_case_study_terms.tsv) ·
+> [Cdc42 study](https://pubmed.ncbi.nlm.nih.gov/18328707/) · [Rho2 study](https://pubmed.ncbi.nlm.nih.gov/20164182/)
+>
+> Review each affected annotation against its source before migration. For Ran,
+> look for a nucleocytoplasmic transport step. For Rab or Arf, look for a
+> vesicle trafficking route. Rho, Rac, Cdc42 and Ral evidence can identify
+> cytoskeletal, polarity or trafficking processes. Ras and Rap evidence can
+> identify particular kinase pathways or adhesion processes. Family membership
+> alone cannot select a replacement. [Candidate family mappings]({project_url}/policy_options.md#candidate-family-mappings)
+>
+> Where a paper establishes only a switch or effector interaction, preserve that
+> relationship and leave the downstream process undecided. For individual Rab and
+> Arf GAPs, which transport step can curators identify from the cargo, route or
+> compartment reported in the paper? Which switch–effector relationships need a
+> GO-CAM model to preserve the mechanism?
+>
+> Reactome's *RHO GTPase cycle* groups switches, regulators and effectors into
+> sets. Membership alone supplies no single downstream process for its TAS rows.
+> Which participants have evidence for a specific effector reaction, and which
+> process does the separate *Activation of RAS in B cells* event support?
+> [Reactome projection audit]({project_url}/reactome_tas.md)
 """
 
     lines = [
         "# Small-GTPase Policy Options",
         "",
-        "Generated by `policy_options.py` from the local inventory, review-action, "
-        "and value-loss tables. Counts are consequences of each policy shape, not "
-        "a decision among them.",
+        "Generated by [policy_options.py](policy_options.py) from the inventory, review-action, "
+        "and value-loss tables. To revise the draft comment, edit the generator and rerun it.",
+        "",
+        "The inventory below compares the three options considered before the decision. "
+        "On December 3, 2026, cmungall chose a version of option C that preserves named pathways. "
+        "The draft comment at the end gives the recommendation for GO. "
+        "[Project decision](../SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION.md#decision)",
         "",
         "## Local Count Basis",
         "",
@@ -943,7 +1028,9 @@ def render_markdown(summary: dict[str, object]) -> str:
             "the role axis for policy rewrites."
         ),
         "",
-        "## Option A - GEFs Stay, GAPs/GDIs Become Negative Regulation",
+        "## Options Compared Before the Decision",
+        "",
+        "### Option A - GEFs Stay, GAPs/GDIs Become Negative Regulation",
         "",
         (
             f"This puts {option_a['gef_retained_rows']} bucket-retained GEF rows "
@@ -1066,7 +1153,7 @@ def render_markdown(summary: dict[str, object]) -> str:
             "outside the GEF/GAP/GDI split for a second policy rule."
         ),
         "",
-        "## Option B - Keep Involved-In For All Switch Components",
+        "### Option B - Keep Involved-In For All Switch Components",
         "",
         (
             f"This leaves the branch available for all "
@@ -1082,7 +1169,7 @@ def render_markdown(summary: dict[str, object]) -> str:
             "redundancy review if the current family terms stay available."
         ),
         "",
-        "## Option C - Drop The Branch And Annotate Specific Outputs",
+        "### Option C - Drop The Branch And Annotate Specific Outputs",
         "",
         (
             f"This can use explicit local replacements for "

@@ -106,3 +106,21 @@ class is being drafted in the receptor-kinase inheritance project (open PR).
 - The CREATE history record was restored to its original text (27 rows); the
   27 -> 28 correction lives only in the later EDIT record.
 - Status set to COMPLETE.
+
+## Follow-up revisions (2026-12-11)
+
+Carried from the optional suggestions on ai4curation/ai-gene-review#7826.
+
+- GO:0048013 IEA (GO_REF:0000108, isoform 2): MARK_AS_OVER_ANNOTATED changed to REMOVE. It is
+  a mechanical inter-ontology product of the GO:0005005 IDA row, which this review modifies to
+  ephrin binding, so its source term is retracted. It is scoped to the soluble isoform 2, so it
+  does not contradict the family-level IBA row for the same term, which stays over-annotated.
+- The plasma-membrane IBA reason now names the activity active there: ephrin-A binding by the
+  transmembrane isoforms, inferred from the shared ligand-binding domain.
+- The knowledge-gap boundary now says "in-cell signalling assay", since PMID:34431498 does
+  assay the intracellular region biochemically (ATP binding, effector interactions).
+- Already done in the PR's later rounds, so not changed here: the uncited cancer-overexpression
+  claim is gone from `description`; the ephrin-binding term request cites GO:0019955 cytokine
+  binding as precedent; the shared EPHB6 `RESULTS.md` artifact is flagged above; the ontology
+  commentary and decoy speculation are out of `core_functions` (the decoy question is in
+  `suggested_questions` and the knowledge gap).

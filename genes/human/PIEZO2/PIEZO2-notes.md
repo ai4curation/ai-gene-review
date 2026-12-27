@@ -62,3 +62,24 @@ argued that Piezo channels may be components of the hair-cell MET complex
 plate membranes"]. This is retained as a non-core compartment because mouse
 Piezo2's dominant force-sensing biology remains somatosensory and
 proprioceptive.
+
+## 2026-12-17 — Muscle spindle stretch and proprioception
+
+Woo et al. separated failure to detect stretch from failure to fire. Muscle
+afferent stretch responses fell after Piezo2 loss [PMID:26551544 "a dramatic
+decrease in stretch-sensitive neuronal activity in proprioceptive muscle
+afferents ex vivo"], while depolarizing current still evoked spikes
+[PMID:26551544 "action potentials could be elicited in all WT and Piezo2 cKO
+neurons by current injection"]. Espino et al. isolated a subsequent step in
+mouse spindle afferents. Sensory-neuron Scn1a deletion impaired sustained
+firing [PMID:36278870 "action
+potential failures during static muscle stretch; conversely, afferent
+responses to dynamic vibrations were unaffected."].
+
+In two people with PIEZO2 deficiency, the passive joint movement task directly
+tested proprioception [PMID:27653382 "the PIEZO2-deficient patients identified
+the direction of the movements with 40 to 60% accuracy, a rate no better than
+chance"]. This supports the human GO:0019230 IMP row. The receptor current and
+sustained-firing experiments in the module are mouse experiments.
+
+[Muscle spindle stretch module](../../../modules/piezo2_muscle_spindle_stretch.yaml)

@@ -58,8 +58,23 @@
   Several of these papers are large-scale interactome/proteomics screens (Cell Rep 2014 chromatin AP-MS;
   Nat Struct Mol Biol 2019 GGTase3; Nature 2020 HuRI binary interactome; Cell 2021 BioPlex; Nature 2025
   multimodal cell maps) — the FNTA edge is the retained annotation. These are non-core "protein binding":
-  the partner is informative (structural heterodimer), but GO:0005515 itself is uninformative and should be
-  MARK_AS_OVER_ANNOTATED per policy (never REMOVE an IPI).
+  the partner is informative (structural heterodimer), but GO:0005515 itself is uninformative.
+
+  **Correction (2026-12-12), superseding an earlier note on this line.** This file previously said the five
+  rows "should be MARK_AS_OVER_ANNOTATED per policy (never REMOVE an IPI)". Both halves of that are wrong,
+  and the 2026-12-02 compliance pass correctly reversed them, so the old wording is removed here to stop a
+  later pass reverting the five rows back.
+  `src/ai_gene_review/validation/protein_binding_policy.py` sets
+  `COMPLIANT_ACTIONS = frozenset({"MODIFY", "REMOVE", "UNDECIDED", "PENDING"})` and names
+  `MARK_AS_OVER_ANNOTATED` in `NON_COMPLIANT_REASONS`, i.e. exactly the opposite of what the old note said.
+  "Never REMOVE an IPI" is not a repo rule either: CLAUDE.md makes bare `GO:0005515` the one sanctioned
+  exception to the rule against REMOVE-as-deduplication ("the one sanctioned exception is bare `GO:0005515`
+  protein binding, which the protein-binding policy removes as uninformative"). What the repo does forbid is
+  REMOVE on an *informative* experimental annotation whose full text we have not read — a different claim.
+  REMOVE here is a judgement about the term, not a denial that the FNTA interaction was observed; the
+  interaction is retained on the `GO:0005953` complex rows.
+  (The ClinGen Mendelian project keeps supported generic binding as `KEEP_AS_NON_CORE` and accepts the
+  resulting warning, but PGGT1B is not in that project, so the generic policy applies.)
 - PMID:31209342 (Kuchay et al., GGTase3) is background on the prenylation code; it does NOT report a
   functional PGGT1B assay (it describes a distinct enzyme, GGTase3 = PTAR1:RabGGTB). The FNTA edge is
   IntAct-curated from it.

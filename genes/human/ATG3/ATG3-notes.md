@@ -43,3 +43,13 @@ HORSE/ATG3 (A0A3Q2L0A4) ProtNLM2 benchmark gene. No ProtNLM2 output was consulte
   client, not a subunit; not removed because these are curator IDA calls.
 - Bare protein binding rows removed per policy, except ATG7 rows refined to GO:0044388.
 - Plasma membrane (HPA IF) marked over-annotated.
+
+
+## 2026-12-13 — Batch 47 (`PANTHER:PTHR12866`) family-wide upgrade (`DRAFT` -> `COMPLETE`) and Affinage evaluation
+
+- Upgraded `genes/human/ATG3/ATG3-ai-review.yaml` (`UniProtKB:Q9NT62`, SV 1) from `DRAFT` to `COMPLETE` in coordination with `interpro/panther/PTHR12866/PTHR12866-review.yaml` and five sibling `PTHR12866` gene reviews (`mouse/Atg3`, `DROME/Atg3`, `yeast/ATG3`, `ARATH/ATG3`, `DROME/Atg10`).
+- Generated `ATG3-phylo.yaml` and added `propagation_review.residue_claims` on `GO:0141046` (`IBA` from `PANTHER:PTN000305308`) anchoring both `PANTHER:PTHR12866#atg3_atg10_catalytic_cys` (`Cys264` in `261-VHPCRHA-267`) and `PANTHER:PTHR12866#atg3_allosteric_thr` (`Thr244` adjacent to `Lys243` in `241-VKKTVTI-247`).
+- Deduplicated the repeated `PMID:24186333` quote on `GO:0034274` (`IDA | PMID:24186333`); noted that in an intermediate revision `GO:0016567` and `GO:0006612` had already been updated to the genus `GO:0006501` (`C-terminal protein lipidation`) per `projects/INVOLVED_IN_PRECOMPOSITION.md`.
+- Fetched and audited `ATG3-deep-research-affinage.md` (`https://affinage.wi.mit.edu/api/gene/ATG3`, `faith_pct: 100.0`, `self_evaluation_pairwise: win`):
+  1. Recorded `WRONG_STATEMENT` on `current_model` for `'acetylation at K19/K48 promotes membrane binding [PMID:28327644]'` — `PMID:28327644` studied semisynthetic *Saccharomyces cerevisiae* `Atg3` (`P40344` `Lys19`/`Lys48`), whereas human `Q9NT62` carries `Leu19` (`17-EYLTP-21`) and `His48` (`46-LVHHC-50`).
+  2. Recorded `WRONG_STATEMENT` on `molecular_activity` for assigning `GO:0031386` (`protein tag activity`) to the E2 conjugating enzyme `ATG3` alongside coarse `goslim_generic` terms and unsupported `GO:0005783` (`endoplasmic reticulum`).

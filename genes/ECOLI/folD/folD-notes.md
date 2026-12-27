@@ -47,3 +47,8 @@ Rossmann domain C-terminal). Location: soluble cytosolic.
 Decisions: IDA/IBA/IEA rows for both activities ACCEPT; catalytic activity and
 oxidoreductase activity MODIFY to the specific activities; cytoplasm (ARBA)
 MODIFY to cytosol; homodimerization KEEP_AS_NON_CORE.
+
+
+## 2026-12-13 IBA propagation audit (Batch L)
+- Generated `folD-phylo.yaml` (PANTHER 19.0, `PTHR48099`, LUCA root `PTN000002250`, 389 leaves).
+- Added `propagation_review` across all four `IBA` rows (`GO:0004477`, `GO:0004488`, `GO:0005829`, `GO:0035999` — all `NO_FAILURE_CORE`). Although all five seeds of `GO:0035999` (`folate cycle` / `tetrahydrofolate interconversion`) sit in the mammalian Eumetazoa clade `PTN008294747` (nearest seed mouse `Mthfd2` `MGI:1338850`, 51.8% identity), FolD directly interconverts `5,10-CH2-THF`, `5,10-CH+-THF`, and `10-CHO-THF` in the bacterial one-carbon folate cycle [PMID:25988590].

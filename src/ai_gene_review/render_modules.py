@@ -12,16 +12,9 @@ from urllib.parse import quote
 import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
+from ai_gene_review.render import full_text_badge
 from ai_gene_review.module_qc import collect_module_qc, index_gene_reviews, iter_nodes
-
-
-def as_list(value: Any) -> list[Any]:
-    """Return a value as a list, treating null and missing values as empty."""
-    if value is None:
-        return []
-    if isinstance(value, list):
-        return value
-    return [value]
+from ai_gene_review.yaml_utils import as_list
 
 
 def load_module_yaml(yaml_path: Path) -> dict[str, Any]:
@@ -480,6 +473,7 @@ def _environment(template_path: Path) -> Environment:
     )
     env.filters["enum_label"] = enum_label
     env.filters["descriptor_text"] = descriptor_text
+    env.filters["full_text_badge"] = full_text_badge
     env.globals["anchor_id"] = slugify
     env.globals["as_list"] = as_list
     env.globals["descriptor_text"] = descriptor_text

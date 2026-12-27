@@ -62,3 +62,37 @@
   inter-organism fallback term `GO:0035821` modulation of process of another
   organism can wait for GO consensus on how to handle vector salivary
   anticoagulants.
+
+## Process term and qualifier, 2026-12-15
+
+The proposed IDA row and the core function now use GO:1900047, negative regulation of hemostasis. On 2026-12-15 QuickGO returned the live term record without a `taxonConstraints` field. The same endpoint returned `only_in_taxon Vertebrata` for the previous choice, GO:0030195. This revises the 2026-12-06 term choice above. [GO:1900047 constraints](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:1900047/constraints) · [GO:0030195 constraints](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0030195/constraints)
+
+The tick protein participates directly in regulation through its measured extracellular inhibitor activity. The host supplies the coagulation factors. The qualifier `involved_in` therefore applies to the regulatory process. GO:0035821, modulation of process of another organism, captures the cross-species relationship but leaves the physiological process and direction unspecified. [Ixolaris primary study](https://pubmed.ncbi.nlm.nih.gov/11986214/) · [GO annotation relations](https://geneontology.org/docs/go-annotations/)
+
+## 2026-12-15 — Alignment with the Ixodes anticoagulant module
+
+The proposed IDA rows and the core function now pair GO:0035821 (the affected
+process belongs to another organism) with GO:1900047 (host hemostasis is inhibited).
+The tick supplies Ixolaris and the vertebrate host supplies the coagulation
+factors. Francischetti et al. found that recombinant Ixolaris reduced factor X
+activation and blocked factor Xa generation by endothelial cells expressing
+tissue factor. These assays support the tick protein's role in modulation of
+another organism's process. [Primary study](https://pubmed.ncbi.nlm.nih.gov/11986214/)
+
+Francischetti et al. also found similar inhibitory activity in tick saliva
+fractions and recombinant Ixolaris fractions. The salivary-gland origin and
+these assays support an inferred role during tick feeding. GO:0044003,
+symbiont-mediated perturbation of host process, would ascribe the effect to
+Ixolaris during the tick–host interaction itself. GO:0035821 matches the
+module and the direct observation of a tick protein acting on vertebrate
+factors in vitro. [Francischetti et al., Results](https://doi.org/10.1182/blood-2001-12-0237)
+and [GO:0044003](https://amigo.geneontology.org/amigo/term/GO:0044003).
+
+The Ixolaris connection in the module records which reaction is affected and in
+which direction. It links the tick protein's inhibitory activity to reduced
+initiation of the host extrinsic coagulation pathway.
+[Ixodes anticoagulant module](../../../modules/ixodes_salivary_tissue_factor_pathway_inhibition.yaml)
+
+After the Ixolaris and Penthalaris follow-ups merge, update the module notes
+to reflect the process terms each gene review actually carries. For Ixolaris
+the gene review pairs GO:0035821 and GO:1900047.

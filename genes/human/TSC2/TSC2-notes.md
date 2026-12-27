@@ -15,3 +15,7 @@ Deep research via Falcon with Perplexity fallback was unavailable for this pass,
 - The `protein import into nucleus` and `positive chemotaxis` mouse-propagated rows could not be verified from accessible abstracts, so they remain undecided.
 - Postsynaptic-density rows from PMID:27898073 were marked over-annotated. The paper is a PSD-enriched proteomics study in human anterior cingulate cortex; it does not show TSC2 activity at the PSD.
 - The ParkinsonsUK-UCL `negative regulation of mitophagy` NAS row from PMID:26735435 has the wrong sign and scope: the abstract says EZH2 down-regulates TSC2, activates MTOR, and inhibits autophagy, which points to positive, not negative, autophagy regulation by TSC2.
+
+## Small-GTPase process decision
+
+The GO:0051056 InterPro row left open in PR #7541 is over-annotated under the [local small-GTPase decision](../../../projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION.md#decision). IPR000331 and IPR035974 identify a GAP domain. The substrate and downstream process come from TSC2 experiments. Purified human TSC complex stimulates RHEB GTP hydrolysis. In HEK293A cells, wild-type TSC2 with TSC1 reduced S6K1 Thr389 phosphorylation, and catalytic-helix mutations impaired that effect. The review pairs RHEB with negative regulation of TORC1 signaling on the GAP activity from this study. Its existing GO:1904262 row records the process directly. [Yang et al., Fig. 3k and Supplementary Fig. 1b](https://pubmed.ncbi.nlm.nih.gov/33436626/)

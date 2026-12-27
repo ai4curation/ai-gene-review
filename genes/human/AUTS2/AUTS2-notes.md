@@ -213,3 +213,11 @@ For this task, the explicit instruction is not to remove generic binding solely 
 The three retained rows distinguish PCGF5 association, PCGF5-dependent RNF2 association, and the RNF2 association retained by the tested human variants. They do not assign purified autonomous AUTS2–RNF2 binding or ubiquitin-ligase catalysis to AUTS2. PRC1 membership and the qualified transcription-coactivator contribution remain represented separately from the source-specific interactions. The P300-specific refinements are preserved; their mechanism is not transferred indiscriminately to the RNF2 rows. Four unadjudicated interaction rows remain UNDECIDED.
 
 This addendum adds no primary-source reading, assay verification or quotation. All existing actions, source assertions, products, reference findings and core claims remain unchanged.
+
+## 2026-12-11 UTC - small-GTPase BP cleanup
+
+Applied the owner-approved small-GTPase policy to the retained `GO:0035022`
+row. PMID:25533347 supports mouse AUTS2-dependent Rac1 activation, but the
+family-level Rac signal-transduction class is the bucket being retired; the
+same paper's downstream lamellipodium, actin-cytoskeleton, migration and
+neurite-extension outputs are already retained as contextual AUTS2 processes.
