@@ -123,6 +123,8 @@ def test_caches_are_saved_once_and_before_the_test_suite():
 
 def _run_changed_gene_recipe(tmp_path, paths, fail_validation=False):
     """Execute the real recipe; replace only its external validation commands."""
+    if shutil.which("just") is None:
+        pytest.skip("just is not installed")
     for name in ("justfile", "project.justfile"):
         shutil.copyfile(ROOT / name, tmp_path / name)
     calls = tmp_path / "calls"

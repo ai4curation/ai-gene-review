@@ -1240,8 +1240,9 @@ validate-schema-all:
 
 # Term validation (ontology labels + dynamic enum membership)
 [group('QC')]
+[positional-arguments]
 validate-terms file:
-    {{term_validator}} validate-data {{file}} -s {{schema_path}} -t GeneReview --labels -c {{oak_config}}
+    {{term_validator}} validate-data "$1" -s {{schema_path}} -t GeneReview --labels -c {{oak_config}}
 
 # Term validation for all gene review files
 [group('QC')]
@@ -1255,8 +1256,9 @@ validate-terms-all:
 
 # Reference validation (publication titles + supporting text snippets)
 [group('QC')]
+[positional-arguments]
 validate-references file:
-    {{ref_validator}} validate data {{file}} --schema {{schema_path}} --target-class GeneReview --config {{ref_validator_config}}
+    {{ref_validator}} validate data "$1" --schema {{schema_path}} --target-class GeneReview --config {{ref_validator_config}}
 
 # Schema and source-evidence validation for external prediction review sidecars.
 # Missing publication caches are fetched; unavailable sources fail rather than
@@ -1334,6 +1336,7 @@ validate-references-all:
 warm-references:
     uv run python scripts/warm_reference_cache.py
 
+# Pass one argument per file (quote each path that contains spaces).
 [positional-arguments]
 validate-files +files:
     uv run ai-gene-review validate "$@"
@@ -1598,6 +1601,7 @@ validate-changed *files:
         echo "No existing changed gene-review files to validate."
         exit 0
     fi
+    # Preserve embedded newlines with NUL records (Bash read -d and sort -z).
     unique=()
     while IFS= read -r -d '' review; do
         unique+=("$review")
@@ -1607,7 +1611,8 @@ validate-changed *files:
     rc=0
     uv run ai-gene-review validate --verbose --terms "${existing[@]}" || rc=1
     # PMID references in markdown, once per affected gene directory.
-    # Process substitution (not a pipe) so rc updates stay in this shell.
+    # Each selected path starts with genes/, so removing its last component gives its directory.
+    # Process substitution keeps rc updates in this shell.
     while IFS= read -r -d '' dir; do
         echo "Checking PMID references in $dir ..."
         uv run python src/ai_gene_review/tools/validate_pmid_references.py "$dir" || rc=1
@@ -1965,12 +1970,14 @@ check-missing-goa organism:
 # Example: just backfill-record-sections genes/human/TP53
 #          just backfill-record-sections --dry-run
 #          just backfill-record-sections --fix
+[positional-arguments]
 backfill-record-sections *args:
-    uv run ai-gene-review backfill-record-sections {{args}}
+    uv run ai-gene-review backfill-record-sections "$@"
 
 # Backfill isoform field on existing annotations for a specific gene
+[positional-arguments]
 backfill-isoforms organism gene:
-    uv run ai-gene-review backfill-isoforms genes/{{organism}}/{{gene}}/{{gene}}-ai-review.yaml
+    uv run ai-gene-review backfill-isoforms "genes/$1/$2/$2-ai-review.yaml"
 
 # Backfill isoform field for all genes in an organism
 backfill-isoforms-organism organism:
@@ -2955,6 +2962,8 @@ validate-curated-rules:
 [positional-arguments]
 count-curated-rules *files:
     #!/usr/bin/env bash
+    set -eu
+    # Expand the default glob here. A just positional default passes a literal asterisk.
     if (( $# == 0 )); then set -- rules/curated/CR-*.yaml; fi
     uv run python -m ai_gene_review.curated_rules check "$@" --count
 
