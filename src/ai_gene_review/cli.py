@@ -46,6 +46,7 @@ from aigr_benchmark.cli import benchmark_app
 from ai_gene_review.litscan.cli import litscan_app
 from ai_gene_review.shadow_issues.cli import shadow_issues_app
 from ai_gene_review.sequence_read.cli import sequence_read_app
+from ai_gene_review.alphafold.cli import alphafold_app
 from ai_gene_review.tools.full_text_requests import app as full_text_requests_app
 from ai_gene_review.history_effort.cli import history_effort_app
 
@@ -54,6 +55,7 @@ app.add_typer(litscan_app, name="litscan")
 app.add_typer(benchmark_app, name="benchmark")
 app.add_typer(shadow_issues_app, name="shadow-issues")
 app.add_typer(sequence_read_app, name="sequence-read")
+app.add_typer(alphafold_app, name="alphafold")
 app.add_typer(full_text_requests_app, name="full-text-requests")
 app.add_typer(history_effort_app, name="history-effort")
 
