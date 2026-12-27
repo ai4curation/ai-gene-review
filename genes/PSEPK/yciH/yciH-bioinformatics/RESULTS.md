@@ -28,3 +28,7 @@ InterPro:IPR036877 SUI1 domain superfamily > GO:translational initiation ; GO:00
 ```
 
 To reproduce the alignment counts, download the [P08245](https://rest.uniprot.org/uniprotkb/P08245.txt) and [Q9HUX0](https://rest.uniprot.org/uniprotkb/Q9HUX0.txt) UniProt text records and run `python check_domains.py P08245.txt Q9HUX0.txt` from this directory with Biopython.
+
+The IPR005872 entry describes the scope as archaeal and bacterial. Its description states “The function of non-eukaryotic family members is unclear.” and its GO cross-reference lists GO:0003743. [InterPro IPR005872](https://www.ebi.ac.uk/interpro/entry/InterPro/IPR005872/)
+
+QuickGO defines GO:0001731 as joining the small ribosomal subunit, ternary complex and mRNA. Its taxon constraint is only_in_taxon cellular organisms (NCBITaxon:131567). [QuickGO taxon constraints](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0001731/constraints)
