@@ -26,3 +26,9 @@
   SRF-dependent transcription. The review therefore keeps SRF coactivator,
   actin-monomer binding, nucleus/nucleoplasm and cytosol rows as central, while
   treating smooth-muscle and miRNA transcription as supported contextual outputs.
+
+## Matrix stiffness and the lung fibroblast response
+
+Huang et al. used substrates of adjustable stiffness. In normal human lung fibroblasts, matrix stiffening favored filamentous actin and drove MKL1 into the nucleus. [PMID:22461426 "Normal human lung fibroblasts responded to matrix stiffening with changes in actin dynamics that favor filamentous actin polymerization." "Actin polymerization resulted in nuclear translocation of MKL1, a serum response factor coactivator that plays a central role in regulating the expression of fibrotic genes, including α-SMA, a marker for myofibroblast differentiation."]
+
+The functional rescue used human MKL1 cDNA in mouse Mkl1-null lung fibroblasts. The measured output was alpha-smooth muscle actin expression. This places MRTFA downstream of actin remodeling in this fibroblast response. [PMID:22461426 "Mouse lung fibroblasts deficient in Mkl1 did not respond to matrix stiffening with increased α-SMA expression, whereas ectopic expression of human MKL1 cDNA restored the ability of Mkl1 null lung fibroblasts to express α-SMA."]
