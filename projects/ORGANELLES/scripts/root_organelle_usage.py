@@ -45,8 +45,10 @@ ROOTS = {
     "GO:0005773": "vacuole",
     "GO:0005776": "autophagosome",
 }
-#: Organelles in the first pass (nucleus, series organelles and plastids are deferred).
-FIRST_PASS = ["GO:0005739", "GO:0005783", "GO:0005794", "GO:0005777", "GO:0005764"]
+#: Organelles under the policy (the endosome joined in 2026-11 under rule 11; the
+#: nucleus, the other series organelles and plastids are deferred).
+FIRST_PASS = ["GO:0005739", "GO:0005783", "GO:0005794", "GO:0005777", "GO:0005764",
+              "GO:0005768"]
 
 #: Evidence codes that come from an experiment on the annotated gene itself.
 DIRECT = {"EXP", "IDA", "IPI", "IMP", "IGI", "IEP", "HTP", "HDA", "HMP", "HGI", "HEP"}
@@ -206,7 +208,8 @@ def main() -> None:
         f"({', '.join(sorted(SYNTHESIS))}), for the first-pass organelles. Rows that",
         "were already REMOVEd are left out. *Root only* means the review gives the",
         "gene no sub-compartment of that organelle: these are the strongest",
-        "candidates for a bold MODIFY to a membrane, lumen or matrix term.",
+        "candidates for a NEW membrane, lumen, matrix or (endosome) stage row",
+        "beside the root, which is kept.",
         "",
         "| organelle | synthesis rows | root only | with sub-compartment |",
         "|---|---|---|---|",
