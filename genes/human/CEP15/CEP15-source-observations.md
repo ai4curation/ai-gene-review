@@ -27,7 +27,7 @@ https://www.proteinatlas.org/ENSG00000114405-CEP15/subcellular
 
 ## PANTHER 19.0 reference tree tips
 
-From the PANTHER release tree for PTHR14286, listing each reference leaf identifier and its subfamily. The InterPro inventory also includes proteins outside this tree.
+From the [PANTHER 19.0 reference library](https://data.pantherdb.org/ftp/panther_library/19.0/), tree PTHR14286, listing each reference leaf identifier and its subfamily. The InterPro inventory also includes proteins outside this tree.
 
 ```text
 HUMAN|HGNC=25024|UniProtKB=Q9HBI5	PTHR14286:SF2
