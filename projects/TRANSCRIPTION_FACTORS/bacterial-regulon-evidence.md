@@ -191,7 +191,23 @@ apply the participation and comparator checks before proposing a process term.
 - [x] Repair the membership/weight importer and check all 84 PRECISE321 modules.
 - [x] Review BenR, HexR, PtxS and CbrB GO annotations; capture 12 supported regulatory relationships and pathway context in [validated sidecars](../P_PUTIDA/tf_census/regulatory-evidence.md).
 - [ ] Acquire remaining evidence sources and curate structured experimental relationships.
-- [ ] Complete the remaining five calibration GO reviews: RsmE/PP_3832, CheY, FlgM, KsgA/PP_0401 and XylR; then continue regulatory-system and family batches.
+- [x] Complete all 20 calibration GO reviews, including RsmE/PP_3832, CheY, FlgM, KsgA/PP_0401 and plasmid XylR. Preserve the non-TF and out-of-proteome control classifications.
+- [ ] Continue regulatory-system and family batches beyond the completed calibration set.
+
+## Current merged status — 2026-12-23
+
+All **20 calibration cases** have validated full GO reviews. The census still
+contains **647 candidates**, of which **67** have an accession-matched review file;
+file presence is not validation. [Boundary batch 7](../P_PUTIDA/batches/tf_boundaries_07.md)
+and [calibration batch 8](../P_PUTIDA/batches/tf_calibration_08.md) complete the
+calibration set while retaining the controls' distinct biological roles.
+[Sigma-factor batch 6](../P_PUTIDA/batches/tf_sigma_06.md), covering RpoD, RpoH
+and FliA, merged as [PR #8807](https://github.com/ai4curation/ai-gene-review/pull/8807)
+on 2026-12-19 and is included in the current census. Nitrogen, aromatic and
+carbon batches 9–11 have also merged. See the [project checklist](../P_PUTIDA.md)
+and [census README](../P_PUTIDA/tf_census/README.md) for the reconciled inventory.
+The dated notes below are historical snapshots, including the then-pending PRs
+and counts; they do not describe the current state.
 
 ## Notes
 

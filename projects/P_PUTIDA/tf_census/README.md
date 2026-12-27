@@ -5,7 +5,7 @@ Start with the generated [coverage report](data/coverage.md), the
 [20-case calibration worklist](data/calibration.tsv). The
 [scoped assessments](calibration-review.md) and [importer checks](imodulon/calibration-results.md)
 are complete; [four carbon-utilization re-reviews](../batches/tf_carbon_utilization_01.md) and [four signaling/RNA re-reviews](../batches/tf_signaling_rna_02.md)
-plus [DNA-damage batch 3](../batches/tf_dna_damage_03.md), [unnamed-regulator batch 4](../batches/tf_unnamed_04.md), and [sigma/nucleoid batch 5](../batches/tf_sigma_nucleoid_05.md) now follow that initial pass. These merged batches cover 15 of the 20 calibration cases, with [structured regulatory evidence](regulatory-evidence.md) where supported. The
+plus [DNA-damage batch 3](../batches/tf_dna_damage_03.md), [unnamed-regulator batch 4](../batches/tf_unnamed_04.md), and [sigma/nucleoid batch 5](../batches/tf_sigma_nucleoid_05.md) now follow that initial pass. Together with [boundary batch 7](../batches/tf_boundaries_07.md) and [calibration batch 8](../batches/tf_calibration_08.md), the merged batches cover all 20 calibration cases as of 2026-12-23 (UTC), with [structured regulatory evidence](regulatory-evidence.md) where supported. The controls retain their distinct RNA-regulatory, enzyme, anti-sigma, chemotaxis and plasmid roles; completion does not make them all native KT2440 DNA-binding TFs. The
 [bacterial regulon evidence workstream](../../TRANSCRIPTION_FACTORS/bacterial-regulon-evidence.md)
 sets the biological scope and subsequent curation tasks.
 
@@ -122,6 +122,7 @@ assigned. UniProt function PMIDs are literature leads, not newly assessed eviden
 - Accession joins connect `gacA` to metadata `uvrY` and `cbrB` to an AlgB-named
   record. The scoped assessment supports GacA/CbrB identities with locus-specific
   primary evidence; the original metadata is preserved.
+- The `rsme` collision between Q88G93/PP_3832 and Q88D43/PP_4985 arises from the reviewed PP_3832 symbol `rsmE` used in the Rsm/CsrA literature, while the UniProt metadata assigns `rsmE` to the PP_4985 rRNA methyltransferase and `csrA` to PP_3832. These are different proteins; the census retains both aliases and resolves by accession/locus rather than choosing by name. See [batch 8](../batches/tf_calibration_08.md).
 - The two `fur` aliases and three `csrA` aliases demonstrate why symbols cannot
   uniquely identify proteins. RegPrecise/PRECISE321 locus assignments preserve
   the source's Zur-versus-Fur naming without adjudicating metal specificity.
@@ -136,3 +137,5 @@ Next: complete full GO reviews using the scoped assessments and checked importer
 outputs, and curate structured experimental relationships. CollecTF, PRODORIC, P2TF/P2CS and groovDB
 remain additional sources for later evidence acquisition. This inventory does
 not establish complete biological coverage of KT2440 TFs.
+
+[Sigma-factor batch 6](../batches/tf_sigma_06.md) (RpoD, RpoH and FliA; merged [PR #8807](https://github.com/ai4curation/ai-gene-review/pull/8807)) is also included in this inventory rebuild, separately from the 20-case calibration set.

@@ -1,0 +1,9 @@
+# Human GAPT
+
+Full-length tagged human GAPT was studied in human BJAB cells and assigned to the plasma membrane. [PMID:18559951, “The full length of hGAPT cDNA was cloned into a retroviral vector with a C-terminal Myc tag. Recombinant retroviruses were made and used to transduce the human BJAB cell line to perform biochemical analysis.”] [PMID:18559951, “These data indicated that although GAPT has two membrane-proximal cysteines, GAPT is excluded from lipid rafts and only associated with the plasma membrane.”]
+
+GRB2 co-immunoprecipitated with human GAPT under basal and receptor-stimulated conditions. [PMID:18559951, “BJAB cells expressing Myc-tagged GAPT were stimulated with anti-human IgM F(ab′) 2 before lysis.”] [PMID:18559951, “Although GAPT was not tyrosine-phosphorylated, it was constitutively associated with Grb2, and there was no increase in Grb2 association after stimulation (Fig. 2D) .”] Proline mutagenesis supports the binding interface on GAPT. The authors describe the specific SH3-domain assignment as an inference. [PMID:18559951, “Mutation of GAPT proline residues abolished the association between GAPT and Grb2, indicating that instead of binding to the Grb2 SH2 domain, GAPT likely interacts with the SH3 domains of Grb2 through this proline-rich region.”]
+
+Mouse Gapt disruption enhances B-cell proliferation following BCR ligation, and marginal-zone B cells accumulate with age. [PMID:18559951, “Targeted disruption of the gapt gene in mice affects neither B cell development nor a nitrophenylacetyl-specific antibody response. However, in the absence of GAPT, B cell proliferation after BCR cross-linking is enhanced.”] [PMID:18559951, “In aged GAPT(-/-) mice, the number of marginal zone (MZ) B cells is increased, and other B cell subsets are normal.”]
+
+Curation used the primary paper and its verified full-text excerpts. The external research provider was unavailable.
