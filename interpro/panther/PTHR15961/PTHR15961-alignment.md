@@ -42,6 +42,13 @@ from ai_gene_review.etl.panther_release import PantherRelease
 release = PantherRelease()
 tree = release.tree("PTHR15961")
 alignment = release.alignment("PTHR15961")
+node = "AN13"
+path = []
+while node is not None:
+    path.append((tree.ptn_of[node], tree.nodes[node].taxon))
+    node = tree.nodes[node].parent
+for ptn, taxon in reversed(path):
+    print(ptn, taxon)
 human = alignment["AN13"].upper()
 columns = [i for i, residue in enumerate(human) if residue != "-"]
 for node in tree.leaves_below(tree.root):
