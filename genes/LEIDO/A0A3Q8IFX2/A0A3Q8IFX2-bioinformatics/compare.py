@@ -11,6 +11,14 @@ from Bio import Align, SeqIO
 from Bio.Align import substitution_matrices
 
 
+def protein_aligner():
+    aligner = Align.PairwiseAligner(mode="global")
+    aligner.substitution_matrix = substitution_matrices.load("BLOSUM62")
+    aligner.open_gap_score = -10
+    aligner.extend_gap_score = -0.5
+    return aligner
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("deposit", type=Path)
@@ -20,11 +28,7 @@ def main():
     for protein in proteins:
         print(f"{protein.id}: {len(protein)} aa; N7={protein.seq[:7]}; C7={protein.seq[-7:]}")
 
-    aligner = Align.PairwiseAligner(mode="global")
-    aligner.substitution_matrix = substitution_matrices.load("BLOSUM62")
-    aligner.open_gap_score = -10
-    aligner.extend_gap_score = -0.5
-    alignments = aligner.align(proteins[0].seq, proteins[1].seq)
+    alignments = protein_aligner().align(proteins[0].seq, proteins[1].seq)
     print(f"Optimal global alignments: {len(alignments)}; score: {alignments.score:g}")
     for index, alignment in enumerate(alignments, start=1):
         counts = alignment.counts()

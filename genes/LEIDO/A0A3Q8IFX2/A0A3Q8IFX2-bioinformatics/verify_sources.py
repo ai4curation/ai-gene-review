@@ -1,3 +1,7 @@
+# /// script
+# requires-python = ">=3.10"
+# dependencies = ["biopython==1.85"]
+# ///
 """Check the FASTAs against the ENA CDS and the repository's UniProt flat file."""
 
 import argparse
