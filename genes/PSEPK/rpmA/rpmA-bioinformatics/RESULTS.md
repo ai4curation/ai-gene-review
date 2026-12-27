@@ -50,3 +50,15 @@ A preribosomal complex consisting of 27SA, 27SB, and/or 7S pre-rRNA, 5S rRNA, ri
 ```
 
 E. coli P0A7L8 and KT2440 Q88Q09 have the same first 17 encoded residues: MAHKKAGGSTRNGRDSE. [E. coli reference sequence](https://rest.uniprot.org/uniprotkb/P0A7L8.txt) · [KT2440 reference sequence](https://rest.uniprot.org/uniprotkb/Q88Q09.txt)
+
+## E. coli donor annotation check
+
+QuickGO results for UniProtKB:P0A7L8 on 2026-12-27. The table records annotation provenance. The binding and assembly judgments use the experiments in the cited papers.
+
+| Exact query | Hits | Evidence, reference and assigning group |
+| --- | ---: | --- |
+| [GO:0000049](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=P0A7L8&goId=GO%3A0000049&goUsage=exact&limit=200) | 0 | None |
+| [GO:0043022](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=P0A7L8&goId=GO%3A0043022&goUsage=exact&limit=200) | 2 | IEA GO_REF:0000117 (UniProt), IDA PMID:11673426 (CAFA) |
+| [GO:1902626](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=P0A7L8&goId=GO%3A1902626&goUsage=exact&limit=200) | 2 | IEA GO_REF:0000117 (UniProt), IGI PMID:11673426 (CAFA) |
+
+The [descendant-inclusive tRNA-binding query](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=P0A7L8&goId=GO%3A0000049&goUsage=descendants&limit=200) also returned zero hits. The [reviewed E. coli record](https://www.uniprot.org/uniprotkb/P0A7L8/entry) describes tRNA cross-links in its subunit comment.
