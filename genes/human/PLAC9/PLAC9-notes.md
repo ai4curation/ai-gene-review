@@ -52,4 +52,4 @@ The mouse study connects chronic PLAC9 treatment to hepatic GH responsiveness. G
 
 [PMID:42130086, discussion, “Although these data indicate that PLAC9 is predominantly produced by progenitor and other stromal cells within adipose tissue rather than by mature adipocytes, PLAC9 derived from the adipose SVF is detectable in the circulation of both humans and mice.”]
 
-The human serum assay localizes endogenous PLAC9 to extracellular fluid. On 2026-12-27 QuickGO marked GO:0005615 obsolete as equivalent to GO:0005576, the existing location term. [QuickGO term record](https://www.ebi.ac.uk/QuickGO/term/GO:0005615)
+The human serum assay localizes endogenous PLAC9 to extracellular fluid. QuickGO records the replacement of GO:0005615 by GO:0005576 on 2026-03-06. The term history was checked on 2026-12-27. [QuickGO term history](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO%3A0005615/history)
