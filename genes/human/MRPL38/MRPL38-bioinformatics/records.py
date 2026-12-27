@@ -31,14 +31,7 @@ from xml.etree import ElementTree
 mapping = get(
     "https://current.geneontology.org/ontology/external2go/uniprotkb_sl2go"
 ).text
-for sl in ("SL-0173", "SL-0086", "SL-0243"):
-    print(
-        next(
-            line
-            for line in mapping.splitlines()
-            if line.startswith("UniProtKB-SubCell:" + sl + " ")
-        )
-    )
+print(next(line for line in mapping.splitlines() if line.startswith("UniProtKB-SubCell:SL-0173 ")))
 entry = ElementTree.fromstring(
     get("https://www.proteinatlas.org/ENSG00000204316.xml").content
 )
