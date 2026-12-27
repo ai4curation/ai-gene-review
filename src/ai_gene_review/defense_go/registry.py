@@ -10,7 +10,11 @@ from typing import Any, cast
 
 import yaml
 
-from ai_gene_review.datamodel.gene_review_model import Term
+from ai_gene_review.datamodel.gene_review_model import (
+    EvidenceType,
+    PredictedTermTypeEnum,
+    Term,
+)
 from ai_gene_review.defense_go.models import (
     DefenseFamily,
     DefenseFamilyPrediction,
@@ -37,6 +41,7 @@ class DefenseGoRegistry:
     version: str
     families_by_id: dict[str, DefenseFamily]
     aliases_to_id: dict[str, str]
+    source_path: Path
 
     @property
     def families(self) -> tuple[DefenseFamily, ...]:
@@ -83,6 +88,7 @@ def load_registry(path: Path | None = None) -> DefenseGoRegistry:
         version=version,
         families_by_id=families_by_id,
         aliases_to_id=aliases_to_id,
+        source_path=registry_path,
     )
 
 
@@ -155,10 +161,48 @@ def _load_go_term_mapping(row: Mapping[str, Any]) -> GoTermMapping:
     policy = MappingPolicy(str(row.get("policy", MappingPolicy.AUTOMATIC.value)))
     return GoTermMapping(
         term=term,
+        term_type=_load_term_type(row, term.id),
         relation=str(row.get("relation", "involved_in")),
         policy=policy,
         rationale=str(row.get("rationale", "")),
+        evidence_code=_load_evidence_code(row, term.id, policy),
     )
+
+
+def _load_term_type(row: Mapping[str, Any], term_id: str) -> PredictedTermTypeEnum:
+    """Read the aspect an exported suggestion for this mapping would carry."""
+    raw_term_type = row.get("term_type")
+    if raw_term_type is None:
+        raise ValueError(f"Defense GO registry mapping for {term_id} must declare term_type")
+    try:
+        return PredictedTermTypeEnum(str(raw_term_type))
+    except ValueError as error:
+        permitted = ", ".join(member.value for member in PredictedTermTypeEnum)
+        raise ValueError(
+            f"Defense GO registry mapping for {term_id} has unknown term_type "
+            f"'{raw_term_type}'; expected one of: {permitted}"
+        ) from error
+
+
+def _load_evidence_code(
+    row: Mapping[str, Any], term_id: str, policy: MappingPolicy
+) -> EvidenceType | None:
+    """Read the evidence-code policy for this mapping, requiring it when automatic."""
+    raw_evidence_code = row.get("evidence_code")
+    if raw_evidence_code is None:
+        if policy is MappingPolicy.AUTOMATIC:
+            raise ValueError(
+                f"Defense GO registry mapping for {term_id} is automatic and must "
+                "declare evidence_code"
+            )
+        return None
+    try:
+        return EvidenceType(str(raw_evidence_code))
+    except ValueError as error:
+        raise ValueError(
+            f"Defense GO registry mapping for {term_id} has unknown evidence_code "
+            f"'{raw_evidence_code}'"
+        ) from error
 
 
 def _as_sequence(value: object, path: str) -> tuple[object, ...]:
