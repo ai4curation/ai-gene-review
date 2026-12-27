@@ -79,6 +79,13 @@ just gocam-compartments <model_id>     # location / adjacency leads to check
 just validate-gocam-review gocams/<model_id>/<model_id>-review.yaml
 ```
 
+A review pins the model version it read (`reviewed_version`, written by
+`seed-gocam-review`). After a cache refresh, `just gocam-review-status` lists
+reviews whose model is `OUTDATED` (changed upstream) or `WITHDRAWN`. These are
+warnings, not errors: keep the review. To re-review an outdated model, assess it
+against the current `-src.yaml`, run `just pin-gocam-reviews <model_id> --repin`,
+and add a history record. See `gocams/README.md`.
+
 The point of caching GO-CAMs here is the cross-check: join `gocams/index.tsv` to
 `genes/**/<gene>-ai-review.yaml` on gene product and record a
 `GoCamConsistencyEnum` verdict per activity. `CONFLICT` (the review removed /

@@ -4323,52 +4323,153 @@ def cache_gocams(
         Path,
         typer.Option("--cache-dir", help="Top-level GO-CAM cache directory"),
     ] = Path("gocams"),
-    force: Annotated[
-        bool,
-        typer.Option("--force", "-f", help="Re-fetch models already cached"),
-    ] = False,
-    limit: Annotated[
-        Optional[int],
-        typer.Option("--limit", help="Only fetch the first N models (for testing)"),
-    ] = None,
+    workers: Annotated[
+        int,
+        typer.Option("--workers", help="Parallel downloads"),
+    ] = 8,
     no_index: Annotated[
         bool,
         typer.Option("--no-index", help="Skip rebuilding gocams/index.tsv afterwards"),
     ] = False,
+    max_removals: Annotated[
+        int,
+        typer.Option(
+            "--max-removals",
+            help="Refuse to run (writing nothing) if more cached models would be removed",
+        ),
+    ] = 25,
 ):
-    """Cache all ~2k production GO-CAM models, then rebuild the gene index.
+    """Refresh the GO-CAM cache from upstream, then rebuild the gene index.
 
-    Each model is written to gocams/<id>/<id>-src.yaml. After caching, a
-    gocams/index.tsv mapping gene products to GO-CAM activities is rebuilt
-    (unless --no-index is given).
+    Every model in GO's production list and every model already cached is
+    re-fetched from the live per-model JSON, so edited models are updated.
+    A model is withdrawn only when upstream confirms it deleted or its live
+    state is no longer production; the snapshot is kept when anything in the
+    repository references the model, otherwise removed. A model that cannot
+    be fetched is left as cached and the command exits non-zero.
+    gocams/manifest.tsv records each model's version and status; GO-CAM
+    reviews are compared against it by `gocam-review-status`.
 
     Examples:
         ai-gene-review cache-gocams
-        ai-gene-review cache-gocams --limit 50
     """
-    from ai_gene_review.etl.gocam import (
-        build_gene_index,
-        cache_all_production_models,
-    )
+    from ai_gene_review.etl.gocam import build_gene_index, refresh_gocam_cache
 
-    def progress(done: int, total: int, ok: int, failed: int) -> None:
-        if done % 50 == 0 or done == total:
-            typer.echo(f"  {done}/{total} (ok={ok}, failed={failed})")
+    def progress(done: int, total: int) -> None:
+        if done % 200 == 0 or done == total:
+            typer.echo(f"  {done}/{total}")
 
-    summary = cache_all_production_models(
-        cache_dir=cache_dir, force=force, limit=limit, progress=progress
+    summary = refresh_gocam_cache(
+        cache_dir=cache_dir,
+        workers=workers,
+        max_removals=max_removals,
+        progress=progress,
     )
     typer.echo(
-        f"✓ Cached {summary['ok']}/{summary['total']} GO-CAM models"
-        f" ({summary['failed']} failed)"
+        f"✓ Snapshot {summary.snapshot_date}: {summary.production} production models"
+        f" ({len(summary.added)} added, {len(summary.changed)} changed,"
+        f" {summary.unchanged} unchanged)"
     )
-    for mid, err in summary["failures"][:20]:
-        typer.echo(f"  ✗ {mid}: {err}")
+    typer.echo(
+        f"  withdrawn: {len(summary.withdrawn_kept)} kept as referenced snapshots,"
+        f" {len(summary.withdrawn_removed)} removed"
+    )
+    for mid in summary.withdrawn_kept:
+        typer.echo(f"  ⚠ withdrawn, snapshot kept: {mid}")
 
     if not no_index:
         index = build_gene_index(cache_dir=cache_dir)
         n_rows = len(index.read_text().strip().splitlines()) - 1
         typer.echo(f"✓ Wrote {index} ({n_rows} activity rows)")
+    if summary.failed:
+        typer.echo(f"✗ {len(summary.failed)} models could not be fetched (left as cached):")
+        for mid, err in summary.failed:
+            typer.echo(f"  ✗ {mid}: {err}")
+        raise typer.Exit(1)
+
+
+@app.command()
+def gocam_review_status(
+    reviews: Annotated[
+        Optional[list[str]],
+        typer.Argument(help="Review files or model ids (default: every review)"),
+    ] = None,
+    cache_dir: Annotated[
+        Path,
+        typer.Option("--cache-dir", help="Top-level GO-CAM cache directory"),
+    ] = Path("gocams"),
+    all_rows: Annotated[
+        bool,
+        typer.Option("--all", help="List current reviews too, not only warnings"),
+    ] = False,
+):
+    """Report whether GO-CAM reviews still match the cached model.
+
+    Prints CURRENT / OUTDATED / WITHDRAWN / UNPINNED per review. Outdated and
+    withdrawn reviews are warnings: the command always exits 0.
+
+    Examples:
+        ai-gene-review gocam-review-status
+        ai-gene-review gocam-review-status gocams/568b0f9600000284/568b0f9600000284-review.yaml
+    """
+    from collections import Counter
+
+    from ai_gene_review.etl.gocam import read_manifest, review_path
+    from ai_gene_review.gocam_review_freshness import iter_reviews, review_freshness
+
+    paths = (
+        [Path(r) if r.endswith(".yaml") else review_path(r, cache_dir) for r in reviews]
+        if reviews
+        else list(iter_reviews(cache_dir))
+    )
+    manifest = read_manifest(cache_dir)
+    results = [review_freshness(p, cache_dir, manifest=manifest) for p in paths]
+    for r in results:
+        if r.is_warning or all_rows:
+            mark = "⚠" if r.is_warning else "✓"
+            typer.echo(
+                f"{mark} {r.freshness.value}\t{r.model_id}\treviewed={r.reviewed_date}"
+                f"\tcurrent={r.current_date}\t{r.detail}"
+            )
+    counts = Counter(r.freshness.value for r in results)
+    typer.echo(
+        f"GO-CAM reviews: {len(results)} ("
+        + ", ".join(f"{k} {v}" for k, v in sorted(counts.items()))
+        + ")"
+    )
+
+
+@app.command()
+def pin_gocam_reviews(
+    model_ids: Annotated[
+        Optional[list[str]],
+        typer.Argument(help="Model ids to pin (default: every unpinned review)"),
+    ] = None,
+    cache_dir: Annotated[
+        Path,
+        typer.Option("--cache-dir", help="Top-level GO-CAM cache directory"),
+    ] = Path("gocams"),
+    repin: Annotated[
+        bool,
+        typer.Option(
+            "--repin",
+            help="Replace an existing pin (only after re-reviewing the current model)",
+        ),
+    ] = False,
+):
+    """Record in each GO-CAM review the cached model version it assessed.
+
+    Without --repin only reviews lacking a reviewed_version are touched.
+
+    Examples:
+        ai-gene-review pin-gocam-reviews
+        ai-gene-review pin-gocam-reviews 568b0f9600000284 --repin
+    """
+    from ai_gene_review.gocam_review_freshness import iter_reviews, pin_review
+
+    ids = model_ids or [p.parent.name for p in iter_reviews(cache_dir)]
+    changed = [mid for mid in ids if pin_review(mid, cache_dir=cache_dir, repin=repin)]
+    typer.echo(f"✓ Pinned {len(changed)} of {len(ids)} GO-CAM reviews")
 
 
 @app.command()

@@ -329,11 +329,25 @@ panther-iba-eval old new *args="":
 fetch-gocam model_id *args="":
     uv run ai-gene-review fetch-gocam {{model_id}} {{args}}
 
-# Cache all ~2k production GO-CAM models, then rebuild gocams/index.tsv
+# Refresh the GO-CAM cache from upstream (re-fetch every production model,
+# withdraw models that left production, write gocams/manifest.tsv), then
+# rebuild gocams/index.tsv and report GO-CAM reviews the refresh made stale.
 # Example: just cache-gocams
-# Example: just cache-gocams --limit 50
 cache-gocams *args="":
     uv run ai-gene-review cache-gocams {{args}}
+    uv run ai-gene-review gocam-review-status
+
+# Report GO-CAM reviews whose model changed (OUTDATED) or was withdrawn (warnings only)
+# Example: just gocam-review-status
+# Example: just gocam-review-status 568b0f9600000284 --all
+gocam-review-status *args="":
+    uv run ai-gene-review gocam-review-status {{args}}
+
+# Pin GO-CAM reviews to the cached model version they assessed
+# Example: just pin-gocam-reviews                            # every unpinned review
+# Example: just pin-gocam-reviews 568b0f9600000284 --repin   # after a re-review
+pin-gocam-reviews *args="":
+    uv run ai-gene-review pin-gocam-reviews {{args}}
 
 # Rebuild gocams/index.tsv (gene product -> GO-CAM activity) from the cache
 gocam-index *args="":
@@ -419,6 +433,7 @@ seed-gocam-review model_id *args="":
 # Example: just validate-gocam-review gocams/568b0f9600000284/568b0f9600000284-review.yaml
 validate-gocam-review file:
     uv run linkml-validate -s src/ai_gene_review/schema/gene_review.yaml -C GoCamReview {{file}}
+    uv run ai-gene-review gocam-review-status {{file}} --all
     uv run python -m ai_gene_review.validation.quote_check {{file}}
 
 # Report review status of gene description files
