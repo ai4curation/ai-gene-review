@@ -62,3 +62,11 @@ GO:0003735 P60723: 2 exact annotations
 GO:0003735 P60422: 3 exact annotations
 GO:0003735 P0A7N9: 3 exact annotations
 ```
+
+## Donor GO annotations
+
+QuickGO counts checked on 2026-12-27. The publications establish the activities on the orthologs. The review records the missing donor annotations before proposing transfer.
+
+| Donor | GO term | Query | Exact / descendant-inclusive hits |
+| --- | --- | --- | ---: |
+| UniProtKB:P0AA10 | GO:0000027 | [exact](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=P0AA10&goId=GO%3A0000027&goUsage=exact&limit=1) / [descendants](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=P0AA10&goId=GO%3A0000027&goUsage=descendants&limit=1) | 0 / 0 |
