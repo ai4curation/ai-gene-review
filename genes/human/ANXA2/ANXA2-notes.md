@@ -25,8 +25,11 @@ generation on the endothelium. The two subunits do different halves of this. The
 IDA row compared them directly [PMID:9836589 "about 46-fold compared to an approximate stimulation of 2-fold by the recombinant p36 subunit and 77-fold by recombinant AIIt"],
 and concluded [PMID:9836589 "These results, therefore, suggest that the C-terminal lysine residues of the p11 subunit bind plasminogen and participate in the stimulation of t-PA-dependent activation of plasminogen by AIIt"].
 So p11's C-terminal lysines bind the kringles, while annexin A2 supplies the calcium-dependent
-phospholipid binding that anchors the complex at the surface - which is why the tetramer (77-fold)
-exceeds p11 alone (46-fold) and why this gene's own contribution measures at about 2-fold. `GO:1990665` AnxA2-p11 complex (IDA) is the structural
+phospholipid binding that anchors the complex at the surface, and the tetramer exceeds either
+subunit alone in that comparison. The two are separate claims: the figures were measured in fluid
+phase - the abstract reports no membrane, phospholipid or liposome anywhere - so the anchoring
+cannot be what produces the 77-versus-46 difference. Two p11 subunits per tetramer, or how the
+tetramer presents them, is the likelier reading, and the abstract does not settle it. `GO:1990665` AnxA2-p11 complex (IDA) is the structural
 statement of this, and `GO:0010756` positive regulation of plasminogen activation (IDA, IBA)
 the functional one.
 
