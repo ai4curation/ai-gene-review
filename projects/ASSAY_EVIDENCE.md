@@ -87,8 +87,13 @@ from one reference:
 - `attributions`: one entry per gene product the design is cited for, each with
   a `status` (`RESOLVED`, `PARTIAL`, `UNRESOLVED`, `NOT_APPLICABLE`), the
   `co_varying` gene products the design does not separate, and the `basis`
-- `claims`: what the design can and cannot support, each `SUPPORTED`,
-  `NOT_SUPPORTED` or `NOT_ASSESSABLE`
+- `perturbation_coverage`: `COMPLETE` when the methods for the design were
+  read, `AS_STATED` when only what the source states is recorded
+- `unseen_arms_considered`: required for `AS_STATED` records; each kind of arm
+  the unread text could hold, whether it `could_change_verdict`, and the claim
+  ids it `affects_claims`
+- `claims`: what the design can and cannot support, each with a local `id`
+  and a verdict of `SUPPORTED`, `NOT_SUPPORTED` or `NOT_ASSESSABLE`
 - `evidence_depth`, ordered: `ABSTRACT_ONLY`, then `FULL_TEXT` (cached text
   including methods and figure legends), then `FIGURES_AND_SUPPLEMENT`
 - `errata` published for the reference, and verbatim `supported_by` quotes
@@ -112,10 +117,13 @@ test checks that every catalog value maps to exactly one enum value.
 the whole design (`perturbation_coverage: COMPLETE`, the methods were read) or
 only what the source states (`AS_STATED`). An `AS_STATED` record lists in
 `unseen_arms_considered` each kind of arm the unread text could hold, and
-whether it could change a verdict. A claim on such a record is `NOT_SUPPORTED`
-only when no unseen arm could change the verdict; otherwise it is
-`NOT_ASSESSABLE`. This follows the rule against overruling curators who read
-the full text, and a test enforces it on the examples.
+whether it could change a verdict, scoped to the claims it could affect. The
+list is required on `AS_STATED` records, by a LinkML rule, so the guard cannot
+be met by leaving it out. A claim on such a record is `NOT_SUPPORTED` only when
+no unseen arm that applies to that claim could change it; otherwise it is
+`NOT_ASSESSABLE`. An arm with no `affects_claims` applies to every claim. This
+follows the rule against overruling curators who read the full text, and a test
+enforces it on the examples.
 
 A design that only watches an untouched system after a stimulus records the
 stimulus and no gene-directed perturbation. That alone is a strong hint that
@@ -146,10 +154,11 @@ show what happens in an apoptotic cell, so the record says so as a
 
 The first record is abstract-only, so its perturbations are `AS_STATED`. An
 unseen inhibitor arm could not separate the caspases, because a pan-caspase or
-DEVD-class inhibitor blocks both. An unseen knockdown or knockout arm in the
-same time course could, and the abstract cannot rule one out. So the two
-"caspase cleaves PARP1" claims are `NOT_ASSESSABLE`, and both attributions are
-`UNRESOLVED` for the design as stated. Its PubMed erratum is recorded with
+DEVD-class inhibitor blocks both, so it is scoped only to the claim that caspase
+activity is needed for PARP1 cleavage at all. An unseen knockdown or knockout
+arm in the same time course could separate them, and the abstract cannot rule
+one out. So the two "caspase cleaves PARP1" claims are `NOT_ASSESSABLE`, and
+both attributions are `UNRESOLVED` for the design as stated. Its PubMed erratum is recorded with
 `content_checked: false`.
 
 ## Validation
