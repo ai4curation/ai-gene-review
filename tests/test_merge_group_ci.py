@@ -10,6 +10,8 @@ import pytest
 
 import yaml
 
+from ai_gene_review.validation.ci_scope import GENE_QUOTE_BASELINES, QUOTE_BASELINES
+
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -121,7 +123,7 @@ def test_caches_are_saved_once_and_before_the_test_suite():
         assert steps.index(save) < tests_start
 
 
-def _run_changed_gene_recipe(tmp_path, paths, fail_validation=False):
+def _run_changed_gene_recipe(tmp_path, paths, fail_validation=False, selected=()):
     """Execute the real recipe; replace only its external validation commands."""
     recipe = (ROOT / "project.justfile").read_text().split("validate-changed *files:\n", 1)[1]
     recipe = recipe.split("\n# conf/local_quote_baseline.yaml", 1)[0]
@@ -135,12 +137,14 @@ def _run_changed_gene_recipe(tmp_path, paths, fail_validation=False):
     uv.write_text(
         '#!/bin/sh\nprintf "%s\\0" "$@" >> "$CALL_LOG"\nprintf "\\n" >> "$CALL_LOG"\n'
         'if [ "$2" = "ai-gene-review" ] && [ "$FAIL_VALIDATION" = "1" ]; then exit 1; fi\n'
+        'if [ "$5" = "baselined-reviews" ]; then printf "%s" "$SELECTED"; fi\n'
     )
     uv.chmod(0o755)
     result = subprocess.run(
         ["bash", "-c", script], cwd=tmp_path,
         env={**os.environ, "PATH": str(stub) + os.pathsep + os.environ["PATH"],
-             "CALL_LOG": str(calls), "FAIL_VALIDATION": "1" if fail_validation else "0"},
+             "CALL_LOG": str(calls), "BASE_SHA": "abc",
+             "SELECTED": "".join(f"{path}\n" for path in selected), "FAIL_VALIDATION": "1" if fail_validation else "0"},
         capture_output=True, text=True,
     )
     recorded = ([line.decode().rstrip("\0").split("\0")
@@ -179,6 +183,54 @@ def test_source_only_changes_validate_the_affected_review(tmp_path, source, stat
         ["run", "ai-gene-review", "validate", "--verbose", "--terms", review],
         ["run", "python", "src/ai_gene_review/tools/validate_pmid_references.py", "genes/human/FN1"],
     ]
+
+
+def test_signed_excerpts_do_not_validate_every_gene():
+    """A per-paper bundle is rechecked by the ungated incoming-quote step, not validate-all."""
+    filters = yaml.safe_load((ROOT / ".github/ci-path-filters.yaml").read_text())
+    changed = "signed_excerpts/PMID_1234.yaml"
+    assert not any(fnmatch.fnmatchcase(changed, pattern) for pattern in filters["infra"])
+    steps = yaml.safe_load((ROOT / ".github/workflows/main.yaml").read_text())["jobs"]["test"]["steps"]
+    incoming = next(s for s in steps if s.get("name") == "Validate incoming local-source quotes")
+    assert "if" not in incoming
+    assert "just validate-incoming-quotes" in incoming["run"]
+
+
+def test_every_conf_file_is_infra_unless_it_is_a_quote_baseline():
+    """A new conf file must be classified: it reruns everything, or it is a scoped baseline."""
+    filters = yaml.safe_load((ROOT / ".github/ci-path-filters.yaml").read_text())
+    tracked = subprocess.run(["git", "ls-files", "conf"], cwd=ROOT, capture_output=True,
+                             text=True, check=True).stdout.splitlines()
+    not_infra = {path for path in tracked
+                 if not any(fnmatch.fnmatchcase(path, pattern) for pattern in filters["infra"])}
+    assert not_infra == set(QUOTE_BASELINES)
+    assert set(GENE_QUOTE_BASELINES) <= set(filters["genes"])
+
+
+@pytest.mark.parametrize("baseline", GENE_QUOTE_BASELINES)
+@pytest.mark.parametrize("selected", [
+    [],
+    ["genes/human/FN1/FN1-ai-review.yaml"],
+    ["genes/human/FN1/FN1-ai-review.yaml", "genes/yeast/A(1)/A(1)-ai-review.yaml"],
+])
+def test_changed_baseline_validates_the_reviews_ci_scope_selects(tmp_path, baseline, selected):
+    result, calls = _run_changed_gene_recipe(tmp_path, [baseline], selected=selected)
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert calls[0] == ["run", "python", "-m", "ai_gene_review.validation.ci_scope",
+                        "baselined-reviews", baseline, "--base", "abc"]
+    validations = [call for call in calls if call[1] == "ai-gene-review"]
+    assert validations == (
+        [["run", "ai-gene-review", "validate", "--verbose", "--terms", *selected]] if selected else []
+    )
+
+
+def test_gene_validation_gets_the_integration_base():
+    """validate-changed compares a baseline with the commit this run integrates onto."""
+    steps = yaml.safe_load((ROOT / ".github/workflows/main.yaml").read_text())["jobs"]["test"]["steps"]
+    genes = next(s for s in steps if s.get("name") == "Validate gene reviews (scoped)")
+    base = next(s for s in steps if s.get("id") == "base")
+    assert steps.index(base) < steps.index(genes)
+    assert genes["env"]["BASE_SHA"] == "${{ steps.base.outputs.sha }}"
 
 
 def test_changed_sources_and_reviews_are_deduplicated(tmp_path):
