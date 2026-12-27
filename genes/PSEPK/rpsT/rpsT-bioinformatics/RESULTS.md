@@ -37,3 +37,5 @@ UR000030811 applies the bacterial bS20 HAMAP signature MF_00500. The following e
 {"annotationType": "ANNOTATION", "dbReference": {"database": "GO", "id": "GO:0006412", "properties": [{"key": "GoTerm", "value": "-"}, {"key": "GoEvidenceType", "value": ":-"}]}}
 {"annotationType": "ANNOTATION", "dbReference": {"database": "GO", "id": "GO:0019843", "properties": [{"key": "GoTerm", "value": "-"}, {"key": "GoEvidenceType", "value": ":-"}]}}
 ```
+
+Run `python extract_tables.py Ishihama-S2.xls Weimer-S1.xlsx` with xlrd and openpyxl to regenerate the two TSV extracts. The script selects bS20 by accession from [Ishihama et al., Table S2](https://pmc-oa-opendata.s3.amazonaws.com/PMC2292177.1/1471-2164-9-102-S2.xls) and [Weimer et al., Table S1](https://pmc-oa-opendata.s3.amazonaws.com/PMC11389600.1/12934_2024_2509_MOESM3_ESM.xlsx).
