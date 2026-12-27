@@ -1448,6 +1448,7 @@ def check_clade_nodes(
     review: dict,
     tree: "FamilyTree | None",
     locate: Callable[[str], tuple[str, str] | None] | None = None,
+    paint_index: Mapping[str, list[Any]] | None = None,
 ) -> list[ResidueCheck]:
     """Check that each subfamily's ``clade_node_id`` is that subfamily's clade root.
 
@@ -1455,15 +1456,19 @@ def check_clade_nodes(
     subfamily label is the subfamily (see :func:`_subfamily_roots`). With ``S`` the leaves
     labelled with the subfamily and ``R`` the root:
 
-    * FAIL when the node is not in the family's tree (``locate`` names the family that
-      does hold it), when no leaf of ``S`` sits below it, when it misses part of ``S``,
+    * FAIL when the node is not in the family's tree and has no row in the family's own
+      PAINT slice (``locate`` names the family that does hold it), when no leaf of ``S``
+      sits below it, when it misses part of ``S``,
       or when it is above ``R`` and takes in leaves of other subfamilies;
     * PASS when it is ``R``, a node with the same leaves as ``R`` (a single-child chain),
       or a node below ``R`` that still covers all of ``S`` (only nested subfamilies are
       left out);
     * UNRESOLVED when the tree is unavailable, when the tree labels no node with the
-      subfamily, or when PANTHER splits the subfamily across several roots, giving the
-      counts.
+      subfamily, when PANTHER splits the subfamily across several roots, giving the
+      counts, or when the node is outside the family's release tree but PAINT annotates
+      it in this family's slice (``paint_index``, keyed by ``PANTHER:PTN...``): PAINT
+      then attaches the node to this family while the release tree files it under
+      another, which is a discrepancy to report, not a wrong id.
 
     A subfamily entry without ``subfamily_id`` is only checked for the node being in the
     tree; one without ``clade_node_id`` is skipped.
@@ -1505,9 +1510,22 @@ def check_clade_nodes(
         if an is None:
             where = locate(ptn) if locate else None
             elsewhere = f"; it sits in {where[0]}" if where else ""
-            results.append(result(
-                entry, Outcome.FAIL, f"{node_id} is not a node of the {tree.family} tree{elsewhere}",
-            ))
+            paint_rows = [
+                row for row in (paint_index or {}).get(f"PANTHER:{ptn}", [])
+                if str(getattr(row, "family", "")).removeprefix("PANTHER:") == tree.family
+            ]
+            if paint_rows:
+                results.append(result(
+                    entry, Outcome.UNRESOLVED,
+                    f"{node_id} has {len(paint_rows)} row(s) in the {tree.family} PAINT slice "
+                    f"but is not a node of the {tree.family} release tree{elsewhere}; "
+                    "PAINT and the release tree disagree on the node's family",
+                ))
+            else:
+                results.append(result(
+                    entry, Outcome.FAIL,
+                    f"{node_id} is not a node of the {tree.family} tree{elsewhere}",
+                ))
             continue
         below = set(tree.leaves_below(an))
         subfamily_id = entry.get("subfamily_id")
@@ -1776,7 +1794,8 @@ def validate_family_review(
         + check_term_assessment_site_refs(review)
         + check_panther_ids(review, labels, members, gaps, alternates, previous)
         + check_clade_nodes(
-            review, clade_tree, release.locate_node if release is not None else None
+            review, clade_tree, release.locate_node if release is not None else None,
+            paint_index,
         )
     )
 
@@ -1911,7 +1930,8 @@ def main(argv: list[str] | None = None) -> int:
     if other_unchecked:
         print(
             f"WARNING: {len(other_unchecked)} subfamily clade node(s) could not be checked "
-            "(subfamily absent from the release or split); see UNRESOLVED CLADE_NODE lines "
+            "(subfamily absent from the release or split, or PAINT and the release tree "
+            "disagree on the node's family); see UNRESOLVED CLADE_NODE lines "
             "above."
         )
     # A baseline entry is stale only when its subfamily was actually checked against the

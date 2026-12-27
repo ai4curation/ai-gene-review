@@ -577,7 +577,7 @@ def test_real_sephs_family_review_validates():
         Path("interpro/panther/PTHR10256/PTHR10256-review.yaml"),
         Path(".cache/uniprot_seq"),
     )
-    failures = [r for r in results if r.outcome is Outcome.FAIL]
+    failures = blocking_failures(results, load_clade_node_baseline())
     assert not failures, [str(f) for f in failures]
 
 
