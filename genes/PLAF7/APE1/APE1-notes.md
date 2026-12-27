@@ -9,8 +9,12 @@ O97240 (PF3D7_0305600) is the ExoIII-family comparator for the existing P. bergh
 
 ## PAINT
 
-PANTHER 19.0 places O97240 at PTN001100823 in PTHR22748:SF6. The four activity and process gains are at PTN000507731. The target itself is a seed for each. The nuclear gain at PTN001862989 spans both descendant branches. APE1-phylo.yaml records the ortholog and paralog relationships for each donor. APE1-paint.tsv contains the release header and columns 1–8 of IBD.gaf (2026-08-28) selected by the lineage nodes in that file. Candidate PAINT requests are to check nuclear-location transfer to the mitochondrial Plasmodium branch and to check the parasite IDA seed for GO:0008081 against the terminal phosphate assay. No request has been filed.
+PANTHER 19.0 places O97240 at PTN001100823 in PTHR22748:SF6. The four activity and process gains are at PTN000507731. The target itself is a seed for each. The nuclear gain at PTN001862989 spans both descendant branches. APE1-phylo.yaml records the ortholog and paralog relationships for each donor. APE1-paint.tsv contains the release header and columns 1–8 of IBD.gaf (2026-08-28) selected by the lineage nodes in that file. Candidate PAINT requests are to check nuclear-location transfer to the mitochondrial Plasmodium branch and to identify the assay behind the parasite GO:0008081 IDA seed. No request has been filed.
 
 ## Source availability
 
 The tracked publications are abstract records. Substrate details from CC:FUNCTION are explicitly attributed to UniProt. The Perplexity deep-research recipe reported that the provider was unavailable.
+
+The GO:0008081 IDA cites PMID:33743509 without an assay locator. The abstract quoted above reports both backbone cleavage and terminal phosphate hydrolysis. The latter independently supports GO:0046403. The intended basis of the IDA and its use as a PAINT seed remain unresolved.
+
+The exact-term QuickGO annotation query for GO:0046403 on 2026-12-27 returned no rows for human APEX1 (P27695) or yeast APN1 (P22936), and five for human PNKP (Q96T60), including two IDAs. The GO definition specifies release of phosphate from a terminal 3′ phosphate on DNA. The direct PfApe1 result quoted above supports a separate activity row. No entry for O97240 or PF3D7_0305600 appeared in the GO-CAM index on main.
