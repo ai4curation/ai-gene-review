@@ -3282,7 +3282,7 @@ validate-history-all:
         exit 0
     fi
     printf 'Validating %s history record(s).\n' "${#files[@]}"
-    uv run linkml-validate --schema {{history_schema_path}} --target-class HistoryRecord "${files[@]}"
+    uv run python -m ai_gene_review.validation.schema_batch --schema {{history_schema_path}} --target-class HistoryRecord "${files[@]}"
 
 # Retrospectively backfill history records from PR metadata (needs `gh`).
 # Prefer --state merged: an open PR's new targets are not on this checkout,

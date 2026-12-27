@@ -58,10 +58,11 @@ from dataclasses import dataclass
 from enum import Enum
 from functools import lru_cache
 from pathlib import Path
-from typing import Any, Dict, Iterator, List, Optional, Sequence, Set
+from typing import Any, Dict, Iterator, List, Optional, Sequence, Set, Union
 
 import yaml
 
+from ai_gene_review.parallel import ordered_map
 from ai_gene_review.validation.local_source_text import (
     PROJECT_ROOT,
     baseline_key,
@@ -82,6 +83,7 @@ from ai_gene_review.validation.supporting_text import (
     build_supporting_text_validator,
     is_unfetchable,
 )
+from ai_gene_review.yaml_utils import safe_load
 
 BASELINE_PATH = PROJECT_ROOT / "conf" / "quote_check_baseline.yaml"
 
@@ -394,6 +396,25 @@ def count_entries(baseline: Baseline) -> int:
     return sum(len(d) for v in baseline.values() for d in v.values())
 
 
+#: The baseline each process checks against, set by ``_prepare``.
+_run_baseline: Baseline = {}
+
+
+def _prepare(baseline: Baseline) -> None:
+    """Give this process the baseline read by the parent."""
+    global _run_baseline
+    _run_baseline = baseline
+
+
+def _check_file(path: Path) -> Union[List[QuoteResult], str]:
+    """Check one file's quotes, or return the YAML error text if it cannot be parsed."""
+    try:
+        data = safe_load(path.read_text())
+    except yaml.YAMLError as exc:  # reported by main, which keeps checking the rest
+        return str(exc)
+    return check_document(data, path, baseline=_run_baseline)
+
+
 def main(argv: Optional[Sequence[str]] = None) -> int:
     """Check quotes in the given YAML files (default scope if none); exit 1 on failure."""
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
@@ -445,15 +466,13 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     totals: Counter = Counter()
     blocking = 0
     unparseable: List[Path] = []
-    for path in files:
-        try:
-            data = yaml.safe_load(path.read_text())
-        except yaml.YAMLError as exc:  # report the file, then keep checking the rest
-            print(f"❌ ERROR {path}: not valid YAML, so its quotes cannot be checked: {exc}")
+    for path, checked in zip(files, ordered_map(_check_file, files, _prepare, (baseline,))):
+        if isinstance(checked, str):
+            print(f"❌ ERROR {path}: not valid YAML, so its quotes cannot be checked: {checked}")
             unparseable.append(path)
             continue
         key = baseline_key(path)
-        for result in check_document(data, path, baseline=baseline):
+        for result in checked:
             totals[result.outcome.value] += 1
             if result.outcome in FAILURES and key and result.quote.reference_id:
                 current.setdefault(key, {}).setdefault(result.outcome.value, set()).add(

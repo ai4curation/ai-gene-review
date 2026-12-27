@@ -573,19 +573,21 @@ jobs:
         if: github.event_name == 'merge_group' || steps.changes.outputs.src == 'true'
         shell: bash
         run: |
-          fetch_field() {
+          read_commit() {
             local policy="$1" field="$2" commit
             commit="$(sed -n "s/^${field}: //p" "$policy")"
             if [[ ! "$commit" =~ ^[0-9a-f]{40}$ ]]; then
               echo "Invalid ${field} in ${policy}: $commit" >&2
               exit 1
             fi
-            # persist-credentials is disabled; this targeted fetch uses public read access.
-            git fetch --no-tags --depth=1 origin "$commit"
+            echo "$commit"
           }
-          fetch_field projects/BIOREASON_COMPARISON/benchmark-policy.yaml baseline_commit
-          fetch_field projects/BIOREASON_COMPARISON/benchmark-policy.yaml review_snapshot_commit
-          fetch_field projects/PROTNLM_EVALUATION/review-snapshot.yaml review_snapshot_commit
+          baseline="$(read_commit projects/BIOREASON_COMPARISON/benchmark-policy.yaml baseline_commit)"
+          bioreason="$(read_commit projects/BIOREASON_COMPARISON/benchmark-policy.yaml review_snapshot_commit)"
+          protnlm="$(read_commit projects/PROTNLM_EVALUATION/review-snapshot.yaml review_snapshot_commit)"
+          # One fetch, so files shared by the three commits are sent once.
+          # persist-credentials is disabled; this targeted fetch uses public read access.
+          git fetch --no-tags --depth=1 origin "$baseline" "$bioreason" "$protnlm"
 
       - name: Settle PANTHER member index
         if: steps.scope.outputs.run == 'true'
