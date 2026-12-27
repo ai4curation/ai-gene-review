@@ -76,3 +76,48 @@ Key open questions are whether endogenous LRCH2 directly binds actin, whether it
 DOCK8 interaction changes nucleotide-exchange activity or localization in a native
 cell type, whether DOCK6/7 interactions occur physiologically, and whether the two
 endogenous LRCH2 isoforms differ in tissue distribution or partner specificity.
+
+## Re-review, 2026-12-25
+
+LRCH2's entire GOA consists of four bare `GO:0005515` rows, all naming DOCK8, and
+there is nothing else to review.
+
+**All four rows are now `REMOVE`**, migrating the legacy `MARK_AS_OVER_ANNOTATED`
+verdicts to the protein-binding policy. The association itself is well attested — a
+Hippo-pathway screen (PMID:24255178), BioPlex 2.0 (PMID:28514442), BioPlex 3.0
+(PMID:33961781) and the focused RhoGEF/RhoGAP systems survey (PMID:32203420) all
+report it, and its recurrence across unrelated methods and cell lines is real
+evidence that LRCH2 and DOCK8 are in contact. Removal says only that `GO:0005515`
+records no function: it names neither the partner nor what the contact does.
+
+**Why no term was substituted on the PMID:32203420 row.** That paper is the only
+focused source and, on the previous reviewer's reading of the publisher PDF, its
+Figure 6 reports co-immunoprecipitation, leucine-rich-repeat-dependent recruitment of
+DOCK8 to the cell periphery, and cytochalasin-sensitive peripheral targeting by the
+calponin-homology region. If those hold, a recruitment or adaptor term becomes
+arguable. But the cached entry is abstract-only, so none of it can be quoted or
+checked from this repository, and the experiments used expressed constructs in MDCK
+and HEK293T cells. Rather than assert a term on unquotable figure claims, the row now
+carries a `CHECK_FIGURES_TABLES` full-text request listing the four specific claims
+someone with access should verify — including whether any measurement of DOCK8
+exchange activity in the presence of LRCH2 exists at all, which is the thing that
+would separate a localization factor from an inhibitor like LRCH1.
+
+**`core_functions` stays empty, deliberately.** `just validate` warns about this and
+the warning is correct as a description of the state of knowledge. Nothing known about
+LRCH2 rises to a core molecular function: heterologous recruitment of an overexpressed
+partner is not an activity, the calponin-homology domain has never been shown to bind
+actin, and the single-family p.Lys258Glu candidacy for cerebellar hypoplasia with
+demyelinating polyneuropathy (PMID:35351988) has no functional validation. Inventing a
+core function here would be the error, not leaving it blank. `status` therefore stays
+`DRAFT`.
+
+**Nothing new in the literature.** PubMed returns two LRCH2 papers in title/abstract.
+One is PMID:35351988, already cited. The other, PMID:42227541, is a computational
+scRNA-seq deconvolution naming LRCH2 among five candidate autism biomarkers in a
+prefrontal-cortex interneuron subtype; its own authors state that "all findings were
+obtained via computational analysis" and need cellular and clinical validation. It
+asserts no molecular function and is not added as a reference. Note also that PubMed
+title/abstract search badly undercounts this family — the search "LRCH3 AND septin"
+returns nothing although PMID:29467281 establishes exactly that link in its full text
+— so absence from such a search is not evidence that no work exists.
