@@ -70,8 +70,9 @@ This independently identifies the two residues UniProt's CAUTION refers to, and 
 pattern — base and nucleophile gone, orienting acid kept — is the signature of a
 pseudo-protease that retains the fold for binding while having lost catalysis. It is
 consistent with what protein Z is known to do: it has no protease activity of its own and
-instead acts as a cofactor, binding factor Xa on a phospholipid surface so that SERPINA10
-can inhibit it.
+instead acts as a cofactor, binding SERPINA10 through its C-terminal pseudocatalytic
+domain and localising it, via the Gla domain, to the phospholipid surface where factor Xa
+is assembled, so the inhibitor is delivered to the protease.
 
 ## Caveats
 
