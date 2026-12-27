@@ -3,7 +3,7 @@ title: "Wrong-Gene Leads"
 maturity: IN_PROGRESS
 tags: [PIPELINE]
 species: [human, ECOLI, ARATH, DICDI, DROME, mouse, SCHPO, rat, DANRE, ORYSJ, BACSU, IXOSC]
-genes: [CSGALNACT1, ARHGDIB, traB, PAPSS1, FLNC, SOCS3, NLRP3, AURKC, POFUT1, tagC, AHK2, GLN2, SYP121, BEH2, CYP71A12, statA, PARD6B, DLG3, GNAQ, JAK1, PPP3CA, AP2M1, Rbpj, EloC, Med, Septin1, Septin2, Septin4, ADAM17, ALDOB, spz, rl, ttv__Q9V730, rad21, ABCB7, ABL1, ACVR2A, CACNB2, CHRNB1, CDK1, BDKRB1, CHD4, CDK16, CAMK2A, BAX, COQ8B, CHRNB4, CNGA1, CNGB1, CNGB3, COL1A2, EZH2, CUL1, Dusp21, ALDOA, JAK2, SRPRB, AGO1, ARR5, CCA1, ERS1, FRK1, HSP17.7, HSP17.6A, MLO2, MYB34, RGA, tbx5a, CycA__P14785, GstO1, GstO2, Prx4, RfC4, MADS3, RXRA, IP6K1, BRCC3, PAK1, PPP3R1, ARRB2, BMP4, GSK3B, HIF1A, Ccnt1, RAC1, TNFAIP3, ROCK2, ACTN1, ARID5A, ARID5B, ATG16L2, SNAI1, ASF1B, CDC42BPB, ACTN2, ADCY6, ARRB1, APOE, ANK2, ATP10B, ATP2A2, CYTLG, ARF5, IAA12, divIVA]
+genes: [CSGALNACT1, ARHGDIB, traB, PAPSS1, FLNC, SOCS3, NLRP3, AURKC, POFUT1, tagC, AHK2, GLN2, SYP121, BEH2, CYP71A12, statA, PARD6B, DLG3, GNAQ, JAK1, PPP3CA, AP2M1, Rbpj, EloC, Med, Septin1, Septin2, Septin4, ADAM17, ALDOB, spz, rl, ttv__Q9V730, rad21, ABCB7, ABL1, ACVR2A, CACNB2, CHRNB1, CDK1, BDKRB1, CHD4, CDK16, CAMK2A, BAX, COQ8B, CHRNB4, CNGA1, CNGB1, CNGB3, COL1A2, EZH2, CUL1, Dusp21, ALDOA, JAK2, SRPRB, AGO1, ARR5, CCA1, ERS1, FRK1, HSP17.7, HSP17.6A, MLO2, MYB34, RGA, tbx5a, CycA__P14785, GstO1, GstO2, Prx4, RfC4, MADS3, RXRA, IP6K1, BRCC3, PAK1, PPP3R1, ARRB2, BMP4, GSK3B, HIF1A, Ccnt1, RAC1, TNFAIP3, ROCK2, ACTN1, ARID5A, ARID5B, ATG16L2, SNAI1, ASF1B, CDC42BPB, ACTN2, ADCY6, ARRB1, APOE, ANK2, ATP10B, ATP2A2, CYTLG, ARF5, CRY2, IAA12, divIVA]
 index_group: CROSS_CUTTING
 ---
 
@@ -481,14 +481,14 @@ in 16 genes (15 human, 1 mouse).
 | BRCC3 | 2 IDA rows (UniProt) | **Probable wrong evidence code.** The paper is a mouse NLRP3 knock-in study; the human entry gives the function by similarity, and only the mouse entry cites the paper. |
 | PAK1 | EXP (Reactome) | **Probable wrong evidence code.** The abstract's "alpha- and betaPAK" are rat Pak1 and Pak3. |
 | PPP3R1 | IPI (BHF-UCL) | **Probable wrong evidence code.** Calcineurin B came from a mouse cardiac library. The proteins are identical in sequence, so only the code is in question. |
-| ARRB2 | IDA (UniProt) | **Query** on the evidence code (`SUSPECTED`). The β-arrestin experiments are in hamster CHO cells and rat cardiomyocytes. |
+| ARRB2 | 2 IDA rows (UniProt) | **Query** on the evidence code (`SUSPECTED`). The β-arrestin experiments are in hamster CHO cells and rat cardiomyocytes. |
 | AP2M1, BMP4, GSK3B, HIF1A, mouse/Ccnt1 | various | **Species correct.** HIF1A's ChIP and siRNA were in human cells, and MGI split Ccnt1's rows from its paper by species. |
 | RAC1 | SynGO rows | **Convention.** SynGO annotates the species studied and maps the annotation to the human ortholog, as it documents. |
 | TNFAIP3 | rows from PMID:11389905 | **Already withdrawn upstream.** QuickGO no longer has any rows from the paper; the local GOA copy is stale. |
 | ROCK2, PPP3CA, JAK1 | various | **Not recorded.** Their only signal is which UniProt entry cites the paper, which the 2026-11-16 ruling treats as a lead, not grounds for a query. |
 
 So of 16 genes: 5 probable or confirmed wrong evidence codes, 1 evidence-code query, and 10
-with no defect (8 rows recorded in all, every one `WRONG_EVIDENCE_CODE` / `CHECK`). No action
+with no defect (9 rows recorded in all, every one `WRONG_EVIDENCE_CODE` / `CHECK`). No action
 changed: each claim is true of the human gene on other evidence, so the reasons only note that
 this row's paper used the ortholog.
 
@@ -520,7 +520,8 @@ read, so the detector could down-weight leads whose row comes from a complex tha
 gene.
 
 Across all nine batches (158 leads, each gene counted once under its most severe outcome; the
-three evidence-code genes already checked in earlier batches are not counted again): 21
+three evidence-code genes already checked in earlier batches and the eighth batch's
+already-recorded DROME/ttv__Q9V730 are not counted again): 21
 wrong-gene annotations, 10 wrong evidence codes, 8 wrong references, 24 queries pending full
 text, and 95 false positives or no change. No action was changed to REMOVE or MODIFY on an
 abstract alone.
