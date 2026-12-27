@@ -79,10 +79,12 @@ and is **accepted**: the Gla domain's gamma-carboxyglutamates chelate calcium, w
 tethers protein Z to anionic membranes, and that membrane binding is the functional core of
 what it does. The family signature gets the calcium right and the catalysis wrong.
 
-With the endopeptidase rows gone, calcium binding is the *only* molecular function left on
-this gene — and it says nothing about what protein Z is for. The actual function, binding
-factor Xa at a membrane surface so that SERPINA10 can inhibit it (a roughly thousandfold
-acceleration), has no GO term at all. Raised as a `suggested_questions` entry rather than
+With the endopeptidase rows gone, calcium binding is the only *other* molecular function on this gene, beside the
+GO:0030674 adaptor activity this review asserts — and it says nothing about what protein Z is for. The actual function, binding
+SERPINA10 and localising it, through its own Gla domain, to the membrane surface where
+factor Xa is assembled (about a 2000-fold acceleration), is expressed in GO only at the
+level of the adaptor branch; this review asserts GO:0030674 protein-macromolecule adaptor
+activity and proposes a more specific child. Raised as a `suggested_questions` entry rather than
 invented, along with the question of whether the InterPro mapping should be revisited, since
 a catalytic-domain signature will misfire on every pseudoenzyme in the family.
 

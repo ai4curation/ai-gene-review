@@ -49,6 +49,7 @@ kept as non-core without endorsement rather than challenged.
 
 EPCR's defining activity is **presenting a substrate to an activating enzyme**, and the only
 molecular function it carries is the generic `GO:0038023` signaling receptor activity. PROZ,
-in the same batch, presents factor Xa to SERPINA10 and has no term for that either. Two
+in the same batch, binds SERPINA10 and localises it to the membrane where factor Xa is
+assembled, and carries that only at the adaptor-branch level. Two
 unrelated proteins, one batch, the same missing concept — raised as a `suggested_questions`
 entry on both.

@@ -18,7 +18,8 @@ identified by alignment.
 
 Nothing in **either** gene's annotations records that they are a pair. This gene carries the
 inhibitor activity with no indication that it needs a cofactor; PROZ, once its propagated
-protease rows are removed, has calcium ion binding as its only molecular function. Two genes,
+protease rows are removed, carries GO:0030674 protein-macromolecule adaptor activity, with calcium ion
+binding as its only other molecular function. Two genes,
 one obligate mechanism, and no way to state it. Raised as a `suggested_questions` entry on
 both.
 
