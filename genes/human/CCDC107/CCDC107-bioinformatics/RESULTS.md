@@ -21,3 +21,17 @@ Q9DCC3	SLSLGALYTAAVVAFVLFKCL	21/21
 ```
 
 All 11 mammalian reference tips cover the hydrophobic segment. Coverage ranges from zero to seven positions in the three nonmammalian models. Local alignment can miss a divergent or shifted helix. The analysis establishes neither loss of membrane insertion outside mammals nor localization to a particular membrane.
+
+## Whole-sequence hydrophobicity
+
+The script scans every contiguous 19-residue window on the Kyte–Doolittle scale. The maximum is reported for each complete sequence model.
+
+```text
+Accession	Highest mean KD (19 residues)	Interval (1-based)	Sequence
+Q8WV48	2.41	5–23	VSLLGVVGLLLVSALSGVL
+A0A0Q3LU20	2.53	9–27	VMVSVVLVLCVFVVMPRMF
+A0A8C3SVK6	1.20	57–75	LSFYPHAVVCCWCGVFSAY
+A0AA47N174	0.69	180–198	VSEELPVCGELPVCEELAV
+```
+
+The human maximum lies in the predicted cleaved signal peptide. The parrot also has a strong amino-terminal peak. Its location allows either a signal peptide or a retained anchor. The snapping turtle and hake models have weaker maxima throughout. These measurements leave a retained transmembrane segment unresolved outside the mammalian reference tips.

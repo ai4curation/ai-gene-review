@@ -26,6 +26,18 @@ https://www.proteinatlas.org/ENSG00000159884-CCDC107/subcellular
 <image imageType="selected" description="Immunofluorescent staining of human cell line PC-3 shows localization to nucleoplasm and plasma membrane.">
 ```
 
+The verification element belongs to the gene-level subcellular record. Approved is the reported reliability grade. The two image profiles below were compared directly in U2OS.
+
+HPA016857 | U2OS | nucleoplasm, cytosol
+
+HPA050442 | U2OS | nucleoplasm, plasma membrane
+
+Canonical sequence alignment of the recorded immunogens (1-based):
+
+HPA050442 immunogen: Q8WV48 residues 25–61, in the predicted lumenal/extracellular segment.
+
+HPA016857 immunogen: canonical residues 135–174 and 202–241 with I220V. This matches the isoform-5 deletion of 175–201 and the rs1339374 variant, in the predicted cytoplasmic tail.
+
 ## HuRI interaction records in IntAct
 
 https://www.ebi.ac.uk/intact/search?query=Q8WV48
