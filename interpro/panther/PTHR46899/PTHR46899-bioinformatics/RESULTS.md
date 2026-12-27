@@ -1,6 +1,6 @@
 # Candidate PP1 docking sequences in PTHR46899
 
-Input: PANTHER 19.0 reference tree and full-length sequences. The five-residue pattern follows the stringent PP1 docking motif in Hendrickx et al. (PMID:19389623). Coordinates are one-based in each release sequence. The ten residues following a hit are printed to show its local context. A short match by itself does not establish binding or inhibition.
+Input: PANTHER 19.0 reference tree and full-length sequences. The five-residue pattern is a sequence screen motivated by Hendrickx et al. (PMID:19389623). Coordinates are one-based in each release sequence. The primary screen restricts position 3 to Val. A sensitivity check allows Ile there as well. For inside-node nonhits the table also reports candidates allowing Ile at position 2, with the next ten residues. A short match by itself does not establish binding or inhibition.
 
 | Node membership | Organism and sequence | Subfamily | Position, motif and following residues |
 |---|---|---|---|
@@ -9,7 +9,7 @@ Input: PANTHER 19.0 reference tree and full-length sequences. The five-residue p
 | outside | BRAFL / Gene=LOC118406458 / UniProtKB=A0A9J7HMZ6 | PTHR46899:SF3 | no match |
 | inside | CANLF / Ensembl=ENSCAFG00845009360.1 / UniProtKB=A0A8I3RWR0 | PTHR46899:SF3 | 24 RSVRF PNDVLFLDHI |
 | inside | DANRE / Ensembl=ENSDARG00000116806.1 / UniProtKB=A0A2R8QPQ5 | PTHR46899:SF2 | 97 RAVRF TNDVVFQDLV |
-| inside | DANRE / ZFIN=ZDB-GENE-051023-5 / UniProtKB=Q3B7P6 | PTHR46899:SF1 | no match |
+| inside | DANRE / ZFIN=ZDB-GENE-051023-5 / UniProtKB=Q3B7P6 | PTHR46899:SF1 | no match; Ile at position 2: 27 RIVHF PNDIVFQDCV |
 | inside | FELCA / Ensembl=ENSFCAG00000026641.4 / UniProtKB=M3WWL6 | PTHR46899:SF3 | 24 RSVRF PNDVLFLDHI |
 | inside | GORGO / Ensembl=ENSGGOG00000006880.3 / UniProtKB=G3QVG2 | PTHR46899:SF3 | 24 RSVRF PNDVLFLDHI |
 | inside | HORSE / Ensembl=ENSECAG00000008044.3 / UniProtKB=A0A9L0R238 | PTHR46899:SF3 | 36 RSVRF PNDVLFLDHI |
@@ -55,5 +55,7 @@ Input: PANTHER 19.0 reference tree and full-length sequences. The five-residue p
 | inside | XENTR / Xenbase=XB-GENE-955186 / UniProtKB=A0A6I8RUI3 | PTHR46899:SF3 | 11 RTVRF PNDILFLDHI |
 
 20 of 21 sequences inside PTN002930474 contain the five-residue pattern.
+Allowing Ile as well as Val at position 3 gives 20 of 21 inside.
 
 1 of 28 sequences outside PTN002930474 contain the five-residue pattern.
+Allowing Ile as well as Val at position 3 gives 4 of 28 outside.
