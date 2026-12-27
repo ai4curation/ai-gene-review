@@ -60,6 +60,8 @@ The capacitation citation concerns a patient with a CATSPERE deletion. CATSPER2-
 
 [PMID:30239785] “Spermatozoa from patient 1 had a specific loss of CatSper function and were unable to fertilize at IVF.”
 
+[PMID:38165034] “To this end, we incubated motile sperm in capacitating HTF buffer (HTF++) and determined the fraction of hyperactive sperm by CASA. In donors, the fraction of hyperactive sperm was 12.2% ± 6.1% (n = 17), whereas it was only 0.8% ± 1.0% (n = 10) in patients with CATSPER2–/– (Figure 6A), demonstrating that loss of CatSper function abolished spontaneous capacitation-induced hyperactivation (see also Supplemental Figure 6).”
+
 [PMID:38165034] “In CATSPER2–/– sperm, the progesterone-evoked hyperactivation was abolished (Figure 6C), demonstrating that functional CatSper is required.”
 
 [PMID:38165034] “Together, this unveiled that CatSper is not involved in human spermatogenesis but is required to initiate hyperactivation of human sperm.”
@@ -74,4 +76,4 @@ Flagellar membrane proteomics in the purple sea urchin identified gamma peptides
 
 ## Comparators
 
-GO:0140378 is used for integral scaffolds including fission yeast cdc11 (PMID:11676915) and budding yeast NIP1 (PMID:28297669). GO-CAM 66187e4700002284 includes cdc11. Fly Rim carries GO:0070073 for calcium channel clustering (IMP, PMID:23175814). The comparison is to physical organization of channels, independent of the neuronal context. No Q6ZRH7 activity was found in the production GO-CAM index.
+GO:0140378 is used for integral scaffolds including fission yeast cdc11 (PMID:11676915) and budding yeast NIP1 (PMID:28297669). GO-CAM 66187e4700002284 includes cdc11. Fly Rim carries GO:0070073 for calcium channel clustering (IMP, PMID:23175814). The fly comparator concerns a neuromuscular active zone. GO:0070073 inherits a neuronal scope from GO:0045161, so the flagellar array is recorded as a term request. [QuickGO parent definition](https://www.ebi.ac.uk/QuickGO/term/GO:0045161) No Q6ZRH7 activity was found in the production GO-CAM index.
