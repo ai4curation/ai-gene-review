@@ -31,3 +31,9 @@ Entry	Gene Names	Organism	Length
 A0A3Q0HFP0	TMEM262	Alligator sinensis (Chinese alligator)	116
 A0A8T1SF57	TMEM262 G0U57_009556	Chelydra serpentina (Snapping turtle) (Testudo serpentina)	61
 ```
+
+[Human CATSPER1 (UniProtKB:Q8NEC5), CC:FUNCTION](https://www.uniprot.org/uniprotkb/Q8NEC5/entry)
+
+Pore-forming subunit of the CatSper complex, a sperm-specific voltage-gated calcium channel that plays a central role in calcium-dependent physiological responses essential for successful fertilization, such as sperm hyperactivation, acrosome reaction and chemotaxis towards the oocyte.
+
+Experimental references in this field: PMID:21412338 and PMID:21412339.
