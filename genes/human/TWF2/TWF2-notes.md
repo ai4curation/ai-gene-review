@@ -9,3 +9,5 @@ The muscle-cell experiment distinguishes the myofibrillar distributions of the m
 TWF2 perturbation affects neurite outgrowth in the SH-SY5Y system. [PMID:17910947] “Phenotype-based screening of differentiating SH-SY5Y cells following retinoic acid (RA) stimulation indicated that twinfilin-2 is a protein that is involved in neurite outgrowth, as confirmed by morphological analysis of twinfilin-2-overexpressing cells.”
 
 Mouse twinfilin-2 occupies shorter stereocilia tips. [PMID:19955359] “Here we show that in the mouse cochlea the barbed end capping protein twinfilin 2 is present at the tips of middle and short rows of stereocilia from postnatal day 5 (P5) onward, which correlates with a time period when these rows stop growing.”
+
+PMID:19199708, Supplemental Table 2 (DOI 10.1021/pr800658c.s002), “Paratid Exosomes” sheet, row 164. The protein list identifies TWF2 in human parotid exosomes under its historical IPI accession. The measured columns from LocusID through Gene read “IPI00550917.3 Twinfilin-2 2 2 0.109 349 39548 6.9 0 TWF2”. The current human UniProt accession is Q6IBS0.
