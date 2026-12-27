@@ -64,6 +64,12 @@ case the deleted entry turned out to have carried four terms that neither live
 fragment now has, which was a genuine finding — but one that only came into view
 after the novelty claim was abandoned.
 
+Entry 2 below is the same hazard in a different costume: not a missed prior
+annotation, but a count of database entries read as a count of genes, and a
+family label read as though it carried biological content. Both times the
+conjecture's framing supplied the category, and the check that caught it was
+asking what the number actually counted.
+
 ## Register
 
 One row per conjecture taken up. `Adjudicated` is what the annotation record
@@ -111,6 +117,79 @@ the gene's PANTHER tree placement (ECOLI/aroD on `GO:0046279`, MYCTU/aroQ on
 `status_manager` recomputes, in both directions. Both are fixed. This is typical
 of the pattern: a conjecture's main value here was as a traversal order through
 a part of the corpus nobody had re-read.
+
+### 2. Shark olfactory receptors as a GPR139-like family
+
+| | |
+|---|---|
+| **Source** | [conjectures.claude.com/genome-gazing/22](https://conjectures.claude.com/genome-gazing/22) |
+| **Claim** | Most olfactory receptors in sharks may belong to a largely overlooked GPR139-like family |
+| **Taken up** | 2026-12 |
+| **Maturity** | Human review delivered; organismal claim untested, and the family premise inverted |
+
+**Adjudicated.** Human GPR139 (`Q6DWJ6`) was reviewed in full. Its orthosteric
+pocket is genuinely conserved in chondrichthyan GPR139 orthologs: across 31
+proteins from 25 cartilaginous fish species spanning chimaeras, sharks and rays,
+14 of 17 structure-defined pocket positions are invariant with human and R6.51 is
+present in 31 of 31, with the pocket more conserved than the protein carrying it
+(90.7% against 82.3% full length, paired Wilcoxon p = 1.8e-06). The 17 positions
+were fixed from the 7VUH cryo-EM structure before any comparison, so the test is
+not circular.
+
+**The family premise does not survive, and it inverts.** Of the 69 chondrichthyan
+UniProt entries in `PTHR46272`, only **5** are in the GPR139/GPR142 family — 2
+GPR139 orthologs in `SF3` and 3 GPR142 orthologs in `SF1` — with the three
+proteomes holding just one full-length GPR139 ortholog between them. The 58
+`SF6` entries share no UniRef50 cluster with either human receptor, and the
+`SF4+SF5+SF6` group (64 entries, 51 passing coverage) averages 16.1% identity
+across the pocket with R6.51 in 3.9%. Decisively for the conjecture, five long
+`SF6` representatives searched against 773 human reviewed class A GPCRs returned
+**olfactory receptors**, MRGPRE, taste 2 receptors and MC2R as their best hits,
+with GPR139 ranking 50th to 206th. So the shark sequences PANTHER files under the
+GPR139-like family are OR-like rather than GPR139-like — the family label is
+doing the work, and `PTHR46272` membership is not evidence that a shark sequence
+is GPR139-like. Arginine at 6x51 is likewise a family signature, not a GPR139
+marker: among the 288 human receptors in the GPCRdb class A TM6 alignment it
+occurs in GPR139, GPR142 and `NPY6R`, the last an expressed pseudogene truncated
+before TM7.
+
+**Also adjudicated, on the annotation layer.** InterPro `IPR052477` calls the
+family orphan and its machine-generated description asserts the members'
+endogenous ligands are unidentified. Two agonist classes are established on the
+human member, so both the description and the entry name are filed as
+`WRONG_STATEMENT` source defects against InterPro. The proposed opioid-receptor
+annotation was refined from `GO:0004985` to its child `GO:0038048` dynorphin
+receptor activity, every demonstrated opioid peptide ligand being
+prodynorphin-derived.
+
+**Left open.** The conjecture's own evidence, which this repository does not
+hold: nose transcript share of 92-98% across four species, 16-23x enrichment over
+brain, TRPC2 co-variation, and a blind test in the Greenland shark. None of that
+is touched by the family finding and it stands or falls on its own; what the
+finding removes is the inference that `PTHR46272` membership makes a shark
+sequence GPR139-like. If the conjecture's assignment rests on that membership,
+the overlap it reports may be an artifact of automatic assignment on unreviewed
+TrEMBL predictions. Also open: no chondrichthyan GPR139 ortholog has ever been
+expressed or assayed, so the ligand transfer is prediction; what the 58 `SF6`
+receptors actually are was shown only negatively; and whether the 288-receptor
+alignment excludes olfactory receptors was not checked against GPCRdb.
+
+**A lead this leaves.** `PTHR46272` looks over-inclusive in Chondrichthyes, and
+the analysis supplies a discriminating quartet at 3.36/6.54/7.35/7.43 for
+separating GPR139 from GPR142 — with the caveat that 3.36 alone misassigns
+chondrichthyan GPR139, which carries the GPR142 residue. This was deliberately
+**not** filed as a source defect: the alignment and UniRef work behind it was not
+reproduced, and the entries are chondrichthyan rather than human, so it is a
+`CHECK`-level query rather than a correction request.
+
+**Side effects.** The hazard in "The novelty trap" above recurred in a new
+costume and had to be corrected mid-session: a shark-repertoire comparison that
+counted entries in a database as though they were genes in a genome. Separately,
+the review rounds exposed a recurring fault of a different kind — changing one
+thing and not re-reading what depended on it, five times across the PR, twice
+inside the commit fixing the previous instance. It is recorded in the gene's
+append-only history records rather than here, where the next curator on GPR139
+will meet it.
 
 ## Adding an entry
 
