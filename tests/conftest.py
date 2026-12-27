@@ -31,6 +31,21 @@ def pytest_addoption(parser):
 
 
 @pytest.fixture(autouse=True)
+def _no_uniprot_http_waits(monkeypatch):
+    """Keep the shared UniProt helper's pacing and back-off out of the test suite.
+
+    Without this, any test that reaches a migrated caller pays 0.1 s of pacing
+    per request, and one that strays onto a failing network pays ~30 s of
+    back-off. Tests that check the waits patch ``uniprot_http._sleep`` again
+    themselves, which overrides this.
+    """
+    from ai_gene_review import uniprot_http
+
+    monkeypatch.setattr(uniprot_http, "_sleep", lambda _seconds: None)
+    monkeypatch.setattr(uniprot_http, "MIN_INTERVAL", 0)
+
+
+@pytest.fixture(autouse=True)
 def _vcr_cassette(request):
     """Auto-apply VCR cassette to @pytest.mark.integration tests.
 

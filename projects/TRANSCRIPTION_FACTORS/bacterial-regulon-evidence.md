@@ -84,6 +84,18 @@ analysis but do not become experiments on the KT2440 protein.
 enrichment tool, originally supporting human, mouse and Drosophila. No iRegulon
 integration was found in this repository; it is outside the KT2440 pilot.
 
+### Candidate fungal sources (outside the KT2440 pilot)
+
+Recorded for a possible future yeast/*Candida* pilot under the same three-layer
+rules. Checked 2026-12-23; nothing has been imported, and the counts below are
+source-record counts, not evidence counts.
+
+| Source | Possible use | Evidence and acquisition notes |
+|---|---|---|
+| [YEASTRACT+](https://yeastract-plus.org/) (YEASTRACT, [PathoYeastract](https://yeastract-plus.org/pathoyeastract/index.php)) | Regulatory relationships for *S. cerevisiae* and 12 other yeasts, including *C. albicans*, *C. glabrata*, *C. auris*, *C. parapsilosis*, *C. tropicalis* and *Cryptococcus neoformans* | Per-species regulation flat files (dated 2026-10-28) are listed on the [YEASTRACT download page](https://yeastract-plus.org/yeastract/scerevisiae/download.php); the PathoYeastract download link itself returned 404. Columns: TF, target, PMID, strain, `EvidenceCode` (Direct/Indirect), experiment, sign, environmental condition, log2FC. The *C. albicans* SC5314 file has 332,366 rows (148 TFs, 694 PMIDs); 17,567 are Direct. "Direct" denotes binding evidence (e.g. ChIP), not a validated functional site; "Indirect" rows are expression changes in deletion or overexpression strains, and sign comes from those. A single genome-wide screen contributes thousands of rows, so group by PMID and experiment before weighing. Motif-based "potential" regulations are predictions. No licence statement was found. Cite primary publications. |
+| [SGD](https://www.yeastgenome.org/) regulation data | *S. cerevisiae* regulator–target relationships | Locus regulation pages refused automated fetches; the backend endpoint `/backend/locus/<gene>/regulation_details` returns JSON with regulator, target, `regulation_of`, direction, evidence (ECO label), experiment, strain, condition (`happens_during`), `annotation_type` (high-throughput or manually curated) and reference. GCN4 has 1,760 records (1,735 high-throughput; direction null in 1,523). SGD documents importing YEASTRACT data and suppressing duplicates of its own curation, but the endpoint exposes no origin field, so reused assertions must be grouped by PMID. Bulk access is via YeastMine. |
+| [CGD](https://www.candidagenome.org/) | *Candida* GO, phenotype, expression and interaction context; TF identity | Actively maintained (download files dated through December 2026), but no structured regulation layer: the EFG1 locus page has GO, phenotype, expression, interaction and literature tabs, and target statements appear only in cited free-text descriptions and locus summary notes (EFG1 notes last updated 2011-03-29). Use these as literature leads, not as relationship records. |
+
 ## Existing implementation and prerequisites
 
 The [integration documentation](../../docs/imodulondb_integration.md) describes
