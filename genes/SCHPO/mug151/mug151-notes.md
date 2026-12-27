@@ -121,7 +121,7 @@ NOT KNOWN (genuine gaps):
 - GO:0005634 nucleus (IEA, GO_REF:0000044, SubCell): KEEP_AS_NON_CORE — consistent with
   UniProt ECO:0000250 nuclear location and family (nuclear transcriptional/splicing regulator).
   Localization, not the core "function".
-- GO:0006355 regulation of DNA-templated transcription (InterPro IPR012479) → UNDECIDED. The family assignment is secure. Its transfer to Mug151 requires evidence that the fission yeast protein participates in transcription. The comparison below describes the scope of the human experiment.
+- GO:0006355 regulation of DNA-templated transcription (InterPro IPR012479) → MARK_AS_OVER_ANNOTATED. The human promoter experiment supports a role for one member of the SAP30BP family. The mapping provides no evidence that fission yeast Mug151 shares that role. The source-defect entry asks InterPro to check the mapping's scope.
 - GO:0045814 negative regulation of gene expression, epigenetic (IC:PomBase): in the UniProt DR
   block but NOT in the GOA TSV snapshot — noted; consistent with the SAP30/Sin3-HDAC family
   hypothesis. (Not present as a row in `mug151-goa.tsv`, so not added as an existing_annotation
@@ -140,6 +140,12 @@ NOT KNOWN (genuine gaps):
 
 PubMed searches for mug151 or SPAC3H1.03 with pombe returned no indexed article. The accession-linked genome and meiotic-screen papers identify neither a molecular activity nor an experimentally localized Mug151 protein. A Europe PMC search using both names retrieved human spliceosome literature. QuickGO returns five rows for Q10069, including the PomBase ND in each aspect.
 
-The experimental support for transcription in this family comes from human HTRP in KMB-17 cells. The promoter result establishes a functional precedent for IPR012479. The experiment assayed the human protein. [PMID:21221920 "The protein HTRP (human transcription regulator protein) is encoded by the differential gene htrp and induced by Herpes simplex virus type 1 (HSV-1) infection in KMB-17 cells."] [PMID:21221920 "The results indicate that HTRP could inhibit the transcription of a viral promoter, whose interaction with SAP30 synergistically affects transcriptional inhibition of the viral genes, and is related to HDAC enzyme activity."]
+HTRP and HCNGP are synonyms of human SAP30BP (Q9UHR5). SAP30 is its interaction partner. The reviewed human record names the protein “Transcriptional regulator protein HCNGP” and lists HTRP in the GN synonyms. [UniProtKB Q9UHR5](https://www.uniprot.org/uniprotkb/Q9UHR5/entry)
+
+InterPro cites the earlier human HTRP interaction study for its co-repressor hypothesis. [IPR012479](https://www.ebi.ac.uk/interpro/entry/InterPro/IPR012479/) [PMID:15496587 "The results of a yeast two-hybrid experiment indicated that HTRP is indeed involved in the interaction with the SAP (mSin3-associate polypeptide) complex via SAP30."]
+
+The subsequent human study identifies KMB-17 cells for induction of HTRP. The abstract also reports promoter inhibition and leaves the cell line for that assay unspecified. [PMID:21221920 "The protein HTRP (human transcription regulator protein) is encoded by the differential gene htrp and induced by Herpes simplex virus type 1 (HSV-1) infection in KMB-17 cells."] [PMID:21221920 "The results indicate that HTRP could inhibit the transcription of a viral promoter, whose interaction with SAP30 synergistically affects transcriptional inhibition of the viral genes, and is related to HDAC enzyme activity."]
 
 The fission yeast deletion screen identified seven previously unrecognized meiotic genes. Its abstract gives no strain-specific result for SPAC3H1.03. The outstanding evidence request asks for the deletion genotype and phenotype. [PMID:16303567 "In the fission yeast Schizosaccharomyces pombe, we have deleted 175 meiotically upregulated genes and found seven genes not previously reported to be critical for meiotic events."]
+
+Table S1 lists mutants selected for two phenotypes. Mug151 is absent under both its symbol and SPAC3H1.03. A wild-type score for those endpoints and an untested strain would both explain that absence. A documented mug151 meiotic defect would make the BP ND stale. The strain-level result is still needed. [PMID:16303567, supplement p. 2, “Table S1. Summary of Mutants Showing Nuclear Missegregation and/or Sporulation-Defective Phenotypes”]
