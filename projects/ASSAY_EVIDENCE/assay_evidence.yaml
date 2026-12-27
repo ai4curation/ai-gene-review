@@ -8,13 +8,13 @@ description: >-
   to others that change with it. Project-local; not yet part of gene_review.yaml.
   See projects/ASSAY_EVIDENCE.md.
 license: CC0
-version: 0.1.0
+version: 0.3.0
 prefixes:
   linkml: https://w3id.org/linkml/
   assay_evidence: https://w3id.org/ai4curation/ai-gene-review/assay_evidence/
   ECO: http://purl.obolibrary.org/obo/ECO_
-  GO: http://purl.obolibrary.org/obo/GO_
   PMID: http://identifiers.org/pubmed/
+  DOI: https://doi.org/
   UniProtKB: http://identifiers.org/uniprot/
 default_prefix: assay_evidence
 default_range: string
@@ -43,14 +43,24 @@ classes:
         identifier: true
         description: Local identifier, e.g. PMID_16374543-fractionation.
       reference_id:
+        range: uriorcurie
         required: true
-        description: The publication the design comes from, as a CURIE (PMID:...).
+        pattern: "^(PMID:[0-9]+|DOI:10\\..+)$"
+        description: The publication the design comes from, as a PMID or DOI CURIE.
+      errata:
+        range: Erratum
+        multivalued: true
+        inlined_as_list: true
+        description: >-
+          Errata or corrections published for the reference. Recorded so that a
+          design whose numbers or figures were later corrected says so.
       evidence_depth:
         range: EvidenceDepthEnum
         required: true
         description: >-
           What the recorder read. A design read only from an abstract is recorded
-          with what the abstract states; unstated controls are not assumed.
+          with what the abstract states; unstated controls are not assumed. The
+          values are ordered, each including the one before.
       methods:
         range: OntologyTerm
         multivalued: true
@@ -68,18 +78,38 @@ classes:
         inlined_as_list: true
         required: true
         description: >-
-          Everything the design varies. A design that only watches an untouched
-          system after a stimulus records the stimulus with kind STIMULUS and no
-          gene-directed perturbation.
+          Everything the design varies, as far as the recorder could see. A design
+          that only watches an untouched system after a stimulus records the
+          stimulus with kind STIMULUS and no gene-directed perturbation. Whether this
+          list is complete is recorded in perturbation_coverage.
+      perturbation_coverage:
+        range: PerturbationCoverageEnum
+        required: true
+        description: >-
+          Whether the perturbations list is the whole design or only what the read
+          source states. An abstract rarely names every arm.
+      unseen_arms_considered:
+        range: UnseenArm
+        multivalued: true
+        inlined_as_list: true
+        description: >-
+          For a record whose perturbations are AS_STATED, the kinds of arm the
+          unread part of the source could hold, and whether each could change an
+          attribution or claim verdict. This makes the abstract-only reasoning
+          machine-readable instead of leaving it in prose.
       readouts:
         range: Readout
         multivalued: true
         inlined_as_list: true
         required: true
-      attribution:
+      attributions:
         range: Attribution
-        inlined: true
+        multivalued: true
+        inlined_as_list: true
         required: true
+        description: >-
+          One entry per gene product whose role the design is cited for. Co-active
+          paralogs that the design does not separate each get their own entry.
       claims:
         range: ClaimVerdict
         multivalued: true
@@ -91,13 +121,36 @@ classes:
         inlined_as_list: true
         description: Verbatim quotes from the reference that establish the design.
 
+  UnseenArm:
+    description: >-
+      A kind of perturbation arm that the recorder could not rule out from what was
+      read, with its consequence for the verdicts.
+    attributes:
+      kind:
+        range: PerturbationKindEnum
+        required: true
+      could_change_verdict:
+        range: boolean
+        required: true
+        description: >-
+          True if such an arm, were it present, could separate the co-varying gene
+          products or otherwise change a verdict on this record.
+      reason:
+        required: true
+
   OntologyTerm:
     description: An ontology class cited by CURIE and label.
     attributes:
       id:
+        range: uriorcurie
         required: true
+        pattern: "^ECO:[0-9]{7}$"
+        description: >-
+          The ECO class CURIE. Look it up (OLS or the ECO release) and record its
+          current label alongside; never write either from memory.
       label:
         required: true
+        description: The class label, verbatim from ECO.
 
   AssaySystem:
     description: The biological material the assay runs in.
@@ -116,10 +169,12 @@ classes:
         range: PerturbationKindEnum
         required: true
       targets:
+        range: uriorcurie
         multivalued: true
+        pattern: '^UniProtKB:([OPQ][0-9][A-Z0-9]{3}[0-9]|[A-NR-Z][0-9]([A-Z][A-Z0-9]{2}[0-9]){1,2})(-[0-9]+)?$'
         description: >-
-          Gene products the perturbation acts on (UniProtKB CURIEs or symbols).
-          Empty for a stimulus such as a drug that acts on no named gene product.
+          Gene products the perturbation acts on, as UniProtKB CURIEs. Empty for a
+          stimulus such as a drug that acts on no named gene product.
       selective:
         range: boolean
         description: >-
@@ -140,8 +195,13 @@ classes:
           (e.g. APOPTOSIS_CASPASE).
       proximity:
         range: ProximityEnum
+        description: >-
+          Proximity of this readout in this design. The catalog gives a default
+          per readout_class; the value recorded here wins, because the same
+          physical readout can sit differently in different designs.
       convergence:
         range: ConvergenceEnum
+        description: Convergence of this readout in this design; overrides the catalog default.
 
   Attribution:
     description: >-
@@ -149,13 +209,17 @@ classes:
       to others that change with it. Judged per gene product of interest.
     attributes:
       gene_product:
+        range: uriorcurie
         required: true
-        description: The gene product whose role is being attributed.
+        pattern: '^UniProtKB:([OPQ][0-9][A-Z0-9]{3}[0-9]|[A-NR-Z][0-9]([A-Z][A-Z0-9]{2}[0-9]){1,2})(-[0-9]+)?$'
+        description: The gene product whose role is being attributed, as a UniProtKB CURIE.
       status:
         range: AttributionStatusEnum
         required: true
       co_varying:
+        range: uriorcurie
         multivalued: true
+        pattern: '^UniProtKB:([OPQ][0-9][A-Z0-9]{3}[0-9]|[A-NR-Z][0-9]([A-Z][A-Z0-9]{2}[0-9]){1,2})(-[0-9]+)?$'
         description: >-
           Other gene products active in the same place and time that could produce
           the same readout and that the design does not separate.
@@ -178,17 +242,51 @@ classes:
     description: A verbatim quote from a reference.
     attributes:
       reference_id:
+        range: uriorcurie
         required: true
+        pattern: "^(PMID:[0-9]+|DOI:10\\..+)$"
       supporting_text:
         required: true
+
+  Erratum:
+    description: A published correction to a reference.
+    attributes:
+      citation:
+        required: true
+        description: The erratum as PubMed cites it, e.g. "Apoptosis. 2006 Mar;11(3):453."
+      content_checked:
+        range: boolean
+        required: true
+        description: >-
+          True if the recorder read the erratum and checked whether it affects the
+          recorded design.
 
 enums:
   EvidenceDepthEnum:
     permissible_values:
       ABSTRACT_ONLY:
+        rank: 1
+        description: Title and abstract only.
       FULL_TEXT:
-      FIGURES_AND_METHODS:
-        description: Full text including figure panels and methods were read.
+        rank: 2
+        description: >-
+          The main text, including methods and figure legends, as cached text. Figure
+          images and supplementary material were not seen.
+      FIGURES_AND_SUPPLEMENT:
+        rank: 3
+        description: >-
+          Everything in FULL_TEXT plus the figure images and the supplementary
+          material.
+
+  PerturbationCoverageEnum:
+    permissible_values:
+      AS_STATED:
+        description: >-
+          Only the arms the read source names; the unread part may hold more.
+      COMPLETE:
+        description: >-
+          The recorder read the methods describing this design, so every arm the
+          paper reports for it is listed.
 
   SystemKindEnum:
     permissible_values:
@@ -216,18 +314,29 @@ enums:
         description: Adding back a defined component, e.g. a purified enzyme to a purified substrate.
 
   ProximityEnum:
-    description: ASSAY_TO_FUNCTION proximity axis.
+    description: >-
+      ASSAY_TO_FUNCTION proximity axis. The catalog writes the values in lower case;
+      the aliases document the mapping but are not accepted as input, so upper-case
+      a catalog value before recording it.
     permissible_values:
       MOLECULAR:
+        aliases: [molecular]
         description: The readout measures the gene product's own activity or binding.
       PHENOTYPIC:
+        aliases: [phenotypic]
         description: The readout measures a downstream cellular state.
 
   ConvergenceEnum:
-    description: ASSAY_TO_FUNCTION convergence axis.
+    description: >-
+      ASSAY_TO_FUNCTION convergence axis. The catalog writes the values in lower case;
+      the aliases document the mapping but are not accepted as input, so upper-case
+      a catalog value before recording it.
     permissible_values:
       LOW:
+        aliases: [low]
+        description: A readout fairly specific to one process.
       HIGH:
+        aliases: [high]
         description: A hub readout that many upstream inputs move.
 
   AttributionStatusEnum:
@@ -245,6 +354,10 @@ enums:
     permissible_values:
       SUPPORTED:
       NOT_SUPPORTED:
-        description: The design cannot show the claim, whether or not the claim is true.
+        description: >-
+          The design cannot show the claim, whether or not the claim is true. On a
+          record whose perturbation_coverage is AS_STATED, use this only when no
+          entry in unseen_arms_considered has could_change_verdict true; otherwise
+          the claim is NOT_ASSESSABLE.
       NOT_ASSESSABLE:
         description: Depends on a part of the design the recorder could not see.
