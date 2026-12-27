@@ -48,3 +48,33 @@ uniprotkb:O75558	uniprotkb:Q52MB2	psi-mi:"MI:1356"(validated two hybrid)	pubmed:
 uniprotkb:O95872	uniprotkb:Q52MB2	psi-mi:"MI:1356"(validated two hybrid)	pubmed:32296183|imex:IM-25472	intact:EBI-24442411|imex:IM-25472-127537
 uniprotkb:Q14005-2	uniprotkb:Q52MB2	psi-mi:"MI:1356"(validated two hybrid)	pubmed:32296183|imex:IM-25472	intact:EBI-24403332|imex:IM-25472-123696
 ```
+
+## HPA export criteria and a single-antibody comparator
+
+[GO_REF:0000052](https://geneontology.org/GO_REF/0000052.html) restricts export to locations with literature support. Its description of the export grade reads “Supportive - Subcellular localization supported by literature.”
+
+[CCDC167 HPA record](https://www.proteinatlas.org/ENSG00000198937.xml). CCDC167 (Q9P0B6): HPA045215, Approved. Immunofluorescent staining of human cell line U2OS shows localization to cytosol and actin filaments. A-431 and U-251MG also show cytosol with this reagent.
+
+QuickGO returned zero HPA GO_REF:0000052 annotations for CCDC184 (Q52MB2) and CCDC167 (Q9P0B6). The same query returned one HPA nucleoplasm IDA for CCDC106 (Q9BWC9). Queries used assignedBy=HPA, reference=GO_REF:0000052 and the exact UniProt accession on 2026-12-27. The absence of an export is consistent with the published filter. No accession-specific exclusion reason is supplied.
+
+## Mitochondrial inventory
+
+[Human MitoCarta3.0](https://personal.broadinstitute.org/scalvo/MitoCarta3.0/human.mitocarta3.0.html). The human MitoCarta3.0 inventory contains 1,136 genes. A search of its symbols, aliases and identifiers found NDUFS1 and no match for CCDC184, C12orf68 or Q52MB2.
+
+## Screen partner identifiers
+
+The [UniProt P32969 record](https://www.uniprot.org/uniprotkb/P32969/entry) lists RPL9 first and links HGNC:10369 to that symbol. It also lists RPL9P7, RPL9P8 and RPL9P9 gene names. The binary assay identifies the accession and cannot resolve its locus of origin.
+
+```text
+DE   RecName: Full=Large ribosomal subunit protein uL6 {ECO:0000303|PubMed:24524803};
+GN   Name=RPL9; ORFNames=OK/SW-cl.103;
+DR   AGR; HGNC:10369; -.
+```
+
+The [IL16 record](https://www.uniprot.org/uniprotkb/Q14005/entry) identifies the isoform in the IntAct pair. UniProt describes maturation of isoform 2 as probable.
+
+```text
+IsoId=Q14005-2; Sequence=VSP_037459;
+Produced by alternative splicing of isoform
+CC       1. Is probably proteolytically processed to yield IL-16. {ECO:0000305}.
+```
