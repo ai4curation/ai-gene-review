@@ -89,8 +89,7 @@ than overwritten, because the two claims are not the same claim.
   which is worth noting since α2-antiplasmin inhibits plasmin rather than the activators,
   and the annotation exists anyway), and **SERPINA5 on 0** — the gap. For the superseded
   term `GO:0051918`, SERPINE1 carries 3 and SERPINF2 carries 2.
-  The figures of 14 and 4 below were counts across a *set* of haemostatic regulation terms,
-  not for any single term. SERPINC1 returns **0** for that term set, which at
+  SERPINC1 returns **0** for that term set, which at
   first looked like a convention against annotating these processes at all — but its own GOA
   file carries `GO:0030193` regulation of blood coagulation and `GO:0007596` blood
   coagulation, so it is annotated for its process too, just with an unsigned term. The
