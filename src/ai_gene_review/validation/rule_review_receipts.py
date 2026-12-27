@@ -26,7 +26,6 @@ import argparse
 import json
 import re
 import sys
-import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -36,6 +35,7 @@ from typing import Any, Callable, Dict, Iterator, List, Optional, Sequence, Set,
 
 import yaml
 
+from ai_gene_review import uniprot_http
 from ai_gene_review.validation.local_source_text import PROJECT_ROOT
 from ai_gene_review.validation.validation_report import (
     ValidationReport,
@@ -884,22 +884,11 @@ def check_meaning(
 # ---------------------------------------------------------------------------
 
 
-def _get_json(url: str, timeout: int = 30, attempts: int = 5) -> Any:
+def _get_json(url: str, timeout: int = 30) -> Any:
     """GET a JSON document, waiting and retrying when the server asks us to slow down."""
     request = urllib.request.Request(url, headers={"Accept": "application/json"})
-    for attempt in range(attempts):
-        try:
-            with urllib.request.urlopen(request, timeout=timeout) as response:  # noqa: S310 - fixed https hosts
-                return json.load(response)
-        except urllib.error.HTTPError as exc:
-            if exc.code not in (408, 429, 500, 502, 503, 504) or attempt == attempts - 1:
-                raise
-            time.sleep(2 ** (attempt + 1))
-        except TimeoutError:
-            if attempt == attempts - 1:
-                raise
-            time.sleep(2 ** (attempt + 1))
-    raise AssertionError("unreachable")
+    body, _ = uniprot_http.urlopen_read(request, timeout=timeout)
+    return json.loads(body)
 
 
 def experimental_annotations(accession: str, go_id: str) -> List[str]:

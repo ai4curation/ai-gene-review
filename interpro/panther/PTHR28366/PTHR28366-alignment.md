@@ -1,0 +1,38 @@
+# PTHR28366 family alignment
+
+PANTHER 19.0 places 30 animal sequences from 28 species in SF1. The 2026-12-26 PAINT extraction found no ancestral GO assertion among the 58 family node identifiers inspected.
+
+Source: PANTHER 19.0 release tree and alignment for PTHR28366. Using PantherRelease.tree and PantherRelease.alignment, enumerate leaves_below(tree.root) and compare each aligned sequence with the Q8NDD1 leaf. Count identical residues among columns occupied by residues in both leaves. Two leaves each represent STRPU and NEMVE. Budding yeast Faf1p is a literature comparator outside this release tree.
+
+Organism | Accession | Node | Identical / compared with human
+--- | --- | --- | ---
+HUMAN | Q8NDD1 | PTN002523821 | 269/269
+PANTR | H2Q1C4 | PTN002002171 | 262/268
+GORGO | G3QLM4 | PTN002822148 | 261/268
+MACMU | F6VSZ0 | PTN002002172 | 247/267
+MOUSE | Q8CIL4 | PTN002002167 | 181/265
+RAT | Q3KRF3 | PTN002002166 | 177/265
+BOVIN | G3X6V1 | PTN007821045 | 181/246
+PIG | F1RGS9 | PTN002002159 | 185/252
+HORSE | F6R5X3 | PTN002002160 | 207/267
+FELCA | M3W3U1 | PTN002002162 | 198/267
+CANLF | A0A8I3MC84 | PTN002002163 | 203/263
+MONDO | F7G0B1 | PTN002002173 | 165/265
+ORNAN | A0A6I8NK45 | PTN008410911 | 115/268
+CHICK | A0A8V0XYU2 | PTN009108498 | 105/248
+ANOCA | R4G9G1 | PTN002002175 | 115/266
+XENLA | A0A8J0VB28 | PTN009108500 | 105/262
+XENTR | F7A9C8 | PTN008623132 | 111/260
+ORYLA | H2MT97 | PTN002822152 | 103/240
+DANRE | B3DHE5 | PTN002002150 | 88/220
+LEPOC | W5NFK3 | PTN002822153 | 108/259
+CIOIN | F7A6R2 | PTN002002178 | 57/216
+STRPU | A0A7M7RIC5 | PTN008623134 | 61/244
+STRPU | A0A7M7PDE4 | PTN002002179 | 53/204
+DROME | Q9VZ02 | PTN004735557 | 43/145
+ANOGA | F5HMC9 | PTN002002183 | 33/138
+DAPPU | E9HCV0 | PTN002408085 | 52/223
+IXOSC | B7PZF1 | PTN002002181 | 56/219
+NEMVE | A7STP7 | PTN002002145 | 43/200
+NEMVE | A7T3G8 | PTN002002144 | 52/237
+TRIAD | B3RQD2 | PTN002002141 | 39/192

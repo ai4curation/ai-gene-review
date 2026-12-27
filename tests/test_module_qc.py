@@ -320,12 +320,33 @@ def test_bbsome_leaf_grounding():
     assert flagged == []
 
 
-def test_ras_mapk_flags_abstract_family_leaves():
-    # erk_cascade.yaml uses some FAMILY selectors without representatives.
-    data = load_module("erk_cascade.yaml")
+def test_family_leaf_without_representatives_is_flagged():
+    # A FAMILY selector that names no representative members has no concrete
+    # protein behind it. The case is inline so the check does not depend on a
+    # live module staying ungrounded.
+    data = {
+        "module": {
+            "id": "adaptor_step",
+            "annotons": [
+                {
+                    "id": "adaptor",
+                    "participant": {
+                        "selector_type": "FAMILY",
+                        "family": {"preferred_term": "GRB2/SHC adaptor proteins"},
+                    },
+                }
+            ],
+        }
+    }
     flagged = leaf_nodes_missing_representatives(data)
-    # At least one leaf (e.g. the SOS GEF step) lacks representative members.
-    assert any("FAMILY" in item["selector_types"] for item in flagged), flagged
+    assert [item["selector_types"] for item in flagged] == [["FAMILY"]], flagged
+
+
+def test_erk_cascade_leaf_grounding():
+    # erk_cascade.yaml used to be the live example of an ungrounded FAMILY
+    # leaf (the GRB2/SHC adaptor step). Every leaf now names representatives.
+    data = load_module("erk_cascade.yaml")
+    assert leaf_nodes_missing_representatives(data) == []
 
 
 def test_abstract_scope_skips_leaf_representative_grounding():
