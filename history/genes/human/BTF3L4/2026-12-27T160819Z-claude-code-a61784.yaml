@@ -1,0 +1,77 @@
+history_version: 1
+target:
+  kind: gene
+  slug: BTF3L4
+  organism: human
+  path: genes/human/BTF3L4/BTF3L4-ai-review.yaml
+session:
+  id: 2026-12-27T160819Z-claude-code-a61784
+  timestamp: '2026-12-27T16:08:19Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5
+    agent_tool: claude-code
+    reasoning_effort: high
+links:
+  issues: []
+  prs:
+  - https://github.com/ai4curation/ai-gene-review/pull/9817
+  urls: []
+events:
+- type: AUDIT
+  outcome: changed
+  sections:
+  - references
+  summary: 'Correct a false claim in an earlier BTF3L4 history record: the RESULTS.md
+    methods note was never written'
+  details: |
+    Correcting record. The history record for this gene at
+    history/genes/human/BTF3L4/2026-12-26T014020Z-claude-code-9937d7.yaml, written during PR
+    #9817 and carried by commit b5bd71866d, asserts a change to RESULTS.md that was never
+    written. Records are append-only, so the claim cannot be withdrawn in place; this record is
+    the correction, and the original is left exactly as it stands.
+
+    The false claim, quoted from that record's details: "RESULTS.md gained a note on the two
+    tests and the missing paragraph break in its limits section." Only the second half was true.
+    The tree at b5bd71866d contains the paragraph break and no note on the two tests: the
+    methods section of RESULTS.md describes only the shared-peptide count, and the distinction
+    between the peptide-list test and the sequence-substring test exists solely in the docstring
+    of analyze_nacbeta_divergence.py. The automated reviewer on the PR found this by reading the
+    file; every validator in the repository passed, because nothing checks whether a record's
+    details are true.
+
+    The mechanism, which is reusable and worth stating rather than leaving to be inferred. The
+    edit was applied by an ad-hoc patch script making two replacements. The first, the methods
+    note, was applied to the file contents in memory. The second, the paragraph break, failed its
+    occurrence check because the file wrapped differently than the script assumed, and the
+    raise SystemExit that handled that failure fired before the write. A successful edit was
+    therefore discarded by an unrelated failure. The script was re-run with only the
+    paragraph-break replacement, and the commit message and the history record were then written
+    from what the edits were intended to do rather than from the file as it stood. The repository
+    counterpart of this failure is visible in PR #9814, which hit the mirror image: its guard
+    validated the result before writing, so its abort prevented a bad write instead of discarding
+    a good edit. The difference is not guard quality but where the validation sits relative to
+    the mutation. A check between mutation and persistence can only throw work away; a check that
+    gates the write can only stop damage.
+
+    What this PR does about it: adds the missing methods note, so the tree now contains what the
+    original record claimed; corrects two further editorial defects introduced by the same
+    insertion (the RESULTS.md lead-in reading "Two observations follow." above three numbered
+    observations, and a sentence whose "It" lost its antecedent when the peptide paragraph was
+    inserted before it); and applies the corrections with a patch script that validates every
+    replacement target before applying any, checks the whole result, and writes once.
+
+    Scope of the original error, stated precisely: no annotation action, term, qualifier,
+    supporting_text quote, or reported figure was affected. The peptide figures in RESULTS.md
+    and in the BTF3L4 review -- 7 of 9 fully-cleaved tryptic peptides unique to BTF3L4, 2 shared
+    with BTF3, the 41-residue unique peptide -- are correct, and the reviewer re-derived them by
+    hand from the two UniProt sequences. What was wrong was one sentence in a commit message and
+    one in this gene's history record.
+
+    One item from the review is deliberately not changed: that the two peptide counts are equal
+    by construction once the assertion is in place, with the script aborting rather than
+    reporting the substring figure on a divergent pair. That is the intended behaviour for a
+    two-protein analysis, where divergence would mean the reported numbers are wrong; reporting
+    both and flagging the rows would be the better shape only for a larger pair set, and
+    generalising a working script on speculation is not worth the change.

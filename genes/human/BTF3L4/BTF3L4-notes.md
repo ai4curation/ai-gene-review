@@ -227,3 +227,41 @@ review's notes field was renumbered (the holdase paragraph had landed before the
 so it read "Three further points ... First ... Second ... A fourth ... Third"); it now reads
 First/Second/Third/Fourth with the holdase point last. The PR body table had already been
 corrected in place without a commit.
+
+### Correction, 2026-12-27
+
+PR #9817 merged on 27 Dec with three editorial defects in
+`BTF3L4-bioinformatics/RESULTS.md` and, more seriously, with a history record asserting a
+change to that file which was never written. This entry records the fix; the correcting
+history record carries the full account.
+
+The claim, from `history/genes/human/BTF3L4/2026-12-26T014020Z-claude-code-9937d7.yaml`:
+"RESULTS.md gained a note on the two tests and the missing paragraph break in its limits
+section." Only the paragraph break was true. The methods section described just the
+shared-peptide count, and the distinction between the peptide-list test and the
+sequence-substring test lived solely in the script's docstring.
+
+Why: an ad-hoc patch script applied the methods-note replacement to the file contents in
+memory, then failed the occurrence check on the second replacement because the file wrapped
+differently than assumed, and the `raise SystemExit` handling that failure fired before the
+write. A successful edit was discarded by an unrelated failure. The script was re-run with
+only the second replacement, and the commit message and the history record were written from
+what the edits were meant to do rather than from the file. The reviewer found it by reading
+the file; every validator passed, because nothing checks whether a record's `details` are
+true.
+
+Fixed here: the methods note is added, so the tree now contains what the record claimed; the
+lead-in that read "Two observations follow." above three numbered observations now reads
+"Three"; and the sentence whose "It" lost its antecedent when the peptide paragraph was
+inserted before it now names its subject. None of the reported figures changed — 7 of 9
+fully-cleaved tryptic peptides unique to BTF3L4, 2 shared, the 41-residue peptide — and the
+reviewer re-derived them by hand from the two UniProt sequences.
+
+The structural lesson, which is the reusable part: a check sitting between mutation and
+persistence can only throw work away, whereas a check that gates the write can only stop
+damage. PR #9814 hit the mirror image of this on the same day — its guard validated the
+result before writing, so its abort prevented a bad write instead of discarding a good edit.
+The corrections in this PR were applied by a script that validates every replacement target
+before applying any, checks the whole result, and writes once. That script's own first dry
+run earned its keep by refusing to write when an over-strict column check would have
+condemned two legitimately long markdown table rows.
