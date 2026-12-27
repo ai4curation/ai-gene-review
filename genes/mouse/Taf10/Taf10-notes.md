@@ -97,9 +97,10 @@ the underlying consortium decision is cited with them.
   row. Withdrawn, because capturing stoichiometry of protein interactions is outside
   GO's scope by that decision, even though `GO:0046982` is still live. `GO:0030674` protein-macromolecule adaptor activity is proposed
   instead, which records the bridging without asserting a stoichiometric state. The
-  existing `GO:0042802` identical protein binding rows are `KEEP_AS_NON_CORE`, per
-  the go-annotation 2682 per-evidence-code handling for an IPI-sourced
-  self-association whose function does not depend on it.
+  existing `GO:0042802` identical protein binding rows are `UNDECIDED`, with an open
+  full-text request on PMID:7923369 — see *Identical protein binding: corrected after
+  review* below, which records why the go-annotation 2682 per-evidence-code reading
+  was withdrawn for these rows.
 - **Subunit MFs** (2020 Complex Working Group: adaptors and structural subunits get
   their own MF terms rather than `contributes_to` the complex's activity; restated as
   PC-7): the `GO:0004402` histone acetyltransferase rows are
