@@ -6,6 +6,7 @@ from pathlib import Path
 import pytest
 
 from ai_gene_review.validation.ci_scope import (
+    GENE_QUOTE_BASELINES,
     QUOTE_BASELINES,
     Revisions,
     changed_paths,
@@ -154,7 +155,7 @@ def test_family_selection(repo, edits, expected):
     assert _families(repo, edits) == expected
 
 
-LOCAL, LRV, _ = QUOTE_BASELINES
+LOCAL, LRV = GENE_QUOTE_BASELINES
 AAA, BBB = "genes/human/AAA/AAA-ai-review.yaml", "genes/human/BBB/BBB-ai-review.yaml"
 
 

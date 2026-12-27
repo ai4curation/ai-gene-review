@@ -61,16 +61,15 @@ FULL_RUN_PATTERNS = (
     "interpro/panther/panther-members-overrides.tsv",
 )
 
-#: Lists of known failing quotes. An entry only downgrades one quote's failure in
-#: one file, so a change affects the files whose entries changed, not every file.
-#: ``just validate-quotes`` rechecks the whole repository outside gene reviews on
-#: every run; :func:`select_baselined_reviews` names the gene reviews to recheck.
-#: The ``infra`` filter in ``.github/ci-path-filters.yaml`` leaves out the same files.
-QUOTE_BASELINES = (
-    "conf/local_quote_baseline.yaml",
-    "conf/lrv_upgrade_baseline.yaml",
-    "conf/quote_check_baseline.yaml",
-)
+#: Lists of known failing quotes in gene reviews. An entry only downgrades one
+#: quote's failure in one file, so a change affects the reviews whose entries
+#: changed (:func:`select_baselined_reviews`), not every review.
+GENE_QUOTE_BASELINES = ("conf/local_quote_baseline.yaml", "conf/lrv_upgrade_baseline.yaml")
+#: Every quote baseline. ``just validate-quotes`` rechecks the whole repository
+#: outside gene reviews on every run, so ``quote_check_baseline.yaml``, which only
+#: lists such files, needs no selection. The ``infra`` filter in
+#: ``.github/ci-path-filters.yaml`` leaves these files out.
+QUOTE_BASELINES = (*GENE_QUOTE_BASELINES, "conf/quote_check_baseline.yaml")
 
 FAMILY_DIR_RE = re.compile(r"^interpro/panther/(PTHR\d+)/")
 PFAM_DIR_RE = re.compile(r"^interpro/pfam/(PF\d+)/")
@@ -312,7 +311,7 @@ def select_modules(paths: list[str], root: Path, revisions: Revisions) -> Option
 
 
 def baseline_entries(text: str) -> set[tuple[str, ...]]:
-    """Return a quote baseline's entries as tuples that start with the file name.
+    """Return a gene quote baseline's entries as tuples that start with the file name.
 
     >>> sorted(baseline_entries("entries: {a.yaml: [d1, d2]}"))
     [('a.yaml', 'd1'), ('a.yaml', 'd2')]
@@ -326,7 +325,7 @@ def baseline_entries(text: str) -> set[tuple[str, ...]]:
 
 
 def select_baselined_reviews(path: str, root: Path, revisions: Revisions) -> list[Path]:
-    """Return the gene reviews whose entries in the quote baseline at *path* changed.
+    """Return the gene reviews whose entries changed in *path*, one of ``GENE_QUOTE_BASELINES``.
 
     When only one revision has the file, every review it lists is returned.
     """
