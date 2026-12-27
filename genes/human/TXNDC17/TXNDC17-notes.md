@@ -15,3 +15,7 @@ The HEK293 rescue requires the active site. [PMID:38811853] “Kinetic assays co
 Decysteinylation can restore peroxiredoxin activity. [PMID:38811853] “TRP14 can also reduce cysteinyl moieties on proteins, rescuing their activities as here shown with cysteinylated peroxiredoxin 2.”
 
 Denitrosylation was measured with human cell-derived substrates. [PMID:24778250] “We also found that TRP14 is an efficient S-denitrosylase with similar efficiency as Trx1 in catalyzing TrxR1-dependent denitrosylation of S-nitrosylated glutathione or of HEK293 cell-derived S-nitrosoproteins.”
+
+The reactivation of two inhibited enzymes supports a secondary S-denitrosylase activity. The physiological substrates in intact cells remain open. [PMID:24778250] “Consequently, nitrosylated and thereby inactivated caspase 3 or cathepsin B could be reactivated through either Trx1- or TRP14-catalyzed denitrosylation reactions.”
+
+The UniProt FUNCTION statement cites PMID:14607843 and PMID:14607844 for peroxidase activity. Pader et al. directly measured peroxide turnover in a coupled assay at millimolar peroxide (Table 1, Figure 3). I retain the in-vitro result and leave cellular peroxide clearance open. [PMID:24778250, Figure 3] “TRP14 can reduce H2O2 and is in contrast to Trx1 not inactivated by high H2O2 levels.”
