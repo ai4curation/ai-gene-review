@@ -10,7 +10,7 @@ python "$dir/representatives.py" > "$dir/representatives.tsv"
 python -c 'from collections import Counter; from pathlib import Path; from ai_gene_review.etl.panther_release import PantherRelease; t=PantherRelease(Path(".cache/panther_release/PANTHER19.0.sqlite")).tree("PTHR22708"); print(Counter(t.subfamily_of[k] for k,n in t.nodes.items() if n.long_id))'
 ```
 
-The interaction table matches each imported human protein-binding row by target, partner and PMID. It preserves tested isoforms, fragment ranges and assay details. Seven screen partners matched IntAct. For IFT88, the search returned no matching IntAct record for PMID:30388400. The human coimmunoprecipitation is documented in that paper.
+The interaction table matches each imported human protein-binding row by target, partner and PMID. It preserves tested isoforms, fragment ranges and assay details. The table contains 21 distinct IntAct records for seven screen partners, with three assay records per partner. For IFT88, the search returned no matching IntAct record for PMID:30388400. The human coimmunoprecipitation is documented in that paper.
 
 ```sh
 python "$dir/interactions.py" > "$dir/interactions.tsv"
