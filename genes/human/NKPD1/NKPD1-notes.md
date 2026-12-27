@@ -9,3 +9,5 @@
 The checked database records are in NKPD1-source-records.md. The three UniProt transmembrane spans are sequence predictions on Q17RQ9. The clinical residue numbering above belongs to the transcript specified by the authors. The HPA observations use one antibody across several lines.
 
 The automated research providers returned no report. The two primary studies were examined directly. The cited paper excerpts are in the publication caches.
+
+The canonical Walker A pattern was absent from the complete 610-residue human protein. The same search recovered the expected motif in HRAS. The sequence check and its limits are recorded in [RESULTS.md](NKPD1-bioinformatics/RESULTS.md). The three predicted membrane spans fall inside the annotated KAP domain. Aravind et al. used comparative sequence and structure prediction to identify membrane-spanning inserts in KAP proteins. “A unique feature of all eukaryotic and certain bacterial KAP NTPases is the presence of two or four transmembrane helices inserted into the P-loop NTPase domain.” This family model leaves the topology of endogenous NKPD1 open. [PMID:15128444](https://pubmed.ncbi.nlm.nih.gov/15128444/)
