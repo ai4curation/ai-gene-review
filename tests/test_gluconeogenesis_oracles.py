@@ -127,6 +127,15 @@ def test_committed_presence_cache_encodes_the_direct_route(
         assert not matrix[org]["MJ0100"], org
 
 
+def test_committed_presence_cache_keeps_the_plant_route_out_of_prokaryotes(
+    kegg_oracle: ModuleType,
+) -> None:
+    """Homoserine kinase is nearly universal; the plant gamma-synthase is what decides."""
+    matrix = kegg_oracle.load_cache()
+    assert sum(row["HSK"] for row in matrix.values()) == 7
+    assert not any(row["CGS1"] for row in matrix.values())
+
+
 # --------------------------------------------------------------------------- #
 # zonation_oracle.expressed: a relative threshold needs an absolute floor       #
 # --------------------------------------------------------------------------- #

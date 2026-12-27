@@ -9,18 +9,18 @@ autolink_gene_symbols: false
 [parent project ← Pathway satisfiability](../../PATHWAY_SATISFIABILITY.md)
 
 We evaluated 229 plant-relevant modules against the complete *Arabidopsis thaliana* Col-0 proteome
-(27,636 genes, chloroplast and mitochondrial genomes included), and 787 other modules as controls.
+(27,636 genes, chloroplast and mitochondrial genomes included), and 820 other modules as controls.
 
 ## Result
 
-- **159 of 229 modules pass**: 97 with full support, 62 with weaker support.
-- **61 fail.** In 16 the process really is missing from Arabidopsis. In the other 45 the failure does not show
+- **162 of 229 modules pass**: 99 with full support, 63 with weaker support.
+- **58 fail.** In 16 the process really is missing from Arabidopsis. In the other 42 the failure does not show
   that a pathway is missing. Mostly the module leaves out the plant version of a step or cannot find the plant protein.
 - **9 cannot be tested**, among them photosynthesis and oxidative phosphorylation, because key steps name no
   protein or family.
-- **A failure is a reason to look at the module first.** Of the 82 modules that the
-  [Arabidopsis pathway map](../../ARATH/ARATH-pathway-map.yaml) lists as running in Arabidopsis, 8 fail, and none
-  of the 8 is evidence that Arabidopsis lacks the pathway.
+- **A failure is a reason to look at the module first.** Of the 83 modules that the
+  [Arabidopsis pathway map](../../ARATH/ARATH-pathway-map.yaml) lists as running in Arabidopsis, 6 fail, and none
+  of the 6 is evidence that Arabidopsis lacks the pathway.
 - **A pass on a plant module often tells us little.** Of the 51 modules scoped to plants, 48 pass. Only 22 pass when
   the Arabidopsis proteins they name are ignored.
 
@@ -28,47 +28,57 @@ We evaluated 229 plant-relevant modules against the complete *Arabidopsis thalia
 |---|--:|--:|--:|--:|--:|--:|
 | Declared for plants | 51 | 42 | 2 | 4 | 2 | 1 |
 | Declared for eukaryotes | 71 | 23 | 19 | 5 | 1 | 23 |
-| No taxon, names plants or Arabidopsis | 38 | 16 | 1 | 11 | 3 | 7 |
+| No taxon, names plants or Arabidopsis | 38 | 18 | 2 | 11 | 3 | 4 |
 | No taxon, conserved process | 61 | 16 | 8 | 12 | 1 | 24 |
 | Declared for another taxon, but on the Arabidopsis map | 3 | 0 | 0 | 0 | 0 | 3 |
 | Plant outgroups (tobacco, rice, C4, CAM, *Chlamydomonas*) | 5 | 0 | 0 | 0 | 2 | 3 |
-| **Plant run** | **229** | **97** | **30** | **32** | **9** | **61** |
-| Controls (all other modules) | 787 | 57 | 48 | 60 | 42 | 580 |
+| **Plant run** | **229** | **99** | **31** | **32** | **9** | **58** |
+| Controls (all other modules) | 820 | 63 | 49 | 62 | 42 | 604 |
 
 [module-table.md](module-table.md) lists every module. [adjudications.yaml](adjudications.yaml) gives the reading and
 evidence for every module that fails or cannot be tested.
 
-## Why 61 modules fail
+## Why 58 modules fail
 
 | Cause | Modules | Examples |
 |---|--:|---|
 | Arabidopsis does not run the process | 16 | cilium (4 modules), phagocytosis (4), carnitine shuttle, animal GPCR signalling, 3 outgroups |
 | The Arabidopsis protein exists, the module cannot find it | 13 | ISD11, securin, CDK inhibitor, ND6, SDH4 |
-| The plant uses another route that is not modelled | 11 | lysine, methionine, thiamine, phosphatidylserine, ubiquinone, nucleoside breakdown |
-| A step from another lineage is required | 10 | bacterial malate:quinone oxidoreductase in the TCA cycle, antizyme, GCLM, Polo kinase |
+| The plant uses another route that is not modelled | 9 | thiamine, phosphatidylserine, ubiquinone, nucleoside breakdown |
+| A step from another lineage is required | 9 | antizyme, GCLM, Polo kinase |
 | No Arabidopsis protein is known for the step | 5 | siroheme (precorrin-2 dehydrogenase), dolichol (DHRSX steps) |
 | Nothing found, but the protein is too short to rule out | 5 | human complex I and IV accessory subunits |
 | Col-0 carries an inactive allele | 1 | FRI in vernalization |
 
-If the three module-side causes were fixed, 25 of the 45 modules would pass, 2 would become untestable and 18
+If the three module-side causes were fixed, 22 of the 42 modules would pass, 2 would become untestable and 18
 would still fail.
+
+### Modules fixed after the first run
+
+The first run had 61 failures. Three were faults in the modules, which are now fixed. The other verdicts did not change.
+
+| Module | Fault | Fix | Arabidopsis now |
+|---|---|---|---|
+| TCA cycle | malate dehydrogenase and malate:quinone oxidoreductase were both required | either is enough; plant SDH4 family added | passes, unconfirmed |
+| Lysine | only the bacterial succinylase route | LL-diaminopimelate aminotransferase route added | full support |
+| Methionine | only acylated homoserine | O-phosphohomoserine route added | full support |
+
+TCA is unconfirmed because GOA does not annotate SDH3-1 and SDH3-2 to succinate dehydrogenase activity.
+
+Three steps of the methionine module also named GO terms as broad as "sulfurtransferase activity", which all 13
+proteomes we tried satisfy. Those steps are now identified by protein family, and human, *Rickettsia*, *Chlamydia* and
+*Buchnera* no longer pass its homocysteine step.
 
 ### Changes that would help most
 
-1. **TCA cycle:** make NAD-dependent malate dehydrogenase and malate:quinone oxidoreductase alternatives. As
-   written, both are required, so no eukaryote can pass.
-2. **Lysine and methionine:** add the LL-diaminopimelate aminotransferase and homoserine kinase routes. These are
-   the main routes in plants.
-3. **Photosynthesis, Calvin cycle and oxphos:** name a family or protein at the empty steps. Oxphos could refer to
+1. **Photosynthesis, Calvin cycle and oxphos:** name a family or protein at the empty steps. Oxphos could refer to
    the five mitochondrial complex modules.
-4. **PANTHER families:** add the ones that hold the plant proteins. PANTHER files several plant proteins apart from their
-   animal counterparts: ISD11 (PTHR47158), ND6 (PTHR33269), SDH4 (PTHR36358), COX6B (PTHR46281), complex III subunit 8
-   (PTHR34559), NDUFB8 (PTHR36401), PIGP (PTHR47681) and PIGQ (PTHR47555).
-5. **Arabidopsis pathway map:** review four rows. `eukaryotic_thiamine_biosynthesis` and
-   `cdp_dag_phospholipid_synthesis` model the yeast route, `methionine_biosynthesis` lacks the plant one, and
-   `galactose_leloir_pathway` is discussed below.
-
-No module or map was changed here.
+2. **PANTHER families:** add the ones that hold the plant proteins. PANTHER files several plant proteins apart from their
+   animal counterparts: ISD11 (PTHR47158), ND6 (PTHR33269), SDH4 (PTHR36358, still missing from the complex II
+   module), COX6B (PTHR46281), complex III subunit 8 (PTHR34559), NDUFB8 (PTHR36401), PIGP (PTHR47681) and PIGQ
+   (PTHR47555).
+3. **Arabidopsis pathway map:** review three rows. `eukaryotic_thiamine_biosynthesis` and
+   `cdp_dag_phospholipid_synthesis` model the yeast route, and `galactose_leloir_pathway` is discussed below.
 
 ## Passes that do not hold
 
@@ -82,23 +92,23 @@ No module or map was changed here.
 - **Contractile vacuole.** Arabidopsis has none, but every part is shared machinery.
 - **Peroxisomal beta-oxidation.** The verdict is right, but the SCP2 step is filled by two chlorophyll *b* reductases.
 
-These five were found by reading the weaker passes. The 97 fully supported passes were not each reviewed.
+These five were found by reading the weaker passes. The 99 fully supported passes were not each reviewed.
 
 ## How far to trust a verdict
 
-- **Full support is fairly specific.** Of 404 control modules declared for animals, 46 (11%) reach it. Judging by their
+- **Full support is fairly specific.** Of 484 control modules declared for animals, 47 (10%) reach it. Judging by their
   titles, these are conserved machinery such as COPI, Arp2/3, the exosome and cohesin.
-- **The two weaker levels are not specific.** Another 46 animal modules reach them, including necroptosis, NMDA receptor
+- **The two weaker levels are not specific.** Another 50 animal modules reach them, including necroptosis, NMDA receptor
   gating and prostanoid synthesis. Use these levels to find annotation gaps, not to claim that a pathway runs.
 - **Gene content does not show use.** C4 and CAM photosynthesis are not blocked by any missing gene. Only untestable
   steps stop them from passing, although Arabidopsis is a C3 plant.
-- **"No family member" is weak evidence of absence.** We searched the proteome again with phmmer for 169 failed steps.
-  Of the 85 in modules whose process Arabidopsis does have, 13 had a reciprocal best hit. UniProt or the literature
+- **"No family member" is weak evidence of absence.** We searched the proteome again with phmmer for 161 failed steps.
+  Of the 77 in modules whose process Arabidopsis does have, 12 had a reciprocal best hit. UniProt or the literature
   supplied more, such as securin and GET2, which sequence search cannot find. Not every reciprocal hit is a real
   carrier, so each one was read.
 - **The reference proteome needed a repair.** UniProt's `UP000006548` now holds nuclear genes only, although it still
   reports 100% BUSCO. We added the 194 organelle proteins from `UP001984100`. Without them photosynthesis lacks PsaC.
-- **The cut-off for "by function" matters little.** The plant run has 60, 61 and 61 failures at limits of 25, 100
+- **The cut-off for "by function" matters little.** The plant run has 58, 58 and 57 failures at limits of 25, 100
   and 400 genes per function.
 
 ## Leads for annotation
@@ -107,8 +117,8 @@ These five were found by reading the weaker passes. The 97 fully supported passe
   reductase steps of dolichol synthesis. These may be real knowledge gaps. One literature search was done for the
   first and none for the others.
 - **At5g61220** is the reciprocal best hit of human ISD11, but GOA has only a "no data" function row for it.
-- **30 modules** pass only through a protein that GOA does not annotate to the step's function. Examples are RID2
-  (the BUD23 methyltransferase), CBF5, TUN (ALG1), MCCA and MCCB. `results.yaml` lists the steps.
+- **31 modules** pass only through a protein that GOA does not annotate to the step's function. Examples are RID2
+  (the BUD23 methyltransferase), CBF5, TUN (ALG1), MCCA, MCCB, SDH3-1 and SDH3-2. `results.yaml` lists the steps.
 
 ## Method
 
@@ -136,14 +146,16 @@ module. "If the module were fixed" counts a step as present when its adjudicated
 module-side causes.
 
 **Scope.** The plant run holds modules that declare a taxon in the Arabidopsis lineage. It also holds modules without a
-taxon that name an Arabidopsis protein or are on the pathway map. [scope.yaml](scope.yaml) adds 75 by hand, each with a
+taxon that name an Arabidopsis protein or are on the pathway map. [scope.yaml](scope.yaml) adds 74 by hand, each with a
 reason. The 61 conserved ones are a judgement call: most were modelled on human proteins, which is why 24 of them fail.
 
 **Basis of the readings.** Each reading in `adjudications.yaml` says what it rests on. Seven steps rest partly on
 background knowledge that was not checked against a source here, and the ones about cilia, phagocytosis and the
 outgroups have no step-level evidence beyond the missing proteins.
 
-**Snapshot.** GOA of 2026-12-02, PANTHER 19.0, modules at commit `4d80d88947`.
+**Snapshot.** GOA of 2026-12-02, PANTHER 19.0, modules at commit `9b5366e151` plus the three fixes above. The first run
+used `4d80d88947` and 787 controls. It counted 404 animal modules from a short list of taxa; the count above uses the
+full lineage.
 
 ## Reproduce
 

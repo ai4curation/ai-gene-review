@@ -32,9 +32,13 @@ def route_signature(route_symbols: set[str]) -> str:
     'metA(succinyl) | trans-sulfuration(metB+metC) | metE(no-B12)'
     >>> route_signature({"MJ0100", "MJ0099", "metH"})
     'aspartate-semialdehyde sulfurtransfer (MJ0100+MJ0099) | metH(B12)'
+    >>> route_signature({"HSK", "CGS1", "metC", "metE"})
+    'O-phosphohomoserine trans-sulfuration (HSK+CGS1+metC) | metE(no-B12)'
     """
     if "MJ0100" in route_symbols:
         homocysteine = "aspartate-semialdehyde sulfurtransfer (MJ0100+MJ0099)"
+    elif "CGS1" in route_symbols:
+        homocysteine = "O-phosphohomoserine trans-sulfuration (HSK+CGS1+metC)"
     else:
         acyl = ("metA(succinyl)" if "metA" in route_symbols
                 else "metX(acetyl)" if "metX" in route_symbols

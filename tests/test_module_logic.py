@@ -206,15 +206,16 @@ def test_methionine_template_structure():
     circuit = compile_module_file(METHIONINE)
     # Two required steps: reach homocysteine, then methylate it. Acylation and
     # sulfur incorporation are nested *inside* the acyl-homoserine branch, because
-    # the aspartate-semialdehyde route bypasses both.
+    # the plant and aspartate-semialdehyde routes bypass both.
     assert [step_id(c) for c in circuit.children] == [
         "homocysteine_formation", "methylation"]
-    # 6 acyl-homoserine routes (2 acyl x 3 sulfur) + 1 direct route, x 2 synthases
-    assert len(enumerate_routes(circuit)) == 14
+    # 6 acyl-homoserine routes (2 acyl x 3 sulfur) + 1 plant route + 1 direct route,
+    # x 2 synthases
+    assert len(enumerate_routes(circuit)) == 16
     # every step is an OR, so no enzyme is universally required
     assert core_atoms(circuit) == []
     assert sorted({a.gene_symbol for a in iter_atoms(circuit)}) == [
-        "MJ0099", "MJ0100", "metA", "metB", "metC", "metE", "metH",
+        "CGS1", "HSK", "MJ0099", "MJ0100", "metA", "metB", "metC", "metE", "metH",
         "metX", "metY", "metZ"]
 
 
@@ -238,6 +239,12 @@ def test_methionine_template_structure():
         ({"MJ0100", "MJ0099", "metE"}, True, []),
         # ...but the direct route needs BOTH subunits: the catalytic one alone is a gap
         ({"MJ0100", "metE"}, False, ["homocysteine_formation"]),
+        # Arabidopsis: no acyltransferase; homoserine kinase feeds a plant-type synthase
+        ({"HSK", "CGS1", "metC", "metE"}, True, []),
+        # ...but homoserine kinase must not rescue a bacterium that has lost its
+        # acyltransferase: most bacteria keep the kinase for threonine synthesis, and
+        # bacterial gamma-synthase does not take O-phosphohomoserine
+        ({"HSK", "metB", "metC", "metE"}, False, ["homocysteine_formation"]),
         # missing only the methylation step
         ({"metA", "metB", "metC"}, False, ["methylation"]),
     ],
@@ -251,6 +258,53 @@ def test_methionine_genome_reconstruction(present, found, gaps):
 
     assert is_satisfied(circuit, holds) is found
     assert [step_id(s) for s in unsatisfied_steps(circuit, holds)] == gaps
+
+
+@pytest.mark.skipif(not METHIONINE.exists(), reason="module file absent")
+def test_methionine_steps_are_not_grounded_in_class_level_terms():
+    """A step grounded only in a broad GO class holds in every genome.
+
+    MetZ and the aspartate-semialdehyde subunits once carried such parents, so
+    homocysteine formation was satisfied in human and Rickettsia.
+    """
+    broad = {"GO:0016765", "GO:0016783", "GO:0051539"}
+    circuit = compile_module_file(METHIONINE)
+    assert not [a.node_id for a in iter_atoms(circuit) if broad & set(a.function_ids)]
+
+
+# Either enzyme is enough at these steps; written as parallel annotons they were all
+# required, which no organism that uses only one of them could satisfy.
+@pytest.mark.parametrize(
+    "module,alternatives",
+    [
+        ("tca_cycle", [
+            {"malate_dehydrogenase_nad_activity"},
+            {"ldh_like_malate_dehydrogenase_nad_activity"},
+            {"malate_dehydrogenase_quinone_activity"},
+        ]),
+        ("lysine_biosynthesis", [
+            {"dapD_type1_activity", "argD_dapC_activity", "dapE_activity"},
+            {"dapD_type2_activity", "dapC_activity", "dapE_activity"},
+            {"dapL1_activity"},
+            {"dapL2_activity"},
+        ]),
+    ],
+)
+def test_alternative_enzymes_are_alternatives(module, alternatives):
+    """Each alternative completes the module alone, and none of them is a gap."""
+    circuit = compile_module_file(Path(f"modules/{module}.yaml"))
+    swappable = set().union(*alternatives)
+    assert swappable <= {a.node_id for a in iter_atoms(circuit)}
+    for group in alternatives:
+        assert is_satisfied(circuit, lambda a: a.node_id not in swappable or a.node_id in group)
+    assert not is_satisfied(circuit, lambda a: a.node_id not in swappable)
+
+
+def test_lysine_succinylase_route_needs_all_three_enzymes():
+    circuit = compile_module_file(Path("modules/lysine_biosynthesis.yaml"))
+    dapl = {"dapL1_activity", "dapL2_activity"}
+    assert is_satisfied(circuit, lambda a: a.node_id not in dapl)
+    assert not is_satisfied(circuit, lambda a: a.node_id not in dapl | {"dapE_activity"})
 
 
 def _abduction_fixture() -> dict:
@@ -407,7 +461,7 @@ def test_methionine_family_gap_candidates_are_symbols():
     # Every absent candidate for the gap step is reported, across all its routes --
     # the acyl-homoserine enzymes and the direct aspartate-semialdehyde pair alike.
     assert result.gap_candidates["homocysteine_formation"] == [
-        "MJ0099", "MJ0100", "metA", "metB", "metC", "metX", "metY", "metZ"
+        "CGS1", "HSK", "MJ0099", "MJ0100", "metA", "metB", "metC", "metX", "metY", "metZ"
     ]
 
 
