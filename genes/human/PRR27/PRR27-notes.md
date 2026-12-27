@@ -31,3 +31,7 @@ PMID:19199708, supplemental tables S1 and S2. The peptide-to-accession compariso
 ## Function search
 
 Search terms included PRR27, C4orf40 and proline-rich protein 27. Table 1 of PMID:40845155 reports the function as unknown. The secretory precursor and the measured salivary location suffice for the location review. Biomarker performance, proline content and other SCPP proteins’ activities do not identify a molecular function.
+
+In the Discussion of PMID:40686951 the authors call PRR27 “an ECM-associated protein, which is known to be involved in various cellular processes, including the regulation of immune responses and inflammatory signaling.” The paragraph cites no source for these roles. The experiment measured PRR27 abundance in saliva. It did not localize PRR27 in matrix or test its effect on immune signaling. Table 1 of PMID:40845155 lists “PRR27 : Proline-Rich Protein 27UnknownBroad”, distinguishing broad expression from a demonstrated biochemical function.
+
+PMID:40845155 places PRR27 among the broadly expressed genes in the proline/glutamine-rich SCPP cluster. “The SCPP genes can be divided into two subfamilies that form two distinct gene clusters on chromosome 4.” The Figure 4b legend lists “broadly-expressed genes (PRR27, CABS1, ODAM, FDCSP; red)”. This describes its genomic context and expression category.
