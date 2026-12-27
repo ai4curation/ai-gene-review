@@ -39,7 +39,7 @@ def main():
     positions = []
     fields = "label_asym_id label_seq_id type_symbol Cartn_x Cartn_y Cartn_z".split()
     for chain, pos, symbol, x, y, z in zip(*(data["_atom_site." + field] for field in fields)):
-        if chain in atoms and symbol not in {"E", "D"}:
+        if chain in atoms and symbol not in {"H", "D"}:
             atoms[chain].append((float(x), float(y), float(z)))
             if chain == "E":
                 positions.append(int(pos) - 1)
