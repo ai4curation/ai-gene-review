@@ -11,3 +11,12 @@ Distances are minima between modeled heavy atoms. Positions within 5 Å were com
 ```sh
 python check_structure.py 7UNU.cif.gz
 ```
+
+## Experimental assembly donor
+
+Escherichia coli K-12 uL6 (P0AG55) and Pseudomonas putida KT2440 uL6 (Q88QM0) both match bacterial uL6 signatures HAMAP MF_01365_B and InterPro IPR019906. The two reviewed entries each report the following cross-references. [E. coli P0AG55](https://rest.uniprot.org/uniprotkb/P0AG55.txt) · [KT2440 Q88QM0](../rplF-uniprot.txt)
+
+```text
+DR   HAMAP; MF_01365_B; Ribosomal_uL6_B; 1.
+DR   InterPro; IPR019906; Ribosomal_uL6_bact.
+```
