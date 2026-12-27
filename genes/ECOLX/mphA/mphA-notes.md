@@ -78,3 +78,22 @@ Protein Homolog Model, BLASTP bitscore cutoff 500. Reference seqs: gb|BAA03776.1
 Note: unlike the MphB UniProt record, this Q47396 entry's *-uniprot.txt does NOT carry a `DR CARD` line,
 so the ARO id was resolved from CARD by gene symbol (mphA = ARO:3000316). Consistent with the review's
 14-/15-membered (not 16-membered) specificity. Featured in projects/ANTIMICROBIAL_RESISTANCE.md.
+
+## Addendum (2026-12-27): the Falcon deep research is now cited
+
+Validation flagged that no annotation referenced the available `mphA-deep-research-falcon.md`, which was
+a fair catch: the file sat in the folder unused. It is now a `references` entry with three quoted
+findings and a `reference_review`, and it is cited from `core_functions.supported_by` and from the
+molecular-function row's `additional_reference_ids`.
+
+It is recorded as **corroboration**, not as a primary source — its identity check and its account of
+the mechanism and substrate spectrum agree with the primary literature this review already cited.
+
+**One claim is disputed and deliberately not adopted.** The report states that MPH(2′)-I is *"unusual in
+using GTP exclusively"* as the phosphate donor. The primary characterisation reports that **GTP, ITP and
+ATP are all effective** cofactors [PMID:2478074 "Purine nucleotides, such as GTP, ITP, and ATP, were
+effective as cofactors in the inactivation of macrolides."], so GTP is **preferred, not exclusive**. The
+review's description and core function say preferred, following the primary source, and the reference is
+marked `correctness: DISPUTED` with the reason stated. Flagged in `reference_review` rather than as a
+`source_defects` entry because the error is in a generated report, not in a curated database record.
+

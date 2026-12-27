@@ -108,3 +108,34 @@ the *erm* entries is a gap rather than a convention, and the `NEW` rows on them 
 basis. (The reverse case is the lipid A modifiers — EptA, EptB, ArnT, all four MCR entries — where
 the term is absent across the whole cohort; see the mcr notes files for why that one is read
 differently.)
+
+## Addendum (2026-12-27): the InterPro2GO scope question is now a source defect as well
+
+The `suggested_questions` entry about splitting the `IPR020596`/`IPR020598` InterPro2GO mapping is kept
+— it serves a reader of the review — but it is **joined** by a `source_defects` entry, because
+`just export-source-defects` is what actually routes a finding to the resource that can fix it, and a
+`suggested_questions` entry reaches nobody at InterPro.
+
+`WRONG_TERM` / `resource: INTERPRO` / `requested_change: **CHECK**` / `confidence: **SUSPECTED**`,
+asserted `GO:0000179` → corrected `GO:0008988`, cause `SCOPE_OVER_REACH`.
+
+`CHECK` at `SUSPECTED` is the register this deserves and the explanation says so explicitly: the
+signatures contain **both** the KsgA-type and the Erm-type enzymes, the question spans `IPR020596` and
+`IPR020598` together rather than this entry alone, and **member-by-member checking has not been done**.
+So it is a lead for a curator to audit, not an assertion that any individual annotation is wrong.
+
+## Addendum: the A2085 point, reframed
+
+The earlier wording risked reading as "GO's label is wrong". It is very likely **not** an error — 23S
+coordinates differ between organisms, and the term presumably follows whichever reference sequence its
+EC/Rhea source used. The request is therefore about **findability**, not correctness: the whole Erm
+literature uses **A2058** in *E. coli* coordinates, so GO should add A2058 as a synonym, or a comment
+naming the numbering basis, so that a curator searching by the number they know can find the term. That
+is actionable; "your number is wrong" would be refuted in one lookup.
+
+## Addendum: deep research
+
+A working provider exists for this repo — `just deep-research-claude-code <organism> <GENE>` — which
+was not used when this review was finalised. Per the coordinator's call, already-pushed reviews are not
+retrofitted (CLAUDE.md says to generate *missing* research rather than regenerate over existing output),
+and backfilling is being raised separately. Recorded here so the gap is visible rather than silent.

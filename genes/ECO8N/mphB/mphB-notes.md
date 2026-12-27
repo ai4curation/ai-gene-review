@@ -125,3 +125,20 @@ at the 2'-OH of the desosamine sugar of 14- and 16-membered macrolides. Two CARD
 Net effect: identity now triple-anchored (UniProt SubName + CARD ARO:3000318 + cloning paper exact 302aa/
 34483Da match + NCBIfam NF000242 macrolide_MphB HMM). Description substrate range expanded to the full
 curated CARD drug list and the historical narrow→broad spectrum reassessment documented. GO calls unchanged.
+
+## Addendum (2026-12-27): the Falcon deep research is now cited
+
+Validation flagged that no annotation referenced the available `mphB-deep-research-falcon.md`, which was
+a fair catch: the file sat in the folder unused. It is now a `references` entry with three quoted
+findings and a `reference_review`, and it is cited from `core_functions.supported_by` and from the
+molecular-function row's `additional_reference_ids`.
+
+It is recorded as **corroboration**, not as a primary source — its identity check and its account of
+the mechanism and substrate spectrum agree with the primary literature this review already cited.
+
+**One limitation is worth stating.** The report says plainly that *"Direct UniProt retrieval was not
+available through the current toolchain"* and that it verified the identity indirectly from the supplied
+description and domain annotations. Its identity check is therefore weaker than this review's, which
+anchors the accession on the UniProt SubName together with the CARD cross-reference and the original
+cloning paper's length and mass.
+
