@@ -1,6 +1,6 @@
 # Human MFSD8
 
-- Human CLN7 variants segregate with inherited neuronal ceroid lipofuscinosis. [PMID:17564970, “We identified six different mutations in the MFSD8 gene (previously denoted "MGC33302"), which encodes a novel polytopic 518-amino acid membrane protein that belongs to the major facilitator superfamily of transporter proteins.”]
+- The authors mapped a variant late-infantile neuronal ceroid lipofuscinosis locus in five families and identified six MFSD8 mutations. [PMID:17564970, “After a genomewide scan with single-nucleotide-polymorphism markers and homozygosity mapping in nine Turkish families and one Indian family, not linked to any of the known NCL loci, we mapped a novel variant LINCL locus to chromosome 4q28.1-q28.2 in five families. We identified six different mutations in the MFSD8 gene (previously denoted "MGC33302"), which encodes a novel polytopic 518-amino acid membrane protein that belongs to the major facilitator superfamily of transporter proteins.”]
 
 - Tagged human CLN7 is found in endosomes and lysosomes in two human cell lines. [PMID:34910516, “Using confocal microscopy, we found that either N-terminally (EGFP-CLN7) or C-terminally (CLN7-EGFP) EGFP-tagged CLN7 colocalized with LysoTracker Red and mCherry-tagged Rab5 in transiently transfected human embryonic kidney (HEK) 293T cells (Fig. 1, A and B) and SH-SY5Y cells (fig. S1, A and B).”]
 
