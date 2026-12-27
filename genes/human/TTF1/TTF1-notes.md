@@ -1,0 +1,23 @@
+# TTF1 evidence
+
+Cloned human and mouse factors terminate transcription with species-dependent recognition. [PMID:7597036] “To elucidate the molecular basis for this species-specificity, we have cloned TTF-I from human and mouse cells and compared their structural and functional properties. Recombinant TTF-I exhibits species-specific DNA binding and terminates transcription both in cell-free transcription assays and in transfection experiments.”
+
+Human spacer Sal boxes act as TTF1-dependent replication barriers. [PMID:25776556] “We found that the most proximal transcription terminator, Sal box T1, acts as a polar RFB, while the other, Sal box T4/T5, arrests replication forks bidirectionally. The fork-arresting activity at these sites depends on polymerase I (Pol I) transcription termination factor 1 (TTF-1) and a replisome component, TIMELESS (TIM).”
+
+TTF-I shuttles between nucleoplasm and nucleolus. [PMID:20513429] “TTF-I shuttles between nucleoplasm and nucleolus with the aid of the chaperone NPM/B23 and a nucleolar localization sequence within its N-terminal regulatory domain. ARF inhibits nucleolar import of TTF-I by binding to this nucleolar localization sequence, causing the accumulation of TTF-I in the nucleoplasm.”
+
+The mouse N-terminal fragment targets a fluorescent reporter to nucleoli in mouse fibroblasts. [PMID:31543703] “When the N-terminal polypeptide spanning a.a.”
+
+Clustered rDNA sites favor cooperative TTF-I binding on chromatin. [PMID:24068958] “On chromatin templates, but not on free rDNA, clustered binding sites promote cooperative binding of TTF-I, loading TTF-I to the downstream terminators before it binds to the rDNA promoter.”
+
+The bait was human ARMC5 and the prey came from a primary thymocyte library. [PMID:28169274] “To identify ARMC5-binding proteins, we conducted Y2H assays with human ARMC5 protein (Glu30-Ala935) as bait, and a human primary thymocyte cDNA expression library as prey.”
+
+TAP26 co-precipitates the thyroid factor in H441 cells. [PMID:12882447] “Monoclonal antibody (mAb) against TAP26 can co-immunoprecipitate both TAP26 and TTF-1 from H441 cells.”
+
+The surfactant promoter study explicitly identifies thyroid transcription factor-1. [PMID:16630564] “Both SP-B and SP-C are regulated by a key factor, thyroid transcription factor-1 (TTF-1), in lung cells.”
+
+The SP-C reporter work used a rat thyroid factor construct. [PMID:8636114] “In order to determine the mechanism(s) that regulate gene transcription, we have analyzed the activation of the murine SP-C promoter in mouse lung epithelial cells (MLE cells) and in HeLa cells after co-transfection with a vector expressing rat thyroid transcription factor-1 (TTF-1).”
+
+The Human Protein Atlas localizes endogenous TTF1 to fibrillar centers. [HPA051105] “Immunofluorescent staining of human cell line U2OS shows localization to nucleoli fibrillar center.”
+
+Reactome entity 74974 maps to Q15361 in the CCDC59 complex. The proposed correction to the surfactant events is P43699 (NKX2-1). The distinct Pol I events retain Q15361.
