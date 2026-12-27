@@ -37,12 +37,15 @@ PTN000246517). Binds Frizzled-family seven-transmembrane receptors
   mineralization via noncanonical p38 MAPK [PMID:17720811].
 
 ## Review decisions of note
-- GO:0003714 transcription corepressor activity (IEA+ISS from mouse P22724): MARK_AS_OVER_ANNOTATED.
-  A secreted extracellular ligand cannot directly act as a nuclear transcription corepressor; the
-  transcriptional repression WNT4 mediates (steroidogenic genes) is indirect via signaling. These
-  are electronic/orthology transfers, not experimental.
-- GO:0005102 signaling receptor binding: KEEP_AS_NON_CORE (broader than the accepted frizzled
-  binding; per batch convention).
+- GO:0003714 transcription corepressor activity (IEA+ISS from mouse P22724): REMOVE. A
+  demonstrably wrong electronic/orthology mapping - a secreted extracellular ligand cannot act as a
+  nuclear transcription corepressor; the transcriptional repression WNT4 mediates (steroidogenic
+  genes) is indirect via signaling and captured by the kept negative-regulation-of-transcription
+  rows.
+- GO:0005102 signaling receptor binding: TOO_GENERAL (entailed by the accepted, more-specific
+  GO:0005109 frizzled binding rows).
+- GO:0016055 Wnt signaling pathway (IEA): TOO_GENERAL (entailed by the specific canonical and
+  non-canonical Wnt pathway rows).
 - GO:0005125 cytokine activity (IBA, family root): MODIFY -> GO:0048018 receptor ligand activity;
   Wnt is a secreted receptor ligand, not a cytokine (TERM_SCOPING_PROBLEM at family root).
 - GO:0005737 cytoplasm (IDA): KEEP_AS_NON_CORE — eukaryotic cytoplasm is non-core; staining of a
