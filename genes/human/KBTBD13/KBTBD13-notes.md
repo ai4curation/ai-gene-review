@@ -1,19 +1,19 @@
-# Human KBTBD13
+# KBTBD13 evidence notes
 
-## Thin-filament binding and muscle relaxation
+## Human skeletal muscle
 
-De Winter and colleagues compared wild-type and R408C KBTBD13 in an F-actin cosedimentation experiment. Figure 6C shows actin-dependent recovery of both proteins after correction for sedimentation in the absence of actin. Their measured binding affinities were comparable. In Figure 6E, the mutant protein increased filament stiffness. In Figure 6F it slowed relaxation of permeabilized human control muscle fibers. These experiments distinguish actin binding, a property of the wild-type protein, from the change in filament mechanics caused by the disease variant. Figure 6D localizes the tagged protein in zebrafish muscle. The 2024 correction updates the genotype of one human biopsy in Table 1. [Primary study, Figure 6](https://www.jci.org/articles/view/124000) [Correction](https://www.jci.org/articles/view/179111)
+The family study linked KBTBD13 variants to disease. [PMID:21109227](https://pubmed.ncbi.nlm.nih.gov/21109227/) “Analysis of affected families allowed narrowing of the candidate region on chromosome 15q22.31, and mutation screening led to the identification of a previously uncharacterized gene, KBTBD13, coding for a hypothetical protein and containing missense mutations that perfectly cosegregate with nemaline myopathy in the studied families.”
 
-## Cullin 3 association
+A cohort including KBTBD13 measured force in patient muscle fibers. [PMID:27074222](https://pubmed.ncbi.nlm.nih.gov/27074222/) “We investigated the sarcomere length-dependence of force, a functional assay that provides insights into the contractile strength of muscle fibers as well as the length of the thin filaments, in muscle fibers from 51 patients with thin filament myopathy caused by mutations in NEB, ACTA1, TPM2, TPM3, TNNT1, KBTBD13, KLHL40, and KLHL41.” [PMID:27074222](https://pubmed.ncbi.nlm.nih.gov/27074222/) “Lower force generation at the sarcomere level was observed in muscle fibers from patients of all genotypes that were studied.”
 
-Sambuughin and colleagues showed that the N-terminal BTB region of human KBTBD13 interacts with CUL3. The recovered CUL3 complex ubiquitinated KBTBD13 itself. The experiments establish formation of an active ligase complex and identify the cullin-binding interface. They leave the physiological substrate of the muscle complex open. [Primary study](https://pubmed.ncbi.nlm.nih.gov/22542517/)
+The kinetic measurements localize impaired relaxation to the thin filament. [PMID:31671076](https://pubmed.ncbi.nlm.nih.gov/31671076/) “A combination of transcranial magnetic stimulation-induced muscle relaxation, muscle fiber- and sarcomere-contractility assays, low-angle x-ray diffraction, and superresolution microscopy revealed that the impaired muscle-relaxation kinetics in NEM6 patients are caused by structural changes in the thin filament, a sarcomeric microstructure.” The 2024 PubMed record identifies an erratum for the 2020 paper (PMID:38299595, “Erratum for”). No annotation uses an individual biopsy genotype.
 
-## Source coverage
+## Biochemical activity
 
-The configured Perplexity provider was unavailable. These notes record manual primary-paper research.
+The binding and contractility study identifies actin as the muscle interaction partner. [PMID:31671076](https://pubmed.ncbi.nlm.nih.gov/31671076/) “Using homology modeling and binding and contractility assays with recombinant KBTBD13, Kbtbd13-knockout and Kbtbd13R408C-knockin mouse models, and a GFP-labeled Kbtbd13-transgenic zebrafish model, we discovered that KBTBD13 binds to actin - a major constituent of the thin filament - and that mutations in KBTBD13 cause structural changes impairing muscle-relaxation kinetics.”
 
-## Force and relaxation in human and mouse muscle
+The separate ligase study identifies the CUL3 interaction and assembled activity. [PMID:22542517](https://pubmed.ncbi.nlm.nih.gov/22542517/) “In this study, we show that KBTBD13 interacts with Cullin 3 (Cul3) and the BTB domain mediates this interaction.” [PMID:22542517](https://pubmed.ncbi.nlm.nih.gov/22542517/) “Our study further demonstrates that KBTBD13 is able to form a complex with Cul3 and Rbx1 to reconstitute a functional ubiquitin ligase capable of conjugating ubiquitin onto KBTBD13.”
 
-Patient finger flexors generated less maximal force in Figure 2B. Individual myofibrils from these patients also produced less maximal tension (Figure 3L). Mouse soleus lacking Kbtbd13 developed less maximal tetanic tension, while twitch and tetanic relaxation times were comparable to wild type (Supplemental Figure 6). In contrast, homozygous R408C knock-in muscle relaxed more slowly and retained maximal tetanic tension (Figure 5G–H). Human and mouse results support a role for thin-filament KBTBD13 in muscle mechanics. They distinguish the effect of losing the protein from the stiffness and relaxation phenotype of the disease allele. The experimental donor for the Ensembl filament-binding inference is mouse Q8C828, annotated by IDA from the same study. [Primary study](https://www.jci.org/articles/view/124000) [Mouse annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=Q8C828)
+## Evidence boundaries
 
-CUL3-deficient mouse muscle and biopsies of patients with KBTBD13 variants contained elevated ACTN1 and ACTN4. This observation links KBTBD13 to muscle protein turnover but leaves direct recruitment of either actinin by KBTBD13 unresolved. [ACTN1 study](https://pubmed.ncbi.nlm.nih.gov/30990797/)
+The principal kinetics paper is abstract-only in the publication cache. The construct used for the actin-filament experiment and the force result in the original IMP paper have targeted requests. The human force comparison is available in the full text of PMID:27074222. The research provider was unavailable during intake; these notes document the manual literature review.

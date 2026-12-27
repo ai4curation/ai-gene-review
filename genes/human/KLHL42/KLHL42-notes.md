@@ -1,15 +1,17 @@
-# Human KLHL42
+# KLHL42 evidence notes
 
-## Recognition of katanin p60 by the CUL3 complex
+## CUL3 and substrate recognition
 
-Cummings and colleagues identified KLHL42 under its earlier names Ctb9 and KLHDC5 in a screen for CUL3-binding proteins. In Figure 5C, KLHL42 co-immunoprecipitated p60 katanin (KATNA1) from transfected human HEK293 cells, and the deletion series localized the interaction to the kelch region. Figure 5D tested the corresponding CUL3 interaction, which persisted after kelch-domain deletion. The two assays establish distinct interfaces for recruiting a substrate and associating with the ligase scaffold. [Primary study, Figure 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC2670170/)
+The original CUL3 screen identifies the human adaptor under the name Ctb9/KLHDC5. [PMID:19261606](https://pubmed.ncbi.nlm.nih.gov/19261606/) “In seeking to elucidate additional biological roles for Cul3 we performed a two-hybrid screen and identified Ctb9/KLHDC5 as a Cul3-interacting protein.”
 
-The authors detected polyubiquitinated p60 in the presence of the CUL3 complex. Depletion of either CUL3 or KLHL42 increased p60 abundance. Altering KLHL42 abundance also affected microtubule density and the persistence of intercellular bridges. The conjugation measurement concerns the assembled ligase, while recruitment of p60 identifies the role of KLHL42 within it. [Primary study](https://pubmed.ncbi.nlm.nih.gov/19261606/)
+The same study reports substrate ubiquitination and the effect of depletion. [PMID:19261606](https://pubmed.ncbi.nlm.nih.gov/19261606/) “Here we show that p60/katanin interacts with a complex consisting of Cul3 and Ctb9/KLHDC5, which results in ubiquitin laddering of p60/katanin.” [PMID:19261606](https://pubmed.ncbi.nlm.nih.gov/19261606/) “Also, Cul3-deficient cells or Ctb9/KLHDC5-deficient cells show an increase in p60/katanin levels, indicating that Cul3/Ctb9/KLHDC5 is required for efficient p60/katanin removal.” UniProt attributes CUL3 binding to the BTB domain and KATNA1 binding to the kelch domains. The primary assay constructs remain a targeted full-text request.
+
+## Microtubules and substrate turnover
+
+Adaptor abundance affected microtubule density and persistent bridges. [PMID:19261606](https://pubmed.ncbi.nlm.nih.gov/19261606/) “Overexpression of Ctb9/KLHDC5 resulted in an increase in microtubule density as well as persistent microtubule bridges between post-mitotic cells.” [PMID:19261606](https://pubmed.ncbi.nlm.nih.gov/19261606/) “Conversely, down-regulation of Ctb9/KLHDC5 showed a pronounced reduction in microtubule density.”
+
+The lung fibroblast study names an additional substrate. [PMID:32071084](https://pubmed.ncbi.nlm.nih.gov/32071084/) “Using unbiased ubiquitin proteomics, we identified phosphatase 2 regulatory subunit B'ϵ (PPP2R5ϵ) as a KLHL42 substrate.”
 
 ## Source coverage
 
-IntAct records retain the experimental detection method, participant accessions, publication and interaction identifier for individual screen hits. The two interactions reported by Cummings and colleagues can be checked directly against Figure 5. The configured Perplexity provider was unavailable. These notes record manual primary-paper research.
-
-## A second substrate in human lung cells
-
-Lear and colleagues identified the PP2A regulatory subunit PPP2R5E in a ubiquitin-proteomics comparison of human lung fibroblasts. They verified that KLHL42 promotes its polyubiquitination and degradation. This provides a second biochemical example of substrate selection in a different cellular setting from mitotic katanin turnover. [Primary study](https://pubmed.ncbi.nlm.nih.gov/32071084/)
+The five Reactome cytosol rows share a CRL3 assembly context. The participant paths and pair-matched IntAct records can be regenerated with the scripts in the PTHR46375 folder. The research provider was unavailable during intake; these notes document the manual literature review.
