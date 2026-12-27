@@ -19,3 +19,11 @@ Neither the recombinant donor assay nor the PAINT activity-loss record measures 
 Check the root PLP-binding gain at PTN000188065 on the path to PTN000913382. PAINT already records an IRD for GO:0004372 at that leaf, while GO:0030170 continues to propagate through its TreeGrafter match in ANKA. The appropriately scoped biological-process assignment can stand independently. The published family review supports family-wide PLP binding from yeast and human exemplars. The donor-specific evidence leaves ligand binding open.
 
 The Perplexity provider was unavailable. Full texts were examined. The cited passages are available in the publication cache or verified signed excerpts.
+
+## Conserved SHMT regions and the PLP-binding inference
+
+[PMID:19591883, Results §3.1, PF14_0534] “In reterospect, the sequence of this gene had little homology to SHMTs from other organisms and did not contain the highly conserved regions deemed critical for SHMT function [23].” The authors attribute the sequence assessment to their reference 23. Their ligand measurement was on the active cytosolic paralog. [PMID:19591883, Results §3.4] “The spectrum of the holo enzyme has the same peak at 280 nm and a broad peak at 423 nm corresponding to PLP forming an internal aldimine with a conserved lysine (K237) at the SHMT active site.”
+
+A PyFAMSA 0.7.1 alignment (default settings, full canonical UniProt sequences in order Q8I566, Q8IKR8, A0A509AQG3, each sequence version 1) places PfSHMTc K237 opposite ANKA E272. The gene-specific sequence read records the residue in native numbering. This weakens transfer of the canonical PLP-binding mechanism. Direct ligand binding by the mitochondrial protein remains open.
+
+The apicoplast question comes from the donor study. [PMID:21129192] “To eliminate this possibility, 3D7 transfected parasites expressing the apicoplast-specific protein ACP fused to the DsRED reporter were employed [ 39 ].” [PMID:21129192] “Both parasites show PfSHMTc and PfSHMTm coincident with the apicoplast as indicated by white colouration in the relevant merged image.” The later authors flagged antibody specificity. [PMID:23173711] “Multi-organelle localizations observed in these IFA experiments may be in part due to cross-reaction of polyclonal antibodies.” The ANKA location remains a question.
