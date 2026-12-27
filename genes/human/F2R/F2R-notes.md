@@ -29,7 +29,7 @@ for a coagulation gene, and this campaign has repeatedly found that gap filled w
 `GO:0005769` early endosome and `GO:0005770` late endosome, both IDA, get a fuller reason than the usual
 "detected there". Because a PAR is activated by cleavage, its agonist is part of the receptor and **cannot
 dissociate** — so signalling cannot be stopped by releasing a ligand. The cell must internalise the
-receptor and sort it to lysosomes for degradation, and resensitisation requires newly synthesised protein.
+receptor and sort it to lysosomes for degradation, which terminates signalling irreversibly for that receptor molecule. My first draft added that resensitisation requires newly synthesised protein; that is the superseded half of the account. PMID:7961693 shows a preformed intracellular pool, which is "protected from activation by thrombin, but was translocated to the plasma membrane upon activation of cell surface thrombin receptors", and the authors call this "a novel trafficking mechanism for resensitizing the thrombin receptor as opposed to the internalization/recycling pathway". So degradative termination and the protected Golgi reserve are two halves of one mechanism, which is why the endosome rows are not incidental trafficking.
 The endosomal localisation is therefore mechanistically necessary, not accidental. Non-core because the
 receptor acts at the plasma membrane; these compartments are where it is switched off.
 
