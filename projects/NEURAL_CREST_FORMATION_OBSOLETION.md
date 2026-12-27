@@ -126,7 +126,11 @@ annotation that clears our own evidence bar, so none goes into the request.
   upregulation proceed normally in Tspan18-deficient cells". That cells are
   held back is shown only by extending Tspan18 expression. GO:0090301 is
   currently is_a GO:0010719, so its EMT sense would naturally land on this
-  term. We will propose it once a loss-of-function case exists.
+  term. We will propose it once a loss-of-function case exists. The claim the
+  TSPAN18 knockdown does support, maintenance of Cad6B protein without a change
+  in its mRNA, is not a crest-formation claim and is not remapped here. There is
+  no chicken TSPAN18 review in this repo yet, so it has no other home; a review
+  of that gene should take it up.
 
 - **Regulation of neural crest cell migration (general).** GO has only the
   cardiac outflow-tract version (GO:1905310 and children), not a general
@@ -171,17 +175,20 @@ the parent.)
 annotation: all 84 experimental GO:0014029 rows plus the 17 regulation-term
 rows (12 distinct). That is 94 rows and 62 distinct gene–paper decisions. Each
 row gives an action, replacement ids and labels, a rationale and a verbatim
-quote. Every quote and every replacement id passes `check_remap.py` (live GO
+quote, with the quote's manuscript section (`reference_section_type`; blank when
+the quote is in the body of a cached full text, which has no section headings)
+and, where the source annotation was misread, a `source_defect_cause`
+([Source Defects](../docs/source_defects.md)). Every quote and every replacement id passes `check_remap.py` (live GO
 terms with matching labels, quotes found in the cached papers). The table is
 assembled by `merge_remap.py` from four review batches (`remap/*.tsv`, each with
 a `.notes.md`) and from the gene reviews already in this repo.
 
 | Action | Rows | Distinct decisions |
 |---|---:|---:|
-| REPLACE | 83 | 52 |
-| OVER_ANNOTATED (overexpression only) | 3 | 3 |
-| REMOVE (expression only) | 3 | 2 |
-| UNDECIDED | 5 | 5 |
+| REPLACE | 82 | 51 |
+| OVER_ANNOTATED (overexpression only) | 4 | 4 |
+| REMOVE (expression only, or no crest data in the cited paper; one NOT row) | 8 | 7 |
+| UNDECIDED | 0 | 0 |
 
 Decisions by gene (species; paper):
 
@@ -196,28 +203,32 @@ Decisions by gene (species; paper):
 | GO:0014033 differentiation (nothing more specific supported) | zeb2a, zeb2b, cnbpa, chd7 (zebrafish) |
 | Regulation of NC fate specification (GO:1905295/6/7) | parp3; rgs2 (negative); hsbp1b (negative); bmper (positive, + GO:0030513 positive regulation of BMP signaling) |
 | Regulation of NC differentiation (GO:1905292/3/4) | hdac4; Fuz/FUZ (negative; mouse IMP plus rat/human transfers); LRP6 (human, positive) |
-| Other existing terms | TSPAN18 (chicken) → GO:0010719 negative regulation of epithelial to mesenchymal transition; polr1b (zebrafish) → GO:0006360 transcription by RNA polymerase I |
-| OVER_ANNOTATED (overexpression only) | zic2-a (PMID:9634234, PMID:9739105), zic4 (PMID:16871625) (X. laevis) |
+| Other existing terms | polr1b (zebrafish) → GO:0006360 transcription by RNA polymerase I |
+| OVER_ANNOTATED (overexpression only) | zic2-a (PMID:9634234, PMID:9739105), zic4 (PMID:16871625) (X. laevis); TSPAN18 (chicken, PMID:23418345; re-decided 2026-10-19) |
 | REMOVE (expression only) | grem1 (X. laevis, IEP); Id2 (chicken, IEP, on both GO:0014029 and GO:0090300) |
-| UNDECIDED | KLHL12, PEF1, PDCD6 (human; PMID:27716508 full text not accessible); Chrd (mouse; the cached abstract concerns vascular patterning); hes4-a NOT row (contradicted by PMID:25997789) |
+| REMOVE (no crest data in the cited paper; full text read 2026-10-20) | KLHL12, PEF1, PDCD6 (human; PMID:27716508); Chrd (mouse; PMID:17685487) |
+| REMOVE (NOT row; full text read 2026-10-20) | hes4-a (PMID:17724611; contradicted by PMID:25997789) |
 
 What the remapping shows:
 - **Only 14 of 94 rows land on a precise crest-cell term** (fate
   specification or delamination): the SoxE genes, the ubiquitin group and SOX9.
   The rest move to the border term (11), the progenitor term (11), a regulation
-  term (14), the general differentiation term (32, of which 28 are zeb2
-  accessions from one paper) or a non-crest term (polr1b), or are removed or left
-  undecided. The obsoleted term was carrying all of these meanings.
+  term (13), the general differentiation term (32, of which 28 are zeb2
+  accessions from one paper) or a non-crest term (polr1b), or are removed
+  or marked over-annotated. The obsoleted term was carrying all of these meanings.
 - **Ribosome biogenesis is split on purpose.** polr1b knockdown makes crest
   precursors die from a ribosome shortage, which is a requirement, not a crest
   step. TCOF1 and NOLC1 knockdown switches cells from crest to CNS identity
   without affecting rRNA output or survival, which is participation in
   specification [PMID:26399832].
-- **GO lacks regulation terms for crest migration and delamination.** TSPAN18
-  therefore goes to a generic EMT term. That row needs a second look under
-  the overexpression rule: knockdown shows Tspan18 keeps Cad6B protein levels
-  up, but not that it delays emigration (see *Gaps considered but not
-  proposed*).
+- **GO lacks regulation terms for crest migration and delamination.** The
+  one candidate, TSPAN18, was first sent to the generic EMT term GO:0010719.
+  Re-decided 2026-10-19 under the overexpression rule: knockdown shows
+  Tspan18 keeps Cad6B protein levels up, but emigration timing is normal, so
+  the hold on EMT rests on overexpression alone and the row is now
+  over-annotation (see *Gaps considered but not proposed*). The
+  loss-of-function result is a Cad6B protein-stabilisation claim, outside this
+  remapping.
 - **Overexpression alone is not participation (rule added 2026-10-09).** A
   factor that induces crest markers when overexpressed shows it *can* drive the
   program, not that it does. Rows resting only on such data are marked
@@ -280,7 +291,7 @@ What the remapping shows:
 ---
 # STATUS
 
-Last updated: 2026-10-09
+Last updated: 2026-11-07
 
 - [x] Defect documented (text vs placement), checked in QuickGO and OLS
 - [x] Inventory of all annotations to the four terms (`inventory.py`, `annotations.tsv`, `summary.md`)
@@ -292,14 +303,99 @@ Last updated: 2026-10-09
 - [x] Review the remaining experimental annotations (four batches; 2026-10-09)
 - [x] Review the 17 regulation-term annotations (12 distinct)
 - [x] Per-annotation remapping table for GO (`remapping.tsv`, 94 rows, checker clean)
-- [ ] Resolve the 5 UNDECIDED rows (needs PMID:27716508 full text; Chrd full text; hes4-a NOT row)
+- [x] Resolve the 5 UNDECIDED rows (2026-10-20, from full texts supplied by the project lead): all five REMOVE
 - [x] Gap terms checked (2026-10-09): delamination regulation, migration regulation and crest apoptosis are absent from GO; none proposed yet (no annotation clears the bar)
-- [ ] Re-decide TSPAN18 (GO:0010719 rests on overexpression; knockdown supports Cad6B stabilisation only)
+- [x] Re-decide TSPAN18 (2026-10-19): OVER_ANNOTATED; GO:0010719 rested on overexpression, and knockdown supports Cad6B stabilisation only
 - [x] Overexpression-only rule applied: zic2-a and zic4 marked over-annotated; zic1 and sox10 kept because they have loss-of-function evidence
 - [ ] Report ARBA00027170 to UniProt (see the rule-reviewer workflow)
 - [ ] Submit the GO request (needs sign-off)
 
 # NOTES
+
+## 2026-11-07 (curation errors made structured)
+
+The four rows whose papers contain no crest experiments (KLHL12, PEF1, PDCD6,
+Chrd) were plain REMOVEs. They are now marked `source_defect_cause:
+BACKGROUND_CLAIM_CURATED`. Their quote is the background sentence the
+annotation rests on, which sits in each abstract: "The ubiquitin ligase CUL3 is
+an essential regulator of neural crest specification" [PMID:27716508] and
+"Genetic inactivation of Chordin ... results in neural crest defects affecting
+heart and neck organs" [PMID:17685487]. The hes4-a NOT row carries a
+`source_defects` entry (WRONG_QUALIFIER, cause OVERINTERPRETED_RESULT) in its
+gene review, and `merge_remap.py` copies the cause into the table. These five
+are the first entries for a report to UniProt and MGI. Only the hes4-a case
+reaches `just export-source-defects`, because only hes4-a has a gene review
+here; the other four exist only as this table column, which the exporter does
+not read and which carries no `confidence`. They need adding by hand when the
+report is assembled, or gene reviews for KLHL12, PEF1, PDCD6 and mouse Chrd. The overexpression-only
+rows (zic2-a, zic4, TSPAN18) and the expression-only rows (grem1, Id2) are
+candidates for OVERINTERPRETED_RESULT but are not marked yet.
+
+2026-12-23: on merging `main`, which had meanwhile gained `review.source_defects`
+(docs/source_defects.md), the branch's own `review.curation_error` slot was
+dropped in favour of it. Its two misreading types became new
+`SourceDefectCauseEnum` values, and the table column was renamed from
+`source_error` to `source_defect_cause`.
+
+## 2026-10-20 (UNDECIDED rows resolved from full texts)
+
+The project lead supplied publisher PDFs of all four papers. The text is not
+cached in `publications/`: the papers are bronze OA or closed, and the cache
+policy (`docs/publication_fulltext_warming.md`) excludes them. Quotes in the
+remapping therefore stay on the cached abstracts. The full-text findings are
+recorded here and in the row rationales, with figure numbers.
+
+- **KLHL12, PEF1, PDCD6 → REMOVE** [PMID:27716508]. The paper has no neural
+  crest experiments. Every assay is in cultured human cells (293T,
+  osteosarcoma) and reads out SEC31 monoubiquitylation, COPII coat size or
+  collagen secretion. All its crest statements are background citing Jin et
+  al. 2012 and Werner et al. 2015 (CUL3-KBTBD8). No candidate crest term
+  survives. UniProt's "required for neural crest specification" echoes the
+  paper's framing; report it with the ARBA item.
+- **Chrd → REMOVE** [PMID:17685487]. A resin-injection imaging study of
+  venous and arterial patterning in Chrd-/- embryos. Its crest statements
+  cite Bachiller et al. 2003 (PMID:12810603), where crest fails to migrate
+  through Chordin-deficient pharyngeal endoderm. That is a non-autonomous
+  effect on cardiac/pharyngeal crest, and any annotation for it belongs on
+  PMID:12810603.
+- **hes4-a NOT row → REMOVE** [PMID:17724611, PMID:25997789]. The hairy2a
+  morpholino repressed foxd3 in 20% of embryos against 14% for the control,
+  and the double knockdown (69%) was stronger than hairy2b alone (55%). Murato
+  et al. find the two proteins equivalent as repressors and attribute the
+  difference to expression level. Vega-López et al. show hairy2a-GR rescuing
+  hairy2b loss. Redundancy explains the weak phenotype, so the negative claim
+  is not carried to any replacement term. The decision is made in the gene
+  review (`genes/XENLA/hes4-a/`) and flows into `remapping.tsv` via
+  `merge_remap.py`.
+- The remapping now has 51 replace, 4 over-annotated, 7 remove and 0
+  undecided decisions (94 rows); `check_remap.py` is clean.
+
+## 2026-10-19 (follow-up from issue #5031)
+
+- **TSPAN18 re-decided: OVER_ANNOTATED** (`remap/D_regulation.tsv`, merged
+  into `remapping.tsv`; checker clean). Rereading the full text
+  [PMID:23418345]: extending Tspan18 expression keeps Cad6B protein and blocks
+  migration, and FoxD3 knockdown (which leaves Tspan18 on) also blocks
+  migration. Both are gain-of-function for Tspan18. Its own knockdown loses
+  Cad6B protein early, but "the timing of neural crest emigration, basal
+  lamina breakdown and Cad7 upregulation proceed normally in
+  Tspan18-deficient cells". So no loss-of-function result shows that Tspan18
+  regulates crest formation, delamination or EMT, and GO:0010719 rested on
+  the same overexpression data. The remapping now has 51 replace, 4
+  over-annotated, 2 remove and 5 undecided decisions.
+- **UNDECIDED rows still blocked.** None of the papers has a PMC copy
+  (PubMed ID converter, 2026-10-19): PMID:27716508 (Cell; publisher page
+  returns 403), PMID:17685487 (Chrd, Dev Dyn), and for hes4-a both
+  PMID:17724611 and PMID:25997789; Europe PMC has no PMCID for any of them.
+  Three are free (bronze OA) on the publisher site per Unpaywall:
+  PMID:27716508 (cell.com PDF), PMID:17685487 and PMID:25997789 (Wiley
+  pdfdirect). Automated download hits a Cloudflare bot check, so a person
+  needs to fetch them. PMID:17724611 (Dev Genes Evol) is closed. Under the rule against overruling
+  curators from abstracts, all five stay UNDECIDED. For hes4-a, the question
+  for GO is whether the NOT row should be carried to *neural crest progenitor
+  maintenance* at all: it rests on a single-homeolog morpholino result, which
+  shows hes4-a is dispensable when hes4-b is present, and PMID:25997789
+  reports functional equivalence of the hairy genes.
 
 ## 2026-10-09 (OpenScientist checks)
 

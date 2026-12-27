@@ -572,6 +572,14 @@ class SourceDefectCauseEnum(str, Enum):
     """
     The cited work shows the activity but not the biological context the term asserts. Typical case: a precomposed "X involved in Y" term (for example a channel activity involved in regulation of presynaptic membrane potential) annotated from a protein expressed in heterologous cells, which can support X but cannot reach Y. The correction is usually the plain activity term.
     """
+    BACKGROUND_CLAIM_CURATED = "BACKGROUND_CLAIM_CURATED"
+    """
+    The annotation rests on a statement the cited paper makes about earlier work (typically in its abstract or introduction, with a citation), not on any result the paper itself reports. The paper can be sound; it contains no experiment on this gene for this term. Pair with defect_type WRONG_REFERENCE; corrected_value is the primary paper the statement cites, when it can be identified.
+    """
+    OVERINTERPRETED_RESULT = "OVERINTERPRETED_RESULT"
+    """
+    The paper does report an experiment on this gene, but the annotation claims more than the result shows, e.g. a NOT drawn from a weak single-knockdown phenotype that a redundant paralog or homeolog masks, or a process term drawn from a marker change alone. Distinct from SPECULATION_AS_ASSERTION, where the source itself hedges.
+    """
     OTHER = "OTHER"
     UNKNOWN = "UNKNOWN"
 
