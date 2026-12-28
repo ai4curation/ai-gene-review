@@ -6,7 +6,7 @@ ZnT5-dependent vesicular zinc accumulation accompanies trans-Golgi alkalinizatio
 
 Five human MGI rows cite the same CCK knockout paper. A reference-wide QuickGO query on 2026-12-20 returned five Q8TAD4 and three mouse Q8R4H9 entries. Lacourse et al. (1999) studied exocrine pancreatic adaptation to a high-protein diet. The first human ZnT5 cloning and transport papers appeared in 2002. The zinc and location claims have independent support. [PMID:10330022; PMID:11904301; PMID:11937503]
 
-The zinc flux assays establish zinc transport. Whether ZnT5 directly transports cobalt remains open. The verification request identifies the yeast experiment that requires follow-up.
+The zinc flux assays establish zinc transport. Whether ZnT5 directly transports cobalt remains open. The abstract of PMID:11904301 reports zinc uptake in vesicles. A cobalt-specific transport measurement remains unverified.
 
 Manual primary-literature research used the original GOA references, paper full texts where available, splice-form identifiers and a reference-wide QuickGO search. The Perplexity wrapper could not run in the shared offline environment.
 
