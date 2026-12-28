@@ -6,7 +6,7 @@ A5K3J5 (EDL46099.1; RefSeq XP_001615826.1) has five electronic GO annotations. F
 
 An N-terminal reannotation study identifies the Sal-1 locus and its ortholog directly. [PMID:23153225] “[PlasmoDB:PVX_117660] (serine hydroxymethyltransferase) is the only reannotated protein whose positive SP prediction clearly conflicts with the experimental validation of its ortholog [PlasmoDB:PF14_0534], which does not have a signal peptide and localizes to the mitochondrion.” [PMID:23153225] “However, this protein shows a positive prediction, even before reannotation and it is the only protein in its orthologous group with a signal peptide, thus it remains to be experimentally demonstrated whether this P. vivax protein is indeed different from its orthologs.”
 
-The study validated seven other gene models by transcript analysis. [PMID:23153225] “Three of the validated genes became positive after reannotations [PlasmoDB:PVX_002580, PlasmoDB:PVX_083025, PlasmoDB:PVX_100770], three became negative [PlasmoDB:PVX_081500, PlasmoDB:PVX_116975, PlasmoDB:PVX_118150] and one [PlasmoDB:PVX_083205] kept its original negative prediction (Additional file 3).” The prediction alone cannot establish the destination or an error in the current gene model. The mitochondrial row is undecided.
+The study validated seven other gene models by transcript analysis. [PMID:23153225] “Three of the validated genes became positive after reannotations [PlasmoDB:PVX_002580, PlasmoDB:PVX_083025, PlasmoDB:PVX_100770], three became negative [PlasmoDB:PVX_081500, PlasmoDB:PVX_116975, PlasmoDB:PVX_118150] and one [PlasmoDB:PVX_083205] kept its original negative prediction (Additional file 3).” The prediction alone cannot establish the destination or an error in the current gene model. The donor microscopy supports retaining mitochondrial localization for Sal-1 by inference. This also entails the broader located_in cytoplasm annotation.
 
 ## Evidence from the P. falciparum ortholog
 
@@ -23,3 +23,5 @@ The Sal-1 catalytic paralog PVX_100730 has direct biochemical and structural sup
 QuickGO names GO:0035999 “folate cycle”. The repository vocabulary calls the same identifier “tetrahydrofolate interconversion”. The imported label is retained.
 
 [PMID:19591883, Introduction, PF14_0534] “PF14_0534 contains a mitochondrial signal sequence, however, the gene sequence lacks a highly conserved active site motif found in most SHMTs [23].” The conserved-motif comparison concerns the P. falciparum donor. PLP binding by native PVX_117660 remains unresolved.
+
+The PAINT IRD at PTN000913382 concerns catalysis. The binding gain reaches that donor, and A5K3J5 carries IPR015424. The review retains PLP binding as inferred and non-core. Native Sal-1 occupancy remains open.
