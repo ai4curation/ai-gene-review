@@ -20,3 +20,15 @@ Worksheet | Populated data rows | Matching rows
 B. Breast_Unfrac. | 1963 | 0
 C. Omentum_Unfrac. | 2856 | 0
 D. Omentum_Frac. | 7987 | 0
+
+## FN3 signature counts in representative proteins
+
+One representative per PANTHER 19.0 subfamily. Counts are the PROSITE PS50853 matches in the linked UniProt record. The human record annotates eight FN3 domains in its feature table and seven PS50853 matches. These counts depend on the signature used and do not identify equivalent tandem repeats.
+
+- SF1, [Q5VTL7](https://rest.uniprot.org/uniprotkb/Q5VTL7.txt), 04-NOV-2026, entry version 146 — `DR   PROSITE; PS50853; FN3; 7.`
+
+- SF3, [A0A8M1RHU1](https://rest.uniprot.org/uniprotkb/A0A8M1RHU1.txt), 04-NOV-2026, entry version 21 — `DR   PROSITE; PS50853; FN3; 27.`
+
+- SF4, [A0A3B3IE65](https://rest.uniprot.org/uniprotkb/A0A3B3IE65.txt), 04-NOV-2026, entry version 32 — `DR   PROSITE; PS50853; FN3; 12.`
+
+- SF5, [A0A8J1JH54](https://rest.uniprot.org/uniprotkb/A0A8J1JH54.txt), 04-NOV-2026, entry version 21 — `DR   PROSITE; PS50853; FN3; 11.`
