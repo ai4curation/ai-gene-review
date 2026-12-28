@@ -1,0 +1,17 @@
+# Human mitochondrial large ribosomal subunit protein mL65
+
+## Identity and location
+
+The human gene symbol MRPS30 preserves the earlier assignment to the small subunit. Amunts et al. located the protein in the intact human ribosome. “Additionally, mS30 is shown to be present as a single copy in the mt-LSU and renamed to mL65 and two further homologs of bS18 to that observed in the mt-LSU are identified (Fig. S6).” The Q9NP92 chain assignment is independently recoverable in 3J9M, the isolated large subunit 3J7Y, the assembly intermediate 5OOL and the mature particle 7QI4. [PMID:25838379](https://pmc.ncbi.nlm.nih.gov/articles/PMC4501431/) · [Chain assignments](MRPS30-bioinformatics/chains.tsv)
+
+The 5OOL deposition provides evidence from a native human assembly intermediate. Brown et al. described the origin of the particles. “Here, we report the structures of two late-stage assembly intermediates of the human mitoribosomal large subunit (mt-LSU) isolated from a native pool within a human cell line and solved by cryo-EM to ∼3-Å resolution.” The mitochondrial proteome survey independently identified MRPS30 in Table S1. “This high-confidence proteome corresponds to 1,134 protein-coding genes (“unique proteins”) summarized in Table S1.” Q9NP92 is the sole accession in group 10634. [PMID:28892042](https://pubmed.ncbi.nlm.nih.gov/28892042/) · [PMID:34800366](https://pubmed.ncbi.nlm.nih.gov/34800366/) · [Table S1 extract](MRPS30-bioinformatics/mitocop.tsv)
+
+## Molecular role
+
+Mitochondrial mL65 contacts both the 16S rRNA and its protein paralog mL37. The human assembly analysis relates this interface to the structure of the ribosome. “mL37 and mL65 share a substantial protein-protein interface and serve to compensate for a large evolutionary RNA deletion in domain III of the LSU rRNA (Brown et al., 2014).” The individual contacts can be measured in two human structures. Gln277 approaches the C2334 ribose within 3 Å in both. Arg65 approaches the U2445 phosphate within 4 Å in 3J7Y and is 4.74 Å away in 7QI4. [PMID:29444443](https://pubmed.ncbi.nlm.nih.gov/29444443/) · [Coordinate results](MRPS30-bioinformatics/structure.txt)
+
+The location of translating particles explains the inner-membrane annotations. “These mitoribosomes are tightly associated with the inner mitochondrial membrane for efficient protein delivery (4).” The study identifies the tether. “Thus, the interaction between OXA1L and mitoribosomes is mediated by mitoribosome-assembled mL45.” MRPS30 belongs to the large subunit of the associated particle. [PMID:33602856](https://pubmed.ncbi.nlm.nih.gov/33602856/) · [Reactome subunit membership](MRPS30-bioinformatics/subunits.tsv)
+
+## Human cell capture and apoptosis
+
+The cellular RNA capture and apoptosis studies address different questions from ribosome structure. The primary HeLa capture workbook identifies endogenous human MRPS30 only in the crosslinked sample. The human PDCD9 cloning study characterizes an ortholog of chicken p52. Sun et al. tested the chicken protein in mouse C3H10T1/2 fibroblasts. The human paper explicitly leaves its apoptotic role open. The study conditions, primary quotes and unresolved transcript identity are documented in the gene notes. [PMID:22658674](https://pubmed.ncbi.nlm.nih.gov/22658674/) · [PMID:9524256](https://pubmed.ncbi.nlm.nih.gov/9524256/) · [PMID:10640817](https://pubmed.ncbi.nlm.nih.gov/10640817/) · [Gene notes](MRPS30-notes.md)
