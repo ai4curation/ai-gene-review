@@ -22,6 +22,12 @@ Both DNAJC1 and GALNT6 are tagged baits paired with RMND1 in the corresponding I
 
 The two BioPlex associations recur in the expanded affinity-purification network. The partner-level IntAct records support association without establishing a mitochondrial translation mechanism. [PMID:33961781](https://pubmed.ncbi.nlm.nih.gov/33961781/) “Through affinity-purification mass spectrometry, we have created two proteome-scale, cell-line-specific interaction networks.”
 
-The HPA panel reproduces mitochondrial staining across three cell lines using HPA031397. The MitoCarta assignment is inner membrane. The paper, fractionation and atlas records are indexed in [RMND1 source records](RMND1-source-records.md).
+The HPA panel reproduces mitochondrial staining across three cell lines using HPA031397. MitoCarta records an inner-membrane assignment compiled from prior evidence. The paper, fractionation and atlas records are indexed in [RMND1 source records](RMND1-source-records.md).
 
 QuickGO returned 13 human records without annotation extensions. The GO-CAM production index had no human Q9NWS8 activity. The family name derives from other organisms and supplies no basis for a human meiotic-process annotation.
+
+## Evidence for the membrane assignment
+
+UniProt predicts a mitochondrial transit peptide at residues 1–12 of the canonical sequence (ECO:0000255). Its curated location is mitochondrion. The experimental result used for membrane integration is “RMND1 localizes to mitochondria and behaves as an integral membrane protein.” [PMID:23022098](https://pubmed.ncbi.nlm.nih.gov/23022098/)
+
+The human rescue experiment establishes a translation phenotype. The functional domain’s orientation remains open because the experiment does not place RMND1 in contact with mitoribosomes. “The levels of mitochondrial ribosome proteins were reduced in patient fibroblasts, causing a translation defect, which was rescued by expression of the wild-type cDNA.” [PMID:25604853](https://pubmed.ncbi.nlm.nih.gov/25604853/)

@@ -41,3 +41,27 @@ EBI-21842948 | RMND1 (Q9NWS8) | DNAJC1 (Q96KC8) | PMID:28514442 | anti tag coimm
 EBI-54674435 | RMND1 (Q9NWS8) | GALNT6 (Q8NCL4) | PMID:33961781 | anti tag coimmunoprecipitation
 
 EBI-54801816 | RMND1 (Q9NWS8) | DNAJC1 (Q96KC8) | PMID:33961781 | anti tag coimmunoprecipitation
+
+## Interaction data released by the authors
+
+Rolland et al. (PMID:25416956), HI-II-14 (Table S2G). The Ensembl pair is RMND1 (ENSG00000155906) and FAM9B (ENSG00000177138). [Author dataset](https://interactome-atlas.org/data/HI-II-14.tsv)
+
+```tsv
+ENSG00000155906	ENSG00000177138
+```
+
+Huttlin et al. (PMID:28514442), BioPlex 2.0. Each row gives the bait and prey accessions, gene symbols and interaction score. [Author dataset](https://bioplex.hms.harvard.edu/data/BioPlex_interactionList_v4a.tsv)
+
+```tsv
+GeneA	GeneB	UniprotA	UniprotB	SymbolA	SymbolB	p(Wrong)	p(No Interaction)	p(Interaction)
+64215	55005	Q96KC8	Q9NWS8	DNAJC1	RMND1	3.94437120597484e-6	0.0147403089338755	0.985255746694918
+11226	55005	Q8NCL4	Q9NWS8	GALNT6	RMND1	0.0000154429923424346	0.0539907395325595	0.945993817475098
+```
+
+Huttlin et al. (PMID:33961781), BioPlex 3.0. Each row gives the bait and prey accessions, gene symbols and interaction score. [Author dataset](https://bioplex.hms.harvard.edu/data/BioPlex_293T_Network_10K_Dec_2019.tsv)
+
+```tsv
+"GeneA"	"GeneB"	"UniprotA"	"UniprotB"	"SymbolA"	"SymbolB"	"pW"	"pNI"	"pInt"
+"64215"	"55005"	"Q96KC8"	"Q9NWS8"	"DNAJC1"	"RMND1"	1.95755460313177e-7	0.0328753243875194	0.96712447985702
+"11226"	"55005"	"Q8NCL4"	"Q9NWS8"	"GALNT6"	"RMND1"	1.73809704299705e-7	0.108217006560961	0.891782819629335
+```
