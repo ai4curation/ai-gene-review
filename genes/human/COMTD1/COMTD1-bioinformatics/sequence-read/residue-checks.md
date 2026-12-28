@@ -14,4 +14,22 @@ PANTHER 19.0 PTHR10509, match columns 144, 170 and 171 (one-based): Q7F8T6 D208/
 
 Across the 37 SF93 reference-tree leaves the patterns are DDN (23), DLR (5, including human), DLS (4), DLN (1), DSK (1), DNN (1), D-- (1), and --- (1); a dash is an alignment gap. The calculation uses the match alignment, full-sequence embeddings and subfamily assignments in PANTHER19.0.sqlite. Run `metal_site_alignment.py` in this directory from the repository root with the project interpreter.
 
-PMID:17943312 “ROMT-15 and -17 are cation-dependent and mutation of the predicted metal binding sites resulted in the loss of the enzyme activity, indicating that the metal ion has a critical role in the enzymatic methylation.” The corresponding rice site mutants are identified in the reviewed records for Q7F8T6 and Q9XGP7 (FT MUTAGEN). The two substitutions in human limit inference of the rice coordination geometry. The human co-crystal establishes SAM binding; metal binding and substrate turnover require separate evidence.
+PMID:17943312 “ROMT-15 and -17 are cation-dependent and mutation of the predicted metal binding sites resulted in the loss of the enzyme activity, indicating that the metal ion has a critical role in the enzymatic methylation.” The reviewed FT BINDING and FT MUTAGEN entries for [rice ROMT-17 (Q7F8T6)](../../COMTD1-source-observations.md#q7f8t6-rice-representative) and [ROMT-15 (Q9XGP7)](../../COMTD1-source-observations.md#q9xgp7-rice-representative) assign the three divalent-cation contacts by PROSITE prediction. Individual substitutions to leucine abolished measured activity at all six positions (PMID:17943312). Mutagenesis establishes their importance to the rice enzymes. It does not measure metal coordination directly.
+
+Human D185 aligns to the first rice Asp. The [human UniProt feature](../../COMTD1-uniprot.txt) assigns D185 to SAM with experimental evidence from Ref. 8. The [2AVD site record](../../COMTD1-source-observations.md#ligand-structure) includes ASP A 185 in the SAM pocket. D185/L211/R212 identifies the aligned human sequence. The substitutions at the second and third columns limit inference of a conserved rice metal-binding geometry. Whether human COMTD1 catalyzes methyl transfer requires a substrate and product assay.
+
+## SF93 reference proteins at the three aligned positions
+
+All five DLR tips are sampled primates or rodents. Other sampled mammals have DLS, DLN, DSK or DNN. DDN occurs in 23 nonmammalian tips. The two incomplete patterns include gaps. This distribution describes the alignment and does not test enzyme activity.
+
+```text
+pattern	count	organism:UniProt accession
+---	1	IXOSC:B7QE61
+D--	1	PRIPA:A0A2A6B5B5
+DDN	23	ANOCA:A0A803TN49 BRAFL:A0A9J7LVC6 BRAFL:A0A9J7N0Q6 CAEBR:A8XEV3 CAEBR:A8XEV4 CAEEL:Q965W3 CAEEL:Q9XXH0 CHICK:A0A8V0ZMG3 DANRE:A0A8M1NUZ9 HELRO:T1G7A0 IXOSC:B7PZZ6 IXOSC:B7QC39 LEPOC:W5MB81 NEMVE:A7RZ56 ORYLA:H2LXJ9 PRIPA:A0A2A6C3P1 PRIPA:A0A2A6CD91 PRIPA:A0A8R1Z7U4 TRIAD:B3SD90 TRIAD:B3SD92 TRIAD:B3SD93 TRIAD:B3SD94 TRIAD:B3SD99
+DLN	1	PIG:A0A287A5M5
+DLR	5	GORGO:G3QSV1 HUMAN:Q86VU5 MOUSE:Q8BIG7 PANTR:K7C3C4 RAT:D3ZM21
+DLS	4	BOVIN:A4IFU3 CANLF:A0A8I3NR09 FELCA:M3W3F6 HORSE:F6SJB9
+DNN	1	ORNAN:F6QMW5
+DSK	1	MONDO:F7A701
+```
