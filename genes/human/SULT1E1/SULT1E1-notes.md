@@ -24,3 +24,9 @@
 - rhea2go — `RHEA:52372 > GO:steroid sulfotransferase activity ; GO:0050294`
 
 The Rhea, EC and UniProt location lines come from the Gene Ontology external2go files rhea2go, ec2go and uniprotkb_sl2go. The protein assays above supply independent evidence.
+
+QuickGO is_a and part_of ancestry checked on 2026-12-28 places both GO:0004304 and GO:0050294 under GO:0008146. GO:0004062 is absent from the ancestors of GO:0004304.
+
+PMID:19589875 reports the oxysterol product of the human enzyme panel. “SULT2A1 and SULT1E1 sulfated both the 3- and 24-hydroxyls to form the 24-OHChol-3, 24-disulfate.”
+
+PMID:35165440 reports “We observed sulfation of 4EP to 4EPS by the sulfotransferase SULT1A1 and others during in vitro biochemical reactions (Extended Data Fig. 2a-b).” In Extended Data Figure 2b the recombinant 1E1 bar is above the no-enzyme control. This establishes an additional aryl acceptor in vitro. The tissue measurements do not resolve the contribution of SULT1E1.

@@ -22,4 +22,8 @@
 
 The Rhea, EC and UniProt location lines come from the Gene Ontology external2go files rhea2go, ec2go and uniprotkb_sl2go. The protein assays above supply independent evidence.
 
-The two GO:0005737 records use different qualifiers. The TAS asserts residence, which follows from the accepted cytosol location. The IBA asserts an activity site, which the localization evidence leaves open. The review is DRAFT because the validator groups both actions under the same GO identifier and reports the difference.
+The two GO:0005737 records use different qualifiers. The TAS asserts residence, which follows from the accepted cytosol location. The IBA asserts an activity site. SULT2B1b activity in cytosol supports that qualifier. The review is DRAFT because the validator groups both actions under the same GO identifier and reports the difference.
+
+PMID:21855633 distinguishes activity in intact cells from the fractionation experiment. “Since SULT2B1b activity is detectible in both in the cytosol and in nuclei of intact cells, as well as with the recombinant phospho-mimetic SULT2B1b-S348D, it appears that phosphorylation is not an inactivation process.” UniProt also lists microsomes and cites PMID:16855051 and PMID:21855633. The latter reports “Cytosol, microsomes and nuclei were isolated from transfected BeWo cells using differential centrifugation with an OptiPrep gradient.” These fractions do not establish a native ER site of catalysis.
+
+On 2026-12-28, a QuickGO search for pregnenolone returned no molecular function for its sulfation. GO:0050294 is the available steroid sulfotransferase term. The core function names the substrate and the isoform preference established by PMID:12145317 above.
