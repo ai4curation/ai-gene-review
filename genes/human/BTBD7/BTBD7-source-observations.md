@@ -21,3 +21,7 @@ Immunofluorescent staining of human cell line RT-4 shows localization to focal a
 DR   Ensembl; ENSMUST00000045652.8; ENSMUSP00000046951.7; ENSMUSG00000041702.8. [Q8CFE5-1]
 
 CC   -!- SUBCELLULAR LOCATION: Nucleus {ECO:0000269|PubMed:11527404}.
+
+DR   MGI; MGI:1917858; Btbd7.
+
+ID   BTBD7_MOUSE             Reviewed;        1130 AA.

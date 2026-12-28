@@ -2,7 +2,7 @@
 
 ## Which branching observations survive the retraction?
 
-Onodera and colleagues found that knockdown in mouse salivary gland cultures inhibited cleft formation. Embryonic lung explants also responded. Daley and colleagues later withdrew the attribution of severe multi-organ defects to Btbd7 deletion in living mice. Their proposed explanation was a passenger mutation. The 2010 culture experiment supplies the MGI seed for the human IBA.
+Onodera and colleagues found that knockdown in mouse salivary gland cultures inhibited cleft formation. Embryonic lung explants also responded. Daley and colleagues later withdrew the attribution of severe multi-organ defects to Btbd7 deletion in living mice. Their proposed explanation was a passenger mutation. QuickGO lists the mouse Btbd7 seed (MGI:1917858, UniProtKB:Q8CFE5) as acts_upstream_of_or_within GO:0060693, IMP, assigned by MGI to PMID:20671187 on 2013-05-02. [QuickGO mouse annotation](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=Q8CFE5&goId=GO%3A0060693)
 
 [PMID:20671187] “We focused initially on the mouse submandibular salivary gland, a classical model for analyzing mechanisms of branching morphogenesis (12, 17, 18).”
 
@@ -18,7 +18,7 @@ Onodera and colleagues found that knockdown in mouse salivary gland cultures inh
 
 ## What was nuclear?
 
-The nucleus transfer traces to a 1233-bp FUP1 ORF tested in NIH3T3 cells. Human tumor tissue and a distinct GFP construct in HCT116 cells show primarily cytoplasmic protein. HPA049926 alone reports focal adhesions. The observations do not support a general assignment to the nucleus or a new focal-adhesion row.
+Pan et al. identified FUP1 in a human HCC expression screen and cloned it using GenBank data. Their reported 1233-bp ORF corresponds to about 410 residues, compared with 1130 in canonical mouse Btbd7 and 1132 in human BTBD7. FLAG-FUP1 stained nuclei in transfected mouse NIH3T3 cells. The mouse cell line identifies the host. The abstract does not document a full-length mouse construct or staining of endogenous mouse Btbd7. [PMID:11527404] “In our previous studies, a function-unknown gene, which displayed marked expression difference between the HCC sample and normal liver control has been detected by cDNA microarray.” [PMID:11527404] “This gene was named after fup1 (function-unknown protein 1), and was cloned according to the data of GenBank.” Human tumor tissue and a distinct GFP construct in HCT116 cells show primarily cytoplasmic protein. HPA049926 alone reports focal adhesions. The observations do not support a general assignment to the nucleus or a new focal-adhesion row.
 
 [PMID:11527404] “The cDNA of fup1 has an open-reading frame 1233 base pairs in size.”
 
