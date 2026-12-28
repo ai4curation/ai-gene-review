@@ -23,3 +23,5 @@ Fission yeast DNA-damage sensitivity accompanies missplicing of repair-factor RN
 Exact-term QuickGO comparisons (goUsage=exact): AXIN1 (ISS) and CRK (IEA) have GO:0030674 in human. Human TFIP11 (IMP) and budding yeast Spp382 and Ntr2 (IDA) have GO:0000390. Protein bridging and the disassembly step are both absent from the nine imported rows. The GO-CAM index has no entry for Q9BRR8.
 
 UniProt Q9BRR8 assigns the G-patch to residues 152–198 and gives family similarity. InterPro2GO maps the G-patch to nucleic acid binding and the N-terminal signature to mRNA processing. The two mapping lines, Spliceosome Database protein observations and gene-specific Reactome participant records accompany the review.
+
+From the repository root, run `uv run python interpro/panther/PTHR13384/extract_subfamily_leaves.py` to reproduce the leaf table from the PANTHER 19.0 tree and PAINT node table. The 108 leaves comprise 14 in SF16, 92 in SF19 and two in SF21.
