@@ -1,17 +1,15 @@
 """Repair legacy wrapped VSP lists without replacing curated product metadata."""
 
 from copy import deepcopy
-from pathlib import Path
-
 import pytest
 import yaml
 
 from ai_gene_review.etl import gene
 from ai_gene_review.validation.goa_validator import GOAValidator
+from tests.frozen_repo import FROZEN_REPO
 
 
-ROOT = next(p for p in Path(__file__).resolve().parents if (p / "pyproject.toml").exists())
-BAG6 = ROOT / "genes/human/BAG6/BAG6-uniprot.txt"
+BAG6 = FROZEN_REPO / "genes/human/BAG6/BAG6-uniprot.txt"
 SHORT = "VSP_015695, VSP_045910, VSP_045911,"
 COMPLETE = "VSP_015695, VSP_045910, VSP_045911, VSP_045912, VSP_045913"
 

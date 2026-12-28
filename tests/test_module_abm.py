@@ -32,13 +32,14 @@ from ai_gene_review.module_dynamics import (
     unchecked_scenario_models,
 )
 from ai_gene_review.validation.module_validator import validate_executable_models
+from tests.frozen_repo import FROZEN_REPO
 
 ROOT = Path(__file__).resolve().parents[1]
-ENDOSOMAL = ROOT / "modules/endosomal_trafficking_routing.yaml"
-LDLR = ROOT / "modules/ldl_receptor_mediated_endocytosis.yaml"
-ASGR = ROOT / "modules/asgr_galnac_hepatocyte_delivery.yaml"
-FCRN = ROOT / "modules/fcrn_igg_albumin_salvage_transcytosis.yaml"
-RETROMER = ROOT / "modules/retromer_endosome_to_tgn_retrieval.yaml"
+ENDOSOMAL = FROZEN_REPO / "modules/endosomal_trafficking_routing.yaml"
+LDLR = FROZEN_REPO / "modules/ldl_receptor_mediated_endocytosis.yaml"
+ASGR = FROZEN_REPO / "modules/asgr_galnac_hepatocyte_delivery.yaml"
+FCRN = FROZEN_REPO / "modules/fcrn_igg_albumin_salvage_transcytosis.yaml"
+RETROMER = FROZEN_REPO / "modules/retromer_endosome_to_tgn_retrieval.yaml"
 
 
 def _toy_trafficking_doc() -> dict[str, Any]:
@@ -162,7 +163,7 @@ def test_run_abm_scenario_rejects_unknown_stage_in_settings() -> None:
     [ENDOSOMAL, LDLR, ASGR, FCRN, RETROMER],
     ids=lambda p: p.stem,
 )
-def test_curated_abm_modules_pass_all_scenarios(path: Path) -> None:
+def test_abm_modules_pass_all_scenarios(path: Path) -> None:
     doc = yaml.safe_load(path.read_text())
     assert unchecked_scenario_models(doc) == []
     abm_results = run_declared_abm_scenarios(doc)
