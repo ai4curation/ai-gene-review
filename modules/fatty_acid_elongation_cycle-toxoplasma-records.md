@@ -71,3 +71,33 @@ TGME49_242380, TGME49_042380
 ```text
 TGME49_253880, TGME49_053880
 ```
+
+## TgKCR in the ketoreduction step
+
+[ME49 UniProtKB S8F1P4, entry version 38](https://rest.uniprot.org/unisave/S8F1P4?format=txt&versions=38), retrieved 2026-12-28.
+
+```text
+ID   S8F1P4_TOXGM            Unreviewed;       342 AA.
+DT   04-NOV-2026, entry version 38.
+DE   SubName: Full=3-ketoacyl-CoA reductase, putative {ECO:0000313|EMBL:EPT28542.1};
+GN   ORFNames=TGME49_271888 {ECO:0000313|EMBL:EPT28542.1};
+OS   Toxoplasma gondii (strain ATCC 50611 / Me49).
+DR   PANTHER; PTHR43899; RH59310P; 1.
+DR   PANTHER; PTHR43899:SF13; RH59310P; 1.
+```
+
+[NCBI Gene 7893439, ME49 locus aliases](https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=7893439&retmode=json), retrieved 2026-12-28.
+
+```text
+TGME49_271888, TGME49_071890
+```
+
+[GenBank JN544919.1](https://www.ncbi.nlm.nih.gov/nuccore/JN544919.1), retrieved 2026-12-28. The definition identifies the strain. The record links the translated product AEX26876.1 to PMID:22179608.
+
+```text
+Toxoplasma gondii strain RH ketoacyl-CoA reductase mRNA, partial cds
+```
+
+The published product and the ME49 candidate have the same length. Comparing the translated RH protein [AEX26876.1](https://www.ncbi.nlm.nih.gov/protein/AEX26876.1) to the versioned S8F1P4 sequence above, 341 of 342 positions are identical in an ungapped comparison. Each pair of residues was compared at the same one-based position from the first residue through the last.
+
+The original study leaves catalytic activity open for TgKCR after yeast complementation [PMID:22179608 “We cannot make firm conclusions for TgELO-A and TgKCR that failed to complement.”].

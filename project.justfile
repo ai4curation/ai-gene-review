@@ -1885,6 +1885,15 @@ sync-signed-excerpts source *args:
 lrv-upgrade-baseline *args:
     uv run python -m ai_gene_review.validation.lrv_upgrade_baseline "$@"
 
+# Example: just quote-repair dry-run --jobs 6
+#          just quote-repair apply genes/human/TP53/TP53-ai-review.yaml
+#          just quote-repair prune
+# Find quotes that are not verifiable evidence (baselines ignored), repair them, and shrink the baselines
+[group('QC')]
+[positional-arguments]
+quote-repair *args:
+    uv run python -m ai_gene_review.tools.quote_repair "$@"
+
 # Example: just local-quote-baseline --prune
 #          just local-quote-baseline --report reports/local-quote-failures.yaml
 # Measure or shrink the baseline of known non-verbatim file:/Reactome: quotes
@@ -3641,7 +3650,7 @@ validate-history-all:
     # In batches: records only accumulate, and one command line holding all of
     # them outgrows the OS argument limit. xargs exits nonzero if any batch fails.
     find "{{history_dir}}" -type f -name '*.yaml' -print0 | sort -z \
-        | xargs -0 -n 5000 uv run linkml-validate --schema "{{history_schema_path}}" --target-class HistoryRecord
+        | xargs -0 -n 5000 uv run python -m ai_gene_review.validation.schema_batch --schema "{{history_schema_path}}" --target-class HistoryRecord
 
 # Retrospectively backfill history records from PR metadata (needs `gh`).
 # Prefer --state merged: an open PR's new targets are not on this checkout,
