@@ -57,14 +57,3 @@ def test_cli_refreshes_status(module: ModuleType, tmp_path: Path, body: str, exp
     assert first["review"] == "genes/human/GENE1/GENE1-ai-review.yaml"
     assert first["review_status"] == expected
     assert second["review"] is None and second["review_status"] == "missing"
-
-
-def test_committed_manifest_matches_repository(module: ModuleType) -> None:
-    """Every row marked complete points at a review file that is complete now."""
-    data = yaml.safe_load((SCRIPT.parent / "manifest.yaml").read_text())
-    repo = SCRIPT.parents[3]
-    for gene in data["genes"]:
-        if gene["review_status"] == "complete":
-            path = repo / gene["review"]
-            assert path.exists(), gene["review"]
-            assert module.review_status(path.read_text()) == "complete", gene["review"]

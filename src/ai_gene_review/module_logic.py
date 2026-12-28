@@ -54,9 +54,11 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Callable, Iterator, Literal, Optional, Union
 
+import yaml
+
 from ai_gene_review.module_gene_symbols import descriptor_symbol
 from ai_gene_review.module_qc import DEFAULT_MODULES_DIR, resolve_template_node
-from ai_gene_review.yaml_utils import as_list, safe_load
+from ai_gene_review.yaml_utils import as_list
 
 
 @dataclass(frozen=True)
@@ -401,7 +403,7 @@ def compile_module_file(path: Union[str, Path], *, expand_complexes: bool = True
     is passed to :func:`_compile_annoton`.
     """
     path = Path(path)
-    return compile_module(safe_load(path.read_text()), path.parent, path.stem,
+    return compile_module(yaml.safe_load(path.read_text()), path.parent, path.stem,
                           expand_complexes=expand_complexes)
 
 
