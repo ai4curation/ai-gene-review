@@ -1,6 +1,7 @@
 """Run from the repository root with uv run python <path-to-this-file>."""
 
 import csv
+from collections import Counter
 from pathlib import Path
 
 from Bio.Align import PairwiseAligner, substitution_matrices
@@ -22,6 +23,9 @@ def main():
     counts = aligner.align(tick, sequences["Q5JPH6"])[0].counts()
     print(f"A0ACM8F1A0 and human EARS2 Q5JPH6 share {counts.identities} identities in "
           f"{counts.identities + counts.mismatches} residue-paired columns.")
+    nterm = tick[:30]
+    print(f"A0ACM8F1A0 residues 1-30 ({nterm}) contain "
+          f"{sum(nterm.count(aa) for aa in 'KR')} Lys/Arg and {sum(nterm.count(aa) for aa in 'DE')} Asp/Glu.")
     for node in sorted(tree.nodes.values(), key=lambda n: n.an):
         if not node.long_id.startswith("IXOSC|"):
             continue
@@ -33,12 +37,17 @@ def main():
     for a, pos, b in [("P27000", 358, "Q5JPH6"), ("Q5JPH6", 409, "A0ACM8F1A0"), ("P27000", 358, "A0ACM8F1A0")]:
         for opening, extension in [(-10, -0.5), (-12, -1), (-9, -1)]:
             aligner.open_gap_score, aligner.extend_gap_score = opening, extension
-            aln = aligner.align(sequences[a], sequences[b])[0]
-            column = list(aln.indices[0]).index(pos - 1)
-            index = int(aln.indices[1, column])
-            matched = f"{sequences[b][index]}{index + 1}" if index >= 0 else "a gap"
-            print(f"{a} {sequences[a][pos - 1]}{pos} aligns to {b} {matched} "
-                  f"with gap scores {opening:g}/{extension:g}.")
+            alignments = aligner.align(sequences[a], sequences[b])
+            mapped = Counter()
+            for alignment in alignments:
+                indices = alignment.indices
+                column = list(indices[0]).index(pos - 1)
+                index = int(indices[1, column])
+                residue = f"{sequences[b][index]}{index + 1}" if index >= 0 else "gap"
+                mapped[residue] += 1
+            totals = ", ".join(f"{residue}: {count}" for residue, count in sorted(mapped.items()))
+            print(f"{a} {sequences[a][pos - 1]}{pos} to {b}, gap scores {opening:g}/{extension:g}: "
+                  f"{len(alignments)} optimal alignments ({totals}).")
 
 
 if __name__ == "__main__":
