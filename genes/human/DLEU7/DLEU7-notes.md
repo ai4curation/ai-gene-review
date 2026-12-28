@@ -10,7 +10,7 @@ The plasma study measured transcript abundance. It does not locate the protein o
 
 The centrosome result is for a Xenopus tropicalis fusion protein. It does not support a human centrosome annotation. [PMID:22939871, “When subcellular localization was examined by overexpression of enhanced green fluorescent protein fusion protein, Dleu7 showed centrosome localization with main distribution in cytoplasm.”]
 
-The Figure 4 localization experiment in PMID:20071661 remains an open evidence request on the CC row. A PubMed figure legend identifies the imaging constructs. A verified Results and panel excerpt is still needed to assign a compartment. No native B-cell activity site has been established.
+Figure 4 distinguishes HA-tagged human DLEU7 alone in mouse NIH-3T3 cells from DLEU7 coexpressed with BCMA or TACI. With each receptor the signals overlapped mostly in the cytoplasm and partly at the plasma membrane. The endogenous site of inhibition in B cells remains open. [PMID:20071661, “Figure 4 shows that Dleu7 alone mostly localized in the cytoplasm with weaker nuclear staining.”]
 
 The Swiss-Prot VAR_SEQ record replaces canonical residues 154–221 with LQLLANE in Q6UYE1-2. The available receptor evidence does not distinguish the two isoforms.
 
