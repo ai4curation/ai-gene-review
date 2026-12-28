@@ -1553,7 +1553,7 @@ validate-modules *files: ensure-panther-members
     #    publications/ for PMID/DOI, the file on disk for file:/Reactome: (#6021).
     # Quote failures are errors unless listed in conf/quote_check_baseline.yaml;
     # quotes citing a source with no readable text are summarised as a warning.
-    uv run python -m ai_gene_review.validation.module_validator "${files[@]}" || rc=1
+    scripts/in_shards.sh uv run python -m ai_gene_review.validation.module_validator -- "${files[@]}" || rc=1
     exit "$rc"
 
 # Validate only the modules a diff against BASE can change: changed modules and
@@ -1762,14 +1762,6 @@ validate-changed *files:
             for review in "$(dirname "$f")"/*-ai-review.yaml; do
                 [[ -f "$review" ]] && existing+=("$review")
             done
-        elif [[ "$f" == conf/local_quote_baseline.yaml || "$f" == conf/lrv_upgrade_baseline.yaml ]]; then
-            # An entry only excuses one quote in one file: validate the reviews
-            # whose entries differ from $BASE_SHA (default: HEAD, so only
-            # uncommitted baseline edits count in a local run).
-            reviews=$(uv run python -m ai_gene_review.validation.ci_scope baselined-reviews "$f" --base "${BASE_SHA:-HEAD}") || exit 1
-            while IFS= read -r review; do
-                [[ -n "$review" ]] && existing+=("$review")
-            done <<< "$reviews"
         elif [[ ! -f "$f" ]]; then
             echo "Skipping deleted/missing file: $f"
         else
@@ -1978,13 +1970,18 @@ validate-all:
     # (exit 96) and the unverified terms are caught once the service is back. All
     # other cases pass through, so the grep still classifies ❌ ERROR / NCBITaxon
     # mismatch (blocking) vs advisory ⚠️ WARN. See the script header.
-    term_out="$(scripts/term_validate.sh validate-data genes/*/*/*-ai-review.yaml -s "{{schema_path}}" -t GeneReview --labels -c "{{oak_config}}" 2>&1)"
+    term_out="$(scripts/in_shards.sh scripts/term_validate.sh validate-data -s "{{schema_path}}" -t GeneReview --labels -c "{{oak_config}}" -- genes/*/*/*-ai-review.yaml 2>&1)"
     term_rc=$?
     printf '%s\n' "$term_out"
     if [ "$term_rc" -eq 97 ]; then
         echo "::warning::Ontology service unavailable; term validation skipped (not a data error)."
     elif [ "$term_rc" -eq 96 ]; then
         echo "✗ Ontology service unavailable during strict term validation (full pass blocks)"
+        exit_code=1
+    elif [ "$term_rc" -gt 1 ]; then
+        # 1 means "issues found", classified below; anything else is a crash or a
+        # killed process, whose missing output must not read as a pass.
+        echo "✗ Term validation did not finish (exit $term_rc)"
         exit_code=1
     elif printf '%s\n' "$term_out" | grep -qE "❌[[:space:]]*ERROR|Traceback"; then
         echo "✗ Term validation found errors (see above)"
@@ -1997,9 +1994,9 @@ validate-all:
     fi
     echo ""
     echo "Reference validation (batch; errors block, advisory warnings allowed)..."
-    # One linkml-reference-validator process over all files (schema parsed once),
+    # One linkml-reference-validator process per core (schema parsed once each),
     # rather than one process per file. Requires linkml-reference-validator >= 0.3.0.
-    "{{ref_validator}}" validate data genes/*/*/*-ai-review.yaml --schema "{{schema_path}}" --target-class GeneReview --config "{{ref_validator_config}}" || exit_code=1
+    scripts/in_shards.sh "{{ref_validator}}" validate data --schema "{{schema_path}}" --target-class GeneReview --config "{{ref_validator_config}}" -- genes/*/*/*-ai-review.yaml || exit_code=1
     echo ""
     echo "Best practices validation..."
     mkdir -p reports
@@ -3743,9 +3740,9 @@ validate-families *files: ensure-panther-members
     # not block (exit 97 skip); the weekly/manual pass runs TERM_VALIDATION_STRICT
     # and an outage blocks (exit 96). Any real validator error (exit 1) still sets
     # rc=1. An EBI blip here otherwise jams the merge queue (runs every merge_group).
-    scripts/term_validate.sh validate-data "${files[@]}" \
+    scripts/in_shards.sh scripts/term_validate.sh validate-data \
         -s src/ai_gene_review/schema/family_review.yaml \
-        -t FamilyReview --labels -c conf/oak_config.yaml
+        -t FamilyReview --labels -c conf/oak_config.yaml -- "${files[@]}"
     trc=$?
     if [ "$trc" -eq 97 ]; then
         echo "::warning::Ontology service unavailable; family term validation skipped (not a data error)."
@@ -3756,16 +3753,16 @@ validate-families *files: ensure-panther-members
         rc=1
     fi
     echo "Validating supporting_text quotes against cached publications..."
-    # One multi-file call (schema parsed once); same wrapper and config as gene reviews.
-    scripts/run_reference_validator.sh validate data "${files[@]}" \
+    # Multi-file calls (schema parsed once each); same wrapper and config as gene reviews.
+    scripts/in_shards.sh scripts/run_reference_validator.sh validate data \
         --schema src/ai_gene_review/schema/family_review.yaml \
-        --target-class FamilyReview --config conf/reference_validator_config.yaml || rc=1
+        --target-class FamilyReview --config conf/reference_validator_config.yaml -- "${files[@]}" || rc=1
     echo "Validating file:/Reactome: supporting_text quotes against their local sources..."
     # The reference validator above skips file: and Reactome: (skip_prefixes), so
     # without this step the families' ~6,000 file: quotes were never read (#6021).
     uv run python -m ai_gene_review.validation.quote_check "${files[@]}" || rc=1
     echo "Validating curated residue sites against UniProt sequences..."
-    uv run python -m ai_gene_review.validation.family_residue_validator "${files[@]}" || rc=1
+    scripts/in_shards.sh uv run python -m ai_gene_review.validation.family_residue_validator -- "${files[@]}" || rc=1
     echo "Cross-checking family reviews against the gene corpus..."
     uv run python -m ai_gene_review.validation.family_gene_crosscheck "${files[@]}" || rc=1
     echo "Validating gene-level residue claims..."

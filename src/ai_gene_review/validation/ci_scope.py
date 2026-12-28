@@ -37,7 +37,6 @@ from pathlib import Path
 from typing import Iterable, Optional
 
 import typer
-import yaml
 
 from ai_gene_review.validation.incoming_quote_dependencies import (
     SourceChange,
@@ -61,15 +60,13 @@ FULL_RUN_PATTERNS = (
     "interpro/panther/panther-members-overrides.tsv",
 )
 
-#: Lists of known failing quotes in gene reviews. An entry only downgrades one
-#: quote's failure in one file, so a change affects the reviews whose entries
-#: changed (:func:`select_baselined_reviews`), not every review.
-GENE_QUOTE_BASELINES = ("conf/local_quote_baseline.yaml", "conf/lrv_upgrade_baseline.yaml")
-#: Every quote baseline. ``just validate-quotes`` rechecks the whole repository
-#: outside gene reviews on every run, so ``quote_check_baseline.yaml``, which only
-#: lists such files, needs no selection. The ``infra`` filter in
-#: ``.github/ci-path-filters.yaml`` leaves these files out.
-QUOTE_BASELINES = (*GENE_QUOTE_BASELINES, "conf/quote_check_baseline.yaml")
+#: The quote baselines. All are empty and about to be deleted, so a change to one
+#: revalidates nothing.
+QUOTE_BASELINES = (
+    "conf/local_quote_baseline.yaml",
+    "conf/lrv_upgrade_baseline.yaml",
+    "conf/quote_check_baseline.yaml",
+)
 
 FAMILY_DIR_RE = re.compile(r"^interpro/panther/(PTHR\d+)/")
 PFAM_DIR_RE = re.compile(r"^interpro/pfam/(PF\d+)/")
@@ -310,34 +307,6 @@ def select_modules(paths: list[str], root: Path, revisions: Revisions) -> Option
     return selected
 
 
-def baseline_entries(text: str) -> set[tuple[str, ...]]:
-    """Return a gene quote baseline's entries as tuples that start with the file name.
-
-    >>> sorted(baseline_entries("entries: {a.yaml: [d1, d2]}"))
-    [('a.yaml', 'd1'), ('a.yaml', 'd2')]
-    >>> baseline_entries("entries: [{file: a.yaml, path: p, digest: d1, cause: c}]")
-    {('a.yaml', 'p', 'd1')}
-    """
-    entries = (yaml.safe_load(text) or {}).get("entries") or {}
-    if isinstance(entries, dict):
-        return {(file, digest) for file, digests in entries.items() for digest in digests or []}
-    return {(entry["file"], entry["path"], entry["digest"]) for entry in entries}
-
-
-def select_baselined_reviews(path: str, root: Path, revisions: Revisions) -> list[Path]:
-    """Return the gene reviews whose entries changed in *path*, one of ``GENE_QUOTE_BASELINES``.
-
-    When only one revision has the file, every review it lists is returned.
-    """
-    versions = [baseline_entries(text) for text in revisions.texts(path)]
-    changed = versions[0] ^ versions[1] if len(versions) == 2 else set().union(*versions)
-    files = {Path(entry[0]) for entry in changed}
-    return sorted(
-        file for file in files
-        if file.match("genes/*/*/*-ai-review.yaml") and (root / file).is_file()
-    )
-
-
 app = typer.Typer(help=__doc__.split("\n", 1)[0], no_args_is_help=True)
 
 BaseOption = typer.Option(..., "--base", help="Commit to diff the working tree against.")
@@ -363,14 +332,6 @@ def modules(base: str = BaseOption) -> None:
         return
     for path in selected:
         print(f"module\t{path.as_posix()}")
-
-
-@app.command()
-def baselined_reviews(baseline: str, base: str = BaseOption) -> None:
-    """Print the gene reviews whose entries in the BASELINE file changed since BASE."""
-    root = Path.cwd()
-    for path in select_baselined_reviews(baseline, root, Revisions(root, base)):
-        print(path.as_posix())
 
 
 if __name__ == "__main__":

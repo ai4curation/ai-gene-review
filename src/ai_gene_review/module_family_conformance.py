@@ -14,7 +14,7 @@ from collections.abc import Callable, Iterator
 from pathlib import Path
 from typing import Any
 
-import yaml
+from ai_gene_review.yaml_utils import safe_load
 
 
 SubclassPredicate = Callable[[str, str], bool]
@@ -315,7 +315,7 @@ def module_family_function_findings(
             else:
                 row["review_path"] = str(path)
                 if path not in cache:
-                    cache[path] = yaml.safe_load(path.read_text()) or {}
+                    cache[path] = safe_load(path.read_text()) or {}
                 review = cache[path]
                 row["review_status"] = review.get("review_status")
                 actual_id = review.get("family_id" if kind == "panther" else "pfam_id")
