@@ -8,6 +8,7 @@ from pathlib import Path
 import pytest
 import yaml
 
+from ai_gene_review.cli import _validate_multiple_files_cli
 from ai_gene_review.validation import parallel, quote_check, schema_batch
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -83,6 +84,23 @@ def test_output_does_not_depend_on_the_worker_count(many_files, monkeypatch, cap
     assert outputs[0] == outputs[1]
     positions = [outputs[0].index(str(path)) for path in bad]
     assert positions == sorted(positions)
+
+
+def test_gene_review_reports_do_not_depend_on_the_worker_count(many_files, monkeypatch):
+    many_files[0].write_text("id: [unterminated")
+    many_files[-1].write_text("{id: P1, gene_symbol: A, existing_annotations: [{}]}\n")
+    runs = []
+    for workers in (1, 4):
+        monkeypatch.setattr(parallel, "MAX_WORKERS", workers)
+        batch = _validate_multiple_files_cli(
+            many_files, ROOT / "src/ai_gene_review/schema/gene_review.yaml",
+            check_best_practices=True, check_goa=False, check_references=False,
+            check_schema=False, check_terms=False,
+        )
+        runs.append([(r.file_path, r.is_valid, [i.message for i in r.issues]) for r in batch.reports])
+    assert runs[0] == runs[1]
+    assert [path for path, _, _ in runs[0]] == [path.resolve() for path in many_files]
+    assert not runs[0][0][1]
 
 
 def _broken_initializer() -> None:
