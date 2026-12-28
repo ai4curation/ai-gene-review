@@ -21,3 +21,8 @@ IntAct PSI-MITAB fields for the interaction screen, retrieved 2026-12-27. Each l
     uniprotkb:P54652 | uniprotkb:Q9NUC0 | psi-mi:"MI:0398"(two hybrid pooling approach) | pubmed:32814053|imex:IM-28217|doi:10.1016/j.celrep.2020.108050 | taxid:9606(human)|taxid:9606(Homo sapiens) | taxid:9606(human)|taxid:9606(Homo sapiens) | intact:EBI-26025748|imex:IM-28217-24893
     uniprotkb:P54652 | uniprotkb:Q9NUC0 | psi-mi:"MI:1356"(validated two hybrid) | pubmed:32814053|imex:IM-28217|doi:10.1016/j.celrep.2020.108050 | taxid:9606(human)|taxid:9606(Homo sapiens) | taxid:9606(human)|taxid:9606(Homo sapiens) | intact:EBI-26179895|imex:IM-28217-45555
     uniprotkb:Q0VDC6 | uniprotkb:Q9NUC0 | psi-mi:"MI:1356"(validated two hybrid) | pubmed:32814053|imex:IM-28217|doi:10.1016/j.celrep.2020.108050 | taxid:9606(human)|taxid:9606(Homo sapiens) | taxid:9606(human)|taxid:9606(Homo sapiens) | intact:EBI-26166211|imex:IM-28217-79473
+
+Huabio lists the target and clone for the Western blot reagent named in PMID:40658117. Retrieved 2026-12-28. [ET1608-70 datasheet](https://huabioresearch.com/datasheet/ET1608-70)
+
+    PI 3 Kinase p85 alpha Recombinant Rabbit Monoclonal Antibody [SU04-07]
+    cat.: ET1608-70
