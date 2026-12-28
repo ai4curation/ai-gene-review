@@ -1,8 +1,8 @@
 # Human SDR39U1
 
-## NADPH binding
+## NADP binding
 
-The [primary human structure 4B4O](https://doi.org/10.2210/pdb4B4O/pdb) is titled “Crystal Structure of human epimerase family protein SDR39U1 (isoform2) with NADPH”. PDBe assigns the polypeptide to Homo sapiens and the expression host to Escherichia coli BL21(DE3). The coordinate file identifies PNIC-CTHF as the plasmid. SIFTS maps residues 1–291 of chain A to Q9NRG7. This includes the N terminus deleted from UniProt’s shorter form. The deposited NDP ligand is NADPH. No redox reaction, direction or sugar substrate follows from occupancy of that pocket. A Europe PMC search for SDR39U1 and C14orf124 found no direct human substrate or product assay.
+The [primary human structure 4B4O](https://doi.org/10.2210/pdb4B4O/pdb) is titled “Crystal Structure of human epimerase family protein SDR39U1 (isoform2) with NADPH”. PDBe assigns the polypeptide to Homo sapiens and the expression host to Escherichia coli BL21(DE3). The coordinate file identifies PNIC-CTHF as the plasmid. SIFTS maps residues 1–291 of chain A to Q9NRG7. This includes the N terminus deleted from UniProt’s shorter form. The 2.70 Å model labels the ligand NDP (NADPH). The five UniProt binding features label it NADP(+) and cite the same structure. Both identify a phosphorylated cofactor. The oxidation state has no independent measurement here. No redox reaction, direction or sugar substrate follows from occupancy of that pocket. A Europe PMC search for SDR39U1 and C14orf124 found no direct human substrate or product assay.
 
 ## Locations
 
@@ -11,3 +11,5 @@ PMID:34800366, human mitochondrial proteome. “To establish a high-definition m
 PMID:21630459, human sperm nuclear proteome. “With this goal, sperm nuclei were obtained through CTAB treatment and isolated to over 99.9% purity without any tail fragments, acrosome or mitochondria as assessed by optical microscopy and transmission electron microscopy.” “With this approach, 403 different proteins have been identified from the isolated sperm nuclei.” The source annotation specifies sperm. The abstract and the accessible record do not identify which peptides mapped to SDR39U1. The full-text request identifies that open check.
 
 PMID:28495876, Cell Atlas. “Here we present a comprehensive image-based map of subcellular protein distribution, the Cell Atlas, built by integrating transcriptomics and antibody-based immunofluorescence microscopy with validation by mass spectrometry.” The Approved grade is interpreted against the actual reagents. Both HPA044294 and HPA075356 stain the nucleoplasm in Hep-G2. HPA044294 also labels cytosol there, but gives no staining in U2OS. HPA075356 labels cytosol in SH-SY5Y. The observations are cell-specific. They do not establish a nuclear or cytosolic catalytic activity or resolve the sperm protein to a nuclear subcompartment.
+
+The two antibodies agree on nucleoplasm in Hep-G2. The U-251MG result uses HPA044294 alone. These cell-line observations and the sperm whole-nucleus preparation differ in both material and resolution. GO:0005654 is retained as an imaging observation in the notes pending independent subnuclear localization in native material.

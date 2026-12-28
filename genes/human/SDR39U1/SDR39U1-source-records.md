@@ -28,3 +28,9 @@ Rath et al., PMID:33174596. [Human MitoCarta3.0 inventory](https://www.broadinst
     HPA044294 U2OS 25.0 No staining
     HPA075356 Hep-G2 75.9 Nucleoplasm
     HPA075356 SH-SY5Y 35.4 Cytosol
+
+## Sperm annotation extension
+
+[QuickGO annotation](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=UniProtKB%3AQ9NRG7&goId=GO%3A0005634&reference=PMID%3A21630459), checked 2026-12-28. QuickGO gives the extension under `extensions.connectedXrefs`. The local GOA TSV omits this field.
+
+    UniProtKB:Q9NRG7 | located_in GO:0005634 | HDA | PMID:21630459 | UniProt | 20140320 | part_of(CL:0000019)
