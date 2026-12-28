@@ -79,6 +79,12 @@ LONG_LINKER = re.compile(r"C.{4,20}CH")
 #:               sequence marks them, so a sequence filter cannot be faulted for
 #:               keeping them, and counting them as errors would understate what the
 #:               structural second stage is for.
+#:
+#: The near_misses entries here are deliberately bare -- an accession and a one-line
+#: label. The authoritative record, with the evidence, the verbatim quotes, how each
+#: rejection was reached and how much it would license, is
+#: structural_exclusions.yaml beside this script. This module keeps its own copy so it
+#: stays runnable on the standard library alone; if the two disagree, the YAML is right.
 KNOWN: dict[str, dict] = {
     "UP000000577": {
         "organism": "Geobacter sulfurreducens PCA",

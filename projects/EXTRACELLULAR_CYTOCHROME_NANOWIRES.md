@@ -141,8 +141,10 @@ This is the part with consequences beyond these three genes. Checked 2026-11-09/
 | | PANTHER | InterPro family | CDD | TCDB |
 |---|---|---|---|---|
 | OmcS | `PTHR30333:SF1` "…NAPC" — wrong | `IPR051174`, the same PANTHER family | **`cd21555` "C-type cytochrome OmcS and similar proteins"** | **`5.B.3.1.1`** G-NET |
-| OmcE | `PTHR35038` "DISSIMILATORY SULFITE REDUCTASE SIRA" : `SF6` "SURFACE LOCALIZED DECAHEME CYTOCHROME C LIPOPROTEIN" — wrong on heme count, lipid anchor and family | `IPR010177`, a paired-CXXCH domain, not a family | none | none |
+| OmcE | `PTHR35038` : `SF6` "SURFACE LOCALIZED DECAHEME CYTOCHROME C LIPOPROTEIN" — the subfamily name is wrong on heme count and lipid anchor; on the family itself see below | `IPR010177`, a paired-CXXCH domain, not a family | none | none |
 | OmcZ | none | Ig-like and multiheme superfamily, both on the C-terminus that maturation cleaves off | none | none |
+| PcECN (`A3MW92`) | none | `IPR036280` superfamily only | none | none |
+| AvECN (`F2KMU8`) | **`PTHR35038`** — the same family as OmcE | `IPR036280` superfamily only | none | none |
 
 Only CDD and TCDB get any of it right, and only for OmcS. Both are hand-curated
 rather than HMM-derived, which is the pattern to notice: the discriminating
@@ -167,9 +169,26 @@ Two pieces of work follow from this:
   being a c-type cytochrome. See [NCBIFam](NCBIFam.md) for the measurement and for why
   a blanket authored `cdd2go` is not worth building.
 
-`PTHR35038`, OmcE's family, is not yet reviewed and looks at least as heterogeneous:
-its SF6 holds OmcE alongside MtrA and a hydroxylamine oxidoreductase, and its single
-PAINT node carries only `GO:0016491` oxidoreductase activity, seeded by NrfB.
+`PTHR35038`, OmcE's family, is still not reviewed, and a correction belongs here. An
+earlier revision of this page called it "wrong on heme count, lipid anchor and family",
+and the first two hold — its `SF6` holds OmcE alongside MtrA and a hydroxylamine
+oxidoreductase, and its single PAINT node carries only `GO:0016491` oxidoreductase
+activity, seeded by NrfB. The third does not. The string UniProt's `DR PANTHER` line
+reproduces, "DISSIMILATORY SULFITE REDUCTASE SIRA", is a poor and in one case hazardous
+label — *A. veneficus* respires sulfite, so a reader could mistake the family name for a
+functional assignment that matches the organism — but **InterPro's own name for the same
+family is "Multiheme Cytochrome Electron Transporters"**
+(`interpro/panther/PTHR35038/PTHR35038-metadata.yaml`), which describes it accurately. So
+the grouping is not what is wrong; a stale name on one cross-reference is.
+
+That matters more than a naming quibble, because **`PTHR35038` now holds both four-heme ECN
+subunits that have a family at all**: Geobacter OmcE and the archaeal AvECN. If the grouping
+is sound, it is the only family-level classification found anywhere in this project that
+spans ECN subunits across both prokaryotic domains — against OmcS, misplaced in a NapC-like
+subfamily, and OmcZ and PcECN, which have no family. That makes reviewing `PTHR35038` the
+most informative family review left, and it is the one place where a resource may have got
+this class partly right. PANTHER family names are frequently dominated by one member, so the
+names alone are not evidence against the placement.
 
 ## Could this be autoclassified, and would AlphaFold help?
 
@@ -410,11 +429,79 @@ The molecular-function annotations stay at `GO:0009055` and make no claim about
 conduction mechanism, which is one practical reason to prefer the term *filament*
 over *nanowire*.
 
+## The two archaeal filaments, now curated
+
+Both solved archaeal ECN subunits had no gene review until 2026-12-28, which was the
+clearest gap on this page: two published structures, two empty GOA files, nothing curated.
+
+| | review | GOA before | added |
+|---|---|---|---|
+| PcECN | PYRCJ/Pcal_1490 (`A3MW92`, PDB 8E5F) | empty | `GO:0020037` IDA, `GO:0051258` IDA |
+| AvECN | ARCVS/Arcve_0081 (`F2KMU8`, PDB 8E5G) | empty | `GO:0020037` IDA, `GO:0051258` IDA |
+
+**Neither review proposes `GO:0009055` electron transfer activity, and that is the point of
+curating them.** The Geobacter members all carry it — OmcZ by IDA from a direct measurement,
+OmcS by an accepted IBA, OmcE by `IC` resting on a heme-chain structure *plus* a genetic
+phenotype that only makes sense if electrons move. For the archaeal pair there is neither a
+measurement nor a phenotype, and the discovering authors say so themselves: they "have not
+been able to directly measure the conductivity of the PcECN and AvECN" (PMID:37290436).
+
+The inference that would have filled the gap — read the activity off the heme packing — is
+the one this project has measured and rejected. The same nearest-neighbour spacing occurs in
+pentaheme nitrite reductases, which are not wires, and the authors reach that conclusion from
+their own data too: "Similar four-heme arrays can also be identified in multi-heme enzymes."
+So the geometry places these proteins in the class structurally while establishing nothing
+about the activity, and both reviews record the conductivity as a `knowledge_gaps` entry with
+a suggested experiment instead. Neither proposes a cellular-component row either: the Sec
+signal peptide shows export, but nothing separates a surface-anchored appendage from a
+released filament, and the Geobacter reviews could use `GO:0009986` only because shearing
+intact cells recovered the protein.
+
+## What the cryo-EM exclusions do and do not license
+
+Baquero et al. named every protein they considered in each proteome and why they rejected it,
+which is the only published negative reasoning for this class. Those rejections are now a
+structured record rather than a Python literal:
+[`structural_exclusions.yaml`](EXTRACELLULAR_CYTOCHROME_NANOWIRES/structural_exclusions.yaml).
+
+| protein | motifs | passes the sequence screen? | rejected because |
+|---|---:|---|---|
+| `A3MW89` *P. calidifontis* | 4 | no — but only on its TM segment | AlphaFold fold does not match the map |
+| `F2KMU7` *A. veneficus* | 5 | **yes** | helix-rich region 120–150 unexplained |
+| `F2KPF5` *A. veneficus* | 4 | **yes** | loop 131–151 too short for the density |
+
+`A3MW89` deserves emphasis: at the sequence level it was the **best** candidate in its
+proteome, the only protein there with four canonical CXXCH motifs where the map shows four
+hemes — and the real subunit has three. It is excluded from the screen by a transmembrane
+segment, which is luck rather than discrimination. The two *A. veneficus* near-misses are not
+excluded at all; one of them is the real subunit's genomic neighbour.
+
+**These are not GO NOT annotations, and the file says why.** Each is positive evidence that a
+named protein is not the subunit of the filament that was solved, which is close to but not
+the same as a negated annotation. Two things block it. There is no term to negate —
+`extracellular cytochrome filament` is proposed below and does not exist in GO, and a NOT row
+cannot be made against a term that has not been created. And the evidence supports a narrower
+claim than a NOT row would state: what was shown is that the protein is not the subunit of
+*this* filament from cells grown in *these* conditions, where a NOT row asserts the gene
+product lacks the function. Neither organism was tested under a second growth regime. If the
+component term is created, `A3MW89` is the entry whose rejection would carry a negated row;
+the other two rest on a single local feature each, one of them a 21-residue loop against a
+29-residue one.
+
+Across this corpus there are 598 NOT rows in 391 gene reviews and every one came from GOA;
+this project has authored none, and would not start with the weaker two.
+
 ## Open tasks
 
-- Review `PTHR35038` (OmcE's family) and `PTHR30333` follow-up on OmcT.
-- Review OzpA (`GSU2075`), the serine protease whose cleavage licenses OmcZ
-  polymerisation, and the archaeal OmcZ-type cytochromes from the ANME work.
+- Review `PTHR35038` and `PTHR30333` follow-up on OmcT. `PTHR35038` is now the most
+  informative of the two: it holds both AvECN and OmcE, so it may be the one family-level
+  grouping that spans this class across domains, and the question is whether the placement
+  is sound and only the names are stale.
+- Review the archaeal OmcZ-type cytochromes from the ANME work. Its structure is cited in
+  that paper as PDB accession `10RP`, which does not resolve at RCSB and appears unreleased,
+  so this is blocked on the deposition rather than on curation.
+- Curate `A0A0M4DKA8` (*Desulfuromonas soudanensis*, PDB 9YUQ), the sixth solved subunit.
+  Its proteome and its geometry are already measured; the gene review is not written.
 - Build the extracellular electron transfer module. Modules model reusable
   mechanisms, and this one — secretion through the PilA-N/PilA-C filament,
   proteolytic maturation, polymerisation, conduction to an acceptor — is a good fit.
