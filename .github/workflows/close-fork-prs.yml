@@ -7,38 +7,87 @@ name: Close Fork PRs
 # can't be reviewed anyway. Rather than try to contain that risk, close fork PRs
 # at the door and point the author at CONTRIBUTING.md. No model is involved.
 #
-# Trigger note: uses `pull_request_target`, so the job runs from the BASE repo's
-# copy of this workflow (a fork cannot modify it) with a write-scoped token. It
-# NEVER checks out or runs fork code — it only calls the GitHub API — so the
-# usual pull_request_target code-execution risk does not apply here.
+# Trigger note: this is a scheduled sweep over open PRs, not a
+# `pull_request_target` workflow. Since 2026-12-02 GitHub blocks
+# `pull_request_target` by default in public repositories unless an Actions
+# event policy allows it, and every run of the earlier event-triggered version
+# ended in `startup_failure` (including same-repo PRs, where the job would have
+# been skipped). A `pull_request` trigger cannot do this job either: fork PRs
+# get a read-only token. The sweep runs from the default branch with the repo's
+# own token, only calls the GitHub API, and never checks out or runs PR code.
+#
+# The cost is latency. The cron asks for a sweep every 15 minutes, but GitHub
+# delays and drops scheduled runs: in December 2026 this repo's hourly
+# upstream-notification guard started only every 3 to 8 hours. Expect a fork PR
+# to stay open for hours; to close one now, dispatch this workflow with
+# `dry_run` off. Until the sweep runs:
+#   * Workflows triggered by the fork PR's own events get no repository secrets,
+#     and claude-code-review skips fork heads on `pull_request`.
+#   * pr-shepherd's prompt tells the agent to exclude fork PRs. That is an
+#     instruction to a model, not a deterministic filter.
+#   * Comment-triggered agents (`@claude`, `/review`, `@ai4c-agent please`) run
+#     in base context with secrets. Only trusted commenters can start them, so
+#     do not invoke one on a fork PR.
+#
+# Not managed by .github/cron-profiles.yaml (listed there as exempt): this is a
+# security gate, not an agent, and must keep running under every profile
+# (including `off`).
 
 on:
-  pull_request_target:
-    types: [opened, reopened]
+  schedule:
+    - cron: "4,19,34,49 * * * *"  # every 15 minutes
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: List the fork PRs that would be closed without changing them
+        type: boolean
+        default: true
 
-permissions:
-  pull-requests: write
+permissions: {}
 
 concurrency:
-  group: close-fork-pr-${{ github.event.pull_request.number }}
+  group: close-fork-prs
   cancel-in-progress: false
 
 jobs:
-  close-fork-pr:
-    # Act only on cross-repository (fork) PRs; same-repo PRs are untouched.
-    if: ${{ github.event.pull_request.head.repo.full_name != github.repository }}
+  close-fork-prs:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pull-requests: write
     steps:
-      - name: Close fork PR with guidance
+      - name: Close open fork PRs with guidance
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          PR: ${{ github.event.pull_request.number }}
           REPO: ${{ github.repository }}
-          AUTHOR: ${{ github.event.pull_request.user.login }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
         run: |
           set -euo pipefail
-          cat > "${RUNNER_TEMP}/fork-pr-comment.md" <<EOF
-          Hi @${AUTHOR}, thanks for your interest in ai-gene-review! 🙏
+          # isCrossRepository is true for any PR whose head lives outside this
+          # repository, including one whose fork has since been deleted. The limit
+          # is far above the open-PR count (over 400 in December 2026) because gh
+          # truncates silently, which would leave the oldest fork PRs open.
+          gh pr list --repo "${REPO}" --state open --limit 5000 \
+            --json number,isCrossRepository,author \
+            --jq '.[] | select(.isCrossRepository) | "\(.number) \(.author.login // "")"' \
+            > "${RUNNER_TEMP}/fork-prs.txt"
+
+          if [ ! -s "${RUNNER_TEMP}/fork-prs.txt" ]; then
+            echo "No open fork PRs."
+            exit 0
+          fi
+
+          # Read the list on fd 3 so a gh call inside the loop cannot consume it.
+          # A failure on one PR (e.g. a locked conversation) is reported and the
+          # sweep moves on, so it cannot keep later fork PRs open indefinitely.
+          FAILED=0
+          while read -r PR AUTHOR <&3; do
+            if [ "${DRY_RUN}" = "true" ]; then
+              echo "DRY RUN: would close fork PR #${PR} by @${AUTHOR}"
+              continue
+            fi
+            cat > "${RUNNER_TEMP}/fork-pr-comment.md" <<EOF
+          Hi${AUTHOR:+ @${AUTHOR}}, thanks for your interest in ai-gene-review! 🙏
 
           This repository **does not accept pull requests from forks**, so this PR is being
           closed automatically. This is not about your change: fork PRs cannot receive our
@@ -56,5 +105,18 @@ jobs:
 
           Sorry for the friction, and thanks for understanding.
           EOF
-          gh pr comment "${PR}" --repo "${REPO}" --body-file "${RUNNER_TEMP}/fork-pr-comment.md"
-          gh pr close "${PR}" --repo "${REPO}"
+            # Close first, then comment. `gh pr close --comment` posts the comment
+            # before closing, so a failed close would leave the PR open and every
+            # later sweep would post the comment again.
+            if ! gh pr close "${PR}" --repo "${REPO}"; then
+              echo "::warning::Could not close fork PR #${PR}"
+              FAILED=1
+              continue
+            fi
+            echo "Closed fork PR #${PR} by @${AUTHOR}"
+            if ! gh pr comment "${PR}" --repo "${REPO}" --body-file "${RUNNER_TEMP}/fork-pr-comment.md"; then
+              echo "::warning::Closed fork PR #${PR} but could not post the explanation"
+              FAILED=1
+            fi
+          done 3< "${RUNNER_TEMP}/fork-prs.txt"
+          exit "${FAILED}"

@@ -1,0 +1,9 @@
+# Mitochondrial bL36m in PANTHER 19.0
+
+The tree contains 30 sequences from 27 species. The root splits into 26 bilaterian and four fungal sequences. The human protein is the sole seed for the mitochondrial large-subunit PAINT annotation. SF1 contains fly mRpL36 and yeast Rtc6. The three SF3 proteins include human MRPL36. The two additional ape proteins in SF2 preserve the four zinc ligands. Their placement in mitochondrial ribosomes is inferred from homology. [PAINT node and seed](PTHR46909-paint.tsv) · [Family calculation](family.tsv)
+
+The human assembly intermediates distinguish the stage at which bL36m becomes ordered. “All mt-LSU proteins are present except bL36m, which is absent only in the class with unfolded interfacial mt-rRNA.” [PMID:28892042](https://pubmed.ncbi.nlm.nih.gov/28892042/)
+
+The fungal branch has independent structural evidence. “We have solved the structure of the yeast mitoribosomal large subunit using single-particle cryo-electron microscopy.” The deposited protein is O14464 on chain 0. Chain V contains P36531. Confusing the two yeast proteins would transfer evidence between ribosomal protein families. [PMID:24675956](https://pubmed.ncbi.nlm.nih.gov/24675956/) · [Deposited molecule and contact records](../../../genes/human/MRPL36/MRPL36-bioinformatics/structure.tsv)
+
+All 30 aligned proteins have Cys, Cys, Cys and His at the sites corresponding to human residues 76, 79, 92 and 98. Models 7QI4 and 3J6B place the four human and yeast ligands around a single zinc ion in each structure. At the position corresponding to human Trp88, the alignment contains 16 Trp, nine Leu, three Val, one Met and one Gly. Large-subunit RNA contact occurs in both structural anchors. The individual Trp88 contact is specific to a subset of the family. [PANTHER alignment counts](family.tsv) · [Coordinate measurements](../../../genes/human/MRPL36/MRPL36-bioinformatics/structure.tsv)

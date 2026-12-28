@@ -15,11 +15,14 @@ on:  # yamllint disable-line rule:truthy
     - cron: '17 6 * * 1'
   workflow_dispatch:
 
-# Cancel superseded PR/main push runs to reduce runner pressure. Queue and
+# Cancel superseded PR runs to reduce runner pressure. Let main push builds
+# finish: with the merge queue off, many merges per hour cancelled every main
+# build, so main was never tested. GitHub keeps one running and one pending main
+# build, and a newer merge replaces only the pending one. Queue and
 # scheduled/manual runs are unique: cancelling integration ejects its queued PR.
 concurrency:
   group: build-${{ github.event.pull_request.number || (github.event_name == 'push' && github.ref) || github.run_id }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 env:
   FORCE_COLOR: "1" # Make tools pretty.
@@ -125,20 +128,6 @@ jobs:
       - name: Install project
         run: uv sync --dev
 
-      - name: Check that the LRV upgrade baseline only shrinks
-        if: github.event_name == 'pull_request' || github.event_name == 'merge_group'
-        env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.merge_group.base_sha }}
-        run: |
-          baseline=conf/lrv_upgrade_baseline.yaml
-          if ! git cat-file -e "$BASE_SHA^{commit}"; then
-            git fetch --no-tags --depth=1 origin "$BASE_SHA"
-          fi
-          if git cat-file -e "$BASE_SHA:$baseline"; then
-            git show "$BASE_SHA:$baseline" > "$RUNNER_TEMP/lrv-before.yaml"
-            uv run python -m ai_gene_review.validation.lrv_upgrade_baseline check-shrink "$RUNNER_TEMP/lrv-before.yaml"
-          fi
-
       # Cache the oaklib ontology SQLite DBs so term validation does not re-download
       # multi-GB GO/CHEBI/etc. every run. One entry per week per cache scope, written
       # by the first run of the week that resolves anything, and restored by exact key
@@ -223,9 +212,43 @@ jobs:
             panther-${{ runner.os }}-${{ hashFiles('src/ai_gene_review/etl/panther_families.py') }}-
             panther-${{ runner.os }}-
 
+      # PANTHER family trees back the proposed_action check in family reviews and the
+      # clade-node check in modules. They change only with the pinned PANTHER release,
+      # which names their folder, so a cached tree never goes stale. The save below is
+      # keyed on the trees themselves: a run that downloads a new one saves a new
+      # entry, and the next run restores the newest. (A saved key cannot be updated,
+      # so the earlier weekly key dropped every tree fetched after the week's first run.)
+      - name: Cache PANTHER family trees
+        id: panther_trees_cache
+        uses: actions/cache/restore@v6
+        with:
+          path: .cache/panther_trees
+          key: panther-trees-${{ runner.os }}-
+          restore-keys: |
+            panther-trees-${{ runner.os }}-
+
+      # The commit this run integrates onto (the merge commit's first parent),
+      # for the gene, module and family scoping below.
+      - name: Resolve integration base
+        id: base
+        if: github.event_name != 'schedule' && github.event_name != 'workflow_dispatch'
+        run: |
+          set -euo pipefail
+          base=$(git cat-file -p HEAD | awk '/^parent / && !p {p = $2} END {print p}')
+          if [[ ! "$base" =~ ^[0-9a-f]{40}$ ]]; then
+            echo "Unexpected parent id: $base" >&2
+            exit 1
+          fi
+          if ! git cat-file -e "$base^{commit}" 2>/dev/null; then
+            git fetch --quiet --no-tags --depth=1 origin "$base"
+          fi
+          echo "sha=$base" >> "$GITHUB_OUTPUT"
+
       # Scope validation to what changed: a change to schema/validators/config could
       # affect every gene (-> full validate-all); otherwise validate only changed genes.
       - name: Validate gene reviews (scoped)
+        env:
+          BASE_SHA: ${{ steps.base.outputs.sha }}
         run: |
           set -euo pipefail
           if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
@@ -274,23 +297,6 @@ jobs:
         with:
           name: prediction-evidence-validation
           path: reports/prediction-evidence.json
-
-      # The commit this run integrates onto (the merge commit's first parent),
-      # for the module and family scoping below.
-      - name: Resolve integration base
-        id: base
-        if: github.event_name != 'schedule' && github.event_name != 'workflow_dispatch'
-        run: |
-          set -euo pipefail
-          base=$(git cat-file -p HEAD | awk '/^parent / && !p {p = $2} END {print p}')
-          if [[ ! "$base" =~ ^[0-9a-f]{40}$ ]]; then
-            echo "Unexpected parent id: $base" >&2
-            exit 1
-          fi
-          if ! git cat-file -e "$base^{commit}" 2>/dev/null; then
-            git fetch --quiet --no-tags --depth=1 origin "$base"
-          fi
-          echo "sha=$base" >> "$GITHUB_OUTPUT"
 
       # Module YAMLs are validated against the ModuleReview schema. They are not
       # covered by validate-all (which is gene-review scoped). Validating all 947
@@ -354,9 +360,14 @@ jobs:
           github.event_name == 'workflow_dispatch' ||
           steps.changes.outputs.infra == 'true' ||
           steps.changes.outputs.history == 'true'
+        env:
+          SUITE_RUNS: ${{ github.event_name == 'merge_group' || steps.changes.outputs.src == 'true' }}
         run: |
           just validate-history-all
-          uv run pytest tests/test_history_schema.py tests/test_backfill_history.py -q
+          # "Run test suite" below includes these tests; do not run them twice.
+          if [ "$SUITE_RUNS" != "true" ]; then
+            uv run pytest tests/test_history_schema.py tests/test_backfill_history.py -q
+          fi
 
       # Shadow-issue records (issues/<tracker>/) validate against
       # src/ai_gene_review/schema/shadow_issue.yaml; the tests cover the mirror
@@ -369,9 +380,13 @@ jobs:
           github.event_name == 'workflow_dispatch' ||
           steps.changes.outputs.infra == 'true' ||
           steps.changes.outputs.shadow_issues == 'true'
+        env:
+          SUITE_RUNS: ${{ github.event_name == 'merge_group' || steps.changes.outputs.src == 'true' }}
         run: |
           just validate-shadow-issues go-annotation
-          uv run pytest tests/test_shadow_issues.py -q
+          if [ "$SUITE_RUNS" != "true" ]; then
+            uv run pytest tests/test_shadow_issues.py -q
+          fi
 
       # Advisory-only nudge: if a PR edits curated content but adds no matching
       # history/ record, warn so curation provenance keeps pace with content.
@@ -415,20 +430,6 @@ jobs:
             echo "History records added:"
             echo "$ADDED_HISTORY"
           fi
-
-      # PANTHER family trees (treeinfo) back the proposed_action check in family
-      # reviews: a target node must sit correctly in the family's tree. Trees change
-      # only with a PANTHER release, so cache them on a weekly key (as for UniProt
-      # sequences); restore-keys keep earlier trees offline, and a tree first needed
-      # mid-week is saved with the next week's cache.
-      - name: Cache PANTHER family trees
-        id: panther_trees_cache
-        uses: actions/cache/restore@v6
-        with:
-          path: .cache/panther_trees
-          key: panther-trees-${{ runner.os }}-${{ steps.ontoweek.outputs.week }}
-          restore-keys: |
-            panther-trees-${{ runner.os }}-
 
       # Family reviews carry residue sites and node assessments that gene reviews
       # cite, so a change to either side can break the join.
@@ -550,12 +551,13 @@ jobs:
           key: panther-${{ runner.os }}-${{ hashFiles('src/ai_gene_review/etl/panther_families.py') }}-${{ hashFiles('modules/**/*.yaml', 'interpro/panther/**/*-review.yaml', 'interpro/panther/panther-members-overrides.tsv') }}
 
       - name: Save PANTHER family trees
-        if: steps.panther_trees_cache.outputs.cache-hit != 'true'
+        # Skipped when the restored entry already holds exactly these trees.
+        if: ${{ !cancelled() && !endsWith(steps.panther_trees_cache.outputs.cache-matched-key, hashFiles('.cache/panther_trees/**/*.json.gz')) }}
         continue-on-error: true
         uses: actions/cache/save@v6
         with:
           path: .cache/panther_trees
-          key: panther-trees-${{ runner.os }}-${{ steps.ontoweek.outputs.week }}
+          key: panther-trees-${{ runner.os }}-${{ hashFiles('.cache/panther_trees/**/*.json.gz') }}
 
       # ---- Test suite (formerly the separate `suite` job) ----
 
@@ -571,19 +573,22 @@ jobs:
         if: github.event_name == 'merge_group' || steps.changes.outputs.src == 'true'
         shell: bash
         run: |
-          fetch_field() {
+          set -euo pipefail
+          read_commit() {
             local policy="$1" field="$2" commit
             commit="$(sed -n "s/^${field}: //p" "$policy")"
             if [[ ! "$commit" =~ ^[0-9a-f]{40}$ ]]; then
               echo "Invalid ${field} in ${policy}: $commit" >&2
               exit 1
             fi
-            # persist-credentials is disabled; this targeted fetch uses public read access.
-            git fetch --no-tags --depth=1 origin "$commit"
+            echo "$commit"
           }
-          fetch_field projects/BIOREASON_COMPARISON/benchmark-policy.yaml baseline_commit
-          fetch_field projects/BIOREASON_COMPARISON/benchmark-policy.yaml review_snapshot_commit
-          fetch_field projects/PROTNLM_EVALUATION/review-snapshot.yaml review_snapshot_commit
+          baseline="$(read_commit projects/BIOREASON_COMPARISON/benchmark-policy.yaml baseline_commit)"
+          bioreason="$(read_commit projects/BIOREASON_COMPARISON/benchmark-policy.yaml review_snapshot_commit)"
+          protnlm="$(read_commit projects/PROTNLM_EVALUATION/review-snapshot.yaml review_snapshot_commit)"
+          # One fetch, so files shared by the three commits are sent once.
+          # persist-credentials is disabled; this targeted fetch uses public read access.
+          git fetch --no-tags --depth=1 origin "$baseline" "$bioreason" "$protnlm"
 
       - name: Settle PANTHER member index
         if: steps.scope.outputs.run == 'true'

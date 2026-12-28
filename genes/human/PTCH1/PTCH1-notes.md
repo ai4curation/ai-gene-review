@@ -274,3 +274,97 @@ that a curator has not already been in a position to add.
   sub-stoichiometric and lipid-mediated.
 - Whether the cyclin B1 / GRK2 arm operates at endogenous expression levels in human tissue,
   or is a property of overexpression.
+
+
+## Rhea term request: RHEA:39747 cholesterol(in) = cholesterol(out), 2026-12-23
+
+**Reaction.** RHEA:39747, undirected cholesterol movement. Staged in
+`projects/RHEA/rhea2go.sssom.yaml` as `sssom:NoTermFound` (best current
+broader term GO:0005215 transporter activity); the staged comment notes that it
+is unclear whether this is a leaflet flip or transmembrane movement. Rhea gives
+no EC number.
+
+**Backer choice.** UniProt entries carrying the reaction, and their evidence:
+PTCH1 (ECO:0000269 PubMed:37611095, ECO:0000305 PubMed:31548691); STAR
+(ECO:0000269, but STAR moves cholesterol from the outer to the inner
+mitochondrial membrane, which is GO:0120020 cholesterol transfer activity, not
+transbilayer movement); VMP1 (ECO:0000269 PubMed:33929485, a non-selective
+phospholipid scramblase that also scrambles cholesterol); NPC1L1 (ECO:0000305
+only); PTCH2, fly ptc and mouse Npc1 (by similarity). PTCH1 is chosen: its
+cholesterol movement is the activity that defines it, it carries it alone, and
+GO curators already annotate it by IDA to GO:0140303 intramembrane lipid
+carrier activity (two papers), the term the hedgehog module and the human
+GO-CAM models use [file:human/PTCH1/PTCH1-uniprot.txt "Reaction=cholesterol(in)
+= cholesterol(out); Xref=Rhea:RHEA:39747"; PMID:37611095 "we find an energetic
+barrier of ~15 to 20 kilojoule per mole for cholesterol export"].
+
+**Design decision.** Substance and mechanism are kept apart, as for ammonium
+(CHRNA7) and thiocyanate (SLC1A4). The substance is cholesterol (CHEBI:16113,
+same name in Rhea and UniProt). For membrane lipids Rhea's (in)/(out) are the
+two sides of the bilayer, and GO puts those lipid reactions on the
+intramembrane carrier branch (RHEA:66132 is xref'd on the flippase and
+floppase terms; the staged PC reaction RHEA:38571 maps to GO:0008525
+phosphatidylcholine intramembrane carrier activity). GO:0140303 is the
+mechanism-neutral transbilayer term, with scramblase (GO:0017128) and
+ATP-driven flippase/floppase (GO:0140326) beneath it, just as channel terms sit
+beneath the generic solute terms under GO:0022857. So the proposal is
+"cholesterol intramembrane carrier activity" under GO:0140303, beside
+GO:0008525 phosphatidylcholine and GO:0046624 sphingolipid intramembrane
+carrier activity; a VMP1-type cholesterol scramblase activity would be a
+mechanism child beneath it.
+
+Caveat: PTCH1's topology is not settled. UniProt describes outer-leaflet
+depletion and possible outer-to-inner leaflet movement coupled to K+/Na+
+export [file:human/PTCH1/PTCH1-uniprot.txt "may move cholesterol from the outer
+to the inner leaflet of the membrane in exchange for potassium or sodium ion
+export in the opposite direction"], while the free-energy study also models
+export from the transmembrane site to an extracellular acceptor. If GO reads
+RHEA:39747 as cross-membrane transport, the fallback is "cholesterol
+transmembrane transporter activity" under GO:0170055 lipid transmembrane
+transporter activity (the name the staged SSSOM comment suggests).
+
+**Predicate.** `skos:narrowMatch`: the term also covers coupled cholesterol
+movement (PTCH1 is modelled as cation-coupled; ATP-driven sterol flipping has
+its own reactions), so the uncoupled reaction is narrower than the term.
+
+**Row decisions.** The three GO:0140303 rows (IDA PMID:31548691, IDA
+PMID:37611095, IEA GO_REF:0000107 from mouse Ptch1) change from ACCEPT to
+MODIFY with the NTR replacement: the term is right in kind but the evidence
+names the substance. This is a refinement within the curators' own branch, not
+a lateral move. The core function now uses `proposed_molecular_function`.
+GO:0034204 lipid translocation (BP) and GO:0015485 cholesterol binding are
+unchanged. PTCH2 and fly ptc carry the same term and would follow; they are
+not revisited in this change. Cellular component: unchanged; the existing
+plasma membrane and non-motile cilium membrane judgements stand.
+
+**Gap check** (go-edit.obo snapshot 1fa35227b, 2026-12-08):
+
+| Query | Result |
+|---|---|
+| `RHEA:39747` anywhere | 0 hits |
+| EC number | none: Rhea lists no EC |
+| `^name: cholesterol (transmembrane transporter\|intramembrane carrier) activity` | 0 hits |
+| MF names matching `(cholesterol\|sterol).*(carrier\|flippase\|floppase\|scramblase)` | 0 hits |
+| MF names matching sterol/cholesterol transport | GO:0034041 ABC-type sterol transporter activity (ATP-coupled); GO:0120015 sterol / GO:0120020 cholesterol / GO:0120021 oxysterol transfer activity (inter-membrane); PI4P/PI(4,5)P2:cholesterol exchange; obsolete GO:0015248 sterol transporter, GO:0015352 secondary active sterol transmembrane transporter, GO:0160188 sterol:proton antiporter |
+| Synonyms | "sterol transmembrane transporter activity" variants only as RELATED synonyms of GO:0034041 |
+| Positive control `^name: phospholipid scramblase activity$` | 1 hit (GO:0017128) |
+| Positive control `RHEA:66132` | hits on GO:0140326, GO:0140327, GO:0140328 and the per-lipid flippases |
+
+Parent GO:0140303 checked: is_a GO:0005215 transporter activity and
+GO:0005319 lipid carrier activity (= GO:0140104 molecular carrier activity +
+lipid), up to GO:0003674; part_of GO:0034204 lipid translocation. The carrier
+ancestors require binding of the substance, which PTCH1 does (GO:0015485,
+accepted). Nothing wrongly inherited.
+
+**Validation side effect.** `just validate-modules modules/hedgehog_signaling.yaml`
+now reports a REVIEW_DISAGREEMENT conformance warning for the patched_receptor
+annoton (UniProtKB:Q13635, GO:0140303), because the gene review MODIFYs that
+term to an NTR. This is expected: the disagreement is a refinement, not a
+rejection, and the module annoton should move to the new term once GO creates
+it. The module was not edited in this change.
+
+### Revision 2026-12-23 (review on PR 9547)
+- The core function keeps `molecular_function: GO:0140303` intramembrane lipid carrier activity. That
+  term is correct and curator-assigned, and the cholesterol-specific refinement is carried by the
+  three MODIFY rows (NTR replacement) and by `proposed_new_terms`. `proposed_molecular_function` is
+  for activities with no fitting GO term, and this is not one, so it was dropped.
