@@ -288,16 +288,16 @@ def main() -> None:
     lines.append("### Key Quantitative Findings")
     lines.append("")
     lines.append(
-        f"- **PANTHER 19.0 tree scope**: `267` leaves across `9` monophyletic/backbone subfamilies; `256/267` "
-        f"resolve to active UniProtKB sequences and `11/267` are retired reference-proteome entries recovered "
-        f"from `PANTHER19.0.sqlite` full-length FASTA."
+        "- **PANTHER 19.0 tree scope**: `267` leaves across `9` monophyletic/backbone subfamilies; `256/267` "
+        "resolve to active UniProtKB sequences and `11/267` are retired reference-proteome entries recovered "
+        "from `PANTHER19.0.sqlite` full-length FASTA."
     )
     lines.append(
-        f"- **Two-domain structural conservation in canonical clades (`SF1`, `SF21`, `SF22`, `SF19`, `SF17`, `SF18` = `225` leaves)**: "
-        f"anchoring on human `ATP5PO` (`UniProtKB:P48047`, 213 aa, `SV=1`), the N-terminal 6-helix bundle F1-alpha "
-        f"tail-binding site (`P48047:Tyr41` `[Y/F/W]` in helix alpha1 + `P48047:Arg117` `[R/K]` in helix alpha5) "
-        f"is intact in **`205/225` (`91.1%`)** canonical leaves, while the C-terminal mixed beta-sheet peripheral-stalk "
-        f"hinge (`P48047:Gly184` `[G]` + `P48047:Asp195` `[D/E]` + `P48047:Ser197` `[S/T]`) is intact in **`221/225` (`98.2%`)** canonical leaves."
+        "- **Two-domain structural conservation in canonical clades (`SF1`, `SF21`, `SF22`, `SF19`, `SF17`, `SF18` = `225` leaves)**: "
+        "anchoring on human `ATP5PO` (`UniProtKB:P48047`, 213 aa, `SV=1`), the N-terminal 6-helix bundle F1-alpha "
+        "tail-binding site (`P48047:Tyr41` `[Y/F/W]` in helix alpha1 + `P48047:Arg117` `[R/K]` in helix alpha5) "
+        "is intact in **`205/225` (`91.1%`)** canonical leaves, while the C-terminal mixed beta-sheet peripheral-stalk "
+        "hinge (`P48047:Gly184` `[G]` + `P48047:Asp195` `[D/E]` + `P48047:Ser197` `[S/T]`) is intact in **`221/225` (`98.2%`)** canonical leaves."
     )
     sf8_ntd = sum(1 for r in by_sf["PTHR11910:SF8"] if r["ntd_intact"] == "true")
     lines.append(
