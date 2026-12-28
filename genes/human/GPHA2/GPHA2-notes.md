@@ -13,3 +13,5 @@ In human limbal progenitors GPHA2 is surface-accessible and contributes to the u
 Pituitary cells respond to a GPHA2 peptide, with distinct results for pCREB and proliferation. This does not establish the identity of a native human single-subunit hormone. [PMID:38246572 “However, in dissociated adult pituitary cells, GPHA2 increased pCREB expression and this induction was reversed by co-treatment with a TSHR inhibitor.”] [PMID:38246572 “Pituitaries treated with a GPHA2 peptide do not have a change in proliferation.”]
 
 Human exact-term QuickGO comparisons (goUsage=exact, taxonId=9606) recovered cell surface IDAs for BMP2 and VEGFA, hormone activity for GPHB5, CGA, TSHB and FSHB, and the cAMP pathway for GPHB5. No GPHA2 or Q96T91 entry was found in gocams/index.tsv on main.
+
+ComplexPortal identifies the human GPHA2:GPHB5 heterodimer as CPX-7802. The QuickGO search for thyrostimulin returned no matching cellular component. The core function therefore names both subunits in its description.
