@@ -27,12 +27,11 @@ so they can be unit-tested directly against the YAML documents in ``modules/``.
 from __future__ import annotations
 
 import re
+from functools import lru_cache
 from pathlib import Path
 from typing import Any, Callable, Optional
 
-import yaml
-
-from ai_gene_review.yaml_utils import as_list
+from ai_gene_review.yaml_utils import as_list, safe_load
 
 DEFAULT_SCHEMA_PATH = Path(__file__).parent / "schema" / "gene_review.yaml"
 
@@ -461,7 +460,7 @@ def resolve_template_node(
     path = Path(modules_dir) / f"{stem}.yaml"
     if not path.exists():
         return None
-    data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    data = safe_load(path.read_text(encoding="utf-8")) or {}
     if not node_id:
         module = data.get("module")
         return module if isinstance(module, dict) else None
@@ -726,7 +725,7 @@ def index_gene_reviews(genes_dir: Path = Path("genes")) -> dict[str, Path]:
 
 def review_completeness(review_path: Path) -> dict[str, Any]:
     """Summarize annotation-review completeness and deep-research presence."""
-    data = yaml.safe_load(review_path.read_text(encoding="utf-8")) or {}
+    data = safe_load(review_path.read_text(encoding="utf-8")) or {}
     annotations = as_list(data.get("existing_annotations"))
     total = len(annotations)
     reviewed = 0
@@ -1318,6 +1317,19 @@ def feedback_loop_findings(data: dict[str, Any]) -> list[dict[str, Any]]:
     return findings
 
 
+@lru_cache(maxsize=8)
+def compliance_analyzer(schema_path: Path = DEFAULT_SCHEMA_PATH) -> Any:
+    """Share one ``linkml-data-qc`` analyzer per schema across modules.
+
+    Each analyzer parses the schema into a new ``SchemaView``, and ``SchemaView``
+    methods are ``lru_cache``-decorated without a size limit, so no instance is
+    ever freed. Building one per document leaks about 10 MB each time.
+    """
+    from linkml_data_qc.analyzer import ComplianceAnalyzer  # type: ignore[import-untyped]
+
+    return ComplianceAnalyzer(str(schema_path))
+
+
 def run_data_qc(
     yaml_path: Path,
     schema_path: Path = DEFAULT_SCHEMA_PATH,
@@ -1328,10 +1340,7 @@ def run_data_qc(
     Returns the global/weighted compliance percentages plus a list of recommended
     slots that are populated below 100% (``missing``).
     """
-    from linkml_data_qc.analyzer import ComplianceAnalyzer  # type: ignore[import-untyped]
-
-    analyzer = ComplianceAnalyzer(str(schema_path))
-    report = analyzer.analyze_file(str(yaml_path), target_class)
+    report = compliance_analyzer(schema_path).analyze_file(str(yaml_path), target_class)
 
     missing: list[dict[str, Any]] = []
     for path_score in report.path_scores:
