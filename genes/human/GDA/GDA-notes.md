@@ -46,3 +46,12 @@ that IPI; it is anchored to the UniProt INTERACTION data and kept as non-core.
 - GO:0005515 protein binding (IPI, PMID:36115835) — bare, uninformative; experimental. MARK_AS_OVER_ANNOTATED (do not remove); reflects the cypin/PDZ scaffold moonlighting role.
 - GO:0006139 nucleobase-containing compound metabolic process (TAS PMID:10075721) — correct but very general parent of the specific guanine catabolic process. MARK_AS_OVER_ANNOTATED / MODIFY toward GO:0006147.
 - GO:0007399 nervous system development (TAS PMID:10542258) — real moonlighting neuronal (nedasin/cypin) role. KEEP_AS_NON_CORE.
+
+
+## PANTHER 19.0 IBA Phylogenetic Context & Protein-Binding Policy Audit (2026-12-23)
+
+- Generated `GDA-phylo.yaml` (`PTHR11271:SF6`, leaf `PTN002477847`, 454 aa; family review `interpro/panther/PTHR11271/PTHR11271-review.yaml` assessed `MOSTLY_COHERENT` with `SF6` uniformly guanine deaminase and `SF48` `HutF` formimidoylglutamate deiminase).
+- Restored GOA `supporting_entities` and added structured `propagation_review` + verbatim `GDA-phylo.yaml` and `PTHR11271-review.yaml` quotes across all 4 `IBA` rows:
+  - `GO:0006147` (`ACCEPT`, `NO_FAILURE_CORE`, `PTN000138455`, 2/2 seeds, `target_in_seed_clade: true`) and `GO:0008892` (`ACCEPT`, `NO_FAILURE_CORE`, `PTN000138455`, 6/6 seeds, `self_seed: true`, `target_in_seed_clade: true`).
+  - `GO:0005829` (`ACCEPT`, `NO_FAILURE_CORE`, `PTN000138454`, 2 Murinae seeds `MGI:95678`/`RGD:621617`, `target_in_seed_clade: false`, one-to-one Euarchontoglires orthologs at 91% identity) and `GO:0008270` (`ACCEPT`, `NO_FAILURE_CORE`, `PTN000138455`, single bacterial seed *E. coli* `GuaD` `P76641`, `target_in_seed_clade: false`, 33% identity over 420 cols; catalytic Zn2+ site conserved across `SF6` and directly measured in human `GDA`).
+- Updated bare `GO:0005515` (`protein binding`, `IPI`, `PMID:36115835`) to `MODIFY` -> `GO:0030165` (`PDZ domain binding`) under `protein_binding_policy.py`, grounded on the `PMID:36115835` PDZ/PBM affinity screen and UniProt `DLG4` IntAct interaction.

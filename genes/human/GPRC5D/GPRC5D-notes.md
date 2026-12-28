@@ -11,8 +11,9 @@
 - Normally expressed only in the hair follicle; in multiple myeloma GPRC5D protein is on CD138+ plasma cells
   independent of BCMA, a validated cell-surface CAR-T/bispecific target [PMID:30918115].
 - Homodimer (UniProt, PubMed:38898050/39181182).
-- IBA node PTN001025902 (GPRC5 family) carries protein kinase activator activity, signaling receptor complex and
-  extracellular exosome, with donors GPRC5A/B (Q9NQ84/Q9NZH0).
+- IBA node PTN001025902 (GPRC5 family) carries protein kinase activator activity and extracellular exosome from
+  GPRC5B (Q9NZH0), and signaling receptor complex from GPRC5C (Q9NQ84); GPRC5A is Q8NFJ5, which seeds only the
+  plasma membrane row [file:human/GPRC5D/GPRC5D-phylo.yaml, HGNC=13308/13309/9836 and PTHR14511:SF9/SF15/SF7].
 
 ## Localization
 - Seven-TM multi-pass membrane protein, extracellular N-terminus aa 1-27. Cell membrane [PMID:11311935].
