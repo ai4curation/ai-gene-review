@@ -22,8 +22,8 @@
 - **Added `NEW` `GO:0005198` (`structural molecule activity`, `ISS` from `UniProtKB:P48047`, `PMID:37244256`)**: Captures the direct intrinsic stator-bridge molecular function shared across `PANTHER:PTHR11910` and `modules/mitochondrial_complex_v.yaml`.
 - **Over-annotations & Spurious Projections**:
   - `GO:0005886` (`plasma membrane`, `IEA`/`ISO`) & `GO:0009986` (`cell surface`, `IEA`/`ISO`): `MARK_AS_OVER_ANNOTATED` (orthology projections of contested ectopic-F1Fo claims).
-  - `GO:0044877` (`protein-containing complex binding`, `IEA`/`ISO` from rat `Q06647`): `MARK_AS_OVER_ANNOTATED` (vague binding projection superseded by `GO:0005198` and `GO:0045259`).
+  - `GO:0044877` (`protein-containing complex binding`, `IEA`/`ISO` from rat `Q06647`), `GO:0071320` (`cellular response to cAMP`), `GO:0071345` (`cellular response to cytokine stimulus`), and `GO:1903924` (`estradiol binding`, from pharmacological rat brain F1Fo-ATPase OSCP estradiol-inhibition assays): `MARK_AS_OVER_ANNOTATED`.
   - `GO:0016020` (`membrane`, `IEA`): `TOO_GENERAL` (`GO:0005743` `mitochondrial inner membrane` is asserted).
   - `GO:0005739` (`mitochondrion`, `HDA`/`IBA`/`IEA`/`ISO`): `ACCEPT` alongside `GO:0005743` per the root organelle policy (`projects/ORGANELLES.md`).
   - `GO:0043209` (`myelin sheath`, `HDA PMID:17634366`): `REMOVE` (axonal/oligodendroglial mitochondrial co-purification in CNS myelin membrane proteomics).
-  - `GO:0016887` (`ATP hydrolysis activity`), `GO:0071320` (`cellular response to cAMP`), `GO:0071345` (`cellular response to cytokine stimulus`), `GO:1903924` (`estradiol binding`): `REMOVE` (non-catalytic subunit / unverified projections from rat `Q06647`).
+  - `GO:0016887` (`ATP hydrolysis activity`): `REMOVE` (non-catalytic stator subunit projected from rat `Q06647`).

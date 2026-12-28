@@ -6,7 +6,7 @@
 - **PANTHER 19.0 Placement**: Leaf `PTN000226862` in subfamily `PANTHER:PTHR11910:SF1` (*ATP SYNTHASE SUBUNIT O, MITOCHONDRIAL*), descending from the eukaryotic mitochondrial OSCP speciation node `PTN000226815` (`Eukaryota`, 128 leaves) and root `PTN000226814` (`LUCA`, 267 leaves). Shares 47.3% sequence identity over 184 aligned residues with human `ATP5PO` (`UniProtKB:P48047`) and 36.0% over 178 aligned residues with yeast `ATP5` (`UniProtKB:P09457`).
 - **Domain & Residue Conservation**:
   - **Mitochondrial transit peptide (`~1–20`)**: Amphipathic basic N-terminal presequence (`MASINKLALLSRTLSSAAAQ`).
-  - **N-terminal 6-helix bundle (`~21–133`)**: Retains the conserved helix `alpha1` aromatic clamp **`Tyr36`** (`RYATAL`, positions `35–40`, orthologous to `P48047:Tyr41`) and helix `alpha5` basic residue **`Lys113`** (orthologous to `P48047:Arg117`) that bind the N-terminal helices of the three F1 `alpha` (`bellwether` / `blw`) subunits.
+  - **N-terminal 6-helix bundle (`~21–133`)**: Retains the conserved helix `alpha1` aromatic clamp **`Tyr36`** (`RYATAL`, positions `35–40`, orthologous to `P48047:Tyr41`) and helix `alpha5` basic residue **`Arg113`** (`NGRLKKLDTV`, positions `111–120`, orthologous to `P48047:Arg117`) that bind the N-terminal helices of the three F1 `alpha` (`bellwether` / `blw`) subunits.
   - **C-terminal peripheral-stalk beta-sheet/helix domain (`~134–209`)**: Retains **`Gly180`**, **`Asp191`**, and **`Ser193`** (`GGLIVSIGDKYVDMS`, positions `180–194`, orthologous to `P48047:Gly184/Asp195/Ser197`) that dock onto peripheral-stalk subunits `b` (`ATPsynb`), `d` (`ATPsynd`), and `Cf6` (`ATPsynCf6`).
 
 ## 2. Experimental & Comparative Literature in *Drosophila*
