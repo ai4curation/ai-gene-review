@@ -16,7 +16,7 @@ The U2AF65–CFIm59 interaction stimulates pre-mRNA cleavage and polyadenylation
 
 U2AF65 interferes with the TRF1–Fbx4 interaction. [PMID:24389012] “We also found that U2AF65 interferes with the interaction between TRF1 and Fbx4, an E3 ubiquitin ligase for TRF1.”
 
-Competition with MBNL1 regulates cardiac troponin T exon inclusion. [PMID:19470458] “Here, we demonstrate that MBNL1 controls the splicing of exon 5 in the cardiac troponin T (cTNT) pre-mRNA by competing directly with the essential splicing factor U2AF65 for binding at the 3' end of intron 4.”
+Blocking U2AF65 binding prevents U2 snRNP recruitment and promotes skipping of TNNT2 exon 5. [PMID:19470458] “Here, we demonstrate that MBNL1 controls the splicing of exon 5 in the cardiac troponin T (cTNT) pre-mRNA by competing directly with the essential splicing factor U2AF65 for binding at the 3' end of intron 4. When U2AF65 is prevented from binding to the pre-mRNA, the U2 snRNP can no longer be recruited and the following exon is skipped.”
 
 U2AF65 positions a DEAD-box factor at the branch region. [PMID:9242493] “Our results reveal a new function of U2AF65: to position a DEAD box protein required for U2 snRNP binding at the pre-mRNA branchpoint region.”
 
