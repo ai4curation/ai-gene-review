@@ -20,3 +20,7 @@ python interpro/panther/PTHR48249/bioinformatics/members.py > members.tsv
 ```
 
 The first command reads the committed PAINT snapshot and resolves its nodes and experimental seeds on the release tree. The second joins the tree and release alignment by leaf accession, then queries UniProt for current names, classifications and InterPro cross-references. Identity uses columns occupied in both aligned sequences. Coverage uses occupied human MED13 columns as its denominator. The committed table records the responses on 2026-12-28.
+
+## Subfamily clades in PANTHER 19.0
+
+For each subfamily, the most recent common ancestor of its leaves was checked against every leaf below that ancestor in the pinned PTHR48249 tree. PTN002584079 contains precisely the 23 SF4 leaves, and PTN002584073 contains precisely the 20 SF1 leaves. The 76 SF3 leaves have their common ancestor at the family root, PTN000310508, which also contains all 43 SF4 and SF1 leaves. SF3 therefore has no exclusive clade root.
