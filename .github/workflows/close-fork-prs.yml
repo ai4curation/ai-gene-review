@@ -69,7 +69,7 @@ jobs:
           # truncates silently, which would leave the oldest fork PRs open.
           gh pr list --repo "${REPO}" --state open --limit 5000 \
             --json number,isCrossRepository,author \
-            --jq '.[] | select(.isCrossRepository) | "\(.number) \(.author.login)"' \
+            --jq '.[] | select(.isCrossRepository) | "\(.number) \(.author.login // "")"' \
             > "${RUNNER_TEMP}/fork-prs.txt"
 
           if [ ! -s "${RUNNER_TEMP}/fork-prs.txt" ]; then
@@ -87,7 +87,7 @@ jobs:
               continue
             fi
             cat > "${RUNNER_TEMP}/fork-pr-comment.md" <<EOF
-          Hi @${AUTHOR}, thanks for your interest in ai-gene-review! 🙏
+          Hi${AUTHOR:+ @${AUTHOR}}, thanks for your interest in ai-gene-review! 🙏
 
           This repository **does not accept pull requests from forks**, so this PR is being
           closed automatically. This is not about your change: fork PRs cannot receive our
@@ -105,12 +105,17 @@ jobs:
 
           Sorry for the friction, and thanks for understanding.
           EOF
-            # One call comments and closes, so a failed close never leaves a
-            # comment behind to be repeated on the next sweep.
-            if gh pr close "${PR}" --repo "${REPO}" --comment "$(cat "${RUNNER_TEMP}/fork-pr-comment.md")"; then
-              echo "Closed fork PR #${PR} by @${AUTHOR}"
-            else
+            # Close first, then comment. `gh pr close --comment` posts the comment
+            # before closing, so a failed close would leave the PR open and every
+            # later sweep would post the comment again.
+            if ! gh pr close "${PR}" --repo "${REPO}"; then
               echo "::warning::Could not close fork PR #${PR}"
+              FAILED=1
+              continue
+            fi
+            echo "Closed fork PR #${PR} by @${AUTHOR}"
+            if ! gh pr comment "${PR}" --repo "${REPO}" --body-file "${RUNNER_TEMP}/fork-pr-comment.md"; then
+              echo "::warning::Closed fork PR #${PR} but could not post the explanation"
               FAILED=1
             fi
           done 3< "${RUNNER_TEMP}/fork-prs.txt"
