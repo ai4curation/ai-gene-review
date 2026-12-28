@@ -40,3 +40,37 @@ Decisions summary
   core function, for its caveat "many pharmacologic studies inhibit all NMII isoforms, whereas MYH9-specific knockout,
   knockdown or mutation gives stronger isoform-level evidence". This matches the nucleokinesis paralog question.
 - No action changes: nothing in the report contradicts a decision or adds new primary evidence for any row.
+
+## 2026-11-18 ORGANELLES Golgi batch 3 (Golgi apparatus rows)
+
+- One Golgi row: IEA GO_REF:0000107, projected from mouse Myh9 (Q8VDD5). QuickGO (2026-11-18) shows
+  the donor is an MGI IDA from PMID:14617807 (Togo and Steinhardt 2004), abstract-only here; PMC
+  (PMC329289) and Europe PMC both refused the full text. The abstract says myosin IIA "was
+  concentrated at the trans-Golgi network"; the marker and cells cannot be read.
+- Independent readable support: PMID:22525330 (Petrosyan et al. 2012, full text cached): endogenous
+  NMIIA stains the cytoplasmic boundary of giantin-marked Golgi stacks in Panc1 cells; NMIIA siRNA or
+  blebbistatin blocks brefeldin A-driven Golgi-to-ER return of C2GnT-M and giantin.
+- Action kept KEEP_AS_NON_CORE (recruited motor; core is actin-based contraction elsewhere), reason
+  rewritten. No sub-compartment row: one unreadable TGN line versus a stack-boundary line.
+- Neither new reference is cited for any other row.
+
+## 2026-12-13 mechanobiology force-generation pass
+
+- MYH9 sits in the Cytoskeletal force transmission module of the mechanobiology project as
+  a force-transducing component, not a direct mechanosensor. The review already captures
+  the core chain as regulatory light-chain phosphorylation by ROCK/MLCK followed by NMIIA
+  filament assembly, actin-activated ATPase activity, stress-fiber/cortex/contractile-ring
+  contraction, and force-dependent leukocyte rear retraction or amoeboid nuclear
+  repositioning.
+- No `GO:0050982` detection of mechanical stimulus or `GO:0009612` response to mechanical
+  stimulus row was added. In the inspected evidence, MYH9 generates and transmits contractile
+  force downstream of ECM rigidity or blood-flow shear and RhoA/ROCK and adhesion/cortical
+  systems; the supported molecular functions are the myosin motor and actin-filament-binding
+  activities already present in `core_functions`, rather than a direct mechanical-stimulus
+  detection activity.
+- The Falcon report's "Adhesion and mechanosensing" section says "NMIIA contracts stress
+  fibers and loads integrin-associated adhesions" to support "extracellular-matrix rigidity
+  sensing", and its hematopoiesis section says "localized NMIIA constriction and blood-flow
+  shear partition proplatelet extensions into platelets". These passages put NMIIA-generated
+  force in mechanosensitive adhesion and shear contexts, but do not make MYH9 the upstream
+  ECM-rigidity or shear detector.

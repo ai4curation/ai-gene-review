@@ -1,7 +1,7 @@
 ---
 title: "Enzyme Specificity Project"
-maturity: COMPLETE
-last_reviewed: 2026-10-04
+maturity: MATURE
+last_reviewed: 2026-12-24
 tags: [PIPELINE, FLAGSHIP]
 species: [CANAL, human, SACEN]
 genes: [LPL1, GND1, PHYKPL, eryCIII, ACADVL, ACAD9, ACADM, ACADS, HADHA, HADHB, ECHS1, HADH, ACAT1, ACAA2]
@@ -12,6 +12,10 @@ manifest:
   artifacts:
     - href: https://claude.ai/artifact/16YgnHyBS1PjY9QWUZgZwZ
       title: Project brief
+    - href: https://claude.ai/artifact/GHRaq9M5SJkRknTDVgUFt6
+      title: Cutoff check
+      description: AI generated
+index_group: CROSS_CUTTING
 ---
 
 # Enzyme Specificity Project
@@ -28,10 +32,11 @@ phospholipase B `GO:0102545`), a wrong reaction from family membership
 (PHYKPL `transaminase activity` REMOVE), a wrong sugar donor (EryCIII
 `UDP-glycosyltransferase activity` REMOVE), a wrong chain length (HADH
 long-chain `GO:0016509` MARK_AS_OVER_ANNOTATED), a thiolase activity on the
-wrong subunit (HADHA `GO:0003985` REMOVE) and a nickname collision (ACAT1
-`cholesterol O-acyltransferase activity` REMOVE). GND1 served as a negative
-control: a coenzyme-motif script confirmed its NADP+-specific term. All 14
-reviews exist and the project is complete.
+wrong subunit (HADHA `GO:0003985` REMOVE) and an activity the cited assays do
+not show (ACAT1 `cholesterol O-acyltransferase activity` REMOVE). GND1 served
+as a negative control: a coenzyme-motif script confirmed its NADP+-specific
+term. All 14 reviews exist. Ten are `COMPLETE`; HADHA, HADHB, ECHS1 and HADH
+are still marked `DRAFT`.
 
 We did this because specificity is where family-based annotation is most
 confidently wrong: the fold and even the enzyme class are right, so nothing
@@ -45,13 +50,16 @@ enzyme family but miss a decisive specificity axis:
 1. **Substrate range or chain length**: an annotation names one substrate when
    the enzyme has a broader range, or transfers a term from the wrong acyl-chain
    paralog.
-2. **Cofactor or donor specificity**: the enzyme belongs to the right
+2. **Reaction mechanism**: a domain-family hit supplies the wrong catalytic
+   type, as in a PLP enzyme that is a phospho-lyase rather than a transaminase.
+3. **Cofactor or donor specificity**: the enzyme belongs to the right
    transferase or dehydrogenase class, but the GO term names the wrong sugar
    nucleotide or redox cofactor.
-3. **Reaction mechanism**: a domain-family hit supplies the wrong catalytic
-   type, as in a PLP enzyme that is a phospho-lyase rather than a transaminase.
 4. **Subunit, paralog or name-collision transfer**: a catalytic term belongs to
    another subunit, paralog or historical synonym rather than the reviewed gene.
+
+A related problem, catalytic terms on homologs that may have lost activity, is
+covered as category 5 below and in [Contested Function](CONTESTED_FUNCTION.md).
 
 Enzyme specificity is crucial for accurate functional annotation. Misannotated specificity can:
 - Mislead metabolic pathway reconstruction
@@ -68,12 +76,12 @@ Enzyme specificity is crucial for accurate functional annotation. Misannotated s
 the branch or belongs to the wrong ortholog/paralog.
 
 **Example - LPL1 (C. albicans)**:
-- Annotated: `GO:0004622` (phosphatidylcholine lysophospholipase activity)
+- Annotated: `GO:0004622` (phosphatidylcholine lysophospholipase A1 activity)
 - Review conclusion: Candida LPL1 belongs to the phospholipase B branch,
-  not a phosphatidylcholine-only or monoacylglycerol lipase branch. The
-  characterized *S. cerevisiae* LPL1 homolog has sn-1/sn-2 fatty-acid ester
-  hydrolase, lysophospholipase and transacylase activities on glycerophospholipids.
-- **Action**: MODIFY → `GO:0102545` (phospholipase B activity)
+  not a phosphatidylcholine-only or monoacylglycerol lipase branch. The purified
+  *S. cerevisiae* homolog Lpl1 acts on all glycerophospholipids, mainly at sn-2
+  and later at sn-1 (PMID:25014274).
+- **Action**: MODIFY → `GO:0102545` (B-type glycerophospholipase activity)
 
 ### 2. Reaction Mechanism Errors
 
@@ -86,22 +94,45 @@ the branch or belongs to the wrong ortholog/paralog.
 - Evidence: "Unlike AGXT2, AGXT2L1 and AGXT2L2 did not act as transaminases"
 - **Action**: REMOVE transaminase; ADD `GO:0016838` (carbon-oxygen lyase activity, acting on phosphates)
 
-### 3. Cofactor Specificity Errors
+### 3. Cofactor or Donor Specificity Errors
 
-**The Problem**: Enzyme annotated with wrong cofactor preference.
+**The Problem**: Enzyme annotated with the wrong cofactor or activated donor.
 
-**Examples**:
-- NAD+ vs NADP+ dependent dehydrogenases
-- PLP-dependent enzymes with different reaction types
+**Example - eryCIII (*S. erythraea*)**:
+- Annotated: `GO:0008194` (UDP-glycosyltransferase activity)
+- Actual: transfers desosamine from TDP-D-desosamine, not a UDP-sugar (PMID:15303858)
+- **Action**: REMOVE; the accurate `GO:0016758` (hexosyltransferase activity) is already annotated
 
-### 4. Non-Enzymatic Homologs
+NAD+ versus NADP+ dehydrogenases are the other common case; GND1 below is a
+checked example with no error.
 
-**The Problem**: Enzymatic activity annotated to proteins that have lost catalytic function.
+### 4. Subunit, Paralog or Name-Collision Transfer
 
-**Example - Epe1 (S. pombe)** (see CONTESTED_FUNCTION.md):
-- Annotated: Histone demethylase, oxidoreductase, dioxygenase
-- Actual: pseudo-enzyme with a degenerate active site
-- **Action**: REMOVE all enzymatic annotations
+**The Problem**: The activity is real but belongs to another subunit, paralog or
+similarly named protein.
+
+**Example - HADHA (human)**:
+- Annotated: `GO:0003985` (acetyl-CoA C-acetyltransferase activity)
+- Actual: the α subunit carries the hydratase and dehydrogenase; thiolase
+  activity sits on the β subunit, HADHB
+- **Action**: REMOVE, without moving the term to HADHB: it names the C4 reaction,
+  which is UNDECIDED there
+
+LPL1 `GO:0047372` (a term from the ROG1 paralog) is another example, and *E. coli*
+yjdM, under [Promiscuous and residual activities](#promiscuous-and-residual-activities),
+involves a name collision.
+
+### 5. Homologs That May Not Be Enzymes
+
+**The Problem**: Enzymatic activity annotated to proteins that have, or may have,
+lost catalytic function.
+
+**Example - Epe1 (S. pombe)** (see [Contested Function](CONTESTED_FUNCTION.md)):
+- Annotated: histone demethylase, oxidoreductase, dioxygenase
+- Evidence: the JmjC iron-binding site is degenerate, and catalysis is unmeasured
+  or disputed rather than refuted
+- **Action**: REMOVE the four electronic (IBA/IEA) catalytic rows; the two
+  experimental H3K9 demethylase rows (IDA, EXP) stay UNDECIDED
 
 ## Featured Examples
 
@@ -112,9 +143,11 @@ the branch or belongs to the wrong ortholog/paralog.
 **Status**: COMPLETE
 
 **Specificity Issue**:
-- `GO:0004622` (phosphatidylcholine lysophospholipase) - too narrow
-- Enzyme acts on ALL glycerophospholipids, not just PC
-- Has three distinct activities (hydrolase, lysophospholipase, transacylase)
+- `GO:0004622` (phosphatidylcholine lysophospholipase A1) - too narrow
+- The purified *S. cerevisiae* homolog acts on all glycerophospholipids, not just PC
+- It removes the sn-2 and then the sn-1 acyl chain (PMID:25014274). A third,
+  transacylase, activity is described for other fungal phospholipase B enzymes;
+  the abstract cached here does not report it for Lpl1
 
 **Also**: `GO:0047372` (monoacylglycerol lipase activity, IBA) marked REMOVE
 - Wrong-paralog transfer: the IBA source is S. cerevisiae ROG1 (`PANTHER:PTN000773837`), a monoacylglycerol lipase, while Candida LPL1 sits in the LPL1 phospholipase B branch
@@ -154,7 +187,8 @@ production with NADP+ as acceptor has been measured in C. albicans lysates
 A negative control for the project: the specific term was checked, not assumed.
 
 **Specificity error caught (category 1, substrate)**: `GO:0019521` D-gluconate
-metabolic process (IEA, keyword "Gluconate utilization"). UniProt applies this keyword
+metabolic process (IEA, keyword "Gluconate utilization"; the row has since been
+retired from GOA). UniProt applies this keyword
 to 6-phosphogluconate-metabolising enzymes irrespective of pathway context — on this entry
 it is attached by an automated family rule (`ECO:0000256|ARBA:ARBA00023064`, RuleBase
 RU000485) that travels with 6PGDH sequence membership, and human PGD and the bacterial
@@ -162,66 +196,88 @@ ortholog PSEPK/gntZ carry it alike — so it does not
 establish that free D-gluconate is metabolised. The fungal enzyme's substrate is
 **6-phospho-D-gluconate** supplied by Zwf1/6-PGL from glucose 6-phosphate, and no
 C. albicans evidence for free-gluconate assimilation via Gnd1 was found.
-**Action: MARK_AS_OVER_ANNOTATED.** Note this diverges from the human PGD review, which
-keeps the same annotation as KEEP_AS_NON_CORE; the same keyword on PSEPK/gntZ, in an
-organism that does catabolise gluconate, makes that trio of human, fungal and bacterial
-orthologs the discriminating case for whether keyword-derived substrate terms warrant
-this action.
+**Action: MARK_AS_OVER_ANNOTATED.** The human PGD review keeps the same term as
+KEEP_AS_NON_CORE, but its current GOA row comes from an Ensembl ortholog transfer
+(`GO_REF:0000107`), not from the keyword. PSEPK/gntZ carries the keyword, and its
+UniProt record still lists `GO:0019521` from it, but GOA has no such row. The three
+orthologs therefore no longer test how keyword-derived substrate terms should be handled.
 
 **Also**: minor peroxisomal PTS2 splice isoform (~5% of protein) kept as non-core;
 biofilm-matrix proteomic detection kept as non-core.
 
 ### Mitochondrial fatty acid β-oxidation (acyl-chain-length specificity)
 
-**Species**: human · **Status**: COMPLETE · **Module**: `MODULE:fatty_acid_beta_oxidation`
+**Species**: human · **Status**: all ten reviewed; HADHA, HADHB, ECHS1 and HADH are `DRAFT` · **Module**: `MODULE:fatty_acid_beta_oxidation`
 
 A clean, paralog-rich worked example of **substrate (acyl-chain-length)
 specificity**. The four-step β-oxidation spiral (dehydrogenase → hydratase →
 3-hydroxyacyl-CoA dehydrogenase → thiolase) is run by families of chain-length-
 specific isozymes; the curation principle is **use the chain-length-specific MF
 term where one exists, and fall back to the general term where it does not**
-("not all MF have them"). Reviewed across all ten human enzymes:
+("not all MF have them"). The MF term is the one each review uses in
+`core_functions`; narrower accepted terms are named in the last column:
 
-| Step | Gene | UniProt | MF term | Chain-length specificity |
+| Step | Gene | UniProt | Core MF term | Chain-length specificity |
 |------|------|---------|---------|--------------------------|
-| ① dehydrogenase | ACADVL | P49748 | `GO:0017099` | very-long/long-chain-specific |
+| ① dehydrogenase | ACADVL | P49748 | `GO:0004466`, `GO:0017099` | long-chain (assayed on C16) and very-long-chain (C24); GO sets the boundary at more than 22 carbons |
 | ① dehydrogenase | ACAD9 | Q9H845 | `GO:0004466` | long-chain FAO + complex I assembly factor |
 | ① dehydrogenase | ACADM | P11310 | `GO:0070991` | medium-chain-specific |
 | ① dehydrogenase | ACADS | P16219 | `GO:0016937` | short-chain-specific |
-| ② hydratase | HADHA | P40939 | `GO:0004300` | long-chain (no LC-specific MF; in MTP) |
-| ② hydratase | ECHS1 | P30084 | `GO:0004300` | short/medium (no SC-specific MF) |
+| ② hydratase | HADHA | P40939 | `GO:0004300` | long-chain (no LC-specific MF; in MTP); the (2E)-specific child `GO:0018812` is also accepted |
+| ② hydratase | ECHS1 | P30084 | `GO:0004300` | short/medium; `GO:0018812` and its C4-specific child `GO:0120092` (crotonyl-CoA) are also accepted |
 | ③ 3-OH-acyl-CoA DH | HADHA | P40939 | `GO:0016509` | long-chain-specific (in MTP) |
 | ③ 3-OH-acyl-CoA DH | HADH | Q16836 | `GO:0003857` | short/medium (no SC-specific MF) |
-| ④ thiolase | HADHB | P55084 | `GO:0003988` | long-chain (in MTP; no chain-specific MF) |
-| ④ thiolase | ACAA2 | P42765 | `GO:0003988` | medium/long straight-chain (no chain-specific MF) |
+| ④ thiolase | HADHB | P55084 | `GO:0003988` | medium/long-chain (in MTP); the C14/C16-specific descendant `GO:0050633` is also accepted |
+| ④ thiolase | ACAA2 | P42765 | `GO:0003988` | medium/long straight-chain (its review has no narrower thiolase row) |
 | ④ thiolase | ACAT1 | P24752 | `GO:0003985` | acetoacetyl-CoA (C4; ketone-body/Ile, not the spiral) |
 
 **Specificity errors caught:**
 - **Too broad → specific (MODIFY)**: HADHA's generic 3-hydroxyacyl-CoA
   dehydrogenase annotations modified to the long-chain-specific `GO:0016509`.
 - **Wrong chain-length (over-annotation)**: long-chain `GO:0016509` annotated on
-  **HADH**, which is the *short/medium*-chain enzyme — that activity is HADHA's.
-- **Wrong subunit / activity (REMOVE)**: thiolase MF (`GO:0003985`) on **HADHA** —
-  thiolase is the HADHB subunit's activity; the cited paper itself shows the
-  α-cDNA yields only hydratase + dehydrogenase.
-- **Cross-gene mis-attribution (REMOVE)**: cholesterol O-acyltransferase +
-  ER localization on **ACAT1** — these came from a SOAT1/SOAT2 paper via the
-  historical "ACAT1" nickname collision; mitochondrial T2 has no sterol activity.
-- **Evidence-scope correction (MODIFY)**: two very-long-chain `GO:0017099`
-  rows on **ACAD9** were refined to long-chain `GO:0004466` because the
-  supporting palmitoyl-CoA assays demonstrate C16 chemistry.
+  **HADH**, which is the *short/medium*-chain enzyme. Pig HADH does act on
+  long-chain substrates in vitro, but no long-chain role is established for human
+  HADH, and HADHA supplies that step.
+- **Wrong subunit and chain length (REMOVE)**: `GO:0003985` on **HADHA**. The cited
+  paper shows the α-cDNA yields only hydratase + dehydrogenase; thiolase activity is
+  on HADHB. The term also names the C4 (acetoacetyl-CoA) reaction, so it should not
+  simply move to **HADHB**, where the evidence on C4 conflicts and the same term is
+  UNDECIDED.
+- **Activity not shown by the cited assays (REMOVE)**: cholesterol O-acyltransferase
+  activity and ER localization on **ACAT1**. The paper (PMID:32944968) reads out lipid
+  droplets, surface cholesterol and viral entry after knockdown, which establishes
+  neither claim for mitochondrial ACAT1. An earlier version of this page blamed the
+  shared "ACAT1" nickname of SOAT1. The review has withdrawn that explanation,
+  because the paper's shRNA sequence matches mitochondrial ACAT1.
+- **Evidence-scope correction (MODIFY)**: three very-long-chain `GO:0017099`
+  rows on **ACAD9** (two IDA, one IEA) were refined to long-chain `GO:0004466`
+  because the substrates tested are C16 to C22, within GO's long-chain range.
 - **Unresolved cross-species regulatory transfers (UNDECIDED)**: ACADVL
   receives mouse VLCAD/P50544-derived fatty-acid oxidation regulation rows
   whose donor identity is now clear but whose direct transferability still
   needs full-text resolution.
 
-**Reaction-specificity / mapping gap (links to RHEA project):** the GO→RHEA
-chaining check on the module flags ① → ② as a break — step ① makes
-(2E)-enoyl-CoA, but the hydratase MF `GO:0004300` maps only to RHEA:20724 (the
-(3E)-enoyl-CoA variant), not the canonical (2E) crotonase RHEA:16105. The
-chemistry is correct; the gap is in the **GO:0004300 → RHEA** mapping. See
-`projects/RHEA/RHEA-EC-SPECIFICITY.md` and the module's
-`modules/fatty_acid_beta_oxidation/RESULTS.md`.
+**Reaction specificity: use the (2E) term for step ②.** The GO→RHEA chaining check
+on the module flags ① → ② as a break: step ① makes (2E)-enoyl-CoA, but the hydratase
+term the module uses, `GO:0004300`, maps to RHEA:20724, the (3E)-enoyl-CoA variant.
+This page used to call that a gap in GO's mapping. It is a choice of term: the child
+term `GO:0018812` (3-hydroxyacyl-CoA dehydratase activity) maps to the canonical (2E)
+reaction, RHEA:16105, and the HADHA and ECHS1 reviews already accept it. Swapping it
+into a copy of the module closes the break.
+
+The narrower term is not right for every hydratase. The bacterial module
+(`modules/bacterial_fatty_acid_beta_oxidation.yaml`) uses the most specific term that
+covers an enzyme's *supported* reactions. UniProt lists both the (2E) and the (3E)
+hydration (RHEA:20724) for *B. subtilis* and *E. coli* FadB, so the listing alone does not
+decide the term. The *B. subtilis* enzyme gets `GO:0018812` because only (2E) hydration
+was assayed directly. The *E. coli* enzyme keeps `GO:0004300` because its review counts
+the (3E) reaction as part of its repertoire. For HADHA and ECHS1, UniProt does not list
+the (3E) reaction at all.
+
+The human module, its `modules/fatty_acid_beta_oxidation/RESULTS.md` and the example in
+`modules/README.md` still describe a mapping gap (see
+[Open follow-ups](#open-follow-ups)). GO→RHEA mapping questions in general are tracked in
+[RHEA/EC specificity](RHEA/RHEA-EC-SPECIFICITY.md).
 
 ## Genes for Review
 
@@ -239,18 +295,18 @@ transfers **TDP-D-desosamine** (a dTDP-sugar), not a UDP-sugar (PMID:15303858). 
 accurate `GO:0016758` hexosyltransferase activity is already annotated (IEA + IDA), so a MODIFY
 would only duplicate it. See `genes/SACEN/eryCIII/`.
 
-### Priority 1: Completed — fatty acid β-oxidation (acyl-chain-length specificity)
+### Priority 1: Reviewed — fatty acid β-oxidation (acyl-chain-length specificity)
 | Gene | Species | Issue | Status |
 |------|---------|-------|--------|
 | ACADVL | human | Chain-length-specific MF; mouse VLCAD/P50544 regulatory transfers unresolved | COMPLETE |
 | ACAD9 | human | Long-chain dehydrogenase + complex I assembly factor | COMPLETE |
 | ACADM | human | Medium-chain-specific MF (`GO:0070991`) | COMPLETE |
 | ACADS | human | Short-chain-specific MF (`GO:0016937`) | COMPLETE |
-| HADHA | human | Generic→long-chain-specific MODIFY; thiolase MF removed (HADHB's) | COMPLETE |
-| HADHB | human | Long-chain thiolase (MTP β subunit) | COMPLETE |
-| ECHS1 | human | General hydratase MF (no SC-specific term) | COMPLETE |
-| HADH | human | Short/medium MF; long-chain `GO:0016509` over-annotation flagged | COMPLETE |
-| ACAT1 | human | SOAT1/cholesterol mis-attribution removed | COMPLETE |
+| HADHA | human | Generic→long-chain-specific MODIFY; C4 thiolase MF removed | DRAFT |
+| HADHB | human | Long-chain thiolase (MTP β subunit); C4 thiolase `GO:0003985` unresolved | DRAFT |
+| ECHS1 | human | General hydratase MF, with (2E)- and C4-specific child terms also accepted | DRAFT |
+| HADH | human | Short/medium MF; long-chain `GO:0016509` over-annotation flagged | DRAFT |
+| ACAT1 | human | Unsupported cholesterol O-acyltransferase and ER rows removed | COMPLETE |
 | ACAA2 | human | Straight-chain 3-ketoacyl-CoA thiolase | COMPLETE |
 
 ### Priority 2: Pending
@@ -264,6 +320,19 @@ would only duplicate it. See `genes/SACEN/eryCIII/`.
 2. **Check reaction mechanism**: Domain family doesn't guarantee mechanism
 3. **Distinguish promiscuity from core function**: see the three tiers below
 4. **Propose specific terms**: When existing terms are too broad or narrow
+5. **Check family membership against a trusted cutoff**: For electronic enzyme rows,
+   score the protein against the NCBIfam family models for the annotated reaction
+   (`just enzyme-cutoff-check ACC --go GO:...`). A score below the trusted cutoff,
+   especially when a family for a different reaction passes, is the overprediction
+   pattern of Schnoes et al. 2009 [PMID:20011109]. Add `--library` to see the protein's
+   closest families from the whole NCBIfam library. See the
+   [trusted-cutoff check](ENZYME_SPECIFICITY/cutoff-check/RESULTS.md).
+6. **Check a specificity fingerprint where one is curated**: In superfamilies where
+   close paralogs catalyse different reactions, family membership does not fix the
+   substrate. `just enzyme-fingerprint-check ACC` reads the residues at positions an
+   alanine scan showed to decide the reaction, as in the histidinol-phosphate
+   phosphatase fingerprint of Kinateder et al. 2024 [PMID:38284491]. Fingerprints
+   are curated in `conf/specificity_fingerprints.yaml` from mutagenesis papers only.
 
 ### Promiscuous and residual activities
 
@@ -301,15 +370,142 @@ Worked pair (both from the same ML-prediction paper, PMID:37963869):
 ## Completed Reviews
 - [x] CANAL/LPL1 - Phospholipase B specificity
 - [x] human/PHYKPL - Phospho-lyase vs transaminase
-- [x] human β-oxidation acyl-chain-length set (ACADVL, ACAD9, ACADM, ACADS, HADHA, HADHB, ECHS1, HADH, ACAT1, ACAA2)
+- [x] SACEN/eryCIII - TDP- vs UDP-sugar donor specificity
+- [x] human β-oxidation acyl-chain-length set, complete (ACADVL, ACAD9, ACADM, ACADS, ACAT1, ACAA2)
 - [x] CANAL/GND1 - 6-phosphogluconate dehydrogenase (cofactor-specificity control; D-gluconate keyword over-annotation)
 
 ## Pending Reviews
-- (none)
+- [ ] HADHA, HADHB, ECHS1, HADH - reviewed, but `status` is still `DRAFT`
 
-Last updated: 2026-10-04
+## Open follow-ups
+
+None of these is decided here; each needs a change to a gene review, the module or a rule.
+
+- **Off-length substrates of paralogs.** HADH's long-chain row is
+  MARK_AS_OVER_ANNOTATED, while the off-length rows on ACADM (`GO:0004466`,
+  `GO:0016937`), ACADS (`GO:0070991`) and ACADVL (`GO:0070991`) are KEEP_AS_NON_CORE.
+  The tiers above have no row for a real activity whose main job belongs to a
+  dedicated paralog.
+- **Generic dehydrogenase term.** `GO:0003995` is ACCEPT on ACADM and MODIFY on
+  ACADS, ACADVL and ACAD9.
+- **LPL1.** `GO:0004622` (PC) is MODIFY for being too narrow, while the equally narrow
+  `GO:0120559` (PE) is ACCEPT. The review's reasoning also cites the transacylase
+  activity.
+- **Module step ②.** Decide whether the module and the HADHA and ECHS1
+  `core_functions` should use `GO:0018812` instead of `GO:0004300`, applying the
+  bacterial module's convention. If so, also update the module's `RESULTS.md` and the
+  example in `modules/README.md`, which still describe a mapping gap.
+
+Last updated: 2026-12-26
 
 # NOTES
+
+## 2026-12-24
+
+**Brought the page and slides back in line with the gene reviews.**
+
+An audit compared every claim here with the current reviews and with GO in QuickGO.
+Corrected: the status of four β-oxidation reviews (`DRAFT`, not complete); the ACAT1
+explanation (the review withdrew the SOAT1 nickname account); the claimed
+`GO:0004300` → RHEA mapping gap (the child term `GO:0018812` carries RHEA:16105); the
+statements that no chain-specific term exists for HADHB and ECHS1; the HADHA thiolase
+wording; the Epe1 actions; and the transacylase activity attributed to yeast Lpl1. The
+error categories now match the overview. Inconsistencies between reviews are listed under
+[Open follow-ups](#open-follow-ups). No review action changes.
+
+The 2026-11-22 entry's counts were superseded on 2026-12-18, when `TOO_GENERAL` rows began
+to count as kept: 81% of 1025 kept rows now pass, and still 47% of 169 removed rows (see
+the [sweep results](ENZYME_SPECIFICITY/cutoff-check/sweep/RESULTS.md)). Older entries below
+are left as written.
+
+## 2026-11-24
+
+**Extended the NCBIfam check through Rhea and triaged its class-term leads.**
+
+GO now cross-references many reaction terms only to Rhea, so the [release-table
+check](ENZYME_SPECIFICITY/ncbifam-metadata/RESULTS.md) maps them to EC numbers through Rhea's
+own EC table. It uses the route only when a term's Rhea reactions reach exactly one complete
+EC and the term has no EC cross-reference of its own, so generic terms such as ATP hydrolysis
+activity (nine ECs) and the NAD(P)-dependent CH-OH oxidoreductase class term (partial EC
+1.1.1.-) are left out. That makes 72 more pairs comparable; 68 agree with the model's EC and
+the 4 that do not are triaged (one new wrong-reaction entry, on two acetyl-CoA transferase
+models carrying the Kce term). The adenosine deaminase models now list GO:0004000 as their
+replacement candidate. All 84 class-term leads are now triaged. These are the pairs whose GO
+term carries only a partial EC, such as hydrolase activity, whose class neither contains nor
+lies inside the model's EC and is not a GO ancestor of a term for it, or else is narrower than
+a partial model EC (the other 695 of the 779 class-term pairs are true but broad): 31 pairs
+name the wrong kind of reaction, mostly following the protein family's fold rather than its
+reaction (glycoside hydrolase terms on the branching enzyme GlgB, aminoacyl-tRNA ligase on the
+EF-P modifier EpmA); 2 keep the reaction but name the wrong donor or acceptor (the BchX iron
+protein, which takes electrons from ferredoxin rather than NAD(P)H, and the CYP152
+peroxygenases, which use H₂O₂ rather than O₂ with a paired reductant); 35 are acceptable,
+mostly EC cross-reference artifacts; and 16 need the family's literature. The 49 pairs that
+are not acceptable (41 entries) are listed in
+[FEEDBACK.md](ENZYME_SPECIFICITY/ncbifam-metadata/FEEDBACK.md) beside the earlier change list;
+the acceptable ones are recorded in `triage.yaml` only. No review action changes.
+
+## 2026-11-23
+
+**Checked the whole NCBIfam release table for GO terms that contradict the model's own
+reaction.**
+
+The [release-table check](ENZYME_SPECIFICITY/ncbifam-metadata/RESULTS.md) extends the
+sweep's six models to all of NCBIfam 20.0. Of 18691 (model, GO term) pairs, 2847 have EC
+numbers on both sides and 263 of those disagree. The 231 that are not simply broader
+terms, together with four models from the sweep that are not among them, were triaged by hand
+in 134 entries, each grouping one or more models that share a term: 64 entries name another
+enzyme's reaction (PurK carrying PurE's AIR carboxylase, adenosine deaminase carrying adenine
+deaminase), 11 a different cofactor, 4 point to a
+wrong EC number, 32 need family knowledge and 23 are acceptable as stated. The change list for
+NCBIfam curators is [FEEDBACK.md](ENZYME_SPECIFICITY/ncbifam-metadata/FEEDBACK.md), ranked
+by RefSeq reach. Verdicts come from names and GO definitions, not literature. GO terms with
+no EC cross-reference, often Rhea-only, are not compared, and 84 class-term leads are
+listed in [CANDIDATES.md](ENZYME_SPECIFICITY/ncbifam-metadata/CANDIDATES.md) untriaged. No
+review action changes.
+
+## 2026-11-22
+
+**Swept the cutoff check, with a whole-library scan, over the KT2440 and E. coli reviews.**
+
+The check now scans each protein against every function-level NCBIfam model, so a
+below-cutoff verdict comes with the families the protein does fit. The
+[sweep](ENZYME_SPECIFICITY/cutoff-check/sweep/RESULTS.md) covers 1306 live electronic
+enzyme rows on 1043 proteins. 82% of the 1014 kept rows pass a family carrying the
+activity, but so do 47% of the 169 removed rows. The removed rows that pass are subunit
+models carrying the complex's EC number, pseudoenzymes and paralogs the reviews identified,
+broader substrate terms, and six NCBIfam models whose GO metadata names the sister
+reaction (models for PurT, ADP-glucose glycogen synthase, PS synthase and NrdG). The kept rows that fit
+another family are mostly partial reactions, cofactor variants and complex activities on a
+subunit. The ranked lists are in
+[DISAGREEMENTS.md](ENZYME_SPECIFICITY/cutoff-check/sweep/DISAGREEMENTS.md). No review
+action changes.
+
+## 2026-11-21
+
+**Followed up the UNDECIDED rows the cutoff check placed below cutoff; none is decided by it.**
+
+The 2026-11-18 re-run listed four UNDECIDED rows as reviews to revisit. A follow-up
+([followup_scan.py](ENZYME_SPECIFICITY/cutoff-check/followup_scan.py)) found that each
+flag said less than claimed. ptxD was scored only against GhrA, but it resembles GhrB;
+against NCBIfam's GhrB model, which carries no EC number and so was never a target, it
+scores 418.1 / 492, and no KT2440 protein passes that model, so its substrate stays open.
+PP_4638 fails the canonical MetF models that KT2440's own MetF passes, which the review
+already records; its open question, noncanonical folate chemistry, is outside what those
+models test. PP_0556's NAD+ kinase row is retired from GOA, and the runner now skips retired
+rows. No review action changes. RESULTS.md now states the sister-family limitation.
+
+## 2026-11-11
+
+**Added a specificity-fingerprint check from Kinateder et al. 2024 [PMID:38284491].**
+
+`ai_gene_review.validation.specificity_fingerprint` aligns a protein to a
+characterized reference and reads the residues at curated function-deciding positions.
+The first fingerprint is the HAD-superfamily histidinol-phosphate phosphatase of
+*P. aeruginosa* PA0335 (DxD at 16/18 and Y47 required; Y57 and T113 supporting), which
+separates it from the phosphoserine phosphatases many of its homologues are annotated
+as. *P. putida* PP_5147 (68% identical to PA0335) carries all five residues. A protein
+below the fingerprint's identity floor (45%) is reported as LOW_IDENTITY rather than
+given residue calls from an unreliable alignment.
 
 ## 2026-10-24
 
@@ -323,6 +519,23 @@ cutoff. Prompted by OpenScientist function-assignment runs on seven bacterial
 REMOVE/over-annotated calls (yciO, yjdM, traB, glpK, PP_3195, mdcD, kguE); all
 seven supported the direction of the existing calls. yciO stays REMOVE and
 yjdM stays MARK_AS_OVER_ANNOTATED, as in the worked pair above.
+
+## 2026-10-18
+
+**Added a trusted-cutoff check from Schnoes et al. 2009 [PMID:20011109].**
+
+`ai_gene_review.validation.enzyme_family_cutoff` scores a protein against the NCBIfam
+models for an annotated EC/GO activity and compares each score with the model's
+trusted and noise cutoffs (Schnoes steps 2 and 4). It also reports function-level
+families for other reactions that the protein passes. On 37 live electronic enzyme
+rows from 20 *P. putida* reviews plus human HADH, 11 of 12 ACCEPT rows with a model
+passed and 10 of 13 REMOVE rows with a model failed (counts as of the 2026-11-21
+re-run, which skips retired rows; see the 2026-11-21 note on the UNDECIDED rows). The
+three passing REMOVE rows were a
+pseudoenzyme (pyrC′, which needs a residue check), overlapping MetX donor families
+(metXS) and a paralog with ortholog biochemistry (PP_2325). The failing ACCEPT row was
+human HADH, below prokaryote-calibrated cutoffs. Details:
+[cutoff-check/RESULTS.md](ENZYME_SPECIFICITY/cutoff-check/RESULTS.md).
 
 ## 2026-10-04
 

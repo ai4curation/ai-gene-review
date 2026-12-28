@@ -497,6 +497,7 @@ def test_new_history_scaffolder_emits_valid_record(
 ):
     module = _load_new_history_module()
     monkeypatch.chdir(tmp_path)
+    monkeypatch.setenv("CLAUDE_EFFORT", "high")
 
     args = module.parse_args(
         [
@@ -519,6 +520,7 @@ def test_new_history_scaffolder_emits_valid_record(
         "https://github.com/ai4curation/ai-gene-review/pull/2500"
     ]
     assert out_path.parts[:4] == ("history", "genes", "human", "CFAP300")
+    assert record["session"]["actors"][0]["reasoning_effort"] == "high"
 
     report = validator.validate(record, target_class="HistoryRecord")
     errors = [r for r in report.results if r.severity.name == "ERROR"]
@@ -562,6 +564,7 @@ def test_new_history_writes_multiword_summary_and_details(tmp_path, monkeypatch)
     """
     module = _load_new_history_module()
     monkeypatch.chdir(tmp_path)
+    monkeypatch.setenv("CLAUDE_EFFORT", "medium")
 
     summary = "Create review: CFAP300"
     details = "One-paragraph summary of what the session did."
@@ -632,3 +635,109 @@ def test_history_justfile_recipes_do_not_flatten_quoted_args(recipe):
         f"quoting is lost: {expanded.strip()}"
     )
     assert '"$@"' in expanded, expanded.strip()
+
+
+# --- reasoning effort -------------------------------------------------------
+
+_BASE_ARGS = ["--kind", "module", "--slug", "biotin_biosynthesis", "--summary", "x"]
+
+
+def test_reasoning_effort_enum_matches_scaffolder_choices(schema_view):
+    """The scaffolder's --reasoning-effort choices are the schema enum, in order."""
+    module = _load_new_history_module()
+    enum = schema_view.get_enum("HistoryReasoningEffortEnum")
+    assert list(enum.permissible_values) == module.REASONING_EFFORTS
+    assert "unknown" in module.REASONING_EFFORTS
+
+
+def test_reasoning_effort_is_optional_on_actor(schema_view):
+    slots = {s.name: s for s in schema_view.class_induced_slots("HistoryActor")}
+    assert slots["reasoning_effort"].range == "HistoryReasoningEffortEnum"
+    assert not slots["reasoning_effort"].required
+
+
+@pytest.mark.parametrize("effort,ok", [("xhigh", True), ("unknown", True), ("extreme", False)])
+def test_reasoning_effort_values_validate(validator, effort, ok):
+    record = {
+        "history_version": 1,
+        "target": {"kind": "module", "slug": "m", "path": "modules/m.yaml"},
+        "session": {
+            "id": "2026-12-13T000000Z-codex-abcdef",
+            "timestamp": "2026-12-13T00:00:00Z",
+            "actors": [
+                {
+                    "type": "ai_agent",
+                    "name": "codex",
+                    "agent_tool": "codex",
+                    "model": "gpt-6",
+                    "reasoning_effort": effort,
+                }
+            ],
+        },
+        "events": [{"type": "EDIT", "outcome": "changed", "summary": "s", "details": "d"}],
+    }
+    report = validator.validate(record, target_class="HistoryRecord")
+    errors = [r for r in report.results if r.severity.name == "ERROR"]
+    assert (not errors) == ok, [e.message for e in errors]
+
+
+def _actor(module, argv):
+    record, _ = module.build_record(module.parse_args(_BASE_ARGS + argv))
+    return record["session"]["actors"][0]
+
+
+def test_new_history_reads_claude_effort_from_env(monkeypatch):
+    module = _load_new_history_module()
+    monkeypatch.setenv("CLAUDE_EFFORT", "xhigh")
+    assert _actor(module, ["--agent-tool", "claude-code"])["reasoning_effort"] == "xhigh"
+
+
+def test_new_history_explicit_effort_wins(monkeypatch):
+    module = _load_new_history_module()
+    monkeypatch.setenv("CLAUDE_EFFORT", "xhigh")
+    actor = _actor(module, ["--agent-tool", "claude-code", "--reasoning-effort", "low"])
+    assert actor["reasoning_effort"] == "low"
+
+
+@pytest.mark.parametrize(
+    "config,expected",
+    [
+        ('model = "gpt-6"\nmodel_reasoning_effort = "xhigh"\n', "xhigh"),
+        (
+            'profile = "deep"\nmodel_reasoning_effort = "medium"\n'
+            '[profiles.deep]\nmodel_reasoning_effort = "high"\n',
+            "high",
+        ),
+    ],
+)
+def test_new_history_reads_codex_config(tmp_path, monkeypatch, config, expected):
+    module = _load_new_history_module()
+    (tmp_path / "config.toml").write_text(config, encoding="utf-8")
+    monkeypatch.setenv("CODEX_HOME", str(tmp_path))
+    monkeypatch.setenv("CLAUDE_EFFORT", "low")  # must not leak into a Codex record
+    actor = _actor(module, ["--actor-name", "codex", "--agent-tool", "codex"])
+    assert actor["reasoning_effort"] == expected
+
+
+def test_new_history_requires_effort_when_not_inferable(tmp_path, monkeypatch):
+    module = _load_new_history_module()
+    monkeypatch.delenv("CLAUDE_EFFORT", raising=False)
+    monkeypatch.setenv("CODEX_HOME", str(tmp_path))  # no config.toml here
+    for agent in ("claude-code", "codex", "antigravity"):
+        with pytest.raises(SystemExit):
+            _actor(module, ["--actor-name", agent, "--agent-tool", agent])
+
+
+def test_new_history_human_actor_has_no_effort(monkeypatch):
+    module = _load_new_history_module()
+    monkeypatch.delenv("CLAUDE_EFFORT", raising=False)
+    actor = _actor(module, ["--actor-name", "cjm", "--actor-type", "human"])
+    assert "reasoning_effort" not in actor
+
+
+def test_new_history_doctests():
+    import doctest
+
+    module = _load_new_history_module()
+    result = doctest.testmod(module)
+    assert result.attempted > 0 and result.failed == 0

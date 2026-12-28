@@ -4,6 +4,7 @@ maturity: SCOPING
 tags: [EVALUATION]
 species: [human, mouse, rat, yeast, DROME, ARATH, worm]
 genes: [GNAI1, GNAI2, NTSR1, NLRP3, LRP5, CD47, CLYBL, CIB2, MCL1, ced-9, FLC, SVP, ADIPOQ, CFLAR, BAX, Cd48, Pck1]
+index_group: CROSS_CUTTING
 ---
 
 # Regulation Sign Errors: Activator vs Inhibitor
@@ -151,7 +152,8 @@ Cases worth singling out:
 
 - **Both signs from the same evidence.** Human ADIPOQ carries `positive` and `negative
   regulation of cold-induced thermogenesis` cited to the same two papers, a full 2×2
-  cross-product that mouse Adipoq repeats; reviewers removed the unsupported pair.
+  cross-product that mouse Adipoq repeats; the review keeps both terms as non-core and
+  files the two mis-paired rows as source defects.
 - **Species divergence in direction.** Mouse and rat Cd48: CD48-2B4 activates human NK
   cells but inhibits rodent ones, so the human-seeded `natural killer cell activation`
   does not transfer.
@@ -263,3 +265,14 @@ ARUK_UCL, SGD and UNIPROT 1 each; changes CHECK 17, DELETE_ROW 10, REPOINT 7. Th
 now treats pH elevation ↔ acidification as a sign pair, moving mouse Lamp1 to FLIP;
 merging main added Candida CEK2, for 91 rows in 64 files.
 
+## 2026-12-27
+
+Merged main. The harvest tables and `sign_inversion_harvest.yaml` stay a snapshot of
+2026-11-02 (91 rows, 64 files); rerunning the script on the merged tree gives 131 rows in
+94 files, so the counts above need a refresh. Three reviews changed on main since the
+snapshot, and main's verdicts stand. MCL1 `GO:0015267` channel activity is now
+MARK_AS_OVER_ANNOTATED, because BCL2 is itself a seed and nothing shows loss in MCL1; it no
+longer carries the sign tag, and the defect drafted here for it was dropped. The two
+mis-paired ADIPOQ rows are KEEP_AS_NON_CORE with main's own source defects, which replace the
+ones drafted here. FUN19 `GO:0045893` is MODIFY to the unsigned term, so its defect now
+requests CHECK instead of deletion.

@@ -93,6 +93,15 @@ The module index (`pages/modules/index.html`) surfaces the headline figures
 (reviewed-gene count, leaf-grounding gaps, module deep-research presence) as
 sortable columns.
 
+The index also groups modules by GO category
+(`ai_gene_review.module_process_projection`). The grouping is derived at render
+time from the GO terms in the root node's `concepts`, so nothing is curated or
+stored for it: to change where a module appears, fix its root concepts.
+Categories are `goslim_generic` plus a short list of broader terms
+(`EXTRA_CATEGORIES`), nested by `is_a` and `part_of`. A module with a
+biological-process term is grouped by process; one without (mostly complexes) is
+grouped by cellular component; one with neither is listed as having no such term.
+
 Translate a module's `connections` graph into a Boolean network (BoolNet `.bnet`;
 SBML-qual via biodivine-aeon) and calibrate its signed wiring against external
 Boolean models and SIGNOR (see `projects/BOOLEAN_MODELS.md`, `models/boolean/`):
@@ -151,6 +160,52 @@ prove the meaning of free text, substrate refinements, reaction chemistry, or
 biological context. A supported GO term can still accompany a more specific
 claim that needs manual review.
 
+### Process fit of exemplars
+
+The function check cannot see an exemplar whose activity is right and whose
+pathway is wrong. ADRB2, a Gs-coupled receptor, once stood as the exemplar of a
+"Gq-coupled receptor" annoton: it does have G protein-coupled receptor activity,
+so nothing fired. `ai_gene_review.module_process_conformance` therefore compares
+each concrete exemplar's GOA biological-process rows (from its local
+`GENE-goa.tsv`) with the process its annoton sits under: the annoton's own
+`processes` when stated, otherwise the GO process concepts of the nearest
+enclosing node.
+
+The validator **warns** (`Process conformance [SIBLING_PROCESS_ONLY]`) when all of
+these hold: the annoton's function is a signaling receptor activity
+(`GO:0038023`) or receptor ligand activity (`GO:0048018`); GOA has no positive
+row for the exemplar at or under the expected process (`is_a` and `part_of`);
+and GOA has an experimental row under a sibling of it. A process that the gene's
+own review asserts (a retained or `NEW` annotation, a `MODIFY` replacement, or a
+core function's `directly_involved_in`) counts as support, because GOA lags the
+reviews. The warning is limited to
+receptors and ligands because they decide which pathway a module is. For other
+participants the same pattern is recorded but not reported: across the corpus it
+is mostly shared downstream components (GRB2 or JAK1 in a receptor-specific
+module) whose annotation does not name that pathway.
+
+Treat a warning as a lead for checking the exemplar, never as proof. GOA is
+incomplete, a protein can act in two sibling pathways, and an exemplar with no
+local gene folder is not checked at all. Resolve it by choosing an exemplar that
+fits, by stating the annoton's real process in `processes`, or by leaving it when
+the literature supports the choice.
+
+The same comparison, read the other way, gives leads for gene annotation. A
+module that places a protein in a process neither GOA nor the protein's review
+carries is a candidate `NEW` annotation for that review:
+
+```bash
+just module-annotation-leads   # writes reports/module-annotation-leads.tsv
+```
+
+Each row is a lead, not an annotation. The module's placement is this project's
+own claim and cannot be cited as the evidence, so a row still needs a
+publication and the participation test in the curation guidelines; a component
+shared by many pathways (an adaptor, a JAK) is usually not annotated to each
+one. Rows are sorted with the most direct claims first: the annoton names the
+process itself, then receptor and ligand annotons, then proteins GOA already
+places in a sibling process.
+
 Design notes:
 
 - Use `parts` for required or optional submodules.
@@ -176,6 +231,22 @@ Design notes:
   a node's `family` is the PANTHER family it actually belongs to, which may differ
   from the descriptor's primary `PTHR` term (paralogous subfunctions are split
   across families); a family may therefore carry more than one node.
+- Use `clade_nodes` on family descriptors to say which proteins are meant when
+  no single subfamily does: "the proteins below this node of the PANTHER family
+  tree". A clade node adds members: the descriptor selects the union of the
+  proteins below its clade nodes and those matched by `term` and
+  `family_terms`, so a node never narrows the other groundings and may cover
+  only part of the group. It states membership only; it makes no claim about
+  where a function arose and needs no IBD. Read the node
+  from the family tree (the PANTHER `treeinfo` service), never guess it. The
+  descriptor must also name the PANTHER family whose tree the node is in, and
+  its `representative_members` that are leaves of that tree must sit below the
+  node (`ai_gene_review.validation.module_clade_nodes`). Keep the practical
+  hooks beside it in `family_terms`: every subfamily of the ortholog group
+  (PANTHER can split one group between subfamilies of the same name), and the
+  NCBIfam, InterPro or Pfam model that matches it, since those are what a
+  sequence from outside PANTHER's genomes can be classified with. Say in the
+  node's `description` what the clade covers and what it leaves out.
 - Use `active_units` on complex descriptors when the complex has role-bearing
   components that should be visible to module reasoning.
 - Use PANTHER `PTHR` or `PTHR:SF` identifiers for family/subfamily descriptors
@@ -212,6 +283,21 @@ Design notes:
           activity: gomodel:568b0f9600000284/57ec3a7e00000079
           title: "Antibacterial innate immune response in the intestine via MAPK cascade (C. elegans)"
   ```
+
+#### Explaining GO-CAM edges
+
+Pins on both ends of a GO-CAM edge turn a module into an explanation of that
+edge. `just gocam-compartments` marks a GO-CAM causal edge between
+non-adjacent compartments as `EXPLAINED` when its upstream and downstream
+activities are pinned (`gocam_associations` with `activity`) to elements of one
+module, and the module's `connections` lead from the first to the second
+through a `TRANSPORT_STEP` node. Typical use: a GO-CAM edge from a
+plasma-membrane kinase directly to a nuclear transcription factor activity
+compresses release, partner binding and nuclear import; the module states those
+steps (including `karyopherin_nuclear_protein_import` by `module_ref`) and the
+pins say which GO-CAM activities the module's ends correspond to. Pins are
+curated claims; nothing matches genes to modules automatically. See
+`projects/GOCAM_COMPARTMENTS.md`.
 
 ### Composing modules by reference (`module_ref`)
 

@@ -29,7 +29,8 @@ ProtNLM2 output was not opened or used. Sources: UniProt O00522 record, cached p
 - Cytoplasm and cytoskeleton → MODIFY to microtubule cytoskeleton; anchoring junction → MODIFY to adherens junction.
 - GO:0016525 rows were ACCEPT with a "non-core" reason (mismatch); now consistently KEEP_AS_NON_CORE. GO:2000114 rows also moved to KEEP_AS_NON_CORE (polarity loss follows from junction disorganization).
 - Extracellular region (tear proteomics HDA) → MARK_AS_OVER_ANNOTATED.
-- NEW: GO:0035024 negative regulation of Rho protein signal transduction (PMID:21633110, PMID:23007647). Comparator check: HEG1 (IMP) and RASIP1 (IMP, IBA), the other junctional members of the HEG1-Rap1 module, carry this term in GOA; KRIT1 itself is the regulator, not a substrate.
+- NEW: GO:0045216 cell-cell junction organization (PMID:21633110, PMID:23007647). This replaces the earlier candidate GO:0035024 Rho-family bucket under the go-ontology#20864 option-C cleanup: KRIT1 is the junctional effector whose presence restrains RhoA/ROCK and stabilizes endothelial junctions, but the retained BP should name the concrete junction output rather than the Rho switch process.
+- GOLR comparator check for `GO:0045216` exact/descendant human rows found no HEG1 or RASIP1 hit, while the same query shape returned exact `GO:0045216` positives for SMAD3 and TGFB1. HEG1 and RASIP1 still carry `GO:0035024` from PMID:26780829, so the KRIT1 `GO:0045216` row is a candidate gap-fill rather than a copy of same-role CCM annotation practice.
 - Considered and not added: GO:0045217 cell-cell junction maintenance (neither HEG1 nor RASIP1 carries it; left out to stay conservative).
 
 **Relative for next review.** Mouse Krit1 (Q6S5J6, MGI:1930618): same PANTHER subfamily SF11 and an experimental seed of PTN002665063/PTN002665064. No genes/mouse/Krit1 review exists. Zebrafish krit1 (santa, F1REV3) is the other characterized ortholog.

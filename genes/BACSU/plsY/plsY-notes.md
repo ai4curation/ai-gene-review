@@ -1,0 +1,162 @@
+# plsY (yneS, BSU18070; UniProt Q45064) — review notes
+
+Part of projects/LIPID_DIVIDE.md (Part B, acyltransferases that accept both enantiomers).
+
+## Sources and search record (2026-11-02)
+
+- No deep-research provider key was available, so no `plsY-deep-research-<provider>.md` was generated.
+- `just mod-description-deep-research BACSU plsY` was run: skipped, "no MOD provider configured for organism 'BACSU'".
+- PubMed searches: "Palyzová glycerol phosphate enantiomers phospholipids bacteria" (4 hits; PMID:35767906 is the
+  2022 J Chromatogr A paper cited by Rieche et al. as Palyzova et al. 2022); "Bacillus subtilis essential genes
+  Kobayashi 2003" (PMID:12682299).
+- Newly cached: PMID:35767906 (abstract only), PMID:12682299 (abstract only; gene lists are in the full text, not cached).
+- Read: PMID:42286214 (Rieche 2026, full text), PMID:17645809 (Yoshimura 2007, full text), PMID:17557823
+  (Paoletti 2007, abstract), PMID:19282621 (Hara 2008, abstract), the UniProt record, and the PTHR10434 PAINT
+  file (for the plsC comparison).
+- Not cached / not read: García-Domínguez & Devos 2026 (PMID:42965973); Palyzová et al. 2025 (PG stereoisomers in
+  B. tequilensis, cited by Rieche); Lu et al. 2006/2007 (S. pneumoniae PlsY biochemistry).
+
+## Function: acyl-phosphate:G3P acyltransferase (first acylation)
+
+- PlsY is the GPAT of the PlsX/PlsY pathway: PlsX converts acyl-ACP to acyl-phosphate, and PlsY transfers the acyl
+  group to the sn-1 position of G3P to give LPA [PMID:17557823 "plsY (yneS)
+  (acyl-phosphate:glycerol-phosphate acyltransferase)"].
+- Acyl donor specificity in B. subtilis membranes: [PMID:17557823 "PlsY was an acylphosphate-specific
+  acyltransferase"].
+- Genetic loss of activity: [PMID:19282621 "Membrane fractions from B. subtilis cells catalyzed
+  palmitoylphosphate-dependent acylation of [14C]-labeled G3P to synthesize [14C]-labeled LPA, whereas those from
+  DeltaplsY cells did not."] and [PMID:19282621 "The results indicate unequivocally that PlsY is an acyl-phosphate
+  dependent GPAT."]
+- In vivo block: [PMID:17645809 "no phospholipids were detectable in yneS-ts cells following a shift to the
+  restrictive temperature"]; [PMID:17557823 "The inactivation of PlsY also blocked phospholipid synthesis"].
+- Essentiality: the IPTG-dependent yneS strain YNESp fails to grow when depleted, and B. subtilis has no plsB
+  [PMID:17645809 "Both plsX and yneS are essential for 1-acyl-G3P synthesis"]; [PMID:17645809 "our results
+  demonstrate in vivo that the PlsX/Y pathway is essential for the growth of bacteria lacking plsB"].
+  E. coli plsB rescues plsY repression [PMID:19282621 "growth arrests after repression of either a plsY homologue
+  or a plsX homologue were overcome by expression of E. coli plsB"].
+- G3P is a physiologically limiting substrate in vivo: the yneS-ts phenotype is suppressed by raising intracellular
+  G3P (glpD loss, or G3P/glycerol in the medium) [PMID:17645809 "supplementation of the growth medium (LB) with
+  0.1% (w/v) G3P, or glycerol, complemented the yneS-ts phenotype"]. This is the only in vivo substrate evidence for
+  either enantiomer, and it concerns G3P.
+- Regulation: inhibited by acyl-CoA (UniProt, ECO:0000269 PMID:17557823). Two-hybrid suggests PlsX–PlsY
+  association [PMID:19282621 "Two-hybrid examinations suggested that PlsY is associated with PlsX"] — not used for a
+  GO term (protein-binding policy).
+
+## Location
+
+- Polytopic integral membrane protein: five predicted TM helices (UniProt FT TRANSMEM, ECO:0000255); "a membrane
+  protein around 200 amino acids long" [PMID:17645809]. Activity resides in the membrane fraction [PMID:19282621].
+  B. subtilis is a monoderm, so membrane = plasma membrane. Rieche: "Although PlsY is located in the membrane"
+  [PMID:42286214].
+
+## Stereochemistry (the lipid-divide question)
+
+- In vitro, detergent: BsPlsY and EcPlsY acylate G1P and G3P at similar levels [PMID:42286214 "Remarkably, the
+  addition of glycerol 3-phosphate, as well as glycerol 1-phosphate, resulted in the substantial production of
+  LPA, with only minor differences in quantities over time."; "it appears there is no major preference of either
+  PlsY enzyme for G3P/G1P as substrate"].
+- In vitro, liposome-reconstituted (closer to native): G3P clearly preferred, and more so for the Bacillus enzyme
+  [PMID:42286214 "However, the levels of (R)-LPA (containing a G3P lipid backbone) were significantly higher
+  compared to the levels of (S)-LPA, a difference that was not observed for the enzyme in detergent"; for EcPlsY
+  "Again, the levels of produced (R)-LPA were significantly higher than (S)-LPA, but to a much lesser extent as for
+  the Bacillus enzyme."]. No kinetic constants were measured [PMID:42286214 "proper kinetic analysis is required"].
+- In vivo observation (Řezanka lab only): G1P and G3P detected in B. subtilis and other Gram-positives, and "the
+  presence of both enantiomers in the glycerol backbone of some molecular species of PG was revealed"
+  [PMID:35767906]. The 4:1 G3P:G1P ratio in that abstract refers to the glycerol phosphates detected, not explicitly
+  to the PG backbone; Rieche summarise it as 4:1 to 3:1 for membrane backbones. Abstract only; method details (and
+  whether headgroup glycerol was excluded — PG's headgroup glycerol is itself sn-1-linked) could not be checked
+  beyond "enzymatic cleavage by phospholipase C". Not independently replicated by another group.
+- Inference by Rieche: [PMID:42286214 "As in this microorganism, PlsY is its sole GPAT, the observed in vivo
+  heterochirality is in line with our in vitro observations."]. "In line with" is not a demonstration.
+- G1P source: B. subtilis AraM/EgsA is the only known G1PDH; it supplies G1P for heptaprenylglyceryl phosphate (PcrB).
+  Rieche note G1P biosynthesis routes are incompletely known [PMID:42286214 "At present, there is no other mechanism
+  of G1P biosynthesis known"]. No araM knockout or overexpression has been tested for PG backbone chirality.
+
+### Judgement (in vivo vs promiscuity)
+
+Applying the ENZYME_SPECIFICITY tiers: G1P acylation by BsPlsY is not noise-level (near G3P levels in detergent),
+so it is not the REMOVE tier. But its physiological use is unshown: (1) the membrane-reconstituted assay shows a
+significant G3P preference for the Bacillus enzyme, (2) the only in vivo substrate evidence (yneS-ts suppression)
+is for G3P, (3) the in vivo heterochirality rests on one lab's abstract-level report, and (4) the G1P pool feeding
+PlsY is unidentified. The logical chain "G1P-backbone PG exists + PlsY is the sole GPAT → PlsY acylates G1P in
+vivo" is sound if premise 1 holds, and it is the most parsimonious explanation, but premise 1 is unreplicated.
+
+Decision: propose a GO term (acyl-phosphate glycerol-1-phosphate acyltransferase activity) because GO cannot
+currently record even the direct in vitro result (an IDA-quality observation for two orthologs), but do NOT put it
+in core_functions and do NOT add a NEW annotation. Record the in vivo question as a BIOLOGY knowledge gap. If an
+araM/G1P-dependence experiment confirms G1P-backbone lipids pass through PlsY, the term would become a genuine
+secondary (KEEP_AS_NON_CORE-level) function.
+
+## GOA rows (5)
+
+- GO:0043772 IEA (UniRule): ACCEPT, matches the experimentally established reaction.
+- GO:0005886 IBA and IEA: ACCEPT (5 TM helices; activity in membrane fraction; monoderm).
+- GO:0008654 IEA, GO:0006644 IEA: MODIFY to GO:0006654 phosphatidic acid biosynthetic process (PlsY catalyses the
+  first acylation on the way to PA; precise process supported by knockouts).
+
+## OpenScientist attempt log, 2026-11-26/27 (gap not wired)
+
+The first knowledge gap here — whether PlsY acylates sn-glycerol 1-phosphate in the
+living cell — was submitted to OpenScientist three times as
+`kgap-plsy-g1p-in-vivo` and produced no report. The gap is therefore still
+unwired, and this note exists so the attempt is not silently repeated.
+
+- Attempt 1 (2026-11-26 ~18:50): killed as collateral when the session worker
+  restarted at ~20:20. Not a job fault. The two genes submitted alongside it,
+  ASPFU/hmg2 and BRUMA/bma-ben-1, had already completed and their reports survived
+  the restart intact.
+- Attempt 2 (20:20): ran 2 h 07 m with no output directory ever created, past its
+  own `--param timeout=7200`, and was killed.
+- Attempt 3 (22:28): ran 2 h 00 m with no output directory, same signature, killed.
+
+Two hangs in a row on the same prompt, while eight other genes submitted through
+the identical wrapper in the same session completed in 30–50 minutes, suggested at
+the time that the cause was specific to this prompt or gene. **That attribution was
+wrong and is withdrawn.** A later batch (BACSU/plsC, CHLRE/MITH1, CANAL/CYB5,
+submitted 2026-11-27 00:32) hung identically, all three reaching 2 h 01 m with no
+output directory. The last OpenScientist report to arrive in this campaign was
+BRUMA/bma-ben-1 at 2026-11-26 19:52:41; every submission after that time has
+returned nothing. As of 2026-11-27 04:38 that is **six runs across five genes over
+8 h 45 m**: plsY twice, then plsC, MITH1 and CYB5 together, then a single plsC
+canary launched at 02:37 purely to detect recovery, which also reached 2 h 01 m with
+no output directory. Since 256 runs had succeeded before the cutoff, the cause is the
+submission path or the remote service, not this gene. A fourth plsY attempt was not
+made, and it would not have helped.
+
+Probing stopped after the canary. Each attempt costs about two hours of wall clock
+and returns nothing, so the trigger for resuming should be the service being fixed,
+not elapsed time. Two of the three stranded batch-63 gaps were instead addressed by
+local reproducible sequence analysis, which is recorded in
+`genes/CANAL/CYB5/CYB5-bioinformatics/` and `genes/CHLRE/MITH1/MITH1-bioinformatics/`;
+both gaps correctly remain OPEN. The plsC gap was not amenable to that, since it turns
+on published kinetics and an in-situ-substrate confound rather than on sequence.
+
+Operational notes for whoever picks this up:
+
+- The attach wrapper cannot give up. `_poll_until_done` is patched to poll without a
+  deadline and `_cancel_job` is a no-op, so when a remote job ends or hangs the
+  wrapper keeps polling indefinitely and the local process stays alive at ~0% CPU.
+  Near-zero local CPU is normal for every run and is *not* a stall signal.
+- The usable stall test in this campaign is the output directory: every successful
+  run created `GENE-hypotheses/<slug>/` when it wrote its report, so no directory
+  after ~2 hours means hung.
+- The hypothesis text used is preserved in the session scratchpad as `hyp_plsY.txt`;
+  it asks for PlsY's Km for each glycerophosphate enantiomer set against the measured
+  cellular pools, to test whether the heterochiral lipid fraction is supply-limited
+  rather than specificity-limited. That framing is worth keeping on a retry; the
+  carried-forward numbers are the ~6 µM G1P pool and 4:1 enantiomer ratio established
+  by the `kgap-egsa-ara-operon-coupling` run on BACSU/egsA.
+- **The service recovered on 2026-12-07.** The outage recorded above had a clean
+  cutoff after 2026-11-26 19:52:41, and the note above says the resume trigger is a
+  repair rather than elapsed time, so it was checked rather than assumed. Listing the
+  account's jobs on 2026-12-07 at ~08:50 UTC returns 69 completed of 100 listed, with
+  completions throughout that morning (jobs created 06:03 and 07:05 finishing 06:46 to
+  08:09), so jobs are being accepted and returning reports again. Two cautions before
+  relaunching this gap. The server-side concurrency limit is about two, and both slots
+  were taken by an unrelated disease-template campaign on the same API key (one
+  running, one queued), so submissions now will sit in the queue behind it; and 29 of
+  the 100 listed jobs are `cancelled`, which is the signature of the client-side
+  deadline cancelling queued work, so use the attach wrapper's bounded poll rather
+  than a plain run. The four gaps parked by the outage (BACSU plsY, BACSU plsC,
+  CHLRE MITH1, CANAL CYB5) are still OPEN and their hypothesis texts and launch
+  commands were preserved for one-line resubmission.
