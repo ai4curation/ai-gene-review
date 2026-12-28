@@ -32,6 +32,11 @@ def check(tmp_path: Path):
         f"---\nreference_id: PMID:2\ntitle: {TITLE}\ncontent_type: abstract_only\n---\n\n"
         f"# {TITLE}\n\n## Content\n\nThe protein binds zinc.\n"
     )
+    (pubs / "url_https___example.org_page.md").write_text(
+        "---\nreference_id: url:https://example.org/page\nextractor_version: 1\n"
+        "url_source_version: 2\ntitle: A page\ncontent_type: url\n---\n\n"
+        "# A page\n\n## Content\n\nZinc is bound here.\n"
+    )
     config = yaml.safe_load((PROJECT_ROOT / "conf/reference_validator_config.yaml").read_text())
     config.update(cache_dir=pubs, signed_excerpts_dir=None)
     install_reference_scope()
@@ -60,6 +65,16 @@ def test_scope_survives_full_text_request_grading_being_removed(check):
 @pytest.mark.parametrize("reference_id", ["GO_REF:0000033", "HPA:ENSG1", "file:x.md", "Reactome:R-HSA-1", "P35510"])
 def test_references_it_cannot_read_are_left_alone(check, reference_id):
     assert check({"id": reference_id, "title": "Any title"}) == []
+
+
+@pytest.mark.parametrize("prefix", ["", "url:"])
+def test_web_page_is_read_under_either_spelling(check, prefix):
+    """``https://...`` and ``url:https://...`` name the same page and get the same check."""
+    page = f"{prefix}https://example.org/page"
+    assert check({"id": page, "title": "A page"}) == []
+    assert check({"id": page, "title": "Another page"}) == [("ERROR", "references[0].title")]
+    quoted = {"id": page, "title": "A page", "findings": [{"supporting_text": "not on the page"}]}
+    assert ("ERROR", "references[0].findings[0].supporting_text") in check(quoted)
 
 
 def test_wrong_title_is_an_error(check):

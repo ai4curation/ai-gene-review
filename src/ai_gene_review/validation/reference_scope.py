@@ -1,8 +1,8 @@
 """Limit the reference validator to the references it can read.
 
 ``linkml-reference-validator`` is given every ``reference_id`` in a document, but it can
-read only papers (``PMID:``, ``DOI:``) and web pages cached under ``publications/``
-(``url:``). ``file:`` and ``Reactome:`` quotes are checked against the file on disk by
+read only papers (``PMID:``, ``DOI:``) and web pages (``url:https://...`` or plain
+``https://...``). ``file:`` and ``Reactome:`` quotes are checked against the file on disk by
 ``local_source_text``, and a quote citing anything else is an error, reported by
 ``quote_check``. So nothing is lost by not asking the reference validator about them.
 
@@ -33,7 +33,7 @@ from linkml_reference_validator.validation.supporting_text_validator import (
 )
 
 #: Reference prefixes the reference validator reads, upper-cased.
-READ_PREFIXES = frozenset({"PMID", "DOI", "URL"})
+READ_PREFIXES = frozenset({"PMID", "DOI", "URL", "HTTP", "HTTPS"})
 
 _MARKER = "_ai_gene_review_reference_scope"
 
@@ -41,13 +41,28 @@ _MARKER = "_ai_gene_review_reference_scope"
 def reads(reference_id: str) -> bool:
     """True when the reference validator can read *reference_id*.
 
-    >>> reads("PMID:1"), reads("doi:10.1/x"), reads("url:https://x.org")
-    (True, True, True)
-    >>> reads("file:x.md"), reads("HPA:ENSG1"), reads("https://x.org"), reads("PMID")
-    (False, False, False, False)
+    >>> reads("PMID:1"), reads("doi:10.1/x"), reads("url:https://x.org"), reads("https://x.org")
+    (True, True, True, True)
+    >>> reads("file:x.md"), reads("HPA:ENSG1"), reads("PMID")
+    (False, False, False)
     """
     prefix, colon, _ = reference_id.partition(":")
     return bool(colon) and prefix.strip().upper() in READ_PREFIXES
+
+
+def title_is_address(reference_id: str, title: str) -> bool:
+    """True when a web page's recorded title is only its own address.
+
+    Such a title claims nothing, and checking it would download the page (some are data
+    files of tens of megabytes) to compare the address with itself.
+
+    >>> title_is_address("url:https://x.org/a.gz", "https://x.org/a.gz")
+    True
+    >>> title_is_address("https://x.org/a", "A page"), title_is_address("PMID:1", "PMID:1")
+    (False, False)
+    """
+    address = reference_id.strip().removeprefix("url:")
+    return address.startswith(("http://", "https://")) and title.strip() == address
 
 
 def _not_read(reference_id: str, supporting_text: str, path: Any) -> ValidationResult:
@@ -105,13 +120,12 @@ def install_reference_scope() -> None:
 
     def scoped_validate(self, supporting_text, reference_id, expected_title=None, path=None):  # type: ignore[no-untyped-def]
         # A blank or bracket-only quote is wrong whatever it cites, so that check stays.
-        content_problem = self.check_excerpt_content(supporting_text)
-        if not reads(reference_id) and not content_problem:
+        if not reads(reference_id) and self.check_excerpt_content(supporting_text) is None:
             return _not_read(reference_id, supporting_text, path)
         return validate(self, supporting_text, reference_id, expected_title, path)
 
     def scoped_validate_title(self, reference_id, expected_title, path=None):  # type: ignore[no-untyped-def]
-        if not reads(reference_id):
+        if not reads(reference_id) or title_is_address(reference_id, expected_title):
             return _not_read(reference_id, "", path)
         return validate_title(self, reference_id, expected_title, path)
 
