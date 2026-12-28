@@ -8,8 +8,8 @@ Quotes looked at:
 
 - those listed in ``conf/local_quote_baseline.yaml`` / ``conf/lrv_upgrade_baseline.yaml``
   that still fail (the files named there are re-checked with the lists ignored);
-- ``file:`` / ``Reactome:`` quotes outside ``supported_by`` and ``findings`` (such as
-  ``knowledge_gaps[].provenance[]``) that fail: the gene-review check never reads them;
+- every other ``file:`` / ``Reactome:`` quote that fails, wherever it sits in the file
+  (``knowledge_gaps[].provenance[]`` included);
 - every quote citing ``GO_REF:``, which describes a method and not the gene;
 - every quote citing ``UniProt:`` / ``UniProtKB:``, which no check reads. It is matched
   against the cached flat file of that accession, by the rule used for ``file:`` quotes.
@@ -74,7 +74,6 @@ from ai_gene_review.validation.local_source_text import (
     BASELINE_PATH as LOCAL_BASELINE,
     PROJECT_ROOT,
     find_local_quote_failures,
-    iter_local_quote_items,
     local_prefix,
     quote_digest,
     resolve_local_source,
@@ -532,7 +531,6 @@ def scan_file(
     data = _load(path)
     requotes = requotes or {}
     file = path.relative_to(root).as_posix()
-    seen_by_check = {f"{p}.supporting_text" for p, _, _ in iter_local_quote_items(data)}
     decisions = []
     for quote in iter_quotes(data):
         ref = quote.reference_id or ""
@@ -540,7 +538,7 @@ def scan_file(
             decisions.append(Decision(file, quote.path, ref, quote.text, RepairClass.GO_REF))
         elif _UNIPROT_REF.match(ref):
             decisions.append(_uniprot(quote, path, file, root, records, requotes))
-        elif local_prefix(ref) is not None and (file in listed.local or quote.path not in seen_by_check):
+        elif local_prefix(ref) is not None:
             outcome = check_quote(quote, root).outcome
             if outcome is Outcome.DR_GO_ONLY:
                 decisions.append(Decision(file, quote.path, ref, quote.text, RepairClass.DR_GO_ONLY))
