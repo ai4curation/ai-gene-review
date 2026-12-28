@@ -49,3 +49,19 @@ P0A7K2 GO:0070180: 0 exact annotations.
 P0A7K2 GO:1990145: 0 exact annotations.
 P0A7K2 GO:0000027: 0 exact annotations.
 ```
+
+### 16S binding and fidelity comparators, 2026-12-28
+
+The [GO:0070181 definition](https://www.ebi.ac.uk/QuickGO/term/GO:0070181) names small-subunit RNA as the binding partner. It and GO:0070180 are siblings under rRNA binding. The 7UNU rerun reproduced both distance lines above.
+
+Exact [annotation searches](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=P0A7K6&goId=GO%3A0070181&goUsage=exact) used the same parameters as above, substituting each accession and GO ID.
+
+| Accession and bacterial protein | GO:0070181 exact rows | GO:1990145 exact rows |
+| --- | ---: | ---: |
+| P0A7K6, E. coli bL19 | 0 | 0 |
+| Q9HXQ2, PAO1 bL19 | 0 | 0 |
+| P0ADY3, E. coli uL14 (also in B8) | 0 | 0 |
+| P0A7R9, E. coli uS11 | 2 | 0 |
+| P0A7S3, E. coli uS12 | 0 | 1 |
+
+The two uS11 GO:0070181 annotations are IDA (PMID:2505863 and PMID:7585249). The [uS12 fidelity annotation](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=P0A7S3&goId=GO%3A1990145&goUsage=exact) is EcoCyc IMP (PMID:17967466). It establishes a positive comparator for fidelity among structural ribosomal proteins. The bL19 decision rests on the distinction between an observed decoding phenotype and the proposed effect on EF-Tu-dependent tRNA selection.
