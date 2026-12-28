@@ -39,6 +39,7 @@ Writes projects/RADICAL_SAM/data/synthesis.yaml and prints a short report.
 from __future__ import annotations
 
 import argparse
+import os
 import re
 import sys
 from collections import Counter, defaultdict
@@ -94,7 +95,9 @@ def frontmatter() -> dict:
 def load(symbol: str, orgs: list[str]):
     for org in orgs:
         p = ROOT / "genes" / org / symbol / f"{symbol}-ai-review.yaml"
-        if p.exists():
+        # Match the name's case exactly: on a case-insensitive disk, E. coli lipA
+        # would otherwise resolve to human LIPA.
+        if p.exists() and symbol in os.listdir(p.parents[1]):
             return org, yaml.safe_load(p.read_text())
     return None, None
 
