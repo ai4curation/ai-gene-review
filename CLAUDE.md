@@ -335,6 +335,23 @@ not tissue or developmental contexts: do not create a module per Y. GO's `consid
 `replaced_by` upstream.
 See `projects/INVOLVED_IN_PRECOMPOSITION.md`.
 
+### Ignore the `acts_upstream_of*` qualifiers: judge the term
+
+When reviewing a row, ignore `acts_upstream_of`, `acts_upstream_of_or_within` and their
+`_positive_effect`/`_negative_effect` forms. Judge the GO term in its own right: does the gene
+product take part in this process?
+
+- The qualifier never decides an action. Do not keep a row, or make it non-core, because it
+  "only claims an upstream role", and do not demote a row because of it.
+- It is never a reason for two rows with the same term to get different actions.
+- Argue from the biology instead. "The knockout phenotype is an indirect consequence of X" is a
+  reason; "the qualifier records an indirect role" is not.
+
+`negated: true` and `qualifier: contributes_to` still change what a row claims and must be
+respected. A wrong qualifier can still be filed as a `WRONG_QUALIFIER` source defect; it just
+does not drive the action. This is a maintainer ruling (2026-12-28). Reviews merged before it are not
+retroactively defective; fix such reasoning when a review is revisited.
+
 ### ND annotations: reward adherence to the evidence-code guideline
 
 An ND (No biological Data available, `GO_REF:0000015`) row says a curator searched
@@ -880,6 +897,12 @@ your **manual** assessment of each reference. The `id` and `title` are machine-f
 from the cached `publications/PMID_xxxx.md`); `reference_review` is reviewer-supplied judgment. Use it
 especially to flag citation problems that format validation cannot catch (e.g. a well-formed PMID that
 points to the wrong paper).
+
+**Every `supporting_text` is copied word for word from a cached source that can be fetched
+again. If it is not, it is not evidence.** Never paraphrase, shorten or tidy a quote to make it
+fit a claim. If no cached source says it, leave `supporting_text` out, and put your own words in
+`reason`, `statement` or the notes. Cite a cached UniProt record as
+`file:<ORG>/<GENE>/<GENE>-uniprot.txt`, not as `UniProtKB:<ACC>`, so that the quote is checked.
 
 The reference validator already catches the *mechanical* citation failures automatically: it
 verifies each cited reference's `title` matches the fetched record (a transposed/wrong PMID whose

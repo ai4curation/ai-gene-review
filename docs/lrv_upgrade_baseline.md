@@ -29,8 +29,8 @@ The file records when it was `added`, the date it should be empty by
 
 - The snapshot is frozen. If the file is deleted, restore it from Git.
 - `just lrv-upgrade-baseline prune` removes entries that now pass.
-- CI compares the remaining keys with the pull request or merge group's base.
-  It rejects a new key even if another key was removed in the same change.
+- The list is empty (issue 10425), and CI no longer compares it with the base
+  branch. Never add a key: fix the quote. The list and this page are being removed.
 - The tests pin the original count and both dates independently of the YAML.
 
 ```bash

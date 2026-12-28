@@ -61,6 +61,7 @@ from typing import Iterable, Mapping
 import yaml
 
 from ai_gene_review import uniprot_http
+from ai_gene_review.atomic_write import replace_file
 from ai_gene_review.validation.local_source_text import PROJECT_ROOT
 from ai_gene_review.etl.panther_families import (
     PreviousRelease,
@@ -383,10 +384,10 @@ class SequenceCache:
                         continue  # remembered in self._inactive; get() raises it
                     except RuntimeError:
                         continue  # malformed record: get() refetches and reports it
-                    (self.cache_dir / f"{acc}.seq").write_text(seq)
+                    replace_file(self.cache_dir / f"{acc}.seq", seq)
                     version = record.get("entryAudit", {}).get("sequenceVersion")
                     if version is not None:
-                        (self.cache_dir / f"{acc}.sv").write_text(str(version))
+                        replace_file(self.cache_dir / f"{acc}.sv", str(version))
                         self._versions[acc] = version
                     self._mem[acc] = seq
                     stats["written"] += 1
@@ -493,10 +494,10 @@ class SequenceCache:
         else:
             data = self._fetch_json(acc)
             seq = self._record_sequence(acc, data)
-            seq_path.write_text(seq)
+            replace_file(seq_path, seq)
             version = data.get("entryAudit", {}).get("sequenceVersion")
             if version is not None:
-                (self.cache_dir / f"{acc}.sv").write_text(str(version))
+                replace_file(self.cache_dir / f"{acc}.sv", str(version))
                 self._versions[acc] = version
         self._mem[acc] = seq
         return seq
@@ -522,7 +523,7 @@ class SequenceCache:
             version = data.get("entryAudit", {}).get("sequenceVersion")
             if version is None:
                 return None
-            ver_path.write_text(str(version))
+            replace_file(ver_path, str(version))
         self._versions[acc] = version
         return version
 
