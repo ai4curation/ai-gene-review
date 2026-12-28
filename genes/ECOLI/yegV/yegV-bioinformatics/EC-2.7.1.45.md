@@ -2,6 +2,8 @@
 
 Source: https://enzyme.expasy.org/EC/2.7.1.45.txt
 
+Retrieved 2026-12-27.
+
 ```text
 ID   2.7.1.45
 DE   2-dehydro-3-deoxygluconokinase.
