@@ -28,4 +28,21 @@ Toxoplasma gondii strain RH enoyl-CoA reductase mRNA, partial cds
 
 ## RH and ME49 protein records
 
-The deposited RH translation [AEX26875.1](https://www.ncbi.nlm.nih.gov/protein/AEX26875.1) is 298 residues long. UniProtKB S8F509 version 41 is 347 residues long. The global alignment pairs 283 residues, of which 202 are identical. This comparison uses the first optimal Biopython PairwiseAligner global alignment, BLOSUM62, gap-open score −10 and gap-extension score −0.5. The locus correspondence rests on the paper's table and the ME49 aliases. The sequence comparison qualifies transfer of the RH result to the full ME49 model.
+The deposited RH translation [AEX26875.1](https://www.ncbi.nlm.nih.gov/protein/AEX26875.1) is 298 residues long. UniProtKB S8F509 version 41 is 347 residues long. The global alignment pairs 283 residues, of which 202 are identical. This comparison uses the first optimal Biopython PairwiseAligner global alignment, BLOSUM62, gap-open score −10 and gap-extension score −0.5.
+
+### Distribution of the differences
+
+| RH residues | ME49 residues | Paired residues | Identical | Mismatched |
+| --- | --- | ---: | ---: | ---: |
+| 1–119 | 1–168 | 104 | 25 | 79 |
+| 120–298 | 169–347 | 179 | 177 | 2 |
+
+All alignment gaps fall in the first region (15 unpaired RH residues and 64 unpaired ME49 residues). The final 177 residues match without a substitution or gap. The [alignment script](align_tgecr.py) reproduces the counts with Biopython 1.85 and checks that the archived UniProt sequence matches XP_002369182.1.
+
+The RH transcript has 864 of its 894 bases in six ordered, non-overlapping exact matches of at least 31 nucleotides within the ME49 locus. The corresponding comparison against the predicted ME49 mRNA gives 761 of 894 bases in two blocks. These counts use the annotated interval for [Gene 7896191](https://www.ncbi.nlm.nih.gov/gene/7896191) on [ME49 chromosome V](https://www.ncbi.nlm.nih.gov/nuccore/NC_031472.1) and [RefSeq XM_002369141.1](https://www.ncbi.nlm.nih.gov/nuccore/XM_002369141.1).
+
+The transcript match at the named locus and the uninterrupted C-terminal protein match support TGME49_285240 as the RH locus counterpart. The concentration of protein differences upstream, together with the greater coverage against genomic DNA, suggests an error in the N-terminal ME49 prediction. The partial RH deposit cannot establish the mature ME49 N terminus or distinguish every model difference from strain-specific splicing.
+
+The EC number submitted with the steroid-dehydrogenase name denotes trans-2-enoyl-CoA reductase (NADPH). It agrees with the assigned reaction. Both DE lines have the same submitter provenance. [ENZYME entry for EC 1.3.1.38](https://enzyme.expasy.org/EC/1.3.1.38)
+
+The [ME49 elongase records](../fatty_acid_elongation_cycle-toxoplasma-records.md) document the condensation-step identifiers.
