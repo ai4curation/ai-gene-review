@@ -34,6 +34,24 @@ def test_scoped_steps_skip_their_tests_only_when_the_suite_runs_them():
     assert not {"-k", "-m", "--ignore", "--deselect"} & set(pytest_recipe)
 
 
+def test_panther_trees_are_restored_before_use_and_saved_when_they_change():
+    """A key that does not follow the contents freezes the cache at its first save."""
+    workflow = yaml.safe_load((ROOT / ".github/workflows/main.yaml").read_text())
+    steps = workflow["jobs"]["test"]["steps"]
+    names = [s.get("name") for s in steps]
+    restore, save = (
+        next(s for s in steps if s.get("name") == name)
+        for name in ("Cache PANTHER family trees", "Save PANTHER family trees")
+    )
+    for user in ("Validate modules (scoped)", "Validate family reviews (scoped)"):
+        assert names.index(restore["name"]) < names.index(user) < names.index(save["name"])
+    prefix = "panther-trees-${{ runner.os }}-"
+    contents = "hashFiles('.cache/panther_trees/**/*.json.gz')"
+    assert restore["with"]["restore-keys"].strip() == prefix
+    assert save["with"]["key"] == prefix + "${{ " + contents + " }}"
+    assert "cache-matched-key" in save["if"] and contents in save["if"]
+
+
 def test_queue_runs_required_check_without_cancelling_other_groups():
     workflow = yaml.safe_load((ROOT / ".github/workflows/main.yaml").read_text())
     assert "merge_group" in workflow.get("on", workflow.get(True))
