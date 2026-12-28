@@ -1,4 +1,4 @@
-"""Print the RCSB entry, SIFTS chain mapping and ligand records for Candida Uap1."""
+"""Print the RCSB entry, SIFTS chain mapping and ligand records for fungal Uap1 structures."""
 
 import csv
 import json
@@ -41,7 +41,11 @@ def structure_record(pdb_id, ligand_entity):
 
 
 if __name__ == "__main__":
-    records = [structure_record("2YQH", "2"), structure_record("2YQJ", "4")]
+    records = [
+        structure_record("2YQH", "2"),
+        structure_record("2YQJ", "4"),
+        structure_record("6TN3", "3"),
+    ]
     writer = csv.DictWriter(sys.stdout, fieldnames=records[0], delimiter="\t", lineterminator="\n")
     writer.writeheader()
     writer.writerows(records)
