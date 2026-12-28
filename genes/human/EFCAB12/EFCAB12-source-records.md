@@ -47,3 +47,19 @@ HPA057532 U2OS 0.1 Nucleoplasm
 ## Domain matches in the canonical human sequence
 
 In Q6NXP0, IPR011992 spans residues 194–265 and PF28620 (EFCAB12_C, IPR063423) spans residues 350–444. [EF-hand domain pair](https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR011992/protein/uniprot/Q6NXP0/) · [EFCAB12_C](https://www.ebi.ac.uk/interpro/api/entry/pfam/PF28620/protein/uniprot/Q6NXP0/)
+
+## Primary supplementary tables
+
+PMID:25416956, Table S2G, worksheet `2G`, row 1757, columns A–E. [Original workbook](https://ftp.ebi.ac.uk/pub/databases/biostudies/S-EPMC/588/S-EPMC4266588/Files/NIHMS640363-supplement-10.xlsx). SHA-256 `0a7157f64a1dd4006f3f0081b9c6c82f793985065cad98049a09454a27bc840c`.
+
+```
+entrez_gene_ida | entrez_gene_idb | gene_symbol_a | gene_symbol_b | screens_found
+2275 | 90288 | FHL3 | EFCAB12 | 1
+```
+
+PMID:30021884, Supplemental Table S2, worksheet `TX100_Sol+Insol_Inter-links`, row 4432. Columns N, R, S, T, X and Y are transcribed in workbook order below. Column A identifies the U2OS insoluble fraction, and column H gives scan 23546. The semicolons in the partner fields are present in the workbook. [Original workbook](https://ftp.ebi.ac.uk/pub/databases/biostudies/S-EPMC/682/S-EPMC6166682/Files/138901_1_supp_169845_pc0m81.xlsx). SHA-256 `f9fcdf01ca35cde09dd624971ad640e731ea8ed33ac87014cbd5ebb0dc7a1b07`.
+
+```
+Sequence A | Uniprot IDs A | Positions A | Sequence B | Uniprot IDs B | Positions B
+TPKKSK | Q6NXP0 | 471 | ASGPPVSELITKAVAASK | P16403;P10412;P16402 | 45;45;46
+```
