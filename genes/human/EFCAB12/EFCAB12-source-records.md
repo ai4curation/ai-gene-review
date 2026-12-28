@@ -43,3 +43,7 @@ HPA057532 A-549 0.3 Nucleoplasm Midbody ring Yes Intensity
 HPA057532 Hep-G2 0.9 Nucleoplasm
 
 HPA057532 U2OS 0.1 Nucleoplasm
+
+## Domain matches in the canonical human sequence
+
+In Q6NXP0, IPR011992 spans residues 194–265 and PF28620 (EFCAB12_C, IPR063423) spans residues 350–444. [EF-hand domain pair](https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR011992/protein/uniprot/Q6NXP0/) · [EFCAB12_C](https://www.ebi.ac.uk/interpro/api/entry/pfam/PF28620/protein/uniprot/Q6NXP0/)
