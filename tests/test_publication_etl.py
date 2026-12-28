@@ -2,6 +2,7 @@
 
 import re
 import tempfile
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 import pytest
@@ -9,6 +10,7 @@ import yaml
 
 from ai_gene_review.etl.publication import (
     Publication,
+    body_texts,
     cache_publication,
     extract_pmid,
     extract_pmids_from_yaml,
@@ -239,3 +241,19 @@ def test_cache_publication_invalid_pmid():
         # No file should be created
         expected_file = output_dir / f"PMID_{pmid}.md"
         assert not expected_file.exists()
+
+
+def test_body_texts_keep_table_cells_and_blocks_apart():
+    """A quote taken from a fetched table must be able to start and end on a word."""
+    body = ET.fromstring(
+        "<body><sec><title>Results</title><p>Matrix proteins are in <xref>Table 1</xref>.</p>"
+        "<table-wrap><label>Table 1</label><caption><p>ECM proteins</p></caption><table>"
+        "<tr><th>Gene</th><th>Name</th></tr><tr><td>COL6A1</td><td>Collagen, type VI, <italic>α</italic>1</td></tr>"
+        "</table></table-wrap></sec><sec><title>Funding</title><p>Funding came from a grant.</p></sec></body>"
+    )
+    section, *rest = body_texts(body)
+    assert section == (
+        "Results Matrix proteins are in Table 1. Table 1 ECM proteins Gene | Name |\n"
+        "COL6A1 | Collagen, type VI, α1 |"
+    )
+    assert rest == ["Matrix proteins are in Table 1.", "ECM proteins"]
