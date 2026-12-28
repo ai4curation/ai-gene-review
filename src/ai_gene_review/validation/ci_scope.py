@@ -60,6 +60,14 @@ FULL_RUN_PATTERNS = (
     "interpro/panther/panther-members-overrides.tsv",
 )
 
+#: The quote baselines. All are empty and about to be deleted, so a change to one
+#: revalidates nothing.
+QUOTE_BASELINES = (
+    "conf/local_quote_baseline.yaml",
+    "conf/lrv_upgrade_baseline.yaml",
+    "conf/quote_check_baseline.yaml",
+)
+
 FAMILY_DIR_RE = re.compile(r"^interpro/panther/(PTHR\d+)/")
 PFAM_DIR_RE = re.compile(r"^interpro/pfam/(PF\d+)/")
 GENE_SOURCE_RE = re.compile(r"^genes/[^/]+/[^/]+/[^/]+-(ai-review\.yaml|uniprot\.txt)$")
@@ -79,8 +87,14 @@ def needs_full_run(paths: Iterable[str]) -> bool:
     True
     >>> needs_full_run(["interpro/panther/panther.obo"])
     True
+    >>> needs_full_run(["conf/oak_config.yaml"]), needs_full_run(QUOTE_BASELINES)
+    (True, False)
     """
-    return any(fnmatchcase(path, pattern) for path in paths for pattern in FULL_RUN_PATTERNS)
+    return any(
+        fnmatchcase(path, pattern)
+        for path in paths if path not in QUOTE_BASELINES
+        for pattern in FULL_RUN_PATTERNS
+    )
 
 
 def changed_paths(changes: Iterable[SourceChange]) -> list[str]:
