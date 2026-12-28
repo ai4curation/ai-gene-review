@@ -156,6 +156,9 @@ narrowed or retired, an unexempted ACCEPT/REMOVE pair is reported by both.
   conflicts. The directional `acts_upstream_of_*_effect` variants carry up to
   `acts_upstream_of`/`acts_upstream_of_or_within`; `enables` does not carry to
   `contributes_to`, which GO reserves for activity performed only as part of a complex.
+- That comparison still uses the `acts_upstream_of*` qualifiers, which reviewers are told to
+  ignore (CLAUDE.md). A specific `acts_upstream_of_or_within` row beside a general
+  `involved_in` row is therefore never compared, so a real conflict there goes unreported.
 - Same-term rules do not look at qualifiers yet, so `ACCEPT located_in X` beside
   `REMOVE is_active_in X` is still reported.
 - `action_2` of the REMOVE-on-ancestor rule leaves out MODIFY: a MODIFY row's own term
