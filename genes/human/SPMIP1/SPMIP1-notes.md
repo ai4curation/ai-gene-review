@@ -28,6 +28,6 @@
 
 - Propose 3 `NEW` `ISS` annotations aligned with `PANTHER:PTHR35826` (`SUBFAMILY_ONLY` on `PANTHER:PTHR35826:SF2`):
   - `GO:0008017` (`microtubule binding`, `enables`, `ISS` from `UniProtKB:B9EJX3` and `UniProtKB:G3X8G1`)
-  - `GO:0005879` (`axonemal microtubule`, `located_in`, `ISS` from `UniProtKB:B9EJX3` and `UniProtKB:G3X8G1`; note `GO:0160112` `axonemal B tubule inner sheath` is avoided due to its upstream GO parentage defect `part_of GO:0097649 A axonemal microtubule`)
+  - `GO:0160112` (`axonemal B tubule inner sheath`, `located_in`, `ISS` from `UniProtKB:B9EJX3` and `UniProtKB:G3X8G1`; used consistently with corpus `PDB:9V10` sperm B-tubule MIP reviews such as `CIMIP4`, while its upstream GO `BFO:0000050 GO:0097649` parentage bug is reported in `proposed_ontology_changes` on `mouse/Spmip1`)
   - `GO:0036126` (`sperm flagellum`, `located_in`, `ISS` from `UniProtKB:B9EJX3` and `UniProtKB:G3X8G1`)
 - Record `BP_DARK` `BIOLOGY` knowledge gap for the unresolved physiological contribution of `SPMIP1` to sperm flagellar mechanics and fertility.
