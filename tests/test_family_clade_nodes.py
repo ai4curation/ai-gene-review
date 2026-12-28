@@ -11,7 +11,8 @@ from pathlib import Path
 
 import pytest
 import yaml
-from types import SimpleNamespace
+
+from ai_gene_review.validation.module_validator import PaintAnnotationRow
 
 from ai_gene_review.etl.panther_release import (
     DEFAULT_DB,
@@ -124,8 +125,20 @@ def test_node_in_own_paint_slice_but_other_tree_is_unresolved() -> None:
     another family's slice for the same node do not count, so a node with no row in this
     family's own slice still fails.
     """
-    own = SimpleNamespace(family="PTHR1")
-    other = SimpleNamespace(family="PTHR2")
+
+    def row(family: str) -> PaintAnnotationRow:
+        return PaintAnnotationRow(
+            family=family,
+            node_curie="PANTHER:PTN999",
+            go_id="GO:0000001",
+            aspect="F",
+            evidence="IBD",
+            negated=False,
+            seeds="",
+            source_path=Path("x.tsv"),
+        )
+
+    own, other = row("PTHR1"), row("PTHR2")
     locate = lambda ptn: ("PTHR2", "AN3")  # noqa: E731
     [attested] = check_clade_nodes(
         _review("SF1", "PTN999"),
@@ -134,8 +147,8 @@ def test_node_in_own_paint_slice_but_other_tree_is_unresolved() -> None:
         paint_index={"PANTHER:PTN999": [own, own, other]},
     )
     assert attested.outcome is Outcome.UNRESOLVED
-    assert "2 row(s) in the PTHR1 PAINT slice" in attested.message
-    assert "sits in PTHR2" in attested.message
+    assert "cited by 2 row(s) in the PTHR1 PAINT slice" in attested.message
+    assert "files it under PTHR2" in attested.message
     [unattested] = check_clade_nodes(
         _review("SF1", "PTN999"),
         _tree(),

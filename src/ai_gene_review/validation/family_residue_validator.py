@@ -71,6 +71,7 @@ from ai_gene_review.etl.panther_families import (
 if TYPE_CHECKING:
     from ai_gene_review.etl.panther_families import MemberIndexGaps
     from ai_gene_review.etl.panther_release import FamilyTree, PantherRelease
+    from ai_gene_review.validation.module_validator import PaintAnnotationRow
 
 _YAML_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
 UNIPROT_JSON = "https://rest.uniprot.org/uniprotkb/{acc}.json"
@@ -1448,7 +1449,7 @@ def check_clade_nodes(
     review: dict,
     tree: "FamilyTree | None",
     locate: Callable[[str], tuple[str, str] | None] | None = None,
-    paint_index: Mapping[str, list[Any]] | None = None,
+    paint_index: Mapping[str, list[PaintAnnotationRow]] | None = None,
 ) -> list[ResidueCheck]:
     """Check that each subfamily's ``clade_node_id`` is that subfamily's clade root.
 
@@ -1512,14 +1513,21 @@ def check_clade_nodes(
             elsewhere = f"; it sits in {where[0]}" if where else ""
             paint_rows = [
                 row for row in (paint_index or {}).get(f"PANTHER:{ptn}", [])
-                if str(getattr(row, "family", "")).removeprefix("PANTHER:") == tree.family
+                if row.family.removeprefix("PANTHER:") == tree.family
             ]
             if paint_rows:
+                # The slice's family column is this project's join (PANTHER's node-family
+                # table, or a member's leaf GAF), so the rows show the node is cited for
+                # this family, not that PANTHER assigns it here.
+                where_note = (
+                    f"; the release tree files it under {where[0]}" if where
+                    else "; no tree in this release holds it (an older-release node?)"
+                )
                 results.append(result(
                     entry, Outcome.UNRESOLVED,
-                    f"{node_id} has {len(paint_rows)} row(s) in the {tree.family} PAINT slice "
-                    f"but is not a node of the {tree.family} release tree{elsewhere}; "
-                    "PAINT and the release tree disagree on the node's family",
+                    f"{node_id} is cited by {len(paint_rows)} row(s) in the {tree.family} "
+                    f"PAINT slice but is not a node of the {tree.family} release tree"
+                    f"{where_note}",
                 ))
             else:
                 results.append(result(
