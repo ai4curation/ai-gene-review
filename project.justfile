@@ -3616,21 +3616,21 @@ validate-history file:
 [group('QC')]
 validate-history-all:
     #!/usr/bin/env bash
-    set -e
+    set -euo pipefail
     if [[ ! -d "{{history_dir}}" ]]; then
         echo "No history directory found."
         exit 0
     fi
-    files=()
-    while IFS= read -r -d '' f; do
-        files+=("$f")
-    done < <(find "{{history_dir}}" -type f -name '*.yaml' -print0 | sort -z)
-    if [ ${#files[@]} -eq 0 ]; then
+    count=$(find "{{history_dir}}" -type f -name '*.yaml' | wc -l | tr -d '[:space:]')
+    if [ "$count" -eq 0 ]; then
         echo "No history YAML files found in {{history_dir}}."
         exit 0
     fi
-    printf 'Validating %s history record(s).\n' "${#files[@]}"
-    uv run python -m ai_gene_review.validation.schema_batch --schema "{{history_schema_path}}" --target-class HistoryRecord "${files[@]}"
+    printf 'Validating %s history record(s).\n' "$count"
+    # In batches: records only accumulate, and one command line holding all of
+    # them outgrows the OS argument limit. xargs exits nonzero if any batch fails.
+    find "{{history_dir}}" -type f -name '*.yaml' -print0 | sort -z \
+        | xargs -0 -n 5000 uv run python -m ai_gene_review.validation.schema_batch --schema "{{history_schema_path}}" --target-class HistoryRecord
 
 # Retrospectively backfill history records from PR metadata (needs `gh`).
 # Prefer --state merged: an open PR's new targets are not on this checkout,
