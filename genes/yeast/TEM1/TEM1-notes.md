@@ -105,22 +105,21 @@ local cache and are therefore not cited in `supported_by`.
 | GO:0005816 spindle pole body | IBA, IDA, IEA | ACCEPT | site of action |
 | GO:0005515 protein binding (Cdc15, PMID:12628189) | IPI | MODIFY -> GO:0003925 G protein activity | effector engagement is the defining function |
 | GO:0005515 protein binding (Cdc15/Bfa1 HT screen; Amn1; Bub2; Bfa1) | IPI x5 | REMOVE | uninformative; GAP/inhibitor relationships belong on the partner |
-| GO:0023056 positive regulation of signaling | IDA | MODIFY -> GO:0007264 small GTPase-mediated signal transduction | Tem1 *is* the relaying GTPase, not an external regulator; term too general |
+| GO:0023056 positive regulation of signaling | IDA | MODIFY to GO:1902542 and GO:0031536 | Cdc15 recruitment at the spindle poles supports timely mitotic exit |
 | GO:0031536 positive regulation of exit from mitosis | IMP | ACCEPT | core |
 | GO:0031578 mitotic spindle orientation checkpoint signaling | IMP | ACCEPT | Tem1's GAP-stimulated hydrolysis executes the checkpoint output |
-| GO:0035556 intracellular signal transduction | IEA | ACCEPT | broad parent |
+| GO:0035556 intracellular signal transduction | IEA | TOO_GENERAL | GO:0031578 spindle orientation checkpoint signaling entails it |
 | GO:0040001 establishment of mitotic spindle localization | IMP | KEEP_AS_NON_CORE | indirect via MEN/Kar9; abstract-only, defer to curator |
-| GO:0090068 positive regulation of cell cycle process | IEA | ACCEPT | broad parent |
+| GO:0090068 positive regulation of cell cycle process | IEA | TOO_GENERAL | GO:0031536 and GO:0140281 entail it |
 | GO:0140281 positive regulation of mitotic division septum assembly | IBA | KEEP_AS_NON_CORE | Spg1/SIN-derived; true for MEN output but several steps downstream |
 | GO:1902542 regulation of protein localization to mitotic SPB | IMP | ACCEPT | Cdc15 recruitment = mechanism |
 | GO:1904750 negative regulation of protein localization to nucleolus | IMP | ACCEPT | Cdc14 release; regulation term admits indirect action |
 
 - Comparator checks: GO:0140281 sits under GO:0032467 positive regulation of cytokinesis;
   budding-yeast genes DBF20, MNN10, BNI4, SHS1 are annotated to GO:0000917 division septum
-  assembly, so the term is in use for *S. cerevisiae*. GO:0003925 and GO:0007264 verified in
-  QuickGO (not obsolete, unrestricted usage).
-- No NEW terms proposed. The MEN-initiating function is fully covered by the accepted/modified
-  rows; a `positive regulation of cytokinesis` annotation would duplicate the IBA already kept.
+  assembly, so the term is in use for *S. cerevisiae*.
+- The retained septum-assembly IBA already covers the cytokinesis output. See the December review
+  below for the representation of the MEN itself.
 - GO-CAM index: no production GO-CAM contains TEM1 (checked `gocams/index.tsv`).
 - Module `metaphase_anaphase_transition_and_mitotic_exit.yaml` types Tem1 as GO:0003924 with
   process GO:0007096; the core_functions here are consistent (GO:0003924; GO:0031536 is the
@@ -148,3 +147,26 @@ local cache and are therefore not cited in `supported_by`.
   and mitotic exit network literature. The search turned up Zhou et al. 2024 PNAS as
   the newest mechanistic Tem1 study already synthesized in the existing deep-research
   report; no newer peer-reviewed S. cerevisiae TEM1 paper changes the GO decisions.
+
+## 2026-12-19 mitotic exit network review
+
+Figure 4 shows that Tem1 is required for Cdc15 recruitment to both mitotic spindle pole bodies.
+The authors place this step at the start of the mitotic exit network and link recruitment of
+downstream kinases to timely mitotic exit. The two replacement processes on the SGD IDA preserve
+the measured localization step and its cell-cycle outcome. Figure 6D compares exit timing in one-pole and two-pole cells. The delay measured there is a
+spindle-pole-number phenotype. The Tem1 GTPase and downstream Cdc14 release are also represented in the budding-yeast MEN module. [Campbell et al., Figure 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC7185974/#F4) · [Mitotic exit module](../../../modules/metaphase_anaphase_transition_and_mitotic_exit.yaml)
+
+QuickGO checks on 2026-12-19:
+
+- GO:0003925 (G protein activity), the proposed replacement on the Cdc15 binding row, is current
+  and has unrestricted usage. [QuickGO term record](https://www.ebi.ac.uk/QuickGO/term/GO:0003925)
+- The `is_a`/`part_of` ancestry includes GO:0031578 → GO:0000075 → GO:0035556. Both GO:0031536
+  and GO:0140281 have GO:0090068 as an ancestor. These paths support the two broad ARBA judgments.
+  [Checkpoint ancestors](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0031578/ancestors?relations=is_a,part_of) · [Cell-cycle ancestors](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0031536,GO:0140281/ancestors?relations=is_a,part_of)
+
+Searching QuickGO for “mitotic exit network” and “MEN signaling” found GO:0160065, a
+cellular component for the SIN/MEN signaling complex. The search returned no BP naming the
+budding-yeast MEN. For this gene the two BP annotations record the experimentally supported
+recruitment step and mitotic-exit outcome, and the module records how Tem1 acts within the named
+pathway. Together these capture the evidence on Tem1 without a new BP term request.
+[GO:0160065](https://www.ebi.ac.uk/QuickGO/term/GO:0160065) · [Mitotic exit module](../../../modules/metaphase_anaphase_transition_and_mitotic_exit.yaml)

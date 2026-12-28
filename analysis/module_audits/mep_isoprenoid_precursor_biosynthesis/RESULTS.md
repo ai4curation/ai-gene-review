@@ -119,3 +119,63 @@ members, so `just fetch-panther-family` writes no member list and
 | PTN000764789 | yes | INTERNAL | SPECIATION | Eubacteria | 29 | PTHR30426:SF0 (29) | GO:0005829,GO:0051745,GO:0019288 |
 
 - target P62623 (ispH, Escherichia coli, PTHR30426:SF0): annotated ancestors PTN000764789
+
+## Plasmodium DXS evidence, 2026-12-19
+
+### PANTHER tree and UniProt classification
+
+The [PANTHER 19.0 release archive](https://data.pantherdb.org/ftp/downloads/TreeGrafter/PANTHER19.0_data.tar.gz)
+has 207 leaves for PTHR43322. Looking up both accessions in the indexed release
+returned one row. A5K817 is absent from this tree.
+
+```sql
+SELECT l.accession, n.ptn, n.subfamily
+FROM leaf AS l JOIN node AS n USING (family, an)
+WHERE l.family = 'PTHR43322' AND l.accession IN ('Q8IDW0', 'A5K817');
+```
+
+```text
+Q8IDW0  PTN000907751  PTHR43322:SF5
+```
+
+The live [treeinfo response](https://pantherdb.org/services/oai/pantherdb/treeinfo?family=PTHR43322)
+returned 162 leaves on this date. To reproduce the accession check, run
+`python3 -I paint_node_placement.py PTHR43322 --targets Q8IDW0 A5K817`.
+Its single target line is reproduced below. The historical seven-family table
+above retains the release 19 counts.
+
+- target Q8IDW0 (PF3D7_1337200, Plasmodium falciparum, PTHR43322:SF5): annotated ancestors PTN000179225
+
+[UniProtKB A5K817](https://rest.uniprot.org/uniprotkb/A5K817.txt), entry version 90, assigns Sal-1 DXS to SF5.
+The flat-file gene name and PANTHER cross-reference read:
+
+```text
+GN   ORFNames=PVX_082790 {ECO:0000313|EMBL:EDL44431.1};
+DR   PANTHER; PTHR43322:SF5; 1-DEOXY-D-XYLULOSE-5-PHOSPHATE SYNTHASE, CHLOROPLASTIC; 1.
+```
+
+### QuickGO export for 3D7 DXS
+
+The [exact-term QuickGO TSV query](https://www.ebi.ac.uk/QuickGO/services/annotation/downloadSearch?geneProductId=UniProtKB%3AQ8IDW0&goId=GO%3A0016744&goUsage=exact) for Q8IDW0 and GO:0016744
+returned these two rows (selected columns). The GO_Central IBA names the
+annotated root in WITH/FROM. UniProt assigned the other row using ARBA.
+
+```tsv
+GENE PRODUCT ID	GO TERM	GO EVIDENCE CODE	REFERENCE	WITH/FROM
+Q8IDW0	GO:0016744	IBA	GO_REF:0000033	AGI_LocusCode:AT4G15560|PANTHER:PTN000179225|UniProtKB:P77488|UniProtKB:P9WNS3
+Q8IDW0	GO:0016744	IEA	GO_REF:0000117	ARBA:ARBA00027716
+```
+
+### Deposited ligands and protein chains in 8R2H
+
+[RCSB PDB 8R2H](https://www.rcsb.org/structure/8R2H) reports 2.42 Å resolution. Selected fields from the
+[PDBe ligand records](https://www.ebi.ac.uk/pdbe/api/pdb/entry/ligand_monomers/8r2h)
+and [SIFTS UniProt mappings](https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/8r2h)
+identify the ligands and their author chains independently of the paper abstract.
+
+| Author chain | UniProt accession | Ligand (label asym ID) | Ligand (label asym ID) |
+|---|---|---|---|
+| A | Q8IDW0 | MG (C) | TPP (D) |
+| B | Q8IDW0 | MG (E) | TPP (F) |
+
+MG denotes MAGNESIUM ION and TPP denotes THIAMINE DIPHOSPHATE in the deposition.

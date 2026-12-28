@@ -28,6 +28,8 @@ mouse stomach"].
 - `GO:0016151 nickel cation binding`: ACCEPT - cofactor binding integral to catalysis
   (carbamylated Lys219 bridges the two nickels; UniProt PTM line with
   ECO:0000269|PubMed:11373617).
+- 2026-12-13: UreB ligands are the Klebsiella set plus two: His136, His138,
+  Lys219, His248, His274, Asp362, and catalytic His221, Asp223, His322, Arg338.
 - `GO:0016787` and `GO:0016810`: TOO_GENERAL - ancestors of the accepted urease activity.
 - Two bare `GO:0005515` rows (partner UreA): REMOVE per the protein-binding policy; the
   association is recorded as `GO:0035550` membership instead.

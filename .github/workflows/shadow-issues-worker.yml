@@ -12,8 +12,6 @@ name: Shadow Issues Worker
 # separate shadow-issues-rater workflow, on a different model.
 
 on:  # yamllint disable-line rule:truthy
-  schedule:
-    - cron: "0 10 * * *"  # daily 10:00 UTC
   workflow_dispatch:
     inputs:
       dry_run:
@@ -301,10 +299,58 @@ jobs:
           # expires an hour after it was minted and takes precedence over the
           # credential helper. Reset it so the push goes through the helper,
           # which reads this step's fresh GH_TOKEN.
-          git remote set-url origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git remote set-url origin "${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}.git"
           git push origin "HEAD:refs/heads/$branch"
           gh pr create --base main --head "$branch" \
             --title "$(head -n1 "$PR_DIR/title.txt")" --body-file "$PR_DIR/body.md"
+
+      # A failed run loses its work with the runner: the shadow branch was never
+      # pushed. Save it as an artifact. To recover, download the artifact and, in
+      # a full (not shallow) clone, run
+      #   git fetch origin main
+      #   git fetch branch.bundle 'refs/heads/shadow/*:refs/heads/shadow/*'
+      #   git log --format=%B origin/main..shadow/<name> > commit-messages.txt
+      #   just check-upstream-refs title.txt body.md commit-messages.txt
+      # A guard failure is one way the publish step fails, so never skip that
+      # check. Then push the branch and open the PR from title.txt and body.md.
+      - name: Bundle unpublished work
+        id: bundle
+        if: ${{ failure() && !inputs.dry_run }}
+        env:
+          PR_DIR: ${{ runner.temp }}/shadow-pr
+        run: |
+          set -euo pipefail
+          branch="$(git branch --show-current)"
+          case "$branch" in
+            shadow/*) ;;
+            *) echo "No shadow/* branch checked out; nothing to save."; exit 0 ;;
+          esac
+          # Fail safe: without origin/main, bundle the whole branch.
+          range="$branch"
+          if git rev-parse --verify -q origin/main >/dev/null; then
+            if [ -z "$(git log --oneline "origin/main..$branch")" ]; then
+              echo "Branch $branch has no commits beyond main; nothing to save."; exit 0
+            fi
+            range="origin/main..$branch"
+          else
+            echo "::warning::origin/main not found; bundling all of $branch"
+          fi
+          mkdir -p "$PR_DIR"
+          git bundle create "$PR_DIR/branch.bundle" "$range"
+          echo "branch=$branch" >> "$GITHUB_OUTPUT"
+          {
+            echo "### Unpublished work saved"
+            echo "Branch \`$branch\` was not pushed. Download the \`unpublished-shadow-branch\`"
+            echo "artifact and follow the recovery steps in the workflow file."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload unpublished work
+        if: ${{ failure() && steps.bundle.outputs.branch != '' }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: unpublished-shadow-branch
+          path: ${{ runner.temp }}/shadow-pr/
+          retention-days: 14
 
       - name: Write step summary
         # Not `always()`: with cancel-in-progress a superseded run writes no

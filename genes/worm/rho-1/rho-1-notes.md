@@ -22,7 +22,7 @@
 - GO:0005829 cytosol is_active_in (IBA): worm RHO-1 is mostly membrane/cytoskeleton
   associated [PMID:7798239]; signalling occurs at the plasma membrane/cortex. Marked as
   over-annotated.
-- GO:0007165 signal transduction (IBA) refined to GO:0007266 Rho protein signal transduction.
+- GO:0007165 signal transduction (IBA): see the December 19 review below.
 - No NEW rows: phenotype data (elongation, P-cell migration, polarity) do not on their own
   pass the NEW bar; existing rows already cover the core.
 - Update: the IBA GO:0019901 row was also MODIFIED to GO:0019900 kinase binding for claim
@@ -36,3 +36,15 @@ GO:0032794 GTPase activating protein binding (IPI, RHGF-2) changed from REMOVE t
 ## 2026-10-28 PR review fix: GO:0032794 source defect
 
 The source_defects entry on the GO:0032794 GTPase activating protein binding row (IPI, PMID:22363657) now has requested_change CHECK instead of DELETE_ROW, matching the row's MODIFY to the proposed NTR guanyl-nucleotide exchange factor binding. Its explanation now says the binding is real and the row should be repointed once the pending GEF-binding term exists, not deleted.
+
+## 2026-12-19 small-GTPase review
+
+PAINT places signal transduction (GO:0007165) at the PTHR24072 family root. Its loss on
+PTN000633534 affects a different branch from RHO-1. The IBA is retained as non-core context for the conserved
+molecular switch. The family-level Rho signaling replacement and core process have been withdrawn.
+[Gene tree and seed placement](rho-1-phylo.yaml) · [Family PAINT assertions](../../../interpro/panther/PTHR24072/PTHR24072-paint.tsv)
+
+In the early embryo, asymmetric RHO-1 drives actomyosin flow that moves PAR proteins to
+the anterior cortex. In motor neurons, DGK-1 binding links active RHO-1 to DAG accumulation
+and acetylcholine release. The review records these findings on the cytoskeletal and secretion
+rows alongside RHO-1's switch activity. [Motegi and Sugimoto](https://doi.org/10.1038/ncb1459) · [McMullan et al.](https://pubmed.ncbi.nlm.nih.gov/16391233/)

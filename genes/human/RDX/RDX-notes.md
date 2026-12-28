@@ -21,3 +21,9 @@
 - Marked RNA binding, the E-cadherin HDA cadherin-binding row, barbed-end actin filament capping, and the MYADM endothelial-barrier/gene-expression rows as likely over-annotations.
 - Treated the extracellular-region colostrum hit as too general relative to the kept extracellular-exosome rows.
 - Left several rodent-transfer rows unresolved where the seeded human RDX caches did not contain the source evidence: T-tubule, midbody, Rap signaling, PDGF response, PKA binding, cell tip, thyroid-hormone response, postsynaptic receptor diffusion trapping, and G1/S regulation.
+
+## Rat Rap donor and the human orthology transfer
+
+Both human GO:0032487 rows trace to the rat radixin IMP from Hochbaum et al. Figures 3–5 connect Epac1/PKA scaffolding and Rap1b to BrdU incorporation after TSH stimulation in rat PCCL3 thyroid cells. The PKA-anchoring mutant of mouse radixin failed to rescue the knockdown. The existing non-core human G1/S annotation (GO:1900087) preserves the downstream process and its Rap1b dependence by orthology. The two Rap-family transfers add no distinct process once this mechanism is recorded. The cell-cycle assay supplied TSH and serum. It did not test a response to T3 or T4. [PMID:21047789, “when assessed by BrDU labeling, radixin down-regulation blocked TSH-mediated cell proliferation”](https://pmc.ncbi.nlm.nih.gov/articles/PMC3013045/#F3)
+
+Mouse and human canonical radixin have identical N-terminal FERM sequences over residues 1–318 and share the segment NQEQLAAELAEFTAK around Leu421. Rat Q5PQK5 also retains this segment. This supports transfer of the scaffold interaction, with the thyroid cell context retained in the review. [Human radixin](https://www.uniprot.org/uniprotkb/P35241/entry) · [Mouse radixin](https://www.uniprot.org/uniprotkb/P26043/entry) · [Rat radixin](https://www.uniprot.org/uniprotkb/Q5PQK5/entry)
