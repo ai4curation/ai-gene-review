@@ -1,0 +1,88 @@
+history_version: 1
+target:
+  kind: project
+  slug: GOCAM_MODULE_ALIGNMENT
+  path: projects/GOCAM_MODULE_ALIGNMENT/GOCAM_BATCH_PLAN.md
+session:
+  id: 2026-12-25T164528Z-pr-shepherd-8a91e7
+  timestamp: '2026-12-25T16:45:28Z'
+  actors:
+  - type: ai_agent
+    name: pr-shepherd
+    model: claude-opus-5
+    agent_tool: claude-code
+    reasoning_effort: high
+links:
+  issues: []
+  prs:
+  - https://github.com/ai4curation/ai-gene-review/pull/8912
+  urls: []
+events:
+- type: EDIT
+  outcome: changed
+  summary: Fix two gene-resolution bugs in refresh_gocam_batches.py and refresh the
+    plan
+  details: |
+    Addressed the two blocking findings in the 2026-12-24 re-review of e947d497.
+    Both are bugs in refresh_gocam_batches.py, which is the real deliverable of
+    this PR since it is what every future refresh runs, so both were fixed in the
+    generator and the plan regenerated from it rather than edited by hand.
+
+    1. Bare Protein Ontology ids never matched their gene folder. In resolve_gene,
+    a PR: id with no embedded accession leaves host == gid, and labels is keyed by
+    gene_product from gocams/index.tsv, which holds that same id with the state
+    string as its label -- so the host_label override re-expanded the symbol that
+    the preceding sym.split("/")[0] had just stripped. Verified directly against
+    the data: index.tsv gives PR:000050507 the label "spg1/GTP Spom", so sym came
+    back as "spg1/GTP" rather than "spg1". The override is now guarded by
+    `if host != gid`, i.e. it applies only when the id actually resolved to a
+    different host. clp1 (PR:000027629) and spg1 (PR:000050507) now drop as
+    "reviewed on main by 2026-12-25"; genes/SCHPO/clp1 and genes/SCHPO/spg1 both
+    exist on main, so the drops are correct.
+
+    2. Unmapped species were silently bucketed as "?" and so never tested.
+    SPECIES_DIR.get(sp or "", "?") had no not-found branch, and for non-model
+    organisms the label suffix IS the directory name in this repo (epr BACSU ->
+    genes/BACSU, fliC SALTY -> genes/SALTY). Replaced with a species_dir()
+    helper: model organisms via SPECIES_DIR, NCBITaxon:<id> suffixes to None
+    (they carry no mnemonic and cannot be resolved; None matches no reviewed
+    gene, which retains them exactly as before), everything else to the suffix
+    itself. The generator now also counts and prints the entries it could not
+    resolve, so the residue is visible rather than silent.
+
+    Effect of 2 on today's data: none, as the re-review predicted after checking
+    them by hand -- no mnemonic-species entry is reviewed yet. Confirmed by
+    diffing live entries before and after: of the 27 newly removed entries, none
+    has a non-model species suffix. The 132 entries the run reports as untested
+    are exactly the bare NCBITaxon: forms, matching the re-review's count.
+
+    Regenerated with --ref origin/main at 5b439767, 2026-12-25: 1,481 models and
+    3,144 genes to review, from 1,544 and 3,171. Checked that every per-batch
+    n_models / n_genes_to_review matches its own list, that the header sums match,
+    and that nothing was re-added. The run did not pass --open-pr-files, so the
+    open-PR drops from the 2026-12-19 run are preserved (dropped_since_plan is
+    appended to, never rebuilt) but no new open-PR drops were computed; the page
+    says so, and the documented full refresh command is unchanged.
+
+    GOCAM_BATCH_PLAN.md: the group table is updated to the new numbers, which
+    moved enough to matter -- hedgehog is down to 0 models and 1 gene and nachr to
+    1 model and 0 genes, and t_cell_costim_checkpoint-01 no longer depends on
+    hedgehog. The 2026-12-19 section is left as the historical record of that
+    refresh, with one clause corrected so it no longer claims the table below it
+    is current; a new "Refresh 2026-12-25" section records this run.
+
+    Not fixed, and reported back as a correction rather than guessed at: the
+    re-review expected fixing finding 1 to let the within-batch dedup collapse the
+    duplicate sid4 pair. It does not. Dedup is keyed on the resolved host, and
+    PR:000086274 and PR:000044611 are two distinct bare PR: ids, so they remain
+    two distinct hosts however the symbol resolves; genes/SCHPO/sid4 does not
+    exist on main either, so neither drops. Keying dedup on the review target
+    (species directory plus symbol), which is already what the drop decision uses,
+    would collapse them -- but that changes which entry survives and how ownership
+    is computed, so it is left as an author decision and recorded on the page as a
+    known residue.
+
+    Also not done: suggestion 3 (record the 14 dedup collapses so the counts
+    reconcile without knowing the rule) and suggestion 4 (the earlier record's
+    model: unknown). Suggestion 4 is another session's record and those are
+    append-only, so it is not rewritten here; this record carries its own model.
