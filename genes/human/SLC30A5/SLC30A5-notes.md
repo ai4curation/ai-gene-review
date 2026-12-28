@@ -22,7 +22,7 @@ Manual primary-literature research used the original GOA references, paper full 
 
 [PMID:17349999] “ZnT5 and ZnT6 were exclusively localized at the Golgi complex”
 
-[PMID:21887337] “variant B is retained in the ER”
+[PMID:21887337, Figure 3A(ii)] “GFP fused to the C-terminal region of ZnT5 splice variant B (Figure 1B v) showed co-localization with a Rh-labelled ER Tracker in permeabilized Hela cells, consistent with localization to the endoplasmic reticulum (ER) (Figure 3A ii).” The UniProt isoform 2 ER statement cites this experiment. Native ER residence remains unverified.
 
 [PMID:11937503] “hZTL1 clone was expressed in transiently transfected polarized human intestinal Caco-2 cells at the apical membrane”
 
