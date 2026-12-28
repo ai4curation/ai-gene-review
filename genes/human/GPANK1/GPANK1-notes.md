@@ -16,6 +16,18 @@ The splicing perturbations used RNAi in human HEK293 cells. [DOI:10.64898/2026.0
 
 GPANK1 depletion shifted the direction of exon inclusion. [DOI:10.64898/2026.06.30.735655 (Memet et al., preprint), “Depletion of AGGF1, GPATCH8, GPANK1 or ZGPAT yielded less exon inclusion overall, whereas reduction of SON, DHX15, SUGP1, RBM5, RBM10 and RBM17 led to the reverse trend (Fig. 6b, d).”]
 
-HPA006301 is the only antibody supporting the ER call (Approved) across A-431, U-251MG and U2OS. The conflicting tagged-protein result leaves both native sites unresolved. [Human Protein Atlas](https://www.proteinatlas.org/ENSG00000204438-GPANK1/subcellular).
+HPA006301 is the only antibody supporting the ER call (Approved) across A-431, U-251MG and U2OS. The tagged-protein imaging directly supports nucleoplasmic localization in HEK293. The HPA XML reports only ER for this antibody in each of the three lines. Endogenous GPANK1 localization and the site of DHX15 stimulation remain open. [Human Protein Atlas](https://www.proteinatlas.org/ENSG00000204438-GPANK1/subcellular).
 
 Human exact-term QuickGO queries (taxon 9606, goUsage=exact): NKRF has GO:0001671 by IDA. SAP18 and SRRM4 have GO:0000381 by IMP and IDA respectively. Existing GPANK1 rows cover generic protein binding and predicted nucleic acid binding. There was no GPANK1 match in gocams/index.tsv.
+
+
+Human SART3 and TCERG1 also have IDA annotations to nucleoplasm in the exact-term QuickGO query. Figure 3 supplies the independent GPANK1-specific evidence. [QuickGO annotations](https://www.ebi.ac.uk/QuickGO/annotations?goId=GO%3A0005654&goUsage=exact&geneProductId=Q15020%2CO14776).
+
+UniProtKB O95872 places the G-patch at 255–301 and the SUMO2 crosslink at Lys290 (FT DOMAIN and CROSSLNK). Its effect on DHX15 binding has not been established.
+
+## Reproducing the evidence tables
+
+Run `python GPANK1-extract-evidence.py intact.tab25 hpa.xml` from this directory with the two source downloads below. For each imported protein-binding partner and PMID, the extractor selects a matching IntAct record, preferring validated two-hybrid evidence and breaking ties by assay name and interaction ID. The HPA extract includes every ICC/IF location for each antibody and cell line in the XML.
+
+- [IntAct MITAB](https://www.ebi.ac.uk/Tools/webservices/psicquic/intact/webservices/current/search/query/identifier%3AO95872?format=tab25&firstResult=0&maxResults=10000), SHA-256 `a7a2f3a044d3e9782a7c5138fa204cc38e66a0f40edf19aa1a9b0c722a4769b4`.
+- [Human Protein Atlas XML](https://www.proteinatlas.org/ENSG00000204438.xml), SHA-256 `1d6d8d87ebfa9c58ac1211faa078d6ea369d78d930b359f7700eaa2ac0fbe01d`.
