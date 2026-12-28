@@ -12,3 +12,7 @@ Two other gains need separate biological interpretation.
 - **GO:0043021, ribonucleoprotein complex binding.** The ancestral assertion has two rat seeds, RGD:621774 and RGD:1564744. QuickGO links the Rplp1 (P19944) IPI row to a survey of proteins co-purified with heterogeneous nuclear ribonucleoprotein K. This is evidence of association with K protein in rat material. It does not establish a separate native T. cruzi P1 activity of binding an RNA-containing complex. The parasite assays measured binding to other stalk proteins and EF-2. [Rat proteomics paper](https://pubmed.ncbi.nlm.nih.gov/16518874/) · [Rat GOA record](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=UniProtKB%3AP19944&goId=GO%3A0043021) · [T. cruzi interactions](https://pubmed.ncbi.nlm.nih.gov/16120475/)
 
 Falcon and Perplexity were unavailable. The literature search and sequence and PAINT checks were performed directly using the sources above.
+
+## Elongation factor 2 binding
+
+The pairwise SPR result supports an IPI annotation for P1α. PMID:21360618 reports, “Finally, the TcEF-2 gene was identified, cloned, expressed and refolded. Using SPR analysis we showed that TcEF-2 bound with similar affinity to the four P1/P2 ribosomal P proteins of T. cruzi but with reduced affinity to TcP0.” Q4D3T1 represents the TcEF-2 partner. The two CL Brener UniProt records, Q4D3T1 and Q4D5X0, both name elongation factor 2. The binding result does not identify a particular EF-2 allele.

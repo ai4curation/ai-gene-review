@@ -1,0 +1,11 @@
+# Human PRM3
+
+PMID:8720108, human locus. “Further, we established the nucleotide sequence of the entire human PGC (25 kb in total) and the 3' portion of the rat protamine cluster (PRM2 and TNP2 genes and intergenic region).” HPA reports testis-enriched RNA (80.6 nTPM) without a subcellular IF result. PMID:8521723, rat sequence. “The 410-bp-long cDNA possesses an ORF, coding for a putative 104-amino acid polypeptide with a high content of glutamic acid.” PMID:20944085, comparative analysis. “Another gene in this cluster (designated protamine 3 [PRM3]) encodes a protein that is conserved among mammals but that does not seem to be involved in chromatin condensation.”
+
+PMID:31703166, human sperm protamine proteoforms. “P1 is synthesized as a mature form, whereas P2 components (HP2, HP3, and HP4) arise from the proteolysis of the precursor (pre-P2).” The basic HP3 peptide comes from PRM2. Nuclear evidence reported under that historical name cannot localize the separate PRM3 gene product.
+
+PMID:18256328, mouse phenotype and compartment. “In contrast to PRM1, PRM2, and TNP2, PRM3 is an acidic protein that is localized in the cytoplasm of elongated spermatids and transfected NIH-3T3 cells.” “Sperm from Prm3(-/-) males exhibited reductions in motility, but the fertility of Prm3(-/-) and Prm3(+/+) males was similar in matings of one male and one female.” The native staining and transfected fibroblasts give concordant residence. Neither is an activity assay. The knockout does not distinguish an effect during spermatid maturation from direct participation in flagellar beating.
+
+PMID:43063703, cattle. “This study investigated the relationship between prm2 and prm3 expression at both the mRNA and protein levels and key reproductive parameters in Bali bulls (Bos sondaicus), including fertility status, sperm cryotolerance, and multiple sperm quality traits.” “These findings demonstrate a lack of clear association between prm2 and prm3 expression and reproductive performance in Bali bulls.” Expression versus fertility tests a different question from the mouse knockout.
+
+Europe PMC searches for PRM3, protamine-3 and protamine 3 with human, men or patients returned studies of the gene cluster, P2-derived HP3 and unrelated genes that use Prm3 as a promoter name. No direct human PRM3-specific nuclear or chromosome assay was identified.

@@ -705,7 +705,7 @@ def cross_reference_check(quote: str, path: Path) -> Optional[str]:
     behind it. None otherwise, including when the quote is not located (left to
     the verbatim check) or any part comes from another section.
 
-    >>> rec = PROJECT_ROOT / "genes/METEA/serA/serA-uniprot.txt"
+    >>> rec = PROJECT_ROOT / "tests/data/frozen_repo/genes/METEA/serA/serA-uniprot.txt"
     >>> cross_reference_check("GO:0009070; P:serine family amino acid biosynthetic process", rec)
     'uniprot_quote_dr_go_only'
     >>> cross_reference_check("IPR006139; D-isomer_2_OHA_DH_cat_dom", rec)
