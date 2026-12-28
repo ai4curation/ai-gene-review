@@ -5,6 +5,7 @@ from pathlib import Path
 
 import pytest
 import yaml
+from tests.frozen_repo import FROZEN_REPO
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('regulatory_check', ROOT / 'projects/P_PUTIDA/validate_regulatory_evidence.py')
@@ -19,11 +20,12 @@ def validator():
 
 
 @pytest.fixture
-def case():
-    data = yaml.safe_load((ROOT / 'genes/PSEPK/BenR/BenR-regulatory-evidence.yaml').read_text())
-    review = yaml.safe_load((ROOT / 'genes/PSEPK/BenR/BenR-ai-review.yaml').read_text())
+def case(monkeypatch):
+    data = yaml.safe_load((FROZEN_REPO / 'genes/PSEPK/BenR/BenR-regulatory-evidence.yaml').read_text())
+    review = yaml.safe_load((FROZEN_REPO / 'genes/PSEPK/BenR/BenR-ai-review.yaml').read_text())
     metadata = {'Q88I42': {'Gene Names': 'benR PP_3159', 'Organism (ID)': '160488'},
                 'target': {'Gene Names': 'benA PP_3161', 'Organism (ID)': '160488'}}
+    monkeypatch.setattr(checker, 'ROOT', FROZEN_REPO)
     return data, review, metadata
 
 
@@ -92,9 +94,9 @@ def test_author_manuscript_url_does_not_waive_abstract_quote_check(case, validat
         checker.check_record(data, review, metadata, validator)
 
 
-@pytest.mark.parametrize('gene', ['BenR', 'hexR', 'ptxS', 'cbrB', 'gacA', 'fleQ', 'rpoS', 'hfq', 'ada', 'lexA2'])
-def test_batch_quotes_match_cached_primary_sources(gene):
-    path = ROOT / f'genes/PSEPK/{gene}/{gene}-regulatory-evidence.yaml'
+@pytest.mark.parametrize('path', sorted(ROOT.glob('genes/PSEPK/*/*-regulatory-evidence.yaml')), ids=lambda p: p.parent.name)
+def test_quotes_match_cached_primary_sources(path):
+    """Every committed record must quote its sources verbatim."""
     checker.check_quotes(yaml.safe_load(path.read_text()))
 
 

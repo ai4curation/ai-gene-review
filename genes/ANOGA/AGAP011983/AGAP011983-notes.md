@@ -1,0 +1,21 @@
+# Anopheles gambiae NNRD (AGAP011983, A0A1S4H960)
+
+## Activity and evidence in the mosquito
+
+UniProt assigns A0A1S4H960 to the NnrD/CARKD family. Its predicted ATP-binding regions are residues 193–197 and 214–223. The predicted (6S)-NADPHX contacts are at 109, 162–168 and 224. These HAMAP annotations describe the enzyme's active site. The separate epimerase supplies the S-hydrate that NNRD dehydrates.
+
+On 26 December 2026, Europe PMC returned zero records for `"AGAP011983" OR "A0A1S4H960"`. Restricting the identifiers to titles and abstracts also returned zero. A title/abstract search for *Anopheles gambiae* together with NAXD, NNRD, NADHX, NADPHX or “hydrate dehydratase” returned zero. The mosquito activity and process are inferred from its family placement, electronic reaction assignments and ortholog experiments.
+
+## Two distinct PAINT gains
+
+The Anopheles reference protein is leaf PTN008540254 of PTHR12592:SF0. The path to the eukaryotic activity gain PTN000287549 has 10 steps and no duplications. The plant seed spans the eukaryotic split with the yeast and mammalian donors. PMID:24599492, “Recombinant maize (Zea mays) and Arabidopsis (Arabidopsis thaliana) NAD(P)HX dehydratases (GRMZM5G840928, At5g19150) were able to reconvert (S)-NAD(P)HX to NAD(P)H in an ATP-dependent manner.” PMID:21994945, “We report the molecular identification of the eukaryotic dehydratase that repairs these nucleotides and show that this enzyme (Carkd in mammals, YKL151C in yeast) catalyzes the dehydration of the S form of NADHX and NADPHX, at the expense of ATP, which is converted to ADP.” [Plant study](https://pubmed.ncbi.nlm.nih.gov/24599492/) · [Comparative enzymology](https://pubmed.ncbi.nlm.nih.gov/21994945/)
+
+The repair-process gain PTN000287547 sits at the family root, 12 steps above the mosquito leaf. Its two seeds are rat Naxd and bacterial YjeF. PMID:24611804, “Quantification of the NAD(P)HX dehydratase and epimerase activities in rat tissues, performed after partial purification, indicated that both enzymes are widely distributed, with total activities of ≈3-10 nmol/min per g of tissue.” Nucleotide use differs across the donor branches. PMID:21994945, “Surprisingly, the Escherichia coli homolog, YjeF, a bidomain protein, catalyzes a similar reaction, but using ADP instead of ATP.” The family review retains the ancestral process and limits the ATP-dependent activity to its eukaryotic gain. Both gains already reach the Anopheles leaf. [Rat tissue study](https://pubmed.ncbi.nlm.nih.gov/24611804/) · [Comparative enzymology](https://pubmed.ncbi.nlm.nih.gov/21994945/) · [PTHR12592 family review](../../../interpro/panther/PTHR12592/PTHR12592-review.yaml)
+
+Human complementation supplies independent cellular evidence for repair. PMID:30576410, “Subject fibroblasts showed highly elevated concentrations of the damaged cofactors S-NADHX, R-NADHX and cyclic NADHX. NADHX accumulation was abrogated by lentiviral transduction of subject cells with wild-type NAXD.” [Patient fibroblast study](https://pubmed.ncbi.nlm.nih.gov/30576410/)
+
+## Compartment and annotation scope
+
+The predicted mosquito YjeF domain begins at residue 9. Mammalian localization depends on the expressed form. PMID:24611804, “The Carkd gene encodes proteins with a predicted mitochondrial propeptide (mCARKD), a signal peptide (spCARKD) or neither of them (cCARKD). Confocal microscopy analysis of transfected CHO (Chinese-hamster ovary) cells indicated that cCARKD remains in the cytosol, whereas mCARKD and spCARKD are targeted to the mitochondria and the endoplasmic reticulum respectively.” Localization of the native mosquito enzyme remains open. [Mammalian localization study](https://pubmed.ncbi.nlm.nih.gov/24611804/)
+
+The EC and Rhea source lines map the two reactions to GO:0047453. UniRule UR000375786 still assigns obsolete GO:0046496. On 26 December 2026 QuickGO returned active GO:7770130 (NAD(P)HX repair) with GO:0110051 (metabolite repair) in its is_a ancestry. The pinned GO snapshot contains the parent. The human NAXD review documents the same UniRule defect, also tracked under `issues/go-annotation/6537`. [Dated source excerpts](AGAP011983-source-mappings.txt) · [UniRule record](https://www.uniprot.org/unirule/UR000375786)

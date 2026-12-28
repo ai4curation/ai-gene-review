@@ -55,6 +55,11 @@ Please submit a [Pull Request][pulls] to submit a new term for consideration.
 
 ## Best Practices
 
+When a just recipe takes a path or forwards command-line arguments, add
+`[positional-arguments]`. Use `"$1"` for one parameter and `"$@"` to forward
+each argument intact. This preserves gene names such as `e(y)2` and paths
+containing spaces through nested recipes as well as direct commands.
+
 <a id="great-issues"></a>
 
 ### GitHub Best Practice
@@ -81,7 +86,8 @@ Please submit a [Pull Request][pulls] to submit a new term for consideration.
 ### Important: Open PRs from Origin Branches, Not Forks
 
 Do not open pull requests from forks. Fork PRs are closed automatically by the
-`close-fork-prs` workflow.
+`close-fork-prs` workflow, a scheduled sweep, so one may stay open for a few
+hours first.
 
 Two reasons. First, this repository depends on automated AI review, and GitHub
 does not expose repository secrets to workflows triggered from forks — so a
