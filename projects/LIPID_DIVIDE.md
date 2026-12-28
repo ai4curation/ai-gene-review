@@ -272,13 +272,13 @@ done. Listed roughly in the order that would unblock the most.
    the participation test. UppS is the single genuine comparator: human/DPM1
    was withdrawn on 2026-11-06 (`genes/BACSU/pcrB/pcrB-notes.md`) because it
    charges the carrier rather than building its backbone, making it the
-   analogue of YvoF. UppS is a weaker counterexample than it appears: in
-   `genes/ECOLI/ispU/ispU-goa.tsv` the experimental (IMP) `GO:0009252` row
-   carries `acts_upstream_of_or_within` — the qualifier GO uses for necessity
-   without participation — and the only `involved_in` row is an IEA from
-   `GO_REF:0000104`; our own review keeps both as `KEEP_AS_NON_CORE` on the
-   grounds that the process UppS carries out is carrier synthesis
-   (`GO:0016094`). So PcrB's analogue would be a non-core, upstream-qualified
+   analogue of YvoF. UppS is a weaker counterexample than it appears: of its two
+   `GO:0009252` rows, the experimental (IMP) one rests on a mutant phenotype
+   (swelling, lysis, less undecaprenyl phosphate), which shows that
+   peptidoglycan synthesis needs the carrier, not that UppS performs a step of
+   it, and the other is an IEA. Our own review keeps both as
+   `KEEP_AS_NON_CORE` on the grounds that the process UppS carries out is
+   carrier synthesis (`GO:0016094`). So PcrB's analogue would be a non-core
    row, not a core participation row, and the evidence leans toward the drop.
    What remains genuinely open is the narrower question the pcrB notes left:
    whether GO's exclusion of carrier-*backbone* synthases is deliberate
