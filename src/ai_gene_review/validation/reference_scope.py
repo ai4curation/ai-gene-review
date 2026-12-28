@@ -9,8 +9,8 @@ read only papers (``PMID:``, ``DOI:``) and web pages cached under ``publications
 A list of prefixes to skip did this before. Any prefix missing from it was fetched, and
 the failure was only a warning, so a quote nobody could check passed.
 
-A reference whose ``reference_review.replacement`` names another record of the
-same paper (PubMed deleted this one as a duplicate, or replaced it) is judged as the record that
+A reference whose ``reference_review.replacement`` says PubMed deleted it
+as a duplicate (``DUPLICATE_RECORD``) is judged as the record that
 replaces it: its title must be that record's title.
 
 Like ``title_matching``, this patches the library's classes, because the library builds
@@ -31,9 +31,6 @@ from linkml_reference_validator.validation.supporting_text_validator import (
 
 #: Reference prefixes the reference validator reads, upper-cased.
 READ_PREFIXES = frozenset({"PMID", "DOI", "URL"})
-
-#: ``replacement.reason`` values that mean the target is another record of the same paper.
-SAME_PAPER = frozenset({"DUPLICATE_RECORD", "REPLACED_RECORD"})
 
 _SAVED = "_ai_gene_review_reference_scope"
 
@@ -63,7 +60,7 @@ def _not_read(reference_id: str, supporting_text: str, path: Any) -> ValidationR
 
 
 def as_replacement(instance: Any) -> Any:
-    """A replaced reference record under its replacement's id; anything else unchanged.
+    """A deleted duplicate reference under its replacement's id; anything else unchanged.
 
     >>> def reference(reason):
     ...     return {"id": "PMID:1", "title": "T", "reference_review":
@@ -71,7 +68,8 @@ def as_replacement(instance: Any) -> Any:
     >>> as_replacement(reference("DUPLICATE_RECORD"))["id"]
     'PMID:2'
 
-    A mis-keyed id still names its own, different paper:
+    A mis-keyed id names a different paper, and a preprint replaced by its journal
+    version can have another title, so those keep their own id:
 
     >>> as_replacement(reference("WRONG_IDENTIFIER"))["id"]
     'PMID:1'
@@ -80,7 +78,7 @@ def as_replacement(instance: Any) -> Any:
         return instance
     review = instance.get("reference_review")
     replacement = review.get("replacement") if isinstance(review, dict) else None
-    if not isinstance(replacement, dict) or replacement.get("reason") not in SAME_PAPER:
+    if not isinstance(replacement, dict) or replacement.get("reason") != "DUPLICATE_RECORD":
         return instance
     return {**instance, "id": replacement["reference_id"]}
 
