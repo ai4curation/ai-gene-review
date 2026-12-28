@@ -156,10 +156,14 @@ def test_scoped_arm_blocks_the_claim_it_names():
 
 def test_arm_that_cannot_change_a_verdict_blocks_nothing():
     record = _examples()["records"][0]
+    # Built inline: the frozen example predates the live record's STIMULUS arm.
     record["unseen_arms_considered"] = [
-        arm for arm in record["unseen_arms_considered"] if arm["kind"] == "STIMULUS"
+        {
+            "kind": "STIMULUS",
+            "could_change_verdict": False,
+            "reason": "A further drug or dose arm would not separate the caspases.",
+        }
     ]
-    assert record["unseen_arms_considered"][0]["could_change_verdict"] is False
     for claim in record["claims"]:
         claim["verdict"] = "NOT_SUPPORTED"
     assert _open_arm_violations(record) == []
