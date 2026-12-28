@@ -1,15 +1,17 @@
-# Candida Uap1 structural and phylogenetic evidence
+# Fungal Uap1 structures and Candida Uap1 phylogeny
 
 ## Structure records
 
-From the repository root, compare a fresh RCSB extract with the two deposited records in this directory.
+From the repository root, compare a fresh RCSB extract with the three deposited records in this directory.
 
 ```sh
 dir=modules/hexosamine_biosynthesis-source-analysis
 python3 "$dir/fetch_uap1_pdb.py" | diff -u "$dir/uap1-pdb.tsv" -
 ```
 
-The script reads the deposition title and primary PMID from each entry, the author chain IDs and SIFTS accession from polymer entity 1, and the ligand ID and name from the nonpolymer entity. The TSV records the three source URLs for each structure. Chains A and B map to O74933 in both structures. The ligand is GN1 in 2YQH and UD1 in 2YQJ. [Substrate complex](https://www.rcsb.org/structure/2YQH) · [Product complex](https://www.rcsb.org/structure/2YQJ)
+The script reads the deposition title and primary PMID from each entry, the author chain IDs and SIFTS accession from polymer entity 1, and the ligand ID and name from the nonpolymer entity. The TSV records the three source URLs for each structure. Chains A and B map to O74933 in both Candida structures. The ligand is GN1 in 2YQH and UD1 in 2YQJ. [Substrate complex](https://www.rcsb.org/structure/2YQH) · [Product complex](https://www.rcsb.org/structure/2YQJ)
+
+The Aspergillus structure 6TN3 contains GlcNAc-1-P (GN1). SIFTS maps both protein chains to Q4WAR0. The accompanying `ASPFU-Uap1-identifiers.txt` preserves the accession, recommended name, Af293 locus and PANTHER cross-reference from the UniProt flat file retrieved on 2026-12-27. [RCSB entry for 6TN3](https://www.rcsb.org/structure/6TN3) · [UniProt record for Q4WAR0](https://rest.uniprot.org/uniprotkb/Q4WAR0.txt)
 
 ## Cytosol inference
 
