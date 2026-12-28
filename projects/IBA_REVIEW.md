@@ -492,9 +492,10 @@ aspect.** This is the step that separates a sound `REMOVE` from one that only so
 
 The last row is the trap. Six Bcl2 rows carried "…or describes an enzymatic/molecular
 activity not enabled by Bcl2" — true of Bcl2, and irrelevant to every row it was applied to.
-Four were qualified `acts_upstream_of_or_within`, which asserts **regulation**, not
-catalysis; two were `located_in` cellular-component calls, which assert neither. **Read the
-qualifier and the aspect before accepting that a biological argument bites.**
+Four were biological-process rows, which assert a part in a process, not catalysis; two were
+cellular-component calls, which assert neither. **Read the term and its aspect before
+accepting that a biological argument bites.** Ignore any `acts_upstream_of*` qualifier: judge
+the term in its own right (CLAUDE.md).
 
 **A shared reason is suspicious only under a corrective action.** Reuse alone is not a
 signal: a reason string whose rows span ≥3 distinct terms occurs in **201 groups** across
