@@ -42,6 +42,11 @@ for rule in ("ARBA00088366",):
             writer.writerow(["ARBA", rule, "Q9H9J2 matches condition set " + str(index), " and ".join(matched)])
 
 atlas = ElementTree.fromstring(get("https://www.proteinatlas.org/ENSG00000135900.xml").content)
+for chain in atlas.findall(".//chain[@gene='MRPL44']"):
+    for ab in chain.findall("antibody[@start_position]"):
+        span = f"{ab.get('start_position')}..{ab.get('end_position')}"
+        writer.writerow(["HPA", ab.get("name"), chain.get("ensembl_peptide_id") + " antigen range", span])
+
 for assay in atlas.findall(".//cellExpression[@technology='ICC/IF']"):
     score = assay.find("verification[@type='reliability']")
     if score is not None:
