@@ -1,11 +1,11 @@
 """Functional assertions must agree with reviewed gene evidence, not just presence."""
 
-from pathlib import Path
 
 import pytest
 import yaml
 
 from ai_gene_review.module_function_conformance import gene_function_findings
+from tests.frozen_repo import FROZEN_REPO
 
 MF = "GO:0051498"
 PARENT = "GO:0010333"
@@ -281,8 +281,7 @@ def test_complex_activity_is_not_assigned_to_each_subunit(tmp_path):
 
 
 def test_real_cps4_core_function_matches():
-    root = Path(__file__).resolve().parents[1]
-    index = {"Q0JF02": root / "genes/ORYSJ/CPS4/CPS4-ai-review.yaml"}
+    index = {"Q0JF02": FROZEN_REPO / "genes/ORYSJ/CPS4/CPS4-ai-review.yaml"}
     assert findings(module(), index)[0]["status"] == "CORE_SUPPORTED"
 
 
