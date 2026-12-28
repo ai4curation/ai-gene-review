@@ -6,6 +6,11 @@ RCSB polymer entity, protein name, UniProt accession, source organism and chain 
 
     8FKP_24 | RRP15-like protein | Q9Y3B9 | Homo sapiens | label X | author NG
 
+Deposited entry titles from the RCSB entry records, checked 2026-12-28. [8FKP](https://data.rcsb.org/rest/v1/core/entry/8FKP) and [8FKQ](https://data.rcsb.org/rest/v1/core/entry/8FKQ).
+
+    8FKP | Human nucleolar pre-60S ribosomal subunit (State A1)
+    8FKQ | Human nucleolar pre-60S ribosomal subunit (State A2)
+
 ## InterPro
 
 The family description cites the yeast depletion study (PUB00020276, PMID:15769876). [IPR012459](https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR012459/)
