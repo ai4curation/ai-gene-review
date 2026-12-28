@@ -3650,7 +3650,7 @@ validate-history-all:
     # In batches: records only accumulate, and one command line holding all of
     # them outgrows the OS argument limit. xargs exits nonzero if any batch fails.
     find "{{history_dir}}" -type f -name '*.yaml' -print0 | sort -z \
-        | xargs -0 -n 5000 uv run linkml-validate --schema "{{history_schema_path}}" --target-class HistoryRecord
+        | xargs -0 -n 5000 uv run python -m ai_gene_review.validation.schema_batch --schema "{{history_schema_path}}" --target-class HistoryRecord
 
 # Retrospectively backfill history records from PR metadata (needs `gh`).
 # Prefer --state merged: an open PR's new targets are not on this checkout,
