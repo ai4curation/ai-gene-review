@@ -12,7 +12,7 @@ GPR160 expression did not confer detectable CART peptide binding in two transfec
 
 CART did not elicit detectable arrestin recruitment. [PMID:38487007, “Both MeNArC and EeNArC assays showed no response of GPR160 after the addition of different concentrations of CART(42–89), implying that CART(42–89) was unable to stimulate GPR160 to recruit β-arrestin1/2 (Fig. 2G and H).”]
 
-The GPR160 fusion trafficked poorly to the surface in the HEK assay. [PMID:33886554, “However, 8 receptors (GPR31, GPR37L1, GPR142, GPR146, GPR148, GPR152, GPR160 and MRGPRG) showed BRET to the ER marker that exceeded BRET to the PM marker, indicating inefficient trafficking to the PM (S1 File).”]
+The GPR160 fusion trafficked poorly to the surface in the HEK assay. [PMID:33886554, “However, 8 receptors (GPR31, GPR37L1, GPR142, GPR146, GPR148, GPR152, GPR160 and MRGPRG) showed BRET to the ER marker that exceeded BRET to the PM marker, indicating inefficient trafficking to the PM (S1 File).”] The five-transducer panel detected no constitutive coupling from this fusion. Poor surface delivery could have limited detection. [PMID:33886554, “We chose one Gα subunit to represent each of the four G protein families (Gαi1, Gαs-long, Gαq, Gα13) as well as Gα15, due to its unique coupling properties [23].”] [PMID:33886554, “All 8 of these receptors were among the 26 that failed to show constitutive G protein coupling, suggesting that retention of these receptors in the biosynthetic pathway may have contributed to our inability to detect G protein coupling.”]
 
 Mouse Gpr160 deletion affected meal patterning. [PMID:41252312, “Although GPr160 is necessary for the sensation of painful stimuli, it appears to only affect meal patterning, but not total food intake.”]
 
@@ -22,6 +22,6 @@ The first report proposed CART as the ligand. [PMID:31999650, “We also identif
 
 Table S7, row 99, reports strong, medium and strong evidence for GPR160 complexes with RAMP1, RAMP2 and RAMP3 in the epitope-capture assay. [PMID:39083597, “We coexpressed the 215 DuET GPCRs pairwise with each RAMP in Expi293F cells.”] GPR160-PMID_39083597-table-S7.tsv retains the authors’ three evidence ratings and counts.
 
-The receptor-class proposal uses PROSITE PS50262 on UniProt Q9UJ42. QuickGO exact-term human query for GO:0004930 returned GPR161 and HTR2A among class A receptor comparators. GO:0004930 is a signaling receptor activity. The GO-CAM activity index contains no Q9UJ42 entry. None of the 13 human GOA rows asserts a molecular receptor activity.
+The receptor-class proposal uses PROSITE PS50262 on UniProt Q9UJ42. QuickGO exact-term human query for GO:0004930 returned GPR148 (Q8TDV2, IEA) and GPR152 (Q8TDT2, IEA and IBA). UniProt describes each as an orphan receptor. GO:0004930 is a signaling receptor activity. The GO-CAM activity index contains no Q9UJ42 entry. None of the 13 human GOA rows asserts a molecular receptor activity.
 
 The PAINT family has one human seed for each IBD. Both root gains cover 26 leaves in 19 species. Returning the term to human adds no independent experiment.
