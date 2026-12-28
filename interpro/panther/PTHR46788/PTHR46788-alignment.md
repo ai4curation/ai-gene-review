@@ -27,3 +27,7 @@ STRPU | A0A7M7P7V8 | PTN008711905 | KRRQMVDQLFDKWDNDGSGYLDLEEFHSIMAKFKDN | DDSE
 NEMVE | A7S8V5 | PTN001276986 | KRRRLVDQLFDLWDIDGSGSLELDKIQVVLNKYKEV | DDSK
 BATDJ | F4NWQ9 | PTN001591680 | ------------------GSLETVSIKEMLIKIESI | ---S
 CHLRE | Q27YT8 | PTN007741379 | -----VAELRTAADVDGD-----DPSAALLAQAAAA | DDDP
+
+## Chlamydomonas accession crosswalk
+
+Yang et al. identified RSP17 with three peptide hits to gene model C_420011 (Table 1). Figure 2 labels its sequence DQ298256. The GenBank record for ABC02027.1 lists DQ298256.1 as the nucleotide source, and Q27YT8 cross-references both accessions. This connects the experimental protein to the PANTHER leaf. [Table 1 and Figure 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC1973137/) · [GenBank translation](https://www.ncbi.nlm.nih.gov/protein/ABC02027.1) · [UniProt Q27YT8](https://rest.uniprot.org/uniprotkb/Q27YT8.txt)

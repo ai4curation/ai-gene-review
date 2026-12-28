@@ -10,12 +10,6 @@ InterPro:IPR002048 EF-hand domain > GO:calcium ion binding ; GO:0005509
 
 [PDBe UniProt mapping](https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/9fqr). The reviewed mouse donor for the motility study is A0JP43 (MGI:2442440).
 
-DE   SubName: Full=Radial spoke protein 17 {ECO:0000313|EMBL:ABC02027.1};
-
-DEFINITION  radial spoke protein 17 [Chlamydomonas reinhardtii].
-
-[Algal Q27YT8](https://rest.uniprot.org/uniprotkb/Q27YT8.txt) and [author-submitted ABC02027.1](https://www.ncbi.nlm.nih.gov/protein/ABC02027.1) identify the PANTHER leaf and link its sequence to Yang et al., PMID:16507594.
-
 HPA antibody, cell line, RNA expression and observed locations in table order. [Human Protein Atlas](https://www.proteinatlas.org/ENSG00000176927-EFCAB5/subcellular)
 
 HPA022852 SK-MEL-30 1.6 Nuclear bodies
