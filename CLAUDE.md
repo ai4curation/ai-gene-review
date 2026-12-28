@@ -348,7 +348,8 @@ product take part in this process?
   reason; "the qualifier records an indirect role" is not.
 
 `negated: true` and `qualifier: contributes_to` still change what a row claims and must be
-respected. This is a maintainer ruling (2026-12-28). Reviews merged before it are not
+respected. A wrong qualifier can still be filed as a `WRONG_QUALIFIER` source defect; it just
+does not drive the action. This is a maintainer ruling (2026-12-28). Reviews merged before it are not
 retroactively defective; fix such reasoning when a review is revisited.
 
 ### ND annotations: reward adherence to the evidence-code guideline

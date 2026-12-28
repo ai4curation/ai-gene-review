@@ -173,8 +173,6 @@ CD36, ADGRB1, STAB2, LRP1).
   (an engulfment receptor, bridging ligand or engulfment signalling protein),
   extra TUNEL/caspase-positive cells after loss of function usually mean
   uncleared corpses, not extra death. Annotate clearance, not apoptosis.
-  This applies whatever the row's qualifier: ignore `acts_upstream_of*` and
-  judge the term.
 - **Treat late markers as convergent.** TUNEL, Annexin V, cleaved caspase-3,
   PARP cleavage, DEVDase reporters, mitochondrial depolarization, and viability
   assays are endpoints. They prove that the perturbation moved cells toward or

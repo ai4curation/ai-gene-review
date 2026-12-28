@@ -477,11 +477,11 @@ instead: an experimental evidence code, a cited PMID whose cache is
 gene it studies**. That took the class from the 25 the phrase list found to 42.
 
 The class is actually **48 rows across 17 genes**. The last six were routed into the *keep*
-bucket because their shared reason cited biology — and it took reading each row's qualifier
-to get them out. So the residual error does not live in the sweep; it lives in the triage of
+bucket because their shared reason cited biology — and it took reading each row's own
+term to get them out. So the residual error does not live in the sweep; it lives in the triage of
 what the sweep keeps, which is what the table below is for.
 
-**Then ask whether the cited biology contradicts *this* annotation, given its qualifier and
+**Then ask whether the cited biology contradicts *this* annotation, given its term and
 aspect.** This is the step that separates a sound `REMOVE` from one that only sounds sound:
 
 | Keep the `REMOVE` | Convert to `UNDECIDED` |
@@ -553,7 +553,7 @@ over 19 terms on *"this term is too indirect, broad, or mechanistically ambiguou
 three-way disjunction that never says which disjunct applies, which is the shape dismantled
 under `REMOVE` in that same file.
 
-Apply this section's own qualifier-and-aspect test and the disjunction visibly breaks. Those
+Apply this section's own term-and-aspect test and the disjunction visibly breaks. Those
 19 terms span **all three aspects and five qualifiers** in `Bcl2-goa.tsv`: 3 `enables` MF, 21
 `involved_in` and 8 `acts_upstream_of_or_within` BP, 2 `located_in` and 2 `part_of` CC (36
 GOA rows for 35 review rows — one term carries a duplicate). So *"mechanistically ambiguous"*
@@ -950,7 +950,8 @@ Before a strong `REMOVE` on an IBA row, record that these checks were done:
   clade the seeds span, how each seed is related to it (one-to-one ortholog, ortholog
   across later duplications, paralog) and how similar they are in the family alignment.
   Validation warns when an overruled IBA row lacks it. See [docs/phylo.md](../docs/phylo.md).
-- The GO term definition, aspect, qualifier, and taxon constraints were checked.
+- The GO term definition, aspect, and taxon constraints were checked, and any `NOT` or
+  `contributes_to` flag was respected.
 - The GOA `WITH/FROM` field was read and the PANTHER `PTN...` node and seed
   proteins were recorded.
 - The target and seed proteins were placed in their PANTHER family/subfamily
