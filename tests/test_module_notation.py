@@ -8,15 +8,14 @@ regulation block. It is generated from the canonical YAML (no parse-back).
 from __future__ import annotations
 
 import re
-from pathlib import Path
 
 import yaml
-import pytest
 
 from ai_gene_review.module_notation import render_module_notation
+from tests.frozen_repo import FROZEN_REPO
 
 
-MET_CYCLE = Path("modules/methionine_cycle.yaml")
+MET_CYCLE = FROZEN_REPO / "modules/methionine_cycle.yaml"
 
 
 def _small_module() -> dict:
@@ -151,9 +150,6 @@ def test_no_yaml_braces_leak_into_output():
     assert "preferred_term:" not in out
 
 
-@pytest.mark.skipif(
-    not MET_CYCLE.exists(), reason="methionine_cycle module not present"
-)
 def test_methionine_isozyme_opposite_regulation_is_visible():
     """The showcase: MAT-I competitively inhibited vs MAT-III allosterically activated by SAM."""
     data = yaml.safe_load(MET_CYCLE.read_text())
@@ -167,9 +163,6 @@ def test_methionine_isozyme_opposite_regulation_is_visible():
     assert "SBO:0000206" in out
 
 
-@pytest.mark.skipif(
-    not MET_CYCLE.exists(), reason="methionine_cycle module not present"
-)
 def test_methionine_all_ten_regulatory_edges_rendered():
     data = yaml.safe_load(MET_CYCLE.read_text())
     out = render_module_notation(data)
