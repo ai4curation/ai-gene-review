@@ -91,10 +91,10 @@ a catalytic-domain signature will misfire on every pseudoenzyme in the family.
 `GO:0007596` blood coagulation is **kept as non-core** rather than corrected laterally,
 which is a deliberate departure from how the fibrinolysis batch handled the equivalent rows.
 Protein Z's effect is anticoagulant, so a signed term would be the negative one — but this row's own evidence does not establish a direction, which is the test the project sets for a
-MODIFY's replacement. The curated function asserts both directions at once: protein Z "[a]ppears to assist
-hemostasis by binding thrombin and promoting its association with phospholipid vesicles" (pro-coagulant) and
-"[i]nhibits activity of the coagulation protease factor Xa in the presence of SERPINA10, calcium and
-phospholipids" (anticoagulant). It is the pro-haemostatic half that makes the sign indeterminate, so neither
+MODIFY's replacement. The curated function asserts both directions at once: protein Z [UniProtKB:P22891 "FUNCTION: Appears to assist hemostasis by binding thrombin
+and promoting its association with phospholipid vesicles"] (pro-coagulant) and [UniProtKB:P22891 "Inhibits
+activity of the coagulation protease factor Xa in the presence of SERPINA10, calcium and phospholipids"]
+(anticoagulant). It is the pro-haemostatic half that makes the sign indeterminate, so neither
 signed term is the replacement. (Correction, 2026-12-27: this sentence previously gave two other tests - that the gene has no signed
 row to point at, and that no asserted replacement in this review reaches it. Both are superseded; the review file
 records them as an inconsistency across the five genes and corrects to the single test above.) The direction is recorded in the reason instead of
