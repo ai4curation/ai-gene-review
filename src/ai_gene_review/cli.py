@@ -40,6 +40,7 @@ from ai_gene_review.validation import (
     validate_gene_review,
     ValidationSeverity,
 )
+from ai_gene_review.defense_go import DEFAULT_SOURCE_METHOD as DEFENSE_DEFAULT_SOURCE_METHOD
 from ai_gene_review.validation.goa_validator import GOAValidator
 from ai_gene_review.validation.validator import get_project_root, get_schema_path
 from ai_gene_review.draw import ReviewVisualizer
@@ -47,6 +48,7 @@ from aigr_benchmark.cli import benchmark_app
 from ai_gene_review.litscan.cli import litscan_app
 from ai_gene_review.shadow_issues.cli import shadow_issues_app
 from ai_gene_review.sequence_read.cli import sequence_read_app
+from ai_gene_review.alphafold.cli import alphafold_app
 from ai_gene_review.tools.full_text_requests import app as full_text_requests_app
 from ai_gene_review.history_effort.cli import history_effort_app
 
@@ -55,6 +57,7 @@ app.add_typer(litscan_app, name="litscan")
 app.add_typer(benchmark_app, name="benchmark")
 app.add_typer(shadow_issues_app, name="shadow-issues")
 app.add_typer(sequence_read_app, name="sequence-read")
+app.add_typer(alphafold_app, name="alphafold")
 app.add_typer(full_text_requests_app, name="full-text-requests")
 app.add_typer(history_effort_app, name="history-effort")
 
@@ -5398,6 +5401,87 @@ def panther_release_diff(
 
 
 @app.command()
+def panther_iba_eval(
+    old: Annotated[str, typer.Argument(help="Earlier PAINT snapshot, RELEASE/DATE, e.g. 19.0/2025-10-01.")],
+    new: Annotated[str, typer.Argument(help="Later PAINT snapshot, RELEASE/DATE, e.g. 19.0/2026-08-28.")],
+    output_dir: Annotated[
+        Optional[Path],
+        typer.Option("--output-dir", help="Repository root (default: cwd)."),
+    ] = None,
+    ontology: Annotated[
+        bool,
+        typer.Option(
+            "--ontology/--no-ontology",
+            help="Consult the GO sqlite snapshot to tell obsolete terms from terms PAINT "
+            "dropped everywhere (--no-ontology: corpus GOA labels only).",
+        ),
+    ] = True,
+):
+    """Score reviewed IBA rows against what PAINT did to them between two snapshots.
+
+    Reads both snapshots' leaf GAFs (downloaded into <repo>/.cache/panther), classifies
+    every positive IBA row in the gene reviews as kept, moved, removed, negated or
+    term-retired, and reports drop rates per review action with the relative risk
+    against ACCEPT, for all rows and for rows independent of our PAINT feedback and
+    reviewed before the new snapshot. Writes
+    <repo>/reports/panther-iba-eval-<old>-to-<new>.yaml and .md (git-ignored).
+
+    Example:
+        ai-gene-review panther-iba-eval 19.0/2025-10-01 19.0/2026-08-28
+    """
+    import yaml
+
+    from ai_gene_review.analysis.panther_iba_eval import (
+        LEAF_GAF,
+        Snapshot,
+        evaluate,
+        go_obsolete_check,
+        load_feedback,
+        load_leaf_state,
+        load_reviewed_rows,
+        review_first_dates,
+        summary_table,
+    )
+    from ai_gene_review.etl.panther_paint import download_cached
+
+    repo_root = output_dir or Path.cwd()
+    snapshots = [Snapshot.parse(old), Snapshot.parse(new)]
+    if (snapshots[0].date, float(snapshots[0].release)) >= (
+        snapshots[1].date,
+        float(snapshots[1].release),
+    ):
+        raise typer.BadParameter(f"OLD ({old}) must be an earlier snapshot than NEW ({new})")
+    cache = repo_root / ".cache" / "panther"
+    rows = load_reviewed_rows(repo_root)
+    accessions = {row.accession for row in rows}
+    states = []
+    for snap in snapshots:
+        typer.echo(f"reading PAINT {snap.release}/{snap.date} leaf GAF")
+        path = download_cached(snap.url(LEAF_GAF), snap.cache_dir(cache))
+        states.append(load_leaf_state(path, accessions))
+    report = evaluate(
+        rows,
+        states[0],
+        states[1],
+        load_feedback(repo_root),
+        review_first_dates(repo_root),
+        snapshots[1].date,
+        go_obsolete_check(repo_root, use_ontology=ontology),
+    )
+    report = {"old": old, "new": new, **report}
+    stem = f"panther-iba-eval-{snapshots[0].label}-to-{snapshots[1].label}"
+    reports = repo_root / "reports"
+    reports.mkdir(parents=True, exist_ok=True)
+    (reports / f"{stem}.yaml").write_text(
+        yaml.safe_dump(report, sort_keys=False, allow_unicode=True, width=120)
+    )
+    table = summary_table(report)
+    (reports / f"{stem}.md").write_text(f"# PAINT {old} to {new}: reviewed IBA rows\n\n{table}\n")
+    typer.echo(table)
+    typer.echo(f"✓ Wrote {reports / stem}.yaml and .md")
+
+
+@app.command()
 def verify_panther_paint(
     output_dir: Annotated[
         Optional[Path],
@@ -6191,6 +6275,122 @@ def check_annotation_review_template(
     if problems:
         raise typer.Exit(1)
     typer.echo("template matches the exporter")
+
+
+@app.command("export-defense-prediction-review")
+def export_defense_prediction_review(
+    accession: Annotated[
+        str, typer.Argument(help="UniProt accession of the gene product (e.g. Q46896).")
+    ],
+    gene_symbol: Annotated[str, typer.Argument(help="Gene symbol (e.g. ygbT).")],
+    taxon_id: Annotated[
+        str, typer.Option("--taxon-id", help="NCBITaxon CURIE, e.g. NCBITaxon:83333.")
+    ],
+    taxon_label: Annotated[
+        str,
+        typer.Option(
+            "--taxon-label",
+            help="Verbatim NCBITaxon label for --taxon-id (it is term-validated).",
+        ),
+    ],
+    family: Annotated[
+        List[str],
+        typer.Option(
+            "--family",
+            help="Defense-family call, as ID, label or alias (repeatable). Append "
+            "'=CONFIDENCE' to record the predictor's score, e.g. 'CRISPR-Cas=0.94'.",
+        ),
+    ],
+    output: Annotated[
+        Optional[Path],
+        typer.Option("--output", "-o", help="Write the YAML here instead of stdout."),
+    ] = None,
+    locus_tag: Annotated[
+        Optional[str], typer.Option(help="Locus tag for the gene, e.g. b2755.")
+    ] = None,
+    source_method: Annotated[
+        str,
+        typer.Option(help="Predictor name recorded as source_method on each row."),
+    ] = DEFENSE_DEFAULT_SOURCE_METHOD,
+    source_version: Annotated[
+        Optional[str], typer.Option(help="Predictor version or date.")
+    ] = None,
+    source_reference_id: Annotated[
+        Optional[str], typer.Option(help="Citation for the predictor, e.g. PMID:12345.")
+    ] = None,
+    source_document: Annotated[
+        Optional[List[str]],
+        typer.Option(help="Further provenance path, e.g. the raw predictor output."),
+    ] = None,
+    registry: Annotated[
+        Optional[Path],
+        typer.Option(help="Defense-family registry YAML; defaults to the packaged one."),
+    ] = None,
+):
+    """Export defense-family calls as a reviewable PredictionReview document.
+
+    Resolves each --family through the defense-family registry, emits every
+    automatic GO mapping as an unadjudicated UNC (CS=1) prediction row, and
+    names review-only and unmapped families in the document description rather
+    than dropping them. Nothing here judges a suggestion: a curator still has to
+    assess each row against gene-level evidence. An unregistered family is an
+    error, not a silent omission.
+    """
+    import yaml
+
+    from ai_gene_review.defense_go import (
+        DefenseFamilyPrediction,
+        DefensePredictionTarget,
+        build_prediction_review,
+        load_registry,
+        write_prediction_review,
+    )
+
+    calls: list[DefenseFamilyPrediction] = []
+    for raw_family in family:
+        name, separator, raw_confidence = raw_family.rpartition("=")
+        if separator and not name:
+            typer.echo(f"Error: no family name in --family {raw_family!r}", err=True)
+            raise typer.Exit(code=1)
+        if separator:
+            try:
+                confidence = float(raw_confidence)
+            except ValueError:
+                typer.echo(
+                    f"Error: confidence {raw_confidence!r} in --family {raw_family!r} "
+                    "is not a number",
+                    err=True,
+                )
+                raise typer.Exit(code=1)
+        else:
+            name, confidence = raw_family, None
+        calls.append(
+            DefenseFamilyPrediction(
+                family=name, confidence=confidence, source=source_method
+            )
+        )
+
+    document = build_prediction_review(
+        DefensePredictionTarget(
+            id=accession,
+            gene_symbol=gene_symbol,
+            taxon_id=taxon_id,
+            taxon_label=taxon_label,
+            locus_tag=locus_tag,
+        ),
+        calls,
+        registry=load_registry(registry) if registry is not None else None,
+        default_source_method=source_method,
+        source_version=source_version,
+        source_reference_id=source_reference_id,
+        source_documents=source_document or [],
+    )
+
+    if output is None:
+        typer.echo(yaml.safe_dump(document, sort_keys=False, allow_unicode=True, width=100))
+        return
+    write_prediction_review(output, document)
+    typer.echo(f"Wrote {output} ({len(document['predictions'])} prediction rows)")
 
 
 def main():
