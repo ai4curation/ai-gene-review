@@ -12,6 +12,8 @@ import yaml
 
 from ai_gene_review.validation.family_residue_validator import (
     InactiveEntryError,
+    blocking_failures,
+    load_clade_node_baseline,
     Outcome,
     SequenceCache,
     check_anchor_residues,
@@ -316,7 +318,8 @@ def test_real_pgrp_family_review_validates():
     """The PGRP family review checks out against real UniProt sequences."""
     path = FROZEN_REPO / "interpro/panther/PTHR11022/PTHR11022-review.yaml"
     results = validate_family_review(path, Path(".cache/uniprot_seq"))
-    failures = [r for r in results if r.outcome is Outcome.FAIL]
+    # Clade-node failures merged before that check are baselined, not blocking.
+    failures = blocking_failures(results, load_clade_node_baseline())
     assert not failures, f"unexpected failures: {[str(f) for f in failures]}"
     assert summarize(results)["PASS"] >= 4
 
@@ -337,7 +340,9 @@ def test_validator_catches_a_deliberately_wrong_claim(tmp_path, field, value):
     bad = tmp_path / "bad-review.yaml"
     bad.write_text(yaml.safe_dump(review))
     results = validate_family_review(bad, Path(".cache/uniprot_seq"))
-    assert any(r.outcome is Outcome.FAIL for r in results)
+    # Only the residue check is under test: a clade-node FAIL on the same file must not
+    # let this pass whether or not the corruption is caught.
+    assert any(r.outcome is Outcome.FAIL and r.kind == "RESIDUE" for r in results)
 
 
 def test_tandem_residues_hide_off_by_one_errors():
@@ -573,7 +578,7 @@ def test_real_sephs_family_review_validates():
         FROZEN_REPO / "interpro/panther/PTHR10256/PTHR10256-review.yaml",
         Path(".cache/uniprot_seq"),
     )
-    failures = [r for r in results if r.outcome is Outcome.FAIL]
+    failures = blocking_failures(results, load_clade_node_baseline())
     assert not failures, [str(f) for f in failures]
 
 
