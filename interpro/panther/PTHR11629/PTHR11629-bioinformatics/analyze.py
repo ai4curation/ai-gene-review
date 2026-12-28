@@ -229,6 +229,7 @@ def main() -> None:
             wky_hits.append((str(rec["subfamily"]), str(rec["long_id"]), idx + 1, seq[max(0, idx - 3) : idx + 6]))
 
     # Compare canonical TCIRG1 (Q13488, 830 aa) vs TIRC7 (Q13488-2, missing aa 1..216 -> 614 aa)
+    tirc7_seq = a3_seq[216:]
     a3_nt_len = 385  # upstream of TM1 (386..404)
     tirc7_nt_len = 385 - 216
 
@@ -256,7 +257,7 @@ def main() -> None:
         "- **Human `TCIRG1` alternative-promoter isoform comparison (`Q13488-1` `OC116` vs `Q13488-2` `TIRC7`)**:",
         f"  canonical `OC116` (`830 aa`) contains the full `{a3_nt_len} aa` cytosolic `aNT` domain plus all",
         f"  `{count_hydrophobic_windows(a3_seq, 370)}` Kyte-Doolittle hydrophobic 19-aa C-terminal windows",
-        "  and the `Arg736` TM7 stator arginine; `TIRC7` (`614 aa`, residues `217-830` of `Q13488`) lacks",
+        f"  and the `Arg736` TM7 stator arginine; `TIRC7` (`614 aa`, residues `217-830` of `Q13488`) lacks",
         f"  the N-terminal `216 aa` of `aNT` (retaining `{tirc7_nt_len} aa` upstream of `TM1`), removing the",
         "  N-terminal peripheral-stalk/phosphoinositide head domain required for canonical V1-V0 coupling",
         "  while retaining the C-terminal membrane bundle (`Arg520` in `TIRC7` = `Arg736` in `OC116`).",
