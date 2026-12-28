@@ -19,6 +19,7 @@ FPGS reaction, and `GO:0046900` adds only its reversal by GGH. Four points go be
    `GO:0009396`. The GGH node carries no other folate process.
 2. **Folate cycle and tetrahydrofolate biosynthesis are poor fallbacks for FPGS.**
 3. **S. pombe fol3 is a dihydrofolate synthase by similarity**, so its row needs its own decision.
+   Its process is already annotated as `GO:0006761` dihydrofolate biosynthetic process.
 4. **The impact list is incomplete.** See "Sources the issue does not list".
 
 ## Rows made by curators
@@ -35,7 +36,7 @@ fixed upstream still appear).
 | Arabidopsis FPGS1 F4K2A1 | `GO:0046901` IMP PMID:21233333 | Monoglutamylated folates rise in the mutant | `GO:0009396`, and `GO:0004326` by IMP |
 | Arabidopsis GGH1 Q9SYL6, GGH2 O65355 | `GO:0046900` IDA PMID:15961386 | Purified enzymes cleave folyl pentaglutamates | `GO:0006760`; refine `GO:0008242` to `GO:0034722` |
 | E. coli FolC P08192 | `GO:0046901` EXP PMID:1939056 | Kinetics of both activities in a mutant | Remove; add `GO:0004326` and `GO:0008841` |
-| S. pombe fol3 Q9UTD0 | `GO:0046901` IC from `GO:0004326` | No assay | `GO:0046654`; query `GO:0004326` |
+| S. pombe fol3 Q9UTD0 | `GO:0046901` IC from `GO:0004326` | No assay | Remove; `GO:0006761` and `GO:0009396` are annotated; query `GO:0004326` |
 | Drosophila Fpgs1 Q9VYL1, Fpgs2 Q9VQW0 | `GO:0046901` ISS | From human FPGS | Remove; `GO:0004326` ISS exists |
 | Rat Fpgs A0ABK0LTV5 | `GO:0046901` ISO, three rows | From human and mouse | Remove; `GO:0004326` IDA exists |
 
@@ -51,13 +52,15 @@ That shows the pathway needs polyglutamylated cofactors, not that FPGS carries o
 
 For GGH, `GO:0006760` folic acid-containing compound metabolic process is accurate without
 claiming synthesis or breakdown of the folate itself. Zebrafish *ggh* (Q6NY42) already has it
-by IDA (PMID:19005029), so there is a precedent in the same family.
+by IDA (PMID:19005029, which we have not read), with the qualifier `acts_upstream_of_or_within`.
+That is a precedent in the same family, though a weaker claim than `involved_in`.
 
 ## PAINT
 
 - **PTN000140059 (GGH, PTHR11315), 142 IBA rows.** `GO:0046900` is seeded only by Arabidopsis
   GGH1 and GGH2, whose rows go in the same obsoletion. Zebrafish *ggh* is already a seed for
-  `GO:0034722` here and can seed `GO:0006760`.
+  `GO:0034722` here and could seed `GO:0006760` if its qualifier (above) allows. Otherwise the
+  replacement depends on the Arabidopsis rows being modified, not deleted.
 - **PTN000124000 (FPGS branch, PTHR11136), 167 IBA rows.** Remove `GO:0046901`. The root,
   PTN000123998, asserts `GO:0009396`. Its FPGS-branch seeds are Arabidopsis FPGS1, mouse Fpgs
   and human FPGS, and on all three the supporting curated row is `GO:0046901`. If those rows are
@@ -71,8 +74,14 @@ S. cerevisiae the first glutamate is added by FOL3 and the tail is extended by M
 (PMID:10799479); S. pombe has an ortholog of each, fol3 and met7. The `GO:0004326` claim on fol3
 comes from the family root, where bifunctional enzymes such as FolC justify both activities.
 Two PomBase GO-CAMs give fol3 both activities on that same IBA evidence, so this is a deliberate
-choice, and we have no S. pombe assay against it. We therefore ask for a check and do not
-propose removal.
+choice, and we have no S. pombe assay against it. We therefore ask for a check of the activity
+and do not propose removing it.
+
+The process row is different, because the term is going away. No replacement is needed: fol3
+already has `GO:0006761`, inferred from `GO:0008841`, and `GO:0009396` by IBA. An earlier version
+of this record proposed `GO:0046654`. That was wrong: fol3 forms dihydrofolate, and a later
+enzyme reduces it to tetrahydrofolate. The `GO:0046654` row on S. cerevisiae FOL3 is no precedent
+either; it is an RCA row from a pathway mapping, not an assay.
 
 ## Sources the issue does not list
 
@@ -84,7 +93,8 @@ propose removal.
 | GO-CAM models | 5 | 66a3e0bb00002988, 6870555700003085, 671ae02600003666, 67369e7600001117, 67369e7600001890 |
 
 Listed sources, for comparison: ARBA00084572 has 140 rows in QuickGO (the issue says 9), and
-GO_REF:0000041 has 1,094 for `GO:0046901` (the issue says 146). The issue may be counting a
+GO_REF:0000041 has 1,094 for `GO:0046901` (the issue says 146). PAINT supplies 309 IBA rows
+(142 and 167; the issue says 242). The issue may be counting a
 different or filtered set. The current InterPro2GO file (2026-08-03) has no entry for either term.
 
 The 30,675 GO_REF:0000108 rows depend on `GO:0004326` being `part_of` `GO:0046901`. The issue
