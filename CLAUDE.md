@@ -445,10 +445,16 @@ than "not nuclear, not extracellular". The policy is `projects/CYTOPLASM.md`:
   `MARK_AS_OVER_ANNOTATED` when the row's own evidence does not establish it.
 - **Prokaryotes.** Cytoplasm is the main localisation contrast and is informative: normal
   rules, and never `TOO_GENERAL`.
+- **Viruses.** Never cytoplasm, or any intracellular term: GO restricts them to cellular
+  organisms (`RO:0002162` in taxon `NCBITaxon:131567`). Use the host-cell term
+  (`GO:0030430` host cell cytoplasm, `GO:0044164` host cell cytosol, `GO:0042025` host
+  cell nucleus); a GOA row on a cells-only term is `MODIFY` to it.
 
 `just validate` warns (`cytoplasm_policy`, `src/ai_gene_review/validation/cytoplasm_policy.py`)
 on these eukaryotic cases, and on a `TOO_GENERAL` cytoplasm row covered only with a weaker
-qualifier; `just cytoplasm-audit` lists every row the policy would change. Existing rows
+qualifier; it warns (`viral_host_terms`, `src/ai_gene_review/validation/viral_host_terms.py`)
+on a viral review that keeps or proposes a cells-only term. `just cytoplasm-audit` and
+`just viral-host-audit` list every row the policies would change. Existing rows
 change only when a review is revisited: the relabel is not a deterministic rule, so there
 is no bulk migration (see the project page). Reviews merged before the policy are not
 retroactively defective.
@@ -988,6 +994,12 @@ cautions does this review use?" answerable by query. Do not write it by hand: ru
 from the cited file and changes nothing else. Validation warns
 (`record_section_mismatch`) when a stated value disagrees with the cited file.
 
+When an annotation is wrong because its cited paper was **misread** (a background
+sentence curated as the paper's own result, a homeolog's phenotype, an overexpression
+read as participation), record that on the annotation as a `review.source_defects`
+entry with cause `BACKGROUND_CLAIM_CURATED` or `OVERINTERPRETED_RESULT`, not on the
+reference: the paper itself may be sound. See [Source Defects](docs/source_defects.md).
+
 `reference_review` is for what those checks *cannot* see — chiefly whether an internally-consistent
 citation actually **supports** the claim, or whether a well-formed id+title points to a paper that is
 simply the wrong choice for this gene.
@@ -1487,3 +1499,15 @@ body file first.
 
 There is also support code in `src/ai_gene_review`, see the CLAUDE.md file in that directory for more details
 on best practices for working with the code.
+
+### Tests must not depend on curated data
+
+Never write a test whose outcome depends on what a curated or fetched file currently
+says (`genes/`, `modules/`, `interpro/`, `gocams/`, `rules/`, `projects/`,
+`publications/`, ...): a given record having or lacking a term, gap, action or count,
+or a committed report matching the live reviews. A correct curation edit then fails
+CI and blocks the merge queue. Test the code on a small inline document or `tmp_path`,
+or on a frozen copy in `tests/data/frozen_repo/` (`from tests.frozen_repo import
+FROZEN_REPO`). Tests over all live files are fine when every correct file must pass
+them (schema validity, for example) and they name no particular record or count.
+A check that a generated project file is current goes in `just check-project-drift`, not CI.
