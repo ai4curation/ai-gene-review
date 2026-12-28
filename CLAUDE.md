@@ -898,6 +898,12 @@ from the cached `publications/PMID_xxxx.md`); `reference_review` is reviewer-sup
 especially to flag citation problems that format validation cannot catch (e.g. a well-formed PMID that
 points to the wrong paper).
 
+**Every `supporting_text` is copied word for word from a cached source that can be fetched
+again. If it is not, it is not evidence.** Never paraphrase, shorten or tidy a quote to make it
+fit a claim. If no cached source says it, leave `supporting_text` out, and put your own words in
+`reason`, `statement` or the notes. Cite a cached UniProt record as
+`file:<ORG>/<GENE>/<GENE>-uniprot.txt`, not as `UniProtKB:<ACC>`, so that the quote is checked.
+
 The reference validator already catches the *mechanical* citation failures automatically: it
 verifies each cited reference's `title` matches the fetched record (a transposed/wrong PMID whose
 title no longer matches fails) and that every `supporting_text` is a **verbatim substring** of the
