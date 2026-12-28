@@ -63,3 +63,5 @@ PMID:30021884, Supplemental Table S2, worksheet `TX100_Sol+Insol_Inter-links`, r
 Sequence A | Uniprot IDs A | Positions A | Sequence B | Uniprot IDs B | Positions B
 TPKKSK | Q6NXP0 | 471 | ASGPPVSELITKAVAASK | P16403;P10412;P16402 | 45;45;46
 ```
+
+On canonical Q6NXP0 (sequence version 1), TPKKSK spans residues 470–475. Column Q (Peptide Position A) gives 3, the first Lys of TPKKSK. This places the crosslink at Lys472. Column S reports 471, which is Pro in the canonical sequence. The partner peptide ASGPPVSELITKAVAASK spans residues 35–52 of P10412 (H1.4). Column W (Peptide Position B) gives 12, the internal Lys46, one above the reported 45. The table above preserves the reported coordinates.

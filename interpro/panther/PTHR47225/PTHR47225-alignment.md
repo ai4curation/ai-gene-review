@@ -8,7 +8,7 @@ The dog sequence DRSESQRISREEF matches PS00018 starting at window position 14. I
 
 The EFCAB12_C alignment covers 73–94 of 94 represented human positions in all 22 leaves. Exact identities to human range from 9 to 94 with gaps counted in the denominator. The human [PF28620 match](https://www.ebi.ac.uk/interpro/api/entry/pfam/PF28620/protein/uniprot/Q6NXP0/) spans 350–444. The release alignment retains 350–443 and omits 444. The script maps the retained block by matching its sequence and downstream flank. Coverage counts occupied positions, and identity counts exact residue matches. These counts do not constitute profile hits in the other species.
 
-Human Asn213 (Z), the Arg215 backbone carbonyl (−Y), Thr217 (−X, water-mediated) and Glu220 (−Z) occupy canonical ligand positions. At Z, nine leaves carry Asn and two carry Ser. Other residues occur in the remaining 11 leaves. Metal occupancy and selectivity require direct measurement.
+Human Asn213 (Z), the Arg215 backbone carbonyl (−Y), Thr217 (−X, water-mediated) and Glu220 (−Z) occupy canonical ligand positions. At Z, nine leaves carry Asn and two carry Ser. Other residues occur in the remaining 11 leaves. At −X, 19 of 22 leaves carry Ser or Thr. Only CHICK, ANOCA and DANRE carry Lys. Metal occupancy and selectivity require direct measurement.
 
 Species | Accession | Leaf | Human EF-hand profile columns | At E212 (4) | X (G209) | Y (G211) | Z (N213) | −Y (R215) | −X (T217) | −Z (E220) | EFCAB12_C coverage / 94 | Identical / 94
 --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---: | ---:
