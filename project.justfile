@@ -1885,6 +1885,15 @@ sync-signed-excerpts source *args:
 lrv-upgrade-baseline *args:
     uv run python -m ai_gene_review.validation.lrv_upgrade_baseline "$@"
 
+# Example: just quote-repair dry-run --jobs 6
+#          just quote-repair apply genes/human/TP53/TP53-ai-review.yaml
+#          just quote-repair prune
+# Find quotes that are not verifiable evidence (baselines ignored), repair them, and shrink the baselines
+[group('QC')]
+[positional-arguments]
+quote-repair *args:
+    uv run python -m ai_gene_review.tools.quote_repair "$@"
+
 # Example: just local-quote-baseline --prune
 #          just local-quote-baseline --report reports/local-quote-failures.yaml
 # Measure or shrink the baseline of known non-verbatim file:/Reactome: quotes
@@ -3587,6 +3596,17 @@ orphan-curated *ARGS:
 [positional-arguments]
 project-counterparts *ARGS:
     uv run python -m ai_gene_review.analysis.project_counterparts "$@"
+
+# Report generated project files that lag the live reviews. Run by hand, not in CI:
+# a correct review edit makes them stale. Exits 1 if any check reports drift.
+check-project-drift:
+    #!/usr/bin/env bash
+    set -uo pipefail
+    rc=0
+    uv run python projects/RADICAL_SAM/rsam_synthesis.py --check || rc=1
+    uv run python projects/TREEGRAFTER/rereview-2026-09-24/check_outcomes.py || rc=1
+    uv run python -m ai_gene_review.analysis.project_counterparts --check || rc=1
+    exit $rc
 
 # ============ History records (ported from dismech) ============
 # Append-only curation session history under history/. See docs/history.md.
