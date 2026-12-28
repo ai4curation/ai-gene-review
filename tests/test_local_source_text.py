@@ -10,13 +10,22 @@ from pathlib import Path
 import pytest
 import yaml
 
-from ai_gene_review.validation import ValidationSeverity, validate_gene_review
+from ai_gene_review.validation import (
+    ValidationSeverity,
+    local_source_text,
+    validate_gene_review,
+)
 from ai_gene_review.validation.local_source_text import (
     CHECK_TYPE,
-    PROJECT_ROOT,
     find_local_quote_failures,
+    quote_digest,
     quote_matches,
+    validate_local_source_quotes,
 )
+from ai_gene_review.validation.validation_report import ValidationReport
+from tests.frozen_repo import FROZEN_REPO
+
+pytestmark = pytest.mark.usefixtures("frozen_local_sources")
 
 TP53 = "file:human/TP53/TP53-uniprot.txt"
 CDK5 = "file:human/CDK5/CDK5-uniprot.txt"
@@ -110,23 +119,29 @@ def test_edited_source_is_reread(tmp_path):
 
 
 @pytest.mark.parametrize(
-    "review_path",
-    ["genes/human/TP53/TP53-ai-review.yaml"],
+    "listed,severity",
+    [(True, ValidationSeverity.WARNING), (False, ValidationSeverity.ERROR)],
 )
-def test_baselined_failures_are_warnings(review_path):
-    """Every failing quote in a baselined review is reported, but only as a warning.
-
-    If a pinned review's quotes are fixed and pruned, pin another baselined review.
-    """
-    baseline = yaml.safe_load((PROJECT_ROOT / "conf" / "local_quote_baseline.yaml").read_text())
-    assert review_path in baseline["entries"], f"{review_path} is no longer baselined"
-    review = PROJECT_ROOT / review_path
-    report = validate_gene_review(review, check_goa=False, check_supporting_text=False)
-    issues = [i for i in report.issues if i.check_type == CHECK_TYPE]
-    assert issues, f"{review} is baselined but reported no local-quote failures"
-    assert {i.severity for i in issues} == {ValidationSeverity.WARNING}
+def test_baselined_failures_are_warnings(tmp_path, monkeypatch, listed, severity):
+    """A failing quote listed for its review only warns; an unlisted one is an error."""
+    root = tmp_path.resolve()
+    (root / "genes").mkdir()
+    (root / "genes" / "notes.md").write_text("what the notes say")
+    reference_id, quote = "file:notes.md", "an invented quote zzqq"
+    entries = {"genes/X-ai-review.yaml": {quote_digest(reference_id, quote)}}
+    monkeypatch.setattr(
+        local_source_text, "_baseline", lambda: entries if listed else {}
+    )
+    report = ValidationReport(is_valid=True)
+    validate_local_source_quotes(
+        _review([{"reference_id": reference_id, "supporting_text": quote}]),
+        report,
+        yaml_file=root / "genes" / "X-ai-review.yaml",
+        project_root=root,
+    )
+    assert [(i.check_type, i.severity) for i in report.issues] == [(CHECK_TYPE, severity)]
 
 
 def test_quote_matches_uses_validator_normalisation():
-    path = PROJECT_ROOT / "genes" / "human" / "TP53" / "TP53-uniprot.txt"
+    path = FROZEN_REPO / "genes" / "human" / "TP53" / "TP53-uniprot.txt"
     assert quote_matches("subcellular location:   [isoform 1]: NUCLEUS", path)

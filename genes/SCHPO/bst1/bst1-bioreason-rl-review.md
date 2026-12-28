@@ -11,21 +11,9 @@ The BioReason functional summary describes bst1 as:
 
 > A multi-pass membrane hydrolase in fission yeast that catalyzes inositol deacylation of glycosylphosphatidylinositol anchors. Its alpha/beta-hydrolase catalytic core, mounted on an extensive membrane-embedded scaffold, removes the inositol-linked acyl group to prepare GPI-anchored proteins for maturation and trafficking. Operating along the secretory pathway, it likely resides as an integral membrane protein in early endoplasmic reticulum-Golgi compartments, where it coordinates with GPI assembly and remodeling machinery to control the flow of GPI-anchored cargo to the cell surface.
 
-This is an accurate functional summary. All major claims are correct:
+The model correctly identifies the PGAP1-family substrate and the multipass secretory membrane protein. The measured ortholog reaction removes an acyl group from GPI inositol after attachment to protein (PMID:14734546). GO:0160215 covers this reaction. GO:0050185 instead yields lysophosphatidylinositol. Fission yeast microscopy places Bst1 in the ER and at Golgi puncta enriched for Anp1 (PMID:39813093). It does not establish a Golgi site of catalysis or resolve the cis-Golgi network.
 
-- The identification as a GPI inositol-deacylase is correct and matches the curated review's core function (GO:0050185, phosphatidylinositol deacylase activity).
-- The alpha/beta-hydrolase catalytic mechanism is correct.
-- The multi-pass membrane topology is correct (9 predicted TM helices per UniProt).
-- The ER-Golgi localization is correct -- the curated review documents ER membrane (GO:0005789) and cis-Golgi (GO:0005801) localization.
-- The description of preparing GPI-APs for maturation and trafficking accurately captures the rate-limiting first step of post-attachment GPI remodeling.
-
-The main gaps in completeness:
-
-1. **Cytokinesis function not mentioned.** The curated review identifies mitotic cytokinesis (GO:0000281) and septum digestion after cytokinesis (GO:0000920) as important functions -- bst1 mutants show dramatically prolonged contractile ring constriction (~78 vs ~34 minutes) due to defective glucanase delivery.
-
-2. **ERAD function not mentioned.** Bst1 is required for ER-associated degradation of misfolded GPI-anchored proteins (GO:0097466).
-
-3. **ER-to-Golgi transport regulation not specifically called out.** While the summary mentions "trafficking," the curated review documents a specific role in ER-to-Golgi vesicle-mediated transport (GO:0006888) with COPII vesicle dynamics being altered in bst1 mutants.
+The prediction omits the reduced secretion, glucanase targeting and delayed cell separation reported in fission yeast (PMID:39813093). Altered COPII distribution was observed, while COPII dynamics remain unmeasured. ER-associated degradation of misfolded Gas1*p was demonstrated in budding yeast (PMID:16319176); transfer of that phenotype remains a question for fission yeast.
 
 ## Comparison with interpro2go
 
