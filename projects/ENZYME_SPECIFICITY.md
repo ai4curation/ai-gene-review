@@ -1,7 +1,7 @@
 ---
 title: "Enzyme Specificity Project"
 maturity: MATURE
-last_reviewed: 2026-12-24
+last_reviewed: 2026-12-28
 tags: [PIPELINE, FLAGSHIP]
 species: [CANAL, human, SACEN]
 genes: [LPL1, GND1, PHYKPL, eryCIII, ACADVL, ACAD9, ACADM, ACADS, HADHA, HADHB, ECHS1, HADH, ACAT1, ACAA2]
@@ -396,9 +396,33 @@ None of these is decided here; each needs a change to a gene review, the module 
   bacterial module's convention. If so, also update the module's `RESULTS.md` and the
   example in `modules/README.md`, which still describe a mapping gap.
 
-Last updated: 2026-12-26
+Last updated: 2026-12-28
 
 # NOTES
+
+## 2026-12-28
+
+**Recorded a verdict on the trusted-cutoff check and closed the TIGR01879 lead.**
+
+The Schnoes trusted-cutoff check should be adopted as a screen, not as evidence, and not as
+a validation gate. Run it on IEA and IBA enzyme rows to decide which a reviewer looks at
+first: below-cutoff and wrong-family calls lead cheaply to the paralog and wrong-reaction
+errors reviewers remove, and the competing family that passes often names the right term.
+A pass shows family membership, not catalysis (pyrC′); overlapping families can both pass
+(metXS); experiment outranks the model (PP_2325); cutoffs calibrated on prokaryotes reject
+correct eukaryotic orthologs (human HADH); and NCBIfam's own GO metadata needs checking. As
+a gate it would fail too often: in the [sweep](ENZYME_SPECIFICITY/cutoff-check/sweep/RESULTS.md),
+120 of 1025 kept rows fall below the cutoff or match another family only and 61 have no
+model, while 80 of 169 removed rows (47%) still pass; where a model exists, 87% of kept and
+53% of removed rows pass. Quote scores in `reason` as context beside the evidence an action
+rests on; never use them alone to remove a row or to overrule an experimental annotation.
+The full argument is in the [cutoff-check brief](https://claude.ai/artifact/GHRaq9M5SJkRknTDVgUFt6).
+
+TIGR01879.1, the largest lead needing family knowledge in the [NCBIfam release-table
+check](ENZYME_SPECIFICITY/ncbifam-metadata/RESULTS.md), is resolved by scoring reviewed
+UniProt members against the model: its linear-amidine hydrolase term is right only for the
+allantoate amidohydrolases among its trusted members, so the entry is WRONG_REACTION. No
+review action changes.
 
 ## 2026-12-24
 

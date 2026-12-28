@@ -385,7 +385,7 @@ or are differently named / fused in *Pseudomonas* (trpG, pheC, tyrA).
 | **aroH** | Q88LR3 | DAHP synthase (3-deoxy-D-arabino-heptulosonate-7-P synthase) |
 | **aroB** | Q88CV2 | 3-dehydroquinate synthase |
 | **aroQ** | Q88IJ6 | 3-dehydroquinate dehydratase (type II) |
-| **aroE** | Q88IJ7 | Shikimate dehydrogenase |
+| **aroE** | Q88RQ5 | Shikimate dehydrogenase (AroE class, PP_0074); the paralog PP_3002/Q88IJ7 is an Ael1-class candidate |
 | **aroK** | Q88CV1 | Shikimate kinase |
 | **aroA** | Q88M05 | EPSP synthase (3-phosphoshikimate 1-carboxyvinyltransferase) |
 | **aroC** | Q88LU7 | Chorismate synthase |
