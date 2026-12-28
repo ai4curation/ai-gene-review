@@ -1,6 +1,6 @@
 # Human ERICH2
 
-Human A1L162 is a 156-residue reviewed Swiss-Prot protein. UniProt marks acidic composition at 39–56 and 140–156. InterPro IPR026703 identifies the ERICH2 family.
+Human A1L162 is a 156-residue reviewed Swiss-Prot protein. UniProt marks acidic composition at 39–56 and 140–156. The acidic stretches lie within predicted disordered regions (29–66 and 116–156). Sequence composition alone cannot distinguish specific from incidental contacts in a two-hybrid screen. InterPro IPR026703 identifies the ERICH2 family.
 
 The Rolland screen reported SDCBP, macroH2A1 and IWS1 as ERICH2 partners. [PMID:25416956 “To ensure reproducibility, only pairs testing positive at least three times out of the four attempts and with confirmed identity were considered interacting pairs, resulting in ~14,000 distinct interacting protein pairs.”]
 
@@ -10,6 +10,6 @@ The neurodegeneration interactome reported huntingtin. The validated IntAct reco
 
 Park et al. found testis-enriched expression in human and mouse. [PMID:32561905 “Using in silico analysis, we identified Erich2, Glt6d1, Prss58, Slfnl1, Sppl2c, Stpg3, Tex33, and Tex36 as testis-abundant genes in both mouse and human.”] The Erich2 knockout was included in the mating test. [PMID:32561905 “To check the effects on male fecundity in the absence of the other candidate target genes for non-hormonal male contraception (Erich2, Prss58, Slfnl1, Sppl2c, Glt6d1, 4930568D16Rik, Glt6d1/4930568D16Rik DKO and Glt6d1/4930568D16Rik/4930402F06Rik TKO), we performed mating tests using all KO lines.”] [PMID:32561905 “The data show all KO male mice could sire pups with comparable litter size as WT controls (Table 1).”] Testis enrichment and normal litter size do not identify a molecular function.
 
-HPA v25, ENSG00000204334, reports nucleoli fibrillar center (main) and vesicles (additional), both Approved. The [cell-line table](ERICH2-source-records.md) traces CACO-2, SiHa and U2OS to HPA061010. There is one antibody and no external corroboration. The staining leaves the native subcompartment and specific vesicle type open.
+HPA v25, ENSG00000204334, reports nucleoli fibrillar center (main) and vesicles (additional), both Approved. The [cell-line table](ERICH2-source-records.md) traces CACO-2, SiHa and U2OS to HPA061010. RNA exceeds 1.0 nTPM in all three lines (7.7, 8.8 and 4.9, respectively). This makes the locations testable in expressing cells. There is one antibody and no external corroboration. HPA also reports [group enrichment in choroid plexus and testis](https://v25.proteinatlas.org/ENSG00000204334.json). The staining leaves the native subcompartment and specific vesicle type open.
 
 Literature search, 2026-12-27: ERICH2, Erich2, A1L162 and “glutamate-rich protein 2” in Europe PMC, UniProt and IntAct. CCER2 and QRICH2 are distinct genes. The mouse fecundity and human interaction studies were examined directly. The automated Perplexity provider was unavailable; the literature and source checks above were performed directly.

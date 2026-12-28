@@ -40,6 +40,7 @@ tree = release.tree("PTHR21520")
 alignment = release.alignment("PTHR21520")
 human = alignment["AN15"].upper()
 columns = [i for i, residue in enumerate(human) if residue != "-"]
+print(tree.ptn_of[tree.root])
 for node in tree.leaves_below(tree.root):
     other = alignment[node].upper()
     coverage = sum(other[i] != "-" for i in columns)

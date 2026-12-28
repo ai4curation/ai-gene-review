@@ -19,6 +19,10 @@ A1L162 | HTT | P42858 | PMID:32814053 | EBI-26254123 | psi-mi:"MI:1356"(validate
 
 HPA v25, ENSG00000204334, antibody HPA061010. Cell-line table from the [ERICH2 subcellular page](https://v25.proteinatlas.org/ENSG00000204334-ERICH2/subcellular), read 2026-12-27.
 
-HPA061010 | CACO-2 | Nucleoli fibrillar center, Vesicles
-HPA061010 | SiHa | Nucleoli fibrillar center, Vesicles
-HPA061010 | U2OS | Nucleoplasm, Nucleoli fibrillar center, Vesicles
+Antibody | Cell line | RNA (nTPM) | Scored locations
+--- | --- | ---: | ---
+HPA061010 | CACO-2 | 7.7 | Nucleoli fibrillar center, Vesicles
+HPA061010 | SiHa | 8.8 | Nucleoli fibrillar center, Vesicles
+HPA061010 | U2OS | 4.9 | Nucleoplasm, Nucleoli fibrillar center, Vesicles
+
+HPA sets the cell-line expression threshold at 1.0 nTPM. Its [v25 tissue RNA record](https://v25.proteinatlas.org/ENSG00000204334.json) reports group enrichment in choroid plexus (45.3 nTPM) and testis (155.9 nTPM).
