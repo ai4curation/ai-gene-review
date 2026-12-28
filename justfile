@@ -38,8 +38,12 @@ test: pytest doctest mypy format
 
 test-full: test pytest-integration test-examples
 
+# On CI, use every core; `loadfile` keeps each file's tests on one worker, so
+# module fixtures are built once. Locally, set CI=1 for the same.
+pytest_workers := if env("CI", "") == "" { "" } else { "-n logical --dist loadfile" }
+
 pytest:
-  uv run pytest tests packages/aigr-benchmark/tests
+  uv run pytest {{pytest_workers}} --durations=25 tests packages/aigr-benchmark/tests
 
 # Run the Node tests for the GitHub Actions guard scripts (.github/scripts/).
 # Kept out of `just test` so a missing node does not break the Python workflow;
@@ -60,7 +64,7 @@ rerecord-cassettes:
 	uv run pytest -m integration --vcr-record=all -x -v
 
 doctest:
-  uv run pytest  --doctest-modules src packages/aigr-benchmark/src projects/INTERPRO/extract_suspect_interpro_mappings.py scripts/retry_failed_reviews.py
+  uv run pytest {{pytest_workers}} --doctest-modules src packages/aigr-benchmark/src projects/INTERPRO/extract_suspect_interpro_mappings.py scripts/retry_failed_reviews.py
 
 mypy:
   uv run mypy src tests packages/aigr-benchmark/src packages/aigr-benchmark/tests --exclude "src/ai_gene_review/(datamodel|tools|export)/" --exclude "packages/aigr-benchmark/src/aigr_benchmark/datamodel/"
