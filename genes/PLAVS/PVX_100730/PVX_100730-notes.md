@@ -15,3 +15,5 @@ The separate mitochondrial signal in the donor was variable. [PMID:21129192] “
 The configured Perplexity provider was unavailable. The primary biochemical and structural papers, curated mapping lines and PANTHER assignments were checked directly.
 
 QuickGO names GO:0035999 “folate cycle”. The repository vocabulary calls the same identifier “tetrahydrofolate interconversion”. The imported label is retained.
+
+[PMID:25478836, Methods §2.6, PDB codes] “Atomic coordinates and structure factors have been deposited with the following PDB codes: 4pff for the PLP internal aldimine, 4pfn for the PLP–l-Ser external aldimine and 4oyt for the PLP–d-Ser aldimine with (6R)-5FTHF.” UniSave A5K8L9 v113 assigns position 54 as a PLP-binding feature on evidence from both structures. Its second reference links 4PFF to pyridoxal phosphate at Lys-237.

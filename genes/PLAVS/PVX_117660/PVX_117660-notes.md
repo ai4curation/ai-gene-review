@@ -21,3 +21,5 @@ The Perplexity provider was unavailable. The five primary papers cited here were
 The Sal-1 catalytic paralog PVX_100730 has direct biochemical and structural support for PLP-dependent SHMT activity. Those measurements concern a different protein. [PMID:25478836] “Here, the crystal structures of P. vivax SHMT (PvSHMT) in a binary complex with L-serine and in a ternary complex with D-serine (D-Ser) and (6R)-5-formyltetrahydrofolate (5FTHF) provide clues to the mechanism underlying the control of enzyme activity.”
 
 QuickGO names GO:0035999 “folate cycle”. The repository vocabulary calls the same identifier “tetrahydrofolate interconversion”. The imported label is retained.
+
+[PMID:19591883, Introduction, PF14_0534] “PF14_0534 contains a mitochondrial signal sequence, however, the gene sequence lacks a highly conserved active site motif found in most SHMTs [23].” The conserved-motif comparison concerns the P. falciparum donor. PLP binding by native PVX_117660 remains unresolved.
