@@ -55,6 +55,8 @@ the row is worth keeping with a corrected citation — or whether the row is spu
 ## Other rows
 
 `GO:0007596` blood coagulation is `MODIFY`ed laterally, as on SERPIND1 and TFPI in this
-batch. `GO:0097421` liver regeneration is an Ensembl ortholog transfer kept as non-core
-without endorsement; unlike the ANXA2 rows in the previous batch I did **not** follow it to
-the donor's evidence, and the reason says so rather than implying a check I did not make.
+batch. `GO:0097421` liver regeneration is an Ensembl ortholog transfer kept as non-core; unlike the ANXA2 rows in the
+previous batch I did **not** follow it to the donor's evidence, and the reason says so rather than implying a
+check I did not make. (Correction, 2026-12-28: this paragraph previously said the row was kept "without
+endorsement". The reason now rests the verdict on positive plausibility instead, so the row is kept on that
+ground rather than on an absence of argument against it.)
