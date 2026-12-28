@@ -48,6 +48,11 @@ sufficient:
   exact PTN id with a positive, non-negated IBD row. PTNs *cited as evidence*
   ``source_id`` are also checked, but only for attestation (PAINT slice or a
   machine-fetched ``*-goa.tsv``), since IRD/IKR nodes are legitimate provenance.
+* **Clade nodes** in ``family.clade_nodes`` delimit membership only and need no
+  IBD. They are checked against the family tree of the pinned PANTHER release:
+  the node must be in the tree of a family the descriptor names, and the
+  representative members that are leaves of that tree must sit below it (see
+  ``ai_gene_review.validation.module_clade_nodes``).
 * **Family membership**: a descriptor's declared family must actually contain the
   protein it names in ``representative_members``, per PANTHER's sequence
   classification (the member index built into ``.cache/panther/panther-members-<release>.tsv``
@@ -86,7 +91,7 @@ import sys
 from dataclasses import dataclass, field
 from pathlib import Path
 from enum import Enum
-from typing import Callable, Dict, Iterator, List, NamedTuple, Optional, Set, Tuple
+from typing import Callable, Dict, Iterator, List, Mapping, NamedTuple, Optional, Set, Tuple
 
 import yaml
 
@@ -97,6 +102,12 @@ from ai_gene_review.etl.panther_families import (
     load_member_index_alternates,
     load_subfamily_counts,
     member_index_path,
+)
+from ai_gene_review.etl.panther_trees import load_family as load_panther_tree
+from ai_gene_review.validation.module_clade_nodes import (
+    TreeLoader,
+    iter_clade_node_uses,
+    validate_clade_nodes,
 )
 from ai_gene_review.validation.quote_check import Outcome as QuoteOutcome
 from ai_gene_review.validation.quote_check import check_document
@@ -156,10 +167,21 @@ _FAILED_ADAPTERS: Set[str] = set()
 
 @dataclass(frozen=True)
 class GoBranchConstraint:
-    """Expected GO branch for a direct term in a known module slot."""
+    """Expected GO branch(es) for a direct term in a known module slot.
 
-    root_id: str
+    A term passes when it is under any of ``root_ids``.
+
+    >>> GoBranchConstraint(("GO:0110165", "GO:0044423"), "x").roots_text
+    'GO:0110165 or GO:0044423'
+    """
+
+    root_ids: Tuple[str, ...]
     branch_label: str
+
+    @property
+    def roots_text(self) -> str:
+        """Human-readable list of the accepted roots."""
+        return " or ".join(self.root_ids)
 
 
 @dataclass(frozen=True)
@@ -227,26 +249,28 @@ class PaintAnnotationRow:
         return accessions
 
 
+_LOCATION_CONSTRAINT = GoBranchConstraint(
+    ("GO:0110165", "GO:0044423"),
+    "cellular anatomical entity or virion component",
+)
+
 GO_BRANCH_CONSTRAINTS: Dict[str, GoBranchConstraint] = {
     # MolecularFunctionDescriptor-bearing participant/function slots.
-    "function": GoBranchConstraint("GO:0003674", "molecular function"),
-    "required_function": GoBranchConstraint("GO:0003674", "molecular function"),
+    "function": GoBranchConstraint(("GO:0003674",), "molecular function"),
+    "required_function": GoBranchConstraint(("GO:0003674",), "molecular function"),
     # BiologicalProcessDescriptor-bearing annoton slot.
-    "processes": GoBranchConstraint("GO:0008150", "biological process"),
-    # CellularComponentDescriptor-bearing location slots. Use GO:0110165 to
-    # mirror GOCellularLocationEnum, excluding protein-containing complexes.
-    "locations": GoBranchConstraint("GO:0110165", "cellular anatomical entity"),
-    "cellular_components": GoBranchConstraint(
-        "GO:0110165", "cellular anatomical entity"
-    ),
-    "source_location": GoBranchConstraint(
-        "GO:0110165", "cellular anatomical entity"
-    ),
-    "destination_location": GoBranchConstraint(
-        "GO:0110165", "cellular anatomical entity"
-    ),
+    "processes": GoBranchConstraint(("GO:0008150",), "biological process"),
+    # CellularComponentDescriptor-bearing location slots. Mirror
+    # GOCellularLocationEnum: GO:0110165 or GO:0044423 (GORULE:0000061),
+    # excluding protein-containing complexes.
+    "locations": _LOCATION_CONSTRAINT,
+    "cellular_components": _LOCATION_CONSTRAINT,
+    "source_location": _LOCATION_CONSTRAINT,
+    "destination_location": _LOCATION_CONSTRAINT,
     # ProteinComplexDescriptor-bearing participant slot.
-    "protein_complex": GoBranchConstraint("GO:0032991", "protein-containing complex"),
+    "protein_complex": GoBranchConstraint(
+        ("GO:0032991",), "protein-containing complex"
+    ),
 }
 
 GO_ASPECT_BY_SLOT: Dict[str, str] = {
@@ -359,8 +383,8 @@ def iter_typed_go_terms(obj: object, path: str = "$") -> Iterator[TypedGoTerm]:
     get branch-checked.
 
     >>> doc = {"function": {"term": {"id": "GO:1", "label": "x"}}}
-    >>> [(t.path, t.curie, t.constraint.root_id) for t in iter_typed_go_terms(doc)]
-    [('$.function.term', 'GO:1', 'GO:0003674')]
+    >>> [(t.path, t.curie, t.constraint.root_ids) for t in iter_typed_go_terms(doc)]
+    [('$.function.term', 'GO:1', ('GO:0003674',))]
     >>> list(iter_typed_go_terms({"concepts": [{"term": {"id": "GO:1", "label": "x"}}]}))
     []
     """
@@ -1129,7 +1153,7 @@ def validate_family_members(
     paint_index: Optional[PaintIndex] = None,
     subfamily_counts: Optional[Dict[str, int]] = None,
     alternates: Optional[Dict[str, str]] = None,
-    previous: Optional[Tuple[str, Dict[str, str]]] = None,
+    previous: Optional[Tuple[str, Mapping[str, str]]] = None,
 ) -> Tuple[List[str], List[str]]:
     """Check that a declared PANTHER family really contains its own members.
 
@@ -1438,8 +1462,8 @@ def compare_label(
 
 def defer_previous_release_panther_terms(
     terms: List[Tuple[str, str]],
-    current_names: Dict[str, str],
-    previous_names: Dict[str, str],
+    current_names: Mapping[str, str],
+    previous_names: Mapping[str, str],
     previous_release: str,
 ) -> Tuple[List[Tuple[str, str]], List[str]]:
     """Set aside PANTHER terms that were right in the previous release (switch window).
@@ -1520,10 +1544,12 @@ def validate_terms(
 
     for curie, label in terms:
         if PTN_ID_RE.match(curie):
-            # PTN ancestral nodes share the PANTHER prefix but are not in the
-            # PANTHER OBO (which covers families/subfamilies). They get a
-            # stronger check than existence in validate_paint_ptns: a declared
-            # node must carry real, positive, non-negated PAINT IBD support.
+            # PTN nodes share the PANTHER prefix but are not in the PANTHER OBO
+            # (which covers families/subfamilies). An ancestral node gets a
+            # stronger check than existence in validate_paint_ptns (it must
+            # carry positive, non-negated PAINT IBD support); a clade node is
+            # checked against its family tree, and its label against the bare
+            # id, in validate_clade_nodes.
             continue
         prefix = curie.split(":", 1)[0] if ":" in curie else curie
         if prefix not in adapter_map:
@@ -1647,26 +1673,30 @@ def validate_go_branches(
         if not term.curie.startswith("GO:"):
             errors.append(
                 f"{term.path}: expected {term.constraint.branch_label} GO term "
-                f"under {term.constraint.root_id}, got {term.curie}"
+                f"under {term.constraint.roots_text}, got {term.curie}"
             )
             continue
 
-        status = branch_resolver(term.curie, term.constraint.root_id)
-        if status == "ok":
+        statuses: List[str] = []
+        for root_id in term.constraint.root_ids:
+            statuses.append(branch_resolver(term.curie, root_id))
+            if statuses[-1] == "ok":
+                break
+        if statuses[-1] == "ok":
             continue
-        if status == "unavailable":
+        if "unavailable" in statuses:
             warnings.append(
                 f"Could not consult GO branch hierarchy for {term.curie} at "
                 f"{term.path}; branch not validated"
             )
             continue
-        if status == "not_found":
+        if "not_found" in statuses:
             # Term-label validation already reports the missing id; avoid a
             # redundant branch error for the same bad CURIE.
             continue
         errors.append(
             f"{term.path}: expected {term.constraint.branch_label} GO term under "
-            f"{term.constraint.root_id}, got {term.curie} ({term.label})"
+            f"{term.constraint.roots_text}, got {term.curie} ({term.label})"
         )
 
     return errors, warnings
@@ -1915,6 +1945,7 @@ def validate_module_file(
     family_reviews_dir: Optional[Path] = None,
     pfam_reviews_dir: Optional[Path] = None,
     term_cache: Optional[Dict[Tuple[str, str], Tuple[str, Optional[str], Set[str]]]] = None,
+    tree_loader: Optional[TreeLoader] = None,
 ) -> ModuleValidationResult:
     """Validate module grounding, structure, evidence, and functional agreement.
 
@@ -1928,6 +1959,9 @@ def validate_module_file(
     and explicit family exclusions block. Results include structured findings.
     ``term_cache`` can share ontology lookups across one immutable batch; it
     does not cache document validation or persist across CLI runs.
+    ``tree_loader`` returns the PANTHER tree of a family for the
+    ``family.clade_nodes`` check; by default trees are fetched and cached by
+    ``ai_gene_review.etl.panther_trees`` only when a module declares clade nodes.
     """
     path = Path(path)
     project_root = Path(__file__).resolve().parents[3]
@@ -1958,20 +1992,17 @@ def validate_module_file(
 
     # During a PANTHER switch, ids, labels and memberships that were right in the
     # release being left are warnings until remapped (PANTHER_PREVIOUS_RELEASE).
-    from ai_gene_review.validation.family_residue_validator import (
-        _panther_index,
-        _previous_release,
-    )
+    from ai_gene_review.etl.panther_families import panther_artifacts, previous_release
 
-    panther_artifacts = panther_dir or project_root / "interpro" / "panther"
-    previous = _previous_release(panther_artifacts)
+    panther_root = panther_dir or project_root / "interpro" / "panther"
+    previous = previous_release(panther_root)
 
     member_errors, member_warnings = validate_family_members(
         list(iter_family_member_uses(doc)),
         member_index,
         paint_index,
         alternates=alternates,
-        subfamily_counts=load_subfamily_counts(panther_artifacts / "panther.obo"),
+        subfamily_counts=load_subfamily_counts(panther_root / "panther.obo"),
         previous=None if previous is None else (previous.release, previous.members),
     )
 
@@ -1979,7 +2010,7 @@ def validate_module_file(
     transition_warnings: List[str] = []
     if previous is not None:
         terms, transition_warnings = defer_previous_release_panther_terms(
-            terms, _panther_index(panther_artifacts)[0], previous.labels, previous.release
+            terms, panther_artifacts(panther_root).names, previous.labels, previous.release
         )
     errors, warnings = validate_terms(terms, adapter_map, resolver, label_aliases)
     warnings.extend(transition_warnings)
@@ -2024,6 +2055,14 @@ def validate_module_file(
             )
         )
 
+    clade_uses = list(iter_clade_node_uses(doc))
+    if clade_uses:
+        clade_errors, clade_warnings = validate_clade_nodes(
+            clade_uses, tree_loader or load_panther_tree
+        )
+        errors.extend(clade_errors)
+        warnings.extend(clade_warnings)
+
     # Conformance: verify every `conforms_to` bundle against its template motif.
     # Templates are sibling module files, so they are resolved from the file's
     # own directory. Errors block; warnings/info are advisory.
@@ -2031,6 +2070,8 @@ def validate_module_file(
     errors.extend(conformance_errors)
     warnings.extend(conformance_warnings)
     errors.extend(validate_module_refs(doc, path.parent, path.stem))
+
+    errors.extend(validate_leaf_grounding_completeness(doc))
 
     # Reaction chaining: advisory only (never blocks). A `chaining_status`
     # override on a connection acknowledges a known gap and suppresses its
@@ -2076,6 +2117,26 @@ def validate_module_file(
             errors.append(message)
         elif finding["severity"] == "warning":
             warnings.append(message)
+
+    # Process fit of exemplars: a receptor or ligand exemplar that GOA places
+    # only in a sibling pathway of the one this module asserts. Advisory.
+    from ai_gene_review.module_process_conformance import module_process_conformance
+
+    if not resolver_was_injected:
+        process_conformance = module_process_conformance(
+            doc,
+            gene_index=gene_index,
+            genes_dir=genes_dir if genes_dir is not None else project_root / "genes",
+            go_adapter=adapter_map.get("GO"),
+        )
+        if process_conformance["failure"]:
+            warnings.append(f"Process conformance not checked: {process_conformance['failure']}")
+        for finding in process_conformance["rows"]:
+            if finding["severity"] == "warning":
+                warnings.append(
+                    f"Process conformance [{finding['status']}] {finding['annoton_id']} "
+                    f"({finding['participant_id']}): {finding['message']}"
+                )
 
     # Reference titles: every literature reference (PMID/DOI ``id``/``source_id``
     # paired with a ``title``) must match the fetched/cached publication title
@@ -2313,6 +2374,43 @@ def validate_feedback_loops(doc: object) -> List[str]:
     ]
 
 
+def validate_leaf_grounding_completeness(doc: object) -> List[str]:
+    """Require completed concrete modules to ground every leaf participant.
+
+    Draft modules are allowed to bottom out in an abstract selector while the
+    curator is still finding exemplar accessions. Once a concrete module is
+    marked ``status: COMPLETE``, every terminal participant role should name at
+    least one concrete UniProtKB protein representative or a concrete
+    non-protein participant id. Reusable templates with ``scope: ABSTRACT`` are
+    skipped by the shared QC helper because they are intentionally gene-free.
+    A terminal node marked ``intentionally_ungrounded`` is skipped too when the
+    curator has explicitly recorded that the role is distributed/open-ended
+    rather than awaiting a representative.
+    """
+    if not isinstance(doc, dict):
+        return []
+    if str(doc.get("status") or "").strip().upper() != "COMPLETE":
+        return []
+
+    # Imported here to avoid pulling renderer/QC dependencies into module load.
+    from ai_gene_review.module_qc import leaf_nodes_missing_representatives
+
+    errors: List[str] = []
+    for gap in leaf_nodes_missing_representatives(doc):
+        node_id = gap.get("id") or "<unknown>"
+        label = gap.get("label") or node_id
+        selector_types = gap.get("selector_types") or []
+        selector_text = ", ".join(selector_types) if selector_types else "none"
+        errors.append(
+            "Completeness: COMPLETE concrete modules must ground every leaf to "
+            "at least one concrete protein representative or non-protein "
+            f"participant; leaf {node_id!r} "
+            f"({label}) has {gap.get('annoton_count', 0)} annoton(s) "
+            f"with selector_types: {selector_text}"
+        )
+    return errors
+
+
 def validate_executable_models(
     doc: object, repo_root: Path
 ) -> Tuple[List[str], List[str]]:
@@ -2325,9 +2423,14 @@ def validate_executable_models(
     states or cannot be checked, and a model file that does not exist under
     ``repo_root``. These are curator-authored claims, so a mismatch is an error,
     like a wrong term id. Warnings: scenarios on a model this check cannot run
-    (external or non-Boolean), which are recorded but never verified.
+    (external, or a module-derived type other than Boolean, agent-based or
+    constraint-based), which are recorded but never verified; and connections by which
+    a step regulates itself, which no executable model includes.
     """
-    from ai_gene_review.module_boolean import activation_logic_findings
+    from ai_gene_review.module_boolean import (
+        activation_logic_findings,
+        self_regulation_findings,
+    )
     from ai_gene_review.module_dynamics import (
         run_declared_scenarios,
         unchecked_scenario_models,
@@ -2346,9 +2449,11 @@ def validate_executable_models(
                 )
     warnings = [
         f"Executable model {model_id}: its scenarios are not checked "
-        "(only module-derived Boolean and agent-based models are simulated)"
+        "(only module-derived Boolean, agent-based and constraint-based models "
+        "are simulated)"
         for model_id in unchecked_scenario_models(doc)
     ]
+    warnings += [f"Connection {p}" for p in self_regulation_findings(doc)]
     logic_errors = [f"Activation logic: {p}" for p in activation_logic_findings(doc)]
     if logic_errors:
         return errors + logic_errors, warnings

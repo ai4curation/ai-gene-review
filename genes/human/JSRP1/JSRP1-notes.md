@@ -1,0 +1,13 @@
+# JSRP1 (JP-45)
+
+Mouse skeletal muscle JP-45 is a junctional membrane protein that associates with CaV1.1 and calsequestrin. [PMID:12871958, “JP-45 is a novel integral protein constituent of the skeletal muscle sarcoplasmic reticulum junctional face membrane. We identified its primary structure from a cDNA clone isolated from a mouse skeletal muscle cDNA library.”] [PMID:12871958, “Co-immunoprecipitation experiments with a monoclonal antibody against JP-45 show that JP-45 interacts with the alpha1.1 subunit voltage-gated calcium channel and calsequestrin.”]
+
+Channel binding and C2C12 depletion experiments connect JP-45 to CaV1.1 functional expression. [PMID:16638807, “JP-45 interacts with two distinct and functionally relevant domains of Cav1.1, the I-II loop and the C-terminal region.”] [PMID:16638807, “The functional effect of JP-45 on Cav1.1 activity was assessed by investigating charge movement in differentiated C2C12 myotubes after overexpression or depletion of JP-45.”] [PMID:16638807, “JP-45 depletion decreased both the content of Cav1.1 and peak charge-movements.”]
+
+Mouse Jsrp1 loss reduces skeletal muscle force. [PMID:18077436, “This study demonstrates that deletion of the gene encoding the sarcoplasmic reticulum protein JP45 results in decreased muscle strength in young mice.”] [PMID:18077436, “Specifically, this loss of muscle strength in JP45 knockout mice is caused by decreased functional expression of the voltage-dependent Ca(2+) channel Ca(v)1.1, which is the molecule that couples membrane depolarization and calcium release from the sarcoplasmic reticulum.”]
+
+Human variant myotubes and reconstituted mouse fibers both show reduced depolarization sensitivity. [PMID:22927026, “In order to study the functional effects of the JP-45 polymorphisms we used two complementary approaches: (i) we studied calcium homeostasis in myotubes from MHN/MHE individuals negative for RYR1 mutations and endogenously expressing the variants and (ii) reconstituted skeletal muscles from JP-45 KO mice (Delbono et al., 2007) with either wild type cDNA or the cDNA carrying either variant of JP-45 and studied the electrophysiological characteristics of the DHPR from isolated FDB fibres.”] [PMID:22927026, “Both approaches gave similar results in that the sensitivity of the voltage sensor was shifted to higher depolarizing voltages/KCl concentrations in cells carrying either variant.”]
+
+HuRI measured binary interactions across the human proteome. [PMID:32296183, “Here we present a human 'all-by-all' reference interactome map of human binary protein interactions, or 'HuRI'.”]
+
+The Perplexity research provider was unavailable. Evidence above comes from the primary publications.

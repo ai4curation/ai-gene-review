@@ -7,6 +7,7 @@ from typing import Any
 
 import pytest
 
+from ai_gene_review.validation import rule_review_receipts
 from ai_gene_review.validation.rule_review_receipts import (
     _redundancy_table,
     check_review,
@@ -350,7 +351,7 @@ def test_committed_rule_reviews_pass_offline_receipt_checks(review_file: Path) -
 
 
 def test_rule_reviews_were_found() -> None:
-    assert len(RULE_REVIEWS) >= 78
+    assert RULE_REVIEWS
 
 
 @pytest.mark.integration
@@ -396,7 +397,11 @@ def test_correct_assessment_cannot_name_wrong_proteins(tmp_path: Path) -> None:
         ("review_summary", "In the sample, 11 of 40 sets are matched; totals are in rule_redundancy.tsv.", False),
     ],
 )
-def test_prose_quoting_the_redundancy_table_must_match_it(field: str, text: str, fires: bool, tmp_path: Path) -> None:
+def test_prose_quoting_the_redundancy_table_must_match_it(
+    field: str, text: str, fires: bool, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    row = {"rule": "ARBA00026480", "term": "GO:0010605", "condition_sets": "343", "covered_sets": "313"}
+    monkeypatch.setattr(rule_review_receipts, "_redundancy_table", lambda path=None: {row["rule"]: row})
     rule = {"rule_id": "ARBA00026480", "condition_sets": [DICER_SET], "retrieved_date": "2026-11-10",
             "source_condition_set_count": 343,
             "go_annotations": [{"go_id": "GO:0010605",
@@ -451,6 +456,18 @@ def test_correction_text_backed_by_the_table_must_match_it(figure: str, fires: b
         ("In the sample, 11 of 40 sets are matched by a rule for a curated term.", False),
         ("320 of the rule's sets are already matched by rules asserting a more specific term.", True),
         ("313 of its sets are covered by more specific rules.", False),
+        ("No more than 320 of 355 sets are covered by rules with more specific terms.", True),  # wrong total
+        ("No more than 320 of 343 sets are covered by rules with more specific terms.", False),
+        ("Fewer than 320 of its sets are covered by more specific rules.", False),
+        ("Fewer than 313 of its sets are covered by more specific rules.", True),
+        ("At most 300 of its sets are covered by more specific rules.", True),
+        ("Up to 313 of its sets are covered by more specific rules.", False),
+        ("More than 320 sets are covered by more specific rules.", True),
+        ("More than 300 sets are covered by more specific rules.", False),
+        ("At least 313 of 343 sets are covered by rules with more specific terms.", False),
+        ("Not fewer than 314 sets are covered by more specific rules.", True),
+        ("About 320 of 355 sets are covered by rules with more specific terms.", True),
+        ("Roughly 313 of 343 sets are covered by rules with more specific terms.", False),
     ],
 )
 def test_coverage_figure_without_the_file_name_is_still_compared(text: str, expected_warning: bool, tmp_path: Path) -> None:

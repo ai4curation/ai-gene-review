@@ -22,6 +22,8 @@ from ruamel.yaml.comments import CommentedMap
 from ruamel.yaml.tokens import ScalarToken
 from typing import Tuple, Optional, List, Dict, Any
 import requests
+
+from ai_gene_review import uniprot_http
 import time
 import yaml
 import re
@@ -800,7 +802,7 @@ def expand_organism_name(organism: str) -> str:
             # Query UniProt taxonomy API
             url = "https://rest.uniprot.org/taxonomy/stream"
             params = {"query": f"mnemonic:{organism}", "format": "json", "size": "1"}
-            response = requests.get(url, params=params, timeout=10)
+            response = uniprot_http.requests_get(url, params=params, timeout=10)
             response.raise_for_status()
 
             results = response.json().get("results", [])
@@ -815,7 +817,7 @@ def expand_organism_name(organism: str) -> str:
             # Query UniProt taxonomy API with taxon ID
             url = "https://rest.uniprot.org/taxonomy/stream"
             params = {"query": f"id:{organism}", "format": "json", "size": "1"}
-            response = requests.get(url, params=params, timeout=10)
+            response = uniprot_http.requests_get(url, params=params, timeout=10)
             response.raise_for_status()
 
             results = response.json().get("results", [])
@@ -839,7 +841,7 @@ def get_organism_name_from_uniprot(uniprot_id: str) -> Optional[str]:
     """
     try:
         url = f"https://rest.uniprot.org/uniprotkb/{uniprot_id}?format=json&fields=organism_name"
-        response = requests.get(url, timeout=10)
+        response = uniprot_http.requests_get(url, timeout=10)
         response.raise_for_status()
 
         data = response.json()
@@ -918,7 +920,7 @@ def _resolve_taxon_name(taxon_id: str) -> str:
         # UniProt taxonomy API scientificName -- the string QuickGO mirrors.
         url = "https://rest.uniprot.org/taxonomy/stream"
         params = {"query": f"id:{taxon_id}", "format": "json", "size": "1"}
-        response = requests.get(url, params=params, timeout=10)
+        response = uniprot_http.requests_get(url, params=params, timeout=10)
         response.raise_for_status()
         results = response.json().get("results", [])
         name = ""
@@ -1007,7 +1009,7 @@ def resolve_organism_code_to_taxon(organism_code: str) -> Optional[str]:
         # Query UniProt taxonomy API with the mnemonic
         url = "https://rest.uniprot.org/taxonomy/stream"
         params = {"query": f"mnemonic:{organism_code}", "format": "json", "size": "1"}
-        response = requests.get(url, params=params, timeout=10)
+        response = uniprot_http.requests_get(url, params=params, timeout=10)
         response.raise_for_status()
 
         results = response.json().get("results", [])
@@ -1109,7 +1111,7 @@ def uniprot_by_gene_taxon(
 
     # Make request
     url = "https://rest.uniprot.org/uniprotkb/stream"
-    response = requests.get(url, params=params, timeout=30)
+    response = uniprot_http.requests_get(url, params=params, timeout=30)
     response.raise_for_status()
 
     # Parse results
@@ -1251,7 +1253,7 @@ def fetch_uniprot_data(uniprot_id: str) -> str:
         ValueError: If UniProt data cannot be fetched
     """
     url = f"https://rest.uniprot.org/uniprotkb/{uniprot_id}.txt"
-    response = requests.get(url)
+    response = uniprot_http.requests_get(url, timeout=60)
 
     if response.status_code != 200:
         raise ValueError(
@@ -1274,12 +1276,13 @@ def _goa_results_to_tsv(results: List[Dict[str, Any]]) -> str:
     Sorts (IBA first, then newest date, then GO id), projects each result to the
     16 TSV columns, deduplicates byte-identical rows, and backfills the
     ``TAXON NAME`` column from ``taxonId`` when QuickGO did not supply a
-    ``taxonName`` (its ``includeFields=taxonName`` path returns HTTP 500 while
-    ``goName`` and ``name`` still work). The projection is deterministic given the
-    results; its only external touchpoint is the ``_resolve_taxon_name`` taxonomy
-    lookup, used solely to backfill ``TAXON NAME`` when ``taxonName`` is absent
-    (and offline for the common taxa), so the function is straightforward to test
-    with synthetic results.
+    ``taxonName`` (QuickGO's ``includeFields=taxonName`` path has returned HTTP
+    500s, read timeouts, and empty result sets while ``goName`` and ``name`` still
+    work). The projection is deterministic given the results; its only external
+    touchpoint is the ``_resolve_taxon_name`` taxonomy lookup, used solely to
+    backfill ``TAXON NAME`` when ``taxonName`` is absent (and offline for the
+    common taxa), so the function is straightforward to test with synthetic
+    results.
 
     >>> rows = _goa_results_to_tsv([
     ...     {"geneProductId": "UniProtKB:O43511", "goId": "GO:0005886",
@@ -1379,12 +1382,10 @@ def fetch_goa_data(uniprot_id: str) -> str:
     are deduplicated after projection, so annotations that differ only in fields the
     TSV does not represent (such as annotation extensions) collapse to one row.
 
-    ``taxonName`` is requested from QuickGO as before; while QuickGO's
-    ``includeFields=taxonName`` path returns HTTP 500, the request is retried
-    once without it and the ``TAXON NAME`` column is backfilled from ``taxonId``
-    (``goName`` and ``name`` are unaffected). When EBI restores the endpoint the
-    retry never triggers and ``taxonName`` is used verbatim, so the behaviour
-    reverts automatically.
+    QuickGO's ``includeFields=taxonName`` path has returned HTTP 500s, read
+    timeouts, and empty result sets while ``goName`` and ``name`` still work, so
+    only the stable display fields are requested and ``TAXON NAME`` is backfilled
+    from ``taxonId``.
 
     Args:
         uniprot_id: UniProt accession ID
@@ -1404,10 +1405,6 @@ def fetch_goa_data(uniprot_id: str) -> str:
     page = 1
     limit = 200  # QuickGO's actual max limit per page (not 400!)
     expected_total = 0
-    # Request taxonName as normal; drop it (for the rest of this fetch) only if
-    # QuickGO rejects it with a 500, so behaviour reverts automatically once EBI
-    # fixes it.
-    include_taxon_name = True
     max_transient_retries = 3  # per page, for errors unrelated to taxonName
     transient_retries = 0
 
@@ -1415,8 +1412,6 @@ def fetch_goa_data(uniprot_id: str) -> str:
         # Build URL with properly formatted parameters
         # QuickGO expects multiple includeFields parameters, not an array
         params = [("geneProductId", uniprot_id), ("includeFields", "goName")]
-        if include_taxon_name:
-            params.append(("includeFields", "taxonName"))
         params.append(("includeFields", "name"))
         params.append(("limit", str(limit)))
 
@@ -1460,18 +1455,10 @@ def fetch_goa_data(uniprot_id: str) -> str:
             page += 1
 
         except requests.exceptions.RequestException as e:
-            status = getattr(getattr(e, "response", None), "status_code", None)
-            if include_taxon_name and status == 500:
-                # QuickGO currently 500s specifically on includeFields=taxonName.
-                # Drop it for the rest of this fetch and retry this page; TAXON NAME
-                # is backfilled from taxonId in _goa_results_to_tsv. When EBI fixes
-                # the field this branch never runs and taxonName is used verbatim.
-                include_taxon_name = False
-                continue
             if transient_retries < max_transient_retries:
-                # A genuine transient error (timeout, 5xx other than the taxonName
-                # 500, connection reset): back off and retry the same page rather
-                # than aborting a multi-page fetch on one blip.
+                # A genuine transient error (timeout, 5xx, connection reset):
+                # back off and retry the same page rather than aborting a
+                # multi-page fetch on one blip.
                 transient_retries += 1
                 time.sleep(min(2**transient_retries, 8))
                 continue

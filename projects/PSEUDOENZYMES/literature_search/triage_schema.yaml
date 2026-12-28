@@ -1,0 +1,160 @@
+id: https://w3id.org/ai4curation/ai-gene-review/pseudoenzyme-triage
+name: pseudoenzyme_triage
+title: Pseudoenzyme literature triage
+description: >-
+  Curator triage of papers from the pseudoenzyme literature search
+  (search.py). Each paper is placed in one category describing what it shows
+  about the catalytic activity of a named gene product.
+prefixes:
+  linkml: https://w3id.org/linkml/
+  PMID: http://identifiers.org/pubmed/
+  GO: http://purl.obolibrary.org/obo/GO_
+default_prefix: pseudoenzyme_triage
+default_range: string
+imports:
+  - linkml:types
+
+classes:
+  TriageSet:
+    tree_root: true
+    attributes:
+      description:
+      triaged_by:
+        required: true
+      triage_date:
+        range: date
+        required: true
+      scope:
+        description: Which search-results.tsv rows were read, and how they were chosen.
+        required: true
+      papers:
+        range: TriagedPaper
+        multivalued: true
+        inlined_as_list: true
+
+  TriagedPaper:
+    description: One paper and the curator's reading of it.
+    attributes:
+      paper:
+        identifier: true
+        description: PMID:n, or the Europe PMC source:id when there is no PMID.
+      first_publication_date:
+        range: date
+        required: true
+      gene_product:
+        description: The protein the claim is about, as named in the paper.
+      organism:
+      uniprot:
+        description: UniProtKB accession, only when resolved unambiguously.
+        pattern: "^[A-Z0-9]{6,10}$"
+      family:
+        description: The enzyme family whose activity is in question.
+      activity:
+        description: The catalytic activity tested or claimed absent.
+      category:
+        range: TriageCategoryEnum
+        required: true
+      blocker:
+        range: BlockerEnum
+        description: For A_UNVERIFIED papers, what stops a NOT annotation.
+      text_read:
+        range: TextReadEnum
+        required: true
+      positive_control:
+        description: The active comparator assayed under the same conditions, when the paper names one.
+      rationale:
+        required: true
+      proposed_not_term:
+        description: GO term ids for proposed NOT annotations (category A only).
+        multivalued: true
+        pattern: "^GO:\\d{7}$"
+      contradicted_annotations:
+        description: >-
+          Current GOA rows, on the proposed NOT term or a descendant, that the NOT
+          contradicts, one per row. Experimental evidence codes mark a dispute;
+          electronic, phylogenetic or author-statement codes mark a correction.
+          Empty when the NOT is prospective.
+        range: ContradictedAnnotation
+        multivalued: true
+        inlined_as_list: true
+      domain_level:
+        range: boolean
+        description: >-
+          The inactivity claim is about one domain of a protein whose other domain
+          (or the protein as a whole) is active.
+      review_path:
+        description: Gene review that carries the proposed NOT annotation.
+
+  ContradictedAnnotation:
+    description: One current GOA row that a proposed NOT contradicts.
+    attributes:
+      term:
+        required: true
+        pattern: "^GO:\\d{7}$"
+      evidence_code:
+        range: EvidenceCodeEnum
+        required: true
+      reference:
+        required: true
+
+enums:
+  EvidenceCodeEnum:
+    permissible_values:
+      EXP: {}
+      IDA: {}
+      IPI: {}
+      IMP: {}
+      IGI: {}
+      IEP: {}
+      HDA: {}
+      HMP: {}
+      HTP: {}
+      IBA: {}
+      ISS: {}
+      ISO: {}
+      IEA: {}
+      NAS: {}
+      TAS: {}
+      IC: {}
+
+  TriageCategoryEnum:
+    permissible_values:
+      A_ABSENCE_SHOWN:
+        description: >-
+          Direct experimental evidence that the protein lacks activity X, under
+          conditions where an active family member (or a positive control)
+          works. A GO NOT candidate.
+      A_UNVERIFIED:
+        description: >-
+          The paper reports absence of activity, but the control or the full
+          text could not be checked (abstract only, no control described) or
+          the accession could not be resolved. No NOT this round.
+      B_RESIDUES_LOST_NOT_TESTED:
+        description: Catalytic residues lost or structure incompatible with catalysis, activity not assayed. Sequence or structure evidence only.
+      C_REDUCED_OR_OTHER_SUBSTRATE:
+        description: Reduced but not absent activity, activity on a different substrate, or a catalytically dead domain within an active protein. No NOT.
+      D_LOOSE_OR_RESTATED:
+        description: >-
+          "Pseudo" or "catalytically inactive" used loosely, or a known
+          pseudoenzyme's inactivity restated from earlier work without new data.
+      E_OFF_TARGET:
+        description: >-
+          Not about a natural catalytically inactive homolog: engineered
+          catalytic-dead mutants, disease variants, or unrelated uses of the
+          matched phrase.
+
+  BlockerEnum:
+    permissible_values:
+      NO_CONTROL_OR_FULL_TEXT:
+        description: >-
+          An evidence gap: no positive control is described, or the full text
+          that would show one could not be read.
+      ACCESSION_UNRESOLVED:
+        description: >-
+          A curation gap: the evidence looks sufficient, but the assayed protein
+          has not been mapped unambiguously to a UniProt accession.
+
+  TextReadEnum:
+    permissible_values:
+      FULL_TEXT:
+      ABSTRACT_ONLY:

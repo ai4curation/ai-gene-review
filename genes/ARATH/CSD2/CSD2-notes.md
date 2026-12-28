@@ -16,3 +16,7 @@
 - **Audit of `GO:0035195` (`miRNA-mediated post-transcriptional gene silencing`):**
   - Both UniProt/QuickGO (`CSD2-goa.tsv`) and TAIR (`tair.gaf.gz`, recorded in `file:projects/THLAR_OILSEED/mirna_targets/goa_tair_mirna_annotations.tsv`) annotate `CSD2` (`O78310` / `AT2G28190`) as `involved_in` `GO:0035195` (`miRNA-mediated post-transcriptional gene silencing`) with evidence code `IEP` citing `PMID:16861386`.
   - Per GO biological process curation rules, being the cleaved mRNA substrate of `miR398`-loaded RISC does not make the chloroplastic Cu/Zn superoxide dismutase enzyme a participant in the miRNA silencing pathway. Exactly as for `CSD1`, this annotation is `REMOVE`d.
+
+## 2026-12-04: re-review of REMOVE actions
+
+- GO:0048046 apoplast (HDA, PMID:18538804) is now MARK_AS_OVER_ANNOTATED, not REMOVE. The detection in apoplastic wash fluid has not been refuted; what is doubted is that it shows a resident extracellular pool [PMID:15772282 "CSD1 encodes a Cu/ZnSOD active in the cytosol, and CSD2 encodes a Cu/ZnSOD active in the chloroplast stroma."].

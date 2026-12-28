@@ -58,3 +58,10 @@ PAINT places GO:0046429 at PTN000765215 and chloroplast at PTN000765210, with At
 itself among the experimental seeds (expected, not circular). Plant HDS belongs to the
 long "plant-type" IspG (IPR017178, PIRSF037336) with an extra central domain
 [PMID:11943178 "contains two structural domains that are absent in the E. coli protein: an N-terminal extension and a central domain of 30 kDa"].
+
+
+## PANTHER 19.0 IBA phylogenetic audit (2026-12-15)
+- Generated `ISPG-phylo.yaml`: `ARATH/ISPG` (`PTN000765214`, `PTHR30454:SF0`, 741 aa) sits 17 steps below family-root `PTN000765215` (`SPECIATION` at `Eubacteria`, 86 leaves in 71 species) across 0 duplications and 1 horizontal-transfer node (`PTN004741639`, path length 1.164), and 14 speciation steps below `PTN000765210` (`SPECIATION` at `Viridiplantae`, 53 leaves, path length 0.405).
+- `GO:0009507` (`chloroplast`, `ACCEPT`, `NO_FAILURE_CORE` at `PTN000765210`): sole resolved seed is `AGI_LocusCode:AT5G60600` (`SELF` from `PMID:11943178` `IDA`); `PTN000765210` is `SOUND` in `PTHR30454-review.yaml`.
+- `GO:0019288` (`isopentenyl diphosphate biosynthetic process, methylerythritol phosphate pathway`, `ACCEPT`, `NO_FAILURE_CORE` at `PTN000765215`): sole resolved seed `UniProtKB:P62620` (`ECOLI ispG`, ortholog across horizontal-transfer node, 35% identity over 345 aligned cols spanning 93% of bacterial seed and 47% of 741-aa plant `ISPG`); `PTN000765215` is `SOUND` in `PTHR30454-review.yaml`.
+- `GO:0046429` (`4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase activity (ferredoxin)`, `ACCEPT`, `NO_FAILURE_CORE` at `PTN000765215`): self-seed `AGI_LocusCode:AT5G60600` is `SUPPORTS_TRANSFER` (ferredoxin-coupled, `PMID:16480720`), while bacterial seed `UniProtKB:P62620` (`ECOLI ispG`) is marked `SOURCE_BAD` because *E. coli* IspG uses flavodoxin (`GO:0141197`) and was historically annotated to `GO:0046429` before `GO:0141197` existed (`PTHR30454-review.yaml`).

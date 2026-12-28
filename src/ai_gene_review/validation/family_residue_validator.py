@@ -26,6 +26,13 @@ Two checks, deliberately separated by cost:
     its own numbering, so no alignment is needed; a control that states none is reported
     UNRESOLVED rather than silently accepted.
 
+The same run checks the family review's structural links to the PANTHER tree:
+``check_clade_nodes`` confirms that each subfamily's ``clade_node_id`` is the node at the
+root of that subfamily in the PANTHER release tree (``just fetch-panther-release``). A
+failure blocks the run unless the entry is listed in the shrink-only baseline
+``conf/clade_node_baseline.yaml``, which records the wrong clade nodes already merged when
+the check was added; ``--prune-baseline`` drops entries that now pass.
+
 Known limitation
 ----------------
 Residue-identity checking cannot detect an off-by-one *inside a run of the same amino
@@ -38,36 +45,74 @@ tandem repeat needs alignment- or structure-level checking. See
 
 from __future__ import annotations
 
+import functools
 import http.client
 import json
-import ssl
+import re
 import sys
-import time
 import urllib.error
 import urllib.request
 from dataclasses import dataclass, field
-from functools import lru_cache
 from typing import TYPE_CHECKING, Any, Callable, NamedTuple
 from enum import Enum
 from pathlib import Path
-from typing import Iterable
+from typing import Iterable, Mapping
 
 import yaml
 
-if TYPE_CHECKING:  # annotation only; the runtime import lives in _panther_index
+from ai_gene_review import uniprot_http
+from ai_gene_review.validation.local_source_text import PROJECT_ROOT
+from ai_gene_review.etl.panther_families import (
+    PreviousRelease,
+    panther_artifacts,
+    previous_release,
+)
+
+if TYPE_CHECKING:
     from ai_gene_review.etl.panther_families import MemberIndexGaps
+    from ai_gene_review.etl.panther_release import FamilyTree, PantherRelease
+    from ai_gene_review.validation.module_validator import PaintAnnotationRow
 
+_YAML_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
 UNIPROT_JSON = "https://rest.uniprot.org/uniprotkb/{acc}.json"
+# Batch endpoint: one request returns many records. UniProt accepts at most 1,000
+# accessions per request and silently omits inactive ones; a page of results is
+# bounded by ``size`` and continued through the ``Link: rel="next"`` header.
+UNIPROT_BATCH = "https://rest.uniprot.org/uniprotkb/accessions"
+BATCH_SIZE = 400  # keeps the request URL well under common 8 KB limits
+# A rejected chunk is split until it is this small; below that its accessions go
+# to single fetches, so a chunk where most ids are bad cannot cost ~2n requests.
+MIN_BISECT = 8
+RETRY_ATTEMPTS = uniprot_http.ATTEMPTS  # waits 2, 4, 8, 16 s or a longer Retry-After
+# UniProtKB accession, optionally with an isoform suffix. Anything else goes
+# through the single-record path, because one malformed accession makes the
+# batch endpoint reject the whole request with a 400.
+UNIPROT_ACCESSION = re.compile(
+    r"(?:[OPQ][0-9][A-Z0-9]{3}[0-9]|[A-NR-Z][0-9](?:[A-Z][A-Z0-9]{2}[0-9]){1,2})"
+    r"(?:-[0-9]+)?"
+)
 
 
-def _retryable_uniprot_error(exc: Exception) -> bool:
-    """Limit retries to transient HTTP and network/read failures."""
-    if isinstance(exc, urllib.error.HTTPError):
-        return exc.code in {408, 429, 500, 502, 503, 504}
-    if isinstance(exc, urllib.error.URLError):
-        # Certificate/configuration errors will not improve after a short wait.
-        return not isinstance(exc.reason, (ssl.SSLError, PermissionError))
-    return isinstance(exc, (TimeoutError, ConnectionError, http.client.IncompleteRead))
+class UniProtThrottled(RuntimeError):
+    """UniProt kept answering 429 (or 503 with Retry-After) after every retry."""
+
+
+def _next_link(link_header: str | None) -> str | None:
+    """Return the ``rel="next"`` URL of a ``Link`` header, if any.
+
+    >>> _next_link('<https://x/y?cursor=a&size=2>; rel="next"')
+    'https://x/y?cursor=a&size=2'
+    >>> _next_link('<https://x/y?accessions=P1,P2&cursor=a>; rel="next"')
+    'https://x/y?accessions=P1,P2&cursor=a'
+    >>> _next_link(None) is None
+    True
+    """
+    match = re.search(r'<([^>]+)>\s*;\s*rel="next"', link_header or "")
+    return match.group(1) if match else None
+
+
+# Shared with every other UniProt caller (#9517).
+_retryable_uniprot_error = uniprot_http.is_retryable
 
 
 class Outcome(str, Enum):
@@ -140,6 +185,95 @@ class InactiveEntryError(LookupError):
         return msg + ")"
 
 
+def _get_json(url: str, what: str) -> tuple[Any, Any]:
+    """GET a UniProt JSON document with retries; return ``(data, headers)``.
+
+    Retry, back-off and pacing come from :mod:`ai_gene_review.uniprot_http`. The
+    final failure is raised as a RuntimeError naming ``what`` and the URL, with
+    the original exception (including an HTTPError's body) kept as ``__cause__``.
+    """
+    req = urllib.request.Request(url, headers={"User-Agent": "ai-gene-review"})
+    try:
+        body, headers = uniprot_http.urlopen_read(req, timeout=60)
+        return json.loads(body), headers
+    except (OSError, json.JSONDecodeError, http.client.HTTPException) as exc:
+        raise RuntimeError(f"Could not retrieve {what} from {req.full_url}") from exc
+
+
+def residue_site_accessions(review: Mapping) -> set[str]:
+    """Accessions whose sequences the residue checks of one family review read.
+
+    Site anchors (or the family ``reference_protein``) and every control that
+    declares a position, matching :func:`check_anchor_residues` and
+    :func:`check_controls`.
+
+    >>> sorted(residue_site_accessions({
+    ...     "reference_protein": {"id": "UniProtKB:P1"},
+    ...     "residue_sites": [
+    ...         {"positive_controls": [{"id": "UniProtKB:P2", "control_position": 5,
+    ...                                 "control_residue": "C"}]},
+    ...         {"anchor": {"id": "UniProtKB:P3"},
+    ...          "negative_controls": [{"id": "UniProtKB:P4"}]},
+    ...     ],
+    ... }))
+    ['UniProtKB:P1', 'UniProtKB:P2', 'UniProtKB:P3']
+    """
+    default_anchor = (review.get("reference_protein") or {}).get("id")
+    out: set[str] = set()
+    for site in review.get("residue_sites") or []:
+        anchor = (site.get("anchor") or {}).get("id") or default_anchor
+        if anchor:
+            out.add(anchor)
+        for control in (site.get("positive_controls") or []) + (
+            site.get("negative_controls") or []
+        ):
+            if (
+                control.get("id")
+                and control.get("control_position") is not None
+                and control.get("control_residue") is not None
+            ):
+                out.add(control["id"])
+    return out
+
+
+def residue_position_accessions(obj: Any, under: str | None = None) -> set[str]:
+    """UniProtKB accessions of every ResiduePosition (accession/position/residue).
+
+    Used to prefetch what gene residue claims and finding residue mappings will
+    check; non-UniProtKB prefixes are skipped because they are never fetched.
+    With ``under``, only positions inside a value of that key are collected.
+
+    >>> doc = {"a": [
+    ...     {"accession": "UniProtKB:P1", "position": 3, "residue": "K"},
+    ...     {"accession": "RefSeq:NP_1.1", "position": 3, "residue": "K"},
+    ...     {"accession": "UniProtKB:P2"},
+    ... ], "residue_claims": [{"anchor": {
+    ...     "accession": "UniProtKB:P3", "position": 1, "residue": "M"}}]}
+    >>> sorted(residue_position_accessions(doc))
+    ['UniProtKB:P1', 'UniProtKB:P3']
+    >>> sorted(residue_position_accessions(doc, under="residue_claims"))
+    ['UniProtKB:P3']
+    """
+    out: set[str] = set()
+    stack: list[tuple[Any, bool]] = [(obj, under is None)]
+    while stack:
+        node, inside = stack.pop()
+        if isinstance(node, dict):
+            acc = node.get("accession")
+            if (
+                inside
+                and isinstance(acc, str)
+                and "position" in node
+                and "residue" in node
+                and (":" not in acc or acc.startswith("UniProtKB:"))
+            ):
+                out.add(acc)
+            stack.extend((v, inside or k == under) for k, v in node.items())
+        elif isinstance(node, list):
+            stack.extend((v, inside) for v in node)
+    return out
+
+
 @dataclass
 class SequenceCache:
     """Fetches and caches UniProt sequences.
@@ -159,28 +293,153 @@ class SequenceCache:
     _inactive: dict[str, InactiveEntryError] = field(default_factory=dict)
 
     def _fetch_json(self, acc: str) -> dict:
-        req = urllib.request.Request(
-            UNIPROT_JSON.format(acc=acc), headers={"User-Agent": "ai-gene-review"}
+        data, _ = _get_json(
+            UNIPROT_JSON.format(acc=acc), f"UniProt record {acc}"
         )
-        # Three total attempts, with only 2s and 4s waits. A successful record
-        # still passes through the same validation and persistent cache paths.
-        attempts = 3
-        for attempt in range(1, attempts + 1):
-            try:
-                with urllib.request.urlopen(req, timeout=60) as fh:
-                    return json.load(fh)
-            except (OSError, json.JSONDecodeError, http.client.HTTPException) as exc:
-                if attempt == attempts or not _retryable_uniprot_error(exc):
-                    # Keep the final HTTPError body available through __cause__;
-                    # only responses discarded before another attempt are closed.
-                    raise RuntimeError(
-                        f"Could not retrieve UniProt record {acc} from {req.full_url}"
-                    ) from exc
-                if isinstance(exc, urllib.error.HTTPError):
-                    # urlopen raised before entering the response context manager.
-                    exc.close()
-                time.sleep(2 ** attempt)
-        raise AssertionError("unreachable")
+        return data
+
+    def prefetch(self, accessions: Iterable[str]) -> int:
+        """Fetch every uncached accession in batches; return how many were written.
+
+        One request covers up to ``BATCH_SIZE`` accessions, so a cold cache costs a
+        handful of requests instead of one per protein. Each record passes through
+        the same validation as a single fetch and lands in the same ``.seq``/``.sv``
+        files. Accessions the batch does not return (inactive, merged or unknown
+        ones), and ones that do not look like UniProtKB accessions, are left for
+        :meth:`get`, whose single-record fetch classifies them.
+
+        Prefetching is an optimisation only. A chunk UniProt rejects outright (one
+        bad accession makes the whole request a 400) is split in half until the
+        part holding the offender is at most ``MIN_BISECT`` accessions, which go
+        to single fetches; any other failure of a chunk is reported as a warning
+        and its accessions are left to :meth:`get`. The exception is throttling:
+        if UniProt is still answering 429, or 503 with a ``Retry-After``, after
+        the retries, :class:`UniProtThrottled` is raised rather than falling back
+        to hundreds of single requests against a server that has just asked us
+        to slow down.
+        """
+        wanted: list[str] = []
+        seen: set[str] = set()
+        for accession in accessions:
+            acc = accession.split(":")[-1].strip()
+            if not acc or acc in seen or acc in self._mem or acc in self._inactive:
+                continue
+            seen.add(acc)
+            if (self.cache_dir / f"{acc}.seq").exists():
+                continue
+            if UNIPROT_ACCESSION.fullmatch(acc):
+                wanted.append(acc)
+        if not wanted:
+            return 0
+        self.cache_dir.mkdir(parents=True, exist_ok=True)
+        stats = {"written": 0, "requests": 0, "failed": 0}
+        for start in range(0, len(wanted), BATCH_SIZE):
+            self._prefetch_chunk(wanted[start : start + BATCH_SIZE], stats)
+        message = (
+            f"UniProt prefetch: {stats['written']} of {len(wanted)} sequences in "
+            f"{stats['requests']} request(s)"
+        )
+        if stats["failed"]:
+            message += (
+                f"; {stats['failed']} accession(s) left to single-record fetches "
+                "after batch failures"
+            )
+            # Surfaces in the Actions run summary, so a degraded prefetch (and
+            # any request volume that follows) is not silent.
+            print(f"::warning title=UniProt prefetch degraded::{message}", file=sys.stderr)
+        else:
+            print(message, file=sys.stderr)
+        return stats["written"]
+
+    def _prefetch_chunk(self, chunk: list[str], stats: dict[str, int]) -> None:
+        """Fetch one chunk of accessions; bisect it if UniProt rejects the request."""
+        requested = set(chunk)
+        url: str | None = (
+            f"{UNIPROT_BATCH}?accessions={','.join(chunk)}"
+            f"&fields=accession,sequence,sequence_version"
+            f"&format=json&size={BATCH_SIZE}"
+        )
+        # A chunk fits in one page at the size we ask for; allow two more in case
+        # UniProt serves smaller pages. Running out with a next link still set,
+        # or a next link that repeats a fetched page, is reported as degraded
+        # below, so a server that drip-feeds records cannot hold us here.
+        pages_left = len(chunk) // BATCH_SIZE + 3
+        visited: set[str] = set()
+        try:
+            while url and pages_left > 0 and url not in visited:
+                visited.add(url)
+                pages_left -= 1
+                stats["requests"] += 1
+                data, headers = _get_json(url, f"{len(chunk)} UniProt records (batch)")
+                results = data.get("results") if isinstance(data, dict) else None
+                new = 0
+                for record in results or []:
+                    acc = record.get("primaryAccession") if isinstance(record, dict) else None
+                    if acc not in requested or acc in self._mem:
+                        continue
+                    try:
+                        seq = self._record_sequence(acc, record)
+                    except InactiveEntryError:
+                        continue  # remembered in self._inactive; get() raises it
+                    except RuntimeError:
+                        continue  # malformed record: get() refetches and reports it
+                    (self.cache_dir / f"{acc}.seq").write_text(seq)
+                    version = record.get("entryAudit", {}).get("sequenceVersion")
+                    if version is not None:
+                        (self.cache_dir / f"{acc}.sv").write_text(str(version))
+                        self._versions[acc] = version
+                    self._mem[acc] = seq
+                    stats["written"] += 1
+                    new += 1
+                if not new:
+                    # Nothing new on this page: whatever the batch did not return
+                    # (inactive, merged, unknown) is the normal hand-off to get().
+                    url = None
+                    break
+                url = _next_link(headers.get("Link") if headers else None)
+            if url:
+                # Stopped although UniProt offered another page: the page bound
+                # ran out or the cursor repeated. That is a degradation, so say so
+                # instead of letting get() quietly fetch the rest one by one.
+                missing = sum(
+                    1 for acc in chunk if acc not in self._mem and acc not in self._inactive
+                )
+                stats["failed"] += missing
+                print(
+                    f"WARNING: UniProt batch pagination stopped with pages left "
+                    f"({'repeated cursor' if url in visited else 'page limit'}); "
+                    f"{missing} accession(s) left to single-record fetches",
+                    file=sys.stderr,
+                )
+        except RuntimeError as exc:
+            cause = exc.__cause__
+            code = retry_after = None
+            if isinstance(cause, urllib.error.HTTPError):
+                code = cause.code
+                retry_after = cause.headers.get("Retry-After") if cause.headers else None
+            # Terminal only when UniProt is asking us to slow down: a 429, or a
+            # 503 that says when to come back. A bare 503 is more likely the batch
+            # endpoint failing on its own, so that degrades to single fetches.
+            if code == 429 or (code == 503 and retry_after):
+                raise UniProtThrottled(
+                    f"{exc}; UniProt is throttling this client, so the remaining "
+                    "accessions were not fetched one by one"
+                ) from cause
+            if code is not None and 400 <= code < 500 and len(chunk) > MIN_BISECT:
+                # One unacceptable accession fails the whole request: isolate it.
+                half = len(chunk) // 2
+                self._prefetch_chunk(chunk[:half], stats)
+                self._prefetch_chunk(chunk[half:], stats)
+                return
+            stats["failed"] += sum(1 for acc in chunk if acc not in self._mem)
+            print(f"WARNING: {exc}; falling back to single-record fetches", file=sys.stderr)
+        except ValueError as exc:  # e.g. an unusable next-page URL
+            stats["failed"] += sum(1 for acc in chunk if acc not in self._mem)
+            print(
+                f"WARNING: UniProt batch pagination failed ({exc}); falling back to "
+                "single-record fetches",
+                file=sys.stderr,
+            )
 
     def _record_sequence(self, acc: str, data: object) -> str:
         """Validate a response before caching or classifying a cited accession.
@@ -406,165 +665,6 @@ def check_term_assessment_site_refs(review: dict) -> list[ResidueCheck]:
     return results
 
 
-@lru_cache(maxsize=None)
-def _panther_index(
-    panther_dir: Path,
-) -> "tuple[dict[str, str], dict[str, str], MemberIndexGaps, dict[str, str]]":
-    """Load the PANTHER artifacts once per directory.
-
-    Reuses ``etl.panther_families`` rather than reimplementing: those loaders are
-    tested, they skip the artifact's comment block deliberately rather than by luck,
-    and ``load_member_index`` degrades to an empty mapping on a fresh checkout instead
-    of raising. Cached because ``panther.obo`` is 13.8 MB and this runs once per family
-    review file.
-
-    The third element distinguishes an accession PANTHER genuinely has no family for
-    from one whose lookup was never done -- reporting both as "run
-    refresh-panther-members" would give advice that cannot work for the former.
-    """
-    from ai_gene_review.etl.panther_families import (
-        load_member_index,
-        load_member_index_alternates,
-        load_member_index_gaps,
-        load_obo_names,
-        member_index_path,
-    )
-
-    # panther_dir is <repo>/interpro/panther; the member index is a build
-    # artifact in <repo>/.cache/panther.
-    members = member_index_path(Path(panther_dir).parents[1])
-    return (
-        load_obo_names(panther_dir / "panther.obo"),
-        load_member_index(members),
-        load_member_index_gaps(members),
-        load_member_index_alternates(members),
-    )
-
-
-class PreviousRelease(NamedTuple):
-    """The PANTHER release being left during a switch (``PANTHER_PREVIOUS_RELEASE``).
-
-    ``labels`` maps ``PANTHER:<id>`` to that release's name; ``members`` maps a UniProt
-    accession to its ``PTHR family:SF`` there. While a switch is in progress, an id,
-    label or membership that matches this release but not the current one is reported
-    as UNRESOLVED (remap pending) instead of FAIL.
-    """
-
-    release: str
-    labels: dict[str, str]
-    members: dict[str, str]
-
-
-def load_previous_release(repo_root: Path, release: str) -> "PreviousRelease | None":
-    """Load ``release``'s names and memberships from the PANTHER cache, offline.
-
-    Nothing is downloaded: ``just ensure-panther-members`` (``refresh-panther-members``)
-    caches these files while a switch is on. If the names file is not cached, the
-    allowance is off for this run, with a warning, and checks fail as they would
-    without it, rather than the validator depending on the network.
-    """
-    from ai_gene_review.etl.panther_families import (
-        DEFAULT_ORGANISMS,
-        hmm_classifications_path,
-        panther_cache_dir,
-        previous_release_members,
-        previous_release_names,
-        sequence_classification_path,
-    )
-
-    cache = panther_cache_dir(repo_root)
-    if not hmm_classifications_path(cache, release).exists():
-        print(
-            f"warning: PANTHER {release} classifications are not cached in {cache}, so the "
-            "switch allowance is off; run `just ensure-panther-members`",
-            file=sys.stderr,
-        )
-        return None
-    missing = [
-        organism
-        for organism in DEFAULT_ORGANISMS
-        if not sequence_classification_path(cache, organism, release).exists()
-    ]
-    if missing:
-        print(
-            f"warning: PANTHER {release} classifications for {', '.join(missing)} are not "
-            f"cached in {cache}, so memberships in those organisms are checked without the "
-            "switch allowance; run `just ensure-panther-members`",
-            file=sys.stderr,
-        )
-    return PreviousRelease(
-        release,
-        previous_release_names(cache, release),
-        previous_release_members(cache, release, cached_only=True),
-    )
-
-
-def _switch_release() -> "str | None":
-    """The release being left during a PANTHER switch, or None outside one."""
-    from ai_gene_review.etl.panther_families import (
-        PANTHER_PREVIOUS_RELEASE,
-        PANTHER_RELEASE,
-    )
-
-    if PANTHER_PREVIOUS_RELEASE is not None and PANTHER_PREVIOUS_RELEASE == PANTHER_RELEASE:
-        raise ValueError(
-            f"PANTHER_PREVIOUS_RELEASE equals PANTHER_RELEASE ({PANTHER_RELEASE}); "
-            "set it to the release being left, or to None outside a switch"
-        )
-    return PANTHER_PREVIOUS_RELEASE
-
-
-def _previous_release(panther_dir: Path) -> "PreviousRelease | None":
-    """The previous release's names and memberships, or None outside a switch.
-
-    Cached per resolved directory, so callers that spell the path differently share
-    one load.
-    """
-    release = _switch_release()
-    if release is None:
-        return None
-    return _load_previous_release_cached(Path(panther_dir).resolve(), release)
-
-
-@lru_cache(maxsize=None)
-def _load_previous_release_cached(panther_dir: Path, release: str) -> "PreviousRelease | None":
-    return load_previous_release(panther_dir.parents[1], release)
-
-
-def previous_release_labels(panther_dir: Path) -> "tuple[str, dict[str, str]] | None":
-    """``(release, PANTHER:<id> -> name)`` for the release being left, or None.
-
-    For label tools such as ``fix-panther-labels``: reads only the names file from
-    the cache, not the per-organism member map. None outside a switch, or when the
-    names file is not cached.
-    """
-    release = _switch_release()
-    if release is None:
-        return None
-    return _load_previous_labels_cached(Path(panther_dir).resolve(), release)
-
-
-@lru_cache(maxsize=None)
-def _load_previous_labels_cached(
-    panther_dir: Path, release: str
-) -> "tuple[str, dict[str, str]] | None":
-    from ai_gene_review.etl.panther_families import (
-        hmm_classifications_path,
-        panther_cache_dir,
-        previous_release_names,
-    )
-
-    cache = panther_cache_dir(panther_dir.parents[1])
-    if not hmm_classifications_path(cache, release).exists():
-        print(
-            f"warning: PANTHER {release} classifications are not cached in {cache}; run "
-            "`just ensure-panther-members`",
-            file=sys.stderr,
-        )
-        return None
-    return release, previous_release_names(cache, release)
-
-
 class PantherTerm(NamedTuple):
     """One PANTHER identifier found in a review, with the rule that governs it.
 
@@ -612,10 +712,10 @@ def _iter_panther_terms(review: dict):
 
 def check_panther_ids(
     review: dict,
-    labels: dict[str, str],
-    members: dict[str, str],
+    labels: Mapping[str, str],
+    members: Mapping[str, str],
     gaps: "MemberIndexGaps | None" = None,
-    alternates: "dict[str, str] | None" = None,
+    alternates: "Mapping[str, str] | None" = None,
     previous: "PreviousRelease | None" = None,
 ) -> list[ResidueCheck]:
     """Check every PANTHER family/subfamily id resolves, and that labels are verbatim.
@@ -846,7 +946,7 @@ def check_panther_ids(
     return results
 
 
-GAIN_VERDICTS = frozenset({"SOUND", "TOO_DEEP", "WRONG_NODE", "NEEDS_PRUNING"})
+GAIN_VERDICTS = frozenset({"SOUND", "TOO_DEEP", "WRONG_NODE", "NEEDS_PRUNING", "TERM_SUPERSEDED"})
 LOSS_VERDICTS = frozenset({"LOSS_SUPPORTED", "LOSS_CONTRADICTED", "LOSS_TOO_BROAD", "LOSS_STALE"})
 
 
@@ -908,6 +1008,7 @@ ALLOWED_PAINT_ACTIONS: dict[str, frozenset[str]] = {
     "TOO_DEEP": frozenset({"MOVE_IBD", "REMOVE_IBD"}),
     "WRONG_NODE": frozenset({"MOVE_IBD", "REMOVE_IBD"}),
     "NEEDS_PRUNING": frozenset({"ADD_IRD", "ADD_IKR"}),
+    "TERM_SUPERSEDED": frozenset({"REMOVE_IBD"}),
     "LOSS_CONTRADICTED": frozenset({"REMOVE_LOSS"}),
     "LOSS_STALE": frozenset({"REMOVE_LOSS"}),
     "LOSS_TOO_BROAD": frozenset({"MOVE_LOSS"}),
@@ -1198,6 +1299,304 @@ def check_node_assessments(review: dict, paint_index: dict) -> list[ResidueCheck
     return results
 
 
+#: Node verdicts that say PAINT's placement (of a gain or of a loss) is wrong.
+PLACEMENT_DISPUTES = frozenset(
+    {"TOO_DEEP", "WRONG_NODE", "NEEDS_PRUNING", "LOSS_CONTRADICTED", "LOSS_TOO_BROAD"}
+)
+#: Files that record what a node covers in the PANTHER tree: the release-derived node
+#: listing (``just phylo-family``), a gene's own extract (``just phylo``), and the
+#: older listing written from the PANTHER treeinfo service by ``tree_check.py``.
+TREE_LISTING_SUFFIXES = ("-tree-nodes.yaml", "-phylo.yaml", "-tree-check.txt")
+
+
+def check_node_tree_evidence(review: dict) -> list[ResidueCheck]:
+    """Ask each verdict that disputes a PAINT placement to cite the tree.
+
+    ``TOO_DEEP``, ``WRONG_NODE``, ``NEEDS_PRUNING``, ``LOSS_CONTRADICTED`` and
+    ``LOSS_TOO_BROAD`` are claims about which leaves sit below a node and where its seeds
+    are. The PAINT slice gives only the node id and the seed ids, so such a verdict should
+    quote a tree listing in ``supported_by``. One that does not is reported UNRESOLVED,
+    never FAIL: the verdict may well be right, but nothing shows that the tree was read.
+    Verdicts that accept the placement are not asked for it.
+
+    >>> a = {"node_id": "PANTHER:PTN1", "asserted_term": {"id": "GO:1"}, "assessment": "TOO_DEEP"}
+    >>> [r.outcome.value for r in check_node_tree_evidence({"node_assessments": [a]})]
+    ['UNRESOLVED']
+    >>> a["supported_by"] = [{"reference_id": "file:interpro/panther/PTHR1/PTHR1-tree-nodes.yaml"}]
+    >>> [r.outcome.value for r in check_node_tree_evidence({"node_assessments": [a]})]
+    ['PASS']
+    >>> check_node_tree_evidence({"node_assessments": [{"assessment": "SOUND"}]})
+    []
+    """
+    family_id = review.get("family_id", "?")
+    results: list[ResidueCheck] = []
+    for assessment in review.get("node_assessments") or []:
+        verdict = assessment.get("assessment")
+        if verdict not in PLACEMENT_DISPUTES:
+            continue
+        node = assessment.get("node_id", "?")
+        term = (assessment.get("asserted_term") or {}).get("id", "?")
+        cited = any(
+            str(item.get("reference_id", "")).endswith(TREE_LISTING_SUFFIXES)
+            for item in assessment.get("supported_by") or []
+            if isinstance(item, dict)
+        )
+        results.append(
+            ResidueCheck(
+                family_id, node, term, 0, [], None,
+                Outcome.PASS if cited else Outcome.UNRESOLVED,
+                f"{verdict} cites a tree listing"
+                if cited
+                else f"{verdict} does not quote the PANTHER tree; run `just phylo-family "
+                f"{str(family_id).split(':')[-1]}` and quote the node's summary from its "
+                "-tree-nodes.yaml in supported_by",
+                kind="NODE_TREE_EVIDENCE",
+            )
+        )
+    return results
+
+
+#: Wrong ``clade_node_id`` values already merged when the clade-node check was added.
+#: Each entry is (family, subfamily, clade node) as the check reports them. A listed
+#: failure is reported but does not fail the run, so the corpus can be fixed in content
+#: PRs; any other CLADE_NODE failure, including a new review's, blocks. The file only
+#: shrinks: fix an entry, then run with ``--prune-baseline``. Never add to it by hand.
+# Anchored to the project root, like the other conf/*_baseline.yaml files, so the
+# baseline is found (and pruned in place) from any working directory.
+CLADE_NODE_BASELINE = PROJECT_ROOT / "conf" / "clade_node_baseline.yaml"
+
+BaselineKey = tuple[str, str, str]
+
+
+def baseline_key(r: ResidueCheck) -> BaselineKey:
+    """The baseline key of a CLADE_NODE result: (family, subfamily, clade node)."""
+    return (r.family, r.site_id, r.accession)
+
+
+def load_clade_node_baseline(path: Path = CLADE_NODE_BASELINE) -> frozenset[BaselineKey]:
+    """Read the clade-node baseline; a missing file is an empty baseline.
+
+    >>> load_clade_node_baseline(Path("/nonexistent/baseline.yaml"))
+    frozenset()
+    """
+    if not path.exists():
+        return frozenset()
+    data = yaml.safe_load(path.read_text()) or {}
+    return frozenset(
+        (str(e["family"]), str(e["subfamily"]), str(e["clade_node_id"]))
+        for e in data.get("entries") or []
+    )
+
+
+def write_clade_node_baseline(keys: Iterable[BaselineKey], path: Path = CLADE_NODE_BASELINE) -> None:
+    """Write the baseline file, sorted, with its explanatory header."""
+    header = (
+        "# Wrong subfamily clade_node_id values merged before the clade-node check.\n"
+        "#\n"
+        "# Generated by ai_gene_review.validation.family_residue_validator; do not add\n"
+        "# entries by hand. A listed CLADE_NODE failure is reported but does not fail the\n"
+        "# run; any other one does. Fix an entry in its family review, then shrink this\n"
+        "# file with:\n"
+        "#   uv run python -m ai_gene_review.validation.family_residue_validator --prune-baseline\n"
+    )
+    entries = [
+        {"family": f, "subfamily": s, "clade_node_id": n} for f, s, n in sorted(set(keys))
+    ]
+    path.write_text(header + yaml.safe_dump({"entries": entries}, sort_keys=False))
+
+
+def blocking_failures(
+    results: Iterable[ResidueCheck], baseline: frozenset[BaselineKey] = frozenset()
+) -> list[ResidueCheck]:
+    """FAIL results that block the run: all of them except baselined CLADE_NODE failures.
+
+    >>> fail = ResidueCheck("PANTHER:F", "PANTHER:F:SF1", "PANTHER:PTN1", 0, [], None,
+    ...                     Outcome.FAIL, "m", kind="CLADE_NODE")
+    >>> len(blocking_failures([fail]))
+    1
+    >>> blocking_failures([fail], frozenset({baseline_key(fail)}))
+    []
+    """
+    return [
+        r for r in results
+        if r.outcome is Outcome.FAIL
+        and not (r.kind == "CLADE_NODE" and baseline_key(r) in baseline)
+    ]
+
+
+#: Start of the UNRESOLVED message when no release tree could be read for the family.
+RELEASE_UNAVAILABLE = "the PANTHER release tree is unavailable"
+
+
+def _subfamily_roots(tree: "FamilyTree", subfamily: str) -> list[str]:
+    """Nodes PANTHER labels ``subfamily`` whose parent carries another label.
+
+    PAINT labels every node of the tree, internal ones included, with a subfamily, so a
+    subfamily's root is the topmost node carrying its label. A subfamily nested inside
+    another relabels its own clade, which is why leaves below a root can belong to other
+    subfamilies. Two or more roots mean PANTHER splits the subfamily across the tree.
+    """
+    labels = tree.subfamily_of
+    return [
+        an
+        for an, node in tree.nodes.items()
+        if labels.get(an) == subfamily
+        and (node.parent is None or labels.get(node.parent) != subfamily)
+    ]
+
+
+def check_clade_nodes(
+    review: dict,
+    tree: "FamilyTree | None",
+    locate: Callable[[str], tuple[str, str] | None] | None = None,
+    paint_index: Mapping[str, list[PaintAnnotationRow]] | None = None,
+) -> list[ResidueCheck]:
+    """Check that each subfamily's ``clade_node_id`` is that subfamily's clade root.
+
+    The root is read from the PANTHER release tree: the topmost node whose PAINT
+    subfamily label is the subfamily (see :func:`_subfamily_roots`). With ``S`` the leaves
+    labelled with the subfamily and ``R`` the root:
+
+    * FAIL when the node is not in the family's tree and has no row in the family's own
+      PAINT slice (``locate`` names the family that does hold it), when no leaf of ``S``
+      sits below it, when it misses part of ``S``,
+      or when it is above ``R`` and takes in leaves of other subfamilies;
+    * PASS when it is ``R``, a node with the same leaves as ``R`` (a single-child chain),
+      or a node below ``R`` that still covers all of ``S`` (only nested subfamilies are
+      left out);
+    * UNRESOLVED when the tree is unavailable, when the tree labels no node with the
+      subfamily, when PANTHER splits the subfamily across several roots, giving the
+      counts, or when the node is outside the family's release tree but PAINT annotates
+      it in this family's slice (``paint_index``, keyed by ``PANTHER:PTN...``): PAINT
+      then attaches the node to this family while the release tree files it under
+      another, which is a discrepancy to report, not a wrong id.
+
+    A subfamily entry without ``subfamily_id`` is only checked for the node being in the
+    tree; one without ``clade_node_id`` is skipped.
+
+    >>> check_clade_nodes({"subfamilies": [{"subfamily_id": "PANTHER:PTHR1:SF1"}]}, None)
+    []
+    >>> review = {"family_id": "PANTHER:PTHR1", "subfamilies": [
+    ...     {"subfamily_id": "PANTHER:PTHR1:SF1", "clade_node_id": "PANTHER:PTN1"}]}
+    >>> [r.outcome.value for r in check_clade_nodes(review, None)]
+    ['UNRESOLVED']
+    """
+    family = str(review.get("family_id", "?"))
+    results: list[ResidueCheck] = []
+
+    def result(entry: dict, outcome: Outcome, message: str) -> ResidueCheck:
+        return ResidueCheck(
+            family, str(entry.get("subfamily_id") or "-"), str(entry["clade_node_id"]),
+            0, [], None, outcome, message, kind="CLADE_NODE",
+        )
+
+    for entry in review.get("subfamilies") or []:
+        node_id = entry.get("clade_node_id")
+        if not node_id:
+            continue
+        if tree is None:
+            # ``locate`` is only passed when a release was opened, so a missing tree
+            # then means the family is absent from that release, not an unfetched cache.
+            message = (
+                f"{family} is not a family in the PANTHER release, so the clade node "
+                "was not checked"
+                if locate is not None
+                else f"{RELEASE_UNAVAILABLE} for {family} (run `just "
+                "fetch-panther-release`), so the clade node was not checked"
+            )
+            results.append(result(entry, Outcome.UNRESOLVED, message))
+            continue
+        ptn = str(node_id).removeprefix("PANTHER:")
+        an = tree.an_of.get(ptn)
+        if an is None:
+            where = locate(ptn) if locate else None
+            elsewhere = f"; it sits in {where[0]}" if where else ""
+            paint_rows = [
+                row for row in (paint_index or {}).get(f"PANTHER:{ptn}", [])
+                if row.family.removeprefix("PANTHER:") == tree.family
+            ]
+            if paint_rows:
+                # The slice's family column is this project's join (PANTHER's node-family
+                # table, or a member's leaf GAF), so the rows show the node is cited for
+                # this family, not that PANTHER assigns it here.
+                where_note = (
+                    f"; the release tree files it under {where[0]}" if where
+                    else "; no tree in this release holds it (an older-release node?)"
+                )
+                results.append(result(
+                    entry, Outcome.UNRESOLVED,
+                    f"{node_id} is cited by {len(paint_rows)} row(s) in the {tree.family} "
+                    f"PAINT slice but is not a node of the {tree.family} release tree"
+                    f"{where_note}",
+                ))
+            else:
+                results.append(result(
+                    entry, Outcome.FAIL,
+                    f"{node_id} is not a node of the {tree.family} tree{elsewhere}",
+                ))
+            continue
+        below = set(tree.leaves_below(an))
+        subfamily_id = entry.get("subfamily_id")
+        if not subfamily_id:
+            results.append(result(
+                entry, Outcome.PASS,
+                f"{node_id} is in the {tree.family} tree ({len(below)} leaves); no "
+                "subfamily_id, so which subfamily it roots was not checked",
+            ))
+            continue
+        subfamily = str(subfamily_id).removeprefix("PANTHER:")
+        roots = _subfamily_roots(tree, subfamily)
+        members = {
+            leaf for leaf in tree.leaves_below(tree.root) if tree.subfamily_of.get(leaf) == subfamily
+        }
+        covered = below & members
+        if not roots or not members:
+            results.append(result(
+                entry, Outcome.UNRESOLVED,
+                f"the release tree labels no node {subfamily}, so its root cannot be found",
+            ))
+            continue
+        coverage = f"{node_id} covers {len(covered)} of the subfamily's {len(members)} leaves"
+        if not covered:
+            results.append(result(
+                entry, Outcome.FAIL,
+                f"{node_id} has none of the {len(members)} leaves of {subfamily} below it",
+            ))
+            continue
+        if len(roots) > 1:
+            root_ids = ", ".join(sorted(f"PANTHER:{tree.ptn_of.get(r, r)}" for r in roots))
+            results.append(result(
+                entry, Outcome.UNRESOLVED,
+                f"PANTHER places {subfamily} at {len(roots)} separate roots ({root_ids}), so "
+                f"it has no single clade root; {coverage}, with {len(below - members)} "
+                "leaves of other subfamilies",
+            ))
+            continue
+        root = roots[0]
+        expected = f"PANTHER:{tree.ptn_of.get(root, root)}"
+        root_leaves = set(tree.leaves_below(root))
+        if below == root_leaves or (below < root_leaves and covered == members):
+            nested = len(below - members)
+            results.append(result(
+                entry, Outcome.PASS,
+                f"{node_id} is the root of {subfamily}: it covers all {len(members)} of its "
+                f"leaves" + (f" and {nested} leaves of nested subfamilies" if nested else ""),
+            ))
+        elif below < root_leaves:
+            results.append(result(
+                entry, Outcome.FAIL,
+                f"{coverage}; it sits below the subfamily's root {expected}",
+            ))
+        else:
+            results.append(result(
+                entry, Outcome.FAIL,
+                f"{node_id} sits above the subfamily's root {expected} and takes in "
+                f"{len(below - root_leaves)} leaves of other subfamilies beside the "
+                f"{len(members)} of {subfamily}",
+            ))
+    return results
+
+
 def check_controls(review: dict, cache: SequenceCache) -> list[ResidueCheck]:
     """Validate the declared positive and negative controls.
 
@@ -1367,8 +1766,13 @@ def validate_family_review(
     cache_dir: Path,
     panther_dir: Path = Path("interpro/panther"),
     tree_cache_dir: Path = Path(".cache/panther_trees"),
+    release_db: Path | None = None,
 ) -> list[ResidueCheck]:
     """Run all residue checks for one family review file.
+
+    ``release_db`` is the PANTHER release database the clade-node check reads (default
+    ``.cache/panther_release/PANTHER<release>.sqlite``); without it that check is
+    UNRESOLVED.
 
     >>> from pathlib import Path
     >>> results = validate_family_review(
@@ -1381,19 +1785,40 @@ def validate_family_review(
     from ai_gene_review.etl.panther_trees import load_family
     from ai_gene_review.validation.module_validator import load_paint_index
 
-    review = yaml.safe_load(path.read_text())
+    review = yaml.load(path.read_text(), Loader=_YAML_LOADER)
     cache = SequenceCache(cache_dir)
     paint_index = load_paint_index(panther_dir)
-    labels, members, gaps, alternates = _panther_index(panther_dir)
-    previous = _previous_release(panther_dir)
+    labels, members, gaps, alternates = panther_artifacts(panther_dir)
+    previous = previous_release(panther_dir)
+    release = open_release(release_db)
+    family = str(review.get("family_id", "")).removeprefix("PANTHER:")
+    clade_tree = release.tree(family) if release is not None else None
     return (
         check_anchor_residues(review, cache)
         + check_controls(review, cache)
         + check_node_assessments(review, paint_index)
+        + check_node_tree_evidence(review)
         + check_proposed_actions(review, lambda fam: load_family(fam, tree_cache_dir))
         + check_term_assessment_site_refs(review)
         + check_panther_ids(review, labels, members, gaps, alternates, previous)
+        + check_clade_nodes(
+            review, clade_tree, release.locate_node if release is not None else None,
+            paint_index,
+        )
     )
+
+
+@functools.cache
+def open_release(db_path: Path | None = None) -> "PantherRelease | None":
+    """The PANTHER release database, opened once per path, or None when not fetched.
+
+    >>> open_release(Path("/nonexistent/release.sqlite")) is None
+    True
+    """
+    from ai_gene_review.etl.panther_release import DEFAULT_DB, PantherRelease
+
+    path = db_path or DEFAULT_DB
+    return PantherRelease(path) if path.exists() else None
 
 
 def summarize(results: Iterable[ResidueCheck]) -> dict[str, int]:
@@ -1426,6 +1851,20 @@ def main(argv: list[str] | None = None) -> int:
         "--tree-cache-dir", type=Path, default=Path(".cache/panther_trees"),
         help="Where PANTHER family trees (for proposed_action checks) are cached.",
     )
+    parser.add_argument(
+        "--baseline", type=Path, default=CLADE_NODE_BASELINE,
+        help="Shrink-only baseline of known wrong clade nodes.",
+    )
+    parser.add_argument(
+        "--prune-baseline", action="store_true",
+        help="Drop baseline entries whose clade node now passes (only for families "
+        "checked in this run against an available release tree).",
+    )
+    parser.add_argument(
+        "--release-db", type=Path, default=None,
+        help="PANTHER release database for the clade-node check "
+        "(default .cache/panther_release/PANTHER<release>.sqlite).",
+    )
     args = parser.parse_args(argv)
 
     paths = args.paths or sorted(Path("interpro/panther").glob("PTHR*/PTHR*-review.yaml"))
@@ -1433,15 +1872,29 @@ def main(argv: list[str] | None = None) -> int:
         print("No family review files found.")
         return 0
 
+    # One batched download for every sequence the checks below will read, so a
+    # cold cache costs a few requests rather than one per protein (#9517).
+    SequenceCache(args.cache_dir).prefetch(
+        acc
+        for path in paths
+        for acc in residue_site_accessions(
+            yaml.load(path.read_text(), Loader=_YAML_LOADER) or {}
+        )
+    )
+
     all_results: list[ResidueCheck] = []
     for path in paths:
         results = validate_family_review(
-            path, args.cache_dir, tree_cache_dir=args.tree_cache_dir
+            path, args.cache_dir, tree_cache_dir=args.tree_cache_dir,
+            release_db=args.release_db,
         )
         all_results.extend(results)
         for r in results:
-            if r.outcome is not Outcome.PASS:
-                print(r, file=sys.stderr)
+            if r.outcome is Outcome.PASS:
+                continue
+            if r.kind == "CLADE_NODE" and r.message.startswith(RELEASE_UNAVAILABLE):
+                continue  # one summary line below instead of one per subfamily
+            print(r, file=sys.stderr)
 
     counts = summarize(all_results)
     print(
@@ -1458,7 +1911,59 @@ def main(argv: list[str] | None = None) -> int:
             "the PANTHER tree (tree unavailable or single-child chain); see UNRESOLVED "
             "NODE_PROPOSED_ACTION lines above."
         )
-    return 1 if counts["FAIL"] else 0
+    baseline = load_clade_node_baseline(args.baseline)
+    blocking = blocking_failures(all_results, baseline)
+    baselined = [
+        r for r in all_results
+        if r.outcome is Outcome.FAIL and r.kind == "CLADE_NODE" and baseline_key(r) in baseline
+    ]
+    if baselined:
+        print(
+            f"WARNING: {len(baselined)} CLADE_NODE failure(s) are listed in "
+            f"{args.baseline} and do not fail this run; see FAIL lines above."
+        )
+    no_release = [
+        r for r in all_results
+        if r.kind == "CLADE_NODE" and r.message.startswith(RELEASE_UNAVAILABLE)
+    ]
+    if no_release:
+        print(
+            f"WARNING: {len(no_release)} subfamily clade node(s) were not checked because "
+            "the PANTHER release tree is unavailable (run `just fetch-panther-release`)."
+        )
+    other_unchecked = [
+        r for r in all_results
+        if r.kind == "CLADE_NODE" and r.outcome is Outcome.UNRESOLVED and r not in no_release
+    ]
+    if other_unchecked:
+        print(
+            f"WARNING: {len(other_unchecked)} subfamily clade node(s) could not be checked "
+            "(subfamily absent from the release or split, or PAINT and the release tree "
+            "disagree on the node's family); see UNRESOLVED CLADE_NODE lines "
+            "above."
+        )
+    # A baseline entry is stale only when its subfamily was actually checked against the
+    # tree (PASS or FAIL, never UNRESOLVED) and that exact entry no longer fails.
+    checked = {
+        (r.family, r.site_id) for r in all_results
+        if r.kind == "CLADE_NODE" and r.outcome is not Outcome.UNRESOLVED
+    }
+    failing = {
+        baseline_key(r) for r in all_results
+        if r.kind == "CLADE_NODE" and r.outcome is Outcome.FAIL
+    }
+    stale = {k for k in baseline if (k[0], k[1]) in checked and k not in failing}
+    if stale and args.prune_baseline:
+        write_clade_node_baseline(baseline - stale, args.baseline)
+        print(f"Pruned {len(stale)} entr(y/ies) from {args.baseline}.")
+    elif stale:
+        print(
+            f"WARNING: {len(stale)} baseline entr(y/ies) in {args.baseline} now pass; "
+            "shrink the file with --prune-baseline."
+        )
+    if blocking:
+        print(f"{len(blocking)} blocking failure(s).")
+    return 1 if blocking else 0
 
 
 if __name__ == "__main__":

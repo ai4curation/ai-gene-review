@@ -1,5 +1,10 @@
 """Tests for module HTML rendering."""
 
+import re
+
+import pytest
+
+from ai_gene_review.module_process_conformance import OakGoProcessGraph
 from ai_gene_review.render_modules import (
     collect_anchor_map,
     collect_module_stats,
@@ -172,9 +177,12 @@ def test_render_all_modules_with_index(tmp_path):
     output_paths, warnings = render_all_modules(
         modules_dir=modules_dir,
         output_dir=output_dir,
+        go=OakGoProcessGraph(None),
     )
 
-    assert warnings == []
+    # Without an ontology the index is still written, and says what is missing.
+    assert len(warnings) == 1
+    assert warnings[0].startswith("Module index: GO grouping omitted")
     assert output_dir / "generic" / "test.html" in output_paths
     assert output_dir / "index.html" in output_paths
     assert (output_dir / "index.html").exists()
@@ -194,6 +202,20 @@ def test_render_all_modules_with_index(tmp_path):
     assert "METABOLIC_PATHWAY".replace("_", " ").title() in index_html
 
 
+@pytest.mark.integration
+def test_render_all_modules_groups_by_go_category(tmp_path):
+    modules_dir = tmp_path / "modules"
+    modules_dir.mkdir()
+    (modules_dir / "test.yaml").write_text(MODULE_YAML)
+
+    _, warnings = render_all_modules(modules_dir, tmp_path / "pages")
+
+    assert warnings == []
+    html = (tmp_path / "pages" / "index.html").read_text()
+    assert 'data-go-categories="GO:0008150"' in html
+    assert "other biological process</span>" in html
+
+
 def test_render_modules_index_table_lists_all_modules(tmp_path):
     """The index table renders one row per module with its derived stats."""
     import yaml
@@ -210,6 +232,19 @@ def test_render_modules_index_table_lists_all_modules(tmp_path):
         modules_dir / "test.yaml",
         output_dir / "test.html",
         index_path,
+        qc={
+            "leaf_nodes_missing_representatives": [],
+            "intentionally_ungrounded_leaf_nodes": [
+                {
+                    "id": "distributed_step",
+                    "label": "Distributed step",
+                    "annoton_count": 1,
+                    "selector_types": ["ANY_WITH_FUNCTION"],
+                }
+            ],
+            "gene_reviews": {"with_review": 0, "total_genes": 0},
+            "module_deep_research": {"has_deep_research": False},
+        },
     )
 
     render_modules_index([summary], output_dir=output_dir)
@@ -223,6 +258,12 @@ def test_render_modules_index_table_lists_all_modules(tmp_path):
     assert str(len(summary["ptn_ids"])) in html
     # Concepts derived from the module document appear.
     assert "test pathway" in html
+    assert "Open&nbsp;leaves" in html
+    assert re.search(
+        r'<td class="num" data-sort-value="0">\s*0\s*</td>\s*'
+        r'<td class="num" data-sort-value="1">\s*1\s*</td>',
+        html,
+    )
 
 
 def test_render_modules_index_collapses_long_descriptions(tmp_path):

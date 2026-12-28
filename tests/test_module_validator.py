@@ -29,6 +29,7 @@ from ai_gene_review.validation.module_validator import (
     validate_family_members,
     validate_paint_ptns,
     validate_go_branches,
+    validate_leaf_grounding_completeness,
     validate_taxon_context,
     validate_terms,
     validate_module_file,
@@ -36,6 +37,7 @@ from ai_gene_review.validation.module_validator import (
     iter_evidence_go_terms,
     load_term_label_aliases,
 )
+from tests.frozen_repo import FROZEN_REPO
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 MODULES_DIR = PROJECT_ROOT / "modules"
@@ -129,11 +131,15 @@ def test_iter_typed_go_terms_finds_only_known_branch_slots():
             ],
         }
     }
-    found = [(t.path, t.curie, t.constraint.root_id) for t in iter_typed_go_terms(doc)]
+    found = [(t.path, t.curie, t.constraint.root_ids) for t in iter_typed_go_terms(doc)]
     assert found == [
-        ("$.module.annotons[0].function.term", "GO:2", "GO:0003674"),
-        ("$.module.annotons[0].processes[0].term", "GO:3", "GO:0008150"),
-        ("$.module.annotons[0].locations[0].term", "GO:4", "GO:0110165"),
+        ("$.module.annotons[0].function.term", "GO:2", ("GO:0003674",)),
+        ("$.module.annotons[0].processes[0].term", "GO:3", ("GO:0008150",)),
+        (
+            "$.module.annotons[0].locations[0].term",
+            "GO:4",
+            ("GO:0110165", "GO:0044423"),
+        ),
     ]
 
 
@@ -695,6 +701,41 @@ def test_validate_go_branches_flags_wrong_known_slot_branch():
     assert "GO:0008150" in errors[0]
 
 
+# Toy subClassOf ancestry: virion membrane sits under virion component
+# (GO:0044423), outside cellular anatomical entity (GO:0110165).
+_CC_ANCESTORS = {
+    "GO:0005634": {"GO:0110165", "GO:0005575"},
+    "GO:0055036": {"GO:0044423", "GO:0005575"},
+    "GO:0032991": {"GO:0005575"},
+}
+
+
+def _cc_resolver(curie, root):
+    return "ok" if root in _CC_ANCESTORS[curie] else "not_in_branch"
+
+
+@pytest.mark.parametrize(
+    "curie,label,ok",
+    [
+        ("GO:0005634", "nucleus", True),
+        ("GO:0055036", "virion membrane", True),
+        ("GO:0032991", "protein-containing complex", False),
+    ],
+)
+def test_validate_go_branches_locations_allow_virion_component(curie, label, ok):
+    """GORULE:0000061: locations take GO:0110165 or GO:0044423, not complexes."""
+    doc = {"locations": [{"term": {"id": curie, "label": label}}]}
+    errors, warnings = validate_go_branches(
+        list(iter_typed_go_terms(doc)), _cc_resolver
+    )
+    assert warnings == []
+    if ok:
+        assert errors == []
+    else:
+        assert len(errors) == 1
+        assert "GO:0110165 or GO:0044423" in errors[0]
+
+
 def test_validate_go_branches_ignores_generic_concepts():
     doc = {"concepts": [{"term": {"id": "GO:0008150", "label": "biological_process"}}]}
 
@@ -736,9 +777,10 @@ def test_load_oak_adapter_map():
     assert "SBO" in cfg
 
 
-def test_load_term_label_aliases():
-    aliases = load_term_label_aliases(PROJECT_ROOT / "conf" / "oak_config.yaml")
-    assert aliases["GO:0008883"] == {"glutamyl-tRNA reductase (NADP+) activity"}
+def test_load_term_label_aliases(tmp_path):
+    config = tmp_path / "oak_config.yaml"
+    config.write_text("term_label_aliases:\n  GO:0000001: [old label, older label]\n")
+    assert load_term_label_aliases(config) == {"GO:0000001": {"old label", "older label"}}
 
 
 # --------------------------------------------------------------------------- #
@@ -806,11 +848,39 @@ def _skip_label_resolver(curie):
     return ("unavailable", None, set())
 
 
-def test_validate_module_file_passes_conformant_module():
-    # erk_cascade's erk_relay bundle conforms EXACTly to mapk_relay, so with
-    # label checking skipped the file should validate with no errors.
+def test_validate_module_file_passes_conformant_module(tmp_path):
+    # Keep the smoke test focused on conformance instead of any optional
+    # executable models declared by a full repository module.
+    template_doc = yaml.safe_load((FROZEN_REPO / "modules" / "mapk_relay.yaml").read_text())
+    (tmp_path / "mapk_relay.yaml").write_text(
+        yaml.safe_dump(template_doc), encoding="utf-8"
+    )
+
+    conformant_doc = yaml.safe_load(yaml.safe_dump(template_doc))
+    conformant_doc["id"] = "MODULE:conformant_mapk_relay"
+    conformant_doc["title"] = "Conformant MAPK relay"
+    conformant_doc["module"]["id"] = "conformant_mapk_relay"
+    conformant_doc["module"]["conforms_to"] = [
+        {"template": "mapk_relay", "status": "EXACT"}
+    ]
+    path = tmp_path / "conformant_mapk_relay.yaml"
+    path.write_text(yaml.safe_dump(conformant_doc), encoding="utf-8")
+
     result = validate_module_file(
-        MODULES_DIR / "erk_cascade.yaml", resolver=_skip_label_resolver
+        path,
+        resolver=_skip_label_resolver,
+        genes_dir=FROZEN_REPO / "genes",
+        family_reviews_dir=FROZEN_REPO / "interpro" / "panther",
+    )
+    assert result.errors == [], "\n".join(result.errors)
+
+
+def test_validate_module_file_passes_repository_module():
+    result = validate_module_file(
+        FROZEN_REPO / "modules" / "bbsome.yaml",
+        resolver=_skip_label_resolver,
+        genes_dir=FROZEN_REPO / "genes",
+        family_reviews_dir=FROZEN_REPO / "interpro" / "panther",
     )
     assert result.errors == [], "\n".join(result.errors)
 
@@ -901,6 +971,127 @@ def test_validate_module_file_flags_bad_module_ref(tmp_path, module_ref, message
 
 
 # --------------------------------------------------------------------------- #
+# Completed module completeness
+# --------------------------------------------------------------------------- #
+
+
+def test_validate_leaf_grounding_completeness_blocks_complete_uniprotless_leaf():
+    doc = {
+        "status": "COMPLETE",
+        "module": {
+            "id": "root",
+            "label": "Root",
+            "annotons": [
+                {
+                    "id": "a",
+                    "participant": {
+                        "selector_type": "ANY_WITH_FUNCTION",
+                        "required_function": {
+                            "term": {
+                                "id": "GO:0004672",
+                                "label": "protein kinase activity",
+                            }
+                        },
+                    },
+                }
+            ],
+        },
+    }
+
+    errors = validate_leaf_grounding_completeness(doc)
+
+    assert len(errors) == 1
+    assert "COMPLETE concrete modules" in errors[0]
+    assert "'root'" in errors[0]
+    assert "ANY_WITH_FUNCTION" in errors[0]
+
+
+@pytest.mark.parametrize(
+    "patch",
+    [
+        {"status": "DRAFT"},
+        {"status": "COMPLETE", "scope": "ABSTRACT"},
+    ],
+)
+def test_validate_leaf_grounding_completeness_allows_draft_or_abstract(patch):
+    doc = {
+        **patch,
+        "module": {
+            "id": "root",
+            "label": "Root",
+            "annotons": [
+                {
+                    "id": "a",
+                    "participant": {
+                        "selector_type": "ANY_PARTICIPANT",
+                        "description": "abstract participant",
+                    },
+                }
+            ],
+        },
+    }
+
+    assert validate_leaf_grounding_completeness(doc) == []
+
+
+def test_validate_leaf_grounding_completeness_allows_intentionally_ungrounded_leaf():
+    doc = {
+        "status": "COMPLETE",
+        "module": {
+            "id": "root",
+            "label": "Root",
+            "annotons": [
+                {
+                    "id": "a",
+                    "participant": {
+                        "selector_type": "ANY_WITH_FUNCTION",
+                        "required_function": {
+                            "term": {
+                                "id": "GO:0008757",
+                                "label": "S-adenosylmethionine-dependent methyltransferase activity",
+                            }
+                        },
+                    },
+                }
+            ],
+            "intentionally_ungrounded": True,
+        },
+    }
+
+    assert validate_leaf_grounding_completeness(doc) == []
+
+
+def test_validate_leaf_grounding_completeness_allows_annotonless_outcome_leaf():
+    doc = {
+        "status": "COMPLETE",
+        "module": {
+            "id": "motility",
+            "label": "Motility",
+            "parts": [
+                {
+                    "node": {
+                        "id": "flagellar_motor_rotation_output",
+                        "label": "Flagellum-dependent motility output",
+                        "module_type": "BIOLOGICAL_PROCESS",
+                        "concepts": [
+                            {
+                                "preferred_term": "bacterial-type flagellum-dependent cell motility",
+                                "term": {
+                                    "id": "GO:0071973",
+                                    "label": "bacterial-type flagellum-dependent cell motility",
+                                },
+                            }
+                        ],
+                    }
+                }
+            ],
+        },
+    }
+
+    assert validate_leaf_grounding_completeness(doc) == []
+
+
+# --------------------------------------------------------------------------- #
 # supporting_text snippet validation
 # --------------------------------------------------------------------------- #
 
@@ -908,7 +1099,7 @@ from ai_gene_review.validation.module_validator import (  # noqa: E402
     validate_supporting_text,
 )
 
-PUBLICATIONS_DIR = PROJECT_ROOT / "publications"
+PUBLICATIONS_DIR = FROZEN_REPO / "publications"
 
 
 def test_validate_supporting_text_reports_unreadable_sources_as_unchecked():
@@ -954,7 +1145,9 @@ BDH1_REACTION = "Reactome:R-HSA-73912"
         ("file:human/NO_SUCH_GENE/NO_SUCH_GENE-uniprot.txt", "anything", False),
     ],
 )
-def test_validate_supporting_text_checks_local_sources_in_modules(location, reference_id, quote, ok):
+def test_validate_supporting_text_checks_local_sources_in_modules(
+    frozen_local_sources, location, reference_id, quote, ok
+):
     """file:/Reactome: quotes in modules are checked in every slot that can carry one."""
     errors, _ = validate_supporting_text(location((reference_id, quote)))
     assert (errors == []) is ok, errors
@@ -1021,8 +1214,6 @@ def test_validate_supporting_text_uncached_reference_is_an_error(monkeypatch):
 def test_validate_supporting_text_verbatim_pass():
     """A quote that is a verbatim substring of the cached abstract passes."""
     pytest.importorskip("linkml_reference_validator")
-    if not (PUBLICATIONS_DIR / "PMID_10049358.md").exists():
-        pytest.skip("cached publication PMID_10049358 not present")
     doc = {
         "module": {
             "evidence": [
@@ -1041,8 +1232,6 @@ def test_validate_supporting_text_verbatim_pass():
 def test_validate_supporting_text_flags_fabricated_quote():
     """A quote absent from the cached publication is a blocking error."""
     pytest.importorskip("linkml_reference_validator")
-    if not (PUBLICATIONS_DIR / "PMID_10049358.md").exists():
-        pytest.skip("cached publication PMID_10049358 not present")
     doc = {
         "module": {
             "evidence": [
@@ -1112,8 +1301,6 @@ def test_validate_reference_titles_fetch_exception_is_warning(monkeypatch):
 @pytest.mark.integration
 def test_validate_reference_titles_correct_passes():
     pytest.importorskip("linkml_reference_validator")
-    if not (PUBLICATIONS_DIR / "PMID_10049358.md").exists():
-        pytest.skip("cached publication PMID_10049358 not present")
     doc = {
         "references": [
             {
@@ -1129,8 +1316,6 @@ def test_validate_reference_titles_correct_passes():
 @pytest.mark.integration
 def test_validate_reference_titles_wrong_title_errors():
     pytest.importorskip("linkml_reference_validator")
-    if not (PUBLICATIONS_DIR / "PMID_10049358.md").exists():
-        pytest.skip("cached publication PMID_10049358 not present")
     doc = {"references": [{"id": "PMID:10049358", "title": "An unrelated wrong title"}]}
     errors, _ = validate_reference_titles(doc, publications_dir=PUBLICATIONS_DIR)
     assert any("title mismatch" in e.lower() for e in errors), errors

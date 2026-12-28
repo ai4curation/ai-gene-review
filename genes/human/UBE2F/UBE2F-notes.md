@@ -105,3 +105,18 @@ PANTHER/PAINT evidence. No ProtNLM2 file or prediction-evidence folder was opene
   (genes/human/UBE2F__Q969M7/UBE2F__Q969M7-ai-review.yaml), so no new review is needed.
 - Modules: modules/ubiquitin_transfer_relay.yaml (generic E1-E2-E3 relay, which mentions NEDD8 reuse).
   modules/dmel_cop9_signalosome.yaml covers deneddylation (fly) and is related only indirectly.
+
+## 2026-12-08: folder keying checked (no repoint)
+
+A module review (`modules/cullin_ring_ligase_cycle.yaml`) noted that this folder reviews
+F8WDQ9 rather than the canonical NEDD8 E2 Q969M7, and said Q969M7 "has no review". That last
+point is out of date: the canonical product's review is on main at
+`genes/human/UBE2F__Q969M7/` (id Q969M7, its own GOA file). This folder is the product-level
+review of F8WDQ9, and its GOA snapshot for F8WDQ9 has no rows. Repointing this folder to Q969M7
+would duplicate that complete review, so it was not done. A swap that puts the canonical review
+under the plain symbol folder would be a separate rename PR, touching both folders, their history
+records (via `target.superseded_by`) and the ProtNLM manifest.
+
+No `gene_model_issues` entry was added. F8WDQ9 is the product of a real alternative Ensembl
+transcript (ENST00000455999) of a correctly modelled gene, not a mispredicted model. This
+matches the HORSE/CTDSP2 precedent in `projects/GENE_MODEL_ERRORS.md`.

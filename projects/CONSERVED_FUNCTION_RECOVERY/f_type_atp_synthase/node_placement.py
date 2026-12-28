@@ -10,7 +10,9 @@ import collections, csv, glob, pathlib, requests
 
 OUT = pathlib.Path(__file__).parent
 IBD = "PTN008558586"
-TREE = "https://pantherdb.org/services/oai/pantherdb/treeinfo"
+# PANTHER 19.0 (the pinned release) is served from the archive host since 20.0;
+# keep in step with ai_gene_review.etl.panther_families.PANTHER_API_ROOT.
+TREE = "https://archive.pantherdb.org/services/oai/pantherdb/treeinfo"
 
 
 def kids(n):
