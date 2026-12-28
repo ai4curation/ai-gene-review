@@ -15,6 +15,7 @@ from ai_gene_review.curated_rules import (
     to_uniprot_query,
 )
 from ai_gene_review.datamodel.gene_review_model import CuratedRule
+from tests.frozen_repo import FROZEN_REPO
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
@@ -147,12 +148,12 @@ def test_uniprot_query_or_negation_funfam_and_module_omitted() -> None:
     ],
 )
 def test_check_rule_reports_problems(conditions: list[dict], expected: str) -> None:
-    errors = check_rule(make_rule(conditions), modules_dir=REPO_ROOT / "modules")
+    errors = check_rule(make_rule(conditions), modules_dir=FROZEN_REPO / "modules")
     assert any(expected in e for e in errors), errors
 
 
 def test_check_rule_accepts_known_module() -> None:
-    assert check_rule(MODULE_RULE, modules_dir=REPO_ROOT / "modules") == []
+    assert check_rule(MODULE_RULE, modules_dir=FROZEN_REPO / "modules") == []
 
 
 RULE_FILES = sorted((REPO_ROOT / CURATED_RULES_DIR).glob("CR-*.yaml"))

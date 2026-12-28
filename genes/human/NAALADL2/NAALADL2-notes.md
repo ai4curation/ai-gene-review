@@ -68,3 +68,10 @@ introduction.
 - Any non-catalytic (substrate-binding, adhesion, scaffold) role of the pseudo-peptidase
   ectodomain, by analogy to transferrin receptors, which repurposed the same fold for
   ligand binding.
+
+## 2026-12-28 — paralog identity and cell surface localization
+
+The Falcon report assigns the enzymology of GCPIII (NAALAD2, Q9Y3Q0) to NAALADL2
+(Q58DX5). The Q58DX5 sequence comparison above and its UniProt caution support
+predicted loss of M28 catalysis. Human tissue evidence also resolves the membrane
+location [PMID:24240687, “NAALADL2 was localized at the basal cell surface”].

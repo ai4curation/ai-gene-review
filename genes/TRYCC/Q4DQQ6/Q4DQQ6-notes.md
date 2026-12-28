@@ -1,0 +1,24 @@
+# Curation notes for Q4DQQ6
+
+## Identity and molecular function
+
+The relevant UniProt organism is TRYCC (CL Brener, taxon 353153). UniProt supplies an ORF name and no primary gene name, so the review uses the accession and retains the published locus and prozyme as aliases. The GOA symbol is the locus tag Tc00.1047053509167.110. It matches the gene named by Willert and Phillips [PMID:19523496, “The gene for T. cruzi prozyme was found by blast search of geneDB (http://www.genedb.org/, ID: Tc00.1047053509167.110) using T. brucei prozyme as the search sequence.”]. O76240 is the separately reviewed catalytic protein. The CL Brener regulatory protein carries the shared AdoMetDC core and belongs to PTHR11570:SF2.
+
+The same-species comparison measures regulation by prozyme [PMID:19523496, “To characterize the catalytic efficiency of the T. cruzi AdoMetDC homodimer in comparison to the AdoMetDC/prozyme heterodimer, we measured the activity of the recombinant proteins over a range of substrate concentrations (Figure 2 A and B).” “The T. cruzi AdoMetDC/prozyme heterodimer is 110-fold more active than homodimeric AdoMetDC.”]. The actual pair contained a tag on AdoMetDC [PMID:19523496, “Recombinant His6-tagged AdoMetDC and untagged prozyme were co-expressed from a single plasmid, and then co-purified.” “For co-purification, the T. cruzi DEV construct was expressed in E. coli, and the proteins were purified as above.”]. The authors distinguish prozyme and putrescine kinetically [PMID:19523496, “The effects of prozyme on T. cruzi AdoMetDC are mediated by an increase in k(cat), while the predominant effect of putrescine is to lower the K(m).”].
+
+## Scope of the pathway and compartment evidence
+
+The donor feeds spermidine synthesis [PMID:19523496, “AdoMetDC catalyzes the decarboxylation of S-adenosylmethione to form dcAdoMet, which then serves as the amino propyl donor for the formation of spermidine from putrescine (Scheme 1).”]. Epimastigotes of T. cruzi also synthesize spermine from putrescine [PMID:7813456, “Radiolabelling studies using tritiated ornithine, arginine and lysine, together with the relevant amino acid decarboxylase enzyme assays, indicate that the epimastigote stage of Trypanosoma cruzi is unable to synthesise significant amounts of putrescine and cadaverine de novo, compared to the amounts of these diamines scavenged from the growth medium.” “Radiolabelled putrescine is readily incorporated into spermidine, spermine and the trypanosomatid-specific polyamine-glutathione conjugate trypanothione (N1,N8-bis(glutathionyl)spermidine).”]. That tracer experiment assigns no individual prozyme to spermine flux.
+
+The T. brucei atlas used procyclic terminal fusions [PMID:36804636, “We generated cell lines and microscopy data in the procyclic life cycle stage by endogenous N- or C-terminal tagging, using the workflow outlined in the project announcement12.” “We used the SmOxP9 line, which expresses T7 polymerase and Tet repressor74.”]. [Table S3](https://pmc-oa-opendata.s3.amazonaws.com/PMC9981465.1/41564_2022_1295_MOESM2_ESM.xlsx), A2296 = Tb927.6.4470, N2296 (C localisation) = `cytoplasm[50%],flagellar cytoplasm[50%]`, P2296 (C classified as faint) = `y`, Y2296 (N localisation) = `cytoplasm,flagellar cytoplasm`, AA2296 (N classified as faint) = `n`. The two T. brucei prozyme records [Q587B3](https://www.uniprot.org/uniprotkb/Q587B3/entry) and [A5HNV6](https://www.uniprot.org/uniprotkb/A5HNV6/entry) have identical 325-residue sequences. These cellular observations do not resolve the location of the CL Brener protein.
+
+## Search and mapping audit
+
+Europe PMC queries combined the exact locus and T. cruzi with prozyme and decarboxylase. A separate search for T. cruzi, spermine and labeled precursors recovered PMID:7813456. A native compartment measurement for Q4DQQ6 was not identified. The configured Perplexity research and fallback did not produce a report. The evidence above comes from the primary publications and supplementary workbook.
+
+QuickGO returned four IEAs and no IBA for Q4DQQ6. The combined-process row names both IPR016067 and PTN000902589. The target is grafted at the same node that carries the GO:0004014 IKR in the PTHR11570 PAINT slice. Its ancestor PTN000170807 has separate gains for cytosol, catalytic activity, spermidine biosynthesis and spermine biosynthesis. A candidate PAINT annotation for enzyme activation needs review of the regulatory clade; none of those four gains supplies it. The project’s zero-IBA survey used TRYCR, while the target record here is TRYCC.
+
+The two InterPro2GO outputs (mapping provenance) are:
+
+    InterPro:IPR016067 S-adenosylmethionine decarboxylase, core > GO:adenosylmethionine decarboxylase activity ; GO:0004014
+    InterPro:IPR016067 S-adenosylmethionine decarboxylase, core > GO:spermidine biosynthetic process ; GO:0008295

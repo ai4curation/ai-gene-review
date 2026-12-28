@@ -25,3 +25,11 @@
   (embryo development, larval development, eggshell formation) that fail the NEW bar.
 - Kanaki 2019 (PMID:30445613): vha-19 RNAi phenocopies the N-glycosylation enzyme
   algn-7, consistent with an ATP6AP1-CDG-like Golgi glycosylation role.
+
+
+## 2026-12-28 PANTHER PTHR12471 family-level audit (Batch 67)
+
+- Verified all 7 GOA rows against refreshed `vha-19-goa.tsv` and generated `vha-19-phylo.yaml` (`PTN007576952` Unikonts root, `PTHR12471:SF7`).
+- Sequence conservation in `PTHR12471-bioinformatics/RESULTS.md` confirms that Q9TYW1 (451 aa) retains the N-terminal signal peptide (`sp_kd15 = 2.02`), the metazoan luminal beta-prism disulfide pair (`Cys349`–`Cys399`, equivalent to human ATP6AP1 `Cys371`–`Cys418`), and the V0 c-ring transmembrane packing motif (`Met409`/`Gly410` in TM helix `410-428`, equivalent to human `Met428`/`Gly429`), while lacking a canonical eutherian `RVAR` furin motif at the human `Arg231`-aligned column (`Thr162`).
+- Audited `vha-19-deep-research-wormbase.md`: upgraded the rotor/c'-replacement defect to `CONFIRMED` against cryo-EM (`PMID:33065002`) and added a second `OUTDATED_STATEMENT` `source_defects` item for `"conversely, orthologs of Ac45 are only found in animals;"` because Ac45 functionally complements yeast Voa1 (`PMID:27231034`) and `PTHR12471` spans Unikonts including *Dictyostelium discoideum* (`Q557I5`).
+- Linked `file:worm/vha-19/vha-19-deep-research-manual.md` in `references` and `GO:0016020` `supported_by`, resolving the deep-research reference warning and promoting `status` from `DRAFT` to `COMPLETE`.
