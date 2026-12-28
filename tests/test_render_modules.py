@@ -2,6 +2,9 @@
 
 import re
 
+import pytest
+
+from ai_gene_review.module_process_conformance import OakGoProcessGraph
 from ai_gene_review.render_modules import (
     collect_anchor_map,
     collect_module_stats,
@@ -174,9 +177,12 @@ def test_render_all_modules_with_index(tmp_path):
     output_paths, warnings = render_all_modules(
         modules_dir=modules_dir,
         output_dir=output_dir,
+        go=OakGoProcessGraph(None),
     )
 
-    assert warnings == []
+    # Without an ontology the index is still written, and says what is missing.
+    assert len(warnings) == 1
+    assert warnings[0].startswith("Module index: GO grouping omitted")
     assert output_dir / "generic" / "test.html" in output_paths
     assert output_dir / "index.html" in output_paths
     assert (output_dir / "index.html").exists()
@@ -194,6 +200,20 @@ def test_render_all_modules_with_index(tmp_path):
     assert "test taxon" in index_html
     # Derived counts for the single test module should be present in the row.
     assert "METABOLIC_PATHWAY".replace("_", " ").title() in index_html
+
+
+@pytest.mark.integration
+def test_render_all_modules_groups_by_go_category(tmp_path):
+    modules_dir = tmp_path / "modules"
+    modules_dir.mkdir()
+    (modules_dir / "test.yaml").write_text(MODULE_YAML)
+
+    _, warnings = render_all_modules(modules_dir, tmp_path / "pages")
+
+    assert warnings == []
+    html = (tmp_path / "pages" / "index.html").read_text()
+    assert 'data-go-categories="GO:0008150"' in html
+    assert "other biological process</span>" in html
 
 
 def test_render_modules_index_table_lists_all_modules(tmp_path):

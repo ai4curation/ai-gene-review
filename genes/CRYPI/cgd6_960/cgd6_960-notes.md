@@ -1,0 +1,13 @@
+# Cysteinyl-tRNA synthetase in C. parvum Iowa II
+
+Q5CXI5 matches the CysRS-specific TIGR00435 and MF_00041 profiles. The larger PTHR10890 family also contains enzymes with different activities. PTN004205320 falls within the CysRS activity gain, outside the actinobacterial loss and the separate MetRS branch.
+
+The Plasmodium homolog recognizes the nuclear-encoded tRNA substrate. [PMID:24428730 “PfCysRS can recognize and charge the eukaryotic tRNACys encoded by the Plasmodium nucleus as well as the bacterial-type tRNA encoded by the apicoplast genome, albeit with a preference for the eukaryotic type cytosolic tRNA.”]
+
+The mechanism comparison is with E. coli CysRS. [PMID:12032090 “To elucidate how CysRS is able to distinguish cysteine from non-cognate amino acids, crystal structures of the Escherichia coli enzyme were determined in apo and cysteine-bound states.”] [PMID:12032090 “Cysteinyl-tRNA synthetase (CysRS) is highly specific for synthesis of cysteinyl adenylate, yet does not possess the amino acid editing activity characteristic of many other tRNA synthetases.”]
+
+The cytosol inference combines tagging and activity in the homolog with the cellular context of the recipient. [PMID:24428730 “We demonstrate that the single PfCysRS (Plasmodium falciparum CysRS) transcript is alternatively spliced, and, using a combination of endogenous and heterologous tagging experiments in both P. falciparum and Toxoplasma gondii, we show that CysRS isoforms traffic to the cytosol and apicoplast.”] [PMID:24428730 “PfCysRS can recognize and charge the eukaryotic tRNACys encoded by the Plasmodium nucleus as well as the bacterial-type tRNA encoded by the apicoplast genome, albeit with a preference for the eukaryotic type cytosolic tRNA.”] [PMID:15044751 “We report the complete genome sequence of C. parvum, type II isolate.”] [PMID:15044751 “In contrast to Plasmodium and Toxoplasma, the parasite lacks an apicoplast and its genome, and possesses a degenerate mitochondrion that has lost its genome.”]
+
+At the same graft node, the June transfer names SF3 and the December transfer names SF36. Both carry cysteine-tRNA ligase, cytoplasm and the retired cysteine-specific charging process. Neither lists ATP binding. The two InterPro mappings for ATP binding remain valid. The ARBA location rule uses the target FunFam and eukaryotic lineage. The SF3 name alone cannot distinguish compartments.
+
+On 27 December 2026 Europe PMC returned zero hits for “cgd6_960” OR “Q5CXI5” and zero title/abstract hits for Cryptosporidium combined with cysteinyl-tRNA, cysteine-tRNA ligase or CysRS. No Iowa II charging or localization measurement was identified.

@@ -13,6 +13,7 @@ import pytest
 import yaml
 
 from ai_gene_review.validation.validator import get_schema_path
+from tests.frozen_repo import FROZEN_REPO
 
 
 def _run_term_validator(yaml_file: Path) -> subprocess.CompletedProcess:
@@ -225,10 +226,8 @@ def test_current_go_label_passes_external_validator():
 
 @pytest.mark.integration
 def test_real_gene_branch_validation():
-    """Test GO branch validation on a real gene file that should pass."""
-    cfap300_file = Path("genes/human/CFAP300/CFAP300-ai-review.yaml")
-    if not cfap300_file.exists():
-        pytest.skip("CFAP300 file not found")
+    """Test GO branch validation on a frozen copy of a real gene file that should pass."""
+    cfap300_file = FROZEN_REPO / "genes/human/CFAP300/CFAP300-ai-review.yaml"
 
     result = _run_term_validator(cfap300_file)
     output = result.stdout + result.stderr
