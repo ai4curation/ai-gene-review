@@ -235,3 +235,21 @@ for the annotation decisions.
   M2, q = 0.038). The report itself flags that the result does not survive correction over all the
   regions it examined. One of those positions, L172, is next to the disease residue L171; that is an
   observation, not evidence about L171R.
+
+### 2026-12-18 follow-ups (reviewer suggestions; reconciliation with the disease entry)
+
+- The Ca2+ disagreement with the provider deep research is now a `finding_review` (DISPUTED) quoting
+  PMID:10794678 and PMID:15240766; the lipodystrophy knowledge gap carries `provenance`; RESULTS.md
+  section 7 states two limits of the data; PMID:22054410 is cached, and the acrosomal quote in the
+  2026-12-05 entry matches its abstract.
+- The curator of the Keppen-Lubinsky disease entry suggested promoting `GO:0031683` G-protein
+  beta/gamma-subunit complex binding to a core function, because loss of G protein activation is
+  shared by every disease allele assayed. Not adopted: the core molecular function `GO:0015467`
+  already asserts gating by G beta-gamma, so a second core function on the binding term would restate
+  it, and the term stays as its own annotation row.
+- Adopted from the same exchange: the core function description now says that the G beta-gamma site
+  and the selectivity filter are allosterically coupled [PMID:35411015 "This study identifies an
+  allosteric connection between the SF and a crucial activator binding site"]. The publication cache was
+  refreshed to full text for this; the experimental half of the claim is the Ba2+ block result on
+  wild-type human GIRK2 [PMID:35411015 "In the presence of Gβγ, the affinity of block was about 2.5
+  times lower"], the other half is MD simulation.

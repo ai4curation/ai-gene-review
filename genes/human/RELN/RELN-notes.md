@@ -2,7 +2,7 @@
 
 ## 2026-07-14 — source review and annotation adjudication
 
-Deep-research providers were unavailable because of a global quota block, so no provider output was retried or fabricated. This review instead used the local UniProt record, all 86 rows in `RELN-goa.tsv`, the cached publications cited by GOA, and additional cached primary papers needed to resolve the receptor-signaling and protease questions.
+Deep-research providers were unavailable because of a global quota block, so no provider output was retried or fabricated. This review instead used the local UniProt record, all 88 rows in `RELN-goa.tsv`, the cached publications cited by GOA, and additional cached primary papers needed to resolve the receptor-signaling and protease questions.
 
 ### Core biochemical and signaling activity
 
@@ -26,9 +26,23 @@ PMID:20809939 was read in full because it anchors RELN in the slide-driven cereb
 
 ### Annotation decisions
 
-- `ACCEPT` (20): receptor binding/ligand activity, canonical reelin signaling, extracellular-matrix or extracellular-region localization, and reelin-complex membership.
-- `KEEP_AS_NON_CORE` (60): developmental, migratory, differentiation, downstream signaling, synaptic, behavioral, and organism-level outcomes.
-- `MARK_AS_OVER_ANNOTATED` (4): plasma membrane, cytoplasm, neuron projection, and dendrite localizations that conflate receptor proximity or biosynthetic transit with the extracellular site of reelin activity.
-- `UNDECIDED` (2): serine-type peptidase activity because direct primary studies conflict.
+The 88 source rows comprise 20 `ACCEPT`, 56 `KEEP_AS_NON_CORE`, 2 `MARK_AS_OVER_ANNOTATED`, 10 `UNDECIDED` dispositions. A separate new inference on integrin activation uses the mouse experiment by Sekine et al.
 
 No GOA row was deleted, merged, or reordered; duplicate evidence rows were preserved. No isoform-specific or negated annotations were present in the seeded set.
+
+## 2026-12-20 · Mouse evidence behind the human small-GTPase ISS
+
+Ballif et al. measured the Rap1 response in Reelin-stimulated neurons [PMID:15062102 "We report that Reelin stimulates tyrosine phosphorylation of C3G and activates Rap1."]. Sekine et al. identified the specific integrin output [PMID:23083738 "after Reelin binds to its receptors, it activates integrin α5β1 through the intracellular Dab1-Crk/CrkL-C3G-Rap1 pathway"]. The human ISS names mouse Q60841.
+
+The mouse Rap1 IDA cites Ballif et al. directly. Mouse TOR and PI3K/Akt IDAs cite PMID:21664258, and the MGI dendrite IDA cites PMID:15677725. Each human source row cites its transfer method. [Mouse GO annotations](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=Q60841&goId=GO%3A0051057%2CGO%3A0051897%2CGO%3A0032008%2CGO%3A0030425&goUsage=exact)
+
+Umemura et al. stained mouse olfactory bulb projection neurons with anti-Reelin and examined dendrite orientation in wild-type tissue (Figure S5C) [PMID:25704077 "The Reelin-positive dendrites of mitral cells are oriented in an apical direction"]. [Primary study, results and Figure S5](https://doi.org/10.1080/09168451.2015.1012042)
+
+## 2026-12-26 · Rap1 and migration direction
+
+- The mouse donor IDA for GO:0051057 reports the switch response. [PMID:15062102 “We report that Reelin stimulates tyrosine phosphorylation of C3G and activates Rap1.”]
+- Jossin and Cooper identified the output in developing mouse cortex. [PMID:21516100 “Projection neurons migrate from the ventricular zone to the neocortical plate during the development of the mouse brain.” “Here we show that Reelin, the Rap1 GTPase and N-cadherin (NCad) are important for multipolar neurons to polarize their migration toward the cortical plate.”] Active Rap1 supplied a partial rescue downstream of Reelin receptor inhibition. [PMID:21516100 “To test the relationship between Reelin, Rap1 and NCad in MMZ neurons, we first tested whether we could rescue MMZ neurons with blocked Reelin receptors by expressing active Rap1A63E. Indeed, Rap1A63E partly rescued radial migration by Reelin-inhibited cells (Fig. 5f,g).”]
+- The human RELN-del experiment tests migration direction in a different neuron population. [PMID:30022058 “In this study, we generated human-induced pluripotent stem cells carrying a rare RELN variant (RELN-del) using targeted genome editing; cells were further differentiated into highly homogeneous dopaminergic neurons.” “Single-cell trajectory analysis revealed that control neurons possessed directional migration even in vitro, while RELN-del neurons demonstrated a wandering type of migration.”] Whether these human neurons use the same Rap1 mechanism remains open.
+- Sekine et al. independently connected Reelin to α5β1 activation and terminal translocation. [PMID:23083738 “Here, we show that after Reelin binds to its receptors, it activates integrin α5β1 through the intracellular Dab1-Crk/CrkL-C3G-Rap1 pathway.” “This intracellular pathway is required for terminal translocation and the activation of Reelin signaling promotes neuronal adhesion to fibronectin through integrin α5β1.”]
+
+The generic ISS row is now marked over-annotated. GO:0038026 preserves the named pathway, GO:2001222 records regulation of neuron migration, and the existing mouse-to-human inference for integrin activation retains its own reference.
