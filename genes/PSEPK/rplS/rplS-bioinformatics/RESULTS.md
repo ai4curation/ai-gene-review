@@ -64,4 +64,11 @@ Exact [annotation searches](https://www.ebi.ac.uk/QuickGO/services/annotation/se
 | P0A7R9, E. coli uS11 | 2 | 0 |
 | P0A7S3, E. coli uS12 | 0 | 1 |
 
-The two uS11 GO:0070181 annotations are IDA (PMID:2505863 and PMID:7585249). The [uS12 fidelity annotation](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=P0A7S3&goId=GO%3A1990145&goUsage=exact) is EcoCyc IMP (PMID:17967466). It establishes a positive comparator for fidelity among structural ribosomal proteins. The bL19 decision rests on the distinction between an observed decoding phenotype and the proposed effect on EF-Tu-dependent tRNA selection.
+On 2026-12-28 the exact query for E. coli uS11 (P0A7R9) and GO:0070181 returned two annotation records. The final column gives the reference recorded by EcoliWiki for each hit. [QuickGO query for uS11](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=P0A7R9&goId=GO%3A0070181&goUsage=exact)
+
+| QuickGO annotation ID | Qualifier | Evidence | Assigned by | Reference field |
+| --- | --- | --- | --- | --- |
+| `UniProtKB:P0A7R9!447050899` | enables | IDA | EcoliWiki | PMID:2505863 |
+| `UniProtKB:P0A7R9!447050900` | enables | IDA | EcoliWiki | PMID:7585249 |
+
+The [uS12 fidelity annotation](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=P0A7S3&goId=GO%3A1990145&goUsage=exact) is EcoCyc IMP (PMID:17967466). It establishes a positive comparator for fidelity among structural ribosomal proteins. The bL19 decision rests on the distinction between an observed decoding phenotype and the proposed effect on EF-Tu-dependent tRNA selection.
