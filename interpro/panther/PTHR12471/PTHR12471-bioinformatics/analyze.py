@@ -151,8 +151,6 @@ def main() -> None:
 
     # Map AN -> long_id from tree leaf labels
     an_to_long: dict[str, str] = {}
-    for m in re.finditer(r"(AN\d+):[^,\)\(;]*\[&&NHX:[^\]]*S=([^:\]]+)", tree_txt):
-        pass
     for long_id in seqs:
         # Match AN from tree string `<AN>:<len>[...]:` or `<long_id>`
         idx = tree_txt.find(long_id)
