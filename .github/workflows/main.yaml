@@ -212,6 +212,21 @@ jobs:
             panther-${{ runner.os }}-${{ hashFiles('src/ai_gene_review/etl/panther_families.py') }}-
             panther-${{ runner.os }}-
 
+      # PANTHER family trees back the proposed_action check in family reviews and the
+      # clade-node check in modules. They change only with the pinned PANTHER release,
+      # which names their folder, so a cached tree never goes stale. The save below is
+      # keyed on the trees themselves: a run that downloads a new one saves a new
+      # entry, and the next run restores the newest. (A saved key cannot be updated,
+      # so the earlier weekly key dropped every tree fetched after the week's first run.)
+      - name: Cache PANTHER family trees
+        id: panther_trees_cache
+        uses: actions/cache/restore@v6
+        with:
+          path: .cache/panther_trees
+          key: panther-trees-${{ runner.os }}-
+          restore-keys: |
+            panther-trees-${{ runner.os }}-
+
       # The commit this run integrates onto (the merge commit's first parent),
       # for the gene, module and family scoping below.
       - name: Resolve integration base
@@ -416,20 +431,6 @@ jobs:
             echo "$ADDED_HISTORY"
           fi
 
-      # PANTHER family trees (treeinfo) back the proposed_action check in family
-      # reviews: a target node must sit correctly in the family's tree. Trees change
-      # only with a PANTHER release, so cache them on a weekly key (as for UniProt
-      # sequences); restore-keys keep earlier trees offline, and a tree first needed
-      # mid-week is saved with the next week's cache.
-      - name: Cache PANTHER family trees
-        id: panther_trees_cache
-        uses: actions/cache/restore@v6
-        with:
-          path: .cache/panther_trees
-          key: panther-trees-${{ runner.os }}-${{ steps.ontoweek.outputs.week }}
-          restore-keys: |
-            panther-trees-${{ runner.os }}-
-
       # Family reviews carry residue sites and node assessments that gene reviews
       # cite, so a change to either side can break the join.
       #
@@ -550,12 +551,13 @@ jobs:
           key: panther-${{ runner.os }}-${{ hashFiles('src/ai_gene_review/etl/panther_families.py') }}-${{ hashFiles('modules/**/*.yaml', 'interpro/panther/**/*-review.yaml', 'interpro/panther/panther-members-overrides.tsv') }}
 
       - name: Save PANTHER family trees
-        if: steps.panther_trees_cache.outputs.cache-hit != 'true'
+        # Skipped when the restored entry already holds exactly these trees.
+        if: ${{ !cancelled() && !endsWith(steps.panther_trees_cache.outputs.cache-matched-key, hashFiles('.cache/panther_trees/**/*.json.gz')) }}
         continue-on-error: true
         uses: actions/cache/save@v6
         with:
           path: .cache/panther_trees
-          key: panther-trees-${{ runner.os }}-${{ steps.ontoweek.outputs.week }}
+          key: panther-trees-${{ runner.os }}-${{ hashFiles('.cache/panther_trees/**/*.json.gz') }}
 
       # ---- Test suite (formerly the separate `suite` job) ----
 
