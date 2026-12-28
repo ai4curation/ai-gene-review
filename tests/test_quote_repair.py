@@ -201,8 +201,21 @@ def test_requote_must_be_in_the_cited_source(repo):
 def test_requote_that_matches_no_quote_is_an_error(repo):
     file = "genes/human/TST/TST-ai-review.yaml"
     key = (file, "file:human/TST/TST-deep-research.md", "Invented sentence that nobody ever wrote in any fil")
-    with pytest.raises(ValueError, match="match no quote to repair"):
+    with pytest.raises(ValueError, match="that were not used"):
         scan_file(repo / file, repo, {}, Listed(local=frozenset({file})), {key: "Alpha kinase binds ATP in the cytosol"})
+
+
+def test_requote_on_a_removal_path_is_an_error(repo):
+    file = "genes/human/TST/TST-ai-review.yaml"
+    review, ref, text = repo / file, "file:human/TST/TST-uniprot.txt", "DR   GO; GO:0005829; C:cytosol; IDA:UniProtKB."
+    review.write_text(yaml.safe_dump({"existing_annotations": [
+        {"review": {"supported_by": [{"reference_id": ref, "supporting_text": text}]}}
+    ]}))
+    listed = Listed(local=frozenset({file}))
+    decision = scan_file(review, repo, {}, listed)[0]
+    assert decision.repair is RepairClass.DR_GO_ONLY
+    with pytest.raises(ValueError, match="that were not used"):
+        scan_file(review, repo, {}, listed, {(file, ref, " ".join(text.split())): "Hydrolyzes test substrates"})
 
 
 @pytest.mark.parametrize("name,files,fails", [("TST", None, False), ("TSS", None, True), ("TST", ["other"], True)])
@@ -389,7 +402,7 @@ def test_sibling_source_prefers_the_record_and_ignores_notes(repo):
     gene = repo / "genes" / "human" / "TST"
     quote = "Hydrolyzes test substrates in the cytosol."
     review = gene / "TST-ai-review.yaml"
-    prose = ("TST-notes.md", "TST-deep-research-manual.md", "TST-deep-research-claude-code.md")
+    prose = ("TST-notes.md", "TST-deep-research-manual.md", "TST-deep-research-claudecode.md", "TST-deep-research-codex.md")
     for name in (*prose, "TST-deep-research-falcon.md"):
         (gene / name).write_text(quote)
     assert sibling_source(quote, review, repo) == "file:human/TST/TST-uniprot.txt"
@@ -405,6 +418,7 @@ def test_reference_entry_named_by_an_annotation_is_kept(original, ids):
         f"existing_annotations:\n- original_reference_id: {original}\n"
         "references:\n- id: UniProt:P12345\n  title: Testase\n  findings:\n"
         "  - statement: s\n    supporting_text: some quoted text\n"
+        "  reference_review:\n    relevance: HIGH\n"
     )
     decision = Decision(
         "f", "references[0].findings[0].supporting_text", "UniProt:P12345", "some quoted text",
@@ -414,3 +428,4 @@ def test_reference_entry_named_by_an_annotation_is_kept(original, ids):
     assert [r["id"] for r in references] == ids
     assert {r["title"] for r in references} == {"Testase"}
     assert ["findings" in r for r in references] == [False] * (len(ids) - 1) + [True]
+    assert ["reference_review" in r for r in references] == [True] + [False] * (len(ids) - 1)

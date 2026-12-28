@@ -116,8 +116,8 @@ POLARITY = re.compile(
 #: Two adjacent characters inside one word or number ("ce|ll", "2.|4", "0|.6").
 _WORD_EDGE = re.compile(r"[^\W_]{2}|\.\d|\d\.")
 #: Names of a gene folder's source files, as opposed to our own prose: notes, analysis results, and
-#: the "manual" and "claude-code" research files written when provider research failed.
-_SOURCE_FILE = re.compile(r"research(?!.*(?:manual|claude-code)).*\.md$|-uniprot\.txt$")
+#: research files written by an agent or by hand when provider research failed.
+_SOURCE_FILE = re.compile(r"research(?!.*(?:manual|claude-?code|codex)).*\.md$|-uniprot\.txt$")
 _UNIPROT_REF = re.compile(r"^uniprot(?:kb)?:([A-Z0-9]+)", re.I)
 _ACCESSIONS = re.compile(r"^AC   (.*)$", re.M)
 _PATH_STEP = re.compile(r"([^.\[\]]+)|\[(\d+)\]")
@@ -550,10 +550,11 @@ def scan_file(
         decisions += [
             _repair(q, file, q.reference_id or "", root, requotes) for q in _literature_failures(path)
         ]
-    # A chosen passage that matches no quote would be ignored, and the quote it was meant for removed.
-    unused = {k for k in requotes if k[0] == file} - {(file, d.reference_id, _squash(d.text)) for d in decisions}
+    # An unused passage is an error: the quote it was chosen for would be removed without a word.
+    used = {(file, d.reference_id, _squash(d.text)) for d in decisions if d.repair is RepairClass.REQUOTE}
+    unused = {k for k in requotes if k[0] == file} - used
     if unused:
-        raise ValueError(f"{file}: chosen passages match no quote to repair: {sorted(k[1:] for k in unused)}")
+        raise ValueError(f"{file}: chosen passages that were not used: {sorted(k[1:] for k in unused)}")
     return _drop_label_only(data, decisions, root, file) if path.name.endswith("-ai-review.yaml") else decisions
 
 
@@ -629,6 +630,8 @@ def apply_to_data(data: Any, decisions: Sequence[Decision]) -> Any:
             elif reference is not None:
                 if reference["id"] in _original_references(data):
                     kept[id(reference)] = _entry_without_findings(reference)
+                    for key in set(reference) - _MOVED_KEYS:
+                        del reference[key]
                 reference["id"] = d.new_reference_id
     if kept:
         data["references"] = [e for r in data["references"] for e in ([kept[id(r)]] if id(r) in kept else []) + [r]]
@@ -657,6 +660,11 @@ def _original_references(data: Any) -> set:
     """
     rows = data.get("existing_annotations") or []
     return {row["original_reference_id"] for row in rows if "original_reference_id" in row}
+
+
+#: What the cached record's entry takes over from an entry that an annotation still names. Anything
+#: else, such as ``reference_review``, stays with the old entry and is not said twice.
+_MOVED_KEYS = {"id", "title", "findings"}
 
 
 def _entry_without_findings(reference: Dict[str, Any]) -> Dict[str, Any]:
@@ -764,6 +772,8 @@ def apply_to_text(text: str, decisions: Sequence[Decision]) -> str:
                     lines = yaml.safe_dump(_entry_without_findings(old), sort_keys=False, allow_unicode=True, width=100)
                     body = lines.replace("\n", "\n" + " " * len(pad)).rstrip(" ")
                     change(line, line, pad + body)
+                    for key in set(old) - _MOVED_KEYS:
+                        change(*_entry_span(text, entry, key), "")
             rewrite(entry, name or "id", d.new_reference_id)
 
     emptied = {key for key, gone in removed.items() if len(gone) == len(lists[key].value)}
@@ -920,7 +930,8 @@ def load_requotes(path: Optional[Path], files: Optional[Sequence[str]] = None, r
     if path is None:
         return {}
     requotes = {(e["file"], e["reference_id"], _squash(e["text"])): e["passage"] for e in _load(path) or []}
-    unknown = sorted({f for f, _, _ in requotes if (f not in files if files is not None else not (root / f).is_file())})
+    known = None if files is None else set(files)
+    unknown = sorted({f for f, _, _ in requotes if (f not in known if known is not None else not (root / f).is_file())})
     if unknown:
         raise ValueError(f"passages chosen for files with nothing to repair: {unknown}")
     return requotes
