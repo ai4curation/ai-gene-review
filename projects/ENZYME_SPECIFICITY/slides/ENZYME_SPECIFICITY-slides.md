@@ -38,7 +38,7 @@ Right enzyme class, wrong substrate, cofactor, donor or reaction
 
 - A GO MF term can name the right kind of enzyme and still get the **substrate, cofactor or reaction** wrong.
 - We reviewed **14 genes**: four exemplars (LPL1, GND1, PHYKPL, EryCIII) and all **ten human β-oxidation enzymes**, where chain length decides the term.
-- Errors caught: too-narrow substrate, wrong reaction, wrong donor, wrong chain length, wrong subunit, a nickname collision. GND1 was a **negative control**. Complete.
+- Errors caught: too-narrow substrate, wrong reaction, wrong donor, wrong chain length, wrong subunit, an activity the cited assays do not show. GND1 was a **negative control**.
 
 ---
 
@@ -46,7 +46,7 @@ Right enzyme class, wrong substrate, cofactor, donor or reaction
 
 - Specificity errors survive because the **fold and enzyme class are right**; nothing looks wrong until someone checks the substrate.
 - They mislead **pathway reconstruction** and propagate by **IBA**.
-- Four categories: substrate, reaction mechanism, cofactor, non-enzymatic homolog (e.g. Epe1).
+- Five categories: substrate, reaction mechanism, cofactor or donor, wrong subunit or paralog, and homologs that may not be enzymes (e.g. Epe1).
 - Principle: **use the specific term where one exists**, fall back to the general term where GO has none.
 
 ---
@@ -73,16 +73,19 @@ Right enzyme class, wrong substrate, cofactor, donor or reaction
 
 ## Findings
 
-1. **Family membership is the usual culprit**: PHYKPL (aminotransferase III), EryCIII (IEA UDP-GT), GND1 D-gluconate (UniProt keyword via ARBA rule).
+1. **Family membership is the usual culprit**: PHYKPL (aminotransferase III), EryCIII (IEA UDP-GT), GND1 D-gluconate (UniProt keyword via ARBA rule; since retired from GOA).
 2. **Wrong subunit or evidence-scope** errors cluster in complexes and families: HADHA thiolase, HADH long-chain, ACAD9 C16 assays.
-3. **Name collisions** create errors no sequence check finds: "ACAT1" = SOAT1 vs mitochondrial T2.
-4. A **GO → RHEA** gap: hydratase GO:0004300 maps to RHEA:20724 (3E), not the canonical (2E) RHEA:16105.
+3. **An assay can fall short of the term**: ACAT1's cholesterol O-acyltransferase row rests on lipid-droplet and viral-entry readouts after knockdown, not on enzyme activity.
+4. **The narrower term can fix the chemistry**: hydratase GO:0004300 maps to RHEA:20724 (3E); its child GO:0018812 maps to the canonical (2E) RHEA:16105 and closes the module's ① → ② break. *E. coli* FadB keeps the broader term, as its review supports both reactions.
 
 ---
 
 ## Status and next steps
 
-- ✅ 14/14 reviews complete; `MODULE:fatty_acid_beta_oxidation` built.
+- ✅ 14/14 genes reviewed; `MODULE:fatty_acid_beta_oxidation` built.
+- ⬜ Four reviews are still `DRAFT`: HADHA, HADHB, ECHS1, HADH.
+- ⬜ Rule on real off-length activity when a dedicated paralog exists: HADH is over-annotated; ACADM, ACADS and ACADVL are kept as non-core.
+- ⬜ Decide whether the module's hydratase step should use GO:0018812.
 - ⬜ If extended: keyword-derived substrate terms on other PPP enzymes (ZWF1); NAD vs NADP dehydrogenase pairs.
 
-**Read more:** `projects/ENZYME_SPECIFICITY.md` · `modules/fatty_acid_beta_oxidation.yaml` · `projects/RHEA/RHEA-EC-SPECIFICITY.md`
+**Read more:** `projects/ENZYME_SPECIFICITY.md` · `modules/fatty_acid_beta_oxidation.yaml` · `modules/fatty_acid_beta_oxidation/RESULTS.md` · `projects/RHEA/RHEA-EC-SPECIFICITY.md`
