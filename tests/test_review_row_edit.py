@@ -16,6 +16,7 @@ from ai_gene_review.tools.review_row_edit import (
     apply_row_edits,
     block_scalar,
 )
+from tests.frozen_repo import FROZEN_REPO
 
 REVIEW = """\
 id: P00001
@@ -226,7 +227,7 @@ def test_block_scalar_round_trips_any_value(value: str) -> None:
 
 
 def test_a_real_review_changes_only_where_asked(tmp_path: Path) -> None:
-    source = Path("genes/human/CIRBP/CIRBP-ai-review.yaml").read_text(encoding="utf-8")
+    source = FROZEN_REPO.joinpath("genes/human/CIRBP/CIRBP-ai-review.yaml").read_text(encoding="utf-8")
     edit = RowEdit("GO:0003729", add_support=(("file:human/CIRBP/CIRBP-phylo.yaml", "GO:0003729 (mRNA binding): PAINT node"),))
     out = apply_row_edits(source, [edit])
     removed, added = changed_lines(source, out)

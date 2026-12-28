@@ -19,6 +19,7 @@ from ai_gene_review.validation.family_residue_validator import (
     summarize,
     validate_family_review,
 )
+from tests.frozen_repo import FROZEN_REPO
 
 
 class StubCache:
@@ -312,8 +313,8 @@ def test_inactive_anchor_is_reported_as_a_failure_not_a_crash():
 
 @pytest.mark.integration
 def test_real_pgrp_family_review_validates():
-    """The committed PGRP family review checks out against real UniProt sequences."""
-    path = Path("interpro/panther/PTHR11022/PTHR11022-review.yaml")
+    """The PGRP family review checks out against real UniProt sequences."""
+    path = FROZEN_REPO / "interpro/panther/PTHR11022/PTHR11022-review.yaml"
     results = validate_family_review(path, Path(".cache/uniprot_seq"))
     failures = [r for r in results if r.outcome is Outcome.FAIL]
     assert not failures, f"unexpected failures: {[str(f) for f in failures]}"
@@ -330,7 +331,7 @@ def test_real_pgrp_family_review_validates():
 )
 def test_validator_catches_a_deliberately_wrong_claim(tmp_path, field, value):
     """Corrupting a curated claim makes the validator fail -- the property that matters."""
-    src = Path("interpro/panther/PTHR11022/PTHR11022-review.yaml")
+    src = FROZEN_REPO / "interpro/panther/PTHR11022/PTHR11022-review.yaml"
     review = yaml.safe_load(src.read_text())
     review["residue_sites"][0]["residues"][0][field] = value
     bad = tmp_path / "bad-review.yaml"
@@ -506,9 +507,9 @@ def test_gain_rows_reject_loss_declarations(verdict, declared, outcome):
 
 @pytest.mark.integration
 def test_real_pgrp_node_assessments_check_out():
-    """The committed PGRP node assessments match the cached PAINT slice."""
+    """The PGRP node assessments match the PAINT slice."""
     results = validate_family_review(
-        Path("interpro/panther/PTHR11022/PTHR11022-review.yaml"),
+        FROZEN_REPO / "interpro/panther/PTHR11022/PTHR11022-review.yaml",
         Path(".cache/uniprot_seq"),
     )
     node_results = [
@@ -569,7 +570,7 @@ def test_non_residue_determined_assessments_are_ignored():
 def test_real_sephs_family_review_validates():
     """The SEPHS family review, including its RESIDUE_DETERMINED scoping."""
     results = validate_family_review(
-        Path("interpro/panther/PTHR10256/PTHR10256-review.yaml"),
+        FROZEN_REPO / "interpro/panther/PTHR10256/PTHR10256-review.yaml",
         Path(".cache/uniprot_seq"),
     )
     failures = [r for r in results if r.outcome is Outcome.FAIL]
