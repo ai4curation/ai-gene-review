@@ -6,7 +6,11 @@ The fungal Tfs1 assay distinguishes anionic phospholipids from phosphatidylethan
 
 Tfs1 inhibits the yeast Ras regulator Ira2. The cached result identifies Tfs1; a paralog-specific result is needed to propose pruning at YLR179C. [PMID:15075275](https://pubmed.ncbi.nlm.nih.gov/15075275/) “In this work, we describe Tfs1p, the first physiological inhibitor of a Ras GAP, Ira2p, in Saccharomyces cerevisiae.”
 
-The maize study identifies ZCN8 as its floral activator. This leaves the extent of the rice RFT1/Hd3a gain open on the ZCN15 branch. [PMID:21441432](https://pubmed.ncbi.nlm.nih.gov/21441432/) “ZCN8 stood out as the only ZCN having the requisite characteristics for possessing florigenic activity.”
+PANTHER places rice Hd3a (Q93WI9) in SF9. Introducing Hd3a into rice advanced heading. [PMID:12407188](https://pubmed.ncbi.nlm.nih.gov/12407188/) “Introduction of the gene caused an early-heading phenotype in rice.”
+
+The 2011 maize study identified ZCN8 as a floral activator. [PMID:21441432](https://pubmed.ncbi.nlm.nih.gov/21441432/) “ZCN8 stood out as the only ZCN having the requisite characteristics for possessing florigenic activity.”
+
+A later Arabidopsis complementation assay supports flowering-time regulation on the ZCN15 side of the grass node. The native contribution of ZCN15 to maize flowering time remains open. [PMID:30726207, Figure S13](https://doi.org/10.1371/journal.pone.0203728) “Over-expression of ZCN14, ZCN15, and ZCN18 complements ft mutants and causes early flowering and indeterminate inflorescences.”
 
 The independent maize ZCN2 phenotype supports the rice RCN2 branch. [PMID:20200067](https://pubmed.ncbi.nlm.nih.gov/20200067/) “ZCN2, -4, and -5 form a monophylogenetic clade, and their overexpression produced the strongest phenotypes.”
 
