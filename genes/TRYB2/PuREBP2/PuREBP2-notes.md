@@ -12,36 +12,41 @@
 
 ## Evidence
 
-- PMID:33744953 directly names Tb927.3.3060 as PuREBP2: "Protein bands were
-  subjected to mass spectrometry and identified as Tb927.4.4550 and
-  Tb927.3.3060." The paper goes on to show that PuREBP2 binds the PuRE RNA bait
-  in vitro, forms a stable PuREBP1/PuREBP2 complex, binds RNA in vivo by OOPS,
-  co-precipitates NT8 mRNA by RIP-qPCR, and contributes to repression of a
-  PuRE-bearing luciferase reporter.
-- PMID:24945722 Supplementary Table S3, sheet Decrease expression, listed
-  Tb927.3.3060 as a conserved, kinetoplastid-specific hypothetical protein
-  recovered among tethered factors that decreased reporter expression in the
-  PGKB selection.
-- PMID:26784394 cached only an abstract locally, so I inspected the Wiley full
-  text manually. Table 2, Proteins that decrease PGKB expression, lists
-  Tb927.3.3060 as a hypothetical protein of unknown function.
-- TrypTag live JSON for Tb927.3.3060 lists UniProt Q57ZK6, product PuREBP2,
-  N-terminal tagging with three fields annotated as cytoplasm or weak flagellar
-  cytoplasm, and C-terminal tagging with five fields annotated as patchy/points
-  cytoplasm.
+- Figure 1 identifies the two proteins recovered from extract on the NT8 RNA
+  bait. “We named Tb927.4.4550 and Tb927.3.3060 PuREBP1 and PuREBP2,
+  respectively (for Purine Responsive Element Binding Proteins).” [PMID:33744953](https://pubmed.ncbi.nlm.nih.gov/33744953/)
+- Figure 3A establishes that each tagged protein contacts RNA in living cells.
+  “As seen in Figure 3A, both PuREBP1 and PuREBP2 were detected in the
+  interphase of UV-treated cells, but not in non-irradiated controls.” [PMID:33744953](https://pubmed.ncbi.nlm.nih.gov/33744953/)
+- The authors assign NT8 association to the assembly. “Using tandem-affinity
+  purification, size-exclusion chromatography and RNA immunoprecipitation we
+  have shown that both proteins form a stable complex that binds NT8 mRNA in
+  vivo.” [PMID:33744953](https://pubmed.ncbi.nlm.nih.gov/33744953/)
+- The 2014 reporter screen lists “Tb927.3.3060” and “hypothetical protein,
+  conserved, kinetoplastid-specific” on the **Decrease expression** sheet,
+  cells A13 and B13. [PMID:24945722, Table S3](https://doi.org/10.1371/journal.ppat.1004178.s009)
+- The independent ORFeome screen lists “Tb927.3.3060” in Table 2, “Proteins
+  that decrease PGKB expression.” [PMID:26784394, Table 2](https://doi.org/10.1111/mmi.13328)
+- In the SmOxP9 localization atlas, TableS3 identifies the gene in A7645
+  (“Tb927.3.3060”). N7645, **C localisation**, reads “cytoplasm[patchy,points]”;
+  Y7645, **N localisation**, reads “cytoplasm,flagellar cytoplasm[weak]”.
+  [PMID:36804636, Supplementary Tables](https://pubmed.ncbi.nlm.nih.gov/36804636/)
 
 ## Annotation decisions
 
-- Modify `GO:0003729` mRNA binding to `GO:0003730` mRNA 3'-UTR
-  binding. Rico-Jimenez et al. first purified PuREBP2 on a PuRE RNA affinity
-  bait from the NT8 3-prime UTR and then showed RNA association in vivo by both
-  OOPS and RIP-qPCR. PuREBP1 may make part of the element contact, but the
-  locus-specific UniProt FUNCTION curates Q57ZK6 as binding the PuRE 3-prime
-  UTR stem-loop.
-- Keep `GO:0005737` cytoplasm as non-core. The TrypTag HTP row is supported by
-  a successful N-terminal line and a successful C-terminal line, but the term is
-  too broad to be a core eukaryotic location and the live record does not
-  resolve the signal to a defensible child of cytoplasm.
+- Accept the imported `enables GO:0003729` mRNA-binding annotation. Figure
+  3A establishes RNA contact by tagged PuREBP2, and Figure 3B recovers NT8
+  mRNA with TAP-PuREBP2. “These results indicate that both PuREBP1 and PuREBP2
+  are able to bind RNA.” [PMID:33744953](https://pubmed.ncbi.nlm.nih.gov/33744953/)
+- Add `contributes_to GO:0003730` for sequence-specific binding by the
+  assembled complex. “We succeeded in identifying two RBPs, PuREBP1 and
+  PuREBP2, that bind in vitro to NT8 PuRE but not to a mutated, non-functional
+  version of the element.” The [complex module](../../../modules/tryb2_purine_responsive_element_binding_complex.yaml)
+  lists PuREBP2 as an active unit. [PMID:33744953](https://pubmed.ncbi.nlm.nih.gov/33744953/)
+- Keep cytoplasm as a non-core location on the two TableS3 calls above. The
+  authors qualify the additional flagellar call. “The ‘weak’ modifier was
+  reserved for localizations with signal comparable to background
+  auto-fluorescence (Supplementary Table 2).” [PMID:36804636, Supplementary Data 2](https://pmc-oa-opendata.s3.amazonaws.com/PMC9981465.1/41564_2022_1295_MOESM2_ESM.xlsx)
 - Modify `GO:0010468` regulation of gene expression to `GO:0010608`
   post-transcriptional regulation of gene expression. The 2021 RNAi reporter
   evidence acts through a 3-prime UTR RNA element, so the existing
@@ -54,9 +59,9 @@
   tethering rows. The post-transcriptional term captures the mechanism while
   the sibling negative-regulation term captures the reporter-expression
   direction.
-- No existing GO complex term cleanly names the PuREBP1/PuREBP2 complex, whose
-  stoichiometry and RNA-contact geometry are still unresolved, so this review
-  records no `in_complex` term and proposes no new complex term.
+- Propose a cellular component term for the stable PuREBP1–PuREBP2 complex.
+  QuickGO returned no term named for PuREBP. The biochemical evidence for
+  membership is the complex purification quoted above. [PMID:33744953](https://pubmed.ncbi.nlm.nih.gov/33744953/)
 
 ## PANTHER
 

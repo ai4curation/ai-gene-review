@@ -1,0 +1,9 @@
+# Human PPP1R27 (DYSFIP1, toonin)
+
+Hendrickx et al. identify the human clone in supplementary Table S1. The listed fragment spans residues 1–148 of the 154-residue RefSeq protein. Figure 2A records in-vitro inhibition of PP1 by the fragment and scores full-length DYSFIP1 as positive in co-immunoprecipitation and overlay. The cell experiment measures binding. [PMID:19389623, Table S1, “DYSFIP1 | dysferlin-interacting protein 1 | NP_001007534 | 154 | RSVRF(24) | 1-148 | +” and Figure 2A/B, “Gene symbol | Inhibition of PP1 | Co-IP of PP1 | Overlay with PP1 DYSFIP1 | + | + | +” and “The diagram at the right compares the validation results for full-length interactors following their transient expression in HEK293 cells.”]
+
+Luck et al. tested human binary interactions by yeast two-hybrid screening. The Q86WC6 pair records name both PPP1CA and PPP1CB as partners. The other pairwise interactions do not identify substrates or regulatory steps. [PMID:32296183, Results, “To map the reference interactome, we performed nine screens of Space III, followed by pairwise verification by quadruplicate retesting and sequence confirmation.”]
+
+The dysferlin association in UniProt Q86WC6 traces to the Vafiadaki et al. sequence submission (AF434846). It does not establish a PP1-dependent membrane repair function. QuickGO is_a/part_of closure on 2026-12-27 places GO:0008157 under GO:0019902. GO:0004865 describes inhibition and is not entailed by PP1 binding. QuickGO also records human PPP1R14D on GO:0004865 with IDA (PMID:12974676). The reviewed protein acts as the inhibitor in the primary assay.
+
+The family motif comparison and all member sequences checked are in `interpro/panther/PTHR46899/PTHR46899-bioinformatics/`. The single human seed establishes human binding directly. The sign of regulation elsewhere remains open.

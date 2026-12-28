@@ -7,6 +7,7 @@
 - For longer examples, write pytest tests
 - Always write pytest functional style rather than unittest OO style
 - Use modern pytest idioms, including `@pytest.mark.parametrize` to test for combinations of inputs
+- NEVER write a test whose outcome depends on the current state of curated data (see "Tests must not depend on curated data" in the top-level CLAUDE.md)
 - NEVER write mock tests unless requested. I need to rely on tests to know if something breaks
 - For tests that have external dependencies, use `@pytest.mark.integration`
 - Do not "fix" issues by changing or weakening test conditions. Try harder, or ask questions if a test fails
