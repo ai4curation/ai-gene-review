@@ -27,7 +27,11 @@ review reasons ([sign_reason_census.yaml](REGULATION_SIGN/sign_reason_census.yam
 152 candidate rows that still need screening by hand, since it also catches reasons
 that merely discuss direction. A third, structured source is the
 `REGULATORY_SIGN_INVERSION` failure mode reviewers already record in
-`propagation_review`: **91 rows across 64 review files**, harvested below.
+`propagation_review`: **91 rows across 64 review files** as of the 2026-11-02 snapshot,
+harvested below. Every harvest figure on this page, and
+[sign_inversion_harvest.yaml](REGULATION_SIGN/sign_inversion_harvest.yaml) itself, is that
+snapshot; rerunning the script on the current tree gives 131 rows in 94 files (see the
+2026-12-27 note).
 
 ## Principle: sign is judged in vivo
 
@@ -85,6 +89,9 @@ separate axis with a separate failure mode:
    rows, 15 of them IBA.
 
 ## Harvest of `REGULATORY_SIGN_INVERSION` rows
+
+*Every count in this section is the 2026-11-02 snapshot; the corpus now holds 131 rows in
+94 files.*
 
 [sign_inversion_harvest.py](REGULATION_SIGN/sign_inversion_harvest.py) collects every
 `existing_annotations` row whose `propagation_review.failure_modes` includes
@@ -203,10 +210,15 @@ sits on a PAINT node and every descendant inherits it.
 - [x] Keyword census of review reasons mentioning sign/direction (152 candidate rows, unscreened)
 - [ ] Screen the keyword census by hand; classify each true sign issue by origin hypothesis
 - [x] Harvest the `REGULATORY_SIGN_INVERSION` propagation_review rows (91 rows / 64 files after merging main)
-- [x] Add `source_defects` to the `SOURCE_BAD` / `PROPAGATION_BAD` harvest rows (34 added; 50 of 91 rows now carry one)
+- [x] Add `source_defects` to the `SOURCE_BAD` / `PROPAGATION_BAD` harvest rows (31 added by this PR, after the 2026-12-27 merge dropped three to main's own)
 - [ ] File the GO Central, RGD and MGI reports from `just export-source-defects`
 - [ ] Route ADIPOQ's origin to MGI: the review traces the thermogenesis cross-product to four MGI IMP rows on mouse Adipoq, which has no review here yet
-- [ ] Add `source_defects` to the Candida CEK2 `SOURCE_BAD` row that arrived from main
+- [ ] Refresh the harvest snapshot and the analysis above against the current corpus (131 rows / 94 files,
+  against the 91 / 64 shipped here); the narrative examples need re-checking gene by gene, since some rows
+  changed on main (MCL1 `GO:0015267` no longer carries the sign tag at all)
+- [ ] Add `source_defects` to the 15 `SOURCE_BAD` / `PROPAGATION_BAD` rows that now lack one, in 13 reviews
+  (Candida CEK2 and rat Prkaa2 from before, plus mouse Nlrp3 ×3, human BAK1, BAX, GDF10, LEFTY1, LEFTY2,
+  TLE6, worm pie-1, fly SNF4Agamma, E. coli recD)
 - [ ] Add `source_defects` to the origin rows of mouse Alpl GO:0140928 (resource MGI, record unset): human ALPL and rat Alpl file against MGI:MGI:87983, but the origin review carries none, and its two IMP rows cite *Ank* and *Enpp1* alleles as With/From. The harvest keys on `propagation_review`, so it cannot see experimental origin rows like these
 - [ ] Look for other sign calls held UNDECIDED (or ACCEPTed) on in vitro evidence alone
 - [ ] Extend the flip census to REMOVE/UNDECIDED rows and to MF activator/inhibitor pairs
@@ -260,8 +272,9 @@ Aldh7a1 ISO rows turned out to be orphans (QuickGO, 2026-11-02: human ALDH7A1 no
 carries the transport terms), so they request `DELETE_ROW` from GO Central. SPRY2, MCL1,
 CFLAR and Cgas now request `CHECK`, matching the IBA convention and, for SPRY2, a review
 that marks the row over-annotated rather than wrong; Cacnb3 and Spr request deletion,
-which their reviews prefer. Resources are now GO_CENTRAL 15, RGD 8, MGI 5, OTHER 3,
-ARUK_UCL, SGD and UNIPROT 1 each; changes CHECK 17, DELETE_ROW 10, REPOINT 7. The harvest
+which their reviews prefer. Resources as drafted that day were GO_CENTRAL 15, RGD 8, MGI 5,
+OTHER 3, ARUK_UCL, SGD and UNIPROT 1 each; changes CHECK 17, DELETE_ROW 10, REPOINT 7 (the
+2026-12-27 note below gives the totals actually shipped). The harvest
 now treats pH elevation ↔ acidification as a sign pair, moving mouse Lamp1 to FLIP;
 merging main added Candida CEK2, for 91 rows in 64 files.
 
@@ -276,3 +289,10 @@ longer carries the sign tag, and the defect drafted here for it was dropped. The
 mis-paired ADIPOQ rows are KEEP_AS_NON_CORE with main's own source defects, which replace the
 ones drafted here. FUN19 `GO:0045893` is MODIFY to the unsigned term, so its defect now
 requests CHECK instead of deletion.
+
+That leaves **31 defects shipped by this PR**, not the 34 drafted: GO_CENTRAL 14, RGD 8,
+MGI 5, and PANTHER, ARUK_UCL, SGD and UNIPROT 1 each; requested changes CHECK 17, REPOINT 7,
+DELETE_ROW 7. Whoever files the reports should go by these. The merge also brought in
+`SourceResourceEnum` values that did not exist when this PR drafted `OTHER`, so Cgas
+`GO:2000042`, a TreeGrafter `GO_REF:0000118` row, is now filed against `PANTHER` rather
+than the catch-all; no `OTHER` remains in this PR.
