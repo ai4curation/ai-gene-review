@@ -238,3 +238,5 @@ Refreshed the UniProt/QuickGO seed from the 2026-10-01 current GOA:
   the H2O2/apoptosis study [PMID:30776074 "Our results suggest that FSH3 induced apoptosis of
   yeast in a NUC1 dependent manner."]. The BP ND may be stale (a GO:0006635 fatty acid
   beta-oxidation IGI is a candidate); a curator should judge whether these meet the bar.
+
+- Resolution (2026-12-13): BP ND kept as ACCEPT (nd_case TRUE_GAP); not stale. In PMID:36164978 only the lpx1 fsh3 double mutant reduces beta-oxidation [PMID:36164978 "the double mutant Δlpx1Δfsh3 showed a significant reduction in β‐oxidation activity compared to the control strain and the two single mutants"], with Fsh3 proposed (no assay) to supply fatty acids upstream of beta-oxidation; SGD took only peroxisome IDA from it. PMID:30776074 is an overexpression death phenotype.

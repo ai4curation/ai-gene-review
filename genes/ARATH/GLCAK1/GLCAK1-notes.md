@@ -80,3 +80,8 @@ benchmark protein A0A3B6NKR6. This review does not use ProtNLM2 output.
   GlcA and ATP specificity; the NOT activities on glucose, galactose, L-arabinose and galacturonic
   acid; and an in vivo role in channelling MIOX-derived GlcA into cell-wall precursors (IMP).
 - Inferred only: cytosolic location, and any salvage-pathway or pollen-specific role.
+
+## PANTHER 19.0 IBA propagation audit (2026-12-23)
+
+- Generated `GLCAK1-phylo.yaml` (`PTHR43290`, `GLCAK1` leaf `PTN001626681` in `PTHR43290:SF1`, 15 steps and 2 duplications below Archaea-Eukaryota node `PTN000048555`; path length 2.725).
+- `GO:0005829` (`cytosol`, `ACCEPT`, `NO_FAILURE_CORE`): 2/2 mammalian `SF2` mevalonate-kinase seeds (`UniProtKB:Q03426`, `MGI:MGI:107624`) sit in Euarchontoglires (`PTN000048565`, `target_in_seed_clade: false`, 17–18% identity over 309 GHMP-kinase columns across pre-eukaryotic duplication `PTN002457434`). As confirmed in `PTHR43290-review.yaml`, PAINT prunes mevalonate-pathway MF/BP terms at `PTN002214956` via IRDs while retaining `cytosol` across both soluble cytosolic subfamilies (`SF2` and `SF1`). Preserved all `description` and `summary` strings quoted by `PTHR43290-review.yaml`.

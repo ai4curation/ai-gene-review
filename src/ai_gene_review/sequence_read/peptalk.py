@@ -33,7 +33,7 @@ def probe_for(
 ) -> Optional[core.Probe]:
     """The probe for a blind control: at ``position``, else the first UniProt ACT_SITE.
 
-    >>> r = core.read_uniprot(Path("genes/human/PTEN/PTEN-uniprot.txt"))
+    >>> r = core.read_uniprot(Path("tests/data/frozen_repo/genes/human/PTEN/PTEN-uniprot.txt"))
     >>> p = probe_for(r, None)
     >>> p.label(p.target_position), p.target_source
     ('C124A', 'UniProt ACT_SITE')
