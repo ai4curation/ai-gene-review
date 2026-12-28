@@ -7,7 +7,8 @@
 # the files, prints every run's output, and fails if any run fails. A short list
 # runs as one plain command. Use it only for commands that judge each file on its
 # own: a check that compares files with each other would miss pairs in different
-# shares.
+# shares. The same goes for one that rewrites a shared file from what it saw, such as
+# family_residue_validator --prune-baseline.
 #
 # Exit status: the highest status of any run, except that 97 (scripts/term_validate.sh:
 # "service down, nothing checked") yields to every other failure and never hides one.
@@ -24,7 +25,9 @@ if [ $# -eq 0 ] || [ ${#cmd[@]} -eq 0 ]; then
 fi
 shift
 
-shards=$(getconf _NPROCESSORS_ONLN)
+shards=$(getconf _NPROCESSORS_ONLN 2>/dev/null)
+# An unreadable core count must mean one process, never zero parts and a false pass.
+case "$shards" in '' | *[!0-9]*) shards=1 ;; esac
 [ "$shards" -gt "$MAX_SHARDS" ] && shards=$MAX_SHARDS
 if [ $# -lt "$MIN_FILES" ] || [ "$shards" -lt 2 ]; then
     exec "${cmd[@]}" "$@"

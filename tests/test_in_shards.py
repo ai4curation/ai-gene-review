@@ -22,7 +22,7 @@ sys.exit(max([int(a.split("=")[1]) for a in sys.argv if a.startswith("exit=")], 
 """
 
 
-def _run(tmp_path, files, databases_open=True):
+def _run(tmp_path, files, databases_open=True, cores="4"):
     """Run the script on *files*; return its result and the arguments of each run."""
     bin_dir, calls = tmp_path / "bin", tmp_path / "calls"
     bin_dir.mkdir()
@@ -30,7 +30,7 @@ def _run(tmp_path, files, databases_open=True):
     stubs = {
         "command": COMMAND,
         "uv": f"#!/bin/sh\nexit {0 if databases_open else 1}\n",
-        "getconf": "#!/bin/sh\necho 4\n",
+        "getconf": f"#!/bin/sh\necho '{cores}'\n",
     }
     for name, text in stubs.items():
         (bin_dir / name).write_text(text)
@@ -55,9 +55,12 @@ def test_every_file_is_checked_exactly_once(tmp_path):
     assert result.stdout.count("checked") == 4
 
 
-@pytest.mark.parametrize("count,databases_open", [(3, True), (203, False)])
-def test_short_list_or_missing_database_runs_as_one_command(tmp_path, count, databases_open):
-    result, calls = _run(tmp_path, FILES[:count], databases_open)
+@pytest.mark.parametrize(
+    "count,databases_open,cores",
+    [(3, True, "4"), (203, False, "4"), (203, True, "1"), (203, True, ""), (203, True, "undefined")],
+)
+def test_runs_as_one_command_when_it_cannot_or_need_not_split(tmp_path, count, databases_open, cores):
+    result, calls = _run(tmp_path, FILES[:count], databases_open, cores)
     assert result.returncode == 0, result.stderr
     assert calls == [["--option", "a value", *FILES[:count]]]
 

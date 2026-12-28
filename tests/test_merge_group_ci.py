@@ -25,6 +25,13 @@ def test_scoped_steps_skip_their_tests_only_when_the_suite_runs_them():
     for name in ("Validate history records (scoped)", "Validate shadow issues (scoped)"):
         assert steps[name]["env"]["SUITE_RUNS"] == "${{ " + suite + " }}"
         assert 'if [ "$SUITE_RUNS" != "true" ]; then' in steps[name]["run"]
+    # The suite step must collect the whole tests directory, those files included.
+    assert steps["Run test suite"]["run"] == "just test"
+    recipes = (ROOT / "justfile").read_text()
+    assert "\ntest: pytest " in recipes
+    pytest_recipe = recipes.split("\npytest:\n", 1)[1].split("\n", 1)[0].split()
+    assert "tests" in pytest_recipe
+    assert not {"-k", "-m", "--ignore", "--deselect"} & set(pytest_recipe)
 
 
 def test_queue_runs_required_check_without_cancelling_other_groups():
