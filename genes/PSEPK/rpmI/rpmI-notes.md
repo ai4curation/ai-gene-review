@@ -1,6 +1,6 @@
 # KT2440 bL35 (PP_2467)
 
-[Weimer Table S1, row 849](rpmI-bioinformatics/Weimer-Table-S1.tsv) reports PP_2467/Q88K25 in the three whole-cell control samples. “This work delivers the first comprehensive systems biology insight into the electrogenic phenotype of P. putida KT2440 through carefully conducted transcriptomic, proteomic, and metabolomic analyses.” [PMID:39261865](https://pubmed.ncbi.nlm.nih.gov/39261865/)
+Weimer Table S1, row 849, identifies KT2440 bL35 as `rpmI	PP_2467	Q88K25	50S ribosomal protein L35	1.450208783	1.096935034	1.09381783` under the gene, locus, accession, protein name and three control columns. The authors report “For analysis of the total proteome, a shotgun approach was applied.” The control detections establish expression. [PMID:39261865](https://pubmed.ncbi.nlm.nih.gov/39261865/) [Table S1 extract](rpmI-bioinformatics/Weimer-Table-S1.tsv).
 
 The original E. coli protein A was isolated from 50S particles and assigned to rpmI. “We determined the partial primary structures of and identified the genes for new basic proteins A and B in Escherichia coli ribosomal 50S subunits, found by means of an improved two-dimensional gel electrophoresis method.” [PMID:3298224](https://pubmed.ncbi.nlm.nih.gov/3298224/) “We conclude that proteins A and B are intrinsic ribosomal proteins, and propose calling their genes, rpmI and rpmJ, respectively.” [PMID:3298224](https://pubmed.ncbi.nlm.nih.gov/3298224/)
 
